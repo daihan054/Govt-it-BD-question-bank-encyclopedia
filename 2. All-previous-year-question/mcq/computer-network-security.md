@@ -1,28 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 126 questions
+**Table of Contents** — 8 subtopics · 130 questions
 
-- [Cyber Attacks & Threats (37)](#cyber-attacks--threats-37)
-  - [Cyber Attacks & Threats (25)](#cyber-attacks--threats-25)
+- [Cyber Attacks & Threats (38)](#cyber-attacks--threats-38)
+  - [Cyber Attacks & Threats (26)](#cyber-attacks--threats-26)
   - [Security Devices & Firewalls (12)](#security-devices--firewalls-12)
-- [Cryptography (24)](#cryptography-24)
-- [Security Protocols (18)](#security-protocols-18)
+- [Cryptography (25)](#cryptography-25)
+- [Security Protocols (19)](#security-protocols-19)
 - [Security Principles (CIA Triad) (18)](#security-principles-cia-triad-18)
-  - [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
-  - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
 - [Malware & Security Threats (11)](#malware--security-threats-11)
-- [Cyber Ethics & Cyber Law (8)](#cyber-ethics--cyber-law-8)
-  - [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [Web Security Vulnerabilities (8)](#web-security-vulnerabilities-8)
-- [Email Security & Spam (2)](#email-security--spam-2)
+- [Web Security Vulnerabilities (9)](#web-security-vulnerabilities-9)
+- [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
+- [Email Security & Spam (3)](#email-security--spam-3)
 
 <!-- TOC END -->
 
 ---
 
-## Cyber Attacks & Threats (37)
+## Cyber Attacks & Threats (38)
 
-### Cyber Attacks & Threats (25)
+### Cyber Attacks & Threats (26)
 
 1. **Which mechanism protects against repeated password guessing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Disable logging  
@@ -78,97 +74,103 @@
    (c) Increasing the complexity of database passwords  
    (d) Upgrading the server RAM
 
-10. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+10. **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+   a) Snooping  
+   b) Repudiation  
+   c) Masquerading  
+   d) Replaying
+
+11. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Denial of service attack  
    b. Masquerade attack  
    c. Simple attack  
    d. Complex attack
 
-11. **How can we prevent SQL Injection Attack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+12. **How can we prevent SQL Injection Attack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
    a) Show the database error to the users  
    b) Do not remove potential malicious code  
    c) Use the user input directly  
    d) Use input validation
 
-12. **Which of the following is not a web server attack type?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+13. **Which of the following is not a web server attack type?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) DOS attack  
    b) Website Defacement using SQLi  
    c) Directory Traversal  
    d) Password guessing
 
-13. **________ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+14. **________ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Cryptography Proper  
    b) Steganography  
    c) Overt Writing  
    d) Coding
 
-14. **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [nipu bhai mcq clouditorg exam]*  
+15. **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [nipu bhai mcq clouditorg exam]*  
    a) Spyware  
    b) Ransomware  
    c) Cross-site scripting  
    d) Backdoor
 
-15. **Which one is the part of software vulnerability?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+16. **Which one is the part of software vulnerability?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    A) Lack of user knowledge  
    B) Hidden bugs  
    C) Radiation of Transmission line  
    D) Passing internal information by employees
 
-16. **In computer systems, what is ‘Trojan Horse’?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+17. **In computer systems, what is ‘Trojan Horse’?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    A) Virus  
    B) Malware  
    C) Worm  
    D) Spyware
 
-17. **Viruses that take up residence in the computer’s memory and making hard to detect is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+18. **Viruses that take up residence in the computer’s memory and making hard to detect is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
    A) Cluster Virus  
    B) Self-encrypting Virus  
    C) Stealth Virus  
    D) Macro Virus
 
-18. **Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+19. **Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) RFID  
    b) Rootkit  
    c) TKIP  
    d) web beacon
 
-19. **Which of the following is an attack that threatens the integrity of information?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+20. **Which of the following is an attack that threatens the integrity of information?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Falsification of web pages  
    b) Illegal copy of data stored in system  
    c) DoS attack that creates system overload  
    d) Wiretapping of communication contents
 
-20. **Which is not a type of DNS attack?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+21. **Which is not a type of DNS attack?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) Cache Poisoning Attack  
    b) Denial of Service Attack  
    c) DNS spoofing  
    d) CSRF attack
 
-21. **The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, was a theft that took place in February 2016. The governor of the central bank engaged ________ to lead the security incident response, vulnerability assessment and remediation.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+22. **The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, was a theft that took place in February 2016. The governor of the central bank engaged ________ to lead the security incident response, vulnerability assessment and remediation.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    a) Fortinet Cyber Security  
    b) Zacco Cybersecurity Research Lab  
    c) Palo Alto Networks  
    d) World Informatix Cyber Security
 
-22. **________ is an assault on a service from a single source that floods it with so many requests that is becomes overwhelmed and is either stopped completely or operates at a significantly reduced rate.** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
+23. **________ is an assault on a service from a single source that floods it with so many requests that is becomes overwhelmed and is either stopped completely or operates at a significantly reduced rate.** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
    a) Denial-of service(DoS) attack  
    b) Spoofing attack  
    c) Cross-site scripting (XSS) attack  
    d) Buffer overflow attack
 
-23. **Which of the following sends data packets over unprotected system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 485], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+24. **Which of the following sends data packets over unprotected system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 485], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) OSL  
    B) NAT  
    C) TCP  
    D) UDP
 
-24. **Which of the following describes an email that is sent to users with web links that direct them to malicious websites?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+25. **Which of the following describes an email that is sent to users with web links that direct them to malicious websites?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. Viruses  
    b. Phishing  
    c. Rogue access points  
    d. Man-in-the-middle
 
-25. **Which of the following mitigation techniques is MOST effective against a Man in the middle attack?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+26. **Which of the following mitigation techniques is MOST effective against a Man in the middle attack?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. Authentication  
    b. Encryption  
    c. Popup blocker  
@@ -244,7 +246,7 @@
    C) Switch  
    D) Hub
 
-## Cryptography (24)
+## Cryptography (25)
 
 1. **Which technique protects password hashes against rainbow-table attacks?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Plain-text storage  
@@ -276,121 +278,126 @@
    (c) Store passwords using salted hashing  
    (d) Store passwords in a text file
 
-6. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [49th Special BCS nipu bhai mcq 526], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+6. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
+   (b) Alice wants to send a message to Bob using asymmetric key cryptography.  
+   (i) Which key is used for encryption?  
+   (ii) Which key is used for decryption?
+
+7. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [49th Special BCS nipu bhai mcq 526], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) DES  
    (b) AES  
    (c) Triple DES  
    (d) RSA
 
-7. **Digital Signature uses which algorithm?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
+8. **Digital Signature uses which algorithm?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) AES  
    (b) RSA  
    (c) DES  
    (d) Diffie-Hellman
 
-8. **Which algorithm does a digital signature use?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
+9. **Which algorithm does a digital signature use?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) AES  
    (b) RSA  
    (c) DES  
    (d) Diffie-Hellman
 
-9. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+10. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) AES  
    (b) RSA  
    (c) SHA  
    (d) All of the above
 
-10. **Digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+11. **Digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Symmetric Key Algorithm  
    (b) Asymmetric Key Algorithm  
    (c) Hashing Algorithm only  
    (d) Stream Ciphe
 
-11. **In cryptography, RSA is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+12. **In cryptography, RSA is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) Symmetric key based  
    (খ) Block-chain based  
    (গ) Asymmetric key based  
    (ঘ) None
 
-12. **Which one is an encryption function?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+13. **Which one is an encryption function?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) c=E(M,K)  
    (খ) N=D(e,K)  
    (গ) e=E(M)  
    (ঘ) None
 
-13. **“Concurrent two-factor identity verification” is a biometric identification system that would requires ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+14. **“Concurrent two-factor identity verification” is a biometric identification system that would requires ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. finger print and national identity  
    b. facial identity and finger print  
    c. eye sightedness and blood sample  
    d. facial identity and facial motion
 
-14. **In an asymmetric key encryption process, the key used to encrypt the data is known as a-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+15. **In an asymmetric key encryption process, the key used to encrypt the data is known as a-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) Private key  
    b) Encryption key  
    c) Public key  
    d) Modulation key
 
-15. **Which one of the following is false with respect to cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 478], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
+16. **Which one of the following is false with respect to cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 478], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
    (a) A symmetric key system uses only the private key  
    (b) An asymmetric key system makes use of the both the public key and the private key  
    (c) An Asymmetric key system is used as a Public Key Infrastructure, or PKI for sho  
    (d) None of the above statements is false
 
-16. **In the ____ protocol, the symmetric key is K= G^{xy} \pmod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
+17. **In the ____ protocol, the symmetric key is K= G^{xy} \pmod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
    (a) Needham-Schroeder  
    (b) Otway-Rees  
    (c) Diffie-Hellman  
    (d) Kerberos
 
-17. **Which of the following statements is false with respect to SSL?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 479], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
+18. **Which of the following statements is false with respect to SSL?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 479], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
    (a) Secure Sockets Layer (SSL) is a security protocol that provides privacy, authentication, and integrity to Internet communications  
    (b) SSL evolved into Transport Layer Security (TLS)  
    (c) SSL's final version was SSL 4.0  
    (d) None of the above statements is false
 
-18. **Laili digitally signs a message and sends it to Mojnu. Verification of the signature by Mojnu requires-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+19. **Laili digitally signs a message and sends it to Mojnu. Verification of the signature by Mojnu requires-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    a. Laili's public key  
    b. Mojnu's public key  
    c. Mojnu's private key  
    d. Laili's private key
 
-19. **Which of the followings is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+20. **Which of the followings is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) MD5  
    b) SHA1  
    c) RSA  
    d) AES
 
-20. **In a Vigenere cipher, plaintext is *mypassword* and key is *stream*. What is the cipher text?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+21. **In a Vigenere cipher, plaintext is *mypassword* and key is *stream*. What is the cipher text?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) d q edrdnfgf  
    b) e r g e s e o h i h  
    c) pm g pkpizoz  
    d) f s h f t f p i j i
 
-21. **Digital signature is a cryptographic method that ensures-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+22. **Digital signature is a cryptographic method that ensures-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Data confidentiality, integrity, availability  
    b) Data integrity, authentication, non-repudiation  
    c) Data privacy, integrity, accessibility  
    d) Data privacy, integrity, approachability
 
-22. **Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
+23. **Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
    a) To manage a private key shared among the parties to the transaction.  
    b) To manage digital signatures of the parties to the transaction  
    c) To manage the passwords of the parties to the transaction  
    d) To issue a digital certificate for the public key of the parties to the transaction
 
-23. **What is/are the main operation of SSL/TLS?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+24. **What is/are the main operation of SSL/TLS?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Encrypt packet in Data Link Layer  
    b) Check error in Network Layer  
    c) Ensure data security in Transport Layer  
    d) All of above
 
-24. **The transformation of a message into an encoded from is known as ________** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+25. **The transformation of a message into an encoded from is known as ________** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) Memories  
    B) Encoding  
    C) Decoding  
    D) None of them
 
-## Security Protocols (18)
+## Security Protocols (19)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) PPTP  
@@ -440,62 +447,66 @@
    (c) SSL  
    (d) HTTPS
 
-9. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+9. **Which of the items listed below is the least strong security protocol?[ নিচের তালিকায় থাকা সিকিউরিটি প্রোটোকলগুলোর মধ্যে কোনটি সবচেয়ে দুর্বল? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+   (a) SFTP  
+   (b) SMTP  
+   (c) SSL  
+   (d) HTTP
+
+10. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Network Layer
 
-10. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+11. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-11. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+12. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) HTTPs  
    (b) DNS  
    (c) SMTP  
    (d) FTP
 
-12. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+13. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) Hypertext Transfer Protocol Secure  
    B) Hypertext Transfer Protocol System  
    C) Hypertext Transfer Protocol Service  
    D) Hypertext Transfer Protocol Sense
 
-13. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+14. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. SFTP  
    b. SNMPv3  
    c. TFTP  
    d. FTP
 
-14. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+15. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 802.1x  
    b. 802.11  
    c. 802.19  
    d. 802.2
 
-15. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+16. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. TFTP  
    b. SSH  
    c. SNAT  
    d. RSH
 
-16. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+17. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. TFTP  
    b. FTP  
    c. SCP  
    d. RCP
 
-17. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+18. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. HTTP  
    b. RCP  
    c. HTTPS  
    d. TELNET
 
-18. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+19. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) SHA  
    (b) SSH  
    (c) TLS  
    (d) VPN
 
 ## Security Principles (CIA Triad) (18)
-
-### Security Principles (CIA Triad) (17)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -581,31 +592,29 @@
    (c) Confidentiality  
    (d) All of the above
 
-15. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+15. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?[ যদি একটি কম্পিউটার আর অ্যাক্সেস করা না যায়, তবে কোন নীতিটি লঙ্ঘিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+   (a) Availability  
+   (b) Access control  
+   (c) Confidentiality  
+   (d) All of the above
+
+16. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Standard and Extended  
    B) Standard and Specialized  
    C) Extended and Specialized  
    D) Standard and IEEE
 
-16. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+17. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Confidentiality, Reliability and Availability  
    b) Confidentiality, Reliability and Accessibility  
    c) Confidentiality, Integrity and Availability  
    d) Privacy, Integrity and Approachability
 
-17. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+18. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) password  
    B) identity code  
    C) inquiry code  
    D) dump code
-
-### Off-topic / Misplaced (1)
-
-1. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
-   A) terminals  
-   B) interfaces  
-   C) hardware devices  
-   D) telecommunication
 
 ## Malware & Security Threats (11)
 
@@ -669,54 +678,7 @@
    c. Program  
    d. Machine
 
-## Cyber Ethics & Cyber Law (8)
-
-### Cyber Ethics & Cyber Law (6)
-
-1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
-   (a) Cyber Crimes  
-   (b) Computer Hardware Crimes  
-   (c) Software Errors  
-   (d) Network Maintenance
-
-2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
-   (a) Cyber law  
-   (b) Cyber safety  
-   (c) Cyber ethics  
-   (d) Cyber security
-
-3. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** White hat hacker.
-
-4. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
-
-5. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
-   (a) 2016  
-   (b) 2018  
-   (c) 2012  
-   (d) 2008
-
-6. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
-   (a) Intellectual property  
-   (b) Original work of authorship  
-   (c) Software  
-   (d) All
-
-### Off-topic / Misplaced (2)
-
-1. **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
-   a) Snooping  
-   b) Repudiation  
-   c) Masquerading  
-   d) Replaying
-
-2. **Which one of the following is the reason for “Cyberchondria”?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
-   A) excessive typing  
-   B) watching for long hour  
-   C) excessive anxiety due to online search  
-   D) radiation
-
-## Web Security Vulnerabilities (8)
+## Web Security Vulnerabilities (9)
 
 1. **The most effective primary defense against SQL injection is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
    (a) Parameterized queries  
@@ -736,37 +698,76 @@
    (c) DDoS Attack  
    (d) Man-in-the-Middle Attack
 
-4. **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+4. **SQL ইনজেকশন Attack কি এবং এটি কিভাবে ক্ষতি করে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+
+5. **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    a) Show the database error to the users  
    b) Use input validation  
    c) Use the user input directly  
    d) Do not remove potential malicious code
 
-5. **A database can be hacked by-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 110 (ET: N/A)]*  
+6. **A database can be hacked by-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 110 (ET: N/A)]*  
    a) Exploiting weak passwords  
    b) SQL Injection  
    c) Delivering a Trojan  
    d) All of the above
 
-6. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+7. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) nmap  
    B) metasploit  
    C) bit defender  
    D) UML
 
-7. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 510]*  
+8. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 510]*  
    (a) Nmap  
    (b) Metasploit  
    (c) Bitdefender  
    (d) UML
 
-8. **Which tool could be used for detecting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+9. **Which tool could be used for detecting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) Nmap  
    B) Metasploit  
    C) Bitdefender  
    D) UML
 
-## Email Security & Spam (2)
+## Cyber Ethics & Cyber Law (7)
+
+1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
+
+2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+   (a) Cyber law  
+   (b) Cyber safety  
+   (c) Cyber ethics  
+   (d) Cyber security
+
+3. **Which of the following describes investigating moral conduct concerning the digital space?[ ডিজিটাল জগতের নৈতিক আচরণ নিয়ে তদন্ত বা আলোচনা করাকে নিচের কোনটি বর্ণনা করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+   (a) Cyber law  
+   (b) Cyber safety  
+   (c) Cyber ethics  
+   (d) Cyber security
+
+4. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** White hat hacker.
+
+5. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+
+6. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+   (a) 2016  
+   (b) 2018  
+   (c) 2012  
+   (d) 2008
+
+7. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+   (a) Intellectual property  
+   (b) Original work of authorship  
+   (c) Software  
+   (d) All
+
+## Email Security & Spam (3)
 
 1. **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) Symmetric Encryption  
@@ -779,3 +780,9 @@
    (b) virus  
    (c) threat  
    (d) spamug
+
+3. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+   (a) worm  
+   (b) virus  
+   (c) spam  
+   (d) dump

@@ -1,28 +1,27 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 467 questions
+**Table of Contents** — 13 subtopics · 469 questions
 
-- [Application Layer Protocols (95)](#application-layer-protocols-95)
-- [Networking Fundamentals & Terminology (90)](#networking-fundamentals--terminology-90)
+- [Application Layer Protocols (97)](#application-layer-protocols-97)
+- [Networking Fundamentals & Terminology (80)](#networking-fundamentals--terminology-80)
   - [Core Networking Concepts & Protocols (68)](#core-networking-concepts--protocols-68)
   - [Network Types & Topology (12)](#network-types--topology-12)
-  - [Off-topic / Misplaced Content (10)](#off-topic--misplaced-content-10)
-- [Network Devices & Configuration (56)](#network-devices--configuration-56)
-- [Subnetting & IP Addressing (53)](#subnetting--ip-addressing-53)
+- [Network Devices & Configuration (57)](#network-devices--configuration-57)
+- [Subnetting & IP Addressing (55)](#subnetting--ip-addressing-55)
 - [OSI & TCP-IP Model (31)](#osi--tcp-ip-model-31)
-- [Wireless & Mobile Communication (27)](#wireless--mobile-communication-27)
+- [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
+- [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
 - [Physical Layer & Transmission Media (25)](#physical-layer--transmission-media-25)
-- [Multiplexing & Data Rate (24)](#multiplexing--data-rate-24)
+- [IPv6 Addressing (20)](#ipv6-addressing-20)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
 - [Routing Protocols (19)](#routing-protocols-19)
-- [IPv6 Addressing (19)](#ipv6-addressing-19)
-- [Error Detection & Correction (5)](#error-detection--correction-5)
+- [Error Detection & Correction (6)](#error-detection--correction-6)
 - [Switching Techniques (4)](#switching-techniques-4)
 
 <!-- TOC END -->
 
 ---
 
-## Application Layer Protocols (95)
+## Application Layer Protocols (97)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
@@ -216,157 +215,161 @@
    (c) 20  
    (d) 40
 
-33. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+33. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+
+34. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+35. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) Fine Transfer Protocol  
    b) File Transfer Protocol  
    c) First Transfer Protocol  
    d) Fast Transfer Protocol
 
-34. **What does stands for HTTPs?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+36. **What does stands for HTTPs?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) Hyper Text Transfer Protocol Secure  
    b) Hyper Text Transfer Protocol System  
    c) Hyper Text Transfer Packet System  
    d) Hyper Text Transport Protocol Secure
 
-35. **Which of the following is commonly used to remotely access a computer system?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+37. **Which of the following is commonly used to remotely access a computer system?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a HTTP  
    b) FTP  
    c) SSH  
    d) SMTP
 
-36. **Which of the following protocols is used for receiving e-mails?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+38. **Which of the following protocols is used for receiving e-mails?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    a) SMTP  
    b) POP3  
    c) HTTP  
    d) FTP
 
-37. **What is the port address of Oracle Database?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+39. **What is the port address of Oracle Database?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 1520  
    (b) 1521  
    (c) 1522  
    (d) 1523
 
-38. **What is the port address of FTP protocol?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+40. **What is the port address of FTP protocol?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) 21  
    (b) 23  
    (c) 80  
    (d) 25
 
-39. **DNS port number is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+41. **DNS port number is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) 63  
    (খ) 21  
    (গ) 53  
    (ঘ) 24
 
-40. **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+42. **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) CCNA  
    (খ) WWW3  
    (গ) ICANN  
    (ঘ) ISDN
 
-41. **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
+43. **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
    (ক) DHCP  
    (খ) IP  
    (গ) RFC  
    (ঘ) WWW
 
-42. **In an email address "abc@xxx.bd", the portion 'xxx' indicate** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+44. **In an email address "abc@xxx.bd", the portion 'xxx' indicate** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Domain name  
    (খ) TCPAP layer name  
    (গ) Domain type  
    (ঘ) Protocol name
 
-43. **Which protocol assigns IP addresses to clients connected to the Internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+45. **Which protocol assigns IP addresses to clients connected to the Internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (a) DHCP  
    (b) IP  
    (c) RFC  
    (d) WWW
 
-44. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+46. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Dynamic Host Control Protocol  
    b) Distributed Host Configuration Protocol  
    c) Dynamic Host Configuration Protocol  
    d) Domain Host Configuration Protocol
 
-45. **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+47. **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) DNS updater  
    b) DNS resolver  
    c) DNS handler  
    d) DNS host
 
-46. **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
+48. **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
    (a) Authoritative  
    (b) Recursive  
    (c) Unauthoritative  
    (d) Iterative
 
-47. **An email contains a textual birthday greeting, a picture of a cake, and a song. The order is not important. What is the Content-type?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
+49. **An email contains a textual birthday greeting, a picture of a cake, and a song. The order is not important. What is the Content-type?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
    (a) Multipart/digest  
    (b) Multipart/alternative  
    (c) Multipart/mixed  
    (d) Multipart/parallel
 
-48. **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
+50. **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
    (a) NAT  
    (b) DHCP  
    (c) CIDR  
    (d) ISP
 
-49. **Which of the following services uses both TCP and UDP ports?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+51. **Which of the following services uses both TCP and UDP ports?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
    (a) DNS  
    (b) TFTP  
    (c) SSH  
    (d) TELNET
 
-50. **What is the full form of SMTP?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
+52. **What is the full form of SMTP?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
    a. Single Mail Text Protocol  
    b. Single Mail Transfer Problem  
    c. Simple Mail Transfer Protocol  
    d. Simple Mail Textual Protocol
 
-51. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+53. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a. ARP  
    b. RIP  
    c. SMTP  
    d. DHCP
 
-52. **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+54. **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. TCP  
    b. ARP  
    c. ICMP  
    d. BootP
 
-53. **A receiving host has failed to receive all of the segments that is should acknowledge what can the host do the improve the reliability of this communication session?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+55. **A receiving host has failed to receive all of the segments that is should acknowledge what can the host do the improve the reliability of this communication session?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
    a. Send a different source port number  
    b. Restart the virtual circuit  
    c. Decrease the sequence number  
    d. Decrease the window size
 
-54. **Which symbol must remain in e-mail address?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+56. **Which symbol must remain in e-mail address?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. $  
    খ. N  
    গ. @  
    ঘ. &
 
-55. **নিচের কোনটি E-mail protocol?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+57. **নিচের কোনটি E-mail protocol?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) SMTP  
    B) USB  
    C) IOT  
    D) OTB
 
-56. **E-mail service এর সাথে সম্পর্কযুক্ত কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+58. **E-mail service এর সাথে সম্পর্কযুক্ত কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Telnet  
    B) SSH  
    C) DHCP  
    D) SMTP
 
-57. **FTP protocol নিচের কোনটি ব্যবহার করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
+59. **FTP protocol নিচের কোনটি ব্যবহার করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
    A) IP  
    B) TCP  
    C) UDP  
    D) SMTP
 
-58. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+60. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    A1: Send an email from a mail client to a mail server  
    A2: download an email from mailbox server to a mail client  
    A3: Checking email in a web browser  
@@ -376,229 +379,229 @@
    c) A1: SMTP A2: POP A3: HTTP  
    d) A1: POP A2: SMTP A3: IMAP
 
-59. **Which one of the following is the default port of HTTP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+61. **Which one of the following is the default port of HTTP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
    a) 23  
    b) 25  
    c) 80  
    d) 45
 
-60. **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+62. **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
    a) Dynamic Host Control Protocol  
    b) Domain Host Configuration Protocol  
    c) Distributed Host Configuration Protocol  
    d) Dynamic Host Configuration Protocol
 
-61. **When a web browser interacts with a web server, which of the following actions takes place first?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+63. **When a web browser interacts with a web server, which of the following actions takes place first?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    (a) The web browser requests a webpage using HTTP  
    (b) The web browser establishes a TCP connection with the web server  
    (c) The web server sends the requested webpage using HTTP  
    (d) The web browser resolves the domain name using DNS
 
-62. **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 996]*  
+64. **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 996]*  
    a) Segment  
    b) Datagram  
    c) Message  
    d) Frame
 
-63. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+65. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) Universal Resource Locator  
    b) Uniform Resource Locator  
    c) Unique Resource Locator  
    d) None
 
-64. **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+66. **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) Unicast  
    B) Multicast  
    C) Broadcast  
    D) Anycast
 
-65. **Email service এর সাথে কোনটি সম্পৃক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+67. **Email service এর সাথে কোনটি সম্পৃক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) Telnet  
    B) SMTP  
    C) SSH  
    D) DHCP
 
-66. **কোনটি UDP protocol use করে?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+68. **কোনটি UDP protocol use করে?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) SMTP  
    B) HTTP  
    C) DNS  
    D) FTP
 
-67. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 449], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
+69. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 449], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
    A) HTTP  
    B) SMTP  
    C) DNS  
    D) Telnet
 
-68. **POP3 is a protocol for-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 478], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+70. **POP3 is a protocol for-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 478], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) Email Sending  
    B) Email Composing  
    C) Email Receiving  
    D) Email Storing
 
-69. **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 484]*  
+71. **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 484]*  
    A) WINS Server  
    B) WINS Power  
    C) DHCP Server  
    D) PDC
 
-70. **Which one is used in FTP protocol?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+72. **Which one is used in FTP protocol?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
    (a) IP  
    (b) TCP  
    (c) UDP  
    (d) SMTP
 
-71. **Which one is working IP-mapping from domain name?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+73. **Which one is working IP-mapping from domain name?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
    (a) HTTP  
    (b) SMTP  
    (c) DNS  
    (d) Telnet
 
-72. **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+74. **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    A) DHCP Server  
    B) Web Server  
    C) DNS Server  
    D) FTP Server
 
-73. **To cheek to see of the Web server you are trying to reach is available or is down, which command line utility should you use?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+75. **To cheek to see of the Web server you are trying to reach is available or is down, which command line utility should you use?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) PING  
    B) ICS  
    C) Telnet  
    D) None of these
 
-74. **Which of the following protocol used TCP and UDP ports?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+76. **Which of the following protocol used TCP and UDP ports?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) FTP  
    B) SMTP  
    C) Telnet  
    D) DNS
 
-75. **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+77. **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
    A) 1.1.1.1  
    B) 255.255.255.255  
    C) 127.0.0.0  
    D) 127.0.0.1
 
-76. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
+78. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
    A) Physical layer  
    B) Data Link Layer  
    C) Application layer  
    D) TCP layer
 
-77. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+79. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) 7  
    B) 5  
    C) 3  
    D) 4
 
-78. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+80. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) WWW  
    B) RSA  
    C) ftp  
    D) https
 
-79. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+81. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) telnet 192.168.1.1  
    B) ping 192.168.1.1  
    C) tracert 192.168.1.1  
    D) ftp 192.168.1.1
 
-80. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [ICB Assistant Programmer 2017 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
+82. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [ICB Assistant Programmer 2017 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
    A) SMTP  
    B) Telnet  
    C) FTP  
    D) DNS
 
-81. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
+83. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
    A) Web server  
    B) Database server  
    C) DNS server  
    D) Proxy Server
 
-82. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1034], [ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
+84. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1034], [ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
    A) Net flow  
    B) WCCP  
    C) IP SLA  
    D) SNMP
 
-83. **Email is a protocol of the following layer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+85. **Email is a protocol of the following layer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) Physical Layer  
    B) Datalink layer  
    C) Application Layer  
    D) TCP layer
 
-84. **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+86. **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) 1.1.1.1  
    B) 255.255.255.0  
    C) 127.0.0.0  
    D) 127.0.0.1
 
-85. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+87. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) WWW  
    B) RSA  
    C) https  
    D) ftp
 
-86. **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+88. **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) 7  
    B) 5  
    C) 3  
    D) 4
 
-87. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+89. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) Email Sending  
    B) Email Receiving  
    C) Email Composing  
    D) Email Storing
 
-88. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
+90. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
    A) Name server Records  
    B) Hostname-to-address records  
    C) Hostname Aliases  
    D) All of these
 
-89. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+91. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. 23  
    b. 22  
    c. 21  
    d. 25
 
-90. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+92. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. SNMP  
    b. SSH  
    c. DNS  
    d. RTP
 
-91. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+93. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Server  
    b. Workstation  
    c. Hub  
    d. Laptop
 
-92. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+94. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Simple Mail Transport protocol  
    b. Simple Mailer Transport protocol  
    c. Single Mail Transfer Protocol  
    d. None of These
 
-93. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+95. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Voice Over Internet Protocol  
    b. Voice Over Instant Protocol  
    c. Variable Optical Internet Protocol  
    d. None of these
 
-94. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+96. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) FTP  
    (b) SMTP  
    (c) HTTP  
    (d) SNMP
 
-95. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+97. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
    (a) Routing  
    (b) DNS resolution  
    (c) Caching  
    (d) ARP resolution
 
-## Networking Fundamentals & Terminology (90)
+## Networking Fundamentals & Terminology (80)
 
 ### Core Networking Concepts & Protocols (68)
 
@@ -1097,75 +1100,7 @@
    (c) VLAN tag can distinguish traffic  
    (d) Increases network management complexity
 
-### Off-topic / Misplaced Content (10)
-
-1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
-   (a) You cannot count ________ him to get the job done.  
-   (b) We must adapt ourselves ________ all circumstances.  
-   (c) No sooner had I seen the bird ________ it flew away.  
-   (d) He speaks ________ he were a scientist. (e) If I ________ you, I wouldn't risk it.
-
-2. **On a 2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road. [ একটি ২ কিমি রাস্তার পাশে সমান দূরত্বে মোট ২০১টি গাছ লাগানো হয়েছে। যদি ৫০ কিমি রাস্তার পাশে একই ধরণের গাছ লাগানো হয়, যেখানে দুটি গাছের মধ্যে দূরত্ব একই থাকে, কতটি গাছ লাগানো হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) 501  
-   (b) 1000  
-   (c) 5000  
-   (d) 5001
-
-3. **Which of the following ecosystem covers the largest area of the earth’s surface?[ পৃথিবীর সর্বাধিক এলাকা আচ্ছাদিত ইকোসিস্টেম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) Desert Ecosystem  
-   (b) Grassland Ecosystem  
-   (c) Mountain Ecosystem  
-   (d) Marine Ecosystem
-
-4. **What does Cross-validation mean in AI?[ AI-তে ক্রস-ভ্যালিডেশন (Cross-validation) বলতে কী বোঝায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) The process of training a model on a neural network  
-   (b) The process of training model on multiple datasets  
-   (c) The process of splitting data into training and testing sets  
-   (d) The technique for evaluating model performance using multiple subsets of data
-
-5. **What is the name of American built spacecraft landed in the lunar's southern polar region on February 22, 2024? [ ২২শে ফেব্রুয়ারি ২০২৪ সালে চাঁদের দক্ষিণ মেরু অঞ্চলে অবতরণকারী আমেরিকান মহাকাশযানটির নাম কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) Apollo-17  
-   (b) Odysseus  
-   (c) Chandrayaan-3  
-   (d) Luna-25
-
-6. **The Manager said, “Well, what can I do for you?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) The Manager asked what he could do for him.  
-   (b) The Manager wondered what he could do for him.  
-   (c) The Manager wanted to know what he could do for him.  
-   (d) The Manager said that he could do anything for him.
-
-7. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
-   (a) 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
-   (b) A Computer works with Hexa-Decimal number system  
-   (c) A 32-bit system can access 232 memory addresses  
-   (d) None of the above statements is false
-
-8. **Which one of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 929]*  
-   (a) Data mining is considered as a process of extracting data from large data sets  
-   (b) Data warehouse is the process of pooling all the relevant data together.  
-   (c) Data warehouse is created with the data generated by data mining for future use.  
-   (d) None of the above statements is false
-
-9. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
-   (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
-   (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
-   (c) Cache Memory is cheaper memory  
-   (d) All of the above statements are true
-
-10. **Answer the following questions (i–x)** *[compact it 522]*  
-   i. Which organization was created as a result of the language movement?  
-   ii. UNDP works in different countries and territories to eradicate poverty while protecting the planet. The headquarters of UNDP is located in which country?  
-   iii. On 17 November 2015, UNESCO declared International Day for Universal Access to Information. Which day is observed as International Information Day?  
-   iv. In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?  
-   v. What is the name of the first Bangladeshi film at the Oscars?  
-   vi. Which campaign works toward building an international consensus and sustained global movement of leaders and citizens to eliminate nuclear weapons?  
-   vii. American poet and activist Allen Ginsberg wrote a poem, inspired by the plight of the East Bengali refugees from the 1971 Bangladesh Liberation War. What is the name of the poem?  
-   viii. How many priority sector(s) fall under the Blue Economy for Bangladesh?  
-   ix. What is the hardest substance available on earth?  
-   x. As per the declaration of the government, Bangladesh will turn into ‘Smart Bangladesh’ by which year?
-
-## Network Devices & Configuration (56)
+## Network Devices & Configuration (57)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  
@@ -1269,69 +1204,75 @@
    (c) Repeater  
    (d) Gateway
 
-18. **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+18. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+   (a) Switch  
+   (b) Hub  
+   (c) Router  
+   (d) Modem
+
+19. **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    a) copy flash ftp  
    b) copy ftp flash  
    c) copy flash tftp  
    d) copy tftp flash
 
-19. **Which device converts digital to analog signal?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+20. **Which device converts digital to analog signal?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) Router  
    (b) Switch  
    (c) Modem  
    (d) Hub
 
-20. **নিচের কোনটি নেটওয়ার্ক ডিভাইস নয়? **Ans: Wi-Fi**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+21. **নিচের কোনটি নেটওয়ার্ক ডিভাইস নয়? **Ans: Wi-Fi**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-21. **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+22. **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) Network Interface Card  
    b) Network Interface Circuit  
    c) Network Internal Card  
    d) Network Input Card
 
-22. **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+23. **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Bridge  
    b) Switch  
    c) Router  
    d) Repeater
 
-23. **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+24. **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) With external access  
    b) Acting as a backup  
    c) Performing file handling  
    d) Accessing user permissions
 
-24. **A single switch port is considered as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
+25. **A single switch port is considered as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
    (a) A separate unicast domain  
    (b) A separate broadcast domain  
    (c) A separate multicast domain  
    (d) A separate collision domain
 
-25. **An Ethernet LAN using the OSPF protocol with five attached routers can be called a _______ network.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
+26. **An Ethernet LAN using the OSPF protocol with five attached routers can be called a _______ network.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
    (a) Point-to-point  
    (b) Stub  
    (c) Transient  
    (d) Virtual
 
-26. **Which of the following statements is FALSE regarding a bridge?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+27. **Which of the following statements is FALSE regarding a bridge?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. Bridge is a layer 3 device  
    b. Bridge reduces collision domain  
    c. Bridge is used to connect two or more LAN segments  
    d. Bridge reduces broadcast domain
 
-27. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+28. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Hub  
    b. Modem  
    c. Switch  
    d. Gateway
 
-28. **Which layer 1 devices can be used to enlarge the area covered by a single LAN segment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
+29. **Which layer 1 devices can be used to enlarge the area covered by a single LAN segment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
    a. Switch only  
    b. RF45 connector only  
    c. Switch and Hub  
    d. Hub and Repeater
 
-29. **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+30. **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) measuring voltage  
    b) Test serial and parallel port  
    c) Check series connectivity  
@@ -1354,25 +1295,25 @@
    c) ‘0’, ‘c+6’  
    d) ‘0’, ‘f’
 
-30. **Which information is wrong for Switch?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+31. **Which information is wrong for Switch?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) Stores MAC address table  
    b) Operates of Data Link Layer  
    c) Forward the packet to intendent computer  
    d) Has no memory
 
-31. **Which of the following statements about connecting device between LANs is accurate?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+32. **Which of the following statements about connecting device between LANs is accurate?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    a) Gateway converts the protocols of the first to third layers of the OSI basic reference model  
    b) Bridge relays frames based on IP address  
    c) Repeater extends transmission distance by amplifying the signal between segments of the same type  
    d) Router relays frames based on MAC address
 
-32. **The BNC connector is a miniature quick connect/disconnect connector that is used for ________ cable.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+33. **The BNC connector is a miniature quick connect/disconnect connector that is used for ________ cable.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    a) Ribbon Electric  
    b) Shielded/Twisted Pair  
    c) Coaxial  
    d) Fibre Optics
 
-33. **A system connects a server, two clients and a printer via LAN as shown in the figure below. This system provides access to the data stored in the server from the printer based on the commands issued by a client. If the availability of the server, each of the client and the printer is a, b and c, respectively, what is the availability of the system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
+34. **A system connects a server, two clients and a printer via LAN as shown in the figure below. This system provides access to the data stored in the server from the printer based on the commands issued by a client. If the availability of the server, each of the client and the printer is a, b and c, respectively, what is the availability of the system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
    entire system? Note that only one of the two clients need to be in operation and the availability of the LAN is 1.
    ```
    +--------+
@@ -1390,145 +1331,145 @@
    c) a(1-b)^2c  
    d) a(1-(1-b)^2)c
 
-34. **What device separates a single network into two segments but lets the two segments appear as one to higher protocols?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+35. **What device separates a single network into two segments but lets the two segments appear as one to higher protocols?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) Switch  
    B) Bridge  
    C) Gateway  
    D) Router
 
-35. **সাধারণত Star topology LAN এর central controller কে কি বলা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+36. **সাধারণত Star topology LAN এর central controller কে কি বলা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) Node  
    B) Hub  
    C) Router  
    D) Modem
 
-36. **Bridge is a ________ device.** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+37. **Bridge is a ________ device.** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Layer-2  
    (b) Layer-3  
    (c) Layer-1  
    (d) Layer-2 and Layer-3
 
-37. **Device which converts digital signals into sound and sound from telephone handset into digital signals is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+38. **Device which converts digital signals into sound and sound from telephone handset into digital signals is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) digital coupler  
    B) analogue coupler  
    C) acoustic coupler  
    D) terminal coupler
 
-38. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
+39. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
    A) analogue modem  
    B) digital modem  
    C) analogue interface  
    D) interface
 
-39. **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 448]*  
+40. **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 448]*  
    A) Hub  
    B) Router  
    C) Switch  
    D) RJ45
 
-40. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+41. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) 1  
    B) 2  
    C) 3  
    D) Multiple
 
-41. **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+42. **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) signal changer  
    B) multiplexer  
    C) de-multiplexer  
    D) digital transmitter
 
-42. **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
+43. **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
    A) Network  
    B) Client  
    C) supercomputer  
    D) Host
 
-43. **In data communication which device converts digital data to analog signal?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+44. **In data communication which device converts digital data to analog signal?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) Router  
    (b) Modem  
    (c) Switch  
    (d) HUB
 
-44. **Which of the following devices can be used to break-up a broadcast domain?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+45. **Which of the following devices can be used to break-up a broadcast domain?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. Unmanaged switch  
    b. Router  
    c. DHCP Server  
    d. Bridge
 
-45. **A media converter is also known as a-** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+46. **A media converter is also known as a-** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. transceiver  
    b. hub  
    c. modem  
    d. repeater
 
-46. **Which of the following commands can be used to find the MAC address of a connecting router?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+47. **Which of the following commands can be used to find the MAC address of a connecting router?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. arp  
    b. tracer oute  
    c. ping  
    d. ping sweep
 
-47. **Which of the following commands would MOST likely be used to list the status of all established TCP connections on port 80?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+48. **Which of the following commands would MOST likely be used to list the status of all established TCP connections on port 80?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. netstat-p tcp  
    b. netstat-aupn  
    c. netstat-1  
    d. netstat-p top
 
-48. **A new LAN switch is installed with on fiber ports. Which of the following would a technician need on the new switch to allow compatibility to the existing fiber network?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+49. **A new LAN switch is installed with on fiber ports. Which of the following would a technician need on the new switch to allow compatibility to the existing fiber network?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Router  
    b. Repeater  
    c. Media converter  
    d. Hub
 
-49. **The task of replacing hubs with switches reduces retransmissions by increasing which of the following?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+50. **The task of replacing hubs with switches reduces retransmissions by increasing which of the following?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. Frequency domains  
    b. Broadcast domains  
    c. Domain kiting  
    d. Collision domains
 
-50. **Which of the following network components would be used to create VLANs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+51. **Which of the following network components would be used to create VLANs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Routers  
    b. Gateways  
    c. Switches  
    d. Bridges
 
-51. **Which of the following cables is used to connect multiple layer 2 switches?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+52. **Which of the following cables is used to connect multiple layer 2 switches?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Loopback  
    b. Crossover  
    c. Serial  
    d. Rollover
 
-52. **Which of the following devices will segment a network and help cut down on network congestion?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+53. **Which of the following devices will segment a network and help cut down on network congestion?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. Switch  
    b. Repeater  
    c. Gateway  
    d. Hub
 
-53. **Which of the following devices uses the IEEE 1394 standard?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+54. **Which of the following devices uses the IEEE 1394 standard?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. FireWire  
    b. USB 2.0  
    c. ISCSI  
    d. Parallel
 
-54. **Which of the following devices is used to extend the signal strength on network segment?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+55. **Which of the following devices is used to extend the signal strength on network segment?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. Repeater  
    b. NIC  
    c. Transceiver  
    d. Modem
 
-55. **Which of the following will list the destination MAC addresses?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+56. **Which of the following will list the destination MAC addresses?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. arp  
    b. ping  
    c. dig  
    d. nbtstat
 
-56. **Which device operates at the network layer and is used to connect different networks?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 830]*  
+57. **Which device operates at the network layer and is used to connect different networks?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 830]*  
    (a) Hub  
    (b) Switch  
    (c) Router  
    (d) Repeater
 
-## Subnetting & IP Addressing (53)
+## Subnetting & IP Addressing (55)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 14  
@@ -1626,91 +1567,103 @@
    (c) Assigned only by local routers  
    (d) Unique and globally routable on the Internet
 
-17. **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+17. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
+   (a) You are given the network  
+   128. 0.0.0/16. You need to create 492 subnets.  
+   (i) Calculate the number of hosts per subnet.  
+   (ii) Determine the subnet mask.
+
+18. **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    a) 255.255.255.0  
    b) 255.255.255.128  
    c) 255.255.255.192  
    d) 255.255.254.0
 
-18. **What is IP class and number of sub-networks if the subnet mask is 255.224.0.0?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+19. **What is IP class and number of sub-networks if the subnet mask is 255.224.0.0?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
    (A) Class A, 3  
    (B) Class A, 8  
    (C) Class B, 3  
    (D) Class B, 32
 
-19. **Which of the following cannot be used as a public IP address?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
+20. **What is the class and subnet mask if the subnet mask is 255.224.0.0? [ সাবনেট মাস্ক 255.224.0.0 হলে এর ক্লাস এবং মাস্ক বিট কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) Class A, 8  
+   (B) Class A, 3  
+   (C) Class B, 3  
+   (D) Class B, 32
+
+21. **Which of the following cannot be used as a public IP address?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
    a. 17.0.0.1  
    b. 168.172.19.34  
    c. 172.15.29.63  
    d. 192.168.13.18
 
-20. **How many address is there 200.10.10.10/20** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
+22. **How many address is there 200.10.10.10/20** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) 4096  
    (b) 1024  
    (c) 2048  
    (d) 1022
 
-21. **Which is suitable subnet mask for 200 host?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+23. **Which is suitable subnet mask for 200 host?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) 255.255.0.200  
    (b) 255.255.255.0  
    (c) 255.0.0.0  
    (d) 255.255.200.0
 
-22. **Which one is Private IP address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+24. **Which one is Private IP address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) 192.168.10.10  
    (b) 11.15.10.10  
    (c) 1.1.1.1  
    (d) 172.16.5.3
 
-23. **What is the maximum number of IP addresses that can be assigned to be the host on a local subnet that uses the 255.255.255.224 subnet mask?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+25. **What is the maximum number of IP addresses that can be assigned to be the host on a local subnet that uses the 255.255.255.224 subnet mask?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) 16  
    b) 32  
    b) 31  
    d) 30
 
-24. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+26. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (ক) 12.0.0.1  
    (খ) 168.172.19.39  
    (গ) 172.15.14.36  
    (ঘ) 192.168.24.43
 
-25. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+27. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) /20  
    (খ) /24  
    (গ) /23  
    (ঘ) /21
 
-26. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+28. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (a) 12.0.0.1  
    (b) 168.172.19.39  
    (c) 172.15.14.36  
    (d) 192.168.24.43
 
-27. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+29. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) 178.0.0.0  
    b) 178.112.0.0  
    c) 255.0.0.0  
    d) 255.255.0.0
 
-28. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+30. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    a) 255.255.255.0  
    b) 127.0.0.1  
    c) 255.0.0.0  
    d) 127.127.127.0
 
-29. **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
+31. **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
    (a) 16,382  
    (b) 8,190  
    (c) 4,094  
    (d) 2,046
 
-30. **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+32. **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. 3FFE::1:200:F8FF:FE75:50DF  
    b. 10.25.26.24  
    c. ABCD::100::F8FF:FE75:50DF  
    d. 13.15.17.19
 
-31. **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+33. **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    A. Gateway(config)# ip route 0.0.0.0 0.0.0.0 10.20.30.2  
    B. Gateway(config)# router rip  
    C. Gateway(config)# network 10.20.30.0  
@@ -1720,7 +1673,7 @@
    c. A, B and D  
    d. A and D
 
-32. **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+34. **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    | Prefix | Output Interface |  
    |---|---|  
    | 131.16.0.0/12 | 3 |  
@@ -1733,127 +1686,127 @@
    c. 3  
    d. 5
 
-33. **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+35. **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    a. 172.16.5.14 and 172.16.5.17  
    b. 172.16.5.17 and 172.16.5.29  
    c. 172.16.5.29 and 172.16.5.33  
    d. 172.16.5.33 and 172.16.5.4
 
-34. **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*  
+36. **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*  
    a) 2^{32}  
    b) 2^{64}  
    c) 4^{32}  
    d) 4^{64}
 
-35. **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
+37. **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
    A) 24  
    B) 32  
    C) 64  
    D) 128
 
-36. **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+38. **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 192.169.10.10  
    B) 11.5.10.10  
    C) 1.1.1.1  
    D) 172.16.5.3
 
-37. **A Class C IP address uses ___ bits for the network part.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+39. **A Class C IP address uses ___ bits for the network part.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    (a) 8  
    (b) 16  
    (c) 24  
    (d) 30
 
-38. **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
+40. **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
    a) 62  
    b) 30  
    c) 14  
    d) 6
 
-39. **How many IP addresses can be assigned using the IPv4 technique?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+41. **How many IP addresses can be assigned using the IPv4 technique?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) $2^{32}$  
    (b) $2^{64}$  
    (c) $4^{32}$  
    (d) $4^{64}$
 
-40. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+42. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
    A) 255.255.255.0  
    B) 255.255.255.192  
    C) 255.255.255.240  
    D) 255.255.255.78
 
-41. **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+43. **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) Class A  
    (b) Class B  
    (c) Class C  
    (d) Class D
 
-42. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
+44. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
    A) Class A  
    B) Class B  
    C) Class C  
    D) Class D
 
-43. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
+45. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
    A) 1.1.1.1  
    B) 255.255.255.255  
    C) 127.0.0.0  
    D) 127.0.0.1
 
-44. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask use should be-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486]*  
+46. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask use should be-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486]*  
    A) 255.255.255.0  
    B) 255.255.255.192  
    C) 255.255.255.78  
    D) 255.255.255.240
 
-45. **To divide a class C network into a maximum of 14 subnets- each capable of having up to 14 hosts. The subnet mask used should be ____** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
+47. **To divide a class C network into a maximum of 14 subnets- each capable of having up to 14 hosts. The subnet mask used should be ____** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
    A) 255.255.255.240  
    B) 255.255.255.192  
    C) 255.255.255.78  
    D) 255.255.255.0
 
-46. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+48. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. 14  
    b. 15  
    c. 16  
    d. 30
 
-47. **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+49. **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 255.255.255.192  
    b. 255.255.255.248  
    c. 255.255.255.224  
    d. 255.255.255.240
 
-48. **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+50. **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 7 subnets, 30 hosts each  
    b. 8 subnets, 8190 hosts each  
    c. 8 subnets, 2046 hosts each  
    d. 7 subnets, 2046 hosts each
 
-49. **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+51. **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 172.16.36.0  
    b. 172.16.48.0  
    c. 172.16.64.0  
    d. 172.16.0.0
 
-50. **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+52. **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Class A  
    b. Class B  
    c. Class C  
    d. Class D
 
-51. **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+53. **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Request another class C IP scope from the ISP  
    b. Switch to static IP addressing  
    c. Change the subnet mask to 255.255.254.0  
    d. Add a router to connect both networks
 
-52. **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+54. **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. 255.255.240.0  
    b. 255.255.255.128  
    c. 255.255.255.0  
    d. 255.255.255.240
 
-53. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+55. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) 1024  
    (b) 4096  
    (c) 2048  
@@ -2047,7 +2000,7 @@
    (c) End-to-end communication  
    (d) Data encryption
 
-## Wireless & Mobile Communication (27)
+## Wireless & Mobile Communication (29)
 
 1. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) MSK  
@@ -2079,135 +2032,306 @@
    (c) 30 miles  
    (d) 300 miles
 
-6. **LTE এর পূর্ণ নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+6. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+   (a) 30 feet  
+   (b) 30 yards  
+   (c) 30 miles  
+   (d) 300 miles
+
+7. **LTE এর পূর্ণ নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: Long Term Evolution
 
-7. **নিচের networking technology গুলোর মধ্যে কোনটি সাধারণত সবচেয়ে কম দূরত্বে (বা সবচেয়ে কাছাকাছি) তথ্য প্রেরণের জন্য ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
+8. **নিচের networking technology গুলোর মধ্যে কোনটি সাধারণত সবচেয়ে কম দূরত্বে (বা সবচেয়ে কাছাকাছি) তথ্য প্রেরণের জন্য ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
    a) Wimax  
    b) GSM  
    c) WiFi  
    d) Bluetooth
 
-8. **VSAT বলতে বুঝায়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+9. **VSAT বলতে বুঝায়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) Virtual Small Aperture Satellite  
    (খ) Very Small Aperture Terminal  
    (গ) Very Small Application Terminal  
    (ঘ) Vertical Satellite  
    **Ans: খ**
 
-9. **An Access point operates in which layer of OSI model?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
+10. **An Access point operates in which layer of OSI model?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
    (a) Data link Layer  
    (b) Presentation layer  
    (c) Physical layer  
    (d) Transport layer
 
-10. **Which one of the following is false with respect to 4G and 5G cellular network?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
+11. **Which one of the following is false with respect to 4G and 5G cellular network?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
    (a) 5G supports faster bandwidth compared to 4G.  
    (b) Latency in 4G networks is much higher than 5G network.  
    (c) 4G uses a narrow slice of the available spectrum from 600 MHz to 2.5 GHz  
    (d) There will be data session handoff feature in 5G network which is not available in 4G network
 
-11. **What is the maximum data rate in IEEE 802.11n?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
+12. **What is the maximum data rate in IEEE 802.11n?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
    (a) 300 Mbps  
    (b) 600 Mbps  
    (c) 1 Gbps  
    (d) 832 Mbps
 
-12. **বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+13. **বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 7 May  
    B. 14 May  
    C. 17 May  
    D. 21 May
 
-13. **GPRS এর পূর্ণরূপ কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+14. **GPRS এর পূর্ণরূপ কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) General Packet Ratio Server  
    b) General Purpose Reduction Service  
    c) General Packet Radio Service  
    d) General Purpose Radio Server
 
-14. **কোনটা ওয়্যারলেস নেটওয়ার্ক হটস্পট?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+15. **কোনটা ওয়্যারলেস নেটওয়ার্ক হটস্পট?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Wi-Fi Hotspot  
    b) Ethernet Hotspot  
    c) Fiber Hotspot  
    d) None
 
-15. **Bluetooth কোন ধরনের device?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+16. **Bluetooth কোন ধরনের device?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) WAN  
    b) PAN  
    c) LAN  
    d) MAN
 
-16. **Wi-fi কোন ধরনের নেটওয়ার্ক?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+17. **Wi-fi কোন ধরনের নেটওয়ার্ক?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Wifi LAN  
    b) Wireless PAN  
    c) Wifi MAN  
    d) Wifi WAN
 
-17. **Wi-Fi for?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+18. **Wi-Fi for?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Wireless MAN  
    b) Wireless PAN  
    c) Wireless LAN  
    d) all of these
 
-18. **Group sms is ________** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+19. **Group sms is ________** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Unicast  
    b) Multicast  
    c) Telecast  
    d) Broadcast
 
-19. **Which of the following modulation is used in data communication?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+20. **Which of the following modulation is used in data communication?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Pulse Modulation  
    b) Amplitude Modulation  
    c) Phase Modulation  
    d) Frequency Modulation
 
-20. **When an ongoing call or data session can communicate with two base stations at the same time, the phenomenon is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+21. **When an ongoing call or data session can communicate with two base stations at the same time, the phenomenon is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    a) Soft Roaming  
    b) Hard Roaming  
    c) Soft Handoff  
    d) Hard Handoff
 
-21. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+22. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Wi-Fi Star Network Systems  
    b) Wi-Fi Bus Network Systems  
    c) Wi-Fi Mesh Network Systems  
    d) Wi-Fi Ring Network Systems
 
-22. **LTE means -** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+23. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+   A) Uses electromagnetic signal  
+   B) Uses laser beam  
+   C) Uses optical signal  
+   D) Uses infrared
+
+24. **LTE means -** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Long Term Evaluation  
    (b) Long Time Evaluation  
    (c) Long Term Evolution  
    (d) Long Terminal Evolution
 
-23. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+25. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) Special Security System  
    B) Cable connected internet system  
    C) Wireless internet system  
    D) A program
 
-24. **A frequency range 1\text{ GHz to }30\text{ GHz} is referred to as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+26. **A frequency range 1\text{ GHz to }30\text{ GHz} is referred to as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Medium wave  
    b. Micro wave  
    c. Long wave  
    d. None
 
-25. **Which of the following wireless networks is configured without an access point?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+27. **Which of the following wireless networks is configured without an access point?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Ad-hoc  
    b. Multiport repeating  
    c. Local  
    d. Extended
 
-26. **A small office home office (SOHO) wireless user reports their new laptop is 802.11h and 802.11g capable but with not wirelessly connect faster than 11mbps. Which of the following is the cause of the problem?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+28. **A small office home office (SOHO) wireless user reports their new laptop is 802.11h and 802.11g capable but with not wirelessly connect faster than 11mbps. Which of the following is the cause of the problem?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. The laptop wireless card is running on a different frequency  
    b. The wireless router needs a firmware update  
    c. The wireless router is 802.11b only  
    d. The Wireless router is defective
 
-27. **What medium is used to communicate by mobile phones?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+29. **What medium is used to communicate by mobile phones?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Optical device  
    b. Laser device  
    c. LED source  
    d. Radio waves
+
+## Multiplexing & Data Rate (27)
+
+1. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) 27.2 kbps  
+   (b) 56.0 kbps  
+   (c) 64.0 kbps  
+   (d) 128.0 kbps
+
+2. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) 3 Mbps  
+   (b) 12 Mbps  
+   (c) 15 Mbps  
+   (d) 30 Mbps
+
+3. **What is the definition of "Throughput" in networking?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
+   (a) The theoretical maximum speed of the medium  
+   (b) The actual amount of data successfully transferred over a period  
+   (c) The time it takes for a packet to travel to the destination  
+   (d) The number of errors on the line
+
+4. **A signal has a frequency range of 300 Hz to 3400 Hz. A Pulse Code Modulation (PCM) system is used to digitize the signal. The maximum quantization error is \\pm\\Delta/2 = \\pm 1\\% full scale, and the signal voltage ranges from -1 V to +1 V. Determine the number of bits per sample (n) and the bit rate of the PCM system.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 237]]*
+
+5. **Which one below is the most bandwidth efficient digital modulation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+   (a) BPSK  
+   (b) QPSK  
+   (c) FSK  
+   (d) 16 QAM
+
+6. **The main disadvantage of TDM over FDM is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) Higher BW requirement  
+   (b) Noise immunity  
+   (c) Complex Synchronization  
+   (d) Limited frequency usage
+
+7. **Channel capacity (in kbps) of band limited Gaussian Channel (SNR = 15 bandwidth = 16 kHz) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) 32  
+   (b) 64  
+   (c) 18  
+   (d) 128
+
+8. **If the and modulating signal frequencies are 1 MHz and 10 kHz respectively, what is the required bandwidth for Amplitude modulated signal?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) 5 kHz  
+   (b) 10 kHz  
+   (c) 20 kHz  
+   (d) 2 MHz
+
+9. **A communication channel has a signal power of P_s = 50\\text\{ mW\} and a noise power of P_n = 5\\text\{ mW\}** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 85]]*  
+   a) Find the Signal-to-Noise Ratio (SNR) in linear form and decibels  
+   (dB) .  
+   b) If the bandwidth of the channel is B=3 MHz, calculate the channel capacity using Shannon's formula.
+
+10. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)], [nipu bhai mcq 752]*  
+   a) 64 Kbps  
+   b) 32 Mbps  
+   c) 32 Kbps  
+   d) 64 MbpS
+
+11. **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+   a) 25600 bps  
+   b) 25800 bps  
+   c) 4000 bps  
+   d) 10000 bps
+
+12. **What is the propagation time for a 2.5-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4 \times 10^8\text{ m/s}.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
+   (a) 50ms  
+   (b) 0.020ms  
+   (c) 100ms  
+   (d) 0.040ms
+
+13. **What is the maximum data rate of a channel with a bandwidth of 200 KHz if we use four levels of digital signaling?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+   (a) 400 Kbps  
+   (b) 800 Kbps  
+   (c) 1000 Kbps  
+   (d) 1200 Kbps
+
+14. **Suppose we want to download text documents at the rate of 100 pages per second. Assume that a page consists of an average of 24 lines with 80 characters in each line. What is the required bit rate of the channel?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+   a. 182 kbps  
+   b. 512 kbps  
+   c. 1.248 Mbps  
+   d. 1.536 Mbps
+
+15. **Consider a 50 Mbps satellite channel with a 500 milliseconds round top propagation delay. If the sender wants to transmit 1000 bit frames, how much time will it take for the receiver to receive the frame?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+   a. 250 milliseconds  
+   b. 20 milliseconds  
+   c. 520 milliseconds  
+   d. 270 milliseconds
+
+16. **Minimum SNR PC a pulg?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+   a) Higher Channel Bandwidth  
+   b) Lower Signal Power  
+   c) Higher Signal Power  
+   d) None
+
+17. **A number of signal can be carried simultaneously if each signal is modulated that a different carried frequency called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+   a) TDM  
+   b) FDM  
+   c) Frequency modulation  
+   d) Pulse modulation
+
+18. **The human voice normally contains frequencies from 0 to 4000Hz. If bits per sample?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 8000 samples/second  
+   b) 8000kbps  
+   c) 64kbps  
+   d) 64 samples/second
+
+19. **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 5 kHz between the channels to prevent interference?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 500 kHz  
+   b) 520 kHz  
+   c) 540 kHz  
+   d) 525 kHz
+
+20. **Assume we need to download text documents at the rate of 100 pages per sec. Each page contains an average of 24 lines with 80 characters in each line. If we assume that one character requires 8 bit, what is the required bit rate of the channel?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 1.92 Mbps  
+   b) 1.636Mbps  
+   c) 1.82 Mbps  
+   d) 1.56Mbps
+
+21. **Consider an extremely noisy channel in which the value of the signal-to-noise ratio is almost zero. For this channel, is the bandwidth is B then what is the channel capacity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+   a) 0.137B  
+   b) 0  
+   c) 0.137  
+   d) Infinity
+
+22. **A complex bandpass signal has a bandwidth of 300kHz. What is the minimum sampling rate for this signal?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 600,000 samples per second  
+   b) 600,00 samples per second  
+   c) 600kHz  
+   d) None of the above
+
+23. **Which multiplexing technique transmits digital signals?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) WDM  
+   (b) FDM  
+   (c) TDM  
+   (d) All of the above
+
+24. **The bandwidth of a channel is 1MHz. The SNR for this channel is 63. What is the bit rate?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) 4 Mbps  
+   (b) 6 Mbps  
+   (c) 8 Mbps  
+   (d) 10 Mbps
+
+25. **Maximum speed of voice band is ---** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+   A) 6900 bps  
+   B) 6900 kbps  
+   C) 9600 bps  
+   D) 9600 kbps
+
+26. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 827]*  
+   (a) 96  
+   (b) 86.4  
+   (c) 115.2  
+   (d) 120
+
+27. **____ combines multiple signals over a single medium by assigning different time slots.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+   (a) FDM  
+   (b) TDM  
+   (c) WDM  
+   (d) SDM
 
 ## Physical Layer & Transmission Media (25)
 
@@ -2356,151 +2480,120 @@
    (c) Coaxial Cable  
    (d) Infrared
 
-## Multiplexing & Data Rate (24)
+## IPv6 Addressing (20)
 
-1. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
-   (a) 27.2 kbps  
-   (b) 56.0 kbps  
-   (c) 64.0 kbps  
-   (d) 128.0 kbps
+1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) Global Unicast (2000::/3)  
+   (b) Unique Local (FC00::/7)  
+   (c) Link-Local (FE80::/10)  
+   (d) Multicast (FF00::/8)
 
-2. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
-   (a) 3 Mbps  
-   (b) 12 Mbps  
-   (c) 15 Mbps  
-   (d) 30 Mbps
+2. **Which of the following statements regarding IPv6 is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+   (a) IPv6 uses 32-bit addresses.  
+   (b) IPv6 includes a checksum field in the header.  
+   (c) IPv6 supports auto configuration and has a larger address space.  
+   (d) IPv6 does not support multicast communication.
 
-3. **What is the definition of "Throughput" in networking?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
-   (a) The theoretical maximum speed of the medium  
-   (b) The actual amount of data successfully transferred over a period  
-   (c) The time it takes for a packet to travel to the destination  
-   (d) The number of errors on the line
+3. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) 128 bits  
+   (b) 4 bits  
+   (c) 32 bits  
+   (d) None of the above
 
-4. **Which one below is the most bandwidth efficient digital modulation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
-   (a) BPSK  
-   (b) QPSK  
-   (c) FSK  
-   (d) 16 QAM
+4. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   a) 32 bits  
+   b) 128 bits  
+   c) 64 bits  
+   d) 132 bits
 
-5. **The main disadvantage of TDM over FDM is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
-   (a) Higher BW requirement  
-   (b) Noise immunity  
-   (c) Complex Synchronization  
-   (d) Limited frequency usage
+5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+   (A) unicast addressing  
+   (B) multicast addressing  
+   (C) broadcast addressing  
+   (D) anycast addressing
 
-6. **Channel capacity (in kbps) of band limited Gaussian Channel (SNR = 15 bandwidth = 16 kHz) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
-   (a) 32  
-   (b) 64  
-   (c) 18  
+6. **IPv6 does not support which of the following addressing mode? [ IPv6 নিচের কোন অ্যাড্রেসিং মোড সমর্থন করে না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) unicast addressing  
+   (B) multicast addressing  
+   (C) broadcast addressing  
+   (D) anycast addressing
+
+7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
+   **Ans:** 128 bit
+
+8. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+
+9. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+   (a) Tunneling  
+   (b) hashing  
+   (c) NAT  
+   (d) Trasversing
+
+10. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+   (a) 128  
+   (b) 32  
+   (c) 12  
+   (d) 48
+
+11. **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+   (ক) 32 bits  
+   (খ) 128 bits  
+   (গ) 64 bits  
+   (ঘ) 132 bis
+
+12. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+   a) 32  
+   b) 64  
+   c)128  
+   d) 156
+
+13. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+   (a) 32 bytes long  
+   (b) 40 bytes long  
+   (c) 64 bits long  
+   (d) 128-bit long
+
+14. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
+   A) 24  
+   B) 32  
+   C) 64  
+   D) 128
+
+15. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+   A) 32 bits  
+   B) 128 bits  
+   C) 64 bits  
+   D) 256 bits
+
+16. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   (a) 24  
+   (b) 32  
+   (c) 64  
    (d) 128
 
-7. **If the and modulating signal frequencies are 1 MHz and 10 kHz respectively, what is the required bandwidth for Amplitude modulated signal?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
-   (a) 5 kHz  
-   (b) 10 kHz  
-   (c) 20 kHz  
-   (d) 2 MHz
+17. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   (a) 32  
+   (b) 64  
+   (c) 128  
+   (d) 156
 
-8. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)], [nipu bhai mcq 752]*  
-   a) 64 Kbps  
-   b) 32 Mbps  
-   c) 32 Kbps  
-   d) 64 MbpS
+18. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+   (a) 32-bits  
+   (b) 128-byts  
+   (c) 64-bits  
+   (d) 128-bits
 
-9. **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
-   a) 25600 bps  
-   b) 25800 bps  
-   c) 4000 bps  
-   d) 10000 bps
+19. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+   A) longer address  
+   B) Classification of traffic  
+   C) More real IP addresses  
+   D) Jumbo Payload
 
-10. **What is the propagation time for a 2.5-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4 \times 10^8\text{ m/s}.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
-   (a) 50ms  
-   (b) 0.020ms  
-   (c) 100ms  
-   (d) 0.040ms
-
-11. **What is the maximum data rate of a channel with a bandwidth of 200 KHz if we use four levels of digital signaling?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
-   (a) 400 Kbps  
-   (b) 800 Kbps  
-   (c) 1000 Kbps  
-   (d) 1200 Kbps
-
-12. **Suppose we want to download text documents at the rate of 100 pages per second. Assume that a page consists of an average of 24 lines with 80 characters in each line. What is the required bit rate of the channel?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
-   a. 182 kbps  
-   b. 512 kbps  
-   c. 1.248 Mbps  
-   d. 1.536 Mbps
-
-13. **Consider a 50 Mbps satellite channel with a 500 milliseconds round top propagation delay. If the sender wants to transmit 1000 bit frames, how much time will it take for the receiver to receive the frame?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
-   a. 250 milliseconds  
-   b. 20 milliseconds  
-   c. 520 milliseconds  
-   d. 270 milliseconds
-
-14. **A number of signal can be carried simultaneously if each signal is modulated that a different carried frequency called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
-   a) TDM  
-   b) FDM  
-   c) Frequency modulation  
-   d) Pulse modulation
-
-15. **The human voice normally contains frequencies from 0 to 4000Hz. If bits per sample?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 8000 samples/second  
-   b) 8000kbps  
-   c) 64kbps  
-   d) 64 samples/second
-
-16. **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 5 kHz between the channels to prevent interference?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 500 kHz  
-   b) 520 kHz  
-   c) 540 kHz  
-   d) 525 kHz
-
-17. **Assume we need to download text documents at the rate of 100 pages per sec. Each page contains an average of 24 lines with 80 characters in each line. If we assume that one character requires 8 bit, what is the required bit rate of the channel?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 1.92 Mbps  
-   b) 1.636Mbps  
-   c) 1.82 Mbps  
-   d) 1.56Mbps
-
-18. **Consider an extremely noisy channel in which the value of the signal-to-noise ratio is almost zero. For this channel, is the bandwidth is B then what is the channel capacity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
-   a) 0.137B  
-   b) 0  
-   c) 0.137  
-   d) Infinity
-
-19. **A complex bandpass signal has a bandwidth of 300kHz. What is the minimum sampling rate for this signal?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 600,000 samples per second  
-   b) 600,00 samples per second  
-   c) 600kHz  
-   d) None of the above
-
-20. **Which multiplexing technique transmits digital signals?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) WDM  
-   (b) FDM  
-   (c) TDM  
-   (d) All of the above
-
-21. **The bandwidth of a channel is 1MHz. The SNR for this channel is 63. What is the bit rate?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) 4 Mbps  
-   (b) 6 Mbps  
-   (c) 8 Mbps  
-   (d) 10 Mbps
-
-22. **Maximum speed of voice band is ---** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
-   A) 6900 bps  
-   B) 6900 kbps  
-   C) 9600 bps  
-   D) 9600 kbps
-
-23. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 827]*  
-   (a) 96  
-   (b) 86.4  
-   (c) 115.2  
-   (d) 120
-
-24. **____ combines multiple signals over a single medium by assigning different time slots.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
-   (a) FDM  
-   (b) TDM  
-   (c) WDM  
-   (d) SDM
+20. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. 128  
+   b. 32  
+   c. 64  
+   d. 256
 
 ## Data Transmission & Modes (19)
 
@@ -2734,116 +2827,7 @@
    c. BGP  
    d. EIGRP
 
-## IPv6 Addressing (19)
-
-1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
-   (a) Global Unicast (2000::/3)  
-   (b) Unique Local (FC00::/7)  
-   (c) Link-Local (FE80::/10)  
-   (d) Multicast (FF00::/8)
-
-2. **Which of the following statements regarding IPv6 is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
-   (a) IPv6 uses 32-bit addresses.  
-   (b) IPv6 includes a checksum field in the header.  
-   (c) IPv6 supports auto configuration and has a larger address space.  
-   (d) IPv6 does not support multicast communication.
-
-3. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
-   (a) 128 bits  
-   (b) 4 bits  
-   (c) 32 bits  
-   (d) None of the above
-
-4. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   a) 32 bits  
-   b) 128 bits  
-   c) 64 bits  
-   d) 132 bits
-
-5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
-   (A) unicast addressing  
-   (B) multicast addressing  
-   (C) broadcast addressing  
-   (D) anycast addressing
-
-6. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
-   **Ans:** 128 bit
-
-7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
-
-8. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
-   (a) Tunneling  
-   (b) hashing  
-   (c) NAT  
-   (d) Trasversing
-
-9. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
-   (a) 128  
-   (b) 32  
-   (c) 12  
-   (d) 48
-
-10. **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
-   (ক) 32 bits  
-   (খ) 128 bits  
-   (গ) 64 bits  
-   (ঘ) 132 bis
-
-11. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
-   a) 32  
-   b) 64  
-   c)128  
-   d) 156
-
-12. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
-   (a) 32 bytes long  
-   (b) 40 bytes long  
-   (c) 64 bits long  
-   (d) 128-bit long
-
-13. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
-   A) 24  
-   B) 32  
-   C) 64  
-   D) 128
-
-14. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
-   A) 32 bits  
-   B) 128 bits  
-   C) 64 bits  
-   D) 256 bits
-
-15. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
-   (a) 24  
-   (b) 32  
-   (c) 64  
-   (d) 128
-
-16. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   (a) 32  
-   (b) 64  
-   (c) 128  
-   (d) 156
-
-17. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
-   (a) 32-bits  
-   (b) 128-byts  
-   (c) 64-bits  
-   (d) 128-bits
-
-18. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
-   A) longer address  
-   B) Classification of traffic  
-   C) More real IP addresses  
-   D) Jumbo Payload
-
-19. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. 128  
-   b. 32  
-   c. 64  
-   d. 256
-
-## Error Detection & Correction (5)
+## Error Detection & Correction (6)
 
 1. **Which of the following is an error-detection method where, on the sender side, the data is sent together with the remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
    (a) CRC  
@@ -2857,19 +2841,25 @@
    (c) 9  
    (d) 10
 
-3. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+3. **Which of the following is a variable-length, letter-and-number error-detection scheme, where on the sender side, the data is appended with the remainder obtained by dividing the data bits by a predetermined polynomial, and on the receiver side, error detection is performed by checking whether the received sequence is divisible by the same polynomial? [ নিচের কোনটি একটি variable-length, অক্ষর ও সংখ্যাভিত্তিক error-detection পদ্ধতি, যেখানে-প্রেরক (sender) পাশে ডাটা বিটকে একটি পূর্বনির্ধারিত polynomial দ্বারা ভাগ করে যে remainder পাওয়া যায় তা ডাটার সাথে যুক্ত করা হয়। গ্রাহক (receiver) পাশে প্রাপ্ত ডাটা একই polynomial দ্বারা ভাগ করে দেখা হয় ডাটা নিঃশেষে বিভাজ্য কি না]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
+   (a) CRC  
+   (b) Hamming code  
+   (c) Horizontal parity check  
+   (d) Vertical parity check
+
+4. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Cyclic Redundancy Check  
    (b) Cyclic Redundant Check  
    (c) Cyclic Redundancy Cycle  
    (d) Cyclic Redundancy Club
 
-4. **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+5. **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
    (a) Simple parity check  
    (b) Two-dimensional parity check  
    (c) CRC  
    (d) a and b
 
-5. **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+6. **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) transmission error  
    B) interval error  
    C) software error  

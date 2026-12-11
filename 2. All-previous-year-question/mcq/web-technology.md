@@ -1,23 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 75 questions
+**Table of Contents** — 7 subtopics · 80 questions
 
-- [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
+- [HTML, XML & Web Fundamentals (29)](#html-xml--web-fundamentals-29)
 - [PHP & Server-Side (11)](#php--server-side-11)
+- [Scripting & JavaScript (11)](#scripting--javascript-11)
 - [Web Services & APIs (10)](#web-services--apis-10)
   - [REST APIs & Message Formats (9)](#rest-apis--message-formats-9)
   - [Web Application Security (1)](#web-application-security-1)
-- [Scripting & JavaScript (9)](#scripting--javascript-9)
 - [HTTP & Status Codes (9)](#http--status-codes-9)
-- [Full Stack & Web Servers (6)](#full-stack--web-servers-6)
+- [Full Stack & Web Servers (8)](#full-stack--web-servers-8)
   - [Web Servers & CMS (4)](#web-servers--cms-4)
-  - [Cisco Telephony/Server Platforms (2)](#cisco-telephonyserver-platforms-2)
+  - [Cisco Telephony/Server Platforms (4)](#cisco-telephonyserver-platforms-4)
 - [CSS & Styling (2)](#css--styling-2)
 
 <!-- TOC END -->
 
 ---
 
-## HTML, XML & Web Fundamentals (28)
+## HTML, XML & Web Fundamentals (29)
 
 1. **Which HTML tag is used to create a hyperlink?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
    (a) \<link>  
@@ -173,13 +173,19 @@
    (c) <a href="http://www.example.com" target="new window">new window</a>  
    (d) None
 
-27. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+27. **Which is correct?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+   A) <body color= 'yello'>  
+   B) <body bgcolor= 'yello'>  
+   C) <body background> yellow<body>  
+   D) <body background= 'yellow'>
+
+28. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) http  
    (b) Uniform Resource Locator  
    (c) Hypertext  
    (d) Hyperlink
 
-28. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+29. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. XML works on more platforms  
    b. XML is suited to using webpage as frontend to database  
    c. XML was designed for portable phone  
@@ -259,6 +265,66 @@
    c. if(1=!5)  
    d. if<>5
 
+## Scripting & JavaScript (11)
+
+1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+   (a) PHP  
+   (b) Java Servlet  
+   (c) JavaScript  
+   (d) ASP.NET
+
+2. **(a) Write a JavaScript function to validate an email.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
+
+3. **a) JS Query তে Ajax কেন ব্যবহার করা হয়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
+
+4. **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+   A) <head>  
+   B) <body>  
+   C) both A and B  
+   D) none
+
+5. **What is the value of variable x after the following statement is executed in JavaScript var x2= "3" + "4" ?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+   A) 34  
+   B) 7  
+   C) 0  
+   D) undefine
+
+6. **Which is correct to open new window/tab of browser?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
+   A) <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
+   B) <a href=[http://www.example.com](http://www.example.com) target= "blank"> new window/tab</a>  
+   C) <a href=[http://www.example.com](http://www.example.com) target= "_blank“new window”> new window</a>  
+   D) None
+
+7. **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+   A) var a= {'a', 'b', 'c'};  
+   B) var a= {'a' 'b' 'c'}  
+   C) var a= {“a” “b” “c”}  
+   D) None
+
+8. **Which one does run on client side?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+   A) PHP  
+   B) JavaScript  
+   C) ASP.NET  
+   D) None of these
+
+9. **A script is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+   a. Program of sequence of instructions that is interpreted or carried out by processes directly  
+   b. Program or sequence of instructions that is interpreted or carried out by another program  
+   c. Program or sequence of instructions that is interpreted or carried out by web services only  
+   d. None of these
+
+10. **What is the correct JavaScript syntax to view "Hello World"?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+   a. respone.write("Hellow World");  
+   b. document.write("Hello World")  
+   c. "Hello World"  
+   d. echo("Hello World")
+
+11. **Inside which HTML element do we put the JavaScript?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. <scripting>  
+   b. <javascript>  
+   c. <script>  
+   d. <js>
+
 ## Web Services & APIs (10)
 
 ### REST APIs & Message Formats (9)
@@ -325,62 +391,6 @@
    (c) SSL-VPN function  
    (d) WAF
 
-## Scripting & JavaScript (9)
-
-1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
-   (a) PHP  
-   (b) Java Servlet  
-   (c) JavaScript  
-   (d) ASP.NET
-
-2. **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
-   A) <head>  
-   B) <body>  
-   C) both A and B  
-   D) none
-
-3. **What is the value of variable x after the following statement is executed in JavaScript var x2= "3" + "4" ?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
-   A) 34  
-   B) 7  
-   C) 0  
-   D) undefine
-
-4. **Which is correct to open new window/tab of browser?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
-   A) <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
-   B) <a href=[http://www.example.com](http://www.example.com) target= "blank"> new window/tab</a>  
-   C) <a href=[http://www.example.com](http://www.example.com) target= "_blank“new window”> new window</a>  
-   D) None
-
-5. **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
-   A) var a= {'a', 'b', 'c'};  
-   B) var a= {'a' 'b' 'c'}  
-   C) var a= {“a” “b” “c”}  
-   D) None
-
-6. **Which one does run on client side?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
-   A) PHP  
-   B) JavaScript  
-   C) ASP.NET  
-   D) None of these
-
-7. **A script is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
-   a. Program of sequence of instructions that is interpreted or carried out by processes directly  
-   b. Program or sequence of instructions that is interpreted or carried out by another program  
-   c. Program or sequence of instructions that is interpreted or carried out by web services only  
-   d. None of these
-
-8. **What is the correct JavaScript syntax to view "Hello World"?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
-   a. respone.write("Hellow World");  
-   b. document.write("Hello World")  
-   c. "Hello World"  
-   d. echo("Hello World")
-
-9. **Inside which HTML element do we put the JavaScript?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. <scripting>  
-   b. <javascript>  
-   c. <script>  
-   d. <js>
-
 ## HTTP & Status Codes (9)
 
 1. **A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
@@ -437,7 +447,7 @@
    C) Each browsing time cookies become reset  
    D) It is client-side program
 
-## Full Stack & Web Servers (6)
+## Full Stack & Web Servers (8)
 
 ### Web Servers & CMS (4)
 
@@ -465,7 +475,7 @@
    C) Content Managed website  
    D) E-Commerce website
 
-### Cisco Telephony/Server Platforms (2)
+### Cisco Telephony/Server Platforms (4)
 
 1. **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Linux  
@@ -478,6 +488,18 @@
    b. Cisco MCS with cisco-based Unix operating system  
    c. Cisco MCS with cisco-based Linux operating system  
    d. Cisco MCS with cisco-based MAC operating system
+
+3. **From where the data is captured in the SQL Server Database?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. Automatic call decider  
+   b. Automation call distributor  
+   c. Automatic call distributor  
+   d. Automatic historical data
+
+4. **What is the purpose of data logger?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. keeps historical data  
+   b. keeps all the data for delivery purpose  
+   c. keeps the code for the tracking  
+   d. keeps automatic call distribution
 
 ## CSS & Styling (2)
 

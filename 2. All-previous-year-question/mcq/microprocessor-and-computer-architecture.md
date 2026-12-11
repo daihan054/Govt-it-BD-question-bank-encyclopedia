@@ -1,30 +1,26 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 153 questions
+**Table of Contents** — 9 subtopics · 166 questions
 
-- [CPU & Registers (57)](#cpu--registers-57)
-  - [CPU Architecture, ALU & Registers (35)](#cpu-architecture-alu--registers-35)
-  - [Bus Architecture & Interfaces (13)](#bus-architecture--interfaces-13)
-  - [Processor Generations & RISC vs CISC (9)](#processor-generations--risc-vs-cisc-9)
-- [Memory Hierarchy (50)](#memory-hierarchy-50)
-  - [Memory Hierarchy (47)](#memory-hierarchy-47)
-  - [Off-topic / Misplaced Questions (3)](#off-topic--misplaced-questions-3)
-- [Secondary Storage (HDD & Disk Organization) (16)](#secondary-storage-hdd--disk-organization-16)
-  - [Secondary Storage (HDD & Disk Organization) (15)](#secondary-storage-hdd--disk-organization-15)
-  - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
-- [RAID & Storage Architecture (13)](#raid--storage-architecture-13)
+- [CPU & Registers (60)](#cpu--registers-60)
+  - [CPU Architecture, ALU & Registers (36)](#cpu-architecture-alu--registers-36)
+  - [Bus Architecture & Interfaces (14)](#bus-architecture--interfaces-14)
+  - [Processor Generations & RISC vs CISC (10)](#processor-generations--risc-vs-cisc-10)
+- [Memory Hierarchy (56)](#memory-hierarchy-56)
+- [RAID & Storage Architecture (16)](#raid--storage-architecture-16)
+- [Secondary Storage (HDD & Disk Organization) (15)](#secondary-storage-hdd--disk-organization-15)
 - [Assembly Language & Machine Code (6)](#assembly-language--machine-code-6)
 - [Interrupts & I/O (6)](#interrupts--io-6)
 - [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
-- [Addressing Modes & Instruction Formats (1)](#addressing-modes--instruction-formats-1)
-- [Parallel Processing & Pipelining (1)](#parallel-processing--pipelining-1)
+- [Addressing Modes & Instruction Formats (2)](#addressing-modes--instruction-formats-2)
+- [Parallel Processing & Pipelining (2)](#parallel-processing--pipelining-2)
 
 <!-- TOC END -->
 
 ---
 
-## CPU & Registers (57)
+## CPU & Registers (60)
 
-### CPU Architecture, ALU & Registers (35)
+### CPU Architecture, ALU & Registers (36)
 
 1. **Which technology allows a processor to execute multiple threads simultaneously within one physical core?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAID  
@@ -116,127 +112,133 @@
    c) Zero Flag  
    d) State Plag
 
-16. **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+16. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+   (a) 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
+   (b) A Computer works with Hexa-Decimal number system  
+   (c) A 32-bit system can access 232 memory addresses  
+   (d) None of the above statements is false
+
+17. **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. LDA  
    B. IN  
    C. ADD  
    D. OUT
 
-17. **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+18. **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Resource hazard  
    b) Control hazard  
    c) Address hazard  
    d) Data hazard
 
-18. **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+19. **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Interpret instruction  
    b) Fetch instruction  
    c) Read instruction  
    d) Fetch data
 
-19. **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+20. **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Cache hits  
    b) Cache line  
    c) Cache memory  
    d) All of these
 
-20. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
+21. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    A) Fetch unit  
    B) Control Unit  
    C) Processing Unit  
    D) Flags Unit
 
-21. **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+22. **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) Multiplication  
    B) Bitwise OR  
    C) Addition  
    D) Division
 
-22. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
+23. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
    A) Program Counter  
    B) Instruction Counter  
    C) Sequence Register  
    D) Controlling Register
 
-23. **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+24. **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    a) 10  
    b) 50  
    c) 70  
    d) 100
 
-24. **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+25. **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
    A) CPU  
    B) ALU  
    C) CU  
    D) Processor
 
-25. **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)]*  
+26. **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)]*  
    A) 4  
    B) 8  
    C) 14  
    D) 16
 
-26. **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+27. **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) লেবেল  
    B) সোর্স  
    C) Opcode  
    D) ডেস্টিনেশন
 
-27. **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+28. **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) Digital clocks  
    B) Components  
    C) RAM  
    D) Amplifier
 
-28. **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+29. **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    A) Program counter  
    B) status register  
    C) instruction register  
    D) program status word
 
-29. **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
+30. **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
    A) Memory Address registers  
    B) PC  
    C) General registers  
    D) Accumulator
 
-30. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+31. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) Bytes  
    B) Millimeters  
    C) Metes  
    D) Bits
 
-31. **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+32. **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Control Storage  
    B) Control and output unit  
    C) Arithmetic Logic and Input Unit  
    D) Arithmetic logic and control unit
 
-32. **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+33. **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) Stores data in the memory  
    B) accepts input data from keyboard  
    C) Performs arithmetic/logic function  
    D) None of the above
 
-33. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS nipu bhai mcq 264]*  
+34. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS nipu bhai mcq 264]*  
    (a) Accumulator  
    (b) Flags  
    (c) Stack Pointer (SP)  
    (d) Program Counter (PC)
 
-34. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+35. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
    (a) Accumulator  
    (b) Flags  
    (c) SP  
    (d) PC
 
-35. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+36. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) points to the first instruction  
    (b) Points to the top of the stack  
    (c) holds the base address of the memory  
    (d) Holds the I/O port address
 
-### Bus Architecture & Interfaces (13)
+### Bus Architecture & Interfaces (14)
 
 1. **Which bus is primarily used to connect high-speed expansion devices such as GPUs?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) SATA  
@@ -256,67 +258,73 @@
    c) Multidirectional  
    d) Circular
 
-4. **Communication path between a computer microprocessor and main memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+4. **What is the typical speed of USB version 3.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
+   (a) 4.8G bits per second  
+   (b) 610 Mbps  
+   (c) 6Gbps  
+   (d) Both a and b
+
+5. **Communication path between a computer microprocessor and main memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) System bus  
    b) ISA bus  
    c) PCI bus  
    d) Local bus
 
-5. **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+6. **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 8-bit  
    B) 16-bit  
    C) 20-bit  
    D) 32-bit
 
-6. **What is the Address bit for an 8-bit Microprocessor?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+7. **What is the Address bit for an 8-bit Microprocessor?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
    A) 4  
    B) 8  
    C) 16  
    D) None
 
-7. **Physical connection between Microprocessor Memory and other parts is called-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
+8. **Physical connection between Microprocessor Memory and other parts is called-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
    A) Address bus  
    B) Data Bus  
    C) path  
    D) Hub
 
-8. **USB stands for-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+9. **USB stands for-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Universal Serial Bus  
    B) Universal Series Bus  
    C) Universal Serial Bits  
    D) Universal Series Bits
 
-9. **A single communication system that transfers and connects the data between major components inside a computer is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+10. **A single communication system that transfers and connects the data between major components inside a computer is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Address Bus  
    B) Data Bus  
    C) System Bus  
    D) Control Bus
 
-10. **Which bus used to connect the monitor to the CPU?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
+11. **Which bus used to connect the monitor to the CPU?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
    A) PCI bus  
    B) STE bus  
    C) Memory bus  
    D) SCSI bus
 
-11. **What does the term SCSI stand for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+12. **What does the term SCSI stand for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Small Computer Software Interface  
    (b) Small Computer System Interface  
    (c) Small Computer Storage Interface  
    (d) Small Computer Storage Interface
 
-12. **Intel 8086 (16-bit) microprocessor has a —— bit address bus.** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+13. **Intel 8086 (16-bit) microprocessor has a —— bit address bus.** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
    (a) 8  
    (b) 16  
    (c) 20  
    (d) 32
 
-13. **A 16-bit address bus can address a maximum of KB memory.** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+14. **A 16-bit address bus can address a maximum of KB memory.** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    (a) 16  
    (b) 32  
    (c) 64  
    (d) 128
 
-### Processor Generations & RISC vs CISC (9)
+### Processor Generations & RISC vs CISC (10)
 
 1. **Which of the following is NOT a feature of modern microprocessors?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
    (a) Multi-core architecture  
@@ -336,45 +344,49 @@
    (c) SIMD  
    (d) SISD
 
-4. **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+4. **How many core/threads does the Intel Core i7-9700K processor have?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [nipu bhai mcq 236], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 939]*  
+   (a) 6/12  
+   (b) 4/8  
+   (c) 8/8  
+   (d) 8/16
+
+5. **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) 11^{\text{th}} generation  
    b) 8^{\text{th}} generation  
    c) 9^{\text{th}} generation  
    d) 10^{\text{th}} generation
 
-5. **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+6. **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Ultra low power  
    b) Ultra high power  
    c) Upgrade version  
    d) Upgrade processor
 
-6. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+7. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
    A) Intel core i7-9850HL  
    B) Intel core i5-7200U  
    C) Intel core i5-9400H  
    D) Intel core i9-10900K
 
-7. **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+8. **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    A) Faster  
    B) slower  
    C) similar  
    D) undefined
 
-8. **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
+9. **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
    a. faster  
    b. Slower  
    c. at same speed  
    d. none
 
-9. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+10. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) 8  
    (b) 16  
    (c) 32  
    (d) 64
 
-## Memory Hierarchy (50)
-
-### Memory Hierarchy (47)
+## Memory Hierarchy (56)
 
 1. **Which memory type is commonly used in servers to detect and correct memory errors?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) SRAM  
@@ -466,221 +478,355 @@
    (c) It can be rewritten at high speed and used as CPU cache.  
    (d) Its entire content is erased by ultraviolet light.
 
-16. **____ mapping is not a useful cache mapping technique.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+16. **Which of the following is an appropriate CPU operation associated with cache memory? [ Cache memory-এর সাথে সম্পর্কিত CPU-এর কোন অপারেশনটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
+   (a) When a cache hit occurs, the CPU fetches data from ROM.  
+   (b) When a cache hit occurs, the CPU fetches data from main memory.  
+   (c) When a cache miss occurs, the CPU fetches data from cache memory.  
+   (d) When a cache miss occurs, the CPU fetches data from main memory.
+
+17. **Which of the following statements about SRAM and DRAM is correct? [ SRAM এবং DRAM সম্পর্কে নিচের কোন বক্তব্যটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
+   (a) DRAM requires more power than SRAM  
+   (b) SRAM requires fewer transistors per bit than DRAM  
+   (c) SRAM does not need refreshing while DRAM does  
+   (d) SRAM stores data in capacitors while DRAM uses flip-flops
+
+18. **Which of the following statements about flash memory is correct? [ Flash memory সম্পর্কে নিচের কোন বক্তব্যটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
+   (a) Its content can be erased electrically in blocks  
+   (b) It requires periodin rewriting of data.  
+   (c) It can be rewritten at high speed and used as CPU cache  
+   (d) Its entire content is erased by ultraviolet light
+
+19. **____ mapping is not a useful cache mapping technique.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) Direct  
    (b) Set associative  
    (c) Fully associative  
    (d) Random
 
-17. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+20. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
    (a) RAM>Cache>Register SSD HDD  
    (b) Cache RAM>SSD>HDD>Register  
    (c) RAM>SSD>Cache>HDD>Register  
    (d) Register>Cache>RAM>SSD HDD
 
-18. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+21. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
    (a) translation lookaside buffer  
    (b) instruction opcode  
    (c) instruction register  
    (d) instruction cachenss
 
-19. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+22. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
    (a) Virtual memory increases  
    (b) Fewer segmentation faults occur  
    (c) A larger RAM is faster  
    (d) Fewer page faults occur
 
-20. **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
+23. **An increase in a computer’s RAM leads to a typical improvement in performance because—[ RAM বাড়ালে সাধারণত পারফরম্যান্স কেন বাড়ে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+   (a) Virtual memory increases  
+   (b) Fewer segmentation faults occur  
+   (c) A larger RAM is faster  
+   (d) Fewer page faults occur
+
+24. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+   (a) RAM > Cache > SSD > HDD  
+   (b) Cache > RAM > SSD > HDD  
+   (c) RAM > SSD > Cache > HDD  
+   (d) Cache > RAM > HDD > SSD
+
+25. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+
+26. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
+
+27. **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
    (a) Register  
    (b) Cache  
    (c) Main memory  
    (d) RAM
 
-21. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+28. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Reference  
    (খ) Pointer  
    (গ) Double pointer  
    (ঘ) DMA
 
-22. **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+29. **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Reduction of access time to cache memory  
    b) Decrease in hit ratio  
    c) Reduction of miss penalty  
    d) Decrease in miss ratio
 
-23. **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+30. **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) Memory Stick  
    b) Hard Disk  
    c) Random Access Memory  
    d) NVRAM
 
-24. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
+31. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
    (a) They don't have actuator arms  
    (b) They use fast electronics Memory  
    (c) They do not use 0/1 as data storage unit which is prone to crash  
    (d) All of the above statements are true
 
-25. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
+32. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
    (a) Low-Power Discrete Data Rate  
    (b) Low-processing Double Data Rate  
    (c) Low-Programmable Double Data Rate  
    (d) None of the above
 
-26. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+33. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+   (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
+   (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
+   (c) Cache Memory is cheaper memory  
+   (d) All of the above statements are true
+
+34. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
+   (a) 13.5 nsec  
+   (b) 42 nsec  
+   (c) 7.56 nsec  
+   (d) 76 nsec
+
+35. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. DRAM  
    b. EEPROM  
    c. SDRAM  
    d. SRAM
 
-27. **কোন বৈশিষ্ট্যের কারণে RAM স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+36. **কোন বৈশিষ্ট্যের কারণে RAM স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. Too Slow  
    B. Unreliable  
    C. Volatility  
    D. Too Bulky
 
-28. **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+37. **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) RAM  
    B) Hard disk  
    C) CD ROM  
    D) Cache Memory
 
-29. **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
+38. **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
    A) Arithmetic Register  
    B) Accumulator  
    C) Logical Register  
    D) Controller
 
-30. **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
+39. **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
    A) RAM  
    B) ROM  
    C) HDD  
    D) Floppy
 
-31. **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+40. **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    A) Cache memory  
    B) Clock speed  
    C) Monitor  
    D) RAM
 
-32. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+41. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    a) PC frequently freezes, reboots  
    b) Wrong BIOS time  
    c) Function keys are not working properly  
    d) All of them
 
-33. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+42. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Ultra Magnetic Chip  
    b) Integrated Circuit  
    c) Random Access Memory  
    d) High Bandwidth memory
 
-34. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+43. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    a) Flash memory  
    b) ROM  
    c) EPROM  
    d) EEPROM
 
-35. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+44. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
    A) RAM  
    B) ROM  
    C) Both A & B  
    D) None
 
-36. **Which one can be used for read?** *[BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
+45. **Which one can be used for read?** *[BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
    (a) RAM  
    (b) ROM  
    (c) Both a & b  
    (d) none
 
-37. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+46. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    A) Hard Disk  
    B) Pen Drive  
    C) Rom  
    D) RAM
 
-38. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+47. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) Input unit  
    B) Secondary storage unit  
    C) Output unit  
    D) Primary Memory unit
 
-39. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+48. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Secondary storage media  
    B) Output media  
    C) Input media  
    D) All of them
 
-40. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+49. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    a. RAM  
    b. Secondary memory  
    c. DRAM  
    d. Cache
 
-41. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 719]*  
+50. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 719]*  
    A) Non-volatile  
    B) Permanent  
    C) Control unit  
    D) Temporary
 
-42. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+51. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Disks  
    B) Pen Drives  
    C) RAM  
    D) CDs
 
-43. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+52. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) SRAM  
    B) DRAM  
    C) ROM  
    D) All of them
 
-44. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+53. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) Mask ROM  
    (b) EPROM  
    (c) CD ROM  
    (d) EEPROM
 
-45. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+54. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 2 Bytes  
    (b) 16 Bytes  
    (c) 2x16MB  
    (d) 8 Bits
 
-46. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+55. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    (a) 15  
    (b) 45  
    (c) 50  
    (d) 55
 
-47. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+56. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) reduce CPU clock cycles  
    (b) Improve cache performance  
    (c) increase instruction length  
    (d) Reduce I/O latency
 
-### Off-topic / Misplaced Questions (3)
+## RAID & Storage Architecture (16)
 
-1. **What does "GUI" stand for in computing?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
-   (a) Global User Interface  
-   (b) Graphical User Interface  
-   (c) General Utility Interface  
-   (d) Graphical Unit Interconnection
+1. **Which RAID level provides fault tolerance through disk mirroring without parity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) RAID 0  
+   B) RAID 1  
+   C) RAID 5  
+   D) RAID 10
 
-2. **How many core/threads does the Intel Core i7-9700K processor have?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [nipu bhai mcq 236], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 939]*  
-   (a) 6/12  
-   (b) 4/8  
-   (c) 8/8  
-   (d) 8/16
+2. **A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 8 TB  
+   B) 4 TB  
+   C) 6 TB  
+   D) 2 TB
 
-3. **What is the typical speed of USB version 3.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
-   (a) 4.8G bits per second  
-   (b) 610 Mbps  
-   (c) 6Gbps  
-   (d) Both a and b
+3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
 
-## Secondary Storage (HDD & Disk Organization) (16)
+4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+   (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
+   (b) A combination of RAID I and RAID 5  
+   (c) A single disk storage technology  
+   (d) A backup software system
 
-### Secondary Storage (HDD & Disk Organization) (15)
+5. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID S  
+   (d) RAID 6
+
+6. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
+   (a) Bit-level striping with a dedicated parity disk  
+   (b) Block-level striping with a dedicated parity disk  
+   (c) Block-level striping with distributed parity disks  
+   (d) Byte-level striping with a dedicated parity disk
+
+8. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost of reliability? [ নিচের কোন RAID configuration সবচেয়ে বেশি disk access speed প্রদান করে, তবে Reliability( নির্ভরযোগ্যতা) কম থাকে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+9. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 6  
+   (d) RAID 5
+
+10. **Which of the following correctly describes RAID 5? [ নিচের কোনটি RAID 5-এর সঠিক বর্ণনা?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
+   (a) Disk striping without parity  
+   (b) Block-level striping with a dedicated parity disk  
+   (c) Block-level striping with distributed parity disks  
+   (d) Mirroring without parity
+
+11. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+   a) RAID Level 0  
+   b) RAID Level 1  
+   c) RAID Level 2  
+   d) RAID Level 3
+
+12. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+   a) RAID-0  
+   b) RAID-1  
+   c) RAID-2  
+   d) RAID-3
+
+13. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+   a) Using either data mirroring or parity  
+   b) Using either data mirroring or striping  
+   c) Using high quality disk drives  
+   d) Using dedicated data protection hardware
+
+14. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
+   a) RAID 0+1  
+   b) RAID 1+0  
+   c) RAID 01  
+   d) RAID 10
+
+15. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+   a) Improve performance  
+   b) Reduce Cost  
+   c) Both a & b  
+   d) None
+
+16. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
+   ```
+                       RAID 0
+             +----------+----------+
+          RAID 1                RAID 1
+        +----+----+          +----+----+
+      [A1]      [A1]       [A2]      [A2]
+      [A3]      [A3]       [A4]      [A4]
+      [A5]      [A5]       [A6]      [A6]
+      [A7]      [A7]       [A8]      [A8]
+     Disk 0    Disk 1     Disk 2    Disk 3
+   ```
+
+   (a) RAID 0+1  
+   (b) RAID 1+0  
+   (c) RAID 01  
+   (d) RAID 10
+
+## Secondary Storage (HDD & Disk Organization) (15)
 
 1. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 nipu bhai mcq 244], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
    (a) USB  
@@ -771,106 +917,6 @@
    (b) SSDs cannot store large files  
    (c) SSDs do not support random access  
    (d) it reduces read latency
-
-### Off-topic / Misplaced Questions (1)
-
-1. **Which of the following is used for manufacturing chips?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
-   A) Control bus  
-   B) Control unit  
-   C) Parity unit  
-   D) Semiconductor
-
-## RAID & Storage Architecture (13)
-
-1. **Which RAID level provides fault tolerance through disk mirroring without parity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) RAID 0  
-   B) RAID 1  
-   C) RAID 5  
-   D) RAID 10
-
-2. **A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 8 TB  
-   B) 4 TB  
-   C) 6 TB  
-   D) 2 TB
-
-3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
-   (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
-   (b) A combination of RAID I and RAID 5  
-   (c) A single disk storage technology  
-   (d) A backup software system
-
-5. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID S  
-   (d) RAID 6
-
-6. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
-   (a) Bit-level striping with a dedicated parity disk  
-   (b) Block-level striping with a dedicated parity disk  
-   (c) Block-level striping with distributed parity disks  
-   (d) Byte-level striping with a dedicated parity disk
-
-8. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
-   a) RAID Level 0  
-   b) RAID Level 1  
-   c) RAID Level 2  
-   d) RAID Level 3
-
-9. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
-   a) RAID-0  
-   b) RAID-1  
-   c) RAID-2  
-   d) RAID-3
-
-10. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
-   a) Using either data mirroring or parity  
-   b) Using either data mirroring or striping  
-   c) Using high quality disk drives  
-   d) Using dedicated data protection hardware
-
-11. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
-   a) RAID 0+1  
-   b) RAID 1+0  
-   c) RAID 01  
-   d) RAID 10
-
-12. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
-   a) Improve performance  
-   b) Reduce Cost  
-   c) Both a & b  
-   d) None
-
-13. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
-   ```
-                       RAID 0
-             +----------+----------+
-          RAID 1                RAID 1
-        +----+----+          +----+----+
-      [A1]      [A1]       [A2]      [A2]
-      [A3]      [A3]       [A4]      [A4]
-      [A5]      [A5]       [A6]      [A6]
-      [A7]      [A7]       [A8]      [A8]
-     Disk 0    Disk 1     Disk 2    Disk 3
-   ```
-
-   (a) RAID 0+1  
-   (b) RAID 1+0  
-   (c) RAID 01  
-   (d) RAID 10
 
 ## Assembly Language & Machine Code (6)
 
@@ -1001,18 +1047,29 @@
    (c) 00000H  
    (d) 00001H
 
-## Addressing Modes & Instruction Formats (1)
+## Addressing Modes & Instruction Formats (2)
 
-1. **Which one is not an addressing mode?** *[49th Special BCS nipu bhai mcq 264], [49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+1. **Explain the following addressing modes in the 8086 microprocessors:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 225]]*  
+   a. Direct Addressing  
+   b. Immediate Addressing  
+   c. Register Addressing Differentiate among them with examples.
+
+2. **Which one is not an addressing mode?** *[49th Special BCS nipu bhai mcq 264], [49th Special BCS (Computer Science) nipu bhai mcq 833]*  
    (a) Immediate  
    (b) Direct  
    (c) Indirect  
    (d) Sequential
 
-## Parallel Processing & Pipelining (1)
+## Parallel Processing & Pipelining (2)
 
 1. **Which of the following is a computer architecture where multiple instruction stages execute in parallel by slightly offsetting the execution of different instructions?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
    (a) Multicore  
    (b) Pipeline  
    (c) RISC  
    (d) VLIW
+
+2. **Which of the following is a computer architecture where multiple instructions execute in parallel by slightly offsetting the execution of different instructions? [ নিচের কোন কম্পিউটার আর্কিটেকচারে একাধিক instruction parallelভাবে execute হয়, কিন্তু execution কিছুটা offset (অল্প সময়ের ব্যবধান) দিয়ে হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
+   (a) RISC  
+   (b) Pipeline  
+   (c) VLIW  
+   (d) Von Neumann Architecture

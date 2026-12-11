@@ -1,11 +1,11 @@
 <!-- TOC START -->
 **Table of Contents** — 5 subtopics · 25 questions
 
-- [MS Excel (11)](#ms-excel-11)
+- [MS Excel (12)](#ms-excel-12)
 - [MS Word (5)](#ms-word-5)
-- [MS Office & Shortcuts (4)](#ms-office--shortcuts-4)
-  - [General Computer & OS Knowledge (2)](#general-computer--os-knowledge-2)
+- [MS Office & Shortcuts (3)](#ms-office--shortcuts-3)
   - [English Language & Literature (2)](#english-language--literature-2)
+  - [General Computer & OS Knowledge (1)](#general-computer--os-knowledge-1)
 - [MS PowerPoint (3)](#ms-powerpoint-3)
 - [MS Access (2)](#ms-access-2)
 
@@ -13,7 +13,7 @@
 
 ---
 
-## MS Excel (11)
+## MS Excel (12)
 
 1. **In Microsoft Excel, every formula must begin with which of the following symbols?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) #  
@@ -21,61 +21,63 @@
    (c) +  
    (d) =
 
-2. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+3. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
    (b) = sum(C9:C12)  
    (c) sum=(C9:C12)  
    (d) sum(C9+C12)
 
-3. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+4. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) Standard Formula  
    b) Array Formula  
    c) Complex Formula  
    d) Smart Formula
 
-4. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+5. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) Title bar  
    b) Menu bar  
    c) Formula bar  
    d) Standard tool bar
 
-5. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+6. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    A) value  
    B) Labels  
    C) formula  
    D) macros
 
-6. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
+7. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
    A. MS Word  
    B. MS Access  
    C. MS Excel  
    D. MS Power Point
 
-7. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+8. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Clt+C  
    B. Shift+C  
    C. Clt+Shift+C  
    D. Alt + Shift +C
 
-8. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+9. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) Adobe Acrobat  
    B) MS Excel  
    C) Fax Pro  
    D) Power Point
 
-9. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+10. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The date value for the day according to system clock  
    b. The time value according to system clock  
    c. Today's date as text format  
    d. All of the above
 
-10. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+11. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The cell content of selected cells disappears from cell and stored in clipboard  
    b. The cells selected are marked for cutting  
    c. The selected cells are deleted and shifted left  
    d. The selected cells are deleted and shifted up
 
-11. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+12. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Word  
    b. Excel  
    c. Access  
@@ -113,17 +115,7 @@
    c. Click X button on title bar  
    d. Press Alt+F4
 
-## MS Office & Shortcuts (4)
-
-### General Computer & OS Knowledge (2)
-
-1. **(a) Write the Linux/Unix commands.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
-
-2. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (a) MS Word  
-   (b) Google Chrome  
-   (c) Operating System  
-   (d) Photoshop
+## MS Office & Shortcuts (3)
 
 ### English Language & Literature (2)
 
@@ -138,6 +130,14 @@
    b. Alexander Pope  
    c. William Wordsworth  
    d. T.S Eliot
+
+### General Computer & OS Knowledge (1)
+
+1. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (a) MS Word  
+   (b) Google Chrome  
+   (c) Operating System  
+   (d) Photoshop
 
 ## MS PowerPoint (3)
 

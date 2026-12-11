@@ -1,240 +1,251 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 380 questions
+**Table of Contents** — 5 subtopics · 399 questions
 
-- [English Grammar (222)](#english-grammar-222)
-  - [Prepositions (38)](#prepositions-38)
-  - [Sentence Correction, Transformation & Structure (37)](#sentence-correction-transformation--structure-37)
-  - [Tenses, Verb Forms & Conditionals (33)](#tenses-verb-forms--conditionals-33)
+- [English Grammar (234)](#english-grammar-234)
+  - [Prepositions (40)](#prepositions-40)
+  - [Sentence Correction, Transformation & Structure (40)](#sentence-correction-transformation--structure-40)
+  - [Tenses, Verb Forms & Conditionals (36)](#tenses-verb-forms--conditionals-36)
+  - [Idioms, Phrasal Verbs & Vocabulary Usage (25)](#idioms-phrasal-verbs--vocabulary-usage-25)
   - [Parts of Speech & Sentence Elements (24)](#parts-of-speech--sentence-elements-24)
-  - [Idioms, Phrasal Verbs & Vocabulary Usage (23)](#idioms-phrasal-verbs--vocabulary-usage-23)
   - [Active & Passive Voice (16)](#active--passive-voice-16)
   - [Number, Plural & Gender (15)](#number-plural--gender-15)
-  - [Articles & Determiners (13)](#articles--determiners-13)
-  - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
+  - [Narration (Direct & Indirect Speech) (15)](#narration-direct--indirect-speech-15)
+  - [Articles & Determiners (14)](#articles--determiners-14)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (9)](#word-formation-noun-verb--adjective-derivatives-9)
-  - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
-- [Vocabulary, Synonyms & Antonyms (79)](#vocabulary-synonyms--antonyms-79)
+- [Vocabulary, Synonyms & Antonyms (84)](#vocabulary-synonyms--antonyms-84)
 - [Idioms & Phrases (33)](#idioms--phrases-33)
-- [English Literature (23)](#english-literature-23)
+- [English Literature (25)](#english-literature-25)
 - [Spelling (23)](#spelling-23)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (222)
+## English Grammar (234)
 
-### Prepositions (38)
+### Prepositions (40)
 
-1. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) down  
-   খ) up  
-   গ) into  
-   ঘ) by
-
-2. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) on  
-   খ) within  
-   গ) for  
-   ঘ) by
-
-3. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) in  
-   খ) on  
-   গ) at  
-   ঘ) up
-
-4. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) in  
-   খ) at  
-   গ) on  
-   ঘ) with
-
-5. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) with  
-   খ) at  
-   গ) along  
-   ঘ) by
-
-6. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) to  
-   খ) of  
-   গ) by  
-   ঘ) in
-
-7. **The compensation offered for the position should be _______ the level of responsibility involved.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. commensurate with  
-   খ. indifferent to  
-   গ. contrary to  
-   ঘ. independent of
-
-8. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
-   (a) than  
-   (b) to  
-   (c) over  
-   (d) for
-
-9. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
-   (a) with  
-   (b) from  
-   (c) by  
-   (d) of
-
-10. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
-   (a) of  
-   (b) by  
-   (c) for  
-   (d) with
-
-11. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
-
-12. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) owing to  
-   b) because  
-   c) because of  
-   d) due to
-
-13. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
-   (a) in  
-   (b) on  
-   (c) by  
-   (d) for
-
-14. **Fill in the blank with right option: 'I am looking forward-you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+1. **Fill in the blank with right option: [ শূন্যস্থানে সঠিক শব্দ বসাও— ] ‘I am looking forward ___ you.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) to seeing  
    (b) seeing  
    (c) to see  
    (d) to have seen
 
-15. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+2. **Sincere work are indispensable ---- our country.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) for  
+   b) in  
+   c) to  
+   d) of
+
+3. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) down  
+   খ) up  
+   গ) into  
+   ঘ) by
+
+4. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) on  
+   খ) within  
+   গ) for  
+   ঘ) by
+
+5. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) in  
+   খ) on  
+   গ) at  
+   ঘ) up
+
+6. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) in  
+   খ) at  
+   গ) on  
+   ঘ) with
+
+7. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) with  
+   খ) at  
+   গ) along  
+   ঘ) by
+
+8. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) to  
+   খ) of  
+   গ) by  
+   ঘ) in
+
+9. **The compensation offered for the position should be _______ the level of responsibility involved.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. commensurate with  
+   খ. indifferent to  
+   গ. contrary to  
+   ঘ. independent of
+
+10. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) than  
+   (b) to  
+   (c) over  
+   (d) for
+
+11. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) with  
+   (b) from  
+   (c) by  
+   (d) of
+
+12. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) of  
+   (b) by  
+   (c) for  
+   (d) with
+
+13. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+
+14. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) owing to  
+   b) because  
+   c) because of  
+   d) due to
+
+15. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) in  
+   (b) on  
+   (c) by  
+   (d) for
+
+16. **Fill in the blank with right option: 'I am looking forward-you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   (a) to seeing  
+   (b) seeing  
+   (c) to see  
+   (d) to have seen
+
+17. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) in  
    (b) by  
    (c) of  
    (d) for
 
-16. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+18. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Despite  
    খ. in spite  
    গ. under  
    ঘ. avoiding
 
-17. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+19. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. in  
    খ. with  
    গ. to  
    ঘ. against
 
-18. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+20. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) on  
    (b) from  
    (c) under  
    (d) into
 
-19. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+21. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** some young and energetic engineer
 
-20. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+22. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) by  
    (খ) at  
    (গ) to  
    (ঘ) upto  
    **উত্তর: ঘ**
 
-21. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+23. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
    (ক) over  
    (খ) in  
    (গ) at  
    (ঘ) to  
    **উত্তর: গ**
 
-22. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+24. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) use  
    (খ) using  
    (গ) to use  
    (ঘ) the use
 
-23. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+25. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) to  
    (খ) with  
    (গ) about  
    (ঘ) at
 
-24. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+26. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: with
 
-25. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+27. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Within  
    b) Since  
    c) for  
    d) from
 
-26. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+28. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Irrelevant to  
    b) regarding  
    c) regardless  
    d) instead of
 
-27. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+29. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Through/were  
    b) By cannot be  
    c) Through/will be  
    d) From/could be
 
-28. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+30. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) off  
    (খ) of  
    (গ) for  
    (ঘ) against
 
-29. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+31. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) of  
    (খ) about  
    (গ) by  
    (ঘ) into
 
-30. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+32. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) for  
    (খ) in  
    (গ) at  
    (ঘ) to
 
-31. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+33. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) against, about  
    b) from, on  
    c) to, for  
    d) with, on
 
-32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+34. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Before  
    c. without  
    d. With
 
-33. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+35. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Except  
    c. Between  
    d. Both
 
-34. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+36. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Of  
    b) From  
    c) Introduction  
    d) At
 
-35. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+37. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) Of  
    (b) to  
    (c) on  
    (d) has
 
-36. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+38. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) at  
    (b) of  
    (c) about  
    (d) to
 
-37. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+39. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) at  
    (b) on  
    (c) for  
@@ -258,237 +269,255 @@
    গ. His pen was being stolen.
    ঘ. None of above.
 
-38. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+40. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) with  
    (b) to  
    (c) of  
    (d) by
 
-### Sentence Correction, Transformation & Structure (37)
+### Sentence Correction, Transformation & Structure (40)
 
-1. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) I feel unwell.  
-   খ) I have a headache.  
-   গ) Open page 50.  
-   ঘ) I wish I could fly.
+1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+   (a) You cannot count ________ him to get the job done.  
+   (b) We must adapt ourselves ________ all circumstances.  
+   (c) No sooner had I seen the bird ________ it flew away.  
+   (d) He speaks ________ he were a scientist. (e) If I ________ you, I wouldn't risk it.
 
-2. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) The wind is blowing.  
-   খ) The wind is making sound.  
-   গ) It is windy.  
-   ঘ) The wind is howling.
+2. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) I will  
+   (b) always  
+   (c) remember  
+   (d) standing
 
-3. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) If you move, you will die.  
-   খ) By moving you will die.  
-   গ) Without moving you will die.  
-   ঘ) If you do not move, you will die.
-
-4. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) away  
-   খ) down  
-   গ) in  
-   ঘ) off
-
-5. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) She prefers dancing to singing.  
-   খ) She prefers dancing than singing.  
-   গ) She prefers dancing than singing.  
-   ঘ) She prefer dance than singing.
-
-6. **Choose the correct question tag: Let's go for a walk by the river, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
-   (a) will you  
-   (b) shall we  
-   (c) don't we  
-   (d) do us
-
-7. **Bread and butter ___ my favorite breakfast.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
-   (a) are  
-   (b) is  
-   (c) were  
-   (d) have been
-
-8. **Identify the correct sentence:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
-   (a) He is senior than me.  
-   (b) He is senior to me.  
-   (c) He is more senior than me.  
-   (d) He is senior from me.
-
-9. **Choose the correct question tag: He hardly ever speaks to anyone, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
-   (a) does he  
-   (b) doesn't he  
-   (c) did he  
-   (d) didn't he
-
-10. **Which one is a correct sentence?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
-   (a) One of my friend is going.  
-   (b) One of my friends are going.  
-   (c) One of my friend are going.  
-   (d) One of my friends is going.
-
-11. **Fill in the blank: æFifty miles ____ a long distance.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
-   (a) are  
-   (b) is  
-   (c) has  
-   (d) have
-
-12. **Choose the correct one.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
-   (a) Let he, you and I go their  
-   (b) Let you, me and him go there  
-   (c) Let you, him and me go their  
-   (d) Let I, you and he go there
-
-13. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   I will always remember you standing by me and offering me encouragement.  
-   (a) (b) (c) (d)
-
-14. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+3. **Select the correct sentence from the following options. [ নিচের কোন বাক্যটি ব্যাকরণগতভাবে সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
    (a) The man was tall who stole my bag  
    (b) The man stole my bag who was tall  
    (c) The man who stole my bag was tall  
    (d) The man was tall who is stealing my bag
 
-15. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+4. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) I feel unwell.  
+   খ) I have a headache.  
+   গ) Open page 50.  
+   ঘ) I wish I could fly.
+
+5. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) The wind is blowing.  
+   খ) The wind is making sound.  
+   গ) It is windy.  
+   ঘ) The wind is howling.
+
+6. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) If you move, you will die.  
+   খ) By moving you will die.  
+   গ) Without moving you will die.  
+   ঘ) If you do not move, you will die.
+
+7. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) away  
+   খ) down  
+   গ) in  
+   ঘ) off
+
+8. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) She prefers dancing to singing.  
+   খ) She prefers dancing than singing.  
+   গ) She prefers dancing than singing.  
+   ঘ) She prefer dance than singing.
+
+9. **Choose the correct question tag: Let's go for a walk by the river, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) will you  
+   (b) shall we  
+   (c) don't we  
+   (d) do us
+
+10. **Bread and butter ___ my favorite breakfast.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) are  
+   (b) is  
+   (c) were  
+   (d) have been
+
+11. **Identify the correct sentence:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) He is senior than me.  
+   (b) He is senior to me.  
+   (c) He is more senior than me.  
+   (d) He is senior from me.
+
+12. **Choose the correct question tag: He hardly ever speaks to anyone, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) does he  
+   (b) doesn't he  
+   (c) did he  
+   (d) didn't he
+
+13. **Which one is a correct sentence?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) One of my friend is going.  
+   (b) One of my friends are going.  
+   (c) One of my friend are going.  
+   (d) One of my friends is going.
+
+14. **Fill in the blank: æFifty miles ____ a long distance.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) are  
+   (b) is  
+   (c) has  
+   (d) have
+
+15. **Choose the correct one.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Let he, you and I go their  
+   (b) Let you, me and him go there  
+   (c) Let you, him and me go their  
+   (d) Let I, you and he go there
+
+16. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   I will always remember you standing by me and offering me encouragement.  
+   (a) (b) (c) (d)
+
+17. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   (a) The man was tall who stole my bag  
+   (b) The man stole my bag who was tall  
+   (c) The man who stole my bag was tall  
+   (d) The man was tall who is stealing my bag
+
+18. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) Rahim is as tall as mine  
    (b) Rahim is tall as mine  
    (c) Rahim is as tall as I  
    (c) Rahim is as tall as me  
    **Ans: c**
 
-16. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+19. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Younger than  
    (খ) as young  
    (গ) Younger  
    (ঘ) Very young  
    **উত্তর: খ**
 
-17. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+20. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) then  
    (খ) than  
    (গ) before  
    (ঘ) after
 
-18. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+21. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) won't he  
    (খ) don't he  
    (গ) doesn't he  
    (ঘ) didn't he
 
-19. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+22. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) Tell me what is your name  
    (খ) Tell me what the name you dear  
    (গ) Tell me what your name  
    (ঘ) Tell me what your name is.
 
-20. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+23. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Alice is taller than any other girl  
    (খ) Alice is taller girl  
    (গ) Alice is taller than most other girls  
    (ঘ) Alice is taller than rest of the girls
 
-21. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+24. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) Though a stone roll, it gathers no moss  
    b) A stone what rolls gathers no moss  
    c) Since a stone is rolling it gathers no moss  
    d) A stone that rolls gathers no moss
 
-22. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+25. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) Mumbai is the seaport near to Europe  
    b) Mumbai is the seaport next to Europe  
    c) Mumbai is the seaport nearest to Europe  
    d) Mumbai is the seaport nearer to Europe
 
-23. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+26. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. She disguised herself lest she be recognized  
    b. She was disguised lest she should be recognized  
    c. She disguised lest she be recognized  
    d. She disguised herself lest the can be recognized
 
-24. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+27. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. No sooner he graduated he got a job  
    b. No sooner had he graduated than he got a job  
    c. No sooner had he graduated then he had got a job  
    d. No sooner he had graduated he got a job
 
-25. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+28. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. The kid likes to watch cartoons and eating chocolates  
    b. The kid likes watching cartoons and to eat chocolates  
    c. The kid likes watching cartoons and eating chocolates  
    d. The kid like watching cartoons and eating chocolates
 
-26. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+29. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Since a stone is rolling, it gathers no moss  
    (b) Though a stone roll, it gathers no moss.  
    (c) A stone what rolls gathers no moss.  
    (d) A stone that rolls gathers no moss.
 
-27. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+30. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) He insisted on seeing her  
    (b) He insisted for seeing her  
    (c) He insisted in seeing her  
    (d) He insisted to be seeing her
 
-28. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+31. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) does he  
    (b) hasn't he  
    (c) didn't he  
    (d) did he
 
-29. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+32. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) More he gets, more he wants  
    b) The more he gets, more he wants  
    c) More he gets, the more he wants  
    d) The more he gets, the more he wants
 
-30. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+33. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. as old enough  
    খ. enough old  
    গ. old enough  
    ঘ. enough older
 
-31. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+34. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (a) Look before you leap  
    (b) Do or die  
    (c) All's well that ends well  
    (d) A drowning man catches at a straw
 
-32. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+35. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) will  
    (b) not will  
    (c) won't  
    (d) don't
 
-33. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+36. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) I owed it to him be honest  
    (b) I know that he is an honest man  
    (c) They know that he was honest  
    (d) He know him to be honest
 
-34. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+37. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) He, I and you  
    (b) You, he and I  
    (c) I, you and he  
    (d) He, you and I
 
-35. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+38. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) which, be, for  
    (b) who, at, for  
    (c) which, who,  
    (d) whom, be, at
 
-36. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+39. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) what, the  
    (b) which, to  
    (c) what, to  
    (d) for, which
 
-37. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+40. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) This is an unique case  
    (b) This is a very unique case  
    (c) This is a unique case  
    (d) This is the most unique case
 
-### Tenses, Verb Forms & Conditionals (33)
+### Tenses, Verb Forms & Conditionals (36)
 
 1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) change  
@@ -544,143 +573,308 @@
    c) had talked  
    d) had
 
-10. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
+10. **Please stop ------ so many mistake.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) to make  
+   b) make  
+   c) making  
+   d) makes
 
-11. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+11. **The price of gold as well as silver ------ risen.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) is  
+   b) have  
+   c) has  
+   d) are
+
+12. **My doctor knew that I would eventually recover and do kind of work "I would be doing" before.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) would have been doing  
+   b) would have done  
+   c) had been done  
+   d) had been doing
+
+13. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
+
+14. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) have watch  
    (খ) had watched  
    (গ) watched  
    (ঘ) have been watching  
    **উত্তর: গ**
 
-12. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+15. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** had been doing
 
-13. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+16. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) I were you  
    b) I was you  
    c) I am not you  
    d) I am you
 
-14. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+17. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is  
    b) has  
    c) have  
    d) are
 
-15. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+18. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is working  
    b) has been working  
    c) is being working  
    d) does
 
-16. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+19. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) will take  
    b) never takes  
    c) has not taken  
    d) would not take
 
-17. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+20. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) would have been estimated  
    b) would estimate  
    c) has been estimated  
    d) will be estimated
 
-18. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+21. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) for  
    (খ) singing  
    (গ) to sing  
    (ঘ) sing
 
-19. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+22. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) would have helped you  
    (খ) might have helped  
    (গ) could help  
    (ঘ) should help
 
-20. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+23. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. will have seen  
    b. had seen  
    c. would have seen  
    d. must have seen
 
-21. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+24. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. so they could not speak  
    b. that they started speaking  
    c. to speak  
    d. to stop speaking
 
-22. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+25. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. am interested to  
    b. wish I can  
    c. like to  
    d. would like to
 
-23. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+26. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. do you have  
    b. have you  
    c. have you had  
    d. did you have
 
-24. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+27. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. if I have known you  
    b. if I knew you  
    c. if I had known you  
    d. when I had known
 
-25. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+28. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Had invited you to come in  
    b) Would invite you to come in  
    c) Would be inviting you to come in  
    d) Would have invited you to come in
 
-26. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+29. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) Can Solve  
    b) Could Solve  
    c) Would  
    d) Would Solve
 
-27. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+30. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) as  
    b) was  
    c) were  
    d) is
 
-28. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+31. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) have  
    (b) shall have  
    (c) have had  
    (d) had
 
-29. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+32. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (a) are  
    (b) is  
    (c) were  
    (d) has
 
-30. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+33. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) open  
    (b) to open  
    (c) opening.  
    (d) opened
 
-31. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+34. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) have  
    (b) had  
    (c) can  
    (d) has
 
-32. **When ______ to her?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+35. **When ______ to her?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) did you talked  
    (b) you talked  
    (c) talked you  
    (d) did you talk
 
-33. **______ better, the team would have been able to defeat the opponent.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+36. **______ better, the team would have been able to defeat the opponent.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Had it prepared  
    (b) Would it prepare  
    (c) It appears  
    (d) It it appears
+
+### Idioms, Phrasal Verbs & Vocabulary Usage (25)
+
+1. **Please look ... the word in the dictionary.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. Up
+   খ. into
+   গ. To
+   ঘ for
+
+2. **I took an aspirin to ... the pain in my knee.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. accelerate
+   খ. deviate
+   গ. alleviate
+   ঘ. Accompany
+
+3. **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) Bird fly in the sky.  
+   (খ) The bird flies in the sky.  
+   (গ) A bird fly in the sky.  
+   (ঘ) A bird fly in sky  
+   **উত্তর: খ**
+
+4. **The Showing ______** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+   (a) Off  
+   (b) Up  
+   (c) On  
+   (d) in  
+   **Ans: a**
+
+5. **Fill in the blank: ‘Smita was so sound asleep that it was most difficult to ______ her.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) rise  
+   (খ) arise  
+   (গ) rouse  
+   (ঘ) raise
+
+6. **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) Out  
+   (b) Down  
+   (c) On  
+   (d) Away  
+   **Ans: d**
+
+7. **The tiger fell ______ prey. **Ans: Upon**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+8. **Do not sit on a ______ chair. **Ans: broken**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+9. **The meeting has been ______ due to the demise of the Minister.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) called for  
+   b) called off  
+   c) called out  
+   d) called on
+
+10. **Put the right word in the following gap: Climate is ______ of environment.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) state  
+   (খ) situation  
+   (গ) rank  
+   (ঘ) sire
+
+11. **'Put up with' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) be excited  
+   (খ) complain  
+   (গ) hate  
+   (ঘ) tolerate
+
+12. **Every man will fall a ______ to death.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) prey  
+   (খ) pray  
+   (গ) victim  
+   (ঘ) virtual
+
+13. **First language means ______ language.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) important  
+   (খ) main  
+   (গ) official  
+   (ঘ) natural
+
+14. **BCIC is looking ______ engineers for recruitment.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) at  
+   (খ) for  
+   (গ) on  
+   (ঘ) after
+
+15. **After see that he told, ______ for tat."** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) tot  
+   (খ) tut  
+   (গ) tit  
+   (ঘ) tet
+
+16. **Karim memorizing carry ______ the holy Quran?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) on  
+   (খ) out  
+   (গ) off  
+   (ঘ) for
+
+17. **It works hard, we are ______ progress.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) Taking  
+   (খ) Having  
+   (গ) Making  
+   (ঘ) Doing
+
+18. **While living in poverty, the poet had to a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+   a) see through  
+   b) put up with  
+   c) pass by  
+   d) full back
+
+19. **Choose the correct translation of the sentence- “You should fight shy of an evil company”.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. তোমার খারাপ সংস্থা থেকে দূরে থাকা উচিত  
+   b. তোমার খারাপ সংস্থার লোকদের সাথে মারামারি করা উচিত  
+   c. তোমার বাজে লোকদের সাথে মারামারি করা উচিত  
+   d. তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত
+
+20. **If a part of a speech or writing breaks the theme, it is called-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) pomposity  
+   (b) digression  
+   (c) exaggeration  
+   (d) anti-climax
+
+21. **The comparison of unlike things using the words like on as is known to be –** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) metaphor  
+   (b) simile  
+   (c) alliteration  
+   (d) personification
+
+22. **In English grammar, _______ deals with formation of sentences.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) Morphology  
+   (b) Etymology  
+   (c) Syntax  
+   (d) Semantics
+
+23. **Look ________ the word in the dictionary (preposition)** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+   a) In  
+   b) up  
+   c) into  
+   d) at
+
+24. **Cutting back on benefits has been used as a ______ of increasing profit margin.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) means  
+   (b) policy  
+   (c) method  
+   (d) program
+
+25. **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) complicated  
+   (b) engaged  
+   (c) essential  
+   (d) fanciful
 
 ### Parts of Speech & Sentence Elements (24)
 
@@ -828,141 +1022,6 @@
    (b) Clause  
    (c) Idioms  
    (d) Gerund
-
-### Idioms, Phrasal Verbs & Vocabulary Usage (23)
-
-1. **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) Bird fly in the sky.  
-   (খ) The bird flies in the sky.  
-   (গ) A bird fly in the sky.  
-   (ঘ) A bird fly in sky  
-   **উত্তর: খ**
-
-2. **The Showing ______** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
-   (a) Off  
-   (b) Up  
-   (c) On  
-   (d) in  
-   **Ans: a**
-
-3. **Fill in the blank: ‘Smita was so sound asleep that it was most difficult to ______ her.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) rise  
-   (খ) arise  
-   (গ) rouse  
-   (ঘ) raise
-
-4. **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) Out  
-   (b) Down  
-   (c) On  
-   (d) Away  
-   **Ans: d**
-
-5. **The tiger fell ______ prey. **Ans: Upon**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-6. **Do not sit on a ______ chair. **Ans: broken**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-7. **The meeting has been ______ due to the demise of the Minister.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) called for  
-   b) called off  
-   c) called out  
-   d) called on
-
-8. **Put the right word in the following gap: Climate is ______ of environment.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) state  
-   (খ) situation  
-   (গ) rank  
-   (ঘ) sire
-
-9. **'Put up with' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) be excited  
-   (খ) complain  
-   (গ) hate  
-   (ঘ) tolerate
-
-10. **Every man will fall a ______ to death.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) prey  
-   (খ) pray  
-   (গ) victim  
-   (ঘ) virtual
-
-11. **First language means ______ language.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) important  
-   (খ) main  
-   (গ) official  
-   (ঘ) natural
-
-12. **BCIC is looking ______ engineers for recruitment.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) at  
-   (খ) for  
-   (গ) on  
-   (ঘ) after
-
-13. **After see that he told, ______ for tat."** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) tot  
-   (খ) tut  
-   (গ) tit  
-   (ঘ) tet
-
-14. **Karim memorizing carry ______ the holy Quran?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) on  
-   (খ) out  
-   (গ) off  
-   (ঘ) for
-
-15. **It works hard, we are ______ progress.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) Taking  
-   (খ) Having  
-   (গ) Making  
-   (ঘ) Doing
-
-16. **While living in poverty, the poet had to a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
-   a) see through  
-   b) put up with  
-   c) pass by  
-   d) full back
-
-17. **Choose the correct translation of the sentence- “You should fight shy of an evil company”.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. তোমার খারাপ সংস্থা থেকে দূরে থাকা উচিত  
-   b. তোমার খারাপ সংস্থার লোকদের সাথে মারামারি করা উচিত  
-   c. তোমার বাজে লোকদের সাথে মারামারি করা উচিত  
-   d. তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত
-
-18. **If a part of a speech or writing breaks the theme, it is called-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) pomposity  
-   (b) digression  
-   (c) exaggeration  
-   (d) anti-climax
-
-19. **The comparison of unlike things using the words like on as is known to be –** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) metaphor  
-   (b) simile  
-   (c) alliteration  
-   (d) personification
-
-20. **In English grammar, _______ deals with formation of sentences.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) Morphology  
-   (b) Etymology  
-   (c) Syntax  
-   (d) Semantics
-
-21. **Look ________ the word in the dictionary (preposition)** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
-   a) In  
-   b) up  
-   c) into  
-   d) at
-
-22. **Cutting back on benefits has been used as a ______ of increasing profit margin.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
-   (a) means  
-   (b) policy  
-   (c) method  
-   (d) program
-
-23. **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
-   (a) complicated  
-   (b) engaged  
-   (c) essential  
-   (d) fanciful
 
 ### Active & Passive Voice (16)
 
@@ -1157,7 +1216,100 @@
    (c) mice  
    (d) crises
 
-### Articles & Determiners (13)
+### Narration (Direct & Indirect Speech) (15)
+
+1. **Pick appropriate word and complete the sentence: [ উপযুক্ত শব্দ বেছে নিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘We asked him why he telephoned earlier.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) did not  
+   (b) has not  
+   (c) had not  
+   (d) would not
+
+2. **He said, “Can you sing?” And I said, “No.”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) He asked me that could I sing and I refused.  
+   (b) He asked me if I could sing and I said that I couldn't.  
+   (c) I denied, when he asked me if I could sing.  
+   (d) He asked me if I could sing and I said no.
+
+3. **He said, “Will you listen to such a man?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) He asked them will you listen to such a man.  
+   (b) He asked them are you listening to such a man.  
+   (c) He asked them whether they would listen to such a man.  
+   (d) He asked them whether they will listen to such a man.
+
+4. **The Manager said, “Well, what can I do for you?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) The Manager asked what he could do for him.  
+   (b) The Manager wondered what he could do for him.  
+   (c) The Manager wanted to know what he could do for him.  
+   (d) The Manager said that he could do anything for him.
+
+5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) The man emphatically refused to confer guilt.  
+   খ) The man was stubborn enough to confer.  
+   গ) The man refused to confers his guilt.  
+   ঘ) The man told that he did not confers guilt.
+
+6. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   (a) did not  
+   (b) has not  
+   (c) had not  
+   (d) would not
+
+7. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+   (a) The Manager asked what he could do for him.  
+   (b) The Manager wondered what he could do for him.  
+   (c) The Manager wanted to know what he could do for him.  
+   (d) The Manager said that he couldn't do anything for him.
+
+8. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+   (a) He asked me that could I sing and I refused.  
+   (b) He asked me if I could sing and I said that I could't.  
+   (c) I denied, when he asked me if I could sing.  
+   (d) He asked me if I could sing and I said no.
+
+9. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+   (a) He asked them will you listen to such a man.  
+   (b) He asked them are you listening to such a man.  
+   (c) He asked them whether they would listen to such a man.  
+   (d) He asked them whether they will listen to such a man.
+
+10. **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) He asked to me to read the holy Quran daily.  
+   (b) He asked me to read the holy Quran daily.  
+   (c) He asked me to do read the holy Quran daily.  
+   (d) He requested me to read the holy Quran daily.
+
+11. **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+   (ক) He asked me what a nice man I was.  
+   (খ) Respectfully he exclaimed with joy that I was a very nice man.  
+   (গ) Addressing me as sir, he respectfully exclaimed with joy that I was very nice man.  
+   (ঘ) He asked me what a nice man I was.  
+   **উত্তর: খ**
+
+12. **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) He thanked me  
+   (খ) He had thanked me  
+   (গ) He told me that thank you  
+   (ঘ) He wished thank to me.
+
+13. **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+   a) is finished  
+   b) was finished  
+   c) had finished  
+   d) not finished
+
+14. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+   (a) I told him not to go  
+   (b) I said him do not go  
+   (c) I advised him not to go  
+   (d) I requested him not to go
+
+15. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Father said that the earth had moved round the sun  
+   (b) Father said that the earth has moved round the sun  
+   (c) Father said that the earth moved round the sun  
+   (d) Father said that the earth moves round the sun
+
+### Articles & Determiners (14)
 
 1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) How much  
@@ -1165,147 +1317,84 @@
    c) What many  
    d) What
 
-2. **There is _____ milk in the bottle.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+2. **Omar Khayyam is seldom born.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. A
+   খ. The
+   গ. An
+   ঘ. Only
+
+3. **There is _____ milk in the bottle.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. very few  
    খ. a little  
    গ. very little  
    ঘ. small
 
-3. **Indicate the correct sentence ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+4. **Indicate the correct sentence ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) An ant is the intelligent insect  
    (b) The ant is an intelligent insect  
    (c) A ant is the intelligent insect  
    (d) An ant is a intelligent insect
 
-4. **There is ______ on the roads today.** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+5. **There is ______ on the roads today.** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) Few traffics  
    (b) Very much traffic  
    (c) Too much traffic  
    (c) Too many traffic  
    **Ans: c**
 
-5. **Which is the correct article? metre is ______ unit of length.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+6. **Which is the correct article? metre is ______ unit of length.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) an  
    (খ) a  
    (গ) the  
    (ঘ) no article required
 
-6. **Choose the right determined: ‘You can park on ______ side of the street’.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+7. **Choose the right determined: ‘You can park on ______ side of the street’.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) both  
    (খ) many  
    (গ) either  
    (ঘ) these
 
-7. **There are ______ opportunities to learn from this excellent project.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+8. **There are ______ opportunities to learn from this excellent project.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Plentiful  
    b) many  
    c) likely  
    d) unlikely
 
-8. **As ______ of the students can afford this high tuition fee, will need scholarships.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+9. **As ______ of the students can afford this high tuition fee, will need scholarships.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) few/most  
    b) none/nobody  
    c) some/they  
    d) few/none
 
-9. **Choose the correct answer ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+10. **Choose the correct answer ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) The gold is a precious metal  
    (খ) A gold is a precious metal.  
    (গ) Gold is a precious metal.  
    (ঘ) Gold is precious metal.
 
-10. **I have enrolled of ________ European University.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+11. **I have enrolled of ________ European University.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. a  
    b. an  
    c. the  
    d. no article
 
-11. **Which word is the determiner in the sentence “Will it take much time?”** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+12. **Which word is the determiner in the sentence “Will it take much time?”** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Will  
    (b) take  
    (c) much  
    (d) time
 
-12. **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922]*  
+13. **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922]*  
    (a) more/less  
    (b) less/fewer  
    (c) more/much  
    (d) many/little
 
-13. **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+14. **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) The/the/the/a  
    (b) The/a/the/the  
    (c) A/a/the/a  
    (d) The/the/a/the
-
-### Narration (Direct & Indirect Speech) (11)
-
-1. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) The man emphatically refused to confer guilt.  
-   খ) The man was stubborn enough to confer.  
-   গ) The man refused to confers his guilt.  
-   ঘ) The man told that he did not confers guilt.
-
-2. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) did not  
-   (b) has not  
-   (c) had not  
-   (d) would not
-
-3. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) The Manager asked what he could do for him.  
-   (b) The Manager wondered what he could do for him.  
-   (c) The Manager wanted to know what he could do for him.  
-   (d) The Manager said that he couldn't do anything for him.
-
-4. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) He asked me that could I sing and I refused.  
-   (b) He asked me if I could sing and I said that I could't.  
-   (c) I denied, when he asked me if I could sing.  
-   (d) He asked me if I could sing and I said no.
-
-5. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) He asked them will you listen to such a man.  
-   (b) He asked them are you listening to such a man.  
-   (c) He asked them whether they would listen to such a man.  
-   (d) He asked them whether they will listen to such a man.
-
-6. **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) He asked to me to read the holy Quran daily.  
-   (b) He asked me to read the holy Quran daily.  
-   (c) He asked me to do read the holy Quran daily.  
-   (d) He requested me to read the holy Quran daily.
-
-7. **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
-   (ক) He asked me what a nice man I was.  
-   (খ) Respectfully he exclaimed with joy that I was a very nice man.  
-   (গ) Addressing me as sir, he respectfully exclaimed with joy that I was very nice man.  
-   (ঘ) He asked me what a nice man I was.  
-   **উত্তর: খ**
-
-8. **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) He thanked me  
-   (খ) He had thanked me  
-   (গ) He told me that thank you  
-   (ঘ) He wished thank to me.
-
-9. **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
-   a) is finished  
-   b) was finished  
-   c) had finished  
-   d) not finished
-
-10. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
-   (a) I told him not to go  
-   (b) I said him do not go  
-   (c) I advised him not to go  
-   (d) I requested him not to go
-
-11. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
-   (a) Father said that the earth had moved round the sun  
-   (b) Father said that the earth has moved round the sun  
-   (c) Father said that the earth moved round the sun  
-   (d) Father said that the earth moves round the sun
 
 ### Word Formation (Noun, Verb & Adjective Derivatives) (9)
 
@@ -1364,366 +1453,376 @@
    c. acquire  
    d. aquifer
 
-### Off-topic / Misplaced (3)
+## Vocabulary, Synonyms & Antonyms (84)
 
-1. **Which clause is required in an SQL query for getting information from a database?[ ডাটাবেজ থেকে তথ্য পাওয়ার জন্য SQL কুয়েরিতে কোন ক্লজটি প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
-   (a) Update  
-   (b) Select  
-   (c) Create  
-   (d) Isolation
+1. **নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Diagnosis
+   খ. Rebuild
+   গ. Manufacture
+   ঘ. Postmortem
 
-2. **What does RAM stand for? [ RAM এর পূর্ণরূপ কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
-   (a) Read Access Memory  
-   (b) Random Access Memory  
-   (c) Rapid Access Machine  
-   (d) Read Active Memory
+2. **নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Candid
+   খ. Direct
+   গ. Forthright
+   ঘ. Genuine
 
-3. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (a) 16th December  
-   (b) 17th April  
-   (c) 26th March  
-   (d) 14th December
+3. **নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Kind : Cruel
+   খ. Slow : Sluggish
+   গ. Stale : Fresh
+   ঘ. Truth : Lie
 
-## Vocabulary, Synonyms & Antonyms (79)
-
-1. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) preference  
-   খ) mandatory  
-   গ) optional  
-   ঘ) choiceable
-
-2. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) Collection of books  
-   খ) History of books  
-   গ) Worshipper of books  
-   ঘ) Book on biology
-
-3. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) emulate  
-   খ) copy  
-   গ) simulate  
-   ঘ) alter
-
-4. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) mourners  
-   খ) pallbearers  
-   গ) grave diggers  
-   ঘ) processioners
-
-5. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) Dirohea  
-   খ) Diarrhoea  
-   গ) Dirrohea  
-   ঘ) Dirrhoea
-
-6. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) observe  
-   খ) memorise  
-   গ) forget  
-   ঘ) overlook
-
-7. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-   ক) Librarian  
-   খ) architect  
-   গ) curator  
-   ঘ) janitor
-
-8. **The report was so "recondite" that even experienced readers struggled to understand it. What is the meaning of "recondite"?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Simple  
-   খ. Obscure  
-   গ. Popular  
-   ঘ. Obvious
-
-9. **The new regulations were introduced to _______ the risk of accidents.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Amplify  
-   খ. mitigate  
-   গ. Provoke  
-   ঘ. Disregard
-
-10. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
-   (a) Calligrapher  
-   (b) Lexicographer  
-   (c) Cartographer  
-   (d) Choreographer
-
-11. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
-   (a) Vulnerable  
-   (b) Elastic  
-   (c) Rigid  
-   (d) Lazy
-
-12. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
-   (a) Official  
-   (b) Literary  
-   (c) Honorable  
-   (d) Salaried
-
-13. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
-   (a) Look up from  
-   (b) In the face of  
-   (c) Barking on
-
-14. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-   ক. Malignity
-   খ. Revolt
-   গ. Moron
-   ঘ. Deep
-
-15. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) Contract: Agreement  
-   (b) Deed: Attorney  
-   (c) Title: Estate  
-   (d) Job: Loyalty
-
-16. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+4. **Which of the following is the opposite of the word INGENIOUS? [ INGENIOUS শব্দটির বিপরীত অর্থ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) Crafty  
    (b) Inane  
    (c) Incompetent  
    (d) Skillful
 
-17. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+5. **The synonym of ENIGMA is— [ ENIGMA শব্দটির সমার্থক শব্দ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) Obstruction  
    (b) Nonsense  
    (c) Flaw  
    (d) Puzzle
 
-18. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+6. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) preference  
+   খ) mandatory  
+   গ) optional  
+   ঘ) choiceable
+
+7. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) Collection of books  
+   খ) History of books  
+   গ) Worshipper of books  
+   ঘ) Book on biology
+
+8. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) emulate  
+   খ) copy  
+   গ) simulate  
+   ঘ) alter
+
+9. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) mourners  
+   খ) pallbearers  
+   গ) grave diggers  
+   ঘ) processioners
+
+10. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) Dirohea  
+   খ) Diarrhoea  
+   গ) Dirrohea  
+   ঘ) Dirrhoea
+
+11. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) observe  
+   খ) memorise  
+   গ) forget  
+   ঘ) overlook
+
+12. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+   ক) Librarian  
+   খ) architect  
+   গ) curator  
+   ঘ) janitor
+
+13. **The report was so "recondite" that even experienced readers struggled to understand it. What is the meaning of "recondite"?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Simple  
+   খ. Obscure  
+   গ. Popular  
+   ঘ. Obvious
+
+14. **The new regulations were introduced to _______ the risk of accidents.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Amplify  
+   খ. mitigate  
+   গ. Provoke  
+   ঘ. Disregard
+
+15. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) Calligrapher  
+   (b) Lexicographer  
+   (c) Cartographer  
+   (d) Choreographer
+
+16. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) Vulnerable  
+   (b) Elastic  
+   (c) Rigid  
+   (d) Lazy
+
+17. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Official  
+   (b) Literary  
+   (c) Honorable  
+   (d) Salaried
+
+18. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+   (a) Look up from  
+   (b) In the face of  
+   (c) Barking on
+
+19. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. Malignity
+   খ. Revolt
+   গ. Moron
+   ঘ. Deep
+
+20. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+   (a) Contract: Agreement  
+   (b) Deed: Attorney  
+   (c) Title: Estate  
+   (d) Job: Loyalty
+
+21. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+   (a) Crafty  
+   (b) Inane  
+   (c) Incompetent  
+   (d) Skillful
+
+22. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+   (a) Obstruction  
+   (b) Nonsense  
+   (c) Flaw  
+   (d) Puzzle
+
+23. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Epistemology is the branch of philosophy concerned with knowledge  
    b) The study of the nature and scope of knowledge.  
    c) The study of human behavior and cognition.  
    d) The study of moral principles and values.
 
-19. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+24. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Transform  
    b) Lubricant  
    c) Pure  
    d) Hazy
 
-20. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+25. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Opeque  
    খ. illiterate  
    গ. Obscure  
    ঘ. Immature
 
-21. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+26. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Cheat  
    খ. Authentic  
    গ. Contaminate  
    ঘ. Adulterate
 
-22. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+27. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. example  
    খ. priority  
    গ. importance  
    ঘ. none
 
-23. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+28. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) rigid  
    (b) hard  
    (c) flexible  
    (d) inflexible
 
-24. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+29. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) Anno meridiem  
    (খ) After morning  
    (গ) Ante meridiem  
    (ঘ) Anti-meriden  
    **উত্তর: গ**
 
-25. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+30. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) small  
    (খ) unclear  
    (গ) unknown  
    (ঘ) difficult  
    **উত্তর: খ**
 
-26. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+31. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) in the past  
    (খ) at this moment  
    (গ) in the recent time  
    (ঘ) one more time  
    **উত্তর: গ**
 
-27. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+32. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Trivial  
    (খ) Essential  
    (গ) Negligible  
    (ঘ) Worthy  
    **উত্তর: খ**
 
-28. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+33. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) encourage  
    (খ) impede  
    (গ) increase  
    (ঘ) promote  
    **উত্তর: খ**
 
-29. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+34. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) International English Language Teaching System  
    (খ) International English Language Testing Skill  
    (গ) International English Language Testing System  
    (ঘ) International English Language Teaching Skill  
    **উত্তর: গ**
 
-30. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+35. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) plenty  
    (খ) abundant  
    (গ) brave  
    (ঘ) scanty
 
-31. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+36. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) obedient  
    (খ) disobedient  
    (গ) hostile  
    (ঘ) friendly
 
-32. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+37. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) terminal  
    (খ) harbour  
    (গ) hanger  
    (ঘ) hangar
 
-33. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+38. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) oncologist  
    (খ) pathologist  
    (গ) urologist  
    (ঘ) gynecologist
 
-34. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+39. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Consumer
 
-35. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+40. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Dignified
 
-36. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+41. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Irrelevant
 
-37. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+42. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-38. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+43. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-39. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+44. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Psychiatry: Mind  
    b) Skin: Allergy  
    c) Antibiotics: Fever  
    d) Fracture: Plaster
 
-40. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+45. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Disobey  
    b) Contradict  
    c) Reject  
    d) Obscure
 
-41. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+46. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) kind  
    b) ample  
    c) Magnificent  
    d) candid
 
-42. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+47. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) weak  
    b) bad  
    c) Small  
    d) unattainable
 
-43. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+48. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) সাপ্তাহিক  
    (খ) পাক্ষিক  
    (গ) মাসিক  
    (ঘ) ত্রৈমাসিক
 
-44. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+49. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) laugh  
    (খ) relaxed  
    (গ) sit  
    (ঘ) meditate
 
-45. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+50. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Balled  
    (খ) Elegy  
    (গ) Hymn  
    (ঘ) Dirge
 
-46. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+51. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (a) to learn  
    (b) to cry  
    (c) to drink  
    (d) to acquire  
    **Ans: c**
 
-47. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+52. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Adversely  
    (খ) Negatively  
    (গ) Disapprovingly  
    (ঘ) Respectfully
 
-48. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+53. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Aggregate  
    (খ) ensemble  
    (গ) bulk  
    (ঘ) ratio
 
-49. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+54. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
    b) superficial  
    c) frankness  
    d) openness
 
-50. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+55. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) undertakers  
    b) supporters  
    c) pallbearers  
    d) mourners
 
-51. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+56. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) heat and dust  
    b) reproduction and death  
    c) hopes and aspirations  
    d) emerged and advanced
 
-52. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+57. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) destruction / disappear  
    b) destruction / disappearance  
    c) destructing / disappear  
    d) destruct/disappearance
 
-53. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+58. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. isolate  
    b. combine  
    c. divide  
    d. severs
 
-54. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+59. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. knowledgeable  
    b. angry  
    c. illiterate  
    d. smart
 
-55. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+60. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Philanthropy  
    b) Misogyny  
    c) Benevolence  
    d) Misanthropy
 
-56. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+61. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) One who flirts with ladies  
    b) A person of narrow views  
    c) A hater of mankind  
    d) One who believe that God is in everything
 
-57. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+62. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Sweet:Sour  
    (b) Injure:Incapacitate  
    (c) Stout:Weak  
    (d) Hook:Crook
 
-58. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+63. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) temporary  
    (b) permanent  
    (c) transparent  
    (d) short-lived
 
-59. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+64. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Dissent  
    (b) Quarrel  
    (c) Stipulation  
@@ -1735,121 +1834,121 @@
    গ. Moron
    ঘ. Deep
 
-60. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+65. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Complicated  
    B. Destined  
    C. Linked  
    D. Complex
 
-61. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+66. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Annoyed  
    B. Gloomy  
    C. Moody  
    D. Displeased
 
-62. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+67. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Soothing  
    B. Frightening  
    C. Scaring  
    D. Horrible
 
-63. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+68. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Moratorium  
    B. Deferment  
    C. Preemption  
    D. Bed debt
 
-64. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+69. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Non Initiative  
    b) Iminitiative  
    c) Uninitiative  
    d) None of these.
 
-65. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+70. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Obligatory  
    b) Obligative  
    c) Obligator  
    d) Obligate
 
-66. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+71. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) To get rid of something or stop using something  
    b) To do pass away  
    c) To remove it completely or put an end to it  
    d) all of these
 
-67. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+72. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Sprang  
    b) Springed  
    c) Spring  
    d) All of these
 
-68. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+73. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Opening  
    খ. Bureau  
    গ. Consor  
    ঘ. Pamphlet
 
-69. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+74. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Urge  
    খ. Permit  
    গ. Instigate  
    ঘ. Deceive
 
-70. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+75. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Grand  
    (b) dignified  
    (c) elevated  
    (d) mean
 
-71. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+76. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Condemne  
    (b) accuse  
    (c) forgive  
    (d) convict
 
-72. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+77. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) temper  
    (b) imitation  
    (c) composure  
    (d) anger
 
-73. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+78. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) dedicated  
    (b) erudite  
    (c) pragmatic  
    (d) benevolent
 
-74. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+79. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Taciturn  
    (b) Servile  
    (c) Unequivocal  
    (d) Synoptic
 
-75. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+80. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Consume  
    (b) Absolve  
    (c) Mitigate  
    (d) Engage
 
-76. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+81. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Commend  
    (b) Absolve  
    (c) Admonish  
    (d) Worship
 
-77. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+82. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Joey  
    (b) Filly  
    (c) Vixen  
    (d) Calf
 
-78. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+83. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Graphical thing  
    (b) Writing about  
    (c) Graph sheet  
    (d) Painting on graph
 
-79. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+84. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Anonymous  
    (b) Pseudonym  
    (c) Nickname  
@@ -2046,139 +2145,151 @@
    (c) Possessive  
    (d) Self-destruction
 
-## English Literature (23)
+## English Literature (25)
 
-1. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **William Shakespeare was born in ....** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+   a. 1546  
+   b. 1564  
+   c. 1616  
+   d. 1761
+
+2. **Who is the author of the drama 'You never can tell'?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+   a. William Shakespeare  
+   b. George Bernard Shaw  
+   c. Ben Jonson  
+   d. Christopher Marlowe
+
+3. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) A heroic depiction  
    খ) A historical fiction  
    গ) A long narrative poem  
    ঘ) A collection of poems
 
-2. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
+4. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Milton  
    খ) John Webster  
    গ) John Kyd  
    ঘ) Shakespeare
 
-3. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) when wears a crown  
    খ) which wears a crown  
    গ) that wears a crown  
    ঘ) who wears a crown
 
-4. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+6. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) William Shakespeare  
    খ) William Wordsworth  
    গ) John Keats  
    ঘ) Robert Frost
 
-5. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+7. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. William Shakespeare  
    খ. George Bernard Shaw  
    গ. Ben Jonson  
    ঘ. Christopher Marlowe
 
-6. **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+8. **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1616  
    খ. 1664  
    গ. 1493  
    ঘ. 1564
 
-7. **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+9. **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1660-1798  
    খ. 1798-1832  
    গ. 1832-1901  
    ঘ. 1649-1660
 
-8. **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+10. **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Charles Dickens  
    খ. Hermanne Melvile  
    গ. Earnest Hemingway  
    ঘ. Thomas Hardy
 
-9. **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+11. **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. A romance  
    খ. A novel  
    গ. A long poem  
    ঘ. A long prose
 
-10. **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+12. **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Milton  
    খ. John Keats  
    গ. S.T. Coleridge  
    ঘ. William Wordsworth
 
-11. **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+13. **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Keats  
    খ. John Donne  
    গ. William Blake  
    ঘ. Mark Spenser
 
-12. **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+14. **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Izaak Walton  
    খ. Samuel Johnson  
    গ. Samuel Butler  
    ঘ. S. T. Coleridge
 
-13. **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+15. **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) William Shakespeare  
    (খ) William Wordsworth  
    (গ) W. S. Maugham  
    (ঘ) T. S. Eliot  
    **উত্তর: গ**
 
-14. **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+16. **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: William Wordsworth
 
-15. **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+17. **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Ben Johnson  
    (খ) T.S. Eliot  
    (গ) G.B. Shaw  
    (ঘ) Joseph Conrad
 
-16. **Who wrote "The Solitary Reaper"?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+18. **Who wrote "The Solitary Reaper"?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) P.B. Shelley  
    (খ) William Wordsworth  
    (গ) Alfred Tennyson  
    (ঘ) Mathew Arnold
 
-17. **Who wrote 'Arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+19. **Who wrote 'Arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (a) Ben Jonson  
    (b) T.S. Eliot  
    (c) G.B. Shaw  
    (d) Joseph Conrad
 
-18. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+20. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Boswell  
    b) Ben Jonson  
    c) Samuel Johnson  
    d) Milton
 
-19. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+21. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) J.K Rowling  
    (b) J.R.R Tolkein  
    (c) Dr. Seus  
    (d) W. B. Yeats
 
-20. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+22. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Sohaib Akhter  
    (b) Sachin Tendulkar  
    (c) Sir Don Bradman  
    (d) Tiger Woods
 
-21. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+23. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) leo Tolstoy  
    b) Jawaharlal Nehru  
    c) A.P.J abdul kalam  
    d) Rabindranath Tagore
 
-22. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+24. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) The Merchant of Venice  
    (b) Othello  
    (c) Romeo and Juliet  
    (d) None
 
-23. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+25. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Ralph Ellison  
    (b) Ernest Hemingway  
    (c) Joseph Conrad  

@@ -1,25 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 143 questions
+**Table of Contents** — 4 subtopics · 140 questions
 
-- [Circuits & Components (104)](#circuits--components-104)
+- [Circuits & Components (102)](#circuits--components-102)
   - [Power Systems, Transformers, Machines & Protection (26)](#power-systems-transformers-machines--protection-26)
   - [Circuit Analysis & Network Theorems (25)](#circuit-analysis--network-theorems-25)
   - [Transistors, Op-Amps & Amplifier Circuits (23)](#transistors-op-amps--amplifier-circuits-23)
+  - [Semiconductor Devices & Diodes (15)](#semiconductor-devices--diodes-15)
   - [Passive Components & Materials (13)](#passive-components--materials-13)
-  - [Semiconductor Devices & Diodes (13)](#semiconductor-devices--diodes-13)
-  - [Signals & Waveforms (Misplaced) (3)](#signals--waveforms-misplaced-3)
-  - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
-- [Power Systems & Generation (19)](#power-systems--generation-19)
-  - [Power Systems & Generation (16)](#power-systems--generation-16)
-  - [Off-topic / Misplaced (Mechanical Engineering) (3)](#off-topic--misplaced-mechanical-engineering-3)
-- [Signals & Systems (15)](#signals--systems-15)
+- [Signals & Systems (17)](#signals--systems-17)
+- [Power Systems & Generation (16)](#power-systems--generation-16)
 - [Diodes & Rectifiers (5)](#diodes--rectifiers-5)
 
 <!-- TOC END -->
 
 ---
 
-## Circuits & Components (104)
+## Circuits & Components (102)
 
 ### Power Systems, Transformers, Machines & Protection (26)
 
@@ -458,6 +454,98 @@
    গ. শূন্য
    ঘ. অনেক বড়
 
+### Semiconductor Devices & Diodes (15)
+
+1. **Which semiconductor material is most commonly used in electronic devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) Copper  
+   (b) Silicon  
+   (c) Aluminum  
+   (d) Iron
+
+2. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) Quantum mechanical tunneling  
+   (b) Zener breakdown  
+   (c) Avalanche breakdown  
+   (d) lonization tunneling
+
+3. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) গ্রাউন্ড  
+   b) ইলেকট্রন প্রবাহের দিক  
+   c) অ্যানোড কারেন্ট প্রবাহের দিক  
+   d) বিদ্যুৎ (current) প্রবাহের দিক
+
+4. **একটি ডায়োডে ডিপলেশন লেয়ার কখন তৈরি হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ফরওয়ার্ড বায়াস করলে  
+   (খ) রিভার্স বায়াস করলে  
+   (গ) ডায়োড তৈরির সময়  
+   (ঘ) তাপমাত্রা বাড়লে  
+   **Ans: গ**
+
+5. **ব্রেকডাউন ঘটলে জিনার ডায়োডের ক্ষেত্রে কোনটি প্রায় অপরিবর্তিত থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ভোল্টেজ  
+   (খ) কারেন্ট  
+   (গ) ইম্পিডেন্স  
+   (ঘ) ক্যাপাসিটেন্স  
+   **Ans: ক**
+
+6. **ফুল-ওয়েভ রেক্টিফায়ারের কর্মদক্ষতা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ৪০.৬%  
+   (খ) ৮১.২%  
+   (গ) ৯১.৬%  
+   (ঘ) ১০০%  
+   **Ans: খ**
+
+7. **নিম্নের কোনটি চার লেয়ার বিশিষ্ট ডিভাইস?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** সিলিকন কন্ট্রোল রেক্টিফায়ার
+
+8. **নিচের কোন ইলেকট্রনিক্স যন্ত্র AC থেকে DC তৈরি করতে পারে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. Diode  
+   B. Transistor  
+   C. JET  
+   D. FET
+
+9. **ট্রানজিস্টরের সাথে ডায়াড বা রেজিস্টর এবং ক্যাপাসিটর দিয়ে তৈরি পূর্ণাঙ্গ সার্কিটকে কী বলে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. Motherboard  
+   B. RAM  
+   C. Processor  
+   D. IC
+
+10. **সিলিকনের সাথে কোন পদার্থ যোগ করলে তা p-টাইপে পরিণত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. ফসফরাস  
+   B. বোরন  
+   C. হাইড্রোজেন  
+   D. কার্বন
+
+11. **Which type of capacitance form in forward bias.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) Transition  
+   b) Junction  
+   c) Diffusion Capacitance  
+   d) a & b
+
+12. **What is the name of the following symbol?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) FET  
+   b) JFET  
+   c) Schottky Diode  
+   d) SCR
+
+13. **When there is no forbidden region between the conductance band and valence band, the substance is called.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+   A. semiconductor  
+   B. super conductor  
+   C. conductor  
+   D. insulator
+
+14. **At absolute zero temperature, a semiconductor behaves as a/an-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+   (a) Good conductor  
+   (b) Superconductor  
+   (c) Insulator  
+   (d) Variable resistor
+
+15. **Which of the following is used for manufacturing chips?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+   A) Control bus  
+   B) Control unit  
+   C) Parity unit  
+   D) Semiconductor
+
 ### Passive Components & Materials (13)
 
 1. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -538,119 +626,118 @@
    c) Diamagnetic  
    d) Bipolar
 
-### Semiconductor Devices & Diodes (13)
+## Signals & Systems (17)
 
-1. **Which semiconductor material is most commonly used in electronic devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
-   (a) Copper  
-   (b) Silicon  
-   (c) Aluminum  
-   (d) Iron
+1. **Which of the following is an appropriate explanation of feedback control?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
+   (a) It performs control in a fixed order regardless of changes in the system.  
+   (b) It performs control so that the output stays close to the target value.  
+   (c) It performs control only when the system stops.  
+   (d) It performs control without using the output information.
 
-2. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
-   (a) Quantum mechanical tunneling  
-   (b) Zener breakdown  
-   (c) Avalanche breakdown  
-   (d) lonization tunneling
+2. **Which one of the following is true for Entropy?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+   (a) $\sum_i P_i \log_2 P_i$  
+   (b) $-\sum_i \log_2 P_i$  
+   (c) $-\sum_i P_i \log_2 P_i$  
+   (d) None
 
-3. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) গ্রাউন্ড  
-   b) ইলেকট্রন প্রবাহের দিক  
-   c) অ্যানোড কারেন্ট প্রবাহের দিক  
-   d) বিদ্যুৎ (current) প্রবাহের দিক
+3. **The transfer function of an LTI system is given as \frac{1}{s+2}. What is the value of its impulse response at t=0?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) 0.0  
+   (খ) 0.689  
+   (গ) 1.0  
+   (ঘ) 1.5
 
-4. **একটি ডায়োডে ডিপলেশন লেয়ার কখন তৈরি হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ফরওয়ার্ড বায়াস করলে  
-   (খ) রিভার্স বায়াস করলে  
-   (গ) ডায়োড তৈরির সময়  
-   (ঘ) তাপমাত্রা বাড়লে  
+4. **A loss-less transmission line has L=8.5\text{ nH/m} and C=300\text{ pF/m}. What is the characteristic impedance of the line?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) 50\Omega  
+   (খ) 5.32\Omega  
+   (গ) 8.92\Omega  
+   (ঘ) 4.32\Omega
+
+5. **A voltage source supplies a signal of constant amplitude from 0 to 40kHz to a RC filter (low-pass). The load resistor experiences the maximum voltage at ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+   (ক) 10\text{kHz}  
+   (খ) 40\text{kHz}  
+   (গ) 18\text{kHz}  
+   (ঘ) DC
+
+6. **অ্যাম্প্লিচিউড মডুলেশনে কি ঘটে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+   (ক) সিগন্যালের অ্যাম্প্লিচিউড পরিবর্তিত হয়  
+   (খ) সিগন্যালের ফ্রিকুয়েন্সি পরিবর্তিত হয়  
+   (গ) ক্যারিয়ার অ্যাম্প্লিচিউড পরিবর্তিত হয়  
+   (ঘ) ক্যারিয়ার ফ্রিকুয়েন্সি পরিবর্তিত হয়  
    **Ans: গ**
 
-5. **ব্রেকডাউন ঘটলে জিনার ডায়োডের ক্ষেত্রে কোনটি প্রায় অপরিবর্তিত থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ভোল্টেজ  
-   (খ) কারেন্ট  
-   (গ) ইম্পিডেন্স  
-   (ঘ) ক্যাপাসিটেন্স  
-   **Ans: ক**
+7. **Which of the following statement holds true for the divergence of electric and magnetic flux densities?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+   (ক) Both are zero  
+   (খ) These are zero for static flux densities but non-zero for time-varying flux densities  
+   (গ) It is zero for electric flux densities  
+   (ঘ) It is zero for magnetic flux densities.
 
-6. **ফুল-ওয়েভ রেক্টিফায়ারের কর্মদক্ষতা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ৪০.৬%  
-   (খ) ৮১.২%  
-   (গ) ৯১.৬%  
-   (ঘ) ১০০%  
-   **Ans: খ**
-
-7. **নিম্নের কোনটি চার লেয়ার বিশিষ্ট ডিভাইস?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   **Ans:** সিলিকন কন্ট্রোল রেক্টিফায়ার
-
-8. **নিচের কোন ইলেকট্রনিক্স যন্ত্র AC থেকে DC তৈরি করতে পারে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. Diode  
-   B. Transistor  
-   C. JET  
-   D. FET
-
-9. **ট্রানজিস্টরের সাথে ডায়াড বা রেজিস্টর এবং ক্যাপাসিটর দিয়ে তৈরি পূর্ণাঙ্গ সার্কিটকে কী বলে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. Motherboard  
-   B. RAM  
-   C. Processor  
-   D. IC
-
-10. **সিলিকনের সাথে কোন পদার্থ যোগ করলে তা p-টাইপে পরিণত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. ফসফরাস  
-   B. বোরন  
-   C. হাইড্রোজেন  
-   D. কার্বন
-
-11. **Which type of capacitance form in forward bias.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
-   a) Transition  
-   b) Junction  
-   c) Diffusion Capacitance  
-   d) a & b
-
-12. **When there is no forbidden region between the conductance band and valence band, the substance is called.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
-   A. semiconductor  
-   B. super conductor  
-   C. conductor  
-   D. insulator
-
-13. **At absolute zero temperature, a semiconductor behaves as a/an-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
-   (a) Good conductor  
-   (b) Superconductor  
-   (c) Insulator  
-   (d) Variable resistor
-
-### Signals & Waveforms (Misplaced) (3)
-
-1. **একটি সূষম সাইন তরঙ্গের পিক-টু-পিক ভোল্টেজ ২০ ভোল্ট হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+8. **একটি সূষম সাইন তরঙ্গের পিক-টু-পিক ভোল্টেজ ২০ ভোল্ট হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) তরঙ্গটির গড়মান ১০ ভোল্ট  
    (খ) তরঙ্গটির গড়মান ৭.০৭ ভোল্ট  
    (গ) তরঙ্গটির আর.এম.এস মান ৬.৩৭ ভোল্ট  
    (ঘ) তরঙ্গটির আর.এম.এস মান ১৪.১৪ ভোল্ট  
    **Ans: ঘ**
 
-2. **একটি তরঙ্গের পিরিয়ড ১০ মিলি সেকেন্ড হলে এটির ফ্রিকুয়েন্সি কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+9. **একটি তরঙ্গের পিরিয়ড ১০ মিলি সেকেন্ড হলে এটির ফ্রিকুয়েন্সি কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ১০ হার্টজ  
    (খ) ২০ হার্টজ  
    (গ) ৫০ হার্টজ  
    (ঘ) ১০০ হার্টজ  
    **Ans: ঘ**
 
-3. **Minimum SNR PC a pulg?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
-   a) Higher Channel Bandwidth  
-   b) Lower Signal Power  
-   c) Higher Signal Power  
-   d) None
+10. **ঢাকা বেতার কেন্দ্র মিডিয়াম ওয়েভে 630Hz এ অনুষ্ঠান সম্প্রচার করে। রেডিও তরঙ্গে বেগ 3 \times 10^8\text{ ms}^{-1} হলে তরঙ্গ। দৈর্ঘ্য কত হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. 476190m  
+   B. 476.19m  
+   C. 476190cm  
+   D. 476.19cm
 
-### Off-topic / Misplaced (1)
+11. **What is the output power in watts of the following three-stage system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*  
+   a) 0.431\text{ Watt}  
+   b) 0.5\text{ Watt}  
+   c) 18\text{ Watt}  
+   d) 0.0631\text{ Watt}
 
-1. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
-   (a) 13.5 nsec  
-   (b) 42 nsec  
-   (c) 7.56 nsec  
-   (d) 76 nsec
+12. **A sine wave is offset 1/6 cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+   (a) 60° and 1.046 rad  
+   (b) 30° and 0.5236 rad  
+   (c) 90° and 2.046 rad  
+   (d) 360° and 6.2832 rad
 
-## Power Systems & Generation (19)
+13. **What is the output power in watts of the following three-stage system?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*
+   ```text
+   Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
+   ```
 
-### Power Systems & Generation (16)
+   (a) 0.431 Watt  
+   (b) 0.5 Watt  
+   (c) 18 Watt  
+   (d) 0.0631 Watt
+
+14. **সিগন্যালের পারস্পরিক রূপান্তর করে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+   A) মডেম  
+   B) হাব  
+   C) রাউটার  
+   D) গেটওয়ে
+
+15. **একটি ওয়েভ এক সাইকেল এ যে দূরত্ব অতিক্রম করে তাকে বলে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+   A) Frequency  
+   B) Cycle  
+   C) Wave length  
+   D) None
+
+16. **The unit-impulse response of a system is given by c(t) = 0.5e^{-0.5t}. Its transformer function is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) 1/(s+2)  
+   (b) 1/(1+2s)  
+   (c) 2/(1+2s)  
+   (d) 2/(s+2)
+
+17. **A filter having a single continuous transmission band with neither the upper nor the lower cutoff frequencies is zero or infinite is called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) Band pass filter  
+   (b) Low pass filter  
+   (c) High pass filter  
+   (d) Band stop filter
+
+## Power Systems & Generation (16)
 
 1. **The power factor of a purely resistive load is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
    (a) 1  
@@ -735,123 +822,6 @@
    (b) Reduce sparking at brushes  
    (c) Provides smoother output  
    (d) Convert the induced AC to DC
-
-### Off-topic / Misplaced (Mechanical Engineering) (3)
-
-1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) IIND/60  
-   b) IIND/180  
-   c) 2IIND/60  
-   d) 2IIND/180
-
-2. **কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) মডুলার অব ইলাস্টিসিটি  
-   b) মডুলার অব ট্রাফনেস  
-   c) মডুলার অব রিজিডিটি  
-   d) উপরের কোনটিই নয়
-
-3. **একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
-   a) \frac{1}{2}  
-   b) 1  
-   c) 2  
-   d) 3
-
-## Signals & Systems (15)
-
-1. **Which of the following is an appropriate explanation of feedback control?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
-   (a) It performs control in a fixed order regardless of changes in the system.  
-   (b) It performs control so that the output stays close to the target value.  
-   (c) It performs control only when the system stops.  
-   (d) It performs control without using the output information.
-
-2. **Which one of the following is true for Entropy?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
-   (a) $\sum_i P_i \log_2 P_i$  
-   (b) $-\sum_i \log_2 P_i$  
-   (c) $-\sum_i P_i \log_2 P_i$  
-   (d) None
-
-3. **The transfer function of an LTI system is given as \frac{1}{s+2}. What is the value of its impulse response at t=0?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) 0.0  
-   (খ) 0.689  
-   (গ) 1.0  
-   (ঘ) 1.5
-
-4. **A loss-less transmission line has L=8.5\text{ nH/m} and C=300\text{ pF/m}. What is the characteristic impedance of the line?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) 50\Omega  
-   (খ) 5.32\Omega  
-   (গ) 8.92\Omega  
-   (ঘ) 4.32\Omega
-
-5. **A voltage source supplies a signal of constant amplitude from 0 to 40kHz to a RC filter (low-pass). The load resistor experiences the maximum voltage at ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
-   (ক) 10\text{kHz}  
-   (খ) 40\text{kHz}  
-   (গ) 18\text{kHz}  
-   (ঘ) DC
-
-6. **অ্যাম্প্লিচিউড মডুলেশনে কি ঘটে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) সিগন্যালের অ্যাম্প্লিচিউড পরিবর্তিত হয়  
-   (খ) সিগন্যালের ফ্রিকুয়েন্সি পরিবর্তিত হয়  
-   (গ) ক্যারিয়ার অ্যাম্প্লিচিউড পরিবর্তিত হয়  
-   (ঘ) ক্যারিয়ার ফ্রিকুয়েন্সি পরিবর্তিত হয়  
-   **Ans: গ**
-
-7. **Which of the following statement holds true for the divergence of electric and magnetic flux densities?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
-   (ক) Both are zero  
-   (খ) These are zero for static flux densities but non-zero for time-varying flux densities  
-   (গ) It is zero for electric flux densities  
-   (ঘ) It is zero for magnetic flux densities.
-
-8. **ঢাকা বেতার কেন্দ্র মিডিয়াম ওয়েভে 630Hz এ অনুষ্ঠান সম্প্রচার করে। রেডিও তরঙ্গে বেগ 3 \times 10^8\text{ ms}^{-1} হলে তরঙ্গ। দৈর্ঘ্য কত হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. 476190m  
-   B. 476.19m  
-   C. 476190cm  
-   D. 476.19cm
-
-9. **What is the output power in watts of the following three-stage system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*  
-   a) 0.431\text{ Watt}  
-   b) 0.5\text{ Watt}  
-   c) 18\text{ Watt}  
-   d) 0.0631\text{ Watt}
-
-10. **A sine wave is offset 1/6 cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
-   (a) 60° and 1.046 rad  
-   (b) 30° and 0.5236 rad  
-   (c) 90° and 2.046 rad  
-   (d) 360° and 6.2832 rad
-
-11. **What is the output power in watts of the following three-stage system?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*
-   ```text
-   Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
-   ```
-
-   (a) 0.431 Watt  
-   (b) 0.5 Watt  
-   (c) 18 Watt  
-   (d) 0.0631 Watt
-
-12. **সিগন্যালের পারস্পরিক রূপান্তর করে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
-   A) মডেম  
-   B) হাব  
-   C) রাউটার  
-   D) গেটওয়ে
-
-13. **একটি ওয়েভ এক সাইকেল এ যে দূরত্ব অতিক্রম করে তাকে বলে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
-   A) Frequency  
-   B) Cycle  
-   C) Wave length  
-   D) None
-
-14. **The unit-impulse response of a system is given by c(t) = 0.5e^{-0.5t}. Its transformer function is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) 1/(s+2)  
-   (b) 1/(1+2s)  
-   (c) 2/(1+2s)  
-   (d) 2/(s+2)
-
-15. **A filter having a single continuous transmission band with neither the upper nor the lower cutoff frequencies is zero or infinite is called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) Band pass filter  
-   (b) Low pass filter  
-   (c) High pass filter  
-   (d) Band stop filter
 
 ## Diodes & Rectifiers (5)
 

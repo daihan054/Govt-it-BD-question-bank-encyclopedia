@@ -1,10 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 39 questions
+**Table of Contents** — 7 subtopics · 40 questions
 
-- [Thermodynamics & Heat Transfer (11)](#thermodynamics--heat-transfer-11)
-  - [Thermodynamics & Heat Transfer (9)](#thermodynamics--heat-transfer-9)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [Engineering Mechanics & Strength of Materials (10)](#engineering-mechanics--strength-of-materials-10)
+- [Engineering Mechanics & Strength of Materials (13)](#engineering-mechanics--strength-of-materials-13)
+- [Thermodynamics & Heat Transfer (9)](#thermodynamics--heat-transfer-9)
 - [Engineering Materials & Manufacturing (7)](#engineering-materials--manufacturing-7)
 - [Machining & Workshop Practice (6)](#machining--workshop-practice-6)
 - [Industrial & Production Engineering (3)](#industrial--production-engineering-3)
@@ -15,9 +13,87 @@
 
 ---
 
-## Thermodynamics & Heat Transfer (11)
+## Engineering Mechanics & Strength of Materials (13)
 
-### Thermodynamics & Heat Transfer (9)
+1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) IIND/60  
+   b) IIND/180  
+   c) 2IIND/60  
+   d) 2IIND/180
+
+2. **কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) মডুলার অব ইলাস্টিসিটি  
+   b) মডুলার অব ট্রাফনেস  
+   c) মডুলার অব রিজিডিটি  
+   d) উপরের কোনটিই নয়
+
+3. **একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
+   a) \frac{1}{2}  
+   b) 1  
+   c) 2  
+   d) 3
+
+4. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) \text{mm}^4  
+   (খ) \text{mm}^3  
+   (গ) \text{mm}^2  
+   (ঘ) \text{mm}^5
+
+5. **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) পয়সনের অনুপাত  
+   (খ) বাল্ক মডুলাস  
+   (গ) মডুলাস অফ রিজিডিটি  
+   (ঘ) মডুলাস অফ ইলাস্টিসিটি
+
+6. **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ৯টি  
+   (খ) ১২টি  
+   (গ) ১১টি  
+   (ঘ) ১৮টি
+
+7. **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) সমতলীয় বল  
+   (খ) সমবিন্দু বল  
+   (গ) সমতলীয় সমবিন্দু বল  
+   (ঘ) লম্বিক বল
+
+8. **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) \sqrt{\frac{A}{I}}  
+   (খ) \sqrt{\frac{I}{A}}  
+   (গ) \sqrt{AI}  
+   (ঘ) \sqrt{\frac{I}{AI}}
+
+9. **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) \frac{\pi D^3}{64}  
+   (খ) \frac{\pi D^3}{32}  
+   (গ) \frac{\pi D^3}{16}  
+   (ঘ) \frac{\pi D^3}{64}
+
+10. **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) স্ট্রেন্থ  
+   (খ) রিজিডিটি  
+   (গ) স্ট্রেন্থ ও রিজিডিটি  
+   (ঘ) ক, খ, গ এর কোনটি নয়
+
+11. **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) সর্বোচ্চ  
+   (খ) সর্বনিম্ন  
+   (গ) সর্বোচ্চ ও সর্বনিম্নএর গড়  
+   (ঘ) শূন্য
+
+12. **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) ত্বরণ  
+   (খ) বেগ  
+   (গ) মোমেন্টাম  
+   (ঘ) কোনটি নয়
+
+13. **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (ক) শূন্য  
+   (খ) সর্বোচ্চ  
+   (গ) সর্বনিম্ন  
+   (ঘ) সর্বনিম্ন অথবা সর্বোচ্চ
+
+## Thermodynamics & Heat Transfer (9)
 
 1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. \text{J/Kg}
@@ -78,82 +154,6 @@
    খ. \\text\{Pa-5\}
    গ. \\text\{J/Kg-K\}
    ঘ. উপরের সবগুলি
-
-### Off-topic / Misplaced (2)
-
-1. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   ক) আবুল ফজল  
-   খ) শেখর আহমদ  
-   গ) অর্থ অপুর্বর  
-   ঘ) সিরাজুল ইসলাম চৌধুরী
-
-2. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) Google  
-   (b) Archie  
-   (c) Alta vista  
-   (d) WAIS
-
-## Engineering Mechanics & Strength of Materials (10)
-
-1. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) \text{mm}^4  
-   (খ) \text{mm}^3  
-   (গ) \text{mm}^2  
-   (ঘ) \text{mm}^5
-
-2. **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) পয়সনের অনুপাত  
-   (খ) বাল্ক মডুলাস  
-   (গ) মডুলাস অফ রিজিডিটি  
-   (ঘ) মডুলাস অফ ইলাস্টিসিটি
-
-3. **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ৯টি  
-   (খ) ১২টি  
-   (গ) ১১টি  
-   (ঘ) ১৮টি
-
-4. **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) সমতলীয় বল  
-   (খ) সমবিন্দু বল  
-   (গ) সমতলীয় সমবিন্দু বল  
-   (ঘ) লম্বিক বল
-
-5. **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) \sqrt{\frac{A}{I}}  
-   (খ) \sqrt{\frac{I}{A}}  
-   (গ) \sqrt{AI}  
-   (ঘ) \sqrt{\frac{I}{AI}}
-
-6. **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) \frac{\pi D^3}{64}  
-   (খ) \frac{\pi D^3}{32}  
-   (গ) \frac{\pi D^3}{16}  
-   (ঘ) \frac{\pi D^3}{64}
-
-7. **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) স্ট্রেন্থ  
-   (খ) রিজিডিটি  
-   (গ) স্ট্রেন্থ ও রিজিডিটি  
-   (ঘ) ক, খ, গ এর কোনটি নয়
-
-8. **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) সর্বোচ্চ  
-   (খ) সর্বনিম্ন  
-   (গ) সর্বোচ্চ ও সর্বনিম্নএর গড়  
-   (ঘ) শূন্য
-
-9. **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) ত্বরণ  
-   (খ) বেগ  
-   (গ) মোমেন্টাম  
-   (ঘ) কোনটি নয়
-
-10. **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (ক) শূন্য  
-   (খ) সর্বোচ্চ  
-   (গ) সর্বনিম্ন  
-   (ঘ) সর্বনিম্ন অথবা সর্বোচ্চ
 
 ## Engineering Materials & Manufacturing (7)
 
