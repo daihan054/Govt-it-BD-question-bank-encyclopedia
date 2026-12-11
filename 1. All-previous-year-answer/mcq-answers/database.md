@@ -1122,7 +1122,7 @@
 
    This finds employees who earn more than **at least one** HR employee (that is, more than the lowest HR salary).
 
-   The question is a little ambiguous, because `BETWEEN` and `IN` also test values. But standard references list them as separate *range* and *membership* conditions, while `ANY` belongs to the comparison operators themselves.
+   The question is ambiguous. Some references (for example Trino's SQL documentation) put `BETWEEN` (a range comparison), `IN` (a row comparison) and `ANY` all on one "comparison" page, and one book key for this question marked both (a) and (c). But only one option can be chosen, and `ANY` is the option that exists **only** to extend a comparison sign (`=`, `>`, `<` ...) to many values. Oracle's reference also files `ANY` under comparison conditions and `BETWEEN`/`IN` as separate range and membership conditions. The other copy of this BPSC question in the bank is also keyed `ANY`.
 
    **Why the other options are wrong**
    - **(a) BETWEEN** – checks whether a value lies in a range; it is a range condition.
@@ -3606,8 +3606,8 @@
    A **NoSQL** ("Not only SQL") database stores data in a form other than relational tables — as documents, key-value pairs, wide columns or graphs. It usually has a flexible schema and scales out across many servers.
 
    - **MongoDB** — the best-known *document* database. It stores JSON-like documents (BSON) in collections.
-   - **ZBase** — a distributed *key-value* store built by Zynga (the FarmVille company), forked from Membase. It was the storage backbone of almost all Zynga games.
-   - **CasperDB** — a small Java in-memory database (later ported to JavaScript as Casper.js) that, like MongoDB, stores JSON objects in collections.
+   - **ZBase** — a distributed *key-value* store built by Zynga (the FarmVille company). It was the storage backbone of almost all Zynga games.
+   - **CasperDB** — a small Java in-memory database (later ported to JavaScript as Casper.js) that, like MongoDB, stores JSON objects in collections instead of relational tables.
 
    Since every listed product is a NoSQL store, "All of the above" is the best choice. MongoDB alone is the most famous, which is why many keys print (a), but (a) leaves out two correct items.
 
@@ -3620,7 +3620,7 @@
    | NoSQL type | Examples |
    |---|---|
    | Document | MongoDB, CouchDB, Couchbase |
-   | Key-value | Redis, DynamoDB, Riak, Membase/ZBase |
+   | Key-value | Redis, DynamoDB, Riak, Membase, ZBase |
    | Wide-column | Cassandra, HBase, Bigtable |
    | Graph | Neo4j, Amazon Neptune |
 
@@ -7593,21 +7593,35 @@
    (c) only write locks  
    (d) No locks
 
-   answer: c — only write locks  
-   explanation: **Correct answer: (c) only write locks.** Under strict two-phase locking, a transaction must hold all of its **exclusive (write) locks** until it commits or aborts; shared (read) locks may be released earlier.
+   answer: a — All locks  
+   explanation: **Correct answer (exam key): (a) All locks.** In the textbook definition used by Ramakrishnan & Gehrke, a transaction under *strict two-phase locking* keeps **all** of its locks until it commits or aborts. Another common textbook (Silberschatz) keeps only the write locks till the end, so (c) is the other accepted convention.
 
-   The printed question is incomplete, but the options show it asks which locks strict 2PL keeps until the end of the transaction. In basic **two-phase locking (2PL)**, a transaction first acquires locks (growing phase) and then releases them (shrinking phase). Basic 2PL can let another transaction read a value written by an uncommitted transaction, and a failure then causes a **cascading rollback** (many transactions must be undone). **Strict 2PL** fixes this by keeping every write lock until commit or abort. Since no one can read uncommitted writes, cascading rollbacks cannot happen. Silberschatz's textbook, GeeksforGeeks and Wikipedia all define strict 2PL this way.
+   The printed question is incomplete, but the options show it asks: *which locks does strict 2PL hold until the transaction ends?*
 
-   Why the other options are wrong:
-   - **(a) All locks** – holding both read and write locks until commit is **rigorous 2PL** (also called strong strict 2PL). Some books, such as Ramakrishnan & Gehrke, use the name "strict 2PL" for this, which is why some answer keys give (a).
-   - **(b) Only read locks** – read locks are not the ones that cause cascading rollbacks.
-   - **(d) No locks** – 2PL is a locking protocol; it always uses locks.
+   **Why it is right**
+
+   A *lock* stops other transactions from using a data item while one transaction works on it. A *shared (read) lock* lets others read but not write. An *exclusive (write) lock* lets nobody else read or write.
+
+   In basic **two-phase locking (2PL)**, a transaction has two phases: a *growing phase* (it only takes locks) and a *shrinking phase* (it only releases locks). Basic 2PL gives serializable schedules, but a transaction may release a write lock before it commits. Then another transaction can read that uncommitted value, and if the first one aborts, the second must be rolled back too. This is a **cascading rollback**.
+
+   **Strict 2PL** fixes this by releasing locks only at commit or abort. In Ramakrishnan & Gehrke (*Database Management Systems*), the rule is: "all locks held by a transaction are released when the transaction is completed". That is option (a).
+
+   **About the other options**
+
+   - **(c) only write locks:** this is how Silberschatz (*Database System Concepts*), GeeksforGeeks and Wikipedia define strict 2PL; they call "hold all locks till commit" **rigorous 2PL**. Under that convention (c) is right, so the question is ambiguous.
+   - **(b) Only read locks:** holding read locks alone does not stop other transactions from reading uncommitted writes, so no textbook defines strict 2PL this way.
+   - **(d) No locks:** 2PL is a locking protocol; it always uses locks.
 
    **Remember for the exam**
-   - Strict 2PL → exclusive locks held till commit → cascadeless (no cascading rollback) and recoverable.
-   - Rigorous 2PL → all locks held till commit → transactions are serialized in commit order.
-   - Conservative 2PL → all locks taken before the transaction starts → deadlock-free.
-   - None of basic, strict or rigorous 2PL is deadlock-free.
+
+   | Variant | Locks held till commit/abort | Key property |
+   |---|---|---|
+   | Basic 2PL | none (release in shrinking phase) | conflict-serializable; cascading rollback possible |
+   | Strict 2PL (Silberschatz) | exclusive (write) locks | cascadeless, recoverable |
+   | Strict 2PL (Ramakrishnan) = Rigorous 2PL (Silberschatz) | all locks | cascadeless; transactions serialize in commit order |
+   | Conservative 2PL | all locks taken before the transaction starts | deadlock-free |
+
+   - Basic, strict and rigorous 2PL can all still deadlock.
 
 5. **Which of the following is not a factor in determining the concurrency control behavior of SQL Server?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
    a) Lock level  
