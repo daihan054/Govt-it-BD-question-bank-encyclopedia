@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 130 questions
+**Table of Contents** — 8 subtopics · 126 questions
 
 - [Cyber Attacks & Threats (38)](#cyber-attacks--threats-38)
   - [Cyber Attacks & Threats (26)](#cyber-attacks--threats-26)
   - [Security Devices & Firewalls (12)](#security-devices--firewalls-12)
 - [Cryptography (25)](#cryptography-25)
-- [Security Protocols (19)](#security-protocols-19)
-- [Security Principles (CIA Triad) (18)](#security-principles-cia-triad-18)
+- [Security Protocols (18)](#security-protocols-18)
+- [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
 - [Malware & Security Threats (11)](#malware--security-threats-11)
 - [Web Security Vulnerabilities (9)](#web-security-vulnerabilities-9)
-- [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
-- [Email Security & Spam (3)](#email-security--spam-3)
+- [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
+- [Email Security & Spam (2)](#email-security--spam-2)
 
 <!-- TOC END -->
 
@@ -397,7 +397,7 @@
    C) Decoding  
    D) None of them
 
-## Security Protocols (19)
+## Security Protocols (18)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) PPTP  
@@ -435,78 +435,72 @@
    (c) Cookies  
    (d) Proxy
 
-7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTP
-
-8. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
+7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
    (a) SFTP  
    (b) SMTP  
    (c) SSL  
    (d) HTTPS
 
-9. **Which of the items listed below is the least strong security protocol?[ নিচের তালিকায় থাকা সিকিউরিটি প্রোটোকলগুলোর মধ্যে কোনটি সবচেয়ে দুর্বল? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+8. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
    (a) SFTP  
    (b) SMTP  
    (c) SSL  
    (d) HTTP
 
-10. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+9. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Network Layer
 
-11. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+10. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-12. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+11. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) HTTPs  
    (b) DNS  
    (c) SMTP  
    (d) FTP
 
-13. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+12. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) Hypertext Transfer Protocol Secure  
    B) Hypertext Transfer Protocol System  
    C) Hypertext Transfer Protocol Service  
    D) Hypertext Transfer Protocol Sense
 
-14. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+13. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. SFTP  
    b. SNMPv3  
    c. TFTP  
    d. FTP
 
-15. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+14. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 802.1x  
    b. 802.11  
    c. 802.19  
    d. 802.2
 
-16. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+15. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. TFTP  
    b. SSH  
    c. SNAT  
    d. RSH
 
-17. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+16. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. TFTP  
    b. FTP  
    c. SCP  
    d. RCP
 
-18. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+17. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. HTTP  
    b. RCP  
    c. HTTPS  
    d. TELNET
 
-19. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+18. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) SHA  
    (b) SSH  
    (c) TLS  
    (d) VPN
 
-## Security Principles (CIA Triad) (18)
+## Security Principles (CIA Triad) (17)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -586,31 +580,25 @@
    (c) Non-repudiation  
    (d) Availability
 
-14. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896]*  
+14. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
    (a) Availability  
    (b) Access control  
    (c) Confidentiality  
    (d) All of the above
 
-15. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?[ যদি একটি কম্পিউটার আর অ্যাক্সেস করা না যায়, তবে কোন নীতিটি লঙ্ঘিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
-   (a) Availability  
-   (b) Access control  
-   (c) Confidentiality  
-   (d) All of the above
-
-16. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+15. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Standard and Extended  
    B) Standard and Specialized  
    C) Extended and Specialized  
    D) Standard and IEEE
 
-17. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+16. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Confidentiality, Reliability and Availability  
    b) Confidentiality, Reliability and Accessibility  
    c) Confidentiality, Integrity and Availability  
    d) Privacy, Integrity and Approachability
 
-18. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+17. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) password  
    B) identity code  
    C) inquiry code  
@@ -730,7 +718,7 @@
    C) Bitdefender  
    D) UML
 
-## Cyber Ethics & Cyber Law (7)
+## Cyber Ethics & Cyber Law (6)
 
 1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) Cyber Crimes  
@@ -738,36 +726,30 @@
    (c) Software Errors  
    (d) Network Maintenance
 
-2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
    (a) Cyber law  
    (b) Cyber safety  
    (c) Cyber ethics  
    (d) Cyber security
 
-3. **Which of the following describes investigating moral conduct concerning the digital space?[ ডিজিটাল জগতের নৈতিক আচরণ নিয়ে তদন্ত বা আলোচনা করাকে নিচের কোনটি বর্ণনা করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) Cyber law  
-   (b) Cyber safety  
-   (c) Cyber ethics  
-   (d) Cyber security
-
-4. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+3. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** White hat hacker.
 
-5. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+4. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
-6. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+5. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) 2016  
    (b) 2018  
    (c) 2012  
    (d) 2008
 
-7. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+6. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Intellectual property  
    (b) Original work of authorship  
    (c) Software  
    (d) All
 
-## Email Security & Spam (3)
+## Email Security & Spam (2)
 
 1. **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) Symmetric Encryption  
@@ -775,14 +757,8 @@
    (c) TLS (Transport Layer Security)  
    (d) Hashing
 
-2. **An unsolicited e-mail message sent to many recipients at once is a-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909]*  
+2. **An unsolicited e-mail message sent to many recipients at once is a-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    (a) worm  
    (b) virus  
    (c) threat  
    (d) spamug
-
-3. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) worm  
-   (b) virus  
-   (c) spam  
-   (d) dump

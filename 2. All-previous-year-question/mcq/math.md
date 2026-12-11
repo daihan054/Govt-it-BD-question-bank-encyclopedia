@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 18 subtopics · 329 questions
+**Table of Contents** — 18 subtopics · 324 questions
 
-- [Algebra (75)](#algebra-75)
+- [Algebra (73)](#algebra-73)
 - [Percentage, Profit & Loss (42)](#percentage-profit--loss-42)
 - [Geometry (42)](#geometry-42)
 - [Basic Arithmetic (23)](#basic-arithmetic-23)
-- [Arithmetic & Number Series (22)](#arithmetic--number-series-22)
+- [Arithmetic & Number Series (20)](#arithmetic--number-series-20)
 - [Set Theory (17)](#set-theory-17)
 - [Ratio & Proportion (13)](#ratio--proportion-13)
-- [Average & Age Problems (13)](#average--age-problems-13)
+- [Average & Age Problems (12)](#average--age-problems-12)
 - [Permutation & Combination (12)](#permutation--combination-12)
 - [Analytical Reasoning (11)](#analytical-reasoning-11)
 - [Speed, Time & Distance (11)](#speed-time--distance-11)
@@ -24,7 +24,7 @@
 
 ---
 
-## Algebra (75)
+## Algebra (73)
 
 1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
    (a) 25  
@@ -32,13 +32,13 @@
    (c) 35  
    (d) 40
 
-2. **If \\frac\{x\}\{y\} = \\frac\{1\}\{3\}, then the value of \\frac\{x^2+y^2\}\{x^2-y^2\} is—?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) -10/9  
-   (b) 5/4  
-   (c) -5/4  
-   (d) -5/3
+2. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) \frac{-10}{9}  
+   (b) \frac{5}{4}  
+   (c) -\frac{5}{4}  
+   (d) -\frac{5}{3}
 
-3. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together? [ একজন ছাত্র পদার্থবিদ্যা (Physics), রসায়ন (Chemistry) এবং গণিত (Mathematics)—এই তিন বিষয়ের মোট প্রাপ্ত নম্বর রসায়নের প্রাপ্ত নম্বরের চেয়ে ১২০ বেশি। তাহলে পদার্থবিদ্যা ও গণিত—এই দুই বিষয়ের গড় নম্বর কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+3. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
    (a) 40  
    (b) 60  
    (c) 120  
@@ -178,271 +178,259 @@
    (c) 150  
    (d) 302
 
-27. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) \frac{-10}{9}  
-   (b) \frac{5}{4}  
-   (c) -\frac{5}{4}  
-   (d) -\frac{5}{3}
-
-28. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) 40  
-   (b) 60  
-   (c) 120  
-   (d) Cannot be determined
-
-29. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+27. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৬  
    খ. ১২  
    গ. ১৮  
    ঘ. ২৪
 
-30. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+28. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
    (a) 13  
    (b) 17  
    (c) 23  
    (d) 21
 
-31. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+29. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) 3^{20}  
    (b) 9^{20}  
    (c) 9^{60}  
    (d) 3^{60}
 
-32. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+30. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** 9
 
-33. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+31. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) Y  
    (b) -y  
    (c) 2y  
    (d) \text{X}(2y+2)  
    **Ans: b**
 
-34. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+32. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 22  
    (b) 23  
    (c) 26  
    (d) 12  
    **Ans: a**
 
-35. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+33. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) 2^{120}  
    খ) 8^{30}  
    গ) 2^{32}  
    ঘ) 8^{120}  
    **Ans: গ**
 
-36. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+34. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** 1
 
-37. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+35. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: -4
 
-38. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+36. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Always increasing  
    (খ) always decreasing  
    (গ) Increasing for a certain range of x  
    (ঘ) none of these
 
-39. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+37. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 3  
    (ঘ) 5
 
-40. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+38. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 11  
    (খ) 22  
    (গ) 44  
    (ঘ) 2
 
-41. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+39. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) -4  
    (খ) 4  
    (গ) +4  
    (ঘ) 0
 
-42. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+40. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 5/12  
    (খ) 3/32  
    (গ) 12/5  
    (ঘ) 8
 
-43. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+41. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 10  
    (খ) -10  
    (গ) 15  
    (ঘ) -15
 
-44. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+42. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) x=2, y=3  
    b) x=2, y=-4  
    c) x=3, y=7  
    d) x=2, y=-3
 
-45. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+43. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 1  
    b) 1.25  
    c) 2  
    d) 2.5
 
-46. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+44. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 10\sqrt{3}  
    b) 12\sqrt{3}  
    c) 12\sqrt{3}  
    d) 18\sqrt{3}
 
-47. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+45. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) (a + 1) (a - 2) (a - 3)  
    b) (a - 1) (-2) (a - 3)
 
-48. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+46. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 60  
    b. 40  
    c. 20  
    d. 80
 
-49. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+47. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 3  
    b. 15  
    c. 5  
    d. 4
 
-50. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+48. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 12  
    b. 13  
    c. 14  
    d. 15
 
-51. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+49. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2  
    b. 7  
    c. 5  
    d. 8
 
-52. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+50. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. (2x² + 2x + 1) (2x² + 3x - 1)  
    b. (2x² + 3x + 1)(2x² + 3x - 1)  
    c. (2x² + 3x + 1) (2x² - 3x + 1)  
    d. (2x² + 3x + 1) (2x² - 2x + 1)
 
-53. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+51. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) C+f(d-7)  
    b) C+fd  
    c) cd  
    d) Cd+f
 
-54. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+52. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) p times  
    (b) 2p times  
    (c) (p+4) times  
    (d) (2p+3) times
 
-55. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+53. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) c + \frac{b}{a}  
    (b) a + \frac{b}{c}  
    (c) b + \frac{c}{a}  
    (d) c + \frac{a}{b}
 
-56. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+54. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) 2%  
    (b) 10%  
    (c) 6%  
    (d) 12%
 
-57. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+55. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) n(1-r)  
    (b) 100(1-r)  
    (c) n(1-r)/100  
    (d) n(100-r)/100
 
-58. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+56. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) 0  
    (b) 1  
    (c) 1/3  
    (d) \sqrt{3}
 
-59. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+57. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
    (a) Degenerate solution  
    (b) Unbounded solution  
    (c) Alternative solution  
    (d) Optimal solution
 
-60. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+58. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) $0.9^p = 0.9^q$  
    (b) $0.9^p = 0.92^q$  
    (c) $9^p < 9^q$  
    (d) $9^p > 9^q$
 
-61. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+59. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 0  
    (b) 1  
    (c) 2  
    (d) a
 
-62. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+60. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) a + b  
    b) a + b^2  
    c) ab^2  
    d) a + 2b
 
-63. **If, xy = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+61. **If, xy = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 7  
    খ. \pm 7  
    গ. 1  
    ঘ. None
 
-64. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+62. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 3 and 1  
    খ. 4 and 3  
    গ. 5 and 1  
    ঘ. -1 and -3
 
-65. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+63. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 1.01  
    খ. 1.001  
    গ. 2.01  
    ঘ. 0.001
 
-66. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+64. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 1, 2  
    (b) 1, 1  
    (c) 2, 1  
    (d) 2, 2
 
-67. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+65. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) x+1  
    (b) x-1  
    (c) x+2  
    (d) x-4
 
-68. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+66. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 73  
    (b) 82  
    (c) 91  
    (d) 95
 
-69. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+67. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
-70. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+68. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 4
 
-71. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+69. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 16  
    (b) $3\sqrt{2}$  
    (c) $2\sqrt{3}$  
    (d) $\sqrt{6}$
 
-72. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+70. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) k  
    B) 2k  
    C) 3k  
    D) 4k
 
-73. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+71. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) the maximal set of numbers for which function is defined  
    B) the maximal set of numbers which a function can take value.  
    C) it is the set of natural numbers for which a function is defined  
@@ -472,13 +460,13 @@
    গ. ১৭
    ঘ. ২০
 
-74. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+72. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    (a) 1/(3x-5)  
    (b) (x+5)/3  
    (c) does not exist since it is not a bijection  
    (d) (3x-5)/3
 
-75. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+73. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Idempotent matrix  
    B) Orthogonal Matrix  
    C) Null Matrix  
@@ -1171,15 +1159,15 @@
    (c) $2^3 \times 3^1 \times 5^0$  
    (d) $2^2 \times 3^2 \times 5^0$
 
-## Arithmetic & Number Series (22)
+## Arithmetic & Number Series (20)
 
-1. **On a 2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road. [ একটি ২ কিমি রাস্তার পাশে সমান দূরত্বে মোট ২০১টি গাছ লাগানো হয়েছে। যদি ৫০ কিমি রাস্তার পাশে একই ধরণের গাছ লাগানো হয়, যেখানে দুটি গাছের মধ্যে দূরত্ব একই থাকে, কতটি গাছ লাগানো হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+1. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
    (a) 501  
    (b) 1000  
    (c) 5000  
    (d) 5001
 
-2. **The following is not a prime number that is divisible only by itself and 1. Which of the following is a not prime number? [ নিচের কোনটি মৌলিক সংখ্যা (Prime Number)? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+2. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
    (a) 2  
    (b) 7  
    (c) 99  
@@ -1221,83 +1209,71 @@
    c) n^3  
    d) \frac{n^2}{2}
 
-9. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) 501  
-   (b) 1000  
-   (c) 5000  
-   (d) 5001
-
-10. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+9. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) \frac{n(n+1)}{2}  
    b) \left\{\frac{n(n+1)}{2}\right\}  
    c) \frac{n(n+1)(n+2)}{6}  
    d) \frac{n(n+1)(2n+1)}{6}
 
-11. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+10. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৩৫৫  
    খ. ৪৬৫  
    গ. ৫২৫  
    ঘ. ৬৭৫
 
-12. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+11. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 13  
    (b) 17  
    (c) 23  
    (d) 21
 
-13. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) 2  
-   (b) 7  
-   (c) 99  
-   (d) 181
-
-14. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+12. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১৮
 
-15. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+13. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) 10^{-6}\text{ m}^3  
    (খ) 10^{-3}\text{ m}^3  
    (গ) 10^{-2}\text{ m}^3  
    (ঘ) 0.1\text{ m}^3  
    **উত্তর: ক**
 
-16. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+14. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 122ᵗʰ  
    b) 127ᵗʰ  
    c) 136ᵗʰ  
    d) 144ᵗʰ
 
-17. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+15. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 70  
    b. 72  
    c. 138  
    d. 139
 
-18. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+16. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 34  
    b. 36  
    c. 38  
    d. 40
 
-19. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+17. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 10  
    খ. 5  
    গ. 4  
    ঘ. 3
 
-20. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+18. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 216  
    খ. 125  
    গ. 100  
    ঘ. 64
 
-21. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+19. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 0.02  
    খ. 1/100  
    গ. 10  
    ঘ. None
 
-22. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+20. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) 11  
    B) 13  
    C) 15  
@@ -1486,17 +1462,13 @@
    (c) 5:11  
    (d) 5:15
 
-## Average & Age Problems (13)
+## Average & Age Problems (12)
 
-1. **The average temperature for the first 4 days of a week is 40.2°C and that of the last 4 days is 41.3°C. If the average temperature for the whole week is 40.6°C, then temperature on the fourth day is— [ সপ্তাহের প্রথম ৪ দিনের গড় তাপমাত্রা 40.2°C, শেষ ৪ দিনের গড় 41.3°C। পুরো সপ্তাহের গড় = 40.6°C। চতুর্থ দিনের তাপমাত্রা কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
-   (a)  
-   38. 5°C  
-   (b)  
-   41. 8°C  
-   (c)  
-   41. 3°C  
-   (d)  
-   40. 8°C
+1. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+   (a) 38.5°C  
+   (b) 41.8°C  
+   (c) 41.3°C  
+   (d) 40.8°
 
 2. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১৮  
@@ -1528,44 +1500,38 @@
    (c) 12 years ago  
    (d) 4 years ago
 
-7. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) 38.5°C  
-   (b) 41.8°C  
-   (c) 41.3°C  
-   (d) 40.8°
-
-8. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+7. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) n<m<o  
    (b) m<n<o  
    (c) o<n<m  
    (d) o<m<n
 
-9. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+8. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৪৫ বছর  
    খ. ৪০ বছর  
    গ. ৩৫ বছর  
    ঘ. ৩০ বছর
 
-10. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+9. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 11p  
    (b) 11p+6  
    (c) P+6  
    (d) P+11  
    **Ans: b**
 
-11. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+10. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 5:2  
    b. 7:3  
    c. 10:3  
    d. 11:7
 
-12. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+11. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 19  
    (b) 15  
    (c) 14  
    (d) 33
 
-13. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+12. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 5m  
    (b) m+3  
    (c) m+2  
