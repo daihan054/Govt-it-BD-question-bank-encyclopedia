@@ -15,11 +15,11 @@
 
 ---
 
-## Hardware Components & Peripherals (72)
+# Hardware Components & Peripherals (72)
 
-### Hardware Components & Peripherals (71)
+## Hardware Components & Peripherals (71)
 
-1. **Which component regulates the voltage supplied to computer components?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 1. Which component regulates the voltage supplied to computer components? *[Assistant Maintenance Engineer 28-11-2026]*
    A) RAM  
    B) SMPS  
    C) CMOS battery  
@@ -54,7 +54,7 @@
 
    </details>
 
-2. **Which component maintains the system clock and BIOS/UEFI settings when a computer is powered off?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 2. Which component maintains the system clock and BIOS/UEFI settings when a computer is powered off? *[Assistant Maintenance Engineer 28-11-2026]*
    A) RAM  
    B) CMOS battery  
    C) CPU cache  
@@ -87,7 +87,7 @@
 
    </details>
 
-3. **A computer frequently restarts under heavy processing loads. Which hardware issue should be investigated first?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 3. A computer frequently restarts under heavy processing loads. Which hardware issue should be investigated first? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Faulty mouse  
    B) Overheating or insufficient power supply  
    C) Incorrect screen resolution  
@@ -127,7 +127,7 @@
 
    </details>
 
-4. **Which motherboard component manages communication between the CPU, RAM, storage, and other hardware?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 4. Which motherboard component manages communication between the CPU, RAM, storage, and other hardware? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Chipset  
    B) CMOS battery  
    C) Heat sink  
@@ -167,7 +167,7 @@
 
    </details>
 
-5. **How many pins does a standard desktop DDR4 DIMM module have?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 5. How many pins does a standard desktop DDR4 DIMM module have? *[Assistant Maintenance Engineer 28-11-2026]*
    A) 184 pins  
    B) 240 pins  
    C) 260 pins  
@@ -205,7 +205,7 @@
 
    </details>
 
-6. **When testing an ATX power supply, what is the standard DC voltage on the yellow wire?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 6. When testing an ATX power supply, what is the standard DC voltage on the yellow wire? *[Assistant Maintenance Engineer 28-11-2026]*
    A) +3.3 V  
    B) +5 V  
    C) +12 V  
@@ -246,7 +246,7 @@
 
    </details>
 
-7. **A laser printer produces pages where toner smears when touched. Which component has likely failed?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 7. A laser printer produces pages where toner smears when touched. Which component has likely failed? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Drum unit  
    B) Fuser assembly  
    C) Pickup roller  
@@ -285,7 +285,7 @@
 
    </details>
 
-8. **What is the primary purpose of preventive maintenance?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 8. What is the primary purpose of preventive maintenance? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Increase user accounts  
    B) Reduce hardware failures  
    C) Increase storage usage  
@@ -321,7 +321,7 @@
 
    </details>
 
-9. **A computer powers on, but there is no display and POST fails. Which listed component is a likely cause?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 9. A computer powers on, but there is no display and POST fails. Which listed component is a likely cause? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Printer  
    B) Mouse  
    C) RAM  
@@ -352,7 +352,7 @@
 
    </details>
 
-10. **What is the primary advantage of hot-swappable server drives?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 10. What is the primary advantage of hot-swappable server drives? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Increased CPU speed  
    B) Drive replacement without shutting down  
    C) Automatic encryption  
@@ -388,7 +388,7 @@
 
    </details>
 
-11. **What does SMART primarily monitor in storage devices?** *[Assistant Maintenance Engineer 28-11-2026]*  
+### 11. What does SMART primarily monitor in storage devices? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Network speed  
    B) CPU utilization  
    C) Storage health indicators  
@@ -426,7 +426,7 @@
 
    </details>
 
-12. **Which one is an example of primary memory?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+### 12. Which one is an example of primary memory? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) HDD  
     খ) SSD  
     গ) RAM  
@@ -467,7 +467,7 @@
 
    </details>
 
-13. **What type of memory is RAM?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+### 13. What type of memory is RAM? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Permanent  
     খ) External  
     গ) Volatile  
@@ -503,7 +503,7 @@
 
    </details>
 
-14. **Which type of printer is most commonly used at bank cash counters to print multi-part deposit slips or carbon-copy receipts?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
+### 14. Which type of printer is most commonly used at bank cash counters to print multi-part deposit slips or carbon-copy receipts? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*
    (a) Laser Printer  
    (b) Inkjet Printer  
    (c) Dot Matrix Printer  
@@ -541,7 +541,7 @@
 
    </details>
 
-15. **Which printer technology produces high-quality prints using toner?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+### 15. Which printer technology produces high-quality prints using toner? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*
    (a) Inkjet Printer  
    (b) Dot Matrix Printer  
    (c) Laser Printer  
@@ -574,7 +574,7 @@
 
    </details>
 
-16. **Which camera is most commonly installed inside banks and offices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+### 16. Which camera is most commonly installed inside banks and offices? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*
    (a) Bullet Camera  
    (b) Action Camera  
    (c) Thermal Camera  
@@ -611,7 +611,7 @@
 
    </details>
 
-17. **Raspberry Pi is best described as a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+### 17. Raspberry Pi is best described as a: *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*
    (a) Microprocessor only  
    (b) Network Switch  
    (c) Sensor Module  
@@ -646,7 +646,7 @@
 
    </details>
 
-18. **Which of the following devices is NOT a computer peripheral?** *[Officer (IT) 2026 nipu bhai mcq 245], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807], [Officer (IT) 2026 nipu bhai mcq 264]*  
+### 18. Which of the following devices is NOT a computer peripheral? *[Officer (IT) 2026 nipu bhai mcq 245], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807], [Officer (IT) 2026 nipu bhai mcq 264]*
    (a) Keyboard  
    (b) Mouse  
    (c) CPU  
@@ -683,7 +683,7 @@
 
    </details>
 
-19. **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched? [ CPU-তে কোনটি এমন একটি বিশেষ রেজিস্টার যা পরবর্তী যে instructionটি fetch করা হবে তার ঠিকানা (address) সংরক্ষণ করে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 213]*  
+### 19. In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched? [ CPU-তে কোনটি এমন একটি বিশেষ রেজিস্টার যা পরবর্তী যে instructionটি fetch করা হবে তার ঠিকানা (address) সংরক্ষণ করে?] *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 213]*
    (a) Instruction Register  
    (b) Program Counter  
    (c) Index Register  
@@ -723,7 +723,7 @@
 
    </details>
 
-20. **Out of all the following, which one isn’t a form of memory?[ নিচের কোনটি মেমোরির একটি রূপ নয়? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 501 (ET: ANZA)]*  
+### 20. Out of all the following, which one isn’t a form of memory?[ নিচের কোনটি মেমোরির একটি রূপ নয়? ] *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 501 (ET: ANZA)]*
    (a) Translation lookaside buffer  
    (b) instruction opcode  
    (c) Instruction cache  
@@ -756,7 +756,7 @@
 
    </details>
 
-21. **c) তিনটি Optical Storage এর নাম লিখুন** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 450 (ET: BUET)]*
+### 21. c) তিনটি Optical Storage এর নাম লিখুন *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 450 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -781,7 +781,7 @@
 
    </details>
 
-22. **মাদার বোর্ডে কোনটি 'বিদ্যুৎ নিয়ন্ত্রণ' করে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
+### 22. মাদার বোর্ডে কোনটি 'বিদ্যুৎ নিয়ন্ত্রণ' করে? *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*
    ক. BIOS  
    খ. UPS  
    গ. CPU  
@@ -816,7 +816,7 @@
 
    </details>
 
-23. **Write the name of the 8086 block diagram in following table.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 382 (ET: BUET)]*
+### 23. Write the name of the 8086 block diagram in following table. *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 382 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -854,7 +854,7 @@
 
    </details>
 
-24. **Which of the following is a non-volatile memory? [ নিচের কোনটি নন-ভোলাটাইল (Non-volatile) মেমোরি? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 350 (ET: ANZA)]*  
+### 24. Which of the following is a non-volatile memory? [ নিচের কোনটি নন-ভোলাটাইল (Non-volatile) মেমোরি? ] *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 350 (ET: ANZA)]*
    (a) RAM  
    (b) Cache  
    (c) ROM  
@@ -894,7 +894,7 @@
 
    </details>
 
-25. **The Expansion cards are inserted into ______ in a computer.** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
+### 25. The Expansion cards are inserted into ______ in a computer. *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*
    (a) Slots of CPU  
    (b) Hard Disk of CPU  
    (c) Peripheral Devices  
@@ -933,7 +933,7 @@
 
    </details>
 
-26. **কোনটি আউটপুট ডিভাইস?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+### 26. কোনটি আউটপুট ডিভাইস? *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) মাউস  
    (খ) প্রিন্টার  
    (গ) কি বোর্ড  
@@ -972,7 +972,7 @@
 
    </details>
 
-27. **Which technology is used in Compact Disk (CD)?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+### 27. Which technology is used in Compact Disk (CD)? *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*
    (ক) Mechanical  
    (খ) Laser  
    (গ) Electrical  
@@ -1008,7 +1008,7 @@
 
    </details>
 
-28. **BIOS দিয়ে কি বোঝানো হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+### 28. BIOS দিয়ে কি বোঝানো হয়? *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
    a) Basic Input / Output System  
    b) Basic Interrupt / Output System  
    c) Basic Interrupt / Outcome System  
@@ -1045,7 +1045,7 @@
 
    </details>
 
-29. **নিচের কোনটি ইনপুট ডিভাইস নয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+### 29. নিচের কোনটি ইনপুট ডিভাইস নয়? *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
    (ক) মাউস  
    (খ) কীবোর্ড  
    (গ) মনিটর  
@@ -1082,7 +1082,7 @@
 
    </details>
 
-30. **How can you clear CMOS password?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+### 30. How can you clear CMOS password? *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*
    a) Changing motherboard's jumper setting  
    b) Formatting the system  
    c) Removing BIOS battery  
@@ -1119,7 +1119,7 @@
 
    </details>
 
-31. **What is the best way to protect your hard drive data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+### 31. What is the best way to protect your hard drive data? *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*
    a) Regular Backup  
    b) Run a regular diagnosis  
    c) Periodically defrag it  
@@ -1147,7 +1147,7 @@
 
    </details>
 
-32. **Which would you do first when troubleshooting a faulty monitor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+### 32. Which would you do first when troubleshooting a faulty monitor? *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
    a) Check its connections to the computer and power source  
    b) Use a meter to check the CRT and internal circuitry for continuity  
    c) Power down the monitor, then turn it on again to see if that corrects the problem  
@@ -1174,7 +1174,7 @@
 
    </details>
 
-33. **Most PCs give a single beep on boot up to indicate that the hardware is ok. If you do not get any beep, then what will be the first thing to check?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
+### 33. Most PCs give a single beep on boot up to indicate that the hardware is ok. If you do not get any beep, then what will be the first thing to check? *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*
    a) System board  
    b) RAM  
    c) Power supply  
@@ -1204,7 +1204,7 @@
 
    </details>
 
-34. **Which one is wrong statement for BIOS of a computer?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+### 34. Which one is wrong statement for BIOS of a computer? *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
    a) Connect microprocessor and I/O  
    b) Manages data flow  
    c) Loads the operating system  
@@ -1234,7 +1234,7 @@
 
    </details>
 
-35. **কি-বোর্ড একটি-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+### 35. কি-বোর্ড একটি- *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*
    a) ট্রান্সডিউসার  
    b) ট্রান্সমিটার  
    c) চ্যানেল  
@@ -1261,7 +1261,7 @@
 
    </details>
 
-36. **What is the word length of a personal computer?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+### 36. What is the word length of a personal computer? *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*
    a) 32 bits  
    b) 8 bits  
    c) 64 bits  
@@ -1291,7 +1291,7 @@
 
    </details>
 
-37. **Which one is output device?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+### 37. Which one is output device? *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*
    ক. Microphone  
    খ. CD-Drive  
    গ. Monitor  
@@ -1322,7 +1322,7 @@
 
    </details>
 
-38. **Data are entered into a computer through;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+### 38. Data are entered into a computer through; *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*
    ক. Software  
    খ. Output device  
    গ. Input device  
@@ -1353,7 +1353,7 @@
 
    </details>
 
-39. **কম্পিউটার মনিটরকে আরও বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+### 39. কম্পিউটার মনিটরকে আরও বলা হয়- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) DVU  
    (খ) UVD  
    (গ) VDU  
@@ -1380,7 +1380,7 @@
 
    </details>
 
-40. **Which technology has made possible to pinpoint precision to the optical storage?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+### 40. Which technology has made possible to pinpoint precision to the optical storage? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. Optical fibers  
    b. Electronics guns  
    c. Magnetic heads  
@@ -1412,7 +1412,7 @@
 
    </details>
 
-41. **How many generations are an available of USB specifications?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+### 41. How many generations are an available of USB specifications? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. One  
    b. Two  
    c. Three  
@@ -1447,7 +1447,7 @@
 
    </details>
 
-42. **Small computer system interface (SCSI) is pronounced as ________?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+### 42. Small computer system interface (SCSI) is pronounced as ________? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. Asei  
    b. Scuzzy  
    c. SCSI  
@@ -1475,7 +1475,7 @@
 
    </details>
 
-43. **BIOS কী** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+### 43. BIOS কী *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*
    A) Hardware  
    B) Firmware  
    C) Software  
@@ -1504,7 +1504,7 @@
 
    </details>
 
-44. **Which one is not contained in MICR code?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+### 44. Which one is not contained in MICR code? *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*
    A) Account number  
    B) Bank number  
    C) Cheque number  
@@ -1531,7 +1531,7 @@
 
    </details>
 
-45. **Which one is the modifier key of the keyboard?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+### 45. Which one is the modifier key of the keyboard? *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*
    A) Shift  
    B) Backspace  
    C) Esc  
@@ -1562,7 +1562,7 @@
 
    </details>
 
-46. **The job of ________ is to translate the array of dots into text.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+### 46. The job of ________ is to translate the array of dots into text. *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*
    A) MICR  
    B) VGA  
    C) OMR  
@@ -1593,7 +1593,7 @@
 
    </details>
 
-47. **A barcode reader emits ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+### 47. A barcode reader emits ________. *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*
    A) sound  
    B) light  
    C) beeps  
@@ -1620,7 +1620,7 @@
 
    </details>
 
-48. **In a plasma display, gas is electrified by grid of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+### 48. In a plasma display, gas is electrified by grid of ________. *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*
    A) electronics  
    B) phosphors  
    C) electron  
@@ -1650,7 +1650,7 @@
 
    </details>
 
-49. **Active matrix displays use ________ Technology.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+### 49. Active matrix displays use ________ Technology. *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*
    A. TGT  
    B. TFT  
    C. FTF  
@@ -1684,7 +1684,7 @@
 
    </details>
 
-50. **Which device converts the computer's digital data into analog signals?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+### 50. Which device converts the computer's digital data into analog signals? *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*
    A. ATM  
    B. Router  
    C. Modem  
@@ -1713,7 +1713,7 @@
 
    </details>
 
-51. **You can connect an electronic instrument to your computer via the ________ port.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+### 51. You can connect an electronic instrument to your computer via the ________ port. *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*
    A. PS2  
    B. USB  
    C. HDX  
@@ -1740,7 +1740,7 @@
 
    </details>
 
-52. **Portable computer এ কোন ধরনের Monitor সচরাচর ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+### 52. Portable computer এ কোন ধরনের Monitor সচরাচর ব্যবহৃত হয়? *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*
    A. CRT  
    B. Monochrome  
    C. Flat panel display  
@@ -1768,7 +1768,7 @@
 
    </details>
 
-53. **Which is the easiest component to environmentally recycle?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+### 53. Which is the easiest component to environmentally recycle? *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*
    A) Motherboards  
    B) CMOS batteries  
    C) Toner cartridges  
@@ -1795,7 +1795,7 @@
 
    </details>
 
-54. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+### 54. Issuance of cash through terminal outside bank is an example of- *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*
    A) terminals  
    B) interfaces  
    C) hardware devices  
@@ -1827,7 +1827,7 @@
 
    </details>
 
-55. **Which of the following produces the best quality graphics reproduction?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+### 55. Which of the following produces the best quality graphics reproduction? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*
    A) Laser printer  
    B) Inkjet printer  
    C) Plotter  
@@ -1861,7 +1861,7 @@
 
    </details>
 
-56. **What type of device is computer keyboard?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+### 56. What type of device is computer keyboard? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*
    A) Memory  
    B) Output  
    C) Storage  
@@ -1889,7 +1889,7 @@
 
    </details>
 
-57. **To convert paper into an editable document, a scanner would employ ________ technology.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+### 57. To convert paper into an editable document, a scanner would employ ________ technology. *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*
    A) UPC  
    B) scanning  
    C) conversion  
@@ -1918,7 +1918,7 @@
 
    </details>
 
-58. **The resolution of a printer is measured in ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+### 58. The resolution of a printer is measured in ________. *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*
    a. Megabits  
    b. Dots per inch (DPI)  
    c. Inches  
@@ -1946,7 +1946,7 @@
 
    </details>
 
-59. **Common keyboard arrangement is called?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+### 59. Common keyboard arrangement is called? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*
    (a) QWERTY  
    (b) QWERTY  
    (c) QWERTY  
@@ -1973,7 +1973,7 @@
 
    </details>
 
-60. **Which type of interface allows connecting and controlling musical instruments with a computer?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+### 60. Which type of interface allows connecting and controlling musical instruments with a computer? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*
    (a) MIDI  
    (b) DIMI  
    (c) DIM  
@@ -1999,7 +1999,7 @@
 
    </details>
 
-61. **Which one is both input and output device?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+### 61. Which one is both input and output device? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*
    (a) Plotter  
    (b) Touch screen  
    (c) Printer  
@@ -2026,7 +2026,7 @@
 
    </details>
 
-62. **Which of the following devices doesn't use scanning as a first step in its working principle?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+### 62. Which of the following devices doesn't use scanning as a first step in its working principle? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*
    (a) Plotter  
    (b) Barcode Reader  
    (c) MICR  
@@ -2060,7 +2060,7 @@
 
    </details>
 
-63. **The term dot per inch refers to -------------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+### 63. The term dot per inch refers to ------------- *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*
    (a) Speed  
    (b) Resolution  
    (c) Output  
@@ -2094,7 +2094,7 @@
 
    </details>
 
-64. **Which is the best choice for specification for a video card?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+### 64. Which is the best choice for specification for a video card? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*
    a. AGP  
    b. SCSI  
    c. PGA  
@@ -2129,7 +2129,7 @@
 
    </details>
 
-65. **IRQ1 is commonly assigned to ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+### 65. IRQ1 is commonly assigned to ________ *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*
    a. It's usually open  
    b. System timer  
    c. Real time clock  
@@ -2169,7 +2169,7 @@
 
    </details>
 
-66. **From what location are the 1st computer instructions available on boot up?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+### 66. From what location are the 1st computer instructions available on boot up? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*
    a. ROM BIOS  
    b. CPU  
    c. boot.ini  
@@ -2200,7 +2200,7 @@
 
    </details>
 
-67. **What is different between AT & ATX power supplies?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+### 67. What is different between AT & ATX power supplies? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*
    a. They are identical except their shape  
    b. AT supplies use a single P1 power connector while ATX use P8 & P9  
    c. AT supplies use P8 & P9 while ATX use a single P1 power connector  
@@ -2233,7 +2233,7 @@
 
    </details>
 
-68. **CRT monitor produce image by ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+### 68. CRT monitor produce image by ________ *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*
    a. Laser beam  
    b. Electron beam  
    c. Light beam  
@@ -2267,7 +2267,7 @@
 
    </details>
 
-69. **Monitor image is refreshed at least ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+### 69. Monitor image is refreshed at least ________ *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*
    a. 1 times/sec  
    b. 50 times/sec  
    c. 60 time/sec  
@@ -2298,7 +2298,7 @@
 
    </details>
 
-70. **What type of interface has the fastest data transfer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+### 70. What type of interface has the fastest data transfer? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*
    a. Parallel  
    b. Serial  
    c. SCSI  
@@ -2334,7 +2334,7 @@
 
    </details>
 
-71. **Simplifying the PC configuration means ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+### 71. Simplifying the PC configuration means ________ *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*
    a. Disabling the keyboard  
    b. Disabling the power supply unit  
    c. Disabling the power system  
@@ -2379,9 +2379,9 @@
 
    </details>
 
-### Off-topic / Misplaced Questions (1)
+## Off-topic / Misplaced Questions (1)
 
-1. **Read the passage and answer the following questions.** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 482 (ET: BUET)]*
+### 1. Read the passage and answer the following questions. *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 482 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2398,9 +2398,9 @@
 
    </details>
 
-## Software Types & Classification (48)
+# Software Types & Classification (48)
 
-1. **Which one is not a web browser?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+## 1. Which one is not a web browser? *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*
    (a) Google Chrome  
    (b) Mozilla Firefox  
    (c) Microsoft Edge  
@@ -2437,7 +2437,7 @@
 
    </details>
 
-2. **Which of the following is an example of an Operating System (OS)?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+## 2. Which of the following is an example of an Operating System (OS)? *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*
    (a) Microsoft Word  
    (b) Windows  
    (c) Google Chrome  
@@ -2473,7 +2473,7 @@
 
    </details>
 
-3. **Which of the following is the most appropriate description of open-source software?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
+## 3. Which of the following is the most appropriate description of open-source software? *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*
    (a) Software that is free of charge and without license restrictions.  
    (b) Software whose source code is available for modification and redistribution.  
    (c) Software developed by a single vendor for profit.  
@@ -2508,7 +2508,7 @@
 
    </details>
 
-4. **Which of the following is an appropriate explanation of middleware?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
+## 4. Which of the following is an appropriate explanation of middleware? *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*
    (a) Software that directly manages computer hardware resources  
    (b) Software that connects different applications or systems to enable communication and data exchange  
    (c) Application software that provides specific end-user functions  
@@ -2544,7 +2544,7 @@
 
    </details>
 
-5. **Which of the following statements about open-source software is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+## 5. Which of the following statements about open-source software is correct? *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*
    (a) It must be free of charge.  
    (b) Its source code is publicly available for use and modification.  
    (c) It cannot be distributed commercially.  
@@ -2575,7 +2575,7 @@
 
    </details>
 
-6. **Which of the following file format is not a Video file format?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+## 6. Which of the following file format is not a Video file format? *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*
    (ক) AVI  
    (খ) MOV  
    (গ) MPEG  
@@ -2610,7 +2610,7 @@
 
    </details>
 
-7. **Which one of the following is not a web browser?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+## 7. Which one of the following is not a web browser? *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*
    (ক) Firefox  
    (খ) Facebook  
    (গ) Chrome  
@@ -2644,7 +2644,7 @@
 
    </details>
 
-8. **Which language is directly understood by the Computer without translating?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+## 8. Which language is directly understood by the Computer without translating? *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*
    (ক) Machine language  
    (খ) Assemble  
    (গ) High level language  
@@ -2680,7 +2680,7 @@
 
    </details>
 
-9. **A computer program that converts an entire program into machine language is called a/an:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+## 9. A computer program that converts an entire program into machine language is called a/an: *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*
    (ক) Interpreter  
    (খ) Converter  
    (গ) Simulator  
@@ -2719,7 +2719,7 @@
 
    </details>
 
-10. **নিচের কোনটি Browser নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+## 10. নিচের কোনটি Browser নয়? *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
    a) Chrome  
    b) Firefox  
    c) Facebook  
@@ -2756,7 +2756,7 @@
 
    </details>
 
-11. **নিচের কোনটি image ফাইলের extension হিসাবে ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
+## 11. নিচের কোনটি image ফাইলের extension হিসাবে ব্যবহৃত হয়? *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*
    a) .docx  
    b) .xls  
    c) .jpg  
@@ -2793,7 +2793,7 @@
 
    </details>
 
-12. **কোনটি ইমেজ ফাইল এক্সটেনশন নয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+## 12. কোনটি ইমেজ ফাইল এক্সটেনশন নয়? *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*
    (ক) Png  
    (খ) Jpeg  
    (গ) avi  
@@ -2830,7 +2830,7 @@
 
    </details>
 
-13. **Which of the following pairs of statements are not treated as identical by the compiler?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+## 13. Which of the following pairs of statements are not treated as identical by the compiler? *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*
    (ক) int foo(int *i); int foo(int i[])  
    (খ) a[i]=5; i[a]=5;  
    (গ) char c[10]; char *c;  
@@ -2867,7 +2867,7 @@
 
    </details>
 
-14. **Which one of the following is not a search engine?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
+## 14. Which one of the following is not a search engine? *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*
    a. Windows  
    b. Google  
    c. Yahoo  
@@ -2903,7 +2903,7 @@
 
    </details>
 
-15. **Which is not a programming language below?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+## 15. Which is not a programming language below? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. Perl  
    b. Cobra  
    c. Joule  
@@ -2941,7 +2941,7 @@
 
    </details>
 
-16. **Which of the following is not standard compiler of C programming language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+## 16. Which of the following is not standard compiler of C programming language? *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*
    a) Microsoft Visual C/C++ Compiler  
    b) GNU GCC Compiler  
    c) CodeBlocks C Compiler  
@@ -2977,7 +2977,7 @@
 
    </details>
 
-17. **All programming languages require users to follow certain rules of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+## 17. All programming languages require users to follow certain rules of ________. *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*
    A) style  
    B) syntax  
    C) grammar  
@@ -3016,7 +3016,7 @@
 
    </details>
 
-18. **A ________ translate file of program source code into machine language.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+## 18. A ________ translate file of program source code into machine language. *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*
    A) Cluster  
    B) Datagram  
    C) Decoding  
@@ -3051,7 +3051,7 @@
 
    </details>
 
-19. **Object code is the ________ language file that tells the CPU what to do.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+## 19. Object code is the ________ language file that tells the CPU what to do. *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*
    A) programming  
    B) binary  
    C) machine  
@@ -3088,7 +3088,7 @@
 
    </details>
 
-20. **Which one is the text based web browser?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+## 20. Which one is the text based web browser? *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*
    a) Chrome  
    b) Lynx  
    c) Safari  
@@ -3123,7 +3123,7 @@
 
    </details>
 
-21. **Which of the following language does not need any translation?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 24], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+## 21. Which of the following language does not need any translation? *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 24], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*
    A) Machine language  
    B) 4GL  
    C) 3GL  
@@ -3160,7 +3160,7 @@
 
    </details>
 
-22. **The only language understood by a digital computer is called ________** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+## 22. The only language understood by a digital computer is called ________ *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*
    A) Assembly Language  
    B) High level language  
    C) Machine language  
@@ -3191,7 +3191,7 @@
 
    </details>
 
-23. **Consist of Instructions that control the computers ________.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+## 23. Consist of Instructions that control the computers ________. *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*
    A. Programs  
    B. List  
    C. Keyboard  
@@ -3227,7 +3227,7 @@
 
    </details>
 
-24. **Which type of Software can translate scanned text into text that one can edit?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+## 24. Which type of Software can translate scanned text into text that one can edit? *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*
    A. OCS  
    B. ORC  
    C. OCR  
@@ -3261,7 +3261,7 @@
 
    </details>
 
-25. **To remove a program from your computer you can it,** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+## 25. To remove a program from your computer you can it, *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*
    A. remove  
    B. delete  
    C. store  
@@ -3297,7 +3297,7 @@
 
    </details>
 
-26. **সর্বাধিক ব্যবহৃত Operating system কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+## 26. সর্বাধিক ব্যবহৃত Operating system কোনটি? *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*
    A. Linux  
    B. Windows  
    C. MAC OS  
@@ -3334,7 +3334,7 @@
 
    </details>
 
-27. **Which one is a Web Browser?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+## 27. Which one is a Web Browser? *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*
    A) Google Chorme  
    B) Mozila Firefox  
    C) Internet Explorer  
@@ -3372,7 +3372,7 @@
 
    </details>
 
-28. **Which one is used to close running document?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+## 28. Which one is used to close running document? *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*
    A) ctrl+W  
    B) ctrl+S  
    C) ctrl+A  
@@ -3410,7 +3410,7 @@
 
    </details>
 
-29. **Some program exists for computers use to help it manage it task and devices, which are called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+## 29. Some program exists for computers use to help it manage it task and devices, which are called- *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*
    (a) Software  
    (b) Application software  
    (c) System software  
@@ -3443,7 +3443,7 @@
 
    </details>
 
-30. **Baidu is one kind of -** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+## 30. Baidu is one kind of - *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*
    (a) Search Engine  
    (b) Book store  
    (c) Payment  
@@ -3477,7 +3477,7 @@
 
    </details>
 
-31. **The process of laying out a document with text, graphics, headlines and photographs is involved in:** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+## 31. The process of laying out a document with text, graphics, headlines and photographs is involved in: *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*
    (a) Deck Top Printing  
    (b) Desk Top Printing  
    (c) Desk Top Publishing  
@@ -3504,7 +3504,7 @@
 
    </details>
 
-32. **Language compilers and interpreters does not translate statements correctly when they have____** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+## 32. Language compilers and interpreters does not translate statements correctly when they have____ *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*
    A) transcription error  
    B) base errors  
    C) syntax error  
@@ -3538,7 +3538,7 @@
 
    </details>
 
-33. **Type of software which is designed for users to customize programs is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
+## 33. Type of software which is designed for users to customize programs is- *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*
    A) freeware  
    B) shareware  
    C) macros  
@@ -3570,7 +3570,7 @@
 
    </details>
 
-34. **Which one of the following is not required in a game engine?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+## 34. Which one of the following is not required in a game engine? *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*
    A) rendering  
    B) audio  
    C) physics  
@@ -3597,7 +3597,7 @@
 
    </details>
 
-35. **Source code is a(an) ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
+## 35. Source code is a(an) ________. *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*
    A) Program  
    B) List of commands  
    C) Source of variables  
@@ -3624,7 +3624,7 @@
 
    </details>
 
-36. **All of the following are considered gaming engine except-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+## 36. All of the following are considered gaming engine except- *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*
    A) Hex Editor  
    B) Unity  
    C) HTML 5  
@@ -3651,7 +3651,7 @@
 
    </details>
 
-37. **Which one of the following is not a type of Web search engine?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+## 37. Which one of the following is not a type of Web search engine? *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*
    A) Computer-created  
    B) Human-organized  
    C) Hybrid  
@@ -3683,7 +3683,7 @@
 
    </details>
 
-38. **The only language understood by a digital computer is called-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
+## 38. The only language understood by a digital computer is called- *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*
    A) Assembly language  
    B) High level language  
    C) Machine language  
@@ -3717,7 +3717,7 @@
 
    </details>
 
-39. **Which video File format is used for HDTV?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+## 39. Which video File format is used for HDTV? *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*
    A) AVI  
    B) BJMPEGI  
    C) MPEG2  
@@ -3749,7 +3749,7 @@
 
    </details>
 
-40. **Which is not Application software?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*  
+## 40. Which is not Application software? *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*
    a. Adobe Illustrator  
    b. MS Office  
    c. Redhat Linux  
@@ -3779,7 +3779,7 @@
 
    </details>
 
-41. **Which is not application software?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+## 41. Which is not application software? *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*
    A) Bing  
    B) Red hat Linux  
    C) MS office  
@@ -3806,7 +3806,7 @@
 
    </details>
 
-42. **Which one is not operating system software?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+## 42. Which one is not operating system software? *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*
    A) DOS  
    B) LINUX  
    C) Windows  
@@ -3838,7 +3838,7 @@
 
    </details>
 
-43. **Which language is used to build website?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+## 43. Which language is used to build website? *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*
    A) HTML  
    B) COBOL  
    C) Python  
@@ -3865,7 +3865,7 @@
 
    </details>
 
-44. **What are the three main types of computer languages?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+## 44. What are the three main types of computer languages? *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*
    A) Machine Language, assemble language and high-level language  
    B) Structural language, functional language and object-oriented language  
    C) Imperative Language, functional language and declarative language  
@@ -3898,7 +3898,7 @@
 
    </details>
 
-45. **Which one is an application package?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+## 45. Which one is an application package? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*
    (a) DOS  
    (b) LOTUS  
    (c) LINUX  
@@ -3930,7 +3930,7 @@
 
    </details>
 
-46. **The file extension .EXE generally refers to what kind of file?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+## 46. The file extension .EXE generally refers to what kind of file? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*
    (a) Excel File  
    (b) MS Access file  
    (c) Executable file  
@@ -3964,7 +3964,7 @@
 
    </details>
 
-47. **What must be done to return compressed files to their original state?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+## 47. What must be done to return compressed files to their original state? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*
    (a) Extract  
    (b) Archive  
    (c) Zip  
@@ -3993,7 +3993,7 @@
 
    </details>
 
-48. **The software used to drive microprocessor based systems is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+## 48. The software used to drive microprocessor based systems is called ________ *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*
    a. Assembly language programs  
    b. Firmware  
    c. BASIC interpreter instructions  
@@ -4021,9 +4021,9 @@
 
    </details>
 
-## Computer Fundamentals & Generations (33)
+# Computer Fundamentals & Generations (33)
 
-1. **What is the primary function of POST (Power-On Self-Test)?** *[Assistant Maintenance Engineer 28-11-2026]*  
+## 1. What is the primary function of POST (Power-On Self-Test)? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Load the operating system  
    B) Check hardware components during startup  
    C) Format the hard disk  
@@ -4051,7 +4051,7 @@
 
    </details>
 
-2. **Which design principle helps you make an important object standout on the screen by making it much darker or a completely different color than the background?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+## 2. Which design principle helps you make an important object standout on the screen by making it much darker or a completely different color than the background? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*
    (a) Balance  
    (b) Alignment  
    (c) Rhythm  
@@ -4085,7 +4085,7 @@
 
    </details>
 
-3. **b) ১ গিগাবাইট .................... কিলোবাইট** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 450 (ET: BUET)]*
+## 3. b) ১ গিগাবাইট .................... কিলোবাইট *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 450 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4118,7 +4118,7 @@
 
    </details>
 
-4. **একটি কম্পিউটারের আইকিউ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+## 4. একটি কম্পিউটারের আইকিউ কত? *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*
    ক. ০  
    খ. ১০০  
    গ. ১৫০  
@@ -4145,7 +4145,7 @@
 
    </details>
 
-5. **Which one is the first high level programming language?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
+## 5. Which one is the first high level programming language? *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*
    A) C  
    B) COBOL  
    C) FORTRAN  
@@ -4180,7 +4180,7 @@
 
    </details>
 
-6. **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
+## 6. Which one is the first search engine? *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*
    A) Google  
    B) Archie  
    C) Alta vista  
@@ -4215,7 +4215,7 @@
 
    </details>
 
-7. **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+## 7. Which of the following is the most commonly used encoding standard of Unicode? *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*
    (ক) UTF-6  
    (খ) UTF-7  
    (গ) UTF-8  
@@ -4249,7 +4249,7 @@
 
    </details>
 
-8. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+## 8. নিচের কোনটি সর্বোচ্চ? *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*
    (ক) ১ গিগাবাইট  
    (খ) ১০০ মেগাবাইট  
    (গ) ১০০০ মেগাবাইট  
@@ -4288,7 +4288,7 @@
 
    </details>
 
-9. **Which was the world's first electronic computer?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+## 9. Which was the world's first electronic computer? *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*
    a. ENIAC  
    b. EDVAC  
    c. UNIVAC  
@@ -4322,7 +4322,7 @@
 
    </details>
 
-10. **EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+## 10. EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত? *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*
    a) RAM  
    b) ROM  
    c) Mercury Delay  
@@ -4355,7 +4355,7 @@
 
    </details>
 
-11. **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+## 11. In which year were chips used inside the computer for the first time? *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*
    (a) 1964  
    (b) 1974  
    (c) 1975  
@@ -4390,7 +4390,7 @@
 
    </details>
 
-12. **WWW (World Wide Web) এর জনক কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+## 12. WWW (World Wide Web) এর জনক কে? *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
    (ক) বিল গেটস  
    (খ) স্টিভ জবস  
    (গ) টিম বার্নস লি.  
@@ -4418,7 +4418,7 @@
 
    </details>
 
-13. **________ was a chess-playing computer developed by IBM?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+## 13. ________ was a chess-playing computer developed by IBM? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. Bright Red  
    b. Deep Blue  
    c. Light Green  
@@ -4449,7 +4449,7 @@
 
    </details>
 
-14. **How many bits are there in Unicode?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+## 14. How many bits are there in Unicode? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. 8  
    b. 12  
    c. 16  
@@ -4485,7 +4485,7 @@
 
    </details>
 
-15. **When was first artificial satellite established?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+## 15. When was first artificial satellite established? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. 1940  
    b. 1960  
    c. 1950  
@@ -4514,7 +4514,7 @@
 
    </details>
 
-16. **1 Terabyte ________ gigabyte in the decimal system?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+## 16. 1 Terabyte ________ gigabyte in the decimal system? *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
    a. 1000  
    b. 720  
    c. 1950  
@@ -4547,7 +4547,7 @@
 
    </details>
 
-17. **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+## 17. English scientist ________ invented the World Wide Web in 1989. *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*
    a) Vint Cerf  
    b) Robert Elliot Kahn  
    c) Alan Turing  
@@ -4574,7 +4574,7 @@
 
    </details>
 
-18. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
+## 18. Who is known as the first computer programmer? *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*
    a) Alan Turing  
    b) Ada Lovelace  
    c) Charles Babbage  
@@ -4603,7 +4603,7 @@
 
    </details>
 
-19. **All decimal values and integers are included in set of** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+## 19. All decimal values and integers are included in set of *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*
    A) whole numbers  
    B) natural numbers  
    C) real numbers  
@@ -4638,7 +4638,7 @@
 
    </details>
 
-20. **Who invented QWERTY keyboard?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+## 20. Who invented QWERTY keyboard? *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*
    A) Steve jobs  
    B) Christopher Latham Sholes  
    C) Brain Sams  
@@ -4665,7 +4665,7 @@
 
    </details>
 
-21. **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+## 21. Which of the following is the smallest size in the list? *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*
    A) Zettabyte  
    B) Gigabyte  
    C) Petabyte  
@@ -4701,7 +4701,7 @@
 
    </details>
 
-22. **Microprocessor is used first in which generation computers?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*  
+## 22. Microprocessor is used first in which generation computers? *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*
    a. Second generation  
    b. Third generation  
    c. Fourth generation  
@@ -4738,7 +4738,7 @@
 
    </details>
 
-23. **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq clouditorg exam]*  
+## 23. On which aspect the analog computers are better than digital? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq clouditorg exam]*
    A) Speed  
    B) Accuracy  
    C) Reliability  
@@ -4773,7 +4773,7 @@
 
    </details>
 
-24. **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+## 24. How many numbers could ENIAC store in its internal memory? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*
    A) 100  
    B) 20  
    C) 80  
@@ -4802,7 +4802,7 @@
 
    </details>
 
-25. **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+## 25. Which of the following is a class of computers based on model? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*
    A) Digital Computers  
    B) Hybrid Computers  
    C) Analog Computers  
@@ -4837,7 +4837,7 @@
 
    </details>
 
-26. **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+## 26. Which of the following is not true? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*
    A) Transistors are much smaller  
    B) Transistors produce low heat  
    C) Transistors were less reliable  
@@ -4872,7 +4872,7 @@
 
    </details>
 
-27. **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+## 27. Which was the most popular first-generation computer? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*
    A) IBM 1650  
    B) IBM 360  
    C) IBM 1130  
@@ -4901,7 +4901,7 @@
 
    </details>
 
-28. **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+## 28. Which of the following is not a form of data? *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*
    A) Numbers and characters  
    B) images  
    C) sound  
@@ -4934,7 +4934,7 @@
 
    </details>
 
-29. **Which is equivalent is 1GB?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
+## 29. Which is equivalent is 1GB? *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*
    A) 1e+4B  
    B) 1e+6B  
    C) 1e+8B  
@@ -4967,7 +4967,7 @@
 
    </details>
 
-30. **CPU, ________ are the basic components of a computer system.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
+## 30. CPU, ________ are the basic components of a computer system. *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*
    a. Keyboard and monitor  
    b. Main memory and I/O devices  
    c. Keyboard and I/O devices  
@@ -5002,7 +5002,7 @@
 
    </details>
 
-31. **Who among the following is associated with the invention of computer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+## 31. Who among the following is associated with the invention of computer? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*
    a. Edison  
    b. Babbage  
    c. Mac Millen  
@@ -5035,7 +5035,7 @@
 
    </details>
 
-32. **What are the four key functions of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+## 32. What are the four key functions of a computer system? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*
    a. input, processing, output & storage  
    b. keyboard, display, memory & disk drive  
    c. bits, bytes, words & OSI  
@@ -5071,7 +5071,7 @@
 
    </details>
 
-33. **This is the smallest unit of data in a computer ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+## 33. This is the smallest unit of data in a computer ________ *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*
    a. Bit  
    b. Byte  
    c. Nibble  
@@ -5110,9 +5110,9 @@
 
    </details>
 
-## ICT & Emerging Technology (29)
+# ICT & Emerging Technology (29)
 
-1. **Which disaster recovery site is ready to operate with minimal delay?** *[Assistant Maintenance Engineer 28-11-2026]*  
+## 1. Which disaster recovery site is ready to operate with minimal delay? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Cold site  
    B) Empty site  
    C) Hot site  
@@ -5144,7 +5144,7 @@
 
    </details>
 
-2. **Which famous concept was proposed by Satoshi Nakamoto?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+## 2. Which famous concept was proposed by Satoshi Nakamoto? *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*
    (a) Bitcoin  
    (b) Lite Coin  
    (c) Doge Coin  
@@ -5173,7 +5173,7 @@
 
    </details>
 
-3. **A bank manager wants to send a security circular via email to 50 branch managers without revealing the email addresses of the recipients to each other. Which email field should the manager use to input the email addresses?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
+## 3. A bank manager wants to send a security circular via email to 50 branch managers without revealing the email addresses of the recipients to each other. Which email field should the manager use to input the email addresses? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*
    (a) To  
    (b) CC (Carbon Copy)  
    (c) BCC  
@@ -5212,7 +5212,7 @@
 
    </details>
 
-4. **Which component processes sensor data and controls IoT devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+## 4. Which component processes sensor data and controls IoT devices? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*
    (a) Microcontroller  
    (b) Scanner  
    (c) Printer  
@@ -5246,7 +5246,7 @@
 
    </details>
 
-5. **Which video compression standard is widely used in modern surveillance systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
+## 5. Which video compression standard is widely used in modern surveillance systems? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*
    (a) MPEG-1  
    (b) BMP  
    (c) TIFF  
@@ -5280,7 +5280,7 @@
 
    </details>
 
-6. **Blockchain is best described as:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
+## 6. Blockchain is best described as: *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*
    (a) A centralized database controlled by one organization  
    (b) A distributed and tamper-resistant digital ledger  
    (c) A computer virus  
@@ -5309,7 +5309,7 @@
 
    </details>
 
-7. **____ ensures that data cannot be altered in a block chain. 9.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+## 7. ____ ensures that data cannot be altered in a block chain. 9. *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*
    (a) Consensus mechanism  
    (b) Smart contract  
    (c) Immutability  
@@ -5341,7 +5341,7 @@
 
    </details>
 
-8. **What is a distributed ledger on a peer-to-peer network called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+## 8. What is a distributed ledger on a peer-to-peer network called? *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*
    **Ans:** Block Chain
 
    <details>
@@ -5366,7 +5366,7 @@
 
    </details>
 
-9. **In which way blockchain data can be modified?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+## 9. In which way blockchain data can be modified? *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*
    **Ans:** Cannot Modify
 
    <details>
@@ -5394,7 +5394,7 @@
 
    </details>
 
-10. **In which way can blockchain data be modified?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+## 10. In which way can blockchain data be modified? *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5418,7 +5418,7 @@
 
    </details>
 
-11. **What is a distributed ledger on a peer-to-peer network called?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+## 11. What is a distributed ledger on a peer-to-peer network called? *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5438,7 +5438,7 @@
 
    </details>
 
-12. **What is Smart Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+## 12. What is Smart Bangladesh? *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
    (a) Smart Citizens>Smart Government>Smart Economy>Smart Society  
    (b) Smart Citizens>Smart Government>Smart Industry>Smart Society  
    (c) Smart Citizens>Smart People>Smart Economy>Smart Society  
@@ -5475,7 +5475,7 @@
 
    </details>
 
-13. **What does a block in a Blockchain?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+## 13. What does a block in a Blockchain? *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*
    (a) A blockchain is a centralized digital ledger consisting of records called blocks  
    (b) A blockchain is a decentralized, distributed, digital ledger consisting of records called blocks  
    (c) A blockchain is a centralized digital ledger consisting of records called blocks  
@@ -5511,7 +5511,7 @@
 
    </details>
 
-14. **Which one of the following process is the main task for the computer in mapping the geographical data?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+## 14. Which one of the following process is the main task for the computer in mapping the geographical data? *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*
    (ক) Data storage  
    (খ) Data visualization  
    (গ) Data retrieving and drawing  
@@ -5539,7 +5539,7 @@
 
    </details>
 
-15. **Which of the following is not in connection with blockchain technology?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+## 15. Which of the following is not in connection with blockchain technology? *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*
    (ক) Peer-to-Peer digital currency  
    (খ) Centralized social network  
    (গ) Peer-to-Peer social network  
@@ -5567,7 +5567,7 @@
 
    </details>
 
-16. **Smallest unit of bit coin is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+## 16. Smallest unit of bit coin is called: *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*
    a) unit coin  
    b) satoshis  
    c) etherum  
@@ -5600,7 +5600,7 @@
 
    </details>
 
-17. **In a block chain, a bundle of transaction is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+## 17. In a block chain, a bundle of transaction is called: *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*
    a) node  
    b) block  
    c) chain  
@@ -5632,7 +5632,7 @@
 
    </details>
 
-18. **The study of the way people work with tools is called.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+## 18. The study of the way people work with tools is called. *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*
    A) debugging  
    B) programming  
    C) ergonomics  
@@ -5659,7 +5659,7 @@
 
    </details>
 
-19. **কোনটি Social media network নয়?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+## 19. কোনটি Social media network নয়? *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*
    A) LinkedIn  
    B) Google+  
    C) Internet Explorer  
@@ -5691,7 +5691,7 @@
 
    </details>
 
-20. **Information, a combination of graphics, text, sound, video and animation is called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+## 20. Information, a combination of graphics, text, sound, video and animation is called- *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*
    (a) Multitask  
    (b) Multimedia  
    (c) Multiprocessor  
@@ -5719,7 +5719,7 @@
 
    </details>
 
-21. **DNA ম্যাপিং করার জন্য কোন প্রযুক্তি ব্যবহার করা হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+## 21. DNA ম্যাপিং করার জন্য কোন প্রযুক্তি ব্যবহার করা হয়? *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*
    A. বায়োমেট্রি  
    B. বায়োইনফরমেটিক্স  
    C. রোবটি  
@@ -5747,7 +5747,7 @@
 
    </details>
 
-22. **Which one is not an example of disruptive technology?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+## 22. Which one is not an example of disruptive technology? *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*
    A) 3D printing  
    B) Internet of things  
    C) Robotics  
@@ -5776,7 +5776,7 @@
 
    </details>
 
-23. **Which one of the following is an example of redundancy?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+## 23. Which one of the following is an example of redundancy? *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*
    (a) Data center  
    (b) Aeroplane  
    (c) Motor car  
@@ -5801,7 +5801,7 @@
 
    </details>
 
-24. **AR refers to which of the following environment—** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+## 24. AR refers to which of the following environment— *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*
    A) Artificial Reality  
    B) Augmented Report  
    C) Artificial Report  
@@ -5833,7 +5833,7 @@
 
    </details>
 
-25. **Which one of the following is the reason for “Cyberchondria”?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+## 25. Which one of the following is the reason for “Cyberchondria”? *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*
    A) excessive typing  
    B) watching for long hour  
    C) excessive anxiety due to online search  
@@ -5867,7 +5867,7 @@
 
    </details>
 
-26. **What is pipilika from www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+## 26. What is pipilika from www.pipilika.com? *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*
    A) A Bangla Font  
    B) A Bangladeshi graphic Software  
    C) A Bangladeshi Browser  
@@ -5901,7 +5901,7 @@
 
    </details>
 
-27. **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+## 27. Which one is government base procurement website in Bangladesh? *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*
    A) egp.gov.bd  
    B) eprocurement.gov.bd  
    C) procurement.gov.bd  
@@ -5927,7 +5927,7 @@
 
    </details>
 
-28. **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+## 28. What kind of image is created in virtual reality? *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*
    A) Three-Dimensional  
    B) Two-Dimensional  
    C) One Dimensional  
@@ -5955,7 +5955,7 @@
 
    </details>
 
-29. **__________refers to information about data.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+## 29. __________refers to information about data. *[49th Special BCS (Computer Science) nipu bhai mcq 844]*
    (a) Hyper data  
    (b) Tera data  
    (c) Meta data  
@@ -5982,9 +5982,9 @@
 
    </details>
 
-## Acronyms & Abbreviations (21)
+# Acronyms & Abbreviations (21)
 
-1. **What does DPI stand for in scanner or printer resolution?** *[Assistant Maintenance Engineer 28-11-2026]*  
+## 1. What does DPI stand for in scanner or printer resolution? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Data Per Inch  
    B) Dots Per Inch  
    C) Digital Pixel Index  
@@ -6014,7 +6014,7 @@
 
    </details>
 
-2. **What does API stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
+## 2. What does API stand for? *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*
    (a) Application Process Interface  
    (b) Application Programming Interface  
    (c) Advanced Programming Integration  
@@ -6040,7 +6040,7 @@
 
    </details>
 
-3. **What is the full form of QR Code?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+## 3. What is the full form of QR Code? *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*
    (a) Quick Response Code  
    (b) Quick Read Code  
    (c) Quality Response Code  
@@ -6067,7 +6067,7 @@
 
    </details>
 
-4. **UX stands for:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+## 4. UX stands for: *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*
    (a) User Execution  
    (b) User Experience  
    (c) Universal Extension  
@@ -6098,7 +6098,7 @@
 
    </details>
 
-5. **CBS full form** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+## 5. CBS full form *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*
    (a) Central Banking System  
    (b) Core Banking Solution  
    (c) Computer Banking Service  
@@ -6126,7 +6126,7 @@
 
    </details>
 
-6. **What does RTGS stand for in banking?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+## 6. What does RTGS stand for in banking? *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*
    (a) Real-Time Gross Settlement  
    (b) Ready Transaction Gross System  
    (c) Reserve Transfer Gross System  
@@ -6161,7 +6161,7 @@
 
    </details>
 
-7. **What is the full meaning of RTGS?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
+## 7. What is the full meaning of RTGS? *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*
    (a) Real Time Gross Settlement  
    (b) Real Transfer Global System  
    (c) Rapid Transaction Guarantee Service  
@@ -6191,7 +6191,7 @@
 
    </details>
 
-8. **What does "GUI" stand for in computing?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+## 8. What does "GUI" stand for in computing? *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*
    (a) Global User Interface  
    (b) Graphical User Interface  
    (c) General Utility Interface  
@@ -6227,7 +6227,7 @@
 
    </details>
 
-9. **What does RAM stand for? [ RAM এর পূর্ণরূপ কী? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 350 (ET: ANZA)]*  
+## 9. What does RAM stand for? [ RAM এর পূর্ণরূপ কী? ] *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 350 (ET: ANZA)]*
    (a) Read Access Memory  
    (b) Random Access Memory  
    (c) Rapid Access Machine  
@@ -6262,7 +6262,7 @@
 
    </details>
 
-10. **CMP এর পূর্ণ অভিব্যক্তি হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+## 10. CMP এর পূর্ণ অভিব্যক্তি হলো- *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
    (ক) Common Project Method  
    (খ) Common Path Method a  
    (গ) Critical Project Method  
@@ -6295,7 +6295,7 @@
 
    </details>
 
-11. **What is the full name of LCD?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+## 11. What is the full name of LCD? *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*
    A) Light control diode  
    B) Light crystal display  
    C) Liquid crystal diode  
@@ -6323,7 +6323,7 @@
 
    </details>
 
-12. **MIRC Means-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+## 12. MIRC Means- *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*
    (a) Magnetic Ink Character Reader  
    (b) Magnetic Ink Code Reader  
    (c) Magnetic Ink Case Reader  
@@ -6355,7 +6355,7 @@
 
    </details>
 
-13. **An acronym for Conference/Committee on Data Systems Languages is?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+## 13. An acronym for Conference/Committee on Data Systems Languages is? *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*
    A) Collute  
    B) CCD  
    C) CODASYL  
@@ -6382,7 +6382,7 @@
 
    </details>
 
-14. **An acronym for Conference/Committee on Data Systems Languages is?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+## 14. An acronym for Conference/Committee on Data Systems Languages is? *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*
    A) DASD  
    B) CCD  
    C) CODASYL  
@@ -6414,7 +6414,7 @@
 
    </details>
 
-15. **An acronym for conference of Data systems languages is –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
+## 15. An acronym for conference of Data systems languages is – *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*
    A) Collate  
    B) CODASYL  
    C) CCD  
@@ -6448,7 +6448,7 @@
 
    </details>
 
-16. **OCR Stands for ________** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+## 16. OCR Stands for ________ *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*
    A) Optical CPU recognition  
    B) Optical character recognition  
    C) Optical character reading  
@@ -6483,7 +6483,7 @@
 
    </details>
 
-17. **The computer code of the interchange of information between terminals is—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+## 17. The computer code of the interchange of information between terminals is— *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*
    A) ASCII  
    B) BCD  
    C) EBCDIC  
@@ -6516,7 +6516,7 @@
 
    </details>
 
-18. **What is TEST SYNC?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+## 18. What is TEST SYNC? *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*
    a. A testing tool  
    b. A diagnostic tool  
    c. A tracking tool  
@@ -6546,7 +6546,7 @@
 
    </details>
 
-19. **What is the full form ICM?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+## 19. What is the full form ICM? *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*
    a. Cisco Intelligent Contact Management  
    b. Cisco intellectual connection management  
    c. Cisco isolated contact management  
@@ -6580,7 +6580,7 @@
 
    </details>
 
-20. **Cisco IOS firewall is aware of VRF. What is the full from of VRF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+## 20. Cisco IOS firewall is aware of VRF. What is the full from of VRF? *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*
    a. Virtual routing and forwarding  
    b. Visual route and forward  
    c. Virtual route and field  
@@ -6610,7 +6610,7 @@
 
    </details>
 
-21. **DIP stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+## 21. DIP stands for ________ *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*
    a. Developer Induction Printer  
    b. Dual Inline Package  
    c. Durable Iclonic Plastic  
@@ -6647,9 +6647,9 @@
 
    </details>
 
-## Keyboard Shortcuts (7)
+# Keyboard Shortcuts (7)
 
-1. **Which shortcut key is used for creating a new folder in Windows OS?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 1. Which shortcut key is used for creating a new folder in Windows OS? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Ctrl+N  
     খ) Ctrl+Shift+N  
     গ) Alt+N  
@@ -6686,7 +6686,7 @@
 
    </details>
 
-2. **Which Windows keyboard shortcut is used to switch between display modes (Duplicate, Extend, or Second screen only) when connecting a laptop to a projector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
+## 2. Which Windows keyboard shortcut is used to switch between display modes (Duplicate, Extend, or Second screen only) when connecting a laptop to a projector? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*
    (a) Windows + P  
    (b) Windows + D  
    (c) Windows + L  
@@ -6723,7 +6723,7 @@
 
    </details>
 
-3. **Which of the following keyboard shortcuts is commonly used to close a tab in most web browsers?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+## 3. Which of the following keyboard shortcuts is commonly used to close a tab in most web browsers? *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*
    a) Ctrl + T  
    b) Ctrl + W  
    c) Ctrl + N  
@@ -6762,7 +6762,7 @@
 
    </details>
 
-4. **Which operation does F1 key perform for all types of application?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
+## 4. Which operation does F1 key perform for all types of application? *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*
    A) Windows shut down  
    B) File open  
    C) Help  
@@ -6800,7 +6800,7 @@
 
    </details>
 
-5. **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+## 5. কি-বোর্ডের Del বাটন চাপলে কি হয়? *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
    **Ans:** কার্সরের পরের শব্দ মুছে যায়।
 
    <details>
@@ -6826,7 +6826,7 @@
 
    </details>
 
-6. **In the keyboard of a computer pressing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+## 6. In the keyboard of a computer pressing F8 Key for three times selects? *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
    a. A paragraph  
    b. A sentence  
    c. Entire document  
@@ -6867,7 +6867,7 @@
 
    </details>
 
-7. **In most applications F1 stands for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+## 7. In most applications F1 stands for? *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*
    (a) Save  
    (b) Saves  
    (c) Help  
@@ -6903,9 +6903,9 @@
 
    </details>
 
-## Number Systems & Data Representation (2)
+# Number Systems & Data Representation (2)
 
-1. **How many bits are used in the ASCII-8 code?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+## 1. How many bits are used in the ASCII-8 code? *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*
    (a) 2  
    (b) 4  
    (c) 8  
@@ -6941,7 +6941,7 @@
 
    </details>
 
-2. **Which is equivalent to 1GB?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+## 2. Which is equivalent to 1GB? *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*
    (a) $10^4$ B  
    (b) $10^6$ B  
    (c) $10^8$ B  

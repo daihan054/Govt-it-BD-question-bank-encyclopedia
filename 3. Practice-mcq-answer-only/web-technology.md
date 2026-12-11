@@ -9,9 +9,9 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
 ---
 
-## HTML, XML & Web Fundamentals (11)
+# HTML, XML & Web Fundamentals (11)
 
-1. **Which of the following is a container?** *[nipu bhai mcq 753]*  
+## 1. Which of the following is a container? *[nipu bhai mcq 753]*
    (a) \<SELECT>  
    (b) \<BODY>  
    (c) \<INPUT>  
@@ -56,7 +56,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-2. **Which of the following tag is used to mark the beginning of a paragraph ?** *[nipu bhai mcq 753]*  
+## 2. Which of the following tag is used to mark the beginning of a paragraph ? *[nipu bhai mcq 753]*
    (a) \<TD>  
    (b) \<br>  
    (c) \<P>  
@@ -95,7 +95,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-3. **The attribute of \<form> tag** *[nipu bhai mcq 753]*  
+## 3. The attribute of \<form> tag *[nipu bhai mcq 753]*
    (a) Method  
    (b) Action  
    (c) Both (a)&(b  
@@ -140,7 +140,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-4. **www is based on which model?** *[nipu bhai mcq 753]*  
+## 4. www is based on which model? *[nipu bhai mcq 753]*
    (a) Local-server  
    (b) Client-server  
    (c) 3-tier  
@@ -177,7 +177,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-5. **Which of the tag is used to creates a number list?** *[nipu bhai mcq 753]*  
+## 5. Which of the tag is used to creates a number list? *[nipu bhai mcq 753]*
    (a) \<LI>  
    (b) \<OL>  
    (c) \<LI> and \<OL>  
@@ -223,7 +223,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-6. **How can you make an e-mail link?** *[nipu bhai mcq 753]*  
+## 6. How can you make an e-mail link? *[nipu bhai mcq 753]*
    (a) \<mail href +"xxx@y.com">  
    (b) \<a href ="mail to: xxx@y.com">  
    (c) \<a href = "xxx@y.com">  
@@ -260,7 +260,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-7. **HTML stands for?** *[nipu bhai mcq 752]*  
+## 7. HTML stands for? *[nipu bhai mcq 752]*
    (a) Hyper Text Markup Language  
    (b) High Text Markup Language  
    (c) Hyper Tabular Markup Language  
@@ -300,7 +300,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-8. **Which of the following statements is not correct ?** *[nipu bhai mcq 753]*  
+## 8. Which of the following statements is not correct ? *[nipu bhai mcq 753]*
    (a) HTML is not screen precise formatting language.  
    (b) HTML does not specify a logic.  
    (c) DHTML is used for developing highly interactive web pages.  
@@ -335,7 +335,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-9. **How can you open a link in a new browser window?** *[nipu bhai mcq 753]*  
+## 9. How can you open a link in a new browser window? *[nipu bhai mcq 753]*
    (a) \< a href = "url" target = "new">  
    (b) \<a href = "url" target= "_blank">  
    (c) \<a href = "url".new>  
@@ -374,7 +374,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-10. **What i s the correct HTML for adding a background color?** *[nipu bhai mcq 753]*  
+## 10. What i s the correct HTML for adding a background color? *[nipu bhai mcq 753]*
    (a) \<background>yellow\<Background>  
    (b) \<body color = "yellow">  
    (c) \<body bg color = "yellow">  
@@ -422,7 +422,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    </details>
 
-11. **The web standard allows programmers on many different computer platforms to dispersed format and display the information server. These programs are called** *[nipu bhai mcq 753]*  
+## 11. The web standard allows programmers on many different computer platforms to dispersed format and display the information server. These programs are called *[nipu bhai mcq 753]*
    (a) Web Browsers  
    (b) HTML  
    (c) Internet Explorer  

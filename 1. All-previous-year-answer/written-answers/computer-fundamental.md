@@ -21,11 +21,11 @@
 
 ---
 
-## Computer Fundamentals & Acronyms (114)
+# Computer Fundamentals & Acronyms (114)
 
-### Computer Fundamentals & Acronyms (80)
+## Computer Fundamentals & Acronyms (80)
 
-1. **সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+### 1. সব প্রশ্নের উত্তর দিতে হবে। ব্র্যাকেটে সংক্ষেপান এবং বিস্তারিত সূচক সংক্ষেপের সংক্ষেপের রূপ বিশ্লেষণ কি? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: The question as printed is `incomplete and garbled` — the Bengali text asks for the expansion and analysis of certain acronyms, but the list of acronyms itself was not captured. The acronyms that appear in this paper are expanded below.
 
@@ -142,7 +142,7 @@ Answer: The question as printed is `incomplete and garbled` — the Bengali text
       BGD e-GOV CIRT   Bangladesh Government Computer Incident Response Team
    ```
 
-2. **নিজের উল্লেখিত সূত্রের নাম রূপ (RAIN, FRAME, NAME, HEART) বিশ্লেষণ করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+### 2. নিজের উল্লেখিত সূত্রের নাম রূপ (RAIN, FRAME, NAME, HEART) বিশ্লেষণ করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: The question as printed is `incomplete and garbled`. Read as it stands, it asks for the analysis of the words `RAIN`, `FRAME`, `NAME` and `HEART`, which are not standard computing acronyms. The two readings that make sense are given below.
 
@@ -216,7 +216,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
 
    - Answer to give in the exam: state plainly that `RAIN, FRAME, NAME and HEART are not standard computing acronyms`, explain `FRAME`, `NAME` and `heartbeat` as technical terms, note that `RAID` is almost certainly what `RAIN` was meant to be, and then give the genuine mnemonics above. That covers every likely intention of the question.
 
-3. **Draw State Diagram for an Online Shopping Website. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 313]*
+### 3. Draw State Diagram for an Online Shopping Website. (05) *[BREB Assistant Programmer 21.12.2025 bitbox it book 313]*
 
    Answer:
 
@@ -286,7 +286,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - Label every arrow with the **event**, not with a description of the next state. "payment successful" is an event; "now confirmed" is not.
    - Real sites add more states — `Cancelled`, `Returned`, `Refunded`. Mentioning one or two of these in a line shows you understand that the diagram is a simplification.
 
-4. **MOOC stands for __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### 4. MOOC stands for __________. *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: **Massive Open Online Course.**
 
@@ -310,7 +310,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    Points to note
    - The weakness of MOOCs is the **completion rate**, which is often under 10%. Because there is no fee and no fixed classroom, learners drop out easily. This is a standard follow-up question.
 
-5. **Write down the full form of VIRUS?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### 5. Write down the full form of VIRUS? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: `VIRUS` stands for **Vital Information Resources Under Siege**.
 
@@ -337,7 +337,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    Points to note
    - The expanded form "Vital Information Resources Under Siege" is a **backronym** — the word "virus" was borrowed from biology because the behaviour is the same (it attaches to a host and replicates). Exams still ask for this expansion, so it is worth remembering.
 
-6. **1TB = কত বাইট?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)], [BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### 6. 1TB = কত বাইট? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)], [BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: `1 TB = 1,099,511,627,776 bytes` — that is **2⁴⁰ bytes**, using the binary (1024-based) convention that computers actually use.
 
@@ -378,7 +378,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - If the exam gives options, `1024 GB` or `2⁴⁰ bytes` is the expected answer. Write the binary value unless the question says "as marketed by the manufacturer".
    - To avoid the ambiguity, the formal names `KiB`, `MiB`, `GiB`, `TiB` were created for the 1024-based units.
 
-7. **Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
+### 7. Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত? *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
    Answer: Web 3.0 মূলত **ব্লকচেইন (Blockchain)** ও **বিকেন্দ্রীকরণ (Decentralization)** প্রযুক্তির সঙ্গে সম্পর্কিত — সেই সঙ্গে **কৃত্রিম বুদ্ধিমত্তা (AI)** ও **সিমান্টিক ওয়েব (Semantic Web)**।
 
@@ -409,7 +409,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - MCQ-তে শুধু একটি শব্দ চাইলে উত্তর **ব্লকচেইন**।
    - সহজে মনে রাখার সূত্র: **Web 1.0 = read, Web 2.0 = read + write, Web 3.0 = read + write + own.**
 
-8. **Draw a flowchart to print odd numbers from 1 to n.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 240]*
+### 8. Draw a flowchart to print odd numbers from 1 to n. *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 240]*
 
    Answer:
 
@@ -489,7 +489,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - The alternative is to loop `i` from 1 to n by **1** and test `if (i % 2 != 0)`. That works, but it checks every number — the `i = i + 2` version does **half the work**, so it is the better answer.
    - Always draw the **arrow back from the increment box to the decision diamond**. A flowchart with no loop-back arrow is the mistake examiners look for first.
 
-9. **Provide the full form of the following terms: HTTP, SMTP, ASCII, DHCP, ICMP.** *[BBA Assistant Maintenance Engineer 12.07.2025 compact it 1432 (ET: BUET)]*
+### 9. Provide the full form of the following terms: HTTP, SMTP, ASCII, DHCP, ICMP. *[BBA Assistant Maintenance Engineer 12.07.2025 compact it 1432 (ET: BUET)]*
 
    Answer:
 
@@ -511,7 +511,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    Points to note
    - `ICMP` works at the **network layer** alongside IP, not at the application layer like the other three. It also has no port number, because it is not a transport-layer protocol.
 
-10. **(c) Compare TTL and CMOS logic family in terms of (i) Speed (ii) Noise and (iii) Power consumption.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 69 (ET: BPSC)]*
+### 10. (c) Compare TTL and CMOS logic family in terms of (i) Speed (ii) Noise and (iii) Power consumption. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 69 (ET: BPSC)]*
 
    Answer: Both are families of digital logic gates, but they are built from different transistors, so their strengths are opposite.
 
@@ -547,7 +547,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - The one-line summary for an exam: **TTL is faster per gate historically but power-hungry; CMOS uses far less power, has a much better noise margin, and packs far more densely — which is why all modern VLSI is CMOS.**
    - A third family, `ECL` (Emitter-Coupled Logic), is the fastest of all (≈ 1–2 ns) but burns the most power (≈ 50–100 mW/gate) and has the worst noise margin.
 
-11. **(b) What is register? What are the common register found in a basic computer?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
+### 11. (b) What is register? What are the common register found in a basic computer? *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
 
 Answer: A register is a very small, very fast storage location inside the CPU. It holds the data, instruction or address the processor is working on at that instant. Registers are the fastest memory in the hierarchy — faster than cache and RAM.
 
@@ -567,7 +567,7 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
    - Registers are measured in words, not bytes — a 64-bit CPU has 64-bit registers.
    - They are few in number because they are built from expensive, fast flip-flops directly on the CPU die.
 
-12. **Write the full meaning: HTTP, DVD, and SMTP?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
+### 12. Write the full meaning: HTTP, DVD, and SMTP? *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)]*
 
    Answer:
 
@@ -585,7 +585,7 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
    Points to note
    - A very common exam trap: SMTP is for **sending**, POP3 and IMAP are for **receiving**. Many candidates write "SMTP receives email", which is wrong.
 
-13. **Differentiate among TDM, FDM, and WDM. How does synchronous TDM work?** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 514 (ET: ANZA)]*
+### 13. Differentiate among TDM, FDM, and WDM. How does synchronous TDM work? *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 514 (ET: ANZA)]*
 
     Answer:
 
@@ -601,7 +601,7 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
     - Each connected input line is pre-allocated a dedicated time slot in each output frame, regardless of whether that line has active data to transmit.
     - If a source has no data, its allocated time slot is transmitted empty, ensuring predictable low latency.
 
-14. **কম্পিউটার প্রজন্ম বলতে কী বোঝায়? কম্পিউটারের বিভিন্ন প্রজন্মের বৈশিষ্ট্য বর্ণনা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
+### 14. কম্পিউটার প্রজন্ম বলতে কী বোঝায়? কম্পিউটারের বিভিন্ন প্রজন্মের বৈশিষ্ট্য বর্ণনা করুন। *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 405 (ET: N/A)]*
 
 Answer: A computer generation means a stage of development in computer technology, marked by a major change in the ELECTRONIC COMPONENT used to build the processor. Each generation is faster, smaller, cheaper and more reliable than the one before it.
 
@@ -620,7 +620,7 @@ Answer: A computer generation means a stage of development in computer technolog
     - Fourth — the whole CPU fitted on one microprocessor chip. Personal computers, GUI, mouse and networking became normal.
     - Fifth — focus shifted from raw speed to intelligence: AI, natural language, parallel processing and quantum research.
 
-15. **Question: Matching with Definition** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
+### 15. Question: Matching with Definition *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
    Answer: *(The printed options could not be fully recovered; the four terms the question matches are answered below.)*
 
@@ -659,7 +659,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - `SRAM` is fast but needs six transistors per bit, so it is expensive — which is why it is used only for cache. `DRAM` is cheap, needs one transistor and a capacitor, but must be **refreshed** thousands of times a second, which is where the "dynamic" in its name comes from.
    - "Random access" means **any location can be reached in the same time**, no matter where it is. It is the opposite of sequential access (a tape), not a statement about randomness.
 
-16. **Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
+### 16. Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
    Answer:
 
@@ -740,7 +740,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Comparing a `double` with `== 0` is risky in general because of floating-point rounding. A more careful version writes `if (fabs(d) < 1e-9)` for the "equal roots" case.
    - Always **handle all three cases**. An answer that prints only the `D > 0` formula loses marks, because it would crash or print `nan` for a negative discriminant.
 
-17. **What are the data units of the Physical layer, Data Link layer, Network layer, and Transport layer?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
+### 17. What are the data units of the Physical layer, Data Link layer, Network layer, and Transport layer? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
 
    Answer: The data unit of a layer is called its `PDU` (**Protocol Data Unit**) — the layer's own control information (its header) wrapped around the data handed down from the layer above.
 
@@ -785,7 +785,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Memory hook, from the bottom up: **Bits → Frames → Packets → Segments**. The top three layers all just call it **Data**.
    - Say "**segment** for TCP, **datagram** for UDP". Writing "packet" for the transport layer is the usual lost mark.
 
-18. **Draw diagrams of Bus, Star, and Mesh network topologies.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
+### 18. Draw diagrams of Bus, Star, and Mesh network topologies. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
 
    Answer: A `topology` is the shape in which the computers of a network are wired together.
 
@@ -847,7 +847,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - `N(N−1)/2` is the formula to memorise — it comes from each of N devices having N−1 links, then halving because each cable is counted from both ends.
    - A **partial mesh** connects only the important nodes to each other. It gets most of the reliability for far less cable, which is how the internet backbone is actually built.
 
-19. **Write the names of three linear and three non-linear data structures. Also, mention which type of data structure a Binary Search Tree (BST) is.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
+### 19. Write the names of three linear and three non-linear data structures. Also, mention which type of data structure a Binary Search Tree (BST) is. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer:
 
@@ -893,7 +893,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - A **linked list** is linear even though it uses pointers. What decides the category is the **logical arrangement**, not how it is stored in memory.
    - A `Heap` is a tree, so it is non-linear in logic — even though it is usually **stored inside an array**. Storage and logical shape are different things, and exams test exactly this distinction.
 
-20. **Write full form of NAT, DHCP, MAC and TCP-IP** *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
+### 20. Write full form of NAT, DHCP, MAC and TCP-IP *[NSDA Assistant Maintenance Engineer 11.05.2024 compact it 384 (ET: N/A)]*
 
    Answer:
 
@@ -913,7 +913,7 @@ Answer: A computer generation means a stage of development in computer technolog
    Points to note
    - Do not confuse `MAC` (Media Access Control) with `MAC` in cryptography, which means **Message Authentication Code**. The context decides which one is meant.
 
-21. **What is the base of 5th generation Computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
+### 21. What is the base of 5th generation Computer? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
    Answer: The fifth generation of computers is based on **Artificial Intelligence (AI)** — together with machine learning and quantum computing.
 
@@ -943,7 +943,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Some textbooks describe the fifth generation's hardware as `ULSI` (Ultra Large Scale Integration) and its purpose as AI. Both answers are accepted — the safest written answer names **Artificial Intelligence** and mentions ULSI alongside it.
    - `VLSI` (Very Large Scale Integration) belongs to the **fourth** generation, not the fifth. That swap is a frequent exam trap.
 
-22. **Given a table for person income:** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 371 (ET: BUET)]*
+### 22. Given a table for person income: *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 371 (ET: BUET)]*
 Write a Python program to calculate the tax based on the given income slabs.
 
    Answer:
@@ -1011,7 +1011,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The classic mistake is `tax = income * rate_of_the_slab_it_falls_in`. That would charge 10,00,000 × 15% = 1,50,000 — more than double the correct amount. Always tax **band by band**.
    - The slab figures change almost every budget year, so a real program would read them from a configuration file or a database rather than hard-coding them.
 
-23. **What are the various types of relationships in Database? Define them.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 355 (ET: ANZA)]*
+### 23. What are the various types of relationships in Database? Define them. *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 355 (ET: ANZA)]*
 
     Answer: In Relational Database Management Systems (RDBMS), table relationships define how data in one table is logically connected to data in another.
 
@@ -1026,7 +1026,7 @@ Write a Python program to calculate the tax based on the given income slabs.
       - Multiple records in Table A are linked to multiple records in Table B. Implemented via a junction/bridge table.
       - Example: `Student` and `Course` (A student can enroll in multiple courses, and a course can have many students).
 
-24. **(a) Write a short comparative note on “Static web page” and “Dynamic web page”. [4 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
+### 24. (a) Write a short comparative note on “Static web page” and “Dynamic web page”. [4 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
    Answer: A **static** web page is stored ready-made on the server and sent to everyone exactly as it is. A **dynamic** web page is built fresh for each request, usually from a database, so different visitors can see different content.
 
@@ -1064,7 +1064,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The output that reaches the browser is **HTML in both cases**. The difference is *when and how that HTML was made* — written by a person beforehand, or generated by the server at request time.
    - Modern sites mix both: product images and stylesheets are served statically from a `CDN` for speed, while prices and stock levels are generated dynamically.
 
-25. **(b) What is malware? State in short with some examples? [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
+### 25. (b) What is malware? State in short with some examples? [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
    Answer: **Malware** (short for **mal**icious soft**ware**) is any program written deliberately to damage a computer, steal data from it, or get into it without the owner's permission.
 
@@ -1099,7 +1099,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    Points to note
    - "Virus" is often used loosely to mean all malware. In an exam, be precise: **a virus is one type of malware**, defined by needing a host file.
 
-26. **(c) You have been given the responsibility of identifying software requirements from a customer. Which methods would you follow to gather those requirements? [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 333 (ET: BPSC)]*
+### 26. (c) You have been given the responsibility of identifying software requirements from a customer. Which methods would you follow to gather those requirements? [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 333 (ET: BPSC)]*
 
    Answer: The activity is called **requirements elicitation** (or requirements gathering) — finding out from the customer, users and other stakeholders what the software must actually do.
 
@@ -1154,7 +1154,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - No single technique is enough — each one catches a different kind of requirement, so they are used together.
    - Finish by writing the agreed requirements into an **SRS** (Software Requirements Specification) and having the customer **sign it off**. A requirement that is not written down and agreed is the main cause of `scope creep` later.
 
-27. **Write short note : SMTP, RIP, RDBMS, ITSQN** *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 compact it 599 (ET: N/A)]*
+### 27. Write short note : SMTP, RIP, RDBMS, ITSQN *[Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023 compact it 599 (ET: N/A)]*
 
 Answer:
     - SMTP (Simple Mail Transfer Protocol) — the push protocol used to SEND email from a client to a server and between mail servers. Uses port 25 (587 with authentication). It only sends; POP3 and IMAP are used to receive.
@@ -1162,7 +1162,7 @@ Answer:
     - RDBMS (Relational Database Management System) — software that stores data in related tables of rows and columns, enforces primary and foreign keys, and supports SQL and ACID transactions. Examples: Oracle, MySQL, PostgreSQL, SQL Server.
     - ITSQN — this acronym is not a standard IT term; it appears to be a transcription error in the question paper. The likely intended term is ISQL (Interactive SQL) or SQL itself.  <!-- verify -->
 
-28. **Write down the Meaning: MIME, PNG, JPGE, OSPF** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
+### 28. Write down the Meaning: MIME, PNG, JPGE, OSPF *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
    Answer:
 
@@ -1191,7 +1191,7 @@ Answer:
    Points to note
    - The note that JPEG is named after a **committee** — the Joint Photographic Experts Group — is a favourite exam detail, because candidates assume it describes the format itself.
 
-29. **Here some idea in computer architecture. You fill the idea part of the table which describe the best? GUI, RAID, API, LRU** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 453 (ET: BUET)]*
+### 29. Here some idea in computer architecture. You fill the idea part of the table which describe the best? GUI, RAID, API, LRU *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 453 (ET: BUET)]*
 | Term | Description |
 |---|---|
 | GUI |  |
@@ -1212,7 +1212,7 @@ Answer:
     - RAID levels: RAID 0 striping (speed, no redundancy), RAID 1 mirroring, RAID 5 striping with distributed parity, RAID 10 mirror plus stripe.
     - LRU is used in operating system page replacement and in CPU cache eviction; alternatives are FIFO and Optimal.
 
-30. **Full meaning of : HTTPs** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
+### 30. Full meaning of : HTTPs *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
 
    Answer: `HTTPS` stands for **HyperText Transfer Protocol Secure**.
 
@@ -1244,7 +1244,7 @@ Answer:
    Points to note
    - A password typed on an `http://` page can be read by anyone on the same public Wi-Fi. This is why HTTPS is compulsory for any login or payment page, and why browsers now mark plain HTTP pages as "Not secure".
 
-31. **(ক) “Computer” এবং “Computer System' এই দুটি term এর মধ্যে পার্থক্য কি?** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 703 (ET: N/A)]*
+### 31. (ক) “Computer” এবং “Computer System' এই দুটি term এর মধ্যে পার্থক্য কি? *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 703 (ET: N/A)]*
 
 Answer:
 
@@ -1265,7 +1265,7 @@ Answer:
 
     - In short: a computer is a component; a computer system is the whole working solution.
 
-32. **Write down the full meaning of SMTP?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+### 32. Write down the full meaning of SMTP? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
    Answer: `SMTP` stands for **Simple Mail Transfer Protocol**.
 
@@ -1300,7 +1300,7 @@ Answer:
    - The most common exam mistake is writing that SMTP receives email. It does **not** — SMTP is push (sending); POP3 and IMAP are pull (receiving).
    - SMTP by itself sends in plain text. `SMTPS`, or SMTP with `STARTTLS` on port 587, adds encryption.
 
-33. **What is first programming language?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+### 33. What is first programming language? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
    Answer: The answer depends on which "first" the question means, so it is worth knowing both.
 
@@ -1329,7 +1329,7 @@ Answer:
    Points to note
    - Before high-level languages, programs were written in `machine language` (binary) and then `assembly language`. Those are not usually counted as "programming languages" in this question, because they are machine-specific rather than high-level.
 
-34. **Image file এর extension নিচের কোনটি?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+### 34. Image file এর extension নিচের কোনটি? *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
    Answer: সাধারণ image file extension গুলো হলো — `.jpg` / `.jpeg`, `.png`, `.gif`, `.bmp`, `.tiff`, `.svg`, `.webp`.
 
@@ -1357,7 +1357,7 @@ Answer:
    - `Lossy` মানে ফাইল ছোট করতে কিছু তথ্য ফেলে দেওয়া হয় (JPEG); `Lossless` মানে কিছুই হারায় না (PNG)। তাই লেখা বা ধারালো প্রান্তযুক্ত ছবি JPEG-এ সেভ করলে ঝাপসা হয়ে যায়।
    - `Raster` ছবি (JPEG, PNG) pixel দিয়ে তৈরি, বড় করলে ভেঙে যায়। `Vector` ছবি (SVG) গাণিতিক আকার দিয়ে তৈরি, যেকোনো আকারে নিখুঁত থাকে।
 
-35. **What is OCR? Write down the difference between OCR and OMR.** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
+### 35. What is OCR? Write down the difference between OCR and OMR. *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
 
 Answer: OCR (Optical Character Recognition) is the technology that reads printed or handwritten TEXT from a scanned image and converts it into editable, machine-readable text.
 
@@ -1374,7 +1374,7 @@ Answer: OCR (Optical Character Recognition) is the technology that reads printed
 
     - A third related technology is MICR (Magnetic Ink Character Recognition), used on bank cheques, which reads characters printed in magnetic ink.
 
-36. **১৬. পূর্ণরূপ লিখুন: HTTP, POP, ATM, PROM** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 670 (ET: N/A)]*
+### 36. ১৬. পূর্ণরূপ লিখুন: HTTP, POP, ATM, PROM *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 670 (ET: N/A)]*
 
    Answer:
 
@@ -1394,7 +1394,7 @@ Answer: OCR (Optical Character Recognition) is the technology that reads printed
    Points to note
    - পরীক্ষায় সবচেয়ে বড় ফাঁদ: **SMTP পাঠায়, POP3/IMAP নামায়** — এই দুটি উল্টে ফেলা খুব সাধারণ ভুল।
 
-37. **Write short notes on: (i) RAM (ii) ROM (iii) Primary key (iv) Foreign key (v) Data** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 671 (ET: N/A)]*
+### 37. Write short notes on: (i) RAM (ii) ROM (iii) Primary key (iv) Foreign key (v) Data *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 671 (ET: N/A)]*
 
 Answer:
 
@@ -1422,7 +1422,7 @@ Answer:
     - Raw, unprocessed facts and figures with no meaning on their own, such as `45`, `Rahim`, `2024`.
     - When data is processed and given context it becomes information — "Rahim scored 45 marks in 2024".
 
-38. **Write short answer on the following: (a) Plaintext (b) HTTP (c) Gateway used in \underline{\phantom{\text{Network}}} layer. (d) VIRUS full form (e) Who is the father of Computer? (f) What is Cyber security? (g) What is Malware? (h) Write the IEEE standards WiFi and WiMax. (i) Write two HTML empty tag.** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
+### 38. Write short answer on the following: (a) Plaintext (b) HTTP (c) Gateway used in \underline{\phantom{\text{Network}}} layer. (d) VIRUS full form (e) Who is the father of Computer? (f) What is Cyber security? (g) What is Malware? (h) Write the IEEE standards WiFi and WiMax. (i) Write two HTML empty tag. *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
 
 Answer:
 
@@ -1436,7 +1436,7 @@ Answer:
     - (h) IEEE standards — Wi-Fi is IEEE 802.11 (802.11a/b/g/n/ac/ax); WiMAX is IEEE 802.16.
     - (i) Two HTML empty tags — `<br>` (line break) and `<img>` (image). Others: `<hr>`, `<input>`, `<meta>`, `<link>`. An empty tag has no closing tag and no content.
 
-39. **Write full form: DHCP, POP3, VSAT and LCD.** *[IDRA Assistant Network Administrator 2022 compact it 728 (ET: N/A)]*
+### 39. Write full form: DHCP, POP3, VSAT and LCD. *[IDRA Assistant Network Administrator 2022 compact it 728 (ET: N/A)]*
 
    Answer:
 
@@ -1456,7 +1456,7 @@ Answer:
    Points to note
    - A frequent follow-up asks the difference between `LCD` and `LED`: an LED monitor **is** an LCD panel — only the backlight technology differs. `OLED` is genuinely different, because each pixel emits its own light and needs no backlight at all.
 
-40. **বিশ্বের সবচেয়ে শক্তিশালী সুপার কম্পিউটারের নাম কী?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 40. বিশ্বের সবচেয়ে শক্তিশালী সুপার কম্পিউটারের নাম কী? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
 Answer: As of the TOP500 list of June 2026, the world's most powerful supercomputer is LineShine, installed at the National Supercomputing Centre in Shenzhen, China.
 
@@ -1475,7 +1475,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
 
     - Note: this ranking changes twice a year, at the ISC conference in June and SC in November, so the answer must be checked against the current TOP500 list.
 
-41. **“Copy and Paste” এর উদ্ভাবক কে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
+### 41. “Copy and Paste” এর উদ্ভাবক কে? *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
    Answer: **Larry Tesler** — an American computer scientist who worked on human–computer interaction.
 
@@ -1499,7 +1499,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - The familiar shortcuts `Ctrl+X`, `Ctrl+C`, `Ctrl+V` were chosen because X, C and V sit next to each other at the bottom-left of the keyboard, so they can be pressed with one hand while the other holds the mouse.
    - Xerox PARC is also where the `graphical user interface`, the `mouse` as a mainstream device, `Ethernet` and the `laser printer` were developed — a remarkable amount of modern computing came from one laboratory.
 
-42. **Difference between Data and Information.** *[SPCB Sub-Assistant Programmer 2022 compact it 739 (ET: N/A)]*
+### 42. Difference between Data and Information. *[SPCB Sub-Assistant Programmer 2022 compact it 739 (ET: N/A)]*
 
    Answer: The difference is one of **processing**: `data` is raw material, `information` is the finished product.
 
@@ -1539,7 +1539,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - The key test to apply in an exam: **can a decision be made from it?** If yes, it is information; if it first needs processing, it is data.
    - One person's information can be another's data. A branch's monthly sales total is information to the branch manager, but data to the head office that will aggregate all branches.
 
-43. **Write down the full meaning: DHCP, ICMP, ACNS, GARP.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 842 (ET: N/A)]*
+### 43. Write down the full meaning: DHCP, ICMP, ACNS, GARP. *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 842 (ET: N/A)]*
 
    Answer:
 
@@ -1562,7 +1562,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - When an acronym has two valid expansions, write **both** with one line each and say which fits the context. That protects the mark either way, and is honest about the ambiguity.
 
-44. **How many bit is use of Unicode digit? (a) 8 (b) 16 (c) 20 (d) 24** *[BCC Assistant Programmer 12.02.2021 compact it 811 (ET: BUET)]*
+### 44. How many bit is use of Unicode digit? (a) 8 (b) 16 (c) 20 (d) 24 *[BCC Assistant Programmer 12.02.2021 compact it 811 (ET: BUET)]*
 
    Answer: **(b) 16**
 
@@ -1593,7 +1593,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - Unicode-এর প্রথম ১২৮টি code point হুবহু ASCII-র মতোই, তাই পুরোনো ASCII ফাইল Unicode-এও ঠিকভাবে পড়া যায়।
    - `UTF-8`, `UTF-16` ও `UTF-32` হলো Unicode **লেখার পদ্ধতি** (encoding), Unicode নিজে নয়। UTF-8 আজ ওয়েবের মানদণ্ড, কারণ এটি ইংরেজি অক্ষরে মাত্র ১ বাইট খরচ করে।
 
-45. **Which year gmail is started? (a) 1998 (b) 1988 (c) 2004 (d) 2021** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+### 45. Which year gmail is started? (a) 1998 (b) 1988 (c) 2004 (d) 2021 *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
    Answer: **(c) 2004**
 
@@ -1625,7 +1625,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - অপশন (a) ১৯৯৮ আসলে **Google সার্চ ইঞ্জিন** চালুর বছর — এখানেই পরীক্ষার্থীরা সবচেয়ে বেশি ভুল করেন। Gmail এসেছে তার ছয় বছর পরে।
 
-46. **Meaning of the GPS system? (a) Global Pointing System (b) Global Positioning System (c) Global Partion System (d) None** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+### 46. Meaning of the GPS system? (a) Global Pointing System (b) Global Positioning System (c) Global Partion System (d) None *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
    Answer: **(b) Global Positioning System**
 
@@ -1659,7 +1659,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - ভুল অপশনগুলো — "Global Pointing System" ও "Global Partion System" — আসল কোনো পরিভাষা নয়; শুধু বিভ্রান্ত করার জন্য দেওয়া।
    - GPS নিজে কোনো তথ্য **গ্রহণ** করে না, শুধু **সম্প্রচার** করে। আপনার ফোন স্যাটেলাইটের সংকেত শোনে মাত্র — তাই GPS ব্যবহার করলে স্যাটেলাইট আপনার অবস্থান জানতে পারে না।
 
-47. **পূর্ণরূপ লিখুন: BTRC, MICR, SMTP, Virus, Wimax.** *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
+### 47. পূর্ণরূপ লিখুন: BTRC, MICR, SMTP, Virus, Wimax. *[BPSC Computer Operator 2021 compact it 780 (ET: N/A)]*
 
    Answer:
 
@@ -1681,7 +1681,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - পরীক্ষায় সবচেয়ে সাধারণ ফাঁদ: **SMTP পাঠায়, POP3/IMAP নামায়** — এই দুটি গুলিয়ে ফেলা।
 
-48. **Internet চালু হয় কত সালে?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+### 48. Internet চালু হয় কত সালে? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: ইন্টারনেটের সূচনা ধরা হয় **১৯৬৯ সাল** থেকে, যখন `ARPANET` চালু হয়।
 
@@ -1711,7 +1711,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - প্রশ্নে যদি "আধুনিক ইন্টারনেট" বা "TCP/IP চালুর বছর" বলা থাকে, উত্তর **১৯৮৩**। শুধু "ইন্টারনেট চালু" বললে **১৯৬৯**।
    - বাংলাদেশে ইন্টারনেট আসে **১৯৯৩** সালে (অফলাইন ইমেইল) এবং পূর্ণ `VSAT` সংযোগ **১৯৯৬** সালে।
 
-49. **আধুনিক Computer এর জনক কাকে বলা হয়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+### 49. আধুনিক Computer এর জনক কাকে বলা হয়? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: **চার্লস ব্যাবেজ (Charles Babbage)**-কে সাধারণত **কম্পিউটারের জনক** বলা হয়, এবং বাংলাদেশের পরীক্ষাগুলোতে "আধুনিক কম্পিউটারের জনক" প্রশ্নের প্রত্যাশিত উত্তরও তিনিই।
 
@@ -1740,7 +1740,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - সবচেয়ে নিরাপদ উত্তর: **Charles Babbage** লিখে এক লাইনে যোগ করুন যে Alan Turing-কে আধুনিক কম্পিউটার বিজ্ঞানের জনক এবং von Neumann-কে stored-program স্থাপত্যের জনক বলা হয়। এতে প্রশ্নের শব্দ যা-ই হোক, নম্বর নিরাপদ থাকে।
    - আরেকটি নাম মনে রাখুন: **Ada Lovelace**-কে বলা হয় **প্রথম প্রোগ্রামার**, যিনি Babbage-এর Analytical Engine-এর জন্য অ্যালগরিদম লিখেছিলেন।
 
-50. **Unicode এর মাধ্যমে সম্ভাব্য কতগুলো চিহ্নকে নির্দিষ্ট করা যায়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+### 50. Unicode এর মাধ্যমে সম্ভাব্য কতগুলো চিহ্নকে নির্দিষ্ট করা যায়? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: Unicode-এর ১৬-বিট পরিসরে **৬৫,৫৩৬টি (2¹⁶)** চিহ্ন নির্দিষ্ট করা যায়। তবে সম্পূর্ণ Unicode আজ এর চেয়ে অনেক বড় — মোট **১১,১৪,১১২টি** code point।
 
@@ -1771,7 +1771,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - প্রশ্নে "১৬ বিট দিয়ে" বা "Unicode-এর মাধ্যমে" বলা থাকলে প্রত্যাশিত উত্তর **৬৫,৫৩৬**। "মোট কতগুলো" জানতে চাইলে **১১,১৪,১১২**।
    - `UCS-2` encoding দুই বাইট ব্যবহার করে, তাই এটি কেবল প্রথম ৬৫,৫৩৬টি code point লিখতে পারে। `UTF-8` ও `UTF-16` পুরো পরিসরটাই সামলাতে পারে, আর UTF-8 আজ ওয়েবের মানদণ্ড।
 
-51. **Computer এর IQ কত?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+### 51. Computer এর IQ কত? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: কম্পিউটারের IQ **শূন্য (০)**।
 
@@ -1796,7 +1796,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    Points to note
    - আজকের `Artificial Intelligence` এই ছবিটা কিছুটা বদলেছে — AI সিস্টেম data থেকে শেখে ও সিদ্ধান্ত দেয়। তবু সেটিও **Narrow AI**: একটিমাত্র নির্দিষ্ট কাজে দক্ষ, মানুষের মতো সাধারণ বুদ্ধিমত্তা নয়। তাই প্রচলিত পরীক্ষার উত্তর এখনো **শূন্য**।
 
-52. **Bangla font এর উদ্ভাবক কে?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+### 52. Bangla font এর উদ্ভাবক কে? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: বাংলা কম্পিউটার ফন্ট ও কীবোর্ডের ক্ষেত্রে সবচেয়ে বেশি উচ্চারিত নাম **মোস্তাফা জব্বার**, যিনি `বিজয়` (Bijoy) বাংলা কীবোর্ড ও সফটওয়্যারের উদ্ভাবক।
 
@@ -1820,7 +1820,7 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
    - প্রশ্নের শব্দ দেখে উত্তর বদলায়: **"বিজয় কীবোর্ডের উদ্ভাবক"** → মোস্তাফা জব্বার; **"প্রথম বাংলা সফটওয়্যার"** → শহীদলিপি (সাইফ উদ দোহা শহীদ); **"অভ্রর নির্মাতা"** → মেহদী হাসান খান।
    - "বাংলা ফন্টের উদ্ভাবক" প্রশ্নে সাধারণত **মোস্তাফা জব্বার**-ই প্রত্যাশিত উত্তর।
 
-53. **Write the correct Answer: (i) If x=2+3*7\%4/2-3 compile the result x is? (ii) Which of the following algorithms are based on the divide and conquar aproach? (iii) The Internetworking protocol is known as _____. (iv) Locking protocols are used in database management system for _____. (v) File permission is given rwxrw---x, if change the permission with chmod 701 then the permission is _____. (vi) Which is the true? a. adjacency matrix is better then dense graph b. adjacency matrix is better then sparse graph c. both a and b d. none (vii) If the resources are always preempted from the same process _____ can occur. (same type) (viii) What is invoked to create an object in Java? (ix) In the architecture of a database system the external level is the _____. (x) Check sum is used in communication for _____ error detection.** *[BPDB Assistant Engineer (CSE) 2021 compact it 815-816 (ET: BUET)]*
+### 53. Write the correct Answer: (i) If x=2+3*7\%4/2-3 compile the result x is? (ii) Which of the following algorithms are based on the divide and conquar aproach? (iii) The Internetworking protocol is known as _____. (iv) Locking protocols are used in database management system for _____. (v) File permission is given rwxrw---x, if change the permission with chmod 701 then the permission is _____. (vi) Which is the true? a. adjacency matrix is better then dense graph b. adjacency matrix is better then sparse graph c. both a and b d. none (vii) If the resources are always preempted from the same process _____ can occur. (same type) (viii) What is invoked to create an object in Java? (ix) In the architecture of a database system the external level is the _____. (x) Check sum is used in communication for _____ error detection. *[BPDB Assistant Engineer (CSE) 2021 compact it 815-816 (ET: BUET)]*
 
 Answer:
 
@@ -1859,7 +1859,7 @@ Answer:
     (x) Error detection — the checksum detects errors but cannot correct them.
     - The sender adds the data words and sends the complement of the sum. The receiver adds everything including the checksum; a result of all 1s means no error was detected.
 
-54. **Facebook এর জনক কে?** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+### 54. Facebook এর জনক কে? *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
    Answer: **মার্ক জাকারবার্গ (Mark Zuckerberg)**।
 
@@ -1892,7 +1892,7 @@ Answer:
    Points to note
    - Facebook ও Gmail — দুটিই **২০০৪** সালে চালু হয়। পরীক্ষায় সাল মেলানোর প্রশ্নে এটি কাজে লাগে।
 
-55. **Write the full form of: VIRUS, BIOS, DoS attack, OSPF, DVD, WiFi.** *[BCC CA Monitoring System Project 2021 compact it 830 (ET: N/A)]*
+### 55. Write the full form of: VIRUS, BIOS, DoS attack, OSPF, DVD, WiFi. *[BCC CA Monitoring System Project 2021 compact it 830 (ET: N/A)]*
 
    Answer:
 
@@ -1915,7 +1915,7 @@ Answer:
    - `VIRUS` and `WiFi` are both **backronyms** — expansions invented after the name. They are still the expected exam answers.
    - Do not confuse a `virus` (attaches to a file, needs the user to run it) with a `worm` (copies itself across a network with no user action at all).
 
-56. **Write the full form: TCP/IP, DHCP, XML, PoSQL, CSMA** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 920 (ET: N/A)]*
+### 56. Write the full form: TCP/IP, DHCP, XML, PoSQL, CSMA *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 920 (ET: N/A)]*
 
    Answer:
 
@@ -1951,7 +1951,7 @@ Answer:
    Points to note
    - When a question paper contains an obviously misprinted acronym, do not invent an expansion. Give the closest real term, say why, and move on — that earns the mark honestly.
 
-57. **Which It company nickname is “The Big Blue”?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+### 57. Which It company nickname is “The Big Blue”? *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
    Answer: **IBM** — International Business Machines Corporation.
 
@@ -1979,7 +1979,7 @@ Answer:
    Points to note
    - Do not confuse **Big Blue** (IBM, the company) with **Deep Blue** (the IBM chess computer). Exams set this trap often.
 
-58. **Whose codename was Longhorn?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+### 58. Whose codename was Longhorn? *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
    Answer: **Windows Vista** — "Longhorn" was Microsoft's internal codename for it during development.
 
@@ -2006,7 +2006,7 @@ Answer:
    - A **codename** is an internal working name used while a product is being built, so that teams and partners can talk about it before marketing chooses the real name. Microsoft traditionally used North American ski resorts and towns — Whistler, Blackcomb, Longhorn (a bar between those two resorts).
    - Vista is remembered for being heavy on hardware and unpopular, and Windows 7 (2009) largely replaced it.
 
-59. **What does COBOL stand for?** *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
+### 59. What does COBOL stand for? *[BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
    Answer: `COBOL` stands for **COmmon Business-Oriented Language**.
 
@@ -2037,7 +2037,7 @@ Answer:
    - COBOL is old but far from dead. A very large share of the world's banking, insurance and government mainframe systems still runs on it, and COBOL programmers remain in demand for maintenance.
    - Compare with `FORTRAN` (**FORmula TRANslation**, 1957) — built for *scientific and mathematical* work, while COBOL was built for *business* work.
 
-60. **১৭. কোন প্রজন্মের কম্পিউটারে VLSI (Very Large Scale Integration) চিপ ব্যবহার শুরু হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+### 60. ১৭. কোন প্রজন্মের কম্পিউটারে VLSI (Very Large Scale Integration) চিপ ব্যবহার শুরু হয়? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
    Answer: **চতুর্থ প্রজন্মের (Fourth Generation)** কম্পিউটারে `VLSI` চিপ ব্যবহার শুরু হয়।
 
@@ -2069,7 +2069,7 @@ Answer:
    - সবচেয়ে সাধারণ ফাঁদ: **IC = তৃতীয় প্রজন্ম**, কিন্তু **VLSI = চতুর্থ প্রজন্ম**। দুটোই "চিপ", তাই গুলিয়ে যায়। মনে রাখার সহজ সূত্র — VLSI মানেই মাইক্রোপ্রসেসর, আর মাইক্রোপ্রসেসর মানেই চতুর্থ প্রজন্ম।
    - কিছু বইয়ে চতুর্থ প্রজন্মকে `LSI/VLSI` দুটোই বলা হয়, আর পঞ্চম প্রজন্মকে `ULSI`। পরীক্ষায় "VLSI" লেখা থাকলে উত্তর নিশ্চিতভাবেই **চতুর্থ প্রজন্ম**।
 
-61. **JPEG and RAID full form কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 943-944 (ET: N/A)]*
+### 61. JPEG and RAID full form কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 943-944 (ET: N/A)]*
 
    Answer:
 
@@ -2100,7 +2100,7 @@ Answer:
    - `RAID`-এর "I" আগে **Inexpensive** ছিল, পরে **Independent** করা হয়েছে — দুটোই পরীক্ষায় গ্রহণযোগ্য।
    - **RAID কোনো ব্যাকআপ নয়।** ভুল করে ফাইল মুছে ফেললে RAID সেটি সব ডিস্কেই মুছে দেবে। RAID শুধু **হার্ডওয়্যার নষ্ট হওয়া** থেকে বাঁচায়।
 
-62. **VGA, EGA এর পূর্ণ নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+### 62. VGA, EGA এর পূর্ণ নাম লিখ। *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
    Answer:
 
@@ -2133,7 +2133,7 @@ Answer:
    - `VGA`-র "A" **Array**, "Adapter" নয় — কারণ এটি একটিমাত্র সমন্বিত চিপ হিসেবে তৈরি হয়েছিল। অনেক ওয়েবসাইটে ভুলভাবে "Video Graphics Adapter" লেখা থাকে। পরীক্ষায় **Array** লিখুন।
    - `VGA` এতটাই সর্বজনীন হয়ে যায় যে আজও মনিটরের নীল রঙের ১৫-পিন D-sub সংযোগকারীটিকে **VGA port** বলা হয়, যদিও সেই স্ট্যান্ডার্ড বহু আগেই পেরিয়ে এসেছি। আধুনিক বিকল্প — `HDMI` ও `DisplayPort`।
 
-63. **পূর্ণরূপ লিখ: (a) LTE (b) IOT (c) RDBMS (d) FORTRAN** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947-948 (ET: BUET)]*
+### 63. পূর্ণরূপ লিখ: (a) LTE (b) IOT (c) RDBMS (d) FORTRAN *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947-948 (ET: BUET)]*
 
    Answer:
 
@@ -2172,7 +2172,7 @@ Answer:
    Points to note
    - `FORTRAN` (বিজ্ঞান, ১৯৫৭) আর `COBOL` (ব্যবসা, ১৯৫৯) — এই জোড়াটি একসাথে মনে রাখুন, পরীক্ষায় প্রায়ই পাশাপাশি আসে।
 
-64. **Write down the full meaning: (i) DNS (ii) TCP (iii) FTP (iv) ARP (v) UDP** *[PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1045-1046 (ET: BUET)]*
+### 64. Write down the full meaning: (i) DNS (ii) TCP (iii) FTP (iv) ARP (v) UDP *[PGCB Sub-Assistant Engineer (CSE) 2020 compact it 1045-1046 (ET: BUET)]*
 
    Answer:
 
@@ -2225,7 +2225,7 @@ Answer:
    Points to note
    - `RARP` (Reverse ARP) does the opposite of ARP — it finds an IP address from a known MAC address. It is obsolete now, replaced by `DHCP`.
 
-65. **(ক) আকার আকৃতি ও ক্ষমতার ভিত্তিতে Digital Computer-এর প্রকারভেদ আলোচনা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1066-1067 (ET: N/A)]*
+### 65. (ক) আকার আকৃতি ও ক্ষমতার ভিত্তিতে Digital Computer-এর প্রকারভেদ আলোচনা করুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1066-1067 (ET: N/A)]*
 
 Answer: By size, capacity and processing power, digital computers are divided into four types.
 
@@ -2256,7 +2256,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
 
     - A workstation is a high-end microcomputer built for engineering, CAD and graphics work.
 
-66. **Answer the following question** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1154 (ET: RUET)]*
+### 66. Answer the following question *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1154 (ET: RUET)]*
    a) Write the abbreviation of the following terms: HTTP, GUI and ALU.
    b) How many bits in IPv6 address?
    c) What is used as a barrier to protect network host/computer?
@@ -2278,7 +2278,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
    - Types: packet-filtering, stateful inspection, proxy (application-level) and next-generation firewalls.
    - It may be hardware, software or both.
 
-67. **Short question:** *[BINA Assistant Programmer 2019 compact it 1154 (ET: IBA)]*
+### 67. Short question: *[BINA Assistant Programmer 2019 compact it 1154 (ET: IBA)]*
    a) What is full name of ASCII?
    b) The short cut key to replace a data with another in an Excel sheet is \_\_\_.
    c) What is full of USB?
@@ -2324,7 +2324,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
    - (j) OSI layers from bottom: Physical, Data Link, Network, Transport, Session, Presentation, Application.
    - (l) 16 bits refers to the original Unicode / BMP; modern Unicode extends to 1,114,112 code points across 17 planes.
 
-68. **Write the full form of following topics:** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
+### 68. Write the full form of following topics: *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1168 (ET: N/A)]*
     - JPEG
     - LCD
     - NTFS
@@ -2359,7 +2359,7 @@ Answer: By size, capacity and processing power, digital computers are divided in
    Points to note
    - Remember it as one sentence: **SMTP pushes mail out; POP3 and IMAP pull mail in.**
 
-69. **Explain URL, FTP, ASCII and BIOS** *[Multiple Ministry Assistant Programmer 2017 compact it 1229-1230 (ET: N/A)]*
+### 69. Explain URL, FTP, ASCII and BIOS *[Multiple Ministry Assistant Programmer 2017 compact it 1229-1230 (ET: N/A)]*
 
 Answer:
 
@@ -2386,7 +2386,7 @@ Answer:
     - Settings are stored in CMOS memory, kept alive by a small battery.
     - Modern machines use UEFI instead, which supports disks larger than 2 TB, faster boot and Secure Boot.
 
-70. **Describe about Firewalls, Microcontroller, COCOMO, Query Optimization, Genetic algorithm and UML.** *[ICT Ministry Assistant Programmer 2017 compact it 1241 (ET: N/A)]*
+### 70. Describe about Firewalls, Microcontroller, COCOMO, Query Optimization, Genetic algorithm and UML. *[ICT Ministry Assistant Programmer 2017 compact it 1241 (ET: N/A)]*
 
 Answer:
 
@@ -2420,7 +2420,7 @@ Answer:
     - Behavioural diagrams: use case, sequence, activity, state, collaboration.
     - Class diagrams and use case diagrams are the two most used in practice.
 
-71. **You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB in needed to store the file?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
+### 71. You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB in needed to store the file? *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
 
    Answer: About **0.95 MB** — which for exam purposes is "roughly 1 MB".
 
@@ -2470,7 +2470,7 @@ Answer:
    - State **which standard you used**. Both 0.95 MB and 1 MB are correct; an answer that shows the conversion and names the standard gets full marks either way.
    - A common slip is writing 1,000,000 bits instead of bytes. The question says *characters*, and one ASCII character is one **byte**.
 
-72. **Explain URL, VOIP and Broadband.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
+### 72. Explain URL, VOIP and Broadband. *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
 
 Answer:
 
@@ -2491,7 +2491,7 @@ Answer:
     - Types: DSL/ADSL over telephone lines, cable over TV coaxial, fibre optic (FTTH), wireless broadband (Wi-Fi, WiMAX) and mobile broadband (4G LTE, 5G) and satellite.
     - Key advantage over dial-up: always connected, far higher speed, and the telephone line stays usable.
 
-73. **A CPU has 512 pages of each size 2 KB, and total frames = 128. Determine the length of logical address and physical address.** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
+### 73. A CPU has 512 pages of each size 2 KB, and total frames = 128. Determine the length of logical address and physical address. *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer: **Logical address = 20 bits, Physical address = 18 bits.**
 
@@ -2554,7 +2554,7 @@ Answer:
    - The page table for this process has **512 entries**, one per page, and each entry stores a **7-bit frame number**.
    - Shortcut to remember: **offset = log₂(page size); the other part = log₂(how many pages or frames); add them.**
 
-74. **Solve a memory address calculation problem given the number of pages, frames, and page size. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
+### 74. Solve a memory address calculation problem given the number of pages, frames, and page size. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি] *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer: *(The full question text could not be collected. The standard method for every version of this question is given below, with a worked example.)*
 
@@ -2600,7 +2600,7 @@ Answer:
    - Convert everything to a **power of 2 first**. 2 KB is not "2000" — it is 2 × 1024 = 2¹¹. Forgetting this is the single most common mistake.
    - The logical address space may legitimately be **larger** than the physical one; that is what virtual memory is for.
 
-75. **c) Enter annotation (any 5)** *[Ministry of Finance Programmer 2013 compact it 1273 (ET: N/A)]*
+### 75. c) Enter annotation (any 5) *[Ministry of Finance Programmer 2013 compact it 1273 (ET: N/A)]*
    i. Search Engine
    ii. Operating System
    iii. Website
@@ -2641,7 +2641,7 @@ Answer:
    - OCR (Optical Character Recognition) reads printed or handwritten TEXT from a scanned image and converts it into editable text. Used for scanning books, number plates and passports.
    - OMR (Optical Mark Recognition) detects filled MARKS at fixed positions on a pre-printed form. Used for MCQ answer sheets, ballots and surveys. It is faster and more accurate than OCR because it only checks whether a position is dark.
 
-76. **What are the characteristics and elements of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277-1278 (ET: N/A)]*
+### 76. What are the characteristics and elements of a computer system? *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277-1278 (ET: N/A)]*
 
    Answer: A computer system is judged by its **characteristics** (what it is good at) and is built from **five elements** that must all be present for it to be useful.
 
@@ -2705,7 +2705,7 @@ Answer:
    - **CPU = ALU + Control Unit + Registers.** The memory unit is *not* part of the CPU in this classic block diagram, although modern processors do hold cache on the chip.
    - A frequent exam trap: the **control unit controls but does not calculate**; the **ALU calculates but does not control**.
 
-77. **168.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
+### 77. 168.0.1 *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **192.168.0.1**, which is what this question almost certainly asked:)*
 
@@ -2740,7 +2740,7 @@ Answer:
    - **127.x.x.x is missing from the class table on purpose** — the whole block is reserved for `loopback`, so class A stops at 126.
    - Reading just the first octet is enough to name the class. 192 → Class C, default mask `/24`.
 
-78. **0.0.5** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
+### 78. 0.0.5 *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **10.0.0.5**, which is what this question almost certainly asked:)*
 
@@ -2763,7 +2763,7 @@ Answer:
    - If the address is instead read literally as `0.0.0.5`, it falls in the reserved `0.0.0.0/8` block, which RFC 1122 keeps for "this network" and which cannot be assigned to a host. `0.0.0.0` itself means "any address" — a server binds to it to listen on every interface.
    - Both readings are worth one line in the exam; state which one you are answering.
 
-79. **0.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
+### 79. 0.0.1 *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as **127.0.0.1**, which is what this question almost certainly asked:)*
 
@@ -2797,7 +2797,7 @@ Answer:
    - The IPv6 equivalent is `::1`.
    - Read literally as `0.0.0.1`, the address belongs to the reserved `0.0.0.0/8` block and cannot be assigned to a host.
 
-80. **16.0.10** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
+### 80. 16.0.10 *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **172.16.0.10**, which is what this question almost certainly asked:)*
 
@@ -2830,9 +2830,9 @@ Answer:
    - Read literally as `16.0.10` the address is not a valid IPv4 address at all, since IPv4 needs four octets. The intended address is `172.16.0.10`.
    - Quick recall of the three private blocks: **10** (one Class A), **172.16–172.31** (sixteen Class B), **192.168** (256 Class C).
 
-### English Language (Grammar & Usage) (11)
+## English Language (Grammar & Usage) (11)
 
-1. **Correct the spelling: neumonia** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 1. Correct the spelling: neumonia *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Incorrect: `neumonia`
@@ -2872,7 +2872,7 @@ Answer:
    - Pneumonia is a **lung infection** in which the air sacs fill with fluid, causing cough, fever and breathing difficulty.
    - A useful rule for two of the commonest errors: **"receive"** follows *i before e except after c*, and **"separate"** contains the word **"a rat"** — sep-**a-ra**-te.
 
-2. **Make it passive: Do not close the door.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 2. Make it passive: Do not close the door. *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Active: **Do not close the door.**
@@ -2913,7 +2913,7 @@ Answer:
    - The general passive rule is **object → subject, verb → be + past participle, subject → by + object**. Imperatives are the **exception**, and that exception is exactly why examiners choose them.
    - Do not write "The door is not closed by you." That is a statement, not a command — it changes the sentence type, so it is wrong.
 
-3. **Identify the sentence type: "Though he is poor, he is honest."** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 3. Identify the sentence type: "Though he is poor, he is honest." *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **"Though he is poor, he is honest."** is a **complex sentence**.
 
@@ -2957,7 +2957,7 @@ Answer:
    - Do not confuse **structure** (simple / compound / complex) with **meaning** (assertive / interrogative / imperative / exclamatory / optative). An exam question asking "sentence type" may mean either — read whether it offers "complex" or "assertive" among the options.
    - `though` and `although` mean the same thing. `Though` can also come at the end informally; `although` cannot.
 
-4. **Make negative: "Everybody hates a liar."** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 4. Make negative: "Everybody hates a liar." *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Affirmative: **Everybody hates a liar.**
@@ -3009,7 +3009,7 @@ Answer:
    - The whole trick in these questions is the **double negative**: two negatives make a positive, which is how the original meaning survives.
    - Note the spelling and tense pattern of **"No sooner had … than"** — not *"then"*. That single letter is a very common lost mark.
 
-5. **Make negative without changing the meaning: "Man is mortal."** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 5. Make negative without changing the meaning: "Man is mortal." *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Affirmative: **Man is mortal.**
@@ -3050,7 +3050,7 @@ Answer:
    - The golden rule for every "make negative without changing the meaning" question: **use a negative word together with the opposite of the original word**. One negative alone always flips the meaning; two keep it.
    - Watch the negative prefixes — `im-` (mortal → immortal, possible → impossible), `in-` (active → inactive), `dis-` (honest → dishonest), `un-` (happy → unhappy). Choosing the wrong prefix is the usual mistake.
 
-6. **ইংরেজি -১৫** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
+### 6. ইংরেজি -১৫ *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer: *(This is a section heading from the paper — "English, 15 marks" — rather than a single question. The English section of these exams always draws from the same small set of topics, which are set out below with worked examples.)*
 
@@ -3092,7 +3092,7 @@ Answer:
    Points to note
    - Learn **40–50 common idioms** with one example sentence each. The same ones repeat across BCC, BPSC, Bangladesh Bank and bank recruitment papers year after year — this is the cheapest 5 marks in the whole exam.
 
-7. **Verb correction -5** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
+### 7. Verb correction -5 *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer:
 
@@ -3143,7 +3143,7 @@ Answer:
    - **Find the time word first, then choose the tense.** Nearly every verb-correction question can be solved this way without thinking about meaning at all.
    - Write out the **whole sentence** in your answer. Writing only "went" risks losing the mark.
 
-8. **Phrase -5** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
+### 8. Phrase -5 *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer:
 
@@ -3179,7 +3179,7 @@ Answer:
    - Always give **both** the meaning **and** a sentence. Most papers award half the marks for each, so a meaning alone gets only half.
    - Keep your example sentence short and simple. A long sentence only creates more chances to make a grammar mistake.
 
-9. **Fill in the blank using correct subjunctive mood: I wish I ___ a king.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
+### 9. Fill in the blank using correct subjunctive mood: I wish I ___ a king. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: **I wish I were a king.**
 
@@ -3214,7 +3214,7 @@ Answer:
    - "I wish I **was** a king" is heard in everyday speech and is accepted informally — but in an exam the expected answer is always **`were`**.
    - A sentence beginning "If I were you…" is the single most common subjunctive in English, and a safe one to quote as an example.
 
-10. **Complete the sentence correctly: Where are you ___ ?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
+### 10. Complete the sentence correctly: Where are you ___ ? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: **Where are you going?**
 
@@ -3253,7 +3253,7 @@ Answer:
    - The auxiliary must come **before** the subject in a question. "Where you are going?" is wrong — a very common mistake for Bangla speakers, because Bangla keeps the normal word order in questions.
    - Do not use two auxiliaries. "Where **are** you **do** going?" is wrong; one `be` verb is enough.
 
-11. **What is the adjective form of the noun "misery"?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
+### 11. What is the adjective form of the noun "misery"? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: The adjective form of the noun **"misery"** is **"miserable"**.
 
@@ -3290,9 +3290,9 @@ Answer:
    - Some nouns give **two** adjectives with different meanings, and exams love these: **economic** (relating to the economy) vs **economical** (money-saving); **industrious** (hard-working) vs **industrial** (relating to industry); **childish** (immature, negative) vs **childlike** (innocent, positive).
    - The commonest adjective endings are **-ful, -ous, -able, -al, -ic, -ive, -y**. Recognising the ending usually tells you the word is an adjective.
 
-### Bangla Language (Grammar & Vocabulary) (8)
+## Bangla Language (Grammar & Vocabulary) (8)
 
-1. **এক কথায় প্রকাশ করো: (০২)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 314]*
+### 1. এক কথায় প্রকাশ করো: (০২) *[BREB Assistant Programmer 21.12.2025 bitbox it book 314]*
 (ক) যা পূর্বে দেখা যায়নি- (খ) অক্ষির সমীপে-
 
    Answer:
@@ -3336,7 +3336,7 @@ Answer:
    - **কৃতজ্ঞ** আর **কৃতঘ্ন** — একটি অক্ষরের তফাতে অর্থ সম্পূর্ণ উল্টো। পরীক্ষায় সবচেয়ে বেশি ভুল এখানেই হয়।
    - "এক কথায় প্রকাশ" মানে **একটিমাত্র শব্দ**। একাধিক শব্দ লিখলে উত্তর ভুল ধরা হয়।
 
-2. **উপসর্গ কী? কত প্রকার ও কী কী?-** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 237]*
+### 2. উপসর্গ কী? কত প্রকার ও কী কী?- *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 237]*
 
    Answer: **উপসর্গ** হলো এমন কিছু অর্থহীন অব্যয়সূচক শব্দাংশ, যা মূল শব্দ বা ধাতুর **পূর্বে** বসে নতুন অর্থবোধক শব্দ তৈরি করে — অর্থের পরিবর্তন, পরিবর্ধন বা সংকোচন ঘটায়।
 
@@ -3378,7 +3378,7 @@ Answer:
    - কিছু উপসর্গ **দুই তালিকাতেই** আছে — অ, আ, নি, বি, সু। এগুলোকে বলে **উভয় শ্রেণির উপসর্গ**, এবং পরীক্ষায় এটি একটি প্রিয় প্রশ্ন।
    - **উপসর্গ বনাম প্রত্যয়**: উপসর্গ শব্দের আগে বসে, প্রত্যয় পরে বসে। "প্র + হার" উপসর্গ; "চল + অন্ত = চলন্ত" প্রত্যয়।
 
-3. **বাক্য শুদ্ধ করো (৫টি)** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 237]*
+### 3. বাক্য শুদ্ধ করো (৫টি) *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 237]*
 
    Answer:
 
@@ -3416,7 +3416,7 @@ Answer:
    - পাঁচটির মধ্যে **চারটিই একই ধরনের ভুল — বাহুল্য (অপ্রয়োজনীয় পুনরাবৃত্তি)**। বাক্য শুদ্ধ করার প্রশ্নে সবার আগে এটিই খুঁজুন: একই অর্থ কি দুবার বলা হয়েছে?
    - উত্তরে শুধু শুদ্ধ বাক্য না লিখে **কোন নিয়মে ভুল** সেটিও এক লাইনে লিখলে নম্বর বেশি পাওয়া যায়।
 
-4. **শুদ্ধ বানান লিখ: স্বায়ত্বশাসন, ব্যাকুল, নীশিথিনী, কুসংস্কার,** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
+### 4. শুদ্ধ বানান লিখ: স্বায়ত্বশাসন, ব্যাকুল, নীশিথিনী, কুসংস্কার, *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
    Answer:
 
@@ -3454,7 +3454,7 @@ Answer:
    - বাংলা বানানের দুটি নিয়ম এখানেই কাজে লাগে — **তৎসম (সংস্কৃত) শব্দে মূল বানান অপরিবর্তিত থাকে**, আর অতৎসম শব্দে সাধারণত হ্রস্ব ই-কার (ি) ব্যবহৃত হয়।
    - প্রশ্নে দেওয়া সব শব্দ অশুদ্ধ নাও হতে পারে। **যেগুলো শুদ্ধ সেগুলোকে "সঠিক" লিখে দেওয়াই নিরাপদ** — না লিখলে পরীক্ষক ভাবতে পারেন আপনি ধরতে পারেননি।
 
-5. **বাগধারা: বিড়াল তপস্বী,** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
+### 5. বাগধারা: বিড়াল তপস্বী, *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
    Answer: **বিড়াল তপস্বী** — অর্থ **ভণ্ড সাধু, কপট ব্যক্তি**।
 
@@ -3479,7 +3479,7 @@ Answer:
    - **"ভিজে বিড়াল"**-এর অর্থ সামান্য আলাদা — কপট বা ভালোমানুষ সাজা ব্যক্তি। এক নয়, তাই গুলিয়ে ফেলবেন না।
    - বাগধারার প্রশ্নে সব সময় **অর্থ + একটি বাক্য** — দুটোই লিখুন, তাহলে পূর্ণ নম্বর নিশ্চিত।
 
-6. **"ভূষণ্ডির কাক" বাগধারাটির অর্থ কী?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
+### 6. "ভূষণ্ডির কাক" বাগধারাটির অর্থ কী? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: **ভূষণ্ডির কাক** — অর্থ **দীর্ঘজীবী ব্যক্তি** (অত্যন্ত প্রবীণ ও অভিজ্ঞ ব্যক্তি)।
 
@@ -3502,7 +3502,7 @@ Answer:
    - **"ভূষণ্ডির কাক" আর "বিড়াল তপস্বী" সম্পূর্ণ আলাদা।** প্রথমটি দীর্ঘজীবী, দ্বিতীয়টি ভণ্ড। MCQ-তে এ দুটি প্রায়ই পাশাপাশি অপশনে দেওয়া হয়।
    - বানানে খেয়াল রাখুন — **ভূষণ্ডি** (ভূ, দীর্ঘ ঊ-কার; ণ্ড যুক্তাক্ষর)। "ভূষন্ডি" লেখা ভুল।
 
-7. **বাক্যটি কোন বাচ্যের উদাহরণ: "কোথায় যাওয়া হচ্ছে"?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
+### 7. বাক্যটি কোন বাচ্যের উদাহরণ: "কোথায় যাওয়া হচ্ছে"? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: **"কোথায় যাওয়া হচ্ছে?"** বাক্যটি **ভাববাচ্যের** (Impersonal Voice) উদাহরণ।
 
@@ -3539,7 +3539,7 @@ Answer:
    - সবচেয়ে সহজ পরীক্ষা: বাক্যে **কে করছে** বোঝা যাচ্ছে না, **কী করা হচ্ছে** বোঝা যাচ্ছে — তাহলে সেটি **ভাববাচ্য**।
    - ইংরেজিতে এর সরাসরি সমতুল্য নেই; কাছাকাছি হলো Impersonal Passive — "Where is one going?"
 
-8. **Focus Writing in Bangla “কৃষি, ভূমি ও তথ্যানুযায়ী বাজারজাত”** *[compact it 523]*
+### 8. Focus Writing in Bangla “কৃষি, ভূমি ও তথ্যানুযায়ী বাজারজাত” *[compact it 523]*
 
    Answer:
 
@@ -3571,9 +3571,9 @@ Answer:
 
    আধুনিক কৃষি শুধু ভালো বীজ আর সারের বিষয় নয় — এটি **তথ্যেরও** বিষয়। সঠিক ভূমি ব্যবস্থাপনা, নির্ভরযোগ্য তথ্যপ্রবাহ ও ডিজিটাল সাপ্লাই চেইন — এই তিনের সমন্বয়ই কৃষকের ন্যায্যমূল্য নিশ্চিত করবে এবং জাতীয় খাদ্যনিরাপত্তাকে টেকসই ভিত্তি দেবে।
 
-### General Knowledge (Bangladesh & World) (8)
+## General Knowledge (Bangladesh & World) (8)
 
-1. **BCC establishment year.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 1. BCC establishment year. *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **Bangladesh Computer Council (BCC)** প্রতিষ্ঠিত হয় **১৯৯০** সালে।
 
@@ -3606,7 +3606,7 @@ Answer:
    Points to note
    - সংশ্লিষ্ট কয়েকটি সাল একসাথে মনে রাখুন — **BCC: ১৯৯০**, **ICT Division: ২০১১**, **Digital Bangladesh ঘোষণা: ২০০৮–০৯**, **BTRC: ২০০২ (কার্যক্রম শুরু)**।
 
-2. **দীর্ঘতম নদী?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 2. দীর্ঘতম নদী? *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: প্রশ্নে কোন নদীর কথা বলা হচ্ছে তার উপর উত্তর নির্ভর করে — তাই **দুটোই** লিখুন।
 
@@ -3635,7 +3635,7 @@ Answer:
    - প্রশ্নে "বিশ্বের" নাকি "বাংলাদেশের" তা স্পষ্ট না থাকলে **দুটোই এক লাইনে লিখে দিন** — তাহলে যেটিই চাওয়া হোক, নম্বর নিশ্চিত।
    - **দীর্ঘতম** (সবচেয়ে লম্বা) আর **বৃহত্তম/প্রশস্ততম** (সবচেয়ে চওড়া বা বেশি পানি) — এই দুটি আলাদা প্রশ্ন, গুলিয়ে ফেলবেন না।
 
-3. **ICT কার্যালয় কবে শুরু?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 3. ICT কার্যালয় কবে শুরু? *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **তথ্য ও যোগাযোগ প্রযুক্তি (ICT) বিভাগ** যাত্রা শুরু করে **২০১১** সালে।
 
@@ -3669,7 +3669,7 @@ Answer:
    - *(কিছু উৎসে ২০১১ সালের নির্দিষ্ট তারিখ হিসেবে ৪ ডিসেম্বর উল্লেখ করা হয়; তবে সাল হিসেবে **২০১১** সর্বত্র স্বীকৃত। নিশ্চিত না হলে শুধু সালটিই লিখুন।)*
    - **BCC (১৯৯০)** আর **ICT বিভাগ (২০১১)** — দুটি আলাদা প্রতিষ্ঠান। BCC পুরোনো, এবং ২০১১ সাল থেকে এটি ICT বিভাগের অধীনে কাজ করে।
 
-4. **কয়টি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করা হয়েছে?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 4. কয়টি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করা হয়েছে? *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: বাংলাদেশে এ পর্যন্ত **৮টি পঞ্চবার্ষিক পরিকল্পনা** গ্রহণ করা হয়েছে, সেই সঙ্গে **১টি দ্বিবার্ষিক পরিকল্পনা**।
 
@@ -3698,7 +3698,7 @@ Answer:
    - *(নবম পঞ্চবার্ষিক পরিকল্পনা প্রণয়নের কাজ শুরু হয়েছিল; তবে পরবর্তীতে এর পরিবর্তে একটি পাঁচ বছর মেয়াদি কৌশলগত কাঠামো গ্রহণের কথাও এসেছে। অবস্থা পরিবর্তনশীল, তাই পরীক্ষায় **"এ পর্যন্ত ৮টি"** লেখাই নিরাপদ, এবং সর্বশেষটির সময়কাল উল্লেখ করুন।)*
    - প্রশ্নে "কয়টি" জানতে চাইলে **৮টি**; "পঞ্চবার্ষিকসহ মোট কয়টি পরিকল্পনা" জানতে চাইলে **৯টি** (৮টি পঞ্চবার্ষিক + ১টি দ্বিবার্ষিক)।
 
-5. **সার্ক দেশ কয়টি?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
+### 5. সার্ক দেশ কয়টি? *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **সার্ক (SAARC)**-এর সদস্য দেশ **৮টি**।
 
@@ -3733,7 +3733,7 @@ Answer:
    - **আফগানিস্তান অষ্টম ও সর্বশেষ সদস্য (২০০৭)** — ৭ থেকে ৮ হওয়ার কারণ এটিই।
    - ২০১৬ সালের পর থেকে ভারত-পাকিস্তান উত্তেজনার কারণে সার্কের শীর্ষ সম্মেলন কার্যত স্থগিত রয়েছে, তবে সদস্যসংখ্যা **৮-ই** আছে।
 
-6. **জাতীয় গ্রিডে সংযুক্ত প্রথম সৌর বিদ্যুৎ প্রকল্প কোথায় স্থাপিত হয়?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
+### 6. জাতীয় গ্রিডে সংযুক্ত প্রথম সৌর বিদ্যুৎ প্রকল্প কোথায় স্থাপিত হয়? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: জাতীয় গ্রিডে সংযুক্ত বাংলাদেশের প্রথম (ইউটিলিটি-স্কেল) সৌর বিদ্যুৎ কেন্দ্রটি স্থাপিত হয় **কক্সবাজারের টেকনাফে**।
 
@@ -3765,7 +3765,7 @@ Answer:
    - প্রশ্নের শব্দ খেয়াল করুন: **"প্রথম গ্রিড-সংযুক্ত সৌর কেন্দ্র"** → টেকনাফ (২০১৮); **"প্রথম সরকারি সৌর কেন্দ্র"** → কাপ্তাই (২০১৯); **"প্রথম ভাসমান"** → চাঁপাইনবাবগঞ্জ।
    - ক্ষমতা নিয়েও সতর্ক থাকুন — **২৮ মেগাওয়াট** হলো DC (প্যানেলের) ক্ষমতা, আর **২০ মেগাওয়াট** হলো গ্রিডে দেওয়া AC ক্ষমতা। দুটি সংখ্যাই বিভিন্ন উৎসে পাওয়া যায়, তাই উত্তরে দুটোই লিখে দেওয়া নিরাপদ।
 
-7. **E-7 কী? এর সদস্য দেশ কয়টি?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 331 (ET: BPSC)]*
+### 7. E-7 কী? এর সদস্য দেশ কয়টি? *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 331 (ET: BPSC)]*
 
    Answer: **E-7 (Emerging 7)** হলো বিশ্বের **সাতটি** বৃহত্তম উদীয়মান অর্থনীতির দেশ নিয়ে গঠিত একটি গোষ্ঠী।
 
@@ -3808,7 +3808,7 @@ Answer:
    - **E-7 কোনো আনুষ্ঠানিক জোট নয়** — এটি PwC-র একটি বিশ্লেষণমূলক শ্রেণিবিন্যাস মাত্র। G-7 বা BRICS-এর মতো এর কোনো সম্মেলন বা সচিবালয় নেই। এই পার্থক্যটি উত্তরে উল্লেখ করলে নম্বর বাড়ে।
    - **BRICS**-এর সাথে গুলিয়ে ফেলবেন না। BRICS = ব্রাজিল, রাশিয়া, ভারত, চীন, দক্ষিণ আফ্রিকা — এটি একটি **প্রকৃত জোট**, যার নিয়মিত শীর্ষ সম্মেলন হয়।
 
-8. **GK: Write short notes on the Rohingya issue — causes and current situation.** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
+### 8. GK: Write short notes on the Rohingya issue — causes and current situation. *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer:
 
@@ -3851,9 +3851,9 @@ Answer:
    - *(Figures are as reported up to the mid-2020s; the camp population and funding levels change year to year, so state your reference year in an exam answer.)*
    - Bangladesh is **not a signatory** to the 1951 Refugee Convention, so it officially calls them **"Forcibly Displaced Myanmar Nationals" (FDMN)** rather than refugees. That term is worth using in an exam answer.
 
-### Mathematics & Aptitude (7)
+## Mathematics & Aptitude (7)
 
-1. **রহিমের মাসিক বেতন ১৬ শতাংশ বৃদ্ধি পেলে তিনি প্রতি মাসে ৮১২ টাকা অতিরিক্ত পেতে পারেন। যদি তার মাসিক বেতন ২০ শতাংশ বৃদ্ধি পায় তবে তিনি প্রতি মাসে মোট কত টাকা পাবেন? (০৪)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 314]*
+### 1. রহিমের মাসিক বেতন ১৬ শতাংশ বৃদ্ধি পেলে তিনি প্রতি মাসে ৮১২ টাকা অতিরিক্ত পেতে পারেন। যদি তার মাসিক বেতন ২০ শতাংশ বৃদ্ধি পায় তবে তিনি প্রতি মাসে মোট কত টাকা পাবেন? (০৪) *[BREB Assistant Programmer 21.12.2025 bitbox it book 314]*
 
    Answer: **৬,০৯০ টাকা।**
 
@@ -3899,7 +3899,7 @@ Answer:
    - সবচেয়ে বড় ফাঁদ: প্রশ্নে **"অতিরিক্ত"** না **"মোট"** চাওয়া হয়েছে সেটি খেয়াল করা। এখানে ৮১২ অতিরিক্ত, কিন্তু উত্তরে মোট চাওয়া হয়েছে। ভুল করে ১,০১৫ লিখলে পুরো নম্বর যাবে।
    - শতাংশের অঙ্কে সব সময় **প্রথমে ১% বের করুন**, তারপর যত শতাংশ দরকার গুণ করুন। এতে হিসাব সহজ ও নির্ভুল হয়।
 
-2. **(a+b)^2 = 36 এবং (a-b)^2 = 16 হলে ab এবং (a^2+b^2)-এর মান নির্ণয় কর। (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*
+### 2. (a+b)^2 = 36 এবং (a-b)^2 = 16 হলে ab এবং (a^2+b^2)-এর মান নির্ণয় কর। (05) *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*
 
    Answer: **ab = 5 এবং a² + b² = 26**
 
@@ -3958,7 +3958,7 @@ Answer:
    - **যোগ করলে a² + b² পাওয়া যায়, বিয়োগ করলে ab পাওয়া যায়** — এই একটি লাইন মনে রাখলেই এই ধরনের সব অঙ্ক সেকেন্ডে হয়ে যায়।
    - এখানে a ও b-এর আলাদা মান বের করার দরকার নেই, এবং সেটি সম্ভবও নয় (a+b = ±6, a−b = ±4 — একাধিক সমাধান)। প্রশ্নে যা চাওয়া হয়েছে কেবল সেটিই বের করুন।
 
-3. **পরীক্ষায় 120 টি MCQ প্রশ্নের প্রত্যেকটি সঠিক উত্তরের জন্য 1 নম্বর প্রদান করা হয় এবং প্রত্যেকটি ভুল উত্তরের জন্য 0.25 নম্বর কাটা হয়। একজন পরীক্ষার্থী সবকটি প্রশ্নের উত্তর দিয়ে 75 নম্বর পেল। সে কতটি প্রশ্নের সঠিক উত্তর দিয়েছে?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
+### 3. পরীক্ষায় 120 টি MCQ প্রশ্নের প্রত্যেকটি সঠিক উত্তরের জন্য 1 নম্বর প্রদান করা হয় এবং প্রত্যেকটি ভুল উত্তরের জন্য 0.25 নম্বর কাটা হয়। একজন পরীক্ষার্থী সবকটি প্রশ্নের উত্তর দিয়ে 75 নম্বর পেল। সে কতটি প্রশ্নের সঠিক উত্তর দিয়েছে? *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
    Answer: **৮৪টি প্রশ্নের সঠিক উত্তর দিয়েছে।**
 
@@ -4009,7 +4009,7 @@ Answer:
    - **নেগেটিভ মার্কিং-এর সব অঙ্কেই দুটি সমীকরণ**: সংখ্যার যোগফল (সঠিক + ভুল = মোট) আর নম্বরের সমীকরণ।
    - প্রশ্নে যদি লেখা থাকে "কিছু প্রশ্নের উত্তর দেয়নি", তাহলে **তিনটি** রাশি হবে — সঠিক, ভুল ও অনুত্তরিত। এখানে "সবকটির উত্তর দিয়েছে" বলা আছে বলেই দুটি রাশিতেই কাজ হলো।
 
-4. **Algebra Question: If 2x + 3y = 12 and x - y = 2, find the values of x and y.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
+### 4. Algebra Question: If 2x + 3y = 12 and x - y = 2, find the values of x and y. *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
    Answer: **x = 18/5 = 3.6 এবং y = 8/5 = 1.6**
 
@@ -4062,7 +4062,7 @@ Answer:
    - Use **substitution** when one variable already has a coefficient of 1 (here `x − y = 2` gives `x = y + 2` instantly). Use **elimination** when neither variable is isolated.
    - **Always substitute the answer back into both equations.** It takes ten seconds and catches almost every arithmetic slip.
 
-5. **If a + b + c = 15 and ab + bc + ca = 83 then what is the value of a^2 + b^2 + c^2?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
+### 5. If a + b + c = 15 and ab + bc + ca = 83 then what is the value of a^2 + b^2 + c^2? *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: **a² + b² + c² = 59**
 
@@ -4115,7 +4115,7 @@ Answer:
    - The commonest mistake is forgetting the **2** in front of `(ab + bc + ca)`. Writing `225 − 83 = 142` is wrong; each cross term appears twice in the expansion, hence the 2.
    - You are never asked for a, b and c individually in this type of question, and usually they are not even real numbers. Work only with the symmetric expressions given.
 
-6. **A product is sold at a loss of 8%. If the product is sold at a price of 800 Taka more than it will be profit of 12%. Find the cost of the product.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
+### 6. A product is sold at a loss of 8%. If the product is sold at a price of 800 Taka more than it will be profit of 12%. Find the cost of the product. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: **The cost price of the product is 4,000 Taka.**
 
@@ -4178,7 +4178,7 @@ Answer:
    - Profit and loss percentages are **always calculated on the cost price**, never on the selling price. Using SP as the base is the single most common error in this topic.
    - Always verify the final answer by recomputing both selling prices, as shown above.
 
-7. **An instrument store gives a 10% discount to all students off the original cost of an instrument. During a back to school sale an additional 15% is taken off the discounted price. Julie, a student at the local high school, purchases a flute for $306. How much did it originally cost?** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 356 (ET: ANZA)]*
+### 7. An instrument store gives a 10% discount to all students off the original cost of an instrument. During a back to school sale an additional 15% is taken off the discounted price. Julie, a student at the local high school, purchases a flute for $306. How much did it originally cost? *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 356 (ET: ANZA)]*
 
    Answer: **The flute originally cost $400.**
 
@@ -4235,9 +4235,9 @@ Answer:
    - The order of the two discounts does not matter — `0.90 × 0.85` equals `0.85 × 0.90`. The final price is the same either way.
    - The same multiply-don't-add rule applies to successive **increases** too: two 10% rises give 21%, not 20%.
 
-## Hardware Components & BIOS (CMOS Battery) (25)
+# Hardware Components & BIOS (CMOS Battery) (25)
 
-1. **What are BIOS and UEFI? Explain their functions, working principles, and key differences. Also, describe the troubleshooting process when a computer fails to boot due to BIOS or UEFI-related issues.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+## 1. What are BIOS and UEFI? Explain their functions, working principles, and key differences. Also, describe the troubleshooting process when a computer fails to boot due to BIOS or UEFI-related issues. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `BIOS (Basic Input/Output System)` and `UEFI (Unified Extensible Firmware Interface)` are low-level firmware programs stored on the motherboard. They wake up the hardware when you press the power button and hand control over to the operating system.
 
@@ -4270,7 +4270,7 @@ Answer:
    - **Settings Reset on Every Restart:** Replace the motherboard's dead `CR2032 CMOS battery`.
    - **Corrupted Firmware:** Use motherboard recovery features like **BIOS Flashback** with a clean USB firmware file.
 
-2. **Performance of CMOS battery?** *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
+## 2. Performance of CMOS battery? *[National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025 compact it 1450 (ET: N/A)]*
 
 Answer: The CMOS battery is a small coin cell (usually CR2032, 3 V) on the motherboard. Its job is to keep the CMOS chip powered when the computer is switched off, so that BIOS settings and the real-time clock survive.
 
@@ -4292,7 +4292,7 @@ Answer: The CMOS battery is a small coin cell (usually CR2032, 3 V) on the mothe
 
    - Replacement is simple and cheap: power off, unplug, remove the coin cell, insert a new CR2032 and reconfigure BIOS settings. Note that removing the battery is also the standard way to reset a forgotten BIOS password.
 
-3. **(c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading operating system.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
+## 3. (c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading operating system. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
 
 Answer:
 
@@ -4334,7 +4334,7 @@ Answer:
 
    *The BIOS is the first code the CPU runs. It performs the **POST** (power-on self test), initialises the chipset and basic devices, reads the boot order from CMOS, loads the first sector of the chosen device, and then hands over to the boot loader — after which it is no longer in charge. (Diagram: GeeksforGeeks, "Introduction of Booting".)*
 
-4. **Explain BIOS in Server. How does affect booting configuration in Hardware maintenance.** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 552 (ET: BIBM)]*
+## 4. Explain BIOS in Server. How does affect booting configuration in Hardware maintenance. *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 552 (ET: BIBM)]*
 
 Answer: In a server, BIOS (now almost always UEFI) does the same job as on a PC — initialise hardware, run POST and start the bootloader — but it carries additional enterprise features.
 
@@ -4357,7 +4357,7 @@ Answer: In a server, BIOS (now almost always UEFI) does the same job as on a PC 
 
    - Practical rule for maintenance: record the BIOS configuration (or export it through iDRAC/iLO) before any hardware work, and verify boot order, RAID status and virtualization flags immediately after.
 
-5. **Write down the difference between Serial Port and Parallel Port.** *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
+## 5. Write down the difference between Serial Port and Parallel Port. *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
 
 Answer:
 
@@ -4375,7 +4375,7 @@ Answer:
    - The classic assumption "parallel is faster" holds only over short distances. At high frequencies, the 8 wires suffer from skew and crosstalk, which is exactly why modern high-speed interfaces — USB, SATA, PCIe — all went back to SERIAL transmission.
    - Both ports are now obsolete on consumer machines and have been replaced by USB.
 
-6. **What is BIOS?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
+## 6. What is BIOS? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
 
    Answer: `BIOS` stands for **Basic Input/Output System**. It is **firmware** stored permanently in a ROM or flash chip on the motherboard, and it is the **first software that runs** when a computer is switched on.
 
@@ -4423,7 +4423,7 @@ Answer:
 
    *BIOS = **Basic Input Output System**, firmware stored in flash on the motherboard. Its four jobs: POST, initialise hardware, provide the lowest-level I/O routines, and start the boot loader. (Diagram: GeeksforGeeks, "Introduction of Booting".)*
 
-7. **(খ) Computer System এর Components গুলির সংক্ষিপ্ত বর্ণনাসহ লিখুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+## 7. (খ) Computer System এর Components গুলির সংক্ষিপ্ত বর্ণনাসহ লিখুন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
 
 Answer: A computer system has five elements: hardware, software, data, people and procedures.
 
@@ -4458,7 +4458,7 @@ Answer: A computer system has five elements: hardware, software, data, people an
 
    *পাঁচটি অংশ — **Input unit** (তথ্য নেয়), **Memory unit** (জমা রাখে), **ALU** (হিসাব করে), **Control unit** (সবাইকে নির্দেশ দেয়) এবং **Output unit** (ফল দেখায়)। ALU ও Control unit মিলেই **CPU**। (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-8. **(ক) কম্পিউটার সিস্টেমের কর্মক্ষমতার উপর প্রভাব রাখতে সক্ষম এরূপ ৩টি Component এর সংক্ষিপ্ত বর্ণনা দিন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
+## 8. (ক) কম্পিউটার সিস্টেমের কর্মক্ষমতার উপর প্রভাব রাখতে সক্ষম এরূপ ৩টি Component এর সংক্ষিপ্ত বর্ণনা দিন। *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 704 (ET: N/A)]*
 
 Answer: Three components with the greatest effect on system performance:
 
@@ -4480,7 +4480,7 @@ Answer: Three components with the greatest effect on system performance:
     Other components that also matter
     - GPU for graphics, video and AI workloads; motherboard chipset and bus speed; cooling, since an overheating CPU throttles its own clock speed; and power supply quality.
 
-9. **What is BIOS?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+## 9. What is BIOS? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
    Answer: `BIOS` stands for **Basic Input/Output System** — **firmware** held in a ROM or flash chip on the motherboard, and the **first program that runs** when the machine is powered on.
 
@@ -4517,7 +4517,7 @@ Answer: Three components with the greatest effect on system performance:
    - `UEFI` (Unified Extensible Firmware Interface) is the modern replacement for BIOS. It boots faster, supports disks larger than **2 TB**, has a graphical mouse-driven interface, and adds **Secure Boot**, which refuses to run an unsigned bootloader.
    - Do not confuse the three: **BIOS** = the firmware program; **ROM/flash** = where it is stored; **CMOS** = where its settings are stored.
 
-10. **Pixel number 130 হলে রেজুলেশন কত হবে?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
+## 10. Pixel number 130 হলে রেজুলেশন কত হবে? *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
 Answer: The question as printed is incomplete — a single number cannot give a resolution, because resolution is always expressed as width × height.
 
@@ -4533,7 +4533,7 @@ Answer: The question as printed is incomplete — a single number cannot give a 
 
     - Standard answer to give: resolution is stated as width × height in pixels (such as 1920 × 1080), while a single number like 130 describes pixel density in PPI. The question needs both dimensions or the screen size before a numeric answer is possible.  <!-- verify -->
 
-11. **What do understand by the resolution of computer screen?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+## 11. What do understand by the resolution of computer screen? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
 Answer: Screen resolution is the total number of pixels a display shows, written as horizontal pixels × vertical pixels, for example 1920 × 1080.
 
@@ -4554,7 +4554,7 @@ Answer: Screen resolution is the total number of pixels a display shows, written
    - Resolution alone is not the whole story. Pixel density (PPI — pixels per inch) matters too: 1920 × 1080 looks sharp on a 15-inch laptop but noticeably coarse on a 32-inch monitor, because the same pixels are spread over more area.
    - Aspect ratio is the shape: 4:3 (old), 16:9 (standard widescreen), 21:9 (ultrawide).
 
-12. **Name and define the components of a computer system. Mention two optical input devices.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 663 (ET: N/A)]*
+## 12. Name and define the components of a computer system. Mention two optical input devices. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 663 (ET: N/A)]*
 
 Answer:
 
@@ -4585,7 +4585,7 @@ Answer:
 
    *Two **optical input** devices worth naming: the **scanner** and the **barcode reader** — both read by reflecting light off a surface. OMR and MICR readers belong to the same family. (Diagram: GeeksforGeeks, "Input and Output Devices".)*
 
-13. **What are the components of a Micro computer system?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 670 (ET: N/A)]*
+## 13. What are the components of a Micro computer system? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 670 (ET: N/A)]*
 
 Answer: A microcomputer is a computer built around a single microprocessor — a desktop, laptop, tablet or smartphone.
 
@@ -4612,7 +4612,7 @@ Answer: A microcomputer is a computer built around a single microprocessor — a
 
    *A microcomputer is simply this diagram built around a **microprocessor**: motherboard, CPU, RAM, storage, power supply, and the input and output peripherals attached to it. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-14. **What is the difference between UEFI and BIOS?** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
+## 14. What is the difference between UEFI and BIOS? *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
 
 Answer:
 
@@ -4641,7 +4641,7 @@ Answer:
 
    ***UEFI** is the modern replacement for legacy BIOS: it boots from GPT disks (so above 2 TB), supports Secure Boot, has a graphical setup with mouse support, starts faster, and runs in 32- or 64-bit mode rather than 16-bit real mode. (Diagram: GeeksforGeeks, "Introduction of Booting".)*
 
-15. **Plotter কোন ধরনের Device?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+## 15. Plotter কোন ধরনের Device? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
 Answer: A plotter is an output device — specifically a hard-copy output device.
 
@@ -4666,7 +4666,7 @@ Answer: A plotter is an output device — specifically a hard-copy output device
 
    *A plotter is an **output device** — a printer specialised for large, line-based drawings such as engineering plans, maps and architectural layouts, drawn with moving pens or wide-format heads rather than by scanning a page. (Diagram: GeeksforGeeks, "Input and Output Devices".)*
 
-16. **পিক্সেল ও রেজ্যুলেশন কি ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
+## 16. পিক্সেল ও রেজ্যুলেশন কি ব্যাখ্যা করুন। *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
 
 Answer:
 
@@ -4695,7 +4695,7 @@ Answer:
 
     - Related term: DPI (dots per inch) is the printing equivalent of PPI, describing how many ink dots a printer places per inch.
 
-17. **Write the difference between BIOS and CMOS?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
+## 17. Write the difference between BIOS and CMOS? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
 
 Answer: BIOS is the PROGRAM; CMOS is the MEMORY that stores the BIOS settings. They are two different chips that work together.
 
@@ -4720,7 +4720,7 @@ Answer: BIOS is the PROGRAM; CMOS is the MEMORY that stores the BIOS settings. T
 
    ***BIOS** is the **program** (firmware in flash memory). **CMOS** is the small **memory chip** that stores the settings that program uses — boot order, date and time, hardware configuration — and the **CMOS battery** keeps that chip powered when the machine is off. A dead battery does not stop the BIOS; it simply makes the computer forget its settings and the clock. (Diagram: GeeksforGeeks, "Introduction of Booting".)*
 
-18. **গ্রাফিক্স কার্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+## 18. গ্রাফিক্স কার্ড কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: A graphics card (also called a video card, display adapter or GPU card) is an expansion card that generates the image sent to the monitor. It takes over all graphics computation from the CPU.
 
@@ -4739,7 +4739,7 @@ Answer: A graphics card (also called a video card, display adapter or GPU card) 
     - Gaming, video editing and 3D rendering, CAD, animation.
     - Beyond graphics: because a GPU has thousands of cores, it is now the standard hardware for machine learning training, scientific simulation and cryptocurrency mining. This general-purpose use is called GPGPU.
 
-19. **ডট মেট্রিক্স প্রিন্টারের মূল উপাদান কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+## 19. ডট মেট্রিক্স প্রিন্টারের মূল উপাদান কি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: The main component of a dot matrix printer is the print head containing a matrix of pins (needles).
 
@@ -4761,7 +4761,7 @@ Answer: The main component of a dot matrix printer is the print head containing 
     - Very low running cost and extremely durable.
     - Drawbacks: noisy, slow and poor print quality compared with inkjet or laser.
 
-20. **Touch Screen কি জাতীয় ডিভাইস?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
+## 20. Touch Screen কি জাতীয় ডিভাইস? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
 Answer: A touch screen is both an input and an output device, so it is classified as an input-output (I/O) device.
 
@@ -4781,7 +4781,7 @@ Answer: A touch screen is both an input and an output device, so it is classifie
 
    *Touch screen একই সঙ্গে **Input ও Output** — পর্দা হিসেবে এটি তথ্য দেখায় (output), আবার স্পর্শ শনাক্ত করে নির্দেশ নেয় (input)। এ ধরনের যন্ত্রকে বলা হয় **I/O device**; মডেম ও নেটওয়ার্ক কার্ডও একই শ্রেণির। (Diagram: GeeksforGeeks, "Input and Output Devices".)*
 
-21. **(d) Mention and discuss some fectors that affect the processing speed a computer.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024-1025 (ET: N/A)]*
+## 21. (d) Mention and discuss some fectors that affect the processing speed a computer. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024-1025 (ET: N/A)]*
 
 Answer: Several hardware and software factors together decide how fast a computer runs.
 
@@ -4814,7 +4814,7 @@ Answer: Several hardware and software factors together decide how fast a compute
 
     - Practical priority for upgrading an old machine: SSD first, then more RAM, then CPU. The first two usually give far more improvement per taka than the third.
 
-22. **How to solve laptop overheating problem?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
+## 22. How to solve laptop overheating problem? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
 
 Answer: Overheating is caused by heat being generated faster than it can be removed. The fix is either to improve heat removal or to reduce heat generation.
 
@@ -4836,7 +4836,7 @@ Answer: Overheating is caused by heat being generated faster than it can be remo
 
     - Warning signs to act on: fan constantly at full speed, machine hot to touch, sudden shutdowns, or performance dropping after a few minutes of use (this is thermal throttling).
 
-23. **Difference between BIOS and EFI also BOOT loader and firmware.** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120 (ET: BUET)]*
+## 23. Difference between BIOS and EFI also BOOT loader and firmware. *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120 (ET: BUET)]*
 
 Answer:
 
@@ -4872,7 +4872,7 @@ Answer:
 
    *Read the chain in order: **firmware** is any permanent software burned into hardware; **BIOS/UEFI** is the particular firmware on a PC motherboard; the **boot loader** (GRUB, Windows Boot Manager) is the small program the firmware loads from disk; and the **kernel** is what the boot loader starts. (Diagram: GeeksforGeeks, "Introduction of Booting".)*
 
-24. **Suppose you are entering data into computer but facing some problem with your monitor. You need to buy a new monitor. What factor should you consider in case of monitor?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1263 (ET: N/A)]*
+## 24. Suppose you are entering data into computer but facing some problem with your monitor. You need to buy a new monitor. What factor should you consider in case of monitor? *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1263 (ET: N/A)]*
 
 Answer: For a data-entry workstation, eye comfort and text clarity matter more than gaming specifications.
 
@@ -4901,7 +4901,7 @@ Answer: For a data-entry workstation, eye comfort and text clarity matter more t
 
     - Summary priority for data entry: IPS panel, Full HD at 22-24 inches, flicker-free with a blue light filter, matte finish, and a height-adjustable stand.
 
-25. **Distinguish between OMR and MICR.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1263 (ET: N/A)]*
+## 25. Distinguish between OMR and MICR. *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1263 (ET: N/A)]*
 
 Answer:
 
@@ -4929,9 +4929,9 @@ Answer:
 
    ***OMR** (Optical Mark Reader) detects the **presence of a pencil mark** in a fixed position — the MCQ answer sheet. **MICR** (Magnetic Ink Character Recognition) reads **characters printed in magnetic ink** — the row of numbers along the bottom of a cheque, which is why it is used by banks and is very hard to forge. (Diagram: GeeksforGeeks, "Input and Output Devices".)*
 
-## ICT in Society & Governance (24)
+# ICT in Society & Governance (24)
 
-1. **Discuss the impact of Artificial Intelligence and Automation on the banking sector of Bangladesh. What strategies should financial institutions adopt to balance technological advancement and employment?** [SO IT 25-07-2026]
+## 1. Discuss the impact of Artificial Intelligence and Automation on the banking sector of Bangladesh. What strategies should financial institutions adopt to balance technological advancement and employment?** [SO IT 25-07-2026]
 
 Answer:
 
@@ -4953,7 +4953,7 @@ Answer:
 
    - Balanced conclusion: AI in Bangladeshi banking is best treated as augmentation, not replacement. The realistic outcome is a change in the JOB MIX rather than a fall in total employment, provided reskilling begins before automation, not after.
 
-2. **Describe the transformative power of ICT with ten innovative applications for the online banking system.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 304 (ET: BIBM)]*
+## 2. Describe the transformative power of ICT with ten innovative applications for the online banking system. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 304 (ET: BIBM)]*
 
 Answer: ICT has changed banking from a branch-based, paper-driven business into a 24/7 digital service. Ten innovative applications:
 
@@ -4973,7 +4973,7 @@ Answer: ICT has changed banking from a branch-based, paper-driven business into 
 
    - Overall effect: lower transaction cost, wider reach into unbanked areas, faster settlement and better fraud control — but with new dependencies on connectivity, cybersecurity and digital literacy.
 
-3. **What do you mean by viral video? List three advantages of viral vedio.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
+## 3. What do you mean by viral video? List three advantages of viral vedio. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
 
 Answer: A viral video is a video that spreads rapidly and widely across the internet through sharing on social media, messaging apps and email, reaching a very large audience in a short time without any paid advertising push.
 
@@ -4990,7 +4990,7 @@ Answer: A viral video is a video that spreads rapidly and widely across the inte
 
    - Risk to note: virality cannot be controlled. Negative content spreads just as fast, and misinformation is the main danger, which is why source verification matters.
 
-4. **Comparison between MIS and DSS. What is the roles of MIS in Banking sector?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 872 (ET: N/A)]*
+## 4. Comparison between MIS and DSS. What is the roles of MIS in Banking sector? *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 872 (ET: N/A)]*
 
 Answer:
 
@@ -5019,7 +5019,7 @@ Answer:
    - HR and payroll management — staff records, attendance, salary processing.
    - Budgeting and planning — actual versus budget comparison to guide targets.
 
-5. **(ক) IR 4.0 বলতে কি বুঝায়? IR 4.0 এর গুরুত্বপূর্ণ উপাদানগুলো লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 766 (ET: N/A)]*
+## 5. (ক) IR 4.0 বলতে কি বুঝায়? IR 4.0 এর গুরুত্বপূর্ণ উপাদানগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 766 (ET: N/A)]*
 
 Answer: IR 4.0 means the Fourth Industrial Revolution — the ongoing transformation in which physical production, digital systems and biological technologies merge. Machines, products and systems are connected, exchange data and make decisions with little human intervention.
 
@@ -5052,7 +5052,7 @@ Answer: IR 4.0 means the Fourth Industrial Revolution — the ongoing transforma
 
    *চতুর্থ শিল্প বিপ্লবের মূল উপাদান — **IoT, কৃত্রিম বুদ্ধিমত্তা (AI), বিগ ডেটা, ক্লাউড কম্পিউটিং, রোবোটিক্স, থ্রিডি প্রিন্টিং, সাইবার-ফিজিক্যাল সিস্টেম ও ব্লকচেইন**। ছবিটি দেখাচ্ছে এর কেন্দ্রীয় ধারণাটি — ভৌত যন্ত্র সেন্সর দিয়ে তথ্য তুলছে, নেটওয়ার্ক তা বয়ে নিচ্ছে, আর সফটওয়্যার সিদ্ধান্ত নিচ্ছে। (Diagram: GeeksforGeeks, "IoT Architecture".)*
 
-6. **E-commerce ভিত্তিক ৪টি সাইটের নাম লিখুন?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+## 6. E-commerce ভিত্তিক ৪টি সাইটের নাম লিখুন? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: **ই-কমার্স** মানে ইন্টারনেটের মাধ্যমে পণ্য বা সেবা কেনাবেচা করা। নিচে চারটি সাইটের নাম ও পরিচয় দেওয়া হলো।
 
@@ -5088,7 +5088,7 @@ Answer: IR 4.0 means the Fourth Industrial Revolution — the ongoing transforma
    - বাংলাদেশে ই-কমার্স পরিচালিত হয় **ডিজিটাল কমার্স পরিচালনা নির্দেশিকা** অনুযায়ী, এবং পেমেন্ট নিষ্পত্তির জন্য এসক্রো পদ্ধতি চালু আছে।
    - প্রশ্নে শুধু "৪টি সাইটের নাম" চাইলেও, প্রতিটির পাশে **এক লাইনে কী বিক্রি করে** লিখে দিন — এতে উত্তরটি সম্পূর্ণ দেখায়।
 
-7. **Describe in Bangali or English on the post COVID-19 social challenge that Bangladesh may can front end the way ICT can support to overcome them.** *[BTRC Assistant Director (Technical) 2021 compact it 809 (ET: IBA)]*
+## 7. Describe in Bangali or English on the post COVID-19 social challenge that Bangladesh may can front end the way ICT can support to overcome them. *[BTRC Assistant Director (Technical) 2021 compact it 809 (ET: IBA)]*
 
 Answer:
 
@@ -5112,7 +5112,7 @@ Answer:
 
    - Precondition for all of it: affordable connectivity, digital literacy and cybersecurity. Without these, ICT solutions reach only the already-connected and widen inequality instead of reducing it.
 
-8. **Copyright আইন কি? এর প্রয়োজনীয়তা ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+## 8. Copyright আইন কি? এর প্রয়োজনীয়তা ব্যাখ্যা করুন। *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
 Answer: Copyright law is the legal protection given to the creator of an original work — literary, artistic, musical, film or software — giving the creator the exclusive right to reproduce, distribute, adapt and publicly display that work for a fixed period.
 
@@ -5136,7 +5136,7 @@ Answer: Copyright law is the legal protection given to the creator of an origina
 
    - Balancing provision: "fair dealing" allows limited use for education, research, criticism and news reporting without permission.
 
-9. **E-commerce and F-commerce -এর মধ্যে পার্থক্য লিখুন। নারী গোষ্ঠী দ্বারা পরিচালিত F-Commerce -এর সামাজিক প্রভাব সম্বন্ধে লিখুন।** *[41th BCS 2021 compact it 883 (ET: N/A)]*
+## 9. E-commerce and F-commerce -এর মধ্যে পার্থক্য লিখুন। নারী গোষ্ঠী দ্বারা পরিচালিত F-Commerce -এর সামাজিক প্রভাব সম্বন্ধে লিখুন। *[41th BCS 2021 compact it 883 (ET: N/A)]*
 
 Answer:
 
@@ -5171,7 +5171,7 @@ Answer:
 
    - Policy direction: the Women Entrepreneur policy of Bangladesh Bank and the "Nari Uddokta" refinancing scheme try to bring these sellers into formal credit, but registration and digital payment adoption remain the practical bottlenecks.
 
-10. **১৪. বাংলাদেশের প্রথম ভিডিও লাইভ শেয়ারিং অ্যাপস কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+## 10. ১৪. বাংলাদেশের প্রথম ভিডিও লাইভ শেয়ারিং অ্যাপস কোনটি? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
    Answer: **বায়োস্কোপ (Bioscope)**-কে সাধারণত বাংলাদেশের প্রথম লাইভ ভিডিও স্ট্রিমিং ও শেয়ারিং অ্যাপ হিসেবে ধরা হয়।
 
@@ -5198,7 +5198,7 @@ Answer:
    - *(প্রশ্নে "লাইভ শেয়ারিং" বলতে ঠিক কী বোঝানো হয়েছে তা স্পষ্ট নয়। যদি অর্থ হয় **লাইভ টিভি ও ভিডিও স্ট্রিমিং অ্যাপ**, তাহলে উত্তর **বায়োস্কোপ**। যদি অর্থ হয় ব্যবহারকারী নিজে লাইভ সম্প্রচার করবে এমন অ্যাপ (ফেসবুক লাইভের মতো), তাহলে নির্ভরযোগ্য কোনো "প্রথম বাংলাদেশি অ্যাপ" নিশ্চিত করা যায়নি। অধিকাংশ পরীক্ষার কী-তে প্রত্যাশিত উত্তর **বায়োস্কোপ**।)*
    - **Bongo** আর **Bioscope** গুলিয়ে ফেলবেন না — Bongo (২০১৩) প্রথম **ভিডিও-অন-ডিমান্ড**, Bioscope (২০১৬) প্রথম **লাইভ**।
 
-11. **৯. চতুর্থ শিল্প বিপ্লব কি? ইহার সম্পর্কে ৪ লাইন লিখুন।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
+## 11. ৯. চতুর্থ শিল্প বিপ্লব কি? ইহার সম্পর্কে ৪ লাইন লিখুন। *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 943 (ET: N/A)]*
 
    Answer: **চতুর্থ শিল্প বিপ্লব (Fourth Industrial Revolution / Industry 4.0)** হলো বর্তমান যুগ, যেখানে ভৌত যন্ত্র, ডিজিটাল ব্যবস্থা ও জৈবপ্রযুক্তি একে অপরের সঙ্গে মিশে যাচ্ছে — ফলে যন্ত্রগুলো নিজেরাই তথ্য বিনিময় করে এবং মানুষের সামান্য হস্তক্ষেপেই সিদ্ধান্ত নিতে পারে।
 
@@ -5231,7 +5231,7 @@ Answer:
 
    *প্রথম বিপ্লব বাষ্পীয় শক্তি, দ্বিতীয় বিদ্যুৎ ও গণ-উৎপাদন, তৃতীয় কম্পিউটার ও অটোমেশন, আর **চতুর্থ** বিপ্লব ভৌত, ডিজিটাল ও জৈব জগতের সীমারেখা মুছে দিচ্ছে — AI, IoT ও বিগ ডেটার মাধ্যমে। (Diagram: GeeksforGeeks, "IoT Architecture".)*
 
-12. **What is ERP? Write down the Implementation Challenges of ERP?** *[BREB Junior Assistant Manager (ICT) 2021 compact it 948 (ET: N/A)]*
+## 12. What is ERP? Write down the Implementation Challenges of ERP? *[BREB Junior Assistant Manager (ICT) 2021 compact it 948 (ET: N/A)]*
 
 Answer: ERP (Enterprise Resource Planning) is integrated software that runs all the core business functions of an organisation — finance, HR, procurement, inventory, production, sales and customer service — on a SINGLE shared database, so every department sees the same data in real time.
 
@@ -5252,7 +5252,7 @@ Answer: ERP (Enterprise Resource Planning) is integrated software that runs all 
 
     - Success factors: strong executive sponsorship, a realistic phased rollout, minimum customisation, thorough data cleansing before migration, and continuous user training.
 
-13. **বর্তমান যুগ চতুর্থ শিল্প বিপ্লবের যুগ। BREB ও সেই যুগের সাথে তালমিলিয়ে চলছে, মানুষের দ্বারপ্রান্তে বিদ্যুৎ সেবা পৌছে দেওয়ার জন্য। BREB এর এমন ৫টি পরিকল্পনা বা উদ্যোগ লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
+## 13. বর্তমান যুগ চতুর্থ শিল্প বিপ্লবের যুগ। BREB ও সেই যুগের সাথে তালমিলিয়ে চলছে, মানুষের দ্বারপ্রান্তে বিদ্যুৎ সেবা পৌছে দেওয়ার জন্য। BREB এর এমন ৫টি পরিকল্পনা বা উদ্যোগ লিখুন। *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
 Answer: BREB (Bangladesh Rural Electrification Board) has taken several IR 4.0 aligned initiatives to bring electricity service to people's doorsteps.
 
@@ -5270,7 +5270,7 @@ Answer: BREB (Bangladesh Rural Electrification Board) has taken several IR 4.0 a
 
     - Common thread: all of these replace a manual, physically-present process with a data-driven remote one — which is exactly what IR 4.0 means for a utility.
 
-14. **(ii) E-Commerce কী? E-Commerce-এর প্রকারভেদ উল্লেখ করুন। Search engine কী? এর কয়েকটি উদাহরণ দিন।** *[BPSC Assistant Network Engineer 2020 compact it 956, 958 (ET: N/A)]*
+## 14. (ii) E-Commerce কী? E-Commerce-এর প্রকারভেদ উল্লেখ করুন। Search engine কী? এর কয়েকটি উদাহরণ দিন। *[BPSC Assistant Network Engineer 2020 compact it 956, 958 (ET: N/A)]*
 
 Answer:
 
@@ -5295,7 +5295,7 @@ Answer:
     (d) Examples of search engines
     - Google, Bing, Yahoo, DuckDuckGo, Baidu (China), Yandex (Russia), Ask.com.
 
-15. **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 15. Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps. *[Sonali & Janata Bank Officer (IT) 2020 compact it 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer:
 
@@ -5326,7 +5326,7 @@ Answer:
     - Offline and low-bandwidth support — USSD banking for feature phones and poor network areas.
     - Customer support inside the app — chat, complaint tracking and card block.
 
-16. **RFID has huge applications in business, especially in supply chain management and toll collection system. Show the basic working principle of RFID in brief.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 987-988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 16. RFID has huge applications in business, especially in supply chain management and toll collection system. Show the basic working principle of RFID in brief. *[Sonali & Janata Bank Officer (IT) 2020 compact it 987-988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: RFID (Radio Frequency Identification) identifies and tracks objects automatically using radio waves, without contact and without line of sight.
 
@@ -5400,7 +5400,7 @@ Answer: RFID (Radio Frequency Identification) identifies and tracks objects auto
 
    *An RFID tag is an identification device read by radio, with no line of sight and no human scanning — so a whole pallet can be counted at once. In a supply chain it supplies the bottom, sensing layer of exactly this architecture. (Diagram: GeeksforGeeks, "IoT Architecture".)*
 
-17. **a) What is E-Government? How can E-Government be implemented through the vision of Digital Bangladesh?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
+## 17. a) What is E-Government? How can E-Government be implemented through the vision of Digital Bangladesh? *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
 
 Answer:
 
@@ -5426,7 +5426,7 @@ Answer:
 
     - The four pillars of Digital Bangladesh (declared 2009, target 2021): human resource development, connecting citizens, digital government, and promoting the ICT industry.
 
-18. **b) List some factors that are needed to implement Digital Bangladesh.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
+## 18. b) List some factors that are needed to implement Digital Bangladesh. *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
 
 Answer: Successful implementation depends on several factors working together.
 
@@ -5444,7 +5444,7 @@ Answer: Successful implementation depends on several factors working together.
     - Rural focus — Union Digital Centres and agent networks so services reach beyond the cities.
     - Change management — many officials resist systems that make their work transparent; this is a bigger obstacle than technology.
 
-19. **c) Mention some government entities that have taken E-Government initiatives. What initiatives are taken by the Bangladesh Public Service Commission?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
+## 19. c) Mention some government entities that have taken E-Government initiatives. What initiatives are taken by the Bangladesh Public Service Commission? *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
 
 Answer:
 
@@ -5469,7 +5469,7 @@ Answer:
     - BPSC website and mobile app for circulars, syllabus and notices.
     - Digital archive of records for cadre and non-cadre recruitment.
 
-20. **d) State the E-Government initiatives taken in health and education sectors of Bangladesh?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
+## 20. d) State the E-Government initiatives taken in health and education sectors of Bangladesh? *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
 
 Answer:
 
@@ -5495,7 +5495,7 @@ Answer:
     - Digital content for the disabled — audio and sign-language learning material.
     - BANBEIS database and the education MIS for planning and monitoring.
 
-21. **(a) Differentiate between e-commerce and e-business. How does e-commerce exploit self-serviced strategy to increase the market share?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
+## 21. (a) Differentiate between e-commerce and e-business. How does e-commerce exploit self-serviced strategy to increase the market share? *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
 
 Answer:
 
@@ -5524,7 +5524,7 @@ Answer:
 
     - Net effect: cost per transaction falls as volume rises, allowing lower prices and wider reach — a self-reinforcing loop that steadily takes market share from traditional retail.
 
-22. **(b) Distinguish between traditional business planning assumption and today’s sense and response strategy.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
+## 22. (b) Distinguish between traditional business planning assumption and today’s sense and response strategy. *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
 
 Answer:
 
@@ -5546,7 +5546,7 @@ Answer:
 
     - In practice most firms combine both: long-term strategic direction is planned, while operational decisions such as production quantity and pricing are sense-and-respond.
 
-23. **(c) Write down the advantages of using internet in business organization. How is legacy system included in intranet of an organization?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
+## 23. (c) Write down the advantages of using internet in business organization. How is legacy system included in intranet of an organization? *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
 
 Answer:
 
@@ -5563,7 +5563,7 @@ Answer:
     - Long term, a gradual "strangler pattern" migration builds new intranet modules that take over legacy functions one at a time until the old system is retired.
     - This matters because replacing a working legacy system outright is expensive and risky — wrapping it gives a modern interface while the proven core keeps running.
 
-24. **What is E-Commerce? What are the types of E-commerce?** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
+## 24. What is E-Commerce? What are the types of E-commerce? *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
 
 Answer: E-commerce (electronic commerce) is the buying and selling of goods and services over the internet, together with the electronic payment, marketing and delivery arrangements that support it.
 
@@ -5590,9 +5590,9 @@ Answer: E-commerce (electronic commerce) is the buying and selling of goods and 
     - Advantages: wider reach, lower cost, 24/7 availability, easy price comparison, personalisation.
     - Limitations: no physical inspection before buying, delivery delay, payment fraud risk, return difficulties, and dependence on internet access and digital literacy.
 
-## Software Types & Classification (17)
+# Software Types & Classification (17)
 
-1. **What is the difference between System Software and Application Software?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 1. What is the difference between System Software and Application Software? *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)], [Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer:
 
@@ -5616,7 +5616,7 @@ Answer:
 
    ***System software** runs the machine — operating system, device drivers, utilities, compilers. It talks to the hardware and serves other software. **Application software** does a user's job — word processor, browser, accounting package. It talks to the user and runs on top of the system software. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-2. **What is platform independent software discuss with example?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 514 (ET: MIST)]*
+## 2. What is platform independent software discuss with example? *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 514 (ET: MIST)]*
 
 Answer: Platform-independent software runs on different operating systems and hardware architectures WITHOUT being rewritten or recompiled for each one. It is also called cross-platform software.
 
@@ -5640,7 +5640,7 @@ Answer: Platform-independent software runs on different operating systems and ha
 
    - Trade-off: platform independence costs some performance, because the extra runtime layer is slower than native machine code.
 
-3. **Difference between High level languages and low level language with some example?** *[SPCB Sub-Assistant Programmer 2022 compact it 739 (ET: N/A)]*
+## 3. Difference between High level languages and low level language with some example? *[SPCB Sub-Assistant Programmer 2022 compact it 739 (ET: N/A)]*
 
 Answer:
 
@@ -5664,7 +5664,7 @@ Answer:
    - C is often called a middle-level language, because it has high-level structure but also allows pointer arithmetic and direct memory access like a low-level language.
    - Choice in practice: low-level for device drivers, embedded systems and operating system kernels; high-level for almost everything else.
 
-4. **MS-Excell এর IF Function ব্যবহার করে A1, B1, C1 থেকে ডাটা বের করে D1 এর মধ্যে রাখার ফাংশন লিখ।** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 867 (ET: BUET)]*
+## 4. MS-Excell এর IF Function ব্যবহার করে A1, B1, C1 থেকে ডাটা বের করে D1 এর মধ্যে রাখার ফাংশন লিখ। *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 867 (ET: BUET)]*
 
    Answer: Excel-এর `IF` ফাংশন একটি শর্ত পরীক্ষা করে — শর্ত সত্য হলে এক মান, মিথ্যা হলে অন্য মান ফেরত দেয়।
 
@@ -5723,7 +5723,7 @@ Answer:
    - লেখা (text) সব সময় **ডাবল কোটেশনের ভেতরে** দিতে হয় — `"Pass"`। সংখ্যায় কোটেশন লাগে না।
    - খুব বেশি nested IF জটিল হয়ে যায়। নতুন Excel-এ এর বদলে **`IFS()`** বা **`SWITCH()`** ব্যবহার করা সহজ।
 
-5. **Which language help you to learn android programming? (a) C (b) C++ (c) Java (d) IOS** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+## 5. Which language help you to learn android programming? (a) C (b) C++ (c) Java (d) IOS *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
    Answer: **(c) Java**
 
@@ -5759,7 +5759,7 @@ Answer:
    - Option (d) "iOS" is the giveaway that this is a trick question — an operating system has been placed among programming languages. Spotting that immediately narrows the choice.
    - Cross-platform frameworks such as **Flutter** (Dart) and **React Native** (JavaScript) can also build Android apps, but they are not the platform's native languages.
 
-6. **Computer এ হিসাব কার্যক্রম করার জন্য কোন Software টি ব্যবহৃত হয়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+## 6. Computer এ হিসাব কার্যক্রম করার জন্য কোন Software টি ব্যবহৃত হয়? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: কম্পিউটারে হিসাব-নিকাশের কাজে ব্যবহৃত হয় **স্প্রেডশিট সফটওয়্যার (Spreadsheet Software)** — সবচেয়ে পরিচিত নাম **Microsoft Excel**।
 
@@ -5792,7 +5792,7 @@ Answer:
    - উত্তরটি প্রশ্নের পরিধির উপর নির্ভর করে: **সাধারণ হিসাব-নিকাশ → স্প্রেডশিট (Excel)**; **প্রাতিষ্ঠানিক হিসাবরক্ষণ → অ্যাকাউন্টিং সফটওয়্যার (Tally ইত্যাদি)**। MCQ-তে প্রত্যাশিত উত্তর প্রায় সব সময়ই **Excel / স্প্রেডশিট**।
    - স্প্রেডশিট হলো **অ্যাপ্লিকেশন সফটওয়্যার**, সিস্টেম সফটওয়্যার নয় — এটিও একটি সাধারণ প্রশ্ন।
 
-7. **Spreed sheet program এ অসংখ্য ঘর বিশিষ্ট ছককে কি বলে?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
+## 7. Spreed sheet program এ অসংখ্য ঘর বিশিষ্ট ছককে কি বলে? *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
    Answer: স্প্রেডশিট প্রোগ্রামে অসংখ্য ঘর বিশিষ্ট ছকটিকে বলা হয় **ওয়ার্কশিট (Worksheet)** — একে স্প্রেডশিট বা শিটও বলা হয়।
 
@@ -5834,7 +5834,7 @@ Answer:
    - **Worksheet আর Workbook গুলিয়ে ফেলবেন না** — Workbook হলো **ফাইল**, Worksheet হলো সেই ফাইলের ভেতরের একটি **পাতা**। MCQ-তে এই দুটি প্রায়ই পাশাপাশি অপশনে থাকে।
    - কলাম A থেকে Z পর্যন্ত যাওয়ার পর AA, AB … করে শেষ হয় **XFD**-তে। তাই কলাম নাম সংখ্যা নয়, অক্ষর।
 
-8. **LOGO কি ধরনের প্রোগ্রাম?** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+## 8. LOGO কি ধরনের প্রোগ্রাম? *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
    Answer: **LOGO** একটি **শিক্ষামূলক প্রোগ্রামিং ভাষা (educational programming language)** — শিশুদের প্রোগ্রামিংয়ের ধারণা শেখানোর জন্য তৈরি।
 
@@ -5870,7 +5870,7 @@ Answer:
    - LOGO-কে বলা হয় আজকের **Scratch**-এর পূর্বসূরি। Scratch-ও MIT-তেই তৈরি এবং একই শিক্ষাদর্শন অনুসরণ করে।
    - পরীক্ষায় যদি জিজ্ঞেস করা হয় "LOGO কী ধরনের ভাষা?" — উত্তর **শিক্ষামূলক / উচ্চস্তরের (high-level) ইন্টারপ্রেটেড ভাষা**। শুধু "গ্রাফিক্স সফটওয়্যার" লিখলে ভুল হবে; LOGO একটি পূর্ণাঙ্গ প্রোগ্রামিং ভাষা।
 
-9. **Software বলতে কী বোঝেন? উদাহরণসহ System Software and Application Software -এর সংক্ষিপ্ত বর্ণনা দিন?** *[41th BCS 2021 compact it 881 (ET: N/A)]*
+## 9. Software বলতে কী বোঝেন? উদাহরণসহ System Software and Application Software -এর সংক্ষিপ্ত বর্ণনা দিন? *[41th BCS 2021 compact it 881 (ET: N/A)]*
 
 Answer: Software is the set of programs, instructions and associated data that tells the computer hardware what to do. It has no physical existence — it can be seen and used but not touched.
 
@@ -5898,7 +5898,7 @@ Answer: Software is the set of programs, instructions and associated data that t
 
    - Key relationship: application software cannot run without system software. When Excel saves a file it does not write to the disk itself; it asks the operating system, which uses the disk driver.
 
-10. **১৫. বাংলায় ই-মেইল করার সফটওয়্যারের নাম কি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
+## 10. ১৫. বাংলায় ই-মেইল করার সফটওয়্যারের নাম কি? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
    Answer: বাংলায় ই-মেইল করার জন্য আলাদা করে বিশেষ কোনো সফটওয়্যার আজ আর দরকার হয় না — তবে প্রচলিত উত্তর **Email Bangla** (emailbangla.com)।
 
@@ -5933,7 +5933,7 @@ Answer: Software is the set of programs, instructions and associated data that t
    - পরীক্ষায় নির্দিষ্ট নাম চাইলে **Email Bangla** লিখুন, সঙ্গে এক লাইনে যোগ করুন যে আজ **অভ্র + যেকোনো ইউনিকোড-সমর্থিত মেইল সেবা** দিয়েই বাংলায় মেইল করা যায়।
    - **অভ্র বিনামূল্যে ও মুক্ত সোর্স**, আর **বিজয় বাণিজ্যিক** — এই পার্থক্যটিও প্রায়ই জিজ্ঞেস করা হয়।
 
-11. **Graphics Design এর চারটি Software এর নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+## 11. Graphics Design এর চারটি Software এর নাম লিখ। *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
    Answer: গ্রাফিক্স ডিজাইনের চারটি সফটওয়্যার:
 
@@ -5977,7 +5977,7 @@ Answer: Software is the set of programs, instructions and associated data that t
    - **লোগো সব সময় ভেক্টরে বানাতে হয়** — এটিই গ্রাফিক্স ডিজাইনের সবচেয়ে মৌলিক নিয়ম, এবং পরীক্ষায় সবচেয়ে বেশি জিজ্ঞাসিত।
    - প্রিন্টের জন্য **CMYK** রঙ ব্যবস্থা আর পর্দার জন্য **RGB** — এটিও মনে রাখার মতো।
 
-12. **Fill in the blank: (i) Run command to MS word open করবেন কিভাবে _____? (ii) MS Word, Excel, Spreadsheet Macro ব্যবহার করা হয় _____ সুবিধার জন্য। (iii) Spreadsheet এর একেকটা ঘরকে _____ বলে? (iv) Storage device এর মূল folder এর নাম _____? (v) Database এর data file গুলোর তালিকাকে _____ বলা হয়?** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
+## 12. Fill in the blank: (i) Run command to MS word open করবেন কিভাবে _____? (ii) MS Word, Excel, Spreadsheet Macro ব্যবহার করা হয় _____ সুবিধার জন্য। (iii) Spreadsheet এর একেকটা ঘরকে _____ বলে? (iv) Storage device এর মূল folder এর নাম _____? (v) Database এর data file গুলোর তালিকাকে _____ বলা হয়? *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
 Answer:
 
@@ -5996,7 +5996,7 @@ Answer:
     - (iv) The root folder is the topmost directory of a storage device, written as `C:\` in Windows and `/` in Linux. Every other folder lies inside it.
     - (v) The data dictionary stores metadata — the definitions of tables, columns, data types, indexes, constraints and users. It is the database's description of itself.
 
-13. **What is DSS? Write the difference between MIS and DSS.** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: RUET)]*
+## 13. What is DSS? Write the difference between MIS and DSS. *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: RUET)]*
 
 Answer: DSS (Decision Support System) is a computer-based information system that helps managers make SEMI-STRUCTURED and UNSTRUCTURED decisions by providing analytical models, simulation and what-if analysis on both internal and external data.
 
@@ -6021,7 +6021,7 @@ Answer: DSS (Decision Support System) is a computer-based information system tha
 
     - Relationship: a DSS often consumes the data produced by the MIS, which in turn is built on TPS transaction data.
 
-14. **Compare between TPS and DSS.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1165-1166 (ET: N/A)]*
+## 14. Compare between TPS and DSS. *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1165-1166 (ET: N/A)]*
 
 Answer:
 
@@ -6043,7 +6043,7 @@ Answer:
     - That data flows upward: TPS → MIS → DSS → ESS.
     - A DSS cannot work without the transaction data a TPS collects. The layers serve different management levels, from operational at the bottom to strategic at the top.
 
-15. **Differentiate between system software and application software.** *[Multiple Ministry Assistant Programmer 2017 compact it 1228-1229 (ET: N/A)]*
+## 15. Differentiate between system software and application software. *[Multiple Ministry Assistant Programmer 2017 compact it 1228-1229 (ET: N/A)]*
 
 Answer:
 
@@ -6066,7 +6066,7 @@ Answer:
 
    *A simple test: **can the machine start without it?** The operating system is system software because nothing runs without it; MS Word is application software because the computer is perfectly usable without it. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-16. **Define system software and application software with three examples of each.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1263 (ET: N/A)]*
+## 16. Define system software and application software with three examples of each. *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1263 (ET: N/A)]*
 
    Answer:
 
@@ -6119,7 +6119,7 @@ Answer:
    - The clearest one-line test: **can the computer run without it?** Without an operating system the machine is useless, so an OS is system software. Without Microsoft Word the machine still works fine, so Word is application software.
    - A **compiler** is system software, not application software — a point examiners like to test, because programmers use it directly like an application.
 
-17. **b) What are the main differences between software and hardware? Discuss with examples.** *[Ministry of Finance Programmer 2013 compact it 1271 (ET: N/A)]*
+## 17. b) What are the main differences between software and hardware? Discuss with examples. *[Ministry of Finance Programmer 2013 compact it 1271 (ET: N/A)]*
 
 Answer:
 
@@ -6149,9 +6149,9 @@ Answer:
 
    ***Hardware** is the physical part you can touch; it wears out and is replaced. **Software** is the set of instructions that tells the hardware what to do; it does not wear out but becomes obsolete, and is upgraded rather than replaced. Neither is useful alone — hardware without software is inert, software without hardware cannot run. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-## Data Center Infrastructure & Power Management (10)
+# Data Center Infrastructure & Power Management (10)
 
-1. **To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 305 (ET: BIBM)]*
+## 1. To maintain a data center cooling system sometimes where you need a DC generator. Which type of generator do you prefer based on fuel type generator type, cost, energy, and budget? *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 305 (ET: BIBM)]*
 
 Answer: For a data centre cooling load, a diesel standby generator is the standard and preferred choice.
 
@@ -6179,7 +6179,7 @@ Answer: For a data centre cooling load, a diesel standby generator is the standa
 
    - Note on the wording: the generator supplies AC to the building, and the UPS/rectifier converts it to DC where DC is needed. A pure DC generator is used only in specialised DC-powered telecom plants.
 
-2. **Describe the most important factors of data center for banking organization.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 557 (ET: BIBM)]*
+## 2. Describe the most important factors of data center for banking organization. *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 557 (ET: BIBM)]*
 
 Answer: A banking data centre carries different priorities from a general one, because downtime and data loss both have legal and financial consequences.
 
@@ -6216,7 +6216,7 @@ Answer: A banking data centre carries different priorities from a general one, b
    (i) Scalability and data sovereignty
    - Room to grow as branches and digital transactions increase, and compliance with rules requiring customer data to remain inside the country.
 
-3. **What are the challenges in optimizing energy efficiency of data centers? Explain!** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 442 (ET: BIBM)]*
+## 3. What are the challenges in optimizing energy efficiency of data centers? Explain! *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 442 (ET: BIBM)]*
 
 Answer: Energy efficiency is measured by PUE (Power Usage Effectiveness) = Total facility power ÷ IT equipment power. A PUE of 1.0 is perfect; a typical older data centre sits at 1.8-2.0, meaning almost as much power goes to cooling and losses as to the servers themselves.
 
@@ -6235,7 +6235,7 @@ Answer: Energy efficiency is measured by PUE (Power Usage Effectiveness) = Total
    Practical measures that work
    - Hot-aisle/cold-aisle containment and blanking panels, raising the supply air temperature within ASHRAE limits, virtualization and consolidation to raise server utilisation, decommissioning "zombie" servers, variable-speed fans and pumps, high-efficiency modular UPS, and DCIM-based continuous monitoring.
 
-4. **What is DCIM in a data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 745 (ET: N/A)]*
+## 4. What is DCIM in a data center? *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 745 (ET: N/A)]*
 
 Answer: DCIM (Data Center Infrastructure Management) is software that monitors, measures and manages the physical infrastructure of a data centre — power, cooling, space and assets — and links it with the IT equipment running on top.
 
@@ -6258,7 +6258,7 @@ Answer: DCIM (Data Center Infrastructure Management) is software that monitors, 
 
    - Common products: Schneider EcoStruxure IT, Sunbird dcTrack, Nlyte, Cormant-CS, and the open-source NetBox for asset and IP management.
 
-5. **What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 750 (ET: N/A)]*
+## 5. What do you mean by TIERing data center? Difference between data center TIER standards with illustrative figures. *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 750 (ET: N/A)]*
 
 Answer: Data centre tiering is the classification system defined by the Uptime Institute, rating a facility from Tier I to Tier IV according to the redundancy of its power and cooling infrastructure, and therefore its guaranteed availability.
 
@@ -6306,7 +6306,7 @@ Answer: Data centre tiering is the classification system defined by the Uptime I
 
    - Bangladesh's Kaliakoir National Data Center is a Tier IV facility; most commercial bank data centres in the country target Tier III.
 
-6. **What do you mean by dynamic capacity provisioning? Why it is essential for data center?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 751 (ET: N/A)]*
+## 6. What do you mean by dynamic capacity provisioning? Why it is essential for data center? *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 751 (ET: N/A)]*
 
 Answer: Dynamic capacity provisioning means automatically adding or removing computing resources — servers, VMs, containers, storage, bandwidth — in real time as the workload rises and falls, instead of keeping a fixed amount of capacity permanently allocated.
 
@@ -6330,7 +6330,7 @@ Answer: Dynamic capacity provisioning means automatically adding or removing com
 
    - Implementations: AWS Auto Scaling, Azure VM Scale Sets, Kubernetes Horizontal Pod Autoscaler, VMware DRS.
 
-7. **What do you mean by national data center?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 677 (ET: N/A)]*
+## 7. What do you mean by national data center? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 677 (ET: N/A)]*
 
 Answer: A national data centre is a centralised, government-owned facility that hosts the data, applications and IT infrastructure of the country's public sector, providing a single secure and standardised platform for e-government services.
 
@@ -6349,7 +6349,7 @@ Answer: A national data centre is a centralised, government-owned facility that 
    Key requirements
    - Very high availability (Tier III or IV), strong physical and cyber security, disaster recovery in a separate seismic zone, scalability, and 24/7 monitoring.
 
-8. **Write down the element of data center.** *[BREB Assistant Hardware & Network Engineer 2019 compact it 1125 (ET: BREB)]*
+## 8. Write down the element of data center. *[BREB Assistant Hardware & Network Engineer 2019 compact it 1125 (ET: BREB)]*
 
 Answer: A data centre is built from four groups of elements.
 
@@ -6382,7 +6382,7 @@ Answer: A data centre is built from four groups of elements.
    (f) Redundancy and continuity
    - N+1 or 2N configurations, and a Disaster Recovery site in a different geographic zone.
 
-9. **Write down difference between Online UPS and Offline UPS.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159-1160 (ET: BUET)]*
+## 9. Write down difference between Online UPS and Offline UPS. *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159-1160 (ET: BUET)]*
 
 Answer: The difference is whether the load is ALWAYS fed through the inverter, or only after the mains fails.
 
@@ -6403,7 +6403,7 @@ Answer: The difference is whether the load is ALWAYS fed through the inverter, o
 
    - For a bank's data centre the answer is always ONLINE UPS: servers with switching power supplies can crash on even a few milliseconds of interruption, and the double-conversion design guarantees zero transfer time and full isolation from a poor-quality grid.
 
-10. **Explain the component of Data Center.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1222-1223 (ET: N/A)]*
+## 10. Explain the component of Data Center. *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1222-1223 (ET: N/A)]*
 
 Answer: A data centre has five component groups, each essential.
 
@@ -6452,9 +6452,9 @@ Answer: A data centre has five component groups, each essential.
 
     - All five must be designed together. A data centre with excellent servers but single-path power is still a Tier I facility, and its availability is set by its weakest component.
 
-## Blockchain & Emerging Technologies (8)
+# Blockchain & Emerging Technologies (8)
 
-1. **What is Blockchain technology? How it works?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 324 (ET: BIBM)]*
+## 1. What is Blockchain technology? How it works? *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 324 (ET: BIBM)]*
 
 Answer: Blockchain is a distributed, decentralised digital ledger that records transactions across many computers in such a way that a recorded entry cannot be altered retroactively without altering every block after it and gaining the agreement of the network.
 
@@ -6497,7 +6497,7 @@ Answer: Blockchain is a distributed, decentralised digital ledger that records t
 
    *Every block carries the **hash of the block before it**. Change one old record and its hash changes, which breaks the link stored in the next block, and the next — so tampering is visible instantly across every copy of the chain. Add a peer-to-peer network and a consensus rule, and no single party can rewrite history. (Diagram: GeeksforGeeks, "Blockchain Technology Introduction".)*
 
-2. **A distributive ledger in a peer-to-peer network is called?** *[BCC Assistant Programmer 11.11.2023 compact it 544 (ET: N/A)]*
+## 2. A distributive ledger in a peer-to-peer network is called? *[BCC Assistant Programmer 11.11.2023 compact it 544 (ET: N/A)]*
 
    Answer: A distributed ledger in a peer-to-peer network is called a **Blockchain**.
 
@@ -6551,7 +6551,7 @@ Answer: Blockchain is a distributed, decentralised digital ledger that records t
 
    *The answer is **blockchain**. The phrase "distributed ledger in a peer-to-peer network" is almost its definition — every node keeps the same ledger, and no node owns it. (Diagram: GeeksforGeeks, "Blockchain Technology Introduction".)*
 
-3. **What is Blockchain? How does work it? Mention 5 top benefits of blockchain. Write down the difference between Traditional banking and Digital banking.** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 513 (ET: MIST)]*
+## 3. What is Blockchain? How does work it? Mention 5 top benefits of blockchain. Write down the difference between Traditional banking and Digital banking. *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 513 (ET: MIST)]*
 
 Answer:
 
@@ -6588,7 +6588,7 @@ Answer:
 
    *Benefits worth listing: **transparency**, **immutability**, **no central intermediary**, **traceability** and **faster settlement**. Costs worth admitting: energy use under proof-of-work, limited throughput, and the irreversibility of a mistaken transaction. (Diagram: GeeksforGeeks, "Blockchain Technology Introduction".)*
 
-4. **Write about Blockchain.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 506 (ET: N/A)]*
+## 4. Write about Blockchain. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 506 (ET: N/A)]*
 
 Answer: Blockchain is a distributed, decentralised and immutable digital ledger that records transactions across a network of computers, where each record is cryptographically linked to the one before it.
 
@@ -6617,7 +6617,7 @@ Answer: Blockchain is a distributed, decentralised and immutable digital ledger 
    - Advantages: tamper resistance, transparency, no intermediary needed, full audit trail, reduced fraud.
    - Limitations: low transaction throughput compared with centralised systems, high energy use in PoW, complex regulation, irreversible mistakes, and the difficulty of correcting genuine errors.
 
-5. **What is blockchain technology? Why it is more secure( Such type)** *[NPCBL Executive Trainee (Software) 26.05.2023 compact it 500 (ET: IBA)]*
+## 5. What is blockchain technology? Why it is more secure( Such type) *[NPCBL Executive Trainee (Software) 26.05.2023 compact it 500 (ET: IBA)]*
 
 Answer: Blockchain is a distributed ledger shared across a peer-to-peer network, in which transactions are grouped into cryptographically linked blocks that no single party can alter alone.
 
@@ -6641,7 +6641,7 @@ Answer: Blockchain is a distributed ledger shared across a peer-to-peer network,
 
    *Three things make it secure together: **hash linking** (any edit is detectable), **distribution** (thousands of identical copies, so there is nothing single to attack), and **consensus** (a change is accepted only if the majority agrees). Remove any one and the security collapses. (Diagram: GeeksforGeeks, "Blockchain Technology Introduction".)*
 
-6. **(a) Write short note on (i) Blockchain technology (ii) Cloud Computing** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
+## 6. (a) Write short note on (i) Blockchain technology (ii) Cloud Computing *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 691 (ET: N/A)]*
 
 Answer:
 
@@ -6670,7 +6670,7 @@ Answer:
 
    ***Cloud computing** — computing delivered as a metered service over the internet, in three layers: **IaaS** (you get the machines), **PaaS** (you get the platform), **SaaS** (you get the finished application). (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-7. **Write short notes on the following: (a) Digital Signature (b) Cloud Computing (c) Block Chain (d) TOT** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 696 (ET: N/A)]*
+## 7. Write short notes on the following: (a) Digital Signature (b) Cloud Computing (c) Block Chain (d) TOT *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 696 (ET: N/A)]*
 
 Answer:
 
@@ -6706,7 +6706,7 @@ Answer:
 
    ***Cloud computing** — on-demand, pay-as-you-go computing resources over the internet, with IaaS, PaaS and SaaS as the three service levels. (Diagram: GeeksforGeeks, "Cloud Service Models".)*
 
-8. **Write short note on the folloing topics** *[BPSC Assistant Programmer (ICT) 2019 compact it 1144-1145 (ET: N/A)]*
+## 8. Write short note on the folloing topics *[BPSC Assistant Programmer (ICT) 2019 compact it 1144-1145 (ET: N/A)]*
    i) AI
    ii) IoT
    iii) Big data
@@ -6739,9 +6739,9 @@ Answer:
    - Applications: manufacturing, warehouse automation, surgery, agriculture, defence, space exploration, and hazardous environment work.
    - It increasingly overlaps with AI: an AI-driven robot learns from experience instead of only following a fixed program.
 
-## Server Hardware & Enterprise Systems (5)
+# Server Hardware & Enterprise Systems (5)
 
-1. **What should be checked before buying servers?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 318 (ET: N/A)]*
+## 1. What should be checked before buying servers? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 318 (ET: N/A)]*
 
 Answer: Server purchase decisions should start from the WORKLOAD, then match hardware to it.
 
@@ -6783,7 +6783,7 @@ Answer: Server purchase decisions should start from the WORKLOAD, then match har
    (j) Total cost of ownership
    - Purchase price plus power, cooling, licences, support contract and expected lifetime — not the sticker price alone.
 
-2. **What are the key hardware components that make up a typical server, and how do they contribute to its overall performance and functionality?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 537 (ET: MIST)]*
+## 2. What are the key hardware components that make up a typical server, and how do they contribute to its overall performance and functionality? *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 537 (ET: MIST)]*
 
 Answer:
 
@@ -6803,7 +6803,7 @@ Answer:
 
    - How they interact: the slowest component sets the ceiling. A 64-core CPU starved of RAM, or an NVMe array behind a 1 GbE NIC, wastes the money spent on the fast part. Balanced sizing against the actual workload matters more than maximising any single specification.
 
-3. **Discuss server maintenance best practices, including routine tasks like cleaning, monitoring, and applying security patches. How do these practices contribute to server longevity and performance?** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 540 (ET: MIST)]*
+## 3. Discuss server maintenance best practices, including routine tasks like cleaning, monitoring, and applying security patches. How do these practices contribute to server longevity and performance? *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 540 (ET: MIST)]*
 
 Answer:
 
@@ -6842,7 +6842,7 @@ Answer:
    - Security — patching closes the vulnerabilities that attackers actually use.
    - Recoverability — tested backups turn a disaster into an inconvenience.
 
-4. **Scenario based descriptive question for server related problem ( How do you handle those problem for your company )** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
+## 4. Scenario based descriptive question for server related problem ( How do you handle those problem for your company ) *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
 
 Answer: A structured incident-handling approach should be described, since the exact scenario varies.
 
@@ -6873,7 +6873,7 @@ Answer: A structured incident-handling approach should be described, since the e
 
    - Governing principle in a bank: restore service first, preserve evidence, then fix the root cause — and follow the documented escalation matrix throughout.
 
-5. **Difference between SAS and SATA. Which one is best server?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 565 (ET: N/A)]*
+## 5. Difference between SAS and SATA. Which one is best server? *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 565 (ET: N/A)]*
 
 Answer:
 
@@ -6900,9 +6900,9 @@ Answer:
    - Many enterprises now use a tiered mix: NVMe SSD for the hottest database data (hundreds of thousands of IOPS), SAS for general production workloads, and SATA / nearline SAS for archive.
    - For a bank's core banking database, SAS SSD or NVMe is the correct specification; SATA is acceptable only for backup storage.
 
-## Quantum Computing & Emerging Technologies (3)
+# Quantum Computing & Emerging Technologies (3)
 
-1. **কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+## 1. কোয়ান্টাম কম্পিউটিং কি? এর গুরুত্ব এবং অসুবিধাগুলো কি কি? সংক্ষেপে আলোচনা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: Quantum computing uses the principles of quantum mechanics to process information. Instead of the classical bit, which is either 0 or 1, it uses the qubit, which can be 0, 1, or both at the same time.
 
@@ -6930,7 +6930,7 @@ Answer: Quantum computing uses the principles of quantum mechanics to process in
 
    - Current status: machines exist from IBM, Google, IonQ and others with hundreds to a few thousand physical qubits, but they are noisy and experimental. Practical, fault-tolerant quantum computing is still years away.
 
-2. **What is the name of molecular scale computer?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
+## 2. What is the name of molecular scale computer? *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1462 (ET: N/A)]*
 
 Answer: A molecular-scale computer is called a Molecular Computer, also known as a DNA computer or biocomputer.
 
@@ -6944,7 +6944,7 @@ Answer: A molecular-scale computer is called a Molecular Computer, also known as
    - Molecular electronics — using single molecules as switches and wires.
    - Optical computer — uses photons instead of electrons.
 
-3. **Virtual Reality বলতে কি বুঝায় ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
+## 3. Virtual Reality বলতে কি বুঝায় ব্যাখ্যা করুন। *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
 Answer: Virtual Reality (VR) is a computer-generated simulation of a three-dimensional environment that a user can explore and interact with as if it were real, usually through a head-mounted display that replaces the view of the physical world entirely.
 
@@ -6973,9 +6973,9 @@ Answer: Virtual Reality (VR) is a computer-generated simulation of a three-dimen
 
    - Limitations: expensive hardware, motion sickness, limited content, physical space requirement, and eye strain during long sessions.
 
-## Digital Banking & Financial Inclusion (2)
+# Digital Banking & Financial Inclusion (2)
 
-1. **What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?** *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 554 (ET: BIBM)]*
+## 1. What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion? *[Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023 compact it 554 (ET: BIBM)]*
 
 Answer:
 
@@ -7006,7 +7006,7 @@ Answer:
    Barriers that remain
    - Smartphone/internet cost, digital and financial literacy, weak rural coverage, agent trust/fraud, and the gender gap in phone ownership.
 
-2. **(a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 486 (ET: N/A)]*
+## 2. (a) Define Electronic Payment System (EPS) with necessary diagram. Name 5 types of EPS. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 486 (ET: N/A)]*
 
 Answer: An Electronic Payment System (EPS) is a system that allows money to be transferred from a payer to a payee electronically over a network, without exchanging physical cash or cheques.
 
@@ -7074,9 +7074,9 @@ Answer: An Electronic Payment System (EPS) is a system that allows money to be t
 
    *Every electronic payment system rests on this: the payer's instruction is **signed**, so the bank can prove who sent it, that nothing was altered in transit, and that the sender cannot later deny it. Five common types: card payment, internet banking, mobile financial services, e-wallet and QR-code payment. (Diagram: GeeksforGeeks, "Digital Signature".)*
 
-## User Interfaces (CLI vs GUI) (1)
+# User Interfaces (CLI vs GUI) (1)
 
-1. **What is CLI?** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*
+## 1. What is CLI? *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1358 (ET: BUET)]*
 
 Answer: CLI (Command Line Interface) is a text-based user interface in which the user types commands at a prompt and the system responds with text output. There are no windows, icons or menus.
 

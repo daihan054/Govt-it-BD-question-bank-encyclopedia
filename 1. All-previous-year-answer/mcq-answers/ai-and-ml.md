@@ -7,9 +7,9 @@
 
 ---
 
-## Machine Learning & AI Concepts (58)
+# Machine Learning & AI Concepts (58)
 
-1. **Which metric is the harmonic mean of precision and recall?** *[Assistant Maintenance Engineer 28-11-2026]*  
+## 1. Which metric is the harmonic mean of precision and recall? *[Assistant Maintenance Engineer 28-11-2026]*
    A) ROC  
    B) AUC  
    C) F1-score  
@@ -52,7 +52,7 @@
 
    </details>
 
-2. **Which model architecture is the foundation of modern large language models?** *[Assistant Maintenance Engineer 28-11-2026]*  
+## 2. Which model architecture is the foundation of modern large language models? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Decision Tree  
    B) CNN  
    C) Transformer  
@@ -90,7 +90,7 @@
 
    </details>
 
-3. **Which decoding parameter generally controls the randomness of LLM output?** *[Assistant Maintenance Engineer 28-11-2026]*  
+## 3. Which decoding parameter generally controls the randomness of LLM output? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Epoch  
    B) Batch size  
    C) Temperature  
@@ -130,7 +130,7 @@
 
    </details>
 
-4. **What is a major security risk when using LLMs with external tools?** *[Assistant Maintenance Engineer 28-11-2026]*  
+## 4. What is a major security risk when using LLMs with external tools? *[Assistant Maintenance Engineer 28-11-2026]*
    A) Data normalization  
    B) Model quantization  
    C) Prompt injection  
@@ -167,7 +167,7 @@
 
    </details>
 
-5. **Supervised learning means training a model on:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+## 5. Supervised learning means training a model on: *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*
    (a) Unlabelled data to find clusters  
    (b) Rewards only, with no examples  
    (c) Labelled input-output examples  
@@ -206,7 +206,7 @@
 
    </details>
 
-6. **In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+## 6. In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the: *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*
    (a) MCP server  
    (b) Vector database  
    (c) Tokenizer  
@@ -246,7 +246,7 @@
 
    </details>
 
-7. **The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+## 7. The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is: *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*
    (a) 8/9  
    (b) 2/3  
    (c) 1/3  
@@ -293,7 +293,7 @@
 
    </details>
 
-8. **In an LLM, a token is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+## 8. In an LLM, a token is: *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*
    (a) A password for API access  
    (b) A unit of text the model processes  
    (c) A neural network layer  
@@ -327,7 +327,7 @@
 
    </details>
 
-9. **ChatGPT-এর তৈরീകারক প্রতিষ্ঠান কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 9. ChatGPT-এর তৈরീകারক প্রতিষ্ঠান কোনটি? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Google  
     খ) Microsoft  
     গ) Open AI  
@@ -366,7 +366,7 @@
 
    </details>
 
-10. **If a machine learning model shows 56% and 48% training and test accuracies respectively, it has:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 10. If a machine learning model shows 56% and 48% training and test accuracies respectively, it has: *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Low bias and low variance  
     খ) High bias and high variance  
     গ) Low bias and high variance  
@@ -405,7 +405,7 @@
 
    </details>
 
-11. **Which one is an example of ensemble machine learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 11. Which one is an example of ensemble machine learning model? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Ada Boost  
     খ) SVM  
     গ) Linear Regression  
@@ -444,7 +444,7 @@
 
    </details>
 
-12. **Which one is an example of deep-learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 12. Which one is an example of deep-learning model? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) SVM  
     খ) Naive Bayes  
     গ) Linear Regression  
@@ -488,7 +488,7 @@
 
    </details>
 
-13. **Which one is a hyperparameter of linear regression?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 13. Which one is a hyperparameter of linear regression? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Learning rate  
     খ) Alpha(\alpha)  
     গ) Number of neighbors  
@@ -528,7 +528,7 @@
 
    </details>
 
-14. **Which one is an unsupervised learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 14. Which one is an unsupervised learning model? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) SVM  
     খ) KNN  
     গ) Linear Regression  
@@ -574,7 +574,7 @@
 
    </details>
 
-15. **Which one is a dummy classifier?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 15. Which one is a dummy classifier? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Linear Regression  
     খ) KNN  
     গ) SVM  
@@ -609,7 +609,7 @@
 
    </details>
 
-16. **Which of the following is a type of artificial intelligence agent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795], [nipu bhai mcq 692], [nipu bhai mcq 698]*  
+## 16. Which of the following is a type of artificial intelligence agent? *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795], [nipu bhai mcq 692], [nipu bhai mcq 698]*
    (a) Learning AI Agent  
    (b) Simple Reflex AI Agent  
    (c) Goal-Based AI Agent  
@@ -647,7 +647,7 @@
 
    </details>
 
-17. **What is the form of Fuzzy logic?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [nipu bhai mcq 703]*  
+## 17. What is the form of Fuzzy logic? *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [nipu bhai mcq 703]*
    (a) Two-valued logic  
    (b) Crisp set logic  
    (c) Many-valued logic  
@@ -685,7 +685,7 @@
 
    </details>
 
-18. **Which algorithm is commonly used for classification?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+## 18. Which algorithm is commonly used for classification? *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*
    (a) K-means  
    (b) Decision tree  
    (c) PCA  
@@ -722,7 +722,7 @@
 
    </details>
 
-19. **Which authorization framework is most commonly used in the hidden layers of decentralized networks?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+## 19. Which authorization framework is most commonly used in the hidden layers of decentralized networks? *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*
    (a) Sigmoid  
    (b) Tech  
    (c) ReLU  
@@ -766,7 +766,7 @@
 
    </details>
 
-20. **Which Algorithm used in Artificial neural network?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+## 20. Which Algorithm used in Artificial neural network? *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*
    (a) Dijkstra Algorithm  
    (b) Backpropagation Algorithm  
    (c) Kruskal Algorithm  
@@ -812,7 +812,7 @@
 
    </details>
 
-21. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+## 21. What is the Purpose of a Neural Network in AI? *[Senior Officer (IT) 2026 nipu bhai mcq 688], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*
    (a) To store files permanently in a computer  
    (b) To enable machines to learn patterns and make decisions from data  
    (c) To increase the speed of computer hardware  
@@ -849,7 +849,7 @@
 
    </details>
 
-22. **What is AI Development?** *[Senior Officer (IT) 2026 nipu bhai mcq 688], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+## 22. What is AI Development? *[Senior Officer (IT) 2026 nipu bhai mcq 688], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*
    (a) The process of creating systems that can perform tasks requiring human intelligence  
    (b) The process of repairing computer hardware  
    (c) The process of designing only computer networks  
@@ -890,7 +890,7 @@
 
    </details>
 
-23. **Which neural network architecture is the foundation of most modern LLMs?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
+## 23. Which neural network architecture is the foundation of most modern LLMs? *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*
    (a) Bayesian Network  
    (b) Convolutional Neural Network (CNN):  
    (c) Transformer  
@@ -930,7 +930,7 @@
 
    </details>
 
-24. **In machine learning, which of the following best describes supervised learning?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
+## 24. In machine learning, which of the following best describes supervised learning? *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*
    (a) Finds patterns in unlabeled data  
    (b) Evaluates possible actions to find the best one  
    (c) Learns from labeled data to predict answers for new inputs  
@@ -971,7 +971,7 @@
 
    </details>
 
-25. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 218]*  
+## 25. The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?] *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 218]*
    (a) Expands all nodes  
    (b) Requires heuristic functions  
    (c) Can get stuck in local optima  
@@ -1009,7 +1009,7 @@
 
    </details>
 
-26. **The main challenges of NLP is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+## 26. The main challenges of NLP is: *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*
    (a) ambiguity of sentences  
    (b) parts of speech tagging  
    (c) syntactic analysis od bluoria.  
@@ -1047,7 +1047,7 @@
 
    </details>
 
-27. **In NLP, which one is used to convert words into numerical vectors that capture semantic meaning?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+## 27. In NLP, which one is used to convert words into numerical vectors that capture semantic meaning? *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*
    (a) Tokenization  
    (b) Word embeddings  
    (c) Stemming  
@@ -1089,7 +1089,7 @@
 
    </details>
 
-28. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+## 28. The main drawback of hill climbing search is: *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*
    (a) high memory requirement  
    (b) Can get stuck in local optima  
    (c) expands all nodes  
@@ -1132,7 +1132,7 @@
 
    </details>
 
-29. **____ algorithm requires policy.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
+## 29. ____ algorithm requires policy. *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*
    (a) Supervised learning  
    (b) Fuzzy logic  
    (c) Deep learning  
@@ -1178,7 +1178,7 @@
 
    </details>
 
-30. **____ algorithm is best for time-series date.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+## 30. ____ algorithm is best for time-series date. *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*
    (a) CNN  
    (b) RNN  
    (c) DNN  
@@ -1221,7 +1221,7 @@
 
    </details>
 
-31. **Which one below is not an Al technique?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+## 31. Which one below is not an Al technique? *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*
    (a) Gradient descent  
    (b) Genetic algorithm  
    (c) Deep learning  
@@ -1261,7 +1261,7 @@
 
    </details>
 
-32. **____ is not used as a performance metric for a regression model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+## 32. ____ is not used as a performance metric for a regression model. *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*
    (a) R2  
    (b) RMSE  
    (c) Recall  
@@ -1296,7 +1296,7 @@
 
    </details>
 
-33. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
+## 33. Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming? *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*
    (a) Unsupervised learning  
    (b) Reinforced learning  
    (c) Supervised learning  
@@ -1327,7 +1327,7 @@
 
    </details>
 
-34. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
+## 34. What is the process of reducing the dimensionality of data while maintaining itsessential characteristics- *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*
    (a) Gradient Boosting oldeara  
    (b) k-means clustering  
    (c) Principal component Analysis  
@@ -1356,7 +1356,7 @@
 
    </details>
 
-35. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
+## 35. What does the term 'hyperparameter' refer in AI? *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*
    (a) Parameter learned by the model during training  
    (b) Parameter that define the structure of the model  
    (c) Parameter used to make prediction  
@@ -1393,7 +1393,7 @@
 
    </details>
 
-36. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
+## 36. What is the main goal of reinforcement learning? *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*
    (a) To classify data into categories  
    (b) To optimize a system for maximum efficiency  
    (c) To make prediction based on historical data  
@@ -1430,7 +1430,7 @@
 
    </details>
 
-37. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
+## 37. What does cross-validation mean in AI? *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*
    (a) The process of validating the results of a neural network  
    (b) The process of training a model on multiple datasets  
    (c) The process of splitting data into training and testing sets  
@@ -1462,7 +1462,7 @@
 
    </details>
 
-38. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
+## 38. GPT stands for- *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*
    (a) General Pre-trained Transformer.  
    (b) Generative Program Technology.  
    (c) Generative Process Technology.  
@@ -1501,7 +1501,7 @@
 
    </details>
 
-39. **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+## 39. What s the axon of neural network do? *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*
    **Ans:** The function of the axon to transmit information to different neurons.
 
    <details>
@@ -1534,7 +1534,7 @@
 
    </details>
 
-40. **What does the axon of a neural network (neuron) do?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+## 40. What does the axon of a neural network (neuron) do? *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -1559,7 +1559,7 @@
 
    </details>
 
-41. **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+## 41. What is ChatGPT? *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
    Chatboot
 
    <details>
@@ -1592,7 +1592,7 @@
 
    </details>
 
-42. **Which language uses in AI?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+## 42. Which language uses in AI? *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*
    (a) Prolog  
    (b) Python  
    (c) Java  
@@ -1622,7 +1622,7 @@
 
    </details>
 
-43. **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+## 43. What is Artificial Intelligence? *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*
     (ক) Making a machine intelligent  
     (খ) Putting your intelligence into computer  
     (গ) Programming with you own intelligence  
@@ -1651,7 +1651,7 @@
 
    </details>
 
-44. **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+## 44. Which of the following neural networks uses supervised learning? *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*
     (a) Multilayer perceptron  
     (b) Self organizing feature map  
     (c) Hopfield network  
@@ -1686,7 +1686,7 @@
 
    </details>
 
-45. **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+## 45. K nearest neighbor algorithm is part of: *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*
     a) Clustering algorithm  
     b) classification algorithm  
     c) association algorithm  
@@ -1726,7 +1726,7 @@
 
    </details>
 
-46. **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+## 46. If the class levels of training data set are unknown in machine learning, then it is called: *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*
     a) classification  
     b) clustering  
     c) association  
@@ -1754,7 +1754,7 @@
 
    </details>
 
-47. **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
+## 47. Hill climbing search এর প্রধান সমস্যা কোনটি? *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*
     A) Local Maxima  
     B) Infinite loop  
     C) No Solution  
@@ -1792,7 +1792,7 @@
 
    </details>
 
-48. **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+## 48. Which one is not part of learning phase of machine learning? *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*
     A) Collect data  
     B) Training data  
     C) Algorithm  
@@ -1825,7 +1825,7 @@
 
    </details>
 
-49. **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+## 49. Market basket analysis is part of: *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*
     A) Classification  
     B) Regression  
     C) Clustering  
@@ -1858,7 +1858,7 @@
 
    </details>
 
-50. **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+## 50. Which programming language is used extensively for Artificial Intelligence (AI)? *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*
     A) C  
     B) Java  
     C) J2EE  
@@ -1896,7 +1896,7 @@
 
    </details>
 
-51. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+## 51. Hill climbing search is a? *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*
    (a) Local Maxima  
    (b) Infinite loop  
    (c) Demand Priority  
@@ -1925,7 +1925,7 @@
 
    </details>
 
-52. **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+## 52. নিচের কোনটি Genetic algorithm এর একটি operator? *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*
     A) Mutation  
     B) Population  
     C) Gene  
@@ -1966,7 +1966,7 @@
 
    </details>
 
-53. **Explain the concepts of:** *[Senior Officer (IT) 17.10.2015 bitbox it book 222-223]*  
+## 53. Explain the concepts of: *[Senior Officer (IT) 17.10.2015 bitbox it book 222-223]*
    a. Reinforcement Learning (RL)  
    b. Deep Learning (DL)  
    c. Federated Learning (FL) Differentiate them in terms of learning method, data usage, and provide one real-world example for each.
@@ -2004,7 +2004,7 @@
 
    </details>
 
-54. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+## 54. In machine learning, supervised learning means: *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 841]*
    (a) Training with unlabeled data  
    (b) No training is required  
    (c) Training with labeled data  
@@ -2034,7 +2034,7 @@
 
    </details>
 
-55. **Which one is a supervised learning algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 839], [49th Special BCS nipu bhai mcq 688]*  
+## 55. Which one is a supervised learning algorithm? *[49th Special BCS (Computer Science) nipu bhai mcq 839], [49th Special BCS nipu bhai mcq 688]*
    (a) K-means  
    (b) Decision tree  
    (c) Apriori  
@@ -2069,7 +2069,7 @@
 
    </details>
 
-56. **______ method is a first order optimization method** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+## 56. ______ method is a first order optimization method *[49th Special BCS (Computer Science) nipu bhai mcq 828]*
    (a) Newton  
    (b) Quasi-Newton  
    (c) Gradient descent  
@@ -2103,7 +2103,7 @@
 
    </details>
 
-57. **Alpha-Beta pruning can:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+## 57. Alpha-Beta pruning can: *[49th Special BCS (Computer Science) nipu bhai mcq 845]*
    (a) change the final minimax result  
    (b) Only reduces the number of nodes evaluated  
    (c) increase the depth of the tree
@@ -2139,7 +2139,7 @@
 
    </details>
 
-58. **A\\* search algorithm is:** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+## 58. A\\* search algorithm is: *[49th Special BCS (Computer Science) nipu bhai mcq 841]*
    (a) only complete but not optimal  
    (b) only optimal but not complete  
    (c) complete and optimal if the heuristic is admissible  

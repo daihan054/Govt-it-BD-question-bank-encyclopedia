@@ -10,9 +10,9 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
 ---
 
-## Compiler Design (74)
+# Compiler Design (74)
 
-1. **Abstract syntax tree is an input to which phase of compiler?** *[nipu bhai mcq 127]*  
+## 1. Abstract syntax tree is an input to which phase of compiler? *[nipu bhai mcq 127]*
    (a) Lexical Analysis  
    (b) Syntax Analysis  
    (c) Semantic Analysis  
@@ -55,7 +55,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-2. **Which compiler phase converts source code into tokens?** *[nipu bhai mcq clouditorg exam]*  
+## 2. Which compiler phase converts source code into tokens? *[nipu bhai mcq clouditorg exam]*
    (a) Semantic analysis  
    (b) Code generation  
    (c) Lexical analysis  
@@ -88,7 +88,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-3. **The output of the syntax analysis phase is:** *[nipu bhai mcq clouditorg exam]*  
+## 3. The output of the syntax analysis phase is: *[nipu bhai mcq clouditorg exam]*
    (a) Symbol table only  
    (b) Parse tree  
    (c) Machine code  
@@ -120,7 +120,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-4. **A missing semicolon in a C program is detected during:** *[nipu bhai mcq clouditorg exam]*  
+## 4. A missing semicolon in a C program is detected during: *[nipu bhai mcq clouditorg exam]*
    (a) Code optimization  
    (b) Syntax analysis  
    (c) Linking  
@@ -157,7 +157,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-5. **How many tokens are contained in the following FORRTAN statement:** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
+## 5. How many tokens are contained in the following FORRTAN statement: *[nipu bhai mcq 615], [nipu bhai mcq 627]*
    IF(NUMB EQ MAX) GOTO 500
 
    (a) 8  
@@ -198,7 +198,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-6. **Lexical analysis is also known as:** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
+## 6. Lexical analysis is also known as: *[nipu bhai mcq 610], [nipu bhai mcq 624]*
    (a) Parsing  
    (b) Scanning  
    (c) Syntax analysis  
@@ -233,7 +233,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-7. **The output of lexical analysis is:** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
+## 7. The output of lexical analysis is: *[nipu bhai mcq 610], [nipu bhai mcq 624]*
    (a) Intermediate code  
    (b) Tokens  
    (c) Syntax tree  
@@ -262,7 +262,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-8. **Which of the following is NOT a function of a lexical analyzer?** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
+## 8. Which of the following is NOT a function of a lexical analyzer? *[nipu bhai mcq 610], [nipu bhai mcq 624]*
    (a) Removing white spaces and comments  
    (b) Generating tokens  
    (c) Building parse tree  
@@ -297,7 +297,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-9. **In analyzing the compilation of PL/I program, the term "Machine independent optimization" is associated with** *[nipu bhai mcq 610], [nipu bhai mcq 624], [nipu bhai mcq 611]*  
+## 9. In analyzing the compilation of PL/I program, the term "Machine independent optimization" is associated with *[nipu bhai mcq 610], [nipu bhai mcq 624], [nipu bhai mcq 611]*
    (a) Recognition of basic syntactic construction through reductions.  
    (b) Recognition of basic elements and creation of uniform symbols.  
    (c) Creation of more optimal matrix  
@@ -333,7 +333,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-10. **In analyzing the compilation of PL/I program the description "resolving symbolic address (lables) and generating machine language" is associated with** *[nipu bhai mcq 611], [nipu bhai mcq 624]*  
+## 10. In analyzing the compilation of PL/I program the description "resolving symbolic address (lables) and generating machine language" is associated with *[nipu bhai mcq 611], [nipu bhai mcq 624]*
    (a) Assembly and output  
    (b) Code generation  
    (c) Storage assignment  
@@ -366,7 +366,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-11. **In analyzing the compilation of PL/I program the description "creation of more optimal matrix" is associated with** *[nipu bhai mcq 611], [nipu bhai mcq 624]*  
+## 11. In analyzing the compilation of PL/I program the description "creation of more optimal matrix" is associated with *[nipu bhai mcq 611], [nipu bhai mcq 624]*
    (a) Assembly and output  
    (b) code generation  
    (c) Syntax analysis  
@@ -404,7 +404,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-12. **Resolution is externally defined symbols is performed by** *[nipu bhai mcq 611], [nipu bhai mcq 625]*  
+## 12. Resolution is externally defined symbols is performed by *[nipu bhai mcq 611], [nipu bhai mcq 625]*
    (a) Linker  
    (b) Loader  
    (c) Compiler  
@@ -440,7 +440,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-13. **A simple two-pass assembler does which of the following in the first pass?** *[nipu bhai mcq 611], [nipu bhai mcq 625]*  
+## 13. A simple two-pass assembler does which of the following in the first pass? *[nipu bhai mcq 611], [nipu bhai mcq 625]*
    1. It allocates space for the literals.
    2. It computes the total length of the program.
    3. It builds the symbol table for the symbols and their values.
@@ -482,7 +482,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-14. **A compiler is** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
+## 14. A compiler is *[nipu bhai mcq 612], [nipu bhai mcq 625]*
    (a) A program that places programs into memory and prepares them for execution.  
    (b) A program that automates the translation of assembly language into machine language.  
    (c) Program that accepts a program written in a high level language and produces an object program.  
@@ -517,7 +517,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-15. **A programming language is to be designed to run on a machine that does not have a big memory. The language should** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
+## 15. A programming language is to be designed to run on a machine that does not have a big memory. The language should *[nipu bhai mcq 612], [nipu bhai mcq 625]*
    (a) Prefer a 2 pass compiler to a 1 pass compiler  
    (b) Prefer an interpreter to a compiler  
    (c) Not support recursion  
@@ -547,7 +547,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-16. **Pass 1** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
+## 16. Pass 1 *[nipu bhai mcq 612], [nipu bhai mcq 625]*
    (a) Assign address to all statements in the program  
    (b) Save the values assigned to all labels for use in pass 2  
    (c) Perform some processing of assemble directives  
@@ -581,7 +581,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-17. **Pass 2** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+## 17. Pass 2 *[nipu bhai mcq 613], [nipu bhai mcq 626]*
    (a) Assemble instruction and generate data  
    (b) Perform processing of assembler directions not done during passi  
    (c) Write the object program and the assembly listing  
@@ -610,7 +610,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-18. **The task of the lexical analysis phase is** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+## 18. The task of the lexical analysis phase is *[nipu bhai mcq 613], [nipu bhai mcq 626]*
    (a) To parse the source program into the basic elements or tokens of the language  
    (b) To build a literal table and an identifier table  
    (c) To build a uniform symbol table  
@@ -645,7 +645,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-19. **Which is a permanent database in the general model of compiler?** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+## 19. Which is a permanent database in the general model of compiler? *[nipu bhai mcq 613], [nipu bhai mcq 626]*
    (a) Literal table  
    (b) Identifier table  
    (c) Terminal table  
@@ -675,7 +675,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-20. **The output of lexical analyser is** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+## 20. The output of lexical analyser is *[nipu bhai mcq 613], [nipu bhai mcq 626]*
    (a) A set of regular expressions  
    (b) Syntax tree  
    (c) Set of tokens  
@@ -704,7 +704,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-21. **A compiler which allows only the modified section of the source code to be recompiled is called as** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+## 21. A compiler which allows only the modified section of the source code to be recompiled is called as *[nipu bhai mcq 613], [nipu bhai mcq 626]*
    (a) Incremental compiler  
    (b) Re-configurable compiler  
    (c) Dynamic compiler  
@@ -738,7 +738,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-22. **Which of the following system software resides in main memory always?** *[nipu bhai mcq 614], [nipu bhai mcq 626]*  
+## 22. Which of the following system software resides in main memory always? *[nipu bhai mcq 614], [nipu bhai mcq 626]*
    (a) Text editor  
    (b) Assembler  
    (c) Linker  
@@ -767,7 +767,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-23. **Pick the machine independent phase(s) of the compiler** *[nipu bhai mcq 614], [nipu bhai mcq 626]*  
+## 23. Pick the machine independent phase(s) of the compiler *[nipu bhai mcq 614], [nipu bhai mcq 626]*
    (a) Syntax analysis  
    (b) Lexical analysis  
    (c) Intermediate code generation  
@@ -805,7 +805,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-24. **Which of the following is used for grouping of characters into tokens?** *[nipu bhai mcq 614], [nipu bhai mcq 626], [nipu bhai mcq 615], [nipu bhai mcq 627]*  
+## 24. Which of the following is used for grouping of characters into tokens? *[nipu bhai mcq 614], [nipu bhai mcq 626], [nipu bhai mcq 615], [nipu bhai mcq 627]*
    (a) Parser  
    (b) Code optimization  
    (c) Code generator  
@@ -834,7 +834,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-25. **An ideal compiler should** *[nipu bhai mcq 614], [nipu bhai mcq 627]*  
+## 25. An ideal compiler should *[nipu bhai mcq 614], [nipu bhai mcq 627]*
    (a) Be small in size  
    (b) Produce object code that is smaller in size and executes faster  
    (c) Take less time for compiling  
@@ -864,7 +864,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-26. **Cross-compiler is a compiler** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
+## 26. Cross-compiler is a compiler *[nipu bhai mcq 615], [nipu bhai mcq 627]*
    (a) That generates object code for its host. machine  
    (b) Which is written in a language that is the same as the source language.  
    (c) Which is written in a language that is different from the source language.  
@@ -896,7 +896,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-27. **The output of a lexical analyzer is** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
+## 27. The output of a lexical analyzer is *[nipu bhai mcq 616], [nipu bhai mcq 628]*
    (a) Machine code  
    (b) Intermediate code  
    (c) A stream of tokens  
@@ -927,7 +927,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-28. **Which of the following strings of PASCAL language (When compiled) can definitely be said to be tokens without looking at the next input character?** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
+## 28. Which of the following strings of PASCAL language (When compiled) can definitely be said to be tokens without looking at the next input character? *[nipu bhai mcq 616], [nipu bhai mcq 628]*
    (a) =  
    (b) Case  
    (c) End  
@@ -959,7 +959,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-29. **For which of the following reasons, a compiler is preferable to an interpreter?** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
+## 29. For which of the following reasons, a compiler is preferable to an interpreter? *[nipu bhai mcq 617], [nipu bhai mcq 628]*
    (a) It can generate stand-alone programs that often take less time for execution.  
    (b) It is much helpful in the initial stages of program development.  
    (c) Debugging can be faster and easier.  
@@ -996,7 +996,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-30. **The cost of developing a compiler** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
+## 30. The cost of developing a compiler *[nipu bhai mcq 617], [nipu bhai mcq 628]*
    (a) Is proportional to the complexity of the source language.  
    (b) is proportional to the complexity of the architecture of the target machine.  
    (c) is proportional to the flexibility of the available instruction set.  
@@ -1027,7 +1027,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-31. **An optimizing compiler** *[nipu bhai mcq 617], [nipu bhai mcq 629]*  
+## 31. An optimizing compiler *[nipu bhai mcq 617], [nipu bhai mcq 629]*
    (a) Is optimized to occupy less space  
    (b) is optimized to take less time for execution  
    (c) Optimized the code  
@@ -1056,7 +1056,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-32. **In a compiler the module that checks every character of the source text is called** *[nipu bhai mcq 619], [nipu bhai mcq 630]*  
+## 32. In a compiler the module that checks every character of the source text is called *[nipu bhai mcq 619], [nipu bhai mcq 630]*
    (a) The code generator  
    (b) The code optimizer  
    (c) The lexical analyzer  
@@ -1095,7 +1095,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-33. **Type checking is normally done during** *[nipu bhai mcq 619], [nipu bhai mcq 621], [nipu bhai mcq 630], [nipu bhai mcq 632]*  
+## 33. Type checking is normally done during *[nipu bhai mcq 619], [nipu bhai mcq 621], [nipu bhai mcq 630], [nipu bhai mcq 632]*
    (a) Lexical analysis  
    (b) Syntax analysis  
    (c) Syntax directed translation  
@@ -1126,7 +1126,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-34. **The parser which works from top to bottom by constructing a parse tree is:** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
+## 34. The parser which works from top to bottom by constructing a parse tree is: *[nipu bhai mcq 620], [nipu bhai mcq 630]*
    (a) Bottom-up parser  
    (b) Top-down parser  
    (c) Shift-reduce parser  
@@ -1158,7 +1158,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-35. **Which parsing technique uses a stack and reduces input to start symbol?** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
+## 35. Which parsing technique uses a stack and reduces input to start symbol? *[nipu bhai mcq 620], [nipu bhai mcq 630]*
    (a) Top-down parsing  
    (b) Recursive descent parsing  
    (c) Bottom-up parsing  
@@ -1189,7 +1189,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-36. **Which is not true about syntax and semantic parts of a computer language** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
+## 36. Which is not true about syntax and semantic parts of a computer language *[nipu bhai mcq 620], [nipu bhai mcq 630]*
    (a) Syntax is generally checked by the programmer.  
    (b) Semantics is the responsibility of the programmer.  
    (c) Semantics is checked mechanically by a computer.  
@@ -1223,7 +1223,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-37. **Operator-precedence parsing method is a parsing method. Which of the following statement is false about it?** *[nipu bhai mcq 620], [nipu bhai mcq 631]*  
+## 37. Operator-precedence parsing method is a parsing method. Which of the following statement is false about it? *[nipu bhai mcq 620], [nipu bhai mcq 631]*
    1. It is bottom-up parsing method.
    2. It must contains e-production.
    3. It doesn't contains two adjacent nonterminal symbols.
@@ -1264,7 +1264,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-38. **If conversion from one type to another type is done automatically by the compiler then, it is called** *[nipu bhai mcq 620], [nipu bhai mcq 631]*  
+## 38. If conversion from one type to another type is done automatically by the compiler then, it is called *[nipu bhai mcq 620], [nipu bhai mcq 631]*
    (a) Implicit conversion  
    (b) Coercions  
    (c) Both (a) and (b)  
@@ -1298,7 +1298,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-39. **Which of the following statements is true?** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
+## 39. Which of the following statements is true? *[nipu bhai mcq 621], [nipu bhai mcq 631]*
    (a) SLR parser is more powerful than LALR.  
    (b) LALR parser is more powerful than Canonical LR parser.  
    (c) Canonical LR parser is more powerful than LALR parser.  
@@ -1336,7 +1336,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-40. **Aparer with the valid prefix property is and ageous because** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+## 40. Aparer with the valid prefix property is and ageous because *[nipu bhai mcq 622], [nipu bhai mcq 632]*
    (a) It detects error as soon as possible  
    (b) It detects errors as and when they occur  
    (c) It limits the amount of erroneous output next to the next phase.  
@@ -1364,7 +1364,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-41. **A shift-reduce parser carnes out the actions specified within braces immediately after reducing, with the corresponding rule of the grammar.** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+## 41. A shift-reduce parser carnes out the actions specified within braces immediately after reducing, with the corresponding rule of the grammar. *[nipu bhai mcq 622], [nipu bhai mcq 632]*
    S → xxW{print "1"}
    S → print "2"]
    W → Sz[print "3"]
@@ -1413,7 +1413,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-42. **Consider the following C fragment:** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+## 42. Consider the following C fragment: *[nipu bhai mcq 623], [nipu bhai mcq 633]*
    for (int x = 0; x<= n ;x++)
    Which type of error detected by the compiler or the above code?
 
@@ -1450,7 +1450,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-43. **Recursive decent parsing belongs to the class of** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+## 43. Recursive decent parsing belongs to the class of *[nipu bhai mcq 623], [nipu bhai mcq 633]*
    (a) Predictive parsing  
    (b) Top-down parsing  
    (d) None of the above
@@ -1479,7 +1479,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-44. **The bottom-up parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+## 44. The bottom-up parsing method is also called *[nipu bhai mcq 623], [nipu bhai mcq 633]*
    (a) Recursive descent parsing  
    (b) Shiftreduce parsing  
    (c) Predictive parsing  
@@ -1508,7 +1508,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-45. **The top-down parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+## 45. The top-down parsing method is also called *[nipu bhai mcq 623], [nipu bhai mcq 633]*
    (a) Recursive descent parsing  
    (b) Shift reduce parsing  
    (c) Operator precedence parsing  
@@ -1542,7 +1542,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-46. **The parsing technique that avoids backtracking is** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
+## 46. The parsing technique that avoids backtracking is *[nipu bhai mcq 623], [nipu bhai mcq 633]*
    (a) Top-down parsing  
    (c) Predictive parsing  
    (d) Recursive-descent parsing
@@ -1568,7 +1568,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-47. **A ________ is a string of characters which form a syntactic unit.** *[nipu bhai mcq 633]*  
+## 47. A ________ is a string of characters which form a syntactic unit. *[nipu bhai mcq 633]*
    (a) Lexeme  
    (b) Lex  
    (c) Lexeme & Lex  
@@ -1601,7 +1601,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-48. **Which parsing method constructs the parse tree from the root towards the leaves?** *[nipu bhai mcq 634]*  
+## 48. Which parsing method constructs the parse tree from the root towards the leaves? *[nipu bhai mcq 634]*
    (a) Bottom-up parsing  
    (b) Top-down parsing  
    (c) Shift-reduce parsing  
@@ -1629,7 +1629,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-49. **A computer program that converts an entire program into machine language is called a/an** *[nipu bhai mcq 716]*  
+## 49. A computer program that converts an entire program into machine language is called a/an *[nipu bhai mcq 716]*
    (a) inte[unclear]eter  
    (b) simulator  
    (c) compiler  
@@ -1662,7 +1662,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-50. **A computer program that translates one program instructions at a time into machine language is called a/an** *[nipu bhai mcq 717]*  
+## 50. A computer program that translates one program instructions at a time into machine language is called a/an *[nipu bhai mcq 717]*
    (a) interpreter  
    (b) CPU  
    (c) compiler  
@@ -1695,7 +1695,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-51. **C programs are converted into machine language with the help of ______.** *[nipu bhai mcq 719]*  
+## 51. C programs are converted into machine language with the help of ______. *[nipu bhai mcq 719]*
    (a) An Editor  
    (b) A compiler  
    (c) An operating system  
@@ -1725,7 +1725,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-52. **A lexical analyzer uses which of the following techniques to recognize tokens?** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
+## 52. A lexical analyzer uses which of the following techniques to recognize tokens? *[nipu bhai mcq 610], [nipu bhai mcq 624]*
    (a) Context-free grammar  
    (b) Deterministic finite automata (DFA)  
    (c) Pushdown automata  
@@ -1758,7 +1758,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-53. **Consider the left-recursive grammar:** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
+## 53. Consider the left-recursive grammar: *[nipu bhai mcq 616], [nipu bhai mcq 628]*
    S → Aa | b
    A → Ac | bd
    When the left recursion is removed, the grammar will become equivalent to the grammar.
@@ -1810,7 +1810,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-54. **Left factoring is the process of factoring out the common** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
+## 54. Left factoring is the process of factoring out the common *[nipu bhai mcq 620], [nipu bhai mcq 630]*
    (a) Prefixed of alternates.  
    (b) Suffixes of alternates  
    (c) Predictive parsing  
@@ -1850,7 +1850,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-55. **Which of the following derivations does a top- down parser use while parsing as input string? The input is assumed to be scanned in left to right order** *[nipu bhai mcq 620], [nipu bhai mcq 631]*  
+## 55. Which of the following derivations does a top- down parser use while parsing as input string? The input is assumed to be scanned in left to right order *[nipu bhai mcq 620], [nipu bhai mcq 631]*
    (a) Left most derivation  
    (b) Left most derivation traced out in reverse  
    (c) Right most derivation  
@@ -1890,7 +1890,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-56. **Which of the following parsers is the most powerful?** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
+## 56. Which of the following parsers is the most powerful? *[nipu bhai mcq 621], [nipu bhai mcq 631]*
    (a) Operator-precedence  
    (b) Canonical LR  
    (c) LALR  
@@ -1918,7 +1918,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-57. **Handle pruning is the technique used to obtain** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
+## 57. Handle pruning is the technique used to obtain *[nipu bhai mcq 621], [nipu bhai mcq 631]*
    (a) Canonical derivation sequence  
    (b) Canonical reduction sequence  
    (c) Both (a) and (b) above  
@@ -1953,7 +1953,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-58. **Islands for** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+## 58. Islands for *[nipu bhai mcq 622], [nipu bhai mcq 632]*
    (a) Left to right  
    (b) Left to right reduction  
    (c) Right to left  
@@ -1988,7 +1988,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-59. **Which of the following pairs is the most powerful?** *[nipu bhai mcq 633]*  
+## 59. Which of the following pairs is the most powerful? *[nipu bhai mcq 633]*
    (a) SLR, LALR  
    (b) Canonical LR ,LALR  
    (c) SLR canonical LR  
@@ -2020,7 +2020,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-60. **Which file is a sequence of bytes organized into blocks understandable by the system's linker?** *[nipu bhai mcq 578]*  
+## 60. Which file is a sequence of bytes organized into blocks understandable by the system's linker? *[nipu bhai mcq 578]*
    (a) object file  
    (b) source file  
    (c) executable file  
@@ -2051,7 +2051,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-61. **Which of the following class of statement usually produces no executable code when compiled?** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
+## 61. Which of the following class of statement usually produces no executable code when compiled? *[nipu bhai mcq 615], [nipu bhai mcq 627]*
    (a) Declaration statements  
    (b) Assignment statements  
    (c) Input and output statements  
@@ -2088,7 +2088,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-62. **A garbage is** *[nipu bhai mcq 617], [nipu bhai mcq 629]*  
+## 62. A garbage is *[nipu bhai mcq 617], [nipu bhai mcq 629]*
    (a) Unallocated storage  
    (b) Allocated storage with all access paths to it destroyed  
    (c) Allocated storage  
@@ -2125,7 +2125,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-63. **In some programming languages, an identifier is permitted to be a letter followed by any number of further letters or digits. Given that** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
+## 63. In some programming languages, an identifier is permitted to be a letter followed by any number of further letters or digits. Given that *[nipu bhai mcq 618], [nipu bhai mcq 629]*
    D = {1, 2, 3, 4, 5, 6, 7, 8, 9, 0}
    and, L = {a, A, b, B, c, C... z, Z}
    Which of the following expressions below defines an identifier?
@@ -2167,7 +2167,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-64. **Consider the following statements:** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
+## 64. Consider the following statements: *[nipu bhai mcq 618], [nipu bhai mcq 629]*
    S₁ : The set of string described by a rule is called pattern associated with the token.
    S₂ : A lexeme is a sequence of character in the source program that is matched by pattern for a token.
    Which of the above statements is/are true?
@@ -2215,7 +2215,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-65. **Given the following expression grammar:** *[nipu bhai mcq 618], [nipu bhai mcq 630]*  
+## 65. Given the following expression grammar: *[nipu bhai mcq 618], [nipu bhai mcq 630]*
    E → E*F | F + E | F
    F → F F | d
    Which of the following is true?
@@ -2256,7 +2256,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-66. **In some programming languages an identifier is permitted to be a letter followed by any number of letters or digits. If L and D denotes the sets of letters and digits respectively. Which of the following expression defines an identifier?** *[nipu bhai mcq 619], [nipu bhai mcq 630]*  
+## 66. In some programming languages an identifier is permitted to be a letter followed by any number of letters or digits. If L and D denotes the sets of letters and digits respectively. Which of the following expression defines an identifier? *[nipu bhai mcq 619], [nipu bhai mcq 630]*
    (a) (L + D)+  
    (b) L(L + D)\*  
    (c) (L.D)\*  
@@ -2298,7 +2298,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-67. **Which of the following grammar is LR(1)?** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
+## 67. Which of the following grammar is LR(1)? *[nipu bhai mcq 621], [nipu bhai mcq 631]*
    (a) A → a Aa, A → bAb, A → a, A → a  
    (b) A → a Aa, A → aAb, A → c  
    (c) A → A + A, A → a  
@@ -2332,7 +2332,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-68. **The value of k, in LR(K) cannot be** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
+## 68. The value of k, in LR(K) cannot be *[nipu bhai mcq 621], [nipu bhai mcq 631]*
    (a) 0  
    (b) 1  
    (c) 2  
@@ -2378,7 +2378,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-69. **Consider the following left-associative operators, in decreasing order of precedence:** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+## 69. Consider the following left-associative operators, in decreasing order of precedence: *[nipu bhai mcq 622], [nipu bhai mcq 632]*
    – subtraction (highest precedence)
    * multiplication
    $ exponentiation (lowest precedence)
@@ -2423,7 +2423,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-70. **Which of the following symbols table implementation is based on the property of locality of reference?** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
+## 70. Which of the following symbols table implementation is based on the property of locality of reference? *[nipu bhai mcq 617], [nipu bhai mcq 628]*
    (a) Hash table  
    (b) Search tree  
    (c) Self-organizing list  
@@ -2461,7 +2461,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-71. **Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
+## 71. Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a *[nipu bhai mcq 622], [nipu bhai mcq 632]*
    (a) Canonical attribute  
    (b) Synthesized attribute  
    (c) Inherited attribute  
@@ -2503,7 +2503,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-72. **Which table is a permanent data bases that has an entry for each terminal symbol?** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+## 72. Which table is a permanent data bases that has an entry for each terminal symbol? *[nipu bhai mcq 613], [nipu bhai mcq 626]*
    (a) Terminal table  
    (b) Literal table  
    (c) Identifier table  
@@ -2539,7 +2539,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-73. **Which of the following are language processors?** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
+## 73. Which of the following are language processors? *[nipu bhai mcq 612], [nipu bhai mcq 625]*
    (a) Assembler  
    (b) compilers  
    (c) Interpreters  
@@ -2581,7 +2581,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-74. **The disadvantage of "compile and go" loading schemes** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
+## 74. The disadvantage of "compile and go" loading schemes *[nipu bhai mcq 613], [nipu bhai mcq 626]*
    (a) A portion of memory is wasted because the core occupied by the assembler is unavailable to the object program  
    (b) It is necessary to retranslate the user's program deck every time it is run.  
    (c) It is difficult to handle multiple segments, especially if the source programs are in different language and to produce orderly modular programs  
@@ -2620,9 +2620,9 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-## Automata & Formal Languages (16)
+# Automata & Formal Languages (16)
 
-1. **Context-free Grammar (CFG) can be recognized by** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
+## 1. Context-free Grammar (CFG) can be recognized by *[nipu bhai mcq 615], [nipu bhai mcq 627]*
    (a) Finite State automata  
    (b) 2-way linear bounded automata  
    (c) Push down automata  
@@ -2662,7 +2662,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-2. **Which of the following statements is false?** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
+## 2. Which of the following statements is false? *[nipu bhai mcq 615], [nipu bhai mcq 627]*
    (a) A sentence of a grammar should be derivable from the start state.  
    (b) A sentence of a grammar should be frontie of a derivation tree, in which the root node has the start state as the label.  
    (c) A sentence of a grammar is a sentential from without any terminals.  
@@ -2698,7 +2698,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-3. **A given grammar is said to be ambiguous if** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
+## 3. A given grammar is said to be ambiguous if *[nipu bhai mcq 618], [nipu bhai mcq 629]*
    (a) Two or more productions have the same non- terminal on the left hand side.  
    (b) A derivation tree has more than one associated sentence.  
    (c) There is a sentence with more than one derivation tree corresponding to it.  
@@ -2733,7 +2733,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-4. **Maximum number of states of a DFA converted from an NFA with n states is?** *[nipu bhai mcq 633]*  
+## 4. Maximum number of states of a DFA converted from an NFA with n states is? *[nipu bhai mcq 633]*
    (a) n  
    (b) n²  
    (c) 2n  
@@ -2769,7 +2769,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-5. **A language accepted by Deterministic Push down automata is closed under which of the following?** *[nipu bhai mcq 633]*  
+## 5. A language accepted by Deterministic Push down automata is closed under which of the following? *[nipu bhai mcq 633]*
    (a) Complement  
    (b) Union  
    (c) All of the mentioned  
@@ -2810,7 +2810,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-6. **The maximum number of transition which can be performed over a state in a DFA?** *[nipu bhai mcq 633]*  
+## 6. The maximum number of transition which can be performed over a state in a DFA? *[nipu bhai mcq 633]*
    Σ= {a, b, c}
 
    (a) 1  
@@ -2844,7 +2844,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-7. **Mealy and Moore machine can be categorized as:** *[nipu bhai mcq 633]*  
+## 7. Mealy and Moore machine can be categorized as: *[nipu bhai mcq 633]*
    (a) Inducers  
    (b) Transducers  
    (c) Turing Machines  
@@ -2887,7 +2887,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-8. **Grammar that produce more than one Parse tree for same sentence is ________** *[nipu bhai mcq 633]*  
+## 8. Grammar that produce more than one Parse tree for same sentence is ________ *[nipu bhai mcq 633]*
    (a) Ambiguous  
    (b) Unambiguous  
    (c) Complementation  
@@ -2919,7 +2919,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-9. **Automaton accepting the regular expression of any number of a's is ________** *[nipu bhai mcq 634]*  
+## 9. Automaton accepting the regular expression of any number of a's is ________ *[nipu bhai mcq 634]*
    (a) a\*  
    (b) ab\*  
    (c) (a/(b)\*  
@@ -2954,7 +2954,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-10. **Which of the following is the most general phase structured grammar?** *[nipu bhai mcq 614], [nipu bhai mcq 627]*  
+## 10. Which of the following is the most general phase structured grammar? *[nipu bhai mcq 614], [nipu bhai mcq 627]*
    (a) Regular  
    (b) Context free  
    (c) Context sensitive  
@@ -3000,7 +3000,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-11. **Which of the following grammars are not phase-structured?** *[nipu bhai mcq 614], [nipu bhai mcq 627]*  
+## 11. Which of the following grammars are not phase-structured? *[nipu bhai mcq 614], [nipu bhai mcq 627]*
    (a) Regular  
    (b) Context free grammars  
    (c) Context sensitive  
@@ -3039,7 +3039,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-12. **A language L is defined by L = {xⁿyⁿ | n ≥ 1}** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
+## 12. A language L is defined by L = {xⁿyⁿ | n ≥ 1} *[nipu bhai mcq 616], [nipu bhai mcq 628]*
    Which of the following definitions generates the same language as L?
 
    (a) E → xEy|xy  
@@ -3081,7 +3081,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-13. **If w is a string of terminals and A, B are the non-terminals, then which of the following are right-linear grammars?** *[nipu bhai mcq 617], [nipu bhai mcq 629]*  
+## 13. If w is a string of terminals and A, B are the non-terminals, then which of the following are right-linear grammars? *[nipu bhai mcq 617], [nipu bhai mcq 629]*
    (a) A → Bw  
    (b) A → Bw|w  
    (c) A → wB|w  
@@ -3118,7 +3118,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-14. **The grammar E → E + E** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
+## 14. The grammar E → E + E *[nipu bhai mcq 618], [nipu bhai mcq 629]*
    E → E*E|a. is
 
    (a) Ambiguous  
@@ -3159,7 +3159,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-15. **A grammar will be meaningless** *[nipu bhai mcq 621], [nipu bhai mcq 632]*  
+## 15. A grammar will be meaningless *[nipu bhai mcq 621], [nipu bhai mcq 632]*
    (a) If terminal set and non-terminal set are not disjoint.  
    (b) If the left handside of a production has a single terminal.  
    (c) If the left handside of a production has no non-terminal.  
@@ -3194,7 +3194,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    </details>
 
-16. **In regular expressions, the operator '\*' stands for?** *[nipu bhai mcq 633]*  
+## 16. In regular expressions, the operator '\*' stands for? *[nipu bhai mcq 633]*
    (a) Concatenation  
    (b) Selection  
    (c) Iteration  

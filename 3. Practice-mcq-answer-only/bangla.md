@@ -14,9 +14,9 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
 ---
 
-## বাংলা সাহিত্য (9)
+# বাংলা সাহিত্য (9)
 
-1. **‘বনফুল’ কার ছদ্মনাম?** *[nipu bhai mcq clouditorg exam]*  
+## 1. ‘বনফুল’ কার ছদ্মনাম? *[nipu bhai mcq clouditorg exam]*
    (a) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
    (b) বলাইচাঁদ মুখোপাধ্যায়  
    (c) মানিক বন্দ্যোপাধ্যায়  
@@ -52,7 +52,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-2. **‘মেঘনাদবধ কাব্য’ কোন ছন্দে রচিত?** *[nipu bhai mcq clouditorg exam]*  
+## 2. ‘মেঘনাদবধ কাব্য’ কোন ছন্দে রচিত? *[nipu bhai mcq clouditorg exam]*
    (a) পয়ার  
    (b) ত্রিপদী  
    (c) অমিত্রাক্ষর  
@@ -82,7 +82,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-3. **‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?** *[nipu bhai mcq clouditorg exam]*  
+## 3. ‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন? *[nipu bhai mcq clouditorg exam]*
    (a) রবীন্দ্রনাথ ঠাকুর  
    (b) কাজী নজরুল ইসলাম  
    (c) শরৎচন্দ্র চট্টোপাধ্যায়  
@@ -115,7 +115,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-4. **বাংলা ভাষার আদি নিদর্শন কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+## 4. বাংলা ভাষার আদি নিদর্শন কোনটি? *[nipu bhai mcq clouditorg exam]*
    (a) শ্রীকৃষ্ণকীর্তন  
    (b) চর্যাপদ  
    (c) মঙ্গলকাব্য  
@@ -146,7 +146,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-5. **‘হাজার বছর ধরে’ উপন্যাসের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
+## 5. ‘হাজার বছর ধরে’ উপন্যাসের রচয়িতা কে? *[nipu bhai mcq clouditorg exam]*
    (a) জহির রায়হান  
    (b) শওকত ওসমান  
    (c) জহিরুল ইসলাম  
@@ -175,7 +175,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-6. **‘বিদ্রোহী’ কবিতার কবি কে?** *[nipu bhai mcq clouditorg exam]*  
+## 6. ‘বিদ্রোহী’ কবিতার কবি কে? *[nipu bhai mcq clouditorg exam]*
    (a) জসীমউদ্দীন  
    (b) কাজী নজরুল ইসলাম  
    (c) রবীন্দ্রনাথ ঠাকুর  
@@ -208,7 +208,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-7. **‘রাখিব বন্ধনহীন গ্রন্থি’ পঙক্তিটি কার?** *[nipu bhai mcq clouditorg exam]*  
+## 7. ‘রাখিব বন্ধনহীন গ্রন্থি’ পঙক্তিটি কার? *[nipu bhai mcq clouditorg exam]*
    (a) রবীন্দ্রনাথ ঠাকুর  
    (b) কাজী নজরুল ইসলাম  
    (c) জীবনানন্দ দাশ  
@@ -241,7 +241,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-8. **‘কাবুলিওয়ালা’ গল্পের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
+## 8. ‘কাবুলিওয়ালা’ গল্পের রচয়িতা কে? *[nipu bhai mcq clouditorg exam]*
    (a) মানিক বন্দ্যোপাধ্যায়  
    (b) রবীন্দ্রনাথ ঠাকুর  
    (c) শরৎচন্দ্র চট্টোপাধ্যায়  
@@ -271,7 +271,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-9. **‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে?** *[nipu bhai mcq clouditorg exam]*  
+## 9. ‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে? *[nipu bhai mcq clouditorg exam]*
    (a) মানিক বন্দ্যোপাধ্যায়  
    (b) তারাশঙ্কর বন্দ্যোপাধ্যায়  
    (c) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
@@ -305,9 +305,9 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-## বাংলা ব্যাকরণ (5)
+# বাংলা ব্যাকরণ (5)
 
-1. **‘অবশেষে’ শব্দে কোন উপসর্গ আছে?** *[nipu bhai mcq clouditorg exam]*  
+## 1. ‘অবশেষে’ শব্দে কোন উপসর্গ আছে? *[nipu bhai mcq clouditorg exam]*
    (a) অব  
    (b) অ  
    (c) শেষ  
@@ -336,7 +336,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-2. **‘অপভ্রংশ’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+## 2. ‘অপভ্রংশ’ শব্দের অর্থ কী? *[nipu bhai mcq clouditorg exam]*
    (a) ভাষার শুদ্ধ রূপ  
    (b) ভাষার বিকৃত রূপ  
    (c) ভাষার প্রাচীন রূপ  
@@ -366,7 +366,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-3. **‘কপোলকল্পিত’ শব্দের সঠিক অর্থ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+## 3. ‘কপোলকল্পিত’ শব্দের সঠিক অর্থ কোনটি? *[nipu bhai mcq clouditorg exam]*
    (a) বাস্তব  
    (b) কল্পিত  
    (c) অতীত  
@@ -396,7 +396,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-4. **‘নদী’ শব্দের সমার্থক নয় কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+## 4. ‘নদী’ শব্দের সমার্থক নয় কোনটি? *[nipu bhai mcq clouditorg exam]*
    (a) তটিনী  
    (b) সরিতা  
    (c) বারিধি  
@@ -430,7 +430,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-5. **‘অদ্য’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+## 5. ‘অদ্য’ শব্দের অর্থ কী? *[nipu bhai mcq clouditorg exam]*
    (a) আজ  
    (b) আগামীকাল  
    (c) গতকাল  
@@ -463,9 +463,9 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-## বাগধারা ও প্রবাদ (2)
+# বাগধারা ও প্রবাদ (2)
 
-1. **‘চোখে সর্ষেফুল দেখা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+## 1. ‘চোখে সর্ষেফুল দেখা’ বাগধারার অর্থ কী? *[nipu bhai mcq clouditorg exam]*
    (a) আনন্দিত হওয়া  
    (b) মূর্ছা যাওয়া  
    (c) রাগ করা  
@@ -497,7 +497,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-2. **‘মাথা নত করা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+## 2. ‘মাথা নত করা’ বাগধারার অর্থ কী? *[nipu bhai mcq clouditorg exam]*
    (a) ঘুমানো  
    (b) পরাজয় স্বীকার করা  
    (c) রাগ করা  
@@ -531,9 +531,9 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-## সন্ধি ও বিচ্ছেদ (2)
+# সন্ধি ও বিচ্ছেদ (2)
 
-1. **‘সন্ধি’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
+## 1. ‘সন্ধি’ শব্দের অর্থ কী? *[nipu bhai mcq clouditorg exam]*
    (a) বিচ্ছেদ  
    (b) মিলন  
    (c) পরিবর্তন  
@@ -563,7 +563,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-2. **‘যদ্যপি’ এর সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
+## 2. ‘যদ্যপি’ এর সঠিক সন্ধি বিচ্ছেদ কোনটি? *[nipu bhai mcq clouditorg exam]*
    (a) যদি+অপি  
    (b) যদ+অপি  
    (c) যৎ+অপি  
@@ -598,9 +598,9 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-## বাংলা ভাষা বিষয়ক তথ্য (1)
+# বাংলা ভাষা বিষয়ক তথ্য (1)
 
-1. **‘একুশে ফেব্রুয়ারি’ কোন দিবস?** *[nipu bhai mcq clouditorg exam]*  
+## 1. ‘একুশে ফেব্রুয়ারি’ কোন দিবস? *[nipu bhai mcq clouditorg exam]*
    (a) স্বাধীনতা দিবস  
    (b) আন্তর্জাতিক মাতৃভাষা দিবস  
    (c) বিজয় দিবস  
@@ -634,9 +634,9 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    </details>
 
-## সমাস (1)
+# সমাস (1)
 
-1. **‘শিক্ষাগুরু’ সমাসের প্রকৃতি কী?** *[nipu bhai mcq clouditorg exam]*  
+## 1. ‘শিক্ষাগুরু’ সমাসের প্রকৃতি কী? *[nipu bhai mcq clouditorg exam]*
    (a) দ্বন্দ্ব  
    (b) কর্মধারয়  
    (c) তৎপুরুষ  

@@ -9,9 +9,9 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
 ---
 
-## Language Classification & Translators (6)
+# Language Classification & Translators (6)
 
-1. **Which of the following is called low level languages?** *[nipu bhai mcq 718]*  
+## 1. Which of the following is called low level languages? *[nipu bhai mcq 718]*
    (a) machine language  
    (b) assembly language  
    (c) both a and b  
@@ -52,7 +52,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    </details>
 
-2. **Which of the following is machine independence program?** *[nipu bhai mcq 718]*  
+## 2. Which of the following is machine independence program? *[nipu bhai mcq 718]*
    (a) high level language  
    (b) low level language  
    (c) assembly language  
@@ -82,7 +82,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    </details>
 
-3. **FORTRAN is** *[nipu bhai mcq 713]*  
+## 3. FORTRAN is *[nipu bhai mcq 713]*
    (a) File Translation  
    (b) Format Translation  
    (c) Formula Translation  
@@ -116,7 +116,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    </details>
 
-4. **Which of the following is not a programming language?** *[nipu bhai mcq 717]*  
+## 4. Which of the following is not a programming language? *[nipu bhai mcq 717]*
    (a) basic  
    (b) FORTRAN  
    (c) LASER  
@@ -145,7 +145,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    </details>
 
-5. **A complier is a translating program which** *[nipu bhai mcq 718]*  
+## 5. A complier is a translating program which *[nipu bhai mcq 718]*
    (a) translates instruction of a high language into machine language  
    (b) translates entire source program into machine language program  
    (c) it is not involved in program's execution  
@@ -184,7 +184,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    </details>
 
-6. **Which is the limitation of high level language?** *[nipu bhai mcq 719]*  
+## 6. Which is the limitation of high level language? *[nipu bhai mcq 719]*
    (a) lower efficiency  
    (b) machine dependence  
    (c) machine level coding  

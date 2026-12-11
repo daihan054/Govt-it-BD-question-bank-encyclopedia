@@ -13,9 +13,9 @@
 
 ---
 
-## Engineering Mechanics & Strength of Materials (13)
+# Engineering Mechanics & Strength of Materials (13)
 
-1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+## 1. N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে? *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
    a) IIND/60  
    b) IIND/180  
    c) 2IIND/60  
@@ -57,7 +57,7 @@
 
    </details>
 
-2. **কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+## 2. কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়? *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*
    a) মডুলাস অব ইলাস্টিসিটি  
    b) মডুলাস অব টাফনেস  
    c) মডুলাস অব রিজিডিটি  
@@ -97,7 +97,7 @@
 
    </details>
 
-3. **একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
+## 3. একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়? *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*
    a) \frac{1}{2}  
    b) 1  
    c) 2  
@@ -140,7 +140,7 @@
 
    </details>
 
-4. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+## 4. Moment of Inertia এর একক হলো- *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
    (ক) \text{mm}^4  
    (খ) \text{mm}^3  
    (গ) \text{mm}^2  
@@ -183,7 +183,7 @@
 
    </details>
 
-5. **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 5. শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো– *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) পয়সনের অনুপাত  
    (খ) বাল্ক মডুলাস  
    (গ) মডুলাস অফ রিজিডিটি  
@@ -222,7 +222,7 @@
 
    </details>
 
-6. **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 6. Degree of freedom কতটি? *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) ৯টি  
    (খ) ১২টি  
    (গ) ১১টি  
@@ -262,7 +262,7 @@
 
    </details>
 
-7. **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 7. Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য? *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) সমতলীয় বল  
    (খ) সমবিন্দু বল  
    (গ) সমতলীয় সমবিন্দু বল  
@@ -302,7 +302,7 @@
 
    </details>
 
-8. **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 8. রেডিয়াস অফ জাইরেশন (k) হলো- *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) \sqrt{\frac{A}{I}}  
    (খ) \sqrt{\frac{I}{A}}  
    (গ) \sqrt{AI}  
@@ -340,7 +340,7 @@
 
    </details>
 
-9. **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 9. D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) \frac{\pi D^3}{64}  
    (খ) \frac{\pi D^3}{32}  
    (গ) \frac{\pi D^3}{16}  
@@ -384,7 +384,7 @@
 
    </details>
 
-10. **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 10. কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়? *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) স্ট্রেন্থ  
    (খ) রিজিডিটি  
    (গ) স্ট্রেন্থ ও রিজিডিটি  
@@ -419,7 +419,7 @@
 
    </details>
 
-11. **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 11. প্রধান তলে শিয়ার স্ট্রেস হল- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) সর্বোচ্চ  
    (খ) সর্বনিম্ন  
    (গ) সর্বোচ্চ ও সর্বনিম্নএর গড়  
@@ -454,7 +454,7 @@
 
    </details>
 
-12. **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 12. একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) ত্বরণ  
    (খ) বেগ  
    (গ) মোমেন্টাম  
@@ -499,7 +499,7 @@
 
    </details>
 
-13. **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+## 13. একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট। *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
    (ক) শূন্য  
    (খ) সর্বোচ্চ  
    (গ) সর্বনিম্ন  
@@ -537,9 +537,9 @@
 
    </details>
 
-## Thermodynamics & Heat Transfer (9)
+# Thermodynamics & Heat Transfer (9)
 
-1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
+## 1. আপেক্ষিক তাপের একক কি ? *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. \text{J/Kg}
    খ. \text{Pa-5}
    গ. \text{J/Kg-K}
@@ -579,7 +579,7 @@
 
    </details>
 
-2. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+## 2. একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয় *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
    (ক) কন্ডেন্সারে  
    (খ) ইভাপোরেটরে  
    (গ) কম্প্রেসরে  
@@ -624,7 +624,7 @@
 
    </details>
 
-3. **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+## 3. এক বায়ুমন্ডলীয় চাপ সমান- *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
    (ক) ১৪.৭ কেজি/সে.মি  
    (খ) ১ কেজি/মি.  
    (গ) ১.০৩৩ কেজি/সে.মি  
@@ -664,7 +664,7 @@
 
    </details>
 
-4. **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 4. IC ইঞ্জিনের জ্বালানী দহন ঘটে- *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) সিলিন্ডারের বাইরে  
    (খ) সিলিন্ডারের অভ্যন্তরে  
    (গ) কোথাও দহন ঘটে না  
@@ -702,7 +702,7 @@
 
    </details>
 
-5. **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 5. যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল- *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) ওয়াটার লেভেল ইন্ডিকেটর  
    (খ) ফিড চেক ভালব  
    (গ) ব্লো অফ-কক  
@@ -741,7 +741,7 @@
 
    </details>
 
-6. **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 6. ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো- *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) ১.০ এর সমান  
    (খ) ১.০ কম  
    (গ) ১.০ এর বেশি  
@@ -777,7 +777,7 @@
 
    </details>
 
-7. **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 7. কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) রেসিপ্রোকেটিং কম্প্রেসর  
    (খ) সেন্ট্রিফিউগাল কম্প্রেসর  
    (গ) এক্সিয়াল কম্প্রেসর  
@@ -815,7 +815,7 @@
 
    </details>
 
-8. **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+## 8. থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়। *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
    (ক) W = JH  
    (খ) H = JW  
    (গ) W = J + H  
@@ -854,7 +854,7 @@
 
    </details>
 
-9. **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+## 9. একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়- *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*
    (a) \text{PV} = \text{constant}  
    (b) \text{PV}^\gamma = \text{constant}  
    (c) \text{PV}^\alpha = \text{constant}  
@@ -896,9 +896,9 @@
 
    </details>
 
-## Engineering Materials & Manufacturing (7)
+# Engineering Materials & Manufacturing (7)
 
-1. **গিয়ার তৈরিতে সাধারণত ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+## 1. গিয়ার তৈরিতে সাধারণত ব্যবহৃত হয়- *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
    (ক) Cast Iron  
    (খ) Steel  
    (গ) Copper  
@@ -933,7 +933,7 @@
 
    </details>
 
-2. **ধাতুর যে ধর্মের কারনে পিটিয়ে পাত (sheet) এ পরিণত করা যায় তা হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 2. ধাতুর যে ধর্মের কারনে পিটিয়ে পাত (sheet) এ পরিণত করা যায় তা হল- *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) Ductility  
    (খ) Brittleness  
    (গ) Malleability  
@@ -970,7 +970,7 @@
 
    </details>
 
-3. **Cast Iron তৈরিতে ব্যবহৃত ফার্নেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 3. Cast Iron তৈরিতে ব্যবহৃত ফার্নেস হল- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) Blast furnace  
    (খ) Cupola furnace  
    (গ) Open hearth furnace  
@@ -1009,7 +1009,7 @@
 
    </details>
 
-4. **Investment casting ব্যবহৃত হয় কোন Pattern?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 4. Investment casting ব্যবহৃত হয় কোন Pattern? *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) Wax Pattern  
    (খ) Wooden Pattern  
    (গ) Polystyrene Pattern  
@@ -1052,7 +1052,7 @@
 
    </details>
 
-5. **Rubber এর অপর নাম-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 5. Rubber এর অপর নাম- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) Plastomer  
    (খ) Elastomer  
    (গ) Resin  
@@ -1086,7 +1086,7 @@
 
    </details>
 
-6. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+## 6. কোন ধাতুর Ductility সর্বোচ্চ? *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
    (ক) Mild steel  
    (খ) Copper  
    (গ) Zinc  
@@ -1127,7 +1127,7 @@
 
    </details>
 
-7. **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+## 7. কোনটি Mechanical Property? *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*
    (ক) Density  
    (খ) Thermal conductivity  
    (গ) Hardness  
@@ -1165,9 +1165,9 @@
 
    </details>
 
-## Machining & Workshop Practice (6)
+# Machining & Workshop Practice (6)
 
-1. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+## 1. ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়- *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
    (ক) Spot facing  
    (খ) Reaming  
    (গ) Boring  
@@ -1210,7 +1210,7 @@
 
    </details>
 
-2. **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+## 2. টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়- *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*
    (ক) টুল স্টিল  
    (খ) কার্বন স্টিল  
    (গ) সিরামিক স্টিল  
@@ -1245,7 +1245,7 @@
 
    </details>
 
-3. **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 3. Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) Depth of thread  
    (খ) Depth of teeth  
    (গ) Pitch  
@@ -1288,7 +1288,7 @@
 
    </details>
 
-4. **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+## 4. Planer Machine এ কার্যবস্তু- *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
    (ক) স্থির থাকে  
    (খ) চলমান থাকে  
    (গ) উভয়ই চলমান থাকে  
@@ -1323,7 +1323,7 @@
 
    </details>
 
-5. **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+## 5. নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো- *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
    (ক) টার্নিং জোড়া  
    (খ) রোলিং জোড়া  
    (গ) স্ক্রু জোড়া  
@@ -1361,7 +1361,7 @@
 
    </details>
 
-6. **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+## 6. Dead centre কোন মেশিনে থাকে? *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*
    (a) Lathe  
    (b) Shaper  
    (c) Milling  
@@ -1400,9 +1400,9 @@
 
    </details>
 
-## Industrial & Production Engineering (3)
+# Industrial & Production Engineering (3)
 
-1. **Motion study chart I Therbligs symbol হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 1. Motion study chart I Therbligs symbol হল- *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) ২১টি  
    (খ) ১৭টি  
    (গ) ১৮টি  
@@ -1435,7 +1435,7 @@
 
    </details>
 
-2. **Product life cycle এর পর্যায় কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+## 2. Product life cycle এর পর্যায় কতটি? *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*
    (ক) ৫টি  
    (খ) ৪টি  
    (গ) ৩টি  
@@ -1476,7 +1476,7 @@
 
    </details>
 
-3. **উৎপাদন এর ক্ষেত্রে কোন নির্দিষ্ট সময়ে Output/Input এর অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+## 3. উৎপাদন এর ক্ষেত্রে কোন নির্দিষ্ট সময়ে Output/Input এর অনুপাতকে বলে- *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*
    (ক) Productivity  
    (খ) Efficiency  
    (গ) Production rate  
@@ -1515,9 +1515,9 @@
 
    </details>
 
-## Engineering Drawing (1)
+# Engineering Drawing (1)
 
-1. **কোন Technical drawing এর ক্ষেত্রে অঙ্কিত দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+## 1. কোন Technical drawing এর ক্ষেত্রে অঙ্কিত দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে- *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*
    (ক) Representative fraction  
    (খ) Scale  
    (গ) Dimension ratio  
@@ -1559,9 +1559,9 @@
 
    </details>
 
-## Fluid Mechanics (1)
+# Fluid Mechanics (1)
 
-1. **স্থির তরলের ক্ষেত্রে শেয়ার পীড়ন হল:** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+## 1. স্থির তরলের ক্ষেত্রে শেয়ার পীড়ন হল: *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*
    (ক) সর্বোচ্চ  
    (খ) শূন্য  
    (গ) অপ্রত্যাশিত  

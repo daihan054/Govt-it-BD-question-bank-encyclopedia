@@ -25,9 +25,9 @@
 
 ---
 
-## SDLC Phases & Models (48)
+# SDLC Phases & Models (48)
 
-1. **What is SDLC, Steps of SDLC, in which Step user acceptance assured?** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+## 1. What is SDLC, Steps of SDLC, in which Step user acceptance assured? *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
 Answer: What SDLC is
    - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product passes through from the first idea to final retirement, divided into ordered phases so that cost, time and quality stay under control.
@@ -89,7 +89,7 @@ Answer: What SDLC is
    ```
    - Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment, before release). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
 
-2. **A software company has been hired to develop an Online Library Management System for a university. The librarian wants the system to be delivered in phases so that feedback from users can be incorporated after each release. As a software developer, identify the most suitable Software Development Life Cycle (SDLC) model for this project. Justify your choice by mentioning two advantages of the selected model.** *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
+## 2. A software company has been hired to develop an Online Library Management System for a university. The librarian wants the system to be delivered in phases so that feedback from users can be incorporated after each release. As a software developer, identify the most suitable Software Development Life Cycle (SDLC) model for this project. Justify your choice by mentioning two advantages of the selected model. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
 Answer: Recommended model: the `Incremental model`, delivered in phases (`Agile/Scrum` is equally acceptable, with the same justification).
 
@@ -122,7 +122,7 @@ Answer: Recommended model: the `Incremental model`, delivered in phases (`Agile/
 
    - Condition to state: the `core architecture` — database schema and module boundaries — must be designed well in increment 1, or later increments force expensive rework.
 
-3. **What are the main phases of the Software Development Life Cycle (SDLC)? Explain each phase briefly.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 3. What are the main phases of the Software Development Life Cycle (SDLC)? Explain each phase briefly. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
 Answer: The `Software Development Life Cycle (SDLC)` is the structured process a software product goes through, from the first idea to final retirement. It splits the work into ordered phases so that quality and cost stay under control.
 
@@ -154,7 +154,7 @@ Answer: The `Software Development Life Cycle (SDLC)` is the structured process a
 
    - Key fact: the `cost of fixing a defect rises sharply with the phase in which it is found` — almost nothing in requirements, up to a hundred times more after deployment. This is the whole justification for a disciplined life cycle.
 
-4. **Critically analyze the limitations of the Waterfall model and explain how Agile methodologies address those limitations.** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+## 4. Critically analyze the limitations of the Waterfall model and explain how Agile methodologies address those limitations. *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
 Answer: Limitations of the Waterfall model
 
@@ -205,7 +205,7 @@ Answer: Limitations of the Waterfall model
 
    - Conclusion: Agile solves Waterfall's `late feedback` problem, but it needs a `committed customer`, a skilled team and tolerance for `light documentation` — without those, it fails in its own way.
 
-5. **Why agile model is better than waterfall model?** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+## 5. Why agile model is better than waterfall model? *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 Answer: Agile is better than Waterfall in the situations that dominate modern software work — changing requirements and a customer who cannot state everything in advance.
 
@@ -234,7 +234,7 @@ Answer: Agile is better than Waterfall in the situations that dominate modern so
 
    *Three reasons: **feedback arrives early**, because working software ships every sprint; **change is cheap**, because only the current sprint is planned in detail; and **risk is spread**, because integration and testing happen continuously instead of once at the end. Waterfall still wins where requirements genuinely cannot change — contracts, safety-critical and regulated systems. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-6. **a) What are the advantages and disadvantages of the Agile Model compared to the Waterfall Model in software development?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1345 (ET: N/A)]*
+## 6. a) What are the advantages and disadvantages of the Agile Model compared to the Waterfall Model in software development? *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1345 (ET: N/A)]*
 
 Answer: Advantages of Agile over Waterfall
 
@@ -269,7 +269,7 @@ Answer: Advantages of Agile over Waterfall
 
    *Advantages: fast delivery, continuous customer involvement, easy change, early defect detection, high morale. Disadvantages: hard to predict total cost and time, light documentation, needs experienced and co-located people, and it can drift without strong discipline. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-7. **Write down the differences between Agile model and Waterfall model in Software development. What is white box testing?** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
+## 7. Write down the differences between Agile model and Waterfall model in Software development. What is white box testing? *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
 
 Answer: Differences between the Agile model and the Waterfall model
 
@@ -337,7 +337,7 @@ Answer: Differences between the Agile model and the Waterfall model
 
    *Waterfall fixes everything up front and tests only at the end, so a requirement that was wrong in month one is discovered in month nine. That single property is the whole argument between the two models. (Diagram: GeeksforGeeks, "Waterfall Model".)*
 
-8. **What is SDLC? Describe the steps of SDLC.** *[IFIC Bank Officer IT 2025 compact it 1448 (ET: IFIC)], [NPCBL Executive Trainee (Software) 26.05.2023 compact it 500 (ET: IBA)]*
+## 8. What is SDLC? Describe the steps of SDLC. *[IFIC Bank Officer IT 2025 compact it 1448 (ET: IFIC)], [NPCBL Executive Trainee (Software) 26.05.2023 compact it 500 (ET: IBA)]*
 
 Answer: `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement, split into ordered phases so that cost, schedule and quality remain controllable.
 
@@ -361,7 +361,7 @@ Answer: `SDLC` — the `Software Development Life Cycle` — is the structured p
 
    - Different models arrange these phases differently: `Waterfall` runs them once in order; `Incremental` repeats them per release; `Spiral` adds risk analysis each round; `Agile` compresses the cycle into a 1–4 week sprint, repeated continuously.
 
-9. **(খ) Spiral Model চিত্রসহ ব্যাখ্যা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 408 (ET: N/A)]*
+## 9. (খ) Spiral Model চিত্রসহ ব্যাখ্যা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 408 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What the Spiral model is
     - The `Spiral model`, proposed by Barry Boehm in 1986, combines the ordered phases of the Waterfall model with the repetition of iterative development, and adds one thing neither of them has: `explicit risk analysis in every cycle`. The project spirals outward, each loop producing a more complete product.
@@ -404,7 +404,7 @@ Answer: (Answered in English, as required for IT topics.) What the Spiral model 
 
     - Distinguishing feature: Spiral is `risk-driven` (Waterfall is document-driven, Agile is customer-driven) — it decides what to do next by asking `which risk is largest`. Used for large, high-cost systems — defence, aerospace, core banking.
 
-10. **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
+## 10. Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer. *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
     Answer: With only a few months to deliver, **Agile (Scrum) is the more suitable model**.
 
@@ -435,7 +435,7 @@ Answer: (Answered in English, as required for IT topics.) What the Spiral model 
 
    *With only a few months and shifting requirements, pick **Agile (Scrum)**: it delivers a usable increment each sprint, so even if the deadline arrives early you ship something working rather than a half-finished waterfall. The alternatives — RAD or the incremental model — share the same property. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-11. **You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 338 (ET: BIBM)]*
+## 11. You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer. *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 338 (ET: BIBM)]*
 
 Answer: Chosen approach: the `Incremental approach` — the requirement is to "deploy as fast as possible". Waterfall delivers only once, at the very end; Incremental deploys a working first increment early, and the rest follows.
 
@@ -466,7 +466,7 @@ Answer: Chosen approach: the `Incremental approach` — the requirement is to "d
 
    - Precaution: the `core architecture` — database schema and module boundaries — must be got right in increment 1, or later increments force rework.
 
-12. **Write down the step of SDLC?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)], [BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
+## 12. Write down the step of SDLC? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)], [BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
 
 Answer: The steps of `SDLC` — the Software Development Life Cycle.
     ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
@@ -513,7 +513,7 @@ Answer: The steps of `SDLC` — the Software Development Life Cycle.
 
     - Two facts worth adding. The `number of phases` quoted varies between books — 5, 6 or 7 — because planning and feasibility are sometimes merged, and deployment is sometimes folded into maintenance. And the same phases are arranged differently by different `models`: Waterfall runs them once in strict order, Incremental repeats them per release, Spiral adds risk analysis each loop, and Agile compresses the whole cycle into a 1–4 week sprint.
 
-13. **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 337 (ET: BPSC)]*
+## 13. (d) Compare Agile model and Waterfall model of software development. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 337 (ET: BPSC)]*
 
     Answer: Both are SDLC models, but they take opposite positions on one question: **can the requirements be fixed before work starts?** Waterfall assumes yes; Agile assumes no.
 
@@ -552,7 +552,7 @@ Answer: The steps of `SDLC` — the Software Development Life Cycle.
 
    *Compare them on five axes: **flexibility**, **delivery** (continuous vs one-time), **customer involvement**, **documentation**, and **when testing happens**. Those five cover almost every mark this question carries. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-14. **What is SDLC? Write down the Phases of SDLC?** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 317-318 (ET: FBS, DU)]*
+## 14. What is SDLC? Write down the Phases of SDLC? *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 317-318 (ET: FBS, DU)]*
 
     Answer:
 
@@ -581,7 +581,7 @@ Answer: The steps of `SDLC` — the Software Development Life Cycle.
     - **Maintenance is the longest phase** and often costs more than all the earlier phases together.
     - The SDLC is the common skeleton; **Waterfall, Spiral, Incremental and Agile** are different routes through these same phases.
 
-15. **Which SDLC do you prefer between Agile and waterfall model explain with example.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 522 (ET: MIST)]*
+## 15. Which SDLC do you prefer between Agile and waterfall model explain with example. *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 522 (ET: MIST)]*
 
 Answer: Preferred model: `Agile`, for most modern projects — with the exception noted at the end. It delivers working software every 1-4 weeks instead of once at the end, treats requirements as a backlog that can change instead of freezing them, finds defects early when they are cheap, keeps the customer present throughout, and surfaces risk at each sprint review.
 
@@ -648,7 +648,7 @@ Answer: Preferred model: `Agile`, for most modern projects — with the exceptio
 
    *Choose **agile** when requirements are unclear or likely to change, the customer is available, and the team is small and skilled — a startup product, an internal web application. Choose **waterfall** when requirements are fixed and documented, the contract is milestone-based, or the domain is regulated — a tender-based government system. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-16. **(a) Write down the steps of Waterfall model.** *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)]*
+## 16. (a) Write down the steps of Waterfall model. *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)]*
 
 Answer: The `Waterfall model` is the classical `linear sequential` model of software development. Each phase must be finished and approved before the next begins, and the output of one phase is the input to the next — so progress flows steadily downward, like a waterfall.
 
@@ -665,7 +665,7 @@ Answer: The `Waterfall model` is the classical `linear sequential` model of soft
 
     - Works best when requirements are `fixed and fully understood` (simple to manage, well documented, easy to cost); its weakness is that requirements are `frozen` early and the customer sees nothing until testing, so risk and change surface too late.
 
-17. **(a) What do you understand by Agile? Mention its four values.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 486 (ET: N/A)]*
+## 17. (a) What do you understand by Agile? Mention its four values. *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 486 (ET: N/A)]*
 
 Answer: What Agile is
     - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `iterations` or `sprints`, each producing `working software`, with the customer involved throughout. It is not a single method but a `philosophy`, set out in the `Agile Manifesto` of 2001 by 17 practitioners.
@@ -719,7 +719,7 @@ Answer: What Agile is
 
    *The four values of the Agile Manifesto: **individuals and interactions** over processes and tools; **working software** over comprehensive documentation; **customer collaboration** over contract negotiation; **responding to change** over following a plan. The right-hand items still have value — the left-hand ones have more. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-18. **Define SDLC? Write the steps of SDLC?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
+## 18. Define SDLC? Write the steps of SDLC? *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
 Answer: Definition
     - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality stay controllable.
@@ -776,7 +776,7 @@ Answer: Definition
     ```
     - The same seven phases are arranged differently by different `models`: `Waterfall` runs them once in strict sequence, `Incremental` repeats them per release, `Spiral` adds risk analysis to each loop, and `Agile` compresses the whole cycle into a 1–4 week sprint that repeats continuously.
 
-19. **What is SDLC? Write the name of 7 phase of SDLC?** *[DESCO Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
+## 19. What is SDLC? Write the name of 7 phase of SDLC? *[DESCO Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
 
 Answer: What SDLC is
     - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
@@ -812,7 +812,7 @@ Answer: What SDLC is
     - Note that the phase count differs between books — some show `5` or `6` phases by merging planning with feasibility, or folding deployment into maintenance. The `7-phase` list above is the one usually expected when the question asks for seven.
     - Also worth one line: `maintenance` is the longest and costliest phase, taking `60 to 80 per cent` of the product's total lifetime cost — more than all six earlier phases together.
 
-20. **(খ) Software Engineering এর ক্ষেত্রে Waterfall Model বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
+## 20. (খ) Software Engineering এর ক্ষেত্রে Waterfall Model বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What the Waterfall model is
     - The `Waterfall model` is the classical `linear sequential` model of software development, proposed by Winston Royce in 1970. Each phase must be completed and approved before the next begins, and the output of one phase becomes the input to the next — progress flows downward like a waterfall, with no formal way back.
@@ -834,7 +834,7 @@ Answer: (Answered in English, as required for IT topics.) What the Waterfall mod
 
     - Where it is still correct to use: fixed, published rules such as a government pay scale; tenders demanding a complete specification and a firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` or `Agile` address Waterfall's central weakness — `feedback that arrives too late to act on`.
 
-21. **(খ) Software maintenance এর সাথে কী কী বিষয় জড়িত, তা আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
+## 21. (খ) Software maintenance এর সাথে কী কী বিষয় জড়িত, তা আলোচনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What software maintenance is
     - `Software maintenance` is all the work done on a software product `after it has been delivered` — correcting faults, adapting it to a changed environment, improving it, and keeping it fit to run. It is not an afterthought: it consumes `60 to 80 per cent` of a product's total lifetime cost, more than all the development phases combined.
@@ -886,7 +886,7 @@ Answer: (Answered in English, as required for IT topics.) What software maintena
 
    *চার ধরনের maintenance — **Corrective** (ত্রুটি সারানো), **Adaptive** (নতুন OS, হার্ডওয়্যার বা আইনের সঙ্গে খাপ খাওয়ানো), **Perfective** (কার্যক্ষমতা ও নতুন সুবিধা যোগ করা), **Preventive** (ভবিষ্যতের সমস্যা ঠেকাতে কোড পরিষ্কার করা)। লক্ষ্য করার বিষয় — মোট খরচের বড় অংশই perfective ও adaptive, নিছক বাগ সারানো নয়। (Diagram: GeeksforGeeks, "Software Maintenance".)*
 
-22. **(ক) Waterfall model বিস্তারিত বর্ণনা করুন। এই model এর সুবিধা এবং সীমাবদ্ধতাগুলো উল্লেখ করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 620 (ET: N/A)]*
+## 22. (ক) Waterfall model বিস্তারিত বর্ণনা করুন। এই model এর সুবিধা এবং সীমাবদ্ধতাগুলো উল্লেখ করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 620 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Waterfall model in detail
     - The `Waterfall model` is the classical `linear sequential` model, proposed by Winston Royce in 1970. Every phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. Progress flows downward only — hence the name.
@@ -908,7 +908,7 @@ Answer: (Answered in English, as required for IT topics.) The Waterfall model in
 
     - Where it remains the right choice: fixed, published rules such as a gazetted pay scale; contracts or regulators demanding a complete specification and firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` and `Agile` exist precisely to fix Waterfall's central defect — `feedback that arrives too late to act on`.
 
-23. **(ক) Software development এর Agile পদ্ধতির মূলনীতিগুলো লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 706 (ET: N/A)]*
+## 23. (ক) Software development এর Agile পদ্ধতির মূলনীতিগুলো লিখুন। *[Software Assistant Programmer 13.10.2022 compact it 706 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The `Agile Manifesto` (2001) states four `values` and twelve `principles`. The principles are the working rules that follow from the values.
 
@@ -943,7 +943,7 @@ Answer: (Answered in English, as required for IT topics.) The `Agile Manifesto` 
     *The sprint length is fixed. If the work does not fit, the work is cut — never the sprint. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
     - These are put into practice by frameworks such as `Scrum`, `Kanban` and `Extreme Programming`.
 
-24. **(খ) Software development এর Waterfall model এর অসুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 compact it 706 (ET: N/A)]*
+## 24. (খ) Software development এর Waterfall model এর অসুবিধাগুলো কী কী? *[Software Assistant Programmer 13.10.2022 compact it 706 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Disadvantages of the Waterfall model
     1. `Requirements frozen at the start` — customers really discover what they want only once they `see` something working.
@@ -972,7 +972,7 @@ Answer: (Answered in English, as required for IT topics.) Disadvantages of the W
 
    *অসুবিধাগুলো সবই এই একমুখী কাঠামো থেকে আসে — পেছনে ফেরা কঠিন, requirement শুরুতেই চূড়ান্ত করতে হয়, কার্যকর সফটওয়্যার দেখা যায় একেবারে শেষে, testing দেরিতে হওয়ায় ত্রুটি ধরা পড়ে দেরিতে এবং সারানো ব্যয়বহুল হয়, আর বড় ও দীর্ঘমেয়াদি প্রকল্পে ঝুঁকি বেশি। (Diagram: GeeksforGeeks, "Waterfall Model".)*
 
-25. **(খ) System/Model Prototype বলতে কী বুঝায়? Product ও Process এর মধ্যে সম্পর্ক কী?** *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
+## 25. (খ) System/Model Prototype বলতে কী বুঝায়? Product ও Process এর মধ্যে সম্পর্ক কী? *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a prototype is
     - A `prototype` is a working but incomplete model of a system, built quickly so users can `see and use` it before the real system is developed. Its purpose is to settle unclear requirements — users can rarely describe what they want, but they can always react to something in front of them.
@@ -1019,7 +1019,7 @@ Answer: (Answered in English, as required for IT topics.) What a prototype is
     - `The process must suit the product` — a safety-critical product needs a heavy, formal process; a small web app does not.
     - This is the idea behind `CMM`/`CMMI`, rating process maturity level 1 (chaotic) to 5 (continuously improving) — a mature process makes a good product `likely`, not certain.
 
-26. **(b) What is SDLC? Define the activities of the design phase in SDLC.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 690 (ET: N/A)]*
+## 26. (b) What is SDLC? Define the activities of the design phase in SDLC. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 690 (ET: N/A)]*
 
 Answer: What SDLC is
     - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
@@ -1076,7 +1076,7 @@ Answer: What SDLC is
 
    *SDLC is the structured path every software project follows from idea to retirement. The **design phase** turns the SRS into a blueprint: **architectural design** (the modules and how they connect), **interface design** (screens and APIs), **data design** (the database schema), and **detailed design** (the logic inside each module). Its output is the design document the coders build from. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
 
-27. **Explain software development life cycle (SDLC).** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 678 (ET: N/A)]*
+## 27. Explain software development life cycle (SDLC). *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 678 (ET: N/A)]*
 
 Answer: The `Software Development Life Cycle (SDLC)` is the structured process a software product follows from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality remain controllable.
 
@@ -1106,7 +1106,7 @@ Answer: The `Software Development Life Cycle (SDLC)` is the structured process a
 
     - The same phases are arranged differently by different models: `Waterfall` runs them once, in order; `Iterative/Incremental` repeats the cycle per release; `Spiral` adds risk analysis each loop; `Prototype` builds a throwaway model first; `V-Model` pairs each phase with a test level; `Agile` compresses the cycle into a 1-4 week sprint. The choice depends on `how well requirements are known`: fixed — Waterfall; unclear/changing — Agile/Incremental; large and risky — Spiral.
 
-28. **How does agile methodology used in software development differ from that of waterfall methodology? Explain in brief.** *[BICIC Assistant Programmer 2022 compact it 632 (ET: BUET)]*
+## 28. How does agile methodology used in software development differ from that of waterfall methodology? Explain in brief. *[BICIC Assistant Programmer 2022 compact it 632 (ET: BUET)]*
 
 Answer: How Agile differs from Waterfall
 
@@ -1179,7 +1179,7 @@ Answer: How Agile differs from Waterfall
 
    ***Agile** — iterative, incremental, welcomes change, continuous testing, working software every sprint, customer involved throughout. **Waterfall** — sequential, phase-gated, change is expensive, testing only after implementation, software delivered once at the end, customer involved mainly at the start. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-29. **Software engineering এ ফিজিবিলিটি স্ট্যাড্যির ৭টি ধাপ বর্ণনা কর।** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+## 29. Software engineering এ ফিজিবিলিটি স্ট্যাড্যির ৭টি ধাপ বর্ণনা কর। *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) A `feasibility study` decides whether a proposed software project is `worth doing` before any money is committed to it. It is carried out in the planning phase and ends in a recommendation: proceed, revise the scope, or abandon.
 
@@ -1212,7 +1212,7 @@ Answer: (Answered in English, as required for IT topics.) A `feasibility study` 
 
    *ফিজিবিলিটি স্টাডি SDLC-র **একেবারে শুরুতে**, planning পর্যায়ে হয় — প্রকল্পটি আদৌ করা সম্ভব কি না, লাভজনক কি না, তা নির্ধারণ করে। পাঁচটি সাধারণ দিক — **technical, economic, legal, operational, schedule** feasibility। (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
 
-30. **What is full meaning of SDLC?** *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
+## 30. What is full meaning of SDLC? *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
 
     Answer: **`SDLC` stands for `Software Development Life Cycle`.**
 
@@ -1252,7 +1252,7 @@ Answer: (Answered in English, as required for IT topics.) A `feasibility study` 
 
    ***SDLC = Software Development Life Cycle.*** It is the agreed sequence of phases a project passes through, so that work is planned, reviewed and documented instead of improvised. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
 
-31. **Difference between Waterfall Model and Spiral Model.** *[BDCCL Assistant Engineer (Network) 2022 compact it 741 (ET: N/A)]*
+## 31. Difference between Waterfall Model and Spiral Model. *[BDCCL Assistant Engineer (Network) 2022 compact it 741 (ET: N/A)]*
 
 Answer: Difference between the Waterfall model and the Spiral model
 
@@ -1294,7 +1294,7 @@ Answer: Difference between the Waterfall model and the Spiral model
     - Essential difference: `Waterfall` is `document-driven` — the next phase begins when the previous document is approved, so risk is not addressed and appears in testing, the most expensive place. `Spiral` is `risk-driven` — what to do next is decided by asking which risk is largest, and a doomed project can be stopped at a loop review.
     - Where each is used: `Waterfall` for small projects with fixed, published requirements and a fixed-price contract; `Spiral` for large, long, expensive systems where the risk of failure is itself the main problem — defence, aerospace, core banking.
 
-32. **What is the principles of agile method?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 757 (ET: N/A)]*
+## 32. What is the principles of agile method? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 757 (ET: N/A)]*
 
 Answer: The `Agile Manifesto` (2001) lists twelve principles, which follow from its four values.
 
@@ -1362,7 +1362,7 @@ Answer: The `Agile Manifesto` (2001) lists twelve principles, which follow from 
     ```
     - The frameworks that implement these principles are `Scrum`, `Kanban`, `Extreme Programming (XP)` and `SAFe`. Agile is the philosophy; those are the methods.
 
-33. **From the diagram write down the process of prototype development.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 758 (ET: N/A)]*
+## 33. From the diagram write down the process of prototype development. *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 758 (ET: N/A)]*
 
 Answer: The question refers to a diagram that was not captured with it, so the standard `prototype model` process is described. Any diagram of this model shows the same cycle.
 
@@ -1384,7 +1384,7 @@ Answer: The question refers to a diagram that was not captured with it, so the s
     - Advantages: misunderstandings caught early, the user involved from the start, missing requirements found before coding. Disadvantages: the customer may mistake it for the finished product; quick-and-dirty code, if kept, gives a poorly structured system; the cycle can run on indefinitely.
     - Use it when requirements are unclear or the UI is heavily interactive; avoid it when requirements are already fixed, or the project is too small to justify the extra work.
 
-34. **From the diagram write down the software evolution.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 760 (ET: N/A)]*
+## 34. From the diagram write down the software evolution. *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 760 (ET: N/A)]*
 
 Answer: The question refers to a diagram that was not captured with it, so the standard `software evolution` process is described. Any textbook diagram of software evolution shows the same cycle.
 
@@ -1417,7 +1417,7 @@ Answer: The question refers to a diagram that was not captured with it, so the s
 
     Stages of a system's life: `development` (initial build) -> `evolution` (regular releases, team still understands it) -> `servicing` (only essential fixes, understanding fading) -> `phase-out` (run until replaced). `Low coupling/high cohesion`, a maintained test suite and regular `refactoring` keep a system in `evolution` longer; neglecting them makes `re-engineering` eventually cheaper than continued patching.
 
-35. **(খ) SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phases গুলি কী?** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
+## 35. (খ) SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phases গুলি কী? *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What SDLC is
     - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
@@ -1437,7 +1437,7 @@ Answer: (Answered in English, as required for IT topics.) What SDLC is
 
     - Why the order matters: the cost of correcting an error rises steeply with the phase where it is found — `1` in requirements, `10` in coding, `100+` after release. A defined life cycle exists to catch errors at the cheap end.
 
-36. **(ii) Software development এর Agile Method সম্পর্কে আলোচনা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 784 (ET: N/A)]*
+## 36. (ii) Software development এর Agile Method সম্পর্কে আলোচনা করুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 784 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What the Agile method is
     - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001. It is a philosophy rather than a single method.
@@ -1473,7 +1473,7 @@ Answer: (Answered in English, as required for IT topics.) What the Agile method 
 
     - Frameworks built on Agile: `Scrum`, `Kanban`, `Extreme Programming`, `SAFe`. Large institutions typically run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
 
-37. **(a) What is Agile? Mentionits four values.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
+## 37. (a) What is Agile? Mentionits four values. *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
 
 Answer: What Agile is
     - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001 by 17 practitioners. It is a philosophy, not a single method.
@@ -1520,7 +1520,7 @@ Answer: What Agile is
     - The twelve principles that follow from these values include: satisfy the customer through `early and continuous delivery`; `welcome changing requirements` even late; deliver `frequently`; business and developers work together `daily`; `working software` is the primary measure of progress; maintain a `sustainable pace`; and the team `reflects and adjusts` at regular intervals.
     - The frameworks that implement Agile: `Scrum` (sprints, Product Owner, Scrum Master, daily stand-up), `Kanban` (visualise the work, limit work in progress), `Extreme Programming` (pair programming, TDD, continuous integration) and `SAFe` for large organisations.
 
-38. **What is SDLC? List the stages involed in the SDLC process. Which stages ensures the user acceptance of the system?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
+## 38. What is SDLC? List the stages involed in the SDLC process. Which stages ensures the user acceptance of the system? *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
 
 Answer: What SDLC is
     - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product goes through from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
@@ -1546,7 +1546,7 @@ Answer: What SDLC is
     ```
     - Earlier levels prove the software works `as built`; UAT is run by `actual users`, with real business data, proving it does what the `business needs` — the customer's formal sign-off that authorises deployment. Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
 
-39. **(ii) Software development এর ধাপসমূহ সংক্ষেপে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 compact it 960 (ET: N/A)]*
+## 39. (ii) Software development এর ধাপসমূহ সংক্ষেপে বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 960 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The steps of software development — the `SDLC`.
     ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
@@ -1593,7 +1593,7 @@ Answer: (Answered in English, as required for IT topics.) The steps of software 
 
     - Why the sequence matters: the cost of fixing an error rises steeply with the phase in which it is found — `1` in requirements, `10` in coding, `100 or more` after release. Catching problems early is the whole purpose of a defined life cycle.
 
-40. **What is Agile Methodology? Difference between Agile Model and Waterfall Model.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1003-1004 (ET: DU)]*
+## 40. What is Agile Methodology? Difference between Agile Model and Waterfall Model. *[Combined 4 Banks Assistant Programmer 2020 compact it 1003-1004 (ET: DU)]*
 
 Answer: What Agile methodology is
     - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001.
@@ -1638,7 +1638,7 @@ Answer: What Agile methodology is
     - The structural difference above (Waterfall runs each phase once for the whole product, Agile runs all phases every sprint for a small slice) explains why Agile finds errors while cheap and Waterfall finds them late, in testing, the expensive point.
     - Where each wins: `Waterfall` for fixed, published requirements, fixed-price tenders and safety-critical systems; `Agile` where requirements are unclear or changing and early delivery matters. Most large organisations run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
 
-41. **What is SDLC? Write down the step of SDLC.** *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
+## 41. What is SDLC? Write down the step of SDLC. *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
 
 Answer: What SDLC is
     - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
@@ -1689,7 +1689,7 @@ Answer: What SDLC is
     - The models that arrange these steps differently: `Waterfall` runs them once in strict order; `Incremental` repeats them per release; `Spiral` adds explicit risk analysis to each loop; `V-model` pairs each development phase with its test level; and `Agile` compresses the whole cycle into a 1–4 week sprint repeated continuously.
     - Why the order matters: an error costs about `1` unit to fix in requirements, `10` in coding and `100 or more` after release. Catching problems early is the entire purpose of a defined life cycle.
 
-42. **(ক) Software Development Life Cycle (SDLC) এর বিভিন্ন ধাপগুলো উল্লেখ করুন ও সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1086 (ET: N/A)]*
+## 42. (ক) Software Development Life Cycle (SDLC) এর বিভিন্ন ধাপগুলো উল্লেখ করুন ও সংক্ষেপে বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1086 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The phases of the `Software Development Life Cycle (SDLC)`.
     ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
@@ -1712,7 +1712,7 @@ Answer: (Answered in English, as required for IT topics.) The phases of the `Sof
 
     - Why the sequence matters: the cost of correcting an error rises steeply with the phase where it is found — `1` unit in requirements, `10` in coding, `100+` after release. Catching problems early is the whole purpose of a defined life cycle.
 
-43. **(খ) Software Development এর ক্ষেত্রে Agile মডেল সম্পর্কে লিখুন। অন্যান্য মডেলের তুলনায় এ মডেলের সুবিধা কি?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1086 (ET: N/A)]*
+## 43. (খ) Software Development এর ক্ষেত্রে Agile মডেল সম্পর্কে লিখুন। অন্যান্য মডেলের তুলনায় এ মডেলের সুবিধা কি? *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1086 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Agile model
     - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001.
@@ -1742,7 +1742,7 @@ Answer: (Answered in English, as required for IT topics.) The Agile model
 
     - Fair qualification: these advantages come with costs — light documentation, scope that cannot be fixed in advance, and a need for a committed customer and skilled team. For a fixed-price tender or safety-critical system, `Waterfall` remains better, and large organisations commonly use a `hybrid`.
 
-44. **What is the SCRUM method in software development?** *[DESCO Assistant Engineer (CSE) 2019 compact it 1116 (ET: BUET)]*
+## 44. What is the SCRUM method in software development? *[DESCO Assistant Engineer (CSE) 2019 compact it 1116 (ET: BUET)]*
 
 Answer: What Scrum is
     - `Scrum` is the most widely used `Agile` framework. Work is done in fixed-length cycles called `sprints`, usually 2 to 4 weeks long, each one producing a `potentially shippable increment` of working software.
@@ -1775,7 +1775,7 @@ Answer: What Scrum is
     ```
     - Key rules often broken in practice: `sprint scope is not changed` once begun, `sprint length is fixed`, and the Scrum Master is a facilitator, `not a project manager`.
 
-45. **Show the structure model in software engineering. Phase of water fall life cycle.** *[Probashi Kallyan Bank Programmer 2019 compact it 1157 (ET: AUST)]*
+## 45. Show the structure model in software engineering. Phase of water fall life cycle. *[Probashi Kallyan Bank Programmer 2019 compact it 1157 (ET: AUST)]*
 
 Answer: Structured model in software engineering
     - `Structured analysis and design` is the classical top-down approach: the system is broken into smaller and smaller functional modules until each one is simple enough to code. It is `process-oriented` — it asks what the system `does`, not what objects it is made of.
@@ -1814,7 +1814,7 @@ Answer: Structured model in software engineering
 
     - The two fit together: `structured analysis and design` is the technique used inside the requirement/design phases of a Waterfall project — both are top-down and document-driven. The modern alternative is `object-oriented analysis and design` with `UML`, modelling the system as interacting objects rather than a hierarchy of functions.
 
-46. **Write the agile method components for Software development.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
+## 46. Write the agile method components for Software development. *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
 
 Answer: The components of the Agile method for software development.
 
@@ -1846,7 +1846,7 @@ Answer: The components of the Agile method for software development.
 
     - Frameworks that package these: `Scrum` (roles/events/artefacts), `Kanban` (visualise work, limit WIP, no fixed sprints), `Extreme Programming` (the engineering practices), `SAFe` for large organisations.
 
-47. **Explain extreme programming.** *[NESCO Manager (Software) 2018 compact it 1208 (ET: N/A)]*
+## 47. Explain extreme programming. *[NESCO Manager (Software) 2018 compact it 1208 (ET: N/A)]*
 
 Answer: What Extreme Programming is
     - `Extreme Programming (XP)` is an Agile method created by Kent Beck in the late 1990s. Its idea is to take the practices known to be good — code review, testing, design, integration — and apply them at an `extreme` level, continuously rather than occasionally.
@@ -1885,7 +1885,7 @@ Answer: What Extreme Programming is
     - Weaknesses: pair programming looks expensive and needs compatible developers; needs an on-site customer, which many organisations cannot supply; little documentation; needs a co-located, disciplined team.
     - The practices are `a system, not a menu`: simple design is safe only because refactoring is constant, refactoring is safe only because TDD gives a regression suite. Adopting one or two in isolation usually gets the cost without the benefit.
 
-48. **Define software engineering according to IEEE. What is SDLC? Describe any two SDLC.** *[ICT Ministry Assistant Programmer 2017 compact it 1242 (ET: N/A)]*
+## 48. Define software engineering according to IEEE. What is SDLC? Describe any two SDLC. *[ICT Ministry Assistant Programmer 2017 compact it 1242 (ET: N/A)]*
 
 **What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 41 (ET: BRiCM)]*
 
@@ -1958,9 +1958,9 @@ Answer: Software engineering according to IEEE
 
     - Other models worth naming in one line: `Spiral` adds explicit `risk analysis` to every loop, for large/costly/uncertain systems; the `V-model` pairs each development phase with its test level; `Prototype` builds a throwaway model first to settle unclear requirements.
 
-## Software Testing & Evaluation (42)
+# Software Testing & Evaluation (42)
 
-1. **Match each testing scenario in the following table with the appropriate testing type from the options given below. (A) Unit Testing (B) Integration Testing (C) Acceptance Testing (D) System Testing (E) Regression Testing** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+## 1. Match each testing scenario in the following table with the appropriate testing type from the options given below. (A) Unit Testing (B) Integration Testing (C) Acceptance Testing (D) System Testing (E) Regression Testing *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 
     | Scenario Description | Type |
     |---|---|
@@ -1993,7 +1993,7 @@ Answer: Software engineering according to IEEE
        (Regression runs again after every change, at any level)
     ```
 
-2. **Explain the difference between Unit Testing and Integration Testing.** [SO IT 25-07-2026]
+## 2. Explain the difference between Unit Testing and Integration Testing.** [SO IT 25-07-2026]
 
 Answer: Difference between unit testing and integration testing
 
@@ -2037,7 +2037,7 @@ Answer: Difference between unit testing and integration testing
 
    ***Unit testing** checks one function or class alone, with its neighbours replaced by stubs; it is written by the developer and runs in milliseconds. **Integration testing** checks that two or more already-working units talk to each other correctly — the defects it finds live in the interfaces, not inside the units. Unit first, integration second: there is no point testing a conversation between modules that do not work individually. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
 
-3. **ফরম্যাটিভ মূল্যায়ন (Formative Evaluation) বলতে কী বুঝায়?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+## 3. ফরম্যাটিভ মূল্যায়ন (Formative Evaluation) বলতে কী বুঝায়? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What formative evaluation is
    - `Formative evaluation` is assessment carried out `while` a product or a process is still being developed, so that its findings can be used to `improve` it. It is done `during` the work, not after it.
@@ -2082,7 +2082,7 @@ Answer: (Answered in English, as required for IT topics.) What formative evaluat
    - In education, from where the term comes, `formative` assessment is the class test or assignment used to guide teaching, while `summative` assessment is the final examination that awards the grade. The software-engineering meaning is the same idea applied to a product.
    - The practical conclusion: both are needed. Formative evaluation improves the work while change is still cheap; summative evaluation is what finally certifies that the product is fit to release.
 
-4. **Explain Verification and Validation in Software Engineering. Discuss black-box testing and white-box testing with examples.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1426 (ET: E-Zone)]*
+## 4. Explain Verification and Validation in Software Engineering. Discuss black-box testing and white-box testing with examples. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1426 (ET: E-Zone)]*
 
 Answer: Verification and validation
    ```
@@ -2125,7 +2125,7 @@ Answer: Verification and validation
 
    ***Black-box** testing checks behaviour only — the tester sees inputs and outputs, not the code, and designs cases from the requirements (equivalence partitioning, boundary value analysis). **White-box** testing uses knowledge of the code to exercise its paths, branches and conditions (statement, branch and path coverage). (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-5. **(ক) Software Quality Assurance বলতে কী বোঝায়? উহার Attribute গুলো আলোচনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 408 (ET: N/A)]*
+## 5. (ক) Software Quality Assurance বলতে কী বোঝায়? উহার Attribute গুলো আলোচনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 408 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What Software Quality Assurance is
    - `Software Quality Assurance (SQA)` is the set of planned and systematic activities that ensure the software product and the process that builds it meet the required standards. It is `process-oriented` and `preventive` — its aim is to stop defects being introduced, not merely to find them later.
@@ -2177,7 +2177,7 @@ Answer: (Answered in English, as required for IT topics.) What Software Quality 
    - The difference between the two models: `McCall` includes internal qualities that only developers see, while `ISO 9126` emphasises characteristics `visible to the user`. Both are used, and an examiner will accept either list.
    - The practical point: these attributes often `conflict`. Making a system faster (efficiency) may make it harder to read (maintainability); adding security checks (integrity) slows it down. Quality is therefore a matter of `deliberate trade-offs agreed with the customer`, not of maximising every attribute at once.
 
-6. **Given scenario of software engineering (Unit test, Regression Test, Smoke Test, Integration testing, Load Testing). Write the name of the testing and whether it is functional? Non-functional or both.** *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1456 (ET: BUET)]*
+## 6. Given scenario of software engineering (Unit test, Regression Test, Smoke Test, Integration testing, Load Testing). Write the name of the testing and whether it is functional? Non-functional or both. *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1456 (ET: BUET)]*
 
 Answer: The five named tests, with their classification.
 
@@ -2246,7 +2246,7 @@ Answer: The five named tests, with their classification.
 
    *Quick mapping: one function → **unit**; two modules talking → **integration**; "did my change break anything else?" → **regression**; "is this build stable enough to test?" → **smoke**; "does it hold up under heavy traffic?" → **load**. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
 
-7. **Difference between Alpha tests, Beta test, gamma test in software development.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
+## 7. Difference between Alpha tests, Beta test, gamma test in software development. *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
 
 Answer: Alpha, beta and gamma testing are the three stages of `acceptance testing`, in that order.
 
@@ -2285,7 +2285,7 @@ Answer: Alpha, beta and gamma testing are the three stages of `acceptance testin
 
    ***Alpha** — in-house, by the company's own testers, in a controlled environment, before release; both white and black box. **Beta** — outside, by real users in their own environment, on a near-final build; feedback comes back as reports. **Gamma** — the final check on a product already considered ready to ship, where only the essential requirements are verified and no new features are added. (Diagram: GeeksforGeeks, "Alpha Testing".)*
 
-8. **What do you understand about software quality assurance (SQA)? While purchasing a software system for your company, as a SQA team leader what aspects will you look into for a quality software.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 330 (ET: BIBM)]*
+## 8. What do you understand about software quality assurance (SQA)? While purchasing a software system for your company, as a SQA team leader what aspects will you look into for a quality software. *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 330 (ET: BIBM)]*
 
 Answer: What SQA is
    - `Software Quality Assurance (SQA)` is the set of planned and systematic activities that ensure a software product and the process that builds it meet the required standards. It is `process-oriented` and `preventive` — it aims to stop defects being introduced, not merely to find them afterwards.
@@ -2316,7 +2316,7 @@ Answer: What SQA is
 
    In practice: weight the requirements, score each candidate, run a `pilot with our own data`, check references, compare 5-year TCO, and read the contract (SLA, escrow, exit clause). The most common mistake is buying on `licence price and a vendor-prepared demonstration` — insist on a pilot with our own data and users before signing.
 
-9. **Match the table:** *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 396 (ET: BUET)]*
+## 9. Match the table: *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 396 (ET: BUET)]*
 
 | Testing method | Topic |
 |---|---|
@@ -2391,7 +2391,7 @@ Answer: What SQA is
    ```
    - If the actual table is available, the method is the same in every case: read each item on the left, identify its `defining property`, and find the description on the right that names that property. Items that look similar — `smoke` against `sanity`, `load` against `stress`, `verification` against `validation` — are where matching questions place their traps, so those pairs are worth learning as pairs.
 
-10. **(a) What is penetration testing for a network service? [2 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
+## 10. (a) What is penetration testing for a network service? [2 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
     Answer:
 
@@ -2428,7 +2428,7 @@ Answer: What SQA is
     - Common tools: `nmap` (port and service scanning), `Nessus`/`OpenVAS` (vulnerability scanning), `Metasploit` (exploitation), `Wireshark` (traffic analysis).
     - A pen test is a **point-in-time** check. It must be repeated after major changes, because a network that was clean last quarter may not be clean today.
 
-11. **6.5 Explain the difference between Unit Testing and Integration Testing.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+## 11. 6.5 Explain the difference between Unit Testing and Integration Testing. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: Difference between unit testing and integration testing
 
@@ -2490,7 +2490,7 @@ Answer: Difference between unit testing and integration testing
 
    ***Unit** — smallest piece, by the developer, white box, stubs and drivers. **Integration** — the connections between units, by developers or testers, grey box, done top-down, bottom-up, sandwich or big-bang. The scope grows at every level above them. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
 
-12. **(d) What is the main difference between black box and white box testing?** *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)], [Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)], [Teletalk Assistant Manager (IT) 2023 compact it 466 (ET: N/A)], [SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
+## 12. (d) What is the main difference between black box and white box testing? *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)], [Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)], [Teletalk Assistant Manager (IT) 2023 compact it 466 (ET: N/A)], [SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
 
 Answer: The main difference is `knowledge of the internal code`.
     ```
@@ -2548,7 +2548,7 @@ Answer: The main difference is `knowledge of the internal code`.
 
    *The main difference is **visibility of the code**. Black box tests *what* the software does; white box tests *how* it does it. Everything else — who performs it, where the cases come from, what defects it finds — follows from that one fact. (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-13. **What is Software testing? Difference between Black box testing and White box testing.** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
+## 13. What is Software testing? Difference between Black box testing and White box testing. *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
 Answer: What software testing is
     - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and gives the confidence needed to release.
@@ -2617,7 +2617,7 @@ Answer: What software testing is
 
    ***Black box** — the internal code is invisible; cases come from the requirements; done by testers; finds missing or wrong functionality. **White box** — the code is visible; cases come from the control flow; done by developers; finds dead code, wrong logic and untested branches. **Grey box** sits between the two: partial knowledge of the internals, used mainly for integration and security testing. (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-14. **Define test plan and Test case.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 567 (ET: N/A)]*
+## 14. Define test plan and Test case. *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 567 (ET: N/A)]*
 
 Answer: Test plan
     - A `test plan` is the document that describes the `whole testing effort` for a project — its scope, approach, resources and schedule. It answers `what will be tested, how, by whom and when`. It is written before testing begins, usually by the test manager.
@@ -2681,7 +2681,7 @@ Answer: Test plan
     - The single most important field of a test case is the `expected result`, and it must be written `before` the test is run. A test case without a pre-stated expected result is not a test — the tester will simply accept whatever the software produces.
     - Related term: a `test scenario` is a broader statement of what to verify ("verify the login functionality"), from which several concrete `test cases` are derived — valid login, wrong password, blank field, locked account.
 
-15. **Verification and validation are two process areas at CMMI level 3. For both of these areas (a) provide a definition (b) a description of how you can fulfill these areas in your software testing activities.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 444 (ET: BIBM)]*
+## 15. Verification and validation are two process areas at CMMI level 3. For both of these areas (a) provide a definition (b) a description of how you can fulfill these areas in your software testing activities. *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 444 (ET: BIBM)]*
 
 Answer: (a) Definitions
 
@@ -2786,7 +2786,7 @@ Answer: (a) Definitions
 
    *The V-model makes the CMMI pairing visible: requirements ↔ acceptance testing, system design ↔ system testing, architectural design ↔ integration testing, module design ↔ unit testing. Each right-hand level validates the left-hand document opposite it. (Diagram: GeeksforGeeks, "SDLC V-Model".)*
 
-16. **অথবা, (ক) Software testing কী? উহার গুরুত্ব আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
+## 16. অথবা, (ক) Software testing কী? উহার গুরুত্ব আলোচনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What software testing is
     - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and provides the confidence needed to release.
@@ -2851,7 +2851,7 @@ Answer: (Answered in English, as required for IT topics.) What software testing 
 
    *Software testing হলো সফটওয়্যার চালিয়ে বা পরীক্ষা করে যাচাই করা যে তা চাহিদা অনুযায়ী কাজ করছে এবং ত্রুটিমুক্ত। গুরুত্ব — ত্রুটি আগে ধরা পড়লে সারাতে খরচ কম, ব্যবহারকারীর আস্থা বাড়ে, নিরাপত্তা ও মান নিশ্চিত হয়, এবং রক্ষণাবেক্ষণ সহজ হয়। (Diagram: GeeksforGeeks, "Types of Software Testing".)*
 
-17. **অথবা, (ক) Black-box এবং White-box testing এর মধ্যে পার্থক্যগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 621 (ET: N/A)]*
+## 17. অথবা, (ক) Black-box এবং White-box testing এর মধ্যে পার্থক্যগুলো লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 621 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Differences between black-box and white-box testing
 
@@ -2913,7 +2913,7 @@ Answer: (Answered in English, as required for IT topics.) Differences between bl
 
    ***Black-box** — ভেতরের কোড দেখা যায় না, requirement থেকে টেস্ট কেস তৈরি হয়, টেস্টার করেন, functional ত্রুটি ধরা পড়ে। **White-box** — কোড দেখে টেস্ট কেস তৈরি হয়, ডেভেলপার করেন, logic ও branch-এর ত্রুটি ধরা পড়ে, এবং coverage মাপা যায়। (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-18. **Integration testing of pharmaceutical automation software?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
+## 18. Integration testing of pharmaceutical automation software? *[BIWTA; Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
 
 Answer: What integration testing is
     - `Integration testing` checks that two or more modules `work together correctly` after each has passed its own unit tests. It finds `interface` defects — wrong data format, mismatched parameters, wrong units, bad timing — which unit testing cannot detect by definition.
@@ -3018,7 +3018,7 @@ Answer: What integration testing is
 
    *In pharmaceutical automation the integration points are exactly where the risk lives — the dosing module talking to the sensor driver, the batch record writing to the database, the label printer receiving the right batch number. Integration testing exercises those interfaces with both valid and invalid data, and in a regulated domain each run must be documented for audit. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
 
-19. **Software testing কত প্রকার ও কী কী? Testing এর ক্ষেত্রে Boundary Value Analysis (BVA) এবং Equivalence Partitioning কীভাবে কাজ করে?** *[Software Assistant Programmer 13.10.2022 compact it 708 (ET: N/A)]*
+## 19. Software testing কত প্রকার ও কী কী? Testing এর ক্ষেত্রে Boundary Value Analysis (BVA) এবং Equivalence Partitioning কীভাবে কাজ করে? *[Software Assistant Programmer 13.10.2022 compact it 708 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Types of software testing
 
@@ -3127,7 +3127,7 @@ Answer: (Answered in English, as required for IT topics.) Types of software test
 
    *বড় ভাগ দুটি — **Functional** (unit, integration, system, acceptance, regression, smoke) এবং **Non-functional** (performance, load, stress, usability, security, compatibility)। **BVA** সীমানার ঠিক আগে, ঠিক পরে ও সীমানার উপরের মানগুলো পরীক্ষা করে; **Equivalence Partitioning** ইনপুটকে এমন শ্রেণিতে ভাগ করে যেখানে একটি মান পাস করলে বাকিগুলোও করবে — দুটি একসঙ্গে ব্যবহার করলে কম টেস্ট কেসে বেশি ত্রুটি ধরা পড়ে। (Diagram: GeeksforGeeks, "Types of Software Testing".)*
 
-20. **(খ) Quality Control কাকে বলে? Quality review process কীভাবে কাজ করে?** *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
+## 20. (খ) Quality Control কাকে বলে? Quality review process কীভাবে কাজ করে? *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What Quality Control is
     - `Quality Control (QC)` is the set of activities that `inspect and test the finished work product` to find defects and confirm that it meets the required standards. It is `product-oriented` and `detective` — it finds defects that already exist.
@@ -3224,7 +3224,7 @@ Answer: (Answered in English, as required for IT topics.) What Quality Control i
     ```
     - The metrics collected from reviews — defects found per page, defects per hour of preparation, and where in the life cycle each defect originated — feed back into `SQA` and drive process improvement. That is the link between `QC` (finding this defect) and `SQA` (stopping the next one).
 
-21. **What is black box testing? Consider a program which computes the square root of an input integer between 0 and 5000. Determine the equivalence class test cases. Determine the test cases using boundary value analysis also.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 713 (ET: BUET)]*
+## 21. What is black box testing? Consider a program which computes the square root of an input integer between 0 and 5000. Determine the equivalence class test cases. Determine the test cases using boundary value analysis also. *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 713 (ET: BUET)]*
 
 Answer: What black box testing is
     - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks whether the system does the right thing.
@@ -3317,7 +3317,7 @@ Answer: What black box testing is
     ```
     - The defect these cases are hunting: a programmer who wrote `if (n < 5000)` instead of `if (n <= 5000)`. The value `5000` — and only that value — exposes it. That single example is the whole argument for boundary value analysis.
 
-22. **(b) Explain block box testing and white box testing.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 692 (ET: N/A)]*
+## 22. (b) Explain block box testing and white box testing. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 692 (ET: N/A)]*
 
 Answer: Black box testing
     - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks whether the system does the right thing.
@@ -3394,7 +3394,7 @@ Answer: Black box testing
 
    *Black box techniques: equivalence partitioning, boundary value analysis, decision tables, state transition testing. White box techniques: statement coverage, branch coverage, path coverage, condition coverage. (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-23. **(a) Explain software validation, Verification and Modularity.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 696 (ET: N/A)]*
+## 23. (a) Explain software validation, Verification and Modularity. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 696 (ET: N/A)]*
 
 Answer: Verification
     ```
@@ -3485,7 +3485,7 @@ Answer: Verification
 
    ***Verification** — static checks that each stage's output matches its input document: reviews, walkthroughs, inspections. **Validation** — dynamic checks that the finished software does what the user actually needs: unit, integration, system and acceptance testing. **Modularity** — dividing the system into independent modules with high cohesion and low coupling, so each can be built, tested and changed on its own. (Diagram: GeeksforGeeks, "SDLC V-Model".)*
 
-24. **(b) Explain the diference between black-box and White-box testing.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 696 (ET: N/A)]*
+## 24. (b) Explain the diference between black-box and White-box testing. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 696 (ET: N/A)]*
 
 Answer: Difference between black-box and white-box testing
 
@@ -3547,7 +3547,7 @@ Answer: Difference between black-box and white-box testing
 
    *Remember the pairing: black box ↔ requirements ↔ tester ↔ behaviour; white box ↔ code ↔ developer ↔ structure. (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-25. **What is software testing? Discuss effective and exhaustive testing.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
+## 25. What is software testing? Discuss effective and exhaustive testing. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
 
 Answer: What software testing is
     - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and gives the confidence needed to release.
@@ -3634,7 +3634,7 @@ Answer: What software testing is
 
    ***Exhaustive testing** means running every possible input and path — and it is impossible in practice: even a program with two 32-bit integer inputs has about 1.8 × 10¹⁹ combinations. **Effective testing** accepts that and spends the limited time where defects are most likely: boundaries, equivalence classes, risky modules, and paths the users actually take. (Diagram: GeeksforGeeks, "Types of Software Testing".)*
 
-26. **How alpha testing is performed in software development?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 670 (ET: N/A)]*
+## 26. How alpha testing is performed in software development? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 670 (ET: N/A)]*
 
 Answer: What alpha testing is
     - `Alpha testing` is the first stage of `acceptance testing`. It is carried out at the `developer's own site`, in a controlled environment, by internal staff and sometimes by selected customers, with the developers `present and watching`.
@@ -3705,7 +3705,7 @@ Answer: What alpha testing is
     ```
     - What alpha testing is `for`: to catch the defects that would embarrass the organisation if an outsider found them, while fixing is still cheap and the developers are on hand. What it `cannot` do is reproduce the conditions of real use — slow networks, unusual data, users behaving unexpectedly. That is exactly why `beta testing` follows it.
 
-27. **Definition of Gray-box testing and Unit testing.** *[EGCB Assistant Engineer (CSE) 2022 compact it 715 (ET: BUET)]*
+## 27. Definition of Gray-box testing and Unit testing. *[EGCB Assistant Engineer (CSE) 2022 compact it 715 (ET: BUET)]*
 
 Answer: Grey-box testing
     - `Grey-box testing` is testing with `partial knowledge` of the internal structure. The tester knows the architecture, the database schema and the interfaces, but not the full source code. It sits between black box and white box.
@@ -3767,7 +3767,7 @@ Answer: Grey-box testing
 
    ***Grey-box testing** mixes the two views: the tester knows some of the internal structure — the database schema, the API contract — but tests through the external interface. It is the natural fit for integration and security testing. **Unit testing** sits at the bottom level: one module, in isolation, by the developer who wrote it. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
 
-28. **Software development এ Black Box Testing বলতে কি বুঝায়?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
+## 28. Software development এ Black Box Testing বলতে কি বুঝায়? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) What black box testing is
     - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks one question: does the system do the `right thing`?
@@ -3836,7 +3836,7 @@ Answer: (Answered in English, as required for IT topics.) What black box testing
 
    *ব্ল্যাক বক্স টেস্টিং-এ সফটওয়্যারের ভেতরের কোড বা গঠন সম্পর্কে কিছু না জেনেই কেবল **ইনপুট দিয়ে আউটপুট মিলিয়ে** দেখা হয়। টেস্ট কেস তৈরি হয় requirement থেকে। কৌশল — equivalence partitioning, boundary value analysis, decision table। (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-29. **(ক) Software এর \alpha-version ও \beta-version কি?** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
+## 29. (ক) Software এর \alpha-version ও \beta-version কি? *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Alpha version
     - The `alpha version` is the first reasonably complete build of the software, tested `inside the developer's own organisation`. It is feature-complete but still contains many known defects.
@@ -3900,7 +3900,7 @@ Answer: (Answered in English, as required for IT topics.) Alpha version
 
    ***Alpha-version** — প্রতিষ্ঠানের ভেতরে নিজেদের টেস্টারদের দিয়ে পরীক্ষিত প্রাথমিক সংস্করণ; অনেক ত্রুটি থাকতে পারে। **Beta-version** — প্রায়-চূড়ান্ত সংস্করণ, সীমিত সংখ্যক প্রকৃত ব্যবহারকারীর কাছে পাঠানো হয় যাতে বাস্তব পরিবেশে অবশিষ্ট ত্রুটি ধরা পড়ে। (Diagram: GeeksforGeeks, "Alpha Testing".)*
 
-30. **(গ) Unit testing, Integration testing এবং Beta testing বলতে কি বুঝায়?** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 768 (ET: N/A)]*
+## 30. (গ) Unit testing, Integration testing এবং Beta testing বলতে কি বুঝায়? *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 768 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Unit testing
     - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`, to prove it works on its own.
@@ -3961,7 +3961,7 @@ Answer: (Answered in English, as required for IT topics.) Unit testing
     *Testing moves from the smallest piece to the whole product and finally to the customer's own judgement. A defect is cheapest to fix at the level where it is introduced. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
     - The reason all three are needed: unit testing proves each module is right `alone`; integration testing proves the assumptions modules make about `each other` are right; and beta testing proves the finished product survives `the real world`, which no controlled test environment can reproduce.
 
-31. **(i) Black Box testing and White Box testing এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 784 (ET: N/A)]*
+## 31. (i) Black Box testing and White Box testing এর মধ্যে পার্থক্য লিখুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 784 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between Black Box testing and White Box testing
 
@@ -4023,7 +4023,7 @@ Answer: (Answered in English, as required for IT topics.) Difference between Bla
 
    *মূল পার্থক্য — **কোড দেখা যায় কি না**। Black box আচরণ পরীক্ষা করে, White box গঠন পরীক্ষা করে। বাকি সব পার্থক্য এই একটি কারণ থেকেই আসে। (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-32. **(a) Distinguish between black box and white box testing. Give examples of both type of testing** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 804 (ET: N/A)]*
+## 32. (a) Distinguish between black box and white box testing. Give examples of both type of testing *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 804 (ET: N/A)]*
 
 Answer: Distinction between black box and white box testing
 
@@ -4112,7 +4112,7 @@ Answer: Distinction between black box and white box testing
 
    *Black box example: entering an invalid email in a signup form and checking the error message. White box example: writing unit tests that force every branch of a discount-calculation function to execute at least once. (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-33. **Briefly describe Unit testing, Smoke testing and Stress testing in software engineering.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 914 (ET: N/A)]*
+## 33. Briefly describe Unit testing, Smoke testing and Stress testing in software engineering. *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 914 (ET: N/A)]*
 
 Answer: Unit testing
     - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`.
@@ -4196,7 +4196,7 @@ Answer: Unit testing
 
    ***Unit testing** — one module alone, white box, by the developer. **Smoke testing** — a quick, shallow run of the main functions on a new build to decide whether it is worth testing at all ("build verification"). **Stress testing** — pushing the system past its stated limits to see how it fails and whether it recovers. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
 
-34. **Write different between Alpha and Beta testing.** *[BREB Assistant General Manager (IT) 2021 compact it 933-934 (ET: N/A)]*
+## 34. Write different between Alpha and Beta testing. *[BREB Assistant General Manager (IT) 2021 compact it 933-934 (ET: N/A)]*
 
 Answer: Difference between alpha and beta testing
 
@@ -4265,7 +4265,7 @@ Answer: Difference between alpha and beta testing
 
    ***Alpha** — developer's site, controlled, by internal testers, defects fixed directly. **Beta** — user's site, uncontrolled, by real customers, defects reported back and fixed in a later release. (Diagram: GeeksforGeeks, "Alpha Testing".)*
 
-35. **Testing is an activity that is performed to verify correct behavior of a program. Testing should be conducted in all the stages of program development. Describe different types of tests conducted in the implementation stage.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 980 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 35. Testing is an activity that is performed to verify correct behavior of a program. Testing should be conducted in all the stages of program development. Describe different types of tests conducted in the implementation stage. *[Sonali & Janata Bank Officer (IT) 2020 compact it 980 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: The `implementation stage` is where code is written, so the tests conducted there are the ones a developer runs on code as it is produced — before the system as a whole exists.
 
@@ -4354,7 +4354,7 @@ Answer: The `implementation stage` is where code is written, so the tests conduc
     ```
     - Why the implementation stage carries so much of the testing burden: a defect found by a unit test costs about a tenth of what the same defect costs in system testing and a hundredth of what it costs after release. Testing at the point of writing is not an extra activity — it is the cheapest place the work can possibly be done.
 
-36. **How would you test an ATM in a banking system?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1052 (ET: BUET)]*
+## 36. How would you test an ATM in a banking system? *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1052 (ET: BUET)]*
    a) Withdrawing money less than the account balance
    b) Withdrawing money greater than the account balance
    c) Withdrawing money equal to the account balance
@@ -4479,7 +4479,7 @@ Answer: The `implementation stage` is where code is written, so the tests conduc
     ```
     - The single principle worth stating: for an ATM, the test design concentrates on `what happens when something goes wrong halfway through`. Money and card are physical objects — an interrupted transaction must leave the account, the cash drawer and the journal in a `consistent` state, and proving that is the heart of ATM testing.
 
-37. **Write code to test a sorting algorithm of array?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1056 (ET: AUST)]*
+## 37. Write code to test a sorting algorithm of array? *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1056 (ET: AUST)]*
 
 Answer: The test program below drives a sorting function and checks `two properties` on every case: the output is in order, and it is a permutation of the input. Checking only the order is not enough — a function that returns all zeros is "sorted" but wrong.
 
@@ -4589,7 +4589,7 @@ Answer: The test program below drives a sorting function and checks `two propert
     - The two properties checked are what make this a real test rather than an eyeball check. `isSorted` alone would pass a function that returns `{0,0,0,0,0}`; `isPermutation` alone would pass a function that does nothing. Both together are necessary and sufficient.
     - One further check worth adding for a `stable` sort: sort an array of records by one key and verify that records with equal keys keep their original relative order. Bubble sort with a strict `>` comparison is stable; changing it to `>=` silently breaks that, and only such a test would catch it.
 
-38. **How would you test an ATM in a distributed system?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1058 (ET: AUST)]*
+## 38. How would you test an ATM in a distributed system? *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1058 (ET: AUST)]*
 
 Answer: A distributed ATM system has one extra problem an isolated ATM does not: `many ATMs, one shared account balance, across an unreliable network`. So the testing has all the layers of ordinary ATM testing plus a set of distributed-system concerns.
 
@@ -4719,7 +4719,7 @@ Answer: A distributed ATM system has one extra problem an isolated ATM does not:
     ```
     - The principle that governs all of it: in a distributed system the interesting question is never "does a withdrawal work" but "`what state is everything left in when the network fails halfway through`". Every important test case therefore injects a failure at a specific point and then verifies that the account, the cash drawer and the journal still agree.
 
-39. **What is Alpha and Beta testing?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123 (ET: BREB)]*
+## 39. What is Alpha and Beta testing? *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123 (ET: BREB)]*
 
 Answer: Alpha testing
     - `Alpha testing` is the first stage of `acceptance testing`, carried out at the `developer's own site` by internal staff and sometimes a few invited customers, with the developers `present and watching`.
@@ -4782,7 +4782,7 @@ Answer: Alpha testing
 
    *Alpha testing happens **inside** the company, near the end of development; beta testing happens **outside**, with a limited group of real users, just before general release. (Diagram: GeeksforGeeks, "Alpha Testing".)*
 
-40. **A program sorts an array of integer. Write down the code that tests the sorting algorithm of written in a program.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1163-1164 (ET: N/A)]*
+## 40. A program sorts an array of integer. Write down the code that tests the sorting algorithm of written in a program. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1163-1164 (ET: N/A)]*
 
 Answer: The test program below drives the sorting function and checks `two properties` on every case: the output is in order, and it contains exactly the same elements as the input. Checking the order alone is not enough — a function returning all zeros is "sorted" but wrong.
 
@@ -4886,7 +4886,7 @@ Answer: The test program below drives the sorting function and checks `two prope
     - Both properties are needed and together they are sufficient: `isSorted` alone would accept a function that returns all zeros, and `isPermutation` alone would accept a function that does nothing. Neither check on its own is a test.
     - For a `stable` sort, add one more case: sort records by a single key and verify that records with equal keys keep their original relative order. Changing the comparison from `>` to `>=` silently breaks stability, and only such a test detects it.
 
-41. **Difference between black box and white box testing.** *[Palli Sanchay Bank Programmer 2018 compact it 1172 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
+## 41. Difference between black box and white box testing. *[Palli Sanchay Bank Programmer 2018 compact it 1172 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
 
 Answer: Difference between black box and white box testing
 
@@ -4948,7 +4948,7 @@ Answer: Difference between black box and white box testing
 
    *One table answers this: **basis of test cases**, **knowledge of code**, **who performs it**, **level it applies to**, and **type of defect found**. (Diagram: GeeksforGeeks, "Black Box Testing".)*
 
-42. **A program sorts an array of integer. Write down the code that tests the sorting algorithm of written** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
+## 42. A program sorts an array of integer. Write down the code that tests the sorting algorithm of written *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
 
 Answer: The test program below drives the sorting function and checks `two properties` on every case: the result is in order, and it contains exactly the same elements as the input. Order alone is not enough — a function that returns all zeros is "sorted" but wrong.
 
@@ -5052,9 +5052,9 @@ Answer: The test program below drives the sorting function and checks `two prope
     - The two checks are jointly necessary: `isSorted` alone accepts a function returning all zeros, and `isPermutation` alone accepts a function that does nothing. Either one on its own is not a test.
     - The boundary cases `n = 0` and `n = 1` are the ones that actually find defects in real sorting code, because `n - 1` in the loop bound becomes `-1` when `n` is zero. Any test suite for a sorting routine that omits the empty array is incomplete.
 
-## UML Diagrams (Class, Use Case, Sequence) (14)
+# UML Diagrams (Class, Use Case, Sequence) (14)
 
-1. **An e-commerce platform has Customers, Orders, and Payment methods (Credit Card, Mobile Banking). Draw a Class Diagram showing attributes, methods, and relationships (inheritance, association). [SO IT 25-07-2026]**
+## 1. An e-commerce platform has Customers, Orders, and Payment methods (Credit Card, Mobile Banking). Draw a Class Diagram showing attributes, methods, and relationships (inheritance, association). [SO IT 25-07-2026]
 
 Answer:
 
@@ -5118,7 +5118,7 @@ Answer:
    - Multiplicity must be written on both ends: `1 … *` reads "one customer, many orders".
    - A common mistake is drawing `CreditCard` as an *attribute* of `Order`. It must be a **class** inheriting from `Payment`, otherwise the inheritance the question asks for is not shown.
 
-2. **Draw a Use Case Diagram for an Online Banking System with two actors: Customer and Bank Admin.**
+## 2. Draw a Use Case Diagram for an Online Banking System with two actors: Customer and Bank Admin.
 
 Answer:
 
@@ -5175,7 +5175,7 @@ Answer:
 
    *Four symbols and nothing more: a **stick figure** for each actor, an **oval** for each use case, a **rectangle** for the system boundary, and **lines** joining actors to the use cases they take part in. `<<include>>` marks behaviour that always happens as part of another use case; `<<extend>>` marks behaviour that happens only sometimes. (Diagram: GeeksforGeeks, "Use Case Diagram".)*
 
-3. **Consider the following buy a product description. Customer browses catalog, selects items to buy and then goes to check out. Customer fills in shipping information (address, receive time). System presents full pricing information and customer fills in credit card information. System authorizes purchase, confirms sale and sends confirming email to customer. Draw a use case diagram for the above system.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 424 (ET: BIBM)]*
+## 3. Consider the following buy a product description. Customer browses catalog, selects items to buy and then goes to check out. Customer fills in shipping information (address, receive time). System presents full pricing information and customer fills in credit card information. System authorizes purchase, confirms sale and sends confirming email to customer. Draw a use case diagram for the above system. *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 424 (ET: BIBM)]*
 
 Answer:
 
@@ -5228,7 +5228,7 @@ Answer:
    - Do not turn every sentence into a use case. "Selects items to buy" is a step inside Browse Catalog, not a separate goal.
    - A use case diagram shows no sequence. The order of steps belongs in an **activity** or **sequence** diagram.
 
-4. **Draw a class diagram for an E-commerce website where customer can view different products, can pay either by card or cash.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 401 (ET: BUET)]*
+## 4. Draw a class diagram for an E-commerce website where customer can view different products, can pay either by card or cash. *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 401 (ET: BUET)]*
 
 Answer:
 
@@ -5288,7 +5288,7 @@ Answer:
    - `{abstract}` (or an italic class name) marks a class that can never be instantiated on its own.
    - If `Order` were also required, it would sit between `Customer` and `Product` with `Customer 1 — * Order` and `Order * — * Product`.
 
-5. **Library management class diagram:** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 380 (ET: BUET)]*
+## 5. Library management class diagram: *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 380 (ET: BUET)]*
 
 Answer:
 
@@ -5343,7 +5343,7 @@ Answer:
 
    *Every class is a three-part box: **name**, **attributes**, **operations**. Visibility is marked `+` public, `-` private, `#` protected. Multiplicity (`1`, `0..*`, `1..*`) is written at the ends of the association line. Get the notation right and any class-diagram question becomes a matter of listing the right classes. (Diagram: GeeksforGeeks, "Class Diagram".)*
 
-6. **Draw A class diagram. A token-ring based local area network (LAN) is a network consisting of nodes in which network packets are sent around. Every node has a unique name within the network, and refers to its next node. Different kinds of nodes exist: Workstations are originators of messages; servers and printers are network nodes that can receive messages. Packets contain an originator a destination and content, and are sent around on a network. A LAN is a circular configuration of nodes.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 438 (ET: BIBM)]*
+## 6. Draw A class diagram. A token-ring based local area network (LAN) is a network consisting of nodes in which network packets are sent around. Every node has a unique name within the network, and refers to its next node. Different kinds of nodes exist: Workstations are originators of messages; servers and printers are network nodes that can receive messages. Packets contain an originator a destination and content, and are sent around on a network. A LAN is a circular configuration of nodes. *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 438 (ET: BIBM)]*
 
 Answer:
 
@@ -5413,7 +5413,7 @@ Answer:
    - `Node` should be **abstract**: no plain "node" is ever created; every node is a workstation, a server or a printer.
    - `name` carries a `{unique}` constraint, because the question says every node has a unique name within the network.
 
-7. **(খ) একটি লাইব্রেরি ব্যবস্থাপনা সিস্টেম এর জন্যে Use Case Diagram অঙ্কন করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 621 (ET: N/A)]*
+## 7. (খ) একটি লাইব্রেরি ব্যবস্থাপনা সিস্টেম এর জন্যে Use Case Diagram অঙ্কন করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 621 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -5472,7 +5472,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *চারটি উপাদান — **Actor** (কাঠি-মানুষ), **Use case** (ডিম্বাকৃতি), **System boundary** (আয়তক্ষেত্র) এবং **সংযোগ রেখা**। `<<include>>` মানে সবসময় ঘটে, `<<extend>>` মানে শর্তসাপেক্ষে ঘটে। (Diagram: GeeksforGeeks, "Use Case Diagram".)*
 
-8. **How do you model the following situation with a UML class diagram the car fleet of a car rental contains multiple cars, one car belongs to exactly one car fleet.** *[BIWTA; Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
+## 8. How do you model the following situation with a UML class diagram the car fleet of a car rental contains multiple cars, one car belongs to exactly one car fleet. *[BIWTA; Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
 
 Answer:
 
@@ -5527,7 +5527,7 @@ Answer:
    - The diamond always sits on the **whole** side, never on the part side.
    - Write both multiplicities. `1` beside `CarFleet` and `*` (or `0..*`) beside `Car` is exactly what the question's two sentences say.
 
-9. **(ক) Typical web-based login system এর জন্য sequence diagram আঁকুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 778 (ET: N/A)]*
+## 9. (ক) Typical web-based login system এর জন্য sequence diagram আঁকুন। *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 778 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -5600,7 +5600,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *A sequence diagram reads **downwards in time**. Objects sit across the top; each has a dashed **lifeline** below it; a thin rectangle on a lifeline is an **activation**, the period the object is doing something; solid arrows are calls and dashed arrows are returns. For a login: `User → UI: enter credentials`, `UI → Controller: validate()`, `Controller → Database: query user`, `Database → Controller: record`, `Controller → UI: success/failure`, `UI → User: show page or error`. (Diagram: GeeksforGeeks, "Sequence Diagram".)*
 
-10. **(c) Explain different type of relationships that are used in a UML diagram.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
+## 10. (c) Explain different type of relationships that are used in a UML diagram. *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
 
     Answer: A UML class diagram shows classes **and the links between them**. UML defines six kinds of link, and the exam question is almost always about telling them apart.
 
@@ -5656,7 +5656,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *UML's fourteen diagram types fall into two families: **structural** (class, object, component, deployment, package) and **behavioural** (use case, sequence, activity, state, communication). (Diagram: GeeksforGeeks, "Unified Modeling Language (UML) Diagrams".)*
 
-11. **Write down the use case diagram for ATM.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162-1163 (ET: N/A)]*
+## 11. Write down the use case diagram for ATM. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162-1163 (ET: N/A)]*
 
     Answer:
 
@@ -5717,7 +5717,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *For an ATM the actors are the **Customer** and the **Bank**; the use cases are Insert Card, Enter PIN, Withdraw Cash, Deposit, Check Balance, Print Receipt. "Enter PIN" is `<<include>>`d by every transaction; "Print Receipt" is an `<<extend>>` because the customer may decline it. (Diagram: GeeksforGeeks, "Use Case Diagram".)*
 
-12. **Draw UML diagram of composite design pattern.** *[BPDB Assistant Engineer (CSE) 2018 compact it 1215 (ET: N/A)]*
+## 12. Draw UML diagram of composite design pattern. *[BPDB Assistant Engineer (CSE) 2018 compact it 1215 (ET: N/A)]*
 
     Answer: The **Composite** pattern is a **structural** design pattern that lets a client treat a **single object** and a **group of objects** in exactly the same way.
 
@@ -5784,7 +5784,7 @@ Answer: (Answered in English, as required for IT topics.)
     - Other real uses: GUI containers holding widgets and other containers, and an organisation chart of managers and employees.
     - `add()` and `remove()` can be declared in `Component` for full transparency (but then `Leaf` must refuse them), or only in `Composite` for full type safety. Both designs appear in textbooks.
 
-13. **Write the use cases of withdrawing money for ATM card.** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1223-1224 (ET: N/A)]*
+## 13. Write the use cases of withdrawing money for ATM card. *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1223-1224 (ET: N/A)]*
 
     Answer: A **use case** describes one complete goal an actor achieves with the system, written as a main success path plus its alternatives. Here is the full written use case for withdrawing money with an ATM card.
 
@@ -5839,7 +5839,7 @@ Answer: (Answered in English, as required for IT topics.)
     - A use case must cover its **exception paths**. Listing only the happy path (steps 1–13) loses most of the marks.
     - The use case describes **what** the system does, never how the screens or database tables are built.
 
-14. **Draw a high level use case diagram: Use case diagram for a visitor who want to login a page by using username password.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
+## 14. Draw a high level use case diagram: Use case diagram for a visitor who want to login a page by using username password. *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
 
     Answer:
 
@@ -5887,9 +5887,9 @@ Answer: (Answered in English, as required for IT topics.)
     - A use case diagram shows **no sequence and no decision logic**. The valid/invalid split above is a readability aid; strictly, the two outcomes belong in the written use case description or in an **activity diagram**.
     - Name each use case with a **verb phrase** stating a goal.
 
-## Software Architecture & Design Patterns (MVC) (13)
+# Software Architecture & Design Patterns (MVC) (13)
 
-1. **Why is it essential to maintain proper MVC structure in web applications?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
+## 1. Why is it essential to maintain proper MVC structure in web applications? *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
 
 Answer: Keeping a proper MVC structure matters because it is what keeps a web application **changeable**. Without it, the data access, the business rules and the HTML end up in one file, and every change risks breaking something unrelated.
 
@@ -5921,7 +5921,7 @@ Answer: Keeping a proper MVC structure matters because it is what keeps a web ap
 
    ***Model** = data and business rules, **View** = what the user sees, **Controller** = the part that takes input and decides what happens. Keeping them apart pays off in four ways: a designer can change the View without touching logic; the same Model can serve a web page and a mobile API; each part can be unit-tested alone; and several developers can work in parallel without colliding. Mix them and every change touches every file. (Diagram: GeeksforGeeks, "MVC Design Pattern".)*
 
-2. **What is MVC? Write down the MVC design pattern.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 502 (ET: N/A)]*
+## 2. What is MVC? Write down the MVC design pattern. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 502 (ET: N/A)]*
 
 Answer: **MVC (Model-View-Controller)** is an architectural pattern that splits an application into **three** connected parts, each with one clear responsibility, so that each can be changed without disturbing the others.
 
@@ -5962,7 +5962,7 @@ Answer: **MVC (Model-View-Controller)** is an architectural pattern that splits 
    - Frameworks that use it: Laravel and CodeIgniter (PHP), Django (Python, which calls it MVT), Spring MVC (Java), ASP.NET MVC, Ruby on Rails.
    - Related patterns: **MVP** (a Presenter sits between, and the View is fully passive) and **MVVM** (a ViewModel with two-way data binding, used in Angular and WPF).
 
-3. **Name of few architecture in design pattern.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 503 (ET: N/A)]*
+## 3. Name of few architecture in design pattern. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 503 (ET: N/A)]*
 
 Answer: The question asks for **architectural patterns** — the large-scale patterns that decide how a whole system is organised, as opposed to the small object-level design patterns such as Singleton or Observer.
 
@@ -5990,7 +5990,7 @@ Answer: The question asks for **architectural patterns** — the large-scale pat
    - Do not mix the two levels. **Architectural patterns** shape the whole system (MVC, layered, microservices); **design patterns** shape a few classes (Singleton, Factory, Observer, Strategy).
    - One system usually uses several at once: a microservice can be internally layered, and each service can use MVC.
 
-4. **We are going to create a Shape interface and concrete classes implementing the Shape interface. A facade class ShapeMaker is defined as a next step. ShapeMaker class uses the concrete classes to delegate user calls to these classes. FacadePatternDemo, our demo class, will use ShapeMaker class to show the results.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 450 (ET: BUET)]*
+## 4. We are going to create a Shape interface and concrete classes implementing the Shape interface. A facade class ShapeMaker is defined as a next step. ShapeMaker class uses the concrete classes to delegate user calls to these classes. FacadePatternDemo, our demo class, will use ShapeMaker class to show the results. *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 450 (ET: BUET)]*
 
 Answer: What is described is the **Facade design pattern** — a **structural** pattern that puts **one simplified interface in front of a complicated subsystem**.
 
@@ -6080,7 +6080,7 @@ Answer: What is described is the **Facade design pattern** — a **structural** 
    - A facade **does not hide** the subsystem; a client that needs the full power can still use `Circle` directly. It only offers an easier door.
    - Do not confuse it with **Adapter** (changes an interface so two incompatible things fit) or **Proxy** (same interface, but controls access). Facade **simplifies**; Adapter **converts**; Proxy **guards**.
 
-5. **Define design pattern. Write about singleton pattern.** *[BREB Assistant Programmer 18.02.2023 compact it 469 (ET: N/A)]*
+## 5. Define design pattern. Write about singleton pattern. *[BREB Assistant Programmer 18.02.2023 compact it 469 (ET: N/A)]*
 
 Answer:
 
@@ -6138,7 +6138,7 @@ Answer:
    - "One instance" is the whole point — if two objects would be harmless, you do not need a Singleton.
    - In modern code, **dependency injection** is often preferred: you still have one instance, but the container supplies it, so it can be replaced in tests.
 
-6. **What is software design pattern? What are the advantages?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 471 (ET: N/A)]*
+## 6. What is software design pattern? What are the advantages? *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 471 (ET: N/A)]*
 
 Answer:
 
@@ -6171,7 +6171,7 @@ Answer:
    - Exam-ready definition: *a reusable template solution to a recurring design problem, describing the problem, the solution and the consequences.*
    - Know the three categories and two or three examples from each — that is what most questions ask for.
 
-7. **(ক) 'ATM machine' এর Software Structure আঁকুন।** *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
+## 7. (ক) 'ATM machine' এর Software Structure আঁকুন। *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) An ATM's software is built as a **layered structure**: each layer talks only to the layer directly below it.
 
@@ -6229,7 +6229,7 @@ Answer: (Answered in English, as required for IT topics.) An ATM's software is b
    - The most important rule in the whole design: **dispensing cash and debiting the account must be one atomic transaction.** If the dispenser jams after the debit, the debit must be reversed automatically.
    - A real ATM also runs a **journal/audit log** and an **error and recovery module** alongside these layers.
 
-8. **Imagine a scenario where new child classes are introduced frequently from a basic class. The method calling sequences for every child class are the same but the implementation is different among the child classes. Here which design pattern would you like to apply? Explain the reasons with examples to support your answer.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 639 (ET: N/A)]*
+## 8. Imagine a scenario where new child classes are introduced frequently from a basic class. The method calling sequences for every child class are the same but the implementation is different among the child classes. Here which design pattern would you like to apply? Explain the reasons with examples to support your answer. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 639 (ET: N/A)]*
 
 Answer: The **Template Method pattern** fits this scenario.
 
@@ -6298,7 +6298,7 @@ Answer: The **Template Method pattern** fits this scenario.
    - Mark the template method `final`. If a subclass can reorder the steps, the pattern's guarantee is gone.
    - It is a **behavioural** pattern, and the classic real example is a framework calling your code — `onCreate()`, `onStart()`, `onResume()` in Android.
 
-9. **(ii) Design the communication for the user login system for an MVC pattern framework.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
+## 9. (ii) Design the communication for the user login system for an MVC pattern framework. *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -6356,7 +6356,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *A login in MVC: the **View** shows the form; the **Controller** receives the posted username and password; the **Controller** asks the **Model** to check them against the user table; the Model returns true or false; the Controller either starts a session and redirects to the dashboard View, or returns the login View with an error message. No SQL in the View, no HTML in the Model. (Diagram: GeeksforGeeks, "MVC Design Pattern".)*
 
-10. **(i) MVC framework কী? এর সুবিধাগুলো লিখুন।** *[BPSC Assistant Network Engineer 2020 compact it 960 (ET: N/A)]*
+## 10. (i) MVC framework কী? এর সুবিধাগুলো লিখুন। *[BPSC Assistant Network Engineer 2020 compact it 960 (ET: N/A)]*
 
     Answer: (Answered in English, as required for IT topics.)
 
@@ -6401,7 +6401,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *সুবিধা — কাজ ভাগ হয়ে যায় (separation of concerns), একই Model একাধিক View-তে ব্যবহার করা যায়, আলাদা আলাদা অংশ আলাদাভাবে পরীক্ষা করা যায়, দল সমান্তরালে কাজ করতে পারে, এবং পরিবর্তন করলে তার প্রভাব এক জায়গাতেই সীমাবদ্ধ থাকে। (Diagram: GeeksforGeeks, "MVC Design Pattern".)*
 
-11. **MVC framework কী? MVC Framework এর সুবিধাসমূহ লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1021 (ET: N/A)]*
+## 11. MVC framework কী? MVC Framework এর সুবিধাসমূহ লিখুন? *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1021 (ET: N/A)]*
 
     Answer: (Answered in English, as required for IT topics.)
 
@@ -6447,7 +6447,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *MVC একটি architectural pattern যা অ্যাপ্লিকেশনকে তিনটি দায়িত্বে ভাগ করে — তথ্য (Model), উপস্থাপন (View) এবং নিয়ন্ত্রণ (Controller)। Laravel, Django, ASP.NET MVC, Spring MVC — সবই এই কাঠামোর উপর দাঁড়ানো। (Diagram: GeeksforGeeks, "MVC Design Pattern".)*
 
-12. **What is MVC? Write down the MVC design pattern.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175-1176 (ET: N/A)]*
+## 12. What is MVC? Write down the MVC design pattern. *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175-1176 (ET: N/A)]*
 
     Answer: **MVC (Model-View-Controller)** is an architectural pattern that separates an application's **data**, its **user interface** and its **control logic** into three components, each able to change without forcing changes in the other two.
 
@@ -6486,7 +6486,7 @@ Answer: (Answered in English, as required for IT topics.)
     - Used by **Laravel, CodeIgniter, Django, Spring MVC, ASP.NET MVC** and **Ruby on Rails**.
     - Related patterns: **MVP**, where a Presenter does all the work and the View is completely passive, and **MVVM**, which adds two-way data binding through a ViewModel.
 
-13. **Explain desin pattern MVC with appropriate figure.** *[NESCO Manager (Software) 2018 compact it 1209 (ET: N/A)]*
+## 13. Explain desin pattern MVC with appropriate figure. *[NESCO Manager (Software) 2018 compact it 1209 (ET: N/A)]*
 
     Answer: **MVC (Model-View-Controller)** is an architectural design pattern that divides an application into three parts — the **Model** (data and business rules), the **View** (what the user sees) and the **Controller** (what to do with the user's input) — so that each one can be changed independently.
 
@@ -6539,9 +6539,9 @@ Answer: (Answered in English, as required for IT topics.)
 
    *Follow one request through: the user clicks → the **Controller** receives it → the Controller asks the **Model** for data → the Model queries the database and returns objects → the Controller hands them to the **View** → the View renders HTML → the user sees the page. The View never talks to the database, and the Model never produces HTML. (Diagram: GeeksforGeeks, "MVC Design Pattern".)*
 
-## Software Requirements Engineering (10)
+# Software Requirements Engineering (10)
 
-1. **What is the difference between functional and non-functional requirements? What is requirement validation?** *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
+## 1. What is the difference between functional and non-functional requirements? What is requirement validation? *[Combined Bank Officer (IT) 03.01.2026 debug it (ET: N/A)]*
 
 Answer: The question has two parts — the comparison, then requirement validation.
 
@@ -6601,7 +6601,7 @@ Answer: The question has two parts — the comparison, then requirement validati
 
    *Validation is the fourth step of that cycle — it comes after the SRS is written and before the design work begins. (Diagram: GeeksforGeeks, "Requirements Engineering Process".)*
 
-2. **Which of the following are not needed in software Requirement Specifications (SRS)?** *[BCIC Assistant Programmer 14.02.2025 compact it 1330 (ET: BUET)]*
+## 2. Which of the following are not needed in software Requirement Specifications (SRS)? *[BCIC Assistant Programmer 14.02.2025 compact it 1330 (ET: BUET)]*
    * (a) Functional Requirments
    * (b) Non- Functional Requirments
    * (c) Testing Requirments
@@ -6632,7 +6632,7 @@ Answer: **(c) Testing Requirements.**
    - The SRS is still the **source** of the test cases — testers read it to write them — but the test cases themselves live outside it.
    - A good requirement must be **verifiable**, so an SRS does say *how well* something must perform ("within 2 seconds"). That is a requirement, not a test case.
 
-3. **(b) Which contents shoud be consider when you setup a new system?** *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)]*
+## 3. (b) Which contents shoud be consider when you setup a new system? *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)]*
 
 Answer: Setting up a new system means more than buying hardware. The contents below are the standard checklist, grouped so that nothing important is missed.
 
@@ -6676,7 +6676,7 @@ Answer: Setting up a new system means more than buying hardware. The contents be
    - The item most often forgotten is **data migration** from the old system — it is usually harder and slower than building the new system itself.
    - Decide the **changeover strategy** early: running old and new in parallel is safest but costs the most; a direct switch is cheapest but has no way back.
 
-4. **(ক) Software development এর ক্ষেত্রে কত প্রকার requirements পাওয়া যায়। উদাহরণসহ requirements সমূহ লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
+## 4. (ক) Software development এর ক্ষেত্রে কত প্রকার requirements পাওয়া যায়। উদাহরণসহ requirements সমূহ লিখুন। *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Requirements are divided into **two main types**, and each of these is divided further.
 
@@ -6714,7 +6714,7 @@ Answer: (Answered in English, as required for IT topics.) Requirements are divid
 
    *তিন ভাগে — **Functional** (সিস্টেম কী করবে: "ব্যবহারকারী লগইন করতে পারবেন"), **Non-functional** (কতটা ভালোভাবে করবে: গতি, নিরাপত্তা, নির্ভরযোগ্যতা, ব্যবহারযোগ্যতা), এবং **Domain requirement** (ঐ ব্যবসা-ক্ষেত্রের নিজস্ব নিয়ম: ব্যাংকের সুদ গণনার নিয়ম)। (Diagram: GeeksforGeeks, "Types of Software Requirements".)*
 
-5. **You have been given a responsibility to elicit requirements from a customer, who tells you that he is too busy to meet with you. What should you do?** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 639 (ET: N/A)]*
+## 5. You have been given a responsibility to elicit requirements from a customer, who tells you that he is too busy to meet with you. What should you do? *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 639 (ET: N/A)]*
 
 Answer: A busy customer is a normal situation in requirements elicitation, not a dead end. The goal is to get good requirements while using **as little of the customer's time as possible**, and to make every minute you do get count.
 
@@ -6759,7 +6759,7 @@ Answer: A busy customer is a normal situation in requirements elicitation, not a
 
    *When the customer cannot say what he wants, elicitation techniques do the work for him: **interviews**, **observing the existing manual process**, **studying the current documents and forms**, **prototyping** (show a mock screen and let him react), **brainstorming workshops**, and **questionnaires** for a large user base. Prototyping is the strongest of these — people recognise what they want far more easily than they can describe it. (Diagram: GeeksforGeeks, "Requirements Engineering Process".)*
 
-6. **(খ) Software Requirement Specification (SRS) বলতে কি বুঝায়? Software Development এর কোন ধাপে SRS তৈরি করা হয়?** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 768 (ET: N/A)]*
+## 6. (খ) Software Requirement Specification (SRS) বলতে কি বুঝায়? Software Development এর কোন ধাপে SRS তৈরি করা হয়? *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 768 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -6802,7 +6802,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***SRS (Software Requirement Specification)** হলো সেই দলিল যেখানে সিস্টেমের সব functional ও non-functional requirement লিখিতভাবে থাকে — গ্রাহক ও ডেভেলপার দুই পক্ষের মধ্যে চুক্তির মতো কাজ করে। এটি তৈরি হয় SDLC-র **requirement analysis** ধাপে, অর্থাৎ design শুরুর ঠিক আগে। (Diagram: GeeksforGeeks, "Requirements Engineering Process".)*
 
-7. **Assume that you are going to implement an ecommerce site of "XYZ" company. The CEO of the company is Mr. X. You have to identify the following: (i) Stakeholder (ii) Functional requirements (iii) Non-functional requirements (iv) Deployment requirements** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
+## 7. Assume that you are going to implement an ecommerce site of "XYZ" company. The CEO of the company is Mr. X. You have to identify the following: (i) Stakeholder (ii) Functional requirements (iii) Non-functional requirements (iv) Deployment requirements *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
 
 Answer: An e-commerce site for "XYZ", with Mr. X as CEO.
 
@@ -6858,7 +6858,7 @@ Answer: An e-commerce site for "XYZ", with Mr. X as CEO.
    - Stakeholders are not only users. Forgetting the courier partner or the payment provider is a classic mistake, and both impose real requirements.
    - Part (iv) is about **running** the system, not building it — hosting, certificates, environments, monitoring and backup, never features.
 
-8. **Software Requirement Specification (SRS) বলতে কী বোঝেন? Software development -এর কোন স্তরে SRS প্রস্তুত করা হয়?** *[41th BCS 2021 compact it 881 (ET: N/A)]*
+## 8. Software Requirement Specification (SRS) বলতে কী বোঝেন? Software development -এর কোন স্তরে SRS প্রস্তুত করা হয়? *[41th BCS 2021 compact it 881 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -6914,7 +6914,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *SRS একটি সম্পূর্ণ দলিল — ভূমিকা, সামগ্রিক বর্ণনা, নির্দিষ্ট requirement, বাহ্যিক interface, এবং non-functional শর্তাবলি। ভালো SRS-এর গুণ — সম্পূর্ণ, সঙ্গতিপূর্ণ, দ্ব্যর্থহীন, যাচাইযোগ্য ও পরিবর্তনযোগ্য। (Diagram: GeeksforGeeks, "Requirements Engineering Process".)*
 
-9. **(ক) Feasibility Test কী? সফটওয়্যার উন্নয়নে উহার প্রয়োজনীয়তা বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1087 (ET: N/A)]*
+## 9. (ক) Feasibility Test কী? সফটওয়্যার উন্নয়নে উহার প্রয়োজনীয়তা বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1087 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -6946,7 +6946,7 @@ Answer: (Answered in English, as required for IT topics.)
    - A feasibility study is **not** requirement analysis. It asks *whether* to build; requirement analysis asks *what* to build.
    - "Economically feasible" is the one most often decided wrongly, because the **running cost** after go-live — hosting, support, licences, training — is forgotten.
 
-10. **(খ) Feasibility Analysis এর বিভিন্ন ধাপসমূহের সংক্ষিপ্ত বিবরণ দিন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1087 (ET: N/A)]*
+## 10. (খ) Feasibility Analysis এর বিভিন্ন ধাপসমূহের সংক্ষিপ্ত বিবরণ দিন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1087 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) "Feasibility analysis" is asked about in two ways. Both are given below, because exam questions use "ধাপ" for either.
 
@@ -6986,11 +6986,11 @@ Answer: (Answered in English, as required for IT topics.) "Feasibility analysis"
    - The output is a **feasibility report**, and its most important line is the **recommendation**, not the analysis.
    - A common mistake is studying only technical feasibility. A system that *can* be built is useless if nobody will use it or if it costs more than it saves.
 
-## Software Project Management & Organization (10)
+# Software Project Management & Organization (10)
 
-### Project Management & Team Leadership (7)
+## Project Management & Team Leadership (7)
 
-1. **সংগঠনিক নির্দেশকগুলো কী?** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+### 1. সংগঠনিক নির্দেশকগুলো কী? *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) "সাংগঠনিক নির্দেশক" is read here as **organisational directives** — the standing rules, standards and policies that an organisation's management lays down, which **every project inside that organisation must follow**. They are given to the project; the project does not choose them.
 
@@ -7021,7 +7021,7 @@ Answer: (Answered in English, as required for IT topics.) "সাংগঠনি
    - Directives are organisation-wide and long-lived; **project plans** are project-specific and change often. Do not confuse the two.
    - In the PMBOK vocabulary these are **Organisational Process Assets** and **Enterprise Environmental Factors** — the same idea under a different name.
 
-2. **Which you build about real life software project? What problems you faced during that time and how to solve this?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
+### 2. Which you build about real life software project? What problems you faced during that time and how to solve this? *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
 Answer: This is an open, experience-based question. The examiner is not checking the project — they are checking whether you can **name a real problem, say what you did about it, and say what the result was**. Keep to one project, three problems, and a clear fix for each.
 
@@ -7054,7 +7054,7 @@ Answer: This is an open, experience-based question. The examiner is not checking
    - Answer the three parts in order: the project, the problems, the solutions. Do not spend the whole answer describing the project.
    - Give **concrete, technical** fixes — iterations, prototypes, version control, CI — not vague ones like "we communicated better".
 
-3. **Project management related question (what are the approaches)** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 520 (ET: MIST)]*
+### 3. Project management related question (what are the approaches) *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 520 (ET: MIST)]*
 
 Answer: "Approach" here means the way a software project is planned, scheduled and controlled. The main approaches are below.
 
@@ -7093,7 +7093,7 @@ Answer: "Approach" here means the way a software project is planned, scheduled a
    - The honest one-line answer: **plan-driven when you know what you are building; adaptive when you do not.**
    - CPM, PERT and Gantt are **techniques**, not methodologies — they are used inside whichever approach is chosen.
 
-4. **(খ) User story ও Product backlog কী?** *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
+### 4. (খ) User story ও Product backlog কী? *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Both come from Scrum. One is a single item of work; the other is the ordered list those items live in.
 
@@ -7134,7 +7134,7 @@ Answer: (Answered in English, as required for IT topics.) Both come from Scrum. 
    - Keep the two backlogs apart: the **product backlog** holds everything that might be built; the **sprint backlog** holds only what this sprint committed to.
    - A user story is **not** a task. "Reset password" is a story; "create the email template" and "write the token table" are tasks under it.
 
-5. **Assume you are a project manager and your job is to develop an application which is similar to what you have developed is past only larger and complex. The customer has documented the requirements clearly. What team structure would you choose in this case and why?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 759 (ET: N/A)]*
+### 5. Assume you are a project manager and your job is to develop an application which is similar to what you have developed is past only larger and complex. The customer has documented the requirements clearly. What team structure would you choose in this case and why? *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 759 (ET: N/A)]*
 
 Answer: A **Chief Programmer Team** — a centralised, hierarchical structure — is the right choice here.
 
@@ -7178,7 +7178,7 @@ Answer: A **Chief Programmer Team** — a centralised, hierarchical structure �
    - Name the **backup programmer** explicitly — the one real weakness of this structure is that it depends on one person, and the backup role exists precisely to cover that.
    - The reasoning the examiner wants: *clear requirements + familiar problem + large size → coordination matters more than exploration → centralised team.*
 
-6. **Qualification of a good team leader.** *[NESCO Manager (Software) 2018 compact it 1208-1209 (ET: N/A)]*
+### 6. Qualification of a good team leader. *[NESCO Manager (Software) 2018 compact it 1208-1209 (ET: N/A)]*
 
 Answer: A team leader in software is judged on three things together — technical credibility, people skills, and delivery.
 
@@ -7212,7 +7212,7 @@ Answer: A team leader in software is judged on three things together — technic
    - The single most important quality on a software team is **honest status reporting**. Almost every late project was reported as "on track" until very near the end.
    - Technical skill alone is not leadership. A brilliant programmer who cannot delegate or communicate usually makes a poor team leader.
 
-7. **Write down pros and cons over qualification candidate.** *[NESCO Manager (Software) 2018 compact it 1210-1211 (ET: N/A)]*
+### 7. Write down pros and cons over qualification candidate. *[NESCO Manager (Software) 2018 compact it 1210-1211 (ET: N/A)]*
 
 Answer: Read as: **the advantages and disadvantages of selecting candidates on the basis of formal qualifications** (degrees and certificates).
 
@@ -7249,9 +7249,9 @@ Answer: Read as: **the advantages and disadvantages of selecting candidates on t
    - Keep the structure: pros, cons, then a balanced recommendation. An answer that only attacks degrees, or only defends them, loses marks.
    - For public-sector recruitment in Bangladesh the qualification requirement is usually **fixed by the recruitment rules**, so the practical advice is to add a work-sample test *after* the qualification filter, not to replace it.
 
-### Version Control & Software Maintenance (3)
+## Version Control & Software Maintenance (3)
 
-1. **What is Software Maintenance? Discuss its four major types: Corrective, Adaptive, Perfective, and Preventive Maintenance with appropriate examples.** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+### 1. What is Software Maintenance? Discuss its four major types: Corrective, Adaptive, Perfective, and Preventive Maintenance with appropriate examples. *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: `Software Maintenance` is the process of updating, fixing, and improving software after it has been delivered to users. Its goal is to keep the system bug-free, compatible with new environments, and useful as business needs change.
 
@@ -7269,7 +7269,7 @@ Answer: Read as: **the advantages and disadvantages of selecting candidates on t
    - **4. Preventive Maintenance:** Cleaning up code and fixing hidden weaknesses *before* they cause future failures.
      - *Example:* Refactoring messy legacy code, updating outdated libraries, and improving documentation so future changes are safer.
 
-2. **a) What is conflict in git? How to resolve it?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
+### 2. a) What is conflict in git? How to resolve it? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
 
 Answer:
 
@@ -7326,7 +7326,7 @@ Answer:
    - Never commit a file that still contains `<<<<<<<` — it is the single most common accident, and it breaks the build immediately.
    - If the merge becomes a mess, `git merge --abort` is completely safe: it puts everything back the way it was.
 
-3. **b) Write down the difference between Patch and Upgrade.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
+### 3. b) Write down the difference between Patch and Upgrade. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
 
 Answer:
 
@@ -7357,11 +7357,11 @@ Answer:
    - A **service pack** sits between the two: a bundle of many patches, sometimes with small feature additions, but not a new version.
    - Practical rule: **apply security patches at once; plan upgrades.** A patch is low risk and high urgency; an upgrade is the opposite.
 
-## Software Design Principles (Coupling & Cohesion) (5)
+# Software Design Principles (Coupling & Cohesion) (5)
 
-### Software Design Principles (4)
+## Software Design Principles (4)
 
-1. **Write concepts of Coupling and Cohesion with Example?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
+### 1. Write concepts of Coupling and Cohesion with Example? *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 
 Answer: Coupling and cohesion are the two measures used to judge whether a design is modular. They are always discussed together, because a good design needs them to move in opposite directions.
 
@@ -7411,7 +7411,7 @@ Answer: Coupling and cohesion are the two measures used to judge whether a desig
    - Quick test for cohesion: describe the module in one sentence. If the sentence needs an "and", cohesion is probably too low.
    - Quick test for coupling: if changing module A forces you to open module B, they are too tightly coupled.
 
-2. **Software design table matching.......** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
+### 2. Software design table matching....... *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
 
    Answer: The original question was a **matching exercise** and the two columns were not captured when this paper was collected — only the heading "Software design table matching" survives. The table below gives the matches that these papers ask for, so the question can still be revised from it.
 
@@ -7459,7 +7459,7 @@ Answer: Coupling and cohesion are the two measures used to judge whether a desig
    - The one match that is asked most often: **low coupling and high cohesion** together are the definition of a good modular design.
    - Watch the two pairs that are easy to swap: **coupling is between modules, cohesion is inside one module**; and **HLD is architecture, LLD is the logic inside a module**.
 
-3. **(ক) Modularization কী? উহার সুবিধা সম্পর্কে লিখুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 602 (ET: N/A)]*
+### 3. (ক) Modularization কী? উহার সুবিধা সম্পর্কে লিখুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 602 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -7501,7 +7501,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    ***Modularization** হলো বড় সিস্টেমকে ছোট ছোট স্বাধীন মডিউলে ভাগ করা, যেখানে প্রতিটি মডিউল একটি নির্দিষ্ট কাজ করে। সুবিধা — আলাদাভাবে তৈরি ও পরীক্ষা করা যায়, পুনঃব্যবহার করা যায়, রক্ষণাবেক্ষণ সহজ হয়, একাধিক ডেভেলপার সমান্তরালে কাজ করতে পারেন, এবং একটি মডিউলের পরিবর্তন অন্যটিকে ভাঙে না। ভালো মডিউলারাইজেশনের মাপকাঠি — **উচ্চ cohesion, নিম্ন coupling**। (Diagram: GeeksforGeeks, "Coupling and Cohesion".)*
 
-4. **(খ) Software interface কত প্রকার ও কী কী? Interfacing এর ক্ষেত্রে কী কী error পাওয়া যেতে পারে?** *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
+### 4. (খ) Software interface কত প্রকার ও কী কী? Interfacing এর ক্ষেত্রে কী কী error পাওয়া যেতে পারে? *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -7540,9 +7540,9 @@ Answer: (Answered in English, as required for IT topics.)
    - Remember the key distinction: a **protocol** is the rule between the *same* layer on two different machines; an **interface** is the rule between *adjacent* layers or components.
    - The most dangerous error in the table is **error-handling mismatch**, because the system keeps running and gives wrong answers instead of failing visibly.
 
-### UI Design Mistakes (1)
+## UI Design Mistakes (1)
 
-1. **What is the common mistake of UI design?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
+### 1. What is the common mistake of UI design? *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036 (ET: BUET)]*
 
 Answer: The mistakes below are the ones that appear again and again in real interfaces. The thread running through all of them is the same: the interface was designed around the **system** or the **developer**, not around the **user's task**.
 
@@ -7600,9 +7600,9 @@ Answer: The mistakes below are the ones that appear again and again in real inte
 
    ***Cohesion** measures how strongly the pieces **inside** one module belong together. High cohesion is good: the module does one job and does it completely. Worst to best: coincidental, logical, temporal, procedural, communicational, sequential, functional cohesion. The design rule is one line — **high cohesion, low coupling**. (Diagram: GeeksforGeeks, "Coupling and Cohesion".)*
 
-## Software Cost Estimation & Build vs Buy Decisions (4)
+# Software Cost Estimation & Build vs Buy Decisions (4)
 
-1. **If you are CEO of a software company. You need to develop an ERP software from following three options (i) Buy (ii) Build (iii) Open Source Modification** *[NWPGCL Assistant Manager (ICT) 12.01.2024 compact it 292 (ET: BUET)]*
+## 1. If you are CEO of a software company. You need to develop an ERP software from following three options (i) Buy (ii) Build (iii) Open Source Modification *[NWPGCL Assistant Manager (ICT) 12.01.2024 compact it 292 (ET: BUET)]*
 
 Answer: This is a **decision-tree / expected-cost** problem. The rule is simple: for each option work out the **expected cost** = Σ (probability × cost), then choose the lowest.
 
@@ -7657,7 +7657,7 @@ Answer: This is a **decision-tree / expected-cost** problem. The rule is simple:
    - The probabilities on each branch must add up to 1. Check that before calculating — it is the quickest way to catch a misread table.
    - Expected cost is the right criterion only when the decision is repeated or the amounts are survivable. For a one-off decision that could bankrupt the company, the **worst case** matters more than the average.
 
-2. **Given the following values, compute function point when all complexity adjustment factor (CAF) and weighting factors are average.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 492 (ET: N/A)]*
+## 2. Given the following values, compute function point when all complexity adjustment factor (CAF) and weighting factors are average. *[Combined Bank Assistant Programmer 09.06.2023 compact it 492 (ET: N/A)]*
 
 Answer: **Function Point (FP)** analysis measures the size of software from the **functionality the user sees**, so it is independent of the programming language and of how the code is written.
 
@@ -7716,7 +7716,7 @@ Answer: **Function Point (FP)** analysis measures the size of software from the 
    - From FP you can estimate effort: $\text{effort} = \text{FP} \div \text{productivity}$ (FP per person-month), and lines of code: $\text{LOC} = \text{FP} \times$ the language factor (about 53 for Java, 128 for C).
    - FP is measured from the **requirements**, so it can be computed long before any code exists — which is exactly why it is used for early estimation.
 
-3. **Your company earn a contract to develop a system for a government agency. The project team is considering whether to build the system from scratch, or reuse existing partial-experience components, or buy an available software product and modify it to meet the requirement. As analyst you have made a decision tree as a figure.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 459 (ET: BUET)]*
+## 3. Your company earn a contract to develop a system for a government agency. The project team is considering whether to build the system from scratch, or reuse existing partial-experience components, or buy an available software product and modify it to meet the requirement. As analyst you have made a decision tree as a figure. *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 459 (ET: BUET)]*
 
 Answer: The decision has three branches — **build**, **reuse** or **buy and modify** — and the analyst's job is to put a cost, a time and a risk on each one and pick the branch with the best expected outcome.
 
@@ -7771,7 +7771,7 @@ Answer: The decision has three branches — **build**, **reuse** or **buy and mo
 
    *A build-versus-buy decision needs a number on the "build" side, and that number comes from an estimation model: **COCOMO** from estimated size, or **function points** from the counted inputs, outputs, enquiries, files and interfaces. Compare that against the licence plus customisation plus annual maintenance cost of buying. (Diagram: GeeksforGeeks, "COCOMO Model".)*
 
-4. **Which factors are to be consider as software pricing?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 678 (ET: N/A)]*
+## 4. Which factors are to be consider as software pricing? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 678 (ET: N/A)]*
 
 Answer: An important idea first: **price is not the same as cost.** Cost is what it takes us to build the software; price is what we choose to charge. Price = cost + profit, **adjusted** by a number of business factors.
 
@@ -7813,9 +7813,9 @@ Answer: An important idea first: **price is not the same as cost.** Cost is what
 
    *Pricing is driven by **size** (lines of code or function points), **project type** (COCOMO's organic, semi-detached or embedded), **team experience and productivity**, **schedule pressure** (a compressed deadline costs more, not less), **required reliability and security**, **tools and platform**, plus the market factors — competition, the customer's budget, the value of winning the contract, and the risk of change. (Diagram: GeeksforGeeks, "COCOMO Model".)*
 
-## IT Governance, Audit & Risk Management (4)
+# IT Governance, Audit & Risk Management (4)
 
-1. **Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme.** *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 310 (ET: BIBM)]*
+## 1. Difference between: Policy, Guideline, Procedure; why auditor must focus on control as a system? Explain four types of risks auditor faces, Explain each of theme. *[Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024 compact it 310 (ET: BIBM)]*
 
 Answer:
    | Term | Meaning |
@@ -7832,7 +7832,7 @@ Answer:
    - Detection Risk: the risk that the auditor's own testing fails to catch a material misstatement.
    - Business Risk: the overall risk to the organization's objectives, from external factors like market or regulatory change.
 
-2. **A bank has association with two different service providers as their payment gateways. The bank hires Mr. X to audit the payment gateway based on risk and threat detection. Which possible scenarios Mr. X will face?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 443 (ET: BIBM)]*
+## 2. A bank has association with two different service providers as their payment gateways. The bank hires Mr. X to audit the payment gateway based on risk and threat detection. Which possible scenarios Mr. X will face? *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 443 (ET: BIBM)]*
 
 Answer: Mr. X is auditing **two different payment gateways used by one bank**. The fact that there are *two* providers is the heart of the question: every risk below comes either from one provider alone or from the **seam between them**.
 
@@ -7880,7 +7880,7 @@ Answer: Mr. X is auditing **two different payment gateways used by one bank**. T
    - The single most valuable audit point here is this: **using two providers improves availability but doubles the attack surface**, and the bank's security level is set by the weaker of the two.
    - Reconciliation between two gateways is the finding that appears most often in practice, and it is also the one that costs real money.
 
-3. **(ক) Software risk কত প্রকার ও কী কী? Risk management process চিত্রের মাধ্যমে বুঝিয়ে লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 709 (ET: N/A)]*
+## 3. (ক) Software risk কত প্রকার ও কী কী? Risk management process চিত্রের মাধ্যমে বুঝিয়ে লিখুন। *[Software Assistant Programmer 13.10.2022 compact it 709 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -7919,7 +7919,7 @@ Answer: (Answered in English, as required for IT topics.)
    - It is a **loop, not a checklist.** The register is reviewed at every milestone, because risks change and new ones appear.
    - "Risk" is not the same as "problem". Once it has happened it is no longer a risk — it is an issue, and it is handled by the contingency plan, not by the risk process.
 
-4. **Draw risk analysis digram.** *[NESCO Manager (Software) 2018 compact it 1210 (ET: N/A)]*
+## 4. Draw risk analysis digram. *[NESCO Manager (Software) 2018 compact it 1210 (ET: N/A)]*
 
 Answer: **Risk analysis** is the second step of risk management: every identified risk is given a **probability** and an **impact**, and the two together decide its priority.
 
@@ -7974,9 +7974,9 @@ Answer: **Risk analysis** is the second step of risk management: every identifie
    - The output of risk analysis is a **prioritised risk register**, not just a list. Priority comes from **probability × impact**, and that product is the single most asked formula in this topic.
    - A low-probability, catastrophic risk (total data loss) can outrank a high-probability, trivial one — which is exactly why the two factors are multiplied rather than judged separately.
 
-## Data Flow Diagrams (DFD) (2)
+# Data Flow Diagrams (DFD) (2)
 
-1. **(ক) Data Flow diagram (DFD) কী? DFD- তে কী কী Symbols ব্যবহার করা হয়?** *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
+## 1. (ক) Data Flow diagram (DFD) কী? DFD- তে কী কী Symbols ব্যবহার করা হয়? *[Software Assistant Programmer 13.10.2022 compact it 707 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -8025,7 +8025,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *চারটি চিহ্ন — **External entity** (বর্গক্ষেত্র: সিস্টেমের বাইরের উৎস বা গন্তব্য), **Process** (বৃত্ত বা গোলাকার আয়তক্ষেত্র: যে কাজটি তথ্য রূপান্তর করে), **Data store** (দুই রেখার মাঝে নাম: যেখানে তথ্য জমা থাকে), এবং **Data flow** (তীর: তথ্য কোন দিকে যাচ্ছে)। **Level 0 (context diagram)**-এ পুরো সিস্টেম একটিই process, আর নিচের লেভেলগুলোতে সেটি ভেঙে বিস্তারিত দেখানো হয়। (Diagram: GeeksforGeeks, "Data Flow Diagrams".)*
 
-2. **১ জন ব্যক্তি ১টি Bank Account খোলার জন্য একটি form fillup করেন। এরপর তাতে Manager স্বাক্ষর করেন। এবার উক্ত Account-এ ঐ ব্যক্তি কিছু টাকা Deposit করলে Account সচল হয়। এই Process টি DFD এর মাধ্যমে প্রকাশ করুন।** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 913 (ET: BUET)]*
+## 2. ১ জন ব্যক্তি ১টি Bank Account খোলার জন্য একটি form fillup করেন। এরপর তাতে Manager স্বাক্ষর করেন। এবার উক্ত Account-এ ঐ ব্যক্তি কিছু টাকা Deposit করলে Account সচল হয়। এই Process টি DFD এর মাধ্যমে প্রকাশ করুন। *[NESCO Junior Assistant Manager (ICT) 2021 compact it 913 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.)
    ```
@@ -8063,9 +8063,9 @@ Answer: (Answered in English, as required for IT topics.)
    *This is a level-1 DFD: it shows the three processes inside the "open an account" function, the one data store they share, and the two external entities. A DFD shows **what data moves where** — never the order in which things happen, and never any decision or loop.*
    - The customer fills a form, which Process 1.0 verifies; the Manager's signature drives Process 2.0, which stores the account in the Account DB; the customer's deposit then drives Process 3.0, which updates the balance and activates the account.
 
-## Code Smells & Refactoring (2)
+# Code Smells & Refactoring (2)
 
-1. **Give examples of the following code smells:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1366 (ET: BUET)]*
+## 1. Give examples of the following code smells: *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1366 (ET: BUET)]*
 
 Answer: A **code smell** is not a bug — the program runs correctly. It is a **surface sign in the code that something deeper in the design is wrong**, and that it will make future change painful. Each smell has a standard refactoring that removes it.
 
@@ -8123,7 +8123,7 @@ Answer: A **code smell** is not a bug — the program runs correctly. It is a **
    - Feature envy and shotgun surgery are **opposites**: feature envy is one method reaching into one other class; shotgun surgery is one responsibility spread across many classes.
    - Never refactor without tests. The whole point of refactoring is to change the structure **without changing the behaviour**, and only tests can prove that.
 
-2. **What is reverse engineering and forward engineering?** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 860-861 (ET: N/A)]*
+## 2. What is reverse engineering and forward engineering? *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 860-861 (ET: N/A)]*
 
 Answer:
 
@@ -8169,9 +8169,9 @@ Answer:
    - Reverse engineering is legitimate and routine in maintenance, but the **legal position depends on the purpose**: understanding a system you own or are licensed to maintain, or achieving interoperability, is normally fine, while copying a competitor's protected design or breaking a licence agreement is not.
    - Remember the one-line distinction: **forward engineering creates; reverse engineering understands; re-engineering does both to rebuild.**
 
-## Open Source Software & Licensing (2)
+# Open Source Software & Licensing (2)
 
-1. **Write down the advantages and disadvantages of Open source software with example.** *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 549 (ET: BIBM)]*
+## 1. Write down the advantages and disadvantages of Open source software with example. *[RAKUB Assistant Network System Engineer 03.11.2023 compact it 549 (ET: BIBM)]*
 
 Answer: **Open source software (OSS)** is software whose **source code is published**, so that anyone may read it, run it, modify it and redistribute it, under the terms of its licence.
 
@@ -8209,7 +8209,7 @@ Answer: **Open source software (OSS)** is software whose **source code is publis
    - "Open source" is not the same as "free of cost". It means **freedom to use, study, modify and share**; some open-source products are sold commercially.
    - Common licences: **GPL** (copyleft — derivatives must also be open), **MIT** and **Apache 2.0** (permissive — derivatives may be closed).
 
-2. **Open source এবং Proprietary Software -এর মধ্যে পার্থক্য লিখুন। একটি Open source এবং একটি Proprietary Operating system এর উদাহরণ দিন।** *[41th BCS 2021 compact it 881-882 (ET: N/A)]*
+## 2. Open source এবং Proprietary Software -এর মধ্যে পার্থক্য লিখুন। একটি Open source এবং একটি Proprietary Operating system এর উদাহরণ দিন। *[41th BCS 2021 compact it 881-882 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -8241,9 +8241,9 @@ Answer: (Answered in English, as required for IT topics.)
    - Open source does **not** mean free of cost, and proprietary does **not** mean paid. The real difference is **what the licence permits**, not the price. Red Hat Enterprise Linux is open source and sold commercially; Internet Explorer was proprietary and free.
    - Choose open source when customisation, cost and avoiding lock-in matter and you have the in-house skill; choose proprietary when guaranteed support, accountability and a polished product matter more.
 
-## CI/CD & DevOps Methodologies (1)
+# CI/CD & DevOps Methodologies (1)
 
-1. **What is CI/DI development model?** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
+## 1. What is CI/DI development model? *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1333 (ET: BUET)]*
 
 Answer: **CI/CD** stands for **Continuous Integration / Continuous Delivery (or Continuous Deployment)**. It is the DevOps practice of **automating the build, test and release of software**, so that a change can go from a developer's machine to production safely and often — many times a day instead of once every few months.
 
@@ -8304,9 +8304,9 @@ Answer: **CI/CD** stands for **Continuous Integration / Continuous Delivery (or 
    - The one-line distinction worth memorising: **CI merges and tests every change; CD keeps every tested change ready to release (Delivery) or releases it automatically (Deployment).**
    - CI without a good automated test suite is pointless — the pipeline would simply deliver untested code faster.
 
-## UI/UX Design (1)
+# UI/UX Design (1)
 
-1. **What is UI/UX? What is the difference between them?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123-1124 (ET: BREB)]*
+## 1. What is UI/UX? What is the difference between them? *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123-1124 (ET: BREB)]*
 
 Answer:
 
@@ -8341,9 +8341,9 @@ Answer:
    - One-line answer for the exam: **UI is how it looks; UX is how it works and how it feels to use.**
    - UX is decided **before** UI. Choosing colours before knowing the user's task is designing backwards.
 
-## Software Design, Architecture & Patterns (1)
+# Software Design, Architecture & Patterns (1)
 
-1. **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 336 (ET: BPSC)]*
+## 1. (b) What is design pattern? List the basic design patterns with example codes. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 336 (ET: BPSC)]*
 
     Answer:
 

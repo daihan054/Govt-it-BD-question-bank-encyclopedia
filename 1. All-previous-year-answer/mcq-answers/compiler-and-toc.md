@@ -8,9 +8,9 @@
 
 ---
 
-## Automata & Formal Languages (13)
+# Automata & Formal Languages (13)
 
-1. **Which one is an example of non-turing machine type of language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+## 1. Which one is an example of non-turing machine type of language? *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*
     ক) Python  
     খ) Java  
     গ) SQL  
@@ -49,7 +49,7 @@
 
    </details>
 
-2. **Which of the following matches <variable> defined below in BNF?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
+## 2. Which of the following matches <variable> defined below in BNF? *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
    ```
    <number> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
    <letter> ::= A | B | C | D | E | F
@@ -98,7 +98,7 @@
 
    </details>
 
-3. **How many derivation steps are required to get 'aab' from the grammar A → aA | a | b?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+## 3. How many derivation steps are required to get 'aab' from the grammar A → aA | a | b? *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*
    (a) 4  
    (b) 3  
    (c) 2  
@@ -136,7 +136,7 @@
 
    </details>
 
-4. **Which of the following operations is eligible in a Push Down Automaton?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908]*  
+## 4. Which of the following operations is eligible in a Push Down Automaton? *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908]*
    (a) Delete  
    (b) Push  
    (c) Insert  
@@ -175,7 +175,7 @@
 
    </details>
 
-5. **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*  
+## 5. Complement of a regular set is- *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*
    (a) CFG  
    (b) regular  
    (c) CSG  
@@ -217,7 +217,7 @@
 
    </details>
 
-6. **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*  
+## 6. Number of steps required to get 'aab' from A→ aA|a|b— *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*
    (a) 4  
    (b) 3  
    (c) 2  
@@ -255,7 +255,7 @@
 
    </details>
 
-7. **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 510 (ET: ANZA)]*  
+## 7. Which of the operation is eligible in Push Down Automate? *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 510 (ET: ANZA)]*
    (a) Delete  
    (b) Pushod  
    (c) Insert  
@@ -294,7 +294,7 @@
 
    </details>
 
-8. **Which of the following is the regular expression to represent all the binary strings with odd number of 1's?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
+## 8. Which of the following is the regular expression to represent all the binary strings with odd number of 1's? *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*
    a. 0*(10*1)*11  
    b. 0*(10*1)*10*  
    c. (0*10*1)*0*10*  
@@ -330,7 +330,7 @@
 
    </details>
 
-9. **Which of the following regular expressions represents the set of all the binary strings with an odd number of 1's?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+## 9. Which of the following regular expressions represents the set of all the binary strings with an odd number of 1's? *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*
    a. 0*+(10*1) *10*  
    b. (0*+(10*1) *)10*n  
    c. 0*+10*1*10*  
@@ -371,7 +371,7 @@
 
    </details>
 
-10. **Which one of the following regular expressions represents the set of all binary strings with an odd number of 1's?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)]*  
+## 10. Which one of the following regular expressions represents the set of all binary strings with an odd number of 1's? *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)]*
    a) ((0+1)*1(0+1)*1)*10*  
    b) (0*10*10*)*0*1  
    c) 1*+(1*01*0)*1*  
@@ -406,7 +406,7 @@
 
    </details>
 
-11. **Which one of the following regular expressions represents the set of all binary strings with an even number of 0's?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
+## 11. Which one of the following regular expressions represents the set of all binary strings with an even number of 0's? *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
    (a) ((0+1)*1(0+1)*1)*10*  
    (b) (0*10*10*)*0*1  
    (c) 1*+(1*01*0)*1*  
@@ -441,7 +441,7 @@
 
    </details>
 
-12. **Pushdown Automata (PDA) is equivalent in power to:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+## 12. Pushdown Automata (PDA) is equivalent in power to: *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*
    (a) Regular expressions  
    (b) Context-free grammars  
    (c) Context-sensitive grammars  
@@ -481,7 +481,7 @@
 
    </details>
 
-13. **Which one is true for a DFA?** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+## 13. Which one is true for a DFA? *[49th Special BCS (Computer Science) nipu bhai mcq 838]*
    (a) DFA can have ε-transitions  
    (b) DFA accepts all context-free languages  
    (c) DFA accepts regular languages  
@@ -519,9 +519,9 @@
 
    </details>
 
-## Compiler Design (3)
+# Compiler Design (3)
 
-1. **What output will be generated by the compiler after lexical and syntax analysis, respectively?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+## 1. What output will be generated by the compiler after lexical and syntax analysis, respectively? *[49th Special BCS (Computer Science) nipu bhai mcq 829]*
    (a) Tokens and a parse tree  
    (b) A parse tree and tokens  
    (c) A syntax tree and intermediate codes  
@@ -564,7 +564,7 @@
 
    </details>
 
-2. **Which phase in the compiler design performs data type checking?** *[49th Special BCS (Computer Science) nipu bhai mcq 836], [nipu bhai mcq 619], [nipu bhai mcq 630]*  
+## 2. Which phase in the compiler design performs data type checking? *[49th Special BCS (Computer Science) nipu bhai mcq 836], [nipu bhai mcq 619], [nipu bhai mcq 630]*
    (a) Lexical analysis  
    (b) Syntax analysis  
    (c) Semantic analysis  
@@ -603,7 +603,7 @@
 
    </details>
 
-3. **Which optimization technique is not used for eliminating redundant codes?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+## 3. Which optimization technique is not used for eliminating redundant codes? *[49th Special BCS (Computer Science) nipu bhai mcq 835]*
    (a) Dead code elimination  
    (b) Partial redundancy elimination  
    (c) Common subexpression elimination  
