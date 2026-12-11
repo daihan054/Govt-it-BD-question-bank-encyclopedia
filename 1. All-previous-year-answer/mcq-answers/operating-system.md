@@ -1032,7 +1032,7 @@
    answer: b — Allows a single physical core to execute multiple threads simultaneously  
    explanation: **Correct answer: (b) Allows a single physical core to execute multiple threads simultaneously.** Hyper-Threading makes one physical core appear as two *logical processors*, so the core can work on two threads at the same time.
 
-   Hyper-Threading is Intel's name for *simultaneous multithreading* (SMT). A *physical core* is a real processing unit on the chip. With Hyper-Threading, each core keeps two sets of architectural state (registers, program counter), but the two threads share the core's execution units and caches. When one thread stalls — for example while waiting for data from memory — the other thread uses the idle execution units. This raises CPU utilization. The gain is usually modest (often around 15–30%), not double, because the threads share the same hardware.
+   Hyper-Threading is Intel's name for *simultaneous multithreading* (SMT). A *physical core* is a real processing unit on the chip. With Hyper-Threading, each core keeps two sets of architectural state (registers, program counter), but the two threads share the core's execution units and caches. When one thread stalls — for example while waiting for data from memory — the other thread uses the idle execution units. This raises CPU utilization. The gain is modest, not double, because the threads share the same hardware: Intel claimed up to about 30%, and some programs gain nothing.
 
    Example: a CPU with 4 physical cores and Hyper-Threading shows 8 logical processors to the operating system.
 
