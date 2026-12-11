@@ -1,12 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 107 questions
+**Table of Contents** — 7 subtopics · 112 questions
 
-- [Sorting Algorithms (29)](#sorting-algorithms-29)
-  - [Sorting Algorithms (28)](#sorting-algorithms-28)
-  - [Off-topic / Misplaced (Data Compression) (1)](#off-topic--misplaced-data-compression-1)
-- [Graph Algorithms (23)](#graph-algorithms-23)
+- [Sorting Algorithms (30)](#sorting-algorithms-30)
+- [Graph Algorithms (26)](#graph-algorithms-26)
 - [Searching Algorithms (22)](#searching-algorithms-22)
-- [Dynamic Programming & Greedy (14)](#dynamic-programming--greedy-14)
+- [Dynamic Programming & Greedy (15)](#dynamic-programming--greedy-15)
 - [Algorithm Design Paradigms (9)](#algorithm-design-paradigms-9)
   - [Algorithm Design Paradigms (5)](#algorithm-design-paradigms-5)
   - [Algorithm Fundamentals & Definition (4)](#algorithm-fundamentals--definition-4)
@@ -17,9 +15,7 @@
 
 ---
 
-## Sorting Algorithms (29)
-
-### Sorting Algorithms (28)
+## Sorting Algorithms (30)
 
 1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
    (a) O(n log n), O(n)  
@@ -277,7 +273,89 @@
 
    </details>
 
-8. **What is the complexity of Merge sort?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
+8. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?[ একটি র‍্যান্ডম লিঙ্কড লিস্টকে সর্বনিম্ন টাইম কমপ্লেক্সিটিতে সর্ট (Sort) করার জন্য নিচের কোন অ্যালগরিদমটি ব্যবহার করা যায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
+   (a) Insertion sort  
+   (b) Quick sort  
+   (c) Heap sort  
+   (d) Merge sort
+
+   answer: d — Merge sort  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Merge sort.** Merge sort sorts a linked list in O(n log n) time in every case, and it needs only *sequential* access (walking node by node), which is exactly what a linked list gives.
+
+   **Why linked lists suit merge sort:**
+
+   - In a linked list there is no index. To reach the i-th node you must walk from the head, so *random access* (jumping straight to any position) costs O(n).
+   - Merge sort never needs random access. It splits the list into two halves (using slow/fast pointers to find the middle), sorts each half, then **merges** them by reading both lists from the front.
+   - Merging in a linked list only changes `next` pointers, so it needs **no extra array** — unlike merge sort on arrays, which needs O(n) extra space.
+
+   ![Merge sort splits 70 30 50 10 into single items, then merges them back as 10 30 50 70](images/data-structure-merge-sort-divide-and-merge.webp)
+   *Figure: Merge sort — divide, then conquer and merge. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+
+   - (a) Insertion sort — easy on a linked list, but O(n²) on random data.
+   - (b) Quick sort — O(n²) in the worst case, and picking pivots and partitioning is awkward without random access.
+   - (c) Heap sort — needs random access by index (a heap is stored as an array: children of i are at 2i+1 and 2i+2), so it performs badly on a linked list.
+
+   **Remember for the exam:**
+
+   | Algorithm | Best | Average | Worst | Stable? |
+   |---|---|---|---|---|
+   | Merge sort | n log n | n log n | n log n | Yes |
+   | Quick sort | n log n | n log n | n² | No |
+   | Heap sort | n log n | n log n | n log n | No |
+   | Insertion sort | n | n² | n² | Yes |
+   | Bubble sort | n | n² | n² | Yes |
+
+   - **Arrays → Quick sort** is usually preferred (in-place, cache-friendly).
+   - **Linked lists → Merge sort** is preferred.
+
+   </details>
+
+9. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity? [ র‍্যান্ডম লিঙ্কড লিস্ট সর্ট করার জন্য সবচেয়ে কম টাইম কমপ্লেক্সিটির অ্যালগরিদম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+   (a) Bubble Sort  
+   (b) Quick Sort  
+   (c) Heap Sort  
+   (d) Merge Sort
+
+   answer: d — Merge Sort  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Merge Sort.** Merge sort gives O(n log n) time even in the worst case, and it works by walking the list from the front, so it fits a linked list perfectly.
+
+   **The key idea:** a linked list allows only *sequential access* — to reach a node you follow `next` pointers from the head. An algorithm that keeps jumping to random positions becomes slow on a list.
+
+   Merge sort on a linked list:
+
+   - **Divide:** find the middle with a slow pointer (1 step) and a fast pointer (2 steps), and cut the list in two.
+   - **Conquer:** sort each half recursively.
+   - **Merge:** join the two sorted halves by comparing their front nodes and relinking pointers.
+
+   Every step reads nodes in order, and merging only rewires pointers, so no extra array is needed. Time is O(n log n) in best, average and worst cases.
+
+   **Why the other options are wrong:**
+
+   - (a) Bubble Sort — O(n²) on average and in the worst case; far slower for large lists.
+   - (b) Quick Sort — average O(n log n) but worst case O(n²); partitioning is clumsy without random access.
+   - (c) Heap Sort — O(n log n), but a heap depends on index arithmetic (parent i, children 2i+1, 2i+2), which a linked list cannot do quickly.
+
+   **Remember for the exam:**
+
+   - Merge sort: O(n log n) always, **stable**, needs O(n) extra space on arrays but **O(1) extra** (besides recursion) on linked lists.
+   - Quick sort: best for arrays, in-place, worst O(n²) when the pivot is always the smallest or largest.
+   - Heap sort: O(n log n) always, in-place, **not stable**.
+   - Merge sort is also the choice for **external sorting** (data too large for RAM), because it reads data sequentially.
+   - Merge sort follows the **divide and conquer** strategy, with recurrence T(n) = 2T(n/2) + O(n).
+
+   </details>
+
+10. **What is the complexity of Merge sort?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) O(n² log n)  
    (b) O(n log n)  
    (c) O(n²)  
@@ -313,7 +391,7 @@
 
    </details>
 
-9. **Which of the following sort algorithms has execution time that is least dependent on initial ordering of the input?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+11. **Which of the following sort algorithms has execution time that is least dependent on initial ordering of the input?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Merge Sort  
    (b) Insertion Sort  
    (c) Selection Sort  
@@ -352,7 +430,7 @@
 
    </details>
 
-10. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+12. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) merge sort  
    b) Bubble sort  
    c) Insertion sort  
@@ -394,7 +472,7 @@
 
    </details>
 
-11. **If we have a very small amount of additional memory, but a large number of items to sort, which of the following sorting algorithm should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+13. **If we have a very small amount of additional memory, but a large number of items to sort, which of the following sorting algorithm should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) Merge sort  
    (খ) Heap sort  
    (গ) Bubble sort  
@@ -431,7 +509,7 @@
 
    </details>
 
-12. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+14. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Time complexity O(n)  
    b) Not Comparison-based sorting algorithm  
    c) Time complexity O(n²)  
@@ -465,7 +543,7 @@
 
    </details>
 
-13. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+15. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Time complexity, O(n²)  
    b) Time complexity, O (n log n)  
    c) Time complexity, O (log n)  
@@ -503,7 +581,7 @@
 
    </details>
 
-14. **An inversion in an array A[] is a pair (A[i], A[j]) such that A[i]>A[j] and i<j. An array will have maximum number of inversions if it is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+16. **An inversion in an array A[] is a pair (A[i], A[j]) such that A[i]>A[j] and i<j. An array will have maximum number of inversions if it is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    a. Sorted in increasing order  
    b. Sorted in decreasing order  
    c. Sorted in alternate fashion  
@@ -540,7 +618,7 @@
 
    </details>
 
-15. **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+17. **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    a. Insertion sort  
    b. Selection sort  
    c. Merge sort  
@@ -582,7 +660,7 @@
 
    </details>
 
-16. **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 124], [BPSC Assistant Programmer 2020 nipu bhai mcq 155]*  
+18. **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 124], [BPSC Assistant Programmer 2020 nipu bhai mcq 155]*  
     A) Bubble sort  
     B) Selection sort  
     C) Quick sort  
@@ -618,7 +696,7 @@
 
    </details>
 
-17. **Given a sequence, S= {1, 2, 3, 8, 15, 10}; which of the following algorithms will be the fastest to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
+19. **Given a sequence, S= {1, 2, 3, 8, 15, 10}; which of the following algorithms will be the fastest to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
     a) Bubble sort  
     b) Merge sort  
     c) Quick sort  
@@ -658,7 +736,7 @@
 
    </details>
 
-18. **Which of the following algorithm implementations is similar to that of an insertion sort?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+20. **Which of the following algorithm implementations is similar to that of an insertion sort?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    (a) Binary heap  
    (b) Quick sort  
    (c) Merge sort  
@@ -692,7 +770,7 @@
 
    </details>
 
-19. **The complexity of Bubble sort algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
+21. **The complexity of Bubble sort algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
     A) O(n)  
     B) O(log n)  
     C) O(n²)  
@@ -730,7 +808,7 @@
 
    </details>
 
-20. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+22. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) Selection Sort  
     B) Quick Sort  
     C) Merge sort  
@@ -765,7 +843,7 @@
 
    </details>
 
-21. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+23. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) Heap sort  
     B) Insertion sort  
     C) Quick sort  
@@ -800,7 +878,7 @@
 
    </details>
 
-22. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
+24. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
     A) O(n)  
     B) O(n²)  
     C) O (n log n)  
@@ -831,7 +909,7 @@
 
    </details>
 
-23. **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+25. **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
     A) O(n²) Comparisons  
     B) O(n) Comparisons  
     C) O(n log n) Comparisons  
@@ -872,7 +950,7 @@
 
    </details>
 
-24. **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
+26. **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
     A) Brute force technique  
     B) Divide and conquer  
     C) Greedy algorithm  
@@ -913,7 +991,7 @@
 
    </details>
 
-25. **The complexity of the bubble sort algorithm is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 727]*  
+27. **The complexity of the bubble sort algorithm is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 727]*  
    (a) O(n)  
    (b) O(log n)  
    (c) O(n²)  
@@ -948,7 +1026,7 @@
 
    </details>
 
-26. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+28. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
     A) O(n)  
     B) O(log n)  
     C) O(n²)  
@@ -984,7 +1062,7 @@
 
    </details>
 
-27. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
+29. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
     A) Bubble Sort  
     B) Quick sort  
     C) Heap sort  
@@ -1024,7 +1102,7 @@
 
    </details>
 
-28. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+30. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Insertion  
    (b) Quick  
    (c) Bubble  
@@ -1060,43 +1138,7 @@
 
    </details>
 
-### Off-topic / Misplaced (Data Compression) (1)
-
-1. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
-   a) Alpha-Beta pruning  
-   b) Checksum  
-   c) Huffman Coding  
-   d) Red Black Tree
-
-   answer: c — Huffman Coding  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) Huffman Coding.** Huffman coding is a popular **lossless** data compression method: it gives short bit codes to frequent characters and long codes to rare ones.
-
-   Normal text uses a fixed number of bits per character (8 bits in ASCII). Huffman coding instead builds a **variable-length** code from the character frequencies. It is a **greedy algorithm**: put every character in a min-heap (priority queue) by frequency, then repeatedly take the two smallest, join them under a new node whose weight is their sum, and put it back. The last node left is the root of the Huffman tree. Reading the path from the root (left = 0, right = 1) gives each character's code.
-
-   ![Huffman tree for a:5, b:9, c:12, d:13, e:16, f:45; f gets the 1-bit code 0 while a gets the 4-bit code 1100](images/algorithm-huffman-tree-codes.png)
-   *Figure: Huffman tree and the codes read from it. Source: GeeksforGeeks.*
-
-   The codes are **prefix codes**: no code is the start of another, so the bit stream can be decoded without separators.
-
-   **Why the other options are wrong**
-
-   - a) Alpha-Beta pruning skips useless branches in game-tree search (Minimax); it is an AI technique.
-   - b) A checksum is used for **error detection**, not compression.
-   - d) A Red-Black tree is a self-balancing binary search tree for fast search, insert and delete.
-
-   **Remember for the exam**
-
-   - Huffman coding: greedy, lossless, prefix-free codes, time O(n log n) for n distinct characters.
-   - Used inside ZIP/DEFLATE, JPEG and MP3 (as the final entropy-coding stage).
-   - Other lossless methods: Run-Length Encoding (RLE), LZW (GIF), Arithmetic coding. Lossy: JPEG, MP3, MPEG.
-
-   </details>
-
-## Graph Algorithms (23)
+## Graph Algorithms (26)
 
 1. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) DFS  
@@ -1280,7 +1322,81 @@
 
    </details>
 
-6. **A Hamiltonian Cycle must visit:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+6. **(b) Write a real-life example where Depth-First Search (DFS) performs more efficiently than Breadth-First Search (BFS). Why is DFS better in that situation?** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 234]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Model answer: Solving a maze (or a Sudoku / N-Queens puzzle) by backtracking.** DFS is better here because it follows one path to the end and only has to remember that one path, while BFS must remember every partial path of a whole level at once.
+
+   *Depth-First Search (DFS)* goes as deep as possible along one branch, and when it hits a dead end it goes back (*backtracks*) and tries the next branch. It uses a stack (or recursion). *Breadth-First Search (BFS)* explores level by level, all nodes at distance 1, then distance 2, and so on. It uses a queue.
+
+   Real-life example: a robot or a game character trying to find **any** way out of a large maze.
+   - DFS walks down one corridor. If it is blocked, it steps back to the last junction and tries another corridor. Memory needed is only the current path, about O(depth).
+   - BFS would keep every open corridor of every level in its queue. In a wide maze this is O(width) of the search tree, which can be huge.
+   - The exit is often deep in the maze, so DFS also tends to reach it sooner than BFS, which first finishes all shallow levels.
+
+   So DFS wins when memory is limited, the goal is deep, and any solution is fine (not the shortest one).
+
+   **Remember for the exam**
+
+   | Point | DFS | BFS |
+   |---|---|---|
+   | Data structure | Stack / recursion | Queue |
+   | Memory | O(depth) | O(width) |
+   | Shortest path in unweighted graph | Not guaranteed | Guaranteed |
+   | Typical uses | Backtracking, topological sort, cycle detection, maze/puzzle solving | Shortest path, level-order traversal, nearest neighbour search |
+
+   </details>
+
+7. **Which search algorithm expands nodes level by level before moving deeper? [ কোন সার্চ অ্যালগরিদমটি নোডগুলোকে স্তর (level) অনুযায়ী প্রসারিত করে তারপর গভীরে যায়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
+   (a) DFS  
+   (b) BFS  
+   (c) Hill climbing  
+   (d) A\*
+
+   answer: b — BFS  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) BFS.** Breadth First Search visits **all** nodes at the current depth (level) before moving to the next, deeper level. It uses a **queue** to do this.
+
+   **How BFS works:**
+
+   - Put the start node in a queue and mark it visited.
+   - Remove the front node, visit it, and add all its unvisited neighbours to the back of the queue.
+   - Repeat until the queue is empty.
+
+   Because a queue is *First In, First Out* (FIFO), all nodes at distance 1 come out before any node at distance 2, and so on. So the search spreads out in rings, level by level.
+
+   ![Example undirected graph with nodes 0 to 4: 0 is joined to 1 and 2, 1 to 2, and 2 to 3 and 4](images/algorithm-bfs-example-undirected-graph.webp)
+   *Figure: Example graph for BFS. Source: GeeksforGeeks.*
+
+   Starting at 0, BFS visits level 1 first (1, 2), then level 2 (3, 4). Order: **0, 1, 2, 3, 4**.
+
+   **Why the other options are wrong:**
+
+   - (a) DFS — Depth First Search goes as **deep** as possible along one path first, then backtracks. It uses a stack (or recursion).
+   - (c) Hill climbing — a local-search method that always moves to the best-looking neighbour; it does not explore level by level.
+   - (d) A\* — an informed search that picks the node with the smallest f(n) = g(n) + h(n) (cost so far + estimated cost to goal), not by level.
+
+   **Remember for the exam:**
+
+   | | BFS | DFS |
+   |---|---|---|
+   | Data structure | Queue | Stack / recursion |
+   | Explores | Level by level | Deep first, then backtrack |
+   | Shortest path (unweighted graph) | Yes | No |
+   | Complete (finds a solution if one exists) | Yes | Not in infinite graphs |
+   | Memory | Higher (stores a whole level) | Lower |
+   | Time | O(V + E) | O(V + E) |
+
+   - Level-order traversal of a tree is BFS.
+
+   </details>
+
+8. **A Hamiltonian Cycle must visit:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) all edges once  
    (b) some vertices  
    (c) only leaves  
@@ -1317,7 +1433,48 @@
 
    </details>
 
-7. **What is the number of edges in a complete graph with 5 nodes?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+9. **Find the shortest path.** *[Bangladesh Power Development Board Post: Assistant Engineer (ICT); Date: 10 May, 2024; Exam Taker: BUET MCQ:60, Dept:40 [bitbox it book 395-396]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** The graph for this question is missing, so the exact path cannot be given. Shortest-path questions like this are solved with **Dijkstra's algorithm**, shown below on a sample graph.
+
+   **Dijkstra's algorithm** finds the shortest distance from one starting vertex (the *source*) to every other vertex in a graph whose edge weights are not negative. It works greedily:
+
+   Step 1: Set the source's distance to 0 and every other vertex to ∞.
+   Step 2: Pick the unvisited vertex with the smallest distance and mark it visited.
+   Step 3: For each neighbour, if (distance of current vertex + edge weight) is smaller than the neighbour's distance, update it. This update is called *relaxation*.
+   Step 4: Repeat Steps 2–3 until all vertices are visited.
+
+   ![Undirected weighted graph with six numbered vertices, source vertex 1 and target vertex 5, used to show Dijkstra's algorithm](images/algorithm-dijkstra-six-vertex-example-graph.gif)
+   *Figure: Dijkstra's algorithm on a six-vertex graph. Source: Wikimedia Commons.*
+
+   Worked example on this graph, source = 1:
+
+   | Visit | Vertex | Distances after relaxing (2, 3, 4, 5, 6) |
+   |---|---|---|
+   | 1st | 1 (0) | 7, 9, ∞, ∞, 14 |
+   | 2nd | 2 (7) | 7, 9, 22, ∞, 14 |
+   | 3rd | 3 (9) | 7, 9, 20, ∞, 11 |
+   | 4th | 6 (11) | 7, 9, 20, 20, 11 |
+   | 5th | 4 (20) | 7, 9, 20, 20, 11 |
+   | 6th | 5 (20) | done |
+
+   Shortest path 1 → 5 is **1 → 3 → 6 → 5**, cost 9 + 2 + 9 = **20**.
+
+   **Remember for the exam**
+
+   | Algorithm | Finds | Negative edges? | Time |
+   |---|---|---|---|
+   | Dijkstra | single-source shortest path | no | $O((V+E)\log V)$ with a heap |
+   | Bellman-Ford | single-source shortest path | yes, detects negative cycles | $O(VE)$ |
+   | Floyd-Warshall | all-pairs shortest path | yes (no negative cycle) | $O(V^3)$ |
+   | BFS | shortest path in unweighted graph | — | $O(V+E)$ |
+
+   </details>
+
+10. **What is the number of edges in a complete graph with 5 nodes?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) 1  
    b) 4  
    c) 5  
@@ -1359,7 +1516,7 @@
 
    </details>
 
-8. **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+11. **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    (a) n(n-1)/2  
    (b) n(n+1)/2  
    (c) n(n-1)  
@@ -1394,7 +1551,7 @@
 
    </details>
 
-9. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
+12. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
    (ক) Undirected Cyclic graph  
    (খ) Directed Cyclic graph  
    (গ) Undirected Acyclic graph  
@@ -1427,7 +1584,7 @@
 
    </details>
 
-10. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+13. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (a) Undirected Cyclic graph  
    (b) Directed Cyclic graph  
    (c) Undirected Acyclic graph  
@@ -1463,7 +1620,7 @@
 
    </details>
 
-11. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+14. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
    a) 4  
    b) 8  
    c) 16  
@@ -1506,7 +1663,7 @@
 
    </details>
 
-12. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
+15. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
    a. Adjacency Matrix  
    b. Adjacency List  
    c. Incidence Matrix  
@@ -1545,7 +1702,7 @@
 
    </details>
 
-13. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
+16. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a. 0  
    b. 4  
    c. -5  
@@ -1580,7 +1737,7 @@
 
    </details>
 
-14. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+17. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    a. Queue  
    b. Stack  
    c. Heap  
@@ -1615,7 +1772,7 @@
 
    </details>
 
-15. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+18. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    P: Number of odd degree vertices is even  
    Q: Sum of degrees of all vertices is even  
    a. P Only  
@@ -1653,7 +1810,7 @@
 
    </details>
 
-16. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
+19. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) Queue  
    (b) Stack  
    (c) Heap  
@@ -1688,7 +1845,7 @@
 
    </details>
 
-17. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
+20. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
     ```
     (1)
     2/   \3
@@ -1732,7 +1889,7 @@
 
    </details>
 
-18. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
+21. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 8  
    (c) 16  
@@ -1775,7 +1932,7 @@
 
    </details>
 
-19. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+22. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
     a) Breadth First Search  
     b) Depth First Search  
     c) Dijkstra's algorithm  
@@ -1805,7 +1962,7 @@
 
    </details>
 
-20. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+23. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Disjoint Set Data Structure  
    b) Breadth First Search  
    c) Depth First Search  
@@ -1842,7 +1999,7 @@
 
    </details>
 
-21. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
+24. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
     A) Tightly connected  
     B) Strongly connected  
     C) Weakly connected  
@@ -1878,7 +2035,7 @@
 
    </details>
 
-22. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+25. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
     A) Number of Vertices in a Graph  
     B) Number of vertices incident with the Vertex  
     C) Number of Vertices Adjacent to The Vertex  
@@ -1907,7 +2064,7 @@
 
    </details>
 
-23. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+26. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Prim’s  
    (b) Kruskal’s  
    (c) Dijkstra’s  
@@ -2681,7 +2838,7 @@
 
    </details>
 
-## Dynamic Programming & Greedy (14)
+## Dynamic Programming & Greedy (15)
 
 1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
    (a) The greedy method and the optimal solution both use 2 coins  
@@ -2979,7 +3136,41 @@
 
    </details>
 
-10. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+10. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+   a) Alpha-Beta pruning  
+   b) Checksum  
+   c) Huffman Coding  
+   d) Red Black Tree
+
+   answer: c — Huffman Coding  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Huffman Coding.** Huffman coding is a popular **lossless** data compression method: it gives short bit codes to frequent characters and long codes to rare ones.
+
+   Normal text uses a fixed number of bits per character (8 bits in ASCII). Huffman coding instead builds a **variable-length** code from the character frequencies. It is a **greedy algorithm**: put every character in a min-heap (priority queue) by frequency, then repeatedly take the two smallest, join them under a new node whose weight is their sum, and put it back. The last node left is the root of the Huffman tree. Reading the path from the root (left = 0, right = 1) gives each character's code.
+
+   ![Huffman tree for a:5, b:9, c:12, d:13, e:16, f:45; f gets the 1-bit code 0 while a gets the 4-bit code 1100](images/algorithm-huffman-tree-codes.png)
+   *Figure: Huffman tree and the codes read from it. Source: GeeksforGeeks.*
+
+   The codes are **prefix codes**: no code is the start of another, so the bit stream can be decoded without separators.
+
+   **Why the other options are wrong**
+
+   - a) Alpha-Beta pruning skips useless branches in game-tree search (Minimax); it is an AI technique.
+   - b) A checksum is used for **error detection**, not compression.
+   - d) A Red-Black tree is a self-balancing binary search tree for fast search, insert and delete.
+
+   **Remember for the exam**
+
+   - Huffman coding: greedy, lossless, prefix-free codes, time O(n log n) for n distinct characters.
+   - Used inside ZIP/DEFLATE, JPEG and MP3 (as the final entropy-coding stage).
+   - Other lossless methods: Run-Length Encoding (RLE), LZW (GIF), Arithmetic coding. Lossy: JPEG, MP3, MPEG.
+
+   </details>
+
+11. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) Brute force  
    B) divide and conquer  
    C) Dynamic programming  
@@ -3011,7 +3202,7 @@
 
    </details>
 
-11. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+12. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
    a. Dijkstra Algorithm  
    b. Kruskal's Algorithm  
    c. Prim's Algorithm  
@@ -3049,7 +3240,7 @@
 
    </details>
 
-12. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+13. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) with the highest frequency  
    (b) with the lowest frequency  
    (c) one highest and one lowest frequency  
@@ -3086,7 +3277,7 @@
 
    </details>
 
-13. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+14. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Overlapping SP  
    (b) Optimal substructure  
    (c) Independent SP  
@@ -3122,7 +3313,7 @@
 
    </details>
 
-14. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+15. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
    (a) Overlapping sub problems exist  
    (b) problems have optimal substructure and greedy choice property  
    (c) divide and conquer can be applied

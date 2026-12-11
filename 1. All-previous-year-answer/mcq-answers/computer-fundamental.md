@@ -1,23 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 227 questions
+**Table of Contents** — 7 subtopics · 216 questions
 
-- [Hardware Components & Peripherals (92)](#hardware-components--peripherals-92)
-  - [Hardware Components & Peripherals (70)](#hardware-components--peripherals-70)
-  - [Off-topic / Misplaced Questions (22)](#off-topic--misplaced-questions-22)
+- [Hardware Components & Peripherals (72)](#hardware-components--peripherals-72)
+  - [Hardware Components & Peripherals (71)](#hardware-components--peripherals-71)
+  - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Software Types & Classification (48)](#software-types--classification-48)
-- [Computer Fundamentals & Generations (31)](#computer-fundamentals--generations-31)
-- [ICT & Emerging Technology (27)](#ict--emerging-technology-27)
-- [Acronyms & Abbreviations (20)](#acronyms--abbreviations-20)
-- [Keyboard Shortcuts (7)](#keyboard-shortcuts-7)
+- [Computer Fundamentals & Generations (35)](#computer-fundamentals--generations-35)
+- [ICT & Emerging Technology (29)](#ict--emerging-technology-29)
+- [Acronyms & Abbreviations (22)](#acronyms--abbreviations-22)
+- [Keyboard Shortcuts (8)](#keyboard-shortcuts-8)
 - [Number Systems & Data Representation (2)](#number-systems--data-representation-2)
 
 <!-- TOC END -->
 
 ---
 
-## Hardware Components & Peripherals (92)
+## Hardware Components & Peripherals (72)
 
-### Hardware Components & Peripherals (70)
+### Hardware Components & Peripherals (71)
 
 1. **Which component regulates the voltage supplied to computer components?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAM  
@@ -1795,7 +1795,39 @@
 
    </details>
 
-54. **Which of the following produces the best quality graphics reproduction?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+54. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+   A) terminals  
+   B) interfaces  
+   C) hardware devices  
+   D) telecommunication
+
+   answer: A — terminals  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as per the exam key): A) terminals.** Giving out cash through a machine placed outside the bank, such as an ATM, is an example of a *remote terminal* connected to the bank's computer.
+
+   A **terminal** is a device used to enter data into a central computer and get results back. In banking, an **ATM (Automated Teller Machine)** is a self-service terminal. A customer inserts a card and types a **PIN** (Personal Identification Number). The ATM sends the request over a network link to the bank's central system, which checks the balance and tells the ATM to pay out cash. So the bank can issue cash at a shopping mall or a petrol pump without a human teller.
+
+   The question is loosely worded. An ATM is also described as an electronic *telecommunications* device, because it depends on a data link to the bank. The exam key still marks "terminals", since the machine itself is the terminal, but (D) can also be argued.
+
+   **Why the other options are less suitable**
+
+   - B) interfaces: an interface is the point where two systems or a user and a system meet; it is not the name for a cash-dispensing machine.
+   - C) hardware devices: too general; every machine is a hardware device.
+   - D) telecommunication: the ATM uses a network link, but the cash is issued by the terminal at the end of that link.
+
+   **Remember for the exam**
+
+   - ATM = Automated Teller Machine; POS = Point of Sale terminal (card machine at a shop).
+   - ATM cards are protected by a PIN; this is two-factor authentication (card you have + PIN you know).
+   - An ATM owned by a non-bank company is called a *white-label ATM*.
+   - Online banking where every branch shares one central database is called **core banking**.
+
+   </details>
+
+55. **Which of the following produces the best quality graphics reproduction?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Laser printer  
    B) Inkjet printer  
    C) Plotter  
@@ -1829,7 +1861,7 @@
 
    </details>
 
-55. **What type of device is computer keyboard?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+56. **What type of device is computer keyboard?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Memory  
    B) Output  
    C) Storage  
@@ -1857,7 +1889,7 @@
 
    </details>
 
-56. **To convert paper into an editable document, a scanner would employ ________ technology.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+57. **To convert paper into an editable document, a scanner would employ ________ technology.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
    A) UPC  
    B) scanning  
    C) conversion  
@@ -1886,7 +1918,7 @@
 
    </details>
 
-57. **The resolution of a printer is measured in ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+58. **The resolution of a printer is measured in ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Megabits  
    b. Dots per inch (DPI)  
    c. Inches  
@@ -1914,7 +1946,7 @@
 
    </details>
 
-58. **Common keyboard arrangement is called?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+59. **Common keyboard arrangement is called?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) QWERTY  
    (b) QWERTY  
    (c) QWERTY  
@@ -1941,7 +1973,7 @@
 
    </details>
 
-59. **Which type of interface allows connecting and controlling musical instruments with a computer?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+60. **Which type of interface allows connecting and controlling musical instruments with a computer?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) MIDI  
    (b) DIMI  
    (c) DIM  
@@ -1967,7 +1999,7 @@
 
    </details>
 
-60. **Which one is both input and output device?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+61. **Which one is both input and output device?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Plotter  
    (b) Touch screen  
    (c) Printer  
@@ -1994,7 +2026,7 @@
 
    </details>
 
-61. **Which of the following devices doesn't use scanning as a first step in its working principle?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+62. **Which of the following devices doesn't use scanning as a first step in its working principle?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Plotter  
    (b) Barcode Reader  
    (c) MICR  
@@ -2028,7 +2060,7 @@
 
    </details>
 
-62. **The term dot per inch refers to -------------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+63. **The term dot per inch refers to -------------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Speed  
    (b) Resolution  
    (c) Output  
@@ -2062,7 +2094,7 @@
 
    </details>
 
-63. **Which is the best choice for specification for a video card?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+64. **Which is the best choice for specification for a video card?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
    a. AGP  
    b. SCSI  
    c. PGA  
@@ -2097,7 +2129,7 @@
 
    </details>
 
-64. **IRQ1 is commonly assigned to ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+65. **IRQ1 is commonly assigned to ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
    a. It's usually open  
    b. System timer  
    c. Real time clock  
@@ -2137,7 +2169,7 @@
 
    </details>
 
-65. **From what location are the 1st computer instructions available on boot up?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+66. **From what location are the 1st computer instructions available on boot up?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
    a. ROM BIOS  
    b. CPU  
    c. boot.ini  
@@ -2168,7 +2200,7 @@
 
    </details>
 
-66. **What is different between AT & ATX power supplies?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+67. **What is different between AT & ATX power supplies?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. They are identical except their shape  
    b. AT supplies use a single P1 power connector while ATX use P8 & P9  
    c. AT supplies use P8 & P9 while ATX use a single P1 power connector  
@@ -2201,7 +2233,7 @@
 
    </details>
 
-67. **CRT monitor produce image by ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+68. **CRT monitor produce image by ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Laser beam  
    b. Electron beam  
    c. Light beam  
@@ -2235,7 +2267,7 @@
 
    </details>
 
-68. **Monitor image is refreshed at least ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+69. **Monitor image is refreshed at least ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. 1 times/sec  
    b. 50 times/sec  
    c. 60 time/sec  
@@ -2266,7 +2298,7 @@
 
    </details>
 
-69. **What type of interface has the fastest data transfer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+70. **What type of interface has the fastest data transfer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Parallel  
    b. Serial  
    c. SCSI  
@@ -2302,7 +2334,7 @@
 
    </details>
 
-70. **Simplifying the PC configuration means ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+71. **Simplifying the PC configuration means ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Disabling the keyboard  
    b. Disabling the power supply unit  
    c. Disabling the power system  
@@ -2347,482 +2379,9 @@
 
    </details>
 
-### Off-topic / Misplaced Questions (22)
+### Off-topic / Misplaced Questions (1)
 
-1. **What is the value printed by the following program? (05) \#include <stdio.h>
-
-int f(int \*a, int n)\{
-
-    if (n <=** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 311]]*
-   0) return 0;
-
-    else if (\*a % 2 ==
-   0) return \*a + f(a+1, n-1);
-
-    else
-
-        return \*a - f(a+1, n-1);
-
-\}
-
-int main ()\{
-
-    int a[] = \{12, 7, 13, 4, 11, 6\};
-
-    printf("%d", f(a,
-   6) );
-
-    return 0;
-
-\}
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 15.** The function adds the current element when it is even and subtracts the rest of the result when it is odd. Working through the recursion gives 15. (The entry has no options, so the answer is the printed value.)
-
-   The program:
-
-   ```c
-   int f(int *a, int n) {
-       if (n <= 0) return 0;
-       else if (*a % 2 == 0) return *a + f(a+1, n-1);
-       else return *a - f(a+1, n-1);
-   }
-   int main() {
-       int a[] = {12, 7, 13, 4, 11, 6};
-       printf("%d", f(a, 6));
-       return 0;
-   }
-   ```
-
-   Here `*a` is the element the pointer `a` currently points to, and `a+1` moves to the next element. `n` counts how many elements are left. **Recursion** means the function calls itself on a smaller part of the array until the **base case** (`n <= 0`) returns 0.
-
-   Trace it from the last call back to the first:
-
-   - Step 1: `f(6, n=1)` → 6 is even → 6 + f(n=0) = 6 + 0 = **6**
-   - Step 2: `f(11, n=2)` → 11 is odd → 11 − 6 = **5**
-   - Step 3: `f(4, n=3)` → 4 is even → 4 + 5 = **9**
-   - Step 4: `f(13, n=4)` → 13 is odd → 13 − 9 = **4**
-   - Step 5: `f(7, n=5)` → 7 is odd → 7 − 4 = **3**
-   - Step 6: `f(12, n=6)` → 12 is even → 12 + 3 = **15**
-
-   So `printf` prints **15**.
-
-   **Remember for the exam**
-
-   - Always trace recursion **from the base case upward** (bottom-up); it avoids sign mistakes.
-   - `x % 2 == 0` tests even; `%` is the remainder operator.
-   - `*(a+1)` is the same as `a[1]`; pointer + 1 moves by one element, not one byte.
-   - A subtraction inside recursion flips the sign of everything after it, so never just add or subtract all elements directly.
-   - Every recursive function needs a base case, or it causes a stack overflow.
-
-   </details>
-
-2. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
-   (a) Expands all nodes  
-   (b) Requires heuristic functions  
-   (c) Can get stuck in local optima  
-   (d) Uses too much memory
-
-   answer: c — Can get stuck in local optima  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Can get stuck in local optima.** Hill climbing always moves to a better neighbouring state and stops when no neighbour is better, so it can stop on a small peak (a *local maximum*) instead of the best peak (the *global maximum*).
-
-   **Hill climbing** is a *local search* algorithm in AI. It starts from one state, looks only at its immediate neighbours, and moves to the neighbour with the higher value of the *objective function* (the score it is trying to maximise). It keeps no search tree and never goes back. This makes it fast and light on memory, but "greedy": it cannot go downhill even when going down a little would lead to a higher peak later.
-
-   ![Hill climbing state-space landscape showing the current state, a local maximum, a flat local maximum, a shoulder and the global maximum](images/ai-and-ml-hill-climbing-state-space.webp)
-   *Figure: State-space landscape for hill climbing. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - **(a) Expands all nodes** – that is exhaustive search like BFS; hill climbing looks only at the current state's neighbours.
-   - **(b) Requires heuristic functions** – it does use an evaluation function, but this is a normal feature of informed search, not its main drawback.
-   - **(d) Uses too much memory** – the opposite is true; it stores only the current state, so memory use is very small.
-
-   **Remember for the exam**
-
-   | Problem | Meaning |
-   |---|---|
-   | Local maximum | A peak higher than its neighbours but lower than the global maximum |
-   | Plateau (flat local maximum) | Flat area where all neighbours have the same value, so no direction is better |
-   | Shoulder | A plateau that still has an uphill edge |
-   | Ridge | A higher area with a slope that single moves cannot climb directly |
-
-   - Fixes: **random-restart** hill climbing, **stochastic** hill climbing, **simulated annealing** (sometimes accepts worse moves), backtracking.
-   - Hill climbing is also called **greedy local search**.
-
-   </details>
-
-3. **(a) Find the output of this program.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 230]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **No answer can be given: the program is missing.** The entry asks to "find the output of this program", but the program code was not copied into the question, and there are no options.
-
-   This was part (a) of a written question in the source paper. To answer a "find the output" question, you would trace the code line by line, keeping a small table of every variable's value after each statement, and write down exactly what each `printf` (or `cout`) prints, including spaces and new lines.
-
-   **Remember for the exam**
-
-   - Trace loops one iteration at a time and note the loop variable after each pass.
-   - Watch for `i++` (use, then increase) versus `++i` (increase, then use).
-   - Integer division in C drops the fraction: `7 / 2` is `3`.
-   - `printf("%d", 'A')` prints `65`, the ASCII code.
-
-   </details>
-
-4. **(b) Class C has some features. Class D uses all features of Class C and has some extra features of its own. Identify the concept used here in Object-Oriented Programming (OOP) and explain with an example.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 230]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Inheritance.** When Class D gets all the features of Class C and then adds its own extra features, the OOP concept is *inheritance*: D is the *derived* (child) class and C is the *base* (parent) class.
-
-   **Inheritance** lets a new class reuse the data members and methods of an existing class without writing them again. The child class can also add new members or change (override) inherited ones. This gives **code reuse** and an *"is-a"* relationship: a Dog *is an* Animal.
-
-   Example in C++:
-
-   ```cpp
-   #include <iostream>
-   using namespace std;
-
-   class Animal {                 // Class C (base)
-   public:
-       void eat()   { cout << "Eating\n"; }
-       void sleep() { cout << "Sleeping\n"; }
-   };
-
-   class Dog : public Animal {    // Class D (derived)
-   public:
-       void bark()  { cout << "Barking\n"; }
-   };
-
-   int main() {
-       Dog d;
-       d.eat();    // inherited from Animal
-       d.sleep();  // inherited from Animal
-       d.bark();   // Dog's own extra feature
-       return 0;
-   }
-   ```
-
-   `Dog` never defines `eat()` or `sleep()`, yet it can use them, because it inherits them from `Animal`. It also adds `bark()`, which `Animal` does not have.
-
-   ![Five types of inheritance: single, multiple, multilevel, hierarchical and hybrid](images/oop-types-of-inheritance.jpg)
-   *Figure: Types of inheritance. Source: GeeksforGeeks.*
-
-   **Remember for the exam**
-
-   | Type | Shape |
-   |---|---|
-   | Single | A → B |
-   | Multilevel | A → B → C |
-   | Hierarchical | A → B, A → C |
-   | Multiple | A, B → C (C++ yes; Java only through interfaces) |
-   | Hybrid | A mix of the above |
-
-   - Java keyword: `extends`; C++ syntax: `class D : public C`.
-   - Private members of the base class are not directly accessible in the child.
-   - The four OOP pillars: encapsulation, inheritance, polymorphism, abstraction.
-
-   </details>
-
-5. **(a) Let A= \{1,2,3,4,5,6,7,8\}. If five integers are selected from A, prove that at least one pair of the selected integers has a sum of 9. Use the Pigeonhole Principle.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 231]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer (proof):** Split A into four pairs that each add up to 9: {1, 8}, {2, 7}, {3, 6}, {4, 5}. Choosing 5 numbers from only 4 pairs forces two of them into the same pair, and that pair sums to 9.
-
-   The **Pigeonhole Principle** says: if you put more than *n* items (pigeons) into *n* boxes (pigeonholes), at least one box must hold two or more items.
-
-   Proof step by step:
-
-   - Step 1: Every number in A = {1, 2, …, 8} has exactly one partner that makes 9: 1+8, 2+7, 3+6, 4+5.
-   - Step 2: These give 4 disjoint pairs, and together they cover all 8 numbers. Treat each pair as a *pigeonhole*, so there are 4 holes.
-   - Step 3: The 5 selected integers are the *pigeons*. Each one falls into the hole (pair) it belongs to.
-   - Step 4: 5 pigeons into 4 holes means at least one hole gets 2 pigeons (because 5 > 4).
-   - Step 5: The only two numbers in a hole are partners, so those two selected numbers add up to 9. ∎
-
-   Why 5 is needed: choosing 4 numbers, one from each pair (e.g. 1, 2, 3, 4), gives no pair summing to 9. So 5 is the smallest number that guarantees it.
-
-   **Remember for the exam**
-
-   - Basic form: n + 1 pigeons in n holes → some hole has ≥ 2.
-   - Generalised form: N items in k boxes → some box has at least ⌈N/k⌉ items.
-   - Classic examples: among 13 people, two share a birth month; among 367 people, two share a birthday.
-   - The hard part is always **choosing the right pigeonholes** (here, the pairs that sum to 9).
-
-   </details>
-
-6. **A signal has a frequency range of 300 Hz to 3400 Hz. A Pulse Code Modulation (PCM) system is used to digitize the signal. The maximum quantization error is \\pm\\Delta/2 = \\pm 1\\% full scale, and the signal voltage ranges from -1 V to +1 V. Determine the number of bits per sample (n) and the bit rate of the PCM system.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 237]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: n = 6 bits per sample and bit rate = 40.8 kbps (40,800 bits/s).** The 1% error limit needs at least 50 quantization levels, which needs 6 bits, and Nyquist sampling at 6800 samples/s gives 6800 × 6 = 40,800 bits/s.
-
-   **PCM** (*Pulse Code Modulation*) turns an analog signal into bits in three steps: **sampling** (take values at regular times), **quantization** (round each value to one of *L* fixed levels) and **encoding** (write the level number as an *n*-bit binary code, with $L \le 2^n$). The gap between two levels is the **step size** Δ. Rounding to the nearest level can be wrong by at most Δ/2; this is the **maximum quantization error**.
-
-   Step 1 – full-scale range: the signal goes from −1 V to +1 V, so full scale = 2 V.
-
-   Step 2 – step size: $\Delta/2 = 1\% \times 2\text{ V} = 0.02\text{ V}$, so $\Delta = 0.04\text{ V}$.
-
-   Step 3 – number of levels: $L = \dfrac{2\text{ V}}{0.04\text{ V}} = 50$.
-
-   Step 4 – bits per sample: need $2^n \ge 50$. $2^5 = 32$ is too small, $2^6 = 64$ is enough, so **n = 6**.
-
-   Step 5 – sampling rate: highest frequency $f_m = 3400$ Hz, so the Nyquist rate is $f_s = 2f_m = 6800$ samples/s.
-
-   Step 6 – bit rate: $R_b = n \times f_s = 6 \times 6800 = 40{,}800$ bits/s = **40.8 kbps**.
-
-   Note: if "full scale" is read as the peak value (1 V) instead of the full 2 V range, then Δ = 0.02 V, L = 100, n = 7 and the bit rate becomes 47.6 kbps. With the range −1 V to +1 V given as full scale, 6 bits is the intended answer.
-
-   **Remember for the exam**
-
-   - Nyquist rate: $f_s = 2 f_{max}$ (the lower limit 300 Hz does not matter for a low-pass signal).
-   - $L = 2^n$; bit rate $R_b = n f_s$; minimum bandwidth ≈ $R_b / 2$.
-   - Each extra bit doubles L, halves Δ and improves SQNR by about **6 dB** (SQNR ≈ 1.76 + 6.02n dB).
-   - Telephone PCM (G.711): 8 kHz sampling × 8 bits = **64 kbps**.
-
-   </details>
-
-7. **Select the correct sentence from the following options. [ নিচের কোন বাক্যটি ব্যাকরণগতভাবে সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) The man was tall who stole my bag  
-   (b) The man stole my bag who was tall  
-   (c) The man who stole my bag was tall  
-   (d) The man was tall who is stealing my bag
-
-   answer: c — The man who stole my bag was tall  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) The man who stole my bag was tall.** A relative clause ("who stole my bag") must come right after the noun it describes ("the man"); only option (c) does this.
-
-   A **relative clause** is a group of words that starts with *who, which, that, whose* or *whom* and gives more information about a noun. The rule is simple: keep it **next to** the noun it describes. In (c), "who stole my bag" sits right after "The man", so the meaning is clear: the man (the one who stole my bag) was tall. The main sentence is "The man … was tall".
-
-   Why the other options are wrong:
-
-   - **(a) The man was tall who stole my bag** – the clause is separated from "the man" by "was tall"; this split is awkward and not standard.
-   - **(b) The man stole my bag who was tall** – now "who was tall" sits next to "my bag", so it seems the *bag* was tall. This is a misplaced modifier.
-   - **(d) The man was tall who is stealing my bag** – misplaced clause, and the tenses clash: "was" (past) with "is stealing" (present).
-
-   **Remember for the exam**
-
-   - *Who* for people, *which* for things, *that* for both (in defining clauses).
-   - *Whose* shows possession: "the boy whose pen I took".
-   - *Whom* is the object form: "the man whom I met".
-   - A **misplaced modifier** is a describing phrase placed next to the wrong word, e.g. "I saw a dog running in my pyjamas".
-   - Non-defining clauses take commas and never use *that*: "My father, who is a doctor, …".
-
-   </details>
-
-8. **Number of steps required to reach ‘aab’ from A \\to aA \\mid a \\mid b—[ A \\to aA \\mid a \\mid b থেকে ‘aab’ পেতে কয়টি ধাপ লাগে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) 4  
-   (b) 3  
-   (c) 2  
-   (d) 1
-
-   answer: b — 3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses the grammar's rules exactly three times.
-
-   A **grammar** gives rules (called *productions*) for building strings. Here the rules are:
-
-   - A → aA (write an `a` and keep the variable A)
-   - A → a (write a final `a`)
-   - A → b (write a final `b`)
-
-   A **derivation step** means applying one rule once, written with ⇒. We want the string `aab`: two `a`s followed by a `b`.
-
-   - Step 1: A ⇒ aA (use A → aA)
-   - Step 2: aA ⇒ aaA (use A → aA again)
-   - Step 3: aaA ⇒ aab (use A → b)
-
-   There is no way to do it in fewer steps, because each step adds exactly one terminal symbol and `aab` has three symbols.
-
-   Why the other options are wrong:
-
-   - **(a) 4** – one step too many; no extra rule is needed.
-   - **(c) 2** – two steps produce only two symbols (e.g. `ab` or `aa`).
-   - **(d) 1** – one step gives only `aA`, `a` or `b`.
-
-   **Remember for the exam**
-
-   - This grammar is **right-linear (regular)**: every rule is A → xB or A → x. It generates `a*a | a*b`, i.e. strings of a's ending in a or b.
-   - For such grammars, the number of derivation steps = length of the string.
-   - **Terminals** are lowercase symbols that appear in the final string; **variables (non-terminals)** are uppercase and get replaced.
-   - Leftmost derivation replaces the leftmost variable first; here there is only one variable, so leftmost and rightmost are the same.
-
-   </details>
-
-9. **To keep track of how many frames have been allocated, how many are there, and how many are available, the operating system maintains a—[ কতগুলো ফ্রেম বরাদ্দ হয়েছে, কতগুলো আছে এবং কতগুলো খালি—এগুলো ট্র্যাক করার জন্য OS কী রাখে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) Memory table  
-   (b) Page table  
-   (c) Mapping table  
-   (d) Frame table
-
-   answer: d — Frame table  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Frame table.** The OS keeps a *frame table* with one entry for each physical frame of memory, showing whether the frame is free or allocated, and if allocated, to which page of which process.
-
-   In **paging**, physical memory (RAM) is divided into fixed-size blocks called **frames**, and each process's logical memory is divided into blocks of the same size called **pages**. When a process needs memory, the OS must quickly know which frames are free. So it keeps one system-wide **frame table**: entry *i* describes frame *i* (free/allocated, owner process, page number). This tells the OS how many frames exist, how many are allocated and how many are available.
-
-   ![Paging: the CPU's logical address (page number p, offset d) is translated through the page table to a frame number f in physical memory](images/operating-system-paging-pages-to-frames.webp)
-   *Figure: Pages of a process mapped to frames of physical memory through a page table. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - **(a) Memory table** – not the standard name of this OS structure.
-   - **(b) Page table** – one per *process*; it maps that process's pages to frames, but it does not show which frames in the whole system are free.
-   - **(c) Mapping table** – a general term, not the specific paging structure.
-
-   **Remember for the exam**
-
-   | Structure | One per | Entries indexed by | Purpose |
-   |---|---|---|---|
-   | Page table | Process | Page number | Page → frame mapping |
-   | Frame table | System | Frame number | Free/allocated status of each frame |
-   | Inverted page table | System | Frame number | Combines both: which (process, page) is in each frame |
-   | TLB | CPU (hardware cache) | Recent pages | Speeds up page-table lookups |
-
-   - Page size = frame size. Paging removes **external fragmentation** but can cause **internal fragmentation**.
-
-   </details>
-
-10. **An increase in a computer’s RAM leads to a typical improvement in performance because—[ RAM বাড়ালে সাধারণত পারফরম্যান্স কেন বাড়ে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) Virtual memory increases  
-   (b) Fewer segmentation faults occur  
-   (c) A larger RAM is faster  
-   (d) Fewer page faults occur
-
-   answer: d — Fewer page faults occur  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Fewer page faults occur.** With more RAM, more of each program's pages can stay in memory, so the CPU less often has to fetch a missing page from the slow disk.
-
-   In **virtual memory**, a program's pages are kept partly in RAM and partly on disk (in the swap file). A **page fault** happens when the CPU needs a page that is not in RAM. The OS must then stop the process, read the page from disk and maybe throw another page out. Disk access is thousands of times slower than RAM, so page faults are very costly. Extra RAM gives more frames, so more pages stay resident and page faults (and *thrashing*, constant swapping) go down.
-
-   Why the other options are wrong:
-
-   - **(a) Virtual memory increases** – virtual memory size depends on the address space and swap space, not on how much RAM is installed.
-   - **(b) Fewer segmentation faults occur** – a segmentation fault is an illegal memory access (a program bug); more RAM does not fix bugs.
-   - **(c) A larger RAM is faster** – RAM speed depends on its type and clock (DDR4, DDR5), not on its size.
-
-   **Remember for the exam**
-
-   - **Page hit**: page found in RAM. **Page fault**: page not in RAM, loaded from disk.
-   - **Thrashing**: the system spends more time swapping pages than running programs; cure = more RAM or fewer processes.
-   - **Belady's anomaly**: with FIFO replacement, more frames can sometimes cause *more* page faults.
-   - Effective access time = (1 − p) × memory time + p × page-fault service time, where p = page-fault rate.
-   - Replacement policies: FIFO, LRU, Optimal (lowest faults, used as a benchmark).
-
-   </details>
-
-11. **What type of variable should be used to store data that is important throughout an object’s life span?[ একটি অবজেক্টের জীবনকাল জুড়ে গুরুত্বপূর্ণ ডেটা সংরক্ষণ করতে কোন ধরনের ভেরিয়েবল ব্যবহার করা উচিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
-   (a) A reference variable  
-   (b) A method variable  
-   (c) An instance variable  
-   (d) A parameter variable
-
-   answer: c — An instance variable  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) An instance variable.** An instance variable is created when the object is created and lives as long as the object lives, so it is the right place for data the object needs throughout its life.
-
-   In OOP, a **class** is a blueprint and an **object** is one thing built from it. Variables declared inside a class but outside any method are **instance variables** (also called *fields* or *attributes*). Every object gets its own copy, and the values stay there between method calls. For example, a `BankAccount` object keeps its `balance` for its whole life, so `balance` should be an instance variable.
-
-   ```java
-   class BankAccount {
-       private double balance;          // instance variable: lives with the object
-
-       void deposit(double amount) {    // amount: parameter variable
-           double fee = 0.5;            // fee: local (method) variable
-           balance = balance + amount - fee;
-       }
-   }
-   ```
-
-   `amount` and `fee` disappear when `deposit()` ends, but `balance` keeps its value.
-
-   Why the other options are wrong:
-
-   - **(a) A reference variable** – any variable that holds an object's address; it describes the *type*, not how long the data lives. A local reference dies when its method ends.
-   - **(b) A method variable** – a local variable that exists only while the method runs.
-   - **(d) A parameter variable** – receives a value when the method is called and disappears when the method returns.
-
-   **Remember for the exam**
-
-   | Variable | Declared | Lifetime | Default value (Java) |
-   |---|---|---|---|
-   | Local | Inside a method/block | Until the method/block ends | None (must initialise) |
-   | Parameter | In method header | Until the method returns | Value passed by caller |
-   | Instance | In class, no `static` | As long as the object | 0, false or null |
-   | Class (static) | In class, with `static` | Whole program; shared by all objects | 0, false or null |
-
-   </details>
-
-12. **Level order traversal of a rooted tree can be done by starting from root and performing—[ একটি রুটেড ট্রির লেভেল অর্ডার ট্রাভার্সাল (Level order traversal) নিচের কোনটি সম্পাদন করে করা যায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 507]]*  
-   (a) Deep search  
-   (b) Root search  
-   (c) Depth first search  
-   (d) Breadth first search
-
-   answer: d — Breadth first search  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Breadth first search.** Level order traversal visits the root, then all nodes at depth 1, then all at depth 2, and so on, which is exactly how breadth first search (BFS) explores.
-
-   **BFS** visits nodes "level by level", using a **queue** (first in, first out):
-
-   - Step 1: Put the root in the queue.
-   - Step 2: Take the front node out, visit it, and add its children to the back of the queue.
-   - Step 3: Repeat until the queue is empty.
-
-   Because children always join behind the nodes already waiting, every node of one level is visited before any node of the next level.
-
-   ![A binary tree with root 5; level 1: 12, 13; level 2: 7, 14, 2; level 3: 17, 23, 27, 3, 8, 11](images/computer-fundamental-level-order-traversal-tree.jpg)
-   *Figure: Example tree for level order traversal. Source: GeeksforGeeks.*
-
-   For this tree, level order (BFS) gives: **5, 12, 13, 7, 14, 2, 17, 23, 27, 3, 8, 11**.
-
-   Why the other options are wrong:
-
-   - **(a) Deep search** – not a standard traversal name.
-   - **(b) Root search** – not a standard traversal name either.
-   - **(c) Depth first search** – DFS goes down one branch to the bottom before trying the next branch; it gives preorder, inorder or postorder, not level order.
-
-   **Remember for the exam**
-
-   | Traversal | Order | Data structure |
-   |---|---|---|
-   | Level order (BFS) | Level by level | Queue |
-   | Preorder (DFS) | Root, Left, Right | Stack / recursion |
-   | Inorder (DFS) | Left, Root, Right (gives sorted order in a BST) | Stack / recursion |
-   | Postorder (DFS) | Left, Right, Root | Stack / recursion |
-
-   - Time for every traversal: O(n). BFS also finds shortest paths in unweighted graphs.
-
-   </details>
-
-13. **Read the passage and answer the following questions.** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 482]]*
+1. **Read the passage and answer the following questions.** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 482]]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2836,360 +2395,6 @@ int main ()\{
    - Answer from the passage only, not from your own knowledge.
    - For "main idea" or "suitable title" questions, choose the option that covers the whole passage, not one paragraph.
    - For word-meaning questions, check the word in its sentence, because the meaning depends on context.
-
-   </details>
-
-14. **c) CPU Scheduling কি? ২টি CPU Scheduling algorithm এর নাম লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** CPU scheduling is the job of the operating system that decides which process in the ready queue gets the CPU next. Two CPU scheduling algorithms are **First Come First Served (FCFS)** and **Round Robin (RR)**.
-
-   A **process** is a program in execution. Many processes may be ready to run, but one CPU core can run only one at a time. The ready processes wait in the **ready queue**, and the **CPU scheduler** (short-term scheduler) picks one of them. The **dispatcher** then gives the CPU to that process. Good scheduling keeps the CPU busy and keeps waiting time and response time low.
-
-   ![Processes P1, P2, P3 wait in the ready queue; the scheduler picks one and the CPU runs P1](images/operating-system-ready-queue-scheduler-cpu.webp)
-   *Figure: The scheduler picks a process from the ready queue for the CPU. Source: GeeksforGeeks.*
-
-   The two algorithms:
-
-   - **FCFS** – the process that arrives first runs first, until it finishes (non-preemptive). Simple, but a long job can make short jobs wait (the *convoy effect*).
-   - **Round Robin** – each process gets a fixed small time slice (*time quantum*); when it runs out, the process goes to the back of the queue (preemptive). Good for time-sharing systems.
-
-   **Remember for the exam**
-
-   | Algorithm | Preemptive? | Starvation? | Key point |
-   |---|---|---|---|
-   | FCFS | No | No | Convoy effect |
-   | SJF | No | Yes | Minimum average waiting time |
-   | SRTF | Yes | Yes | Preemptive SJF |
-   | Priority | Either | Yes (fix: aging) | Highest priority first |
-   | Round Robin | Yes | No | Time quantum; fair |
-   | Multilevel queue | Either | Possible | Separate queues by process type |
-
-   - Criteria: CPU utilisation, throughput, turnaround time, waiting time, response time.
-
-   </details>
-
-15. **Who is the author of the drama 'You never can tell'?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
-   a. William Shakespeare  
-   b. George Bernard Shaw  
-   c. Ben Jonson  
-   d. Christopher Marlowe
-
-   answer: b — George Bernard Shaw  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b. George Bernard Shaw.** *You Never Can Tell* is a four-act comedy that Shaw wrote in 1897 and published in 1898 in his collection *Plays Pleasant*.
-
-   The play follows the Clandon family, who come back to England after many years and meet Valentine, a young dentist, and, by chance, the father they never knew. A wise old waiter keeps saying "you never can tell", which gives the play its title. It is a light, witty comedy that also mocks Victorian social customs.
-
-   Why the other options are wrong:
-
-   - **a. William Shakespeare** – Elizabethan playwright of *Hamlet*, *Macbeth* and *Twelfth Night*.
-   - **c. Ben Jonson** – Shakespeare's contemporary, known for *Volpone* and *Every Man in His Humour*.
-   - **d. Christopher Marlowe** – wrote *Doctor Faustus* and *Tamburlaine the Great*.
-
-   **Remember for the exam**
-
-   | Play by G. B. Shaw | Note |
-   |---|---|
-   | *Arms and the Man* | Anti-romantic comedy about war (a "Play Pleasant") |
-   | *Candida* | Another "Play Pleasant" |
-   | *Mrs Warren's Profession* | A "Play Unpleasant" |
-   | *Man and Superman* | Philosophy of the "Life Force" |
-   | *Pygmalion* | Basis of the musical *My Fair Lady* |
-   | *Saint Joan* | About Joan of Arc |
-
-   - Shaw (1856–1950) was an Irish playwright; Nobel Prize in Literature 1925.
-
-   </details>
-
-16. **Write a C program to check whether a given integer is a palindrome number or not.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 381-382]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** Reverse the digits of the number and compare the reversed number with the original. If both are equal, the number is a palindrome.
-
-   A **palindrome number** reads the same forwards and backwards, for example 121, 1331 or 7. To reverse an integer we use two operators: `% 10` gives the last digit, and `/ 10` removes the last digit (integer division).
-
-   ```c
-   #include <stdio.h>
-
-   int main() {
-       int n, temp, digit, reversed = 0;
-
-       printf("Enter an integer: ");
-       scanf("%d", &n);
-
-       temp = n;                         /* keep the original n safe */
-       if (temp < 0) temp = -temp;       /* work with the absolute value */
-
-       while (temp > 0) {
-           digit = temp % 10;            /* take the last digit */
-           reversed = reversed * 10 + digit;  /* append it */
-           temp = temp / 10;             /* drop the last digit */
-       }
-
-       if (n >= 0 && n == reversed)
-           printf("%d is a palindrome number.\n", n);
-       else
-           printf("%d is not a palindrome number.\n", n);
-
-       return 0;
-   }
-   ```
-
-   Trace for n = 121:
-
-   - Step 1: digit = 1, reversed = 0 × 10 + 1 = 1, temp = 12
-   - Step 2: digit = 2, reversed = 1 × 10 + 2 = 12, temp = 1
-   - Step 3: digit = 1, reversed = 12 × 10 + 1 = 121, temp = 0 → loop stops
-   - 121 == 121, so the output is "121 is a palindrome number."
-
-   For n = 123 the reversed value is 321, which is not equal, so it is not a palindrome. A negative number such as −121 is not treated as a palindrome, because of the minus sign.
-
-   **Remember for the exam**
-
-   - `n % 10` → last digit; `n / 10` → number without its last digit.
-   - Same loop also gives **sum of digits** (`sum += digit`) and **count of digits** (`count++`).
-   - **Armstrong number**: sum of each digit raised to the number of digits equals the number (153 = 1³ + 5³ + 3³).
-   - Time complexity: O(d), where d is the number of digits.
-
-   </details>
-
-17. **Multi Programming (Or Multi-tasking) enables more than a single process to apparently execute simultaneously. How is this achieved on a uniprocessor?** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 383]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** On a single CPU, multiprogramming is achieved by **time-sharing the CPU with fast context switching**. The OS runs one process for a short time, then saves its state and switches to another, so quickly that all of them appear to run at the same time.
-
-   A uniprocessor can execute only one instruction stream at any instant, so the "simultaneous" running is only apparent (this is called **concurrency**, not true **parallelism**). It works like this:
-
-   - Several processes are kept in memory, waiting in the **ready queue**.
-   - The **CPU scheduler** picks one process and the **dispatcher** gives it the CPU.
-   - The process runs until its **time slice** (quantum) ends, signalled by a **timer interrupt**, or until it **blocks** for I/O (e.g. waiting for the disk or keyboard).
-   - The OS then performs a **context switch**: it saves the current process's registers, program counter and other state in its **PCB** (*Process Control Block*), and loads the saved state of the next process.
-   - This repeats every few milliseconds. Since the CPU switches so fast, the user sees all programs making progress together.
-
-   A big gain comes from overlapping CPU work with I/O: while one process waits for slow I/O, another uses the CPU, so the CPU is rarely idle.
-
-   **Remember for the exam**
-
-   | Term | Meaning |
-   |---|---|
-   | Multiprogramming | Several programs in memory; CPU switches when one waits for I/O |
-   | Multitasking / time-sharing | CPU switches on a timer too, giving quick response to users |
-   | Multiprocessing | More than one CPU; true parallel execution |
-   | Context switch | Saving one process's state and loading another's; pure overhead |
-   | PCB | Stores process ID, state, program counter, registers |
-   | Concurrency vs parallelism | Interleaved on one CPU vs at the same time on many CPUs |
-
-   </details>
-
-18. **GPT stands for— [ GPT এর পূর্ণরূপ হলো— ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
-   (a) Generative Pre-trained Transformer  
-   (b) Generative Program Technology  
-   (c) Generative Process Technology  
-   (d) Generative Pre-trained Technology
-
-   answer: a — Generative Pre-trained Transformer  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Generative Pre-trained Transformer.** GPT is a family of large language models built by OpenAI; the name describes what the model does (generates text), how it is trained (pre-trained on huge text data) and its design (the Transformer).
-
-   Each word in the name has a meaning:
-
-   - **Generative** – the model *creates* new content, predicting the next word again and again to form sentences.
-   - **Pre-trained** – it is first trained on a very large collection of text to learn language patterns, and later fine-tuned for specific tasks such as chatting.
-   - **Transformer** – the neural-network architecture it uses, introduced by Google researchers in the 2017 paper "Attention Is All You Need". Its key idea is *self-attention*, which lets the model weigh how each word relates to every other word in a sentence.
-
-   OpenAI released GPT-1 in 2018; ChatGPT (launched November 2022) is a chat application built on GPT models.
-
-   Why the other options are wrong:
-
-   - **(b) Generative Program Technology**, **(c) Generative Process Technology**, **(d) Generative Pre-trained Technology** – made-up expansions; the "T" stands for *Transformer*, an architecture, not "Technology".
-
-   **Remember for the exam**
-
-   | Acronym | Full form |
-   |---|---|
-   | GPT | Generative Pre-trained Transformer (OpenAI) |
-   | BERT | Bidirectional Encoder Representations from Transformers (Google) |
-   | LLM | Large Language Model |
-   | NLP | Natural Language Processing |
-   | GAN | Generative Adversarial Network |
-   | RNN / LSTM | Recurrent Neural Network / Long Short-Term Memory |
-
-   </details>
-
-19. **Let P be a singly linked list. Let Q be the pointer to an intermediate node x in the list. What is the worst-case time complexity of the best known algorithm to delete the node x from the list? [ সিংগলি লিঙ্কড লিস্ট থেকে একটি নোড (x) ডিলিট করার ওর্স্ট-কেস টাইম কমপ্লেক্সিটি কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (A) O(n)  
-   (B) O(log2 n)  
-   (C) O(log n)  
-   (D) O(1)
-
-   answer: D — O(1)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (D) O(1).** Because x is an *intermediate* node (it always has a next node), we can copy the next node's data into x and then unlink that next node. This takes a fixed number of steps, whatever the list length.
-
-   In a **singly linked list**, each node has data and one pointer, `next`, to the following node. Normally, to delete a node you must change the `next` pointer of the node *before* it, and finding that previous node means walking from the head P, which takes O(n). But here we are given a pointer Q directly to x, and x is not the last node. So we use the "copy and skip" trick:
-
-   ```c
-   struct Node *temp = Q->next;   /* the node after x */
-   Q->data = temp->data;          /* copy its data into x */
-   Q->next = temp->next;          /* skip over it */
-   free(temp);                    /* delete the old next node */
-   ```
-
-   After this, the list looks exactly as if x had been removed. These four statements take constant time, **O(1)**.
-
-   Why the other options are wrong:
-
-   - **(A) O(n)** – this is the cost of the ordinary method that walks from the head to find x's predecessor. It is needed only when x is the *last* node, which the question rules out by saying "intermediate".
-   - **(B) O(log₂ n)** and **(C) O(log n)** – a linked list has no random access or ordering to support binary-search-like steps, so logarithmic time does not apply.
-
-   **Remember for the exam**
-
-   | Operation on singly linked list | Time |
-   |---|---|
-   | Insert / delete at head | O(1) |
-   | Delete a given intermediate node (copy trick) | O(1) |
-   | Delete last node / node needing predecessor | O(n) |
-   | Search for a value | O(n) |
-   | Access k-th element | O(n) |
-   | Delete given node in a **doubly** linked list | O(1) (has a `prev` pointer) |
-
-   </details>
-
-20. **Which of the following is not a storage class specifier in C? [ নিচের কোনটি C ল্যাঙ্গুয়েজে স্টোরেজ ক্লাস নয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) auto  
-   (B) register  
-   (C) static  
-   (D) extern (E) volatile
-
-   answer: E — volatile  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (E) volatile.** C has four storage class specifiers: `auto`, `register`, `static` and `extern`. `volatile` is a *type qualifier*, not a storage class.
-
-   A **storage class** tells the compiler *where* a variable is stored, its *scope* (where it can be used), its *lifetime* (how long it exists) and its *default value*. A **type qualifier** instead adds a special property to the type. `volatile` tells the compiler that the variable's value may change at any time from outside the program (for example, by hardware or an interrupt routine), so the compiler must read it from memory every time and must not optimise those reads away.
-
-   ```c
-   volatile int status_flag;   /* type qualifier: always re-read from memory */
-   static int counter = 0;     /* storage class: keeps value between calls */
-   ```
-
-   ![Table of C storage classes auto, extern, static and register with their storage location, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
-   *Figure: Storage classes in C. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - **(A) auto** – default storage class for local variables; stored on the stack.
-   - **(B) register** – asks the compiler to keep the variable in a CPU register for speed; you cannot take its address with `&`.
-   - **(C) static** – keeps its value for the whole program run; a static local is initialised only once.
-   - **(D) extern** – declares a global variable defined in another file.
-
-   **Remember for the exam**
-
-   - Type qualifiers in C: `const`, `volatile`, `restrict` (C99), `_Atomic` (C11).
-   - `typedef` is grouped with storage class specifiers in the C grammar only for syntax convenience; C11 also adds `_Thread_local`.
-   - Default value: auto/register → garbage; static/extern → 0.
-   - Only one storage class specifier is allowed per declaration (except `_Thread_local` with static/extern).
-
-   </details>
-
-21. **In C, static storage class cannot be used with: [ C-তে static কীওয়ার্ডটি নিচের কোনটির সাথে ব্যবহার করা যায় না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (A) Global variable  
-   (B) Function parameter  
-   (C) Function name  
-   (D) Local variable
-
-   answer: B — Function parameter  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (B) Function parameter.** In C, the only storage class you may write on a function parameter is `register`. Writing `static` on a parameter is not allowed.
-
-   A *storage class* tells the compiler where a variable lives, how long it lives (its *lifetime*) and who can see it (its *scope*). C has four: `auto`, `register`, `static` and `extern`.
-
-   A function parameter is created fresh every time the function is called and is destroyed when the call ends. A `static` variable does the opposite: it is created once and keeps its value for the whole run of the program. These two ideas clash, so the C standard forbids `static` (and `extern`) in a parameter list. Only `register` is accepted there.
-
-   ```c
-   void f(static int x);    /* error: static not allowed on a parameter */
-   void g(register int x);  /* OK */
-   ```
-
-   Why the other options are wrong:
-
-   - **(A) Global variable** — `static int count;` at file level is legal. It hides the variable from other files.
-   - **(C) Function name** — `static void helper(void)` is legal. It makes the function visible only inside its own file.
-   - **(D) Local variable** — `static int calls = 0;` inside a function is legal. It keeps its value between calls.
-
-   **Remember for the exam**
-
-   | Storage class | Default value | Scope | Lifetime |
-   |---|---|---|---|
-   | `auto` | garbage | inside the block | until the block ends |
-   | `register` | garbage | inside the block | until the block ends |
-   | `static` | 0 | inside the block (or file) | whole program |
-   | `extern` | 0 | global, across files | whole program |
-
-   - Default storage class of a local variable: `auto`.
-   - You cannot take the address (`&`) of a `register` variable.
-   - `static` on a global variable or function = *internal linkage* (visible in one file only).
-
-   </details>
-
-22. **Which of the following storage classes have global visibility in C/C++? [ কোন স্টোরেজ ক্লাসের গ্লোবাল ভিজিবিলিটি (দৃশ্যমানতা) আছে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (A) Auto  
-   (B) Extern  
-   (C) Static  
-   (D) Register
-
-   answer: B — Extern  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (B) Extern.** An `extern` variable is global: it can be seen in every function and even in other source files of the same program.
-
-   The keyword `extern` means "this variable is defined somewhere else; just use it here". The real variable is defined once, outside all functions, in one file. Any other file can then write `extern int total;` and use that same variable. This is called *external linkage* — the name is shared across the whole program. An `extern` variable lives from the start to the end of the program and starts at 0 by default.
-
-   ![Table of the four C storage classes auto, extern, static and register with their storage place, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
-   *Figure: Storage classes in C. Source: GeeksforGeeks.*
-
-   ```c
-   /* file1.c */  int total = 10;
-   /* file2.c */  extern int total;   /* same variable as in file1.c */
-   ```
-
-   Why the other options are wrong:
-
-   - **(A) Auto** — the default for local variables. Visible only inside its block.
-   - **(C) Static** — a static local is visible only in its block; a static global is visible only in its own file. It is never visible across files.
-   - **(D) Register** — a local variable kept (if possible) in a CPU register. Visible only inside its block.
-
-   **Remember for the exam**
-
-   - Global visibility across files → `extern`.
-   - Keeps its value between function calls → `static`.
-   - Fastest access, no `&` allowed → `register`.
-   - Default for local variables → `auto`.
-   - `static` and `extern` variables start at 0; `auto` and `register` start with a garbage value.
-   - `extern int x;` only *declares* (no memory). `int x;` at file level *defines* (memory is given).
 
    </details>
 
@@ -4816,7 +4021,7 @@ int main ()\{
 
    </details>
 
-## Computer Fundamentals & Generations (31)
+## Computer Fundamentals & Generations (35)
 
 1. **What is the primary function of POST (Power-On Self-Test)?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Load the operating system  
@@ -4880,7 +4085,40 @@ int main ()\{
 
    </details>
 
-3. **একটি কম্পিউটারের আইকিউ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+3. **b) ১ গিগাবাইট .................... কিলোবাইট** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: 1 gigabyte = 1,048,576 kilobytes** (that is $2^{20}$ KB), using the binary system that computer memory uses. In the decimal (SI) system used by disk makers, 1 GB = 1,000,000 KB.
+
+   Computers count in powers of 2. Each step up the unit ladder is $2^{10} = 1024$:
+
+   Step 1: 1 GB = 1024 MB.
+   Step 2: 1 MB = 1024 KB.
+   Step 3: 1 GB = 1024 × 1024 KB = 1,048,576 KB.
+
+   Exams on computer basics expect the binary answer, 1,048,576 KB.
+
+   **Remember for the exam**
+
+   | Unit | Equal to | In bytes |
+   |---|---|---|
+   | 1 nibble | 4 bits | — |
+   | 1 byte | 8 bits | $2^0$ |
+   | 1 KB | 1024 bytes | $2^{10}$ |
+   | 1 MB | 1024 KB | $2^{20}$ |
+   | 1 GB | 1024 MB | $2^{30}$ |
+   | 1 TB | 1024 GB | $2^{40}$ |
+   | 1 PB | 1024 TB | $2^{50}$ |
+
+   - Order: bit < nibble < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
+   - 1 GB = 1024 MB = 1,048,576 KB = 1,073,741,824 bytes.
+   - Strict IEC names for the binary units are KiB, MiB, GiB; KB, MB, GB strictly mean powers of 1000.
+
+   </details>
+
+4. **একটি কম্পিউটারের আইকিউ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ০  
    খ. ১০০  
    গ. ১৫০  
@@ -4907,7 +4145,7 @@ int main ()\{
 
    </details>
 
-4. **Which one is the first high level programming language?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+5. **Which one is the first high level programming language?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    A) C  
    B) COBOL  
    C) FORTRAN  
@@ -4942,7 +4180,7 @@ int main ()\{
 
    </details>
 
-5. **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+6. **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    A) Google  
    B) Archie  
    C) Alta vista  
@@ -4977,7 +4215,83 @@ int main ()\{
 
    </details>
 
-6. **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+7. **Which one is the first high level programming language? [ প্রথম উচ্চ-স্তরের (High level) প্রোগ্রামিং ভাষা কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+   (a) C  
+   (b) COBOL  
+   (c) FORTRAN  
+   (d) C++
+
+   answer: c — FORTRAN  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) FORTRAN.** FORTRAN, developed by John Backus's team at IBM and released in 1957, is the first high-level programming language that was actually implemented and widely used.
+
+   A **high-level language** lets programmers write in words and math formulas close to human language, instead of machine codes. A program called a **compiler** translates it into machine language. Before FORTRAN, programs were written in machine code or assembly, which was slow and error-prone. FORTRAN (FORmula TRANslation) was made for scientific and engineering calculations, and its compiler produced fast code, which convinced people that high-level languages were practical.
+
+   One fine point: Konrad Zuse designed *Plankalkül* in 1942–45, which is sometimes called the first high-level language *designed*, but it was not implemented until much later. Since it is not an option, FORTRAN is the standard exam answer.
+
+   **Why the other options are wrong**
+
+   - (a) C — created by Dennis Ritchie at Bell Labs in 1972.
+   - (b) COBOL — appeared in 1959–60, after FORTRAN; made for business data processing.
+   - (d) C++ — created by Bjarne Stroustrup in the early 1980s (released 1985).
+
+   **Remember for the exam**
+
+   | Language | Year | Creator / origin | Known for |
+   |---|---|---|---|
+   | FORTRAN | 1957 | John Backus, IBM | first widely used HLL, science |
+   | LISP | 1958 | John McCarthy | AI, list processing |
+   | COBOL | 1959 | CODASYL (Grace Hopper's influence) | business |
+   | BASIC | 1964 | Kemeny & Kurtz | beginners |
+   | Pascal | 1970 | Niklaus Wirth | teaching |
+   | C | 1972 | Dennis Ritchie | systems, UNIX |
+   | C++ | 1985 | Bjarne Stroustrup | C with classes |
+   | Java | 1995 | James Gosling, Sun | write once, run anywhere |
+   | Python | 1991 | Guido van Rossum | readability |
+
+   </details>
+
+8. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+   (a) Google  
+   (b) Archie  
+   (c) Alta vista  
+   (d) WAIS
+
+   answer: b — Archie  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Archie.** Archie, released in 1990 by Alan Emtage at McGill University (Canada), is regarded as the first internet search engine.
+
+   A **search engine** is a program that collects and indexes information and lets users find it by typing keywords. Before the World Wide Web became popular, files were shared on **FTP** (File Transfer Protocol) servers. **Archie** (from the word *archive*, without the "v") regularly downloaded the file listings of public FTP sites and built a searchable index of **file names**. It did not index the text inside web pages, because the web was not in common use yet.
+
+   Why the other options are wrong:
+
+   - **(a) Google** — launched in 1998 by Larry Page and Sergey Brin; it came much later.
+   - **(c) AltaVista** — launched in 1995 by Digital Equipment Corporation; one of the first full-text **web** search engines, but not the first search engine.
+   - **(d) WAIS** (Wide Area Information Servers) — a 1991 text-searching system, after Archie.
+
+   **Remember for the exam**
+
+   | Year | Search tool | Point |
+   |---|---|---|
+   | 1990 | Archie | First internet search engine (FTP file names) |
+   | 1991 | Gopher / WAIS | Searched Gopher menus and documents |
+   | 1993 | W3Catalog, Aliweb | Early **web** search engines |
+   | 1994 | WebCrawler, Lycos, Yahoo! (directory) | WebCrawler first to index full page text |
+   | 1995 | AltaVista | Fast full-text web search |
+   | 1998 | Google | PageRank algorithm |
+   | 2009 | Bing | Microsoft |
+
+   - Veronica and Jughead were search tools for Gopher (names taken from the Archie comics).
+
+   </details>
+
+9. **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) UTF-6  
    (খ) UTF-7  
    (গ) UTF-8  
@@ -5011,7 +4325,46 @@ int main ()\{
 
    </details>
 
-7. **Which was the world's first electronic computer?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+10. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) ১ গিগাবাইট  
+   (খ) ১০০ মেগাবাইট  
+   (গ) ১০০০ মেগাবাইট  
+   (ঘ) ১০০০০ মেগাবাইট
+
+   answer: ঘ — ১০০০০ মেগাবাইট  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) 10000 megabytes.** 10000 MB is about 9.77 GB, which is far larger than 1 GB, 100 MB or 1000 MB.
+
+   To compare sizes, convert everything to the same unit. In computing, 1 GB = 1024 MB.
+
+   | Option | In MB | In GB (approx.) |
+   |---|---|---|
+   | (ক) 1 GB | 1024 MB | 1 |
+   | (খ) 100 MB | 100 MB | 0.098 |
+   | (গ) 1000 MB | 1000 MB | 0.977 |
+   | (ঘ) 10000 MB | 10000 MB | **9.77** |
+
+   So the order is 100 MB < 1000 MB < 1 GB < 10000 MB.
+
+   **Why the other options are wrong**
+
+   - (ক) 1 GB — only 1024 MB.
+   - (খ) 100 MB — the smallest of all.
+   - (গ) 1000 MB — slightly *less* than 1 GB (1024 MB), a common trap.
+
+   **Remember for the exam**
+
+   - 1 KB = 1024 bytes, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.
+   - 1 GB = 1,048,576 KB = 1,073,741,824 bytes.
+   - Order: bit < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
+   - Disk makers use 1 GB = 1000 MB, so a "500 GB" disk shows about 465 GB in the operating system.
+
+   </details>
+
+11. **Which was the world's first electronic computer?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. ENIAC  
    b. EDVAC  
    c. UNIVAC  
@@ -5045,7 +4398,7 @@ int main ()\{
 
    </details>
 
-8. **EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+12. **EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) RAM  
    b) ROM  
    c) Mercury Delay  
@@ -5078,7 +4431,7 @@ int main ()\{
 
    </details>
 
-9. **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+13. **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
    (a) 1964  
    (b) 1974  
    (c) 1975  
@@ -5113,7 +4466,7 @@ int main ()\{
 
    </details>
 
-10. **WWW (World Wide Web) এর জনক কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+14. **WWW (World Wide Web) এর জনক কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) বিল গেটস  
    (খ) স্টিভ জবস  
    (গ) টিম বার্নস লি.  
@@ -5141,7 +4494,7 @@ int main ()\{
 
    </details>
 
-11. **________ was a chess-playing computer developed by IBM?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+15. **________ was a chess-playing computer developed by IBM?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. Bright Red  
    b. Deep Blue  
    c. Light Green  
@@ -5172,7 +4525,7 @@ int main ()\{
 
    </details>
 
-12. **How many bits are there in Unicode?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+16. **How many bits are there in Unicode?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. 8  
    b. 12  
    c. 16  
@@ -5208,7 +4561,7 @@ int main ()\{
 
    </details>
 
-13. **When was first artificial satellite established?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+17. **When was first artificial satellite established?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. 1940  
    b. 1960  
    c. 1950  
@@ -5237,7 +4590,7 @@ int main ()\{
 
    </details>
 
-14. **1 Terabyte ________ gigabyte in the decimal system?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+18. **1 Terabyte ________ gigabyte in the decimal system?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. 1000  
    b. 720  
    c. 1950  
@@ -5270,7 +4623,7 @@ int main ()\{
 
    </details>
 
-15. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+19. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    a) Alan Turing  
    b) Ada Lovelace  
    c) Charles Babbage  
@@ -5299,7 +4652,7 @@ int main ()\{
 
    </details>
 
-16. **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+20. **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    a) Vint Cerf  
    b) Robert Elliot Kahn  
    c) Alan Turing  
@@ -5326,7 +4679,7 @@ int main ()\{
 
    </details>
 
-17. **All decimal values and integers are included in set of** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+21. **All decimal values and integers are included in set of** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
    A) whole numbers  
    B) natural numbers  
    C) real numbers  
@@ -5361,7 +4714,7 @@ int main ()\{
 
    </details>
 
-18. **Who invented QWERTY keyboard?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+22. **Who invented QWERTY keyboard?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) Steve jobs  
    B) Christopher Latham Sholes  
    C) Brain Sams  
@@ -5388,7 +4741,7 @@ int main ()\{
 
    </details>
 
-19. **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+23. **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Zettabyte  
    B) Gigabyte  
    C) Petabyte  
@@ -5424,7 +4777,7 @@ int main ()\{
 
    </details>
 
-20. **Microprocessor is used first in which generation computers?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*  
+24. **Microprocessor is used first in which generation computers?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*  
    a. Second generation  
    b. Third generation  
    c. Fourth generation  
@@ -5461,7 +4814,7 @@ int main ()\{
 
    </details>
 
-21. **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq clouditorg exam]*  
+25. **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq clouditorg exam]*  
    A) Speed  
    B) Accuracy  
    C) Reliability  
@@ -5496,7 +4849,7 @@ int main ()\{
 
    </details>
 
-22. **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+26. **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) 100  
    B) 20  
    C) 80  
@@ -5525,7 +4878,7 @@ int main ()\{
 
    </details>
 
-23. **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+27. **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Digital Computers  
    B) Hybrid Computers  
    C) Analog Computers  
@@ -5560,7 +4913,7 @@ int main ()\{
 
    </details>
 
-24. **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+28. **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Transistors are much smaller  
    B) Transistors produce low heat  
    C) Transistors were less reliable  
@@ -5595,7 +4948,7 @@ int main ()\{
 
    </details>
 
-25. **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+29. **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) IBM 1650  
    B) IBM 360  
    C) IBM 1130  
@@ -5624,7 +4977,7 @@ int main ()\{
 
    </details>
 
-26. **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+30. **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) Numbers and characters  
    B) images  
    C) sound  
@@ -5657,7 +5010,7 @@ int main ()\{
 
    </details>
 
-27. **Which is equivalent is 1GB?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
+31. **Which is equivalent is 1GB?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
    A) 1e+4B  
    B) 1e+6B  
    C) 1e+8B  
@@ -5690,7 +5043,7 @@ int main ()\{
 
    </details>
 
-28. **CPU, ________ are the basic components of a computer system.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
+32. **CPU, ________ are the basic components of a computer system.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
    a. Keyboard and monitor  
    b. Main memory and I/O devices  
    c. Keyboard and I/O devices  
@@ -5725,7 +5078,7 @@ int main ()\{
 
    </details>
 
-29. **Who among the following is associated with the invention of computer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+33. **Who among the following is associated with the invention of computer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
    a. Edison  
    b. Babbage  
    c. Mac Millen  
@@ -5758,7 +5111,7 @@ int main ()\{
 
    </details>
 
-30. **What are the four key functions of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+34. **What are the four key functions of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
    a. input, processing, output & storage  
    b. keyboard, display, memory & disk drive  
    c. bits, bytes, words & OSI  
@@ -5794,7 +5147,7 @@ int main ()\{
 
    </details>
 
-31. **This is the smallest unit of data in a computer ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+35. **This is the smallest unit of data in a computer ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Bit  
    b. Byte  
    c. Nibble  
@@ -5833,7 +5186,7 @@ int main ()\{
 
    </details>
 
-## ICT & Emerging Technology (27)
+## ICT & Emerging Technology (29)
 
 1. **Which disaster recovery site is ready to operate with minimal delay?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Cold site  
@@ -6442,7 +5795,35 @@ int main ()\{
 
    </details>
 
-21. **Which one is not an example of disruptive technology?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+21. **DNA ম্যাপিং করার জন্য কোন প্রযুক্তি ব্যবহার করা হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+   A. বায়োমেট্রি  
+   B. বায়োইনফরমেটিক্স  
+   C. রোবটি  
+   D. জেনেটিক্স
+
+   answer: B — বায়োইনফরমেটিক্স  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. Bioinformatics.** Bioinformatics uses computers, mathematics and statistics to store and study biological data, and mapping and analysing DNA sequences is one of its main jobs.
+
+   DNA is the molecule that carries genetic information as a long chain of four bases (A, T, G, C). *DNA mapping* means finding where genes and other markers sit on a chromosome. Modern sequencing machines read DNA in millions of short pieces, so software is needed to join (assemble) them and align them against a reference genome. That software and the methods behind it are bioinformatics.
+
+   **Why the other options are wrong:**
+   - A. Biometrics: identifies people by body traits such as fingerprint, face or iris; it does not map DNA.
+   - C. Robotics: builds and programs robots.
+   - D. Genetics: the biology of genes and heredity; it is the subject being studied, but the computer technology used for mapping is bioinformatics.
+
+   **Remember for the exam:**
+   - Human Genome Project: completed in **2003**; mapped the human genome.
+   - Bangladeshi scientists decoded the **jute genome** (2010), led by Prof. Maqsudul Alam.
+   - Bioinformatics tools: BLAST (sequence search), GenBank (DNA database).
+   - Biometrics = identity from body traits; Bioinformatics = computing on biological data.
+
+   </details>
+
+22. **Which one is not an example of disruptive technology?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) 3D printing  
    B) Internet of things  
    C) Robotics  
@@ -6471,7 +5852,7 @@ int main ()\{
 
    </details>
 
-22. **Which one of the following is an example of redundancy?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+23. **Which one of the following is an example of redundancy?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    (a) Data center  
    (b) Aeroplane  
    (c) Motor car  
@@ -6496,7 +5877,7 @@ int main ()\{
 
    </details>
 
-23. **AR refers to which of the following environment—** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+24. **AR refers to which of the following environment—** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) Artificial Reality  
    B) Augmented Report  
    C) Artificial Report  
@@ -6528,7 +5909,41 @@ int main ()\{
 
    </details>
 
-24. **What is pipilika from www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+25. **Which one of the following is the reason for “Cyberchondria”?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+   A) excessive typing  
+   B) watching for long hour  
+   C) excessive anxiety due to online search  
+   D) radiation
+
+   answer: C — excessive anxiety due to online search  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) excessive anxiety due to online search.** Cyberchondria is health anxiety that grows when a person keeps searching symptoms online and reads about serious diseases.
+
+   The word joins *cyber* (Internet) and *hypochondria* (constant fear of being ill). A person feels a small symptom, such as a headache, and searches it online. Search results often show rare but scary diseases next to common, harmless causes. The person starts to believe the worst, becomes more worried, and searches again — a loop that keeps increasing the anxiety. This is cyberchondria.
+
+   **Why the other options are wrong**
+
+   - A) excessive typing: long typing can cause repetitive strain injury (RSI) or carpal tunnel syndrome, not cyberchondria.
+   - B) watching for long hours: long screen time causes eye strain, called computer vision syndrome.
+   - D) radiation: not related; cyberchondria is a psychological problem caused by information, not a physical effect of radiation.
+
+   **Remember for the exam**
+
+   | Term | Meaning |
+   |---|---|
+   | Cyberchondria | Health anxiety from searching symptoms online |
+   | Nomophobia | Fear of being without a mobile phone |
+   | FOMO | Fear of missing out on what others are doing online |
+   | Computer Vision Syndrome | Eye strain from long screen use |
+   | Carpal tunnel syndrome / RSI | Wrist and hand pain from long typing or mouse use |
+   | Internet addiction disorder | Compulsive, excessive Internet use |
+
+   </details>
+
+26. **What is pipilika from www.pipilika.com?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    A) A Bangla Font  
    B) A Bangladeshi graphic Software  
    C) A Bangladeshi Browser  
@@ -6562,7 +5977,7 @@ int main ()\{
 
    </details>
 
-25. **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+27. **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    A) egp.gov.bd  
    B) eprocurement.gov.bd  
    C) procurement.gov.bd  
@@ -6588,7 +6003,7 @@ int main ()\{
 
    </details>
 
-26. **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+28. **What kind of image is created in virtual reality?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) Three-Dimensional  
    B) Two-Dimensional  
    C) One Dimensional  
@@ -6616,7 +6031,7 @@ int main ()\{
 
    </details>
 
-27. **__________refers to information about data.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+29. **__________refers to information about data.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) Hyper data  
    (b) Tera data  
    (c) Meta data  
@@ -6643,7 +6058,7 @@ int main ()\{
 
    </details>
 
-## Acronyms & Abbreviations (20)
+## Acronyms & Abbreviations (22)
 
 1. **What does DPI stand for in scanner or printer resolution?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Per Inch  
@@ -6852,7 +6267,78 @@ int main ()\{
 
    </details>
 
-8. **CMP এর পূর্ণ অভিব্যক্তি হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+8. **What does "GUI" stand for in computing?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+   (a) Global User Interface  
+   (b) Graphical User Interface  
+   (c) General Utility Interface  
+   (d) Graphical Unit Interconnection
+
+   answer: b — Graphical User Interface  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Graphical User Interface.** A GUI lets you control the computer through pictures – windows, icons, menus and buttons – using a mouse or touch, instead of typing commands.
+
+   **Why it is right**
+
+   A *user interface* is the part of a system that the user sees and talks to. In a **graphical** user interface, every action has a visual element: you double-click an icon to open a file, or click a button to save. Windows, macOS, Android and most Linux desktops use a GUI. The GUI idea is often summed up as **WIMP**: Windows, Icons, Menus, Pointer.
+
+   **Why the other options are wrong**
+
+   - **(a) Global User Interface** – not a real term. The "G" stands for *Graphical*.
+   - **(c) General Utility Interface** – not a real term.
+   - **(d) Graphical Unit Interconnection** – not a real term. The "UI" stands for *User Interface*.
+
+   **Remember for the exam**
+
+   | Term | Full form | How the user interacts |
+   |---|---|---|
+   | GUI | Graphical User Interface | Windows, icons, menus, mouse/touch |
+   | CLI | Command Line Interface | Typing text commands (e.g. DOS, Linux shell) |
+   | CUI | Character User Interface | Same idea as CLI |
+   | NUI | Natural User Interface | Touch, gestures, voice |
+
+   - The first commercial GUI ideas came from Xerox PARC; Apple Macintosh (1984) made them popular.
+
+   </details>
+
+9. **What does RAM stand for? [ RAM এর পূর্ণরূপ কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
+   (a) Read Access Memory  
+   (b) Random Access Memory  
+   (c) Rapid Access Machine  
+   (d) Read Active Memory
+
+   answer: b — Random Access Memory  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Random Access Memory.** RAM stands for **Random Access Memory**, the computer's main working memory.
+
+   "Random access" means the computer can read or write **any** memory location directly, in about the same time, no matter where the data sits. This is different from a tape, where you must move through the data in order. RAM holds the programs and data the CPU is using right now.
+
+   RAM is **volatile**: its contents are lost when the power is turned off. That is why you save files to a disk or SSD.
+
+   **Why the other options are wrong:**
+   - **Read Access Memory**, **Read Active Memory** — not real terms.
+   - **Rapid Access Machine** — not a real term; RAM is memory, not a machine.
+
+   **Remember for the exam:**
+
+   | Term | Full form | Key point |
+   |---|---|---|
+   | RAM | Random Access Memory | volatile, read/write |
+   | ROM | Read Only Memory | non-volatile |
+   | SRAM | Static RAM | uses flip-flops, fast, used for cache |
+   | DRAM | Dynamic RAM | uses capacitors, needs refresh, main memory |
+   | PROM / EPROM / EEPROM | Programmable / Erasable / Electrically Erasable PROM | types of ROM |
+
+   - Speed order: registers > cache > RAM > SSD/HDD.
+
+   </details>
+
+10. **CMP এর পূর্ণ অভিব্যক্তি হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) Common Project Method  
    (খ) Common Path Method a  
    (গ) Critical Project Method  
@@ -6885,7 +6371,7 @@ int main ()\{
 
    </details>
 
-9. **What is the full name of LCD?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+11. **What is the full name of LCD?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) Light control diode  
    B) Light crystal display  
    C) Liquid crystal diode  
@@ -6913,7 +6399,7 @@ int main ()\{
 
    </details>
 
-10. **MIRC Means-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+12. **MIRC Means-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
    (a) Magnetic Ink Character Reader  
    (b) Magnetic Ink Code Reader  
    (c) Magnetic Ink Case Reader  
@@ -6945,7 +6431,7 @@ int main ()\{
 
    </details>
 
-11. **An acronym for Conference/Committee on Data Systems Languages is?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+13. **An acronym for Conference/Committee on Data Systems Languages is?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    A) Collute  
    B) CCD  
    C) CODASYL  
@@ -6972,7 +6458,7 @@ int main ()\{
 
    </details>
 
-12. **An acronym for Conference/Committee on Data Systems Languages is?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+14. **An acronym for Conference/Committee on Data Systems Languages is?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) DASD  
    B) CCD  
    C) CODASYL  
@@ -7004,7 +6490,7 @@ int main ()\{
 
    </details>
 
-13. **An acronym for conference of Data systems languages is –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
+15. **An acronym for conference of Data systems languages is –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
    A) Collate  
    B) CODASYL  
    C) CCD  
@@ -7038,7 +6524,7 @@ int main ()\{
 
    </details>
 
-14. **What is the full meaning of SQL?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*  
+16. **What is the full meaning of SQL?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*  
    A) Search and Query Language  
    B) Simulation of Query Language  
    C) Standard Query Language  
@@ -7074,7 +6560,7 @@ int main ()\{
 
    </details>
 
-15. **OCR Stands for ________** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+17. **OCR Stands for ________** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    A) Optical CPU recognition  
    B) Optical character recognition  
    C) Optical character reading  
@@ -7109,7 +6595,7 @@ int main ()\{
 
    </details>
 
-16. **The computer code of the interchange of information between terminals is—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+18. **The computer code of the interchange of information between terminals is—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) ASCII  
    B) BCD  
    C) EBCDIC  
@@ -7142,7 +6628,7 @@ int main ()\{
 
    </details>
 
-17. **What is TEST SYNC?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+19. **What is TEST SYNC?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. A testing tool  
    b. A diagnostic tool  
    c. A tracking tool  
@@ -7172,7 +6658,7 @@ int main ()\{
 
    </details>
 
-18. **What is the full form ICM?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+20. **What is the full form ICM?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. Cisco Intelligent Contact Management  
    b. Cisco intellectual connection management  
    c. Cisco isolated contact management  
@@ -7206,7 +6692,7 @@ int main ()\{
 
    </details>
 
-19. **Cisco IOS firewall is aware of VRF. What is the full from of VRF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+21. **Cisco IOS firewall is aware of VRF. What is the full from of VRF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. Virtual routing and forwarding  
    b. Visual route and forward  
    c. Virtual route and field  
@@ -7236,7 +6722,7 @@ int main ()\{
 
    </details>
 
-20. **DIP stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+22. **DIP stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Developer Induction Printer  
    b. Dual Inline Package  
    c. Durable Iclonic Plastic  
@@ -7273,7 +6759,7 @@ int main ()\{
 
    </details>
 
-## Keyboard Shortcuts (7)
+## Keyboard Shortcuts (8)
 
 1. **Which shortcut key is used for creating a new folder in Windows OS?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Ctrl+N  
@@ -7426,7 +6912,43 @@ int main ()\{
 
    </details>
 
-5. **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+5. **Which operation does F1 key perform for all types of application? [ সব অ্যাপ্লিকেশনে F1 কী (key) দিয়ে কোন কাজ করা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) Print screen  
+   (B) File open  
+   (C) Help  
+   (D) Save
+
+   answer: C — Help  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (C) Help.** In almost every Windows application, pressing F1 opens the Help window or help page.
+
+   *Function keys* are the keys F1 to F12 on the top row of the keyboard. Each program can give them its own job, but F1 is the one key that is reserved for Help across nearly all applications, so a user can always press it to get assistance.
+
+   Why the other options are wrong:
+
+   - **(A) Print screen** — done by the separate PrtSc key.
+   - **(B) File open** — done with Ctrl + O.
+   - **(D) Save** — done with Ctrl + S (F12 opens "Save As" in MS Office).
+
+   **Remember for the exam**
+
+   | Key | Common use |
+   |---|---|
+   | F1 | Help |
+   | F2 | Rename a file/folder (Windows Explorer); edit cell (Excel) |
+   | F3 | Search |
+   | F4 | Alt + F4 closes the window; repeat last action (Office) |
+   | F5 | Refresh (browser); start slideshow (PowerPoint) |
+   | F7 | Spelling and grammar check (Word) |
+   | F11 | Full screen (browser) |
+   | F12 | Save As (Office); developer tools (browser) |
+
+   </details>
+
+6. **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** কার্সরের পরের শব্দ মুছে যায়।
 
    <details>
@@ -7452,7 +6974,7 @@ int main ()\{
 
    </details>
 
-6. **In the keyboard of a computer pressing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+7. **In the keyboard of a computer pressing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. A paragraph  
    b. A sentence  
    c. Entire document  
@@ -7493,7 +7015,7 @@ int main ()\{
 
    </details>
 
-7. **In most applications F1 stands for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+8. **In most applications F1 stands for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Save  
    (b) Saves  
    (c) Help  

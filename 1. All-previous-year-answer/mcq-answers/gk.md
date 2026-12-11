@@ -1,33 +1,160 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 686 questions
+**Table of Contents** — 7 subtopics · 578 questions
 
-- [Bangladesh Affairs (220)](#bangladesh-affairs-220)
-  - [Bangladesh Affairs (218)](#bangladesh-affairs-218)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [Everyday Science (214)](#everyday-science-214)
-  - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (96)](#everyday-science-physics-chemistry-biology--astronomy-96)
-  - [Off-topic / Misplaced — Computer Science & IT Questions (72)](#off-topic--misplaced--computer-science--it-questions-72)
-  - [Off-topic / Misplaced — Bangla Language & Literature (14)](#off-topic--misplaced--bangla-language--literature-14)
-  - [Off-topic / Misplaced — General Knowledge & Current Affairs (12)](#off-topic--misplaced--general-knowledge--current-affairs-12)
-  - [Off-topic / Misplaced — Mathematics & Aptitude (10)](#off-topic--misplaced--mathematics--aptitude-10)
-  - [Off-topic / Misplaced — English Language & Grammar (10)](#off-topic--misplaced--english-language--grammar-10)
-- [International Affairs (163)](#international-affairs-163)
-  - [International Affairs (156)](#international-affairs-156)
-  - [Off-topic / Misplaced (7)](#off-topic--misplaced-7)
-- [Geography & Environment (33)](#geography--environment-33)
+- [Bangladesh Affairs (223)](#bangladesh-affairs-223)
+- [International Affairs (165)](#international-affairs-165)
+- [Everyday Science (98)](#everyday-science-98)
+- [Geography & Environment (35)](#geography--environment-35)
 - [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
-- [Sports (27)](#sports-27)
+- [Sports (28)](#sports-28)
 - [Economics & Banking (1)](#economics--banking-1)
 
 <!-- TOC END -->
 
 ---
 
-## Bangladesh Affairs (220)
+## Bangladesh Affairs (223)
 
-### Bangladesh Affairs (218)
+1. **In 1997, UNESCO declared the “Sundarban” as the?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+   (a) 798th World Heritage Site  
+   (b) 997th World Heritage Site  
+   (c) 879th World Heritage Site  
+   (d) 789th World Heritage Site
 
-1. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   answer: a — 798th World Heritage Site  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 798th World Heritage Site.** UNESCO lists the Sundarbans of Bangladesh under the reference number 798, inscribed in 1997, so exams call it the 798th World Heritage Site.
+
+   A World Heritage Site is a place UNESCO (the UN body for education, science and culture) protects because it has great value for all humanity. The Sundarbans is the largest mangrove forest in the world, shared by Bangladesh and India. It is home to the Royal Bengal tiger. UNESCO added the Bangladesh part in December 1997 as a natural site. The number 798 is its ID on UNESCO's list; the exam's "798th" wording comes from this number.
+
+   **Why the other options are wrong**
+
+   - (b) 997 is just the last three digits of 1997, a trap.
+   - (c) 879 and (d) 789 are 798 with the digits swapped.
+
+   **Remember for the exam**
+
+   | Site in Bangladesh | Type | Year |
+   |---|---|---|
+   | Historic Mosque City of Bagerhat | Cultural | 1985 |
+   | Ruins of the Buddhist Vihara at Paharpur | Cultural | 1985 |
+   | The Sundarbans | Natural | 1997 |
+
+   - The Indian part, Sundarbans National Park, was listed separately in 1987.
+   - The Sundarbans was also named a Ramsar site (protected wetland) in 1992.
+
+   </details>
+
+2. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ফজলুর রহমান  
+   খ) ইউসুফ আলী  
+   গ) তাজউদ্দিন আহমেদ  
+   ঘ) মনসুর আলী
+
+   answer: ঘ — মনসুর আলী  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Mansur Ali.** Captain M. Mansur Ali was the Finance Minister of the Mujibnagar Government (the provisional government of Bangladesh in 1971).
+
+   The *Mujibnagar Government* was formed on 10 April 1971 and took oath on 17 April 1971 at Baidyanathtala, Meherpur, which was renamed Mujibnagar. It ran the Liberation War. Muhammad Mansur Ali held finance, along with commerce and industries.
+
+   Why the other options are wrong:
+
+   - **(ক) Fazlur Rahman** — he was not a member of the Mujibnagar cabinet.
+   - **(খ) Yusuf Ali** — Muhammad Yusuf Ali joined later (December 1971) for education and other portfolios; he read out the Proclamation of Independence at the oath ceremony.
+   - **(গ) Tajuddin Ahmad** — he was the Prime Minister (also handling defence and information).
+
+   **Remember for the exam**
+
+   | Post | Person |
+   |---|---|
+   | President | Bangabandhu Sheikh Mujibur Rahman |
+   | Vice President (Acting President) | Syed Nazrul Islam |
+   | Prime Minister | Tajuddin Ahmad |
+   | Finance, Commerce and Industries | Captain M. Mansur Ali |
+   | Foreign Affairs, Law and Parliamentary Affairs | Khondaker Mostaq Ahmad |
+   | Home, Relief and Rehabilitation | A. H. M. Qamaruzzaman |
+   | Commander-in-Chief | Colonel M. A. G. Osmani |
+
+   - Formed 10 April 1971; oath 17 April 1971 at Baidyanathtala (Mujibnagar), Meherpur.
+
+   </details>
+
+3. **Which one of the following is true? [ নিচের কোনটি সত্য? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) Bangladesh is a lower middle-income country  
+   (b) Bangladesh is a upper middle-income country  
+   (c) Bangladesh is a low-income country  
+   (d) Bangladesh is a high-income country
+
+   answer: a — Bangladesh is a lower middle-income country  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Bangladesh is a lower middle-income country.** The World Bank moved Bangladesh up from low income to lower-middle income on 1 July 2015, and it was still in that group at the exam date (February 2024).
+
+   The World Bank puts every country into one of four income groups each year. The grouping uses GNI per capita (gross national income per person, Atlas method). In the FY2024 list (based on 2022 data), lower-middle income meant roughly USD 1,100 to 4,500 per person per year. Bangladesh's GNI per capita was well inside this band. Bangladesh is still lower-middle income in the later lists too.
+
+   **Why the other options are wrong**
+
+   - (b) Upper middle-income needs a much higher income (above roughly USD 4,500); Bangladesh has not reached it.
+   - (c) Low income was Bangladesh's group only until 2015.
+   - (d) High income is for rich countries such as Singapore and Japan.
+
+   **Remember for the exam**
+
+   | Event | Year |
+   |---|---|
+   | World Bank: low → lower-middle income | 2015 |
+   | UN: met all three LDC graduation criteria (first time) | 2018 |
+   | UN: recommended for LDC graduation | 2021 |
+   | Planned LDC graduation date | 24 November 2026 |
+
+   - Do not mix up the two lists: "lower-middle income" is the World Bank's grouping; "Least Developed Country (LDC)" is the United Nations' grouping.
+
+   </details>
+
+4. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (a) 16th December  
+   (b) 17th April  
+   (c) 26th March  
+   (d) 14th December
+
+   answer: a — 16th December  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 16th December.** Bangladesh celebrates **Victory Day** on 16 December, the day in 1971 when the Pakistani forces surrendered in Dhaka and the Liberation War ended.
+
+   On 16 December 1971, General A. A. K. Niazi signed the *Instrument of Surrender* at the Racecourse Ground (now Suhrawardy Udyan) in Dhaka. This ended the nine-month war, and the day is a national holiday.
+
+   **Why the other options are wrong:**
+   - **17th April** — Mujibnagar Day: the first government of Bangladesh took its oath at Mujibnagar in 1971.
+   - **26th March** — Independence Day: independence was declared in 1971.
+   - **14th December** — Martyred Intellectuals Day.
+
+   **Remember for the exam:**
+
+   | Date | Day |
+   |---|---|
+   | 21 February | International Mother Language Day (Shaheed Dibosh) |
+   | 25 March | Genocide Day |
+   | 26 March | Independence Day |
+   | 17 April | Mujibnagar Day |
+   | 14 December | Martyred Intellectuals Day |
+   | 16 December | Victory Day |
+
+   - Grammar tip: we say *"16th December **is observed as** Victory Day"* — the passive form of *observe* (to celebrate formally).
+
+   </details>
+
+5. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২০২৬  
    খ) ২০২৮  
    গ) ২০৩০  
@@ -58,7 +185,7 @@
 
    </details>
 
-2. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১৯৫৫  
    খ) ১৯৫৬  
    গ) ১৯৫৭  
@@ -86,7 +213,7 @@
 
    </details>
 
-3. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
+7. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) কবিতা  
    খ) প্রবন্ধ  
    গ) গান  
@@ -111,7 +238,7 @@
 
    </details>
 
-4. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
+8. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ভারতচন্দ্র রায় গুণাকর  
    খ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
    গ) হরিপদ দাস  
@@ -138,7 +265,7 @@
 
    </details>
 
-5. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
+9. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) বীর উত্তম  
    খ) বীরশ্রেষ্ঠ  
    গ) বীরপ্রতীক  
@@ -171,7 +298,7 @@
 
    </details>
 
-6. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
+10. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) মালি  
    খ) লাইবেরিয়া  
    গ) আইভরিকোস্ট  
@@ -198,7 +325,7 @@
 
    </details>
 
-7. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
+11. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) জসীম উদ্দীন  
    খ) রবীন্দ্রনাথ ঠাকুর  
    গ) কাজী নজরুল ইসলাম  
@@ -228,7 +355,7 @@
 
    </details>
 
-8. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
+12. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) কুষ্টিয়া  
    খ) রাজবাড়ী  
    গ) ফরিদপুর  
@@ -255,7 +382,7 @@
 
    </details>
 
-9. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
+13. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) শেরে বাংলা এ কে ফজলুল হক  
    খ) শহীদ সোহরাওয়ার্দী  
    গ) শেখ মুজিবুর রহমান  
@@ -283,7 +410,7 @@
 
    </details>
 
-10. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
+14. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১৯৪৭  
    খ) ১৯৫২  
    গ) ১৯৪০  
@@ -311,7 +438,7 @@
 
    </details>
 
-11. **Where is the Ethnic Cultural Academy at Birisiri situated?** *[Assistant Maintenance Engineer 28-11-2026]*  
+15. **Where is the Ethnic Cultural Academy at Birisiri situated?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Rangamati  
    B) Netrokona (Durgapur/Birisiri)  
    C) Mymensingh  
@@ -338,7 +465,7 @@
 
    </details>
 
-12. **From which two countries does Bangladesh import most of its soybean oil?** *[Assistant Maintenance Engineer 28-11-2026]*  
+16. **From which two countries does Bangladesh import most of its soybean oil?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Malaysia and Indonesia  
    B) India and China  
    C) Argentina and Brazil  
@@ -368,7 +495,7 @@
 
    </details>
 
-13. **Which scientist led the work on sequencing the jute genome?** *[Assistant Maintenance Engineer 28-11-2026]*  
+17. **Which scientist led the work on sequencing the jute genome?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Dr Abul Husain  
    B) Professor Maqsudul Alam  
    C) Dr Jamal Nazrul Islam  
@@ -395,7 +522,7 @@
 
    </details>
 
-14. **Which of the following is a plainland Indigenous community in Bangladesh?** *[Assistant Maintenance Engineer 28-11-2026]*  
+18. **Which of the following is a plainland Indigenous community in Bangladesh?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Chakma  
    B) Tripura  
    C) Santal  
@@ -427,7 +554,7 @@
 
    </details>
 
-15. **The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** *[Assistant Maintenance Engineer 28-11-2026]*  
+19. **The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Navigation rights for cargo ships  
    B) Equitable allocation of dry-season water  
    C) Flood-control embankment maintenance  
@@ -453,7 +580,7 @@
 
    </details>
 
-16. **What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** *[Assistant Maintenance Engineer 28-11-2026]*  
+20. **What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Caretaker government system  
    B) Secularism as a state principle  
    C) Military rule in politics  
@@ -485,7 +612,7 @@
 
    </details>
 
-17. **The previous name of Bangladesh Bank was—** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+21. **The previous name of Bangladesh Bank was—** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Federal Bank of Pakistan  
    (b) Reserve Bank of Pakistan  
    (c) State Bank of Pakistan  
@@ -512,7 +639,7 @@
 
    </details>
 
-18. **Tumbru Rohingya Camp of Bangladesh is located in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+22. **Tumbru Rohingya Camp of Bangladesh is located in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Cox's Bazar  
    (b) Rangamati  
    (c) Khagrachori  
@@ -539,7 +666,7 @@
 
    </details>
 
-19. **Which is the largest single source of revenue for the Government of Bangladesh?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+23. **Which is the largest single source of revenue for the Government of Bangladesh?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Land revenue  
    (b) Value Added Tax  
    (c) Export Duty  
@@ -567,7 +694,7 @@
 
    </details>
 
-20. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+24. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) Fazle Hasan Abed  
    (b) Rehman Sobhan  
    (c) Abu Sayeed Chowdhury  
@@ -594,7 +721,7 @@
 
    </details>
 
-21. **Who serves as the Chairperson of Bangladesh's Executive Committee of the National Economic Council (ECNEC)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+25. **Who serves as the Chairperson of Bangladesh's Executive Committee of the National Economic Council (ECNEC)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) President  
    (b) Prime Minister  
    (c) Finance Minister  
@@ -622,7 +749,7 @@
 
    </details>
 
-22. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+26. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ১৯৭১  
     খ) ১৯৭২  
     গ) ১৯৭৩  
@@ -654,7 +781,7 @@
 
    </details>
 
-23. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+27. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) পায়রা বন্দর  
     খ) মোংলা বন্দর  
     গ) চট্টগ্রাম বন্দর  
@@ -685,7 +812,7 @@
 
    </details>
 
-24. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+28. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) পদ্মা  
     খ) যমুনা  
     গ) মেঘনা  
@@ -712,7 +839,7 @@
 
    </details>
 
-25. **In which year was the Tk 1000 bank note introduced in Bangladesh?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+29. **In which year was the Tk 1000 bank note introduced in Bangladesh?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 2006  
    (b) 2007  
    (c) 2008  
@@ -737,7 +864,7 @@
 
    </details>
 
-26. **Which district of Bangladesh is Char Jongli located in?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+30. **Which district of Bangladesh is Char Jongli located in?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) Patuakhali  
    (b) Bhola  
    (c) Barguna  
@@ -765,7 +892,7 @@
 
    </details>
 
-27. **Which numbered General Election was held in Bangladesh in 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+31. **Which numbered General Election was held in Bangladesh in 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 11ᵗʰ  
    (b) 12ᵗʰ  
    (c) 13ᵗʰ  
@@ -796,7 +923,7 @@
 
    </details>
 
-28. **ইরিটম কী?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+32. **ইরিটম কী?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. একটি বাদ্যযন্ত্র  
    খ. একটি প্রাচীন মুদ্রা  
    গ. একটি নৃত্যশৈলী  
@@ -822,7 +949,7 @@
 
    </details>
 
-29. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+33. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) National Bank Limited  
    (b) The City Bank Limited  
    (c) Islami Bank Bangladesh Limited  
@@ -853,7 +980,7 @@
 
    </details>
 
-30. **What is the official fiscal year (financial year) of Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+34. **What is the official fiscal year (financial year) of Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) January to December  
    (b) April to March  
    (c) July to June  
@@ -884,7 +1011,7 @@
 
    </details>
 
-31. **Which institution acts as the "Clearing House" for all scheduled banks in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+35. **Which institution acts as the "Clearing House" for all scheduled banks in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) Sonali Bank  
    (b) Ministry of Finance  
    (c) Bangladesh Bank  
@@ -912,7 +1039,7 @@
 
    </details>
 
-32. **Which is the only coral island in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+36. **Which is the only coral island in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) Maheshkhali  
    (b) Saint Martin's  
    (c) Kutubdia  
@@ -939,7 +1066,7 @@
 
    </details>
 
-33. **During the Liberation War of 1971, the city of Dhaka was under which sector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+37. **During the Liberation War of 1971, the city of Dhaka was under which sector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) Sector 2  
    (b) Sector 4  
    (c) Sector 7  
@@ -967,7 +1094,7 @@
 
    </details>
 
-34. **Which country is the largest trading partner of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+38. **Which country is the largest trading partner of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) India  
    (b) USA  
    (c) China  
@@ -995,7 +1122,7 @@
 
    </details>
 
-35. **Which of the following countries is NOT a neighbor of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+39. **Which of the following countries is NOT a neighbor of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) Afghanistan  
    (b) Nepal  
    (c) Myanmar  
@@ -1023,7 +1150,7 @@
 
    </details>
 
-36. **Which river separates Bangladesh from Myanmar?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+40. **Which river separates Bangladesh from Myanmar?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Naf  
    (b) Karnaphuli  
    (c) Teesta  
@@ -1051,7 +1178,7 @@
 
    </details>
 
-37. **Which organization regulates the stock market in Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+41. **Which organization regulates the stock market in Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Bangladesh Bank  
    (b) BSEC  
    (c) NBR  
@@ -1079,7 +1206,7 @@
 
    </details>
 
-38. **The Padma Multipurpose Bridge is how many kilometers long?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+42. **The Padma Multipurpose Bridge is how many kilometers long?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) 4.8 km  
    (b) 5.8 km  
    (c) 6.15 km  
@@ -1106,7 +1233,7 @@
 
    </details>
 
-39. **Which year did Bangladesh become a member of the United Nations?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+43. **Which year did Bangladesh become a member of the United Nations?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 1972  
    (b) 1973  
    (c) 1974  
@@ -1134,7 +1261,7 @@
 
    </details>
 
-40. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+44. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) 492  
    b) 595  
    c) 495  
@@ -1163,7 +1290,7 @@
 
    </details>
 
-41. **বাংলাদেশের সবচেয়ে বড় জেলা কোনটি (আয়তনের দিক থেকে)?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+45. **বাংলাদেশের সবচেয়ে বড় জেলা কোনটি (আয়তনের দিক থেকে)?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) চট্টগ্রাম  
    b) কক্সবাজার  
    c) খুলনা  
@@ -1190,7 +1317,7 @@
 
    </details>
 
-42. **বাংলাদেশের মোট সাক্ষরতার হার (শিক্ষিতের হার) কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+46. **বাংলাদেশের মোট সাক্ষরতার হার (শিক্ষিতের হার) কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ৬০%  
    b) ৭০%  
    c) ৭৫%  
@@ -1217,7 +1344,7 @@
 
    </details>
 
-43. **বীরশ্রেষ্ঠ মতিউর রহমান কোথায় জন্মগ্রহণ করেন?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+47. **বীরশ্রেষ্ঠ মতিউর রহমান কোথায় জন্মগ্রহণ করেন?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ঢাকা  
    b) গাজীপুরে  
    c) ব্রাহ্মণবাড়িয়া  
@@ -1244,7 +1371,7 @@
 
    </details>
 
-44. **The highest peak in Bangladesh is-** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+48. **The highest peak in Bangladesh is-** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) Saka Haphong  
    (b) Bijoy Tajingdong  
    (c) Dumlong  
@@ -1271,7 +1398,7 @@
 
    </details>
 
-45. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+49. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) 2024  
    (b) 2025  
    (c) 2026  
@@ -1300,7 +1427,7 @@
 
    </details>
 
-46. **The documentary film, based on the liberation war, 'Rupali Shoikot' was directed by** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+50. **The documentary film, based on the liberation war, 'Rupali Shoikot' was directed by** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) Alamgir Kabir  
    (b) Tanvir Mokammel  
    (c) Tanvir Kabir  
@@ -1329,7 +1456,7 @@
 
    </details>
 
-47. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+51. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) 798th World Heritage Site  
    (b) 997th World Heritage Site  
    (c) 879th World Heritage Site  
@@ -1358,7 +1485,7 @@
 
    </details>
 
-48. **Which one of the following is not a part of the local government in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+52. **Which one of the following is not a part of the local government in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Union Parishad  
    b) Upazila Parishad  
    c) Zila Parishad  
@@ -1386,7 +1513,7 @@
 
    </details>
 
-49. **What is the highest temperature ever recorded in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+53. **What is the highest temperature ever recorded in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 42.3°C  
    b) 43.2°C  
    c) 44.5°C  
@@ -1412,7 +1539,7 @@
 
    </details>
 
-50. **Who received the Ekushey Padak 2024 in Social Service in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+54. **Who received the Ekushey Padak 2024 in Social Service in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Md Ziaul Haque and Rafique Ahmed  
    b) Jalal Uddin Khan and Kalyani Ghosh  
    c) Muhammad Samad and Lutfor Rahman Riton  
@@ -1439,7 +1566,7 @@
 
    </details>
 
-51. **What is Bangladesh's ranking as a remittance recipient globally?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+55. **What is Bangladesh's ranking as a remittance recipient globally?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 5^{th}  
    b) 7^{th}  
    c) 8^{th}  
@@ -1467,7 +1594,7 @@
 
    </details>
 
-52. **বাংলাদেশের ২৯তম গ্যাসক্ষেত্র কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+56. **বাংলাদেশের ২৯তম গ্যাসক্ষেত্র কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ভোলা, সদর  
    খ. ছাতক, সুনামগঞ্জ  
    গ. রশীদপুর, হবিগঞ্জ  
@@ -1496,7 +1623,7 @@
 
    </details>
 
-53. **বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+57. **বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ল্যান্স নায়েক  
    খ. সিপাহী  
    গ. ক্যাপ্টেন  
@@ -1530,7 +1657,7 @@
 
    </details>
 
-54. **বাংলাদেশের জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+58. **বাংলাদেশের জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. কৃষি  
    খ. শিল্প  
    গ. বাণিজ্য  
@@ -1557,7 +1684,7 @@
 
    </details>
 
-55. **বাংলাদেশে বিশেষ ক্ষমতা আইন কত সালে প্রণীত হয়েছিল?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+59. **বাংলাদেশে বিশেষ ক্ষমতা আইন কত সালে প্রণীত হয়েছিল?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ১৯৭৯  
    খ. ১৯৭৪  
    গ. ১৯৭৫  
@@ -1583,7 +1710,7 @@
 
    </details>
 
-56. **বাংলাদেশের জাতীয় প্রতীকে কয়টি তারকা আছে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+60. **বাংলাদেশের জাতীয় প্রতীকে কয়টি তারকা আছে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ২ টি  
    খ. ৩ টি  
    গ. ৪ টি  
@@ -1617,7 +1744,7 @@
 
    </details>
 
-57. **ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+61. **ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ঈশ্বরদী  
    খ. দিনাজপুর  
    গ. পাকশী  
@@ -1651,7 +1778,7 @@
 
    </details>
 
-58. **বাংলাদেশের বৃহত্তম গ্রাম কোন জেলায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+62. **বাংলাদেশের বৃহত্তম গ্রাম কোন জেলায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. নোয়াখালী  
    খ. কুষ্টিয়া  
    গ. চাঁদপুর  
@@ -1676,7 +1803,7 @@
 
    </details>
 
-59. **শহীদ আসাদ দিবস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+63. **শহীদ আসাদ দিবস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ১৯ জানুয়ারি  
    খ. ২০ জানুয়ারি  
    গ. ২৫ জানুয়ারি  
@@ -1705,7 +1832,7 @@
 
    </details>
 
-60. **বাংলাদেশে কোন ধরনের জ্বালানি থেকে বেশি বিদ্যুৎ উৎপাদিত হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+64. **বাংলাদেশে কোন ধরনের জ্বালানি থেকে বেশি বিদ্যুৎ উৎপাদিত হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. কয়লা  
    খ. গ্যাস  
    গ. তেল  
@@ -1734,7 +1861,7 @@
 
    </details>
 
-61. **ওআইসি'র কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+65. **ওআইসি'র কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ২য়  
    খ. ৩য়  
    গ. ৪র্থ  
@@ -1770,7 +1897,7 @@
 
    </details>
 
-62. **বঙ্গভঙ্গের কারণে সৃষ্ট প্রদেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+66. **বঙ্গভঙ্গের কারণে সৃষ্ট প্রদেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. পূর্ববঙ্গ ও বিহার  
    খ. পূর্ববঙ্গ ও আসাম  
    গ. পূর্ববঙ্গ ও উড়িষ্যা  
@@ -1803,7 +1930,7 @@
 
    </details>
 
-63. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+67. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) Bangladesh is a lower middle-income country.  
    (b) Bangladesh is an upper middle-income country.  
    (c) Bangladesh is a low-income country.  
@@ -1839,7 +1966,7 @@
 
    </details>
 
-64. **Biggest district in Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+68. **Biggest district in Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Dhaka  
    (b) Chittagong  
    (c) Rangamati  
@@ -1875,7 +2002,7 @@
 
    </details>
 
-65. **Which located in largest Coal Mine of Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+69. **Which located in largest Coal Mine of Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Barapukuria in the Dinajpur  
    (b) Sylhet  
    (c) Gazipur  
@@ -1912,7 +2039,7 @@
 
    </details>
 
-66. **Name of the first Prime Minister of Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+70. **Name of the first Prime Minister of Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Sheikh Mujibur Rahman  
    (b) Abu Sayeed Chowdhury  
    (c) Tajuddin Ahmad  
@@ -1949,7 +2076,7 @@
 
    </details>
 
-67. **Who is the famous artist in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+71. **Who is the famous artist in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Zainul Abedin  
    (b) Kamrul  
    (c) Shabuddin  
@@ -1986,7 +2113,7 @@
 
    </details>
 
-68. **ECNEC under which ministry?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+72. **ECNEC under which ministry?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Ministry of Education  
    (b) Health  
    (c) Planning  
@@ -2024,7 +2151,7 @@
 
    </details>
 
-69. **Full meaning of GDP ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+73. **Full meaning of GDP ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Gross Domestic Product  
    (b) Gross Development Product  
    (c) Goal Domestic Product  
@@ -2065,7 +2192,7 @@
 
    </details>
 
-70. **Three connecting point name of padma bridge of Bangladesh.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+74. **Three connecting point name of padma bridge of Bangladesh.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    Louhajang Upazila of Munshiganj and Zazira Upazila of Shariatpur and a small part of Shibchar Upazila of Madaripur
 
    <details>
@@ -2093,7 +2220,7 @@
 
    </details>
 
-71. **How many sector liberation war in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+75. **How many sector liberation war in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) 10  
    (b) 11  
    (c) 7  
@@ -2126,7 +2253,7 @@
 
    </details>
 
-72. **তিন বিঘা করিডোর কোথায় অবস্থিত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+76. **তিন বিঘা করিডোর কোথায় অবস্থিত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** লালমনিরহাট
 
    <details>
@@ -2152,7 +2279,7 @@
 
    </details>
 
-73. **When was International Mother Language Day Declaration by UNESCO?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+77. **When was International Mother Language Day Declaration by UNESCO?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) November, 1999  
    (b) February, 2000  
    (c) February, 1999  
@@ -2189,7 +2316,7 @@
 
    </details>
 
-74. **কুতুবদিয়া বাতিঘর নির্মাণ করা হয় কত সালে?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+78. **কুতুবদিয়া বাতিঘর নির্মাণ করা হয় কত সালে?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) ১৮৫৫ সালে  
    (b) ১৮৪০ সালে  
    (c) ১৮৪৬ সালে  
@@ -2222,7 +2349,7 @@
 
    </details>
 
-75. **বাংলাদেশের একমাত্র পাহাড়ী দ্বীপ কোনটি?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+79. **বাংলাদেশের একমাত্র পাহাড়ী দ্বীপ কোনটি?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) সেন্ট মার্টিন  
    (b) মহেশখালি  
    (c) ছেড়াদ্বীপ  
@@ -2258,7 +2385,7 @@
 
    </details>
 
-76. **তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+80. **তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) করিমগঞ্জ  
    (b) খোয়াই  
    (c) পেট্রাপোল  
@@ -2296,7 +2423,7 @@
 
    </details>
 
-77. **দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+81. **দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) নাফ  
    (b) তেতুলিয়া  
    (c) আড়িয়াল খাঁ  
@@ -2333,7 +2460,7 @@
 
    </details>
 
-78. **বাংলা একাডেমি প্রতিষ্ঠা হয় কবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+82. **বাংলা একাডেমি প্রতিষ্ঠা হয় কবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১৯৫৫
 
    <details>
@@ -2357,7 +2484,7 @@
 
    </details>
 
-79. **স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলিত হয়েছিল ১৯৭১ সালের-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+83. **স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলিত হয়েছিল ১৯৭১ সালের-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ২ মার্চ
 
    <details>
@@ -2382,7 +2509,7 @@
 
    </details>
 
-80. **চন্দ্রদ্বীপ অঞ্চলের পূর্বনাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+84. **চন্দ্রদ্বীপ অঞ্চলের পূর্বনাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** বরিশাল
 
    <details>
@@ -2409,7 +2536,7 @@
 
    </details>
 
-81. **সর্ব কনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা হলেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+85. **সর্ব কনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা হলেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) শহীদুল ইসলাম লালু  
    (খ) হামিদুর রহমান  
    (গ) নূর মোহাম্মদ শেখ  
@@ -2447,7 +2574,7 @@
 
    </details>
 
-82. **পার্বত্য চট্টগ্রাম শান্তি চুক্তি কবে সম্পাদিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+86. **পার্বত্য চট্টগ্রাম শান্তি চুক্তি কবে সম্পাদিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) ১২ নভেম্বর ১৯৯৭  
    (খ) ২ ডিসেম্বর ১৯৯৭  
    (গ) ১৬ ডিসেম্বর ১৯৯৮  
@@ -2482,7 +2609,7 @@
 
    </details>
 
-83. **কোন আরব দেশ বাংলাদেশকে প্রথম স্বীকৃতি দেয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+87. **কোন আরব দেশ বাংলাদেশকে প্রথম স্বীকৃতি দেয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) সেনেগাল  
    (খ) সৌদি আরব  
    (গ) ইরাক  
@@ -2521,7 +2648,7 @@
 
    </details>
 
-84. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+88. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) ১৫০  
    (খ) ১৪০  
    (গ) ১৫৩  
@@ -2561,7 +2688,7 @@
 
    </details>
 
-85. **মুক্তিযুদ্ধা তারামন বিবি যুদ্ধ করেছেন কোন সেক্টরে?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+89. **মুক্তিযুদ্ধা তারামন বিবি যুদ্ধ করেছেন কোন সেক্টরে?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) ৯ নং  
    (খ) ৪ নং  
    (গ) ৮ নং  
@@ -2598,7 +2725,7 @@
 
    </details>
 
-86. **বাংলাদেশের জাতীয় সংসদের অধিবেশন কে আহ্বান করেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+90. **বাংলাদেশের জাতীয় সংসদের অধিবেশন কে আহ্বান করেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) স্পীকার  
    (খ) প্রধানমন্ত্রী  
    (গ) রাষ্ট্রপতি  
@@ -2637,7 +2764,7 @@
 
    </details>
 
-87. **দহগ্রাম ছিটমহল কোন জেলায় অবস্থিত?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+91. **দহগ্রাম ছিটমহল কোন জেলায় অবস্থিত?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) নীলফামারী  
    (খ) কুড়িগ্রাম  
    (গ) লালমনিরহাট  
@@ -2674,7 +2801,7 @@
 
    </details>
 
-88. **বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন হয় কোন তারিখে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+92. **বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন হয় কোন তারিখে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) ৭ মার্চ ১৯৭৩  
    (খ) ৮ মার্চ ১৯৭৩  
    (গ) ৬ এপ্রিল ১৯৭৩  
@@ -2708,7 +2835,7 @@
 
    </details>
 
-89. **খাদ্য নিরাপত্তার ক্ষেত্রে যে সকল বিষয় বিবেচনা করতে হয়-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+93. **খাদ্য নিরাপত্তার ক্ষেত্রে যে সকল বিষয় বিবেচনা করতে হয়-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) খাদ্যের মূল্য  
    (খ) খাদ্যের ক্রয়ক্ষমতা  
    (গ) খাদ্যের সহজলভ্যতা  
@@ -2748,7 +2875,7 @@
 
    </details>
 
-90. **ভারতের সাথে বাংলাদেশের সীমানা কত কিলোমিটার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+94. **ভারতের সাথে বাংলাদেশের সীমানা কত কিলোমিটার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) ৩৭১৫ কি.মি  
    (খ) ২০১৫ কি.মি  
    (গ) ৪৫০০ কি.মি  
@@ -2791,7 +2918,7 @@
 
    </details>
 
-91. **প্রতিদিন বাংলাদেশে গড়ে কি পরিমাণ খাদ্যশস্য Consume হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+95. **প্রতিদিন বাংলাদেশে গড়ে কি পরিমাণ খাদ্যশস্য Consume হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) ২ লক্ষ টন  
    (খ) ৫০ লক্ষ টন  
    (গ) ১ লক্ষ টন  
@@ -2819,7 +2946,7 @@
 
    </details>
 
-92. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+96. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) একটি সরকারি পদ  
    (খ) স্বায়ত্তশাসিত পদ  
    (গ) সাংবিধানিক পদ  
@@ -2854,7 +2981,7 @@
 
    </details>
 
-93. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চ ভাষণে অ্যাসেম্বলিতে বসার জন্য তৎকালীন সরকারকে কয়টি শর্ত দিয়েছিলেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+97. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চ ভাষণে অ্যাসেম্বলিতে বসার জন্য তৎকালীন সরকারকে কয়টি শর্ত দিয়েছিলেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) ৬টি  
    (খ) ৪টি  
    (গ) ৩টি  
@@ -2888,7 +3015,7 @@
 
    </details>
 
-94. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান এ যাবৎ কতটি সংশোধনী হয়েছে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+98. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান এ যাবৎ কতটি সংশোধনী হয়েছে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) ১৪টি  
    (খ) ১৩টি  
    (গ) ১৬টি  
@@ -2924,7 +3051,7 @@
 
    </details>
 
-95. **বঙ্গবন্ধু কোথায় ঐতিহাসিক ছয় দফা পেশ করেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+99. **বঙ্গবন্ধু কোথায় ঐতিহাসিক ছয় দফা পেশ করেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) ঢাকা  
    (খ) লাহোর  
    (গ) চট্টগ্রাম  
@@ -2951,7 +3078,7 @@
 
    </details>
 
-96. **Who was the commander in chief of the mukti bahini?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+100. **Who was the commander in chief of the mukti bahini?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) M.A. Rab  
    (b) M.A.G Osmani  
    (c) K.M Shafiullah  
@@ -2985,7 +3112,7 @@
 
    </details>
 
-97. **Total amount of budget of Bangladesh for FY 2022-2023 was-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+101. **Total amount of budget of Bangladesh for FY 2022-2023 was-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 6,78,064 Cr, TK  
    (b) 5,23,190 Cr, TK  
    (c) 6,80,473 Cr, TK  
@@ -3020,7 +3147,7 @@
 
    </details>
 
-98. **What is the current rank of Bangladesh of SDG?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+102. **What is the current rank of Bangladesh of SDG?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 109  
    (b) 104  
    (c) 136  
@@ -3049,7 +3176,7 @@
 
    </details>
 
-99. **The span of the Padma bridge are-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+103. **The span of the Padma bridge are-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 40  
    (b) 41  
    (c) 42  
@@ -3079,7 +3206,7 @@
 
    </details>
 
-100. **Install capacity of payra-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+104. **Install capacity of payra-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 1320 MW  
    (b) 1200 MW  
    (c) 600 MW  
@@ -3113,7 +3240,7 @@
 
    </details>
 
-101. **When china did recognized Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+105. **When china did recognized Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 1974  
    (b) 1972  
    (c) 1973  
@@ -3150,7 +3277,7 @@
 
    </details>
 
-102. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+106. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 5:3  
    (b) 5:2  
    (c) 6:3  
@@ -3183,7 +3310,7 @@
 
    </details>
 
-103. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+107. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Meherpur  
    (b) Dhaka  
    (c) Chattagram  
@@ -3212,7 +3339,7 @@
 
    </details>
 
-104. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+108. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 2  
    (b) 4  
    (c) 5  
@@ -3249,7 +3376,7 @@
 
    </details>
 
-105. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+109. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 1956  
    (b) 1957  
    (c) 1986  
@@ -3282,7 +3409,7 @@
 
    </details>
 
-106. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+110. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) W.A.S Ouderland  
    (b) Simon Dring  
    (c) Sam manekshaw  
@@ -3317,7 +3444,7 @@
 
    </details>
 
-107. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+111. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 5:3  
    (b) 5:2  
    (c) 6:3  
@@ -3351,7 +3478,7 @@
 
    </details>
 
-108. **When established Bangladesh Rapid Action Battalion (RAB)?** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
+112. **When established Bangladesh Rapid Action Battalion (RAB)?** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
    **Ans:** 2004
 
    <details>
@@ -3371,7 +3498,7 @@
 
    </details>
 
-109. **যুক্তরাষ্ট্রের নিউইয়র্কে কনসার্ট ফর বাংলাদেশ কে এরেঞ্জ করেন?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+113. **যুক্তরাষ্ট্রের নিউইয়র্কে কনসার্ট ফর বাংলাদেশ কে এরেঞ্জ করেন?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** পন্ডিত রবি শংকর
 
    <details>
@@ -3393,7 +3520,7 @@
 
    </details>
 
-110. **একুশে ফেব্রুয়ারিকে কখন আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করা হয়? **Ans: ১৯৯৯ সারে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
+114. **একুশে ফেব্রুয়ারিকে কখন আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করা হয়? **Ans: ১৯৯৯ সারে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3413,7 +3540,7 @@
 
    </details>
 
-111. **বাংলাদেশের ও মায়ানমার পৃথককারী নদী কোনটি? **Ans: নাফ**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+115. **বাংলাদেশের ও মায়ানমার পৃথককারী নদী কোনটি? **Ans: নাফ**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3432,7 +3559,7 @@
 
    </details>
 
-112. **বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ কখন পাকিস্তান থেকে বাংলাদেশ ফিরিয়ে আনা হয়? **Ans: ২০০৬ সালে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+116. **বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ কখন পাকিস্তান থেকে বাংলাদেশ ফিরিয়ে আনা হয়? **Ans: ২০০৬ সালে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3460,7 +3587,7 @@
 
    </details>
 
-113. **বাংলাদেশকে কোন আরব দেশ প্রথম স্বীকৃতি দেয়? **Ans: ইরাক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+117. **বাংলাদেশকে কোন আরব দেশ প্রথম স্বীকৃতি দেয়? **Ans: ইরাক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3484,7 +3611,7 @@
 
    </details>
 
-114. **২০২১ সালে GDP প্রবৃদ্ধির হার কত? **Ans: ৬.৯৪%**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+118. **২০২১ সালে GDP প্রবৃদ্ধির হার কত? **Ans: ৬.৯৪%**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3503,7 +3630,7 @@
 
    </details>
 
-115. **বাংলাদেশের সর্বোচ্চ বেসামরিক পুরস্কার কোনটি? **Ans: স্বাধীনতা পুরস্কার**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+119. **বাংলাদেশের সর্বোচ্চ বেসামরিক পুরস্কার কোনটি? **Ans: স্বাধীনতা পুরস্কার**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3527,7 +3654,7 @@
 
    </details>
 
-116. **বাংলাদেশের প্রথম ন্যানো স্যাটেলাইটের নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+120. **বাংলাদেশের প্রথম ন্যানো স্যাটেলাইটের নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ব্র্যাক অন্বেষা
 
    <details>
@@ -3547,7 +3674,7 @@
 
    </details>
 
-117. **তারামন বিবি কোন সেক্টরে যুদ্ধ করেছে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+121. **তারামন বিবি কোন সেক্টরে যুদ্ধ করেছে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ১১ নং সেক্টর
 
    <details>
@@ -3569,7 +3696,7 @@
 
    </details>
 
-118. **পাকিস্তান কবে শেখ মুজিবুর রহমানকে কারাগার থেকে মুক্তি দেয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+122. **পাকিস্তান কবে শেখ মুজিবুর রহমানকে কারাগার থেকে মুক্তি দেয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ৮জানুয়ারি, ১৯৭২
 
    <details>
@@ -3589,7 +3716,7 @@
 
    </details>
 
-119. **বঙ্গবন্ধু স্যাটেলাইট-১ কত তারিখে উৎক্ষেপন করা হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+123. **বঙ্গবন্ধু স্যাটেলাইট-১ কত তারিখে উৎক্ষেপন করা হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ১২ই মে, ২০১৮
 
    <details>
@@ -3610,7 +3737,7 @@
 
    </details>
 
-120. **বঙ্গবন্ধু স্যাটেলাইট এর ট্রান্সপন্ডার সংখ্যা কতটি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+124. **বঙ্গবন্ধু স্যাটেলাইট এর ট্রান্সপন্ডার সংখ্যা কতটি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ৪০ টি
 
    <details>
@@ -3636,7 +3763,7 @@
 
    </details>
 
-121. **MNP সার্ভিস BTRC কবে প্রণয়ন করে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+125. **MNP সার্ভিস BTRC কবে প্রণয়ন করে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ২০১৭
 
    <details>
@@ -3667,7 +3794,7 @@
 
    </details>
 
-122. **বাংলাদেশ কবে SAE-ME-WE এর সদস্য হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+126. **বাংলাদেশ কবে SAE-ME-WE এর সদস্য হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ২১ মে, ২০০৬
 
    <details>
@@ -3692,7 +3819,7 @@
 
    </details>
 
-123. **বাংলাদেশে প্রধান নির্বাচন কমিশনার নিয়োগ দেন কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+127. **বাংলাদেশে প্রধান নির্বাচন কমিশনার নিয়োগ দেন কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) প্রধানমন্ত্রী  
    b) সার্চ কমিটি  
    c) রাষ্ট্রপতি  
@@ -3723,7 +3850,7 @@
 
    </details>
 
-124. **বঙ্গবন্ধু শেখ মুজিবুর রহমানকে কবে জাতির জনক ঘোষণা করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+128. **বঙ্গবন্ধু শেখ মুজিবুর রহমানকে কবে জাতির জনক ঘোষণা করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) ০৩ ই জানুয়ারি ১৯৭২  
    b) ১৬ই ডিসেম্বর ১৯৭১  
    c) ২৬ শে মার্চ ১৯৭২  
@@ -3757,7 +3884,7 @@
 
    </details>
 
-125. **কোনটি মায়ানমার-বাংলাদেশের অভিন্ন নদী নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+129. **কোনটি মায়ানমার-বাংলাদেশের অভিন্ন নদী নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) সাঙ্গু  
    b) মাতামুহুরী  
    c) নাফ  
@@ -3787,7 +3914,7 @@
 
    </details>
 
-126. **কত তারিখে বাংলাদেশের সংবিধান কার্যকর হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+130. **কত তারিখে বাংলাদেশের সংবিধান কার্যকর হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) ১৬ ডিসেম্বর ১৯৭১  
    b) ১৬ ডিসেম্বর ১৯৭২  
    c) ২৬ মার্চ ১৯৭২  
@@ -3821,7 +3948,7 @@
 
    </details>
 
-127. **বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর এর কবর কোন জেলায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+131. **বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর এর কবর কোন জেলায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) নওগাঁ  
    (খ) নাটোর  
    (গ) জয়পুরহাট  
@@ -3854,7 +3981,7 @@
 
    </details>
 
-128. **স্বাধীনতার সুবর্ণজয়ন্তীর লোগোর নকশা করেন কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+132. **স্বাধীনতার সুবর্ণজয়ন্তীর লোগোর নকশা করেন কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) রামেন্দু মজুমদার  
    (খ) প্রদীপ চক্রবর্তী  
    (গ) সব্যসাচী হাজরা  
@@ -3884,7 +4011,7 @@
 
    </details>
 
-129. **বাংলাদেশের সর্বাধিক বৈদেশিক মুদ্রা অর্জনকারী শিল্প কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+133. **বাংলাদেশের সর্বাধিক বৈদেশিক মুদ্রা অর্জনকারী শিল্প কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) তৈরী পোশাক  
    (খ) পাট  
    (গ) মাছ  
@@ -3914,7 +4041,7 @@
 
    </details>
 
-130. **২০২০-২০২১ অর্থবছরে বাংলাদেশের মাথাপিছু আয় মার্কিন ডলারে কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+134. **২০২০-২০২১ অর্থবছরে বাংলাদেশের মাথাপিছু আয় মার্কিন ডলারে কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) ২১২৭  
    (খ) ২২০৭  
    (গ) ২২২৭  
@@ -3950,7 +4077,7 @@
 
    </details>
 
-131. **কাপাসিয়া মডেল কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+135. **কাপাসিয়া মডেল কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) শিশু শ্রম নিরসন মডেল  
    (খ) বাল্য বিবাহ রোধ মডেল  
    (গ) মাতৃত্বমৃত্যু কমানোর সফল মডেল  
@@ -3984,7 +4111,7 @@
 
    </details>
 
-132. **বাংলাদেশে বর্তমানে বিদ্যুৎ উৎপাদন ক্ষমতা কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+136. **বাংলাদেশে বর্তমানে বিদ্যুৎ উৎপাদন ক্ষমতা কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) ৩০ হাজার মেগাওয়াট  
    (খ) ২২ হাজার মেগাওয়াট  
    (গ) ১০ হাজার মেগাওয়াট  
@@ -4015,7 +4142,7 @@
 
    </details>
 
-133. **বেসরকারি বিল কাকে বলে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+137. **বেসরকারি বিল কাকে বলে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) সংসদ সদস্যদের উত্থাপিত বিল  
    (খ) রাষ্ট্রপতি কর্তৃক ঘোষিত কোন বিল  
    (গ) বিরোধী দলের সদস্যদের উত্থাপিত বিল  
@@ -4049,7 +4176,7 @@
 
    </details>
 
-134. **২০২১ সাল থেকে বাংলাদেশ সরকার নতুন কোন পদক প্রদান করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+138. **২০২১ সাল থেকে বাংলাদেশ সরকার নতুন কোন পদক প্রদান করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) বঙ্গবন্ধু আন্তর্জাতিক কৃষি পুরস্কার  
    (খ) বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার  
    (গ) শেখ হাসিনা আন্তর্জাতিক শান্তি পুরস্কার  
@@ -4081,7 +4208,7 @@
 
    </details>
 
-135. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান দিবস কত তারিখ?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+139. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান দিবস কত তারিখ?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ৪ নভেম্বর  
    (খ) ৮ অক্টোবর  
    (গ) ৪ ডিসেম্বর  
@@ -4114,7 +4241,7 @@
 
    </details>
 
-136. **বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+140. **বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) গাজীপুর  
    (খ) পাবনা  
    (গ) ময়মনসিংহ  
@@ -4152,7 +4279,7 @@
 
    </details>
 
-137. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+141. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) আব্দুল খালেক উকিল  
    (খ) আব্দুল হাকিম  
    (গ) সাহাবুদ্দিন আহমদ  
@@ -4191,7 +4318,7 @@
 
    </details>
 
-138. **তেভাগা আন্দোলনের নেত্রী?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+142. **তেভাগা আন্দোলনের নেত্রী?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) ইলা মিত্র  
    (খ) তারামন বিবি  
    (গ) প্রীতিলতা  
@@ -4222,7 +4349,7 @@
 
    </details>
 
-139. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+143. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) আবদুল খালেক উকিল  
    (খ) আবদুল হাকিম  
    (গ) সাহাবুদ্দিন আহমদ  
@@ -4260,7 +4387,7 @@
 
    </details>
 
-140. **রাতারগুল কোন ধরণের বন?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+144. **রাতারগুল কোন ধরণের বন?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) ম্যানগ্রোভ  
    (খ) জলাবন  
    (গ) হাওর  
@@ -4294,7 +4421,7 @@
 
    </details>
 
-141. **ছয়দফা কতসালে প্রস্তাব করা হয়?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+145. **ছয়দফা কতসালে প্রস্তাব করা হয়?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) ১৯৬৯  
    (খ) ১৯৭২  
    (গ) ১৯৫৪  
@@ -4329,7 +4456,7 @@
 
    </details>
 
-142. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+146. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) যমুনা  
    (খ) ব্রহ্মপুত্র  
    (গ) মেঘনা  
@@ -4361,7 +4488,7 @@
 
    </details>
 
-143. **Who is the Chairman of BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+147. **Who is the Chairman of BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Shah Md. Imdadul Haque  
    (খ) Mrs. Jasmin Nahar  
    (গ) Kazi Mohammad Saiful Islam  
@@ -4389,7 +4516,7 @@
 
    </details>
 
-144. **Bangladesh Chemical Industries Corporation (BCIC), fully owned by the Gob, was established in ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+148. **Bangladesh Chemical Industries Corporation (BCIC), fully owned by the Gob, was established in ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 1st January, 1973  
    (খ) 1st January, 1976  
    (গ) 1st july, 1976  
@@ -4424,7 +4551,7 @@
 
    </details>
 
-145. **How many enterprise under BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+149. **How many enterprise under BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 11  
    (খ) 17  
    (গ) 23  
@@ -4457,7 +4584,7 @@
 
    </details>
 
-146. **How much number of enterprise of BCIC at founded period?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+150. **How much number of enterprise of BCIC at founded period?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 100  
    ((খ) 92  
    (গ) 88  
@@ -4487,7 +4614,7 @@
 
    </details>
 
-147. **Number of fertilize enterprise of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+151. **Number of fertilize enterprise of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 3  
    (খ) 8  
    (গ) 5  
@@ -4524,7 +4651,7 @@
 
    </details>
 
-148. **The number of board of director of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+152. **The number of board of director of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 5  
    (খ) 6  
    (গ) 8  
@@ -4551,7 +4678,7 @@
 
    </details>
 
-149. **The Most Loss making enterprise of BCIC in 2020–2021 is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+153. **The Most Loss making enterprise of BCIC in 2020–2021 is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Shahjalal Fertilizer Project  
    (খ) Ashugonj Fertilizer & Chemical Co.  
    (গ) Karnophuli Paper Mills Ltd.  
@@ -4582,7 +4709,7 @@
 
    </details>
 
-150. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+154. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) February 4, 1966  
    b) February 5, 1966  
    c) February 6, 1966  
@@ -4618,7 +4745,7 @@
 
    </details>
 
-151. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+155. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) 19.10 km  
    b) 20.10 km  
    c) 21.10 km  
@@ -4652,7 +4779,7 @@
 
    </details>
 
-152. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+156. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Boishakh  
    b) Bhadro  
    c) Ashwin  
@@ -4682,7 +4809,7 @@
 
    </details>
 
-153. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+157. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Shaesta Khan  
    b) Khan Jahan Ali  
    c) Isha Khan  
@@ -4715,7 +4842,7 @@
 
    </details>
 
-154. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+158. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    a) 1989  
    b) 1990  
    c) 1991  
@@ -4743,7 +4870,7 @@
 
    </details>
 
-155. **Who was the first English translator of Bangladesh national anthem?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+159. **Who was the first English translator of Bangladesh national anthem?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. Syed Ahsan Kabir  
    b. Kamrul Hasan  
    c. Syed Ali Ahsan  
@@ -4773,7 +4900,7 @@
 
    </details>
 
-156. **Which one was the Naval Sector in the liberation war of Bangladesh?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+160. **Which one was the Naval Sector in the liberation war of Bangladesh?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. 8  
    b. 9  
    c. 10  
@@ -4811,7 +4938,7 @@
 
    </details>
 
-157. **Which project of Bangladesh is related to the concept of “One city Two Towns”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+161. **Which project of Bangladesh is related to the concept of “One city Two Towns”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Padma Bridge  
    b. Metro Rail  
    c. Kuril Flyover  
@@ -4842,7 +4969,7 @@
 
    </details>
 
-158. **Recently HPM record award at UN for ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+162. **Recently HPM record award at UN for ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. SDG  
    b. Climate Change  
    c. MDG  
@@ -4876,7 +5003,7 @@
 
    </details>
 
-159. **In which district the ‘Tin Bigha Corridor’ is located?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+163. **In which district the ‘Tin Bigha Corridor’ is located?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4896,7 +5023,7 @@
 
    </details>
 
-160. **Which Bangladeshi has been awarded the ‘Padma Bhushan 2020’ by the government of India?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+164. **Which Bangladeshi has been awarded the ‘Padma Bhushan 2020’ by the government of India?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4920,7 +5047,7 @@
 
    </details>
 
-161. **According to WEF’s (World Economic forum) Global Gender Gap Report. what is the ranking of Bangladesh in South Asia?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+165. **According to WEF’s (World Economic forum) Global Gender Gap Report. what is the ranking of Bangladesh in South Asia?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4944,7 +5071,7 @@
 
    </details>
 
-162. **বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন কখন হয়?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+166. **বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন কখন হয়?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ৭ ফেব্রুয়ারী ১৯৭৩  
    b) ৭ জানুয়ারি ১৯৭৩  
    c) ৭ মার্চ ১৯৭৩  
@@ -4976,7 +5103,7 @@
 
    </details>
 
-163. **কত সালে আওয়ামী লীগের ৬দফা পেশ করা হয়েছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+167. **কত সালে আওয়ামী লীগের ৬দফা পেশ করা হয়েছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ১৯৬৬ সালে  
    b) ১৯৬৭ সালে  
    c) ১৯৬৮ সালে  
@@ -5008,7 +5135,7 @@
 
    </details>
 
-164. **নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+168. **নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) অনুচ্ছেদ ২৩  
    b) অনুচ্ছেদ ২৪  
    c) অনুচ্ছেদ ২১  
@@ -5046,7 +5173,7 @@
 
    </details>
 
-165. **১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের কি প্রতীক ছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+169. **১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের কি প্রতীক ছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ধানের শীষ  
    b) নৌকা  
    c) লাঙ্গল  
@@ -5075,7 +5202,7 @@
 
    </details>
 
-166. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+170. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ১৭ এপ্রিল ১৯৭১  
    (b) ১৬ ডিসেম্বর ১৯৭২  
    (c) ৭ মার্চ ১৯৭২  
@@ -5108,7 +5235,7 @@
 
    </details>
 
-167. **বঙ্গবন্ধু আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কতজন?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+171. **বঙ্গবন্ধু আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কতজন?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ৩৪ জন  
    (b) ৩৫ জন  
    (c) ৩৬ জন  
@@ -5136,7 +5263,7 @@
 
    </details>
 
-168. **আইন প্রণয়নের ক্ষমতা-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+172. **আইন প্রণয়নের ক্ষমতা-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) আইন মন্ত্রণালয়ের  
    (b) রাষ্ট্রপতির  
    (c) স্পিকারের  
@@ -5170,7 +5297,7 @@
 
    </details>
 
-169. **পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+173. **পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ১৯৯৬  
    (b) ১৯৯৭  
    (c) ১৯৯৯  
@@ -5198,7 +5325,7 @@
 
    </details>
 
-170. **বাংলাদেশের প্রথম স্বাধীন নবাব কে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+174. **বাংলাদেশের প্রথম স্বাধীন নবাব কে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) নবাব সিরাজউদ্দৌলা  
    (b) মুর্শিদ কুলী খান  
    (c) ইলিয়াস শাহ  
@@ -5226,7 +5353,7 @@
 
    </details>
 
-171. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+175. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 13  
    (b) 17  
    (c) 21  
@@ -5263,7 +5390,7 @@
 
    </details>
 
-172. **The mosque of Binot Bibi is located at -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+176. **The mosque of Binot Bibi is located at -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Rajshahi  
    (b) Cumilla  
    (c) Dhaka  
@@ -5295,7 +5422,7 @@
 
    </details>
 
-173. **The total border district of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+177. **The total border district of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) 29  
    (b) 32  
    (c) 45  
@@ -5329,7 +5456,7 @@
 
    </details>
 
-174. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+178. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Qamrul Hasan  
    (b) Hashem Khan  
    (c) Sabyasachi Hazra  
@@ -5358,7 +5485,7 @@
 
    </details>
 
-175. **Name of the bank established under Bangladesh Police Welfare Trust-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+179. **Name of the bank established under Bangladesh Police Welfare Trust-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Mitual Trust Bank  
    (b) Community Bangladesh Bank Limited  
    (c) IFIC Bank  
@@ -5389,7 +5516,7 @@
 
    </details>
 
-176. **Which sector has the largest contribution in GDP of Bangladesh** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+180. **Which sector has the largest contribution in GDP of Bangladesh** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) Garments  
    b) Man export  
    c) Agriculture  
@@ -5424,7 +5551,7 @@
 
    </details>
 
-177. **Dhaka was the under the sector in liberation war.** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+181. **Dhaka was the under the sector in liberation war.** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) 2  
    b) 4  
    c) 11  
@@ -5461,7 +5588,7 @@
 
    </details>
 
-178. **বাংলাদেশে কোন তারিখ হতে আনুষ্ঠানিকভাবে কোভিড-১৯ এর টিকাদার কর্মসূচী চালু হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+182. **বাংলাদেশে কোন তারিখ হতে আনুষ্ঠানিকভাবে কোভিড-১৯ এর টিকাদার কর্মসূচী চালু হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. জানুয়ারী ৭, ২০২১  
    B. জানুয়ারী ১৭, ২০২১  
    C. জানুয়ারী ২৭, ২০২১  
@@ -5494,7 +5621,7 @@
 
    </details>
 
-179. **ডিজিটাল বাংলাদেশ দিবস কবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+183. **ডিজিটাল বাংলাদেশ দিবস কবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) ১২ নভেম্বর  
    b) ১২ ডিসেম্বর  
    c) ৬ ডিসেম্বর  
@@ -5523,7 +5650,7 @@
 
    </details>
 
-180. **বঙ্গবন্ধু উপাধি পান কত সালে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+184. **বঙ্গবন্ধু উপাধি পান কত সালে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) ১৯৭১  
    b) ১৯৫২  
    c) ১৯৭২  
@@ -5552,7 +5679,7 @@
 
    </details>
 
-181. **How many accused were in ‘Agartala Conspiracy Case’ including Bangabandhu?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+185. **How many accused were in ‘Agartala Conspiracy Case’ including Bangabandhu?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 36  
    খ. 35  
    গ. 34  
@@ -5588,7 +5715,7 @@
 
    </details>
 
-182. **Under which sector Dhaka was during our Liberation War in 1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+186. **Under which sector Dhaka was during our Liberation War in 1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 3  
    খ. 2  
    গ. 4  
@@ -5627,7 +5754,7 @@
 
    </details>
 
-183. **Who appoints the Chief Justice in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+187. **Who appoints the Chief Justice in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Prime Minister  
    খ. Parliament  
    গ. President  
@@ -5668,7 +5795,7 @@
 
    </details>
 
-184. **Who was F.R Khan?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+188. **Who was F.R Khan?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Cancer Specialist  
    খ. Nuclear Scientist  
    গ. Computer Engineer  
@@ -5698,7 +5825,7 @@
 
    </details>
 
-185. **Architect of national monument of Bangladesh is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+189. **Architect of national monument of Bangladesh is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Hamidur Rahman  
    খ. Quamrul Hassan  
    গ. Sayed Mainul Hossian  
@@ -5734,7 +5861,7 @@
 
    </details>
 
-186. **What is the per capita income ($US) of Bangladesh in 2021?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+190. **What is the per capita income ($US) of Bangladesh in 2021?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 2254  
    খ. 2454  
    গ. 2554  
@@ -5770,7 +5897,7 @@
 
    </details>
 
-187. **How may freedom fighters have received gallantry awards for contributions in our Liberation War-1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+191. **How may freedom fighters have received gallantry awards for contributions in our Liberation War-1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 712  
    খ. 512  
    গ. 175  
@@ -5808,7 +5935,7 @@
 
    </details>
 
-188. **Who is the Head of the State of Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+192. **Who is the Head of the State of Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. President  
    খ. Prime Minister  
    গ. Speaker  
@@ -5848,7 +5975,7 @@
 
    </details>
 
-189. **বাংলাদেশ কোন সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হিসাবে স্বীকৃতি লাভ করবে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+193. **বাংলাদেশ কোন সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হিসাবে স্বীকৃতি লাভ করবে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) ২০২৪  
    (খ) ২০২৮  
    (গ) ২০২৬  
@@ -5891,7 +6018,7 @@
 
    </details>
 
-190. **রাতারগুল কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+194. **রাতারগুল কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) রাঙ্গামাটি  
    (খ) সাতক্ষীরা  
    (গ) সিলেট  
@@ -5927,7 +6054,7 @@
 
    </details>
 
-191. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+195. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) ১৩৩টি  
    (খ) ১৪৩টি  
    (গ) ১৫৩টি  
@@ -5962,7 +6089,7 @@
 
    </details>
 
-192. **নির্মাণাধীন পদ্মা সেতুর স্প্যান সংখ্যা কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+196. **নির্মাণাধীন পদ্মা সেতুর স্প্যান সংখ্যা কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) ৩৯ টি  
    (খ) ৪০টি  
    (গ) ৪১টি  
@@ -5999,7 +6126,7 @@
 
    </details>
 
-193. **দুই টাকার নোটে কার স্বাক্ষর থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+197. **দুই টাকার নোটে কার স্বাক্ষর থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) অর্থ সচিব  
    (খ) বাংলাদেশ ব্যাংকের গভর্নর  
    (গ) অর্থমন্ত্রী  
@@ -6039,7 +6166,7 @@
 
    </details>
 
-194. **বাংলাদেশে কোভিড ১৯ এর ভ্যাকসিন প্রথম ব্যবহৃত হয়েছে–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+198. **বাংলাদেশে কোভিড ১৯ এর ভ্যাকসিন প্রথম ব্যবহৃত হয়েছে–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) অক্সফোর্ড অ্যাস্ট্রাজেনেকা-কোভিশিল্ড  
    (খ) সিনোভ্যাক্স এর করোনাভ্যাক  
    (গ) ফাইজারের বায়োএনটেক  
@@ -6075,7 +6202,7 @@
 
    </details>
 
-195. **নাচোল বিদ্রোহের নেত্রির নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+199. **নাচোল বিদ্রোহের নেত্রির নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) প্রীতিলতা  
    (খ) লক্ষ্মীরাণী  
    (গ) কাদম্বিনী  
@@ -6110,7 +6237,7 @@
 
    </details>
 
-196. **বাংলাদেশের মহান মুক্তিযুদ্ধে বীর প্রতীক খেতাব প্রাপ্ত একমাত্র বিদেশি উইলিয়াম এ এস ওডারল্যান্ড কোন দেশের নাগরিক?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+200. **বাংলাদেশের মহান মুক্তিযুদ্ধে বীর প্রতীক খেতাব প্রাপ্ত একমাত্র বিদেশি উইলিয়াম এ এস ওডারল্যান্ড কোন দেশের নাগরিক?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ভারত  
    (খ) যুক্তরাজ্য  
    (গ) অস্ট্রেলিয়া  
@@ -6141,7 +6268,7 @@
 
    </details>
 
-197. **বাংলাদেশের সর্বপ্রথম জাদুঘর কোথায় প্রতিষ্ঠিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+201. **বাংলাদেশের সর্বপ্রথম জাদুঘর কোথায় প্রতিষ্ঠিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ঢাকা  
    (খ) বরেন্দ্র  
    (গ) সিলেট  
@@ -6175,7 +6302,7 @@
 
    </details>
 
-198. **ভাসানচর কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+202. **ভাসানচর কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) চট্টগ্রাম  
    (খ) ভোলা  
    (গ) নোয়াখালী  
@@ -6212,7 +6339,7 @@
 
    </details>
 
-199. **Exclusive Economic Zone (EEZ)- এর দৈর্ঘ্য কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+203. **Exclusive Economic Zone (EEZ)- এর দৈর্ঘ্য কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) ১০০ নটিকেল মাইল  
    (খ) ২০০ নটিকেল মাইল  
    (গ) ৪০০ নটিকেল মাইল  
@@ -6247,7 +6374,7 @@
 
    </details>
 
-200. **বঙ্গবন্ধু ঐতিহাসিক ছয়দফা কর্মসূচি কোথায় ঘোষণা করেছিলেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+204. **বঙ্গবন্ধু ঐতিহাসিক ছয়দফা কর্মসূচি কোথায় ঘোষণা করেছিলেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) ইসলামাবাদ  
    (খ) ঢাকা  
    (গ) লাহোর  
@@ -6280,7 +6407,7 @@
 
    </details>
 
-201. **হালদা নদী কিসের জন্য বিখ্যাত?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+205. **হালদা নদী কিসের জন্য বিখ্যাত?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) মাত্র মৎস্য ভান্ডার  
    (খ) পর্যটক  
    (গ) রামসা সাইট  
@@ -6315,7 +6442,7 @@
 
    </details>
 
-202. **মুক্তিযুদ্ধে “ক্র্যাক প্লাটুন” কোন শহরে সক্রিয় ছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+206. **মুক্তিযুদ্ধে “ক্র্যাক প্লাটুন” কোন শহরে সক্রিয় ছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (ক) চট্টগ্রাম  
    (খ) খুলনা  
    (গ) ঢাকা  
@@ -6345,7 +6472,7 @@
 
    </details>
 
-203. **কোভিড ১৯ ভাইরাস বাংলাদেশে প্রথম কবে সনাক্ত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+207. **কোভিড ১৯ ভাইরাস বাংলাদেশে প্রথম কবে সনাক্ত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (ক) ২০ ডিসেম্বর, ২০১৯  
    (খ) ১৮ ফেব্রুয়ারি, ২০২০  
    (গ) ৮ মার্চ, ২০২০  
@@ -6382,7 +6509,7 @@
 
    </details>
 
-204. **What is the position of Bangladesh in the financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+208. **What is the position of Bangladesh in the financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
    (a) 29^{\text{th}}  
    (b) 37^{\text{th}}  
    (c) 43^{\text{th}}  
@@ -6419,7 +6546,7 @@
 
    </details>
 
-205. **The river Padma enters into Bangladesh through-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+209. **The river Padma enters into Bangladesh through-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) Sylhet  
    (b) Rajshahi  
    (c) Mymensingh  
@@ -6457,7 +6584,7 @@
 
    </details>
 
-206. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+210. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) 21 members  
    (b) 24 members  
    (c) 31 members  
@@ -6493,7 +6620,7 @@
 
    </details>
 
-207. **Which bank was the first to Introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+211. **Which bank was the first to Introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) Mutual Trust Bank  
    (b) City Bank  
    (c) Dutch Bangla Bank  
@@ -6527,7 +6654,7 @@
 
    </details>
 
-208. **The number of tribes lives in the Chattogram Hill Tracts is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+212. **The number of tribes lives in the Chattogram Hill Tracts is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) 7  
    (b) 9  
    (c) 11  
@@ -6568,7 +6695,7 @@
 
    </details>
 
-209. **প্রধানমন্ত্রী শেখ হাসিনা কোন সনে জাতিসংঘের পরিবেশ বিষয়ে সর্বোচ্চ সম্মাননা 'চ্যাম্পিয়ন অব দ্য আর্থ' খেতাবে ভূষিত হন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+213. **প্রধানমন্ত্রী শেখ হাসিনা কোন সনে জাতিসংঘের পরিবেশ বিষয়ে সর্বোচ্চ সম্মাননা 'চ্যাম্পিয়ন অব দ্য আর্থ' খেতাবে ভূষিত হন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 2017  
    (b) 2015  
    (c) 2018  
@@ -6607,7 +6734,7 @@
 
    </details>
 
-210. **২০২০-২০২১ অর্থবছরের বাজেট বাংলাদেশের কততম বাজেট?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+214. **২০২০-২০২১ অর্থবছরের বাজেট বাংলাদেশের কততম বাজেট?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৪৭তম  
    (b) ৪৬তম  
    (c) ৪৯তম  
@@ -6645,7 +6772,7 @@
 
    </details>
 
-211. **বঙ্গবন্ধুর গ্রামটি কোন নদীর তীরে অবস্থিত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+215. **বঙ্গবন্ধুর গ্রামটি কোন নদীর তীরে অবস্থিত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) মধুমতি  
    (b) কুমার  
    (c) ভৈরব  
@@ -6676,7 +6803,7 @@
 
    </details>
 
-212. **বাংলাদেশে প্রথম করোনা রোগী সনাক্ত হয় কবে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+216. **বাংলাদেশে প্রথম করোনা রোগী সনাক্ত হয় কবে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) ৬ মার্চ, ২০২০  
    (b) ৭ মার্চ, ২০২০  
    (c) ৮ মার্চ, ২০২০  
@@ -6704,7 +6831,7 @@
 
    </details>
 
-213. **বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী নারী মুক্তিযোদ্ধা কতজন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+217. **বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী নারী মুক্তিযোদ্ধা কতজন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) ৫৭০ জন  
    (b) ৪৫০ জন  
    (c) ৩০৭ জন  
@@ -6731,7 +6858,7 @@
 
    </details>
 
-214. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+218. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) Self Leading Restriction  
    (b) Statutory Liquidity Ratio  
    (c) Strict Liquid Ratio  
@@ -6760,7 +6887,7 @@
 
    </details>
 
-215. **When did Bangladesh become a member of the OIC?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+219. **When did Bangladesh become a member of the OIC?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 1970  
    (b) 1975  
    (c) 1973  
@@ -6793,7 +6920,7 @@
 
    </details>
 
-216. **Bangladesh Bank introduced its e-library on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+220. **Bangladesh Bank introduced its e-library on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 13 May 2012  
    (b) 14 May 2012  
    (c) 14 May 2013  
@@ -6819,7 +6946,7 @@
 
    </details>
 
-217. **কোন সালে Bangladesh এ স্বয়ংক্রিয় Digital IT-Ex service শুরু করে?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+221. **কোন সালে Bangladesh এ স্বয়ংক্রিয় Digital IT-Ex service শুরু করে?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. 1972  
    B. 1975  
    C. 1981  
@@ -6851,7 +6978,7 @@
 
    </details>
 
-218. **Pundranagar is the previous name of:** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+222. **Pundranagar is the previous name of:** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    (a) Comilla  
    (b) Barishal  
    (c) Bogura  
@@ -6884,76 +7011,5168 @@
 
    </details>
 
-### Off-topic / Misplaced (2)
-
-1. **Which one is not correct?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. A+0=A  
-   খ. A.1=A  
-   গ. A+A'=1  
-   ঘ. A.A'=1
-
-   answer: ঘ — A.A'=1  
+223. **Answer the following questions (i–x)** *[compact it 522]*  
+   i. Which organization was created as a result of the language movement?  
+   ii. UNDP works in different countries and territories to eradicate poverty while protecting the planet. The headquarters of UNDP is located in which country?  
+   iii. On 17 November 2015, UNESCO declared International Day for Universal Access to Information. Which day is observed as International Information Day?  
+   iv. In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?  
+   v. What is the name of the first Bangladeshi film at the Oscars?  
+   vi. Which campaign works toward building an international consensus and sustained global movement of leaders and citizens to eliminate nuclear weapons?  
+   vii. American poet and activist Allen Ginsberg wrote a poem, inspired by the plight of the East Bengali refugees from the 1971 Bangladesh Liberation War. What is the name of the poem?  
+   viii. How many priority sector(s) fall under the Blue Economy for Bangladesh?  
+   ix. What is the hardest substance available on earth?  
+   x. As per the declaration of the government, Bangladesh will turn into ‘Smart Bangladesh’ by which year?
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (ঘ) A.A' = 1.** This identity is false. A variable ANDed with its own complement is always **0**, so the correct law is A·A' = 0.
+   **Answers:** i. Bangla Academy; ii. USA (New York); iii. 28 September; iv. 2020; v. Matir Moina (The Clay Bird); vi. ICAN; vii. September on Jessore Road; viii. 4 (see note below); ix. Diamond; x. 2041.
 
-   In Boolean algebra a variable can only be 0 or 1, and A' (the *complement* or NOT of A) is always the opposite value. AND gives 1 only when both inputs are 1. Since A and A' can never both be 1 at the same time, A·A' is always 0. OR gives 1 when at least one input is 1, and one of A or A' is always 1, so A + A' = 1.
+   - **i. Bangla Academy** – founded on 3 December 1955 as a direct result of the 1952 Language Movement, to protect and develop the Bengali language.
+   - **ii. USA** – UNDP (United Nations Development Programme) has its headquarters in New York City.
+   - **iii. 28 September** – UNESCO declared it the *International Day for Universal Access to Information* in November 2015; the UN General Assembly also adopted it in 2019. Bangladesh observes it as Information Day (Tottho Odhikar Dibos).
+   - **iv. 2020** – the first 660 MW unit of the Payra 1,320 MW coal-fired plant in Patuakhali, the country's first ultra-supercritical plant, started operating on 15 May 2020. The full plant was inaugurated in March 2022.
+   - **v. Matir Moina** (Tareque Masud, 2002) – Bangladesh's first official submission for the Best Foreign Language Film award (75th Academy Awards).
+   - **vi. ICAN** – International Campaign to Abolish Nuclear Weapons; it won the Nobel Peace Prize in 2017.
+   - **vii. "September on Jessore Road"** – written by Allen Ginsberg in 1971 after he saw the refugee camps along Jessore Road; first published in *The New York Times*.
+   - **viii. 4** – the BIISS study on Bangladesh's blue economy names **four priority sectors**: exploration and use of resources, expanding marine activities, protection of resources, and technology acquisition. These four are a grouping made by the BIISS authors; no source gives the old key's figure of 6. Do not confuse them with the **26 sectors** of blue economy identified by the Ministry of Foreign Affairs.
+   - **ix. Diamond** – the hardest natural substance (10 on the Mohs scale).
+   - **x. 2041** – the government's target year for "Smart Bangladesh".
 
-   | A | A' | A·A' | A + A' |
-   |---|---|---|---|
-   | 0 | 1 | 0 | 1 |
-   | 1 | 0 | 0 | 1 |
-
-   **Why the other options are correct identities:**
-   - (ক) A + 0 = A: identity law for OR.
-   - (খ) A·1 = A: identity law for AND.
-   - (গ) A + A' = 1: complement law for OR.
-
-   **Remember for the exam:**
-
-   | Law | OR form | AND form |
-   |---|---|---|
-   | Identity | A + 0 = A | A·1 = A |
-   | Null (domination) | A + 1 = 1 | A·0 = 0 |
-   | Complement | A + A' = 1 | A·A' = 0 |
-   | Idempotent | A + A = A | A·A = A |
-   | Absorption | A + AB = A | A(A + B) = A |
+   **Remember for the exam**
+   - Bangladesh won the maritime cases with Myanmar (2012) and India (2014), which opened up the blue economy.
+   - Smart Bangladesh has four pillars: Smart Citizen, Smart Government, Smart Economy, Smart Society.
 
    </details>
 
-2. **DNA ম্যাপিং করার জন্য কোন প্রযুক্তি ব্যবহার করা হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
-   A. বায়োমেট্রি  
-   B. বায়োইনফরমেটিক্স  
-   C. রোবটি  
-   D. জেনেটিক্স
+## International Affairs (165)
 
-   answer: B — বায়োইনফরমেটিক্স  
+1. **** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+   (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
+   (02)  
+   (খ) দুটি মহাদেশের অংশ এমন একটি দেশের নাম লিখুন।  
+   (গ) IRRI এর পূর্ণরূপ লিখুন।  
+   (03)
+
+   answer: none of the printed options is correct — see the explanation  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: B. Bioinformatics.** Bioinformatics uses computers, mathematics and statistics to store and study biological data, and mapping and analysing DNA sequences is one of its main jobs.
+   **Answer: (ক) the United States, (খ) Turkey (Türkiye), (গ) International Rice Research Institute.** This is a short written-style question with three parts and no options.
 
-   DNA is the molecule that carries genetic information as a long chain of four bases (A, T, G, C). *DNA mapping* means finding where genes and other markers sit on a chromosome. Modern sequencing machines read DNA in millions of short pieces, so software is needed to join (assemble) them and align them against a reference genome. That software and the methods behind it are bioinformatics.
+   - **(ক) Hawaii:** The Hawaiian Islands are a state of the United States of America. Hawaii joined on 21 August 1959 as the 50th (last) US state. Its capital is Honolulu, on the island of Oʻahu.
+   - **(খ) A country in two continents:** Turkey is the classic example. Most of it (Anatolia) is in West Asia, and a small part (East Thrace, with half of Istanbul) is in Southeast Europe. Other correct answers: Russia and Kazakhstan (Europe and Asia), Egypt (Africa and Asia, through the Sinai Peninsula).
+   - **(গ) IRRI:** International Rice Research Institute. It was founded in 1960 and its headquarters is in Los Baños, Philippines. It develops better rice varieties for poor rice-growing countries, including Bangladesh.
+
+   **Remember for the exam**
+
+   | Fact | Answer |
+   |---|---|
+   | 50th US state | Hawaii (1959) |
+   | 49th US state | Alaska (1959) |
+   | Turkey's capital | Ankara |
+   | City in two continents | Istanbul |
+   | IRRI headquarters | Los Baños, Philippines |
+   | BRRI (Bangladesh Rice Research Institute) | Gazipur |
+
+   </details>
+
+2. **Who is the founder of SpaceX?[ SpaceX-এর প্রতিষ্ঠাতা কে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+   (a) Elon Musk  
+   (b) Eric Yuan  
+   (c) Ray Tomlinson  
+   (d) Larry Page
+
+   answer: a — Elon Musk  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Elon Musk.** Elon Musk founded SpaceX (Space Exploration Technologies Corp.) in 2002.
+
+   SpaceX is a private American company that builds rockets and spacecraft. Musk started it on 14 March 2002 with the goal of making space travel cheaper and, one day, sending people to Mars. It made reusable rockets (the Falcon 9 booster lands back on Earth) common. It also runs Starlink, a satellite internet service, and its headquarters is now at Starbase, Texas.
+
+   **Why the other options are wrong**
+
+   - (b) Eric Yuan founded Zoom (video meetings).
+   - (c) Ray Tomlinson invented email and the use of the @ sign in addresses (1971).
+   - (d) Larry Page co-founded Google with Sergey Brin.
+
+   **Remember for the exam**
+
+   | Company / invention | Founder |
+   |---|---|
+   | SpaceX, Tesla (early leader), Starlink | Elon Musk |
+   | Zoom | Eric Yuan |
+   | Google | Larry Page and Sergey Brin |
+   | Amazon, Blue Origin | Jeff Bezos |
+   | Email | Ray Tomlinson |
+   | Facebook | Mark Zuckerberg |
+
+   </details>
+
+3. **What is the name of the data center that EU unveils to probe crimes in Ukraine?[ ইউক্রেনে অপরাধ তদন্তের জন্য কোন ডেটা সেন্টার ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+   (a) Tulip  
+   (b) Metro  
+   (c) Game Changer  
+   (d) None of these
+
+   answer: d — None of these  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** The EU's data centre for evidence of crimes in Ukraine is called the **Core International Crimes Evidence Database (CICED)**. None of the printed names is its real name.
+
+   In February 2023, Eurojust, the EU agency for judicial cooperation, opened CICED in The Hague. It is a secure database. Prosecutors from EU countries and partner countries upload evidence of genocide, crimes against humanity and war crimes in Ukraine: photos, videos, audio, and satellite and drone images. Eurojust then analyses it and links cases between countries. It does not collect evidence on its own.
+
+   **Why the other options are wrong**
+
+   - (a) Tulip is not the name of this database; no news report or Eurojust page uses it.
+   - (b) Metro has no link to this database.
+   - (c) "Game changer" is how the news described the centre at its launch ("a game-changing data centre"). It is a description, not its name. This is the trap in the question.
+
+   **Remember for the exam**
+
+   | Fact | Answer |
+   |---|---|
+   | Name of the database | CICED (Core International Crimes Evidence Database) |
+   | Run by | Eurojust (EU judicial cooperation agency) |
+   | Launched | February 2023 |
+   | Located in | The Hague, Netherlands |
+   | Related centre for the crime of aggression | ICPA (July 2023) |
+   | Court that issued a warrant for Putin (March 2023) | International Criminal Court (ICC) |
+
+   </details>
+
+4. **Martin Cooper is known for his invention of— [ Martin Cooper কোন উদ্ভাবনের জন্য পরিচিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+   (a) Digital Camera  
+   (b) X-ray  
+   (c) Mobile Phone  
+   (d) Telephone
+
+   answer: c — Mobile Phone  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first public call from a handheld mobile phone on **3 April 1973** in New York.
+
+   He used a prototype phone called the **Motorola DynaTAC**. It was about the size of a brick and weighed around 1 kg. His first call went to Joel Engel of Bell Labs (AT&T), Motorola's rival in building a mobile phone. For this work Martin Cooper is called the "father of the mobile (cell) phone".
 
    **Why the other options are wrong:**
-   - A. Biometrics: identifies people by body traits such as fingerprint, face or iris; it does not map DNA.
-   - C. Robotics: builds and programs robots.
-   - D. Genetics: the biology of genes and heredity; it is the subject being studied, but the computer technology used for mapping is bioinformatics.
+   - **(a) Digital Camera** was invented by Steven Sasson at Kodak (1975).
+   - **(b) X-ray** was discovered by Wilhelm Röntgen (1895).
+   - **(d) Telephone** was invented by Alexander Graham Bell (1876).
 
    **Remember for the exam:**
-   - Human Genome Project: completed in **2003**; mapped the human genome.
-   - Bangladeshi scientists decoded the **jute genome** (2010), led by Prof. Maqsudul Alam.
-   - Bioinformatics tools: BLAST (sequence search), GenBank (DNA database).
-   - Biometrics = identity from body traits; Bioinformatics = computing on biological data.
+   - First commercial handheld mobile phone: **Motorola DynaTAC 8000X**, approved in 1983.
+   - First mobile operator in Bangladesh: **Citycell** (1993).
+   - First SMS was sent in 1992.
+   - 1G mobile networks were analog; 2G (GSM) was the first digital generation.
 
    </details>
 
-## Everyday Science (214)
+5. **বেথেলহাম কোথায় অবস্থিত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) তেহরান  
+   খ) থাইল্যান্ড  
+   গ) ফিলিস্তিন  
+   ঘ) জর্দান
 
-### Everyday Science (Physics, Chemistry, Biology & Astronomy) (96)
+   answer: গ — ফিলিস্তিন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Palestine.** Bethlehem is a city in the West Bank, in the State of Palestine, about 10 km south of Jerusalem.
+
+   Bethlehem is famous as the birthplace of Jesus Christ. The Church of the Nativity stands where his birth is believed to have happened, and it is a UNESCO World Heritage Site. Every Christmas, many Christian pilgrims visit the city. It is also called the birthplace of King David.
+
+   **Why the other options are wrong**
+
+   - (ক) Tehran is the capital of Iran, not a country, and Bethlehem is not there.
+   - (খ) Thailand is in Southeast Asia, far from the Holy Land.
+   - (ঘ) Jordan is a neighbour on the east of the West Bank, but Bethlehem is not inside Jordan.
+
+   **Remember for the exam**
+
+   | Holy place | Location | Linked to |
+   |---|---|---|
+   | Bethlehem | West Bank, Palestine | Birth of Jesus |
+   | Jerusalem | Holy for Jews, Christians and Muslims | Al-Aqsa Mosque, Western Wall |
+   | Nazareth | Israel | Jesus grew up here |
+   | Vatican City | Inside Rome, Italy | Centre of the Catholic Church |
+   | Palestine's administrative centre | Ramallah | — |
+
+   </details>
+
+6. **The Mona Lisa portrait was painted by Leonardo da Vinci in the— [ লিওনার্দো দা ভিঞ্চি মোনালিসা প্রতিকৃতিটি কোন শতাব্দীতে এঁকেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) 15th century  
+   (b) 14th century  
+   (c) 16th century  
+   (d) 17th century
+
+   answer: c — 16th century  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 16th century.** Leonardo da Vinci painted the Mona Lisa from about 1503 to 1506, and may have kept working on it until about 1517. Those years are all in the 16th century.
+
+   A century is a block of 100 years. The 16th century is the years 1501 to 1600 (in everyday use, the 1500s). Since 1503 falls in the 1500s, the painting belongs to the 16th century. This is the High Renaissance period in Italy. The painting is a portrait of Lisa Gherardini and has been kept at the Louvre Museum in Paris since 1797.
+
+   **Why the other options are wrong**
+
+   - (a) The 15th century means the 1400s. Leonardo was born in 1452, but he painted the Mona Lisa after 1500.
+   - (b) The 14th century (the 1300s) is before Leonardo was born.
+   - (d) The 17th century (the 1600s) is after Leonardo died in 1519.
+
+   **Remember for the exam**
+
+   | Fact | Answer |
+   |---|---|
+   | Painter | Leonardo da Vinci (1452–1519) |
+   | Painted | about 1503–1506 (possibly to 1517) |
+   | Kept in | Louvre Museum, Paris |
+   | Leonardo's other famous work | The Last Supper (Milan) |
+   | Trick to find a century | Take the first two digits and add 1: 1503 → 15 + 1 = 16th |
+
+   </details>
+
+7. **Who wrote the book 'Politics'? [ 'Politics' বইটি কে লিখেছেন? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) Aristotle  
+   (b) Socrates  
+   (c) Plato  
+   (d) Pythagoras
+
+   answer: a — Aristotle  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Aristotle.** "Politics" is a book of political philosophy written by the Greek philosopher Aristotle in the 4th century BC.
+
+   The title comes from the Greek word *polis*, meaning city-state. In the book Aristotle studies different kinds of government, what makes a state stable or unstable, and how citizens should be educated. He says that "man is by nature a political animal". For this book he is called the father of political science.
+
+   **Why the other options are wrong**
+
+   - (b) Socrates wrote no books at all; we know his ideas through his student Plato.
+   - (c) Plato wrote "The Republic" and "The Laws". Aristotle criticises "The Republic" in his "Politics".
+   - (d) Pythagoras was a philosopher and mathematician; he did not write "Politics".
+
+   **Remember for the exam**
+
+   | Thinker | Famous work / fact |
+   |---|---|
+   | Aristotle | Politics, Nicomachean Ethics; father of political science |
+   | Plato | The Republic; founded the Academy |
+   | Socrates | Teacher of Plato; wrote nothing |
+   | Machiavelli | The Prince |
+   | Kautilya (Chanakya) | Arthashastra |
+   | Chain | Socrates → Plato → Aristotle → Alexander the Great (Aristotle's student) |
+
+   </details>
+
+8. **Pythagoras was a Greek— [ পিথাগোরাস ছিলেন একজন গ্রিক— ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) Philosopher  
+   (b) Mathematician  
+   (c) Accountant  
+   (d) a & b
+
+   answer: d — a & b  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) a & b.** Pythagoras was both a philosopher and a mathematician.
+
+   Pythagoras (about 570–495 BC) was born on the Greek island of Samos. Around 530 BC he set up a school and community in Croton, in southern Italy, whose followers were called Pythagoreans. The school mixed philosophy, religion and mathematics; he believed numbers were the basis of everything. He is best known for the Pythagorean theorem, though historians note the idea was known earlier in Babylon and India.
+
+   **Why the other options are wrong**
+
+   - (a) and (b) are each only half the answer, because he was both.
+   - (c) Accountant is not a role he is known for.
+
+   **Remember for the exam**
+
+   | Fact | Answer |
+   |---|---|
+   | Birthplace | Samos (Greek island) |
+   | School | Croton, southern Italy |
+   | Pythagorean theorem | $a^2 + b^2 = c^2$ in a right-angled triangle |
+   | Father of geometry | Euclid |
+   | Father of history | Herodotus |
+   | Father of medicine | Hippocrates |
+
+   </details>
+
+9. **What is the name of American built spacecraft landed in the lunar's southern polar region on February 22, 2024? [ ২২শে ফেব্রুয়ারি ২০২৪ সালে চাঁদের দক্ষিণ মেরু অঞ্চলে অবতরণকারী আমেরিকান মহাকাশযানটির নাম কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+   (a) Apollo-17  
+   (b) Odysseus  
+   (c) Chandrayaan-3  
+   (d) Luna-25
+
+   answer: b — Odysseus  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Odysseus.** Odysseus, the Nova-C lander built by the US company Intuitive Machines (mission IM-1), landed near the Moon's south pole on 22 February 2024.
+
+   Odysseus was launched on 15 February 2024 on a SpaceX Falcon 9 rocket from the Kennedy Space Center. It flew under NASA's *Commercial Lunar Payload Services (CLPS)* programme, which pays private companies to carry NASA instruments to the Moon. It touched down near the crater Malapert A, close to the lunar south pole. It was the first soft landing on the Moon by a private company and the first American lunar landing since Apollo 17 in 1972. The lander tipped onto its side on landing but still sent back data.
+
+   **Why the other options are wrong**
+   - **(a) Apollo-17:** NASA's last crewed Moon landing, in December 1972, not 2024.
+   - **(c) Chandrayaan-3:** an *Indian* (ISRO) mission that landed near the south pole on 23 August 2023.
+   - **(d) Luna-25:** a *Russian* mission that crashed on the Moon in August 2023.
+
+   **Remember for the exam**
+   - First country to soft-land near the lunar south pole: India (Chandrayaan-3, 2023); lander Vikram, rover Pragyan.
+   - Japan's SLIM landed in January 2024 (fifth country to land on the Moon).
+   - China's Chang'e-6 (June 2024) brought back the first samples from the Moon's far side.
+   - Apollo 11 (1969): first humans on the Moon — Neil Armstrong and Buzz Aldrin.
+
+   </details>
+
+10. **১৯৪৭ সালে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা জাতিসংঘের কোন প্রস্তাবের মাধ্যমে গৃহীত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১৮০ নং প্রস্তাব  
+   খ) ১৮১ নং প্রস্তাব  
+   গ) ১৬০ নং প্রস্তাব  
+   ঘ) ১৬১ নং প্রস্তাব
+
+   answer: খ — ১৮১ নং প্রস্তাব  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Resolution No. 181.** On 29 November 1947 the UN General Assembly adopted Resolution 181 (II), which recommended dividing (partitioning) Palestine into an Arab state and a Jewish state.
+
+   **Why this is right**
+
+   After World War I, Britain ruled Palestine under a League of Nations *mandate* (a permission to govern a territory). In 1947 Britain handed the question of Palestine to the United Nations. The UN set up a committee called UNSCOP (UN Special Committee on Palestine) to study the problem. Based on its report, the General Assembly adopted **Resolution 181 (II)** on 29 November 1947. It recommended:
+
+   - an independent Arab state,
+   - an independent Jewish state, linked by an economic union,
+   - and a special international regime for the city of Jerusalem.
+
+   The Jewish leadership accepted the plan, but the Palestinian Arabs and the Arab states rejected it. The plan was never put into effect as drawn. When the British mandate ended in May 1948, Israel declared its independence.
+
+   **Why the other options are wrong**
+
+   - (ক) 180, (গ) 160 and (ঘ) 161: these numbers are not the partition resolution. Only Resolution 181 is known as the Partition Plan.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Resolution | UN General Assembly Resolution 181 (II) |
+   | Date adopted | 29 November 1947 |
+   | Vote (most cited) | 33 for, 13 against, 10 abstentions |
+   | Jerusalem | to be under a special international regime |
+   | Committee behind it | UNSCOP |
+   | Israel's independence | declared in May 1948, when the British mandate ended |
+   | 29 November today | International Day of Solidarity with the Palestinian People |
+
+   </details>
+
+11. **COP-28 সম্মেলনটি কী সম্পর্কিত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) শরণার্থীর অধিকার  
+   খ) জ্বালানি নিরাপত্তা  
+   গ) সমুদ্রসীমানা  
+   ঘ) জলবায়ু পরিবর্তন
+
+   answer: ঘ — জলবায়ু পরিবর্তন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Climate change.** COP-28 was the 28th *Conference of the Parties* to the UN Framework Convention on Climate Change (UNFCCC). It was held in Dubai, United Arab Emirates, from 30 November to 12 December 2023.
+
+   **Why this is right**
+
+   *COP* stands for **Conference of the Parties**. The "parties" are the countries that signed the **UNFCCC**, the UN treaty on climate change adopted at the 1992 Rio Earth Summit. These countries meet once a year to review progress and agree on new action against global warming. Each meeting gets a number: COP-28 was the 28th such meeting. It took place at Expo City, Dubai, in the UAE. A key result was the first *global stocktake* (a review of how far the world is from the Paris Agreement goals), which called for transitioning away from fossil fuels in energy systems.
+
+   **Why the other options are wrong**
+
+   - (ক) Refugees' rights: handled by UNHCR and the 1951 Refugee Convention, not by COP meetings.
+   - (খ) Energy security: energy is discussed at COP only as part of cutting emissions; energy security itself is the focus of bodies like the International Energy Agency.
+   - (গ) Maritime boundaries: governed by UNCLOS, the UN Convention on the Law of the Sea.
+
+   **Remember for the exam**
+
+   | COP | Year | Place | Known for |
+   |---|---|---|---|
+   | COP-3 | 1997 | Kyoto, Japan | Kyoto Protocol |
+   | COP-21 | 2015 | Paris, France | Paris Agreement (keep warming well below 2°C) |
+   | COP-26 | 2021 | Glasgow, UK | Glasgow Climate Pact |
+   | COP-27 | 2022 | Sharm el-Sheikh, Egypt | Loss and damage fund agreed |
+   | COP-28 | 2023 | Dubai, UAE | First global stocktake |
+   | COP-29 | 2024 | Baku, Azerbaijan | Climate finance goal |
+   | COP-30 | 2025 | Belém, Brazil | first COP held in the Amazon region |
+
+   </details>
+
+12. **ফেসবুকের সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) সিয়াটল  
+   খ) ক্যালিফোর্নিয়া  
+   গ) ওয়াশিংটন  
+   ঘ) নিউইয়র্ক
+
+   answer: খ — ক্যালিফোর্নিয়া  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) California.** Facebook's parent company, Meta Platforms, has its headquarters at 1 Hacker Way, Menlo Park, California, USA.
+
+   **Why this is right**
+
+   Facebook was started in 2004 by Mark Zuckerberg and his college friends at Harvard. As the company grew, it moved to California's Silicon Valley, the region south of San Francisco where many big technology companies are based. Its main campus is in **Menlo Park**, California (address: 1 Hacker Way). In October 2021 the company renamed itself **Meta Platforms**, but Facebook remains its main product and the headquarters stayed in Menlo Park.
+
+   **Why the other options are wrong**
+
+   - (ক) Seattle: a city in Washington State; it is home to Amazon, not Facebook.
+   - (গ) Washington: Washington State hosts Microsoft (in Redmond) and Amazon (in Seattle). Washington, D.C. is the US capital. Neither is Facebook's base.
+   - (ঘ) New York: Meta has offices there, but not its headquarters.
+
+   **Remember for the exam**
+
+   | Company | Headquarters |
+   |---|---|
+   | Meta (Facebook, Instagram, WhatsApp) | Menlo Park, California |
+   | Google / Alphabet | Mountain View, California |
+   | Apple | Cupertino, California |
+   | Microsoft | Redmond, Washington |
+   | Amazon | Seattle, Washington |
+
+   - Facebook founder: Mark Zuckerberg (2004).
+   - Rename to Meta: October 2021.
+
+   </details>
+
+13. **“আন্তর্জাতিক গণতন্ত্র দিবস” কোন তারিখে পালিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১৫ সেপ্টেম্বর  
+   খ) ১৫ অক্টোবর  
+   গ) ১৫ নভেম্বর  
+   ঘ) ১৫ ডিসেম্বর
+
+   answer: ক — ১৫ সেপ্টেম্বর  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) 15 September.** The UN General Assembly declared 15 September as the International Day of Democracy in 2007, and the day was first observed in 2008.
+
+   **Why this is right**
+
+   On 8 November 2007 the UN General Assembly adopted **resolution 62/7**, which made 15 September each year the **International Day of Democracy**. The date was chosen because it matches the Universal Declaration on Democracy adopted by the Inter-Parliamentary Union (IPU). The first observance was on 15 September 2008. The day encourages governments to strengthen and protect democracy and reminds people that democracy needs public participation.
+
+   **Why the other options are wrong**
+
+   - (খ) 15 October: this is Global Handwashing Day, not Democracy Day.
+   - (গ) 15 November: not the UN day for democracy.
+   - (ঘ) 15 December: not the UN day for democracy.
+
+   **Remember for the exam**
+
+   | Day | Date |
+   |---|---|
+   | International Day of Democracy | 15 September |
+   | International Day of Peace | 21 September |
+   | United Nations Day | 24 October |
+   | International Day for Tolerance | 16 November |
+   | Human Rights Day | 10 December |
+   | International Anti-Corruption Day | 9 December |
+
+   - Established by: UN General Assembly resolution 62/7 (2007).
+   - First observed: 2008.
+
+   </details>
+
+14. **সাফটা (SAFTA) চুক্তি কত সালে সম্পাদিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১৯৯৮  
+   খ) ২০০২  
+   গ) ২০০৪  
+   ঘ) ২০০৯
+
+   answer: গ — ২০০৪  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 2004.** The SAFTA agreement was signed on 6 January 2004 at the 12th SAARC Summit in Islamabad, Pakistan. It came into force on 1 January 2006.
+
+   **Why this is right**
+
+   *SAFTA* stands for **South Asian Free Trade Area**. It is an agreement among the SAARC countries (South Asian Association for Regional Cooperation) to lower customs duties (*tariffs*) on goods they trade with each other, so that trade in the region grows. It replaced the earlier, smaller arrangement called SAPTA (South Asian Preferential Trading Arrangement). The agreement was signed at the 12th SAARC Summit in Islamabad on 6 January 2004 and became effective on 1 January 2006, after all members had ratified it.
+
+   **Why the other options are wrong**
+
+   - (ক) 1998: no SAFTA agreement was signed that year.
+   - (খ) 2002: SAFTA was still being negotiated then.
+   - (ঘ) 2009: by this time SAFTA was already in force (since 2006).
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Full form | South Asian Free Trade Area |
+   | Signed | 6 January 2004, Islamabad (12th SAARC Summit) |
+   | In force | 1 January 2006 |
+   | Earlier arrangement | SAPTA (signed 1993, effective 1995) |
+   | SAARC founded | 8 December 1985, Dhaka |
+   | SAARC Secretariat | Kathmandu, Nepal |
+   | Members | 8 (Afghanistan joined in 2007) |
+
+   </details>
+
+15. **কোথায় ঐতিহাসিক ট্রয় নগর অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ইতালি  
+   খ) গ্রিস  
+   গ) তুরস্ক  
+   ঘ) ফ্রান্স
+
+   answer: গ — তুরস্ক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Turkey.** The ruins of ancient Troy lie at a mound called Hisarlik, in Çanakkale Province in north-western Turkey (Türkiye).
+
+   **Why this is right**
+
+   Troy is the city of the **Trojan War** described in Homer's epic poem the *Iliad*. For a long time many people thought it was only a legend. In the 1870s the German businessman and archaeologist **Heinrich Schliemann** dug at Hisarlik, near the Dardanelles strait in today's Turkey, and found the remains of an ancient city. Archaeologists later found that the site has **nine major layers** of cities built one on top of another, from the Early Bronze Age up to Byzantine times. UNESCO listed the Archaeological Site of Troy as a World Heritage Site in 1998.
+
+   **Why the other options are wrong**
+
+   - (ক) Italy: home of ancient Rome and Pompeii, not Troy.
+   - (খ) Greece: the Greeks (Achaeans) attacked Troy in the story, but Troy itself was across the Aegean Sea in Anatolia, today's Turkey.
+   - (ঘ) France: has no link to the site of Troy.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Location | Hisarlik, Çanakkale Province, Turkey |
+   | Epic | Homer's *Iliad* (Trojan War) |
+   | Famous story | the Trojan Horse |
+   | Main early excavator | Heinrich Schliemann (1870s) |
+   | UNESCO World Heritage | 1998 |
+   | Layers | nine main city layers |
+
+   </details>
+
+16. **WIPO-এর সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) রোম  
+   খ) জেনেভা  
+   গ) নিউইয়র্ক  
+   ঘ) প্যারিস
+
+   answer: খ — জেনেভা  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Geneva.** The World Intellectual Property Organization (WIPO) has its headquarters in Geneva, Switzerland.
+
+   **Why this is right**
+
+   *Intellectual property* means creations of the mind, such as inventions (patents), brand names and logos (trademarks), and books, music and software (copyright). **WIPO** is the UN body that promotes the protection of intellectual property around the world. It was created by the WIPO Convention, signed in Stockholm in 1967, which came into force in 1970. In 1974 WIPO became a **specialized agency** of the United Nations. Its headquarters is in **Geneva**.
+
+   **Why the other options are wrong**
+
+   - (ক) Rome: home of UN food agencies such as FAO and WFP.
+   - (গ) New York: home of the UN Headquarters, UNICEF and UNDP.
+   - (ঘ) Paris: home of UNESCO.
+
+   **Remember for the exam**
+
+   | Organisation | Headquarters |
+   |---|---|
+   | WIPO | Geneva |
+   | WHO | Geneva |
+   | WTO | Geneva |
+   | ILO | Geneva |
+   | UNHCR | Geneva |
+   | FAO, WFP, IFAD | Rome |
+   | UNESCO | Paris |
+   | UN Headquarters, UNICEF, UNDP | New York |
+
+   - WIPO Convention: signed 1967 (Stockholm), in force 1970.
+   - UN specialized agency since 1974.
+   - World Intellectual Property Day: 26 April.
+
+   </details>
+
+17. **নিচের কোন মুসলিম দেশ NATO-এর সদস্য?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) সৌদি আরব  
+   খ) মালয়েশিয়া  
+   গ) পাকিস্তান  
+   ঘ) তুরস্ক
+
+   answer: ঘ — তুরস্ক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Turkey.** Turkey (Türkiye) joined NATO on 18 February 1952, together with Greece. Among the options, it is the only NATO member.
+
+   **Why this is right**
+
+   *NATO* (North Atlantic Treaty Organization) is a military alliance of countries from North America and Europe. Its members promise to defend each other if any one of them is attacked. NATO was founded in 1949. In its first enlargement, in 1952, **Greece and Turkey** joined. For a long time Turkey was the only Muslim-majority country in NATO; Albania, which also has a Muslim-majority population, joined later, in 2009.
+
+   **Why the other options are wrong**
+
+   - (ক) Saudi Arabia: not a NATO member; it is a member of the Gulf Cooperation Council (GCC) and the OIC.
+   - (খ) Malaysia: not a NATO member; it is in ASEAN.
+   - (গ) Pakistan: not a NATO member. The USA has named it a "major non-NATO ally", which is not membership.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Founded | 4 April 1949 (North Atlantic / Washington Treaty) |
+   | Headquarters | Brussels, Belgium |
+   | Founding members | 12 |
+   | Turkey and Greece joined | 18 February 1952 |
+   | Albania joined | 2009 |
+   | Newest members | Finland (2023), Sweden (2024) |
+   | Members after Sweden joined | 32 |
+   | Article 5 | an attack on one member is an attack on all |
+
+   </details>
+
+18. **কোন দেশ থেকে “আরব বসন্ত”-এর সূচনা হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) মিশর  
+   খ) তিউনিসিয়া  
+   গ) লিবিয়া  
+   ঘ) সিরিয়া
+
+   answer: খ — তিউনিসিয়া  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Tunisia.** The Arab Spring began in Tunisia after a street vendor, Mohamed Bouazizi, set himself on fire in the town of Sidi Bouzid on 17 December 2010.
+
+   **Why this is right**
+
+   The *Arab Spring* was a wave of protests and uprisings that spread across the Arab world in 2010–2011. People demanded jobs, dignity and an end to corrupt, long-ruling governments. It started in **Tunisia**: on 17 December 2010 police took away the goods of a young fruit seller, Mohamed Bouazizi. In protest he set himself on fire outside a government office in Sidi Bouzid. His act set off nationwide protests, and on 14 January 2011 President Zine el-Abidine Ben Ali fled the country. Western media called this the **Jasmine Revolution**, after Tunisia's national flower. The success in Tunisia inspired similar protests in Egypt, Libya, Yemen, Syria and Bahrain.
+
+   **Why the other options are wrong**
+
+   - (ক) Egypt: protests began there in January 2011, after Tunisia, and led to President Hosni Mubarak's resignation in February 2011.
+   - (গ) Libya: the uprising against Muammar Gaddafi started in February 2011.
+   - (ঘ) Syria: protests started in March 2011 and turned into a long civil war.
+
+   **Remember for the exam**
+
+   | Country | Outcome |
+   |---|---|
+   | Tunisia | Ben Ali fled (14 January 2011); called the Jasmine Revolution |
+   | Egypt | Hosni Mubarak resigned (February 2011) |
+   | Libya | Muammar Gaddafi overthrown and killed (2011) |
+   | Yemen | Ali Abdullah Saleh handed over power |
+   | Syria | Civil war began (2011) |
+
+   - Spark: Mohamed Bouazizi, Sidi Bouzid, 17 December 2010.
+
+   </details>
+
+19. **Which global currency is gaining traction in cross-border trade settlements as part of de-dollarization efforts?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Russian Ruble  
+   B) Chinese Yuan (Renminbi)  
+   C) Japanese Yen  
+   D) Swiss Franc
+
+   answer: B — Chinese Yuan (Renminbi)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Chinese Yuan (Renminbi).** As some countries try to depend less on the US dollar (*de-dollarization*), the Chinese yuan is the currency whose use in settling cross-border trade has grown the most.
+
+   **Why this is right**
+
+   *De-dollarization* means countries reducing their use of the US dollar in trade, reserves and loans. The *renminbi* (RMB) is the official name of China's currency, and the *yuan* is its unit. China has pushed to "internationalize" the RMB: it set up offshore clearing banks, currency swap lines with other central banks, and its own cross-border payment system (CIPS). Countries trading heavily with China, such as Russia after the 2022 sanctions, have settled more trade in yuan. China's central bank and research by the IMF and the Reserve Bank of Australia (2026) show the yuan's share in settling China's cross-border goods trade has kept rising. Its share of total global payments is still small compared with the dollar, but it is the currency gaining the most traction in this context.
+
+   **Why the other options are wrong**
+
+   - A) Russian Ruble: Russia itself has moved trade to yuan; the ruble is not widely accepted outside Russia's own trade.
+   - C) Japanese Yen: a major reserve currency, but it is not the focus of de-dollarization efforts.
+   - D) Swiss Franc: a "safe-haven" currency for investors, not a trade-settlement alternative pushed by countries.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | China's currency | Renminbi (RMB); unit = yuan (CNY) |
+   | IMF SDR basket | US dollar, euro, Chinese yuan, Japanese yen, British pound |
+   | Yuan joined SDR basket | 2016 |
+   | China's payment system | CIPS (Cross-Border Interbank Payment System) |
+   | Global messaging network | SWIFT (based in Belgium) |
+   | Still the top world currency | US dollar |
+
+   </details>
+
+20. **Which organization formulated the European Green Deal?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) United Nations  
+   B) European Union / European Commission  
+   C) NATO  
+   D) World Bank
+
+   answer: B — European Union / European Commission  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) European Union / European Commission.** The European Green Deal was presented by the European Commission, the executive body of the European Union, on 11 December 2019.
+
+   **Why this is right**
+
+   The **European Green Deal** is the EU's long-term plan to make Europe the **first climate-neutral continent by 2050**. *Climate neutral* (or "net zero") means that the greenhouse gases a region emits are balanced by the gases it removes from the air. The *European Commission* is the EU body that proposes new laws and policies. Under President Ursula von der Leyen, the Commission presented the Green Deal on 11 December 2019. It covers energy, transport, farming, industry and biodiversity, and includes a European Climate Law that makes the 2050 target legally binding.
+
+   **Why the other options are wrong**
+
+   - A) United Nations: runs global climate talks (UNFCCC, COP meetings), but did not write the European Green Deal.
+   - C) NATO: a military alliance, not a climate policy body.
+   - D) World Bank: lends money for development and climate projects, but has no EU policy role.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Policy | European Green Deal |
+   | Made by | European Commission (EU) |
+   | Presented | 11 December 2019 |
+   | Main goal | climate neutrality by 2050 |
+   | 2030 step ("Fit for 55") | cut net emissions at least 55% from 1990 levels |
+   | Legal backing | European Climate Law |
+   | Commission President then | Ursula von der Leyen |
+
+   </details>
+
+21. **The Treaty of Westphalia (1648) is often considered foundational to modern international relations. Which principle is most associated with it?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Collective security  
+   B) Balance of power  
+   C) Sovereignty of states  
+   D) Colonial expansion
+
+   answer: C — Sovereignty of states  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Sovereignty of states.** The Peace of Westphalia (1648) is linked with the idea that each state has full authority over its own territory and that other states should not interfere in its internal affairs. This idea is called *Westphalian sovereignty*.
+
+   **Why this is right**
+
+   The *Peace of Westphalia* is the name for two peace treaties signed in October 1648 in the cities of Osnabrück and Münster (in today's Germany). They ended the **Thirty Years' War** in the Holy Roman Empire and the **Eighty Years' War** between Spain and the Dutch Republic. The treaties recognised the territorial sovereignty of the states of the empire. *Sovereignty* means the supreme power of a state to govern itself, without outside control. Scholars of international relations treat this as the start of the modern system of equal, independent states that do not meddle in each other's domestic affairs. (Some historians say this view was built up later, but the standard textbook answer is still sovereignty.)
+
+   **Why the other options are wrong**
+
+   - A) Collective security: the idea that all states act together against an aggressor. It belongs to the League of Nations (1920) and the United Nations.
+   - B) Balance of power: important in European politics, especially after the Congress of Vienna (1815), but not the main principle tied to Westphalia.
+   - D) Colonial expansion: linked to events like the Berlin Conference (1884–85), not to Westphalia.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Year | 1648 |
+   | Cities | Osnabrück and Münster |
+   | Wars ended | Thirty Years' War; Eighty Years' War |
+   | Key principle | state sovereignty and non-interference |
+   | Term used today | Westphalian sovereignty / Westphalian system |
+
+   </details>
+
+22. **Which one of the following policies was formulated by the European Union?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) The New Deal  
+   (b) The Belt and Road Initia  
+   (c) The Marshall Plan  
+   (d) The Green Deal
+
+   answer: d — The Green Deal  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) The Green Deal.** The European Green Deal is the European Union's policy plan, presented by the European Commission in December 2019, to make Europe climate-neutral by 2050.
+
+   **Why this is right**
+
+   The **European Green Deal** is a package of EU policies on energy, transport, industry, farming and nature. Its goal is that by 2050 the EU emits no more greenhouse gases than it removes from the air (*climate neutrality* or *net zero*). It was presented by the **European Commission**, the EU's executive body, on 11 December 2019, and it is backed by the European Climate Law.
+
+   **Why the other options are wrong**
+
+   - (a) The New Deal: a set of US programmes by President Franklin D. Roosevelt in the 1930s to fight the Great Depression.
+   - (b) The Belt and Road Initiative: China's global infrastructure and trade plan, launched by President Xi Jinping in 2013.
+   - (c) The Marshall Plan: US aid to rebuild Western Europe after World War II (from 1948). It helped Europe but was an American policy.
+
+   **Remember for the exam**
+
+   | Policy | Made by | Purpose |
+   |---|---|---|
+   | European Green Deal (2019) | European Union | climate neutrality by 2050 |
+   | New Deal (1930s) | USA (F. D. Roosevelt) | recovery from the Great Depression |
+   | Marshall Plan (1948) | USA | rebuilding Europe after WWII |
+   | Belt and Road Initiative (2013) | China | global infrastructure and trade links |
+   | Fit for 55 | European Union | cut emissions by at least 55% by 2030 (vs 1990) |
+
+   </details>
+
+23. **Which of the following is a Japanese multinational conglomerate investment company?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Samsung  
+   (b) Alibaba  
+   (c) Oracle  
+   (d) SoftBank
+
+   answer: d — SoftBank  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) SoftBank.** SoftBank Group Corp. is a Japanese multinational holding company based in Tokyo, best known for investing in technology companies around the world.
+
+   **Why this is right**
+
+   A *conglomerate* is a company that owns many businesses in different fields. An *investment holding company* earns mainly by owning shares in other companies. **SoftBank Group** was founded in 1981 by **Masayoshi Son** and is listed on the Tokyo Stock Exchange. It calls itself a strategic investment holding company. Its main parts include the **SoftBank Vision Fund** (a huge technology investment fund started in 2017), the Japanese telecom company SoftBank Corp., and a majority stake in the British chip designer **Arm**.
+
+   **Why the other options are wrong**
+
+   - (a) Samsung: a South Korean conglomerate (a *chaebol*), famous for electronics.
+   - (b) Alibaba: a Chinese e-commerce and technology company.
+   - (c) Oracle: an American software and database company.
+
+   **Remember for the exam**
+
+   | Company | Country | Known for |
+   |---|---|---|
+   | SoftBank | Japan | investment holding, Vision Fund, owns most of Arm |
+   | Samsung | South Korea | electronics, smartphones |
+   | Alibaba | China | e-commerce |
+   | Oracle | USA | databases and software |
+   | Sony, Toyota | Japan | electronics; cars |
+
+   - SoftBank founder: Masayoshi Son (1981).
+
+   </details>
+
+24. **Which country has no official capital city?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Tuvalu  
+   (b) The Marshall Island  
+   (c) Monaco  
+   (d) Nauru
+
+   answer: d — Nauru  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Nauru.** Nauru has no official capital city. Its Parliament and most government offices are in Yaren District, which is treated as the *de facto* (in practice) capital.
+
+   **Why this is right**
+
+   **Nauru** is a very small island country in the Pacific Ocean, in the region called Micronesia. It has no real cities, only districts. The country never formally named a capital by law. Because the Parliament House and most government offices are in **Yaren District**, people and reference books call Yaren the de facto capital, but it is not the official one.
+
+   **Why the other options are wrong**
+
+   - (a) Tuvalu: its capital is Funafuti.
+   - (b) The Marshall Islands: its capital is Majuro.
+   - (c) Monaco: a *city-state*, meaning the country is a single city. Its capital is Monaco itself.
+
+   **Remember for the exam**
+
+   | Country | Capital |
+   |---|---|
+   | Nauru | none official (Yaren is de facto) |
+   | Tuvalu | Funafuti |
+   | Marshall Islands | Majuro |
+   | Monaco | Monaco (city-state) |
+   | Vatican City | Vatican City (city-state) |
+   | Singapore | Singapore (city-state) |
+
+   - Smallest countries by area: Vatican City, then Monaco, then Nauru.
+
+   </details>
+
+25. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) উইনস্টন চার্চিল  
+    খ) হ্যারল্ড ম্যাকমিলান  
+    গ) অ্যান্ডি ইডেন  
+    ঘ) মার্গারেট থ্যাচার
+
+   answer: ক — উইনস্টন চার্চিল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Winston Churchill.** Winston Churchill was the Prime Minister of the United Kingdom for most of World War II, from 10 May 1940 to 26 July 1945.
+
+   **Why this is right**
+
+   When World War II started in September 1939, **Neville Chamberlain** was the British Prime Minister. After a failed British campaign in Norway, he lost the support of Parliament and resigned on 10 May 1940 — the same day Germany invaded Belgium and the Netherlands. King George VI then asked **Winston Churchill** to form a government. Churchill led a wartime coalition and became famous for his speeches that kept up British morale. He stayed Prime Minister until July 1945, when his party lost the general election to Clement Attlee's Labour Party. So the person who led Britain through almost all of the war was Churchill. (Strictly, Chamberlain was PM for the first eight months, but he is not an option.)
+
+   **Why the other options are wrong**
+
+   - (খ) Harold Macmillan: Prime Minister from 1957 to 1963, long after the war.
+   - (গ) Anthony Eden (the option misspells his first name): he was Foreign Secretary during the war, but became Prime Minister only in 1955–1957.
+   - (ঘ) Margaret Thatcher: Prime Minister from 1979 to 1990, the first woman to hold the office.
+
+   **Remember for the exam**
+
+   | British PM | Term | Note |
+   |---|---|---|
+   | Neville Chamberlain | 1937–1940 | PM when WWII began |
+   | Winston Churchill | 1940–1945, 1951–1955 | wartime leader |
+   | Clement Attlee | 1945–1951 | won the 1945 election |
+   | Anthony Eden | 1955–1957 | Suez Crisis |
+   | Harold Macmillan | 1957–1963 | |
+   | Margaret Thatcher | 1979–1990 | first woman PM |
+
+   - Churchill won the Nobel Prize in Literature (1953).
+
+   </details>
+
+26. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) আইসল্যান্ড  
+    খ) ভারত  
+    গ) নেপাল  
+    ঘ) বাংলাদেশ
+
+   answer: ঘ — বাংলাদেশ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Bangladesh.** Bangladesh became the chair of BIMSTEC on 4 April 2025, at the end of the 6th BIMSTEC Summit in Bangkok, and holds the chair for 2025–2027. So it was the chair at the time of this exam (October 2026).
+
+   BIMSTEC (Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation) is a regional group of seven countries around the Bay of Bengal. Its chair moves from one member to the next in **alphabetical order**. The outgoing chair hosts the summit and then hands over the chair. At the Bangkok summit, Thailand's Prime Minister Paetongtarn Shinawatra handed the chair to Bangladesh's Chief Adviser Professor Muhammad Yunus. The same summit adopted the *Bangkok Vision 2030*, BIMSTEC's first vision document.
+
+   **Why the other options are wrong:**
+   - (ক) Iceland — not even a member; it is in Europe, far from the Bay of Bengal.
+   - (খ) India and (গ) Nepal — both are members, but neither holds the chair now.
+
+   **Remember for the exam:**
+
+   | Fact | Detail |
+   |---|---|
+   | Founded | 6 June 1997, Bangkok Declaration |
+   | Members (7) | Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand |
+   | Secretariat | Dhaka, Bangladesh |
+   | 6th Summit | 4 April 2025, Bangkok (host: Thailand) |
+   | Current chair | Bangladesh (2025–2027) |
+   | Chair rotation | Alphabetical order |
+
+   </details>
+
+27. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) শিশু  
+    খ) উপজাতি  
+    গ) আদিবাসী  
+    ঘ) নারী
+
+   answer: ঘ — নারী  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Women.** CEDAW is the UN treaty on the rights of women. Its full name is the *Convention on the Elimination of All Forms of Discrimination Against Women*.
+
+   A *convention* is a written agreement between countries that becomes binding law for the countries that accept it. CEDAW asks member countries to remove every kind of unfair treatment (discrimination) against women — in politics, education, work, health, marriage and family life. Because it lists so many rights in one place, it is often called the **"international bill of rights for women"**. A UN body called the **CEDAW Committee** checks how well each country follows it.
+
+   **Why the other options are wrong:**
+   - (ক) Children — child rights are covered by a different treaty, the Convention on the Rights of the Child (CRC, 1989).
+   - (খ) Tribes and (গ) Indigenous people — CEDAW is not about them; indigenous rights are covered by separate UN documents.
+
+   **Remember for the exam:**
+
+   | Fact | Detail |
+   |---|---|
+   | Adopted by UN General Assembly | 18 December 1979 |
+   | Came into force | 3 September 1981 |
+   | Nickname | International bill of rights for women |
+   | Monitoring body | CEDAW Committee |
+   | Child-rights treaty | CRC, 1989 |
+
+   </details>
+
+28. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) টুভালু  
+    খ) হাইতি  
+    গ) ভ্যাটিকান সিটি  
+    ঘ) নাউরু
+
+   answer: ঘ — নাউরু  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Nauru.** Among the four options, Nauru (about 21 km²) is the smallest UN member by area. The single smallest UN member overall is **Monaco** (about 2 km²), but Monaco is not in the options.
+
+   Area means the land size of a country. The very smallest countries of the world are tiny islands or city-states. A *city-state* is a country made of just one city. Vatican City is the smallest country in the world (about 0.44 km²), but it is **not a full UN member** — it is only a *permanent observer*, which means it can attend and speak but cannot vote. So among real UN members the order is Monaco, then Nauru, then Tuvalu.
+
+   **Why the other options are wrong:**
+   - (ক) Tuvalu — about 26 km², a little larger than Nauru.
+   - (খ) Haiti — a mid-sized Caribbean country, far larger.
+   - (গ) Vatican City — smallest country in the world, but not a UN member state.
+
+   **Remember for the exam:**
+
+   | Rank (UN members by area) | Country | Area | Joined UN |
+   |---|---|---|---|
+   | 1 | Monaco | ~2 km² | 1993 |
+   | 2 | Nauru | ~21 km² | 1999 |
+   | 3 | Tuvalu | ~26 km² | 2000 |
+   | Not a member (observer) | Vatican City | ~0.44 km² | — |
+
+   </details>
+
+29. **Persona-non-grata-এর অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) সম্মানিত ব্যক্তি  
+    খ) রাষ্ট্রদূতের পদমর্যাদাহীন ব্যক্তি  
+    গ) অগ্রহণযোগ্য ব্যক্তি  
+    ঘ) মন্ত্রী পর্যায়ের ব্যক্তি
+
+   answer: গ — অগ্রহণযোগ্য ব্যক্তি  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) An unacceptable person.** *Persona non grata* is a Latin phrase that literally means "a person not welcome".
+
+   In diplomacy, a country can declare a foreign diplomat persona non grata. This means the host country no longer accepts that person. The diplomat's home country must then call the person back, or the host country may stop treating them as a diplomat. The rule comes from **Article 9 of the Vienna Convention on Diplomatic Relations (1961)**. The host country can do this **at any time** and **does not have to give a reason**. It is a strong signal of protest, often used in spying cases or diplomatic quarrels.
+
+   **Why the other options are wrong:**
+   - (ক) Respected person — the opposite meaning.
+   - (খ) Person without ambassador rank — not what the phrase means.
+   - (ঘ) Minister-level person — not what the phrase means.
+
+   **Remember for the exam:**
+   - *Persona non grata* = unwelcome person (plural: *personae non gratae*).
+   - *Persona grata* = an acceptable, welcome person.
+   - Legal basis: Article 9, Vienna Convention on Diplomatic Relations, 1961.
+   - No reason has to be given by the host state.
+
+   </details>
+
+30. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) জলবায়ু পরিবর্তন  
+    খ) পারমাণবিক অস্ত্র নিয়োগ  
+    গ) মরুকরণ রোধ  
+    ঘ) আন্তর্জাতিক নদীসমূহের পানির হিস্যা বণ্টন
+
+   answer: ক — জলবায়ু পরিবর্তন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Climate change.** The Kyoto Protocol is an international treaty that made rich, industrialised countries cut their greenhouse gas emissions to fight climate change.
+
+   *Greenhouse gases* (such as carbon dioxide and methane) trap heat in the air and warm the Earth. The Kyoto Protocol was adopted in **Kyoto, Japan, on 11 December 1997** and came into force on **16 February 2005**. It is an add-on to the 1992 **UNFCCC** (United Nations Framework Convention on Climate Change), the main UN climate treaty. Its first commitment period (the years in which countries had to meet targets) was 2008–2012. The **Doha Amendment** (2012) added a second period up to 2020. It was later followed by the **Paris Agreement** (2015).
+
+   **Why the other options are wrong:**
+   - (খ) Nuclear weapons — handled by treaties such as the NPT, not Kyoto.
+   - (গ) Stopping desertification — that is the UN Convention to Combat Desertification (UNCCD).
+   - (ঘ) Sharing water of international rivers — not the subject of Kyoto.
+
+   **Remember for the exam:**
+
+   | Agreement | Year | Topic |
+   |---|---|---|
+   | UNFCCC | 1992 | Parent climate treaty |
+   | Kyoto Protocol | 1997 (in force 2005) | Binding emission cuts for rich countries |
+   | Doha Amendment | 2012 | Second period to 2020 |
+   | Paris Agreement | 2015 | Climate change, all countries |
+   | Montreal Protocol | 1987 | Ozone layer |
+
+   </details>
+
+31. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) কানাডা  
+    খ) ফ্রান্স  
+    গ) পোল্যান্ড  
+    ঘ) জার্মানি
+
+   answer: ঘ — জার্মানি  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Germany.** In Germany the head of government is called the **Chancellor** (German: *Bundeskanzler*).
+
+   Many countries have two top posts. The *head of state* is the symbolic leader of the country, and the *head of government* runs the government day to day. In Germany the head of state is the **Federal President**, while real executive power lies with the **Chancellor**, who is elected by the parliament (the Bundestag). At the time of this exam (October 2026) the Chancellor was **Friedrich Merz**, who took office on 6 May 2025 after Olaf Scholz. Austria also uses the title Chancellor for its head of government.
+
+   **Why the other options are wrong:**
+   - (ক) Canada — head of government is the Prime Minister.
+   - (খ) France — the President is the most powerful post; the head of government is the Prime Minister.
+   - (গ) Poland — head of government is the Prime Minister.
+
+   **Remember for the exam:**
+
+   | Country | Head of government title |
+   |---|---|
+   | Germany | Chancellor |
+   | Austria | Chancellor |
+   | United Kingdom | Prime Minister |
+   | USA | President (also head of state) |
+   | France | Prime Minister (President is head of state) |
+
+   - Germany's Chancellor: Friedrich Merz (since 6 May 2025); before him Olaf Scholz (2021–2025).
+
+   </details>
+
+32. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) তুরস্ক  
+    খ) মেক্সিকো  
+    গ) সিউল  
+    ঘ) বার্লিন
+
+   answer: ক — তুরস্ক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Turkey (Türkiye).** COP31, the 2026 UN climate change conference, was held in **Antalya, Türkiye**, on 9–20 November 2026.
+
+   *COP* stands for **Conference of the Parties**. It is the yearly meeting of all countries that have joined the UN climate treaty (UNFCCC). Both Türkiye and Australia wanted to host COP31. At COP30 in Belém, Brazil, they made a deal: **Türkiye hosts and holds the COP presidency**, while **Australia leads the negotiations** as "President of Negotiations". The talks centred on a proposed "Antalya Pact", and countries were sharply divided over fossil fuels and climate money.
+
+   **Why the other options are wrong:**
+   - (খ) Mexico — did not host COP31.
+   - (গ) Seoul — a city in South Korea, not the host.
+   - (ঘ) Berlin — a city in Germany; the UNFCCC secretariat is in Bonn, not Berlin, and Berlin did not host COP31.
+
+   **Remember for the exam:**
+
+   | COP | Year | Host |
+   |---|---|---|
+   | COP28 | 2023 | Dubai, UAE |
+   | COP29 | 2024 | Baku, Azerbaijan |
+   | COP30 | 2025 | Belém, Brazil |
+   | COP31 | 2026 | Antalya, Türkiye (Australia leads negotiations) |
+
+   </details>
+
+33. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) রাশিয়া  
+    খ) সৌদি আরব  
+    গ) মরক্কো  
+    ঘ) স্পেন
+
+   answer: খ — সৌদি আরব  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Saudi Arabia.** FIFA named Saudi Arabia as the sole host of the 2034 men's World Cup on 11 December 2024.
+
+   The decision was taken at an online *Extraordinary FIFA Congress* (a special meeting of all FIFA member associations). Saudi Arabia was the only bidder, so it was chosen by *acclamation* — approval by general agreement instead of a formal count of votes. It will be the first time a single country hosts the enlarged 48-team tournament. At the same meeting FIFA confirmed the 2030 hosts.
+
+   **Why the other options are wrong:**
+   - (ক) Russia — hosted the 2018 World Cup, not 2034.
+   - (গ) Morocco and (ঘ) Spain — they are co-hosts of the **2030** World Cup (with Portugal), not 2034.
+
+   **Remember for the exam:**
+
+   | World Cup | Host(s) |
+   |---|---|
+   | 2018 | Russia |
+   | 2022 | Qatar |
+   | 2026 | USA, Canada, Mexico (first 48-team edition) |
+   | 2030 | Spain, Portugal, Morocco |
+   | 2034 | Saudi Arabia |
+
+   </details>
+
+34. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) নিউইয়র্ক  
+    খ) লন্ডন  
+    গ) জেনেভা  
+    ঘ) প্যারিস
+
+   answer: ক — নিউইয়র্ক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) New York.** UNICEF's headquarters is in New York City, USA.
+
+   UNICEF is the UN agency that works for children — their health, food, education and protection. It was created on **11 December 1946** as the *United Nations International Children's Emergency Fund*, to help children after the Second World War. Its name was later shortened to the *United Nations Children's Fund*, but the old short form "UNICEF" was kept. It won the **Nobel Peace Prize in 1965**.
+
+   **Why the other options are wrong:**
+   - (খ) London — not UNICEF's headquarters.
+   - (গ) Geneva — hosts many UN bodies (WHO, UNHCR), but not UNICEF.
+   - (ঘ) Paris — headquarters of UNESCO, not UNICEF.
+
+   **Remember for the exam:**
+
+   | Agency | Headquarters |
+   |---|---|
+   | UNICEF | New York |
+   | UNDP | New York |
+   | UNESCO | Paris |
+   | WHO | Geneva |
+   | FAO | Rome |
+
+   - UNICEF founded: 11 December 1946; Nobel Peace Prize: 1965.
+
+   </details>
+
+35. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) টরন্টো, কানাডা  
+    খ) আমস্টারডাম, নেদারল্যান্ড  
+    গ) লন্ডন, যুক্তরাজ্য  
+    ঘ) নিউইয়র্ক, যুক্তরাষ্ট্র
+
+   answer: ঘ — নিউইয়র্ক, যুক্তরাষ্ট্র  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) New York, USA.** UNDP has its headquarters in New York City, inside the UN headquarters area.
+
+   UNDP (United Nations Development Programme) is the UN's main agency for development. It helps poorer countries reduce poverty, build better governments and respond to crises. It was created in **1965** by joining two older UN programmes. Every year it publishes the **Human Development Report**, which ranks countries by the **Human Development Index (HDI)** — a score based on health, education and income.
+
+   **Why the other options are wrong:**
+   - (ক) Toronto, Canada — no UN agency headquarters of this kind; Canada's Montreal hosts ICAO.
+   - (খ) Amsterdam, Netherlands — the Netherlands' UN-related bodies (like the International Court of Justice) are in The Hague, not Amsterdam.
+   - (গ) London, UK — hosts the IMO, not UNDP.
+
+   **Remember for the exam:**
+   - UNDP: founded 1965, HQ New York, publishes the Human Development Report and HDI.
+   - Other New York–based UN bodies: UN Secretariat, UNICEF, UN Women, UNFPA.
+   - International Court of Justice: The Hague, Netherlands.
+
+   </details>
+
+36. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) ২৬ জুন ১৯৪৫  
+    খ) ২৪ অক্টোবর ১৯৪৫  
+    গ) ১০ ডিসেম্বর ১৯৪৫  
+    ঘ) ২০ জানুয়ারি ১৯৪৬
+
+   answer: খ — ২৪ অক্টোবর ১৯৪৫  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 24 October 1945.** The UN Charter came into force on 24 October 1945, and that day is celebrated every year as **United Nations Day**.
+
+   The *UN Charter* is the founding treaty of the United Nations — like a constitution for the organisation. It was drafted at the **San Francisco Conference** (April–June 1945) and **signed on 26 June 1945**. But signing alone does not make a treaty active. It came into force only after enough countries, including the five big powers, had *ratified* it (formally approved it at home). That happened on 24 October 1945, so the UN officially began on that day.
+
+   **Why the other options are wrong:**
+   - (ক) 26 June 1945 — the day the Charter was **signed**, not the day it came into force.
+   - (গ) 10 December 1945 — no link; 10 December is Human Rights Day (from 1948).
+   - (ঘ) 20 January 1946 — no link to the Charter's start.
+
+   **Remember for the exam:**
+
+   | Fact | Detail |
+   |---|---|
+   | Signed | 26 June 1945, San Francisco |
+   | In force / UN founded | 24 October 1945 |
+   | Original members | 51 |
+   | Structure | Preamble + 19 chapters + 111 articles |
+   | UN Day | 24 October |
+
+   </details>
+
+37. **The President of the 81st Session of the United Nations General Assembly was from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) South Africa  
+   (b) Portugal  
+   (c) South Korea  
+   (d) Bangladesh
+
+   answer: d — Bangladesh  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Bangladesh.** Khalilur Rahman, Bangladesh's Foreign Minister, was elected President of the 81st session of the UN General Assembly on 2 June 2026.
+
+   The **UN General Assembly (UNGA)** is the main meeting of all 193 UN members. Its President serves for one year, and the post **rotates among five regional groups**. The 81st session's turn belonged to the **Asia-Pacific Group**, not the African Group. Two Asia-Pacific candidates stood: Khalilur Rahman of Bangladesh and Andreas Kakouris of Cyprus. In a secret ballot, Rahman won with 99 votes out of 190 ballots. He took office when the session opened on **8 September 2026**, about a month before this exam.
+
+   **Why the other options are wrong:**
+   - (a) South Africa — the African Group's turn was the 79th session (Philemon Yang of Cameroon), and South Africa was not a candidate.
+   - (b) Portugal — Western group; its turn was the 80th session (Annalena Baerbock of Germany).
+   - (c) South Korea — Asia-Pacific, but not a candidate this time.
+
+   **Remember for the exam:**
+
+   | UNGA session | President | Country | Regional group |
+   |---|---|---|---|
+   | 79th (2024–25) | Philemon Yang | Cameroon | African |
+   | 80th (2025–26) | Annalena Baerbock | Germany | Western European and Others |
+   | 81st (2026–27) | Khalilur Rahman | Bangladesh | Asia-Pacific |
+
+   - Earlier Bangladeshi UNGA President: Humayun Rasheed Choudhury, 41st session (1986).
+
+   </details>
+
+38. **The Republic গ্রন্থটি কার লেখা?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Aristotle  
+   খ. Plato  
+   গ. Socrates  
+   ঘ. Homer
+
+   answer: খ — Plato  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Plato.** *The Republic* was written by the ancient Greek philosopher Plato, around 375 BC.
+
+   The book is a *Socratic dialogue* — a conversation in which Plato's teacher **Socrates** is the main speaker. It asks one big question: **what is justice?** To answer it, Plato describes an *ideal state* (he calls it Kallipolis) ruled by **philosopher-kings** — wise rulers trained in philosophy. The book also contains the famous **Allegory of the Cave**, a story about people who mistake shadows for reality.
+
+   **Why the other options are wrong:**
+   - (ক) Aristotle — Plato's student; his main political book is *Politics*.
+   - (গ) Socrates — wrote nothing himself; he appears as a speaker in Plato's books.
+   - (ঘ) Homer — epic poet who wrote the *Iliad* and the *Odyssey*.
+
+   **Remember for the exam:**
+
+   | Thinker | Famous work |
+   |---|---|
+   | Plato | *The Republic* |
+   | Aristotle | *Politics* (called the "father of political science") |
+   | Homer | *Iliad*, *Odyssey* |
+   | Machiavelli | *The Prince* |
+
+   - Teacher–student chain: Socrates → Plato → Aristotle.
+
+   </details>
+
+39. **The Last Supper চিত্রকর্মটির শিল্পী কে?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Pablo Picasso  
+   খ. Michelangelo  
+   গ. Leonardo da Vinci  
+   ঘ. Vincent van Gogh
+
+   answer: গ — Leonardo da Vinci  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Leonardo da Vinci.** *The Last Supper* was painted by the Italian Renaissance artist Leonardo da Vinci, around 1495–1498.
+
+   The painting shows Jesus at his last meal with his twelve apostles, at the moment he says one of them will betray him. It is a huge **mural** (a painting made directly on a wall) in the dining hall of the **Convent of Santa Maria delle Grazie in Milan, Italy**. It was ordered by **Ludovico Sforza**, the Duke of Milan. Leonardo did not use the normal *fresco* method (painting on wet plaster). He used tempera on a dry wall, so the paint began to flake off soon after.
+
+   **Why the other options are wrong:**
+   - (ক) Pablo Picasso — 20th-century Spanish painter, known for *Guernica*.
+   - (খ) Michelangelo — painted the Sistine Chapel ceiling and carved *David*.
+   - (ঘ) Vincent van Gogh — Dutch painter of *The Starry Night*.
+
+   **Remember for the exam:**
+
+   | Artwork | Artist |
+   |---|---|
+   | *The Last Supper*, *Mona Lisa* | Leonardo da Vinci |
+   | Sistine Chapel ceiling, *David* | Michelangelo |
+   | *Guernica* | Pablo Picasso |
+   | *The Starry Night*, *Sunflowers* | Vincent van Gogh |
+
+   </details>
+
+40. **What is the capital city of Australia?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Sydney  
+   (b) Melbourne  
+   (c) Canberra  
+   (d) Perth
+
+   answer: c — Canberra  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Canberra.** Canberra is the capital city of Australia.
+
+   Canberra is a **planned city**, built on purpose to be the capital. In the early 1900s Sydney and Melbourne, the two biggest cities, both wanted to be the capital. As a compromise, a new city was built between them. Canberra was founded and named in **1913**, designed by the American architects **Walter Burley Griffin and Marion Mahony Griffin**. Melbourne served as the temporary seat of government until the Parliament moved to Canberra in **1927**. Canberra lies in the **Australian Capital Territory (ACT)**.
+
+   **Why the other options are wrong:**
+   - (a) Sydney — Australia's best-known city, but not the capital.
+   - (b) Melbourne — was only the temporary seat of government (until 1927).
+   - (d) Perth — capital of the state of Western Australia, not of the country.
+
+   **Remember for the exam:**
+   - Planned capitals like Canberra: Brasília (Brazil), Abuja (Nigeria), Islamabad (Pakistan), Naypyidaw (Myanmar).
+   - Australia's currency: Australian dollar.
+   - Canberra's territory: Australian Capital Territory (ACT).
+
+   </details>
+
+41. **Where is the headquarters of SAARC (South Asian Association for Regional Cooperation) located?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Dhaka  
+   (b) New Delhi  
+   (c) Kathmandu  
+   (d) Colombo
+
+   answer: c — Kathmandu  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Kathmandu.** The SAARC Secretariat is in Kathmandu, the capital of Nepal.
+
+   SAARC (South Asian Association for Regional Cooperation) is a group of eight South Asian countries that work together on trade, culture and development. SAARC itself was founded at the first summit in **Dhaka on 8 December 1985**. The *Secretariat* — the permanent office that runs its daily work — was set up later, in **Kathmandu on 16 January 1987**. Its first Secretary-General was **Abul Ahsan** of Bangladesh. The idea of SAARC was first put forward by Bangladesh's President Ziaur Rahman.
+
+   **Why the other options are wrong:**
+   - (a) Dhaka — SAARC was founded here, but the Secretariat is not here (Dhaka hosts the BIMSTEC Secretariat).
+   - (b) New Delhi — not the SAARC headquarters.
+   - (d) Colombo — not the SAARC headquarters.
+
+   **Remember for the exam:**
+
+   | Fact | Detail |
+   |---|---|
+   | Founded | 8 December 1985, Dhaka |
+   | Secretariat | Kathmandu, Nepal (since 16 January 1987) |
+   | First Secretary-General | Abul Ahsan (Bangladesh) |
+   | Members (8) | Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka |
+   | Newest member | Afghanistan (2007) |
+
+   </details>
+
+42. **Where is the headquarters of the World Bank located?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) New York  
+   (b) Washington D.C.  
+   (c) Geneva  
+   (d) London
+
+   answer: b — Washington D.C.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Washington D.C.** The World Bank's headquarters is in Washington, D.C., USA.
+
+   The World Bank lends money and gives advice to developing countries for projects like roads, schools and power plants. It was created at the **Bretton Woods Conference in July 1944**, together with the **IMF** (International Monetary Fund). These two are called the *Bretton Woods twins*, and **both are headquartered in Washington, D.C.** The World Bank Group has five parts: IBRD, IDA, IFC, MIGA and ICSID.
+
+   **Why the other options are wrong:**
+   - (a) New York — headquarters of the United Nations, not the World Bank.
+   - (c) Geneva — hosts the WTO and WHO.
+   - (d) London — not the World Bank's headquarters.
+
+   **Remember for the exam:**
+
+   | Organisation | Headquarters |
+   |---|---|
+   | World Bank | Washington, D.C. |
+   | IMF | Washington, D.C. |
+   | United Nations | New York |
+   | WTO | Geneva |
+   | Asian Development Bank | Manila |
+
+   - World Bank Group's five institutions: IBRD (1944), IFC (1956), IDA (1960), ICSID (1965), MIGA (1988).
+
+   </details>
+
+43. **Which index is primarily used to measure the inflation rate in a country?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) GDP  
+   (b) CPI  
+   (c) FDI  
+   (d) HDI
+
+   answer: b — CPI  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) CPI.** Inflation is usually measured with the **Consumer Price Index (CPI)**.
+
+   *Inflation* means a general rise in prices over time, so the same money buys less. The CPI tracks the prices of a fixed **basket of goods and services** that ordinary households buy — food, rent, clothes, transport, medicine and so on. Each item gets a *weight* according to how much households spend on it. The index is set to **100 in a base year**. The **inflation rate** is the percentage change in the CPI, for example from one year to the next. In Bangladesh, the Bangladesh Bureau of Statistics (BBS) publishes the CPI and inflation figures.
+
+   **Why the other options are wrong:**
+   - (a) GDP — measures the total value of goods and services a country produces, not price change.
+   - (c) FDI — Foreign Direct Investment, money invested by foreigners in a country's businesses.
+   - (d) HDI — Human Development Index, measures health, education and income (published by UNDP).
+
+   **Remember for the exam:**
+   - Inflation rate = $\frac{CPI_{now} - CPI_{before}}{CPI_{before}} \times 100$
+   - Other price measures: Wholesale Price Index (WPI), Producer Price Index (PPI), GDP deflator.
+   - Opposite of inflation: *deflation* (prices falling).
+
+   </details>
+
+44. **Who won Nobel Peace prize in 2024?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) David Baker  
+   (b) John Jumper  
+   (c) Nihon Hidankyo  
+   (d) Gary Ruvkun
+
+   answer: c — Nihon Hidankyo  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Nihon Hidankyo.** The 2024 Nobel Peace Prize went to Nihon Hidankyo, a Japanese group of atomic-bomb survivors.
+
+   Nihon Hidankyo (Japan Confederation of A- and H-Bomb Sufferers Organizations) is a grassroots movement of **hibakusha** — the survivors of the 1945 atomic bombings of **Hiroshima and Nagasaki**. For decades its members have told their own stories to show the world the human cost of nuclear weapons. The Norwegian Nobel Committee honoured it for its **efforts to achieve a world free of nuclear weapons**. The prize was announced on 11 October 2024 and presented in Oslo on 10 December 2024.
+
+   **Why the other options are wrong:**
+   - (a) David Baker — won the 2024 Nobel Prize in **Chemistry** (protein design).
+   - (b) John Jumper — shared the 2024 **Chemistry** prize (protein structure prediction, AlphaFold) with Demis Hassabis.
+   - (d) Gary Ruvkun — won the 2024 Nobel Prize in **Medicine** with Victor Ambros (microRNA).
+
+   **Remember for the exam:**
+   - 2024 Peace: Nihon Hidankyo (Japan).
+   - 2023 Peace: Narges Mohammadi (Iran).
+   - The Peace Prize is awarded in **Oslo, Norway**; all other Nobel prizes are awarded in Stockholm, Sweden.
+   - Bangladesh's Nobel Peace laureates: Muhammad Yunus and Grameen Bank (2006).
+
+   </details>
+
+45. **Strasbourg belongs to which country?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) France  
+   (b) Germany  
+   (c) Canada  
+   (d) Russia
+
+   answer: a — France  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) France.** Strasbourg is a city in north-eastern France, in the Alsace area of the Grand Est region.
+
+   Strasbourg sits on the **Rhine river**, right on the border with Germany, which is why people sometimes guess Germany. Over history the city passed between France and Germany several times, but today it is French. It is one of the most important "European" cities, because it is the **official seat of the European Parliament** and the home of the **Council of Europe** and the **European Court of Human Rights**.
+
+   **Why the other options are wrong:**
+   - (b) Germany — Strasbourg is just across the Rhine from Germany, but it belongs to France.
+   - (c) Canada and (d) Russia — no link to Strasbourg.
+
+   **Remember for the exam:**
+
+   | City | Major European body |
+   |---|---|
+   | Strasbourg (France) | European Parliament (official seat), Council of Europe, European Court of Human Rights |
+   | Brussels (Belgium) | European Commission, NATO |
+   | Luxembourg | Court of Justice of the EU |
+   | Frankfurt (Germany) | European Central Bank |
+   | The Hague (Netherlands) | International Court of Justice |
+
+   </details>
+
+46. **When will Bangladesh exit from the LDC category?[ বাংলাদেশ কখন LDC ক্যাটাগরি থেকে বের হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+   (a) 2024  
+   (b) 2025  
+   (c) 2026  
+   (d) 2027
+
+   answer: c — 2026  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2026.** At the time of this exam (October 2024), Bangladesh was scheduled to leave the Least Developed Country (LDC) group on **24 November 2026**.
+
+   The **LDC** category is a UN list of the world's poorest and weakest economies. Countries on it get special help, such as duty-free market access and cheaper loans. A country *graduates* (leaves the list) when it meets the UN's thresholds on income, human assets and economic vulnerability. Bangladesh first met all three criteria in 2018 and again in 2021. Its graduation was first set for 2024, then moved to 2026 because of the COVID-19 pandemic. **Later update:** the new government asked for more time, and in 2026 the UN deferred Bangladesh's graduation by three years, to **24 November 2029**. So the answer is 2026 as of the exam date, but the current date is 2029.
+
+   **Why the other options are wrong:**
+   - (a) 2024 — the original target, later moved to 2026 because of COVID-19.
+   - (b) 2025 and (d) 2027 — never set as Bangladesh's graduation date.
+
+   **Remember for the exam:**
+   - Three LDC criteria: per-capita income (GNI), Human Assets Index (HAI), Economic Vulnerability Index (EVI).
+   - Bangladesh joined the LDC list in 1975.
+   - Graduation date: 2024 → 2026 (COVID) → 2029 (deferred in 2026).
+   - Body that reviews LDCs: UN Committee for Development Policy (CDP).
+
+   </details>
+
+47. **The documentary film based on the liberation war, ‘Rupali Shoikot’ was directed by— [ মুক্তিযুদ্ধভিত্তিক ডকুমেন্টারি ‘রুপালি সৈকত’ পরিচালনা করেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+   (a) Alamgir Kabir  
+   (b) Tanvir Mokammel  
+   (c) Zahir Raihan  
+   (d) Tareq Masood
+
+   answer: a — Alamgir Kabir  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Alamgir Kabir.** *Rupali Saikate* ("The Silver Beach", 1979) was written and directed by the Bangladeshi filmmaker Alamgir Kabir.
+
+   Alamgir Kabir was a freedom fighter, journalist and one of the most important directors of Bangladeshi cinema. He is known for serious films about society and the Liberation War, such as **Dhire Bohe Meghna** (1973). *Rupali Saikate* stars Bulbul Ahmed and Jayshree Kabir, and its story is set against the struggle for independence. Note that it is really a **feature film** (a story film with actors), not a documentary, so the question's wording is loose — but the director is still Alamgir Kabir.
+
+   **Why the other options are wrong:**
+   - (b) Tanvir Mokammel — a later director known for Liberation War documentaries and films such as *Nodir Naam Modhumoti*.
+   - (c) Zahir Raihan — made the famous 1971 documentary *Stop Genocide* and the film *Jibon Theke Neya*.
+   - (d) Tareque Masud — made the documentary *Muktir Gaan* and the film *Matir Moina*.
+
+   **Remember for the exam:**
+
+   | Work | Director |
+   |---|---|
+   | *Dhire Bohe Meghna*, *Rupali Saikate* | Alamgir Kabir |
+   | *Stop Genocide*, *Jibon Theke Neya* | Zahir Raihan |
+   | *Muktir Gaan*, *Matir Moina* | Tareque Masud |
+   | *Nodir Naam Modhumoti* | Tanvir Mokammel |
+
+   </details>
+
+48. **The highest densely populated country of the world is— [ বিশ্বের সবচেয়ে ঘনবসতি দেশ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+   (a) Bangladesh  
+   (b) China  
+   (c) Monaco  
+   (d) Indonesia
+
+   answer: c — Monaco  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Monaco.** Monaco is the most densely populated country in the world, with roughly 18,000–19,000 people per square kilometre.
+
+   *Population density* means how many people live in each square kilometre of land. Monaco is a tiny **city-state** (a country made of one city) on the Mediterranean coast next to France. Its area is only about **2 km²**, yet nearly 39,000 people live there, so the crowding is extreme. Among large countries (not city-states), **Bangladesh** is the most densely populated, which is why many students pick it — but in absolute terms Monaco is far ahead.
+
+   **Why the other options are wrong:**
+   - (a) Bangladesh — the most crowded large country, but its density is much lower than Monaco's.
+   - (b) China — huge population, but also a huge area, so its density is fairly low.
+   - (d) Indonesia — large population spread over many islands; density is much lower.
+
+   **Remember for the exam:**
+   - Most densely populated country: Monaco.
+   - Most densely populated large country: Bangladesh.
+   - Least densely populated country: Mongolia.
+   - Monaco: area ~2 km², capital Monaco, UN member since 1993, second-smallest country after Vatican City.
+
+   </details>
+
+49. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+   (a) Japan  
+   (b) France  
+   (c) United Kingdom  
+   (d) United States
+
+   answer: b — France  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) France.** The 2024 Summer Olympics were held in **Paris, France**, from 26 July to 11 August 2024.
+
+   The Summer Olympics are held every four years. Paris had hosted them twice before, in **1900 and 1924**, so 2024 made it only the second city (after London) to host the Summer Games three times. Most events were in Paris, some in other French cities, and the surfing contest was held in **Tahiti** (French Polynesia).
+
+   **Why the other options are wrong:**
+   - (a) Japan — Tokyo hosted the 2020 Games, which were held in 2021 because of COVID-19.
+   - (c) United Kingdom — London hosted in 2012.
+   - (d) United States — Los Angeles will host the 2028 Games.
+
+   **Remember for the exam:**
+
+   | Year | Summer Olympics host |
+   |---|---|
+   | 2012 | London, UK |
+   | 2016 | Rio de Janeiro, Brazil |
+   | 2020 (held 2021) | Tokyo, Japan |
+   | 2024 | Paris, France |
+   | 2028 | Los Angeles, USA |
+
+   - Cities that hosted the Summer Games three times: London (1908, 1948, 2012) and Paris (1900, 1924, 2024).
+
+   </details>
+
+50. **Martin Cooper is known for his invention of—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+   (a) Digital Camera  
+   (b) X-ray  
+   (c) Solar Energy  
+   (d) Mobile Phone
+
+   answer: d — Mobile Phone  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first call on a handheld mobile phone on **3 April 1973**.
+
+   Before this, "mobile" phones were heavy units fixed inside cars. Cooper led the Motorola team that built a phone a person could carry in one hand — the **DynaTAC**. Standing on a street in New York, he called his rival Joel Engel at AT&T's Bell Labs to show that Motorola had got there first. The phone was large and heavy, and the commercial version (**DynaTAC 8000X**) went on sale only in **1983**. For this work Cooper is called the **"father of the mobile phone"**.
+
+   **Why the other options are wrong:**
+   - (a) Digital Camera — invented by Steven Sasson at Kodak (1975).
+   - (b) X-ray — discovered by Wilhelm Röntgen (1895).
+   - (c) Solar Energy — not invented by one person; Cooper had nothing to do with it.
+
+   **Remember for the exam:**
+
+   | Invention | Inventor |
+   |---|---|
+   | Handheld mobile phone | Martin Cooper (Motorola, 1973) |
+   | Telephone | Alexander Graham Bell |
+   | X-ray | Wilhelm Röntgen |
+   | Digital camera | Steven Sasson |
+   | Email | Ray Tomlinson |
+
+   </details>
+
+51. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Elon Musk  
+   (b) Eric Yuan  
+   (c) Ray Tomlinson  
+   (d) Larry Page
+
+   answer: a — Elon Musk  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Elon Musk.** Elon Musk founded SpaceX in **2002** in California.
+
+   SpaceX (Space Exploration Technologies Corp.) is a private American company that builds rockets and spacecraft. Its big idea is **reusable rockets** — landing the rocket's first stage after launch so it can fly again, which makes spaceflight much cheaper. Its main products are the **Falcon 9** rocket, the **Dragon** spacecraft (which carries cargo and astronauts to the International Space Station) and **Starship**, the largest rocket ever flown. It also runs **Starlink**, a network of satellites that gives internet from space. The company is now based at **Starbase, Texas**.
+
+   **Why the other options are wrong:**
+   - (b) Eric Yuan — founder of **Zoom** (video meetings).
+   - (c) Ray Tomlinson — sent the first **email** and chose the @ sign for addresses.
+   - (d) Larry Page — co-founder of **Google** with Sergey Brin.
+
+   **Remember for the exam:**
+
+   | Company | Founder(s) |
+   |---|---|
+   | SpaceX, Tesla (early leader) | Elon Musk |
+   | Blue Origin, Amazon | Jeff Bezos |
+   | Google | Larry Page, Sergey Brin |
+   | Zoom | Eric Yuan |
+   | Facebook (Meta) | Mark Zuckerberg |
+
+   </details>
+
+52. **What is the name of the data center that EU unveils to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+   (a) Tulip  
+   (b) Metro  
+   (c) Game Changer  
+   (d) None of these
+
+   answer: d — None of these  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** The EU's data centre for evidence of crimes in Ukraine is called the **Core International Crimes Evidence Database (CICED)**. None of the printed names is correct.
+
+   In February 2023, one year after Russia's full-scale invasion of Ukraine, **Eurojust** — the EU agency that helps national prosecutors work together, based in The Hague — unveiled a new database to **preserve, store and analyse evidence** of core international crimes. *Core international crimes* means genocide, crimes against humanity and war crimes. Prosecutors from EU countries and partner countries can upload photos, videos, satellite and drone images, witness statements and forensic reports through a secure connection. Eurojust's president described it as a **"game changer"** for investigations, and news headlines repeated that phrase.
+
+   **Why the other options are wrong:**
+   - (a) Tulip — no source names the data centre "Tulip".
+   - (b) Metro — not its name.
+   - (c) Game Changer — only a description used by Eurojust's president and in headlines, not the official name.
+
+   **Remember for the exam:**
+   - Data centre name: Core International Crimes Evidence Database (CICED).
+   - Run by: Eurojust (EU Agency for Criminal Justice Cooperation), The Hague.
+   - Unveiled: February 2023.
+   - Legal basis: an EU regulation of 2022 that allowed Eurojust to store such evidence.
+   - Core international crimes: genocide, crimes against humanity, war crimes.
+
+   </details>
+
+53. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
+   i. ওজোন দিবস কত তারিখ?  
+   ii. বিশ্ব সাক্ষরতা দিবস কত তারিখ?  
+   iii. জার্মানির বর্তমান চ্যান্সেলর এর নাম কি?  
+   iv. বাংলাদেশকে স্বীকৃতিদানকারী প্রথম আফ্রিকান দেশ কোনটি?  
+   v. সর্বশেষ জনশুমারী অনুযায়ী বাংলাদেশের সাক্ষরতার হার কত?
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answers:** (i) 16 September (ii) 8 September (iii) Olaf Scholz — at the exam date, July 2024 (iv) Senegal (v) about 74.66%.
+
+   This is a set of five short general-knowledge questions with no options.
+
+   - **(i) Ozone Day — 16 September.** Its full name is the *International Day for the Preservation of the Ozone Layer*. It marks the day in **1987** when countries signed the **Montreal Protocol**, the treaty that phases out the chemicals that damage the ozone layer (the layer of gas high in the sky that blocks harmful ultraviolet rays). It was first observed in 1994.
+   - **(ii) International Literacy Day — 8 September.** *Literacy* means the ability to read and write. **UNESCO** declared this day in 1966, and it was first celebrated in 1967.
+   - **(iii) Chancellor of Germany — Olaf Scholz.** He was Chancellor from December 2021 to 6 May 2025, so he was the right answer in July 2024. **Friedrich Merz** has been Chancellor since 6 May 2025.
+   - **(iv) First African country to recognise Bangladesh — Senegal.** Bhutan was the first country in the world to recognise Bangladesh (6 December 1971).
+   - **(v) Literacy rate in the latest census — about 74.66%.** This figure comes from the preliminary report of the *Population and Housing Census 2022* and counts people aged 7 and above (men 76.56%, women 72.82%). The key's "about 74.7%" is this number rounded.
+
+   **Remember for the exam:**
+
+   | Day | Date |
+   |---|---|
+   | International Literacy Day | 8 September |
+   | Ozone Day | 16 September |
+   | UN Day | 24 October |
+   | Human Rights Day | 10 December |
+
+   - First country to recognise Bangladesh: Bhutan; first African country: Senegal.
+
+   </details>
+
+54. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ৫  
+   খ) ৭  
+   গ) ৯  
+   ঘ) ৬
+
+   answer: ক — ৫  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) 5.** The UN Security Council has five permanent members: the **USA, UK, Russia, France and China**.
+
+   The **Security Council** is the UN body responsible for keeping international peace and security. Its decisions can be binding on all UN members. It has **15 members in total**: the 5 permanent members (often called the **P5**) and **10 non-permanent members** elected by the General Assembly for **two-year terms**. Each permanent member has a **veto** — the power to block a decision on its own by voting "no".
+
+   **Why the other options are wrong:**
+   - (খ) 7, (গ) 9 and (ঘ) 6 — the Charter names exactly five permanent members.
+
+   **Remember for the exam:**
+
+   | Fact | Detail |
+   |---|---|
+   | Total members | 15 |
+   | Permanent (P5) | USA, UK, Russia, France, China |
+   | Non-permanent | 10, elected for 2 years |
+   | Special power of P5 | Veto |
+   | Headquarters | New York |
+
+   </details>
+
+55. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) সত্যজিত রায়  
+   খ) জহির রায়হান  
+   গ) সুকুমার সেন  
+   ঘ) রবীন্দ্রনাথ
+
+   answer: ক — সত্যজিত রায়  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Satyajit Ray.** Satyajit Ray received an **Honorary Academy Award (Oscar)** in **1992**, becoming the first Bengali — and the first Indian filmmaker — to be given this honour.
+
+   Satyajit Ray (1921–1992) was a great Bengali film director from Kolkata, famous for the *Apu Trilogy* (beginning with *Pather Panchali*, 1955). The Academy gave him a lifetime honorary Oscar for his rare mastery of film and his deep humanitarian outlook. He was too ill to travel, so he accepted the award by video from his hospital bed in Kolkata on 30 March 1992; it was presented by Audrey Hepburn. He died a few weeks later, on 23 April 1992.
+
+   **Why the other options are wrong:**
+   - (খ) Zahir Raihan — a famous Bangladeshi filmmaker (*Jibon Theke Neya*, *Stop Genocide*), but he never won an Oscar.
+   - (গ) Sukumar Sen — not an Oscar winner.
+   - (ঘ) Rabindranath Tagore — won the **Nobel Prize in Literature (1913)**, not an Oscar.
+
+   **Remember for the exam:**
+   - Satyajit Ray: Honorary Oscar, 1992; first film *Pather Panchali* (1955); died 23 April 1992.
+   - He is still the only Indian to receive an Honorary Oscar.
+   - Rabindranath Tagore: first Asian Nobel laureate (Literature, 1913), for *Gitanjali*.
+
+   </details>
+
+56. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ১  
+   খ) ২  
+   গ) ৩  
+   ঘ) ৫
+
+   answer: খ — ২  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 2.** Only two women received the *Bir Protik* gallantry award for the 1971 Liberation War: **Taramon Bibi** and **Dr. Captain Sitara Begum**.
+
+   *Bir Protik* is the fourth (lowest) of Bangladesh's four gallantry awards for bravery in the Liberation War. Among all the people given these awards, only two were women.
+
+   - **Taramon Bibi** joined the freedom fighters as a young teenager in Kurigram. She cooked at the camp, and later pretended to be a mad woman so she could cross the river, watch Pakistani army positions and bring back the news. Her award was approved in 1973, but she was found and handed the award only in 1995.
+   - **Sitara Begum** was a doctor and an army medical officer. During the war she ran a hospital for wounded freedom fighters in Meghalaya, India.
+
+   Why the other options are wrong:
+   - **(ক) 1** — there were two women, not one.
+   - **(গ) 3** and **(ঘ) 5** — no third or fifth woman received a gallantry award.
+
+   **Remember for the exam**
+
+   | Award (highest to lowest) | Note |
+   |---|---|
+   | Bir Sreshtho | highest gallantry award |
+   | Bir Uttom | second |
+   | Bir Bikrom | third |
+   | Bir Protik | fourth; the only two women winners are Taramon Bibi and Sitara Begum |
+
+   </details>
+
+57. **Who are the Permanent members of the United Nations Security Council?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) China, Germany, Russia, United Kingdom, and United States  
+   b) China, France, Japan, United Kingdom, and United States  
+   c) China, France, Russia, United Kingdom, and United States  
+   d) China, France, Russia, Germany, and United States
+
+   answer: c — China, France, Russia, United Kingdom, and United States  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) China, France, Russia, United Kingdom, and United States.** These five countries are the permanent members of the UN Security Council, often called the **P5**.
+
+   The **UN Security Council** is the UN body responsible for keeping international peace and security. It has **15 members**: 5 permanent members and 10 non-permanent members. The non-permanent members are elected for two-year terms and do not have special powers.
+
+   Each of the five permanent members has **veto power**. A *veto* means "I forbid": if any one of the P5 votes "no" on an important decision, that decision fails. An abstention (not voting) or being absent does not count as a veto.
+
+   Why the other options are wrong:
+   - **(a)** includes Germany and leaves out France. Germany is not a permanent member.
+   - **(b)** includes Japan and leaves out Russia. Japan is not a permanent member.
+   - **(d)** includes Germany and leaves out the United Kingdom.
+
+   **Remember for the exam**
+   - Total members of the Security Council: 15 (5 permanent + 10 non-permanent).
+   - Non-permanent members: 2-year terms, no veto.
+   - Easy memory trick for the P5: **"CFRUU"** — China, France, Russia, UK, US.
+   - Germany and Japan are often named in exam options as distractors; neither is a permanent member.
+
+   </details>
+
+58. **Who is the writer of "On Liberty"?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) Thomas Hobbes  
+   b) John Stuart Mill  
+   c) Jean-Jacques Rousseau  
+   d) John Locke
+
+   answer: b — John Stuart Mill  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) John Stuart Mill.** *On Liberty* is a famous essay by the English philosopher John Stuart Mill, first published in **1859**.
+
+   The book asks a simple question: how much power should society and the government have over one person's life? Mill's answer is called the **harm principle**. It says a person should be free to do whatever they want, as long as they do not harm other people. Mill also warned about the **"tyranny of the majority"** — the danger that the majority may crush the opinions and choices of a minority. Mill wrote that his wife, Harriet Taylor Mill, helped shape the work.
+
+   Why the other options are wrong:
+   - **(a) Thomas Hobbes** wrote *Leviathan*, which argues for a strong ruler.
+   - **(c) Jean-Jacques Rousseau** wrote *The Social Contract*.
+   - **(d) John Locke** wrote *Two Treatises of Government*.
+
+   **Remember for the exam**
+
+   | Book | Author |
+   |---|---|
+   | On Liberty | John Stuart Mill |
+   | Leviathan | Thomas Hobbes |
+   | The Social Contract | Jean-Jacques Rousseau |
+   | Two Treatises of Government | John Locke |
+   | Politics | Aristotle |
+   | The Republic | Plato |
+
+   </details>
+
+59. **How many members of NATO?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) 40  
+   b) 32  
+   c) 30  
+   d) 35
+
+   answer: b — 32  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 32.** At the time of this exam (May 2024), NATO had **32 member countries**. Sweden became the 32nd member on **7 March 2024**.
+
+   **NATO** (North Atlantic Treaty Organization) is a military alliance of countries from North America and Europe. Its core idea is *collective defence*: an attack on one member is treated as an attack on all members.
+
+   NATO grew recently because of Russia's full-scale invasion of Ukraine in 2022. Two Nordic countries that had stayed neutral for a long time applied to join:
+   - **Finland** joined in April 2023 and became the **31st** member.
+   - **Sweden** applied in May 2022 but was delayed for months by Türkiye and Hungary. It finally joined on 7 March 2024 and became the **32nd** member.
+
+   Why the other options are wrong:
+   - **(c) 30** was the count before Finland joined.
+   - **(a) 40** and **(d) 35** — NATO has never had that many members.
+
+   **Remember for the exam**
+
+   | Fact | Value |
+   |---|---|
+   | 31st member | Finland (April 2023) |
+   | 32nd member | Sweden (7 March 2024) |
+   | Key principle | collective defence — an attack on one is an attack on all |
+
+   Because member counts can change, always answer with the number that was true on the exam date.
+
+   </details>
+
+60. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+   ক. লাইবেরিয়া  
+   খ. নামিবিয়া  
+   গ. ভুটান  
+   ঘ. সিয়েরা লিওন
+
+   answer: ঘ — সিয়েরা লিওন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
+
+   Sierra Leone is a country in West Africa. In the late 1990s and early 2000s it had a long civil war, and a large group of **Bangladeshi soldiers served there as UN peacekeepers** (in the UN mission called UNAMSIL). They helped rebuild roads, schools and other facilities, and became very popular with local people. To honour them, President **Ahmad Tejan Kabbah** announced in **December 2002** that Bangla would be given an honorary place among Sierra Leone's languages.
+
+   This status is only **honorary**. English is still the only official language of Sierra Leone, and fact-checkers report that no law was ever passed to make Bangla an official language. Still, exam books give Sierra Leone as the standard answer to this question.
+
+   Why the other options are wrong:
+   - **(ক) Liberia**, **(খ) Namibia** and **(গ) Bhutan** never gave Bangla any official or honorary status.
+
+   **Remember for the exam**
+   - Country that gave Bangla honorary official status: **Sierra Leone** (December 2002).
+   - Reason: thanks to Bangladeshi UN peacekeepers.
+   - President who announced it: Ahmad Tejan Kabbah.
+   - The real (legal) official language of Sierra Leone is **English**.
+
+   </details>
+
+61. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+   ক. লাইবেরিয়া  
+   খ. নামিবিয়া  
+   গ. ভূটান  
+   ঘ. সিয়েরা লিওন
+
+   answer: ঘ — সিয়েরা লিওন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
+
+   Sierra Leone is a country in West Africa. In the late 1990s and early 2000s it had a long civil war, and a large group of **Bangladeshi soldiers served there as UN peacekeepers** (in the UN mission called UNAMSIL). They helped rebuild roads, schools and other facilities, and became very popular with local people. To honour them, President **Ahmad Tejan Kabbah** announced in **December 2002** that Bangla would be given an honorary place among Sierra Leone's languages.
+
+   This status is only **honorary**. English is still the only official language of Sierra Leone, and fact-checkers report that no law was ever passed to make Bangla an official language. Still, exam books give Sierra Leone as the standard answer to this question.
+
+   Why the other options are wrong:
+   - **(ক) Liberia**, **(খ) Namibia** and **(গ) Bhutan** never gave Bangla any official or honorary status.
+
+   **Remember for the exam**
+   - Country that gave Bangla honorary official status: **Sierra Leone** (December 2002).
+   - Reason: thanks to Bangladeshi UN peacekeepers.
+   - President who announced it: Ahmad Tejan Kabbah.
+   - The real (legal) official language of Sierra Leone is **English**.
+
+   </details>
+
+62. **ভূমধ্যসাগরকে লোহিত সাগরের সাথে যুক্ত করেছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. পানামা খাল  
+   খ. সুয়েজ খাল  
+   গ. বেরিং প্রণালি  
+   ঘ. পক প্রণালি
+
+   answer: খ — সুয়েজ খাল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Suez Canal.** The Suez Canal in Egypt joins the **Mediterranean Sea** in the north with the **Red Sea** in the south.
+
+   A *canal* is a waterway dug by people so that ships can pass through land. The Suez Canal cuts across the **Isthmus of Suez** (an *isthmus* is a narrow strip of land joining two larger land areas). It was designed by the Frenchman **Ferdinand de Lesseps** and opened on **17 November 1869**. The land there is flat and the two seas are at almost the same level, so the canal needs **no locks** (gates that raise or lower ships). Before the canal, ships going between Europe and Asia had to sail all the way around Africa.
+
+   Why the other options are wrong:
+   - **(ক) Panama Canal** joins the Atlantic Ocean and the Pacific Ocean.
+   - **(গ) Bering Strait** separates Asia (Russia) from North America (Alaska).
+   - **(ঘ) Palk Strait** separates India from Sri Lanka.
+
+   **Remember for the exam**
+
+   | Waterway | What it joins or separates |
+   |---|---|
+   | Suez Canal (Egypt) | Mediterranean Sea and Red Sea; opened 1869 |
+   | Panama Canal | Atlantic Ocean and Pacific Ocean |
+   | Bering Strait | Asia and North America |
+   | Palk Strait | India and Sri Lanka |
+
+   </details>
+
+63. **জাতিসংঘের দাপ্তরিক ভাষা নয় কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. রুশ  
+   খ. ফরাসি  
+   গ. পর্তুগিজ  
+   ঘ. আরবি
+
+   answer: গ — পর্তুগিজ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
+
+   An *official language* of the UN is a language in which all official UN documents are made available. The UN provides interpretation from any official language into the other five during meetings. The six official languages are:
+
+   **Arabic, Chinese, English, French, Russian and Spanish.**
+
+   Five of them were chosen in 1946. **Arabic** was added later, in **1973**.
+
+   Why the other options are wrong:
+   - **(ক) Russian** is an official UN language.
+   - **(খ) French** is an official UN language.
+   - **(ঘ) Arabic** is an official UN language (added in 1973).
+
+   **Remember for the exam**
+   - Number of official UN languages: **6**.
+   - The newest one: **Arabic** (1973).
+   - Working languages of the UN Secretariat: **English and French**.
+   - Languages often used as wrong options: Portuguese, German, Hindi, Japanese, Bangla — none of these is an official UN language.
+
+   </details>
+
+64. **সর্বশেষ বিশ্বশান্তি সূচকে শীর্ষ দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ডেনমার্ক  
+   খ. ফিনল্যান্ড  
+   গ. নরওয়ে  
+   ঘ. আইসল্যান্ড
+
+   answer: ঘ — আইসল্যান্ড  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Iceland.** In the Global Peace Index that was latest at the time of this exam (the 2023 edition), Iceland ranked **first** as the most peaceful country in the world.
+
+   The **Global Peace Index (GPI)** is a yearly ranking of countries by how peaceful they are. It is published by the **Institute for Economics and Peace (IEP)**, a think tank based in Australia. It looks at things like crime, violence, conflicts and military spending. Iceland has held the top position since the index began in 2008.
+
+   Why the other options are wrong:
+   - **(ক) Denmark** was second in GPI 2023.
+   - **(খ) Finland** and **(গ) Norway** are peaceful countries, but neither was first.
+
+   **Remember for the exam** (GPI 2023)
+
+   | Rank | Country |
+   |---|---|
+   | 1 | Iceland |
+   | 2 | Denmark |
+   | 3 | Ireland |
+   | 4 | New Zealand |
+   | 5 | Austria |
+
+   Rankings change every year, so always answer with the edition that was current on the exam date.
+
+   </details>
+
+65. **মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
+   ক. ফ্রাঙ্কলিন ডি রুজভেল্ট  
+   খ. থিওডোর রুজভেল্ট  
+   গ. উড্রো উইলসন  
+   ঘ. জন এফ কেনেডি
+
+   answer: ক — ফ্রাঙ্কলিন ডি রুজভেল্ট  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Franklin D. Roosevelt.** Franklin D. Roosevelt (FDR) served as US President for about **12 years**, from **4 March 1933 to 12 April 1945**.
+
+   FDR is the only US president who won more than two presidential elections. He won **four times**: in 1932, 1936, 1940 and 1944. He led the country through the Great Depression and most of World War II. He died in April 1945, less than three months into his fourth term, and Vice President **Harry S. Truman** took over.
+
+   Because of FDR's long rule, the US added the **22nd Amendment** to its Constitution (ratified in **1951**). It says no person can be elected president more than twice. So nobody can now serve 12 years by election.
+
+   Why the other options are wrong:
+   - **(খ) Theodore Roosevelt** was a different president (FDR's distant cousin); he served less than 8 years.
+   - **(গ) Woodrow Wilson** served two terms (8 years).
+   - **(ঘ) John F. Kennedy** was assassinated less than 3 years into his first term.
+
+   **Remember for the exam**
+   - Only US president elected four times: **Franklin D. Roosevelt**.
+   - Amendment that limits a president to two elected terms: **22nd Amendment** (ratified 1951).
+   - FDR's successor: **Harry S. Truman**.
+
+   </details>
+
+66. **The Mona Lisa portrait was painted by Leonardo da Vinci in the-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+   (a) 15th century  
+   (b) 14th century  
+   (c) 16th century  
+   (d) 17th century
+
+   answer: c — 16th century  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 16th century.** Leonardo da Vinci began painting the Mona Lisa around **1503**, and the Louvre dates it **c. 1503–1519**. Every year from 1501 to 1600 belongs to the 16th century.
+
+   A quick rule for centuries: the century number is **one more** than the first two digits of the year. So 1503 → 15 + 1 = **16th century**. (The 1400s are the 15th century, the 1500s are the 16th century, and so on.)
+
+   The *Mona Lisa* is an oil painting on a poplar wood panel. It shows Lisa Gherardini, the wife of a Florentine merchant. Leonardo kept working on it for many years, and it was still with him when he died in 1519. Today it hangs in the **Louvre Museum** in Paris.
+
+   Why the other options are wrong:
+   - **(a) 15th century** means the 1400s — too early.
+   - **(b) 14th century** means the 1300s — too early.
+   - **(d) 17th century** means the 1600s — too late.
+
+   **Remember for the exam**
+   - Painter: **Leonardo da Vinci** (Italian Renaissance artist, died 1519).
+   - Started: around **1503** (16th century).
+   - Where it is now: **Louvre Museum, Paris**.
+   - Another famous Leonardo painting: *The Last Supper*.
+
+   </details>
+
+67. **Who wrote the book 'Politics'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+   a) Aristotle  
+   (b) Socrates  
+   (c) Plato  
+   (d) Pythagoras
+
+   answer: a — Aristotle  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Aristotle.** *Politics* is a work by the ancient Greek philosopher **Aristotle**.
+
+   In *Politics*, Aristotle studies the **state** (the political community) and its different forms of government. He collected and compared the constitutions of many Greek city-states and asked what makes a government good or bad. He famously said that man is by nature a **political animal**, meaning humans naturally live in communities. Because of this work, Aristotle is often called the **father of political science**.
+
+   Why the other options are wrong:
+   - **(b) Socrates** wrote no books at all; we know his ideas only through his students, mainly Plato.
+   - **(c) Plato** wrote *The Republic*, not *Politics*.
+   - **(d) Pythagoras** was a philosopher and mathematician, known for the Pythagorean theorem, not for a book on politics.
+
+   **Remember for the exam**
+
+   | Thinker | Link to remember |
+   |---|---|
+   | Socrates | teacher of Plato; wrote nothing himself |
+   | Plato | student of Socrates; wrote *The Republic* |
+   | Aristotle | student of Plato; wrote *Politics*; "father of political science" |
+   | Teacher-student chain | Socrates → Plato → Aristotle → Alexander the Great |
+
+   </details>
+
+68. **Pythagoras was a Greek-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+   (a) Philosopher  
+   (b) Mathematician  
+   (c) Accountant  
+   (d) a & b
+
+   answer: d — a & b  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) a & b.** Pythagoras was an ancient Greek **philosopher** and **mathematician**, so both (a) and (b) are true.
+
+   Pythagoras lived in the 6th century BCE. As a **philosopher**, he founded a religious and philosophical group called the **Pythagorean brotherhood**, which taught ideas about the soul and about numbers as the basis of everything. His ideas later influenced Plato and Aristotle. As a **mathematician**, his name is on the famous **Pythagorean theorem**:
+
+   In a right-angled triangle, $a^2 + b^2 = c^2$, where $c$ is the *hypotenuse* (the longest side, opposite the right angle).
+
+   (Historians debate how much of the mathematics he did himself, but standard references describe him as both.)
+
+   Why the other options are wrong:
+   - **(a) Philosopher** alone is incomplete — he was also a mathematician.
+   - **(b) Mathematician** alone is incomplete — he was also a philosopher.
+   - **(c) Accountant** — he had nothing to do with accounting.
+
+   **Remember for the exam**
+   - Pythagoras: Greek philosopher and mathematician; founder of the Pythagorean school.
+   - Pythagorean theorem: $a^2 + b^2 = c^2$ for a right-angled triangle.
+   - Simple example: sides 3, 4 → hypotenuse 5, because $9 + 16 = 25$.
+
+   </details>
+
+69. **What is the name of American built spacecraft landed in the lunar's southern polar region of February 22, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+   (a) Apollo-17  
+   (b) Odysseus  
+   (c) Chandrayaan-3  
+   (d) Luna-25
+
+   answer: b — Odysseus  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Odysseus.** *Odysseus* was the lander of the **IM-1** mission by the US company **Intuitive Machines**. It landed near the Moon's south pole on **22 February 2024**.
+
+   A *lander* is a spacecraft built to touch down gently on the surface of a moon or planet. Odysseus was launched on a SpaceX Falcon 9 rocket on 15 February 2024 and landed near the crater **Malapert A**, about 80° south. It landed at a tilt (on its side), but it still sent back useful data. This landing was important for three reasons:
+   - It was the **first Moon landing by a private company**.
+   - It was the **first US Moon landing since Apollo 17 in 1972**.
+   - It was the **southernmost Moon landing** made so far.
+
+   Why the other options are wrong:
+   - **(a) Apollo-17** was NASA's last crewed Moon mission, in 1972.
+   - **(c) Chandrayaan-3** is an Indian mission; it landed near the south pole in August 2023.
+   - **(d) Luna-25** was a Russian mission that crashed on the Moon in August 2023.
+
+   **Remember for the exam**
+
+   | Mission | Country / company | Result |
+   |---|---|---|
+   | Odysseus (IM-1) | USA, Intuitive Machines | landed 22 Feb 2024, first private Moon landing |
+   | Chandrayaan-3 | India (ISRO) | landed near the south pole, August 2023 |
+   | Luna-25 | Russia | crashed, August 2023 |
+   | Apollo 17 | USA (NASA) | last crewed Moon landing, 1972 |
+
+   </details>
+
+70. **Who is the name current China President?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+   (a) Xi Jinping  
+   (b) Moon Jae-in  
+   (c) Yoshihide Suga  
+   (d) Jiang Zemin
+
+   answer: a — Xi Jinping  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Xi Jinping.** At the time of this exam (February 2023), **Xi Jinping** was the President of China. He has held this post since **March 2013**, and in March 2023 he was re-elected for a third term.
+
+   China's top leader holds three posts at once: **General Secretary of the Communist Party of China**, **President of the People's Republic of China**, and **Chairman of the Central Military Commission**. Xi Jinping holds all three.
+
+   Why the other options are wrong:
+   - **(b) Moon Jae-in** was President of **South Korea** (2017–2022).
+   - **(c) Yoshihide Suga** was Prime Minister of **Japan** (2020–2021).
+   - **(d) Jiang Zemin** was a **former** President of China, in the 1990s and early 2000s.
+
+   **Remember for the exam**
+   - President of China at the exam date: **Xi Jinping** (since 2013, third term from March 2023).
+   - Capital of China: **Beijing**.
+   - Currency of China: **Renminbi (yuan)**.
+
+   Office holders change, so always answer for the exam date.
+
+   </details>
+
+71. **What is the name of capital city of Ukraine?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+   (a) Kyiv  
+   (b) Moscow  
+   (c) Paris  
+   (d) Helsinki
+
+   answer: a — Kyiv  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Kyiv.** Kyiv is the capital and the largest city of Ukraine. It stands on the **Dnipro** river.
+
+   The old English spelling *Kiev* came from the Russian name. Since Ukraine became independent in 1991, the Ukrainian-based spelling **Kyiv** is the one officially used, and most international media now use it too.
+
+   Why the other options are wrong:
+   - **(b) Moscow** is the capital of **Russia**.
+   - **(c) Paris** is the capital of **France**.
+   - **(d) Helsinki** is the capital of **Finland**.
+
+   **Remember for the exam**
+
+   | Country | Capital |
+   |---|---|
+   | Ukraine | Kyiv |
+   | Russia | Moscow |
+   | Finland | Helsinki |
+   | France | Paris |
+
+   </details>
+
+72. **Which is the name of Sri Lanka currency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+   (a) Rufiyaa  
+   (b) Sri Lankan rupee  
+   (c) Rupee  
+   (d) Dollar
+
+   answer: b — Sri Lankan rupee  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Sri Lankan rupee.** The currency of Sri Lanka is the **Sri Lankan rupee** (ISO code **LKR**). It is issued by the **Central Bank of Sri Lanka** and is divided into 100 cents.
+
+   Many countries in South Asia call their money "rupee", so the full name with the country is the most exact answer. Option (c) "Rupee" is not completely wrong, but it is too general, because it could also mean the Indian, Pakistani, Nepalese or Mauritian rupee. So (b) is the best choice.
+
+   Why the other options are wrong:
+   - **(a) Rufiyaa** is the currency of the **Maldives** (code MVR).
+   - **(c) Rupee** is too general (see above).
+   - **(d) Dollar** is used by countries such as the USA, Canada and Australia, not Sri Lanka.
+
+   **Remember for the exam**
+
+   | Country | Currency |
+   |---|---|
+   | Sri Lanka | Sri Lankan rupee (LKR) |
+   | Maldives | Rufiyaa (MVR) |
+   | India | Indian rupee |
+   | Pakistan | Pakistani rupee |
+   | Nepal | Nepalese rupee |
+   | Bangladesh | Taka |
+
+   </details>
+
+73. **Who is the CEO of Tesla company?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+   (a) Tim Cook  
+   (b) Elon Musk  
+   (c) Sundar Pichai  
+   (d) Mark Zuckerberg
+
+   answer: b — Elon Musk  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Elon Musk.** Elon Musk is the CEO of Tesla. He was CEO at the time of this exam (February 2023), and he still is in recent news reports.
+
+   A **CEO** (Chief Executive Officer) is the highest-ranking manager of a company; the CEO makes the big decisions and runs the company day to day. **Tesla** is an American company best known for electric cars, batteries and solar products. Musk was an early investor in Tesla and became its CEO in 2008. He also founded and leads **SpaceX**, the rocket company.
+
+   Why the other options are wrong:
+   - **(a) Tim Cook** is the CEO of **Apple**.
+   - **(c) Sundar Pichai** is the CEO of **Google** and its parent company **Alphabet**.
+   - **(d) Mark Zuckerberg** is the CEO of **Meta** (Facebook).
+
+   **Remember for the exam**
+
+   | Company | CEO (at the exam date) |
+   |---|---|
+   | Tesla, SpaceX | Elon Musk |
+   | Apple | Tim Cook |
+   | Google / Alphabet | Sundar Pichai |
+   | Meta (Facebook) | Mark Zuckerberg |
+
+   </details>
+
+74. **Who is not space Agency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) JAXA  
+   (b) SPACE  
+   (c) CSA  
+   (d) Roscosmos
+
+   answer: b — SPACE  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SPACE.** "SPACE" is not the name of any space agency. The other three are real government space agencies.
+
+   A **space agency** is a government organization that runs a country's space programme: launching satellites, sending probes and training astronauts.
+   - **JAXA** — Japan Aerospace Exploration Agency (Japan), formed in 2003.
+   - **CSA** — Canadian Space Agency (Canada), formed in 1989.
+   - **Roscosmos** — the State Space Corporation of **Russia**, formed in 1992.
+
+   Why the other options are wrong:
+   - **(a) JAXA**, **(c) CSA** and **(d) Roscosmos** are all real space agencies, so they cannot be the answer to "which is not a space agency".
+
+   **Remember for the exam**
+
+   | Agency | Country |
+   |---|---|
+   | NASA | USA |
+   | Roscosmos | Russia |
+   | JAXA | Japan |
+   | CSA | Canada |
+   | ISRO | India |
+   | ESA | Europe (many countries together) |
+   | CNSA | China |
+
+   </details>
+
+75. **The Summer Olympic 2024 held on ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) Paris  
+   (b) Los Angeles  
+   (c) Rio de Janeiro  
+   (d) Brisbane
+
+   answer: a — Paris  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Paris.** The 2024 Summer Olympic Games were held in **Paris, France**, from **26 July to 11 August 2024**.
+
+   The IOC (International Olympic Committee) chose Paris in 2017. Paris had hosted the Summer Olympics twice before, in 1900 and 1924, so 2024 was its third time — exactly 100 years after 1924. (At the time of this exam in February 2023, the Games were still in the future, but Paris was already the confirmed host.)
+
+   Why the other options are wrong:
+   - **(b) Los Angeles** will host the **2028** Summer Olympics.
+   - **(c) Rio de Janeiro** hosted the **2016** Summer Olympics.
+   - **(d) Brisbane** will host the **2032** Summer Olympics.
+
+   **Remember for the exam**
+
+   | Year | Summer Olympics host |
+   |---|---|
+   | 2016 | Rio de Janeiro |
+   | 2020 (held in 2021) | Tokyo |
+   | 2024 | Paris |
+   | 2028 | Los Angeles |
+   | 2032 | Brisbane |
+
+   </details>
+
+76. **What's was the central place of recent Egyptian Protest?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+   (a) Azadi Square  
+   (b) Tahrir Square  
+   (c) Taqdeer Square  
+   (d) Central square
+
+   answer: b — Tahrir Square  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Tahrir Square.** Tahrir Square in **Cairo** was the centre of the big Egyptian protests of **2011**, which forced President **Hosni Mubarak** to step down.
+
+   *Tahrir* means "liberation" in Arabic, so the name means "Liberation Square". On 25 January 2011, tens of thousands of protesters occupied the square, and it stayed the heart of the uprising for 18 days. This was part of the **Arab Spring**, a wave of protests across the Arab world that began in Tunisia in late 2010. The square has also been used for many later political demonstrations.
+
+   Why the other options are wrong:
+   - **(a) Azadi Square** is in **Tehran, Iran**. It was a key protest site in Iran's 1979 revolution.
+   - **(c) Taqdeer Square** is not the famous protest site of Egypt.
+   - **(d) Central Square** is a general name, not the Egyptian protest site.
+
+   **Remember for the exam**
+
+   | Square | City | Known for |
+   |---|---|---|
+   | Tahrir Square | Cairo, Egypt | 2011 Egyptian revolution |
+   | Azadi Square | Tehran, Iran | 1979 Iranian revolution protests |
+   | Tiananmen Square | Beijing, China | 1989 protests |
+   | Red Square | Moscow, Russia | Kremlin, parades |
+
+   </details>
+
+77. **তুরস্ক ও সিরিয়ায় ভূমিকম্পের মাত্রা কত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+   **Ans:** ৭.৮
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 7.8.** The great earthquake that hit Türkiye and Syria on **6 February 2023** had a magnitude of **7.8** ($M_w$ 7.8).
+
+   The *magnitude* of an earthquake measures how much energy it releases. Today scientists use the **moment magnitude scale** ($M_w$), which replaced the older Richter scale for large earthquakes. Each step of 1 on the scale means about 32 times more energy.
+
+   The main shock struck early in the morning near **Kahramanmaraş** in southern Türkiye, close to the Syrian border, at a shallow depth of about 10 km. Hours later a second very large shock (reported as about magnitude 7.5–7.7) hit the same region. Together they killed tens of thousands of people in Türkiye and Syria and destroyed whole towns.
+
+   **Remember for the exam**
+   - Date: **6 February 2023**.
+   - Magnitude of the main shock: **7.8**.
+   - Epicentre region: near **Kahramanmaraş / Gaziantep**, southern Türkiye.
+   - Instrument that records earthquakes: **seismograph**.
+   - The point on the surface right above where the quake starts: **epicentre**; the starting point underground: **focus (hypocentre)**.
+
+   </details>
+
+78. **Which country is known as the 'Rainbow nation'?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+   (a) Chaina  
+   (b) South Korea  
+   (c) Japan  
+   (d) South Africa
+
+   answer: d — South Africa  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) South Africa.** South Africa is called the **"Rainbow Nation"**. The name was coined by **Archbishop Desmond Tutu** for the new, post-apartheid South Africa after its first democratic election in **1994**.
+
+   *Apartheid* was the system of racial separation and discrimination that ruled South Africa until the early 1990s. In 1994 people of all races voted together for the first time, and **Nelson Mandela** became the first Black president. Tutu used the picture of a rainbow — many different colours living side by side in harmony — to describe the country's many races, languages and cultures coming together peacefully.
+
+   Why the other options are wrong:
+   - **(a) China**, **(b) South Korea** and **(c) Japan** are not known by this nickname. (Japan is called the "Land of the Rising Sun".)
+
+   **Remember for the exam**
+
+   | Nickname | Country |
+   |---|---|
+   | Rainbow Nation | South Africa |
+   | Land of the Rising Sun | Japan |
+   | Land of the Thunder Dragon | Bhutan |
+   | Land of the Midnight Sun | Norway |
+
+   </details>
+
+79. **Which is the third largest economic country?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+   (a) United States  
+   (b) Japan  
+   (c) Chaina  
+   (d) Kolkata
+
+   answer: b — Japan  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Japan.** At the time of this exam (February 2023), Japan was the world's **third-largest economy** by nominal GDP, after the United States and China.
+
+   **GDP** (Gross Domestic Product) is the total value of all goods and services a country produces in a year. *Nominal* GDP is measured in current US dollars, without adjusting for price differences between countries.
+
+   Japan lost third place later. Official data released in **February 2024** showed that **Germany** had overtaken Japan in **2023**, mainly because the Japanese yen fell sharply against the US dollar. So the answer depends on the date: for an exam held in early 2023, the correct answer is Japan.
+
+   Why the other options are wrong:
+   - **(a) United States** is the **largest** economy.
+   - **(c) China** is the **second-largest** economy.
+   - **(d) Kolkata** is a city in India, not a country.
+
+   **Remember for the exam**
+
+   | Rank (nominal GDP) | At this exam (early 2023) | After Feb 2024 data |
+   |---|---|---|
+   | 1 | United States | United States |
+   | 2 | China | China |
+   | 3 | Japan | Germany |
+   | 4 | Germany | Japan |
+
+   </details>
+
+80. **The lead character in the film 'The Bandit Queen' has been played by –** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+   (a) Rupa Ganguly  
+   (b) Seema Biswas  
+   (c) Pratiba Sinha  
+   (d) Shabana Azmi
+
+   answer: b — Seema Biswas  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Seema Biswas.** Seema Biswas played the lead role of **Phoolan Devi** in the 1994 Hindi film *Bandit Queen*.
+
+   *Bandit Queen* is a **biographical film** (a film about a real person's life). It tells the story of Phoolan Devi, a woman from a poor, low-caste family in India who suffered terrible abuse, became the leader of a gang of bandits (*dacoits*), and later surrendered and became a Member of Parliament. The film was directed by **Shekhar Kapur** and was based on the book *India's Bandit Queen* by Mala Sen. It was shown at the 1994 Cannes Film Festival, and critics praised Seema Biswas's powerful performance.
+
+   Why the other options are wrong:
+   - **(a) Rupa Ganguly**, **(c) Pratibha Sinha** and **(d) Shabana Azmi** are Indian actresses, but none of them played the lead in *Bandit Queen*.
+
+   **Remember for the exam**
+   - Film: *Bandit Queen* (1994).
+   - Lead actress: **Seema Biswas** (as Phoolan Devi).
+   - Director: **Shekhar Kapur**.
+   - Based on the book: *India's Bandit Queen* by **Mala Sen**.
+
+   </details>
+
+81. **World environment day is celebrated on ______ of every year.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+   (a) 5^{\text{th}} June  
+   (b) 6^{\text{th}} June  
+   (c) 2^{\text{nd}} June  
+   (d) 1^{\text{st}} June
+
+   answer: a — 5^{\text{th}} June  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 5th June.** World Environment Day is celebrated every year on **5 June**.
+
+   The day comes from the **Stockholm Conference** (the UN Conference on the Human Environment), the first big UN meeting on the environment, which opened in Stockholm, Sweden, on **5 June 1972**. Later that year the UN General Assembly chose 5 June as World Environment Day, and on the same day it set up the **UNEP** (United Nations Environment Programme). The first World Environment Day was held in **1973** with the theme **"Only One Earth"**. UNEP leads the celebration every year, and each year a different country hosts it with a new theme.
+
+   Why the other options are wrong:
+   - **(b) 6th June**, **(c) 2nd June** and **(d) 1st June** are not World Environment Day.
+
+   **Remember for the exam**
+
+   | Fact | Value |
+   |---|---|
+   | World Environment Day | 5 June |
+   | Origin | Stockholm Conference, 5–16 June 1972 |
+   | First celebrated | 1973, theme "Only One Earth" |
+   | Organiser | UNEP |
+
+   </details>
+
+82. **OPEC থেকে কোন দেশ নিজেকে প্রত্যাহার করে নেয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+   a) নাইজেরিয়া  
+   b) লিবিয়া  
+   c) ভেনিজুয়েলা  
+   d) কাতার
+
+   answer: d — কাতার  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Qatar.** Qatar left OPEC on **1 January 2019**, after about 57 years as a member. It said it wanted to focus on **natural gas**, especially **LNG** (liquefied natural gas).
+
+   **OPEC** (Organization of the Petroleum Exporting Countries) is a group of oil-exporting countries that work together on oil production and prices. Qatar is a small oil producer but one of the world's biggest exporters of LNG. Its energy minister announced the exit on 3 December 2018. The move came during Qatar's diplomatic dispute with Saudi Arabia (OPEC's leading member), although Qatar said the decision was not political.
+
+   Why the other options are wrong:
+   - **(a) Nigeria**, **(b) Libya** and **(c) Venezuela** are OPEC members; they did not withdraw.
+
+   **Remember for the exam**
+   - Country that left OPEC on 1 January 2019: **Qatar**.
+   - Reason given: focus on natural gas / LNG.
+   - OPEC's founding members (1960): Iran, Iraq, Kuwait, Saudi Arabia, Venezuela.
+   - OPEC headquarters: **Vienna, Austria**.
+
+   </details>
+
+83. **ইসলামি সংস্থা ওআইসি এর সদর দপ্তর কোথায়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** জেদ্দায়
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Jeddah, Saudi Arabia.** The headquarters of the **OIC** (Organisation of Islamic Cooperation) is in **Jeddah**.
+
+   The OIC is the largest organization of Muslim-majority countries, with 57 member states. It was founded in **1969** (in Rabat, Morocco), after an arson attack on the Al-Aqsa Mosque in Jerusalem. Its charter says Jeddah is only a **temporary** headquarters, until **East Jerusalem** becomes free and can become the permanent seat. Until 2011 its name was the *Organisation of the Islamic Conference*. Bangladesh is a member, and the OIC set up the **Islamic University of Technology (IUT)** in Gazipur, near Dhaka.
+
+   **Remember for the exam**
+
+   | Organization | Headquarters |
+   |---|---|
+   | OIC | Jeddah, Saudi Arabia |
+   | GCC | Riyadh, Saudi Arabia |
+   | Arab League | Cairo, Egypt |
+   | OPEC | Vienna, Austria |
+
+   </details>
+
+84. **পারস্য উপসাগরের আঞ্চলিক জোটের নাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** জিসিসি
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: GCC (Gulf Cooperation Council).** The regional alliance of the Arab countries of the Persian Gulf is the **Gulf Cooperation Council**, usually called the **GCC**.
+
+   A *regional alliance* is a group of nearby countries that work together on trade, economy, security and culture. The GCC was formed in **1981**, and its headquarters is in **Riyadh, Saudi Arabia**. It has **six members**, all Arab monarchies on the Persian Gulf:
+   - Saudi Arabia
+   - United Arab Emirates (UAE)
+   - Kuwait
+   - Qatar
+   - Bahrain
+   - Oman
+
+   **Remember for the exam**
+   - Full form: **Gulf Cooperation Council**.
+   - Founded: **1981**.
+   - Headquarters: **Riyadh**.
+   - Members: **6** (Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman).
+   - Iran and Iraq also border the Persian Gulf but are **not** GCC members.
+
+   </details>
+
+85. **ট্রাফালগার স্কয়ার কোথায় অবস্থিত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** লন্ডন
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: London.** Trafalgar Square is a famous public square in central **London** (in the City of Westminster), United Kingdom.
+
+   The square is named after the **Battle of Trafalgar** (21 October 1805), a British naval victory over the fleets of France and Spain off Cape Trafalgar in Spain. The British commander, Admiral **Horatio Nelson**, was killed in that battle. **Nelson's Column**, a tall column with Nelson's statue on top, stands in the middle of the square and is guarded by four large bronze lions. The **National Gallery** (a major art museum) stands on the north side of the square.
+
+   **Remember for the exam**
+
+   | Famous square | City |
+   |---|---|
+   | Trafalgar Square | London |
+   | Tiananmen Square | Beijing |
+   | Red Square | Moscow |
+   | Tahrir Square | Cairo |
+   | Times Square | New York |
+
+   </details>
+
+86. **What is the name of Russian foreign minister?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+   (a) Sergey Lavrov  
+   (b) Ivar Igor  
+   (c) Sergei Shoigu  
+   (d) Dmytro Khuleba  
+   **Ans: a**
+
+   answer: a — Sergey Lavrov  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Sergey Lavrov.** Sergey Lavrov has been Russia's Minister of Foreign Affairs since 2004, so he held the post at the time of this December 2022 exam (and he still held it in late 2025).
+
+   A *foreign minister* is the cabinet member who runs a country's relations with other countries: talks, treaties and embassies. President Vladimir Putin appointed Lavrov in 2004. Before that he was Russia's Permanent Representative (ambassador) to the United Nations in New York. Because he has served so long, he is one of the best-known diplomats in the world and appears often in news about the Russia–Ukraine war.
+
+   **Why the other options are wrong:**
+   - (b) Ivar Igor — not a Russian minister; it looks like a garbled form of Igor Ivanov, who was Lavrov's predecessor (1998–2004).
+   - (c) Sergei Shoigu — he was Russia's **Defence** Minister (2012 to May 2024), not foreign minister. In 2024 Andrei Belousov replaced him and Shoigu became Secretary of the Security Council.
+   - (d) Dmytro Kuleba — he was **Ukraine's** foreign minister (until September 2024), not Russia's.
+
+   **Remember for the exam:**
+
+   | Person | Post (as of the 2022 exam) |
+   |---|---|
+   | Vladimir Putin | President of Russia |
+   | Sergey Lavrov | Foreign Minister of Russia (since 2004) |
+   | Sergei Shoigu | Defence Minister of Russia (until May 2024) |
+   | Dmytro Kuleba | Foreign Minister of Ukraine (until Sept 2024) |
+   | Volodymyr Zelenskyy | President of Ukraine |
+
+   </details>
+
+87. **NATO কোন বছর প্রতিষ্ঠিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+   (ক) ১৯৪৯  
+   (খ) ১৯৫৪  
+   (গ) ১৯৫৫  
+   (ঘ) ১৯৫৬  
+   **উত্তর: ক**
+
+   answer: ক — ১৯৪৯  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) 1949.** NATO (North Atlantic Treaty Organization) was created when 12 countries signed the North Atlantic Treaty in Washington, D.C. on **4 April 1949**.
+
+   NATO is a *military alliance*: a group of countries that promise to defend each other. Its key rule is **Article 5**, which says an armed attack on one member is treated as an attack on all. It was formed after World War II, at the start of the Cold War, to protect Western Europe and North America against the Soviet Union. The 12 founders were Belgium, Canada, Denmark, France, Iceland, Italy, Luxembourg, the Netherlands, Norway, Portugal, the United Kingdom and the United States. Its headquarters is in **Brussels, Belgium**.
+
+   **Why the other options are wrong:**
+   - (খ) 1954 — the year SEATO (South-East Asia Treaty Organization) was formed, not NATO.
+   - (গ) 1955 — the year the Soviet-led **Warsaw Pact** was formed, as a reply to NATO.
+   - (ঘ) 1956 — not linked to NATO's founding.
+
+   **Remember for the exam:**
+   - Treaty signed: 4 April 1949, Washington D.C. — founding members: 12.
+   - Headquarters: Brussels, Belgium.
+   - Members: 30 at the time of this 2022 exam; Finland joined in 2023 and Sweden in 2024, making 32.
+   - Rival bloc in the Cold War: Warsaw Pact (1955), dissolved in 1991.
+
+   </details>
+
+88. **কোন দেশটির ভেটো ক্ষমতা নেই?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) যুক্তরাষ্ট্র  
+   (খ) যুক্তরাজ্য  
+   (গ) রাশিয়া  
+   (ঘ) জার্মানি  
+   **উত্তর: ঘ**
+
+   answer: ঘ — জার্মানি  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Germany.** Only the five **permanent members** of the UN Security Council have veto power, and Germany is not one of them.
+
+   The UN Security Council has 15 members. Five are *permanent* (they never leave): **China, France, Russia, the United Kingdom and the United States** — often called the **P5**. The other 10 are *non-permanent* members, elected by the General Assembly for two-year terms. A *veto* means "I forbid": if any one P5 member votes "no" on an important (non-procedural) resolution, that resolution fails, even if all the other members vote "yes". Abstaining or being absent does not count as a veto.
+
+   **Why the other options are wrong:**
+   - (ক) USA, (খ) UK, (গ) Russia — all three are permanent members, so all three have the veto.
+
+   **Remember for the exam:**
+
+   | Point | Fact |
+   |---|---|
+   | Total Security Council members | 15 |
+   | Permanent members (veto holders) | 5 — China, France, Russia, UK, USA |
+   | Non-permanent members | 10, elected for 2 years |
+   | Votes needed to pass a resolution | 9, with no P5 veto |
+   | Countries seeking a permanent seat (G4) | Germany, Japan, India, Brazil |
+
+   </details>
+
+89. **কোন দেশটি Group of Seven (G-7) এর সদস্য নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) কানাডা  
+   (খ) ইতালি  
+   (গ) সুইডেন  
+   (ঘ) জাপান  
+   **উত্তর: গ**
+
+   answer: গ — সুইডেন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Sweden.** The G7 (Group of Seven) has exactly seven member countries — Canada, France, Germany, Italy, Japan, the United Kingdom and the United States — and Sweden is not one of them.
+
+   The G7 is an informal club of large, rich, industrialised democracies. Their leaders meet once a year at a summit to talk about the world economy, security, climate and other big issues. It has no permanent office or charter. The **European Union** also takes part in every meeting, but it is not counted as one of the "seven". Russia joined in the late 1990s (making it the G8) but was suspended in 2014 after it annexed Crimea, so the group went back to being the G7.
+
+   **Why the other options are wrong:**
+   - (ক) Canada — a G7 member (joined in 1976).
+   - (খ) Italy — a G7 member.
+   - (ঘ) Japan — a G7 member and the only Asian member.
+
+   **Remember for the exam:**
+   - G7 members: USA, UK, France, Germany, Italy, Canada, Japan (+ EU as a participant).
+   - Only Asian member: Japan.
+   - G8 = G7 + Russia; Russia was suspended in 2014.
+   - G20 is a bigger group of 19 countries plus the EU (and the African Union since 2023).
+
+   </details>
+
+90. **এশীয় উন্নয়ন ব্যাংক এর সদর দপ্তর কোথায়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) হংকং  
+   (খ) সিঙ্গাপুর  
+   (গ) ম্যানিলা  
+   (ঘ) ব্যাংকক  
+   **উত্তর: গ**
+
+   answer: গ — ম্যানিলা  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Manila.** The Asian Development Bank (ADB) has its headquarters in Metro Manila, the Philippines (6 ADB Avenue, Mandaluyong City).
+
+   ADB is a *regional development bank*: a bank owned by many governments that lends money and gives grants and technical help to poorer countries in a region, here Asia and the Pacific. It funds roads, power plants, water supply, schools and similar projects. ADB was founded on **19 December 1966**. Its members include countries from inside the region and rich donor countries from outside it. Japan and the United States are its largest shareholders, and its president has always been Japanese. Bangladesh is a member and one of its big borrowers.
+
+   **Why the other options are wrong:**
+   - (ক) Hong Kong — not the home of ADB.
+   - (খ) Singapore — hosts the APEC Secretariat, not ADB.
+   - (ঘ) Bangkok — hosts UN ESCAP (Economic and Social Commission for Asia and the Pacific), not ADB.
+
+   **Remember for the exam:**
+
+   | Bank | Headquarters |
+   |---|---|
+   | Asian Development Bank (ADB) | Manila, Philippines |
+   | Asian Infrastructure Investment Bank (AIIB) | Beijing, China |
+   | Islamic Development Bank (IsDB) | Jeddah, Saudi Arabia |
+   | World Bank and IMF | Washington, D.C., USA |
+   | New Development Bank (BRICS bank) | Shanghai, China |
+
+   </details>
+
+91. **জনসংখ্যার ভিত্তিতে সবচেয়ে বড় মুসলিম দেশ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+   (ক) বাংলাদেশ  
+   (খ) ইন্দোনেশিয়া  
+   (গ) মালয়েশিয়া  
+   (ঘ) সৌদি আরব  
+   **উত্তর: খ**
+
+   answer: খ — ইন্দোনেশিয়া  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Indonesia.** Indonesia has the largest number of Muslims of any country in the world — more than 200 million people, about 13% of all Muslims on Earth.
+
+   The question asks about the *number* of Muslims (population), not the *percentage* of Muslims. Indonesia is the fourth most populous country in the world, and almost 87% of its people are Muslim, so its Muslim population is bigger than that of any other country. Pew Research Center has ranked Indonesia first in every one of its global estimates (for example about 209 million Muslims in its 2015 figures).
+
+   **Why the other options are wrong:**
+   - (ক) Bangladesh — about 91% of its people are Muslim, but its total population is smaller than Indonesia's, Pakistan's or India's, so it is not first.
+   - (গ) Malaysia — a Muslim-majority country, but its total population is small (only a few tens of millions).
+   - (ঘ) Saudi Arabia — the birthplace of Islam and home to Makkah and Madinah, but its population is far smaller.
+
+   **Remember for the exam:**
+   - Largest Muslim population: **Indonesia**. Pakistan, India and Bangladesh come next (the exact order between them changes with the source and year).
+   - Indonesia is the largest country in the world made up of islands (an *archipelago*); capital Jakarta.
+   - "Largest Muslim population" (count) is different from "highest share of Muslims" (percentage).
+
+   </details>
+
+92. **ভারতের কোন রাজ্য Seven Sisters এর অন্তর্ভুক্ত নয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+   (ক) হিমাচল  
+   (খ) অরুণাচল  
+   (গ) নাগাল্যান্ড  
+   (ঘ) সিকিম
+
+   answer: ক — হিমাচল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Himachal Pradesh** (the given key). Himachal Pradesh is a Himalayan state in **north** India, far from the north-east, so it is not one of the Seven Sisters. Note: (ঘ) Sikkim is also not one of the Seven Sisters, so this question has two defensible answers.
+
+   The **Seven Sisters** are the seven neighbouring states of north-east India: **Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland and Tripura**. They are joined to the rest of India only by the narrow **Siliguri Corridor** (the "Chicken's Neck"), a strip of West Bengal about 20 km wide. Four of them — Assam, Meghalaya, Tripura and Mizoram — share a border with Bangladesh, which is why the topic is common in Bangladeshi exams. **Sikkim** joined India in 1975 and lies west of the Siliguri Corridor, apart from the seven; it is counted as the eighth north-eastern state and is nicknamed the "brother" of the Seven Sisters.
+
+   **Why the other options are wrong (or weaker):**
+   - (খ) Arunachal Pradesh — one of the Seven Sisters.
+   - (গ) Nagaland — one of the Seven Sisters.
+   - (ঘ) Sikkim — also not a Seven Sister, so it is a second correct choice; the key picks Himachal because it is not even in the north-east.
+
+   **Remember for the exam:**
+   - Seven Sisters: Arunachal, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura.
+   - The "brother": Sikkim.
+   - Link to mainland India: Siliguri Corridor ("Chicken's Neck") in West Bengal.
+
+   </details>
+
+93. **CIRDAP এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) ব্যাংকক  
+   (খ) রাওয়ালপিন্ডি  
+   (গ) ঢাকা  
+   (ঘ) নয়াদিল্লী
+
+   answer: গ — ঢাকা  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Dhaka.** CIRDAP (Centre on Integrated Rural Development for Asia and the Pacific) has its headquarters in Dhaka, at Chameli House, 17 Topkhana Road.
+
+   CIRDAP is an *intergovernmental organisation* — a body set up by several governments together — that works on **rural development and poverty reduction** in Asia and the Pacific. It does research, trains officials and shares good practices on farming, rural jobs and village development. It was set up on **6 July 1979** with the support of the UN Food and Agriculture Organization (FAO). It began with six members and now has 15, including Bangladesh, India, Pakistan, Nepal, Sri Lanka, Indonesia, Malaysia, Thailand, Vietnam and the Philippines.
+
+   **Why the other options are wrong:**
+   - (ক) Bangkok — home of UN ESCAP, not CIRDAP.
+   - (খ) Rawalpindi — no such regional body is based there.
+   - (ঘ) New Delhi — not CIRDAP's seat.
+
+   **Remember for the exam — international bodies based in Dhaka:**
+   - CIRDAP — Chameli House, Topkhana Road, Dhaka (est. 1979).
+   - BIMSTEC Permanent Secretariat — Dhaka.
+   - SAARC Agriculture Centre — Dhaka.
+   - (By contrast, the SAARC Secretariat is in Kathmandu, Nepal.)
+
+   </details>
+
+94. **মানব উন্নয়ন সূচক (HDI) কোন সংস্থা প্রকাশ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+   (ক) UNDP  
+   (খ) ILO  
+   (গ) UNEPA  
+   (ঘ) ICJ
+
+   answer: ক — UNDP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) UNDP.** The Human Development Index (HDI) is published by the **United Nations Development Programme (UNDP)** in its yearly *Human Development Report*.
+
+   The HDI is a number between 0 and 1 that shows how well people in a country live, not just how much money the country makes. It combines three things: a **long and healthy life** (life expectancy at birth), **knowledge** (years of schooling) and a **decent standard of living** (income per person, GNI per capita). The first Human Development Report came out in **1990**. It was led by the Pakistani economist **Mahbub ul Haq**, with the Indian economist **Amartya Sen** as a key adviser. Before this, "development" was mostly measured by economic growth alone.
+
+   **Why the other options are wrong:**
+   - (খ) ILO — the International Labour Organization deals with workers' rights and jobs.
+   - (গ) UNEPA — no such body; it is probably a misprint of UNFPA (the UN population fund) or UNEP (the UN environment programme), neither of which publishes the HDI.
+   - (ঘ) ICJ — the International Court of Justice is the UN's court in The Hague; it settles disputes between states.
+
+   **Remember for the exam:**
+
+   | Index / report | Published by |
+   |---|---|
+   | Human Development Index (HDI) | UNDP |
+   | World Happiness Report | UN Sustainable Development Solutions Network |
+   | Global Gender Gap Index | World Economic Forum |
+   | Corruption Perceptions Index | Transparency International |
+
+   </details>
+
+95. **পৃথিবীর সর্বাপেক্ষা জ্বালানি তেল উৎপাদনকারী দেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+   (ক) সৌদি আরব  
+   (খ) যুক্তরাষ্ট্র  
+   (গ) সংযুক্ত আরব আমিরাত  
+   (ঘ) ইরান
+
+   answer: খ — যুক্তরাষ্ট্র  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) United States.** The USA has been the world's largest crude oil producer since 2018, and it was still first in 2022 (the year of this exam).
+
+   The US Energy Information Administration (EIA) reports that in 2022 the United States produced about **14.7%** of the world's crude oil, ahead of Saudi Arabia (about 13.2%) and Russia (about 12.7%). The big jump came from *shale oil*: oil trapped in tight rock layers that is pulled out using **fracking** (hydraulic fracturing — pumping water, sand and chemicals at high pressure to crack the rock) together with horizontal drilling. Many older textbooks still say Saudi Arabia, because it was number one for many years before shale production took off.
+
+   **Why the other options are wrong:**
+   - (ক) Saudi Arabia — second in production; it is, however, the biggest crude oil **exporter**.
+   - (গ) United Arab Emirates — a large producer, but well behind the top three.
+   - (ঘ) Iran — has large reserves, but its output is much lower, partly because of sanctions.
+
+   **Remember for the exam:**
+   - Largest crude oil producer: **USA** (since 2018).
+   - Top three producers (2022): USA, Saudi Arabia, Russia.
+   - Largest crude oil exporter: Saudi Arabia.
+   - Largest proven oil reserves: Venezuela.
+   - OPEC headquarters: Vienna, Austria.
+
+   </details>
+
+96. **জাতিসংঘের কোন অঙ্গ সংস্থা কোনো দেশের LDC থেকে Developing Country এবং Developing Country থেকে Developed Country এর বিষয়টি নির্ধারণ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+   (ক) সাধারণ পরিষদ  
+   (খ) নিরাপত্তা পরিষদ  
+   (গ) জাতিসংঘ  
+   (ঘ) অর্থনৈতিক ও সামাজিক পরিষদ
+
+   answer: ঘ — অর্থনৈতিক ও সামাজিক পরিষদ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Economic and Social Council (ECOSOC).** Decisions on whether a country leaves the Least Developed Country (LDC) list are prepared inside ECOSOC, through its expert body called the **Committee for Development Policy (CDP)**.
+
+   The CDP is a group of independent experts that works under ECOSOC. Every three years it holds a **triennial review** and checks each country against three criteria: **GNI per capita** (average income), the **Human Assets Index** (health and education) and the **Economic and Environmental Vulnerability Index** (how easily shocks can hurt the economy). If a country meets the thresholds in two reviews in a row, the CDP recommends its *graduation* (moving out of the LDC category) to ECOSOC. ECOSOC endorses it, and the General Assembly then formally takes note. Bangladesh met the criteria for the first time in the 2018 review and was recommended for graduation in the 2021 review, with a five-year preparation period.
+
+   **Why the other options are wrong:**
+   - (ক) General Assembly — it only gives the final formal approval at the end; the assessment is not done there.
+   - (খ) Security Council — deals with peace and security, not development status.
+   - (গ) "United Nations" — this is the whole organisation, not a specific organ, so it is not a precise answer.
+
+   **Remember for the exam:**
+   - LDC criteria: GNI per capita, Human Assets Index (HAI), Economic and Environmental Vulnerability Index (EVI).
+   - Review body: Committee for Development Policy (CDP), under ECOSOC; review every 3 years.
+   - Bangladesh: first met the criteria in 2018; recommended for graduation in 2021.
+
+   </details>
+
+97. **ফ্রান্সের সম্রাট নেপোলিয়ান মারা যান কোথায়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+   (ক) ওয়াটার লু-তে  
+   (খ) ভার্সাইন নগরীতে  
+   (গ) সেন্ট হেলেনা দ্বীপে  
+   (ঘ) দ্বীপ এলবাইতে
+
+   answer: গ — সেন্ট হেলেনা দ্বীপে  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Saint Helena island.** Napoleon Bonaparte died in exile on the island of Saint Helena in the South Atlantic Ocean on **5 May 1821**.
+
+   After his final defeat at the **Battle of Waterloo** (18 June 1815), Napoleon gave up power for the second time. The British sent him to Saint Helena, a tiny, very remote British island far off the coast of Africa, so that he could never escape again. He lived there for about six years and died at the age of 51. In 1840 his body was brought back to Paris and buried with great honour.
+
+   **Why the other options are wrong:**
+   - (ক) Waterloo — the place of his last battle (1815), not his death.
+   - (খ) Versailles — the royal palace near Paris of the French kings; Napoleon did not die there.
+   - (ঘ) Elba — his **first** exile (1814). He escaped from Elba in 1815 and returned to power for the "Hundred Days".
+
+   **Remember for the exam:**
+
+   | Year | Event |
+   |---|---|
+   | 1804 | Napoleon crowns himself Emperor of the French |
+   | 1814 | First exile, to Elba (Mediterranean) |
+   | 1815 | Escapes, then loses at Waterloo (present-day Belgium) |
+   | 1815–1821 | Second exile, on Saint Helena (South Atlantic) |
+   | 5 May 1821 | Dies on Saint Helena |
+
+   </details>
+
+98. **গুড ফ্রাইডে চুক্তি কোন দেশের শান্তির জন্য হয়েছিল?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) ডেনমার্ক  
+   (খ) নরওয়ে  
+   (গ) আয়ারল্যান্ড  
+   (ঘ) উত্তর কোরিয়া
+
+   answer: গ — আয়ারল্যান্ড  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Ireland** — more exactly, **Northern Ireland**. The Good Friday Agreement (also called the Belfast Agreement) was signed on **10 April 1998** to bring peace to Northern Ireland.
+
+   Northern Ireland is part of the United Kingdom, on the island of Ireland. For about 30 years (late 1960s to 1998) it suffered a violent conflict called **"the Troubles"** between *unionists* (mostly Protestant, who wanted to stay in the UK) and *nationalists* (mostly Catholic, who wanted to join the Republic of Ireland). About 3,600 people were killed. The agreement was signed on Good Friday, a Christian holy day, which gave it its name. It created a power-sharing government in which both communities share power, and it was approved by referendums in both parts of Ireland in May 1998. The British and Irish governments both signed it.
+
+   **Why the other options are wrong:**
+   - (ক) Denmark and (খ) Norway — no such peace conflict; Norway is known for hosting the Oslo Accords (Israel–Palestine, 1993).
+   - (ঘ) North Korea — the Korean War has only an armistice (1953), not a Good Friday Agreement.
+
+   **Remember for the exam:**
+   - Good Friday / Belfast Agreement: 10 April 1998, Northern Ireland.
+   - Approved by referendums in Ireland and Northern Ireland on 22 May 1998.
+   - Oslo Accords (1993): Israel and the PLO.
+   - Camp David Accords (1978): Egypt and Israel.
+
+   </details>
+
+99. **গ্রীনল্যান্ড কোন দেশ দ্বারা শাসিত অথবা নিয়ন্ত্রিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) যুক্তরাষ্ট্র  
+   (খ) যুক্তরাজ্য  
+   (গ) ডেনমার্ক  
+   (ঘ) ফিনল্যান্ড
+
+   answer: গ — ডেনমার্ক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Denmark.** Greenland is an **autonomous territory** inside the Kingdom of Denmark.
+
+   *Autonomous* means it runs most of its own affairs. Greenland has its own parliament and government, which handle things like schools, health and natural resources. Denmark still controls its **foreign affairs and defence**, and the Danish monarch is Greenland's head of state. Greenland got *home rule* in 1979, and on **21 June 2009** a stronger *Self-Government Act* came into force, which also lets Greenlanders choose independence by referendum in the future. Greenland is the **largest island in the world**, and its capital is Nuuk.
+
+   **Why the other options are wrong:**
+   - (ক) United States — has an air base in Greenland and has shown interest in buying it, but does not govern it.
+   - (খ) United Kingdom — has no control over Greenland.
+   - (ঘ) Finland — has no link to Greenland.
+
+   **Remember for the exam:**
+   - Greenland: world's largest island; capital Nuuk; part of the Kingdom of Denmark.
+   - Home rule 1979; self-government 21 June 2009.
+   - The **Faroe Islands** are the other self-governing territory of Denmark.
+
+   </details>
+
+100. **Which country has Bengali as official language in Africa?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) South Africa  
+   (b) Sierra leone  
+   (c) Ghana  
+   (d) Somalia  
+   **Ans: b**
+
+   answer: b — Sierra leone  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Sierra Leone.** In 2002 the West African country Sierra Leone declared Bangla (Bengali) an **honorary official language**, to thank Bangladeshi UN peacekeepers.
+
+   Sierra Leone suffered a brutal civil war from 1991 to 2002. Bangladesh sent one of the largest troop contingents to the UN mission there (UNAMSIL). Besides keeping the peace, Bangladeshi soldiers built roads and helped local people, and many locals learned some Bangla. In December 2002 President **Ahmad Tejan Kabbah** announced the honour while opening a road built by the Bangladeshi troops. Note that it was a **symbolic** gesture: no law made Bangla a working official language, and **English** remains Sierra Leone's real official language. Exams, however, accept Sierra Leone as the answer.
+
+   **Why the other options are wrong:**
+   - (a) South Africa — has 12 official languages (such as Zulu, Xhosa, Afrikaans, English), not Bangla.
+   - (c) Ghana — official language is English.
+   - (d) Somalia — official languages are Somali and Arabic.
+
+   **Remember for the exam:**
+   - Bangla honoured as an official language in Africa: **Sierra Leone** (2002, honorary).
+   - Reason: thanks to Bangladeshi UN peacekeepers (UNAMSIL mission).
+   - In India, Bangla is an official language of **West Bengal** and **Tripura**.
+   - **21 February** is International Mother Language Day, declared by UNESCO in 1999.
+
+   </details>
+
+101. **ন্যাশনাল কংগ্রেস কত সালে গঠিত হয়?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+   **Ans:** ১৮৮৫ সালে
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 1885.** The Indian National Congress was founded on **28 December 1885** in Bombay (now Mumbai).
+
+   The Congress began as a platform where educated Indians could put their demands to the British rulers. Its first session was held at Gokuldas Tejpal Sanskrit College in Bombay from 28 to 31 December 1885, with **72 delegates**. A retired British civil servant, **Allan Octavian Hume (A. O. Hume)**, played the main role in organising it. The first president was the Bengali barrister **Womesh Chunder Bonnerjee (W. C. Bonnerjee)**. Over time the Congress grew into the main party of the Indian independence movement, led later by leaders such as Gandhi and Nehru.
+
+   **Remember for the exam:**
+
+   | Point | Fact |
+   |---|---|
+   | Founded | 28 December 1885, Bombay |
+   | Main organiser | A. O. Hume |
+   | First president | W. C. Bonnerjee |
+   | Delegates at first session | 72 |
+   | All-India Muslim League | founded 1906, Dhaka |
+
+   </details>
+
+102. **World Trade Organization (WTO)- এর সদর দপ্তর কোথায় অবস্থিত?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+   **Ans:** জেনেভা
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Geneva, Switzerland.** The World Trade Organization (WTO) has its headquarters in Geneva, in a building called the Centre William Rappard.
+
+   The WTO is the international body that sets and checks the **rules of trade** between countries. It helps countries lower trade barriers (such as import taxes, called *tariffs*), and it settles trade disputes between members. It started work on **1 January 1995**, after the Uruguay Round of talks (1986–1994). It replaced the older **GATT** (General Agreement on Tariffs and Trade, 1947), although GATT's rules still live on inside the WTO agreements. Bangladesh is a founding member.
+
+   **Remember for the exam:**
+   - WTO: founded 1 January 1995; headquarters Geneva; replaced GATT.
+   - Members: 164 at the time of this 2022 exam, 166 today.
+   - Highest decision body: the Ministerial Conference, which meets about every two years.
+   - Other Geneva bodies: WHO, ILO, UNHCR, Red Cross (ICRC).
+
+   </details>
+
+103. **দক্ষিণ এশিয়ার দীর্ঘতম টাওয়ার কোথায় অবস্থিত? **Ans: কলম্বো**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Colombo (Sri Lanka).** The **Lotus Tower** in Colombo is the tallest tower in South Asia — about **350 m** (351.5 m by some measurements).
+
+   The Lotus Tower (also called Colombo Lotus Tower) is shaped like a lotus flower in bud, a symbol of purity in Sri Lankan culture. It is a *self-supported tower*, meaning it stands on its own without steel cables holding it up. It is used mainly for TV and radio broadcasting and telecommunications, and it also has an observation deck, restaurants and shops for visitors. It has been the tallest structure in South Asia since 2019. Sources give slightly different heights (350 m, 351.5 m or 356 m), but all agree it is the tallest.
+
+   **Remember for the exam:**
+   - Tallest tower in South Asia: **Lotus Tower, Colombo, Sri Lanka** (about 350 m).
+   - It is a self-supported tower; a taller guyed radio mast in India (held up by cables) is not counted as a tower.
+   - Tallest building in the world: **Burj Khalifa**, Dubai (about 828 m).
+
+   </details>
+
+104. **International Day for Total Elimination of Nuclear Weapons 2022? **Ans: ২৬ সেপ্টেম্বর**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 26 September.** The International Day for the Total Elimination of Nuclear Weapons is observed every year on **26 September**, including in 2022.
+
+   The UN General Assembly declared this day in December 2013 (resolution 68/32). The date marks a high-level General Assembly meeting on nuclear disarmament held on 26 September 2013 in New York. The day has been observed every year since 2014. Its aim is to raise public awareness and educate people about why nuclear weapons should be completely removed from the world. *Nuclear disarmament* means reducing and finally destroying all nuclear weapons.
+
+   **Remember for the exam:**
+
+   | Day | Date |
+   |---|---|
+   | International Day for the Total Elimination of Nuclear Weapons | 26 September |
+   | International Day against Nuclear Tests | 29 August |
+   | Hiroshima atomic bombing | 6 August 1945 |
+   | Nagasaki atomic bombing | 9 August 1945 |
+
+   </details>
+
+105. **আন্তর্জাতিক ট্রান্সলেশন দিবসের থিম কি? **Ans: A world without Barriers**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: "A World without Barriers".** This was the theme of **International Translation Day 2022**.
+
+   International Translation Day is celebrated every year on **30 September**, the feast day of **St. Jerome**, who translated the Bible into Latin and is called the patron saint of translators. The UN recognised the day in 2017. Its goal is to honour the work of translators and interpreters, who help people of different languages understand each other. The full 2022 theme set by the International Federation of Translators (FIT) was *"A World without Barriers: The Role of Language Professionals in Building Culture, Understanding and Lasting Peace"*. Some events used a different subtitle (for example on indigenous languages), but the core phrase "A World without Barriers" is the same everywhere.
+
+   **Remember for the exam:**
+   - International Translation Day: **30 September** (St. Jerome's feast day).
+   - 2022 theme: **A World without Barriers**.
+   - Theme chosen by: International Federation of Translators (FIT).
+   - International Mother Language Day: 21 February (UNESCO).
+
+   </details>
+
+106. **নোবেল পুরস্কার ২০২২, সাহিত্যে নোবেল কে পেয়েছেন **Ans: এনি আরনেল**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Annie Ernaux (France).** The French writer Annie Ernaux won the **Nobel Prize in Literature 2022**. The answer printed with the question is a misspelling of her name.
+
+   Annie Ernaux was born in 1940 in Lillebonne, France. She writes short books based on her own life — about her family, social class, shame and the lives of women — in a very plain, direct style. Because her books mix memoir and fiction, they are often called *autobiographical* writing. The Swedish Academy praised her for "the courage and clinical acuity" with which she uncovers the roots of personal memory. She is the first French woman to win the Literature prize. Her well-known books include *The Years*, *A Man's Place* and *Happening*.
+
+   **Remember for the exam:**
+
+   | Item | Fact |
+   |---|---|
+   | Nobel Literature 2022 | Annie Ernaux (France) |
+   | Nobel Peace 2022 | Ales Bialiatski (Belarus) with Memorial (Russia) and Center for Civil Liberties (Ukraine) |
+   | Nobel prizes awarded by | Swedish Academy (Literature); Norwegian Nobel Committee (Peace) |
+
+   </details>
+
+107. **MoTiV কোন দেশের প্রতিষ্ঠান?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: উগান্ডা
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Uganda.** MoTIV is a creative hub and *makerspace* in Kampala, the capital of Uganda.
+
+   A *makerspace* is a shared workshop where young entrepreneurs, designers and artists can use tools and machines, get training and sell what they make. MoTIV was set up in March 2020 in an old vehicle workshop in the Bugolobi industrial area of Kampala, and it is described as **East Africa's largest makerspace**. It is part of the Innovation Village network and is supported by the Mastercard Foundation. It is asked in Bangladeshi exams because in **2021 MoTIV won the first UNESCO–Bangladesh prize for the creative economy**, a prize funded by Bangladesh and given through UNESCO.
+
+   **Remember for the exam:**
+   - MoTIV: makerspace / creative hub in **Kampala, Uganda**.
+   - Won the inaugural UNESCO–Bangladesh prize for the creative economy (2021).
+   - Uganda: capital Kampala; East African country on Lake Victoria.
+
+   </details>
+
+108. **SDG এর Goal কয়টি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ১৭ টি
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 17.** The Sustainable Development Goals (SDGs) have **17 goals** and **169 targets**.
+
+   The SDGs are a shared plan, adopted by all UN member states in **September 2015** under the *2030 Agenda for Sustainable Development*, to end poverty, protect the planet and improve lives by **2030**. *Sustainable development* means meeting today's needs without harming the ability of future generations to meet theirs. The SDGs replaced the **Millennium Development Goals (MDGs)**, which had 8 goals for the period 2000–2015. Unlike the MDGs, the SDGs apply to every country, rich and poor.
+
+   **Remember for the exam:**
+
+   | Point | SDGs | MDGs |
+   |---|---|---|
+   | Number of goals | 17 | 8 |
+   | Targets | 169 | (fewer, grouped under 8 goals) |
+   | Period | 2016–2030 | 2000–2015 |
+   | Adopted | 25 September 2015 | September 2000 |
+
+   - Goal 1: No Poverty; Goal 2: Zero Hunger; Goal 4: Quality Education; Goal 13: Climate Action; Goal 17: Partnerships for the Goals.
+
+   </details>
+
+109. **প্লেগ মহামারী/ব্ল্যাক ডেথ শুরু হয় কোথায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+   (ক) স্পেন  
+   (খ) ফ্রান্স  
+   (গ) ইতালী  
+   (ঘ) রাশিয়া
+
+   answer: গ — ইতালী  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Italy.** Among the options, the Black Death entered Western Europe through Italy: in **October 1347** Genoese ships from the Black Sea brought the plague to the port of **Messina in Sicily**, and from there it spread across Europe.
+
+   The *Black Death* was a huge outbreak of **bubonic plague**, a disease caused by the bacterium *Yersinia pestis* and spread mainly by fleas living on rats. The disease itself began in **Central Asia**. It reached the Black Sea port of **Caffa** (in Crimea), which Mongol forces were attacking. Italian (Genoese) traders fled Caffa by ship and carried the plague to Sicily. From Sicily it moved to mainland Italy and to Marseille in France, and then to the rest of Europe. Between 1347 and 1351 it killed roughly one-third of Europe's people. So, strictly, the pandemic began in Asia, but its spread into Europe began in Italy, which is the answer the exam expects.
+
+   **Why the other options are wrong:**
+   - (ক) Spain — the plague reached Spain later, after spreading from Italy and France.
+   - (খ) France — Marseille was infected soon after Messina, so France was not the starting point.
+   - (ঘ) Russia — Caffa in Crimea was a Genoese trading colony on the Black Sea; the plague reached Russian lands only some years later.
+
+   **Remember for the exam:**
+   - Black Death: 1347–1351; bubonic plague; cause *Yersinia pestis*, carried by rat fleas.
+   - Origin: Central Asia → Caffa (Crimea) → Messina, Sicily (Italy), October 1347.
+   - Death toll: about one-third of Europe's population (25–30 million by common estimates).
+
+   </details>
+
+110. **বর্তমান বিশ্বের কোন দেশটির সংবিধানকে "শান্তি সংবিধান" বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) সুইজারল্যান্ড  
+   (খ) সুইডেন  
+   (গ) জার্মান  
+   (ঘ) জাপান
+
+   answer: ঘ — জাপান  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Japan.** Japan's constitution is called the **"Peace Constitution"** because its **Article 9** gives up war forever as a way to settle international disputes.
+
+   After Japan lost World War II, a new constitution was written during the Allied (mainly US) occupation. It was promulgated on 3 November 1946 and came into force on **3 May 1947**. Article 9 has two parts: the first says the Japanese people **renounce war** as a sovereign right, and the second says Japan will **not keep land, sea or air forces** with war potential. In practice Japan still has the **Self-Defense Forces**, which the government explains as forces for defence only. Remarkably, the constitution has never been amended since 1947.
+
+   **Why the other options are wrong:**
+   - (ক) Switzerland — famous for its long policy of **neutrality**, but its constitution is not called the peace constitution.
+   - (খ) Sweden — also long neutral, but not this term.
+   - (গ) Germany — its post-war constitution is called the **Basic Law** (Grundgesetz, 1949).
+
+   **Remember for the exam:**
+   - Peace Constitution: **Japan**, Article 9; in force since 3 May 1947.
+   - Japan's armed forces: Self-Defense Forces.
+   - Germany's constitution: Basic Law (1949).
+   - Unwritten constitution: United Kingdom.
+
+   </details>
+
+111. **বিশ্বে প্রথম দেশ হিসেবে করোনা গণটিকা প্রদান কার্যক্রম শুরু করে কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) যুক্তরাজ্য  
+   (খ) যুক্তরাষ্ট্র  
+   (গ) জার্মানী  
+   (ঘ) ইতালী
+
+   answer: ক — যুক্তরাজ্য  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) United Kingdom.** The UK began the world's first mass vaccination programme with a fully tested and approved COVID-19 vaccine on **8 December 2020**.
+
+   On 2 December 2020 the UK's medicines regulator approved the **Pfizer–BioNTech** vaccine, the first country to do so. Six days later, on 8 December, the National Health Service started vaccinating people over 80 and health workers at more than 50 hospitals. The first person to get the jab was **Margaret Keenan**, a 90-year-old woman, in Coventry. Some news sources call the UK the first *Western* country to start, because a few countries had given vaccines earlier under emergency or limited use; but for mass vaccination with a clinically approved vaccine, the standard answer is the UK.
+
+   **Why the other options are wrong:**
+   - (খ) United States — began its campaign later, on 14 December 2020.
+   - (গ) Germany and (ঘ) Italy — European Union countries started together in late December 2020, after the EU approved the vaccine.
+
+   **Remember for the exam:**
+   - First approval and mass rollout of the Pfizer–BioNTech vaccine: **UK**, 8 December 2020.
+   - First person vaccinated in that rollout: Margaret Keenan (90).
+   - Pfizer–BioNTech and Moderna are **mRNA** vaccines; Oxford–AstraZeneca uses a viral vector.
+
+   </details>
+
+112. **জনসংখ্যা বৃদ্ধির হার সর্বনিম্ন কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) বুলগেরিয়া  
+   (খ) সোমালিয়া  
+   (গ) লাটভিয়া  
+   (ঘ) লিথুনিয়া
+
+   answer: ক — বুলগেরিয়া  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Bulgaria** (the given key, with a caveat). Bulgaria is widely called the **world's fastest-shrinking country**, because a low birth rate, a high death rate and heavy emigration make its population fall every year. But note that different data sources rank the three Baltic/Balkan options differently.
+
+   *Population growth rate* is the yearly percentage change in a country's population. It is negative when deaths plus people leaving are more than births plus people arriving. All three European options here have **negative** growth:
+
+   | Source | Bulgaria | Latvia | Lithuania |
+   |---|---|---|---|
+   | World Bank 2020 | -1.00% | -0.70% | -0.03% |
+   | World Bank 2022 | -0.65% | -0.27% | +0.82% |
+   | CIA World Factbook 2022 estimate | about -0.67% | about -1.11% | about -1.04% |
+
+   So World Bank figures for most recent years put Bulgaria lowest among the options, while the CIA estimate puts Latvia lowest. Because Bulgaria is the country most often named as the fastest-shrinking, the key Bulgaria is kept.
+
+   **Why the other options are wrong (or weaker):**
+   - (খ) Somalia — the opposite case: its population grows about 3% a year, one of the highest rates in the world.
+   - (গ) Latvia — also shrinking, and lowest by the CIA estimate, but not by the World Bank figures for most years.
+   - (ঘ) Lithuania — shrinking in earlier years, but it grew again in 2022 because of immigration.
+
+   **Remember for the exam:**
+   - Population falling fastest (commonly cited): **Bulgaria**; the Baltic states and other Eastern European countries are close behind.
+   - Among the fastest-growing populations: African countries such as Niger and Somalia.
+   - Main causes of decline: low fertility, emigration, ageing population.
+
+   </details>
+
+113. **এলিসি প্রাসাদ কোন দেশের প্রেসিডেন্টের বাসভবন?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) রাশিয়া  
+   (খ) ফ্রান্স  
+   (গ) বলিভিয়া  
+   (ঘ) ব্রাজিল
+
+   answer: খ — ফ্রান্স  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) France.** The **Élysée Palace** in Paris is the official residence and office of the President of France.
+
+   The palace stands on Rue du Faubourg Saint-Honoré in central Paris. It was completed in 1722 for a French nobleman and later belonged to several famous people, including Napoleon. Since the mid-19th century it has been the home of French presidents. Besides being the president's home and office, it is where the **Council of Ministers** (the French cabinet) meets every week. So in the news, "the Élysée" is often used to mean the French presidency itself.
+
+   **Why the other options are wrong:**
+   - (ক) Russia — the Russian president works from the **Kremlin** in Moscow.
+   - (গ) Bolivia and (ঘ) Brazil — their presidential palaces are in La Paz and Brasília, not the Élysée.
+
+   **Remember for the exam:**
+
+   | Official residence / office | Country and office holder |
+   |---|---|
+   | Élysée Palace, Paris | President of France |
+   | Kremlin, Moscow | President of Russia |
+   | White House, Washington | President of the USA |
+   | 10 Downing Street, London | Prime Minister of the UK |
+   | Bangabhaban, Dhaka | President of Bangladesh |
+
+   </details>
+
+114. **ওয়াটার লু কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) বেলজিয়াম  
+   (খ) ইংল্যান্ড  
+   (গ) ইতালী  
+   (ঘ) রাশিয়া
+
+   answer: ক — বেলজিয়াম  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Belgium.** Waterloo is a town in present-day **Belgium**, a little south of the capital Brussels.
+
+   Waterloo is famous for the **Battle of Waterloo**, fought on **18 June 1815**. There, the French emperor **Napoleon Bonaparte** was finally defeated by a British-led allied army under the **Duke of Wellington** and a Prussian army under **Blücher**. After this defeat Napoleon gave up power for the last time and was sent into exile on the island of Saint Helena, where he died in 1821. The battle ended the long Napoleonic Wars. In everyday English, "to meet one's Waterloo" means to suffer a final, decisive defeat.
+
+   **Why the other options are wrong:**
+   - (খ) England — London has a famous **Waterloo railway station** named after the battle, but the battlefield is not in England.
+   - (গ) Italy — Napoleon's first exile island, Elba, is Italian, but Waterloo is not.
+   - (ঘ) Russia — the site of Napoleon's failed 1812 invasion, not Waterloo.
+
+   **Remember for the exam:**
+   - Battle of Waterloo: 18 June 1815, near Brussels, Belgium.
+   - Winners: Duke of Wellington (Britain) and Blücher (Prussia).
+   - Napoleon's exiles: Elba (1814), Saint Helena (1815–1821).
+
+   </details>
+
+115. **জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) কুরিল দ্বীপপুঞ্জ  
+   (খ) গ্রেট বেরিয়ার দ্বীপ  
+   (গ) মার্শাল দ্বীপ  
+   (ঘ) দিয়াগো গর্সিয়া দ্বীপ
+
+   answer: ক — কুরিল দ্বীপপুঞ্জ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Kuril Islands.** Japan and Russia dispute the four southernmost islands of the **Kuril chain**, which Japan calls the **Northern Territories** and Russia calls the **Southern Kurils**.
+
+   The Kuril Islands are a chain of volcanic islands stretching from Japan's northern island Hokkaido to Russia's Kamchatka Peninsula. The four disputed islands are **Etorofu (Iturup), Kunashiri (Kunashir), Shikotan and the Habomai group**. Soviet forces occupied them at the end of World War II in August–September 1945, and Russia still controls them. Japan says they are Japanese land that is illegally occupied. Because of this dispute, **Japan and Russia have never signed a peace treaty** to formally end World War II.
+
+   **Why the other options are wrong:**
+   - (খ) Great Barrier Island — an island of New Zealand; not disputed by Japan and Russia.
+   - (গ) Marshall Islands — an independent Pacific island country.
+   - (ঘ) Diego Garcia — an island in the Chagos Archipelago (Indian Ocean), disputed between the UK and Mauritius and home to a US military base.
+
+   **Remember for the exam:**
+
+   | Disputed islands | Countries |
+   |---|---|
+   | Kuril Islands / Northern Territories | Japan – Russia |
+   | Senkaku (Diaoyu) Islands | Japan – China |
+   | Dokdo (Takeshima) | South Korea – Japan |
+   | Spratly Islands | China, Vietnam, Philippines, Malaysia and others |
+   | Falkland (Malvinas) Islands | UK – Argentina |
+   | Chagos Archipelago (Diego Garcia) | UK – Mauritius |
+
+   </details>
+
+116. **"Impossible is a word to be found in a fools dictionary" উক্তিটি কার?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) Plato  
+   (খ) Nepoleon  
+   (গ) Che Guevara  
+   (ঘ) Einstein
+
+   answer: খ — Nepoleon  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Napoleon.** The famous line "Impossible is a word to be found only in the dictionary of fools" is popularly credited to Napoleon Bonaparte, the French general and emperor.
+
+   Napoleon was known for bold military campaigns and a strong belief that will and planning could beat any obstacle. When his officers called a plan impossible, he is said to have answered with this line. Quote books and exam guides all give it to him. Note that historians have not found the exact wording in his own writings, so it is a popular attribution, but for exams the answer is always Napoleon.
+
+   - **(ক) Plato** — a Greek philosopher who wrote *The Republic*; this quote is not his.
+   - **(গ) Che Guevara** — an Argentine-born revolutionary of the Cuban Revolution; not his line.
+   - **(ঘ) Einstein** — a physicist known for the theory of relativity; not his line.
+
+   **Remember for the exam**
+
+   - Napoleon Bonaparte was a French military leader who became Emperor of the French.
+   - The quote is often shortened to "Impossible is a word found only in a fool's dictionary."
+
+   </details>
+
+117. **মহেঞ্জোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
+   (ক) রোমান  
+   (খ) সিন্ধু  
+   (গ) গ্রিক  
+   (ঘ) আফগানিস্তান  
+   **Ans: খ**
+
+   answer: খ — সিন্ধু  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Indus (সিন্ধু).** Mohenjo-daro was one of the largest cities of the Indus Valley Civilisation, also called the Harappan Civilisation.
+
+   The Indus Valley Civilisation was a Bronze Age civilisation that grew along the Indus River in what is now Pakistan and north-west India. Mohenjo-daro lies in Larkana District, Sindh province, Pakistan, on the west bank of the Indus. It was built around 2500 BCE and is famous for its planned streets, brick houses, drains and the "Great Bath".
+
+   - **(ক) Roman** — the Roman civilisation was in Italy and the Mediterranean, much later.
+   - **(গ) Greek** — Greek civilisation was in Greece and the Aegean Sea area.
+   - **(ঘ) Afghanistan** — this is a country, not a civilisation.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Civilisation | Indus Valley (Harappan) Civilisation |
+   | Location | Larkana, Sindh, Pakistan |
+   | Built | about 2500 BCE |
+   | First visited for excavation | R. D. Banerji, 1919–1920 |
+   | UNESCO World Heritage Site | 1980 |
+   | Other key sites | Harappa, Lothal, Dholavira, Kalibangan |
+
+   </details>
+
+118. **হরপ্পা মহেনজোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+   (ক) রোমান  
+   (খ) সিন্ধু  
+   (গ) গ্রিক  
+   (ঘ) আফগানিস্তান
+
+   answer: খ — সিন্ধু  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Indus (সিন্ধু).** Harappa and Mohenjo-daro were both major cities of the Indus Valley Civilisation, which is also called the Harappan Civilisation after Harappa.
+
+   A *civilisation* is a large, organised society with cities, trade and writing. The Indus Valley Civilisation grew along the Indus River and its branches in present-day Pakistan and north-west India. Its mature phase was roughly 2600–1900 BCE. Its cities had planned street grids, baked-brick houses and covered drains. Harappa was the first site to be dug, so the whole civilisation is often named after it.
+
+   ![Map of the Indus Valley Civilisation in its mature phase, showing Harappa on the Ravi river, Mohenjo-daro on the Indus, and other sites such as Lothal, Dholavira and Kalibangan](images/gk-indus-valley-civilisation-sites-map.png)
+   *Figure: Indus Valley Civilisation, mature phase, with its main cities. Source: Wikimedia Commons.*
+
+   - **(ক) Roman** — Roman civilisation was centred on Rome, Italy.
+   - **(গ) Greek** — Greek civilisation was centred on Greece.
+   - **(ঘ) Afghanistan** — a modern country, not a civilisation.
+
+   **Remember for the exam**
+
+   - Mohenjo-daro is in Sindh, Pakistan, on the Indus River.
+   - The whole civilisation is also called the Harappan Civilisation.
+   - Mature phase: about 2600–1900 BCE (Bronze Age).
+   - Other well-known sites: Lothal, Dholavira, Kalibangan, Rakhigarhi.
+
+   </details>
+
+119. **ISO কিসের সাথে সম্পর্কিত?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) অ্যাপল  
+   (খ) এনড্রয়েড  
+   (গ) নোকিয়া  
+   (ঘ) গুগল
+
+   answer: ক — অ্যাপল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Apple.** The question really means **iOS**, the mobile operating system made by Apple. "ISO" is a typing mistake in the question.
+
+   An *operating system* (OS) is the main software that runs a device and lets apps use its hardware. iOS is the operating system Apple created for its iPhone. It was first released in June 2007 with the first iPhone. It is a Unix-like system built on Apple's Darwin base, and it is also the base for iPadOS, watchOS and tvOS.
+
+   Taken literally, **ISO** is the *International Organization for Standardization*, a body that publishes standards (for example ISO 9001). It has nothing to do with any of these four companies, so the only sensible reading is iOS.
+
+   - **(খ) Android** — a different mobile OS, not iOS.
+   - **(গ) Nokia** — a phone maker famous for Symbian phones; it never made iOS.
+   - **(ঘ) Google** — Google leads Android, the main rival of iOS.
+
+   **Remember for the exam**
+
+   | OS | Made by |
+   |---|---|
+   | iOS / iPadOS / macOS | Apple |
+   | Android | Google |
+   | Windows | Microsoft |
+
+   </details>
+
+120. **জাতিসংঘের কোন সংস্থাটি রিফিউজি নিয়ে কাজ করে?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) WHO  
+   (খ) UNDP  
+   (গ) UNHCR  
+   (ঘ) UNFCC
+
+   answer: গ — UNHCR  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) UNHCR.** The Office of the United Nations High Commissioner for Refugees (UNHCR) is the UN body that protects and helps refugees.
+
+   A *refugee* is a person who has fled their own country because of war, violence or persecution. UNHCR gives them shelter, food and legal protection. It also helps stateless people and people forced from their homes. It helps them go home safely, settle in the host country, or move to a third country. UNHCR was set up in December 1950 and has its headquarters in Geneva, Switzerland. In Bangladesh it works with the Rohingya refugees in Cox's Bazar.
+
+   - **(ক) WHO** — World Health Organization; works on health.
+   - **(খ) UNDP** — UN Development Programme; works on development and poverty.
+   - **(ঘ) UNFCC** — means UNFCCC, the UN Framework Convention on Climate Change; deals with climate change.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Full name | Office of the UN High Commissioner for Refugees |
+   | Established | 14 December 1950 |
+   | Headquarters | Geneva, Switzerland |
+   | Nobel Peace Prize | 1954 and 1981 |
+
+   </details>
+
+121. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) The Bahamas  
+   b) The Nicobar Islands  
+   c) Madagascar  
+   d) The Cubies
+
+   answer: a — The Bahamas  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) The Bahamas.** Nassau is the capital and largest city of The Bahamas.
+
+   The Bahamas is an island country in the Atlantic Ocean, south-east of Florida (USA) and north of Cuba. It is made up of hundreds of islands. Nassau sits on **New Providence** island, which holds most of the country's people.
+
+   - **(b) The Nicobar Islands** — part of India's Andaman and Nicobar Islands; not a country, and Nassau is not there.
+   - **(c) Madagascar** — an island country in the Indian Ocean; its capital is Antananarivo.
+   - **(d) The Cubies** — not a real country; a distractor that looks like "Cuba", whose capital is Havana.
+
+   **Remember for the exam**
+
+   | Country | Capital |
+   |---|---|
+   | The Bahamas | Nassau |
+   | Cuba | Havana |
+   | Madagascar | Antananarivo |
+
+   </details>
+
+122. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) France  
+   b) Great Britain  
+   c) Germany  
+   d) Russia
+
+   answer: a — France  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) France.** The people of France gave the Statue of Liberty to the United States as a gift of friendship.
+
+   The statue shows Libertas, the Roman goddess of liberty, holding a torch. It stands on Liberty Island in New York Harbor. It marks the friendship between the two countries and the ideals of the American independence. The French sculptor **Frédéric Auguste Bartholdi** designed it, and **Gustave Eiffel** (the man behind the Eiffel Tower) built its inner metal framework. It was dedicated on 28 October 1886.
+
+   - **(b) Great Britain** — the USA won independence from Britain; Britain did not give the statue.
+   - **(c) Germany** and **(d) Russia** — had no role in the statue.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Gift from | France |
+   | Sculptor | Frédéric Auguste Bartholdi |
+   | Inner framework | Gustave Eiffel |
+   | Dedicated | 28 October 1886 |
+   | Location | Liberty Island, New York Harbor |
+   | UNESCO World Heritage Site | 1984 |
+
+   </details>
+
+123. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) August 15  
+   b) August 30  
+   c) September 15  
+   d) September 30
+
+   answer: b — August 30  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) August 30.** The International Day of the Victims of Enforced Disappearances is observed every year on 30 August.
+
+   An *enforced disappearance* happens when state agents (or people acting with state support) arrest or take away a person and then refuse to say where the person is. The family is left with no information. The UN day draws attention to these victims and their families. The idea came from FEDEFAM, a Latin American federation of families of the disappeared.
+
+   - **(a) August 15**, **(c) September 15** and **(d) September 30** — wrong dates; the UN observes this day only on 30 August.
+
+   **Remember for the exam**
+
+   - Victims of Enforced Disappearances Day: **30 August**.
+   - The UN General Assembly's 1992 Declaration on the Protection of all Persons from Enforced Disappearance is the key early UN document on this issue.
+
+   </details>
+
+124. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) Afghanistan, Iran and Pakistan  
+   b) Afghanistan, India and Pakistan  
+   c) Iraq, Lebanon and Syria  
+   d) Thailand, Laos and Myanmar
+
+   answer: a — Afghanistan, Iran and Pakistan  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Afghanistan, Iran and Pakistan.** The *Golden Crescent* is the region where these three countries meet, one of Asia's two big areas of illegal opium production.
+
+   *Opium* is a drug made from the poppy plant, and much of it is turned into heroin. The Golden Crescent covers the mountain areas of Afghanistan and Pakistan and reaches into eastern Iran. Afghanistan alone has produced over 90% of the world's illegal opium in recent years. The region is called a "crescent" because of its curved shape on the map.
+
+   - **(b) Afghanistan, India and Pakistan** — India is not part of it; Iran is.
+   - **(c) Iraq, Lebanon and Syria** — Middle East countries, not an opium belt (this is closer to the "Fertile Crescent" idea).
+   - **(d) Thailand, Laos and Myanmar** — this is the **Golden Triangle**, the other big opium region, in South-East Asia.
+
+   **Remember for the exam**
+
+   | Name | Countries | Known for |
+   |---|---|---|
+   | Golden Crescent | Afghanistan, Iran, Pakistan | opium / heroin |
+   | Golden Triangle | Myanmar, Laos, Thailand | opium / heroin |
+
+   </details>
+
+125. **Who is the new secretary General of BIMSTEC?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. Saroj Chavanaviraj (Thailand)  
+   b. Summit Nakandala (Sri Lanka)  
+   c. M. Shohidul Islam (Bangladesh)  
+   d. Tenzin Lekphel (Bhutan)
+
+   answer: d — Tenzin Lekphel (Bhutan)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Tenzin Lekphell (Bhutan).** At the time of this exam (October 2021), the BIMSTEC Secretary General was Tenzin Lekphell of Bhutan. He took office on 6 November 2020.
+
+   *BIMSTEC* is the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation. It is a regional group of countries around the Bay of Bengal, and its permanent secretariat is in Dhaka. The Secretary General is the head of that secretariat. Tenzin Lekphell was the third Secretary General. He came after M. Shahidul Islam of Bangladesh, and his term ran from November 2020 to November 2023. So for exams after late 2023 the answer would be a different person.
+
+   - **(a) Saroj Chavanaviraj (Thailand)** — not the Secretary General in 2021.
+   - **(b) Sumith Nakandala (Sri Lanka)** — an earlier Secretary General (the first one), not the one in 2021.
+   - **(c) M. Shahidul Islam (Bangladesh)** — the second Secretary General, Lekphell's predecessor.
+
+   **Remember for the exam**
+
+   - BIMSTEC Secretariat: Dhaka, Bangladesh.
+   - Tenzin Lekphell (Bhutan): third Secretary General, 6 Nov 2020 – 6 Nov 2023.
+   - He followed M. Shahidul Islam of Bangladesh.
+
+   </details>
+
+126. **Who is the writer of the book named A Promise Land?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. Joe Biden  
+   b. Donald Trump  
+   c. Bill Clinton  
+   d. Barack Obama
+
+   answer: d — Barack Obama  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Barack Obama.** *A Promised Land* is a memoir written by Barack Obama, the 44th President of the United States (2009–2017).
+
+   A *memoir* is a book in which a person tells the story of their own life. *A Promised Land* was published on 17 November 2020. It is the first volume of Obama's planned two-part presidential memoirs. It covers his early political life and much of his first term as President. (The question writes "A Promise Land", but the real title is *A Promised Land*.)
+
+   - **(a) Joe Biden**, **(b) Donald Trump**, **(c) Bill Clinton** — other US presidents; none of them wrote this book.
+
+   **Remember for the exam**
+
+   | Book by Barack Obama | Year |
+   |---|---|
+   | *Dreams from My Father* | 1995 |
+   | *The Audacity of Hope* | 2006 |
+   | *A Promised Land* | 2020 |
+
+   </details>
+
+127. **According to the ‘Sustainable Development goals (SFG) Index 2020’ Bangladesh has been ranked ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. 153th  
+   b. 109th  
+   c. 104th  
+   d. 123th
+
+   answer: b — 109th  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 109th.** In the SDG Index 2020, Bangladesh ranked **109th**, up 7 places from 116th in 2019.
+
+   The *SDG Index* is published every year in the Sustainable Development Report by the UN Sustainable Development Solutions Network (SDSN) with the Bertelsmann Stiftung. It scores each country on how far it has progressed on the 17 Sustainable Development Goals (SDGs) set by the UN in 2015 for the year 2030. In the 2020 edition, Bangladesh was ahead of its South Asian neighbours India (117th), Pakistan (134th) and Afghanistan (139th). The report said Bangladesh still faced major challenges in 7 of the 17 goals.
+
+   - **(a) 153th** — not Bangladesh's rank.
+   - **(c) 104th** — wrong; Bangladesh's 2020 rank was 109th, as reported by Prothom Alo and TBS News.
+   - **(d) 123th** — not Bangladesh's rank.
+
+   **Remember for the exam**
+
+   | SDG Index | Bangladesh's rank |
+   |---|---|
+   | 2019 | 116th |
+   | 2020 | 109th (up 7 places) |
+
+   - South Asia 2020: India 117th, Pakistan 134th, Afghanistan 139th.
+
+   </details>
+
+128. **Which word is named as “Word of the year 2020” in Cambridge Dictionary?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. Lockdown  
+   b. Quaranitine  
+   c. Pandemic  
+   d. Sanitizer
+
+   answer: b — Quaranitine  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Quarantine.** Cambridge Dictionary chose **"quarantine"** as its Word of the Year 2020, not "lockdown".
+
+   Cambridge Dictionary picks its Word of the Year from what its users look up most. In 2020, during the COVID-19 pandemic, "quarantine" was one of the most searched words on the site. It beat "lockdown" and "pandemic". Searches peaked in March 2020. Cambridge also added a new meaning: a general period when people are not allowed to leave their homes or travel freely. The word comes from Italian *quarantena*, meaning a period of 40 days.
+
+   - **(a) Lockdown** — this was **Collins Dictionary's** Word of the Year 2020, not Cambridge's. That is why it is a common trap.
+   - **(c) Pandemic** — a runner-up at Cambridge, not the winner.
+   - **(d) Sanitizer** — not chosen.
+
+   **Remember for the exam**
+
+   | Dictionary | Word of the Year 2020 |
+   |---|---|
+   | Cambridge | quarantine |
+   | Collins | lockdown |
+   | Oxford | no single word (named several words instead) |
+
+   </details>
+
+129. **Which of the following is the Scandinavian Country?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. Norway  
+   b. Sweden  
+   c. Netherland  
+   d. Denmark
+
+   answer: a — Norway  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Norway** — but note that **(b) Sweden** and **(d) Denmark** are also Scandinavian, so the question has three correct options. Only **(c) Netherland** is wrong.
+
+   *Scandinavia*, in its strict meaning, is the three northern European kingdoms of **Denmark, Norway and Sweden**. They share close history, culture and closely related North Germanic languages. A wider term is the *Nordic countries*: these five are Denmark, Norway, Sweden, Finland and Iceland. In everyday English the two terms are sometimes mixed up, and Finland and Iceland are then called Scandinavian too.
+
+   - **(b) Sweden** — also Scandinavian (a correct option too).
+   - **(c) Netherland** — the Netherlands is in western Europe (the Low Countries, with Belgium and Luxembourg). It is not Scandinavian or Nordic.
+   - **(d) Denmark** — also Scandinavian (a correct option too).
+
+   **Remember for the exam**
+
+   | Group | Countries |
+   |---|---|
+   | Scandinavia (strict) | Denmark, Norway, Sweden |
+   | Nordic countries | the above + Finland, Iceland |
+   | Low Countries (Benelux) | Belgium, Netherlands, Luxembourg |
+
+   </details>
+
+130. **Where did Leandso dis Vind draw his farmers from “The Last Supper”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. Rome  
+   b. Milan  
+   c. Venice  
+   d. Florence
+
+   answer: b — Milan  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Milan.** Leonardo da Vinci painted his famous mural *The Last Supper* in Milan, Italy. (The question is badly typed; it means "Where did Leonardo da Vinci paint his famous *The Last Supper*?")
+
+   *The Last Supper* shows Jesus at his final meal with his twelve apostles. Leonardo painted it on the wall of the refectory (dining hall) of the convent of **Santa Maria delle Grazie** in Milan, around 1495–1498. Ludovico Sforza, the Duke of Milan, ordered the work. Leonardo used tempera on a dry, sealed wall instead of true fresco. This let him rework details, but the paint started to flake soon after.
+
+   - **(a) Rome** — capital of Italy; home of the Sistine Chapel, painted by Michelangelo.
+   - **(c) Venice** — not where this mural is.
+   - **(d) Florence** — Leonardo trained there, but *The Last Supper* is not there.
+
+   **Remember for the exam**
+
+   | Leonardo da Vinci work | Where it is |
+   |---|---|
+   | *The Last Supper* | Santa Maria delle Grazie, Milan |
+   | *Mona Lisa* | Louvre Museum, Paris |
+
+   </details>
+
+131. **Which of the SDG google speaks about women empowerment?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. SDG 5  
+   b. SDG 3  
+   c. SDG 9  
+   d. SDG 8
+
+   answer: a — SDG 5  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) SDG 5.** Sustainable Development Goal 5 is "Achieve gender equality and empower all women and girls".
+
+   The *Sustainable Development Goals* (SDGs) are 17 global goals that all UN member states adopted in 2015, to be reached by 2030. Goal 5 aims to end discrimination and violence against women and girls, end harmful practices such as child marriage, and give women equal chances in leadership, work and decision-making. (The question writes "SDG google"; it means "SDG goal".)
+
+   - **(b) SDG 3** — Good Health and Well-being.
+   - **(c) SDG 9** — Industry, Innovation and Infrastructure.
+   - **(d) SDG 8** — Decent Work and Economic Growth.
+
+   **Remember for the exam**
+
+   | SDG | Theme |
+   |---|---|
+   | 3 | Good Health and Well-being |
+   | 5 | Gender Equality |
+   | 8 | Decent Work and Economic Growth |
+   | 9 | Industry, Innovation and Infrastructure |
+
+   - 17 goals, adopted in 2015, target year 2030.
+
+   </details>
+
+132. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: "BRICS: Challenges of the Time for the Youth".** This was the theme of the 6th BRICS Youth Summit, hosted by Russia, the BRICS chair, at the end of November 2020 (it closed on 1 December), mostly online.
+
+   *BRICS* is a group of five major emerging economies: Brazil, Russia, India, China and South Africa. Every year the chairing country hosts a Youth Summit where young delegates from the five countries discuss shared issues. At the 2020 summit they talked about volunteering, creative industries, official and public diplomacy, and youth energy cooperation, and the BRICS youth ministers met alongside it.
+
+   The old answer, "BRICS partnership for global stability, shared security and innovative growth", was the theme of the whole **BRICS 2020 year and the 12th BRICS Summit** under Russia. It was not the theme of the Youth Summit. That mix-up is a common trap.
+
+   **Remember for the exam**
+
+   | Event (2020, Russia chair) | Theme |
+   |---|---|
+   | 6th BRICS Youth Summit | BRICS: Challenges of the Time for the Youth |
+   | 12th BRICS Summit / BRICS year 2020 | BRICS Partnership for Global Stability, Shared Security and Innovative Growth |
+
+   </details>
+
+133. **স্টিফেন হকিং একজন-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) দার্শনিক  
+   b) পদার্থবিদ  
+   c) কবি  
+   d) রসায়নবিদ
+
+   answer: b — পদার্থবিদ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Physicist (পদার্থবিদ).** Stephen Hawking was an English theoretical physicist and cosmologist.
+
+   A *theoretical physicist* uses mathematics to explain how nature works, and a *cosmologist* studies the origin and structure of the universe. Hawking (1942–2018) is best known for showing that black holes should give off radiation, now called **Hawking radiation**. He also wrote the bestselling popular science book *A Brief History of Time*. He held the Lucasian Professorship of Mathematics at Cambridge from 1979 to 2009 — the post once held by Isaac Newton. He lived most of his life with motor neurone disease, which slowly paralysed him.
+
+   - **(a) Philosopher (দার্শনিক)** — he wrote about big questions, but his field was physics.
+   - **(c) Poet (কবি)** — no.
+   - **(d) Chemist (রসায়নবিদ)** — no.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Field | theoretical physics, cosmology |
+   | Famous book | *A Brief History of Time* |
+   | Famous idea | Hawking radiation from black holes |
+   | Post | Lucasian Professor of Mathematics, Cambridge (1979–2009) |
+   | Life | 1942–2018 |
+
+   </details>
+
+134. **চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) তুর্কমেন  
+   b) উইঘুর  
+   c) কাজখ  
+   d) তাজিক
+
+   answer: b — উইঘুর  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Uyghur (উইঘুর).** The Uyghurs are the main Muslim community of China's Xinjiang region.
+
+   The Uyghurs are a Turkic people, which means their language belongs to the Turkic language family (it is close to Uzbek). Most of them are Sunni Muslims. Their home region's official name is the **Xinjiang Uyghur Autonomous Region**, named after them, and they make up about half of its population. The Uyghurs have often been in international news over China's policies in Xinjiang.
+
+   - **(a) Turkmen (তুর্কমেন)** — a Turkic people who mainly live in Turkmenistan.
+   - **(c) Kazakh (কাজখ)** — a Muslim group present in Xinjiang (Ili Kazakh Autonomous Prefecture), but much smaller than the Uyghurs.
+   - **(d) Tajik (তাজিক)** — mainly in Tajikistan; only a small group lives in Xinjiang.
+
+   **Remember for the exam**
+
+   - Xinjiang's full name: Xinjiang Uyghur Autonomous Region.
+   - Uyghurs: Turkic language, mostly Sunni Islam.
+   - Other Muslim minorities in China include the Hui, Kazakhs and Kyrgyz.
+
+   </details>
+
+135. **বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) IBRD  
+   b) MIGA  
+   c) IFC  
+   d) ICSID
+
+   answer: c — IFC  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IFC.** The International Finance Corporation is the World Bank Group member that invests in and advises **private-sector** businesses in developing countries.
+
+   The World Bank Group is made up of five institutions, each with its own job. Most of them deal with governments, but IFC deals with private companies. It lends money, buys shares and gives advice to private firms, without needing a government guarantee. Its goals are to grow the private sector, create jobs and attract private investment. IFC was founded in 1956 and is based in Washington, D.C.
+
+   - **(a) IBRD** — lends to governments of middle-income countries.
+   - **(b) MIGA** — gives political-risk insurance (guarantees) to investors; it does not lend.
+   - **(d) ICSID** — settles investment disputes between investors and states.
+
+   **Remember for the exam**
+
+   | World Bank Group member | Main job |
+   |---|---|
+   | IBRD | loans to governments |
+   | IDA | soft loans and grants to the poorest countries |
+   | IFC | private-sector investment and advice |
+   | MIGA | political-risk guarantees |
+   | ICSID | investment dispute settlement |
+
+   </details>
+
+136. **সামন্তবাদ কোন ইউরোপীয় দেশে প্রথম সূত্রপাত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+   (a) ইতালি  
+   (b) ইংল্যান্ড  
+   (c) ফ্রান্স  
+   (d) রাশিয়া
+
+   answer: c — ফ্রান্স  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) France (ফ্রান্স).** Feudalism first took shape in the Frankish kingdom — the land that became France — in the 9th century.
+
+   *Feudalism* was a social system of medieval Europe. A king or lord gave land, called a *fief* (Latin *feudum*), to a vassal. In return the vassal promised loyalty and military service. Peasants worked the land and were tied to the lord. The system grew when the Carolingian (Frankish) Empire broke up in the 9th century. Central power became weak, and local lords who held land and armed men took control. Historians also speak of a "feudal revolution" in 11th-century France. The word itself is linked to the French *féodalité*. Bangladeshi exam guides give France as the answer.
+
+   - **(a) Italy** and **(b) England** — feudalism reached them later and in different forms (England's came mainly after the Norman Conquest of 1066).
+   - **(d) Russia** — had serfdom much later, not the first feudal system.
+
+   **Remember for the exam**
+
+   - Feudalism began in the Frankish lands (France), 9th century.
+   - Key terms: *fief* = land grant; *vassal* = person who holds land from a lord; *serf* = peasant tied to the land.
+
+   </details>
+
+137. **ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+   (a) আফ্রিকার জোহানেসবার্গ  
+   (b) ব্রাজিলের রিওডিজেনিরোতে  
+   (c) ইতালির রোমে  
+   (d) যুক্তরাষ্ট্রের ওয়াশিংটন ডিসিতে
+
+   answer: b — ব্রাজিলের রিওডিজেনিরোতে  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Rio de Janeiro, Brazil (ব্রাজিলের রিওডিজেনিরোতে).** The Earth Summit was held in Rio de Janeiro from 3 to 14 June 1992.
+
+   Its official name is the *United Nations Conference on Environment and Development* (UNCED). World leaders met there to discuss how to protect the environment while still allowing development. It produced several key agreements: the UN Framework Convention on Climate Change (UNFCCC), the Convention on Biological Diversity (CBD), Agenda 21 (an action plan for sustainable development) and the Rio Declaration.
+
+   - **(a) Johannesburg, South Africa** — hosted the 2002 follow-up summit called "Rio+10", not the original Earth Summit.
+   - **(c) Rome, Italy** and **(d) Washington DC, USA** — did not host it.
+
+   **Remember for the exam**
+
+   | Summit | Place | Year |
+   |---|---|---|
+   | Earth Summit (UNCED) | Rio de Janeiro | 1992 |
+   | Rio+10 (World Summit on Sustainable Development) | Johannesburg | 2002 |
+   | Rio+20 (UN Conference on Sustainable Development) | Rio de Janeiro | 2012 |
+
+   - Outputs of 1992: UNFCCC, CBD, Agenda 21, Rio Declaration.
+
+   </details>
+
+138. **'কালাপানি' কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) ভারত ও নেপাল  
+   (b) পাকিস্তান ও চীন  
+   (c) ভূটান ও ভারত  
+   (d) বাংলাদেশ ও ভারত
+
+   answer: a — ভারত ও নেপাল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) India and Nepal (ভারত ও নেপাল).** Kalapani is a border area that India administers and Nepal claims.
+
+   Kalapani lies where India, Nepal and China (Tibet) meet. India counts it as part of Pithoragarh district in Uttarakhand. Nepal counts it as part of Darchula district. The dispute is about which stream is the true source of the Kali (Mahakali) River, which forms the border. India says it begins at the Kalapani springs; Nepal says it starts further west. The issue flared up in 2020. India opened a road to the Lipulekh Pass in May 2020. Nepal then issued a new official map on 20 May 2020 showing Kalapani, Lipulekh and Limpiyadhura as Nepali land.
+
+   - **(b) Pakistan and China**, **(c) Bhutan and India**, **(d) Bangladesh and India** — Kalapani is not disputed between these pairs.
+
+   **Remember for the exam**
+
+   - Disputed area: Kalapani–Lipulekh–Limpiyadhura (India vs Nepal).
+   - River: Kali / Mahakali.
+   - Nepal's new map: May 2020.
+
+   </details>
+
+139. **Black Monday is related to -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Stock market  
+   (b) Bank  
+   (c) Income tax  
+   (d) Finance
+
+   answer: a — Stock market  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Stock market.** "Black Monday" is the name for Monday, 19 October 1987, when stock markets around the world crashed.
+
+   A *stock market* is where shares of companies are bought and sold. On Black Monday, prices fell first in Asia, then in Europe and the USA. The US Dow Jones Industrial Average fell 22.6% (508 points) in a single day. That is still the index's largest one-day percentage drop. Worldwide losses were estimated at about US$1.71 trillion.
+
+   - **(b) Bank**, **(c) Income tax**, **(d) Finance** — Black Monday was a share-market crash. "Finance" is too broad; the specific link is the stock market.
+
+   **Remember for the exam**
+
+   - Black Monday: 19 October 1987, global stock market crash.
+   - Dow Jones fell 22.6% in one day.
+
+   </details>
+
+140. **Which of the following countries is the latest member of the United Nations?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Ethiopia  
+   (b) Sierra Leone  
+   (c) Andorra  
+   (d) South Sudan
+
+   answer: d — South Sudan  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) South Sudan.** South Sudan is the newest member of the United Nations. It was admitted on 14 July 2011 as the 193rd member.
+
+   South Sudan became independent from Sudan on 9 July 2011, after a referendum. Five days later the UN admitted it. No country has joined since, so the UN still has 193 member states. Its capital is Juba.
+
+   - **(a) Ethiopia** — a founding member, joined 13 November 1945.
+   - **(b) Sierra Leone** — joined in 1961, soon after independence.
+   - **(c) Andorra** — joined on 28 July 1993.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | UN members | 193 |
+   | Newest member | South Sudan (14 July 2011) |
+   | Observer states | Holy See (Vatican) and Palestine |
+   | Bangladesh joined | 17 September 1974 |
+
+   </details>
+
+141. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Nepal  
+   (b) Sri Lanka  
+   (c) Bhutan  
+   (d) Maldives
+
+   answer: c — Bhutan  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Bhutan.** Bhutan is known as the "Land of the Thunder Dragon"; exam books phrase it as "Thunderbolt of Asia" or "Land of Thunderbolt".
+
+   Bhutan's own name for itself is **Druk Yul**. *Druk* is the thunder dragon of Bhutanese belief, linked to the Drukpa school of Buddhism that is dominant in the country. The strong thunderstorms that sweep down from the Himalayas are also tied to this image. The national anthem is called "The Thunder Dragon Kingdom". The capital is Thimphu.
+
+   - **(a) Nepal** — known as the land of Mount Everest and the birthplace of Buddha (Lumbini).
+   - **(b) Sri Lanka** — old names include Ceylon; not linked to thunder.
+   - **(d) Maldives** — an island nation in the Indian Ocean; not linked to thunder.
+
+   **Remember for the exam**
+
+   - Bhutan = Druk Yul = Land of the Thunder Dragon.
+   - Capital of Bhutan: Thimphu.
+
+   </details>
+
+142. **The name of the parliament of USA is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+   a) Congress  
+   b) House of Commons  
+   c) White House  
+   d) Capital
+
+   answer: a — Congress  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Congress.** The national parliament (legislature) of the USA is called the **Congress**.
+
+   A *legislature* is the body that makes laws. The US Congress is *bicameral*, which means it has two houses. The upper house is the **Senate**, with 100 members (two from each state). The lower house is the **House of Representatives**, with 435 voting members. Both houses meet in the United States Capitol in Washington, D.C.
+
+   - **(b) House of Commons** — the lower house of the UK Parliament (and Canada's).
+   - **(c) White House** — the official home and office of the US President, not the parliament.
+   - **(d) Capital** — the correct word is *Capitol*, the building where Congress meets; it is not the name of the parliament.
+
+   **Remember for the exam**
+
+   | Country | Parliament |
+   |---|---|
+   | USA | Congress (Senate + House of Representatives) |
+   | UK | Parliament (House of Lords + House of Commons) |
+   | Bangladesh | Jatiya Sangsad (unicameral) |
+
+   </details>
+
+143. **Which of the following organization is concerned for the climate change?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+   a) OIC  
+   b) MIGA  
+   c) IPCC  
+   d) WMO
+
+   answer: c — IPCC  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IPCC.** The Intergovernmental Panel on Climate Change is the UN body set up specifically to study climate change.
+
+   IPCC was created in 1988 by the World Meteorological Organization (WMO) and the UN Environment Programme (UNEP). It does not do its own experiments. Instead it reviews the published science on climate change, its effects and ways to respond. It then sums this up in *Assessment Reports* that governments use to make climate policy. IPCC shared the 2007 Nobel Peace Prize with Al Gore. Its headquarters is in Geneva.
+
+   - **(a) OIC** — Organisation of Islamic Cooperation; a political group of Muslim-majority countries.
+   - **(b) MIGA** — a World Bank Group agency that insures investments against political risk.
+   - **(d) WMO** — the UN agency for weather and climate data. It works on climate too and helped create IPCC, but the body whose whole purpose is climate change is IPCC.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | IPCC founded | 1988, by WMO and UNEP |
+   | Headquarters | Geneva, Switzerland |
+   | Nobel Peace Prize | 2007 (with Al Gore) |
+   | Main output | Assessment Reports |
+
+   </details>
+
+144. **The owner of the Greenland is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+   a) Denmark  
+   b) Netherlands  
+   c) Japan  
+   d) Russia
+
+   answer: a — Denmark  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Denmark.** Greenland is an autonomous territory within the Kingdom of Denmark.
+
+   *Autonomous* means it governs most of its own internal affairs. Greenland has its own parliament and government, but Denmark's monarch is the head of state. Denmark still controls citizenship, money policy, defence and foreign affairs. Greenland got home rule on 1 May 1979 and wider self-rule on 21 June 2009. Its capital is Nuuk. Greenland is the world's largest island that is not a continent.
+
+   - **(b) Netherlands**, **(c) Japan**, **(d) Russia** — none of them owns Greenland.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Belongs to | Kingdom of Denmark (autonomous) |
+   | Capital | Nuuk |
+   | Home rule | 1979 |
+   | Self-rule | 2009 |
+   | Record | world's largest island |
+
+   </details>
+
+145. **Theme of AIDS day of 2021 is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+   a) "End Inequalities, End AIDS"  
+   b) "Global solidarity, resilient HIV services."  
+   c) Communities Make the Difference  
+   d) My health, My Right
+
+   answer: a — "End Inequalities, End AIDS"  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) "End Inequalities, End AIDS".** This was the theme of World AIDS Day 2021, used by WHO and UNAIDS.
+
+   *World AIDS Day* is held every year on **1 December** to raise awareness about HIV and AIDS and to remember people who have died of it. *HIV* is the virus that weakens the body's immune system, and *AIDS* is the late stage of HIV infection. The 2021 theme said that unequal access to health care, money and rights keeps AIDS going, so ending these inequalities is needed to end AIDS. UNAIDS used the longer form "End inequalities. End AIDS. End pandemics."
+
+   - **(b) "Global solidarity, resilient HIV services"**, **(c) "Communities Make the Difference"** and **(d) "My health, My Right"** — slogans used for World AIDS Day in earlier years, not 2021.
+
+   **Remember for the exam**
+
+   - World AIDS Day: 1 December every year.
+   - 2021 theme: "End inequalities. End AIDS." (UNAIDS: "... End pandemics.")
+   - The theme links to the UN Global AIDS Strategy 2021–2026.
+
+   </details>
+
+146. **Who was the director of the film “Let there be Light”?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+   ক. Zahir Raihan  
+   খ. Amjad Hossain  
+   গ. Khan Ataur Rohman  
+   ঘ. Humayan Ahmed
+
+   answer: ক — Zahir Raihan  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Zahir Raihan.** *Let There Be Light* was an English-language film that Zahir Raihan started but never finished.
+
+   Zahir Raihan was a famous Bangladeshi film-maker and writer. He announced *Let There Be Light* in 1969 and called it his dream project. Shooting began with Babita in the lead role, but the work stopped because of the 1971 Liberation War. Zahir Raihan went missing in Mirpur, Dhaka, on 30 January 1972 while searching for his brother, the writer Shahidullah Kaiser. Because of this, the film was never completed. Only some raw footage survives.
+
+   **Why the other options are wrong**
+   - **Amjad Hossain** was a film-maker and writer, but this was not his film.
+   - **Khan Ataur Rahman** was an actor, director and music composer, not the director of this film.
+   - **Humayun Ahmed** was a novelist who made films much later (from the 1990s).
+
+   **Remember for the exam**
+
+   | Zahir Raihan work | Key fact |
+   |---|---|
+   | *Stop Genocide* (1971) | Documentary on Pakistani army killings during the war |
+   | *Jibon Theke Neya* (1970) | Feature film with the 1969 mass-uprising as background |
+   | *Let There Be Light* | Unfinished English film |
+   | *Hajar Bachhor Dhore* | His famous novel |
+   | Disappearance | 30 January 1972, Mirpur |
+
+   </details>
+
+147. **Which country first gave recognition to Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+   ক. India  
+   খ. Russia  
+   গ. Bhutan  
+   ঘ. Nepal
+
+   answer: গ — Bhutan  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Bhutan.** Bhutan was the first country to recognise Bangladesh as an independent state, on 6 December 1971.
+
+   To *recognise* a country means to officially accept it as an independent nation. On the morning of 6 December 1971, the King of Bhutan sent a telegram to Bangladesh's Acting President Syed Nazrul Islam recognising Bangladesh. India recognised Bangladesh later on the same day. Both Bhutan's foreign ministry and Bangladeshi officials confirm that Bhutan came first by a few hours.
+
+   **Why the other options are wrong**
+   - **India** recognised Bangladesh on 6 December 1971 too, but a few hours after Bhutan, so it was second.
+   - **Russia** (then the Soviet Union) recognised Bangladesh only after the war ended, so it was not first.
+   - **Nepal** also recognised Bangladesh later, not first.
+
+   **Remember for the exam**
+   - First country to recognise Bangladesh: **Bhutan** (6 December 1971).
+   - Second: **India** (same day, a few hours later).
+   - Questions sometimes ask "first country to recognise" and give India as an option; the correct answer remains Bhutan.
+
+   </details>
+
+148. **Omicron, the new variant of COVID-19 is originated from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. China  
+   খ. UK  
+   গ. America  
+   ঘ. South Africa
+
+   answer: ঘ — South Africa  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) South Africa.** South Africa first reported the Omicron variant of COVID-19 to the World Health Organization (WHO) on 24 November 2021.
+
+   A *variant* is a new version of a virus that appears when its genetic code changes (mutates). Scientists in South Africa found a variant with many mutations, named B.1.1.529. It was reported to WHO on 24 November 2021. Two days later, on 26 November 2021, WHO called it a *variant of concern* and named it **Omicron**, after a letter of the Greek alphabet. Cases were also found early in nearby Botswana.
+
+   **Why the other options are wrong**
+   - **China** is where the original coronavirus (SARS-CoV-2) was first found, in Wuhan in late 2019, not Omicron.
+   - **UK** first reported the Alpha variant, not Omicron.
+   - **America** (USA) did not first report Omicron.
+
+   **Remember for the exam**
+
+   | Variant (WHO name) | First reported in |
+   |---|---|
+   | Alpha | United Kingdom |
+   | Beta | South Africa |
+   | Delta | India |
+   | Omicron | South Africa (November 2021) |
+
+   - WHO names variants with Greek letters so that no country is blamed by name.
+
+   </details>
+
+149. **Country participated as "Observer"in "Victory Day Parade 2021";** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. USA  
+   খ. Russia  
+   গ. India  
+   ঘ. Bhutan
+
+   answer: ক — USA  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) USA.** At the Victory Day Parade of 16 December 2021, the United States sent a military *observer* group, while India, Russia and Bhutan sent marching contingents.
+
+   The 2021 parade in Dhaka marked 50 years of Bangladesh's victory in the Liberation War (the golden jubilee). For the first time, foreign troops took part. The Daily Star reported that military **contingents** (marching groups of soldiers) came from **India, Russia and Bhutan**, and that the **United States and Mexico sent military observer groups**. An *observer* is a country that attends and watches, rather than joining as a full marching team. Indian President Ram Nath Kovind attended as the Guest of Honour.
+
+   So the country that took part "as Observer" among the options is the **USA**. The old key gave India, but India was a full participant, not an observer.
+
+   **Why the other options are wrong**
+   - **Russia** sent a marching contingent, not an observer group.
+   - **India** sent the largest contingent (122 members) and its President was Guest of Honour.
+   - **Bhutan** sent a marching contingent.
+
+   **Remember for the exam**
+   - Victory Day: **16 December**; 2021 was the **50th** anniversary.
+   - Contingents in the 2021 parade: **India, Russia, Bhutan**.
+   - Observer groups: **USA, Mexico**.
+   - Guest of Honour: Indian President **Ram Nath Kovind**.
+
+   </details>
+
+150. **The Nobel Laureate Adbulrazak Gurnah is from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. Turkey  
+   খ. Malaysia  
+   গ. Indonesia  
+   ঘ. Tanzania
+
+   answer: ঘ — Tanzania  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Tanzania.** Abdulrazak Gurnah, winner of the 2021 Nobel Prize in Literature, was born in Zanzibar, which is part of Tanzania.
+
+   Gurnah was born in 1948 on the island of Zanzibar in East Africa. In the late 1960s he left as a refugee and moved to England, where he became a novelist and a university professor. He writes in English. The Swedish Academy gave him the prize for his writing about the effects of colonialism and the lives of refugees. His best-known novel, *Paradise* (1994), was shortlisted for the Booker Prize.
+
+   **Why the other options are wrong**
+   - **Turkey**: Orhan Pamuk (2006) is the Turkish literature laureate, not Gurnah.
+   - **Malaysia** and **Indonesia** have no link to Gurnah.
+
+   **Remember for the exam**
+   - Nobel Literature 2021: **Abdulrazak Gurnah** (Tanzania/UK).
+   - Born in **Zanzibar**; now lives in the **United Kingdom**.
+   - Famous novel: ***Paradise***.
+   - Main themes: colonialism and refugees.
+
+   </details>
+
+151. **২০২০ সালে শান্তিতে নোবেল পুরস্কার লাভ করে?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) ইউনেস্কো  
+   (খ) বিশ্ব খাদ্য কর্মসূচি  
+   (গ) ইউনিসেফ  
+   (ঘ) নিরাপত্তা পরিষদ
+
+   answer: খ — বিশ্ব খাদ্য কর্মসূচি  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) World Food Programme.** The UN World Food Programme (WFP) won the 2020 Nobel Peace Prize for its fight against hunger.
+
+   The Norwegian Nobel Committee announced the prize on 9 October 2020. It said WFP was honoured for its work to combat hunger, for helping build conditions for peace in war-affected areas, and for working to stop hunger from being used as a weapon of war. The committee also noted that the COVID-19 pandemic had greatly increased the number of hungry people. WFP is the UN agency that gives food aid; it helps around 97 million people each year.
+
+   **Why the other options are wrong**
+   - **UNESCO** works on education, science and culture; it did not win in 2020.
+   - **UNICEF** (children's fund) won the Peace Prize in 1965, not 2020.
+   - **The Security Council** is a UN organ for peace and security; it has not won the prize.
+
+   **Remember for the exam**
+
+   | Year | Nobel Peace Prize |
+   |---|---|
+   | 2006 | Muhammad Yunus and Grameen Bank |
+   | 2020 | World Food Programme (WFP) |
+   | 2021 | Maria Ressa and Dmitry Muratov |
+
+   - WFP headquarters: **Rome, Italy**.
+
+   </details>
+
+152. **বিশ্বস্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (ক) রোম  
+   (খ) প্যারিস  
+   (গ) হেগ  
+   (ঘ) জেনেভা
+
+   answer: ঘ — জেনেভা  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Geneva.** The headquarters of the World Health Organization (WHO) is in Geneva, Switzerland.
+
+   WHO is the United Nations agency for international public health. Its constitution came into force on **7 April 1948**, and this date is now celebrated every year as **World Health Day**. From the start, WHO has been hosted by Switzerland, with its main office in Geneva.
+
+   **Why the other options are wrong**
+   - **Rome** hosts the Food and Agriculture Organization (FAO) and the World Food Programme (WFP).
+   - **Paris** hosts UNESCO.
+   - **The Hague** hosts the International Court of Justice (ICJ).
+
+   **Remember for the exam**
+
+   | Organisation | Headquarters |
+   |---|---|
+   | WHO | Geneva |
+   | ILO, WTO, UNHCR | Geneva |
+   | FAO, WFP, IFAD | Rome |
+   | UNESCO | Paris |
+   | ICJ | The Hague |
+   | UN, UNICEF | New York |
+
+   - World Health Day: **7 April**.
+
+   </details>
+
+153. **রাখাইনের পূর্ব নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (ক) রেঙ্গুন  
+   (খ) আরাকান  
+   (গ) কাচিন  
+   (ঘ) শান
+
+   answer: খ — আরাকান  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Arakan.** Rakhine State in Myanmar was earlier called Arakan.
+
+   Rakhine is the state in western Myanmar that shares a border with Bangladesh (Cox's Bazar and Bandarban). In English it was historically known as **Arakan**, and it became "Arakan State" in 1974. In 1989 the military government renamed many places, and Arakan became **Rakhine State**. Most of the Rohingya people who fled to Bangladesh came from this state.
+
+   **Why the other options are wrong**
+   - **Rangoon** is the old name of **Yangon**, Myanmar's largest city, not of Rakhine.
+   - **Kachin** is a separate state in northern Myanmar.
+   - **Shan** is a separate state in eastern Myanmar.
+
+   **Remember for the exam**
+
+   | Old name | New name |
+   |---|---|
+   | Burma | Myanmar |
+   | Rangoon | Yangon |
+   | Arakan | Rakhine |
+
+   - Rakhine borders Bangladesh; most Rohingya refugees come from here.
+   - Bangladesh's border with Myanmar is the river **Naf**.
+
+   </details>
+
+154. **Which one of the following is not an official language of United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+   (a) Arabic  
+   (b) Chinese  
+   (c) Portuguese  
+   (d) Spanish
+
+**বিশ্ব শরণার্থী দিবস কোনটি** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. ৫ জুন
+   খ. ২১ জুন
+   গ. ২৫ জুন
+   ঘ. ২০ জুন
+
+   answer: ঘ — ২০ জুন
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ২০ জুন বিশ্ব শরণার্থী দিবস পালন করা হয়।
+
+   </details>
+
+**আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট অবস্থিত-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. টোকিও
+   খ. ম্যানিলা
+   গ. নয়াদিল্লি
+   ঘ. কাঠমান্ডু
+
+   answer: খ — ম্যানিলা
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট (IRRI) ফিলিপাইনের ম্যানিলায় (লস ব্যানোস) অবস্থিত।
+
+   </details>
+
+**মার্কিন প্রেসিডেন্ট 'ডোনাল্ড ট্রাম্প' কততম প্রেসিডেন্ট?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. ৪৩ তম
+   খ. ৪৭তম
+   গ. ৪৮তম
+   ঘ. ৪৯তম
+
+   answer: খ — ৪৭তম
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ডোনাল্ড ট্রাম্প যুক্তরাষ্ট্রের ৪৭তম প্রেসিডেন্ট।
+
+   </details>
+
+**বাংলাদেশের জাতীয় প্রতীকের ডিজাইনার কে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. জয়নুল আবেদীন
+   খ. কামরুল হাসান
+   গ. নভেরা আহমেদ
+   ঘ. শামিম সিকদার
+
+   answer: খ — কামরুল হাসান
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   বাংলাদেশের জাতীয় প্রতীকের নকশাকার শিল্পী কামরুল হাসান।
+
+   </details>
+
+**বাংলাদেশ স্ট্রিট কোথায় অবস্থিত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. সিয়েরালিওন
+   খ. লাইবেরিয়া
+   গ. তানজানিয়া
+   ঘ. কঙ্গো
+
+   answer: [None/Missing]
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   বাংলাদেশ স্ট্রিট আইভরি কোস্টে অবস্থিত। কিন্তু অপশনগুলোতে আইভরি কোস্ট নেই। উল্লেখ্য, লাইবেরিয়ায় রয়েছে "বাংলাদেশ স্কয়ার"।
+
+   </details>
+
+**প্রফেসর ড. মুহাম্মদ ইউনুস কত সালে নোবেল পুরষ্কার লাভ** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. ২০০৬
+   খ. ২০০৭
+   গ. ২০০৮
+   ঘ. ২০১২
+
+   answer: ক — ২০০৬
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ড. মুহাম্মদ ইউনূস এবং গ্রামীণ ব্যাংক ২০০৬ সালে শান্তিতে নোবেল পুরস্কার লাভ করেন।
+
+   </details>
+
+**খ্রিস্টান ধর্মের ধর্মীয় গুরু পোপ ফ্রান্সিস মারা যান--** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. ২০ এপ্রিল ২০২৫
+   খ. ২১ এপ্রিল ২০২৫
+   গ ২২ এপ্রিল ২০২৫
+   ঘ. ২৩ এপ্রিল ২০২৫
+
+   answer: খ — ২১ এপ্রিল ২০২৫
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   পোপ ফ্রান্সিস মারা যান ২১ এপ্রিল ২০২৫ সালে। তাই সঠিক উত্তর অপশন খ।
+
+   </details>
+
+**বাংলাদেশে পারমাণবিক বিদ্যুৎ কেন্দ্র স্থাপিত হয় –** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. রামপাল
+   খ. মাতারবাড়ি
+   গ রুপপুর
+   ঘ. সোনাদিয়া
+
+   answer: গ — রুপপুর
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎ কেন্দ্র পাবনার রূপপুরে স্থাপিত হচ্ছে।
+
+   </details>
+
+**বর্তমানে দেশে কত শতাংশ বিদ্যুৎ গ্যাসের মাধ্যমে উৎপাদিত হয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. ৩৮%
+   খ. ৪০%
+   গ. ৪৭%
+   ঘ. ৫২%
+
+   answer: গ — ৪৭%
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   বর্তমানে দেশের বিদ্যুৎ উৎপাদনের প্রায় অর্ধেক (৪৭%-৫২%) প্রাকৃতিক গ্যাস ব্যবহার করে উৎপাদিত হয়।
+
+   </details>
+
+**ভারত থেকে আমদানিকৃত বিদ্যুৎ HVDC লাইন দেশের কোন জেলা দিয়ে প্রবেশ করেছে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. কুমিল্লা
+   খ. পঞ্চগড়
+   গ. কুড়িগ্রাম
+   ঘ. কুষ্টিয়া
+
+   answer: ঘ — কুষ্টিয়া
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ভারত থেকে আমদানিকৃত বিদ্যুৎ ভেড়ামারা, কুষ্টিয়া (HVDC) সাবস্টেশন দিয়ে বাংলাদেশে প্রবেশ করেছে।
+
+   </details>
+
+**বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. সৌর বিদ্যুৎ
+   খ. বায়োগ্যাস
+   গ. বায়ু বিদ্যুৎ
+   ঘ. বর্জ্য থেকে বিদ্যুৎ
+
+   answer: ক — সৌর বিদ্যুৎ
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস হলো সৌর বিদ্যুৎ (সোলার পাওয়ার)।
+
+   </details>
+
+**বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. ৭৬৫ কেভি
+   খ. ৪০০ কেভি
+   গ. ২৩০ কেভি
+   ঘ. ১৩২ কেভি
+
+   answer: খ — ৪০০ কেভি
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   বর্তমানে বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন হলো ৪০০ কেভি (400 kV)।
+
+   </details>
+
+   answer: c — Portuguese  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
+
+   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
+
+   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
+
+   **Why the other options are wrong**
+   - **Arabic** is an official language (added in 1973).
+   - **Chinese** is an official language (one of the original five).
+   - **Spanish** is an official language (one of the original five).
+
+   **Remember for the exam**
+   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
+   - Last added: **Arabic** (1973).
+   - Working languages of the Secretariat: **English and French**.
+   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
+
+   </details>
+
+155. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 47  
+   (b) 51  
+   (c) 54  
+   (d) 61
+
+   answer: c — 54  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 54.** In 2020, when this exam was held, the Commonwealth of Nations had 54 member countries.
+
+   The *Commonwealth of Nations* is a voluntary group of countries, most of which were once part of the British Empire. Bangladesh joined in 1972. Before 2022, the membership was 54; Rwanda (2009) was the last country to join before then.
+
+   **Update:** In June 2022, at the summit in Kigali, Rwanda, **Gabon and Togo** joined as the 55th and 56th members. So the count is **56** today. For a question set in 2020, though, the right answer is 54.
+
+   **Why the other options are wrong**
+   - **47** and **51** are lower than the real count.
+   - **61** is higher than the real count, at any time.
+
+   **Remember for the exam**
+   - Members: **54** (up to mid-2022), **56** (from June 2022).
+   - Newest members: **Gabon and Togo** (2022) — neither was a British colony.
+   - Bangladesh joined in **1972**.
+   - Headquarters: Marlborough House, **London**.
+
+   </details>
+
+156. **What is the position of Bangladesh in the Financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) $29^{th}$  
+   (b) $37^{th}$  
+   (c) $43^{rd}$  
+   (d) $54^{th}$
+
+   answer: d — $54^{th}$  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 54th.** In the Tax Justice Network's **Financial Secrecy Index (FSI) 2020**, Bangladesh was ranked 54th.
+
+   The question says "Financial Privacy Index", but the index meant is the *Financial Secrecy Index*. It is published by the Tax Justice Network, a research group. It ranks countries by how much their laws and banks help people hide money from tax officials and the law. A higher rank (a smaller number) means the country does more to help hide money. The 2020 edition covered 133 countries, and it was the first time Bangladesh was ranked; it came 54th.
+
+   **Why the other options are wrong**
+   - **29th**, **37th** and **43rd** do not match Bangladesh's reported rank in the 2020 index.
+
+   **Remember for the exam**
+   - Index: **Financial Secrecy Index (FSI)**, by the **Tax Justice Network**.
+   - Bangladesh: **54th in 2020** (first time ranked), **52nd in 2022**.
+   - The index measures financial secrecy, not privacy of ordinary users.
+
+   </details>
+
+157. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Cologny  
+   (b) Geneva  
+   (c) Davos  
+   (d) San Francisco
+
+   answer: a — Cologny  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Cologny.** The World Economic Forum (WEF) has its headquarters in Cologny, a town just outside Geneva, Switzerland.
+
+   The WEF is a non-profit foundation that brings business leaders, politicians and experts together to discuss world problems. It was founded in 1971 by Klaus Schwab, first under the name *European Management Forum*, and took its present name in 1987. Its main office is a complex in **Cologny**, near Geneva. It is best known for its **Annual Meeting held in Davos**, a mountain resort in Switzerland, every January.
+
+   This is a trick question: many students pick Davos because of the famous meeting, but Davos is the meeting place, not the headquarters.
+
+   **Why the other options are wrong**
+   - **Geneva** is the nearby city; the actual address is Cologny, so Cologny is the more exact answer.
+   - **Davos** hosts only the annual meeting.
+   - **San Francisco** hosts one of WEF's centres, not its headquarters.
+
+   **Remember for the exam**
+   - WEF HQ: **Cologny (near Geneva)**; Annual Meeting: **Davos**.
+   - Founder: **Klaus Schwab**, 1971.
+   - WEF publishes the Global Competitiveness Report and the Global Gender Gap Report.
+
+   </details>
+
+158. **The term of a non-permanent member of the UN security council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 2 years  
+   (b) 3 years  
+   (c) 5 years  
+   (d) 7 years
+
+   answer: a — 2 years  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2 years.** Each non-permanent member of the UN Security Council serves a two-year term.
+
+   The Security Council is the UN organ responsible for keeping world peace. It has **15 members**. Five are *permanent members* (China, France, Russia, the UK and the USA), each with veto power. The other **ten** are *non-permanent members*. The General Assembly elects them for **two-year terms**: five seats are filled every year, so half the elected members change each year. A retiring member cannot be re-elected immediately.
+
+   **Why the other options are wrong**
+   - **3 years**, **5 years** and **7 years** are not Security Council terms. (For comparison, the UN Secretary-General serves 5 years and ICJ judges serve 9 years.)
+
+   **Remember for the exam**
+
+   | Item | Fact |
+   |---|---|
+   | Total members | 15 |
+   | Permanent (P5) | China, France, Russia, UK, USA |
+   | Non-permanent | 10, elected for 2 years |
+   | Elected each year | 5 |
+   | Veto power | Only the P5 |
+
+   - Bangladesh has served as a non-permanent member twice (1979–80 and 2000–01).
+
+   </details>
+
+159. **Which one of the following is not an official language of the United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+   (a) Arabic  
+   (b) Chinese  
+   (c) Portuguese  
+   (d) Spanish
+
+   answer: c — Portuguese  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
+
+   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
+
+   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
+
+   **Why the other options are wrong**
+   - **Arabic** is an official language (added in 1973).
+   - **Chinese** is an official language (one of the original five).
+   - **Spanish** is an official language (one of the original five).
+
+   **Remember for the exam**
+   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
+   - Last added: **Arabic** (1973).
+   - Working languages of the Secretariat: **English and French**.
+   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
+
+   </details>
+
+160. **প্রতিবছর বিশ্ব তামাকমুক্ত দিবস পালিত হয় কোন তারিখে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ৩০ এপ্রিল  
+   (b) ৩০ জুন  
+   (c) ৩১ মে  
+   (d) ৩১ জুলাই
+
+   answer: c — ৩১ মে  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 31 May.** World No Tobacco Day is observed every year on 31 May.
+
+   The World Health Organization (WHO) started this day to warn people about the harm caused by tobacco, such as cancer, heart disease and lung disease, and to push governments to make strong anti-tobacco laws. A WHO resolution of 1987 first created the day; it is now held on **31 May** each year. Every year WHO chooses a new theme.
+
+   **Why the other options are wrong**
+   - **30 April**, **30 June** and **31 July** are not linked to this day.
+
+   **Remember for the exam**
+
+   | Day | Date |
+   |---|---|
+   | World Health Day | 7 April |
+   | World No Tobacco Day | 31 May |
+   | World Environment Day | 5 June |
+   | World Refugee Day | 20 June |
+   | International Literacy Day | 8 September |
+
+   - World No Tobacco Day is run by **WHO**.
+
+   </details>
+
+161. **'জোংখা' কোন দেশের ভাষা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ভুটান  
+   (b) সুদান  
+   (c) কেনিয়া  
+   (d) গিনিবিসাউ
+
+   answer: a — ভুটান  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Bhutan.** "জোংখা" (Dzongkha) is the national and official language of Bhutan.
+
+   Dzongkha belongs to the Tibetan branch of the Sino-Tibetan language family. It is written in the Tibetan script. It is the main language of government and education in Bhutan, and every school student must study it. The word means "the language of the dzong" — a *dzong* is a fortress-monastery that serves as an office of government in Bhutan.
+
+   **Why the other options are wrong**
+   - **Sudan** uses Arabic and English.
+   - **Kenya** uses Swahili and English.
+   - **Guinea-Bissau** uses Portuguese.
+
+   **Remember for the exam**
+
+   | Country | National / official language |
+   |---|---|
+   | Bhutan | Dzongkha |
+   | Nepal | Nepali |
+   | Sri Lanka | Sinhala and Tamil |
+   | Maldives | Dhivehi |
+   | Pakistan | Urdu (national), English (official) |
+
+   - Bhutan's currency: Ngultrum.
+
+   </details>
+
+162. **করোনা ভাইরাস নিয়ে তথ্য গোপন করার অভিযোগ এনে যুক্তরাষ্ট্রের কোন অঙ্গরাজ্য চীনের বিরুদ্ধে মামলা করেছে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) মিসৌরি  
+   (b) নিউইয়র্ক  
+   (c) ক্যালিফোর্নিয়া  
+   (d) আলাস্কা
+
+   answer: a — মিসৌরি  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Missouri.** On 21 April 2020, the US state of Missouri sued the Chinese government, accusing it of hiding information about the coronavirus outbreak.
+
+   Missouri's Attorney General, Eric Schmitt, filed the case in a federal court. The suit named the Chinese government, the Communist Party of China, and the local governments of Hubei province and Wuhan city. It said China's actions at the start of the outbreak caused deaths and huge economic losses. It was the **first** such lawsuit by a US state. Experts said it would be hard to win, because a US law called the Foreign Sovereign Immunities Act usually stops people from suing foreign governments in US courts.
+
+   **Why the other options are wrong**
+   - **New York**, **California** and **Alaska** did not file this first state lawsuit against China.
+
+   **Remember for the exam**
+   - First US state to sue China over COVID-19: **Missouri** (April 2020).
+   - China called the lawsuit "absurd".
+
+   </details>
+
+163. **'লিটল বাংলাদেশ' এর অবস্থান কোথায়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) লস এঞ্জেলস  
+   (b) পূর্ব লন্ডন  
+   (c) জাঞ্জিবার  
+   (d) ইয়োকোহামা
+
+   answer: a — লস এঞ্জেলস  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Los Angeles.** "Little Bangladesh" is an officially named neighbourhood in Los Angeles, California, USA.
+
+   Many Bangladeshi immigrants live and run shops around **3rd Street** in central Los Angeles. After more than a year of campaigning by local residents, the Los Angeles City Council officially named the area *Little Bangladesh* in **2010**. Street signs went up in January 2011. The area sits beside Koreatown, and its naming caused some debate with the Korean community.
+
+   **Why the other options are wrong**
+   - **East London** has a large Bangladeshi community around Brick Lane, but that area is called **Banglatown**, not Little Bangladesh.
+   - **Zanzibar** (Tanzania) has no such neighbourhood.
+   - **Yokohama** (Japan) has no such neighbourhood.
+
+   **Remember for the exam**
+   - Little Bangladesh: **Los Angeles, USA** (named 2010).
+   - Banglatown: **Brick Lane, East London, UK**.
+
+   </details>
+
+164. **Which one is not a part of the World Bank Group?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+   (a) IFC  
+   (b) IDA  
+   (c) IMF  
+   (d) IBRD
+
+   answer: c — IMF  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IMF.** The International Monetary Fund (IMF) is a separate organisation; it is not part of the World Bank Group.
+
+   The **World Bank Group** is made of five institutions:
+   - **IBRD** – International Bank for Reconstruction and Development: lends to middle-income countries.
+   - **IDA** – International Development Association: gives cheap loans and grants to the poorest countries.
+   - **IFC** – International Finance Corporation: invests in private companies.
+   - **MIGA** – Multilateral Investment Guarantee Agency: insures foreign investors against political risk.
+   - **ICSID** – International Centre for Settlement of Investment Disputes: settles disputes between investors and governments.
+
+   Together, IBRD and IDA are what people usually call "the World Bank". The **IMF** and the World Bank were both created at the Bretton Woods conference of 1944, so they are "sister" institutions, but the IMF looks after the world's money system and balance-of-payments problems. It is not a member of the World Bank Group. (A country must join the IMF before it can join the World Bank.)
+
+   **Why the other options are wrong**
+   - **IFC**, **IDA** and **IBRD** are all members of the World Bank Group.
+
+   **Remember for the exam**
+   - World Bank Group = IBRD + IDA + IFC + MIGA + ICSID (5).
+   - "World Bank" = IBRD + IDA.
+   - Bretton Woods twins: **World Bank and IMF**; both have headquarters in **Washington, D.C.**
+
+   </details>
+
+165. **World Literacy Day is observed on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) September 18  
+   (b) September 8  
+   (c) October 8  
+   (d) August 8
+
+   answer: b — September 8  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) September 8.** International (World) Literacy Day is observed every year on 8 September.
+
+   *Literacy* means the ability to read and write. UNESCO declared International Literacy Day on 26 October 1966, at its 14th General Conference, and the day was first celebrated in 1967. Its goal is to remind the world that reading and writing are basic rights and are key to a better life for people and societies.
+
+   **Why the other options are wrong**
+   - **September 18**, **October 8** and **August 8** are not International Literacy Day.
+
+   **Remember for the exam**
+   - International Literacy Day: **8 September**.
+   - Declared by **UNESCO** in **1966**; first observed in **1967**.
+   - Related: International Mother Language Day is **21 February** (also declared by UNESCO).
+
+   </details>
+
+## Everyday Science (98)
 
 1. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) মঙ্গল  
@@ -7365,7 +12584,73 @@
 
    </details>
 
-14. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+14. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+   ক. নাপাম  
+   খ. নিউট্রন  
+   গ. হাইড্রোজেন  
+   ঘ. এটম
+
+   answer: খ — নিউট্রন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Neutron bomb.** A neutron bomb kills living things mainly with a burst of neutron radiation, while its blast is kept small, so buildings suffer much less damage.
+
+   **Why it is right**
+
+   A neutron bomb is also called an *enhanced radiation weapon*. It is a small thermonuclear (fusion) bomb. Its designers moved the bomb's energy away from **blast and heat** and towards **fast neutrons**. Neutrons pass through walls and metal easily and destroy living cells. So people (and tank crews) within range get a deadly dose, but because the blast is weak, buildings and vehicles in most of that area stay standing. It also leaves little long-lasting fallout, so the area can be reused soon. That is why exams describe it as "kills people, spares buildings". (In reality buildings close to the centre are still damaged — just far less than with an ordinary atom bomb.)
+
+   **Why the other options are wrong**
+
+   - **(ক) Napalm** — a sticky, burning jelly used in fire bombs. It burns buildings, forests and people alike.
+   - **(গ) Hydrogen bomb** — a huge fusion bomb with an enormous blast; it flattens cities.
+   - **(ঘ) Atom bomb** — a fission bomb (like Hiroshima). Its blast and heat destroy buildings and people.
+
+   **Remember for the exam**
+
+   | Weapon | Works by | Main effect |
+   |---|---|---|
+   | Atom bomb | Nuclear **fission** (uranium-235 / plutonium-239) | Blast + heat + radiation |
+   | Hydrogen bomb | Nuclear **fusion** of hydrogen isotopes | Far bigger blast than an atom bomb |
+   | Neutron bomb | Small fusion bomb, extra neutrons | Kills life, little damage to buildings |
+   | Napalm | Burning gelled fuel | Fire |
+
+   - The neutron bomb idea is credited to **Samuel T. Cohen** (USA, 1958).
+   - First atom bomb used in war: **Hiroshima, 6 August 1945** ("Little Boy").
+
+   </details>
+
+15. **বিদ্যুৎধারায় সবচেয়ে বেশি প্রচলিত ধাতু কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+   ক. হাইড্রোজেন  
+   খ. তামা  
+   গ. কার্বন ডাই-অক্সাইড  
+   ঘ. নাইট্রোজেন
+
+   answer: খ — তামা  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: খ — "তামা" (copper).** Copper is the metal used most commonly for carrying electric current, because it conducts electricity very well and is much cheaper than silver.
+
+   **Why it is right:** A good conductor lets electric current flow with little resistance. Silver is the best metal conductor, but it is too costly. Copper comes second, is affordable, easy to draw into thin wires, and does not break easily. So most house wiring, motor windings and cables are made of copper.
+
+   **Why the other options are wrong:**
+   - ক "হাইড্রোজেন" (hydrogen) — a gas, not a metal, and not used as a conductor in wiring.
+   - গ "কার্বন ডাই-অক্সাইড" (carbon dioxide) — a gas compound; it is an insulator, not a metal.
+   - ঘ "নাইট্রোজেন" (nitrogen) — a gas, not a metal.
+
+   **Remember for the exam:**
+   - Best conductor of electricity: silver → then copper → gold → aluminium.
+   - Aluminium is used for overhead power transmission lines because it is light and cheap.
+   - Tungsten is used for bulb filaments (very high melting point).
+   - Nichrome is used for heating coils (high resistance).
+   - Rubber, glass and plastic are insulators.
+
+   </details>
+
+16. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. ট্রপোমণ্ডল  
    খ. স্ট্র্যাটোমণ্ডল  
    গ. মেসোমণ্ডল  
@@ -7399,7 +12684,7 @@
 
    </details>
 
-15. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+17. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. মিথেন  
    খ. ইথেন  
    গ. নাইট্রোজেন  
@@ -7431,7 +12716,7 @@
 
    </details>
 
-16. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+18. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. সোডিয়াম কার্বোনেট  
    খ. সোডিয়াম বাই কার্বোনেট  
    গ. ক্যালসিয়াম বাই কার্বোনেট  
@@ -7459,7 +12744,7 @@
 
    </details>
 
-17. **নিউক্লিয়াসে কি থাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+19. **নিউক্লিয়াসে কি থাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. নিউট্রন  
    খ. ইলেকট্রন  
    গ. প্রোটন ও নিউট্রন  
@@ -7492,7 +12777,7 @@
 
    </details>
 
-18. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+20. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. লোহিত রক্তকণিকা  
    খ. শ্বেত রক্তকণিকা  
    গ. রক্তরস  
@@ -7525,7 +12810,7 @@
 
    </details>
 
-19. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+21. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. সিলভার ব্রোমাইড  
    খ. সিলভার ফ্লোরাইড  
    গ. সিলভার ক্লোরাইড  
@@ -7553,7 +12838,7 @@
 
    </details>
 
-20. **কোন রঙের কাপে চা তাড়াতাড়ি ঠান্ডা হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+22. **কোন রঙের কাপে চা তাড়াতাড়ি ঠান্ডা হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. সাদা  
    খ. কালো  
    গ. লাল  
@@ -7580,7 +12865,7 @@
 
    </details>
 
-21. **কাঁদানে গ্যাসের অপর নাম কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+23. **কাঁদানে গ্যাসের অপর নাম কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. মিথেন  
    খ. ইথেন  
    গ. নাইট্রোজেন  
@@ -7609,7 +12894,7 @@
 
    </details>
 
-22. **বিশ্বব্রহ্মাণ্ডে সবচেয়ে বেশি প্রাপ্ত গ্যাস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+24. **বিশ্বব্রহ্মাণ্ডে সবচেয়ে বেশি প্রাপ্ত গ্যাস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. নাইট্রোজেন  
    খ. অক্সিজেন  
    গ. হাইড্রোজেন  
@@ -7641,7 +12926,7 @@
 
    </details>
 
-23. **কোন যৌগটি কাপড়ের দাগ তুলতে সাহায্য করে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+25. **কোন যৌগটি কাপড়ের দাগ তুলতে সাহায্য করে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. সোডিয়াম কার্বনেট  
    খ. সোডিয়াম বাই কার্বনেট  
    গ. ক্যালসিয়াম কার্বনেট  
@@ -7673,7 +12958,7 @@
 
    </details>
 
-24. **রঙিন টেলিভিশন থেকে যে ক্ষতিকর রশি বের হয় তার নাম?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+26. **রঙিন টেলিভিশন থেকে যে ক্ষতিকর রশি বের হয় তার নাম?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. গামা রশি  
    খ. রঞ্জন রশ্মি  
    গ. বিটা রশ্মি  
@@ -7700,7 +12985,7 @@
 
    </details>
 
-25. **কোন বোমায় মানুষ মরে, কিন্তু কোনো স্থাপনার ক্ষতি হয় না?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+27. **কোন বোমায় মানুষ মরে, কিন্তু কোনো স্থাপনার ক্ষতি হয় না?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. নাপাম  
    খ. নিউট্রন  
    গ. হাইড্রোজেন  
@@ -7728,7 +13013,7 @@
 
    </details>
 
-26. **কোন রংগুলিকে মৌলিক রং বলা হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+28. **কোন রংগুলিকে মৌলিক রং বলা হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** লাল, নীল, হলুদ
 
    <details>
@@ -7757,7 +13042,7 @@
 
    </details>
 
-27. **যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+29. **যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১০৫ ডিবি
 
    <details>
@@ -7783,7 +13068,7 @@
 
    </details>
 
-28. **মহাবিশ্বে মৌলিক বল কয়টি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+30. **মহাবিশ্বে মৌলিক বল কয়টি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) ৩ টি  
    (খ) ৪ টি  
    (গ) ৫ টি  
@@ -7820,7 +13105,7 @@
 
    </details>
 
-29. **কোন রশ্মির ভেদন ক্ষমতা বেশি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+31. **কোন রশ্মির ভেদন ক্ষমতা বেশি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) আলফা  
    (খ) বিটা  
    (গ) গামা  
@@ -7860,7 +13145,7 @@
 
    </details>
 
-30. **পৃথিবীর কেন্দ্রে অভিকর্ষক ত্বরনের মান কত?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+32. **পৃথিবীর কেন্দ্রে অভিকর্ষক ত্বরনের মান কত?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) শূন্য  
    (খ) 9.8\text{ m/s}^2  
    (গ) 4.9\text{ m/s}^2  
@@ -7893,7 +13178,7 @@
 
    </details>
 
-31. **কোনটি গ্রীন হাউজ গ্যাস নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+33. **কোনটি গ্রীন হাউজ গ্যাস নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) \text{O}_2  
    (খ) \text{O}_3  
    (গ) \text{CO}_2  
@@ -7922,7 +13207,7 @@
 
    </details>
 
-32. **লেন্সের ক্ষমতার একক কী?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+34. **লেন্সের ক্ষমতার একক কী?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) ডায়াপটার  
    (খ) ডেসিবেল  
    (গ) ওয়াট  
@@ -7955,7 +13240,7 @@
 
    </details>
 
-33. **কোন বস্তুকে ভূ-পৃষ্ঠ হতে 19.6\text{m} উপর থেকে ছেড়ে পৌঁছাতে বস্তুটি কত সময় লাগবে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+35. **কোন বস্তুকে ভূ-পৃষ্ঠ হতে 19.6\text{m} উপর থেকে ছেড়ে পৌঁছাতে বস্তুটি কত সময় লাগবে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) 2\text{ sec}  
    (খ) 1\text{ sec}  
    (গ) \frac{1}{2}\text{ sec}  
@@ -7994,7 +13279,7 @@
 
    </details>
 
-34. **কোনটি মুদ্রা ধাতু নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+36. **কোনটি মুদ্রা ধাতু নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) কপার  
    (খ) সিলভার  
    (গ) গোল্ড  
@@ -8021,7 +13306,7 @@
 
    </details>
 
-35. **CNG এর মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+37. **CNG এর মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) অক্সিজেন  
    (খ) মিথেন  
    (গ) ইথেন  
@@ -8054,7 +13339,7 @@
 
    </details>
 
-36. **তাপমাত্রা বাড়লে পরিবাহীর রোধ ---** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+38. **তাপমাত্রা বাড়লে পরিবাহীর রোধ ---** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) বাড়ে  
    (খ) কমে  
    (গ) অপরিবর্তিত থাকে  
@@ -8089,7 +13374,7 @@
 
    </details>
 
-37. **কোন ধাতু কক্ষ তাপমাত্রার তরল থাকে?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+39. **কোন ধাতু কক্ষ তাপমাত্রার তরল থাকে?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) রেডিয়াম  
    (খ) জিং  
    (গ) প্রোটনিয়াম  
@@ -8118,7 +13403,7 @@
 
    </details>
 
-38. **পাকস্থলীতে কোন এসিড উৎপন্ন হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+40. **পাকস্থলীতে কোন এসিড উৎপন্ন হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) \text{HClO}  
    (খ) \text{HClO}_4  
    (গ) \text{HCl}  
@@ -8159,7 +13444,7 @@
 
    </details>
 
-39. **কোন পদার্থ আন্তকণা আকর্ষণ বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+41. **কোন পদার্থ আন্তকণা আকর্ষণ বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) চিনি  
    (খ) পানি  
    (গ) তেল  
@@ -8197,7 +13482,7 @@
 
    </details>
 
-40. **কোনটির তরঙ্গ দৈর্ঘ্য বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+42. **কোনটির তরঙ্গ দৈর্ঘ্য বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) লাল আলো  
    (খ) নীল আলো  
    (গ) মাইক্রোওয়েভ  
@@ -8229,7 +13514,7 @@
 
    </details>
 
-41. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+43. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) বেশি  
    (খ) কম  
    (গ) সমান  
@@ -8258,7 +13543,7 @@
 
    </details>
 
-42. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+44. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) তরল  
    (খ) বায়বীয়  
    (গ) অষ্ট্রীয়  
@@ -8291,7 +13576,7 @@
 
    </details>
 
-43. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+45. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) \text{NaCl}  
    (খ) \text{H}_2\text{O}  
    (গ) \text{CaSO}_4  
@@ -8328,7 +13613,7 @@
 
    </details>
 
-44. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+46. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) 100%  
    (খ) 95.37%  
    (গ) 91.67%  
@@ -8369,7 +13654,7 @@
 
    </details>
 
-45. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+47. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) +2  
    (খ) +4  
    (গ) +6  
@@ -8416,7 +13701,7 @@
 
    </details>
 
-46. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+48. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) হার্টজ  
    (খ) ডেসিবেল  
    (গ) প্যাসকেল  
@@ -8449,7 +13734,7 @@
 
    </details>
 
-47. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+49. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) DNA  
    (খ) প্রোটিন  
    (গ) RAN  
@@ -8479,7 +13764,7 @@
 
    </details>
 
-48. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+50. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) গতিবেগ  
    (খ) দূরত্ব  
    (গ) গভীর  
@@ -8517,7 +13802,7 @@
 
    </details>
 
-49. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+51. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) পরিবাহী  
    (খ) অপরিবাহী  
    (গ) অর্ধপরিবাহী  
@@ -8550,7 +13835,7 @@
 
    </details>
 
-50. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+52. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) লিওকেমিয়া  
    (খ) এনিমিয়া  
    (গ) Blood Clotting  
@@ -8586,7 +13871,7 @@
 
    </details>
 
-51. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+53. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) প্রতিফলন  
    (খ) প্রতিসরণ  
    (গ) উপরিপাতন  
@@ -8615,7 +13900,7 @@
 
    </details>
 
-52. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+54. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) পেরিস্কোপ  
    (খ) টেলিস্কোপ  
    (গ) ক্যামেরা  
@@ -8648,7 +13933,7 @@
 
    </details>
 
-53. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+55. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) অ্যালুমিনিয়াম ও টিন  
    (খ) কপার ও টিন  
    (গ) কপার ও গোল্ড  
@@ -8684,7 +13969,7 @@
 
    </details>
 
-54. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+56. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) ভর  
    (খ) গতিবেগ  
    (গ) তাপমাত্রা  
@@ -8712,7 +13997,7 @@
 
    </details>
 
-55. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+57. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) 10^{-7}\text{ মোল}  
    (খ) 10^7\text{ মোল}  
    (গ) 10^{-6}\text{ মোল}  
@@ -8741,7 +14026,7 @@
 
    </details>
 
-56. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+58. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) \text{NH}_3  
    (খ) \text{Na}_2\text{SO}_4  
    (গ) \text{NaCl}  
@@ -8770,7 +14055,7 @@
 
    </details>
 
-57. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+59. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) \text{N}_2
    (খ) \text{O}_2
    (গ) \text{CO}_2
@@ -8798,7 +14083,7 @@
 
    </details>
 
-58. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+60. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) চাপ
    (খ) ভরবেগ
    (গ) কাজ
@@ -8830,7 +14115,7 @@
 
    </details>
 
-59. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+61. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) বায়ু
    (খ) পানি
    (গ) লোহা
@@ -8866,7 +14151,7 @@
 
    </details>
 
-60. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+62. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) ২টি
    (খ) ৩টি
    (গ) ৪টি
@@ -8899,7 +14184,7 @@
 
    </details>
 
-61. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+63. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) 10^\circ\text{C}
    (খ) 4^\circ\text{C}
    (গ) 85^\circ\text{C}
@@ -8927,7 +14212,7 @@
 
    </details>
 
-62. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+64. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) \text{Ca(OCl)Cl}  
    (খ) \text{C}_6\text{H}_6\text{O}  
    (গ) \text{CaCO}_3  
@@ -8964,7 +14249,7 @@
 
    </details>
 
-63. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+65. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) লাল  
    (খ) নীল  
    (গ) কমলা  
@@ -8993,7 +14278,7 @@
 
    </details>
 
-64. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+66. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) ১০ মিনিট  
    (খ) ৮ মিনিট  
    (গ) ১২ মিনিট  
@@ -9019,7 +14304,7 @@
 
    </details>
 
-65. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+67. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) পিতল  
    (খ) ইস্পাত  
    (গ) গ্রানাইট  
@@ -9047,7 +14332,7 @@
 
    </details>
 
-66. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+68. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) পৃথিবী সূর্য ও চাঁদের মাঝে থাকে  
    b) পূর্ণিমা তিথি  
    c) চাঁদ পৃথিবী ও সূর্যের মাঝে থাকে  
@@ -9083,7 +14368,7 @@
 
    </details>
 
-67. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+69. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) অনিদ্রা দূর করে  
    b) মানসিক চাপ দূর করে  
    c) উচ্চ রক্তচাপ নিয়ন্ত্রণ করে  
@@ -9108,7 +14393,7 @@
 
    </details>
 
-68. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+70. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) ১৪  
    b) ২৪  
    c) ১৮  
@@ -9135,7 +14420,7 @@
 
    </details>
 
-69. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+71. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) বৃষ্টিপাত কমে যাবে  
    (খ) সাইক্লোনের প্রবণতা বাড়বে  
    (গ) উত্তাপ অনেক বেড়ে যাবে  
@@ -9163,7 +14448,7 @@
 
    </details>
 
-70. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+72. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) এইডস  
    (খ) ব্রেন ক্যান্সার  
    (গ) ব্লাড ক্যান্সার  
@@ -9196,7 +14481,7 @@
 
    </details>
 
-71. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+73. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) কাক  
    (খ) কোকিল  
    (গ) কবুতর  
@@ -9223,7 +14508,7 @@
 
    </details>
 
-72. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+74. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) একটি কার্বোহাইড্রেট  
    (খ) একটি প্রোটিন  
    (গ) একটি লিপিড  
@@ -9250,7 +14535,7 @@
 
    </details>
 
-73. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+75. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) রন্টজেন  
    (খ) কুরি  
    (গ) হেনরি  
@@ -9284,7 +14569,7 @@
 
    </details>
 
-74. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+76. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -9308,7 +14593,7 @@
 
    </details>
 
-75. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
+77. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -9328,7 +14613,7 @@
 
    </details>
 
-76. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+78. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) রনজেন  
    (খ) কুরি  
    (গ) হেনরি  
@@ -9357,7 +14642,7 @@
 
    </details>
 
-77. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+79. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
    (ক) চোখের গবেষণায়  
    (খ) ক্যান্সার গবেষণায়  
    (গ) হাড়ের সাথে জড়িত  
@@ -9393,7 +14678,7 @@
 
    </details>
 
-78. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+80. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Superior  
    b. Opporunity  
    c. Perseverance  
@@ -9427,7 +14712,7 @@
 
    </details>
 
-79. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+81. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) স্ট্র্যাটোস্ফিয়ার  
    (b) ট্রপোস্ফিয়ার  
    (c) আয়নোস্ফিয়ার  
@@ -9455,7 +14740,7 @@
 
    </details>
 
-80. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
+82. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
    (a) Refraction  
    (b) Reflection  
    (c) Incidence  
@@ -9485,7 +14770,7 @@
 
    </details>
 
-81. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+83. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Venus  
    b) Mars  
    c) Mercury  
@@ -9523,7 +14808,7 @@
 
    </details>
 
-82. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+84. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 2\text{N}  
    B. 3\text{N}  
    C. 5\text{N}  
@@ -9561,7 +14846,7 @@
 
    </details>
 
-83. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+85. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 150  
    B. 300  
    C. 400  
@@ -9602,7 +14887,7 @@
 
    </details>
 
-84. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+86. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Anion  
    c) Proton  
@@ -9640,7 +14925,7 @@
 
    </details>
 
-85. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+87. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Oxygen  
    খ. Sulphur di oxide  
    গ. Nitrogen  
@@ -9670,7 +14955,7 @@
 
    </details>
 
-86. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+88. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Chromosome  
    খ. Lissomes  
    গ. Ribosome  
@@ -9704,7 +14989,7 @@
 
    </details>
 
-87. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+89. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. ইনসুলিন  
    খ. পেপসিন  
    গ. ইথিলিন  
@@ -9740,7 +15025,7 @@
 
    </details>
 
-88. **Which word does NOT match with the other words?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+90. **Which word does NOT match with the other words?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Pharynx  
    (b) Bronchiole  
    (c) Auricle  
@@ -9783,7 +15068,7 @@
 
    </details>
 
-89. **How many feet are equal to 1 nautical mile?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+91. **How many feet are equal to 1 nautical mile?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 5220  
    (b) 7080  
    (c) 6250  
@@ -9818,7 +15103,7 @@
 
    </details>
 
-90. **Contact lenses are made from-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+92. **Contact lenses are made from-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) Teflon  
    (b) Polyvinyl chloride  
    (c) Perspex  
@@ -9851,7 +15136,7 @@
 
    </details>
 
-91. **Which virus causes swine flu?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+93. **Which virus causes swine flu?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) H1N5  
    (b) H5N1  
    (c) H5N5  
@@ -9886,7 +15171,7 @@
 
    </details>
 
-92. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+94. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 980J  
    B. 100 kw  
    C. 900 w  
@@ -9929,7 +15214,7 @@
 
    </details>
 
-93. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+95. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Potential energy  
    B. Kinetic energy  
    C. Chemical Energy  
@@ -9968,7 +15253,7 @@
 
    </details>
 
-94. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+96. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. length  
    B. mass  
    C. shape  
@@ -9998,7 +15283,7 @@
 
    </details>
 
-95. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+97. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2 \times 10^6\text{ N}  
    B. 2 \times 10^7\text{ N}  
    C. 2 \times 10^8\text{ N}  
@@ -10036,7 +15321,7 @@
 
    </details>
 
-96. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+98. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. h  
    B. h/2  
    C. \text{h}/2\pi  
@@ -10075,3521 +15360,9 @@
 
    </details>
 
-### Off-topic / Misplaced — Computer Science & IT Questions (72)
-
-1. **Which of the following is a variable-length, letter-and-number error-detection scheme, where on the sender side, the data is appended with the remainder obtained by dividing the data bits by a predetermined polynomial, and on the receiver side, error detection is performed by checking whether the received sequence is divisible by the same polynomial? [ নিচের কোনটি একটি variable-length, অক্ষর ও সংখ্যাভিত্তিক error-detection পদ্ধতি, যেখানে-প্রেরক (sender) পাশে ডাটা বিটকে একটি পূর্বনির্ধারিত polynomial দ্বারা ভাগ করে যে remainder পাওয়া যায় তা ডাটার সাথে যুক্ত করা হয়। গ্রাহক (receiver) পাশে প্রাপ্ত ডাটা একই polynomial দ্বারা ভাগ করে দেখা হয় ডাটা নিঃশেষে বিভাজ্য কি না]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
-   (a) CRC  
-   (b) Hamming code  
-   (c) Horizontal parity check  
-   (d) Vertical parity check
-
-   answer: a — CRC  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) CRC.** Cyclic Redundancy Check (CRC) divides the data by a fixed *generator polynomial*, appends the remainder to the data, and the receiver checks whether the received data divides exactly (remainder 0).
-
-   **How CRC works:** The sender and receiver agree on a *generator* (a binary number that stands for a polynomial, e.g. 1001 = $x^3 + 1$). The division uses *modulo-2 arithmetic*, which means XOR is used instead of subtraction.
-
-   - Sender: if the generator has $n$ bits, add $n-1$ zeros to the end of the data. Divide by the generator. The remainder (the *CRC bits*) replaces those zeros, and the result is sent.
-   - Receiver: divide the whole received frame by the same generator. Remainder 0 → no error detected. Non-zero remainder → error, so the frame is rejected.
-
-   ![CRC example: the sender divides 1010000 plus three zeros by generator 1001 and appends remainder 011; the receiver divides 1010000011 by 1001 and gets remainder 0000](images/computer-networks-crc-sender-receiver-division.webp)
-   *Figure: CRC sender and receiver using modulo-2 division. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - **Hamming code:** adds parity bits at positions 1, 2, 4, 8 …; it can detect *and correct* single-bit errors. It does not use polynomial division.
-   - **Horizontal / vertical parity check:** only add one parity bit per row or column, making the count of 1s even or odd. No polynomial division.
-
-   **Remember for the exam:**
-
-   | Method | Detects | Corrects | Idea |
-   |---|---|---|---|
-   | Simple parity | single-bit (odd number of) errors | no | 1 parity bit |
-   | 2-D parity | more errors | single-bit | row + column parity |
-   | Checksum | many errors | no | sum of data words (used in TCP/IP) |
-   | CRC | burst errors, very strong | no | polynomial division |
-   | Hamming code | 2-bit | 1-bit | parity bits at 2ᵏ positions |
-
-   - CRC is used in Ethernet frames, Wi-Fi and storage devices.
-
-   </details>
-
-2. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost of reliability? [ নিচের কোন RAID configuration সবচেয়ে বেশি disk access speed প্রদান করে, তবে Reliability( নির্ভরযোগ্যতা) কম থাকে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: a — RAID 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) RAID 0.** RAID 0 uses *striping*: it splits data into blocks and writes them across all disks at once. This gives the highest speed, but it keeps no copy and no parity, so if any one disk fails, all data is lost.
-
-   **Why it is right:** RAID (Redundant Array of Independent Disks) combines several disks into one logical unit. In RAID 0, block 1 goes to disk 1, block 2 to disk 2, and so on. Because all disks read and write at the same time, speed rises with the number of disks, and all the capacity is usable ($N \times$ disk size). But there is no *redundancy* (extra copy), so reliability is actually lower than a single disk.
-
-   ![RAID 0 striping: data blocks 0, 1, 2, 3 are spread across four disks with no parity or copy](images/microprocessor-and-computer-architecture-raid-0-striping.png)
-   *Figure: RAID 0 stripes blocks across the disks with no redundancy. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - **RAID 1:** *mirroring* — every block is written to two disks. Very reliable, but writes are not faster and half the space is used for copies.
-   - **RAID 5:** striping with distributed parity; survives one disk failure, but writing parity slows writes.
-   - **RAID 6:** two parity blocks; survives two disk failures; writes are even slower.
-
-   **Remember for the exam:**
-
-   | RAID | Technique | Min disks | Survives | Usable space |
-   |---|---|---|---|---|
-   | 0 | striping, no redundancy | 2 | 0 failures | $N$ |
-   | 1 | mirroring | 2 | 1 (per mirror pair) | $N/2$ |
-   | 5 | striping + distributed parity | 3 | 1 failure | $N-1$ |
-   | 6 | striping + double parity | 4 | 2 failures | $N-2$ |
-   | 10 (1+0) | mirroring + striping | 4 | 1 per mirror pair | $N/2$ |
-
-   </details>
-
-3. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added? [ দুই 8-bit signed integer A এবং B (2's complement ফরম্যাটে) যোগ করার সময় নিচের কোন ক্ষেত্রে overflow ঘটবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
-   (a) 0111 1111 and 1111 1110  
-   (b) 0111 1111 and 0111 1110  
-   (c) 1000 0000 and 0111 0000  
-   (d) 1111 1111 and 1111 1111
-
-   answer: b — 0111 1111 and 0111 1110  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 0111 1111 and 0111 1110.** These are +127 and +126. Their sum, +253, is larger than +127, the biggest value an 8-bit signed number can hold, so the result "wraps" into a negative number. That is *overflow*.
-
-   **The rule:** In *2's complement*, the leftmost bit (MSB) is the sign bit: 0 = positive, 1 = negative. An 8-bit signed number can hold −128 to +127. When adding:
-
-   - Overflow can happen **only** when both numbers have the **same sign**.
-   - It has happened if the result's sign is **different** from the operands' sign (two positives give a negative, or two negatives give a positive).
-   - Same test in hardware: overflow if the carry *into* the MSB ≠ the carry *out of* the MSB.
-
-   **Checking every option:**
-
-   | Option | Decimal | Sum | Overflow? |
-   |---|---|---|---|
-   | (a) 0111 1111 + 1111 1110 | +127 + (−2) | +125 | No — signs differ |
-   | (b) 0111 1111 + 0111 1110 | +127 + 126 | +253 → shows as 1111 1101 (−3) | **Yes** |
-   | (c) 1000 0000 + 0111 0000 | −128 + 112 | −16 | No — signs differ |
-   | (d) 1111 1111 + 1111 1111 | −1 + (−1) | −2 (1111 1110) | No — result fits |
-
-   In (d) there is a carry out of the 8th bit, but a carry out alone is **not** overflow in signed arithmetic; it is simply discarded.
-
-   **Remember for the exam:**
-
-   - $n$-bit signed range: $-2^{n-1}$ to $2^{n-1}-1$ (8-bit: −128 to +127).
-   - $n$-bit unsigned range: 0 to $2^n - 1$ (8-bit: 0 to 255).
-   - Adding a positive and a negative number can **never** overflow.
-   - 2's complement of a number = invert all bits, then add 1.
-
-   </details>
-
-4. **The following postfix expression is evaluated where A = 14, B = 3, C = 5, and D = 6. What is its result? [ নিচের postfix expression টি evaluate করো, যেখানে A = 4, B = 3, C = 5, D = 6] A B C \\times + D B - C \\times -** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
-   (a) -3  
-   (b) 0  
-   (c) 14  
-   (d) 403
-
-   answer: c — 14  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 14.** Evaluating `A B C × + D B − C × −` with A = 14, B = 3, C = 5, D = 6 means $(A + B\times C) - (D - B)\times C = (14 + 15) - (3 \times 5) = 29 - 15 = 14$.
-
-   **How postfix evaluation works:** In *postfix* (Reverse Polish) notation the operator comes **after** its two operands, so no brackets are needed. We use a stack:
-
-   - Read the expression from left to right.
-   - Operand → push it on the stack.
-   - Operator → pop the top value (right operand), then pop the next value (left operand), compute `left op right`, and push the result.
-   - At the end, the single value on the stack is the answer.
-
-   **Step-by-step trace:**
-
-   | Token | Action | Stack (bottom → top) |
-   |---|---|---|
-   | A | push 14 | 14 |
-   | B | push 3 | 14, 3 |
-   | C | push 5 | 14, 3, 5 |
-   | × | 3 × 5 = 15 | 14, 15 |
-   | + | 14 + 15 = 29 | 29 |
-   | D | push 6 | 29, 6 |
-   | B | push 3 | 29, 6, 3 |
-   | − | 6 − 3 = 3 | 29, 3 |
-   | C | push 5 | 29, 3, 5 |
-   | × | 3 × 5 = 15 | 29, 15 |
-   | − | 29 − 15 = 14 | **14** |
-
-   Note: the Bengali line of the question says A = 4. With A = 4 the result would be 4, which is not an option, so A = 14 (the English line) is the intended value.
-
-   **Why the other options are wrong:** −3, 0 and 403 come from popping operands in the wrong order or applying operators in the wrong sequence.
-
-   **Remember for the exam:**
-
-   | Notation | Example of $(A+B)\times C$ |
-   |---|---|
-   | Infix | `(A + B) * C` |
-   | Prefix (Polish) | `* + A B C` |
-   | Postfix (Reverse Polish) | `A B + C *` |
-
-   - Postfix evaluation and infix-to-postfix conversion both use a **stack**; time is O(n).
-   - For `−` and `/`, order matters: second popped − first popped.
-
-   </details>
-
-5. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 6  
-   (d) RAID 5
-
-   answer: d — RAID 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) RAID 5.** RAID 5 stores *parity* information spread over all disks. If one disk fails, its data is rebuilt from the remaining data and parity. This is the classic textbook answer for "recovery after one disk fails".
-
-   **How the recovery works:** *Parity* is an extra block calculated with XOR from the data blocks in the same row (stripe). For example, P = D1 ⊕ D2 ⊕ D3. If D2 is lost, it can be rebuilt as D2 = D1 ⊕ D3 ⊕ P. RAID 5 places the parity block on a different disk in each row, so no single disk becomes a bottleneck. It needs at least 3 disks and gives up one disk's worth of space for parity.
-
-   **About the other options:**
-
-   - **RAID 0:** striping only, no redundancy — one failed disk destroys all data. Clearly wrong.
-   - **RAID 1:** mirroring; it also survives one disk failure, because a full copy exists on the other disk.
-   - **RAID 6:** double parity; it survives one and even two disk failures.
-
-   So strictly, RAID 1, 5 and 6 all allow recovery after one disk failure. The question expects RAID 5 because it is the level known for parity-based single-disk recovery.
-
-   **Remember for the exam:**
-
-   | RAID | Survives | Key idea |
-   |---|---|---|
-   | 0 | 0 failures | striping, fastest, no redundancy |
-   | 1 | 1 (per mirror pair) | mirroring, 50% space |
-   | 5 | 1 failure | distributed parity, min 3 disks |
-   | 6 | 2 failures | double distributed parity, min 4 disks |
-   | 10 | 1 per mirror pair | mirror + stripe, min 4 disks |
-
-   </details>
-
-6. **Which of the following is a computer architecture where multiple instructions execute in parallel by slightly offsetting the execution of different instructions? [ নিচের কোন কম্পিউটার আর্কিটেকচারে একাধিক instruction parallelভাবে execute হয়, কিন্তু execution কিছুটা offset (অল্প সময়ের ব্যবধান) দিয়ে হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
-   (a) RISC  
-   (b) Pipeline  
-   (c) VLIW  
-   (d) Von Neumann Architecture
-
-   answer: b — Pipeline  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Pipeline.** *Pipelining* splits instruction execution into stages and starts a new instruction every clock cycle, so several instructions run at the same time, each one stage behind (offset from) the previous one.
-
-   **How it works:** Think of a laundry: while one load is drying, the next is washing. In a classic 5-stage RISC pipeline, each instruction goes through:
-
-   - IF — Instruction Fetch
-   - ID — Instruction Decode
-   - EX — Execute
-   - MEM — Memory access
-   - WB — Write Back
-
-   While instruction 1 is in EX, instruction 2 is in ID and instruction 3 is in IF. Once the pipeline is full, ideally one instruction finishes every clock cycle.
-
-   ![Five-stage pipeline diagram: five instructions shown in rows, each starting one clock cycle later than the one above, moving through IF, ID, EX, MEM and WB](images/microprocessor-and-computer-architecture-five-stage-pipeline.png)
-   *Figure: Five instructions overlapping in a 5-stage pipeline. Source: Wikimedia Commons.*
-
-   **Why the other options are wrong:**
-
-   - **RISC:** a design style with a small set of simple instructions. RISC CPUs usually use pipelining, but RISC itself is not the overlapping technique.
-   - **VLIW** (Very Long Instruction Word): the compiler packs several operations into one long instruction that run *at the same time*, not offset.
-   - **Von Neumann architecture:** one shared memory for program and data; instructions run one after another.
-
-   **Remember for the exam:**
-
-   - Time for $n$ instructions on a $k$-stage pipeline: $(k + n - 1)$ cycles.
-   - Speedup $= \dfrac{nk}{k + n - 1}$, which approaches $k$ when $n$ is large.
-   - Pipeline hazards: structural, data and control (branch) hazards; they cause stalls (bubbles).
-   - Superscalar = several pipelines working in parallel.
-
-   </details>
-
-7. **For a non-negative integer X, which of the following operations gives the remainder after division of X by 8? [ একটি অঋণাত্মক পূর্ণসংখ্যা X-এর জন্য, নিচের কোন অপারেশনটি X কে 8 দিয়ে ভাগ করার পর অবশিষ্ট (remainder) দেয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
-   (a) Bitwise AND with 7  
-   (b) Bitwise AND with 8  
-   (c) Bitwise OR with 8  
-   (d) Right shift X by 3 bits
-
-   answer: a — Bitwise AND with 7  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Bitwise AND with 7.** Because 8 = 2³, the remainder of X ÷ 8 is just the lowest 3 bits of X. AND with 7 (binary `0111`) keeps those 3 bits and clears all others, so `X & 7 == X % 8`.
-
-   **Why it works:** In binary, each place is a power of 2. Dividing by 8 = 2³ moves everything 3 places right; the 3 bits that "fall off" are the remainder. A *bitwise AND* compares two numbers bit by bit and gives 1 only where both bits are 1. Using the mask `0111`, only the last 3 bits survive.
-
-   Example: X = 29 = `11101`₂
-
-   - 29 & 7 = `11101` & `00111` = `00101` = **5**
-   - 29 % 8 = 5 ✔ (because 29 = 3 × 8 + 5)
-
-   General rule: if $d = 2^k$, then `X % d == X & (d − 1)` for non-negative X.
-
-   **Why the other options are wrong:**
-
-   - **AND with 8** (`1000`): keeps only bit 3. For X = 29 it gives 8, not 5.
-   - **OR with 8:** sets bit 3 to 1; for X = 29 it gives 29. It never gives a remainder.
-   - **Right shift by 3:** `X >> 3` gives the **quotient** X ÷ 8 (for 29 → 3), not the remainder.
-
-   **Remember for the exam:**
-
-   | Operation | Result |
-   |---|---|
-   | `X & (2^k − 1)` | X mod 2ᵏ (remainder) |
-   | `X >> k` | X ÷ 2ᵏ (quotient) |
-   | `X << k` | X × 2ᵏ |
-   | `X & 1` | 1 if X is odd, 0 if even |
-   | `X & (X − 1) == 0` | X is a power of 2 (for X > 0) |
-
-   </details>
-
-8. **Which of the following correctly describes RAID 5? [ নিচের কোনটি RAID 5-এর সঠিক বর্ণনা?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
-   (a) Disk striping without parity  
-   (b) Block-level striping with a dedicated parity disk  
-   (c) Block-level striping with distributed parity disks  
-   (d) Mirroring without parity
-
-   answer: c — Block-level striping with distributed parity disks  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Block-level striping with distributed parity.** RAID 5 splits data into blocks across all disks (striping) and places the parity blocks on a different disk in each stripe, so parity is spread (distributed) over all disks.
-
-   **Why it is right:** *Striping* means writing consecutive blocks to different disks so they can be read in parallel. *Parity* is an XOR of the data blocks in a stripe; with it, any one lost block can be rebuilt. In RAID 4, all parity sits on one dedicated disk, and that disk becomes a bottleneck because every write must update it. RAID 5 solves this by rotating the parity block across the disks, as the figure shows.
-
-   ![RAID 5 layout on five disks: in each row four disks hold data blocks and one holds a parity block, and the parity position moves from Disk 4 to Disk 0 row by row](images/gk-raid-5-distributed-parity.png)
-   *Figure: RAID 5 — block striping with parity P0–P4 distributed over all disks. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - **(a) Striping without parity:** that is RAID 0.
-   - **(b) Block-level striping with a dedicated parity disk:** that is RAID 4 (RAID 3 is the byte-level version).
-   - **(d) Mirroring without parity:** that is RAID 1.
-
-   **Remember for the exam:**
-
-   | RAID | Description |
-   |---|---|
-   | 0 | block striping, no parity |
-   | 1 | mirroring |
-   | 2 | bit-level striping with Hamming code |
-   | 3 | byte-level striping, dedicated parity disk |
-   | 4 | block-level striping, dedicated parity disk |
-   | 5 | block-level striping, distributed parity (min 3 disks, survives 1 failure) |
-   | 6 | block-level striping, double distributed parity (min 4 disks, survives 2 failures) |
-
-   - RAID 5 usable capacity = $(N - 1)$ disks.
-
-   </details>
-
-9. **A transaction that leaves the database in an inconsistent state if partially executed violates— [কোন transaction database কে inconsistent state-এ ফেলে, যদি এটি partial execute হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
-   (a) Atomicity  
-   (b) Consistency  
-   (c) Isolation  
-   (d) Durability
-
-   answer: a — Atomicity  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Atomicity.** Atomicity means a transaction runs **completely or not at all**. If a transaction stops halfway and leaves the database in a wrong (inconsistent) state, the all-or-nothing rule — atomicity — has been broken.
-
-   **Why it is right:** A *transaction* is a group of database operations that must act as one unit. Example: transfer 100 taka from account X to account Y. It has two steps: subtract 100 from X, then add 100 to Y. If the system crashes after the first step, 100 taka simply disappears. Atomicity prevents this: the DBMS either finishes both steps or *rolls back* (undoes) the first one. The *transaction manager* (with the recovery system's log) enforces it.
-
-   ![Bank transfer transaction: X goes from 500 to 400 in T1 and Y goes from 200 to 300 in T2; both steps must happen together](images/database-atomicity-bank-transfer.webp)
-   *Figure: A transfer of 100 from X to Y — both halves must run, or neither. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - **Consistency:** a correct transaction moves the database from one valid state to another. The *result* here is inconsistent, but the property that partial execution breaks is atomicity.
-   - **Isolation:** concurrent transactions must not see each other's unfinished work.
-   - **Durability:** once committed, changes survive crashes.
-
-   **Remember for the exam:**
-
-   | Property | Meaning | Ensured by |
-   |---|---|---|
-   | Atomicity | all or nothing | transaction manager (undo/rollback) |
-   | Consistency | valid state → valid state | application programmer / constraints |
-   | Isolation | transactions do not interfere | concurrency control manager |
-   | Durability | committed data is permanent | recovery manager (redo, log) |
-
-   </details>
-
-10. **(123.4)_\{10\} = ()_\{16\}?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
-   (a) (7B.4)_\{16\}  
-   (b) (7B.6)_\{16\}  
-   (c) (7B.8)_\{16\}  
-   (d) (7C.6)_\{16\}
-
-   answer: b — (7B.6)_\{16\}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) (7B.6)₁₆.** The integer part 123 is 7B in hex, and the fraction 0.4 × 16 = 6.4 gives the first hex digit 6. (The fraction actually repeats: 0.4 = 0.666…₁₆, so the full value is 7B.666…, written to one digit as 7B.6.)
-
-   **Method:** Convert the two parts separately.
-
-   - *Integer part* — divide by 16 again and again and keep the remainders (read from bottom to top).
-   - *Fraction part* — multiply by 16 again and again and keep the integer parts (read from top to bottom).
-
-   **Step 1: integer part 123**
-
-   | Division | Quotient | Remainder |
-   |---|---|---|
-   | 123 ÷ 16 | 7 | 11 = B |
-   | 7 ÷ 16 | 0 | 7 |
-
-   Read upward: **7B**. Check: 7 × 16 + 11 = 123 ✔
-
-   **Step 2: fraction 0.4**
-
-   - 0.4 × 16 = 6.4 → digit **6**, carry on with 0.4
-   - 0.4 × 16 = 6.4 → digit 6 again … (repeats)
-
-   So 0.4 = 0.666…₁₆, and the answer is **7B.6** (to one hex place).
-
-   **Why the other options are wrong:**
-
-   - **(a) 7B.4:** 0.4₁₆ = 4/16 = 0.25, not 0.4. This copies the decimal digit, which is a common mistake.
-   - **(c) 7B.8:** 0.8₁₆ = 8/16 = 0.5.
-   - **(d) 7C.6:** 7C₁₆ = 124, not 123.
-
-   **Remember for the exam:**
-
-   - Hex digits: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
-   - 1 hex digit = 4 binary bits, so 7B = `0111 1011`₂.
-   - Some decimal fractions (like 0.4 or 0.1) never end in binary or hex; they repeat.
-
-   </details>
-
-11. **(b) Simplify using K-map. F(A,B,C) = A'BC' + A'BC + AB'C' + AB'C + ABC' + ABC** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 231]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: F = A + B.** The six terms are minterms 2, 3, 4, 5, 6 and 7. On the K-map they form two groups of four: the whole A = 1 row (gives **A**) and the two columns where B = 1 (gives **B**). So $F = A + B$.
-
-   **Step 1: write the minterms.** Put 1 for a plain variable and 0 for a complemented one:
-
-   | Term | A B C | Minterm |
-   |---|---|---|
-   | A'BC' | 0 1 0 | m2 |
-   | A'BC | 0 1 1 | m3 |
-   | AB'C' | 1 0 0 | m4 |
-   | AB'C | 1 0 1 | m5 |
-   | ABC' | 1 1 0 | m6 |
-   | ABC | 1 1 1 | m7 |
-
-   So $F = \Sigma m(2, 3, 4, 5, 6, 7)$. Only m0 and m1 (A'B'C' and A'B'C) are 0.
-
-   **Step 2: fill the 3-variable K-map.** A *Karnaugh map* (K-map) is a grid where neighbouring cells differ in only one variable. The columns follow Gray code order 00, 01, 11, 10.
-
-   | A \ BC | 00 | 01 | 11 | 10 |
-   |---|---|---|---|---|
-   | **0** | 0 | 0 | 1 | 1 |
-   | **1** | 1 | 1 | 1 | 1 |
-
-   **Step 3: group the 1s** in the largest possible groups of 1, 2, 4 or 8 adjacent cells:
-
-   - Group 1 — the whole bottom row (m4, m5, m7, m6): here A = 1 always, while B and C change. Term: **A**.
-   - Group 2 — columns BC = 11 and BC = 10 (m3, m2, m7, m6): here B = 1 always, while A and C change. Term: **B**.
-
-   Groups may overlap (m6, m7 are in both). Every 1 is covered, so $F = A + B$.
-
-   **Check with algebra:** $A'B(C' + C) + AB'(C' + C) + AB(C' + C) = A'B + AB' + AB = A + B$.
-
-   **Remember for the exam:**
-
-   - A group of $2^k$ cells removes $k$ variables (pair → 1 variable, quad → 2, octet → 3).
-   - Cells on opposite edges are adjacent (the map wraps around).
-   - SOP: group 1s; POS: group 0s. Here, grouping the 0s gives $F = (A + B)$ directly.
-   - Don't-care (X) cells may be used as 1 or 0, whichever makes bigger groups.
-
-   </details>
-
-12. **(a) Create an example of a trigger.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 232]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** A *trigger* is a stored block of SQL that the database runs **automatically** when a chosen event (INSERT, UPDATE or DELETE) happens on a table. Example (MySQL syntax): every time a new employee is inserted, record it in an audit table.
-
-   ```sql
-   CREATE TABLE employee (
-       id     INT PRIMARY KEY,
-       name   VARCHAR(50),
-       salary DECIMAL(10,2)
-   );
-
-   CREATE TABLE audit_log (
-       log_id INT AUTO_INCREMENT PRIMARY KEY,
-       emp_id INT,
-       action VARCHAR(20),
-       ts     DATETIME
-   );
-
-   CREATE TRIGGER trg_log
-   AFTER INSERT ON employee
-   FOR EACH ROW
-   INSERT INTO audit_log(emp_id, action, ts)
-   VALUES (NEW.id, 'INSERT', NOW());
-   ```
-
-   **How it works:**
-
-   - `CREATE TRIGGER trg_log` — gives the trigger a name.
-   - `AFTER INSERT ON employee` — the *timing* (AFTER) and *event* (INSERT) on the table it watches.
-   - `FOR EACH ROW` — the body runs once for every inserted row (a *row-level* trigger).
-   - `NEW.id` — `NEW` holds the values of the row just inserted. (`OLD` holds the previous values in UPDATE and DELETE triggers.)
-
-   Test it:
-
-   ```sql
-   INSERT INTO employee VALUES (101, 'Rahim', 50000);
-   SELECT * FROM audit_log;
-   -- one row: emp_id = 101, action = 'INSERT', ts = current time
-   ```
-
-   No application code wrote to `audit_log`; the trigger did it.
-
-   **A second common example** — a `BEFORE` trigger that blocks bad data:
-
-   ```sql
-   CREATE TRIGGER trg_check_salary
-   BEFORE INSERT ON employee
-   FOR EACH ROW
-   BEGIN
-       IF NEW.salary < 0 THEN
-           SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Salary cannot be negative';
-       END IF;
-   END;
-   ```
-
-   **Remember for the exam:**
-
-   | Point | Detail |
-   |---|---|
-   | Timing | BEFORE (validate/modify data), AFTER (logging, updating other tables), INSTEAD OF (on views) |
-   | Events | INSERT, UPDATE, DELETE (DML triggers); CREATE/ALTER/DROP (DDL triggers) |
-   | Level | row-level (FOR EACH ROW) or statement-level |
-   | Old/new values | `NEW` and `OLD` in MySQL/Oracle/PostgreSQL; `inserted` and `deleted` tables in SQL Server |
-   | Uses | audit logs, enforcing business rules, keeping summary tables updated |
-
-   - A trigger cannot be called directly like a stored procedure; it fires only on its event.
-
-   </details>
-
-13. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
-   (a) You are given the network  
-   128. 0.0.0/16. You need to create 492 subnets.  
-   (i) Calculate the number of hosts per subnet.  
-   (ii) Determine the subnet mask.
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: (i) 126 usable hosts per subnet; (ii) subnet mask 255.255.255.128 (/25).** To make 492 subnets we must borrow 9 host bits ($2^9 = 512 \ge 492$), so the prefix grows from /16 to /25. That leaves 7 host bits, giving $2^7 - 2 = 126$ hosts.
-
-   **Concept:** *Subnetting* divides one network into smaller networks by borrowing bits from the host part of the address. Borrowing $s$ bits gives $2^s$ subnets. If $h$ host bits are left, each subnet has $2^h - 2$ usable hosts (2 addresses are reserved: the network address and the broadcast address).
-
-   **Step 1: bits to borrow.** Find the smallest $s$ with $2^s \ge 492$:
-
-   - $2^8 = 256$ — too few
-   - $2^9 = 512$ — enough → **borrow 9 bits**
-
-   **Step 2: new prefix and mask.** /16 + 9 = **/25**.
-
-   - Mask in binary: `11111111.11111111.11111111.10000000`
-   - Dotted decimal: **255.255.255.128**
-
-   **Step 3: hosts per subnet.** Host bits = 32 − 25 = 7.
-
-   - Addresses per subnet: $2^7 = 128$
-   - Usable hosts: $128 - 2 =$ **126**
-
-   **First few subnets:** 128.0.0.0/25, 128.0.0.128/25, 128.0.1.0/25, … — 512 subnets in total, of which 492 are used and 20 are spare.
-
-   **Remember for the exam:**
-
-   | Item | Formula / value |
-   |---|---|
-   | Number of subnets | $2^{\text{borrowed bits}}$ |
-   | Usable hosts | $2^{\text{host bits}} - 2$ |
-   | /24 | 255.255.255.0 — 254 hosts |
-   | /25 | 255.255.255.128 — 126 hosts |
-   | /26 | 255.255.255.192 — 62 hosts |
-   | /27 | 255.255.255.224 — 30 hosts |
-   | 128.x.x.x | Class B range (128–191), default mask /16 |
-
-   </details>
-
-14. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
-   (b) Alice wants to send a message to Bob using asymmetric key cryptography.  
-   (i) Which key is used for encryption?  
-   (ii) Which key is used for decryption?
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: (i) Alice encrypts with Bob's public key; (ii) Bob decrypts with Bob's private key.** Anyone may use Bob's public key to lock a message, but only Bob's matching private key can unlock it, so only Bob can read it.
-
-   **Concept:** In *asymmetric key cryptography* (also called public-key cryptography), each person has a **pair** of mathematically linked keys:
-
-   - *Public key* — shared openly with everyone.
-   - *Private key* — kept secret by its owner only.
-
-   Whatever one key encrypts, only the other key of the same pair can decrypt. To send a secret to Bob, Alice must use a key that only Bob can "undo". That means she encrypts with **Bob's public key**, and Bob decrypts with **his own private key**. Even Alice cannot decrypt the ciphertext after sending it.
-
-   ![Public-key encryption: plain text goes through an encryption algorithm using the receiver's public key, becomes cipher text, and the receiver's private key decrypts it back to plain text](images/computer-network-security-public-key-encryption.jpg)
-   *Figure: The receiver's public key (known to everyone) encrypts; only the receiver's private key decrypts. Source: GeeksforGeeks.*
-
-   **Common mistakes:**
-
-   - Using Alice's private key to encrypt — that does not hide the message, because anyone can decrypt it with Alice's public key. That is how a *digital signature* works, not secrecy.
-   - Using Alice's public key — Bob does not have Alice's private key, so he could not decrypt.
-
-   **Remember for the exam:**
-
-   | Goal | Encrypt / sign with | Decrypt / verify with |
-   |---|---|---|
-   | Confidentiality (secret message to Bob) | Bob's public key | Bob's private key |
-   | Digital signature (prove Alice sent it) | Alice's private key | Alice's public key |
-
-   - Asymmetric algorithms: RSA, ECC, Diffie–Hellman (key exchange), DSA.
-   - Symmetric algorithms (one shared key): AES, DES, 3DES.
-   - With $n$ users, asymmetric needs $2n$ keys; symmetric needs $n(n-1)/2$ keys.
-
-   </details>
-
-15. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
-    (a) Given the following traversals of a binary tree: Preorder: 3, 9, 20, 17, 6. In order: 9, 3, 17, 20, 6. Determine whether a binary tree can be constructed from the given traversals. If possible, construct the tree.
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Yes, the tree can be built, and it is unique.** Root is 3, its left child is 9, its right child is 20, and 20 has 17 on the left and 6 on the right.
-
-   A *preorder* traversal visits Root, then Left subtree, then Right subtree. An *inorder* traversal visits Left, then Root, then Right. So preorder tells us **which node is the root**, and inorder tells us **which nodes go left and which go right** of that root. With both, a binary tree with distinct values can always be rebuilt in exactly one way.
-
-   Step 1: The first preorder value is 3, so 3 is the root.
-   Step 2: In inorder `9, 3, 17, 20, 6`, the value 9 is left of 3 and `17, 20, 6` are right of 3.
-   Step 3: Left subtree has one node, 9. The rest of preorder is `20, 17, 6`, so 20 is the root of the right subtree.
-   Step 4: In inorder `17, 20, 6`, 17 is left of 20 and 6 is right of 20.
-
-   ```text
-           3
-          / \
-         9   20
-            /  \
-          17    6
-   ```
-
-   Check: preorder of this tree = 3, 9, 20, 17, 6 and inorder = 9, 3, 17, 20, 6. Both match.
-
-   **Remember for the exam**
-   - Preorder + Inorder → unique binary tree. Postorder + Inorder → unique binary tree.
-   - Preorder + Postorder alone → not unique in general (unique only for a *full* binary tree, where every node has 0 or 2 children).
-   - Inorder alone, preorder alone or postorder alone → never enough.
-   - First element of preorder = root; last element of postorder = root.
-   - Inorder of a Binary Search Tree is always in sorted order.
-
-   </details>
-
-16. **(b) Write a real-life example where Depth-First Search (DFS) performs more efficiently than Breadth-First Search (BFS). Why is DFS better in that situation?** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 234]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Model answer: Solving a maze (or a Sudoku / N-Queens puzzle) by backtracking.** DFS is better here because it follows one path to the end and only has to remember that one path, while BFS must remember every partial path of a whole level at once.
-
-   *Depth-First Search (DFS)* goes as deep as possible along one branch, and when it hits a dead end it goes back (*backtracks*) and tries the next branch. It uses a stack (or recursion). *Breadth-First Search (BFS)* explores level by level, all nodes at distance 1, then distance 2, and so on. It uses a queue.
-
-   Real-life example: a robot or a game character trying to find **any** way out of a large maze.
-   - DFS walks down one corridor. If it is blocked, it steps back to the last junction and tries another corridor. Memory needed is only the current path, about O(depth).
-   - BFS would keep every open corridor of every level in its queue. In a wide maze this is O(width) of the search tree, which can be huge.
-   - The exit is often deep in the maze, so DFS also tends to reach it sooner than BFS, which first finishes all shallow levels.
-
-   So DFS wins when memory is limited, the goal is deep, and any solution is fine (not the shortest one).
-
-   **Remember for the exam**
-
-   | Point | DFS | BFS |
-   |---|---|---|
-   | Data structure | Stack / recursion | Queue |
-   | Memory | O(depth) | O(width) |
-   | Shortest path in unweighted graph | Not guaranteed | Guaranteed |
-   | Typical uses | Backtracking, topological sort, cycle detection, maze/puzzle solving | Shortest path, level-order traversal, nearest neighbour search |
-
-   </details>
-
-17. **(b) What is the advantage of the Agile methodology over the Waterfall methodology?** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Model answer: Agile delivers working software in short cycles and welcomes changing requirements, while Waterfall finishes each phase fully before the next starts, so late changes are hard and costly.**
-
-   The *Waterfall model* is a straight-line process: requirements, design, development, testing, deployment, maintenance. Each phase must be complete before the next begins, and the customer usually sees the product only near the end.
-
-   ![Waterfall model phases from requirements down to maintenance, each flowing into the next](images/software-engineering-waterfall-model-phases.webp)
-   *Figure: Phases of the Waterfall model. Source: GeeksforGeeks.*
-
-   *Agile* splits the work into short iterations called *sprints* (often 1 to 4 weeks). Every sprint plans, builds, tests and shows a small working piece of the software to the customer.
-
-   Main advantages of Agile over Waterfall:
-   - **Flexible to change:** a new requirement can be added in the next sprint; in Waterfall it may mean redoing design and code.
-   - **Early and frequent delivery:** the customer gets usable features early, not only at the end.
-   - **Continuous customer feedback:** mistakes in understanding are found after one sprint, not after months.
-   - **Lower risk:** testing happens in every sprint, so defects are caught early and cheaply.
-   - **Better teamwork:** daily stand-up meetings keep the team aligned.
-
-   **Remember for the exam**
-   - Waterfall suits small projects with fixed, clear requirements; Agile suits projects whose requirements may change.
-   - Popular Agile frameworks: Scrum, Kanban, Extreme Programming (XP).
-   - Agile Manifesto (2001) values: individuals and interactions, working software, customer collaboration, responding to change.
-   - Waterfall is also called the *linear sequential* model.
-
-   </details>
-
-18. **A communication channel has a signal power of P_s = 50\\text\{ mW\} and a noise power of P_n = 5\\text\{ mW\}** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 85]]*  
-   a) Find the Signal-to-Noise Ratio (SNR) in linear form and decibels  
-   (dB) .  
-   b) If the bandwidth of the channel is B=3 MHz, calculate the channel capacity using Shannon's formula.
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: (a) SNR = 10 (linear) = 10 dB. (b) Channel capacity C ≈ 10.38 Mbps.**
-
-   *Signal-to-Noise Ratio (SNR)* compares the power of the useful signal with the power of the unwanted noise. A higher SNR means a cleaner channel.
-
-   **Part (a)**
-
-   Step 1: Linear SNR = $P_s / P_n$ = 50 mW / 5 mW = **10**. The units cancel, so SNR has no unit.
-
-   Step 2: In decibels, $SNR_{dB} = 10\log_{10}(SNR) = 10\log_{10}(10) = 10 \times 1$ = **10 dB**.
-
-   **Part (b)**
-
-   *Shannon's formula* gives the highest error-free data rate a noisy channel can carry:
-
-   $C = B \log_2(1 + SNR)$
-
-   Here B = 3 MHz = $3 \times 10^6$ Hz and SNR must be the **linear** value 10, not the dB value.
-
-   Step 3: $1 + SNR = 11$, and $\log_2 11 = \ln 11 / \ln 2 = 2.3979 / 0.6931 \approx 3.4594$.
-
-   Step 4: $C = 3 \times 10^6 \times 3.4594 \approx 10.38 \times 10^6$ bps ≈ **10.38 Mbps**.
-
-   **Remember for the exam**
-   - Always convert SNR from dB to linear before using Shannon: $SNR = 10^{SNR_{dB}/10}$.
-   - Common values: 10 dB = 10, 20 dB = 100, 30 dB = 1000, 3 dB ≈ 2.
-   - Shannon capacity is for a **noisy** channel. *Nyquist* bit rate is for a **noiseless** channel: $2B\log_2 L$, where L is the number of signal levels.
-   - Shannon gives the upper limit; Nyquist then tells how many signal levels are needed to approach it.
-
-   </details>
-
-19. **Answer the following questions, Assume table name: Employee** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 44]]*
-   a. Find the details of employees whose name starts with "A".
-   b. Find the details employes whose name ended with "y".
-   c. Find the name and phone of employees who lives in "Savar"?
-   d. Find the name, phone number and salary of employees whose salary is greater than 40000 tk and who live in "Dhaka"? e. Find all the details of employees, displaying the name as "My Name", who live in "Savar".
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: the five queries below.** The question gives no column names, so we assume the `Employee` table has the columns `name`, `phone`, `salary` and `address`.
-
-   The *LIKE* operator matches text against a pattern. The wildcard `%` means "zero or more characters". So `'A%'` means "starts with A" and `'%y'` means "ends with y". An *alias* (`AS`) gives a column a new name in the result.
-
-   ```sql
-   -- a. Name starts with "A"
-   SELECT * FROM Employee WHERE name LIKE 'A%';
-
-   -- b. Name ends with "y"
-   SELECT * FROM Employee WHERE name LIKE '%y';
-
-   -- c. Name and phone of employees who live in Savar
-   SELECT name, phone FROM Employee WHERE address = 'Savar';
-
-   -- d. Salary above 40000 and living in Dhaka
-   SELECT name, phone, salary FROM Employee
-   WHERE salary > 40000 AND address = 'Dhaka';
-
-   -- e. All details, with name shown as "My Name", for Savar
-   SELECT name AS "My Name", phone, salary, address
-   FROM Employee WHERE address = 'Savar';
-   ```
-
-   Notes:
-   - In (d) both conditions must hold, so we join them with `AND`.
-   - In (e), `SELECT *` cannot rename one column, so list the columns and put `AS "My Name"` after `name`. Double quotes are needed because the alias has a space (MySQL also accepts back-ticks or single quotes).
-   - If the address column could hold a longer text such as "Savar, Dhaka", use `address LIKE '%Savar%'` instead of `=`.
-
-   **Remember for the exam**
-   - `%` = any number of characters; `_` = exactly one character. `'_a%'` = second letter is a.
-   - `NOT LIKE` gives the opposite match.
-   - `WHERE` filters rows; `AND` needs both conditions, `OR` needs at least one.
-   - `BETWEEN 30000 AND 50000` is inclusive of both ends.
-   - Column alias: `column AS alias`; table alias: `FROM Employee e`.
-
-   </details>
-
-20. **In which flip-flop will be the next output?[ কোন ফ্লিপ-ফ্লপে পরবর্তী আউটপুট (Next Output) নির্ধারিত হবে? ] __D-input__
-
-__Q = next output__
-
-1
-
-1
-
-0
-
-0** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499-500]]*
-   (a) S-R
-   (b) J-K
-   (c) D
-   (d) T
-
-   answer: c — D  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) D.** In a D flip-flop the next output is simply the present D input: $Q_{n+1} = D$. The table in the question (D = 1, 1, 0, 0 and Q = 1, 1, 0, 0) shows exactly this.
-
-   A *flip-flop* is a 1-bit memory circuit that changes its stored value only on a clock edge. The *D (Data or Delay) flip-flop* has one data input D. On the clock edge, whatever is on D is copied to Q and held until the next edge. So the next state does not depend on the old state at all.
-
-   Why the others are wrong:
-   - **(a) S-R:** the next state depends on S, R and the old Q ($Q_{n+1} = S + R'Q$), and S = R = 1 is not allowed.
-   - **(b) J-K:** $Q_{n+1} = JQ' + K'Q$; J = K = 1 toggles the output, so Q is not just a copy of one input.
-   - **(d) T:** $Q_{n+1} = T \oplus Q$; T = 1 flips the old value, T = 0 keeps it.
-
-   **Remember for the exam**
-
-   | Flip-flop | Characteristic equation | Special behaviour |
-   |---|---|---|
-   | SR | $Q_{n+1} = S + R'Q$ | S = R = 1 invalid |
-   | JK | $Q_{n+1} = JQ' + K'Q$ | J = K = 1 toggles; race-around in level-triggered JK |
-   | D | $Q_{n+1} = D$ | Used in registers, delay by one clock |
-   | T | $Q_{n+1} = T \oplus Q$ | Used in counters, divides frequency by 2 |
-
-   - A JK flip-flop with J = K = 1 behaves as a T flip-flop; a JK with K = J' behaves as a D flip-flop.
-
-   </details>
-
-21. **Complement of a regular set is—[ একটি Regular Set-এর Complement কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) CFG  
-   (b) Regular  
-   (c) CSG  
-   (d) None of these
-
-   answer: b — Regular  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Regular.** Regular languages are *closed under complement*: if L is regular, then its complement (all strings over the alphabet that are not in L) is also regular.
-
-   A *regular set* (regular language) is any language that a *DFA* (deterministic finite automaton) can accept. To build a DFA for the complement:
-   - Take the DFA of L and make sure it is complete (every state has a move on every symbol).
-   - Swap the states: every accepting state becomes non-accepting, and every non-accepting state becomes accepting.
-
-   The new machine accepts exactly the strings the old one rejected. It is still a DFA, so the complement is still regular.
-
-   Why the others are wrong:
-   - **(a) CFG:** every regular language is also context-free, but "regular" is the exact and tightest answer; besides, context-free languages themselves are *not* closed under complement.
-   - **(c) CSG:** context-sensitive is an even larger class; again true but not the precise answer.
-   - **(d) None of these:** wrong, because (b) is correct.
-
-   **Remember for the exam**
-
-   | Operation | Regular | Context-free (CFL) |
-   |---|---|---|
-   | Union | Closed | Closed |
-   | Concatenation | Closed | Closed |
-   | Kleene star | Closed | Closed |
-   | Intersection | Closed | Not closed |
-   | Complement | Closed | Not closed |
-   | Intersection with a regular set | Closed | Closed |
-
-   - Recursive languages are closed under complement; recursively enumerable languages are not.
-
-   </details>
-
-22. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?[ ৬টি একই ধরনের Resource এবং প্রতিটি Process সর্বোচ্চ ২টি Resource চাইতে পারে—কোন N-এ Deadlock হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: none of the printed options.** With 6 resources and at most 2 per process, deadlock becomes possible only when N ≥ 6, and every printed value (1, 2, 3, 4) is below that.
-
-   *Deadlock* happens when every process holds some resources and waits for more, and no free resource is left to let anyone finish.
-
-   The worst case is when each process holds one less than its maximum need, here 2 − 1 = 1 resource each. Then:
-   - Resources held = N × 1 = N.
-   - Deadlock is impossible if at least one extra resource is free: $6 \ge N(2-1) + 1$, i.e. $N \le 5$.
-   - With N = 6, all 6 resources are held (one each), each process waits for a second one, and none is free → deadlock.
-
-   Checking the options:
-   - **N = 1, 2, 3:** total demand is at most 6, so every process can always get 2. No deadlock.
-   - **N = 4:** in the worst case 4 resources are held and 2 are free. One process gets its second resource, finishes and releases both. No deadlock.
-
-   This question comes from GATE CS 2015 (Set 2), which printed the same four options (1, 2, 3, 4), so the question itself is defective. Answer keys usually mark option (d): GeeksforGeeks gives (d) 4 using the test "2N > 6", but that only shows that total demand is bigger than supply, not that deadlock can occur. Testbook and Examside instead changed option (d) to 6, the value that really can deadlock.
-
-   **Remember for the exam**
-   - Deadlock-free condition: $R \ge \sum_{i}(\text{max}_i - 1) + 1$. With n processes each needing k: $R \ge n(k-1) + 1$.
-   - Minimum resources to avoid deadlock for n processes needing k each: $n(k-1) + 1$.
-   - Maximum processes that are always safe: $\lfloor (R - 1)/(k - 1) \rfloor$; here (6 − 1)/1 = 5.
-   - Four Coffman conditions: mutual exclusion, hold and wait, no preemption, circular wait.
-
-   </details>
-
-23. **A critical section is a program segment—[ ক্রিটিক্যাল সেকশন (Critical section) হলো একটি প্রোগ্রাম সেগমেন্ট— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) which should run in a certain specified amount of time  
-   (b) which avoids deadlocks  
-   (c) where shared resources are accessed  
-   (d) where semaphore (wait and signal) operations occur
-
-   answer: c — where shared resources are accessed  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) where shared resources are accessed.** A *critical section* is the part of a program that reads or writes shared data (a shared variable, file, printer and so on), so only one process may run it at a time.
-
-   When two processes change the same data at the same moment, the result can depend on who runs first. This bug is called a *race condition*. To stop it, every process wraps its shared-data code like this:
-
-   ![Process loop with entry section, critical section, exit section and remainder section](images/operating-system-critical-section-entry-exit-block-diagram.webp)
-   *Figure: Structure of a process around its critical section. Source: GeeksforGeeks.*
-
-   The *entry section* asks permission (for example a lock or semaphore wait), the critical section uses the shared resource, and the *exit section* releases permission.
-
-   Why the others are wrong:
-   - **(a)** a time limit describes real-time tasks, not a critical section.
-   - **(b)** a critical section does not avoid deadlock by itself; bad locking around it can even cause deadlock.
-   - **(d)** semaphore `wait` and `signal` run in the entry and exit sections that *protect* the critical section, not in the critical section itself.
-
-   This is GATE CS 1996, and its key is (c).
-
-   **Remember for the exam**
-   - A correct solution to the critical-section problem must give: **mutual exclusion**, **progress** and **bounded waiting**.
-   - Tools: semaphores, mutex locks, monitors, Peterson's algorithm (two processes), test-and-set.
-   - Binary semaphore ≈ mutex (values 0/1); counting semaphore allows several users.
-   - `wait()` = P = down; `signal()` = V = up.
-
-   </details>
-
-24. **Which of the following describes investigating moral conduct concerning the digital space?[ ডিজিটাল জগতের নৈতিক আচরণ নিয়ে তদন্ত বা আলোচনা করাকে নিচের কোনটি বর্ণনা করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) Cyber law  
-   (b) Cyber safety  
-   (c) Cyber ethics  
-   (d) Cyber security
-
-   answer: c — Cyber ethics  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong behaviour (moral conduct) in the online, digital world.
-
-   *Ethics* means moral principles that tell us what is right or wrong. *Cyber ethics* applies these principles to computers and the internet. It asks questions such as: Is it right to download pirated software? Is it fair to post someone's photo without permission? Is it acceptable to read another person's e-mail? These are moral questions, so "investigating moral conduct in the digital space" is exactly cyber ethics.
-
-   Why the others are wrong:
-   - **(a) Cyber law:** the legal rules for the digital world, made by the state and enforced by courts and police (in Bangladesh, the ICT Act and the Cyber Security / Cyber Protection law). Law is about what is legal, not what is moral.
-   - **(b) Cyber safety:** safe and responsible personal use of the internet, e.g. strong passwords and not sharing personal data with strangers.
-   - **(d) Cyber security:** the technical protection of systems, networks and data from attacks, using firewalls, encryption, antivirus and so on.
-
-   **Remember for the exam**
-   - Common cyber-ethics issues: privacy, intellectual property and piracy, plagiarism, hacking, cyberbullying, digital divide.
-   - The "Ten Commandments of Computer Ethics" were written by the Computer Ethics Institute (1992).
-   - Cyber ethics is also called computer ethics or internet ethics.
-
-   </details>
-
-25. **Which AI application involves teaching a computer to perform a task by example rather than through explicit programming?[ কোন AI অ্যাপ্লিকেশনটি প্রোগ্রামিংয়ের বদলে উদাহরণের মাধ্যমে কম্পিউটারকে কাজ শেখানোর সাথে জড়িত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
-   (a) Supervised learning  
-   (b) Reinforced learning  
-   (c) Unsupervised learning  
-   (d) Machine vision
-
-   answer: a — Supervised learning  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Supervised learning.** In supervised learning the computer is shown many examples where the correct answer is already given, and it learns the rule by itself instead of being programmed with the rule.
-
-   *Machine learning* lets a computer improve at a task from data. In *supervised learning*, every training example is a pair: an input and its correct output, called a *label*. For example, thousands of e-mails each marked "spam" or "not spam". The algorithm finds the pattern that maps inputs to labels, then predicts labels for new, unseen e-mails. The labelled data acts like a teacher, which is why it is called "supervised".
-
-   Why the others are wrong:
-   - **(b) Reinforcement learning:** the agent learns by trial and error from rewards and penalties, not from labelled examples.
-   - **(c) Unsupervised learning:** the data has no labels; the algorithm only finds hidden groups or structure (e.g. clustering).
-   - **(d) Machine vision:** an application area (computers understanding images), not a way of learning from examples.
-
-   **Remember for the exam**
-
-   | Type | Data | Typical tasks / algorithms |
-   |---|---|---|
-   | Supervised | Labelled | Classification, regression; linear regression, decision tree, SVM, k-NN |
-   | Unsupervised | Unlabelled | Clustering, dimensionality reduction; k-means, PCA |
-   | Reinforcement | Rewards | Game playing, robotics; Q-learning |
-   | Semi-supervised | Few labels + many unlabelled | Mix of both |
-
-   </details>
-
-26. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?[ যদি একটি কম্পিউটার আর অ্যাক্সেস করা না যায়, তবে কোন নীতিটি লঙ্ঘিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
-   (a) Availability  
-   (b) Access control  
-   (c) Confidentiality  
-   (d) All of the above
-
-   answer: a — Availability  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Availability.** If a computer can no longer be reached by the people who are allowed to use it, the *availability* principle is broken.
-
-   Information security is built on the *CIA triad*: Confidentiality, Integrity and Availability.
-
-   ![CIA triad showing confidentiality, integrity and availability](images/computer-network-security-cia-triad.webp)
-   *Figure: The CIA triad. Source: GeeksforGeeks.*
-
-   *Availability* means that systems and data are up and reachable for authorised users whenever they need them. A crashed server, a network outage or a Denial-of-Service (DoS) attack all make a computer inaccessible, so they all attack availability.
-
-   Why the others are wrong:
-   - **(b) Access control:** a mechanism (who may use what), not one of the three core principles, and the problem here is not wrong permissions.
-   - **(c) Confidentiality:** broken when secret data is seen by someone who should not see it. An unreachable computer leaks nothing.
-   - **(d) All of the above:** only availability is broken.
-
-   **Remember for the exam**
-
-   | Principle | Means | Attack that breaks it | Protection |
-   |---|---|---|---|
-   | Confidentiality | Only authorised people can read data | Eavesdropping, sniffing, data leak | Encryption, access control |
-   | Integrity | Data is not changed without permission | Tampering, man-in-the-middle | Hashing, digital signatures |
-   | Availability | Data/system usable when needed | DoS / DDoS, hardware failure | Backups, redundancy, load balancing |
-
-   </details>
-
-27. **What is the process of reducing the dimensionality of data while maintaining its essential characteristics?[ ডেটার প্রয়োজনীয় বৈশিষ্ট্য বজায় রেখে এর ডাইমেনশন কমানোর প্রক্রিয়া কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) Gradient Boosting  
-   (b) K-means clustering  
-   (c) Principal Component Analysis  
-   (d) Regression
-
-   answer: c — Principal Component Analysis  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Principal Component Analysis.** PCA reduces the number of features (dimensions) in a dataset while keeping most of its important information, measured as *variance* (how spread out the data is).
-
-   A dataset with many columns is called *high-dimensional*. Many columns are often related to each other, so they repeat the same information. PCA builds new axes called *principal components*. Each component is a combination of the old features, the components are at right angles to each other (uncorrelated), and they are ordered so that the first one keeps the most variance, the second the next most, and so on. Keeping only the first few components gives a smaller dataset that still describes the data well. This helps speed up training, reduce noise and draw 2-D or 3-D plots.
-
-   Why the others are wrong:
-   - **(a) Gradient Boosting:** an ensemble method that builds many weak decision trees one after another for prediction; it does not reduce dimensions.
-   - **(b) K-means clustering:** groups similar data points into k clusters; it changes nothing about the number of features.
-   - **(d) Regression:** predicts a continuous output value (e.g. house price) from inputs.
-
-   **Remember for the exam**
-   - PCA is an **unsupervised**, **linear** technique, introduced by Karl Pearson (1901).
-   - It uses the eigenvectors of the covariance matrix; the eigenvalues show how much variance each component keeps.
-   - Standardise (scale) features before PCA.
-   - Other dimensionality-reduction methods: LDA (supervised), t-SNE, autoencoders, feature selection.
-   - "Curse of dimensionality": too many features make models slow and prone to overfitting.
-
-   </details>
-
-28. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called—[ যদি প্রতিটি রিকয়ারমেন্ট একটি সাশ্রয়ী প্রক্রিয়ার মাধ্যমে পরীক্ষা করা যায়, তবে সেই সফটওয়্যার রিকয়ারমেন্ট স্পেসিফিকেশন (SRS)-কে বলা হয়— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) Complete  
-   (b) Traceable  
-   (c) Verifiable  
-   (d) Modifiable
-
-   answer: c — Verifiable  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Verifiable.** An SRS is *verifiable* when every requirement in it can be checked by a finite, cost-effective process (a test, inspection or demonstration) to see if the built software meets it.
-
-   A *Software Requirements Specification (SRS)* is the document that states what the software must do. IEEE 830 lists the qualities a good SRS must have. Verifiability means requirements are written in measurable terms. "The system should be fast" is not verifiable. "The system shall return search results within 2 seconds for 95% of queries" is verifiable, because a tester can measure it.
-
-   Why the others are wrong:
-   - **(a) Complete:** all requirements, inputs, outputs and situations are included; nothing is missing.
-   - **(b) Traceable:** each requirement's origin is clear and it can be referenced forward into design, code and tests.
-   - **(d) Modifiable:** the structure lets changes be made easily and consistently, without repeating the same requirement in many places.
-
-   **Remember for the exam**
-   - Characteristics of a good SRS (IEEE 830): **correct, unambiguous, complete, consistent, ranked for importance/stability, verifiable, modifiable, traceable**.
-   - *Unambiguous*: each requirement has only one meaning.
-   - *Consistent*: no two requirements conflict.
-   - An SRS states **what** the system does, not **how** it does it (no design details).
-
-   </details>
-
-29. **Cyclomatic complexity is a software metric used in—[ সাইক্লোমেটিক কমপ্লেক্সিটি (Cyclomatic complexity) কোন ধরনের সফটওয়্যার মেট্রিক হিসেবে ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
-   (a) White box testing  
-   (b) Black box testing  
-   (c) Grey box testing  
-   (d) None of these
-
-   answer: a — White box testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) White box testing.** Cyclomatic complexity is calculated from the program's own code structure (its control flow graph), and testing that looks inside the code is white box testing.
-
-   *Cyclomatic complexity*, proposed by Thomas McCabe in 1976, counts the number of *linearly independent paths* through a program. To find it, draw the *control flow graph*: nodes are blocks of statements and edges are possible jumps between them. Then:
-
-   $V(G) = E - N + 2P$
-
-   where E = number of edges, N = number of nodes, P = number of connected parts (usually 1). An easier rule: V(G) = number of decision points (if, while, for, case) + 1.
-
-   In *basis path testing*, a white box technique, the tester writes at least V(G) test cases so that every independent path runs at least once. This needs the source code, which is why it is white box.
-
-   Why the others are wrong:
-   - **(b) Black box testing:** the tester sees only inputs and outputs, not the code, so no control flow graph can be drawn.
-   - **(c) Grey box testing:** partial knowledge of internals; cyclomatic complexity is a standard white box metric.
-   - **(d) None of these:** wrong, because (a) is correct.
-
-   **Remember for the exam**
-   - Three formulas: $V(G) = E - N + 2$; $V(G) = P + 1$ (P = predicate/decision nodes); V(G) = number of regions in the flow graph.
-   - V(G) gives the **minimum number of test cases** for basis path coverage.
-   - Rough guide: 1 to 10 simple, 11 to 20 moderate, above 20 complex, above 50 untestable.
-   - Other white box techniques: statement, branch, condition and loop coverage. Black box: equivalence partitioning, boundary value analysis.
-
-   </details>
-
-30. **How many select line would be there if the inputs of a MUX are 8?[ একটি MUX (Multiplexer)-এর ইনপুট সংখ্যা ৮ হলে সিলেক্ট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-   answer: b — 3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 3.** A multiplexer with $2^n$ inputs needs n select lines, and $2^3 = 8$, so an 8-input MUX needs 3 select lines.
-
-   A *multiplexer (MUX)* is a data selector: it has many data inputs and one output. The *select lines* carry a binary number that says which input goes to the output. With n select lines you can form $2^n$ different binary numbers, so you can choose among $2^n$ inputs. For an 8-to-1 MUX the select code 000 picks input D0, 001 picks D1, and so on up to 111, which picks D7.
-
-   Formula: number of select lines = $\log_2(\text{number of inputs}) = \log_2 8 = 3$.
-
-   Why the others are wrong:
-   - **(a) 2:** $2^2 = 4$, enough for a 4-to-1 MUX only.
-   - **(c) 4:** $2^4 = 16$, for a 16-to-1 MUX.
-   - **(d) 5:** $2^5 = 32$, for a 32-to-1 MUX.
-
-   **Remember for the exam**
-
-   | MUX | Select lines | Outputs |
-   |---|---|---|
-   | 2:1 | 1 | 1 |
-   | 4:1 | 2 | 1 |
-   | 8:1 | 3 | 1 |
-   | 16:1 | 4 | 1 |
-
-   - A *demultiplexer (DEMUX)* does the reverse: 1 input, $2^n$ outputs, n select lines.
-   - A 2^n:1 MUX can implement any Boolean function of n variables (and of n + 1 variables with one variable on the data inputs).
-   - Building a 16:1 MUX from 4:1 MUXes needs 5 of them.
-
-   </details>
-
-31. **A decoder has four input lines. How many output lines will be there?[ একটি ডিকোডারের চারটি ইনপুট লাইন আছে। এর আউটপুট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
-   (a) 4  
-   (b) 8  
-   (c) 16  
-   (d) 32
-
-   answer: c — 16  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 16.** An n-input binary decoder has $2^n$ output lines, so 4 inputs give $2^4 = 16$ outputs.
-
-   A *decoder* is a combinational circuit that turns an n-bit binary code into exactly one active output line. Each possible input combination switches on its own output. Four input bits can form 16 different combinations (0000 to 1111), so the decoder needs 16 outputs, one for each. This is called a 4-to-16 decoder.
-
-   ![Block diagram of an N to 2 to the power N decoder with N inputs and 2^N outputs](images/dld-n-to-2n-decoder-block-diagram.jpg)
-   *Figure: An n-to-2^n decoder. Source: GeeksforGeeks.*
-
-   Why the others are wrong:
-   - **(a) 4:** same as the number of inputs; that would not cover all 16 combinations.
-   - **(b) 8:** $2^3$, the output count of a 3-to-8 decoder.
-   - **(d) 32:** $2^5$, the output count of a 5-to-32 decoder.
-
-   **Remember for the exam**
-   - Decoder: n inputs → $2^n$ outputs. Encoder: $2^n$ inputs → n outputs (reverse job).
-   - A 4-to-16 decoder can be built from two 3-to-8 decoders, or from five 2-to-4 decoders (one in front, four behind).
-   - Each decoder output is one *minterm*, so a decoder plus OR gates can implement any Boolean function.
-   - A decoder with an enable input can work as a demultiplexer.
-   - Memory address decoding uses decoders to select one memory chip or row.
-
-   </details>
-
-32. **What is the lowest number of NAND gates required to make an inverter?[ একটি ইনভার্টার (NOT Gate) তৈরি করতে সর্বনিম্ন কয়টি NAND গেট প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: a — 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 1.** Joining both inputs of a single NAND gate together gives $Y = (A \cdot A)' = A'$, which is an inverter (NOT gate).
-
-   A *NAND gate* is an AND gate followed by a NOT: output is 0 only when all inputs are 1. If the same signal A is fed to both inputs:
-   - A = 0 → NAND(0, 0) = 1
-   - A = 1 → NAND(1, 1) = 0
-
-   That is exactly the NOT truth table, so one NAND gate is enough. (Another way: tie one input permanently to logic 1; then $(A \cdot 1)' = A'$.)
-
-   Why the others are wrong:
-   - **(b) 2:** two NAND gates in series give back A (NOT of NOT), or form an AND gate.
-   - **(c) 3:** three NAND gates are needed for an OR gate.
-   - **(d) 4:** four NAND gates are needed for an XOR gate.
-
-   **Remember for the exam**
-
-   | Gate to build | NAND gates needed | NOR gates needed |
-   |---|---|---|
-   | NOT | 1 | 1 |
-   | AND | 2 | 3 |
-   | OR | 3 | 2 |
-   | NOR | 4 | 1 |
-   | NAND | 1 | 4 |
-   | XOR | 4 | 5 |
-   | XNOR | 5 | 4 |
-
-   - NAND and NOR are called *universal gates* because any logic circuit can be built using only one of them.
-
-   </details>
-
-33. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is—[ 'n' দৈর্ঘ্যের একটি সিংগলি লিঙ্কড লিস্টে (Singly Linked List) কোনো নির্দিষ্ট উপাদান খোঁজার জন্য ওর্স্ট কেসে (Worst case) কতটি তুলনার প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
-   (a) \\log_2 n  
-   (b) n/2  
-   (c) n  
-   (d) \\log(2^\{\*n\}) - 1
-
-   answer: c — n  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) n.** A singly linked list can only be walked one node at a time from the head, so in the worst case every one of the n nodes is compared.
-
-   A *singly linked list* is a chain of nodes where each node stores data and a pointer to the next node. There is no index, so you cannot jump to the middle the way you can in an array. Searching therefore must be a *linear search*: start at the head, compare, move to `next`, compare again, and so on.
-
-   The worst case happens when the wanted element is the **last** node or is **not in the list at all**. Then all n nodes are compared, so the worst-case cost is n comparisons, i.e. O(n). This is GATE CS 2002, and its key is n.
-
-   Why the others are wrong:
-   - **(a) $\log_2 n$:** the cost of *binary search*, which needs random access to the middle element; a linked list does not give that even when it is sorted.
-   - **(b) n/2:** roughly the *average* number of comparisons when the element is present, not the worst case.
-   - **(d) $\log(2^n) - 1$:** this simplifies to n − 1, which is one comparison short of the worst case.
-
-   **Remember for the exam**
-
-   | Operation | Array | Singly linked list |
-   |---|---|---|
-   | Access k-th element | O(1) | O(n) |
-   | Search (unsorted) | O(n) | O(n) |
-   | Search (sorted) | O(log n) with binary search | still O(n) |
-   | Insert at head | O(n) | O(1) |
-   | Delete given node pointer | O(n) | O(n) (need previous node) |
-
-   </details>
-
-34. **Given a hash table with 25 slots that stores 2000 elements, the load factor for the hash table is—[ একটি হ্যাশ টেবিলে ২৫টি স্লট আছে এবং এতে ২০০০টি এলিমেন্ট জমা রাখা হয়। ওই হ্যাশ টেবিলের লোড ফ্যাক্টর (Load factor) কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
-   (a)  
-   0. 012506  
-   (b)  
-   1. 25  
-   (c) 80  
-   (d) 8000
-
-   answer: c — 80  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 80.** Load factor α = number of stored elements ÷ number of slots = 2000 ÷ 25 = 80.
-
-   A *hash table* stores keys in an array of *slots* (also called buckets). The *load factor* (α) tells how full the table is on average:
-
-   $\alpha = n / m$
-
-   where n is the number of elements and m is the number of slots. Here n = 2000 and m = 25, so α = 2000 / 25 = **80**. With *chaining* (each slot keeps a linked list of its keys), α = 80 means each chain holds about 80 keys on average. This is GATE CS 2015, and its key is 80.
-
-   Why the others are wrong:
-   - **(a) 0.0125:** this is 25 ÷ 2000, the ratio turned upside down.
-   - **(b) 1.25:** has no link to these numbers.
-   - **(d) 8000:** not a ratio of the given values (it looks like a multiplication error).
-
-   **Remember for the exam**
-   - With chaining, α can be greater than 1; with *open addressing* (linear/quadratic probing, double hashing), α must stay ≤ 1 because each slot holds one key.
-   - Average successful search with chaining: about $1 + \alpha/2$; unsuccessful: about $1 + \alpha$.
-   - Many libraries *rehash* (double the table size) when α passes a limit, e.g. 0.75 in Java's HashMap.
-   - A good hash function spreads keys evenly to keep chains short.
-
-   </details>
-
-35. **Which of the following symbol table implementation is best suited if access time is to be minimum?[ যদি অ্যাক্সেস টাইম সর্বনিম্ন করতে হয়, তবে সিম্বল টেবিল (Symbol table) ইমপ্লিমেন্টেশনের জন্য কোনটি সবচেয়ে উপযুক্ত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 507]]*  
-   (a) Linear list  
-   (b) Linked list  
-   (c) Hash table  
-   (d) Self-organizing list
-
-   answer: c — Hash table  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Hash table.** A hash table finds an identifier in O(1) average time, which is the fastest of the given options.
-
-   A *symbol table* is a data structure a compiler uses to store every identifier (variable, function, class name) with its details, such as type, scope and memory location. The compiler looks up this table again and again during lexical analysis, parsing, semantic analysis and code generation, so fast lookup matters.
-
-   In a hash table, a *hash function* turns the identifier's name into an array index. The compiler jumps straight to that slot instead of scanning, so insert and search take constant time on average.
-
-   Why the others are wrong:
-   - **(a) Linear list:** an array searched from start to end; lookup is O(n).
-   - **(b) Linked list:** same sequential search; lookup is O(n).
-   - **(d) Self-organizing list:** moves recently used entries to the front, which helps a little in practice, but its worst case is still O(n).
-
-   **Remember for the exam**
-
-   | Symbol table implementation | Insert | Lookup |
-   |---|---|---|
-   | Linear list (array) | O(1) | O(n) |
-   | Linked list | O(1) | O(n) |
-   | Binary search tree | O(log n) avg | O(log n) avg |
-   | Hash table | O(1) avg | O(1) avg |
-
-   - The symbol table is created and first filled by the lexical analyzer and used by all later phases.
-   - Scope handling often uses a stack of hash tables, one per block.
-
-   </details>
-
-36. **If attribute A determines both attributes B and C then, it is also true that—[ যদি অ্যাট্রিবিউট A, B এবং C উভয়কেই নির্ধারণ (Determine) করে, তবে নিচের কোনটি সত্য? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
-   (a) A \\to B  
-   (b) B \\to A  
-   (c) C \\to A  
-   (d)  
-   (BC) \\to A
-
-   answer: a — A \\to B  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) A → B.** If A determines both B and C (A → BC), then by the *decomposition rule* A → B and A → C are both true.
-
-   A *functional dependency* X → Y means: whenever two rows have the same value of X, they must also have the same value of Y. We say "X determines Y". If one value of A always fixes the pair (B, C), it obviously fixes B alone, and also C alone.
-
-   Proof using Armstrong's axioms:
-   - Given A → BC.
-   - By *reflexivity*, BC → B (a set always determines its own subset).
-   - By *transitivity*, A → BC and BC → B give A → B.
-
-   Why the others are wrong:
-   - **(b) B → A** and **(c) C → A:** dependencies do not work backwards. Example: employee ID determines name, but two employees can share a name, so name does not determine ID.
-   - **(d) BC → A:** also a reverse direction; knowing B and C together need not fix A.
-
-   **Remember for the exam**
-
-   | Rule | Statement |
-   |---|---|
-   | Reflexivity | If Y ⊆ X then X → Y |
-   | Augmentation | If X → Y then XZ → YZ |
-   | Transitivity | If X → Y and Y → Z then X → Z |
-   | Union | If X → Y and X → Z then X → YZ |
-   | Decomposition | If X → YZ then X → Y and X → Z |
-   | Pseudo-transitivity | If X → Y and WY → Z then WX → Z |
-
-   - The first three are Armstrong's axioms; the last three are derived from them. They are sound and complete.
-
-   </details>
-
-37. **If a table is normalized so that all its determinants are candidate keys then, the table is in—[ যদি একটি টেবিল এমনভাবে নরম্যালাইজ করা হয় যাতে তার সমস্ত ডিটারমিন্যান্ট (Determinant) ক্যান্ডিডেট কী (Candidate key) হয়, তবে টেবিলটি কোন ফর্মে আছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
-   (a) 1NF  
-   (b) 2NF  
-   (c) 3NF  
-   (d) BCNF
-
-   answer: d — BCNF  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) BCNF.** Boyce-Codd Normal Form is defined exactly as: for every non-trivial functional dependency X → Y, the determinant X must be a candidate key (or superkey).
-
-   A *determinant* is the left side of a functional dependency, the attribute set that decides other attributes. A *candidate key* is a minimal set of attributes that uniquely identifies each row. If every determinant in a table is a candidate key, no attribute can be decided by something that is not a key, so this kind of redundancy disappears. That condition is BCNF.
-
-   Why the others are wrong:
-   - **(a) 1NF:** only needs atomic (single, indivisible) values in each cell and no repeating groups.
-   - **(b) 2NF:** 1NF plus no *partial dependency* (no non-key attribute depends on only part of a composite key).
-   - **(c) 3NF:** 2NF plus no *transitive dependency*. 3NF still allows X → Y where X is not a key if Y is a *prime attribute* (part of some candidate key). BCNF removes that exception, so it is stricter.
-
-   **Remember for the exam**
-   - Order of strictness: 1NF ⊂ 2NF ⊂ 3NF ⊂ BCNF ⊂ 4NF ⊂ 5NF. A BCNF table is automatically in 3NF, 2NF and 1NF.
-   - BCNF is sometimes called 3.5NF.
-   - A BCNF decomposition is always *lossless* but may not be *dependency-preserving*; a 3NF decomposition can be both.
-   - 4NF removes multivalued dependencies; 5NF removes join dependencies.
-   - Every relation with only two attributes is in BCNF.
-
-   </details>
-
-38. **Which statements are used to create the database structure?[ ডাটাবেজের গঠন বা কাঠামো (Structure) তৈরি করতে কোন স্টেটমেন্টগুলো ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
-   (a) DML  
-   (b) DDL  
-   (c) BNF  
-   (d) None of these
-
-   answer: b — DDL  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) DDL.** *Data Definition Language* statements such as `CREATE`, `ALTER` and `DROP` create and change the structure of a database: tables, columns, indexes, views and schemas.
-
-   SQL commands are grouped by what they work on. DDL works on the **structure** (the schema), not on the data inside. For example:
-
-   ```sql
-   CREATE TABLE Student (id INT PRIMARY KEY, name VARCHAR(50));
-   ALTER TABLE Student ADD email VARCHAR(100);
-   ```
-
-   The first line builds a new table; the second changes its structure by adding a column. Neither line puts any student data in.
-
-   Why the others are wrong:
-   - **(a) DML (Data Manipulation Language):** `INSERT`, `UPDATE`, `DELETE` change the rows inside tables, not the structure.
-   - **(c) BNF (Backus-Naur Form):** a notation for writing the grammar of programming languages; it is not an SQL statement type.
-   - **(d) None of these:** wrong, because DDL is correct.
-
-   **Remember for the exam**
-
-   | Group | Full form | Commands |
-   |---|---|---|
-   | DDL | Data Definition Language | CREATE, ALTER, DROP, TRUNCATE, RENAME |
-   | DML | Data Manipulation Language | INSERT, UPDATE, DELETE |
-   | DQL | Data Query Language | SELECT |
-   | DCL | Data Control Language | GRANT, REVOKE |
-   | TCL | Transaction Control Language | COMMIT, ROLLBACK, SAVEPOINT |
-
-   - DDL commands auto-commit in most databases, so they cannot be rolled back.
-   - The database's structure description is stored in the *data dictionary*.
-
-   </details>
-
-39. **Which of the following is not a DDL statement?[ নিচের কোনটি একটি DDL স্টেটমেন্ট নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
-   (a) Create  
-   (b) Alter  
-   (c) Drop  
-   (d) Select
-
-   answer: d — Select  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Select.** `SELECT` only reads data from tables, so it is a query (DQL, often counted under DML), not a DDL statement. `CREATE`, `ALTER` and `DROP` are all DDL.
-
-   *DDL (Data Definition Language)* is the part of SQL that defines or changes the **structure** of database objects. `SELECT` does not change any structure; it just returns rows:
-
-   ```sql
-   SELECT name FROM Student WHERE id = 5;
-   ```
-
-   Why the others are DDL (so they are wrong choices):
-   - **(a) Create:** makes a new database object, e.g. `CREATE TABLE`.
-   - **(b) Alter:** changes an existing object's structure, e.g. adds or drops a column.
-   - **(c) Drop:** removes the whole object, structure and data, from the database.
-
-   Some books put `SELECT` in DML and others give it its own group, DQL (Data Query Language). Either way, it is not DDL.
-
-   **Remember for the exam**
-   - DDL: CREATE, ALTER, DROP, TRUNCATE, RENAME, COMMENT.
-   - DML: INSERT, UPDATE, DELETE (MERGE in some systems).
-   - DQL: SELECT. DCL: GRANT, REVOKE. TCL: COMMIT, ROLLBACK, SAVEPOINT.
-   - `DROP` removes the table itself; `TRUNCATE` (DDL) removes all rows but keeps the table and cannot be rolled back in most systems; `DELETE` (DML) removes chosen rows and can be rolled back.
-
-   </details>
-
-40. **Which one of these is not included in ACID property of database?[ নিচের কোনটি ডাটাবেজের ACID প্রোপার্টির অন্তর্ভুক্ত নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
-   (a) Atomicity  
-   (b) Consistency  
-   (c) Display  
-   (d) Durability
-
-   answer: c — Display  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Display.** ACID stands for Atomicity, Consistency, Isolation and Durability, so "Display" is not one of them.
-
-   A *transaction* is a group of database operations treated as one unit of work, for example moving 1000 taka from account X to account Y (debit X, credit Y). The ACID properties guarantee that such transactions stay reliable even with crashes and many users at once.
-
-   ![The four ACID properties of a database transaction](images/database-acid-properties.webp)
-   *Figure: ACID properties. Source: GeeksforGeeks.*
-
-   - **Atomicity:** all or nothing; if the credit fails, the debit is undone.
-   - **Consistency:** the database moves from one valid state to another; total money stays correct.
-   - **Isolation:** concurrent transactions do not see each other's half-done work.
-   - **Durability:** once committed, changes survive a power cut or crash.
-
-   Why the others are wrong (they are real ACID properties):
-   - **(a) Atomicity**, **(b) Consistency** and **(d) Durability** are all in ACID. The missing fourth letter is I for **Isolation**, not "Display".
-
-   **Remember for the exam**
-
-   | Property | Ensured by |
-   |---|---|
-   | Atomicity | Transaction manager / recovery (undo log) |
-   | Consistency | Application programmer + integrity constraints |
-   | Isolation | Concurrency control (locking, timestamps) |
-   | Durability | Recovery manager (redo log, write-ahead logging) |
-
-   - NoSQL systems often follow BASE (Basically Available, Soft state, Eventually consistent) instead of ACID.
-
-   </details>
-
-41. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int x = 20, y = 10, z = 5;
-
-printf("%d", x > y > z);
-
-return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*
-   (a) 1
-   (b) 0
-   (c) 10
-   (d) 20
-
-   answer: b — 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 0.** In C, `>` is evaluated left to right, so `x > y > z` means `(x > y) > z` = `(20 > 10) > 5` = `1 > 5` = 0.
-
-   In C, a relational operator such as `>` returns an `int`: **1** if the comparison is true and **0** if it is false. C does **not** read `x > y > z` as the maths statement "x is greater than y and y is greater than z". Relational operators have *left-to-right associativity*, so the left pair is done first and its 0/1 result is then compared with the next value.
-
-   Step 1: `x > y` → `20 > 10` → true → **1**.
-   Step 2: `1 > z` → `1 > 5` → false → **0**.
-   Step 3: `printf("%d", 0)` prints **0**.
-
-   ```c
-   int x = 20, y = 10, z = 5;
-   printf("%d", x > y > z);   /* (20 > 10) > 5  ->  1 > 5  ->  0 */
-   ```
-
-   Why the others are wrong:
-   - **(a) 1:** what you would get if C checked "x > y AND y > z" mathematically, but C does not do that.
-   - **(c) 10** and **(d) 20:** a relational expression can only give 0 or 1, never a value of a variable.
-
-   **Remember for the exam**
-   - To test a range in C write `x > y && y > z`.
-   - Relational (`< <= > >=`) bind tighter than equality (`== !=`); both are left-to-right.
-   - Similar trick: `10 > 5 > 2` → `1 > 2` → 0; `1 < 2 < 3` → `1 < 3` → 1; `3 > 2 > 1` → `1 > 1` → 0.
-   - GCC warns about such chained comparisons with `-Wparentheses`.
-
-   </details>
-
-42. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int k = 0;
-
-    for(k =** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509-510]]*
-   0. 0; k <
-   3. 0; k++)
-
-        printf("multi");
-
-    return 0;
-
-\}
-   (a) run time error
-   (b) multi is printed infinitely
-   (c) multi is printed twice
-   (d) multi is printed thrice
-
-   answer: d — multi is printed thrice  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) multi is printed thrice.** `k` is an `int`, so `k = 0.0` stores 0, and the test `k < 3.0` is true for k = 0, 1 and 2, then false at 3.
-
-   The question's code, cleaned up, is:
-
-   ```c
-   int main() {
-       int k = 0;
-       for (k = 0.0; k < 3.0; k++)
-           printf("multi");
-       return 0;
-   }
-   ```
-
-   Using floating-point constants with an `int` variable is legal C. Two automatic conversions happen:
-   - `k = 0.0` → the `double` 0.0 is converted to the `int` 0.
-   - `k < 3.0` → `k` is converted to `double` for the comparison, so it compares 0.0 < 3.0, 1.0 < 3.0, and so on.
-
-   Trace:
-   - k = 0 → 0 < 3.0 true → prints "multi"
-   - k = 1 → 1 < 3.0 true → prints "multi"
-   - k = 2 → 2 < 3.0 true → prints "multi"
-   - k = 3 → 3 < 3.0 false → loop ends
-
-   Output: `multimultimulti`, i.e. three times.
-
-   Why the others are wrong:
-   - **(a) run time error:** mixing int and double is allowed and only causes implicit conversion; nothing fails at run time.
-   - **(b) infinitely:** `k++` increases k each time, so it reaches 3 and the loop stops.
-   - **(c) twice:** the loop body runs for k = 0, 1 and 2, which is three times.
-
-   **Remember for the exam**
-   - Assigning a `double` to an `int` *truncates* (drops the fraction): `int a = 3.9;` gives 3.
-   - In mixed expressions the smaller type is promoted: int → float → double.
-   - A loop `for (i = a; i < b; i++)` runs `b - a` times.
-   - Danger case: a `float` loop counter like `for (float f = 0; f != 1.0; f += 0.1)` may never stop because 0.1 is not exact in binary.
-
-   </details>
-
-43. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int i, j, count;
-
-count = 0;
-
-for(i = 0; i < 5; i++) \{
-
-    for(j = 0; j < i; j++)
-
-        count++;
-
-\}
-
-printf("%d", count);
-
-return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*
-   (a) 1
-   (b) 5
-   (c) 10
-   (d) 25
-
-   answer: c — 10  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 10.** The inner loop runs i times for each value of i, so `count` = 0 + 1 + 2 + 3 + 4 = 10.
-
-   ```c
-   int i, j, count;
-   count = 0;
-   for (i = 0; i < 5; i++) {
-       for (j = 0; j < i; j++)
-           count++;
-   }
-   printf("%d", count);
-   ```
-
-   The outer loop takes i = 0, 1, 2, 3, 4. For each i, the inner loop starts at j = 0 and runs while `j < i`, which is exactly i times.
-
-   | i | inner loop runs | count after |
-   |---|---|---|
-   | 0 | 0 times | 0 |
-   | 1 | 1 time | 1 |
-   | 2 | 2 times | 3 |
-   | 3 | 3 times | 6 |
-   | 4 | 4 times | 10 |
-
-   Output: **10**.
-
-   Why the others are wrong:
-   - **(a) 1:** counts only the i = 1 pass.
-   - **(b) 5:** the number of outer-loop passes, not inner increments.
-   - **(d) 25:** would be right if the inner loop were `j < 5` (5 × 5), but it is `j < i`.
-
-   **Remember for the exam**
-   - `for (i = 0; i < n; i++) for (j = 0; j < i; j++)` runs $0 + 1 + \dots + (n-1) = n(n-1)/2$ times. For n = 5: 5 × 4 / 2 = 10.
-   - If the inner test is `j <= i`, it runs $n(n+1)/2$ times (15 for n = 5).
-   - If the inner test is `j < n`, it runs $n^2$ times (25 for n = 5).
-   - Such nested loops are O(n²) in time complexity.
-
-   </details>
-
-44. **Which of the operation is illegible in Push Down Automate?[ পুশ ডাউন অটোমেটা (Push Down Automata) এর ক্ষেত্রে কোন অপারেশনটি বৈধ (Legible)? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
-   (a) Delete  
-   (b) Push  
-   (c) Insert  
-   (d) None of these
-
-   answer: b — Push  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Push.** A pushdown automaton (PDA) can only work on the top of its stack, and its legal stack operations are push and pop; of the options only Push is one of them.
-
-   A *pushdown automaton* is a finite automaton plus a *stack* (last-in, first-out memory). On each move it reads an input symbol (or nothing, ε), looks at the top of the stack, changes state, and then may:
-   - **push** a symbol on top of the stack,
-   - **pop** the top symbol,
-   - do both (replace the top), or do nothing.
-
-   It can never reach below the top, so it cannot insert or delete an element at an arbitrary position.
-
-   Why the others are wrong:
-   - **(a) Delete** and **(c) Insert:** these mean changing an element anywhere in the memory. A PDA has no such operation; it can only remove from the top (pop) and add on the top (push).
-   - **(d) None of these:** wrong, because Push is a valid operation.
-
-   The question text says "illegible" (an exam misprint); the Bengali version and the options show it means "eligible", i.e. which operation is allowed.
-
-   **Remember for the exam**
-   - PDA = finite automaton + one stack; it accepts exactly the **context-free languages**.
-   - Example: $a^n b^n$ needs a PDA (push for every a, pop for every b); a finite automaton cannot do it.
-   - Non-deterministic PDA is more powerful than deterministic PDA (e.g. even-length palindromes $ww^R$ need an NPDA).
-   - PDA with two stacks = Turing machine in power.
-   - A PDA accepts by final state or by empty stack; both give the same class of languages.
-
-   </details>
-
-45. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int x = 107;
-
-    char y = 'Q';
-
-    printf("%d %d", x, y);
-
-    return 0;
-
-\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 107, Q
-   (b) k, 81
-   (c) k, Q
-   (d) Q, k
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: none of the printed options.** The code prints `107 81`. Both values are printed with `%d`, so the `char` `'Q'` is shown as its ASCII code, 81.
-
-   A `char` in C is really a small integer. It stores the *ASCII code* of the character (ASCII is the table that gives every character a number). `'Q'` is stored as 81. The format specifier in `printf` decides how a value is shown:
-
-   - `%d` prints the value as a decimal integer.
-   - `%c` prints the value as a character.
-
-   When a `char` is passed to `printf`, it is promoted to `int`. So `printf("%d %d", x, y)` prints `107` and then `81`, with one space between them (no comma).
-
-   ```c
-   int x = 107;      /* 107 is also the ASCII code of 'k' */
-   char y = 'Q';     /* stored as 81 */
-   printf("%d %d", x, y);   /* output: 107 81 */
-   ```
-
-   **Why the printed options fail**
-
-   - (a) `107, Q` — `Q` would need `%c`; with `%d` it prints 81. There is also no comma in the format string.
-   - (b) `k, 81` — this is what `printf("%c %d", x, y)` would print (107 as a character is `k`). The question was probably copied with the wrong format, so (b) is the most likely intended key, but it does not match the code as printed.
-   - (c) `k, Q` — needs `%c %c`.
-   - (d) `Q, k` — the order is wrong as well.
-
-   **Remember for the exam**
-
-   | Character | ASCII | Character | ASCII |
-   |---|---|---|---|
-   | `'0'` | 48 | `'a'` | 97 |
-   | `'A'` | 65 | `'k'` | 107 |
-   | `'Q'` | 81 | `'z'` | 122 |
-   | `'Z'` | 90 | space | 32 |
-
-   - Lowercase = uppercase + 32 (`'a' - 'A' == 32`).
-   - `%d` on a char gives its code; `%c` on an int gives the character with that code.
-
-   </details>
-
-46. **What will be the output of the following C code?[ নিচের ৩ডি অ্যারে কোডটির আউটপুট কী হবে? ] int data[2][3][2] = \{0,1,2,3,4,5,6,7,8,9,10,11\};
-
-int i=0, j=2, k=1;
-
-printf("%d\\n", data[i][j][k]);
-
-return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 0
-   (b) 5
-   (c) 6
-   (d) 11
-
-   answer: b — 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 5.** `data[0][2][1]` is element number 5 in memory, and the initialiser stores the value 5 there.
-
-   C stores a multi-dimensional array in **row-major order**. That means the last index changes fastest, and all elements sit one after another in one flat block of memory. For `int data[2][3][2]`:
-
-   - one "row" (last dimension) has 2 elements,
-   - one "plane" (`data[i]`) has 3 × 2 = 6 elements,
-   - the whole array has 2 × 6 = 12 elements.
-
-   The flat position of `data[i][j][k]` is:
-
-   $$\text{index} = i \times (3 \times 2) + j \times 2 + k$$
-
-   Step 1: `i = 0` gives 0 × 6 = 0.
-   Step 2: `j = 2` gives 2 × 2 = 4.
-   Step 3: `k = 1` adds 1.
-   Step 4: index = 0 + 4 + 1 = 5.
-
-   The list `{0,1,2,...,11}` fills the 12 slots in order, so slot 5 holds the value **5**, and `printf` prints `5`.
-
-   | j \ k | k = 0 | k = 1 |
-   |---|---|---|
-   | `data[0][0]` | 0 | 1 |
-   | `data[0][1]` | 2 | 3 |
-   | `data[0][2]` | 4 | **5** |
-
-   **Why the other options are wrong**
-
-   - (a) 0 — that is `data[0][0][0]`.
-   - (c) 6 — that is `data[1][0][0]`, the first element of the second plane.
-   - (d) 11 — that is the last element, `data[1][2][1]`.
-
-   **Remember for the exam**
-
-   - 2-D `a[R][C]`: index of `a[i][j]` = `i*C + j`.
-   - 3-D `a[X][Y][Z]`: index of `a[i][j][k]` = `i*Y*Z + j*Z + k`.
-   - Byte address = base address + index × `sizeof(element)`.
-   - C and C++ use row-major order; Fortran and MATLAB use column-major order.
-   - Only the first dimension may be left empty in a declaration with an initialiser, e.g. `int a[][3][2] = {...};`.
-
-   </details>
-
-47. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int i = 11, j = 3;
-
-    printf("%d\\n", i | j);
-
-    return 0;
-
-\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 0
-   (b) 5
-   (c) 6
-   (d) 11
-
-   answer: d — 11  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 11.** `11 | 3` is a bitwise OR: `1011 | 0011 = 1011`, which is 11 in decimal.
-
-   The `|` operator is the **bitwise OR**. It compares the two numbers bit by bit. A result bit is 1 if *either* input bit is 1; it is 0 only when both bits are 0.
-
-   ```
-     11 = 1 0 1 1
-      3 = 0 0 1 1
-     ------------- OR
-          1 0 1 1  = 8 + 2 + 1 = 11
-   ```
-
-   Every 1-bit of 3 (the two lowest bits) is already 1 in 11, so OR adds nothing new and the answer stays 11.
-
-   **Why the other options are wrong**
-
-   - (a) 0 — OR gives 0 only when both numbers are 0.
-   - (b) 5 — not produced by any common operator here.
-   - (c) 6 — that is `11 + 3 - 8`; no bitwise operator gives it. (For reference, `11 & 3 = 3` and `11 ^ 3 = 8`.)
-
-   **Remember for the exam**
-
-   | Operator | Name | Rule per bit | `11 op 3` |
-   |---|---|---|---|
-   | `&` | AND | 1 only if both are 1 | 3 |
-   | `\|` | OR | 1 if any is 1 | 11 |
-   | `^` | XOR | 1 if bits differ | 8 |
-   | `~` | NOT | flips every bit | `~11 = -12` |
-   | `<<` | left shift | `x << n` = x × 2ⁿ | `11 << 1 = 22` |
-   | `>>` | right shift | `x >> n` = x ÷ 2ⁿ | `11 >> 1 = 5` |
-
-   - Do not mix up `|` (bitwise OR, gives a number) with `||` (logical OR, gives 0 or 1). `11 || 3` would print 1.
-
-   </details>
-
-48. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) worm  
-   (b) virus  
-   (c) spam  
-   (d) dump
-
-   answer: c — spam  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) spam.** Spam is unwanted e-mail that is sent in bulk to a large number of people at the same time.
-
-   *Unsolicited* means the receiver never asked for it. Spam is usually advertising, but it is also used for scams and phishing (fake messages that try to steal passwords or bank details). Spammers send millions of copies cheaply, often through hijacked computers. E-mail services fight it with spam filters that move such mail to a "Spam" or "Junk" folder.
-
-   **Why the other options are wrong**
-
-   - (a) worm — a program that copies itself across a network on its own, without the user running it.
-   - (b) virus — malicious code that attaches to a file or program and spreads when that host is run.
-   - (d) dump — a copy of memory or data saved for debugging or backup (e.g. a "memory dump"); it is not a type of e-mail.
-
-   **Remember for the exam**
-
-   | Term | Meaning |
-   |---|---|
-   | Spam | unsolicited bulk e-mail |
-   | Phishing | fake e-mail/site that steals login or bank details |
-   | Spoofing | faking the sender's address or identity |
-   | Malware | general name for harmful software |
-   | Trojan horse | harmful program disguised as a useful one |
-   | Spyware | secretly watches and reports user activity |
-   | Adware | shows unwanted advertisements |
-   | Spim | spam sent through instant messaging |
-
-   </details>
-
-49. **Read the following statement in a Java program that compiles and executes: submarine.dive(depth); What can you say for sure?[ জাভা প্রোগ্রামের submarine.dive(depth); স্টেটমেন্টটি থেকে আপনি নিশ্চিতভাবে কী বলতে পারেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) depth must be an int  
-   (b) dive must be the name of an instance field  
-   (c) dive must be a method  
-   (d) submarine must be the name of a class
-
-   answer: c — dive must be a method  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) dive must be a method.** In Java, a name followed by parentheses with arguments, like `dive(depth)`, is always a method call.
-
-   A **method** is a block of code inside a class that does a job and can take inputs called *arguments*. The statement `submarine.dive(depth);` has three parts:
-
-   - `submarine` — something on which a method can be called,
-   - `.` — the member-access operator,
-   - `dive(depth)` — a call to the method `dive` with one argument, `depth`.
-
-   Fields (variables inside a class) are never followed by `( )`, so the parentheses prove that `dive` is a method. Nothing else is certain:
-
-   ```java
-   class Submarine {
-       void dive(double depth) { }        // depth could be double
-       static void dive2(int d) { }
-   }
-   Submarine submarine = new Submarine(); // submarine is a variable here
-   submarine.dive(50);                    // an int argument also works
-   ```
-
-   **Why the other options are wrong**
-
-   - (a) depth must be an int — the parameter could be `double`, `long`, `Integer`, a `String`, or any type the method accepts.
-   - (b) dive must be the name of an instance field — a field cannot be called with `( )`.
-   - (d) submarine must be the name of a class — it could be a class (calling a static method) **or** a reference variable holding an object. By Java naming convention a lowercase name is usually a variable.
-
-   **Remember for the exam**
-
-   - `name(...)` → method call; `name` without `( )` → field or variable.
-   - `ClassName.method()` → usually a static method; `object.method()` → instance method.
-   - Naming convention: classes start with an uppercase letter (`Submarine`), methods and variables with lowercase (`dive`, `depth`), constants are ALL_CAPS.
-
-   </details>
-
-50. **ধরুন একটি প্রজেক্ট ডেভেলপমেন্ট করবেন এতে আনুষাঙ্গিক অনেক কিছুই প্রয়োজন। একটি প্রজেক্ট ডেভেলপ করা পরিপূর্ণ ভাবে করা সম্ভব না সে ক্ষেত্রে এর কস্টিং বা বাজেট সাশ্রয়ী করা দরকার এর জন্যে agile বা waterfall প্রজেক্ট ডেভেলপ করার ক্ষেত্রে আপনি কোনটি নির্বাচন করবেন? কেন করবেন ব্যাখ্যা করুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: Agile.** When the full project cannot be defined in advance and the budget must be kept low, Agile is the better choice, because it builds the software in small pieces, gets feedback after each piece, and spends money only on the features that matter most.
-
-   **What the two models are**
-
-   - **Waterfall** is a linear model. Each phase — requirements, design, coding, testing, deployment — finishes before the next one starts. All requirements must be fixed at the beginning.
-   - **Agile** is an iterative model. Work is split into short cycles called *sprints* (usually 1–4 weeks). Each sprint delivers a small working part of the product, which the customer checks before the next sprint begins.
-
-   ![Waterfall model phases flowing one after another: requirements, design, development, testing, deployment and maintenance](images/software-engineering-waterfall-model-phases.webp)
-   *Figure: Waterfall model — each phase must finish before the next begins. Source: GeeksforGeeks.*
-
-   **Why Agile saves cost in this case**
-
-   - Requirements are not fully known. In Waterfall, a wrong requirement is usually found only at testing time, and fixing it then means redoing design and code — the most expensive kind of change. Agile finds such mistakes after one sprint.
-   - Features are ranked by priority. If money runs low, the team stops after the most valuable features are done, and the customer still has a usable product.
-   - Low-value work is dropped early, so less money is wasted.
-   - Frequent customer feedback keeps the team building the right thing.
-
-   **When Waterfall would be better** — when requirements are clear, stable and fixed by contract or regulation, a fixed up-front budget and schedule are easier to plan with Waterfall.
-
-   **Remember for the exam**
-
-   | Point | Waterfall | Agile |
-   |---|---|---|
-   | Flow | linear, sequential | iterative, incremental |
-   | Requirements | fixed at the start | can change any time |
-   | Customer involvement | mainly at start and end | every sprint |
-   | Cost of late change | very high | low |
-   | Best for | small, stable, well-defined projects | unclear or changing requirements |
-   | Popular frameworks | — | Scrum, Kanban, XP |
-
-   </details>
-
-51. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: SMTP (Simple Mail Transfer Protocol).** SMTP is the protocol used to *send* e-mail from a mail client to a mail server and from one mail server to another.
-
-   A **protocol** is a set of rules that two computers follow to talk to each other. E-mail uses two kinds of protocol:
-
-   - a **push** protocol to send and forward mail — this is SMTP;
-   - a **pull** protocol to fetch mail from your mailbox to your device — this is POP3 or IMAP.
-
-   So when you click "Send", your mail program uses SMTP to hand the message to your mail server. That server uses SMTP again to pass it to the receiver's mail server. The receiver then reads it with POP3 or IMAP (or through a web page using HTTP, as in Gmail's website).
-
-   **Remember for the exam**
-
-   | Protocol | Job | Default port |
-   |---|---|---|
-   | SMTP | send / relay mail | 25 (587 for submission, 465 with SSL) |
-   | POP3 | download mail, usually deletes it from server | 110 (995 with SSL) |
-   | IMAP | read mail while keeping it on the server, syncs many devices | 143 (993 with SSL) |
-   | MIME | lets mail carry attachments, images, non-English text | — |
-   | HTTP/HTTPS | webmail access in a browser | 80 / 443 |
-
-   - SMTP is an application-layer protocol that runs over **TCP**.
-   - SMTP carries only 7-bit ASCII text by itself; MIME is the extension that allows attachments.
-
-   </details>
-
-52. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** Cache memory is a very small, very fast memory (made of SRAM) that sits between the CPU and main memory (RAM). It is located inside the processor chip or very close to it. If the cache is too small, it holds fewer useful data, so more requests *miss* and must go to slow RAM, and the computer runs slower.
-
-   **What cache memory is**
-
-   The CPU is much faster than RAM. If it had to wait for RAM on every instruction, it would sit idle most of the time. Cache solves this. It keeps a copy of the instructions and data that the CPU used recently or will probably use soon. This works because programs show **locality of reference** — they reuse the same data (temporal locality) and use nearby addresses (spatial locality).
-
-   **Where it is**
-
-   ![CPU chip with L1 and L2 cache inside each core and a shared L3 cache, then RAM and mass storage below, with speed rising upward and capacity rising downward](images/microprocessor-and-computer-architecture-cache-levels-l1-l2-l3.webp)
-   *Figure: Cache levels inside the CPU, above RAM and storage. Source: GeeksforGeeks.*
-
-   - **L1** — inside each CPU core; smallest and fastest.
-   - **L2** — inside the core or next to it; larger, a bit slower.
-   - **L3** — on the processor chip, shared by all cores.
-
-   **Problems when the cache is small**
-
-   - **Lower hit ratio.** A *hit* means the needed data is found in cache; a *miss* means it is not. A small cache holds less, so misses rise.
-   - **More miss penalty.** Each miss costs extra clock cycles to bring data from RAM.
-   - **More replacement.** Useful blocks are pushed out early and must be loaded again (more conflict and capacity misses).
-   - The CPU stalls more, so overall speed drops.
-
-   A bigger cache is not free either: it is costly and its hit time is slightly longer, so designers balance size and speed.
-
-   **Remember for the exam**
-
-   - Hit ratio = hits ÷ (hits + misses).
-   - Average memory access time = hit time + miss rate × miss penalty.
-   - Cache is made of SRAM; main memory is DRAM.
-   - Mapping methods: direct, fully associative, set-associative.
-
-   </details>
-
-53. **নিম্নে অঙ্কিত 4x1 Multiplexer এর আউটপুট লিখুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 477]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer (general form):** A 4×1 multiplexer gives $Y = \overline{S_1}\,\overline{S_0}\,I_0 + \overline{S_1}\,S_0\,I_1 + S_1\,\overline{S_0}\,I_2 + S_1\,S_0\,I_3$. The figure with the actual inputs is missing from this entry, so the specific output cannot be worked out; put the given input values into this equation to get it.
-
-   A **multiplexer (MUX)** is a data selector. It has many data inputs, some select (control) lines, and one output. The select lines choose which single input is passed to the output. A MUX with $2^n$ inputs needs $n$ select lines, so a 4×1 MUX has 4 inputs ($I_0$–$I_3$) and 2 select lines ($S_1, S_0$).
-
-   ![Block diagram of a 4 to 1 multiplexer with inputs I0 to I3, select lines S0 and S1, and one output Y](images/dld-4x1-multiplexer-block-diagram.png)
-   *Figure: 4×1 multiplexer block diagram. Source: GeeksforGeeks.*
-
-   | $S_1$ | $S_0$ | Output $Y$ |
-   |---|---|---|
-   | 0 | 0 | $I_0$ |
-   | 0 | 1 | $I_1$ |
-   | 1 | 0 | $I_2$ |
-   | 1 | 1 | $I_3$ |
-
-   **How to solve such a question.** Often the inputs are tied to variables or constants (for example $I_0 = C$, $I_1 = \overline{C}$, $I_2 = 0$, $I_3 = 1$) and $A, B$ drive the select lines. Put each input into the equation above and simplify. In that example, $Y = \overline{A}\,\overline{B}C + \overline{A}B\overline{C} + AB$.
-
-   **Remember for the exam**
-
-   - $2^n$ inputs → $n$ select lines → 1 output (8×1 needs 3, 16×1 needs 4).
-   - A $2^n$×1 MUX can implement any Boolean function of $n$ variables directly, or of $n+1$ variables if the extra variable is fed to the data inputs.
-   - A **demultiplexer** does the opposite: 1 input to one of many outputs.
-   - A MUX is also called a *data selector*; a DEMUX is a *data distributor*.
-
-   </details>
-
-54. **a) JS Query তে Ajax কেন ব্যবহার করা হয়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** Ajax is used in jQuery to send data to and get data from the server **in the background, without reloading the whole web page**. Only the part of the page that needs new data is updated.
-
-   **AJAX** stands for *Asynchronous JavaScript and XML*. *Asynchronous* means the browser sends the request and keeps working; the user can still scroll, type and click while the reply is on its way. When the reply comes back, a JavaScript function (called a *callback*) puts the new data into the page. Today the data is usually JSON, not XML, but the name stayed.
-
-   **jQuery** is a JavaScript library. Writing Ajax with plain JavaScript (`XMLHttpRequest`) takes many lines and must handle browser differences. jQuery wraps this into short, simple methods:
-
-   ```javascript
-   $.ajax({
-     url: "/api/products",
-     type: "GET",
-     success: function (data) {
-       $("#list").html(data);   // update only this part of the page
-     },
-     error: function () {
-       alert("Request failed");
-     }
-   });
-   ```
-
-   **Why it is useful**
-
-   - Faster pages — only small pieces of data travel, not the full page.
-   - Better user experience — no page flash or reload.
-   - Typical uses: live search suggestions, form submission without reload, "load more" buttons, chat, checking whether a username is free.
-
-   **Remember for the exam**
-
-   | jQuery method | Use |
-   |---|---|
-   | `$.ajax()` | full control: URL, method, data, callbacks |
-   | `$.get()` | short form for an HTTP GET request |
-   | `$.post()` | short form for an HTTP POST request |
-   | `$.getJSON()` | GET that expects JSON back |
-   | `.load()` | load HTML from the server straight into an element |
-
-   </details>
-
-55. **b) ১ গিগাবাইট .................... কিলোবাইট** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: 1 gigabyte = 1,048,576 kilobytes** (that is $2^{20}$ KB), using the binary system that computer memory uses. In the decimal (SI) system used by disk makers, 1 GB = 1,000,000 KB.
-
-   Computers count in powers of 2. Each step up the unit ladder is $2^{10} = 1024$:
-
-   Step 1: 1 GB = 1024 MB.
-   Step 2: 1 MB = 1024 KB.
-   Step 3: 1 GB = 1024 × 1024 KB = 1,048,576 KB.
-
-   Exams on computer basics expect the binary answer, 1,048,576 KB.
-
-   **Remember for the exam**
-
-   | Unit | Equal to | In bytes |
-   |---|---|---|
-   | 1 nibble | 4 bits | — |
-   | 1 byte | 8 bits | $2^0$ |
-   | 1 KB | 1024 bytes | $2^{10}$ |
-   | 1 MB | 1024 KB | $2^{20}$ |
-   | 1 GB | 1024 MB | $2^{30}$ |
-   | 1 TB | 1024 GB | $2^{40}$ |
-   | 1 PB | 1024 TB | $2^{50}$ |
-
-   - Order: bit < nibble < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
-   - 1 GB = 1024 MB = 1,048,576 KB = 1,073,741,824 bytes.
-   - Strict IEC names for the binary units are KiB, MiB, GiB; KB, MB, GB strictly mean powers of 1000.
-
-   </details>
-
-56. **In a 3-input logic circuit (inputs A, B, and** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 436]]*  
-   C) , the output F is 1 if at least two or all three inputs are  
-   1.  
-   (a) Construct the truth table.  
-   (b) Use the truth table to find the POS (Product of Sums) expression using K-map simplification.
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: $F = (A+B)(B+C)(A+C)$.** This is the 3-input **majority function**: the output is 1 when two or three inputs are 1, so it is 0 only at ABC = 000, 001, 010 and 100.
-
-   **(a) Truth table**
-
-   | A | B | C | F |
-   |---|---|---|---|
-   | 0 | 0 | 0 | 0 |
-   | 0 | 0 | 1 | 0 |
-   | 0 | 1 | 0 | 0 |
-   | 0 | 1 | 1 | 1 |
-   | 1 | 0 | 0 | 0 |
-   | 1 | 0 | 1 | 1 |
-   | 1 | 1 | 0 | 1 |
-   | 1 | 1 | 1 | 1 |
-
-   So $F = \Sigma m(3,5,6,7) = \Pi M(0,1,2,4)$. A **maxterm** ($M$) is a row where the output is 0.
-
-   **(b) POS by K-map**
-
-   For a **Product of Sums (POS)**, we group the **0s** of the K-map. Each group gives one sum (OR) term. In that term, a variable that is 0 in the group is written plain, and a variable that is 1 is written complemented.
-
-   | A \ BC | 00 | 01 | 11 | 10 |
-   |---|---|---|---|---|
-   | **0** | 0 (M0) | 0 (M1) | 1 | 0 (M2) |
-   | **1** | 0 (M4) | 1 | 1 | 1 |
-
-   Step 1: Group M0 and M1 (A = 0, B = 0, C changes) → $(A + B)$.
-   Step 2: Group M0 and M2 (A = 0, C = 0, B changes; the K-map wraps around) → $(A + C)$.
-   Step 3: Group M0 and M4 (B = 0, C = 0, A changes) → $(B + C)$.
-
-   All four 0s are covered, so
-
-   $$F = (A+B)(A+C)(B+C)$$
-
-   Check: at ABC = 011, every bracket is 1, so F = 1. At ABC = 100, $(B+C) = 0$, so F = 0. Correct.
-
-   **Remember for the exam**
-
-   - SOP groups the 1s; POS groups the 0s.
-   - Majority function SOP: $F = AB + BC + AC$; POS: $(A+B)(B+C)(A+C)$.
-   - In a POS term, 0 → plain variable, 1 → complemented (the opposite of SOP).
-   - Groups must have 1, 2, 4 or 8 cells, and edges of the K-map wrap around.
-
-   </details>
-
-57. **৩ ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট ০ হলে আউটপুট কত?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
-   ক. ০  
-   খ. ১  
-   গ. ৩  
-   ঘ. কোনটিই নয়
-
-   answer: খ — ১  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 1.** A NAND gate gives 0 only when **all** its inputs are 1. If even one input is 0, the output is 1.
-
-   **NAND** means NOT-AND. It first does AND and then inverts the result. For three inputs, $Y = \overline{A \cdot B \cdot C}$. If one input is 0, the AND part becomes 0 (because anything × 0 = 0), and inverting 0 gives **1**. The other two inputs do not matter.
-
-   | A | B | C | A·B·C | Y = NAND |
-   |---|---|---|---|---|
-   | 0 | x | x | 0 | 1 |
-   | 1 | 1 | 1 | 1 | 0 |
-
-   (x = 0 or 1, "don't care".)
-
-   **Why the other options are wrong**
-
-   - (ক) 0 — needs all three inputs to be 1.
-   - (গ) 3 — a logic gate output can only be 0 or 1.
-   - (ঘ) none of these — (খ) is correct.
-
-   **Remember for the exam**
-
-   | Gate | Output is 1 when… | Output is 0 when… |
-   |---|---|---|
-   | AND | all inputs 1 | any input 0 |
-   | OR | any input 1 | all inputs 0 |
-   | NAND | any input 0 | all inputs 1 |
-   | NOR | all inputs 0 | any input 1 |
-   | XOR | odd number of 1s | even number of 1s |
-
-   - NAND and NOR are **universal gates**: any circuit can be built using only one of them.
-   - A NAND with its inputs tied together works as a NOT gate.
-
-   </details>
-
-58. **Find the shortest path.** *[Bangladesh Power Development Board Post: Assistant Engineer (ICT); Date: 10 May, 2024; Exam Taker: BUET MCQ:60, Dept:40 [bitbox it book 395-396]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** The graph for this question is missing, so the exact path cannot be given. Shortest-path questions like this are solved with **Dijkstra's algorithm**, shown below on a sample graph.
-
-   **Dijkstra's algorithm** finds the shortest distance from one starting vertex (the *source*) to every other vertex in a graph whose edge weights are not negative. It works greedily:
-
-   Step 1: Set the source's distance to 0 and every other vertex to ∞.
-   Step 2: Pick the unvisited vertex with the smallest distance and mark it visited.
-   Step 3: For each neighbour, if (distance of current vertex + edge weight) is smaller than the neighbour's distance, update it. This update is called *relaxation*.
-   Step 4: Repeat Steps 2–3 until all vertices are visited.
-
-   ![Undirected weighted graph with six numbered vertices, source vertex 1 and target vertex 5, used to show Dijkstra's algorithm](images/algorithm-dijkstra-six-vertex-example-graph.gif)
-   *Figure: Dijkstra's algorithm on a six-vertex graph. Source: Wikimedia Commons.*
-
-   Worked example on this graph, source = 1:
-
-   | Visit | Vertex | Distances after relaxing (2, 3, 4, 5, 6) |
-   |---|---|---|
-   | 1st | 1 (0) | 7, 9, ∞, ∞, 14 |
-   | 2nd | 2 (7) | 7, 9, 22, ∞, 14 |
-   | 3rd | 3 (9) | 7, 9, 20, ∞, 11 |
-   | 4th | 6 (11) | 7, 9, 20, 20, 11 |
-   | 5th | 4 (20) | 7, 9, 20, 20, 11 |
-   | 6th | 5 (20) | done |
-
-   Shortest path 1 → 5 is **1 → 3 → 6 → 5**, cost 9 + 2 + 9 = **20**.
-
-   **Remember for the exam**
-
-   | Algorithm | Finds | Negative edges? | Time |
-   |---|---|---|---|
-   | Dijkstra | single-source shortest path | no | $O((V+E)\log V)$ with a heap |
-   | Bellman-Ford | single-source shortest path | yes, detects negative cycles | $O(VE)$ |
-   | Floyd-Warshall | all-pairs shortest path | yes (no negative cycle) | $O(V^3)$ |
-   | BFS | shortest path in unweighted graph | — | $O(V+E)$ |
-
-   </details>
-
-59. **Query.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 381]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: cannot be determined.** The question text here is only the single word "Query." The actual task — most likely a set of tables with SQL queries to write — was lost when the paper was copied, so no answer can be given.
-
-   For written exams of this kind (BUET-set papers for power and gas companies), a "Query" question usually gives one or more tables and asks for SQL statements. The patterns most often asked are:
-
-   ```sql
-   -- select with a condition
-   SELECT name, salary FROM Employee WHERE dept = 'Sales';
-
-   -- count rows per group
-   SELECT dept, COUNT(*) FROM Employee GROUP BY dept;
-
-   -- filter on a group total
-   SELECT dept FROM Employee GROUP BY dept HAVING COUNT(*) >= 5;
-
-   -- join two tables
-   SELECT e.name, d.dept_name
-   FROM Employee e JOIN Department d ON e.dept_id = d.dept_id;
-
-   -- second highest salary
-   SELECT MAX(salary) FROM Employee
-   WHERE salary < (SELECT MAX(salary) FROM Employee);
-   ```
-
-   **Remember for the exam**
-
-   - Order of clauses: `SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY`.
-   - `WHERE` filters rows before grouping; `HAVING` filters groups after grouping, so aggregates like `COUNT` and `SUM` go in `HAVING`.
-   - `INNER JOIN` keeps only matching rows; `LEFT JOIN` keeps all rows of the left table.
-
-   </details>
-
-60. **We have a library and library has number of books. Each book has a title, an ISBN number, and an author. You are asked to design a software system for managing a library. The system should be able to keep track of the total number of books in the library and the number of books that have been borrowed.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 383]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** Use two classes. A `Book` class holds `title`, `isbn`, `author` and a flag `isBorrowed`. A `Library` class holds a collection of `Book` objects and provides methods to add, borrow and return books, and to report the total number of books and the number borrowed.
-
-   This is an **object-oriented design** question. In OOP (object-oriented programming), a *class* is a blueprint and an *object* is one thing made from it. We look for the nouns in the problem: "library" and "book" become classes, and "title, ISBN, author" become fields (attributes). The verbs — "keep track", "borrow" — become methods. The relation is **aggregation**: one library *has many* books.
-
-   | Class | Fields | Methods |
-   |---|---|---|
-   | `Book` | `title`, `isbn`, `author`, `isBorrowed` | getters, `borrow()`, `giveBack()` |
-   | `Library` | `List<Book> books`, `borrowedCount` | `addBook()`, `borrowBook(isbn)`, `returnBook(isbn)`, `getTotalBooks()`, `getBorrowedCount()` |
-
-   ```java
-   import java.util.*;
-
-   class Book {
-       private String title, isbn, author;
-       private boolean isBorrowed = false;
-
-       Book(String title, String isbn, String author) {
-           this.title = title; this.isbn = isbn; this.author = author;
-       }
-       String getIsbn()      { return isbn; }
-       boolean isBorrowed()  { return isBorrowed; }
-       void setBorrowed(boolean b) { isBorrowed = b; }
-   }
-
-   class Library {
-       private List<Book> books = new ArrayList<>();
-       private int borrowedCount = 0;
-
-       void addBook(Book b) { books.add(b); }
-
-       boolean borrowBook(String isbn) {
-           for (Book b : books)
-               if (b.getIsbn().equals(isbn) && !b.isBorrowed()) {
-                   b.setBorrowed(true); borrowedCount++; return true;
-               }
-           return false;              // not found or already borrowed
-       }
-
-       boolean returnBook(String isbn) {
-           for (Book b : books)
-               if (b.getIsbn().equals(isbn) && b.isBorrowed()) {
-                   b.setBorrowed(false); borrowedCount--; return true;
-               }
-           return false;
-       }
-
-       int getTotalBooks()    { return books.size(); }
-       int getBorrowedCount() { return borrowedCount; }
-       int getAvailable()     { return books.size() - borrowedCount; }
-   }
-   ```
-
-   The fields are `private`, so they can change only through methods. This is **encapsulation**, and it keeps the counters correct.
-
-   **Remember for the exam**
-
-   - Nouns → classes/fields; verbs → methods.
-   - Four pillars of OOP: encapsulation, abstraction, inheritance, polymorphism.
-   - "Has-a" = association/aggregation/composition; "is-a" = inheritance.
-   - A good extension: a `Member` class and a `Loan` record (member, book, due date) to know *who* borrowed each book.
-
-   </details>
-
-61. **What will be the output of this C program? [ নিচের C প্রোগ্রামটির আউটপুট কী হবে? ] \#include <stdio.h>
-
-int main() \{
-
-    float p=10.5;
-
-    int a = 5\*p+5.0;
-
-    printf("%d\\n",** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*
-   a) ;
-
-    return 0;
-
-\}
-   (a) 
-   57. 500000
-   (b) 57
-   (c) 
-   57. 000000
-   (d) The program has errors and will not run.
-
-   answer: b — 57  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 57.** `5*p + 5.0` is 57.5, and storing a floating value into an `int` drops the fractional part, so `a` becomes 57.
-
-   Step 1: `p` is a `float` holding 10.5.
-   Step 2: `5 * p` — the `int` 5 is converted to floating point, so 5 × 10.5 = 52.5.
-   Step 3: `52.5 + 5.0` — `5.0` is a `double`, so the sum is the double 57.5.
-   Step 4: `int a = 57.5;` — converting a floating value to an integer type **truncates** toward zero (it cuts off the fraction, it does not round). So `a = 57`.
-   Step 5: `printf("%d\n", a);` prints `57`.
-
-   ```c
-   float p = 10.5;
-   int a = 5*p + 5.0;   /* 57.5 -> 57 */
-   printf("%d\n", a);   /* 57 */
-   ```
-
-   **Why the other options are wrong**
-
-   - (a) 57.500000 — that is what `%f` on the floating expression would show; `a` is an `int`.
-   - (c) 57.000000 — `%d` prints an integer, so no decimal places appear.
-   - (d) program has errors — the implicit conversion from double to int is legal in C (some compilers may only warn).
-
-   **Remember for the exam**
-
-   - In mixed arithmetic, the smaller type is promoted: `int` → `float` → `double`.
-   - A floating constant like `5.0` is a `double`; `5.0f` is a `float`.
-   - Floating → integer conversion truncates: `(int)7.9 = 7`, `(int)-7.9 = -7`.
-   - `%d` for int, `%f` for float/double (6 decimal places by default), `%c` for char, `%lf` for double in `scanf`.
-
-   </details>
-
-62. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ] class Test \{
-
-    int i = 1;
-
-\}
-
-public class main\{
-
-    public static void main(String args[]) \{
-
-        Test t ;
-
-        System.out.println(t.i);
-
-    \}
-
-\}** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*
-   a) The program will cause an runtime exception because the variable “i” was not initialized.
-   b) The program will cause an compile error because the object “t” was not initialized.
-   c) 0
-   d) A garbage value
-
-   answer: b — The program will cause an compile error because the object “t” was not initialized.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) compile error because the object "t" was not initialized.** `t` is a local variable that was declared but never given a value, and Java does not allow reading such a variable. The compiler stops with *"variable t might not have been initialized"*.
-
-   Java has a rule called **definite assignment**: a local variable (one declared inside a method) must surely have a value before it is used. Local variables get **no default value**. Here:
-
-   ```java
-   Test t;                    // declared, but no object created
-   System.out.println(t.i);   // error: variable t might not have been initialized
-   ```
-
-   `Test t;` only creates a reference variable. It does not point to any object, not even `null`. Because the compiler can see that `t` is read before it is assigned, it rejects the program — it never runs.
-
-   The fix is to create an object:
-
-   ```java
-   Test t = new Test();
-   System.out.println(t.i);   // prints 1
-   ```
-
-   **Why the other options are wrong**
-
-   - (a) runtime exception because `i` was not initialized — `i` is a field and is initialised to 1; besides, the program never compiles, so it cannot reach run time.
-   - (c) 0 — would need the code to run; fields default to 0, but here the problem is the local variable `t`.
-   - (d) a garbage value — Java never gives garbage values; that is C/C++ behaviour.
-
-   **Remember for the exam**
-
-   | Variable kind | Default value? | Using it unassigned |
-   |---|---|---|
-   | Local variable | none | compile-time error |
-   | Instance / static field (int) | 0 | allowed |
-   | Field (boolean) | false | allowed |
-   | Field (object reference) | null | allowed, but calling a method on it gives `NullPointerException` at run time |
-
-   - `Test t = null; t.i` compiles but throws `NullPointerException`; `Test t; t.i` does not compile.
-
-   </details>
-
-63. **Which one is the first high level programming language? [ প্রথম উচ্চ-স্তরের (High level) প্রোগ্রামিং ভাষা কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) C  
-   (b) COBOL  
-   (c) FORTRAN  
-   (d) C++
-
-   answer: c — FORTRAN  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) FORTRAN.** FORTRAN, developed by John Backus's team at IBM and released in 1957, is the first high-level programming language that was actually implemented and widely used.
-
-   A **high-level language** lets programmers write in words and math formulas close to human language, instead of machine codes. A program called a **compiler** translates it into machine language. Before FORTRAN, programs were written in machine code or assembly, which was slow and error-prone. FORTRAN (FORmula TRANslation) was made for scientific and engineering calculations, and its compiler produced fast code, which convinced people that high-level languages were practical.
-
-   One fine point: Konrad Zuse designed *Plankalkül* in 1942–45, which is sometimes called the first high-level language *designed*, but it was not implemented until much later. Since it is not an option, FORTRAN is the standard exam answer.
-
-   **Why the other options are wrong**
-
-   - (a) C — created by Dennis Ritchie at Bell Labs in 1972.
-   - (b) COBOL — appeared in 1959–60, after FORTRAN; made for business data processing.
-   - (d) C++ — created by Bjarne Stroustrup in the early 1980s (released 1985).
-
-   **Remember for the exam**
-
-   | Language | Year | Creator / origin | Known for |
-   |---|---|---|---|
-   | FORTRAN | 1957 | John Backus, IBM | first widely used HLL, science |
-   | LISP | 1958 | John McCarthy | AI, list processing |
-   | COBOL | 1959 | CODASYL (Grace Hopper's influence) | business |
-   | BASIC | 1964 | Kemeny & Kurtz | beginners |
-   | Pascal | 1970 | Niklaus Wirth | teaching |
-   | C | 1972 | Dennis Ritchie | systems, UNIX |
-   | C++ | 1985 | Bjarne Stroustrup | C with classes |
-   | Java | 1995 | James Gosling, Sun | write once, run anywhere |
-   | Python | 1991 | Guido van Rossum | readability |
-
-   </details>
-
-64. **The time required to search an element in a linked list of length n is— [ n দৈর্ঘ্যের লিঙ্কড লিস্টে কোনো এলিমেন্ট সার্চ করার সময় কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (A) O(log n)  
-   (B) O(n)  
-   (C) O(1)  
-   (D) O(n^2)
-
-   answer: B — O(n)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (B) O(n).** In the worst case you must visit every one of the n nodes, one after another, to find an element (or learn it is absent), so the search takes linear time.
-
-   A **linked list** is a chain of nodes. Each node holds data and a pointer (address) to the next node. There is no index-based access: to reach the 5th node, you must start at the head and follow 4 pointers. So searching is a **linear search**:
-
-   ```c
-   struct Node *search(struct Node *head, int key) {
-       while (head != NULL) {          /* up to n steps */
-           if (head->data == key) return head;
-           head = head->next;
-       }
-       return NULL;
-   }
-   ```
-
-   Even if the list is sorted, **binary search does not help**, because you cannot jump to the middle node in O(1).
-
-   **Why the other options are wrong**
-
-   - (A) O(log n) — needs random access to the middle element (arrays, balanced BSTs).
-   - (C) O(1) — only for accessing the head, or for hash-table lookup on average.
-   - (D) O(n²) — no single search needs to compare each pair of nodes.
-
-   **Remember for the exam**
-
-   | Operation | Array | Singly linked list |
-   |---|---|---|
-   | Access k-th element | O(1) | O(n) |
-   | Search (unsorted) | O(n) | O(n) |
-   | Search (sorted) | O(log n) binary search | O(n) |
-   | Insert at beginning | O(n) | O(1) |
-   | Insert at end | O(1) amortised | O(n), or O(1) with a tail pointer |
-   | Delete a given node | O(n) | O(n) to find it, O(1) to unlink |
-
-   </details>
-
-65. **The minimum number of fields with each node of doubly linked list is [ ডাবলি লিঙ্কড লিস্টের প্রতিটি নোডে ন্যূনতম ফিল্ড সংখ্যা কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) 1  
-   (B) 2  
-   (C) 3  
-   (D) 4
-
-   answer: C — 3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (C) 3.** Each node of a doubly linked list needs at least three fields: the **data**, a pointer to the **previous** node and a pointer to the **next** node.
-
-   A **doubly linked list** is a list where each node is linked in both directions. That is why it can be walked forward and backward.
-
-   | prev | data | next |
-   |---|---|---|
-   | address of previous node (NULL for the first node) | the stored value | address of next node (NULL for the last node) |
-
-   ```c
-   struct Node {
-       int data;             /* field 1 */
-       struct Node *prev;    /* field 2 */
-       struct Node *next;    /* field 3 */
-   };
-   ```
-
-   **Why the other options are wrong**
-
-   - (A) 1 — a node with only data cannot link to anything.
-   - (B) 2 — data + next is a **singly** linked list node.
-   - (D) 4 — not the minimum; an extra field is not needed.
-
-   **Remember for the exam**
-
-   | List type | Fields per node | Notes |
-   |---|---|---|
-   | Singly linked | 2 (data, next) | forward only |
-   | Doubly linked | 3 (data, prev, next) | both directions; delete a known node in O(1) |
-   | Circular singly | 2 | last node points back to the head |
-   | Circular doubly | 3 | head's prev points to last, last's next points to head |
-   | XOR linked list | 2 (data, prev XOR next) | memory-saving doubly linked list |
-
-   - A doubly linked list uses more memory per node than a singly linked one, but deletion and reverse traversal are easier.
-
-   </details>
-
-66. **IPv6 does not support which of the following addressing mode? [ IPv6 নিচের কোন অ্যাড্রেসিং মোড সমর্থন করে না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) unicast addressing  
-   (B) multicast addressing  
-   (C) broadcast addressing  
-   (D) anycast addressing
-
-   answer: C — broadcast addressing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast addresses. The job that broadcast did in IPv4 is done in IPv6 by **multicast**, for example to the all-nodes group `ff02::1`.
-
-   **Broadcast** means sending one packet to *every* host on a network. In IPv4 this is used by ARP, DHCP and others, but it disturbs every machine, even those that do not care. IPv6 removed it to cut this needless traffic. Instead, it sends to a **multicast group**, and only the hosts that joined that group process the packet. For example, IPv6 replaces ARP with *Neighbor Discovery*, which uses multicast.
-
-   IPv6 supports three address types:
-
-   - **Unicast** — one to one: a packet goes to a single interface.
-   - **Multicast** — one to many: a packet goes to every member of a group (addresses start with `ff`).
-   - **Anycast** — one to nearest: the same address is given to several interfaces, and the packet goes to the nearest one (by routing distance).
-
-   **Why the other options are wrong**
-
-   - (A) unicast — supported; it is the most common type.
-   - (B) multicast — supported and used heavily (it replaces broadcast).
-   - (D) anycast — supported; it is formally part of IPv6.
-
-   **Remember for the exam**
-
-   | Point | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits | 128 bits |
-   | Written as | dotted decimal | 8 groups of hex, colon-separated |
-   | Broadcast | yes | **no** |
-   | Header | 20–60 bytes, has checksum | fixed 40 bytes, no checksum |
-   | Address resolution | ARP | Neighbor Discovery (ICMPv6) |
-   | Loopback | 127.0.0.1 | `::1` |
-   | Fragmentation | routers and sender | sender only |
-
-   </details>
-
-67. **What is the output of this program? [ নিচের প্রোগ্রামের আউটপুট কী হবে? ] \#include <stdio.h>
-
-int main() \{
-
-    static int i = 5;
-
-    if (--i)
-
-        printf("%d ",** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*
-   i) ;
-
-        main();
-
-\}
-   (A) 4 3 2 1
-   (B) 1 2 3 4
-   (C) 4 4 4 4
-   (D) 0 0 0 0
-
-   answer: A — 4 3 2 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (A) 4 3 2 1.** `i` is `static`, so the same copy is shared by every recursive call of `main()`. Each call decreases it by 1 and prints it, until `--i` becomes 0 and the recursion stops.
-
-   This is the standard version of the question, with braces around the `if` body (the braces seem to have been lost when the paper was copied):
-
-   ```c
-   #include <stdio.h>
-   int main() {
-       static int i = 5;
-       if (--i) {
-           printf("%d ", i);
-           main();
-       }
-       return 0;
-   }
-   ```
-
-   A **static local variable** is created and initialised only once, when the program starts. It keeps its value between function calls. So the line `static int i = 5;` does **not** reset `i` on each call.
-
-   Step 1: call 1 — `--i` makes i = 4 (true), prints `4`, calls `main()`.
-   Step 2: call 2 — i = 3, prints `3`, calls `main()`.
-   Step 3: call 3 — i = 2, prints `2`.
-   Step 4: call 4 — i = 1, prints `1`.
-   Step 5: call 5 — `--i` makes i = 0 (false), so nothing is printed and the calls return one by one.
-
-   Output: `4 3 2 1`.
-
-   Note: without braces, `main();` would run on every call even after `i` reaches 0, so it would continue printing -1, -2, … until the stack overflows. That is not among the options, so the intended code is the one with braces.
-
-   **Why the other options are wrong**
-
-   - (B) 1 2 3 4 — the print happens *before* the recursive call, so values come out in decreasing order.
-   - (C) 4 4 4 4 — would happen only if `i` were a normal (auto) local, reset to 5 on every call — and then it would never stop.
-   - (D) 0 0 0 0 — this is the output when `printf` is placed *after* the recursive `main()` call.
-
-   **Remember for the exam**
-
-   - `static` local: initialised once, lives for the whole program, default value 0.
-   - `auto` local: new copy on each call, garbage if not initialised.
-   - Calling `main()` recursively is legal in C (not in C++).
-
-   </details>
-
-68. **Output: [ আউটপুট কী হবে ] \#include <stdio.h>
-
-int main() \{
-
-    int y = 0;
-
-    int x = (y !=** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*
-   0) ;
-
-    printf("%d",
-   x) ;
-
-    return 0;
-
-\}
-   (A) 0
-   (B) 1
-   (C) A bog negative Number
-   (D) Compiler Error
-
-   answer: A — 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (A) 0.** `y` is 0, so the condition `y != 0` is false. In C a false comparison gives the integer 0, so `x = 0` and `printf` prints `0`.
-
-   In C, a **relational operator** (`==`, `!=`, `<`, `>`, `<=`, `>=`) does not produce a separate Boolean type. It produces an `int`: **1 for true and 0 for false**. So it can be stored directly in an `int` variable.
-
-   ```c
-   int y = 0;
-   int x = (y != 0);   /* 0 != 0 is false -> 0 */
-   printf("%d", x);    /* prints 0 */
-   ```
-
-   If `y` had been any non-zero value, `x` would be exactly 1 (not the value of `y`).
-
-   **Why the other options are wrong**
-
-   - (B) 1 — that would be the result if `y` were non-zero (or if the operator were `==`).
-   - (C) a big negative number — relational operators only give 0 or 1.
-   - (D) compiler error — the code is valid C; storing a comparison result in an `int` is allowed.
-
-   **Remember for the exam**
-
-   - Relational and logical operators (`&&`, `||`, `!`) always give 0 or 1.
-   - Any non-zero value counts as true in a condition; only 0 is false.
-   - `!5` is 0, `!0` is 1, `!!7` is 1.
-   - `x = (y = 0)` is assignment (gives 0), not comparison — a classic trap.
-
-   </details>
-
-69. **Below relations are given, Employee (employee_id, name, salary, department) Leave (employee_id, date, reason, no_leaves) Holiday (Date, description)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*  
-   i. Retrieve the names and salaries of all employees who work in the 'Sales' department.  
-   ii. write query to show all employee's leave count.  
-   iii. Write query to show employees who are in 'HR' department and have taken at least 5 leaves.
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:**
-
-   ```sql
-   -- i. Names and salaries of employees in the Sales department
-   SELECT name, salary
-   FROM Employee
-   WHERE department = 'Sales';
-
-   -- ii. Leave count of every employee (employees with no leave show 0)
-   SELECT e.employee_id, e.name,
-          COALESCE(SUM(l.no_leaves), 0) AS total_leaves
-   FROM Employee e
-   LEFT JOIN Leave l ON e.employee_id = l.employee_id
-   GROUP BY e.employee_id, e.name;
-
-   -- iii. HR employees who have taken at least 5 leaves
-   SELECT e.employee_id, e.name
-   FROM Employee e
-   JOIN Leave l ON e.employee_id = l.employee_id
-   WHERE e.department = 'HR'
-   GROUP BY e.employee_id, e.name
-   HAVING SUM(l.no_leaves) >= 5;
-   ```
-
-   **How each query works**
-
-   - **(i)** A simple filter. `WHERE` keeps only rows whose `department` is `'Sales'`; `SELECT` picks the two columns. Text values go in single quotes.
-   - **(ii)** We need data from two tables, so we **join** them on the common column `employee_id`. A **LEFT JOIN** keeps every employee, even one with no row in `Leave`; for them `SUM` gives `NULL`, which `COALESCE(..., 0)` turns into 0. `GROUP BY` collapses all leave rows of one employee into a single result row. If "leave count" means the number of leave records rather than the `no_leaves` total, use `COUNT(l.employee_id)` instead of the `SUM`.
-   - **(iii)** `WHERE` first removes non-HR rows. Then `GROUP BY` makes one group per employee, and **HAVING** keeps only groups whose total is at least 5. An aggregate such as `SUM` cannot be used in `WHERE`, because `WHERE` runs before the groups exist.
-
-   The `Holiday` table is not needed for these three queries.
-
-   **Remember for the exam**
-
-   | Clause | Runs | Can use aggregates? |
-   |---|---|---|
-   | `FROM` / `JOIN` | 1st | — |
-   | `WHERE` | 2nd, on rows | no |
-   | `GROUP BY` | 3rd | — |
-   | `HAVING` | 4th, on groups | yes |
-   | `SELECT` | 5th | yes |
-   | `ORDER BY` | last | yes |
-
-   - `COUNT(*)` counts rows including NULLs; `COUNT(column)` skips NULLs.
-   - `INNER JOIN` = matching rows only; `LEFT JOIN` = all left rows plus matches.
-
-   </details>
-
-70. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) ১ গিগাবাইট  
-   (খ) ১০০ মেগাবাইট  
-   (গ) ১০০০ মেগাবাইট  
-   (ঘ) ১০০০০ মেগাবাইট
-
-   answer: ঘ — ১০০০০ মেগাবাইট  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) 10000 megabytes.** 10000 MB is about 9.77 GB, which is far larger than 1 GB, 100 MB or 1000 MB.
-
-   To compare sizes, convert everything to the same unit. In computing, 1 GB = 1024 MB.
-
-   | Option | In MB | In GB (approx.) |
-   |---|---|---|
-   | (ক) 1 GB | 1024 MB | 1 |
-   | (খ) 100 MB | 100 MB | 0.098 |
-   | (গ) 1000 MB | 1000 MB | 0.977 |
-   | (ঘ) 10000 MB | 10000 MB | **9.77** |
-
-   So the order is 100 MB < 1000 MB < 1 GB < 10000 MB.
-
-   **Why the other options are wrong**
-
-   - (ক) 1 GB — only 1024 MB.
-   - (খ) 100 MB — the smallest of all.
-   - (গ) 1000 MB — slightly *less* than 1 GB (1024 MB), a common trap.
-
-   **Remember for the exam**
-
-   - 1 KB = 1024 bytes, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.
-   - 1 GB = 1,048,576 KB = 1,073,741,824 bytes.
-   - Order: bit < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
-   - Disk makers use 1 GB = 1000 MB, so a "500 GB" disk shows about 465 GB in the operating system.
-
-   </details>
-
-71. **Explain the concepts of:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222-223]]*  
-   a. Reinforcement Learning (RL)  
-   b. Deep Learning (DL)  
-   c. Federated Learning (FL) Differentiate them in terms of learning method, data usage, and provide one real-world example for each.
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** Reinforcement Learning learns by trial and error from rewards, Deep Learning learns patterns from large data using neural networks with many layers, and Federated Learning trains one shared model across many devices while the data stays on those devices.
-
-   **a. Reinforcement Learning (RL).** An *agent* (the learner) acts in an *environment*. After each action it gets a *reward* (good) or a *penalty* (bad) and a new state. Over many tries it learns a *policy* — a rule for choosing actions — that gives the most total reward. No labelled answers are given; it learns from feedback.
-
-   ![Reinforcement learning loop: the agent takes an action on the environment and gets back a new state and a reward](images/ai-and-ml-reinforcement-learning-agent-environment.webp)
-   *Figure: Agent–environment loop in reinforcement learning. Source: GeeksforGeeks.*
-
-   **b. Deep Learning (DL).** A branch of machine learning that uses *artificial neural networks* with many hidden layers. Each layer learns more complex features by itself (edges → shapes → faces), so no one has to hand-design features. It needs a lot of data (usually labelled) and strong hardware such as GPUs.
-
-   **c. Federated Learning (FL).** Training is spread over many devices (phones, hospitals, banks). Each device trains the model on its own local data and sends only the *model updates* (weights) to a central server. The server averages them into a better global model and sends it back. The raw data never leaves the device, which protects privacy.
-
-   **Comparison**
-
-   | Point | RL | DL | FL |
-   |---|---|---|---|
-   | Learning method | trial and error with rewards | layered neural networks learn features from examples | many clients train locally, server combines updates |
-   | Data usage | no fixed dataset; data comes from interaction | large central dataset, mostly labelled | data stays distributed on devices, never pooled |
-   | Main goal | best sequence of decisions | accurate prediction or recognition | learning while keeping data private |
-   | Real-world example | AlphaGo, robot walking, self-driving decisions | face recognition, speech-to-text, ChatGPT-style models | next-word prediction in Google's Gboard keyboard |
-
-   **Remember for the exam**
-
-   - Three main ML types: supervised (labelled data), unsupervised (unlabelled, e.g. clustering), reinforcement (rewards).
-   - DL is a *model type*, while RL and FL describe *how* training happens — so they can be combined (deep RL, federated deep learning).
-   - Common FL algorithm: Federated Averaging (FedAvg).
-
-   </details>
-
-72. **Explain the following addressing modes in the 8086 microprocessors:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 225]]*  
-   a. Direct Addressing  
-   b. Immediate Addressing  
-   c. Register Addressing Differentiate among them with examples.
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** The three modes differ in *where the operand (the data) is*. In **immediate** addressing the data is inside the instruction itself, in **register** addressing it is in a CPU register, and in **direct** addressing the instruction gives the memory address where the data is stored.
-
-   An **addressing mode** is the way an instruction tells the processor where to find its operand. In the 8086, a memory address is formed from a segment register and an *offset* (effective address); for data, the default segment is DS.
-
-   **a. Direct addressing.** The 16-bit offset of the operand is written in the instruction. The CPU reads memory at DS:offset.
-
-   ```asm
-   MOV AX, [5000H]   ; AX <- word at DS:5000H
-   MOV [2000H], BL   ; byte at DS:2000H <- BL
-   ```
-
-   **b. Immediate addressing.** The data value itself is part of the instruction. No memory read for data is needed.
-
-   ```asm
-   MOV AX, 0103H     ; AX <- 0103H
-   MOV CL, 05H       ; CL <- 05H
-   ```
-
-   **c. Register addressing.** Both (or the only) operands are registers. This is the fastest, since everything is inside the CPU.
-
-   ```asm
-   MOV AX, BX        ; AX <- BX
-   ADD CX, DX        ; CX <- CX + DX
-   ```
-
-   **Differences**
-
-   | Point | Direct | Immediate | Register |
-   |---|---|---|---|
-   | Where operand is | memory, address given in instruction | inside the instruction | CPU register |
-   | Example | `MOV AX, [5000H]` | `MOV AX, 05H` | `MOV AX, BX` |
-   | Extra memory access for data | yes | no | no |
-   | Speed | slowest of the three | fast | fastest |
-   | Value can change at run time? | yes (memory contents) | no (fixed constant) | yes |
-   | Instruction length | longer (holds address) | longer (holds data) | shortest |
-
-   **Remember for the exam**
-
-   - An immediate value cannot be the destination (`MOV 05H, AX` is invalid).
-   - A segment register cannot be loaded with an immediate value directly; use `MOV AX, 2000H` then `MOV DS, AX`.
-   - Memory-to-memory `MOV` is not allowed in the 8086.
-   - Other 8086 modes: register indirect `[BX]`, based `[BX+disp]`, indexed `[SI+disp]`, based-indexed `[BX+SI]`, based-indexed with displacement `[BX+SI+disp]`.
-
-   </details>
-
-### Off-topic / Misplaced — Bangla Language & Literature (14)
-
-1. **'কপর্দকহীন' অর্থ-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-   ক. বোকা
-   খ. নিঃস্ব
-   গ. অসহায়
-   ঘ. মলিন
-
-   answer: খ — নিঃস্ব  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) নিঃস্ব.** 'কপর্দকহীন' means a person who does not have even a single *kaparda* (a cowrie shell once used as tiny money) — that is, someone completely penniless, 'নিঃস্ব'.
-
-   The word is built as কপর্দক + হীন. 'কপর্দক' means a cowrie shell (কড়ি), the smallest unit of money in old Bengal, so it also means "a very small amount of money". The suffix 'হীন' means "without". So the whole word means "without even a cowrie", i.e. having nothing at all. A similar word is 'কপর্দকশূন্য'.
-
-   **Why the other options are wrong**
-
-   - (ক) বোকা — means foolish; it is about intelligence, not wealth.
-   - (গ) অসহায় — means helpless, without support; a helpless person need not be penniless.
-   - (ঘ) মলিন — means dirty or faded/gloomy; it is about appearance or mood.
-
-   **Remember for the exam**
-
-   | Word | Meaning |
-   |---|---|
-   | কপর্দকহীন / কপর্দকশূন্য | penniless (নিঃস্ব) |
-   | কপর্দক | cowrie (কড়ি), a tiny sum |
-   | নিঃস্ব | having nothing |
-   | দীন / দরিদ্র | poor |
-   | অকিঞ্চন | very poor, owning nothing |
-   | হতদরিদ্র | extremely poor |
-
-   </details>
-
-2. **'কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না'-এটি কোন বাচ্যের উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
-   (a) ভাববাচ্য  
-   (b) কর্তৃবাচ্য  
-   (c) কর্মবাচ্য  
-   (d) কর্মকর্তৃবাচ্য
-
-   answer: b — কর্তৃবাচ্য  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) কর্তৃবাচ্য.** In 'কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না', the doer 'অপূর্ব' is the subject and the verb 'পারিল না' agrees with this doer, so the sentence is in the active voice (কর্তৃবাচ্য).
-
-   **বাচ্য** (voice) is the form of a sentence that shows whether the doer (কর্তা), the object (কর্ম) or the action itself (ভাব) is the main focus. In **কর্তৃবাচ্য** the doer is in the main position, usually in the nominative case (প্রথমা বিভক্তি, often with no case-ending), and the verb follows the doer. Here:
-
-   - কর্তা: অপূর্ব (no case-ending, in front)
-   - কর্ম: কথাটা
-   - ক্রিয়া: বিশ্বাস করিতে পারিল না — a finite verb in the past tense, matching the third-person doer
-
-   **Why the other options are wrong**
-
-   - (a) ভাববাচ্য — the action itself is the focus and the doer takes '-এর', '-কে' or 'দ্বারা'; e.g. 'অপূর্বের বিশ্বাস করা হইল না'.
-   - (c) কর্মবাচ্য — the object is the main part and the doer takes 'দ্বারা/কর্তৃক'; e.g. 'কথাটা অপূর্ব কর্তৃক বিশ্বাস করা সম্ভব হইল না'.
-   - (d) কর্মকর্তৃবাচ্য — the object acts as the doer, with no separate doer at all; e.g. 'বাঁশি বাজে', 'কলমটা লেখে ভালো'.
-
-   **Remember for the exam**
-
-   | Voice | Main focus | Example |
-   |---|---|---|
-   | কর্তৃবাচ্য | doer | রহিম বই পড়ে। |
-   | কর্মবাচ্য | object (doer + দ্বারা/কর্তৃক) | রহিম কর্তৃক বই পঠিত হয়। |
-   | ভাববাচ্য | the action itself | আমার যাওয়া হবে না। |
-   | কর্মকর্তৃবাচ্য | object acting as doer | বাঁশি বাজে। |
-
-   </details>
-
-3. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
-   (a) বুদ্ধদেব বসু  
-   (b) বিভূতিভূষণ  
-   (c) জীবনানন্দ দাশ  
-   (d) জসিমউদ্দীন
-
-   answer: c — জীবনানন্দ দাশ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) জীবনানন্দ দাশ (Jibanananda Das).** His poems are quiet, lonely and full of the nature of rural Bengal, so he is known as the poet of solitude.
-
-   Jibanananda Das (1899–1954) was born in Barishal. His poems show a lonely mind watching fields, rivers, birds and the dark night. The poet-critic Buddhadeva Bose called him "নির্জনতম কবি" (the most solitary poet). Exams usually write this as "নির্জনতার কবি". Annadashankar Ray called him "শুদ্ধতম কবি" (the purest poet).
-
-   **Why the other options are wrong**
-
-   - (a) বুদ্ধদেব বসু (Buddhadeva Bose) gave Jibanananda this title. He is not the one known by it.
-   - (b) বিভূতিভূষণ বন্দ্যোপাধ্যায় is a novelist ("পথের পাঁচালী"), not a poet of solitude.
-   - (d) জসীমউদ্‌দীন is called "পল্লীকবি" (the rural poet).
-
-   **Remember for the exam**
-
-   | Title | Poet |
-   |---|---|
-   | নির্জনতার / নির্জনতম কবি, রূপসী বাংলার কবি, শুদ্ধতম কবি | জীবনানন্দ দাশ |
-   | বিদ্রোহী কবি | কাজী নজরুল ইসলাম |
-   | পল্লীকবি | জসীমউদ্‌দীন |
-
-   - Jibanananda's books: "ঝরা পালক" (1927, first book), "ধূসর পাণ্ডুলিপি" (1936), "বনলতা সেন" (1942), "মহাপৃথিবী" (1944), "সাতটি তারার তিমির" (1948), "রূপসী বাংলা" (1957, published after his death).
-
-   </details>
-
-4. **নিচের কোনটি শুদ্ধ বাক্য?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
-   (a) ইহার আবশ্যকতা নাই  
-   (b) ইহা প্রমাণ হইয়াছে  
-   (c) আমি সন্তোষ হইলাম  
-   (d) তুমি নির্দোষীন
-
-   answer: a — ইহার আবশ্যকতা নাই  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) ইহার আবশ্যকতা নাই.** Here the noun "আবশ্যকতা" (need) is used correctly after "ইহার", so the sentence is correct.
-
-   "আবশ্যক" is an adjective (necessary) and "আবশ্যকতা" is a noun (necessity). After a possessive like "ইহার" (of this), we need a noun. So "ইহার আবশ্যকতা নাই" is correct, while "ইহার আবশ্যক নাই" is a common wrong form. The other three options make the same kind of mistake: they put a noun where an adjective is needed, or they add a wrong suffix.
-
-   **Why the other options are wrong**
-
-   - (b) "প্রমাণ" is a noun. We need the adjective: "ইহা প্রমাণিত হইয়াছে".
-   - (c) "সন্তোষ" is a noun. We need the adjective: "আমি সন্তুষ্ট হইলাম".
-   - (d) "নির্দোষ" is already an adjective, so adding "-ী" is wrong. Correct: "তুমি নির্দোষ".
-
-   **Remember for the exam**
-
-   | Wrong | Correct |
-   |---|---|
-   | ইহার আবশ্যক নাই | ইহার আবশ্যকতা নাই |
-   | ইহা প্রমাণ হইয়াছে | ইহা প্রমাণিত হইয়াছে |
-   | আমি সন্তোষ হইলাম | আমি সন্তুষ্ট হইলাম |
-   | নির্দোষী / নির্দোষীন | নির্দোষ |
-   | দারিদ্রতা | দারিদ্র্য বা দরিদ্রতা |
-
-   - Rule of thumb: noun after a possessive word; adjective before "হওয়া" (to be/become).
-
-   </details>
-
-5. **‘কালের কলস’ কাব্যগ্রন্থটির রচয়িতা কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   ক) আল মাহমুদ  
-   খ) শামসুর রহমান  
-   গ) শহীদ কাদরী  
-   ঘ) রফিক আজাদ
-
-   answer: ক — আল মাহমুদ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) আল মাহমুদ (Al Mahmud).** "কালের কলস" (1966) is a book of poems by Al Mahmud.
-
-   Al Mahmud (1936–2019) was a leading modern poet of Bangladesh, born in Brahmanbaria. His early books "লোক লোকান্তর", "কালের কলস" and "সোনালী কাবিন" made him famous. He won the Bangla Academy Award in 1968. "সোনালী কাবিন" is his best-known book.
-
-   **Why the other options are wrong**
-
-   - (খ) শামসুর রাহমান wrote "প্রথম গান, দ্বিতীয় মৃত্যুর আগে", "বন্দী শিবির থেকে".
-   - (গ) শহীদ কাদরী wrote "উত্তরাধিকার", "তোমাকে অভিবাদন প্রিয়তমা".
-   - (ঘ) রফিক আজাদ wrote "অসম্ভবের পায়ে", "চুনিয়া আমার আর্কেডিয়া".
-
-   **Remember for the exam**
-
-   - Al Mahmud's poetry books: "লোক লোকান্তর" (1963), "কালের কলস" (1966), "সোনালী কাবিন" (1973).
-   - His novel "উপমহাদেশ" and story "পানকৌড়ির রক্ত" are also asked.
-
-   </details>
-
-6. **বাংলা গদ্যে প্রথম যতিচিহ্ন ব্যবহার করেন কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   ক) প্রমথ চৌধুরী  
-   খ) রামমোহন রায়  
-   গ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
-   ঘ) রামায়ণ
-
-   answer: গ — ঈশ্বরচন্দ্র বিদ্যাসাগর  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর (Ishwar Chandra Vidyasagar).** He was the first to use punctuation marks (যতিচিহ্ন) properly and regularly in Bangla prose.
-
-   Before Vidyasagar, Bangla prose had long sentences with almost no breaks, so it was hard to read. Following English writing, he used the comma, semicolon, question mark, exclamation mark and other marks in his books. His "বেতাল পঞ্চবিংশতি" (1847) is the first well-known book where this use is clear. Because he gave Bangla prose rhythm and order, he is called the father of Bangla prose ("বাংলা গদ্যের জনক").
-
-   **Why the other options are wrong**
-
-   - (ক) প্রমথ চৌধুরী brought the spoken style (চলিত রীতি) into literature through the magazine "সবুজপত্র" (1914).
-   - (খ) রাজা রামমোহন রায় wrote early prose like "বেদান্ত গ্রন্থ", but without proper punctuation.
-   - (ঘ) "রামায়ণ" is an epic, not a person.
-
-   **Remember for the exam**
-
-   | Fact | Answer |
-   |---|---|
-   | First to use punctuation in Bangla prose | ঈশ্বরচন্দ্র বিদ্যাসাগর |
-   | বাংলা গদ্যের জনক | ঈশ্বরচন্দ্র বিদ্যাসাগর |
-   | চলিত রীতির প্রবর্তক | প্রমথ চৌধুরী |
-   | First Bangla novel, "আলালের ঘরের দুলাল" (1858) | প্যারীচাঁদ মিত্র |
-
-   </details>
-
-7. **"ইতর-বিশেষ" বলতে বুঝায়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. দুর্বৃত্ত  
-   খ. অপদার্থ  
-   গ. চালাকি  
-   ঘ. পার্থক্য
-
-   answer: ঘ — পার্থক্য  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) পার্থক্য (difference).** The idiom (বাগধারা) "ইতর-বিশেষ" means a difference or distinction between things or people.
-
-   A বাগধারা is a fixed phrase whose meaning is different from its word-by-word meaning. In "ইতর-বিশেষ", the word "ইতর" does not mean a bad person here. The whole phrase means variation or difference, also called "ভেদাভেদ". Example: "ধনী-গরিবে কোনো ইতর-বিশেষ করা উচিত নয়" (we should not treat rich and poor differently).
-
-   **Why the other options are wrong**
-
-   - (ক) দুর্বৃত্ত (a wicked person) uses only the literal sense of "ইতর".
-   - (খ) অপদার্থ (a useless person) is the meaning of "অকালকুষ্মাণ্ড", not this idiom.
-   - (গ) চালাকি (cleverness, a trick) has nothing to do with difference.
-
-   **Remember for the exam**
-
-   | বাগধারা | Meaning |
-   |---|---|
-   | ইতর-বিশেষ | পার্থক্য / ভেদাভেদ |
-   | তামার বিষ | অর্থের কুপ্রভাব |
-   | অকালকুষ্মাণ্ড | অপদার্থ |
-   | ঝাঁকের কৈ | একই দলের লোক |
-
-   </details>
-
-8. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. বিষমীভবন  
-   খ. সমীভবন  
-   গ. ব্যঞ্জন বিকৃতি  
-   ঘ. ব্যঞ্জন দ্বিত্ব
-
-   answer: ঘ — ব্যঞ্জন দ্বিত্ব  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) ব্যঞ্জন দ্বিত্ব (consonant doubling).** In "বড় > বড্ড", the consonant sound is doubled to add stress, so it is ব্যঞ্জনদ্বিত্ব.
-
-   ধ্বনি পরিবর্তন (sound change) means a word changes its sounds over time or in speech. In ব্যঞ্জনদ্বিত্ব, a single consonant becomes a double consonant, usually to give emphasis. "বড়" (big) becomes "বড্ড" (too much, very) with a doubled ড sound. The textbook examples work the same way: "পাকা > পাক্কা", "সকাল > সক্কাল".
-
-   **Why the other options are wrong**
-
-   - (ক) বিষমীভবন: two same sounds become different, e.g. "শরীর > শরীল", "লাল > নাল".
-   - (খ) সমীভবন: two different sounds become the same, e.g. "জন্ম > জন্ন", "কর্ম > কম্ম", "গল্প > গপ্প". Here the word "বড়" has only one consonant to change, so nothing is "made equal".
-   - (গ) ব্যঞ্জন বিকৃতি: a consonant changes into a different one, e.g. "কবাট > কপাট", "ধোবা > ধোপা".
-
-   **Remember for the exam**
-
-   | Change | Example |
-   |---|---|
-   | ব্যঞ্জনদ্বিত্ব | পাকা > পাক্কা, সকাল > সক্কাল, বড় > বড্ড |
-   | সমীভবন | কর্ম > কম্ম, গল্প > গপ্প |
-   | বিষমীভবন | শরীর > শরীল |
-   | ব্যঞ্জন বিকৃতি | কবাট > কপাট |
-   | ব্যঞ্জনচ্যুতি | বউদিদি > বউদি |
-
-   </details>
-
-9. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. দুর্জয়  
-   খ. দুর্জন  
-   গ. দুস্তর  
-   ঘ. দুর্লভ
-
-   answer: গ — দুস্তর  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) দুস্তর.** "দুস্তর" means something that is very hard to cross or get over, like a wide river or a big difficulty.
-
-   This is an এক কথায় প্রকাশ (one-word substitute) question. The prefix "দুঃ" (দুস্‌/দুর্‌) means "hard" or "bad", and "তর" comes from "to cross". So "দুস্তর" = hard to cross. Example: "দুস্তর পারাবার" (an ocean that is hard to cross).
-
-   **Why the other options are wrong**
-
-   - (ক) দুর্জয় = hard to defeat or win over.
-   - (খ) দুর্জন = a wicked person.
-   - (ঘ) দুর্লভ = hard to get, rare.
-
-   **Remember for the exam**
-
-   | Meaning | One word |
-   |---|---|
-   | যা সহজে উত্তীর্ণ / পার হওয়া যায় না | দুস্তর |
-   | যা সহজে জয় করা যায় না | দুর্জয় |
-   | যা সহজে পাওয়া যায় না | দুর্লভ |
-   | যা সহজে দমন করা যায় না | দুর্দমনীয় / অদম্য |
-   | যা অতিক্রম করা যায় না | অনতিক্রম্য |
-
-   </details>
-
-10. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. মুহম্মদ শহীদুল্লাহ  
-   খ. মুহম্মদ এনামুল হক  
-   গ. মুহম্মদ মনসুর উদ্দীন  
-   ঘ. মুহম্মদ আবদুল হাই
-
-   answer: ক — মুহম্মদ শহীদুল্লাহ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) মুহম্মদ শহীদুল্লাহ (Dr. Muhammad Shahidullah).** He was the chief editor of Bangla Academy's dictionary of regional (আঞ্চলিক) Bangla, first published in 1965.
-
-   A regional dictionary collects words used in different districts, with their meanings. Bangla Academy started this work in the early 1960s and Dr. Muhammad Shahidullah led it. The first volume came out from 1965, under the title "পূর্ব পাকিস্তানী আঞ্চলিক ভাষার অভিধান". It is now known as "বাংলাদেশের আঞ্চলিক ভাষার অভিধান" and is called the first regional dictionary of Bangla.
-
-   **Why the other options are wrong**
-
-   - (খ) মুহম্মদ এনামুল হক edited Bangla Academy's "ব্যবহারিক বাংলা অভিধান".
-   - (গ) মুহম্মদ মনসুর উদ্‌দীন is known for collecting folk songs in "হারামণি".
-   - (ঘ) মুহম্মদ আবদুল হাই is a linguist known for "ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব".
-
-   **Remember for the exam**
-
-   | Work | Person |
-   |---|---|
-   | বাংলাদেশের আঞ্চলিক ভাষার অভিধান (1965) | ড. মুহম্মদ শহীদুল্লাহ |
-   | ব্যবহারিক বাংলা অভিধান | মুহম্মদ এনামুল হক (chief editor) |
-   | হারামণি (লোকগীতি সংকলন) | মুহম্মদ মনসুর উদ্‌দীন |
-   | Shahidullah's famous linguistic book | "বাঙ্গালা ভাষার ইতিবৃত্ত" |
-
-   </details>
-
-11. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. গভীর আঘাত  
-   খ. ধাতব পদার্থের আঘাত  
-   গ. পুরানা ক্ষত  
-   ঘ. অর্থের কুপ্রভাব
-
-   answer: ঘ — অর্থের কুপ্রভাব  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) অর্থের কুপ্রভাব (the bad influence of money).** The idiom "তামার বিষ" means the harm money does to a person's mind and morals.
-
-   In old times coins were made of copper (তামা), so "তামা" stands for money. "বিষ" means poison. Together the idiom means that money can poison a person: someone who gets rich suddenly may become proud and lose good sense. Example: "হঠাৎ বড়লোক হয়ে তার মধ্যে তামার বিষ ঢুকেছে."
-
-   **Why the other options are wrong**
-
-   - (ক) গভীর আঘাত (a deep wound) is a different idea, not about money.
-   - (খ) ধাতব পদার্থের আঘাত (a hit by metal) takes the words literally; idioms are not literal.
-   - (গ) পুরানা ক্ষত (an old wound) has nothing to do with money.
-
-   **Remember for the exam**
-
-   | বাগধারা | Meaning |
-   |---|---|
-   | তামার বিষ | অর্থের কুপ্রভাব |
-   | কাঁচা পয়সা | নগদ উপার্জন |
-   | টাকার কুমির | অত্যন্ত ধনী |
-   | অর্ধচন্দ্র | গলাধাক্কা |
-
-   </details>
-
-12. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
-   (a) হাইফেন  
-   (b) সেমিকোলন  
-   (c) ড্যাশ  
-   (d) কমা
-
-   answer: b — সেমিকোলন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) সেমিকোলন (semicolon, ;).** When several independent sentences are joined into one sentence without a joining word, a semicolon sits between them.
-
-   An independent sentence (স্বাধীন বাক্য) can stand alone and make full sense. If two or more such sentences are closely linked in meaning and we write them as one sentence, we separate them with a semicolon. The semicolon asks for a longer pause than a comma but a shorter one than a full stop (দাঁড়ি). Example: "সংসারের সকলেই তাকে ভালোবাসে; সেও সকলকে ভালোবাসে."
-
-   **Why the other options are wrong**
-
-   - (a) হাইফেন (-) joins words, e.g. in compound words "মা-বাবা". It does not join sentences.
-   - (c) ড্যাশ (—) adds an explanation or a sudden break inside a sentence.
-   - (d) কমা (,) separates words or short clauses inside one sentence; it gives the shortest pause.
-
-   **Remember for the exam**
-
-   | Mark | Pause (traditional) | Main use |
-   |---|---|---|
-   | কমা (,) | time to say "one" | words, short clauses |
-   | সেমিকোলন (;) | twice a comma | independent sentences in one sentence |
-   | দাঁড়ি (।) | one second | end of a sentence |
-   | কোলন (:) | one second | before a list or example |
-   | হাইফেন (-) | no pause | joining words |
-
-   </details>
-
-13. **কোনটি অস্তিবাচক বাক্য?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
-   (a) সে কিছুতেই সন্তুষ্ট নয়  
-   (b) দুবারের বেশী ফোন করিনি  
-   (c) আমি অন্য কোথাও যাব না  
-   (d) আপনি আমায় অবিশ্বাস করেছেন
-
-   answer: d — আপনি আমায় অবিশ্বাস করেছেন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) আপনি আমায় অবিশ্বাস করেছেন.** It has no negative word like "না", "নি" or "নয়", so its form is affirmative (অস্তিবাচক), even though its meaning is unpleasant.
-
-   An অস্তিবাচক বাক্য (affirmative sentence) states that something is or happened. A নেতিবাচক বাক্য (negative sentence) uses a negative word such as "না", "নি", "নয়", "নেই". The test is the grammar form, not the feeling. "অবিশ্বাস" has the negative prefix "অ-" inside the word, but the sentence itself has no negative word, so it is affirmative. Its negative form would be "আপনি আমায় বিশ্বাস করেননি".
-
-   **Why the other options are wrong**
-
-   - (a) "সে কিছুতেই সন্তুষ্ট নয়" has "নয়", so it is negative.
-   - (b) "দুবারের বেশী ফোন করিনি" has "নি", so it is negative.
-   - (c) "আমি অন্য কোথাও যাব না" has "না", so it is negative.
-
-   **Remember for the exam**
-
-   | Affirmative | Negative |
-   |---|---|
-   | আপনি আমায় অবিশ্বাস করেছেন | আপনি আমায় বিশ্বাস করেননি |
-   | সে অসুস্থ | সে সুস্থ নয় |
-   | তুমি মিথ্যা বলেছ | তুমি সত্য বলোনি |
-
-   - A word with a negative prefix (অ-, নি-, বি-) does not make the sentence negative.
-
-   </details>
-
-14. **সাদাটে হলুদ বর্ণকে কী বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
-   (a) হলদেটে  
-   (b) ফিকে  
-   (c) পাণ্ডুর  
-   (d) বাসন্তি
-
-   answer: c — পাণ্ডুর  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) পাণ্ডুর.** "পাণ্ডুর" means a pale, whitish-yellow colour.
-
-   This is an এক কথায় প্রকাশ (one-word substitute). Dictionaries define "পাণ্ডুর" as "শুক্লপীতবর্ণবিশিষ্ট" (white mixed with yellow) or "ফ্যাকাশে" (pale). It is often used for a sick face, e.g. "রোগে মুখ পাণ্ডুর হয়ে গেছে". The related word "পাণ্ডু" also means pale and is used for jaundice ("পাণ্ডু রোগ").
-
-   **Why the other options are wrong**
-
-   - (a) হলদেটে means yellowish, not specifically white-yellow.
-   - (b) ফিকে means faded or light in colour, for any colour.
-   - (d) বাসন্তী is a bright yellow, the colour of spring, not a pale white-yellow.
-
-   **Remember for the exam**
-
-   | Colour | One word |
-   |---|---|
-   | সাদাটে হলুদ / ফ্যাকাশে | পাণ্ডুর |
-   | ঈষৎ লাল | আরক্ত / রক্তিম |
-   | ঈষৎ হাস্য | স্মিত |
-   | ঈষৎ উষ্ণ | কবোষ্ণ / ঈষদুষ্ণ |
-
-   </details>
-
-### Off-topic / Misplaced — General Knowledge & Current Affairs (12)
+## Geography & Environment (35)
 
 1. **** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
-   (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
-   (02)  
-   (খ) দুটি মহাদেশের অংশ এমন একটি দেশের নাম লিখুন।  
-   (গ) IRRI এর পূর্ণরূপ লিখুন।  
-   (03)
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: (ক) the United States, (খ) Turkey (Türkiye), (গ) International Rice Research Institute.** This is a short written-style question with three parts and no options.
-
-   - **(ক) Hawaii:** The Hawaiian Islands are a state of the United States of America. Hawaii joined on 21 August 1959 as the 50th (last) US state. Its capital is Honolulu, on the island of Oʻahu.
-   - **(খ) A country in two continents:** Turkey is the classic example. Most of it (Anatolia) is in West Asia, and a small part (East Thrace, with half of Istanbul) is in Southeast Europe. Other correct answers: Russia and Kazakhstan (Europe and Asia), Egypt (Africa and Asia, through the Sinai Peninsula).
-   - **(গ) IRRI:** International Rice Research Institute. It was founded in 1960 and its headquarters is in Los Baños, Philippines. It develops better rice varieties for poor rice-growing countries, including Bangladesh.
-
-   **Remember for the exam**
-
-   | Fact | Answer |
-   |---|---|
-   | 50th US state | Hawaii (1959) |
-   | 49th US state | Alaska (1959) |
-   | Turkey's capital | Ankara |
-   | City in two continents | Istanbul |
-   | IRRI headquarters | Los Baños, Philippines |
-   | BRRI (Bangladesh Rice Research Institute) | Gazipur |
-
-   </details>
-
-2. **** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
    (02)  
    (খ) পরিবেশ রক্ষায় কোন ধরনের উৎস হতে বিদ্যুৎ উৎপাদনের মনোযোগ দেয়া আবশ্যক বলে আপনি মনে করেন।  
@@ -13618,6243 +15391,35 @@ int main() \{
 
    </details>
 
-3. **In 1997, UNESCO declared the “Sundarban” as the?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) 798th World Heritage Site  
-   (b) 997th World Heritage Site  
-   (c) 879th World Heritage Site  
-   (d) 789th World Heritage Site
+2. **Which of the following ecosystem covers the largest area of the earth’s surface?[ পৃথিবীর সর্বাধিক এলাকা আচ্ছাদিত ইকোসিস্টেম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+   (a) Desert Ecosystem  
+   (b) Grassland Ecosystem  
+   (c) Mountain Ecosystem  
+   (d) Marine Ecosystem
 
-   answer: a — 798th World Heritage Site  
+   answer: d — Marine Ecosystem  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) 798th World Heritage Site.** UNESCO lists the Sundarbans of Bangladesh under the reference number 798, inscribed in 1997, so exams call it the 798th World Heritage Site.
+   **Correct answer: (d) Marine Ecosystem.** Oceans and seas cover about 71% of the earth's surface, so the marine ecosystem is the largest ecosystem on earth.
 
-   A World Heritage Site is a place UNESCO (the UN body for education, science and culture) protects because it has great value for all humanity. The Sundarbans is the largest mangrove forest in the world, shared by Bangladesh and India. It is home to the Royal Bengal tiger. UNESCO added the Bangladesh part in December 1997 as a natural site. The number 798 is its ID on UNESCO's list; the exam's "798th" wording comes from this number.
+   An *ecosystem* is a community of living things together with their non-living surroundings (water, soil, air, sunlight). The *marine ecosystem* includes the oceans, seas, coral reefs, estuaries and salt marshes. It covers more than seven-tenths of the planet's surface and holds over 97% of all the water on earth. It also produces a large share of the world's oxygen through tiny plants called *phytoplankton*.
 
    **Why the other options are wrong**
+   - **(a) Desert Ecosystem:** deserts cover about one-third of the *land*, which is far less than the oceans.
+   - **(b) Grassland Ecosystem:** grasslands cover roughly a quarter to a third of the land surface only.
+   - **(c) Mountain Ecosystem:** mountains cover only about a quarter of the land area.
 
-   - (b) 997 is just the last three digits of 1997, a trap.
-   - (c) 879 and (d) 789 are 798 with the digits swapped.
-
-   **Remember for the exam**
-
-   | Site in Bangladesh | Type | Year |
-   |---|---|---|
-   | Historic Mosque City of Bagerhat | Cultural | 1985 |
-   | Ruins of the Buddhist Vihara at Paharpur | Cultural | 1985 |
-   | The Sundarbans | Natural | 1997 |
-
-   - The Indian part, Sundarbans National Park, was listed separately in 1987.
-   - The Sundarbans was also named a Ramsar site (protected wetland) in 1992.
-
-   </details>
-
-4. **Who is the founder of SpaceX?[ SpaceX-এর প্রতিষ্ঠাতা কে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
-   (a) Elon Musk  
-   (b) Eric Yuan  
-   (c) Ray Tomlinson  
-   (d) Larry Page
-
-   answer: a — Elon Musk  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Elon Musk.** Elon Musk founded SpaceX (Space Exploration Technologies Corp.) in 2002.
-
-   SpaceX is a private American company that builds rockets and spacecraft. Musk started it on 14 March 2002 with the goal of making space travel cheaper and, one day, sending people to Mars. It made reusable rockets (the Falcon 9 booster lands back on Earth) common. It also runs Starlink, a satellite internet service, and its headquarters is now at Starbase, Texas.
-
-   **Why the other options are wrong**
-
-   - (b) Eric Yuan founded Zoom (video meetings).
-   - (c) Ray Tomlinson invented email and the use of the @ sign in addresses (1971).
-   - (d) Larry Page co-founded Google with Sergey Brin.
-
-   **Remember for the exam**
-
-   | Company / invention | Founder |
-   |---|---|
-   | SpaceX, Tesla (early leader), Starlink | Elon Musk |
-   | Zoom | Eric Yuan |
-   | Google | Larry Page and Sergey Brin |
-   | Amazon, Blue Origin | Jeff Bezos |
-   | Email | Ray Tomlinson |
-   | Facebook | Mark Zuckerberg |
-
-   </details>
-
-5. **What is the name of the data center that EU unveils to probe crimes in Ukraine?[ ইউক্রেনে অপরাধ তদন্তের জন্য কোন ডেটা সেন্টার ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
-   (a) Tulip  
-   (b) Metro  
-   (c) Game Changer  
-   (d) None of these
-
-   answer: d — None of these  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) None of these.** The EU's data centre for evidence of crimes in Ukraine is called the **Core International Crimes Evidence Database (CICED)**. None of the printed names is its real name.
-
-   In February 2023, Eurojust, the EU agency for judicial cooperation, opened CICED in The Hague. It is a secure database. Prosecutors from EU countries and partner countries upload evidence of genocide, crimes against humanity and war crimes in Ukraine: photos, videos, audio, and satellite and drone images. Eurojust then analyses it and links cases between countries. It does not collect evidence on its own.
-
-   **Why the other options are wrong**
-
-   - (a) Tulip is not the name of this database; no news report or Eurojust page uses it.
-   - (b) Metro has no link to this database.
-   - (c) "Game changer" is how the news described the centre at its launch ("a game-changing data centre"). It is a description, not its name. This is the trap in the question.
-
-   **Remember for the exam**
-
-   | Fact | Answer |
-   |---|---|
-   | Name of the database | CICED (Core International Crimes Evidence Database) |
-   | Run by | Eurojust (EU judicial cooperation agency) |
-   | Launched | February 2023 |
-   | Located in | The Hague, Netherlands |
-   | Related centre for the crime of aggression | ICPA (July 2023) |
-   | Court that issued a warrant for Putin (March 2023) | International Criminal Court (ICC) |
-
-   </details>
-
-6. **বেথেলহাম কোথায় অবস্থিত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) তেহরান  
-   খ) থাইল্যান্ড  
-   গ) ফিলিস্তিন  
-   ঘ) জর্দান
-
-   answer: গ — ফিলিস্তিন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Palestine.** Bethlehem is a city in the West Bank, in the State of Palestine, about 10 km south of Jerusalem.
-
-   Bethlehem is famous as the birthplace of Jesus Christ. The Church of the Nativity stands where his birth is believed to have happened, and it is a UNESCO World Heritage Site. Every Christmas, many Christian pilgrims visit the city. It is also called the birthplace of King David.
-
-   **Why the other options are wrong**
-
-   - (ক) Tehran is the capital of Iran, not a country, and Bethlehem is not there.
-   - (খ) Thailand is in Southeast Asia, far from the Holy Land.
-   - (ঘ) Jordan is a neighbour on the east of the West Bank, but Bethlehem is not inside Jordan.
-
-   **Remember for the exam**
-
-   | Holy place | Location | Linked to |
-   |---|---|---|
-   | Bethlehem | West Bank, Palestine | Birth of Jesus |
-   | Jerusalem | Holy for Jews, Christians and Muslims | Al-Aqsa Mosque, Western Wall |
-   | Nazareth | Israel | Jesus grew up here |
-   | Vatican City | Inside Rome, Italy | Centre of the Catholic Church |
-   | Palestine's administrative centre | Ramallah | — |
-
-   </details>
-
-7. **William Shakespeare was born in ....** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
-   a. 1546  
-   b. 1564  
-   c. 1616  
-   d. 1761
-
-   answer: b — 1564  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 1564.** William Shakespeare was born in 1564 at Stratford-upon-Avon, England.
-
-   His exact birth date is not recorded. Church records show he was baptised on 26 April 1564, and his birthday is traditionally kept on 23 April. He died on 23 April 1616. Shakespeare is the most famous playwright in English. He wrote about 39 plays and 154 sonnets.
-
-   **Why the other options are wrong**
-
-   - (a) 1546 swaps the digits of 1564, a trap.
-   - (c) 1616 is the year he died, not the year he was born.
-   - (d) 1761 is far too late; he lived in the age of Queen Elizabeth I.
-
-   **Remember for the exam**
-
-   | Fact | Answer |
-   |---|---|
-   | Born / died | 1564 / 1616 |
-   | Birthplace | Stratford-upon-Avon |
-   | Nickname | The Bard of Avon |
-   | Famous tragedies | Hamlet, Macbeth, Othello, King Lear |
-   | Famous comedies | A Midsummer Night's Dream, The Merchant of Venice |
-   | Love tragedy | Romeo and Juliet |
-
-   </details>
-
-8. **Which one of the following is true? [ নিচের কোনটি সত্য? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) Bangladesh is a lower middle-income country  
-   (b) Bangladesh is a upper middle-income country  
-   (c) Bangladesh is a low-income country  
-   (d) Bangladesh is a high-income country
-
-   answer: a — Bangladesh is a lower middle-income country  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Bangladesh is a lower middle-income country.** The World Bank moved Bangladesh up from low income to lower-middle income on 1 July 2015, and it was still in that group at the exam date (February 2024).
-
-   The World Bank puts every country into one of four income groups each year. The grouping uses GNI per capita (gross national income per person, Atlas method). In the FY2024 list (based on 2022 data), lower-middle income meant roughly USD 1,100 to 4,500 per person per year. Bangladesh's GNI per capita was well inside this band. Bangladesh is still lower-middle income in the later lists too.
-
-   **Why the other options are wrong**
-
-   - (b) Upper middle-income needs a much higher income (above roughly USD 4,500); Bangladesh has not reached it.
-   - (c) Low income was Bangladesh's group only until 2015.
-   - (d) High income is for rich countries such as Singapore and Japan.
-
-   **Remember for the exam**
-
-   | Event | Year |
-   |---|---|
-   | World Bank: low → lower-middle income | 2015 |
-   | UN: met all three LDC graduation criteria (first time) | 2018 |
-   | UN: recommended for LDC graduation | 2021 |
-   | Planned LDC graduation date | 24 November 2026 |
-
-   - Do not mix up the two lists: "lower-middle income" is the World Bank's grouping; "Least Developed Country (LDC)" is the United Nations' grouping.
-
-   </details>
-
-9. **The Mona Lisa portrait was painted by Leonardo da Vinci in the— [ লিওনার্দো দা ভিঞ্চি মোনালিসা প্রতিকৃতিটি কোন শতাব্দীতে এঁকেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) 15th century  
-   (b) 14th century  
-   (c) 16th century  
-   (d) 17th century
-
-   answer: c — 16th century  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 16th century.** Leonardo da Vinci painted the Mona Lisa from about 1503 to 1506, and may have kept working on it until about 1517. Those years are all in the 16th century.
-
-   A century is a block of 100 years. The 16th century is the years 1501 to 1600 (in everyday use, the 1500s). Since 1503 falls in the 1500s, the painting belongs to the 16th century. This is the High Renaissance period in Italy. The painting is a portrait of Lisa Gherardini and has been kept at the Louvre Museum in Paris since 1797.
-
-   **Why the other options are wrong**
-
-   - (a) The 15th century means the 1400s. Leonardo was born in 1452, but he painted the Mona Lisa after 1500.
-   - (b) The 14th century (the 1300s) is before Leonardo was born.
-   - (d) The 17th century (the 1600s) is after Leonardo died in 1519.
-
-   **Remember for the exam**
-
-   | Fact | Answer |
-   |---|---|
-   | Painter | Leonardo da Vinci (1452–1519) |
-   | Painted | about 1503–1506 (possibly to 1517) |
-   | Kept in | Louvre Museum, Paris |
-   | Leonardo's other famous work | The Last Supper (Milan) |
-   | Trick to find a century | Take the first two digits and add 1: 1503 → 15 + 1 = 16th |
-
-   </details>
-
-10. **Who wrote the book 'Politics'? [ 'Politics' বইটি কে লিখেছেন? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) Aristotle  
-   (b) Socrates  
-   (c) Plato  
-   (d) Pythagoras
-
-   answer: a — Aristotle  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Aristotle.** "Politics" is a book of political philosophy written by the Greek philosopher Aristotle in the 4th century BC.
-
-   The title comes from the Greek word *polis*, meaning city-state. In the book Aristotle studies different kinds of government, what makes a state stable or unstable, and how citizens should be educated. He says that "man is by nature a political animal". For this book he is called the father of political science.
-
-   **Why the other options are wrong**
-
-   - (b) Socrates wrote no books at all; we know his ideas through his student Plato.
-   - (c) Plato wrote "The Republic" and "The Laws". Aristotle criticises "The Republic" in his "Politics".
-   - (d) Pythagoras was a philosopher and mathematician; he did not write "Politics".
-
-   **Remember for the exam**
-
-   | Thinker | Famous work / fact |
-   |---|---|
-   | Aristotle | Politics, Nicomachean Ethics; father of political science |
-   | Plato | The Republic; founded the Academy |
-   | Socrates | Teacher of Plato; wrote nothing |
-   | Machiavelli | The Prince |
-   | Kautilya (Chanakya) | Arthashastra |
-   | Chain | Socrates → Plato → Aristotle → Alexander the Great (Aristotle's student) |
-
-   </details>
-
-11. **Pythagoras was a Greek— [ পিথাগোরাস ছিলেন একজন গ্রিক— ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) Philosopher  
-   (b) Mathematician  
-   (c) Accountant  
-   (d) a & b
-
-   answer: d — a & b  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) a & b.** Pythagoras was both a philosopher and a mathematician.
-
-   Pythagoras (about 570–495 BC) was born on the Greek island of Samos. Around 530 BC he set up a school and community in Croton, in southern Italy, whose followers were called Pythagoreans. The school mixed philosophy, religion and mathematics; he believed numbers were the basis of everything. He is best known for the Pythagorean theorem, though historians note the idea was known earlier in Babylon and India.
-
-   **Why the other options are wrong**
-
-   - (a) and (b) are each only half the answer, because he was both.
-   - (c) Accountant is not a role he is known for.
-
-   **Remember for the exam**
-
-   | Fact | Answer |
-   |---|---|
-   | Birthplace | Samos (Greek island) |
-   | School | Croton, southern Italy |
-   | Pythagorean theorem | $a^2 + b^2 = c^2$ in a right-angled triangle |
-   | Father of geometry | Euclid |
-   | Father of history | Herodotus |
-   | Father of medicine | Hippocrates |
-
-   </details>
-
-12. **Who is the fastest woman after winning 100 metre sprint titles of the 44th National Games Championship held in January 2024? [ ২০২৪ সালের জানুয়ারিতে অনুষ্ঠিত ৪৪তম জাতীয় অ্যাথলেটিক্স প্রতিযোগিতায় ১০০ মিটার স্প্রিন্টে দ্রুততম মানবী কে হয়েছেন? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
-   (a) Tahmina Rahman  
-   (b) Sonia Akhtar  
-   (c) Sharifa Khatun  
-   (d) Shirin Akhtar
-
-   answer: d — Shirin Akhtar  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Shirin Akhtar.** Shirin Akhtar (Shirin Akter) won the women's 100 m at Bangladesh's national athletics championship, as she has done most years since 2010.
-
-   Shirin Akhtar is a sprinter from Satkhira who runs for the Bangladesh Navy. The "fastest woman" of Bangladesh is the winner of the women's 100 m at the national championship. Note that the question mixes up the meets. The 44th National Athletics Championship was held in January 2021, and Shirin won its 100 m in 11.8 seconds. The meet held in early 2024 was the 47th championship (February 2024), and Shirin won its 100 m too, in 12.11 seconds, her 15th title. So the answer is Shirin Akhtar either way.
-
-   **Why the other options are wrong**
-
-   - (a) Tahmina Rahman, (b) Sonia Akhtar and (c) Sharifa Khatun did not win the women's 100 m at these meets.
-
-   **Remember for the exam**
-
-   | Meet | Fastest woman | Fastest man |
-   |---|---|---|
-   | 44th (January 2021) | Shirin Akhtar | Mohammad Ismail |
-   | 47th (February 2024) | Shirin Akhtar | Imranur Rahman |
-   | 48th (February 2025) | Shirin Akhtar (16th title) | Mohammad Ismail |
-
-   </details>
-
-### Off-topic / Misplaced — Mathematics & Aptitude (10)
-
-1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
-   (a) 25  
-   (b) 30  
-   (c) 35  
-   (d) 40
-
-   answer: c — 35  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 35.** Put x = 2 and y = 3 into the expression and follow the order of operations.
-
-   The order of operations says: powers first, then multiplication, then addition. So square each number before multiplying by its coefficient (the number in front).
-
-   - Step 1: $x^2 = 2^2 = 4$ and $y^2 = 3^2 = 9$.
-   - Step 2: $2x^2 = 2 \times 4 = 8$ and $3y^2 = 3 \times 9 = 27$.
-   - Step 3: $2x^2 + 3y^2 = 8 + 27 = 35$.
-
-   **Why the other options are wrong**
-
-   - (a) 25 is the value of $(x+y)^2$, a different expression.
-   - (b) 30 and (d) 40 come from slips in multiplying or adding.
-
-   **Remember for the exam**
-
-   - $(2x)^2 = 4x^2$, but $2x^2 = 2 \cdot x^2$. The power applies only to what is directly under it.
-   - Useful identities: $(x+y)^2 = x^2 + 2xy + y^2$, $(x-y)^2 = x^2 - 2xy + y^2$, $x^2 - y^2 = (x+y)(x-y)$.
-   - With x = 2, y = 3: $(x+y)^2 = 25$, $x^2 + y^2 = 13$, $x^2 - y^2 = -5$.
-
-   </details>
-
-2. **If \\frac\{x\}\{y\} = \\frac\{1\}\{3\}, then the value of \\frac\{x^2+y^2\}\{x^2-y^2\} is—?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) -10/9  
-   (b) 5/4  
-   (c) -5/4  
-   (d) -5/3
-
-   answer: c — -5/4  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) -5/4.** Since $x/y = 1/3$, take $x = 1$ and $y = 3$ (any pair in that ratio gives the same result).
-
-   The expression has $x^2$ and $y^2$ in both the top and the bottom, so it depends only on the ratio $x/y$. That is why we can pick simple numbers.
-
-   - Step 1: $x^2 + y^2 = 1 + 9 = 10$.
-   - Step 2: $x^2 - y^2 = 1 - 9 = -8$.
-   - Step 3: $\frac{10}{-8} = -\frac{5}{4}$.
-
-   Check by dividing top and bottom by $y^2$: $\frac{(x/y)^2 + 1}{(x/y)^2 - 1} = \frac{1/9 + 1}{1/9 - 1} = \frac{10/9}{-8/9} = -\frac{5}{4}$.
-
-   **Why the other options are wrong**
-
-   - (a) -10/9 stops halfway: it divides the top (10/9) by 1 instead of by the bottom (-8/9).
-   - (b) 5/4 forgets that $x^2 - y^2$ is negative because $y > x$.
-   - (d) -5/3 comes from a wrong denominator.
-
-   **Remember for the exam**
-
-   - If $x/y = k$, then $\frac{x^2 + y^2}{x^2 - y^2} = \frac{k^2 + 1}{k^2 - 1}$ and $\frac{x + y}{x - y} = \frac{k + 1}{k - 1}$.
-   - For ratio questions, put in the smallest numbers that fit the ratio.
-
-   </details>
-
-3. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together? [ একজন ছাত্র পদার্থবিদ্যা (Physics), রসায়ন (Chemistry) এবং গণিত (Mathematics)—এই তিন বিষয়ের মোট প্রাপ্ত নম্বর রসায়নের প্রাপ্ত নম্বরের চেয়ে ১২০ বেশি। তাহলে পদার্থবিদ্যা ও গণিত—এই দুই বিষয়ের গড় নম্বর কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) 40  
-   (b) 60  
-   (c) 120  
-   (d) Cannot be determined
-
-   answer: b — 60  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 60.** The Chemistry marks cancel out, so Physics + Mathematics = 120 and their average is 60.
-
-   Let P, C and M be the marks in Physics, Chemistry and Mathematics.
-
-   - Step 1: The question says $P + C + M = C + 120$.
-   - Step 2: Subtract C from both sides: $P + M = 120$.
-   - Step 3: Average of two subjects $= \frac{P + M}{2} = \frac{120}{2} = 60$.
-
-   **Why the other options are wrong**
-
-   - (a) 40 divides 120 by 3, but the average is over two subjects, not three.
-   - (c) 120 is the total of Physics and Mathematics, not their average.
-   - (d) "Cannot be determined" is a trap: we do not know P or M separately, but we do know their sum, and that is enough for the average.
-
-   **Remember for the exam**
-
-   - Average = sum of the values ÷ number of values.
-   - Sum = average × number of values.
-   - In word problems, write an equation first; terms that appear on both sides cancel.
-
-   </details>
-
-4. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?[ একজন ব্যক্তি কিছু ডিম কিনেছে, যার মধ্যে ১০% নষ্ট। অবশিষ্ট ডিমের ৮০% তিনি প্রতিবেশীদের দেয়। শেষপর্যন্ত তার কাছে ৩৬ ডিম রয়ে যায়। মোট কত ডিম তিনি কিনেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
-   (a) 40  
-   (b) 100  
-   (c) 200  
-   (d) 72
-
-   answer: c — 200  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 200.** After removing the rotten 10% and giving away 80% of the rest, 18% of the eggs remain, and 18% of 200 is 36.
-
-   Let x be the number of eggs he bought.
-
-   - Step 1: 10% are rotten, so good eggs $= 90\%$ of $x = 0.9x$.
-   - Step 2: He gives 80% of the good eggs away, so he keeps $20\%$ of them: $0.2 \times 0.9x = 0.18x$.
-   - Step 3: $0.18x = 36$, so $x = 36 / 0.18 = 200$.
-
-   Check: 200 eggs → 20 rotten → 180 good → gives 144 away → 36 left. Correct.
-
-   **Why the other options are wrong**
-
-   - (a) 40: only 40 × 0.18 = 7.2 eggs would be left.
-   - (b) 100: only 18 eggs would be left.
-   - (d) 72: only about 13 eggs would be left.
-
-   **Remember for the exam**
-
-   - Successive percentages multiply: keeping 90% and then 20% means keeping $0.9 \times 0.2 = 0.18 = 18\%$.
-   - "Gives away 80%" means "keeps 20%". Always work with what is left.
-   - Final amount = original × (1 − first %) × (1 − second %).
-
-   </details>
-
-5. **The average temperature for the first 4 days of a week is 40.2°C and that of the last 4 days is 41.3°C. If the average temperature for the whole week is 40.6°C, then temperature on the fourth day is— [ সপ্তাহের প্রথম ৪ দিনের গড় তাপমাত্রা 40.2°C, শেষ ৪ দিনের গড় 41.3°C। পুরো সপ্তাহের গড় = 40.6°C। চতুর্থ দিনের তাপমাত্রা কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
-   (a)  
-   38. 5°C  
-   (b)  
-   41. 8°C  
-   (c)  
-   41. 3°C  
-   (d)  
-   40. 8°C
-
-   answer: b —   
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 41.8°C.** The first four days and the last four days of a 7-day week share one day, the 4th day. It is counted twice, so the extra amount is its temperature.
-
-   - Step 1: Sum of the first 4 days (days 1–4) $= 4 \times 40.2 = 160.8$.
-   - Step 2: Sum of the last 4 days (days 4–7) $= 4 \times 41.3 = 165.2$.
-   - Step 3: Sum of the whole week (days 1–7) $= 7 \times 40.6 = 284.2$.
-   - Step 4: Adding Step 1 and Step 2 gives $160.8 + 165.2 = 326.0$, which counts day 4 twice.
-   - Step 5: Day 4 $= 326.0 - 284.2 = 41.8$°C.
-
-   **Why the other options are wrong**
-
-   - (a) 38.5°C, (c) 41.3°C and (d) 40.8°C do not satisfy the sums above. (41.3 is just the second average copied as an answer.)
-
-   **Remember for the exam**
-
-   - Overlap formula: common item = (sum of first group + sum of second group) − total sum.
-   - Sum = average × count. Turn every average into a sum before adding or subtracting.
-   - The same method works for "first 6 and last 6 innings out of 11", etc.
-
-   </details>
-
-6. **10, 17, 19, 25, 30, 32 এর মধ্যক কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ১৯  
-   খ) ২০  
-   গ) ২১  
-   ঘ) ২২
-
-   answer: ঘ — ২২  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) 22.** The data has 6 values, an even number, so the median is the average of the two middle values: (19 + 25) ÷ 2 = 22.
-
-   The median (মধ্যক) is the middle value when the data is arranged in order. If the number of values n is odd, the median is the value at position $(n+1)/2$. If n is even, it is the average of the values at positions $n/2$ and $n/2 + 1$.
-
-   - Step 1: Arrange in order: 10, 17, 19, 25, 30, 32 (already sorted).
-   - Step 2: n = 6, so the middle positions are the 3rd and 4th.
-   - Step 3: The 3rd value is 19 and the 4th is 25.
-   - Step 4: Median $= (19 + 25) / 2 = 44 / 2 = 22$.
-
-   **Why the other options are wrong**
-
-   - (ক) 19 is only the 3rd value, not the average of the two middle values.
-   - (খ) 20 and (গ) 21 come from wrong averaging.
-
-   **Remember for the exam**
-
-   | Measure | How to find it | For this data |
-   |---|---|---|
-   | Mean (গড়) | sum ÷ count | 133 ÷ 6 ≈ 22.17 |
-   | Median (মধ্যক) | middle value(s) of sorted data | 22 |
-   | Mode (প্রচুরক) | the value that appears most often | none (all appear once) |
-   | Range (পরিসর) | largest − smallest | 32 − 10 = 22 |
-
-   </details>
-
-7. **a - \\\{a - (a + 1)\\\} = ?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) a  
-   খ) 1  
-   গ) a - 1  
-   ঘ) a + 1
-
-   answer: ঘ — a + 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) a + 1.** Open the innermost bracket first, then the outer one: a − {a − (a + 1)} = a − {−1} = a + 1.
-
-   **Step-by-step work**
-
-   We follow the bracket rule (often called BODMAS): solve the innermost bracket first, and watch the minus sign in front of every bracket.
-
-   - Step 1: Remove the small bracket. A minus sign in front of a bracket flips every sign inside it: a − (a + 1) = a − a − 1 = −1.
-   - Step 2: Put this back into the curly bracket: {a − (a + 1)} = {−1}.
-   - Step 3: Remove the curly bracket. Again the minus sign flips the sign: a − {−1} = a + 1.
-
-   **Quick check:** put a = 5. Then 5 − {5 − 6} = 5 − (−1) = 6, and a + 1 = 6. It matches.
-
-   **Why the other options are wrong**
-
-   - (ক) a: you get this if you forget that a minus before a bracket changes the sign of the 1.
-   - (খ) 1: this is only the value of a − (a − 1), not of the given expression.
-   - (গ) a − 1: this comes from dropping the outer minus sign by mistake.
-
-   **Remember for the exam**
-
-   | Rule | Example |
-   |---|---|
-   | Order of brackets | first ( ), then { }, then [ ] |
-   | Minus before a bracket | −(x + y) = −x − y |
-   | Plus before a bracket | +(x − y) = x − y |
-   | Two minus signs | −(−k) = +k |
-   | BODMAS order | Brackets → Of → Division → Multiplication → Addition → Subtraction |
-
-   </details>
-
-8. **একটি রম্বসের কর্ণ 8 মি ও 6 হলে এর ক্ষেত্রফল কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ৪৮  
-   খ) ২৪  
-   গ) ৬৪  
-   ঘ) ৩৬
-
-   answer: খ — ২৪  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 24.** The area of a rhombus is half the product of its two diagonals: ½ × 8 × 6 = 24 square metres.
-
-   **Why this is right**
-
-   A *rhombus* is a four-sided shape whose four sides are all equal. Its two *diagonals* (the lines joining opposite corners) cut each other in half at a right angle. These two diagonals split the rhombus into four equal right triangles. If you add up their areas you get:
-
-   $$\text{Area} = \tfrac{1}{2} \times d_1 \times d_2 = \tfrac{1}{2} \times 8 \times 6 = 24 \text{ m}^2$$
-
-   **Why the other options are wrong**
-
-   - (ক) 48: this is 8 × 6 without the ½. That is the area of the rectangle drawn around the rhombus, not the rhombus itself.
-   - (গ) 64: this is 8 × 8, the square of one diagonal. It has no meaning here.
-   - (ঘ) 36: this is 6 × 6, again just one diagonal squared.
-
-   **Remember for the exam**
-
-   - Each half-diagonal is 4 m and 3 m, so each side = √(4² + 3²) = √25 = 5 m, and the perimeter = 4 × 5 = 20 m.
-   - Rhombus area can also be written as base × height, because a rhombus is a special parallelogram.
-
-   | Shape | Area formula |
-   |---|---|
-   | Rhombus | ½ × d₁ × d₂ |
-   | Square (diagonal d) | ½ × d² |
-   | Parallelogram | base × height |
-   | Trapezium | ½ × (sum of parallel sides) × height |
-   | Kite | ½ × d₁ × d₂ |
-
-   </details>
-
-9. **In a group there are 100 students. 72 students can speak English and 43 can speak French. Answer the following question.** *[Bangladesh Power Development Board Post: Assistant Engineer (ICT); Date: 10 May, 2024; Exam Taker: BUET MCQ:60, Dept:40 [bitbox it book 395]]*  
-   (i) Find no of students who can speak English only.  
-   (ii) Find no of students who can speak French only.  
-   (iii) Find no of students who can speak both.
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: (i) English only = 57, (ii) French only = 28, (iii) both = 15.** We use the rule for two overlapping sets, called the *inclusion–exclusion principle*.
-
-   **Why this is right**
-
-   Think of two circles that overlap. One circle holds the English speakers, the other holds the French speakers. Students who speak both languages sit in the shared middle part. When we add 72 + 43, the students in the middle are counted twice, once in each circle. So:
-
-   $$n(E \cup F) = n(E) + n(F) - n(E \cap F)$$
-
-   Here every one of the 100 students speaks at least one language, so n(E ∪ F) = 100.
-
-   - Step 1 (both): 100 = 72 + 43 − both, so both = 115 − 100 = **15**.
-   - Step 2 (English only): 72 − 15 = **57**.
-   - Step 3 (French only): 43 − 15 = **28**.
-   - Check: 57 + 28 + 15 = 100. Correct.
-
-   ![Venn diagram of two overlapping sets A and B with only the shared middle region shaded, which shows the students who speak both languages](images/gk-two-set-venn-intersection.png)
-   *Figure: Two overlapping sets; the shaded part is A ∩ B (here, students who speak both English and French). Source: Wikimedia Commons.*
-
-   The question only works if nobody speaks neither language. If the question had said, for example, "5 students speak neither", then n(E ∪ F) would be 95 and both would be 72 + 43 − 95 = 20.
-
-   **Remember for the exam**
-
-   | Quantity | Formula |
-   |---|---|
-   | At least one (A or B) | n(A) + n(B) − n(A ∩ B) |
-   | Both | n(A) + n(B) − n(A ∪ B) |
-   | A only | n(A) − n(A ∩ B) |
-   | Exactly one | n(A) + n(B) − 2·n(A ∩ B) |
-   | Neither | Total − n(A ∪ B) |
-
-   </details>
-
-10. **The following is not a prime number that is divisible only by itself and 1. Which of the following is a not prime number? [ নিচের কোনটি মৌলিক সংখ্যা (Prime Number)? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
-   (a) 2  
-   (b) 7  
-   (c) 99  
-   (d) 181
-
-   answer: c — 99  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 99.** 99 = 9 × 11, so it has divisors other than 1 and itself. That makes it a *composite* (not prime) number. The other three options are prime.
-
-   Note: the question is badly worded. The English part asks for the number that is **not** prime, while the bracketed Bengali line asks which number **is** prime. The key follows the English stem, so the answer is the only non-prime number, 99.
-
-   **Why this is right**
-
-   A *prime number* is a whole number greater than 1 that has exactly two divisors: 1 and the number itself. A *composite number* has more than two divisors.
-
-   To test a number n for primality, try dividing it by the primes up to √n. If none of them divides n, then n is prime.
-
-   - 99: the digit sum is 9 + 9 = 18, which is divisible by 9, so 99 is divisible by 9. 99 = 9 × 11 = 3² × 11. **Not prime.**
-
-   **Why the other options are prime**
-
-   - (a) 2: its only divisors are 1 and 2. It is the only even prime.
-   - (b) 7: its only divisors are 1 and 7.
-   - (d) 181: √181 is about 13.4. 181 is not divisible by 2, 3, 5, 7, 11 or 13, so it is prime.
-
-   **Remember for the exam**
-
-   - 1 is neither prime nor composite.
-   - 2 is the smallest prime and the only even prime.
-   - There are 25 primes between 1 and 100.
-   - Twin primes differ by 2: (3, 5), (5, 7), (11, 13), (17, 19).
-   - Quick divisibility tests: by 3 or 9 → digit sum divisible by 3 or 9; by 11 → difference of alternate digit sums divisible by 11.
-
-   </details>
-
-### Off-topic / Misplaced — English Language & Grammar (10)
-
-1. **Please look ... the word in the dictionary.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-   ক. Up
-   খ. into
-   গ. To
-   ঘ for
-
-   answer: ক — Up  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) up.** The phrasal verb *look up* means to search for a word or a piece of information in a book such as a dictionary, or on a computer.
-
-   **Why this is right**
-
-   A *phrasal verb* is a verb plus a small word (a preposition or adverb) that together give a new meaning. Learner dictionaries such as Oxford and Cambridge list "look up" with the sense "find information in a book or on a computer". So the sentence is: "Please look **up** the word in the dictionary."
-
-   **Why the other options are wrong**
-
-   - (খ) into: "look into" means to investigate or examine a matter, e.g. "The police will look into the case."
-   - (গ) to: "look to" means to depend on someone, or to pay attention to something. It is not used for searching a dictionary.
-   - (ঘ) for: "look for" means to try to find something that is lost. You look *for* your keys, but you look *up* a word.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | look up | search for information (in a dictionary, online) |
-   | look up to | respect, admire |
-   | look down on | think someone is less important |
-   | look into | investigate |
-   | look for | try to find |
-   | look after | take care of |
-   | look forward to | wait eagerly for (followed by -ing: look forward to meeting) |
-   | look over | examine quickly |
-
-   </details>
-
-2. **I took an aspirin to ... the pain in my knee.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
-   ক. accelerate
-   খ. deviate
-   গ. alleviate
-   ঘ. Accompany
-
-   answer: গ — alleviate  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) alleviate.** To *alleviate* pain means to make it less severe or easier to bear, which is exactly why a person takes an aspirin.
-
-   **Why this is right**
-
-   Dictionaries define "alleviate" as to make pain, suffering or a problem less severe. It usually means a partial or temporary easing, not a full cure. So the sentence reads: "I took an aspirin to **alleviate** the pain in my knee."
-
-   **Why the other options are wrong**
-
-   - (ক) accelerate: means to speed something up. Speeding up pain makes no sense.
-   - (খ) deviate: means to move away from the usual path or rule. It is also intransitive (deviate *from* something), so it cannot take "the pain" as its object.
-   - (ঘ) accompany: means to go with someone or something. It does not reduce anything.
-
-   **Remember for the exam**
-
-   | Word | Meaning |
-   |---|---|
-   | alleviate | make less severe |
-   | Synonyms | relieve, ease, lessen, mitigate, allay, assuage |
-   | Antonyms | aggravate, worsen, intensify |
-   | Noun form | alleviation |
-   | mitigate | make something bad less harmful (similar to alleviate) |
-   | exacerbate | make a bad situation worse |
-
-   </details>
-
-3. **Omar Khayyam is seldom born.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. A
-   খ. The
-   গ. An
-   ঘ. Only
-
-   answer: গ — An  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) An.** The sentence should read "**An** Omar Khayyam is seldom born." Here a famous name is used as a common noun meaning "a person like Omar Khayyam", so it takes an indefinite article, and "Omar" starts with a vowel sound, so the article is "an".
-
-   **Why this is right**
-
-   A *proper noun* is the name of one particular person or place, and it normally takes no article. But when we use a famous person's name to mean "someone with that person's qualities", the name works like a *common noun*. Then it takes "a" or "an", just like any other common noun. Omar Khayyam was a Persian poet, mathematician and astronomer, so "an Omar Khayyam" means "a great genius like him". The sentence says such people are rarely born.
-
-   The choice between "a" and "an" depends on the first **sound**, not the first letter. "Omar" starts with the vowel sound /o/, so we write "an".
-
-   **Why the other options are wrong**
-
-   - (ক) A: "a" is used before a consonant sound. "Omar" begins with a vowel sound.
-   - (খ) The: "the" would point to one particular, already known Omar Khayyam. The sentence talks about any person of his kind, so it needs an indefinite article.
-   - (ঘ) Only: "Only Omar Khayyam is seldom born" has no sensible meaning.
-
-   **Remember for the exam**
-
-   - "He is a Newton" / "She is a Florence Nightingale" — proper noun used as a common noun.
-   - "Kalidasa is the Shakespeare of India" — "the" is used for a comparison with one specific famous figure.
-   - "an" goes before a vowel sound: an hour, an honest man, an MBA, an X-ray.
-   - "a" goes before a consonant sound: a university, a European, a one-taka note, a useful book.
-
-   </details>
-
-4. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
-   (a) I will  
-   (b) always  
-   (c) remember  
-   (d) standing
-
-   answer: d — standing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) standing** — according to the traditional rule, the phrase should be "remember **your standing** by me". When an *-ing* word works as a noun (a *gerund*), the noun or pronoun before it should be in the possessive form.
-
-   **Why this is right**
-
-   A *gerund* is an *-ing* form of a verb used as a noun, like "swimming" in "Swimming is fun". Traditional grammar and most formal style guides say: put a possessive (my, your, his, her, our, their, John's) before a gerund. So:
-
-   - "I remember **your** standing by me and **your** offering me encouragement."
-   - "I don't mind **his** coming late."
-
-   Exam answer keys based on this rule treat "you standing" as the error and mark the underlined part "standing".
-
-   A short note on the ambiguity: in everyday modern English, "I remember you standing by me" is also widely used. Then "you" is the object and "standing" is a *participle* describing "you". Grammar sources say informal English often drops the possessive, but formal writing still prefers it. For an exam, follow the formal rule.
-
-   **Why the other options are wrong**
-
-   - (a) I will: the future tense with "always" is correct here.
-   - (b) always: a frequency adverb correctly placed between the helping verb and the main verb.
-   - (c) remember: "remember + gerund" (remember doing) is correct for a past memory.
-
-   **Remember for the exam**
-
-   | Pattern | Example |
-   |---|---|
-   | Possessive + gerund | I appreciate your helping me. |
-   | Noun possessive + gerund | We were surprised at Rahim's leaving. |
-   | remember + -ing | remember a past action (I remember meeting her) |
-   | remember + to-infinitive | remember a duty first (Remember to lock the door) |
-   | Verbs followed by gerund | avoid, enjoy, mind, finish, deny, consider, practise |
-
-   </details>
-
-5. **Please stop ------ so many mistake.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   a) to make  
-   b) make  
-   c) making  
-   d) makes
-
-   answer: c — making  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) making.** "Stop + -ing" means to quit an action. The speaker wants the listener to quit making mistakes: "Please stop **making** so many mistakes."
-
-   **Why this is right**
-
-   "Stop" can be followed by two forms, and each gives a different meaning:
-
-   - **stop + gerund (-ing)**: the action ends. "He stopped smoking" means he no longer smokes.
-   - **stop + to-infinitive**: you pause one activity *in order to* do something else. "He stopped to smoke" means he stopped walking or working so that he could smoke.
-
-   The sentence asks the person to give up the habit of making mistakes, so the gerund "making" is correct. (The question also has a typo: "mistake" should be "mistakes" after "so many".)
-
-   **Why the other options are wrong**
-
-   - (a) to make: "stop to make so many mistakes" would mean "pause in order to make mistakes", which is nonsense.
-   - (b) make: a bare verb cannot follow "stop".
-   - (d) makes: a finite verb with -s cannot follow "stop" directly.
-
-   **Remember for the exam**
-
-   | Verb | + -ing | + to-infinitive |
-   |---|---|---|
-   | stop | quit an action | pause in order to do something |
-   | remember | recall a past action | not forget a future duty |
-   | forget | forget a past action | fail to do a duty |
-   | try | experiment (try opening the window) | make an effort (try to open it) |
-   | regret | be sorry about the past | be sorry to say now (regret to inform) |
-
-   </details>
-
-6. **The price of gold as well as silver ------ risen.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   a) is  
-   b) have  
-   c) has  
-   d) are
-
-   answer: c — has  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) has.** "As well as silver" is an extra phrase, not part of the subject. The real subject is "The price", which is singular, so the verb is "has risen".
-
-   **Why this is right**
-
-   The verb must agree with its subject in number (singular or plural). Phrases such as *as well as, along with, together with, with, in addition to, besides* only add extra information. They do not join two subjects into one plural subject the way "and" does. So the verb agrees with the first noun.
-
-   In this sentence the head word of the subject is "price" (not "gold" or "silver"). "Price" is singular, and the sentence is in the present perfect tense, so we use "has" + past participle: "The price of gold as well as silver **has** risen."
-
-   **Why the other options are wrong**
-
-   - (a) is: "is risen" is not the normal present perfect form of "rise". We say "has risen".
-   - (b) have: plural verb; the subject "price" is singular.
-   - (d) are: plural, and also wrong form ("are risen").
-
-   **Remember for the exam**
-
-   | Subject pattern | Verb agrees with | Example |
-   |---|---|---|
-   | A as well as / with / along with B | A (first subject) | The teacher, as well as the students, **is** here. |
-   | A and B | plural | Rahim and Karim **are** friends. |
-   | Either A or B / Neither A nor B | B (nearer subject) | Neither he nor his friends **were** there. |
-   | Each / Every / Everyone | singular | Every boy **has** a pen. |
-   | The number of + plural noun | singular | The number of students **is** 50. |
-   | A number of + plural noun | plural | A number of students **are** absent. |
-
-   </details>
-
-7. **My doctor knew that I would eventually recover and do kind of work "I would be doing" before.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   a) would have been doing  
-   b) would have done  
-   c) had been done  
-   d) had been doing
-
-   answer: d — had been doing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) had been doing.** The work was going on over a period of time **before** a past moment (the time of recovery the doctor knew about). The *past perfect continuous* tense, "had been doing", is the tense for that.
-
-   **Why this is right**
-
-   The sentence is in the past: "My doctor **knew** that I would eventually recover and do the kind of work I ___ before." The blank describes work that the speaker had been doing regularly over a period **before** the illness, which is itself in the past. An action that continued for some time before another past point uses the *past perfect continuous*:
-
-   had + been + verb-ing → "had been doing"
-
-   So the corrected sentence is: "...and do the kind of work **I had been doing** before."
-
-   (The question text is printed in a confusing way: the quoted words "I would be doing" are the part to be replaced, and "kind of work" should be "the kind of work".)
-
-   **Why the other options are wrong**
-
-   - (a) would have been doing: this is a conditional form for an imagined past action ("If I had stayed, I would have been doing..."). Nothing here is imaginary.
-   - (b) would have done: also a conditional form for an unreal past.
-   - (c) had been done: this is passive ("the work had been done by someone"). "I" is the doer, so the active voice is needed.
-
-   **Remember for the exam**
-
-   | Tense | Form | Use |
-   |---|---|---|
-   | Past continuous | was/were + -ing | an action in progress at a past moment |
-   | Past perfect | had + V3 | an action finished before another past action |
-   | Past perfect continuous | had been + -ing | an action that continued for a time before another past action |
-   | Future in the past | would + verb | a future seen from a past point ("knew I would recover") |
-
-   </details>
-
-8. **Sincere work are indispensable ---- our country.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   a) for  
-   b) in  
-   c) to  
-   d) of
-
-   answer: c — to  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) to.** The standard pattern is "indispensable **to** someone or something". So: "Sincere work is indispensable **to** our country."
-
-   **Why this is right**
-
-   *Indispensable* means "so important that you cannot do without it". Many adjectives are fixed with a particular preposition. Usage guides and adjective-preposition dictionaries list "indispensable to" as the standard pattern when the object is a person, a group or a country.
-
-   "Indispensable **for**" is also seen, mainly before a purpose or goal: "Practice is indispensable for success." Because the object here is "our country" (not a purpose), "to" is the better and expected answer. (The question also has a small error: "Sincere work **are**" should be "Sincere work **is**", because "work" is uncountable.)
-
-   **Why the other options are wrong**
-
-   - (a) for: not wrong in every context, but it is the weaker choice here. Use it mainly before a purpose ("indispensable for growth").
-   - (b) in: "indispensable in" is not the standard pattern for this meaning.
-   - (d) of: "indispensable of" is not used in English.
-
-   **Remember for the exam**
-
-   | Adjective | Preposition | Example |
-   |---|---|---|
-   | indispensable | to | Water is indispensable to life. |
-   | essential | to / for | Sleep is essential to health. |
-   | conducive | to | Calm is conducive to study. |
-   | averse | to | He is averse to hard work. |
-   | accustomed | to | She is accustomed to hard work. |
-   | beneficial | to | Exercise is beneficial to health. |
-   | devoid | of | He is devoid of common sense. |
-
-   </details>
-
-9. **He said, “Can you sing?” And I said, “No.”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) He asked me that could I sing and I refused.  
-   (b) He asked me if I could sing and I said that I couldn't.  
-   (c) I denied, when he asked me if I could sing.  
-   (d) He asked me if I could sing and I said no.
-
-   answer: b — He asked me if I could sing and I said that I couldn't.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) He asked me if I could sing and I said that I couldn't.** A yes/no question is reported with "if" (or "whether") in statement word order, and the short answer "No" is turned into a full negative statement with the tense shifted back.
-
-   **Why this is right**
-
-   To change direct speech into *indirect (reported) speech*, we follow a few rules:
-
-   - Step 1: "said" becomes "asked" because the speaker asked a question.
-   - Step 2: A yes/no question (one that starts with a helping verb like "Can", "Will", "Do") is joined with **if** or **whether**.
-   - Step 3: The question becomes a statement, so the word order changes: "Can you sing?" → "if I could sing" (subject before verb).
-   - Step 4: The tense moves one step back: "can" → "could".
-   - Step 5: A one-word answer like "No" is expanded into a full clause: "I said that I couldn't" (or more formally, "I replied in the negative").
-
-   **Why the other options are wrong**
-
-   - (a) "asked me that could I sing": "that" is not used to report a question, and the question word order "could I" is kept. Also, "refused" changes the meaning; the speaker did not refuse, he said he could not.
-   - (c) "I denied...": "deny" means to say something is untrue. Saying "No" to "Can you sing?" is not a denial, and the structure is awkward.
-   - (d) "I said no": common in speech, but in formal narration the short answer is reported as a full statement, so (b) is the expected answer.
-
-   **Remember for the exam**
-
-   | Direct | Indirect |
-   |---|---|
-   | said (to a question) | asked / enquired |
-   | Yes/No question | if / whether + statement order |
-   | Wh-question | wh-word + statement order |
-   | "Yes" | replied in the affirmative / said that he could |
-   | "No" | replied in the negative / said that he couldn't |
-   | can → could, will → would, may → might, shall → should | |
-
-   </details>
-
-10. **He said, “Will you listen to such a man?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) He asked them will you listen to such a man.  
-   (b) He asked them are you listening to such a man.  
-   (c) He asked them whether they would listen to such a man.  
-   (d) He asked them whether they will listen to such a man.
-
-   answer: c — He asked them whether they would listen to such a man.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) He asked them whether they would listen to such a man.** A yes/no question is reported with "whether" (or "if"), the word order becomes a statement, "you" becomes "they", and "will" moves back to "would".
-
-   **Why this is right**
-
-   The direct speech "Will you listen to such a man?" is a *yes/no question* because it begins with the helping verb "Will". To report it:
-
-   - Step 1: The reporting verb "said" changes to "asked".
-   - Step 2: Join the question with **whether** or **if**.
-   - Step 3: Change the word order to a statement: "will you listen" → "they would listen" (subject first, then verb).
-   - Step 4: Change the pronoun to fit the reporter's view: "you" → "they" (the people he was speaking to, which is why the options use "asked them").
-   - Step 5: Shift the tense back because the reporting verb is in the past: "will" → "would".
-
-   **Why the other options are wrong**
-
-   - (a) "asked them will you listen...": keeps the question form and the pronoun "you". No connector, no tense change.
-   - (b) "asked them are you listening...": changes the tense to present continuous and keeps question form. Wrong on every rule.
-   - (d) "whether they will listen...": the connector and pronoun are right, but "will" is not shifted back to "would". With a past reporting verb, the backshift is required here.
-
-   **Remember for the exam**
-
-   | Direct speech | Indirect speech |
-   |---|---|
-   | will / shall | would / should |
-   | can | could |
-   | may | might |
-   | is / am / are | was / were |
-   | has / have | had |
-   | this / these | that / those |
-   | now | then |
-   | today | that day |
-   | tomorrow | the next day |
-   | here | there |
-
-   </details>
-
-## International Affairs (163)
-
-### International Affairs (156)
-
-1. **১৯৪৭ সালে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা জাতিসংঘের কোন প্রস্তাবের মাধ্যমে গৃহীত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৮০ নং প্রস্তাব  
-   খ) ১৮১ নং প্রস্তাব  
-   গ) ১৬০ নং প্রস্তাব  
-   ঘ) ১৬১ নং প্রস্তাব
-
-   answer: খ — ১৮১ নং প্রস্তাব  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Resolution No. 181.** On 29 November 1947 the UN General Assembly adopted Resolution 181 (II), which recommended dividing (partitioning) Palestine into an Arab state and a Jewish state.
-
-   **Why this is right**
-
-   After World War I, Britain ruled Palestine under a League of Nations *mandate* (a permission to govern a territory). In 1947 Britain handed the question of Palestine to the United Nations. The UN set up a committee called UNSCOP (UN Special Committee on Palestine) to study the problem. Based on its report, the General Assembly adopted **Resolution 181 (II)** on 29 November 1947. It recommended:
-
-   - an independent Arab state,
-   - an independent Jewish state, linked by an economic union,
-   - and a special international regime for the city of Jerusalem.
-
-   The Jewish leadership accepted the plan, but the Palestinian Arabs and the Arab states rejected it. The plan was never put into effect as drawn. When the British mandate ended in May 1948, Israel declared its independence.
-
-   **Why the other options are wrong**
-
-   - (ক) 180, (গ) 160 and (ঘ) 161: these numbers are not the partition resolution. Only Resolution 181 is known as the Partition Plan.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Resolution | UN General Assembly Resolution 181 (II) |
-   | Date adopted | 29 November 1947 |
-   | Vote (most cited) | 33 for, 13 against, 10 abstentions |
-   | Jerusalem | to be under a special international regime |
-   | Committee behind it | UNSCOP |
-   | Israel's independence | declared in May 1948, when the British mandate ended |
-   | 29 November today | International Day of Solidarity with the Palestinian People |
-
-   </details>
-
-2. **COP-28 সম্মেলনটি কী সম্পর্কিত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) শরণার্থীর অধিকার  
-   খ) জ্বালানি নিরাপত্তা  
-   গ) সমুদ্রসীমানা  
-   ঘ) জলবায়ু পরিবর্তন
-
-   answer: ঘ — জলবায়ু পরিবর্তন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Climate change.** COP-28 was the 28th *Conference of the Parties* to the UN Framework Convention on Climate Change (UNFCCC). It was held in Dubai, United Arab Emirates, from 30 November to 12 December 2023.
-
-   **Why this is right**
-
-   *COP* stands for **Conference of the Parties**. The "parties" are the countries that signed the **UNFCCC**, the UN treaty on climate change adopted at the 1992 Rio Earth Summit. These countries meet once a year to review progress and agree on new action against global warming. Each meeting gets a number: COP-28 was the 28th such meeting. It took place at Expo City, Dubai, in the UAE. A key result was the first *global stocktake* (a review of how far the world is from the Paris Agreement goals), which called for transitioning away from fossil fuels in energy systems.
-
-   **Why the other options are wrong**
-
-   - (ক) Refugees' rights: handled by UNHCR and the 1951 Refugee Convention, not by COP meetings.
-   - (খ) Energy security: energy is discussed at COP only as part of cutting emissions; energy security itself is the focus of bodies like the International Energy Agency.
-   - (গ) Maritime boundaries: governed by UNCLOS, the UN Convention on the Law of the Sea.
-
-   **Remember for the exam**
-
-   | COP | Year | Place | Known for |
-   |---|---|---|---|
-   | COP-3 | 1997 | Kyoto, Japan | Kyoto Protocol |
-   | COP-21 | 2015 | Paris, France | Paris Agreement (keep warming well below 2°C) |
-   | COP-26 | 2021 | Glasgow, UK | Glasgow Climate Pact |
-   | COP-27 | 2022 | Sharm el-Sheikh, Egypt | Loss and damage fund agreed |
-   | COP-28 | 2023 | Dubai, UAE | First global stocktake |
-   | COP-29 | 2024 | Baku, Azerbaijan | Climate finance goal |
-   | COP-30 | 2025 | Belém, Brazil | first COP held in the Amazon region |
-
-   </details>
-
-3. **ফেসবুকের সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) সিয়াটল  
-   খ) ক্যালিফোর্নিয়া  
-   গ) ওয়াশিংটন  
-   ঘ) নিউইয়র্ক
-
-   answer: খ — ক্যালিফোর্নিয়া  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) California.** Facebook's parent company, Meta Platforms, has its headquarters at 1 Hacker Way, Menlo Park, California, USA.
-
-   **Why this is right**
-
-   Facebook was started in 2004 by Mark Zuckerberg and his college friends at Harvard. As the company grew, it moved to California's Silicon Valley, the region south of San Francisco where many big technology companies are based. Its main campus is in **Menlo Park**, California (address: 1 Hacker Way). In October 2021 the company renamed itself **Meta Platforms**, but Facebook remains its main product and the headquarters stayed in Menlo Park.
-
-   **Why the other options are wrong**
-
-   - (ক) Seattle: a city in Washington State; it is home to Amazon, not Facebook.
-   - (গ) Washington: Washington State hosts Microsoft (in Redmond) and Amazon (in Seattle). Washington, D.C. is the US capital. Neither is Facebook's base.
-   - (ঘ) New York: Meta has offices there, but not its headquarters.
-
-   **Remember for the exam**
-
-   | Company | Headquarters |
-   |---|---|
-   | Meta (Facebook, Instagram, WhatsApp) | Menlo Park, California |
-   | Google / Alphabet | Mountain View, California |
-   | Apple | Cupertino, California |
-   | Microsoft | Redmond, Washington |
-   | Amazon | Seattle, Washington |
-
-   - Facebook founder: Mark Zuckerberg (2004).
-   - Rename to Meta: October 2021.
-
-   </details>
-
-4. **“আন্তর্জাতিক গণতন্ত্র দিবস” কোন তারিখে পালিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৫ সেপ্টেম্বর  
-   খ) ১৫ অক্টোবর  
-   গ) ১৫ নভেম্বর  
-   ঘ) ১৫ ডিসেম্বর
-
-   answer: ক — ১৫ সেপ্টেম্বর  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) 15 September.** The UN General Assembly declared 15 September as the International Day of Democracy in 2007, and the day was first observed in 2008.
-
-   **Why this is right**
-
-   On 8 November 2007 the UN General Assembly adopted **resolution 62/7**, which made 15 September each year the **International Day of Democracy**. The date was chosen because it matches the Universal Declaration on Democracy adopted by the Inter-Parliamentary Union (IPU). The first observance was on 15 September 2008. The day encourages governments to strengthen and protect democracy and reminds people that democracy needs public participation.
-
-   **Why the other options are wrong**
-
-   - (খ) 15 October: this is Global Handwashing Day, not Democracy Day.
-   - (গ) 15 November: not the UN day for democracy.
-   - (ঘ) 15 December: not the UN day for democracy.
-
-   **Remember for the exam**
-
-   | Day | Date |
-   |---|---|
-   | International Day of Democracy | 15 September |
-   | International Day of Peace | 21 September |
-   | United Nations Day | 24 October |
-   | International Day for Tolerance | 16 November |
-   | Human Rights Day | 10 December |
-   | International Anti-Corruption Day | 9 December |
-
-   - Established by: UN General Assembly resolution 62/7 (2007).
-   - First observed: 2008.
-
-   </details>
-
-5. **সাফটা (SAFTA) চুক্তি কত সালে সম্পাদিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৯৯৮  
-   খ) ২০০২  
-   গ) ২০০৪  
-   ঘ) ২০০৯
-
-   answer: গ — ২০০৪  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) 2004.** The SAFTA agreement was signed on 6 January 2004 at the 12th SAARC Summit in Islamabad, Pakistan. It came into force on 1 January 2006.
-
-   **Why this is right**
-
-   *SAFTA* stands for **South Asian Free Trade Area**. It is an agreement among the SAARC countries (South Asian Association for Regional Cooperation) to lower customs duties (*tariffs*) on goods they trade with each other, so that trade in the region grows. It replaced the earlier, smaller arrangement called SAPTA (South Asian Preferential Trading Arrangement). The agreement was signed at the 12th SAARC Summit in Islamabad on 6 January 2004 and became effective on 1 January 2006, after all members had ratified it.
-
-   **Why the other options are wrong**
-
-   - (ক) 1998: no SAFTA agreement was signed that year.
-   - (খ) 2002: SAFTA was still being negotiated then.
-   - (ঘ) 2009: by this time SAFTA was already in force (since 2006).
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Full form | South Asian Free Trade Area |
-   | Signed | 6 January 2004, Islamabad (12th SAARC Summit) |
-   | In force | 1 January 2006 |
-   | Earlier arrangement | SAPTA (signed 1993, effective 1995) |
-   | SAARC founded | 8 December 1985, Dhaka |
-   | SAARC Secretariat | Kathmandu, Nepal |
-   | Members | 8 (Afghanistan joined in 2007) |
-
-   </details>
-
-6. **কোথায় ঐতিহাসিক ট্রয় নগর অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ইতালি  
-   খ) গ্রিস  
-   গ) তুরস্ক  
-   ঘ) ফ্রান্স
-
-   answer: গ — তুরস্ক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Turkey.** The ruins of ancient Troy lie at a mound called Hisarlik, in Çanakkale Province in north-western Turkey (Türkiye).
-
-   **Why this is right**
-
-   Troy is the city of the **Trojan War** described in Homer's epic poem the *Iliad*. For a long time many people thought it was only a legend. In the 1870s the German businessman and archaeologist **Heinrich Schliemann** dug at Hisarlik, near the Dardanelles strait in today's Turkey, and found the remains of an ancient city. Archaeologists later found that the site has **nine major layers** of cities built one on top of another, from the Early Bronze Age up to Byzantine times. UNESCO listed the Archaeological Site of Troy as a World Heritage Site in 1998.
-
-   **Why the other options are wrong**
-
-   - (ক) Italy: home of ancient Rome and Pompeii, not Troy.
-   - (খ) Greece: the Greeks (Achaeans) attacked Troy in the story, but Troy itself was across the Aegean Sea in Anatolia, today's Turkey.
-   - (ঘ) France: has no link to the site of Troy.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Location | Hisarlik, Çanakkale Province, Turkey |
-   | Epic | Homer's *Iliad* (Trojan War) |
-   | Famous story | the Trojan Horse |
-   | Main early excavator | Heinrich Schliemann (1870s) |
-   | UNESCO World Heritage | 1998 |
-   | Layers | nine main city layers |
-
-   </details>
-
-7. **WIPO-এর সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) রোম  
-   খ) জেনেভা  
-   গ) নিউইয়র্ক  
-   ঘ) প্যারিস
-
-   answer: খ — জেনেভা  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Geneva.** The World Intellectual Property Organization (WIPO) has its headquarters in Geneva, Switzerland.
-
-   **Why this is right**
-
-   *Intellectual property* means creations of the mind, such as inventions (patents), brand names and logos (trademarks), and books, music and software (copyright). **WIPO** is the UN body that promotes the protection of intellectual property around the world. It was created by the WIPO Convention, signed in Stockholm in 1967, which came into force in 1970. In 1974 WIPO became a **specialized agency** of the United Nations. Its headquarters is in **Geneva**.
-
-   **Why the other options are wrong**
-
-   - (ক) Rome: home of UN food agencies such as FAO and WFP.
-   - (গ) New York: home of the UN Headquarters, UNICEF and UNDP.
-   - (ঘ) Paris: home of UNESCO.
-
-   **Remember for the exam**
-
-   | Organisation | Headquarters |
-   |---|---|
-   | WIPO | Geneva |
-   | WHO | Geneva |
-   | WTO | Geneva |
-   | ILO | Geneva |
-   | UNHCR | Geneva |
-   | FAO, WFP, IFAD | Rome |
-   | UNESCO | Paris |
-   | UN Headquarters, UNICEF, UNDP | New York |
-
-   - WIPO Convention: signed 1967 (Stockholm), in force 1970.
-   - UN specialized agency since 1974.
-   - World Intellectual Property Day: 26 April.
-
-   </details>
-
-8. **নিচের কোন মুসলিম দেশ NATO-এর সদস্য?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) সৌদি আরব  
-   খ) মালয়েশিয়া  
-   গ) পাকিস্তান  
-   ঘ) তুরস্ক
-
-   answer: ঘ — তুরস্ক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Turkey.** Turkey (Türkiye) joined NATO on 18 February 1952, together with Greece. Among the options, it is the only NATO member.
-
-   **Why this is right**
-
-   *NATO* (North Atlantic Treaty Organization) is a military alliance of countries from North America and Europe. Its members promise to defend each other if any one of them is attacked. NATO was founded in 1949. In its first enlargement, in 1952, **Greece and Turkey** joined. For a long time Turkey was the only Muslim-majority country in NATO; Albania, which also has a Muslim-majority population, joined later, in 2009.
-
-   **Why the other options are wrong**
-
-   - (ক) Saudi Arabia: not a NATO member; it is a member of the Gulf Cooperation Council (GCC) and the OIC.
-   - (খ) Malaysia: not a NATO member; it is in ASEAN.
-   - (গ) Pakistan: not a NATO member. The USA has named it a "major non-NATO ally", which is not membership.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Founded | 4 April 1949 (North Atlantic / Washington Treaty) |
-   | Headquarters | Brussels, Belgium |
-   | Founding members | 12 |
-   | Turkey and Greece joined | 18 February 1952 |
-   | Albania joined | 2009 |
-   | Newest members | Finland (2023), Sweden (2024) |
-   | Members after Sweden joined | 32 |
-   | Article 5 | an attack on one member is an attack on all |
-
-   </details>
-
-9. **কোন দেশ থেকে “আরব বসন্ত”-এর সূচনা হয়?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) মিশর  
-   খ) তিউনিসিয়া  
-   গ) লিবিয়া  
-   ঘ) সিরিয়া
-
-   answer: খ — তিউনিসিয়া  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Tunisia.** The Arab Spring began in Tunisia after a street vendor, Mohamed Bouazizi, set himself on fire in the town of Sidi Bouzid on 17 December 2010.
-
-   **Why this is right**
-
-   The *Arab Spring* was a wave of protests and uprisings that spread across the Arab world in 2010–2011. People demanded jobs, dignity and an end to corrupt, long-ruling governments. It started in **Tunisia**: on 17 December 2010 police took away the goods of a young fruit seller, Mohamed Bouazizi. In protest he set himself on fire outside a government office in Sidi Bouzid. His act set off nationwide protests, and on 14 January 2011 President Zine el-Abidine Ben Ali fled the country. Western media called this the **Jasmine Revolution**, after Tunisia's national flower. The success in Tunisia inspired similar protests in Egypt, Libya, Yemen, Syria and Bahrain.
-
-   **Why the other options are wrong**
-
-   - (ক) Egypt: protests began there in January 2011, after Tunisia, and led to President Hosni Mubarak's resignation in February 2011.
-   - (গ) Libya: the uprising against Muammar Gaddafi started in February 2011.
-   - (ঘ) Syria: protests started in March 2011 and turned into a long civil war.
-
-   **Remember for the exam**
-
-   | Country | Outcome |
-   |---|---|
-   | Tunisia | Ben Ali fled (14 January 2011); called the Jasmine Revolution |
-   | Egypt | Hosni Mubarak resigned (February 2011) |
-   | Libya | Muammar Gaddafi overthrown and killed (2011) |
-   | Yemen | Ali Abdullah Saleh handed over power |
-   | Syria | Civil war began (2011) |
-
-   - Spark: Mohamed Bouazizi, Sidi Bouzid, 17 December 2010.
-
-   </details>
-
-10. **Which global currency is gaining traction in cross-border trade settlements as part of de-dollarization efforts?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Russian Ruble  
-   B) Chinese Yuan (Renminbi)  
-   C) Japanese Yen  
-   D) Swiss Franc
-
-   answer: B — Chinese Yuan (Renminbi)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) Chinese Yuan (Renminbi).** As some countries try to depend less on the US dollar (*de-dollarization*), the Chinese yuan is the currency whose use in settling cross-border trade has grown the most.
-
-   **Why this is right**
-
-   *De-dollarization* means countries reducing their use of the US dollar in trade, reserves and loans. The *renminbi* (RMB) is the official name of China's currency, and the *yuan* is its unit. China has pushed to "internationalize" the RMB: it set up offshore clearing banks, currency swap lines with other central banks, and its own cross-border payment system (CIPS). Countries trading heavily with China, such as Russia after the 2022 sanctions, have settled more trade in yuan. China's central bank and research by the IMF and the Reserve Bank of Australia (2026) show the yuan's share in settling China's cross-border goods trade has kept rising. Its share of total global payments is still small compared with the dollar, but it is the currency gaining the most traction in this context.
-
-   **Why the other options are wrong**
-
-   - A) Russian Ruble: Russia itself has moved trade to yuan; the ruble is not widely accepted outside Russia's own trade.
-   - C) Japanese Yen: a major reserve currency, but it is not the focus of de-dollarization efforts.
-   - D) Swiss Franc: a "safe-haven" currency for investors, not a trade-settlement alternative pushed by countries.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | China's currency | Renminbi (RMB); unit = yuan (CNY) |
-   | IMF SDR basket | US dollar, euro, Chinese yuan, Japanese yen, British pound |
-   | Yuan joined SDR basket | 2016 |
-   | China's payment system | CIPS (Cross-Border Interbank Payment System) |
-   | Global messaging network | SWIFT (based in Belgium) |
-   | Still the top world currency | US dollar |
-
-   </details>
-
-11. **Which organization formulated the European Green Deal?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) United Nations  
-   B) European Union / European Commission  
-   C) NATO  
-   D) World Bank
-
-   answer: B — European Union / European Commission  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) European Union / European Commission.** The European Green Deal was presented by the European Commission, the executive body of the European Union, on 11 December 2019.
-
-   **Why this is right**
-
-   The **European Green Deal** is the EU's long-term plan to make Europe the **first climate-neutral continent by 2050**. *Climate neutral* (or "net zero") means that the greenhouse gases a region emits are balanced by the gases it removes from the air. The *European Commission* is the EU body that proposes new laws and policies. Under President Ursula von der Leyen, the Commission presented the Green Deal on 11 December 2019. It covers energy, transport, farming, industry and biodiversity, and includes a European Climate Law that makes the 2050 target legally binding.
-
-   **Why the other options are wrong**
-
-   - A) United Nations: runs global climate talks (UNFCCC, COP meetings), but did not write the European Green Deal.
-   - C) NATO: a military alliance, not a climate policy body.
-   - D) World Bank: lends money for development and climate projects, but has no EU policy role.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Policy | European Green Deal |
-   | Made by | European Commission (EU) |
-   | Presented | 11 December 2019 |
-   | Main goal | climate neutrality by 2050 |
-   | 2030 step ("Fit for 55") | cut net emissions at least 55% from 1990 levels |
-   | Legal backing | European Climate Law |
-   | Commission President then | Ursula von der Leyen |
-
-   </details>
-
-12. **The Treaty of Westphalia (1648) is often considered foundational to modern international relations. Which principle is most associated with it?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Collective security  
-   B) Balance of power  
-   C) Sovereignty of states  
-   D) Colonial expansion
-
-   answer: C — Sovereignty of states  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) Sovereignty of states.** The Peace of Westphalia (1648) is linked with the idea that each state has full authority over its own territory and that other states should not interfere in its internal affairs. This idea is called *Westphalian sovereignty*.
-
-   **Why this is right**
-
-   The *Peace of Westphalia* is the name for two peace treaties signed in October 1648 in the cities of Osnabrück and Münster (in today's Germany). They ended the **Thirty Years' War** in the Holy Roman Empire and the **Eighty Years' War** between Spain and the Dutch Republic. The treaties recognised the territorial sovereignty of the states of the empire. *Sovereignty* means the supreme power of a state to govern itself, without outside control. Scholars of international relations treat this as the start of the modern system of equal, independent states that do not meddle in each other's domestic affairs. (Some historians say this view was built up later, but the standard textbook answer is still sovereignty.)
-
-   **Why the other options are wrong**
-
-   - A) Collective security: the idea that all states act together against an aggressor. It belongs to the League of Nations (1920) and the United Nations.
-   - B) Balance of power: important in European politics, especially after the Congress of Vienna (1815), but not the main principle tied to Westphalia.
-   - D) Colonial expansion: linked to events like the Berlin Conference (1884–85), not to Westphalia.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Year | 1648 |
-   | Cities | Osnabrück and Münster |
-   | Wars ended | Thirty Years' War; Eighty Years' War |
-   | Key principle | state sovereignty and non-interference |
-   | Term used today | Westphalian sovereignty / Westphalian system |
-
-   </details>
-
-13. **Which one of the following policies was formulated by the European Union?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
-   (a) The New Deal  
-   (b) The Belt and Road Initia  
-   (c) The Marshall Plan  
-   (d) The Green Deal
-
-   answer: d — The Green Deal  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) The Green Deal.** The European Green Deal is the European Union's policy plan, presented by the European Commission in December 2019, to make Europe climate-neutral by 2050.
-
-   **Why this is right**
-
-   The **European Green Deal** is a package of EU policies on energy, transport, industry, farming and nature. Its goal is that by 2050 the EU emits no more greenhouse gases than it removes from the air (*climate neutrality* or *net zero*). It was presented by the **European Commission**, the EU's executive body, on 11 December 2019, and it is backed by the European Climate Law.
-
-   **Why the other options are wrong**
-
-   - (a) The New Deal: a set of US programmes by President Franklin D. Roosevelt in the 1930s to fight the Great Depression.
-   - (b) The Belt and Road Initiative: China's global infrastructure and trade plan, launched by President Xi Jinping in 2013.
-   - (c) The Marshall Plan: US aid to rebuild Western Europe after World War II (from 1948). It helped Europe but was an American policy.
-
-   **Remember for the exam**
-
-   | Policy | Made by | Purpose |
-   |---|---|---|
-   | European Green Deal (2019) | European Union | climate neutrality by 2050 |
-   | New Deal (1930s) | USA (F. D. Roosevelt) | recovery from the Great Depression |
-   | Marshall Plan (1948) | USA | rebuilding Europe after WWII |
-   | Belt and Road Initiative (2013) | China | global infrastructure and trade links |
-   | Fit for 55 | European Union | cut emissions by at least 55% by 2030 (vs 1990) |
-
-   </details>
-
-14. **Which of the following is a Japanese multinational conglomerate investment company?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
-   (a) Samsung  
-   (b) Alibaba  
-   (c) Oracle  
-   (d) SoftBank
-
-   answer: d — SoftBank  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) SoftBank.** SoftBank Group Corp. is a Japanese multinational holding company based in Tokyo, best known for investing in technology companies around the world.
-
-   **Why this is right**
-
-   A *conglomerate* is a company that owns many businesses in different fields. An *investment holding company* earns mainly by owning shares in other companies. **SoftBank Group** was founded in 1981 by **Masayoshi Son** and is listed on the Tokyo Stock Exchange. It calls itself a strategic investment holding company. Its main parts include the **SoftBank Vision Fund** (a huge technology investment fund started in 2017), the Japanese telecom company SoftBank Corp., and a majority stake in the British chip designer **Arm**.
-
-   **Why the other options are wrong**
-
-   - (a) Samsung: a South Korean conglomerate (a *chaebol*), famous for electronics.
-   - (b) Alibaba: a Chinese e-commerce and technology company.
-   - (c) Oracle: an American software and database company.
-
-   **Remember for the exam**
-
-   | Company | Country | Known for |
-   |---|---|---|
-   | SoftBank | Japan | investment holding, Vision Fund, owns most of Arm |
-   | Samsung | South Korea | electronics, smartphones |
-   | Alibaba | China | e-commerce |
-   | Oracle | USA | databases and software |
-   | Sony, Toyota | Japan | electronics; cars |
-
-   - SoftBank founder: Masayoshi Son (1981).
-
-   </details>
-
-15. **Which country has no official capital city?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
-   (a) Tuvalu  
-   (b) The Marshall Island  
-   (c) Monaco  
-   (d) Nauru
-
-   answer: d — Nauru  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Nauru.** Nauru has no official capital city. Its Parliament and most government offices are in Yaren District, which is treated as the *de facto* (in practice) capital.
-
-   **Why this is right**
-
-   **Nauru** is a very small island country in the Pacific Ocean, in the region called Micronesia. It has no real cities, only districts. The country never formally named a capital by law. Because the Parliament House and most government offices are in **Yaren District**, people and reference books call Yaren the de facto capital, but it is not the official one.
-
-   **Why the other options are wrong**
-
-   - (a) Tuvalu: its capital is Funafuti.
-   - (b) The Marshall Islands: its capital is Majuro.
-   - (c) Monaco: a *city-state*, meaning the country is a single city. Its capital is Monaco itself.
-
-   **Remember for the exam**
-
-   | Country | Capital |
-   |---|---|
-   | Nauru | none official (Yaren is de facto) |
-   | Tuvalu | Funafuti |
-   | Marshall Islands | Majuro |
-   | Monaco | Monaco (city-state) |
-   | Vatican City | Vatican City (city-state) |
-   | Singapore | Singapore (city-state) |
-
-   - Smallest countries by area: Vatican City, then Monaco, then Nauru.
-
-   </details>
-
-16. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) উইনস্টন চার্চিল  
-    খ) হ্যারল্ড ম্যাকমিলান  
-    গ) অ্যান্ডি ইডেন  
-    ঘ) মার্গারেট থ্যাচার
-
-   answer: ক — উইনস্টন চার্চিল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Winston Churchill.** Winston Churchill was the Prime Minister of the United Kingdom for most of World War II, from 10 May 1940 to 26 July 1945.
-
-   **Why this is right**
-
-   When World War II started in September 1939, **Neville Chamberlain** was the British Prime Minister. After a failed British campaign in Norway, he lost the support of Parliament and resigned on 10 May 1940 — the same day Germany invaded Belgium and the Netherlands. King George VI then asked **Winston Churchill** to form a government. Churchill led a wartime coalition and became famous for his speeches that kept up British morale. He stayed Prime Minister until July 1945, when his party lost the general election to Clement Attlee's Labour Party. So the person who led Britain through almost all of the war was Churchill. (Strictly, Chamberlain was PM for the first eight months, but he is not an option.)
-
-   **Why the other options are wrong**
-
-   - (খ) Harold Macmillan: Prime Minister from 1957 to 1963, long after the war.
-   - (গ) Anthony Eden (the option misspells his first name): he was Foreign Secretary during the war, but became Prime Minister only in 1955–1957.
-   - (ঘ) Margaret Thatcher: Prime Minister from 1979 to 1990, the first woman to hold the office.
-
-   **Remember for the exam**
-
-   | British PM | Term | Note |
-   |---|---|---|
-   | Neville Chamberlain | 1937–1940 | PM when WWII began |
-   | Winston Churchill | 1940–1945, 1951–1955 | wartime leader |
-   | Clement Attlee | 1945–1951 | won the 1945 election |
-   | Anthony Eden | 1955–1957 | Suez Crisis |
-   | Harold Macmillan | 1957–1963 | |
-   | Margaret Thatcher | 1979–1990 | first woman PM |
-
-   - Churchill won the Nobel Prize in Literature (1953).
-
-   </details>
-
-17. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) আইসল্যান্ড  
-    খ) ভারত  
-    গ) নেপাল  
-    ঘ) বাংলাদেশ
-
-   answer: ঘ — বাংলাদেশ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Bangladesh.** Bangladesh became the chair of BIMSTEC on 4 April 2025, at the end of the 6th BIMSTEC Summit in Bangkok, and holds the chair for 2025–2027. So it was the chair at the time of this exam (October 2026).
-
-   BIMSTEC (Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation) is a regional group of seven countries around the Bay of Bengal. Its chair moves from one member to the next in **alphabetical order**. The outgoing chair hosts the summit and then hands over the chair. At the Bangkok summit, Thailand's Prime Minister Paetongtarn Shinawatra handed the chair to Bangladesh's Chief Adviser Professor Muhammad Yunus. The same summit adopted the *Bangkok Vision 2030*, BIMSTEC's first vision document.
-
-   **Why the other options are wrong:**
-   - (ক) Iceland — not even a member; it is in Europe, far from the Bay of Bengal.
-   - (খ) India and (গ) Nepal — both are members, but neither holds the chair now.
-
-   **Remember for the exam:**
-
-   | Fact | Detail |
-   |---|---|
-   | Founded | 6 June 1997, Bangkok Declaration |
-   | Members (7) | Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand |
-   | Secretariat | Dhaka, Bangladesh |
-   | 6th Summit | 4 April 2025, Bangkok (host: Thailand) |
-   | Current chair | Bangladesh (2025–2027) |
-   | Chair rotation | Alphabetical order |
-
-   </details>
-
-18. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) শিশু  
-    খ) উপজাতি  
-    গ) আদিবাসী  
-    ঘ) নারী
-
-   answer: ঘ — নারী  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Women.** CEDAW is the UN treaty on the rights of women. Its full name is the *Convention on the Elimination of All Forms of Discrimination Against Women*.
-
-   A *convention* is a written agreement between countries that becomes binding law for the countries that accept it. CEDAW asks member countries to remove every kind of unfair treatment (discrimination) against women — in politics, education, work, health, marriage and family life. Because it lists so many rights in one place, it is often called the **"international bill of rights for women"**. A UN body called the **CEDAW Committee** checks how well each country follows it.
-
-   **Why the other options are wrong:**
-   - (ক) Children — child rights are covered by a different treaty, the Convention on the Rights of the Child (CRC, 1989).
-   - (খ) Tribes and (গ) Indigenous people — CEDAW is not about them; indigenous rights are covered by separate UN documents.
-
-   **Remember for the exam:**
-
-   | Fact | Detail |
-   |---|---|
-   | Adopted by UN General Assembly | 18 December 1979 |
-   | Came into force | 3 September 1981 |
-   | Nickname | International bill of rights for women |
-   | Monitoring body | CEDAW Committee |
-   | Child-rights treaty | CRC, 1989 |
-
-   </details>
-
-19. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) টুভালু  
-    খ) হাইতি  
-    গ) ভ্যাটিকান সিটি  
-    ঘ) নাউরু
-
-   answer: ঘ — নাউরু  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Nauru.** Among the four options, Nauru (about 21 km²) is the smallest UN member by area. The single smallest UN member overall is **Monaco** (about 2 km²), but Monaco is not in the options.
-
-   Area means the land size of a country. The very smallest countries of the world are tiny islands or city-states. A *city-state* is a country made of just one city. Vatican City is the smallest country in the world (about 0.44 km²), but it is **not a full UN member** — it is only a *permanent observer*, which means it can attend and speak but cannot vote. So among real UN members the order is Monaco, then Nauru, then Tuvalu.
-
-   **Why the other options are wrong:**
-   - (ক) Tuvalu — about 26 km², a little larger than Nauru.
-   - (খ) Haiti — a mid-sized Caribbean country, far larger.
-   - (গ) Vatican City — smallest country in the world, but not a UN member state.
-
-   **Remember for the exam:**
-
-   | Rank (UN members by area) | Country | Area | Joined UN |
-   |---|---|---|---|
-   | 1 | Monaco | ~2 km² | 1993 |
-   | 2 | Nauru | ~21 km² | 1999 |
-   | 3 | Tuvalu | ~26 km² | 2000 |
-   | Not a member (observer) | Vatican City | ~0.44 km² | — |
-
-   </details>
-
-20. **Persona-non-grata-এর অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) সম্মানিত ব্যক্তি  
-    খ) রাষ্ট্রদূতের পদমর্যাদাহীন ব্যক্তি  
-    গ) অগ্রহণযোগ্য ব্যক্তি  
-    ঘ) মন্ত্রী পর্যায়ের ব্যক্তি
-
-   answer: গ — অগ্রহণযোগ্য ব্যক্তি  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) An unacceptable person.** *Persona non grata* is a Latin phrase that literally means "a person not welcome".
-
-   In diplomacy, a country can declare a foreign diplomat persona non grata. This means the host country no longer accepts that person. The diplomat's home country must then call the person back, or the host country may stop treating them as a diplomat. The rule comes from **Article 9 of the Vienna Convention on Diplomatic Relations (1961)**. The host country can do this **at any time** and **does not have to give a reason**. It is a strong signal of protest, often used in spying cases or diplomatic quarrels.
-
-   **Why the other options are wrong:**
-   - (ক) Respected person — the opposite meaning.
-   - (খ) Person without ambassador rank — not what the phrase means.
-   - (ঘ) Minister-level person — not what the phrase means.
-
-   **Remember for the exam:**
-   - *Persona non grata* = unwelcome person (plural: *personae non gratae*).
-   - *Persona grata* = an acceptable, welcome person.
-   - Legal basis: Article 9, Vienna Convention on Diplomatic Relations, 1961.
-   - No reason has to be given by the host state.
-
-   </details>
-
-21. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) জলবায়ু পরিবর্তন  
-    খ) পারমাণবিক অস্ত্র নিয়োগ  
-    গ) মরুকরণ রোধ  
-    ঘ) আন্তর্জাতিক নদীসমূহের পানির হিস্যা বণ্টন
-
-   answer: ক — জলবায়ু পরিবর্তন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Climate change.** The Kyoto Protocol is an international treaty that made rich, industrialised countries cut their greenhouse gas emissions to fight climate change.
-
-   *Greenhouse gases* (such as carbon dioxide and methane) trap heat in the air and warm the Earth. The Kyoto Protocol was adopted in **Kyoto, Japan, on 11 December 1997** and came into force on **16 February 2005**. It is an add-on to the 1992 **UNFCCC** (United Nations Framework Convention on Climate Change), the main UN climate treaty. Its first commitment period (the years in which countries had to meet targets) was 2008–2012. The **Doha Amendment** (2012) added a second period up to 2020. It was later followed by the **Paris Agreement** (2015).
-
-   **Why the other options are wrong:**
-   - (খ) Nuclear weapons — handled by treaties such as the NPT, not Kyoto.
-   - (গ) Stopping desertification — that is the UN Convention to Combat Desertification (UNCCD).
-   - (ঘ) Sharing water of international rivers — not the subject of Kyoto.
-
-   **Remember for the exam:**
-
-   | Agreement | Year | Topic |
-   |---|---|---|
-   | UNFCCC | 1992 | Parent climate treaty |
-   | Kyoto Protocol | 1997 (in force 2005) | Binding emission cuts for rich countries |
-   | Doha Amendment | 2012 | Second period to 2020 |
-   | Paris Agreement | 2015 | Climate change, all countries |
-   | Montreal Protocol | 1987 | Ozone layer |
-
-   </details>
-
-22. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) কানাডা  
-    খ) ফ্রান্স  
-    গ) পোল্যান্ড  
-    ঘ) জার্মানি
-
-   answer: ঘ — জার্মানি  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Germany.** In Germany the head of government is called the **Chancellor** (German: *Bundeskanzler*).
-
-   Many countries have two top posts. The *head of state* is the symbolic leader of the country, and the *head of government* runs the government day to day. In Germany the head of state is the **Federal President**, while real executive power lies with the **Chancellor**, who is elected by the parliament (the Bundestag). At the time of this exam (October 2026) the Chancellor was **Friedrich Merz**, who took office on 6 May 2025 after Olaf Scholz. Austria also uses the title Chancellor for its head of government.
-
-   **Why the other options are wrong:**
-   - (ক) Canada — head of government is the Prime Minister.
-   - (খ) France — the President is the most powerful post; the head of government is the Prime Minister.
-   - (গ) Poland — head of government is the Prime Minister.
-
-   **Remember for the exam:**
-
-   | Country | Head of government title |
-   |---|---|
-   | Germany | Chancellor |
-   | Austria | Chancellor |
-   | United Kingdom | Prime Minister |
-   | USA | President (also head of state) |
-   | France | Prime Minister (President is head of state) |
-
-   - Germany's Chancellor: Friedrich Merz (since 6 May 2025); before him Olaf Scholz (2021–2025).
-
-   </details>
-
-23. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) তুরস্ক  
-    খ) মেক্সিকো  
-    গ) সিউল  
-    ঘ) বার্লিন
-
-   answer: ক — তুরস্ক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Turkey (Türkiye).** COP31, the 2026 UN climate change conference, was held in **Antalya, Türkiye**, on 9–20 November 2026.
-
-   *COP* stands for **Conference of the Parties**. It is the yearly meeting of all countries that have joined the UN climate treaty (UNFCCC). Both Türkiye and Australia wanted to host COP31. At COP30 in Belém, Brazil, they made a deal: **Türkiye hosts and holds the COP presidency**, while **Australia leads the negotiations** as "President of Negotiations". The talks centred on a proposed "Antalya Pact", and countries were sharply divided over fossil fuels and climate money.
-
-   **Why the other options are wrong:**
-   - (খ) Mexico — did not host COP31.
-   - (গ) Seoul — a city in South Korea, not the host.
-   - (ঘ) Berlin — a city in Germany; the UNFCCC secretariat is in Bonn, not Berlin, and Berlin did not host COP31.
-
-   **Remember for the exam:**
-
-   | COP | Year | Host |
-   |---|---|---|
-   | COP28 | 2023 | Dubai, UAE |
-   | COP29 | 2024 | Baku, Azerbaijan |
-   | COP30 | 2025 | Belém, Brazil |
-   | COP31 | 2026 | Antalya, Türkiye (Australia leads negotiations) |
-
-   </details>
-
-24. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) রাশিয়া  
-    খ) সৌদি আরব  
-    গ) মরক্কো  
-    ঘ) স্পেন
-
-   answer: খ — সৌদি আরব  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Saudi Arabia.** FIFA named Saudi Arabia as the sole host of the 2034 men's World Cup on 11 December 2024.
-
-   The decision was taken at an online *Extraordinary FIFA Congress* (a special meeting of all FIFA member associations). Saudi Arabia was the only bidder, so it was chosen by *acclamation* — approval by general agreement instead of a formal count of votes. It will be the first time a single country hosts the enlarged 48-team tournament. At the same meeting FIFA confirmed the 2030 hosts.
-
-   **Why the other options are wrong:**
-   - (ক) Russia — hosted the 2018 World Cup, not 2034.
-   - (গ) Morocco and (ঘ) Spain — they are co-hosts of the **2030** World Cup (with Portugal), not 2034.
-
-   **Remember for the exam:**
-
-   | World Cup | Host(s) |
-   |---|---|
-   | 2018 | Russia |
-   | 2022 | Qatar |
-   | 2026 | USA, Canada, Mexico (first 48-team edition) |
-   | 2030 | Spain, Portugal, Morocco |
-   | 2034 | Saudi Arabia |
-
-   </details>
-
-25. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) নিউইয়র্ক  
-    খ) লন্ডন  
-    গ) জেনেভা  
-    ঘ) প্যারিস
-
-   answer: ক — নিউইয়র্ক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) New York.** UNICEF's headquarters is in New York City, USA.
-
-   UNICEF is the UN agency that works for children — their health, food, education and protection. It was created on **11 December 1946** as the *United Nations International Children's Emergency Fund*, to help children after the Second World War. Its name was later shortened to the *United Nations Children's Fund*, but the old short form "UNICEF" was kept. It won the **Nobel Peace Prize in 1965**.
-
-   **Why the other options are wrong:**
-   - (খ) London — not UNICEF's headquarters.
-   - (গ) Geneva — hosts many UN bodies (WHO, UNHCR), but not UNICEF.
-   - (ঘ) Paris — headquarters of UNESCO, not UNICEF.
-
-   **Remember for the exam:**
-
-   | Agency | Headquarters |
-   |---|---|
-   | UNICEF | New York |
-   | UNDP | New York |
-   | UNESCO | Paris |
-   | WHO | Geneva |
-   | FAO | Rome |
-
-   - UNICEF founded: 11 December 1946; Nobel Peace Prize: 1965.
-
-   </details>
-
-26. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) টরন্টো, কানাডা  
-    খ) আমস্টারডাম, নেদারল্যান্ড  
-    গ) লন্ডন, যুক্তরাজ্য  
-    ঘ) নিউইয়র্ক, যুক্তরাষ্ট্র
-
-   answer: ঘ — নিউইয়র্ক, যুক্তরাষ্ট্র  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) New York, USA.** UNDP has its headquarters in New York City, inside the UN headquarters area.
-
-   UNDP (United Nations Development Programme) is the UN's main agency for development. It helps poorer countries reduce poverty, build better governments and respond to crises. It was created in **1965** by joining two older UN programmes. Every year it publishes the **Human Development Report**, which ranks countries by the **Human Development Index (HDI)** — a score based on health, education and income.
-
-   **Why the other options are wrong:**
-   - (ক) Toronto, Canada — no UN agency headquarters of this kind; Canada's Montreal hosts ICAO.
-   - (খ) Amsterdam, Netherlands — the Netherlands' UN-related bodies (like the International Court of Justice) are in The Hague, not Amsterdam.
-   - (গ) London, UK — hosts the IMO, not UNDP.
-
-   **Remember for the exam:**
-   - UNDP: founded 1965, HQ New York, publishes the Human Development Report and HDI.
-   - Other New York–based UN bodies: UN Secretariat, UNICEF, UN Women, UNFPA.
-   - International Court of Justice: The Hague, Netherlands.
-
-   </details>
-
-27. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) ২৬ জুন ১৯৪৫  
-    খ) ২৪ অক্টোবর ১৯৪৫  
-    গ) ১০ ডিসেম্বর ১৯৪৫  
-    ঘ) ২০ জানুয়ারি ১৯৪৬
-
-   answer: খ — ২৪ অক্টোবর ১৯৪৫  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 24 October 1945.** The UN Charter came into force on 24 October 1945, and that day is celebrated every year as **United Nations Day**.
-
-   The *UN Charter* is the founding treaty of the United Nations — like a constitution for the organisation. It was drafted at the **San Francisco Conference** (April–June 1945) and **signed on 26 June 1945**. But signing alone does not make a treaty active. It came into force only after enough countries, including the five big powers, had *ratified* it (formally approved it at home). That happened on 24 October 1945, so the UN officially began on that day.
-
-   **Why the other options are wrong:**
-   - (ক) 26 June 1945 — the day the Charter was **signed**, not the day it came into force.
-   - (গ) 10 December 1945 — no link; 10 December is Human Rights Day (from 1948).
-   - (ঘ) 20 January 1946 — no link to the Charter's start.
-
-   **Remember for the exam:**
-
-   | Fact | Detail |
-   |---|---|
-   | Signed | 26 June 1945, San Francisco |
-   | In force / UN founded | 24 October 1945 |
-   | Original members | 51 |
-   | Structure | Preamble + 19 chapters + 111 articles |
-   | UN Day | 24 October |
-
-   </details>
-
-28. **The President of the 81st Session of the United Nations General Assembly was from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
-   (a) South Africa  
-   (b) Portugal  
-   (c) South Korea  
-   (d) Bangladesh
-
-   answer: d — Bangladesh  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Bangladesh.** Khalilur Rahman, Bangladesh's Foreign Minister, was elected President of the 81st session of the UN General Assembly on 2 June 2026.
-
-   The **UN General Assembly (UNGA)** is the main meeting of all 193 UN members. Its President serves for one year, and the post **rotates among five regional groups**. The 81st session's turn belonged to the **Asia-Pacific Group**, not the African Group. Two Asia-Pacific candidates stood: Khalilur Rahman of Bangladesh and Andreas Kakouris of Cyprus. In a secret ballot, Rahman won with 99 votes out of 190 ballots. He took office when the session opened on **8 September 2026**, about a month before this exam.
-
-   **Why the other options are wrong:**
-   - (a) South Africa — the African Group's turn was the 79th session (Philemon Yang of Cameroon), and South Africa was not a candidate.
-   - (b) Portugal — Western group; its turn was the 80th session (Annalena Baerbock of Germany).
-   - (c) South Korea — Asia-Pacific, but not a candidate this time.
-
-   **Remember for the exam:**
-
-   | UNGA session | President | Country | Regional group |
-   |---|---|---|---|
-   | 79th (2024–25) | Philemon Yang | Cameroon | African |
-   | 80th (2025–26) | Annalena Baerbock | Germany | Western European and Others |
-   | 81st (2026–27) | Khalilur Rahman | Bangladesh | Asia-Pacific |
-
-   - Earlier Bangladeshi UNGA President: Humayun Rasheed Choudhury, 41st session (1986).
-
-   </details>
-
-29. **The Republic গ্রন্থটি কার লেখা?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Aristotle  
-   খ. Plato  
-   গ. Socrates  
-   ঘ. Homer
-
-   answer: খ — Plato  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Plato.** *The Republic* was written by the ancient Greek philosopher Plato, around 375 BC.
-
-   The book is a *Socratic dialogue* — a conversation in which Plato's teacher **Socrates** is the main speaker. It asks one big question: **what is justice?** To answer it, Plato describes an *ideal state* (he calls it Kallipolis) ruled by **philosopher-kings** — wise rulers trained in philosophy. The book also contains the famous **Allegory of the Cave**, a story about people who mistake shadows for reality.
-
-   **Why the other options are wrong:**
-   - (ক) Aristotle — Plato's student; his main political book is *Politics*.
-   - (গ) Socrates — wrote nothing himself; he appears as a speaker in Plato's books.
-   - (ঘ) Homer — epic poet who wrote the *Iliad* and the *Odyssey*.
-
-   **Remember for the exam:**
-
-   | Thinker | Famous work |
-   |---|---|
-   | Plato | *The Republic* |
-   | Aristotle | *Politics* (called the "father of political science") |
-   | Homer | *Iliad*, *Odyssey* |
-   | Machiavelli | *The Prince* |
-
-   - Teacher–student chain: Socrates → Plato → Aristotle.
-
-   </details>
-
-30. **The Last Supper চিত্রকর্মটির শিল্পী কে?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Pablo Picasso  
-   খ. Michelangelo  
-   গ. Leonardo da Vinci  
-   ঘ. Vincent van Gogh
-
-   answer: গ — Leonardo da Vinci  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Leonardo da Vinci.** *The Last Supper* was painted by the Italian Renaissance artist Leonardo da Vinci, around 1495–1498.
-
-   The painting shows Jesus at his last meal with his twelve apostles, at the moment he says one of them will betray him. It is a huge **mural** (a painting made directly on a wall) in the dining hall of the **Convent of Santa Maria delle Grazie in Milan, Italy**. It was ordered by **Ludovico Sforza**, the Duke of Milan. Leonardo did not use the normal *fresco* method (painting on wet plaster). He used tempera on a dry wall, so the paint began to flake off soon after.
-
-   **Why the other options are wrong:**
-   - (ক) Pablo Picasso — 20th-century Spanish painter, known for *Guernica*.
-   - (খ) Michelangelo — painted the Sistine Chapel ceiling and carved *David*.
-   - (ঘ) Vincent van Gogh — Dutch painter of *The Starry Night*.
-
-   **Remember for the exam:**
-
-   | Artwork | Artist |
-   |---|---|
-   | *The Last Supper*, *Mona Lisa* | Leonardo da Vinci |
-   | Sistine Chapel ceiling, *David* | Michelangelo |
-   | *Guernica* | Pablo Picasso |
-   | *The Starry Night*, *Sunflowers* | Vincent van Gogh |
-
-   </details>
-
-31. **What is the capital city of Australia?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
-   (a) Sydney  
-   (b) Melbourne  
-   (c) Canberra  
-   (d) Perth
-
-   answer: c — Canberra  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Canberra.** Canberra is the capital city of Australia.
-
-   Canberra is a **planned city**, built on purpose to be the capital. In the early 1900s Sydney and Melbourne, the two biggest cities, both wanted to be the capital. As a compromise, a new city was built between them. Canberra was founded and named in **1913**, designed by the American architects **Walter Burley Griffin and Marion Mahony Griffin**. Melbourne served as the temporary seat of government until the Parliament moved to Canberra in **1927**. Canberra lies in the **Australian Capital Territory (ACT)**.
-
-   **Why the other options are wrong:**
-   - (a) Sydney — Australia's best-known city, but not the capital.
-   - (b) Melbourne — was only the temporary seat of government (until 1927).
-   - (d) Perth — capital of the state of Western Australia, not of the country.
-
-   **Remember for the exam:**
-   - Planned capitals like Canberra: Brasília (Brazil), Abuja (Nigeria), Islamabad (Pakistan), Naypyidaw (Myanmar).
-   - Australia's currency: Australian dollar.
-   - Canberra's territory: Australian Capital Territory (ACT).
-
-   </details>
-
-32. **Where is the headquarters of SAARC (South Asian Association for Regional Cooperation) located?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
-   (a) Dhaka  
-   (b) New Delhi  
-   (c) Kathmandu  
-   (d) Colombo
-
-   answer: c — Kathmandu  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Kathmandu.** The SAARC Secretariat is in Kathmandu, the capital of Nepal.
-
-   SAARC (South Asian Association for Regional Cooperation) is a group of eight South Asian countries that work together on trade, culture and development. SAARC itself was founded at the first summit in **Dhaka on 8 December 1985**. The *Secretariat* — the permanent office that runs its daily work — was set up later, in **Kathmandu on 16 January 1987**. Its first Secretary-General was **Abul Ahsan** of Bangladesh. The idea of SAARC was first put forward by Bangladesh's President Ziaur Rahman.
-
-   **Why the other options are wrong:**
-   - (a) Dhaka — SAARC was founded here, but the Secretariat is not here (Dhaka hosts the BIMSTEC Secretariat).
-   - (b) New Delhi — not the SAARC headquarters.
-   - (d) Colombo — not the SAARC headquarters.
-
-   **Remember for the exam:**
-
-   | Fact | Detail |
-   |---|---|
-   | Founded | 8 December 1985, Dhaka |
-   | Secretariat | Kathmandu, Nepal (since 16 January 1987) |
-   | First Secretary-General | Abul Ahsan (Bangladesh) |
-   | Members (8) | Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka |
-   | Newest member | Afghanistan (2007) |
-
-   </details>
-
-33. **Where is the headquarters of the World Bank located?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
-   (a) New York  
-   (b) Washington D.C.  
-   (c) Geneva  
-   (d) London
-
-   answer: b — Washington D.C.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Washington D.C.** The World Bank's headquarters is in Washington, D.C., USA.
-
-   The World Bank lends money and gives advice to developing countries for projects like roads, schools and power plants. It was created at the **Bretton Woods Conference in July 1944**, together with the **IMF** (International Monetary Fund). These two are called the *Bretton Woods twins*, and **both are headquartered in Washington, D.C.** The World Bank Group has five parts: IBRD, IDA, IFC, MIGA and ICSID.
-
-   **Why the other options are wrong:**
-   - (a) New York — headquarters of the United Nations, not the World Bank.
-   - (c) Geneva — hosts the WTO and WHO.
-   - (d) London — not the World Bank's headquarters.
-
-   **Remember for the exam:**
-
-   | Organisation | Headquarters |
-   |---|---|
-   | World Bank | Washington, D.C. |
-   | IMF | Washington, D.C. |
-   | United Nations | New York |
-   | WTO | Geneva |
-   | Asian Development Bank | Manila |
-
-   - World Bank Group's five institutions: IBRD (1944), IFC (1956), IDA (1960), ICSID (1965), MIGA (1988).
-
-   </details>
-
-34. **Which index is primarily used to measure the inflation rate in a country?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
-   (a) GDP  
-   (b) CPI  
-   (c) FDI  
-   (d) HDI
-
-   answer: b — CPI  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) CPI.** Inflation is usually measured with the **Consumer Price Index (CPI)**.
-
-   *Inflation* means a general rise in prices over time, so the same money buys less. The CPI tracks the prices of a fixed **basket of goods and services** that ordinary households buy — food, rent, clothes, transport, medicine and so on. Each item gets a *weight* according to how much households spend on it. The index is set to **100 in a base year**. The **inflation rate** is the percentage change in the CPI, for example from one year to the next. In Bangladesh, the Bangladesh Bureau of Statistics (BBS) publishes the CPI and inflation figures.
-
-   **Why the other options are wrong:**
-   - (a) GDP — measures the total value of goods and services a country produces, not price change.
-   - (c) FDI — Foreign Direct Investment, money invested by foreigners in a country's businesses.
-   - (d) HDI — Human Development Index, measures health, education and income (published by UNDP).
-
-   **Remember for the exam:**
-   - Inflation rate = $\frac{CPI_{now} - CPI_{before}}{CPI_{before}} \times 100$
-   - Other price measures: Wholesale Price Index (WPI), Producer Price Index (PPI), GDP deflator.
-   - Opposite of inflation: *deflation* (prices falling).
-
-   </details>
-
-35. **Who won Nobel Peace prize in 2024?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) David Baker  
-   (b) John Jumper  
-   (c) Nihon Hidankyo  
-   (d) Gary Ruvkun
-
-   answer: c — Nihon Hidankyo  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Nihon Hidankyo.** The 2024 Nobel Peace Prize went to Nihon Hidankyo, a Japanese group of atomic-bomb survivors.
-
-   Nihon Hidankyo (Japan Confederation of A- and H-Bomb Sufferers Organizations) is a grassroots movement of **hibakusha** — the survivors of the 1945 atomic bombings of **Hiroshima and Nagasaki**. For decades its members have told their own stories to show the world the human cost of nuclear weapons. The Norwegian Nobel Committee honoured it for its **efforts to achieve a world free of nuclear weapons**. The prize was announced on 11 October 2024 and presented in Oslo on 10 December 2024.
-
-   **Why the other options are wrong:**
-   - (a) David Baker — won the 2024 Nobel Prize in **Chemistry** (protein design).
-   - (b) John Jumper — shared the 2024 **Chemistry** prize (protein structure prediction, AlphaFold) with Demis Hassabis.
-   - (d) Gary Ruvkun — won the 2024 Nobel Prize in **Medicine** with Victor Ambros (microRNA).
-
-   **Remember for the exam:**
-   - 2024 Peace: Nihon Hidankyo (Japan).
-   - 2023 Peace: Narges Mohammadi (Iran).
-   - The Peace Prize is awarded in **Oslo, Norway**; all other Nobel prizes are awarded in Stockholm, Sweden.
-   - Bangladesh's Nobel Peace laureates: Muhammad Yunus and Grameen Bank (2006).
-
-   </details>
-
-36. **Strasbourg belongs to which country?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) France  
-   (b) Germany  
-   (c) Canada  
-   (d) Russia
-
-   answer: a — France  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) France.** Strasbourg is a city in north-eastern France, in the Alsace area of the Grand Est region.
-
-   Strasbourg sits on the **Rhine river**, right on the border with Germany, which is why people sometimes guess Germany. Over history the city passed between France and Germany several times, but today it is French. It is one of the most important "European" cities, because it is the **official seat of the European Parliament** and the home of the **Council of Europe** and the **European Court of Human Rights**.
-
-   **Why the other options are wrong:**
-   - (b) Germany — Strasbourg is just across the Rhine from Germany, but it belongs to France.
-   - (c) Canada and (d) Russia — no link to Strasbourg.
-
-   **Remember for the exam:**
-
-   | City | Major European body |
-   |---|---|
-   | Strasbourg (France) | European Parliament (official seat), Council of Europe, European Court of Human Rights |
-   | Brussels (Belgium) | European Commission, NATO |
-   | Luxembourg | Court of Justice of the EU |
-   | Frankfurt (Germany) | European Central Bank |
-   | The Hague (Netherlands) | International Court of Justice |
-
-   </details>
-
-37. **When will Bangladesh exit from the LDC category?[ বাংলাদেশ কখন LDC ক্যাটাগরি থেকে বের হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) 2024  
-   (b) 2025  
-   (c) 2026  
-   (d) 2027
-
-   answer: c — 2026  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 2026.** At the time of this exam (October 2024), Bangladesh was scheduled to leave the Least Developed Country (LDC) group on **24 November 2026**.
-
-   The **LDC** category is a UN list of the world's poorest and weakest economies. Countries on it get special help, such as duty-free market access and cheaper loans. A country *graduates* (leaves the list) when it meets the UN's thresholds on income, human assets and economic vulnerability. Bangladesh first met all three criteria in 2018 and again in 2021. Its graduation was first set for 2024, then moved to 2026 because of the COVID-19 pandemic. **Later update:** the new government asked for more time, and in 2026 the UN deferred Bangladesh's graduation by three years, to **24 November 2029**. So the answer is 2026 as of the exam date, but the current date is 2029.
-
-   **Why the other options are wrong:**
-   - (a) 2024 — the original target, later moved to 2026 because of COVID-19.
-   - (b) 2025 and (d) 2027 — never set as Bangladesh's graduation date.
-
-   **Remember for the exam:**
-   - Three LDC criteria: per-capita income (GNI), Human Assets Index (HAI), Economic Vulnerability Index (EVI).
-   - Bangladesh joined the LDC list in 1975.
-   - Graduation date: 2024 → 2026 (COVID) → 2029 (deferred in 2026).
-   - Body that reviews LDCs: UN Committee for Development Policy (CDP).
-
-   </details>
-
-38. **The documentary film based on the liberation war, ‘Rupali Shoikot’ was directed by— [ মুক্তিযুদ্ধভিত্তিক ডকুমেন্টারি ‘রুপালি সৈকত’ পরিচালনা করেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) Alamgir Kabir  
-   (b) Tanvir Mokammel  
-   (c) Zahir Raihan  
-   (d) Tareq Masood
-
-   answer: a — Alamgir Kabir  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Alamgir Kabir.** *Rupali Saikate* ("The Silver Beach", 1979) was written and directed by the Bangladeshi filmmaker Alamgir Kabir.
-
-   Alamgir Kabir was a freedom fighter, journalist and one of the most important directors of Bangladeshi cinema. He is known for serious films about society and the Liberation War, such as **Dhire Bohe Meghna** (1973). *Rupali Saikate* stars Bulbul Ahmed and Jayshree Kabir, and its story is set against the struggle for independence. Note that it is really a **feature film** (a story film with actors), not a documentary, so the question's wording is loose — but the director is still Alamgir Kabir.
-
-   **Why the other options are wrong:**
-   - (b) Tanvir Mokammel — a later director known for Liberation War documentaries and films such as *Nodir Naam Modhumoti*.
-   - (c) Zahir Raihan — made the famous 1971 documentary *Stop Genocide* and the film *Jibon Theke Neya*.
-   - (d) Tareque Masud — made the documentary *Muktir Gaan* and the film *Matir Moina*.
-
-   **Remember for the exam:**
-
-   | Work | Director |
-   |---|---|
-   | *Dhire Bohe Meghna*, *Rupali Saikate* | Alamgir Kabir |
-   | *Stop Genocide*, *Jibon Theke Neya* | Zahir Raihan |
-   | *Muktir Gaan*, *Matir Moina* | Tareque Masud |
-   | *Nodir Naam Modhumoti* | Tanvir Mokammel |
-
-   </details>
-
-39. **The highest densely populated country of the world is— [ বিশ্বের সবচেয়ে ঘনবসতি দেশ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) Bangladesh  
-   (b) China  
-   (c) Monaco  
-   (d) Indonesia
-
-   answer: c — Monaco  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Monaco.** Monaco is the most densely populated country in the world, with roughly 18,000–19,000 people per square kilometre.
-
-   *Population density* means how many people live in each square kilometre of land. Monaco is a tiny **city-state** (a country made of one city) on the Mediterranean coast next to France. Its area is only about **2 km²**, yet nearly 39,000 people live there, so the crowding is extreme. Among large countries (not city-states), **Bangladesh** is the most densely populated, which is why many students pick it — but in absolute terms Monaco is far ahead.
-
-   **Why the other options are wrong:**
-   - (a) Bangladesh — the most crowded large country, but its density is much lower than Monaco's.
-   - (b) China — huge population, but also a huge area, so its density is fairly low.
-   - (d) Indonesia — large population spread over many islands; density is much lower.
-
-   **Remember for the exam:**
-   - Most densely populated country: Monaco.
-   - Most densely populated large country: Bangladesh.
-   - Least densely populated country: Mongolia.
-   - Monaco: area ~2 km², capital Monaco, UN member since 1993, second-smallest country after Vatican City.
-
-   </details>
-
-40. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) Japan  
-   (b) France  
-   (c) United Kingdom  
-   (d) United States
-
-   answer: b — France  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) France.** The 2024 Summer Olympics were held in **Paris, France**, from 26 July to 11 August 2024.
-
-   The Summer Olympics are held every four years. Paris had hosted them twice before, in **1900 and 1924**, so 2024 made it only the second city (after London) to host the Summer Games three times. Most events were in Paris, some in other French cities, and the surfing contest was held in **Tahiti** (French Polynesia).
-
-   **Why the other options are wrong:**
-   - (a) Japan — Tokyo hosted the 2020 Games, which were held in 2021 because of COVID-19.
-   - (c) United Kingdom — London hosted in 2012.
-   - (d) United States — Los Angeles will host the 2028 Games.
-
-   **Remember for the exam:**
-
-   | Year | Summer Olympics host |
-   |---|---|
-   | 2012 | London, UK |
-   | 2016 | Rio de Janeiro, Brazil |
-   | 2020 (held 2021) | Tokyo, Japan |
-   | 2024 | Paris, France |
-   | 2028 | Los Angeles, USA |
-
-   - Cities that hosted the Summer Games three times: London (1908, 1948, 2012) and Paris (1900, 1924, 2024).
-
-   </details>
-
-41. **Martin Cooper is known for his invention of—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
-   (a) Digital Camera  
-   (b) X-ray  
-   (c) Solar Energy  
-   (d) Mobile Phone
-
-   answer: d — Mobile Phone  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first call on a handheld mobile phone on **3 April 1973**.
-
-   Before this, "mobile" phones were heavy units fixed inside cars. Cooper led the Motorola team that built a phone a person could carry in one hand — the **DynaTAC**. Standing on a street in New York, he called his rival Joel Engel at AT&T's Bell Labs to show that Motorola had got there first. The phone was large and heavy, and the commercial version (**DynaTAC 8000X**) went on sale only in **1983**. For this work Cooper is called the **"father of the mobile phone"**.
-
-   **Why the other options are wrong:**
-   - (a) Digital Camera — invented by Steven Sasson at Kodak (1975).
-   - (b) X-ray — discovered by Wilhelm Röntgen (1895).
-   - (c) Solar Energy — not invented by one person; Cooper had nothing to do with it.
-
-   **Remember for the exam:**
-
-   | Invention | Inventor |
-   |---|---|
-   | Handheld mobile phone | Martin Cooper (Motorola, 1973) |
-   | Telephone | Alexander Graham Bell |
-   | X-ray | Wilhelm Röntgen |
-   | Digital camera | Steven Sasson |
-   | Email | Ray Tomlinson |
-
-   </details>
-
-42. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) Elon Musk  
-   (b) Eric Yuan  
-   (c) Ray Tomlinson  
-   (d) Larry Page
-
-   answer: a — Elon Musk  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Elon Musk.** Elon Musk founded SpaceX in **2002** in California.
-
-   SpaceX (Space Exploration Technologies Corp.) is a private American company that builds rockets and spacecraft. Its big idea is **reusable rockets** — landing the rocket's first stage after launch so it can fly again, which makes spaceflight much cheaper. Its main products are the **Falcon 9** rocket, the **Dragon** spacecraft (which carries cargo and astronauts to the International Space Station) and **Starship**, the largest rocket ever flown. It also runs **Starlink**, a network of satellites that gives internet from space. The company is now based at **Starbase, Texas**.
-
-   **Why the other options are wrong:**
-   - (b) Eric Yuan — founder of **Zoom** (video meetings).
-   - (c) Ray Tomlinson — sent the first **email** and chose the @ sign for addresses.
-   - (d) Larry Page — co-founder of **Google** with Sergey Brin.
-
-   **Remember for the exam:**
-
-   | Company | Founder(s) |
-   |---|---|
-   | SpaceX, Tesla (early leader) | Elon Musk |
-   | Blue Origin, Amazon | Jeff Bezos |
-   | Google | Larry Page, Sergey Brin |
-   | Zoom | Eric Yuan |
-   | Facebook (Meta) | Mark Zuckerberg |
-
-   </details>
-
-43. **What is the name of the data center that EU unveils to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
-   (a) Tulip  
-   (b) Metro  
-   (c) Game Changer  
-   (d) None of these
-
-   answer: d — None of these  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) None of these.** The EU's data centre for evidence of crimes in Ukraine is called the **Core International Crimes Evidence Database (CICED)**. None of the printed names is correct.
-
-   In February 2023, one year after Russia's full-scale invasion of Ukraine, **Eurojust** — the EU agency that helps national prosecutors work together, based in The Hague — unveiled a new database to **preserve, store and analyse evidence** of core international crimes. *Core international crimes* means genocide, crimes against humanity and war crimes. Prosecutors from EU countries and partner countries can upload photos, videos, satellite and drone images, witness statements and forensic reports through a secure connection. Eurojust's president described it as a **"game changer"** for investigations, and news headlines repeated that phrase.
-
-   **Why the other options are wrong:**
-   - (a) Tulip — no source names the data centre "Tulip".
-   - (b) Metro — not its name.
-   - (c) Game Changer — only a description used by Eurojust's president and in headlines, not the official name.
-
-   **Remember for the exam:**
-   - Data centre name: Core International Crimes Evidence Database (CICED).
-   - Run by: Eurojust (EU Agency for Criminal Justice Cooperation), The Hague.
-   - Unveiled: February 2023.
-   - Legal basis: an EU regulation of 2022 that allowed Eurojust to store such evidence.
-   - Core international crimes: genocide, crimes against humanity, war crimes.
-
-   </details>
-
-44. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
-   i. ওজোন দিবস কত তারিখ?  
-   ii. বিশ্ব সাক্ষরতা দিবস কত তারিখ?  
-   iii. জার্মানির বর্তমান চ্যান্সেলর এর নাম কি?  
-   iv. বাংলাদেশকে স্বীকৃতিদানকারী প্রথম আফ্রিকান দেশ কোনটি?  
-   v. সর্বশেষ জনশুমারী অনুযায়ী বাংলাদেশের সাক্ষরতার হার কত?
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answers:** (i) 16 September (ii) 8 September (iii) Olaf Scholz — at the exam date, July 2024 (iv) Senegal (v) about 74.66%.
-
-   This is a set of five short general-knowledge questions with no options.
-
-   - **(i) Ozone Day — 16 September.** Its full name is the *International Day for the Preservation of the Ozone Layer*. It marks the day in **1987** when countries signed the **Montreal Protocol**, the treaty that phases out the chemicals that damage the ozone layer (the layer of gas high in the sky that blocks harmful ultraviolet rays). It was first observed in 1994.
-   - **(ii) International Literacy Day — 8 September.** *Literacy* means the ability to read and write. **UNESCO** declared this day in 1966, and it was first celebrated in 1967.
-   - **(iii) Chancellor of Germany — Olaf Scholz.** He was Chancellor from December 2021 to 6 May 2025, so he was the right answer in July 2024. **Friedrich Merz** has been Chancellor since 6 May 2025.
-   - **(iv) First African country to recognise Bangladesh — Senegal.** Bhutan was the first country in the world to recognise Bangladesh (6 December 1971).
-   - **(v) Literacy rate in the latest census — about 74.66%.** This figure comes from the preliminary report of the *Population and Housing Census 2022* and counts people aged 7 and above (men 76.56%, women 72.82%). The key's "about 74.7%" is this number rounded.
-
-   **Remember for the exam:**
-
-   | Day | Date |
-   |---|---|
-   | International Literacy Day | 8 September |
-   | Ozone Day | 16 September |
-   | UN Day | 24 October |
-   | Human Rights Day | 10 December |
-
-   - First country to recognise Bangladesh: Bhutan; first African country: Senegal.
-
-   </details>
-
-45. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ৫  
-   খ) ৭  
-   গ) ৯  
-   ঘ) ৬
-
-   answer: ক — ৫  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) 5.** The UN Security Council has five permanent members: the **USA, UK, Russia, France and China**.
-
-   The **Security Council** is the UN body responsible for keeping international peace and security. Its decisions can be binding on all UN members. It has **15 members in total**: the 5 permanent members (often called the **P5**) and **10 non-permanent members** elected by the General Assembly for **two-year terms**. Each permanent member has a **veto** — the power to block a decision on its own by voting "no".
-
-   **Why the other options are wrong:**
-   - (খ) 7, (গ) 9 and (ঘ) 6 — the Charter names exactly five permanent members.
-
-   **Remember for the exam:**
-
-   | Fact | Detail |
-   |---|---|
-   | Total members | 15 |
-   | Permanent (P5) | USA, UK, Russia, France, China |
-   | Non-permanent | 10, elected for 2 years |
-   | Special power of P5 | Veto |
-   | Headquarters | New York |
-
-   </details>
-
-46. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) সত্যজিত রায়  
-   খ) জহির রায়হান  
-   গ) সুকুমার সেন  
-   ঘ) রবীন্দ্রনাথ
-
-   answer: ক — সত্যজিত রায়  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Satyajit Ray.** Satyajit Ray received an **Honorary Academy Award (Oscar)** in **1992**, becoming the first Bengali — and the first Indian filmmaker — to be given this honour.
-
-   Satyajit Ray (1921–1992) was a great Bengali film director from Kolkata, famous for the *Apu Trilogy* (beginning with *Pather Panchali*, 1955). The Academy gave him a lifetime honorary Oscar for his rare mastery of film and his deep humanitarian outlook. He was too ill to travel, so he accepted the award by video from his hospital bed in Kolkata on 30 March 1992; it was presented by Audrey Hepburn. He died a few weeks later, on 23 April 1992.
-
-   **Why the other options are wrong:**
-   - (খ) Zahir Raihan — a famous Bangladeshi filmmaker (*Jibon Theke Neya*, *Stop Genocide*), but he never won an Oscar.
-   - (গ) Sukumar Sen — not an Oscar winner.
-   - (ঘ) Rabindranath Tagore — won the **Nobel Prize in Literature (1913)**, not an Oscar.
-
-   **Remember for the exam:**
-   - Satyajit Ray: Honorary Oscar, 1992; first film *Pather Panchali* (1955); died 23 April 1992.
-   - He is still the only Indian to receive an Honorary Oscar.
-   - Rabindranath Tagore: first Asian Nobel laureate (Literature, 1913), for *Gitanjali*.
-
-   </details>
-
-47. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ১  
-   খ) ২  
-   গ) ৩  
-   ঘ) ৫
-
-   answer: খ — ২  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 2.** Only two women received the *Bir Protik* gallantry award for the 1971 Liberation War: **Taramon Bibi** and **Dr. Captain Sitara Begum**.
-
-   *Bir Protik* is the fourth (lowest) of Bangladesh's four gallantry awards for bravery in the Liberation War. Among all the people given these awards, only two were women.
-
-   - **Taramon Bibi** joined the freedom fighters as a young teenager in Kurigram. She cooked at the camp, and later pretended to be a mad woman so she could cross the river, watch Pakistani army positions and bring back the news. Her award was approved in 1973, but she was found and handed the award only in 1995.
-   - **Sitara Begum** was a doctor and an army medical officer. During the war she ran a hospital for wounded freedom fighters in Meghalaya, India.
-
-   Why the other options are wrong:
-   - **(ক) 1** — there were two women, not one.
-   - **(গ) 3** and **(ঘ) 5** — no third or fifth woman received a gallantry award.
-
-   **Remember for the exam**
-
-   | Award (highest to lowest) | Note |
-   |---|---|
-   | Bir Sreshtho | highest gallantry award |
-   | Bir Uttom | second |
-   | Bir Bikrom | third |
-   | Bir Protik | fourth; the only two women winners are Taramon Bibi and Sitara Begum |
-
-   </details>
-
-48. **Who are the Permanent members of the United Nations Security Council?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) China, Germany, Russia, United Kingdom, and United States  
-   b) China, France, Japan, United Kingdom, and United States  
-   c) China, France, Russia, United Kingdom, and United States  
-   d) China, France, Russia, Germany, and United States
-
-   answer: c — China, France, Russia, United Kingdom, and United States  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) China, France, Russia, United Kingdom, and United States.** These five countries are the permanent members of the UN Security Council, often called the **P5**.
-
-   The **UN Security Council** is the UN body responsible for keeping international peace and security. It has **15 members**: 5 permanent members and 10 non-permanent members. The non-permanent members are elected for two-year terms and do not have special powers.
-
-   Each of the five permanent members has **veto power**. A *veto* means "I forbid": if any one of the P5 votes "no" on an important decision, that decision fails. An abstention (not voting) or being absent does not count as a veto.
-
-   Why the other options are wrong:
-   - **(a)** includes Germany and leaves out France. Germany is not a permanent member.
-   - **(b)** includes Japan and leaves out Russia. Japan is not a permanent member.
-   - **(d)** includes Germany and leaves out the United Kingdom.
-
-   **Remember for the exam**
-   - Total members of the Security Council: 15 (5 permanent + 10 non-permanent).
-   - Non-permanent members: 2-year terms, no veto.
-   - Easy memory trick for the P5: **"CFRUU"** — China, France, Russia, UK, US.
-   - Germany and Japan are often named in exam options as distractors; neither is a permanent member.
-
-   </details>
-
-49. **Who is the writer of "On Liberty"?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) Thomas Hobbes  
-   b) John Stuart Mill  
-   c) Jean-Jacques Rousseau  
-   d) John Locke
-
-   answer: b — John Stuart Mill  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) John Stuart Mill.** *On Liberty* is a famous essay by the English philosopher John Stuart Mill, first published in **1859**.
-
-   The book asks a simple question: how much power should society and the government have over one person's life? Mill's answer is called the **harm principle**. It says a person should be free to do whatever they want, as long as they do not harm other people. Mill also warned about the **"tyranny of the majority"** — the danger that the majority may crush the opinions and choices of a minority. Mill wrote that his wife, Harriet Taylor Mill, helped shape the work.
-
-   Why the other options are wrong:
-   - **(a) Thomas Hobbes** wrote *Leviathan*, which argues for a strong ruler.
-   - **(c) Jean-Jacques Rousseau** wrote *The Social Contract*.
-   - **(d) John Locke** wrote *Two Treatises of Government*.
-
-   **Remember for the exam**
-
-   | Book | Author |
-   |---|---|
-   | On Liberty | John Stuart Mill |
-   | Leviathan | Thomas Hobbes |
-   | The Social Contract | Jean-Jacques Rousseau |
-   | Two Treatises of Government | John Locke |
-   | Politics | Aristotle |
-   | The Republic | Plato |
-
-   </details>
-
-50. **How many members of NATO?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) 40  
-   b) 32  
-   c) 30  
-   d) 35
-
-   answer: b — 32  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 32.** At the time of this exam (May 2024), NATO had **32 member countries**. Sweden became the 32nd member on **7 March 2024**.
-
-   **NATO** (North Atlantic Treaty Organization) is a military alliance of countries from North America and Europe. Its core idea is *collective defence*: an attack on one member is treated as an attack on all members.
-
-   NATO grew recently because of Russia's full-scale invasion of Ukraine in 2022. Two Nordic countries that had stayed neutral for a long time applied to join:
-   - **Finland** joined in April 2023 and became the **31st** member.
-   - **Sweden** applied in May 2022 but was delayed for months by Türkiye and Hungary. It finally joined on 7 March 2024 and became the **32nd** member.
-
-   Why the other options are wrong:
-   - **(c) 30** was the count before Finland joined.
-   - **(a) 40** and **(d) 35** — NATO has never had that many members.
-
-   **Remember for the exam**
-
-   | Fact | Value |
-   |---|---|
-   | 31st member | Finland (April 2023) |
-   | 32nd member | Sweden (7 March 2024) |
-   | Key principle | collective defence — an attack on one is an attack on all |
-
-   Because member counts can change, always answer with the number that was true on the exam date.
-
-   </details>
-
-51. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. লাইবেরিয়া  
-   খ. নামিবিয়া  
-   গ. ভুটান  
-   ঘ. সিয়েরা লিওন
-
-   answer: ঘ — সিয়েরা লিওন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
-
-   Sierra Leone is a country in West Africa. In the late 1990s and early 2000s it had a long civil war, and a large group of **Bangladeshi soldiers served there as UN peacekeepers** (in the UN mission called UNAMSIL). They helped rebuild roads, schools and other facilities, and became very popular with local people. To honour them, President **Ahmad Tejan Kabbah** announced in **December 2002** that Bangla would be given an honorary place among Sierra Leone's languages.
-
-   This status is only **honorary**. English is still the only official language of Sierra Leone, and fact-checkers report that no law was ever passed to make Bangla an official language. Still, exam books give Sierra Leone as the standard answer to this question.
-
-   Why the other options are wrong:
-   - **(ক) Liberia**, **(খ) Namibia** and **(গ) Bhutan** never gave Bangla any official or honorary status.
-
-   **Remember for the exam**
-   - Country that gave Bangla honorary official status: **Sierra Leone** (December 2002).
-   - Reason: thanks to Bangladeshi UN peacekeepers.
-   - President who announced it: Ahmad Tejan Kabbah.
-   - The real (legal) official language of Sierra Leone is **English**.
-
-   </details>
-
-52. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
-   ক. লাইবেরিয়া  
-   খ. নামিবিয়া  
-   গ. ভূটান  
-   ঘ. সিয়েরা লিওন
-
-   answer: ঘ — সিয়েরা লিওন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
-
-   Sierra Leone is a country in West Africa. In the late 1990s and early 2000s it had a long civil war, and a large group of **Bangladeshi soldiers served there as UN peacekeepers** (in the UN mission called UNAMSIL). They helped rebuild roads, schools and other facilities, and became very popular with local people. To honour them, President **Ahmad Tejan Kabbah** announced in **December 2002** that Bangla would be given an honorary place among Sierra Leone's languages.
-
-   This status is only **honorary**. English is still the only official language of Sierra Leone, and fact-checkers report that no law was ever passed to make Bangla an official language. Still, exam books give Sierra Leone as the standard answer to this question.
-
-   Why the other options are wrong:
-   - **(ক) Liberia**, **(খ) Namibia** and **(গ) Bhutan** never gave Bangla any official or honorary status.
-
-   **Remember for the exam**
-   - Country that gave Bangla honorary official status: **Sierra Leone** (December 2002).
-   - Reason: thanks to Bangladeshi UN peacekeepers.
-   - President who announced it: Ahmad Tejan Kabbah.
-   - The real (legal) official language of Sierra Leone is **English**.
-
-   </details>
-
-53. **ভূমধ্যসাগরকে লোহিত সাগরের সাথে যুক্ত করেছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. পানামা খাল  
-   খ. সুয়েজ খাল  
-   গ. বেরিং প্রণালি  
-   ঘ. পক প্রণালি
-
-   answer: খ — সুয়েজ খাল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Suez Canal.** The Suez Canal in Egypt joins the **Mediterranean Sea** in the north with the **Red Sea** in the south.
-
-   A *canal* is a waterway dug by people so that ships can pass through land. The Suez Canal cuts across the **Isthmus of Suez** (an *isthmus* is a narrow strip of land joining two larger land areas). It was designed by the Frenchman **Ferdinand de Lesseps** and opened on **17 November 1869**. The land there is flat and the two seas are at almost the same level, so the canal needs **no locks** (gates that raise or lower ships). Before the canal, ships going between Europe and Asia had to sail all the way around Africa.
-
-   Why the other options are wrong:
-   - **(ক) Panama Canal** joins the Atlantic Ocean and the Pacific Ocean.
-   - **(গ) Bering Strait** separates Asia (Russia) from North America (Alaska).
-   - **(ঘ) Palk Strait** separates India from Sri Lanka.
-
-   **Remember for the exam**
-
-   | Waterway | What it joins or separates |
-   |---|---|
-   | Suez Canal (Egypt) | Mediterranean Sea and Red Sea; opened 1869 |
-   | Panama Canal | Atlantic Ocean and Pacific Ocean |
-   | Bering Strait | Asia and North America |
-   | Palk Strait | India and Sri Lanka |
-
-   </details>
-
-54. **জাতিসংঘের দাপ্তরিক ভাষা নয় কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. রুশ  
-   খ. ফরাসি  
-   গ. পর্তুগিজ  
-   ঘ. আরবি
-
-   answer: গ — পর্তুগিজ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
-
-   An *official language* of the UN is a language in which all official UN documents are made available. The UN provides interpretation from any official language into the other five during meetings. The six official languages are:
-
-   **Arabic, Chinese, English, French, Russian and Spanish.**
-
-   Five of them were chosen in 1946. **Arabic** was added later, in **1973**.
-
-   Why the other options are wrong:
-   - **(ক) Russian** is an official UN language.
-   - **(খ) French** is an official UN language.
-   - **(ঘ) Arabic** is an official UN language (added in 1973).
-
-   **Remember for the exam**
-   - Number of official UN languages: **6**.
-   - The newest one: **Arabic** (1973).
-   - Working languages of the UN Secretariat: **English and French**.
-   - Languages often used as wrong options: Portuguese, German, Hindi, Japanese, Bangla — none of these is an official UN language.
-
-   </details>
-
-55. **সর্বশেষ বিশ্বশান্তি সূচকে শীর্ষ দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ডেনমার্ক  
-   খ. ফিনল্যান্ড  
-   গ. নরওয়ে  
-   ঘ. আইসল্যান্ড
-
-   answer: ঘ — আইসল্যান্ড  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Iceland.** In the Global Peace Index that was latest at the time of this exam (the 2023 edition), Iceland ranked **first** as the most peaceful country in the world.
-
-   The **Global Peace Index (GPI)** is a yearly ranking of countries by how peaceful they are. It is published by the **Institute for Economics and Peace (IEP)**, a think tank based in Australia. It looks at things like crime, violence, conflicts and military spending. Iceland has held the top position since the index began in 2008.
-
-   Why the other options are wrong:
-   - **(ক) Denmark** was second in GPI 2023.
-   - **(খ) Finland** and **(গ) Norway** are peaceful countries, but neither was first.
-
-   **Remember for the exam** (GPI 2023)
-
-   | Rank | Country |
-   |---|---|
-   | 1 | Iceland |
-   | 2 | Denmark |
-   | 3 | Ireland |
-   | 4 | New Zealand |
-   | 5 | Austria |
-
-   Rankings change every year, so always answer with the edition that was current on the exam date.
-
-   </details>
-
-56. **মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
-   ক. ফ্রাঙ্কলিন ডি রুজভেল্ট  
-   খ. থিওডোর রুজভেল্ট  
-   গ. উড্রো উইলসন  
-   ঘ. জন এফ কেনেডি
-
-   answer: ক — ফ্রাঙ্কলিন ডি রুজভেল্ট  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Franklin D. Roosevelt.** Franklin D. Roosevelt (FDR) served as US President for about **12 years**, from **4 March 1933 to 12 April 1945**.
-
-   FDR is the only US president who won more than two presidential elections. He won **four times**: in 1932, 1936, 1940 and 1944. He led the country through the Great Depression and most of World War II. He died in April 1945, less than three months into his fourth term, and Vice President **Harry S. Truman** took over.
-
-   Because of FDR's long rule, the US added the **22nd Amendment** to its Constitution (ratified in **1951**). It says no person can be elected president more than twice. So nobody can now serve 12 years by election.
-
-   Why the other options are wrong:
-   - **(খ) Theodore Roosevelt** was a different president (FDR's distant cousin); he served less than 8 years.
-   - **(গ) Woodrow Wilson** served two terms (8 years).
-   - **(ঘ) John F. Kennedy** was assassinated less than 3 years into his first term.
-
-   **Remember for the exam**
-   - Only US president elected four times: **Franklin D. Roosevelt**.
-   - Amendment that limits a president to two elected terms: **22nd Amendment** (ratified 1951).
-   - FDR's successor: **Harry S. Truman**.
-
-   </details>
-
-57. **The Mona Lisa portrait was painted by Leonardo da Vinci in the-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) 15th century  
-   (b) 14th century  
-   (c) 16th century  
-   (d) 17th century
-
-   answer: c — 16th century  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 16th century.** Leonardo da Vinci began painting the Mona Lisa around **1503**, and the Louvre dates it **c. 1503–1519**. Every year from 1501 to 1600 belongs to the 16th century.
-
-   A quick rule for centuries: the century number is **one more** than the first two digits of the year. So 1503 → 15 + 1 = **16th century**. (The 1400s are the 15th century, the 1500s are the 16th century, and so on.)
-
-   The *Mona Lisa* is an oil painting on a poplar wood panel. It shows Lisa Gherardini, the wife of a Florentine merchant. Leonardo kept working on it for many years, and it was still with him when he died in 1519. Today it hangs in the **Louvre Museum** in Paris.
-
-   Why the other options are wrong:
-   - **(a) 15th century** means the 1400s — too early.
-   - **(b) 14th century** means the 1300s — too early.
-   - **(d) 17th century** means the 1600s — too late.
-
-   **Remember for the exam**
-   - Painter: **Leonardo da Vinci** (Italian Renaissance artist, died 1519).
-   - Started: around **1503** (16th century).
-   - Where it is now: **Louvre Museum, Paris**.
-   - Another famous Leonardo painting: *The Last Supper*.
-
-   </details>
-
-58. **Who wrote the book 'Politics'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   a) Aristotle  
-   (b) Socrates  
-   (c) Plato  
-   (d) Pythagoras
-
-   answer: a — Aristotle  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Aristotle.** *Politics* is a work by the ancient Greek philosopher **Aristotle**.
-
-   In *Politics*, Aristotle studies the **state** (the political community) and its different forms of government. He collected and compared the constitutions of many Greek city-states and asked what makes a government good or bad. He famously said that man is by nature a **political animal**, meaning humans naturally live in communities. Because of this work, Aristotle is often called the **father of political science**.
-
-   Why the other options are wrong:
-   - **(b) Socrates** wrote no books at all; we know his ideas only through his students, mainly Plato.
-   - **(c) Plato** wrote *The Republic*, not *Politics*.
-   - **(d) Pythagoras** was a philosopher and mathematician, known for the Pythagorean theorem, not for a book on politics.
-
-   **Remember for the exam**
-
-   | Thinker | Link to remember |
-   |---|---|
-   | Socrates | teacher of Plato; wrote nothing himself |
-   | Plato | student of Socrates; wrote *The Republic* |
-   | Aristotle | student of Plato; wrote *Politics*; "father of political science" |
-   | Teacher-student chain | Socrates → Plato → Aristotle → Alexander the Great |
-
-   </details>
-
-59. **Pythagoras was a Greek-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) Philosopher  
-   (b) Mathematician  
-   (c) Accountant  
-   (d) a & b
-
-   answer: d — a & b  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) a & b.** Pythagoras was an ancient Greek **philosopher** and **mathematician**, so both (a) and (b) are true.
-
-   Pythagoras lived in the 6th century BCE. As a **philosopher**, he founded a religious and philosophical group called the **Pythagorean brotherhood**, which taught ideas about the soul and about numbers as the basis of everything. His ideas later influenced Plato and Aristotle. As a **mathematician**, his name is on the famous **Pythagorean theorem**:
-
-   In a right-angled triangle, $a^2 + b^2 = c^2$, where $c$ is the *hypotenuse* (the longest side, opposite the right angle).
-
-   (Historians debate how much of the mathematics he did himself, but standard references describe him as both.)
-
-   Why the other options are wrong:
-   - **(a) Philosopher** alone is incomplete — he was also a mathematician.
-   - **(b) Mathematician** alone is incomplete — he was also a philosopher.
-   - **(c) Accountant** — he had nothing to do with accounting.
-
-   **Remember for the exam**
-   - Pythagoras: Greek philosopher and mathematician; founder of the Pythagorean school.
-   - Pythagorean theorem: $a^2 + b^2 = c^2$ for a right-angled triangle.
-   - Simple example: sides 3, 4 → hypotenuse 5, because $9 + 16 = 25$.
-
-   </details>
-
-60. **What is the name of American built spacecraft landed in the lunar's southern polar region of February 22, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) Apollo-17  
-   (b) Odysseus  
-   (c) Chandrayaan-3  
-   (d) Luna-25
-
-   answer: b — Odysseus  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Odysseus.** *Odysseus* was the lander of the **IM-1** mission by the US company **Intuitive Machines**. It landed near the Moon's south pole on **22 February 2024**.
-
-   A *lander* is a spacecraft built to touch down gently on the surface of a moon or planet. Odysseus was launched on a SpaceX Falcon 9 rocket on 15 February 2024 and landed near the crater **Malapert A**, about 80° south. It landed at a tilt (on its side), but it still sent back useful data. This landing was important for three reasons:
-   - It was the **first Moon landing by a private company**.
-   - It was the **first US Moon landing since Apollo 17 in 1972**.
-   - It was the **southernmost Moon landing** made so far.
-
-   Why the other options are wrong:
-   - **(a) Apollo-17** was NASA's last crewed Moon mission, in 1972.
-   - **(c) Chandrayaan-3** is an Indian mission; it landed near the south pole in August 2023.
-   - **(d) Luna-25** was a Russian mission that crashed on the Moon in August 2023.
-
-   **Remember for the exam**
-
-   | Mission | Country / company | Result |
-   |---|---|---|
-   | Odysseus (IM-1) | USA, Intuitive Machines | landed 22 Feb 2024, first private Moon landing |
-   | Chandrayaan-3 | India (ISRO) | landed near the south pole, August 2023 |
-   | Luna-25 | Russia | crashed, August 2023 |
-   | Apollo 17 | USA (NASA) | last crewed Moon landing, 1972 |
-
-   </details>
-
-61. **Who is the name current China President?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
-   (a) Xi Jinping  
-   (b) Moon Jae-in  
-   (c) Yoshihide Suga  
-   (d) Jiang Zemin
-
-   answer: a — Xi Jinping  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Xi Jinping.** At the time of this exam (February 2023), **Xi Jinping** was the President of China. He has held this post since **March 2013**, and in March 2023 he was re-elected for a third term.
-
-   China's top leader holds three posts at once: **General Secretary of the Communist Party of China**, **President of the People's Republic of China**, and **Chairman of the Central Military Commission**. Xi Jinping holds all three.
-
-   Why the other options are wrong:
-   - **(b) Moon Jae-in** was President of **South Korea** (2017–2022).
-   - **(c) Yoshihide Suga** was Prime Minister of **Japan** (2020–2021).
-   - **(d) Jiang Zemin** was a **former** President of China, in the 1990s and early 2000s.
-
-   **Remember for the exam**
-   - President of China at the exam date: **Xi Jinping** (since 2013, third term from March 2023).
-   - Capital of China: **Beijing**.
-   - Currency of China: **Renminbi (yuan)**.
-
-   Office holders change, so always answer for the exam date.
-
-   </details>
-
-62. **What is the name of capital city of Ukraine?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
-   (a) Kyiv  
-   (b) Moscow  
-   (c) Paris  
-   (d) Helsinki
-
-   answer: a — Kyiv  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Kyiv.** Kyiv is the capital and the largest city of Ukraine. It stands on the **Dnipro** river.
-
-   The old English spelling *Kiev* came from the Russian name. Since Ukraine became independent in 1991, the Ukrainian-based spelling **Kyiv** is the one officially used, and most international media now use it too.
-
-   Why the other options are wrong:
-   - **(b) Moscow** is the capital of **Russia**.
-   - **(c) Paris** is the capital of **France**.
-   - **(d) Helsinki** is the capital of **Finland**.
-
-   **Remember for the exam**
-
-   | Country | Capital |
-   |---|---|
-   | Ukraine | Kyiv |
-   | Russia | Moscow |
-   | Finland | Helsinki |
-   | France | Paris |
-
-   </details>
-
-63. **Which is the name of Sri Lanka currency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
-   (a) Rufiyaa  
-   (b) Sri Lankan rupee  
-   (c) Rupee  
-   (d) Dollar
-
-   answer: b — Sri Lankan rupee  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Sri Lankan rupee.** The currency of Sri Lanka is the **Sri Lankan rupee** (ISO code **LKR**). It is issued by the **Central Bank of Sri Lanka** and is divided into 100 cents.
-
-   Many countries in South Asia call their money "rupee", so the full name with the country is the most exact answer. Option (c) "Rupee" is not completely wrong, but it is too general, because it could also mean the Indian, Pakistani, Nepalese or Mauritian rupee. So (b) is the best choice.
-
-   Why the other options are wrong:
-   - **(a) Rufiyaa** is the currency of the **Maldives** (code MVR).
-   - **(c) Rupee** is too general (see above).
-   - **(d) Dollar** is used by countries such as the USA, Canada and Australia, not Sri Lanka.
-
-   **Remember for the exam**
-
-   | Country | Currency |
-   |---|---|
-   | Sri Lanka | Sri Lankan rupee (LKR) |
-   | Maldives | Rufiyaa (MVR) |
-   | India | Indian rupee |
-   | Pakistan | Pakistani rupee |
-   | Nepal | Nepalese rupee |
-   | Bangladesh | Taka |
-
-   </details>
-
-64. **Who is the CEO of Tesla company?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
-   (a) Tim Cook  
-   (b) Elon Musk  
-   (c) Sundar Pichai  
-   (d) Mark Zuckerberg
-
-   answer: b — Elon Musk  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Elon Musk.** Elon Musk is the CEO of Tesla. He was CEO at the time of this exam (February 2023), and he still is in recent news reports.
-
-   A **CEO** (Chief Executive Officer) is the highest-ranking manager of a company; the CEO makes the big decisions and runs the company day to day. **Tesla** is an American company best known for electric cars, batteries and solar products. Musk was an early investor in Tesla and became its CEO in 2008. He also founded and leads **SpaceX**, the rocket company.
-
-   Why the other options are wrong:
-   - **(a) Tim Cook** is the CEO of **Apple**.
-   - **(c) Sundar Pichai** is the CEO of **Google** and its parent company **Alphabet**.
-   - **(d) Mark Zuckerberg** is the CEO of **Meta** (Facebook).
-
-   **Remember for the exam**
-
-   | Company | CEO (at the exam date) |
-   |---|---|
-   | Tesla, SpaceX | Elon Musk |
-   | Apple | Tim Cook |
-   | Google / Alphabet | Sundar Pichai |
-   | Meta (Facebook) | Mark Zuckerberg |
-
-   </details>
-
-65. **Who is not space Agency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) JAXA  
-   (b) SPACE  
-   (c) CSA  
-   (d) Roscosmos
-
-   answer: b — SPACE  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) SPACE.** "SPACE" is not the name of any space agency. The other three are real government space agencies.
-
-   A **space agency** is a government organization that runs a country's space programme: launching satellites, sending probes and training astronauts.
-   - **JAXA** — Japan Aerospace Exploration Agency (Japan), formed in 2003.
-   - **CSA** — Canadian Space Agency (Canada), formed in 1989.
-   - **Roscosmos** — the State Space Corporation of **Russia**, formed in 1992.
-
-   Why the other options are wrong:
-   - **(a) JAXA**, **(c) CSA** and **(d) Roscosmos** are all real space agencies, so they cannot be the answer to "which is not a space agency".
-
-   **Remember for the exam**
-
-   | Agency | Country |
-   |---|---|
-   | NASA | USA |
-   | Roscosmos | Russia |
-   | JAXA | Japan |
-   | CSA | Canada |
-   | ISRO | India |
-   | ESA | Europe (many countries together) |
-   | CNSA | China |
-
-   </details>
-
-66. **The Summer Olympic 2024 held on ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) Paris  
-   (b) Los Angeles  
-   (c) Rio de Janeiro  
-   (d) Brisbane
-
-   answer: a — Paris  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Paris.** The 2024 Summer Olympic Games were held in **Paris, France**, from **26 July to 11 August 2024**.
-
-   The IOC (International Olympic Committee) chose Paris in 2017. Paris had hosted the Summer Olympics twice before, in 1900 and 1924, so 2024 was its third time — exactly 100 years after 1924. (At the time of this exam in February 2023, the Games were still in the future, but Paris was already the confirmed host.)
-
-   Why the other options are wrong:
-   - **(b) Los Angeles** will host the **2028** Summer Olympics.
-   - **(c) Rio de Janeiro** hosted the **2016** Summer Olympics.
-   - **(d) Brisbane** will host the **2032** Summer Olympics.
-
-   **Remember for the exam**
-
-   | Year | Summer Olympics host |
-   |---|---|
-   | 2016 | Rio de Janeiro |
-   | 2020 (held in 2021) | Tokyo |
-   | 2024 | Paris |
-   | 2028 | Los Angeles |
-   | 2032 | Brisbane |
-
-   </details>
-
-67. **What's was the central place of recent Egyptian Protest?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
-   (a) Azadi Square  
-   (b) Tahrir Square  
-   (c) Taqdeer Square  
-   (d) Central square
-
-   answer: b — Tahrir Square  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Tahrir Square.** Tahrir Square in **Cairo** was the centre of the big Egyptian protests of **2011**, which forced President **Hosni Mubarak** to step down.
-
-   *Tahrir* means "liberation" in Arabic, so the name means "Liberation Square". On 25 January 2011, tens of thousands of protesters occupied the square, and it stayed the heart of the uprising for 18 days. This was part of the **Arab Spring**, a wave of protests across the Arab world that began in Tunisia in late 2010. The square has also been used for many later political demonstrations.
-
-   Why the other options are wrong:
-   - **(a) Azadi Square** is in **Tehran, Iran**. It was a key protest site in Iran's 1979 revolution.
-   - **(c) Taqdeer Square** is not the famous protest site of Egypt.
-   - **(d) Central Square** is a general name, not the Egyptian protest site.
-
-   **Remember for the exam**
-
-   | Square | City | Known for |
-   |---|---|---|
-   | Tahrir Square | Cairo, Egypt | 2011 Egyptian revolution |
-   | Azadi Square | Tehran, Iran | 1979 Iranian revolution protests |
-   | Tiananmen Square | Beijing, China | 1989 protests |
-   | Red Square | Moscow, Russia | Kremlin, parades |
-
-   </details>
-
-68. **তুরস্ক ও সিরিয়ায় ভূমিকম্পের মাত্রা কত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
-   **Ans:** ৭.৮
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 7.8.** The great earthquake that hit Türkiye and Syria on **6 February 2023** had a magnitude of **7.8** ($M_w$ 7.8).
-
-   The *magnitude* of an earthquake measures how much energy it releases. Today scientists use the **moment magnitude scale** ($M_w$), which replaced the older Richter scale for large earthquakes. Each step of 1 on the scale means about 32 times more energy.
-
-   The main shock struck early in the morning near **Kahramanmaraş** in southern Türkiye, close to the Syrian border, at a shallow depth of about 10 km. Hours later a second very large shock (reported as about magnitude 7.5–7.7) hit the same region. Together they killed tens of thousands of people in Türkiye and Syria and destroyed whole towns.
-
-   **Remember for the exam**
-   - Date: **6 February 2023**.
-   - Magnitude of the main shock: **7.8**.
-   - Epicentre region: near **Kahramanmaraş / Gaziantep**, southern Türkiye.
-   - Instrument that records earthquakes: **seismograph**.
-   - The point on the surface right above where the quake starts: **epicentre**; the starting point underground: **focus (hypocentre)**.
-
-   </details>
-
-69. **Which country is known as the 'Rainbow nation'?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
-   (a) Chaina  
-   (b) South Korea  
-   (c) Japan  
-   (d) South Africa
-
-   answer: d — South Africa  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) South Africa.** South Africa is called the **"Rainbow Nation"**. The name was coined by **Archbishop Desmond Tutu** for the new, post-apartheid South Africa after its first democratic election in **1994**.
-
-   *Apartheid* was the system of racial separation and discrimination that ruled South Africa until the early 1990s. In 1994 people of all races voted together for the first time, and **Nelson Mandela** became the first Black president. Tutu used the picture of a rainbow — many different colours living side by side in harmony — to describe the country's many races, languages and cultures coming together peacefully.
-
-   Why the other options are wrong:
-   - **(a) China**, **(b) South Korea** and **(c) Japan** are not known by this nickname. (Japan is called the "Land of the Rising Sun".)
-
-   **Remember for the exam**
-
-   | Nickname | Country |
-   |---|---|
-   | Rainbow Nation | South Africa |
-   | Land of the Rising Sun | Japan |
-   | Land of the Thunder Dragon | Bhutan |
-   | Land of the Midnight Sun | Norway |
-
-   </details>
-
-70. **Which is the third largest economic country?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
-   (a) United States  
-   (b) Japan  
-   (c) Chaina  
-   (d) Kolkata
-
-   answer: b — Japan  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Japan.** At the time of this exam (February 2023), Japan was the world's **third-largest economy** by nominal GDP, after the United States and China.
-
-   **GDP** (Gross Domestic Product) is the total value of all goods and services a country produces in a year. *Nominal* GDP is measured in current US dollars, without adjusting for price differences between countries.
-
-   Japan lost third place later. Official data released in **February 2024** showed that **Germany** had overtaken Japan in **2023**, mainly because the Japanese yen fell sharply against the US dollar. So the answer depends on the date: for an exam held in early 2023, the correct answer is Japan.
-
-   Why the other options are wrong:
-   - **(a) United States** is the **largest** economy.
-   - **(c) China** is the **second-largest** economy.
-   - **(d) Kolkata** is a city in India, not a country.
-
-   **Remember for the exam**
-
-   | Rank (nominal GDP) | At this exam (early 2023) | After Feb 2024 data |
-   |---|---|---|
-   | 1 | United States | United States |
-   | 2 | China | China |
-   | 3 | Japan | Germany |
-   | 4 | Germany | Japan |
-
-   </details>
-
-71. **The lead character in the film 'The Bandit Queen' has been played by –** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
-   (a) Rupa Ganguly  
-   (b) Seema Biswas  
-   (c) Pratiba Sinha  
-   (d) Shabana Azmi
-
-   answer: b — Seema Biswas  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Seema Biswas.** Seema Biswas played the lead role of **Phoolan Devi** in the 1994 Hindi film *Bandit Queen*.
-
-   *Bandit Queen* is a **biographical film** (a film about a real person's life). It tells the story of Phoolan Devi, a woman from a poor, low-caste family in India who suffered terrible abuse, became the leader of a gang of bandits (*dacoits*), and later surrendered and became a Member of Parliament. The film was directed by **Shekhar Kapur** and was based on the book *India's Bandit Queen* by Mala Sen. It was shown at the 1994 Cannes Film Festival, and critics praised Seema Biswas's powerful performance.
-
-   Why the other options are wrong:
-   - **(a) Rupa Ganguly**, **(c) Pratibha Sinha** and **(d) Shabana Azmi** are Indian actresses, but none of them played the lead in *Bandit Queen*.
-
-   **Remember for the exam**
-   - Film: *Bandit Queen* (1994).
-   - Lead actress: **Seema Biswas** (as Phoolan Devi).
-   - Director: **Shekhar Kapur**.
-   - Based on the book: *India's Bandit Queen* by **Mala Sen**.
-
-   </details>
-
-72. **World environment day is celebrated on ______ of every year.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
-   (a) 5^{\text{th}} June  
-   (b) 6^{\text{th}} June  
-   (c) 2^{\text{nd}} June  
-   (d) 1^{\text{st}} June
-
-   answer: a — 5^{\text{th}} June  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 5th June.** World Environment Day is celebrated every year on **5 June**.
-
-   The day comes from the **Stockholm Conference** (the UN Conference on the Human Environment), the first big UN meeting on the environment, which opened in Stockholm, Sweden, on **5 June 1972**. Later that year the UN General Assembly chose 5 June as World Environment Day, and on the same day it set up the **UNEP** (United Nations Environment Programme). The first World Environment Day was held in **1973** with the theme **"Only One Earth"**. UNEP leads the celebration every year, and each year a different country hosts it with a new theme.
-
-   Why the other options are wrong:
-   - **(b) 6th June**, **(c) 2nd June** and **(d) 1st June** are not World Environment Day.
-
-   **Remember for the exam**
-
-   | Fact | Value |
-   |---|---|
-   | World Environment Day | 5 June |
-   | Origin | Stockholm Conference, 5–16 June 1972 |
-   | First celebrated | 1973, theme "Only One Earth" |
-   | Organiser | UNEP |
-
-   </details>
-
-73. **OPEC থেকে কোন দেশ নিজেকে প্রত্যাহার করে নেয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
-   a) নাইজেরিয়া  
-   b) লিবিয়া  
-   c) ভেনিজুয়েলা  
-   d) কাতার
-
-   answer: d — কাতার  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Qatar.** Qatar left OPEC on **1 January 2019**, after about 57 years as a member. It said it wanted to focus on **natural gas**, especially **LNG** (liquefied natural gas).
-
-   **OPEC** (Organization of the Petroleum Exporting Countries) is a group of oil-exporting countries that work together on oil production and prices. Qatar is a small oil producer but one of the world's biggest exporters of LNG. Its energy minister announced the exit on 3 December 2018. The move came during Qatar's diplomatic dispute with Saudi Arabia (OPEC's leading member), although Qatar said the decision was not political.
-
-   Why the other options are wrong:
-   - **(a) Nigeria**, **(b) Libya** and **(c) Venezuela** are OPEC members; they did not withdraw.
-
-   **Remember for the exam**
-   - Country that left OPEC on 1 January 2019: **Qatar**.
-   - Reason given: focus on natural gas / LNG.
-   - OPEC's founding members (1960): Iran, Iraq, Kuwait, Saudi Arabia, Venezuela.
-   - OPEC headquarters: **Vienna, Austria**.
-
-   </details>
-
-74. **ইসলামি সংস্থা ওআইসি এর সদর দপ্তর কোথায়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** জেদ্দায়
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Jeddah, Saudi Arabia.** The headquarters of the **OIC** (Organisation of Islamic Cooperation) is in **Jeddah**.
-
-   The OIC is the largest organization of Muslim-majority countries, with 57 member states. It was founded in **1969** (in Rabat, Morocco), after an arson attack on the Al-Aqsa Mosque in Jerusalem. Its charter says Jeddah is only a **temporary** headquarters, until **East Jerusalem** becomes free and can become the permanent seat. Until 2011 its name was the *Organisation of the Islamic Conference*. Bangladesh is a member, and the OIC set up the **Islamic University of Technology (IUT)** in Gazipur, near Dhaka.
-
-   **Remember for the exam**
-
-   | Organization | Headquarters |
-   |---|---|
-   | OIC | Jeddah, Saudi Arabia |
-   | GCC | Riyadh, Saudi Arabia |
-   | Arab League | Cairo, Egypt |
-   | OPEC | Vienna, Austria |
-
-   </details>
-
-75. **পারস্য উপসাগরের আঞ্চলিক জোটের নাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** জিসিসি
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: GCC (Gulf Cooperation Council).** The regional alliance of the Arab countries of the Persian Gulf is the **Gulf Cooperation Council**, usually called the **GCC**.
-
-   A *regional alliance* is a group of nearby countries that work together on trade, economy, security and culture. The GCC was formed in **1981**, and its headquarters is in **Riyadh, Saudi Arabia**. It has **six members**, all Arab monarchies on the Persian Gulf:
-   - Saudi Arabia
-   - United Arab Emirates (UAE)
-   - Kuwait
-   - Qatar
-   - Bahrain
-   - Oman
-
-   **Remember for the exam**
-   - Full form: **Gulf Cooperation Council**.
-   - Founded: **1981**.
-   - Headquarters: **Riyadh**.
-   - Members: **6** (Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman).
-   - Iran and Iraq also border the Persian Gulf but are **not** GCC members.
-
-   </details>
-
-76. **ট্রাফালগার স্কয়ার কোথায় অবস্থিত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** লন্ডন
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: London.** Trafalgar Square is a famous public square in central **London** (in the City of Westminster), United Kingdom.
-
-   The square is named after the **Battle of Trafalgar** (21 October 1805), a British naval victory over the fleets of France and Spain off Cape Trafalgar in Spain. The British commander, Admiral **Horatio Nelson**, was killed in that battle. **Nelson's Column**, a tall column with Nelson's statue on top, stands in the middle of the square and is guarded by four large bronze lions. The **National Gallery** (a major art museum) stands on the north side of the square.
-
-   **Remember for the exam**
-
-   | Famous square | City |
-   |---|---|
-   | Trafalgar Square | London |
-   | Tiananmen Square | Beijing |
-   | Red Square | Moscow |
-   | Tahrir Square | Cairo |
-   | Times Square | New York |
-
-   </details>
-
-77. **What is the name of Russian foreign minister?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
-   (a) Sergey Lavrov  
-   (b) Ivar Igor  
-   (c) Sergei Shoigu  
-   (d) Dmytro Khuleba  
-   **Ans: a**
-
-   answer: a — Sergey Lavrov  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Sergey Lavrov.** Sergey Lavrov has been Russia's Minister of Foreign Affairs since 2004, so he held the post at the time of this December 2022 exam (and he still held it in late 2025).
-
-   A *foreign minister* is the cabinet member who runs a country's relations with other countries: talks, treaties and embassies. President Vladimir Putin appointed Lavrov in 2004. Before that he was Russia's Permanent Representative (ambassador) to the United Nations in New York. Because he has served so long, he is one of the best-known diplomats in the world and appears often in news about the Russia–Ukraine war.
-
-   **Why the other options are wrong:**
-   - (b) Ivar Igor — not a Russian minister; it looks like a garbled form of Igor Ivanov, who was Lavrov's predecessor (1998–2004).
-   - (c) Sergei Shoigu — he was Russia's **Defence** Minister (2012 to May 2024), not foreign minister. In 2024 Andrei Belousov replaced him and Shoigu became Secretary of the Security Council.
-   - (d) Dmytro Kuleba — he was **Ukraine's** foreign minister (until September 2024), not Russia's.
-
-   **Remember for the exam:**
-
-   | Person | Post (as of the 2022 exam) |
-   |---|---|
-   | Vladimir Putin | President of Russia |
-   | Sergey Lavrov | Foreign Minister of Russia (since 2004) |
-   | Sergei Shoigu | Defence Minister of Russia (until May 2024) |
-   | Dmytro Kuleba | Foreign Minister of Ukraine (until Sept 2024) |
-   | Volodymyr Zelenskyy | President of Ukraine |
-
-   </details>
-
-78. **NATO কোন বছর প্রতিষ্ঠিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
-   (ক) ১৯৪৯  
-   (খ) ১৯৫৪  
-   (গ) ১৯৫৫  
-   (ঘ) ১৯৫৬  
-   **উত্তর: ক**
-
-   answer: ক — ১৯৪৯  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) 1949.** NATO (North Atlantic Treaty Organization) was created when 12 countries signed the North Atlantic Treaty in Washington, D.C. on **4 April 1949**.
-
-   NATO is a *military alliance*: a group of countries that promise to defend each other. Its key rule is **Article 5**, which says an armed attack on one member is treated as an attack on all. It was formed after World War II, at the start of the Cold War, to protect Western Europe and North America against the Soviet Union. The 12 founders were Belgium, Canada, Denmark, France, Iceland, Italy, Luxembourg, the Netherlands, Norway, Portugal, the United Kingdom and the United States. Its headquarters is in **Brussels, Belgium**.
-
-   **Why the other options are wrong:**
-   - (খ) 1954 — the year SEATO (South-East Asia Treaty Organization) was formed, not NATO.
-   - (গ) 1955 — the year the Soviet-led **Warsaw Pact** was formed, as a reply to NATO.
-   - (ঘ) 1956 — not linked to NATO's founding.
-
-   **Remember for the exam:**
-   - Treaty signed: 4 April 1949, Washington D.C. — founding members: 12.
-   - Headquarters: Brussels, Belgium.
-   - Members: 30 at the time of this 2022 exam; Finland joined in 2023 and Sweden in 2024, making 32.
-   - Rival bloc in the Cold War: Warsaw Pact (1955), dissolved in 1991.
-
-   </details>
-
-79. **কোন দেশটির ভেটো ক্ষমতা নেই?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) যুক্তরাষ্ট্র  
-   (খ) যুক্তরাজ্য  
-   (গ) রাশিয়া  
-   (ঘ) জার্মানি  
-   **উত্তর: ঘ**
-
-   answer: ঘ — জার্মানি  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Germany.** Only the five **permanent members** of the UN Security Council have veto power, and Germany is not one of them.
-
-   The UN Security Council has 15 members. Five are *permanent* (they never leave): **China, France, Russia, the United Kingdom and the United States** — often called the **P5**. The other 10 are *non-permanent* members, elected by the General Assembly for two-year terms. A *veto* means "I forbid": if any one P5 member votes "no" on an important (non-procedural) resolution, that resolution fails, even if all the other members vote "yes". Abstaining or being absent does not count as a veto.
-
-   **Why the other options are wrong:**
-   - (ক) USA, (খ) UK, (গ) Russia — all three are permanent members, so all three have the veto.
-
-   **Remember for the exam:**
-
-   | Point | Fact |
-   |---|---|
-   | Total Security Council members | 15 |
-   | Permanent members (veto holders) | 5 — China, France, Russia, UK, USA |
-   | Non-permanent members | 10, elected for 2 years |
-   | Votes needed to pass a resolution | 9, with no P5 veto |
-   | Countries seeking a permanent seat (G4) | Germany, Japan, India, Brazil |
-
-   </details>
-
-80. **কোন দেশটি Group of Seven (G-7) এর সদস্য নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) কানাডা  
-   (খ) ইতালি  
-   (গ) সুইডেন  
-   (ঘ) জাপান  
-   **উত্তর: গ**
-
-   answer: গ — সুইডেন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Sweden.** The G7 (Group of Seven) has exactly seven member countries — Canada, France, Germany, Italy, Japan, the United Kingdom and the United States — and Sweden is not one of them.
-
-   The G7 is an informal club of large, rich, industrialised democracies. Their leaders meet once a year at a summit to talk about the world economy, security, climate and other big issues. It has no permanent office or charter. The **European Union** also takes part in every meeting, but it is not counted as one of the "seven". Russia joined in the late 1990s (making it the G8) but was suspended in 2014 after it annexed Crimea, so the group went back to being the G7.
-
-   **Why the other options are wrong:**
-   - (ক) Canada — a G7 member (joined in 1976).
-   - (খ) Italy — a G7 member.
-   - (ঘ) Japan — a G7 member and the only Asian member.
-
-   **Remember for the exam:**
-   - G7 members: USA, UK, France, Germany, Italy, Canada, Japan (+ EU as a participant).
-   - Only Asian member: Japan.
-   - G8 = G7 + Russia; Russia was suspended in 2014.
-   - G20 is a bigger group of 19 countries plus the EU (and the African Union since 2023).
-
-   </details>
-
-81. **এশীয় উন্নয়ন ব্যাংক এর সদর দপ্তর কোথায়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) হংকং  
-   (খ) সিঙ্গাপুর  
-   (গ) ম্যানিলা  
-   (ঘ) ব্যাংকক  
-   **উত্তর: গ**
-
-   answer: গ — ম্যানিলা  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Manila.** The Asian Development Bank (ADB) has its headquarters in Metro Manila, the Philippines (6 ADB Avenue, Mandaluyong City).
-
-   ADB is a *regional development bank*: a bank owned by many governments that lends money and gives grants and technical help to poorer countries in a region, here Asia and the Pacific. It funds roads, power plants, water supply, schools and similar projects. ADB was founded on **19 December 1966**. Its members include countries from inside the region and rich donor countries from outside it. Japan and the United States are its largest shareholders, and its president has always been Japanese. Bangladesh is a member and one of its big borrowers.
-
-   **Why the other options are wrong:**
-   - (ক) Hong Kong — not the home of ADB.
-   - (খ) Singapore — hosts the APEC Secretariat, not ADB.
-   - (ঘ) Bangkok — hosts UN ESCAP (Economic and Social Commission for Asia and the Pacific), not ADB.
-
-   **Remember for the exam:**
-
-   | Bank | Headquarters |
-   |---|---|
-   | Asian Development Bank (ADB) | Manila, Philippines |
-   | Asian Infrastructure Investment Bank (AIIB) | Beijing, China |
-   | Islamic Development Bank (IsDB) | Jeddah, Saudi Arabia |
-   | World Bank and IMF | Washington, D.C., USA |
-   | New Development Bank (BRICS bank) | Shanghai, China |
-
-   </details>
-
-82. **জনসংখ্যার ভিত্তিতে সবচেয়ে বড় মুসলিম দেশ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
-   (ক) বাংলাদেশ  
-   (খ) ইন্দোনেশিয়া  
-   (গ) মালয়েশিয়া  
-   (ঘ) সৌদি আরব  
-   **উত্তর: খ**
-
-   answer: খ — ইন্দোনেশিয়া  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Indonesia.** Indonesia has the largest number of Muslims of any country in the world — more than 200 million people, about 13% of all Muslims on Earth.
-
-   The question asks about the *number* of Muslims (population), not the *percentage* of Muslims. Indonesia is the fourth most populous country in the world, and almost 87% of its people are Muslim, so its Muslim population is bigger than that of any other country. Pew Research Center has ranked Indonesia first in every one of its global estimates (for example about 209 million Muslims in its 2015 figures).
-
-   **Why the other options are wrong:**
-   - (ক) Bangladesh — about 91% of its people are Muslim, but its total population is smaller than Indonesia's, Pakistan's or India's, so it is not first.
-   - (গ) Malaysia — a Muslim-majority country, but its total population is small (only a few tens of millions).
-   - (ঘ) Saudi Arabia — the birthplace of Islam and home to Makkah and Madinah, but its population is far smaller.
-
-   **Remember for the exam:**
-   - Largest Muslim population: **Indonesia**. Pakistan, India and Bangladesh come next (the exact order between them changes with the source and year).
-   - Indonesia is the largest country in the world made up of islands (an *archipelago*); capital Jakarta.
-   - "Largest Muslim population" (count) is different from "highest share of Muslims" (percentage).
-
-   </details>
-
-83. **ভারতের কোন রাজ্য Seven Sisters এর অন্তর্ভুক্ত নয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
-   (ক) হিমাচল  
-   (খ) অরুণাচল  
-   (গ) নাগাল্যান্ড  
-   (ঘ) সিকিম
-
-   answer: ক — হিমাচল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Himachal Pradesh** (the given key). Himachal Pradesh is a Himalayan state in **north** India, far from the north-east, so it is not one of the Seven Sisters. Note: (ঘ) Sikkim is also not one of the Seven Sisters, so this question has two defensible answers.
-
-   The **Seven Sisters** are the seven neighbouring states of north-east India: **Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland and Tripura**. They are joined to the rest of India only by the narrow **Siliguri Corridor** (the "Chicken's Neck"), a strip of West Bengal about 20 km wide. Four of them — Assam, Meghalaya, Tripura and Mizoram — share a border with Bangladesh, which is why the topic is common in Bangladeshi exams. **Sikkim** joined India in 1975 and lies west of the Siliguri Corridor, apart from the seven; it is counted as the eighth north-eastern state and is nicknamed the "brother" of the Seven Sisters.
-
-   **Why the other options are wrong (or weaker):**
-   - (খ) Arunachal Pradesh — one of the Seven Sisters.
-   - (গ) Nagaland — one of the Seven Sisters.
-   - (ঘ) Sikkim — also not a Seven Sister, so it is a second correct choice; the key picks Himachal because it is not even in the north-east.
-
-   **Remember for the exam:**
-   - Seven Sisters: Arunachal, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura.
-   - The "brother": Sikkim.
-   - Link to mainland India: Siliguri Corridor ("Chicken's Neck") in West Bengal.
-
-   </details>
-
-84. **CIRDAP এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) ব্যাংকক  
-   (খ) রাওয়ালপিন্ডি  
-   (গ) ঢাকা  
-   (ঘ) নয়াদিল্লী
-
-   answer: গ — ঢাকা  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Dhaka.** CIRDAP (Centre on Integrated Rural Development for Asia and the Pacific) has its headquarters in Dhaka, at Chameli House, 17 Topkhana Road.
-
-   CIRDAP is an *intergovernmental organisation* — a body set up by several governments together — that works on **rural development and poverty reduction** in Asia and the Pacific. It does research, trains officials and shares good practices on farming, rural jobs and village development. It was set up on **6 July 1979** with the support of the UN Food and Agriculture Organization (FAO). It began with six members and now has 15, including Bangladesh, India, Pakistan, Nepal, Sri Lanka, Indonesia, Malaysia, Thailand, Vietnam and the Philippines.
-
-   **Why the other options are wrong:**
-   - (ক) Bangkok — home of UN ESCAP, not CIRDAP.
-   - (খ) Rawalpindi — no such regional body is based there.
-   - (ঘ) New Delhi — not CIRDAP's seat.
-
-   **Remember for the exam — international bodies based in Dhaka:**
-   - CIRDAP — Chameli House, Topkhana Road, Dhaka (est. 1979).
-   - BIMSTEC Permanent Secretariat — Dhaka.
-   - SAARC Agriculture Centre — Dhaka.
-   - (By contrast, the SAARC Secretariat is in Kathmandu, Nepal.)
-
-   </details>
-
-85. **মানব উন্নয়ন সূচক (HDI) কোন সংস্থা প্রকাশ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
-   (ক) UNDP  
-   (খ) ILO  
-   (গ) UNEPA  
-   (ঘ) ICJ
-
-   answer: ক — UNDP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) UNDP.** The Human Development Index (HDI) is published by the **United Nations Development Programme (UNDP)** in its yearly *Human Development Report*.
-
-   The HDI is a number between 0 and 1 that shows how well people in a country live, not just how much money the country makes. It combines three things: a **long and healthy life** (life expectancy at birth), **knowledge** (years of schooling) and a **decent standard of living** (income per person, GNI per capita). The first Human Development Report came out in **1990**. It was led by the Pakistani economist **Mahbub ul Haq**, with the Indian economist **Amartya Sen** as a key adviser. Before this, "development" was mostly measured by economic growth alone.
-
-   **Why the other options are wrong:**
-   - (খ) ILO — the International Labour Organization deals with workers' rights and jobs.
-   - (গ) UNEPA — no such body; it is probably a misprint of UNFPA (the UN population fund) or UNEP (the UN environment programme), neither of which publishes the HDI.
-   - (ঘ) ICJ — the International Court of Justice is the UN's court in The Hague; it settles disputes between states.
-
-   **Remember for the exam:**
-
-   | Index / report | Published by |
-   |---|---|
-   | Human Development Index (HDI) | UNDP |
-   | World Happiness Report | UN Sustainable Development Solutions Network |
-   | Global Gender Gap Index | World Economic Forum |
-   | Corruption Perceptions Index | Transparency International |
-
-   </details>
-
-86. **পৃথিবীর সর্বাপেক্ষা জ্বালানি তেল উৎপাদনকারী দেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
-   (ক) সৌদি আরব  
-   (খ) যুক্তরাষ্ট্র  
-   (গ) সংযুক্ত আরব আমিরাত  
-   (ঘ) ইরান
-
-   answer: খ — যুক্তরাষ্ট্র  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) United States.** The USA has been the world's largest crude oil producer since 2018, and it was still first in 2022 (the year of this exam).
-
-   The US Energy Information Administration (EIA) reports that in 2022 the United States produced about **14.7%** of the world's crude oil, ahead of Saudi Arabia (about 13.2%) and Russia (about 12.7%). The big jump came from *shale oil*: oil trapped in tight rock layers that is pulled out using **fracking** (hydraulic fracturing — pumping water, sand and chemicals at high pressure to crack the rock) together with horizontal drilling. Many older textbooks still say Saudi Arabia, because it was number one for many years before shale production took off.
-
-   **Why the other options are wrong:**
-   - (ক) Saudi Arabia — second in production; it is, however, the biggest crude oil **exporter**.
-   - (গ) United Arab Emirates — a large producer, but well behind the top three.
-   - (ঘ) Iran — has large reserves, but its output is much lower, partly because of sanctions.
-
-   **Remember for the exam:**
-   - Largest crude oil producer: **USA** (since 2018).
-   - Top three producers (2022): USA, Saudi Arabia, Russia.
-   - Largest crude oil exporter: Saudi Arabia.
-   - Largest proven oil reserves: Venezuela.
-   - OPEC headquarters: Vienna, Austria.
-
-   </details>
-
-87. **জাতিসংঘের কোন অঙ্গ সংস্থা কোনো দেশের LDC থেকে Developing Country এবং Developing Country থেকে Developed Country এর বিষয়টি নির্ধারণ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
-   (ক) সাধারণ পরিষদ  
-   (খ) নিরাপত্তা পরিষদ  
-   (গ) জাতিসংঘ  
-   (ঘ) অর্থনৈতিক ও সামাজিক পরিষদ
-
-   answer: ঘ — অর্থনৈতিক ও সামাজিক পরিষদ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Economic and Social Council (ECOSOC).** Decisions on whether a country leaves the Least Developed Country (LDC) list are prepared inside ECOSOC, through its expert body called the **Committee for Development Policy (CDP)**.
-
-   The CDP is a group of independent experts that works under ECOSOC. Every three years it holds a **triennial review** and checks each country against three criteria: **GNI per capita** (average income), the **Human Assets Index** (health and education) and the **Economic and Environmental Vulnerability Index** (how easily shocks can hurt the economy). If a country meets the thresholds in two reviews in a row, the CDP recommends its *graduation* (moving out of the LDC category) to ECOSOC. ECOSOC endorses it, and the General Assembly then formally takes note. Bangladesh met the criteria for the first time in the 2018 review and was recommended for graduation in the 2021 review, with a five-year preparation period.
-
-   **Why the other options are wrong:**
-   - (ক) General Assembly — it only gives the final formal approval at the end; the assessment is not done there.
-   - (খ) Security Council — deals with peace and security, not development status.
-   - (গ) "United Nations" — this is the whole organisation, not a specific organ, so it is not a precise answer.
-
-   **Remember for the exam:**
-   - LDC criteria: GNI per capita, Human Assets Index (HAI), Economic and Environmental Vulnerability Index (EVI).
-   - Review body: Committee for Development Policy (CDP), under ECOSOC; review every 3 years.
-   - Bangladesh: first met the criteria in 2018; recommended for graduation in 2021.
-
-   </details>
-
-88. **ফ্রান্সের সম্রাট নেপোলিয়ান মারা যান কোথায়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
-   (ক) ওয়াটার লু-তে  
-   (খ) ভার্সাইন নগরীতে  
-   (গ) সেন্ট হেলেনা দ্বীপে  
-   (ঘ) দ্বীপ এলবাইতে
-
-   answer: গ — সেন্ট হেলেনা দ্বীপে  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Saint Helena island.** Napoleon Bonaparte died in exile on the island of Saint Helena in the South Atlantic Ocean on **5 May 1821**.
-
-   After his final defeat at the **Battle of Waterloo** (18 June 1815), Napoleon gave up power for the second time. The British sent him to Saint Helena, a tiny, very remote British island far off the coast of Africa, so that he could never escape again. He lived there for about six years and died at the age of 51. In 1840 his body was brought back to Paris and buried with great honour.
-
-   **Why the other options are wrong:**
-   - (ক) Waterloo — the place of his last battle (1815), not his death.
-   - (খ) Versailles — the royal palace near Paris of the French kings; Napoleon did not die there.
-   - (ঘ) Elba — his **first** exile (1814). He escaped from Elba in 1815 and returned to power for the "Hundred Days".
-
-   **Remember for the exam:**
-
-   | Year | Event |
-   |---|---|
-   | 1804 | Napoleon crowns himself Emperor of the French |
-   | 1814 | First exile, to Elba (Mediterranean) |
-   | 1815 | Escapes, then loses at Waterloo (present-day Belgium) |
-   | 1815–1821 | Second exile, on Saint Helena (South Atlantic) |
-   | 5 May 1821 | Dies on Saint Helena |
-
-   </details>
-
-89. **গুড ফ্রাইডে চুক্তি কোন দেশের শান্তির জন্য হয়েছিল?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) ডেনমার্ক  
-   (খ) নরওয়ে  
-   (গ) আয়ারল্যান্ড  
-   (ঘ) উত্তর কোরিয়া
-
-   answer: গ — আয়ারল্যান্ড  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Ireland** — more exactly, **Northern Ireland**. The Good Friday Agreement (also called the Belfast Agreement) was signed on **10 April 1998** to bring peace to Northern Ireland.
-
-   Northern Ireland is part of the United Kingdom, on the island of Ireland. For about 30 years (late 1960s to 1998) it suffered a violent conflict called **"the Troubles"** between *unionists* (mostly Protestant, who wanted to stay in the UK) and *nationalists* (mostly Catholic, who wanted to join the Republic of Ireland). About 3,600 people were killed. The agreement was signed on Good Friday, a Christian holy day, which gave it its name. It created a power-sharing government in which both communities share power, and it was approved by referendums in both parts of Ireland in May 1998. The British and Irish governments both signed it.
-
-   **Why the other options are wrong:**
-   - (ক) Denmark and (খ) Norway — no such peace conflict; Norway is known for hosting the Oslo Accords (Israel–Palestine, 1993).
-   - (ঘ) North Korea — the Korean War has only an armistice (1953), not a Good Friday Agreement.
-
-   **Remember for the exam:**
-   - Good Friday / Belfast Agreement: 10 April 1998, Northern Ireland.
-   - Approved by referendums in Ireland and Northern Ireland on 22 May 1998.
-   - Oslo Accords (1993): Israel and the PLO.
-   - Camp David Accords (1978): Egypt and Israel.
-
-   </details>
-
-90. **গ্রীনল্যান্ড কোন দেশ দ্বারা শাসিত অথবা নিয়ন্ত্রিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) যুক্তরাষ্ট্র  
-   (খ) যুক্তরাজ্য  
-   (গ) ডেনমার্ক  
-   (ঘ) ফিনল্যান্ড
-
-   answer: গ — ডেনমার্ক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Denmark.** Greenland is an **autonomous territory** inside the Kingdom of Denmark.
-
-   *Autonomous* means it runs most of its own affairs. Greenland has its own parliament and government, which handle things like schools, health and natural resources. Denmark still controls its **foreign affairs and defence**, and the Danish monarch is Greenland's head of state. Greenland got *home rule* in 1979, and on **21 June 2009** a stronger *Self-Government Act* came into force, which also lets Greenlanders choose independence by referendum in the future. Greenland is the **largest island in the world**, and its capital is Nuuk.
-
-   **Why the other options are wrong:**
-   - (ক) United States — has an air base in Greenland and has shown interest in buying it, but does not govern it.
-   - (খ) United Kingdom — has no control over Greenland.
-   - (ঘ) Finland — has no link to Greenland.
-
-   **Remember for the exam:**
-   - Greenland: world's largest island; capital Nuuk; part of the Kingdom of Denmark.
-   - Home rule 1979; self-government 21 June 2009.
-   - The **Faroe Islands** are the other self-governing territory of Denmark.
-
-   </details>
-
-91. **Which country has Bengali as official language in Africa?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) South Africa  
-   (b) Sierra leone  
-   (c) Ghana  
-   (d) Somalia  
-   **Ans: b**
-
-   answer: b — Sierra leone  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Sierra Leone.** In 2002 the West African country Sierra Leone declared Bangla (Bengali) an **honorary official language**, to thank Bangladeshi UN peacekeepers.
-
-   Sierra Leone suffered a brutal civil war from 1991 to 2002. Bangladesh sent one of the largest troop contingents to the UN mission there (UNAMSIL). Besides keeping the peace, Bangladeshi soldiers built roads and helped local people, and many locals learned some Bangla. In December 2002 President **Ahmad Tejan Kabbah** announced the honour while opening a road built by the Bangladeshi troops. Note that it was a **symbolic** gesture: no law made Bangla a working official language, and **English** remains Sierra Leone's real official language. Exams, however, accept Sierra Leone as the answer.
-
-   **Why the other options are wrong:**
-   - (a) South Africa — has 12 official languages (such as Zulu, Xhosa, Afrikaans, English), not Bangla.
-   - (c) Ghana — official language is English.
-   - (d) Somalia — official languages are Somali and Arabic.
-
-   **Remember for the exam:**
-   - Bangla honoured as an official language in Africa: **Sierra Leone** (2002, honorary).
-   - Reason: thanks to Bangladeshi UN peacekeepers (UNAMSIL mission).
-   - In India, Bangla is an official language of **West Bengal** and **Tripura**.
-   - **21 February** is International Mother Language Day, declared by UNESCO in 1999.
-
-   </details>
-
-92. **ন্যাশনাল কংগ্রেস কত সালে গঠিত হয়?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
-   **Ans:** ১৮৮৫ সালে
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 1885.** The Indian National Congress was founded on **28 December 1885** in Bombay (now Mumbai).
-
-   The Congress began as a platform where educated Indians could put their demands to the British rulers. Its first session was held at Gokuldas Tejpal Sanskrit College in Bombay from 28 to 31 December 1885, with **72 delegates**. A retired British civil servant, **Allan Octavian Hume (A. O. Hume)**, played the main role in organising it. The first president was the Bengali barrister **Womesh Chunder Bonnerjee (W. C. Bonnerjee)**. Over time the Congress grew into the main party of the Indian independence movement, led later by leaders such as Gandhi and Nehru.
-
-   **Remember for the exam:**
-
-   | Point | Fact |
-   |---|---|
-   | Founded | 28 December 1885, Bombay |
-   | Main organiser | A. O. Hume |
-   | First president | W. C. Bonnerjee |
-   | Delegates at first session | 72 |
-   | All-India Muslim League | founded 1906, Dhaka |
-
-   </details>
-
-93. **World Trade Organization (WTO)- এর সদর দপ্তর কোথায় অবস্থিত?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
-   **Ans:** জেনেভা
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Geneva, Switzerland.** The World Trade Organization (WTO) has its headquarters in Geneva, in a building called the Centre William Rappard.
-
-   The WTO is the international body that sets and checks the **rules of trade** between countries. It helps countries lower trade barriers (such as import taxes, called *tariffs*), and it settles trade disputes between members. It started work on **1 January 1995**, after the Uruguay Round of talks (1986–1994). It replaced the older **GATT** (General Agreement on Tariffs and Trade, 1947), although GATT's rules still live on inside the WTO agreements. Bangladesh is a founding member.
-
-   **Remember for the exam:**
-   - WTO: founded 1 January 1995; headquarters Geneva; replaced GATT.
-   - Members: 164 at the time of this 2022 exam, 166 today.
-   - Highest decision body: the Ministerial Conference, which meets about every two years.
-   - Other Geneva bodies: WHO, ILO, UNHCR, Red Cross (ICRC).
-
-   </details>
-
-94. **দক্ষিণ এশিয়ার দীর্ঘতম টাওয়ার কোথায় অবস্থিত? **Ans: কলম্বো**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Colombo (Sri Lanka).** The **Lotus Tower** in Colombo is the tallest tower in South Asia — about **350 m** (351.5 m by some measurements).
-
-   The Lotus Tower (also called Colombo Lotus Tower) is shaped like a lotus flower in bud, a symbol of purity in Sri Lankan culture. It is a *self-supported tower*, meaning it stands on its own without steel cables holding it up. It is used mainly for TV and radio broadcasting and telecommunications, and it also has an observation deck, restaurants and shops for visitors. It has been the tallest structure in South Asia since 2019. Sources give slightly different heights (350 m, 351.5 m or 356 m), but all agree it is the tallest.
-
-   **Remember for the exam:**
-   - Tallest tower in South Asia: **Lotus Tower, Colombo, Sri Lanka** (about 350 m).
-   - It is a self-supported tower; a taller guyed radio mast in India (held up by cables) is not counted as a tower.
-   - Tallest building in the world: **Burj Khalifa**, Dubai (about 828 m).
-
-   </details>
-
-95. **International Day for Total Elimination of Nuclear Weapons 2022? **Ans: ২৬ সেপ্টেম্বর**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 26 September.** The International Day for the Total Elimination of Nuclear Weapons is observed every year on **26 September**, including in 2022.
-
-   The UN General Assembly declared this day in December 2013 (resolution 68/32). The date marks a high-level General Assembly meeting on nuclear disarmament held on 26 September 2013 in New York. The day has been observed every year since 2014. Its aim is to raise public awareness and educate people about why nuclear weapons should be completely removed from the world. *Nuclear disarmament* means reducing and finally destroying all nuclear weapons.
-
-   **Remember for the exam:**
-
-   | Day | Date |
-   |---|---|
-   | International Day for the Total Elimination of Nuclear Weapons | 26 September |
-   | International Day against Nuclear Tests | 29 August |
-   | Hiroshima atomic bombing | 6 August 1945 |
-   | Nagasaki atomic bombing | 9 August 1945 |
-
-   </details>
-
-96. **আন্তর্জাতিক ট্রান্সলেশন দিবসের থিম কি? **Ans: A world without Barriers**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: "A World without Barriers".** This was the theme of **International Translation Day 2022**.
-
-   International Translation Day is celebrated every year on **30 September**, the feast day of **St. Jerome**, who translated the Bible into Latin and is called the patron saint of translators. The UN recognised the day in 2017. Its goal is to honour the work of translators and interpreters, who help people of different languages understand each other. The full 2022 theme set by the International Federation of Translators (FIT) was *"A World without Barriers: The Role of Language Professionals in Building Culture, Understanding and Lasting Peace"*. Some events used a different subtitle (for example on indigenous languages), but the core phrase "A World without Barriers" is the same everywhere.
-
-   **Remember for the exam:**
-   - International Translation Day: **30 September** (St. Jerome's feast day).
-   - 2022 theme: **A World without Barriers**.
-   - Theme chosen by: International Federation of Translators (FIT).
-   - International Mother Language Day: 21 February (UNESCO).
-
-   </details>
-
-97. **নোবেল পুরস্কার ২০২২, সাহিত্যে নোবেল কে পেয়েছেন **Ans: এনি আরনেল**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Annie Ernaux (France).** The French writer Annie Ernaux won the **Nobel Prize in Literature 2022**. The answer printed with the question is a misspelling of her name.
-
-   Annie Ernaux was born in 1940 in Lillebonne, France. She writes short books based on her own life — about her family, social class, shame and the lives of women — in a very plain, direct style. Because her books mix memoir and fiction, they are often called *autobiographical* writing. The Swedish Academy praised her for "the courage and clinical acuity" with which she uncovers the roots of personal memory. She is the first French woman to win the Literature prize. Her well-known books include *The Years*, *A Man's Place* and *Happening*.
-
-   **Remember for the exam:**
-
-   | Item | Fact |
-   |---|---|
-   | Nobel Literature 2022 | Annie Ernaux (France) |
-   | Nobel Peace 2022 | Ales Bialiatski (Belarus) with Memorial (Russia) and Center for Civil Liberties (Ukraine) |
-   | Nobel prizes awarded by | Swedish Academy (Literature); Norwegian Nobel Committee (Peace) |
-
-   </details>
-
-98. **MoTiV কোন দেশের প্রতিষ্ঠান?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: উগান্ডা
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Uganda.** MoTIV is a creative hub and *makerspace* in Kampala, the capital of Uganda.
-
-   A *makerspace* is a shared workshop where young entrepreneurs, designers and artists can use tools and machines, get training and sell what they make. MoTIV was set up in March 2020 in an old vehicle workshop in the Bugolobi industrial area of Kampala, and it is described as **East Africa's largest makerspace**. It is part of the Innovation Village network and is supported by the Mastercard Foundation. It is asked in Bangladeshi exams because in **2021 MoTIV won the first UNESCO–Bangladesh prize for the creative economy**, a prize funded by Bangladesh and given through UNESCO.
-
-   **Remember for the exam:**
-   - MoTIV: makerspace / creative hub in **Kampala, Uganda**.
-   - Won the inaugural UNESCO–Bangladesh prize for the creative economy (2021).
-   - Uganda: capital Kampala; East African country on Lake Victoria.
-
-   </details>
-
-99. **SDG এর Goal কয়টি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ১৭ টি
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 17.** The Sustainable Development Goals (SDGs) have **17 goals** and **169 targets**.
-
-   The SDGs are a shared plan, adopted by all UN member states in **September 2015** under the *2030 Agenda for Sustainable Development*, to end poverty, protect the planet and improve lives by **2030**. *Sustainable development* means meeting today's needs without harming the ability of future generations to meet theirs. The SDGs replaced the **Millennium Development Goals (MDGs)**, which had 8 goals for the period 2000–2015. Unlike the MDGs, the SDGs apply to every country, rich and poor.
-
-   **Remember for the exam:**
-
-   | Point | SDGs | MDGs |
-   |---|---|---|
-   | Number of goals | 17 | 8 |
-   | Targets | 169 | (fewer, grouped under 8 goals) |
-   | Period | 2016–2030 | 2000–2015 |
-   | Adopted | 25 September 2015 | September 2000 |
-
-   - Goal 1: No Poverty; Goal 2: Zero Hunger; Goal 4: Quality Education; Goal 13: Climate Action; Goal 17: Partnerships for the Goals.
-
-   </details>
-
-100. **প্লেগ মহামারী/ব্ল্যাক ডেথ শুরু হয় কোথায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
-   (ক) স্পেন  
-   (খ) ফ্রান্স  
-   (গ) ইতালী  
-   (ঘ) রাশিয়া
-
-   answer: গ — ইতালী  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Italy.** Among the options, the Black Death entered Western Europe through Italy: in **October 1347** Genoese ships from the Black Sea brought the plague to the port of **Messina in Sicily**, and from there it spread across Europe.
-
-   The *Black Death* was a huge outbreak of **bubonic plague**, a disease caused by the bacterium *Yersinia pestis* and spread mainly by fleas living on rats. The disease itself began in **Central Asia**. It reached the Black Sea port of **Caffa** (in Crimea), which Mongol forces were attacking. Italian (Genoese) traders fled Caffa by ship and carried the plague to Sicily. From Sicily it moved to mainland Italy and to Marseille in France, and then to the rest of Europe. Between 1347 and 1351 it killed roughly one-third of Europe's people. So, strictly, the pandemic began in Asia, but its spread into Europe began in Italy, which is the answer the exam expects.
-
-   **Why the other options are wrong:**
-   - (ক) Spain — the plague reached Spain later, after spreading from Italy and France.
-   - (খ) France — Marseille was infected soon after Messina, so France was not the starting point.
-   - (ঘ) Russia — Caffa in Crimea was a Genoese trading colony on the Black Sea; the plague reached Russian lands only some years later.
-
-   **Remember for the exam:**
-   - Black Death: 1347–1351; bubonic plague; cause *Yersinia pestis*, carried by rat fleas.
-   - Origin: Central Asia → Caffa (Crimea) → Messina, Sicily (Italy), October 1347.
-   - Death toll: about one-third of Europe's population (25–30 million by common estimates).
-
-   </details>
-
-101. **বর্তমান বিশ্বের কোন দেশটির সংবিধানকে "শান্তি সংবিধান" বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) সুইজারল্যান্ড  
-   (খ) সুইডেন  
-   (গ) জার্মান  
-   (ঘ) জাপান
-
-   answer: ঘ — জাপান  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Japan.** Japan's constitution is called the **"Peace Constitution"** because its **Article 9** gives up war forever as a way to settle international disputes.
-
-   After Japan lost World War II, a new constitution was written during the Allied (mainly US) occupation. It was promulgated on 3 November 1946 and came into force on **3 May 1947**. Article 9 has two parts: the first says the Japanese people **renounce war** as a sovereign right, and the second says Japan will **not keep land, sea or air forces** with war potential. In practice Japan still has the **Self-Defense Forces**, which the government explains as forces for defence only. Remarkably, the constitution has never been amended since 1947.
-
-   **Why the other options are wrong:**
-   - (ক) Switzerland — famous for its long policy of **neutrality**, but its constitution is not called the peace constitution.
-   - (খ) Sweden — also long neutral, but not this term.
-   - (গ) Germany — its post-war constitution is called the **Basic Law** (Grundgesetz, 1949).
-
-   **Remember for the exam:**
-   - Peace Constitution: **Japan**, Article 9; in force since 3 May 1947.
-   - Japan's armed forces: Self-Defense Forces.
-   - Germany's constitution: Basic Law (1949).
-   - Unwritten constitution: United Kingdom.
-
-   </details>
-
-102. **বিশ্বে প্রথম দেশ হিসেবে করোনা গণটিকা প্রদান কার্যক্রম শুরু করে কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) যুক্তরাজ্য  
-   (খ) যুক্তরাষ্ট্র  
-   (গ) জার্মানী  
-   (ঘ) ইতালী
-
-   answer: ক — যুক্তরাজ্য  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) United Kingdom.** The UK began the world's first mass vaccination programme with a fully tested and approved COVID-19 vaccine on **8 December 2020**.
-
-   On 2 December 2020 the UK's medicines regulator approved the **Pfizer–BioNTech** vaccine, the first country to do so. Six days later, on 8 December, the National Health Service started vaccinating people over 80 and health workers at more than 50 hospitals. The first person to get the jab was **Margaret Keenan**, a 90-year-old woman, in Coventry. Some news sources call the UK the first *Western* country to start, because a few countries had given vaccines earlier under emergency or limited use; but for mass vaccination with a clinically approved vaccine, the standard answer is the UK.
-
-   **Why the other options are wrong:**
-   - (খ) United States — began its campaign later, on 14 December 2020.
-   - (গ) Germany and (ঘ) Italy — European Union countries started together in late December 2020, after the EU approved the vaccine.
-
-   **Remember for the exam:**
-   - First approval and mass rollout of the Pfizer–BioNTech vaccine: **UK**, 8 December 2020.
-   - First person vaccinated in that rollout: Margaret Keenan (90).
-   - Pfizer–BioNTech and Moderna are **mRNA** vaccines; Oxford–AstraZeneca uses a viral vector.
-
-   </details>
-
-103. **জনসংখ্যা বৃদ্ধির হার সর্বনিম্ন কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) বুলগেরিয়া  
-   (খ) সোমালিয়া  
-   (গ) লাটভিয়া  
-   (ঘ) লিথুনিয়া
-
-   answer: ক — বুলগেরিয়া  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Bulgaria** (the given key, with a caveat). Bulgaria is widely called the **world's fastest-shrinking country**, because a low birth rate, a high death rate and heavy emigration make its population fall every year. But note that different data sources rank the three Baltic/Balkan options differently.
-
-   *Population growth rate* is the yearly percentage change in a country's population. It is negative when deaths plus people leaving are more than births plus people arriving. All three European options here have **negative** growth:
-
-   | Source | Bulgaria | Latvia | Lithuania |
-   |---|---|---|---|
-   | World Bank 2020 | -1.00% | -0.70% | -0.03% |
-   | World Bank 2022 | -0.65% | -0.27% | +0.82% |
-   | CIA World Factbook 2022 estimate | about -0.67% | about -1.11% | about -1.04% |
-
-   So World Bank figures for most recent years put Bulgaria lowest among the options, while the CIA estimate puts Latvia lowest. Because Bulgaria is the country most often named as the fastest-shrinking, the key Bulgaria is kept.
-
-   **Why the other options are wrong (or weaker):**
-   - (খ) Somalia — the opposite case: its population grows about 3% a year, one of the highest rates in the world.
-   - (গ) Latvia — also shrinking, and lowest by the CIA estimate, but not by the World Bank figures for most years.
-   - (ঘ) Lithuania — shrinking in earlier years, but it grew again in 2022 because of immigration.
-
-   **Remember for the exam:**
-   - Population falling fastest (commonly cited): **Bulgaria**; the Baltic states and other Eastern European countries are close behind.
-   - Among the fastest-growing populations: African countries such as Niger and Somalia.
-   - Main causes of decline: low fertility, emigration, ageing population.
-
-   </details>
-
-104. **এলিসি প্রাসাদ কোন দেশের প্রেসিডেন্টের বাসভবন?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) রাশিয়া  
-   (খ) ফ্রান্স  
-   (গ) বলিভিয়া  
-   (ঘ) ব্রাজিল
-
-   answer: খ — ফ্রান্স  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) France.** The **Élysée Palace** in Paris is the official residence and office of the President of France.
-
-   The palace stands on Rue du Faubourg Saint-Honoré in central Paris. It was completed in 1722 for a French nobleman and later belonged to several famous people, including Napoleon. Since the mid-19th century it has been the home of French presidents. Besides being the president's home and office, it is where the **Council of Ministers** (the French cabinet) meets every week. So in the news, "the Élysée" is often used to mean the French presidency itself.
-
-   **Why the other options are wrong:**
-   - (ক) Russia — the Russian president works from the **Kremlin** in Moscow.
-   - (গ) Bolivia and (ঘ) Brazil — their presidential palaces are in La Paz and Brasília, not the Élysée.
-
-   **Remember for the exam:**
-
-   | Official residence / office | Country and office holder |
-   |---|---|
-   | Élysée Palace, Paris | President of France |
-   | Kremlin, Moscow | President of Russia |
-   | White House, Washington | President of the USA |
-   | 10 Downing Street, London | Prime Minister of the UK |
-   | Bangabhaban, Dhaka | President of Bangladesh |
-
-   </details>
-
-105. **ওয়াটার লু কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) বেলজিয়াম  
-   (খ) ইংল্যান্ড  
-   (গ) ইতালী  
-   (ঘ) রাশিয়া
-
-   answer: ক — বেলজিয়াম  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Belgium.** Waterloo is a town in present-day **Belgium**, a little south of the capital Brussels.
-
-   Waterloo is famous for the **Battle of Waterloo**, fought on **18 June 1815**. There, the French emperor **Napoleon Bonaparte** was finally defeated by a British-led allied army under the **Duke of Wellington** and a Prussian army under **Blücher**. After this defeat Napoleon gave up power for the last time and was sent into exile on the island of Saint Helena, where he died in 1821. The battle ended the long Napoleonic Wars. In everyday English, "to meet one's Waterloo" means to suffer a final, decisive defeat.
-
-   **Why the other options are wrong:**
-   - (খ) England — London has a famous **Waterloo railway station** named after the battle, but the battlefield is not in England.
-   - (গ) Italy — Napoleon's first exile island, Elba, is Italian, but Waterloo is not.
-   - (ঘ) Russia — the site of Napoleon's failed 1812 invasion, not Waterloo.
-
-   **Remember for the exam:**
-   - Battle of Waterloo: 18 June 1815, near Brussels, Belgium.
-   - Winners: Duke of Wellington (Britain) and Blücher (Prussia).
-   - Napoleon's exiles: Elba (1814), Saint Helena (1815–1821).
-
-   </details>
-
-106. **জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) কুরিল দ্বীপপুঞ্জ  
-   (খ) গ্রেট বেরিয়ার দ্বীপ  
-   (গ) মার্শাল দ্বীপ  
-   (ঘ) দিয়াগো গর্সিয়া দ্বীপ
-
-   answer: ক — কুরিল দ্বীপপুঞ্জ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Kuril Islands.** Japan and Russia dispute the four southernmost islands of the **Kuril chain**, which Japan calls the **Northern Territories** and Russia calls the **Southern Kurils**.
-
-   The Kuril Islands are a chain of volcanic islands stretching from Japan's northern island Hokkaido to Russia's Kamchatka Peninsula. The four disputed islands are **Etorofu (Iturup), Kunashiri (Kunashir), Shikotan and the Habomai group**. Soviet forces occupied them at the end of World War II in August–September 1945, and Russia still controls them. Japan says they are Japanese land that is illegally occupied. Because of this dispute, **Japan and Russia have never signed a peace treaty** to formally end World War II.
-
-   **Why the other options are wrong:**
-   - (খ) Great Barrier Island — an island of New Zealand; not disputed by Japan and Russia.
-   - (গ) Marshall Islands — an independent Pacific island country.
-   - (ঘ) Diego Garcia — an island in the Chagos Archipelago (Indian Ocean), disputed between the UK and Mauritius and home to a US military base.
-
-   **Remember for the exam:**
-
-   | Disputed islands | Countries |
-   |---|---|
-   | Kuril Islands / Northern Territories | Japan – Russia |
-   | Senkaku (Diaoyu) Islands | Japan – China |
-   | Dokdo (Takeshima) | South Korea – Japan |
-   | Spratly Islands | China, Vietnam, Philippines, Malaysia and others |
-   | Falkland (Malvinas) Islands | UK – Argentina |
-   | Chagos Archipelago (Diego Garcia) | UK – Mauritius |
-
-   </details>
-
-107. **"Impossible is a word to be found in a fools dictionary" উক্তিটি কার?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) Plato  
-   (খ) Nepoleon  
-   (গ) Che Guevara  
-   (ঘ) Einstein
-
-   answer: খ — Nepoleon  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Napoleon.** The famous line "Impossible is a word to be found only in the dictionary of fools" is popularly credited to Napoleon Bonaparte, the French general and emperor.
-
-   Napoleon was known for bold military campaigns and a strong belief that will and planning could beat any obstacle. When his officers called a plan impossible, he is said to have answered with this line. Quote books and exam guides all give it to him. Note that historians have not found the exact wording in his own writings, so it is a popular attribution, but for exams the answer is always Napoleon.
-
-   - **(ক) Plato** — a Greek philosopher who wrote *The Republic*; this quote is not his.
-   - **(গ) Che Guevara** — an Argentine-born revolutionary of the Cuban Revolution; not his line.
-   - **(ঘ) Einstein** — a physicist known for the theory of relativity; not his line.
-
-   **Remember for the exam**
-
-   - Napoleon Bonaparte was a French military leader who became Emperor of the French.
-   - The quote is often shortened to "Impossible is a word found only in a fool's dictionary."
-
-   </details>
-
-108. **মহেঞ্জোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
-   (ক) রোমান  
-   (খ) সিন্ধু  
-   (গ) গ্রিক  
-   (ঘ) আফগানিস্তান  
-   **Ans: খ**
-
-   answer: খ — সিন্ধু  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Indus (সিন্ধু).** Mohenjo-daro was one of the largest cities of the Indus Valley Civilisation, also called the Harappan Civilisation.
-
-   The Indus Valley Civilisation was a Bronze Age civilisation that grew along the Indus River in what is now Pakistan and north-west India. Mohenjo-daro lies in Larkana District, Sindh province, Pakistan, on the west bank of the Indus. It was built around 2500 BCE and is famous for its planned streets, brick houses, drains and the "Great Bath".
-
-   - **(ক) Roman** — the Roman civilisation was in Italy and the Mediterranean, much later.
-   - **(গ) Greek** — Greek civilisation was in Greece and the Aegean Sea area.
-   - **(ঘ) Afghanistan** — this is a country, not a civilisation.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Civilisation | Indus Valley (Harappan) Civilisation |
-   | Location | Larkana, Sindh, Pakistan |
-   | Built | about 2500 BCE |
-   | First visited for excavation | R. D. Banerji, 1919–1920 |
-   | UNESCO World Heritage Site | 1980 |
-   | Other key sites | Harappa, Lothal, Dholavira, Kalibangan |
-
-   </details>
-
-109. **হরপ্পা মহেনজোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) রোমান  
-   (খ) সিন্ধু  
-   (গ) গ্রিক  
-   (ঘ) আফগানিস্তান
-
-   answer: খ — সিন্ধু  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Indus (সিন্ধু).** Harappa and Mohenjo-daro were both major cities of the Indus Valley Civilisation, which is also called the Harappan Civilisation after Harappa.
-
-   A *civilisation* is a large, organised society with cities, trade and writing. The Indus Valley Civilisation grew along the Indus River and its branches in present-day Pakistan and north-west India. Its mature phase was roughly 2600–1900 BCE. Its cities had planned street grids, baked-brick houses and covered drains. Harappa was the first site to be dug, so the whole civilisation is often named after it.
-
-   ![Map of the Indus Valley Civilisation in its mature phase, showing Harappa on the Ravi river, Mohenjo-daro on the Indus, and other sites such as Lothal, Dholavira and Kalibangan](images/gk-indus-valley-civilisation-sites-map.png)
-   *Figure: Indus Valley Civilisation, mature phase, with its main cities. Source: Wikimedia Commons.*
-
-   - **(ক) Roman** — Roman civilisation was centred on Rome, Italy.
-   - **(গ) Greek** — Greek civilisation was centred on Greece.
-   - **(ঘ) Afghanistan** — a modern country, not a civilisation.
-
-   **Remember for the exam**
-
-   - Mohenjo-daro is in Sindh, Pakistan, on the Indus River.
-   - The whole civilisation is also called the Harappan Civilisation.
-   - Mature phase: about 2600–1900 BCE (Bronze Age).
-   - Other well-known sites: Lothal, Dholavira, Kalibangan, Rakhigarhi.
-
-   </details>
-
-110. **ISO কিসের সাথে সম্পর্কিত?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) অ্যাপল  
-   (খ) এনড্রয়েড  
-   (গ) নোকিয়া  
-   (ঘ) গুগল
-
-   answer: ক — অ্যাপল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Apple.** The question really means **iOS**, the mobile operating system made by Apple. "ISO" is a typing mistake in the question.
-
-   An *operating system* (OS) is the main software that runs a device and lets apps use its hardware. iOS is the operating system Apple created for its iPhone. It was first released in June 2007 with the first iPhone. It is a Unix-like system built on Apple's Darwin base, and it is also the base for iPadOS, watchOS and tvOS.
-
-   Taken literally, **ISO** is the *International Organization for Standardization*, a body that publishes standards (for example ISO 9001). It has nothing to do with any of these four companies, so the only sensible reading is iOS.
-
-   - **(খ) Android** — a different mobile OS, not iOS.
-   - **(গ) Nokia** — a phone maker famous for Symbian phones; it never made iOS.
-   - **(ঘ) Google** — Google leads Android, the main rival of iOS.
-
-   **Remember for the exam**
-
-   | OS | Made by |
-   |---|---|
-   | iOS / iPadOS / macOS | Apple |
-   | Android | Google |
-   | Windows | Microsoft |
-
-   </details>
-
-111. **জাতিসংঘের কোন সংস্থাটি রিফিউজি নিয়ে কাজ করে?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) WHO  
-   (খ) UNDP  
-   (গ) UNHCR  
-   (ঘ) UNFCC
-
-   answer: গ — UNHCR  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) UNHCR.** The Office of the United Nations High Commissioner for Refugees (UNHCR) is the UN body that protects and helps refugees.
-
-   A *refugee* is a person who has fled their own country because of war, violence or persecution. UNHCR gives them shelter, food and legal protection. It also helps stateless people and people forced from their homes. It helps them go home safely, settle in the host country, or move to a third country. UNHCR was set up in December 1950 and has its headquarters in Geneva, Switzerland. In Bangladesh it works with the Rohingya refugees in Cox's Bazar.
-
-   - **(ক) WHO** — World Health Organization; works on health.
-   - **(খ) UNDP** — UN Development Programme; works on development and poverty.
-   - **(ঘ) UNFCC** — means UNFCCC, the UN Framework Convention on Climate Change; deals with climate change.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Full name | Office of the UN High Commissioner for Refugees |
-   | Established | 14 December 1950 |
-   | Headquarters | Geneva, Switzerland |
-   | Nobel Peace Prize | 1954 and 1981 |
-
-   </details>
-
-112. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) The Bahamas  
-   b) The Nicobar Islands  
-   c) Madagascar  
-   d) The Cubies
-
-   answer: a — The Bahamas  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) The Bahamas.** Nassau is the capital and largest city of The Bahamas.
-
-   The Bahamas is an island country in the Atlantic Ocean, south-east of Florida (USA) and north of Cuba. It is made up of hundreds of islands. Nassau sits on **New Providence** island, which holds most of the country's people.
-
-   - **(b) The Nicobar Islands** — part of India's Andaman and Nicobar Islands; not a country, and Nassau is not there.
-   - **(c) Madagascar** — an island country in the Indian Ocean; its capital is Antananarivo.
-   - **(d) The Cubies** — not a real country; a distractor that looks like "Cuba", whose capital is Havana.
-
-   **Remember for the exam**
-
-   | Country | Capital |
-   |---|---|
-   | The Bahamas | Nassau |
-   | Cuba | Havana |
-   | Madagascar | Antananarivo |
-
-   </details>
-
-113. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) France  
-   b) Great Britain  
-   c) Germany  
-   d) Russia
-
-   answer: a — France  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) France.** The people of France gave the Statue of Liberty to the United States as a gift of friendship.
-
-   The statue shows Libertas, the Roman goddess of liberty, holding a torch. It stands on Liberty Island in New York Harbor. It marks the friendship between the two countries and the ideals of the American independence. The French sculptor **Frédéric Auguste Bartholdi** designed it, and **Gustave Eiffel** (the man behind the Eiffel Tower) built its inner metal framework. It was dedicated on 28 October 1886.
-
-   - **(b) Great Britain** — the USA won independence from Britain; Britain did not give the statue.
-   - **(c) Germany** and **(d) Russia** — had no role in the statue.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Gift from | France |
-   | Sculptor | Frédéric Auguste Bartholdi |
-   | Inner framework | Gustave Eiffel |
-   | Dedicated | 28 October 1886 |
-   | Location | Liberty Island, New York Harbor |
-   | UNESCO World Heritage Site | 1984 |
-
-   </details>
-
-114. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) August 15  
-   b) August 30  
-   c) September 15  
-   d) September 30
-
-   answer: b — August 30  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) August 30.** The International Day of the Victims of Enforced Disappearances is observed every year on 30 August.
-
-   An *enforced disappearance* happens when state agents (or people acting with state support) arrest or take away a person and then refuse to say where the person is. The family is left with no information. The UN day draws attention to these victims and their families. The idea came from FEDEFAM, a Latin American federation of families of the disappeared.
-
-   - **(a) August 15**, **(c) September 15** and **(d) September 30** — wrong dates; the UN observes this day only on 30 August.
-
-   **Remember for the exam**
-
-   - Victims of Enforced Disappearances Day: **30 August**.
-   - The UN General Assembly's 1992 Declaration on the Protection of all Persons from Enforced Disappearance is the key early UN document on this issue.
-
-   </details>
-
-115. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) Afghanistan, Iran and Pakistan  
-   b) Afghanistan, India and Pakistan  
-   c) Iraq, Lebanon and Syria  
-   d) Thailand, Laos and Myanmar
-
-   answer: a — Afghanistan, Iran and Pakistan  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Afghanistan, Iran and Pakistan.** The *Golden Crescent* is the region where these three countries meet, one of Asia's two big areas of illegal opium production.
-
-   *Opium* is a drug made from the poppy plant, and much of it is turned into heroin. The Golden Crescent covers the mountain areas of Afghanistan and Pakistan and reaches into eastern Iran. Afghanistan alone has produced over 90% of the world's illegal opium in recent years. The region is called a "crescent" because of its curved shape on the map.
-
-   - **(b) Afghanistan, India and Pakistan** — India is not part of it; Iran is.
-   - **(c) Iraq, Lebanon and Syria** — Middle East countries, not an opium belt (this is closer to the "Fertile Crescent" idea).
-   - **(d) Thailand, Laos and Myanmar** — this is the **Golden Triangle**, the other big opium region, in South-East Asia.
-
-   **Remember for the exam**
-
-   | Name | Countries | Known for |
-   |---|---|---|
-   | Golden Crescent | Afghanistan, Iran, Pakistan | opium / heroin |
-   | Golden Triangle | Myanmar, Laos, Thailand | opium / heroin |
-
-   </details>
-
-116. **Who is the new secretary General of BIMSTEC?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. Saroj Chavanaviraj (Thailand)  
-   b. Summit Nakandala (Sri Lanka)  
-   c. M. Shohidul Islam (Bangladesh)  
-   d. Tenzin Lekphel (Bhutan)
-
-   answer: d — Tenzin Lekphel (Bhutan)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Tenzin Lekphell (Bhutan).** At the time of this exam (October 2021), the BIMSTEC Secretary General was Tenzin Lekphell of Bhutan. He took office on 6 November 2020.
-
-   *BIMSTEC* is the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation. It is a regional group of countries around the Bay of Bengal, and its permanent secretariat is in Dhaka. The Secretary General is the head of that secretariat. Tenzin Lekphell was the third Secretary General. He came after M. Shahidul Islam of Bangladesh, and his term ran from November 2020 to November 2023. So for exams after late 2023 the answer would be a different person.
-
-   - **(a) Saroj Chavanaviraj (Thailand)** — not the Secretary General in 2021.
-   - **(b) Sumith Nakandala (Sri Lanka)** — an earlier Secretary General (the first one), not the one in 2021.
-   - **(c) M. Shahidul Islam (Bangladesh)** — the second Secretary General, Lekphell's predecessor.
-
-   **Remember for the exam**
-
-   - BIMSTEC Secretariat: Dhaka, Bangladesh.
-   - Tenzin Lekphell (Bhutan): third Secretary General, 6 Nov 2020 – 6 Nov 2023.
-   - He followed M. Shahidul Islam of Bangladesh.
-
-   </details>
-
-117. **Who is the writer of the book named A Promise Land?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. Joe Biden  
-   b. Donald Trump  
-   c. Bill Clinton  
-   d. Barack Obama
-
-   answer: d — Barack Obama  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Barack Obama.** *A Promised Land* is a memoir written by Barack Obama, the 44th President of the United States (2009–2017).
-
-   A *memoir* is a book in which a person tells the story of their own life. *A Promised Land* was published on 17 November 2020. It is the first volume of Obama's planned two-part presidential memoirs. It covers his early political life and much of his first term as President. (The question writes "A Promise Land", but the real title is *A Promised Land*.)
-
-   - **(a) Joe Biden**, **(b) Donald Trump**, **(c) Bill Clinton** — other US presidents; none of them wrote this book.
-
-   **Remember for the exam**
-
-   | Book by Barack Obama | Year |
-   |---|---|
-   | *Dreams from My Father* | 1995 |
-   | *The Audacity of Hope* | 2006 |
-   | *A Promised Land* | 2020 |
-
-   </details>
-
-118. **According to the ‘Sustainable Development goals (SFG) Index 2020’ Bangladesh has been ranked ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. 153th  
-   b. 109th  
-   c. 104th  
-   d. 123th
-
-   answer: b — 109th  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 109th.** In the SDG Index 2020, Bangladesh ranked **109th**, up 7 places from 116th in 2019.
-
-   The *SDG Index* is published every year in the Sustainable Development Report by the UN Sustainable Development Solutions Network (SDSN) with the Bertelsmann Stiftung. It scores each country on how far it has progressed on the 17 Sustainable Development Goals (SDGs) set by the UN in 2015 for the year 2030. In the 2020 edition, Bangladesh was ahead of its South Asian neighbours India (117th), Pakistan (134th) and Afghanistan (139th). The report said Bangladesh still faced major challenges in 7 of the 17 goals.
-
-   - **(a) 153th** — not Bangladesh's rank.
-   - **(c) 104th** — wrong; Bangladesh's 2020 rank was 109th, as reported by Prothom Alo and TBS News.
-   - **(d) 123th** — not Bangladesh's rank.
-
-   **Remember for the exam**
-
-   | SDG Index | Bangladesh's rank |
-   |---|---|
-   | 2019 | 116th |
-   | 2020 | 109th (up 7 places) |
-
-   - South Asia 2020: India 117th, Pakistan 134th, Afghanistan 139th.
-
-   </details>
-
-119. **Which word is named as “Word of the year 2020” in Cambridge Dictionary?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. Lockdown  
-   b. Quaranitine  
-   c. Pandemic  
-   d. Sanitizer
-
-   answer: b — Quaranitine  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Quarantine.** Cambridge Dictionary chose **"quarantine"** as its Word of the Year 2020, not "lockdown".
-
-   Cambridge Dictionary picks its Word of the Year from what its users look up most. In 2020, during the COVID-19 pandemic, "quarantine" was one of the most searched words on the site. It beat "lockdown" and "pandemic". Searches peaked in March 2020. Cambridge also added a new meaning: a general period when people are not allowed to leave their homes or travel freely. The word comes from Italian *quarantena*, meaning a period of 40 days.
-
-   - **(a) Lockdown** — this was **Collins Dictionary's** Word of the Year 2020, not Cambridge's. That is why it is a common trap.
-   - **(c) Pandemic** — a runner-up at Cambridge, not the winner.
-   - **(d) Sanitizer** — not chosen.
-
-   **Remember for the exam**
-
-   | Dictionary | Word of the Year 2020 |
-   |---|---|
-   | Cambridge | quarantine |
-   | Collins | lockdown |
-   | Oxford | no single word (named several words instead) |
-
-   </details>
-
-120. **Which of the following is the Scandinavian Country?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. Norway  
-   b. Sweden  
-   c. Netherland  
-   d. Denmark
-
-   answer: a — Norway  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Norway** — but note that **(b) Sweden** and **(d) Denmark** are also Scandinavian, so the question has three correct options. Only **(c) Netherland** is wrong.
-
-   *Scandinavia*, in its strict meaning, is the three northern European kingdoms of **Denmark, Norway and Sweden**. They share close history, culture and closely related North Germanic languages. A wider term is the *Nordic countries*: these five are Denmark, Norway, Sweden, Finland and Iceland. In everyday English the two terms are sometimes mixed up, and Finland and Iceland are then called Scandinavian too.
-
-   - **(b) Sweden** — also Scandinavian (a correct option too).
-   - **(c) Netherland** — the Netherlands is in western Europe (the Low Countries, with Belgium and Luxembourg). It is not Scandinavian or Nordic.
-   - **(d) Denmark** — also Scandinavian (a correct option too).
-
-   **Remember for the exam**
-
-   | Group | Countries |
-   |---|---|
-   | Scandinavia (strict) | Denmark, Norway, Sweden |
-   | Nordic countries | the above + Finland, Iceland |
-   | Low Countries (Benelux) | Belgium, Netherlands, Luxembourg |
-
-   </details>
-
-121. **Where did Leandso dis Vind draw his farmers from “The Last Supper”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. Rome  
-   b. Milan  
-   c. Venice  
-   d. Florence
-
-   answer: b — Milan  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Milan.** Leonardo da Vinci painted his famous mural *The Last Supper* in Milan, Italy. (The question is badly typed; it means "Where did Leonardo da Vinci paint his famous *The Last Supper*?")
-
-   *The Last Supper* shows Jesus at his final meal with his twelve apostles. Leonardo painted it on the wall of the refectory (dining hall) of the convent of **Santa Maria delle Grazie** in Milan, around 1495–1498. Ludovico Sforza, the Duke of Milan, ordered the work. Leonardo used tempera on a dry, sealed wall instead of true fresco. This let him rework details, but the paint started to flake soon after.
-
-   - **(a) Rome** — capital of Italy; home of the Sistine Chapel, painted by Michelangelo.
-   - **(c) Venice** — not where this mural is.
-   - **(d) Florence** — Leonardo trained there, but *The Last Supper* is not there.
-
-   **Remember for the exam**
-
-   | Leonardo da Vinci work | Where it is |
-   |---|---|
-   | *The Last Supper* | Santa Maria delle Grazie, Milan |
-   | *Mona Lisa* | Louvre Museum, Paris |
-
-   </details>
-
-122. **Which of the SDG google speaks about women empowerment?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. SDG 5  
-   b. SDG 3  
-   c. SDG 9  
-   d. SDG 8
-
-   answer: a — SDG 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) SDG 5.** Sustainable Development Goal 5 is "Achieve gender equality and empower all women and girls".
-
-   The *Sustainable Development Goals* (SDGs) are 17 global goals that all UN member states adopted in 2015, to be reached by 2030. Goal 5 aims to end discrimination and violence against women and girls, end harmful practices such as child marriage, and give women equal chances in leadership, work and decision-making. (The question writes "SDG google"; it means "SDG goal".)
-
-   - **(b) SDG 3** — Good Health and Well-being.
-   - **(c) SDG 9** — Industry, Innovation and Infrastructure.
-   - **(d) SDG 8** — Decent Work and Economic Growth.
-
-   **Remember for the exam**
-
-   | SDG | Theme |
-   |---|---|
-   | 3 | Good Health and Well-being |
-   | 5 | Gender Equality |
-   | 8 | Decent Work and Economic Growth |
-   | 9 | Industry, Innovation and Infrastructure |
-
-   - 17 goals, adopted in 2015, target year 2030.
-
-   </details>
-
-123. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: "BRICS: Challenges of the Time for the Youth".** This was the theme of the 6th BRICS Youth Summit, hosted by Russia, the BRICS chair, at the end of November 2020 (it closed on 1 December), mostly online.
-
-   *BRICS* is a group of five major emerging economies: Brazil, Russia, India, China and South Africa. Every year the chairing country hosts a Youth Summit where young delegates from the five countries discuss shared issues. At the 2020 summit they talked about volunteering, creative industries, official and public diplomacy, and youth energy cooperation, and the BRICS youth ministers met alongside it.
-
-   The old answer, "BRICS partnership for global stability, shared security and innovative growth", was the theme of the whole **BRICS 2020 year and the 12th BRICS Summit** under Russia. It was not the theme of the Youth Summit. That mix-up is a common trap.
-
-   **Remember for the exam**
-
-   | Event (2020, Russia chair) | Theme |
-   |---|---|
-   | 6th BRICS Youth Summit | BRICS: Challenges of the Time for the Youth |
-   | 12th BRICS Summit / BRICS year 2020 | BRICS Partnership for Global Stability, Shared Security and Innovative Growth |
-
-   </details>
-
-124. **স্টিফেন হকিং একজন-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) দার্শনিক  
-   b) পদার্থবিদ  
-   c) কবি  
-   d) রসায়নবিদ
-
-   answer: b — পদার্থবিদ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Physicist (পদার্থবিদ).** Stephen Hawking was an English theoretical physicist and cosmologist.
-
-   A *theoretical physicist* uses mathematics to explain how nature works, and a *cosmologist* studies the origin and structure of the universe. Hawking (1942–2018) is best known for showing that black holes should give off radiation, now called **Hawking radiation**. He also wrote the bestselling popular science book *A Brief History of Time*. He held the Lucasian Professorship of Mathematics at Cambridge from 1979 to 2009 — the post once held by Isaac Newton. He lived most of his life with motor neurone disease, which slowly paralysed him.
-
-   - **(a) Philosopher (দার্শনিক)** — he wrote about big questions, but his field was physics.
-   - **(c) Poet (কবি)** — no.
-   - **(d) Chemist (রসায়নবিদ)** — no.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Field | theoretical physics, cosmology |
-   | Famous book | *A Brief History of Time* |
-   | Famous idea | Hawking radiation from black holes |
-   | Post | Lucasian Professor of Mathematics, Cambridge (1979–2009) |
-   | Life | 1942–2018 |
-
-   </details>
-
-125. **চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) তুর্কমেন  
-   b) উইঘুর  
-   c) কাজখ  
-   d) তাজিক
-
-   answer: b — উইঘুর  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Uyghur (উইঘুর).** The Uyghurs are the main Muslim community of China's Xinjiang region.
-
-   The Uyghurs are a Turkic people, which means their language belongs to the Turkic language family (it is close to Uzbek). Most of them are Sunni Muslims. Their home region's official name is the **Xinjiang Uyghur Autonomous Region**, named after them, and they make up about half of its population. The Uyghurs have often been in international news over China's policies in Xinjiang.
-
-   - **(a) Turkmen (তুর্কমেন)** — a Turkic people who mainly live in Turkmenistan.
-   - **(c) Kazakh (কাজখ)** — a Muslim group present in Xinjiang (Ili Kazakh Autonomous Prefecture), but much smaller than the Uyghurs.
-   - **(d) Tajik (তাজিক)** — mainly in Tajikistan; only a small group lives in Xinjiang.
-
-   **Remember for the exam**
-
-   - Xinjiang's full name: Xinjiang Uyghur Autonomous Region.
-   - Uyghurs: Turkic language, mostly Sunni Islam.
-   - Other Muslim minorities in China include the Hui, Kazakhs and Kyrgyz.
-
-   </details>
-
-126. **বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) IBRD  
-   b) MIGA  
-   c) IFC  
-   d) ICSID
-
-   answer: c — IFC  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) IFC.** The International Finance Corporation is the World Bank Group member that invests in and advises **private-sector** businesses in developing countries.
-
-   The World Bank Group is made up of five institutions, each with its own job. Most of them deal with governments, but IFC deals with private companies. It lends money, buys shares and gives advice to private firms, without needing a government guarantee. Its goals are to grow the private sector, create jobs and attract private investment. IFC was founded in 1956 and is based in Washington, D.C.
-
-   - **(a) IBRD** — lends to governments of middle-income countries.
-   - **(b) MIGA** — gives political-risk insurance (guarantees) to investors; it does not lend.
-   - **(d) ICSID** — settles investment disputes between investors and states.
-
-   **Remember for the exam**
-
-   | World Bank Group member | Main job |
-   |---|---|
-   | IBRD | loans to governments |
-   | IDA | soft loans and grants to the poorest countries |
-   | IFC | private-sector investment and advice |
-   | MIGA | political-risk guarantees |
-   | ICSID | investment dispute settlement |
-
-   </details>
-
-127. **সামন্তবাদ কোন ইউরোপীয় দেশে প্রথম সূত্রপাত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
-   (a) ইতালি  
-   (b) ইংল্যান্ড  
-   (c) ফ্রান্স  
-   (d) রাশিয়া
-
-   answer: c — ফ্রান্স  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) France (ফ্রান্স).** Feudalism first took shape in the Frankish kingdom — the land that became France — in the 9th century.
-
-   *Feudalism* was a social system of medieval Europe. A king or lord gave land, called a *fief* (Latin *feudum*), to a vassal. In return the vassal promised loyalty and military service. Peasants worked the land and were tied to the lord. The system grew when the Carolingian (Frankish) Empire broke up in the 9th century. Central power became weak, and local lords who held land and armed men took control. Historians also speak of a "feudal revolution" in 11th-century France. The word itself is linked to the French *féodalité*. Bangladeshi exam guides give France as the answer.
-
-   - **(a) Italy** and **(b) England** — feudalism reached them later and in different forms (England's came mainly after the Norman Conquest of 1066).
-   - **(d) Russia** — had serfdom much later, not the first feudal system.
-
-   **Remember for the exam**
-
-   - Feudalism began in the Frankish lands (France), 9th century.
-   - Key terms: *fief* = land grant; *vassal* = person who holds land from a lord; *serf* = peasant tied to the land.
-
-   </details>
-
-128. **ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
-   (a) আফ্রিকার জোহানেসবার্গ  
-   (b) ব্রাজিলের রিওডিজেনিরোতে  
-   (c) ইতালির রোমে  
-   (d) যুক্তরাষ্ট্রের ওয়াশিংটন ডিসিতে
-
-   answer: b — ব্রাজিলের রিওডিজেনিরোতে  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Rio de Janeiro, Brazil (ব্রাজিলের রিওডিজেনিরোতে).** The Earth Summit was held in Rio de Janeiro from 3 to 14 June 1992.
-
-   Its official name is the *United Nations Conference on Environment and Development* (UNCED). World leaders met there to discuss how to protect the environment while still allowing development. It produced several key agreements: the UN Framework Convention on Climate Change (UNFCCC), the Convention on Biological Diversity (CBD), Agenda 21 (an action plan for sustainable development) and the Rio Declaration.
-
-   - **(a) Johannesburg, South Africa** — hosted the 2002 follow-up summit called "Rio+10", not the original Earth Summit.
-   - **(c) Rome, Italy** and **(d) Washington DC, USA** — did not host it.
-
-   **Remember for the exam**
-
-   | Summit | Place | Year |
-   |---|---|---|
-   | Earth Summit (UNCED) | Rio de Janeiro | 1992 |
-   | Rio+10 (World Summit on Sustainable Development) | Johannesburg | 2002 |
-   | Rio+20 (UN Conference on Sustainable Development) | Rio de Janeiro | 2012 |
-
-   - Outputs of 1992: UNFCCC, CBD, Agenda 21, Rio Declaration.
-
-   </details>
-
-129. **'কালাপানি' কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) ভারত ও নেপাল  
-   (b) পাকিস্তান ও চীন  
-   (c) ভূটান ও ভারত  
-   (d) বাংলাদেশ ও ভারত
-
-   answer: a — ভারত ও নেপাল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) India and Nepal (ভারত ও নেপাল).** Kalapani is a border area that India administers and Nepal claims.
-
-   Kalapani lies where India, Nepal and China (Tibet) meet. India counts it as part of Pithoragarh district in Uttarakhand. Nepal counts it as part of Darchula district. The dispute is about which stream is the true source of the Kali (Mahakali) River, which forms the border. India says it begins at the Kalapani springs; Nepal says it starts further west. The issue flared up in 2020. India opened a road to the Lipulekh Pass in May 2020. Nepal then issued a new official map on 20 May 2020 showing Kalapani, Lipulekh and Limpiyadhura as Nepali land.
-
-   - **(b) Pakistan and China**, **(c) Bhutan and India**, **(d) Bangladesh and India** — Kalapani is not disputed between these pairs.
-
-   **Remember for the exam**
-
-   - Disputed area: Kalapani–Lipulekh–Limpiyadhura (India vs Nepal).
-   - River: Kali / Mahakali.
-   - Nepal's new map: May 2020.
-
-   </details>
-
-130. **Black Monday is related to -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
-   (a) Stock market  
-   (b) Bank  
-   (c) Income tax  
-   (d) Finance
-
-   answer: a — Stock market  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Stock market.** "Black Monday" is the name for Monday, 19 October 1987, when stock markets around the world crashed.
-
-   A *stock market* is where shares of companies are bought and sold. On Black Monday, prices fell first in Asia, then in Europe and the USA. The US Dow Jones Industrial Average fell 22.6% (508 points) in a single day. That is still the index's largest one-day percentage drop. Worldwide losses were estimated at about US$1.71 trillion.
-
-   - **(b) Bank**, **(c) Income tax**, **(d) Finance** — Black Monday was a share-market crash. "Finance" is too broad; the specific link is the stock market.
-
-   **Remember for the exam**
-
-   - Black Monday: 19 October 1987, global stock market crash.
-   - Dow Jones fell 22.6% in one day.
-
-   </details>
-
-131. **Which of the following countries is the latest member of the United Nations?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
-   (a) Ethiopia  
-   (b) Sierra Leone  
-   (c) Andorra  
-   (d) South Sudan
-
-   answer: d — South Sudan  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) South Sudan.** South Sudan is the newest member of the United Nations. It was admitted on 14 July 2011 as the 193rd member.
-
-   South Sudan became independent from Sudan on 9 July 2011, after a referendum. Five days later the UN admitted it. No country has joined since, so the UN still has 193 member states. Its capital is Juba.
-
-   - **(a) Ethiopia** — a founding member, joined 13 November 1945.
-   - **(b) Sierra Leone** — joined in 1961, soon after independence.
-   - **(c) Andorra** — joined on 28 July 1993.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | UN members | 193 |
-   | Newest member | South Sudan (14 July 2011) |
-   | Observer states | Holy See (Vatican) and Palestine |
-   | Bangladesh joined | 17 September 1974 |
-
-   </details>
-
-132. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
-   (a) Nepal  
-   (b) Sri Lanka  
-   (c) Bhutan  
-   (d) Maldives
-
-   answer: c — Bhutan  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Bhutan.** Bhutan is known as the "Land of the Thunder Dragon"; exam books phrase it as "Thunderbolt of Asia" or "Land of Thunderbolt".
-
-   Bhutan's own name for itself is **Druk Yul**. *Druk* is the thunder dragon of Bhutanese belief, linked to the Drukpa school of Buddhism that is dominant in the country. The strong thunderstorms that sweep down from the Himalayas are also tied to this image. The national anthem is called "The Thunder Dragon Kingdom". The capital is Thimphu.
-
-   - **(a) Nepal** — known as the land of Mount Everest and the birthplace of Buddha (Lumbini).
-   - **(b) Sri Lanka** — old names include Ceylon; not linked to thunder.
-   - **(d) Maldives** — an island nation in the Indian Ocean; not linked to thunder.
-
-   **Remember for the exam**
-
-   - Bhutan = Druk Yul = Land of the Thunder Dragon.
-   - Capital of Bhutan: Thimphu.
-
-   </details>
-
-133. **The name of the parliament of USA is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
-   a) Congress  
-   b) House of Commons  
-   c) White House  
-   d) Capital
-
-   answer: a — Congress  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Congress.** The national parliament (legislature) of the USA is called the **Congress**.
-
-   A *legislature* is the body that makes laws. The US Congress is *bicameral*, which means it has two houses. The upper house is the **Senate**, with 100 members (two from each state). The lower house is the **House of Representatives**, with 435 voting members. Both houses meet in the United States Capitol in Washington, D.C.
-
-   - **(b) House of Commons** — the lower house of the UK Parliament (and Canada's).
-   - **(c) White House** — the official home and office of the US President, not the parliament.
-   - **(d) Capital** — the correct word is *Capitol*, the building where Congress meets; it is not the name of the parliament.
-
-   **Remember for the exam**
-
-   | Country | Parliament |
-   |---|---|
-   | USA | Congress (Senate + House of Representatives) |
-   | UK | Parliament (House of Lords + House of Commons) |
-   | Bangladesh | Jatiya Sangsad (unicameral) |
-
-   </details>
-
-134. **Which of the following organization is concerned for the climate change?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
-   a) OIC  
-   b) MIGA  
-   c) IPCC  
-   d) WMO
-
-   answer: c — IPCC  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) IPCC.** The Intergovernmental Panel on Climate Change is the UN body set up specifically to study climate change.
-
-   IPCC was created in 1988 by the World Meteorological Organization (WMO) and the UN Environment Programme (UNEP). It does not do its own experiments. Instead it reviews the published science on climate change, its effects and ways to respond. It then sums this up in *Assessment Reports* that governments use to make climate policy. IPCC shared the 2007 Nobel Peace Prize with Al Gore. Its headquarters is in Geneva.
-
-   - **(a) OIC** — Organisation of Islamic Cooperation; a political group of Muslim-majority countries.
-   - **(b) MIGA** — a World Bank Group agency that insures investments against political risk.
-   - **(d) WMO** — the UN agency for weather and climate data. It works on climate too and helped create IPCC, but the body whose whole purpose is climate change is IPCC.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | IPCC founded | 1988, by WMO and UNEP |
-   | Headquarters | Geneva, Switzerland |
-   | Nobel Peace Prize | 2007 (with Al Gore) |
-   | Main output | Assessment Reports |
-
-   </details>
-
-135. **The owner of the Greenland is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
-   a) Denmark  
-   b) Netherlands  
-   c) Japan  
-   d) Russia
-
-   answer: a — Denmark  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Denmark.** Greenland is an autonomous territory within the Kingdom of Denmark.
-
-   *Autonomous* means it governs most of its own internal affairs. Greenland has its own parliament and government, but Denmark's monarch is the head of state. Denmark still controls citizenship, money policy, defence and foreign affairs. Greenland got home rule on 1 May 1979 and wider self-rule on 21 June 2009. Its capital is Nuuk. Greenland is the world's largest island that is not a continent.
-
-   - **(b) Netherlands**, **(c) Japan**, **(d) Russia** — none of them owns Greenland.
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Belongs to | Kingdom of Denmark (autonomous) |
-   | Capital | Nuuk |
-   | Home rule | 1979 |
-   | Self-rule | 2009 |
-   | Record | world's largest island |
-
-   </details>
-
-136. **Theme of AIDS day of 2021 is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
-   a) "End Inequalities, End AIDS"  
-   b) "Global solidarity, resilient HIV services."  
-   c) Communities Make the Difference  
-   d) My health, My Right
-
-   answer: a — "End Inequalities, End AIDS"  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) "End Inequalities, End AIDS".** This was the theme of World AIDS Day 2021, used by WHO and UNAIDS.
-
-   *World AIDS Day* is held every year on **1 December** to raise awareness about HIV and AIDS and to remember people who have died of it. *HIV* is the virus that weakens the body's immune system, and *AIDS* is the late stage of HIV infection. The 2021 theme said that unequal access to health care, money and rights keeps AIDS going, so ending these inequalities is needed to end AIDS. UNAIDS used the longer form "End inequalities. End AIDS. End pandemics."
-
-   - **(b) "Global solidarity, resilient HIV services"**, **(c) "Communities Make the Difference"** and **(d) "My health, My Right"** — slogans used for World AIDS Day in earlier years, not 2021.
-
-   **Remember for the exam**
-
-   - World AIDS Day: 1 December every year.
-   - 2021 theme: "End inequalities. End AIDS." (UNAIDS: "... End pandemics.")
-   - The theme links to the UN Global AIDS Strategy 2021–2026.
-
-   </details>
-
-137. **Who was the director of the film “Let there be Light”?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
-   ক. Zahir Raihan  
-   খ. Amjad Hossain  
-   গ. Khan Ataur Rohman  
-   ঘ. Humayan Ahmed
-
-   answer: ক — Zahir Raihan  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Zahir Raihan.** *Let There Be Light* was an English-language film that Zahir Raihan started but never finished.
-
-   Zahir Raihan was a famous Bangladeshi film-maker and writer. He announced *Let There Be Light* in 1969 and called it his dream project. Shooting began with Babita in the lead role, but the work stopped because of the 1971 Liberation War. Zahir Raihan went missing in Mirpur, Dhaka, on 30 January 1972 while searching for his brother, the writer Shahidullah Kaiser. Because of this, the film was never completed. Only some raw footage survives.
-
-   **Why the other options are wrong**
-   - **Amjad Hossain** was a film-maker and writer, but this was not his film.
-   - **Khan Ataur Rahman** was an actor, director and music composer, not the director of this film.
-   - **Humayun Ahmed** was a novelist who made films much later (from the 1990s).
-
-   **Remember for the exam**
-
-   | Zahir Raihan work | Key fact |
-   |---|---|
-   | *Stop Genocide* (1971) | Documentary on Pakistani army killings during the war |
-   | *Jibon Theke Neya* (1970) | Feature film with the 1969 mass-uprising as background |
-   | *Let There Be Light* | Unfinished English film |
-   | *Hajar Bachhor Dhore* | His famous novel |
-   | Disappearance | 30 January 1972, Mirpur |
-
-   </details>
-
-138. **Which country first gave recognition to Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
-   ক. India  
-   খ. Russia  
-   গ. Bhutan  
-   ঘ. Nepal
-
-   answer: গ — Bhutan  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Bhutan.** Bhutan was the first country to recognise Bangladesh as an independent state, on 6 December 1971.
-
-   To *recognise* a country means to officially accept it as an independent nation. On the morning of 6 December 1971, the King of Bhutan sent a telegram to Bangladesh's Acting President Syed Nazrul Islam recognising Bangladesh. India recognised Bangladesh later on the same day. Both Bhutan's foreign ministry and Bangladeshi officials confirm that Bhutan came first by a few hours.
-
-   **Why the other options are wrong**
-   - **India** recognised Bangladesh on 6 December 1971 too, but a few hours after Bhutan, so it was second.
-   - **Russia** (then the Soviet Union) recognised Bangladesh only after the war ended, so it was not first.
-   - **Nepal** also recognised Bangladesh later, not first.
-
-   **Remember for the exam**
-   - First country to recognise Bangladesh: **Bhutan** (6 December 1971).
-   - Second: **India** (same day, a few hours later).
-   - Questions sometimes ask "first country to recognise" and give India as an option; the correct answer remains Bhutan.
-
-   </details>
-
-139. **Omicron, the new variant of COVID-19 is originated from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. China  
-   খ. UK  
-   গ. America  
-   ঘ. South Africa
-
-   answer: ঘ — South Africa  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) South Africa.** South Africa first reported the Omicron variant of COVID-19 to the World Health Organization (WHO) on 24 November 2021.
-
-   A *variant* is a new version of a virus that appears when its genetic code changes (mutates). Scientists in South Africa found a variant with many mutations, named B.1.1.529. It was reported to WHO on 24 November 2021. Two days later, on 26 November 2021, WHO called it a *variant of concern* and named it **Omicron**, after a letter of the Greek alphabet. Cases were also found early in nearby Botswana.
-
-   **Why the other options are wrong**
-   - **China** is where the original coronavirus (SARS-CoV-2) was first found, in Wuhan in late 2019, not Omicron.
-   - **UK** first reported the Alpha variant, not Omicron.
-   - **America** (USA) did not first report Omicron.
-
-   **Remember for the exam**
-
-   | Variant (WHO name) | First reported in |
-   |---|---|
-   | Alpha | United Kingdom |
-   | Beta | South Africa |
-   | Delta | India |
-   | Omicron | South Africa (November 2021) |
-
-   - WHO names variants with Greek letters so that no country is blamed by name.
-
-   </details>
-
-140. **Country participated as "Observer"in "Victory Day Parade 2021";** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. USA  
-   খ. Russia  
-   গ. India  
-   ঘ. Bhutan
-
-   answer: ক — USA  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) USA.** At the Victory Day Parade of 16 December 2021, the United States sent a military *observer* group, while India, Russia and Bhutan sent marching contingents.
-
-   The 2021 parade in Dhaka marked 50 years of Bangladesh's victory in the Liberation War (the golden jubilee). For the first time, foreign troops took part. The Daily Star reported that military **contingents** (marching groups of soldiers) came from **India, Russia and Bhutan**, and that the **United States and Mexico sent military observer groups**. An *observer* is a country that attends and watches, rather than joining as a full marching team. Indian President Ram Nath Kovind attended as the Guest of Honour.
-
-   So the country that took part "as Observer" among the options is the **USA**. The old key gave India, but India was a full participant, not an observer.
-
-   **Why the other options are wrong**
-   - **Russia** sent a marching contingent, not an observer group.
-   - **India** sent the largest contingent (122 members) and its President was Guest of Honour.
-   - **Bhutan** sent a marching contingent.
-
-   **Remember for the exam**
-   - Victory Day: **16 December**; 2021 was the **50th** anniversary.
-   - Contingents in the 2021 parade: **India, Russia, Bhutan**.
-   - Observer groups: **USA, Mexico**.
-   - Guest of Honour: Indian President **Ram Nath Kovind**.
-
-   </details>
-
-141. **The Nobel Laureate Adbulrazak Gurnah is from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. Turkey  
-   খ. Malaysia  
-   গ. Indonesia  
-   ঘ. Tanzania
-
-   answer: ঘ — Tanzania  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Tanzania.** Abdulrazak Gurnah, winner of the 2021 Nobel Prize in Literature, was born in Zanzibar, which is part of Tanzania.
-
-   Gurnah was born in 1948 on the island of Zanzibar in East Africa. In the late 1960s he left as a refugee and moved to England, where he became a novelist and a university professor. He writes in English. The Swedish Academy gave him the prize for his writing about the effects of colonialism and the lives of refugees. His best-known novel, *Paradise* (1994), was shortlisted for the Booker Prize.
-
-   **Why the other options are wrong**
-   - **Turkey**: Orhan Pamuk (2006) is the Turkish literature laureate, not Gurnah.
-   - **Malaysia** and **Indonesia** have no link to Gurnah.
-
-   **Remember for the exam**
-   - Nobel Literature 2021: **Abdulrazak Gurnah** (Tanzania/UK).
-   - Born in **Zanzibar**; now lives in the **United Kingdom**.
-   - Famous novel: ***Paradise***.
-   - Main themes: colonialism and refugees.
-
-   </details>
-
-142. **২০২০ সালে শান্তিতে নোবেল পুরস্কার লাভ করে?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) ইউনেস্কো  
-   (খ) বিশ্ব খাদ্য কর্মসূচি  
-   (গ) ইউনিসেফ  
-   (ঘ) নিরাপত্তা পরিষদ
-
-   answer: খ — বিশ্ব খাদ্য কর্মসূচি  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) World Food Programme.** The UN World Food Programme (WFP) won the 2020 Nobel Peace Prize for its fight against hunger.
-
-   The Norwegian Nobel Committee announced the prize on 9 October 2020. It said WFP was honoured for its work to combat hunger, for helping build conditions for peace in war-affected areas, and for working to stop hunger from being used as a weapon of war. The committee also noted that the COVID-19 pandemic had greatly increased the number of hungry people. WFP is the UN agency that gives food aid; it helps around 97 million people each year.
-
-   **Why the other options are wrong**
-   - **UNESCO** works on education, science and culture; it did not win in 2020.
-   - **UNICEF** (children's fund) won the Peace Prize in 1965, not 2020.
-   - **The Security Council** is a UN organ for peace and security; it has not won the prize.
-
-   **Remember for the exam**
-
-   | Year | Nobel Peace Prize |
-   |---|---|
-   | 2006 | Muhammad Yunus and Grameen Bank |
-   | 2020 | World Food Programme (WFP) |
-   | 2021 | Maria Ressa and Dmitry Muratov |
-
-   - WFP headquarters: **Rome, Italy**.
-
-   </details>
-
-143. **বিশ্বস্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (ক) রোম  
-   (খ) প্যারিস  
-   (গ) হেগ  
-   (ঘ) জেনেভা
-
-   answer: ঘ — জেনেভা  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Geneva.** The headquarters of the World Health Organization (WHO) is in Geneva, Switzerland.
-
-   WHO is the United Nations agency for international public health. Its constitution came into force on **7 April 1948**, and this date is now celebrated every year as **World Health Day**. From the start, WHO has been hosted by Switzerland, with its main office in Geneva.
-
-   **Why the other options are wrong**
-   - **Rome** hosts the Food and Agriculture Organization (FAO) and the World Food Programme (WFP).
-   - **Paris** hosts UNESCO.
-   - **The Hague** hosts the International Court of Justice (ICJ).
-
-   **Remember for the exam**
-
-   | Organisation | Headquarters |
-   |---|---|
-   | WHO | Geneva |
-   | ILO, WTO, UNHCR | Geneva |
-   | FAO, WFP, IFAD | Rome |
-   | UNESCO | Paris |
-   | ICJ | The Hague |
-   | UN, UNICEF | New York |
-
-   - World Health Day: **7 April**.
-
-   </details>
-
-144. **রাখাইনের পূর্ব নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (ক) রেঙ্গুন  
-   (খ) আরাকান  
-   (গ) কাচিন  
-   (ঘ) শান
-
-   answer: খ — আরাকান  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Arakan.** Rakhine State in Myanmar was earlier called Arakan.
-
-   Rakhine is the state in western Myanmar that shares a border with Bangladesh (Cox's Bazar and Bandarban). In English it was historically known as **Arakan**, and it became "Arakan State" in 1974. In 1989 the military government renamed many places, and Arakan became **Rakhine State**. Most of the Rohingya people who fled to Bangladesh came from this state.
-
-   **Why the other options are wrong**
-   - **Rangoon** is the old name of **Yangon**, Myanmar's largest city, not of Rakhine.
-   - **Kachin** is a separate state in northern Myanmar.
-   - **Shan** is a separate state in eastern Myanmar.
-
-   **Remember for the exam**
-
-   | Old name | New name |
-   |---|---|
-   | Burma | Myanmar |
-   | Rangoon | Yangon |
-   | Arakan | Rakhine |
-
-   - Rakhine borders Bangladesh; most Rohingya refugees come from here.
-   - Bangladesh's border with Myanmar is the river **Naf**.
-
-   </details>
-
-145. **Which one of the following is not an official language of United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) Arabic  
-   (b) Chinese  
-   (c) Portuguese  
-   (d) Spanish
-
-**বিশ্ব শরণার্থী দিবস কোনটি** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. ৫ জুন
-   খ. ২১ জুন
-   গ. ২৫ জুন
-   ঘ. ২০ জুন
-
-   answer: ঘ — ২০ জুন
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ২০ জুন বিশ্ব শরণার্থী দিবস পালন করা হয়।
-
-   </details>
-
-**আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট অবস্থিত-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. টোকিও
-   খ. ম্যানিলা
-   গ. নয়াদিল্লি
-   ঘ. কাঠমান্ডু
-
-   answer: খ — ম্যানিলা
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট (IRRI) ফিলিপাইনের ম্যানিলায় (লস ব্যানোস) অবস্থিত।
-
-   </details>
-
-**মার্কিন প্রেসিডেন্ট 'ডোনাল্ড ট্রাম্প' কততম প্রেসিডেন্ট?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. ৪৩ তম
-   খ. ৪৭তম
-   গ. ৪৮তম
-   ঘ. ৪৯তম
-
-   answer: খ — ৪৭তম
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ডোনাল্ড ট্রাম্প যুক্তরাষ্ট্রের ৪৭তম প্রেসিডেন্ট।
-
-   </details>
-
-**বাংলাদেশের জাতীয় প্রতীকের ডিজাইনার কে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. জয়নুল আবেদীন
-   খ. কামরুল হাসান
-   গ. নভেরা আহমেদ
-   ঘ. শামিম সিকদার
-
-   answer: খ — কামরুল হাসান
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   বাংলাদেশের জাতীয় প্রতীকের নকশাকার শিল্পী কামরুল হাসান।
-
-   </details>
-
-**বাংলাদেশ স্ট্রিট কোথায় অবস্থিত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. সিয়েরালিওন
-   খ. লাইবেরিয়া
-   গ. তানজানিয়া
-   ঘ. কঙ্গো
-
-   answer: [None/Missing]
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   বাংলাদেশ স্ট্রিট আইভরি কোস্টে অবস্থিত। কিন্তু অপশনগুলোতে আইভরি কোস্ট নেই। উল্লেখ্য, লাইবেরিয়ায় রয়েছে "বাংলাদেশ স্কয়ার"।
-
-   </details>
-
-**প্রফেসর ড. মুহাম্মদ ইউনুস কত সালে নোবেল পুরষ্কার লাভ** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. ২০০৬
-   খ. ২০০৭
-   গ. ২০০৮
-   ঘ. ২০১২
-
-   answer: ক — ২০০৬
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ড. মুহাম্মদ ইউনূস এবং গ্রামীণ ব্যাংক ২০০৬ সালে শান্তিতে নোবেল পুরস্কার লাভ করেন।
-
-   </details>
-
-**খ্রিস্টান ধর্মের ধর্মীয় গুরু পোপ ফ্রান্সিস মারা যান--** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. ২০ এপ্রিল ২০২৫
-   খ. ২১ এপ্রিল ২০২৫
-   গ ২২ এপ্রিল ২০২৫
-   ঘ. ২৩ এপ্রিল ২০২৫
-
-   answer: খ — ২১ এপ্রিল ২০২৫
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   পোপ ফ্রান্সিস মারা যান ২১ এপ্রিল ২০২৫ সালে। তাই সঠিক উত্তর অপশন খ।
-
-   </details>
-
-**বাংলাদেশে পারমাণবিক বিদ্যুৎ কেন্দ্র স্থাপিত হয় –** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. রামপাল
-   খ. মাতারবাড়ি
-   গ রুপপুর
-   ঘ. সোনাদিয়া
-
-   answer: গ — রুপপুর
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎ কেন্দ্র পাবনার রূপপুরে স্থাপিত হচ্ছে।
-
-   </details>
-
-**বর্তমানে দেশে কত শতাংশ বিদ্যুৎ গ্যাসের মাধ্যমে উৎপাদিত হয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. ৩৮%
-   খ. ৪০%
-   গ. ৪৭%
-   ঘ. ৫২%
-
-   answer: গ — ৪৭%
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   বর্তমানে দেশের বিদ্যুৎ উৎপাদনের প্রায় অর্ধেক (৪৭%-৫২%) প্রাকৃতিক গ্যাস ব্যবহার করে উৎপাদিত হয়।
-
-   </details>
-
-**ভারত থেকে আমদানিকৃত বিদ্যুৎ HVDC লাইন দেশের কোন জেলা দিয়ে প্রবেশ করেছে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. কুমিল্লা
-   খ. পঞ্চগড়
-   গ. কুড়িগ্রাম
-   ঘ. কুষ্টিয়া
-
-   answer: ঘ — কুষ্টিয়া
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ভারত থেকে আমদানিকৃত বিদ্যুৎ ভেড়ামারা, কুষ্টিয়া (HVDC) সাবস্টেশন দিয়ে বাংলাদেশে প্রবেশ করেছে।
-
-   </details>
-
-**বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. সৌর বিদ্যুৎ
-   খ. বায়োগ্যাস
-   গ. বায়ু বিদ্যুৎ
-   ঘ. বর্জ্য থেকে বিদ্যুৎ
-
-   answer: ক — সৌর বিদ্যুৎ
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস হলো সৌর বিদ্যুৎ (সোলার পাওয়ার)।
-
-   </details>
-
-**বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. ৭৬৫ কেভি
-   খ. ৪০০ কেভি
-   গ. ২৩০ কেভি
-   ঘ. ১৩২ কেভি
-
-   answer: খ — ৪০০ কেভি
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   বর্তমানে বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন হলো ৪০০ কেভি (400 kV)।
-
-   </details>
-
-   answer: c — Portuguese  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
-
-   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
-
-   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
-
-   **Why the other options are wrong**
-   - **Arabic** is an official language (added in 1973).
-   - **Chinese** is an official language (one of the original five).
-   - **Spanish** is an official language (one of the original five).
-
-   **Remember for the exam**
-   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
-   - Last added: **Arabic** (1973).
-   - Working languages of the Secretariat: **English and French**.
-   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
-
-   </details>
-
-146. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
-   (a) 47  
-   (b) 51  
-   (c) 54  
-   (d) 61
-
-   answer: c — 54  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 54.** In 2020, when this exam was held, the Commonwealth of Nations had 54 member countries.
-
-   The *Commonwealth of Nations* is a voluntary group of countries, most of which were once part of the British Empire. Bangladesh joined in 1972. Before 2022, the membership was 54; Rwanda (2009) was the last country to join before then.
-
-   **Update:** In June 2022, at the summit in Kigali, Rwanda, **Gabon and Togo** joined as the 55th and 56th members. So the count is **56** today. For a question set in 2020, though, the right answer is 54.
-
-   **Why the other options are wrong**
-   - **47** and **51** are lower than the real count.
-   - **61** is higher than the real count, at any time.
-
-   **Remember for the exam**
-   - Members: **54** (up to mid-2022), **56** (from June 2022).
-   - Newest members: **Gabon and Togo** (2022) — neither was a British colony.
-   - Bangladesh joined in **1972**.
-   - Headquarters: Marlborough House, **London**.
-
-   </details>
-
-147. **What is the position of Bangladesh in the Financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
-   (a) $29^{th}$  
-   (b) $37^{th}$  
-   (c) $43^{rd}$  
-   (d) $54^{th}$
-
-   answer: d — $54^{th}$  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 54th.** In the Tax Justice Network's **Financial Secrecy Index (FSI) 2020**, Bangladesh was ranked 54th.
-
-   The question says "Financial Privacy Index", but the index meant is the *Financial Secrecy Index*. It is published by the Tax Justice Network, a research group. It ranks countries by how much their laws and banks help people hide money from tax officials and the law. A higher rank (a smaller number) means the country does more to help hide money. The 2020 edition covered 133 countries, and it was the first time Bangladesh was ranked; it came 54th.
-
-   **Why the other options are wrong**
-   - **29th**, **37th** and **43rd** do not match Bangladesh's reported rank in the 2020 index.
-
-   **Remember for the exam**
-   - Index: **Financial Secrecy Index (FSI)**, by the **Tax Justice Network**.
-   - Bangladesh: **54th in 2020** (first time ranked), **52nd in 2022**.
-   - The index measures financial secrecy, not privacy of ordinary users.
-
-   </details>
-
-148. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
-   (a) Cologny  
-   (b) Geneva  
-   (c) Davos  
-   (d) San Francisco
-
-   answer: a — Cologny  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Cologny.** The World Economic Forum (WEF) has its headquarters in Cologny, a town just outside Geneva, Switzerland.
-
-   The WEF is a non-profit foundation that brings business leaders, politicians and experts together to discuss world problems. It was founded in 1971 by Klaus Schwab, first under the name *European Management Forum*, and took its present name in 1987. Its main office is a complex in **Cologny**, near Geneva. It is best known for its **Annual Meeting held in Davos**, a mountain resort in Switzerland, every January.
-
-   This is a trick question: many students pick Davos because of the famous meeting, but Davos is the meeting place, not the headquarters.
-
-   **Why the other options are wrong**
-   - **Geneva** is the nearby city; the actual address is Cologny, so Cologny is the more exact answer.
-   - **Davos** hosts only the annual meeting.
-   - **San Francisco** hosts one of WEF's centres, not its headquarters.
-
-   **Remember for the exam**
-   - WEF HQ: **Cologny (near Geneva)**; Annual Meeting: **Davos**.
-   - Founder: **Klaus Schwab**, 1971.
-   - WEF publishes the Global Competitiveness Report and the Global Gender Gap Report.
-
-   </details>
-
-149. **The term of a non-permanent member of the UN security council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
-   (a) 2 years  
-   (b) 3 years  
-   (c) 5 years  
-   (d) 7 years
-
-   answer: a — 2 years  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 2 years.** Each non-permanent member of the UN Security Council serves a two-year term.
-
-   The Security Council is the UN organ responsible for keeping world peace. It has **15 members**. Five are *permanent members* (China, France, Russia, the UK and the USA), each with veto power. The other **ten** are *non-permanent members*. The General Assembly elects them for **two-year terms**: five seats are filled every year, so half the elected members change each year. A retiring member cannot be re-elected immediately.
-
-   **Why the other options are wrong**
-   - **3 years**, **5 years** and **7 years** are not Security Council terms. (For comparison, the UN Secretary-General serves 5 years and ICJ judges serve 9 years.)
-
-   **Remember for the exam**
-
-   | Item | Fact |
-   |---|---|
-   | Total members | 15 |
-   | Permanent (P5) | China, France, Russia, UK, USA |
-   | Non-permanent | 10, elected for 2 years |
-   | Elected each year | 5 |
-   | Veto power | Only the P5 |
-
-   - Bangladesh has served as a non-permanent member twice (1979–80 and 2000–01).
-
-   </details>
-
-150. **Which one of the following is not an official language of the United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
-   (a) Arabic  
-   (b) Chinese  
-   (c) Portuguese  
-   (d) Spanish
-
-   answer: c — Portuguese  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
-
-   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
-
-   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
-
-   **Why the other options are wrong**
-   - **Arabic** is an official language (added in 1973).
-   - **Chinese** is an official language (one of the original five).
-   - **Spanish** is an official language (one of the original five).
-
-   **Remember for the exam**
-   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
-   - Last added: **Arabic** (1973).
-   - Working languages of the Secretariat: **English and French**.
-   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
-
-   </details>
-
-151. **প্রতিবছর বিশ্ব তামাকমুক্ত দিবস পালিত হয় কোন তারিখে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
-   (a) ৩০ এপ্রিল  
-   (b) ৩০ জুন  
-   (c) ৩১ মে  
-   (d) ৩১ জুলাই
-
-   answer: c — ৩১ মে  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 31 May.** World No Tobacco Day is observed every year on 31 May.
-
-   The World Health Organization (WHO) started this day to warn people about the harm caused by tobacco, such as cancer, heart disease and lung disease, and to push governments to make strong anti-tobacco laws. A WHO resolution of 1987 first created the day; it is now held on **31 May** each year. Every year WHO chooses a new theme.
-
-   **Why the other options are wrong**
-   - **30 April**, **30 June** and **31 July** are not linked to this day.
-
-   **Remember for the exam**
-
-   | Day | Date |
-   |---|---|
-   | World Health Day | 7 April |
-   | World No Tobacco Day | 31 May |
-   | World Environment Day | 5 June |
-   | World Refugee Day | 20 June |
-   | International Literacy Day | 8 September |
-
-   - World No Tobacco Day is run by **WHO**.
-
-   </details>
-
-152. **'জোংখা' কোন দেশের ভাষা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
-   (a) ভুটান  
-   (b) সুদান  
-   (c) কেনিয়া  
-   (d) গিনিবিসাউ
-
-   answer: a — ভুটান  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Bhutan.** "জোংখা" (Dzongkha) is the national and official language of Bhutan.
-
-   Dzongkha belongs to the Tibetan branch of the Sino-Tibetan language family. It is written in the Tibetan script. It is the main language of government and education in Bhutan, and every school student must study it. The word means "the language of the dzong" — a *dzong* is a fortress-monastery that serves as an office of government in Bhutan.
-
-   **Why the other options are wrong**
-   - **Sudan** uses Arabic and English.
-   - **Kenya** uses Swahili and English.
-   - **Guinea-Bissau** uses Portuguese.
-
-   **Remember for the exam**
-
-   | Country | National / official language |
-   |---|---|
-   | Bhutan | Dzongkha |
-   | Nepal | Nepali |
-   | Sri Lanka | Sinhala and Tamil |
-   | Maldives | Dhivehi |
-   | Pakistan | Urdu (national), English (official) |
-
-   - Bhutan's currency: Ngultrum.
-
-   </details>
-
-153. **করোনা ভাইরাস নিয়ে তথ্য গোপন করার অভিযোগ এনে যুক্তরাষ্ট্রের কোন অঙ্গরাজ্য চীনের বিরুদ্ধে মামলা করেছে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
-   (a) মিসৌরি  
-   (b) নিউইয়র্ক  
-   (c) ক্যালিফোর্নিয়া  
-   (d) আলাস্কা
-
-   answer: a — মিসৌরি  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Missouri.** On 21 April 2020, the US state of Missouri sued the Chinese government, accusing it of hiding information about the coronavirus outbreak.
-
-   Missouri's Attorney General, Eric Schmitt, filed the case in a federal court. The suit named the Chinese government, the Communist Party of China, and the local governments of Hubei province and Wuhan city. It said China's actions at the start of the outbreak caused deaths and huge economic losses. It was the **first** such lawsuit by a US state. Experts said it would be hard to win, because a US law called the Foreign Sovereign Immunities Act usually stops people from suing foreign governments in US courts.
-
-   **Why the other options are wrong**
-   - **New York**, **California** and **Alaska** did not file this first state lawsuit against China.
-
-   **Remember for the exam**
-   - First US state to sue China over COVID-19: **Missouri** (April 2020).
-   - China called the lawsuit "absurd".
-
-   </details>
-
-154. **'লিটল বাংলাদেশ' এর অবস্থান কোথায়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
-   (a) লস এঞ্জেলস  
-   (b) পূর্ব লন্ডন  
-   (c) জাঞ্জিবার  
-   (d) ইয়োকোহামা
-
-   answer: a — লস এঞ্জেলস  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Los Angeles.** "Little Bangladesh" is an officially named neighbourhood in Los Angeles, California, USA.
-
-   Many Bangladeshi immigrants live and run shops around **3rd Street** in central Los Angeles. After more than a year of campaigning by local residents, the Los Angeles City Council officially named the area *Little Bangladesh* in **2010**. Street signs went up in January 2011. The area sits beside Koreatown, and its naming caused some debate with the Korean community.
-
-   **Why the other options are wrong**
-   - **East London** has a large Bangladeshi community around Brick Lane, but that area is called **Banglatown**, not Little Bangladesh.
-   - **Zanzibar** (Tanzania) has no such neighbourhood.
-   - **Yokohama** (Japan) has no such neighbourhood.
-
-   **Remember for the exam**
-   - Little Bangladesh: **Los Angeles, USA** (named 2010).
-   - Banglatown: **Brick Lane, East London, UK**.
-
-   </details>
-
-155. **Which one is not a part of the World Bank Group?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
-   (a) IFC  
-   (b) IDA  
-   (c) IMF  
-   (d) IBRD
-
-   answer: c — IMF  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) IMF.** The International Monetary Fund (IMF) is a separate organisation; it is not part of the World Bank Group.
-
-   The **World Bank Group** is made of five institutions:
-   - **IBRD** – International Bank for Reconstruction and Development: lends to middle-income countries.
-   - **IDA** – International Development Association: gives cheap loans and grants to the poorest countries.
-   - **IFC** – International Finance Corporation: invests in private companies.
-   - **MIGA** – Multilateral Investment Guarantee Agency: insures foreign investors against political risk.
-   - **ICSID** – International Centre for Settlement of Investment Disputes: settles disputes between investors and governments.
-
-   Together, IBRD and IDA are what people usually call "the World Bank". The **IMF** and the World Bank were both created at the Bretton Woods conference of 1944, so they are "sister" institutions, but the IMF looks after the world's money system and balance-of-payments problems. It is not a member of the World Bank Group. (A country must join the IMF before it can join the World Bank.)
-
-   **Why the other options are wrong**
-   - **IFC**, **IDA** and **IBRD** are all members of the World Bank Group.
-
-   **Remember for the exam**
-   - World Bank Group = IBRD + IDA + IFC + MIGA + ICSID (5).
-   - "World Bank" = IBRD + IDA.
-   - Bretton Woods twins: **World Bank and IMF**; both have headquarters in **Washington, D.C.**
-
-   </details>
-
-156. **World Literacy Day is observed on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) September 18  
-   (b) September 8  
-   (c) October 8  
-   (d) August 8
-
-   answer: b — September 8  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) September 8.** International (World) Literacy Day is observed every year on 8 September.
-
-   *Literacy* means the ability to read and write. UNESCO declared International Literacy Day on 26 October 1966, at its 14th General Conference, and the day was first celebrated in 1967. Its goal is to remind the world that reading and writing are basic rights and are key to a better life for people and societies.
-
-   **Why the other options are wrong**
-   - **September 18**, **October 8** and **August 8** are not International Literacy Day.
-
-   **Remember for the exam**
-   - International Literacy Day: **8 September**.
-   - Declared by **UNESCO** in **1966**; first observed in **1967**.
-   - Related: International Mother Language Day is **21 February** (also declared by UNESCO).
-
-   </details>
-
-### Off-topic / Misplaced (7)
-
-1. **গ) কোনো বিক্রেতাকে ৩.২৫ টাকা, ৪.৭৫ টাকা এবং ১১.৫০ টাকা একই ধরনের মুদ্রা দ্বারা পরিশোধ করতে গেলে সবচেয়ে বড় কত পয়সার মুদ্রার প্রয়োজন?** *[BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40 [bitbox it book 162]]*  
-   ঘ) নদী ও স্রোতের ম্যাথ। __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
-   40) [bitbox it book 162]__  
-   ক) কম্পিউটার নেটওয়ার্কিং এ OSI Layer এর ধাপ কয়টি? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
-   40) [bitbox it book 162]__  
-   খ) C programming এ লেখা প্রোগ্রামকে Machine code এ রূপান্তর করা হয় কিসের সাহায্যে? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
-   40) [bitbox it book 162]__  
-   গ) C programming এ ASCII keyword কতটি? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
-   40) [bitbox it book 162]__  
-   ঘ) In Java, new object declear করার জন্য operator কোনটি ব্যবহার করা হয়? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
-   40) [bitbox it book 162]__
-
-ঙ) OOP তে একই মেথড একাধিক ভাবে ব্যবহার করার পদ্ধতিকে কি বলে? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-চ) IPv6 এর bit সংখ্যা কতটি? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-ছ) প্রোগ্রামিং এ সবচেয়ে কম Priority কোন Operator এর? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-জ) 1+1+1 এর বাইনারি যোগফল কত? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-ঝ) নেটওয়ার্কিং এর কোন লেয়ার এ Encryption/ Decryption করা হয়? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-ঞ) Array access করার পদ্ধতি কেমন? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-৫। Translation Bangla to English. __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-৬। Fill in the gap. __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-৭। Translate this sentence into negative. __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-৮। Knowledge কি ওয়ার্ড? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-৯। How many eggs have your hens - - - this month? -which of the following words best completes the above sentence __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-১০। War & Peace কার লেখা? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
-   40) [bitbox it book 163]__
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 25 paisa.** The largest coin that can pay all three amounts exactly is the HCF (highest common factor) of the amounts, which is 25 paisa.
-
-   To pay an amount using only one kind of coin, the coin value must divide the amount exactly. To pay **all three** amounts with the same coin, the coin value must divide all three. The largest such value is their *HCF* (the biggest number that divides all of them).
-
-   Step 1: Change taka to paisa (1 taka = 100 paisa): 3.25 taka = 325 paisa, 4.75 taka = 475 paisa, 11.50 taka = 1150 paisa.
-
-   Step 2: HCF of 325 and 475. 475 − 325 = 150. Then 325 = 2 × 150 + 25, and 150 = 6 × 25 + 0. So HCF(325, 475) = 25.
-
-   Step 3: HCF of 25 and 1150. 1150 = 46 × 25 + 0. So the HCF is **25**.
-
-   Check: 325 ÷ 25 = 13, 475 ÷ 25 = 19, 1150 ÷ 25 = 46. All are whole numbers.
-
-   **The short questions printed with this item (same exam)**
-   - Layers in the OSI model: **7**.
-   - C code is turned into machine code by a **compiler**.
-   - Keywords in ANSI C (C89): **32** (the item writes "ASCII", which is a misprint for ANSI).
-   - Java operator that creates a new object: **`new`**.
-   - Using one method in many forms in OOP: **polymorphism** (method overloading/overriding).
-   - Bits in an IPv6 address: **128**.
-   - Operator with the lowest precedence in C: the **comma (`,`) operator**.
-   - 1 + 1 + 1 in binary: **11** (that is, 3).
-   - OSI layer for encryption/decryption: **Presentation layer** (layer 6).
-   - Array elements are accessed by index, so access is **random (direct) access**.
-   - "Knowledge" is a **noun** (uncountable).
-   - "How many eggs have your hens **laid** this month?"
-   - *War and Peace* was written by **Leo Tolstoy**.
-
-   **Remember for the exam**
-   - Largest coin / largest measure that fits several amounts exactly → **HCF**.
-   - Smallest amount that several coins or periods all fit into → **LCM**.
-
-   </details>
-
-2. **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
-   (a) দেশী  
-   (b) বিদেশী  
-   (c) তৎসম  
-   (d) তদ্ভব
-
-   answer: b — বিদেশী  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) বিদেশী (foreign word).** The word "আবাদ" (cultivation, settled land) comes from Persian (ফারসি), so it is a foreign word in Bangla.
-
-   Bangla words are grouped by where they came from:
-   - **তৎসম** – taken unchanged from Sanskrit (e.g., "চন্দ্র", "সূর্য").
-   - **তদ্ভব** – came from Sanskrit through Prakrit and changed shape (e.g., "হাত" from "হস্ত").
-   - **দেশী** – words of the original local peoples of Bengal (e.g., "কুলা", "ঢেঁকি").
-   - **বিদেশী** – borrowed from foreign languages such as Persian, Arabic, English or Portuguese.
-
-   Dictionaries trace "আবাদ" to the Persian *ābād*, meaning "populated, cultivated, prosperous". Since Persian is a foreign language, "আবাদ" is a বিদেশী শব্দ. The common word "চাষাবাদ" also contains it.
-
-   **Why the other options are wrong**
-   - **দেশী** – it is not from the local tribal languages.
-   - **তৎসম** – it is not a Sanskrit word.
-   - **তদ্ভব** – it did not come from Sanskrit through Prakrit.
-
-   **Remember for the exam**
-
-   | Origin | Example words |
-   |---|---|
-   | Persian (ফারসি) | আবাদ, খোদা, নামাজ, রোজা, দোকান, কারখানা |
-   | Arabic (আরবি) | আদালত, কলম, কিতাব, হাকিম |
-   | Portuguese (পর্তুগিজ) | আলমারি, চাবি, পাউরুটি, বালতি |
-
-   </details>
-
-3. **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব" কোন বাক্যের উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
-   (a) যৌগিক  
-   (b) সরল  
-   (c) জটিল  
-   (d) নির্দেশক
-
-   answer: a — যৌগিক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) যৌগিক (compound sentence).** The sentence "বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব" has two independent clauses, each with its own finite verb, so it is a compound sentence.
-
-   By structure, a Bangla sentence is one of three types:
-   - **সরল (simple)** – has only one *finite verb* (সমাপিকা ক্রিয়া, a verb that completes the sentence).
-   - **জটিল (complex)** – one main clause plus one or more dependent clauses, joined by linking words like "যে", "যদি", "যখন".
-   - **যৌগিক (compound)** – two or more independent clauses, each able to stand alone, joined by "এবং", "ও", "কিন্তু" or simply placed side by side.
-
-   Here, "বিবাহ করিতে আসিয়াছি" (I have come to marry) and "বিবাহ করিয়া যাইব" (I will leave after marrying) can each stand alone. The finite verbs are "আসিয়াছি" and "যাইব". A joining word like "এবং" is understood between them. So the sentence is যৌগিক.
-
-   **Why the other options are wrong**
-   - **সরল** – a simple sentence has only one finite verb; this one has two.
-   - **জটিল** – there is no dependent clause and no word like "যে" or "যদি".
-   - **নির্দেশক** – this is a type by *meaning* (a statement), not by structure, and the question asks for the structural type.
-
-   **Remember for the exam**
-   - Count the finite verbs: one → সরল; two independent clauses → যৌগিক; a "যে/যদি/যখন" clause → জটিল.
-   - To make it simple, turn one finite verb into a non-finite form, e.g., "বিবাহ করিয়া যাইবার জন্যই আসিয়াছি।"
-
-   </details>
-
-4. **What does the term ‘hyperparameter’ refer in AI?[ AI-তে ‘hyperparameter’ শব্দটি কী নির্দেশ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) Parameter learned by the model during training  
-   (b) Parameter that defines the structure of the model  
-   (c) Parameter related to the loss function  
-   (d) Parameter related to make prediction
-
-   answer: b — Parameter that defines the structure of the model  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Parameter that defines the structure of the model.** A hyperparameter is a setting that a person chooses *before* training; it controls the model's structure or the learning process and is not learned from the data.
-
-   In machine learning there are two kinds of values:
-   - **Model parameters** – values the model *learns* from the training data, such as the weights and biases of a neural network or the coefficients of linear regression.
-   - **Hyperparameters** – values we *set by hand* before training starts. They decide how the model is built and how it learns. Examples: the number of hidden layers, the number of neurons per layer, the learning rate, the number of epochs, the batch size, and **k** in k-nearest neighbours.
-
-   Finding good hyperparameter values is called *hyperparameter tuning*, often done with grid search or random search. A simple test: if you must set a value manually, it is a hyperparameter.
-
-   **Why the other options are wrong**
-   - **(a)** describes ordinary model parameters (weights), which are learned during training.
-   - **(c)** The loss function measures error; its values are not what "hyperparameter" means.
-   - **(d)** Values used to make predictions are the learned parameters.
-
-   **Remember for the exam**
-
-   | | Parameter | Hyperparameter |
-   |---|---|---|
-   | Who sets it | Learned by the model | Set by the user |
-   | When | During training | Before training |
-   | Examples | Weights, biases | Learning rate, layers, k in k-NN, epochs |
-
-   </details>
-
-5. **Objective of integration testing is to find—[ ইন্টিগ্রেশন টেস্টিং (Integration testing)-এর উদ্দেশ্য কী খুঁজে বের করা? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
-   (a) design error  
-   (b) functional error  
-   (c) interface error  
-   (d) coding error
-
-   answer: c — interface error  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) interface error.** Integration testing joins separately tested modules and checks how they work together, so its main job is to find errors at the *interfaces* between them.
-
-   A *module* is one small part of a program. An *interface* is the point where two modules connect — for example, one function calling another and passing data. In **unit testing**, each module is tested alone. Even if every module passes, problems can appear when they are joined: wrong number or type of arguments, data in the wrong format, wrong order of calls, or a mismatch in what one module expects from another. **Integration testing** is done to catch exactly these interface errors.
-
-   Common integration approaches are **big bang** (join everything at once), **top-down** (start from the top module, using *stubs* for missing lower modules), **bottom-up** (start from the lowest modules, using *drivers*), and **sandwich/hybrid**.
-
-   **Why the other options are wrong**
-   - **(a) design error** – mainly found by design reviews.
-   - **(b) functional error** – checked against requirements in system testing.
-   - **(d) coding error** – mainly found in unit testing of each module.
-
-   **Remember for the exam**
-
-   | Testing level | Main target |
-   |---|---|
-   | Unit testing | Errors inside one module (coding errors) |
-   | Integration testing | Interface errors between modules |
-   | System testing | Whole system against requirements |
-   | Acceptance testing | User/customer approval |
-
-   - Top-down uses **stubs**; bottom-up uses **drivers**.
-
-   </details>
-
-6. **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
-   (a) ধান শালিকের দেশ  
-   (b) লাঙল  
-   (c) বার্তা  
-   (d) উত্তরাধিকার
-
-   answer: d — উত্তরাধিকার  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) উত্তরাধিকার.** "উত্তরাধিকার" is the creative-literature magazine of Bangla Academy, published monthly.
-
-   Bangla Academy, set up in 1955 at Burdwan House, Dhaka, publishes several magazines. "উত্তরাধিকার" was first published in 1973 as a monthly. It later became quarterly (1983), and from July 2009 it has again been a **monthly**. So among the options it is the Bangla Academy monthly.
-
-   **Why the other options are wrong**
-   - **ধান শালিকের দেশ** is Bangla Academy's magazine for young readers, but it is a **quarterly** (every three months), not monthly.
-   - **লাঙল** was a weekly linked to Kazi Nazrul Islam (1925), not a Bangla Academy magazine.
-   - **বার্তা** is not a Bangla Academy monthly.
-
-   **Remember for the exam**
-
-   | Bangla Academy magazine | Type |
-   |---|---|
-   | উত্তরাধিকার | Monthly creative literature |
-   | ধান শালিকের দেশ | Quarterly, for young readers |
-
-   - Bangla Academy founded: **1955**, located at **Burdwan House**, Dhaka.
-   - It organises the **Ekushey Book Fair** every February.
-
-   </details>
-
-7. **Interfaces in Java are meant to be— [ জাভাতে ইন্টারফেস (Interfaces) ব্যবহারের উদ্দেশ্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*  
-   (a) Extended  
-   (b) Implemented  
-   (c) Overridden  
-   (d) Used by creating object
-
-   answer: b — Implemented  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Implemented.** In Java an interface is meant to be implemented: a class uses the `implements` keyword and gives bodies to the interface's abstract methods.
-
-   An *interface* is like a contract. It lists method names (mostly abstract, i.e. without bodies) that a class promises to provide. It is used to achieve *abstraction* (showing what to do, hiding how) and *multiple inheritance* of type, because a class can extend only one class but can implement many interfaces.
-
-   ```java
-   interface Shape {
-       double area();
-   }
-
-   class Circle implements Shape {
-       double r = 2;
-       public double area() {
-           return 3.14 * r * r;
-       }
-   }
-   ```
-
-   Here `Circle` implements `Shape` and must write the body of `area()`; otherwise `Circle` must be declared abstract.
-
-   **Why the other options are wrong**
-   - **(a) Extended** – a *class* cannot extend an interface. (Only another interface can extend an interface.)
-   - **(c) Overridden** – methods are overridden, not interfaces themselves.
-   - **(d) Used by creating object** – you cannot create an object of an interface with `new`.
-
    **Remember for the exam**
-   - Class → interface: `implements`; interface → interface: `extends`; class → class: `extends`.
-   - A class can implement **many** interfaces but extend only **one** class.
-   - Interface variables are `public static final` by default; methods are `public abstract` (Java 8+ also allows `default` and `static` methods).
+   - Water covers about 71% of earth; land about 29%.
+   - The Pacific is the largest and deepest ocean; the Mariana Trench is the deepest point.
+   - Largest land ecosystem (biome): the *taiga* (boreal forest); largest hot desert: Sahara; largest desert overall: Antarctica.
+   - The Sundarbans is the largest mangrove forest in the world.
 
    </details>
-
-## Geography & Environment (33)
 
-1. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) নদীবন্দর  
    খ) মৎস্য প্রজনন  
    গ) ইলিশ মাছ  
@@ -19881,7 +15446,7 @@ int main() \{
 
    </details>
 
-2. **Which is the deepest lake in the world?** *[Assistant Maintenance Engineer 28-11-2026]*  
+4. **Which is the deepest lake in the world?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Lake Baikal  
    B) Lake Tanganyika  
    C) Lake Malawi  
@@ -19912,7 +15477,7 @@ int main() \{
 
    </details>
 
-3. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+5. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) সুন্দরবন  
     খ) আমাজন রেইন ফরেস্ট  
     গ) বোরিয়াল বন  
@@ -19941,7 +15506,7 @@ int main() \{
 
    </details>
 
-4. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+6. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) আর্জেন্টিনা  
     খ) ব্রাজিল  
     গ) পেরু  
@@ -19972,7 +15537,7 @@ int main() \{
 
    </details>
 
-5. **Which strait separates the continents of Africa and Europe?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+7. **Which strait separates the continents of Africa and Europe?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Strait of Malacca  
    খ. Strait of Gibraltar  
    গ. Bering Strait  
@@ -20004,7 +15569,7 @@ int main() \{
 
    </details>
 
-6. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+8. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) Arabian Sea and Mediterranean Sea  
    (b) Mediterranean Sea and Red Sea  
    (c) Persian Gulf and Black Sea  
@@ -20037,7 +15602,7 @@ int main() \{
 
    </details>
 
-7. **Which of the following ecosystem covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+9. **Which of the following ecosystem covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) Desert Ecosystem  
    (b) Grassland Ecosystem  
    (c) Mountain Ecosystem  
@@ -20065,7 +15630,7 @@ int main() \{
 
    </details>
 
-8. **The highest densely populated country of the world is –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+10. **The highest densely populated country of the world is –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) Bangladesh  
    (b) China  
    (c) Monaco  
@@ -20093,7 +15658,7 @@ int main() \{
 
    </details>
 
-9. **দুই নদীর মধ্যবর্তী ভূমিকে কি বলে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+11. **দুই নদীর মধ্যবর্তী ভূমিকে কি বলে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. মোহনা  
    খ. দ্বীপ  
    গ. ক্বীপ  
@@ -20126,7 +15691,7 @@ int main() \{
 
    </details>
 
-10. **বিশ্বের উচ্চতম জলপ্রপাত কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+12. **বিশ্বের উচ্চতম জলপ্রপাত কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. নায়াগ্রা  
    খ. ভিক্টোরিয়া  
    গ. টুভেলু  
@@ -20156,7 +15721,7 @@ int main() \{
 
    </details>
 
-11. **এশিয়া মহাদেশের সবচেয়ে ছোট দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
+13. **এশিয়া মহাদেশের সবচেয়ে ছোট দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
    ক. মালদ্বীপ  
    খ. কুয়েত  
    গ. ভুটান  
@@ -20184,7 +15749,7 @@ int main() \{
 
    </details>
 
-12. **শীতল মরুভূমি কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
+14. **শীতল মরুভূমি কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
    ক. সাহারা  
    খ. আরব মরুভূমি  
    গ. লাব আলখালি  
@@ -20215,7 +15780,7 @@ int main() \{
 
    </details>
 
-13. **পৃথিবীর সর্বাধিক দ্বীপপুঞ্জের দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
+15. **পৃথিবীর সর্বাধিক দ্বীপপুঞ্জের দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
    ক. ইন্দোনেশিয়া  
    খ. মালদ্বীপ  
    গ. ফিলিপাইন  
@@ -20244,7 +15809,7 @@ int main() \{
 
    </details>
 
-14. **পেনাং কোন দেশের সমুদ্রবন্দর?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+16. **পেনাং কোন দেশের সমুদ্রবন্দর?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) ইন্দোনেশিয়া  
    (b) মালয়েশিয়া  
    (c) তাইওয়ান  
@@ -20276,7 +15841,7 @@ int main() \{
 
    </details>
 
-15. **সমুদ্র স্রোত সৃষ্টির প্রধান কারণ কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
+17. **সমুদ্র স্রোত সৃষ্টির প্রধান কারণ কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -20298,7 +15863,7 @@ int main() \{
 
    </details>
 
-16. **এশিয়ার দীর্ঘতম নদী কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+18. **এশিয়ার দীর্ঘতম নদী কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) হোয়াংহো  
    (খ) ইয়াংসিকিয়াং  
    (গ) গঙ্গা  
@@ -20326,7 +15891,7 @@ int main() \{
 
    </details>
 
-17. **কোন রেখার উপর সূর্য সারা বছর লম্বভাবে কিরণ দেয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+19. **কোন রেখার উপর সূর্য সারা বছর লম্বভাবে কিরণ দেয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) মেরু রেখা  
    (খ) নিরক্ষ রেখা  
    (গ) অক্ষ রেখা  
@@ -20360,7 +15925,7 @@ int main() \{
 
    </details>
 
-18. **Green House কথাটি প্রথম ব্যবহৃত হয় কোন সালে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+20. **Green House কথাটি প্রথম ব্যবহৃত হয় কোন সালে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) ১৯৬৬  
    (খ) ১৮৯৬  
    (গ) ১৮৯০  
@@ -20388,7 +15953,7 @@ int main() \{
 
    </details>
 
-19. **পৃথিবীর ক্ষুদ্রতম মহাদেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+21. **পৃথিবীর ক্ষুদ্রতম মহাদেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) ওশেনিয়া  
    (খ) আফ্রিকা  
    (গ) উত্তর আমেরিকা  
@@ -20422,7 +15987,7 @@ int main() \{
 
    </details>
 
-20. **Which of the following countries is the largest emitter of \text{CO}_2?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+22. **Which of the following countries is the largest emitter of \text{CO}_2?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) France  
    (b) USA  
    (c) India  
@@ -20450,7 +16015,7 @@ int main() \{
 
    </details>
 
-21. **সুয়েজ খাল কোন কোন মহাদেশকে বিভক্ত করেছে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+23. **সুয়েজ খাল কোন কোন মহাদেশকে বিভক্ত করেছে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) এশিয়া ও অস্ট্রেলিয়া  
    b) আমেরিকা ও আফ্রিকা  
    c) ইউরোপ ও আমেরিকা  
@@ -20482,7 +16047,7 @@ int main() \{
 
    </details>
 
-22. **পৃথিবীর সর্ববৃহৎ প্রবাল প্রাচীর কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+24. **পৃথিবীর সর্ববৃহৎ প্রবাল প্রাচীর কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) গ্রেট ব্যারিয়ার রিফ  
    b) আমাজান রিফ  
    c) আমেরিকান রিফ  
@@ -20508,7 +16073,7 @@ int main() \{
 
    </details>
 
-23. **আমাজন বনের মোট আয়তনের ৬০% কোন দেশে অবস্থিত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+25. **আমাজন বনের মোট আয়তনের ৬০% কোন দেশে অবস্থিত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) আর্জেন্টিনা  
    b) বলিভিয়া  
    c) পেরু  
@@ -20541,7 +16106,7 @@ int main() \{
 
    </details>
 
-24. **পৃথিবীর বর্তমান জনসংখ্যা কত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+26. **পৃথিবীর বর্তমান জনসংখ্যা কত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) প্রায় ৭০০ কোটি  
    b) প্রায় ৬০০ কোটি  
    c) প্রায় ৯০০ কোটি  
@@ -20569,7 +16134,7 @@ int main() \{
 
    </details>
 
-25. **গ্রিনিচমান সময়ের সঙ্গে বাংলাদেশের সময়ের পার্থক্য কত ঘণ্টা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+27. **গ্রিনিচমান সময়ের সঙ্গে বাংলাদেশের সময়ের পার্থক্য কত ঘণ্টা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) ৪ ঘণ্টা  
    (খ) ৬ ঘণ্টা  
    (গ) ১০ ঘণ্টা  
@@ -20603,7 +16168,7 @@ int main() \{
 
    </details>
 
-26. **Dead sea is a ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+28. **Dead sea is a ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Sea  
    b. River  
    c. Lake  
@@ -20630,7 +16195,7 @@ int main() \{
 
    </details>
 
-27. **সলোমন দ্বীপপুঞ্জ কোন মহাসাগরে অবস্থিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+29. **সলোমন দ্বীপপুঞ্জ কোন মহাসাগরে অবস্থিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ভারত মহাসাগর  
    b) প্রশান্ত মহাসাগর  
    c) অ্যাটলান্টিক মহাসাগর  
@@ -20657,7 +16222,7 @@ int main() \{
 
    </details>
 
-28. **In the which sea would you find the Great Barrier Reef?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+30. **In the which sea would you find the Great Barrier Reef?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Coral Sea  
    (b) Black Sea  
    (c) Aral Sea  
@@ -20684,7 +16249,7 @@ int main() \{
 
    </details>
 
-29. **Niagara Falls is located in** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+31. **Niagara Falls is located in** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) South America  
    b) Africa  
    c) Australia  
@@ -20714,7 +16279,7 @@ int main() \{
 
    </details>
 
-30. **The biggest desert of the world is** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+32. **The biggest desert of the world is** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Great Victoria Desert  
    b) Sahara Desert  
    c) Kalahari Desert  
@@ -20744,7 +16309,7 @@ int main() \{
 
    </details>
 
-31. **The city which is known as the city of Culture is** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+33. **The city which is known as the city of Culture is** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Rome  
    b) Paris  
    c) Athens  
@@ -20778,7 +16343,7 @@ int main() \{
 
    </details>
 
-32. **পৃথিবীতে কোন তারিখে সর্বত্র দিনরাতের দৈর্ঘ্য সমান হয়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+34. **পৃথিবীতে কোন তারিখে সর্বত্র দিনরাতের দৈর্ঘ্য সমান হয়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) ২১ ডিসেম্বর  
    (b) ২২ মার্চ  
    (c) ২৩ জুন  
@@ -20812,7 +16377,7 @@ int main() \{
 
    </details>
 
-33. **Which city is called the city of the Golden Gate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+35. **Which city is called the city of the Golden Gate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) San Francisco  
    (b) London  
    (c) Paris  
@@ -21641,7 +17206,7 @@ int main() \{
 
    </details>
 
-## Sports (27)
+## Sports (28)
 
 1. **The first Bangladeshi to play 100 Tests is-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Tamim Iqbal  
@@ -21942,7 +17507,36 @@ int main() \{
 
    </details>
 
-11. **Who get Balon d'Or cup 2022?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+11. **Who is the fastest woman after winning 100 metre sprint titles of the 44th National Games Championship held in January 2024? [ ২০২৪ সালের জানুয়ারিতে অনুষ্ঠিত ৪৪তম জাতীয় অ্যাথলেটিক্স প্রতিযোগিতায় ১০০ মিটার স্প্রিন্টে দ্রুততম মানবী কে হয়েছেন? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+   (a) Tahmina Rahman  
+   (b) Sonia Akhtar  
+   (c) Sharifa Khatun  
+   (d) Shirin Akhtar
+
+   answer: d — Shirin Akhtar  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Shirin Akhtar.** Shirin Akhtar (Shirin Akter) won the women's 100 m at Bangladesh's national athletics championship, as she has done most years since 2010.
+
+   Shirin Akhtar is a sprinter from Satkhira who runs for the Bangladesh Navy. The "fastest woman" of Bangladesh is the winner of the women's 100 m at the national championship. Note that the question mixes up the meets. The 44th National Athletics Championship was held in January 2021, and Shirin won its 100 m in 11.8 seconds. The meet held in early 2024 was the 47th championship (February 2024), and Shirin won its 100 m too, in 12.11 seconds, her 15th title. So the answer is Shirin Akhtar either way.
+
+   **Why the other options are wrong**
+
+   - (a) Tahmina Rahman, (b) Sonia Akhtar and (c) Sharifa Khatun did not win the women's 100 m at these meets.
+
+   **Remember for the exam**
+
+   | Meet | Fastest woman | Fastest man |
+   |---|---|---|
+   | 44th (January 2021) | Shirin Akhtar | Mohammad Ismail |
+   | 47th (February 2024) | Shirin Akhtar | Imranur Rahman |
+   | 48th (February 2025) | Shirin Akhtar (16th title) | Mohammad Ismail |
+
+   </details>
+
+12. **Who get Balon d'Or cup 2022?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) Lionell Messi  
    (b) Kylian Mbappe  
    (c) Karim Benzema  
@@ -21969,7 +17563,7 @@ int main() \{
 
    </details>
 
-12. **Who is the most wicket taker in T20?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+13. **Who is the most wicket taker in T20?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Rashid khan  
    (b) TG southee  
    (c) Shakib al hasan  
@@ -21999,7 +17593,7 @@ int main() \{
 
    </details>
 
-13. **রজার ফেদেরার মোট কয়টি উইম্বলডন জয়লাভ করেন? **Ans: ৮টি**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+14. **রজার ফেদেরার মোট কয়টি উইম্বলডন জয়লাভ করেন? **Ans: ৮টি**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -22019,7 +17613,7 @@ int main() \{
 
    </details>
 
-14. **টি-২০ বিশ্বকাপ ২০২২ কোথায় অনুষ্ঠিত হয়েছে? **Ans: অস্ট্রেলিয়া**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+15. **টি-২০ বিশ্বকাপ ২০২২ কোথায় অনুষ্ঠিত হয়েছে? **Ans: অস্ট্রেলিয়া**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -22037,7 +17631,7 @@ int main() \{
 
    </details>
 
-15. **T-20 বিশ্বকাপ ২০২১ এ ম্যান অব দ্যা সিরিজ হন কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+16. **T-20 বিশ্বকাপ ২০২১ এ ম্যান অব দ্যা সিরিজ হন কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ডেভিড ওয়ার্নার
 
    <details>
@@ -22062,7 +17656,7 @@ int main() \{
 
    </details>
 
-16. **বাংলাদেশ কবে টেস্ট ক্রিকেটের মর্যাদা লাভ করে?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+17. **বাংলাদেশ কবে টেস্ট ক্রিকেটের মর্যাদা লাভ করে?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: ২৬ জুন, ২০০০
 
    <details>
@@ -22084,7 +17678,7 @@ int main() \{
 
    </details>
 
-17. **কিংবদন্তি মোহাম্মদ আলি কিসের জন্য বিখ্যাত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+18. **কিংবদন্তি মোহাম্মদ আলি কিসের জন্য বিখ্যাত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) অভিনয়  
    b) বক্সিং  
    c) মার্শাল আর্টস  
@@ -22112,7 +17706,7 @@ int main() \{
 
    </details>
 
-18. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+19. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Birdie  
    b) Albatross  
    c) Mulligan  
@@ -22145,7 +17739,7 @@ int main() \{
 
    </details>
 
-19. **টেস্ট ক্রিকেটে বাংলাদেশের পক্ষে কে প্রথম ডাবল সেঞ্চুরি করেন?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+20. **টেস্ট ক্রিকেটে বাংলাদেশের পক্ষে কে প্রথম ডাবল সেঞ্চুরি করেন?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) মুশফিক  
    b) তামিম  
    c) সাব্বির  
@@ -22172,7 +17766,7 @@ int main() \{
 
    </details>
 
-20. **টেস্ট ক্রিকেট বাংলাদেশের দ্রুততম উইকেটের সেঞ্চুরিয়ান বোলার কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+21. **টেস্ট ক্রিকেট বাংলাদেশের দ্রুততম উইকেটের সেঞ্চুরিয়ান বোলার কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. সাকিব আল হাসান  
    B. মোস্তাফিজুর রহমান  
    C. মেহেদি হাসান মিরাজ  
@@ -22207,7 +17801,7 @@ int main() \{
 
    </details>
 
-21. **২০২২ ফুটবল বিশ্বকাপ কোথায় হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+22. **২০২২ ফুটবল বিশ্বকাপ কোথায় হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) কাতার  
    b) ব্রাজিল  
    c) মেক্সিকো  
@@ -22240,7 +17834,7 @@ int main() \{
 
    </details>
 
-22. **বাংলাদেশ অস্ট্রেলিয়া সিরিজের ফলাফল কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+23. **বাংলাদেশ অস্ট্রেলিয়া সিরিজের ফলাফল কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) ৩-২  
    b) ৪-১  
    c) ১-৪  
@@ -22266,7 +17860,7 @@ int main() \{
 
    </details>
 
-23. **অলিম্পিক ২০২০ এ সবচেয়ে বেশি পদকপ্রাপ্ত দেশ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+24. **অলিম্পিক ২০২০ এ সবচেয়ে বেশি পদকপ্রাপ্ত দেশ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) চীন  
    b) জাপান  
    c) যুক্তরাষ্ট্র  
@@ -22298,7 +17892,7 @@ int main() \{
 
    </details>
 
-24. **Who scored the only goal in the final match of 2021 SAFF U-19 Women's Championship?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+25. **Who scored the only goal in the final match of 2021 SAFF U-19 Women's Championship?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Shaheda Akter Ripa  
    খ. Anai Mogini  
    গ. Maria Mauda  
@@ -22326,7 +17920,7 @@ int main() \{
 
    </details>
 
-25. **Ping Pong means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+26. **Ping Pong means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Volleyball  
    খ. Table Tennis  
    গ. Basketball  
@@ -22353,7 +17947,7 @@ int main() \{
 
    </details>
 
-26. **বঙ্গবন্ধু টি-২০ কাপ ২০২০ মোট কয়টি দল অংশ নিয়েছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+27. **বঙ্গবন্ধু টি-২০ কাপ ২০২০ মোট কয়টি দল অংশ নিয়েছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ৬টি  
    (খ) ৭টি  
    (গ) ৪টি  
@@ -22384,7 +17978,7 @@ int main() \{
 
    </details>
 
-27. **In which of the following countries did the game of chess originate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+28. **In which of the following countries did the game of chess originate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) India  
    (b) China  
    (c) Japan  

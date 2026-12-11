@@ -1,28 +1,24 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 126 questions
+**Table of Contents** — 8 subtopics · 130 questions
 
-- [Cyber Attacks & Threats (37)](#cyber-attacks--threats-37)
-  - [Cyber Attacks & Threats (25)](#cyber-attacks--threats-25)
+- [Cyber Attacks & Threats (38)](#cyber-attacks--threats-38)
+  - [Cyber Attacks & Threats (26)](#cyber-attacks--threats-26)
   - [Security Devices & Firewalls (12)](#security-devices--firewalls-12)
-- [Cryptography (24)](#cryptography-24)
-- [Security Protocols (18)](#security-protocols-18)
+- [Cryptography (25)](#cryptography-25)
+- [Security Protocols (19)](#security-protocols-19)
 - [Security Principles (CIA Triad) (18)](#security-principles-cia-triad-18)
-  - [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
-  - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
 - [Malware & Security Threats (11)](#malware--security-threats-11)
-- [Cyber Ethics & Cyber Law (8)](#cyber-ethics--cyber-law-8)
-  - [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [Web Security Vulnerabilities (8)](#web-security-vulnerabilities-8)
-- [Email Security & Spam (2)](#email-security--spam-2)
+- [Web Security Vulnerabilities (9)](#web-security-vulnerabilities-9)
+- [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
+- [Email Security & Spam (3)](#email-security--spam-3)
 
 <!-- TOC END -->
 
 ---
 
-## Cyber Attacks & Threats (37)
+## Cyber Attacks & Threats (38)
 
-### Cyber Attacks & Threats (25)
+### Cyber Attacks & Threats (26)
 
 1. **Which mechanism protects against repeated password guessing?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Disable logging  
@@ -333,7 +329,43 @@
 
    </details>
 
-10. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+10. **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+   a) Snooping  
+   b) Repudiation  
+   c) Masquerading  
+   d) Replaying
+
+   answer: a — Snooping  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Snooping.** The student gets hold of secret information (the exam paper) without permission. Unauthorised access to data is *snooping*, an attack on confidentiality.
+
+   This is a classic example from Forouzan's *Cryptography and Network Security*. Forouzan sorts attacks by the security goal they threaten:
+
+   - **Snooping** means unauthorised access to, or interception of, data. The exam paper is confidential, and the student read or took it without permission. Nothing was changed and nobody was impersonated, so the attack is snooping, a threat to **confidentiality**.
+
+   **Why the other options are wrong**
+
+   - b) Repudiation: a person falsely denies having sent or received a message. Nothing is being denied here.
+   - c) Masquerading: the attacker pretends to be someone else (spoofing). The student did not pose as anyone.
+   - d) Replaying: the attacker captures a message and sends it again later to gain something. No message is resent.
+
+   **Remember for the exam**
+
+   | Security goal attacked | Attacks (Forouzan) | Passive / Active |
+   |---|---|---|
+   | Confidentiality | Snooping, Traffic analysis | Passive |
+   | Integrity | Modification, Masquerading, Replaying, Repudiation | Active |
+   | Availability | Denial of Service | Active |
+
+   - Forouzan's companion cases: a student changes a $10 cheque into $100 → **modification**; a student sends hundreds of emails using a fake return address → **masquerading** plus **denial of service**.
+   - Passive attacks are hard to detect, so we *prevent* them (with encryption); active attacks are easier to detect.
+
+   </details>
+
+11. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Denial of service attack  
    b. Masquerade attack  
    c. Simple attack  
@@ -366,7 +398,7 @@
 
    </details>
 
-11. **How can we prevent SQL Injection Attack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+12. **How can we prevent SQL Injection Attack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
    a) Show the database error to the users  
    b) Do not remove potential malicious code  
    c) Use the user input directly  
@@ -399,7 +431,7 @@
 
    </details>
 
-12. **Which of the following is not a web server attack type?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+13. **Which of the following is not a web server attack type?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) DOS attack  
    b) Website Defacement using SQLi  
    c) Directory Traversal  
@@ -436,7 +468,7 @@
 
    </details>
 
-13. **________ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+14. **________ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Cryptography Proper  
    b) Steganography  
    c) Overt Writing  
@@ -473,7 +505,7 @@
 
    </details>
 
-14. **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [nipu bhai mcq clouditorg exam]*  
+15. **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [nipu bhai mcq clouditorg exam]*  
    a) Spyware  
    b) Ransomware  
    c) Cross-site scripting  
@@ -508,7 +540,7 @@
 
    </details>
 
-15. **Which one is the part of software vulnerability?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+16. **Which one is the part of software vulnerability?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    A) Lack of user knowledge  
    B) Hidden bugs  
    C) Radiation of Transmission line  
@@ -535,7 +567,7 @@
 
    </details>
 
-16. **In computer systems, what is ‘Trojan Horse’?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+17. **In computer systems, what is ‘Trojan Horse’?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    A) Virus  
    B) Malware  
    C) Worm  
@@ -568,7 +600,7 @@
 
    </details>
 
-17. **Viruses that take up residence in the computer’s memory and making hard to detect is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+18. **Viruses that take up residence in the computer’s memory and making hard to detect is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
    A) Cluster Virus  
    B) Self-encrypting Virus  
    C) Stealth Virus  
@@ -604,7 +636,7 @@
 
    </details>
 
-18. **Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+19. **Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) RFID  
    b) Rootkit  
    c) TKIP  
@@ -638,7 +670,7 @@
 
    </details>
 
-19. **Which of the following is an attack that threatens the integrity of information?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+20. **Which of the following is an attack that threatens the integrity of information?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Falsification of web pages  
    b) Illegal copy of data stored in system  
    c) DoS attack that creates system overload  
@@ -678,7 +710,7 @@
 
    </details>
 
-20. **Which is not a type of DNS attack?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+21. **Which is not a type of DNS attack?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) Cache Poisoning Attack  
    b) Denial of Service Attack  
    c) DNS spoofing  
@@ -713,7 +745,7 @@
 
    </details>
 
-21. **The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, was a theft that took place in February 2016. The governor of the central bank engaged ________ to lead the security incident response, vulnerability assessment and remediation.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+22. **The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, was a theft that took place in February 2016. The governor of the central bank engaged ________ to lead the security incident response, vulnerability assessment and remediation.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    a) Fortinet Cyber Security  
    b) Zacco Cybersecurity Research Lab  
    c) Palo Alto Networks  
@@ -742,7 +774,7 @@
 
    </details>
 
-22. **________ is an assault on a service from a single source that floods it with so many requests that is becomes overwhelmed and is either stopped completely or operates at a significantly reduced rate.** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
+23. **________ is an assault on a service from a single source that floods it with so many requests that is becomes overwhelmed and is either stopped completely or operates at a significantly reduced rate.** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
    a) Denial-of service(DoS) attack  
    b) Spoofing attack  
    c) Cross-site scripting (XSS) attack  
@@ -775,7 +807,7 @@
 
    </details>
 
-23. **Which of the following sends data packets over unprotected system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 485], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+24. **Which of the following sends data packets over unprotected system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 485], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) OSL  
    B) NAT  
    C) TCP  
@@ -808,7 +840,7 @@
 
    </details>
 
-24. **Which of the following describes an email that is sent to users with web links that direct them to malicious websites?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+25. **Which of the following describes an email that is sent to users with web links that direct them to malicious websites?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. Viruses  
    b. Phishing  
    c. Rogue access points  
@@ -838,7 +870,7 @@
 
    </details>
 
-25. **Which of the following mitigation techniques is MOST effective against a Man in the middle attack?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+26. **Which of the following mitigation techniques is MOST effective against a Man in the middle attack?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. Authentication  
    b. Encryption  
    c. Popup blocker  
@@ -1240,7 +1272,7 @@
 
    </details>
 
-## Cryptography (24)
+## Cryptography (25)
 
 1. **Which technique protects password hashes against rainbow-table attacks?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Plain-text storage  
@@ -1390,7 +1422,47 @@
 
    </details>
 
-6. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [49th Special BCS nipu bhai mcq 526], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+6. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
+   (b) Alice wants to send a message to Bob using asymmetric key cryptography.  
+   (i) Which key is used for encryption?  
+   (ii) Which key is used for decryption?
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: (i) Alice encrypts with Bob's public key; (ii) Bob decrypts with Bob's private key.** Anyone may use Bob's public key to lock a message, but only Bob's matching private key can unlock it, so only Bob can read it.
+
+   **Concept:** In *asymmetric key cryptography* (also called public-key cryptography), each person has a **pair** of mathematically linked keys:
+
+   - *Public key* — shared openly with everyone.
+   - *Private key* — kept secret by its owner only.
+
+   Whatever one key encrypts, only the other key of the same pair can decrypt. To send a secret to Bob, Alice must use a key that only Bob can "undo". That means she encrypts with **Bob's public key**, and Bob decrypts with **his own private key**. Even Alice cannot decrypt the ciphertext after sending it.
+
+   ![Public-key encryption: plain text goes through an encryption algorithm using the receiver's public key, becomes cipher text, and the receiver's private key decrypts it back to plain text](images/computer-network-security-public-key-encryption.jpg)
+   *Figure: The receiver's public key (known to everyone) encrypts; only the receiver's private key decrypts. Source: GeeksforGeeks.*
+
+   **Common mistakes:**
+
+   - Using Alice's private key to encrypt — that does not hide the message, because anyone can decrypt it with Alice's public key. That is how a *digital signature* works, not secrecy.
+   - Using Alice's public key — Bob does not have Alice's private key, so he could not decrypt.
+
+   **Remember for the exam:**
+
+   | Goal | Encrypt / sign with | Decrypt / verify with |
+   |---|---|---|
+   | Confidentiality (secret message to Bob) | Bob's public key | Bob's private key |
+   | Digital signature (prove Alice sent it) | Alice's private key | Alice's public key |
+
+   - Asymmetric algorithms: RSA, ECC, Diffie–Hellman (key exchange), DSA.
+   - Symmetric algorithms (one shared key): AES, DES, 3DES.
+   - With $n$ users, asymmetric needs $2n$ keys; symmetric needs $n(n-1)/2$ keys.
+
+   </details>
+
+7. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [49th Special BCS nipu bhai mcq 526], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) DES  
    (b) AES  
    (c) Triple DES  
@@ -1422,7 +1494,7 @@
 
    </details>
 
-7. **Digital Signature uses which algorithm?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
+8. **Digital Signature uses which algorithm?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) AES  
    (b) RSA  
    (c) DES  
@@ -1452,7 +1524,7 @@
 
    </details>
 
-8. **Which algorithm does a digital signature use?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
+9. **Which algorithm does a digital signature use?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) AES  
    (b) RSA  
    (c) DES  
@@ -1480,7 +1552,7 @@
 
    </details>
 
-9. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+10. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) AES  
    (b) RSA  
    (c) SHA  
@@ -1511,7 +1583,7 @@
 
    </details>
 
-10. **Digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+11. **Digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Symmetric Key Algorithm  
    (b) Asymmetric Key Algorithm  
    (c) Hashing Algorithm only  
@@ -1539,7 +1611,7 @@
 
    </details>
 
-11. **In cryptography, RSA is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+12. **In cryptography, RSA is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) Symmetric key based  
    (খ) Block-chain based  
    (গ) Asymmetric key based  
@@ -1567,7 +1639,7 @@
 
    </details>
 
-12. **Which one is an encryption function?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+13. **Which one is an encryption function?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) c=E(M,K)  
    (খ) N=D(e,K)  
    (গ) e=E(M)  
@@ -1602,7 +1674,7 @@
 
    </details>
 
-13. **“Concurrent two-factor identity verification” is a biometric identification system that would requires ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+14. **“Concurrent two-factor identity verification” is a biometric identification system that would requires ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. finger print and national identity  
    b. facial identity and finger print  
    c. eye sightedness and blood sample  
@@ -1630,7 +1702,7 @@
 
    </details>
 
-14. **In an asymmetric key encryption process, the key used to encrypt the data is known as a-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+15. **In an asymmetric key encryption process, the key used to encrypt the data is known as a-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) Private key  
    b) Encryption key  
    c) Public key  
@@ -1661,7 +1733,7 @@
 
    </details>
 
-15. **Which one of the following is false with respect to cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 478], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
+16. **Which one of the following is false with respect to cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 478], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
    (a) A symmetric key system uses only the private key  
    (b) An asymmetric key system makes use of the both the public key and the private key  
    (c) An Asymmetric key system is used as a Public Key Infrastructure, or PKI for sho  
@@ -1694,7 +1766,7 @@
 
    </details>
 
-16. **In the ____ protocol, the symmetric key is K= G^{xy} \pmod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
+17. **In the ____ protocol, the symmetric key is K= G^{xy} \pmod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
    (a) Needham-Schroeder  
    (b) Otway-Rees  
    (c) Diffie-Hellman  
@@ -1731,7 +1803,7 @@
 
    </details>
 
-17. **Which of the following statements is false with respect to SSL?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 479], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
+18. **Which of the following statements is false with respect to SSL?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 479], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
    (a) Secure Sockets Layer (SSL) is a security protocol that provides privacy, authentication, and integrity to Internet communications  
    (b) SSL evolved into Transport Layer Security (TLS)  
    (c) SSL's final version was SSL 4.0  
@@ -1767,7 +1839,7 @@
 
    </details>
 
-18. **Laili digitally signs a message and sends it to Mojnu. Verification of the signature by Mojnu requires-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+19. **Laili digitally signs a message and sends it to Mojnu. Verification of the signature by Mojnu requires-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    a. Laili's public key  
    b. Mojnu's public key  
    c. Mojnu's private key  
@@ -1799,7 +1871,7 @@
 
    </details>
 
-19. **Which of the followings is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+20. **Which of the followings is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) MD5  
    b) SHA1  
    c) RSA  
@@ -1834,7 +1906,7 @@
 
    </details>
 
-20. **In a Vigenere cipher, plaintext is *mypassword* and key is *stream*. What is the cipher text?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+21. **In a Vigenere cipher, plaintext is *mypassword* and key is *stream*. What is the cipher text?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) d q edrdnfgf  
    b) e r g e s e o h i h  
    c) pm g pkpizoz  
@@ -1875,7 +1947,7 @@
 
    </details>
 
-21. **Digital signature is a cryptographic method that ensures-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+22. **Digital signature is a cryptographic method that ensures-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Data confidentiality, integrity, availability  
    b) Data integrity, authentication, non-repudiation  
    c) Data privacy, integrity, accessibility  
@@ -1908,7 +1980,7 @@
 
    </details>
 
-22. **Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
+23. **Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
    a) To manage a private key shared among the parties to the transaction.  
    b) To manage digital signatures of the parties to the transaction  
    c) To manage the passwords of the parties to the transaction  
@@ -1937,7 +2009,7 @@
 
    </details>
 
-23. **What is/are the main operation of SSL/TLS?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+24. **What is/are the main operation of SSL/TLS?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Encrypt packet in Data Link Layer  
    b) Check error in Network Layer  
    c) Ensure data security in Transport Layer  
@@ -1965,7 +2037,7 @@
 
    </details>
 
-24. **The transformation of a message into an encoded from is known as ________** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+25. **The transformation of a message into an encoded from is known as ________** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) Memories  
    B) Encoding  
    C) Decoding  
@@ -1999,7 +2071,7 @@
 
    </details>
 
-## Security Protocols (18)
+## Security Protocols (19)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) PPTP  
@@ -2270,7 +2342,50 @@
 
    </details>
 
-9. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+9. **Which of the items listed below is the least strong security protocol?[ নিচের তালিকায় থাকা সিকিউরিটি প্রোটোকলগুলোর মধ্যে কোনটি সবচেয়ে দুর্বল? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+   (a) SFTP  
+   (b) SMTP  
+   (c) SSL  
+   (d) HTTP
+
+   answer: d — HTTP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) HTTP.** Plain HTTP has **no** encryption and **no** authentication, so anyone on the path can read or change the data. Among the options it gives the least protection.
+
+   **What each option is:**
+
+   - **HTTP** (HyperText Transfer Protocol, port 80) — moves web pages in *plain text* (readable as-is). It has no built-in security at all. The secure version is **HTTPS** (HTTP over TLS, port 443).
+   - **SMTP** (Simple Mail Transfer Protocol, port 25) — sends email. Plain SMTP is also clear text, but it is usually upgraded with STARTTLS or used as SMTPS (port 465).
+   - **SSL** (Secure Sockets Layer) — an encryption protocol made only for security. It is old and now replaced by **TLS**, but it still encrypts.
+   - **SFTP** (SSH File Transfer Protocol, port 22) — moves files over an encrypted SSH channel. It is the strongest of the four.
+
+   **Why the other options are wrong:**
+
+   - (a) SFTP — strong: encryption and authentication through SSH.
+   - (b) SMTP — plain SMTP is also unprotected, so it is a near tie with HTTP; but the usual answer key picks HTTP as the classic example of an insecure protocol.
+   - (c) SSL — outdated, but it is a real security protocol that encrypts data.
+
+   Note: strictly, both plain HTTP and plain SMTP send clear text, so the question is a little loose; HTTP is the standard key answer.
+
+   **Remember for the exam:**
+
+   | Insecure (clear text) | Secure replacement | Port |
+   |---|---|---|
+   | HTTP (80) | HTTPS | 443 |
+   | FTP (20/21) | SFTP / FTPS | 22 / 990 |
+   | Telnet (23) | SSH | 22 |
+   | SMTP (25) | SMTPS / STARTTLS | 465 / 587 |
+   | POP3 (110) | POP3S | 995 |
+   | IMAP (143) | IMAPS | 993 |
+
+   - SSL versions are deprecated; TLS 1.2 and TLS 1.3 are used today.
+
+   </details>
+
+10. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Network Layer
 
    <details>
@@ -2299,7 +2414,7 @@
 
    </details>
 
-10. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+11. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2324,7 +2439,7 @@
 
    </details>
 
-11. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+12. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) HTTPs  
    (b) DNS  
    (c) SMTP  
@@ -2359,7 +2474,7 @@
 
    </details>
 
-12. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+13. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) Hypertext Transfer Protocol Secure  
    B) Hypertext Transfer Protocol System  
    C) Hypertext Transfer Protocol Service  
@@ -2389,7 +2504,7 @@
 
    </details>
 
-13. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+14. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. SFTP  
    b. SNMPv3  
    c. TFTP  
@@ -2424,7 +2539,7 @@
 
    </details>
 
-14. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+15. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 802.1x  
    b. 802.11  
    c. 802.19  
@@ -2467,7 +2582,7 @@
 
    </details>
 
-15. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+16. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. TFTP  
    b. SSH  
    c. SNAT  
@@ -2501,7 +2616,7 @@
 
    </details>
 
-16. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+17. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. TFTP  
    b. FTP  
    c. SCP  
@@ -2529,7 +2644,7 @@
 
    </details>
 
-17. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+18. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. HTTP  
    b. RCP  
    c. HTTPS  
@@ -2564,7 +2679,7 @@
 
    </details>
 
-18. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+19. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) SHA  
    (b) SSH  
    (c) TLS  
@@ -2598,8 +2713,6 @@
    </details>
 
 ## Security Principles (CIA Triad) (18)
-
-### Security Principles (CIA Triad) (17)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -3087,7 +3200,42 @@
 
    </details>
 
-15. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+15. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?[ যদি একটি কম্পিউটার আর অ্যাক্সেস করা না যায়, তবে কোন নীতিটি লঙ্ঘিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+   (a) Availability  
+   (b) Access control  
+   (c) Confidentiality  
+   (d) All of the above
+
+   answer: a — Availability  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Availability.** If a computer can no longer be reached by the people who are allowed to use it, the *availability* principle is broken.
+
+   Information security is built on the *CIA triad*: Confidentiality, Integrity and Availability.
+
+   ![CIA triad showing confidentiality, integrity and availability](images/computer-network-security-cia-triad.webp)
+   *Figure: The CIA triad. Source: GeeksforGeeks.*
+
+   *Availability* means that systems and data are up and reachable for authorised users whenever they need them. A crashed server, a network outage or a Denial-of-Service (DoS) attack all make a computer inaccessible, so they all attack availability.
+
+   Why the others are wrong:
+   - **(b) Access control:** a mechanism (who may use what), not one of the three core principles, and the problem here is not wrong permissions.
+   - **(c) Confidentiality:** broken when secret data is seen by someone who should not see it. An unreachable computer leaks nothing.
+   - **(d) All of the above:** only availability is broken.
+
+   **Remember for the exam**
+
+   | Principle | Means | Attack that breaks it | Protection |
+   |---|---|---|---|
+   | Confidentiality | Only authorised people can read data | Eavesdropping, sniffing, data leak | Encryption, access control |
+   | Integrity | Data is not changed without permission | Tampering, man-in-the-middle | Hashing, digital signatures |
+   | Availability | Data/system usable when needed | DoS / DDoS, hardware failure | Backups, redundancy, load balancing |
+
+   </details>
+
+16. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Standard and Extended  
    B) Standard and Specialized  
    C) Extended and Specialized  
@@ -3124,7 +3272,7 @@
 
    </details>
 
-16. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+17. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Confidentiality, Reliability and Availability  
    b) Confidentiality, Reliability and Accessibility  
    c) Confidentiality, Integrity and Availability  
@@ -3165,7 +3313,7 @@
 
    </details>
 
-17. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+18. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) password  
    B) identity code  
    C) inquiry code  
@@ -3193,40 +3341,6 @@
    - Using two different factors is **two-factor authentication (2FA)**.
    - A **PIN** is a short numeric password, used with ATM cards.
    - Systems store a salted **hash** of the password, not the password itself.
-
-   </details>
-
-### Off-topic / Misplaced (1)
-
-1. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
-   A) terminals  
-   B) interfaces  
-   C) hardware devices  
-   D) telecommunication
-
-   answer: A — terminals  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer (as per the exam key): A) terminals.** Giving out cash through a machine placed outside the bank, such as an ATM, is an example of a *remote terminal* connected to the bank's computer.
-
-   A **terminal** is a device used to enter data into a central computer and get results back. In banking, an **ATM (Automated Teller Machine)** is a self-service terminal. A customer inserts a card and types a **PIN** (Personal Identification Number). The ATM sends the request over a network link to the bank's central system, which checks the balance and tells the ATM to pay out cash. So the bank can issue cash at a shopping mall or a petrol pump without a human teller.
-
-   The question is loosely worded. An ATM is also described as an electronic *telecommunications* device, because it depends on a data link to the bank. The exam key still marks "terminals", since the machine itself is the terminal, but (D) can also be argued.
-
-   **Why the other options are less suitable**
-
-   - B) interfaces: an interface is the point where two systems or a user and a system meet; it is not the name for a cash-dispensing machine.
-   - C) hardware devices: too general; every machine is a hardware device.
-   - D) telecommunication: the ATM uses a network link, but the cash is issued by the terminal at the end of that link.
-
-   **Remember for the exam**
-
-   - ATM = Automated Teller Machine; POS = Point of Sale terminal (card machine at a shop).
-   - ATM cards are protected by a PIN; this is two-factor authentication (card you have + PIN you know).
-   - An ATM owned by a non-bank company is called a *white-label ATM*.
-   - Online banking where every branch shares one central database is called **core banking**.
 
    </details>
 
@@ -3607,281 +3721,7 @@
 
    </details>
 
-## Cyber Ethics & Cyber Law (8)
-
-### Cyber Ethics & Cyber Law (6)
-
-1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
-   (a) Cyber Crimes  
-   (b) Computer Hardware Crimes  
-   (c) Software Errors  
-   (d) Network Maintenance
-
-   answer: a — Cyber Crimes  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Cyber Crimes.** Crimes committed using computers and the Internet are called *cyber crimes*.
-
-   **Cyber crime** is any illegal act in which a computer, a network or the Internet is the tool, the target, or both. The word "cyber" refers to computers and networks. Examples include hacking into a system, stealing bank or card details, phishing, spreading malware, online fraud, identity theft, cyberbullying and publishing illegal content.
-
-   **Why the other options are wrong**
-
-   - (b) Computer Hardware Crimes: not a standard term; stealing a laptop is ordinary theft, not a crime done over the Internet.
-   - (c) Software Errors: these are bugs, accidental mistakes in code, not crimes.
-   - (d) Network Maintenance: normal, legal work to keep a network running.
-
-   **Remember for the exam**
-
-   | Cyber crime | Meaning |
-   |---|---|
-   | Hacking | Breaking into a system without permission |
-   | Phishing | Fake email/website to steal passwords or card data |
-   | Identity theft | Using someone else's personal data to pose as them |
-   | Cyberstalking / cyberbullying | Harassing a person online |
-   | Software piracy | Copying or selling software illegally |
-   | Denial of Service | Flooding a service so real users cannot use it |
-
-   - In Bangladesh, cyber crimes are handled under the ICT Act 2006, the Digital Security Act 2018 and now the **Cyber Security Act 2023**.
-
-   </details>
-
-2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
-   (a) Cyber law  
-   (b) Cyber safety  
-   (c) Cyber ethics  
-   (d) Cyber security
-
-   answer: c — Cyber ethics  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong (moral) behaviour when people use computers, the Internet and digital media.
-
-   *Ethics* means moral principles that guide how a person should act. **Cyber ethics** applies those principles to the online world. It asks questions such as: Is it fair to copy someone's work from a website? Should I share a friend's photo without asking? Is it right to use another person's Wi-Fi without permission? It covers privacy, respect for others, honesty, intellectual property and responsible sharing. Ethics is about what is *right*, even when no law forces you.
-
-   **Why the other options are wrong**
-
-   - (a) Cyber law: the *legal* rules for the digital world, made by government, with punishments. It is about what is legal, not about studying moral conduct.
-   - (b) Cyber safety: practical habits to keep yourself safe online, such as not sharing passwords.
-   - (d) Cyber security: the *technical* protection of systems and data with tools like firewalls and encryption.
-
-   **Remember for the exam**
-
-   | Term | Focus |
-   |---|---|
-   | Cyber ethics | Moral, right-or-wrong behaviour online |
-   | Cyber law | Legal rules and punishments for digital acts |
-   | Cyber safety | Personal safe-use habits |
-   | Cyber security | Technical protection of systems and data |
-
-   - Common cyber ethics issues: plagiarism, piracy, privacy, cyberbullying, hacking.
-   - The "Ten Commandments of Computer Ethics" were published by the Computer Ethics Institute (1992).
-
-   </details>
-
-3. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
-   **Ans:** White hat hacker.
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: White hat hackers.** Hackers who look for bugs and vulnerabilities so that they can be fixed are called *white hat* or *ethical* hackers.
-
-   A **vulnerability** is a weakness in a system that an attacker could use. **White hat hackers** search for these weaknesses **with the owner's permission**. They then report what they found so the owner can patch it before criminals use it. Companies hire them for **penetration testing** (a planned, authorised attack to test defences). Many also earn money from **bug bounty** programs, where companies like Google and Microsoft pay people who report bugs responsibly.
-
-   ![Types of hackers: white hat, black hat, gray hat, script kiddies, hacktivists, state-sponsored hackers and cyber terrorists](images/computer-network-security-types-of-hackers.webp)
-   *Figure: Types of hackers. Source: GeeksforGeeks.*
-
-   **Remember for the exam**
-
-   | Type | Permission? | Intent |
-   |---|---|---|
-   | White hat (ethical hacker) | Yes | Find and fix weaknesses |
-   | Black hat (cracker) | No | Steal, damage, earn money |
-   | Grey hat | No | Usually no harm, may report or disclose the bug |
-   | Script kiddie | No | Uses ready-made tools, little skill |
-   | Hacktivist | No | Political or social cause |
-   | Blue hat | Yes (hired outsider) | Test software before launch |
-
-   - Popular certification for ethical hackers: **CEH** (Certified Ethical Hacker).
-
-   </details>
-
-4. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: White hat hackers (ethical hackers).** They find bugs and security holes with permission and report them so the owner can fix them.
-
-   The "hat" names come from old Western films, where the hero wore a white hat and the villain a black one. A **white hat hacker** uses hacking skills for good. They work with the system owner's permission, test the system the way a real attacker would (this is called **penetration testing**), and then hand over a report of every weakness found. Many earn rewards through **bug bounty programs**, in which companies pay for responsibly reported bugs.
-
-   A **black hat hacker** breaks in without permission to steal data or cause damage. A **grey hat hacker** sits in between: they may break in without permission but usually do not mean harm, and often report or publish the flaw afterwards.
-
-   **Remember for the exam**
-
-   | Type | Permission? | Intent |
-   |---|---|---|
-   | White hat (ethical hacker) | Yes | Find and fix weaknesses |
-   | Black hat (cracker) | No | Steal, damage, earn money |
-   | Grey hat | No | Usually no harm, may report or disclose the bug |
-   | Script kiddie | No | Uses ready-made tools, little skill |
-   | Hacktivist | No | Political or social cause |
-   | Blue hat | Yes (hired outsider) | Test software before launch |
-
-   - **Responsible disclosure**: tell the vendor privately first and give them time to fix the bug before making it public.
-   - Ethical hacking certification: **CEH** (Certified Ethical Hacker).
-
-   </details>
-
-5. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
-   (a) 2016  
-   (b) 2018  
-   (c) 2012  
-   (d) 2008
-
-   answer: b — 2018  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 2018.** Bangladesh passed its **Digital Security Act** in 2018 (enacted on 8 October 2018). Among the options, 2018 is the year of the country's main cyber security law.
-
-   The Digital Security Act, 2018 dealt with crimes done using digital devices, such as hacking, spreading harmful content and cyber terrorism. It took over many of the controversial provisions of **Section 57 of the ICT Act, 2006**. After strong criticism of how it was used against journalists and critics, it was repealed and replaced by the **Cyber Security Act, 2023**.
-
-   Note: a law with the exact name "Cyber Security Act" came in 2023, which is not among the options. The question clearly means the 2018 Digital Security Act.
-
-   **Why the other options are wrong**
-
-   - (a) 2016: no cyber security act was passed in Bangladesh that year.
-   - (c) 2012: not the year of this act.
-   - (d) 2008: not the year of this act; the earlier ICT law was passed in 2006 (amended 2009 and 2013).
-
-   **Remember for the exam**
-
-   | Law (Bangladesh) | Year |
-   |---|---|
-   | Information and Communication Technology (ICT) Act | 2006 (amended 2009, 2013) |
-   | Digital Security Act | 2018 |
-   | Cyber Security Act (replaced the DSA) | 2023 |
-   | Bangladesh Telecommunication Act | 2001 |
-
-   - The **Digital Security Agency** was created under the 2018 Act.
-   - The Pornography Control Act was passed in 2012.
-
-   </details>
-
-6. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
-   (a) Intellectual property  
-   (b) Original work of authorship  
-   (c) Software  
-   (d) All
-
-   answer: d — All  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) All.** Copyright law protects original works of authorship, which include software, and copyright itself is a form of intellectual property protection.
-
-   **Copyright** is a legal right that gives the creator of an original work the sole right to copy, publish, sell and adapt it for a fixed time. To be protected, a work must be **original** (made by the author, with a little creativity) and **fixed** in some form, such as written on paper or saved in a file.
-
-   - (b) **Original work of authorship** is the exact phrase copyright law uses for what it protects: books, music, films, photos, paintings and more.
-   - (c) **Software** is protected as a literary work, because source code is written text.
-   - (a) **Intellectual property (IP)** means creations of the mind. Copyright is one branch of IP, so copyrighted works are intellectual property.
-
-   Strictly, copyright protects only *some* IP (patents and trademarks cover other kinds), but in this question all three options describe things copyright protects, so "All" is the expected answer.
-
-   **Remember for the exam**
-
-   | IP type | Protects | Example |
-   |---|---|---|
-   | Copyright | Original creative expression | Book, song, software code |
-   | Patent | Inventions and processes | A new machine |
-   | Trademark | Brand names and logos | A company logo |
-   | Trade secret | Confidential business info | A secret recipe |
-
-   - Copyright protects the **expression**, not the **idea** itself.
-   - Facts, short phrases and titles are not protected by copyright.
-
-   </details>
-
-### Off-topic / Misplaced (2)
-
-1. **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
-   a) Snooping  
-   b) Repudiation  
-   c) Masquerading  
-   d) Replaying
-
-   answer: a — Snooping  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a) Snooping.** The student gets hold of secret information (the exam paper) without permission. Unauthorised access to data is *snooping*, an attack on confidentiality.
-
-   This is a classic example from Forouzan's *Cryptography and Network Security*. Forouzan sorts attacks by the security goal they threaten:
-
-   - **Snooping** means unauthorised access to, or interception of, data. The exam paper is confidential, and the student read or took it without permission. Nothing was changed and nobody was impersonated, so the attack is snooping, a threat to **confidentiality**.
-
-   **Why the other options are wrong**
-
-   - b) Repudiation: a person falsely denies having sent or received a message. Nothing is being denied here.
-   - c) Masquerading: the attacker pretends to be someone else (spoofing). The student did not pose as anyone.
-   - d) Replaying: the attacker captures a message and sends it again later to gain something. No message is resent.
-
-   **Remember for the exam**
-
-   | Security goal attacked | Attacks (Forouzan) | Passive / Active |
-   |---|---|---|
-   | Confidentiality | Snooping, Traffic analysis | Passive |
-   | Integrity | Modification, Masquerading, Replaying, Repudiation | Active |
-   | Availability | Denial of Service | Active |
-
-   - Forouzan's companion cases: a student changes a $10 cheque into $100 → **modification**; a student sends hundreds of emails using a fake return address → **masquerading** plus **denial of service**.
-   - Passive attacks are hard to detect, so we *prevent* them (with encryption); active attacks are easier to detect.
-
-   </details>
-
-2. **Which one of the following is the reason for “Cyberchondria”?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
-   A) excessive typing  
-   B) watching for long hour  
-   C) excessive anxiety due to online search  
-   D) radiation
-
-   answer: C — excessive anxiety due to online search  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) excessive anxiety due to online search.** Cyberchondria is health anxiety that grows when a person keeps searching symptoms online and reads about serious diseases.
-
-   The word joins *cyber* (Internet) and *hypochondria* (constant fear of being ill). A person feels a small symptom, such as a headache, and searches it online. Search results often show rare but scary diseases next to common, harmless causes. The person starts to believe the worst, becomes more worried, and searches again — a loop that keeps increasing the anxiety. This is cyberchondria.
-
-   **Why the other options are wrong**
-
-   - A) excessive typing: long typing can cause repetitive strain injury (RSI) or carpal tunnel syndrome, not cyberchondria.
-   - B) watching for long hours: long screen time causes eye strain, called computer vision syndrome.
-   - D) radiation: not related; cyberchondria is a psychological problem caused by information, not a physical effect of radiation.
-
-   **Remember for the exam**
-
-   | Term | Meaning |
-   |---|---|
-   | Cyberchondria | Health anxiety from searching symptoms online |
-   | Nomophobia | Fear of being without a mobile phone |
-   | FOMO | Fear of missing out on what others are doing online |
-   | Computer Vision Syndrome | Eye strain from long screen use |
-   | Carpal tunnel syndrome / RSI | Wrist and hand pain from long typing or mouse use |
-   | Internet addiction disorder | Compulsive, excessive Internet use |
-
-   </details>
-
-## Web Security Vulnerabilities (8)
+## Web Security Vulnerabilities (9)
 
 1. **The most effective primary defense against SQL injection is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
    (a) Parameterized queries  
@@ -3986,7 +3826,54 @@
 
    </details>
 
-4. **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+4. **SQL ইনজেকশন Attack কি এবং এটি কিভাবে ক্ষতি করে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: SQL injection is an attack in which a hacker types SQL code into an input field so that the database runs the hacker's command. It can bypass login, steal or change data, or even delete whole tables.**
+
+   **What it is**
+
+   *SQL* (Structured Query Language) is the language used to talk to a database. Many websites build a query by gluing the user's input straight into an SQL string. If the input is not checked, an attacker can type SQL code instead of normal data, and that code becomes part of the query.
+
+   **How it works**
+
+   A login page might build this query:
+
+   ```sql
+   SELECT * FROM users WHERE username = 'INPUT1' AND password = 'INPUT2';
+   ```
+
+   If the attacker types `' OR '1'='1` as the password, the query becomes:
+
+   ```sql
+   SELECT * FROM users WHERE username = 'admin' AND password = '' OR '1'='1';
+   ```
+
+   Because `'1'='1'` is always true, the condition is true for every row, and the attacker gets in without knowing the password.
+
+   **The damage it can do**
+
+   - Bypass login and gain admin rights.
+   - Steal private data such as passwords, emails and bank details.
+   - Change or delete data (for example by adding `; DROP TABLE users;`).
+   - Overload or crash the database server.
+   - Hurt the organisation's reputation and customers' trust.
+
+   **Remember for the exam**
+
+   | Type | Idea |
+   |---|---|
+   | Error-based | Uses database error messages to learn the table structure |
+   | Union-based | Uses `UNION` to join results from other tables |
+   | Blind (Boolean / time-based) | No output is shown; the attacker guesses from page changes or delays like `SLEEP()` |
+
+   **Prevention:** prepared statements (parameterized queries), input validation, stored procedures, ORM frameworks, least-privilege database accounts, and generic error messages.
+
+   </details>
+
+5. **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    a) Show the database error to the users  
    b) Use input validation  
    c) Use the user input directly  
@@ -4022,7 +3909,7 @@
 
    </details>
 
-5. **A database can be hacked by-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 110 (ET: N/A)]*  
+6. **A database can be hacked by-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 110 (ET: N/A)]*  
    a) Exploiting weak passwords  
    b) SQL Injection  
    c) Delivering a Trojan  
@@ -4060,7 +3947,7 @@
 
    </details>
 
-6. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+7. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) nmap  
    B) metasploit  
    C) bit defender  
@@ -4100,7 +3987,7 @@
 
    </details>
 
-7. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 510]*  
+8. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 510]*  
    (a) Nmap  
    (b) Metasploit  
    (c) Bitdefender  
@@ -4146,7 +4033,7 @@
 
    </details>
 
-8. **Which tool could be used for detecting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+9. **Which tool could be used for detecting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) Nmap  
    B) Metasploit  
    C) Bitdefender  
@@ -4176,7 +4063,234 @@
 
    </details>
 
-## Email Security & Spam (2)
+## Cyber Ethics & Cyber Law (7)
+
+1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) Cyber Crimes  
+   (b) Computer Hardware Crimes  
+   (c) Software Errors  
+   (d) Network Maintenance
+
+   answer: a — Cyber Crimes  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Cyber Crimes.** Crimes committed using computers and the Internet are called *cyber crimes*.
+
+   **Cyber crime** is any illegal act in which a computer, a network or the Internet is the tool, the target, or both. The word "cyber" refers to computers and networks. Examples include hacking into a system, stealing bank or card details, phishing, spreading malware, online fraud, identity theft, cyberbullying and publishing illegal content.
+
+   **Why the other options are wrong**
+
+   - (b) Computer Hardware Crimes: not a standard term; stealing a laptop is ordinary theft, not a crime done over the Internet.
+   - (c) Software Errors: these are bugs, accidental mistakes in code, not crimes.
+   - (d) Network Maintenance: normal, legal work to keep a network running.
+
+   **Remember for the exam**
+
+   | Cyber crime | Meaning |
+   |---|---|
+   | Hacking | Breaking into a system without permission |
+   | Phishing | Fake email/website to steal passwords or card data |
+   | Identity theft | Using someone else's personal data to pose as them |
+   | Cyberstalking / cyberbullying | Harassing a person online |
+   | Software piracy | Copying or selling software illegally |
+   | Denial of Service | Flooding a service so real users cannot use it |
+
+   - In Bangladesh, cyber crimes are handled under the ICT Act 2006, the Digital Security Act 2018 and now the **Cyber Security Act 2023**.
+
+   </details>
+
+2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+   (a) Cyber law  
+   (b) Cyber safety  
+   (c) Cyber ethics  
+   (d) Cyber security
+
+   answer: c — Cyber ethics  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong (moral) behaviour when people use computers, the Internet and digital media.
+
+   *Ethics* means moral principles that guide how a person should act. **Cyber ethics** applies those principles to the online world. It asks questions such as: Is it fair to copy someone's work from a website? Should I share a friend's photo without asking? Is it right to use another person's Wi-Fi without permission? It covers privacy, respect for others, honesty, intellectual property and responsible sharing. Ethics is about what is *right*, even when no law forces you.
+
+   **Why the other options are wrong**
+
+   - (a) Cyber law: the *legal* rules for the digital world, made by government, with punishments. It is about what is legal, not about studying moral conduct.
+   - (b) Cyber safety: practical habits to keep yourself safe online, such as not sharing passwords.
+   - (d) Cyber security: the *technical* protection of systems and data with tools like firewalls and encryption.
+
+   **Remember for the exam**
+
+   | Term | Focus |
+   |---|---|
+   | Cyber ethics | Moral, right-or-wrong behaviour online |
+   | Cyber law | Legal rules and punishments for digital acts |
+   | Cyber safety | Personal safe-use habits |
+   | Cyber security | Technical protection of systems and data |
+
+   - Common cyber ethics issues: plagiarism, piracy, privacy, cyberbullying, hacking.
+   - The "Ten Commandments of Computer Ethics" were published by the Computer Ethics Institute (1992).
+
+   </details>
+
+3. **Which of the following describes investigating moral conduct concerning the digital space?[ ডিজিটাল জগতের নৈতিক আচরণ নিয়ে তদন্ত বা আলোচনা করাকে নিচের কোনটি বর্ণনা করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+   (a) Cyber law  
+   (b) Cyber safety  
+   (c) Cyber ethics  
+   (d) Cyber security
+
+   answer: c — Cyber ethics  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong behaviour (moral conduct) in the online, digital world.
+
+   *Ethics* means moral principles that tell us what is right or wrong. *Cyber ethics* applies these principles to computers and the internet. It asks questions such as: Is it right to download pirated software? Is it fair to post someone's photo without permission? Is it acceptable to read another person's e-mail? These are moral questions, so "investigating moral conduct in the digital space" is exactly cyber ethics.
+
+   Why the others are wrong:
+   - **(a) Cyber law:** the legal rules for the digital world, made by the state and enforced by courts and police (in Bangladesh, the ICT Act and the Cyber Security / Cyber Protection law). Law is about what is legal, not what is moral.
+   - **(b) Cyber safety:** safe and responsible personal use of the internet, e.g. strong passwords and not sharing personal data with strangers.
+   - **(d) Cyber security:** the technical protection of systems, networks and data from attacks, using firewalls, encryption, antivirus and so on.
+
+   **Remember for the exam**
+   - Common cyber-ethics issues: privacy, intellectual property and piracy, plagiarism, hacking, cyberbullying, digital divide.
+   - The "Ten Commandments of Computer Ethics" were written by the Computer Ethics Institute (1992).
+   - Cyber ethics is also called computer ethics or internet ethics.
+
+   </details>
+
+4. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+   **Ans:** White hat hacker.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: White hat hackers.** Hackers who look for bugs and vulnerabilities so that they can be fixed are called *white hat* or *ethical* hackers.
+
+   A **vulnerability** is a weakness in a system that an attacker could use. **White hat hackers** search for these weaknesses **with the owner's permission**. They then report what they found so the owner can patch it before criminals use it. Companies hire them for **penetration testing** (a planned, authorised attack to test defences). Many also earn money from **bug bounty** programs, where companies like Google and Microsoft pay people who report bugs responsibly.
+
+   ![Types of hackers: white hat, black hat, gray hat, script kiddies, hacktivists, state-sponsored hackers and cyber terrorists](images/computer-network-security-types-of-hackers.webp)
+   *Figure: Types of hackers. Source: GeeksforGeeks.*
+
+   **Remember for the exam**
+
+   | Type | Permission? | Intent |
+   |---|---|---|
+   | White hat (ethical hacker) | Yes | Find and fix weaknesses |
+   | Black hat (cracker) | No | Steal, damage, earn money |
+   | Grey hat | No | Usually no harm, may report or disclose the bug |
+   | Script kiddie | No | Uses ready-made tools, little skill |
+   | Hacktivist | No | Political or social cause |
+   | Blue hat | Yes (hired outsider) | Test software before launch |
+
+   - Popular certification for ethical hackers: **CEH** (Certified Ethical Hacker).
+
+   </details>
+
+5. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: White hat hackers (ethical hackers).** They find bugs and security holes with permission and report them so the owner can fix them.
+
+   The "hat" names come from old Western films, where the hero wore a white hat and the villain a black one. A **white hat hacker** uses hacking skills for good. They work with the system owner's permission, test the system the way a real attacker would (this is called **penetration testing**), and then hand over a report of every weakness found. Many earn rewards through **bug bounty programs**, in which companies pay for responsibly reported bugs.
+
+   A **black hat hacker** breaks in without permission to steal data or cause damage. A **grey hat hacker** sits in between: they may break in without permission but usually do not mean harm, and often report or publish the flaw afterwards.
+
+   **Remember for the exam**
+
+   | Type | Permission? | Intent |
+   |---|---|---|
+   | White hat (ethical hacker) | Yes | Find and fix weaknesses |
+   | Black hat (cracker) | No | Steal, damage, earn money |
+   | Grey hat | No | Usually no harm, may report or disclose the bug |
+   | Script kiddie | No | Uses ready-made tools, little skill |
+   | Hacktivist | No | Political or social cause |
+   | Blue hat | Yes (hired outsider) | Test software before launch |
+
+   - **Responsible disclosure**: tell the vendor privately first and give them time to fix the bug before making it public.
+   - Ethical hacking certification: **CEH** (Certified Ethical Hacker).
+
+   </details>
+
+6. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+   (a) 2016  
+   (b) 2018  
+   (c) 2012  
+   (d) 2008
+
+   answer: b — 2018  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2018.** Bangladesh passed its **Digital Security Act** in 2018 (enacted on 8 October 2018). Among the options, 2018 is the year of the country's main cyber security law.
+
+   The Digital Security Act, 2018 dealt with crimes done using digital devices, such as hacking, spreading harmful content and cyber terrorism. It took over many of the controversial provisions of **Section 57 of the ICT Act, 2006**. After strong criticism of how it was used against journalists and critics, it was repealed and replaced by the **Cyber Security Act, 2023**.
+
+   Note: a law with the exact name "Cyber Security Act" came in 2023, which is not among the options. The question clearly means the 2018 Digital Security Act.
+
+   **Why the other options are wrong**
+
+   - (a) 2016: no cyber security act was passed in Bangladesh that year.
+   - (c) 2012: not the year of this act.
+   - (d) 2008: not the year of this act; the earlier ICT law was passed in 2006 (amended 2009 and 2013).
+
+   **Remember for the exam**
+
+   | Law (Bangladesh) | Year |
+   |---|---|
+   | Information and Communication Technology (ICT) Act | 2006 (amended 2009, 2013) |
+   | Digital Security Act | 2018 |
+   | Cyber Security Act (replaced the DSA) | 2023 |
+   | Bangladesh Telecommunication Act | 2001 |
+
+   - The **Digital Security Agency** was created under the 2018 Act.
+   - The Pornography Control Act was passed in 2012.
+
+   </details>
+
+7. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+   (a) Intellectual property  
+   (b) Original work of authorship  
+   (c) Software  
+   (d) All
+
+   answer: d — All  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All.** Copyright law protects original works of authorship, which include software, and copyright itself is a form of intellectual property protection.
+
+   **Copyright** is a legal right that gives the creator of an original work the sole right to copy, publish, sell and adapt it for a fixed time. To be protected, a work must be **original** (made by the author, with a little creativity) and **fixed** in some form, such as written on paper or saved in a file.
+
+   - (b) **Original work of authorship** is the exact phrase copyright law uses for what it protects: books, music, films, photos, paintings and more.
+   - (c) **Software** is protected as a literary work, because source code is written text.
+   - (a) **Intellectual property (IP)** means creations of the mind. Copyright is one branch of IP, so copyrighted works are intellectual property.
+
+   Strictly, copyright protects only *some* IP (patents and trademarks cover other kinds), but in this question all three options describe things copyright protects, so "All" is the expected answer.
+
+   **Remember for the exam**
+
+   | IP type | Protects | Example |
+   |---|---|---|
+   | Copyright | Original creative expression | Book, song, software code |
+   | Patent | Inventions and processes | A new machine |
+   | Trademark | Brand names and logos | A company logo |
+   | Trade secret | Confidential business info | A secret recipe |
+
+   - Copyright protects the **expression**, not the **idea** itself.
+   - Facts, short phrases and titles are not protected by copyright.
+
+   </details>
+
+## Email Security & Spam (3)
 
 1. **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) Symmetric Encryption  
@@ -4249,5 +4363,41 @@
    | Hoax | False warning email (e.g. fake virus alert) |
 
    - Tools against spam: spam filters, blacklists, SPF / DKIM / DMARC (check that the sender is real).
+
+   </details>
+
+3. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+   (a) worm  
+   (b) virus  
+   (c) spam  
+   (d) dump
+
+   answer: c — spam  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) spam.** Spam is unwanted e-mail that is sent in bulk to a large number of people at the same time.
+
+   *Unsolicited* means the receiver never asked for it. Spam is usually advertising, but it is also used for scams and phishing (fake messages that try to steal passwords or bank details). Spammers send millions of copies cheaply, often through hijacked computers. E-mail services fight it with spam filters that move such mail to a "Spam" or "Junk" folder.
+
+   **Why the other options are wrong**
+
+   - (a) worm — a program that copies itself across a network on its own, without the user running it.
+   - (b) virus — malicious code that attaches to a file or program and spreads when that host is run.
+   - (d) dump — a copy of memory or data saved for debugging or backup (e.g. a "memory dump"); it is not a type of e-mail.
+
+   **Remember for the exam**
+
+   | Term | Meaning |
+   |---|---|
+   | Spam | unsolicited bulk e-mail |
+   | Phishing | fake e-mail/site that steals login or bank details |
+   | Spoofing | faking the sender's address or identity |
+   | Malware | general name for harmful software |
+   | Trojan horse | harmful program disguised as a useful one |
+   | Spyware | secretly watches and reports user activity |
+   | Adware | shows unwanted advertisements |
+   | Spim | spam sent through instant messaging |
 
    </details>

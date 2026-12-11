@@ -1,10 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 39 questions
+**Table of Contents** — 7 subtopics · 40 questions
 
-- [Thermodynamics & Heat Transfer (11)](#thermodynamics--heat-transfer-11)
-  - [Thermodynamics & Heat Transfer (9)](#thermodynamics--heat-transfer-9)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [Engineering Mechanics & Strength of Materials (10)](#engineering-mechanics--strength-of-materials-10)
+- [Engineering Mechanics & Strength of Materials (13)](#engineering-mechanics--strength-of-materials-13)
+- [Thermodynamics & Heat Transfer (9)](#thermodynamics--heat-transfer-9)
 - [Engineering Materials & Manufacturing (7)](#engineering-materials--manufacturing-7)
 - [Machining & Workshop Practice (6)](#machining--workshop-practice-6)
 - [Industrial & Production Engineering (3)](#industrial--production-engineering-3)
@@ -15,9 +13,531 @@
 
 ---
 
-## Thermodynamics & Heat Transfer (11)
+## Engineering Mechanics & Strength of Materials (13)
 
-### Thermodynamics & Heat Transfer (9)
+1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) IIND/60  
+   b) IIND/180  
+   c) 2IIND/60  
+   d) 2IIND/180
+
+   answer: a — IIND/60  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) πDN/60.** In one turn a pulley of diameter D pulls in a length of rope equal to its circumference, πD. At N rpm it makes N/60 turns every second.
+
+   **Why it is right**
+
+   The rope (or belt) is wound on the rim of the pulley, so it moves exactly as fast as a point on the rim. A point on the rim travels one *circumference* per revolution:
+
+   - Distance in one revolution = $\pi D$
+   - rpm means *revolutions per minute*, so revolutions per second = $N/60$
+   - Linear speed = distance per revolution × revolutions per second
+
+   $$v = \pi D \times \frac{N}{60} = \frac{\pi D N}{60}\ \text{(per second)}$$
+
+   Note: the options print π as "II", so "IIND/60" means πDN/60.
+
+   **Why the other options are wrong**
+
+   - (b) πDN/180 — dividing by 180 has no meaning; a minute has 60 seconds.
+   - (c) 2πDN/60 — $2\pi$ goes with the **radius** ($2\pi r$), not the diameter. Since $D = 2r$, $\pi D$ already equals $2\pi r$.
+   - (d) 2πDN/180 — wrong for both reasons above.
+
+   **Remember for the exam**
+
+   | Quantity | Formula |
+   |---|---|
+   | Circumference | $\pi D = 2\pi r$ |
+   | Angular speed | $\omega = \dfrac{2\pi N}{60}$ rad/s |
+   | Linear (peripheral) speed | $v = \omega r = \dfrac{\pi D N}{60}$ |
+   | Belt speed ratio | $N_1 D_1 = N_2 D_2$ (no slip) |
+
+   </details>
+
+2. **কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) মডুলাস অব ইলাস্টিসিটি  
+   b) মডুলাস অব টাফনেস  
+   c) মডুলাস অব রিজিডিটি  
+   d) উপরের কোনটিই নয়
+
+   answer: b — মডুলাস অব টাফনেস  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Modulus of toughness.** The whole area under the stress–strain curve, from zero load up to the breaking point, is the energy a unit volume of material absorbs before it breaks. This is called the modulus of toughness.
+
+   **Why it is right**
+
+   When you pull a bar, *stress* is the force per unit area and *strain* is the stretch per unit length. Stress × strain has the unit of energy per unit volume (J/m³). So the area under the stress–strain curve tells you how much energy the material stores or absorbs.
+
+   - Area up to the **elastic limit** → energy that comes back when the load is removed → *modulus of resilience*.
+   - Area up to **fracture (breaking load)** → total energy absorbed before breaking → *modulus of toughness*.
+
+   A tough material (for example mild steel) has a large area because it is both strong and able to stretch a lot.
+
+   **Why the other options are wrong**
+
+   - (a) Modulus of elasticity (Young's modulus) is the **slope** of the straight part of the curve, $E = \sigma/\varepsilon$, not an area.
+   - (c) Modulus of rigidity (shear modulus, G) is shear stress ÷ shear strain; it is not about a tension test area.
+   - (d) Wrong, because (b) is correct.
+
+   **Remember for the exam**
+
+   | Term | What it is on the curve |
+   |---|---|
+   | Young's modulus (E) | slope of the linear part |
+   | Modulus of resilience | area up to elastic limit, $\sigma^2/2E$ |
+   | Modulus of toughness | total area up to fracture |
+   | Ductility | large strain before fracture |
+   | Brittle material | small area, breaks with little stretch |
+
+   </details>
+
+3. **একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
+   a) \frac{1}{2}  
+   b) 1  
+   c) 2  
+   d) 3
+
+   answer: a — \frac{1}{2}  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1/2.** In a thin cylinder the longitudinal stress is $pd/4t$ and the circumferential (hoop) stress is $pd/2t$, so longitudinal : hoop = 1 : 2.
+
+   **Why it is right**
+
+   A *thin cylinder* is a pressure vessel whose wall thickness t is small compared with its diameter d (usually $t < d/20$). Internal pressure p tries to burst it in two ways:
+
+   - **Circumferential (hoop) stress** — tries to split the cylinder along its length:
+     $\sigma_h = \dfrac{pd}{2t}$
+   - **Longitudinal stress** — tries to pull the two end caps apart:
+     $\sigma_l = \dfrac{pd}{4t}$
+
+   $$\frac{\sigma_l}{\sigma_h} = \frac{pd/4t}{pd/2t} = \frac{1}{2}$$
+
+   So the hoop stress is twice the longitudinal stress. This is why a thin pipe or boiler usually bursts along its length (a longitudinal crack).
+
+   **Why the other options are wrong**
+
+   - (b) 1 — that is true for a thin **sphere**, where stress is the same in every direction.
+   - (c) 2 — that is hoop : longitudinal, the reverse ratio.
+   - (d) 3 — no thin-shell formula gives this.
+
+   **Remember for the exam**
+
+   | Vessel | Stress | Formula |
+   |---|---|---|
+   | Thin cylinder | hoop | $pd/2t$ |
+   | Thin cylinder | longitudinal | $pd/4t$ |
+   | Thin sphere | in any direction | $pd/4t$ |
+   | Thin cylinder | longitudinal joint is designed for | hoop stress (the larger one) |
+
+   </details>
+
+4. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) \text{mm}^4  
+   (খ) \text{mm}^3  
+   (গ) \text{mm}^2  
+   (ঘ) \text{mm}^5
+
+   answer: ক — \text{mm}^4  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) mm⁴.** Area moment of inertia is area multiplied by distance squared, so its unit is length to the fourth power (mm⁴ or m⁴).
+
+   In strength of materials, **moment of inertia** usually means the **second moment of area** ($I$). It tells how the area of a cross-section is spread around an axis, and so how strongly a beam resists bending. It is defined as:
+
+   $$I = \int y^2 \, dA$$
+
+   Each small area $dA$ (unit mm²) is multiplied by the square of its distance $y$ from the axis (unit mm²). So the unit is mm² × mm² = **mm⁴**. For example, a rectangle of width $b$ and depth $d$ has $I = bd^3/12$, which is clearly length⁴.
+
+   Note: the **mass** moment of inertia used in dynamics (rotation) is $I = \sum m r^2$, with unit **kg·m²**. In a mechanics/strength question that gives only length units, the area moment of inertia is meant.
+
+   Why the other options are wrong:
+
+   - **(খ) mm³** — unit of **section modulus** $Z = I/y$ (and of volume).
+   - **(গ) mm²** — unit of **area**.
+   - **(ঘ) mm⁵** — no common section property has this unit.
+
+   **Remember for the exam**
+
+   | Property | Formula | Unit |
+   |---|---|---|
+   | Area | A | mm² |
+   | First moment of area | A·ȳ | mm³ |
+   | Area moment of inertia | ∫y²dA | mm⁴ |
+   | Polar moment of inertia | J = Iₓ + I_y | mm⁴ |
+   | Section modulus | Z = I/y_max | mm³ |
+   | Radius of gyration | k = √(I/A) | mm |
+   | Mass moment of inertia | Σmr² | kg·m² |
+
+   - Rectangle: $I = bd^3/12$; solid circle: $I = \pi D^4/64$.
+
+   </details>
+
+5. **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) পয়সনের অনুপাত  
+   (খ) বাল্ক মডুলাস  
+   (গ) মডুলাস অফ রিজিডিটি  
+   (ঘ) মডুলাস অফ ইলাস্টিসিটি
+
+   answer: গ — মডুলাস অফ রিজিডিটি  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Modulus of rigidity.** Shear stress divided by shear strain, within the elastic limit, is the modulus of rigidity (also called shear modulus, symbol G or C).
+
+   When forces act **parallel** to a surface, they try to make one layer slide over another. The force per unit area is **shear stress** ($\tau$). The resulting change in the right angle of the element (in radians) is **shear strain** ($\gamma$). Within the elastic limit, Hooke's law says these are proportional:
+
+   $$\tau = G\,\gamma \quad\Rightarrow\quad G = \frac{\tau}{\gamma}$$
+
+   $G$ is the **modulus of rigidity**. It shows how stiff a material is against twisting and shearing. It is used in shaft (torsion) design: $\dfrac{T}{J} = \dfrac{G\theta}{L}$. For steel, $G \approx 80$ GPa.
+
+   Why the other options are wrong:
+
+   - **(ক) Poisson's ratio** — lateral strain ÷ longitudinal strain; it has no unit.
+   - **(খ) Bulk modulus (K)** — direct (volumetric) stress ÷ volumetric strain.
+   - **(ঘ) Modulus of elasticity (E)** — normal (tensile or compressive) stress ÷ normal strain (Young's modulus).
+
+   **Remember for the exam**
+
+   | Constant | Ratio | Symbol |
+   |---|---|---|
+   | Young's modulus | normal stress / normal strain | E |
+   | Modulus of rigidity | shear stress / shear strain | G or C |
+   | Bulk modulus | volumetric stress / volumetric strain | K |
+   | Poisson's ratio | lateral strain / longitudinal strain | μ or ν |
+
+   - Relations: $E = 2G(1+\mu)$, $E = 3K(1-2\mu)$, $E = \dfrac{9KG}{3K+G}$.
+   - Poisson's ratio for most metals is 0.25–0.33; its maximum possible value is 0.5.
+
+   </details>
+
+6. **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ৯টি  
+   (খ) ১২টি  
+   (গ) ১১টি  
+   (ঘ) ১৮টি
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No answer can be confirmed.** The question asks "how many degrees of freedom?" but does not say *of what* — the figure or system it refers to is missing from the paper. Without it, none of the options (9, 12, 11, 18) can be checked, so the answer is left blank.
+
+   **Degree of freedom (DOF)** is the number of independent values (coordinates) needed to fix the position of a body or a mechanism completely. The answer always depends on the system:
+
+   - A free particle in a plane: 2 (x, y). In space: 3 (x, y, z).
+   - A free rigid body in a plane: **3** (two translations + one rotation).
+   - A free rigid body in space: **6** (three translations along x, y, z + three rotations about them).
+   - Two separate free rigid bodies in space: 6 × 2 = 12, which shows how a number like 12 could come from a system the question did not describe.
+
+   For a **planar mechanism** the DOF (mobility) is found with **Kutzbach–Grübler's equation**:
+
+   $$F = 3(n - 1) - 2j - h$$
+
+   where $n$ = number of links (including the fixed frame), $j$ = number of lower pairs (simple joints such as revolute or sliding pairs) and $h$ = number of higher pairs (point or line contact, like a cam).
+
+   **Remember for the exam**
+
+   | Result of F | Meaning |
+   |---|---|
+   | F = 1 | Constrained mechanism (one input gives definite motion) — e.g. four-bar chain |
+   | F > 1 | Unconstrained mechanism (needs more inputs) — e.g. five-bar chain, F = 2 |
+   | F = 0 | Structure (no motion) — e.g. three links pinned as a triangle |
+   | F < 0 | Super-structure (statically indeterminate) |
+
+   - For a spatial mechanism: $F = 6(n-1) - 5j_1 - 4j_2 - 3j_3 - 2j_4 - j_5$.
+   - A spherical (ball) joint has 3 DOF; a revolute (hinge) joint and a prismatic (sliding) joint have 1 each.
+
+   </details>
+
+7. **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) সমতলীয় বল  
+   (খ) সমবিন্দু বল  
+   (গ) সমতলীয় সমবিন্দু বল  
+   (ঘ) লম্বিক বল
+
+   answer: গ — সমতলীয় সমবিন্দু বল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Coplanar concurrent forces.** Lami's theorem applies to **three** forces that lie in one plane (coplanar), meet at one point (concurrent) and keep that point in equilibrium.
+
+   **Coplanar** means all forces act in the same plane. **Concurrent** means their lines of action pass through one common point. If exactly three such forces hold a body at rest, **Lami's theorem** says each force is proportional to the **sine of the angle between the other two forces**:
+
+   $$\frac{F_1}{\sin\alpha} = \frac{F_2}{\sin\beta} = \frac{F_3}{\sin\gamma}$$
+
+   Here $\alpha$ is the angle between $F_2$ and $F_3$ (the angle opposite $F_1$), and so on. It comes from the triangle of forces and the sine rule.
+
+   ![Three forces F1, F2 and F3 acting at one point, with angle alpha between F2 and F3, beta between F3 and F1, and gamma between F1 and F2](images/mechanical-engineering-lamis-theorem-three-forces.png)
+   *Figure: Three coplanar concurrent forces in equilibrium for Lami's theorem. Source: GeeksforGeeks.*
+
+   A common use: finding the tensions in two strings that hold up a hanging weight.
+
+   Why the other options are wrong:
+
+   - **(ক) Coplanar forces** — not enough; coplanar forces that do not meet at one point (non-concurrent) can also cause rotation, so Lami's theorem does not apply.
+   - **(খ) Concurrent forces** — not enough; concurrent forces may lie in 3-D space, not in one plane.
+   - **(ঘ) Perpendicular forces** — the theorem is not limited to forces at right angles.
+
+   **Remember for the exam**
+
+   - Lami's theorem works only for **exactly three** coplanar concurrent forces **in equilibrium**.
+   - Conditions of equilibrium for coplanar concurrent forces: $\sum F_x = 0$, $\sum F_y = 0$.
+   - For coplanar non-concurrent forces add $\sum M = 0$.
+   - Triangle law of forces: three forces in equilibrium can be drawn as the sides of a closed triangle taken in order.
+   - Polygon law: more than three forces in equilibrium form a closed polygon.
+
+   </details>
+
+8. **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) \sqrt{\frac{A}{I}}  
+   (খ) \sqrt{\frac{I}{A}}  
+   (গ) \sqrt{AI}  
+   (ঘ) \sqrt{\frac{I}{AI}}
+
+   answer: খ — \sqrt{\frac{I}{A}}  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) √(I/A).** The radius of gyration is defined by $I = A\,k^2$, so $k = \sqrt{I/A}$.
+
+   The **radius of gyration** ($k$) is the distance from an axis at which the **whole area** of a section could be imagined to be concentrated without changing its moment of inertia. In other words, if you squeezed all of the area $A$ into a thin strip at distance $k$ from the axis, the moment of inertia would still be $I$:
+
+   $$I = A\,k^2 \quad\Rightarrow\quad k = \sqrt{\frac{I}{A}}$$
+
+   Its unit is length (mm), because mm⁴ ÷ mm² = mm², and the square root gives mm. It is very important in **column** design: Euler's buckling load depends on the **slenderness ratio** $L_e/k$. The smaller $k$, the easier the column buckles.
+
+   Check the units of the wrong options:
+
+   - **(ক) √(A/I)** — gives 1/mm, which is not a length.
+   - **(গ) √(AI)** — gives mm³, not a length.
+   - **(ঘ) √(I/AI)** — simplifies to √(1/A) = 1/mm, not a length.
+
+   **Remember for the exam**
+
+   | Section | I (about centroid) | k |
+   |---|---|---|
+   | Solid circle, dia D | πD⁴/64 | D/4 |
+   | Rectangle b × d (about horizontal axis) | bd³/12 | d/√12 ≈ 0.289d |
+   | Hollow circle D, d | π(D⁴ − d⁴)/64 | √(D² + d²)/4 |
+
+   - Slenderness ratio = effective length ÷ least radius of gyration ($L_e/k_{min}$).
+   - For a mass: $I = M k^2$ (mass moment of inertia).
+
+   </details>
+
+9. **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) \frac{\pi D^3}{64}  
+   (খ) \frac{\pi D^3}{32}  
+   (গ) \frac{\pi D^3}{16}  
+   (ঘ) \frac{\pi D^3}{64}
+
+   answer: খ — \frac{\pi D^3}{32}  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) πD³/32.** The section modulus of a solid circular section is $Z = I/y_{max} = \dfrac{\pi D^4/64}{D/2} = \dfrac{\pi D^3}{32}$.
+
+   **Section modulus** ($Z$) tells how strong a cross-section is in **bending**. It is the moment of inertia about the neutral axis divided by the distance from the neutral axis to the farthest fibre:
+
+   $$Z = \frac{I}{y_{max}}, \qquad M = \sigma\,Z$$
+
+   so for a given allowable stress $\sigma$, a bigger $Z$ means the beam or shaft can carry a bigger bending moment $M$.
+
+   For a solid circle of diameter $D$:
+
+   - Step 1: $I = \dfrac{\pi D^4}{64}$
+   - Step 2: farthest fibre is at the surface, $y_{max} = D/2$
+   - Step 3: $Z = \dfrac{\pi D^4}{64} \times \dfrac{2}{D} = \dfrac{\pi D^3}{32}$
+
+   Why the other options are wrong:
+
+   - **(ক)/(ঘ) πD³/64** — confuses Z with I (I has πD⁴/64); the divisor 64 is wrong for Z.
+   - **(গ) πD³/16** — this is the **polar section modulus** $Z_p = J/(D/2)$ used in **torsion**, from $T = \tau \dfrac{\pi D^3}{16}$.
+
+   **Remember for the exam**
+
+   | Section | Z (bending) |
+   |---|---|
+   | Solid circle | πD³/32 |
+   | Hollow circle | π(D⁴ − d⁴)/(32D) |
+   | Rectangle b × d | bd²/6 |
+   | Square side a | a³/6 |
+
+   - Polar moment of inertia of solid shaft $J = \pi D^4/32$; torque $T = \dfrac{\pi}{16}\tau D^3$.
+   - Bending moment $M = \dfrac{\pi}{32}\sigma D^3$.
+
+   </details>
+
+10. **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) স্ট্রেন্থ  
+   (খ) রিজিডিটি  
+   (গ) স্ট্রেন্থ ও রিজিডিটি  
+   (ঘ) ক, খ, গ এর কোনটি নয়
+
+   answer: গ — স্ট্রেন্থ ও রিজিডিটি  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Strength and rigidity.** A shaft is designed so that it does not fail under the load (strength) and does not twist or bend too much (rigidity).
+
+   A **shaft** is a rotating machine part that carries power from one place to another, for example from a motor to a pump. It is loaded by **torque** (twisting), and often also by **bending** from pulleys and gears.
+
+   - **Design for strength** — the shear stress (and bending stress) in the shaft must stay below the allowable value, so the shaft does not break. Torsion equation: $T = \dfrac{\pi}{16}\tau D^3$.
+   - **Design for rigidity (stiffness)** — even a strong shaft is useless if it twists too much, because gears go out of mesh and timing is lost. So the **angle of twist** is limited (a common limit is about 0.25° per metre length): $\dfrac{T}{J} = \dfrac{G\theta}{L}$. Lateral deflection is also limited so that bearings and gears work properly.
+
+   Both checks are done, and the **larger** diameter is chosen. For long shafts, rigidity often decides the size.
+
+   Why the other options are wrong:
+
+   - **(ক) Strength only** and **(খ) Rigidity only** — each is half of the design; a real shaft must satisfy both.
+   - **(ঘ) None** — wrong because (গ) is correct.
+
+   **Remember for the exam**
+
+   - Torsion equation: $\dfrac{T}{J} = \dfrac{\tau}{r} = \dfrac{G\theta}{L}$.
+   - Power transmitted: $P = \dfrac{2\pi N T}{60}$ (N in rpm, T in N·m, P in W).
+   - For the same weight, a **hollow shaft** is stronger and stiffer than a solid shaft.
+   - Combined bending and torsion: equivalent torque $T_e = \sqrt{M^2 + T^2}$, equivalent bending moment $M_e = \tfrac{1}{2}(M + \sqrt{M^2 + T^2})$.
+   - Common shaft material: mild steel / plain carbon steel.
+
+   </details>
+
+11. **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) সর্বোচ্চ  
+   (খ) সর্বনিম্ন  
+   (গ) সর্বোচ্চ ও সর্বনিম্নএর গড়  
+   (ঘ) শূন্য
+
+   answer: ঘ — শূন্য  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Zero.** Principal planes are, by definition, the planes on which shear stress is zero; only normal stress (the principal stress) acts on them.
+
+   At any point in a loaded body, the stress depends on the direction of the plane you look at. As you rotate the plane, the normal stress changes. There are always planes where the normal stress reaches its **maximum** and **minimum** values. These planes are called **principal planes**, and the normal stresses on them are the **principal stresses** ($\sigma_1$, $\sigma_2$). On these planes the **shear stress is exactly zero**.
+
+   In **Mohr's circle** (a graph of normal stress on the horizontal axis and shear stress on the vertical axis), the principal stresses are the points where the circle cuts the horizontal axis — where shear stress = 0.
+
+   ![Mohr's circles with the principal stresses sigma 1, sigma 2 and sigma 3 lying on the horizontal normal-stress axis where shear stress is zero](images/mechanical-engineering-mohr-circle-principal-stresses.svg)
+   *Figure: Mohr's circles — principal stresses lie on the σ-axis, where τ = 0. Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+
+   - **(ক) Maximum** — maximum shear stress acts on planes at **45°** to the principal planes, not on them.
+   - **(খ) Minimum** and **(গ) Average** — shear on a principal plane is not just small; it is exactly zero.
+
+   **Remember for the exam**
+
+   - Principal stresses: $\sigma_{1,2} = \dfrac{\sigma_x + \sigma_y}{2} \pm \sqrt{\left(\dfrac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$
+   - Position of principal planes: $\tan 2\theta_p = \dfrac{2\tau_{xy}}{\sigma_x - \sigma_y}$.
+   - The two principal planes are **90°** apart.
+   - Maximum shear stress $\tau_{max} = \dfrac{\sigma_1 - \sigma_2}{2}$ = radius of Mohr's circle; its plane is at 45° to the principal planes.
+   - On planes of maximum shear the normal stress is **not** zero; it equals $(\sigma_1 + \sigma_2)/2$.
+
+   </details>
+
+12. **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (ক) ত্বরণ  
+   (খ) বেগ  
+   (গ) মোমেন্টাম  
+   (ঘ) কোনটি নয়
+
+   answer: খ — বেগ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Velocity.** The rate of change of position (displacement) of a body with time is its velocity. (Strictly, the rate of change of *distance* is *speed*, but speed is not among the options, so the question means velocity.)
+
+   Two words are often confused:
+
+   - **Distance** is the total path length travelled. It is a **scalar** (only size).
+   - **Displacement** is the straight-line change in position, with direction. It is a **vector** (size + direction).
+
+   Their rates of change with time give:
+
+   $$\text{speed} = \frac{\text{distance}}{\text{time}}, \qquad \vec{v} = \frac{d\vec{s}}{dt} \ (\text{velocity})$$
+
+   Velocity has unit m/s. If a car moves 100 m north in 10 s, its velocity is 10 m/s north.
+
+   Why the other options are wrong:
+
+   - **(ক) Acceleration** — rate of change of **velocity**, $a = dv/dt$ (unit m/s²).
+   - **(গ) Momentum** — mass × velocity, $p = mv$ (unit kg·m/s); it is not a rate of change of distance.
+   - **(ঘ) None** — not chosen, because velocity is the standard textbook answer here.
+
+   **Remember for the exam**
+
+   | Quantity | Definition | Scalar/Vector | SI unit |
+   |---|---|---|---|
+   | Speed | distance / time | Scalar | m/s |
+   | Velocity | displacement / time | Vector | m/s |
+   | Acceleration | change in velocity / time | Vector | m/s² |
+   | Momentum | mass × velocity | Vector | kg·m/s |
+   | Force | rate of change of momentum | Vector | N |
+
+   - Equations of motion: $v = u + at$, $s = ut + \tfrac{1}{2}at^2$, $v^2 = u^2 + 2as$.
+   - Slope of a displacement–time graph = velocity; slope of a velocity–time graph = acceleration; area under a v–t graph = displacement.
+
+   </details>
+
+13. **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (ক) শূন্য  
+   (খ) সর্বোচ্চ  
+   (গ) সর্বনিম্ন  
+   (ঘ) সর্বনিম্ন অথবা সর্বোচ্চ
+
+   answer: ঘ — সর্বনিম্ন অথবা সর্বোচ্চ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Minimum or maximum.** Where the shear force is zero (or changes sign), the bending moment has a maximum or a minimum value.
+
+   **Shear force (SF)** at a section of a beam is the total vertical force on one side of the section. **Bending moment (BM)** is the total moment of those forces about the section. The two are related by:
+
+   $$\frac{dM}{dx} = V$$
+
+   This says the **slope** of the bending moment diagram equals the shear force. From calculus, a function has a maximum or minimum where its slope is zero. So where $V = 0$ (or where the shear force diagram crosses the zero line), $dM/dx = 0$ and the bending moment is a **local maximum or minimum**. This is how engineers find the section of **maximum bending moment** for beam design.
+
+   ![Simply supported beam with a point load P, its shear force diagram T changing sign at x = a, and its bending moment diagram Mf peaking at x = a](images/mechanical-engineering-simply-supported-beam-sfd-bmd.svg)
+   *Figure: Simply supported beam with a point load. The shear force (T) changes sign under the load, and the bending moment (Mf) is maximum there. Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+
+   - **(ক) Zero** — BM is zero at simple supports and free ends, not where SF is zero.
+   - **(খ) Maximum** alone and **(গ) Minimum** alone — each is only half the truth; the point can be either, so (ঘ) is the complete answer. (Many books say "maximum", because in common beams it is the maximum.)
+
+   **Remember for the exam**
+
+   - $\dfrac{dV}{dx} = -w$ (load intensity) and $\dfrac{dM}{dx} = V$.
+   - **Point of contraflexure**: where the BM changes sign (BM = 0) — found in overhanging beams.
+   - Simply supported beam, central point load W: max BM = $WL/4$.
+   - Simply supported beam, UDL w: max BM = $wL^2/8$ at mid-span.
+   - Cantilever, end point load W: max BM = $WL$ at the fixed end; with UDL: $wL^2/2$.
+   - Under a UDL, SFD is linear and BMD is parabolic; under point loads only, SFD is stepped and BMD is straight lines.
+
+   </details>
+
+## Thermodynamics & Heat Transfer (9)
 
 1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. \text{J/Kg}
@@ -373,477 +893,6 @@
 
    - Other adiabatic forms: $TV^{\gamma-1} = C$ and $T^\gamma P^{1-\gamma} = C$.
    - On a P–V graph, the adiabatic curve is **steeper** than the isothermal curve.
-
-   </details>
-
-### Off-topic / Misplaced (2)
-
-1. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
-   ক) আবুল ফজল  
-   খ) শেখর আহমদ  
-   গ) অর্থ অপুর্বর  
-   ঘ) সিরাজুল ইসলাম চৌধুরী
-
-   answer: ক — আবুল ফজল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Abul Fazal.** The famous line "একুশ মানে মাথা নত না করা" ("Ekushe means never bowing the head") is a saying of the writer Abul Fazal about the spirit of the 1952 Language Movement.
-
-   **Abul Fazal** (1903–1983) was a Bangladeshi essayist, novelist and educationist. He was one of the leaders of the *Buddhir Mukti Andolon* ("Freedom of Intellect" movement) of the Muslim Sahitya Samaj in Dhaka, and later served as Vice-Chancellor of Chittagong University and as an adviser (education) to the government. His line about Ekushe is quoted every year on 21 February, because it sums up the idea that the Language Movement taught Bengalis not to surrender to injustice.
-
-   Why the other options are wrong:
-
-   - **(খ)**, **(গ)** — these names are not linked with this line (the printed names appear garbled in the source).
-   - **(ঘ) Serajul Islam Choudhury** — a well-known essayist and professor, but this line is not his.
-
-   **Remember for the exam**
-
-   | Language Movement fact | Answer |
-   |---|---|
-   | "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি" — lyricist | Abdul Gaffar Choudhury |
-   | First tune of that song | Abdul Latif (present tune: Altaf Mahmud) |
-   | First poem on Ekushe, "কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি" | Mahbub Ul Alam Chowdhury |
-   | Play "কবর" on the Language Movement | Munier Choudhury |
-   | Novel "আরেক ফাল্গুন" | Zahir Raihan |
-   | UNESCO declared 21 February International Mother Language Day | 17 November 1999 |
-
-   </details>
-
-2. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) Google  
-   (b) Archie  
-   (c) Alta vista  
-   (d) WAIS
-
-   answer: b — Archie  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Archie.** Archie, released in 1990 by Alan Emtage at McGill University (Canada), is regarded as the first internet search engine.
-
-   A **search engine** is a program that collects and indexes information and lets users find it by typing keywords. Before the World Wide Web became popular, files were shared on **FTP** (File Transfer Protocol) servers. **Archie** (from the word *archive*, without the "v") regularly downloaded the file listings of public FTP sites and built a searchable index of **file names**. It did not index the text inside web pages, because the web was not in common use yet.
-
-   Why the other options are wrong:
-
-   - **(a) Google** — launched in 1998 by Larry Page and Sergey Brin; it came much later.
-   - **(c) AltaVista** — launched in 1995 by Digital Equipment Corporation; one of the first full-text **web** search engines, but not the first search engine.
-   - **(d) WAIS** (Wide Area Information Servers) — a 1991 text-searching system, after Archie.
-
-   **Remember for the exam**
-
-   | Year | Search tool | Point |
-   |---|---|---|
-   | 1990 | Archie | First internet search engine (FTP file names) |
-   | 1991 | Gopher / WAIS | Searched Gopher menus and documents |
-   | 1993 | W3Catalog, Aliweb | Early **web** search engines |
-   | 1994 | WebCrawler, Lycos, Yahoo! (directory) | WebCrawler first to index full page text |
-   | 1995 | AltaVista | Fast full-text web search |
-   | 1998 | Google | PageRank algorithm |
-   | 2009 | Bing | Microsoft |
-
-   - Veronica and Jughead were search tools for Gopher (names taken from the Archie comics).
-
-   </details>
-
-## Engineering Mechanics & Strength of Materials (10)
-
-1. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) \text{mm}^4  
-   (খ) \text{mm}^3  
-   (গ) \text{mm}^2  
-   (ঘ) \text{mm}^5
-
-   answer: ক — \text{mm}^4  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) mm⁴.** Area moment of inertia is area multiplied by distance squared, so its unit is length to the fourth power (mm⁴ or m⁴).
-
-   In strength of materials, **moment of inertia** usually means the **second moment of area** ($I$). It tells how the area of a cross-section is spread around an axis, and so how strongly a beam resists bending. It is defined as:
-
-   $$I = \int y^2 \, dA$$
-
-   Each small area $dA$ (unit mm²) is multiplied by the square of its distance $y$ from the axis (unit mm²). So the unit is mm² × mm² = **mm⁴**. For example, a rectangle of width $b$ and depth $d$ has $I = bd^3/12$, which is clearly length⁴.
-
-   Note: the **mass** moment of inertia used in dynamics (rotation) is $I = \sum m r^2$, with unit **kg·m²**. In a mechanics/strength question that gives only length units, the area moment of inertia is meant.
-
-   Why the other options are wrong:
-
-   - **(খ) mm³** — unit of **section modulus** $Z = I/y$ (and of volume).
-   - **(গ) mm²** — unit of **area**.
-   - **(ঘ) mm⁵** — no common section property has this unit.
-
-   **Remember for the exam**
-
-   | Property | Formula | Unit |
-   |---|---|---|
-   | Area | A | mm² |
-   | First moment of area | A·ȳ | mm³ |
-   | Area moment of inertia | ∫y²dA | mm⁴ |
-   | Polar moment of inertia | J = Iₓ + I_y | mm⁴ |
-   | Section modulus | Z = I/y_max | mm³ |
-   | Radius of gyration | k = √(I/A) | mm |
-   | Mass moment of inertia | Σmr² | kg·m² |
-
-   - Rectangle: $I = bd^3/12$; solid circle: $I = \pi D^4/64$.
-
-   </details>
-
-2. **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) পয়সনের অনুপাত  
-   (খ) বাল্ক মডুলাস  
-   (গ) মডুলাস অফ রিজিডিটি  
-   (ঘ) মডুলাস অফ ইলাস্টিসিটি
-
-   answer: গ — মডুলাস অফ রিজিডিটি  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Modulus of rigidity.** Shear stress divided by shear strain, within the elastic limit, is the modulus of rigidity (also called shear modulus, symbol G or C).
-
-   When forces act **parallel** to a surface, they try to make one layer slide over another. The force per unit area is **shear stress** ($\tau$). The resulting change in the right angle of the element (in radians) is **shear strain** ($\gamma$). Within the elastic limit, Hooke's law says these are proportional:
-
-   $$\tau = G\,\gamma \quad\Rightarrow\quad G = \frac{\tau}{\gamma}$$
-
-   $G$ is the **modulus of rigidity**. It shows how stiff a material is against twisting and shearing. It is used in shaft (torsion) design: $\dfrac{T}{J} = \dfrac{G\theta}{L}$. For steel, $G \approx 80$ GPa.
-
-   Why the other options are wrong:
-
-   - **(ক) Poisson's ratio** — lateral strain ÷ longitudinal strain; it has no unit.
-   - **(খ) Bulk modulus (K)** — direct (volumetric) stress ÷ volumetric strain.
-   - **(ঘ) Modulus of elasticity (E)** — normal (tensile or compressive) stress ÷ normal strain (Young's modulus).
-
-   **Remember for the exam**
-
-   | Constant | Ratio | Symbol |
-   |---|---|---|
-   | Young's modulus | normal stress / normal strain | E |
-   | Modulus of rigidity | shear stress / shear strain | G or C |
-   | Bulk modulus | volumetric stress / volumetric strain | K |
-   | Poisson's ratio | lateral strain / longitudinal strain | μ or ν |
-
-   - Relations: $E = 2G(1+\mu)$, $E = 3K(1-2\mu)$, $E = \dfrac{9KG}{3K+G}$.
-   - Poisson's ratio for most metals is 0.25–0.33; its maximum possible value is 0.5.
-
-   </details>
-
-3. **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ৯টি  
-   (খ) ১২টি  
-   (গ) ১১টি  
-   (ঘ) ১৮টি
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **No answer can be confirmed.** The question asks "how many degrees of freedom?" but does not say *of what* — the figure or system it refers to is missing from the paper. Without it, none of the options (9, 12, 11, 18) can be checked, so the answer is left blank.
-
-   **Degree of freedom (DOF)** is the number of independent values (coordinates) needed to fix the position of a body or a mechanism completely. The answer always depends on the system:
-
-   - A free particle in a plane: 2 (x, y). In space: 3 (x, y, z).
-   - A free rigid body in a plane: **3** (two translations + one rotation).
-   - A free rigid body in space: **6** (three translations along x, y, z + three rotations about them).
-   - Two separate free rigid bodies in space: 6 × 2 = 12, which shows how a number like 12 could come from a system the question did not describe.
-
-   For a **planar mechanism** the DOF (mobility) is found with **Kutzbach–Grübler's equation**:
-
-   $$F = 3(n - 1) - 2j - h$$
-
-   where $n$ = number of links (including the fixed frame), $j$ = number of lower pairs (simple joints such as revolute or sliding pairs) and $h$ = number of higher pairs (point or line contact, like a cam).
-
-   **Remember for the exam**
-
-   | Result of F | Meaning |
-   |---|---|
-   | F = 1 | Constrained mechanism (one input gives definite motion) — e.g. four-bar chain |
-   | F > 1 | Unconstrained mechanism (needs more inputs) — e.g. five-bar chain, F = 2 |
-   | F = 0 | Structure (no motion) — e.g. three links pinned as a triangle |
-   | F < 0 | Super-structure (statically indeterminate) |
-
-   - For a spatial mechanism: $F = 6(n-1) - 5j_1 - 4j_2 - 3j_3 - 2j_4 - j_5$.
-   - A spherical (ball) joint has 3 DOF; a revolute (hinge) joint and a prismatic (sliding) joint have 1 each.
-
-   </details>
-
-4. **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) সমতলীয় বল  
-   (খ) সমবিন্দু বল  
-   (গ) সমতলীয় সমবিন্দু বল  
-   (ঘ) লম্বিক বল
-
-   answer: গ — সমতলীয় সমবিন্দু বল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Coplanar concurrent forces.** Lami's theorem applies to **three** forces that lie in one plane (coplanar), meet at one point (concurrent) and keep that point in equilibrium.
-
-   **Coplanar** means all forces act in the same plane. **Concurrent** means their lines of action pass through one common point. If exactly three such forces hold a body at rest, **Lami's theorem** says each force is proportional to the **sine of the angle between the other two forces**:
-
-   $$\frac{F_1}{\sin\alpha} = \frac{F_2}{\sin\beta} = \frac{F_3}{\sin\gamma}$$
-
-   Here $\alpha$ is the angle between $F_2$ and $F_3$ (the angle opposite $F_1$), and so on. It comes from the triangle of forces and the sine rule.
-
-   ![Three forces F1, F2 and F3 acting at one point, with angle alpha between F2 and F3, beta between F3 and F1, and gamma between F1 and F2](images/mechanical-engineering-lamis-theorem-three-forces.png)
-   *Figure: Three coplanar concurrent forces in equilibrium for Lami's theorem. Source: GeeksforGeeks.*
-
-   A common use: finding the tensions in two strings that hold up a hanging weight.
-
-   Why the other options are wrong:
-
-   - **(ক) Coplanar forces** — not enough; coplanar forces that do not meet at one point (non-concurrent) can also cause rotation, so Lami's theorem does not apply.
-   - **(খ) Concurrent forces** — not enough; concurrent forces may lie in 3-D space, not in one plane.
-   - **(ঘ) Perpendicular forces** — the theorem is not limited to forces at right angles.
-
-   **Remember for the exam**
-
-   - Lami's theorem works only for **exactly three** coplanar concurrent forces **in equilibrium**.
-   - Conditions of equilibrium for coplanar concurrent forces: $\sum F_x = 0$, $\sum F_y = 0$.
-   - For coplanar non-concurrent forces add $\sum M = 0$.
-   - Triangle law of forces: three forces in equilibrium can be drawn as the sides of a closed triangle taken in order.
-   - Polygon law: more than three forces in equilibrium form a closed polygon.
-
-   </details>
-
-5. **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) \sqrt{\frac{A}{I}}  
-   (খ) \sqrt{\frac{I}{A}}  
-   (গ) \sqrt{AI}  
-   (ঘ) \sqrt{\frac{I}{AI}}
-
-   answer: খ — \sqrt{\frac{I}{A}}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) √(I/A).** The radius of gyration is defined by $I = A\,k^2$, so $k = \sqrt{I/A}$.
-
-   The **radius of gyration** ($k$) is the distance from an axis at which the **whole area** of a section could be imagined to be concentrated without changing its moment of inertia. In other words, if you squeezed all of the area $A$ into a thin strip at distance $k$ from the axis, the moment of inertia would still be $I$:
-
-   $$I = A\,k^2 \quad\Rightarrow\quad k = \sqrt{\frac{I}{A}}$$
-
-   Its unit is length (mm), because mm⁴ ÷ mm² = mm², and the square root gives mm. It is very important in **column** design: Euler's buckling load depends on the **slenderness ratio** $L_e/k$. The smaller $k$, the easier the column buckles.
-
-   Check the units of the wrong options:
-
-   - **(ক) √(A/I)** — gives 1/mm, which is not a length.
-   - **(গ) √(AI)** — gives mm³, not a length.
-   - **(ঘ) √(I/AI)** — simplifies to √(1/A) = 1/mm, not a length.
-
-   **Remember for the exam**
-
-   | Section | I (about centroid) | k |
-   |---|---|---|
-   | Solid circle, dia D | πD⁴/64 | D/4 |
-   | Rectangle b × d (about horizontal axis) | bd³/12 | d/√12 ≈ 0.289d |
-   | Hollow circle D, d | π(D⁴ − d⁴)/64 | √(D² + d²)/4 |
-
-   - Slenderness ratio = effective length ÷ least radius of gyration ($L_e/k_{min}$).
-   - For a mass: $I = M k^2$ (mass moment of inertia).
-
-   </details>
-
-6. **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) \frac{\pi D^3}{64}  
-   (খ) \frac{\pi D^3}{32}  
-   (গ) \frac{\pi D^3}{16}  
-   (ঘ) \frac{\pi D^3}{64}
-
-   answer: খ — \frac{\pi D^3}{32}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) πD³/32.** The section modulus of a solid circular section is $Z = I/y_{max} = \dfrac{\pi D^4/64}{D/2} = \dfrac{\pi D^3}{32}$.
-
-   **Section modulus** ($Z$) tells how strong a cross-section is in **bending**. It is the moment of inertia about the neutral axis divided by the distance from the neutral axis to the farthest fibre:
-
-   $$Z = \frac{I}{y_{max}}, \qquad M = \sigma\,Z$$
-
-   so for a given allowable stress $\sigma$, a bigger $Z$ means the beam or shaft can carry a bigger bending moment $M$.
-
-   For a solid circle of diameter $D$:
-
-   - Step 1: $I = \dfrac{\pi D^4}{64}$
-   - Step 2: farthest fibre is at the surface, $y_{max} = D/2$
-   - Step 3: $Z = \dfrac{\pi D^4}{64} \times \dfrac{2}{D} = \dfrac{\pi D^3}{32}$
-
-   Why the other options are wrong:
-
-   - **(ক)/(ঘ) πD³/64** — confuses Z with I (I has πD⁴/64); the divisor 64 is wrong for Z.
-   - **(গ) πD³/16** — this is the **polar section modulus** $Z_p = J/(D/2)$ used in **torsion**, from $T = \tau \dfrac{\pi D^3}{16}$.
-
-   **Remember for the exam**
-
-   | Section | Z (bending) |
-   |---|---|
-   | Solid circle | πD³/32 |
-   | Hollow circle | π(D⁴ − d⁴)/(32D) |
-   | Rectangle b × d | bd²/6 |
-   | Square side a | a³/6 |
-
-   - Polar moment of inertia of solid shaft $J = \pi D^4/32$; torque $T = \dfrac{\pi}{16}\tau D^3$.
-   - Bending moment $M = \dfrac{\pi}{32}\sigma D^3$.
-
-   </details>
-
-7. **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) স্ট্রেন্থ  
-   (খ) রিজিডিটি  
-   (গ) স্ট্রেন্থ ও রিজিডিটি  
-   (ঘ) ক, খ, গ এর কোনটি নয়
-
-   answer: গ — স্ট্রেন্থ ও রিজিডিটি  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Strength and rigidity.** A shaft is designed so that it does not fail under the load (strength) and does not twist or bend too much (rigidity).
-
-   A **shaft** is a rotating machine part that carries power from one place to another, for example from a motor to a pump. It is loaded by **torque** (twisting), and often also by **bending** from pulleys and gears.
-
-   - **Design for strength** — the shear stress (and bending stress) in the shaft must stay below the allowable value, so the shaft does not break. Torsion equation: $T = \dfrac{\pi}{16}\tau D^3$.
-   - **Design for rigidity (stiffness)** — even a strong shaft is useless if it twists too much, because gears go out of mesh and timing is lost. So the **angle of twist** is limited (a common limit is about 0.25° per metre length): $\dfrac{T}{J} = \dfrac{G\theta}{L}$. Lateral deflection is also limited so that bearings and gears work properly.
-
-   Both checks are done, and the **larger** diameter is chosen. For long shafts, rigidity often decides the size.
-
-   Why the other options are wrong:
-
-   - **(ক) Strength only** and **(খ) Rigidity only** — each is half of the design; a real shaft must satisfy both.
-   - **(ঘ) None** — wrong because (গ) is correct.
-
-   **Remember for the exam**
-
-   - Torsion equation: $\dfrac{T}{J} = \dfrac{\tau}{r} = \dfrac{G\theta}{L}$.
-   - Power transmitted: $P = \dfrac{2\pi N T}{60}$ (N in rpm, T in N·m, P in W).
-   - For the same weight, a **hollow shaft** is stronger and stiffer than a solid shaft.
-   - Combined bending and torsion: equivalent torque $T_e = \sqrt{M^2 + T^2}$, equivalent bending moment $M_e = \tfrac{1}{2}(M + \sqrt{M^2 + T^2})$.
-   - Common shaft material: mild steel / plain carbon steel.
-
-   </details>
-
-8. **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) সর্বোচ্চ  
-   (খ) সর্বনিম্ন  
-   (গ) সর্বোচ্চ ও সর্বনিম্নএর গড়  
-   (ঘ) শূন্য
-
-   answer: ঘ — শূন্য  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Zero.** Principal planes are, by definition, the planes on which shear stress is zero; only normal stress (the principal stress) acts on them.
-
-   At any point in a loaded body, the stress depends on the direction of the plane you look at. As you rotate the plane, the normal stress changes. There are always planes where the normal stress reaches its **maximum** and **minimum** values. These planes are called **principal planes**, and the normal stresses on them are the **principal stresses** ($\sigma_1$, $\sigma_2$). On these planes the **shear stress is exactly zero**.
-
-   In **Mohr's circle** (a graph of normal stress on the horizontal axis and shear stress on the vertical axis), the principal stresses are the points where the circle cuts the horizontal axis — where shear stress = 0.
-
-   ![Mohr's circles with the principal stresses sigma 1, sigma 2 and sigma 3 lying on the horizontal normal-stress axis where shear stress is zero](images/mechanical-engineering-mohr-circle-principal-stresses.svg)
-   *Figure: Mohr's circles — principal stresses lie on the σ-axis, where τ = 0. Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-
-   - **(ক) Maximum** — maximum shear stress acts on planes at **45°** to the principal planes, not on them.
-   - **(খ) Minimum** and **(গ) Average** — shear on a principal plane is not just small; it is exactly zero.
-
-   **Remember for the exam**
-
-   - Principal stresses: $\sigma_{1,2} = \dfrac{\sigma_x + \sigma_y}{2} \pm \sqrt{\left(\dfrac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$
-   - Position of principal planes: $\tan 2\theta_p = \dfrac{2\tau_{xy}}{\sigma_x - \sigma_y}$.
-   - The two principal planes are **90°** apart.
-   - Maximum shear stress $\tau_{max} = \dfrac{\sigma_1 - \sigma_2}{2}$ = radius of Mohr's circle; its plane is at 45° to the principal planes.
-   - On planes of maximum shear the normal stress is **not** zero; it equals $(\sigma_1 + \sigma_2)/2$.
-
-   </details>
-
-9. **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (ক) ত্বরণ  
-   (খ) বেগ  
-   (গ) মোমেন্টাম  
-   (ঘ) কোনটি নয়
-
-   answer: খ — বেগ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Velocity.** The rate of change of position (displacement) of a body with time is its velocity. (Strictly, the rate of change of *distance* is *speed*, but speed is not among the options, so the question means velocity.)
-
-   Two words are often confused:
-
-   - **Distance** is the total path length travelled. It is a **scalar** (only size).
-   - **Displacement** is the straight-line change in position, with direction. It is a **vector** (size + direction).
-
-   Their rates of change with time give:
-
-   $$\text{speed} = \frac{\text{distance}}{\text{time}}, \qquad \vec{v} = \frac{d\vec{s}}{dt} \ (\text{velocity})$$
-
-   Velocity has unit m/s. If a car moves 100 m north in 10 s, its velocity is 10 m/s north.
-
-   Why the other options are wrong:
-
-   - **(ক) Acceleration** — rate of change of **velocity**, $a = dv/dt$ (unit m/s²).
-   - **(গ) Momentum** — mass × velocity, $p = mv$ (unit kg·m/s); it is not a rate of change of distance.
-   - **(ঘ) None** — not chosen, because velocity is the standard textbook answer here.
-
-   **Remember for the exam**
-
-   | Quantity | Definition | Scalar/Vector | SI unit |
-   |---|---|---|---|
-   | Speed | distance / time | Scalar | m/s |
-   | Velocity | displacement / time | Vector | m/s |
-   | Acceleration | change in velocity / time | Vector | m/s² |
-   | Momentum | mass × velocity | Vector | kg·m/s |
-   | Force | rate of change of momentum | Vector | N |
-
-   - Equations of motion: $v = u + at$, $s = ut + \tfrac{1}{2}at^2$, $v^2 = u^2 + 2as$.
-   - Slope of a displacement–time graph = velocity; slope of a velocity–time graph = acceleration; area under a v–t graph = displacement.
-
-   </details>
-
-10. **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (ক) শূন্য  
-   (খ) সর্বোচ্চ  
-   (গ) সর্বনিম্ন  
-   (ঘ) সর্বনিম্ন অথবা সর্বোচ্চ
-
-   answer: ঘ — সর্বনিম্ন অথবা সর্বোচ্চ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Minimum or maximum.** Where the shear force is zero (or changes sign), the bending moment has a maximum or a minimum value.
-
-   **Shear force (SF)** at a section of a beam is the total vertical force on one side of the section. **Bending moment (BM)** is the total moment of those forces about the section. The two are related by:
-
-   $$\frac{dM}{dx} = V$$
-
-   This says the **slope** of the bending moment diagram equals the shear force. From calculus, a function has a maximum or minimum where its slope is zero. So where $V = 0$ (or where the shear force diagram crosses the zero line), $dM/dx = 0$ and the bending moment is a **local maximum or minimum**. This is how engineers find the section of **maximum bending moment** for beam design.
-
-   ![Simply supported beam with a point load P, its shear force diagram T changing sign at x = a, and its bending moment diagram Mf peaking at x = a](images/mechanical-engineering-simply-supported-beam-sfd-bmd.svg)
-   *Figure: Simply supported beam with a point load. The shear force (T) changes sign under the load, and the bending moment (Mf) is maximum there. Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-
-   - **(ক) Zero** — BM is zero at simple supports and free ends, not where SF is zero.
-   - **(খ) Maximum** alone and **(গ) Minimum** alone — each is only half the truth; the point can be either, so (ঘ) is the complete answer. (Many books say "maximum", because in common beams it is the maximum.)
-
-   **Remember for the exam**
-
-   - $\dfrac{dV}{dx} = -w$ (load intensity) and $\dfrac{dM}{dx} = V$.
-   - **Point of contraflexure**: where the BM changes sign (BM = 0) — found in overhanging beams.
-   - Simply supported beam, central point load W: max BM = $WL/4$.
-   - Simply supported beam, UDL w: max BM = $wL^2/8$ at mid-span.
-   - Cantilever, end point load W: max BM = $WL$ at the fixed end; with UDL: $wL^2/2$.
-   - Under a UDL, SFD is linear and BMD is parabolic; under point loads only, SFD is stepped and BMD is straight lines.
 
    </details>
 

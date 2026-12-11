@@ -1,26 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 185 questions
+**Table of Contents** — 10 subtopics · 196 questions
 
-- [Output Tracing (49)](#output-tracing-49)
-- [Control Statements & Loops (33)](#control-statements--loops-33)
+- [Output Tracing (60)](#output-tracing-60)
+- [Control Statements & Loops (34)](#control-statements--loops-34)
 - [Data Types & Variables (24)](#data-types--variables-24)
 - [Arrays & Functions (19)](#arrays--functions-19)
-  - [Arrays & Functions (18)](#arrays--functions-18)
-  - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Operators & Expressions (19)](#operators--expressions-19)
-- [Programming Concepts (16)](#programming-concepts-16)
+- [Programming Concepts (12)](#programming-concepts-12)
   - [Programming & OOP Concepts (11)](#programming--oop-concepts-11)
-  - [Off-topic / Misplaced Questions (4)](#off-topic--misplaced-questions-4)
 - [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
 - [Recursion (7)](#recursion-7)
-- [Storage Classes & Scope (4)](#storage-classes--scope-4)
+- [Storage Classes & Scope (7)](#storage-classes--scope-7)
 - [Flowcharts & Algorithms (2)](#flowcharts--algorithms-2)
 
 <!-- TOC END -->
 
 ---
 
-## Output Tracing (49)
+## Output Tracing (60)
 
 1. **What is the final value of x?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
    ```c
@@ -123,7 +120,95 @@
 
    </details>
 
-3. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
+3. **What is the value printed by the following program? (05) \#include <stdio.h>
+
+int f(int \*a, int n)\{
+
+    if (n <=** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 311]]*
+   0) return 0;
+
+    else if (\*a % 2 ==
+   0) return \*a + f(a+1, n-1);
+
+    else
+
+        return \*a - f(a+1, n-1);
+
+\}
+
+int main ()\{
+
+    int a[] = \{12, 7, 13, 4, 11, 6\};
+
+    printf("%d", f(a,
+   6) );
+
+    return 0;
+
+\}
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 15.** The function adds the current element when it is even and subtracts the rest of the result when it is odd. Working through the recursion gives 15. (The entry has no options, so the answer is the printed value.)
+
+   The program:
+
+   ```c
+   int f(int *a, int n) {
+       if (n <= 0) return 0;
+       else if (*a % 2 == 0) return *a + f(a+1, n-1);
+       else return *a - f(a+1, n-1);
+   }
+   int main() {
+       int a[] = {12, 7, 13, 4, 11, 6};
+       printf("%d", f(a, 6));
+       return 0;
+   }
+   ```
+
+   Here `*a` is the element the pointer `a` currently points to, and `a+1` moves to the next element. `n` counts how many elements are left. **Recursion** means the function calls itself on a smaller part of the array until the **base case** (`n <= 0`) returns 0.
+
+   Trace it from the last call back to the first:
+
+   - Step 1: `f(6, n=1)` → 6 is even → 6 + f(n=0) = 6 + 0 = **6**
+   - Step 2: `f(11, n=2)` → 11 is odd → 11 − 6 = **5**
+   - Step 3: `f(4, n=3)` → 4 is even → 4 + 5 = **9**
+   - Step 4: `f(13, n=4)` → 13 is odd → 13 − 9 = **4**
+   - Step 5: `f(7, n=5)` → 7 is odd → 7 − 4 = **3**
+   - Step 6: `f(12, n=6)` → 12 is even → 12 + 3 = **15**
+
+   So `printf` prints **15**.
+
+   **Remember for the exam**
+
+   - Always trace recursion **from the base case upward** (bottom-up); it avoids sign mistakes.
+   - `x % 2 == 0` tests even; `%` is the remainder operator.
+   - `*(a+1)` is the same as `a[1]`; pointer + 1 moves by one element, not one byte.
+   - A subtraction inside recursion flips the sign of everything after it, so never just add or subtract all elements directly.
+   - Every recursive function needs a base case, or it causes a stack overflow.
+
+   </details>
+
+4. **(a) Find the output of this program.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 230]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No answer can be given: the program is missing.** The entry asks to "find the output of this program", but the program code was not copied into the question, and there are no options.
+
+   This was part (a) of a written question in the source paper. To answer a "find the output" question, you would trace the code line by line, keeping a small table of every variable's value after each statement, and write down exactly what each `printf` (or `cout`) prints, including spaces and new lines.
+
+   **Remember for the exam**
+
+   - Trace loops one iteration at a time and note the loop variable after each pass.
+   - Watch for `i++` (use, then increase) versus `++i` (increase, then use).
+   - Integer division in C drops the fraction: `7 / 2` is `3`.
+   - `printf("%d", 'A')` prints `65`, the ASCII code.
+
+   </details>
+
+5. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
    ```cpp
    int main() {
    int x=3, y=2;
@@ -169,7 +254,7 @@
 
    </details>
 
-4. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
+6. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
    ```cpp
    int fun(int *p) {
    *p = *p + 10;
@@ -221,7 +306,7 @@
 
    </details>
 
-5. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*
+7. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*
    ```c
    int main() {
    int x=20, y=10, z=5;
@@ -267,7 +352,7 @@
 
    </details>
 
-6. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907]*
+8. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907]*
    ```c
    int main() {
    int i= 11, j = 3;
@@ -318,7 +403,7 @@
 
    </details>
 
-7. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
+9. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
    ```c
    int main() {
    int x = 107;
@@ -366,7 +451,7 @@
 
    </details>
 
-8. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
+10. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
    ```c
    int main() {
    double k=0;
@@ -417,7 +502,7 @@
 
    </details>
 
-9. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
+11. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
    ```c
    int main() {
    int i,j, count;
@@ -473,7 +558,7 @@
 
    </details>
 
-10. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
+12. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
    ```c
    int main() {
    int data [2][3][2]={0,1,2,3,4,5,6,7,8,9,10,11};
@@ -525,7 +610,338 @@
 
    </details>
 
-11. **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
+13. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int x = 20, y = 10, z = 5;
+
+printf("%d", x > y > z);
+
+return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*
+   (a) 1
+   (b) 0
+   (c) 10
+   (d) 20
+
+   answer: b — 0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0.** In C, `>` is evaluated left to right, so `x > y > z` means `(x > y) > z` = `(20 > 10) > 5` = `1 > 5` = 0.
+
+   In C, a relational operator such as `>` returns an `int`: **1** if the comparison is true and **0** if it is false. C does **not** read `x > y > z` as the maths statement "x is greater than y and y is greater than z". Relational operators have *left-to-right associativity*, so the left pair is done first and its 0/1 result is then compared with the next value.
+
+   Step 1: `x > y` → `20 > 10` → true → **1**.
+   Step 2: `1 > z` → `1 > 5` → false → **0**.
+   Step 3: `printf("%d", 0)` prints **0**.
+
+   ```c
+   int x = 20, y = 10, z = 5;
+   printf("%d", x > y > z);   /* (20 > 10) > 5  ->  1 > 5  ->  0 */
+   ```
+
+   Why the others are wrong:
+   - **(a) 1:** what you would get if C checked "x > y AND y > z" mathematically, but C does not do that.
+   - **(c) 10** and **(d) 20:** a relational expression can only give 0 or 1, never a value of a variable.
+
+   **Remember for the exam**
+   - To test a range in C write `x > y && y > z`.
+   - Relational (`< <= > >=`) bind tighter than equality (`== !=`); both are left-to-right.
+   - Similar trick: `10 > 5 > 2` → `1 > 2` → 0; `1 < 2 < 3` → `1 < 3` → 1; `3 > 2 > 1` → `1 > 1` → 0.
+   - GCC warns about such chained comparisons with `-Wparentheses`.
+
+   </details>
+
+14. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+
+    int k = 0;
+
+    for(k =** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509-510]]*
+   0. 0; k <
+   3. 0; k++)
+
+        printf("multi");
+
+    return 0;
+
+\}
+   (a) run time error
+   (b) multi is printed infinitely
+   (c) multi is printed twice
+   (d) multi is printed thrice
+
+   answer: d — multi is printed thrice  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) multi is printed thrice.** `k` is an `int`, so `k = 0.0` stores 0, and the test `k < 3.0` is true for k = 0, 1 and 2, then false at 3.
+
+   The question's code, cleaned up, is:
+
+   ```c
+   int main() {
+       int k = 0;
+       for (k = 0.0; k < 3.0; k++)
+           printf("multi");
+       return 0;
+   }
+   ```
+
+   Using floating-point constants with an `int` variable is legal C. Two automatic conversions happen:
+   - `k = 0.0` → the `double` 0.0 is converted to the `int` 0.
+   - `k < 3.0` → `k` is converted to `double` for the comparison, so it compares 0.0 < 3.0, 1.0 < 3.0, and so on.
+
+   Trace:
+   - k = 0 → 0 < 3.0 true → prints "multi"
+   - k = 1 → 1 < 3.0 true → prints "multi"
+   - k = 2 → 2 < 3.0 true → prints "multi"
+   - k = 3 → 3 < 3.0 false → loop ends
+
+   Output: `multimultimulti`, i.e. three times.
+
+   Why the others are wrong:
+   - **(a) run time error:** mixing int and double is allowed and only causes implicit conversion; nothing fails at run time.
+   - **(b) infinitely:** `k++` increases k each time, so it reaches 3 and the loop stops.
+   - **(c) twice:** the loop body runs for k = 0, 1 and 2, which is three times.
+
+   **Remember for the exam**
+   - Assigning a `double` to an `int` *truncates* (drops the fraction): `int a = 3.9;` gives 3.
+   - In mixed expressions the smaller type is promoted: int → float → double.
+   - A loop `for (i = a; i < b; i++)` runs `b - a` times.
+   - Danger case: a `float` loop counter like `for (float f = 0; f != 1.0; f += 0.1)` may never stop because 0.1 is not exact in binary.
+
+   </details>
+
+15. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int i, j, count;
+
+count = 0;
+
+for(i = 0; i < 5; i++) \{
+
+    for(j = 0; j < i; j++)
+
+        count++;
+
+\}
+
+printf("%d", count);
+
+return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*
+   (a) 1
+   (b) 5
+   (c) 10
+   (d) 25
+
+   answer: c — 10  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 10.** The inner loop runs i times for each value of i, so `count` = 0 + 1 + 2 + 3 + 4 = 10.
+
+   ```c
+   int i, j, count;
+   count = 0;
+   for (i = 0; i < 5; i++) {
+       for (j = 0; j < i; j++)
+           count++;
+   }
+   printf("%d", count);
+   ```
+
+   The outer loop takes i = 0, 1, 2, 3, 4. For each i, the inner loop starts at j = 0 and runs while `j < i`, which is exactly i times.
+
+   | i | inner loop runs | count after |
+   |---|---|---|
+   | 0 | 0 times | 0 |
+   | 1 | 1 time | 1 |
+   | 2 | 2 times | 3 |
+   | 3 | 3 times | 6 |
+   | 4 | 4 times | 10 |
+
+   Output: **10**.
+
+   Why the others are wrong:
+   - **(a) 1:** counts only the i = 1 pass.
+   - **(b) 5:** the number of outer-loop passes, not inner increments.
+   - **(d) 25:** would be right if the inner loop were `j < 5` (5 × 5), but it is `j < i`.
+
+   **Remember for the exam**
+   - `for (i = 0; i < n; i++) for (j = 0; j < i; j++)` runs $0 + 1 + \dots + (n-1) = n(n-1)/2$ times. For n = 5: 5 × 4 / 2 = 10.
+   - If the inner test is `j <= i`, it runs $n(n+1)/2$ times (15 for n = 5).
+   - If the inner test is `j < n`, it runs $n^2$ times (25 for n = 5).
+   - Such nested loops are O(n²) in time complexity.
+
+   </details>
+
+16. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+
+    int x = 107;
+
+    char y = 'Q';
+
+    printf("%d %d", x, y);
+
+    return 0;
+
+\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+   (a) 107, Q
+   (b) k, 81
+   (c) k, Q
+   (d) Q, k
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options.** The code prints `107 81`. Both values are printed with `%d`, so the `char` `'Q'` is shown as its ASCII code, 81.
+
+   A `char` in C is really a small integer. It stores the *ASCII code* of the character (ASCII is the table that gives every character a number). `'Q'` is stored as 81. The format specifier in `printf` decides how a value is shown:
+
+   - `%d` prints the value as a decimal integer.
+   - `%c` prints the value as a character.
+
+   When a `char` is passed to `printf`, it is promoted to `int`. So `printf("%d %d", x, y)` prints `107` and then `81`, with one space between them (no comma).
+
+   ```c
+   int x = 107;      /* 107 is also the ASCII code of 'k' */
+   char y = 'Q';     /* stored as 81 */
+   printf("%d %d", x, y);   /* output: 107 81 */
+   ```
+
+   **Why the printed options fail**
+
+   - (a) `107, Q` — `Q` would need `%c`; with `%d` it prints 81. There is also no comma in the format string.
+   - (b) `k, 81` — this is what `printf("%c %d", x, y)` would print (107 as a character is `k`). The question was probably copied with the wrong format, so (b) is the most likely intended key, but it does not match the code as printed.
+   - (c) `k, Q` — needs `%c %c`.
+   - (d) `Q, k` — the order is wrong as well.
+
+   **Remember for the exam**
+
+   | Character | ASCII | Character | ASCII |
+   |---|---|---|---|
+   | `'0'` | 48 | `'a'` | 97 |
+   | `'A'` | 65 | `'k'` | 107 |
+   | `'Q'` | 81 | `'z'` | 122 |
+   | `'Z'` | 90 | space | 32 |
+
+   - Lowercase = uppercase + 32 (`'a' - 'A' == 32`).
+   - `%d` on a char gives its code; `%c` on an int gives the character with that code.
+
+   </details>
+
+17. **What will be the output of the following C code?[ নিচের ৩ডি অ্যারে কোডটির আউটপুট কী হবে? ] int data[2][3][2] = \{0,1,2,3,4,5,6,7,8,9,10,11\};
+
+int i=0, j=2, k=1;
+
+printf("%d\\n", data[i][j][k]);
+
+return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+   (a) 0
+   (b) 5
+   (c) 6
+   (d) 11
+
+   answer: b — 5  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** `data[0][2][1]` is element number 5 in memory, and the initialiser stores the value 5 there.
+
+   C stores a multi-dimensional array in **row-major order**. That means the last index changes fastest, and all elements sit one after another in one flat block of memory. For `int data[2][3][2]`:
+
+   - one "row" (last dimension) has 2 elements,
+   - one "plane" (`data[i]`) has 3 × 2 = 6 elements,
+   - the whole array has 2 × 6 = 12 elements.
+
+   The flat position of `data[i][j][k]` is:
+
+   $$\text{index} = i \times (3 \times 2) + j \times 2 + k$$
+
+   Step 1: `i = 0` gives 0 × 6 = 0.
+   Step 2: `j = 2` gives 2 × 2 = 4.
+   Step 3: `k = 1` adds 1.
+   Step 4: index = 0 + 4 + 1 = 5.
+
+   The list `{0,1,2,...,11}` fills the 12 slots in order, so slot 5 holds the value **5**, and `printf` prints `5`.
+
+   | j \ k | k = 0 | k = 1 |
+   |---|---|---|
+   | `data[0][0]` | 0 | 1 |
+   | `data[0][1]` | 2 | 3 |
+   | `data[0][2]` | 4 | **5** |
+
+   **Why the other options are wrong**
+
+   - (a) 0 — that is `data[0][0][0]`.
+   - (c) 6 — that is `data[1][0][0]`, the first element of the second plane.
+   - (d) 11 — that is the last element, `data[1][2][1]`.
+
+   **Remember for the exam**
+
+   - 2-D `a[R][C]`: index of `a[i][j]` = `i*C + j`.
+   - 3-D `a[X][Y][Z]`: index of `a[i][j][k]` = `i*Y*Z + j*Z + k`.
+   - Byte address = base address + index × `sizeof(element)`.
+   - C and C++ use row-major order; Fortran and MATLAB use column-major order.
+   - Only the first dimension may be left empty in a declaration with an initialiser, e.g. `int a[][3][2] = {...};`.
+
+   </details>
+
+18. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
+
+    int i = 11, j = 3;
+
+    printf("%d\\n", i | j);
+
+    return 0;
+
+\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+   (a) 0
+   (b) 5
+   (c) 6
+   (d) 11
+
+   answer: d — 11  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 11.** `11 | 3` is a bitwise OR: `1011 | 0011 = 1011`, which is 11 in decimal.
+
+   The `|` operator is the **bitwise OR**. It compares the two numbers bit by bit. A result bit is 1 if *either* input bit is 1; it is 0 only when both bits are 0.
+
+   ```
+     11 = 1 0 1 1
+      3 = 0 0 1 1
+     ------------- OR
+          1 0 1 1  = 8 + 2 + 1 = 11
+   ```
+
+   Every 1-bit of 3 (the two lowest bits) is already 1 in 11, so OR adds nothing new and the answer stays 11.
+
+   **Why the other options are wrong**
+
+   - (a) 0 — OR gives 0 only when both numbers are 0.
+   - (b) 5 — not produced by any common operator here.
+   - (c) 6 — that is `11 + 3 - 8`; no bitwise operator gives it. (For reference, `11 & 3 = 3` and `11 ^ 3 = 8`.)
+
+   **Remember for the exam**
+
+   | Operator | Name | Rule per bit | `11 op 3` |
+   |---|---|---|---|
+   | `&` | AND | 1 only if both are 1 | 3 |
+   | `\|` | OR | 1 if any is 1 | 11 |
+   | `^` | XOR | 1 if bits differ | 8 |
+   | `~` | NOT | flips every bit | `~11 = -12` |
+   | `<<` | left shift | `x << n` = x × 2ⁿ | `11 << 1 = 22` |
+   | `>>` | right shift | `x >> n` = x ÷ 2ⁿ | `11 >> 1 = 5` |
+
+   - Do not mix up `|` (bitwise OR, gives a number) with `||` (logical OR, gives 0 or 1). `11 || 3` would print 1.
+
+   </details>
+
+19. **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
    ```c
    #include <stdio.h>
    int main() {
@@ -579,7 +995,7 @@
 
    </details>
 
-12. **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
+20. **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
    ```c
    #include <stdio.h>
    int main() {
@@ -623,7 +1039,7 @@
 
    </details>
 
-13. **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
+21. **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
    ```c
    #include<stdio.h>
    int main() {
@@ -670,7 +1086,180 @@
 
    </details>
 
-14. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+22. **What will be the output of this C program? [ নিচের C প্রোগ্রামটির আউটপুট কী হবে? ] \#include <stdio.h>
+
+int main() \{
+
+    float p=10.5;
+
+    int a = 5\*p+5.0;
+
+    printf("%d\\n",** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*
+   a) ;
+
+    return 0;
+
+\}
+   (a) 
+   57. 500000
+   (b) 57
+   (c) 
+   57. 000000
+   (d) The program has errors and will not run.
+
+   answer: b — 57  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 57.** `5*p + 5.0` is 57.5, and storing a floating value into an `int` drops the fractional part, so `a` becomes 57.
+
+   Step 1: `p` is a `float` holding 10.5.
+   Step 2: `5 * p` — the `int` 5 is converted to floating point, so 5 × 10.5 = 52.5.
+   Step 3: `52.5 + 5.0` — `5.0` is a `double`, so the sum is the double 57.5.
+   Step 4: `int a = 57.5;` — converting a floating value to an integer type **truncates** toward zero (it cuts off the fraction, it does not round). So `a = 57`.
+   Step 5: `printf("%d\n", a);` prints `57`.
+
+   ```c
+   float p = 10.5;
+   int a = 5*p + 5.0;   /* 57.5 -> 57 */
+   printf("%d\n", a);   /* 57 */
+   ```
+
+   **Why the other options are wrong**
+
+   - (a) 57.500000 — that is what `%f` on the floating expression would show; `a` is an `int`.
+   - (c) 57.000000 — `%d` prints an integer, so no decimal places appear.
+   - (d) program has errors — the implicit conversion from double to int is legal in C (some compilers may only warn).
+
+   **Remember for the exam**
+
+   - In mixed arithmetic, the smaller type is promoted: `int` → `float` → `double`.
+   - A floating constant like `5.0` is a `double`; `5.0f` is a `float`.
+   - Floating → integer conversion truncates: `(int)7.9 = 7`, `(int)-7.9 = -7`.
+   - `%d` for int, `%f` for float/double (6 decimal places by default), `%c` for char, `%lf` for double in `scanf`.
+
+   </details>
+
+23. **What is the output of this program? [ নিচের প্রোগ্রামের আউটপুট কী হবে? ] \#include <stdio.h>
+
+int main() \{
+
+    static int i = 5;
+
+    if (--i)
+
+        printf("%d ",** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*
+   i) ;
+
+        main();
+
+\}
+   (A) 4 3 2 1
+   (B) 1 2 3 4
+   (C) 4 4 4 4
+   (D) 0 0 0 0
+
+   answer: A — 4 3 2 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (A) 4 3 2 1.** `i` is `static`, so the same copy is shared by every recursive call of `main()`. Each call decreases it by 1 and prints it, until `--i` becomes 0 and the recursion stops.
+
+   This is the standard version of the question, with braces around the `if` body (the braces seem to have been lost when the paper was copied):
+
+   ```c
+   #include <stdio.h>
+   int main() {
+       static int i = 5;
+       if (--i) {
+           printf("%d ", i);
+           main();
+       }
+       return 0;
+   }
+   ```
+
+   A **static local variable** is created and initialised only once, when the program starts. It keeps its value between function calls. So the line `static int i = 5;` does **not** reset `i` on each call.
+
+   Step 1: call 1 — `--i` makes i = 4 (true), prints `4`, calls `main()`.
+   Step 2: call 2 — i = 3, prints `3`, calls `main()`.
+   Step 3: call 3 — i = 2, prints `2`.
+   Step 4: call 4 — i = 1, prints `1`.
+   Step 5: call 5 — `--i` makes i = 0 (false), so nothing is printed and the calls return one by one.
+
+   Output: `4 3 2 1`.
+
+   Note: without braces, `main();` would run on every call even after `i` reaches 0, so it would continue printing -1, -2, … until the stack overflows. That is not among the options, so the intended code is the one with braces.
+
+   **Why the other options are wrong**
+
+   - (B) 1 2 3 4 — the print happens *before* the recursive call, so values come out in decreasing order.
+   - (C) 4 4 4 4 — would happen only if `i` were a normal (auto) local, reset to 5 on every call — and then it would never stop.
+   - (D) 0 0 0 0 — this is the output when `printf` is placed *after* the recursive `main()` call.
+
+   **Remember for the exam**
+
+   - `static` local: initialised once, lives for the whole program, default value 0.
+   - `auto` local: new copy on each call, garbage if not initialised.
+   - Calling `main()` recursively is legal in C (not in C++).
+
+   </details>
+
+24. **Output: [ আউটপুট কী হবে ] \#include <stdio.h>
+
+int main() \{
+
+    int y = 0;
+
+    int x = (y !=** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*
+   0) ;
+
+    printf("%d",
+   x) ;
+
+    return 0;
+
+\}
+   (A) 0
+   (B) 1
+   (C) A bog negative Number
+   (D) Compiler Error
+
+   answer: A — 0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (A) 0.** `y` is 0, so the condition `y != 0` is false. In C a false comparison gives the integer 0, so `x = 0` and `printf` prints `0`.
+
+   In C, a **relational operator** (`==`, `!=`, `<`, `>`, `<=`, `>=`) does not produce a separate Boolean type. It produces an `int`: **1 for true and 0 for false**. So it can be stored directly in an `int` variable.
+
+   ```c
+   int y = 0;
+   int x = (y != 0);   /* 0 != 0 is false -> 0 */
+   printf("%d", x);    /* prints 0 */
+   ```
+
+   If `y` had been any non-zero value, `x` would be exactly 1 (not the value of `y`).
+
+   **Why the other options are wrong**
+
+   - (B) 1 — that would be the result if `y` were non-zero (or if the operator were `==`).
+   - (C) a big negative number — relational operators only give 0 or 1.
+   - (D) compiler error — the code is valid C; storing a comparison result in an `int` is allowed.
+
+   **Remember for the exam**
+
+   - Relational and logical operators (`&&`, `||`, `!`) always give 0 or 1.
+   - Any non-zero value counts as true in a condition; only 0 is false.
+   - `!5` is 0, `!0` is 1, `!!7` is 1.
+   - `x = (y = 0)` is assignment (gives 0), not comparison — a classic trap.
+
+   </details>
+
+25. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int x=20, y=10, z=5;
@@ -714,7 +1303,7 @@
 
    </details>
 
-15. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+26. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        double k=0;
@@ -763,7 +1352,7 @@
 
    </details>
 
-16. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+27. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int i,j, count;
@@ -821,7 +1410,7 @@
 
    </details>
 
-17. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
+28. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
    ```c
    void main() {
    int i=i++, j=j++, k=k++;
@@ -859,7 +1448,7 @@
 
    </details>
 
-18. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
+29. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
    ```c
    void main() {
    struct xx {
@@ -912,7 +1501,7 @@
 
    </details>
 
-19. **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
+30. **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
    ```c
    #include <stdio.h>
    int main() {
@@ -960,7 +1549,7 @@
 
    </details>
 
-20. **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+31. **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    (a) 9  
    (b) 10  
    (c) 8  
@@ -992,7 +1581,7 @@
 
    </details>
 
-21. **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*
+32. **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*
    ```c
    x=0;
    while (x<100)
@@ -1038,7 +1627,7 @@
 
    </details>
 
-22. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
+33. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
    ```c
    int i = 4; printf("%d %d", +1,i++); printf("%d", i++);
    ```
@@ -1085,7 +1674,7 @@
 
    </details>
 
-23. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
+34. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
    ```c
    int a = 100; int *p = &a +2; *p = 22; printf("%d", a);
    ```
@@ -1128,7 +1717,7 @@
 
    </details>
 
-24. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*
+35. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*
    ```c
    int a = 10,b = 20; a ^= b; b ^= a; a ^= b;
    printf("%d %d", a, b);
@@ -1176,7 +1765,7 @@
 
    </details>
 
-25. **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
+36. **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
    ```c
    int i;
    if(printf("0")) i = 5;
@@ -1225,7 +1814,7 @@
 
    </details>
 
-26. **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
+37. **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
    ```c
    int fun(int x, int y) {
    if (x == 0)
@@ -1271,7 +1860,7 @@
 
    </details>
 
-27. **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*
+38. **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*
    ```c
    #include<stdio.h>
    struct Testnode { char x, y, z; };
@@ -1319,7 +1908,7 @@
 
    </details>
 
-28. **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
+39. **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
    ```c
    int array[]={6, 7, 8, 9, 0, 1, 2, 4, 5, 6}, *p=array+5;
    printf("%d\n",p[1]);
@@ -1363,7 +1952,7 @@
 
    </details>
 
-29. **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*
+40. **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*
    ```c
    int fun(int x, int y) {
    if (y == 0) return 0;
@@ -1412,7 +2001,7 @@
 
    </details>
 
-30. **What will be the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*
+41. **What will be the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*
    ```c
    int i;
    if (printf("0"))
@@ -1464,7 +2053,7 @@
 
    </details>
 
-31. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
+42. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
    ```c
    #include<stdio.h>
    int main() {
@@ -1519,7 +2108,7 @@
 
    </details>
 
-32. **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+43. **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Syntax error  
    b) Run-time Errors  
    c) Linker Errors  
@@ -1562,7 +2151,7 @@
 
    </details>
 
-33. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
+44. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
    ```c
    int main ()
    {
@@ -1604,7 +2193,7 @@
 
    </details>
 
-34. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
+45. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
    ```c
    int main ()
    {
@@ -1659,7 +2248,7 @@
 
    </details>
 
-35. **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
+46. **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
    ```c
    int a= 10, c, b;
    c = (a=99)? b = 11:20;
@@ -1708,7 +2297,7 @@
 
    </details>
 
-36. **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
+47. **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
    ```c
    int x=5, y=5, z=5;
    printf("%d", ++z+y-1-y+z+x++);
@@ -1756,7 +2345,7 @@
 
    </details>
 
-37. **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
+48. **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
    ```c
    int i = 4;
    printf ("%d%d", ++i, i++);
@@ -1801,7 +2390,7 @@
 
    </details>
 
-38. **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 955], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*
+49. **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 955], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*
    ```c
    printf("%d",sizeof(int));
    ```
@@ -1843,7 +2432,7 @@
 
    </details>
 
-39. **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+50. **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    a) for(int x=10; k<=5; x/9)  
    b) for(int x=10; x>=2; --x)  
    c) for(int x=10; x>=200; x=3*x)  
@@ -1873,7 +2462,7 @@
 
    </details>
 
-40. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*
+51. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*
    ```c
    #include<stdio.h>
    int main() {
@@ -1924,7 +2513,7 @@
 
    </details>
 
-41. **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*
+52. **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*
    ```c
    #include<stdio.h>
    int main() {
@@ -1965,7 +2554,7 @@
 
    </details>
 
-42. **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+53. **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    A) Syntax error  
    B) Semantic error  
    C) Run-time error  
@@ -2005,7 +2594,7 @@
 
    </details>
 
-43. **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
+54. **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
    ```c
    #include<stdio.h>
    int main() {
@@ -2055,7 +2644,7 @@
 
    </details>
 
-44. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
+55. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
    ```c
    int number = 4;
    printf ("x=%d", (number < 0) ? -1 : (number == 0) ? 0 : 1);
@@ -2102,7 +2691,7 @@
 
    </details>
 
-45. **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
+56. **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
    ```c
    void main() {
    const int i=5;
@@ -2142,7 +2731,7 @@
 
    </details>
 
-46. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
+57. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
    ```c
    void main()
    {
@@ -2184,7 +2773,7 @@
 
    </details>
 
-47. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
+58. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
    ```c
    int x = 0, y = 5;
    x = y++;
@@ -2235,7 +2824,7 @@
 
    </details>
 
-48. **Find the output of the following code snippet:** *[49th Special BCS nipu bhai mcq 70], [49th Special BCS (Computer Science) nipu bhai mcq 847]*  
+59. **Find the output of the following code snippet:** *[49th Special BCS nipu bhai mcq 70], [49th Special BCS (Computer Science) nipu bhai mcq 847]*  
    ```c
    #include <stdio.h>
    #define MULTIPLY(a,b) a/b
@@ -2289,7 +2878,7 @@
 
    </details>
 
-49. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+60. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    ```c
    int main() {
        int arr[5] = {1, 2, 3, 4, 5};
@@ -2338,7 +2927,7 @@
 
    </details>
 
-## Control Statements & Loops (33)
+## Control Statements & Loops (34)
 
 1. **Which loop executes at least once?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) for  
@@ -2577,7 +3166,61 @@
 
    </details>
 
-7. **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+7. **Write a C program to check whether a given integer is a palindrome number or not.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 381-382]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** Reverse the digits of the number and compare the reversed number with the original. If both are equal, the number is a palindrome.
+
+   A **palindrome number** reads the same forwards and backwards, for example 121, 1331 or 7. To reverse an integer we use two operators: `% 10` gives the last digit, and `/ 10` removes the last digit (integer division).
+
+   ```c
+   #include <stdio.h>
+
+   int main() {
+       int n, temp, digit, reversed = 0;
+
+       printf("Enter an integer: ");
+       scanf("%d", &n);
+
+       temp = n;                         /* keep the original n safe */
+       if (temp < 0) temp = -temp;       /* work with the absolute value */
+
+       while (temp > 0) {
+           digit = temp % 10;            /* take the last digit */
+           reversed = reversed * 10 + digit;  /* append it */
+           temp = temp / 10;             /* drop the last digit */
+       }
+
+       if (n >= 0 && n == reversed)
+           printf("%d is a palindrome number.\n", n);
+       else
+           printf("%d is not a palindrome number.\n", n);
+
+       return 0;
+   }
+   ```
+
+   Trace for n = 121:
+
+   - Step 1: digit = 1, reversed = 0 × 10 + 1 = 1, temp = 12
+   - Step 2: digit = 2, reversed = 1 × 10 + 2 = 12, temp = 1
+   - Step 3: digit = 1, reversed = 12 × 10 + 1 = 121, temp = 0 → loop stops
+   - 121 == 121, so the output is "121 is a palindrome number."
+
+   For n = 123 the reversed value is 321, which is not equal, so it is not a palindrome. A negative number such as −121 is not treated as a palindrome, because of the minus sign.
+
+   **Remember for the exam**
+
+   - `n % 10` → last digit; `n / 10` → number without its last digit.
+   - Same loop also gives **sum of digits** (`sum += digit`) and **count of digits** (`count++`).
+   - **Armstrong number**: sum of each digit raised to the number of digits equals the number (153 = 1³ + 5³ + 3³).
+   - Time complexity: O(d), where d is the number of digits.
+
+   </details>
+
+8. **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** break statement
 
    <details>
@@ -2621,7 +3264,7 @@
 
    </details>
 
-8. **What can be used to terminate a for(;;) loop?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+9. **What can be used to terminate a for(;;) loop?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2658,7 +3301,7 @@
 
    </details>
 
-9. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL 2023 nipu bhai mcq 47]*  
+10. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL 2023 nipu bhai mcq 47]*  
    (a) for(;;) { }  
    (b) while() { }  
    (c) while( ++i<=0 ) { --i;}  
@@ -2699,7 +3342,7 @@
 
    </details>
 
-10. **What will be the output of the following "C" code fragment?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
+11. **What will be the output of the following "C" code fragment?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
    ```c
    x = 0;
    while (x <100)
@@ -2751,7 +3394,7 @@
 
    </details>
 
-11. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
+12. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    (a) for(;;) { }  
    (b) while() { }  
    (c) while( ++i<= 0 ) { --i;}  
@@ -2792,7 +3435,7 @@
 
    </details>
 
-12. **Consider int i=0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+13. **Consider int i=0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) for(;;){}  
    b) while ( ){}  
    c) while ( ++i<0) { --i;}  
@@ -2834,7 +3477,7 @@
 
    </details>
 
-13. **Which keyword is used to skip the rest of a loop and carry on from the top of the loop again?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL 2023 nipu bhai mcq 42], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+14. **Which keyword is used to skip the rest of a loop and carry on from the top of the loop again?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL 2023 nipu bhai mcq 42], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Break  
    b) resume  
    c) continue  
@@ -2877,7 +3520,7 @@
 
    </details>
 
-14. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+15. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    ```c
    for (i=0; i!= 11; i+=2)
    printf(" i= %d\n", i) ;
@@ -2921,7 +3564,7 @@
 
    </details>
 
-15. **The ________ loop is especially useful when you process a menu selection?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+16. **The ________ loop is especially useful when you process a menu selection?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) while  
    b) do-while  
    c) for  
@@ -2959,7 +3602,7 @@
 
    </details>
 
-16. **Which of the following for loop statements is invalid?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
+17. **Which of the following for loop statements is invalid?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
    (a) for (int x = 0; x <= 5; x += 2)  
    (b) for (int x = 10; x >= 2; --x)  
    (c) for (int x = 10; x <= 200; x = x * 3)  
@@ -2995,7 +3638,7 @@
 
    </details>
 
-17. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লেখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+18. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লেখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
    A) break  
    B) switch  
    C) continue  
@@ -3027,7 +3670,7 @@
 
    </details>
 
-18. **C programming language এ নিচের কোনটিকে “if” দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 42]*  
+19. **C programming language এ নিচের কোনটিকে “if” দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 42]*  
    (a) switch  
    (b) structure  
    (c) return  
@@ -3070,7 +3713,7 @@
 
    </details>
 
-19. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লিখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 45], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
+20. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লিখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 45], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
    (a) break  
    (b) switch  
    (c) continue  
@@ -3106,7 +3749,7 @@
 
    </details>
 
-20. **Which Control statement can be executed at least once?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
+21. **Which Control statement can be executed at least once?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
    A) While  
    B) For  
    C) do-while  
@@ -3146,7 +3789,7 @@
 
    </details>
 
-21. **Which of the following cannot be checked in a switch-case statement?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+22. **Which of the following cannot be checked in a switch-case statement?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) Character  
    B) Integer  
    C) Float  
@@ -3180,7 +3823,7 @@
 
    </details>
 
-22. **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
+23. **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
     A) /*+-  
     B) *-/+  
     C) +-/*  
@@ -3223,7 +3866,7 @@
 
    </details>
 
-23. **What are the final values of a and c in the following C statement? (initialize value a=2, c=1) c=c? c=2:a=0;** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*  
+24. **What are the final values of a and c in the following C statement? (initialize value a=2, c=1) c=c? c=2:a=0;** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*  
    A) a=0, c=0  
    B) a=2, c=2  
    C) a=2, c=2  
@@ -3263,7 +3906,7 @@
 
    </details>
 
-24. **What is an example of iteration in C?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 74], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+25. **What is an example of iteration in C?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 74], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    A) for  
    B) while  
    C) do-while  
@@ -3302,7 +3945,7 @@
 
    </details>
 
-25. **Which control statement can be executed at least once?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 75], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
+26. **Which control statement can be executed at least once?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 75], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
    A) While  
    B) for  
    C) do-while  
@@ -3337,7 +3980,7 @@
 
    </details>
 
-26. **Which of the following format is a correct format for declaration of function?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+27. **Which of the following format is a correct format for declaration of function?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) return-type function-name (argument type);  
    B) return-type function-name (argument type) {}  
    C) return-type (argument type) function-name;  
@@ -3381,7 +4024,7 @@
 
    </details>
 
-27. **Which of the following doesn’t require an ‘&’ for the input in scanf ( ) ?** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
+28. **Which of the following doesn’t require an ‘&’ for the input in scanf ( ) ?** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
    A) char name [10];  
    B) int name [10];  
    C) float name[10];  
@@ -3414,7 +4057,7 @@
 
    </details>
 
-28. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+29. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) Character  
    (b) Integer  
    (c) Float  
@@ -3448,7 +4091,7 @@
 
    </details>
 
-29. **Consider the following code**
+30. **Consider the following code**
     ```c
     #include<stdio.h>
     int main (int argc, char *argv[]){
@@ -3491,7 +4134,7 @@
 
    </details>
 
-30. **Which is the value of “d” after this line of code has been executed?**
+31. **Which is the value of “d” after this line of code has been executed?**
     `double d = Math.round(2.5+math.random());` *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
     A) 2  
     B) 2.5  
@@ -3534,7 +4177,7 @@
 
    </details>
 
-31. **Which are the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
+32. **Which are the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
    A) Keywords  
    B) Constant  
    C) volatile  
@@ -3566,7 +4209,7 @@
 
    </details>
 
-32. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+33. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) Exits the loop entirely  
    (b) Terminates the program  
    (c) Re-execute the loop twice  
@@ -3608,7 +4251,7 @@
 
    </details>
 
-33. **Which loop is an exit-controlled loop?** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+34. **Which loop is an exit-controlled loop?** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) for loop  
    (b) while loop  
    (c) do while loop  
@@ -4667,9 +5310,58 @@
 
 ## Arrays & Functions (19)
 
-### Arrays & Functions (18)
+1. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450-451]]*
 
-1. **Which of the following correctly accesses the seventh element stored in arr, an array with 100 elements?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: count how many times each number appears with a hash map (or a frequency array), then return the number with the largest count.** This number is called the *mode* of the array. The method runs in $O(n)$ time.
+
+   **Idea:** A *hash map* (`unordered_map` in C++) stores key → value pairs and finds a key in about constant time. Use the array value as the key and its count as the value. One pass over the array fills the counts. A second pass over the map finds the key with the largest count.
+
+   ```cpp
+   #include <bits/stdc++.h>
+   using namespace std;
+
+   int main() {
+       int n;
+       cin >> n;
+       vector<int> a(n);
+       for (int i = 0; i < n; i++) cin >> a[i];
+
+       unordered_map<int, int> cnt;
+       for (int x : a) cnt[x]++;
+
+       int best = a[0], bestCount = 0;
+       for (auto &p : cnt) {
+           if (p.second > bestCount) {
+               bestCount = p.second;
+               best = p.first;
+           }
+       }
+       cout << "Most frequent: " << best << " (" << bestCount << " times)" << endl;
+       return 0;
+   }
+   ```
+
+   **Trace** for `a = {3, 1, 3, 2, 1, 3}`:
+   - After counting: `3 → 3`, `1 → 2`, `2 → 1`.
+   - The largest count is 3, so the output is `Most frequent: 3 (3 times)`.
+
+   **Remember for the exam:**
+
+   | Method | Time | Extra space | Note |
+   |---|---|---|---|
+   | Two nested loops | $O(n^2)$ | $O(1)$ | count each element by scanning the whole array |
+   | Sort, then count runs | $O(n \log n)$ | $O(1)$ | equal values sit next to each other after sorting |
+   | Hash map | $O(n)$ average | $O(n)$ | best general method |
+   | Count array | $O(n + k)$ | $O(k)$ | only when values are small, in range 0..k |
+
+   - If two numbers tie, this code keeps whichever the map visits first; to return the smallest, also compare `p.first < best` when counts are equal.
+
+   </details>
+
+2. **Which of the following correctly accesses the seventh element stored in arr, an array with 100 elements?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    a) arr[6]  
    b) arr[7]  
    c) arr{6}  
@@ -4711,7 +5403,7 @@
 
    </details>
 
-2. **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+3. **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) 1  
    b) 2  
    c) 0  
@@ -4764,7 +5456,7 @@
 
    </details>
 
-3. **Which of the following do not return any value?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+4. **Which of the following do not return any value?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) Constructor function  
    (খ) Friend function  
    (গ) In line Function  
@@ -4807,7 +5499,7 @@
 
    </details>
 
-4. **Assuming an int is of 4 bytes, What is the size of “int array[15]”?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+5. **Assuming an int is of 4 bytes, What is the size of “int array[15]”?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) 15  
    (খ) 19  
    (গ) 11  
@@ -4850,7 +5542,7 @@
 
    </details>
 
-5. **In C++, The library function exit() causes an exit from-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+6. **In C++, The library function exit() causes an exit from-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) a block of statements  
    (খ) a loop in which it occurs  
    (গ) a function in which it occurs  
@@ -4897,7 +5589,7 @@
 
    </details>
 
-6. **Which of the following is correct to initialize arrays in C?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 83 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*  
+7. **Which of the following is correct to initialize arrays in C?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 83 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*  
    a. int array = (1, 2, 3, 4, 5)  
    b. int array = {1, 2, 3, 4, 5}  
    c. int array() = (1, 2, 3, 4, 5)  
@@ -4938,7 +5630,7 @@
 
    </details>
 
-7. **What is the access methodology in array?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 83 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*  
+8. **What is the access methodology in array?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 83 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*  
    a. Sequential  
    b. Random  
    c. Rational  
@@ -4979,7 +5671,7 @@
 
    </details>
 
-8. **An n*n array v is defined as follows: v[i, j]=i-j for all i, j; 1<=i<=n, 1<=j<=n, the sum of the element of array v is** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943], [nipu bhai mcq 100]*  
+9. **An n*n array v is defined as follows: v[i, j]=i-j for all i, j; 1<=i<=n, 1<=j<=n, the sum of the element of array v is** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943], [nipu bhai mcq 100]*  
    A) 0  
    B) n-1  
    C) n^2-3n+2  
@@ -5033,7 +5725,7 @@
 
    </details>
 
-9. **When you pass array as an argument to a function, which actually gets passed?** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+10. **When you pass array as an argument to a function, which actually gets passed?** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Base address of the array  
    (b) The first element of the array  
    (c) Address of the first element of the array  
@@ -5078,7 +5770,7 @@
 
    </details>
 
-10. **int number [] = {10,20,30,40,50}; number[3] =?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
+11. **int number [] = {10,20,30,40,50}; number[3] =?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
    A) 10  
    B) 20  
    C) 30  
@@ -5116,7 +5808,7 @@
 
    </details>
 
-11. **What is the maximum length of the array argv in the following code?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*
+12. **What is the maximum length of the array argv in the following code?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*
    ```c
    #include <stdio.h>
    int main(int argc, char *argv[]) {
@@ -5170,7 +5862,7 @@
 
    </details>
 
-12. **An array contains the following letters, Color = {E, L,E,C,T,I,O,N} The value of the variable, E = 3. Color [E] points to which value?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+13. **An array contains the following letters, Color = {E, L,E,C,T,I,O,N} The value of the variable, E = 3. Color [E] points to which value?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) E  
    (b) C  
    (c) T  
@@ -5213,7 +5905,7 @@
 
    </details>
 
-13. **Two dimensional arrays are also called?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
+14. **Two dimensional arrays are also called?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
    A) table array  
    B) matrix array  
    C) both A and B  
@@ -5256,7 +5948,7 @@
 
    </details>
 
-14. **The smallest element of array index is called it-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 126]*  
+15. **The smallest element of array index is called it-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 126]*  
    A) Lower Bound  
    B) Upper Bound  
    C) Range  
@@ -5295,7 +5987,7 @@
 
    </details>
 
-15. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+16. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) Dynamic  
    B) const  
    C) a and b  
@@ -5337,7 +6029,7 @@
 
    </details>
 
-16. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [nipu bhai mcq clouditorg exam]*  
+17. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [nipu bhai mcq clouditorg exam]*  
    ```c
    char *str = "Hello"; printf("%d",strlen(str));
    ```
@@ -5374,7 +6066,7 @@
 
    </details>
 
-17. **In C, if you pass an array as an argument to a function, what actually gets passed?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)], [nipu bhai mcq 723]*  
+18. **In C, if you pass an array as an argument to a function, what actually gets passed?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)], [nipu bhai mcq 723]*  
    a. Value of elements in array  
    b. First element of the array  
    c. Base address of the array  
@@ -5409,7 +6101,7 @@
 
    </details>
 
-18. **Which one is correct to declare and initialize an array in C?** *[49th Special BCS nipu bhai mcq 52], [49th Special BCS nipu bhai mcq 73], [49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+19. **Which one is correct to declare and initialize an array in C?** *[49th Special BCS nipu bhai mcq 52], [49th Special BCS nipu bhai mcq 73], [49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) int arr(5) = {1,2,3,4,5};  
    (b) int arr[5] = {1,2,3,4,5};  
    (c) int arr() = 1,2,3,4,5;  
@@ -5442,52 +6134,6 @@
    - `int a[5] = {0};` sets all elements to 0.
    - Indexing starts at 0, so the last element of `a[5]` is `a[4]`.
    - Giving more values than the size (e.g. `int a[2] = {1,2,3};`) is a compile error.
-
-   </details>
-
-### Off-topic / Misplaced Questions (1)
-
-1. **Which of the following is correct?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
-   a. “X extends Y” is correct if and only if X is a class and Y is an interface  
-   b. “X extends Y” is correct if and only if X is an interface and Y is a class  
-   c. “X extends Y” is correct if X and Y are either both classes or both interfaces  
-   d. “X extends Y” is correct for all combinations of X and Y being classes and/or interfaces
-
-   answer: c — “X extends Y” is correct if X and Y are either both classes or both interfaces  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c.** In Java, `X extends Y` is legal when X and Y are **both classes** or **both interfaces**. A class extends a class, and an interface extends an interface.
-
-   Java uses two different keywords for inheritance:
-   - `extends` - used between two things of the **same kind** (class to class, or interface to interface).
-   - `implements` - used when a **class** takes on an **interface**.
-
-   ```java
-   class Animal {}
-   class Dog extends Animal {}          // class extends class
-   interface A {}
-   interface B extends A {}             // interface extends interface
-   class Cat implements B {}            // class implements interface
-   ```
-
-   **Why the other options are wrong**
-   - **a.** A class never "extends" an interface; it uses `implements`.
-   - **b.** An interface cannot extend a class.
-   - **d.** Mixed combinations (class with interface) are not allowed with `extends`.
-
-   **Remember for the exam**
-
-   | Relationship | Keyword | How many allowed |
-   |---|---|---|
-   | class to class | `extends` | only one parent class |
-   | class to interface | `implements` | many interfaces |
-   | interface to interface | `extends` | many interfaces |
-   | interface to class | not allowed | - |
-
-   - Java has no multiple inheritance of classes, but a class can implement many interfaces.
-   - Every class implicitly extends `Object`.
 
    </details>
 
@@ -6173,7 +6819,7 @@
 
    </details>
 
-## Programming Concepts (16)
+## Programming Concepts (12)
 
 1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [nipu bhai mcq clouditorg exam]*  
     ক) :  
@@ -6606,153 +7252,6 @@
    - `fopen()` opens a file and `fclose()` closes it.
    - `putchar(c)` is the same as `putc(c, stdout)`.
    - `fgetc()` returns `EOF` at the end of a file.
-
-   </details>
-
-### Off-topic / Misplaced Questions (4)
-
-1. **(a) Write a JavaScript function to validate an email.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer:** Write a function that tests the email string against a *regular expression* (a pattern for matching text) with the `test()` method. `test()` returns `true` when the string matches the pattern and `false` when it does not.
-
-   ```javascript
-   function validateEmail(email) {
-       const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-       return pattern.test(email);
-   }
-
-   console.log(validateEmail("student@example.com")); // true
-   console.log(validateEmail("student@example"));     // false
-   console.log(validateEmail("student example.com")); // false
-   ```
-
-   **How the pattern works:**
-   - `^` and `$` mean the whole string must match, from start to end.
-   - `[^\s@]+` means one or more characters that are not a space and not `@`. This is the user name part.
-   - `@` must appear exactly once between the user name and the domain.
-   - `[^\s@]+\.` is the domain name followed by a dot.
-   - `[^\s@]{2,}` is the top-level domain (such as `com` or `org`) with at least 2 characters.
-
-   **Remember for the exam:**
-   - `regex.test(str)` returns a boolean; `str.match(regex)` returns the matched parts or `null`.
-   - A regex checks only the **format** of an email. It cannot prove that the mailbox really exists; for that, the server sends a confirmation email.
-   - HTML5 also gives basic checking with `<input type="email">`.
-   - Always validate again on the server, because client-side JavaScript can be turned off.
-
-   </details>
-
-2. **Martin Cooper is known for his invention of— [ Martin Cooper কোন উদ্ভাবনের জন্য পরিচিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
-   (a) Digital Camera  
-   (b) X-ray  
-   (c) Mobile Phone  
-   (d) Telephone
-
-   answer: c — Mobile Phone  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first public call from a handheld mobile phone on **3 April 1973** in New York.
-
-   He used a prototype phone called the **Motorola DynaTAC**. It was about the size of a brick and weighed around 1 kg. His first call went to Joel Engel of Bell Labs (AT&T), Motorola's rival in building a mobile phone. For this work Martin Cooper is called the "father of the mobile (cell) phone".
-
-   **Why the other options are wrong:**
-   - **(a) Digital Camera** was invented by Steven Sasson at Kodak (1975).
-   - **(b) X-ray** was discovered by Wilhelm Röntgen (1895).
-   - **(d) Telephone** was invented by Alexander Graham Bell (1876).
-
-   **Remember for the exam:**
-   - First commercial handheld mobile phone: **Motorola DynaTAC 8000X**, approved in 1983.
-   - First mobile operator in Bangladesh: **Citycell** (1993).
-   - First SMS was sent in 1992.
-   - 1G mobile networks were analog; 2G (GSM) was the first digital generation.
-
-   </details>
-
-3. **What is the main goal of reinforcement learning?[ রিইনফোর্সমেন্ট লার্নিং (Reinforcement learning) এর প্রধান লক্ষ্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
-   (a) To classify data into categories  
-   (b) To optimize a system for maximum efficiency  
-   (c) To make prediction based on historical data  
-   (d) To learn optimal actions through trial and error
-
-   answer: d — To learn optimal actions through trial and error  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) To learn optimal actions through trial and error.** In reinforcement learning, an agent tries actions, gets rewards or penalties, and slowly learns which actions give the most total reward.
-
-   *Reinforcement learning (RL)* is a type of machine learning. It has these parts:
-   - **Agent**: the learner that takes decisions (for example, a game-playing program).
-   - **Environment**: the world the agent acts in.
-   - **Action**: a move the agent makes.
-   - **Reward**: a number that says how good the action was (positive = reward, negative = penalty).
-   - **Policy**: the agent's rule for choosing an action in each situation.
-
-   No one gives the agent the correct answer. It learns by trial and error, and its goal is to maximise the *cumulative* (total, long-term) reward.
-
-   **Why the other options are wrong:**
-   - **(a) To classify data into categories** is the job of supervised learning (classification).
-   - **(b) To optimize a system for maximum efficiency** is too general; it is not the definition of RL.
-   - **(c) To make prediction based on historical data** describes supervised learning (for example, regression).
-
-   **Remember for the exam:**
-
-   | Type | Data | Goal | Example |
-   |---|---|---|---|
-   | Supervised | Labelled | Predict / classify | Spam filter |
-   | Unsupervised | Unlabelled | Find groups / patterns | Customer clustering |
-   | Reinforcement | Reward signal | Best actions by trial and error | AlphaGo, robots, self-driving cars |
-
-   - Popular RL algorithm: **Q-learning**.
-   - *Exploration* = trying new actions; *exploitation* = using the best-known action.
-
-   </details>
-
-4. **What is the class and subnet mask if the subnet mask is 255.224.0.0? [ সাবনেট মাস্ক 255.224.0.0 হলে এর ক্লাস এবং মাস্ক বিট কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) Class A, 8  
-   (B) Class A, 3  
-   (C) Class B, 3  
-   (D) Class B, 32
-
-   answer: B — Class A, 3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (B) Class A, 3.** The mask 255.224.0.0 extends the Class A default mask (255.0.0.0) by 3 more bits, so it is a Class A network with 3 borrowed subnet bits.
-
-   A *subnet mask* marks which bits of an IP address are the network part (1s) and which are the host part (0s). Write the mask in binary:
-
-   ```
-   255     .224      .0        .0
-   11111111.11100000.00000000.00000000
-   ```
-
-   - The first octet is all 1s (8 bits). That is the default mask of **Class A** (`/8`).
-   - The second octet, 224, is `11100000`, which adds **3 more 1-bits**. These are the *borrowed* or *subnet* bits.
-   - Total 1-bits = 8 + 3 = 11, so the mask is `/11`.
-
-   With 3 subnet bits you get $2^3 = 8$ subnets, and each subnet has $2^{21} - 2 = 2{,}097{,}150$ usable hosts.
-
-   **Why the other options are wrong:**
-   - **(A) Class A, 8** is wrong: 8 is the default network bits of Class A, not the extra subnet bits.
-   - **(C) Class B, 3** is wrong: a Class B default mask is 255.255.0.0 (/16). Here the second octet is only 224, so the mask (/11) is shorter than the Class B default and cannot be a Class B subnet mask.
-   - **(D) Class B, 32** is wrong: the class is wrong and 32 bits is a whole IPv4 address.
-
-   **Remember for the exam:**
-
-   | Class | First octet range | Default mask | Prefix |
-   |---|---|---|---|
-   | A | 1–126 | 255.0.0.0 | /8 |
-   | B | 128–191 | 255.255.0.0 | /16 |
-   | C | 192–223 | 255.255.255.0 | /24 |
-
-   - Mask octet values: 128 (1 bit), 192 (2), 224 (3), 240 (4), 248 (5), 252 (6), 254 (7), 255 (8).
-   - Subnets = $2^{\text{borrowed bits}}$; hosts per subnet = $2^{\text{host bits}} - 2$.
 
    </details>
 
@@ -7526,7 +8025,7 @@
 
    </details>
 
-## Storage Classes & Scope (4)
+## Storage Classes & Scope (7)
 
 1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
    (A) auto  
@@ -7651,7 +8150,129 @@
 
    </details>
 
-4. **In C, to retain the values of variables between function calls, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 825]*  
+4. **Which of the following is not a storage class specifier in C? [ নিচের কোনটি C ল্যাঙ্গুয়েজে স্টোরেজ ক্লাস নয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) auto  
+   (B) register  
+   (C) static  
+   (D) extern (E) volatile
+
+   answer: E — volatile  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (E) volatile.** C has four storage class specifiers: `auto`, `register`, `static` and `extern`. `volatile` is a *type qualifier*, not a storage class.
+
+   A **storage class** tells the compiler *where* a variable is stored, its *scope* (where it can be used), its *lifetime* (how long it exists) and its *default value*. A **type qualifier** instead adds a special property to the type. `volatile` tells the compiler that the variable's value may change at any time from outside the program (for example, by hardware or an interrupt routine), so the compiler must read it from memory every time and must not optimise those reads away.
+
+   ```c
+   volatile int status_flag;   /* type qualifier: always re-read from memory */
+   static int counter = 0;     /* storage class: keeps value between calls */
+   ```
+
+   ![Table of C storage classes auto, extern, static and register with their storage location, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
+   *Figure: Storage classes in C. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+
+   - **(A) auto** – default storage class for local variables; stored on the stack.
+   - **(B) register** – asks the compiler to keep the variable in a CPU register for speed; you cannot take its address with `&`.
+   - **(C) static** – keeps its value for the whole program run; a static local is initialised only once.
+   - **(D) extern** – declares a global variable defined in another file.
+
+   **Remember for the exam**
+
+   - Type qualifiers in C: `const`, `volatile`, `restrict` (C99), `_Atomic` (C11).
+   - `typedef` is grouped with storage class specifiers in the C grammar only for syntax convenience; C11 also adds `_Thread_local`.
+   - Default value: auto/register → garbage; static/extern → 0.
+   - Only one storage class specifier is allowed per declaration (except `_Thread_local` with static/extern).
+
+   </details>
+
+5. **In C, static storage class cannot be used with: [ C-তে static কীওয়ার্ডটি নিচের কোনটির সাথে ব্যবহার করা যায় না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (A) Global variable  
+   (B) Function parameter  
+   (C) Function name  
+   (D) Local variable
+
+   answer: B — Function parameter  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) Function parameter.** In C, the only storage class you may write on a function parameter is `register`. Writing `static` on a parameter is not allowed.
+
+   A *storage class* tells the compiler where a variable lives, how long it lives (its *lifetime*) and who can see it (its *scope*). C has four: `auto`, `register`, `static` and `extern`.
+
+   A function parameter is created fresh every time the function is called and is destroyed when the call ends. A `static` variable does the opposite: it is created once and keeps its value for the whole run of the program. These two ideas clash, so the C standard forbids `static` (and `extern`) in a parameter list. Only `register` is accepted there.
+
+   ```c
+   void f(static int x);    /* error: static not allowed on a parameter */
+   void g(register int x);  /* OK */
+   ```
+
+   Why the other options are wrong:
+
+   - **(A) Global variable** — `static int count;` at file level is legal. It hides the variable from other files.
+   - **(C) Function name** — `static void helper(void)` is legal. It makes the function visible only inside its own file.
+   - **(D) Local variable** — `static int calls = 0;` inside a function is legal. It keeps its value between calls.
+
+   **Remember for the exam**
+
+   | Storage class | Default value | Scope | Lifetime |
+   |---|---|---|---|
+   | `auto` | garbage | inside the block | until the block ends |
+   | `register` | garbage | inside the block | until the block ends |
+   | `static` | 0 | inside the block (or file) | whole program |
+   | `extern` | 0 | global, across files | whole program |
+
+   - Default storage class of a local variable: `auto`.
+   - You cannot take the address (`&`) of a `register` variable.
+   - `static` on a global variable or function = *internal linkage* (visible in one file only).
+
+   </details>
+
+6. **Which of the following storage classes have global visibility in C/C++? [ কোন স্টোরেজ ক্লাসের গ্লোবাল ভিজিবিলিটি (দৃশ্যমানতা) আছে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (A) Auto  
+   (B) Extern  
+   (C) Static  
+   (D) Register
+
+   answer: B — Extern  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) Extern.** An `extern` variable is global: it can be seen in every function and even in other source files of the same program.
+
+   The keyword `extern` means "this variable is defined somewhere else; just use it here". The real variable is defined once, outside all functions, in one file. Any other file can then write `extern int total;` and use that same variable. This is called *external linkage* — the name is shared across the whole program. An `extern` variable lives from the start to the end of the program and starts at 0 by default.
+
+   ![Table of the four C storage classes auto, extern, static and register with their storage place, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
+   *Figure: Storage classes in C. Source: GeeksforGeeks.*
+
+   ```c
+   /* file1.c */  int total = 10;
+   /* file2.c */  extern int total;   /* same variable as in file1.c */
+   ```
+
+   Why the other options are wrong:
+
+   - **(A) Auto** — the default for local variables. Visible only inside its block.
+   - **(C) Static** — a static local is visible only in its block; a static global is visible only in its own file. It is never visible across files.
+   - **(D) Register** — a local variable kept (if possible) in a CPU register. Visible only inside its block.
+
+   **Remember for the exam**
+
+   - Global visibility across files → `extern`.
+   - Keeps its value between function calls → `static`.
+   - Fastest access, no `&` allowed → `register`.
+   - Default for local variables → `auto`.
+   - `static` and `extern` variables start at 0; `auto` and `register` start with a garbage value.
+   - `extern int x;` only *declares* (no memory). `int x;` at file level *defines* (memory is given).
+
+   </details>
+
+7. **In C, to retain the values of variables between function calls, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 825]*  
    (a) auto  
    (b) extern  
    (c) static  

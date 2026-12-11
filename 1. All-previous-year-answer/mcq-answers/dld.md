@@ -1,24 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 139 questions
+**Table of Contents** — 8 subtopics · 149 questions
 
-- [Number Systems & Binary Arithmetic (73)](#number-systems--binary-arithmetic-73)
-- [Logic Gates & Universal Gates (24)](#logic-gates--universal-gates-24)
-  - [Core Logic Gates & Universal Gates (23)](#core-logic-gates--universal-gates-23)
-  - [Off-topic / Misplaced Content (1)](#off-topic--misplaced-content-1)
-- [Boolean Algebra & Simplification (13)](#boolean-algebra--simplification-13)
-- [Sequential Circuits (Flip-Flops) (13)](#sequential-circuits-flip-flops-13)
-- [Digital Logic & Number Systems (6)](#digital-logic--number-systems-6)
-  - [Core Digital Logic & Number Systems (4)](#core-digital-logic--number-systems-4)
-  - [Off-topic / Misplaced Content (2)](#off-topic--misplaced-content-2)
-- [Combinational Circuits (MUX, Decoder) (6)](#combinational-circuits-mux-decoder-6)
+- [Number Systems & Binary Arithmetic (76)](#number-systems--binary-arithmetic-76)
+- [Logic Gates & Universal Gates (25)](#logic-gates--universal-gates-25)
+- [Boolean Algebra & Simplification (16)](#boolean-algebra--simplification-16)
+- [Sequential Circuits (Flip-Flops) (14)](#sequential-circuits-flip-flops-14)
+- [Combinational Circuits (MUX, Decoder) (9)](#combinational-circuits-mux-decoder-9)
+- [Digital Logic & Number Systems (4)](#digital-logic--number-systems-4)
 - [Adders & Arithmetic Circuits (3)](#adders--arithmetic-circuits-3)
-- [Binary Codes (BCD, Gray, Excess-3) (1)](#binary-codes-bcd-gray-excess-3-1)
+- [Binary Codes (BCD, Gray, Excess-3) (2)](#binary-codes-bcd-gray-excess-3-2)
 
 <!-- TOC END -->
 
 ---
 
-## Number Systems & Binary Arithmetic (73)
+## Number Systems & Binary Arithmetic (76)
 
 1. **Convert binary 110101 to decimal.** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 43  
@@ -644,7 +640,134 @@
 
    </details>
 
-17. **In modulo-2 operation, _____ give the same result.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+17. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added? [ দুই 8-bit signed integer A এবং B (2's complement ফরম্যাটে) যোগ করার সময় নিচের কোন ক্ষেত্রে overflow ঘটবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
+   (a) 0111 1111 and 1111 1110  
+   (b) 0111 1111 and 0111 1110  
+   (c) 1000 0000 and 0111 0000  
+   (d) 1111 1111 and 1111 1111
+
+   answer: b — 0111 1111 and 0111 1110  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0111 1111 and 0111 1110.** These are +127 and +126. Their sum, +253, is larger than +127, the biggest value an 8-bit signed number can hold, so the result "wraps" into a negative number. That is *overflow*.
+
+   **The rule:** In *2's complement*, the leftmost bit (MSB) is the sign bit: 0 = positive, 1 = negative. An 8-bit signed number can hold −128 to +127. When adding:
+
+   - Overflow can happen **only** when both numbers have the **same sign**.
+   - It has happened if the result's sign is **different** from the operands' sign (two positives give a negative, or two negatives give a positive).
+   - Same test in hardware: overflow if the carry *into* the MSB ≠ the carry *out of* the MSB.
+
+   **Checking every option:**
+
+   | Option | Decimal | Sum | Overflow? |
+   |---|---|---|---|
+   | (a) 0111 1111 + 1111 1110 | +127 + (−2) | +125 | No — signs differ |
+   | (b) 0111 1111 + 0111 1110 | +127 + 126 | +253 → shows as 1111 1101 (−3) | **Yes** |
+   | (c) 1000 0000 + 0111 0000 | −128 + 112 | −16 | No — signs differ |
+   | (d) 1111 1111 + 1111 1111 | −1 + (−1) | −2 (1111 1110) | No — result fits |
+
+   In (d) there is a carry out of the 8th bit, but a carry out alone is **not** overflow in signed arithmetic; it is simply discarded.
+
+   **Remember for the exam:**
+
+   - $n$-bit signed range: $-2^{n-1}$ to $2^{n-1}-1$ (8-bit: −128 to +127).
+   - $n$-bit unsigned range: 0 to $2^n - 1$ (8-bit: 0 to 255).
+   - Adding a positive and a negative number can **never** overflow.
+   - 2's complement of a number = invert all bits, then add 1.
+
+   </details>
+
+18. **For a non-negative integer X, which of the following operations gives the remainder after division of X by 8? [ একটি অঋণাত্মক পূর্ণসংখ্যা X-এর জন্য, নিচের কোন অপারেশনটি X কে 8 দিয়ে ভাগ করার পর অবশিষ্ট (remainder) দেয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
+   (a) Bitwise AND with 7  
+   (b) Bitwise AND with 8  
+   (c) Bitwise OR with 8  
+   (d) Right shift X by 3 bits
+
+   answer: a — Bitwise AND with 7  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Bitwise AND with 7.** Because 8 = 2³, the remainder of X ÷ 8 is just the lowest 3 bits of X. AND with 7 (binary `0111`) keeps those 3 bits and clears all others, so `X & 7 == X % 8`.
+
+   **Why it works:** In binary, each place is a power of 2. Dividing by 8 = 2³ moves everything 3 places right; the 3 bits that "fall off" are the remainder. A *bitwise AND* compares two numbers bit by bit and gives 1 only where both bits are 1. Using the mask `0111`, only the last 3 bits survive.
+
+   Example: X = 29 = `11101`₂
+
+   - 29 & 7 = `11101` & `00111` = `00101` = **5**
+   - 29 % 8 = 5 ✔ (because 29 = 3 × 8 + 5)
+
+   General rule: if $d = 2^k$, then `X % d == X & (d − 1)` for non-negative X.
+
+   **Why the other options are wrong:**
+
+   - **AND with 8** (`1000`): keeps only bit 3. For X = 29 it gives 8, not 5.
+   - **OR with 8:** sets bit 3 to 1; for X = 29 it gives 29. It never gives a remainder.
+   - **Right shift by 3:** `X >> 3` gives the **quotient** X ÷ 8 (for 29 → 3), not the remainder.
+
+   **Remember for the exam:**
+
+   | Operation | Result |
+   |---|---|
+   | `X & (2^k − 1)` | X mod 2ᵏ (remainder) |
+   | `X >> k` | X ÷ 2ᵏ (quotient) |
+   | `X << k` | X × 2ᵏ |
+   | `X & 1` | 1 if X is odd, 0 if even |
+   | `X & (X − 1) == 0` | X is a power of 2 (for X > 0) |
+
+   </details>
+
+19. **(123.4)_\{10\} = ()_\{16\}?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
+   (a) (7B.4)_\{16\}  
+   (b) (7B.6)_\{16\}  
+   (c) (7B.8)_\{16\}  
+   (d) (7C.6)_\{16\}
+
+   answer: b — (7B.6)_\{16\}  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) (7B.6)₁₆.** The integer part 123 is 7B in hex, and the fraction 0.4 × 16 = 6.4 gives the first hex digit 6. (The fraction actually repeats: 0.4 = 0.666…₁₆, so the full value is 7B.666…, written to one digit as 7B.6.)
+
+   **Method:** Convert the two parts separately.
+
+   - *Integer part* — divide by 16 again and again and keep the remainders (read from bottom to top).
+   - *Fraction part* — multiply by 16 again and again and keep the integer parts (read from top to bottom).
+
+   **Step 1: integer part 123**
+
+   | Division | Quotient | Remainder |
+   |---|---|---|
+   | 123 ÷ 16 | 7 | 11 = B |
+   | 7 ÷ 16 | 0 | 7 |
+
+   Read upward: **7B**. Check: 7 × 16 + 11 = 123 ✔
+
+   **Step 2: fraction 0.4**
+
+   - 0.4 × 16 = 6.4 → digit **6**, carry on with 0.4
+   - 0.4 × 16 = 6.4 → digit 6 again … (repeats)
+
+   So 0.4 = 0.666…₁₆, and the answer is **7B.6** (to one hex place).
+
+   **Why the other options are wrong:**
+
+   - **(a) 7B.4:** 0.4₁₆ = 4/16 = 0.25, not 0.4. This copies the decimal digit, which is a common mistake.
+   - **(c) 7B.8:** 0.8₁₆ = 8/16 = 0.5.
+   - **(d) 7C.6:** 7C₁₆ = 124, not 123.
+
+   **Remember for the exam:**
+
+   - Hex digits: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
+   - 1 hex digit = 4 binary bits, so 7B = `0111 1011`₂.
+   - Some decimal fractions (like 0.4 or 0.1) never end in binary or hex; they repeat.
+
+   </details>
+
+20. **In modulo-2 operation, _____ give the same result.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    (a) Addition & division  
    (b) Addition & multiplicationos  
    (c) Multiplication & division  
@@ -681,7 +804,7 @@
 
    </details>
 
-18. **____ complement method is predominantly used to represent negative numbers in computer systems.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+21. **____ complement method is predominantly used to represent negative numbers in computer systems.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) 1's  
    (b) 2's  
    (c) 9's  
@@ -721,7 +844,7 @@
 
    </details>
 
-19. **Which of the following could be the correct interpretation of 10110011?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 850]*  
+22. **Which of the following could be the correct interpretation of 10110011?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 850]*  
    (a) 179  
    (b) B3  
    (c) -77  
@@ -760,7 +883,7 @@
 
    </details>
 
-20. **Convert $(101.101)_2$ into a decimal number.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+23. **Convert $(101.101)_2$ into a decimal number.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) 4.525  
    (b) 4.535  
    (c) 5.515  
@@ -796,7 +919,7 @@
 
    </details>
 
-21. **What is the 2's complement of (65)_{16} number?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
+24. **What is the 2's complement of (65)_{16} number?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
    (a) 10011011  
    (b) 10011010  
    (c) 00011011  
@@ -847,7 +970,7 @@
 
    </details>
 
-22. **What is the result of the binary sum 10101+1011?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
+25. **What is the result of the binary sum 10101+1011?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
    (a) 10000  
    (b) 101010  
    (c) 100000  
@@ -889,7 +1012,7 @@
 
    </details>
 
-23. **The greatest negative number which can be stored in computer that has 8-bits work length and use 2's complement arithmetic is ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+26. **The greatest negative number which can be stored in computer that has 8-bits work length and use 2's complement arithmetic is ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) -256  
    (b) -127  
    (c) -255  
@@ -928,7 +1051,7 @@
 
    </details>
 
-24. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+27. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) 4  
    b) 5  
    c) 6  
@@ -965,7 +1088,7 @@
 
    </details>
 
-25. **(1111111101)_2 = (?)_{10}** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+28. **(1111111101)_2 = (?)_{10}** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 1511  
    (b) 1510  
    (c) 1500  
@@ -999,7 +1122,7 @@
 
    </details>
 
-26. **Find out 2's complement value of 11100101.** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+29. **Find out 2's complement value of 11100101.** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 00011011  
    (b) 00011111  
    (c) 0011001  
@@ -1036,7 +1159,7 @@
 
    </details>
 
-27. **(2023)_{10} = (?)_{16}** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+30. **(2023)_{10} = (?)_{16}** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) 7E0  
    (b) 7D0  
    (c) 8E0  
@@ -1073,7 +1196,7 @@
 
    </details>
 
-28. **A computer has main memory of 960 Kb. What is the exact number of bytes contained in this memory?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+31. **A computer has main memory of 960 Kb. What is the exact number of bytes contained in this memory?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) 960x8  
    (খ) 960x1000  
    (গ) 960x1024  
@@ -1112,7 +1235,7 @@
 
    </details>
 
-29. **If a processor has 8-bit register, what is the value of (11111111)_2 represented in 2's complement form-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
+32. **If a processor has 8-bit register, what is the value of (11111111)_2 represented in 2's complement form-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) 255  
    (খ) -1  
    (গ) 256  
@@ -1151,7 +1274,7 @@
 
    </details>
 
-30. **নিম্নের কোন লজিক অপারেশনটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+33. **নিম্নের কোন লজিক অপারেশনটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) A+A = 1  
    (খ) AA = 0  
    (গ) A+1 = 1  
@@ -1194,7 +1317,7 @@
 
    </details>
 
-31. **বিসিডি কোডে বিট সংখ্যা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+34. **বিসিডি কোডে বিট সংখ্যা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 8  
@@ -1233,7 +1356,7 @@
 
    </details>
 
-32. **বাইনারি পদ্ধতির যোগে 1+1+1 = কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+35. **বাইনারি পদ্ধতির যোগে 1+1+1 = কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 10  
    (খ) 11  
    (গ) 101  
@@ -1273,7 +1396,7 @@
 
    </details>
 
-33. **bit এর সংখ্যার বিচারে নিচের কোন ক্রমটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+36. **bit এর সংখ্যার বিচারে নিচের কোন ক্রমটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) \text{byte} > \text{GB} > \text{KB} > \text{TB}  
    (খ) \text{byte} > \text{KB} > \text{GB} > \text{TB}  
    (গ) \text{byte} > \text{KB} > \text{TB} > \text{GB}  
@@ -1322,7 +1445,7 @@
 
    </details>
 
-34. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
+37. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
    (a) 10  
    (b) 11  
    (c) 101  
@@ -1361,7 +1484,7 @@
 
    </details>
 
-35. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+38. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (a) 255  
    (b) – 1  
    (c) 256  
@@ -1408,7 +1531,7 @@
 
    </details>
 
-36. **Which of the following numbers is the next sequence number of 77_8 in Octal number system?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+39. **Which of the following numbers is the next sequence number of 77_8 in Octal number system?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) 88  
    (খ) 80  
    (গ) 100  
@@ -1448,7 +1571,7 @@
 
    </details>
 
-37. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
+40. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A negative logical product of N with 0Fh  
    c) A logical product of N with 0Fh  
@@ -1506,7 +1629,7 @@
     answer: c — Many to Many
     explanation: Orderline is the junction table between Order and Product, establishing a Many to Many relationship between them.
 
-38. **Suppose, Y is an integer variable whose value is either 0 or 1. Which of the following is the equivalent of the statement. if(Y==0) Y=1; else Y=0;?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
+41. **Suppose, Y is an integer variable whose value is either 0 or 1. Which of the following is the equivalent of the statement. if(Y==0) Y=1; else Y=0;?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
    a. Y = 1+Y  
    b. Y = 1-Y  
    c. Y = Y-1  
@@ -1548,7 +1671,7 @@
 
    </details>
 
-39. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+42. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    a. An exclusive logical sum of N with 0Fh  
    b. A logical product of N with 0Fh  
    c. A negative logical product of N with 0Fh  
@@ -1594,7 +1717,7 @@
 
    </details>
 
-40. **Which of the following values is the correct value of this hexadecimal code 1F.01B?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+43. **Which of the following values is the correct value of this hexadecimal code 1F.01B?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    a. 35.0065918  
    b. 32.0065918  
    c. 31.0065918  
@@ -1645,7 +1768,7 @@
 
    </details>
 
-41. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+44. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A logical sum of N with 0Fh  
    c) A negative logical product of N with 0Fh  
@@ -1691,7 +1814,7 @@
 
    </details>
 
-42. **Convert the binary number (1011010)_2 into hexadecimal?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+45. **Convert the binary number (1011010)_2 into hexadecimal?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) 5B  
    b) 5F  
    c) 5A  
@@ -1728,7 +1851,7 @@
 
    </details>
 
-43. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)]*  
+46. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)]*  
    A) 66  
    B) 98  
    C) 3000  
@@ -1766,7 +1889,7 @@
 
    </details>
 
-44. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮ বিট)?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+47. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮ বিট)?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 0  
    B) 128  
    C) -128  
@@ -1812,7 +1935,7 @@
 
    </details>
 
-45. **Which one is the binary representation of (1234567)_{10}?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+48. **Which one is the binary representation of (1234567)_{10}?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) 100101101011010000000  
    b) 1101011011111010001010  
    c) 1001011010110100000111  
@@ -1849,7 +1972,7 @@
 
    </details>
 
-46. **Among the following which is not a divisor of - (1001011011110000000)_2?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
+49. **Among the following which is not a divisor of - (1001011011110000000)_2?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a) (2)_{10}  
    b) (64)_{10}  
    c) (128)_{10}  
@@ -1883,7 +2006,7 @@
 
    </details>
 
-47. **Number systems used in the computer is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+50. **Number systems used in the computer is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Octal System  
    B. Decimal System  
    C. Binary System  
@@ -1918,7 +2041,7 @@
 
    </details>
 
-48. **________ are the two symbols present in the binary number system.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+51. **________ are the two symbols present in the binary number system.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. 1 and 2  
    B. 0 and 1  
    C. 8 and 9  
@@ -1948,7 +2071,7 @@
 
    </details>
 
-49. **How many unique signs could be specified by using ASCII-8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+52. **How many unique signs could be specified by using ASCII-8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 128  
    B. 256  
    C. 512  
@@ -1983,7 +2106,7 @@
 
    </details>
 
-50. **Which one of the following is equivalent hexadecimal number of (734)_8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+53. **Which one of the following is equivalent hexadecimal number of (734)_8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. C1D  
    B. D1C  
    C. 1CD  
@@ -2017,7 +2140,7 @@
 
    </details>
 
-51. **A nibble is equal to:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+54. **A nibble is equal to:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) 4-bits  
    B) 6-bits  
    C) 8-bits  
@@ -2053,7 +2176,7 @@
 
    </details>
 
-52. **দশমিক পদ্ধতির সংখ্যা 300_{(10)} কে Hexadecimal এ রূপান্তর করলে কত হবে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+55. **দশমিক পদ্ধতির সংখ্যা 300_{(10)} কে Hexadecimal এ রূপান্তর করলে কত হবে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) \text{C}3_{(16)}  
    B) 12\text{C}_{(16)}  
    C) \text{C}2_{(16)}  
@@ -2093,7 +2216,7 @@
 
    </details>
 
-53. **10101111 ও 00110011 এর Bitwise OR এর ফলাফল কত?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+56. **10101111 ও 00110011 এর Bitwise OR এর ফলাফল কত?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) 10111111  
    B) 00100011  
    C) 01010101  
@@ -2136,7 +2259,7 @@
 
    </details>
 
-54. **(\text{B12})_{16} + (\text{5CA})_{16} = ?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+57. **(\text{B12})_{16} + (\text{5CA})_{16} = ?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) (10\text{DC})_{16}  
    (b) (\text{AFDC})_{16}  
    (c) (1\text{FDC})_{16}  
@@ -2171,7 +2294,7 @@
 
    </details>
 
-55. **What is the largest decimal value that can be represented by 12 bits?** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+58. **What is the largest decimal value that can be represented by 12 bits?** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
    (a) 1024  
    (b) 2048  
    (c) 2095  
@@ -2206,7 +2329,7 @@
 
    </details>
 
-56. **Number of bits in 'BCD' code used in computing are-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+59. **Number of bits in 'BCD' code used in computing are-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) seven bits  
    B) twelve bits  
    C) eighteen bits  
@@ -2246,7 +2369,7 @@
 
    </details>
 
-57. **What is the binary of (68)_{10}?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+60. **What is the binary of (68)_{10}?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) 01000100  
    B) 10000100  
    C) 00100100  
@@ -2283,7 +2406,7 @@
 
    </details>
 
-58. **1(one) nibble equal to—** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
+61. **1(one) nibble equal to—** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
    A) 1 but  
    B) 2-bit  
    C) 4-bit  
@@ -2319,7 +2442,7 @@
 
    </details>
 
-59. **(2019)_{10} in Binary is ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
+62. **(2019)_{10} in Binary is ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
    A) 0000011111100010  
    B) 0000001111110011  
    C) 0000001111110010  
@@ -2359,7 +2482,7 @@
 
    </details>
 
-60. **(11100010)_2 has a decimal value of ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
+63. **(11100010)_2 has a decimal value of ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
    A) 252  
    B) 225  
    C) 226  
@@ -2394,7 +2517,7 @@
 
    </details>
 
-61. **For some base r, the digits which are allowed in its representation are?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+64. **For some base r, the digits which are allowed in its representation are?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Digit from 1 to r  
    B) Digit from 0 to r-1  
    C) Digit from 1 to r-1  
@@ -2427,7 +2550,7 @@
 
    </details>
 
-62. **How many 1's will there be in the binary representation of the following expression (assume a 16-bit number)? 12 + 64 + 128 + 256 + 1024** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
+65. **How many 1's will there be in the binary representation of the following expression (assume a 16-bit number)? 12 + 64 + 128 + 256 + 1024** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
    (a) 10  
    (b) 8  
    (c) 6  
@@ -2463,7 +2586,7 @@
 
    </details>
 
-63. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+66. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) 0000011111100010  
    (b) 0000001111110011  
    (c) 0000001111110010  
@@ -2497,7 +2620,7 @@
 
    </details>
 
-64. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+67. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) 252  
    (b) 225  
    (c) 226  
@@ -2529,7 +2652,7 @@
 
    </details>
 
-65. **The Ex-OR of this string 01010101 with 11111111 is ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+68. **The Ex-OR of this string 01010101 with 11111111 is ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) 10101010  
    B) 00110100  
    C) 01010101  
@@ -2573,7 +2696,7 @@
 
    </details>
 
-66. **How many numerical bits of ASCII -8 codes?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
+69. **How many numerical bits of ASCII -8 codes?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
    A) 2  
    B) 4  
    C) 8  
@@ -2608,7 +2731,7 @@
 
    </details>
 
-67. **How many bits in Unicode?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+70. **How many bits in Unicode?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) 4  
    B) 8  
    C) 16  
@@ -2642,7 +2765,7 @@
 
    </details>
 
-68. **On which number system computer does not work?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
+71. **On which number system computer does not work?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
    A) Binary  
    B) Decimal  
    C) Octal  
@@ -2671,7 +2794,7 @@
 
    </details>
 
-69. **On which number system does computer work?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+72. **On which number system does computer work?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    (a) Binary  
    (b) Decimal  
    (c) Octal  
@@ -2698,7 +2821,7 @@
 
    </details>
 
-70. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
+73. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
    A) 5A0  
    B) 7A0  
    C) 5E0  
@@ -2737,7 +2860,7 @@
 
    </details>
 
-71. **When we subtract 3 from 2, the answer is-** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
+74. **When we subtract 3 from 2, the answer is-** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
    A) 0001  
    B) 1101  
    C) 0101  
@@ -2776,7 +2899,7 @@
 
    </details>
 
-72. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+75. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 256  
    (b) 511  
    (c) 510  
@@ -2809,7 +2932,7 @@
 
    </details>
 
-73. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+76. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) 3BD  
    (b) 3DB  
    (c) 3CB  
@@ -2850,9 +2973,7 @@
 
    </details>
 
-## Logic Gates & Universal Gates (24)
-
-### Core Logic Gates & Universal Gates (23)
+## Logic Gates & Universal Gates (25)
 
 1. **Which of the following pairs of logic gates are widely classified as "Universal Gates" because they can replace any other logic gate?** *[Officer (IT) 2026 nipu bhai mcq 211], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 805]*  
    (a) AND and OR  
@@ -3073,7 +3194,90 @@
 
    </details>
 
-7. **3 ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট 0 হলে আউটপুট কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+7. **What is the lowest number of NAND gates required to make an inverter?[ একটি ইনভার্টার (NOT Gate) তৈরি করতে সর্বনিম্ন কয়টি NAND গেট প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: a — 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1.** Joining both inputs of a single NAND gate together gives $Y = (A \cdot A)' = A'$, which is an inverter (NOT gate).
+
+   A *NAND gate* is an AND gate followed by a NOT: output is 0 only when all inputs are 1. If the same signal A is fed to both inputs:
+   - A = 0 → NAND(0, 0) = 1
+   - A = 1 → NAND(1, 1) = 0
+
+   That is exactly the NOT truth table, so one NAND gate is enough. (Another way: tie one input permanently to logic 1; then $(A \cdot 1)' = A'$.)
+
+   Why the others are wrong:
+   - **(b) 2:** two NAND gates in series give back A (NOT of NOT), or form an AND gate.
+   - **(c) 3:** three NAND gates are needed for an OR gate.
+   - **(d) 4:** four NAND gates are needed for an XOR gate.
+
+   **Remember for the exam**
+
+   | Gate to build | NAND gates needed | NOR gates needed |
+   |---|---|---|
+   | NOT | 1 | 1 |
+   | AND | 2 | 3 |
+   | OR | 3 | 2 |
+   | NOR | 4 | 1 |
+   | NAND | 1 | 4 |
+   | XOR | 4 | 5 |
+   | XNOR | 5 | 4 |
+
+   - NAND and NOR are called *universal gates* because any logic circuit can be built using only one of them.
+
+   </details>
+
+8. **৩ ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট ০ হলে আউটপুট কত?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+   ক. ০  
+   খ. ১  
+   গ. ৩  
+   ঘ. কোনটিই নয়
+
+   answer: খ — ১  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 1.** A NAND gate gives 0 only when **all** its inputs are 1. If even one input is 0, the output is 1.
+
+   **NAND** means NOT-AND. It first does AND and then inverts the result. For three inputs, $Y = \overline{A \cdot B \cdot C}$. If one input is 0, the AND part becomes 0 (because anything × 0 = 0), and inverting 0 gives **1**. The other two inputs do not matter.
+
+   | A | B | C | A·B·C | Y = NAND |
+   |---|---|---|---|---|
+   | 0 | x | x | 0 | 1 |
+   | 1 | 1 | 1 | 1 | 0 |
+
+   (x = 0 or 1, "don't care".)
+
+   **Why the other options are wrong**
+
+   - (ক) 0 — needs all three inputs to be 1.
+   - (গ) 3 — a logic gate output can only be 0 or 1.
+   - (ঘ) none of these — (খ) is correct.
+
+   **Remember for the exam**
+
+   | Gate | Output is 1 when… | Output is 0 when… |
+   |---|---|---|
+   | AND | all inputs 1 | any input 0 |
+   | OR | any input 1 | all inputs 0 |
+   | NAND | any input 0 | all inputs 1 |
+   | NOR | all inputs 0 | any input 1 |
+   | XOR | odd number of 1s | even number of 1s |
+
+   - NAND and NOR are **universal gates**: any circuit can be built using only one of them.
+   - A NAND with its inputs tied together works as a NOT gate.
+
+   </details>
+
+9. **3 ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট 0 হলে আউটপুট কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. 0  
    খ. 3  
    গ. 1  
@@ -3112,7 +3316,7 @@
 
    </details>
 
-8. **Universal logic gate is:** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+10. **Universal logic gate is:** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) NAND, XOR  
    (b) NOR, XOR  
    (c) NOR, OR  
@@ -3142,7 +3346,7 @@
 
    </details>
 
-9. **The logic gate that will have a Low output then any one of its inputs is High is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+11. **The logic gate that will have a Low output then any one of its inputs is High is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) NAND gate  
    (খ) AND gate  
    (গ) NOR gate  
@@ -3179,7 +3383,7 @@
 
    </details>
 
-10. **Which one of the following is correct logic operation?** *[BDCCL 2022 nipu bhai mcq 229]*  
+12. **Which one of the following is correct logic operation?** *[BDCCL 2022 nipu bhai mcq 229]*  
    (a) A + A = 1  
    (b) AA = 0  
    (c) A + 1 = 1  
@@ -3216,7 +3420,7 @@
 
    </details>
 
-11. **In which logic gate output is 1 when all inputs are zero?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+13. **In which logic gate output is 1 when all inputs are zero?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. AND  
    খ. NAND  
    গ. OR  
@@ -3248,7 +3452,7 @@
 
    </details>
 
-12. **\overline{A}\overline{B}\overline{C}(\overline{A} + \overline{B} + \overline{C}) Which is the simplified form of this?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
+14. **\overline{A}\overline{B}\overline{C}(\overline{A} + \overline{B} + \overline{C}) Which is the simplified form of this?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) \bar{A} + \bar{B} + \bar{C}  
    b) \bar{A}\bar{B}\bar{C}  
    c) \overline{ABC}  
@@ -3285,7 +3489,7 @@
 
    </details>
 
-13. **A technician testing a logic circuit sees that the output of a particular INVERTER is stuck LOW while its input is pulsing. Which one of the following is the possible reason for this faulty operation?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+15. **A technician testing a logic circuit sees that the output of a particular INVERTER is stuck LOW while its input is pulsing. Which one of the following is the possible reason for this faulty operation?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    a) The output of the INVERTER is internally grounded  
    b) The output of the INVERTER is externally grounded  
    c) The input being driven by output of the INVERTER is internally grounded  
@@ -3317,7 +3521,7 @@
 
    </details>
 
-14. **A jet aircraft employs a system for monitoring the rpm, pressure and temperature values of its engines using sensors that operate as described below. A logic circuit controls a cockpit warning light, and a HIGH at the output W activates the warning light. What engine condition will give a warning to the pilot?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*
+16. **A jet aircraft employs a system for monitoring the rpm, pressure and temperature values of its engines using sensors that operate as described below. A logic circuit controls a cockpit warning light, and a HIGH at the output W activates the warning light. What engine condition will give a warning to the pilot?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*
    - RPM sensor (R) output = 0 only when speed < 4800 rpm
    - Pressure sensor (P) output = 0 only when pressure < 220 psi
    - Temperature sensor (T) output = 0 only when temperature < 200°F
@@ -3360,7 +3564,7 @@
 
    </details>
 
-15. **Write the name of the Gate:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+17. **Write the name of the Gate:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
    A) NOR  
    B) OR  
    C) NAND  
@@ -3396,7 +3600,7 @@
 
    </details>
 
-16. **The OR, XOR & AND functions can be performed by ____ of the computer in a CPU.** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+18. **The OR, XOR & AND functions can be performed by ____ of the computer in a CPU.** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) ALU  
    B) CU  
    C) Memory  
@@ -3434,7 +3638,7 @@
 
    </details>
 
-17. **If A is "10110110", B is "11100000" and C is "10100000", which of the following options is suitable?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+19. **If A is "10110110", B is "11100000" and C is "10100000", which of the following options is suitable?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) C = A or B  
    (b) C = ~A  
    (c) C = ~B  
@@ -3472,7 +3676,7 @@
 
    </details>
 
-18. **When two variables are logically compared, the logic gate that tests the equivalence is–** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+20. **When two variables are logically compared, the logic gate that tests the equivalence is–** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) XNOR  
    B) XOR  
    C) AND  
@@ -3511,7 +3715,7 @@
 
    </details>
 
-19. **Which of the following options is suitable, if A is “10110110”, B is “11100000” and C is “10100000”?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [nipu bhai mcq 661]*  
+21. **Which of the following options is suitable, if A is “10110110”, B is “11100000” and C is “10100000”?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [nipu bhai mcq 661]*  
    A) C=A or B  
    B) C=\bar{A}  
    C) C=\bar{B}  
@@ -3547,7 +3751,7 @@
 
    </details>
 
-20. **Which is the universal gate?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+22. **Which is the universal gate?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    A) NOR  
    B) AND  
    C) NOT  
@@ -3588,7 +3792,7 @@
 
    </details>
 
-21. **Binary circuit elements have** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 718]*  
+23. **Binary circuit elements have** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 718]*  
    A) One stable state  
    B) two stable state  
    C) Three stable state  
@@ -3620,7 +3824,7 @@
 
    </details>
 
-22. **NAND gates are preferred over other because these ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+24. **NAND gates are preferred over other because these ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Have lower function area  
    b. Can be used to make any gate  
    c. Consume least electronic power  
@@ -3649,7 +3853,7 @@
 
    </details>
 
-23. **The minimum number of NAND gates required to implement an OR gate is** *[49th Special BCS nipu bhai mcq 227], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+25. **The minimum number of NAND gates required to implement an OR gate is** *[49th Special BCS nipu bhai mcq 227], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -3692,44 +3896,7 @@
 
    </details>
 
-### Off-topic / Misplaced Content (1)
-
-1. **What is the name of the following symbol?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
-   a) FET  
-   b) JFET  
-   c) Schottky Diode  
-   d) SCR
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: cannot be decided.** The question asks for "the following symbol", but the symbol figure is missing from the source, so none of the options can be confirmed.
-
-   All four options are semiconductor devices with different circuit symbols. Here is how to tell them apart when the figure is shown:
-
-   - **FET (Field-Effect Transistor)** — a transistor controlled by voltage on its *gate*. Its three terminals are **Gate, Drain, Source**. The generic FET/MOSFET symbol shows the gate as a separate plate (insulated by oxide in a MOSFET).
-   - **JFET (Junction FET)** — a type of FET. Its symbol is a vertical channel line with the gate drawn as an **arrow touching the channel**. The arrow points **in** for an N-channel JFET and **out** for a P-channel JFET.
-   - **Schottky diode** — a metal-semiconductor diode with very low forward voltage (about 0.2–0.3 V) and very fast switching. Its symbol is a normal diode (triangle + bar) whose bar has **small "S"-shaped hooks** at both ends.
-   - **SCR (Silicon Controlled Rectifier, thyristor)** — a four-layer PNPN switch. Its symbol is a diode symbol (**Anode, Cathode**) with an extra **gate lead** coming out at the cathode side.
-
-   **Remember for the exam:**
-
-   | Device | Terminals | Symbol clue |
-   |---|---|---|
-   | BJT | Base, Collector, Emitter | Arrow on the emitter |
-   | JFET | Gate, Drain, Source | Arrow on the gate touching the channel |
-   | MOSFET | Gate, Drain, Source (+ Body) | Gate drawn separate from channel |
-   | Schottky diode | Anode, Cathode | Bar with S-shaped hooks |
-   | Zener diode | Anode, Cathode | Bar with bent (Z-shaped) ends |
-   | SCR | Anode, Cathode, Gate | Diode + gate lead |
-
-   - SCR conducts only after a gate pulse and stays ON until the current falls below the holding current.
-
-   </details>
-
-## Boolean Algebra & Simplification (13)
+## Boolean Algebra & Simplification (16)
 
 1. **The expression A + A' B simplifies to:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
    (a) A  
@@ -3848,7 +4015,52 @@
 
    </details>
 
-4. **What is the simplified form of ((A' + C) · (B + D'))'?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+4. **(b) Simplify using K-map. F(A,B,C) = A'BC' + A'BC + AB'C' + AB'C + ABC' + ABC** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 231]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: F = A + B.** The six terms are minterms 2, 3, 4, 5, 6 and 7. On the K-map they form two groups of four: the whole A = 1 row (gives **A**) and the two columns where B = 1 (gives **B**). So $F = A + B$.
+
+   **Step 1: write the minterms.** Put 1 for a plain variable and 0 for a complemented one:
+
+   | Term | A B C | Minterm |
+   |---|---|---|
+   | A'BC' | 0 1 0 | m2 |
+   | A'BC | 0 1 1 | m3 |
+   | AB'C' | 1 0 0 | m4 |
+   | AB'C | 1 0 1 | m5 |
+   | ABC' | 1 1 0 | m6 |
+   | ABC | 1 1 1 | m7 |
+
+   So $F = \Sigma m(2, 3, 4, 5, 6, 7)$. Only m0 and m1 (A'B'C' and A'B'C) are 0.
+
+   **Step 2: fill the 3-variable K-map.** A *Karnaugh map* (K-map) is a grid where neighbouring cells differ in only one variable. The columns follow Gray code order 00, 01, 11, 10.
+
+   | A \ BC | 00 | 01 | 11 | 10 |
+   |---|---|---|---|---|
+   | **0** | 0 | 0 | 1 | 1 |
+   | **1** | 1 | 1 | 1 | 1 |
+
+   **Step 3: group the 1s** in the largest possible groups of 1, 2, 4 or 8 adjacent cells:
+
+   - Group 1 — the whole bottom row (m4, m5, m7, m6): here A = 1 always, while B and C change. Term: **A**.
+   - Group 2 — columns BC = 11 and BC = 10 (m3, m2, m7, m6): here B = 1 always, while A and C change. Term: **B**.
+
+   Groups may overlap (m6, m7 are in both). Every 1 is covered, so $F = A + B$.
+
+   **Check with algebra:** $A'B(C' + C) + AB'(C' + C) + AB(C' + C) = A'B + AB' + AB = A + B$.
+
+   **Remember for the exam:**
+
+   - A group of $2^k$ cells removes $k$ variables (pair → 1 variable, quad → 2, octet → 3).
+   - Cells on opposite edges are adjacent (the map wraps around).
+   - SOP: group 1s; POS: group 0s. Here, grouping the 0s gives $F = (A + B)$ directly.
+   - Don't-care (X) cells may be used as 1 or 0, whichever makes bigger groups.
+
+   </details>
+
+5. **What is the simplified form of ((A' + C) · (B + D'))'?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3876,7 +4088,63 @@
 
    </details>
 
-5. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
+6. **In a 3-input logic circuit (inputs A, B, and** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 436]]*  
+   C) , the output F is 1 if at least two or all three inputs are  
+   1.  
+   (a) Construct the truth table.  
+   (b) Use the truth table to find the POS (Product of Sums) expression using K-map simplification.
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: $F = (A+B)(B+C)(A+C)$.** This is the 3-input **majority function**: the output is 1 when two or three inputs are 1, so it is 0 only at ABC = 000, 001, 010 and 100.
+
+   **(a) Truth table**
+
+   | A | B | C | F |
+   |---|---|---|---|
+   | 0 | 0 | 0 | 0 |
+   | 0 | 0 | 1 | 0 |
+   | 0 | 1 | 0 | 0 |
+   | 0 | 1 | 1 | 1 |
+   | 1 | 0 | 0 | 0 |
+   | 1 | 0 | 1 | 1 |
+   | 1 | 1 | 0 | 1 |
+   | 1 | 1 | 1 | 1 |
+
+   So $F = \Sigma m(3,5,6,7) = \Pi M(0,1,2,4)$. A **maxterm** ($M$) is a row where the output is 0.
+
+   **(b) POS by K-map**
+
+   For a **Product of Sums (POS)**, we group the **0s** of the K-map. Each group gives one sum (OR) term. In that term, a variable that is 0 in the group is written plain, and a variable that is 1 is written complemented.
+
+   | A \ BC | 00 | 01 | 11 | 10 |
+   |---|---|---|---|---|
+   | **0** | 0 (M0) | 0 (M1) | 1 | 0 (M2) |
+   | **1** | 0 (M4) | 1 | 1 | 1 |
+
+   Step 1: Group M0 and M1 (A = 0, B = 0, C changes) → $(A + B)$.
+   Step 2: Group M0 and M2 (A = 0, C = 0, B changes; the K-map wraps around) → $(A + C)$.
+   Step 3: Group M0 and M4 (B = 0, C = 0, A changes) → $(B + C)$.
+
+   All four 0s are covered, so
+
+   $$F = (A+B)(A+C)(B+C)$$
+
+   Check: at ABC = 011, every bracket is 1, so F = 1. At ABC = 100, $(B+C) = 0$, so F = 0. Correct.
+
+   **Remember for the exam**
+
+   - SOP groups the 1s; POS groups the 0s.
+   - Majority function SOP: $F = AB + BC + AC$; POS: $(A+B)(B+C)(A+C)$.
+   - In a POS term, 0 → plain variable, 1 → complemented (the opposite of SOP).
+   - Groups must have 1, 2, 4 or 8 cells, and edges of the K-map wrap around.
+
+   </details>
+
+7. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) A + B + C  
    b) AB + BC  
    c) A+BC  
@@ -3909,7 +4177,7 @@
 
    </details>
 
-6. **Which one of the following has the truth value FALSE for the variables A=TRUE and B=TRUE and C=TRUE?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
+8. **Which one of the following has the truth value FALSE for the variables A=TRUE and B=TRUE and C=TRUE?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
    a. A\bar{B}C + \bar{A}BC  
    b. X = A.\bar{B} + \bar{A}.B  
    c. (AC + \bar{B})(\bar{A} + (B \oplus C))  
@@ -3941,7 +4209,7 @@
 
    </details>
 
-7. **Which of the logic expressions is equivalent to the digital circuit shown in the figure?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+9. **Which of the logic expressions is equivalent to the digital circuit shown in the figure?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    a. X = A.B + \overline{A}.\overline{B}  
    b. X = A.B + \bar{A}.\bar{B}  
    c. X = A.\bar{B} + \bar{A}.B  
@@ -3976,7 +4244,44 @@
 
    </details>
 
-8. **Which of the following logic expressions represents the logic diagram shown?** *[Officer (IT) 2020 nipu bhai mcq 211]*  
+10. **Which one is not correct?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. A+0=A  
+   খ. A.1=A  
+   গ. A+A'=1  
+   ঘ. A.A'=1
+
+   answer: ঘ — A.A'=1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) A.A' = 1.** This identity is false. A variable ANDed with its own complement is always **0**, so the correct law is A·A' = 0.
+
+   In Boolean algebra a variable can only be 0 or 1, and A' (the *complement* or NOT of A) is always the opposite value. AND gives 1 only when both inputs are 1. Since A and A' can never both be 1 at the same time, A·A' is always 0. OR gives 1 when at least one input is 1, and one of A or A' is always 1, so A + A' = 1.
+
+   | A | A' | A·A' | A + A' |
+   |---|---|---|---|
+   | 0 | 1 | 0 | 1 |
+   | 1 | 0 | 0 | 1 |
+
+   **Why the other options are correct identities:**
+   - (ক) A + 0 = A: identity law for OR.
+   - (খ) A·1 = A: identity law for AND.
+   - (গ) A + A' = 1: complement law for OR.
+
+   **Remember for the exam:**
+
+   | Law | OR form | AND form |
+   |---|---|---|
+   | Identity | A + 0 = A | A·1 = A |
+   | Null (domination) | A + 1 = 1 | A·0 = 0 |
+   | Complement | A + A' = 1 | A·A' = 0 |
+   | Idempotent | A + A = A | A·A = A |
+   | Absorption | A + AB = A | A(A + B) = A |
+
+   </details>
+
+11. **Which of the following logic expressions represents the logic diagram shown?** *[Officer (IT) 2020 nipu bhai mcq 211]*  
    ![Logic diagram of two gate inputs A and B](images/dld-p211-q60-logic-diagram.jpg)
 
    (a) $X = A\overline{B} + \overline{A}B$  
@@ -4013,7 +4318,7 @@
 
    </details>
 
-9. **What is the simplified form of A'B'C'(A' + B' + C')?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+12. **What is the simplified form of A'B'C'(A' + B' + C')?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    (a) A' + B' + C'  
    (b) A'B'C'  
    (c) (ABC)'  
@@ -4045,7 +4350,7 @@
 
    </details>
 
-10. **According to Boolean algebra the value of (A + AB).(B + AB) is ---** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+13. **According to Boolean algebra the value of (A + AB).(B + AB) is ---** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    (a) A  
    (b) B  
    (c) AB  
@@ -4084,7 +4389,7 @@
 
    </details>
 
-11. **According to Boolean algebra the value of: (A + AB) \cdot (B + AB) is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
+14. **According to Boolean algebra the value of: (A + AB) \cdot (B + AB) is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
    A) A  
    B) B  
    C) AB  
@@ -4122,7 +4427,7 @@
 
    </details>
 
-12. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
+15. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
    (a) X.Y  
    (b) X.Y'  
    (c) X'Y'  
@@ -4161,7 +4466,7 @@
 
    </details>
 
-13. **Which of the following is the simplified version of boolean function** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+16. **Which of the following is the simplified version of boolean function** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
    F = Y (X + XY)? (49th Special BCS-2025 Computer Science (971)) [nipu bhai mcq 838]
 
    (a) X  
@@ -4199,7 +4504,7 @@
 
    </details>
 
-## Sequential Circuits (Flip-Flops) (13)
+## Sequential Circuits (Flip-Flops) (14)
 
 1. **In a JK flip-flop, if J = 0, K = 1 and the current state is Q = 1, what will be the next output after one clock pulse?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
    (a) Q will remain 1; Q' will remain 0  
@@ -4411,7 +4716,50 @@
 
    </details>
 
-7. **A basic memory storage element in a digital system is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+7. **In which flip-flop will be the next output?[ কোন ফ্লিপ-ফ্লপে পরবর্তী আউটপুট (Next Output) নির্ধারিত হবে? ] __D-input__
+
+__Q = next output__
+
+1
+
+1
+
+0
+
+0** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499-500]]*
+   (a) S-R
+   (b) J-K
+   (c) D
+   (d) T
+
+   answer: c — D  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) D.** In a D flip-flop the next output is simply the present D input: $Q_{n+1} = D$. The table in the question (D = 1, 1, 0, 0 and Q = 1, 1, 0, 0) shows exactly this.
+
+   A *flip-flop* is a 1-bit memory circuit that changes its stored value only on a clock edge. The *D (Data or Delay) flip-flop* has one data input D. On the clock edge, whatever is on D is copied to Q and held until the next edge. So the next state does not depend on the old state at all.
+
+   Why the others are wrong:
+   - **(a) S-R:** the next state depends on S, R and the old Q ($Q_{n+1} = S + R'Q$), and S = R = 1 is not allowed.
+   - **(b) J-K:** $Q_{n+1} = JQ' + K'Q$; J = K = 1 toggles the output, so Q is not just a copy of one input.
+   - **(d) T:** $Q_{n+1} = T \oplus Q$; T = 1 flips the old value, T = 0 keeps it.
+
+   **Remember for the exam**
+
+   | Flip-flop | Characteristic equation | Special behaviour |
+   |---|---|---|
+   | SR | $Q_{n+1} = S + R'Q$ | S = R = 1 invalid |
+   | JK | $Q_{n+1} = JQ' + K'Q$ | J = K = 1 toggles; race-around in level-triggered JK |
+   | D | $Q_{n+1} = D$ | Used in registers, delay by one clock |
+   | T | $Q_{n+1} = T \oplus Q$ | Used in counters, divides frequency by 2 |
+
+   - A JK flip-flop with J = K = 1 behaves as a T flip-flop; a JK with K = J' behaves as a D flip-flop.
+
+   </details>
+
+8. **A basic memory storage element in a digital system is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) Flip-flop  
    (b) Counter  
    (c) Multiplexer  
@@ -4439,7 +4787,7 @@
 
    </details>
 
-8. **Which one is the output of the following digital logic circuit?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)]*
+9. **Which one is the output of the following digital logic circuit?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)]*
    ```
    A ---------------------+-----------------+
    |                 |
@@ -4496,7 +4844,7 @@
 
    </details>
 
-9. **A binary counter is being pulsed by a 256 kHz clock signal. The output frequency from the last flip flop is 2kHz. Which one of the following is the counting range?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+10. **A binary counter is being pulsed by a 256 kHz clock signal. The output frequency from the last flip flop is 2kHz. Which one of the following is the counting range?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    a) 0 to 255  
    b) 0 to 128  
    c) 0 to 127  
@@ -4534,7 +4882,7 @@
 
    </details>
 
-10. **How much data a flip flop can store?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+11. **How much data a flip flop can store?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) 4-bit data  
    b) 1-bit data  
    c) 3-bit data  
@@ -4561,7 +4909,7 @@
 
    </details>
 
-11. **যে বর্তনী ১-বিট ডাটা সংরক্ষণ করতে পারে তা হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+12. **যে বর্তনী ১-বিট ডাটা সংরক্ষণ করতে পারে তা হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) রেজিস্টার  
    B) এনকোডার  
    C) ডিকোডার  
@@ -4595,7 +4943,7 @@
 
    </details>
 
-12. **A register circuit is not used in** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+13. **A register circuit is not used in** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    (a) digital clocks  
    (b) computers  
    (c) RAM  
@@ -4623,7 +4971,7 @@
 
    </details>
 
-13. **The main difference between a latch (L) and a flip flop (FF) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
+14. **The main difference between a latch (L) and a flip flop (FF) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
    (a) FF is level-triggered, L is edge-triggered  
    (b) FF is edge-triggered, L is level-triggered  
    (c) FF cannot store data but L can  
@@ -4661,263 +5009,7 @@
 
    </details>
 
-## Digital Logic & Number Systems (6)
-
-### Core Digital Logic & Number Systems (4)
-
-1. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal? [ একটি 32-bit register-এ থাকা hexadecimal মান ABCD কে logically right shift করা হলো 2 bit। তাহলে resulting hexadecimal মান কোনটি হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
-   (a) 2AF3  
-   (b) 6AF3  
-   (c) AF34  
-   (d) EAF3
-
-   answer: a — 2AF3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 2AF3.** A logical right shift by 2 moves every bit two places to the right and fills the two empty left bits with 0, which divides the unsigned value by 4.
-
-   *Logical shift* means the new bits that come in are always 0 (unlike an *arithmetic* shift, which copies the sign bit). In a 32-bit register, ABCD is stored as 0000ABCD; the upper zeros stay zero after a right shift, so we only need the low 16 bits.
-
-   **Step 1:** Write each hex digit as 4 bits.
-
-   | Hex | A | B | C | D |
-   |---|---|---|---|---|
-   | Binary | 1010 | 1011 | 1100 | 1101 |
-
-   So ABCD = `1010 1011 1100 1101`.
-
-   **Step 2:** Shift right by 2. The two rightmost bits (`01`) fall off, and two 0s enter on the left:
-   `0010 1010 1111 0011`
-
-   **Step 3:** Regroup in fours and convert back: 0010 = 2, 1010 = A, 1111 = F, 0011 = 3. Result = **2AF3**.
-
-   Check: ABCD (hex) = 43981, and 43981 ÷ 4 = 10995 (remainder dropped) = 2AF3 (hex).
-
-   **Why the other options are wrong:**
-   - **(b) 6AF3:** would need a 1 shifted in at bit 14; a logical shift brings in only 0s.
-   - **(c) AF34:** this is ABCD shifted *left* by 2 (and cut to 16 bits).
-   - **(d) EAF3:** this is the *arithmetic* right shift of a 16-bit ABCD, which copies the sign bit 1 into the empty places.
-
-   **Remember for the exam:**
-   - Logical right shift by n = unsigned division by 2ⁿ; logical left shift by n = multiplication by 2ⁿ.
-   - Arithmetic right shift keeps the sign bit, so it works for signed (2's complement) numbers.
-   - Circular shift (rotate) puts the bits that fall off back on the other end.
-
-   </details>
-
-2. **Which of the following is the Octal equivalent of the hexadecimal number 7B5? [ নিচের হেক্সাডেসিমাল সংখ্যা 7B5-এর সমতুল্য অক্টাল সংখ্যা কী হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
-   (a) 735  
-   (b) 7551  
-   (c) 3665  
-   (d) 7561
-
-   answer: c — 3665  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 3665.** Convert hex to binary (4 bits per digit), then regroup the bits in threes from the right to get octal.
-
-   Hexadecimal is base 16 and octal is base 8. Both are powers of 2 (16 = 2⁴, 8 = 2³), so binary is the easy bridge between them.
-
-   **Step 1:** Hex to binary, 4 bits per digit.
-
-   | Hex | 7 | B | 5 |
-   |---|---|---|---|
-   | Binary | 0111 | 1011 | 0101 |
-
-   So 7B5 = `011110110101`.
-
-   **Step 2:** Group into 3 bits from the right: `011 110 110 101`.
-
-   **Step 3:** Each group to one octal digit: 011 = 3, 110 = 6, 110 = 6, 101 = 5. Result = **3665** (octal).
-
-   Check through decimal: 7B5 = 7×256 + 11×16 + 5 = 1973, and 3×512 + 6×64 + 6×8 + 5 = 1536 + 384 + 48 + 5 = 1973. Both match.
-
-   **Why the other options are wrong:**
-   - **(a) 735, (b) 7551, (d) 7561:** none of these equals 1973 in decimal; they come from mixing up the groups or treating hex digits as octal digits.
-
-   **Remember for the exam:**
-   - 1 octal digit = 3 bits; 1 hex digit = 4 bits.
-   - Group bits from the **right** for the integer part, and add leading zeros to fill the last group.
-   - Hex letters: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
-   - Hex to octal and octal to hex always go through binary.
-
-   </details>
-
-3. **What is the result of the binary sum?[ নিচের বাইনারি যোগফলের ফলাফল কত? ] 10101 + 1011** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
-   (a) 10000  
-   (b) 101010  
-   (c) 100000  
-   (d) 111100
-
-   answer: c — 100000  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 100000.** 10101 is 21 and 1011 is 11 in decimal; 21 + 11 = 32, and 32 in binary is 100000.
-
-   Binary addition follows four simple rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 10 (write 0, carry 1). Also 1 + 1 + 1 = 11 (write 1, carry 1).
-
-   Column by column, right to left:
-
-   ```text
-      carry: 1 1 1 1 1
-               1 0 1 0 1
-           +   0 1 0 1 1
-           -------------
-             1 0 0 0 0 0
-   ```
-
-   - Bit 0: 1 + 1 = 10, write 0, carry 1.
-   - Bit 1: 0 + 1 + 1 = 10, write 0, carry 1.
-   - Bit 2: 1 + 0 + 1 = 10, write 0, carry 1.
-   - Bit 3: 0 + 1 + 1 = 10, write 0, carry 1.
-   - Bit 4: 1 + 0 + 1 = 10, write 0, carry 1.
-   - The last carry becomes the leading 1: **100000**.
-
-   **Why the other options are wrong:**
-   - **(a) 10000** = 16, **(b) 101010** = 42, **(d) 111100** = 60. None equals 32.
-
-   **Remember for the exam:**
-   - Powers of 2: 2⁵ = 32 = 100000, 2⁶ = 64 = 1000000.
-   - Binary subtraction is usually done by adding the 2's complement.
-   - A half adder adds 2 bits; a full adder adds 2 bits plus a carry-in.
-
-   </details>
-
-4. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (a) Decimal  
-   (b) Octal  
-   (c) Binary  
-   (d) Hexadecimal
-
-   answer: c — Binary  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Binary.** A computer's circuits have only two stable states (on/off, high/low voltage), so everything inside is stored and processed as 0s and 1s.
-
-   The *binary* number system is base 2: it uses only the digits 0 and 1. Each digit is called a *bit*. Electronic switches (transistors) are either on or off, which maps perfectly to 1 and 0. Numbers, text, pictures and instructions are all turned into bit patterns before the computer can work with them.
-
-   **Why the other options are wrong:**
-   - **(a) Decimal (base 10):** used by humans. The computer converts decimal input into binary.
-   - **(b) Octal (base 8)** and **(d) Hexadecimal (base 16):** short ways for humans to *write* long binary numbers. They are not how the hardware stores data.
-
-   **Remember for the exam:**
-
-   | System | Base | Digits | Bits per digit |
-   |---|---|---|---|
-   | Binary | 2 | 0, 1 | 1 |
-   | Octal | 8 | 0–7 | 3 |
-   | Decimal | 10 | 0–9 | – |
-   | Hexadecimal | 16 | 0–9, A–F | 4 |
-
-   - 8 bits = 1 byte; 4 bits = 1 nibble.
-   - Hex is used for memory addresses and colour codes; octal for Unix file permissions.
-
-   </details>
-
-### Off-topic / Misplaced Content (2)
-
-1. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree.The binary search tree uses the usual ordering on natural numbers.What is the in-order traversal sequence of the resultant tree?[ যদি ৭, ৫, ১, ৮, ৩, ৬, ০, ৯, ৪, ২ সংখ্যাগুলো এই ক্রম অনুযায়ী একটি খালি বাইনারি সার্চ ট্রিতে (BST) প্রবেশ করানো হয়, তবে ইন-অর্ডার ট্রাভার্সাল (In-order traversal) সিকোয়েন্স কী হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
-   (a) 9 8 6 4 2 3 0 1 5 7  
-   (b) 0 2 4 3 1 6 5 9 8 7  
-   (c) 7 5 1 0 3 2 4 6 8 9  
-   (d) 0 1 2 3 4 5 6 7 8 9
-
-   answer: d — 0 1 2 3 4 5 6 7 8 9  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 0 1 2 3 4 5 6 7 8 9.** In-order traversal of any binary search tree always visits the keys in ascending (sorted) order.
-
-   A *binary search tree (BST)* keeps every smaller key in the left subtree and every larger key in the right subtree of a node. *In-order traversal* means: visit the left subtree, then the node, then the right subtree. Because left is always smaller and right is always larger, this order prints the keys from smallest to largest. So we do not even need to draw the tree: the answer is the inserted keys sorted.
-
-   For practice, inserting 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 gives this tree:
-
-   ```text
-               7
-             /   \
-            5     8
-           / \     \
-          1   6     9
-         / \
-        0   3
-           / \
-          2   4
-   ```
-
-   In-order (left, root, right) on it gives 0 1 2 3 4 5 6 7 8 9.
-
-   **Why the other options are wrong:**
-   - **(a) 9 8 6 4 2 3 0 1 5 7:** not sorted, so it cannot be an in-order traversal of a BST.
-   - **(b) 0 2 4 3 1 6 5 9 8 7:** this is the **post-order** traversal of the tree above.
-   - **(c) 7 5 1 0 3 2 4 6 8 9:** this is the **pre-order** traversal of the tree above.
-
-   **Remember for the exam:**
-
-   | Traversal | Order | On a BST gives |
-   |---|---|---|
-   | In-order | Left, Root, Right | Sorted ascending order |
-   | Pre-order | Root, Left, Right | Root comes first |
-   | Post-order | Left, Right, Root | Root comes last |
-   | Level-order | Level by level (BFS) | Root, then each level |
-
-   - Pre-order or post-order alone can rebuild a BST, because in-order is just the sorted keys.
-
-   </details>
-
-2. **A binary search tree is constructed by inserting the numbers: 60, 25, 72, 15, 30, 68, 13, 18 in order. The number of nodes in the left sub tree is [ ৬০, ২৫, ৭২, ১৫, ৩০, ৬৮, ১৩, ১৮ এই সংখ্যাগুলো দিয়ে একটি BST তৈরি করলে বাম সাব-ট্রিতে (Left sub tree) কতটি নোড থাকবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 507]]*  
-   (a) 4  
-   (b) 5  
-   (c) 6  
-   (d) 8
-
-   answer: b — 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 5.** The root is 60; every key smaller than 60 (25, 15, 30, 13, 18) goes into its left subtree, so the left subtree has 5 nodes.
-
-   In a *binary search tree (BST)*, a new key is compared with the root: if it is smaller it goes left, if larger it goes right, and this repeats until an empty place is found. The first key inserted (60) becomes the root and never moves.
-
-   Inserting 60, 25, 72, 15, 30, 68, 13, 18 in order:
-
-   ```text
-                60
-              /    \
-            25      72
-           /  \    /
-         15   30  68
-        /  \
-      13   18
-   ```
-
-   - Left subtree of 60: 25, 15, 30, 13, 18 → **5 nodes**.
-   - Right subtree of 60: 72, 68 → 2 nodes.
-   - Shortcut: count the keys smaller than the root.
-
-   **Why the other options are wrong:**
-   - **(a) 4:** misses one of the smaller keys (often 18 or 13).
-   - **(c) 6:** counts the root itself as part of its left subtree.
-   - **(d) 8:** that is the total number of nodes in the whole tree.
-
-   **Remember for the exam:**
-   - Left subtree size of the root = number of keys smaller than the first inserted key.
-   - Height of this tree = 3 (edges on the longest path 60 → 25 → 15 → 13).
-   - In-order traversal of a BST gives sorted order: 13 15 18 25 30 60 68 72.
-   - Inserting keys already in sorted order makes a skewed BST of height n − 1.
-
-   </details>
-
-## Combinational Circuits (MUX, Decoder) (6)
+## Combinational Circuits (MUX, Decoder) (9)
 
 1. **An Encoder converts:** *[Officer (IT) 2026 nipu bhai mcq 215], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
    (a) Binary to Decimal  
@@ -5096,7 +5188,106 @@
 
    </details>
 
-6. **Which of the following is a combinational circuit?** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+6. **How many select line would be there if the inputs of a MUX are 8?[ একটি MUX (Multiplexer)-এর ইনপুট সংখ্যা ৮ হলে সিলেক্ট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+   (a) 2  
+   (b) 3  
+   (c) 4  
+   (d) 5
+
+   answer: b — 3  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3.** A multiplexer with $2^n$ inputs needs n select lines, and $2^3 = 8$, so an 8-input MUX needs 3 select lines.
+
+   A *multiplexer (MUX)* is a data selector: it has many data inputs and one output. The *select lines* carry a binary number that says which input goes to the output. With n select lines you can form $2^n$ different binary numbers, so you can choose among $2^n$ inputs. For an 8-to-1 MUX the select code 000 picks input D0, 001 picks D1, and so on up to 111, which picks D7.
+
+   Formula: number of select lines = $\log_2(\text{number of inputs}) = \log_2 8 = 3$.
+
+   Why the others are wrong:
+   - **(a) 2:** $2^2 = 4$, enough for a 4-to-1 MUX only.
+   - **(c) 4:** $2^4 = 16$, for a 16-to-1 MUX.
+   - **(d) 5:** $2^5 = 32$, for a 32-to-1 MUX.
+
+   **Remember for the exam**
+
+   | MUX | Select lines | Outputs |
+   |---|---|---|
+   | 2:1 | 1 | 1 |
+   | 4:1 | 2 | 1 |
+   | 8:1 | 3 | 1 |
+   | 16:1 | 4 | 1 |
+
+   - A *demultiplexer (DEMUX)* does the reverse: 1 input, $2^n$ outputs, n select lines.
+   - A 2^n:1 MUX can implement any Boolean function of n variables (and of n + 1 variables with one variable on the data inputs).
+   - Building a 16:1 MUX from 4:1 MUXes needs 5 of them.
+
+   </details>
+
+7. **A decoder has four input lines. How many output lines will be there?[ একটি ডিকোডারের চারটি ইনপুট লাইন আছে। এর আউটপুট লাইন কয়টি হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+   (a) 4  
+   (b) 8  
+   (c) 16  
+   (d) 32
+
+   answer: c — 16  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 16.** An n-input binary decoder has $2^n$ output lines, so 4 inputs give $2^4 = 16$ outputs.
+
+   A *decoder* is a combinational circuit that turns an n-bit binary code into exactly one active output line. Each possible input combination switches on its own output. Four input bits can form 16 different combinations (0000 to 1111), so the decoder needs 16 outputs, one for each. This is called a 4-to-16 decoder.
+
+   ![Block diagram of an N to 2 to the power N decoder with N inputs and 2^N outputs](images/dld-n-to-2n-decoder-block-diagram.jpg)
+   *Figure: An n-to-2^n decoder. Source: GeeksforGeeks.*
+
+   Why the others are wrong:
+   - **(a) 4:** same as the number of inputs; that would not cover all 16 combinations.
+   - **(b) 8:** $2^3$, the output count of a 3-to-8 decoder.
+   - **(d) 32:** $2^5$, the output count of a 5-to-32 decoder.
+
+   **Remember for the exam**
+   - Decoder: n inputs → $2^n$ outputs. Encoder: $2^n$ inputs → n outputs (reverse job).
+   - A 4-to-16 decoder can be built from two 3-to-8 decoders, or from five 2-to-4 decoders (one in front, four behind).
+   - Each decoder output is one *minterm*, so a decoder plus OR gates can implement any Boolean function.
+   - A decoder with an enable input can work as a demultiplexer.
+   - Memory address decoding uses decoders to select one memory chip or row.
+
+   </details>
+
+8. **নিম্নে অঙ্কিত 4x1 Multiplexer এর আউটপুট লিখুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 477]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer (general form):** A 4×1 multiplexer gives $Y = \overline{S_1}\,\overline{S_0}\,I_0 + \overline{S_1}\,S_0\,I_1 + S_1\,\overline{S_0}\,I_2 + S_1\,S_0\,I_3$. The figure with the actual inputs is missing from this entry, so the specific output cannot be worked out; put the given input values into this equation to get it.
+
+   A **multiplexer (MUX)** is a data selector. It has many data inputs, some select (control) lines, and one output. The select lines choose which single input is passed to the output. A MUX with $2^n$ inputs needs $n$ select lines, so a 4×1 MUX has 4 inputs ($I_0$–$I_3$) and 2 select lines ($S_1, S_0$).
+
+   ![Block diagram of a 4 to 1 multiplexer with inputs I0 to I3, select lines S0 and S1, and one output Y](images/dld-4x1-multiplexer-block-diagram.png)
+   *Figure: 4×1 multiplexer block diagram. Source: GeeksforGeeks.*
+
+   | $S_1$ | $S_0$ | Output $Y$ |
+   |---|---|---|
+   | 0 | 0 | $I_0$ |
+   | 0 | 1 | $I_1$ |
+   | 1 | 0 | $I_2$ |
+   | 1 | 1 | $I_3$ |
+
+   **How to solve such a question.** Often the inputs are tied to variables or constants (for example $I_0 = C$, $I_1 = \overline{C}$, $I_2 = 0$, $I_3 = 1$) and $A, B$ drive the select lines. Put each input into the equation above and simplify. In that example, $Y = \overline{A}\,\overline{B}C + \overline{A}B\overline{C} + AB$.
+
+   **Remember for the exam**
+
+   - $2^n$ inputs → $n$ select lines → 1 output (8×1 needs 3, 16×1 needs 4).
+   - A $2^n$×1 MUX can implement any Boolean function of $n$ variables directly, or of $n+1$ variables if the extra variable is fed to the data inputs.
+   - A **demultiplexer** does the opposite: 1 input to one of many outputs.
+   - A MUX is also called a *data selector*; a DEMUX is a *data distributor*.
+
+   </details>
+
+9. **Which of the following is a combinational circuit?** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Counter  
    (b) Flip flop  
    (c) Multiplexor  
@@ -5130,6 +5321,165 @@
    | Adder, MUX, DEMUX, encoder, decoder, comparator | Flip-flop, latch, register, counter, shift register, RAM |
 
    - Sequential circuits are *synchronous* (clocked, all flip-flops change together) or *asynchronous* (no common clock, e.g. ripple counter).
+
+   </details>
+
+## Digital Logic & Number Systems (4)
+
+1. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal? [ একটি 32-bit register-এ থাকা hexadecimal মান ABCD কে logically right shift করা হলো 2 bit। তাহলে resulting hexadecimal মান কোনটি হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
+   (a) 2AF3  
+   (b) 6AF3  
+   (c) AF34  
+   (d) EAF3
+
+   answer: a — 2AF3  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2AF3.** A logical right shift by 2 moves every bit two places to the right and fills the two empty left bits with 0, which divides the unsigned value by 4.
+
+   *Logical shift* means the new bits that come in are always 0 (unlike an *arithmetic* shift, which copies the sign bit). In a 32-bit register, ABCD is stored as 0000ABCD; the upper zeros stay zero after a right shift, so we only need the low 16 bits.
+
+   **Step 1:** Write each hex digit as 4 bits.
+
+   | Hex | A | B | C | D |
+   |---|---|---|---|---|
+   | Binary | 1010 | 1011 | 1100 | 1101 |
+
+   So ABCD = `1010 1011 1100 1101`.
+
+   **Step 2:** Shift right by 2. The two rightmost bits (`01`) fall off, and two 0s enter on the left:
+   `0010 1010 1111 0011`
+
+   **Step 3:** Regroup in fours and convert back: 0010 = 2, 1010 = A, 1111 = F, 0011 = 3. Result = **2AF3**.
+
+   Check: ABCD (hex) = 43981, and 43981 ÷ 4 = 10995 (remainder dropped) = 2AF3 (hex).
+
+   **Why the other options are wrong:**
+   - **(b) 6AF3:** would need a 1 shifted in at bit 14; a logical shift brings in only 0s.
+   - **(c) AF34:** this is ABCD shifted *left* by 2 (and cut to 16 bits).
+   - **(d) EAF3:** this is the *arithmetic* right shift of a 16-bit ABCD, which copies the sign bit 1 into the empty places.
+
+   **Remember for the exam:**
+   - Logical right shift by n = unsigned division by 2ⁿ; logical left shift by n = multiplication by 2ⁿ.
+   - Arithmetic right shift keeps the sign bit, so it works for signed (2's complement) numbers.
+   - Circular shift (rotate) puts the bits that fall off back on the other end.
+
+   </details>
+
+2. **Which of the following is the Octal equivalent of the hexadecimal number 7B5? [ নিচের হেক্সাডেসিমাল সংখ্যা 7B5-এর সমতুল্য অক্টাল সংখ্যা কী হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
+   (a) 735  
+   (b) 7551  
+   (c) 3665  
+   (d) 7561
+
+   answer: c — 3665  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3665.** Convert hex to binary (4 bits per digit), then regroup the bits in threes from the right to get octal.
+
+   Hexadecimal is base 16 and octal is base 8. Both are powers of 2 (16 = 2⁴, 8 = 2³), so binary is the easy bridge between them.
+
+   **Step 1:** Hex to binary, 4 bits per digit.
+
+   | Hex | 7 | B | 5 |
+   |---|---|---|---|
+   | Binary | 0111 | 1011 | 0101 |
+
+   So 7B5 = `011110110101`.
+
+   **Step 2:** Group into 3 bits from the right: `011 110 110 101`.
+
+   **Step 3:** Each group to one octal digit: 011 = 3, 110 = 6, 110 = 6, 101 = 5. Result = **3665** (octal).
+
+   Check through decimal: 7B5 = 7×256 + 11×16 + 5 = 1973, and 3×512 + 6×64 + 6×8 + 5 = 1536 + 384 + 48 + 5 = 1973. Both match.
+
+   **Why the other options are wrong:**
+   - **(a) 735, (b) 7551, (d) 7561:** none of these equals 1973 in decimal; they come from mixing up the groups or treating hex digits as octal digits.
+
+   **Remember for the exam:**
+   - 1 octal digit = 3 bits; 1 hex digit = 4 bits.
+   - Group bits from the **right** for the integer part, and add leading zeros to fill the last group.
+   - Hex letters: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
+   - Hex to octal and octal to hex always go through binary.
+
+   </details>
+
+3. **What is the result of the binary sum?[ নিচের বাইনারি যোগফলের ফলাফল কত? ] 10101 + 1011** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+   (a) 10000  
+   (b) 101010  
+   (c) 100000  
+   (d) 111100
+
+   answer: c — 100000  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 100000.** 10101 is 21 and 1011 is 11 in decimal; 21 + 11 = 32, and 32 in binary is 100000.
+
+   Binary addition follows four simple rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 10 (write 0, carry 1). Also 1 + 1 + 1 = 11 (write 1, carry 1).
+
+   Column by column, right to left:
+
+   ```text
+      carry: 1 1 1 1 1
+               1 0 1 0 1
+           +   0 1 0 1 1
+           -------------
+             1 0 0 0 0 0
+   ```
+
+   - Bit 0: 1 + 1 = 10, write 0, carry 1.
+   - Bit 1: 0 + 1 + 1 = 10, write 0, carry 1.
+   - Bit 2: 1 + 0 + 1 = 10, write 0, carry 1.
+   - Bit 3: 0 + 1 + 1 = 10, write 0, carry 1.
+   - Bit 4: 1 + 0 + 1 = 10, write 0, carry 1.
+   - The last carry becomes the leading 1: **100000**.
+
+   **Why the other options are wrong:**
+   - **(a) 10000** = 16, **(b) 101010** = 42, **(d) 111100** = 60. None equals 32.
+
+   **Remember for the exam:**
+   - Powers of 2: 2⁵ = 32 = 100000, 2⁶ = 64 = 1000000.
+   - Binary subtraction is usually done by adding the 2's complement.
+   - A half adder adds 2 bits; a full adder adds 2 bits plus a carry-in.
+
+   </details>
+
+4. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (a) Decimal  
+   (b) Octal  
+   (c) Binary  
+   (d) Hexadecimal
+
+   answer: c — Binary  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Binary.** A computer's circuits have only two stable states (on/off, high/low voltage), so everything inside is stored and processed as 0s and 1s.
+
+   The *binary* number system is base 2: it uses only the digits 0 and 1. Each digit is called a *bit*. Electronic switches (transistors) are either on or off, which maps perfectly to 1 and 0. Numbers, text, pictures and instructions are all turned into bit patterns before the computer can work with them.
+
+   **Why the other options are wrong:**
+   - **(a) Decimal (base 10):** used by humans. The computer converts decimal input into binary.
+   - **(b) Octal (base 8)** and **(d) Hexadecimal (base 16):** short ways for humans to *write* long binary numbers. They are not how the hardware stores data.
+
+   **Remember for the exam:**
+
+   | System | Base | Digits | Bits per digit |
+   |---|---|---|---|
+   | Binary | 2 | 0, 1 | 1 |
+   | Octal | 8 | 0–7 | 3 |
+   | Decimal | 10 | 0–9 | – |
+   | Hexadecimal | 16 | 0–9, A–F | 4 |
+
+   - 8 bits = 1 byte; 4 bits = 1 nibble.
+   - Hex is used for memory addresses and colour codes; octal for Unix file permissions.
 
    </details>
 
@@ -5253,7 +5603,7 @@
 
    </details>
 
-## Binary Codes (BCD, Gray, Excess-3) (1)
+## Binary Codes (BCD, Gray, Excess-3) (2)
 
 1. **The number of bit in BCD Code?** *[BDCCL 2022 nipu bhai mcq 229]*  
    (a) 2  
@@ -5283,5 +5633,34 @@
    - Excess-3 code = BCD + 3 (0011); it is self-complementing.
    - Gray code: only one bit changes between two consecutive numbers.
    - BCD is a weighted code; Excess-3 and Gray are unweighted.
+
+   </details>
+
+2. **The ________ format is usually used to store data.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+   A) BCD  
+   B) Decimal  
+   C) Hexadecimal  
+   D) Octal
+
+   answer: A — BCD  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) BCD.** Of the four choices, BCD (Binary Coded Decimal) is the one that is an actual storage format; decimal, hexadecimal and octal are only number systems for writing numbers.
+
+   In **BCD**, each decimal digit (0–9) is stored separately in its own 4-bit group. For example, decimal `59` is stored as `0101 1001`. Because every digit is kept as it is, BCD avoids rounding errors in money values and is easy to convert for display. That is why it has been used to store data in business computers, calculators, digital clocks and the COBOL packed-decimal format.
+
+   **Why the other options are wrong:**
+   - B) Decimal — the base-10 system people use; computers cannot store it directly, they need a binary code.
+   - C) Hexadecimal — base-16 shorthand for writing binary; each hex digit stands for 4 bits.
+   - D) Octal — base-8 shorthand for binary; each octal digit stands for 3 bits.
+
+   **Remember for the exam:**
+   - BCD uses 4 bits per decimal digit; codes 1010–1111 are invalid in BCD.
+   - BCD is also called **8421 code** (the bit weights).
+   - Excess-3 code = BCD + 3 (a self-complementing code).
+   - Gray code: only one bit changes between consecutive numbers.
+   - Example: 25 in BCD = `0010 0101`, but in pure binary = `11001`.
 
    </details>

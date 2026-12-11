@@ -1,32 +1,105 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 380 questions
+**Table of Contents** — 5 subtopics · 399 questions
 
-- [English Grammar (222)](#english-grammar-222)
-  - [Prepositions (38)](#prepositions-38)
-  - [Sentence Correction, Transformation & Structure (37)](#sentence-correction-transformation--structure-37)
-  - [Tenses, Verb Forms & Conditionals (33)](#tenses-verb-forms--conditionals-33)
+- [English Grammar (234)](#english-grammar-234)
+  - [Prepositions (40)](#prepositions-40)
+  - [Sentence Correction, Transformation & Structure (40)](#sentence-correction-transformation--structure-40)
+  - [Tenses, Verb Forms & Conditionals (36)](#tenses-verb-forms--conditionals-36)
+  - [Idioms, Phrasal Verbs & Vocabulary Usage (25)](#idioms-phrasal-verbs--vocabulary-usage-25)
   - [Parts of Speech & Sentence Elements (24)](#parts-of-speech--sentence-elements-24)
-  - [Idioms, Phrasal Verbs & Vocabulary Usage (23)](#idioms-phrasal-verbs--vocabulary-usage-23)
   - [Active & Passive Voice (16)](#active--passive-voice-16)
   - [Number, Plural & Gender (15)](#number-plural--gender-15)
-  - [Articles & Determiners (13)](#articles--determiners-13)
-  - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
+  - [Narration (Direct & Indirect Speech) (15)](#narration-direct--indirect-speech-15)
+  - [Articles & Determiners (14)](#articles--determiners-14)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (9)](#word-formation-noun-verb--adjective-derivatives-9)
-  - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
-- [Vocabulary, Synonyms & Antonyms (79)](#vocabulary-synonyms--antonyms-79)
+- [Vocabulary, Synonyms & Antonyms (84)](#vocabulary-synonyms--antonyms-84)
 - [Idioms & Phrases (33)](#idioms--phrases-33)
-- [English Literature (23)](#english-literature-23)
+- [English Literature (25)](#english-literature-25)
 - [Spelling (23)](#spelling-23)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (222)
+## English Grammar (234)
 
-### Prepositions (38)
+### Prepositions (40)
 
-1. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
+1. **Fill in the blank with right option: [ শূন্যস্থানে সঠিক শব্দ বসাও— ] ‘I am looking forward ___ you.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) to seeing  
+   (b) seeing  
+   (c) to see  
+   (d) to have seen
+
+   answer: a — to seeing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) to seeing.** "I am looking forward **to seeing** you."
+
+   **Why:** In the phrase *look forward to*, the word **to** is a **preposition**, not part of an infinitive (*to + base verb*). A preposition must be followed by a noun or a **gerund** (the *-ing* form used as a noun). So we write *look forward to seeing / meeting / hearing*, never *look forward to see*.
+
+   **Why the others are wrong:**
+   - (b) seeing — the required preposition *to* is missing.
+   - (c) to see — treats *to* as an infinitive marker; this is the most common mistake.
+   - (d) to have seen — perfect infinitive; wrong for the same reason and also wrong in time (the meeting is in the future).
+
+   **Remember for the exam — other phrases where "to" is a preposition (+ -ing):**
+
+   | Phrase | Example |
+   |---|---|
+   | be used to | I am used to **working** late. |
+   | object to | She objected to **being** treated unfairly. |
+   | with a view to | He came with a view to **meeting** me. |
+   | be accustomed to | He is accustomed to **walking** daily. |
+   | be committed / devoted to | She is devoted to **teaching**. |
+   | confess to | He confessed to **stealing** the money. |
+
+   - Compare: *used to + base verb* means a past habit — "I used to **play** cricket."
+
+   </details>
+
+2. **Sincere work are indispensable ---- our country.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) for  
+   b) in  
+   c) to  
+   d) of
+
+   answer: c — to  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) to.** The standard pattern is "indispensable **to** someone or something". So: "Sincere work is indispensable **to** our country."
+
+   **Why this is right**
+
+   *Indispensable* means "so important that you cannot do without it". Many adjectives are fixed with a particular preposition. Usage guides and adjective-preposition dictionaries list "indispensable to" as the standard pattern when the object is a person, a group or a country.
+
+   "Indispensable **for**" is also seen, mainly before a purpose or goal: "Practice is indispensable for success." Because the object here is "our country" (not a purpose), "to" is the better and expected answer. (The question also has a small error: "Sincere work **are**" should be "Sincere work **is**", because "work" is uncountable.)
+
+   **Why the other options are wrong**
+
+   - (a) for: not wrong in every context, but it is the weaker choice here. Use it mainly before a purpose ("indispensable for growth").
+   - (b) in: "indispensable in" is not the standard pattern for this meaning.
+   - (d) of: "indispensable of" is not used in English.
+
+   **Remember for the exam**
+
+   | Adjective | Preposition | Example |
+   |---|---|---|
+   | indispensable | to | Water is indispensable to life. |
+   | essential | to / for | Sleep is essential to health. |
+   | conducive | to | Calm is conducive to study. |
+   | averse | to | He is averse to hard work. |
+   | accustomed | to | She is accustomed to hard work. |
+   | beneficial | to | Exercise is beneficial to health. |
+   | devoid | of | He is devoid of common sense. |
+
+   </details>
+
+3. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
    ক) down  
    খ) up  
    গ) into  
@@ -60,7 +133,7 @@
 
    </details>
 
-2. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
+4. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) on  
    খ) within  
    গ) for  
@@ -93,7 +166,7 @@
 
    </details>
 
-3. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+5. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) in  
     খ) on  
     গ) at  
@@ -132,7 +205,7 @@
 
    </details>
 
-4. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+6. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) in  
     খ) at  
     গ) on  
@@ -165,7 +238,7 @@
 
    </details>
 
-5. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+7. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) with  
     খ) at  
     গ) along  
@@ -199,7 +272,7 @@
 
    </details>
 
-6. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+8. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) to  
     খ) of  
     গ) by  
@@ -229,7 +302,7 @@
 
    </details>
 
-7. **The compensation offered for the position should be _______ the level of responsibility involved.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+9. **The compensation offered for the position should be _______ the level of responsibility involved.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. commensurate with  
    খ. indifferent to  
    গ. contrary to  
@@ -264,7 +337,7 @@
 
    </details>
 
-8. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+10. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) than  
    (b) to  
    (c) over  
@@ -302,7 +375,7 @@
 
    </details>
 
-9. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+11. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) with  
    (b) from  
    (c) by  
@@ -338,7 +411,7 @@
 
    </details>
 
-10. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+12. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) of  
    (b) by  
    (c) for  
@@ -374,7 +447,7 @@
 
    </details>
 
-11. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+13. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -403,7 +476,7 @@
 
    </details>
 
-12. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+14. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) owing to  
    b) because  
    c) because of  
@@ -440,7 +513,7 @@
 
    </details>
 
-13. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+15. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) in  
    (b) on  
    (c) by  
@@ -476,7 +549,7 @@
 
    </details>
 
-14. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+16. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) to seeing  
    (b) seeing  
    (c) to see  
@@ -511,7 +584,7 @@
 
    </details>
 
-15. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+17. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) in  
    (b) by  
    (c) of  
@@ -545,7 +618,7 @@
 
    </details>
 
-16. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+18. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Despite  
    খ. in spite  
    গ. under  
@@ -583,7 +656,7 @@
 
    </details>
 
-17. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+19. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. in  
    খ. with  
    গ. to  
@@ -616,7 +689,7 @@
 
    </details>
 
-18. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+20. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) on  
    (b) from  
    (c) under  
@@ -646,7 +719,7 @@
 
    </details>
 
-19. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+21. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** some young and energetic engineer
 
    <details>
@@ -673,7 +746,7 @@
 
    </details>
 
-20. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+22. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) by  
    (খ) at  
    (গ) to  
@@ -713,7 +786,7 @@
 
    </details>
 
-21. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+23. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
    (ক) over  
    (খ) in  
    (গ) at  
@@ -747,7 +820,7 @@
 
    </details>
 
-22. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+24. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) use  
    (খ) using  
    (গ) to use  
@@ -779,7 +852,7 @@
 
    </details>
 
-23. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+25. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) to  
    (খ) with  
    (গ) about  
@@ -815,7 +888,7 @@
 
    </details>
 
-24. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+26. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: with
 
    <details>
@@ -844,7 +917,7 @@
 
    </details>
 
-25. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+27. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Within  
    b) Since  
    c) for  
@@ -883,7 +956,7 @@
 
    </details>
 
-26. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+28. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Irrelevant to  
    b) regarding  
    c) regardless  
@@ -919,7 +992,7 @@
 
    </details>
 
-27. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+29. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Through/were  
    b) By cannot be  
    c) Through/will be  
@@ -952,7 +1025,7 @@
 
    </details>
 
-28. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+30. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) off  
    (খ) of  
    (গ) for  
@@ -986,7 +1059,7 @@
 
    </details>
 
-29. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+31. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) of  
    (খ) about  
    (গ) by  
@@ -1020,7 +1093,7 @@
 
    </details>
 
-30. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+32. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) for  
    (খ) in  
    (গ) at  
@@ -1055,7 +1128,7 @@
 
    </details>
 
-31. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+33. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) against, about  
    b) from, on  
    c) to, for  
@@ -1093,7 +1166,7 @@
 
    </details>
 
-32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+34. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Before  
    c. without  
@@ -1122,7 +1195,7 @@
 
    </details>
 
-33. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+35. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Except  
    c. Between  
@@ -1158,7 +1231,7 @@
 
    </details>
 
-34. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+36. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Of  
    b) From  
    c) Introduction  
@@ -1189,7 +1262,7 @@
 
    </details>
 
-35. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+37. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) Of  
    (b) to  
    (c) on  
@@ -1223,7 +1296,7 @@
 
    </details>
 
-36. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+38. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) at  
    (b) of  
    (c) about  
@@ -1253,7 +1326,7 @@
 
    </details>
 
-37. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+39. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) at  
    (b) on  
    (c) for  
@@ -1286,7 +1359,7 @@
 
    </details>
 
-38. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+40. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) with  
    (b) to  
    (c) of  
@@ -1323,9 +1396,110 @@
 
    </details>
 
-### Sentence Correction, Transformation & Structure (37)
+### Sentence Correction, Transformation & Structure (40)
 
-1. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+   (a) You cannot count ________ him to get the job done.  
+   (b) We must adapt ourselves ________ all circumstances.  
+   (c) No sooner had I seen the bird ________ it flew away.  
+   (d) He speaks ________ he were a scientist. (e) If I ________ you, I wouldn't risk it.
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   This is a written fill-in-the-blanks item from an English section, so there is no single option letter. The answers are: **(a) on, (b) to, (c) than, (d) as if, (e) were.**
+
+   Each blank tests a fixed phrase or a fixed grammar pattern:
+
+   - **(a) You cannot count *on* him to get the job done.** "Count on someone" means to depend on or trust someone. The preposition is always *on*.
+   - **(b) We must adapt ourselves *to* all circumstances.** The verb "adapt" takes *to*: adapt to a situation, adapt oneself to change.
+   - **(c) No sooner had I seen the bird *than* it flew away.** "No sooner ... than" is a fixed pair meaning "immediately after". Never use "when" or "then" after "no sooner". Note the inverted word order: *had I seen*.
+   - **(d) He speaks *as if* he were a scientist.** "As if" (or "as though") introduces an imagined or untrue situation. He is not really a scientist, so the unreal form *were* follows.
+   - **(e) If I *were* you, I wouldn't risk it.** This is the *subjunctive* for an impossible or imaginary situation. Formal English uses *were* for every subject, including *I*.
+
+   **Remember for the exam**
+   - Paired phrases: *hardly / scarcely ... when*, *no sooner ... than*, *not only ... but also*, *either ... or*, *neither ... nor*.
+   - Unreal present: *If I were*, *I wish I were*, *as if he were*, *It is high time we went*.
+   - Common preposition pairs: *depend on*, *rely on*, *adapt to*, *adjust to*, *object to*, *prefer A to B*.
+
+   </details>
+
+2. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) I will  
+   (b) always  
+   (c) remember  
+   (d) standing
+
+   answer: d — standing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) standing** — according to the traditional rule, the phrase should be "remember **your standing** by me". When an *-ing* word works as a noun (a *gerund*), the noun or pronoun before it should be in the possessive form.
+
+   **Why this is right**
+
+   A *gerund* is an *-ing* form of a verb used as a noun, like "swimming" in "Swimming is fun". Traditional grammar and most formal style guides say: put a possessive (my, your, his, her, our, their, John's) before a gerund. So:
+
+   - "I remember **your** standing by me and **your** offering me encouragement."
+   - "I don't mind **his** coming late."
+
+   Exam answer keys based on this rule treat "you standing" as the error and mark the underlined part "standing".
+
+   A short note on the ambiguity: in everyday modern English, "I remember you standing by me" is also widely used. Then "you" is the object and "standing" is a *participle* describing "you". Grammar sources say informal English often drops the possessive, but formal writing still prefers it. For an exam, follow the formal rule.
+
+   **Why the other options are wrong**
+
+   - (a) I will: the future tense with "always" is correct here.
+   - (b) always: a frequency adverb correctly placed between the helping verb and the main verb.
+   - (c) remember: "remember + gerund" (remember doing) is correct for a past memory.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | Possessive + gerund | I appreciate your helping me. |
+   | Noun possessive + gerund | We were surprised at Rahim's leaving. |
+   | remember + -ing | remember a past action (I remember meeting her) |
+   | remember + to-infinitive | remember a duty first (Remember to lock the door) |
+   | Verbs followed by gerund | avoid, enjoy, mind, finish, deny, consider, practise |
+
+   </details>
+
+3. **Select the correct sentence from the following options. [ নিচের কোন বাক্যটি ব্যাকরণগতভাবে সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) The man was tall who stole my bag  
+   (b) The man stole my bag who was tall  
+   (c) The man who stole my bag was tall  
+   (d) The man was tall who is stealing my bag
+
+   answer: c — The man who stole my bag was tall  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The man who stole my bag was tall.** A relative clause ("who stole my bag") must come right after the noun it describes ("the man"); only option (c) does this.
+
+   A **relative clause** is a group of words that starts with *who, which, that, whose* or *whom* and gives more information about a noun. The rule is simple: keep it **next to** the noun it describes. In (c), "who stole my bag" sits right after "The man", so the meaning is clear: the man (the one who stole my bag) was tall. The main sentence is "The man … was tall".
+
+   Why the other options are wrong:
+
+   - **(a) The man was tall who stole my bag** – the clause is separated from "the man" by "was tall"; this split is awkward and not standard.
+   - **(b) The man stole my bag who was tall** – now "who was tall" sits next to "my bag", so it seems the *bag* was tall. This is a misplaced modifier.
+   - **(d) The man was tall who is stealing my bag** – misplaced clause, and the tenses clash: "was" (past) with "is stealing" (present).
+
+   **Remember for the exam**
+
+   - *Who* for people, *which* for things, *that* for both (in defining clauses).
+   - *Whose* shows possession: "the boy whose pen I took".
+   - *Whom* is the object form: "the man whom I met".
+   - A **misplaced modifier** is a describing phrase placed next to the wrong word, e.g. "I saw a dog running in my pyjamas".
+   - Non-defining clauses take commas and never use *that*: "My father, who is a doctor, …".
+
+   </details>
+
+4. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) I feel unwell.  
    খ) I have a headache.  
    গ) Open page 50.  
@@ -1355,7 +1529,7 @@
 
    </details>
 
-2. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) The wind is blowing.  
    খ) The wind is making sound.  
    গ) It is windy.  
@@ -1389,7 +1563,7 @@
 
    </details>
 
-3. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) If you move, you will die.  
    খ) By moving you will die.  
    গ) Without moving you will die.  
@@ -1426,7 +1600,7 @@
 
    </details>
 
-4. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+7. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) away  
     খ) down  
     গ) in  
@@ -1462,7 +1636,7 @@
 
    </details>
 
-5. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+8. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) She prefers dancing to singing.  
     খ) She prefers dancing than singing.  
     গ) She prefers dancing than singing.  
@@ -1496,7 +1670,7 @@
 
    </details>
 
-6. **Choose the correct question tag: Let's go for a walk by the river, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+9. **Choose the correct question tag: Let's go for a walk by the river, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) will you  
    (b) shall we  
    (c) don't we  
@@ -1530,7 +1704,7 @@
 
    </details>
 
-7. **Bread and butter ___ my favorite breakfast.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+10. **Bread and butter ___ my favorite breakfast.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) are  
    (b) is  
    (c) were  
@@ -1560,7 +1734,7 @@
 
    </details>
 
-8. **Identify the correct sentence:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+11. **Identify the correct sentence:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) He is senior than me.  
    (b) He is senior to me.  
    (c) He is more senior than me.  
@@ -1596,7 +1770,7 @@
 
    </details>
 
-9. **Choose the correct question tag: He hardly ever speaks to anyone, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+12. **Choose the correct question tag: He hardly ever speaks to anyone, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) does he  
    (b) doesn't he  
    (c) did he  
@@ -1633,7 +1807,7 @@
 
    </details>
 
-10. **Which one is a correct sentence?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+13. **Which one is a correct sentence?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) One of my friend is going.  
    (b) One of my friends are going.  
    (c) One of my friend are going.  
@@ -1663,7 +1837,7 @@
 
    </details>
 
-11. **Fill in the blank: æFifty miles ____ a long distance.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+14. **Fill in the blank: æFifty miles ____ a long distance.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) are  
    (b) is  
    (c) has  
@@ -1696,7 +1870,7 @@
 
    </details>
 
-12. **Choose the correct one.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+15. **Choose the correct one.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Let he, you and I go their  
    (b) Let you, me and him go there  
    (c) Let you, him and me go their  
@@ -1729,7 +1903,7 @@
 
    </details>
 
-13. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+16. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    I will always remember you standing by me and offering me encouragement.  
    (a) (b) (c) (d)
 
@@ -1754,7 +1928,7 @@
 
    </details>
 
-14. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+17. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) The man was tall who stole my bag  
    (b) The man stole my bag who was tall  
    (c) The man who stole my bag was tall  
@@ -1783,7 +1957,7 @@
 
    </details>
 
-15. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+18. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) Rahim is as tall as mine  
    (b) Rahim is tall as mine  
    (c) Rahim is as tall as I  
@@ -1814,7 +1988,7 @@
 
    </details>
 
-16. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+19. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Younger than  
    (খ) as young  
    (গ) Younger  
@@ -1850,7 +2024,7 @@
 
    </details>
 
-17. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+20. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) then  
    (খ) than  
    (গ) before  
@@ -1883,7 +2057,7 @@
 
    </details>
 
-18. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+21. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) won't he  
    (খ) don't he  
    (গ) doesn't he  
@@ -1924,7 +2098,7 @@
 
    </details>
 
-19. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+22. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) Tell me what is your name  
    (খ) Tell me what the name you dear  
    (গ) Tell me what your name  
@@ -1959,7 +2133,7 @@
 
    </details>
 
-20. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+23. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Alice is taller than any other girl  
    (খ) Alice is taller girl  
    (গ) Alice is taller than most other girls  
@@ -1993,7 +2167,7 @@
 
    </details>
 
-21. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+24. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) Though a stone roll, it gathers no moss  
    b) A stone what rolls gathers no moss  
    c) Since a stone is rolling it gathers no moss  
@@ -2023,7 +2197,7 @@
 
    </details>
 
-22. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+25. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) Mumbai is the seaport near to Europe  
    b) Mumbai is the seaport next to Europe  
    c) Mumbai is the seaport nearest to Europe  
@@ -2056,7 +2230,7 @@
 
    </details>
 
-23. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+26. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. She disguised herself lest she be recognized  
    b. She was disguised lest she should be recognized  
    c. She disguised lest she be recognized  
@@ -2088,7 +2262,7 @@
 
    </details>
 
-24. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+27. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. No sooner he graduated he got a job  
    b. No sooner had he graduated than he got a job  
    c. No sooner had he graduated then he had got a job  
@@ -2123,7 +2297,7 @@
 
    </details>
 
-25. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+28. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. The kid likes to watch cartoons and eating chocolates  
    b. The kid likes watching cartoons and to eat chocolates  
    c. The kid likes watching cartoons and eating chocolates  
@@ -2153,7 +2327,7 @@
 
    </details>
 
-26. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+29. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Since a stone is rolling, it gathers no moss  
    (b) Though a stone roll, it gathers no moss.  
    (c) A stone what rolls gathers no moss.  
@@ -2186,7 +2360,7 @@
 
    </details>
 
-27. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+30. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) He insisted on seeing her  
    (b) He insisted for seeing her  
    (c) He insisted in seeing her  
@@ -2215,7 +2389,7 @@
 
    </details>
 
-28. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+31. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) does he  
    (b) hasn't he  
    (c) didn't he  
@@ -2250,7 +2424,7 @@
 
    </details>
 
-29. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+32. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) More he gets, more he wants  
    b) The more he gets, more he wants  
    c) More he gets, the more he wants  
@@ -2281,7 +2455,7 @@
 
    </details>
 
-30. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+33. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. as old enough  
    খ. enough old  
    গ. old enough  
@@ -2320,7 +2494,7 @@
 
    </details>
 
-31. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+34. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (a) Look before you leap  
    (b) Do or die  
    (c) All's well that ends well  
@@ -2354,7 +2528,7 @@
 
    </details>
 
-32. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+35. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) will  
    (b) not will  
    (c) won't  
@@ -2392,7 +2566,7 @@
 
    </details>
 
-33. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+36. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) I owed it to him be honest  
    (b) I know that he is an honest man  
    (c) They know that he was honest  
@@ -2422,7 +2596,7 @@
 
    </details>
 
-34. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+37. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) He, I and you  
    (b) You, he and I  
    (c) I, you and he  
@@ -2452,7 +2626,7 @@
 
    </details>
 
-35. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+38. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) which, be, for  
    (b) who, at, for  
    (c) which, who,  
@@ -2484,7 +2658,7 @@
 
    </details>
 
-36. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+39. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) what, the  
    (b) which, to  
    (c) what, to  
@@ -2514,7 +2688,7 @@
 
    </details>
 
-37. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+40. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) This is an unique case  
    (b) This is a very unique case  
    (c) This is a unique case  
@@ -2545,7 +2719,7 @@
 
    </details>
 
-### Tenses, Verb Forms & Conditionals (33)
+### Tenses, Verb Forms & Conditionals (36)
 
 1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) change  
@@ -2833,7 +3007,125 @@
 
    </details>
 
-10. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
+10. **Please stop ------ so many mistake.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) to make  
+   b) make  
+   c) making  
+   d) makes
+
+   answer: c — making  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) making.** "Stop + -ing" means to quit an action. The speaker wants the listener to quit making mistakes: "Please stop **making** so many mistakes."
+
+   **Why this is right**
+
+   "Stop" can be followed by two forms, and each gives a different meaning:
+
+   - **stop + gerund (-ing)**: the action ends. "He stopped smoking" means he no longer smokes.
+   - **stop + to-infinitive**: you pause one activity *in order to* do something else. "He stopped to smoke" means he stopped walking or working so that he could smoke.
+
+   The sentence asks the person to give up the habit of making mistakes, so the gerund "making" is correct. (The question also has a typo: "mistake" should be "mistakes" after "so many".)
+
+   **Why the other options are wrong**
+
+   - (a) to make: "stop to make so many mistakes" would mean "pause in order to make mistakes", which is nonsense.
+   - (b) make: a bare verb cannot follow "stop".
+   - (d) makes: a finite verb with -s cannot follow "stop" directly.
+
+   **Remember for the exam**
+
+   | Verb | + -ing | + to-infinitive |
+   |---|---|---|
+   | stop | quit an action | pause in order to do something |
+   | remember | recall a past action | not forget a future duty |
+   | forget | forget a past action | fail to do a duty |
+   | try | experiment (try opening the window) | make an effort (try to open it) |
+   | regret | be sorry about the past | be sorry to say now (regret to inform) |
+
+   </details>
+
+11. **The price of gold as well as silver ------ risen.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) is  
+   b) have  
+   c) has  
+   d) are
+
+   answer: c — has  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) has.** "As well as silver" is an extra phrase, not part of the subject. The real subject is "The price", which is singular, so the verb is "has risen".
+
+   **Why this is right**
+
+   The verb must agree with its subject in number (singular or plural). Phrases such as *as well as, along with, together with, with, in addition to, besides* only add extra information. They do not join two subjects into one plural subject the way "and" does. So the verb agrees with the first noun.
+
+   In this sentence the head word of the subject is "price" (not "gold" or "silver"). "Price" is singular, and the sentence is in the present perfect tense, so we use "has" + past participle: "The price of gold as well as silver **has** risen."
+
+   **Why the other options are wrong**
+
+   - (a) is: "is risen" is not the normal present perfect form of "rise". We say "has risen".
+   - (b) have: plural verb; the subject "price" is singular.
+   - (d) are: plural, and also wrong form ("are risen").
+
+   **Remember for the exam**
+
+   | Subject pattern | Verb agrees with | Example |
+   |---|---|---|
+   | A as well as / with / along with B | A (first subject) | The teacher, as well as the students, **is** here. |
+   | A and B | plural | Rahim and Karim **are** friends. |
+   | Either A or B / Neither A nor B | B (nearer subject) | Neither he nor his friends **were** there. |
+   | Each / Every / Everyone | singular | Every boy **has** a pen. |
+   | The number of + plural noun | singular | The number of students **is** 50. |
+   | A number of + plural noun | plural | A number of students **are** absent. |
+
+   </details>
+
+12. **My doctor knew that I would eventually recover and do kind of work "I would be doing" before.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+   a) would have been doing  
+   b) would have done  
+   c) had been done  
+   d) had been doing
+
+   answer: d — had been doing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) had been doing.** The work was going on over a period of time **before** a past moment (the time of recovery the doctor knew about). The *past perfect continuous* tense, "had been doing", is the tense for that.
+
+   **Why this is right**
+
+   The sentence is in the past: "My doctor **knew** that I would eventually recover and do the kind of work I ___ before." The blank describes work that the speaker had been doing regularly over a period **before** the illness, which is itself in the past. An action that continued for some time before another past point uses the *past perfect continuous*:
+
+   had + been + verb-ing → "had been doing"
+
+   So the corrected sentence is: "...and do the kind of work **I had been doing** before."
+
+   (The question text is printed in a confusing way: the quoted words "I would be doing" are the part to be replaced, and "kind of work" should be "the kind of work".)
+
+   **Why the other options are wrong**
+
+   - (a) would have been doing: this is a conditional form for an imagined past action ("If I had stayed, I would have been doing..."). Nothing here is imaginary.
+   - (b) would have done: also a conditional form for an unreal past.
+   - (c) had been done: this is passive ("the work had been done by someone"). "I" is the doer, so the active voice is needed.
+
+   **Remember for the exam**
+
+   | Tense | Form | Use |
+   |---|---|---|
+   | Past continuous | was/were + -ing | an action in progress at a past moment |
+   | Past perfect | had + V3 | an action finished before another past action |
+   | Past perfect continuous | had been + -ing | an action that continued for a time before another past action |
+   | Future in the past | would + verb | a future seen from a past point ("knew I would recover") |
+
+   </details>
+
+13. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2862,7 +3154,7 @@
 
    </details>
 
-11. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+14. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) have watch  
    (খ) had watched  
    (গ) watched  
@@ -2897,7 +3189,7 @@
 
    </details>
 
-12. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+15. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** had been doing
 
    <details>
@@ -2926,7 +3218,7 @@
 
    </details>
 
-13. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+16. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) I were you  
    b) I was you  
    c) I am not you  
@@ -2955,7 +3247,7 @@
 
    </details>
 
-14. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+17. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is  
    b) has  
    c) have  
@@ -2990,7 +3282,7 @@
 
    </details>
 
-15. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+18. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is working  
    b) has been working  
    c) is being working  
@@ -3025,7 +3317,7 @@
 
    </details>
 
-16. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+19. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) will take  
    b) never takes  
    c) has not taken  
@@ -3058,7 +3350,7 @@
 
    </details>
 
-17. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+20. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) would have been estimated  
    b) would estimate  
    c) has been estimated  
@@ -3094,7 +3386,7 @@
 
    </details>
 
-18. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+21. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) for  
    (খ) singing  
    (গ) to sing  
@@ -3124,7 +3416,7 @@
 
    </details>
 
-19. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+22. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) would have helped you  
    (খ) might have helped  
    (গ) could help  
@@ -3160,7 +3452,7 @@
 
    </details>
 
-20. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+23. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. will have seen  
    b. had seen  
    c. would have seen  
@@ -3191,7 +3483,7 @@
 
    </details>
 
-21. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+24. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. so they could not speak  
    b. that they started speaking  
    c. to speak  
@@ -3225,7 +3517,7 @@
 
    </details>
 
-22. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+25. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. am interested to  
    b. wish I can  
    c. like to  
@@ -3255,7 +3547,7 @@
 
    </details>
 
-23. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+26. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. do you have  
    b. have you  
    c. have you had  
@@ -3285,7 +3577,7 @@
 
    </details>
 
-24. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+27. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. if I have known you  
    b. if I knew you  
    c. if I had known you  
@@ -3323,7 +3615,7 @@
 
    </details>
 
-25. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+28. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Had invited you to come in  
    b) Would invite you to come in  
    c) Would be inviting you to come in  
@@ -3359,7 +3651,7 @@
 
    </details>
 
-26. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+29. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) Can Solve  
    b) Could Solve  
    c) Would  
@@ -3398,7 +3690,7 @@
 
    </details>
 
-27. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+30. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) as  
    b) was  
    c) were  
@@ -3427,7 +3719,7 @@
 
    </details>
 
-28. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+31. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) have  
    (b) shall have  
    (c) have had  
@@ -3462,7 +3754,7 @@
 
    </details>
 
-29. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+32. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (a) are  
    (b) is  
    (c) were  
@@ -3492,7 +3784,7 @@
 
    </details>
 
-30. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+33. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) open  
    (b) to open  
    (c) opening.  
@@ -3522,7 +3814,7 @@
 
    </details>
 
-31. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+34. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) have  
    (b) had  
    (c) can  
@@ -3560,7 +3852,7 @@
 
    </details>
 
-32. **When ______ to her?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+35. **When ______ to her?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) did you talked  
    (b) you talked  
    (c) talked you  
@@ -3597,7 +3889,7 @@
 
    </details>
 
-33. **______ better, the team would have been able to defeat the opponent.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+36. **______ better, the team would have been able to defeat the opponent.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Had it prepared  
    (b) Would it prepare  
    (c) It appears  
@@ -3628,6 +3920,796 @@
    | Second (be) | If I were rich, I would travel. | Were I rich, I would travel. |
    | First (formal) | If you should see him, tell him. | Should you see him, tell him. |
    | Negative | If I had not seen it, ... | Had I not seen it, ... |
+
+   </details>
+
+### Idioms, Phrasal Verbs & Vocabulary Usage (25)
+
+1. **Please look ... the word in the dictionary.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. Up
+   খ. into
+   গ. To
+   ঘ for
+
+   answer: ক — Up  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) up.** The phrasal verb *look up* means to search for a word or a piece of information in a book such as a dictionary, or on a computer.
+
+   **Why this is right**
+
+   A *phrasal verb* is a verb plus a small word (a preposition or adverb) that together give a new meaning. Learner dictionaries such as Oxford and Cambridge list "look up" with the sense "find information in a book or on a computer". So the sentence is: "Please look **up** the word in the dictionary."
+
+   **Why the other options are wrong**
+
+   - (খ) into: "look into" means to investigate or examine a matter, e.g. "The police will look into the case."
+   - (গ) to: "look to" means to depend on someone, or to pay attention to something. It is not used for searching a dictionary.
+   - (ঘ) for: "look for" means to try to find something that is lost. You look *for* your keys, but you look *up* a word.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look up | search for information (in a dictionary, online) |
+   | look up to | respect, admire |
+   | look down on | think someone is less important |
+   | look into | investigate |
+   | look for | try to find |
+   | look after | take care of |
+   | look forward to | wait eagerly for (followed by -ing: look forward to meeting) |
+   | look over | examine quickly |
+
+   </details>
+
+2. **I took an aspirin to ... the pain in my knee.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+   ক. accelerate
+   খ. deviate
+   গ. alleviate
+   ঘ. Accompany
+
+   answer: গ — alleviate  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) alleviate.** To *alleviate* pain means to make it less severe or easier to bear, which is exactly why a person takes an aspirin.
+
+   **Why this is right**
+
+   Dictionaries define "alleviate" as to make pain, suffering or a problem less severe. It usually means a partial or temporary easing, not a full cure. So the sentence reads: "I took an aspirin to **alleviate** the pain in my knee."
+
+   **Why the other options are wrong**
+
+   - (ক) accelerate: means to speed something up. Speeding up pain makes no sense.
+   - (খ) deviate: means to move away from the usual path or rule. It is also intransitive (deviate *from* something), so it cannot take "the pain" as its object.
+   - (ঘ) accompany: means to go with someone or something. It does not reduce anything.
+
+   **Remember for the exam**
+
+   | Word | Meaning |
+   |---|---|
+   | alleviate | make less severe |
+   | Synonyms | relieve, ease, lessen, mitigate, allay, assuage |
+   | Antonyms | aggravate, worsen, intensify |
+   | Noun form | alleviation |
+   | mitigate | make something bad less harmful (similar to alleviate) |
+   | exacerbate | make a bad situation worse |
+
+   </details>
+
+3. **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) Bird fly in the sky.  
+   (খ) The bird flies in the sky.  
+   (গ) A bird fly in the sky.  
+   (ঘ) A bird fly in sky  
+   **উত্তর: খ**
+
+   answer: খ — The bird flies in the sky.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) The bird flies in the sky.** The subject "the bird" is third person singular, and in the present simple tense a third person singular subject takes a verb ending in *-s/-es*: "flies".
+
+   The Bengali sentence states a general truth about birds, so it is translated in the **present indefinite (simple present) tense**. With a singular subject (he, she, it, the bird), the verb takes *-s/-es*; *fly* becomes *flies* (consonant + y → *-ies*). "The bird" here is a *generic singular*: it means birds as a class, like "The cow is a useful animal." The most natural plural form, "Birds fly in the sky", is also correct but is not one of the options.
+
+   Why the other options are wrong:
+   - **(ক) Bird fly in the sky.** – a singular countable noun needs an article ("the/a"), and "fly" does not agree with a singular subject.
+   - **(গ) A bird fly in the sky.** – subject-verb agreement error: "a bird" needs "flies".
+   - **(ঘ) A bird fly in sky** – the same agreement error, and "the" is missing before "sky".
+
+   **Remember for the exam**
+   - Singular subject → verb + *s/es* in the simple present: he *goes*, she *watches*, the bird *flies*.
+   - Plural subject → base verb: birds *fly*, they *go*.
+   - Unique things take "the": *the sky, the sun, the moon, the earth*.
+   - Universal truths are always in the simple present: "The sun *rises* in the east."
+
+   </details>
+
+4. **The Showing ______** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+   (a) Off  
+   (b) Up  
+   (c) On  
+   (d) in  
+   **Ans: a**
+
+   answer: a — Off  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Off.** The phrasal verb is **"show off"**, so its *-ing* form is "showing off". It means trying to impress people by showing your skills, money or things in a way others find annoying.
+
+   A *phrasal verb* is a verb plus a small word (a *particle* such as off, up, on, in) that together have a new meaning. "Show off" can be used without an object ("Stop showing off!") or with one ("He showed off his new phone"). A person who does this is called a *show-off*.
+
+   The question as printed is incomplete, but "off" is the only option that forms a common, fixed phrase with "showing".
+
+   Why the other options are weaker:
+   - **(b) Up** – "show up" means to arrive or appear ("He showed up late"); it is a real phrasal verb, but it is not the well-known "showing ___" phrase the question targets.
+   - **(c) On** – "showing on" is not a standard phrasal verb.
+   - **(d) in** – "show in" means to lead a visitor into a room ("Show him in"); it does not mean to display.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | show off | display abilities/things to impress |
+   | show up | arrive, appear |
+   | show in / show out | lead someone in / out |
+   | show around | give someone a tour |
+
+   </details>
+
+5. **Fill in the blank: ‘Smita was so sound asleep that it was most difficult to ______ her.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) rise  
+   (খ) arise  
+   (গ) rouse  
+   (ঘ) raise
+
+   answer: গ — rouse  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) rouse.** "Rouse" means to wake someone up, especially from a deep sleep. Smita was "sound asleep" (very deeply asleep), so it was difficult to *rouse* her.
+
+   The blank needs a **transitive** verb – a verb that takes an object – because "her" comes after it. And the meaning must be "wake". Only "rouse" fits both. Dictionaries such as Oxford Learner's and Britannica give "to wake somebody up, especially from deep sleep" as its first meaning. It can also mean to make someone excited or angry ("to rouse the crowd").
+
+   Why the other options are wrong:
+   - **(ক) rise** – intransitive: the subject itself goes up ("The sun rises"). It cannot take "her" as an object.
+   - **(খ) arise** – intransitive: a problem or situation appears ("A problem arose"). It also has no object.
+   - **(ঘ) raise** – transitive, but means to lift something up or bring up a child ("Raise your hand"), not to wake.
+
+   **Remember for the exam**
+
+   | Verb | Object? | Meaning | Forms |
+   |---|---|---|---|
+   | rise | no | go up / get up | rise, rose, risen |
+   | raise | yes | lift / increase / bring up | raise, raised, raised |
+   | arise | no | appear, happen | arise, arose, arisen |
+   | rouse | yes | wake up / excite | rouse, roused, roused |
+   | arouse | yes | cause a feeling (suspicion, interest) | arouse, aroused |
+
+   </details>
+
+6. **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) Out  
+   (b) Down  
+   (c) On  
+   (d) Away  
+   **Ans: d**
+
+   answer: d — Away  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Away.** The phrasal verb **"carry away"**, usually in the passive form "be/get carried away", means to become so excited or emotional that you lose control of what you say or do. The question is printed in a broken form, but it clearly tests this phrase: someone was *carried away* by his language (his words moved her strongly).
+
+   Dictionaries such as Merriam-Webster describe "be carried away" as being so excited that one is no longer in control of one's behaviour. Collins notes it is usually used in the passive.
+
+   Why the other options are wrong:
+   - **(a) Out** – "carry out" means to perform or complete a task ("carry out an order"); it does not fit "his language".
+   - **(b) Down** – "carry down" only means to take something to a lower place.
+   - **(c) On** – "carry on" means to continue ("Carry on working").
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | carry away | excite strongly, make someone lose self-control |
+   | carry on | continue |
+   | carry out | perform, execute (a plan, order) |
+   | carry off | win (a prize); manage a hard task well |
+   | carry over | postpone to a later time |
+
+   </details>
+
+7. **The tiger fell ______ prey. **Ans: Upon**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Upon.** "Fall upon" (or "fall on") means to attack suddenly. "The tiger fell upon the prey" means the tiger jumped on the animal it was hunting and attacked it.
+
+   Dictionaries such as Britannica list "fall on/upon (someone)" as "to attack someone suddenly", and Dictionary.com gives the example "They fell on the guards and overpowered them". *Prey* means an animal that is hunted and killed by another animal for food. So the sentence describes a hunting attack, and "upon" is the preposition that gives this meaning.
+
+   Do not mix this up with the separate idiom **"fall (a) prey to"**, which means to become a victim of something: "The deer fell prey to the tiger." In that idiom, "prey" comes *before* "to", and the sentence would have a different shape.
+
+   **Remember for the exam**
+
+   | Expression | Meaning | Example |
+   |---|---|---|
+   | fall upon / fall on | attack suddenly | The wolves fell upon the sheep. |
+   | fall (a) prey to | become a victim of | He fell a prey to fraud. |
+   | fall back on | use as a reserve | She fell back on her savings. |
+   | fall out (with) | quarrel | The brothers fell out. |
+   | fall through | fail to happen | The plan fell through. |
+
+   </details>
+
+8. **Do not sit on a ______ chair. **Ans: broken**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: broken.** The blank sits between the article "a" and the noun "chair", so it needs an adjective. The past participle "broken" works as an adjective here: a chair that has been broken.
+
+   A *past participle* is the third form of a verb (break – broke – **broken**). Besides making perfect and passive tenses ("It has been broken"), it can be placed before a noun to describe it, just like an adjective: a *broken* chair, a *stolen* car, *fallen* leaves. The past participle has a **passive** or completed sense: the chair received the action of breaking.
+
+   Common mistakes:
+   - "a *broke* chair" – wrong, because "broke" is the simple past tense, not the participle. (Informally, "broke" as an adjective means "having no money".)
+   - "a *breaking* chair" – the present participle gives an active, ongoing meaning ("in the act of breaking"), which does not fit.
+
+   **Remember for the exam**
+
+   | Present participle (active) | Past participle (passive/completed) |
+   |---|---|
+   | a *boring* film (it bores us) | a *bored* student (he feels bored) |
+   | a *falling* leaf (still falling) | a *fallen* leaf (already fell) |
+   | a *breaking* news story | a *broken* chair |
+
+   - Irregular forms often tested: write–wrote–*written*, steal–stole–*stolen*, fall–fell–*fallen*, forget–forgot–*forgotten*.
+
+   </details>
+
+9. **The meeting has been ______ due to the demise of the Minister.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) called for  
+   b) called off  
+   c) called out  
+   d) called on
+
+   answer: b — called off  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) called off.** "Call off" means to cancel something that was planned. Because of the Minister's death (*demise*), the meeting was cancelled.
+
+   "Call off" is a separable phrasal verb: you can say "They called off the meeting" or "They called the meeting off". With a pronoun, the pronoun goes in the middle: "They called it off." The word *demise* is a formal word for a person's death.
+
+   Why the other options are wrong:
+   - **(a) called for** – "call for" means to demand or need ("The situation calls for patience"), or to go and collect someone.
+   - **(c) called out** – "call out" means to shout, or to order troops/workers to come ("The army was called out").
+   - **(d) called on** – "call on" means to visit someone briefly, or to formally ask someone to do something ("The chair called on him to speak").
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | call off | cancel |
+   | call for | demand, require |
+   | call on | visit; ask formally |
+   | call up | telephone; summon for army service |
+   | call in | ask an expert to come and help |
+   | call out | shout; summon (troops) |
+
+   </details>
+
+10. **Put the right word in the following gap: Climate is ______ of environment.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) state  
+   (খ) situation  
+   (গ) rank  
+   (ঘ) sire
+
+   answer: ক — state  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) state.** Climate is the general, long-term *state* (condition) of the environment of a place – its usual temperature, rainfall, wind and humidity over many years.
+
+   "State" here means the condition in which something is. Climate is normally described as the average weather of a region over a long time (usually 30 years or more), so "climate is the state of the environment" is the meaning the sentence wants.
+
+   Why the other options are wrong:
+   - **(খ) situation** – "situation" means a set of circumstances at one moment, usually about people ("a difficult situation"); it does not mean a long-term physical condition.
+   - **(গ) rank** – "rank" means a position in a list or in an organisation (a military rank).
+   - **(ঘ) sire** – "sire" is an old word for a father (of an animal) or a form of address to a king; it has no link to climate.
+
+   **Remember for the exam**
+   - Weather = the condition of the air for a short time (today, this week).
+   - Climate = the average condition over a long period (decades).
+   - Related words: *climatic* (adjective), *climate change*, *microclimate* (climate of a small area).
+   - "State" has several meanings: condition (a poor state of health), a country/government, and the verb "to state" (to say clearly).
+
+   </details>
+
+11. **'Put up with' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) be excited  
+   (খ) complain  
+   (গ) hate  
+   (ঘ) tolerate
+
+   answer: ঘ — tolerate  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) tolerate.** "Put up with" means to accept something or someone unpleasant without complaining – in one word, to *tolerate*.
+
+   Oxford Learner's Dictionary defines "put up with" as accepting somebody or something annoying or unpleasant without complaining, and gives "tolerate" as its synonym. It is an *inseparable* three-word phrasal verb: the words always stay together ("I can't put up with this noise", never "put this noise up with").
+
+   Why the other options are wrong:
+   - **(ক) be excited** – the opposite feeling; "put up with" is about bearing something unpleasant.
+   - **(খ) complain** – the opposite: when you put up with something, you do **not** complain.
+   - **(গ) hate** – you may dislike the thing, but the phrase means you *bear* it, not that you hate it.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | put up with | tolerate, endure |
+   | put off | postpone |
+   | put out | extinguish (a fire) |
+   | put on | wear; gain (weight) |
+   | put up | give someone a place to stay; build |
+   | put across | explain clearly |
+
+   - Synonyms of "tolerate": endure, bear, stand, abide, brook.
+
+   </details>
+
+12. **Every man will fall a ______ to death.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) prey  
+   (খ) pray  
+   (গ) victim  
+   (ঘ) virtual
+
+   answer: ক — prey  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) prey.** The fixed idiom is **"fall a prey to"**, meaning to become a victim of something harmful. "Every man will fall a prey to death" means that death will finally take every person.
+
+   *Prey* is an animal that is hunted by another animal. In the idiom, a person becomes like a hunted animal before something stronger – death, disease, fraud, temptation. Merriam-Webster and Dictionary.com list "be/fall prey to" as meaning to be harmed, deceived or killed by something. Older and Bangladeshi grammar books use the form with "a": "fall a prey to".
+
+   A note on (গ) **victim**: "fall (a) victim to" is also correct English with almost the same meaning. So strictly two options could fit, but the classic textbook sentence uses "prey", and that is the expected answer.
+
+   Why the other options are wrong:
+   - **(খ) pray** – a verb meaning to talk to God; it only sounds like "prey" (a homophone).
+   - **(ঘ) virtual** – an adjective meaning "almost real" or "computer-simulated"; it makes no sense here.
+
+   **Remember for the exam**
+   - fall a prey to = fall a victim to = become a victim of.
+   - prey (hunted animal) vs pray (worship) – homophones often tested.
+   - predator = the animal that hunts; prey = the animal that is hunted.
+   - "A bird of prey" = a bird that hunts (eagle, hawk).
+
+   </details>
+
+13. **First language means ______ language.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) important  
+   (খ) main  
+   (গ) official  
+   (ঘ) natural
+
+   answer: ঘ — natural  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) natural.** A person's *first language* is the language they learn naturally from birth, at home, without formal teaching – their mother tongue or native language.
+
+   Dictionaries and Wikipedia describe the first language (also called *L1*, *native language* or *mother tongue*) as the language a person is exposed to from birth and usually uses most naturally. A child picks it up just by hearing it, which is why the exam key calls it the "natural" language. Any language learned later is a *second language* (L2).
+
+   Why the other options are wrong:
+   - **(ক) important** – a first language is not defined by importance; English may be more important for a job, yet Bangla is still a Bangladeshi child's first language.
+   - **(খ) main** – some writers say L1 is the language a person uses most, so "main" is close, but the defining idea is that it is acquired first and naturally from birth.
+   - **(গ) official** – an official language is chosen by a government for law and administration; it may not be anyone's first language.
+
+   **Remember for the exam**
+   - First language = mother tongue = native language = L1.
+   - Second language (L2) = learned after the first one.
+   - Foreign language = not spoken in your country (e.g. French for most Bangladeshis).
+   - Lingua franca = a common language used between speakers of different languages (e.g. English in international trade).
+   - 21 February is International Mother Language Day (declared by UNESCO in 1999).
+
+   </details>
+
+14. **BCIC is looking ______ engineers for recruitment.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) at  
+   (খ) for  
+   (গ) on  
+   (ঘ) after
+
+   answer: খ — for  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) for.** "Look for" means to search for or try to find someone or something. BCIC is *searching for* engineers to recruit, so "looking for" is correct.
+
+   "Look" combines with many particles, and each combination has its own meaning. Only "look for" carries the meaning "try to find", which is what a company does during recruitment.
+
+   Why the other options are wrong:
+   - **(ক) at** – "look at" means to turn your eyes towards something or to examine it ("Look at this picture").
+   - **(গ) on** – "look on" means to watch an event without taking part ("The crowd looked on").
+   - **(ঘ) after** – "look after" means to take care of ("She looks after her parents").
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look for | search for |
+   | look after | take care of |
+   | look into | investigate |
+   | look up | find information (in a dictionary); improve |
+   | look up to | respect, admire |
+   | look down on | think someone is less important |
+   | look forward to | wait eagerly for (+ verb-ing) |
+   | look over | examine quickly |
+
+   </details>
+
+15. **After see that he told, ______ for tat."** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) tot  
+   (খ) tut  
+   (গ) tit  
+   (ঘ) tet
+
+   answer: গ — tit  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) tit.** The fixed idiom is **"tit for tat"**. It means paying someone back with the same kind of harm they did to you – a blow for a blow.
+
+   Oxford Learner's and Britannica define "tit for tat" as doing something bad to someone because they did the same to you. Merriam-Webster gives "retaliation in kind". It is often used as a noun ("a tit-for-tat attack") and is very old – it comes from the earlier phrase "tip for tap", recorded in the 1500s. The question sentence is printed in a broken form, but the only word that completes the idiom is "tit".
+
+   Why the other options are wrong:
+   - **(ক) tot**, **(খ) tut**, **(ঘ) tet** – none of these forms an English idiom with "for tat". ("Tut" is only a sound showing disapproval, and "tot" means a small child.)
+
+   **Remember for the exam**
+   - Tit for tat = retaliation in kind = measure for measure = an eye for an eye.
+   - Similar reduplicative idioms often asked: *by hook or by crook* (by any means), *odds and ends* (small items), *hue and cry* (public outcry), *ins and outs* (all details), *null and void* (invalid), *safe and sound* (unharmed).
+
+   </details>
+
+16. **Karim memorizing carry ______ the holy Quran?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) on  
+   (খ) out  
+   (গ) off  
+   (ঘ) for
+
+   answer: ক — on  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) on.** "Carry on" means to continue doing something. The sentence (printed in a broken form) means that Karim is *continuing* to memorise the holy Quran.
+
+   "Carry on" is one of the most common phrasal verbs for "continue". It can be used alone ("Please carry on"), with *with* + noun ("carry on with your work"), or with a verb-*ing* ("carry on memorising"). Grammar lists such as Quillbot and Grammarly give "continue" as its main meaning.
+
+   Why the other options are wrong:
+   - **(খ) out** – "carry out" means to perform or complete a task, plan or order ("carry out an experiment"). It does not mean to keep going.
+   - **(গ) off** – "carry off" means to win a prize or to manage something difficult successfully.
+   - **(ঘ) for** – "carry for" is not a phrasal verb in English.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | carry on | continue |
+   | carry out | perform, execute |
+   | carry off | win; handle well |
+   | carry away | excite strongly (usually passive) |
+   | carry over | postpone; transfer to the next period |
+   | carry forward | move a total to the next page/period |
+
+   </details>
+
+17. **It works hard, we are ______ progress.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) Taking  
+   (খ) Having  
+   (গ) Making  
+   (ঘ) Doing
+
+   answer: গ — Making  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Making.** The correct *collocation* is **"make progress"**. A collocation is a pair of words that native speakers always use together; you cannot freely swap in a synonym. So "we are *making* progress" is correct, while "doing/taking/having progress" sounds wrong.
+
+   English has many fixed verb + noun pairs with *make* and *do*. As a rough guide, *make* is used for creating or producing a result (make progress, make a decision, make a mistake), and *do* is used for tasks, work and duties (do homework, do your best, do business). "Progress" is a result you build step by step, so it goes with *make*.
+
+   Why the other options are wrong:
+   - **(ক) Taking** – "take" collocates with words like *a step, a break, part, care* – not "progress".
+   - **(খ) Having** – "have" goes with *a rest, a bath, a meal, fun*.
+   - **(ঘ) Doing** – "do" goes with *work, a job, homework, research*; "do progress" is not used.
+
+   **Remember for the exam**
+
+   | make + | do + |
+   |---|---|
+   | progress | homework |
+   | a decision | your duty |
+   | a mistake | business |
+   | an effort | the cooking |
+   | a profit / loss | research |
+   | a promise | a favour |
+   | money | your best |
+
+   </details>
+
+18. **While living in poverty, the poet had to ____ a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+   a) see through  
+   b) put up with  
+   c) pass by  
+   d) full back
+
+   answer: b — put up with  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) put up with.** The poet had to *endure* or *tolerate* a great deal of suffering while living in poverty, and "put up with" means exactly that: to accept something unpleasant without complaining.
+
+   Oxford Learner's Dictionary gives "tolerate" as the synonym of "put up with". The object here, "a great deal of suffering", is something bad that one has to bear, which is the typical use of this phrasal verb.
+
+   Why the other options are wrong:
+   - **(a) see through** – means to recognise a trick or a lie ("I saw through his plan"), or to support someone until a difficult time is over. It does not fit "suffering" as an object here.
+   - **(c) pass by** – means to go past a place or person, or (of time) to go by; it does not mean to endure.
+   - **(d) full back** – not a phrasal verb at all (a "full-back" is a defensive player in football). The paper probably meant "fall back", which means to retreat.
+
+   **Remember for the exam**
+   - put up with = tolerate = endure = bear = stand.
+   - go through = experience something difficult ("He went through a lot of pain") – also a good fit in similar questions.
+   - fall back = retreat; fall back on = use as a reserve.
+   - see through = not be fooled by; see off = say goodbye at a station/airport.
+
+   </details>
+
+19. **Choose the correct translation of the sentence- “You should fight shy of an evil company”.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. তোমার খারাপ সংস্থা থেকে দূরে থাকা উচিত  
+   b. তোমার খারাপ সংস্থার লোকদের সাথে মারামারি করা উচিত  
+   c. তোমার বাজে লোকদের সাথে মারামারি করা উচিত  
+   d. তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত
+
+   answer: d — তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d)** – the option that means "you should avoid bad company". "Fight shy of" means to avoid, and "evil company" here means bad companions, not a business firm.
+
+   **"Fight shy of"** is an idiom meaning to avoid something or someone because you are unwilling or cautious. Merriam-Webster defines it as "to avoid facing or meeting", and Dictionary.com gives "to keep away from; avoid". It has nothing to do with real fighting. The word **company** has two meanings: (1) a business firm, and (2) the people you spend time with – your friends or companions. In a moral sentence like this one, "evil company" means bad friends. So the sentence advises: stay away from bad companions.
+
+   Why the other options are wrong:
+   - **(a)** – it does say "stay away", but it translates "company" as a business organisation, which is the wrong meaning here.
+   - **(b)** – it translates "fight" literally as "quarrel/fight with" and "company" as an organisation; both are wrong.
+   - **(c)** – it keeps the right sense of "bad people" but translates "fight shy of" literally as "fight with", which reverses the meaning.
+
+   **Remember for the exam**
+   - fight shy of = avoid, keep away from.
+   - keep company with = spend time with; part company = separate.
+   - "A man is known by the company he keeps" – company = friends.
+   - Similar idioms: *give a wide berth to* (avoid), *steer clear of* (avoid), *keep at arm's length* (keep distance).
+
+   </details>
+
+20. **If a part of a speech or writing breaks the theme, it is called-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) pomposity  
+   (b) digression  
+   (c) exaggeration  
+   (d) anti-climax
+
+   answer: b — digression  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) digression.** A *digression* is a part of a speech or piece of writing that moves away from the main subject (theme) for a while, before coming back to it.
+
+   The verb is *digress* (to wander from the main topic), from the Latin *digredi*, "to step aside". Wikipedia describes a digression as a section of a composition or speech that marks a temporary shift of subject. Speakers often signal the return with "But I digress." Writers sometimes digress on purpose, to give background or tell a story, but too much digression breaks the unity of the theme.
+
+   Why the other options are wrong:
+   - **(a) pomposity** – using grand, showy, self-important language. It is about style, not about leaving the topic.
+   - **(c) exaggeration** – making something seem bigger, better or worse than it really is (also called *hyperbole*).
+   - **(d) anti-climax** – a sudden drop from something serious or important to something trivial, which disappoints or amuses; e.g. "He lost his family, his house and his umbrella."
+
+   **Remember for the exam**
+
+   | Term | Meaning |
+   |---|---|
+   | digression | moving away from the main topic |
+   | climax | arrangement rising to the strongest point |
+   | anti-climax | sudden fall from important to trivial |
+   | hyperbole | deliberate exaggeration |
+   | verbosity / prolixity | using too many words |
+   | pomposity | self-important, showy language |
+   | coherence | ideas logically connected |
+
+   </details>
+
+21. **The comparison of unlike things using the words like on as is known to be –** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) metaphor  
+   (b) simile  
+   (c) alliteration  
+   (d) personification
+
+   answer: b — simile  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) simile.** A simile compares two unlike things openly, using the word *like* or *as* (the question's "like on as" is a typo for "like or as").
+
+   A *figure of speech* is a way of using words beyond their plain meaning to make writing more vivid. In a simile the comparison is stated clearly with a linking word: *"She is as brave as a lion"*, *"He runs like the wind."* A person and a lion are very different things, but the word *as* joins them on one shared quality — bravery.
+
+   **Why the other options are wrong**
+
+   - (a) metaphor — also compares unlike things, but *without* "like" or "as". It says one thing *is* the other: *"He is a lion in battle."*
+   - (c) alliteration — repeats the same first consonant sound in nearby words: *"Sally sells sea shells."*
+   - (d) personification — gives human qualities to a non-human thing: *"The wind whispered."*
+
+   **Remember for the exam**
+
+   | Figure of speech | Key mark | Example |
+   |---|---|---|
+   | Simile | uses *like* / *as* | as cool as a cucumber |
+   | Metaphor | direct comparison, no *like/as* | Life is a journey. |
+   | Personification | human action for a thing | The sun smiled at us. |
+   | Alliteration | same first sound repeated | Peter Piper picked peppers |
+   | Hyperbole | deliberate exaggeration | I have told you a million times. |
+   | Onomatopoeia | word copies a sound | buzz, hiss, bang |
+   | Oxymoron | two opposite words together | bitter-sweet, open secret |
+
+   </details>
+
+22. **In English grammar, _______ deals with formation of sentences.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) Morphology  
+   (b) Etymology  
+   (c) Syntax  
+   (d) Semantics
+
+   answer: c — Syntax  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Syntax.** Syntax is the part of grammar that studies how words are put together to form phrases and sentences.
+
+   The word comes from the Greek *syntaxis*, meaning "arrangement together". Syntax gives the rules of word order and sentence structure. For example, it explains why English says *"She reads books"* (subject + verb + object) and not *"Reads books she"*.
+
+   **Why the other options are wrong**
+
+   - (a) Morphology — studies the structure of single *words*: roots, prefixes and suffixes (*un + happy + ness*).
+   - (b) Etymology — studies the origin and history of words.
+   - (d) Semantics — studies the *meaning* of words and sentences, not how they are built.
+
+   **Remember for the exam**
+
+   | Branch | What it studies |
+   |---|---|
+   | Phonetics | speech sounds as physical sounds |
+   | Phonology | the sound system and sound patterns of a language |
+   | Morphology | how words are formed |
+   | Syntax | how sentences are formed |
+   | Semantics | meaning |
+   | Pragmatics | meaning in context (what the speaker intends) |
+   | Etymology | origin and history of words |
+   | Lexicography | writing dictionaries |
+
+   </details>
+
+23. **Look ________ the word in the dictionary (preposition)** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+   a) In  
+   b) up  
+   c) into  
+   d) at
+
+   answer: b — up  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) up.** The phrasal verb *look up* means to search for a piece of information in a dictionary, a book or a database: *"Look up the word in the dictionary."*
+
+   A *phrasal verb* is a verb plus a small word (called a *particle*, such as *up*, *in*, *at*) that together give a new meaning. *Look up* a word = find it and read its meaning. Because the particle can move, *"Look the word up"* is also correct.
+
+   **Why the other options are wrong**
+
+   - (a) look in — pay a short visit: *"I'll look in on her tomorrow."*
+   - (c) look into — investigate: *"The police will look into the matter."*
+   - (d) look at — turn your eyes toward something; it does not mean "search in a dictionary".
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look after | take care of |
+   | look for | try to find something lost |
+   | look forward to | wait eagerly for |
+   | look down upon | think someone is inferior |
+   | look up to | respect, admire |
+   | look over | examine quickly |
+   | look out | be careful |
+   | look up (intransitive) | improve: *Things are looking up.* |
+
+   </details>
+
+24. **Cutting back on benefits has been used as a ______ of increasing profit margin.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) means  
+   (b) policy  
+   (c) method  
+   (d) program
+
+   answer: a — means  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) means.** The fixed pattern is *a means of doing something* — a way or tool used to reach a goal: *"Cutting back on benefits has been used as a means of increasing profit margin."*
+
+   The noun *means* (a method or instrument for getting a result) looks plural, but it takes *a* when it refers to one way: *a means of transport*, *a means to an end*. It is followed by *of* + an *-ing* form, which is exactly what this sentence needs. "Used as a means of ..." is the natural English collocation (a *collocation* is a word combination that native speakers commonly use).
+
+   The book key prints (d), but "a program of increasing profit margin" is not natural English.
+
+   **Why the other options are wrong**
+
+   - (b) policy — a policy is an official plan or rule; cutting benefits is the *tool*, not the plan, so "used as a policy of increasing" sounds wrong.
+   - (c) method — "a method of" is grammatical, but "used as a means of" is the standard, more idiomatic phrase, and exam keys choose *means*.
+   - (d) program — a program is a set of planned activities; "a program of increasing profit margin" is unnatural.
+
+   **Remember for the exam**
+
+   - *means* has the same form in singular and plural: *a means* / *several means*.
+   - *by means of* = by using; *by all means* = certainly; *by no means* = not at all.
+   - *a person of means* = a rich person; *live within your means* = do not spend more than you earn.
+   - *The end justifies the means* = a good result excuses the method used.
+
+   </details>
+
+25. **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) complicated  
+   (b) engaged  
+   (c) essential  
+   (d) fanciful
+
+   answer: a — complicated  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) complicated.** The sentence uses the parallel pattern *"the more ..., the more ..."*, so the blank must match *convoluted* (twisted and hard to follow): a novice thinks a complicated structure shows complicated ideas.
+
+   Read the clue words. The colon explains the misconception: sentence structure *mirrors* (copies exactly) thought. If structure is a mirror of thought, then a convoluted structure must reflect ideas that are just as complex. The word that keeps this "same direction" meaning is *complicated*, a near-synonym of *convoluted*.
+
+   **Why the other options are wrong**
+
+   - (b) engaged — means busy or involved; it has no link to how complex a structure is.
+   - (c) essential — means necessary; a twisted structure does not "mirror" necessity.
+   - (d) fanciful — means imaginative or unrealistic; it is not the quality a convoluted structure would copy.
+
+   **Remember for the exam**
+
+   - Sentence-completion tip: look for the signal word. *mirrors, likewise, similarly, and*, or a colon → the blank goes in the **same** direction as the clue. *but, although, yet, however* → the **opposite** direction.
+   - "The + comparative ..., the + comparative" shows two things changing together: *The harder you work, the better you do.*
+   - *convoluted* = complicated, intricate, tortuous. Antonyms: simple, lucid, straightforward.
 
    </details>
 
@@ -4419,722 +5501,6 @@
    | Adverb clause | tells when/why/how | I left *because it was late*. |
 
    - Phrase vs clause: "*in the morning*" (phrase) vs "*when the morning came*" (clause).
-
-   </details>
-
-### Idioms, Phrasal Verbs & Vocabulary Usage (23)
-
-1. **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) Bird fly in the sky.  
-   (খ) The bird flies in the sky.  
-   (গ) A bird fly in the sky.  
-   (ঘ) A bird fly in sky  
-   **উত্তর: খ**
-
-   answer: খ — The bird flies in the sky.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) The bird flies in the sky.** The subject "the bird" is third person singular, and in the present simple tense a third person singular subject takes a verb ending in *-s/-es*: "flies".
-
-   The Bengali sentence states a general truth about birds, so it is translated in the **present indefinite (simple present) tense**. With a singular subject (he, she, it, the bird), the verb takes *-s/-es*; *fly* becomes *flies* (consonant + y → *-ies*). "The bird" here is a *generic singular*: it means birds as a class, like "The cow is a useful animal." The most natural plural form, "Birds fly in the sky", is also correct but is not one of the options.
-
-   Why the other options are wrong:
-   - **(ক) Bird fly in the sky.** – a singular countable noun needs an article ("the/a"), and "fly" does not agree with a singular subject.
-   - **(গ) A bird fly in the sky.** – subject-verb agreement error: "a bird" needs "flies".
-   - **(ঘ) A bird fly in sky** – the same agreement error, and "the" is missing before "sky".
-
-   **Remember for the exam**
-   - Singular subject → verb + *s/es* in the simple present: he *goes*, she *watches*, the bird *flies*.
-   - Plural subject → base verb: birds *fly*, they *go*.
-   - Unique things take "the": *the sky, the sun, the moon, the earth*.
-   - Universal truths are always in the simple present: "The sun *rises* in the east."
-
-   </details>
-
-2. **The Showing ______** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
-   (a) Off  
-   (b) Up  
-   (c) On  
-   (d) in  
-   **Ans: a**
-
-   answer: a — Off  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Off.** The phrasal verb is **"show off"**, so its *-ing* form is "showing off". It means trying to impress people by showing your skills, money or things in a way others find annoying.
-
-   A *phrasal verb* is a verb plus a small word (a *particle* such as off, up, on, in) that together have a new meaning. "Show off" can be used without an object ("Stop showing off!") or with one ("He showed off his new phone"). A person who does this is called a *show-off*.
-
-   The question as printed is incomplete, but "off" is the only option that forms a common, fixed phrase with "showing".
-
-   Why the other options are weaker:
-   - **(b) Up** – "show up" means to arrive or appear ("He showed up late"); it is a real phrasal verb, but it is not the well-known "showing ___" phrase the question targets.
-   - **(c) On** – "showing on" is not a standard phrasal verb.
-   - **(d) in** – "show in" means to lead a visitor into a room ("Show him in"); it does not mean to display.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | show off | display abilities/things to impress |
-   | show up | arrive, appear |
-   | show in / show out | lead someone in / out |
-   | show around | give someone a tour |
-
-   </details>
-
-3. **Fill in the blank: ‘Smita was so sound asleep that it was most difficult to ______ her.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) rise  
-   (খ) arise  
-   (গ) rouse  
-   (ঘ) raise
-
-   answer: গ — rouse  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) rouse.** "Rouse" means to wake someone up, especially from a deep sleep. Smita was "sound asleep" (very deeply asleep), so it was difficult to *rouse* her.
-
-   The blank needs a **transitive** verb – a verb that takes an object – because "her" comes after it. And the meaning must be "wake". Only "rouse" fits both. Dictionaries such as Oxford Learner's and Britannica give "to wake somebody up, especially from deep sleep" as its first meaning. It can also mean to make someone excited or angry ("to rouse the crowd").
-
-   Why the other options are wrong:
-   - **(ক) rise** – intransitive: the subject itself goes up ("The sun rises"). It cannot take "her" as an object.
-   - **(খ) arise** – intransitive: a problem or situation appears ("A problem arose"). It also has no object.
-   - **(ঘ) raise** – transitive, but means to lift something up or bring up a child ("Raise your hand"), not to wake.
-
-   **Remember for the exam**
-
-   | Verb | Object? | Meaning | Forms |
-   |---|---|---|---|
-   | rise | no | go up / get up | rise, rose, risen |
-   | raise | yes | lift / increase / bring up | raise, raised, raised |
-   | arise | no | appear, happen | arise, arose, arisen |
-   | rouse | yes | wake up / excite | rouse, roused, roused |
-   | arouse | yes | cause a feeling (suspicion, interest) | arouse, aroused |
-
-   </details>
-
-4. **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) Out  
-   (b) Down  
-   (c) On  
-   (d) Away  
-   **Ans: d**
-
-   answer: d — Away  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Away.** The phrasal verb **"carry away"**, usually in the passive form "be/get carried away", means to become so excited or emotional that you lose control of what you say or do. The question is printed in a broken form, but it clearly tests this phrase: someone was *carried away* by his language (his words moved her strongly).
-
-   Dictionaries such as Merriam-Webster describe "be carried away" as being so excited that one is no longer in control of one's behaviour. Collins notes it is usually used in the passive.
-
-   Why the other options are wrong:
-   - **(a) Out** – "carry out" means to perform or complete a task ("carry out an order"); it does not fit "his language".
-   - **(b) Down** – "carry down" only means to take something to a lower place.
-   - **(c) On** – "carry on" means to continue ("Carry on working").
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | carry away | excite strongly, make someone lose self-control |
-   | carry on | continue |
-   | carry out | perform, execute (a plan, order) |
-   | carry off | win (a prize); manage a hard task well |
-   | carry over | postpone to a later time |
-
-   </details>
-
-5. **The tiger fell ______ prey. **Ans: Upon**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Upon.** "Fall upon" (or "fall on") means to attack suddenly. "The tiger fell upon the prey" means the tiger jumped on the animal it was hunting and attacked it.
-
-   Dictionaries such as Britannica list "fall on/upon (someone)" as "to attack someone suddenly", and Dictionary.com gives the example "They fell on the guards and overpowered them". *Prey* means an animal that is hunted and killed by another animal for food. So the sentence describes a hunting attack, and "upon" is the preposition that gives this meaning.
-
-   Do not mix this up with the separate idiom **"fall (a) prey to"**, which means to become a victim of something: "The deer fell prey to the tiger." In that idiom, "prey" comes *before* "to", and the sentence would have a different shape.
-
-   **Remember for the exam**
-
-   | Expression | Meaning | Example |
-   |---|---|---|
-   | fall upon / fall on | attack suddenly | The wolves fell upon the sheep. |
-   | fall (a) prey to | become a victim of | He fell a prey to fraud. |
-   | fall back on | use as a reserve | She fell back on her savings. |
-   | fall out (with) | quarrel | The brothers fell out. |
-   | fall through | fail to happen | The plan fell through. |
-
-   </details>
-
-6. **Do not sit on a ______ chair. **Ans: broken**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: broken.** The blank sits between the article "a" and the noun "chair", so it needs an adjective. The past participle "broken" works as an adjective here: a chair that has been broken.
-
-   A *past participle* is the third form of a verb (break – broke – **broken**). Besides making perfect and passive tenses ("It has been broken"), it can be placed before a noun to describe it, just like an adjective: a *broken* chair, a *stolen* car, *fallen* leaves. The past participle has a **passive** or completed sense: the chair received the action of breaking.
-
-   Common mistakes:
-   - "a *broke* chair" – wrong, because "broke" is the simple past tense, not the participle. (Informally, "broke" as an adjective means "having no money".)
-   - "a *breaking* chair" – the present participle gives an active, ongoing meaning ("in the act of breaking"), which does not fit.
-
-   **Remember for the exam**
-
-   | Present participle (active) | Past participle (passive/completed) |
-   |---|---|
-   | a *boring* film (it bores us) | a *bored* student (he feels bored) |
-   | a *falling* leaf (still falling) | a *fallen* leaf (already fell) |
-   | a *breaking* news story | a *broken* chair |
-
-   - Irregular forms often tested: write–wrote–*written*, steal–stole–*stolen*, fall–fell–*fallen*, forget–forgot–*forgotten*.
-
-   </details>
-
-7. **The meeting has been ______ due to the demise of the Minister.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) called for  
-   b) called off  
-   c) called out  
-   d) called on
-
-   answer: b — called off  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) called off.** "Call off" means to cancel something that was planned. Because of the Minister's death (*demise*), the meeting was cancelled.
-
-   "Call off" is a separable phrasal verb: you can say "They called off the meeting" or "They called the meeting off". With a pronoun, the pronoun goes in the middle: "They called it off." The word *demise* is a formal word for a person's death.
-
-   Why the other options are wrong:
-   - **(a) called for** – "call for" means to demand or need ("The situation calls for patience"), or to go and collect someone.
-   - **(c) called out** – "call out" means to shout, or to order troops/workers to come ("The army was called out").
-   - **(d) called on** – "call on" means to visit someone briefly, or to formally ask someone to do something ("The chair called on him to speak").
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | call off | cancel |
-   | call for | demand, require |
-   | call on | visit; ask formally |
-   | call up | telephone; summon for army service |
-   | call in | ask an expert to come and help |
-   | call out | shout; summon (troops) |
-
-   </details>
-
-8. **Put the right word in the following gap: Climate is ______ of environment.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) state  
-   (খ) situation  
-   (গ) rank  
-   (ঘ) sire
-
-   answer: ক — state  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) state.** Climate is the general, long-term *state* (condition) of the environment of a place – its usual temperature, rainfall, wind and humidity over many years.
-
-   "State" here means the condition in which something is. Climate is normally described as the average weather of a region over a long time (usually 30 years or more), so "climate is the state of the environment" is the meaning the sentence wants.
-
-   Why the other options are wrong:
-   - **(খ) situation** – "situation" means a set of circumstances at one moment, usually about people ("a difficult situation"); it does not mean a long-term physical condition.
-   - **(গ) rank** – "rank" means a position in a list or in an organisation (a military rank).
-   - **(ঘ) sire** – "sire" is an old word for a father (of an animal) or a form of address to a king; it has no link to climate.
-
-   **Remember for the exam**
-   - Weather = the condition of the air for a short time (today, this week).
-   - Climate = the average condition over a long period (decades).
-   - Related words: *climatic* (adjective), *climate change*, *microclimate* (climate of a small area).
-   - "State" has several meanings: condition (a poor state of health), a country/government, and the verb "to state" (to say clearly).
-
-   </details>
-
-9. **'Put up with' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) be excited  
-   (খ) complain  
-   (গ) hate  
-   (ঘ) tolerate
-
-   answer: ঘ — tolerate  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) tolerate.** "Put up with" means to accept something or someone unpleasant without complaining – in one word, to *tolerate*.
-
-   Oxford Learner's Dictionary defines "put up with" as accepting somebody or something annoying or unpleasant without complaining, and gives "tolerate" as its synonym. It is an *inseparable* three-word phrasal verb: the words always stay together ("I can't put up with this noise", never "put this noise up with").
-
-   Why the other options are wrong:
-   - **(ক) be excited** – the opposite feeling; "put up with" is about bearing something unpleasant.
-   - **(খ) complain** – the opposite: when you put up with something, you do **not** complain.
-   - **(গ) hate** – you may dislike the thing, but the phrase means you *bear* it, not that you hate it.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | put up with | tolerate, endure |
-   | put off | postpone |
-   | put out | extinguish (a fire) |
-   | put on | wear; gain (weight) |
-   | put up | give someone a place to stay; build |
-   | put across | explain clearly |
-
-   - Synonyms of "tolerate": endure, bear, stand, abide, brook.
-
-   </details>
-
-10. **Every man will fall a ______ to death.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) prey  
-   (খ) pray  
-   (গ) victim  
-   (ঘ) virtual
-
-   answer: ক — prey  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) prey.** The fixed idiom is **"fall a prey to"**, meaning to become a victim of something harmful. "Every man will fall a prey to death" means that death will finally take every person.
-
-   *Prey* is an animal that is hunted by another animal. In the idiom, a person becomes like a hunted animal before something stronger – death, disease, fraud, temptation. Merriam-Webster and Dictionary.com list "be/fall prey to" as meaning to be harmed, deceived or killed by something. Older and Bangladeshi grammar books use the form with "a": "fall a prey to".
-
-   A note on (গ) **victim**: "fall (a) victim to" is also correct English with almost the same meaning. So strictly two options could fit, but the classic textbook sentence uses "prey", and that is the expected answer.
-
-   Why the other options are wrong:
-   - **(খ) pray** – a verb meaning to talk to God; it only sounds like "prey" (a homophone).
-   - **(ঘ) virtual** – an adjective meaning "almost real" or "computer-simulated"; it makes no sense here.
-
-   **Remember for the exam**
-   - fall a prey to = fall a victim to = become a victim of.
-   - prey (hunted animal) vs pray (worship) – homophones often tested.
-   - predator = the animal that hunts; prey = the animal that is hunted.
-   - "A bird of prey" = a bird that hunts (eagle, hawk).
-
-   </details>
-
-11. **First language means ______ language.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) important  
-   (খ) main  
-   (গ) official  
-   (ঘ) natural
-
-   answer: ঘ — natural  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) natural.** A person's *first language* is the language they learn naturally from birth, at home, without formal teaching – their mother tongue or native language.
-
-   Dictionaries and Wikipedia describe the first language (also called *L1*, *native language* or *mother tongue*) as the language a person is exposed to from birth and usually uses most naturally. A child picks it up just by hearing it, which is why the exam key calls it the "natural" language. Any language learned later is a *second language* (L2).
-
-   Why the other options are wrong:
-   - **(ক) important** – a first language is not defined by importance; English may be more important for a job, yet Bangla is still a Bangladeshi child's first language.
-   - **(খ) main** – some writers say L1 is the language a person uses most, so "main" is close, but the defining idea is that it is acquired first and naturally from birth.
-   - **(গ) official** – an official language is chosen by a government for law and administration; it may not be anyone's first language.
-
-   **Remember for the exam**
-   - First language = mother tongue = native language = L1.
-   - Second language (L2) = learned after the first one.
-   - Foreign language = not spoken in your country (e.g. French for most Bangladeshis).
-   - Lingua franca = a common language used between speakers of different languages (e.g. English in international trade).
-   - 21 February is International Mother Language Day (declared by UNESCO in 1999).
-
-   </details>
-
-12. **BCIC is looking ______ engineers for recruitment.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) at  
-   (খ) for  
-   (গ) on  
-   (ঘ) after
-
-   answer: খ — for  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) for.** "Look for" means to search for or try to find someone or something. BCIC is *searching for* engineers to recruit, so "looking for" is correct.
-
-   "Look" combines with many particles, and each combination has its own meaning. Only "look for" carries the meaning "try to find", which is what a company does during recruitment.
-
-   Why the other options are wrong:
-   - **(ক) at** – "look at" means to turn your eyes towards something or to examine it ("Look at this picture").
-   - **(গ) on** – "look on" means to watch an event without taking part ("The crowd looked on").
-   - **(ঘ) after** – "look after" means to take care of ("She looks after her parents").
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | look for | search for |
-   | look after | take care of |
-   | look into | investigate |
-   | look up | find information (in a dictionary); improve |
-   | look up to | respect, admire |
-   | look down on | think someone is less important |
-   | look forward to | wait eagerly for (+ verb-ing) |
-   | look over | examine quickly |
-
-   </details>
-
-13. **After see that he told, ______ for tat."** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) tot  
-   (খ) tut  
-   (গ) tit  
-   (ঘ) tet
-
-   answer: গ — tit  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) tit.** The fixed idiom is **"tit for tat"**. It means paying someone back with the same kind of harm they did to you – a blow for a blow.
-
-   Oxford Learner's and Britannica define "tit for tat" as doing something bad to someone because they did the same to you. Merriam-Webster gives "retaliation in kind". It is often used as a noun ("a tit-for-tat attack") and is very old – it comes from the earlier phrase "tip for tap", recorded in the 1500s. The question sentence is printed in a broken form, but the only word that completes the idiom is "tit".
-
-   Why the other options are wrong:
-   - **(ক) tot**, **(খ) tut**, **(ঘ) tet** – none of these forms an English idiom with "for tat". ("Tut" is only a sound showing disapproval, and "tot" means a small child.)
-
-   **Remember for the exam**
-   - Tit for tat = retaliation in kind = measure for measure = an eye for an eye.
-   - Similar reduplicative idioms often asked: *by hook or by crook* (by any means), *odds and ends* (small items), *hue and cry* (public outcry), *ins and outs* (all details), *null and void* (invalid), *safe and sound* (unharmed).
-
-   </details>
-
-14. **Karim memorizing carry ______ the holy Quran?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) on  
-   (খ) out  
-   (গ) off  
-   (ঘ) for
-
-   answer: ক — on  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) on.** "Carry on" means to continue doing something. The sentence (printed in a broken form) means that Karim is *continuing* to memorise the holy Quran.
-
-   "Carry on" is one of the most common phrasal verbs for "continue". It can be used alone ("Please carry on"), with *with* + noun ("carry on with your work"), or with a verb-*ing* ("carry on memorising"). Grammar lists such as Quillbot and Grammarly give "continue" as its main meaning.
-
-   Why the other options are wrong:
-   - **(খ) out** – "carry out" means to perform or complete a task, plan or order ("carry out an experiment"). It does not mean to keep going.
-   - **(গ) off** – "carry off" means to win a prize or to manage something difficult successfully.
-   - **(ঘ) for** – "carry for" is not a phrasal verb in English.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | carry on | continue |
-   | carry out | perform, execute |
-   | carry off | win; handle well |
-   | carry away | excite strongly (usually passive) |
-   | carry over | postpone; transfer to the next period |
-   | carry forward | move a total to the next page/period |
-
-   </details>
-
-15. **It works hard, we are ______ progress.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) Taking  
-   (খ) Having  
-   (গ) Making  
-   (ঘ) Doing
-
-   answer: গ — Making  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Making.** The correct *collocation* is **"make progress"**. A collocation is a pair of words that native speakers always use together; you cannot freely swap in a synonym. So "we are *making* progress" is correct, while "doing/taking/having progress" sounds wrong.
-
-   English has many fixed verb + noun pairs with *make* and *do*. As a rough guide, *make* is used for creating or producing a result (make progress, make a decision, make a mistake), and *do* is used for tasks, work and duties (do homework, do your best, do business). "Progress" is a result you build step by step, so it goes with *make*.
-
-   Why the other options are wrong:
-   - **(ক) Taking** – "take" collocates with words like *a step, a break, part, care* – not "progress".
-   - **(খ) Having** – "have" goes with *a rest, a bath, a meal, fun*.
-   - **(ঘ) Doing** – "do" goes with *work, a job, homework, research*; "do progress" is not used.
-
-   **Remember for the exam**
-
-   | make + | do + |
-   |---|---|
-   | progress | homework |
-   | a decision | your duty |
-   | a mistake | business |
-   | an effort | the cooking |
-   | a profit / loss | research |
-   | a promise | a favour |
-   | money | your best |
-
-   </details>
-
-16. **While living in poverty, the poet had to ____ a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
-   a) see through  
-   b) put up with  
-   c) pass by  
-   d) full back
-
-   answer: b — put up with  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) put up with.** The poet had to *endure* or *tolerate* a great deal of suffering while living in poverty, and "put up with" means exactly that: to accept something unpleasant without complaining.
-
-   Oxford Learner's Dictionary gives "tolerate" as the synonym of "put up with". The object here, "a great deal of suffering", is something bad that one has to bear, which is the typical use of this phrasal verb.
-
-   Why the other options are wrong:
-   - **(a) see through** – means to recognise a trick or a lie ("I saw through his plan"), or to support someone until a difficult time is over. It does not fit "suffering" as an object here.
-   - **(c) pass by** – means to go past a place or person, or (of time) to go by; it does not mean to endure.
-   - **(d) full back** – not a phrasal verb at all (a "full-back" is a defensive player in football). The paper probably meant "fall back", which means to retreat.
-
-   **Remember for the exam**
-   - put up with = tolerate = endure = bear = stand.
-   - go through = experience something difficult ("He went through a lot of pain") – also a good fit in similar questions.
-   - fall back = retreat; fall back on = use as a reserve.
-   - see through = not be fooled by; see off = say goodbye at a station/airport.
-
-   </details>
-
-17. **Choose the correct translation of the sentence- “You should fight shy of an evil company”.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. তোমার খারাপ সংস্থা থেকে দূরে থাকা উচিত  
-   b. তোমার খারাপ সংস্থার লোকদের সাথে মারামারি করা উচিত  
-   c. তোমার বাজে লোকদের সাথে মারামারি করা উচিত  
-   d. তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত
-
-   answer: d — তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d)** – the option that means "you should avoid bad company". "Fight shy of" means to avoid, and "evil company" here means bad companions, not a business firm.
-
-   **"Fight shy of"** is an idiom meaning to avoid something or someone because you are unwilling or cautious. Merriam-Webster defines it as "to avoid facing or meeting", and Dictionary.com gives "to keep away from; avoid". It has nothing to do with real fighting. The word **company** has two meanings: (1) a business firm, and (2) the people you spend time with – your friends or companions. In a moral sentence like this one, "evil company" means bad friends. So the sentence advises: stay away from bad companions.
-
-   Why the other options are wrong:
-   - **(a)** – it does say "stay away", but it translates "company" as a business organisation, which is the wrong meaning here.
-   - **(b)** – it translates "fight" literally as "quarrel/fight with" and "company" as an organisation; both are wrong.
-   - **(c)** – it keeps the right sense of "bad people" but translates "fight shy of" literally as "fight with", which reverses the meaning.
-
-   **Remember for the exam**
-   - fight shy of = avoid, keep away from.
-   - keep company with = spend time with; part company = separate.
-   - "A man is known by the company he keeps" – company = friends.
-   - Similar idioms: *give a wide berth to* (avoid), *steer clear of* (avoid), *keep at arm's length* (keep distance).
-
-   </details>
-
-18. **If a part of a speech or writing breaks the theme, it is called-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) pomposity  
-   (b) digression  
-   (c) exaggeration  
-   (d) anti-climax
-
-   answer: b — digression  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) digression.** A *digression* is a part of a speech or piece of writing that moves away from the main subject (theme) for a while, before coming back to it.
-
-   The verb is *digress* (to wander from the main topic), from the Latin *digredi*, "to step aside". Wikipedia describes a digression as a section of a composition or speech that marks a temporary shift of subject. Speakers often signal the return with "But I digress." Writers sometimes digress on purpose, to give background or tell a story, but too much digression breaks the unity of the theme.
-
-   Why the other options are wrong:
-   - **(a) pomposity** – using grand, showy, self-important language. It is about style, not about leaving the topic.
-   - **(c) exaggeration** – making something seem bigger, better or worse than it really is (also called *hyperbole*).
-   - **(d) anti-climax** – a sudden drop from something serious or important to something trivial, which disappoints or amuses; e.g. "He lost his family, his house and his umbrella."
-
-   **Remember for the exam**
-
-   | Term | Meaning |
-   |---|---|
-   | digression | moving away from the main topic |
-   | climax | arrangement rising to the strongest point |
-   | anti-climax | sudden fall from important to trivial |
-   | hyperbole | deliberate exaggeration |
-   | verbosity / prolixity | using too many words |
-   | pomposity | self-important, showy language |
-   | coherence | ideas logically connected |
-
-   </details>
-
-19. **The comparison of unlike things using the words like on as is known to be –** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) metaphor  
-   (b) simile  
-   (c) alliteration  
-   (d) personification
-
-   answer: b — simile  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) simile.** A simile compares two unlike things openly, using the word *like* or *as* (the question's "like on as" is a typo for "like or as").
-
-   A *figure of speech* is a way of using words beyond their plain meaning to make writing more vivid. In a simile the comparison is stated clearly with a linking word: *"She is as brave as a lion"*, *"He runs like the wind."* A person and a lion are very different things, but the word *as* joins them on one shared quality — bravery.
-
-   **Why the other options are wrong**
-
-   - (a) metaphor — also compares unlike things, but *without* "like" or "as". It says one thing *is* the other: *"He is a lion in battle."*
-   - (c) alliteration — repeats the same first consonant sound in nearby words: *"Sally sells sea shells."*
-   - (d) personification — gives human qualities to a non-human thing: *"The wind whispered."*
-
-   **Remember for the exam**
-
-   | Figure of speech | Key mark | Example |
-   |---|---|---|
-   | Simile | uses *like* / *as* | as cool as a cucumber |
-   | Metaphor | direct comparison, no *like/as* | Life is a journey. |
-   | Personification | human action for a thing | The sun smiled at us. |
-   | Alliteration | same first sound repeated | Peter Piper picked peppers |
-   | Hyperbole | deliberate exaggeration | I have told you a million times. |
-   | Onomatopoeia | word copies a sound | buzz, hiss, bang |
-   | Oxymoron | two opposite words together | bitter-sweet, open secret |
-
-   </details>
-
-20. **In English grammar, _______ deals with formation of sentences.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) Morphology  
-   (b) Etymology  
-   (c) Syntax  
-   (d) Semantics
-
-   answer: c — Syntax  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Syntax.** Syntax is the part of grammar that studies how words are put together to form phrases and sentences.
-
-   The word comes from the Greek *syntaxis*, meaning "arrangement together". Syntax gives the rules of word order and sentence structure. For example, it explains why English says *"She reads books"* (subject + verb + object) and not *"Reads books she"*.
-
-   **Why the other options are wrong**
-
-   - (a) Morphology — studies the structure of single *words*: roots, prefixes and suffixes (*un + happy + ness*).
-   - (b) Etymology — studies the origin and history of words.
-   - (d) Semantics — studies the *meaning* of words and sentences, not how they are built.
-
-   **Remember for the exam**
-
-   | Branch | What it studies |
-   |---|---|
-   | Phonetics | speech sounds as physical sounds |
-   | Phonology | the sound system and sound patterns of a language |
-   | Morphology | how words are formed |
-   | Syntax | how sentences are formed |
-   | Semantics | meaning |
-   | Pragmatics | meaning in context (what the speaker intends) |
-   | Etymology | origin and history of words |
-   | Lexicography | writing dictionaries |
-
-   </details>
-
-21. **Look ________ the word in the dictionary (preposition)** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
-   a) In  
-   b) up  
-   c) into  
-   d) at
-
-   answer: b — up  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) up.** The phrasal verb *look up* means to search for a piece of information in a dictionary, a book or a database: *"Look up the word in the dictionary."*
-
-   A *phrasal verb* is a verb plus a small word (called a *particle*, such as *up*, *in*, *at*) that together give a new meaning. *Look up* a word = find it and read its meaning. Because the particle can move, *"Look the word up"* is also correct.
-
-   **Why the other options are wrong**
-
-   - (a) look in — pay a short visit: *"I'll look in on her tomorrow."*
-   - (c) look into — investigate: *"The police will look into the matter."*
-   - (d) look at — turn your eyes toward something; it does not mean "search in a dictionary".
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | look after | take care of |
-   | look for | try to find something lost |
-   | look forward to | wait eagerly for |
-   | look down upon | think someone is inferior |
-   | look up to | respect, admire |
-   | look over | examine quickly |
-   | look out | be careful |
-   | look up (intransitive) | improve: *Things are looking up.* |
-
-   </details>
-
-22. **Cutting back on benefits has been used as a ______ of increasing profit margin.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
-   (a) means  
-   (b) policy  
-   (c) method  
-   (d) program
-
-   answer: a — means  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) means.** The fixed pattern is *a means of doing something* — a way or tool used to reach a goal: *"Cutting back on benefits has been used as a means of increasing profit margin."*
-
-   The noun *means* (a method or instrument for getting a result) looks plural, but it takes *a* when it refers to one way: *a means of transport*, *a means to an end*. It is followed by *of* + an *-ing* form, which is exactly what this sentence needs. "Used as a means of ..." is the natural English collocation (a *collocation* is a word combination that native speakers commonly use).
-
-   The book key prints (d), but "a program of increasing profit margin" is not natural English.
-
-   **Why the other options are wrong**
-
-   - (b) policy — a policy is an official plan or rule; cutting benefits is the *tool*, not the plan, so "used as a policy of increasing" sounds wrong.
-   - (c) method — "a method of" is grammatical, but "used as a means of" is the standard, more idiomatic phrase, and exam keys choose *means*.
-   - (d) program — a program is a set of planned activities; "a program of increasing profit margin" is unnatural.
-
-   **Remember for the exam**
-
-   - *means* has the same form in singular and plural: *a means* / *several means*.
-   - *by means of* = by using; *by all means* = certainly; *by no means* = not at all.
-   - *a person of means* = a rich person; *live within your means* = do not spend more than you earn.
-   - *The end justifies the means* = a good result excuses the method used.
-
-   </details>
-
-23. **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
-   (a) complicated  
-   (b) engaged  
-   (c) essential  
-   (d) fanciful
-
-   answer: a — complicated  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) complicated.** The sentence uses the parallel pattern *"the more ..., the more ..."*, so the blank must match *convoluted* (twisted and hard to follow): a novice thinks a complicated structure shows complicated ideas.
-
-   Read the clue words. The colon explains the misconception: sentence structure *mirrors* (copies exactly) thought. If structure is a mirror of thought, then a convoluted structure must reflect ideas that are just as complex. The word that keeps this "same direction" meaning is *complicated*, a near-synonym of *convoluted*.
-
-   **Why the other options are wrong**
-
-   - (b) engaged — means busy or involved; it has no link to how complex a structure is.
-   - (c) essential — means necessary; a twisted structure does not "mirror" necessity.
-   - (d) fanciful — means imaginative or unrealistic; it is not the quality a convoluted structure would copy.
-
-   **Remember for the exam**
-
-   - Sentence-completion tip: look for the signal word. *mirrors, likewise, similarly, and*, or a colon → the blank goes in the **same** direction as the clue. *but, although, yet, however* → the **opposite** direction.
-   - "The + comparative ..., the + comparative" shows two things changing together: *The harder you work, the better you do.*
-   - *convoluted* = complicated, intricate, tortuous. Antonyms: simple, lucid, straightforward.
 
    </details>
 
@@ -6335,418 +6701,171 @@
 
    </details>
 
-### Articles & Determiners (13)
+### Narration (Direct & Indirect Speech) (15)
 
-1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) How much  
-   b) How many  
-   c) What many  
-   d) What
+1. **Pick appropriate word and complete the sentence: [ উপযুক্ত শব্দ বেছে নিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘We asked him why he telephoned earlier.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) did not  
+   (b) has not  
+   (c) had not  
+   (d) would not
 
-   answer: a — How much  
+   answer: c — had not  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) How much.** *Sugar* is an uncountable noun, and we ask about the amount of an uncountable noun with **how much**.
+   **Correct answer: (c) had not.** "We asked him why he **had not** telephoned earlier."
 
-   A **countable noun** names things we can count one by one (*one cup, two cups*). An **uncountable noun** names a mass or substance that we measure, not count (*sugar, milk, water, rice, money, information*). English uses different question words for them:
-   - **How much** + uncountable noun: *How much sugar? How much money?*
-   - **How many** + plural countable noun: *How many spoons? How many books?*
+   **Why:** This is **indirect (reported) speech**. The main verb *asked* is in the past tense. When the reporting verb is past, the tense in the reported part moves one step back (*backshift*):
+   - simple past (*didn't telephone*) → past perfect (*hadn't telephoned*).
 
-   **Why the other options are wrong**
-   - (b) *How many* needs a plural countable noun, e.g. *How many spoons of sugar?*
-   - (c) *What many* is not an English phrase.
-   - (d) *What sugar* asks which kind of sugar, not the amount.
+   Also, "telephoned" is a past participle here, so it needs the helping verb *had*. "Earlier" shows the not-calling happened **before** the asking, and the past perfect is the tense for "the earlier of two past actions".
 
-   **Remember for the exam**
+   **Why the others are wrong:**
+   - (a) did not — "did not telephoned" is wrong grammar; *did* takes the base verb (*telephone*).
+   - (b) has not — present perfect cannot follow the past reporting verb *asked*.
+   - (d) would not — "would not telephoned" is wrong grammar; *would* takes the base verb.
 
-   | With uncountable nouns | With countable nouns |
+   **Remember for the exam — tense change in indirect speech (past reporting verb):**
+
+   | Direct speech | Indirect speech |
    |---|---|
-   | much | many |
-   | a little / little | a few / few |
-   | a great deal of | a great number of |
-   | less | fewer |
-   | amount of | number of |
+   | present indefinite (do) | past indefinite (did) |
+   | present continuous (is doing) | past continuous (was doing) |
+   | present perfect (has done) | past perfect (had done) |
+   | past indefinite (did) | past perfect (had done) |
+   | will / can / may | would / could / might |
 
-   Words that go with both: *some, any, a lot of, lots of, plenty of, enough, most, all, no*.
+   - Universal truths do not change: He said that the earth **moves** round the sun.
 
    </details>
 
-2. **There is _____ milk in the bottle.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
-   ক. very few  
-   খ. a little  
-   গ. very little  
-   ঘ. small
+2. **He said, “Can you sing?” And I said, “No.”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) He asked me that could I sing and I refused.  
+   (b) He asked me if I could sing and I said that I couldn't.  
+   (c) I denied, when he asked me if I could sing.  
+   (d) He asked me if I could sing and I said no.
 
-   answer: খ — a little  
+   answer: b — He asked me if I could sing and I said that I couldn't.  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (খ) a little.** *Milk* is uncountable, so it takes *little*, not *few*. *A little* means "some, a small but useful amount": *There is a little milk in the bottle.*
+   **Correct answer: (b) He asked me if I could sing and I said that I couldn't.** A yes/no question is reported with "if" (or "whether") in statement word order, and the short answer "No" is turned into a full negative statement with the tense shifted back.
 
-   The article *a* changes the meaning of *little* and *few*:
-   - **a little / a few** = some, a small amount that is usually enough (positive idea).
-   - **little / few** (often *very little / very few*) = almost none, not enough (negative idea).
+   **Why this is right**
 
-   So *There is a little milk* says some milk is there. *There is very little milk* is also grammatical, but it stresses that almost no milk is left. With no extra context, exam keys pick *a little*, the neutral positive form.
+   To change direct speech into *indirect (reported) speech*, we follow a few rules:
+
+   - Step 1: "said" becomes "asked" because the speaker asked a question.
+   - Step 2: A yes/no question (one that starts with a helping verb like "Can", "Will", "Do") is joined with **if** or **whether**.
+   - Step 3: The question becomes a statement, so the word order changes: "Can you sing?" → "if I could sing" (subject before verb).
+   - Step 4: The tense moves one step back: "can" → "could".
+   - Step 5: A one-word answer like "No" is expanded into a full clause: "I said that I couldn't" (or more formally, "I replied in the negative").
 
    **Why the other options are wrong**
-   - *very few* goes only with plural countable nouns (*very few bottles*), not with *milk*.
-   - *very little* is grammatical but carries the negative meaning "hardly any". The exam key prefers *a little*.
-   - *small* is an adjective of size. We say *a small amount of milk*, not *small milk*.
+
+   - (a) "asked me that could I sing": "that" is not used to report a question, and the question word order "could I" is kept. Also, "refused" changes the meaning; the speaker did not refuse, he said he could not.
+   - (c) "I denied...": "deny" means to say something is untrue. Saying "No" to "Can you sing?" is not a denial, and the structure is awkward.
+   - (d) "I said no": common in speech, but in formal narration the short answer is reported as a full statement, so (b) is the expected answer.
 
    **Remember for the exam**
 
-   | Countable (plural) | Uncountable | Meaning |
-   |---|---|---|
-   | a few | a little | some (positive) |
-   | few / very few | little / very little | almost none (negative) |
-   | the few | the little | the small amount that exists, all of it |
-
-   Example: *The few friends he had helped him* (all of them). *I spent the little money I had* (all of it).
-
-   </details>
-
-3. **Indicate the correct sentence ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) An ant is the intelligent insect  
-   (b) The ant is an intelligent insect  
-   (c) A ant is the intelligent insect  
-   (d) An ant is a intelligent insect
-
-   answer: b — The ant is an intelligent insect  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) The ant is an intelligent insect.** *The* + singular noun can stand for a whole species, and *an* is used before the vowel sound of *intelligent*.
-
-   **Generic "the":** when we talk about a whole class of animals or things, we can use *the* with a singular countable noun: *The ant is an intelligent insect*, *The tiger is a wild animal*, *The cow is a useful animal*. Here *the ant* means ants in general, not one particular ant.
-
-   **"A" or "an":** the choice depends on the first **sound**, not the first letter. *Intelligent* begins with a vowel sound /ɪ/, so it takes *an*: *an intelligent insect*. The complement (*an intelligent insect*) is just one member of the class "insects", so it takes the indefinite article, not *the*.
-
-   **Why the other options are wrong**
-   - (a) *the intelligent insect* wrongly suggests the ant is the only intelligent insect.
-   - (c) *A ant* is wrong: *ant* begins with a vowel sound, so it needs *an*.
-   - (d) *a intelligent* is wrong: it must be *an intelligent*.
-
-   **Remember for the exam**
-   - Generic singular: *The horse is a noble animal.* Generic plural (no article): *Horses are noble animals.*
-   - *an* before vowel sounds: *an hour, an honest man, an MA, an X-ray*.
-   - *a* before consonant sounds: *a university, a European, a one-taka note, a uniform*.
-   - *Man* used for the human race takes no article: *Man is mortal.*
-
-   </details>
-
-4. **There is ______ on the roads today.** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
-   (a) Few traffics  
-   (b) Very much traffic  
-   (c) Too much traffic  
-   (c) Too many traffic  
-   **Ans: c**
-
-   answer: c — Too much traffic  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Too much traffic.** *Traffic* is an uncountable noun, so it takes *much*, not *many*, and it never takes a plural *-s*.
-
-   *Traffic* means the vehicles moving on the roads as a mass, so we cannot count "one traffic, two traffics". Quantifiers for uncountable nouns are *much, little, a lot of*. *Too much* means "more than is good or wanted", which fits the idea of crowded roads: *There is too much traffic on the roads today.*
-
-   **Why the other options are wrong**
-   - (a) *Few traffics* is wrong twice: *traffic* has no plural, and *few* goes only with countable nouns.
-   - (b) *Very much traffic* is awkward. *Much* is mainly used in questions and negative sentences; in a positive sentence we say *a lot of traffic* or *heavy traffic*.
-   - The second (c), *Too many traffic*, uses *many*, which needs a plural countable noun.
-
-   **Remember for the exam**
-   - Uncountable nouns that are often tested: *traffic, information, advice, furniture, luggage, baggage, news, equipment, scenery, machinery, poetry*.
-   - They take a singular verb and no *a/an*: *The news is good.* *She gave me some advice* (not *an advice*).
-   - To count them, use a unit: *a piece of advice, an item of news, a piece of furniture*.
-   - *Heavy traffic* is the natural collocation; *traffic jam* is countable (*two traffic jams*).
-
-   </details>
-
-5. **Which is the correct article? metre is ______ unit of length.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) an  
-   (খ) a  
-   (গ) the  
-   (ঘ) no article required
-
-   answer: খ — a  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) a.** *Unit* starts with the consonant sound /j/ ("you"), so it takes *a*: *Metre is a unit of length.*
-
-   The choice between *a* and *an* depends on how the next word **sounds**, not how it is spelled. *Unit* begins with the letter *u*, but we pronounce it "yoo-nit". The /j/ sound at the start is a consonant sound, so the article is *a*. The noun is singular and countable, and the metre is one of several units of length (metre, foot, mile ...), so the indefinite article fits.
-
-   **Why the other options are wrong**
-   - (ক) *an* is used only before a vowel sound. *Unit* does not start with one.
-   - (গ) *the* would mean the one and only unit of length. The sentence simply classifies the metre as one unit among many.
-   - (ঘ) A singular countable noun like *unit* cannot stand without an article here.
-
-   **Remember for the exam**
-
-   | Takes "a" (consonant sound) | Takes "an" (vowel sound) |
+   | Direct | Indirect |
    |---|---|
-   | a unit, a university, a uniform | an umbrella, an uncle |
-   | a European, a eulogy | an egg, an engineer |
-   | a one-day match, a once-famous star | an only child |
-   | a horse, a hotel | an hour, an honest man, an heir |
-   | a useful book | an MP, an MBA, an SOS, an X-ray |
+   | said (to a question) | asked / enquired |
+   | Yes/No question | if / whether + statement order |
+   | Wh-question | wh-word + statement order |
+   | "Yes" | replied in the affirmative / said that he could |
+   | "No" | replied in the negative / said that he couldn't |
+   | can → could, will → would, may → might, shall → should | |
 
    </details>
 
-6. **Choose the right determined: ‘You can park on ______ side of the street’.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) both  
-   (খ) many  
-   (গ) either  
-   (ঘ) these
+3. **He said, “Will you listen to such a man?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) He asked them will you listen to such a man.  
+   (b) He asked them are you listening to such a man.  
+   (c) He asked them whether they would listen to such a man.  
+   (d) He asked them whether they will listen to such a man.
 
-   answer: গ — either  
+   answer: c — He asked them whether they would listen to such a man.  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (গ) either.** *Either* is a determiner that goes with a **singular** noun. In *on either side of the street* it means "on each of the two sides" (you may use one side or the other).
+   **Correct answer: (c) He asked them whether they would listen to such a man.** A yes/no question is reported with "whether" (or "if"), the word order becomes a statement, "you" becomes "they", and "will" moves back to "would".
 
-   A **determiner** is a word placed before a noun to show which one or how many (*a, the, this, some, each, either*). The word *side* in the sentence is singular, and a street has exactly two sides. *Either* is the determiner made for this case: it refers to one of two, and it takes a singular noun. Dictionaries note that *on either side* can also mean "on both sides", as in *There are shops on either side of the road.*
+   **Why this is right**
+
+   The direct speech "Will you listen to such a man?" is a *yes/no question* because it begins with the helping verb "Will". To report it:
+
+   - Step 1: The reporting verb "said" changes to "asked".
+   - Step 2: Join the question with **whether** or **if**.
+   - Step 3: Change the word order to a statement: "will you listen" → "they would listen" (subject first, then verb).
+   - Step 4: Change the pronoun to fit the reporter's view: "you" → "they" (the people he was speaking to, which is why the options use "asked them").
+   - Step 5: Shift the tense back because the reporting verb is in the past: "will" → "would".
 
    **Why the other options are wrong**
-   - (ক) *both* needs a plural noun: *both sides*, not *both side*.
-   - (খ) *many* needs a plural noun and does not suit a set of only two.
-   - (ঘ) *these* is plural and needs *these sides*.
+
+   - (a) "asked them will you listen...": keeps the question form and the pronoun "you". No connector, no tense change.
+   - (b) "asked them are you listening...": changes the tense to present continuous and keeps question form. Wrong on every rule.
+   - (d) "whether they will listen...": the connector and pronoun are right, but "will" is not shifted back to "would". With a past reporting verb, the backshift is required here.
 
    **Remember for the exam**
 
-   | Determiner | Noun form | Meaning |
-   |---|---|---|
-   | either | singular | one or the other of two |
-   | neither | singular | not one and not the other of two |
-   | both | plural | the two together |
-   | each | singular | every one, taken separately (two or more) |
-   | every | singular | all members of a group of three or more |
-
-   *Either / neither + of* needs *the/these/my* + plural noun: *either of the sides*.
-
-   </details>
-
-7. **There are ______ opportunities to learn from this excellent project.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) Plentiful  
-   b) many  
-   c) likely  
-   d) unlikely
-
-   answer: b — many  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) many.** *Opportunities* is a plural countable noun, and *many* is the standard quantifier for plural countable nouns: *There are many opportunities to learn from this project.*
-
-   A **quantifier** is a word that tells how much or how many. *Many* is used with plural countable nouns (*many books, many chances*); *much* is used with uncountable nouns (*much time*). After *there are*, *many* is the natural, neutral choice.
-
-   The adjective *plentiful* means "available in large amounts". It is grammatical before a noun (*plentiful supplies*), so *plentiful opportunities* is not strictly wrong, but it is far more common after a verb (*Opportunities are plentiful*). The exam key wants the basic quantifier *many*.
-
-   **Why the other options are wrong**
-   - (a) *Plentiful* is a possible but less natural choice; the expected quantifier is *many*.
-   - (c) *likely* means "probably going to happen". *Likely opportunities* does not fit the meaning of the sentence.
-   - (d) *unlikely* contradicts *excellent project* and also does not fit the meaning.
-
-   **Remember for the exam**
-   - *many / a great many / a large number of* + plural countable noun.
-   - *much / a great deal of / a large amount of* + uncountable noun.
-   - *a lot of / lots of / plenty of* + either kind.
-   - Collocations: *plentiful supply*, *ample opportunity*, *golden opportunity*, *seize / grab an opportunity*.
-
-   </details>
-
-8. **As ______ of the students can afford this high tuition fee, will need scholarships.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) few/most  
-   b) none/nobody  
-   c) some/they  
-   d) few/none
-
-   answer: a — few/most  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) few/most.** *As few of the students can afford this high tuition fee, most will need scholarships.* Only a small number can pay, so the majority will need help.
-
-   *Few* (without *a*) is a negative quantifier: it means "almost none, not many". So the first clause says that only a small number of students can pay the high fee. The logical result is that the remaining large group, *most* of them, will need scholarships. The two words make a cause-and-effect pair that agrees in meaning.
-
-   **Why the other options are wrong**
-   - (b) *none/nobody*: if none can afford the fee, saying nobody will need scholarships is a contradiction.
-   - (c) *some/they*: if some can afford it, it does not follow that *they* (the same students) need scholarships. The logic is reversed.
-   - (d) *few/none*: if few can pay, it is illogical that none will need scholarships.
-
-   **Remember for the exam**
-   - **few** = not many (negative): *Few people came* (disappointing).
-   - **a few** = some (positive): *A few people came* (at least some).
-   - **quite a few** = a fairly large number.
-   - **most** = the majority; **most of the** + specific group: *most of the students*.
-   - *As* at the start of a sentence often means *because*: *As it was raining, we stayed home.*
-
-   </details>
-
-9. **Choose the correct answer ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) The gold is a precious metal  
-   (খ) A gold is a precious metal.  
-   (গ) Gold is a precious metal.  
-   (ঘ) Gold is precious metal.
-
-   answer: গ — Gold is a precious metal.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) Gold is a precious metal.** *Gold* is a material noun used in a general sense, so it takes **no article**. *Metal* here is a singular countable noun (one metal among many), so it needs **a**.
-
-   A **material noun** names a substance: *gold, silver, iron, water, cotton, wood*. When we talk about the substance in general, it is uncountable and takes no article: *Gold is costly. Iron is useful.* The complement *a precious metal* puts gold into a class. Metals can be counted (*gold, silver and platinum are precious metals*), so the singular *metal* needs *a*.
-
-   **Why the other options are wrong**
-   - (ক) *The gold* refers to some particular gold (e.g. *the gold in this ring*), not gold in general.
-   - (খ) *A gold* is wrong; a material noun used in general cannot take *a/an*.
-   - (ঘ) *precious metal* without *a* leaves the singular countable noun *metal* with no article.
-
-   **Remember for the exam**
-   - No article with material, abstract and uncountable nouns used generally: *Gold is yellow. Honesty is the best policy. Milk is good for health.*
-   - *The* when the noun is made specific: *The gold of Africa*, *the honesty of the man*, *the milk in the jug*.
-   - A singular countable noun always needs a determiner: *a metal, the metal, this metal*.
-
-   </details>
-
-10. **I have enrolled of ________ European University.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. a  
-   b. an  
-   c. the  
-   d. no article
-
-   answer: a — a  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) a.** *European* begins with the consonant sound /j/ ("yoo-ruh-pee-un"), so it takes *a*: *a European university*.
-
-   The choice between *a* and *an* depends on the first **sound** of the next word, not its first letter. *European* starts with the letter *E*, but its first sound is /j/, the same as the *y* in *yes*. That is a consonant sound, so the article is *a*. The noun phrase is not a known or named university here, so the indefinite article is correct. (Note: the question line itself has a small error; the normal phrasing is *enrolled in / at a European university*, not *enrolled of*.)
-
-   **Why the other options are wrong**
-   - (b) *an* is used before vowel sounds only, e.g. *an English university*.
-   - (c) *the* would point to one specific university already known to the listener; nothing in the sentence does that.
-   - (d) A singular countable noun like *university* needs an article.
-
-   **Remember for the exam**
-   - *a European, a university, a union, a useful tip, a ewe, a one-rupee coin* (consonant sound first).
-   - *an hour, an honour, an heir, an honest man* (silent *h*, so vowel sound first).
-   - *an MA, an FIR, an LLB, an SMS* (letters whose names start with a vowel sound).
-   - *a UN official, a UK citizen* (*U* is pronounced "you").
-
-   </details>
-
-11. **Which word is the determiner in the sentence “Will it take much time?”** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) Will  
-   (b) take  
-   (c) much  
-   (d) time
-
-   answer: c — much  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) much.** In *Will it take much time?*, *much* stands before the noun *time* and tells its quantity, which is the job of a determiner.
-
-   A **determiner** is a word placed before a noun to limit or specify it: which one, whose, or how much/how many. Articles (*a, an, the*), demonstratives (*this, that*), possessives (*my, your*) and quantifiers (*much, many, some, few*) are all determiners. Here *much* goes with the uncountable noun *time* and shows amount, so it is the determiner.
-
-   **Why the other options are wrong**
-   - (a) *Will* is an auxiliary (modal) verb that forms the future question.
-   - (b) *take* is the main verb.
-   - (d) *time* is the noun that the determiner describes.
-
-   **Remember for the exam**
-
-   | Type of determiner | Examples |
+   | Direct speech | Indirect speech |
    |---|---|
-   | Articles | a, an, the |
-   | Demonstratives | this, that, these, those |
-   | Possessives | my, your, his, her, its, our, their |
-   | Quantifiers | much, many, some, any, few, little, enough, several |
-   | Distributives | each, every, either, neither |
-   | Numbers | one, two, first, second |
-
-   A determiner always comes before a noun. If the word stands alone (*Much has changed*), it is acting as a pronoun.
+   | will / shall | would / should |
+   | can | could |
+   | may | might |
+   | is / am / are | was / were |
+   | has / have | had |
+   | this / these | that / those |
+   | now | then |
+   | today | that day |
+   | tomorrow | the next day |
+   | here | there |
 
    </details>
 
-12. **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922]*  
-   (a) more/less  
-   (b) less/fewer  
-   (c) more/much  
-   (d) many/little
+4. **The Manager said, “Well, what can I do for you?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) The Manager asked what he could do for him.  
+   (b) The Manager wondered what he could do for him.  
+   (c) The Manager wanted to know what he could do for him.  
+   (d) The Manager said that he could do anything for him.
 
-   answer: a — more/less  
+   answer: c — The Manager wanted to know what he could do for him.  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) more/less.** The fixed phrase is **no more and no less** (also *no more, no less*), which means "exactly that number or amount".
+   **Correct answer: (c) The Manager wanted to know what he could do for him.** The direct speech is a *wh-question* that starts with the filler word "Well", so in indirect speech it becomes a plain statement introduced by a question verb such as "wanted to know".
 
-   The speaker is surprised that the person always buys exactly five loaves: *Why do you always buy five loaves, no more and no less?* The phrase stresses an exact quantity, not a bit above and not a bit below. *More* and *less* are the comparative words used in this idiom, and *no less* is accepted here even though *loaves* is countable, because it is a fixed expression about quantity.
+   When we change a question into indirect (reported) speech, we follow a few fixed steps:
+
+   - **Reporting verb:** "said" changes to a question verb — *asked*, *enquired* or *wanted to know*.
+   - **Filler words** like "Well", "Oh", "Yes" are dropped. Bangladeshi grammar books treat an opening "Well" before a question as a sign of polite interest, so they prefer *wanted to know*.
+   - **Word order:** the question becomes a statement: "what **can I** do" → "what **he could** do". No question mark.
+   - **Tense / modal:** *can* → *could* (the reporting verb is in the past).
+   - **Person:** *I* → *he* (the Manager), *you* → *him* (the listener).
 
    **Why the other options are wrong**
-   - (b) *less/fewer* do not form a pair with opposite meanings; both mean "a smaller number".
-   - (c) *more/much*: *no much* is not English.
-   - (d) *many/little*: *no many* and *no little* are not English.
+   - **(a) asked** – grammatically acceptable too, but it ignores the "Well"; the exam key prefers (c).
+   - **(b) wondered** – "wonder" means asking oneself, not asking another person.
+   - **(d) said that he could do anything** – changes the meaning; the Manager asked a question, he did not make a promise.
 
    **Remember for the exam**
-   - *no more, no less* = exactly. *Nothing more, nothing less* is a variant.
-   - *no less than* + number = as many as (stresses that the number is large): *No less than 500 people came.*
-   - *no more than* = only (stresses that the number is small): *It costs no more than 10 taka.*
-   - Strict grammar: *fewer* with countable nouns (*fewer loaves*), *less* with uncountable nouns (*less bread*). Fixed phrases like *no more, no less* and *25 words or less* are accepted exceptions.
+
+   | Direct speech | Indirect speech |
+   |---|---|
+   | can / will / may | could / would / might |
+   | Wh-question | asked / wanted to know + wh-word + statement order |
+   | Yes/no question | asked + if / whether |
+   | "Well", "Oh" (fillers) | dropped |
 
    </details>
 
-13. **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
-   (a) The/the/the/a  
-   (b) The/a/the/the  
-   (c) A/a/the/a  
-   (d) The/the/a/the
-
-   answer: d — The/the/a/the  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) The/the/a/the.** *The sun came out right after the rain and there was a beautiful rainbow in the sky.*
-
-   Each blank follows a basic article rule:
-   - **The sun**: there is only one sun, so a unique object takes *the*.
-   - **the rain**: it means the particular shower that had just fallen, which both speaker and listener know about, so it takes *the*.
-   - **a beautiful rainbow**: the rainbow is mentioned for the first time and is one of many possible rainbows, so it takes *a*.
-   - **the sky**: the sky is unique (like the sun, the moon, the earth), so it takes *the*.
-
-   **Why the other options are wrong**
-   - (a) *a* before *sky* breaks the unique-object rule, and *the beautiful rainbow* treats a first mention as already known.
-   - (b) *a rain* is wrong here; the rain is a specific, known event, and *the beautiful rainbow* is again a first mention.
-   - (c) *A sun* and *a sky* break the unique-object rule.
-
-   **Remember for the exam**
-   - *the* with unique things: *the sun, the moon, the sky, the earth, the world, the sea*.
-   - *the* for something already mentioned or known: *I saw a dog. The dog was black.*
-   - *a/an* for first mention of a singular countable noun.
-   - *the* with superlatives and ordinals: *the best, the first*.
-   - No article for *go to bed, go to school* (purpose), and for meals (*have lunch*).
-
-   </details>
-
-### Narration (Direct & Indirect Speech) (11)
-
-1. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) The man emphatically refused to confer guilt.  
    খ) The man was stubborn enough to confer.  
    গ) The man refused to confers his guilt.  
@@ -6773,7 +6892,7 @@
 
    </details>
 
-2. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+6. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) did not  
    (b) has not  
    (c) had not  
@@ -6805,7 +6924,7 @@
 
    </details>
 
-3. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+7. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) The Manager asked what he could do for him.  
    (b) The Manager wondered what he could do for him.  
    (c) The Manager wanted to know what he could do for him.  
@@ -6840,7 +6959,7 @@
 
    </details>
 
-4. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+8. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) He asked me that could I sing and I refused.  
    (b) He asked me if I could sing and I said that I could't.  
    (c) I denied, when he asked me if I could sing.  
@@ -6870,7 +6989,7 @@
 
    </details>
 
-5. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+9. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) He asked them will you listen to such a man.  
    (b) He asked them are you listening to such a man.  
    (c) He asked them whether they would listen to such a man.  
@@ -6910,7 +7029,7 @@
 
    </details>
 
-6. **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+10. **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) He asked to me to read the holy Quran daily.  
    (b) He asked me to read the holy Quran daily.  
    (c) He asked me to do read the holy Quran daily.  
@@ -6943,7 +7062,7 @@
 
    </details>
 
-7. **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+11. **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) He asked me what a nice man I was.  
    (খ) Respectfully he exclaimed with joy that I was a very nice man.  
    (গ) Addressing me as sir, he respectfully exclaimed with joy that I was very nice man.  
@@ -6975,7 +7094,7 @@
 
    </details>
 
-8. **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+12. **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) He thanked me  
    (খ) He had thanked me  
    (গ) He told me that thank you  
@@ -7008,7 +7127,7 @@
 
    </details>
 
-9. **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+13. **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is finished  
    b) was finished  
    c) had finished  
@@ -7036,7 +7155,7 @@
 
    </details>
 
-10. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+14. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) I told him not to go  
    (b) I said him do not go  
    (c) I advised him not to go  
@@ -7064,7 +7183,7 @@
 
    </details>
 
-11. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+15. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Father said that the earth had moved round the sun  
    (b) Father said that the earth has moved round the sun  
    (c) Father said that the earth moved round the sun  
@@ -7091,6 +7210,449 @@
    - the reporting verb is in the present or future: *He says that he is ill.*
    - it describes a past historical event in the simple past (often kept): *He said that Columbus discovered America.*
    - the verb is already *would, could, should, might, ought to*.
+
+   </details>
+
+### Articles & Determiners (14)
+
+1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) How much  
+   b) How many  
+   c) What many  
+   d) What
+
+   answer: a — How much  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) How much.** *Sugar* is an uncountable noun, and we ask about the amount of an uncountable noun with **how much**.
+
+   A **countable noun** names things we can count one by one (*one cup, two cups*). An **uncountable noun** names a mass or substance that we measure, not count (*sugar, milk, water, rice, money, information*). English uses different question words for them:
+   - **How much** + uncountable noun: *How much sugar? How much money?*
+   - **How many** + plural countable noun: *How many spoons? How many books?*
+
+   **Why the other options are wrong**
+   - (b) *How many* needs a plural countable noun, e.g. *How many spoons of sugar?*
+   - (c) *What many* is not an English phrase.
+   - (d) *What sugar* asks which kind of sugar, not the amount.
+
+   **Remember for the exam**
+
+   | With uncountable nouns | With countable nouns |
+   |---|---|
+   | much | many |
+   | a little / little | a few / few |
+   | a great deal of | a great number of |
+   | less | fewer |
+   | amount of | number of |
+
+   Words that go with both: *some, any, a lot of, lots of, plenty of, enough, most, all, no*.
+
+   </details>
+
+2. **Omar Khayyam is seldom born.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. A
+   খ. The
+   গ. An
+   ঘ. Only
+
+   answer: গ — An  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) An.** The sentence should read "**An** Omar Khayyam is seldom born." Here a famous name is used as a common noun meaning "a person like Omar Khayyam", so it takes an indefinite article, and "Omar" starts with a vowel sound, so the article is "an".
+
+   **Why this is right**
+
+   A *proper noun* is the name of one particular person or place, and it normally takes no article. But when we use a famous person's name to mean "someone with that person's qualities", the name works like a *common noun*. Then it takes "a" or "an", just like any other common noun. Omar Khayyam was a Persian poet, mathematician and astronomer, so "an Omar Khayyam" means "a great genius like him". The sentence says such people are rarely born.
+
+   The choice between "a" and "an" depends on the first **sound**, not the first letter. "Omar" starts with the vowel sound /o/, so we write "an".
+
+   **Why the other options are wrong**
+
+   - (ক) A: "a" is used before a consonant sound. "Omar" begins with a vowel sound.
+   - (খ) The: "the" would point to one particular, already known Omar Khayyam. The sentence talks about any person of his kind, so it needs an indefinite article.
+   - (ঘ) Only: "Only Omar Khayyam is seldom born" has no sensible meaning.
+
+   **Remember for the exam**
+
+   - "He is a Newton" / "She is a Florence Nightingale" — proper noun used as a common noun.
+   - "Kalidasa is the Shakespeare of India" — "the" is used for a comparison with one specific famous figure.
+   - "an" goes before a vowel sound: an hour, an honest man, an MBA, an X-ray.
+   - "a" goes before a consonant sound: a university, a European, a one-taka note, a useful book.
+
+   </details>
+
+3. **There is _____ milk in the bottle.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+   ক. very few  
+   খ. a little  
+   গ. very little  
+   ঘ. small
+
+   answer: খ — a little  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) a little.** *Milk* is uncountable, so it takes *little*, not *few*. *A little* means "some, a small but useful amount": *There is a little milk in the bottle.*
+
+   The article *a* changes the meaning of *little* and *few*:
+   - **a little / a few** = some, a small amount that is usually enough (positive idea).
+   - **little / few** (often *very little / very few*) = almost none, not enough (negative idea).
+
+   So *There is a little milk* says some milk is there. *There is very little milk* is also grammatical, but it stresses that almost no milk is left. With no extra context, exam keys pick *a little*, the neutral positive form.
+
+   **Why the other options are wrong**
+   - *very few* goes only with plural countable nouns (*very few bottles*), not with *milk*.
+   - *very little* is grammatical but carries the negative meaning "hardly any". The exam key prefers *a little*.
+   - *small* is an adjective of size. We say *a small amount of milk*, not *small milk*.
+
+   **Remember for the exam**
+
+   | Countable (plural) | Uncountable | Meaning |
+   |---|---|---|
+   | a few | a little | some (positive) |
+   | few / very few | little / very little | almost none (negative) |
+   | the few | the little | the small amount that exists, all of it |
+
+   Example: *The few friends he had helped him* (all of them). *I spent the little money I had* (all of it).
+
+   </details>
+
+4. **Indicate the correct sentence ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) An ant is the intelligent insect  
+   (b) The ant is an intelligent insect  
+   (c) A ant is the intelligent insect  
+   (d) An ant is a intelligent insect
+
+   answer: b — The ant is an intelligent insect  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) The ant is an intelligent insect.** *The* + singular noun can stand for a whole species, and *an* is used before the vowel sound of *intelligent*.
+
+   **Generic "the":** when we talk about a whole class of animals or things, we can use *the* with a singular countable noun: *The ant is an intelligent insect*, *The tiger is a wild animal*, *The cow is a useful animal*. Here *the ant* means ants in general, not one particular ant.
+
+   **"A" or "an":** the choice depends on the first **sound**, not the first letter. *Intelligent* begins with a vowel sound /ɪ/, so it takes *an*: *an intelligent insect*. The complement (*an intelligent insect*) is just one member of the class "insects", so it takes the indefinite article, not *the*.
+
+   **Why the other options are wrong**
+   - (a) *the intelligent insect* wrongly suggests the ant is the only intelligent insect.
+   - (c) *A ant* is wrong: *ant* begins with a vowel sound, so it needs *an*.
+   - (d) *a intelligent* is wrong: it must be *an intelligent*.
+
+   **Remember for the exam**
+   - Generic singular: *The horse is a noble animal.* Generic plural (no article): *Horses are noble animals.*
+   - *an* before vowel sounds: *an hour, an honest man, an MA, an X-ray*.
+   - *a* before consonant sounds: *a university, a European, a one-taka note, a uniform*.
+   - *Man* used for the human race takes no article: *Man is mortal.*
+
+   </details>
+
+5. **There is ______ on the roads today.** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+   (a) Few traffics  
+   (b) Very much traffic  
+   (c) Too much traffic  
+   (c) Too many traffic  
+   **Ans: c**
+
+   answer: c — Too much traffic  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Too much traffic.** *Traffic* is an uncountable noun, so it takes *much*, not *many*, and it never takes a plural *-s*.
+
+   *Traffic* means the vehicles moving on the roads as a mass, so we cannot count "one traffic, two traffics". Quantifiers for uncountable nouns are *much, little, a lot of*. *Too much* means "more than is good or wanted", which fits the idea of crowded roads: *There is too much traffic on the roads today.*
+
+   **Why the other options are wrong**
+   - (a) *Few traffics* is wrong twice: *traffic* has no plural, and *few* goes only with countable nouns.
+   - (b) *Very much traffic* is awkward. *Much* is mainly used in questions and negative sentences; in a positive sentence we say *a lot of traffic* or *heavy traffic*.
+   - The second (c), *Too many traffic*, uses *many*, which needs a plural countable noun.
+
+   **Remember for the exam**
+   - Uncountable nouns that are often tested: *traffic, information, advice, furniture, luggage, baggage, news, equipment, scenery, machinery, poetry*.
+   - They take a singular verb and no *a/an*: *The news is good.* *She gave me some advice* (not *an advice*).
+   - To count them, use a unit: *a piece of advice, an item of news, a piece of furniture*.
+   - *Heavy traffic* is the natural collocation; *traffic jam* is countable (*two traffic jams*).
+
+   </details>
+
+6. **Which is the correct article? metre is ______ unit of length.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) an  
+   (খ) a  
+   (গ) the  
+   (ঘ) no article required
+
+   answer: খ — a  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) a.** *Unit* starts with the consonant sound /j/ ("you"), so it takes *a*: *Metre is a unit of length.*
+
+   The choice between *a* and *an* depends on how the next word **sounds**, not how it is spelled. *Unit* begins with the letter *u*, but we pronounce it "yoo-nit". The /j/ sound at the start is a consonant sound, so the article is *a*. The noun is singular and countable, and the metre is one of several units of length (metre, foot, mile ...), so the indefinite article fits.
+
+   **Why the other options are wrong**
+   - (ক) *an* is used only before a vowel sound. *Unit* does not start with one.
+   - (গ) *the* would mean the one and only unit of length. The sentence simply classifies the metre as one unit among many.
+   - (ঘ) A singular countable noun like *unit* cannot stand without an article here.
+
+   **Remember for the exam**
+
+   | Takes "a" (consonant sound) | Takes "an" (vowel sound) |
+   |---|---|
+   | a unit, a university, a uniform | an umbrella, an uncle |
+   | a European, a eulogy | an egg, an engineer |
+   | a one-day match, a once-famous star | an only child |
+   | a horse, a hotel | an hour, an honest man, an heir |
+   | a useful book | an MP, an MBA, an SOS, an X-ray |
+
+   </details>
+
+7. **Choose the right determined: ‘You can park on ______ side of the street’.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) both  
+   (খ) many  
+   (গ) either  
+   (ঘ) these
+
+   answer: গ — either  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) either.** *Either* is a determiner that goes with a **singular** noun. In *on either side of the street* it means "on each of the two sides" (you may use one side or the other).
+
+   A **determiner** is a word placed before a noun to show which one or how many (*a, the, this, some, each, either*). The word *side* in the sentence is singular, and a street has exactly two sides. *Either* is the determiner made for this case: it refers to one of two, and it takes a singular noun. Dictionaries note that *on either side* can also mean "on both sides", as in *There are shops on either side of the road.*
+
+   **Why the other options are wrong**
+   - (ক) *both* needs a plural noun: *both sides*, not *both side*.
+   - (খ) *many* needs a plural noun and does not suit a set of only two.
+   - (ঘ) *these* is plural and needs *these sides*.
+
+   **Remember for the exam**
+
+   | Determiner | Noun form | Meaning |
+   |---|---|---|
+   | either | singular | one or the other of two |
+   | neither | singular | not one and not the other of two |
+   | both | plural | the two together |
+   | each | singular | every one, taken separately (two or more) |
+   | every | singular | all members of a group of three or more |
+
+   *Either / neither + of* needs *the/these/my* + plural noun: *either of the sides*.
+
+   </details>
+
+8. **There are ______ opportunities to learn from this excellent project.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) Plentiful  
+   b) many  
+   c) likely  
+   d) unlikely
+
+   answer: b — many  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) many.** *Opportunities* is a plural countable noun, and *many* is the standard quantifier for plural countable nouns: *There are many opportunities to learn from this project.*
+
+   A **quantifier** is a word that tells how much or how many. *Many* is used with plural countable nouns (*many books, many chances*); *much* is used with uncountable nouns (*much time*). After *there are*, *many* is the natural, neutral choice.
+
+   The adjective *plentiful* means "available in large amounts". It is grammatical before a noun (*plentiful supplies*), so *plentiful opportunities* is not strictly wrong, but it is far more common after a verb (*Opportunities are plentiful*). The exam key wants the basic quantifier *many*.
+
+   **Why the other options are wrong**
+   - (a) *Plentiful* is a possible but less natural choice; the expected quantifier is *many*.
+   - (c) *likely* means "probably going to happen". *Likely opportunities* does not fit the meaning of the sentence.
+   - (d) *unlikely* contradicts *excellent project* and also does not fit the meaning.
+
+   **Remember for the exam**
+   - *many / a great many / a large number of* + plural countable noun.
+   - *much / a great deal of / a large amount of* + uncountable noun.
+   - *a lot of / lots of / plenty of* + either kind.
+   - Collocations: *plentiful supply*, *ample opportunity*, *golden opportunity*, *seize / grab an opportunity*.
+
+   </details>
+
+9. **As ______ of the students can afford this high tuition fee, will need scholarships.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) few/most  
+   b) none/nobody  
+   c) some/they  
+   d) few/none
+
+   answer: a — few/most  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) few/most.** *As few of the students can afford this high tuition fee, most will need scholarships.* Only a small number can pay, so the majority will need help.
+
+   *Few* (without *a*) is a negative quantifier: it means "almost none, not many". So the first clause says that only a small number of students can pay the high fee. The logical result is that the remaining large group, *most* of them, will need scholarships. The two words make a cause-and-effect pair that agrees in meaning.
+
+   **Why the other options are wrong**
+   - (b) *none/nobody*: if none can afford the fee, saying nobody will need scholarships is a contradiction.
+   - (c) *some/they*: if some can afford it, it does not follow that *they* (the same students) need scholarships. The logic is reversed.
+   - (d) *few/none*: if few can pay, it is illogical that none will need scholarships.
+
+   **Remember for the exam**
+   - **few** = not many (negative): *Few people came* (disappointing).
+   - **a few** = some (positive): *A few people came* (at least some).
+   - **quite a few** = a fairly large number.
+   - **most** = the majority; **most of the** + specific group: *most of the students*.
+   - *As* at the start of a sentence often means *because*: *As it was raining, we stayed home.*
+
+   </details>
+
+10. **Choose the correct answer ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) The gold is a precious metal  
+   (খ) A gold is a precious metal.  
+   (গ) Gold is a precious metal.  
+   (ঘ) Gold is precious metal.
+
+   answer: গ — Gold is a precious metal.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Gold is a precious metal.** *Gold* is a material noun used in a general sense, so it takes **no article**. *Metal* here is a singular countable noun (one metal among many), so it needs **a**.
+
+   A **material noun** names a substance: *gold, silver, iron, water, cotton, wood*. When we talk about the substance in general, it is uncountable and takes no article: *Gold is costly. Iron is useful.* The complement *a precious metal* puts gold into a class. Metals can be counted (*gold, silver and platinum are precious metals*), so the singular *metal* needs *a*.
+
+   **Why the other options are wrong**
+   - (ক) *The gold* refers to some particular gold (e.g. *the gold in this ring*), not gold in general.
+   - (খ) *A gold* is wrong; a material noun used in general cannot take *a/an*.
+   - (ঘ) *precious metal* without *a* leaves the singular countable noun *metal* with no article.
+
+   **Remember for the exam**
+   - No article with material, abstract and uncountable nouns used generally: *Gold is yellow. Honesty is the best policy. Milk is good for health.*
+   - *The* when the noun is made specific: *The gold of Africa*, *the honesty of the man*, *the milk in the jug*.
+   - A singular countable noun always needs a determiner: *a metal, the metal, this metal*.
+
+   </details>
+
+11. **I have enrolled of ________ European University.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. a  
+   b. an  
+   c. the  
+   d. no article
+
+   answer: a — a  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) a.** *European* begins with the consonant sound /j/ ("yoo-ruh-pee-un"), so it takes *a*: *a European university*.
+
+   The choice between *a* and *an* depends on the first **sound** of the next word, not its first letter. *European* starts with the letter *E*, but its first sound is /j/, the same as the *y* in *yes*. That is a consonant sound, so the article is *a*. The noun phrase is not a known or named university here, so the indefinite article is correct. (Note: the question line itself has a small error; the normal phrasing is *enrolled in / at a European university*, not *enrolled of*.)
+
+   **Why the other options are wrong**
+   - (b) *an* is used before vowel sounds only, e.g. *an English university*.
+   - (c) *the* would point to one specific university already known to the listener; nothing in the sentence does that.
+   - (d) A singular countable noun like *university* needs an article.
+
+   **Remember for the exam**
+   - *a European, a university, a union, a useful tip, a ewe, a one-rupee coin* (consonant sound first).
+   - *an hour, an honour, an heir, an honest man* (silent *h*, so vowel sound first).
+   - *an MA, an FIR, an LLB, an SMS* (letters whose names start with a vowel sound).
+   - *a UN official, a UK citizen* (*U* is pronounced "you").
+
+   </details>
+
+12. **Which word is the determiner in the sentence “Will it take much time?”** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) Will  
+   (b) take  
+   (c) much  
+   (d) time
+
+   answer: c — much  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) much.** In *Will it take much time?*, *much* stands before the noun *time* and tells its quantity, which is the job of a determiner.
+
+   A **determiner** is a word placed before a noun to limit or specify it: which one, whose, or how much/how many. Articles (*a, an, the*), demonstratives (*this, that*), possessives (*my, your*) and quantifiers (*much, many, some, few*) are all determiners. Here *much* goes with the uncountable noun *time* and shows amount, so it is the determiner.
+
+   **Why the other options are wrong**
+   - (a) *Will* is an auxiliary (modal) verb that forms the future question.
+   - (b) *take* is the main verb.
+   - (d) *time* is the noun that the determiner describes.
+
+   **Remember for the exam**
+
+   | Type of determiner | Examples |
+   |---|---|
+   | Articles | a, an, the |
+   | Demonstratives | this, that, these, those |
+   | Possessives | my, your, his, her, its, our, their |
+   | Quantifiers | much, many, some, any, few, little, enough, several |
+   | Distributives | each, every, either, neither |
+   | Numbers | one, two, first, second |
+
+   A determiner always comes before a noun. If the word stands alone (*Much has changed*), it is acting as a pronoun.
+
+   </details>
+
+13. **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922]*  
+   (a) more/less  
+   (b) less/fewer  
+   (c) more/much  
+   (d) many/little
+
+   answer: a — more/less  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) more/less.** The fixed phrase is **no more and no less** (also *no more, no less*), which means "exactly that number or amount".
+
+   The speaker is surprised that the person always buys exactly five loaves: *Why do you always buy five loaves, no more and no less?* The phrase stresses an exact quantity, not a bit above and not a bit below. *More* and *less* are the comparative words used in this idiom, and *no less* is accepted here even though *loaves* is countable, because it is a fixed expression about quantity.
+
+   **Why the other options are wrong**
+   - (b) *less/fewer* do not form a pair with opposite meanings; both mean "a smaller number".
+   - (c) *more/much*: *no much* is not English.
+   - (d) *many/little*: *no many* and *no little* are not English.
+
+   **Remember for the exam**
+   - *no more, no less* = exactly. *Nothing more, nothing less* is a variant.
+   - *no less than* + number = as many as (stresses that the number is large): *No less than 500 people came.*
+   - *no more than* = only (stresses that the number is small): *It costs no more than 10 taka.*
+   - Strict grammar: *fewer* with countable nouns (*fewer loaves*), *less* with uncountable nouns (*less bread*). Fixed phrases like *no more, no less* and *25 words or less* are accepted exceptions.
+
+   </details>
+
+14. **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+   (a) The/the/the/a  
+   (b) The/a/the/the  
+   (c) A/a/the/a  
+   (d) The/the/a/the
+
+   answer: d — The/the/a/the  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) The/the/a/the.** *The sun came out right after the rain and there was a beautiful rainbow in the sky.*
+
+   Each blank follows a basic article rule:
+   - **The sun**: there is only one sun, so a unique object takes *the*.
+   - **the rain**: it means the particular shower that had just fallen, which both speaker and listener know about, so it takes *the*.
+   - **a beautiful rainbow**: the rainbow is mentioned for the first time and is one of many possible rainbows, so it takes *a*.
+   - **the sky**: the sky is unique (like the sun, the moon, the earth), so it takes *the*.
+
+   **Why the other options are wrong**
+   - (a) *a* before *sky* breaks the unique-object rule, and *the beautiful rainbow* treats a first mention as already known.
+   - (b) *a rain* is wrong here; the rain is a specific, known event, and *the beautiful rainbow* is again a first mention.
+   - (c) *A sun* and *a sky* break the unique-object rule.
+
+   **Remember for the exam**
+   - *the* with unique things: *the sun, the moon, the sky, the earth, the world, the sea*.
+   - *the* for something already mentioned or known: *I saw a dog. The dog was black.*
+   - *a/an* for first mention of a singular countable noun.
+   - *the* with superlatives and ordinals: *the best, the first*.
+   - No article for *go to bed, go to school* (purpose), and for meals (*have lunch*).
 
    </details>
 
@@ -7418,123 +7980,166 @@
 
    </details>
 
-### Off-topic / Misplaced (3)
+## Vocabulary, Synonyms & Antonyms (84)
 
-1. **Which clause is required in an SQL query for getting information from a database?[ ডাটাবেজ থেকে তথ্য পাওয়ার জন্য SQL কুয়েরিতে কোন ক্লজটি প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
-   (a) Update  
-   (b) Select  
-   (c) Create  
-   (d) Isolation
+1. **নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Diagnosis
+   খ. Rebuild
+   গ. Manufacture
+   ঘ. Postmortem
 
-   answer: b — Select  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Select.** The **SELECT** clause is required in every SQL query that reads data from a database, because it names the columns you want back.
-
-   **SQL** (Structured Query Language) is the language used to talk to relational databases. A *query* is a request for data. The basic shape is:
-
-   ```sql
-   SELECT name, salary
-   FROM employees
-   WHERE salary > 50000;
-   ```
-
-   Here `SELECT` lists the columns, `FROM` names the table and `WHERE` filters rows. `SELECT` returns a *result set* — a set of rows from one or more tables. Without `SELECT`, nothing is retrieved.
-
-   **Why the other options are wrong:**
-   - **Update** — changes existing data; it does not retrieve it.
-   - **Create** — makes a new database object such as a table (`CREATE TABLE`).
-   - **Isolation** — not a clause; it is the "I" in ACID, a property of transactions.
-
-   **Remember for the exam:**
-
-   | Command | Category | Job |
-   |---|---|---|
-   | SELECT | DQL / DML | read data |
-   | INSERT, UPDATE, DELETE | DML | change data |
-   | CREATE, ALTER, DROP, TRUNCATE | DDL | change structure |
-   | GRANT, REVOKE | DCL | permissions |
-   | COMMIT, ROLLBACK | TCL | transactions |
-
-   - Clause order: `SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY`.
-
-   </details>
-
-2. **What does RAM stand for? [ RAM এর পূর্ণরূপ কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
-   (a) Read Access Memory  
-   (b) Random Access Memory  
-   (c) Rapid Access Machine  
-   (d) Read Active Memory
-
-   answer: b — Random Access Memory  
+   answer: ঘ — Postmortem  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) Random Access Memory.** RAM stands for **Random Access Memory**, the computer's main working memory.
+   **Correct answer: (ঘ) Postmortem.** An *autopsy* (ময়নাতদন্ত) is the medical examination of a dead body to find the cause of death; *postmortem* means the same thing.
 
-   "Random access" means the computer can read or write **any** memory location directly, in about the same time, no matter where the data sits. This is different from a tape, where you must move through the data in order. RAM holds the programs and data the CPU is using right now.
+   **Why:** "Post-mortem" is Latin for "after death". A doctor examines the body after death to learn why the person died. "Autopsy" comes from Greek and means "seeing with one's own eyes". In everyday and medical English, the two words are used as synonyms (সমার্থক শব্দ).
 
-   RAM is **volatile**: its contents are lost when the power is turned off. That is why you save files to a disk or SSD.
+   **Why the others are wrong:**
+   - (ক) Diagnosis — finding which disease a **living** patient has (রোগনির্ণয়).
+   - (খ) Rebuild — to build again.
+   - (গ) Manufacture — to make goods in a factory.
 
-   **Why the other options are wrong:**
-   - **Read Access Memory**, **Read Active Memory** — not real terms.
-   - **Rapid Access Machine** — not a real term; RAM is memory, not a machine.
+   **Remember for the exam — medical word pairs:**
 
-   **Remember for the exam:**
-
-   | Term | Full form | Key point |
-   |---|---|---|
-   | RAM | Random Access Memory | volatile, read/write |
-   | ROM | Read Only Memory | non-volatile |
-   | SRAM | Static RAM | uses flip-flops, fast, used for cache |
-   | DRAM | Dynamic RAM | uses capacitors, needs refresh, main memory |
-   | PROM / EPROM / EEPROM | Programmable / Erasable / Electrically Erasable PROM | types of ROM |
-
-   - Speed order: registers > cache > RAM > SSD/HDD.
-
-   </details>
-
-3. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (a) 16th December  
-   (b) 17th April  
-   (c) 26th March  
-   (d) 14th December
-
-   answer: a — 16th December  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 16th December.** Bangladesh celebrates **Victory Day** on 16 December, the day in 1971 when the Pakistani forces surrendered in Dhaka and the Liberation War ended.
-
-   On 16 December 1971, General A. A. K. Niazi signed the *Instrument of Surrender* at the Racecourse Ground (now Suhrawardy Udyan) in Dhaka. This ended the nine-month war, and the day is a national holiday.
-
-   **Why the other options are wrong:**
-   - **17th April** — Mujibnagar Day: the first government of Bangladesh took its oath at Mujibnagar in 1971.
-   - **26th March** — Independence Day: independence was declared in 1971.
-   - **14th December** — Martyred Intellectuals Day.
-
-   **Remember for the exam:**
-
-   | Date | Day |
+   | Word | Meaning |
    |---|---|
-   | 21 February | International Mother Language Day (Shaheed Dibosh) |
-   | 25 March | Genocide Day |
-   | 26 March | Independence Day |
-   | 17 April | Mujibnagar Day |
-   | 14 December | Martyred Intellectuals Day |
-   | 16 December | Victory Day |
-
-   - Grammar tip: we say *"16th December **is observed as** Victory Day"* — the passive form of *observe* (to celebrate formally).
+   | Autopsy / Postmortem / Necropsy | examination of a dead body (necropsy is used for animals) |
+   | Diagnosis | identifying a disease |
+   | Prognosis | predicting how a disease will develop |
+   | Biopsy | taking a small piece of living tissue to test it |
+   | Inquest | an official inquiry into a death |
 
    </details>
 
-## Vocabulary, Synonyms & Antonyms (79)
+2. **নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Candid
+   খ. Direct
+   গ. Forthright
+   ঘ. Genuine
 
-1. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
+   answer: ঘ — Genuine  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Genuine.** *Fraudulent* means fake or done to cheat (প্রতারণামূলক, জাল); its exact opposite is *genuine* (খাঁটি, আসল).
+
+   **Why:** "Fraudulent" comes from "fraud" (deception for gain). A fraudulent document is a fake one, and a fraudulent claim is a dishonest one. The opposite of "fake" is "real / authentic", which is **genuine**. Thesauruses list genuine, honest, authentic and real among its antonyms.
+
+   **Why the others are wrong:** these three are about **speaking openly**, not about being real or fake.
+   - (ক) Candid — frank; saying what you think.
+   - (খ) Direct — straightforward, not roundabout.
+   - (গ) Forthright — openly honest in speech.
+
+   A fraudulent person may also be dishonest in speech, but a fraudulent thing (a note, a signature) is the opposite of a *genuine* one, so (ঘ) fits every use.
+
+   **Remember for the exam:**
+
+   | Word | Meaning | Antonym |
+   |---|---|---|
+   | Fraudulent | deceitful, fake | genuine, honest |
+   | Counterfeit | forged copy | genuine, authentic |
+   | Spurious | false, not real | genuine, authentic |
+   | Bogus | fake | real, genuine |
+   | Sham | pretended | real |
+
+   </details>
+
+3. **নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. Kind : Cruel
+   খ. Slow : Sluggish
+   গ. Stale : Fresh
+   ঘ. Truth : Lie
+
+   answer: খ — Slow : Sluggish  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Slow : Sluggish.** It is the only pair of **synonyms** (same meaning); the other three pairs are **antonyms** (opposite meanings).
+
+   **Why:** Check the relationship inside each pair:
+   - Kind (দয়ালু) : Cruel (নিষ্ঠুর) — opposites.
+   - Slow (ধীর) : Sluggish (মন্থর, অলস) — both mean moving slowly, so they are synonyms.
+   - Stale (বাসি) : Fresh (তাজা) — opposites.
+   - Truth (সত্য) : Lie (মিথ্যা) — opposites.
+
+   Three pairs share the "opposite" relation and one pair breaks it, so (খ) is the odd one.
+
+   **Remember for the exam:**
+   - Odd-relation questions: first name the relation in each pair (synonym, antonym, part–whole, worker–tool), then pick the pair that differs.
+   - Useful synonyms of *slow*: sluggish, lethargic, leisurely, tardy.
+   - Useful antonyms: kind ↔ cruel / harsh; stale ↔ fresh; truth ↔ lie / falsehood; brave ↔ coward; generous ↔ stingy.
+
+   </details>
+
+4. **Which of the following is the opposite of the word INGENIOUS? [ INGENIOUS শব্দটির বিপরীত অর্থ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+   (a) Crafty  
+   (b) Inane  
+   (c) Incompetent  
+   (d) Skillful
+
+   answer: c — Incompetent  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Incompetent.** *Ingenious* means clever, skilful and inventive (উদ্ভাবনী, দক্ষ); *incompetent* means lacking skill or ability (অদক্ষ, অযোগ্য), so it is the opposite.
+
+   **Why:** An *ingenious* person finds smart, original solutions — e.g. "an ingenious plan". The quality is skill plus cleverness. Thesauruses list *incompetent*, *inept*, *untalented*, *unimaginative* and *stupid* among its antonyms. Among the printed choices, only *incompetent* means "lacking skill".
+
+   **Why the others are wrong:**
+   - (a) Crafty — clever in a tricky way; close to a synonym, not an opposite.
+   - (b) Inane — silly or without meaning (অর্থহীন); it describes a remark or an idea, not a lack of skill, and dictionaries do not give it as the antonym.
+   - (d) Skillful — a synonym of ingenious.
+
+   **Remember for the exam — easily confused words:**
+
+   | Word | Meaning | Antonym |
+   |---|---|---|
+   | Ingenious | clever, inventive | incompetent, unimaginative |
+   | Ingenuous | innocent, simple, frank | artful, crafty |
+   | Competent | able, skilled | incompetent |
+   | Inane | silly, pointless | sensible, meaningful |
+   | Shrewd | sharp in judgement | naive |
+
+   </details>
+
+5. **The synonym of ENIGMA is— [ ENIGMA শব্দটির সমার্থক শব্দ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+   (a) Obstruction  
+   (b) Nonsense  
+   (c) Flaw  
+   (d) Puzzle
+
+   answer: d — Puzzle  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Puzzle.** *Enigma* means something mysterious and hard to understand (রহস্য, ধাঁধা); *puzzle* has the same meaning.
+
+   **Why:** An enigma is a person, thing or situation that is difficult to explain — e.g. "His sudden disappearance remains an enigma." A puzzle is also something that confuses you and needs to be worked out. So the two words are synonyms. (The famous German cipher machine of World War II was named "Enigma" because its codes were hard to break.)
+
+   **Why the others are wrong:**
+   - (a) Obstruction — something that blocks the way (বাধা).
+   - (b) Nonsense — words or ideas with no meaning (বাজে কথা).
+   - (c) Flaw — a fault or defect (ত্রুটি).
+
+   **Remember for the exam:**
+
+   | Word | Synonyms | Antonym |
+   |---|---|---|
+   | Enigma | puzzle, mystery, riddle, conundrum | clarity, explanation |
+   | Enigmatic (adj.) | mysterious, puzzling, cryptic | clear, plain |
+   | Conundrum | a confusing problem | solution |
+   | Paradox | a statement that seems self-contradictory | — |
+
+   </details>
+
+6. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) preference  
    খ) mandatory  
    গ) optional  
@@ -7564,7 +8169,7 @@
 
    </details>
 
-2. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
+7. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Collection of books  
    খ) History of books  
    গ) Worshipper of books  
@@ -7603,7 +8208,7 @@
 
    </details>
 
-3. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
+8. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) emulate  
    খ) copy  
    গ) simulate  
@@ -7635,7 +8240,7 @@
 
    </details>
 
-4. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+9. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) mourners  
     খ) pallbearers  
     গ) grave diggers  
@@ -7670,7 +8275,7 @@
 
    </details>
 
-5. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+10. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Dirohea  
     খ) Diarrhoea  
     গ) Dirrohea  
@@ -7704,7 +8309,7 @@
 
    </details>
 
-6. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+11. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) observe  
     খ) memorise  
     গ) forget  
@@ -7737,7 +8342,7 @@
 
    </details>
 
-7. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+12. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Librarian  
     খ) architect  
     গ) curator  
@@ -7772,7 +8377,7 @@
 
    </details>
 
-8. **The report was so "recondite" that even experienced readers struggled to understand it. What is the meaning of "recondite"?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+13. **The report was so "recondite" that even experienced readers struggled to understand it. What is the meaning of "recondite"?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Simple  
    খ. Obscure  
    গ. Popular  
@@ -7805,7 +8410,7 @@
 
    </details>
 
-9. **The new regulations were introduced to _______ the risk of accidents.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+14. **The new regulations were introduced to _______ the risk of accidents.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Amplify  
    খ. mitigate  
    গ. Provoke  
@@ -7837,7 +8442,7 @@
 
    </details>
 
-10. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+15. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) Calligrapher  
    (b) Lexicographer  
    (c) Cartographer  
@@ -7872,7 +8477,7 @@
 
    </details>
 
-11. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+16. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) Vulnerable  
    (b) Elastic  
    (c) Rigid  
@@ -7902,7 +8507,7 @@
 
    </details>
 
-12. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+17. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Official  
    (b) Literary  
    (c) Honorable  
@@ -7934,7 +8539,7 @@
 
    </details>
 
-13. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+18. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
    (a) Look up from  
    (b) In the face of  
    (c) Barking on
@@ -7976,7 +8581,7 @@
 
    </details>
 
-14. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+19. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. Malignity
    খ. Revolt
    গ. Moron
@@ -8009,7 +8614,7 @@
 
    </details>
 
-15. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+20. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Contract: Agreement  
    (b) Deed: Attorney  
    (c) Title: Estate  
@@ -8046,7 +8651,7 @@
 
    </details>
 
-16. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+21. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Crafty  
    (b) Inane  
    (c) Incompetent  
@@ -8078,7 +8683,7 @@
 
    </details>
 
-17. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+22. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Obstruction  
    (b) Nonsense  
    (c) Flaw  
@@ -8111,7 +8716,7 @@
 
    </details>
 
-18. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+23. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Epistemology is the branch of philosophy concerned with knowledge  
    b) The study of the nature and scope of knowledge.  
    c) The study of human behavior and cognition.  
@@ -8145,7 +8750,7 @@
 
    </details>
 
-19. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+24. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Transform  
    b) Lubricant  
    c) Pure  
@@ -8180,7 +8785,7 @@
 
    </details>
 
-20. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+25. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Opeque  
    খ. illiterate  
    গ. Obscure  
@@ -8212,7 +8817,7 @@
 
    </details>
 
-21. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+26. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Cheat  
    খ. Authentic  
    গ. Contaminate  
@@ -8249,7 +8854,7 @@
 
    </details>
 
-22. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+27. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. example  
    খ. priority  
    গ. importance  
@@ -8284,7 +8889,7 @@
 
    </details>
 
-23. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+28. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) rigid  
    (b) hard  
    (c) flexible  
@@ -8316,7 +8921,7 @@
 
    </details>
 
-24. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+29. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) Anno meridiem  
    (খ) After morning  
    (গ) Ante meridiem  
@@ -8356,7 +8961,7 @@
 
    </details>
 
-25. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+30. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) small  
    (খ) unclear  
    (গ) unknown  
@@ -8389,7 +8994,7 @@
 
    </details>
 
-26. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+31. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) in the past  
    (খ) at this moment  
    (গ) in the recent time  
@@ -8428,7 +9033,7 @@
 
    </details>
 
-27. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+32. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Trivial  
    (খ) Essential  
    (গ) Negligible  
@@ -8460,7 +9065,7 @@
 
    </details>
 
-28. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+33. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) encourage  
    (খ) impede  
    (গ) increase  
@@ -8495,7 +9100,7 @@
 
    </details>
 
-29. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+34. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) International English Language Teaching System  
    (খ) International English Language Testing Skill  
    (গ) International English Language Testing System  
@@ -8533,7 +9138,7 @@
 
    </details>
 
-30. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+35. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) plenty  
    (খ) abundant  
    (গ) brave  
@@ -8564,7 +9169,7 @@
 
    </details>
 
-31. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+36. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) obedient  
    (খ) disobedient  
    (গ) hostile  
@@ -8595,7 +9200,7 @@
 
    </details>
 
-32. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+37. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) terminal  
    (খ) harbour  
    (গ) hanger  
@@ -8634,7 +9239,7 @@
 
    </details>
 
-33. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+38. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) oncologist  
    (খ) pathologist  
    (গ) urologist  
@@ -8673,7 +9278,7 @@
 
    </details>
 
-34. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+39. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Consumer
 
    <details>
@@ -8705,7 +9310,7 @@
 
    </details>
 
-35. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+40. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Dignified
 
    <details>
@@ -8727,7 +9332,7 @@
 
    </details>
 
-36. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+41. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Irrelevant
 
    <details>
@@ -8747,7 +9352,7 @@
 
    </details>
 
-37. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+42. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -8774,7 +9379,7 @@
 
    </details>
 
-38. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+43. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -8795,7 +9400,7 @@
 
    </details>
 
-39. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+44. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Psychiatry: Mind  
    b) Skin: Allergy  
    c) Antibiotics: Fever  
@@ -8833,7 +9438,7 @@
 
    </details>
 
-40. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+45. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Disobey  
    b) Contradict  
    c) Reject  
@@ -8864,7 +9469,7 @@
 
    </details>
 
-41. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+46. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) kind  
    b) ample  
    c) Magnificent  
@@ -8896,7 +9501,7 @@
 
    </details>
 
-42. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+47. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) weak  
    b) bad  
    c) Small  
@@ -8927,7 +9532,7 @@
 
    </details>
 
-43. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+48. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) সাপ্তাহিক  
    (খ) পাক্ষিক  
    (গ) মাসিক  
@@ -8966,7 +9571,7 @@
 
    </details>
 
-44. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+49. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) laugh  
    (খ) relaxed  
    (গ) sit  
@@ -8998,7 +9603,7 @@
 
    </details>
 
-45. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+50. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Balled  
    (খ) Elegy  
    (গ) Hymn  
@@ -9037,7 +9642,7 @@
 
    </details>
 
-46. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+51. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (a) to learn  
    (b) to cry  
    (c) to drink  
@@ -9069,7 +9674,7 @@
 
    </details>
 
-47. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+52. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Adversely  
    (খ) Negatively  
    (গ) Disapprovingly  
@@ -9107,7 +9712,7 @@
 
    </details>
 
-48. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+53. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Aggregate  
    (খ) ensemble  
    (গ) bulk  
@@ -9139,7 +9744,7 @@
 
    </details>
 
-49. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+54. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
    b) superficial  
    c) frankness  
@@ -9179,7 +9784,7 @@
 
    </details>
 
-50. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+55. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) undertakers  
    b) supporters  
    c) pallbearers  
@@ -9215,7 +9820,7 @@
 
    </details>
 
-51. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+56. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) heat and dust  
    b) reproduction and death  
    c) hopes and aspirations  
@@ -9247,7 +9852,7 @@
 
    </details>
 
-52. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+57. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) destruction / disappear  
    b) destruction / disappearance  
    c) destructing / disappear  
@@ -9288,7 +9893,7 @@
 
    </details>
 
-53. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+58. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. isolate  
    b. combine  
    c. divide  
@@ -9323,7 +9928,7 @@
 
    </details>
 
-54. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+59. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. knowledgeable  
    b. angry  
    c. illiterate  
@@ -9357,7 +9962,7 @@
 
    </details>
 
-55. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+60. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Philanthropy  
    b) Misogyny  
    c) Benevolence  
@@ -9393,7 +9998,7 @@
 
    </details>
 
-56. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+61. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) One who flirts with ladies  
    b) A person of narrow views  
    c) A hater of mankind  
@@ -9429,7 +10034,7 @@
 
    </details>
 
-57. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+62. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Sweet:Sour  
    (b) Injure:Incapacitate  
    (c) Stout:Weak  
@@ -9466,7 +10071,7 @@
 
    </details>
 
-58. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+63. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) temporary  
    (b) permanent  
    (c) transparent  
@@ -9502,7 +10107,7 @@
 
    </details>
 
-59. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+64. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Dissent  
    (b) Quarrel  
    (c) Stipulation  
@@ -9543,7 +10148,7 @@
 
    </details>
 
-60. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+65. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Complicated  
    B. Destined  
    C. Linked  
@@ -9578,7 +10183,7 @@
 
    </details>
 
-61. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+66. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Annoyed  
    B. Gloomy  
    C. Moody  
@@ -9612,7 +10217,7 @@
 
    </details>
 
-62. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+67. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Soothing  
    B. Frightening  
    C. Scaring  
@@ -9647,7 +10252,7 @@
 
    </details>
 
-63. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+68. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Moratorium  
    B. Deferment  
    C. Preemption  
@@ -9681,7 +10286,7 @@
 
    </details>
 
-64. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+69. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Non Initiative  
    b) Iminitiative  
    c) Uninitiative  
@@ -9717,7 +10322,7 @@
 
    </details>
 
-65. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+70. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Obligatory  
    b) Obligative  
    c) Obligator  
@@ -9752,7 +10357,7 @@
 
    </details>
 
-66. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+71. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) To get rid of something or stop using something  
    b) To do pass away  
    c) To remove it completely or put an end to it  
@@ -9788,7 +10393,7 @@
 
    </details>
 
-67. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+72. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Sprang  
    b) Springed  
    c) Spring  
@@ -9826,7 +10431,7 @@
 
    </details>
 
-68. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+73. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Opening  
    খ. Bureau  
    গ. Consor  
@@ -9860,7 +10465,7 @@
 
    </details>
 
-69. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+74. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Urge  
    খ. Permit  
    গ. Instigate  
@@ -9895,7 +10500,7 @@
 
    </details>
 
-70. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+75. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Grand  
    (b) dignified  
    (c) elevated  
@@ -9933,7 +10538,7 @@
 
    </details>
 
-71. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+76. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Condemne  
    (b) accuse  
    (c) forgive  
@@ -9969,7 +10574,7 @@
 
    </details>
 
-72. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+77. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) temper  
    (b) imitation  
    (c) composure  
@@ -10004,7 +10609,7 @@
 
    </details>
 
-73. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+78. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) dedicated  
    (b) erudite  
    (c) pragmatic  
@@ -10043,7 +10648,7 @@
 
    </details>
 
-74. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+79. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Taciturn  
    (b) Servile  
    (c) Unequivocal  
@@ -10078,7 +10683,7 @@
 
    </details>
 
-75. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+80. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Consume  
    (b) Absolve  
    (c) Mitigate  
@@ -10113,7 +10718,7 @@
 
    </details>
 
-76. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+81. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Commend  
    (b) Absolve  
    (c) Admonish  
@@ -10147,7 +10752,7 @@
 
    </details>
 
-77. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+82. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Joey  
    (b) Filly  
    (c) Vixen  
@@ -10185,7 +10790,7 @@
 
    </details>
 
-78. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+83. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Graphical thing  
    (b) Writing about  
    (c) Graph sheet  
@@ -10226,7 +10831,7 @@
 
    </details>
 
-79. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+84. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Anonymous  
    (b) Pseudonym  
    (c) Nickname  
@@ -11425,9 +12030,79 @@
 
    </details>
 
-## English Literature (23)
+## English Literature (25)
 
-1. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **William Shakespeare was born in ....** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+   a. 1546  
+   b. 1564  
+   c. 1616  
+   d. 1761
+
+   answer: b — 1564  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1564.** William Shakespeare was born in 1564 at Stratford-upon-Avon, England.
+
+   His exact birth date is not recorded. Church records show he was baptised on 26 April 1564, and his birthday is traditionally kept on 23 April. He died on 23 April 1616. Shakespeare is the most famous playwright in English. He wrote about 39 plays and 154 sonnets.
+
+   **Why the other options are wrong**
+
+   - (a) 1546 swaps the digits of 1564, a trap.
+   - (c) 1616 is the year he died, not the year he was born.
+   - (d) 1761 is far too late; he lived in the age of Queen Elizabeth I.
+
+   **Remember for the exam**
+
+   | Fact | Answer |
+   |---|---|
+   | Born / died | 1564 / 1616 |
+   | Birthplace | Stratford-upon-Avon |
+   | Nickname | The Bard of Avon |
+   | Famous tragedies | Hamlet, Macbeth, Othello, King Lear |
+   | Famous comedies | A Midsummer Night's Dream, The Merchant of Venice |
+   | Love tragedy | Romeo and Juliet |
+
+   </details>
+
+2. **Who is the author of the drama 'You never can tell'?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+   a. William Shakespeare  
+   b. George Bernard Shaw  
+   c. Ben Jonson  
+   d. Christopher Marlowe
+
+   answer: b — George Bernard Shaw  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. George Bernard Shaw.** *You Never Can Tell* is a four-act comedy that Shaw wrote in 1897 and published in 1898 in his collection *Plays Pleasant*.
+
+   The play follows the Clandon family, who come back to England after many years and meet Valentine, a young dentist, and, by chance, the father they never knew. A wise old waiter keeps saying "you never can tell", which gives the play its title. It is a light, witty comedy that also mocks Victorian social customs.
+
+   Why the other options are wrong:
+
+   - **a. William Shakespeare** – Elizabethan playwright of *Hamlet*, *Macbeth* and *Twelfth Night*.
+   - **c. Ben Jonson** – Shakespeare's contemporary, known for *Volpone* and *Every Man in His Humour*.
+   - **d. Christopher Marlowe** – wrote *Doctor Faustus* and *Tamburlaine the Great*.
+
+   **Remember for the exam**
+
+   | Play by G. B. Shaw | Note |
+   |---|---|
+   | *Arms and the Man* | Anti-romantic comedy about war (a "Play Pleasant") |
+   | *Candida* | Another "Play Pleasant" |
+   | *Mrs Warren's Profession* | A "Play Unpleasant" |
+   | *Man and Superman* | Philosophy of the "Life Force" |
+   | *Pygmalion* | Basis of the musical *My Fair Lady* |
+   | *Saint Joan* | About Joan of Arc |
+
+   - Shaw (1856–1950) was an Irish playwright; Nobel Prize in Literature 1925.
+
+   </details>
+
+3. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) A heroic depiction  
    খ) A historical fiction  
    গ) A long narrative poem  
@@ -11474,7 +12149,7 @@
 
    </details>
 
-2. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
+4. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Milton  
    খ) John Webster  
    গ) John Kyd  
@@ -11517,7 +12192,7 @@
 
    </details>
 
-3. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
+5. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) when wears a crown  
    খ) which wears a crown  
    গ) that wears a crown  
@@ -11557,7 +12232,7 @@
 
    </details>
 
-4. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+6. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) William Shakespeare  
     খ) William Wordsworth  
     গ) John Keats  
@@ -11595,7 +12270,7 @@
 
    </details>
 
-5. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+7. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. William Shakespeare  
    খ. George Bernard Shaw  
    গ. Ben Jonson  
@@ -11633,7 +12308,7 @@
 
    </details>
 
-6. **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+8. **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1616  
    খ. 1664  
    গ. 1493  
@@ -11670,7 +12345,7 @@
 
    </details>
 
-7. **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+9. **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1660-1798  
    খ. 1798-1832  
    গ. 1832-1901  
@@ -11715,7 +12390,7 @@
 
    </details>
 
-8. **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+10. **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Charles Dickens  
    খ. Hermanne Melvile  
    গ. Earnest Hemingway  
@@ -11752,7 +12427,7 @@
 
    </details>
 
-9. **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+11. **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. A romance  
    খ. A novel  
    গ. A long poem  
@@ -11792,7 +12467,7 @@
 
    </details>
 
-10. **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+12. **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Milton  
    খ. John Keats  
    গ. S.T. Coleridge  
@@ -11836,7 +12511,7 @@
 
    </details>
 
-11. **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+13. **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Keats  
    খ. John Donne  
    গ. William Blake  
@@ -11872,7 +12547,7 @@
 
    </details>
 
-12. **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+14. **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Izaak Walton  
    খ. Samuel Johnson  
    গ. Samuel Butler  
@@ -11912,7 +12587,7 @@
 
    </details>
 
-13. **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+15. **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) William Shakespeare  
    (খ) William Wordsworth  
    (গ) W. S. Maugham  
@@ -11950,7 +12625,7 @@
 
    </details>
 
-14. **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+16. **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: William Wordsworth
 
    <details>
@@ -11985,7 +12660,7 @@
 
    </details>
 
-15. **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+17. **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Ben Johnson  
    (খ) T.S. Eliot  
    (গ) G.B. Shaw  
@@ -12024,7 +12699,7 @@
 
    </details>
 
-16. **Who wrote "The Solitary Reaper"?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+18. **Who wrote "The Solitary Reaper"?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) P.B. Shelley  
    (খ) William Wordsworth  
    (গ) Alfred Tennyson  
@@ -12068,7 +12743,7 @@
 
    </details>
 
-17. **Who wrote 'Arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+19. **Who wrote 'Arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (a) Ben Jonson  
    (b) T.S. Eliot  
    (c) G.B. Shaw  
@@ -12107,7 +12782,7 @@
 
    </details>
 
-18. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+20. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Boswell  
    b) Ben Jonson  
    c) Samuel Johnson  
@@ -12147,7 +12822,7 @@
 
    </details>
 
-19. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+21. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) J.K Rowling  
    (b) J.R.R Tolkein  
    (c) Dr. Seus  
@@ -12184,7 +12859,7 @@
 
    </details>
 
-20. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+22. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Sohaib Akhter  
    (b) Sachin Tendulkar  
    (c) Sir Don Bradman  
@@ -12221,7 +12896,7 @@
 
    </details>
 
-21. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+23. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) leo Tolstoy  
    b) Jawaharlal Nehru  
    c) A.P.J abdul kalam  
@@ -12255,7 +12930,7 @@
 
    </details>
 
-22. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+24. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) The Merchant of Venice  
    (b) Othello  
    (c) Romeo and Juliet  
@@ -12292,7 +12967,7 @@
 
    </details>
 
-23. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+25. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Ralph Ellison  
    (b) Ernest Hemingway  
    (c) Joseph Conrad  

@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 97 questions
+**Table of Contents** — 8 subtopics · 103 questions
 
-- [Software Testing (32)](#software-testing-32)
-- [SDLC Models (26)](#sdlc-models-26)
+- [Software Testing (35)](#software-testing-35)
+- [SDLC Models (28)](#sdlc-models-28)
 - [Software Design & Metrics (16)](#software-design--metrics-16)
 - [Software Engineering Fundamentals (9)](#software-engineering-fundamentals-9)
 - [Design Patterns (5)](#design-patterns-5)
 - [Cost Estimation & COCOMO (4)](#cost-estimation--cocomo-4)
 - [Software Quality & Reliability (3)](#software-quality--reliability-3)
-- [Software Requirements Engineering (2)](#software-requirements-engineering-2)
+- [Software Requirements Engineering (3)](#software-requirements-engineering-3)
 
 <!-- TOC END -->
 
 ---
 
-## Software Testing (32)
+## Software Testing (35)
 
 1. **Testing performed to decide whether a system meets the customer's requirements and can be accepted is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
    (a) Unit testing  
@@ -336,7 +336,107 @@
 
    </details>
 
-11. **Objective of integration testing is to find —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
+11. **Cyclomatic complexity is a software metric used in—[ সাইক্লোমেটিক কমপ্লেক্সিটি (Cyclomatic complexity) কোন ধরনের সফটওয়্যার মেট্রিক হিসেবে ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+   (a) White box testing  
+   (b) Black box testing  
+   (c) Grey box testing  
+   (d) None of these
+
+   answer: a — White box testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) White box testing.** Cyclomatic complexity is calculated from the program's own code structure (its control flow graph), and testing that looks inside the code is white box testing.
+
+   *Cyclomatic complexity*, proposed by Thomas McCabe in 1976, counts the number of *linearly independent paths* through a program. To find it, draw the *control flow graph*: nodes are blocks of statements and edges are possible jumps between them. Then:
+
+   $V(G) = E - N + 2P$
+
+   where E = number of edges, N = number of nodes, P = number of connected parts (usually 1). An easier rule: V(G) = number of decision points (if, while, for, case) + 1.
+
+   In *basis path testing*, a white box technique, the tester writes at least V(G) test cases so that every independent path runs at least once. This needs the source code, which is why it is white box.
+
+   Why the others are wrong:
+   - **(b) Black box testing:** the tester sees only inputs and outputs, not the code, so no control flow graph can be drawn.
+   - **(c) Grey box testing:** partial knowledge of internals; cyclomatic complexity is a standard white box metric.
+   - **(d) None of these:** wrong, because (a) is correct.
+
+   **Remember for the exam**
+   - Three formulas: $V(G) = E - N + 2$; $V(G) = P + 1$ (P = predicate/decision nodes); V(G) = number of regions in the flow graph.
+   - V(G) gives the **minimum number of test cases** for basis path coverage.
+   - Rough guide: 1 to 10 simple, 11 to 20 moderate, above 20 complex, above 50 untestable.
+   - Other white box techniques: statement, branch, condition and loop coverage. Black box: equivalence partitioning, boundary value analysis.
+
+   </details>
+
+12. **Objective of integration testing is to find—[ ইন্টিগ্রেশন টেস্টিং (Integration testing)-এর উদ্দেশ্য কী খুঁজে বের করা? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
+   (a) design error  
+   (b) functional error  
+   (c) interface error  
+   (d) coding error
+
+   answer: c — interface error  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) interface error.** Integration testing joins separately tested modules and checks how they work together, so its main job is to find errors at the *interfaces* between them.
+
+   A *module* is one small part of a program. An *interface* is the point where two modules connect — for example, one function calling another and passing data. In **unit testing**, each module is tested alone. Even if every module passes, problems can appear when they are joined: wrong number or type of arguments, data in the wrong format, wrong order of calls, or a mismatch in what one module expects from another. **Integration testing** is done to catch exactly these interface errors.
+
+   Common integration approaches are **big bang** (join everything at once), **top-down** (start from the top module, using *stubs* for missing lower modules), **bottom-up** (start from the lowest modules, using *drivers*), and **sandwich/hybrid**.
+
+   **Why the other options are wrong**
+   - **(a) design error** – mainly found by design reviews.
+   - **(b) functional error** – checked against requirements in system testing.
+   - **(d) coding error** – mainly found in unit testing of each module.
+
+   **Remember for the exam**
+
+   | Testing level | Main target |
+   |---|---|
+   | Unit testing | Errors inside one module (coding errors) |
+   | Integration testing | Interface errors between modules |
+   | System testing | Whole system against requirements |
+   | Acceptance testing | User/customer approval |
+
+   - Top-down uses **stubs**; bottom-up uses **drivers**.
+
+   </details>
+
+13. **Which of the following testing strategy is related to the boundary value analysis?[ নিচের কোন টেস্টিং কৌশলটি বাউন্ডারি ভ্যালু অ্যানালাইসিস (Boundary Value Analysis)-এর সাথে সম্পর্কিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
+   (a) White-box testing  
+   (b) Black box testing  
+   (c) Unit testing  
+   (d) None of these
+
+   answer: b — Black box testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Black box testing.** Boundary Value Analysis (BVA) is a black-box test-design technique: the tester picks test inputs at the edges of the allowed ranges using only the requirements, without looking at the code.
+
+   ![Black box testing: the tester gives an input to a closed box and checks only the output](images/software-engineering-black-box-testing-input-output.webp)
+   *Figure: Black box testing looks only at inputs and outputs. Source: GeeksforGeeks.*
+
+   **Why it is right:** *Black-box testing* treats the program as a closed box: give an input, check the output against the specification. BVA is based on a simple fact — most bugs hide at the edges of a range (for example, writing `<` instead of `<=`). So if an age field accepts 18 to 56, BVA tests 17, 18, 19, 55, 56 and 57. None of this needs the source code, so BVA is a black-box technique.
+
+   **Why the other options are wrong:**
+   - (a) White-box testing designs tests from the internal code (statements, branches, paths), not from input ranges.
+   - (c) Unit testing is a *level* of testing (testing one small module), not a test-design technique. BVA can be used at any level, including unit level.
+   - (d) "None of these" is wrong because (b) is correct.
+
+   **Remember for the exam:**
+   - Black-box techniques: Boundary Value Analysis, Equivalence Partitioning, Decision Table, State Transition, Cause-Effect Graph.
+   - White-box techniques: Statement coverage, Branch coverage, Path coverage (basis path, cyclomatic complexity), Loop testing.
+   - Equivalence Partitioning splits inputs into groups that behave the same; BVA then tests the edges of those groups. They are often used together.
+   - Black-box testing is also called *behavioural* or *specification-based* testing.
+
+   </details>
+
+14. **Objective of integration testing is to find —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
    (a) design error  
    (b) -functional error  
    (c) interface error  
@@ -363,7 +463,7 @@
 
    </details>
 
-12. **______ is a type of software testing where a group of individuals, usually from within the organization, use the software in a simulated or controlled environment to uncover defects.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+15. **______ is a type of software testing where a group of individuals, usually from within the organization, use the software in a simulated or controlled environment to uncover defects.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Alpha Testing  
    (b) User Acceptance Testing  
    (c) Beta Testing  
@@ -398,7 +498,7 @@
 
    </details>
 
-13. **Which of the following testing techniques includes how well the user will understand and interact with the system?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+16. **Which of the following testing techniques includes how well the user will understand and interact with the system?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Alpha Testing  
    (b) User Acceptance Testing  
    (c) Beta Testing  
@@ -425,7 +525,7 @@
 
    </details>
 
-14. **______ testing is a testing technique where the actual data verified in the real environment.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+17. **______ testing is a testing technique where the actual data verified in the real environment.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Regression Testing  
    (b) Alpha Testing  
    (c) Beta Testing  
@@ -453,7 +553,7 @@
 
    </details>
 
-15. **Which of the below testing is related to Non-functional testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+18. **Which of the below testing is related to Non-functional testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Unit testing  
    (b) Black-box testing  
    (c) Performance testing  
@@ -486,7 +586,7 @@
 
    </details>
 
-16. **Which of the following testing is also called Acceptance testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+19. **Which of the following testing is also called Acceptance testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Beta testing  
    (b) White-box testing  
    (c) Grey box testing tab  
@@ -518,7 +618,7 @@
 
    </details>
 
-17. **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+20. **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) A difficult syntax error in a program  
    b) A logical error in a program  
    c) Documenting programs  
@@ -551,7 +651,7 @@
 
    </details>
 
-18. **Which of the following is the appropriate set of test cases, (A, B) when the part of a program shown is tested by decision condition coverage (branch coverage)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*
+21. **Which of the following is the appropriate set of test cases, (A, B) when the part of a program shown is tested by decision condition coverage (branch coverage)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*
    ```c
    if(A OR B) X = X+1;
    else X = X-1;
@@ -594,7 +694,7 @@
 
    </details>
 
-19. **Software goes through a phase in which errors are verified and studied on simulated user environments. This is referred as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+22. **Software goes through a phase in which errors are verified and studied on simulated user environments. This is referred as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    a) Alpha testing  
    b) Beta testing  
    C) Gamma testing  
@@ -628,7 +728,7 @@
 
    </details>
 
-20. **Modified software goes through a phase where it is tested in the user’s site or live environment. This is referred as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)]*  
+23. **Modified software goes through a phase where it is tested in the user’s site or live environment. This is referred as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)]*  
    a) Alpha testing  
    b) Beta testing  
    c) Gamma testing  
@@ -657,7 +757,7 @@
 
    </details>
 
-21. **________ is an integration testing that is commonly used when software products are being developed. It is designed as a pacing mechanism for time-critical project, allowing the software team to assess its project on a frequent basis.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)]*  
+24. **________ is an integration testing that is commonly used when software products are being developed. It is designed as a pacing mechanism for time-critical project, allowing the software team to assess its project on a frequent basis.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)]*  
    a) Unit testing  
    b) Function testing  
    c) Regression testing  
@@ -690,7 +790,7 @@
 
    </details>
 
-22. **কোন Testing দিয়ে Input-Output ঠিক আছে কিনা বুঝা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+25. **কোন Testing দিয়ে Input-Output ঠিক আছে কিনা বুঝা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) Black-box Testing  
    B) Integration Testing  
    C) White-box testing  
@@ -721,7 +821,7 @@
 
    </details>
 
-23. **Modified software goes through a phase where it is tested at the user's site or live environment. This is referred to as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+26. **Modified software goes through a phase where it is tested at the user's site or live environment. This is referred to as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    (a) Alpha testing  
    (b) Beta testing  
    (c) Gamma testing  
@@ -755,7 +855,7 @@
 
    </details>
 
-24. **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
+27. **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
    a) Alpha testing  
    b) Beta testing  
    c) Gamma testing  
@@ -789,7 +889,7 @@
 
    </details>
 
-25. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+28. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
    A) Top-down testing  
    B) Bottom-up testing  
    C) Stress Testing  
@@ -825,7 +925,7 @@
 
    </details>
 
-26. **Testing of software with actual data and in actual environment is known as?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
+29. **Testing of software with actual data and in actual environment is known as?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
    (a) Regression testing  
    (b) Beta testing  
    (c) Alpha testing  
@@ -853,7 +953,7 @@
 
    </details>
 
-27. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
+30. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
    (a) Top-down testing  
    (b) Bottom-up testing  
    (c) Stress testing  
@@ -882,7 +982,7 @@
 
    </details>
 
-28. **Testing of software with actual data and in actual environment is known as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+31. **Testing of software with actual data and in actual environment is known as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
    A) Regression testing  
    B) Beta testing  
    C) Alpha testing  
@@ -916,7 +1016,7 @@
 
    </details>
 
-29. **A Non-Functional Software testing is done to check if the user interface is easy to use and understand-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+32. **A Non-Functional Software testing is done to check if the user interface is easy to use and understand-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) Security Testing  
    B) Unit testing  
    C) Block Box Testing  
@@ -944,7 +1044,7 @@
 
    </details>
 
-30. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+33. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) Recursive testing  
    B) Regression testing  
    C) Whitebox testing  
@@ -975,7 +1075,7 @@
 
    </details>
 
-31. **Test case is written by-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
+34. **Test case is written by-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
    A) Tester  
    B) Developer  
    C) Test Engineer  
@@ -1009,7 +1109,7 @@
 
    </details>
 
-32. **testing is performed without knowledge of the internal implementation?** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+35. **testing is performed without knowledge of the internal implementation?** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) White box  
    (b) Black box  
    (c) Unit  
@@ -1044,7 +1144,7 @@
 
    </details>
 
-## SDLC Models (26)
+## SDLC Models (28)
 
 1. **Which document records IT incidents and their resolutions?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Purchase requisition  
@@ -1305,7 +1405,36 @@
 
    </details>
 
-9. **Key disadvantage of the sequential waterfall model is:** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+9. **(b) What is the advantage of the Agile methodology over the Waterfall methodology?** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Model answer: Agile delivers working software in short cycles and welcomes changing requirements, while Waterfall finishes each phase fully before the next starts, so late changes are hard and costly.**
+
+   The *Waterfall model* is a straight-line process: requirements, design, development, testing, deployment, maintenance. Each phase must be complete before the next begins, and the customer usually sees the product only near the end.
+
+   ![Waterfall model phases from requirements down to maintenance, each flowing into the next](images/software-engineering-waterfall-model-phases.webp)
+   *Figure: Phases of the Waterfall model. Source: GeeksforGeeks.*
+
+   *Agile* splits the work into short iterations called *sprints* (often 1 to 4 weeks). Every sprint plans, builds, tests and shows a small working piece of the software to the customer.
+
+   Main advantages of Agile over Waterfall:
+   - **Flexible to change:** a new requirement can be added in the next sprint; in Waterfall it may mean redoing design and code.
+   - **Early and frequent delivery:** the customer gets usable features early, not only at the end.
+   - **Continuous customer feedback:** mistakes in understanding are found after one sprint, not after months.
+   - **Lower risk:** testing happens in every sprint, so defects are caught early and cheaply.
+   - **Better teamwork:** daily stand-up meetings keep the team aligned.
+
+   **Remember for the exam**
+   - Waterfall suits small projects with fixed, clear requirements; Agile suits projects whose requirements may change.
+   - Popular Agile frameworks: Scrum, Kanban, Extreme Programming (XP).
+   - Agile Manifesto (2001) values: individuals and interactions, working software, customer collaboration, responding to change.
+   - Waterfall is also called the *linear sequential* model.
+
+   </details>
+
+10. **Key disadvantage of the sequential waterfall model is:** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) Lack of documentation  
    (b) Overlapping phases  
    (c) Lack of client feedback  
@@ -1332,7 +1461,7 @@
 
    </details>
 
-10. **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+11. **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) It is difficult to manage  
    (b) It requires too many resources  
    (c) It is inflexible and not suitable for changing requirements  
@@ -1367,7 +1496,44 @@
 
    </details>
 
-11. **How many steps in waterfall model?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+12. **ধরুন একটি প্রজেক্ট ডেভেলপমেন্ট করবেন এতে আনুষাঙ্গিক অনেক কিছুই প্রয়োজন। একটি প্রজেক্ট ডেভেলপ করা পরিপূর্ণ ভাবে করা সম্ভব না সে ক্ষেত্রে এর কস্টিং বা বাজেট সাশ্রয়ী করা দরকার এর জন্যে agile বা waterfall প্রজেক্ট ডেভেলপ করার ক্ষেত্রে আপনি কোনটি নির্বাচন করবেন? কেন করবেন ব্যাখ্যা করুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Agile.** When the full project cannot be defined in advance and the budget must be kept low, Agile is the better choice, because it builds the software in small pieces, gets feedback after each piece, and spends money only on the features that matter most.
+
+   **What the two models are**
+
+   - **Waterfall** is a linear model. Each phase — requirements, design, coding, testing, deployment — finishes before the next one starts. All requirements must be fixed at the beginning.
+   - **Agile** is an iterative model. Work is split into short cycles called *sprints* (usually 1–4 weeks). Each sprint delivers a small working part of the product, which the customer checks before the next sprint begins.
+
+   ![Waterfall model phases flowing one after another: requirements, design, development, testing, deployment and maintenance](images/software-engineering-waterfall-model-phases.webp)
+   *Figure: Waterfall model — each phase must finish before the next begins. Source: GeeksforGeeks.*
+
+   **Why Agile saves cost in this case**
+
+   - Requirements are not fully known. In Waterfall, a wrong requirement is usually found only at testing time, and fixing it then means redoing design and code — the most expensive kind of change. Agile finds such mistakes after one sprint.
+   - Features are ranked by priority. If money runs low, the team stops after the most valuable features are done, and the customer still has a usable product.
+   - Low-value work is dropped early, so less money is wasted.
+   - Frequent customer feedback keeps the team building the right thing.
+
+   **When Waterfall would be better** — when requirements are clear, stable and fixed by contract or regulation, a fixed up-front budget and schedule are easier to plan with Waterfall.
+
+   **Remember for the exam**
+
+   | Point | Waterfall | Agile |
+   |---|---|---|
+   | Flow | linear, sequential | iterative, incremental |
+   | Requirements | fixed at the start | can change any time |
+   | Customer involvement | mainly at start and end | every sprint |
+   | Cost of late change | very high | low |
+   | Best for | small, stable, well-defined projects | unclear or changing requirements |
+   | Popular frameworks | — | Scrum, Kanban, XP |
+
+   </details>
+
+13. **How many steps in waterfall model?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) 5  
    (b) 6  
    (c) 7  
@@ -1403,7 +1569,7 @@
 
    </details>
 
-12. **Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+14. **Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) Preventive maintenance  
    b) Corrective maintenance  
    c) Adaptive maintenance  
@@ -1438,7 +1604,7 @@
 
    </details>
 
-13. **A branch office, location or other data processing centers, where a newly developed system is used under normal operating conditions for several months, to test it, is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+15. **A branch office, location or other data processing centers, where a newly developed system is used under normal operating conditions for several months, to test it, is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Beta test data  
    b) String test data  
    c) Alpha test data  
@@ -1476,7 +1642,7 @@
 
    </details>
 
-14. **________ is natural language statements that look like programming code.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+16. **________ is natural language statements that look like programming code.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
    A) Source code  
    B) Object code  
    C) Pseudo code  
@@ -1512,7 +1678,7 @@
 
    </details>
 
-15. **The process of making object code form one system work on another type of system is called ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+17. **The process of making object code form one system work on another type of system is called ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
    A) Porting  
    B) Designing  
    C) Developing  
@@ -1541,7 +1707,7 @@
 
    </details>
 
-16. **Programmers being roughly out the logic they will use in the ________ stage of software SDLC.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+18. **Programmers being roughly out the logic they will use in the ________ stage of software SDLC.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    A) Design  
    B) Development  
    C) Implementation  
@@ -1569,7 +1735,7 @@
 
    </details>
 
-17. **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
+19. **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
    A) planning  
    B) modeling  
    C) construction  
@@ -1611,7 +1777,7 @@
 
    </details>
 
-18. **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+20. **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
    A) Bottom-up method  
    B) top-down method  
    C) split method  
@@ -1644,7 +1810,7 @@
 
    </details>
 
-19. **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+21. **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
    A) PERT  
    B) CPM  
    C) Both A & B  
@@ -1673,7 +1839,7 @@
 
    </details>
 
-20. **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+22. **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) decision box  
    B) statement box  
    C) operations detail  
@@ -1700,7 +1866,7 @@
 
    </details>
 
-21. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 395], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+23. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 395], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
    A) Test Closure  
    B) Coding  
    C) Testing  
@@ -1737,7 +1903,7 @@
 
    </details>
 
-22. **Waterfall model phase in which system design is prepared and this system design helps in specifying system requirements and define overall system architecture is** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+24. **Waterfall model phase in which system design is prepared and this system design helps in specifying system requirements and define overall system architecture is** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
    (a) planning  
    (b) modeling  
    (c) construction  
@@ -1770,7 +1936,7 @@
 
    </details>
 
-23. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+25. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) Requirement Analysis  
    B) Testing  
    C) Deployment  
@@ -1800,7 +1966,7 @@
 
    </details>
 
-24. **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+26. **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) Unified Process  
    B) Waterfall Model  
    C) Evolutionary-model  
@@ -1832,7 +1998,7 @@
 
    </details>
 
-25. **In Agile, backlog refers to the list of:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+27. **In Agile, backlog refers to the list of:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) completed tasks  
    (b) pending bugs  
    (c) features and tasks to be developed  
@@ -1866,7 +2032,7 @@
 
    </details>
 
-26. **In Agile, software is delivered:** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+28. **In Agile, software is delivered:** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) at the end of the project  
    (b) in small incremental iterations  
    (c) after complete documentation  
@@ -3324,7 +3490,7 @@
 
    </details>
 
-## Software Requirements Engineering (2)
+## Software Requirements Engineering (3)
 
 1. **Which one is an example of non-functional properties of a software system?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Coding  
@@ -3407,5 +3573,33 @@
    | Traceable | Origin is clear and it links forward to design, code, tests |
 
    - These eight qualities come from IEEE Std 830-1998.
+
+   </details>
+
+3. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called—[ যদি প্রতিটি রিকয়ারমেন্ট একটি সাশ্রয়ী প্রক্রিয়ার মাধ্যমে পরীক্ষা করা যায়, তবে সেই সফটওয়্যার রিকয়ারমেন্ট স্পেসিফিকেশন (SRS)-কে বলা হয়— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+   (a) Complete  
+   (b) Traceable  
+   (c) Verifiable  
+   (d) Modifiable
+
+   answer: c — Verifiable  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Verifiable.** An SRS is *verifiable* when every requirement in it can be checked by a finite, cost-effective process (a test, inspection or demonstration) to see if the built software meets it.
+
+   A *Software Requirements Specification (SRS)* is the document that states what the software must do. IEEE 830 lists the qualities a good SRS must have. Verifiability means requirements are written in measurable terms. "The system should be fast" is not verifiable. "The system shall return search results within 2 seconds for 95% of queries" is verifiable, because a tester can measure it.
+
+   Why the others are wrong:
+   - **(a) Complete:** all requirements, inputs, outputs and situations are included; nothing is missing.
+   - **(b) Traceable:** each requirement's origin is clear and it can be referenced forward into design, code and tests.
+   - **(d) Modifiable:** the structure lets changes be made easily and consistently, without repeating the same requirement in many places.
+
+   **Remember for the exam**
+   - Characteristics of a good SRS (IEEE 830): **correct, unambiguous, complete, consistent, ranked for importance/stability, verifiable, modifiable, traceable**.
+   - *Unambiguous*: each requirement has only one meaning.
+   - *Consistent*: no two requirements conflict.
+   - An SRS states **what** the system does, not **how** it does it (no design details).
 
    </details>

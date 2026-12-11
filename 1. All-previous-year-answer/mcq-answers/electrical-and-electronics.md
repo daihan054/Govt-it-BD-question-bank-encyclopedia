@@ -1,25 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 143 questions
+**Table of Contents** — 4 subtopics · 140 questions
 
-- [Circuits & Components (104)](#circuits--components-104)
+- [Circuits & Components (102)](#circuits--components-102)
   - [Power Systems, Transformers, Machines & Protection (26)](#power-systems-transformers-machines--protection-26)
   - [Circuit Analysis & Network Theorems (25)](#circuit-analysis--network-theorems-25)
   - [Transistors, Op-Amps & Amplifier Circuits (23)](#transistors-op-amps--amplifier-circuits-23)
+  - [Semiconductor Devices & Diodes (15)](#semiconductor-devices--diodes-15)
   - [Passive Components & Materials (13)](#passive-components--materials-13)
-  - [Semiconductor Devices & Diodes (13)](#semiconductor-devices--diodes-13)
-  - [Signals & Waveforms (Misplaced) (3)](#signals--waveforms-misplaced-3)
-  - [Off-topic / Misplaced (1)](#off-topic--misplaced-1)
-- [Power Systems & Generation (19)](#power-systems--generation-19)
-  - [Power Systems & Generation (16)](#power-systems--generation-16)
-  - [Off-topic / Misplaced (Mechanical Engineering) (3)](#off-topic--misplaced-mechanical-engineering-3)
-- [Signals & Systems (15)](#signals--systems-15)
+- [Signals & Systems (17)](#signals--systems-17)
+- [Power Systems & Generation (16)](#power-systems--generation-16)
 - [Diodes & Rectifiers (5)](#diodes--rectifiers-5)
 
 <!-- TOC END -->
 
 ---
 
-## Circuits & Components (104)
+## Circuits & Components (102)
 
 ### Power Systems, Transformers, Machines & Protection (26)
 
@@ -2620,6 +2616,504 @@
 
    </details>
 
+### Semiconductor Devices & Diodes (15)
+
+1. **Which semiconductor material is most commonly used in electronic devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) Copper  
+   (b) Silicon  
+   (c) Aluminum  
+   (d) Iron
+
+   answer: b — Silicon  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Silicon.** Silicon is the most widely used semiconductor material in electronic devices and integrated circuits.
+
+   A **semiconductor** is a material whose conductivity is between that of a conductor and an insulator. Its conductivity can be controlled by **doping** — adding tiny amounts of impurities to make n-type or p-type material. Silicon (Si) has 4 valence electrons, which makes it ideal for this.
+
+   Why silicon is preferred:
+
+   - It is very **abundant** (from sand) and fairly cheap.
+   - It works well at higher temperatures than germanium, because of its larger band gap (about 1.1 eV vs 0.67 eV).
+   - It forms a high-quality insulating oxide, **silicon dioxide (SiO₂)**, which is key for making MOSFETs and ICs.
+   - Its leakage current is lower than germanium's.
+
+   Why the others are wrong:
+
+   - **Copper, Aluminum, Iron:** these are metals, which are **conductors**, not semiconductors. Copper and aluminium are used for wires and chip interconnects, not as the active semiconductor.
+
+   **Remember for the exam**
+
+   | Material | Type | Band gap | Note |
+   |---|---|---|---|
+   | Silicon (Si) | elemental | ~1.1 eV | most used |
+   | Germanium (Ge) | elemental | ~0.67 eV | used in early transistors |
+   | Gallium arsenide (GaAs) | compound | ~1.42 eV | second most common; LEDs, lasers, microwave ICs |
+
+   - Trivalent dopants (boron, gallium) make **p-type**; pentavalent dopants (phosphorus, arsenic) make **n-type**.
+   - Pure semiconductor = **intrinsic**; doped = **extrinsic**.
+
+   </details>
+
+2. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) Quantum mechanical tunneling  
+   (b) Zener breakdown  
+   (c) Avalanche breakdown  
+   (d) lonization tunneling
+
+   answer: a — Quantum mechanical tunneling  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Quantum mechanical tunneling.** A tunnel diode works because electrons pass straight through its extremely thin junction barrier by quantum tunneling.
+
+   A **tunnel diode** (also called the **Esaki diode**, after Leo Esaki who invented it in 1957) is a p-n junction in which both sides are **very heavily doped**. Heavy doping makes the junction (depletion region) extremely thin — around 10 nm.
+
+   In classical physics, an electron needs enough energy to climb over the junction's potential barrier. But in quantum mechanics, when a barrier is very thin, an electron has a real chance to pass **through** it even without enough energy. This is called **tunneling**.
+
+   Because of tunneling, the tunnel diode has a special region in forward bias where current **falls** as voltage **rises**. This is called **negative resistance**. It lets the diode work as a very fast oscillator and amplifier at microwave frequencies.
+
+   Why the others are wrong:
+
+   - **(b) Zener breakdown:** the reverse-bias breakdown used in a Zener diode for voltage regulation.
+   - **(c) Avalanche breakdown:** breakdown by carriers colliding and freeing more carriers, in lightly doped diodes at high reverse voltage.
+   - **(d) "Ionization tunneling":** not a real diode principle.
+
+   **Remember for the exam**
+
+   | Diode | Working principle | Main use |
+   |---|---|---|
+   | Tunnel diode | quantum tunneling, negative resistance | microwave oscillator, fast switch |
+   | Zener diode | Zener breakdown in reverse bias | voltage regulator |
+   | LED | electroluminescence | light source |
+   | Photodiode | light creates carriers | light sensor |
+   | Varactor | voltage-controlled capacitance | tuning circuits |
+   | Schottky diode | metal-semiconductor junction | fast switching, low drop |
+
+   - Esaki won the **1973 Nobel Prize** in Physics.
+
+   </details>
+
+3. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+   a) গ্রাউন্ড  
+   b) ইলেকট্রন প্রবাহের দিক  
+   c) অ্যানোড কারেন্ট প্রবাহের দিক  
+   d) বিদ্যুৎ (current) প্রবাহের দিক
+
+   answer: d — বিদ্যুৎ (current) প্রবাহের দিক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) direction of current flow.** The arrow (triangle) in a diode symbol points in the direction in which conventional current flows when the diode is forward biased.
+
+   A **diode** lets current flow easily in one direction only. Its symbol is a triangle (arrow) pointing at a bar:
+
+   - The flat side of the triangle is the **anode** (p-side).
+   - The bar is the **cathode** (n-side). On a real diode, the cathode is marked with a painted band.
+
+   *Conventional current* is the flow of positive charge, from + to −. When the diode is forward biased (anode more positive than cathode), conventional current flows from anode to cathode — exactly the way the arrow points.
+
+   ![Diode circuit symbol: triangle pointing toward a bar, with anode on the triangle side and cathode on the bar side](images/electrical-and-electronics-diode-symbol.svg)
+   *Figure: Diode symbol showing anode and cathode. Source: Wikimedia Commons.*
+
+   Why the others are wrong:
+
+   - **a) Ground:** ground has its own symbol (horizontal lines getting shorter).
+   - **b) Direction of electron flow:** electrons move **opposite** to the arrow, from cathode to anode.
+   - **c) Anode current direction:** not the standard description; the arrow shows the direction of (conventional) current through the diode as a whole.
+
+   **Remember for the exam**
+
+   - Arrow direction = conventional current = **anode → cathode**.
+   - Electron flow is opposite: **cathode → anode**.
+   - Forward voltage drop: about **0.7 V** for silicon, **0.3 V** for germanium.
+   - In a BJT symbol, the arrow on the emitter also shows conventional current: NPN arrow points out, PNP arrow points in.
+
+   </details>
+
+4. **একটি ডায়োডে ডিপলেশন লেয়ার কখন তৈরি হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ফরওয়ার্ড বায়াস করলে  
+   (খ) রিভার্স বায়াস করলে  
+   (গ) ডায়োড তৈরির সময়  
+   (ঘ) তাপমাত্রা বাড়লে  
+   **Ans: গ**
+
+   answer: গ — ডায়োড তৈরির সময়  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) ডায়োড তৈরির সময় (when the diode is made).** The depletion layer forms by itself the moment the p-region and the n-region are joined. No battery or bias is needed.
+
+   **Why it forms.** A *p-type* region has many *holes* (missing electrons that act like positive carriers). An *n-type* region has many free electrons. When the two touch, electrons from the n-side *diffuse* (spread from high to low concentration) into the p-side and fill holes there. Holes diffuse the other way. Near the junction this leaves fixed positive donor ions on the n-side and fixed negative acceptor ions on the p-side. These ions cannot move, and the thin zone around the junction now has no free carriers. That zone is the *depletion layer*. The ions create an electric field (the *barrier potential*), which soon stops more diffusion, so the layer settles at a fixed width.
+
+   **Why the other options are wrong:**
+   - (ক) Forward bias does not create the layer; it only makes the existing layer **narrower**.
+   - (খ) Reverse bias does not create it either; it makes the existing layer **wider**.
+   - (ঘ) Temperature changes the barrier voltage a little, but it is not what creates the layer.
+
+   **Remember for the exam:**
+
+   | Condition | Depletion layer | Barrier | Current |
+   |---|---|---|---|
+   | No bias (just made) | forms, fixed width | about 0.7 V (Si), 0.3 V (Ge) | none |
+   | Forward bias | narrows | lowered | large |
+   | Reverse bias | widens | raised | tiny leakage |
+
+   - The depletion layer is also called the *space-charge region* or *transition region*.
+   - Its built-in field points from the n-side to the p-side.
+
+   </details>
+
+5. **ব্রেকডাউন ঘটলে জিনার ডায়োডের ক্ষেত্রে কোনটি প্রায় অপরিবর্তিত থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ভোল্টেজ  
+   (খ) কারেন্ট  
+   (গ) ইম্পিডেন্স  
+   (ঘ) ক্যাপাসিটেন্স  
+   **Ans: ক**
+
+   answer: ক — ভোল্টেজ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) ভোল্টেজ (voltage).** After breakdown, the voltage across a Zener diode stays almost fixed at its Zener voltage $V_Z$, even when the current through it changes a lot.
+
+   **Why it is right.** A *Zener diode* is a heavily doped diode built to work safely in *reverse breakdown*. Breakdown means the reverse voltage is high enough that a large reverse current suddenly starts to flow. In a normal diode this can burn the device, but a Zener diode is designed for it. Once it reaches $V_Z$, a small extra rise in voltage lets a big extra current flow, so the voltage across it barely moves. This is why a Zener diode is used as a **voltage regulator** and a **voltage reference**: put it in parallel with a load, and the load voltage stays near $V_Z$.
+
+   **Why the other options are wrong:**
+   - (খ) Current changes widely in breakdown; that is exactly what keeps the voltage fixed.
+   - (গ) Impedance (the dynamic resistance) changes with current; it is not the constant quantity.
+   - (ঘ) Capacitance is not the property that stays constant in breakdown.
+
+   **Remember for the exam:**
+   - Zener diode works in **reverse bias**; an ordinary diode is used in forward bias.
+   - Below about 5 V, breakdown is mainly by the *Zener effect* (tunnelling); above about 5 to 6 V it is mainly *avalanche breakdown*.
+   - A series resistor is always used to limit Zener current.
+   - In forward bias a Zener diode acts like a normal diode (about 0.7 V drop for silicon).
+
+   </details>
+
+6. **ফুল-ওয়েভ রেক্টিফায়ারের কর্মদক্ষতা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ৪০.৬%  
+   (খ) ৮১.২%  
+   (গ) ৯১.৬%  
+   (ঘ) ১০০%  
+   **Ans: খ**
+
+   answer: খ — ৮১.২%  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) ৮১.২%.** The maximum theoretical efficiency of a full-wave rectifier is 81.2%, which is exactly twice the 40.6% of a half-wave rectifier.
+
+   **Why it is right.** A *rectifier* changes AC into DC. *Efficiency* here means how much of the AC input power becomes DC power in the load: $\eta = P_{dc}/P_{ac}$. A full-wave rectifier uses **both** halves of the AC cycle (a centre-tapped circuit uses two diodes, a bridge uses four). For a full-wave output, $V_{dc} = 2V_m/\pi$ and $V_{rms} = V_m/\sqrt{2}$, so
+
+   $\eta = \dfrac{(2V_m/\pi)^2}{(V_m/\sqrt{2})^2} = \dfrac{8}{\pi^2} \approx 0.812 = 81.2\%$
+
+   A half-wave rectifier uses only one half of each cycle, so its efficiency is half of this: 40.6%.
+
+   ![Full-wave rectifier waveforms: the sine input, then output current pulses taken alternately by diode D1 and diode D2, so the load gets a pulse on every half-cycle](images/electrical-and-electronics-full-wave-rectifier-waveforms.png)
+   *Figure: Input and output of a centre-tapped full-wave rectifier. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - (ক) 40.6% is the half-wave rectifier's efficiency.
+   - (গ) 91.6% is not a standard rectifier figure.
+   - (ঘ) 100% is impossible, because the output still contains AC ripple.
+
+   **Remember for the exam:**
+
+   | Quantity | Half-wave | Full-wave |
+   |---|---|---|
+   | Max efficiency | 40.6% | 81.2% |
+   | Ripple factor | 1.21 | 0.48 |
+   | $V_{dc}$ | $V_m/\pi$ | $2V_m/\pi$ |
+   | Output ripple frequency | $f$ (50 Hz) | $2f$ (100 Hz) |
+   | PIV per diode | $V_m$ | $2V_m$ (centre-tap), $V_m$ (bridge) |
+
+   </details>
+
+7. **নিম্নের কোনটি চার লেয়ার বিশিষ্ট ডিভাইস?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** সিলিকন কন্ট্রোল রেক্টিফায়ার
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: সিলিকন কন্ট্রোল রেক্টিফায়ার (Silicon Controlled Rectifier, SCR).** An SCR is built from four semiconductor layers, P-N-P-N, so it is a four-layer device.
+
+   **Why it is right.** An *SCR* is the best-known member of the *thyristor* family. Its four layers form three PN junctions, called J1, J2 and J3. It has three terminals: **anode** (outer P layer), **cathode** (outer N layer) and **gate** (the inner P layer). With the anode positive, the middle junction J2 is reverse biased, so the SCR blocks current. A small pulse of current into the gate turns it ON, and it then keeps conducting (it *latches*) even after the gate pulse is removed. It turns OFF only when the anode current falls below the *holding current*. This makes the SCR a controlled switch for large AC and DC power.
+
+   ![SCR structure: four layers P, N, P, N in a row with junctions J1, J2, J3; anode on the outer P layer, cathode on the outer N layer, gate on the inner P layer](images/electrical-and-electronics-scr-pnpn-structure.png)
+   *Figure: P-N-P-N structure of an SCR. Source: GeeksforGeeks.*
+
+   **Remember for the exam:**
+
+   | Device | Layers | Junctions | Terminals |
+   |---|---|---|---|
+   | Diode | 2 (PN) | 1 | 2 |
+   | BJT | 3 (NPN/PNP) | 2 | 3 |
+   | SCR | 4 (PNPN) | 3 | 3 (A, K, G) |
+   | DIAC | 4-layer type, bidirectional | - | 2 |
+   | TRIAC | two SCRs in anti-parallel | - | 3 (MT1, MT2, G) |
+
+   - An SCR conducts in one direction only; a TRIAC conducts in both.
+   - The Shockley diode is also a four-layer PNPN device, but it has no gate.
+
+   </details>
+
+8. **নিচের কোন ইলেকট্রনিক্স যন্ত্র AC থেকে DC তৈরি করতে পারে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. Diode  
+   B. Transistor  
+   C. JET  
+   D. FET
+
+   answer: A — Diode  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A. Diode.** A diode lets current pass in one direction only, so it can turn AC into DC. This process is called *rectification*.
+
+   **Why it is right.** *AC* (alternating current) changes direction every half-cycle. *DC* (direct current) flows in one direction only. A diode conducts when it is forward biased (anode more positive than cathode) and blocks when it is reverse biased. So when AC is applied, the diode passes one half of the wave and blocks the other. The load then sees current in one direction only, which is pulsating DC. A filter capacitor smooths it into steady DC. A circuit built for this job is called a *rectifier*.
+
+   **Why the other options are wrong:**
+   - B. A transistor is used mainly to amplify signals or to act as a switch, not to rectify AC.
+   - C. "JET" is not a standard device; it is probably a misprint for JFET, which is a transistor.
+   - D. A FET (field-effect transistor) is also an amplifier or switch, not a rectifier.
+
+   **Remember for the exam:**
+   - Half-wave rectifier: 1 diode. Centre-tapped full-wave: 2 diodes. Bridge rectifier: 4 diodes.
+   - Device that changes AC to DC: **rectifier**. Device that changes DC to AC: **inverter**.
+   - An SCR is a *controlled* rectifier: it rectifies and also lets you control the output.
+
+   </details>
+
+9. **ট্রানজিস্টরের সাথে ডায়াড বা রেজিস্টর এবং ক্যাপাসিটর দিয়ে তৈরি পূর্ণাঙ্গ সার্কিটকে কী বলে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. Motherboard  
+   B. RAM  
+   C. Processor  
+   D. IC
+
+   answer: D — IC  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D. IC (Integrated Circuit).** An IC is one small chip on which transistors, diodes, resistors and capacitors are all built and connected together to form a complete circuit.
+
+   **Why it is right.** Before ICs, every component was a separate part wired by hand. In an *integrated circuit*, all these parts are made at the same time on one thin piece of silicon, called a *chip* or *die*. This makes the circuit smaller, cheaper, faster and more reliable. Jack Kilby (Texas Instruments, 1958) and Robert Noyce (Fairchild) built the first ICs. Computers of the **third generation** were based on ICs.
+
+   **Why the other options are wrong:**
+   - A. A motherboard is the main printed circuit board that holds the CPU, RAM and other chips; it is not one complete circuit on a chip.
+   - B. RAM is a type of memory. It is made from ICs, but the term does not mean "a complete circuit built from these parts".
+   - C. A processor (CPU) is one particular IC that does computing; the general name for such a chip is IC.
+
+   **Remember for the exam:**
+
+   | Scale | Approx. transistors per chip |
+   |---|---|
+   | SSI | up to about 100 |
+   | MSI | 100 to 1,000 |
+   | LSI | 1,000 to 100,000 |
+   | VLSI | more than 100,000 (microprocessors) |
+
+   - Main material of ICs: silicon.
+   - Generations: vacuum tube (1st), transistor (2nd), IC (3rd), microprocessor/VLSI (4th).
+
+   </details>
+
+10. **সিলিকনের সাথে কোন পদার্থ যোগ করলে তা p-টাইপে পরিণত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. ফসফরাস  
+   B. বোরন  
+   C. হাইড্রোজেন  
+   D. কার্বন
+
+   answer: B — বোরন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. বোরন (Boron).** Boron has three valence electrons, so adding it to silicon creates holes and turns the silicon into p-type material.
+
+   **Why it is right.** Pure silicon has four valence electrons, and each one forms a bond with a neighbouring atom. *Doping* means adding a tiny amount of another element to change how well silicon conducts. A **trivalent** atom (three valence electrons) such as boron can make only three bonds. The missing fourth bond is a *hole*, a gap that can accept an electron and behaves like a positive charge carrier. Because boron accepts electrons, it is called an *acceptor* impurity. With holes as the majority carriers, the material is **p-type** (p for positive).
+
+   **Why the other options are wrong:**
+   - A. Phosphorus has five valence electrons. It gives an extra free electron, so it makes **n-type** silicon.
+   - C. Hydrogen is not used as a dopant to make p-type silicon.
+   - D. Carbon has four valence electrons, like silicon, so it adds neither a hole nor a free electron.
+
+   **Remember for the exam:**
+
+   | Type | Impurity valence | Examples | Majority carrier | Impurity name |
+   |---|---|---|---|---|
+   | p-type | 3 (trivalent) | Boron, Aluminium, Gallium, Indium | holes | acceptor |
+   | n-type | 5 (pentavalent) | Phosphorus, Arsenic, Antimony | electrons | donor |
+
+   - A doped semiconductor is called *extrinsic*; pure silicon is *intrinsic*.
+   - Even after doping, a p-type or n-type crystal is electrically neutral overall.
+
+   </details>
+
+11. **Which type of capacitance form in forward bias.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) Transition  
+   b) Junction  
+   c) Diffusion Capacitance  
+   d) a & b
+
+   answer: c — Diffusion Capacitance  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Diffusion Capacitance.** Under forward bias, the capacitance of a PN junction is mainly *diffusion capacitance*, also called *storage capacitance*.
+
+   **Why it is right.** A *capacitance* appears whenever stored charge changes with voltage. In **forward bias**, a large number of carriers cross the junction: electrons enter the p-side and holes enter the n-side, where they are *minority carriers*. These injected carriers pile up near the junction before they recombine. When the forward voltage rises, more charge is stored; when it falls, less is stored. This change of stored charge with voltage acts like a capacitor and is called diffusion capacitance. It grows with forward current and is usually much larger than the transition capacitance in forward bias.
+
+   **Why the other options are wrong:**
+   - (a) Transition capacitance (also called depletion or space-charge capacitance) comes from the depletion layer. It is the main capacitance in **reverse bias**, not forward bias.
+   - (b) "Junction capacitance" is a general name usually used for the same depletion-layer capacitance, so it is not the forward-bias answer either.
+   - (d) Since (a) and (b) are wrong, "a & b" is wrong.
+
+   **Remember for the exam:**
+
+   | Bias | Main capacitance | Cause | Changes with |
+   |---|---|---|---|
+   | Forward | Diffusion (storage) $C_D$ | stored minority carriers | proportional to forward current |
+   | Reverse | Transition (depletion) $C_T$ | depletion layer acts like a dielectric between two plates | falls as reverse voltage rises (layer widens) |
+
+   - A *varactor* (varicap) diode uses the transition capacitance in reverse bias as a voltage-controlled capacitor.
+
+   </details>
+
+12. **What is the name of the following symbol?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+   a) FET  
+   b) JFET  
+   c) Schottky Diode  
+   d) SCR
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: cannot be decided.** The question asks for "the following symbol", but the symbol figure is missing from the source, so none of the options can be confirmed.
+
+   All four options are semiconductor devices with different circuit symbols. Here is how to tell them apart when the figure is shown:
+
+   - **FET (Field-Effect Transistor)** — a transistor controlled by voltage on its *gate*. Its three terminals are **Gate, Drain, Source**. The generic FET/MOSFET symbol shows the gate as a separate plate (insulated by oxide in a MOSFET).
+   - **JFET (Junction FET)** — a type of FET. Its symbol is a vertical channel line with the gate drawn as an **arrow touching the channel**. The arrow points **in** for an N-channel JFET and **out** for a P-channel JFET.
+   - **Schottky diode** — a metal-semiconductor diode with very low forward voltage (about 0.2–0.3 V) and very fast switching. Its symbol is a normal diode (triangle + bar) whose bar has **small "S"-shaped hooks** at both ends.
+   - **SCR (Silicon Controlled Rectifier, thyristor)** — a four-layer PNPN switch. Its symbol is a diode symbol (**Anode, Cathode**) with an extra **gate lead** coming out at the cathode side.
+
+   **Remember for the exam:**
+
+   | Device | Terminals | Symbol clue |
+   |---|---|---|
+   | BJT | Base, Collector, Emitter | Arrow on the emitter |
+   | JFET | Gate, Drain, Source | Arrow on the gate touching the channel |
+   | MOSFET | Gate, Drain, Source (+ Body) | Gate drawn separate from channel |
+   | Schottky diode | Anode, Cathode | Bar with S-shaped hooks |
+   | Zener diode | Anode, Cathode | Bar with bent (Z-shaped) ends |
+   | SCR | Anode, Cathode, Gate | Diode + gate lead |
+
+   - SCR conducts only after a gate pulse and stays ON until the current falls below the holding current.
+
+   </details>
+
+13. **When there is no forbidden region between the conductance band and valence band, the substance is called.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+   A. semiconductor  
+   B. super conductor  
+   C. conductor  
+   D. insulator
+
+   answer: C — conductor  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C. conductor.** When there is no forbidden gap between the valence band and the conduction band (the two bands touch or overlap), the material is a conductor.
+
+   **Why it is right.** In a solid, electrons can only have energies inside certain ranges called *bands*. The *valence band* holds the bound outer electrons. The *conduction band* is the higher band where electrons can move freely and carry current. The gap between them, where no electron can stay, is the *forbidden energy gap* or *band gap* ($E_g$). In metals such as copper, the two bands **overlap**, so $E_g = 0$. Electrons need no extra energy to start moving, and the material conducts very well even at room temperature.
+
+   ![Band diagram of a metal, a semiconductor and an insulator: in the metal the valence and conduction bands overlap, the semiconductor has a small band gap, and the insulator has a large band gap](images/electrical-and-electronics-band-diagram-metal-semiconductor-insulator.png)
+   *Figure: Band structures of metal, semiconductor and insulator. Source: Wikimedia Commons.*
+
+   **Why the other options are wrong:**
+   - A. A semiconductor has a **small** gap (about 1.1 eV for silicon, 0.7 eV for germanium).
+   - B. A superconductor is defined by zero resistance below a critical temperature, not by the absence of a band gap.
+   - D. An insulator has a **large** gap (more than about 5 eV; diamond about 5.5 eV).
+
+   **Remember for the exam:**
+
+   | Material | Band gap $E_g$ | Example |
+   |---|---|---|
+   | Conductor | 0 (bands overlap) | copper, aluminium |
+   | Semiconductor | about 1 eV | Si 1.1 eV, Ge 0.7 eV |
+   | Insulator | more than about 5 eV | diamond, glass |
+
+   </details>
+
+14. **At absolute zero temperature, a semiconductor behaves as a/an-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+   (a) Good conductor  
+   (b) Superconductor  
+   (c) Insulator  
+   (d) Variable resistor
+
+   answer: c — Insulator  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Insulator.** At absolute zero (0 K), a pure semiconductor has no free electrons or holes, so it behaves like an insulator.
+
+   **Why it is right.** A semiconductor has a small *forbidden energy gap* (band gap) between its *valence band* (bound electrons) and its *conduction band* (free electrons). For silicon this gap is about 1.1 eV. At room temperature, heat gives some electrons enough energy to jump across the gap. Each jump creates a free electron and a *hole*, and these carriers let current flow. At **0 K** there is no thermal energy at all. No electron can cross the gap, the conduction band is empty and the valence band is completely full. With no charge carriers, no current can flow, so the material acts as a perfect insulator.
+
+   **Why the other options are wrong:**
+   - (a) It would need free carriers to be a good conductor, but at 0 K it has none.
+   - (b) A superconductor has zero resistance; a semiconductor at 0 K has very high (ideally infinite) resistance.
+   - (d) "Variable resistor" does not describe any special behaviour at 0 K.
+
+   **Remember for the exam:**
+   - Semiconductors have a **negative temperature coefficient of resistance**: resistance falls as temperature rises.
+   - Metals have a **positive** temperature coefficient: resistance rises with temperature.
+   - At 0 K: semiconductor = insulator. At room temperature: semiconductor conducts a little.
+   - Silicon band gap is about 1.1 eV; germanium about 0.7 eV.
+
+   </details>
+
+15. **Which of the following is used for manufacturing chips?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+   A) Control bus  
+   B) Control unit  
+   C) Parity unit  
+   D) Semiconductor
+
+   answer: D — Semiconductor  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Semiconductor.** Computer chips (integrated circuits) are built on a thin slice, called a *wafer*, of a semiconductor material, almost always silicon.
+
+   A *semiconductor* is a material whose ability to carry electricity lies between a conductor (like copper) and an insulator (like glass). By adding tiny amounts of other elements (this is called *doping*), engineers can control how it conducts. This lets them build millions or billions of tiny switches called *transistors* on one chip. An *integrated circuit (IC)* is a full circuit of such transistors made on one piece of semiconductor.
+
+   Why the other options are wrong:
+   - **Control bus**: a set of wires that carries control signals (like read/write) between the CPU and other parts. It is not a material.
+   - **Control unit**: the part of the CPU that directs the other parts. It is something built *on* a chip, not used to make chips.
+   - **Parity unit**: logic that checks for errors using a parity bit. Not a chip material.
+
+   **Remember for the exam**
+   - Most common chip material: **silicon (Si)**; others include germanium (Ge) and gallium arsenide (GaAs).
+   - Chips are cut from a **silicon wafer**; one wafer holds many chips (dies).
+   - IC generations: SSI, MSI, LSI, **VLSI** (microprocessors), ULSI.
+   - Third-generation computers used ICs; fourth-generation computers used microprocessors (VLSI).
+
+   </details>
+
 ### Passive Components & Materials (13)
 
 1. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -3111,444 +3605,314 @@
 
    </details>
 
-### Semiconductor Devices & Diodes (13)
+## Signals & Systems (17)
 
-1. **Which semiconductor material is most commonly used in electronic devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
-   (a) Copper  
-   (b) Silicon  
-   (c) Aluminum  
-   (d) Iron
+1. **Which of the following is an appropriate explanation of feedback control?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
+   (a) It performs control in a fixed order regardless of changes in the system.  
+   (b) It performs control so that the output stays close to the target value.  
+   (c) It performs control only when the system stops.  
+   (d) It performs control without using the output information.
 
-   answer: b — Silicon  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Silicon.** Silicon is the most widely used semiconductor material in electronic devices and integrated circuits.
-
-   A **semiconductor** is a material whose conductivity is between that of a conductor and an insulator. Its conductivity can be controlled by **doping** — adding tiny amounts of impurities to make n-type or p-type material. Silicon (Si) has 4 valence electrons, which makes it ideal for this.
-
-   Why silicon is preferred:
-
-   - It is very **abundant** (from sand) and fairly cheap.
-   - It works well at higher temperatures than germanium, because of its larger band gap (about 1.1 eV vs 0.67 eV).
-   - It forms a high-quality insulating oxide, **silicon dioxide (SiO₂)**, which is key for making MOSFETs and ICs.
-   - Its leakage current is lower than germanium's.
-
-   Why the others are wrong:
-
-   - **Copper, Aluminum, Iron:** these are metals, which are **conductors**, not semiconductors. Copper and aluminium are used for wires and chip interconnects, not as the active semiconductor.
-
-   **Remember for the exam**
-
-   | Material | Type | Band gap | Note |
-   |---|---|---|---|
-   | Silicon (Si) | elemental | ~1.1 eV | most used |
-   | Germanium (Ge) | elemental | ~0.67 eV | used in early transistors |
-   | Gallium arsenide (GaAs) | compound | ~1.42 eV | second most common; LEDs, lasers, microwave ICs |
-
-   - Trivalent dopants (boron, gallium) make **p-type**; pentavalent dopants (phosphorus, arsenic) make **n-type**.
-   - Pure semiconductor = **intrinsic**; doped = **extrinsic**.
-
-   </details>
-
-2. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
-   (a) Quantum mechanical tunneling  
-   (b) Zener breakdown  
-   (c) Avalanche breakdown  
-   (d) lonization tunneling
-
-   answer: a — Quantum mechanical tunneling  
+   answer: b — It performs control so that the output stays close to the target value.  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) Quantum mechanical tunneling.** A tunnel diode works because electrons pass straight through its extremely thin junction barrier by quantum tunneling.
+   **Correct answer: (b) It performs control so that the output stays close to the target value.** Feedback control measures the actual output, compares it with the target, and corrects the difference.
 
-   A **tunnel diode** (also called the **Esaki diode**, after Leo Esaki who invented it in 1957) is a p-n junction in which both sides are **very heavily doped**. Heavy doping makes the junction (depletion region) extremely thin — around 10 nm.
+   **Why it is right**
 
-   In classical physics, an electron needs enough energy to climb over the junction's potential barrier. But in quantum mechanics, when a barrier is very thin, an electron has a real chance to pass **through** it even without enough energy. This is called **tunneling**.
+   A *control system* makes a machine or process behave the way we want. In **feedback (closed-loop) control**:
 
-   Because of tunneling, the tunnel diode has a special region in forward bias where current **falls** as voltage **rises**. This is called **negative resistance**. It lets the diode work as a very fast oscillator and amplifier at microwave frequencies.
+   - The *reference input* (set point) is the target value, e.g. 25 °C on an air conditioner.
+   - A *sensor* measures the actual output (the room temperature).
+   - The *error detector* finds error = target − output.
+   - The *controller* acts to make this error small.
 
-   Why the others are wrong:
+   Because the output is fed back and checked all the time, the system corrects itself even when something disturbs it (a door opens, the load changes).
 
-   - **(b) Zener breakdown:** the reverse-bias breakdown used in a Zener diode for voltage regulation.
-   - **(c) Avalanche breakdown:** breakdown by carriers colliding and freeing more carriers, in lightly doped diodes at high reverse voltage.
-   - **(d) "Ionization tunneling":** not a real diode principle.
+   ![Block diagram of a closed-loop control system: reference input goes to an error detector, then to the controller and the process; the output is fed back through a feedback block to the error detector](images/electrical-and-electronics-closed-loop-control-system.jpg)
+   *Figure: Closed-loop (feedback) control system. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (a) Doing steps in a fixed order whatever happens is *sequence control* (open loop), e.g. a washing-machine timer.
+   - (c) Control that works only when the system stops is not feedback control.
+   - (d) Not using output information is the definition of *open-loop* control.
 
    **Remember for the exam**
 
-   | Diode | Working principle | Main use |
+   | Point | Open loop | Closed loop (feedback) |
    |---|---|---|
-   | Tunnel diode | quantum tunneling, negative resistance | microwave oscillator, fast switch |
-   | Zener diode | Zener breakdown in reverse bias | voltage regulator |
-   | LED | electroluminescence | light source |
-   | Photodiode | light creates carriers | light sensor |
-   | Varactor | voltage-controlled capacitance | tuning circuits |
-   | Schottky diode | metal-semiconductor junction | fast switching, low drop |
+   | Uses output to correct? | No | Yes |
+   | Accuracy | Lower | Higher |
+   | Handles disturbance | Poorly | Well |
+   | Stability problem possible? | Rarely | Yes (can oscillate) |
+   | Example | Toaster, traffic-light timer | AC thermostat, cruise control |
 
-   - Esaki won the **1973 Nobel Prize** in Physics.
+   - *Negative feedback* reduces error and is used in almost all control systems; *positive feedback* adds to the input and is used in oscillators.
 
    </details>
 
-3. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) গ্রাউন্ড  
-   b) ইলেকট্রন প্রবাহের দিক  
-   c) অ্যানোড কারেন্ট প্রবাহের দিক  
-   d) বিদ্যুৎ (current) প্রবাহের দিক
+2. **Which one of the following is true for Entropy?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+   (a) $\sum_i P_i \log_2 P_i$  
+   (b) $-\sum_i \log_2 P_i$  
+   (c) $-\sum_i P_i \log_2 P_i$  
+   (d) None
 
-   answer: d — বিদ্যুৎ (current) প্রবাহের দিক  
+   answer: c — $-\sum_i P_i \log_2 P_i$  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: d) direction of current flow.** The arrow (triangle) in a diode symbol points in the direction in which conventional current flows when the diode is forward biased.
+   **Correct answer: (c) $-\sum_i P_i \log_2 P_i$.** This is Shannon's entropy: the average information carried by one symbol of a source.
 
-   A **diode** lets current flow easily in one direction only. Its symbol is a triangle (arrow) pointing at a bar:
+   **Why it is right**
 
-   - The flat side of the triangle is the **anode** (p-side).
-   - The bar is the **cathode** (n-side). On a real diode, the cathode is marked with a painted band.
+   In information theory, the *information* of a symbol with probability $P_i$ is $I_i = \log_2 \frac{1}{P_i} = -\log_2 P_i$ bits. A rare symbol carries more information than a common one.
 
-   *Conventional current* is the flow of positive charge, from + to −. When the diode is forward biased (anode more positive than cathode), conventional current flows from anode to cathode — exactly the way the arrow points.
+   *Entropy* (H) is the **average** information per symbol, so each symbol's information is weighted by how often it appears:
 
-   ![Diode circuit symbol: triangle pointing toward a bar, with anode on the triangle side and cathode on the bar side](images/electrical-and-electronics-diode-symbol.svg)
-   *Figure: Diode symbol showing anode and cathode. Source: Wikimedia Commons.*
+   $$H = \sum_i P_i \cdot (-\log_2 P_i) = -\sum_i P_i \log_2 P_i \ \text{bits/symbol}$$
 
-   Why the others are wrong:
+   The minus sign is needed because every probability is between 0 and 1, so $\log_2 P_i$ is negative. The minus sign makes H positive.
 
-   - **a) Ground:** ground has its own symbol (horizontal lines getting shorter).
-   - **b) Direction of electron flow:** electrons move **opposite** to the arrow, from cathode to anode.
-   - **c) Anode current direction:** not the standard description; the arrow shows the direction of (conventional) current through the diode as a whole.
+   Example: a fair coin, $P = 0.5$ each → $H = -(0.5\log_2 0.5 + 0.5\log_2 0.5) = 1$ bit.
+
+   **Why the other options are wrong**
+
+   - (a) Without the minus sign the result is negative, but entropy can never be negative.
+   - (b) It forgets to weight each term by $P_i$, so it is not an average.
+   - (d) Wrong, because (c) is the standard formula.
 
    **Remember for the exam**
 
-   - Arrow direction = conventional current = **anode → cathode**.
-   - Electron flow is opposite: **cathode → anode**.
-   - Forward voltage drop: about **0.7 V** for silicon, **0.3 V** for germanium.
-   - In a BJT symbol, the arrow on the emitter also shows conventional current: NPN arrow points out, PNP arrow points in.
+   - Unit: **bits** when the log base is 2 (nats for base e).
+   - Entropy is **maximum** when all M symbols are equally likely: $H_{max} = \log_2 M$.
+   - Entropy is **zero** when one symbol is certain ($P = 1$).
+   - Information rate $R = r \times H$ (r = symbols per second).
+   - Shannon channel capacity: $C = B\log_2(1 + S/N)$.
 
    </details>
 
-4. **একটি ডায়োডে ডিপলেশন লেয়ার কখন তৈরি হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ফরওয়ার্ড বায়াস করলে  
-   (খ) রিভার্স বায়াস করলে  
-   (গ) ডায়োড তৈরির সময়  
-   (ঘ) তাপমাত্রা বাড়লে  
+3. **The transfer function of an LTI system is given as \frac{1}{s+2}. What is the value of its impulse response at t=0?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) 0.0  
+   (খ) 0.689  
+   (গ) 1.0  
+   (ঘ) 1.5
+
+   answer: গ — 1.0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 1.0.** The impulse response is the inverse Laplace transform of the transfer function. For $\frac{1}{s+2}$ it is $h(t) = e^{-2t}$, and $h(0) = e^0 = 1$.
+
+   **Why it is right**
+
+   For an *LTI system* (linear, time-invariant), the **transfer function** $H(s)$ is the Laplace transform of the **impulse response** $h(t)$ — the output when the input is a very short spike (unit impulse).
+
+   So to get $h(t)$, take the inverse Laplace transform:
+
+   - Standard pair: $e^{-at}u(t) \leftrightarrow \dfrac{1}{s+a}$
+   - Here $a = 2$, so $h(t) = e^{-2t}$ for $t \ge 0$.
+   - At $t = 0$: $h(0) = e^{0} = 1$.
+
+   Check with the *initial value theorem*: $h(0^+) = \lim_{s\to\infty} s\,H(s) = \lim_{s\to\infty} \dfrac{s}{s+2} = 1$. Same answer.
+
+   **Why the other options are wrong**
+
+   - (ক) 0 — that is the final value, as $t \to \infty$, not the value at $t = 0$.
+   - (খ) 0.689 and (ঘ) 1.5 — no step of the calculation gives these values.
+
+   **Remember for the exam**
+
+   | Time function | Laplace transform |
+   |---|---|
+   | $\delta(t)$ (impulse) | 1 |
+   | $u(t)$ (unit step) | $1/s$ |
+   | $t\,u(t)$ (ramp) | $1/s^2$ |
+   | $e^{-at}u(t)$ | $1/(s+a)$ |
+   | $\sin\omega t$ | $\omega/(s^2+\omega^2)$ |
+
+   - Initial value: $f(0^+) = \lim_{s\to\infty} sF(s)$; final value: $f(\infty) = \lim_{s\to 0} sF(s)$.
+
+   </details>
+
+4. **A loss-less transmission line has L=8.5\text{ nH/m} and C=300\text{ pF/m}. What is the characteristic impedance of the line?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) 50\Omega  
+   (খ) 5.32\Omega  
+   (গ) 8.92\Omega  
+   (ঘ) 4.32\Omega
+
+   answer: খ — 5.32\Omega  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 5.32 Ω.** For a lossless line, $Z_0 = \sqrt{L/C}$, and with the given values this is about 5.32 Ω.
+
+   **Why it is right**
+
+   A *transmission line* has inductance L and capacitance C spread along its length (given per metre). Its **characteristic impedance** $Z_0$ is the ratio of voltage to current of a wave travelling on the line. In general:
+
+   $$Z_0 = \sqrt{\frac{R + j\omega L}{G + j\omega C}}$$
+
+   For a *lossless* line, R = 0 and G = 0, so it becomes simply $Z_0 = \sqrt{L/C}$.
+
+   **Calculation**
+
+   Step 1: $L = 8.5\ \text{nH/m} = 8.5\times10^{-9}$ H/m, $C = 300\ \text{pF/m} = 300\times10^{-12}$ F/m.
+
+   Step 2: $\dfrac{L}{C} = \dfrac{8.5\times10^{-9}}{300\times10^{-12}} = 28.33$
+
+   Step 3: $Z_0 = \sqrt{28.33} \approx 5.32\ \Omega$
+
+   **Why the other options are wrong**
+
+   - (ক) 50 Ω is the usual coaxial-cable value, but it does not come from these L and C.
+   - (গ) 8.92 Ω and (ঘ) 4.32 Ω come from arithmetic slips, not from $\sqrt{L/C}$.
+
+   **Remember for the exam**
+
+   - Lossless line: $Z_0 = \sqrt{L/C}$; phase velocity $v = 1/\sqrt{LC}$.
+   - Common values: coaxial cable 50 Ω or 75 Ω, twisted pair about 100 Ω, open-wire line 300–600 Ω.
+   - A line ended in $Z_L = Z_0$ is *matched*: no reflection, VSWR = 1.
+   - Reflection coefficient: $\Gamma = \dfrac{Z_L - Z_0}{Z_L + Z_0}$.
+
+   </details>
+
+5. **A voltage source supplies a signal of constant amplitude from 0 to 40kHz to a RC filter (low-pass). The load resistor experiences the maximum voltage at ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+   (ক) 10\text{kHz}  
+   (খ) 40\text{kHz}  
+   (গ) 18\text{kHz}  
+   (ঘ) DC
+
+   answer: ঘ — DC  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) DC.** A low-pass RC filter lets low frequencies through and weakens high ones, so the output (load) voltage is largest at the lowest frequency, which is DC (0 Hz).
+
+   **Why it is right**
+
+   In an RC low-pass filter the resistor R is in series and the capacitor C is across the output. A capacitor's opposition to AC, its *reactance*, is
+
+   $$X_C = \frac{1}{2\pi f C}$$
+
+   - At **DC (f = 0)**, $X_C$ is infinite, so the capacitor acts like an open circuit and almost the full input voltage appears at the output.
+   - As f rises, $X_C$ falls, the capacitor shorts more of the signal, and the output drops.
+
+   The gain is $\dfrac{V_{out}}{V_{in}} = \dfrac{1}{\sqrt{1 + (f/f_c)^2}}$, which is largest (= 1) at $f = 0$ and keeps falling. So in the 0–40 kHz sweep the maximum is at DC.
+
+   **Why the other options are wrong**
+
+   - (ক) 10 kHz, (গ) 18 kHz and (খ) 40 kHz are all above 0 Hz, so the filter weakens them more. 40 kHz gives the **minimum** output, not the maximum.
+
+   **Remember for the exam**
+
+   | Filter | Passes | Max output at |
+   |---|---|---|
+   | Low-pass | below $f_c$ | DC / low frequency |
+   | High-pass | above $f_c$ | high frequency |
+   | Band-pass | between $f_L$ and $f_H$ | centre frequency |
+   | Band-stop (notch) | all except one band | outside the stop band |
+
+   - Cut-off frequency of an RC filter: $f_c = \dfrac{1}{2\pi RC}$; at $f_c$ the output is 0.707 of the input (−3 dB).
+
+   </details>
+
+6. **অ্যাম্প্লিচিউড মডুলেশনে কি ঘটে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+   (ক) সিগন্যালের অ্যাম্প্লিচিউড পরিবর্তিত হয়  
+   (খ) সিগন্যালের ফ্রিকুয়েন্সি পরিবর্তিত হয়  
+   (গ) ক্যারিয়ার অ্যাম্প্লিচিউড পরিবর্তিত হয়  
+   (ঘ) ক্যারিয়ার ফ্রিকুয়েন্সি পরিবর্তিত হয়  
    **Ans: গ**
 
-   answer: গ — ডায়োড তৈরির সময়  
+   answer: গ — ক্যারিয়ার অ্যাম্প্লিচিউড পরিবর্তিত হয়  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (গ) ডায়োড তৈরির সময় (when the diode is made).** The depletion layer forms by itself the moment the p-region and the n-region are joined. No battery or bias is needed.
+   **Correct answer: (গ) The carrier amplitude changes.** In amplitude modulation (AM), the amplitude (height) of the high-frequency carrier wave is changed in step with the message signal, while the carrier frequency stays fixed.
 
-   **Why it forms.** A *p-type* region has many *holes* (missing electrons that act like positive carriers). An *n-type* region has many free electrons. When the two touch, electrons from the n-side *diffuse* (spread from high to low concentration) into the p-side and fill holes there. Holes diffuse the other way. Near the junction this leaves fixed positive donor ions on the n-side and fixed negative acceptor ions on the p-side. These ions cannot move, and the thin zone around the junction now has no free carriers. That zone is the *depletion layer*. The ions create an electric field (the *barrier potential*), which soon stops more diffusion, so the layer settles at a fixed width.
+   **Why it is right**
 
-   **Why the other options are wrong:**
-   - (ক) Forward bias does not create the layer; it only makes the existing layer **narrower**.
-   - (খ) Reverse bias does not create it either; it makes the existing layer **wider**.
-   - (ঘ) Temperature changes the barrier voltage a little, but it is not what creates the layer.
+   *Modulation* means putting a low-frequency message (voice, music) onto a high-frequency *carrier* wave so it can travel far through the air. In **AM**:
 
-   **Remember for the exam:**
+   - The **message signal** is the information we want to send.
+   - The **carrier signal** is a steady high-frequency sine wave.
+   - The modulator changes the **carrier's amplitude** so that its outline (*envelope*) follows the shape of the message.
 
-   | Condition | Depletion layer | Barrier | Current |
-   |---|---|---|---|
-   | No bias (just made) | forms, fixed width | about 0.7 V (Si), 0.3 V (Ge) | none |
-   | Forward bias | narrows | lowered | large |
-   | Reverse bias | widens | raised | tiny leakage |
+   The carrier frequency and phase do not change. At the receiver, the envelope is detected to recover the message.
 
-   - The depletion layer is also called the *space-charge region* or *transition region*.
-   - Its built-in field points from the n-side to the p-side.
+   ![Three waveforms: a low-frequency message signal, a high-frequency carrier signal, and the amplitude-modulated signal whose envelope follows the message](images/electrical-and-electronics-amplitude-modulation-waveforms.png)
+   *Figure: Message, carrier and amplitude-modulated signal. Source: GeeksforGeeks.*
 
-   </details>
+   **Why the other options are wrong**
 
-5. **ব্রেকডাউন ঘটলে জিনার ডায়োডের ক্ষেত্রে কোনটি প্রায় অপরিবর্তিত থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ভোল্টেজ  
-   (খ) কারেন্ট  
-   (গ) ইম্পিডেন্স  
-   (ঘ) ক্যাপাসিটেন্স  
-   **Ans: ক**
+   - (ক) The message signal itself is not changed; it is what changes the carrier.
+   - (খ) The signal's frequency is not changed by AM.
+   - (ঘ) Changing the carrier frequency is *frequency modulation* (FM).
 
-   answer: ক — ভোল্টেজ  
+   **Remember for the exam**
 
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) ভোল্টেজ (voltage).** After breakdown, the voltage across a Zener diode stays almost fixed at its Zener voltage $V_Z$, even when the current through it changes a lot.
-
-   **Why it is right.** A *Zener diode* is a heavily doped diode built to work safely in *reverse breakdown*. Breakdown means the reverse voltage is high enough that a large reverse current suddenly starts to flow. In a normal diode this can burn the device, but a Zener diode is designed for it. Once it reaches $V_Z$, a small extra rise in voltage lets a big extra current flow, so the voltage across it barely moves. This is why a Zener diode is used as a **voltage regulator** and a **voltage reference**: put it in parallel with a load, and the load voltage stays near $V_Z$.
-
-   **Why the other options are wrong:**
-   - (খ) Current changes widely in breakdown; that is exactly what keeps the voltage fixed.
-   - (গ) Impedance (the dynamic resistance) changes with current; it is not the constant quantity.
-   - (ঘ) Capacitance is not the property that stays constant in breakdown.
-
-   **Remember for the exam:**
-   - Zener diode works in **reverse bias**; an ordinary diode is used in forward bias.
-   - Below about 5 V, breakdown is mainly by the *Zener effect* (tunnelling); above about 5 to 6 V it is mainly *avalanche breakdown*.
-   - A series resistor is always used to limit Zener current.
-   - In forward bias a Zener diode acts like a normal diode (about 0.7 V drop for silicon).
-
-   </details>
-
-6. **ফুল-ওয়েভ রেক্টিফায়ারের কর্মদক্ষতা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ৪০.৬%  
-   (খ) ৮১.২%  
-   (গ) ৯১.৬%  
-   (ঘ) ১০০%  
-   **Ans: খ**
-
-   answer: খ — ৮১.২%  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) ৮১.২%.** The maximum theoretical efficiency of a full-wave rectifier is 81.2%, which is exactly twice the 40.6% of a half-wave rectifier.
-
-   **Why it is right.** A *rectifier* changes AC into DC. *Efficiency* here means how much of the AC input power becomes DC power in the load: $\eta = P_{dc}/P_{ac}$. A full-wave rectifier uses **both** halves of the AC cycle (a centre-tapped circuit uses two diodes, a bridge uses four). For a full-wave output, $V_{dc} = 2V_m/\pi$ and $V_{rms} = V_m/\sqrt{2}$, so
-
-   $\eta = \dfrac{(2V_m/\pi)^2}{(V_m/\sqrt{2})^2} = \dfrac{8}{\pi^2} \approx 0.812 = 81.2\%$
-
-   A half-wave rectifier uses only one half of each cycle, so its efficiency is half of this: 40.6%.
-
-   ![Full-wave rectifier waveforms: the sine input, then output current pulses taken alternately by diode D1 and diode D2, so the load gets a pulse on every half-cycle](images/electrical-and-electronics-full-wave-rectifier-waveforms.png)
-   *Figure: Input and output of a centre-tapped full-wave rectifier. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - (ক) 40.6% is the half-wave rectifier's efficiency.
-   - (গ) 91.6% is not a standard rectifier figure.
-   - (ঘ) 100% is impossible, because the output still contains AC ripple.
-
-   **Remember for the exam:**
-
-   | Quantity | Half-wave | Full-wave |
-   |---|---|---|
-   | Max efficiency | 40.6% | 81.2% |
-   | Ripple factor | 1.21 | 0.48 |
-   | $V_{dc}$ | $V_m/\pi$ | $2V_m/\pi$ |
-   | Output ripple frequency | $f$ (50 Hz) | $2f$ (100 Hz) |
-   | PIV per diode | $V_m$ | $2V_m$ (centre-tap), $V_m$ (bridge) |
-
-   </details>
-
-7. **নিম্নের কোনটি চার লেয়ার বিশিষ্ট ডিভাইস?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   **Ans:** সিলিকন কন্ট্রোল রেক্টিফায়ার
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: সিলিকন কন্ট্রোল রেক্টিফায়ার (Silicon Controlled Rectifier, SCR).** An SCR is built from four semiconductor layers, P-N-P-N, so it is a four-layer device.
-
-   **Why it is right.** An *SCR* is the best-known member of the *thyristor* family. Its four layers form three PN junctions, called J1, J2 and J3. It has three terminals: **anode** (outer P layer), **cathode** (outer N layer) and **gate** (the inner P layer). With the anode positive, the middle junction J2 is reverse biased, so the SCR blocks current. A small pulse of current into the gate turns it ON, and it then keeps conducting (it *latches*) even after the gate pulse is removed. It turns OFF only when the anode current falls below the *holding current*. This makes the SCR a controlled switch for large AC and DC power.
-
-   ![SCR structure: four layers P, N, P, N in a row with junctions J1, J2, J3; anode on the outer P layer, cathode on the outer N layer, gate on the inner P layer](images/electrical-and-electronics-scr-pnpn-structure.png)
-   *Figure: P-N-P-N structure of an SCR. Source: GeeksforGeeks.*
-
-   **Remember for the exam:**
-
-   | Device | Layers | Junctions | Terminals |
-   |---|---|---|---|
-   | Diode | 2 (PN) | 1 | 2 |
-   | BJT | 3 (NPN/PNP) | 2 | 3 |
-   | SCR | 4 (PNPN) | 3 | 3 (A, K, G) |
-   | DIAC | 4-layer type, bidirectional | - | 2 |
-   | TRIAC | two SCRs in anti-parallel | - | 3 (MT1, MT2, G) |
-
-   - An SCR conducts in one direction only; a TRIAC conducts in both.
-   - The Shockley diode is also a four-layer PNPN device, but it has no gate.
-
-   </details>
-
-8. **নিচের কোন ইলেকট্রনিক্স যন্ত্র AC থেকে DC তৈরি করতে পারে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. Diode  
-   B. Transistor  
-   C. JET  
-   D. FET
-
-   answer: A — Diode  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A. Diode.** A diode lets current pass in one direction only, so it can turn AC into DC. This process is called *rectification*.
-
-   **Why it is right.** *AC* (alternating current) changes direction every half-cycle. *DC* (direct current) flows in one direction only. A diode conducts when it is forward biased (anode more positive than cathode) and blocks when it is reverse biased. So when AC is applied, the diode passes one half of the wave and blocks the other. The load then sees current in one direction only, which is pulsating DC. A filter capacitor smooths it into steady DC. A circuit built for this job is called a *rectifier*.
-
-   **Why the other options are wrong:**
-   - B. A transistor is used mainly to amplify signals or to act as a switch, not to rectify AC.
-   - C. "JET" is not a standard device; it is probably a misprint for JFET, which is a transistor.
-   - D. A FET (field-effect transistor) is also an amplifier or switch, not a rectifier.
-
-   **Remember for the exam:**
-   - Half-wave rectifier: 1 diode. Centre-tapped full-wave: 2 diodes. Bridge rectifier: 4 diodes.
-   - Device that changes AC to DC: **rectifier**. Device that changes DC to AC: **inverter**.
-   - An SCR is a *controlled* rectifier: it rectifies and also lets you control the output.
-
-   </details>
-
-9. **ট্রানজিস্টরের সাথে ডায়াড বা রেজিস্টর এবং ক্যাপাসিটর দিয়ে তৈরি পূর্ণাঙ্গ সার্কিটকে কী বলে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. Motherboard  
-   B. RAM  
-   C. Processor  
-   D. IC
-
-   answer: D — IC  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D. IC (Integrated Circuit).** An IC is one small chip on which transistors, diodes, resistors and capacitors are all built and connected together to form a complete circuit.
-
-   **Why it is right.** Before ICs, every component was a separate part wired by hand. In an *integrated circuit*, all these parts are made at the same time on one thin piece of silicon, called a *chip* or *die*. This makes the circuit smaller, cheaper, faster and more reliable. Jack Kilby (Texas Instruments, 1958) and Robert Noyce (Fairchild) built the first ICs. Computers of the **third generation** were based on ICs.
-
-   **Why the other options are wrong:**
-   - A. A motherboard is the main printed circuit board that holds the CPU, RAM and other chips; it is not one complete circuit on a chip.
-   - B. RAM is a type of memory. It is made from ICs, but the term does not mean "a complete circuit built from these parts".
-   - C. A processor (CPU) is one particular IC that does computing; the general name for such a chip is IC.
-
-   **Remember for the exam:**
-
-   | Scale | Approx. transistors per chip |
+   | Type | What of the carrier changes |
    |---|---|
-   | SSI | up to about 100 |
-   | MSI | 100 to 1,000 |
-   | LSI | 1,000 to 100,000 |
-   | VLSI | more than 100,000 (microprocessors) |
+   | AM | amplitude |
+   | FM | frequency |
+   | PM | phase |
+   | ASK / FSK / PSK | digital versions of AM / FM / PM |
 
-   - Main material of ICs: silicon.
-   - Generations: vacuum tube (1st), transistor (2nd), IC (3rd), microprocessor/VLSI (4th).
+   - Modulation index $m = A_m / A_c$; $m > 1$ causes over-modulation (distortion).
+   - AM bandwidth $= 2f_m$; AM radio (medium wave) is about 530–1700 kHz.
+   - AM is more affected by noise than FM.
 
    </details>
 
-10. **সিলিকনের সাথে কোন পদার্থ যোগ করলে তা p-টাইপে পরিণত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. ফসফরাস  
-   B. বোরন  
-   C. হাইড্রোজেন  
-   D. কার্বন
+7. **Which of the following statement holds true for the divergence of electric and magnetic flux densities?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+   (ক) Both are zero  
+   (খ) These are zero for static flux densities but non-zero for time-varying flux densities  
+   (গ) It is zero for electric flux densities  
+   (ঘ) It is zero for magnetic flux densities.
 
-   answer: B — বোরন  
+   answer: ঘ — It is zero for magnetic flux densities.  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: B. বোরন (Boron).** Boron has three valence electrons, so adding it to silicon creates holes and turns the silicon into p-type material.
+   **Correct answer: (ঘ) It is zero for magnetic flux densities.** Maxwell's equations say $\nabla\cdot\mathbf{B} = 0$ always, while $\nabla\cdot\mathbf{D} = \rho_v$, which is not zero where there is charge.
 
-   **Why it is right.** Pure silicon has four valence electrons, and each one forms a bond with a neighbouring atom. *Doping* means adding a tiny amount of another element to change how well silicon conducts. A **trivalent** atom (three valence electrons) such as boron can make only three bonds. The missing fourth bond is a *hole*, a gap that can accept an electron and behaves like a positive charge carrier. Because boron accepts electrons, it is called an *acceptor* impurity. With holes as the majority carriers, the material is **p-type** (p for positive).
+   **Why it is right**
 
-   **Why the other options are wrong:**
-   - A. Phosphorus has five valence electrons. It gives an extra free electron, so it makes **n-type** silicon.
-   - C. Hydrogen is not used as a dopant to make p-type silicon.
-   - D. Carbon has four valence electrons, like silicon, so it adds neither a hole nor a free electron.
+   *Divergence* ($\nabla\cdot$) measures how much a field "flows out" of a tiny point, like water coming out of a source.
 
-   **Remember for the exam:**
+   - **Electric flux density D**: Gauss's law gives $\nabla\cdot\mathbf{D} = \rho_v$ (volume charge density). Electric field lines start on positive charges and end on negative charges, so where charge exists the divergence is non-zero.
+   - **Magnetic flux density B**: Gauss's law for magnetism gives $\nabla\cdot\mathbf{B} = 0$. No *magnetic monopole* (a lone north or south pole) has ever been found. Magnetic field lines always form closed loops, so the net flux out of any closed surface is zero.
 
-   | Type | Impurity valence | Examples | Majority carrier | Impurity name |
-   |---|---|---|---|---|
-   | p-type | 3 (trivalent) | Boron, Aluminium, Gallium, Indium | holes | acceptor |
-   | n-type | 5 (pentavalent) | Phosphorus, Arsenic, Antimony | electrons | donor |
+   This holds for both static and time-varying fields.
 
-   - A doped semiconductor is called *extrinsic*; pure silicon is *intrinsic*.
-   - Even after doping, a p-type or n-type crystal is electrically neutral overall.
+   **Why the other options are wrong**
 
-   </details>
+   - (ক) D's divergence is not zero when charge is present.
+   - (খ) $\nabla\cdot\mathbf{B} = 0$ is true for time-varying fields too; time variation appears in the curl equations, not the divergence ones.
+   - (গ) It is the magnetic one that is always zero, not the electric one.
 
-11. **Which type of capacitance form in forward bias.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
-   a) Transition  
-   b) Junction  
-   c) Diffusion Capacitance  
-   d) a & b
+   **Remember for the exam**
 
-   answer: c — Diffusion Capacitance  
+   | Maxwell's equation (point form) | Name |
+   |---|---|
+   | $\nabla\cdot\mathbf{D} = \rho_v$ | Gauss's law (electric) |
+   | $\nabla\cdot\mathbf{B} = 0$ | Gauss's law for magnetism |
+   | $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ | Faraday's law |
+   | $\nabla\times\mathbf{H} = \mathbf{J} + \partial\mathbf{D}/\partial t$ | Ampère–Maxwell law |
 
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Diffusion Capacitance.** Under forward bias, the capacitance of a PN junction is mainly *diffusion capacitance*, also called *storage capacitance*.
-
-   **Why it is right.** A *capacitance* appears whenever stored charge changes with voltage. In **forward bias**, a large number of carriers cross the junction: electrons enter the p-side and holes enter the n-side, where they are *minority carriers*. These injected carriers pile up near the junction before they recombine. When the forward voltage rises, more charge is stored; when it falls, less is stored. This change of stored charge with voltage acts like a capacitor and is called diffusion capacitance. It grows with forward current and is usually much larger than the transition capacitance in forward bias.
-
-   **Why the other options are wrong:**
-   - (a) Transition capacitance (also called depletion or space-charge capacitance) comes from the depletion layer. It is the main capacitance in **reverse bias**, not forward bias.
-   - (b) "Junction capacitance" is a general name usually used for the same depletion-layer capacitance, so it is not the forward-bias answer either.
-   - (d) Since (a) and (b) are wrong, "a & b" is wrong.
-
-   **Remember for the exam:**
-
-   | Bias | Main capacitance | Cause | Changes with |
-   |---|---|---|---|
-   | Forward | Diffusion (storage) $C_D$ | stored minority carriers | proportional to forward current |
-   | Reverse | Transition (depletion) $C_T$ | depletion layer acts like a dielectric between two plates | falls as reverse voltage rises (layer widens) |
-
-   - A *varactor* (varicap) diode uses the transition capacitance in reverse bias as a voltage-controlled capacitor.
+   - A field with zero divergence is called *solenoidal*; a field with zero curl is called *irrotational*.
 
    </details>
 
-12. **When there is no forbidden region between the conductance band and valence band, the substance is called.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
-   A. semiconductor  
-   B. super conductor  
-   C. conductor  
-   D. insulator
-
-   answer: C — conductor  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C. conductor.** When there is no forbidden gap between the valence band and the conduction band (the two bands touch or overlap), the material is a conductor.
-
-   **Why it is right.** In a solid, electrons can only have energies inside certain ranges called *bands*. The *valence band* holds the bound outer electrons. The *conduction band* is the higher band where electrons can move freely and carry current. The gap between them, where no electron can stay, is the *forbidden energy gap* or *band gap* ($E_g$). In metals such as copper, the two bands **overlap**, so $E_g = 0$. Electrons need no extra energy to start moving, and the material conducts very well even at room temperature.
-
-   ![Band diagram of a metal, a semiconductor and an insulator: in the metal the valence and conduction bands overlap, the semiconductor has a small band gap, and the insulator has a large band gap](images/electrical-and-electronics-band-diagram-metal-semiconductor-insulator.png)
-   *Figure: Band structures of metal, semiconductor and insulator. Source: Wikimedia Commons.*
-
-   **Why the other options are wrong:**
-   - A. A semiconductor has a **small** gap (about 1.1 eV for silicon, 0.7 eV for germanium).
-   - B. A superconductor is defined by zero resistance below a critical temperature, not by the absence of a band gap.
-   - D. An insulator has a **large** gap (more than about 5 eV; diamond about 5.5 eV).
-
-   **Remember for the exam:**
-
-   | Material | Band gap $E_g$ | Example |
-   |---|---|---|
-   | Conductor | 0 (bands overlap) | copper, aluminium |
-   | Semiconductor | about 1 eV | Si 1.1 eV, Ge 0.7 eV |
-   | Insulator | more than about 5 eV | diamond, glass |
-
-   </details>
-
-13. **At absolute zero temperature, a semiconductor behaves as a/an-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
-   (a) Good conductor  
-   (b) Superconductor  
-   (c) Insulator  
-   (d) Variable resistor
-
-   answer: c — Insulator  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Insulator.** At absolute zero (0 K), a pure semiconductor has no free electrons or holes, so it behaves like an insulator.
-
-   **Why it is right.** A semiconductor has a small *forbidden energy gap* (band gap) between its *valence band* (bound electrons) and its *conduction band* (free electrons). For silicon this gap is about 1.1 eV. At room temperature, heat gives some electrons enough energy to jump across the gap. Each jump creates a free electron and a *hole*, and these carriers let current flow. At **0 K** there is no thermal energy at all. No electron can cross the gap, the conduction band is empty and the valence band is completely full. With no charge carriers, no current can flow, so the material acts as a perfect insulator.
-
-   **Why the other options are wrong:**
-   - (a) It would need free carriers to be a good conductor, but at 0 K it has none.
-   - (b) A superconductor has zero resistance; a semiconductor at 0 K has very high (ideally infinite) resistance.
-   - (d) "Variable resistor" does not describe any special behaviour at 0 K.
-
-   **Remember for the exam:**
-   - Semiconductors have a **negative temperature coefficient of resistance**: resistance falls as temperature rises.
-   - Metals have a **positive** temperature coefficient: resistance rises with temperature.
-   - At 0 K: semiconductor = insulator. At room temperature: semiconductor conducts a little.
-   - Silicon band gap is about 1.1 eV; germanium about 0.7 eV.
-
-   </details>
-
-### Signals & Waveforms (Misplaced) (3)
-
-1. **একটি সূষম সাইন তরঙ্গের পিক-টু-পিক ভোল্টেজ ২০ ভোল্ট হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+8. **একটি সূষম সাইন তরঙ্গের পিক-টু-পিক ভোল্টেজ ২০ ভোল্ট হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) তরঙ্গটির গড়মান ১০ ভোল্ট  
    (খ) তরঙ্গটির গড়মান ৭.০৭ ভোল্ট  
    (গ) তরঙ্গটির আর.এম.এস মান ৬.৩৭ ভোল্ট  
@@ -3587,7 +3951,7 @@
 
    </details>
 
-2. **একটি তরঙ্গের পিরিয়ড ১০ মিলি সেকেন্ড হলে এটির ফ্রিকুয়েন্সি কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+9. **একটি তরঙ্গের পিরিয়ড ১০ মিলি সেকেন্ড হলে এটির ফ্রিকুয়েন্সি কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ১০ হার্টজ  
    (খ) ২০ হার্টজ  
    (গ) ৫০ হার্টজ  
@@ -3626,74 +3990,360 @@
 
    </details>
 
-3. **Minimum SNR PC a pulg?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
-   a) Higher Channel Bandwidth  
-   b) Lower Signal Power  
-   c) Higher Signal Power  
-   d) None
+10. **ঢাকা বেতার কেন্দ্র মিডিয়াম ওয়েভে 630Hz এ অনুষ্ঠান সম্প্রচার করে। রেডিও তরঙ্গে বেগ 3 \times 10^8\text{ ms}^{-1} হলে তরঙ্গ। দৈর্ঘ্য কত হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. 476190m  
+   B. 476.19m  
+   C. 476190cm  
+   D. 476.19cm
 
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: cannot be decided — the question text is garbled.** "Minimum SNR PC a pulg?" is not a readable question, so no option can be marked with certainty.
-
-   **What the question is most likely about.** The options talk about channel bandwidth and signal power, which points to the *Shannon–Hartley theorem*. *SNR* (signal-to-noise ratio) is the signal power divided by the noise power. The theorem gives the highest error-free data rate, called the *channel capacity*:
-
-   $C = B \log_2(1 + \text{SNR})$
-
-   where $C$ is in bits per second and $B$ is the bandwidth in hertz. For a fixed data rate $C$, bandwidth and SNR can be traded: a **wider bandwidth lets the system work with a lower (minimum) SNR**, and a narrow bandwidth needs a higher SNR. So if the intended question was "what allows the minimum SNR to be lower for the same capacity?", option (a) Higher Channel Bandwidth would fit. If it asked "what raises SNR?", option (c) Higher Signal Power would fit. Because the wording is lost, both readings are possible.
-
-   **Remember for the exam:**
-   - SNR in decibels: $\text{SNR}_{dB} = 10 \log_{10}(P_{signal}/P_{noise})$; 30 dB = a power ratio of 1000.
-   - Shannon capacity: $C = B \log_2(1 + S/N)$ (noisy channel).
-   - Nyquist rate: $C = 2B \log_2 M$ (noiseless channel, $M$ signal levels).
-   - Raising signal power raises SNR; raising noise or bandwidth (for fixed noise density) lowers it.
-   - In PCM, each extra bit per sample improves the quantisation SNR by about 6 dB.
-
-   </details>
-
-### Off-topic / Misplaced (1)
-
-1. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
-   (a) 13.5 nsec  
-   (b) 42 nsec  
-   (c) 7.56 nsec  
-   (d) 76 nsec
-
-   answer: b — 42 nsec  
+   answer: A — 476190m  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) 42 nsec.** Average access time $= h \times t_c + (1-h) \times t_m = 0.98 \times 12 + 0.02 \times 1500 = 41.76 \approx 42$ ns.
+   **Correct answer: A) 476190 m (for 630 Hz exactly as printed).** Wavelength = wave speed ÷ frequency, so $\lambda = \dfrac{3\times10^8}{630} \approx 476190$ m.
 
-   **Why it is right.** In a two-level memory, the CPU first looks in the fast memory (cache). The *hit ratio* $h$ is the fraction of accesses found there. A *miss* (fraction $1-h$) has to be served from the slow main memory. The average access time is the weighted average of the two times.
+   **Why it is right**
 
-   - Step 1: Use the same unit. 1.5 µs = 1500 ns.
-   - Step 2: Hit part: $0.98 \times 12 = 11.76$ ns.
-   - Step 3: Miss part: $0.02 \times 1500 = 30$ ns.
-   - Step 4: Average $= 11.76 + 30 = 41.76$ ns, which rounds to **42 ns**.
+   The *wavelength* (λ) is the distance a wave covers in one full cycle. The *frequency* (f) is how many cycles pass in one second. Their product is the wave speed:
 
-   If instead a miss is taken to cost cache time plus main-memory time (a *hierarchical* access), the miss part is $0.02 \times 1512 = 30.24$ ns and the total is $11.76 + 30.24 = 42.0$ ns. Both methods give 42 ns here.
+   $$v = f\lambda \quad\Rightarrow\quad \lambda = \frac{v}{f}$$
 
-   **Why the other options are wrong:**
-   - (a) 13.5 ns ignores most of the main-memory penalty.
-   - (c) 7.56 ns is smaller than the cache time itself, which is impossible.
-   - (d) 76 ns does not come from either formula.
+   Radio waves travel at the speed of light, $c = 3\times10^8$ m/s.
 
-   **Remember for the exam:**
-   - Simultaneous access: $T_{avg} = h\,t_c + (1-h)\,t_m$.
-   - Hierarchical access: $T_{avg} = h\,t_c + (1-h)(t_c + t_m) = t_c + (1-h)\,t_m$.
-   - Hit ratio = hits ÷ total accesses; miss ratio = 1 − hit ratio.
-   - A small rise in hit ratio cuts average time a lot, because the main-memory time is so large.
+   Step 1: $f = 630$ Hz (as printed).
+
+   Step 2: $\lambda = \dfrac{3\times10^8}{630} = 476190.48$ m ≈ **476190 m** → option A.
+
+   **A warning about the unit:** real medium-wave radio uses frequencies in **kHz**, and Dhaka Betar's medium-wave channel was 630 **kHz**. With $f = 630\times10^3$ Hz, $\lambda = 476.19$ m, which is option B. Option B is in the list exactly for that reading. If the exam paper says kHz, choose B; with Hz as printed here, choose A.
+
+   **Why the other options are wrong (for 630 Hz)**
+
+   - B) 476.19 m — this is the answer for 630 kHz, 1000 times too small for 630 Hz.
+   - C) 476190 cm — right number, wrong unit (that is only 4761.9 m).
+   - D) 476.19 cm — wrong number and wrong unit.
+
+   **Remember for the exam**
+
+   | Band | Frequency | Wavelength |
+   |---|---|---|
+   | Medium wave (AM radio) | 300 kHz – 3 MHz | 1000 m – 100 m |
+   | Short wave | 3 – 30 MHz | 100 m – 10 m |
+   | VHF (FM radio) | 30 – 300 MHz | 10 m – 1 m |
+
+   - $\lambda = c/f$, with $c = 3\times10^8$ m/s. Higher frequency means shorter wavelength.
 
    </details>
 
-## Power Systems & Generation (19)
+11. **What is the output power in watts of the following three-stage system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*  
+   a) 0.431\text{ Watt}  
+   b) 0.5\text{ Watt}  
+   c) 18\text{ Watt}  
+   d) 0.0631\text{ Watt}
 
-### Power Systems & Generation (16)
+   answer: d — 0.0631\text{ Watt}  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0.0631 Watt** — assuming the standard figure for this question. The figure is missing from this entry. The same question, with the same four options, appears elsewhere in this bank with this figure:
+
+   ```text
+   Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
+   ```
+
+   **Why it is right**
+
+   A *decibel (dB)* expresses a power ratio on a log scale: gain in dB = $10\log_{10}(P_{out}/P_{in})$. *dBm* is power measured against 1 mW: $P(\text{dBm}) = 10\log_{10}\dfrac{P}{1\ \text{mW}}$.
+
+   The big advantage of dB is that for stages in a chain (a *cascade*), you simply **add** the gains (a loss is a negative gain):
+
+   Step 1: Total gain = 40 − 35 + 25 = 30 dB.
+
+   Step 2: Output level = −12 dBm + 30 dB = **18 dBm**.
+
+   Step 3: Convert to watts: $P = 1\ \text{mW} \times 10^{18/10} = 63.1$ mW = **0.0631 W**.
+
+   **Why the other options are wrong**
+
+   - (c) 18 W — 18 is the output in **dBm**, not in watts; a dB number cannot be read as watts.
+   - (a) 0.431 W and (b) 0.5 W — they do not come from 18 dBm.
+
+   **Remember for the exam**
+
+   | dBm | Power |
+   |---|---|
+   | 0 dBm | 1 mW |
+   | 10 dBm | 10 mW |
+   | 20 dBm | 100 mW |
+   | 30 dBm | 1 W |
+   | −30 dBm | 1 μW |
+
+   - +3 dB ≈ double the power, −3 dB ≈ half the power.
+   - In a cascade: total gain (dB) = sum of stage gains (dB); in plain ratios you multiply.
+
+   </details>
+
+12. **A sine wave is offset 1/6 cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+   (a) 60° and 1.046 rad  
+   (b) 30° and 0.5236 rad  
+   (c) 90° and 2.046 rad  
+   (d) 360° and 6.2832 rad
+
+   answer: a — 60° and 1.046 rad  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 60° and 1.046 rad.** One full cycle is 360° (or $2\pi$ radians), so 1/6 of a cycle is 60°, which equals $\pi/3 \approx 1.047$ rad.
+
+   **Why it is right**
+
+   The *phase* of a sine wave tells you how far the wave is shifted from a reference point (here, time 0). The shift is measured as a fraction of one full cycle:
+
+   Step 1: In degrees: $\dfrac{1}{6}\times 360^\circ = 60^\circ$
+
+   Step 2: In radians: $60^\circ \times \dfrac{\pi}{180^\circ} = \dfrac{\pi}{3} \approx 1.047$ rad
+
+   Option (a) prints 1.046 rad, which is a tiny rounding slip of 1.047, so (a) is still the intended answer.
+
+   **Why the other options are wrong**
+
+   - (b) 30° and 0.5236 rad is **1/12** of a cycle.
+   - (c) 90° is 1/4 cycle, and 90° is 1.571 rad, not 2.046 rad.
+   - (d) 360° and 6.2832 rad is a **full** cycle.
+
+   **Remember for the exam**
+
+   | Fraction of a cycle | Degrees | Radians |
+   |---|---|---|
+   | 1/12 | 30° | $\pi/6$ = 0.5236 |
+   | 1/6 | 60° | $\pi/3$ = 1.047 |
+   | 1/4 | 90° | $\pi/2$ = 1.571 |
+   | 1/2 | 180° | $\pi$ = 3.1416 |
+   | 1 | 360° | $2\pi$ = 6.2832 |
+
+   - Degrees → radians: multiply by $\pi/180$; 1 rad ≈ 57.3°.
+   - Phase shift from a time shift: $\phi = 360^\circ \times \dfrac{\Delta t}{T}$.
+
+   </details>
+
+13. **What is the output power in watts of the following three-stage system?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*
+   ```text
+   Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
+   ```
+
+   (a) 0.431 Watt  
+   (b) 0.5 Watt  
+   (c) 18 Watt  
+   (d) 0.0631 Watt
+
+   answer: d — 0.0631 Watt  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0.0631 Watt.** In a cascade of stages, decibel gains and losses simply add: −12 + 40 − 35 + 25 = 18 dBm, and 18 dBm = 63.1 mW = 0.0631 W.
+
+   **Why it is right**
+
+   A *decibel (dB)* is a log-scale way to write a power ratio: gain (dB) $= 10\log_{10}(P_{out}/P_{in})$. *dBm* means power measured against 1 milliwatt: $P(\text{dBm}) = 10\log_{10}\dfrac{P}{1\ \text{mW}}$.
+
+   Because logs turn multiplication into addition, for stages in series (a *cascade*) you just add the dB values. A loss is a negative gain.
+
+   Step 1: Total gain = 40 + (−35) + 25 = 30 dB.
+
+   Step 2: $P_{out}$ = −12 dBm + 30 dB = **18 dBm**.
+
+   Step 3: Convert dBm to watts: $P = 1\ \text{mW}\times10^{18/10} = 1\ \text{mW}\times 63.1 = 63.1$ mW = **0.0631 W**.
+
+   **Why the other options are wrong**
+
+   - (c) 18 W — 18 is the answer in **dBm**; reading it as watts is a common trap.
+   - (a) 0.431 W and (b) 0.5 W — neither equals 18 dBm.
+
+   **Remember for the exam**
+
+   | dBm | Power |
+   |---|---|
+   | 0 dBm | 1 mW |
+   | 10 dBm | 10 mW |
+   | 20 dBm | 100 mW |
+   | 30 dBm | 1 W |
+   | −30 dBm | 1 μW |
+
+   - +3 dB ≈ double the power; −3 dB ≈ half the power; +10 dB = 10 times.
+   - dBW = dBm − 30 (so 18 dBm = −12 dBW).
+   - For voltage ratios use $20\log_{10}(V_2/V_1)$.
+
+   </details>
+
+14. **সিগন্যালের পারস্পরিক রূপান্তর করে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+   A) মডেম  
+   B) হাব  
+   C) রাউটার  
+   D) গেটওয়ে
+
+   answer: A — মডেম  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Modem.** A modem converts the computer's digital signal into an analog signal for the telephone/cable line, and converts the analog signal back into digital at the other end.
+
+   **Why it is right**
+
+   *Modem* is short for **MO**dulator–**DEM**odulator.
+
+   - **Modulation** (sending side): digital bits (0 and 1) are turned into an analog wave that can travel over a phone line or cable.
+   - **Demodulation** (receiving side): the analog wave is turned back into digital bits for the computer.
+
+   Because it converts signals in both directions (digital ↔ analog), it is the device that does "mutual conversion of signals".
+
+   **Why the other options are wrong**
+
+   - B) Hub — a simple device that repeats incoming data to all ports in a LAN; it does no signal conversion.
+   - C) Router — forwards data packets between different networks using IP addresses.
+   - D) Gateway — connects networks that use different **protocols** (it translates protocols, not analog/digital signals).
+
+   **Remember for the exam**
+
+   | Device | Main job | OSI layer |
+   |---|---|---|
+   | Modem | digital ↔ analog conversion | Physical |
+   | Hub / Repeater | repeats signals | Physical |
+   | Switch / Bridge | forwards by MAC address | Data link |
+   | Router | forwards by IP address | Network |
+   | Gateway | protocol conversion | All layers (up to Application) |
+
+   - Modem speed is measured in **bps** (bits per second); *baud* is symbols per second.
+
+   </details>
+
+15. **একটি ওয়েভ এক সাইকেল এ যে দূরত্ব অতিক্রম করে তাকে বলে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+   A) Frequency  
+   B) Cycle  
+   C) Wave length  
+   D) None
+
+   answer: C — Wave length  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Wave length.** Wavelength (λ) is the distance a wave travels during one complete cycle, for example from one crest to the next crest.
+
+   **Why it is right**
+
+   A wave repeats itself. One full repetition is called a *cycle*. The length of space covered by one cycle is the **wavelength**, written λ (lambda) and measured in metres.
+
+   It is linked to speed and frequency by:
+
+   $$v = f\lambda$$
+
+   **Why the other options are wrong**
+
+   - A) Frequency — the **number** of cycles per second (unit hertz, Hz), not a distance.
+   - B) Cycle — one complete repetition of the wave itself, not the distance covered.
+   - D) None — wrong, because C is correct.
+
+   **Remember for the exam**
+
+   | Term | Meaning | Unit |
+   |---|---|---|
+   | Wavelength (λ) | distance of one cycle | metre |
+   | Frequency (f) | cycles per second | Hz |
+   | Time period (T) | time of one cycle, $T = 1/f$ | second |
+   | Amplitude | maximum height from the centre line | depends on wave |
+   | Speed (v) | $v = f\lambda$ | m/s |
+
+   </details>
+
+16. **The unit-impulse response of a system is given by c(t) = 0.5e^{-0.5t}. Its transformer function is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) 1/(s+2)  
+   (b) 1/(1+2s)  
+   (c) 2/(1+2s)  
+   (d) 2/(s+2)
+
+   answer: b — 1/(1+2s)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1/(1+2s).** The transfer function is the Laplace transform of the impulse response: $\mathcal{L}\{0.5e^{-0.5t}\} = \dfrac{0.5}{s+0.5} = \dfrac{1}{2s+1}$.
+
+   **Why it is right**
+
+   For an LTI system, the *transfer function* $G(s)$ equals the Laplace transform of the *unit-impulse response* $c(t)$ (the output when the input is a unit impulse, whose transform is 1).
+
+   Step 1: Use the pair $e^{-at} \leftrightarrow \dfrac{1}{s+a}$ with $a = 0.5$:
+
+   $$\mathcal{L}\{0.5e^{-0.5t}\} = \frac{0.5}{s + 0.5}$$
+
+   Step 2: Multiply top and bottom by 2:
+
+   $$G(s) = \frac{1}{2s + 1} = \frac{1}{1 + 2s}$$
+
+   This is a first-order system with time constant $\tau = 2$ s.
+
+   (The question says "transformer function"; it means *transfer function*.)
+
+   **Why the other options are wrong**
+
+   - (a) $1/(s+2)$ gives $e^{-2t}$ — wrong exponent.
+   - (c) $2/(1+2s)$ gives $e^{-0.5t}$ — twice the given response.
+   - (d) $2/(s+2)$ gives $2e^{-2t}$ — wrong exponent and gain.
+
+   **Remember for the exam**
+
+   - Transfer function = $\dfrac{C(s)}{R(s)}$ with all initial conditions zero.
+   - Impulse response = inverse Laplace of the transfer function.
+   - Step response = inverse Laplace of $G(s)/s$.
+   - First-order form $\dfrac{K}{1 + \tau s}$: K = DC gain, τ = time constant.
+
+   </details>
+
+17. **A filter having a single continuous transmission band with neither the upper nor the lower cutoff frequencies is zero or infinite is called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) Band pass filter  
+   (b) Low pass filter  
+   (c) High pass filter  
+   (d) Band stop filter
+
+   answer: a — Band pass filter  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Band pass filter.** A band-pass filter has one continuous pass band whose lower cut-off frequency is not zero and whose upper cut-off frequency is not infinite.
+
+   **Why it is right**
+
+   A *filter* passes some frequencies (the *pass band*) and blocks others (the *stop band*). The edges of the pass band are the *cut-off frequencies*.
+
+   - In a **band-pass filter**, signals pass only between a lower cut-off $f_L$ and an upper cut-off $f_H$, and both are finite, non-zero values. Example: a radio tuner that passes only one station's band.
+
+   So "a single continuous transmission band where neither cut-off is zero or infinite" is exactly a band-pass filter.
+
+   **Why the other options are wrong**
+
+   - (b) Low-pass — its pass band starts at **zero** (DC) and goes up to $f_c$.
+   - (c) High-pass — its pass band goes from $f_c$ up to **infinity**.
+   - (d) Band-stop — it blocks one band and passes two bands (below and above), so the pass region is not one continuous band.
+
+   **Remember for the exam**
+
+   | Filter | Pass band | Lower cut-off | Upper cut-off |
+   |---|---|---|---|
+   | Low-pass | 0 to $f_c$ | 0 | $f_c$ |
+   | High-pass | $f_c$ to ∞ | $f_c$ | ∞ |
+   | Band-pass | $f_L$ to $f_H$ | finite, non-zero | finite |
+   | Band-stop (notch) | all except $f_L$–$f_H$ | — | — |
+
+   - Bandwidth of a band-pass filter: $BW = f_H - f_L$; centre frequency $f_0 = \sqrt{f_L f_H}$.
+
+   </details>
+
+## Power Systems & Generation (16)
 
 1. **The power factor of a purely resistive load is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
    (a) 1  
@@ -4163,793 +4813,6 @@
    - Brushes are usually carbon or graphite.
    - AC generators (alternators) use **slip rings** instead of a commutator.
    - Interpoles improve commutation and reduce sparking.
-
-   </details>
-
-### Off-topic / Misplaced (Mechanical Engineering) (3)
-
-1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) IIND/60  
-   b) IIND/180  
-   c) 2IIND/60  
-   d) 2IIND/180
-
-   answer: a — IIND/60  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) πDN/60.** In one turn a pulley of diameter D pulls in a length of rope equal to its circumference, πD. At N rpm it makes N/60 turns every second.
-
-   **Why it is right**
-
-   The rope (or belt) is wound on the rim of the pulley, so it moves exactly as fast as a point on the rim. A point on the rim travels one *circumference* per revolution:
-
-   - Distance in one revolution = $\pi D$
-   - rpm means *revolutions per minute*, so revolutions per second = $N/60$
-   - Linear speed = distance per revolution × revolutions per second
-
-   $$v = \pi D \times \frac{N}{60} = \frac{\pi D N}{60}\ \text{(per second)}$$
-
-   Note: the options print π as "II", so "IIND/60" means πDN/60.
-
-   **Why the other options are wrong**
-
-   - (b) πDN/180 — dividing by 180 has no meaning; a minute has 60 seconds.
-   - (c) 2πDN/60 — $2\pi$ goes with the **radius** ($2\pi r$), not the diameter. Since $D = 2r$, $\pi D$ already equals $2\pi r$.
-   - (d) 2πDN/180 — wrong for both reasons above.
-
-   **Remember for the exam**
-
-   | Quantity | Formula |
-   |---|---|
-   | Circumference | $\pi D = 2\pi r$ |
-   | Angular speed | $\omega = \dfrac{2\pi N}{60}$ rad/s |
-   | Linear (peripheral) speed | $v = \omega r = \dfrac{\pi D N}{60}$ |
-   | Belt speed ratio | $N_1 D_1 = N_2 D_2$ (no slip) |
-
-   </details>
-
-2. **কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
-   a) মডুলাস অব ইলাস্টিসিটি  
-   b) মডুলাস অব টাফনেস  
-   c) মডুলাস অব রিজিডিটি  
-   d) উপরের কোনটিই নয়
-
-   answer: b — মডুলাস অব টাফনেস  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Modulus of toughness.** The whole area under the stress–strain curve, from zero load up to the breaking point, is the energy a unit volume of material absorbs before it breaks. This is called the modulus of toughness.
-
-   **Why it is right**
-
-   When you pull a bar, *stress* is the force per unit area and *strain* is the stretch per unit length. Stress × strain has the unit of energy per unit volume (J/m³). So the area under the stress–strain curve tells you how much energy the material stores or absorbs.
-
-   - Area up to the **elastic limit** → energy that comes back when the load is removed → *modulus of resilience*.
-   - Area up to **fracture (breaking load)** → total energy absorbed before breaking → *modulus of toughness*.
-
-   A tough material (for example mild steel) has a large area because it is both strong and able to stretch a lot.
-
-   **Why the other options are wrong**
-
-   - (a) Modulus of elasticity (Young's modulus) is the **slope** of the straight part of the curve, $E = \sigma/\varepsilon$, not an area.
-   - (c) Modulus of rigidity (shear modulus, G) is shear stress ÷ shear strain; it is not about a tension test area.
-   - (d) Wrong, because (b) is correct.
-
-   **Remember for the exam**
-
-   | Term | What it is on the curve |
-   |---|---|
-   | Young's modulus (E) | slope of the linear part |
-   | Modulus of resilience | area up to elastic limit, $\sigma^2/2E$ |
-   | Modulus of toughness | total area up to fracture |
-   | Ductility | large strain before fracture |
-   | Brittle material | small area, breaks with little stretch |
-
-   </details>
-
-3. **একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
-   a) \frac{1}{2}  
-   b) 1  
-   c) 2  
-   d) 3
-
-   answer: a — \frac{1}{2}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 1/2.** In a thin cylinder the longitudinal stress is $pd/4t$ and the circumferential (hoop) stress is $pd/2t$, so longitudinal : hoop = 1 : 2.
-
-   **Why it is right**
-
-   A *thin cylinder* is a pressure vessel whose wall thickness t is small compared with its diameter d (usually $t < d/20$). Internal pressure p tries to burst it in two ways:
-
-   - **Circumferential (hoop) stress** — tries to split the cylinder along its length:
-     $\sigma_h = \dfrac{pd}{2t}$
-   - **Longitudinal stress** — tries to pull the two end caps apart:
-     $\sigma_l = \dfrac{pd}{4t}$
-
-   $$\frac{\sigma_l}{\sigma_h} = \frac{pd/4t}{pd/2t} = \frac{1}{2}$$
-
-   So the hoop stress is twice the longitudinal stress. This is why a thin pipe or boiler usually bursts along its length (a longitudinal crack).
-
-   **Why the other options are wrong**
-
-   - (b) 1 — that is true for a thin **sphere**, where stress is the same in every direction.
-   - (c) 2 — that is hoop : longitudinal, the reverse ratio.
-   - (d) 3 — no thin-shell formula gives this.
-
-   **Remember for the exam**
-
-   | Vessel | Stress | Formula |
-   |---|---|---|
-   | Thin cylinder | hoop | $pd/2t$ |
-   | Thin cylinder | longitudinal | $pd/4t$ |
-   | Thin sphere | in any direction | $pd/4t$ |
-   | Thin cylinder | longitudinal joint is designed for | hoop stress (the larger one) |
-
-   </details>
-
-## Signals & Systems (15)
-
-1. **Which of the following is an appropriate explanation of feedback control?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
-   (a) It performs control in a fixed order regardless of changes in the system.  
-   (b) It performs control so that the output stays close to the target value.  
-   (c) It performs control only when the system stops.  
-   (d) It performs control without using the output information.
-
-   answer: b — It performs control so that the output stays close to the target value.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) It performs control so that the output stays close to the target value.** Feedback control measures the actual output, compares it with the target, and corrects the difference.
-
-   **Why it is right**
-
-   A *control system* makes a machine or process behave the way we want. In **feedback (closed-loop) control**:
-
-   - The *reference input* (set point) is the target value, e.g. 25 °C on an air conditioner.
-   - A *sensor* measures the actual output (the room temperature).
-   - The *error detector* finds error = target − output.
-   - The *controller* acts to make this error small.
-
-   Because the output is fed back and checked all the time, the system corrects itself even when something disturbs it (a door opens, the load changes).
-
-   ![Block diagram of a closed-loop control system: reference input goes to an error detector, then to the controller and the process; the output is fed back through a feedback block to the error detector](images/electrical-and-electronics-closed-loop-control-system.jpg)
-   *Figure: Closed-loop (feedback) control system. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) Doing steps in a fixed order whatever happens is *sequence control* (open loop), e.g. a washing-machine timer.
-   - (c) Control that works only when the system stops is not feedback control.
-   - (d) Not using output information is the definition of *open-loop* control.
-
-   **Remember for the exam**
-
-   | Point | Open loop | Closed loop (feedback) |
-   |---|---|---|
-   | Uses output to correct? | No | Yes |
-   | Accuracy | Lower | Higher |
-   | Handles disturbance | Poorly | Well |
-   | Stability problem possible? | Rarely | Yes (can oscillate) |
-   | Example | Toaster, traffic-light timer | AC thermostat, cruise control |
-
-   - *Negative feedback* reduces error and is used in almost all control systems; *positive feedback* adds to the input and is used in oscillators.
-
-   </details>
-
-2. **Which one of the following is true for Entropy?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
-   (a) $\sum_i P_i \log_2 P_i$  
-   (b) $-\sum_i \log_2 P_i$  
-   (c) $-\sum_i P_i \log_2 P_i$  
-   (d) None
-
-   answer: c — $-\sum_i P_i \log_2 P_i$  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) $-\sum_i P_i \log_2 P_i$.** This is Shannon's entropy: the average information carried by one symbol of a source.
-
-   **Why it is right**
-
-   In information theory, the *information* of a symbol with probability $P_i$ is $I_i = \log_2 \frac{1}{P_i} = -\log_2 P_i$ bits. A rare symbol carries more information than a common one.
-
-   *Entropy* (H) is the **average** information per symbol, so each symbol's information is weighted by how often it appears:
-
-   $$H = \sum_i P_i \cdot (-\log_2 P_i) = -\sum_i P_i \log_2 P_i \ \text{bits/symbol}$$
-
-   The minus sign is needed because every probability is between 0 and 1, so $\log_2 P_i$ is negative. The minus sign makes H positive.
-
-   Example: a fair coin, $P = 0.5$ each → $H = -(0.5\log_2 0.5 + 0.5\log_2 0.5) = 1$ bit.
-
-   **Why the other options are wrong**
-
-   - (a) Without the minus sign the result is negative, but entropy can never be negative.
-   - (b) It forgets to weight each term by $P_i$, so it is not an average.
-   - (d) Wrong, because (c) is the standard formula.
-
-   **Remember for the exam**
-
-   - Unit: **bits** when the log base is 2 (nats for base e).
-   - Entropy is **maximum** when all M symbols are equally likely: $H_{max} = \log_2 M$.
-   - Entropy is **zero** when one symbol is certain ($P = 1$).
-   - Information rate $R = r \times H$ (r = symbols per second).
-   - Shannon channel capacity: $C = B\log_2(1 + S/N)$.
-
-   </details>
-
-3. **The transfer function of an LTI system is given as \frac{1}{s+2}. What is the value of its impulse response at t=0?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) 0.0  
-   (খ) 0.689  
-   (গ) 1.0  
-   (ঘ) 1.5
-
-   answer: গ — 1.0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) 1.0.** The impulse response is the inverse Laplace transform of the transfer function. For $\frac{1}{s+2}$ it is $h(t) = e^{-2t}$, and $h(0) = e^0 = 1$.
-
-   **Why it is right**
-
-   For an *LTI system* (linear, time-invariant), the **transfer function** $H(s)$ is the Laplace transform of the **impulse response** $h(t)$ — the output when the input is a very short spike (unit impulse).
-
-   So to get $h(t)$, take the inverse Laplace transform:
-
-   - Standard pair: $e^{-at}u(t) \leftrightarrow \dfrac{1}{s+a}$
-   - Here $a = 2$, so $h(t) = e^{-2t}$ for $t \ge 0$.
-   - At $t = 0$: $h(0) = e^{0} = 1$.
-
-   Check with the *initial value theorem*: $h(0^+) = \lim_{s\to\infty} s\,H(s) = \lim_{s\to\infty} \dfrac{s}{s+2} = 1$. Same answer.
-
-   **Why the other options are wrong**
-
-   - (ক) 0 — that is the final value, as $t \to \infty$, not the value at $t = 0$.
-   - (খ) 0.689 and (ঘ) 1.5 — no step of the calculation gives these values.
-
-   **Remember for the exam**
-
-   | Time function | Laplace transform |
-   |---|---|
-   | $\delta(t)$ (impulse) | 1 |
-   | $u(t)$ (unit step) | $1/s$ |
-   | $t\,u(t)$ (ramp) | $1/s^2$ |
-   | $e^{-at}u(t)$ | $1/(s+a)$ |
-   | $\sin\omega t$ | $\omega/(s^2+\omega^2)$ |
-
-   - Initial value: $f(0^+) = \lim_{s\to\infty} sF(s)$; final value: $f(\infty) = \lim_{s\to 0} sF(s)$.
-
-   </details>
-
-4. **A loss-less transmission line has L=8.5\text{ nH/m} and C=300\text{ pF/m}. What is the characteristic impedance of the line?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) 50\Omega  
-   (খ) 5.32\Omega  
-   (গ) 8.92\Omega  
-   (ঘ) 4.32\Omega
-
-   answer: খ — 5.32\Omega  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 5.32 Ω.** For a lossless line, $Z_0 = \sqrt{L/C}$, and with the given values this is about 5.32 Ω.
-
-   **Why it is right**
-
-   A *transmission line* has inductance L and capacitance C spread along its length (given per metre). Its **characteristic impedance** $Z_0$ is the ratio of voltage to current of a wave travelling on the line. In general:
-
-   $$Z_0 = \sqrt{\frac{R + j\omega L}{G + j\omega C}}$$
-
-   For a *lossless* line, R = 0 and G = 0, so it becomes simply $Z_0 = \sqrt{L/C}$.
-
-   **Calculation**
-
-   Step 1: $L = 8.5\ \text{nH/m} = 8.5\times10^{-9}$ H/m, $C = 300\ \text{pF/m} = 300\times10^{-12}$ F/m.
-
-   Step 2: $\dfrac{L}{C} = \dfrac{8.5\times10^{-9}}{300\times10^{-12}} = 28.33$
-
-   Step 3: $Z_0 = \sqrt{28.33} \approx 5.32\ \Omega$
-
-   **Why the other options are wrong**
-
-   - (ক) 50 Ω is the usual coaxial-cable value, but it does not come from these L and C.
-   - (গ) 8.92 Ω and (ঘ) 4.32 Ω come from arithmetic slips, not from $\sqrt{L/C}$.
-
-   **Remember for the exam**
-
-   - Lossless line: $Z_0 = \sqrt{L/C}$; phase velocity $v = 1/\sqrt{LC}$.
-   - Common values: coaxial cable 50 Ω or 75 Ω, twisted pair about 100 Ω, open-wire line 300–600 Ω.
-   - A line ended in $Z_L = Z_0$ is *matched*: no reflection, VSWR = 1.
-   - Reflection coefficient: $\Gamma = \dfrac{Z_L - Z_0}{Z_L + Z_0}$.
-
-   </details>
-
-5. **A voltage source supplies a signal of constant amplitude from 0 to 40kHz to a RC filter (low-pass). The load resistor experiences the maximum voltage at ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
-   (ক) 10\text{kHz}  
-   (খ) 40\text{kHz}  
-   (গ) 18\text{kHz}  
-   (ঘ) DC
-
-   answer: ঘ — DC  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) DC.** A low-pass RC filter lets low frequencies through and weakens high ones, so the output (load) voltage is largest at the lowest frequency, which is DC (0 Hz).
-
-   **Why it is right**
-
-   In an RC low-pass filter the resistor R is in series and the capacitor C is across the output. A capacitor's opposition to AC, its *reactance*, is
-
-   $$X_C = \frac{1}{2\pi f C}$$
-
-   - At **DC (f = 0)**, $X_C$ is infinite, so the capacitor acts like an open circuit and almost the full input voltage appears at the output.
-   - As f rises, $X_C$ falls, the capacitor shorts more of the signal, and the output drops.
-
-   The gain is $\dfrac{V_{out}}{V_{in}} = \dfrac{1}{\sqrt{1 + (f/f_c)^2}}$, which is largest (= 1) at $f = 0$ and keeps falling. So in the 0–40 kHz sweep the maximum is at DC.
-
-   **Why the other options are wrong**
-
-   - (ক) 10 kHz, (গ) 18 kHz and (খ) 40 kHz are all above 0 Hz, so the filter weakens them more. 40 kHz gives the **minimum** output, not the maximum.
-
-   **Remember for the exam**
-
-   | Filter | Passes | Max output at |
-   |---|---|---|
-   | Low-pass | below $f_c$ | DC / low frequency |
-   | High-pass | above $f_c$ | high frequency |
-   | Band-pass | between $f_L$ and $f_H$ | centre frequency |
-   | Band-stop (notch) | all except one band | outside the stop band |
-
-   - Cut-off frequency of an RC filter: $f_c = \dfrac{1}{2\pi RC}$; at $f_c$ the output is 0.707 of the input (−3 dB).
-
-   </details>
-
-6. **অ্যাম্প্লিচিউড মডুলেশনে কি ঘটে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) সিগন্যালের অ্যাম্প্লিচিউড পরিবর্তিত হয়  
-   (খ) সিগন্যালের ফ্রিকুয়েন্সি পরিবর্তিত হয়  
-   (গ) ক্যারিয়ার অ্যাম্প্লিচিউড পরিবর্তিত হয়  
-   (ঘ) ক্যারিয়ার ফ্রিকুয়েন্সি পরিবর্তিত হয়  
-   **Ans: গ**
-
-   answer: গ — ক্যারিয়ার অ্যাম্প্লিচিউড পরিবর্তিত হয়  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) The carrier amplitude changes.** In amplitude modulation (AM), the amplitude (height) of the high-frequency carrier wave is changed in step with the message signal, while the carrier frequency stays fixed.
-
-   **Why it is right**
-
-   *Modulation* means putting a low-frequency message (voice, music) onto a high-frequency *carrier* wave so it can travel far through the air. In **AM**:
-
-   - The **message signal** is the information we want to send.
-   - The **carrier signal** is a steady high-frequency sine wave.
-   - The modulator changes the **carrier's amplitude** so that its outline (*envelope*) follows the shape of the message.
-
-   The carrier frequency and phase do not change. At the receiver, the envelope is detected to recover the message.
-
-   ![Three waveforms: a low-frequency message signal, a high-frequency carrier signal, and the amplitude-modulated signal whose envelope follows the message](images/electrical-and-electronics-amplitude-modulation-waveforms.png)
-   *Figure: Message, carrier and amplitude-modulated signal. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (ক) The message signal itself is not changed; it is what changes the carrier.
-   - (খ) The signal's frequency is not changed by AM.
-   - (ঘ) Changing the carrier frequency is *frequency modulation* (FM).
-
-   **Remember for the exam**
-
-   | Type | What of the carrier changes |
-   |---|---|
-   | AM | amplitude |
-   | FM | frequency |
-   | PM | phase |
-   | ASK / FSK / PSK | digital versions of AM / FM / PM |
-
-   - Modulation index $m = A_m / A_c$; $m > 1$ causes over-modulation (distortion).
-   - AM bandwidth $= 2f_m$; AM radio (medium wave) is about 530–1700 kHz.
-   - AM is more affected by noise than FM.
-
-   </details>
-
-7. **Which of the following statement holds true for the divergence of electric and magnetic flux densities?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
-   (ক) Both are zero  
-   (খ) These are zero for static flux densities but non-zero for time-varying flux densities  
-   (গ) It is zero for electric flux densities  
-   (ঘ) It is zero for magnetic flux densities.
-
-   answer: ঘ — It is zero for magnetic flux densities.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) It is zero for magnetic flux densities.** Maxwell's equations say $\nabla\cdot\mathbf{B} = 0$ always, while $\nabla\cdot\mathbf{D} = \rho_v$, which is not zero where there is charge.
-
-   **Why it is right**
-
-   *Divergence* ($\nabla\cdot$) measures how much a field "flows out" of a tiny point, like water coming out of a source.
-
-   - **Electric flux density D**: Gauss's law gives $\nabla\cdot\mathbf{D} = \rho_v$ (volume charge density). Electric field lines start on positive charges and end on negative charges, so where charge exists the divergence is non-zero.
-   - **Magnetic flux density B**: Gauss's law for magnetism gives $\nabla\cdot\mathbf{B} = 0$. No *magnetic monopole* (a lone north or south pole) has ever been found. Magnetic field lines always form closed loops, so the net flux out of any closed surface is zero.
-
-   This holds for both static and time-varying fields.
-
-   **Why the other options are wrong**
-
-   - (ক) D's divergence is not zero when charge is present.
-   - (খ) $\nabla\cdot\mathbf{B} = 0$ is true for time-varying fields too; time variation appears in the curl equations, not the divergence ones.
-   - (গ) It is the magnetic one that is always zero, not the electric one.
-
-   **Remember for the exam**
-
-   | Maxwell's equation (point form) | Name |
-   |---|---|
-   | $\nabla\cdot\mathbf{D} = \rho_v$ | Gauss's law (electric) |
-   | $\nabla\cdot\mathbf{B} = 0$ | Gauss's law for magnetism |
-   | $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ | Faraday's law |
-   | $\nabla\times\mathbf{H} = \mathbf{J} + \partial\mathbf{D}/\partial t$ | Ampère–Maxwell law |
-
-   - A field with zero divergence is called *solenoidal*; a field with zero curl is called *irrotational*.
-
-   </details>
-
-8. **ঢাকা বেতার কেন্দ্র মিডিয়াম ওয়েভে 630Hz এ অনুষ্ঠান সম্প্রচার করে। রেডিও তরঙ্গে বেগ 3 \times 10^8\text{ ms}^{-1} হলে তরঙ্গ। দৈর্ঘ্য কত হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. 476190m  
-   B. 476.19m  
-   C. 476190cm  
-   D. 476.19cm
-
-   answer: A — 476190m  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) 476190 m (for 630 Hz exactly as printed).** Wavelength = wave speed ÷ frequency, so $\lambda = \dfrac{3\times10^8}{630} \approx 476190$ m.
-
-   **Why it is right**
-
-   The *wavelength* (λ) is the distance a wave covers in one full cycle. The *frequency* (f) is how many cycles pass in one second. Their product is the wave speed:
-
-   $$v = f\lambda \quad\Rightarrow\quad \lambda = \frac{v}{f}$$
-
-   Radio waves travel at the speed of light, $c = 3\times10^8$ m/s.
-
-   Step 1: $f = 630$ Hz (as printed).
-
-   Step 2: $\lambda = \dfrac{3\times10^8}{630} = 476190.48$ m ≈ **476190 m** → option A.
-
-   **A warning about the unit:** real medium-wave radio uses frequencies in **kHz**, and Dhaka Betar's medium-wave channel was 630 **kHz**. With $f = 630\times10^3$ Hz, $\lambda = 476.19$ m, which is option B. Option B is in the list exactly for that reading. If the exam paper says kHz, choose B; with Hz as printed here, choose A.
-
-   **Why the other options are wrong (for 630 Hz)**
-
-   - B) 476.19 m — this is the answer for 630 kHz, 1000 times too small for 630 Hz.
-   - C) 476190 cm — right number, wrong unit (that is only 4761.9 m).
-   - D) 476.19 cm — wrong number and wrong unit.
-
-   **Remember for the exam**
-
-   | Band | Frequency | Wavelength |
-   |---|---|---|
-   | Medium wave (AM radio) | 300 kHz – 3 MHz | 1000 m – 100 m |
-   | Short wave | 3 – 30 MHz | 100 m – 10 m |
-   | VHF (FM radio) | 30 – 300 MHz | 10 m – 1 m |
-
-   - $\lambda = c/f$, with $c = 3\times10^8$ m/s. Higher frequency means shorter wavelength.
-
-   </details>
-
-9. **What is the output power in watts of the following three-stage system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*  
-   a) 0.431\text{ Watt}  
-   b) 0.5\text{ Watt}  
-   c) 18\text{ Watt}  
-   d) 0.0631\text{ Watt}
-
-   answer: d — 0.0631\text{ Watt}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 0.0631 Watt** — assuming the standard figure for this question. The figure is missing from this entry. The same question, with the same four options, appears elsewhere in this bank with this figure:
-
-   ```text
-   Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
-   ```
-
-   **Why it is right**
-
-   A *decibel (dB)* expresses a power ratio on a log scale: gain in dB = $10\log_{10}(P_{out}/P_{in})$. *dBm* is power measured against 1 mW: $P(\text{dBm}) = 10\log_{10}\dfrac{P}{1\ \text{mW}}$.
-
-   The big advantage of dB is that for stages in a chain (a *cascade*), you simply **add** the gains (a loss is a negative gain):
-
-   Step 1: Total gain = 40 − 35 + 25 = 30 dB.
-
-   Step 2: Output level = −12 dBm + 30 dB = **18 dBm**.
-
-   Step 3: Convert to watts: $P = 1\ \text{mW} \times 10^{18/10} = 63.1$ mW = **0.0631 W**.
-
-   **Why the other options are wrong**
-
-   - (c) 18 W — 18 is the output in **dBm**, not in watts; a dB number cannot be read as watts.
-   - (a) 0.431 W and (b) 0.5 W — they do not come from 18 dBm.
-
-   **Remember for the exam**
-
-   | dBm | Power |
-   |---|---|
-   | 0 dBm | 1 mW |
-   | 10 dBm | 10 mW |
-   | 20 dBm | 100 mW |
-   | 30 dBm | 1 W |
-   | −30 dBm | 1 μW |
-
-   - +3 dB ≈ double the power, −3 dB ≈ half the power.
-   - In a cascade: total gain (dB) = sum of stage gains (dB); in plain ratios you multiply.
-
-   </details>
-
-10. **A sine wave is offset 1/6 cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
-   (a) 60° and 1.046 rad  
-   (b) 30° and 0.5236 rad  
-   (c) 90° and 2.046 rad  
-   (d) 360° and 6.2832 rad
-
-   answer: a — 60° and 1.046 rad  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 60° and 1.046 rad.** One full cycle is 360° (or $2\pi$ radians), so 1/6 of a cycle is 60°, which equals $\pi/3 \approx 1.047$ rad.
-
-   **Why it is right**
-
-   The *phase* of a sine wave tells you how far the wave is shifted from a reference point (here, time 0). The shift is measured as a fraction of one full cycle:
-
-   Step 1: In degrees: $\dfrac{1}{6}\times 360^\circ = 60^\circ$
-
-   Step 2: In radians: $60^\circ \times \dfrac{\pi}{180^\circ} = \dfrac{\pi}{3} \approx 1.047$ rad
-
-   Option (a) prints 1.046 rad, which is a tiny rounding slip of 1.047, so (a) is still the intended answer.
-
-   **Why the other options are wrong**
-
-   - (b) 30° and 0.5236 rad is **1/12** of a cycle.
-   - (c) 90° is 1/4 cycle, and 90° is 1.571 rad, not 2.046 rad.
-   - (d) 360° and 6.2832 rad is a **full** cycle.
-
-   **Remember for the exam**
-
-   | Fraction of a cycle | Degrees | Radians |
-   |---|---|---|
-   | 1/12 | 30° | $\pi/6$ = 0.5236 |
-   | 1/6 | 60° | $\pi/3$ = 1.047 |
-   | 1/4 | 90° | $\pi/2$ = 1.571 |
-   | 1/2 | 180° | $\pi$ = 3.1416 |
-   | 1 | 360° | $2\pi$ = 6.2832 |
-
-   - Degrees → radians: multiply by $\pi/180$; 1 rad ≈ 57.3°.
-   - Phase shift from a time shift: $\phi = 360^\circ \times \dfrac{\Delta t}{T}$.
-
-   </details>
-
-11. **What is the output power in watts of the following three-stage system?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*
-   ```text
-   Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
-   ```
-
-   (a) 0.431 Watt  
-   (b) 0.5 Watt  
-   (c) 18 Watt  
-   (d) 0.0631 Watt
-
-   answer: d — 0.0631 Watt  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 0.0631 Watt.** In a cascade of stages, decibel gains and losses simply add: −12 + 40 − 35 + 25 = 18 dBm, and 18 dBm = 63.1 mW = 0.0631 W.
-
-   **Why it is right**
-
-   A *decibel (dB)* is a log-scale way to write a power ratio: gain (dB) $= 10\log_{10}(P_{out}/P_{in})$. *dBm* means power measured against 1 milliwatt: $P(\text{dBm}) = 10\log_{10}\dfrac{P}{1\ \text{mW}}$.
-
-   Because logs turn multiplication into addition, for stages in series (a *cascade*) you just add the dB values. A loss is a negative gain.
-
-   Step 1: Total gain = 40 + (−35) + 25 = 30 dB.
-
-   Step 2: $P_{out}$ = −12 dBm + 30 dB = **18 dBm**.
-
-   Step 3: Convert dBm to watts: $P = 1\ \text{mW}\times10^{18/10} = 1\ \text{mW}\times 63.1 = 63.1$ mW = **0.0631 W**.
-
-   **Why the other options are wrong**
-
-   - (c) 18 W — 18 is the answer in **dBm**; reading it as watts is a common trap.
-   - (a) 0.431 W and (b) 0.5 W — neither equals 18 dBm.
-
-   **Remember for the exam**
-
-   | dBm | Power |
-   |---|---|
-   | 0 dBm | 1 mW |
-   | 10 dBm | 10 mW |
-   | 20 dBm | 100 mW |
-   | 30 dBm | 1 W |
-   | −30 dBm | 1 μW |
-
-   - +3 dB ≈ double the power; −3 dB ≈ half the power; +10 dB = 10 times.
-   - dBW = dBm − 30 (so 18 dBm = −12 dBW).
-   - For voltage ratios use $20\log_{10}(V_2/V_1)$.
-
-   </details>
-
-12. **সিগন্যালের পারস্পরিক রূপান্তর করে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
-   A) মডেম  
-   B) হাব  
-   C) রাউটার  
-   D) গেটওয়ে
-
-   answer: A — মডেম  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) Modem.** A modem converts the computer's digital signal into an analog signal for the telephone/cable line, and converts the analog signal back into digital at the other end.
-
-   **Why it is right**
-
-   *Modem* is short for **MO**dulator–**DEM**odulator.
-
-   - **Modulation** (sending side): digital bits (0 and 1) are turned into an analog wave that can travel over a phone line or cable.
-   - **Demodulation** (receiving side): the analog wave is turned back into digital bits for the computer.
-
-   Because it converts signals in both directions (digital ↔ analog), it is the device that does "mutual conversion of signals".
-
-   **Why the other options are wrong**
-
-   - B) Hub — a simple device that repeats incoming data to all ports in a LAN; it does no signal conversion.
-   - C) Router — forwards data packets between different networks using IP addresses.
-   - D) Gateway — connects networks that use different **protocols** (it translates protocols, not analog/digital signals).
-
-   **Remember for the exam**
-
-   | Device | Main job | OSI layer |
-   |---|---|---|
-   | Modem | digital ↔ analog conversion | Physical |
-   | Hub / Repeater | repeats signals | Physical |
-   | Switch / Bridge | forwards by MAC address | Data link |
-   | Router | forwards by IP address | Network |
-   | Gateway | protocol conversion | All layers (up to Application) |
-
-   - Modem speed is measured in **bps** (bits per second); *baud* is symbols per second.
-
-   </details>
-
-13. **একটি ওয়েভ এক সাইকেল এ যে দূরত্ব অতিক্রম করে তাকে বলে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
-   A) Frequency  
-   B) Cycle  
-   C) Wave length  
-   D) None
-
-   answer: C — Wave length  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) Wave length.** Wavelength (λ) is the distance a wave travels during one complete cycle, for example from one crest to the next crest.
-
-   **Why it is right**
-
-   A wave repeats itself. One full repetition is called a *cycle*. The length of space covered by one cycle is the **wavelength**, written λ (lambda) and measured in metres.
-
-   It is linked to speed and frequency by:
-
-   $$v = f\lambda$$
-
-   **Why the other options are wrong**
-
-   - A) Frequency — the **number** of cycles per second (unit hertz, Hz), not a distance.
-   - B) Cycle — one complete repetition of the wave itself, not the distance covered.
-   - D) None — wrong, because C is correct.
-
-   **Remember for the exam**
-
-   | Term | Meaning | Unit |
-   |---|---|---|
-   | Wavelength (λ) | distance of one cycle | metre |
-   | Frequency (f) | cycles per second | Hz |
-   | Time period (T) | time of one cycle, $T = 1/f$ | second |
-   | Amplitude | maximum height from the centre line | depends on wave |
-   | Speed (v) | $v = f\lambda$ | m/s |
-
-   </details>
-
-14. **The unit-impulse response of a system is given by c(t) = 0.5e^{-0.5t}. Its transformer function is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) 1/(s+2)  
-   (b) 1/(1+2s)  
-   (c) 2/(1+2s)  
-   (d) 2/(s+2)
-
-   answer: b — 1/(1+2s)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 1/(1+2s).** The transfer function is the Laplace transform of the impulse response: $\mathcal{L}\{0.5e^{-0.5t}\} = \dfrac{0.5}{s+0.5} = \dfrac{1}{2s+1}$.
-
-   **Why it is right**
-
-   For an LTI system, the *transfer function* $G(s)$ equals the Laplace transform of the *unit-impulse response* $c(t)$ (the output when the input is a unit impulse, whose transform is 1).
-
-   Step 1: Use the pair $e^{-at} \leftrightarrow \dfrac{1}{s+a}$ with $a = 0.5$:
-
-   $$\mathcal{L}\{0.5e^{-0.5t}\} = \frac{0.5}{s + 0.5}$$
-
-   Step 2: Multiply top and bottom by 2:
-
-   $$G(s) = \frac{1}{2s + 1} = \frac{1}{1 + 2s}$$
-
-   This is a first-order system with time constant $\tau = 2$ s.
-
-   (The question says "transformer function"; it means *transfer function*.)
-
-   **Why the other options are wrong**
-
-   - (a) $1/(s+2)$ gives $e^{-2t}$ — wrong exponent.
-   - (c) $2/(1+2s)$ gives $e^{-0.5t}$ — twice the given response.
-   - (d) $2/(s+2)$ gives $2e^{-2t}$ — wrong exponent and gain.
-
-   **Remember for the exam**
-
-   - Transfer function = $\dfrac{C(s)}{R(s)}$ with all initial conditions zero.
-   - Impulse response = inverse Laplace of the transfer function.
-   - Step response = inverse Laplace of $G(s)/s$.
-   - First-order form $\dfrac{K}{1 + \tau s}$: K = DC gain, τ = time constant.
-
-   </details>
-
-15. **A filter having a single continuous transmission band with neither the upper nor the lower cutoff frequencies is zero or infinite is called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) Band pass filter  
-   (b) Low pass filter  
-   (c) High pass filter  
-   (d) Band stop filter
-
-   answer: a — Band pass filter  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Band pass filter.** A band-pass filter has one continuous pass band whose lower cut-off frequency is not zero and whose upper cut-off frequency is not infinite.
-
-   **Why it is right**
-
-   A *filter* passes some frequencies (the *pass band*) and blocks others (the *stop band*). The edges of the pass band are the *cut-off frequencies*.
-
-   - In a **band-pass filter**, signals pass only between a lower cut-off $f_L$ and an upper cut-off $f_H$, and both are finite, non-zero values. Example: a radio tuner that passes only one station's band.
-
-   So "a single continuous transmission band where neither cut-off is zero or infinite" is exactly a band-pass filter.
-
-   **Why the other options are wrong**
-
-   - (b) Low-pass — its pass band starts at **zero** (DC) and goes up to $f_c$.
-   - (c) High-pass — its pass band goes from $f_c$ up to **infinity**.
-   - (d) Band-stop — it blocks one band and passes two bands (below and above), so the pass region is not one continuous band.
-
-   **Remember for the exam**
-
-   | Filter | Pass band | Lower cut-off | Upper cut-off |
-   |---|---|---|---|
-   | Low-pass | 0 to $f_c$ | 0 | $f_c$ |
-   | High-pass | $f_c$ to ∞ | $f_c$ | ∞ |
-   | Band-pass | $f_L$ to $f_H$ | finite, non-zero | finite |
-   | Band-stop (notch) | all except $f_L$–$f_H$ | — | — |
-
-   - Bandwidth of a band-pass filter: $BW = f_H - f_L$; centre frequency $f_0 = \sqrt{f_L f_H}$.
 
    </details>
 

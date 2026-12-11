@@ -1,29 +1,29 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 144 questions
+**Table of Contents** — 7 subtopics · 152 questions
 
-- [Process Management & Scheduling (43)](#process-management--scheduling-43)
-  - [Process States & Scheduling (39)](#process-states--scheduling-39)
+- [Process Management & Scheduling (45)](#process-management--scheduling-45)
+  - [Process States & Scheduling (41)](#process-states--scheduling-41)
   - [Digital Logic Circuits (1)](#digital-logic-circuits-1)
   - [Virtual Memory & Paging (1)](#virtual-memory--paging-1)
   - [File System Mounting (1)](#file-system-mounting-1)
   - [OS Kernel Concept (1)](#os-kernel-concept-1)
-- [OS Concepts & Multiprogramming (27)](#os-concepts--multiprogramming-27)
-- [Virtual Memory & Paging (25)](#virtual-memory--paging-25)
-- [Linux Commands & Administration (19)](#linux-commands--administration-19)
-  - [Linux/UNIX Commands & Administration (16)](#linuxunix-commands--administration-16)
+- [OS Concepts & Multiprogramming (29)](#os-concepts--multiprogramming-29)
+- [Virtual Memory & Paging (26)](#virtual-memory--paging-26)
+- [Linux Commands & Administration (20)](#linux-commands--administration-20)
+  - [Linux/UNIX Commands & Administration (17)](#linuxunix-commands--administration-17)
   - [Windows Networking Utilities (2)](#windows-networking-utilities-2)
   - [Database Roles & Privileges (1)](#database-roles--privileges-1)
 - [Deadlock (14)](#deadlock-14)
 - [File Systems & Disk Management (12)](#file-systems--disk-management-12)
-- [Process Synchronization (4)](#process-synchronization-4)
+- [Process Synchronization (6)](#process-synchronization-6)
 
 <!-- TOC END -->
 
 ---
 
-## Process Management & Scheduling (43)
+## Process Management & Scheduling (45)
 
-### Process States & Scheduling (39)
+### Process States & Scheduling (41)
 
 1. **Which technique helps prevent starvation in priority scheduling?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Thrashing  
@@ -567,7 +567,76 @@
 
    </details>
 
-17. **Which of the following scheduling algorithm is non preemptive?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 552], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+17. **c) CPU Scheduling কি? ২টি CPU Scheduling algorithm এর নাম লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** CPU scheduling is the job of the operating system that decides which process in the ready queue gets the CPU next. Two CPU scheduling algorithms are **First Come First Served (FCFS)** and **Round Robin (RR)**.
+
+   A **process** is a program in execution. Many processes may be ready to run, but one CPU core can run only one at a time. The ready processes wait in the **ready queue**, and the **CPU scheduler** (short-term scheduler) picks one of them. The **dispatcher** then gives the CPU to that process. Good scheduling keeps the CPU busy and keeps waiting time and response time low.
+
+   ![Processes P1, P2, P3 wait in the ready queue; the scheduler picks one and the CPU runs P1](images/operating-system-ready-queue-scheduler-cpu.webp)
+   *Figure: The scheduler picks a process from the ready queue for the CPU. Source: GeeksforGeeks.*
+
+   The two algorithms:
+
+   - **FCFS** – the process that arrives first runs first, until it finishes (non-preemptive). Simple, but a long job can make short jobs wait (the *convoy effect*).
+   - **Round Robin** – each process gets a fixed small time slice (*time quantum*); when it runs out, the process goes to the back of the queue (preemptive). Good for time-sharing systems.
+
+   **Remember for the exam**
+
+   | Algorithm | Preemptive? | Starvation? | Key point |
+   |---|---|---|---|
+   | FCFS | No | No | Convoy effect |
+   | SJF | No | Yes | Minimum average waiting time |
+   | SRTF | Yes | Yes | Preemptive SJF |
+   | Priority | Either | Yes (fix: aging) | Highest priority first |
+   | Round Robin | Yes | No | Time quantum; fair |
+   | Multilevel queue | Either | Possible | Separate queues by process type |
+
+   - Criteria: CPU utilisation, throughput, turnaround time, waiting time, response time.
+
+   </details>
+
+18. **Which scheduling algorithm may cause starvation? [ কোন শিডিউলিং অ্যালগরিদমে স্টারভেশন (Starvation) হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
+   (a) FCFS  
+   (b) Round Robin  
+   (c) Priority Scheduling  
+   (d) FIFO
+
+   answer: c — Priority Scheduling  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Priority Scheduling.** In priority scheduling the CPU always goes to the highest-priority process. If high-priority processes keep arriving, a low-priority process may wait forever — this is called *starvation*.
+
+   **What starvation is:** *starvation* (also called *indefinite blocking*) happens when a ready process never gets the CPU because others are always chosen ahead of it. It is most likely on a busy system.
+
+   **The fix — aging:** *aging* slowly raises the priority of a process the longer it waits. In time even the lowest-priority process becomes the highest and gets to run. For example, raise a waiting process's priority by 1 every 15 minutes.
+
+   **Why the other options are wrong:**
+
+   - (a) FCFS (First Come, First Served) — processes run strictly in arrival order, so every process eventually reaches the front. No starvation (though short jobs may wait long behind a long one — the *convoy effect*).
+   - (b) Round Robin — every process gets a fixed time slice (*time quantum*) in turn, so no one is left out.
+   - (d) FIFO — another name for FCFS; no starvation.
+
+   **Remember for the exam:**
+
+   | Algorithm | Preemptive? | Starvation possible? | Key point |
+   |---|---|---|---|
+   | FCFS / FIFO | No | No | Convoy effect |
+   | SJF | No | Yes (long jobs) | Minimum average waiting time |
+   | SRTF | Yes | Yes (long jobs) | Preemptive SJF |
+   | Priority | Either | **Yes** | Fixed by **aging** |
+   | Round Robin | Yes | No | Time quantum; good for time-sharing |
+   | Multilevel Queue | Yes | Yes | Fixed queues by type |
+   | Multilevel Feedback Queue | Yes | Reduced | Processes move between queues |
+
+   </details>
+
+19. **Which of the following scheduling algorithm is non preemptive?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 552], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    (a) Shortest Job First  
    (b) FCFS  
    (c) Rounf Robin  
@@ -600,7 +669,7 @@
 
    </details>
 
-18. **Time during which a job is processed by the Computer is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+20. **Time during which a job is processed by the Computer is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) Delay time  
    (খ) Real time  
    (গ) Execution time  
@@ -629,7 +698,7 @@
 
    </details>
 
-19. **In Unix operating system, which system call is used for creating a new process?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+21. **In Unix operating system, which system call is used for creating a new process?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) Exec()  
    b) Create Process ()  
    c) Fork ()  
@@ -666,7 +735,7 @@
 
    </details>
 
-20. **Which of the following Process scheduling algorithm is highly improbable to be implemented?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
+22. **Which of the following Process scheduling algorithm is highly improbable to be implemented?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
    (a) FCFS Scheduling  
    (b) Priority Scheduling  
    (c) Shortest Job First Scheduling  
@@ -694,7 +763,7 @@
 
    </details>
 
-21. **Which one of the following statements is true with respect to Printer Daemon process?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
+23. **Which one of the following statements is true with respect to Printer Daemon process?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
    (a) The printer daemon of Operating System runs in kernel mode.  
    (b) Jobs in the printer daemon queue cannot be removed once inserted.  
    (c) Printer daemon application runs only when it is printing.  
@@ -722,7 +791,7 @@
 
    </details>
 
-22. **A job which is schedule to run periodically at fixed times or intervals is known as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 99 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
+24. **A job which is schedule to run periodically at fixed times or intervals is known as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 99 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
    (a) Batch Job  
    (b) Cron job  
    (c) Shell Script  
@@ -758,7 +827,7 @@
 
    </details>
 
-23. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
+25. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
    a) Share the same address space  
    b) Simultaneous access to multiple application  
    c) Low cost communication  
@@ -789,7 +858,7 @@
 
    </details>
 
-24. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
+26. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
    (a) Share the same address space  
    (b) Low cost communication  
    (c) Simultaneous access to multiple applications  
@@ -820,7 +889,7 @@
 
    </details>
 
-25. **The time needs from the process arrival to the completion of that process is called** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+27. **The time needs from the process arrival to the completion of that process is called** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) Waiting time  
    b) Response time  
    c) Turnaround time  
@@ -854,7 +923,7 @@
 
    </details>
 
-26. **Which is not the state of a process in an Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+28. **Which is not the state of a process in an Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) New  
    b) Sleep  
    c) Terminated  
@@ -889,7 +958,7 @@
 
    </details>
 
-27. **A common representation of process scheduling is -** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+29. **A common representation of process scheduling is -** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) Static diagram  
    (b) Scheduling queues  
    (c) Queuing diagram  
@@ -923,7 +992,7 @@
 
    </details>
 
-28. **The scheduling queue is generally stored as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+30. **The scheduling queue is generally stored as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
    (a) A liner array  
    (b) A stack  
    (c) A linked list  
@@ -951,7 +1020,7 @@
 
    </details>
 
-29. **To execute a program, an OS creates a number of ________, each one for, running a different program.** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+31. **To execute a program, an OS creates a number of ________, each one for, running a different program.** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
    (a) Processors  
    (b) Threads  
    (c) Virtual processors  
@@ -978,7 +1047,7 @@
 
    </details>
 
-30. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013], [nipu bhai mcq clouditorg exam]*  
+32. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013], [nipu bhai mcq clouditorg exam]*  
    A) n  
    B) \text{n}^2  
    C) 2n  
@@ -1010,7 +1079,7 @@
 
    </details>
 
-31. **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
+33. **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
    A) Sleeping processes  
    B) Stopped processes  
    C) Zombie processes  
@@ -1043,7 +1112,7 @@
 
    </details>
 
-32. **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
+34. **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
    A) FIFO  
    B) Round Robin  
    C) Shortest Job Next  
@@ -1077,7 +1146,7 @@
 
    </details>
 
-33. **What is long term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+35. **What is long term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) It selects which process has to be brought into the ready queue  
    B) It selects which process has to be executed next and allocates CPU  
    C) It selects which process to remove from memory by swapping  
@@ -1113,7 +1182,7 @@
 
    </details>
 
-34. **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+36. **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) Lesser prone to deadlocks  
    B) more prone to deadlocks  
    C) not at all prone to deadlock  
@@ -1144,7 +1213,7 @@
 
    </details>
 
-35. **Which of the following is not the state of a process in process Control Block (PCB)?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 555], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+37. **Which of the following is not the state of a process in process Control Block (PCB)?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 555], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    A) Old  
    B) New  
    C) waiting  
@@ -1175,7 +1244,7 @@
 
    </details>
 
-36. **The interval from the time of submission of a process to the time of completion is termed is ________.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+38. **The interval from the time of submission of a process to the time of completion is termed is ________.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    A) Waiting time  
    B) processing time  
    C) turnaround time  
@@ -1210,7 +1279,7 @@
 
    </details>
 
-37. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+39. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) FCFS  
    (b) Round Robin  
    (c) Shortest Remaining Time  
@@ -1245,7 +1314,7 @@
 
    </details>
 
-38. **Hyper-threading:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+40. **Hyper-threading:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) creates multiple physical cores  
    (b) Allows a single physical core to execute multiple threads simultaneously  
    (c) reduces cache size  
@@ -1275,7 +1344,7 @@
 
    </details>
 
-39. **Assuming P1, P2, P3 have burst time (ms) 6, 8, 3 respectively, which statement is true about SJF?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+41. **Assuming P1, P2, P3 have burst time (ms) 6, 8, 3 respectively, which statement is true about SJF?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
    (a) Waiting time of P1 is 3 ms  
    (b) Turnaround time of P3 is 9 ms  
    (c) Waiting time of P2 is 6 ms  
@@ -1484,7 +1553,7 @@
 
    </details>
 
-## OS Concepts & Multiprogramming (27)
+## OS Concepts & Multiprogramming (29)
 
 1. **Which Windows Server feature manages users and computers through centralized policies?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Group Policy  
@@ -1690,7 +1759,41 @@
 
    </details>
 
-8. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+8. **Which OS concept allows multiple processes to run simultaneously? [ কোন OS concept একাধিক process একসাথে চলার অনুমতি দেয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
+   (a) Multithreading  
+   (b) Multiprocessing  
+   (c) Multilevel Queue  
+   (d) Time slicing
+
+   answer: b — Multiprocessing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Multiprocessing.** Multiprocessing uses two or more CPUs (or cores), so several processes really run at the same instant, one on each processor.
+
+   A *process* is a program that is running, with its own memory space. In a *multiprocessing* system the computer has more than one processor. The operating system gives different processes to different processors, so they execute **simultaneously** (true parallelism), not just by taking turns. This raises the amount of work done per second (throughput) and keeps the system working if one processor fails.
+
+   **Why the other options are wrong**
+   - **(a) Multithreading:** splits **one** process into several *threads* (light-weight units that share the process's memory). It is about many threads inside one process, not many processes.
+   - **(c) Multilevel Queue:** a CPU *scheduling* method that puts processes into separate ready queues (for example system, interactive, batch). It decides order; it does not add processors.
+   - **(d) Time slicing:** gives each process a small time slot on one CPU in turn (used by Round Robin). The processes only *appear* to run together; this is concurrency, not simultaneous execution.
+
+   **Remember for the exam**
+
+   | Term | Key idea |
+   |---|---|
+   | Multiprogramming | Several programs in memory; CPU switches when one waits for I/O |
+   | Multitasking | Time sharing; fast switching gives the illusion of parallel work |
+   | Multithreading | Many threads in one process, sharing memory |
+   | Multiprocessing | Many CPUs; processes run truly in parallel |
+
+   - Symmetric multiprocessing (SMP): every CPU is equal and runs the OS. Asymmetric: one master CPU controls the others.
+   - Creating a process is costly; creating a thread is cheap.
+
+   </details>
+
+9. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) CPU scheduling  
    (b) deadlock detection  
    (c) printer management  
@@ -1725,7 +1828,37 @@
 
    </details>
 
-9. **The ______ system may manage a high degree of interaction between processes and is very useful for high speed and real-time processing.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
+10. **Multi Programming (Or Multi-tasking) enables more than a single process to apparently execute simultaneously. How is this achieved on a uniprocessor?** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 383]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** On a single CPU, multiprogramming is achieved by **time-sharing the CPU with fast context switching**. The OS runs one process for a short time, then saves its state and switches to another, so quickly that all of them appear to run at the same time.
+
+   A uniprocessor can execute only one instruction stream at any instant, so the "simultaneous" running is only apparent (this is called **concurrency**, not true **parallelism**). It works like this:
+
+   - Several processes are kept in memory, waiting in the **ready queue**.
+   - The **CPU scheduler** picks one process and the **dispatcher** gives it the CPU.
+   - The process runs until its **time slice** (quantum) ends, signalled by a **timer interrupt**, or until it **blocks** for I/O (e.g. waiting for the disk or keyboard).
+   - The OS then performs a **context switch**: it saves the current process's registers, program counter and other state in its **PCB** (*Process Control Block*), and loads the saved state of the next process.
+   - This repeats every few milliseconds. Since the CPU switches so fast, the user sees all programs making progress together.
+
+   A big gain comes from overlapping CPU work with I/O: while one process waits for slow I/O, another uses the CPU, so the CPU is rarely idle.
+
+   **Remember for the exam**
+
+   | Term | Meaning |
+   |---|---|
+   | Multiprogramming | Several programs in memory; CPU switches when one waits for I/O |
+   | Multitasking / time-sharing | CPU switches on a timer too, giving quick response to users |
+   | Multiprocessing | More than one CPU; true parallel execution |
+   | Context switch | Saving one process's state and loading another's; pure overhead |
+   | PCB | Stores process ID, state, program counter, registers |
+   | Concurrency vs parallelism | Interleaved on one CPU vs at the same time on many CPUs |
+
+   </details>
+
+11. **The ______ system may manage a high degree of interaction between processes and is very useful for high speed and real-time processing.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) strongly coupled and loosely cohesive  
    (b) loosely coupled and strongly cohesive  
    (c) loosely coupled and loosely cohesive  
@@ -1759,7 +1892,7 @@
 
    </details>
 
-10. **Which one is an embedded operating system?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+12. **Which one is an embedded operating system?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) UNIX  
    (খ) MS windows XP  
    (গ) Windows CE  
@@ -1786,7 +1919,7 @@
 
    </details>
 
-11. **Which initial program is called at the starting of a computer?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
+13. **Which initial program is called at the starting of a computer?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
    a. Computer Startup Loader  
    b. Operating System Details  
    c. Bootstrap Loader  
@@ -1817,7 +1950,7 @@
 
    </details>
 
-12. **What is the mean of the Booting in the system?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+14. **What is the mean of the Booting in the system?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    a. Restarting computer  
    b. Install the program  
    c. To scan  
@@ -1849,7 +1982,7 @@
 
    </details>
 
-13. **What is LINUX?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+15. **What is LINUX?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Operating System  
    খ. Application Program  
    গ. Antivirus software  
@@ -1877,7 +2010,7 @@
 
    </details>
 
-14. **In a computer, folder opening is denied by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
+16. **In a computer, folder opening is denied by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
    A) con  
    B) com  
    C) mak  
@@ -1912,7 +2045,7 @@
 
    </details>
 
-15. **Which of the following contains configuration information of a window?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
+17. **Which of the following contains configuration information of a window?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
    A) .exe  
    B) .ini  
    C) .dill  
@@ -1946,7 +2079,7 @@
 
    </details>
 
-16. **Where is the Boot strapping program stored?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+18. **Where is the Boot strapping program stored?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    A) ROM  
    B) Hard disk  
    C) CD  
@@ -1974,7 +2107,7 @@
 
    </details>
 
-17. **Which one of the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+19. **Which one of the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    A) Windows Vista  
    B) Mac  
    C) Linux  
@@ -2001,7 +2134,7 @@
 
    </details>
 
-18. **Which one is the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+20. **Which one is the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    (a) Windows Vista  
    (b) Mac  
    (c) Worm  
@@ -2037,7 +2170,7 @@
 
    </details>
 
-19. **Who preside the interface between a process and the OS?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+21. **Who preside the interface between a process and the OS?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
    (a) Kernel  
    (b) System calls  
    (c) Command  
@@ -2072,7 +2205,7 @@
 
    </details>
 
-20. **Which O/S is recommended for real time system?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
+22. **Which O/S is recommended for real time system?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
    A) Windows  
    B) Unix  
    C) Oracle  
@@ -2105,7 +2238,7 @@
 
    </details>
 
-21. **Which OS is recommended for a real-time system?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 583]*  
+23. **Which OS is recommended for a real-time system?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 583]*  
    (a) Windows  
    (b) Unix  
    (c) Oracle  
@@ -2133,7 +2266,7 @@
 
    </details>
 
-22. **Generally what type of server OS is chosen, where security concern is a great issue?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+24. **Generally what type of server OS is chosen, where security concern is a great issue?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) Windows XP  
    B) Windows Server 2000  
    C) DOS V  
@@ -2162,7 +2295,7 @@
 
    </details>
 
-23. **The command password issued without an argument with change the password of –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+25. **The command password issued without an argument with change the password of –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) Root user  
    B) Current user  
    C) User with lowest user id  
@@ -2197,7 +2330,7 @@
 
    </details>
 
-24. **Which one loads first when you boot up your Computer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+26. **Which one loads first when you boot up your Computer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) BIOS  
    B) Operating System  
    C) Keyboard driver  
@@ -2233,7 +2366,7 @@
 
    </details>
 
-25. **Which OS is recommended for real time systems?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+27. **Which OS is recommended for real time systems?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) Windows  
    B) Unix  
    C) Oracle  
@@ -2266,7 +2399,7 @@
 
    </details>
 
-26. **Multiprogramming systems ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+28. **Multiprogramming systems ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Are easier to develop than single programming system  
    b. Execute each job faster  
    c. Execute more jobs in the same time  
@@ -2302,7 +2435,7 @@
 
    </details>
 
-27. **OS System Calls performs the following basic operations on files:** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+29. **OS System Calls performs the following basic operations on files:** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
    (a) Read, Write, Delete  
    (b) Write, Print, Reposition  
    (c) Delete, Truncate, Sort data  
@@ -2338,7 +2471,7 @@
 
    </details>
 
-## Virtual Memory & Paging (25)
+## Virtual Memory & Paging (26)
 
 1. **Which memory allocation strategy selects the smallest free block that fits a request?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) First Fit  
@@ -2615,7 +2748,44 @@
 
    </details>
 
-9. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+9. **To keep track of how many frames have been allocated, how many are there, and how many are available, the operating system maintains a—[ কতগুলো ফ্রেম বরাদ্দ হয়েছে, কতগুলো আছে এবং কতগুলো খালি—এগুলো ট্র্যাক করার জন্য OS কী রাখে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
+   (a) Memory table  
+   (b) Page table  
+   (c) Mapping table  
+   (d) Frame table
+
+   answer: d — Frame table  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Frame table.** The OS keeps a *frame table* with one entry for each physical frame of memory, showing whether the frame is free or allocated, and if allocated, to which page of which process.
+
+   In **paging**, physical memory (RAM) is divided into fixed-size blocks called **frames**, and each process's logical memory is divided into blocks of the same size called **pages**. When a process needs memory, the OS must quickly know which frames are free. So it keeps one system-wide **frame table**: entry *i* describes frame *i* (free/allocated, owner process, page number). This tells the OS how many frames exist, how many are allocated and how many are available.
+
+   ![Paging: the CPU's logical address (page number p, offset d) is translated through the page table to a frame number f in physical memory](images/operating-system-paging-pages-to-frames.webp)
+   *Figure: Pages of a process mapped to frames of physical memory through a page table. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+
+   - **(a) Memory table** – not the standard name of this OS structure.
+   - **(b) Page table** – one per *process*; it maps that process's pages to frames, but it does not show which frames in the whole system are free.
+   - **(c) Mapping table** – a general term, not the specific paging structure.
+
+   **Remember for the exam**
+
+   | Structure | One per | Entries indexed by | Purpose |
+   |---|---|---|---|
+   | Page table | Process | Page number | Page → frame mapping |
+   | Frame table | System | Frame number | Free/allocated status of each frame |
+   | Inverted page table | System | Frame number | Combines both: which (process, page) is in each frame |
+   | TLB | CPU (hardware cache) | Recent pages | Speeds up page-table lookups |
+
+   - Page size = frame size. Paging removes **external fragmentation** but can cause **internal fragmentation**.
+
+   </details>
+
+10. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) FIFO  
    b) LRU  
    c) Optimal Page Replacement  
@@ -2650,7 +2820,7 @@
 
    </details>
 
-10. **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+11. **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) 11 bits  
    (b) 13 bits  
    (c) 15 bits  
@@ -2685,7 +2855,7 @@
 
    </details>
 
-11. **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+12. **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) Frames  
    b) Pages  
    c) raids  
@@ -2720,7 +2890,7 @@
 
    </details>
 
-12. **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 570], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+13. **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 570], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Virtual memory came before Paging  
    (খ) When pages are created in disks, it is called a virtual memory  
    (গ) Virtual memory can never be implemented without paging  
@@ -2754,7 +2924,7 @@
 
    </details>
 
-13. **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+14. **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Always decrease the number of page faults  
    b) Always increase the number of page faults  
    c) Sometimes increase the number of page faults  
@@ -2784,7 +2954,7 @@
 
    </details>
 
-14. **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+15. **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) 3  
    b) 4  
    c) 5  
@@ -2824,7 +2994,7 @@
 
    </details>
 
-15. **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
+16. **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
    a. 2  
    b. 3  
    c. 4  
@@ -2866,7 +3036,7 @@
 
    </details>
 
-16. **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+17. **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) RAM  
    b) CPU  
    c) Flash drive  
@@ -2894,7 +3064,7 @@
 
    </details>
 
-17. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
+18. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
    A) Cache  
    B) CPU Register  
    C) CD-ROM  
@@ -2922,7 +3092,7 @@
 
    </details>
 
-18. **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+19. **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Paging  
    B) Scheduling  
    C) Batch processing  
@@ -2950,7 +3120,7 @@
 
    </details>
 
-19. **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+20. **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
    A) CPU  
    B) random memory  
    C) primary memory  
@@ -2978,7 +3148,7 @@
 
    </details>
 
-20. **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+21. **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. When the page is not in the memory  
    b. When the page is in the memory  
    c. When the process inters into the blocked state  
@@ -3010,7 +3180,7 @@
 
    </details>
 
-21. **____ replaces the page that has not been used for the longest time:** *[49th Special BCS nipu bhai mcq 572], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+22. **____ replaces the page that has not been used for the longest time:** *[49th Special BCS nipu bhai mcq 572], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 846]*  
    (a) MRU  
    (b) LRU  
    (c) FIFO  
@@ -3047,7 +3217,7 @@
 
    </details>
 
-22. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+23. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) Caching  
    (b) Virtual memory  
    (c) Spooling  
@@ -3079,7 +3249,7 @@
 
    </details>
 
-23. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+24. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) deadlock happens  
    (b) segmentation starts  
    (c) page is found in memory  
@@ -3114,7 +3284,7 @@
 
    </details>
 
-24. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+25. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
    (a) Page size is too small  
    (b) CPU utilization is very high  
    (c) The system spends more time swapping pages than executing processes  
@@ -3148,7 +3318,7 @@
 
    </details>
 
-25. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
+26. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
    (a) store instructions  
    (b) control data transfers  
    (c) handle cache misses  
@@ -3181,9 +3351,9 @@
 
    </details>
 
-## Linux Commands & Administration (19)
+## Linux Commands & Administration (20)
 
-### Linux/UNIX Commands & Administration (16)
+### Linux/UNIX Commands & Administration (17)
 
 1. **Which Linux command displays running processes in real time?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) mkdir  
@@ -3483,7 +3653,38 @@
 
    </details>
 
-10. **What is the maximum size of a file allowed in Linux with the following data Block Size = 4KB, inode data pointer size = 4 byte?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
+10. **(a) Write the Linux/Unix commands.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No option answer.** This item is part of a written exam question ("Write the Linux/Unix commands"), not an MCQ. It has no options, and the actual list of tasks that followed the instruction is missing from the question. So only a general guide can be given.
+
+   A *command* is an instruction you type in the terminal (the shell). Linux and Unix use short commands. Each one does one job, and you add *options* (flags such as `-l`) and *arguments* (file or folder names) after it. The table below lists the basic commands that such written questions usually ask for.
+
+   **Remember for the exam**
+
+   | Task | Command |
+   |---|---|
+   | Show current directory | `pwd` |
+   | List files (long, with hidden) | `ls -la` |
+   | Change directory | `cd /path` (`cd ..` = go up one level) |
+   | Make / remove a directory | `mkdir dir` / `rmdir dir` (`rm -r dir` if not empty) |
+   | Copy / move or rename | `cp a b` / `mv a b` |
+   | Delete a file | `rm file` |
+   | Show file contents | `cat file`, `less file`, `head`, `tail` |
+   | Search text in a file | `grep "word" file` |
+   | Change permissions | `chmod 755 file` |
+   | Change owner | `chown user file` |
+   | Running processes / kill | `ps`, `top` / `kill PID` |
+   | Disk / memory use | `df -h`, `du -sh`, `free -h` |
+   | Help for a command | `man ls` |
+
+   - In `chmod 755`, each digit is read(4) + write(2) + execute(1) for owner, group and others.
+
+   </details>
+
+11. **What is the maximum size of a file allowed in Linux with the following data Block Size = 4KB, inode data pointer size = 4 byte?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
    (a) 1 TB  
    (b) Less than 4TB  
    (c) 2TB+2GB+2MB+64KB  
@@ -3526,7 +3727,7 @@
 
    </details>
 
-11. **User passwords in Linux are stored as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 583], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
+12. **User passwords in Linux are stored as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 583], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
    (a) Direct text data  
    (b) Encrypted using some sort of hashing function  
    (c) Encrypted using mono-alphabetic cipher  
@@ -3555,7 +3756,7 @@
 
    </details>
 
-12. **Which of the following Linux command has incorrect syntax?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936]*  
+13. **Which of the following Linux command has incorrect syntax?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936]*  
    (a) cat sample.txt | grep -v a | sort - r  
    (b) chown:group3 File 1  
    (c) chmoda+rx viewer.sh  
@@ -3590,7 +3791,7 @@
 
    </details>
 
-13. **Which UNIX/Linux command is used to make all files and sub-directories in the directory "progs" executable by all users?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
+14. **Which UNIX/Linux command is used to make all files and sub-directories in the directory "progs" executable by all users?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
    (a) chmod -R a+x progs  
    (b) chmod -R 222 progs  
    (c) chmod -X a+x progs  
@@ -3625,7 +3826,7 @@
 
    </details>
 
-14. **What command is used to remove files UNIX?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+15. **What command is used to remove files UNIX?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
    A) dm  
    B) rm  
    C) delete  
@@ -3660,7 +3861,7 @@
 
    </details>
 
-15. **In UNIX, the login prompt can be changed by changing the content of the file-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
+16. **In UNIX, the login prompt can be changed by changing the content of the file-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
    A) gettydefs  
    B) contrab  
    C) inittab  
@@ -3688,7 +3889,7 @@
 
    </details>
 
-16. **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 583]*  
+17. **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 583]*  
    A) nice  
    B) cron  
    C) date and time  
@@ -4095,7 +4296,41 @@
 
    </details>
 
-8. **Which one of the following is the deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+8. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?[ ৬টি একই ধরনের Resource এবং প্রতিটি Process সর্বোচ্চ ২টি Resource চাইতে পারে—কোন N-এ Deadlock হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options.** With 6 resources and at most 2 per process, deadlock becomes possible only when N ≥ 6, and every printed value (1, 2, 3, 4) is below that.
+
+   *Deadlock* happens when every process holds some resources and waits for more, and no free resource is left to let anyone finish.
+
+   The worst case is when each process holds one less than its maximum need, here 2 − 1 = 1 resource each. Then:
+   - Resources held = N × 1 = N.
+   - Deadlock is impossible if at least one extra resource is free: $6 \ge N(2-1) + 1$, i.e. $N \le 5$.
+   - With N = 6, all 6 resources are held (one each), each process waits for a second one, and none is free → deadlock.
+
+   Checking the options:
+   - **N = 1, 2, 3:** total demand is at most 6, so every process can always get 2. No deadlock.
+   - **N = 4:** in the worst case 4 resources are held and 2 are free. One process gets its second resource, finishes and releases both. No deadlock.
+
+   This question comes from GATE CS 2015 (Set 2), which printed the same four options (1, 2, 3, 4), so the question itself is defective. Answer keys usually mark option (d): GeeksforGeeks gives (d) 4 using the test "2N > 6", but that only shows that total demand is bigger than supply, not that deadlock can occur. Testbook and Examside instead changed option (d) to 6, the value that really can deadlock.
+
+   **Remember for the exam**
+   - Deadlock-free condition: $R \ge \sum_{i}(\text{max}_i - 1) + 1$. With n processes each needing k: $R \ge n(k-1) + 1$.
+   - Minimum resources to avoid deadlock for n processes needing k each: $n(k-1) + 1$.
+   - Maximum processes that are always safe: $\lfloor (R - 1)/(k - 1) \rfloor$; here (6 − 1)/1 = 5.
+   - Four Coffman conditions: mutual exclusion, hold and wait, no preemption, circular wait.
+
+   </details>
+
+9. **Which one of the following is the deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) banker’s algorithm  
    b) round-robin algorithm  
    c) Elevator algorithm  
@@ -4131,7 +4366,7 @@
 
    </details>
 
-9. **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+10. **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Deadlock prevention  
    b) Timeout  
    c) Deadlock detection and recovery  
@@ -4169,7 +4404,7 @@
 
    </details>
 
-10. **A system has 12 magnetic tape drives and 3 processes: PO, PI, and P2. Process PO requires 10 tape drives, P1 requires 4 and P2 requires 9 tape drives. The current allocation tape drives of processes P0, PI and P2 is 5, 2, 2, respectively. Which of the following sequence is a safe sequence?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+11. **A system has 12 magnetic tape drives and 3 processes: PO, PI, and P2. Process PO requires 10 tape drives, P1 requires 4 and P2 requires 9 tape drives. The current allocation tape drives of processes P0, PI and P2 is 5, 2, 2, respectively. Which of the following sequence is a safe sequence?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) P0, PI, P2  
    b) P1, P2, P0  
    c) P2, P0, P1  
@@ -4215,7 +4450,7 @@
 
    </details>
 
-11. **A computer system has 6 type drives and each process may need 3 type drives. What is the maximum number of processes than is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+12. **A computer system has 6 type drives and each process may need 3 type drives. What is the maximum number of processes than is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
    a) 4  
    b) 3  
    c) 2  
@@ -4252,50 +4487,6 @@
    | Maximum need per process | $k = \lfloor (R+N-1)/N \rfloor$ |
 
    - Example: 3 processes each needing 2 resources → minimum 3(1) + 1 = 4 resources.
-
-   </details>
-
-12. **Consider the following table named “Course”-**  
-    | Course Title | Content |  
-    |---|---|  
-    | Web Programming | Python, CSS, JS |  
-    **What is the main problem/anomalies in the Course table?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
-   a) Attribute name is not correct  
-   b) Table is larger  
-   c) Attribute has multiple value  
-   d) It has functional dependency
-
-   answer: c — Attribute has multiple value  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Attribute has multiple value.** The `Content` column stores three values (Python, CSS, JS) in one cell, so the table breaks First Normal Form.
-
-   *First Normal Form (1NF)* says every cell of a table must hold one **atomic** (single, indivisible) value. An attribute that holds a list of values is called a *multivalued attribute*. Storing a list in one cell causes problems: you cannot easily search for courses that teach "CSS", updating one item means rewriting the whole string, and counting topics needs string parsing. The fix is to give each value its own row:
-
-   | Course Title | Content |
-   |---|---|
-   | Web Programming | Python |
-   | Web Programming | CSS |
-   | Web Programming | JS |
-
-   Why the other options are wrong:
-
-   - (a) The attribute names are fine; naming is not a normalization anomaly.
-   - (b) Table size is not the problem; the table is actually tiny.
-   - (d) Having a functional dependency is normal in every table; it is not an anomaly by itself.
-
-   **Remember for the exam**
-
-   | Normal form | Rule |
-   |---|---|
-   | 1NF | every cell holds an atomic value; no repeating groups |
-   | 2NF | 1NF + no partial dependency on part of a composite key |
-   | 3NF | 2NF + no transitive dependency (non-key → non-key) |
-   | BCNF | for every FD X → Y, X is a super key |
-
-   - The three anomalies normalization removes: insertion, update and deletion anomalies.
 
    </details>
 
@@ -4814,7 +5005,7 @@
 
    </details>
 
-## Process Synchronization (4)
+## Process Synchronization (6)
 
 1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
    (a) mutual exclusion  
@@ -4924,7 +5115,86 @@
 
    </details>
 
-4. **Which criterion is not mandatory for a solution of a critical section problem?** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+4. **A critical section is a program segment—[ ক্রিটিক্যাল সেকশন (Critical section) হলো একটি প্রোগ্রাম সেগমেন্ট— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+   (a) which should run in a certain specified amount of time  
+   (b) which avoids deadlocks  
+   (c) where shared resources are accessed  
+   (d) where semaphore (wait and signal) operations occur
+
+   answer: c — where shared resources are accessed  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) where shared resources are accessed.** A *critical section* is the part of a program that reads or writes shared data (a shared variable, file, printer and so on), so only one process may run it at a time.
+
+   When two processes change the same data at the same moment, the result can depend on who runs first. This bug is called a *race condition*. To stop it, every process wraps its shared-data code like this:
+
+   ![Process loop with entry section, critical section, exit section and remainder section](images/operating-system-critical-section-entry-exit-block-diagram.webp)
+   *Figure: Structure of a process around its critical section. Source: GeeksforGeeks.*
+
+   The *entry section* asks permission (for example a lock or semaphore wait), the critical section uses the shared resource, and the *exit section* releases permission.
+
+   Why the others are wrong:
+   - **(a)** a time limit describes real-time tasks, not a critical section.
+   - **(b)** a critical section does not avoid deadlock by itself; bad locking around it can even cause deadlock.
+   - **(d)** semaphore `wait` and `signal` run in the entry and exit sections that *protect* the critical section, not in the critical section itself.
+
+   This is GATE CS 1996, and its key is (c).
+
+   **Remember for the exam**
+   - A correct solution to the critical-section problem must give: **mutual exclusion**, **progress** and **bounded waiting**.
+   - Tools: semaphores, mutex locks, monitors, Peterson's algorithm (two processes), test-and-set.
+   - Binary semaphore ≈ mutex (values 0/1); counting semaphore allows several users.
+   - `wait()` = P = down; `signal()` = V = up.
+
+   </details>
+
+5. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on the semaphore. The resulting value of the semaphore is—[ Semaphore শুরুতে ১০ ছিল। ৬টি wait এবং ৪টি signal অপারেশন হলে শেষ মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+   (a) 0  
+   (b) 10  
+   (c) 8  
+   (d) 12
+
+   answer: c — 8  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 8.** Each wait (P) lowers the semaphore by 1 and each signal (V) raises it by 1. So the final value is 10 − 6 + 4 = 8.
+
+   **What a semaphore is:** a *semaphore* is an integer variable used to control access to a shared resource by many processes. It has two operations:
+
+   - **wait()** (also called **P** or down) — decreases the value by 1. If the value is 0, the process waits (blocks).
+   - **signal()** (also called **V** or up) — increases the value by 1 and may wake a waiting process.
+
+   A **counting semaphore** can hold any non-negative value. Its starting value is the number of identical resource copies (here, 10).
+
+   **Working:**
+
+   - Start: 10
+   - After 6 waits: 10 − 6 = 4
+   - After 4 signals: 4 + 4 = **8**
+
+   The value never reached 0, so no process blocked during these operations.
+
+   **Why the other options are wrong:**
+
+   - (a) 0 — would need 10 more waits than signals.
+   - (b) 10 — would need waits and signals to be equal.
+   - (d) 12 — adds the waits and subtracts the signals, the wrong way round.
+
+   **Remember for the exam:**
+
+   - Final value = **initial − (number of P) + (number of V)**.
+   - Same question in GATE CS 1998: initial 10, 6 P, 4 V → answer 8.
+   - Reverse form: initial 7, 20 P, x V, final 5 → 7 − 20 + x = 5 → x = 18.
+   - **Binary semaphore** (mutex-like): value only 0 or 1. **Counting semaphore**: any non-negative value.
+   - P comes from Dutch *proberen* (to test), V from *verhogen* (to increase) — names given by Dijkstra.
+
+   </details>
+
+6. **Which criterion is not mandatory for a solution of a critical section problem?** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
    (a) Mutual exclusion  
    (b) Bounded waiting  
    (c) Circular waiting  

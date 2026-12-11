@@ -1,28 +1,27 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 467 questions
+**Table of Contents** — 13 subtopics · 469 questions
 
-- [Application Layer Protocols (95)](#application-layer-protocols-95)
-- [Networking Fundamentals & Terminology (90)](#networking-fundamentals--terminology-90)
+- [Application Layer Protocols (97)](#application-layer-protocols-97)
+- [Networking Fundamentals & Terminology (80)](#networking-fundamentals--terminology-80)
   - [Core Networking Concepts & Protocols (68)](#core-networking-concepts--protocols-68)
   - [Network Types & Topology (12)](#network-types--topology-12)
-  - [Off-topic / Misplaced Content (10)](#off-topic--misplaced-content-10)
-- [Network Devices & Configuration (56)](#network-devices--configuration-56)
-- [Subnetting & IP Addressing (53)](#subnetting--ip-addressing-53)
+- [Network Devices & Configuration (57)](#network-devices--configuration-57)
+- [Subnetting & IP Addressing (55)](#subnetting--ip-addressing-55)
 - [OSI & TCP-IP Model (31)](#osi--tcp-ip-model-31)
-- [Wireless & Mobile Communication (27)](#wireless--mobile-communication-27)
+- [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
+- [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
 - [Physical Layer & Transmission Media (25)](#physical-layer--transmission-media-25)
-- [Multiplexing & Data Rate (24)](#multiplexing--data-rate-24)
+- [IPv6 Addressing (20)](#ipv6-addressing-20)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
 - [Routing Protocols (19)](#routing-protocols-19)
-- [IPv6 Addressing (19)](#ipv6-addressing-19)
-- [Error Detection & Correction (5)](#error-detection--correction-5)
+- [Error Detection & Correction (6)](#error-detection--correction-6)
 - [Switching Techniques (4)](#switching-techniques-4)
 
 <!-- TOC END -->
 
 ---
 
-## Application Layer Protocols (95)
+## Application Layer Protocols (97)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
@@ -1031,7 +1030,76 @@
 
    </details>
 
-33. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+33. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: SMTP (Simple Mail Transfer Protocol).** SMTP is the protocol used to *send* e-mail from a mail client to a mail server and from one mail server to another.
+
+   A **protocol** is a set of rules that two computers follow to talk to each other. E-mail uses two kinds of protocol:
+
+   - a **push** protocol to send and forward mail — this is SMTP;
+   - a **pull** protocol to fetch mail from your mailbox to your device — this is POP3 or IMAP.
+
+   So when you click "Send", your mail program uses SMTP to hand the message to your mail server. That server uses SMTP again to pass it to the receiver's mail server. The receiver then reads it with POP3 or IMAP (or through a web page using HTTP, as in Gmail's website).
+
+   **Remember for the exam**
+
+   | Protocol | Job | Default port |
+   |---|---|---|
+   | SMTP | send / relay mail | 25 (587 for submission, 465 with SSL) |
+   | POP3 | download mail, usually deletes it from server | 110 (995 with SSL) |
+   | IMAP | read mail while keeping it on the server, syncs many devices | 143 (993 with SSL) |
+   | MIME | lets mail carry attachments, images, non-English text | — |
+   | HTTP/HTTPS | webmail access in a browser | 80 / 443 |
+
+   - SMTP is an application-layer protocol that runs over **TCP**.
+   - SMTP carries only 7-bit ASCII text by itself; MIME is the extension that allows attachments.
+
+   </details>
+
+34. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: DHCP (Dynamic Host Configuration Protocol) is a network protocol that automatically gives each device joining a network its IP address and other network settings.**
+
+   **What it is:** DHCP is an application-layer protocol that works in a *client-server* model. A DHCP server keeps a pool of free IP addresses. When a device (the client) joins the network, the server lends it an address for a fixed time, called a *lease*. DHCP runs over UDP — the server listens on port 67 and the client uses port 68.
+
+   **What it does (its work):**
+
+   - Gives the device a unique **IP address**.
+   - Gives the **subnet mask** (which part of the address is the network).
+   - Gives the **default gateway** (the router used to reach other networks).
+   - Gives the **DNS server** addresses (used to turn names like example.com into IP addresses).
+   - Manages leases: an address is renewed while in use and returned to the pool when released, so addresses are reused.
+   - Prevents mistakes: no manual typing, and no two devices get the same address (no IP conflict).
+
+   **How it works — the DORA process:**
+
+   ![Timeline between a DHCP client and server showing DISCOVER, OFFER, REQUEST and ACKNOWLEDGE messages in order](images/computer-networks-dhcp-dora-session.png)
+   *Figure: The four DHCP messages (DORA). Source: Wikimedia Commons.*
+
+   - **Discover** — the client broadcasts "is there a DHCP server?"
+   - **Offer** — a server replies with a free IP address and settings.
+   - **Request** — the client asks to take that offered address.
+   - **Acknowledge** — the server confirms, and the lease starts.
+
+   **Remember for the exam**
+
+   | Item | Fact |
+   |---|---|
+   | Full form | Dynamic Host Configuration Protocol |
+   | Transport / ports | UDP 67 (server), 68 (client) |
+   | Message order | Discover → Offer → Request → Acknowledge (DORA) |
+   | Older protocol it replaced | BOOTP |
+   | Address when no DHCP server answers (Windows) | APIPA 169.254.x.x |
+
+   </details>
+
+35. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) Fine Transfer Protocol  
    b) File Transfer Protocol  
    c) First Transfer Protocol  
@@ -1058,7 +1126,7 @@
 
    </details>
 
-34. **What does stands for HTTPs?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+36. **What does stands for HTTPs?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) Hyper Text Transfer Protocol Secure  
    b) Hyper Text Transfer Protocol System  
    c) Hyper Text Transfer Packet System  
@@ -1087,7 +1155,7 @@
 
    </details>
 
-35. **Which of the following is commonly used to remotely access a computer system?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+37. **Which of the following is commonly used to remotely access a computer system?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a HTTP  
    b) FTP  
    c) SSH  
@@ -1119,7 +1187,7 @@
 
    </details>
 
-36. **Which of the following protocols is used for receiving e-mails?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+38. **Which of the following protocols is used for receiving e-mails?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    a) SMTP  
    b) POP3  
    c) HTTP  
@@ -1148,7 +1216,7 @@
 
    </details>
 
-37. **What is the port address of Oracle Database?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+39. **What is the port address of Oracle Database?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 1520  
    (b) 1521  
    (c) 1522  
@@ -1179,7 +1247,7 @@
 
    </details>
 
-38. **What is the port address of FTP protocol?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+40. **What is the port address of FTP protocol?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) 21  
    (b) 23  
    (c) 80  
@@ -1208,7 +1276,7 @@
 
    </details>
 
-39. **DNS port number is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+41. **DNS port number is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) 63  
    (খ) 21  
    (গ) 53  
@@ -1236,7 +1304,7 @@
 
    </details>
 
-40. **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+42. **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) CCNA  
    (খ) WWW3  
    (গ) ICANN  
@@ -1269,7 +1337,7 @@
 
    </details>
 
-41. **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
+43. **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
    (ক) DHCP  
    (খ) IP  
    (গ) RFC  
@@ -1298,7 +1366,7 @@
 
    </details>
 
-42. **In an email address "abc@xxx.bd", the portion 'xxx' indicate** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+44. **In an email address "abc@xxx.bd", the portion 'xxx' indicate** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Domain name  
    (খ) TCPAP layer name  
    (গ) Domain type  
@@ -1329,7 +1397,7 @@
 
    </details>
 
-43. **Which protocol assigns IP addresses to clients connected to the Internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+45. **Which protocol assigns IP addresses to clients connected to the Internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (a) DHCP  
    (b) IP  
    (c) RFC  
@@ -1358,7 +1426,7 @@
 
    </details>
 
-44. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+46. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Dynamic Host Control Protocol  
    b) Distributed Host Configuration Protocol  
    c) Dynamic Host Configuration Protocol  
@@ -1387,7 +1455,7 @@
 
    </details>
 
-45. **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+47. **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) DNS updater  
    b) DNS resolver  
    c) DNS handler  
@@ -1418,7 +1486,7 @@
 
    </details>
 
-46. **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
+48. **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
    (a) Authoritative  
    (b) Recursive  
    (c) Unauthoritative  
@@ -1446,7 +1514,7 @@
 
    </details>
 
-47. **An email contains a textual birthday greeting, a picture of a cake, and a song. The order is not important. What is the Content-type?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
+49. **An email contains a textual birthday greeting, a picture of a cake, and a song. The order is not important. What is the Content-type?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
    (a) Multipart/digest  
    (b) Multipart/alternative  
    (c) Multipart/mixed  
@@ -1480,7 +1548,7 @@
 
    </details>
 
-48. **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
+50. **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
    (a) NAT  
    (b) DHCP  
    (c) CIDR  
@@ -1511,7 +1579,7 @@
 
    </details>
 
-49. **Which of the following services uses both TCP and UDP ports?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+51. **Which of the following services uses both TCP and UDP ports?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
    (a) DNS  
    (b) TFTP  
    (c) SSH  
@@ -1542,7 +1610,7 @@
 
    </details>
 
-50. **What is the full form of SMTP?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
+52. **What is the full form of SMTP?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
    a. Single Mail Text Protocol  
    b. Single Mail Transfer Problem  
    c. Simple Mail Transfer Protocol  
@@ -1571,7 +1639,7 @@
 
    </details>
 
-51. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+53. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a. ARP  
    b. RIP  
    c. SMTP  
@@ -1604,7 +1672,7 @@
 
    </details>
 
-52. **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+54. **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. TCP  
    b. ARP  
    c. ICMP  
@@ -1633,7 +1701,7 @@
 
    </details>
 
-53. **A receiving host has failed to receive all of the segments that is should acknowledge what can the host do the improve the reliability of this communication session?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+55. **A receiving host has failed to receive all of the segments that is should acknowledge what can the host do the improve the reliability of this communication session?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
    a. Send a different source port number  
    b. Restart the virtual circuit  
    c. Decrease the sequence number  
@@ -1662,7 +1730,7 @@
 
    </details>
 
-54. **Which symbol must remain in e-mail address?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+56. **Which symbol must remain in e-mail address?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. $  
    খ. N  
    গ. @  
@@ -1691,7 +1759,7 @@
 
    </details>
 
-55. **নিচের কোনটি E-mail protocol?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+57. **নিচের কোনটি E-mail protocol?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) SMTP  
    B) USB  
    C) IOT  
@@ -1719,7 +1787,7 @@
 
    </details>
 
-56. **E-mail service এর সাথে সম্পর্কযুক্ত কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+58. **E-mail service এর সাথে সম্পর্কযুক্ত কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Telnet  
    B) SSH  
    C) DHCP  
@@ -1747,7 +1815,7 @@
 
    </details>
 
-57. **FTP protocol নিচের কোনটি ব্যবহার করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
+59. **FTP protocol নিচের কোনটি ব্যবহার করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
    A) IP  
    B) TCP  
    C) UDP  
@@ -1780,7 +1848,7 @@
 
    </details>
 
-58. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+60. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    A1: Send an email from a mail client to a mail server  
    A2: download an email from mailbox server to a mail client  
    A3: Checking email in a web browser  
@@ -1817,7 +1885,7 @@
 
    </details>
 
-59. **Which one of the following is the default port of HTTP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+61. **Which one of the following is the default port of HTTP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
    a) 23  
    b) 25  
    c) 80  
@@ -1856,7 +1924,7 @@
 
    </details>
 
-60. **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+62. **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
    a) Dynamic Host Control Protocol  
    b) Domain Host Configuration Protocol  
    c) Distributed Host Configuration Protocol  
@@ -1884,7 +1952,7 @@
 
    </details>
 
-61. **When a web browser interacts with a web server, which of the following actions takes place first?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+63. **When a web browser interacts with a web server, which of the following actions takes place first?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    (a) The web browser requests a webpage using HTTP  
    (b) The web browser establishes a TCP connection with the web server  
    (c) The web server sends the requested webpage using HTTP  
@@ -1914,7 +1982,7 @@
 
    </details>
 
-62. **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 996]*  
+64. **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 996]*  
    a) Segment  
    b) Datagram  
    c) Message  
@@ -1951,7 +2019,7 @@
 
    </details>
 
-63. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+65. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) Universal Resource Locator  
    b) Uniform Resource Locator  
    c) Unique Resource Locator  
@@ -1978,7 +2046,7 @@
 
    </details>
 
-64. **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+66. **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) Unicast  
    B) Multicast  
    C) Broadcast  
@@ -2009,7 +2077,7 @@
 
    </details>
 
-65. **Email service এর সাথে কোনটি সম্পৃক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+67. **Email service এর সাথে কোনটি সম্পৃক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) Telnet  
    B) SMTP  
    C) SSH  
@@ -2042,7 +2110,7 @@
 
    </details>
 
-66. **কোনটি UDP protocol use করে?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+68. **কোনটি UDP protocol use করে?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) SMTP  
    B) HTTP  
    C) DNS  
@@ -2069,7 +2137,7 @@
 
    </details>
 
-67. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 449], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
+69. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 449], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
    A) HTTP  
    B) SMTP  
    C) DNS  
@@ -2097,7 +2165,7 @@
 
    </details>
 
-68. **POP3 is a protocol for-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 478], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+70. **POP3 is a protocol for-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 478], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) Email Sending  
    B) Email Composing  
    C) Email Receiving  
@@ -2127,7 +2195,7 @@
 
    </details>
 
-69. **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 484]*  
+71. **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 484]*  
    A) WINS Server  
    B) WINS Power  
    C) DHCP Server  
@@ -2155,7 +2223,7 @@
 
    </details>
 
-70. **Which one is used in FTP protocol?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+72. **Which one is used in FTP protocol?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
    (a) IP  
    (b) TCP  
    (c) UDP  
@@ -2182,7 +2250,7 @@
 
    </details>
 
-71. **Which one is working IP-mapping from domain name?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
+73. **Which one is working IP-mapping from domain name?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
    (a) HTTP  
    (b) SMTP  
    (c) DNS  
@@ -2210,7 +2278,7 @@
 
    </details>
 
-72. **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+74. **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    A) DHCP Server  
    B) Web Server  
    C) DNS Server  
@@ -2239,7 +2307,7 @@
 
    </details>
 
-73. **To cheek to see of the Web server you are trying to reach is available or is down, which command line utility should you use?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+75. **To cheek to see of the Web server you are trying to reach is available or is down, which command line utility should you use?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) PING  
    B) ICS  
    C) Telnet  
@@ -2273,7 +2341,7 @@
 
    </details>
 
-74. **Which of the following protocol used TCP and UDP ports?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+76. **Which of the following protocol used TCP and UDP ports?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) FTP  
    B) SMTP  
    C) Telnet  
@@ -2312,7 +2380,7 @@
 
    </details>
 
-75. **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+77. **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
    A) 1.1.1.1  
    B) 255.255.255.255  
    C) 127.0.0.0  
@@ -2341,7 +2409,7 @@
 
    </details>
 
-76. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
+78. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
    A) Physical layer  
    B) Data Link Layer  
    C) Application layer  
@@ -2375,7 +2443,7 @@
 
    </details>
 
-77. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+79. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) 7  
    B) 5  
    C) 3  
@@ -2412,7 +2480,7 @@
 
    </details>
 
-78. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+80. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) WWW  
    B) RSA  
    C) ftp  
@@ -2439,7 +2507,7 @@
 
    </details>
 
-79. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+81. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) telnet 192.168.1.1  
    B) ping 192.168.1.1  
    C) tracert 192.168.1.1  
@@ -2467,7 +2535,7 @@
 
    </details>
 
-80. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [ICB Assistant Programmer 2017 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
+82. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [ICB Assistant Programmer 2017 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
    A) SMTP  
    B) Telnet  
    C) FTP  
@@ -2506,7 +2574,7 @@
 
    </details>
 
-81. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
+83. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
    A) Web server  
    B) Database server  
    C) DNS server  
@@ -2534,7 +2602,7 @@
 
    </details>
 
-82. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1034], [ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
+84. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1034], [ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
    A) Net flow  
    B) WCCP  
    C) IP SLA  
@@ -2564,7 +2632,7 @@
 
    </details>
 
-83. **Email is a protocol of the following layer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+85. **Email is a protocol of the following layer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) Physical Layer  
    B) Datalink layer  
    C) Application Layer  
@@ -2597,7 +2665,7 @@
 
    </details>
 
-84. **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+86. **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) 1.1.1.1  
    B) 255.255.255.0  
    C) 127.0.0.0  
@@ -2625,7 +2693,7 @@
 
    </details>
 
-85. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+87. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) WWW  
    B) RSA  
    C) https  
@@ -2653,7 +2721,7 @@
 
    </details>
 
-86. **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+88. **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) 7  
    B) 5  
    C) 3  
@@ -2686,7 +2754,7 @@
 
    </details>
 
-87. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+89. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) Email Sending  
    B) Email Receiving  
    C) Email Composing  
@@ -2719,7 +2787,7 @@
 
    </details>
 
-88. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
+90. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
    A) Name server Records  
    B) Hostname-to-address records  
    C) Hostname Aliases  
@@ -2754,7 +2822,7 @@
 
    </details>
 
-89. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+91. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. 23  
    b. 22  
    c. 21  
@@ -2791,7 +2859,7 @@
 
    </details>
 
-90. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+92. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. SNMP  
    b. SSH  
    c. DNS  
@@ -2819,7 +2887,7 @@
 
    </details>
 
-91. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+93. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Server  
    b. Workstation  
    c. Hub  
@@ -2853,7 +2921,7 @@
 
    </details>
 
-92. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+94. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Simple Mail Transport protocol  
    b. Simple Mailer Transport protocol  
    c. Single Mail Transfer Protocol  
@@ -2886,7 +2954,7 @@
 
    </details>
 
-93. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+95. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Voice Over Internet Protocol  
    b. Voice Over Instant Protocol  
    c. Variable Optical Internet Protocol  
@@ -2917,7 +2985,7 @@
 
    </details>
 
-94. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+96. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) FTP  
    (b) SMTP  
    (c) HTTP  
@@ -2948,7 +3016,7 @@
 
    </details>
 
-95. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+97. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
    (a) Routing  
    (b) DNS resolution  
    (c) Caching  
@@ -2977,7 +3045,7 @@
 
    </details>
 
-## Networking Fundamentals & Terminology (90)
+## Networking Fundamentals & Terminology (80)
 
 ### Core Networking Concepts & Protocols (68)
 
@@ -5702,335 +5770,7 @@
 
    </details>
 
-### Off-topic / Misplaced Content (10)
-
-1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
-   (a) You cannot count ________ him to get the job done.  
-   (b) We must adapt ourselves ________ all circumstances.  
-   (c) No sooner had I seen the bird ________ it flew away.  
-   (d) He speaks ________ he were a scientist. (e) If I ________ you, I wouldn't risk it.
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   This is a written fill-in-the-blanks item from an English section, so there is no single option letter. The answers are: **(a) on, (b) to, (c) than, (d) as if, (e) were.**
-
-   Each blank tests a fixed phrase or a fixed grammar pattern:
-
-   - **(a) You cannot count *on* him to get the job done.** "Count on someone" means to depend on or trust someone. The preposition is always *on*.
-   - **(b) We must adapt ourselves *to* all circumstances.** The verb "adapt" takes *to*: adapt to a situation, adapt oneself to change.
-   - **(c) No sooner had I seen the bird *than* it flew away.** "No sooner ... than" is a fixed pair meaning "immediately after". Never use "when" or "then" after "no sooner". Note the inverted word order: *had I seen*.
-   - **(d) He speaks *as if* he were a scientist.** "As if" (or "as though") introduces an imagined or untrue situation. He is not really a scientist, so the unreal form *were* follows.
-   - **(e) If I *were* you, I wouldn't risk it.** This is the *subjunctive* for an impossible or imaginary situation. Formal English uses *were* for every subject, including *I*.
-
-   **Remember for the exam**
-   - Paired phrases: *hardly / scarcely ... when*, *no sooner ... than*, *not only ... but also*, *either ... or*, *neither ... nor*.
-   - Unreal present: *If I were*, *I wish I were*, *as if he were*, *It is high time we went*.
-   - Common preposition pairs: *depend on*, *rely on*, *adapt to*, *adjust to*, *object to*, *prefer A to B*.
-
-   </details>
-
-2. **On a 2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road. [ একটি ২ কিমি রাস্তার পাশে সমান দূরত্বে মোট ২০১টি গাছ লাগানো হয়েছে। যদি ৫০ কিমি রাস্তার পাশে একই ধরণের গাছ লাগানো হয়, যেখানে দুটি গাছের মধ্যে দূরত্ব একই থাকে, কতটি গাছ লাগানো হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) 501  
-   (b) 1000  
-   (c) 5000  
-   (d) 5001
-
-   answer: d — 5001  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 5001.** The trees on the 2 km road are 10 m apart, so a 50 km road has 5000 gaps of 10 m, which needs 5001 trees.
-
-   When trees are planted in a straight line with one tree at each end, the number of gaps is always one less than the number of trees:
-
-   $$\text{gaps} = \text{trees} - 1$$
-
-   Step 1: On the 2 km road, 201 trees make 201 - 1 = 200 gaps.
-
-   Step 2: 2 km = 2000 m, so each gap = 2000 / 200 = **10 m**.
-
-   Step 3: The 50 km road = 50,000 m. Number of gaps = 50,000 / 10 = **5000**.
-
-   Step 4: Trees = gaps + 1 = 5000 + 1 = **5001**.
-
-   **Why the other options are wrong**
-   - **(a) 501:** this would mean a gap of 100 m, ten times too large.
-   - **(b) 1000:** has no link to the 10 m spacing.
-   - **(c) 5000:** counts the gaps only and forgets the extra tree at the start of the road.
-
-   **Remember for the exam**
-   - Straight line, trees at both ends: trees = length / gap + 1.
-   - Straight line, tree at only one end: trees = length / gap.
-   - Closed loop (round a circular park or a square field): trees = perimeter / gap (no +1).
-   - Both sides of the road: double the one-side answer.
-
-   </details>
-
-3. **Which of the following ecosystem covers the largest area of the earth’s surface?[ পৃথিবীর সর্বাধিক এলাকা আচ্ছাদিত ইকোসিস্টেম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
-   (a) Desert Ecosystem  
-   (b) Grassland Ecosystem  
-   (c) Mountain Ecosystem  
-   (d) Marine Ecosystem
-
-   answer: d — Marine Ecosystem  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Marine Ecosystem.** Oceans and seas cover about 71% of the earth's surface, so the marine ecosystem is the largest ecosystem on earth.
-
-   An *ecosystem* is a community of living things together with their non-living surroundings (water, soil, air, sunlight). The *marine ecosystem* includes the oceans, seas, coral reefs, estuaries and salt marshes. It covers more than seven-tenths of the planet's surface and holds over 97% of all the water on earth. It also produces a large share of the world's oxygen through tiny plants called *phytoplankton*.
-
-   **Why the other options are wrong**
-   - **(a) Desert Ecosystem:** deserts cover about one-third of the *land*, which is far less than the oceans.
-   - **(b) Grassland Ecosystem:** grasslands cover roughly a quarter to a third of the land surface only.
-   - **(c) Mountain Ecosystem:** mountains cover only about a quarter of the land area.
-
-   **Remember for the exam**
-   - Water covers about 71% of earth; land about 29%.
-   - The Pacific is the largest and deepest ocean; the Mariana Trench is the deepest point.
-   - Largest land ecosystem (biome): the *taiga* (boreal forest); largest hot desert: Sahara; largest desert overall: Antarctica.
-   - The Sundarbans is the largest mangrove forest in the world.
-
-   </details>
-
-4. **What does Cross-validation mean in AI?[ AI-তে ক্রস-ভ্যালিডেশন (Cross-validation) বলতে কী বোঝায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) The process of training a model on a neural network  
-   (b) The process of training model on multiple datasets  
-   (c) The process of splitting data into training and testing sets  
-   (d) The technique for evaluating model performance using multiple subsets of data
-
-   answer: d — The technique for evaluating model performance using multiple subsets of data  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) The technique for evaluating model performance using multiple subsets of data.** Cross-validation tests a model several times on different parts of the data and averages the results, to see how well it will work on new, unseen data.
-
-   In machine learning, a model can *overfit*: it memorises the training data but performs badly on new data. Cross-validation checks for this. In the most common form, *k-fold cross-validation*, the data is split into k equal parts called *folds*. The model is trained on k-1 folds and tested on the remaining fold. This is repeated k times so that every fold is used once for testing. The k scores are then averaged. This gives a more reliable estimate than testing on just one split.
-
-   **Why the other options are wrong**
-   - **(a) Training a model on a neural network:** cross-validation is an evaluation method for any model, not training a neural network.
-   - **(b) Training a model on multiple datasets:** it uses different subsets of *one* dataset, and its aim is evaluation, not just training.
-   - **(c) Splitting data into training and testing sets:** that is the simple *holdout* method; cross-validation repeats the split many times.
-
-   **Remember for the exam**
-
-   | Method | Idea |
-   |---|---|
-   | Holdout | One split, e.g. 80% train / 20% test |
-   | k-fold | k splits; k = 5 or 10 is common |
-   | Stratified k-fold | Each fold keeps the same class ratio |
-   | LOOCV | Each single sample is the test set once |
-
-   - Purpose: detect overfitting and help choose hyperparameters.
-
-   </details>
-
-5. **What is the name of American built spacecraft landed in the lunar's southern polar region on February 22, 2024? [ ২২শে ফেব্রুয়ারি ২০২৪ সালে চাঁদের দক্ষিণ মেরু অঞ্চলে অবতরণকারী আমেরিকান মহাকাশযানটির নাম কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
-   (a) Apollo-17  
-   (b) Odysseus  
-   (c) Chandrayaan-3  
-   (d) Luna-25
-
-   answer: b — Odysseus  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Odysseus.** Odysseus, the Nova-C lander built by the US company Intuitive Machines (mission IM-1), landed near the Moon's south pole on 22 February 2024.
-
-   Odysseus was launched on 15 February 2024 on a SpaceX Falcon 9 rocket from the Kennedy Space Center. It flew under NASA's *Commercial Lunar Payload Services (CLPS)* programme, which pays private companies to carry NASA instruments to the Moon. It touched down near the crater Malapert A, close to the lunar south pole. It was the first soft landing on the Moon by a private company and the first American lunar landing since Apollo 17 in 1972. The lander tipped onto its side on landing but still sent back data.
-
-   **Why the other options are wrong**
-   - **(a) Apollo-17:** NASA's last crewed Moon landing, in December 1972, not 2024.
-   - **(c) Chandrayaan-3:** an *Indian* (ISRO) mission that landed near the south pole on 23 August 2023.
-   - **(d) Luna-25:** a *Russian* mission that crashed on the Moon in August 2023.
-
-   **Remember for the exam**
-   - First country to soft-land near the lunar south pole: India (Chandrayaan-3, 2023); lander Vikram, rover Pragyan.
-   - Japan's SLIM landed in January 2024 (fifth country to land on the Moon).
-   - China's Chang'e-6 (June 2024) brought back the first samples from the Moon's far side.
-   - Apollo 11 (1969): first humans on the Moon — Neil Armstrong and Buzz Aldrin.
-
-   </details>
-
-6. **The Manager said, “Well, what can I do for you?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) The Manager asked what he could do for him.  
-   (b) The Manager wondered what he could do for him.  
-   (c) The Manager wanted to know what he could do for him.  
-   (d) The Manager said that he could do anything for him.
-
-   answer: c — The Manager wanted to know what he could do for him.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) The Manager wanted to know what he could do for him.** The direct speech is a *wh-question* that starts with the filler word "Well", so in indirect speech it becomes a plain statement introduced by a question verb such as "wanted to know".
-
-   When we change a question into indirect (reported) speech, we follow a few fixed steps:
-
-   - **Reporting verb:** "said" changes to a question verb — *asked*, *enquired* or *wanted to know*.
-   - **Filler words** like "Well", "Oh", "Yes" are dropped. Bangladeshi grammar books treat an opening "Well" before a question as a sign of polite interest, so they prefer *wanted to know*.
-   - **Word order:** the question becomes a statement: "what **can I** do" → "what **he could** do". No question mark.
-   - **Tense / modal:** *can* → *could* (the reporting verb is in the past).
-   - **Person:** *I* → *he* (the Manager), *you* → *him* (the listener).
-
-   **Why the other options are wrong**
-   - **(a) asked** – grammatically acceptable too, but it ignores the "Well"; the exam key prefers (c).
-   - **(b) wondered** – "wonder" means asking oneself, not asking another person.
-   - **(d) said that he could do anything** – changes the meaning; the Manager asked a question, he did not make a promise.
-
-   **Remember for the exam**
-
-   | Direct speech | Indirect speech |
-   |---|---|
-   | can / will / may | could / would / might |
-   | Wh-question | asked / wanted to know + wh-word + statement order |
-   | Yes/no question | asked + if / whether |
-   | "Well", "Oh" (fillers) | dropped |
-
-   </details>
-
-7. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
-   (a) 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
-   (b) A Computer works with Hexa-Decimal number system  
-   (c) A 32-bit system can access 232 memory addresses  
-   (d) None of the above statements is false
-
-   answer: b — A Computer works with Hexa-Decimal number system  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) A Computer works with Hexa-Decimal number system.** This statement is false. Inside the machine, every value is stored and processed as **binary** — only 0s and 1s.
-
-   A computer is built from millions of tiny switches (transistors). A switch has only two states, ON and OFF, so the natural number system for hardware is **base 2 (binary)**. **Hexadecimal (base 16)** is just a short way for *people* to write long binary numbers: one hex digit stands for exactly 4 bits. For example, `1111 0000` in binary is written `F0` in hex. Memory addresses and colour codes are often shown in hex, but the hardware never "works" in hex.
-
-   **Why the other options are true (so not the answer)**
-   - **(a)** A 64-bit processor handles 64 bits in one operation, so it moves more data per step and can address far more memory than a 32-bit processor. True.
-   - **(c)** "232" here means $2^{32}$ (the superscript was lost). A 32-bit address gives $2^{32}$ = 4,294,967,296 addresses, i.e. 4 GB of byte-addressable memory. True.
-   - **(d)** Wrong, because statement (b) is false.
-
-   **Remember for the exam**
-
-   | System | Base | Digits | Bits per digit |
-   |---|---|---|---|
-   | Binary | 2 | 0–1 | 1 |
-   | Octal | 8 | 0–7 | 3 |
-   | Decimal | 10 | 0–9 | – |
-   | Hexadecimal | 16 | 0–9, A–F | 4 |
-
-   - 32-bit address space = 4 GB; 64-bit = $2^{64}$ bytes (16 exabytes).
-
-   </details>
-
-8. **Which one of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 929]*  
-   (a) Data mining is considered as a process of extracting data from large data sets  
-   (b) Data warehouse is the process of pooling all the relevant data together.  
-   (c) Data warehouse is created with the data generated by data mining for future use.  
-   (d) None of the above statements is false
-
-   answer: c — Data warehouse is created with the data generated by data mining for future use.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Data warehouse is created with the data generated by data mining for future use.** This is false because the order is reversed: the warehouse is built first, and data mining is then done *on* the warehouse.
-
-   A **data warehouse** is a large central store that collects data from many different sources (sales system, HR system, branches), cleans it, and keeps it in one consistent format for reporting and analysis. The loading process is called **ETL** — Extract, Transform, Load. **Data mining** is the next step: it searches this large store to find hidden patterns, trends and relationships (for example, "customers who buy X also buy Y").
-
-   So the flow is: *operational databases → ETL → data warehouse → data mining / reporting*.
-
-   **Why the other options are true (so not the answer)**
-   - **(a)** Data mining is described as extracting useful knowledge from large data sets. True (it extracts patterns, often called "knowledge discovery").
-   - **(b)** A data warehouse pools all relevant data together in one place. True.
-   - **(d)** Wrong, because (c) is false.
-
-   **Remember for the exam**
-
-   | Data warehouse | Data mining |
-   |---|---|
-   | Stores integrated, historical data | Analyses that data |
-   | Built using ETL | Uses classification, clustering, association rules |
-   | Subject-oriented, integrated, time-variant, non-volatile (Inmon) | Also called KDD (Knowledge Discovery in Databases) |
-   | Comes first | Comes after |
-
-   - **OLAP** = analysis on the warehouse; **OLTP** = day-to-day transactions.
-   - A **data mart** is a small warehouse for one department.
-
-   </details>
-
-9. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
-   (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
-   (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
-   (c) Cache Memory is cheaper memory  
-   (d) All of the above statements are true
-
-   answer: b — Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse.** Cache keeps copies of the most-used items from main memory so the CPU can get them very quickly.
-
-   The CPU is much faster than main memory (RAM). If it had to wait for RAM every time, it would waste many clock cycles. **Cache memory** is a small, very fast memory placed between the CPU and RAM. It stores copies of recently or frequently used instructions and data. When the CPU finds what it needs in cache, it is called a **cache hit**; if not, a **cache miss**, and the data is fetched from RAM. Cache is usually made of **SRAM** (Static RAM), which is faster but costs more per bit than the **DRAM** used for main memory.
-
-   ![Memory hierarchy pyramid from CPU registers at the top through cache, main memory, magnetic disk and optical disk to magnetic tape at the bottom](images/microprocessor-and-computer-architecture-memory-hierarchy-pyramid.webp)
-   *Figure: Memory hierarchy — faster and costlier at the top, larger and slower at the bottom. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-   - **(a)** Cache is a separate memory, not a part of RAM.
-   - **(c)** Cache is the *more expensive* memory per bit, which is why it is small.
-   - **(d)** Wrong, because (a) and (c) are false.
-
-   **Remember for the exam**
-   - Speed order: Registers > Cache (L1 > L2 > L3) > RAM > SSD/HDD.
-   - L1 is inside each core; L3 is shared by all cores.
-   - Hit ratio = hits ÷ (hits + misses).
-   - Cache works because of **locality of reference** (temporal and spatial).
-
-   </details>
-
-10. **Answer the following questions (i–x)** *[compact it 522]*  
-   i. Which organization was created as a result of the language movement?  
-   ii. UNDP works in different countries and territories to eradicate poverty while protecting the planet. The headquarters of UNDP is located in which country?  
-   iii. On 17 November 2015, UNESCO declared International Day for Universal Access to Information. Which day is observed as International Information Day?  
-   iv. In which year did the first coal-fired Ultra Super Critical Thermal Power Plant start the commercial power supply to the national grid of Bangladesh?  
-   v. What is the name of the first Bangladeshi film at the Oscars?  
-   vi. Which campaign works toward building an international consensus and sustained global movement of leaders and citizens to eliminate nuclear weapons?  
-   vii. American poet and activist Allen Ginsberg wrote a poem, inspired by the plight of the East Bengali refugees from the 1971 Bangladesh Liberation War. What is the name of the poem?  
-   viii. How many priority sector(s) fall under the Blue Economy for Bangladesh?  
-   ix. What is the hardest substance available on earth?  
-   x. As per the declaration of the government, Bangladesh will turn into ‘Smart Bangladesh’ by which year?
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answers:** i. Bangla Academy; ii. USA (New York); iii. 28 September; iv. 2020; v. Matir Moina (The Clay Bird); vi. ICAN; vii. September on Jessore Road; viii. 4 (see note below); ix. Diamond; x. 2041.
-
-   - **i. Bangla Academy** – founded on 3 December 1955 as a direct result of the 1952 Language Movement, to protect and develop the Bengali language.
-   - **ii. USA** – UNDP (United Nations Development Programme) has its headquarters in New York City.
-   - **iii. 28 September** – UNESCO declared it the *International Day for Universal Access to Information* in November 2015; the UN General Assembly also adopted it in 2019. Bangladesh observes it as Information Day (Tottho Odhikar Dibos).
-   - **iv. 2020** – the first 660 MW unit of the Payra 1,320 MW coal-fired plant in Patuakhali, the country's first ultra-supercritical plant, started operating on 15 May 2020. The full plant was inaugurated in March 2022.
-   - **v. Matir Moina** (Tareque Masud, 2002) – Bangladesh's first official submission for the Best Foreign Language Film award (75th Academy Awards).
-   - **vi. ICAN** – International Campaign to Abolish Nuclear Weapons; it won the Nobel Peace Prize in 2017.
-   - **vii. "September on Jessore Road"** – written by Allen Ginsberg in 1971 after he saw the refugee camps along Jessore Road; first published in *The New York Times*.
-   - **viii. 4** – the BIISS study on Bangladesh's blue economy names **four priority sectors**: exploration and use of resources, expanding marine activities, protection of resources, and technology acquisition. These four are a grouping made by the BIISS authors; no source gives the old key's figure of 6. Do not confuse them with the **26 sectors** of blue economy identified by the Ministry of Foreign Affairs.
-   - **ix. Diamond** – the hardest natural substance (10 on the Mohs scale).
-   - **x. 2041** – the government's target year for "Smart Bangladesh".
-
-   **Remember for the exam**
-   - Bangladesh won the maritime cases with Myanmar (2012) and India (2014), which opened up the blue economy.
-   - Smart Bangladesh has four pillars: Smart Citizen, Smart Government, Smart Economy, Smart Society.
-
-   </details>
-
-## Network Devices & Configuration (56)
+## Network Devices & Configuration (57)
 
 1. **Which device regenerates network signals to extend a transmission distance?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Router  
@@ -6585,7 +6325,42 @@
 
    </details>
 
-18. **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+18. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+   (a) Switch  
+   (b) Hub  
+   (c) Router  
+   (d) Modem
+
+   answer: a — Switch  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Switch.** A switch works at Layer 2 (Data Link layer) of the OSI model because it forwards frames using MAC addresses.
+
+   The *OSI model* splits network communication into 7 layers. Layer 2, the *Data Link layer*, moves *frames* (data packets at this layer) between devices on the same local network, using the *MAC address* — the hardware address burned into each network card. A switch learns which MAC address sits on which port and sends each frame only to the right port, instead of to everyone.
+
+   Why the other options are wrong:
+
+   - **(b) Hub** — works at Layer 1 (Physical). It just repeats the electrical signal to every port and does not read addresses.
+   - **(c) Router** — works at Layer 3 (Network). It forwards packets between different networks using IP addresses.
+   - **(d) Modem** — works at Layer 1. It converts digital data to analog signals and back (modulation/demodulation).
+
+   **Remember for the exam**
+
+   | Device | OSI layer | Uses |
+   |---|---|---|
+   | Hub, Repeater, Modem | 1 – Physical | signals/bits |
+   | Bridge, Switch | 2 – Data Link | MAC address |
+   | Router | 3 – Network | IP address |
+   | Layer-3 switch | 2 and 3 | MAC + IP |
+   | Gateway | 4–7 (can work at all layers) | protocol conversion |
+
+   - Switch: each port is a separate collision domain; hub: all ports share one collision domain.
+
+   </details>
+
+19. **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    a) copy flash ftp  
    b) copy ftp flash  
    c) copy flash tftp  
@@ -6622,7 +6397,7 @@
 
    </details>
 
-19. **Which device converts digital to analog signal?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+20. **Which device converts digital to analog signal?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) Router  
    (b) Switch  
    (c) Modem  
@@ -6652,7 +6427,7 @@
 
    </details>
 
-20. **নিচের কোনটি নেটওয়ার্ক ডিভাইস নয়? **Ans: Wi-Fi**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+21. **নিচের কোনটি নেটওয়ার্ক ডিভাইস নয়? **Ans: Wi-Fi**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -6674,7 +6449,7 @@
 
    </details>
 
-21. **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+22. **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) Network Interface Card  
    b) Network Interface Circuit  
    c) Network Internal Card  
@@ -6701,7 +6476,7 @@
 
    </details>
 
-22. **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+23. **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Bridge  
    b) Switch  
    c) Router  
@@ -6728,7 +6503,7 @@
 
    </details>
 
-23. **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+24. **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) With external access  
    b) Acting as a backup  
    c) Performing file handling  
@@ -6758,7 +6533,7 @@
 
    </details>
 
-24. **A single switch port is considered as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
+25. **A single switch port is considered as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
    (a) A separate unicast domain  
    (b) A separate broadcast domain  
    (c) A separate multicast domain  
@@ -6791,7 +6566,7 @@
 
    </details>
 
-25. **An Ethernet LAN using the OSPF protocol with five attached routers can be called a _______ network.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
+26. **An Ethernet LAN using the OSPF protocol with five attached routers can be called a _______ network.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
    (a) Point-to-point  
    (b) Stub  
    (c) Transient  
@@ -6823,7 +6598,7 @@
 
    </details>
 
-26. **Which of the following statements is FALSE regarding a bridge?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+27. **Which of the following statements is FALSE regarding a bridge?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. Bridge is a layer 3 device  
    b. Bridge reduces collision domain  
    c. Bridge is used to connect two or more LAN segments  
@@ -6858,7 +6633,7 @@
 
    </details>
 
-27. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+28. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Hub  
    b. Modem  
    c. Switch  
@@ -6893,7 +6668,7 @@
 
    </details>
 
-28. **Which layer 1 devices can be used to enlarge the area covered by a single LAN segment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
+29. **Which layer 1 devices can be used to enlarge the area covered by a single LAN segment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
    a. Switch only  
    b. RF45 connector only  
    c. Switch and Hub  
@@ -6923,7 +6698,7 @@
 
    </details>
 
-29. **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+30. **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) measuring voltage  
    b) Test serial and parallel port  
    c) Check series connectivity  
@@ -6985,7 +6760,7 @@
 
    </details>
 
-30. **Which information is wrong for Switch?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+31. **Which information is wrong for Switch?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) Stores MAC address table  
    b) Operates of Data Link Layer  
    c) Forward the packet to intendent computer  
@@ -7015,7 +6790,7 @@
 
    </details>
 
-31. **Which of the following statements about connecting device between LANs is accurate?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+32. **Which of the following statements about connecting device between LANs is accurate?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    a) Gateway converts the protocols of the first to third layers of the OSI basic reference model  
    b) Bridge relays frames based on IP address  
    c) Repeater extends transmission distance by amplifying the signal between segments of the same type  
@@ -7049,7 +6824,7 @@
 
    </details>
 
-32. **The BNC connector is a miniature quick connect/disconnect connector that is used for ________ cable.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+33. **The BNC connector is a miniature quick connect/disconnect connector that is used for ________ cable.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    a) Ribbon Electric  
    b) Shielded/Twisted Pair  
    c) Coaxial  
@@ -7085,7 +6860,7 @@
 
    </details>
 
-33. **A system connects a server, two clients and a printer via LAN as shown in the figure below. This system provides access to the data stored in the server from the printer based on the commands issued by a client. If the availability of the server, each of the client and the printer is a, b and c, respectively, what is the availability of the system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
+34. **A system connects a server, two clients and a printer via LAN as shown in the figure below. This system provides access to the data stored in the server from the printer based on the commands issued by a client. If the availability of the server, each of the client and the printer is a, b and c, respectively, what is the availability of the system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
    entire system? Note that only one of the two clients need to be in operation and the availability of the LAN is 1.
    ```
    +--------+
@@ -7139,7 +6914,7 @@
 
    </details>
 
-34. **What device separates a single network into two segments but lets the two segments appear as one to higher protocols?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+35. **What device separates a single network into two segments but lets the two segments appear as one to higher protocols?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) Switch  
    B) Bridge  
    C) Gateway  
@@ -7169,7 +6944,7 @@
 
    </details>
 
-35. **সাধারণত Star topology LAN এর central controller কে কি বলা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+36. **সাধারণত Star topology LAN এর central controller কে কি বলা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) Node  
    B) Hub  
    C) Router  
@@ -7207,7 +6982,7 @@
 
    </details>
 
-36. **Bridge is a ________ device.** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+37. **Bridge is a ________ device.** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Layer-2  
    (b) Layer-3  
    (c) Layer-1  
@@ -7239,7 +7014,7 @@
 
    </details>
 
-37. **Device which converts digital signals into sound and sound from telephone handset into digital signals is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+38. **Device which converts digital signals into sound and sound from telephone handset into digital signals is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) digital coupler  
    B) analogue coupler  
    C) acoustic coupler  
@@ -7269,7 +7044,7 @@
 
    </details>
 
-38. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
+39. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
    A) analogue modem  
    B) digital modem  
    C) analogue interface  
@@ -7304,7 +7079,7 @@
 
    </details>
 
-39. **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 448]*  
+40. **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 448]*  
    A) Hub  
    B) Router  
    C) Switch  
@@ -7334,7 +7109,7 @@
 
    </details>
 
-40. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+41. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) 1  
    B) 2  
    C) 3  
@@ -7369,7 +7144,7 @@
 
    </details>
 
-41. **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+42. **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) signal changer  
    B) multiplexer  
    C) de-multiplexer  
@@ -7404,7 +7179,7 @@
 
    </details>
 
-42. **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
+43. **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
    A) Network  
    B) Client  
    C) supercomputer  
@@ -7442,7 +7217,7 @@
 
    </details>
 
-43. **In data communication which device converts digital data to analog signal?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+44. **In data communication which device converts digital data to analog signal?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) Router  
    (b) Modem  
    (c) Switch  
@@ -7479,7 +7254,7 @@
 
    </details>
 
-44. **Which of the following devices can be used to break-up a broadcast domain?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+45. **Which of the following devices can be used to break-up a broadcast domain?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. Unmanaged switch  
    b. Router  
    c. DHCP Server  
@@ -7514,7 +7289,7 @@
 
    </details>
 
-45. **A media converter is also known as a-** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+46. **A media converter is also known as a-** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. transceiver  
    b. hub  
    c. modem  
@@ -7544,7 +7319,7 @@
 
    </details>
 
-46. **Which of the following commands can be used to find the MAC address of a connecting router?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+47. **Which of the following commands can be used to find the MAC address of a connecting router?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. arp  
    b. tracer oute  
    c. ping  
@@ -7588,7 +7363,7 @@
 
    </details>
 
-47. **Which of the following commands would MOST likely be used to list the status of all established TCP connections on port 80?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+48. **Which of the following commands would MOST likely be used to list the status of all established TCP connections on port 80?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. netstat-p tcp  
    b. netstat-aupn  
    c. netstat-1  
@@ -7625,7 +7400,7 @@
 
    </details>
 
-48. **A new LAN switch is installed with on fiber ports. Which of the following would a technician need on the new switch to allow compatibility to the existing fiber network?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+49. **A new LAN switch is installed with on fiber ports. Which of the following would a technician need on the new switch to allow compatibility to the existing fiber network?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Router  
    b. Repeater  
    c. Media converter  
@@ -7655,7 +7430,7 @@
 
    </details>
 
-49. **The task of replacing hubs with switches reduces retransmissions by increasing which of the following?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+50. **The task of replacing hubs with switches reduces retransmissions by increasing which of the following?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. Frequency domains  
    b. Broadcast domains  
    c. Domain kiting  
@@ -7694,7 +7469,7 @@
 
    </details>
 
-50. **Which of the following network components would be used to create VLANs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+51. **Which of the following network components would be used to create VLANs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Routers  
    b. Gateways  
    c. Switches  
@@ -7725,7 +7500,7 @@
 
    </details>
 
-51. **Which of the following cables is used to connect multiple layer 2 switches?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+52. **Which of the following cables is used to connect multiple layer 2 switches?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Loopback  
    b. Crossover  
    c. Serial  
@@ -7761,7 +7536,7 @@
 
    </details>
 
-52. **Which of the following devices will segment a network and help cut down on network congestion?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+53. **Which of the following devices will segment a network and help cut down on network congestion?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. Switch  
    b. Repeater  
    c. Gateway  
@@ -7795,7 +7570,7 @@
 
    </details>
 
-53. **Which of the following devices uses the IEEE 1394 standard?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+54. **Which of the following devices uses the IEEE 1394 standard?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. FireWire  
    b. USB 2.0  
    c. ISCSI  
@@ -7830,7 +7605,7 @@
 
    </details>
 
-54. **Which of the following devices is used to extend the signal strength on network segment?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+55. **Which of the following devices is used to extend the signal strength on network segment?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. Repeater  
    b. NIC  
    c. Transceiver  
@@ -7863,7 +7638,7 @@
 
    </details>
 
-55. **Which of the following will list the destination MAC addresses?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+56. **Which of the following will list the destination MAC addresses?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. arp  
    b. ping  
    c. dig  
@@ -7894,7 +7669,7 @@
 
    </details>
 
-56. **Which device operates at the network layer and is used to connect different networks?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 830]*  
+57. **Which device operates at the network layer and is used to connect different networks?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 830]*  
    (a) Hub  
    (b) Switch  
    (c) Router  
@@ -7931,7 +7706,7 @@
 
    </details>
 
-## Subnetting & IP Addressing (53)
+## Subnetting & IP Addressing (55)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 14  
@@ -8492,7 +8267,53 @@
 
    </details>
 
-17. **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+17. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
+   (a) You are given the network  
+   128. 0.0.0/16. You need to create 492 subnets.  
+   (i) Calculate the number of hosts per subnet.  
+   (ii) Determine the subnet mask.
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: (i) 126 usable hosts per subnet; (ii) subnet mask 255.255.255.128 (/25).** To make 492 subnets we must borrow 9 host bits ($2^9 = 512 \ge 492$), so the prefix grows from /16 to /25. That leaves 7 host bits, giving $2^7 - 2 = 126$ hosts.
+
+   **Concept:** *Subnetting* divides one network into smaller networks by borrowing bits from the host part of the address. Borrowing $s$ bits gives $2^s$ subnets. If $h$ host bits are left, each subnet has $2^h - 2$ usable hosts (2 addresses are reserved: the network address and the broadcast address).
+
+   **Step 1: bits to borrow.** Find the smallest $s$ with $2^s \ge 492$:
+
+   - $2^8 = 256$ — too few
+   - $2^9 = 512$ — enough → **borrow 9 bits**
+
+   **Step 2: new prefix and mask.** /16 + 9 = **/25**.
+
+   - Mask in binary: `11111111.11111111.11111111.10000000`
+   - Dotted decimal: **255.255.255.128**
+
+   **Step 3: hosts per subnet.** Host bits = 32 − 25 = 7.
+
+   - Addresses per subnet: $2^7 = 128$
+   - Usable hosts: $128 - 2 =$ **126**
+
+   **First few subnets:** 128.0.0.0/25, 128.0.0.128/25, 128.0.1.0/25, … — 512 subnets in total, of which 492 are used and 20 are spare.
+
+   **Remember for the exam:**
+
+   | Item | Formula / value |
+   |---|---|
+   | Number of subnets | $2^{\text{borrowed bits}}$ |
+   | Usable hosts | $2^{\text{host bits}} - 2$ |
+   | /24 | 255.255.255.0 — 254 hosts |
+   | /25 | 255.255.255.128 — 126 hosts |
+   | /26 | 255.255.255.192 — 62 hosts |
+   | /27 | 255.255.255.224 — 30 hosts |
+   | 128.x.x.x | Class B range (128–191), default mask /16 |
+
+   </details>
+
+18. **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    a) 255.255.255.0  
    b) 255.255.255.128  
    c) 255.255.255.192  
@@ -8530,7 +8351,7 @@
 
    </details>
 
-18. **What is IP class and number of sub-networks if the subnet mask is 255.224.0.0?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+19. **What is IP class and number of sub-networks if the subnet mask is 255.224.0.0?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
    (A) Class A, 3  
    (B) Class A, 8  
    (C) Class B, 3  
@@ -8569,7 +8390,51 @@
 
    </details>
 
-19. **Which of the following cannot be used as a public IP address?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
+20. **What is the class and subnet mask if the subnet mask is 255.224.0.0? [ সাবনেট মাস্ক 255.224.0.0 হলে এর ক্লাস এবং মাস্ক বিট কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) Class A, 8  
+   (B) Class A, 3  
+   (C) Class B, 3  
+   (D) Class B, 32
+
+   answer: B — Class A, 3  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) Class A, 3.** The mask 255.224.0.0 extends the Class A default mask (255.0.0.0) by 3 more bits, so it is a Class A network with 3 borrowed subnet bits.
+
+   A *subnet mask* marks which bits of an IP address are the network part (1s) and which are the host part (0s). Write the mask in binary:
+
+   ```
+   255     .224      .0        .0
+   11111111.11100000.00000000.00000000
+   ```
+
+   - The first octet is all 1s (8 bits). That is the default mask of **Class A** (`/8`).
+   - The second octet, 224, is `11100000`, which adds **3 more 1-bits**. These are the *borrowed* or *subnet* bits.
+   - Total 1-bits = 8 + 3 = 11, so the mask is `/11`.
+
+   With 3 subnet bits you get $2^3 = 8$ subnets, and each subnet has $2^{21} - 2 = 2{,}097{,}150$ usable hosts.
+
+   **Why the other options are wrong:**
+   - **(A) Class A, 8** is wrong: 8 is the default network bits of Class A, not the extra subnet bits.
+   - **(C) Class B, 3** is wrong: a Class B default mask is 255.255.0.0 (/16). Here the second octet is only 224, so the mask (/11) is shorter than the Class B default and cannot be a Class B subnet mask.
+   - **(D) Class B, 32** is wrong: the class is wrong and 32 bits is a whole IPv4 address.
+
+   **Remember for the exam:**
+
+   | Class | First octet range | Default mask | Prefix |
+   |---|---|---|---|
+   | A | 1–126 | 255.0.0.0 | /8 |
+   | B | 128–191 | 255.255.0.0 | /16 |
+   | C | 192–223 | 255.255.255.0 | /24 |
+
+   - Mask octet values: 128 (1 bit), 192 (2), 224 (3), 240 (4), 248 (5), 252 (6), 254 (7), 255 (8).
+   - Subnets = $2^{\text{borrowed bits}}$; hosts per subnet = $2^{\text{host bits}} - 2$.
+
+   </details>
+
+21. **Which of the following cannot be used as a public IP address?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
    a. 17.0.0.1  
    b. 168.172.19.34  
    c. 172.15.29.63  
@@ -8602,7 +8467,7 @@
 
    </details>
 
-20. **How many address is there 200.10.10.10/20** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
+22. **How many address is there 200.10.10.10/20** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) 4096  
    (b) 1024  
    (c) 2048  
@@ -8642,7 +8507,7 @@
 
    </details>
 
-21. **Which is suitable subnet mask for 200 host?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+23. **Which is suitable subnet mask for 200 host?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) 255.255.0.200  
    (b) 255.255.255.0  
    (c) 255.0.0.0  
@@ -8672,7 +8537,7 @@
 
    </details>
 
-22. **Which one is Private IP address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+24. **Which one is Private IP address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) 192.168.10.10  
    (b) 11.15.10.10  
    (c) 1.1.1.1  
@@ -8704,7 +8569,7 @@
 
    </details>
 
-23. **What is the maximum number of IP addresses that can be assigned to be the host on a local subnet that uses the 255.255.255.224 subnet mask?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+25. **What is the maximum number of IP addresses that can be assigned to be the host on a local subnet that uses the 255.255.255.224 subnet mask?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) 16  
    b) 32  
    b) 31  
@@ -8739,7 +8604,7 @@
 
    </details>
 
-24. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+26. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (ক) 12.0.0.1  
    (খ) 168.172.19.39  
    (গ) 172.15.14.36  
@@ -8771,7 +8636,7 @@
 
    </details>
 
-25. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+27. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) /20  
    (খ) /24  
    (গ) /23  
@@ -8804,7 +8669,7 @@
 
    </details>
 
-26. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+28. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (a) 12.0.0.1  
    (b) 168.172.19.39  
    (c) 172.15.14.36  
@@ -8836,7 +8701,7 @@
 
    </details>
 
-27. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+29. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) 178.0.0.0  
    b) 178.112.0.0  
    c) 255.0.0.0  
@@ -8871,7 +8736,7 @@
 
    </details>
 
-28. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+30. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    a) 255.255.255.0  
    b) 127.0.0.1  
    c) 255.0.0.0  
@@ -8905,7 +8770,7 @@
 
    </details>
 
-29. **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
+31. **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
    (a) 16,382  
    (b) 8,190  
    (c) 4,094  
@@ -8942,7 +8807,7 @@
 
    </details>
 
-30. **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+32. **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. 3FFE::1:200:F8FF:FE75:50DF  
    b. 10.25.26.24  
    c. ABCD::100::F8FF:FE75:50DF  
@@ -8976,7 +8841,7 @@
 
    </details>
 
-31. **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+33. **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    A. Gateway(config)# ip route 0.0.0.0 0.0.0.0 10.20.30.2  
    B. Gateway(config)# router rip  
    C. Gateway(config)# network 10.20.30.0  
@@ -9010,7 +8875,7 @@
 
    </details>
 
-32. **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+34. **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    | Prefix | Output Interface |  
    |---|---|  
    | 131.16.0.0/12 | 3 |  
@@ -9056,7 +8921,7 @@
 
    </details>
 
-33. **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+35. **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    a. 172.16.5.14 and 172.16.5.17  
    b. 172.16.5.17 and 172.16.5.29  
    c. 172.16.5.29 and 172.16.5.33  
@@ -9091,7 +8956,7 @@
 
    </details>
 
-34. **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*  
+36. **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*  
    a) 2^{32}  
    b) 2^{64}  
    c) 4^{32}  
@@ -9119,7 +8984,7 @@
 
    </details>
 
-35. **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
+37. **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
    A) 24  
    B) 32  
    C) 64  
@@ -9153,7 +9018,7 @@
 
    </details>
 
-36. **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+38. **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 192.169.10.10  
    B) 11.5.10.10  
    C) 1.1.1.1  
@@ -9188,7 +9053,7 @@
 
    </details>
 
-37. **A Class C IP address uses ___ bits for the network part.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+39. **A Class C IP address uses ___ bits for the network part.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    (a) 8  
    (b) 16  
    (c) 24  
@@ -9220,7 +9085,7 @@
 
    </details>
 
-38. **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
+40. **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
    a) 62  
    b) 30  
    c) 14  
@@ -9262,7 +9127,7 @@
 
    </details>
 
-39. **How many IP addresses can be assigned using the IPv4 technique?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+41. **How many IP addresses can be assigned using the IPv4 technique?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) $2^{32}$  
    (b) $2^{64}$  
    (c) $4^{32}$  
@@ -9294,7 +9159,7 @@
 
    </details>
 
-40. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+42. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
    A) 255.255.255.0  
    B) 255.255.255.192  
    C) 255.255.255.240  
@@ -9335,7 +9200,7 @@
 
    </details>
 
-41. **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+43. **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) Class A  
    (b) Class B  
    (c) Class C  
@@ -9369,7 +9234,7 @@
 
    </details>
 
-42. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
+44. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
    A) Class A  
    B) Class B  
    C) Class C  
@@ -9404,7 +9269,7 @@
 
    </details>
 
-43. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
+45. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
    A) 1.1.1.1  
    B) 255.255.255.255  
    C) 127.0.0.0  
@@ -9433,7 +9298,7 @@
 
    </details>
 
-44. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask use should be-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486]*  
+46. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask use should be-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486]*  
    A) 255.255.255.0  
    B) 255.255.255.192  
    C) 255.255.255.78  
@@ -9474,7 +9339,7 @@
 
    </details>
 
-45. **To divide a class C network into a maximum of 14 subnets- each capable of having up to 14 hosts. The subnet mask used should be ____** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
+47. **To divide a class C network into a maximum of 14 subnets- each capable of having up to 14 hosts. The subnet mask used should be ____** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
    A) 255.255.255.240  
    B) 255.255.255.192  
    C) 255.255.255.78  
@@ -9515,7 +9380,7 @@
 
    </details>
 
-46. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+48. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. 14  
    b. 15  
    c. 16  
@@ -9555,7 +9420,7 @@
 
    </details>
 
-47. **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+49. **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 255.255.255.192  
    b. 255.255.255.248  
    c. 255.255.255.224  
@@ -9594,7 +9459,7 @@
 
    </details>
 
-48. **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+50. **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 7 subnets, 30 hosts each  
    b. 8 subnets, 8190 hosts each  
    c. 8 subnets, 2046 hosts each  
@@ -9623,7 +9488,7 @@
 
    </details>
 
-49. **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+51. **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 172.16.36.0  
    b. 172.16.48.0  
    c. 172.16.64.0  
@@ -9656,7 +9521,7 @@
 
    </details>
 
-50. **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+52. **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Class A  
    b. Class B  
    c. Class C  
@@ -9688,7 +9553,7 @@
 
    </details>
 
-51. **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+53. **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Request another class C IP scope from the ISP  
    b. Switch to static IP addressing  
    c. Change the subnet mask to 255.255.254.0  
@@ -9715,7 +9580,7 @@
 
    </details>
 
-52. **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+54. **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. 255.255.240.0  
    b. 255.255.255.128  
    c. 255.255.255.0  
@@ -9745,7 +9610,7 @@
 
    </details>
 
-53. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+55. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) 1024  
    (b) 4096  
    (c) 2048  
@@ -10766,7 +10631,7 @@
 
    </details>
 
-## Wireless & Mobile Communication (27)
+## Wireless & Mobile Communication (29)
 
 1. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) MSK  
@@ -10931,7 +10796,40 @@
 
    </details>
 
-6. **LTE এর পূর্ণ নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+6. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+   (a) 30 feet  
+   (b) 30 yards  
+   (c) 30 miles  
+   (d) 300 miles
+
+   answer: a — 30 feet  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 30 feet.** Common Bluetooth devices (Class 2) reach about 10 metres, which is roughly 30–33 feet.
+
+   *Bluetooth* is a short-range wireless technology that sends data by radio waves in the 2.4 GHz band. It is used to connect phones, headsets, keyboards and similar devices that are close to each other. Its range depends on the device's *power class*. Most phones and headsets are Class 2, with a power of about 2.5 mW and a typical range of up to 10 m (about 33 ft). That is why textbooks say Bluetooth is "good for about 30 feet".
+
+   Why the other options are wrong:
+
+   - **(b) 30 yards** — about 27 m, which is only reached by stronger Class 1 devices, not the typical case.
+   - **(c) 30 miles** and **(d) 300 miles** — far beyond any personal-area radio; that is the range of cellular or long-distance radio systems.
+
+   **Remember for the exam**
+
+   | Item | Fact |
+   |---|---|
+   | Frequency band | 2.4 GHz ISM band |
+   | Network type | PAN (Personal Area Network); a Bluetooth network is a *piconet* |
+   | Piconet size | 1 master + up to 7 active slaves |
+   | Class 1 / 2 / 3 range | about 100 m / 10 m / 1 m |
+   | Standard | IEEE 802.15.1 |
+   | Wi-Fi standard | IEEE 802.11 (longer range than Bluetooth) |
+
+   </details>
+
+7. **LTE এর পূর্ণ নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: Long Term Evolution
 
    <details>
@@ -10958,7 +10856,7 @@
 
    </details>
 
-7. **নিচের networking technology গুলোর মধ্যে কোনটি সাধারণত সবচেয়ে কম দূরত্বে (বা সবচেয়ে কাছাকাছি) তথ্য প্রেরণের জন্য ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
+8. **নিচের networking technology গুলোর মধ্যে কোনটি সাধারণত সবচেয়ে কম দূরত্বে (বা সবচেয়ে কাছাকাছি) তথ্য প্রেরণের জন্য ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
    a) Wimax  
    b) GSM  
    c) WiFi  
@@ -10993,7 +10891,7 @@
 
    </details>
 
-8. **VSAT বলতে বুঝায়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+9. **VSAT বলতে বুঝায়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) Virtual Small Aperture Satellite  
    (খ) Very Small Aperture Terminal  
    (গ) Very Small Application Terminal  
@@ -11022,7 +10920,7 @@
 
    </details>
 
-9. **An Access point operates in which layer of OSI model?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
+10. **An Access point operates in which layer of OSI model?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
    (a) Data link Layer  
    (b) Presentation layer  
    (c) Physical layer  
@@ -11056,7 +10954,7 @@
 
    </details>
 
-10. **Which one of the following is false with respect to 4G and 5G cellular network?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
+11. **Which one of the following is false with respect to 4G and 5G cellular network?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
    (a) 5G supports faster bandwidth compared to 4G.  
    (b) Latency in 4G networks is much higher than 5G network.  
    (c) 4G uses a narrow slice of the available spectrum from 600 MHz to 2.5 GHz  
@@ -11092,7 +10990,7 @@
 
    </details>
 
-11. **What is the maximum data rate in IEEE 802.11n?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
+12. **What is the maximum data rate in IEEE 802.11n?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
    (a) 300 Mbps  
    (b) 600 Mbps  
    (c) 1 Gbps  
@@ -11125,7 +11023,7 @@
 
    </details>
 
-12. **বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+13. **বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 7 May  
    B. 14 May  
    C. 17 May  
@@ -11151,7 +11049,7 @@
 
    </details>
 
-13. **GPRS এর পূর্ণরূপ কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+14. **GPRS এর পূর্ণরূপ কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) General Packet Ratio Server  
    b) General Purpose Reduction Service  
    c) General Packet Radio Service  
@@ -11181,7 +11079,7 @@
 
    </details>
 
-14. **কোনটা ওয়্যারলেস নেটওয়ার্ক হটস্পট?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+15. **কোনটা ওয়্যারলেস নেটওয়ার্ক হটস্পট?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Wi-Fi Hotspot  
    b) Ethernet Hotspot  
    c) Fiber Hotspot  
@@ -11209,7 +11107,7 @@
 
    </details>
 
-15. **Bluetooth কোন ধরনের device?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+16. **Bluetooth কোন ধরনের device?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) WAN  
    b) PAN  
    c) LAN  
@@ -11243,7 +11141,7 @@
 
    </details>
 
-16. **Wi-fi কোন ধরনের নেটওয়ার্ক?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+17. **Wi-fi কোন ধরনের নেটওয়ার্ক?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Wifi LAN  
    b) Wireless PAN  
    c) Wifi MAN  
@@ -11277,7 +11175,7 @@
 
    </details>
 
-17. **Wi-Fi for?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+18. **Wi-Fi for?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Wireless MAN  
    b) Wireless PAN  
    c) Wireless LAN  
@@ -11305,7 +11203,7 @@
 
    </details>
 
-18. **Group sms is ________** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+19. **Group sms is ________** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Unicast  
    b) Multicast  
    c) Telecast  
@@ -11345,7 +11243,7 @@
 
    </details>
 
-19. **Which of the following modulation is used in data communication?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+20. **Which of the following modulation is used in data communication?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Pulse Modulation  
    b) Amplitude Modulation  
    c) Phase Modulation  
@@ -11381,7 +11279,7 @@
 
    </details>
 
-20. **When an ongoing call or data session can communicate with two base stations at the same time, the phenomenon is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+21. **When an ongoing call or data session can communicate with two base stations at the same time, the phenomenon is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    a) Soft Roaming  
    b) Hard Roaming  
    c) Soft Handoff  
@@ -11419,7 +11317,7 @@
 
    </details>
 
-21. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+22. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Wi-Fi Star Network Systems  
    b) Wi-Fi Bus Network Systems  
    c) Wi-Fi Mesh Network Systems  
@@ -11446,7 +11344,38 @@
 
    </details>
 
-22. **LTE means -** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+23. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+   A) Uses electromagnetic signal  
+   B) Uses laser beam  
+   C) Uses optical signal  
+   D) Uses infrared
+
+   answer: A — Uses electromagnetic signal  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Uses electromagnetic signal.** RFID (*Radio Frequency Identification*) uses radio waves, which are electromagnetic signals, to read data stored in a small tag without touching it.
+
+   **Why.** An RFID system has two parts: a **tag** (a small chip with an antenna, fixed to a product, card or animal) and a **reader**. The reader sends out radio waves. The tag answers with its stored data, usually an ID number. The tag does not need to be in the reader's line of sight, unlike a barcode.
+
+   - **Passive tags** have no battery. They get their power from the reader's radio waves, so they work only at a short range.
+   - **Active tags** have their own battery and can be read from much farther away.
+
+   **Why the other options are wrong**
+   - B) A laser beam is used by barcode scanners, not RFID.
+   - C) Optical signals (light) need line of sight; RFID uses radio waves.
+   - D) Infrared is used by TV remotes and IrDA, not RFID.
+
+   **Remember for the exam**
+   - RFID = Radio Frequency Identification; works by electromagnetic (radio) waves.
+   - Uses: toll collection, library books, access cards, supply chains, pet tags.
+   - **NFC** (Near Field Communication) is a short-range (about 4 cm) form of RFID used for mobile payments.
+   - Barcode: optical, needs line of sight, read one at a time; RFID: radio, no line of sight, many tags at once.
+
+   </details>
+
+24. **LTE means -** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Long Term Evaluation  
    (b) Long Time Evaluation  
    (c) Long Term Evolution  
@@ -11474,7 +11403,7 @@
 
    </details>
 
-23. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+25. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) Special Security System  
    B) Cable connected internet system  
    C) Wireless internet system  
@@ -11502,7 +11431,7 @@
 
    </details>
 
-24. **A frequency range 1\text{ GHz to }30\text{ GHz} is referred to as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+26. **A frequency range 1\text{ GHz to }30\text{ GHz} is referred to as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Medium wave  
    b. Micro wave  
    c. Long wave  
@@ -11534,7 +11463,7 @@
 
    </details>
 
-25. **Which of the following wireless networks is configured without an access point?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+27. **Which of the following wireless networks is configured without an access point?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Ad-hoc  
    b. Multiport repeating  
    c. Local  
@@ -11570,7 +11499,7 @@
 
    </details>
 
-26. **A small office home office (SOHO) wireless user reports their new laptop is 802.11h and 802.11g capable but with not wirelessly connect faster than 11mbps. Which of the following is the cause of the problem?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+28. **A small office home office (SOHO) wireless user reports their new laptop is 802.11h and 802.11g capable but with not wirelessly connect faster than 11mbps. Which of the following is the cause of the problem?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. The laptop wireless card is running on a different frequency  
    b. The wireless router needs a firmware update  
    c. The wireless router is 802.11b only  
@@ -11604,7 +11533,7 @@
 
    </details>
 
-27. **What medium is used to communicate by mobile phones?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+29. **What medium is used to communicate by mobile phones?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Optical device  
    b. Laser device  
    c. LED source  
@@ -11627,6 +11556,1059 @@
    - Wired (guided) media: twisted pair, coaxial cable, optical fibre.
    - Optical fibre uses an **LED** or **laser** as its light source; laser is used for long-distance single-mode fibre.
    - A mobile network is called **cellular** because the area is divided into **cells**, usually drawn as hexagons, and frequencies are reused in cells far apart.
+
+   </details>
+
+## Multiplexing & Data Rate (27)
+
+1. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
+   (a) 27.2 kbps  
+   (b) 56.0 kbps  
+   (c) 64.0 kbps  
+   (d) 128.0 kbps
+
+   answer: c — 64.0 kbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 64.0 kbps.** PCM bit rate = sampling rate × bits per sample = 8000 × 8 = 64,000 bits per second.
+
+   **Why it is right**
+
+   *Pulse Code Modulation (PCM)* turns an analog signal, like a voice, into bits in three steps:
+
+   - **Sampling** – measure the signal's value many times per second. Here: 8 kHz, which means 8000 samples every second.
+   - **Quantization** – round each sample to one of a fixed set of levels. With 8 bits there are $2^8 = 256$ levels.
+   - **Encoding** – write each level as an 8-bit code.
+
+   So every second we produce 8000 samples, each 8 bits long:
+
+   Step 1: Bit rate = samples per second × bits per sample
+   Step 2: Bit rate = 8000 × 8 = 64,000 bps = **64 kbps**
+
+   The maximum frequency (3.4 kHz) is only needed to check the sampling is fast enough. By the Nyquist sampling theorem the rate must be at least 2 × 3.4 = 6.8 kHz, and 8 kHz is above that. It does not enter the bit-rate formula.
+
+   **Why the other options are wrong**
+
+   - (a) 27.2 kbps – this is 3.4 × 8; it wrongly uses the signal frequency instead of the sampling rate.
+   - (b) 56.0 kbps – this is 7 × 8000, the old dial-up modem speed, not this PCM rate.
+   - (d) 128.0 kbps – double the correct value; it would need 16 bits per sample.
+
+   **Remember for the exam**
+
+   - Nyquist sampling rate: $f_s \ge 2 f_{max}$.
+   - Standard telephone voice: 4 kHz band → 8000 samples/s × 8 bits = **64 kbps** (one DS0 channel).
+   - Number of quantization levels $L = 2^n$ for n bits per sample.
+   - T1 = 24 voice channels = 1.544 Mbps; E1 = 32 channels = 2.048 Mbps.
+
+   </details>
+
+2. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
+   (a) 3 Mbps  
+   (b) 12 Mbps  
+   (c) 15 Mbps  
+   (d) 30 Mbps
+
+   answer: c — 15 Mbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 15 Mbps.** Shannon's formula gives $C = B\log_2(1+SNR) = 3\times10^6 \times \log_2 32 = 3\times10^6 \times 5 = 15$ Mbps.
+
+   **Why it is right**
+
+   *Channel capacity* is the highest data rate a channel can carry without errors. For a real channel with noise, **Shannon's capacity theorem** gives it:
+
+   $$C = B \log_2(1 + SNR)$$
+
+   where B is the bandwidth in hertz and SNR is the signal-to-noise power ratio as a plain number (not dB).
+
+   Step 1: B = 3 MHz = $3 \times 10^6$ Hz, SNR = 31.
+   Step 2: $1 + SNR = 32$.
+   Step 3: $\log_2 32 = 5$ (because $2^5 = 32$).
+   Step 4: $C = 3 \times 10^6 \times 5 = 15 \times 10^6$ bps = **15 Mbps**.
+
+   (The "about 15 dB" in the question is just the same SNR in decibels: $10\log_{10}31 \approx 14.9$ dB. Always use 31 in the formula.)
+
+   **Why the other options are wrong**
+
+   - (a) 3 Mbps – this is just the bandwidth number; it forgets the $\log_2$ factor.
+   - (b) 12 Mbps – would need $\log_2(1+SNR) = 4$, i.e. SNR = 15.
+   - (d) 30 Mbps – would need $\log_2(1+SNR) = 10$, i.e. SNR = 1023.
+
+   **Remember for the exam**
+
+   | Formula | Use it when | Equation |
+   |---|---|---|
+   | Nyquist bit rate | Noiseless channel, L signal levels | $C = 2B\log_2 L$ |
+   | Shannon capacity | Noisy channel, given SNR | $C = B\log_2(1+SNR)$ |
+   | dB to ratio | SNR given in dB | $SNR = 10^{SNR_{dB}/10}$ |
+
+   - Use the **plain ratio** for SNR in Shannon's formula, never the dB value.
+   - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
+   - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
+
+   </details>
+
+3. **What is the definition of "Throughput" in networking?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
+   (a) The theoretical maximum speed of the medium  
+   (b) The actual amount of data successfully transferred over a period  
+   (c) The time it takes for a packet to travel to the destination  
+   (d) The number of errors on the line
+
+   answer: b — The actual amount of data successfully transferred over a period  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) The actual amount of data successfully transferred over a period.** Throughput is the *real* data rate you get, measured in bits per second.
+
+   **Why it is right**
+
+   **Throughput** tells how much useful data actually reaches the other side in a given time. It is often lower than the link's rated speed because of congestion, errors, retransmissions and delay.
+
+   Example: a file of 10 MB downloads in 2 seconds. Throughput = 10 MB ÷ 2 s = 5 MB/s, even if the link is advertised as much faster.
+
+   **Why the other options are wrong**
+
+   - (a) The theoretical maximum speed of the medium – this is **bandwidth** (capacity), not throughput.
+   - (c) The time it takes for a packet to travel to the destination – this is **latency** (delay).
+   - (d) The number of errors on the line – this relates to the **bit error rate (BER)**.
+
+   **Remember for the exam**
+
+   | Term | Meaning | Unit |
+   |---|---|---|
+   | Bandwidth | Maximum capacity of the link (theoretical) | bps (or Hz) |
+   | Throughput | Actual data successfully delivered per second | bps |
+   | Goodput | Throughput counting only useful application data (no headers, no retransmissions) | bps |
+   | Latency | Total time for data to go from source to destination | seconds |
+   | Jitter | Variation in delay between packets | seconds |
+
+   - Always: goodput ≤ throughput ≤ bandwidth.
+   - Latency = propagation time + transmission time + queuing time + processing delay.
+   - Bandwidth–delay product = bandwidth × delay = number of bits "in flight" on the link.
+
+   </details>
+
+4. **A signal has a frequency range of 300 Hz to 3400 Hz. A Pulse Code Modulation (PCM) system is used to digitize the signal. The maximum quantization error is \\pm\\Delta/2 = \\pm 1\\% full scale, and the signal voltage ranges from -1 V to +1 V. Determine the number of bits per sample (n) and the bit rate of the PCM system.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 237]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: n = 6 bits per sample and bit rate = 40.8 kbps (40,800 bits/s).** The 1% error limit needs at least 50 quantization levels, which needs 6 bits, and Nyquist sampling at 6800 samples/s gives 6800 × 6 = 40,800 bits/s.
+
+   **PCM** (*Pulse Code Modulation*) turns an analog signal into bits in three steps: **sampling** (take values at regular times), **quantization** (round each value to one of *L* fixed levels) and **encoding** (write the level number as an *n*-bit binary code, with $L \le 2^n$). The gap between two levels is the **step size** Δ. Rounding to the nearest level can be wrong by at most Δ/2; this is the **maximum quantization error**.
+
+   Step 1 – full-scale range: the signal goes from −1 V to +1 V, so full scale = 2 V.
+
+   Step 2 – step size: $\Delta/2 = 1\% \times 2\text{ V} = 0.02\text{ V}$, so $\Delta = 0.04\text{ V}$.
+
+   Step 3 – number of levels: $L = \dfrac{2\text{ V}}{0.04\text{ V}} = 50$.
+
+   Step 4 – bits per sample: need $2^n \ge 50$. $2^5 = 32$ is too small, $2^6 = 64$ is enough, so **n = 6**.
+
+   Step 5 – sampling rate: highest frequency $f_m = 3400$ Hz, so the Nyquist rate is $f_s = 2f_m = 6800$ samples/s.
+
+   Step 6 – bit rate: $R_b = n \times f_s = 6 \times 6800 = 40{,}800$ bits/s = **40.8 kbps**.
+
+   Note: if "full scale" is read as the peak value (1 V) instead of the full 2 V range, then Δ = 0.02 V, L = 100, n = 7 and the bit rate becomes 47.6 kbps. With the range −1 V to +1 V given as full scale, 6 bits is the intended answer.
+
+   **Remember for the exam**
+
+   - Nyquist rate: $f_s = 2 f_{max}$ (the lower limit 300 Hz does not matter for a low-pass signal).
+   - $L = 2^n$; bit rate $R_b = n f_s$; minimum bandwidth ≈ $R_b / 2$.
+   - Each extra bit doubles L, halves Δ and improves SQNR by about **6 dB** (SQNR ≈ 1.76 + 6.02n dB).
+   - Telephone PCM (G.711): 8 kHz sampling × 8 bits = **64 kbps**.
+
+   </details>
+
+5. **Which one below is the most bandwidth efficient digital modulation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+   (a) BPSK  
+   (b) QPSK  
+   (c) FSK  
+   (d) 16 QAM
+
+   answer: d — 16 QAM  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 16 QAM.** 16-QAM sends 4 bits in each symbol, so it squeezes the most data into a given bandwidth among these options.
+
+   **Why it is right**
+
+   *Bandwidth efficiency* (also called spectral efficiency) means how many bits per second you can send for each hertz of bandwidth (bps/Hz). A modulation that packs more bits into each *symbol* (one signal change) is more bandwidth efficient.
+
+   - In **QAM** (Quadrature Amplitude Modulation), both the **amplitude** and the **phase** of the carrier are changed.
+   - 16-QAM has 16 possible symbol states, so each symbol carries $\log_2 16 = 4$ bits.
+   - That gives about **4 bps/Hz**, twice QPSK and four times BPSK.
+
+   The price is that the 16 points sit close together, so 16-QAM needs a cleaner signal (higher SNR) than BPSK or QPSK.
+
+   **Why the other options are wrong**
+
+   - (a) BPSK – 2 phases, 1 bit per symbol, about 1 bps/Hz. Very robust but least efficient.
+   - (b) QPSK – 4 phases, 2 bits per symbol, about 2 bps/Hz.
+   - (c) FSK – changes frequency; the different tones use extra bandwidth, so it is not bandwidth efficient.
+
+   **Remember for the exam**
+
+   | Modulation | States (M) | Bits per symbol ($\log_2 M$) |
+   |---|---|---|
+   | BPSK | 2 | 1 |
+   | QPSK | 4 | 2 |
+   | 8-PSK | 8 | 3 |
+   | 16-QAM | 16 | 4 |
+   | 64-QAM | 64 | 6 |
+   | 256-QAM | 256 | 8 |
+
+   - Higher order → more bandwidth efficient, but needs more signal power (less power efficient).
+   - ASK changes amplitude, FSK changes frequency, PSK changes phase, QAM changes amplitude + phase.
+
+   </details>
+
+6. **The main disadvantage of TDM over FDM is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) Higher BW requirement  
+   (b) Noise immunity  
+   (c) Complex Synchronization  
+   (d) Limited frequency usage
+
+   answer: c — Complex Synchronization  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Complex Synchronization.** In TDM, the sender and receiver must agree exactly on when each time slot starts, so TDM needs careful synchronization. FDM does not.
+
+   **Why it is right**
+
+   *Multiplexing* means sending several signals over one shared link.
+
+   - **FDM (Frequency Division Multiplexing)** gives each signal its own **frequency band**. All signals travel at the same time, side by side, separated by small empty gaps called *guard bands*.
+   - **TDM (Time Division Multiplexing)** gives each signal the **whole bandwidth**, but only for a short **time slot**, in turn.
+
+   In TDM the receiver must know exactly which slot belongs to which user. If its clock drifts even a little, bits go to the wrong user. So TDM must send extra framing/sync bits and keep both ends' clocks locked together. This makes synchronization its main difficulty compared with FDM.
+
+   ![FDM: several channels enter a multiplexer, travel together on one link in separate frequency bands, and a demultiplexer separates them again](images/computer-networks-fdm-mux-demux-channels.png)
+   *Figure: In FDM every channel keeps its own frequency band all the time, so no slot timing is needed. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (a) Higher BW requirement – TDM does not need more bandwidth; FDM actually wastes some on guard bands.
+   - (b) Noise immunity – this is an advantage, not a disadvantage; TDM (being digital) has better noise immunity.
+   - (d) Limited frequency usage – limited frequency sharing is a feature of FDM's band splitting, not a drawback of TDM.
+
+   **Remember for the exam**
+
+   | Feature | FDM | TDM |
+   |---|---|---|
+   | Shares | Frequency | Time |
+   | Signal type | Analog | Digital (and analog) |
+   | Separator | Guard bands | Sync bits / guard time |
+   | Synchronization | Not needed | **Needed** |
+   | Crosstalk/interference | Higher | Lower |
+   | Example | Radio, TV broadcast | T1/E1 lines, GSM |
+
+   - **WDM** (Wavelength Division Multiplexing) is FDM for optical fiber (light).
+
+   </details>
+
+7. **Channel capacity (in kbps) of band limited Gaussian Channel (SNR = 15 bandwidth = 16 kHz) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) 32  
+   (b) 64  
+   (c) 18  
+   (d) 128
+
+   answer: b — 64  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 64.** Shannon's formula gives $C = 16\text{ kHz} \times \log_2(1+15) = 16 \times 4 = 64$ kbps.
+
+   **Why it is right**
+
+   A *band-limited Gaussian channel* is a channel with a fixed bandwidth and random (Gaussian) noise. Its maximum error-free data rate is given by the **Shannon–Hartley theorem**:
+
+   $$C = B \log_2(1 + SNR)$$
+
+   Step 1: B = 16 kHz, SNR = 15 (a plain power ratio).
+   Step 2: $1 + SNR = 16$.
+   Step 3: $\log_2 16 = 4$ (since $2^4 = 16$).
+   Step 4: $C = 16 \times 4 = 64$ kbps.
+
+   **Why the other options are wrong**
+
+   - (a) 32 – this is 2 × 16; it looks like Nyquist with only 2 levels, which ignores the SNR.
+   - (c) 18 – this value does not follow from either formula with these numbers.
+   - (d) 128 – this is double the right answer; it uses Nyquist's factor 2 wrongly ($2B\log_2 16$).
+
+   **Remember for the exam**
+
+   | Formula | Use it when | Equation |
+   |---|---|---|
+   | Nyquist bit rate | Noiseless channel, L signal levels | $C = 2B\log_2 L$ |
+   | Shannon capacity | Noisy channel, given SNR | $C = B\log_2(1+SNR)$ |
+   | dB to ratio | SNR given in dB | $SNR = 10^{SNR_{dB}/10}$ |
+
+   - Use the **plain ratio** for SNR in Shannon's formula, never the dB value.
+   - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
+   - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
+
+   </details>
+
+8. **If the and modulating signal frequencies are 1 MHz and 10 kHz respectively, what is the required bandwidth for Amplitude modulated signal?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) 5 kHz  
+   (b) 10 kHz  
+   (c) 20 kHz  
+   (d) 2 MHz
+
+   answer: c — 20 kHz  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 20 kHz.** The bandwidth of an amplitude-modulated (AM) signal is twice the modulating frequency: $BW = 2 f_m = 2 \times 10 = 20$ kHz.
+
+   **Why it is right**
+
+   In *amplitude modulation*, a high-frequency **carrier** wave (here $f_c$ = 1 MHz) has its strength (amplitude) changed by a low-frequency **message** or **modulating** signal (here $f_m$ = 10 kHz). (The question's "If the and modulating …" is a misprint for "If the carrier and modulating …".)
+
+   The result contains three frequencies:
+
+   - the carrier: $f_c$ = 1000 kHz
+   - the **upper sideband**: $f_c + f_m$ = 1010 kHz
+   - the **lower sideband**: $f_c - f_m$ = 990 kHz
+
+   The signal spreads from 990 kHz to 1010 kHz, so its bandwidth is 1010 − 990 = **20 kHz** = $2f_m$. The carrier frequency only decides *where* the band sits, not how wide it is.
+
+   **Why the other options are wrong**
+
+   - (a) 5 kHz – half of $f_m$; no AM rule gives this.
+   - (b) 10 kHz – this is just $f_m$; it is the bandwidth of SSB (single sideband), not ordinary AM.
+   - (d) 2 MHz – this is $2f_c$; it wrongly doubles the carrier instead of the message.
+
+   **Remember for the exam**
+
+   | Type | Bandwidth |
+   |---|---|
+   | AM (DSB-FC) | $2f_m$ |
+   | DSB-SC | $2f_m$ |
+   | SSB | $f_m$ |
+   | FM (Carson's rule) | $2(\Delta f + f_m)$ |
+
+   - AM broadcast channel width: 10 kHz; FM broadcast channel width: 200 kHz.
+   - Modulation index of AM: $m = A_m / A_c$ (must be ≤ 1 to avoid distortion).
+
+   </details>
+
+9. **A communication channel has a signal power of P_s = 50\\text\{ mW\} and a noise power of P_n = 5\\text\{ mW\}** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 85]]*  
+   a) Find the Signal-to-Noise Ratio (SNR) in linear form and decibels  
+   (dB) .  
+   b) If the bandwidth of the channel is B=3 MHz, calculate the channel capacity using Shannon's formula.
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: (a) SNR = 10 (linear) = 10 dB. (b) Channel capacity C ≈ 10.38 Mbps.**
+
+   *Signal-to-Noise Ratio (SNR)* compares the power of the useful signal with the power of the unwanted noise. A higher SNR means a cleaner channel.
+
+   **Part (a)**
+
+   Step 1: Linear SNR = $P_s / P_n$ = 50 mW / 5 mW = **10**. The units cancel, so SNR has no unit.
+
+   Step 2: In decibels, $SNR_{dB} = 10\log_{10}(SNR) = 10\log_{10}(10) = 10 \times 1$ = **10 dB**.
+
+   **Part (b)**
+
+   *Shannon's formula* gives the highest error-free data rate a noisy channel can carry:
+
+   $C = B \log_2(1 + SNR)$
+
+   Here B = 3 MHz = $3 \times 10^6$ Hz and SNR must be the **linear** value 10, not the dB value.
+
+   Step 3: $1 + SNR = 11$, and $\log_2 11 = \ln 11 / \ln 2 = 2.3979 / 0.6931 \approx 3.4594$.
+
+   Step 4: $C = 3 \times 10^6 \times 3.4594 \approx 10.38 \times 10^6$ bps ≈ **10.38 Mbps**.
+
+   **Remember for the exam**
+   - Always convert SNR from dB to linear before using Shannon: $SNR = 10^{SNR_{dB}/10}$.
+   - Common values: 10 dB = 10, 20 dB = 100, 30 dB = 1000, 3 dB ≈ 2.
+   - Shannon capacity is for a **noisy** channel. *Nyquist* bit rate is for a **noiseless** channel: $2B\log_2 L$, where L is the number of signal levels.
+   - Shannon gives the upper limit; Nyquist then tells how many signal levels are needed to approach it.
+
+   </details>
+
+10. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)], [nipu bhai mcq 752]*  
+   a) 64 Kbps  
+   b) 32 Mbps  
+   c) 32 Kbps  
+   d) 64 MbpS
+
+   answer: c — 32 Kbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 32 Kbps.** Transmission rate = frames per second × bits per frame = 4000 × 8 = 32,000 bps = 32 Kbps.
+
+   **Why it is right**
+
+   In *synchronous TDM (Time Division Multiplexing)*, the link is divided into repeating **frames**. Each frame contains time **slots**, and each slot carries a few bits from one input. The link's data rate is simply how many bits it sends every second:
+
+   Step 1: Rate = frames per second × bits in each frame.
+   Step 2: Here each frame is treated as one 8-bit slot, so bits per frame = 8.
+   Step 3: Rate = 4000 × 8 = 32,000 bps = **32 Kbps**.
+
+   This matches the official answer to the same question in UGC-NET CS (July 2016, Paper III). If a frame had several slots (n inputs), you would multiply by n as well.
+
+   ![Four computers feed a TDM multiplexer; each output frame holds one slot per input, carrying A, B, C, D data in turn](images/computer-networks-synchronous-tdm-slots.png)
+   *Figure: Synchronous TDM – each frame has one slot for each input line. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (a) 64 Kbps – would need 8000 frames per second or 16 bits per frame.
+   - (b) 32 Mbps – right digits but wrong unit; 32,000 bps is 32 *kilo*bps, not mega.
+   - (d) 64 Mbps – wrong value and wrong unit.
+
+   **Remember for the exam**
+
+   - Link rate = frame rate × (number of slots per frame × bits per slot) + any framing bits.
+   - Frame duration = 1 ÷ frame rate (here 1/4000 s = 250 µs).
+   - In synchronous TDM, frame duration = duration of one input unit.
+   - **Synchronous TDM** gives a slot to every input even if it is idle (wastes slots); **statistical TDM** gives slots only to inputs that have data.
+
+   </details>
+
+11. **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
+   a) 25600 bps  
+   b) 25800 bps  
+   c) 4000 bps  
+   d) 10000 bps
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 1.536 Mbps — none of the printed options is correct.** Required bit rate = 100 pages/s × 24 lines × 80 characters × 8 bits = 1,536,000 bps.
+
+   **Why it is right**
+
+   The *bit rate* is the number of bits that must be sent every second. Multiply out how many bits are in one second's worth of pages:
+
+   Step 1: Characters per page = 24 lines × 80 characters = 1920 characters.
+   Step 2: Bits per page = 1920 × 8 bits = 15,360 bits.
+   Step 3: Bits per second = 100 pages × 15,360 bits = 1,536,000 bps = **1.536 Mbps**.
+
+   This is a well-known example from Forouzan's *Data Communications and Networking*.
+
+   **Why the printed options are wrong**
+
+   - (a) 25600 bps, (b) 25800 bps, (c) 4000 bps, (d) 10000 bps – all are far smaller than the real need. They do not come from any reasonable step of this calculation; they seem to belong to a different question that was mixed in by mistake.
+
+   **Remember for the exam**
+
+   - Bit rate = (units per second) × (bits per unit).
+   - 1 kbps = 1000 bps; 1 Mbps = $10^6$ bps (in networking, "k" and "M" are powers of 10).
+   - Related Forouzan examples: a digitized voice channel (4 kHz × 2 samples × 8 bits) = **64 kbps**; HDTV (1920 × 1080 pixels × 30 frames × 24 bits) ≈ 1.5 Gbps.
+   - Bit rate (bits/s) is not the same as baud rate (signal elements/s): bit rate = baud rate × bits per signal element.
+
+   </details>
+
+12. **What is the propagation time for a 2.5-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4 \times 10^8\text{ m/s}.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
+   (a) 50ms  
+   (b) 0.020ms  
+   (c) 100ms  
+   (d) 0.040ms
+
+   answer: a — 50ms  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 50 ms.** Propagation time = distance ÷ propagation speed = $12{,}000{,}000\text{ m} \div 2.4\times10^8\text{ m/s} = 0.05$ s = 50 ms.
+
+   **Why it is right**
+
+   **Propagation time** is how long one bit takes to travel from sender to receiver. It depends only on the *distance* and the *speed of the signal* in the medium, not on the bandwidth or message size.
+
+   Step 1: Distance = 12,000 km = $1.2 \times 10^7$ m.
+   Step 2: Speed = $2.4 \times 10^8$ m/s.
+   Step 3: Propagation time = $1.2 \times 10^7 \div 2.4 \times 10^8 = 0.05$ s = **50 ms**.
+
+   The message size (2.5 KB) and bandwidth (1 Gbps) are needed only for **transmission time**, which is a different quantity:
+
+   Transmission time = $2500 \times 8 \div 10^9 = 0.00002$ s = 0.020 ms.
+
+   **Why the other options are wrong**
+
+   - (b) 0.020 ms – this is the **transmission time**, not the propagation time.
+   - (c) 100 ms – double the right value; this would be the round-trip (there and back) propagation time.
+   - (d) 0.040 ms – double the transmission time; it matches no part of this question.
+
+   **Remember for the exam**
+
+   | Delay | Formula | Depends on |
+   |---|---|---|
+   | Propagation time | distance ÷ propagation speed | Distance, medium |
+   | Transmission time | message size ÷ bandwidth | Size, bandwidth |
+   | Queuing time | varies | Network load |
+   | Latency (total) | propagation + transmission + queuing + processing | All of these |
+
+   - For a short message on a fast, long link (this one), **propagation dominates**.
+   - For a big file on a slow link, **transmission dominates**.
+
+   </details>
+
+13. **What is the maximum data rate of a channel with a bandwidth of 200 KHz if we use four levels of digital signaling?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+   (a) 400 Kbps  
+   (b) 800 Kbps  
+   (c) 1000 Kbps  
+   (d) 1200 Kbps
+
+   answer: b — 800 Kbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 800 Kbps.** Nyquist's formula gives $C = 2B\log_2 L = 2 \times 200{,}000 \times \log_2 4 = 800{,}000$ bps = 800 kbps.
+
+   **Why it is right**
+
+   When the question gives the **number of signal levels** and no noise, use the **Nyquist bit rate** formula for a noiseless channel:
+
+   $$\text{Bit rate} = 2 \times B \times \log_2 L$$
+
+   where B is bandwidth in hertz and L is the number of signal levels.
+
+   Step 1: B = 200 kHz = 200,000 Hz; L = 4.
+   Step 2: $\log_2 4 = 2$ (each level carries 2 bits).
+   Step 3: Bit rate = 2 × 200,000 × 2 = 800,000 bps = **800 kbps**.
+
+   **Why the other options are wrong**
+
+   - (a) 400 Kbps – uses $2B$ only (that is the rate for 2 levels, 1 bit each).
+   - (c) 1000 Kbps – no correct step gives this value.
+   - (d) 1200 Kbps – would need $\log_2 L = 3$, i.e. 8 levels.
+
+   **Remember for the exam**
+
+   | Formula | Use it when | Equation |
+   |---|---|---|
+   | Nyquist bit rate | Noiseless channel, L signal levels | $C = 2B\log_2 L$ |
+   | Shannon capacity | Noisy channel, given SNR | $C = B\log_2(1+SNR)$ |
+   | dB to ratio | SNR given in dB | $SNR = 10^{SNR_{dB}/10}$ |
+
+   - Use the **plain ratio** for SNR in Shannon's formula, never the dB value.
+   - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
+   - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
+
+   </details>
+
+14. **Suppose we want to download text documents at the rate of 100 pages per second. Assume that a page consists of an average of 24 lines with 80 characters in each line. What is the required bit rate of the channel?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+   a. 182 kbps  
+   b. 512 kbps  
+   c. 1.248 Mbps  
+   d. 1.536 Mbps
+
+   answer: d — 1.536 Mbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1.536 Mbps.** Bit rate = 100 pages × 24 lines × 80 characters × 8 bits = 1,536,000 bps = 1.536 Mbps.
+
+   **Why it is right**
+
+   The *bit rate* is how many bits the channel must carry each second. Each character is stored as **8 bits** (one byte), which the question assumes even though it does not say so.
+
+   Step 1: Characters per page = 24 × 80 = 1920.
+   Step 2: Bits per page = 1920 × 8 = 15,360 bits.
+   Step 3: Bits per second = 100 × 15,360 = 1,536,000 bps = **1.536 Mbps**.
+
+   This is a standard example from Forouzan's *Data Communications and Networking*.
+
+   **Why the other options are wrong**
+
+   - (a) 182 kbps – far too small; no correct step gives this.
+   - (b) 512 kbps – also too small; it would mean only about 2.7 bits per character.
+   - (c) 1.248 Mbps – would need 6.5 bits per character; it does not fit an 8-bit character.
+
+   **Remember for the exam**
+
+   - Bit rate = items per second × bits per item.
+   - If each character were 7-bit ASCII, the answer would be 100 × 24 × 80 × 7 = 1.344 Mbps — read the "bits per character" carefully.
+   - Digitized voice: 8000 samples/s × 8 bits = **64 kbps**.
+   - Bit rate = baud rate × bits per signal element.
+
+   </details>
+
+15. **Consider a 50 Mbps satellite channel with a 500 milliseconds round top propagation delay. If the sender wants to transmit 1000 bit frames, how much time will it take for the receiver to receive the frame?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+   a. 250 milliseconds  
+   b. 20 milliseconds  
+   c. 520 milliseconds  
+   d. 270 milliseconds
+
+   answer: a — 250 milliseconds  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 250 milliseconds.** The frame needs 0.02 ms to be put on the link plus 250 ms of one-way propagation, which is about 250 ms in total.
+
+   **Why it is right**
+
+   The time for a receiver to get a whole frame = **transmission time** + **one-way propagation time**.
+
+   - *Transmission time* = frame size ÷ bandwidth = time to push all bits onto the link.
+   - *Propagation time* = time for a bit to travel to the other end. A *round-trip* delay is there and back, so one way is half of it.
+
+   Step 1: Transmission time = 1000 bits ÷ (50 × $10^6$ bps) = 0.00002 s = 0.02 ms.
+   Step 2: One-way propagation = 500 ms ÷ 2 = 250 ms.
+   Step 3: Total = 0.02 + 250 = 250.02 ms ≈ **250 ms**.
+
+   Note on the source: this is Tanenbaum's classic satellite example, where the channel is **50 kbps**. With 50 kbps, transmission time = 1000 ÷ 50,000 = 20 ms, and the frame fully arrives at 20 + 250 = **270 ms** (option d). The options (20 ms, 270 ms, 520 ms) come from that version. As printed (50 **Mbps**), the answer is (a).
+
+   **Why the other options are wrong**
+
+   - (b) 20 milliseconds – this is the transmission time in the 50 kbps version, not the arrival time.
+   - (c) 520 milliseconds – this is when the *acknowledgement* gets back to the sender in the 50 kbps version (20 + 500).
+   - (d) 270 milliseconds – correct only if the channel were 50 kbps; at 50 Mbps transmission takes just 0.02 ms.
+
+   **Remember for the exam**
+
+   - Geostationary satellite one-way delay ≈ 250–270 ms; round trip ≈ 500–540 ms.
+   - Stop-and-wait link utilization = $T_t \div (T_t + 2T_p)$. With 50 kbps: 20 ÷ 520 ≈ 4%, which is why sliding-window protocols are needed.
+   - Bandwidth–delay product = bandwidth × round-trip time = number of bits the sender should keep "in flight".
+
+   </details>
+
+16. **Minimum SNR PC a pulg?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+   a) Higher Channel Bandwidth  
+   b) Lower Signal Power  
+   c) Higher Signal Power  
+   d) None
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: cannot be decided — the question text is garbled.** "Minimum SNR PC a pulg?" is not a readable question, so no option can be marked with certainty.
+
+   **What the question is most likely about.** The options talk about channel bandwidth and signal power, which points to the *Shannon–Hartley theorem*. *SNR* (signal-to-noise ratio) is the signal power divided by the noise power. The theorem gives the highest error-free data rate, called the *channel capacity*:
+
+   $C = B \log_2(1 + \text{SNR})$
+
+   where $C$ is in bits per second and $B$ is the bandwidth in hertz. For a fixed data rate $C$, bandwidth and SNR can be traded: a **wider bandwidth lets the system work with a lower (minimum) SNR**, and a narrow bandwidth needs a higher SNR. So if the intended question was "what allows the minimum SNR to be lower for the same capacity?", option (a) Higher Channel Bandwidth would fit. If it asked "what raises SNR?", option (c) Higher Signal Power would fit. Because the wording is lost, both readings are possible.
+
+   **Remember for the exam:**
+   - SNR in decibels: $\text{SNR}_{dB} = 10 \log_{10}(P_{signal}/P_{noise})$; 30 dB = a power ratio of 1000.
+   - Shannon capacity: $C = B \log_2(1 + S/N)$ (noisy channel).
+   - Nyquist rate: $C = 2B \log_2 M$ (noiseless channel, $M$ signal levels).
+   - Raising signal power raises SNR; raising noise or bandwidth (for fixed noise density) lowers it.
+   - In PCM, each extra bit per sample improves the quantisation SNR by about 6 dB.
+
+   </details>
+
+17. **A number of signal can be carried simultaneously if each signal is modulated that a different carried frequency called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+   a) TDM  
+   b) FDM  
+   c) Frequency modulation  
+   d) Pulse modulation
+
+   answer: b — FDM  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) FDM.** In Frequency Division Multiplexing, each signal is modulated onto its own carrier frequency, so many signals travel on one link at the same time.
+
+   **Multiplexing** means sharing one link among many signals. FDM does this in the *frequency* domain. The link has a wide bandwidth (range of frequencies). FDM cuts this range into smaller bands. Each sender's signal is shifted (modulated) to a different carrier frequency, so it sits in its own band. All the signals are sent together, at the same moment. Small unused gaps called *guard bands* keep neighbouring bands apart. At the far end, a demultiplexer uses filters to pull each band out again. Radio and TV broadcasting work this way.
+
+   ![FDM multiplexer and demultiplexer: several channels are combined onto one link and separated again at the other end](images/computer-networks-fdm-mux-demux-channels.png)
+   *Figure: FDM shares one link among many channels. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **a) TDM** - signals take turns in time slots; they do not get separate carrier frequencies.
+   - **c) Frequency modulation** - FM changes the frequency of one carrier to carry one message. It is not a way of sharing a link.
+   - **d) Pulse modulation** - this changes a pulse train (amplitude, width or position) to carry a sampled signal; it is not multiplexing.
+
+   **Remember for the exam:**
+
+   | Technique | What is shared | Typical use |
+   |---|---|---|
+   | FDM | Frequency bands (analog) | Radio, cable TV |
+   | WDM | Light wavelengths (FDM for light) | Optical fibre |
+   | TDM | Time slots (digital) | Telephone trunks (T1/E1) |
+   | CDM/CDMA | Codes | 3G mobile |
+
+   - FDM and WDM are analog techniques; TDM is a digital technique.
+   - Guard bands are used in FDM; guard times are used in TDM.
+
+   </details>
+
+18. **The human voice normally contains frequencies from 0 to 4000Hz. If bits per sample?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 8000 samples/second  
+   b) 8000kbps  
+   c) 64kbps  
+   d) 64 samples/second
+
+   answer: c — 64kbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 64 kbps.** Voice up to 4000 Hz must be sampled 8000 times per second, and with 8 bits per sample the bit rate is 8000 × 8 = 64,000 bps.
+
+   The printed question is cut short. The full textbook problem asks: *the human voice has frequencies from 0 to 4000 Hz; what is the bit rate if we use 8 bits per sample?*
+
+   **Step 1:** The **Nyquist theorem** says the sampling rate must be at least twice the highest frequency. Highest frequency = 4000 Hz, so sampling rate = 2 × 4000 = 8000 samples per second.
+
+   **Step 2:** Each sample is turned into an 8-bit code. Bit rate = samples per second × bits per sample = 8000 × 8 = 64,000 bps = **64 kbps**.
+
+   This 64 kbps is the rate of one digital telephone channel (called **DS0**).
+
+   **Why the other options are wrong:**
+   - **a) 8000 samples/second** - this is only the sampling rate (Step 1), not the bit rate.
+   - **b) 8000 kbps** - mixes up samples per second with kilobits per second; far too large.
+   - **d) 64 samples/second** - wrong unit and wrong value.
+
+   **Remember for the exam:**
+   - Nyquist rate = 2 × highest frequency ($f_s = 2f_{max}$).
+   - Bit rate of PCM = sampling rate × number of bits per sample ($n_b$).
+   - A voice channel: 4 kHz → 8000 samples/s → 64 kbps (DS0).
+   - T1 line = 24 × 64 kbps + framing = 1.544 Mbps; E1 = 32 × 64 kbps = 2.048 Mbps.
+
+   </details>
+
+19. **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 5 kHz between the channels to prevent interference?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 500 kHz  
+   b) 520 kHz  
+   c) 540 kHz  
+   d) 525 kHz
+
+   answer: b — 520 kHz  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 520 kHz.** Five 100-kHz channels need 500 kHz, and the 4 guard bands between them add 4 × 5 = 20 kHz, so the link needs at least 520 kHz.
+
+   In **FDM** (Frequency Division Multiplexing), each channel gets its own frequency band on the link. A **guard band** is a small empty strip of frequency placed between two neighbouring bands, so that the signals do not overlap and interfere.
+
+   **Step 1:** Bandwidth used by the channels = 5 × 100 kHz = 500 kHz.
+
+   **Step 2:** Guard bands go only *between* channels. With 5 channels there are 5 − 1 = 4 gaps. Guard bandwidth = 4 × 5 kHz = 20 kHz.
+
+   **Step 3:** Minimum link bandwidth = 500 + 20 = **520 kHz**.
+
+   **Why the other options are wrong:**
+   - **a) 500 kHz** - forgets the guard bands.
+   - **c) 540 kHz** - a wrong count of the gaps (it adds 8 gaps of 5 kHz).
+   - **d) 525 kHz** - counts 5 guard bands instead of 4; there is no guard band after the last channel.
+
+   **Remember for the exam:**
+   - FDM link bandwidth = n × channel bandwidth + (n − 1) × guard band.
+   - TDM uses guard *time* instead of guard band.
+   - FDM is used for analog signals (radio, TV); WDM is FDM for light in optical fibre.
+
+   </details>
+
+20. **Assume we need to download text documents at the rate of 100 pages per sec. Each page contains an average of 24 lines with 80 characters in each line. If we assume that one character requires 8 bit, what is the required bit rate of the channel?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 1.92 Mbps  
+   b) 1.636Mbps  
+   c) 1.82 Mbps  
+   d) 1.56Mbps
+
+   answer: d — 1.56Mbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) 1.56 Mbps (exactly 1.536 Mbps).** 100 pages × 24 lines × 80 characters × 8 bits = 1,536,000 bits per second.
+
+   **Bit rate** is the number of bits sent in one second. To find it, count how many bits are produced every second.
+
+   **Step 1:** Characters in one page = 24 lines × 80 characters = 1,920 characters.
+
+   **Step 2:** Bits in one page = 1,920 × 8 = 15,360 bits.
+
+   **Step 3:** Pages per second = 100, so bit rate = 100 × 15,360 = 1,536,000 bps = **1.536 Mbps**.
+
+   The true answer is 1.536 Mbps. None of the options prints this exact value; option d (1.56) is the nearest and is the intended answer (a typing slip for 1.536). In the textbook this example comes from, the answer is 1.536 Mbps.
+
+   **Why the other options are wrong:**
+   - **a) 1.92 Mbps** - would need 10 bits per character (or a different page size).
+   - **b) 1.636 Mbps** and **c) 1.82 Mbps** - do not match any correct multiplication of the given numbers.
+
+   **Remember for the exam:**
+   - Bit rate = (units per second) × (bits per unit).
+   - 1 Mbps = $10^6$ bps in data communication (not $2^{20}$).
+   - Similar textbook example: digitised voice = 8000 samples/s × 8 bits = 64 kbps.
+   - Baud rate (signal elements per second) = bit rate ÷ bits per signal element.
+
+   </details>
+
+21. **Consider an extremely noisy channel in which the value of the signal-to-noise ratio is almost zero. For this channel, is the bandwidth is B then what is the channel capacity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+   a) 0.137B  
+   b) 0  
+   c) 0.137  
+   d) Infinity
+
+   answer: b — 0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 0.** By Shannon's formula, $C = B\log_2(1 + SNR)$. When SNR is almost zero, $C = B\log_2(1) = B \times 0 = 0$.
+
+   **Channel capacity** is the highest bit rate a channel can carry without errors. For a noisy channel, it is given by the **Shannon capacity** formula:
+
+   $C = B \log_2(1 + SNR)$
+
+   Here B is the bandwidth in hertz and **SNR** (signal-to-noise ratio) is signal power divided by noise power. If the noise is so strong that SNR ≈ 0, then 1 + SNR ≈ 1, and $\log_2 1 = 0$. So the capacity is zero. No matter how wide the bandwidth is, we cannot send data reliably when the signal is buried in noise.
+
+   **Why the other options are wrong:**
+   - **a) 0.137B** and **c) 0.137** - look like a misuse of a logarithm; there is no such factor in the formula.
+   - **d) Infinity** - capacity becomes very large only when SNR is very large, never when it is zero.
+
+   **Remember for the exam:**
+
+   | Formula | Used for | Expression |
+   |---|---|---|
+   | Nyquist bit rate | Noiseless channel | $2B\log_2 L$ (L = number of signal levels) |
+   | Shannon capacity | Noisy channel | $B\log_2(1 + SNR)$ |
+
+   - SNR in decibels: $SNR_{dB} = 10\log_{10} SNR$.
+   - For a high SNR, $C \approx B \times SNR_{dB} / 3$.
+   - Shannon gives the upper limit; Nyquist then tells how many signal levels are needed.
+
+   </details>
+
+22. **A complex bandpass signal has a bandwidth of 300kHz. What is the minimum sampling rate for this signal?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   a) 600,000 samples per second  
+   b) 600,00 samples per second  
+   c) 600kHz  
+   d) None of the above
+
+   answer: d — None of the above  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) None of the above.** We cannot find the minimum sampling rate of a **bandpass** signal from its bandwidth alone, because we do not know where the band starts and ends, so we do not know its highest frequency.
+
+   The **Nyquist theorem** says the sampling rate must be at least **twice the highest frequency** in the signal ($f_s \ge 2f_{max}$). It is about the highest frequency, not the bandwidth.
+
+   - A **low-pass** signal has frequencies from 0 up to some $f_{max}$. Here bandwidth = $f_{max}$, so knowing the bandwidth is enough. A 300 kHz low-pass signal needs 2 × 300 kHz = 600,000 samples per second.
+   - A **bandpass** signal has frequencies from some lower edge $f_L$ to an upper edge $f_H$, where $f_L$ is not zero. A 300 kHz bandwidth could be 0.1–0.4 MHz or 10.0–10.3 MHz. The highest frequency is different in each case, so the needed sampling rate is different too.
+
+   So with only "bandwidth = 300 kHz" given, no single minimum rate can be stated. Special *bandpass sampling* (undersampling) can sometimes go as low as 2 × bandwidth, but only when the band sits in a lucky position (its upper edge is a whole-number multiple of the bandwidth). The band edges are not given, so even that cannot be promised. This is exactly how the standard textbook (Forouzan, *Data Communications and Networking*) solves this example.
+
+   **Why the other options are wrong:**
+   - **a) 600,000 samples per second** - this is the answer for a *low-pass* signal of 300 kHz, not a bandpass one. It assumes the band starts at 0 Hz.
+   - **b) 600,00 samples per second** - a misprinted number, and the same wrong idea as (a).
+   - **c) 600 kHz** - also the low-pass answer, written in the wrong unit for a sampling rate.
+
+   **Remember for the exam:**
+   - Nyquist rate = 2 × highest frequency.
+   - Low-pass signal: bandwidth = highest frequency, so $f_s = 2B$.
+   - Bandpass signal: the rate depends on where the band lies; you need $f_H$ (and $f_L$).
+   - Sampling below the Nyquist rate causes **aliasing** (high frequencies look like low ones).
+
+   </details>
+
+23. **Which multiplexing technique transmits digital signals?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) WDM  
+   (b) FDM  
+   (c) TDM  
+   (d) All of the above
+
+   answer: c — TDM  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) TDM.** Time Division Multiplexing is a digital technique: it shares one link by giving each digital source its own repeating time slot.
+
+   **Multiplexing** lets many signals share one link. In **TDM**, the link's full bandwidth is given to one source at a time, for a very short time slot, and the sources take turns in a fixed cycle. Bits (or bytes) from each source are interleaved into frames. Because it works with bits and slots, TDM is designed for **digital** data. Analog sources can still use it, but only after they are first converted to digital (for example, by PCM).
+
+   **Why the other options are wrong:**
+   - **a) WDM** - Wavelength Division Multiplexing combines light signals of different colours (wavelengths) in an optical fibre. It is an analog technique, like FDM for light.
+   - **b) FDM** - Frequency Division Multiplexing gives each signal its own frequency band. It is an analog technique.
+   - **d) All of the above** - wrong, because FDM and WDM are analog techniques.
+
+   **Remember for the exam:**
+
+   | Technique | Signal type | Shares the link by |
+   |---|---|---|
+   | FDM | Analog | Frequency bands |
+   | WDM | Analog (light) | Wavelengths |
+   | TDM | Digital | Time slots |
+
+   - Synchronous TDM gives every source a fixed slot, even if it has nothing to send (slots can be wasted).
+   - Statistical (asynchronous) TDM gives slots only to sources that have data, so it carries an address in each slot.
+   - T1 (1.544 Mbps) and E1 (2.048 Mbps) telephone lines use TDM.
+
+   </details>
+
+24. **The bandwidth of a channel is 1MHz. The SNR for this channel is 63. What is the bit rate?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+   (a) 4 Mbps  
+   (b) 6 Mbps  
+   (c) 8 Mbps  
+   (d) 10 Mbps
+
+   answer: b — 6 Mbps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 6 Mbps.** Using Shannon's formula, $C = B\log_2(1 + SNR) = 10^6 \times \log_2(64) = 10^6 \times 6 = 6$ Mbps.
+
+   **Channel capacity** is the highest bit rate a noisy channel can carry. The **Shannon capacity** formula gives it:
+
+   $C = B \log_2(1 + SNR)$
+
+   where B is the bandwidth in Hz and SNR is the signal-to-noise ratio (as a plain number, not in dB).
+
+   **Step 1:** B = 1 MHz = $10^6$ Hz, SNR = 63.
+
+   **Step 2:** 1 + SNR = 64, and $\log_2 64 = 6$ (because $2^6 = 64$).
+
+   **Step 3:** C = $10^6 \times 6$ = **6 Mbps**.
+
+   This is the upper limit. In the textbook version of this example, the designer then chooses a lower rate (4 Mbps) for safety and uses Nyquist to find the number of levels. But the bit rate that the formula gives is 6 Mbps.
+
+   **Why the other options are wrong:**
+   - **a) 4 Mbps** - a practical rate chosen below the limit, not the result of the formula.
+   - **c) 8 Mbps** and **d) 10 Mbps** - above the Shannon limit, so they cannot be achieved on this channel.
+
+   **Remember for the exam:**
+   - Shannon (noisy channel): $C = B\log_2(1 + SNR)$ - gives the upper limit.
+   - Nyquist (noiseless channel): bit rate = $2B\log_2 L$ - gives the number of levels L.
+   - Example: for 4 Mbps on a 1 MHz channel, $4 = 2 \times 1 \times \log_2 L$, so L = 4 levels.
+   - If SNR is given in dB, convert first: $SNR = 10^{SNR_{dB}/10}$.
+
+   </details>
+
+25. **Maximum speed of voice band is ---** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+   A) 6900 bps  
+   B) 6900 kbps  
+   C) 9600 bps  
+   D) 9600 kbps
+
+   answer: C — 9600 bps  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) 9600 bps.** A voice-band (telephone-grade) channel is commonly said to carry data at speeds up to 9600 bps.
+
+   A **voice-band** channel is an ordinary telephone line. It passes only about 300–3400 Hz, which is enough for human speech. Data can be sent over it only by a **modem**, which turns bits into audio tones. Textbooks classify data channels by speed into three bands:
+
+   - **Narrow band** - very slow channels, about 45–300 bps (telegraph lines).
+   - **Voice band** - telephone lines, up to about 9600 bps.
+   - **Broad band** - wide channels such as coaxial cable, fibre and microwave, from tens of kbps to many Mbps.
+
+   Modem standards such as V.29 and V.32 run at 9600 bps on voice lines. (Later modems such as V.34 and V.90 reached 33.6 and 56 kbps with advanced coding, but the classic textbook value for this MCQ is 9600 bps.)
+
+   **Why the other options are wrong:**
+   - **A) 6900 bps** - a scrambled form of 9600; not a standard rate.
+   - **B) 6900 kbps** and **D) 9600 kbps** - kilobits per second; millions of bits are far beyond what a 4 kHz phone line can carry.
+
+   **Remember for the exam:**
+
+   | Band | Typical speed | Example |
+   |---|---|---|
+   | Narrow band | 45-300 bps | Telegraph |
+   | Voice band | Up to 9600 bps | Telephone line + modem |
+   | Broad band | 1 Mbps and above | Coaxial cable, fibre, microwave |
+
+   - A voice channel is usually taken as 4 kHz wide; digitised voice = 64 kbps.
+
+   </details>
+
+26. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 827]*  
+   (a) 96  
+   (b) 86.4  
+   (c) 115.2  
+   (d) 120
+
+   answer: b — 86.4  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 86.4 µs.** Each packet takes 9.6 µs to send, and the 10th packet must wait while the 9 packets ahead of it are sent: 9 × 9.6 = 86.4 µs.
+
+   **Queuing delay** is the time a packet waits in the router's buffer before its own transmission starts. If packets arrive together, they leave one after another, so each one waits for all the packets in front of it.
+
+   **Step 1:** Size of one packet = 1200 bytes × 8 = 9,600 bits.
+
+   **Step 2:** Transmission time of one packet = bits ÷ rate = 9,600 ÷ $10^9$ s = 9.6 × $10^{-6}$ s = **9.6 µs**.
+
+   **Step 3:** The 10th packet is last in the queue. It waits for packets 1 to 9: 9 × 9.6 µs = **86.4 µs**.
+
+   **Why the other options are wrong:**
+   - **a) 96** - this is 10 × 9.6 µs. It includes the 10th packet's own transmission time, which is *transmission* delay, not *queuing* delay.
+   - **c) 115.2** and **d) 120** - do not match the numbers (they would need 12 or more packets ahead).
+
+   **Remember for the exam:**
+
+   | Delay | Formula / meaning |
+   |---|---|
+   | Transmission delay | Packet length L ÷ link rate R |
+   | Propagation delay | Distance d ÷ signal speed s |
+   | Queuing delay | Waiting time in the buffer |
+   | Processing delay | Time to check the header and decide the route |
+
+   - Total nodal delay = processing + queuing + transmission + propagation.
+   - For N packets arriving together, the n-th packet waits (n − 1) × L/R.
+
+   </details>
+
+27. **____ combines multiple signals over a single medium by assigning different time slots.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+   (a) FDM  
+   (b) TDM  
+   (c) WDM  
+   (d) SDM
+
+   answer: b — TDM  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) TDM.** Time Division Multiplexing combines several signals on one link by giving each signal its own time slot in turn.
+
+   **Multiplexing** means sending many signals over a single medium. In **TDM**, each sender gets the whole link, but only for a short time slot. The multiplexer goes round all inputs in a fixed order, takes a small piece of data from each, and puts the pieces into a **frame**. This repeats very fast, so every sender seems to have its own line. TDM suits digital data, such as digital telephone trunks (T1/E1).
+
+   ![Synchronous TDM: four computers feed a multiplexer, and each output frame has one fixed slot per computer](images/computer-networks-synchronous-tdm-slots.png)
+   *Figure: Synchronous TDM gives each source a fixed slot in every frame. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **a) FDM** - gives each signal a different *frequency band*, and all signals are sent at the same time. Example: radio.
+   - **c) WDM** - gives each signal a different *wavelength* (colour) of light in an optical fibre.
+   - **d) SDM** - Space Division Multiplexing uses separate physical paths, such as different wires or fibres in a cable.
+
+   **Remember for the exam:**
+
+   | Technique | Each signal gets | Example |
+   |---|---|---|
+   | FDM | A frequency band | Radio, TV |
+   | TDM | A time slot | Digital telephone lines |
+   | WDM | A wavelength of light | Optical fibre |
+   | SDM | A separate physical path | Multi-core cable |
+
+   - Synchronous TDM: fixed slots, may waste empty slots.
+   - Statistical TDM: slots only for senders with data; each slot carries an address.
 
    </details>
 
@@ -12540,956 +13522,693 @@
 
    </details>
 
-## Multiplexing & Data Rate (24)
+## IPv6 Addressing (20)
 
-1. **An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per ample, what is the resulting PCM bit rate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
-   (a) 27.2 kbps  
-   (b) 56.0 kbps  
-   (c) 64.0 kbps  
-   (d) 128.0 kbps
+1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) Global Unicast (2000::/3)  
+   (b) Unique Local (FC00::/7)  
+   (c) Link-Local (FE80::/10)  
+   (d) Multicast (FF00::/8)
 
-   answer: c — 64.0 kbps  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 64.0 kbps.** PCM bit rate = sampling rate × bits per sample = 8000 × 8 = 64,000 bits per second.
-
-   **Why it is right**
-
-   *Pulse Code Modulation (PCM)* turns an analog signal, like a voice, into bits in three steps:
-
-   - **Sampling** – measure the signal's value many times per second. Here: 8 kHz, which means 8000 samples every second.
-   - **Quantization** – round each sample to one of a fixed set of levels. With 8 bits there are $2^8 = 256$ levels.
-   - **Encoding** – write each level as an 8-bit code.
-
-   So every second we produce 8000 samples, each 8 bits long:
-
-   Step 1: Bit rate = samples per second × bits per sample
-   Step 2: Bit rate = 8000 × 8 = 64,000 bps = **64 kbps**
-
-   The maximum frequency (3.4 kHz) is only needed to check the sampling is fast enough. By the Nyquist sampling theorem the rate must be at least 2 × 3.4 = 6.8 kHz, and 8 kHz is above that. It does not enter the bit-rate formula.
-
-   **Why the other options are wrong**
-
-   - (a) 27.2 kbps – this is 3.4 × 8; it wrongly uses the signal frequency instead of the sampling rate.
-   - (b) 56.0 kbps – this is 7 × 8000, the old dial-up modem speed, not this PCM rate.
-   - (d) 128.0 kbps – double the correct value; it would need 16 bits per sample.
-
-   **Remember for the exam**
-
-   - Nyquist sampling rate: $f_s \ge 2 f_{max}$.
-   - Standard telephone voice: 4 kHz band → 8000 samples/s × 8 bits = **64 kbps** (one DS0 channel).
-   - Number of quantization levels $L = 2^n$ for n bits per sample.
-   - T1 = 24 voice channels = 1.544 Mbps; E1 = 32 channels = 2.048 Mbps.
-
-   </details>
-
-2. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
-   (a) 3 Mbps  
-   (b) 12 Mbps  
-   (c) 15 Mbps  
-   (d) 30 Mbps
-
-   answer: c — 15 Mbps  
+   answer: b — Unique Local (FC00::/7)  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) 15 Mbps.** Shannon's formula gives $C = B\log_2(1+SNR) = 3\times10^6 \times \log_2 32 = 3\times10^6 \times 5 = 15$ Mbps.
+   **Correct answer: (b) Unique Local (FC00::/7).** Unique Local Addresses (ULAs), defined in RFC 4193, are IPv6's version of the IPv4 private ranges of RFC 1918.
 
-   **Why it is right**
-
-   *Channel capacity* is the highest data rate a channel can carry without errors. For a real channel with noise, **Shannon's capacity theorem** gives it:
-
-   $$C = B \log_2(1 + SNR)$$
-
-   where B is the bandwidth in hertz and SNR is the signal-to-noise power ratio as a plain number (not dB).
-
-   Step 1: B = 3 MHz = $3 \times 10^6$ Hz, SNR = 31.
-   Step 2: $1 + SNR = 32$.
-   Step 3: $\log_2 32 = 5$ (because $2^5 = 32$).
-   Step 4: $C = 3 \times 10^6 \times 5 = 15 \times 10^6$ bps = **15 Mbps**.
-
-   (The "about 15 dB" in the question is just the same SNR in decibels: $10\log_{10}31 \approx 14.9$ dB. Always use 31 in the formula.)
+   IPv4 private addresses (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) can be used freely inside an organisation but are not routed on the public Internet. IPv6 gives the same idea through **Unique Local Addresses** in the block **FC00::/7**. They are routable inside a site or between cooperating sites but must not be routed on the global Internet. In practice they start with **FD** (fd00::/8), because the "locally assigned" bit is set to 1. Unlike IPv4 private space, a ULA prefix contains a 40-bit random Global ID, so two companies that merge are very unlikely to have clashing addresses.
 
    **Why the other options are wrong**
 
-   - (a) 3 Mbps – this is just the bandwidth number; it forgets the $\log_2$ factor.
-   - (b) 12 Mbps – would need $\log_2(1+SNR) = 4$, i.e. SNR = 15.
-   - (d) 30 Mbps – would need $\log_2(1+SNR) = 10$, i.e. SNR = 1023.
+   - (a) Global Unicast (2000::/3): public, Internet-routable addresses, like public IPv4 addresses.
+   - (c) Link-Local (FE80::/10): valid only on one link and never forwarded by routers. Closest IPv4 match is APIPA 169.254.0.0/16.
+   - (d) Multicast (FF00::/8): addresses a group of interfaces, not private use.
 
    **Remember for the exam**
 
-   | Formula | Use it when | Equation |
+   | IPv6 type | Prefix | IPv4 equivalent |
    |---|---|---|
-   | Nyquist bit rate | Noiseless channel, L signal levels | $C = 2B\log_2 L$ |
-   | Shannon capacity | Noisy channel, given SNR | $C = B\log_2(1+SNR)$ |
-   | dB to ratio | SNR given in dB | $SNR = 10^{SNR_{dB}/10}$ |
+   | Global unicast | 2000::/3 | Public address |
+   | Unique local | FC00::/7 (FD00::/8 used) | Private (RFC 1918) |
+   | Link-local | FE80::/10 | APIPA 169.254.0.0/16 |
+   | Loopback | ::1/128 | 127.0.0.1 |
+   | Unspecified | ::/128 | 0.0.0.0 |
+   | Multicast | FF00::/8 | 224.0.0.0/4 |
 
-   - Use the **plain ratio** for SNR in Shannon's formula, never the dB value.
-   - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
-   - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
+   - Site-local (FEC0::/10) was the old private range; it is **deprecated** (RFC 3879).
 
    </details>
 
-3. **What is the definition of "Throughput" in networking?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
-   (a) The theoretical maximum speed of the medium  
-   (b) The actual amount of data successfully transferred over a period  
-   (c) The time it takes for a packet to travel to the destination  
-   (d) The number of errors on the line
+2. **Which of the following statements regarding IPv6 is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+   (a) IPv6 uses 32-bit addresses.  
+   (b) IPv6 includes a checksum field in the header.  
+   (c) IPv6 supports auto configuration and has a larger address space.  
+   (d) IPv6 does not support multicast communication.
 
-   answer: b — The actual amount of data successfully transferred over a period  
+   answer: c — IPv6 supports auto configuration and has a larger address space.  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) The actual amount of data successfully transferred over a period.** Throughput is the *real* data rate you get, measured in bits per second.
+   **Correct answer: (c) IPv6 supports auto configuration and has a larger address space.** IPv6 uses 128-bit addresses and lets devices configure their own address automatically.
 
-   **Why it is right**
+   IPv6 was created mainly because IPv4's 32-bit space (about 4.3 billion addresses) ran out. A **128-bit** address gives $2^{128}$ addresses, a practically endless supply. IPv6 also adds **Stateless Address Autoconfiguration (SLAAC)**: a host learns the network prefix from a router's Router Advertisement and builds its own interface ID, so it gets an address without a DHCP server. (DHCPv6 is still available if needed.)
 
-   **Throughput** tells how much useful data actually reaches the other side in a given time. It is often lower than the link's rated speed because of congestion, errors, retransmissions and delay.
-
-   Example: a file of 10 MB downloads in 2 seconds. Throughput = 10 MB ÷ 2 s = 5 MB/s, even if the link is advertised as much faster.
+   ![Side-by-side comparison of IPv4 (32-bit, dotted decimal, DHCP or manual) and IPv6 (128-bit, hexadecimal, supports auto configuration)](images/computer-networks-ipv4-vs-ipv6-comparison.webp)
+   *Figure: IPv4 vs IPv6 at a glance. Source: GeeksforGeeks.*
 
    **Why the other options are wrong**
 
-   - (a) The theoretical maximum speed of the medium – this is **bandwidth** (capacity), not throughput.
-   - (c) The time it takes for a packet to travel to the destination – this is **latency** (delay).
-   - (d) The number of errors on the line – this relates to the **bit error rate (BER)**.
+   - (a) 32-bit addresses belong to IPv4; IPv6 uses 128 bits.
+   - (b) The IPv6 header has **no checksum** field. It was removed to make routers faster, because layer 2 and the transport layer already check errors.
+   - (d) IPv6 fully supports multicast. In fact it uses multicast in place of broadcast.
 
    **Remember for the exam**
 
-   | Term | Meaning | Unit |
+   | Feature | IPv4 | IPv6 |
    |---|---|---|
-   | Bandwidth | Maximum capacity of the link (theoretical) | bps (or Hz) |
-   | Throughput | Actual data successfully delivered per second | bps |
-   | Goodput | Throughput counting only useful application data (no headers, no retransmissions) | bps |
-   | Latency | Total time for data to go from source to destination | seconds |
-   | Jitter | Variation in delay between packets | seconds |
-
-   - Always: goodput ≤ throughput ≤ bandwidth.
-   - Latency = propagation time + transmission time + queuing time + processing delay.
-   - Bandwidth–delay product = bandwidth × delay = number of bits "in flight" on the link.
+   | Address size | 32 bits | 128 bits |
+   | Header | 20-60 bytes, has checksum | Fixed 40 bytes, no checksum |
+   | Broadcast | Yes | No (multicast/anycast) |
+   | Fragmentation | Sender and routers | Sender only |
+   | Auto-config | DHCP / manual | SLAAC, DHCPv6, manual |
+   | IPsec | Optional | Built into the design |
+   | Notation | Dotted decimal | Colon hexadecimal |
 
    </details>
 
-4. **Which one below is the most bandwidth efficient digital modulation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
-   (a) BPSK  
-   (b) QPSK  
-   (c) FSK  
-   (d) 16 QAM
+3. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) 128 bits  
+   (b) 4 bits  
+   (c) 32 bits  
+   (d) None of the above
 
-   answer: d — 16 QAM  
+   answer: a — 128 bits  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (d) 16 QAM.** 16-QAM sends 4 bits in each symbol, so it squeezes the most data into a given bandwidth among these options.
+   **Correct answer: (a) 128 bits.** An IPv6 address is 128 bits (16 bytes) long, four times the 32 bits of IPv4.
 
-   **Why it is right**
+   The 128 bits are written as **8 groups**. Each group is **16 bits**, shown as **4 hexadecimal digits** (each hex digit = 4 bits). Groups are separated by colons. So 8 groups x 16 bits = 128 bits.
 
-   *Bandwidth efficiency* (also called spectral efficiency) means how many bits per second you can send for each hertz of bandwidth (bps/Hz). A modulation that packs more bits into each *symbol* (one signal change) is more bandwidth efficient.
-
-   - In **QAM** (Quadrature Amplitude Modulation), both the **amplitude** and the **phase** of the carrier are changed.
-   - 16-QAM has 16 possible symbol states, so each symbol carries $\log_2 16 = 4$ bits.
-   - That gives about **4 bps/Hz**, twice QPSK and four times BPSK.
-
-   The price is that the 16 points sit close together, so 16-QAM needs a cleaner signal (higher SNR) than BPSK or QPSK.
+   ![An IPv6 address ABCD:EF01:2345:6789:ABCD:B201:5482:D023 shown as 16 bytes in 8 colon-separated groups](images/computer-networks-ipv6-address-hex-groups.webp)
+   *Figure: An IPv6 address is 16 bytes, written as 8 hexadecimal groups. Source: GeeksforGeeks.*
 
    **Why the other options are wrong**
 
-   - (a) BPSK – 2 phases, 1 bit per symbol, about 1 bps/Hz. Very robust but least efficient.
-   - (b) QPSK – 4 phases, 2 bits per symbol, about 2 bps/Hz.
-   - (c) FSK – changes frequency; the different tones use extra bandwidth, so it is not bandwidth efficient.
+   - (b) 4 bits: that is just one hexadecimal digit (a nibble).
+   - (c) 32 bits: the size of an IPv4 address.
+   - (d) None of the above: wrong, because (a) is correct.
 
    **Remember for the exam**
 
-   | Modulation | States (M) | Bits per symbol ($\log_2 M$) |
-   |---|---|---|
-   | BPSK | 2 | 1 |
-   | QPSK | 4 | 2 |
-   | 8-PSK | 8 | 3 |
-   | 16-QAM | 16 | 4 |
-   | 64-QAM | 64 | 6 |
-   | 256-QAM | 256 | 8 |
-
-   - Higher order → more bandwidth efficient, but needs more signal power (less power efficient).
-   - ASK changes amplitude, FSK changes frequency, PSK changes phase, QAM changes amplitude + phase.
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+   - Example of shortening: `2001:0db8:0000:0000:0000:0000:0000:0001` becomes `2001:db8::1`.
 
    </details>
 
-5. **The main disadvantage of TDM over FDM is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
-   (a) Higher BW requirement  
-   (b) Noise immunity  
-   (c) Complex Synchronization  
-   (d) Limited frequency usage
+4. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   a) 32 bits  
+   b) 128 bits  
+   c) 64 bits  
+   d) 132 bits
 
-   answer: c — Complex Synchronization  
+   answer: b — 128 bits  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) Complex Synchronization.** In TDM, the sender and receiver must agree exactly on when each time slot starts, so TDM needs careful synchronization. FDM does not.
+   **Correct answer: b) 128 bits.** IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits separated by colons.
 
-   **Why it is right**
-
-   *Multiplexing* means sending several signals over one shared link.
-
-   - **FDM (Frequency Division Multiplexing)** gives each signal its own **frequency band**. All signals travel at the same time, side by side, separated by small empty gaps called *guard bands*.
-   - **TDM (Time Division Multiplexing)** gives each signal the **whole bandwidth**, but only for a short **time slot**, in turn.
-
-   In TDM the receiver must know exactly which slot belongs to which user. If its clock drifts even a little, bits go to the wrong user. So TDM must send extra framing/sync bits and keep both ends' clocks locked together. This makes synchronization its main difficulty compared with FDM.
-
-   ![FDM: several channels enter a multiplexer, travel together on one link in separate frequency bands, and a demultiplexer separates them again](images/computer-networks-fdm-mux-demux-channels.png)
-   *Figure: In FDM every channel keeps its own frequency band all the time, so no slot timing is needed. Source: GeeksforGeeks.*
+   IPv4 has 32-bit addresses, which allow only about 4.3 billion addresses, and they ran out. IPv6 makes the address four times longer (128 bits), so the number of possible addresses becomes $2^{128}$, about $3.4 \times 10^{38}$. Each of the 8 groups holds 16 bits (4 hex digits), and 8 x 16 = 128.
 
    **Why the other options are wrong**
 
-   - (a) Higher BW requirement – TDM does not need more bandwidth; FDM actually wastes some on guard bands.
-   - (b) Noise immunity – this is an advantage, not a disadvantage; TDM (being digital) has better noise immunity.
-   - (d) Limited frequency usage – limited frequency sharing is a feature of FDM's band splitting, not a drawback of TDM.
+   - a) 32 bits: IPv4 address size.
+   - c) 64 bits: only half an IPv6 address. In a typical IPv6 address the first 64 bits are the network prefix and the last 64 bits are the interface ID.
+   - d) 132 bits: not a real address size.
 
    **Remember for the exam**
 
-   | Feature | FDM | TDM |
-   |---|---|---|
-   | Shares | Frequency | Time |
-   | Signal type | Analog | Digital (and analog) |
-   | Separator | Guard bands | Sync bits / guard time |
-   | Synchronization | Not needed | **Needed** |
-   | Crosstalk/interference | Higher | Lower |
-   | Example | Radio, TV broadcast | T1/E1 lines, GSM |
-
-   - **WDM** (Wavelength Division Multiplexing) is FDM for optical fiber (light).
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
 
    </details>
 
-6. **Channel capacity (in kbps) of band limited Gaussian Channel (SNR = 15 bandwidth = 16 kHz) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
-   (a) 32  
-   (b) 64  
-   (c) 18  
+5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+   (A) unicast addressing  
+   (B) multicast addressing  
+   (C) broadcast addressing  
+   (D) anycast addressing
+
+   answer: C — broadcast addressing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast address at all; it uses multicast in its place.
+
+   In IPv4, a **broadcast** sends one packet to every host on the network, and every host has to stop and process it, even if it does not care. This wastes CPU and bandwidth. IPv6 removed broadcast and supports three address types:
+
+   - **Unicast:** one sender to one specific interface.
+   - **Multicast:** one sender to a group of interfaces that joined the group (prefix FF00::/8). Jobs that IPv4 did with broadcast now use special multicast groups, such as **FF02::1** (all nodes on the link) and **FF02::2** (all routers). ARP's broadcast is replaced by Neighbor Discovery using *solicited-node* multicast.
+   - **Anycast:** one sender to the *nearest* member of a group of interfaces that share the same address.
+
+   **Why the other options are wrong**
+
+   - (A) Unicast: supported (global unicast, unique local, link-local).
+   - (B) Multicast: supported and used heavily.
+   - (D) Anycast: supported; it is a standard IPv6 address type.
+
+   **Remember for the exam**
+
+   | Address type | IPv4 | IPv6 |
+   |---|---|---|
+   | Unicast | Yes | Yes |
+   | Multicast | Yes (224.0.0.0/4) | Yes (FF00::/8) |
+   | Broadcast | Yes | **No** |
+   | Anycast | Limited | Yes (formally defined) |
+
+   - IPv6 Neighbor Discovery (ICMPv6) replaces ARP.
+
+   </details>
+
+6. **IPv6 does not support which of the following addressing mode? [ IPv6 নিচের কোন অ্যাড্রেসিং মোড সমর্থন করে না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+   (A) unicast addressing  
+   (B) multicast addressing  
+   (C) broadcast addressing  
+   (D) anycast addressing
+
+   answer: C — broadcast addressing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast addresses. The job that broadcast did in IPv4 is done in IPv6 by **multicast**, for example to the all-nodes group `ff02::1`.
+
+   **Broadcast** means sending one packet to *every* host on a network. In IPv4 this is used by ARP, DHCP and others, but it disturbs every machine, even those that do not care. IPv6 removed it to cut this needless traffic. Instead, it sends to a **multicast group**, and only the hosts that joined that group process the packet. For example, IPv6 replaces ARP with *Neighbor Discovery*, which uses multicast.
+
+   IPv6 supports three address types:
+
+   - **Unicast** — one to one: a packet goes to a single interface.
+   - **Multicast** — one to many: a packet goes to every member of a group (addresses start with `ff`).
+   - **Anycast** — one to nearest: the same address is given to several interfaces, and the packet goes to the nearest one (by routing distance).
+
+   **Why the other options are wrong**
+
+   - (A) unicast — supported; it is the most common type.
+   - (B) multicast — supported and used heavily (it replaces broadcast).
+   - (D) anycast — supported; it is formally part of IPv6.
+
+   **Remember for the exam**
+
+   | Point | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits | 128 bits |
+   | Written as | dotted decimal | 8 groups of hex, colon-separated |
+   | Broadcast | yes | **no** |
+   | Header | 20–60 bytes, has checksum | fixed 40 bytes, no checksum |
+   | Address resolution | ARP | Neighbor Discovery (ICMPv6) |
+   | Loopback | 127.0.0.1 | `::1` |
+   | Fragmentation | routers and sender | sender only |
+
+   </details>
+
+7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
+   **Ans:** 128 bit
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 128 bits.** An IPv6 address is 128 bits (16 bytes) long.
+
+   IPv6 replaced IPv4's 32-bit address with a 128-bit address because the IPv4 space (about 4.3 billion addresses) was running out. With 128 bits there are $2^{128}$ possible addresses, about $3.4 \times 10^{38}$. The address is written as 8 groups of 4 hexadecimal digits, separated by colons; each group is 16 bits, and 8 x 16 = 128.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+8. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 128 bits.** An IPv6 address is 128 bits long, which is four times the 32 bits of an IPv4 address.
+
+   It is written as eight groups of four hexadecimal digits separated by colons, for example `2001:0db8:0000:0000:0000:ff00:0042:8329`. Each group is 16 bits, so 8 x 16 = 128 bits. The same address can be shortened to `2001:db8::ff00:42:8329` by dropping leading zeros and replacing one run of zero groups with `::`.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+9. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+   (a) Tunneling  
+   (b) hashing  
+   (c) NAT  
+   (d) Trasversing
+
+   answer: a — Tunneling  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Tunneling.** Putting a whole IPv4 packet inside an IPv6 packet (or an IPv6 packet inside an IPv4 packet) so it can cross a network of the other version is called **tunneling**.
+
+   During the change from IPv4 to IPv6, both versions must live together. Sometimes two IPv4 networks need to talk, but the network between them speaks only IPv6 (or the other way round). The router at the entry of the tunnel **encapsulates** the packet: it places the complete IPv4 packet as the data (payload) of a new IPv6 packet. Routers in the middle see only an ordinary IPv6 packet and forward it. The router at the exit removes the IPv6 header (**decapsulation**) and sends the original IPv4 packet on.
+
+   ![Two IPv4 networks connected through a tunnel across an IPv6 transit network](images/computer-networks-ipv4-over-ipv6-tunneling.webp)
+   *Figure: Tunneling carries IPv4 traffic across an IPv6 transit network. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (b) Hashing: turns data into a fixed-size digest for integrity checks or lookups; it does not carry packets.
+   - (c) NAT: changes IP addresses in packet headers (for example private to public); NAT64 *translates* between versions, which is different from encapsulating.
+   - (d) Traversing: just means passing through; it is not the name of this technique.
+
+   **Remember for the exam**
+
+   | IPv4 to IPv6 transition method | Idea |
+   |---|---|
+   | Dual stack | Device runs IPv4 and IPv6 together |
+   | Tunneling | One version's packet carried inside the other's |
+   | Header translation (NAT-PT / NAT64) | Header converted from one version to the other |
+
+   - Tunnel examples: 6to4, Teredo, ISATAP, GRE, 6in4.
+   - When IPv6 rides inside IPv4, the IPv4 header's protocol field is **41**.
+
+   </details>
+
+10. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+   (a) 128  
+   (b) 32  
+   (c) 12  
+   (d) 48
+
+   answer: a — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 128.** An IPv6 address is 128 bits long.
+
+   IPv6 writes these 128 bits as 8 groups of 16 bits, each group shown as 4 hexadecimal digits and separated by colons. 8 x 16 = 128. This gives $2^{128}$ addresses, enough for every device on Earth many times over.
+
+   **Why the other options are wrong**
+
+   - (b) 32: size of an IPv4 address.
+   - (c) 12: not the size of any common network address.
+   - (d) 48: size of a MAC (Ethernet hardware) address.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+11. **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+   (ক) 32 bits  
+   (খ) 128 bits  
+   (গ) 64 bits  
+   (ঘ) 132 bis
+
+   answer: খ — 128 bits  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 128 bits.** IPv6 addresses are 128 bits long.
+
+   That is four times longer than the 32-bit IPv4 address. The address is written as 8 groups of 4 hexadecimal digits separated by colons; each group is 16 bits, and 8 x 16 = 128 bits (16 bytes).
+
+   **Why the other options are wrong**
+
+   - (ক) 32 bits: IPv4 address size.
+   - (গ) 64 bits: only the network prefix *or* the interface ID half of a typical IPv6 address.
+   - (ঘ) 132 bits: not a real address size.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+12. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+   a) 32  
+   b) 64  
+   c)128  
+   d) 156
+
+   answer: c — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 128.** IPv6 uses 128-bit addresses.
+
+   The 128 bits are shown as 8 groups of 4 hexadecimal digits (16 bits per group) separated by colons. A typical address is split in half: the first 64 bits are the network prefix and the last 64 bits are the interface ID.
+
+   **Why the other options are wrong**
+
+   - a) 32: IPv4 address size.
+   - b) 64: only half of an IPv6 address (the prefix or the interface ID).
+   - d) 156: not a real address size.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+13. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+   (a) 32 bytes long  
+   (b) 40 bytes long  
+   (c) 64 bits long  
+   (d) 128-bit long
+
+   answer: b — 40 bytes long  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 40 bytes long.** The IPv6 base header (also called the fixed header) always has the same size: 40 bytes, which is 320 bits.
+
+   In IPv4 the header size changes from 20 to 60 bytes, because optional fields can be added inside it. IPv6 removed this. The base header now has only eight fixed fields, so routers can read it quickly. Anything optional goes into separate **extension headers** that come after the base header. Let us add up the fields:
+
+   - Version 4 bits + Traffic Class 8 bits + Flow Label 20 bits = 32 bits
+   - Payload Length 16 + Next Header 8 + Hop Limit 8 = 32 bits
+   - Source Address 128 bits + Destination Address 128 bits = 256 bits
+   - Total = 32 + 32 + 256 = 320 bits = **40 bytes**
+
+   ![IPv6 header format showing Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop Limit, Source Address and Destination Address fields, followed by extension headers](images/computer-networks-ipv6-header-format.png)
+   *Figure: IPv6 fixed header and extension headers. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **(a) 32 bytes:** too small; the two addresses alone take 32 bytes.
+   - **(c) 64 bits:** that is only 8 bytes, far too small.
+   - **(d) 128 bits:** that is the size of one IPv6 *address*, not the header.
+
+   **Remember for the exam:**
+   - IPv4 header: 20 bytes minimum, 60 bytes maximum. IPv6 base header: fixed 40 bytes.
+   - IPv6 has **no header checksum** and **Hop Limit** replaces IPv4's TTL.
+   - **Next Header** (8 bits) tells which extension header or upper-layer protocol (TCP/UDP) comes next.
+   - **Payload Length** is 16 bits, so normal payload is up to 65,535 bytes; bigger "jumbograms" use the Jumbo Payload option.
+
+   </details>
+
+14. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
+   A) 24  
+   B) 32  
+   C) 64  
+   D) 128
+
+   answer: D — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 128.** An IPv6 address is 128 bits long.
+
+   IPv4 addresses are only 32 bits, which gives about 4.3 billion addresses. That is not enough for today's phones, computers and smart devices. IPv6 was designed to fix this, so it uses 128 bits. That gives $2^{128}$ addresses, a number so large that every device on Earth can have its own public address.
+
+   An IPv6 address is written as 8 groups of 4 hexadecimal (base-16) digits, for example `2001:0db8:0000:0000:0000:0000:0000:0001`. Each hex digit stands for 4 bits, so each group is 16 bits, and 8 × 16 = 128 bits.
+
+   **Why the other options are wrong:**
+   - **A) 24:** no IP version uses 24-bit addresses.
+   - **B) 32:** that is the IPv4 address size.
+   - **C) 64:** that is only the usual *interface ID* (host part) of an IPv6 address, not the whole address.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+15. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+   A) 32 bits  
+   B) 128 bits  
+   C) 64 bits  
+   D) 256 bits
+
+   answer: B — 128 bits  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) 128 bits.** The length of an IPv6 address is 128 bits, which is 16 bytes.
+
+   IPv6 (Internet Protocol version 6) is the newer version of IP. It was made because the 32-bit IPv4 address space was running out. By using 128 bits, IPv6 offers about $3.4 \times 10^{38}$ addresses. A typical IPv6 address is split into a 64-bit network prefix and a 64-bit interface ID (the part that names one device).
+
+   **Why the other options are wrong:**
+   - **A) 32 bits:** this is the IPv4 address length.
+   - **C) 64 bits:** this is only half of an IPv6 address (the prefix or the interface ID).
+   - **D) 256 bits:** no IP version uses 256-bit addresses.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+16. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   (a) 24  
+   (b) 32  
+   (c) 64  
    (d) 128
 
-   answer: b — 64  
+   answer: d — 128  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) 64.** Shannon's formula gives $C = 16\text{ kHz} \times \log_2(1+15) = 16 \times 4 = 64$ kbps.
+   **Correct answer: (d) 128.** Every IPv6 address has 128 bits.
 
-   **Why it is right**
+   An address is the number that names a device on a network. IPv4 used 32 bits, so it could name only about 4.3 billion devices, and it ran out. IPv6 uses 128 bits, which is four times as many bits and gives $2^{128}$ addresses. To make such a long number readable, it is written in hexadecimal as 8 groups of 16 bits each, separated by colons.
 
-   A *band-limited Gaussian channel* is a channel with a fixed bandwidth and random (Gaussian) noise. Its maximum error-free data rate is given by the **Shannon–Hartley theorem**:
+   **Why the other options are wrong:**
+   - **(a) 24:** not the size of any IP address.
+   - **(b) 32:** this is IPv4, not IPv6.
+   - **(c) 64:** this is only the usual host part (interface ID) of an IPv6 address.
 
-   $$C = B \log_2(1 + SNR)$$
+   **Remember for the exam:**
 
-   Step 1: B = 16 kHz, SNR = 15 (a plain power ratio).
-   Step 2: $1 + SNR = 16$.
-   Step 3: $\log_2 16 = 4$ (since $2^4 = 16$).
-   Step 4: $C = 16 \times 4 = 64$ kbps.
-
-   **Why the other options are wrong**
-
-   - (a) 32 – this is 2 × 16; it looks like Nyquist with only 2 levels, which ignores the SNR.
-   - (c) 18 – this value does not follow from either formula with these numbers.
-   - (d) 128 – this is double the right answer; it uses Nyquist's factor 2 wrongly ($2B\log_2 16$).
-
-   **Remember for the exam**
-
-   | Formula | Use it when | Equation |
+   | Item | IPv4 | IPv6 |
    |---|---|---|
-   | Nyquist bit rate | Noiseless channel, L signal levels | $C = 2B\log_2 L$ |
-   | Shannon capacity | Noisy channel, given SNR | $C = B\log_2(1+SNR)$ |
-   | dB to ratio | SNR given in dB | $SNR = 10^{SNR_{dB}/10}$ |
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
 
-   - Use the **plain ratio** for SNR in Shannon's formula, never the dB value.
-   - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
-   - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
    </details>
 
-7. **If the and modulating signal frequencies are 1 MHz and 10 kHz respectively, what is the required bandwidth for Amplitude modulated signal?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
-   (a) 5 kHz  
-   (b) 10 kHz  
-   (c) 20 kHz  
-   (d) 2 MHz
+17. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   (a) 32  
+   (b) 64  
+   (c) 128  
+   (d) 156
 
-   answer: c — 20 kHz  
+   answer: c — 128  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) 20 kHz.** The bandwidth of an amplitude-modulated (AM) signal is twice the modulating frequency: $BW = 2 f_m = 2 \times 10 = 20$ kHz.
+   **Correct answer: (c) 128.** An IPv6 address is 128 bits long.
 
-   **Why it is right**
+   IPv6 was created because IPv4's 32-bit addresses were almost used up. With 128 bits, the number of possible addresses is $2^{128}$, which is about 340 undecillion. The address is shown as 8 groups of 4 hex digits, for example `fe80:0000:0000:0000:0202:b3ff:fe1e:8329`. Since one hex digit is 4 bits, each group is 16 bits and the whole address is 8 × 16 = 128 bits.
 
-   In *amplitude modulation*, a high-frequency **carrier** wave (here $f_c$ = 1 MHz) has its strength (amplitude) changed by a low-frequency **message** or **modulating** signal (here $f_m$ = 10 kHz). (The question's "If the and modulating …" is a misprint for "If the carrier and modulating …".)
+   **Why the other options are wrong:**
+   - **(a) 32:** this is the IPv4 address size.
+   - **(b) 64:** this is just the interface ID part of an IPv6 address.
+   - **(d) 156:** not a real address size; it is a distractor.
 
-   The result contains three frequencies:
+   **Remember for the exam:**
 
-   - the carrier: $f_c$ = 1000 kHz
-   - the **upper sideband**: $f_c + f_m$ = 1010 kHz
-   - the **lower sideband**: $f_c - f_m$ = 990 kHz
-
-   The signal spreads from 990 kHz to 1010 kHz, so its bandwidth is 1010 − 990 = **20 kHz** = $2f_m$. The carrier frequency only decides *where* the band sits, not how wide it is.
-
-   **Why the other options are wrong**
-
-   - (a) 5 kHz – half of $f_m$; no AM rule gives this.
-   - (b) 10 kHz – this is just $f_m$; it is the bandwidth of SSB (single sideband), not ordinary AM.
-   - (d) 2 MHz – this is $2f_c$; it wrongly doubles the carrier instead of the message.
-
-   **Remember for the exam**
-
-   | Type | Bandwidth |
-   |---|---|
-   | AM (DSB-FC) | $2f_m$ |
-   | DSB-SC | $2f_m$ |
-   | SSB | $f_m$ |
-   | FM (Carson's rule) | $2(\Delta f + f_m)$ |
-
-   - AM broadcast channel width: 10 kHz; FM broadcast channel width: 200 kHz.
-   - Modulation index of AM: $m = A_m / A_c$ (must be ≤ 1 to avoid distortion).
-
-   </details>
-
-8. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)], [nipu bhai mcq 752]*  
-   a) 64 Kbps  
-   b) 32 Mbps  
-   c) 32 Kbps  
-   d) 64 MbpS
-
-   answer: c — 32 Kbps  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 32 Kbps.** Transmission rate = frames per second × bits per frame = 4000 × 8 = 32,000 bps = 32 Kbps.
-
-   **Why it is right**
-
-   In *synchronous TDM (Time Division Multiplexing)*, the link is divided into repeating **frames**. Each frame contains time **slots**, and each slot carries a few bits from one input. The link's data rate is simply how many bits it sends every second:
-
-   Step 1: Rate = frames per second × bits in each frame.
-   Step 2: Here each frame is treated as one 8-bit slot, so bits per frame = 8.
-   Step 3: Rate = 4000 × 8 = 32,000 bps = **32 Kbps**.
-
-   This matches the official answer to the same question in UGC-NET CS (July 2016, Paper III). If a frame had several slots (n inputs), you would multiply by n as well.
-
-   ![Four computers feed a TDM multiplexer; each output frame holds one slot per input, carrying A, B, C, D data in turn](images/computer-networks-synchronous-tdm-slots.png)
-   *Figure: Synchronous TDM – each frame has one slot for each input line. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) 64 Kbps – would need 8000 frames per second or 16 bits per frame.
-   - (b) 32 Mbps – right digits but wrong unit; 32,000 bps is 32 *kilo*bps, not mega.
-   - (d) 64 Mbps – wrong value and wrong unit.
-
-   **Remember for the exam**
-
-   - Link rate = frame rate × (number of slots per frame × bits per slot) + any framing bits.
-   - Frame duration = 1 ÷ frame rate (here 1/4000 s = 250 µs).
-   - In synchronous TDM, frame duration = duration of one input unit.
-   - **Synchronous TDM** gives a slot to every input even if it is idle (wastes slots); **statistical TDM** gives slots only to inputs that have data.
-
-   </details>
-
-9. **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
-   a) 25600 bps  
-   b) 25800 bps  
-   c) 4000 bps  
-   d) 10000 bps
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 1.536 Mbps — none of the printed options is correct.** Required bit rate = 100 pages/s × 24 lines × 80 characters × 8 bits = 1,536,000 bps.
-
-   **Why it is right**
-
-   The *bit rate* is the number of bits that must be sent every second. Multiply out how many bits are in one second's worth of pages:
-
-   Step 1: Characters per page = 24 lines × 80 characters = 1920 characters.
-   Step 2: Bits per page = 1920 × 8 bits = 15,360 bits.
-   Step 3: Bits per second = 100 pages × 15,360 bits = 1,536,000 bps = **1.536 Mbps**.
-
-   This is a well-known example from Forouzan's *Data Communications and Networking*.
-
-   **Why the printed options are wrong**
-
-   - (a) 25600 bps, (b) 25800 bps, (c) 4000 bps, (d) 10000 bps – all are far smaller than the real need. They do not come from any reasonable step of this calculation; they seem to belong to a different question that was mixed in by mistake.
-
-   **Remember for the exam**
-
-   - Bit rate = (units per second) × (bits per unit).
-   - 1 kbps = 1000 bps; 1 Mbps = $10^6$ bps (in networking, "k" and "M" are powers of 10).
-   - Related Forouzan examples: a digitized voice channel (4 kHz × 2 samples × 8 bits) = **64 kbps**; HDTV (1920 × 1080 pixels × 30 frames × 24 bits) ≈ 1.5 Gbps.
-   - Bit rate (bits/s) is not the same as baud rate (signal elements/s): bit rate = baud rate × bits per signal element.
-
-   </details>
-
-10. **What is the propagation time for a 2.5-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4 \times 10^8\text{ m/s}.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
-   (a) 50ms  
-   (b) 0.020ms  
-   (c) 100ms  
-   (d) 0.040ms
-
-   answer: a — 50ms  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 50 ms.** Propagation time = distance ÷ propagation speed = $12{,}000{,}000\text{ m} \div 2.4\times10^8\text{ m/s} = 0.05$ s = 50 ms.
-
-   **Why it is right**
-
-   **Propagation time** is how long one bit takes to travel from sender to receiver. It depends only on the *distance* and the *speed of the signal* in the medium, not on the bandwidth or message size.
-
-   Step 1: Distance = 12,000 km = $1.2 \times 10^7$ m.
-   Step 2: Speed = $2.4 \times 10^8$ m/s.
-   Step 3: Propagation time = $1.2 \times 10^7 \div 2.4 \times 10^8 = 0.05$ s = **50 ms**.
-
-   The message size (2.5 KB) and bandwidth (1 Gbps) are needed only for **transmission time**, which is a different quantity:
-
-   Transmission time = $2500 \times 8 \div 10^9 = 0.00002$ s = 0.020 ms.
-
-   **Why the other options are wrong**
-
-   - (b) 0.020 ms – this is the **transmission time**, not the propagation time.
-   - (c) 100 ms – double the right value; this would be the round-trip (there and back) propagation time.
-   - (d) 0.040 ms – double the transmission time; it matches no part of this question.
-
-   **Remember for the exam**
-
-   | Delay | Formula | Depends on |
+   | Item | IPv4 | IPv6 |
    |---|---|---|
-   | Propagation time | distance ÷ propagation speed | Distance, medium |
-   | Transmission time | message size ÷ bandwidth | Size, bandwidth |
-   | Queuing time | varies | Network load |
-   | Latency (total) | propagation + transmission + queuing + processing | All of these |
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
 
-   - For a short message on a fast, long link (this one), **propagation dominates**.
-   - For a big file on a slow link, **transmission dominates**.
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
    </details>
 
-11. **What is the maximum data rate of a channel with a bandwidth of 200 KHz if we use four levels of digital signaling?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
-   (a) 400 Kbps  
-   (b) 800 Kbps  
-   (c) 1000 Kbps  
-   (d) 1200 Kbps
+18. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+   (a) 32-bits  
+   (b) 128-byts  
+   (c) 64-bits  
+   (d) 128-bits
 
-   answer: b — 800 Kbps  
+   answer: d — 128-bits  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) 800 Kbps.** Nyquist's formula gives $C = 2B\log_2 L = 2 \times 200{,}000 \times \log_2 4 = 800{,}000$ bps = 800 kbps.
+   **Correct answer: (d) 128-bits.** An IPv6 address is 128 bits (16 bytes) long.
 
-   **Why it is right**
+   The unit matters here. IPv6 addresses are counted in **bits**, not bytes. 128 bits is the same as 16 bytes, because 1 byte = 8 bits. IPv4 addresses, in comparison, are 32 bits (4 bytes).
 
-   When the question gives the **number of signal levels** and no noise, use the **Nyquist bit rate** formula for a noiseless channel:
+   **Why the other options are wrong:**
+   - **(a) 32-bits:** this is the IPv4 address length.
+   - **(b) 128-bytes:** wrong unit; 128 bytes would be 1024 bits, eight times too long. The real size is 128 *bits* = 16 bytes.
+   - **(c) 64-bits:** only the interface ID (host part) of an IPv6 address.
 
-   $$\text{Bit rate} = 2 \times B \times \log_2 L$$
+   **Remember for the exam:**
 
-   where B is bandwidth in hertz and L is the number of signal levels.
-
-   Step 1: B = 200 kHz = 200,000 Hz; L = 4.
-   Step 2: $\log_2 4 = 2$ (each level carries 2 bits).
-   Step 3: Bit rate = 2 × 200,000 × 2 = 800,000 bps = **800 kbps**.
-
-   **Why the other options are wrong**
-
-   - (a) 400 Kbps – uses $2B$ only (that is the rate for 2 levels, 1 bit each).
-   - (c) 1000 Kbps – no correct step gives this value.
-   - (d) 1200 Kbps – would need $\log_2 L = 3$, i.e. 8 levels.
-
-   **Remember for the exam**
-
-   | Formula | Use it when | Equation |
+   | Item | IPv4 | IPv6 |
    |---|---|---|
-   | Nyquist bit rate | Noiseless channel, L signal levels | $C = 2B\log_2 L$ |
-   | Shannon capacity | Noisy channel, given SNR | $C = B\log_2(1+SNR)$ |
-   | dB to ratio | SNR given in dB | $SNR = 10^{SNR_{dB}/10}$ |
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
 
-   - Use the **plain ratio** for SNR in Shannon's formula, never the dB value.
-   - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
-   - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
    </details>
 
-12. **Suppose we want to download text documents at the rate of 100 pages per second. Assume that a page consists of an average of 24 lines with 80 characters in each line. What is the required bit rate of the channel?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
-   a. 182 kbps  
-   b. 512 kbps  
-   c. 1.248 Mbps  
-   d. 1.536 Mbps
+19. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+   A) longer address  
+   B) Classification of traffic  
+   C) More real IP addresses  
+   D) Jumbo Payload
 
-   answer: d — 1.536 Mbps  
+   answer: A — longer address  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (d) 1.536 Mbps.** Bit rate = 100 pages × 24 lines × 80 characters × 8 bits = 1,536,000 bps = 1.536 Mbps.
+   **Correct answer: A) longer address.** A longer address by itself is just a design change, not a benefit. The benefit is what it gives you: many more real (public) IP addresses, which is already option C.
 
-   **Why it is right**
+   IPv6 brought several real improvements over IPv4:
+   - **More real IP addresses:** 128-bit addresses give $2^{128}$ addresses, so devices do not have to hide behind NAT (Network Address Translation, which lets many devices share one public address).
+   - **Classification of traffic:** the 8-bit *Traffic Class* field and the 20-bit *Flow Label* field let routers mark and treat packets of the same flow (for example a video call) in a special way, which helps quality of service.
+   - **Jumbo payload:** a normal IPv6 payload can be up to 65,535 bytes. The Jumbo Payload option (in the Hop-by-Hop extension header) allows much bigger packets, called jumbograms, up to about 4 GB.
 
-   The *bit rate* is how many bits the channel must carry each second. Each character is stored as **8 bits** (one byte), which the question assumes even though it does not say so.
-
-   Step 1: Characters per page = 24 × 80 = 1920.
-   Step 2: Bits per page = 1920 × 8 = 15,360 bits.
-   Step 3: Bits per second = 100 × 15,360 = 1,536,000 bps = **1.536 Mbps**.
-
-   This is a standard example from Forouzan's *Data Communications and Networking*.
-
-   **Why the other options are wrong**
-
-   - (a) 182 kbps – far too small; no correct step gives this.
-   - (b) 512 kbps – also too small; it would mean only about 2.7 bits per character.
-   - (c) 1.248 Mbps – would need 6.5 bits per character; it does not fit an 8-bit character.
-
-   **Remember for the exam**
-
-   - Bit rate = items per second × bits per item.
-   - If each character were 7-bit ASCII, the answer would be 100 × 24 × 80 × 7 = 1.344 Mbps — read the "bits per character" carefully.
-   - Digitized voice: 8000 samples/s × 8 bits = **64 kbps**.
-   - Bit rate = baud rate × bits per signal element.
-
-   </details>
-
-13. **Consider a 50 Mbps satellite channel with a 500 milliseconds round top propagation delay. If the sender wants to transmit 1000 bit frames, how much time will it take for the receiver to receive the frame?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
-   a. 250 milliseconds  
-   b. 20 milliseconds  
-   c. 520 milliseconds  
-   d. 270 milliseconds
-
-   answer: a — 250 milliseconds  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 250 milliseconds.** The frame needs 0.02 ms to be put on the link plus 250 ms of one-way propagation, which is about 250 ms in total.
-
-   **Why it is right**
-
-   The time for a receiver to get a whole frame = **transmission time** + **one-way propagation time**.
-
-   - *Transmission time* = frame size ÷ bandwidth = time to push all bits onto the link.
-   - *Propagation time* = time for a bit to travel to the other end. A *round-trip* delay is there and back, so one way is half of it.
-
-   Step 1: Transmission time = 1000 bits ÷ (50 × $10^6$ bps) = 0.00002 s = 0.02 ms.
-   Step 2: One-way propagation = 500 ms ÷ 2 = 250 ms.
-   Step 3: Total = 0.02 + 250 = 250.02 ms ≈ **250 ms**.
-
-   Note on the source: this is Tanenbaum's classic satellite example, where the channel is **50 kbps**. With 50 kbps, transmission time = 1000 ÷ 50,000 = 20 ms, and the frame fully arrives at 20 + 250 = **270 ms** (option d). The options (20 ms, 270 ms, 520 ms) come from that version. As printed (50 **Mbps**), the answer is (a).
-
-   **Why the other options are wrong**
-
-   - (b) 20 milliseconds – this is the transmission time in the 50 kbps version, not the arrival time.
-   - (c) 520 milliseconds – this is when the *acknowledgement* gets back to the sender in the 50 kbps version (20 + 500).
-   - (d) 270 milliseconds – correct only if the channel were 50 kbps; at 50 Mbps transmission takes just 0.02 ms.
-
-   **Remember for the exam**
-
-   - Geostationary satellite one-way delay ≈ 250–270 ms; round trip ≈ 500–540 ms.
-   - Stop-and-wait link utilization = $T_t \div (T_t + 2T_p)$. With 50 kbps: 20 ÷ 520 ≈ 4%, which is why sliding-window protocols are needed.
-   - Bandwidth–delay product = bandwidth × round-trip time = number of bits the sender should keep "in flight".
-
-   </details>
-
-14. **A number of signal can be carried simultaneously if each signal is modulated that a different carried frequency called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
-   a) TDM  
-   b) FDM  
-   c) Frequency modulation  
-   d) Pulse modulation
-
-   answer: b — FDM  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) FDM.** In Frequency Division Multiplexing, each signal is modulated onto its own carrier frequency, so many signals travel on one link at the same time.
-
-   **Multiplexing** means sharing one link among many signals. FDM does this in the *frequency* domain. The link has a wide bandwidth (range of frequencies). FDM cuts this range into smaller bands. Each sender's signal is shifted (modulated) to a different carrier frequency, so it sits in its own band. All the signals are sent together, at the same moment. Small unused gaps called *guard bands* keep neighbouring bands apart. At the far end, a demultiplexer uses filters to pull each band out again. Radio and TV broadcasting work this way.
-
-   ![FDM multiplexer and demultiplexer: several channels are combined onto one link and separated again at the other end](images/computer-networks-fdm-mux-demux-channels.png)
-   *Figure: FDM shares one link among many channels. Source: GeeksforGeeks.*
+   A longer address, on the other hand, makes every header bigger (the IPv6 base header is 40 bytes, of which 32 bytes are the two addresses) and makes addresses harder to write and remember. So "longer address" is the cost of the change, not the advantage.
 
    **Why the other options are wrong:**
-   - **a) TDM** - signals take turns in time slots; they do not get separate carrier frequencies.
-   - **c) Frequency modulation** - FM changes the frequency of one carrier to carry one message. It is not a way of sharing a link.
-   - **d) Pulse modulation** - this changes a pulse train (amplitude, width or position) to carry a sampled signal; it is not multiplexing.
+   - **B) Classification of traffic:** this is an advantage (Traffic Class and Flow Label fields).
+   - **C) More real IP addresses:** this is the main advantage of IPv6.
+   - **D) Jumbo Payload:** this is an advantage; IPv4 has no way to carry packets above 65,535 bytes.
+
+   **Remember for the exam:**
+   - IPv6 advantages: larger address space, simpler fixed 40-byte header, no header checksum, extension headers, flow labelling, built-in IPsec support, auto-configuration (SLAAC), no broadcast.
+   - IPv6 has no fragmentation by routers; only the sender fragments.
+   - IPv6 address types: unicast, multicast, anycast (no broadcast).
+
+   </details>
+
+20. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. 128  
+   b. 32  
+   c. 64  
+   d. 256
+
+   answer: a — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. 128.** IPv6 uses 128 bits for each address.
+
+   IPv6 is the newer Internet Protocol. Its main reason for existing is address space. IPv4's 32 bits give about 4.3 billion addresses, which ran out. IPv6's 128 bits give $2^{128}$ addresses. The address is written in hexadecimal as 8 groups of 16 bits, separated by colons.
+
+   **Why the other options are wrong:**
+   - **b. 32:** this is the IPv4 address size.
+   - **c. 64:** only the interface ID part of an IPv6 address.
+   - **d. 256:** not used by any IP version.
 
    **Remember for the exam:**
 
-   | Technique | What is shared | Typical use |
+   | Item | IPv4 | IPv6 |
    |---|---|---|
-   | FDM | Frequency bands (analog) | Radio, cable TV |
-   | WDM | Light wavelengths (FDM for light) | Optical fibre |
-   | TDM | Time slots (digital) | Telephone trunks (T1/E1) |
-   | CDM/CDMA | Codes | 3G mobile |
-
-   - FDM and WDM are analog techniques; TDM is a digital technique.
-   - Guard bands are used in FDM; guard times are used in TDM.
-
-   </details>
-
-15. **The human voice normally contains frequencies from 0 to 4000Hz. If bits per sample?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 8000 samples/second  
-   b) 8000kbps  
-   c) 64kbps  
-   d) 64 samples/second
-
-   answer: c — 64kbps  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) 64 kbps.** Voice up to 4000 Hz must be sampled 8000 times per second, and with 8 bits per sample the bit rate is 8000 × 8 = 64,000 bps.
-
-   The printed question is cut short. The full textbook problem asks: *the human voice has frequencies from 0 to 4000 Hz; what is the bit rate if we use 8 bits per sample?*
-
-   **Step 1:** The **Nyquist theorem** says the sampling rate must be at least twice the highest frequency. Highest frequency = 4000 Hz, so sampling rate = 2 × 4000 = 8000 samples per second.
-
-   **Step 2:** Each sample is turned into an 8-bit code. Bit rate = samples per second × bits per sample = 8000 × 8 = 64,000 bps = **64 kbps**.
-
-   This 64 kbps is the rate of one digital telephone channel (called **DS0**).
-
-   **Why the other options are wrong:**
-   - **a) 8000 samples/second** - this is only the sampling rate (Step 1), not the bit rate.
-   - **b) 8000 kbps** - mixes up samples per second with kilobits per second; far too large.
-   - **d) 64 samples/second** - wrong unit and wrong value.
-
-   **Remember for the exam:**
-   - Nyquist rate = 2 × highest frequency ($f_s = 2f_{max}$).
-   - Bit rate of PCM = sampling rate × number of bits per sample ($n_b$).
-   - A voice channel: 4 kHz → 8000 samples/s → 64 kbps (DS0).
-   - T1 line = 24 × 64 kbps + framing = 1.544 Mbps; E1 = 32 × 64 kbps = 2.048 Mbps.
-
-   </details>
-
-16. **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 5 kHz between the channels to prevent interference?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 500 kHz  
-   b) 520 kHz  
-   c) 540 kHz  
-   d) 525 kHz
-
-   answer: b — 520 kHz  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) 520 kHz.** Five 100-kHz channels need 500 kHz, and the 4 guard bands between them add 4 × 5 = 20 kHz, so the link needs at least 520 kHz.
-
-   In **FDM** (Frequency Division Multiplexing), each channel gets its own frequency band on the link. A **guard band** is a small empty strip of frequency placed between two neighbouring bands, so that the signals do not overlap and interfere.
-
-   **Step 1:** Bandwidth used by the channels = 5 × 100 kHz = 500 kHz.
-
-   **Step 2:** Guard bands go only *between* channels. With 5 channels there are 5 − 1 = 4 gaps. Guard bandwidth = 4 × 5 kHz = 20 kHz.
-
-   **Step 3:** Minimum link bandwidth = 500 + 20 = **520 kHz**.
-
-   **Why the other options are wrong:**
-   - **a) 500 kHz** - forgets the guard bands.
-   - **c) 540 kHz** - a wrong count of the gaps (it adds 8 gaps of 5 kHz).
-   - **d) 525 kHz** - counts 5 guard bands instead of 4; there is no guard band after the last channel.
-
-   **Remember for the exam:**
-   - FDM link bandwidth = n × channel bandwidth + (n − 1) × guard band.
-   - TDM uses guard *time* instead of guard band.
-   - FDM is used for analog signals (radio, TV); WDM is FDM for light in optical fibre.
-
-   </details>
-
-17. **Assume we need to download text documents at the rate of 100 pages per sec. Each page contains an average of 24 lines with 80 characters in each line. If we assume that one character requires 8 bit, what is the required bit rate of the channel?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 1.92 Mbps  
-   b) 1.636Mbps  
-   c) 1.82 Mbps  
-   d) 1.56Mbps
-
-   answer: d — 1.56Mbps  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: d) 1.56 Mbps (exactly 1.536 Mbps).** 100 pages × 24 lines × 80 characters × 8 bits = 1,536,000 bits per second.
-
-   **Bit rate** is the number of bits sent in one second. To find it, count how many bits are produced every second.
-
-   **Step 1:** Characters in one page = 24 lines × 80 characters = 1,920 characters.
-
-   **Step 2:** Bits in one page = 1,920 × 8 = 15,360 bits.
-
-   **Step 3:** Pages per second = 100, so bit rate = 100 × 15,360 = 1,536,000 bps = **1.536 Mbps**.
-
-   The true answer is 1.536 Mbps. None of the options prints this exact value; option d (1.56) is the nearest and is the intended answer (a typing slip for 1.536). In the textbook this example comes from, the answer is 1.536 Mbps.
-
-   **Why the other options are wrong:**
-   - **a) 1.92 Mbps** - would need 10 bits per character (or a different page size).
-   - **b) 1.636 Mbps** and **c) 1.82 Mbps** - do not match any correct multiplication of the given numbers.
-
-   **Remember for the exam:**
-   - Bit rate = (units per second) × (bits per unit).
-   - 1 Mbps = $10^6$ bps in data communication (not $2^{20}$).
-   - Similar textbook example: digitised voice = 8000 samples/s × 8 bits = 64 kbps.
-   - Baud rate (signal elements per second) = bit rate ÷ bits per signal element.
-
-   </details>
-
-18. **Consider an extremely noisy channel in which the value of the signal-to-noise ratio is almost zero. For this channel, is the bandwidth is B then what is the channel capacity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
-   a) 0.137B  
-   b) 0  
-   c) 0.137  
-   d) Infinity
-
-   answer: b — 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) 0.** By Shannon's formula, $C = B\log_2(1 + SNR)$. When SNR is almost zero, $C = B\log_2(1) = B \times 0 = 0$.
-
-   **Channel capacity** is the highest bit rate a channel can carry without errors. For a noisy channel, it is given by the **Shannon capacity** formula:
-
-   $C = B \log_2(1 + SNR)$
-
-   Here B is the bandwidth in hertz and **SNR** (signal-to-noise ratio) is signal power divided by noise power. If the noise is so strong that SNR ≈ 0, then 1 + SNR ≈ 1, and $\log_2 1 = 0$. So the capacity is zero. No matter how wide the bandwidth is, we cannot send data reliably when the signal is buried in noise.
-
-   **Why the other options are wrong:**
-   - **a) 0.137B** and **c) 0.137** - look like a misuse of a logarithm; there is no such factor in the formula.
-   - **d) Infinity** - capacity becomes very large only when SNR is very large, never when it is zero.
-
-   **Remember for the exam:**
-
-   | Formula | Used for | Expression |
-   |---|---|---|
-   | Nyquist bit rate | Noiseless channel | $2B\log_2 L$ (L = number of signal levels) |
-   | Shannon capacity | Noisy channel | $B\log_2(1 + SNR)$ |
-
-   - SNR in decibels: $SNR_{dB} = 10\log_{10} SNR$.
-   - For a high SNR, $C \approx B \times SNR_{dB} / 3$.
-   - Shannon gives the upper limit; Nyquist then tells how many signal levels are needed.
-
-   </details>
-
-19. **A complex bandpass signal has a bandwidth of 300kHz. What is the minimum sampling rate for this signal?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   a) 600,000 samples per second  
-   b) 600,00 samples per second  
-   c) 600kHz  
-   d) None of the above
-
-   answer: d — None of the above  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: d) None of the above.** We cannot find the minimum sampling rate of a **bandpass** signal from its bandwidth alone, because we do not know where the band starts and ends, so we do not know its highest frequency.
-
-   The **Nyquist theorem** says the sampling rate must be at least **twice the highest frequency** in the signal ($f_s \ge 2f_{max}$). It is about the highest frequency, not the bandwidth.
-
-   - A **low-pass** signal has frequencies from 0 up to some $f_{max}$. Here bandwidth = $f_{max}$, so knowing the bandwidth is enough. A 300 kHz low-pass signal needs 2 × 300 kHz = 600,000 samples per second.
-   - A **bandpass** signal has frequencies from some lower edge $f_L$ to an upper edge $f_H$, where $f_L$ is not zero. A 300 kHz bandwidth could be 0.1–0.4 MHz or 10.0–10.3 MHz. The highest frequency is different in each case, so the needed sampling rate is different too.
-
-   So with only "bandwidth = 300 kHz" given, no single minimum rate can be stated. Special *bandpass sampling* (undersampling) can sometimes go as low as 2 × bandwidth, but only when the band sits in a lucky position (its upper edge is a whole-number multiple of the bandwidth). The band edges are not given, so even that cannot be promised. This is exactly how the standard textbook (Forouzan, *Data Communications and Networking*) solves this example.
-
-   **Why the other options are wrong:**
-   - **a) 600,000 samples per second** - this is the answer for a *low-pass* signal of 300 kHz, not a bandpass one. It assumes the band starts at 0 Hz.
-   - **b) 600,00 samples per second** - a misprinted number, and the same wrong idea as (a).
-   - **c) 600 kHz** - also the low-pass answer, written in the wrong unit for a sampling rate.
-
-   **Remember for the exam:**
-   - Nyquist rate = 2 × highest frequency.
-   - Low-pass signal: bandwidth = highest frequency, so $f_s = 2B$.
-   - Bandpass signal: the rate depends on where the band lies; you need $f_H$ (and $f_L$).
-   - Sampling below the Nyquist rate causes **aliasing** (high frequencies look like low ones).
-
-   </details>
-
-20. **Which multiplexing technique transmits digital signals?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) WDM  
-   (b) FDM  
-   (c) TDM  
-   (d) All of the above
-
-   answer: c — TDM  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) TDM.** Time Division Multiplexing is a digital technique: it shares one link by giving each digital source its own repeating time slot.
-
-   **Multiplexing** lets many signals share one link. In **TDM**, the link's full bandwidth is given to one source at a time, for a very short time slot, and the sources take turns in a fixed cycle. Bits (or bytes) from each source are interleaved into frames. Because it works with bits and slots, TDM is designed for **digital** data. Analog sources can still use it, but only after they are first converted to digital (for example, by PCM).
-
-   **Why the other options are wrong:**
-   - **a) WDM** - Wavelength Division Multiplexing combines light signals of different colours (wavelengths) in an optical fibre. It is an analog technique, like FDM for light.
-   - **b) FDM** - Frequency Division Multiplexing gives each signal its own frequency band. It is an analog technique.
-   - **d) All of the above** - wrong, because FDM and WDM are analog techniques.
-
-   **Remember for the exam:**
-
-   | Technique | Signal type | Shares the link by |
-   |---|---|---|
-   | FDM | Analog | Frequency bands |
-   | WDM | Analog (light) | Wavelengths |
-   | TDM | Digital | Time slots |
-
-   - Synchronous TDM gives every source a fixed slot, even if it has nothing to send (slots can be wasted).
-   - Statistical (asynchronous) TDM gives slots only to sources that have data, so it carries an address in each slot.
-   - T1 (1.544 Mbps) and E1 (2.048 Mbps) telephone lines use TDM.
-
-   </details>
-
-21. **The bandwidth of a channel is 1MHz. The SNR for this channel is 63. What is the bit rate?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
-   (a) 4 Mbps  
-   (b) 6 Mbps  
-   (c) 8 Mbps  
-   (d) 10 Mbps
-
-   answer: b — 6 Mbps  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) 6 Mbps.** Using Shannon's formula, $C = B\log_2(1 + SNR) = 10^6 \times \log_2(64) = 10^6 \times 6 = 6$ Mbps.
-
-   **Channel capacity** is the highest bit rate a noisy channel can carry. The **Shannon capacity** formula gives it:
-
-   $C = B \log_2(1 + SNR)$
-
-   where B is the bandwidth in Hz and SNR is the signal-to-noise ratio (as a plain number, not in dB).
-
-   **Step 1:** B = 1 MHz = $10^6$ Hz, SNR = 63.
-
-   **Step 2:** 1 + SNR = 64, and $\log_2 64 = 6$ (because $2^6 = 64$).
-
-   **Step 3:** C = $10^6 \times 6$ = **6 Mbps**.
-
-   This is the upper limit. In the textbook version of this example, the designer then chooses a lower rate (4 Mbps) for safety and uses Nyquist to find the number of levels. But the bit rate that the formula gives is 6 Mbps.
-
-   **Why the other options are wrong:**
-   - **a) 4 Mbps** - a practical rate chosen below the limit, not the result of the formula.
-   - **c) 8 Mbps** and **d) 10 Mbps** - above the Shannon limit, so they cannot be achieved on this channel.
-
-   **Remember for the exam:**
-   - Shannon (noisy channel): $C = B\log_2(1 + SNR)$ - gives the upper limit.
-   - Nyquist (noiseless channel): bit rate = $2B\log_2 L$ - gives the number of levels L.
-   - Example: for 4 Mbps on a 1 MHz channel, $4 = 2 \times 1 \times \log_2 L$, so L = 4 levels.
-   - If SNR is given in dB, convert first: $SNR = 10^{SNR_{dB}/10}$.
-
-   </details>
-
-22. **Maximum speed of voice band is ---** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
-   A) 6900 bps  
-   B) 6900 kbps  
-   C) 9600 bps  
-   D) 9600 kbps
-
-   answer: C — 9600 bps  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) 9600 bps.** A voice-band (telephone-grade) channel is commonly said to carry data at speeds up to 9600 bps.
-
-   A **voice-band** channel is an ordinary telephone line. It passes only about 300–3400 Hz, which is enough for human speech. Data can be sent over it only by a **modem**, which turns bits into audio tones. Textbooks classify data channels by speed into three bands:
-
-   - **Narrow band** - very slow channels, about 45–300 bps (telegraph lines).
-   - **Voice band** - telephone lines, up to about 9600 bps.
-   - **Broad band** - wide channels such as coaxial cable, fibre and microwave, from tens of kbps to many Mbps.
-
-   Modem standards such as V.29 and V.32 run at 9600 bps on voice lines. (Later modems such as V.34 and V.90 reached 33.6 and 56 kbps with advanced coding, but the classic textbook value for this MCQ is 9600 bps.)
-
-   **Why the other options are wrong:**
-   - **A) 6900 bps** - a scrambled form of 9600; not a standard rate.
-   - **B) 6900 kbps** and **D) 9600 kbps** - kilobits per second; millions of bits are far beyond what a 4 kHz phone line can carry.
-
-   **Remember for the exam:**
-
-   | Band | Typical speed | Example |
-   |---|---|---|
-   | Narrow band | 45-300 bps | Telegraph |
-   | Voice band | Up to 9600 bps | Telephone line + modem |
-   | Broad band | 1 Mbps and above | Coaxial cable, fibre, microwave |
-
-   - A voice channel is usually taken as 4 kHz wide; digitised voice = 64 kbps.
-
-   </details>
-
-23. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 827]*  
-   (a) 96  
-   (b) 86.4  
-   (c) 115.2  
-   (d) 120
-
-   answer: b — 86.4  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) 86.4 µs.** Each packet takes 9.6 µs to send, and the 10th packet must wait while the 9 packets ahead of it are sent: 9 × 9.6 = 86.4 µs.
-
-   **Queuing delay** is the time a packet waits in the router's buffer before its own transmission starts. If packets arrive together, they leave one after another, so each one waits for all the packets in front of it.
-
-   **Step 1:** Size of one packet = 1200 bytes × 8 = 9,600 bits.
-
-   **Step 2:** Transmission time of one packet = bits ÷ rate = 9,600 ÷ $10^9$ s = 9.6 × $10^{-6}$ s = **9.6 µs**.
-
-   **Step 3:** The 10th packet is last in the queue. It waits for packets 1 to 9: 9 × 9.6 µs = **86.4 µs**.
-
-   **Why the other options are wrong:**
-   - **a) 96** - this is 10 × 9.6 µs. It includes the 10th packet's own transmission time, which is *transmission* delay, not *queuing* delay.
-   - **c) 115.2** and **d) 120** - do not match the numbers (they would need 12 or more packets ahead).
-
-   **Remember for the exam:**
-
-   | Delay | Formula / meaning |
-   |---|---|
-   | Transmission delay | Packet length L ÷ link rate R |
-   | Propagation delay | Distance d ÷ signal speed s |
-   | Queuing delay | Waiting time in the buffer |
-   | Processing delay | Time to check the header and decide the route |
-
-   - Total nodal delay = processing + queuing + transmission + propagation.
-   - For N packets arriving together, the n-th packet waits (n − 1) × L/R.
-
-   </details>
-
-24. **____ combines multiple signals over a single medium by assigning different time slots.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
-   (a) FDM  
-   (b) TDM  
-   (c) WDM  
-   (d) SDM
-
-   answer: b — TDM  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) TDM.** Time Division Multiplexing combines several signals on one link by giving each signal its own time slot in turn.
-
-   **Multiplexing** means sending many signals over a single medium. In **TDM**, each sender gets the whole link, but only for a short time slot. The multiplexer goes round all inputs in a fixed order, takes a small piece of data from each, and puts the pieces into a **frame**. This repeats very fast, so every sender seems to have its own line. TDM suits digital data, such as digital telephone trunks (T1/E1).
-
-   ![Synchronous TDM: four computers feed a multiplexer, and each output frame has one fixed slot per computer](images/computer-networks-synchronous-tdm-slots.png)
-   *Figure: Synchronous TDM gives each source a fixed slot in every frame. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **a) FDM** - gives each signal a different *frequency band*, and all signals are sent at the same time. Example: radio.
-   - **c) WDM** - gives each signal a different *wavelength* (colour) of light in an optical fibre.
-   - **d) SDM** - Space Division Multiplexing uses separate physical paths, such as different wires or fibres in a cable.
-
-   **Remember for the exam:**
-
-   | Technique | Each signal gets | Example |
-   |---|---|---|
-   | FDM | A frequency band | Radio, TV |
-   | TDM | A time slot | Digital telephone lines |
-   | WDM | A wavelength of light | Optical fibre |
-   | SDM | A separate physical path | Multi-core cable |
-
-   - Synchronous TDM: fixed slots, may waste empty slots.
-   - Statistical TDM: slots only for senders with data; each slot carries an address.
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
    </details>
 
@@ -14817,656 +15536,7 @@
 
    </details>
 
-## IPv6 Addressing (19)
-
-1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
-   (a) Global Unicast (2000::/3)  
-   (b) Unique Local (FC00::/7)  
-   (c) Link-Local (FE80::/10)  
-   (d) Multicast (FF00::/8)
-
-   answer: b — Unique Local (FC00::/7)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Unique Local (FC00::/7).** Unique Local Addresses (ULAs), defined in RFC 4193, are IPv6's version of the IPv4 private ranges of RFC 1918.
-
-   IPv4 private addresses (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) can be used freely inside an organisation but are not routed on the public Internet. IPv6 gives the same idea through **Unique Local Addresses** in the block **FC00::/7**. They are routable inside a site or between cooperating sites but must not be routed on the global Internet. In practice they start with **FD** (fd00::/8), because the "locally assigned" bit is set to 1. Unlike IPv4 private space, a ULA prefix contains a 40-bit random Global ID, so two companies that merge are very unlikely to have clashing addresses.
-
-   **Why the other options are wrong**
-
-   - (a) Global Unicast (2000::/3): public, Internet-routable addresses, like public IPv4 addresses.
-   - (c) Link-Local (FE80::/10): valid only on one link and never forwarded by routers. Closest IPv4 match is APIPA 169.254.0.0/16.
-   - (d) Multicast (FF00::/8): addresses a group of interfaces, not private use.
-
-   **Remember for the exam**
-
-   | IPv6 type | Prefix | IPv4 equivalent |
-   |---|---|---|
-   | Global unicast | 2000::/3 | Public address |
-   | Unique local | FC00::/7 (FD00::/8 used) | Private (RFC 1918) |
-   | Link-local | FE80::/10 | APIPA 169.254.0.0/16 |
-   | Loopback | ::1/128 | 127.0.0.1 |
-   | Unspecified | ::/128 | 0.0.0.0 |
-   | Multicast | FF00::/8 | 224.0.0.0/4 |
-
-   - Site-local (FEC0::/10) was the old private range; it is **deprecated** (RFC 3879).
-
-   </details>
-
-2. **Which of the following statements regarding IPv6 is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
-   (a) IPv6 uses 32-bit addresses.  
-   (b) IPv6 includes a checksum field in the header.  
-   (c) IPv6 supports auto configuration and has a larger address space.  
-   (d) IPv6 does not support multicast communication.
-
-   answer: c — IPv6 supports auto configuration and has a larger address space.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) IPv6 supports auto configuration and has a larger address space.** IPv6 uses 128-bit addresses and lets devices configure their own address automatically.
-
-   IPv6 was created mainly because IPv4's 32-bit space (about 4.3 billion addresses) ran out. A **128-bit** address gives $2^{128}$ addresses, a practically endless supply. IPv6 also adds **Stateless Address Autoconfiguration (SLAAC)**: a host learns the network prefix from a router's Router Advertisement and builds its own interface ID, so it gets an address without a DHCP server. (DHCPv6 is still available if needed.)
-
-   ![Side-by-side comparison of IPv4 (32-bit, dotted decimal, DHCP or manual) and IPv6 (128-bit, hexadecimal, supports auto configuration)](images/computer-networks-ipv4-vs-ipv6-comparison.webp)
-   *Figure: IPv4 vs IPv6 at a glance. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) 32-bit addresses belong to IPv4; IPv6 uses 128 bits.
-   - (b) The IPv6 header has **no checksum** field. It was removed to make routers faster, because layer 2 and the transport layer already check errors.
-   - (d) IPv6 fully supports multicast. In fact it uses multicast in place of broadcast.
-
-   **Remember for the exam**
-
-   | Feature | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits | 128 bits |
-   | Header | 20-60 bytes, has checksum | Fixed 40 bytes, no checksum |
-   | Broadcast | Yes | No (multicast/anycast) |
-   | Fragmentation | Sender and routers | Sender only |
-   | Auto-config | DHCP / manual | SLAAC, DHCPv6, manual |
-   | IPsec | Optional | Built into the design |
-   | Notation | Dotted decimal | Colon hexadecimal |
-
-   </details>
-
-3. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
-   (a) 128 bits  
-   (b) 4 bits  
-   (c) 32 bits  
-   (d) None of the above
-
-   answer: a — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 128 bits.** An IPv6 address is 128 bits (16 bytes) long, four times the 32 bits of IPv4.
-
-   The 128 bits are written as **8 groups**. Each group is **16 bits**, shown as **4 hexadecimal digits** (each hex digit = 4 bits). Groups are separated by colons. So 8 groups x 16 bits = 128 bits.
-
-   ![An IPv6 address ABCD:EF01:2345:6789:ABCD:B201:5482:D023 shown as 16 bytes in 8 colon-separated groups](images/computer-networks-ipv6-address-hex-groups.webp)
-   *Figure: An IPv6 address is 16 bytes, written as 8 hexadecimal groups. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (b) 4 bits: that is just one hexadecimal digit (a nibble).
-   - (c) 32 bits: the size of an IPv4 address.
-   - (d) None of the above: wrong, because (a) is correct.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-   - Example of shortening: `2001:0db8:0000:0000:0000:0000:0000:0001` becomes `2001:db8::1`.
-
-   </details>
-
-4. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   a) 32 bits  
-   b) 128 bits  
-   c) 64 bits  
-   d) 132 bits
-
-   answer: b — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) 128 bits.** IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits separated by colons.
-
-   IPv4 has 32-bit addresses, which allow only about 4.3 billion addresses, and they ran out. IPv6 makes the address four times longer (128 bits), so the number of possible addresses becomes $2^{128}$, about $3.4 \times 10^{38}$. Each of the 8 groups holds 16 bits (4 hex digits), and 8 x 16 = 128.
-
-   **Why the other options are wrong**
-
-   - a) 32 bits: IPv4 address size.
-   - c) 64 bits: only half an IPv6 address. In a typical IPv6 address the first 64 bits are the network prefix and the last 64 bits are the interface ID.
-   - d) 132 bits: not a real address size.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
-   (A) unicast addressing  
-   (B) multicast addressing  
-   (C) broadcast addressing  
-   (D) anycast addressing
-
-   answer: C — broadcast addressing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast address at all; it uses multicast in its place.
-
-   In IPv4, a **broadcast** sends one packet to every host on the network, and every host has to stop and process it, even if it does not care. This wastes CPU and bandwidth. IPv6 removed broadcast and supports three address types:
-
-   - **Unicast:** one sender to one specific interface.
-   - **Multicast:** one sender to a group of interfaces that joined the group (prefix FF00::/8). Jobs that IPv4 did with broadcast now use special multicast groups, such as **FF02::1** (all nodes on the link) and **FF02::2** (all routers). ARP's broadcast is replaced by Neighbor Discovery using *solicited-node* multicast.
-   - **Anycast:** one sender to the *nearest* member of a group of interfaces that share the same address.
-
-   **Why the other options are wrong**
-
-   - (A) Unicast: supported (global unicast, unique local, link-local).
-   - (B) Multicast: supported and used heavily.
-   - (D) Anycast: supported; it is a standard IPv6 address type.
-
-   **Remember for the exam**
-
-   | Address type | IPv4 | IPv6 |
-   |---|---|---|
-   | Unicast | Yes | Yes |
-   | Multicast | Yes (224.0.0.0/4) | Yes (FF00::/8) |
-   | Broadcast | Yes | **No** |
-   | Anycast | Limited | Yes (formally defined) |
-
-   - IPv6 Neighbor Discovery (ICMPv6) replaces ARP.
-
-   </details>
-
-6. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
-   **Ans:** 128 bit
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 128 bits.** An IPv6 address is 128 bits (16 bytes) long.
-
-   IPv6 replaced IPv4's 32-bit address with a 128-bit address because the IPv4 space (about 4.3 billion addresses) was running out. With 128 bits there are $2^{128}$ possible addresses, about $3.4 \times 10^{38}$. The address is written as 8 groups of 4 hexadecimal digits, separated by colons; each group is 16 bits, and 8 x 16 = 128.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 128 bits.** An IPv6 address is 128 bits long, which is four times the 32 bits of an IPv4 address.
-
-   It is written as eight groups of four hexadecimal digits separated by colons, for example `2001:0db8:0000:0000:0000:ff00:0042:8329`. Each group is 16 bits, so 8 x 16 = 128 bits. The same address can be shortened to `2001:db8::ff00:42:8329` by dropping leading zeros and replacing one run of zero groups with `::`.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-8. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
-   (a) Tunneling  
-   (b) hashing  
-   (c) NAT  
-   (d) Trasversing
-
-   answer: a — Tunneling  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Tunneling.** Putting a whole IPv4 packet inside an IPv6 packet (or an IPv6 packet inside an IPv4 packet) so it can cross a network of the other version is called **tunneling**.
-
-   During the change from IPv4 to IPv6, both versions must live together. Sometimes two IPv4 networks need to talk, but the network between them speaks only IPv6 (or the other way round). The router at the entry of the tunnel **encapsulates** the packet: it places the complete IPv4 packet as the data (payload) of a new IPv6 packet. Routers in the middle see only an ordinary IPv6 packet and forward it. The router at the exit removes the IPv6 header (**decapsulation**) and sends the original IPv4 packet on.
-
-   ![Two IPv4 networks connected through a tunnel across an IPv6 transit network](images/computer-networks-ipv4-over-ipv6-tunneling.webp)
-   *Figure: Tunneling carries IPv4 traffic across an IPv6 transit network. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (b) Hashing: turns data into a fixed-size digest for integrity checks or lookups; it does not carry packets.
-   - (c) NAT: changes IP addresses in packet headers (for example private to public); NAT64 *translates* between versions, which is different from encapsulating.
-   - (d) Traversing: just means passing through; it is not the name of this technique.
-
-   **Remember for the exam**
-
-   | IPv4 to IPv6 transition method | Idea |
-   |---|---|
-   | Dual stack | Device runs IPv4 and IPv6 together |
-   | Tunneling | One version's packet carried inside the other's |
-   | Header translation (NAT-PT / NAT64) | Header converted from one version to the other |
-
-   - Tunnel examples: 6to4, Teredo, ISATAP, GRE, 6in4.
-   - When IPv6 rides inside IPv4, the IPv4 header's protocol field is **41**.
-
-   </details>
-
-9. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
-   (a) 128  
-   (b) 32  
-   (c) 12  
-   (d) 48
-
-   answer: a — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 128.** An IPv6 address is 128 bits long.
-
-   IPv6 writes these 128 bits as 8 groups of 16 bits, each group shown as 4 hexadecimal digits and separated by colons. 8 x 16 = 128. This gives $2^{128}$ addresses, enough for every device on Earth many times over.
-
-   **Why the other options are wrong**
-
-   - (b) 32: size of an IPv4 address.
-   - (c) 12: not the size of any common network address.
-   - (d) 48: size of a MAC (Ethernet hardware) address.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-10. **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
-   (ক) 32 bits  
-   (খ) 128 bits  
-   (গ) 64 bits  
-   (ঘ) 132 bis
-
-   answer: খ — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 128 bits.** IPv6 addresses are 128 bits long.
-
-   That is four times longer than the 32-bit IPv4 address. The address is written as 8 groups of 4 hexadecimal digits separated by colons; each group is 16 bits, and 8 x 16 = 128 bits (16 bytes).
-
-   **Why the other options are wrong**
-
-   - (ক) 32 bits: IPv4 address size.
-   - (গ) 64 bits: only the network prefix *or* the interface ID half of a typical IPv6 address.
-   - (ঘ) 132 bits: not a real address size.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-11. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
-   a) 32  
-   b) 64  
-   c)128  
-   d) 156
-
-   answer: c — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) 128.** IPv6 uses 128-bit addresses.
-
-   The 128 bits are shown as 8 groups of 4 hexadecimal digits (16 bits per group) separated by colons. A typical address is split in half: the first 64 bits are the network prefix and the last 64 bits are the interface ID.
-
-   **Why the other options are wrong**
-
-   - a) 32: IPv4 address size.
-   - b) 64: only half of an IPv6 address (the prefix or the interface ID).
-   - d) 156: not a real address size.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-12. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
-   (a) 32 bytes long  
-   (b) 40 bytes long  
-   (c) 64 bits long  
-   (d) 128-bit long
-
-   answer: b — 40 bytes long  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 40 bytes long.** The IPv6 base header (also called the fixed header) always has the same size: 40 bytes, which is 320 bits.
-
-   In IPv4 the header size changes from 20 to 60 bytes, because optional fields can be added inside it. IPv6 removed this. The base header now has only eight fixed fields, so routers can read it quickly. Anything optional goes into separate **extension headers** that come after the base header. Let us add up the fields:
-
-   - Version 4 bits + Traffic Class 8 bits + Flow Label 20 bits = 32 bits
-   - Payload Length 16 + Next Header 8 + Hop Limit 8 = 32 bits
-   - Source Address 128 bits + Destination Address 128 bits = 256 bits
-   - Total = 32 + 32 + 256 = 320 bits = **40 bytes**
-
-   ![IPv6 header format showing Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop Limit, Source Address and Destination Address fields, followed by extension headers](images/computer-networks-ipv6-header-format.png)
-   *Figure: IPv6 fixed header and extension headers. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **(a) 32 bytes:** too small; the two addresses alone take 32 bytes.
-   - **(c) 64 bits:** that is only 8 bytes, far too small.
-   - **(d) 128 bits:** that is the size of one IPv6 *address*, not the header.
-
-   **Remember for the exam:**
-   - IPv4 header: 20 bytes minimum, 60 bytes maximum. IPv6 base header: fixed 40 bytes.
-   - IPv6 has **no header checksum** and **Hop Limit** replaces IPv4's TTL.
-   - **Next Header** (8 bits) tells which extension header or upper-layer protocol (TCP/UDP) comes next.
-   - **Payload Length** is 16 bits, so normal payload is up to 65,535 bytes; bigger "jumbograms" use the Jumbo Payload option.
-
-   </details>
-
-13. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
-   A) 24  
-   B) 32  
-   C) 64  
-   D) 128
-
-   answer: D — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 128.** An IPv6 address is 128 bits long.
-
-   IPv4 addresses are only 32 bits, which gives about 4.3 billion addresses. That is not enough for today's phones, computers and smart devices. IPv6 was designed to fix this, so it uses 128 bits. That gives $2^{128}$ addresses, a number so large that every device on Earth can have its own public address.
-
-   An IPv6 address is written as 8 groups of 4 hexadecimal (base-16) digits, for example `2001:0db8:0000:0000:0000:0000:0000:0001`. Each hex digit stands for 4 bits, so each group is 16 bits, and 8 × 16 = 128 bits.
-
-   **Why the other options are wrong:**
-   - **A) 24:** no IP version uses 24-bit addresses.
-   - **B) 32:** that is the IPv4 address size.
-   - **C) 64:** that is only the usual *interface ID* (host part) of an IPv6 address, not the whole address.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-14. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
-   A) 32 bits  
-   B) 128 bits  
-   C) 64 bits  
-   D) 256 bits
-
-   answer: B — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) 128 bits.** The length of an IPv6 address is 128 bits, which is 16 bytes.
-
-   IPv6 (Internet Protocol version 6) is the newer version of IP. It was made because the 32-bit IPv4 address space was running out. By using 128 bits, IPv6 offers about $3.4 \times 10^{38}$ addresses. A typical IPv6 address is split into a 64-bit network prefix and a 64-bit interface ID (the part that names one device).
-
-   **Why the other options are wrong:**
-   - **A) 32 bits:** this is the IPv4 address length.
-   - **C) 64 bits:** this is only half of an IPv6 address (the prefix or the interface ID).
-   - **D) 256 bits:** no IP version uses 256-bit addresses.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-15. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
-   (a) 24  
-   (b) 32  
-   (c) 64  
-   (d) 128
-
-   answer: d — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 128.** Every IPv6 address has 128 bits.
-
-   An address is the number that names a device on a network. IPv4 used 32 bits, so it could name only about 4.3 billion devices, and it ran out. IPv6 uses 128 bits, which is four times as many bits and gives $2^{128}$ addresses. To make such a long number readable, it is written in hexadecimal as 8 groups of 16 bits each, separated by colons.
-
-   **Why the other options are wrong:**
-   - **(a) 24:** not the size of any IP address.
-   - **(b) 32:** this is IPv4, not IPv6.
-   - **(c) 64:** this is only the usual host part (interface ID) of an IPv6 address.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-16. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   (a) 32  
-   (b) 64  
-   (c) 128  
-   (d) 156
-
-   answer: c — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 128.** An IPv6 address is 128 bits long.
-
-   IPv6 was created because IPv4's 32-bit addresses were almost used up. With 128 bits, the number of possible addresses is $2^{128}$, which is about 340 undecillion. The address is shown as 8 groups of 4 hex digits, for example `fe80:0000:0000:0000:0202:b3ff:fe1e:8329`. Since one hex digit is 4 bits, each group is 16 bits and the whole address is 8 × 16 = 128 bits.
-
-   **Why the other options are wrong:**
-   - **(a) 32:** this is the IPv4 address size.
-   - **(b) 64:** this is just the interface ID part of an IPv6 address.
-   - **(d) 156:** not a real address size; it is a distractor.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-17. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
-   (a) 32-bits  
-   (b) 128-byts  
-   (c) 64-bits  
-   (d) 128-bits
-
-   answer: d — 128-bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 128-bits.** An IPv6 address is 128 bits (16 bytes) long.
-
-   The unit matters here. IPv6 addresses are counted in **bits**, not bytes. 128 bits is the same as 16 bytes, because 1 byte = 8 bits. IPv4 addresses, in comparison, are 32 bits (4 bytes).
-
-   **Why the other options are wrong:**
-   - **(a) 32-bits:** this is the IPv4 address length.
-   - **(b) 128-bytes:** wrong unit; 128 bytes would be 1024 bits, eight times too long. The real size is 128 *bits* = 16 bytes.
-   - **(c) 64-bits:** only the interface ID (host part) of an IPv6 address.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-18. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
-   A) longer address  
-   B) Classification of traffic  
-   C) More real IP addresses  
-   D) Jumbo Payload
-
-   answer: A — longer address  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) longer address.** A longer address by itself is just a design change, not a benefit. The benefit is what it gives you: many more real (public) IP addresses, which is already option C.
-
-   IPv6 brought several real improvements over IPv4:
-   - **More real IP addresses:** 128-bit addresses give $2^{128}$ addresses, so devices do not have to hide behind NAT (Network Address Translation, which lets many devices share one public address).
-   - **Classification of traffic:** the 8-bit *Traffic Class* field and the 20-bit *Flow Label* field let routers mark and treat packets of the same flow (for example a video call) in a special way, which helps quality of service.
-   - **Jumbo payload:** a normal IPv6 payload can be up to 65,535 bytes. The Jumbo Payload option (in the Hop-by-Hop extension header) allows much bigger packets, called jumbograms, up to about 4 GB.
-
-   A longer address, on the other hand, makes every header bigger (the IPv6 base header is 40 bytes, of which 32 bytes are the two addresses) and makes addresses harder to write and remember. So "longer address" is the cost of the change, not the advantage.
-
-   **Why the other options are wrong:**
-   - **B) Classification of traffic:** this is an advantage (Traffic Class and Flow Label fields).
-   - **C) More real IP addresses:** this is the main advantage of IPv6.
-   - **D) Jumbo Payload:** this is an advantage; IPv4 has no way to carry packets above 65,535 bytes.
-
-   **Remember for the exam:**
-   - IPv6 advantages: larger address space, simpler fixed 40-byte header, no header checksum, extension headers, flow labelling, built-in IPsec support, auto-configuration (SLAAC), no broadcast.
-   - IPv6 has no fragmentation by routers; only the sender fragments.
-   - IPv6 address types: unicast, multicast, anycast (no broadcast).
-
-   </details>
-
-19. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. 128  
-   b. 32  
-   c. 64  
-   d. 256
-
-   answer: a — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a. 128.** IPv6 uses 128 bits for each address.
-
-   IPv6 is the newer Internet Protocol. Its main reason for existing is address space. IPv4's 32 bits give about 4.3 billion addresses, which ran out. IPv6's 128 bits give $2^{128}$ addresses. The address is written in hexadecimal as 8 groups of 16 bits, separated by colons.
-
-   **Why the other options are wrong:**
-   - **b. 32:** this is the IPv4 address size.
-   - **c. 64:** only the interface ID part of an IPv6 address.
-   - **d. 256:** not used by any IP version.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-## Error Detection & Correction (5)
+## Error Detection & Correction (6)
 
 1. **Which of the following is an error-detection method where, on the sender side, the data is sent together with the remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
    (a) CRC  
@@ -15553,7 +15623,47 @@
 
    </details>
 
-3. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+3. **Which of the following is a variable-length, letter-and-number error-detection scheme, where on the sender side, the data is appended with the remainder obtained by dividing the data bits by a predetermined polynomial, and on the receiver side, error detection is performed by checking whether the received sequence is divisible by the same polynomial? [ নিচের কোনটি একটি variable-length, অক্ষর ও সংখ্যাভিত্তিক error-detection পদ্ধতি, যেখানে-প্রেরক (sender) পাশে ডাটা বিটকে একটি পূর্বনির্ধারিত polynomial দ্বারা ভাগ করে যে remainder পাওয়া যায় তা ডাটার সাথে যুক্ত করা হয়। গ্রাহক (receiver) পাশে প্রাপ্ত ডাটা একই polynomial দ্বারা ভাগ করে দেখা হয় ডাটা নিঃশেষে বিভাজ্য কি না]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
+   (a) CRC  
+   (b) Hamming code  
+   (c) Horizontal parity check  
+   (d) Vertical parity check
+
+   answer: a — CRC  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) CRC.** Cyclic Redundancy Check (CRC) divides the data by a fixed *generator polynomial*, appends the remainder to the data, and the receiver checks whether the received data divides exactly (remainder 0).
+
+   **How CRC works:** The sender and receiver agree on a *generator* (a binary number that stands for a polynomial, e.g. 1001 = $x^3 + 1$). The division uses *modulo-2 arithmetic*, which means XOR is used instead of subtraction.
+
+   - Sender: if the generator has $n$ bits, add $n-1$ zeros to the end of the data. Divide by the generator. The remainder (the *CRC bits*) replaces those zeros, and the result is sent.
+   - Receiver: divide the whole received frame by the same generator. Remainder 0 → no error detected. Non-zero remainder → error, so the frame is rejected.
+
+   ![CRC example: the sender divides 1010000 plus three zeros by generator 1001 and appends remainder 011; the receiver divides 1010000011 by 1001 and gets remainder 0000](images/computer-networks-crc-sender-receiver-division.webp)
+   *Figure: CRC sender and receiver using modulo-2 division. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+
+   - **Hamming code:** adds parity bits at positions 1, 2, 4, 8 …; it can detect *and correct* single-bit errors. It does not use polynomial division.
+   - **Horizontal / vertical parity check:** only add one parity bit per row or column, making the count of 1s even or odd. No polynomial division.
+
+   **Remember for the exam:**
+
+   | Method | Detects | Corrects | Idea |
+   |---|---|---|---|
+   | Simple parity | single-bit (odd number of) errors | no | 1 parity bit |
+   | 2-D parity | more errors | single-bit | row + column parity |
+   | Checksum | many errors | no | sum of data words (used in TCP/IP) |
+   | CRC | burst errors, very strong | no | polynomial division |
+   | Hamming code | 2-bit | 1-bit | parity bits at 2ᵏ positions |
+
+   - CRC is used in Ethernet frames, Wi-Fi and storage devices.
+
+   </details>
+
+4. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Cyclic Redundancy Check  
    (b) Cyclic Redundant Check  
    (c) Cyclic Redundancy Cycle  
@@ -15586,7 +15696,7 @@
 
    </details>
 
-4. **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+5. **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
    (a) Simple parity check  
    (b) Two-dimensional parity check  
    (c) CRC  
@@ -15619,7 +15729,7 @@
 
    </details>
 
-5. **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+6. **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) transmission error  
    B) interval error  
    C) software error  

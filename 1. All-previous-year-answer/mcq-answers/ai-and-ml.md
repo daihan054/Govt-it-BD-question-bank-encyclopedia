@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 56 questions
+**Table of Contents** — 1 subtopics · 64 questions
 
-- [Machine Learning & AI Concepts (56)](#machine-learning--ai-concepts-56)
+- [Machine Learning & AI Concepts (64)](#machine-learning--ai-concepts-64)
 
 <!-- TOC END -->
 
 ---
 
-## Machine Learning & AI Concepts (56)
+## Machine Learning & AI Concepts (64)
 
 1. **Which metric is the harmonic mean of precision and recall?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ROC  
@@ -971,7 +971,45 @@
 
    </details>
 
-25. **The main challenges of NLP is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+25. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+   (a) Expands all nodes  
+   (b) Requires heuristic functions  
+   (c) Can get stuck in local optima  
+   (d) Uses too much memory
+
+   answer: c — Can get stuck in local optima  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Can get stuck in local optima.** Hill climbing always moves to a better neighbouring state and stops when no neighbour is better, so it can stop on a small peak (a *local maximum*) instead of the best peak (the *global maximum*).
+
+   **Hill climbing** is a *local search* algorithm in AI. It starts from one state, looks only at its immediate neighbours, and moves to the neighbour with the higher value of the *objective function* (the score it is trying to maximise). It keeps no search tree and never goes back. This makes it fast and light on memory, but "greedy": it cannot go downhill even when going down a little would lead to a higher peak later.
+
+   ![Hill climbing state-space landscape showing the current state, a local maximum, a flat local maximum, a shoulder and the global maximum](images/ai-and-ml-hill-climbing-state-space.webp)
+   *Figure: State-space landscape for hill climbing. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+
+   - **(a) Expands all nodes** – that is exhaustive search like BFS; hill climbing looks only at the current state's neighbours.
+   - **(b) Requires heuristic functions** – it does use an evaluation function, but this is a normal feature of informed search, not its main drawback.
+   - **(d) Uses too much memory** – the opposite is true; it stores only the current state, so memory use is very small.
+
+   **Remember for the exam**
+
+   | Problem | Meaning |
+   |---|---|
+   | Local maximum | A peak higher than its neighbours but lower than the global maximum |
+   | Plateau (flat local maximum) | Flat area where all neighbours have the same value, so no direction is better |
+   | Shoulder | A plateau that still has an uphill edge |
+   | Ridge | A higher area with a slope that single moves cannot climb directly |
+
+   - Fixes: **random-restart** hill climbing, **stochastic** hill climbing, **simulated annealing** (sometimes accepts worse moves), backtracking.
+   - Hill climbing is also called **greedy local search**.
+
+   </details>
+
+26. **The main challenges of NLP is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    (a) ambiguity of sentences  
    (b) parts of speech tagging  
    (c) syntactic analysis od bluoria.  
@@ -1009,7 +1047,7 @@
 
    </details>
 
-26. **In NLP, which one is used to convert words into numerical vectors that capture semantic meaning?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+27. **In NLP, which one is used to convert words into numerical vectors that capture semantic meaning?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) Tokenization  
    (b) Word embeddings  
    (c) Stemming  
@@ -1051,7 +1089,7 @@
 
    </details>
 
-27. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+28. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    (a) high memory requirement  
    (b) Can get stuck in local optima  
    (c) expands all nodes  
@@ -1094,7 +1132,7 @@
 
    </details>
 
-28. **____ algorithm requires policy.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
+29. **____ algorithm requires policy.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
    (a) Supervised learning  
    (b) Fuzzy logic  
    (c) Deep learning  
@@ -1140,7 +1178,7 @@
 
    </details>
 
-29. **____ algorithm is best for time-series date.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+30. **____ algorithm is best for time-series date.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
    (a) CNN  
    (b) RNN  
    (c) DNN  
@@ -1183,7 +1221,7 @@
 
    </details>
 
-30. **Which one below is not an Al technique?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+31. **Which one below is not an Al technique?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) Gradient descent  
    (b) Genetic algorithm  
    (c) Deep learning  
@@ -1223,7 +1261,7 @@
 
    </details>
 
-31. **____ is not used as a performance metric for a regression model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+32. **____ is not used as a performance metric for a regression model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
    (a) R2  
    (b) RMSE  
    (c) Recall  
@@ -1258,7 +1296,7 @@
 
    </details>
 
-32. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896]*  
+33. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896]*  
    (a) Unsupervised learning  
    (b) Reinforced learning  
    (c) Supervised learning  
@@ -1289,7 +1327,7 @@
 
    </details>
 
-33. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
+34. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
    (a) To classify data into categories  
    (b) To optimize a system for maximum efficiency  
    (c) To make prediction based on historical data  
@@ -1326,7 +1364,7 @@
 
    </details>
 
-34. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
+35. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
    (a) The process of validating the results of a neural network  
    (b) The process of training a model on multiple datasets  
    (c) The process of splitting data into training and testing sets  
@@ -1358,7 +1396,7 @@
 
    </details>
 
-35. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
+36. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
    (a) Gradient Boosting oldeara  
    (b) k-means clustering  
    (c) Principal component Analysis  
@@ -1387,7 +1425,7 @@
 
    </details>
 
-36. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
+37. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
    (a) Parameter learned by the model during training  
    (b) Parameter that define the structure of the model  
    (c) Parameter used to make prediction  
@@ -1424,7 +1462,174 @@
 
    </details>
 
-37. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+38. **Which AI application involves teaching a computer to perform a task by example rather than through explicit programming?[ কোন AI অ্যাপ্লিকেশনটি প্রোগ্রামিংয়ের বদলে উদাহরণের মাধ্যমে কম্পিউটারকে কাজ শেখানোর সাথে জড়িত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+   (a) Supervised learning  
+   (b) Reinforced learning  
+   (c) Unsupervised learning  
+   (d) Machine vision
+
+   answer: a — Supervised learning  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Supervised learning.** In supervised learning the computer is shown many examples where the correct answer is already given, and it learns the rule by itself instead of being programmed with the rule.
+
+   *Machine learning* lets a computer improve at a task from data. In *supervised learning*, every training example is a pair: an input and its correct output, called a *label*. For example, thousands of e-mails each marked "spam" or "not spam". The algorithm finds the pattern that maps inputs to labels, then predicts labels for new, unseen e-mails. The labelled data acts like a teacher, which is why it is called "supervised".
+
+   Why the others are wrong:
+   - **(b) Reinforcement learning:** the agent learns by trial and error from rewards and penalties, not from labelled examples.
+   - **(c) Unsupervised learning:** the data has no labels; the algorithm only finds hidden groups or structure (e.g. clustering).
+   - **(d) Machine vision:** an application area (computers understanding images), not a way of learning from examples.
+
+   **Remember for the exam**
+
+   | Type | Data | Typical tasks / algorithms |
+   |---|---|---|
+   | Supervised | Labelled | Classification, regression; linear regression, decision tree, SVM, k-NN |
+   | Unsupervised | Unlabelled | Clustering, dimensionality reduction; k-means, PCA |
+   | Reinforcement | Rewards | Game playing, robotics; Q-learning |
+   | Semi-supervised | Few labels + many unlabelled | Mix of both |
+
+   </details>
+
+39. **What is the process of reducing the dimensionality of data while maintaining its essential characteristics?[ ডেটার প্রয়োজনীয় বৈশিষ্ট্য বজায় রেখে এর ডাইমেনশন কমানোর প্রক্রিয়া কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+   (a) Gradient Boosting  
+   (b) K-means clustering  
+   (c) Principal Component Analysis  
+   (d) Regression
+
+   answer: c — Principal Component Analysis  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Principal Component Analysis.** PCA reduces the number of features (dimensions) in a dataset while keeping most of its important information, measured as *variance* (how spread out the data is).
+
+   A dataset with many columns is called *high-dimensional*. Many columns are often related to each other, so they repeat the same information. PCA builds new axes called *principal components*. Each component is a combination of the old features, the components are at right angles to each other (uncorrelated), and they are ordered so that the first one keeps the most variance, the second the next most, and so on. Keeping only the first few components gives a smaller dataset that still describes the data well. This helps speed up training, reduce noise and draw 2-D or 3-D plots.
+
+   Why the others are wrong:
+   - **(a) Gradient Boosting:** an ensemble method that builds many weak decision trees one after another for prediction; it does not reduce dimensions.
+   - **(b) K-means clustering:** groups similar data points into k clusters; it changes nothing about the number of features.
+   - **(d) Regression:** predicts a continuous output value (e.g. house price) from inputs.
+
+   **Remember for the exam**
+   - PCA is an **unsupervised**, **linear** technique, introduced by Karl Pearson (1901).
+   - It uses the eigenvectors of the covariance matrix; the eigenvalues show how much variance each component keeps.
+   - Standardise (scale) features before PCA.
+   - Other dimensionality-reduction methods: LDA (supervised), t-SNE, autoencoders, feature selection.
+   - "Curse of dimensionality": too many features make models slow and prone to overfitting.
+
+   </details>
+
+40. **What does the term ‘hyperparameter’ refer in AI?[ AI-তে ‘hyperparameter’ শব্দটি কী নির্দেশ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+   (a) Parameter learned by the model during training  
+   (b) Parameter that defines the structure of the model  
+   (c) Parameter related to the loss function  
+   (d) Parameter related to make prediction
+
+   answer: b — Parameter that defines the structure of the model  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Parameter that defines the structure of the model.** A hyperparameter is a setting that a person chooses *before* training; it controls the model's structure or the learning process and is not learned from the data.
+
+   In machine learning there are two kinds of values:
+   - **Model parameters** – values the model *learns* from the training data, such as the weights and biases of a neural network or the coefficients of linear regression.
+   - **Hyperparameters** – values we *set by hand* before training starts. They decide how the model is built and how it learns. Examples: the number of hidden layers, the number of neurons per layer, the learning rate, the number of epochs, the batch size, and **k** in k-nearest neighbours.
+
+   Finding good hyperparameter values is called *hyperparameter tuning*, often done with grid search or random search. A simple test: if you must set a value manually, it is a hyperparameter.
+
+   **Why the other options are wrong**
+   - **(a)** describes ordinary model parameters (weights), which are learned during training.
+   - **(c)** The loss function measures error; its values are not what "hyperparameter" means.
+   - **(d)** Values used to make predictions are the learned parameters.
+
+   **Remember for the exam**
+
+   | | Parameter | Hyperparameter |
+   |---|---|---|
+   | Who sets it | Learned by the model | Set by the user |
+   | When | During training | Before training |
+   | Examples | Weights, biases | Learning rate, layers, k in k-NN, epochs |
+
+   </details>
+
+41. **What is the main goal of reinforcement learning?[ রিইনফোর্সমেন্ট লার্নিং (Reinforcement learning) এর প্রধান লক্ষ্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+   (a) To classify data into categories  
+   (b) To optimize a system for maximum efficiency  
+   (c) To make prediction based on historical data  
+   (d) To learn optimal actions through trial and error
+
+   answer: d — To learn optimal actions through trial and error  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) To learn optimal actions through trial and error.** In reinforcement learning, an agent tries actions, gets rewards or penalties, and slowly learns which actions give the most total reward.
+
+   *Reinforcement learning (RL)* is a type of machine learning. It has these parts:
+   - **Agent**: the learner that takes decisions (for example, a game-playing program).
+   - **Environment**: the world the agent acts in.
+   - **Action**: a move the agent makes.
+   - **Reward**: a number that says how good the action was (positive = reward, negative = penalty).
+   - **Policy**: the agent's rule for choosing an action in each situation.
+
+   No one gives the agent the correct answer. It learns by trial and error, and its goal is to maximise the *cumulative* (total, long-term) reward.
+
+   **Why the other options are wrong:**
+   - **(a) To classify data into categories** is the job of supervised learning (classification).
+   - **(b) To optimize a system for maximum efficiency** is too general; it is not the definition of RL.
+   - **(c) To make prediction based on historical data** describes supervised learning (for example, regression).
+
+   **Remember for the exam:**
+
+   | Type | Data | Goal | Example |
+   |---|---|---|---|
+   | Supervised | Labelled | Predict / classify | Spam filter |
+   | Unsupervised | Unlabelled | Find groups / patterns | Customer clustering |
+   | Reinforcement | Reward signal | Best actions by trial and error | AlphaGo, robots, self-driving cars |
+
+   - Popular RL algorithm: **Q-learning**.
+   - *Exploration* = trying new actions; *exploitation* = using the best-known action.
+
+   </details>
+
+42. **What does Cross-validation mean in AI?[ AI-তে ক্রস-ভ্যালিডেশন (Cross-validation) বলতে কী বোঝায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+   (a) The process of training a model on a neural network  
+   (b) The process of training model on multiple datasets  
+   (c) The process of splitting data into training and testing sets  
+   (d) The technique for evaluating model performance using multiple subsets of data
+
+   answer: d — The technique for evaluating model performance using multiple subsets of data  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) The technique for evaluating model performance using multiple subsets of data.** Cross-validation tests a model several times on different parts of the data and averages the results, to see how well it will work on new, unseen data.
+
+   In machine learning, a model can *overfit*: it memorises the training data but performs badly on new data. Cross-validation checks for this. In the most common form, *k-fold cross-validation*, the data is split into k equal parts called *folds*. The model is trained on k-1 folds and tested on the remaining fold. This is repeated k times so that every fold is used once for testing. The k scores are then averaged. This gives a more reliable estimate than testing on just one split.
+
+   **Why the other options are wrong**
+   - **(a) Training a model on a neural network:** cross-validation is an evaluation method for any model, not training a neural network.
+   - **(b) Training a model on multiple datasets:** it uses different subsets of *one* dataset, and its aim is evaluation, not just training.
+   - **(c) Splitting data into training and testing sets:** that is the simple *holdout* method; cross-validation repeats the split many times.
+
+   **Remember for the exam**
+
+   | Method | Idea |
+   |---|---|
+   | Holdout | One split, e.g. 80% train / 20% test |
+   | k-fold | k splits; k = 5 or 10 is common |
+   | Stratified k-fold | Each fold keeps the same class ratio |
+   | LOOCV | Each single sample is the test set once |
+
+   - Purpose: detect overfitting and help choose hyperparameters.
+
+   </details>
+
+43. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) General Pre-trained Transformer.  
    (b) Generative Program Technology.  
    (c) Generative Process Technology.  
@@ -1463,7 +1668,45 @@
 
    </details>
 
-38. **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+44. **GPT stands for— [ GPT এর পূর্ণরূপ হলো— ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+   (a) Generative Pre-trained Transformer  
+   (b) Generative Program Technology  
+   (c) Generative Process Technology  
+   (d) Generative Pre-trained Technology
+
+   answer: a — Generative Pre-trained Transformer  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Generative Pre-trained Transformer.** GPT is a family of large language models built by OpenAI; the name describes what the model does (generates text), how it is trained (pre-trained on huge text data) and its design (the Transformer).
+
+   Each word in the name has a meaning:
+
+   - **Generative** – the model *creates* new content, predicting the next word again and again to form sentences.
+   - **Pre-trained** – it is first trained on a very large collection of text to learn language patterns, and later fine-tuned for specific tasks such as chatting.
+   - **Transformer** – the neural-network architecture it uses, introduced by Google researchers in the 2017 paper "Attention Is All You Need". Its key idea is *self-attention*, which lets the model weigh how each word relates to every other word in a sentence.
+
+   OpenAI released GPT-1 in 2018; ChatGPT (launched November 2022) is a chat application built on GPT models.
+
+   Why the other options are wrong:
+
+   - **(b) Generative Program Technology**, **(c) Generative Process Technology**, **(d) Generative Pre-trained Technology** – made-up expansions; the "T" stands for *Transformer*, an architecture, not "Technology".
+
+   **Remember for the exam**
+
+   | Acronym | Full form |
+   |---|---|
+   | GPT | Generative Pre-trained Transformer (OpenAI) |
+   | BERT | Bidirectional Encoder Representations from Transformers (Google) |
+   | LLM | Large Language Model |
+   | NLP | Natural Language Processing |
+   | GAN | Generative Adversarial Network |
+   | RNN / LSTM | Recurrent Neural Network / Long Short-Term Memory |
+
+   </details>
+
+45. **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** The function of the axon to transmit information to different neurons.
 
    <details>
@@ -1496,7 +1739,7 @@
 
    </details>
 
-39. **What does the axon of a neural network (neuron) do?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+46. **What does the axon of a neural network (neuron) do?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -1521,7 +1764,7 @@
 
    </details>
 
-40. **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+47. **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    Chatboot
 
    <details>
@@ -1554,7 +1797,7 @@
 
    </details>
 
-41. **Which language uses in AI?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+48. **Which language uses in AI?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Prolog  
    (b) Python  
    (c) Java  
@@ -1584,7 +1827,7 @@
 
    </details>
 
-42. **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+49. **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
     (ক) Making a machine intelligent  
     (খ) Putting your intelligence into computer  
     (গ) Programming with you own intelligence  
@@ -1613,7 +1856,7 @@
 
    </details>
 
-43. **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+50. **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
     (a) Multilayer perceptron  
     (b) Self organizing feature map  
     (c) Hopfield network  
@@ -1648,7 +1891,7 @@
 
    </details>
 
-44. **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+51. **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
     a) Clustering algorithm  
     b) classification algorithm  
     c) association algorithm  
@@ -1688,7 +1931,7 @@
 
    </details>
 
-45. **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+52. **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
     a) classification  
     b) clustering  
     c) association  
@@ -1716,7 +1959,7 @@
 
    </details>
 
-46. **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
+53. **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
     A) Local Maxima  
     B) Infinite loop  
     C) No Solution  
@@ -1754,7 +1997,7 @@
 
    </details>
 
-47. **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+54. **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
     A) Collect data  
     B) Training data  
     C) Algorithm  
@@ -1787,7 +2030,7 @@
 
    </details>
 
-48. **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+55. **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
     A) Classification  
     B) Regression  
     C) Clustering  
@@ -1820,7 +2063,7 @@
 
    </details>
 
-49. **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+56. **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
     A) C  
     B) Java  
     C) J2EE  
@@ -1858,7 +2101,7 @@
 
    </details>
 
-50. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+57. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) Local Maxima  
    (b) Infinite loop  
    (c) Demand Priority  
@@ -1887,7 +2130,7 @@
 
    </details>
 
-51. **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+58. **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
     A) Mutation  
     B) Population  
     C) Gene  
@@ -1928,7 +2171,45 @@
 
    </details>
 
-52. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+59. **Explain the concepts of:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222-223]]*  
+   a. Reinforcement Learning (RL)  
+   b. Deep Learning (DL)  
+   c. Federated Learning (FL) Differentiate them in terms of learning method, data usage, and provide one real-world example for each.
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** Reinforcement Learning learns by trial and error from rewards, Deep Learning learns patterns from large data using neural networks with many layers, and Federated Learning trains one shared model across many devices while the data stays on those devices.
+
+   **a. Reinforcement Learning (RL).** An *agent* (the learner) acts in an *environment*. After each action it gets a *reward* (good) or a *penalty* (bad) and a new state. Over many tries it learns a *policy* — a rule for choosing actions — that gives the most total reward. No labelled answers are given; it learns from feedback.
+
+   ![Reinforcement learning loop: the agent takes an action on the environment and gets back a new state and a reward](images/ai-and-ml-reinforcement-learning-agent-environment.webp)
+   *Figure: Agent–environment loop in reinforcement learning. Source: GeeksforGeeks.*
+
+   **b. Deep Learning (DL).** A branch of machine learning that uses *artificial neural networks* with many hidden layers. Each layer learns more complex features by itself (edges → shapes → faces), so no one has to hand-design features. It needs a lot of data (usually labelled) and strong hardware such as GPUs.
+
+   **c. Federated Learning (FL).** Training is spread over many devices (phones, hospitals, banks). Each device trains the model on its own local data and sends only the *model updates* (weights) to a central server. The server averages them into a better global model and sends it back. The raw data never leaves the device, which protects privacy.
+
+   **Comparison**
+
+   | Point | RL | DL | FL |
+   |---|---|---|---|
+   | Learning method | trial and error with rewards | layered neural networks learn features from examples | many clients train locally, server combines updates |
+   | Data usage | no fixed dataset; data comes from interaction | large central dataset, mostly labelled | data stays distributed on devices, never pooled |
+   | Main goal | best sequence of decisions | accurate prediction or recognition | learning while keeping data private |
+   | Real-world example | AlphaGo, robot walking, self-driving decisions | face recognition, speech-to-text, ChatGPT-style models | next-word prediction in Google's Gboard keyboard |
+
+   **Remember for the exam**
+
+   - Three main ML types: supervised (labelled data), unsupervised (unlabelled, e.g. clustering), reinforcement (rewards).
+   - DL is a *model type*, while RL and FL describe *how* training happens — so they can be combined (deep RL, federated deep learning).
+   - Common FL algorithm: Federated Averaging (FedAvg).
+
+   </details>
+
+60. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    (a) Training with unlabeled data  
    (b) No training is required  
    (c) Training with labeled data  
@@ -1958,7 +2239,7 @@
 
    </details>
 
-53. **Which one is a supervised learning algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 839], [49th Special BCS nipu bhai mcq 688]*  
+61. **Which one is a supervised learning algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 839], [49th Special BCS nipu bhai mcq 688]*  
    (a) K-means  
    (b) Decision tree  
    (c) Apriori  
@@ -1993,7 +2274,7 @@
 
    </details>
 
-54. **______ method is a first order optimization method** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+62. **______ method is a first order optimization method** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
    (a) Newton  
    (b) Quasi-Newton  
    (c) Gradient descent  
@@ -2027,7 +2308,7 @@
 
    </details>
 
-55. **Alpha-Beta pruning can:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+63. **Alpha-Beta pruning can:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) change the final minimax result  
    (b) Only reduces the number of nodes evaluated  
    (c) increase the depth of the tree
@@ -2063,7 +2344,7 @@
 
    </details>
 
-56. **A\\* search algorithm is:** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+64. **A\\* search algorithm is:** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    (a) only complete but not optimal  
    (b) only optimal but not complete  
    (c) complete and optimal if the heuristic is admissible  

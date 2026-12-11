@@ -1,32 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 14 subtopics · 286 questions
+**Table of Contents** — 14 subtopics · 296 questions
 
-- [SQL Commands & Queries (90)](#sql-commands--queries-90)
-  - [SQL Commands & Query Writing (72)](#sql-commands--query-writing-72)
+- [SQL Commands & Queries (89)](#sql-commands--queries-89)
+  - [SQL Commands & Query Writing (79)](#sql-commands--query-writing-79)
   - [SQL Query Output Analysis & Tracing (10)](#sql-query-output-analysis--tracing-10)
-  - [Off-topic / Misplaced (DBMS & Relational Concepts) (8)](#off-topic--misplaced-dbms--relational-concepts-8)
-- [DBMS Concepts & Architecture (43)](#dbms-concepts--architecture-43)
-  - [DBMS Concepts, Architecture & Administration (34)](#dbms-concepts-architecture--administration-34)
+- [DBMS Concepts & Architecture (42)](#dbms-concepts--architecture-42)
+  - [DBMS Concepts, Architecture & Administration (36)](#dbms-concepts-architecture--administration-36)
   - [File Processing & Data Organization (6)](#file-processing--data-organization-6)
-  - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
-- [Normalization (29)](#normalization-29)
-- [Transaction Management & ACID (25)](#transaction-management--acid-25)
-  - [ACID Properties & Transaction Control (24)](#acid-properties--transaction-control-24)
-  - [Off-topic / Misplaced (SQL Clause) (1)](#off-topic--misplaced-sql-clause-1)
-- [Keys in DBMS (20)](#keys-in-dbms-20)
-  - [Keys, Constraints & Uniqueness (18)](#keys-constraints--uniqueness-18)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [ER Diagram & Data Modeling (14)](#er-diagram--data-modeling-14)
-- [Relational Model & Terminology (12)](#relational-model--terminology-12)
-  - [Relational Model Fundamentals (11)](#relational-model-fundamentals-11)
-  - [Off-topic / Misplaced (Networking/Hardware) (1)](#off-topic--misplaced-networkinghardware-1)
-- [Data Warehousing & Data Mining (10)](#data-warehousing--data-mining-10)
-- [Concurrency Control & Locking (9)](#concurrency-control--locking-9)
-- [PL/SQL & Triggers (8)](#plsql--triggers-8)
+- [Normalization (33)](#normalization-33)
+- [Transaction Management & ACID (27)](#transaction-management--acid-27)
+- [Keys in DBMS (21)](#keys-in-dbms-21)
+- [ER Diagram & Data Modeling (15)](#er-diagram--data-modeling-15)
+- [Relational Model & Terminology (14)](#relational-model--terminology-14)
+- [Data Warehousing & Data Mining (11)](#data-warehousing--data-mining-11)
+- [Concurrency Control & Locking (10)](#concurrency-control--locking-10)
+- [PL/SQL & Triggers (9)](#plsql--triggers-9)
 - [Indexing & Query Optimization (8)](#indexing--query-optimization-8)
-- [Database Fundamentals & SQL (7)](#database-fundamentals--sql-7)
-  - [SQL Query Writing Tasks (5)](#sql-query-writing-tasks-5)
-  - [Off-topic / Misplaced (Keys & Normalization Concepts) (2)](#off-topic--misplaced-keys--normalization-concepts-2)
+- [Database Fundamentals & SQL (6)](#database-fundamentals--sql-6)
 - [SQL Joins (6)](#sql-joins-6)
 - [Database Connectivity (JDBC/ODBC) (5)](#database-connectivity-jdbcodbc-5)
 
@@ -34,9 +24,9 @@
 
 ---
 
-## SQL Commands & Queries (90)
+## SQL Commands & Queries (89)
 
-### SQL Commands & Query Writing (72)
+### SQL Commands & Query Writing (79)
 
 1. **Which SQL command removes records from a table?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) ALTER  
@@ -495,7 +485,55 @@
 
    </details>
 
-15. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 347], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+15. **Answer the following questions, Assume table name: Employee** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 44]]*
+   a. Find the details of employees whose name starts with "A".
+   b. Find the details employes whose name ended with "y".
+   c. Find the name and phone of employees who lives in "Savar"?
+   d. Find the name, phone number and salary of employees whose salary is greater than 40000 tk and who live in "Dhaka"? e. Find all the details of employees, displaying the name as "My Name", who live in "Savar".
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the five queries below.** The question gives no column names, so we assume the `Employee` table has the columns `name`, `phone`, `salary` and `address`.
+
+   The *LIKE* operator matches text against a pattern. The wildcard `%` means "zero or more characters". So `'A%'` means "starts with A" and `'%y'` means "ends with y". An *alias* (`AS`) gives a column a new name in the result.
+
+   ```sql
+   -- a. Name starts with "A"
+   SELECT * FROM Employee WHERE name LIKE 'A%';
+
+   -- b. Name ends with "y"
+   SELECT * FROM Employee WHERE name LIKE '%y';
+
+   -- c. Name and phone of employees who live in Savar
+   SELECT name, phone FROM Employee WHERE address = 'Savar';
+
+   -- d. Salary above 40000 and living in Dhaka
+   SELECT name, phone, salary FROM Employee
+   WHERE salary > 40000 AND address = 'Dhaka';
+
+   -- e. All details, with name shown as "My Name", for Savar
+   SELECT name AS "My Name", phone, salary, address
+   FROM Employee WHERE address = 'Savar';
+   ```
+
+   Notes:
+   - In (d) both conditions must hold, so we join them with `AND`.
+   - In (e), `SELECT *` cannot rename one column, so list the columns and put `AS "My Name"` after `name`. Double quotes are needed because the alias has a space (MySQL also accepts back-ticks or single quotes).
+   - If the address column could hold a longer text such as "Savar, Dhaka", use `address LIKE '%Savar%'` instead of `=`.
+
+   **Remember for the exam**
+   - `%` = any number of characters; `_` = exactly one character. `'_a%'` = second letter is a.
+   - `NOT LIKE` gives the opposite match.
+   - `WHERE` filters rows; `AND` needs both conditions, `OR` needs at least one.
+   - `BETWEEN 30000 AND 50000` is inclusive of both ends.
+   - Column alias: `column AS alias`; table alias: `FROM Employee e`.
+
+   </details>
+
+16. **Which clause is executed first in an SQL query?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 347], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) WHERE  
    (b) SELECT  
    (c) FROM  
@@ -537,7 +575,7 @@
 
    </details>
 
-16. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+17. **Which of the following is a DML (Data Manipulation Language) command?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) CREATE  
    (b) DELETE  
    (c) DROP  
@@ -575,7 +613,7 @@
 
    </details>
 
-17. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+18. **Which of the following is a command of Data Definition Language (DDL)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 345], [Bangladesh Bank Assistant Director (ICT) 2025 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) SELECT  
    (b) INSERT  
    (c) UPDATE  
@@ -613,7 +651,7 @@
 
    </details>
 
-18. **Which statements are used to create the database structure?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 903]*  
+19. **Which statements are used to create the database structure?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 903]*  
    (a) DML  
    (b) DDL  
    (c) BNF  
@@ -646,7 +684,7 @@
 
    </details>
 
-19. **Which of the following is not a DDL statement?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 903]*  
+20. **Which of the following is not a DDL statement?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 903]*  
    (a) Create  
    (b) Alter  
    (c) Drop  
@@ -676,7 +714,7 @@
 
    </details>
 
-20. **Which clause is required in an SQL query for getting information from a database?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
+21. **Which clause is required in an SQL query for getting information from a database?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
    (a) Update  
    (b) Select  
    (c) Create  
@@ -707,7 +745,161 @@
 
    </details>
 
-21. **Which of the following provides the ability to query information from the database and insert tuples into, delete tuples from, and modify tuples in the database?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+22. **Which statements are used to create the database structure?[ ডাটাবেজের গঠন বা কাঠামো (Structure) তৈরি করতে কোন স্টেটমেন্টগুলো ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+   (a) DML  
+   (b) DDL  
+   (c) BNF  
+   (d) None of these
+
+   answer: b — DDL  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) DDL.** *Data Definition Language* statements such as `CREATE`, `ALTER` and `DROP` create and change the structure of a database: tables, columns, indexes, views and schemas.
+
+   SQL commands are grouped by what they work on. DDL works on the **structure** (the schema), not on the data inside. For example:
+
+   ```sql
+   CREATE TABLE Student (id INT PRIMARY KEY, name VARCHAR(50));
+   ALTER TABLE Student ADD email VARCHAR(100);
+   ```
+
+   The first line builds a new table; the second changes its structure by adding a column. Neither line puts any student data in.
+
+   Why the others are wrong:
+   - **(a) DML (Data Manipulation Language):** `INSERT`, `UPDATE`, `DELETE` change the rows inside tables, not the structure.
+   - **(c) BNF (Backus-Naur Form):** a notation for writing the grammar of programming languages; it is not an SQL statement type.
+   - **(d) None of these:** wrong, because DDL is correct.
+
+   **Remember for the exam**
+
+   | Group | Full form | Commands |
+   |---|---|---|
+   | DDL | Data Definition Language | CREATE, ALTER, DROP, TRUNCATE, RENAME |
+   | DML | Data Manipulation Language | INSERT, UPDATE, DELETE |
+   | DQL | Data Query Language | SELECT |
+   | DCL | Data Control Language | GRANT, REVOKE |
+   | TCL | Transaction Control Language | COMMIT, ROLLBACK, SAVEPOINT |
+
+   - DDL commands auto-commit in most databases, so they cannot be rolled back.
+   - The database's structure description is stored in the *data dictionary*.
+
+   </details>
+
+23. **Which of the following is not a DDL statement?[ নিচের কোনটি একটি DDL স্টেটমেন্ট নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+   (a) Create  
+   (b) Alter  
+   (c) Drop  
+   (d) Select
+
+   answer: d — Select  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Select.** `SELECT` only reads data from tables, so it is a query (DQL, often counted under DML), not a DDL statement. `CREATE`, `ALTER` and `DROP` are all DDL.
+
+   *DDL (Data Definition Language)* is the part of SQL that defines or changes the **structure** of database objects. `SELECT` does not change any structure; it just returns rows:
+
+   ```sql
+   SELECT name FROM Student WHERE id = 5;
+   ```
+
+   Why the others are DDL (so they are wrong choices):
+   - **(a) Create:** makes a new database object, e.g. `CREATE TABLE`.
+   - **(b) Alter:** changes an existing object's structure, e.g. adds or drops a column.
+   - **(c) Drop:** removes the whole object, structure and data, from the database.
+
+   Some books put `SELECT` in DML and others give it its own group, DQL (Data Query Language). Either way, it is not DDL.
+
+   **Remember for the exam**
+   - DDL: CREATE, ALTER, DROP, TRUNCATE, RENAME, COMMENT.
+   - DML: INSERT, UPDATE, DELETE (MERGE in some systems).
+   - DQL: SELECT. DCL: GRANT, REVOKE. TCL: COMMIT, ROLLBACK, SAVEPOINT.
+   - `DROP` removes the table itself; `TRUNCATE` (DDL) removes all rows but keeps the table and cannot be rolled back in most systems; `DELETE` (DML) removes chosen rows and can be rolled back.
+
+   </details>
+
+24. **Which clause is required in an SQL query for getting information from a database?[ ডাটাবেজ থেকে তথ্য পাওয়ার জন্য SQL কুয়েরিতে কোন ক্লজটি প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
+   (a) Update  
+   (b) Select  
+   (c) Create  
+   (d) Isolation
+
+   answer: b — Select  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Select.** The **SELECT** clause is required in every SQL query that reads data from a database, because it names the columns you want back.
+
+   **SQL** (Structured Query Language) is the language used to talk to relational databases. A *query* is a request for data. The basic shape is:
+
+   ```sql
+   SELECT name, salary
+   FROM employees
+   WHERE salary > 50000;
+   ```
+
+   Here `SELECT` lists the columns, `FROM` names the table and `WHERE` filters rows. `SELECT` returns a *result set* — a set of rows from one or more tables. Without `SELECT`, nothing is retrieved.
+
+   **Why the other options are wrong:**
+   - **Update** — changes existing data; it does not retrieve it.
+   - **Create** — makes a new database object such as a table (`CREATE TABLE`).
+   - **Isolation** — not a clause; it is the "I" in ACID, a property of transactions.
+
+   **Remember for the exam:**
+
+   | Command | Category | Job |
+   |---|---|---|
+   | SELECT | DQL / DML | read data |
+   | INSERT, UPDATE, DELETE | DML | change data |
+   | CREATE, ALTER, DROP, TRUNCATE | DDL | change structure |
+   | GRANT, REVOKE | DCL | permissions |
+   | COMMIT, ROLLBACK | TCL | transactions |
+
+   - Clause order: `SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY`.
+
+   </details>
+
+25. **Query.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 381]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: cannot be determined.** The question text here is only the single word "Query." The actual task — most likely a set of tables with SQL queries to write — was lost when the paper was copied, so no answer can be given.
+
+   For written exams of this kind (BUET-set papers for power and gas companies), a "Query" question usually gives one or more tables and asks for SQL statements. The patterns most often asked are:
+
+   ```sql
+   -- select with a condition
+   SELECT name, salary FROM Employee WHERE dept = 'Sales';
+
+   -- count rows per group
+   SELECT dept, COUNT(*) FROM Employee GROUP BY dept;
+
+   -- filter on a group total
+   SELECT dept FROM Employee GROUP BY dept HAVING COUNT(*) >= 5;
+
+   -- join two tables
+   SELECT e.name, d.dept_name
+   FROM Employee e JOIN Department d ON e.dept_id = d.dept_id;
+
+   -- second highest salary
+   SELECT MAX(salary) FROM Employee
+   WHERE salary < (SELECT MAX(salary) FROM Employee);
+   ```
+
+   **Remember for the exam**
+
+   - Order of clauses: `SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY`.
+   - `WHERE` filters rows before grouping; `HAVING` filters groups after grouping, so aggregates like `COUNT` and `SUM` go in `HAVING`.
+   - `INNER JOIN` keeps only matching rows; `LEFT JOIN` keeps all rows of the left table.
+
+   </details>
+
+26. **Which of the following provides the ability to query information from the database and insert tuples into, delete tuples from, and modify tuples in the database?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) DML (Data Manipulation Language)  
    (b) DDL (Data Definition Language)  
    (c) Query  
@@ -741,7 +933,7 @@
 
    </details>
 
-22. **Which one of the followings sorts rows in SQL?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
+27. **Which one of the followings sorts rows in SQL?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
    a) SORT BY  
    b) ALIGN BY  
    c) ORDER BY  
@@ -771,7 +963,7 @@
 
    </details>
 
-23. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL 2023 nipu bhai mcq 345]*  
+28. **CREATE TABLE employee (name VARCHAR, id INTEGER) –What type of statement is this?** *[NPCBL 2023 nipu bhai mcq 345]*  
    (a) DML  
    (b) DDL  
    (c) View  
@@ -799,7 +991,7 @@
 
    </details>
 
-24. **CREATE TABLE employee (name VARCHAR, id INTEGER). What type of statement is this?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+29. **CREATE TABLE employee (name VARCHAR, id INTEGER). What type of statement is this?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) DML  
    b) DDL  
    c) View  
@@ -830,7 +1022,7 @@
 
    </details>
 
-25. **Which one of the following sorts rows in SQL?** *[NPCBL (Software) 2023 nipu bhai mcq 347], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+30. **Which one of the following sorts rows in SQL?** *[NPCBL (Software) 2023 nipu bhai mcq 347], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    (a) SORT BY  
    (b) ALIGN BY  
    (c) ORDER BY  
@@ -862,7 +1054,7 @@
 
    </details>
 
-26. **To remove a relational table from SQL database, we use ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+31. **To remove a relational table from SQL database, we use ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) Delete  
    (খ) Purge  
    (গ) Remove  
@@ -892,7 +1084,7 @@
 
    </details>
 
-27. **Which of the following command is a type of Data Definition language command?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+32. **Which of the following command is a type of Data Definition language command?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
     a) Create  
     b) Update  
     c) Deleted  
@@ -921,7 +1113,7 @@
 
    </details>
 
-28. **Which one is the correct SQL statement to find the second highest mark from STUDENT database contains the marks of all students?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+33. **Which one is the correct SQL statement to find the second highest mark from STUDENT database contains the marks of all students?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Select MAX(marks) from *STUDENT* WHERE marks NOT IN (select MAX(marks) from *STUDENT*  
    b) Select MAX(marks) from *STUDENT* WHERE marks IN (select MAX(marks) from *STUDENT*  
    c) select MAX(marks) from *STUDENT*  
@@ -957,7 +1149,7 @@
 
    </details>
 
-29. **Let transaction T1 has obtained a shared mode lock S on data item Q and transaction T2 has obtained an exclusive mode lock X on data item R. Consider the following statement. I: T1 can read Q but cannot write Q. II: T2 can read R but cannot write R. Which of the above statements is / are valid?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+34. **Let transaction T1 has obtained a shared mode lock S on data item Q and transaction T2 has obtained an exclusive mode lock X on data item R. Consider the following statement. I: T1 can read Q but cannot write Q. II: T2 can read R but cannot write R. Which of the above statements is / are valid?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
     a) Only I  
     b) Only II  
     c) Both I and II  
@@ -993,7 +1185,7 @@
 
    </details>
 
-30. **Which of the following is not a DDL command?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+35. **Which of the following is not a DDL command?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
    a) Create  
    b) Drop  
    c) Alter  
@@ -1026,7 +1218,7 @@
 
    </details>
 
-31. **When three or more AND & OR conditions are combined, it is easier to use the SQL keyword(s):** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+36. **When three or more AND & OR conditions are combined, it is easier to use the SQL keyword(s):** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) LIKE only  
    b) IN only  
    c) NOT IN only  
@@ -1069,7 +1261,7 @@
 
    </details>
 
-32. **How to select all data from student table starting the name from letter 'r'?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+37. **How to select all data from student table starting the name from letter 'r'?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) SELECT * FROM student WHERE name LIKE 'r%';  
    b) SELECT * FROM student WHERE name LIKE '%r%';  
    c) SELECT * FROM student WHERE name LIKE '%r';  
@@ -1109,7 +1301,7 @@
 
    </details>
 
-33. **Which of the following are the five built-in functions provided by SQL?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
+38. **Which of the following are the five built-in functions provided by SQL?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
    a) COUNT, SUM, AVG, MAX, MIN  
    b) SUM, AVG, MIN, MAX, MULT  
    c) SUM, AVG, MULT, DIV, MIN  
@@ -1150,7 +1342,7 @@
 
    </details>
 
-34. **What will be the output of the following SQL "Select ROUND (232.420, -2) AS Round Value?** *[Senior Officer (IT) 2021 nipu bhai mcq 366], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+39. **What will be the output of the following SQL "Select ROUND (232.420, -2) AS Round Value?** *[Senior Officer (IT) 2021 nipu bhai mcq 366], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
    (a) 240  
    (b) 200  
    (c) 233  
@@ -1193,7 +1385,7 @@
 
    </details>
 
-35. **Consider the following “staff” table** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*  
+40. **Consider the following “staff” table** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)]*  
    | staff_name | staff_dep | city |  
    |---|---|---|  
    | Riaz | CSE | Dhaka |  
@@ -1239,7 +1431,7 @@
 
    </details>
 
-36. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 349]*  
+41. **উল্লেখিত কোনটি Database aggregate এর function?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 349]*  
    A) where  
    B) sum  
    C) select  
@@ -1280,7 +1472,7 @@
 
    </details>
 
-37. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
+42. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
    A) BETWEEN  
    B) ANY  
    C) IN  
@@ -1326,7 +1518,7 @@
 
    </details>
 
-38. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 124]*  
+43. **নিচের কোনটি Database তুলনা করার কাজে ব্যবহার হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 124]*  
    (a) BETWEEN  
    (b) ANY  
    (c) IN  
@@ -1372,7 +1564,7 @@
 
    </details>
 
-39. **Which one is the data control language (DCL) in SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 366]*  
+44. **Which one is the data control language (DCL) in SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 366]*  
    (a) insert  
    (b) create  
    (c) drop  
@@ -1415,7 +1607,7 @@
 
    </details>
 
-40. **What is wrong statements for SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
+45. **What is wrong statements for SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
    a) Non-procedural language  
    b) Input can be several tables  
    c) Output is always a single table  
@@ -1449,7 +1641,7 @@
 
    </details>
 
-41. **We can create a “View” of a relation using the “create view_name” command in SQL analyze the following information about view and find which option is correct-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+46. **We can create a “View” of a relation using the “create view_name” command in SQL analyze the following information about view and find which option is correct-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) View is not visible to user  
    b) It is not a virtual table  
    c) It is not a part of the logical model  
@@ -1487,7 +1679,7 @@
 
    </details>
 
-42. **Which one is the Data Control Language (DCL) in SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+47. **Which one is the Data Control Language (DCL) in SQL?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) Insert  
    b) Create  
    c) Drop  
@@ -1527,7 +1719,7 @@
 
    </details>
 
-43. **Look at the following "stuff" table. What should be the query to get output like "Riaz (CSE)" from the stuff table?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*
+48. **Look at the following "stuff" table. What should be the query to get output like "Riaz (CSE)" from the stuff table?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*
    | stuff_name | stuff_dept | City |
    |---|---|---|
    | Riaz | CSE | Dhaka |
@@ -1573,7 +1765,7 @@
 
    </details>
 
-44. **What is the advantage of using ‘case’ while doing the update operation?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
+49. **What is the advantage of using ‘case’ while doing the update operation?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
    a) No proper sequence is required to maintain.  
    b) It is much easier to write code with ‘case’ keyword.  
    c) Update with ‘case’ provides significant time improvement.  
@@ -1616,7 +1808,7 @@
 
    </details>
 
-45. **What is the maximum length of the “varchar” in the database?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
+50. **What is the maximum length of the “varchar” in the database?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
    a) 35000  
    b) 100  
    c) 65535  
@@ -1650,7 +1842,7 @@
 
    </details>
 
-46. **Which is not the steps of SQL Query processing?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+51. **Which is not the steps of SQL Query processing?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
    a) Parsing  
    b) Translation  
    c) Optimization  
@@ -1684,7 +1876,7 @@
 
    </details>
 
-47. **Which one is database language?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+52. **Which one is database language?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) DDL  
    B) DML  
    C) Both A & B  
@@ -1719,7 +1911,7 @@
 
    </details>
 
-48. **Which one is design language?** *[BREB 2019 nipu bhai mcq 345]*  
+53. **Which one is design language?** *[BREB 2019 nipu bhai mcq 345]*  
    (a) DDL  
    (b) DML  
    (c) Both a & b  
@@ -1758,7 +1950,7 @@
 
    </details>
 
-49. **The result of a SQL SELECT statement is a ________.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 347]*  
+54. **The result of a SQL SELECT statement is a ________.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 347]*  
    (a) file  
    (b) report  
    (c) table  
@@ -1791,7 +1983,7 @@
 
    </details>
 
-50. **In SQL, the-------command is used to recompile a view.** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 349]*  
+55. **In SQL, the-------command is used to recompile a view.** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 349]*  
    (a) COMPILE VIEW  
    (b) DEFINE VIEW  
    (c) ALTER VIEW  
@@ -1831,7 +2023,7 @@
 
    </details>
 
-51. **In SQL, the ________ command is used to recompile a view.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+56. **In SQL, the ________ command is used to recompile a view.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) COMPILE VIEW  
    B) DEFINE VIEW  
    C) ALTER VIEW  
@@ -1871,7 +2063,7 @@
 
    </details>
 
-52. **In SQL, aggregate functions can be used in the select list or the -------clause of a select Statement or subquery. They cannot be used in a--------clause.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 352], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+57. **In SQL, aggregate functions can be used in the select list or the -------clause of a select Statement or subquery. They cannot be used in a--------clause.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 352], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    (a) where, having  
    (b) having, where  
    (c) group by, having  
@@ -1916,7 +2108,7 @@
 
    </details>
 
-53. **To remove the duplicate rows from the result of an SQL Select statement, the -- qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 350], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+58. **To remove the duplicate rows from the result of an SQL Select statement, the -- qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 350], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    (a) Only  
    (b) distinct  
    (c) Unique  
@@ -1948,7 +2140,7 @@
 
    </details>
 
-54. **All of the following logical connectives are included in SQL except—** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 347], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+59. **All of the following logical connectives are included in SQL except—** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 347], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    (a) AND  
    (b) OR  
    (c) NOR  
@@ -1984,7 +2176,7 @@
 
    </details>
 
-55. **A major challenge in mixing SQL with a general-purpose language is mismatching in the ----** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 348], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+60. **A major challenge in mixing SQL with a general-purpose language is mismatching in the ----** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 348], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
    (a) Definition of data  
    (b) Manipulation of data  
    (c) Execution of data  
@@ -2021,7 +2213,7 @@
 
    </details>
 
-56. **The SQL statement that requires or reads data from the table is-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+61. **The SQL statement that requires or reads data from the table is-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) Select  
    B) Read  
    C) Query  
@@ -2057,7 +2249,7 @@
 
    </details>
 
-57. **Which of the following logical connectives is not included in SQL?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
+62. **Which of the following logical connectives is not included in SQL?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
    A) AND  
    B) OR  
    C) NOR  
@@ -2093,7 +2285,7 @@
 
    </details>
 
-58. **To remove the duplicate rows from the result of an SQL Select statement, the---- qualifier specified include.** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)]*  
+63. **To remove the duplicate rows from the result of an SQL Select statement, the---- qualifier specified include.** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)]*  
    A) only  
    B) distinct  
    C) unique  
@@ -2125,7 +2317,7 @@
 
    </details>
 
-59. **In SQL, aggregate functions can be used in the select list or the ________ clause of a select statement or subquery. They cannot be used in a ________ clause.** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
+64. **In SQL, aggregate functions can be used in the select list or the ________ clause of a select statement or subquery. They cannot be used in a ________ clause.** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
    A) Where, having  
    B) Having, where  
    C) Group by, Having  
@@ -2170,7 +2362,7 @@
 
    </details>
 
-60. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 345], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 345]*  
+65. **Create table employee (name varchar, id integer). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 345], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 345]*  
    (a) DML  
    (b) DDL  
    (c) View  
@@ -2201,7 +2393,7 @@
 
    </details>
 
-61. **CREATE TABLE EMPLOYEE (NAME VARCHAR, ID INTEGER). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 366]*  
+66. **CREATE TABLE EMPLOYEE (NAME VARCHAR, ID INTEGER). What type of statement is this?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 366]*  
    (a) DML  
    (b) DDL  
    (c) View  
@@ -2240,7 +2432,7 @@
 
    </details>
 
-62. **To remove the duplicate rows from the result of an SQL Select statement, the ------ qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 366]*  
+67. **To remove the duplicate rows from the result of an SQL Select statement, the ------ qualifier specified include.** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 366]*  
    (a) Only  
    (b) distinct  
    (c) Unique  
@@ -2277,7 +2469,7 @@
 
    </details>
 
-63. **What type of statement is the following?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*
+68. **What type of statement is the following?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*
    ```sql
    CREATE TABLE employee (name varchar, id integer);
    ```
@@ -2319,7 +2511,7 @@
 
    </details>
 
-64. **The ________ clause is used to list the attributes desired in the result of a query.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+69. **The ________ clause is used to list the attributes desired in the result of a query.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    A) Where  
    B) Select  
    C) From  
@@ -2363,7 +2555,7 @@
 
    </details>
 
-65. **The result of a SQL SELECT statement is a ----** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+70. **The result of a SQL SELECT statement is a ----** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) Report  
    B) form  
    C) file  
@@ -2399,7 +2591,7 @@
 
    </details>
 
-66. **The SQL statement that queries or reads data from a table is --** *[ICB Assistant Programmer 2017 nipu bhai mcq 345]*  
+71. **The SQL statement that queries or reads data from a table is --** *[ICB Assistant Programmer 2017 nipu bhai mcq 345]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
@@ -2433,7 +2625,7 @@
 
    </details>
 
-67. **The SQL statement that queries or reads data from a table is —** *[ICB Assistant Programmer 2017 nipu bhai mcq 366]*  
+72. **The SQL statement that queries or reads data from a table is —** *[ICB Assistant Programmer 2017 nipu bhai mcq 366]*  
    (a) SELECT  
    (b) READ  
    (c) QUERY  
@@ -2469,7 +2661,7 @@
 
    </details>
 
-68. **In SQL, the ________ command is used to recompile a view.** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+73. **In SQL, the ________ command is used to recompile a view.** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) COMPLTE VIEW  
    B) DEFINE VIEW  
    C) ALTER VIEW  
@@ -2509,7 +2701,7 @@
 
    </details>
 
-69. **What is the full meaning of SQL?** *[BREB 2016 nipu bhai mcq 346], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+74. **What is the full meaning of SQL?** *[BREB 2016 nipu bhai mcq 346], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    (a) Search and Query Language  
    (b) Simulation for Query Language  
    (c) Standard Query Language  
@@ -2539,7 +2731,7 @@
 
    </details>
 
-70. **You run a SELECT statement and multiple duplicate values are retrieved. What keyword can you use to retrieve only the non-duplicate data?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+75. **You run a SELECT statement and multiple duplicate values are retrieved. What keyword can you use to retrieve only the non-duplicate data?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
    a. DUPLICATE  
    b. SEPARATE  
    c. DISTINCT  
@@ -2573,7 +2765,81 @@
 
    </details>
 
-71. **Which will delete all records from a table while keeping the table structure?** *[49th Special BCS nipu bhai mcq 365]*  
+76. **Which SQL keyword is used to sort the result set?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)], [nipu bhai mcq 353]*  
+   a. ORDER  
+   b. SORT  
+   c. ORDER BY  
+   d. SORT BY
+
+   answer: c — ORDER BY  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ORDER BY.** The `ORDER BY` clause sorts the rows of a query's result.
+
+   `ORDER BY` is written at the end of a `SELECT`. It sorts in **ascending** order (`ASC`) by default. Add `DESC` for descending order. You can sort by more than one column; the second column breaks ties in the first.
+
+   ```sql
+   SELECT name, salary
+   FROM employee
+   ORDER BY salary DESC, name ASC;
+   ```
+
+   **Why the other options are wrong:**
+
+   - **(a) ORDER** - incomplete; the keyword `BY` is required.
+   - **(b) SORT** and **(d) SORT BY** - not SQL keywords for sorting a result set.
+
+   **Remember for the exam:**
+
+   - Default order is `ASC`.
+   - Clause order when writing: `SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY`.
+   - Logical order of execution: `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`, so `ORDER BY` can use column aliases from `SELECT`.
+   - `GROUP BY` groups rows; `ORDER BY` only sorts them.
+   - You can sort by column position too: `ORDER BY 2` sorts by the second selected column.
+
+   </details>
+
+77. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
+   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
+   c. INSERT INTO Person ('Olsen') INTO LastName  
+   d. INSERT INTO Persons (LastName= 'Olsen')
+
+   answer: a — INSERT INTO Persons(LastName) VALUES('Olsen')  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) INSERT INTO Persons(LastName) VALUES('Olsen').** The column names go inside brackets after the table name, and the matching values go inside brackets after `VALUES`.
+
+   The general form of `INSERT` is:
+
+   ```sql
+   INSERT INTO table_name (column1, column2, ...)
+   VALUES (value1, value2, ...);
+   ```
+
+   Here we fill only one column, `LastName`, so we list just that column and give one value, `'Olsen'`. Text values are written inside single quotes. Columns not listed get their default value or NULL.
+
+   **Why the other options are wrong:**
+
+   - **(b)** swaps the roles: `Olsen` is placed where a column name should be, and `'LastName'` is placed as the value.
+   - **(c)** uses the wrong table name (`Person`), puts a value in the column list, and uses `INTO` twice. That is not valid SQL.
+   - **(d)** `(LastName = 'Olsen')` is the style of `UPDATE ... SET`, not `INSERT`. There is no `VALUES` clause.
+
+   **Remember for the exam:**
+
+   - Insert into all columns: `INSERT INTO Persons VALUES (1, 'Olsen', 'Ola');` - values must follow the table's column order.
+   - Insert several rows: `INSERT INTO t (a) VALUES (1), (2), (3);`
+   - Copy rows from another table: `INSERT INTO t2 SELECT * FROM t1;`
+   - Change data: `UPDATE Persons SET LastName = 'Olsen' WHERE id = 1;`
+   - Remove rows: `DELETE FROM Persons WHERE id = 1;`
+
+   </details>
+
+78. **Which will delete all records from a table while keeping the table structure?** *[49th Special BCS nipu bhai mcq 365]*  
    (a) ALTER  
    (b) DELETE  
    (c) DROP  
@@ -2611,7 +2877,7 @@
 
    </details>
 
-72. **Which of the following will delete all records from the table with the table structure?** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+79. **Which of the following will delete all records from the table with the table structure?** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) ALTER  
    (b) DELETE  
    (c) DROP  
@@ -3160,315 +3426,9 @@
 
    </details>
 
-### Off-topic / Misplaced (DBMS & Relational Concepts) (8)
+## DBMS Concepts & Architecture (42)
 
-1. **The ________ operation, denoted by -, allows us to find tuples that are in one relation but are not in another.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
-   a) Union  
-   b) Set-difference  
-   c) Difference  
-   d) Intersection
-
-   answer: b — Set-difference  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) Set-difference.** The set-difference operation, written $R - S$, gives the tuples (rows) that are in relation *R* but not in relation *S*.
-
-   **Relational algebra** is the formal set of operations used to query relations (tables). Set difference is one of its six *basic* operators. For example, if `FRENCH` holds the students who learn French and `GERMAN` holds those who learn German, then
-
-   $\pi_{name}(FRENCH) - \pi_{name}(GERMAN)$
-
-   gives the students who learn French but not German. Like union, set difference works only on **union-compatible** relations: both must have the same number of attributes, with matching domains (data types). Note that $R - S$ is not the same as $S - R$.
-
-   ![Tree of relational algebra operators: basic operators select, project, union, set difference, Cartesian product, rename; derived operators join, intersection, division](images/database-relational-algebra-operators.webp)
-   *Figure: Basic and derived operators of relational algebra. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **a) Union** ($\cup$) gives tuples that are in *either* relation, not "in one but not the other".
-   - **c) Difference** sounds close, but the standard textbook name of the `-` operation is *set-difference*; it is the exact term the question (taken from Silberschatz's textbook) expects.
-   - **d) Intersection** ($\cap$) gives tuples that are in *both* relations.
-
-   **Remember for the exam**
-
-   | Operator | Symbol | Basic / derived |
-   |---|---|---|
-   | Select | $\sigma$ | basic (filters rows) |
-   | Project | $\pi$ | basic (chooses columns) |
-   | Union | $\cup$ | basic |
-   | Set difference | $-$ | basic |
-   | Cartesian product | $\times$ | basic |
-   | Rename | $\rho$ | basic |
-   | Intersection | $\cap$ | derived: $R \cap S = R - (R - S)$ |
-   | Join | $\bowtie$ | derived |
-   | Division | $\div$ | derived |
-
-   - In SQL, set difference is `EXCEPT` (Oracle: `MINUS`).
-
-   </details>
-
-2. **Assume that in a table named “student” the cgpa is calculated using the all course’s gpa. What kind of attribute cgpa is?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953]*  
-   a) Multivalued  
-   b) Derived  
-   c) Simple  
-   d) Composite
-
-   answer: b — Derived  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) Derived.** CGPA is not entered directly; it is calculated from the GPAs of all the courses, so it is a **derived attribute**.
-
-   In the ER (Entity-Relationship) model, an *attribute* is a property of an entity, such as a student's name or roll number. A **derived attribute** is one whose value can be worked out from other stored attributes. The classic example is *Age*, which can be computed from *Date of Birth*. The attribute it is computed from (DOB, or here the course GPAs) is called a **stored attribute**. In an ER diagram a derived attribute is drawn as a **dashed (dotted) ellipse**.
-
-   ![ER diagram of the Student entity with attributes roll_no (underlined), name, DOB and Age drawn as a dashed ellipse](images/database-er-derived-attribute-age.jpg)
-   *Figure: Age is a derived attribute (dashed ellipse) computed from DOB. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **a) Multivalued** means one entity can have many values, such as several phone numbers. A student has only one CGPA.
-   - **c) Simple** means the attribute cannot be divided and is stored as it is. CGPA is not stored independently; it depends on other values.
-   - **d) Composite** means the attribute splits into parts, such as Name → First, Middle, Last. CGPA does not split into parts.
-
-   **Remember for the exam**
-
-   | Attribute type | Meaning | Example | ER symbol |
-   |---|---|---|---|
-   | Simple | cannot be divided | Roll no | plain ellipse |
-   | Composite | made of sub-parts | Name, Address | ellipse with child ellipses |
-   | Single-valued | one value | Age | plain ellipse |
-   | Multivalued | many values | Phone numbers | double ellipse |
-   | Derived | computed from others | Age, CGPA | dashed ellipse |
-   | Key | identifies the entity | Student ID | underlined name |
-
-   </details>
-
-3. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
-   A) Primary Key  
-   B) Foreign Key  
-   C) Entity  
-   D) Relation
-
-   answer: A — Primary Key  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) Primary Key.** A *primary key* is the column (or set of columns) whose value must be **unique** and **not NULL** in every row, so it guarantees that each row in the table can be told apart.
-
-   When a column is declared as the primary key, the database refuses any `INSERT` or `UPDATE` that would repeat an existing key value or leave it empty. That is how uniqueness of rows (called *entity integrity*) is enforced.
-
-   ```sql
-   CREATE TABLE student (
-     roll_no INT PRIMARY KEY,   -- unique and NOT NULL
-     name    VARCHAR(50)
-   );
-   ```
-
-   **Why the other options are wrong**
-
-   - **B) Foreign Key** links a column to the primary key of another table (*referential integrity*). It can repeat and can be NULL, so it does not ensure uniqueness.
-   - **C) Entity** is a real-world thing (a student, a book) that a table describes, not a rule.
-   - **D) Relation** is the formal name of a table itself, not a uniqueness rule.
-
-   **Remember for the exam**
-
-   - Primary key: unique + NOT NULL; only **one** per table (it may span several columns = composite key).
-   - `UNIQUE` constraint: unique but allows NULL (in most DBMSs); a table can have many.
-   - Candidate key: any minimal set of columns that could be the primary key.
-   - Foreign key: duplicates and NULLs allowed; enforces referential integrity.
-   - Primary key enforces *entity integrity*.
-
-   </details>
-
-4. **What is a tuple?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. Another name for a table in an RDBMS  
-   b. A row or record in a database table  
-   c. An attribute attached to a record  
-   d. Another name for the key linking different table in a database
-
-   answer: b — A row or record in a database table  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b. A row or record in a database table.** In the relational model, a **tuple** is one row of a relation (table); it holds the values of one record, such as one student.
-
-   The relational model, proposed by E. F. Codd, uses formal names for the parts of a table. A *relation* is the table, an *attribute* is a column, and a *tuple* is a row. For example, in a STUDENT table, the row `(101, 'Rahim', 21)` is one tuple.
-
-   ![STUDENT relation showing domains above each column, attributes, tuples, degree and cardinality](images/database-relational-model-terminology.webp)
-   *Figure: Domains, attributes, tuples, degree and cardinality of a relation. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **a.** Another name for a table is a **relation**, not a tuple.
-   - **c.** A property attached to a record (a column) is an **attribute**.
-   - **d.** The key that links different tables is a **foreign key**.
-
-   **Remember for the exam**
-
-   | Relational term | Common term |
-   |---|---|
-   | Relation | Table |
-   | Tuple | Row / record |
-   | Attribute | Column / field |
-   | Domain | Set of allowed values of an attribute |
-   | Degree (arity) | Number of attributes (columns) |
-   | Cardinality | Number of tuples (rows) |
-   | Relation schema | Table name + attribute list |
-   | Relation instance | The rows present at one moment |
-
-   </details>
-
-5. **The primary key is selected from the ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. Candidate keys  
-   b. Composite keys  
-   c. Determinants  
-   d. Foreign keys
-
-   answer: a — Candidate keys  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a. Candidate keys.** The database designer looks at all the candidate keys of a table and picks one of them to be the primary key.
-
-   A **super key** is any set of columns that can uniquely identify a row, even if it has extra columns. A **candidate key** is a *minimal* super key: remove any column from it and it can no longer identify rows uniquely. A table may have several candidate keys. For example, a STUDENT table may have both `roll_no` and `nid_no` as candidate keys. The designer chooses one (say `roll_no`) as the **primary key**; the ones not chosen are called **alternate keys**.
-
-   ![Nested ovals showing that every primary key is a candidate key and every candidate key is a super key](images/database-super-candidate-primary-key.jpg)
-   *Figure: Every primary key is a candidate key, and every candidate key is a super key. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **b. Composite keys** are keys made of two or more columns. A primary key *may* be composite, but it is chosen from the candidate keys, not from composite keys as a group.
-   - **c. Determinants** are the left-hand side of a functional dependency (in X → Y, X is the determinant). This is a normalization term.
-   - **d. Foreign keys** refer to the primary key of another table; they can repeat and be NULL, so they cannot be the primary key source.
-
-   **Remember for the exam**
-
-   - Primary key ⊆ Candidate keys ⊆ Super keys.
-   - Alternate key = candidate key − primary key.
-   - Every table has at least one candidate key; only one primary key.
-   - Primary key: unique + NOT NULL.
-   - With *n* attributes, the maximum number of super keys is $2^n - 1$.
-
-   </details>
-
-6. **A transaction for which all committed changes are permanent is called ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. Atomic  
-   b. Consistent  
-   c. Isolated  
-   d. Durable
-
-   answer: d — Durable  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: d. Durable.** *Durability* means that once a transaction is committed, its changes are permanent and survive any later failure, such as a power cut or system crash.
-
-   A **transaction** is a group of database operations that must be treated as one unit, like moving money from account A to account B. Every reliable transaction follows the four **ACID** properties. For durability, the DBMS writes the committed changes to a log on disk (stable storage). If the system crashes, the *recovery manager* uses this log to redo the committed work, so nothing committed is lost.
-
-   ![ACID properties: A = Atomicity (all or nothing), C = Consistency (valid state), I = Isolation (transactions do not affect each other), D = Durability (permanent after commit)](images/database-acid-properties.webp)
-   *Figure: The four ACID properties. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **a. Atomic** means "all or nothing": either every operation of the transaction happens or none does. It is about completeness, not permanence.
-   - **b. Consistent** means a transaction takes the database from one valid state to another, obeying all rules (for example, total money stays the same).
-   - **c. Isolated** means transactions running at the same time do not see each other's unfinished changes.
-
-   **Remember for the exam**
-
-   | Property | Key idea | Ensured by |
-   |---|---|---|
-   | Atomicity | all or nothing | Transaction manager (undo / rollback) |
-   | Consistency | valid state to valid state | Application programmer + constraints |
-   | Isolation | no interference | Concurrency control manager (locks) |
-   | Durability | committed = permanent | Recovery manager (logs, redo) |
-
-   </details>
-
-7. **Which of the following locks the item from access of any type?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. Implicit lock  
-   b. Explicit lock  
-   c. Exclusive lock  
-   d. Shared lock
-
-   answer: c — Exclusive lock  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c. Exclusive lock.** An *exclusive lock* (X-lock, or write lock) lets only the transaction holding it read and write the item; every other transaction is blocked from any kind of access (no read, no write) until the lock is released.
-
-   A **lock** is a flag that a transaction puts on a data item to control who else may use it at the same time. This is how a DBMS does *concurrency control* (keeping many simultaneous transactions safe). There are two main lock modes:
-
-   - **Shared lock (S-lock, read lock):** the holder may only read. Many transactions can hold an S-lock on the same item together.
-   - **Exclusive lock (X-lock, write lock):** the holder may read and write. No other transaction can get any lock on that item.
-
-   **Lock compatibility matrix**
-
-   | Held \ Requested | Shared (S) | Exclusive (X) |
-   |---|---|---|
-   | Shared (S) | granted | wait |
-   | Exclusive (X) | wait | wait |
-
-   **Why the other options are wrong**
-
-   - **a. Implicit lock** is a lock the DBMS places automatically (for example, on a row being updated). The word describes *how* the lock is set, not how strict it is.
-   - **b. Explicit lock** is a lock the user asks for with a command such as `LOCK TABLE`. Again, it describes how the lock is set.
-   - **d. Shared lock** still lets other transactions read the item, so it does not block access of every type.
-
-   **Remember for the exam**
-
-   - S-lock = read only, many holders; X-lock = read + write, one holder.
-   - **Two-Phase Locking (2PL):** a growing phase (only get locks) then a shrinking phase (only release locks); it ensures conflict serializability.
-   - **Strict 2PL** holds all X-locks until commit/abort, avoiding cascading rollbacks.
-   - 2PL can still cause **deadlock**.
-
-   </details>
-
-8. **Microsoft Access is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. RDBMS  
-   b. OODBMS  
-   c. ORDBMS  
-   d. All of these
-
-   answer: a — RDBMS  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a. RDBMS.** Microsoft Access is a *relational database management system*: it stores data in tables made of rows and columns and links those tables with primary and foreign keys.
-
-   An **RDBMS** is software that manages data using the relational model, where data lives in related tables and is queried with SQL. Access is a desktop RDBMS from Microsoft, first released in 1992. It uses the **Access Database Engine (ACE)**, formerly called the **Jet** engine, and adds a graphical interface with tables, queries, forms, reports, macros and modules. Its files use the extensions `.accdb` (newer) and `.mdb` (older).
-
-   **Why the other options are wrong**
-
-   - **b. OODBMS** (Object-Oriented DBMS) stores data as objects with methods, like objects in Java or C++ (examples: db4o, ObjectDB). Access does not store objects this way.
-   - **c. ORDBMS** (Object-Relational DBMS) adds object features such as user-defined types and inheritance to a relational system (examples: PostgreSQL, Oracle). Access has no such features.
-   - **d. All of these** is wrong because Access is only relational.
-
-   **Remember for the exam**
-
-   | Type | Examples |
-   |---|---|
-   | RDBMS | MS Access, MySQL, SQL Server, Oracle, DB2, SQLite |
-   | ORDBMS | PostgreSQL, Oracle (object features) |
-   | OODBMS | db4o, ObjectDB, Versant |
-   | NoSQL | MongoDB (document), Cassandra (column), Redis (key-value), Neo4j (graph) |
-
-   - MS Access is part of Microsoft Office / Microsoft 365 (Professional editions).
-   - Its four main objects are Tables, Queries, Forms and Reports.
-
-   </details>
-
-## DBMS Concepts & Architecture (43)
-
-### DBMS Concepts, Architecture & Administration (34)
+### DBMS Concepts, Architecture & Administration (36)
 
 1. **Which technique distributes database data across multiple nodes?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Normalization  
@@ -3622,7 +3582,35 @@
 
    </details>
 
-5. **Which level of abstraction specifies the data and relationships between data?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+5. **Data about data is also called—[ ডেটা সম্পর্কে ডেটা (Data about data)—কে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
+   (a) Data store  
+   (b) Data bank  
+   (c) Meta Data  
+   (d) Warehouse
+
+   answer: c — Meta Data  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Meta Data.** *Metadata* means "data about data": information that describes other data, such as its name, type, size, format, owner or creation date.
+
+   **Why it is right:** Take a photo file. The picture itself is the data. The file name, size, date taken and camera model are metadata — they describe the photo. In a database, the table names, column names, data types and constraints are metadata. A DBMS keeps this metadata in its *data dictionary* (also called the system catalog).
+
+   **Why the other options are wrong:**
+   - (a) Data store — any place where data is kept (for example, a file or database). It is not "data about data".
+   - (b) Data bank — a large collection of data, often on one subject. Again, not data about data.
+   - (d) Warehouse (data warehouse) — a large store of historical data, combined from many sources, used for analysis and reporting.
+
+   **Remember for the exam:**
+   - Types of metadata: *descriptive* (title, author, keywords), *structural* (how parts are arranged), *administrative* (file type, creation date, rights).
+   - Data dictionary / system catalog = where a DBMS stores metadata.
+   - Data warehouse → used for OLAP (analysis); a smaller, subject-focused part is a *data mart*.
+   - Data mining = finding hidden patterns in large data.
+
+   </details>
+
+6. **Which level of abstraction specifies the data and relationships between data?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Conceptual Level (Logical Level)
 
    <details>
@@ -3655,7 +3643,7 @@
 
    </details>
 
-6. **Which level of abstraction specifies the data and the relationships between the data?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+7. **Which level of abstraction specifies the data and the relationships between the data?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3686,7 +3674,7 @@
 
    </details>
 
-7. **Which of the following is not a function of a database administrator?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
+8. **Which of the following is not a function of a database administrator?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) Database the design  
    b) Backing up the database  
    c) Query processing  
@@ -3722,7 +3710,7 @@
 
    </details>
 
-8. **Assume that you want to improve database performance and willing to see the amount of swap space. Which command you can use in LINUX OS environment?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+9. **Assume that you want to improve database performance and willing to see the amount of swap space. Which command you can use in LINUX OS environment?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
    a) Lsps -a  
    b) Swapinfo -m  
    c) Swapon -s  
@@ -3766,7 +3754,7 @@
 
    </details>
 
-9. **In oracle to change the DB_Block_size parameter, you need to-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+10. **In oracle to change the DB_Block_size parameter, you need to-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
    a) Re-create the database  
    b) Alter the database  
    c) Move database to temporary  
@@ -3798,7 +3786,7 @@
 
    </details>
 
-10. **Which of the following controls the execution of application program and UI in two tier client/server architecture?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+11. **Which of the following controls the execution of application program and UI in two tier client/server architecture?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
    a) Modulation side  
    b) Server side  
    c) Host side  
@@ -3842,7 +3830,7 @@
 
    </details>
 
-11. **LGWR process writes information into-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
+12. **LGWR process writes information into-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
    a) Database files  
    b) Control Files  
    c) Redo log Files  
@@ -3885,7 +3873,7 @@
 
    </details>
 
-12. **Data integrity problems in a DBMS is caused due to-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+13. **Data integrity problems in a DBMS is caused due to-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
    a) Missing Data  
    b) Data inconsistency  
    c) Data Redundancy  
@@ -3919,7 +3907,7 @@
 
    </details>
 
-13. **A collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints, is known as-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+14. **A collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints, is known as-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
    a) Data organization  
    b) Data Binding  
    c) Data schemas  
@@ -3962,7 +3950,7 @@
 
    </details>
 
-14. **Which is the oracle component that contains the memory structures and background process?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+15. **Which is the oracle component that contains the memory structures and background process?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
    a) Instance  
    b) Server  
    c) SGA  
@@ -4003,7 +3991,7 @@
 
    </details>
 
-15. **The three different application logic components are which of the following?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+16. **The three different application logic components are which of the following?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
    a) Presentation, Client, and Storage  
    b) Presentation, Client, and Processing  
    c) Presentation, Processing, and Storage  
@@ -4047,7 +4035,7 @@
 
    </details>
 
-16. **Of the functions provided by a DBMS. Which of the following is a means for achieving protection for data confidentiality?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+17. **Of the functions provided by a DBMS. Which of the following is a means for achieving protection for data confidentiality?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
    a) Checking referential constraints when the data is updated  
    b) Managing a transaction that combines a series of processes as a logical Unit.  
    c) Managing the data access rights of users.  
@@ -4097,7 +4085,7 @@
 
    </details>
 
-17. **Oracle materialized views or SNAPSHOTS is used-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+18. **Oracle materialized views or SNAPSHOTS is used-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Hiding data from users  
    b) Dynamic data replication  
    c) Table Space Reduction  
@@ -4136,7 +4124,7 @@
 
    </details>
 
-18. **A distributed database has which of the following advantages over a centralized database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+19. **A distributed database has which of the following advantages over a centralized database?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Software cost  
    b) Software complexity  
    c) Slow Response  
@@ -4174,7 +4162,7 @@
 
    </details>
 
-19. **In Oracle DBMS, LGWR process is a-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
+20. **In Oracle DBMS, LGWR process is a-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)]*  
    (a) Foreground Process  
    (b) Background Process  
    (c) High Priority Process  
@@ -4216,7 +4204,7 @@
 
    </details>
 
-20. **In Oracle DBMS, the LGWR process is a** *[Senior Officer (IT) 2021 nipu bhai mcq 366], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
+21. **In Oracle DBMS, the LGWR process is a** *[Senior Officer (IT) 2021 nipu bhai mcq 366], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
    (a) Foreground Process  
    (b) Background Process  
    (c) High Priority Process  
@@ -4250,7 +4238,7 @@
 
    </details>
 
-21. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 366], [nipu bhai mcq clouditorg exam], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+22. **Which one of the following is a No-SQL Database?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 366], [nipu bhai mcq clouditorg exam], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
    (a) MongoDB  
    (b) CasperDB  
    (c) ZBase  
@@ -4291,7 +4279,7 @@
 
    </details>
 
-22. **Which one of the following statements is true with respect to a Database Management System?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
+23. **Which one of the following statements is true with respect to a Database Management System?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
    (a) Super key and candidate keys are similar  
    (b) Candidate keys and Unique Keys are similar  
    (c) Unique Keys and Primary Keys are similar  
@@ -4334,7 +4322,7 @@
 
    </details>
 
-23. **Running the given task in less time by increasing the degree of parallelism in DBMS is called ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
+24. **Running the given task in less time by increasing the degree of parallelism in DBMS is called ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
    a) scale up  
    b) roll up  
    c) speedup  
@@ -4379,7 +4367,7 @@
 
    </details>
 
-24. **First file of database is most useful for_____.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 366]*  
+25. **First file of database is most useful for_____.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 366]*  
    (a) Large scale users  
    (b) Banking  
    (c) Small-group situation  
@@ -4416,7 +4404,7 @@
 
    </details>
 
-25. **The collection of information stored in the database at a particular moment is called-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 955], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
+26. **The collection of information stored in the database at a particular moment is called-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 955], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
    a) Schema  
    b) Instance  
    c) Relation  
@@ -4459,7 +4447,7 @@
 
    </details>
 
-26. **Which of the following term refers to the degree to which data in a database system are accurate and correct?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
+27. **Which of the following term refers to the degree to which data in a database system are accurate and correct?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
    A) Data integrity  
    B) Data security  
    C) Data Validity  
@@ -4503,7 +4491,7 @@
 
    </details>
 
-27. **Which one is an example of DBMS?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+28. **Which one is an example of DBMS?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. MS word  
    B. MS Excel  
    C. C++  
@@ -4541,7 +4529,7 @@
 
    </details>
 
-28. **In the hypermedia database, information bits are stored in the form of:** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
+29. **In the hypermedia database, information bits are stored in the form of:** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
    (a) Cubes  
    (b) Nodes  
    (c) Signals  
@@ -4585,7 +4573,7 @@
 
    </details>
 
-29. **Data directory contains detail of-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+30. **Data directory contains detail of-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) Data structure  
    B) Data flows  
    C) Data store  
@@ -4625,7 +4613,7 @@
 
    </details>
 
-30. **Which of the following terms refers to the degree to which data in a database system are accurate and correct?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+31. **Which of the following terms refers to the degree to which data in a database system are accurate and correct?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) Data integrity  
    B) Data security  
    C) Data validity  
@@ -4669,7 +4657,7 @@
 
    </details>
 
-31. **The following are functions of a DBMS except ________** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+32. **The following are functions of a DBMS except ________** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
    A) creating and processing forms  
    B) creating databases  
    C) processing data  
@@ -4697,7 +4685,42 @@
 
    </details>
 
-32. **RDBMS stands for------** *[SBI 2008 nipu bhai mcq 324]*  
+33. **Microsoft Access is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. RDBMS  
+   b. OODBMS  
+   c. ORDBMS  
+   d. All of these
+
+   answer: a — RDBMS  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. RDBMS.** Microsoft Access is a *relational database management system*: it stores data in tables made of rows and columns and links those tables with primary and foreign keys.
+
+   An **RDBMS** is software that manages data using the relational model, where data lives in related tables and is queried with SQL. Access is a desktop RDBMS from Microsoft, first released in 1992. It uses the **Access Database Engine (ACE)**, formerly called the **Jet** engine, and adds a graphical interface with tables, queries, forms, reports, macros and modules. Its files use the extensions `.accdb` (newer) and `.mdb` (older).
+
+   **Why the other options are wrong**
+
+   - **b. OODBMS** (Object-Oriented DBMS) stores data as objects with methods, like objects in Java or C++ (examples: db4o, ObjectDB). Access does not store objects this way.
+   - **c. ORDBMS** (Object-Relational DBMS) adds object features such as user-defined types and inheritance to a relational system (examples: PostgreSQL, Oracle). Access has no such features.
+   - **d. All of these** is wrong because Access is only relational.
+
+   **Remember for the exam**
+
+   | Type | Examples |
+   |---|---|
+   | RDBMS | MS Access, MySQL, SQL Server, Oracle, DB2, SQLite |
+   | ORDBMS | PostgreSQL, Oracle (object features) |
+   | OODBMS | db4o, ObjectDB, Versant |
+   | NoSQL | MongoDB (document), Cassandra (column), Redis (key-value), Neo4j (graph) |
+
+   - MS Access is part of Microsoft Office / Microsoft 365 (Professional editions).
+   - Its four main objects are Tables, Queries, Forms and Reports.
+
+   </details>
+
+34. **RDBMS stands for------** *[SBI 2008 nipu bhai mcq 324]*  
    (a) Relational Database Management System  
    (b) Rational Development of Bank Management Software  
    (c) Regulation of Database & Management Structure  
@@ -4731,7 +4754,7 @@
 
    </details>
 
-33. **Data —— is the ability to modify a schema definition in a level without affecting the next higher level.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+35. **Data —— is the ability to modify a schema definition in a level without affecting the next higher level.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
    (a) binding  
    (b) abstraction  
    (c) mapping  
@@ -4761,7 +4784,7 @@
 
    </details>
 
-34. **Which one below is an example of a NoSQL database?** *[49th Special BCS nipu bhai mcq 365], [49th Special BCS (Computer Science) nipu bhai mcq 836]*  
+36. **Which one below is an example of a NoSQL database?** *[49th Special BCS nipu bhai mcq 365], [49th Special BCS (Computer Science) nipu bhai mcq 836]*  
    (a) MySQL  
    (b) MongoDB  
    (c) Oracle  
@@ -4971,93 +4994,7 @@
 
    </details>
 
-### Off-topic / Misplaced (3)
-
-1. **The ________ format is usually used to store data.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
-   A) BCD  
-   B) Decimal  
-   C) Hexadecimal  
-   D) Octal
-
-   answer: A — BCD  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) BCD.** Of the four choices, BCD (Binary Coded Decimal) is the one that is an actual storage format; decimal, hexadecimal and octal are only number systems for writing numbers.
-
-   In **BCD**, each decimal digit (0–9) is stored separately in its own 4-bit group. For example, decimal `59` is stored as `0101 1001`. Because every digit is kept as it is, BCD avoids rounding errors in money values and is easy to convert for display. That is why it has been used to store data in business computers, calculators, digital clocks and the COBOL packed-decimal format.
-
-   **Why the other options are wrong:**
-   - B) Decimal — the base-10 system people use; computers cannot store it directly, they need a binary code.
-   - C) Hexadecimal — base-16 shorthand for writing binary; each hex digit stands for 4 bits.
-   - D) Octal — base-8 shorthand for binary; each octal digit stands for 3 bits.
-
-   **Remember for the exam:**
-   - BCD uses 4 bits per decimal digit; codes 1010–1111 are invalid in BCD.
-   - BCD is also called **8421 code** (the bit weights).
-   - Excess-3 code = BCD + 3 (a self-complementing code).
-   - Gray code: only one bit changes between consecutive numbers.
-   - Example: 25 in BCD = `0010 0101`, but in pure binary = `11001`.
-
-   </details>
-
-2. **From where the data is captured in the SQL Server Database?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
-   a. Automatic call decider  
-   b. Automation call distributor  
-   c. Automatic call distributor  
-   d. Automatic historical data
-
-   answer: c — Automatic call distributor  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c. Automatic call distributor.** In a call-centre system, the call data stored in the SQL Server database is captured from the ACD (Automatic Call Distributor).
-
-   An **ACD** is the telephone system in a call centre that receives incoming calls and routes each one to a free agent or queue. While doing this, it produces data about every call: when it arrived, how long it waited, which agent took it and how long the talk lasted. In call-centre software such as Cisco Unified Contact Center (ICM), a *Peripheral Gateway* collects these events from the ACD, and a *Logger* writes them into a Microsoft SQL Server database. Reports are later built from that database.
-
-   **Why the other options are wrong:**
-   - a. Automatic call decider — no such device.
-   - b. Automation call distributor — wrong wording; the correct term is *Automatic* Call Distributor.
-   - d. Automatic historical data — this is the *stored result*, not the place the data comes from.
-
-   **Remember for the exam:**
-   - ACD = Automatic Call Distributor (routes incoming calls to agents).
-   - IVR = Interactive Voice Response (press 1 for ..., press 2 for ...).
-   - CTI = Computer Telephony Integration (links phone system and computer).
-   - In Cisco ICM: Router decides where calls go, Logger stores the data in SQL Server, HDS (Historical Data Server) keeps historical data for reporting.
-
-   </details>
-
-3. **What is the purpose of data logger?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
-   a. keeps historical data  
-   b. keeps all the data for delivery purpose  
-   c. keeps the code for the tracking  
-   d. keeps automatic call distribution
-
-   answer: a — keeps historical data  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a. keeps historical data.** A data logger records data over time and keeps it, so it can be used later as historical data for reports and analysis.
-
-   A **data logger** is a device or software component that automatically records data as events happen and stores it with a time stamp. In call-centre systems such as Cisco ICM/UCCE, the **Logger** writes call records and configuration data into a SQL Server database. That stored history is then replicated to a Historical Data Server and used for reports, for example "how many calls came in last month". So its purpose is to keep historical data.
-
-   **Why the other options are wrong:**
-   - b. Keeps all the data for delivery purpose — a logger stores data for records and reporting, not for delivering it somewhere.
-   - c. Keeps the code for the tracking — a logger stores data, not program code.
-   - d. Keeps automatic call distribution — call distribution is the job of the ACD, not the logger.
-
-   **Remember for the exam:**
-   - Data logger = records data over time with time stamps (temperature loggers, call loggers, event logs).
-   - Logged data → historical database → reports and trend analysis.
-   - Real-time data shows what is happening now; historical data shows what happened before.
-
-   </details>
-
-## Normalization (29)
+## Normalization (33)
 
 1. **Which normal form is used to remove partial dependency?** *[Senior Officer (IT) 2026 nipu bhai mcq 340], [Senior Officer (IT) 2026 nipu bhai mcq 363], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
    (a) First Normal Form (1NF)  
@@ -5316,7 +5253,115 @@
 
    </details>
 
-9. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+9. **If attribute A determines both attributes B and C then, it is also true that—[ যদি অ্যাট্রিবিউট A, B এবং C উভয়কেই নির্ধারণ (Determine) করে, তবে নিচের কোনটি সত্য? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+   (a) A \\to B  
+   (b) B \\to A  
+   (c) C \\to A  
+   (d)  
+   (BC) \\to A
+
+   answer: a — A \\to B  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A → B.** If A determines both B and C (A → BC), then by the *decomposition rule* A → B and A → C are both true.
+
+   A *functional dependency* X → Y means: whenever two rows have the same value of X, they must also have the same value of Y. We say "X determines Y". If one value of A always fixes the pair (B, C), it obviously fixes B alone, and also C alone.
+
+   Proof using Armstrong's axioms:
+   - Given A → BC.
+   - By *reflexivity*, BC → B (a set always determines its own subset).
+   - By *transitivity*, A → BC and BC → B give A → B.
+
+   Why the others are wrong:
+   - **(b) B → A** and **(c) C → A:** dependencies do not work backwards. Example: employee ID determines name, but two employees can share a name, so name does not determine ID.
+   - **(d) BC → A:** also a reverse direction; knowing B and C together need not fix A.
+
+   **Remember for the exam**
+
+   | Rule | Statement |
+   |---|---|
+   | Reflexivity | If Y ⊆ X then X → Y |
+   | Augmentation | If X → Y then XZ → YZ |
+   | Transitivity | If X → Y and Y → Z then X → Z |
+   | Union | If X → Y and X → Z then X → YZ |
+   | Decomposition | If X → YZ then X → Y and X → Z |
+   | Pseudo-transitivity | If X → Y and WY → Z then WX → Z |
+
+   - The first three are Armstrong's axioms; the last three are derived from them. They are sound and complete.
+
+   </details>
+
+10. **If a table is normalized so that all its determinants are candidate keys then, the table is in—[ যদি একটি টেবিল এমনভাবে নরম্যালাইজ করা হয় যাতে তার সমস্ত ডিটারমিন্যান্ট (Determinant) ক্যান্ডিডেট কী (Candidate key) হয়, তবে টেবিলটি কোন ফর্মে আছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+   (a) 1NF  
+   (b) 2NF  
+   (c) 3NF  
+   (d) BCNF
+
+   answer: d — BCNF  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) BCNF.** Boyce-Codd Normal Form is defined exactly as: for every non-trivial functional dependency X → Y, the determinant X must be a candidate key (or superkey).
+
+   A *determinant* is the left side of a functional dependency, the attribute set that decides other attributes. A *candidate key* is a minimal set of attributes that uniquely identifies each row. If every determinant in a table is a candidate key, no attribute can be decided by something that is not a key, so this kind of redundancy disappears. That condition is BCNF.
+
+   Why the others are wrong:
+   - **(a) 1NF:** only needs atomic (single, indivisible) values in each cell and no repeating groups.
+   - **(b) 2NF:** 1NF plus no *partial dependency* (no non-key attribute depends on only part of a composite key).
+   - **(c) 3NF:** 2NF plus no *transitive dependency*. 3NF still allows X → Y where X is not a key if Y is a *prime attribute* (part of some candidate key). BCNF removes that exception, so it is stricter.
+
+   **Remember for the exam**
+   - Order of strictness: 1NF ⊂ 2NF ⊂ 3NF ⊂ BCNF ⊂ 4NF ⊂ 5NF. A BCNF table is automatically in 3NF, 2NF and 1NF.
+   - BCNF is sometimes called 3.5NF.
+   - A BCNF decomposition is always *lossless* but may not be *dependency-preserving*; a 3NF decomposition can be both.
+   - 4NF removes multivalued dependencies; 5NF removes join dependencies.
+   - Every relation with only two attributes is in BCNF.
+
+   </details>
+
+11. **Which one is in case of normalization—[ নরম্যালাইজেশন (Normalization)-এর ক্ষেত্রে কোনটি সঠিক— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+   (a) Normalization maximizes duplicates  
+   (b) Normalization reduces duplicates  
+   (c) Normalization eliminates duplicates  
+   (d) Normalization increases duplicates
+
+   answer: b — Normalization reduces duplicates  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Normalization reduces duplicates.** Normalization organises data into well-designed tables so that each fact is stored once, which cuts down repeated (redundant) data.
+
+   **Why it is right**
+
+   *Normalization* is the process of splitting a large table into smaller related tables, following rules called *normal forms* (1NF, 2NF, 3NF, BCNF ...). When the same fact is copied in many rows, it causes *anomalies* — problems while inserting, updating or deleting data. Normalization removes these copies by moving them into separate tables linked by keys. Its goal, as standard references put it, is to **reduce** data redundancy and prevent anomalies. It does not remove every duplicate: foreign key values still repeat to link the tables, so "reduces" is the accurate word.
+
+   **Why the other options are wrong**
+
+   - (a) "maximizes duplicates" — the opposite of what normalization does.
+   - (c) "eliminates duplicates" — too strong; some controlled redundancy (foreign keys) always remains.
+   - (d) "increases duplicates" — that is what *denormalization* does on purpose, to make reads faster.
+
+   **Remember for the exam**
+
+   | Normal form | Rule |
+   |---|---|
+   | 1NF | every cell holds one atomic value; no repeating groups |
+   | 2NF | 1NF + no partial dependency on part of a composite key |
+   | 3NF | 2NF + no transitive dependency (non-key → non-key) |
+   | BCNF | for every dependency X → Y, X is a super key |
+   | 4NF | BCNF + no multi-valued dependency |
+
+   - Anomalies removed: insertion, update (modification) and deletion anomalies.
+   - Normalization was introduced by E. F. Codd.
+   - Denormalization = adding redundancy back to speed up queries.
+
+   </details>
+
+12. **Which normal form is considered adequate for normal relational database design?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 2NF  
    b) 5NF  
    c) 4NF  
@@ -5352,7 +5397,7 @@
 
    </details>
 
-10. **Functional dependency use in which normalizations?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+13. **Functional dependency use in which normalizations?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Second Normal Form (2NF)
 
    <details>
@@ -5382,7 +5427,7 @@
 
    </details>
 
-11. **Which normal forms use functional dependency?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+14. **Which normal forms use functional dependency?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5412,7 +5457,7 @@
 
    </details>
 
-12. **"There must not be any partial dependency "Which of the following Normal Forms holds this condition?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+15. **"There must not be any partial dependency "Which of the following Normal Forms holds this condition?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) 1NF  
    (খ) 2NF  
    (গ) 3NF  
@@ -5447,7 +5492,7 @@
 
    </details>
 
-13. **To remove partial dependency from a database, which technique you will use?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+16. **To remove partial dependency from a database, which technique you will use?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) 1NF  
    b) 2NF  
    c) 3NF  
@@ -5486,7 +5531,7 @@
 
    </details>
 
-14. **In a schema with attributes A, B, C, D and F following set of functional dependencies are given A => B, A=>C, CD=> E, B=>D, E=>A. Which of the following functional dependencies is not implied by the above set?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
+17. **In a schema with attributes A, B, C, D and F following set of functional dependencies are given A => B, A=>C, CD=> E, B=>D, E=>A. Which of the following functional dependencies is not implied by the above set?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
    a) CD=>AC  
    b) BD=>CD  
    c) BC=>CD  
@@ -5517,7 +5562,7 @@
 
    </details>
 
-15. **Third normal form is based on the concept of ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+18. **Third normal form is based on the concept of ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) Normal Dependency  
    b) Closure Dependency  
    c) Functional Dependency  
@@ -5545,7 +5590,7 @@
 
    </details>
 
-16. **If you are assigned to remove partial dependency from a database, which technique you will use?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
+19. **If you are assigned to remove partial dependency from a database, which technique you will use?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
    a) 1NF  
    b) 2NF  
    c) 3NF  
@@ -5580,7 +5625,7 @@
 
    </details>
 
-17. **The table in below violates the Normal Form(s). Which normal form it violates?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
+20. **The table in below violates the Normal Form(s). Which normal form it violates?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
    a) All of normal forms listed here  
    b) 3NF  
    c) 2NF  
@@ -5615,7 +5660,7 @@
 
    </details>
 
-18. **If you are told to remove the inconsistency from the course table which normalization technique you will use-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
+21. **If you are told to remove the inconsistency from the course table which normalization technique you will use-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
    a) 1NF  
    b) 2NF  
    c) 3NF  
@@ -5657,7 +5702,7 @@
 
    </details>
 
-19. **Consider the following table COURSE. What is the main problem/anomaly in the COURSE table?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*
+22. **Consider the following table COURSE. What is the main problem/anomaly in the COURSE table?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*
    | Course Title | Content |
    |---|---|
    | Web Programming | Python, CSS, JS |
@@ -5694,7 +5739,7 @@
 
    </details>
 
-20. **The table below violates a normal form. Which normal form does it violate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
+23. **The table below violates a normal form. Which normal form does it violate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
    | Tournament | Year | Winner | Winner Date of Birth |
    |---|---|---|---|
    | Indiana Invitational | 1998 | Al Fredrickson | 21 July 1975 |
@@ -5742,7 +5787,7 @@
 
    </details>
 
-21. **If you are assigned to remove partial dependency from a database which technique you will use?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 367], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+24. **If you are assigned to remove partial dependency from a database which technique you will use?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 367], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    (a) 1NF  
    (b) 2NF  
    (c) 3NF  
@@ -5781,7 +5826,51 @@
 
    </details>
 
-22. **Why do we need to normalize a database?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
+25. **Consider the following table named “Course”-**  
+    | Course Title | Content |  
+    |---|---|  
+    | Web Programming | Python, CSS, JS |  
+    **What is the main problem/anomalies in the Course table?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)]*  
+   a) Attribute name is not correct  
+   b) Table is larger  
+   c) Attribute has multiple value  
+   d) It has functional dependency
+
+   answer: c — Attribute has multiple value  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Attribute has multiple value.** The `Content` column stores three values (Python, CSS, JS) in one cell, so the table breaks First Normal Form.
+
+   *First Normal Form (1NF)* says every cell of a table must hold one **atomic** (single, indivisible) value. An attribute that holds a list of values is called a *multivalued attribute*. Storing a list in one cell causes problems: you cannot easily search for courses that teach "CSS", updating one item means rewriting the whole string, and counting topics needs string parsing. The fix is to give each value its own row:
+
+   | Course Title | Content |
+   |---|---|
+   | Web Programming | Python |
+   | Web Programming | CSS |
+   | Web Programming | JS |
+
+   Why the other options are wrong:
+
+   - (a) The attribute names are fine; naming is not a normalization anomaly.
+   - (b) Table size is not the problem; the table is actually tiny.
+   - (d) Having a functional dependency is normal in every table; it is not an anomaly by itself.
+
+   **Remember for the exam**
+
+   | Normal form | Rule |
+   |---|---|
+   | 1NF | every cell holds an atomic value; no repeating groups |
+   | 2NF | 1NF + no partial dependency on part of a composite key |
+   | 3NF | 2NF + no transitive dependency (non-key → non-key) |
+   | BCNF | for every FD X → Y, X is a super key |
+
+   - The three anomalies normalization removes: insertion, update and deletion anomalies.
+
+   </details>
+
+26. **Why do we need to normalize a database?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
    A) To remove redundancy  
    B) To make data meaningful  
    C) To make database secure  
@@ -5814,7 +5903,7 @@
 
    </details>
 
-23. **In which normal form, a composite attribute is-------------converted to individual attributes.** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
+27. **In which normal form, a composite attribute is-------------converted to individual attributes.** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 367]*  
    (a) First  
    (b) Second  
    (c) Third  
@@ -5850,7 +5939,7 @@
 
    </details>
 
-24. **In the ________ normal form, a composite attribute is converted to individual attributes.** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020], [nipu bhai mcq 744]*  
+28. **In the ________ normal form, a composite attribute is converted to individual attributes.** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020], [nipu bhai mcq 744]*  
    A) First  
    B) Second  
    C) Third  
@@ -5886,7 +5975,7 @@
 
    </details>
 
-25. **Repeated data exist at—** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+29. **Repeated data exist at—** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) unnormalized  
    B) 1NF  
    C) 2NF  
@@ -5922,7 +6011,7 @@
 
    </details>
 
-26. **Repeated data exists in ——** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 367]*  
+30. **Repeated data exists in ——** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 367]*  
    (a) unnormalized  
    (b) 1NF  
    (c) 2NF  
@@ -5958,7 +6047,7 @@
 
    </details>
 
-27. **Repeated data exists in which form?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
+31. **Repeated data exists in which form?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
    (a) Unnormalized form  
    (b) 1NF  
    (c) 2NF  
@@ -5994,7 +6083,7 @@
 
    </details>
 
-28. **What is normalization?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 367], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+32. **What is normalization?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 367], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) To Remove Redundancy  
    B) To make Database  
    C) To make data meaningful  
@@ -6027,7 +6116,7 @@
 
    </details>
 
-29. **_________reduces redundancy and improves integrity:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+33. **_________reduces redundancy and improves integrity:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Indexing  
    (b) Normalization  
    (c) Denormalization  
@@ -6060,9 +6149,7 @@
 
    </details>
 
-## Transaction Management & ACID (25)
-
-### ACID Properties & Transaction Control (24)
+## Transaction Management & ACID (27)
 
 1. **A bank transfer crashes after debiting one account but before crediting the other the system rolls back the debit. Which ACID property ensures this?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
    (a) Isolation  
@@ -6171,7 +6258,42 @@
 
    </details>
 
-4. **Cascadeless schedules prevent:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
+4. **A transaction that leaves the database in an inconsistent state if partially executed violates— [কোন transaction database কে inconsistent state-এ ফেলে, যদি এটি partial execute হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+   (a) Atomicity  
+   (b) Consistency  
+   (c) Isolation  
+   (d) Durability
+
+   answer: a — Atomicity  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Atomicity.** Atomicity means a transaction runs **completely or not at all**. If a transaction stops halfway and leaves the database in a wrong (inconsistent) state, the all-or-nothing rule — atomicity — has been broken.
+
+   **Why it is right:** A *transaction* is a group of database operations that must act as one unit. Example: transfer 100 taka from account X to account Y. It has two steps: subtract 100 from X, then add 100 to Y. If the system crashes after the first step, 100 taka simply disappears. Atomicity prevents this: the DBMS either finishes both steps or *rolls back* (undoes) the first one. The *transaction manager* (with the recovery system's log) enforces it.
+
+   ![Bank transfer transaction: X goes from 500 to 400 in T1 and Y goes from 200 to 300 in T2; both steps must happen together](images/database-atomicity-bank-transfer.webp)
+   *Figure: A transfer of 100 from X to Y — both halves must run, or neither. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+
+   - **Consistency:** a correct transaction moves the database from one valid state to another. The *result* here is inconsistent, but the property that partial execution breaks is atomicity.
+   - **Isolation:** concurrent transactions must not see each other's unfinished work.
+   - **Durability:** once committed, changes survive crashes.
+
+   **Remember for the exam:**
+
+   | Property | Meaning | Ensured by |
+   |---|---|---|
+   | Atomicity | all or nothing | transaction manager (undo/rollback) |
+   | Consistency | valid state → valid state | application programmer / constraints |
+   | Isolation | transactions do not interfere | concurrency control manager |
+   | Durability | committed data is permanent | recovery manager (redo, log) |
+
+   </details>
+
+5. **Cascadeless schedules prevent:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    (a) deadlocks  
    (b) aborts  
    (c) reading uncommitted data  
@@ -6209,7 +6331,7 @@
 
    </details>
 
-5. **Write-ahead logging requires:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+6. **Write-ahead logging requires:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
    (a) Data first, log later  
    (b) No redo phase  
    (c) log record flushed before data page  
@@ -6242,7 +6364,7 @@
 
    </details>
 
-6. **A to B transfer balance but not sent to B? Which property in ACID is responsible?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
+7. **A to B transfer balance but not sent to B? Which property in ACID is responsible?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)]*  
    (a) Atomicity  
    (b) Consistency  
    (c) Isolation  
@@ -6271,7 +6393,7 @@
 
    </details>
 
-7. **Money is debited from account A for a transfer to account B, but it is never credited to B. Which ACID property is responsible for preventing this?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+8. **Money is debited from account A for a transfer to account B, but it is never credited to B. Which ACID property is responsible for preventing this?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) Atomicity  
    (b) Consistency  
    (c) Isolation  
@@ -6309,7 +6431,7 @@
 
    </details>
 
-8. **Which one of these is not included in acid property of database?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
+9. **Which one of these is not included in acid property of database?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
    (a) Atomicity  
    (b) Consistency  
    (c) Durability  
@@ -6339,7 +6461,46 @@
 
    </details>
 
-9. **What is the D in ACID property in database?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+10. **Which one of these is not included in ACID property of database?[ নিচের কোনটি ডাটাবেজের ACID প্রোপার্টির অন্তর্ভুক্ত নয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
+   (a) Atomicity  
+   (b) Consistency  
+   (c) Display  
+   (d) Durability
+
+   answer: c — Display  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Display.** ACID stands for Atomicity, Consistency, Isolation and Durability, so "Display" is not one of them.
+
+   A *transaction* is a group of database operations treated as one unit of work, for example moving 1000 taka from account X to account Y (debit X, credit Y). The ACID properties guarantee that such transactions stay reliable even with crashes and many users at once.
+
+   ![The four ACID properties of a database transaction](images/database-acid-properties.webp)
+   *Figure: ACID properties. Source: GeeksforGeeks.*
+
+   - **Atomicity:** all or nothing; if the credit fails, the debit is undone.
+   - **Consistency:** the database moves from one valid state to another; total money stays correct.
+   - **Isolation:** concurrent transactions do not see each other's half-done work.
+   - **Durability:** once committed, changes survive a power cut or crash.
+
+   Why the others are wrong (they are real ACID properties):
+   - **(a) Atomicity**, **(b) Consistency** and **(d) Durability** are all in ACID. The missing fourth letter is I for **Isolation**, not "Display".
+
+   **Remember for the exam**
+
+   | Property | Ensured by |
+   |---|---|
+   | Atomicity | Transaction manager / recovery (undo log) |
+   | Consistency | Application programmer + integrity constraints |
+   | Isolation | Concurrency control (locking, timestamps) |
+   | Durability | Recovery manager (redo log, write-ahead logging) |
+
+   - NoSQL systems often follow BASE (Basically Available, Soft state, Eventually consistent) instead of ACID.
+
+   </details>
+
+11. **What is the D in ACID property in database?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Durability
 
    <details>
@@ -6364,7 +6525,7 @@
 
    </details>
 
-10. **What is the D in the ACID properties of a database?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+12. **What is the D in the ACID properties of a database?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -6388,7 +6549,7 @@
 
    </details>
 
-11. **A transaction completes its execution is said to be** *[NPCBL (Software) 2023 nipu bhai mcq 366]*  
+13. **A transaction completes its execution is said to be** *[NPCBL (Software) 2023 nipu bhai mcq 366]*  
    (a) Committed  
    (b) Aborted  
    (c) Rolled back  
@@ -6426,7 +6587,7 @@
 
    </details>
 
-12. **A transaction completes its execution is said to be-** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+14. **A transaction completes its execution is said to be-** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Committed  
    b) Aborted  
    c) Rolled back  
@@ -6461,7 +6622,7 @@
 
    </details>
 
-13. **Which one of the following commands is used to restore the database to the last committed state?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+15. **Which one of the following commands is used to restore the database to the last committed state?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a) Save point  
    b) Rollback  
    c) Commit  
@@ -6500,7 +6661,7 @@
 
    </details>
 
-14. **Which one is not Database Transaction property?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+16. **Which one is not Database Transaction property?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    a) Atomicity  
    b) Consistency  
    c) Durability  
@@ -6532,7 +6693,7 @@
 
    </details>
 
-15. **Which one of the following is a failure to a system?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+17. **Which one of the following is a failure to a system?** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
    a) Boot crash  
    b) Read failure  
    c) Transaction failure  
@@ -6566,7 +6727,7 @@
 
    </details>
 
-16. **How can your rollback a committed transaction in any DBMS?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
+18. **How can your rollback a committed transaction in any DBMS?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 112 (ET: N/A)]*  
    a) Using SQL rollback commands  
    b) Restoring the data from backups  
    c) Run the transaction again in Reverse order  
@@ -6595,7 +6756,7 @@
 
    </details>
 
-17. **The packaged procedure that makes data in form permanent in the Database is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+19. **The packaged procedure that makes data in form permanent in the Database is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) Post  
    b) Post form  
    c) Commit form  
@@ -6632,7 +6793,7 @@
 
    </details>
 
-18. **ROLLBACK command is used to undo the changes made by-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
+20. **ROLLBACK command is used to undo the changes made by-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
    a) DDL commands  
    b) TCL commands  
    c) DML Commands  
@@ -6677,7 +6838,7 @@
 
    </details>
 
-19. **Why is set transaction used in an oracle DBMS?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
+21. **Why is set transaction used in an oracle DBMS?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 117 (ET: N/A)]*  
    a) For placing a name on a transaction  
    b) For committing a transaction  
    c) For locking a transaction  
@@ -6723,7 +6884,7 @@
 
    </details>
 
-20. **It is a necessary requirement that the transaction is guaranteed to complete or the transaction is never started, so that an inconsistent state would not be visible except during the execution of the transaction. Such a property of transaction is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 154 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
+22. **It is a necessary requirement that the transaction is guaranteed to complete or the transaction is never started, so that an inconsistent state would not be visible except during the execution of the transaction. Such a property of transaction is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 154 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
    a) Atomicity  
    b) Consistency  
    c) Isolation  
@@ -6757,7 +6918,7 @@
 
    </details>
 
-21. **After a transaction completes successfully, the changes it has made to the database persist, even if there are system failures. This property of transaction is known as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
+23. **After a transaction completes successfully, the changes it has made to the database persist, even if there are system failures. This property of transaction is known as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
    a) Atomicity  
    b) Consistency  
    c) Isolation  
@@ -6788,7 +6949,42 @@
 
    </details>
 
-22. **Which one is NOT an ACID property?** *[49th Special BCS nipu bhai mcq 361], [49th Special BCS (Computer Science) nipu bhai mcq 825]*  
+24. **A transaction for which all committed changes are permanent is called ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. Atomic  
+   b. Consistent  
+   c. Isolated  
+   d. Durable
+
+   answer: d — Durable  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. Durable.** *Durability* means that once a transaction is committed, its changes are permanent and survive any later failure, such as a power cut or system crash.
+
+   A **transaction** is a group of database operations that must be treated as one unit, like moving money from account A to account B. Every reliable transaction follows the four **ACID** properties. For durability, the DBMS writes the committed changes to a log on disk (stable storage). If the system crashes, the *recovery manager* uses this log to redo the committed work, so nothing committed is lost.
+
+   ![ACID properties: A = Atomicity (all or nothing), C = Consistency (valid state), I = Isolation (transactions do not affect each other), D = Durability (permanent after commit)](images/database-acid-properties.webp)
+   *Figure: The four ACID properties. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - **a. Atomic** means "all or nothing": either every operation of the transaction happens or none does. It is about completeness, not permanence.
+   - **b. Consistent** means a transaction takes the database from one valid state to another, obeying all rules (for example, total money stays the same).
+   - **c. Isolated** means transactions running at the same time do not see each other's unfinished changes.
+
+   **Remember for the exam**
+
+   | Property | Key idea | Ensured by |
+   |---|---|---|
+   | Atomicity | all or nothing | Transaction manager (undo / rollback) |
+   | Consistency | valid state to valid state | Application programmer + constraints |
+   | Isolation | no interference | Concurrency control manager (locks) |
+   | Durability | committed = permanent | Recovery manager (logs, redo) |
+
+   </details>
+
+25. **Which one is NOT an ACID property?** *[49th Special BCS nipu bhai mcq 361], [49th Special BCS (Computer Science) nipu bhai mcq 825]*  
    (a) Authenticity  
    (b) Consistency  
    (c) Isolation  
@@ -6825,7 +7021,7 @@
 
    </details>
 
-23. **Which command can we use to save all transactions?** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+26. **Which command can we use to save all transactions?** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) save point  
    (b) commit  
    (c) save  
@@ -6867,7 +7063,7 @@
 
    </details>
 
-24. **"Either all of its operations are executed or none." – this refers to:** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+27. **"Either all of its operations are executed or none." – this refers to:** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) Consistency  
    (b) Isolation  
    (c) Atomicity  
@@ -6903,47 +7099,7 @@
 
    </details>
 
-### Off-topic / Misplaced (SQL Clause) (1)
-
-1. **Which SQL keyword is used to sort the result set?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)], [nipu bhai mcq 353]*  
-   a. ORDER  
-   b. SORT  
-   c. ORDER BY  
-   d. SORT BY
-
-   answer: c — ORDER BY  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) ORDER BY.** The `ORDER BY` clause sorts the rows of a query's result.
-
-   `ORDER BY` is written at the end of a `SELECT`. It sorts in **ascending** order (`ASC`) by default. Add `DESC` for descending order. You can sort by more than one column; the second column breaks ties in the first.
-
-   ```sql
-   SELECT name, salary
-   FROM employee
-   ORDER BY salary DESC, name ASC;
-   ```
-
-   **Why the other options are wrong:**
-
-   - **(a) ORDER** - incomplete; the keyword `BY` is required.
-   - **(b) SORT** and **(d) SORT BY** - not SQL keywords for sorting a result set.
-
-   **Remember for the exam:**
-
-   - Default order is `ASC`.
-   - Clause order when writing: `SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY`.
-   - Logical order of execution: `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`, so `ORDER BY` can use column aliases from `SELECT`.
-   - `GROUP BY` groups rows; `ORDER BY` only sorts them.
-   - You can sort by column position too: `ORDER BY 2` sorts by the second selected column.
-
-   </details>
-
-## Keys in DBMS (20)
-
-### Keys, Constraints & Uniqueness (18)
+## Keys in DBMS (21)
 
 1. **A column that refers to the primary key of another table is called a-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
    (a) Candidate key  
@@ -7144,7 +7300,53 @@
 
    </details>
 
-7. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+7. **Which of the following is a primary key property in DBMS? [ DBMS-এ প্রাইমারি কী (Primary Key)-এর বৈশিষ্ট্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
+   (a) Can have duplicate values  
+   (b) Can be NULL  
+   (c) Must be unique  
+   (d) Can store multiple values
+
+   answer: c — Must be unique  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Must be unique.** A primary key identifies each row of a table, so no two rows can have the same primary key value.
+
+   **Why it is right**
+
+   A *primary key* is the column (or set of columns) chosen to identify every row of a table on its own. For example, `student_id` in a `Student` table. To do this job it must follow two rules:
+
+   - **Unique** — no two rows can share the same value.
+   - **NOT NULL** — every row must have a value; an empty key cannot identify anything.
+
+   The DBMS enforces both rules automatically. If you try to insert a duplicate or NULL key, the insert is rejected. This rule is called *entity integrity*.
+
+   ![Diagram showing that every candidate key is a super key and the primary key is the one candidate key chosen](images/database-super-candidate-primary-key.jpg)
+   *Figure: Super key, candidate key and primary key. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (a) Can have duplicate values — duplicates would make two rows look the same, so this breaks the key's job.
+   - (b) Can be NULL — a primary key column is always NOT NULL.
+   - (d) Can store multiple values — a key cell must hold one atomic value (1NF).
+
+   **Remember for the exam**
+
+   | Key | Unique? | NULL allowed? | How many per table |
+   |---|---|---|---|
+   | Primary key | yes | no | only one |
+   | Candidate key | yes | no | one or more |
+   | Unique key | yes | yes (usually one NULL) | many |
+   | Foreign key | no | yes | many |
+
+   - A primary key made of two or more columns is a *composite key*.
+   - A *super key* is any set of columns that identifies a row; a minimal super key is a *candidate key*.
+   - A foreign key in one table refers to the primary key of another table.
+
+   </details>
+
+8. **The key selected from the sets of candidate keys by database design is called ______ key:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) Candidate  
    (খ) Primary  
    (গ) Super  
@@ -7180,7 +7382,7 @@
 
    </details>
 
-8. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+9. **Which of the following types of table constraints prevents the entry of duplicate rows?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) Foreign keys  
    (খ) Primary keys  
    (গ) Unique keys  
@@ -7215,7 +7417,7 @@
 
    </details>
 
-9. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
+10. **Referential integrity in a DBMS is a form of-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 111 (ET: N/A)]*  
    a) Foreign key  
    b) Primary key  
    c) Assertion  
@@ -7249,7 +7451,7 @@
 
    </details>
 
-10. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+11. **Needing to assess the validity of assumed referential integrity constraints on foreign keys is a(n) _________ of normalization.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) advantage  
    b) disadvantage  
    c) either an advantage or disadvantage  
@@ -7282,7 +7484,7 @@
 
    </details>
 
-11. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+12. **The maximum number of super keys for the relation schema R (E, F, G, H) with E as the key is-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) 5  
    b) 6  
    c) 7  
@@ -7317,7 +7519,7 @@
 
    </details>
 
-12. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Network Engineer 2019, BPSC Assistant Programmer 2020 nipu bhai mcq 332]*  
+13. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Network Engineer 2019, BPSC Assistant Programmer 2020 nipu bhai mcq 332]*  
    (a) Primary Key  
    (b) Foreign Key  
    (c) Entity  
@@ -7348,7 +7550,45 @@
 
    </details>
 
-13. **A primary key must also be——** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 366]*  
+14. **কোনটি দিয়ে Database Table এ uniqueness নিশ্চিত করা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+   A) Primary Key  
+   B) Foreign Key  
+   C) Entity  
+   D) Relation
+
+   answer: A — Primary Key  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Primary Key.** A *primary key* is the column (or set of columns) whose value must be **unique** and **not NULL** in every row, so it guarantees that each row in the table can be told apart.
+
+   When a column is declared as the primary key, the database refuses any `INSERT` or `UPDATE` that would repeat an existing key value or leave it empty. That is how uniqueness of rows (called *entity integrity*) is enforced.
+
+   ```sql
+   CREATE TABLE student (
+     roll_no INT PRIMARY KEY,   -- unique and NOT NULL
+     name    VARCHAR(50)
+   );
+   ```
+
+   **Why the other options are wrong**
+
+   - **B) Foreign Key** links a column to the primary key of another table (*referential integrity*). It can repeat and can be NULL, so it does not ensure uniqueness.
+   - **C) Entity** is a real-world thing (a student, a book) that a table describes, not a rule.
+   - **D) Relation** is the formal name of a table itself, not a uniqueness rule.
+
+   **Remember for the exam**
+
+   - Primary key: unique + NOT NULL; only **one** per table (it may span several columns = composite key).
+   - `UNIQUE` constraint: unique but allows NULL (in most DBMSs); a table can have many.
+   - Candidate key: any minimal set of columns that could be the primary key.
+   - Foreign key: duplicates and NULLs allowed; enforces referential integrity.
+   - Primary key enforces *entity integrity*.
+
+   </details>
+
+15. **A primary key must also be——** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 366]*  
    (a) Foreign key  
    (b) Unique  
    (c) Identical  
@@ -7378,7 +7618,7 @@
 
    </details>
 
-14. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
+16. **For every relationship, how many possible sets of minimum cardinalities are there?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
    A) Two  
    B) Three  
    C) Four  
@@ -7417,7 +7657,7 @@
 
    </details>
 
-15. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [nipu bhai mcq 367], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+17. **The subset of super key is a candidate key under what condition?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [nipu bhai mcq 367], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    A) No proper subset is a super key  
    B) All subsets are super keys  
    C) Subset is a super key  
@@ -7452,7 +7692,7 @@
 
    </details>
 
-16. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+18. **A primary key must also be-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Foreign key  
    B) Unique  
    C) Identical  
@@ -7486,7 +7726,7 @@
 
    </details>
 
-17. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 366], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
+19. **Which of the following is a group of one or more attributes that uniquely identifies a row?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 366], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    A) Key  
    B) Determinant  
    C) Tuple  
@@ -7524,7 +7764,41 @@
 
    </details>
 
-18. **A primary key:** *[49th Special BCS nipu bhai mcq 365], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+20. **The primary key is selected from the ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. Candidate keys  
+   b. Composite keys  
+   c. Determinants  
+   d. Foreign keys
+
+   answer: a — Candidate keys  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Candidate keys.** The database designer looks at all the candidate keys of a table and picks one of them to be the primary key.
+
+   A **super key** is any set of columns that can uniquely identify a row, even if it has extra columns. A **candidate key** is a *minimal* super key: remove any column from it and it can no longer identify rows uniquely. A table may have several candidate keys. For example, a STUDENT table may have both `roll_no` and `nid_no` as candidate keys. The designer chooses one (say `roll_no`) as the **primary key**; the ones not chosen are called **alternate keys**.
+
+   ![Nested ovals showing that every primary key is a candidate key and every candidate key is a super key](images/database-super-candidate-primary-key.jpg)
+   *Figure: Every primary key is a candidate key, and every candidate key is a super key. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - **b. Composite keys** are keys made of two or more columns. A primary key *may* be composite, but it is chosen from the candidate keys, not from composite keys as a group.
+   - **c. Determinants** are the left-hand side of a functional dependency (in X → Y, X is the determinant). This is a normalization term.
+   - **d. Foreign keys** refer to the primary key of another table; they can repeat and be NULL, so they cannot be the primary key source.
+
+   **Remember for the exam**
+
+   - Primary key ⊆ Candidate keys ⊆ Super keys.
+   - Alternate key = candidate key − primary key.
+   - Every table has at least one candidate key; only one primary key.
+   - Primary key: unique + NOT NULL.
+   - With *n* attributes, the maximum number of super keys is $2^n - 1$.
+
+   </details>
+
+21. **A primary key:** *[49th Special BCS nipu bhai mcq 365], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) Can have NULL  
    (b) Uniquely identifies each row  
    (c) must be a foreign key  
@@ -7555,86 +7829,7 @@
 
    </details>
 
-### Off-topic / Misplaced (2)
-
-1. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
-   A) variable  
-   B) tuple  
-   C) entity  
-   D) field
-
-   answer: B — tuple  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) tuple.** In the relational model, a row of a table is called a *tuple*.
-
-   The relational model uses formal names for the parts of a table. The table itself is a *relation*. Each row, which holds the data about one item (for example one student), is a *tuple*. Each column is an *attribute*.
-
-   ![STUDENT relation showing attributes as columns, tuples as rows, domains above each column, degree across and cardinality down](images/database-relational-model-terminology.webp)
-   *Figure: Relational model terms on a STUDENT table. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - **A) variable** - a programming term for a named storage location, not a part of a table.
-   - **C) entity** - a real-world thing in the ER model. One row *describes* one entity, but the relational name for the row is tuple.
-   - **D) field** - another name for a column (attribute) or a single cell, not a whole row.
-
-   **Remember for the exam:**
-
-   | Relational term | Table term | File term |
-   |---|---|---|
-   | Relation | Table | File |
-   | Tuple | Row | Record |
-   | Attribute | Column | Field |
-   | Degree | Number of columns | - |
-   | Cardinality | Number of rows | - |
-   | Domain | Allowed values of a column | - |
-
-   - A relation's schema is its name plus its attributes, e.g. `STUDENT(ROLL_NO, NAME, CITY)`.
-
-   </details>
-
-2. **With SQL how can you insert "Olsen" as the "LastName" in the "Persons" table?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. INSERT INTO Persons(LastName) VALUES('Olsen')  
-   b. INSERT INTO Persons (Olsen) VALUES('LastName')  
-   c. INSERT INTO Person ('Olsen') INTO LastName  
-   d. INSERT INTO Persons (LastName= 'Olsen')
-
-   answer: a — INSERT INTO Persons(LastName) VALUES('Olsen')  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) INSERT INTO Persons(LastName) VALUES('Olsen').** The column names go inside brackets after the table name, and the matching values go inside brackets after `VALUES`.
-
-   The general form of `INSERT` is:
-
-   ```sql
-   INSERT INTO table_name (column1, column2, ...)
-   VALUES (value1, value2, ...);
-   ```
-
-   Here we fill only one column, `LastName`, so we list just that column and give one value, `'Olsen'`. Text values are written inside single quotes. Columns not listed get their default value or NULL.
-
-   **Why the other options are wrong:**
-
-   - **(b)** swaps the roles: `Olsen` is placed where a column name should be, and `'LastName'` is placed as the value.
-   - **(c)** uses the wrong table name (`Person`), puts a value in the column list, and uses `INTO` twice. That is not valid SQL.
-   - **(d)** `(LastName = 'Olsen')` is the style of `UPDATE ... SET`, not `INSERT`. There is no `VALUES` clause.
-
-   **Remember for the exam:**
-
-   - Insert into all columns: `INSERT INTO Persons VALUES (1, 'Olsen', 'Ola');` - values must follow the table's column order.
-   - Insert several rows: `INSERT INTO t (a) VALUES (1), (2), (3);`
-   - Copy rows from another table: `INSERT INTO t2 SELECT * FROM t1;`
-   - Change data: `UPDATE Persons SET LastName = 'Olsen' WHERE id = 1;`
-   - Remove rows: `DELETE FROM Persons WHERE id = 1;`
-
-   </details>
-
-## ER Diagram & Data Modeling (14)
+## ER Diagram & Data Modeling (15)
 
 1. **In an ER diagram, a rectangle represents:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 335], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) Relationship  
@@ -8128,7 +8323,44 @@
 
    </details>
 
-13. **In an Entity-Relationship diagram many-to-many relationship corresponds to a -- in actual database.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
+13. **Assume that in a table named “student” the cgpa is calculated using the all course’s gpa. What kind of attribute cgpa is?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953]*  
+   a) Multivalued  
+   b) Derived  
+   c) Simple  
+   d) Composite
+
+   answer: b — Derived  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Derived.** CGPA is not entered directly; it is calculated from the GPAs of all the courses, so it is a **derived attribute**.
+
+   In the ER (Entity-Relationship) model, an *attribute* is a property of an entity, such as a student's name or roll number. A **derived attribute** is one whose value can be worked out from other stored attributes. The classic example is *Age*, which can be computed from *Date of Birth*. The attribute it is computed from (DOB, or here the course GPAs) is called a **stored attribute**. In an ER diagram a derived attribute is drawn as a **dashed (dotted) ellipse**.
+
+   ![ER diagram of the Student entity with attributes roll_no (underlined), name, DOB and Age drawn as a dashed ellipse](images/database-er-derived-attribute-age.jpg)
+   *Figure: Age is a derived attribute (dashed ellipse) computed from DOB. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - **a) Multivalued** means one entity can have many values, such as several phone numbers. A student has only one CGPA.
+   - **c) Simple** means the attribute cannot be divided and is stored as it is. CGPA is not stored independently; it depends on other values.
+   - **d) Composite** means the attribute splits into parts, such as Name → First, Middle, Last. CGPA does not split into parts.
+
+   **Remember for the exam**
+
+   | Attribute type | Meaning | Example | ER symbol |
+   |---|---|---|---|
+   | Simple | cannot be divided | Roll no | plain ellipse |
+   | Composite | made of sub-parts | Name, Address | ellipse with child ellipses |
+   | Single-valued | one value | Age | plain ellipse |
+   | Multivalued | many values | Phone numbers | double ellipse |
+   | Derived | computed from others | Age, CGPA | dashed ellipse |
+   | Key | identifies the entity | Student ID | underlined name |
+
+   </details>
+
+14. **In an Entity-Relationship diagram many-to-many relationship corresponds to a -- in actual database.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
    A) Table  
    B) field  
    C) row  
@@ -8160,7 +8392,7 @@
 
    </details>
 
-14. **In an Entity-Relationship many-to-many relationship corresponds to a- ---in actual database.** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 366], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+15. **In an Entity-Relationship many-to-many relationship corresponds to a- ---in actual database.** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 366], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    (a) Table  
    (b) field  
    (c) row  
@@ -8189,9 +8421,7 @@
 
    </details>
 
-## Relational Model & Terminology (12)
-
-### Relational Model Fundamentals (11)
+## Relational Model & Terminology (14)
 
 1. **What is the degree of relation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** a degree of relationship represents the number of entity types that are associated with a relationship.
@@ -8467,7 +8697,53 @@
 
    </details>
 
-9. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 330]*  
+9. **The ________ operation, denoted by -, allows us to find tuples that are in one relation but are not in another.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+   a) Union  
+   b) Set-difference  
+   c) Difference  
+   d) Intersection
+
+   answer: b — Set-difference  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Set-difference.** The set-difference operation, written $R - S$, gives the tuples (rows) that are in relation *R* but not in relation *S*.
+
+   **Relational algebra** is the formal set of operations used to query relations (tables). Set difference is one of its six *basic* operators. For example, if `FRENCH` holds the students who learn French and `GERMAN` holds those who learn German, then
+
+   $\pi_{name}(FRENCH) - \pi_{name}(GERMAN)$
+
+   gives the students who learn French but not German. Like union, set difference works only on **union-compatible** relations: both must have the same number of attributes, with matching domains (data types). Note that $R - S$ is not the same as $S - R$.
+
+   ![Tree of relational algebra operators: basic operators select, project, union, set difference, Cartesian product, rename; derived operators join, intersection, division](images/database-relational-algebra-operators.webp)
+   *Figure: Basic and derived operators of relational algebra. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - **a) Union** ($\cup$) gives tuples that are in *either* relation, not "in one but not the other".
+   - **c) Difference** sounds close, but the standard textbook name of the `-` operation is *set-difference*; it is the exact term the question (taken from Silberschatz's textbook) expects.
+   - **d) Intersection** ($\cap$) gives tuples that are in *both* relations.
+
+   **Remember for the exam**
+
+   | Operator | Symbol | Basic / derived |
+   |---|---|---|
+   | Select | $\sigma$ | basic (filters rows) |
+   | Project | $\pi$ | basic (chooses columns) |
+   | Union | $\cup$ | basic |
+   | Set difference | $-$ | basic |
+   | Cartesian product | $\times$ | basic |
+   | Rename | $\rho$ | basic |
+   | Intersection | $\cap$ | derived: $R \cap S = R - (R - S)$ |
+   | Join | $\bowtie$ | derived |
+   | Division | $\div$ | derived |
+
+   - In SQL, set difference is `EXCEPT` (Oracle: `MINUS`).
+
+   </details>
+
+10. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 330]*  
    (a) Variable  
    (b) tuple  
    (c) entity  
@@ -8500,7 +8776,46 @@
 
    </details>
 
-10. **In database, a field is ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
+11. **What represents a row in a relational database?** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+   A) variable  
+   B) tuple  
+   C) entity  
+   D) field
+
+   answer: B — tuple  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) tuple.** In the relational model, a row of a table is called a *tuple*.
+
+   The relational model uses formal names for the parts of a table. The table itself is a *relation*. Each row, which holds the data about one item (for example one student), is a *tuple*. Each column is an *attribute*.
+
+   ![STUDENT relation showing attributes as columns, tuples as rows, domains above each column, degree across and cardinality down](images/database-relational-model-terminology.webp)
+   *Figure: Relational model terms on a STUDENT table. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+
+   - **A) variable** - a programming term for a named storage location, not a part of a table.
+   - **C) entity** - a real-world thing in the ER model. One row *describes* one entity, but the relational name for the row is tuple.
+   - **D) field** - another name for a column (attribute) or a single cell, not a whole row.
+
+   **Remember for the exam:**
+
+   | Relational term | Table term | File term |
+   |---|---|---|
+   | Relation | Table | File |
+   | Tuple | Row | Record |
+   | Attribute | Column | Field |
+   | Degree | Number of columns | - |
+   | Cardinality | Number of rows | - |
+   | Domain | Allowed values of a column | - |
+
+   - A relation's schema is its name plus its attributes, e.g. `STUDENT(ROLL_NO, NAME, CITY)`.
+
+   </details>
+
+12. **In database, a field is ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    A) Label  
    B) Category of Information  
    C) Group of related records  
@@ -8532,7 +8847,46 @@
 
    </details>
 
-11. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI 2008 nipu bhai mcq 330]*  
+13. **What is a tuple?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. Another name for a table in an RDBMS  
+   b. A row or record in a database table  
+   c. An attribute attached to a record  
+   d. Another name for the key linking different table in a database
+
+   answer: b — A row or record in a database table  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. A row or record in a database table.** In the relational model, a **tuple** is one row of a relation (table); it holds the values of one record, such as one student.
+
+   The relational model, proposed by E. F. Codd, uses formal names for the parts of a table. A *relation* is the table, an *attribute* is a column, and a *tuple* is a row. For example, in a STUDENT table, the row `(101, 'Rahim', 21)` is one tuple.
+
+   ![STUDENT relation showing domains above each column, attributes, tuples, degree and cardinality](images/database-relational-model-terminology.webp)
+   *Figure: Domains, attributes, tuples, degree and cardinality of a relation. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - **a.** Another name for a table is a **relation**, not a tuple.
+   - **c.** A property attached to a record (a column) is an **attribute**.
+   - **d.** The key that links different tables is a **foreign key**.
+
+   **Remember for the exam**
+
+   | Relational term | Common term |
+   |---|---|
+   | Relation | Table |
+   | Tuple | Row / record |
+   | Attribute | Column / field |
+   | Domain | Set of allowed values of an attribute |
+   | Degree (arity) | Number of attributes (columns) |
+   | Cardinality | Number of tuples (rows) |
+   | Relation schema | Table name + attribute list |
+   | Relation instance | The rows present at one moment |
+
+   </details>
+
+14. **Database Management system (DBMS) comprise data in tabular form with rows and column. The rows are called -------- and columns are called--------** *[SBI 2008 nipu bhai mcq 330]*  
    (a) Fields/Records  
    (b) Records/Fields  
    (c) Fields/Ranges  
@@ -8564,40 +8918,7 @@
 
    </details>
 
-### Off-topic / Misplaced (Networking/Hardware) (1)
-
-1. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
-   A) Uses electromagnetic signal  
-   B) Uses laser beam  
-   C) Uses optical signal  
-   D) Uses infrared
-
-   answer: A — Uses electromagnetic signal  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) Uses electromagnetic signal.** RFID (*Radio Frequency Identification*) uses radio waves, which are electromagnetic signals, to read data stored in a small tag without touching it.
-
-   **Why.** An RFID system has two parts: a **tag** (a small chip with an antenna, fixed to a product, card or animal) and a **reader**. The reader sends out radio waves. The tag answers with its stored data, usually an ID number. The tag does not need to be in the reader's line of sight, unlike a barcode.
-
-   - **Passive tags** have no battery. They get their power from the reader's radio waves, so they work only at a short range.
-   - **Active tags** have their own battery and can be read from much farther away.
-
-   **Why the other options are wrong**
-   - B) A laser beam is used by barcode scanners, not RFID.
-   - C) Optical signals (light) need line of sight; RFID uses radio waves.
-   - D) Infrared is used by TV remotes and IrDA, not RFID.
-
-   **Remember for the exam**
-   - RFID = Radio Frequency Identification; works by electromagnetic (radio) waves.
-   - Uses: toll collection, library books, access cards, supply chains, pet tags.
-   - **NFC** (Near Field Communication) is a short-range (about 4 cm) form of RFID used for mobile payments.
-   - Barcode: optical, needs line of sight, read one at a time; RFID: radio, no line of sight, many tags at once.
-
-   </details>
-
-## Data Warehousing & Data Mining (10)
+## Data Warehousing & Data Mining (11)
 
 1. **Where is data warehousing used?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Transaction System  
@@ -8914,7 +9235,43 @@
 
    </details>
 
-10. **Dark data represents ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+10. **Which one of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 929]*  
+   (a) Data mining is considered as a process of extracting data from large data sets  
+   (b) Data warehouse is the process of pooling all the relevant data together.  
+   (c) Data warehouse is created with the data generated by data mining for future use.  
+   (d) None of the above statements is false
+
+   answer: c — Data warehouse is created with the data generated by data mining for future use.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data warehouse is created with the data generated by data mining for future use.** This is false because the order is reversed: the warehouse is built first, and data mining is then done *on* the warehouse.
+
+   A **data warehouse** is a large central store that collects data from many different sources (sales system, HR system, branches), cleans it, and keeps it in one consistent format for reporting and analysis. The loading process is called **ETL** — Extract, Transform, Load. **Data mining** is the next step: it searches this large store to find hidden patterns, trends and relationships (for example, "customers who buy X also buy Y").
+
+   So the flow is: *operational databases → ETL → data warehouse → data mining / reporting*.
+
+   **Why the other options are true (so not the answer)**
+   - **(a)** Data mining is described as extracting useful knowledge from large data sets. True (it extracts patterns, often called "knowledge discovery").
+   - **(b)** A data warehouse pools all relevant data together in one place. True.
+   - **(d)** Wrong, because (c) is false.
+
+   **Remember for the exam**
+
+   | Data warehouse | Data mining |
+   |---|---|
+   | Stores integrated, historical data | Analyses that data |
+   | Built using ETL | Uses classification, clustering, association rules |
+   | Subject-oriented, integrated, time-variant, non-volatile (Inmon) | Also called KDD (Knowledge Discovery in Databases) |
+   | Comes first | Comes after |
+
+   - **OLAP** = analysis on the warehouse; **OLTP** = day-to-day transactions.
+   - A **data mart** is a small warehouse for one department.
+
+   </details>
+
+11. **Dark data represents ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) Unused data  
    B) Harmful data  
    C) Highlighted data  
@@ -8942,7 +9299,7 @@
 
    </details>
 
-## Concurrency Control & Locking (9)
+## Concurrency Control & Locking (10)
 
 1. **In database transaction scheduling, a schedule is conflict-serializable if and only if its precedence graph is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) Complete  
@@ -9255,9 +9612,121 @@
 
    </details>
 
-## PL/SQL & Triggers (8)
+10. **Which of the following locks the item from access of any type?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. Implicit lock  
+   b. Explicit lock  
+   c. Exclusive lock  
+   d. Shared lock
 
-1. **What are the different events in Triggers?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
+   answer: c — Exclusive lock  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Exclusive lock.** An *exclusive lock* (X-lock, or write lock) lets only the transaction holding it read and write the item; every other transaction is blocked from any kind of access (no read, no write) until the lock is released.
+
+   A **lock** is a flag that a transaction puts on a data item to control who else may use it at the same time. This is how a DBMS does *concurrency control* (keeping many simultaneous transactions safe). There are two main lock modes:
+
+   - **Shared lock (S-lock, read lock):** the holder may only read. Many transactions can hold an S-lock on the same item together.
+   - **Exclusive lock (X-lock, write lock):** the holder may read and write. No other transaction can get any lock on that item.
+
+   **Lock compatibility matrix**
+
+   | Held \ Requested | Shared (S) | Exclusive (X) |
+   |---|---|---|
+   | Shared (S) | granted | wait |
+   | Exclusive (X) | wait | wait |
+
+   **Why the other options are wrong**
+
+   - **a. Implicit lock** is a lock the DBMS places automatically (for example, on a row being updated). The word describes *how* the lock is set, not how strict it is.
+   - **b. Explicit lock** is a lock the user asks for with a command such as `LOCK TABLE`. Again, it describes how the lock is set.
+   - **d. Shared lock** still lets other transactions read the item, so it does not block access of every type.
+
+   **Remember for the exam**
+
+   - S-lock = read only, many holders; X-lock = read + write, one holder.
+   - **Two-Phase Locking (2PL):** a growing phase (only get locks) then a shrinking phase (only release locks); it ensures conflict serializability.
+   - **Strict 2PL** holds all X-locks until commit/abort, avoiding cascading rollbacks.
+   - 2PL can still cause **deadlock**.
+
+   </details>
+
+## PL/SQL & Triggers (9)
+
+1. **(a) Create an example of a trigger.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 232]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** A *trigger* is a stored block of SQL that the database runs **automatically** when a chosen event (INSERT, UPDATE or DELETE) happens on a table. Example (MySQL syntax): every time a new employee is inserted, record it in an audit table.
+
+   ```sql
+   CREATE TABLE employee (
+       id     INT PRIMARY KEY,
+       name   VARCHAR(50),
+       salary DECIMAL(10,2)
+   );
+
+   CREATE TABLE audit_log (
+       log_id INT AUTO_INCREMENT PRIMARY KEY,
+       emp_id INT,
+       action VARCHAR(20),
+       ts     DATETIME
+   );
+
+   CREATE TRIGGER trg_log
+   AFTER INSERT ON employee
+   FOR EACH ROW
+   INSERT INTO audit_log(emp_id, action, ts)
+   VALUES (NEW.id, 'INSERT', NOW());
+   ```
+
+   **How it works:**
+
+   - `CREATE TRIGGER trg_log` — gives the trigger a name.
+   - `AFTER INSERT ON employee` — the *timing* (AFTER) and *event* (INSERT) on the table it watches.
+   - `FOR EACH ROW` — the body runs once for every inserted row (a *row-level* trigger).
+   - `NEW.id` — `NEW` holds the values of the row just inserted. (`OLD` holds the previous values in UPDATE and DELETE triggers.)
+
+   Test it:
+
+   ```sql
+   INSERT INTO employee VALUES (101, 'Rahim', 50000);
+   SELECT * FROM audit_log;
+   -- one row: emp_id = 101, action = 'INSERT', ts = current time
+   ```
+
+   No application code wrote to `audit_log`; the trigger did it.
+
+   **A second common example** — a `BEFORE` trigger that blocks bad data:
+
+   ```sql
+   CREATE TRIGGER trg_check_salary
+   BEFORE INSERT ON employee
+   FOR EACH ROW
+   BEGIN
+       IF NEW.salary < 0 THEN
+           SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Salary cannot be negative';
+       END IF;
+   END;
+   ```
+
+   **Remember for the exam:**
+
+   | Point | Detail |
+   |---|---|
+   | Timing | BEFORE (validate/modify data), AFTER (logging, updating other tables), INSTEAD OF (on views) |
+   | Events | INSERT, UPDATE, DELETE (DML triggers); CREATE/ALTER/DROP (DDL triggers) |
+   | Level | row-level (FOR EACH ROW) or statement-level |
+   | Old/new values | `NEW` and `OLD` in MySQL/Oracle/PostgreSQL; `inserted` and `deleted` tables in SQL Server |
+   | Uses | audit logs, enforcing business rules, keeping summary tables updated |
+
+   - A trigger cannot be called directly like a stored procedure; it fires only on its event.
+
+   </details>
+
+2. **What are the different events in Triggers?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) Define, Create  
    b) Drop, Comment  
    c) Insert, Update, Delete  
@@ -9294,7 +9763,7 @@
 
    </details>
 
-2. **How can you generate debugging output from PL/SQL?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+3. **How can you generate debugging output from PL/SQL?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
    a) DBMS_SQL  
    b) DBMS_OUTPUT  
    c) DBMS_PIPE  
@@ -9334,7 +9803,7 @@
 
    </details>
 
-3. **What is GET_BLOCK property?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
+4. **What is GET_BLOCK property?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
    a) Restricted procedure  
    b) Unrestricted procedure  
    c) Library function  
@@ -9367,7 +9836,7 @@
 
    </details>
 
-4. **Which is not the UTL_FILE function-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+5. **Which is not the UTL_FILE function-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) FOPEN()  
    b) File_Close()  
    c) FCOPY  
@@ -9405,7 +9874,7 @@
 
    </details>
 
-5. **________ is a statement that is executed automatically by the system.** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)]*  
+6. **________ is a statement that is executed automatically by the system.** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)]*  
    A) Trigger constraint  
    B) Assertion  
    C) Durability  
@@ -9435,7 +9904,7 @@
 
    </details>
 
-6. **------- is a statement that is executed automatically by the system.** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+7. **------- is a statement that is executed automatically by the system.** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    (a) Trigger  
    (b) Assertion  
    (c) Durability  
@@ -9465,7 +9934,7 @@
 
    </details>
 
-7. **What does a COMMIT statement do to a CURSOR?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+8. **What does a COMMIT statement do to a CURSOR?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    A) Open the cursor  
    B) Fetch the cursor  
    C) Close the cursor  
@@ -9494,7 +9963,7 @@
 
    </details>
 
-8. **Which of the following protocol is an SQL trigger support by oracle?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
+9. **Which of the following protocol is an SQL trigger support by oracle?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
    A) Before  
    B) Instead of  
    C) After  
@@ -9822,9 +10291,7 @@
 
    </details>
 
-## Database Fundamentals & SQL (7)
-
-### SQL Query Writing Tasks (5)
+## Database Fundamentals & SQL (6)
 
 1. **(b) Consider the following tables: Customer(customerID, name), Accounts(accountID, customerID), Orders (orderID, accountID, orderAmount). Write an SQL query to display customerID, name, and total order amount of all customers whose total order amount is greater than 5000.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 232]]*
 
@@ -10048,90 +10515,59 @@
 
    </details>
 
-### Off-topic / Misplaced (Keys & Normalization Concepts) (2)
-
-1. **Which one is in case of normalization—[ নরম্যালাইজেশন (Normalization)-এর ক্ষেত্রে কোনটি সঠিক— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
-   (a) Normalization maximizes duplicates  
-   (b) Normalization reduces duplicates  
-   (c) Normalization eliminates duplicates  
-   (d) Normalization increases duplicates
-
-   answer: b — Normalization reduces duplicates  
+6. **Below relations are given, Employee (employee_id, name, salary, department) Leave (employee_id, date, reason, no_leaves) Holiday (Date, description)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*  
+   i. Retrieve the names and salaries of all employees who work in the 'Sales' department.  
+   ii. write query to show all employee's leave count.  
+   iii. Write query to show employees who are in 'HR' department and have taken at least 5 leaves.
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) Normalization reduces duplicates.** Normalization organises data into well-designed tables so that each fact is stored once, which cuts down repeated (redundant) data.
+   **Answer:**
 
-   **Why it is right**
+   ```sql
+   -- i. Names and salaries of employees in the Sales department
+   SELECT name, salary
+   FROM Employee
+   WHERE department = 'Sales';
 
-   *Normalization* is the process of splitting a large table into smaller related tables, following rules called *normal forms* (1NF, 2NF, 3NF, BCNF ...). When the same fact is copied in many rows, it causes *anomalies* — problems while inserting, updating or deleting data. Normalization removes these copies by moving them into separate tables linked by keys. Its goal, as standard references put it, is to **reduce** data redundancy and prevent anomalies. It does not remove every duplicate: foreign key values still repeat to link the tables, so "reduces" is the accurate word.
+   -- ii. Leave count of every employee (employees with no leave show 0)
+   SELECT e.employee_id, e.name,
+          COALESCE(SUM(l.no_leaves), 0) AS total_leaves
+   FROM Employee e
+   LEFT JOIN Leave l ON e.employee_id = l.employee_id
+   GROUP BY e.employee_id, e.name;
 
-   **Why the other options are wrong**
+   -- iii. HR employees who have taken at least 5 leaves
+   SELECT e.employee_id, e.name
+   FROM Employee e
+   JOIN Leave l ON e.employee_id = l.employee_id
+   WHERE e.department = 'HR'
+   GROUP BY e.employee_id, e.name
+   HAVING SUM(l.no_leaves) >= 5;
+   ```
 
-   - (a) "maximizes duplicates" — the opposite of what normalization does.
-   - (c) "eliminates duplicates" — too strong; some controlled redundancy (foreign keys) always remains.
-   - (d) "increases duplicates" — that is what *denormalization* does on purpose, to make reads faster.
+   **How each query works**
 
-   **Remember for the exam**
+   - **(i)** A simple filter. `WHERE` keeps only rows whose `department` is `'Sales'`; `SELECT` picks the two columns. Text values go in single quotes.
+   - **(ii)** We need data from two tables, so we **join** them on the common column `employee_id`. A **LEFT JOIN** keeps every employee, even one with no row in `Leave`; for them `SUM` gives `NULL`, which `COALESCE(..., 0)` turns into 0. `GROUP BY` collapses all leave rows of one employee into a single result row. If "leave count" means the number of leave records rather than the `no_leaves` total, use `COUNT(l.employee_id)` instead of the `SUM`.
+   - **(iii)** `WHERE` first removes non-HR rows. Then `GROUP BY` makes one group per employee, and **HAVING** keeps only groups whose total is at least 5. An aggregate such as `SUM` cannot be used in `WHERE`, because `WHERE` runs before the groups exist.
 
-   | Normal form | Rule |
-   |---|---|
-   | 1NF | every cell holds one atomic value; no repeating groups |
-   | 2NF | 1NF + no partial dependency on part of a composite key |
-   | 3NF | 2NF + no transitive dependency (non-key → non-key) |
-   | BCNF | for every dependency X → Y, X is a super key |
-   | 4NF | BCNF + no multi-valued dependency |
-
-   - Anomalies removed: insertion, update (modification) and deletion anomalies.
-   - Normalization was introduced by E. F. Codd.
-   - Denormalization = adding redundancy back to speed up queries.
-
-   </details>
-
-2. **Which of the following is a primary key property in DBMS? [ DBMS-এ প্রাইমারি কী (Primary Key)-এর বৈশিষ্ট্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
-   (a) Can have duplicate values  
-   (b) Can be NULL  
-   (c) Must be unique  
-   (d) Can store multiple values
-
-   answer: c — Must be unique  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Must be unique.** A primary key identifies each row of a table, so no two rows can have the same primary key value.
-
-   **Why it is right**
-
-   A *primary key* is the column (or set of columns) chosen to identify every row of a table on its own. For example, `student_id` in a `Student` table. To do this job it must follow two rules:
-
-   - **Unique** — no two rows can share the same value.
-   - **NOT NULL** — every row must have a value; an empty key cannot identify anything.
-
-   The DBMS enforces both rules automatically. If you try to insert a duplicate or NULL key, the insert is rejected. This rule is called *entity integrity*.
-
-   ![Diagram showing that every candidate key is a super key and the primary key is the one candidate key chosen](images/database-super-candidate-primary-key.jpg)
-   *Figure: Super key, candidate key and primary key. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) Can have duplicate values — duplicates would make two rows look the same, so this breaks the key's job.
-   - (b) Can be NULL — a primary key column is always NOT NULL.
-   - (d) Can store multiple values — a key cell must hold one atomic value (1NF).
+   The `Holiday` table is not needed for these three queries.
 
    **Remember for the exam**
 
-   | Key | Unique? | NULL allowed? | How many per table |
-   |---|---|---|---|
-   | Primary key | yes | no | only one |
-   | Candidate key | yes | no | one or more |
-   | Unique key | yes | yes (usually one NULL) | many |
-   | Foreign key | no | yes | many |
+   | Clause | Runs | Can use aggregates? |
+   |---|---|---|
+   | `FROM` / `JOIN` | 1st | — |
+   | `WHERE` | 2nd, on rows | no |
+   | `GROUP BY` | 3rd | — |
+   | `HAVING` | 4th, on groups | yes |
+   | `SELECT` | 5th | yes |
+   | `ORDER BY` | last | yes |
 
-   - A primary key made of two or more columns is a *composite key*.
-   - A *super key* is any set of columns that identifies a row; a minimal super key is a *candidate key*.
-   - A foreign key in one table refers to the primary key of another table.
+   - `COUNT(*)` counts rows including NULLs; `COUNT(column)` skips NULLs.
+   - `INNER JOIN` = matching rows only; `LEFT JOIN` = all left rows plus matches.
 
    </details>
 

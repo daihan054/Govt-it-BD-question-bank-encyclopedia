@@ -1,23 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 75 questions
+**Table of Contents** — 7 subtopics · 80 questions
 
-- [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
+- [HTML, XML & Web Fundamentals (29)](#html-xml--web-fundamentals-29)
 - [PHP & Server-Side (11)](#php--server-side-11)
+- [Scripting & JavaScript (11)](#scripting--javascript-11)
 - [Web Services & APIs (10)](#web-services--apis-10)
   - [REST APIs & Message Formats (9)](#rest-apis--message-formats-9)
   - [Web Application Security (1)](#web-application-security-1)
-- [Scripting & JavaScript (9)](#scripting--javascript-9)
 - [HTTP & Status Codes (9)](#http--status-codes-9)
-- [Full Stack & Web Servers (6)](#full-stack--web-servers-6)
+- [Full Stack & Web Servers (8)](#full-stack--web-servers-8)
   - [Web Servers & CMS (4)](#web-servers--cms-4)
-  - [Cisco Telephony/Server Platforms (2)](#cisco-telephonyserver-platforms-2)
+  - [Cisco Telephony/Server Platforms (4)](#cisco-telephonyserver-platforms-4)
 - [CSS & Styling (2)](#css--styling-2)
 
 <!-- TOC END -->
 
 ---
 
-## HTML, XML & Web Fundamentals (28)
+## HTML, XML & Web Fundamentals (29)
 
 1. **Which HTML tag is used to create a hyperlink?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
    (a) \<link>  
@@ -962,7 +962,35 @@
 
    </details>
 
-27. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+27. **Which is correct?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+   A) <body color= 'yello'>  
+   B) <body bgcolor= 'yello'>  
+   C) <body background> yellow<body>  
+   D) <body background= 'yellow'>
+
+   answer: B — <body bgcolor= 'yello'>  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) `<body bgcolor='yello'>`.** In old HTML, the background colour of a whole page is set with the **`bgcolor`** attribute of the `<body>` tag.
+
+   An *attribute* is extra information written inside an HTML tag, like `name="value"`. The `<body>` tag had a `bgcolor` attribute whose value is a colour name or a hex code, for example `<body bgcolor="yellow">` or `<body bgcolor="#FFFF00">`. Note that the option prints `'yello'`, a typing mistake for `yellow`; the question is really testing which attribute is correct, and only option B uses `bgcolor`.
+
+   Why the other options are wrong:
+   - **A) `color`** — `color` sets the *text* colour (for example in the old `<font>` tag). `<body>` has no `color` attribute for background.
+   - **C) `<body background> yellow<body>`** — wrong syntax: the attribute has no value and the closing tag is missing its `/`.
+   - **D) `background='yellow'`** — the `background` attribute takes the address (URL) of a *background image*, such as `background="bg.png"`, not a colour name.
+
+   **Remember for the exam**
+   - `bgcolor` and `background` on `<body>` are *deprecated* (no longer recommended) in HTML5.
+   - Modern way: CSS — `body { background-color: yellow; }`.
+   - Background picture in CSS: `background-image: url("bg.png");`.
+   - Text colour in CSS: `color: red;`.
+
+   </details>
+
+28. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) http  
    (b) Uniform Resource Locator  
    (c) Hypertext  
@@ -1000,7 +1028,7 @@
 
    </details>
 
-28. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+29. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. XML works on more platforms  
    b. XML is suited to using webpage as frontend to database  
    c. XML was designed for portable phone  
@@ -1480,6 +1508,422 @@
 
    </details>
 
+## Scripting & JavaScript (11)
+
+1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+   (a) PHP  
+   (b) Java Servlet  
+   (c) JavaScript  
+   (d) ASP.NET
+
+   answer: c — JavaScript  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) JavaScript.** JavaScript is the standard client-side scripting language: its code runs inside the user's web browser.
+
+   *Client-side scripting* means the script is downloaded with the page and runs on the user's own computer (the client), inside the browser. It is used to make pages interactive without asking the server again: checking a form before it is sent, showing or hiding menus, animations, and updating parts of a page with AJAX. *Server-side scripting* is the opposite: the code runs on the web server, and only its output (HTML) is sent to the browser.
+
+   The question is worded oddly ("What is the use of..."), but it is asking which option is a client-side scripting language.
+
+   Why the other options are wrong:
+
+   - **(a) PHP** – runs on the web server.
+   - **(b) Java Servlet** – a Java program that runs inside a server container such as Tomcat.
+   - **(d) ASP.NET** – Microsoft's server-side framework.
+
+   **Remember for the exam**
+
+   | Client-side | Server-side |
+   |---|---|
+   | Runs in the browser | Runs on the web server |
+   | JavaScript, (old) VBScript; HTML and CSS display the page | PHP, ASP.NET, JSP/Servlet, Python, Ruby, Node.js |
+   | User can see the code | User sees only the output |
+   | Cannot access the server's database directly | Can access databases and files |
+
+   </details>
+
+2. **(a) Write a JavaScript function to validate an email.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** Write a function that tests the email string against a *regular expression* (a pattern for matching text) with the `test()` method. `test()` returns `true` when the string matches the pattern and `false` when it does not.
+
+   ```javascript
+   function validateEmail(email) {
+       const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+       return pattern.test(email);
+   }
+
+   console.log(validateEmail("student@example.com")); // true
+   console.log(validateEmail("student@example"));     // false
+   console.log(validateEmail("student example.com")); // false
+   ```
+
+   **How the pattern works:**
+   - `^` and `$` mean the whole string must match, from start to end.
+   - `[^\s@]+` means one or more characters that are not a space and not `@`. This is the user name part.
+   - `@` must appear exactly once between the user name and the domain.
+   - `[^\s@]+\.` is the domain name followed by a dot.
+   - `[^\s@]{2,}` is the top-level domain (such as `com` or `org`) with at least 2 characters.
+
+   **Remember for the exam:**
+   - `regex.test(str)` returns a boolean; `str.match(regex)` returns the matched parts or `null`.
+   - A regex checks only the **format** of an email. It cannot prove that the mailbox really exists; for that, the server sends a confirmation email.
+   - HTML5 also gives basic checking with `<input type="email">`.
+   - Always validate again on the server, because client-side JavaScript can be turned off.
+
+   </details>
+
+3. **a) JS Query তে Ajax কেন ব্যবহার করা হয়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** Ajax is used in jQuery to send data to and get data from the server **in the background, without reloading the whole web page**. Only the part of the page that needs new data is updated.
+
+   **AJAX** stands for *Asynchronous JavaScript and XML*. *Asynchronous* means the browser sends the request and keeps working; the user can still scroll, type and click while the reply is on its way. When the reply comes back, a JavaScript function (called a *callback*) puts the new data into the page. Today the data is usually JSON, not XML, but the name stayed.
+
+   **jQuery** is a JavaScript library. Writing Ajax with plain JavaScript (`XMLHttpRequest`) takes many lines and must handle browser differences. jQuery wraps this into short, simple methods:
+
+   ```javascript
+   $.ajax({
+     url: "/api/products",
+     type: "GET",
+     success: function (data) {
+       $("#list").html(data);   // update only this part of the page
+     },
+     error: function () {
+       alert("Request failed");
+     }
+   });
+   ```
+
+   **Why it is useful**
+
+   - Faster pages — only small pieces of data travel, not the full page.
+   - Better user experience — no page flash or reload.
+   - Typical uses: live search suggestions, form submission without reload, "load more" buttons, chat, checking whether a username is free.
+
+   **Remember for the exam**
+
+   | jQuery method | Use |
+   |---|---|
+   | `$.ajax()` | full control: URL, method, data, callbacks |
+   | `$.get()` | short form for an HTTP GET request |
+   | `$.post()` | short form for an HTTP POST request |
+   | `$.getJSON()` | GET that expects JSON back |
+   | `.load()` | load HTML from the server straight into an element |
+
+   </details>
+
+4. **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+   A) <head>  
+   B) <body>  
+   C) both A and B  
+   D) none
+
+   answer: C — both A and B  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) both A and B.** JavaScript can be placed inside a `<script>` element in the `<head>`, in the `<body>`, or in an external `.js` file.
+
+   The `<script>` tag can appear in either section of an HTML page:
+
+   - **In `<head>`** – the script loads before the page content is shown. This suits code that must be ready early.
+   - **In `<body>`** – usually just before the closing `</body>` tag. The HTML loads first, so the page appears faster and the script can safely use the page elements.
+   - **External file** – `<script src="app.js"></script>` keeps the code in a separate file that many pages can share and the browser can cache.
+
+   ```html
+   <head>
+     <script>console.log("in head");</script>
+   </head>
+   <body>
+     <p>Hello</p>
+     <script>console.log("in body");</script>
+   </body>
+   ```
+
+   Why the other options are wrong:
+
+   - **A) `<head>` only** and **B) `<body>` only** – each is incomplete, because both places are allowed.
+   - **D) none** – wrong, since both places are valid.
+
+   **Remember for the exam**
+
+   - JavaScript goes inside the **`<script>`** element; an external file is linked with the `src` attribute.
+   - External JS files have the extension **`.js`**, and the external file itself must not contain `<script>` tags.
+   - `defer` runs the script after the HTML is parsed, in order; `async` runs it as soon as it downloads.
+   - Placing scripts at the end of `<body>` speeds up the first display of the page.
+
+   </details>
+
+5. **What is the value of variable x after the following statement is executed in JavaScript var x2= "3" + "4" ?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
+   A) 34  
+   B) 7  
+   C) 0  
+   D) undefine
+
+   answer: A — 34  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 34.** When both operands of `+` are strings, JavaScript joins them, so `"3" + "4"` gives the string `"34"`, not the number 7.
+
+   In JavaScript the `+` operator has two jobs. With two numbers it adds them. But if either side is a string, MDN explains that the other side is converted to a string and the two are *concatenated* (joined). Here both `"3"` and `"4"` are strings (they are in quotes), so the result is the two-character string `"34"`. Running it in Node.js confirms this:
+
+   ```javascript
+   var x2 = "3" + "4";
+   console.log(x2);        // 34
+   console.log(typeof x2); // string
+   ```
+
+   (The question names the variable `x` but the code declares `x2`; the value is the same either way.)
+
+   Why the other options are wrong:
+
+   - **B) 7** – that would be `3 + 4`, with numbers and no quotes.
+   - **C) 0** – nothing here produces zero.
+   - **D) undefined** – the variable is given a value, so it is not undefined.
+
+   **Remember for the exam**
+
+   | Expression | Result |
+   |---|---|
+   | `"3" + "4"` | `"34"` |
+   | `"3" + 4` | `"34"` |
+   | `3 + 4 + "5"` | `"75"` (left to right: 7 then `"75"`) |
+   | `"5" - 2` | `3` (`-` always does maths) |
+   | `"5" * "2"` | `10` |
+   | `Number("3") + Number("4")` | `7` |
+
+   </details>
+
+6. **Which is correct to open new window/tab of browser?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
+   A) <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
+   B) <a href=[http://www.example.com](http://www.example.com) target= "blank"> new window/tab</a>  
+   C) <a href=[http://www.example.com](http://www.example.com) target= "_blank“new window”> new window</a>  
+   D) None
+
+   answer: A — <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `<a href="http://www.example.com" target="_blank">`.** The value `_blank`, with the underscore, tells the browser to open the link in a new tab or window.
+
+   The `target` attribute of the `<a>` (anchor) tag says *where* to open the linked page. HTML reserves a few special keyword values that start with an underscore. `_blank` means "a new, unnamed browsing context", which browsers show as a new tab (or a new window, depending on user settings).
+
+   ```html
+   <a href="http://www.example.com" target="_blank">new window/tab</a>
+   ```
+
+   Why the other options are wrong:
+
+   - **B) `target="blank"`** – without the underscore it is not the keyword. It is treated as a window *named* "blank". The first click may open a new tab, but later clicks reuse that same tab, so it is not the correct way.
+   - **C)** – the quotes are broken (`"_blank“new window”`), so the attribute value is invalid HTML.
+   - **D) None** – wrong, because option A is correct.
+
+   **Remember for the exam**
+
+   | `target` value | Opens the link in |
+   |---|---|
+   | `_self` | the same tab (default) |
+   | `_blank` | a new tab or window |
+   | `_parent` | the parent frame |
+   | `_top` | the full window, breaking out of all frames |
+
+   - Modern browsers give `target="_blank"` the safety of `rel="noopener"`, so the new page cannot control the old one through `window.opener`.
+
+   </details>
+
+7. **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+   A) var a= {'a', 'b', 'c'};  
+   B) var a= {'a' 'b' 'c'}  
+   C) var a= {“a” “b” “c”}  
+   D) None
+
+   answer: D — None  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) None.** All three declarations are syntax errors, because curly braces `{ }` create an *object*, and an object needs `key: value` pairs, not a bare list of values.
+
+   In JavaScript:
+
+   - **Square brackets `[ ]`** create an *array*: an ordered list of values separated by commas. MDN's example is `const fruits = ["Apple", "Banana"];`.
+   - **Curly braces `{ }`** create an *object*: a set of named properties written as `key: value`.
+
+   So a list of letters must be written with square brackets. Testing the three options in Node.js gives `SyntaxError: Unexpected string` for each one.
+
+   ```javascript
+   var a = ['a', 'b', 'c'];            // correct array
+   var o = { x: 'a', y: 'b', z: 'c' }; // correct object
+   var bad = {'a', 'b', 'c'};          // SyntaxError
+   ```
+
+   Why the other options are wrong:
+
+   - **A) `{'a', 'b', 'c'}`** – values without keys inside braces; invalid.
+   - **B) `{'a' 'b' 'c'}`** – no keys and no commas; invalid.
+   - **C) `{"a" "b" "c"}`** – same problem, and it also uses curly "smart" quotes, which JavaScript does not accept as string quotes.
+
+   **Remember for the exam**
+
+   - Declare variables with `var` (function-scoped, old), `let` (block-scoped, can change) or `const` (block-scoped, cannot be reassigned).
+   - Array: `[1, 2, 3]`; access with `arr[0]`; size with `arr.length`.
+   - Object: `{name: "Ali", age: 20}`; access with `obj.name` or `obj["name"]`.
+   - `typeof []` and `typeof {}` both give `"object"`; use `Array.isArray()` to test for an array.
+
+   </details>
+
+8. **Which one does run on client side?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+   A) PHP  
+   B) JavaScript  
+   C) ASP.NET  
+   D) None of these
+
+   answer: B — JavaScript  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) JavaScript.** JavaScript code is sent to the browser and runs on the client (the user's computer).
+
+   The *client* is the user's device and browser; the *server* is the computer that hosts the website. A client-side language runs inside the browser after the page is downloaded. It can react instantly to clicks and typing, check form fields, and change the page without reloading it. A server-side language runs on the web server, builds the page (often using a database), and sends only the finished HTML to the browser.
+
+   Why the other options are wrong:
+
+   - **A) PHP** – a server-side language; the browser never sees PHP code, only its output.
+   - **C) ASP.NET** – Microsoft's server-side web framework.
+   - **D) None of these** – wrong, since JavaScript does run on the client.
+
+   **Remember for the exam**
+
+   - Client-side: **JavaScript** (plus HTML and CSS for structure and style; VBScript in old Internet Explorer).
+   - Server-side: **PHP, ASP.NET, JSP / Servlet, Python (Django), Ruby on Rails, Perl**.
+   - **Node.js** lets JavaScript run on the server too, so JavaScript can be both.
+   - Client-side code is visible to the user (View Source); server-side code is hidden.
+
+   </details>
+
+9. **A script is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+   a. Program of sequence of instructions that is interpreted or carried out by processes directly  
+   b. Program or sequence of instructions that is interpreted or carried out by another program  
+   c. Program or sequence of instructions that is interpreted or carried out by web services only  
+   d. None of these
+
+   answer: b — Program or sequence of instructions that is interpreted or carried out by another program  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b.** A script is a program or sequence of instructions that is interpreted or carried out by another program, not run directly by the computer's processor.
+
+   TechTarget defines a script in exactly this way. The key idea is the "other program". A compiled program (for example a C program) is turned into machine code that the processor runs directly. A script stays as text, and a separate program reads it and carries out each instruction at run time. That separate program is an *interpreter* or a *host*: the browser runs JavaScript, the PHP engine runs PHP, and the shell runs a Bash script.
+
+   Because of this extra step, scripts usually run a little slower than compiled programs, but they are quicker to write and change. Scripts are often used to automate tasks.
+
+   Why the other options are wrong:
+
+   - **a.** – says the script is carried out "by processes directly". A script is not run directly by the processor; it needs another program.
+   - **c.** – says "by web services only". Scripts are run by many programs (browsers, shells, Office macros), not only web services.
+   - **d. None of these** – wrong, since b is correct.
+
+   **Remember for the exam**
+
+   | Compiled program | Script |
+   |---|---|
+   | Translated to machine code before running | Read and run by an interpreter at run time |
+   | Usually faster | Usually slower, easier to change |
+   | Examples: C, C++ | Examples: JavaScript, PHP, Python, Perl, Bash |
+
+   </details>
+
+10. **What is the correct JavaScript syntax to view "Hello World"?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+   a. respone.write("Hellow World");  
+   b. document.write("Hello World")  
+   c. "Hello World"  
+   d. echo("Hello World")
+
+   answer: b — document.write("Hello World")  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. `document.write("Hello World")`.** In JavaScript, `document.write()` writes text or HTML straight into the web page.
+
+   `document` is the JavaScript object that represents the current web page. Its `write()` method takes a string, reads it as HTML, and inserts it into the page while the page is loading. A semicolon at the end is optional in JavaScript, so the missing `;` is not a problem.
+
+   ```html
+   <script>
+     document.write("Hello World");
+   </script>
+   ```
+
+   MDN now marks `document.write()` as deprecated for new code: if it is called after the page has finished loading, it wipes the whole page. Modern code uses DOM methods instead, such as `element.textContent = "Hello World"`. For exam questions, though, `document.write()` is still the expected answer.
+
+   Why the other options are wrong:
+
+   - **a. `response.write(...)`** – from classic ASP (server-side); it is also misspelled here.
+   - **c. `"Hello World"`** – just a string value; it does not display anything.
+   - **d. `echo(...)`** – PHP's output statement, not JavaScript.
+
+   **Remember for the exam**
+
+   | Way to show output in JavaScript | Where it appears |
+   |---|---|
+   | `document.write()` | inside the page |
+   | `element.innerHTML` / `textContent` | inside a chosen element |
+   | `window.alert()` | a pop-up box |
+   | `console.log()` | the browser console (for debugging) |
+
+   </details>
+
+11. **Inside which HTML element do we put the JavaScript?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
+   a. <scripting>  
+   b. <javascript>  
+   c. <script>  
+   d. <js>
+
+   answer: c — <script>  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. `<script>`.** JavaScript code is placed inside the HTML `<script>` element.
+
+   The `<script>` element tells the browser that its content is code to run, not text to show. You can write the code between `<script>` and `</script>`, or load it from a separate file with the `src` attribute. The element can go in the `<head>` or the `<body>`.
+
+   ```html
+   <script>
+     alert("Hello");
+   </script>
+
+   <script src="main.js"></script>
+   ```
+
+   In old HTML you often saw `<script type="text/javascript">`, but in HTML5 JavaScript is the default, so the `type` attribute is not needed.
+
+   Why the other options are wrong:
+
+   - **a. `<scripting>`**, **b. `<javascript>`**, **d. `<js>`** – none of these is an HTML element. A browser would treat them as unknown tags and would not run the code.
+
+   **Remember for the exam**
+
+   - `<script>` for JavaScript; `<style>` for internal CSS; `<link>` for an external CSS file.
+   - External JS: `<script src="file.js"></script>`.
+   - `<noscript>` shows content when JavaScript is turned off.
+   - Attributes `async` and `defer` control when an external script runs.
+
+   </details>
+
 ## Web Services & APIs (10)
 
 ### REST APIs & Message Formats (9)
@@ -1841,347 +2285,6 @@
 
    </details>
 
-## Scripting & JavaScript (9)
-
-1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
-   (a) PHP  
-   (b) Java Servlet  
-   (c) JavaScript  
-   (d) ASP.NET
-
-   answer: c — JavaScript  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) JavaScript.** JavaScript is the standard client-side scripting language: its code runs inside the user's web browser.
-
-   *Client-side scripting* means the script is downloaded with the page and runs on the user's own computer (the client), inside the browser. It is used to make pages interactive without asking the server again: checking a form before it is sent, showing or hiding menus, animations, and updating parts of a page with AJAX. *Server-side scripting* is the opposite: the code runs on the web server, and only its output (HTML) is sent to the browser.
-
-   The question is worded oddly ("What is the use of..."), but it is asking which option is a client-side scripting language.
-
-   Why the other options are wrong:
-
-   - **(a) PHP** – runs on the web server.
-   - **(b) Java Servlet** – a Java program that runs inside a server container such as Tomcat.
-   - **(d) ASP.NET** – Microsoft's server-side framework.
-
-   **Remember for the exam**
-
-   | Client-side | Server-side |
-   |---|---|
-   | Runs in the browser | Runs on the web server |
-   | JavaScript, (old) VBScript; HTML and CSS display the page | PHP, ASP.NET, JSP/Servlet, Python, Ruby, Node.js |
-   | User can see the code | User sees only the output |
-   | Cannot access the server's database directly | Can access databases and files |
-
-   </details>
-
-2. **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
-   A) <head>  
-   B) <body>  
-   C) both A and B  
-   D) none
-
-   answer: C — both A and B  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) both A and B.** JavaScript can be placed inside a `<script>` element in the `<head>`, in the `<body>`, or in an external `.js` file.
-
-   The `<script>` tag can appear in either section of an HTML page:
-
-   - **In `<head>`** – the script loads before the page content is shown. This suits code that must be ready early.
-   - **In `<body>`** – usually just before the closing `</body>` tag. The HTML loads first, so the page appears faster and the script can safely use the page elements.
-   - **External file** – `<script src="app.js"></script>` keeps the code in a separate file that many pages can share and the browser can cache.
-
-   ```html
-   <head>
-     <script>console.log("in head");</script>
-   </head>
-   <body>
-     <p>Hello</p>
-     <script>console.log("in body");</script>
-   </body>
-   ```
-
-   Why the other options are wrong:
-
-   - **A) `<head>` only** and **B) `<body>` only** – each is incomplete, because both places are allowed.
-   - **D) none** – wrong, since both places are valid.
-
-   **Remember for the exam**
-
-   - JavaScript goes inside the **`<script>`** element; an external file is linked with the `src` attribute.
-   - External JS files have the extension **`.js`**, and the external file itself must not contain `<script>` tags.
-   - `defer` runs the script after the HTML is parsed, in order; `async` runs it as soon as it downloads.
-   - Placing scripts at the end of `<body>` speeds up the first display of the page.
-
-   </details>
-
-3. **What is the value of variable x after the following statement is executed in JavaScript var x2= "3" + "4" ?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
-   A) 34  
-   B) 7  
-   C) 0  
-   D) undefine
-
-   answer: A — 34  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) 34.** When both operands of `+` are strings, JavaScript joins them, so `"3" + "4"` gives the string `"34"`, not the number 7.
-
-   In JavaScript the `+` operator has two jobs. With two numbers it adds them. But if either side is a string, MDN explains that the other side is converted to a string and the two are *concatenated* (joined). Here both `"3"` and `"4"` are strings (they are in quotes), so the result is the two-character string `"34"`. Running it in Node.js confirms this:
-
-   ```javascript
-   var x2 = "3" + "4";
-   console.log(x2);        // 34
-   console.log(typeof x2); // string
-   ```
-
-   (The question names the variable `x` but the code declares `x2`; the value is the same either way.)
-
-   Why the other options are wrong:
-
-   - **B) 7** – that would be `3 + 4`, with numbers and no quotes.
-   - **C) 0** – nothing here produces zero.
-   - **D) undefined** – the variable is given a value, so it is not undefined.
-
-   **Remember for the exam**
-
-   | Expression | Result |
-   |---|---|
-   | `"3" + "4"` | `"34"` |
-   | `"3" + 4` | `"34"` |
-   | `3 + 4 + "5"` | `"75"` (left to right: 7 then `"75"`) |
-   | `"5" - 2` | `3` (`-` always does maths) |
-   | `"5" * "2"` | `10` |
-   | `Number("3") + Number("4")` | `7` |
-
-   </details>
-
-4. **Which is correct to open new window/tab of browser?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
-   A) <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
-   B) <a href=[http://www.example.com](http://www.example.com) target= "blank"> new window/tab</a>  
-   C) <a href=[http://www.example.com](http://www.example.com) target= "_blank“new window”> new window</a>  
-   D) None
-
-   answer: A — <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) `<a href="http://www.example.com" target="_blank">`.** The value `_blank`, with the underscore, tells the browser to open the link in a new tab or window.
-
-   The `target` attribute of the `<a>` (anchor) tag says *where* to open the linked page. HTML reserves a few special keyword values that start with an underscore. `_blank` means "a new, unnamed browsing context", which browsers show as a new tab (or a new window, depending on user settings).
-
-   ```html
-   <a href="http://www.example.com" target="_blank">new window/tab</a>
-   ```
-
-   Why the other options are wrong:
-
-   - **B) `target="blank"`** – without the underscore it is not the keyword. It is treated as a window *named* "blank". The first click may open a new tab, but later clicks reuse that same tab, so it is not the correct way.
-   - **C)** – the quotes are broken (`"_blank“new window”`), so the attribute value is invalid HTML.
-   - **D) None** – wrong, because option A is correct.
-
-   **Remember for the exam**
-
-   | `target` value | Opens the link in |
-   |---|---|
-   | `_self` | the same tab (default) |
-   | `_blank` | a new tab or window |
-   | `_parent` | the parent frame |
-   | `_top` | the full window, breaking out of all frames |
-
-   - Modern browsers give `target="_blank"` the safety of `rel="noopener"`, so the new page cannot control the old one through `window.opener`.
-
-   </details>
-
-5. **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
-   A) var a= {'a', 'b', 'c'};  
-   B) var a= {'a' 'b' 'c'}  
-   C) var a= {“a” “b” “c”}  
-   D) None
-
-   answer: D — None  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) None.** All three declarations are syntax errors, because curly braces `{ }` create an *object*, and an object needs `key: value` pairs, not a bare list of values.
-
-   In JavaScript:
-
-   - **Square brackets `[ ]`** create an *array*: an ordered list of values separated by commas. MDN's example is `const fruits = ["Apple", "Banana"];`.
-   - **Curly braces `{ }`** create an *object*: a set of named properties written as `key: value`.
-
-   So a list of letters must be written with square brackets. Testing the three options in Node.js gives `SyntaxError: Unexpected string` for each one.
-
-   ```javascript
-   var a = ['a', 'b', 'c'];            // correct array
-   var o = { x: 'a', y: 'b', z: 'c' }; // correct object
-   var bad = {'a', 'b', 'c'};          // SyntaxError
-   ```
-
-   Why the other options are wrong:
-
-   - **A) `{'a', 'b', 'c'}`** – values without keys inside braces; invalid.
-   - **B) `{'a' 'b' 'c'}`** – no keys and no commas; invalid.
-   - **C) `{"a" "b" "c"}`** – same problem, and it also uses curly "smart" quotes, which JavaScript does not accept as string quotes.
-
-   **Remember for the exam**
-
-   - Declare variables with `var` (function-scoped, old), `let` (block-scoped, can change) or `const` (block-scoped, cannot be reassigned).
-   - Array: `[1, 2, 3]`; access with `arr[0]`; size with `arr.length`.
-   - Object: `{name: "Ali", age: 20}`; access with `obj.name` or `obj["name"]`.
-   - `typeof []` and `typeof {}` both give `"object"`; use `Array.isArray()` to test for an array.
-
-   </details>
-
-6. **Which one does run on client side?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
-   A) PHP  
-   B) JavaScript  
-   C) ASP.NET  
-   D) None of these
-
-   answer: B — JavaScript  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) JavaScript.** JavaScript code is sent to the browser and runs on the client (the user's computer).
-
-   The *client* is the user's device and browser; the *server* is the computer that hosts the website. A client-side language runs inside the browser after the page is downloaded. It can react instantly to clicks and typing, check form fields, and change the page without reloading it. A server-side language runs on the web server, builds the page (often using a database), and sends only the finished HTML to the browser.
-
-   Why the other options are wrong:
-
-   - **A) PHP** – a server-side language; the browser never sees PHP code, only its output.
-   - **C) ASP.NET** – Microsoft's server-side web framework.
-   - **D) None of these** – wrong, since JavaScript does run on the client.
-
-   **Remember for the exam**
-
-   - Client-side: **JavaScript** (plus HTML and CSS for structure and style; VBScript in old Internet Explorer).
-   - Server-side: **PHP, ASP.NET, JSP / Servlet, Python (Django), Ruby on Rails, Perl**.
-   - **Node.js** lets JavaScript run on the server too, so JavaScript can be both.
-   - Client-side code is visible to the user (View Source); server-side code is hidden.
-
-   </details>
-
-7. **A script is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
-   a. Program of sequence of instructions that is interpreted or carried out by processes directly  
-   b. Program or sequence of instructions that is interpreted or carried out by another program  
-   c. Program or sequence of instructions that is interpreted or carried out by web services only  
-   d. None of these
-
-   answer: b — Program or sequence of instructions that is interpreted or carried out by another program  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b.** A script is a program or sequence of instructions that is interpreted or carried out by another program, not run directly by the computer's processor.
-
-   TechTarget defines a script in exactly this way. The key idea is the "other program". A compiled program (for example a C program) is turned into machine code that the processor runs directly. A script stays as text, and a separate program reads it and carries out each instruction at run time. That separate program is an *interpreter* or a *host*: the browser runs JavaScript, the PHP engine runs PHP, and the shell runs a Bash script.
-
-   Because of this extra step, scripts usually run a little slower than compiled programs, but they are quicker to write and change. Scripts are often used to automate tasks.
-
-   Why the other options are wrong:
-
-   - **a.** – says the script is carried out "by processes directly". A script is not run directly by the processor; it needs another program.
-   - **c.** – says "by web services only". Scripts are run by many programs (browsers, shells, Office macros), not only web services.
-   - **d. None of these** – wrong, since b is correct.
-
-   **Remember for the exam**
-
-   | Compiled program | Script |
-   |---|---|
-   | Translated to machine code before running | Read and run by an interpreter at run time |
-   | Usually faster | Usually slower, easier to change |
-   | Examples: C, C++ | Examples: JavaScript, PHP, Python, Perl, Bash |
-
-   </details>
-
-8. **What is the correct JavaScript syntax to view "Hello World"?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
-   a. respone.write("Hellow World");  
-   b. document.write("Hello World")  
-   c. "Hello World"  
-   d. echo("Hello World")
-
-   answer: b — document.write("Hello World")  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b. `document.write("Hello World")`.** In JavaScript, `document.write()` writes text or HTML straight into the web page.
-
-   `document` is the JavaScript object that represents the current web page. Its `write()` method takes a string, reads it as HTML, and inserts it into the page while the page is loading. A semicolon at the end is optional in JavaScript, so the missing `;` is not a problem.
-
-   ```html
-   <script>
-     document.write("Hello World");
-   </script>
-   ```
-
-   MDN now marks `document.write()` as deprecated for new code: if it is called after the page has finished loading, it wipes the whole page. Modern code uses DOM methods instead, such as `element.textContent = "Hello World"`. For exam questions, though, `document.write()` is still the expected answer.
-
-   Why the other options are wrong:
-
-   - **a. `response.write(...)`** – from classic ASP (server-side); it is also misspelled here.
-   - **c. `"Hello World"`** – just a string value; it does not display anything.
-   - **d. `echo(...)`** – PHP's output statement, not JavaScript.
-
-   **Remember for the exam**
-
-   | Way to show output in JavaScript | Where it appears |
-   |---|---|
-   | `document.write()` | inside the page |
-   | `element.innerHTML` / `textContent` | inside a chosen element |
-   | `window.alert()` | a pop-up box |
-   | `console.log()` | the browser console (for debugging) |
-
-   </details>
-
-9. **Inside which HTML element do we put the JavaScript?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
-   a. <scripting>  
-   b. <javascript>  
-   c. <script>  
-   d. <js>
-
-   answer: c — <script>  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c. `<script>`.** JavaScript code is placed inside the HTML `<script>` element.
-
-   The `<script>` element tells the browser that its content is code to run, not text to show. You can write the code between `<script>` and `</script>`, or load it from a separate file with the `src` attribute. The element can go in the `<head>` or the `<body>`.
-
-   ```html
-   <script>
-     alert("Hello");
-   </script>
-
-   <script src="main.js"></script>
-   ```
-
-   In old HTML you often saw `<script type="text/javascript">`, but in HTML5 JavaScript is the default, so the `type` attribute is not needed.
-
-   Why the other options are wrong:
-
-   - **a. `<scripting>`**, **b. `<javascript>`**, **d. `<js>`** – none of these is an HTML element. A browser would treat them as unknown tags and would not run the code.
-
-   **Remember for the exam**
-
-   - `<script>` for JavaScript; `<style>` for internal CSS; `<link>` for an external CSS file.
-   - External JS: `<script src="file.js"></script>`.
-   - `<noscript>` shows content when JavaScript is turned off.
-   - Attributes `async` and `defer` control when an external script runs.
-
-   </details>
-
 ## HTTP & Status Codes (9)
 
 1. **A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
@@ -2506,7 +2609,7 @@
 
    </details>
 
-## Full Stack & Web Servers (6)
+## Full Stack & Web Servers (8)
 
 ### Web Servers & CMS (4)
 
@@ -2646,7 +2749,7 @@
 
    </details>
 
-### Cisco Telephony/Server Platforms (2)
+### Cisco Telephony/Server Platforms (4)
 
 1. **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Linux  
@@ -2706,6 +2809,61 @@
    - CUCM = Cisco Unified Communications Manager (IP telephony call control).
    - Unity Connection = Cisco voicemail and unified messaging.
    - All of them share the Linux-based Cisco Unified Communications OS.
+
+   </details>
+
+3. **From where the data is captured in the SQL Server Database?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. Automatic call decider  
+   b. Automation call distributor  
+   c. Automatic call distributor  
+   d. Automatic historical data
+
+   answer: c — Automatic call distributor  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Automatic call distributor.** In a call-centre system, the call data stored in the SQL Server database is captured from the ACD (Automatic Call Distributor).
+
+   An **ACD** is the telephone system in a call centre that receives incoming calls and routes each one to a free agent or queue. While doing this, it produces data about every call: when it arrived, how long it waited, which agent took it and how long the talk lasted. In call-centre software such as Cisco Unified Contact Center (ICM), a *Peripheral Gateway* collects these events from the ACD, and a *Logger* writes them into a Microsoft SQL Server database. Reports are later built from that database.
+
+   **Why the other options are wrong:**
+   - a. Automatic call decider — no such device.
+   - b. Automation call distributor — wrong wording; the correct term is *Automatic* Call Distributor.
+   - d. Automatic historical data — this is the *stored result*, not the place the data comes from.
+
+   **Remember for the exam:**
+   - ACD = Automatic Call Distributor (routes incoming calls to agents).
+   - IVR = Interactive Voice Response (press 1 for ..., press 2 for ...).
+   - CTI = Computer Telephony Integration (links phone system and computer).
+   - In Cisco ICM: Router decides where calls go, Logger stores the data in SQL Server, HDS (Historical Data Server) keeps historical data for reporting.
+
+   </details>
+
+4. **What is the purpose of data logger?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+   a. keeps historical data  
+   b. keeps all the data for delivery purpose  
+   c. keeps the code for the tracking  
+   d. keeps automatic call distribution
+
+   answer: a — keeps historical data  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. keeps historical data.** A data logger records data over time and keeps it, so it can be used later as historical data for reports and analysis.
+
+   A **data logger** is a device or software component that automatically records data as events happen and stores it with a time stamp. In call-centre systems such as Cisco ICM/UCCE, the **Logger** writes call records and configuration data into a SQL Server database. That stored history is then replicated to a Historical Data Server and used for reports, for example "how many calls came in last month". So its purpose is to keep historical data.
+
+   **Why the other options are wrong:**
+   - b. Keeps all the data for delivery purpose — a logger stores data for records and reporting, not for delivering it somewhere.
+   - c. Keeps the code for the tracking — a logger stores data, not program code.
+   - d. Keeps automatic call distribution — call distribution is the job of the ACD, not the logger.
+
+   **Remember for the exam:**
+   - Data logger = records data over time with time stamps (temperature loggers, call loggers, event logs).
+   - Logged data → historical database → reports and trend analysis.
+   - Real-time data shows what is happening now; historical data shows what happened before.
 
    </details>
 

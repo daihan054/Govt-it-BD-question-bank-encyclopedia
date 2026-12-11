@@ -1,11 +1,11 @@
 <!-- TOC START -->
 **Table of Contents** — 5 subtopics · 25 questions
 
-- [MS Excel (11)](#ms-excel-11)
+- [MS Excel (12)](#ms-excel-12)
 - [MS Word (5)](#ms-word-5)
-- [MS Office & Shortcuts (4)](#ms-office--shortcuts-4)
-  - [General Computer & OS Knowledge (2)](#general-computer--os-knowledge-2)
+- [MS Office & Shortcuts (3)](#ms-office--shortcuts-3)
   - [English Language & Literature (2)](#english-language--literature-2)
+  - [General Computer & OS Knowledge (1)](#general-computer--os-knowledge-1)
 - [MS PowerPoint (3)](#ms-powerpoint-3)
 - [MS Access (2)](#ms-access-2)
 
@@ -13,7 +13,7 @@
 
 ---
 
-## MS Excel (11)
+## MS Excel (12)
 
 1. **In Microsoft Excel, every formula must begin with which of the following symbols?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) #  
@@ -43,7 +43,53 @@
 
    </details>
 
-2. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Excel — `=IF(A2<1000, A2*1.1, A2)` (or `=IF(A2<1000, A2*10%, 0)` for the commission alone); HTML — the `<marquee>` tag makes scrolling text.**
+
+   The question has two parts: (1) write the Excel syntax to find employees whose salary is below 1000 taka and add a 10% commission; (2) name the HTML tag that makes scrolling text.
+
+   **Part 1: Excel IF function**
+
+   The `IF` function checks a condition and returns one value when it is TRUE and another when it is FALSE. Its syntax is:
+
+   ```text
+   IF(logical_test, value_if_true, [value_if_false])
+   ```
+
+   Suppose the salaries are in column A, starting at A2.
+
+   ```text
+   =IF(A2<1000, A2*1.1, A2)
+   ```
+
+   - `A2<1000` is the test: is the salary below 1000?
+   - If yes, `A2*1.1` returns salary + 10% (for 900 → 990).
+   - If no, it returns the salary unchanged.
+
+   To show only the commission in its own column, use `=IF(A2<1000, A2*10%, 0)`. Drag the formula down to fill every row.
+
+   **Part 2: HTML scrolling text**
+
+   ```html
+   <marquee direction="left" scrollamount="5">Welcome to our office</marquee>
+   ```
+
+   The `<marquee>` tag moves text or images across the page. Attributes such as `direction` (left, right, up, down), `loop` and `scrollamount` (speed) control the movement. It was never part of the HTML standard and is **deprecated in HTML5**, so modern pages use CSS animations instead. For an exam answer, `<marquee>` is still the expected tag.
+
+   **Remember for the exam**
+
+   - Excel functions start with `=`. `IF` takes 3 arguments: test, value-if-true, value-if-false.
+   - Nested IF: `=IF(A2<1000, A2*1.1, IF(A2<2000, A2*1.05, A2))`.
+   - `COUNTIF(A2:A100,"<1000")` counts how many salaries are below 1000; `SUMIF` adds them.
+   - `<marquee>` = scrolling, `<blink>` = blinking (both obsolete).
+
+   </details>
+
+3. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
    (b) = sum(C9:C12)  
    (c) sum=(C9:C12)  
@@ -70,7 +116,7 @@
 
    </details>
 
-3. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
+4. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) Standard Formula  
    b) Array Formula  
    c) Complex Formula  
@@ -97,7 +143,7 @@
 
    </details>
 
-4. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+5. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) Title bar  
    b) Menu bar  
    c) Formula bar  
@@ -124,7 +170,7 @@
 
    </details>
 
-5. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+6. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    A) value  
    B) Labels  
    C) formula  
@@ -151,7 +197,7 @@
 
    </details>
 
-6. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
+7. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
    A. MS Word  
    B. MS Access  
    C. MS Excel  
@@ -184,7 +230,7 @@
 
    </details>
 
-7. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+8. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Clt+C  
    B. Shift+C  
    C. Clt+Shift+C  
@@ -212,7 +258,7 @@
 
    </details>
 
-8. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+9. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) Adobe Acrobat  
    B) MS Excel  
    C) Fax Pro  
@@ -244,7 +290,7 @@
 
    </details>
 
-9. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+10. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The date value for the day according to system clock  
    b. The time value according to system clock  
    c. Today's date as text format  
@@ -271,7 +317,7 @@
 
    </details>
 
-10. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+11. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The cell content of selected cells disappears from cell and stored in clipboard  
    b. The cells selected are marked for cutting  
    c. The selected cells are deleted and shifted left  
@@ -298,7 +344,7 @@
 
    </details>
 
-11. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+12. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Word  
    b. Excel  
    c. Access  
@@ -462,73 +508,7 @@
 
    </details>
 
-## MS Office & Shortcuts (4)
-
-### General Computer & OS Knowledge (2)
-
-1. **(a) Write the Linux/Unix commands.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **No option answer.** This item is part of a written exam question ("Write the Linux/Unix commands"), not an MCQ. It has no options, and the actual list of tasks that followed the instruction is missing from the question. So only a general guide can be given.
-
-   A *command* is an instruction you type in the terminal (the shell). Linux and Unix use short commands. Each one does one job, and you add *options* (flags such as `-l`) and *arguments* (file or folder names) after it. The table below lists the basic commands that such written questions usually ask for.
-
-   **Remember for the exam**
-
-   | Task | Command |
-   |---|---|
-   | Show current directory | `pwd` |
-   | List files (long, with hidden) | `ls -la` |
-   | Change directory | `cd /path` (`cd ..` = go up one level) |
-   | Make / remove a directory | `mkdir dir` / `rmdir dir` (`rm -r dir` if not empty) |
-   | Copy / move or rename | `cp a b` / `mv a b` |
-   | Delete a file | `rm file` |
-   | Show file contents | `cat file`, `less file`, `head`, `tail` |
-   | Search text in a file | `grep "word" file` |
-   | Change permissions | `chmod 755 file` |
-   | Change owner | `chown user file` |
-   | Running processes / kill | `ps`, `top` / `kill PID` |
-   | Disk / memory use | `df -h`, `du -sh`, `free -h` |
-   | Help for a command | `man ls` |
-
-   - In `chmod 755`, each digit is read(4) + write(2) + execute(1) for owner, group and others.
-
-   </details>
-
-2. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (a) MS Word  
-   (b) Google Chrome  
-   (c) Operating System  
-   (d) Photoshop
-
-   answer: c — Operating System  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Operating System.** An operating system is system software: it manages the computer's hardware and gives a platform on which all other programs run.
-
-   Software has two main groups. *System software* runs and controls the computer itself — it talks to the hardware (CPU, memory, disk, printer) and gives services to other programs. *Application software* is used by people to do a particular task, like writing, browsing or editing photos. Application software cannot run without system software, because it needs the operating system to reach the hardware. Examples of operating systems are Windows, Linux, macOS and Android.
-
-   - **(a) MS Word** — application software (word processor).
-   - **(b) Google Chrome** — application software (web browser).
-   - **(d) Photoshop** — application software (image editor).
-
-   **Remember for the exam**
-
-   | System software | Application software |
-   |---|---|
-   | Operating system (Windows, Linux, Android) | Word processor (MS Word) |
-   | Device drivers | Spreadsheet (Excel) |
-   | Utility programs (antivirus, disk defragmenter, WinRAR) | Web browser (Chrome) |
-   | Language translators (compiler, interpreter, assembler) | Media player (VLC) |
-   | BIOS / firmware, loader, linker | Graphics (Photoshop) |
-
-   - System software runs in the background; application software is what the user works with directly.
-
-   </details>
+## MS Office & Shortcuts (3)
 
 ### English Language & Literature (2)
 
@@ -583,6 +563,41 @@
    - Coleridge: *The Rime of the Ancient Mariner*, *Kubla Khan*.
    - Keats: *Ode to a Nightingale*; Shelley: *Ode to the West Wind*; Byron: *Don Juan*.
    - Father of English poetry: Geoffrey Chaucer.
+
+   </details>
+
+### General Computer & OS Knowledge (1)
+
+1. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+   (a) MS Word  
+   (b) Google Chrome  
+   (c) Operating System  
+   (d) Photoshop
+
+   answer: c — Operating System  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Operating System.** An operating system is system software: it manages the computer's hardware and gives a platform on which all other programs run.
+
+   Software has two main groups. *System software* runs and controls the computer itself — it talks to the hardware (CPU, memory, disk, printer) and gives services to other programs. *Application software* is used by people to do a particular task, like writing, browsing or editing photos. Application software cannot run without system software, because it needs the operating system to reach the hardware. Examples of operating systems are Windows, Linux, macOS and Android.
+
+   - **(a) MS Word** — application software (word processor).
+   - **(b) Google Chrome** — application software (web browser).
+   - **(d) Photoshop** — application software (image editor).
+
+   **Remember for the exam**
+
+   | System software | Application software |
+   |---|---|
+   | Operating system (Windows, Linux, Android) | Word processor (MS Word) |
+   | Device drivers | Spreadsheet (Excel) |
+   | Utility programs (antivirus, disk defragmenter, WinRAR) | Web browser (Chrome) |
+   | Language translators (compiler, interpreter, assembler) | Media player (VLC) |
+   | BIOS / firmware, loader, linker | Graphics (Photoshop) |
+
+   - System software runs in the background; application software is what the user works with directly.
 
    </details>
 

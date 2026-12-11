@@ -1,30 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 18 subtopics · 335 questions
+**Table of Contents** — 18 subtopics · 329 questions
 
-- [Algebra (77)](#algebra-77)
-  - [Core Algebra & Equations (71)](#core-algebra--equations-71)
-  - [Off-topic / Misplaced (CS, OS & Security) (6)](#off-topic--misplaced-cs-os--security-6)
-- [Percentage, Profit & Loss (44)](#percentage-profit--loss-44)
-  - [Percentage, Profit, Loss & Interest (41)](#percentage-profit-loss--interest-41)
-  - [Off-topic / Misplaced (GK, Web & Security) (3)](#off-topic--misplaced-gk-web--security-3)
-- [Geometry (41)](#geometry-41)
+- [Algebra (75)](#algebra-75)
+- [Percentage, Profit & Loss (42)](#percentage-profit--loss-42)
+- [Geometry (42)](#geometry-42)
 - [Basic Arithmetic (23)](#basic-arithmetic-23)
-  - [Basic Arithmetic Problems (22)](#basic-arithmetic-problems-22)
-  - [Off-topic / Misplaced (Bangla Vocabulary) (1)](#off-topic--misplaced-bangla-vocabulary-1)
-- [Arithmetic & Number Series (20)](#arithmetic--number-series-20)
-- [Set Theory (16)](#set-theory-16)
-- [Time & Work (14)](#time--work-14)
-  - [Time & Work Rate Problems (9)](#time--work-rate-problems-9)
-  - [Off-topic / Misplaced (Networking & GK) (5)](#off-topic--misplaced-networking--gk-5)
-- [Analytical Reasoning (13)](#analytical-reasoning-13)
-  - [Analytical Reasoning Puzzles (7)](#analytical-reasoning-puzzles-7)
-  - [Off-topic / Misplaced (Computer Architecture & Testing) (6)](#off-topic--misplaced-computer-architecture--testing-6)
+- [Arithmetic & Number Series (22)](#arithmetic--number-series-22)
+- [Set Theory (17)](#set-theory-17)
 - [Ratio & Proportion (13)](#ratio--proportion-13)
-- [Speed, Time & Distance (13)](#speed-time--distance-13)
-- [Average & Age Problems (12)](#average--age-problems-12)
+- [Average & Age Problems (13)](#average--age-problems-13)
+- [Permutation & Combination (12)](#permutation--combination-12)
+- [Analytical Reasoning (11)](#analytical-reasoning-11)
+- [Speed, Time & Distance (11)](#speed-time--distance-11)
 - [Time, Work & Distance (11)](#time-work--distance-11)
-- [Permutation & Combination (11)](#permutation--combination-11)
-- [Probability & Statistics (10)](#probability--statistics-10)
+- [Probability & Statistics (11)](#probability--statistics-11)
+- [Time & Work (9)](#time--work-9)
 - [Trigonometry (6)](#trigonometry-6)
 - [Numerical Methods (6)](#numerical-methods-6)
 - [Mathematical Logic (3)](#mathematical-logic-3)
@@ -34,11 +24,149 @@
 
 ---
 
-## Algebra (77)
+## Algebra (75)
 
-### Core Algebra & Equations (71)
+1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
+   (a) 25  
+   (b) 30  
+   (c) 35  
+   (d) 40
 
-1. **x² + x + 1 = 0 হলে, x²¹ + 1/x²¹ এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   answer: c — 35  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 35.** Put x = 2 and y = 3 into the expression and follow the order of operations.
+
+   The order of operations says: powers first, then multiplication, then addition. So square each number before multiplying by its coefficient (the number in front).
+
+   - Step 1: $x^2 = 2^2 = 4$ and $y^2 = 3^2 = 9$.
+   - Step 2: $2x^2 = 2 \times 4 = 8$ and $3y^2 = 3 \times 9 = 27$.
+   - Step 3: $2x^2 + 3y^2 = 8 + 27 = 35$.
+
+   **Why the other options are wrong**
+
+   - (a) 25 is the value of $(x+y)^2$, a different expression.
+   - (b) 30 and (d) 40 come from slips in multiplying or adding.
+
+   **Remember for the exam**
+
+   - $(2x)^2 = 4x^2$, but $2x^2 = 2 \cdot x^2$. The power applies only to what is directly under it.
+   - Useful identities: $(x+y)^2 = x^2 + 2xy + y^2$, $(x-y)^2 = x^2 - 2xy + y^2$, $x^2 - y^2 = (x+y)(x-y)$.
+   - With x = 2, y = 3: $(x+y)^2 = 25$, $x^2 + y^2 = 13$, $x^2 - y^2 = -5$.
+
+   </details>
+
+2. **If \\frac\{x\}\{y\} = \\frac\{1\}\{3\}, then the value of \\frac\{x^2+y^2\}\{x^2-y^2\} is—?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) -10/9  
+   (b) 5/4  
+   (c) -5/4  
+   (d) -5/3
+
+   answer: c — -5/4  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) -5/4.** Since $x/y = 1/3$, take $x = 1$ and $y = 3$ (any pair in that ratio gives the same result).
+
+   The expression has $x^2$ and $y^2$ in both the top and the bottom, so it depends only on the ratio $x/y$. That is why we can pick simple numbers.
+
+   - Step 1: $x^2 + y^2 = 1 + 9 = 10$.
+   - Step 2: $x^2 - y^2 = 1 - 9 = -8$.
+   - Step 3: $\frac{10}{-8} = -\frac{5}{4}$.
+
+   Check by dividing top and bottom by $y^2$: $\frac{(x/y)^2 + 1}{(x/y)^2 - 1} = \frac{1/9 + 1}{1/9 - 1} = \frac{10/9}{-8/9} = -\frac{5}{4}$.
+
+   **Why the other options are wrong**
+
+   - (a) -10/9 stops halfway: it divides the top (10/9) by 1 instead of by the bottom (-8/9).
+   - (b) 5/4 forgets that $x^2 - y^2$ is negative because $y > x$.
+   - (d) -5/3 comes from a wrong denominator.
+
+   **Remember for the exam**
+
+   - If $x/y = k$, then $\frac{x^2 + y^2}{x^2 - y^2} = \frac{k^2 + 1}{k^2 - 1}$ and $\frac{x + y}{x - y} = \frac{k + 1}{k - 1}$.
+   - For ratio questions, put in the smallest numbers that fit the ratio.
+
+   </details>
+
+3. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together? [ একজন ছাত্র পদার্থবিদ্যা (Physics), রসায়ন (Chemistry) এবং গণিত (Mathematics)—এই তিন বিষয়ের মোট প্রাপ্ত নম্বর রসায়নের প্রাপ্ত নম্বরের চেয়ে ১২০ বেশি। তাহলে পদার্থবিদ্যা ও গণিত—এই দুই বিষয়ের গড় নম্বর কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) 40  
+   (b) 60  
+   (c) 120  
+   (d) Cannot be determined
+
+   answer: b — 60  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 60.** The Chemistry marks cancel out, so Physics + Mathematics = 120 and their average is 60.
+
+   Let P, C and M be the marks in Physics, Chemistry and Mathematics.
+
+   - Step 1: The question says $P + C + M = C + 120$.
+   - Step 2: Subtract C from both sides: $P + M = 120$.
+   - Step 3: Average of two subjects $= \frac{P + M}{2} = \frac{120}{2} = 60$.
+
+   **Why the other options are wrong**
+
+   - (a) 40 divides 120 by 3, but the average is over two subjects, not three.
+   - (c) 120 is the total of Physics and Mathematics, not their average.
+   - (d) "Cannot be determined" is a trap: we do not know P or M separately, but we do know their sum, and that is enough for the average.
+
+   **Remember for the exam**
+
+   - Average = sum of the values ÷ number of values.
+   - Sum = average × number of values.
+   - In word problems, write an equation first; terms that appear on both sides cancel.
+
+   </details>
+
+4. **a - \\\{a - (a + 1)\\\} = ?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) a  
+   খ) 1  
+   গ) a - 1  
+   ঘ) a + 1
+
+   answer: ঘ — a + 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) a + 1.** Open the innermost bracket first, then the outer one: a − {a − (a + 1)} = a − {−1} = a + 1.
+
+   **Step-by-step work**
+
+   We follow the bracket rule (often called BODMAS): solve the innermost bracket first, and watch the minus sign in front of every bracket.
+
+   - Step 1: Remove the small bracket. A minus sign in front of a bracket flips every sign inside it: a − (a + 1) = a − a − 1 = −1.
+   - Step 2: Put this back into the curly bracket: {a − (a + 1)} = {−1}.
+   - Step 3: Remove the curly bracket. Again the minus sign flips the sign: a − {−1} = a + 1.
+
+   **Quick check:** put a = 5. Then 5 − {5 − 6} = 5 − (−1) = 6, and a + 1 = 6. It matches.
+
+   **Why the other options are wrong**
+
+   - (ক) a: you get this if you forget that a minus before a bracket changes the sign of the 1.
+   - (খ) 1: this is only the value of a − (a − 1), not of the given expression.
+   - (গ) a − 1: this comes from dropping the outer minus sign by mistake.
+
+   **Remember for the exam**
+
+   | Rule | Example |
+   |---|---|
+   | Order of brackets | first ( ), then { }, then [ ] |
+   | Minus before a bracket | −(x + y) = −x − y |
+   | Plus before a bracket | +(x − y) = x − y |
+   | Two minus signs | −(−k) = +k |
+   | BODMAS order | Brackets → Of → Division → Multiplication → Addition → Subtraction |
+
+   </details>
+
+5. **x² + x + 1 = 0 হলে, x²¹ + 1/x²¹ এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১  
    খ) ২  
    গ) ৪  
@@ -79,7 +207,7 @@
 
    </details>
 
-2. **a + b = √3 এবং b = a − 2√3 হলে, a/b এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **a + b = √3 এবং b = a − 2√3 হলে, a/b এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) −৩  
    খ) ৩  
    গ) √3/2  
@@ -116,7 +244,7 @@
 
    </details>
 
-3. **16x² + px + 25 রাশিটি পূর্ণবর্গ হতে হলে p-এর ধনাত্মক মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+7. **16x² + px + 25 রাশিটি পূর্ণবর্গ হতে হলে p-এর ধনাত্মক মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২০  
    খ) ১০  
    গ) ৪০  
@@ -152,7 +280,7 @@
 
    </details>
 
-4. **logₐ √2 = 1/6 হলে a-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+8. **logₐ √2 = 1/6 হলে a-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) 3√2  
    খ) ১  
    গ) ৮  
@@ -194,7 +322,7 @@
 
    </details>
 
-5. **যদি x³ − 1 = 0 হয়, তবে x-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+9. **যদি x³ − 1 = 0 হয়, তবে x-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১  
    খ) ০  
    গ) ২  
@@ -231,7 +359,7 @@
 
    </details>
 
-6. **The average of p, q, and r is 10. If p − q = 2 and pq = 48, what is r?** *[Assistant Maintenance Engineer 28-11-2026]*  
+10. **The average of p, q, and r is 10. If p − q = 2 and pq = 48, what is r?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 14  
    B) 16  
    C) 11  
@@ -268,7 +396,7 @@
 
    </details>
 
-7. **If x − y = 5 and xy = 24, what is x + y?** *[Assistant Maintenance Engineer 28-11-2026]*  
+11. **If x − y = 5 and xy = 24, what is x + y?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 7  
    B) ±11  
    C) 12  
@@ -308,7 +436,7 @@
 
    </details>
 
-8. **If the roots of x² − px + q = 0 differ by 1, which relation is true?** *[Assistant Maintenance Engineer 28-11-2026]*  
+12. **If the roots of x² − px + q = 0 differ by 1, which relation is true?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) p² = 4q + 1  
    B) p² = 4q − 1  
    C) q² = 4p + 1  
@@ -344,7 +472,7 @@
 
    </details>
 
-9. **If a+b+c=10 and ab+bc+ca=31, find a²+b²+c².** *[Assistant Maintenance Engineer 28-11-2026]*  
+13. **If a+b+c=10 and ab+bc+ca=31, find a²+b²+c².** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) a²+b²+c² = 38  
    B) a²+b²+c² = 31  
    C) a+b+c = 31  
@@ -381,7 +509,7 @@
 
    </details>
 
-10. **If log x = 2 and log y = 3 then log (x²y) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+14. **If log x = 2 and log y = 3 then log (x²y) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 7  
    (b) 8  
    (c) 10  
@@ -422,7 +550,7 @@
 
    </details>
 
-11. **Given that a + b = 12 and a² + b² = 74. Find the value of (a − b)² ?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+15. **Given that a + b = 12 and a² + b² = 74. Find the value of (a − b)² ?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 4  
    (b) 2  
    (c) 8  
@@ -457,7 +585,7 @@
 
    </details>
 
-12. **For which value of k does the equation x² - 6x + k = 0 have two equal roots?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+16. **For which value of k does the equation x² - 6x + k = 0 have two equal roots?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 3  
    (b) 6  
    (c) 9  
@@ -496,7 +624,7 @@
 
    </details>
 
-13. **If a + b = 10 and a² + b² = 58 what is the value of (a - b)² ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+17. **If a + b = 10 and a² + b² = 58 what is the value of (a - b)² ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 12  
    (b) 16  
    (c) 21  
@@ -530,7 +658,7 @@
 
    </details>
 
-14. **If the difference between the squares of two natural numbers is 15. What is the sum of the squares of the two numbers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+18. **If the difference between the squares of two natural numbers is 15. What is the sum of the squares of the two numbers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 113  
    (b) 116  
    (c) 225  
@@ -568,7 +696,7 @@
 
    </details>
 
-15. **A group of ducks and goats is in a place. The total number of legs is 16 more than twice the total number of heads. How many goats are there?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+19. **A group of ducks and goats is in a place. The total number of legs is 16 more than twice the total number of heads. How many goats are there?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. 4  
    খ. 8  
    গ. 12  
@@ -604,7 +732,7 @@
 
    </details>
 
-16. **If x + y = 5 and x – y = 3, what is the value of xy?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+20. **If x + y = 5 and x – y = 3, what is the value of xy?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
    (a) 4  
    (b) 3  
    (c) 15  
@@ -639,7 +767,7 @@
 
    </details>
 
-17. **If $2^{(x+3)}$ = 32, what is the value of x?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800], [nipu bhai mcq clouditorg exam]*  
+21. **If $2^{(x+3)}$ = 32, what is the value of x?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800], [nipu bhai mcq clouditorg exam]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -681,7 +809,7 @@
 
    </details>
 
-18. **If x + y = 12 and xy = 32, what is the value of x² + y²?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+22. **If x + y = 12 and xy = 32, what is the value of x² + y²?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 80  
    (b) 100  
    (c) 144  
@@ -716,7 +844,7 @@
 
    </details>
 
-19. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝেটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+23. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝেটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -743,7 +871,7 @@
 
    </details>
 
-20. **(১১.৯৮ \times ১১.৯৮ + ১১.৯৮ \times X + ০.০২ \times ০.০২) এই রাশিটি একটি নিখুঁত বর্গ হবে যদি X এর মান হয়:** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+24. **(১১.৯৮ \times ১১.৯৮ + ১১.৯৮ \times X + ০.০২ \times ০.০২) এই রাশিটি একটি নিখুঁত বর্গ হবে যদি X এর মান হয়:** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. ০.২
    খ. ১/০.২
    গ. ০.২/১
@@ -779,7 +907,7 @@
 
    </details>
 
-21. **'একটি ধনাত্মক সংখ্যা নির্ণয় কর যা ১৭ যোগ করলে, সংখ্যাটির বিপরীতের ৬০ গুণের সমান হয়'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+25. **'একটি ধনাত্মক সংখ্যা নির্ণয় কর যা ১৭ যোগ করলে, সংখ্যাটির বিপরীতের ৬০ গুণের সমান হয়'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. ৩
    খ. ১০
    গ. ১৭
@@ -816,7 +944,7 @@
 
    </details>
 
-22. **In a T-20 cricket match, the number of boundaries scored was twice the number of over boundaries by a team. The team took 22 single runs, no two or three runs and could not score from 38 deliveries. How many runs did the team score?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
+26. **In a T-20 cricket match, the number of boundaries scored was twice the number of over boundaries by a team. The team took 22 single runs, no two or three runs and could not score from 38 deliveries. How many runs did the team score?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
    (a) 124  
    (b) 144  
    (c) 150  
@@ -858,7 +986,7 @@
 
    </details>
 
-23. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+27. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) \frac{-10}{9}  
    (b) \frac{5}{4}  
    (c) -\frac{5}{4}  
@@ -895,7 +1023,7 @@
 
    </details>
 
-24. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+28. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) 40  
    (b) 60  
    (c) 120  
@@ -932,7 +1060,7 @@
 
    </details>
 
-25. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+29. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৬  
    খ. ১২  
    গ. ১৮  
@@ -968,7 +1096,7 @@
 
    </details>
 
-26. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+30. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
    (a) 13  
    (b) 17  
    (c) 23  
@@ -1005,7 +1133,7 @@
 
    </details>
 
-27. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+31. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) 3^{20}  
    (b) 9^{20}  
    (c) 9^{60}  
@@ -1041,7 +1169,7 @@
 
    </details>
 
-28. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+32. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** 9
 
    <details>
@@ -1072,7 +1200,7 @@
 
    </details>
 
-29. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+33. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) Y  
    (b) -y  
    (c) 2y  
@@ -1111,7 +1239,7 @@
 
    </details>
 
-30. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+34. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 22  
    (b) 23  
    (c) 26  
@@ -1155,7 +1283,7 @@
 
    </details>
 
-31. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+35. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) 2^{120}  
    খ) 8^{30}  
    গ) 2^{32}  
@@ -1196,7 +1324,7 @@
 
    </details>
 
-32. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+36. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** 1
 
    <details>
@@ -1222,7 +1350,7 @@
 
    </details>
 
-33. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+37. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: -4
 
    <details>
@@ -1255,7 +1383,7 @@
 
    </details>
 
-34. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+38. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Always increasing  
    (খ) always decreasing  
    (গ) Increasing for a certain range of x  
@@ -1293,7 +1421,7 @@
 
    </details>
 
-35. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+39. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 3  
@@ -1329,7 +1457,7 @@
 
    </details>
 
-36. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+40. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 11  
    (খ) 22  
    (গ) 44  
@@ -1365,7 +1493,7 @@
 
    </details>
 
-37. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+41. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) -4  
    (খ) 4  
    (গ) +4  
@@ -1402,7 +1530,7 @@
 
    </details>
 
-38. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+42. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 5/12  
    (খ) 3/32  
    (গ) 12/5  
@@ -1438,7 +1566,7 @@
 
    </details>
 
-39. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+43. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 10  
    (খ) -10  
    (গ) 15  
@@ -1481,7 +1609,7 @@
 
    </details>
 
-40. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+44. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) x=2, y=3  
    b) x=2, y=-4  
    c) x=3, y=7  
@@ -1519,7 +1647,7 @@
 
    </details>
 
-41. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+45. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 1  
    b) 1.25  
    c) 2  
@@ -1553,7 +1681,7 @@
 
    </details>
 
-42. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+46. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 10\sqrt{3}  
    b) 12\sqrt{3}  
    c) 12\sqrt{3}  
@@ -1594,7 +1722,7 @@
 
    </details>
 
-43. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+47. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) (a + 1) (a - 2) (a - 3)  
    b) (a - 1) (-2) (a - 3)
 
@@ -1630,7 +1758,7 @@
 
    </details>
 
-44. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+48. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 60  
    b. 40  
    c. 20  
@@ -1663,7 +1791,7 @@
 
    </details>
 
-45. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+49. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 3  
    b. 15  
    c. 5  
@@ -1699,7 +1827,7 @@
 
    </details>
 
-46. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+50. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 12  
    b. 13  
    c. 14  
@@ -1737,7 +1865,7 @@
 
    </details>
 
-47. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+51. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2  
    b. 7  
    c. 5  
@@ -1774,7 +1902,7 @@
 
    </details>
 
-48. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+52. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. (2x² + 2x + 1) (2x² + 3x - 1)  
    b. (2x² + 3x + 1)(2x² + 3x - 1)  
    c. (2x² + 3x + 1) (2x² - 3x + 1)  
@@ -1814,7 +1942,7 @@
 
    </details>
 
-49. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+53. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) C+f(d-7)  
    b) C+fd  
    c) cd  
@@ -1852,7 +1980,7 @@
 
    </details>
 
-50. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+54. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) p times  
    (b) 2p times  
    (c) (p+4) times  
@@ -1889,7 +2017,7 @@
 
    </details>
 
-51. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+55. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) c + \frac{b}{a}  
    (b) a + \frac{b}{c}  
    (c) b + \frac{c}{a}  
@@ -1930,7 +2058,7 @@
 
    </details>
 
-52. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+56. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) 2%  
    (b) 10%  
    (c) 6%  
@@ -1967,7 +2095,7 @@
 
    </details>
 
-53. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+57. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) n(1-r)  
    (b) 100(1-r)  
    (c) n(1-r)/100  
@@ -2002,7 +2130,7 @@
 
    </details>
 
-54. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+58. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) 0  
    (b) 1  
    (c) 1/3  
@@ -2040,7 +2168,7 @@
 
    </details>
 
-55. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+59. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
    (a) Degenerate solution  
    (b) Unbounded solution  
    (c) Alternative solution  
@@ -2079,7 +2207,7 @@
 
    </details>
 
-56. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+60. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) $0.9^p = 0.9^q$  
    (b) $0.9^p = 0.92^q$  
    (c) $9^p < 9^q$  
@@ -2117,7 +2245,7 @@
 
    </details>
 
-57. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+61. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 0  
    (b) 1  
    (c) 2  
@@ -2154,7 +2282,7 @@
 
    </details>
 
-58. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+62. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) a + b  
    b) a + b^2  
    c) ab^2  
@@ -2191,7 +2319,7 @@
 
    </details>
 
-59. **If, x-y = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+63. **If, x-y = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 7  
    খ. \pm 7  
    গ. 1  
@@ -2231,7 +2359,7 @@
 
    </details>
 
-60. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+64. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 3 and 1  
    খ. 4 and 3  
    গ. 5 and 1  
@@ -2265,7 +2393,7 @@
 
    </details>
 
-61. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+65. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 1.01  
    খ. 1.001  
    গ. 2.01  
@@ -2308,7 +2436,7 @@
 
    </details>
 
-62. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+66. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 1, 2  
    (b) 1, 1  
    (c) 2, 1  
@@ -2348,7 +2476,7 @@
 
    </details>
 
-63. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+67. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) x+1  
    (b) x-1  
    (c) x+2  
@@ -2384,7 +2512,7 @@
 
    </details>
 
-64. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+68. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 73  
    (b) 82  
    (c) 91  
@@ -2423,7 +2551,7 @@
 
    </details>
 
-65. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+69. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2458,7 +2586,7 @@
 
    </details>
 
-66. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+70. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -2500,7 +2628,7 @@
 
    </details>
 
-67. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+71. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 16  
    (b) $3\sqrt{2}$  
    (c) $2\sqrt{3}$  
@@ -2540,7 +2668,7 @@
 
    </details>
 
-68. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+72. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) k  
    B) 2k  
    C) 3k  
@@ -2587,7 +2715,7 @@
 
    </details>
 
-69. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+73. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) the maximal set of numbers for which function is defined  
    B) the maximal set of numbers which a function can take value.  
    C) it is the set of natural numbers for which a function is defined  
@@ -2629,7 +2757,7 @@
 
    </details>
 
-70. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+74. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    (a) 1/(3x-5)  
    (b) (x+5)/3  
    (c) does not exist since it is not a bijection  
@@ -2671,7 +2799,7 @@
 
    </details>
 
-71. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+75. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Idempotent matrix  
    B) Orthogonal Matrix  
    C) Null Matrix  
@@ -2713,266 +2841,44 @@
 
    </details>
 
-### Off-topic / Misplaced (CS, OS & Security) (6)
+## Percentage, Profit & Loss (42)
 
-1. **Which search algorithm expands nodes level by level before moving deeper? [ কোন সার্চ অ্যালগরিদমটি নোডগুলোকে স্তর (level) অনুযায়ী প্রসারিত করে তারপর গভীরে যায়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
-   (a) DFS  
-   (b) BFS  
-   (c) Hill climbing  
-   (d) A\*
+1. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?[ একজন ব্যক্তি কিছু ডিম কিনেছে, যার মধ্যে ১০% নষ্ট। অবশিষ্ট ডিমের ৮০% তিনি প্রতিবেশীদের দেয়। শেষপর্যন্ত তার কাছে ৩৬ ডিম রয়ে যায়। মোট কত ডিম তিনি কিনেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
+   (a) 40  
+   (b) 100  
+   (c) 200  
+   (d) 72
 
-   answer: b — BFS  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) BFS.** Breadth First Search visits **all** nodes at the current depth (level) before moving to the next, deeper level. It uses a **queue** to do this.
-
-   **How BFS works:**
-
-   - Put the start node in a queue and mark it visited.
-   - Remove the front node, visit it, and add all its unvisited neighbours to the back of the queue.
-   - Repeat until the queue is empty.
-
-   Because a queue is *First In, First Out* (FIFO), all nodes at distance 1 come out before any node at distance 2, and so on. So the search spreads out in rings, level by level.
-
-   ![Example undirected graph with nodes 0 to 4: 0 is joined to 1 and 2, 1 to 2, and 2 to 3 and 4](images/algorithm-bfs-example-undirected-graph.webp)
-   *Figure: Example graph for BFS. Source: GeeksforGeeks.*
-
-   Starting at 0, BFS visits level 1 first (1, 2), then level 2 (3, 4). Order: **0, 1, 2, 3, 4**.
-
-   **Why the other options are wrong:**
-
-   - (a) DFS — Depth First Search goes as **deep** as possible along one path first, then backtracks. It uses a stack (or recursion).
-   - (c) Hill climbing — a local-search method that always moves to the best-looking neighbour; it does not explore level by level.
-   - (d) A\* — an informed search that picks the node with the smallest f(n) = g(n) + h(n) (cost so far + estimated cost to goal), not by level.
-
-   **Remember for the exam:**
-
-   | | BFS | DFS |
-   |---|---|---|
-   | Data structure | Queue | Stack / recursion |
-   | Explores | Level by level | Deep first, then backtrack |
-   | Shortest path (unweighted graph) | Yes | No |
-   | Complete (finds a solution if one exists) | Yes | Not in infinite graphs |
-   | Memory | Higher (stores a whole level) | Lower |
-   | Time | O(V + E) | O(V + E) |
-
-   - Level-order traversal of a tree is BFS.
-
-   </details>
-
-2. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on the semaphore. The resulting value of the semaphore is—[ Semaphore শুরুতে ১০ ছিল। ৬টি wait এবং ৪টি signal অপারেশন হলে শেষ মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) 0  
-   (b) 10  
-   (c) 8  
-   (d) 12
-
-   answer: c — 8  
+   answer: c — 200  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) 8.** Each wait (P) lowers the semaphore by 1 and each signal (V) raises it by 1. So the final value is 10 − 6 + 4 = 8.
+   **Correct answer: (c) 200.** After removing the rotten 10% and giving away 80% of the rest, 18% of the eggs remain, and 18% of 200 is 36.
 
-   **What a semaphore is:** a *semaphore* is an integer variable used to control access to a shared resource by many processes. It has two operations:
+   Let x be the number of eggs he bought.
 
-   - **wait()** (also called **P** or down) — decreases the value by 1. If the value is 0, the process waits (blocks).
-   - **signal()** (also called **V** or up) — increases the value by 1 and may wake a waiting process.
+   - Step 1: 10% are rotten, so good eggs $= 90\%$ of $x = 0.9x$.
+   - Step 2: He gives 80% of the good eggs away, so he keeps $20\%$ of them: $0.2 \times 0.9x = 0.18x$.
+   - Step 3: $0.18x = 36$, so $x = 36 / 0.18 = 200$.
 
-   A **counting semaphore** can hold any non-negative value. Its starting value is the number of identical resource copies (here, 10).
+   Check: 200 eggs → 20 rotten → 180 good → gives 144 away → 36 left. Correct.
 
-   **Working:**
+   **Why the other options are wrong**
 
-   - Start: 10
-   - After 6 waits: 10 − 6 = 4
-   - After 4 signals: 4 + 4 = **8**
+   - (a) 40: only 40 × 0.18 = 7.2 eggs would be left.
+   - (b) 100: only 18 eggs would be left.
+   - (d) 72: only about 13 eggs would be left.
 
-   The value never reached 0, so no process blocked during these operations.
+   **Remember for the exam**
 
-   **Why the other options are wrong:**
-
-   - (a) 0 — would need 10 more waits than signals.
-   - (b) 10 — would need waits and signals to be equal.
-   - (d) 12 — adds the waits and subtracts the signals, the wrong way round.
-
-   **Remember for the exam:**
-
-   - Final value = **initial − (number of P) + (number of V)**.
-   - Same question in GATE CS 1998: initial 10, 6 P, 4 V → answer 8.
-   - Reverse form: initial 7, 20 P, x V, final 5 → 7 − 20 + x = 5 → x = 18.
-   - **Binary semaphore** (mutex-like): value only 0 or 1. **Counting semaphore**: any non-negative value.
-   - P comes from Dutch *proberen* (to test), V from *verhogen* (to increase) — names given by Dijkstra.
+   - Successive percentages multiply: keeping 90% and then 20% means keeping $0.9 \times 0.2 = 0.18 = 18\%$.
+   - "Gives away 80%" means "keeps 20%". Always work with what is left.
+   - Final amount = original × (1 − first %) × (1 − second %).
 
    </details>
 
-3. **Which of the items listed below is the least strong security protocol?[ নিচের তালিকায় থাকা সিকিউরিটি প্রোটোকলগুলোর মধ্যে কোনটি সবচেয়ে দুর্বল? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTP
-
-   answer: d — HTTP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) HTTP.** Plain HTTP has **no** encryption and **no** authentication, so anyone on the path can read or change the data. Among the options it gives the least protection.
-
-   **What each option is:**
-
-   - **HTTP** (HyperText Transfer Protocol, port 80) — moves web pages in *plain text* (readable as-is). It has no built-in security at all. The secure version is **HTTPS** (HTTP over TLS, port 443).
-   - **SMTP** (Simple Mail Transfer Protocol, port 25) — sends email. Plain SMTP is also clear text, but it is usually upgraded with STARTTLS or used as SMTPS (port 465).
-   - **SSL** (Secure Sockets Layer) — an encryption protocol made only for security. It is old and now replaced by **TLS**, but it still encrypts.
-   - **SFTP** (SSH File Transfer Protocol, port 22) — moves files over an encrypted SSH channel. It is the strongest of the four.
-
-   **Why the other options are wrong:**
-
-   - (a) SFTP — strong: encryption and authentication through SSH.
-   - (b) SMTP — plain SMTP is also unprotected, so it is a near tie with HTTP; but the usual answer key picks HTTP as the classic example of an insecure protocol.
-   - (c) SSL — outdated, but it is a real security protocol that encrypts data.
-
-   Note: strictly, both plain HTTP and plain SMTP send clear text, so the question is a little loose; HTTP is the standard key answer.
-
-   **Remember for the exam:**
-
-   | Insecure (clear text) | Secure replacement | Port |
-   |---|---|---|
-   | HTTP (80) | HTTPS | 443 |
-   | FTP (20/21) | SFTP / FTPS | 22 / 990 |
-   | Telnet (23) | SSH | 22 |
-   | SMTP (25) | SMTPS / STARTTLS | 465 / 587 |
-   | POP3 (110) | POP3S | 995 |
-   | IMAP (143) | IMAPS | 993 |
-
-   - SSL versions are deprecated; TLS 1.2 and TLS 1.3 are used today.
-
-   </details>
-
-4. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?[ একটি র‍্যান্ডম লিঙ্কড লিস্টকে সর্বনিম্ন টাইম কমপ্লেক্সিটিতে সর্ট (Sort) করার জন্য নিচের কোন অ্যালগরিদমটি ব্যবহার করা যায়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
-   (a) Insertion sort  
-   (b) Quick sort  
-   (c) Heap sort  
-   (d) Merge sort
-
-   answer: d — Merge sort  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Merge sort.** Merge sort sorts a linked list in O(n log n) time in every case, and it needs only *sequential* access (walking node by node), which is exactly what a linked list gives.
-
-   **Why linked lists suit merge sort:**
-
-   - In a linked list there is no index. To reach the i-th node you must walk from the head, so *random access* (jumping straight to any position) costs O(n).
-   - Merge sort never needs random access. It splits the list into two halves (using slow/fast pointers to find the middle), sorts each half, then **merges** them by reading both lists from the front.
-   - Merging in a linked list only changes `next` pointers, so it needs **no extra array** — unlike merge sort on arrays, which needs O(n) extra space.
-
-   ![Merge sort splits 70 30 50 10 into single items, then merges them back as 10 30 50 70](images/data-structure-merge-sort-divide-and-merge.webp)
-   *Figure: Merge sort — divide, then conquer and merge. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - (a) Insertion sort — easy on a linked list, but O(n²) on random data.
-   - (b) Quick sort — O(n²) in the worst case, and picking pivots and partitioning is awkward without random access.
-   - (c) Heap sort — needs random access by index (a heap is stored as an array: children of i are at 2i+1 and 2i+2), so it performs badly on a linked list.
-
-   **Remember for the exam:**
-
-   | Algorithm | Best | Average | Worst | Stable? |
-   |---|---|---|---|---|
-   | Merge sort | n log n | n log n | n log n | Yes |
-   | Quick sort | n log n | n log n | n² | No |
-   | Heap sort | n log n | n log n | n log n | No |
-   | Insertion sort | n | n² | n² | Yes |
-   | Bubble sort | n | n² | n² | Yes |
-
-   - **Arrays → Quick sort** is usually preferred (in-place, cache-friendly).
-   - **Linked lists → Merge sort** is preferred.
-
-   </details>
-
-5. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity? [ র‍্যান্ডম লিঙ্কড লিস্ট সর্ট করার জন্য সবচেয়ে কম টাইম কমপ্লেক্সিটির অ্যালগরিদম কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) Bubble Sort  
-   (b) Quick Sort  
-   (c) Heap Sort  
-   (d) Merge Sort
-
-   answer: d — Merge Sort  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Merge Sort.** Merge sort gives O(n log n) time even in the worst case, and it works by walking the list from the front, so it fits a linked list perfectly.
-
-   **The key idea:** a linked list allows only *sequential access* — to reach a node you follow `next` pointers from the head. An algorithm that keeps jumping to random positions becomes slow on a list.
-
-   Merge sort on a linked list:
-
-   - **Divide:** find the middle with a slow pointer (1 step) and a fast pointer (2 steps), and cut the list in two.
-   - **Conquer:** sort each half recursively.
-   - **Merge:** join the two sorted halves by comparing their front nodes and relinking pointers.
-
-   Every step reads nodes in order, and merging only rewires pointers, so no extra array is needed. Time is O(n log n) in best, average and worst cases.
-
-   **Why the other options are wrong:**
-
-   - (a) Bubble Sort — O(n²) on average and in the worst case; far slower for large lists.
-   - (b) Quick Sort — average O(n log n) but worst case O(n²); partitioning is clumsy without random access.
-   - (c) Heap Sort — O(n log n), but a heap depends on index arithmetic (parent i, children 2i+1, 2i+2), which a linked list cannot do quickly.
-
-   **Remember for the exam:**
-
-   - Merge sort: O(n log n) always, **stable**, needs O(n) extra space on arrays but **O(1) extra** (besides recursion) on linked lists.
-   - Quick sort: best for arrays, in-place, worst O(n²) when the pivot is always the smallest or largest.
-   - Heap sort: O(n log n) always, in-place, **not stable**.
-   - Merge sort is also the choice for **external sorting** (data too large for RAM), because it reads data sequentially.
-   - Merge sort follows the **divide and conquer** strategy, with recurrence T(n) = 2T(n/2) + O(n).
-
-   </details>
-
-6. **Which scheduling algorithm may cause starvation? [ কোন শিডিউলিং অ্যালগরিদমে স্টারভেশন (Starvation) হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
-   (a) FCFS  
-   (b) Round Robin  
-   (c) Priority Scheduling  
-   (d) FIFO
-
-   answer: c — Priority Scheduling  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Priority Scheduling.** In priority scheduling the CPU always goes to the highest-priority process. If high-priority processes keep arriving, a low-priority process may wait forever — this is called *starvation*.
-
-   **What starvation is:** *starvation* (also called *indefinite blocking*) happens when a ready process never gets the CPU because others are always chosen ahead of it. It is most likely on a busy system.
-
-   **The fix — aging:** *aging* slowly raises the priority of a process the longer it waits. In time even the lowest-priority process becomes the highest and gets to run. For example, raise a waiting process's priority by 1 every 15 minutes.
-
-   **Why the other options are wrong:**
-
-   - (a) FCFS (First Come, First Served) — processes run strictly in arrival order, so every process eventually reaches the front. No starvation (though short jobs may wait long behind a long one — the *convoy effect*).
-   - (b) Round Robin — every process gets a fixed time slice (*time quantum*) in turn, so no one is left out.
-   - (d) FIFO — another name for FCFS; no starvation.
-
-   **Remember for the exam:**
-
-   | Algorithm | Preemptive? | Starvation possible? | Key point |
-   |---|---|---|---|
-   | FCFS / FIFO | No | No | Convoy effect |
-   | SJF | No | Yes (long jobs) | Minimum average waiting time |
-   | SRTF | Yes | Yes (long jobs) | Preemptive SJF |
-   | Priority | Either | **Yes** | Fixed by **aging** |
-   | Round Robin | Yes | No | Time quantum; good for time-sharing |
-   | Multilevel Queue | Yes | Yes | Fixed queues by type |
-   | Multilevel Feedback Queue | Yes | Reduced | Processes move between queues |
-
-   </details>
-
-## Percentage, Profit & Loss (44)
-
-### Percentage, Profit, Loss & Interest (41)
-
-1. **কোন সংখ্যার ৬% বেড়ে ৩৭১ হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **কোন সংখ্যার ৬% বেড়ে ৩৭১ হয়?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২৮০  
    খ) ৩১৯  
    গ) ৩৫০  
@@ -3011,7 +2917,7 @@
 
    </details>
 
-2. **২০ টাকায় ১ ডজন কলা কিনে প্রতিটি ২ টাকা দরে বিক্রি করলে শতকরা কত লাভ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **২০ টাকায় ১ ডজন কলা কিনে প্রতিটি ২ টাকা দরে বিক্রি করলে শতকরা কত লাভ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২০%  
    খ) ১২.৫%  
    গ) ১৫%  
@@ -3051,7 +2957,7 @@
 
    </details>
 
-3. **A population of 20,000 grows by 10% in year 1, decreases by 10% in year 2, and grows by 10% in year 3. What is the final population?** *[Assistant Maintenance Engineer 28-11-2026]*  
+4. **A population of 20,000 grows by 10% in year 1, decreases by 10% in year 2, and grows by 10% in year 3. What is the final population?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 21,780  
    B) 22,000  
    C) 21,800  
@@ -3090,7 +2996,7 @@
 
    </details>
 
-4. **Two items are each sold for Tk 990. One is sold at a 10% gain and the other at a 10% loss. What is the overall result?** *[Assistant Maintenance Engineer 28-11-2026]*  
+5. **Two items are each sold for Tk 990. One is sold at a 10% gain and the other at a 10% loss. What is the overall result?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) No gain or loss  
    B) Gain of Tk 20  
    C) Loss of Tk 20  
@@ -3127,7 +3033,7 @@
 
    </details>
 
-5. **A sum at compound interest doubles in 5 years. In how many years will it become 8 times?** *[Assistant Maintenance Engineer 28-11-2026]*  
+6. **A sum at compound interest doubles in 5 years. In how many years will it become 8 times?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 10 years  
    B) 20 years  
    C) 15 years  
@@ -3164,7 +3070,7 @@
 
    </details>
 
-6. **At simple interest, a sum becomes 9 times itself in 32 years many years will it become 13 times itself?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+7. **At simple interest, a sum becomes 9 times itself in 32 years many years will it become 13 times itself?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) 40 years  
    (b) 44 years  
    (c) 48 years  
@@ -3206,7 +3112,7 @@
 
    </details>
 
-7. **A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+8. **A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 25%  
    (b) 10%  
    (c) 30%  
@@ -3249,7 +3155,7 @@
 
    </details>
 
-8. **Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+9. **Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 30,000 taka  
    (b) 25,000 taka  
    (c) 32,000 taka  
@@ -3289,7 +3195,7 @@
 
    </details>
 
-9. **A shopkeeper marks an article 40% above its cost price and then allows a 15% discount on the marked price. What is the profit percentage?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+10. **A shopkeeper marks an article 40% above its cost price and then allows a 15% discount on the marked price. What is the profit percentage?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 15%  
    (b) 19%  
    (c) 25%  
@@ -3327,7 +3233,7 @@
 
    </details>
 
-10. **The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is 100 taka. If compound interest is calculated annually, what is the principal?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+11. **The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is 100 taka. If compound interest is calculated annually, what is the principal?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 5,000 taka  
    (b) 8,000 taka  
    (c) 10,000 taka  
@@ -3367,7 +3273,7 @@
 
    </details>
 
-11. **What is 20% of 30% of 500?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+12. **What is 20% of 30% of 500?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
    (a) 20  
    (b) 30  
    (c) 40  
@@ -3404,7 +3310,7 @@
 
    </details>
 
-12. **If a sum of money doubles itself in 8 years at simple interest, what is the rate of interest?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+13. **If a sum of money doubles itself in 8 years at simple interest, what is the rate of interest?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 10%  
    (b) 12.5%  
    (c) 15%  
@@ -3444,7 +3350,7 @@
 
    </details>
 
-13. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+14. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3479,7 +3385,7 @@
 
    </details>
 
-14. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+15. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) 25,000TK  
    (b) 30,000TK  
    (c) 35,000TK  
@@ -3517,7 +3423,7 @@
 
    </details>
 
-15. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk.360 interest @6% per annum. What was the amount heborrowed?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+16. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk.360 interest @6% per annum. What was the amount heborrowed?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) Tk. 18,000  
    (b) Tk.16,000  
    (c) Tk.15,000  
@@ -3561,7 +3467,7 @@
 
    </details>
 
-16. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+17. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) 40  
    (b) 100  
    (c) 201  
@@ -3601,7 +3507,7 @@
 
    </details>
 
-17. **১২% এর মুনাফা ২০০ টাকার মুনাফা ৯৬ টাকা হয় কত বছরে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+18. **১২% এর মুনাফা ২০০ টাকার মুনাফা ৯৬ টাকা হয় কত বছরে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
    ক) ৪  
    খ) ৫  
    গ) ৬  
@@ -3639,7 +3545,7 @@
 
    </details>
 
-18. **কোন সংখ্যার ৩৭% থেকে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+19. **কোন সংখ্যার ৩৭% থেকে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৭৪  
    খ. ১১১  
    গ. ১৪৮  
@@ -3678,7 +3584,7 @@
 
    </details>
 
-19. **৪ টাকায় ৫ টি করে কিনে ৫ টাকায় ৪ টি করে বিক্রি করলে শতকরা কত লাভ হবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+20. **৪ টাকায় ৫ টি করে কিনে ৫ টাকায় ৪ টি করে বিক্রি করলে শতকরা কত লাভ হবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ৫৬.২৫%
 
    <details>
@@ -3711,7 +3617,7 @@
 
    </details>
 
-20. **যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+21. **যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ২০%
 
    <details>
@@ -3749,7 +3655,7 @@
 
    </details>
 
-21. **A tank is 40% full. If 16 liters of water is added to the tank, it becomes 4/5 full. The capacity of the tank is:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+22. **A tank is 40% full. If 16 liters of water is added to the tank, it becomes 4/5 full. The capacity of the tank is:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) 32 liters  
    (b) 35liters  
    (c) 40 liters  
@@ -3787,7 +3693,7 @@
 
    </details>
 
-22. **In a class of 24 students, one half of the student take higher math & one third take physics and one fourth take both. How many take neither?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+23. **In a class of 24 students, one half of the student take higher math & one third take physics and one fourth take both. How many take neither?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) 14  
    (b) 15  
    (c) 10  
@@ -3831,7 +3737,7 @@
 
    </details>
 
-23. **কোন আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+24. **কোন আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ৫০০০ টাকা  
    খ) ৬,৫০০ টাকা  
    গ) ৮০০০ টাকা  
@@ -3873,7 +3779,7 @@
 
    </details>
 
-24. **একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজীতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+25. **একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজীতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ২৩%  
    খ) ২৭%  
    গ) ২৮%  
@@ -3912,7 +3818,7 @@
 
    </details>
 
-25. **১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা লাভ হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+26. **১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা লাভ হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ২২%  
    খ) ৩০%  
    গ) ৩৩%  
@@ -3955,7 +3861,7 @@
 
    </details>
 
-26. **Alom sold a radio at the cost of 1950 taka at a loss of 25%. At what cost will he have to sell it to get a profit of 30%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+27. **Alom sold a radio at the cost of 1950 taka at a loss of 25%. At what cost will he have to sell it to get a profit of 30%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 4000  
    b) 3380  
    c) 3580  
@@ -3992,7 +3898,7 @@
 
    </details>
 
-27. **The loss is 30% when 10 lemons are sold per taka. How many lemons are to be sold per taka to make a profit of 40%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+28. **The loss is 30% when 10 lemons are sold per taka. How many lemons are to be sold per taka to make a profit of 40%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 2  
    b) 6  
    c) 5  
@@ -4029,7 +3935,7 @@
 
    </details>
 
-28. **Ahmed sold a t-shirt for TK. 810, and gain 8%. How much did he purchase it for?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+29. **Ahmed sold a t-shirt for TK. 810, and gain 8%. How much did he purchase it for?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Tk. 750  
    b. Tk. 875  
    c. Tk. 745  
@@ -4065,7 +3971,7 @@
 
    </details>
 
-29. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+30. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 30%  
    b. 20%  
    c. 40%  
@@ -4109,7 +4015,7 @@
 
    </details>
 
-30. **A lamp is manufactured to sell for $35.00, which yields a profit of 25% of cost. If the profit is to be reduced to 15% of cost, what will be the new retail price of the lamp?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+31. **A lamp is manufactured to sell for $35.00, which yields a profit of 25% of cost. If the profit is to be reduced to 15% of cost, what will be the new retail price of the lamp?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) $21.00  
    b) $28.00  
    c) $31.50  
@@ -4146,7 +4052,7 @@
 
    </details>
 
-31. **A manufacturer sells three products i.e. A, B and C Product A costs 200 and sells for 250. Product B costs 150 and sells for 180, product C costs 1000 and sells for 110. On which product, he has maximum percentage of profit?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+32. **A manufacturer sells three products i.e. A, B and C Product A costs 200 and sells for 250. Product B costs 150 and sells for 180, product C costs 1000 and sells for 110. On which product, he has maximum percentage of profit?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) B only  
    b) A and B both  
    c) A only  
@@ -4184,7 +4090,7 @@
 
    </details>
 
-32. **A wholesaler sells goods to a retailer at a profit of 20%. The retailer sells to the customer, who pays 80% more than the cost of the wholesaler. What is the retailer's profit?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+33. **A wholesaler sells goods to a retailer at a profit of 20%. The retailer sells to the customer, who pays 80% more than the cost of the wholesaler. What is the retailer's profit?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) 40%  
    (b) 50%  
    (c) 60%  
@@ -4222,7 +4128,7 @@
 
    </details>
 
-33. **The selling price of an article is Tk 39. If its cost price is numerically equal to its profit percent, then the cost price is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+34. **The selling price of an article is Tk 39. If its cost price is numerically equal to its profit percent, then the cost price is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 13  
    (b) 17  
    (c) 30  
@@ -4263,7 +4169,7 @@
 
    </details>
 
-34. **A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings are then increased by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+35. **A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings are then increased by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 5%  
    (b) 10%  
    (c) 23%  
@@ -4300,7 +4206,7 @@
 
    </details>
 
-35. **A shopkeeper lost 7.5% by selling an article. If he had bought it at 10% less and sold it for Tk 31 more, he would have gained 20%. Find the cost price of the article.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+36. **A shopkeeper lost 7.5% by selling an article. If he had bought it at 10% less and sold it for Tk 31 more, he would have gained 20%. Find the cost price of the article.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 50 TK  
    (b) 125 TK  
    (c) 200 TK  
@@ -4348,7 +4254,7 @@
 
    </details>
 
-36. **If a pen is sold at taka 55 it makes a profit of 10%. What is its purchase cost?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+37. **If a pen is sold at taka 55 it makes a profit of 10%. What is its purchase cost?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 50  
    খ. 110  
    গ. 45  
@@ -4383,7 +4289,7 @@
 
    </details>
 
-37. **What is 3% of 0.07?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+38. **What is 3% of 0.07?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 21  
    খ. 0.21  
    গ. 0.021  
@@ -4432,7 +4338,7 @@
 
    </details>
 
-38. **একটি পেনড্রাইভ বিক্রয়ে দোকানদার ৫% ডিসকাউন্ট দেয়। ৭% ডিসকাউন্টে তার ১৫ টাকা কম লাভ হত। পেনড্রাইভটির তালিকা মূল্য কত টাকা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+39. **একটি পেনড্রাইভ বিক্রয়ে দোকানদার ৫% ডিসকাউন্ট দেয়। ৭% ডিসকাউন্টে তার ১৫ টাকা কম লাভ হত। পেনড্রাইভটির তালিকা মূল্য কত টাকা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৬১৭  
    (b) ৭১২  
    (c) ৭৮৩  
@@ -4471,7 +4377,7 @@
 
    </details>
 
-39. **300 মিলিলিটারের মিশ্রণে 12% লবণ আছে, যদি এর সাথে 200 মিলিলিটার পানি মিলানো হয় নতুন মিশ্রণে লবণের পরিমাণ কত শতাংশ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+40. **300 মিলিলিটারের মিশ্রণে 12% লবণ আছে, যদি এর সাথে 200 মিলিলিটার পানি মিলানো হয় নতুন মিশ্রণে লবণের পরিমাণ কত শতাংশ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৭.২%  
    (b) ৭.৫%  
    (c) ৬.৯%  
@@ -4510,7 +4416,7 @@
 
    </details>
 
-40. **The price of a pen is 25% more than the price of a book. The price of a pen holder is 50% more than the price of the book. By what percentage is the price of the pen holder more than the price of the pen?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+41. **The price of a pen is 25% more than the price of a book. The price of a pen holder is 50% more than the price of the book. By what percentage is the price of the pen holder more than the price of the pen?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) 20%  
    (b) 25%  
    (c) 35%  
@@ -4546,7 +4452,7 @@
 
    </details>
 
-41. **The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+42. **The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 25  
    (b) 65  
    (c) 40  
@@ -4583,141 +4489,49 @@
 
    </details>
 
-### Off-topic / Misplaced (GK, Web & Security) (3)
+## Geometry (42)
 
-1. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+1. **একটি রম্বসের কর্ণ 8 মি ও 6 হলে এর ক্ষেত্রফল কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ৪৮  
+   খ) ২৪  
+   গ) ৬৪  
+   ঘ) ৩৬
 
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: Excel — `=IF(A2<1000, A2*1.1, A2)` (or `=IF(A2<1000, A2*10%, 0)` for the commission alone); HTML — the `<marquee>` tag makes scrolling text.**
-
-   The question has two parts: (1) write the Excel syntax to find employees whose salary is below 1000 taka and add a 10% commission; (2) name the HTML tag that makes scrolling text.
-
-   **Part 1: Excel IF function**
-
-   The `IF` function checks a condition and returns one value when it is TRUE and another when it is FALSE. Its syntax is:
-
-   ```text
-   IF(logical_test, value_if_true, [value_if_false])
-   ```
-
-   Suppose the salaries are in column A, starting at A2.
-
-   ```text
-   =IF(A2<1000, A2*1.1, A2)
-   ```
-
-   - `A2<1000` is the test: is the salary below 1000?
-   - If yes, `A2*1.1` returns salary + 10% (for 900 → 990).
-   - If no, it returns the salary unchanged.
-
-   To show only the commission in its own column, use `=IF(A2<1000, A2*10%, 0)`. Drag the formula down to fill every row.
-
-   **Part 2: HTML scrolling text**
-
-   ```html
-   <marquee direction="left" scrollamount="5">Welcome to our office</marquee>
-   ```
-
-   The `<marquee>` tag moves text or images across the page. Attributes such as `direction` (left, right, up, down), `loop` and `scrollamount` (speed) control the movement. It was never part of the HTML standard and is **deprecated in HTML5**, so modern pages use CSS animations instead. For an exam answer, `<marquee>` is still the expected tag.
-
-   **Remember for the exam**
-
-   - Excel functions start with `=`. `IF` takes 3 arguments: test, value-if-true, value-if-false.
-   - Nested IF: `=IF(A2<1000, A2*1.1, IF(A2<2000, A2*1.05, A2))`.
-   - `COUNTIF(A2:A100,"<1000")` counts how many salaries are below 1000; `SUMIF` adds them.
-   - `<marquee>` = scrolling, `<blink>` = blinking (both obsolete).
-
-   </details>
-
-2. **SQL ইনজেকশন Attack কি এবং এটি কিভাবে ক্ষতি করে?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+   answer: খ — ২৪  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Answer: SQL injection is an attack in which a hacker types SQL code into an input field so that the database runs the hacker's command. It can bypass login, steal or change data, or even delete whole tables.**
+   **Correct answer: (খ) 24.** The area of a rhombus is half the product of its two diagonals: ½ × 8 × 6 = 24 square metres.
 
-   **What it is**
+   **Why this is right**
 
-   *SQL* (Structured Query Language) is the language used to talk to a database. Many websites build a query by gluing the user's input straight into an SQL string. If the input is not checked, an attacker can type SQL code instead of normal data, and that code becomes part of the query.
+   A *rhombus* is a four-sided shape whose four sides are all equal. Its two *diagonals* (the lines joining opposite corners) cut each other in half at a right angle. These two diagonals split the rhombus into four equal right triangles. If you add up their areas you get:
 
-   **How it works**
-
-   A login page might build this query:
-
-   ```sql
-   SELECT * FROM users WHERE username = 'INPUT1' AND password = 'INPUT2';
-   ```
-
-   If the attacker types `' OR '1'='1` as the password, the query becomes:
-
-   ```sql
-   SELECT * FROM users WHERE username = 'admin' AND password = '' OR '1'='1';
-   ```
-
-   Because `'1'='1'` is always true, the condition is true for every row, and the attacker gets in without knowing the password.
-
-   **The damage it can do**
-
-   - Bypass login and gain admin rights.
-   - Steal private data such as passwords, emails and bank details.
-   - Change or delete data (for example by adding `; DROP TABLE users;`).
-   - Overload or crash the database server.
-   - Hurt the organisation's reputation and customers' trust.
-
-   **Remember for the exam**
-
-   | Type | Idea |
-   |---|---|
-   | Error-based | Uses database error messages to learn the table structure |
-   | Union-based | Uses `UNION` to join results from other tables |
-   | Blind (Boolean / time-based) | No output is shown; the attacker guesses from page changes or delays like `SLEEP()` |
-
-   **Prevention:** prepared statements (parameterized queries), input validation, stored procedures, ORM frameworks, least-privilege database accounts, and generic error messages.
-
-   </details>
-
-3. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
-   ক. নাপাম  
-   খ. নিউট্রন  
-   গ. হাইড্রোজেন  
-   ঘ. এটম
-
-   answer: খ — নিউট্রন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Neutron bomb.** A neutron bomb kills living things mainly with a burst of neutron radiation, while its blast is kept small, so buildings suffer much less damage.
-
-   **Why it is right**
-
-   A neutron bomb is also called an *enhanced radiation weapon*. It is a small thermonuclear (fusion) bomb. Its designers moved the bomb's energy away from **blast and heat** and towards **fast neutrons**. Neutrons pass through walls and metal easily and destroy living cells. So people (and tank crews) within range get a deadly dose, but because the blast is weak, buildings and vehicles in most of that area stay standing. It also leaves little long-lasting fallout, so the area can be reused soon. That is why exams describe it as "kills people, spares buildings". (In reality buildings close to the centre are still damaged — just far less than with an ordinary atom bomb.)
+   $$\text{Area} = \tfrac{1}{2} \times d_1 \times d_2 = \tfrac{1}{2} \times 8 \times 6 = 24 \text{ m}^2$$
 
    **Why the other options are wrong**
 
-   - **(ক) Napalm** — a sticky, burning jelly used in fire bombs. It burns buildings, forests and people alike.
-   - **(গ) Hydrogen bomb** — a huge fusion bomb with an enormous blast; it flattens cities.
-   - **(ঘ) Atom bomb** — a fission bomb (like Hiroshima). Its blast and heat destroy buildings and people.
+   - (ক) 48: this is 8 × 6 without the ½. That is the area of the rectangle drawn around the rhombus, not the rhombus itself.
+   - (গ) 64: this is 8 × 8, the square of one diagonal. It has no meaning here.
+   - (ঘ) 36: this is 6 × 6, again just one diagonal squared.
 
    **Remember for the exam**
 
-   | Weapon | Works by | Main effect |
-   |---|---|---|
-   | Atom bomb | Nuclear **fission** (uranium-235 / plutonium-239) | Blast + heat + radiation |
-   | Hydrogen bomb | Nuclear **fusion** of hydrogen isotopes | Far bigger blast than an atom bomb |
-   | Neutron bomb | Small fusion bomb, extra neutrons | Kills life, little damage to buildings |
-   | Napalm | Burning gelled fuel | Fire |
+   - Each half-diagonal is 4 m and 3 m, so each side = √(4² + 3²) = √25 = 5 m, and the perimeter = 4 × 5 = 20 m.
+   - Rhombus area can also be written as base × height, because a rhombus is a special parallelogram.
 
-   - The neutron bomb idea is credited to **Samuel T. Cohen** (USA, 1958).
-   - First atom bomb used in war: **Hiroshima, 6 August 1945** ("Little Boy").
+   | Shape | Area formula |
+   |---|---|
+   | Rhombus | ½ × d₁ × d₂ |
+   | Square (diagonal d) | ½ × d² |
+   | Parallelogram | base × height |
+   | Trapezium | ½ × (sum of parallel sides) × height |
+   | Kite | ½ × d₁ × d₂ |
 
    </details>
 
-## Geometry (41)
-
-1. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১০  
    খ) ১২  
    গ) ১৮  
@@ -4761,7 +4575,7 @@
 
    </details>
 
-2. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২০  
    খ) ২৫  
    গ) ২৪  
@@ -4796,7 +4610,7 @@
 
    </details>
 
-3. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১২০°  
    খ) ৬০°  
    গ) ৯০°  
@@ -4828,7 +4642,7 @@
 
    </details>
 
-4. **Each interior angle of a regular polygon is 135°. How many diagonals does it have?** *[Assistant Maintenance Engineer 28-11-2026]*  
+5. **Each interior angle of a regular polygon is 135°. How many diagonals does it have?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 44  
    B) 54  
    C) 20  
@@ -4873,7 +4687,7 @@
 
    </details>
 
-5. **The inradius of an equilateral triangle is 2√3 cm. Find its area.** *[Assistant Maintenance Engineer 28-11-2026]*  
+6. **The inradius of an equilateral triangle is 2√3 cm. Find its area.** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 12√3 cm²  
    B) 24√3 cm²  
    C) 36√3 cm²  
@@ -4914,7 +4728,7 @@
 
    </details>
 
-6. **What is the smaller angle between the hour hand and the minute hand at 8:25?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+7. **What is the smaller angle between the hour hand and the minute hand at 8:25?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) 97.5°  
    (b) 100°  
    (c) 102.5°  
@@ -4953,7 +4767,7 @@
 
    </details>
 
-7. **The sum of the interior angles of a pentagon is:** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+8. **The sum of the interior angles of a pentagon is:** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
    (a) 360  
    (b) 540  
    (c) 720  
@@ -4990,7 +4804,7 @@
 
    </details>
 
-8. **A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square’s area is by the smaller square?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+9. **A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square’s area is by the smaller square?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 40%  
    (b) 50%  
    (c) 60%  
@@ -5032,7 +4846,7 @@
 
    </details>
 
-9. **The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+10. **The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 120 sq cm  
    (b) 144 sq cm  
    (c) 100 sq cm  
@@ -5069,7 +4883,7 @@
 
    </details>
 
-10. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks? [ দুইটি ছোট বৃত্তাকার পার্কের ব্যাসার্ধ 16m এবং 12m। এই দুটি পার্ক মিলিয়ে নতুন বড় পার্ক বানালে নতুন পার্কের ব্যাসার্ধ কত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+11. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks? [ দুইটি ছোট বৃত্তাকার পার্কের ব্যাসার্ধ 16m এবং 12m। এই দুটি পার্ক মিলিয়ে নতুন বড় পার্ক বানালে নতুন পার্কের ব্যাসার্ধ কত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
    (a) 10 meter  
    (b) 14 meter  
    (c) 20 meter  
@@ -5108,7 +4922,7 @@
 
    </details>
 
-11. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is— [ একটি আয়তক্ষেত্র R যার প্রস্থ 4 ft, এটি একটি বর্গক্ষেত্র S এর সমান এলাকা যার পরিধি 24 ft। আয়তক্ষেত্র R এর পরিধি কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+12. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is— [ একটি আয়তক্ষেত্র R যার প্রস্থ 4 ft, এটি একটি বর্গক্ষেত্র S এর সমান এলাকা যার পরিধি 24 ft। আয়তক্ষেত্র R এর পরিধি কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
    (a) 9 ft  
    (b) 16 ft  
    (c) 24 ft  
@@ -5145,7 +4959,7 @@
 
    </details>
 
-12. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+13. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) 20 meter  
    (b) 15 meter  
    (c) 10 meter  
@@ -5183,7 +4997,7 @@
 
    </details>
 
-13. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+14. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) 9 ft  
    (b) 16 ft  
    (c) 24 ft  
@@ -5220,7 +5034,7 @@
 
    </details>
 
-14. **সমকোণী ত্রিভুজের অতিভুজ 10 অপর বাহুদ্বয়ের একটি 6 হলে, অপরটি কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+15. **সমকোণী ত্রিভুজের অতিভুজ 10 অপর বাহুদ্বয়ের একটি 6 হলে, অপরটি কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
    ক) ৭  
    খ) ৮  
    গ) ৯  
@@ -5259,7 +5073,7 @@
 
    </details>
 
-15. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+16. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ১২০°  
    খ. ১৮০°  
    গ. ২৮০°  
@@ -5301,7 +5115,7 @@
 
    </details>
 
-16. **একটি গাড়ির ঢাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে কত ডিগ্রি ঘুরবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+17. **একটি গাড়ির ঢাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে কত ডিগ্রি ঘুরবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ১৮০°  
    খ. ২৭০°  
    গ. ৩৭০°  
@@ -5339,7 +5153,7 @@
 
    </details>
 
-17. **সাড়ে ছয়টার সময় ঘণ্টা ও মিনিটের কাঁটার মধ্যে ক্ষুদ্রতম কোণের পরিমাণ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+18. **সাড়ে ছয়টার সময় ঘণ্টা ও মিনিটের কাঁটার মধ্যে ক্ষুদ্রতম কোণের পরিমাণ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৭.৫°  
    খ. ১৫°  
    গ. ২২.৫°  
@@ -5378,7 +5192,7 @@
 
    </details>
 
-18. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm. What is the perimeter of the square? [ একটি বর্গক্ষেত্রের ক্ষেত্রফল একটি আয়তক্ষেত্রের ক্ষেত্রফলের তিন-পঞ্চমাংশ। আয়তক্ষেত্রটির দৈর্ঘ্য ২৫ সেমি এবং প্রস্থ ১০ সেমি হলে বর্গক্ষেত্রটির পরিসীমা কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+19. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm. What is the perimeter of the square? [ একটি বর্গক্ষেত্রের ক্ষেত্রফল একটি আয়তক্ষেত্রের ক্ষেত্রফলের তিন-পঞ্চমাংশ। আয়তক্ষেত্রটির দৈর্ঘ্য ২৫ সেমি এবং প্রস্থ ১০ সেমি হলে বর্গক্ষেত্রটির পরিসীমা কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
    (a) 60 cm  
    (b) 44 cm  
    (c) 80 cm  
@@ -5429,7 +5243,7 @@
 
    </details>
 
-19. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm less than its length. What is the perimeter of the square?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+20. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm less than its length. What is the perimeter of the square?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 60cm  
    (b) 44cm  
    (c) 80cm  
@@ -5469,7 +5283,7 @@
 
    </details>
 
-20. **If the radius is increased by 100% then by how much will the area of circle be increased?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+21. **If the radius is increased by 100% then by how much will the area of circle be increased?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) 100  
    (b) 200  
    (c) 300  
@@ -5516,7 +5330,7 @@
 
    </details>
 
-21. **ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে a,b এবং c** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+22. **ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে a,b এবং c** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) a+b > c  
    (খ) a+b = c  
    (গ) a+b < c  
@@ -5550,7 +5364,7 @@
 
    </details>
 
-22. **একটি কোণের পরিমাপ ১৮১° হলে তাকে কি কোণ বলে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+23. **একটি কোণের পরিমাপ ১৮১° হলে তাকে কি কোণ বলে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) স্থূল কোণ  
    (খ) সমকোণ  
    (গ) সূক্ষ্ম কোণ  
@@ -5590,7 +5404,7 @@
 
    </details>
 
-23. **কোনটি ত্রিমাত্রিক বস্তু?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+24. **কোনটি ত্রিমাত্রিক বস্তু?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) তল  
    (খ) ঘনক  
    (গ) রেখা  
@@ -5628,7 +5442,7 @@
 
    </details>
 
-24. **বৃত্তস্থ সামান্তরিক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+25. **বৃত্তস্থ সামান্তরিক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) রম্বস  
    (খ) আয়ত  
    (গ) বর্গ  
@@ -5666,7 +5480,7 @@
 
    </details>
 
-25. **With reference to a 2 dimensional coordinate system, the vertices of a uniform and thin triangular pate are given by (0,0), (1,4) and (-7, 8) points. The centroid of the plate is-** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+26. **With reference to a 2 dimensional coordinate system, the vertices of a uniform and thin triangular pate are given by (0,0), (1,4) and (-7, 8) points. The centroid of the plate is-** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** (-2, 4)
 
    <details>
@@ -5697,7 +5511,7 @@
 
    </details>
 
-26. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাটা ও মিনিটের কাটার মধ্যকার কোণ কত? ১২০ ডিগ্রি** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+27. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাটা ও মিনিটের কাটার মধ্যকার কোণ কত? ১২০ ডিগ্রি** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5725,7 +5539,7 @@
 
    </details>
 
-27. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+28. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    **Ans:** ১২০ ডিগ্রি
 
    <details>
@@ -5752,7 +5566,7 @@
 
    </details>
 
-28. **Find the area of a circle whose circumference is 22\text{ cm}?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+29. **Find the area of a circle whose circumference is 22\text{ cm}?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 35.2\text{ cm}^2  
    (খ) 38.5\text{ cm}^2  
    (গ) 41.7\text{ cm}^2  
@@ -5787,7 +5601,7 @@
 
    </details>
 
-29. **A pole 6\text{m} high casts a shadow 2\sqrt{3}\text{ m} long on the ground, they find the angle of elevation of sun.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+30. **A pole 6\text{m} high casts a shadow 2\sqrt{3}\text{ m} long on the ground, they find the angle of elevation of sun.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 30^\circ  
    (খ) 60^\circ  
    (গ) 45^\circ  
@@ -5830,7 +5644,7 @@
 
    </details>
 
-30. **You are looking at a billboard 40m away with an angle of elevation of 30⁰. At what height is the billboard?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+31. **You are looking at a billboard 40m away with an angle of elevation of 30⁰. At what height is the billboard?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 20  
    b. 30  
    c. 40  
@@ -5874,7 +5688,7 @@
 
    </details>
 
-31. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+32. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 7 m  
    b. 35 m  
    c. 5 m  
@@ -5904,7 +5718,7 @@
 
    </details>
 
-32. **The triangular base of a prism is a right triangle of sides a and b =2a. The height h of the prism is equal to 10mm and its volume is equal to 40 mm³. What will be the lengths of the sides a and b of the triangle?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+33. **The triangular base of a prism is a right triangle of sides a and b =2a. The height h of the prism is equal to 10mm and its volume is equal to 40 mm³. What will be the lengths of the sides a and b of the triangle?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) 2mm and 3mm  
    b) 1 mm and 4 mm  
    c) 2 mm and 2 mm  
@@ -5941,7 +5755,7 @@
 
    </details>
 
-33. **The hypotenuse of a right triangle is 2 centimeters more than the longer side of the triangle. The shorter side of the triangle is 7 centimeters less than the longer side. Find the length of the hypotenuse.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+34. **The hypotenuse of a right triangle is 2 centimeters more than the longer side of the triangle. The shorter side of the triangle is 7 centimeters less than the longer side. Find the length of the hypotenuse.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) 13  
    (b) 15  
    (c) 17  
@@ -5974,7 +5788,7 @@
 
    </details>
 
-34. **In a triangle the lengths of the sides are 5, 9 and x. Which statement is always true?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+35. **In a triangle the lengths of the sides are 5, 9 and x. Which statement is always true?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) x > 5  
    (b) x < 9  
    (c) 5 < x < 9  
@@ -6008,7 +5822,7 @@
 
    </details>
 
-35. **When base is 12 inch and height is 8inch of a triangle, its area?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+36. **When base is 12 inch and height is 8inch of a triangle, its area?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 96 sq-in  
    খ. 48 sq-in  
    গ. 48 in  
@@ -6043,7 +5857,7 @@
 
    </details>
 
-36. **What is the perimeter of a square, if its area is 400sq-m?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+37. **What is the perimeter of a square, if its area is 400sq-m?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 40m  
    খ. 80m  
    গ. 20m  
@@ -6074,7 +5888,7 @@
 
    </details>
 
-37. **xy লেখচিত্রে সমীকরণ $y = -\frac{1}{2}x - 3$ এর রেখা যদি (c, −c) বিন্দুর মধ্য দিয়ে যায়, তবে c এর মান কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+38. **xy লেখচিত্রে সমীকরণ $y = -\frac{1}{2}x - 3$ এর রেখা যদি (c, −c) বিন্দুর মধ্য দিয়ে যায়, তবে c এর মান কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -6099,7 +5913,7 @@
 
    </details>
 
-38. **If the radius of a circle is decreased by 20%, then the area is decreased by:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+39. **If the radius of a circle is decreased by 20%, then the area is decreased by:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 20%  
    (b) 30%  
    (c) 36%  
@@ -6138,7 +5952,7 @@
 
    </details>
 
-39. **If the volume of a cube is 27 cubic meters, find the surface area of the cube.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+40. **If the volume of a cube is 27 cubic meters, find the surface area of the cube.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 9 square meters  
    (b) 18 square meters  
    (c) 54 square meters  
@@ -6175,7 +5989,7 @@
 
    </details>
 
-40. **What is the distance between the line 8x+6y=17 and 8x+6y-37=0?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+41. **What is the distance between the line 8x+6y=17 and 8x+6y-37=0?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. -2  
    B. 1  
    C. 2  
@@ -6209,7 +6023,7 @@
 
    </details>
 
-41. **A polygon with 25 sides can be triangulated into how many triangles?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+42. **A polygon with 25 sides can be triangulated into how many triangles?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    (a) 23  
    (b) 20  
    (c) 22  
@@ -6245,9 +6059,93 @@
 
 ## Basic Arithmetic (23)
 
-### Basic Arithmetic Problems (22)
+1. **গ) কোনো বিক্রেতাকে ৩.২৫ টাকা, ৪.৭৫ টাকা এবং ১১.৫০ টাকা একই ধরনের মুদ্রা দ্বারা পরিশোধ করতে গেলে সবচেয়ে বড় কত পয়সার মুদ্রার প্রয়োজন?** *[BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40 [bitbox it book 162]]*  
+   ঘ) নদী ও স্রোতের ম্যাথ। __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
+   40) [bitbox it book 162]__  
+   ক) কম্পিউটার নেটওয়ার্কিং এ OSI Layer এর ধাপ কয়টি? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
+   40) [bitbox it book 162]__  
+   খ) C programming এ লেখা প্রোগ্রামকে Machine code এ রূপান্তর করা হয় কিসের সাহায্যে? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
+   40) [bitbox it book 162]__  
+   গ) C programming এ ASCII keyword কতটি? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
+   40) [bitbox it book 162]__  
+   ঘ) In Java, new object declear করার জন্য operator কোনটি ব্যবহার করা হয়? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:  
+   40) [bitbox it book 162]__
 
-1. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
+ঙ) OOP তে একই মেথড একাধিক ভাবে ব্যবহার করার পদ্ধতিকে কি বলে? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+চ) IPv6 এর bit সংখ্যা কতটি? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+ছ) প্রোগ্রামিং এ সবচেয়ে কম Priority কোন Operator এর? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+জ) 1+1+1 এর বাইনারি যোগফল কত? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+ঝ) নেটওয়ার্কিং এর কোন লেয়ার এ Encryption/ Decryption করা হয়? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+ঞ) Array access করার পদ্ধতি কেমন? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+৫। Translation Bangla to English. __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+৬। Fill in the gap. __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+৭। Translate this sentence into negative. __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+৮। Knowledge কি ওয়ার্ড? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+৯। How many eggs have your hens - - - this month? -which of the following words best completes the above sentence __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+১০। War & Peace কার লেখা? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks:
+   40) [bitbox it book 163]__
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 25 paisa.** The largest coin that can pay all three amounts exactly is the HCF (highest common factor) of the amounts, which is 25 paisa.
+
+   To pay an amount using only one kind of coin, the coin value must divide the amount exactly. To pay **all three** amounts with the same coin, the coin value must divide all three. The largest such value is their *HCF* (the biggest number that divides all of them).
+
+   Step 1: Change taka to paisa (1 taka = 100 paisa): 3.25 taka = 325 paisa, 4.75 taka = 475 paisa, 11.50 taka = 1150 paisa.
+
+   Step 2: HCF of 325 and 475. 475 − 325 = 150. Then 325 = 2 × 150 + 25, and 150 = 6 × 25 + 0. So HCF(325, 475) = 25.
+
+   Step 3: HCF of 25 and 1150. 1150 = 46 × 25 + 0. So the HCF is **25**.
+
+   Check: 325 ÷ 25 = 13, 475 ÷ 25 = 19, 1150 ÷ 25 = 46. All are whole numbers.
+
+   **The short questions printed with this item (same exam)**
+   - Layers in the OSI model: **7**.
+   - C code is turned into machine code by a **compiler**.
+   - Keywords in ANSI C (C89): **32** (the item writes "ASCII", which is a misprint for ANSI).
+   - Java operator that creates a new object: **`new`**.
+   - Using one method in many forms in OOP: **polymorphism** (method overloading/overriding).
+   - Bits in an IPv6 address: **128**.
+   - Operator with the lowest precedence in C: the **comma (`,`) operator**.
+   - 1 + 1 + 1 in binary: **11** (that is, 3).
+   - OSI layer for encryption/decryption: **Presentation layer** (layer 6).
+   - Array elements are accessed by index, so access is **random (direct) access**.
+   - "Knowledge" is a **noun** (uncountable).
+   - "How many eggs have your hens **laid** this month?"
+   - *War and Peace* was written by **Leo Tolstoy**.
+
+   **Remember for the exam**
+   - Largest coin / largest measure that fits several amounts exactly → **HCF**.
+   - Smallest amount that several coins or periods all fit into → **LCM**.
+
+   </details>
+
+2. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১,৫৭০  
    খ) ১,৬৮০  
    গ) ১,৭৬০  
@@ -6282,7 +6180,7 @@
 
    </details>
 
-2. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) 0.1  
    খ) 0.001  
    গ) 0.0001  
@@ -6315,7 +6213,7 @@
 
    </details>
 
-3. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
+4. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ৮০  
    খ) ১০০  
    গ) ১২০  
@@ -6348,7 +6246,7 @@
 
    </details>
 
-4. **Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** *[Assistant Maintenance Engineer 28-11-2026]*  
+5. **Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 6  
    B) 38  
    C) 18  
@@ -6386,7 +6284,7 @@
 
    </details>
 
-5. **Find the least positive number that leaves a remainder of 4 when divided by 5, 6, or 8 and is also a multiple of 11.** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+6. **Find the least positive number that leaves a remainder of 4 when divided by 5, 6, or 8 and is also a multiple of 11.** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 364  
    (b) 244  
    (c) 604  
@@ -6421,7 +6319,7 @@
 
    </details>
 
-6. **Which of the following is the largest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
+7. **Which of the following is the largest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
    (a) 1/2  
    (b) 2/3  
    (c) 3/4  
@@ -6450,7 +6348,7 @@
 
    </details>
 
-7. **What is the Least Common Multiple (LCM) of 12, 15, and 20?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+8. **What is the Least Common Multiple (LCM) of 12, 15, and 20?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
    (a) 30  
    (b) 45  
    (c) 60  
@@ -6484,7 +6382,7 @@
 
    </details>
 
-8. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*  
+9. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*  
    ক. ৩৫ বছর  
    খ. ৪০ বছর  
    গ. ৫০ বছর  
@@ -6518,7 +6416,7 @@
 
    </details>
 
-9. **৪.০০৬ কে ০.০৪ দিয়ে ভাগ করলে ফলাফল হবে-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+10. **৪.০০৬ কে ০.০৪ দিয়ে ভাগ করলে ফলাফল হবে-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. ১.০০৯
    খ. ১০.০৯
    গ. ১০০.৯
@@ -6551,7 +6449,7 @@
 
    </details>
 
-10. **১ বর্গ ইঞ্চি সমান কত বর্গ সেন্টিমিটার?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+11. **১ বর্গ ইঞ্চি সমান কত বর্গ সেন্টিমিটার?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. ১
    খ. ৪.৪৬
    গ ৬.৪৫
@@ -6586,7 +6484,7 @@
 
    </details>
 
-11. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true? [ M বয়সে N থেকে বড়, O থেকে ছোট। M, N, O-এর বয়স m, n, o। কোনটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+12. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true? [ M বয়সে N থেকে বড়, O থেকে ছোট। M, N, O-এর বয়স m, n, o। কোনটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
    (a) m > n > o  
    (b) o > m > n  
    (c) n > m > o  
@@ -6618,7 +6516,7 @@
 
    </details>
 
-12. **When 4 is added to one half of a number, the result is 14. What is the number?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+13. **When 4 is added to one half of a number, the result is 14. What is the number?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 20  
    (b) 25  
    (c) 30  
@@ -6650,7 +6548,7 @@
 
    </details>
 
-13. **If $\frac{1}{y} = 3\frac{1}{2}$, then $\frac{1}{y+2}$ = ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+14. **If $\frac{1}{y} = 3\frac{1}{2}$, then $\frac{1}{y+2}$ = ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) $\frac{2}{16}$  
    (b) $\frac{2}{7}$  
    (c) $\frac{2}{11}$  
@@ -6682,7 +6580,7 @@
 
    </details>
 
-14. **What is the greatest prime factor of $(2^4)^2 - 1$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+15. **What is the greatest prime factor of $(2^4)^2 - 1$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 3  
    (b) 5  
    (c) 11  
@@ -6715,7 +6613,7 @@
 
    </details>
 
-15. **Which one of the following is the minimum value of the sum of two positive integers whose product is 36?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+16. **Which one of the following is the minimum value of the sum of two positive integers whose product is 36?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 12  
    (b) 15  
    (c) 20  
@@ -6750,7 +6648,7 @@
 
    </details>
 
-16. **A computer takes 50 nanoseconds to do an addition. How many additions can it do in 1 second?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+17. **A computer takes 50 nanoseconds to do an addition. How many additions can it do in 1 second?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 20 million  
    (b) 25 million  
    (c) 30 million  
@@ -6787,7 +6685,7 @@
 
    </details>
 
-17. **What is the number of divisors of 1008?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+18. **What is the number of divisors of 1008?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 12  
    (b) 20  
    (c) 30  
@@ -6820,7 +6718,7 @@
 
    </details>
 
-18. **দুটি সংখ্যার গুণফল ১৫৩৬, সংখ্যা দুটির ল.সা.গু. ৯৬ হলে, গ.সা.গু. কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+19. **দুটি সংখ্যার গুণফল ১৫৩৬, সংখ্যা দুটির ল.সা.গু. ৯৬ হলে, গ.সা.গু. কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ১৬  
    (b) ১৩  
    (c) ২  
@@ -6852,7 +6750,7 @@
 
    </details>
 
-19. **A sum of Tk 312 was divided among 100 boys and girls in such a way that each boy gets Tk 3.6 and each girl Tk 2.4. The number of girls is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+20. **A sum of Tk 312 was divided among 100 boys and girls in such a way that each boy gets Tk 3.6 and each girl Tk 2.4. The number of girls is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) 35  
    (b) 40  
    (c) 55  
@@ -6889,7 +6787,7 @@
 
    </details>
 
-20. **The value of 0.1 × 0.1 is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+21. **The value of 0.1 × 0.1 is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 0.1  
    (b) 1  
    (c) 0.01  
@@ -6919,7 +6817,7 @@
 
    </details>
 
-21. **A nurse has to record the temperature of a COVID-19 patient in Celsius, but her thermometer reads Fahrenheit. The patient's temperature is 100.7°F. What is the temperature in Celsius?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+22. **A nurse has to record the temperature of a COVID-19 patient in Celsius, but her thermometer reads Fahrenheit. The patient's temperature is 100.7°F. What is the temperature in Celsius?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 38°C  
    (b) 36.5°C  
    (c) 37.5°C  
@@ -6961,7 +6859,7 @@
 
    </details>
 
-22. **If the number a is $2^2 \times 3^1 \times 5^0$ and b is $2^1 \times 3^1 \times 5^1$, then the LCM of a and b is** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+23. **If the number a is $2^2 \times 3^1 \times 5^0$ and b is $2^1 \times 3^1 \times 5^1$, then the LCM of a and b is** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    (a) $2^2 \times 3^1 \times 5^1$  
    (b) $2^2 \times 3^2 \times 5^2$  
    (c) $2^3 \times 3^1 \times 5^0$  
@@ -6997,46 +6895,86 @@
 
    </details>
 
-### Off-topic / Misplaced (Bangla Vocabulary) (1)
+## Arithmetic & Number Series (22)
 
-1. **যে স্বামীর স্ত্রী প্রবাসে থাকে তাকে কী বলে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
-   ক. প্রোষিতভর্তৃকা  
-   খ. প্রোষিতা  
-   গ. প্রবাসিনী  
-   ঘ. প্রোষিতপত্নীক
+1. **On a 2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road. [ একটি ২ কিমি রাস্তার পাশে সমান দূরত্বে মোট ২০১টি গাছ লাগানো হয়েছে। যদি ৫০ কিমি রাস্তার পাশে একই ধরণের গাছ লাগানো হয়, যেখানে দুটি গাছের মধ্যে দূরত্ব একই থাকে, কতটি গাছ লাগানো হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) 501  
+   (b) 1000  
+   (c) 5000  
+   (d) 5001
 
-   answer: ঘ — প্রোষিতপত্নীক  
+   answer: d — 5001  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (ঘ) প্রোষিতপত্নীক.** A husband whose wife lives abroad (far away from home) is called "প্রোষিতপত্নীক".
+   **Correct answer: (d) 5001.** The trees on the 2 km road are 10 m apart, so a 50 km road has 5000 gaps of 10 m, which needs 5001 trees.
 
-   **Why it is right:** This is a one-word substitution (এক কথায় প্রকাশ) question. The word is built from "প্রোষিত" (gone abroad, living away from home) + "পত্নী" (wife) + the suffix "-ক". So the word literally means "one whose wife is away from home", and it describes the husband. Dictionaries also give "প্রোষিতভার্য" as a synonym.
+   When trees are planted in a straight line with one tree at each end, the number of gaps is always one less than the number of trees:
 
-   **Why the other options are wrong:**
+   $$\text{gaps} = \text{trees} - 1$$
 
-   - (ক) প্রোষিতভর্তৃকা — the opposite: a **wife** whose **husband** lives abroad ("ভর্তা" = husband).
-   - (খ) প্রোষিতা — simply a woman who is staying away from home; it does not describe the husband.
-   - (গ) প্রবাসিনী — a woman who lives abroad herself.
+   Step 1: On the 2 km road, 201 trees make 201 - 1 = 200 gaps.
 
-   **Remember for the exam:**
+   Step 2: 2 km = 2000 m, so each gap = 2000 / 200 = **10 m**.
 
-   | Phrase (meaning) | One word |
-   |---|---|
-   | Husband whose wife is abroad | প্রোষিতপত্নীক |
-   | Wife whose husband is abroad | প্রোষিতভর্তৃকা |
-   | Woman whose husband is dead (widow) | বিধবা |
-   | Man whose wife is dead | বিপত্নীক |
-   | Woman whose husband is alive | সধবা |
+   Step 3: The 50 km road = 50,000 m. Number of gaps = 50,000 / 10 = **5000**.
 
-   - Trick: the word ends with the person who is **away** — "-পত্নীক" means the wife is away, so it describes the husband; "-ভর্তৃকা" means the husband is away, so it describes the wife.
+   Step 4: Trees = gaps + 1 = 5000 + 1 = **5001**.
+
+   **Why the other options are wrong**
+   - **(a) 501:** this would mean a gap of 100 m, ten times too large.
+   - **(b) 1000:** has no link to the 10 m spacing.
+   - **(c) 5000:** counts the gaps only and forgets the extra tree at the start of the road.
+
+   **Remember for the exam**
+   - Straight line, trees at both ends: trees = length / gap + 1.
+   - Straight line, tree at only one end: trees = length / gap.
+   - Closed loop (round a circular park or a square field): trees = perimeter / gap (no +1).
+   - Both sides of the road: double the one-side answer.
 
    </details>
 
-## Arithmetic & Number Series (20)
+2. **The following is not a prime number that is divisible only by itself and 1. Which of the following is a not prime number? [ নিচের কোনটি মৌলিক সংখ্যা (Prime Number)? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+   (a) 2  
+   (b) 7  
+   (c) 99  
+   (d) 181
 
-1. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   answer: c — 99  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 99.** 99 = 9 × 11, so it has divisors other than 1 and itself. That makes it a *composite* (not prime) number. The other three options are prime.
+
+   Note: the question is badly worded. The English part asks for the number that is **not** prime, while the bracketed Bengali line asks which number **is** prime. The key follows the English stem, so the answer is the only non-prime number, 99.
+
+   **Why this is right**
+
+   A *prime number* is a whole number greater than 1 that has exactly two divisors: 1 and the number itself. A *composite number* has more than two divisors.
+
+   To test a number n for primality, try dividing it by the primes up to √n. If none of them divides n, then n is prime.
+
+   - 99: the digit sum is 9 + 9 = 18, which is divisible by 9, so 99 is divisible by 9. 99 = 9 × 11 = 3² × 11. **Not prime.**
+
+   **Why the other options are prime**
+
+   - (a) 2: its only divisors are 1 and 2. It is the only even prime.
+   - (b) 7: its only divisors are 1 and 7.
+   - (d) 181: √181 is about 13.4. 181 is not divisible by 2, 3, 5, 7, 11 or 13, so it is prime.
+
+   **Remember for the exam**
+
+   - 1 is neither prime nor composite.
+   - 2 is the smallest prime and the only even prime.
+   - There are 25 primes between 1 and 100.
+   - Twin primes differ by 2: (3, 5), (5, 7), (11, 13), (17, 19).
+   - Quick divisibility tests: by 3 or 9 → digit sum divisible by 3 or 9; by 11 → difference of alternate digit sums divisible by 11.
+
+   </details>
+
+3. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ৪০  
    খ) ৪১  
    গ) ৮১  
@@ -7073,7 +7011,7 @@
 
    </details>
 
-2. **Find the missing number in the following sequence: 2, 6, 15, 31, 56, 92?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+4. **Find the missing number in the following sequence: 2, 6, 15, 31, 56, 92?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 128  
    (b) 135  
    (c) 141  
@@ -7112,7 +7050,7 @@
 
    </details>
 
-3. **What is the sum of 1 + 3 + 5 ….. + 21?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+5. **What is the sum of 1 + 3 + 5 ….. + 21?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 81  
    (b) 100  
    (c) 110  
@@ -7153,7 +7091,7 @@
 
    </details>
 
-4. **Find the missing number: 5, 11, 23, 47, ….. ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+6. **Find the missing number: 5, 11, 23, 47, ….. ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 91  
    (b) 93  
    (c) 95  
@@ -7189,7 +7127,7 @@
 
    </details>
 
-5. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+7. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ১২  
    b) ১৫  
    c) ১৬  
@@ -7230,7 +7168,7 @@
 
    </details>
 
-6. **প্রথম n সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+8. **প্রথম n সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) 2n  
    b) n^2  
    c) n^3  
@@ -7269,7 +7207,7 @@
 
    </details>
 
-7. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+9. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) 501  
    (b) 1000  
    (c) 5000  
@@ -7312,7 +7250,7 @@
 
    </details>
 
-8. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+10. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) \frac{n(n+1)}{2}  
    b) \left\{\frac{n(n+1)}{2}\right\}  
    c) \frac{n(n+1)(n+2)}{6}  
@@ -7353,7 +7291,7 @@
 
    </details>
 
-9. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+11. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৩৫৫  
    খ. ৪৬৫  
    গ. ৫২৫  
@@ -7395,7 +7333,7 @@
 
    </details>
 
-10. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+12. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 13  
    (b) 17  
    (c) 23  
@@ -7429,7 +7367,7 @@
 
    </details>
 
-11. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+13. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 2  
    (b) 7  
    (c) 99  
@@ -7462,7 +7400,7 @@
 
    </details>
 
-12. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+14. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১৮
 
    <details>
@@ -7493,7 +7431,7 @@
 
    </details>
 
-13. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+15. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) 10^{-6}\text{ m}^3  
    (খ) 10^{-3}\text{ m}^3  
    (গ) 10^{-2}\text{ m}^3  
@@ -7534,7 +7472,7 @@
 
    </details>
 
-14. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+16. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 122ᵗʰ  
    b) 127ᵗʰ  
    c) 136ᵗʰ  
@@ -7577,7 +7515,7 @@
 
    </details>
 
-15. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+17. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 70  
    b. 72  
    c. 138  
@@ -7613,7 +7551,7 @@
 
    </details>
 
-16. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+18. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 34  
    b. 36  
    c. 38  
@@ -7649,7 +7587,7 @@
 
    </details>
 
-17. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+19. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 10  
    খ. 5  
    গ. 4  
@@ -7692,7 +7630,7 @@
 
    </details>
 
-18. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+20. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 216  
    খ. 125  
    গ. 100  
@@ -7724,7 +7662,7 @@
 
    </details>
 
-19. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+21. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 0.02  
    খ. 1/100  
    গ. 10  
@@ -7761,7 +7699,7 @@
 
    </details>
 
-20. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+22. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) 11  
    B) 13  
    C) 15  
@@ -7799,7 +7737,7 @@
 
    </details>
 
-## Set Theory (16)
+## Set Theory (17)
 
 1. **Of 60 employees, 38 speak English, 30 speak Arabic, and 8 speak neither. How many speak both?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 16  
@@ -7990,7 +7928,47 @@
 
    </details>
 
-6. **Two sets are called disjoint if their ______ is an empty set.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+6. **In a group there are 100 students. 72 students can speak English and 43 can speak French. Answer the following question.** *[Bangladesh Power Development Board Post: Assistant Engineer (ICT); Date: 10 May, 2024; Exam Taker: BUET MCQ:60, Dept:40 [bitbox it book 395]]*  
+   (i) Find no of students who can speak English only.  
+   (ii) Find no of students who can speak French only.  
+   (iii) Find no of students who can speak both.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: (i) English only = 57, (ii) French only = 28, (iii) both = 15.** We use the rule for two overlapping sets, called the *inclusion–exclusion principle*.
+
+   **Why this is right**
+
+   Think of two circles that overlap. One circle holds the English speakers, the other holds the French speakers. Students who speak both languages sit in the shared middle part. When we add 72 + 43, the students in the middle are counted twice, once in each circle. So:
+
+   $$n(E \cup F) = n(E) + n(F) - n(E \cap F)$$
+
+   Here every one of the 100 students speaks at least one language, so n(E ∪ F) = 100.
+
+   - Step 1 (both): 100 = 72 + 43 − both, so both = 115 − 100 = **15**.
+   - Step 2 (English only): 72 − 15 = **57**.
+   - Step 3 (French only): 43 − 15 = **28**.
+   - Check: 57 + 28 + 15 = 100. Correct.
+
+   ![Venn diagram of two overlapping sets A and B with only the shared middle region shaded, which shows the students who speak both languages](images/gk-two-set-venn-intersection.png)
+   *Figure: Two overlapping sets; the shaded part is A ∩ B (here, students who speak both English and French). Source: Wikimedia Commons.*
+
+   The question only works if nobody speaks neither language. If the question had said, for example, "5 students speak neither", then n(E ∪ F) would be 95 and both would be 72 + 43 − 95 = 20.
+
+   **Remember for the exam**
+
+   | Quantity | Formula |
+   |---|---|
+   | At least one (A or B) | n(A) + n(B) − n(A ∩ B) |
+   | Both | n(A) + n(B) − n(A ∪ B) |
+   | A only | n(A) − n(A ∩ B) |
+   | Exactly one | n(A) + n(B) − 2·n(A ∩ B) |
+   | Neither | Total − n(A ∪ B) |
+
+   </details>
+
+7. **Two sets are called disjoint if their ______ is an empty set.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) Union  
    (খ) Difference  
    (গ) Intersection  
@@ -8026,7 +8004,7 @@
 
    </details>
 
-7. **Of 100 students 90 passed in Bangla, 85 in Mathematics and 80 in both subjects. How many students failed in both subjects?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+8. **Of 100 students 90 passed in Bangla, 85 in Mathematics and 80 in both subjects. How many students failed in both subjects?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 7  
    b) 5  
    c) 15  
@@ -8064,7 +8042,7 @@
 
    </details>
 
-8. **In a room of 36 people, 20 players play chess while 28 players play poker. How many players pay both?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+9. **In a room of 36 people, 20 players play chess while 28 players play poker. How many players pay both?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 48  
    b. 20  
    c. 12  
@@ -8105,7 +8083,7 @@
 
    </details>
 
-9. **In a Group of 15, 7 can speak Spanish, 8 can speak French and 3 can speak neither. What fraction of the group can speak both French and Spanish?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+10. **In a Group of 15, 7 can speak Spanish, 8 can speak French and 3 can speak neither. What fraction of the group can speak both French and Spanish?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) 1/5  
    b) 4/15  
    c) 1/3  
@@ -8142,7 +8120,7 @@
 
    </details>
 
-10. **Which of the following statements is the negation of the statements “4 is odd or -9 is positive”?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+11. **Which of the following statements is the negation of the statements “4 is odd or -9 is positive”?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) 4 is even or -9 is not negative  
    B) 4 is odd or -9 is not negative  
    C) 4 is even and -9 is negative  
@@ -8186,7 +8164,7 @@
 
    </details>
 
-11. **If A has 4 elements and B has 8 elements, then the minimum and maximum number of elements is A \cup B respectively?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+12. **If A has 4 elements and B has 8 elements, then the minimum and maximum number of elements is A \cup B respectively?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) 4, 8  
    B) 8, 12  
    C) 4, 12  
@@ -8223,7 +8201,7 @@
 
    </details>
 
-12. **What is the Cartesian product of A = {1, 2} and B = {a, b}?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+13. **What is the Cartesian product of A = {1, 2} and B = {a, b}?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    (a) {(1,a), (1,b), (2,a), (b,b)}  
    (b) {(1,1), (2,2), (a,a), (b,b)}  
    (c) {(1,a), (2,a), (1,b), (2,b)}  
@@ -8260,7 +8238,7 @@
 
    </details>
 
-13. **If A= {1,2,3} and B= {1,2,5} then A-B=?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+14. **If A= {1,2,3} and B= {1,2,5} then A-B=?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    A) {1}  
    B) {5}  
    C) {3}  
@@ -8305,7 +8283,7 @@
 
    </details>
 
-14. **If set A = {1, 2} and B = {3, 4}, then A × B (the Cartesian product of set A and B) is** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+15. **If set A = {1, 2} and B = {3, 4}, then A × B (the Cartesian product of set A and B) is** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) {1, 2, 3, 4}  
    (b) {(1,3), (2,4)}  
    (c) {(1,3), (2,4), (1,4), (2,3)}  
@@ -8340,7 +8318,7 @@
 
    </details>
 
-15. **Two sets are called disjoint if the ________ is an empty set.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+16. **Two sets are called disjoint if the ________ is an empty set.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    A) intersection  
    B) union  
    C) difference  
@@ -8373,7 +8351,7 @@
 
    </details>
 
-16. **A relation R on set B is an equivalence relation if it is:** *[49th Special BCS (Computer Science) nipu bhai mcq 830]*  
+17. **A relation R on set B is an equivalence relation if it is:** *[49th Special BCS (Computer Science) nipu bhai mcq 830]*  
    (a) Reflexive and symmetric  
    (b) Reflexive and transitive  
    (c) Symmetric and transitive  
@@ -8411,1087 +8389,6 @@
    - Examples of equivalence: equality (=), congruence mod n, "parallel to" (taking a line as parallel to itself).
    - "≤" on numbers is a partial order, not an equivalence (it is not symmetric).
    - Equivalence classes always form a *partition* of the set.
-
-   </details>
-
-## Time & Work (14)
-
-### Time & Work Rate Problems (9)
-
-1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ৪ ঘণ্টায়  
-   খ) ৫ ঘণ্টায়  
-   গ) ৬ ঘণ্টায়  
-   ঘ) ৭ ঘণ্টায়
-
-   answer: গ — ৬ ঘণ্টায়  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) 6 hours.** Add the work done by each pipe in one hour: 1/10 + 1/15 = 1/6 of the cistern, so the full cistern takes 6 hours.
-
-   The idea: if a pipe fills a tank in n hours, it fills $\dfrac{1}{n}$ of the tank every hour. This is called its *rate of work*. When pipes run together, their rates add up.
-
-   **Step 1:** First pipe fills $\dfrac{1}{10}$ per hour; second pipe fills $\dfrac{1}{15}$ per hour.
-
-   **Step 2:** Together: $\dfrac{1}{10} + \dfrac{1}{15} = \dfrac{3}{30} + \dfrac{2}{30} = \dfrac{5}{30} = \dfrac{1}{6}$ per hour.
-
-   **Step 3:** Time = $1 \div \dfrac{1}{6} = 6$ hours.
-
-   Shortcut: $\dfrac{a \times b}{a + b} = \dfrac{10 \times 15}{10 + 15} = \dfrac{150}{25} = 6$ hours.
-
-   Why the other options are wrong:
-
-   - **(ক) 4 hours, (খ) 5 hours, (ঘ) 7 hours** — none of them gives a combined rate of 1/6; a quick check is that the answer must be less than the faster pipe's 10 hours, and only the formula gives exactly 6.
-
-   **Remember for the exam**
-
-   - Two filling pipes: $T = \dfrac{ab}{a+b}$
-   - One fills in a, one empties in b (b > a): $T = \dfrac{ab}{b-a}$
-   - Three filling pipes: $T = \dfrac{abc}{ab + bc + ca}$
-   - Together time is always less than the faster pipe's time alone.
-
-   </details>
-
-2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 18 days  
-   B) 28 days  
-   C) 42 days  
-   D) 21 days
-
-   answer: D — 21 days  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 21 days.** A does 2 units of work per day and B does 1, so A does 2/3 of the joint work; A alone needs 14 × 3/2 = 21 days.
-
-   *Efficiency* means how much work a person does in one day. "A is twice as efficient as B" means A does 2 units a day while B does 1 unit a day.
-
-   **Step 1:** Together they do 2 + 1 = 3 units per day.
-
-   **Step 2:** They finish in 14 days, so total work = 3 × 14 = 42 units.
-
-   **Step 3:** A alone, at 2 units per day, needs $42 \div 2 = 21$ days. (B alone would need $42 \div 1 = 42$ days.)
-
-   Check with rates: $\dfrac{1}{21} + \dfrac{1}{42} = \dfrac{2}{42} + \dfrac{1}{42} = \dfrac{3}{42} = \dfrac{1}{14}$ ✓
-
-   Why the other options are wrong:
-
-   - **A) 18 days** — gives no whole-number match with a rate of 1/14.
-   - **B) 28 days** — this is 14 × 2, which wrongly assumes A does all the work at the speed of both.
-   - **C) 42 days** — this is B's time alone, not A's.
-
-   **Remember for the exam**
-
-   - Time is inversely proportional to efficiency: twice the efficiency → half the time.
-   - If A is k times as efficient as B and together they take T days: A alone = $T \cdot \dfrac{k+1}{k}$, B alone = $T(k+1)$.
-   - "Total work = LCM" method: pick total work as a convenient number (here 42) and work in units per day.
-
-   </details>
-
-3. **A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
-   (a) 10 days  
-   (b) 8 days  
-   (c) 12 days  
-   (d) 15 days
-
-   answer: a — 10 days  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 10 days.** 3 men = 5 boys in work, so 6 men + 10 boys = 2 × (3 men) + 2 × (5 boys) = the work force of 4 "teams", each able to finish in 40 days → 40 ÷ 4 = 10 days.
-
-   **Step 1 (rates):** 3 men finish in 40 days, so 1 man does $\dfrac{1}{3 \times 40} = \dfrac{1}{120}$ of the job per day. 5 boys finish in 40 days, so 1 boy does $\dfrac{1}{5 \times 40} = \dfrac{1}{200}$ per day.
-
-   **Step 2 (together):** $6 \times \dfrac{1}{120} + 10 \times \dfrac{1}{200} = \dfrac{1}{20} + \dfrac{1}{20} = \dfrac{1}{10}$ per day.
-
-   **Step 3:** Time = $1 \div \dfrac{1}{10} = 10$ days.
-
-   Equivalence method: 3 men = 5 boys, so 6 men = 10 boys. Then 6 men + 10 boys = 20 boys. 5 boys take 40 days, so 20 boys take $\dfrac{5 \times 40}{20} = 10$ days.
-
-   Why the other options are wrong:
-
-   - **(b) 8 days, (c) 12 days, (d) 15 days** — none of them makes the daily work equal 1/10; 20 days would be the time for 6 men alone or 10 boys alone, and the two groups together halve it.
-
-   **Remember for the exam**
-
-   - Work formula: $M_1 D_1 = M_2 D_2$ (same job). With hours: $M_1 D_1 H_1 = M_2 D_2 H_2$.
-   - Convert everyone into one unit (all men or all boys) first, then use the formula.
-   - Daily work of one person = $\dfrac{1}{\text{persons} \times \text{days}}$.
-
-   </details>
-
-4. **A pipe can fill a water tank in 20 minutes, and a second pipe can fill the tank in 30 minutes. If both pipes are opened together, how long will it take to fill the tank?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
-   (a) 10 minutes  
-   (b) 12 minutes  
-   (c) 15 minutes  
-   (d) 25 minutes
-
-   answer: b — 12 minutes  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 12 minutes.** Together the pipes fill 1/20 + 1/30 = 1/12 of the tank each minute, so the full tank takes 12 minutes.
-
-   A pipe that fills a tank in n minutes fills $\dfrac{1}{n}$ of it every minute. When pipes work together, these parts add.
-
-   **Step 1:** Pipe A: $\dfrac{1}{20}$ per minute. Pipe B: $\dfrac{1}{30}$ per minute.
-
-   **Step 2:** Together: $\dfrac{1}{20} + \dfrac{1}{30} = \dfrac{3}{60} + \dfrac{2}{60} = \dfrac{5}{60} = \dfrac{1}{12}$ per minute.
-
-   **Step 3:** Time = 12 minutes.
-
-   Shortcut: $\dfrac{20 \times 30}{20 + 30} = \dfrac{600}{50} = 12$ minutes.
-
-   Why the other options are wrong:
-
-   - **(a) 10 minutes** — would need a combined rate of 1/10, more than the two pipes give.
-   - **(c) 15 minutes** — 1/15 per minute is less than the true combined rate.
-   - **(d) 25 minutes** — the simple average of 20 and 30; it is even slower than pipe A alone, which is impossible when both run.
-
-   **Remember for the exam**
-
-   - Two inlets: $\dfrac{ab}{a+b}$; inlet a and outlet b: $\dfrac{ab}{b-a}$
-   - LCM method: take tank = LCM(20, 30) = 60 litres; A gives 3 L/min, B gives 2 L/min, total 5 L/min → 60 ÷ 5 = 12 minutes.
-   - The answer must be smaller than the faster pipe's time (20 min).
-
-   </details>
-
-5. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*  
-   ক. ৪ দিন  
-   খ. ৫ দিন  
-   গ. ৬ দিন  
-   ঘ. ৭ দিন
-
-   answer: ক — ৪ দিন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) 4 days.** Solving the two conditions gives 1 man's daily work = 1/100 and 1 boy's = 1/200; then 15 men + 20 boys do 15/100 + 20/200 = 1/4 of the work per day, so they need 4 days.
-
-   Let m = one man's work per day and b = one boy's work per day (as a fraction of the whole job).
-
-   **Step 1 (write the equations):**
-
-   - 6 men + 8 boys in 10 days: $10(6m + 8b) = 1$ → $60m + 80b = 1$
-   - 26 men + 48 boys in 2 days: $2(26m + 48b) = 1$ → $52m + 96b = 1$
-
-   **Step 2 (solve):** Set them equal: $60m + 80b = 52m + 96b$ → $8m = 16b$ → $m = 2b$. So one man works like two boys.
-
-   Put $m = 2b$ in the first equation: $120b + 80b = 1$ → $b = \dfrac{1}{200}$, and $m = \dfrac{1}{100}$.
-
-   **Step 3 (new group):** $15m + 20b = \dfrac{15}{100} + \dfrac{20}{200} = 0.15 + 0.10 = 0.25 = \dfrac{1}{4}$ per day.
-
-   **Step 4:** Time = $1 \div \dfrac{1}{4} = 4$ days.
-
-   Quick check in "boy units": 15 men + 20 boys = 30 + 20 = 50 boys. One boy needs 200 days, so 50 boys need 200 ÷ 50 = 4 days. ✓
-
-   Why the other options are wrong:
-
-   - **(খ) 5, (গ) 6, (ঘ) 7 days** — they do not satisfy the rates found from the two given conditions.
-
-   **Remember for the exam**
-
-   - Two groups doing the same job → set "persons × days" totals equal to find the man : boy ratio.
-   - Convert everyone to one unit, then use $M_1 D_1 = M_2 D_2$.
-   - 1 man = 2 boys here, so total work = 200 boy-days.
-
-   </details>
-
-**পাইপ A একটি ট্যাঙ্ক ২০ মিনিটে ভর্তি করতে পারে, পাইপ B ৩০ মিনিটে ভর্তি করতে পারে এবং পাইপ C সেই ট্যাঙ্কটি ৪০ মিনিটে খালি করতে পারে। যদি এই তিনটি পাইপ একসাথে চালু করা হয়, তাহলে ট্যাঙ্কটি ভর্তি হতে কত সময় লাগবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
-   ক. ১৭.১৪ মিনিট
-   খ. ২০ মিনিট
-   গ. ৮ মিনিট
-   ঘ. কোনোটিই নয়
-
-   answer: ক — ১৭.১৪ মিনিট
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ১ মিনিটে ট্যাঙ্কটি ভর্তি হয় ১/২০ + ১/৩০ - ১/৪০ = ৭/১২০ অংশ। সম্পূর্ণ ভর্তি হতে সময় লাগবে ১২০/৭ = ১৭.১৪ মিনিট।
-
-   </details>
-
-6. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
-   (a) Tk. 18,000  
-   (b) Tk. 16,000  
-   (c) Tk. 15,000  
-   (d) None of these
-
-   answer: a — Tk. 18,000  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Tk. 18,000.** Banks use simple interest with a 360-day year, so 360 = P × 6/100 × 120/360, which gives P = 18,000.
-
-   *Simple interest* is $I = P \times r \times t$, where P is the principal (amount borrowed), r the yearly rate and t the time in years. A *banker* usually counts a year as 360 days for short loans; this is called *ordinary interest* or the banker's rule.
-
-   **Step 1:** Time in years = $\dfrac{120}{360} = \dfrac{1}{3}$ year.
-
-   **Step 2:** $360 = P \times \dfrac{6}{100} \times \dfrac{1}{3} = 0.02P$
-
-   **Step 3:** $P = \dfrac{360}{0.02} = 18{,}000$ taka.
-
-   Note: with a 365-day year the principal would be $\dfrac{360 \times 365}{0.06 \times 120} = 18{,}250$ taka, which is not a printed option. The word "banker" and the options show the 360-day convention is intended.
-
-   Why the other options are wrong:
-
-   - **(b) Tk. 16,000** — gives interest $16000 \times 0.02 = 320$, not 360.
-   - **(c) Tk. 15,000** — gives interest 300.
-   - **(d) None of these** — 18,000 is listed and fits exactly.
-
-   **Remember for the exam**
-
-   | Formula | Use |
-   |---|---|
-   | $I = \dfrac{P \times r \times t}{100}$ | simple interest (r in %, t in years) |
-   | $P = \dfrac{100 \times I}{r \times t}$ | find the principal |
-   | Amount $A = P + I$ | total paid back |
-   | Ordinary (banker's) interest | days ÷ 360 |
-   | Exact interest | days ÷ 365 |
-
-   </details>
-
-7. **Math: 15 marks** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
-   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
-   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
-   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   This written item has three parts. Answers: **(i) ab + bc + ca = 0, (ii) 8 sq cm, (iii) the printed question is garbled; with the usual version (50% men, 30% of men married) the answer is 35% of the population.**
-
-   **Part (i): If $x^a = y^b = z^c$ and $xyz = 1$, find $ab + bc + ca$.**
-
-   **Step 1:** Let $x^a = y^b = z^c = k$. Then $x = k^{1/a}$, $y = k^{1/b}$, $z = k^{1/c}$.
-
-   **Step 2:** $xyz = k^{1/a} \cdot k^{1/b} \cdot k^{1/c} = k^{\frac{1}{a} + \frac{1}{b} + \frac{1}{c}} = 1 = k^0$
-
-   **Step 3:** So $\dfrac{1}{a} + \dfrac{1}{b} + \dfrac{1}{c} = 0$ → $\dfrac{bc + ca + ab}{abc} = 0$ → $ab + bc + ca = 0$.
-
-   Check with a = 1, b = 1, c = −1/2: 1/a + 1/b + 1/c = 1 + 1 − 2 = 0 and ab + bc + ca = 1 − 0.5 − 0.5 = 0. ✓
-
-   **Part (ii): Radius of a circle is 2 cm. Find the area of the square drawn inside it (inscribed square).**
-
-   **Step 1:** The corners of an inscribed square touch the circle, so the square's *diagonal* equals the circle's diameter = 2 × 2 = 4 cm.
-
-   **Step 2:** Area of a square from its diagonal d: $\dfrac{d^2}{2} = \dfrac{4^2}{2} = 8$ sq cm. (Side = $\dfrac{4}{\sqrt{2}} = 2\sqrt{2}$ cm, and $(2\sqrt{2})^2 = 8$.)
-
-   **Part (iii): What part of the village population is unmarried women?**
-
-   The printed text ("90% men 50% … 30% men married") is broken, so no single answer is certain. The common form of this problem is: 50% of the people are men and 30% of the men are married. Assuming each married man has one wife in the same village:
-
-   - Married men = 30% of 50% = 15% of the population
-   - Married women = 15% of the population
-   - Women = 50%, so unmarried women = 50% − 15% = **35%** of the population.
-
-   **Remember for the exam**
-
-   - $x^a = y^b = z^c$ and $xyz = 1$ → $\frac{1}{a} + \frac{1}{b} + \frac{1}{c} = 0$ → $ab + bc + ca = 0$
-   - Square inscribed in a circle of radius r: diagonal = 2r, area = $2r^2$
-   - Circle inscribed in a square of side s: radius = s/2
-   - Square area from diagonal: $d^2/2$
-
-   </details>
-
-8. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women? [ ৭ জন পুরুষ এবং ৩ জন মহিলার মধ্য থেকে ৫ জন পুরুষ ও ২ জন মহিলার একটি দল কতভাবে গঠন করা যাবে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
-   (a) 45  
-   (b) 90  
-   (c) 63  
-   (d) 126
-
-   answer: c — 63  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 63.** Choose 5 men from 7 and 2 women from 3, then multiply: C(7,5) × C(3,2) = 21 × 3 = 63.
-
-   A *combination* counts selections where order does not matter. The number of ways to choose r things from n is:
-
-   $C(n, r) = \dfrac{n!}{r!\,(n-r)!}$
-
-   **Step 1 (men):** $C(7, 5) = C(7, 2) = \dfrac{7 \times 6}{2 \times 1} = 21$
-
-   **Step 2 (women):** $C(3, 2) = C(3, 1) = 3$
-
-   **Step 3:** The two choices are independent, so multiply (multiplication principle): $21 \times 3 = 63$.
-
-   Why the other options are wrong:
-
-   - **(a) 45** — wrong value of C(7,5) or C(3,2).
-   - **(b) 90** — does not match any correct product here.
-   - **(d) 126** — this is $C(9, 4)$ or $2 \times 63$; it double-counts.
-
-   **Remember for the exam**
-
-   - "And" between two choices → multiply; "or" → add.
-   - $C(n, r) = C(n, n-r)$ — use the smaller r to save time ($C(7,5) = C(7,2)$).
-   - Order matters (arrangement) → permutation $P(n, r) = \dfrac{n!}{(n-r)!}$; order does not matter (group/committee) → combination.
-   - "At least one woman" type questions: add the cases, or use total − none.
-
-   </details>
-
-9. **A takes three times as long as B to do a piece of work. A and B together can finish the work in 15 days. A alone can do it in-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
-   (a) 15 days  
-   (b) 25 days  
-   (c) 45 days  
-   (d) 60 days
-
-   answer: d — 60 days  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 60 days.** If B takes t days, A takes 3t; their rates add to 1/15, which gives t = 20 and A = 60 days.
-
-   **Step 1:** Let B finish the work alone in t days. Then A takes 3t days (A is slower).
-
-   **Step 2:** One day's work together: $\dfrac{1}{3t} + \dfrac{1}{t} = \dfrac{1 + 3}{3t} = \dfrac{4}{3t}$
-
-   **Step 3:** This equals $\dfrac{1}{15}$: $\dfrac{4}{3t} = \dfrac{1}{15}$ → $3t = 60$ → $t = 20$.
-
-   So **A alone takes 60 days** and B alone takes 20 days.
-
-   Check: $\dfrac{1}{60} + \dfrac{1}{20} = \dfrac{1}{60} + \dfrac{3}{60} = \dfrac{4}{60} = \dfrac{1}{15}$ ✓
-
-   Efficiency method: A's efficiency : B's efficiency = 1 : 3 (inverse of time). Together 4 units/day × 15 days = 60 units of work. A alone does 1 unit/day → 60 days.
-
-   Why the other options are wrong:
-
-   - **(a) 15 days** — this is the time for both together.
-   - **(b) 25 days** — fits neither A nor B.
-   - **(c) 45 days** — this is 15 × 3; it forgets that B also helps.
-
-   **Remember for the exam**
-
-   - If A takes k times as long as B and together they take T days: A = $T(k+1)$, B = $T \cdot \dfrac{k+1}{k}$. Here A = 15 × 4 = 60, B = 15 × 4/3 = 20.
-   - Time ratio 3 : 1 means efficiency ratio 1 : 3.
-
-   </details>
-
-### Off-topic / Misplaced (Networking & GK) (5)
-
-1. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
-   (a) Switch  
-   (b) Hub  
-   (c) Router  
-   (d) Modem
-
-   answer: a — Switch  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Switch.** A switch works at Layer 2 (Data Link layer) of the OSI model because it forwards frames using MAC addresses.
-
-   The *OSI model* splits network communication into 7 layers. Layer 2, the *Data Link layer*, moves *frames* (data packets at this layer) between devices on the same local network, using the *MAC address* — the hardware address burned into each network card. A switch learns which MAC address sits on which port and sends each frame only to the right port, instead of to everyone.
-
-   Why the other options are wrong:
-
-   - **(b) Hub** — works at Layer 1 (Physical). It just repeats the electrical signal to every port and does not read addresses.
-   - **(c) Router** — works at Layer 3 (Network). It forwards packets between different networks using IP addresses.
-   - **(d) Modem** — works at Layer 1. It converts digital data to analog signals and back (modulation/demodulation).
-
-   **Remember for the exam**
-
-   | Device | OSI layer | Uses |
-   |---|---|---|
-   | Hub, Repeater, Modem | 1 – Physical | signals/bits |
-   | Bridge, Switch | 2 – Data Link | MAC address |
-   | Router | 3 – Network | IP address |
-   | Layer-3 switch | 2 and 3 | MAC + IP |
-   | Gateway | 4–7 (can work at all layers) | protocol conversion |
-
-   - Switch: each port is a separate collision domain; hub: all ports share one collision domain.
-
-   </details>
-
-2. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) 30 feet  
-   (b) 30 yards  
-   (c) 30 miles  
-   (d) 300 miles
-
-   answer: a — 30 feet  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 30 feet.** Common Bluetooth devices (Class 2) reach about 10 metres, which is roughly 30–33 feet.
-
-   *Bluetooth* is a short-range wireless technology that sends data by radio waves in the 2.4 GHz band. It is used to connect phones, headsets, keyboards and similar devices that are close to each other. Its range depends on the device's *power class*. Most phones and headsets are Class 2, with a power of about 2.5 mW and a typical range of up to 10 m (about 33 ft). That is why textbooks say Bluetooth is "good for about 30 feet".
-
-   Why the other options are wrong:
-
-   - **(b) 30 yards** — about 27 m, which is only reached by stronger Class 1 devices, not the typical case.
-   - **(c) 30 miles** and **(d) 300 miles** — far beyond any personal-area radio; that is the range of cellular or long-distance radio systems.
-
-   **Remember for the exam**
-
-   | Item | Fact |
-   |---|---|
-   | Frequency band | 2.4 GHz ISM band |
-   | Network type | PAN (Personal Area Network); a Bluetooth network is a *piconet* |
-   | Piconet size | 1 master + up to 7 active slaves |
-   | Class 1 / 2 / 3 range | about 100 m / 10 m / 1 m |
-   | Standard | IEEE 802.15.1 |
-   | Wi-Fi standard | IEEE 802.11 (longer range than Bluetooth) |
-
-   </details>
-
-3. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: DHCP (Dynamic Host Configuration Protocol) is a network protocol that automatically gives each device joining a network its IP address and other network settings.**
-
-   **What it is:** DHCP is an application-layer protocol that works in a *client-server* model. A DHCP server keeps a pool of free IP addresses. When a device (the client) joins the network, the server lends it an address for a fixed time, called a *lease*. DHCP runs over UDP — the server listens on port 67 and the client uses port 68.
-
-   **What it does (its work):**
-
-   - Gives the device a unique **IP address**.
-   - Gives the **subnet mask** (which part of the address is the network).
-   - Gives the **default gateway** (the router used to reach other networks).
-   - Gives the **DNS server** addresses (used to turn names like example.com into IP addresses).
-   - Manages leases: an address is renewed while in use and returned to the pool when released, so addresses are reused.
-   - Prevents mistakes: no manual typing, and no two devices get the same address (no IP conflict).
-
-   **How it works — the DORA process:**
-
-   ![Timeline between a DHCP client and server showing DISCOVER, OFFER, REQUEST and ACKNOWLEDGE messages in order](images/computer-networks-dhcp-dora-session.png)
-   *Figure: The four DHCP messages (DORA). Source: Wikimedia Commons.*
-
-   - **Discover** — the client broadcasts "is there a DHCP server?"
-   - **Offer** — a server replies with a free IP address and settings.
-   - **Request** — the client asks to take that offered address.
-   - **Acknowledge** — the server confirms, and the lease starts.
-
-   **Remember for the exam**
-
-   | Item | Fact |
-   |---|---|
-   | Full form | Dynamic Host Configuration Protocol |
-   | Transport / ports | UDP 67 (server), 68 (client) |
-   | Message order | Discover → Offer → Request → Acknowledge (DORA) |
-   | Older protocol it replaced | BOOTP |
-   | Address when no DHCP server answers (Windows) | APIPA 169.254.x.x |
-
-   </details>
-
-4. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
-   ক) ফজলুর রহমান  
-   খ) ইউসুফ আলী  
-   গ) তাজউদ্দিন আহমেদ  
-   ঘ) মনসুর আলী
-
-   answer: ঘ — মনসুর আলী  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Mansur Ali.** Captain M. Mansur Ali was the Finance Minister of the Mujibnagar Government (the provisional government of Bangladesh in 1971).
-
-   The *Mujibnagar Government* was formed on 10 April 1971 and took oath on 17 April 1971 at Baidyanathtala, Meherpur, which was renamed Mujibnagar. It ran the Liberation War. Muhammad Mansur Ali held finance, along with commerce and industries.
-
-   Why the other options are wrong:
-
-   - **(ক) Fazlur Rahman** — he was not a member of the Mujibnagar cabinet.
-   - **(খ) Yusuf Ali** — Muhammad Yusuf Ali joined later (December 1971) for education and other portfolios; he read out the Proclamation of Independence at the oath ceremony.
-   - **(গ) Tajuddin Ahmad** — he was the Prime Minister (also handling defence and information).
-
-   **Remember for the exam**
-
-   | Post | Person |
-   |---|---|
-   | President | Bangabandhu Sheikh Mujibur Rahman |
-   | Vice President (Acting President) | Syed Nazrul Islam |
-   | Prime Minister | Tajuddin Ahmad |
-   | Finance, Commerce and Industries | Captain M. Mansur Ali |
-   | Foreign Affairs, Law and Parliamentary Affairs | Khondaker Mostaq Ahmad |
-   | Home, Relief and Rehabilitation | A. H. M. Qamaruzzaman |
-   | Commander-in-Chief | Colonel M. A. G. Osmani |
-
-   - Formed 10 April 1971; oath 17 April 1971 at Baidyanathtala (Mujibnagar), Meherpur.
-
-   </details>
-
-5. **Which operation does F1 key perform for all types of application? [ সব অ্যাপ্লিকেশনে F1 কী (key) দিয়ে কোন কাজ করা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) Print screen  
-   (B) File open  
-   (C) Help  
-   (D) Save
-
-   answer: C — Help  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (C) Help.** In almost every Windows application, pressing F1 opens the Help window or help page.
-
-   *Function keys* are the keys F1 to F12 on the top row of the keyboard. Each program can give them its own job, but F1 is the one key that is reserved for Help across nearly all applications, so a user can always press it to get assistance.
-
-   Why the other options are wrong:
-
-   - **(A) Print screen** — done by the separate PrtSc key.
-   - **(B) File open** — done with Ctrl + O.
-   - **(D) Save** — done with Ctrl + S (F12 opens "Save As" in MS Office).
-
-   **Remember for the exam**
-
-   | Key | Common use |
-   |---|---|
-   | F1 | Help |
-   | F2 | Rename a file/folder (Windows Explorer); edit cell (Excel) |
-   | F3 | Search |
-   | F4 | Alt + F4 closes the window; repeat last action (Office) |
-   | F5 | Refresh (browser); start slideshow (PowerPoint) |
-   | F7 | Spelling and grammar check (Word) |
-   | F11 | Full screen (browser) |
-   | F12 | Save As (Office); developer tools (browser) |
-
-   </details>
-
-## Analytical Reasoning (13)
-
-### Analytical Reasoning Puzzles (7)
-
-1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. North  
-   খ. South  
-   গ. East  
-   ঘ. West
-
-   answer: গ — East  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) East.** X and Y are both 40 m from Z and equally far south, so they are on the same horizontal line; X is to the west and Y to the east, so Y is due **east** of X.
-
-   Put Z at the centre (0, 0) with north up and east to the right.
-
-   **Step 1:** Southwest means equal amounts south and west. 40 m southwest gives X at $\left(-\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (-28.28, -28.28)$.
-
-   **Step 2:** Southeast means equal amounts south and east. Y is at $\left(+\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (28.28, -28.28)$.
-
-   **Step 3:** Both have the same y-value (−28.28), so the line from X to Y is horizontal. Y's x-value is larger, so Y is to the east of X. The distance XY = $2 \times 28.28 \approx 56.57$ m.
-
-   A quick picture: the angle between southwest and southeast at Z is 90°, and Z is straight north of the middle of XY.
-
-   Why the other options are wrong:
-
-   - **(ক) North** and **(খ) South** — X and Y are at the same "south" level, so neither is north or south of the other.
-   - **(ঘ) West** — that is the direction of X from Y, the reverse of what is asked.
-
-   **Remember for the exam**
-
-   - "Direction of Y from X" → stand at X and look toward Y.
-   - SW and SE at equal distances → same latitude → East–West line.
-   - NE and NW at equal distances → also an East–West line.
-   - Opposite directions: N ↔ S, E ↔ W, NE ↔ SW, NW ↔ SE.
-
-   </details>
-
-2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Father  
-   খ. Mother  
-   গ. Grandmother  
-   ঘ. Aunt
-
-   answer: খ — Mother  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Mother.** A's father's wife is A's mother; her mother is A's grandmother; the grandmother has only one child, so that child C must be A's mother.
-
-   Break the chain one step at a time:
-
-   - **A's father's wife** = A's mother.
-   - **A's mother's mother** = A's maternal grandmother.
-   - The grandmother's **only child** is C. But A's mother is already a child of this grandmother. Since there is only one child, C and A's mother must be the same person.
-
-   So **C is A's mother**.
-
-   Why the other options are wrong:
-
-   - **(ক) Father** — C is the child of A's maternal grandmother, so C is on the mother's side; the father is not her child.
-   - **(গ) Grandmother** — the grandmother is C's mother, not C.
-   - **(ঘ) Aunt** — an aunt would be a second child of the grandmother, but she has only one child.
-
-   **Remember for the exam**
-
-   - "Father's wife" = mother (unless stepmother is stated).
-   - "Only child" clues force the person to be the parent already in the chain.
-   - Mother's mother = maternal grandmother; father's mother = paternal grandmother.
-   - Mother's brother = maternal uncle (mama); father's brother = paternal uncle (chacha).
-
-   </details>
-
-3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Son  
-   খ. Daughter  
-   গ. Nephew/Niece  
-   ঘ. Cousin
-
-   answer: ক — Son  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Son** (as keyed). B is A's mother, so A is B's child; the question does not state A's gender, so "Son" or "Daughter" would both fit — the key takes A as male.
-
-   Follow the chain:
-
-   - **A's father's wife** = A's mother.
-   - **A's mother's father** = A's maternal grandfather.
-   - The grandfather has **only one child**, B. A's mother is already his child, so B is A's mother.
-
-   So B is A's mother, and A is B's **child**. Since the exam key gives "Son", A is taken to be male. Note the ambiguity: if A were female, the answer would be "Daughter".
-
-   Why the other options are wrong:
-
-   - **(খ) Daughter** — possible only if A is female; the question does not say so, and the key uses "Son".
-   - **(গ) Nephew/Niece** — A would be a nephew or niece only if B were a sibling of A's mother, but the grandfather has only one child.
-   - **(ঘ) Cousin** — cousins are children of siblings of a parent; there is no such sibling here.
-
-   **Remember for the exam**
-
-   - Read who is "A's relation to B" versus "B's relation to A" — the answer flips (mother ↔ son/daughter).
-   - "Only child" means the person is the parent already in the chain.
-   - When gender is not given, choose the option that fits the generation; note that the key may assume male.
-
-   </details>
-
-4. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) 4.24 meters  
-   (b) 5.24 meters  
-   (c) 3.24 meters  
-   (d) 4 meters
-
-   answer: a — 4.24 meters  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 4.24 meters.** After cancelling the south walk, A is 3 m north and 3 m east of the start, so the straight-line distance is $\sqrt{3^2 + 3^2} = \sqrt{18} \approx 4.24$ m.
-
-   **Step 1 (north–south):** 5 m north, then 2 m south → net $5 - 2 = 3$ m north.
-
-   **Step 2 (east–west):** 3 m east → net 3 m east.
-
-   **Step 3 (Pythagoras):** The net north move and the net east move form the two short sides of a right triangle. The distance from the start is the long side (hypotenuse):
-
-   $d = \sqrt{3^2 + 3^2} = \sqrt{9 + 9} = \sqrt{18} = 3\sqrt{2} \approx 4.24$ m
-
-   The final position is to the **north-east** of the start (equal north and east parts).
-
-   Why the other options are wrong:
-
-   - **(b) 5.24 m** and **(c) 3.24 m** — not equal to $\sqrt{18}$.
-   - **(d) 4 m** — would need the sides to give $\sqrt{16}$; it rounds the answer wrongly.
-
-   **Remember for the exam**
-
-   - Net movement: add moves in the same direction, subtract opposite ones (N − S, E − W).
-   - Distance = $\sqrt{(\text{net N–S})^2 + (\text{net E–W})^2}$
-   - $\sqrt{2} \approx 1.414$, so $3\sqrt{2} \approx 4.24$, $5\sqrt{2} \approx 7.07$
-   - Common triples: 3-4-5, 5-12-13, 6-8-10, 8-15-17
-
-   </details>
-
-5. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: b — 2  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 2.** Split the 8 balls into groups of 3, 3 and 2. One weighing cuts the suspects to at most 3, and a second weighing finds the heavy ball.
-
-   A *balance* (two-pan scale) has three outcomes: left side heavier, right side heavier, or both equal. So each weighing can split the suspects into **three** groups, not two.
-
-   **Weighing 1:** Put 3 balls on each pan, keep 2 aside.
-
-   - If one side is heavier, the heavy ball is among those 3.
-   - If they balance, the heavy ball is among the 2 kept aside.
-
-   **Weighing 2:**
-
-   - If 3 suspects remain: put 1 against 1. The heavier pan shows the ball; if they balance, it is the third ball.
-   - If 2 suspects remain: put 1 against 1; the heavier pan shows the ball.
-
-   So 2 weighings always find it.
-
-   Why the other options are wrong:
-
-   - **(a) 1** — one weighing can separate at most 3 groups, but 8 balls need more.
-   - **(c) 3** — this is what you get by halving (4 vs 4, then 2 vs 2, then 1 vs 1); it works but is not the minimum.
-   - **(d) 4** — more than needed.
-
-   **Remember for the exam**
-
-   - With one known heavier (or lighter) ball, k weighings can handle up to $3^k$ balls.
-   - Minimum weighings = smallest k with $3^k \geq n$: 3 balls → 1, 4–9 balls → 2, 10–27 balls → 3.
-   - Here $3^1 = 3 < 8 \leq 9 = 3^2$, so k = 2.
-   - 12 balls with one odd ball (heavier **or** lighter, unknown) need 3 weighings.
-
-   </details>
-
-6. **Which of the following resembles OATH: PROMISE? [ নিচের কোনটি OATH : PROMISE-এর মতো সম্পর্ক প্রকাশ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
-   (a) Contract : Agreement  
-   (b) Deed : Attorney  
-   (c) Title : Estate  
-   (d) Job : Loyalty
-
-   answer: a — Contract : Agreement  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Contract : Agreement.** An *oath* is a formal, serious kind of *promise*. In the same way, a *contract* is a formal kind of *agreement* — one that the law can enforce.
-
-   **How to solve an analogy:** First put the given pair into one short sentence. Here: "An oath is a solemn (very serious) promise." Then try the same sentence on every option. Only the pair that fits the sentence exactly is correct.
-
-   - "A contract is a formal agreement" — fits perfectly. Both pairs are "special, binding form : general idea".
-
-   **Why the other options are wrong:**
-   - (b) Deed : Attorney — a *deed* is a legal document; an *attorney* is a lawyer. A deed is not a kind of attorney.
-   - (c) Title : Estate — a *title* is the legal right of ownership over an *estate* (property). That is "right over a thing", not "a formal kind of".
-   - (d) Job : Loyalty — loyalty may be expected in a job, but a job is not a form of loyalty.
-
-   **Remember for the exam:**
-
-   | Relation type | Example pair |
-   |---|---|
-   | Formal / binding form of | Oath : Promise, Contract : Agreement, Vow : Pledge |
-   | Part : Whole | Page : Book |
-   | Worker : Tool | Carpenter : Saw |
-   | Cause : Effect | Virus : Disease |
-
-   - Make a "bridge sentence" for the question pair first; then test each option with the same sentence.
-
-   </details>
-
-7. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-**বিদ্যুৎ আবিষ্কার কততম শিল্প বিপ্লবের সূচনা সম্পর্কিত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
-   ক. ২য়
-   খ. ৩য়
-   গ. ৬ষ্ঠ
-   ঘ. ৪র্থ
-
-   answer: ক — ২য়  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: ক — "২য়" (the Second Industrial Revolution).** The use of electricity as a power source is the main mark of the Second Industrial Revolution, which began in the late 19th century (around 1870).
-
-   **Why it is right:** Historians split modern industrial history into "revolutions", each started by a new source of power or technology. The first one ran on steam. The second one came when electricity began to power factories and mass production (assembly lines), along with steel, oil and the telephone. So electricity belongs to the second revolution.
-
-   **Why the other options are wrong:**
-   - খ "৩য়" (third) — the Third Industrial Revolution is the digital one: computers, semiconductors and the internet (from about the 1960s–70s).
-   - গ "৬ষ্ঠ" (sixth) — no sixth industrial revolution is recognised.
-   - ঘ "৪র্থ" (fourth) — the Fourth Industrial Revolution is the present age of cyber-physical systems, AI, IoT and robotics (the term "Industry 4.0" dates from 2011).
-
-   **Remember for the exam:**
-
-   | Revolution | Roughly when | Driving technology |
-   |---|---|---|
-   | First | 1760s–1840 | Steam engine, mechanisation |
-   | Second | about 1870 onward | Electricity, mass production |
-   | Third | about 1960s–70s | Computers, electronics, internet |
-   | Fourth | 2010s onward | AI, IoT, robotics, cyber-physical systems |
-
-   - The phrase "Fourth Industrial Revolution" was made popular by Klaus Schwab of the World Economic Forum (2016).
-   - This block also holds the syllogism item (answered at its end) and several other RPCL 2025 questions, each with its own answer line.
-
-   </details>
-
-**ম্যারাথন যেমন একটি দৌড়, ঠিক তেমনি শীতঘুমদাতা (hibernation) হলো-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. শীত
-   খ. গ্রীষ্ম
-   গ. ঘুম
-   ঘ. জেগে থাকা
-   answer: গ — ঘুম
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ম্যারাথন হলো এক প্রকার দৌড়, আর হাইবারনেশন (hibernation) হলো শীতকালীন ঘুম (winter sleep)।
-
-   </details>
-
-**রামন বলছে 'অনূজের মা হলো আমার মায়ের একমাত্র মেয়ে' তাহলে রামনের সাথে অনূজের সম্পর্ক কি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক ভাই
-   খ ভাগিনা
-   গ বাবা
-   ঘ কোনটি নয়
-   answer: খ — ভাগিনা
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   রামনের মায়ের একমাত্র মেয়ে হলো রামনের বোন। রামনের বোন যদি অনূজের মা হয়, তবে রামন অনূজের মামা, এবং অনূজ রামনের ভাগিনা।
-
-   </details>
-
-**এই চিত্রটিতে মোট কতটি ত্রিভুজ আছে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. ২০
-   খ. ২০ এর অধিক
-   গ. ১৬
-   ঘ. ১৮
-   answer: [None/Missing]
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   চিত্রটি অনুপস্থিত থাকায় সঠিক উত্তর দেওয়া সম্ভব নয়।
-
-   </details>
-
-**নিচের সংখ্যার ধারাটিতে ভুল সংখ্যা খুঁজে বের করুন: ৮,১৩, ২১, ৩২, ৪৭, ৬৩, ৮৩** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. ৪৭
-   খ. ৬৩
-   গ. ৩২
-   ঘ. ৮৩
-   answer: ক — ৪৭
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   পার্থক্যগুলো হলো ৫, ৮, ১১, ১৪, ১৭, ২০ (৩ করে বাড়ছে)। ৩২ + ১৪ = ৪৬ হওয়ার কথা, কিন্তু আছে ৪৭।
-
-   </details>
-
-**একটি সারিতে ব্যক্তিদের মধ্যে, সাবিকের অবস্থান বাম দিক থেকে ২৬তম এবং ডান দিক থেকে ৩৫তম। তাহলে সারিতে মোট ছাত্রছাত্রীর সংখ্যা হবে:** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
-   ক. ৩২
-   খ. ৪৬
-   গ. ৬০
-   ঘ. ৭২
-   answer: গ — ৬০
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   মোট ছাত্রছাত্রী = বাম থেকে অবস্থান + ডান থেকে অবস্থান - ১ = ২৬ + ৩৫ - ১ = ৬০ জন।
-
-   </details>
-
-   answer: Syllogism  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   Two premises leading to a necessary conclusion about the subject is the classic form of a syllogism.
-
-   </details>
-
-### Off-topic / Misplaced (Computer Architecture & Testing) (6)
-
-1. **Which of the following is an appropriate CPU operation associated with cache memory? [ Cache memory-এর সাথে সম্পর্কিত CPU-এর কোন অপারেশনটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
-   (a) When a cache hit occurs, the CPU fetches data from ROM.  
-   (b) When a cache hit occurs, the CPU fetches data from main memory.  
-   (c) When a cache miss occurs, the CPU fetches data from cache memory.  
-   (d) When a cache miss occurs, the CPU fetches data from main memory.
-
-   answer: d — When a cache miss occurs, the CPU fetches data from main memory.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) When a cache miss occurs, the CPU fetches data from main memory.** The CPU always looks in the cache first; if the data is not there (a miss), it must go to the slower main memory (RAM).
-
-   **Why it is right:** *Cache memory* is a very small, very fast memory placed close to the CPU. It keeps copies of data the CPU used recently.
-   - **Cache hit** — the data the CPU wants is found in the cache. The CPU reads it from the cache, very quickly.
-   - **Cache miss** — the data is not in the cache. The CPU fetches the block from main memory, and a copy is also placed in the cache so the next access can be a hit.
-
-   **Why the other options are wrong:**
-   - (a) On a hit the data comes from the cache, not from ROM. ROM holds fixed start-up code, not working data.
-   - (b) On a hit the CPU does not need main memory at all — that is the whole point of a hit.
-   - (c) On a miss the data is, by definition, *not* in the cache, so it cannot be fetched from there.
-
-   **Remember for the exam:**
-   - Hit ratio = hits ÷ (hits + misses).
-   - Average access time = (hit ratio × cache time) + (miss ratio × main-memory time) (simple model).
-   - Cache is built from SRAM; main memory from DRAM.
-   - Cache works because of *locality of reference*: temporal (same data reused soon) and spatial (nearby data used soon).
-   - Cache levels: L1 (fastest, smallest, inside each core) → L2 → L3 (largest, shared).
-
-   </details>
-
-2. **Which of the following statements about SRAM and DRAM is correct? [ SRAM এবং DRAM সম্পর্কে নিচের কোন বক্তব্যটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
-   (a) DRAM requires more power than SRAM  
-   (b) SRAM requires fewer transistors per bit than DRAM  
-   (c) SRAM does not need refreshing while DRAM does  
-   (d) SRAM stores data in capacitors while DRAM uses flip-flops
-
-   answer: c — SRAM does not need refreshing while DRAM does  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) SRAM does not need refreshing while DRAM does.** SRAM keeps each bit in a small circuit of transistors that holds its value while power is on. DRAM keeps each bit as charge in a tiny capacitor that slowly leaks, so it must be refreshed (re-written) many times a second.
-
-   ![SRAM versus DRAM: SRAM uses 6 transistors per bit, needs no refresh and is used in cache; DRAM uses 1 transistor and 1 capacitor per bit, needs periodic refresh and is used in main memory](images/microprocessor-and-computer-architecture-sram-vs-dram.webp)
-   *Figure: SRAM vs DRAM. Source: GeeksforGeeks.*
-
-   **Why it is right:** *SRAM* (Static RAM) uses a flip-flop-like cell of about 6 transistors. "Static" means the data stays without refreshing. *DRAM* (Dynamic RAM) uses 1 transistor + 1 capacitor per bit. The capacitor loses charge, so the memory controller must refresh it again and again — that is why it is called "dynamic".
-
-   **Why the other options are wrong:**
-   - (a) DRAM does not need more power than SRAM in the usual textbook comparison; SRAM is the faster, more power-hungry, more expensive one per bit.
-   - (b) It is the opposite: SRAM needs *more* transistors per bit (about 6) than DRAM (1).
-   - (d) It is reversed: SRAM uses flip-flops (transistor latches), DRAM uses capacitors.
-
-   **Remember for the exam:**
-
-   | Point | SRAM | DRAM |
-   |---|---|---|
-   | Cell | ~6 transistors | 1 transistor + 1 capacitor |
-   | Refresh | Not needed | Needed |
-   | Speed | Faster | Slower |
-   | Cost per bit | Higher | Lower |
-   | Density | Lower | Higher |
-   | Used as | Cache | Main memory (RAM) |
-
-   - Both are *volatile*: they lose data when power is switched off.
-
-   </details>
-
-3. **Which of the following statements about flash memory is correct? [ Flash memory সম্পর্কে নিচের কোন বক্তব্যটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
-   (a) Its content can be erased electrically in blocks  
-   (b) It requires periodin rewriting of data.  
-   (c) It can be rewritten at high speed and used as CPU cache  
-   (d) Its entire content is erased by ultraviolet light
-
-   answer: a — Its content can be erased electrically in blocks  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Its content can be erased electrically in blocks.** Flash memory is a non-volatile memory that is erased and re-written electrically, one *block* at a time, not one byte at a time.
-
-   **Why it is right:** Flash grew out of EEPROM (Electrically Erasable Programmable ROM). To pack many more bits into a chip, flash removed the extra erase transistor that each EEPROM cell had, and instead erases a whole block of cells together. That is why it is called "flash": a big area is wiped in one quick operation. Flash is *non-volatile*, which means it keeps its data with the power off. It is used in pen drives, SSDs, memory cards and phones.
-
-   **Why the other options are wrong:**
-   - (b) Periodic rewriting (refresh) is needed by DRAM, not by flash. Flash keeps data for years without refresh.
-   - (c) Flash is far too slow to be used as CPU cache, and it wears out after many write cycles. Cache is made of SRAM.
-   - (d) Erasing the whole chip with ultraviolet light is how *EPROM* works, not flash.
-
-   **Remember for the exam:**
-
-   | Memory | How it is erased | Erase unit |
-   |---|---|---|
-   | PROM | Cannot be erased | — (write once) |
-   | EPROM | Ultraviolet (UV) light | Whole chip |
-   | EEPROM | Electrically | Byte by byte |
-   | Flash | Electrically | Block by block |
-
-   - Flash types: NAND (dense, used in SSDs and pen drives) and NOR (faster random reads, used for firmware code).
-   - Flash cells survive only a limited number of program/erase cycles.
-
-   </details>
-
-4. **Which of the following testing strategy is related to the boundary value analysis?[ নিচের কোন টেস্টিং কৌশলটি বাউন্ডারি ভ্যালু অ্যানালাইসিস (Boundary Value Analysis)-এর সাথে সম্পর্কিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
-   (a) White-box testing  
-   (b) Black box testing  
-   (c) Unit testing  
-   (d) None of these
-
-   answer: b — Black box testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Black box testing.** Boundary Value Analysis (BVA) is a black-box test-design technique: the tester picks test inputs at the edges of the allowed ranges using only the requirements, without looking at the code.
-
-   ![Black box testing: the tester gives an input to a closed box and checks only the output](images/software-engineering-black-box-testing-input-output.webp)
-   *Figure: Black box testing looks only at inputs and outputs. Source: GeeksforGeeks.*
-
-   **Why it is right:** *Black-box testing* treats the program as a closed box: give an input, check the output against the specification. BVA is based on a simple fact — most bugs hide at the edges of a range (for example, writing `<` instead of `<=`). So if an age field accepts 18 to 56, BVA tests 17, 18, 19, 55, 56 and 57. None of this needs the source code, so BVA is a black-box technique.
-
-   **Why the other options are wrong:**
-   - (a) White-box testing designs tests from the internal code (statements, branches, paths), not from input ranges.
-   - (c) Unit testing is a *level* of testing (testing one small module), not a test-design technique. BVA can be used at any level, including unit level.
-   - (d) "None of these" is wrong because (b) is correct.
-
-   **Remember for the exam:**
-   - Black-box techniques: Boundary Value Analysis, Equivalence Partitioning, Decision Table, State Transition, Cause-Effect Graph.
-   - White-box techniques: Statement coverage, Branch coverage, Path coverage (basis path, cyclomatic complexity), Loop testing.
-   - Equivalence Partitioning splits inputs into groups that behave the same; BVA then tests the edges of those groups. They are often used together.
-   - Black-box testing is also called *behavioural* or *specification-based* testing.
-
-   </details>
-
-5. **Data about data is also called—[ ডেটা সম্পর্কে ডেটা (Data about data)—কে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
-   (a) Data store  
-   (b) Data bank  
-   (c) Meta Data  
-   (d) Warehouse
-
-   answer: c — Meta Data  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Meta Data.** *Metadata* means "data about data": information that describes other data, such as its name, type, size, format, owner or creation date.
-
-   **Why it is right:** Take a photo file. The picture itself is the data. The file name, size, date taken and camera model are metadata — they describe the photo. In a database, the table names, column names, data types and constraints are metadata. A DBMS keeps this metadata in its *data dictionary* (also called the system catalog).
-
-   **Why the other options are wrong:**
-   - (a) Data store — any place where data is kept (for example, a file or database). It is not "data about data".
-   - (b) Data bank — a large collection of data, often on one subject. Again, not data about data.
-   - (d) Warehouse (data warehouse) — a large store of historical data, combined from many sources, used for analysis and reporting.
-
-   **Remember for the exam:**
-   - Types of metadata: *descriptive* (title, author, keywords), *structural* (how parts are arranged), *administrative* (file type, creation date, rights).
-   - Data dictionary / system catalog = where a DBMS stores metadata.
-   - Data warehouse → used for OLAP (analysis); a smaller, subject-focused part is a *data mart*.
-   - Data mining = finding hidden patterns in large data.
-
-   </details>
-
-6. **বিদ্যুৎধারায় সবচেয়ে বেশি প্রচলিত ধাতু কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
-   ক. হাইড্রোজেন  
-   খ. তামা  
-   গ. কার্বন ডাই-অক্সাইড  
-   ঘ. নাইট্রোজেন
-
-   answer: খ — তামা  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: খ — "তামা" (copper).** Copper is the metal used most commonly for carrying electric current, because it conducts electricity very well and is much cheaper than silver.
-
-   **Why it is right:** A good conductor lets electric current flow with little resistance. Silver is the best metal conductor, but it is too costly. Copper comes second, is affordable, easy to draw into thin wires, and does not break easily. So most house wiring, motor windings and cables are made of copper.
-
-   **Why the other options are wrong:**
-   - ক "হাইড্রোজেন" (hydrogen) — a gas, not a metal, and not used as a conductor in wiring.
-   - গ "কার্বন ডাই-অক্সাইড" (carbon dioxide) — a gas compound; it is an insulator, not a metal.
-   - ঘ "নাইট্রোজেন" (nitrogen) — a gas, not a metal.
-
-   **Remember for the exam:**
-   - Best conductor of electricity: silver → then copper → gold → aluminium.
-   - Aluminium is used for overhead power transmission lines because it is light and cheap.
-   - Tungsten is used for bulb filaments (very high melting point).
-   - Nichrome is used for heating coils (high resistance).
-   - Rubber, glass and plastic are insulators.
 
    </details>
 
@@ -9893,7 +8790,1461 @@
 
    </details>
 
-## Speed, Time & Distance (13)
+## Average & Age Problems (13)
+
+1. **The average temperature for the first 4 days of a week is 40.2°C and that of the last 4 days is 41.3°C. If the average temperature for the whole week is 40.6°C, then temperature on the fourth day is— [ সপ্তাহের প্রথম ৪ দিনের গড় তাপমাত্রা 40.2°C, শেষ ৪ দিনের গড় 41.3°C। পুরো সপ্তাহের গড় = 40.6°C। চতুর্থ দিনের তাপমাত্রা কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+   (a)  
+   38. 5°C  
+   (b)  
+   41. 8°C  
+   (c)  
+   41. 3°C  
+   (d)  
+   40. 8°C
+
+   answer: b —   
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 41.8°C.** The first four days and the last four days of a 7-day week share one day, the 4th day. It is counted twice, so the extra amount is its temperature.
+
+   - Step 1: Sum of the first 4 days (days 1–4) $= 4 \times 40.2 = 160.8$.
+   - Step 2: Sum of the last 4 days (days 4–7) $= 4 \times 41.3 = 165.2$.
+   - Step 3: Sum of the whole week (days 1–7) $= 7 \times 40.6 = 284.2$.
+   - Step 4: Adding Step 1 and Step 2 gives $160.8 + 165.2 = 326.0$, which counts day 4 twice.
+   - Step 5: Day 4 $= 326.0 - 284.2 = 41.8$°C.
+
+   **Why the other options are wrong**
+
+   - (a) 38.5°C, (c) 41.3°C and (d) 40.8°C do not satisfy the sums above. (41.3 is just the second average copied as an answer.)
+
+   **Remember for the exam**
+
+   - Overlap formula: common item = (sum of first group + sum of second group) − total sum.
+   - Sum = average × count. Turn every average into a sum before adding or subtracting.
+   - The same method works for "first 6 and last 6 innings out of 11", etc.
+
+   </details>
+
+2. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১৮  
+   খ) ১৪  
+   গ) ১২  
+   ঘ) ১০
+
+   answer: ঘ — ১০  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) 10 years.** If the daughter is 10, the father is 40. Five years ago they were 5 and 35, and 35 = 7 × 5 ✓.
+
+   **Working**
+
+   Let the daughter's present age be $x$. The father is four times as old, so he is $4x$.
+
+   Five years ago, **both** were 5 years younger:
+
+   - Daughter: $x - 5$
+   - Father: $4x - 5$
+
+   At that time the father was seven times the daughter:
+
+   $4x - 5 = 7(x - 5)$
+
+   Step 1: $4x - 5 = 7x - 35$
+
+   Step 2: $35 - 5 = 7x - 4x \Rightarrow 30 = 3x$
+
+   Step 3: $x = 10$
+
+   **Why the other options are wrong**
+
+   - (ক) 18: father 72; five years ago 13 and 67 — 67 is not 7 × 13.
+   - (খ) 14: father 56; five years ago 9 and 51 — not 7 times.
+   - (গ) 12: father 48; five years ago 7 and 43 — not 7 times.
+
+   **Remember for the exam**
+
+   - Present age $x$ → $n$ years ago $x - n$, after $n$ years $x + n$.
+   - Always shift **both** people's ages by the same number of years.
+   - The age **difference** never changes (here 40 − 10 = 30 now and 35 − 5 = 30 then).
+   - Quick check in an MCQ: plug each option back into both conditions.
+
+   </details>
+
+3. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 10 years  
+   (b) 12 years  
+   (c) 14 years  
+   (d) 16 years
+
+   answer: b — 12 years  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 12 years.** The son is 12 and the father is 36; after 12 years they will be 24 and 48, and 48 = 2 × 24 ✓.
+
+   **Working**
+
+   Let the son's present age be $s$. The father is three times as old, so he is $3s$.
+
+   After 12 years:
+
+   - Son: $s + 12$
+   - Father: $3s + 12$
+
+   Then the father will be twice the son:
+
+   $3s + 12 = 2(s + 12)$
+
+   Step 1: $3s + 12 = 2s + 24$
+
+   Step 2: $s = 12$
+
+   **Why the other options are wrong**
+
+   - (a) 10: ages 10 and 30 → after 12 years 22 and 42; 42 ≠ 44.
+   - (c) 14: ages 14 and 42 → 26 and 54; 54 ≠ 52.
+   - (d) 16: ages 16 and 48 → 28 and 60; 60 ≠ 56.
+
+   **Remember for the exam**
+
+   - Age difference is fixed: father − son = 3s − s = 2s. When the father becomes twice the son, the son's age equals that difference. So son then = 2s = 24, which means 24 − 12 = 12 now — a one-line shortcut.
+   - Ratio form: if present ratio is a : b, write ages as $ak$ and $bk$, then shift both by the same years.
+
+   </details>
+
+4. **The average of six numbers is 30. The average of the first four numbers is 25, and the average of the last three numbers is 35. What is the fourth number?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 23  
+   (b) 24  
+   (c) 25  
+   (d) 26
+
+   answer: c — 25  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 25.** The first four and the last three together cover seven places, but there are only six numbers — so the 4th number is counted twice: 100 + 105 − 180 = 25.
+
+   **Working**
+
+   Key rule: **Sum = Average × Count.**
+
+   - All six numbers: 6 × 30 = 180
+   - First four (1st, 2nd, 3rd, 4th): 4 × 25 = 100
+   - Last three (4th, 5th, 6th): 3 × 35 = 105
+
+   The two groups overlap only at the 4th number. Adding the groups gives the full total **plus the 4th number once more**:
+
+   100 + 105 = 180 + (4th number)
+
+   4th number = 205 − 180 = **25**
+
+   **Why the other options are wrong**
+
+   - (a) 23, (b) 24, (d) 26 — each would make the group sums 100 + 105 differ from 180 by something other than 205 − 180 = 25, so they do not fit the data.
+
+   **Remember for the exam**
+
+   - Average = Sum ÷ Count, so Sum = Average × Count.
+   - Overlap problems: **common item = (sum of group A + sum of group B) − total sum**.
+   - The same idea works for "first 4 days and last 4 days of a week" (the 4th day is common).
+   - Average of consecutive integers = the middle number (or the mean of the first and last).
+
+   </details>
+
+5. **The present ages of a father and son are in the ratio of 4:1. After 5 years, their ages will be in the ratio of 3:1. What is the present age of the son?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+   (a) 10 years  
+   (b) 12 years  
+   (c) 15 years  
+   (d) 20 years
+
+   answer: a — 10 years  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10 years.** If the son is 10 and the father 40 (ratio 4 : 1), after 5 years they are 15 and 45, a ratio of 3 : 1 ✓.
+
+   **Working**
+
+   Present ratio 4 : 1, so let the son be $x$ and the father $4x$.
+
+   After 5 years:
+
+   - Son: $x + 5$
+   - Father: $4x + 5$
+
+   New ratio 3 : 1 means father = 3 × son:
+
+   $4x + 5 = 3(x + 5)$
+
+   Step 1: $4x + 5 = 3x + 15$
+
+   Step 2: $x = 10$
+
+   So the son is 10 years old and the father is 40.
+
+   **Why the other options are wrong**
+
+   - (b) 12: ages 12 and 48 → 17 and 53; 53 ÷ 17 is not 3.
+   - (c) 15: ages 15 and 60 → 20 and 65; ratio 3.25.
+   - (d) 20: ages 20 and 80 → 25 and 85; ratio 3.4.
+
+   **Remember for the exam**
+
+   - Ratio a : b → take ages $ak$ and $bk$, then add or subtract the same years to both.
+   - Cross-multiply the new ratio: $\frac{4x+5}{x+5} = \frac{3}{1}$.
+   - Fixed difference trick: difference = 3x = 30 now, and it stays 30. When the ratio is 3 : 1 the difference is 2 parts, so 1 part = 15 = son's age after 5 years → son now 10.
+
+   </details>
+
+6. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) 6 years ago  
+   (b) 36 years ago  
+   (c) 12 years ago  
+   (d) 4 years ago
+
+   answer: a — 6 years ago  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 6 years ago.** Six years ago the father was 30 and the son was 10, and 30 = 3 × 10 ✓.
+
+   **Working**
+
+   Let the answer be $x$ years ago. Then:
+
+   - Father: $36 - x$
+   - Son: $16 - x$
+
+   The father was three times the son:
+
+   $36 - x = 3(16 - x)$
+
+   Step 1: $36 - x = 48 - 3x$
+
+   Step 2: $2x = 12$
+
+   Step 3: $x = 6$
+
+   **Why the other options are wrong**
+
+   - (b) 36 years ago: the son was not even born (16 − 36 is negative).
+   - (c) 12 years ago: ages 24 and 4 — that is 6 times, not 3 times.
+   - (d) 4 years ago: ages 32 and 12 — not 3 times.
+
+   **Remember for the exam**
+
+   - Difference trick: the age gap is always 36 − 16 = 20 years. When the father is 3 times the son, the gap is 2 "parts", so 1 part = 10 = son's age then. Son was 10 → that was 16 − 10 = 6 years ago.
+   - "$x$ years ago" → subtract $x$ from both; "after $x$ years" → add $x$ to both.
+
+   </details>
+
+7. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) 38.5°C  
+   (b) 41.8°C  
+   (c) 41.3°C  
+   (d) 40.8°
+
+   answer: b — 41.8°C  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 41.8°C.** The first 4 days and the last 4 days together count 8 days, but a week has 7 — so the 4th day is counted twice: (160.8 + 165.2) − 284.2 = 41.8°C.
+
+   **Working**
+
+   Use **Sum = Average × Count**.
+
+   - First 4 days (day 1–4): 4 × 40.2 = 160.8
+   - Last 4 days (day 4–7): 4 × 41.3 = 165.2
+   - Whole week (7 days): 7 × 40.6 = 284.2
+
+   Day 4 is in both groups, so:
+
+   160.8 + 165.2 = 284.2 + (day 4)
+
+   326.0 = 284.2 + (day 4)
+
+   Day 4 = 326.0 − 284.2 = **41.8°C**
+
+   **Why the other options are wrong**
+
+   - (a) 38.5°C, (c) 41.3°C, (d) 40.8°C — none of them makes the two 4-day sums add up to the weekly sum plus the common day; only 41.8 does.
+   - (c) 41.3 is the average of the last 4 days, a common trap.
+
+   **Remember for the exam**
+
+   - Common item = (sum of first group + sum of second group) − total.
+   - 7-day week split as "first 4 + last 4" → the **4th day** is common.
+   - "First 6 + last 6" of 11 numbers → the **6th number** is common.
+   - Always turn averages into sums before adding or subtracting.
+
+   </details>
+
+8. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) n<m<o  
+   (b) m<n<o  
+   (c) o<n<m  
+   (d) o<m<n
+
+   answer: a — n<m<o  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) n < m < o.** M is older than N, so n < m. M is younger than O, so m < o. Joining them: n < m < o.
+
+   **Working**
+
+   Turn each sentence into an inequality, where a bigger number means older:
+
+   - "M is older than N" → $m > n$, i.e. $n < m$
+   - "M is younger than O" → $m < o$
+
+   Put them in one chain: $n < m < o$. So N is the youngest, M is in the middle and O is the oldest.
+
+   **Why the other options are wrong**
+
+   - (b) m < n < o says M is younger than N — the opposite of the question.
+   - (c) o < n < m says O is the youngest — but O is older than M.
+   - (d) o < m < n reverses both facts.
+
+   **Remember for the exam**
+
+   - "A is older than B" → a > b. "A is younger than B" → a < b.
+   - Combine two inequalities through the common person (here M) to make a chain.
+   - In ordering questions, write the youngest on the left and the oldest on the right, then match the option.
+
+   </details>
+
+9. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+   ক. ৪৫ বছর  
+   খ. ৪০ বছর  
+   গ. ৩৫ বছর  
+   ঘ. ৩০ বছর
+
+   answer: খ — ৪০ বছর  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 40 years.** Both groups have the same three sons and the same size (4 people). So a 2.5-year gap in the averages means the father is 2.5 × 4 = 10 years older than the mother: 50 − 10 = 40.
+
+   **Working**
+
+   Let the three sons' total age be $S$ and the mother's age be $M$.
+
+   - Average of mother + 3 sons $= \frac{M + S}{4}$
+   - Average of father + 3 sons $= \frac{50 + S}{4}$
+
+   The second is 2.5 more:
+
+   $\frac{50 + S}{4} - \frac{M + S}{4} = 2.5$
+
+   Step 1: The $S$ cancels: $\frac{50 - M}{4} = 2.5$
+
+   Step 2: $50 - M = 10$
+
+   Step 3: $M = 40$
+
+   **Why the other options are wrong**
+
+   - (ক) 45: difference 5 → averages differ by 5/4 = 1.25, not 2.5.
+   - (গ) 35: difference 15 → 3.75.
+   - (ঘ) 30: difference 20 → 5.
+
+   **Remember for the exam**
+
+   - When one member of a group of $n$ is replaced, **change in average = (new − old) ÷ n**.
+   - So: difference of the two people = change in average × group size (here 2.5 × 4 = 10).
+   - The same trick solves "a new student replaces one, and the average rises by…" questions.
+
+   </details>
+
+10. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+   (a) 11p  
+   (b) 11p+6  
+   (c) P+6  
+   (d) P+11  
+   **Ans: b**
+
+   answer: b — 11p+6  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 11p + 6** — reading the garbled question as: "y's age is p times x's age. After 6 years, x's age will be 17. Find y's age after 6 years in terms of p."
+
+   **Working**
+
+   The printed sentence is broken, but option (b) and the given key match this reading:
+
+   Step 1: After 6 years x will be 17, so x now = 17 − 6 = **11**.
+
+   Step 2: y is p times x, so y now = **11p**.
+
+   Step 3: After 6 years y will be 11p + 6.
+
+   So y's age (after 6 years), expressed through p, is **11p + 6**.
+
+   If the question only wanted y's **present** age, the answer would be 11p, which is not among the options — that is why (b) fits best.
+
+   **Why the other options are wrong**
+
+   - (a) 11p — this is y's present age; it forgets the "after 6 years" part.
+   - (c) p + 6 and (d) p + 11 — these add instead of multiply; "p times" means multiplication.
+
+   **Remember for the exam**
+
+   - Present age = future age − years ahead (17 − 6 = 11).
+   - "y is p times x" → $y = p \times x$, never $x + p$.
+   - When an age shifts, add the years to the **whole** expression: $11p \to 11p + 6$, not $11(p + 6)$.
+
+   </details>
+
+11. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. 5:2  
+   b. 7:3  
+   c. 10:3  
+   d. 11:7
+
+   answer: c — 10:3  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 10 : 3.** The present ages are 40 and 12, and 40 : 12 = 10 : 3.
+
+   **Working**
+
+   Five years ago the ratio was 5 : 1, so let the ages then be $5x$ (father) and $x$ (son).
+
+   "2 years later" means 2 years after **now**, which is 5 + 2 = 7 years after that past time:
+
+   - Father: $5x + 7$
+   - Son: $x + 7$
+
+   Then the father is 3 times the son:
+
+   $5x + 7 = 3(x + 7)$
+
+   Step 1: $5x + 7 = 3x + 21$
+
+   Step 2: $2x = 14 \Rightarrow x = 7$
+
+   Present ages (add 5 years to the past ages):
+
+   - Father: 5 × 7 + 5 = **40**
+   - Son: 7 + 5 = **12**
+
+   Ratio 40 : 12 = **10 : 3** (divide both by 4).
+
+   Check: 2 years later they are 42 and 14, and 42 = 3 × 14 ✓
+
+   **Why the other options are wrong**
+
+   - (a) 5 : 2, (b) 7 : 3, (d) 11 : 7 — none of these is 40 : 12 in lowest terms.
+
+   **Remember for the exam**
+
+   - Fix one reference point (here "5 years ago") and measure every other time from it: "now" = +5, "2 years later" = +7.
+   - Reduce the final ratio by the HCF (40 and 12 → HCF 4).
+   - Always do a final check with both conditions.
+
+   </details>
+
+12. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 19  
+   (b) 15  
+   (c) 14  
+   (d) 33
+
+   answer: c — 14  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 14.** The daughter is 19 now (mother 38 = 19 + 19), so five years back she was 14.
+
+   **Working**
+
+   "I was as old as you are now at the time of your birth" means: the mother's age **at the daughter's birth** = the daughter's age **now**.
+
+   Let the daughter's present age be $x$.
+
+   - The daughter was born $x$ years ago.
+   - So the mother's age at her birth = $38 - x$.
+
+   Set them equal:
+
+   $38 - x = x \Rightarrow 2x = 38 \Rightarrow x = 19$
+
+   Five years back: 19 − 5 = **14**.
+
+   **Why the other options are wrong**
+
+   - (a) 19 — this is the daughter's **present** age, not her age five years ago.
+   - (b) 15 — no correct step gives this.
+   - (d) 33 — this is the mother's age five years ago (38 − 5).
+
+   **Remember for the exam**
+
+   - Mother's age at the child's birth = the **age difference** between them, and it never changes.
+   - If "difference = child's present age", then the parent is exactly **twice** the child now.
+   - Read the last line carefully: "five years back", "after 3 years" — answer the exact time asked.
+
+   </details>
+
+13. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 5m  
+   (b) m+3  
+   (c) m+2  
+   (d) nm+2
+
+   answer: c — m+2  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) m + 2.** The five numbers are m, m+1, m+2, m+3, m+4; their average is the middle one, m + 2.
+
+   **Working**
+
+   Consecutive integers go up by 1 each time. Starting from $m$:
+
+   $m,\; m+1,\; m+2,\; m+3,\; m+4$
+
+   Sum $= 5m + (0 + 1 + 2 + 3 + 4) = 5m + 10$
+
+   Average $n = \frac{5m + 10}{5} = m + 2$
+
+   Quick check with numbers: m = 3 → 3, 4, 5, 6, 7 → average 25 ÷ 5 = 5 = 3 + 2 ✓
+
+   **Why the other options are wrong**
+
+   - (a) 5m — this is roughly the sum's first part, not the average.
+   - (b) m + 3 — this is the 4th number, not the middle one.
+   - (d) nm + 2 — this mixes the answer $n$ into its own formula; it makes no sense.
+
+   **Remember for the exam**
+
+   - For numbers in **arithmetic progression** (equal steps), the average = middle term = (first + last) ÷ 2.
+   - For an even count (say 6 consecutive integers from m), the average = $m + 2.5$.
+   - Average of first n natural numbers = $\frac{n+1}{2}$; of first n odd numbers = $n$; of first n even numbers = $n + 1$.
+
+   </details>
+
+## Permutation & Combination (12)
+
+1. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 8  
+   খ. 9  
+   গ. 10  
+   ঘ. 12
+
+   answer: খ — 9  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 9.** With $n$ people, the number of handshakes is $\frac{n(n-1)}{2}$. Setting it to 36 gives $n(n-1) = 72 = 9 \times 8$, so $n = 9$.
+
+   **Working**
+
+   Each handshake joins **two** people, and the order does not matter (A shaking B is the same as B shaking A). So we count ways to choose 2 people out of $n$:
+
+   $\binom{n}{2} = \frac{n(n-1)}{2} = 36$
+
+   Step 1: $n(n-1) = 72$
+
+   Step 2: Find two consecutive numbers whose product is 72: 9 × 8 = 72.
+
+   Step 3: $n = 9$ (the other root, −8, is impossible).
+
+   Check: $\frac{9 \times 8}{2} = 36$ ✓
+
+   **Why the other options are wrong**
+
+   - (ক) 8 → $\frac{8 \times 7}{2} = 28$ handshakes.
+   - (গ) 10 → 45 handshakes.
+   - (ঘ) 12 → 66 handshakes.
+
+   **Remember for the exam**
+
+   | People n | Handshakes n(n−1)/2 |
+   |---|---|
+   | 5 | 10 |
+   | 8 | 28 |
+   | 9 | 36 |
+   | 10 | 45 |
+   | 12 | 66 |
+
+   - Same formula: number of matches in a round-robin tournament, lines through n points, edges in a complete graph $K_n$, diagonals + sides of an n-gon.
+   - Diagonals of an n-sided polygon = $\frac{n(n-3)}{2}$.
+
+   </details>
+
+2. **(a) Let A= \{1,2,3,4,5,6,7,8\}. If five integers are selected from A, prove that at least one pair of the selected integers has a sum of 9. Use the Pigeonhole Principle.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 231]]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer (proof):** Split A into four pairs that each add up to 9: {1, 8}, {2, 7}, {3, 6}, {4, 5}. Choosing 5 numbers from only 4 pairs forces two of them into the same pair, and that pair sums to 9.
+
+   The **Pigeonhole Principle** says: if you put more than *n* items (pigeons) into *n* boxes (pigeonholes), at least one box must hold two or more items.
+
+   Proof step by step:
+
+   - Step 1: Every number in A = {1, 2, …, 8} has exactly one partner that makes 9: 1+8, 2+7, 3+6, 4+5.
+   - Step 2: These give 4 disjoint pairs, and together they cover all 8 numbers. Treat each pair as a *pigeonhole*, so there are 4 holes.
+   - Step 3: The 5 selected integers are the *pigeons*. Each one falls into the hole (pair) it belongs to.
+   - Step 4: 5 pigeons into 4 holes means at least one hole gets 2 pigeons (because 5 > 4).
+   - Step 5: The only two numbers in a hole are partners, so those two selected numbers add up to 9. ∎
+
+   Why 5 is needed: choosing 4 numbers, one from each pair (e.g. 1, 2, 3, 4), gives no pair summing to 9. So 5 is the smallest number that guarantees it.
+
+   **Remember for the exam**
+
+   - Basic form: n + 1 pigeons in n holes → some hole has ≥ 2.
+   - Generalised form: N items in k boxes → some box has at least ⌈N/k⌉ items.
+   - Classic examples: among 13 people, two share a birth month; among 367 people, two share a birthday.
+   - The hard part is always **choosing the right pigeonholes** (here, the pairs that sum to 9).
+
+   </details>
+
+3. **If |A| = m, |B| = n then the number of injective functions A → B (m \<= n) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) P(n, m)  
+   (b) C(n, m)  
+   (c) nm  
+   (d) m
+
+   answer: a — P(n, m)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) P(n, m).** An injective (one-to-one) function sends different elements of A to different elements of B, so we are arranging m distinct images out of n: $P(n, m) = \frac{n!}{(n-m)!}$.
+
+   **Working**
+
+   A function $f: A \to B$ is *injective* (one-to-one) if no two elements of A go to the same element of B.
+
+   Count the choices element by element. Let $A = \{a_1, a_2, \dots, a_m\}$:
+
+   - $a_1$ can go to any of the $n$ elements of B.
+   - $a_2$ must avoid $f(a_1)$: $n - 1$ choices.
+   - $a_3$: $n - 2$ choices.
+   - …
+   - $a_m$: $n - m + 1$ choices.
+
+   Total $= n(n-1)(n-2)\cdots(n-m+1) = \frac{n!}{(n-m)!} = P(n, m)$.
+
+   Example: m = 3, n = 5 → 5 × 4 × 3 = 60 injective functions.
+
+   **Why the other options are wrong**
+
+   - (b) C(n, m) — only **chooses** which m elements of B are used; it ignores which element of A goes to which. It is smaller by a factor of m!.
+   - (c) nm — this (n × m) is not a counting formula for functions at all. (The number of **all** functions is $n^m$.)
+   - (d) m — far too small.
+
+   **Remember for the exam**
+
+   | From A (m elements) to B (n elements) | Count |
+   |---|---|
+   | All functions | $n^m$ |
+   | Injective (one-to-one), m ≤ n | $P(n, m) = \frac{n!}{(n-m)!}$ |
+   | Bijective (one-to-one and onto), m = n | $n!$ |
+   | Relations | $2^{mn}$ |
+   | Injective when m > n | 0 |
+
+   </details>
+
+4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+   (a) 45  
+   (b) 90  
+   (c) 63  
+   (d) 126
+
+   answer: c — 63  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 63.** Choose 5 of the 7 men in C(7, 5) = 21 ways and 2 of the 3 women in C(3, 2) = 3 ways; together 21 × 3 = 63 ways.
+
+   **Working**
+
+   A group (committee) does not care about order, so we use *combinations*: $C(n, r) = \frac{n!}{r!\,(n-r)!}$.
+
+   Step 1: Men: $C(7, 5) = C(7, 2) = \frac{7 \times 6}{2} = 21$
+
+   Step 2: Women: $C(3, 2) = 3$
+
+   Step 3: The two choices are independent, so multiply (*multiplication principle*): 21 × 3 = **63**.
+
+   **Why the other options are wrong**
+
+   - (a) 45 — this is C(10, 2), which ignores the men/women split.
+   - (b) 90 — no correct step gives this.
+   - (d) 126 — no correct step gives this; it is twice the right count.
+
+   **Remember for the exam**
+
+   - Order does **not** matter (group, committee, team, handshake) → combination C(n, r).
+   - Order **does** matter (arrangement, ranking, password, seating) → permutation P(n, r).
+   - "AND" between two choices → **multiply**; "OR" between two cases → **add**.
+   - $C(n, r) = C(n, n-r)$, so C(7, 5) = C(7, 2) — always compute the smaller one.
+   - $P(n, r) = C(n, r) \times r!$
+
+   </details>
+
+5. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+   (a) \frac{1}{2}  
+   (b) \frac{3}{7}  
+   (c) \frac{3}{4}  
+   (d) \frac{3}{14}  
+   **Ans: d**
+
+   answer: d — \frac{3}{14}  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 3/14.** We pick 2 students out of 8, and we want both of them to be girls. So we count "ways to pick 2 girls" and divide by "ways to pick any 2 students".
+
+   A *combination* $^nC_r$ is the number of ways to choose r things from n things when the order does not matter. Choosing students is a combination problem, because picking (Rina, Mina) is the same as picking (Mina, Rina).
+
+   Step 1: Total ways to pick 2 students from 8 = $^8C_2 = \frac{8 \times 7}{2} = 28$.
+
+   Step 2: Ways to pick 2 girls from the 4 girls = $^4C_2 = \frac{4 \times 3}{2} = 6$.
+
+   Step 3: Probability = $\frac{6}{28} = \frac{3}{14}$.
+
+   Check another way: first pick is a girl with chance 4/8, second pick is a girl with chance 3/7 (one girl is gone). $\frac{4}{8} \times \frac{3}{7} = \frac{12}{56} = \frac{3}{14}$.
+
+   Why the other options are wrong:
+   - (a) 1/2 is the chance that the *first* student alone is a girl, not both.
+   - (b) 3/7 is only the chance for the second pick, given the first was a girl.
+   - (c) 3/4 is not linked to any correct step.
+
+   **Remember for the exam**
+   - Probability = favourable cases ÷ total cases.
+   - "Select / choose" → use $^nC_r$; "arrange" → use $^nP_r$.
+   - Same class, both boys = $^4C_2/^8C_2$ = 3/14; one boy and one girl = $\frac{4 \times 4}{28}$ = 4/7.
+   - The three answers (both girls, both boys, one of each) add up to 1: 3/14 + 3/14 + 8/14 = 1.
+
+   </details>
+
+6. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+   A. 210  
+   B. 70  
+   C. 45  
+   D. 360
+
+   answer: B — 70  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. 70.** If 2 particular books must always be left out, we choose all 4 books from the remaining 8 books, which gives $^8C_4 = 70$ ways.
+
+   A *combination* $^nC_r$ counts the ways to choose r items from n items when order does not matter. Choosing books for a set is a combination problem.
+
+   Step 1: Remove the 2 books that must never be picked. Books left = 10 − 2 = 8.
+
+   Step 2: Choose 4 from these 8:
+
+   $^8C_4 = \frac{8 \times 7 \times 6 \times 5}{4 \times 3 \times 2 \times 1} = \frac{1680}{24} = 70$.
+
+   Why the other options are wrong:
+   - A. 210 is $^{10}C_4$, the answer with no restriction at all.
+   - C. 45 and D. 360 do not come from any correct step.
+
+   **Remember for the exam**
+
+   | Condition | Formula |
+   |---|---|
+   | k particular items always **excluded** | $^{n-k}C_r$ |
+   | k particular items always **included** | $^{n-k}C_{r-k}$ |
+   | no condition | $^nC_r$ |
+
+   - Example: 10 books, choose 4, 2 fixed books always included → $^8C_2$ = 28.
+   - $^nC_r = {}^nC_{n-r}$, so $^8C_4$ is the largest value in its row (70).
+
+   </details>
+
+7. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. 320  
+   B. 430  
+   C. 210  
+   D. 360
+
+   answer: D — 360  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D. 360.** Tie the three vowels together as one block, arrange the block with the 4 consonants, then arrange the vowels inside the block.
+
+   The word DIGITAL has 7 letters: D, I, G, I, T, A, L.
+   - Vowels: I, I, A (3 vowels, and I comes twice).
+   - Consonants: D, G, T, L (4 consonants).
+
+   Step 1: Treat (I I A) as one unit. Now we have 5 units: [IIA], D, G, T, L. They can be arranged in $5! = 120$ ways.
+
+   Step 2: Inside the block, I, I, A can be arranged in $\frac{3!}{2!} = 3$ ways (IIA, IAI, AII). We divide by 2! because the two I's are the same letter.
+
+   Step 3: Total = 120 × 3 = **360**.
+
+   Why the other options are wrong:
+   - A. 320, B. 430 and C. 210 do not come from this method. If you forget to divide by 2! inside the block you get 720, which is also not printed.
+
+   **Remember for the exam**
+   - "Vowels together" → glue them into one block, then multiply by the arrangements inside the block.
+   - Repeated letters → divide by (count)! for each repeated letter.
+   - All arrangements of DIGITAL = $\frac{7!}{2!}$ = 2520.
+   - "Vowels never together" = total − together = 2520 − 360 = 2160.
+
+   </details>
+
+8. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+   (a) 48  
+   (b) 56  
+   (c) 62  
+   (d) 68
+
+   answer: d — 68  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 68.** Count the 1-digit, 2-digit and 3-digit numbers separately, because every number below 500 has at most 3 digits.
+
+   The *multiplication rule* says: if one step can be done in m ways and the next step in n ways, both steps together can be done in m × n ways. Here each place of the number is one step, and digits may repeat, so every place has 4 choices (1, 2, 3, 5).
+
+   Step 1: 1-digit numbers: 4 (1, 2, 3, 5).
+
+   Step 2: 2-digit numbers: 4 × 4 = 16.
+
+   Step 3: 3-digit numbers below 500: the hundreds digit can be only 1, 2 or 3. If it is 5, the number is 5xx, which is 500 or more. So 3 × 4 × 4 = 48.
+
+   Step 4: Total = 4 + 16 + 48 = **68**.
+
+   Why the other options are wrong:
+   - (a) 48 counts only the 3-digit numbers.
+   - (b) 56 and (c) 62 do not come from a correct split.
+
+   **Remember for the exam**
+   - "Less than N" → count by number of digits; restrict only the first digit of the longest group.
+   - With repetition, each place has the full number of choices; without repetition, the choices drop by 1 at each place.
+   - Same digits, no repetition, below 500: 4 + (4 × 3) + (3 × 3 × 2) = 4 + 12 + 18 = 34.
+
+   </details>
+
+9. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
+   (a) 38  
+   (b) 48  
+   (c) 5  
+   (d) 13
+
+   answer: a — 38  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 38.** The exact minimum is 37 by the pigeonhole principle, but 37 is not printed. Among the printed choices, 38 is the smallest number that still guarantees it.
+
+   The *pigeonhole principle* says: if you put more items than there are boxes, some box must hold more than one item. The general form: to make sure some box holds at least m items when there are k boxes, you need $k(m-1) + 1$ items.
+
+   Here the boxes are the 12 months, and we want at least m = 4 people in one month.
+
+   Step 1: Worst case — spread people as evenly as possible. Each month gets 3 people: 12 × 3 = 36 people, and no month has 4.
+
+   Step 2: Add one more person. Whatever month that person was born in already has 3, so it now has 4.
+
+   Step 3: Minimum = 12 × (4 − 1) + 1 = **37**.
+
+   Since 37 is missing, the best printed choice is 38 (any number of people from 37 upward guarantees it). The 100 people in the hall do not matter; they only make sure we have enough people to choose from.
+
+   Why the other options are wrong:
+   - (b) 48 also guarantees it, but it is not the minimum among the choices.
+   - (c) 5 and (d) 13 are too small: 13 people could be born in 12 different months with only one month having 2.
+
+   **Remember for the exam**
+   - Formula: $k(m-1) + 1$ items guarantee at least m in some box.
+   - At least 2 born in the same month → 13; at least 3 → 25; at least 4 → 37.
+   - Same birthday (day of year, 366 days) → 367 people.
+
+   </details>
+
+10. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
+   A) 4  
+   B) 2  
+   C) 5  
+   D) 6
+
+   answer: D — 6  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 6.** A 4-bit string with two 1s and two 0s is fixed once we choose which 2 of the 4 positions hold the 1s, so the count is $^4C_2 = 6$.
+
+   A *bit string* is a sequence of 0s and 1s. Its *length* is the number of bits in it.
+
+   Step 1: There are 4 positions. We choose 2 of them for the 1s; the other 2 get 0s automatically.
+
+   Step 2: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$.
+
+   The six strings: 0011, 0101, 0110, 1001, 1010, 1100.
+
+   Why the other options are wrong:
+   - A) 4 is $^4C_1$ (strings with exactly one 1).
+   - B) 2 and C) 5 miss some of the six strings listed above.
+
+   **Remember for the exam**
+   - Strings of length n with exactly k ones = $^nC_k$.
+   - All strings of length n = $2^n$ (length 4 → 16).
+   - Length 4 counts by number of 1s: 1, 4, 6, 4, 1 (sum 16) — this is a row of Pascal's triangle.
+   - At least one 1 = $2^n - 1$.
+
+   </details>
+
+11. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+   (a) 4  
+   (b) 2  
+   (c) 5  
+   (d) 6
+
+   answer: d — 6  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 6.** Pick which 2 of the 4 positions get the 1s: $^4C_2 = 6$ ways. The other 2 positions get 0s automatically.
+
+   A *bit string* is a row of 0s and 1s, and its *length* is how many bits it has. Once you decide where the 1s go, the whole string is fixed. So "how many strings" is the same as "how many ways to choose positions for the 1s".
+
+   Step 1: Positions = 4, ones needed = 2.
+
+   Step 2: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$.
+
+   The six strings are 0011, 0101, 0110, 1001, 1010, 1100.
+
+   Why the other options are wrong:
+   - (a) 4 is $^4C_1$, the count for exactly one 1.
+   - (b) 2 and (c) 5 leave out some valid strings.
+
+   **Remember for the exam**
+   - Exactly k ones in length n → $^nC_k$; total strings → $2^n$.
+   - Example: length 5 with exactly two 1s → $^5C_2$ = 10; length 8 with exactly three 1s → $^8C_3$ = 56.
+   - Exactly k zeros is the same as exactly (n − k) ones, and $^nC_k = {}^nC_{n-k}$.
+
+   </details>
+
+12. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+   (a) 10  
+   (b) 25  
+   (c) 32  
+   (d) 64
+
+   answer: c — 32  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 32.** Each of the 5 positions can be 0 or 1, so the number of binary strings is $2^5 = 32$.
+
+   A *binary string* is a sequence made only of the digits 0 and 1. By the *multiplication rule*, if position 1 has 2 choices, position 2 has 2 choices, and so on, the total is 2 × 2 × 2 × 2 × 2.
+
+   Step 1: Choices per position = 2.
+
+   Step 2: Positions = 5.
+
+   Step 3: Total = $2^5 = 32$ (from 00000 to 11111, which is 0 to 31 in decimal).
+
+   Why the other options are wrong:
+   - (a) 10 is $^5C_2$ — strings with exactly two 1s, not all strings.
+   - (b) 25 is $5^2$; the base and the power are swapped.
+   - (d) 64 is $2^6$, the count for length 6.
+
+   **Remember for the exam**
+   - Binary strings of length n = $2^n$; strings over an alphabet of size k = $k^n$.
+   - n bits can store numbers from 0 to $2^n - 1$.
+   - Strings of length n with exactly r ones = $^nC_r$.
+   - Binary palindromes of length n = $2^{\lceil n/2 \rceil}$ (length 5 → 8).
+
+   </details>
+
+## Analytical Reasoning (11)
+
+1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. North  
+   খ. South  
+   গ. East  
+   ঘ. West
+
+   answer: গ — East  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) East.** X and Y are both 40 m from Z and equally far south, so they are on the same horizontal line; X is to the west and Y to the east, so Y is due **east** of X.
+
+   Put Z at the centre (0, 0) with north up and east to the right.
+
+   **Step 1:** Southwest means equal amounts south and west. 40 m southwest gives X at $\left(-\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (-28.28, -28.28)$.
+
+   **Step 2:** Southeast means equal amounts south and east. Y is at $\left(+\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (28.28, -28.28)$.
+
+   **Step 3:** Both have the same y-value (−28.28), so the line from X to Y is horizontal. Y's x-value is larger, so Y is to the east of X. The distance XY = $2 \times 28.28 \approx 56.57$ m.
+
+   A quick picture: the angle between southwest and southeast at Z is 90°, and Z is straight north of the middle of XY.
+
+   Why the other options are wrong:
+
+   - **(ক) North** and **(খ) South** — X and Y are at the same "south" level, so neither is north or south of the other.
+   - **(ঘ) West** — that is the direction of X from Y, the reverse of what is asked.
+
+   **Remember for the exam**
+
+   - "Direction of Y from X" → stand at X and look toward Y.
+   - SW and SE at equal distances → same latitude → East–West line.
+   - NE and NW at equal distances → also an East–West line.
+   - Opposite directions: N ↔ S, E ↔ W, NE ↔ SW, NW ↔ SE.
+
+   </details>
+
+2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Father  
+   খ. Mother  
+   গ. Grandmother  
+   ঘ. Aunt
+
+   answer: খ — Mother  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Mother.** A's father's wife is A's mother; her mother is A's grandmother; the grandmother has only one child, so that child C must be A's mother.
+
+   Break the chain one step at a time:
+
+   - **A's father's wife** = A's mother.
+   - **A's mother's mother** = A's maternal grandmother.
+   - The grandmother's **only child** is C. But A's mother is already a child of this grandmother. Since there is only one child, C and A's mother must be the same person.
+
+   So **C is A's mother**.
+
+   Why the other options are wrong:
+
+   - **(ক) Father** — C is the child of A's maternal grandmother, so C is on the mother's side; the father is not her child.
+   - **(গ) Grandmother** — the grandmother is C's mother, not C.
+   - **(ঘ) Aunt** — an aunt would be a second child of the grandmother, but she has only one child.
+
+   **Remember for the exam**
+
+   - "Father's wife" = mother (unless stepmother is stated).
+   - "Only child" clues force the person to be the parent already in the chain.
+   - Mother's mother = maternal grandmother; father's mother = paternal grandmother.
+   - Mother's brother = maternal uncle (mama); father's brother = paternal uncle (chacha).
+
+   </details>
+
+3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Son  
+   খ. Daughter  
+   গ. Nephew/Niece  
+   ঘ. Cousin
+
+   answer: ক — Son  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Son** (as keyed). B is A's mother, so A is B's child; the question does not state A's gender, so "Son" or "Daughter" would both fit — the key takes A as male.
+
+   Follow the chain:
+
+   - **A's father's wife** = A's mother.
+   - **A's mother's father** = A's maternal grandfather.
+   - The grandfather has **only one child**, B. A's mother is already his child, so B is A's mother.
+
+   So B is A's mother, and A is B's **child**. Since the exam key gives "Son", A is taken to be male. Note the ambiguity: if A were female, the answer would be "Daughter".
+
+   Why the other options are wrong:
+
+   - **(খ) Daughter** — possible only if A is female; the question does not say so, and the key uses "Son".
+   - **(গ) Nephew/Niece** — A would be a nephew or niece only if B were a sibling of A's mother, but the grandfather has only one child.
+   - **(ঘ) Cousin** — cousins are children of siblings of a parent; there is no such sibling here.
+
+   **Remember for the exam**
+
+   - Read who is "A's relation to B" versus "B's relation to A" — the answer flips (mother ↔ son/daughter).
+   - "Only child" means the person is the parent already in the chain.
+   - When gender is not given, choose the option that fits the generation; note that the key may assume male.
+
+   </details>
+
+4. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. ত্রিভুজ
+   খ. বৃত্ত
+   গ. ডিম্বাকার
+   ঘ. গোলক
+
+   answer: ঘ — গোলক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) গোলক.** A গোলক (sphere) is a three-dimensional (3D) solid; the other three are flat, two-dimensional (2D) shapes.
+
+   **Why:** A **2D shape** lies on a flat surface. It has only length and width, so it has an area but no volume. A **3D solid** also has height or depth, so it takes up space and has a volume.
+   - ত্রিভুজ (triangle) — flat, 2D.
+   - বৃত্ত (circle) — flat, 2D.
+   - ডিম্বাকার (oval / ellipse) — flat, 2D.
+   - গোলক (sphere, like a ball) — solid, 3D.
+
+   So গোলক is the odd one out.
+
+   **Remember for the exam — 2D shape vs its 3D partner:**
+
+   | 2D (flat) | 3D (solid) |
+   |---|---|
+   | বৃত্ত (circle) | গোলক (sphere), সিলিন্ডার (cylinder), কোণক (cone) |
+   | বর্গ (square) | ঘনক (cube) |
+   | আয়ত (rectangle) | আয়তঘন (cuboid) |
+   | ত্রিভুজ (triangle) | পিরামিড (pyramid) |
+   | উপবৃত্ত / ডিম্বাকার (ellipse) | ডিম্বাকার ঘনবস্তু (ellipsoid) |
+
+   - Odd-one-out questions usually hide one rule (2D vs 3D, living vs non-living, synonym vs antonym). Find the rule that three options share.
+
+   </details>
+
+5. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. ঘাস
+   খ. বন
+   গ. ঠোঁট
+   ঘ. ঝোপঝাড়
+
+   answer: গ — ঠোঁট  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) ঠোঁট.** This is the Bengali form of the classic analogy "Cup : Lip :: Bird : Beak". In Bengali both "lip" and "beak" are ঠোঁট.
+
+   **Why:** An analogy (সাদৃশ্য) asks you to find the same relationship in the second pair. We drink from a cup using our lips (ঠোঁট), so the lip is the body part that works with a cup. A bird picks up and eats food with its beak, which in Bengali is also called ঠোঁট. So the matching word for পাখি is ঠোঁট.
+
+   **Why the others are wrong:**
+   - (ক) ঘাস (grass) — something some animals eat, not a body part.
+   - (খ) বন (forest) — a place where a bird lives.
+   - (ঘ) ঝোপঝাড় (bushes) — also a place, not a body part.
+
+   **Remember for the exam — how to solve analogies:**
+   - Step 1: say the first pair as a sentence ("a cup is used with the lips").
+   - Step 2: use the same sentence for the second pair ("a bird is used with its ___").
+   - Common relation types: part–whole (wheel : car), worker–tool (carpenter : saw), animal–home (bird : nest, lion : den), animal–young (cow : calf, dog : puppy), synonym (big : large), antonym (hot : cold).
+
+   </details>
+
+6. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. বিড়াল
+   খ. ক্যাঙ্গারু
+   গ. পেঙ্গুইন
+   ঘ. হাঁস
+
+   answer: ক — বিড়াল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) বিড়াল.** দ্বিপদ (two-footed) : চতুষ্পদ (four-footed) :: উটপাখি (ostrich, two-footed) : বিড়াল (cat, four-footed).
+
+   **Why:** The first pair compares an animal with **two legs** (biped) to one with **four legs** (quadruped). The ostrich is a bird that walks on two legs, so it stands for "দ্বিপদ". The blank needs an animal that walks on four legs. The cat is a clear quadruped.
+
+   **Why the others are wrong:**
+   - (খ) ক্যাঙ্গারু — it hops on its two strong back legs, so it is usually counted as a biped mover, not a clear quadruped.
+   - (গ) পেঙ্গুইন — a bird; it walks on two legs.
+   - (ঘ) হাঁস — a bird; it walks on two legs.
+
+   **Remember for the exam:**
+
+   | Term | Meaning | Examples |
+   |---|---|---|
+   | দ্বিপদ (biped) | walks on two legs | human, all birds, kangaroo (hopping) |
+   | চতুষ্পদ (quadruped) | walks on four legs | cat, dog, cow, horse, elephant |
+   | ষট্পদ (hexapod) | six legs | insects (e.g. bee — ষট্পদ is also a Bengali word for bee) |
+   | অষ্টপদ | eight legs | spider |
+   | অপদ | no legs | snake |
+
+   </details>
+
+7. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) 4.24 meters  
+   (b) 5.24 meters  
+   (c) 3.24 meters  
+   (d) 4 meters
+
+   answer: a — 4.24 meters  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 4.24 meters.** After cancelling the south walk, A is 3 m north and 3 m east of the start, so the straight-line distance is $\sqrt{3^2 + 3^2} = \sqrt{18} \approx 4.24$ m.
+
+   **Step 1 (north–south):** 5 m north, then 2 m south → net $5 - 2 = 3$ m north.
+
+   **Step 2 (east–west):** 3 m east → net 3 m east.
+
+   **Step 3 (Pythagoras):** The net north move and the net east move form the two short sides of a right triangle. The distance from the start is the long side (hypotenuse):
+
+   $d = \sqrt{3^2 + 3^2} = \sqrt{9 + 9} = \sqrt{18} = 3\sqrt{2} \approx 4.24$ m
+
+   The final position is to the **north-east** of the start (equal north and east parts).
+
+   Why the other options are wrong:
+
+   - **(b) 5.24 m** and **(c) 3.24 m** — not equal to $\sqrt{18}$.
+   - **(d) 4 m** — would need the sides to give $\sqrt{16}$; it rounds the answer wrongly.
+
+   **Remember for the exam**
+
+   - Net movement: add moves in the same direction, subtract opposite ones (N − S, E − W).
+   - Distance = $\sqrt{(\text{net N–S})^2 + (\text{net E–W})^2}$
+   - $\sqrt{2} \approx 1.414$, so $3\sqrt{2} \approx 4.24$, $5\sqrt{2} \approx 7.07$
+   - Common triples: 3-4-5, 5-12-13, 6-8-10, 8-15-17
+
+   </details>
+
+8. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: b — 2  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2.** Split the 8 balls into groups of 3, 3 and 2. One weighing cuts the suspects to at most 3, and a second weighing finds the heavy ball.
+
+   A *balance* (two-pan scale) has three outcomes: left side heavier, right side heavier, or both equal. So each weighing can split the suspects into **three** groups, not two.
+
+   **Weighing 1:** Put 3 balls on each pan, keep 2 aside.
+
+   - If one side is heavier, the heavy ball is among those 3.
+   - If they balance, the heavy ball is among the 2 kept aside.
+
+   **Weighing 2:**
+
+   - If 3 suspects remain: put 1 against 1. The heavier pan shows the ball; if they balance, it is the third ball.
+   - If 2 suspects remain: put 1 against 1; the heavier pan shows the ball.
+
+   So 2 weighings always find it.
+
+   Why the other options are wrong:
+
+   - **(a) 1** — one weighing can separate at most 3 groups, but 8 balls need more.
+   - **(c) 3** — this is what you get by halving (4 vs 4, then 2 vs 2, then 1 vs 1); it works but is not the minimum.
+   - **(d) 4** — more than needed.
+
+   **Remember for the exam**
+
+   - With one known heavier (or lighter) ball, k weighings can handle up to $3^k$ balls.
+   - Minimum weighings = smallest k with $3^k \geq n$: 3 balls → 1, 4–9 balls → 2, 10–27 balls → 3.
+   - Here $3^1 = 3 < 8 \leq 9 = 3^2$, so k = 2.
+   - 12 balls with one odd ball (heavier **or** lighter, unknown) need 3 weighings.
+
+   </details>
+
+9. **Which of the following resembles OATH: PROMISE? [ নিচের কোনটি OATH : PROMISE-এর মতো সম্পর্ক প্রকাশ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+   (a) Contract : Agreement  
+   (b) Deed : Attorney  
+   (c) Title : Estate  
+   (d) Job : Loyalty
+
+   answer: a — Contract : Agreement  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Contract : Agreement.** An *oath* is a formal, serious kind of *promise*. In the same way, a *contract* is a formal kind of *agreement* — one that the law can enforce.
+
+   **How to solve an analogy:** First put the given pair into one short sentence. Here: "An oath is a solemn (very serious) promise." Then try the same sentence on every option. Only the pair that fits the sentence exactly is correct.
+
+   - "A contract is a formal agreement" — fits perfectly. Both pairs are "special, binding form : general idea".
+
+   **Why the other options are wrong:**
+   - (b) Deed : Attorney — a *deed* is a legal document; an *attorney* is a lawyer. A deed is not a kind of attorney.
+   - (c) Title : Estate — a *title* is the legal right of ownership over an *estate* (property). That is "right over a thing", not "a formal kind of".
+   - (d) Job : Loyalty — loyalty may be expected in a job, but a job is not a form of loyalty.
+
+   **Remember for the exam:**
+
+   | Relation type | Example pair |
+   |---|---|
+   | Formal / binding form of | Oath : Promise, Contract : Agreement, Vow : Pledge |
+   | Part : Whole | Page : Book |
+   | Worker : Tool | Carpenter : Saw |
+   | Cause : Effect | Virus : Disease |
+
+   - Make a "bridge sentence" for the question pair first; then test each option with the same sentence.
+
+   </details>
+
+10. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+**বিদ্যুৎ আবিষ্কার কততম শিল্প বিপ্লবের সূচনা সম্পর্কিত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+   ক. ২য়
+   খ. ৩য়
+   গ. ৬ষ্ঠ
+   ঘ. ৪র্থ
+
+   answer: ক — ২য়  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: ক — "২য়" (the Second Industrial Revolution).** The use of electricity as a power source is the main mark of the Second Industrial Revolution, which began in the late 19th century (around 1870).
+
+   **Why it is right:** Historians split modern industrial history into "revolutions", each started by a new source of power or technology. The first one ran on steam. The second one came when electricity began to power factories and mass production (assembly lines), along with steel, oil and the telephone. So electricity belongs to the second revolution.
+
+   **Why the other options are wrong:**
+   - খ "৩য়" (third) — the Third Industrial Revolution is the digital one: computers, semiconductors and the internet (from about the 1960s–70s).
+   - গ "৬ষ্ঠ" (sixth) — no sixth industrial revolution is recognised.
+   - ঘ "৪র্থ" (fourth) — the Fourth Industrial Revolution is the present age of cyber-physical systems, AI, IoT and robotics (the term "Industry 4.0" dates from 2011).
+
+   **Remember for the exam:**
+
+   | Revolution | Roughly when | Driving technology |
+   |---|---|---|
+   | First | 1760s–1840 | Steam engine, mechanisation |
+   | Second | about 1870 onward | Electricity, mass production |
+   | Third | about 1960s–70s | Computers, electronics, internet |
+   | Fourth | 2010s onward | AI, IoT, robotics, cyber-physical systems |
+
+   - The phrase "Fourth Industrial Revolution" was made popular by Klaus Schwab of the World Economic Forum (2016).
+   - This block also holds the syllogism item (answered at its end) and several other RPCL 2025 questions, each with its own answer line.
+
+   </details>
+
+**ম্যারাথন যেমন একটি দৌড়, ঠিক তেমনি শীতঘুমদাতা (hibernation) হলো-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. শীত
+   খ. গ্রীষ্ম
+   গ. ঘুম
+   ঘ. জেগে থাকা
+   answer: গ — ঘুম
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ম্যারাথন হলো এক প্রকার দৌড়, আর হাইবারনেশন (hibernation) হলো শীতকালীন ঘুম (winter sleep)।
+
+   </details>
+
+**রামন বলছে 'অনূজের মা হলো আমার মায়ের একমাত্র মেয়ে' তাহলে রামনের সাথে অনূজের সম্পর্ক কি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক ভাই
+   খ ভাগিনা
+   গ বাবা
+   ঘ কোনটি নয়
+   answer: খ — ভাগিনা
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   রামনের মায়ের একমাত্র মেয়ে হলো রামনের বোন। রামনের বোন যদি অনূজের মা হয়, তবে রামন অনূজের মামা, এবং অনূজ রামনের ভাগিনা।
+
+   </details>
+
+**এই চিত্রটিতে মোট কতটি ত্রিভুজ আছে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. ২০
+   খ. ২০ এর অধিক
+   গ. ১৬
+   ঘ. ১৮
+   answer: [None/Missing]
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   চিত্রটি অনুপস্থিত থাকায় সঠিক উত্তর দেওয়া সম্ভব নয়।
+
+   </details>
+
+**নিচের সংখ্যার ধারাটিতে ভুল সংখ্যা খুঁজে বের করুন: ৮,১৩, ২১, ৩২, ৪৭, ৬৩, ৮৩** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. ৪৭
+   খ. ৬৩
+   গ. ৩২
+   ঘ. ৮৩
+   answer: ক — ৪৭
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   পার্থক্যগুলো হলো ৫, ৮, ১১, ১৪, ১৭, ২০ (৩ করে বাড়ছে)। ৩২ + ১৪ = ৪৬ হওয়ার কথা, কিন্তু আছে ৪৭।
+
+   </details>
+
+**একটি সারিতে ব্যক্তিদের মধ্যে, সাবিকের অবস্থান বাম দিক থেকে ২৬তম এবং ডান দিক থেকে ৩৫তম। তাহলে সারিতে মোট ছাত্রছাত্রীর সংখ্যা হবে:** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. ৩২
+   খ. ৪৬
+   গ. ৬০
+   ঘ. ৭২
+   answer: গ — ৬০
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   মোট ছাত্রছাত্রী = বাম থেকে অবস্থান + ডান থেকে অবস্থান - ১ = ২৬ + ৩৫ - ১ = ৬০ জন।
+
+   </details>
+
+   answer: Syllogism  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   Two premises leading to a necessary conclusion about the subject is the classic form of a syllogism.
+
+   </details>
+
+11. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. মহাসাগর  
+   খ. শহর  
+   গ. দেশ  
+   ঘ. কোনটি নয়
+
+   answer: খ — শহর  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) শহর.** Rearranging the letters R-A-P-I-S gives **PARIS**, the capital city of France.
+
+   **Why:** This is an anagram question. An *anagram* is a word made by reordering all the letters of another word. Try putting the letters into a familiar name: P-A-R-I-S. Paris is a city, so the answer is শহর (city).
+
+   **Why the others are wrong:**
+   - (ক) মহাসাগর (ocean) — no ocean name can be made from these five letters.
+   - (গ) দেশ (country) — Paris is a city, not a country; France is the country.
+   - (ঘ) কোনটি নয় — wrong, because a valid city name can be made.
+
+   **Remember for the exam — how to solve jumbled-word questions:**
+   - Look at the category options first (city, country, river, animal), then try names from that group.
+   - Try common starting letters: a consonant followed by a vowel usually starts the word (P-A…).
+   - Practice examples: NIAPS → SPAIN (country); LIEN → NILE (river); DNOLON → LONDON (city); AIDNI → INDIA (country); KADHA → DHAKA (city).
+
+   </details>
+
+## Speed, Time & Distance (11)
 
 1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২৪ সেকেন্ড  
@@ -10169,41 +10520,7 @@
 
    </details>
 
-9. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
-   (a) RAM > Cache > SSD > HDD  
-   (b) Cache > RAM > SSD > HDD  
-   (c) RAM > SSD > Cache > HDD  
-   (d) Cache > RAM > HDD > SSD
-
-   answer: b — Cache > RAM > SSD > HDD  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Cache > RAM > SSD > HDD.** Memory gets slower (but larger and cheaper per bit) as you move away from the CPU: cache, then main memory (RAM), then the SSD, then the mechanical hard disk.
-
-   ![Memory hierarchy pyramid: CPU registers at the top, then cache (SRAM), main memory (DRAM), magnetic disk, optical disk and magnetic tape; cost per bit rises upward, capacity and access time rise downward](images/microprocessor-and-computer-architecture-memory-hierarchy-pyramid.webp)
-   *Figure: Memory hierarchy — speed and cost rise toward the top, capacity toward the bottom. Source: GeeksforGeeks.*
-
-   **Why it is right:**
-   - **Cache** is SRAM built inside or right next to the CPU — a few nanoseconds per access.
-   - **RAM** (main memory) is DRAM on the motherboard — tens of nanoseconds.
-   - **SSD** uses flash memory with no moving parts — microseconds.
-   - **HDD** must spin a disk and move a head — milliseconds, the slowest of the four.
-
-   **Why the other options are wrong:**
-   - (a) puts RAM above cache — cache is always faster than RAM.
-   - (c) puts the SSD above cache — storage is never faster than cache.
-   - (d) puts the HDD above the SSD — the SSD is much faster because it has no moving parts.
-
-   **Remember for the exam:**
-   - Full order (fastest → slowest): Registers > Cache (L1 > L2 > L3) > RAM > SSD > HDD > Optical disk > Magnetic tape.
-   - Going down the hierarchy: capacity ↑, access time ↑, cost per bit ↓.
-   - Registers, cache and RAM are volatile; SSD, HDD, optical and tape are non-volatile.
-
-   </details>
-
-10. **In a class definition with 10 methods, to make the class maximally cohesive number of connections required among the methods are—[ ১০টি মেথড বিশিষ্ট একটি ক্লাস সংজ্ঞায়, ক্লাসটিকে সর্বোচ্চ সংগতিপূর্ণ (Maximally Cohesive) করতে মেথডগুলোর মধ্যে কতটি সংযোগ প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
+9. **In a class definition with 10 methods, to make the class maximally cohesive number of connections required among the methods are—[ ১০টি মেথড বিশিষ্ট একটি ক্লাস সংজ্ঞায়, ক্লাসটিকে সর্বোচ্চ সংগতিপূর্ণ (Maximally Cohesive) করতে মেথডগুলোর মধ্যে কতটি সংযোগ প্রয়োজন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
    (a) 90  
    (b) 100  
    (c) 10  
@@ -10245,44 +10562,7 @@
 
    </details>
 
-11. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Register > Cache > RAM (main memory) > SSD > HDD (magnetic disk) > Magnetic tape**, from fastest to slowest. The closer a memory sits to the CPU, the faster it is.
-
-   **Why it is right**
-
-   Computers arrange memory as a *memory hierarchy* — a pyramid of levels. The top levels are very fast but small and costly per bit. The bottom levels are slow but huge and cheap.
-
-   - **Registers** — tiny storage cells inside the CPU itself. Fastest of all.
-   - **Cache** — small, fast SRAM (static RAM) between the CPU and RAM. It keeps recently used data close to the CPU.
-   - **RAM (main memory)** — DRAM (dynamic RAM) that holds running programs. Volatile: it loses data when power goes off.
-   - **SSD** (solid-state drive) — flash storage with no moving parts, so it is much faster than a hard disk.
-   - **HDD** (hard disk drive) — a spinning magnetic disk. The read/write head must move, so it is slower.
-   - **Magnetic tape** — data is read in order (sequential access), so it is the slowest. Used for backup and archives.
-
-   ![Memory hierarchy pyramid: CPU registers at the top, then cache, main memory, magnetic disk, optical disk and magnetic tape at the bottom, with cost per bit rising upward and capacity and access time rising downward](images/microprocessor-and-computer-architecture-memory-hierarchy-pyramid.webp)
-   *Figure: Memory hierarchy design. Source: GeeksforGeeks.*
-
-   **Remember for the exam**
-
-   | Going DOWN the pyramid | Changes |
-   |---|---|
-   | Speed | decreases |
-   | Access time | increases |
-   | Capacity | increases |
-   | Cost per bit | decreases |
-
-   - Fastest memory: **register**. Slowest: **magnetic tape**.
-   - Cache is made of SRAM; main memory is made of DRAM.
-   - Registers, cache and RAM are volatile; SSD, HDD and tape are non-volatile.
-   - Levels: L1 cache is faster and smaller than L2, which is faster than L3.
-
-   </details>
-
-12. **When the speed is increased by 4 km per hour, it takes 4 hours less to cover a distance of 32 km. Find the previous speed.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+10. **When the speed is increased by 4 km per hour, it takes 4 hours less to cover a distance of 32 km. Find the previous speed.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 8 km/h  
    (b) 4 km/h  
    (c) 12 km/h  
@@ -10331,7 +10611,7 @@
 
    </details>
 
-13. **150 মিটার দীর্ঘ একটি ট্রেন 450 মিটার দীর্ঘ প্লাটফর্ম 40 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘন্টায় কত কিলোমিটার?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+11. **150 মিটার দীর্ঘ একটি ট্রেন 450 মিটার দীর্ঘ প্লাটফর্ম 40 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘন্টায় কত কিলোমিটার?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 25  
    (b) 54  
    (c) 45  
@@ -10373,523 +10653,6 @@
 
    - km/h → m/s: × 5/18 (e.g. 36 km/h = 10 m/s, 54 km/h = 15 m/s, 72 km/h = 20 m/s).
    - m/s → km/h: × 18/5.
-
-   </details>
-
-## Average & Age Problems (12)
-
-1. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৮  
-   খ) ১৪  
-   গ) ১২  
-   ঘ) ১০
-
-   answer: ঘ — ১০  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) 10 years.** If the daughter is 10, the father is 40. Five years ago they were 5 and 35, and 35 = 7 × 5 ✓.
-
-   **Working**
-
-   Let the daughter's present age be $x$. The father is four times as old, so he is $4x$.
-
-   Five years ago, **both** were 5 years younger:
-
-   - Daughter: $x - 5$
-   - Father: $4x - 5$
-
-   At that time the father was seven times the daughter:
-
-   $4x - 5 = 7(x - 5)$
-
-   Step 1: $4x - 5 = 7x - 35$
-
-   Step 2: $35 - 5 = 7x - 4x \Rightarrow 30 = 3x$
-
-   Step 3: $x = 10$
-
-   **Why the other options are wrong**
-
-   - (ক) 18: father 72; five years ago 13 and 67 — 67 is not 7 × 13.
-   - (খ) 14: father 56; five years ago 9 and 51 — not 7 times.
-   - (গ) 12: father 48; five years ago 7 and 43 — not 7 times.
-
-   **Remember for the exam**
-
-   - Present age $x$ → $n$ years ago $x - n$, after $n$ years $x + n$.
-   - Always shift **both** people's ages by the same number of years.
-   - The age **difference** never changes (here 40 − 10 = 30 now and 35 − 5 = 30 then).
-   - Quick check in an MCQ: plug each option back into both conditions.
-
-   </details>
-
-2. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
-   (a) 10 years  
-   (b) 12 years  
-   (c) 14 years  
-   (d) 16 years
-
-   answer: b — 12 years  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 12 years.** The son is 12 and the father is 36; after 12 years they will be 24 and 48, and 48 = 2 × 24 ✓.
-
-   **Working**
-
-   Let the son's present age be $s$. The father is three times as old, so he is $3s$.
-
-   After 12 years:
-
-   - Son: $s + 12$
-   - Father: $3s + 12$
-
-   Then the father will be twice the son:
-
-   $3s + 12 = 2(s + 12)$
-
-   Step 1: $3s + 12 = 2s + 24$
-
-   Step 2: $s = 12$
-
-   **Why the other options are wrong**
-
-   - (a) 10: ages 10 and 30 → after 12 years 22 and 42; 42 ≠ 44.
-   - (c) 14: ages 14 and 42 → 26 and 54; 54 ≠ 52.
-   - (d) 16: ages 16 and 48 → 28 and 60; 60 ≠ 56.
-
-   **Remember for the exam**
-
-   - Age difference is fixed: father − son = 3s − s = 2s. When the father becomes twice the son, the son's age equals that difference. So son then = 2s = 24, which means 24 − 12 = 12 now — a one-line shortcut.
-   - Ratio form: if present ratio is a : b, write ages as $ak$ and $bk$, then shift both by the same years.
-
-   </details>
-
-3. **The average of six numbers is 30. The average of the first four numbers is 25, and the average of the last three numbers is 35. What is the fourth number?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
-   (a) 23  
-   (b) 24  
-   (c) 25  
-   (d) 26
-
-   answer: c — 25  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 25.** The first four and the last three together cover seven places, but there are only six numbers — so the 4th number is counted twice: 100 + 105 − 180 = 25.
-
-   **Working**
-
-   Key rule: **Sum = Average × Count.**
-
-   - All six numbers: 6 × 30 = 180
-   - First four (1st, 2nd, 3rd, 4th): 4 × 25 = 100
-   - Last three (4th, 5th, 6th): 3 × 35 = 105
-
-   The two groups overlap only at the 4th number. Adding the groups gives the full total **plus the 4th number once more**:
-
-   100 + 105 = 180 + (4th number)
-
-   4th number = 205 − 180 = **25**
-
-   **Why the other options are wrong**
-
-   - (a) 23, (b) 24, (d) 26 — each would make the group sums 100 + 105 differ from 180 by something other than 205 − 180 = 25, so they do not fit the data.
-
-   **Remember for the exam**
-
-   - Average = Sum ÷ Count, so Sum = Average × Count.
-   - Overlap problems: **common item = (sum of group A + sum of group B) − total sum**.
-   - The same idea works for "first 4 days and last 4 days of a week" (the 4th day is common).
-   - Average of consecutive integers = the middle number (or the mean of the first and last).
-
-   </details>
-
-4. **The present ages of a father and son are in the ratio of 4:1. After 5 years, their ages will be in the ratio of 3:1. What is the present age of the son?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
-   (a) 10 years  
-   (b) 12 years  
-   (c) 15 years  
-   (d) 20 years
-
-   answer: a — 10 years  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 10 years.** If the son is 10 and the father 40 (ratio 4 : 1), after 5 years they are 15 and 45, a ratio of 3 : 1 ✓.
-
-   **Working**
-
-   Present ratio 4 : 1, so let the son be $x$ and the father $4x$.
-
-   After 5 years:
-
-   - Son: $x + 5$
-   - Father: $4x + 5$
-
-   New ratio 3 : 1 means father = 3 × son:
-
-   $4x + 5 = 3(x + 5)$
-
-   Step 1: $4x + 5 = 3x + 15$
-
-   Step 2: $x = 10$
-
-   So the son is 10 years old and the father is 40.
-
-   **Why the other options are wrong**
-
-   - (b) 12: ages 12 and 48 → 17 and 53; 53 ÷ 17 is not 3.
-   - (c) 15: ages 15 and 60 → 20 and 65; ratio 3.25.
-   - (d) 20: ages 20 and 80 → 25 and 85; ratio 3.4.
-
-   **Remember for the exam**
-
-   - Ratio a : b → take ages $ak$ and $bk$, then add or subtract the same years to both.
-   - Cross-multiply the new ratio: $\frac{4x+5}{x+5} = \frac{3}{1}$.
-   - Fixed difference trick: difference = 3x = 30 now, and it stays 30. When the ratio is 3 : 1 the difference is 2 parts, so 1 part = 15 = son's age after 5 years → son now 10.
-
-   </details>
-
-5. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) 6 years ago  
-   (b) 36 years ago  
-   (c) 12 years ago  
-   (d) 4 years ago
-
-   answer: a — 6 years ago  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 6 years ago.** Six years ago the father was 30 and the son was 10, and 30 = 3 × 10 ✓.
-
-   **Working**
-
-   Let the answer be $x$ years ago. Then:
-
-   - Father: $36 - x$
-   - Son: $16 - x$
-
-   The father was three times the son:
-
-   $36 - x = 3(16 - x)$
-
-   Step 1: $36 - x = 48 - 3x$
-
-   Step 2: $2x = 12$
-
-   Step 3: $x = 6$
-
-   **Why the other options are wrong**
-
-   - (b) 36 years ago: the son was not even born (16 − 36 is negative).
-   - (c) 12 years ago: ages 24 and 4 — that is 6 times, not 3 times.
-   - (d) 4 years ago: ages 32 and 12 — not 3 times.
-
-   **Remember for the exam**
-
-   - Difference trick: the age gap is always 36 − 16 = 20 years. When the father is 3 times the son, the gap is 2 "parts", so 1 part = 10 = son's age then. Son was 10 → that was 16 − 10 = 6 years ago.
-   - "$x$ years ago" → subtract $x$ from both; "after $x$ years" → add $x$ to both.
-
-   </details>
-
-6. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) 38.5°C  
-   (b) 41.8°C  
-   (c) 41.3°C  
-   (d) 40.8°
-
-   answer: b — 41.8°C  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 41.8°C.** The first 4 days and the last 4 days together count 8 days, but a week has 7 — so the 4th day is counted twice: (160.8 + 165.2) − 284.2 = 41.8°C.
-
-   **Working**
-
-   Use **Sum = Average × Count**.
-
-   - First 4 days (day 1–4): 4 × 40.2 = 160.8
-   - Last 4 days (day 4–7): 4 × 41.3 = 165.2
-   - Whole week (7 days): 7 × 40.6 = 284.2
-
-   Day 4 is in both groups, so:
-
-   160.8 + 165.2 = 284.2 + (day 4)
-
-   326.0 = 284.2 + (day 4)
-
-   Day 4 = 326.0 − 284.2 = **41.8°C**
-
-   **Why the other options are wrong**
-
-   - (a) 38.5°C, (c) 41.3°C, (d) 40.8°C — none of them makes the two 4-day sums add up to the weekly sum plus the common day; only 41.8 does.
-   - (c) 41.3 is the average of the last 4 days, a common trap.
-
-   **Remember for the exam**
-
-   - Common item = (sum of first group + sum of second group) − total.
-   - 7-day week split as "first 4 + last 4" → the **4th day** is common.
-   - "First 6 + last 6" of 11 numbers → the **6th number** is common.
-   - Always turn averages into sums before adding or subtracting.
-
-   </details>
-
-7. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) n<m<o  
-   (b) m<n<o  
-   (c) o<n<m  
-   (d) o<m<n
-
-   answer: a — n<m<o  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) n < m < o.** M is older than N, so n < m. M is younger than O, so m < o. Joining them: n < m < o.
-
-   **Working**
-
-   Turn each sentence into an inequality, where a bigger number means older:
-
-   - "M is older than N" → $m > n$, i.e. $n < m$
-   - "M is younger than O" → $m < o$
-
-   Put them in one chain: $n < m < o$. So N is the youngest, M is in the middle and O is the oldest.
-
-   **Why the other options are wrong**
-
-   - (b) m < n < o says M is younger than N — the opposite of the question.
-   - (c) o < n < m says O is the youngest — but O is older than M.
-   - (d) o < m < n reverses both facts.
-
-   **Remember for the exam**
-
-   - "A is older than B" → a > b. "A is younger than B" → a < b.
-   - Combine two inequalities through the common person (here M) to make a chain.
-   - In ordering questions, write the youngest on the left and the oldest on the right, then match the option.
-
-   </details>
-
-8. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
-   ক. ৪৫ বছর  
-   খ. ৪০ বছর  
-   গ. ৩৫ বছর  
-   ঘ. ৩০ বছর
-
-   answer: খ — ৪০ বছর  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 40 years.** Both groups have the same three sons and the same size (4 people). So a 2.5-year gap in the averages means the father is 2.5 × 4 = 10 years older than the mother: 50 − 10 = 40.
-
-   **Working**
-
-   Let the three sons' total age be $S$ and the mother's age be $M$.
-
-   - Average of mother + 3 sons $= \frac{M + S}{4}$
-   - Average of father + 3 sons $= \frac{50 + S}{4}$
-
-   The second is 2.5 more:
-
-   $\frac{50 + S}{4} - \frac{M + S}{4} = 2.5$
-
-   Step 1: The $S$ cancels: $\frac{50 - M}{4} = 2.5$
-
-   Step 2: $50 - M = 10$
-
-   Step 3: $M = 40$
-
-   **Why the other options are wrong**
-
-   - (ক) 45: difference 5 → averages differ by 5/4 = 1.25, not 2.5.
-   - (গ) 35: difference 15 → 3.75.
-   - (ঘ) 30: difference 20 → 5.
-
-   **Remember for the exam**
-
-   - When one member of a group of $n$ is replaced, **change in average = (new − old) ÷ n**.
-   - So: difference of the two people = change in average × group size (here 2.5 × 4 = 10).
-   - The same trick solves "a new student replaces one, and the average rises by…" questions.
-
-   </details>
-
-9. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
-   (a) 11p  
-   (b) 11p+6  
-   (c) P+6  
-   (d) P+11  
-   **Ans: b**
-
-   answer: b — 11p+6  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 11p + 6** — reading the garbled question as: "y's age is p times x's age. After 6 years, x's age will be 17. Find y's age after 6 years in terms of p."
-
-   **Working**
-
-   The printed sentence is broken, but option (b) and the given key match this reading:
-
-   Step 1: After 6 years x will be 17, so x now = 17 − 6 = **11**.
-
-   Step 2: y is p times x, so y now = **11p**.
-
-   Step 3: After 6 years y will be 11p + 6.
-
-   So y's age (after 6 years), expressed through p, is **11p + 6**.
-
-   If the question only wanted y's **present** age, the answer would be 11p, which is not among the options — that is why (b) fits best.
-
-   **Why the other options are wrong**
-
-   - (a) 11p — this is y's present age; it forgets the "after 6 years" part.
-   - (c) p + 6 and (d) p + 11 — these add instead of multiply; "p times" means multiplication.
-
-   **Remember for the exam**
-
-   - Present age = future age − years ahead (17 − 6 = 11).
-   - "y is p times x" → $y = p \times x$, never $x + p$.
-   - When an age shifts, add the years to the **whole** expression: $11p \to 11p + 6$, not $11(p + 6)$.
-
-   </details>
-
-10. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. 5:2  
-   b. 7:3  
-   c. 10:3  
-   d. 11:7
-
-   answer: c — 10:3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 10 : 3.** The present ages are 40 and 12, and 40 : 12 = 10 : 3.
-
-   **Working**
-
-   Five years ago the ratio was 5 : 1, so let the ages then be $5x$ (father) and $x$ (son).
-
-   "2 years later" means 2 years after **now**, which is 5 + 2 = 7 years after that past time:
-
-   - Father: $5x + 7$
-   - Son: $x + 7$
-
-   Then the father is 3 times the son:
-
-   $5x + 7 = 3(x + 7)$
-
-   Step 1: $5x + 7 = 3x + 21$
-
-   Step 2: $2x = 14 \Rightarrow x = 7$
-
-   Present ages (add 5 years to the past ages):
-
-   - Father: 5 × 7 + 5 = **40**
-   - Son: 7 + 5 = **12**
-
-   Ratio 40 : 12 = **10 : 3** (divide both by 4).
-
-   Check: 2 years later they are 42 and 14, and 42 = 3 × 14 ✓
-
-   **Why the other options are wrong**
-
-   - (a) 5 : 2, (b) 7 : 3, (d) 11 : 7 — none of these is 40 : 12 in lowest terms.
-
-   **Remember for the exam**
-
-   - Fix one reference point (here "5 years ago") and measure every other time from it: "now" = +5, "2 years later" = +7.
-   - Reduce the final ratio by the HCF (40 and 12 → HCF 4).
-   - Always do a final check with both conditions.
-
-   </details>
-
-11. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) 19  
-   (b) 15  
-   (c) 14  
-   (d) 33
-
-   answer: c — 14  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 14.** The daughter is 19 now (mother 38 = 19 + 19), so five years back she was 14.
-
-   **Working**
-
-   "I was as old as you are now at the time of your birth" means: the mother's age **at the daughter's birth** = the daughter's age **now**.
-
-   Let the daughter's present age be $x$.
-
-   - The daughter was born $x$ years ago.
-   - So the mother's age at her birth = $38 - x$.
-
-   Set them equal:
-
-   $38 - x = x \Rightarrow 2x = 38 \Rightarrow x = 19$
-
-   Five years back: 19 − 5 = **14**.
-
-   **Why the other options are wrong**
-
-   - (a) 19 — this is the daughter's **present** age, not her age five years ago.
-   - (b) 15 — no correct step gives this.
-   - (d) 33 — this is the mother's age five years ago (38 − 5).
-
-   **Remember for the exam**
-
-   - Mother's age at the child's birth = the **age difference** between them, and it never changes.
-   - If "difference = child's present age", then the parent is exactly **twice** the child now.
-   - Read the last line carefully: "five years back", "after 3 years" — answer the exact time asked.
-
-   </details>
-
-12. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) 5m  
-   (b) m+3  
-   (c) m+2  
-   (d) nm+2
-
-   answer: c — m+2  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) m + 2.** The five numbers are m, m+1, m+2, m+3, m+4; their average is the middle one, m + 2.
-
-   **Working**
-
-   Consecutive integers go up by 1 each time. Starting from $m$:
-
-   $m,\; m+1,\; m+2,\; m+3,\; m+4$
-
-   Sum $= 5m + (0 + 1 + 2 + 3 + 4) = 5m + 10$
-
-   Average $n = \frac{5m + 10}{5} = m + 2$
-
-   Quick check with numbers: m = 3 → 3, 4, 5, 6, 7 → average 25 ÷ 5 = 5 = 3 + 2 ✓
-
-   **Why the other options are wrong**
-
-   - (a) 5m — this is roughly the sum's first part, not the average.
-   - (b) m + 3 — this is the 4th number, not the middle one.
-   - (d) nm + 2 — this mixes the answer $n$ into its own formula; it makes no sense.
-
-   **Remember for the exam**
-
-   - For numbers in **arithmetic progression** (equal steps), the average = middle term = (first + last) ÷ 2.
-   - For an even count (say 6 consecutive integers from m), the average = $m + 2.5$.
-   - Average of first n natural numbers = $\frac{n+1}{2}$; of first n odd numbers = $n$; of first n even numbers = $n + 1$.
 
    </details>
 
@@ -11364,423 +11127,45 @@
 
    </details>
 
-## Permutation & Combination (11)
+## Probability & Statistics (11)
 
-1. **A meeting is attended by several people, and everyone shakes hands with everyone else exactly once. If the total number of handshakes is 36, how many people attended the meeting?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 8  
-   খ. 9  
-   গ. 10  
-   ঘ. 12
+1. **10, 17, 19, 25, 30, 32 এর মধ্যক কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+   ক) ১৯  
+   খ) ২০  
+   গ) ২১  
+   ঘ) ২২
 
-   answer: খ — 9  
+   answer: ঘ — ২২  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (খ) 9.** With $n$ people, the number of handshakes is $\frac{n(n-1)}{2}$. Setting it to 36 gives $n(n-1) = 72 = 9 \times 8$, so $n = 9$.
+   **Correct answer: (ঘ) 22.** The data has 6 values, an even number, so the median is the average of the two middle values: (19 + 25) ÷ 2 = 22.
 
-   **Working**
+   The median (মধ্যক) is the middle value when the data is arranged in order. If the number of values n is odd, the median is the value at position $(n+1)/2$. If n is even, it is the average of the values at positions $n/2$ and $n/2 + 1$.
 
-   Each handshake joins **two** people, and the order does not matter (A shaking B is the same as B shaking A). So we count ways to choose 2 people out of $n$:
-
-   $\binom{n}{2} = \frac{n(n-1)}{2} = 36$
-
-   Step 1: $n(n-1) = 72$
-
-   Step 2: Find two consecutive numbers whose product is 72: 9 × 8 = 72.
-
-   Step 3: $n = 9$ (the other root, −8, is impossible).
-
-   Check: $\frac{9 \times 8}{2} = 36$ ✓
+   - Step 1: Arrange in order: 10, 17, 19, 25, 30, 32 (already sorted).
+   - Step 2: n = 6, so the middle positions are the 3rd and 4th.
+   - Step 3: The 3rd value is 19 and the 4th is 25.
+   - Step 4: Median $= (19 + 25) / 2 = 44 / 2 = 22$.
 
    **Why the other options are wrong**
 
-   - (ক) 8 → $\frac{8 \times 7}{2} = 28$ handshakes.
-   - (গ) 10 → 45 handshakes.
-   - (ঘ) 12 → 66 handshakes.
+   - (ক) 19 is only the 3rd value, not the average of the two middle values.
+   - (খ) 20 and (গ) 21 come from wrong averaging.
 
    **Remember for the exam**
 
-   | People n | Handshakes n(n−1)/2 |
-   |---|---|
-   | 5 | 10 |
-   | 8 | 28 |
-   | 9 | 36 |
-   | 10 | 45 |
-   | 12 | 66 |
-
-   - Same formula: number of matches in a round-robin tournament, lines through n points, edges in a complete graph $K_n$, diagonals + sides of an n-gon.
-   - Diagonals of an n-sided polygon = $\frac{n(n-3)}{2}$.
+   | Measure | How to find it | For this data |
+   |---|---|---|
+   | Mean (গড়) | sum ÷ count | 133 ÷ 6 ≈ 22.17 |
+   | Median (মধ্যক) | middle value(s) of sorted data | 22 |
+   | Mode (প্রচুরক) | the value that appears most often | none (all appear once) |
+   | Range (পরিসর) | largest − smallest | 32 − 10 = 22 |
 
    </details>
 
-2. **If |A| = m, |B| = n then the number of injective functions A → B (m \<= n) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
-   (a) P(n, m)  
-   (b) C(n, m)  
-   (c) nm  
-   (d) m
-
-   answer: a — P(n, m)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) P(n, m).** An injective (one-to-one) function sends different elements of A to different elements of B, so we are arranging m distinct images out of n: $P(n, m) = \frac{n!}{(n-m)!}$.
-
-   **Working**
-
-   A function $f: A \to B$ is *injective* (one-to-one) if no two elements of A go to the same element of B.
-
-   Count the choices element by element. Let $A = \{a_1, a_2, \dots, a_m\}$:
-
-   - $a_1$ can go to any of the $n$ elements of B.
-   - $a_2$ must avoid $f(a_1)$: $n - 1$ choices.
-   - $a_3$: $n - 2$ choices.
-   - …
-   - $a_m$: $n - m + 1$ choices.
-
-   Total $= n(n-1)(n-2)\cdots(n-m+1) = \frac{n!}{(n-m)!} = P(n, m)$.
-
-   Example: m = 3, n = 5 → 5 × 4 × 3 = 60 injective functions.
-
-   **Why the other options are wrong**
-
-   - (b) C(n, m) — only **chooses** which m elements of B are used; it ignores which element of A goes to which. It is smaller by a factor of m!.
-   - (c) nm — this (n × m) is not a counting formula for functions at all. (The number of **all** functions is $n^m$.)
-   - (d) m — far too small.
-
-   **Remember for the exam**
-
-   | From A (m elements) to B (n elements) | Count |
-   |---|---|
-   | All functions | $n^m$ |
-   | Injective (one-to-one), m ≤ n | $P(n, m) = \frac{n!}{(n-m)!}$ |
-   | Bijective (one-to-one and onto), m = n | $n!$ |
-   | Relations | $2^{mn}$ |
-   | Injective when m > n | 0 |
-
-   </details>
-
-3. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) 45  
-   (b) 90  
-   (c) 63  
-   (d) 126
-
-   answer: c — 63  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 63.** Choose 5 of the 7 men in C(7, 5) = 21 ways and 2 of the 3 women in C(3, 2) = 3 ways; together 21 × 3 = 63 ways.
-
-   **Working**
-
-   A group (committee) does not care about order, so we use *combinations*: $C(n, r) = \frac{n!}{r!\,(n-r)!}$.
-
-   Step 1: Men: $C(7, 5) = C(7, 2) = \frac{7 \times 6}{2} = 21$
-
-   Step 2: Women: $C(3, 2) = 3$
-
-   Step 3: The two choices are independent, so multiply (*multiplication principle*): 21 × 3 = **63**.
-
-   **Why the other options are wrong**
-
-   - (a) 45 — this is C(10, 2), which ignores the men/women split.
-   - (b) 90 — no correct step gives this.
-   - (d) 126 — no correct step gives this; it is twice the right count.
-
-   **Remember for the exam**
-
-   - Order does **not** matter (group, committee, team, handshake) → combination C(n, r).
-   - Order **does** matter (arrangement, ranking, password, seating) → permutation P(n, r).
-   - "AND" between two choices → **multiply**; "OR" between two cases → **add**.
-   - $C(n, r) = C(n, n-r)$, so C(7, 5) = C(7, 2) — always compute the smaller one.
-   - $P(n, r) = C(n, r) \times r!$
-
-   </details>
-
-4. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
-   (a) \frac{1}{2}  
-   (b) \frac{3}{7}  
-   (c) \frac{3}{4}  
-   (d) \frac{3}{14}  
-   **Ans: d**
-
-   answer: d — \frac{3}{14}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 3/14.** We pick 2 students out of 8, and we want both of them to be girls. So we count "ways to pick 2 girls" and divide by "ways to pick any 2 students".
-
-   A *combination* $^nC_r$ is the number of ways to choose r things from n things when the order does not matter. Choosing students is a combination problem, because picking (Rina, Mina) is the same as picking (Mina, Rina).
-
-   Step 1: Total ways to pick 2 students from 8 = $^8C_2 = \frac{8 \times 7}{2} = 28$.
-
-   Step 2: Ways to pick 2 girls from the 4 girls = $^4C_2 = \frac{4 \times 3}{2} = 6$.
-
-   Step 3: Probability = $\frac{6}{28} = \frac{3}{14}$.
-
-   Check another way: first pick is a girl with chance 4/8, second pick is a girl with chance 3/7 (one girl is gone). $\frac{4}{8} \times \frac{3}{7} = \frac{12}{56} = \frac{3}{14}$.
-
-   Why the other options are wrong:
-   - (a) 1/2 is the chance that the *first* student alone is a girl, not both.
-   - (b) 3/7 is only the chance for the second pick, given the first was a girl.
-   - (c) 3/4 is not linked to any correct step.
-
-   **Remember for the exam**
-   - Probability = favourable cases ÷ total cases.
-   - "Select / choose" → use $^nC_r$; "arrange" → use $^nP_r$.
-   - Same class, both boys = $^4C_2/^8C_2$ = 3/14; one boy and one girl = $\frac{4 \times 4}{28}$ = 4/7.
-   - The three answers (both girls, both boys, one of each) add up to 1: 3/14 + 3/14 + 8/14 = 1.
-
-   </details>
-
-5. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
-   A. 210  
-   B. 70  
-   C. 45  
-   D. 360
-
-   answer: B — 70  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B. 70.** If 2 particular books must always be left out, we choose all 4 books from the remaining 8 books, which gives $^8C_4 = 70$ ways.
-
-   A *combination* $^nC_r$ counts the ways to choose r items from n items when order does not matter. Choosing books for a set is a combination problem.
-
-   Step 1: Remove the 2 books that must never be picked. Books left = 10 − 2 = 8.
-
-   Step 2: Choose 4 from these 8:
-
-   $^8C_4 = \frac{8 \times 7 \times 6 \times 5}{4 \times 3 \times 2 \times 1} = \frac{1680}{24} = 70$.
-
-   Why the other options are wrong:
-   - A. 210 is $^{10}C_4$, the answer with no restriction at all.
-   - C. 45 and D. 360 do not come from any correct step.
-
-   **Remember for the exam**
-
-   | Condition | Formula |
-   |---|---|
-   | k particular items always **excluded** | $^{n-k}C_r$ |
-   | k particular items always **included** | $^{n-k}C_{r-k}$ |
-   | no condition | $^nC_r$ |
-
-   - Example: 10 books, choose 4, 2 fixed books always included → $^8C_2$ = 28.
-   - $^nC_r = {}^nC_{n-r}$, so $^8C_4$ is the largest value in its row (70).
-
-   </details>
-
-6. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. 320  
-   B. 430  
-   C. 210  
-   D. 360
-
-   answer: D — 360  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D. 360.** Tie the three vowels together as one block, arrange the block with the 4 consonants, then arrange the vowels inside the block.
-
-   The word DIGITAL has 7 letters: D, I, G, I, T, A, L.
-   - Vowels: I, I, A (3 vowels, and I comes twice).
-   - Consonants: D, G, T, L (4 consonants).
-
-   Step 1: Treat (I I A) as one unit. Now we have 5 units: [IIA], D, G, T, L. They can be arranged in $5! = 120$ ways.
-
-   Step 2: Inside the block, I, I, A can be arranged in $\frac{3!}{2!} = 3$ ways (IIA, IAI, AII). We divide by 2! because the two I's are the same letter.
-
-   Step 3: Total = 120 × 3 = **360**.
-
-   Why the other options are wrong:
-   - A. 320, B. 430 and C. 210 do not come from this method. If you forget to divide by 2! inside the block you get 720, which is also not printed.
-
-   **Remember for the exam**
-   - "Vowels together" → glue them into one block, then multiply by the arrangements inside the block.
-   - Repeated letters → divide by (count)! for each repeated letter.
-   - All arrangements of DIGITAL = $\frac{7!}{2!}$ = 2520.
-   - "Vowels never together" = total − together = 2520 − 360 = 2160.
-
-   </details>
-
-7. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
-   (a) 48  
-   (b) 56  
-   (c) 62  
-   (d) 68
-
-   answer: d — 68  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 68.** Count the 1-digit, 2-digit and 3-digit numbers separately, because every number below 500 has at most 3 digits.
-
-   The *multiplication rule* says: if one step can be done in m ways and the next step in n ways, both steps together can be done in m × n ways. Here each place of the number is one step, and digits may repeat, so every place has 4 choices (1, 2, 3, 5).
-
-   Step 1: 1-digit numbers: 4 (1, 2, 3, 5).
-
-   Step 2: 2-digit numbers: 4 × 4 = 16.
-
-   Step 3: 3-digit numbers below 500: the hundreds digit can be only 1, 2 or 3. If it is 5, the number is 5xx, which is 500 or more. So 3 × 4 × 4 = 48.
-
-   Step 4: Total = 4 + 16 + 48 = **68**.
-
-   Why the other options are wrong:
-   - (a) 48 counts only the 3-digit numbers.
-   - (b) 56 and (c) 62 do not come from a correct split.
-
-   **Remember for the exam**
-   - "Less than N" → count by number of digits; restrict only the first digit of the longest group.
-   - With repetition, each place has the full number of choices; without repetition, the choices drop by 1 at each place.
-   - Same digits, no repetition, below 500: 4 + (4 × 3) + (3 × 3 × 2) = 4 + 12 + 18 = 34.
-
-   </details>
-
-8. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
-   (a) 38  
-   (b) 48  
-   (c) 5  
-   (d) 13
-
-   answer: a — 38  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 38.** The exact minimum is 37 by the pigeonhole principle, but 37 is not printed. Among the printed choices, 38 is the smallest number that still guarantees it.
-
-   The *pigeonhole principle* says: if you put more items than there are boxes, some box must hold more than one item. The general form: to make sure some box holds at least m items when there are k boxes, you need $k(m-1) + 1$ items.
-
-   Here the boxes are the 12 months, and we want at least m = 4 people in one month.
-
-   Step 1: Worst case — spread people as evenly as possible. Each month gets 3 people: 12 × 3 = 36 people, and no month has 4.
-
-   Step 2: Add one more person. Whatever month that person was born in already has 3, so it now has 4.
-
-   Step 3: Minimum = 12 × (4 − 1) + 1 = **37**.
-
-   Since 37 is missing, the best printed choice is 38 (any number of people from 37 upward guarantees it). The 100 people in the hall do not matter; they only make sure we have enough people to choose from.
-
-   Why the other options are wrong:
-   - (b) 48 also guarantees it, but it is not the minimum among the choices.
-   - (c) 5 and (d) 13 are too small: 13 people could be born in 12 different months with only one month having 2.
-
-   **Remember for the exam**
-   - Formula: $k(m-1) + 1$ items guarantee at least m in some box.
-   - At least 2 born in the same month → 13; at least 3 → 25; at least 4 → 37.
-   - Same birthday (day of year, 366 days) → 367 people.
-
-   </details>
-
-9. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
-   A) 4  
-   B) 2  
-   C) 5  
-   D) 6
-
-   answer: D — 6  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 6.** A 4-bit string with two 1s and two 0s is fixed once we choose which 2 of the 4 positions hold the 1s, so the count is $^4C_2 = 6$.
-
-   A *bit string* is a sequence of 0s and 1s. Its *length* is the number of bits in it.
-
-   Step 1: There are 4 positions. We choose 2 of them for the 1s; the other 2 get 0s automatically.
-
-   Step 2: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$.
-
-   The six strings: 0011, 0101, 0110, 1001, 1010, 1100.
-
-   Why the other options are wrong:
-   - A) 4 is $^4C_1$ (strings with exactly one 1).
-   - B) 2 and C) 5 miss some of the six strings listed above.
-
-   **Remember for the exam**
-   - Strings of length n with exactly k ones = $^nC_k$.
-   - All strings of length n = $2^n$ (length 4 → 16).
-   - Length 4 counts by number of 1s: 1, 4, 6, 4, 1 (sum 16) — this is a row of Pascal's triangle.
-   - At least one 1 = $2^n - 1$.
-
-   </details>
-
-10. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
-   (a) 4  
-   (b) 2  
-   (c) 5  
-   (d) 6
-
-   answer: d — 6  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 6.** Pick which 2 of the 4 positions get the 1s: $^4C_2 = 6$ ways. The other 2 positions get 0s automatically.
-
-   A *bit string* is a row of 0s and 1s, and its *length* is how many bits it has. Once you decide where the 1s go, the whole string is fixed. So "how many strings" is the same as "how many ways to choose positions for the 1s".
-
-   Step 1: Positions = 4, ones needed = 2.
-
-   Step 2: $^4C_2 = \frac{4!}{2! \times 2!} = \frac{24}{4} = 6$.
-
-   The six strings are 0011, 0101, 0110, 1001, 1010, 1100.
-
-   Why the other options are wrong:
-   - (a) 4 is $^4C_1$, the count for exactly one 1.
-   - (b) 2 and (c) 5 leave out some valid strings.
-
-   **Remember for the exam**
-   - Exactly k ones in length n → $^nC_k$; total strings → $2^n$.
-   - Example: length 5 with exactly two 1s → $^5C_2$ = 10; length 8 with exactly three 1s → $^8C_3$ = 56.
-   - Exactly k zeros is the same as exactly (n − k) ones, and $^nC_k = {}^nC_{n-k}$.
-
-   </details>
-
-11. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
-   (a) 10  
-   (b) 25  
-   (c) 32  
-   (d) 64
-
-   answer: c — 32  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 32.** Each of the 5 positions can be 0 or 1, so the number of binary strings is $2^5 = 32$.
-
-   A *binary string* is a sequence made only of the digits 0 and 1. By the *multiplication rule*, if position 1 has 2 choices, position 2 has 2 choices, and so on, the total is 2 × 2 × 2 × 2 × 2.
-
-   Step 1: Choices per position = 2.
-
-   Step 2: Positions = 5.
-
-   Step 3: Total = $2^5 = 32$ (from 00000 to 11111, which is 0 to 31 in decimal).
-
-   Why the other options are wrong:
-   - (a) 10 is $^5C_2$ — strings with exactly two 1s, not all strings.
-   - (b) 25 is $5^2$; the base and the power are swapped.
-   - (d) 64 is $2^6$, the count for length 6.
-
-   **Remember for the exam**
-   - Binary strings of length n = $2^n$; strings over an alphabet of size k = $k^n$.
-   - n bits can store numbers from 0 to $2^n - 1$.
-   - Strings of length n with exactly r ones = $^nC_r$.
-   - Binary palindromes of length n = $2^{\lceil n/2 \rceil}$ (length 5 → 8).
-
-   </details>
-
-## Probability & Statistics (10)
-
-1. **তিনটি মুদ্রা একত্রে নিক্ষেপ করা হলো। কমপক্ষে একটি হেড হওয়ার সম্ভাবনা কত?** *[CAAB Assistant Programmer 03-12-26]*  
+2. **তিনটি মুদ্রা একত্রে নিক্ষেপ করা হলো। কমপক্ষে একটি হেড হওয়ার সম্ভাবনা কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ৩/৮  
    খ) ১/২  
    গ) ২/৩  
@@ -11814,7 +11199,7 @@
 
    </details>
 
-2. **Which chart is most suitable for showing the percentage distribution of data?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
+3. **Which chart is most suitable for showing the percentage distribution of data?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
    (a) Line Chart  
    (b) Bar Chart  
    (c) Pie Chart  
@@ -11849,7 +11234,7 @@
 
    </details>
 
-3. **Two fair coins are tossed simultaneously. What is the probability of getting exactly one head?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+4. **Two fair coins are tossed simultaneously. What is the probability of getting exactly one head?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
    (a) 1/4  
    (b) 1/3  
    (c) 1/2  
@@ -11882,7 +11267,7 @@
 
    </details>
 
-4. **What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
+5. **What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
    (a) $\frac{1}{4}$  
    (b) $\frac{5}{16}$  
    (c) $\frac{3}{8}$  
@@ -11915,7 +11300,7 @@
 
    </details>
 
-5. **Random(n) is a function that returns an integer ≥ 0 and < n with uniform probability. When the following procedure is run on integer variables A, B and C, what is the probability that C will be 0?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
+6. **Random(n) is a function that returns an integer ≥ 0 and < n with uniform probability. When the following procedure is run on integer variables A, B and C, what is the probability that C will be 0?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
    ```
    A = Random(10)
    B = Random(10)
@@ -11955,7 +11340,7 @@
 
    </details>
 
-6. **In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
+7. **In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -11985,7 +11370,7 @@
 
    </details>
 
-7. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+8. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1/13  
    (খ) 13/3  
    (গ) 23/3  
@@ -12020,7 +11405,7 @@
 
    </details>
 
-8. **If P(A) = 0.6, P(B) = 0.4, P(B/A) = 0.2 then find P(A \cup B) = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+9. **If P(A) = 0.6, P(B) = 0.4, P(B/A) = 0.2 then find P(A \cup B) = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 0.76  
    (খ) 0.88  
    (গ) 0.56  
@@ -12055,7 +11440,7 @@
 
    </details>
 
-9. **What is the probability of getting a sum of six if two dices are thrown at one?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+10. **What is the probability of getting a sum of six if two dices are thrown at one?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 5/36  
    b. 7/36  
    c. 2/26  
@@ -12090,7 +11475,7 @@
 
    </details>
 
-10. **A fair six-sided die is rolled. Find the probability of getting an odd number or a number less than 4.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+11. **A fair six-sided die is rolled. Find the probability of getting an odd number or a number less than 4.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2/3  
    b. 2/4  
    c. 5/6  
@@ -12126,6 +11511,368 @@
    - "or" → union → add, then subtract the overlap. "and" → intersection → the overlap only.
    - Here P(odd and less than 4) = 2/6 = 1/3.
    - If two events cannot happen together (mutually exclusive), just add.
+
+   </details>
+
+## Time & Work (9)
+
+1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ৪ ঘণ্টায়  
+   খ) ৫ ঘণ্টায়  
+   গ) ৬ ঘণ্টায়  
+   ঘ) ৭ ঘণ্টায়
+
+   answer: গ — ৬ ঘণ্টায়  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 6 hours.** Add the work done by each pipe in one hour: 1/10 + 1/15 = 1/6 of the cistern, so the full cistern takes 6 hours.
+
+   The idea: if a pipe fills a tank in n hours, it fills $\dfrac{1}{n}$ of the tank every hour. This is called its *rate of work*. When pipes run together, their rates add up.
+
+   **Step 1:** First pipe fills $\dfrac{1}{10}$ per hour; second pipe fills $\dfrac{1}{15}$ per hour.
+
+   **Step 2:** Together: $\dfrac{1}{10} + \dfrac{1}{15} = \dfrac{3}{30} + \dfrac{2}{30} = \dfrac{5}{30} = \dfrac{1}{6}$ per hour.
+
+   **Step 3:** Time = $1 \div \dfrac{1}{6} = 6$ hours.
+
+   Shortcut: $\dfrac{a \times b}{a + b} = \dfrac{10 \times 15}{10 + 15} = \dfrac{150}{25} = 6$ hours.
+
+   Why the other options are wrong:
+
+   - **(ক) 4 hours, (খ) 5 hours, (ঘ) 7 hours** — none of them gives a combined rate of 1/6; a quick check is that the answer must be less than the faster pipe's 10 hours, and only the formula gives exactly 6.
+
+   **Remember for the exam**
+
+   - Two filling pipes: $T = \dfrac{ab}{a+b}$
+   - One fills in a, one empties in b (b > a): $T = \dfrac{ab}{b-a}$
+   - Three filling pipes: $T = \dfrac{abc}{ab + bc + ca}$
+   - Together time is always less than the faster pipe's time alone.
+
+   </details>
+
+2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 18 days  
+   B) 28 days  
+   C) 42 days  
+   D) 21 days
+
+   answer: D — 21 days  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 21 days.** A does 2 units of work per day and B does 1, so A does 2/3 of the joint work; A alone needs 14 × 3/2 = 21 days.
+
+   *Efficiency* means how much work a person does in one day. "A is twice as efficient as B" means A does 2 units a day while B does 1 unit a day.
+
+   **Step 1:** Together they do 2 + 1 = 3 units per day.
+
+   **Step 2:** They finish in 14 days, so total work = 3 × 14 = 42 units.
+
+   **Step 3:** A alone, at 2 units per day, needs $42 \div 2 = 21$ days. (B alone would need $42 \div 1 = 42$ days.)
+
+   Check with rates: $\dfrac{1}{21} + \dfrac{1}{42} = \dfrac{2}{42} + \dfrac{1}{42} = \dfrac{3}{42} = \dfrac{1}{14}$ ✓
+
+   Why the other options are wrong:
+
+   - **A) 18 days** — gives no whole-number match with a rate of 1/14.
+   - **B) 28 days** — this is 14 × 2, which wrongly assumes A does all the work at the speed of both.
+   - **C) 42 days** — this is B's time alone, not A's.
+
+   **Remember for the exam**
+
+   - Time is inversely proportional to efficiency: twice the efficiency → half the time.
+   - If A is k times as efficient as B and together they take T days: A alone = $T \cdot \dfrac{k+1}{k}$, B alone = $T(k+1)$.
+   - "Total work = LCM" method: pick total work as a convenient number (here 42) and work in units per day.
+
+   </details>
+
+3. **A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 10 days  
+   (b) 8 days  
+   (c) 12 days  
+   (d) 15 days
+
+   answer: a — 10 days  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10 days.** 3 men = 5 boys in work, so 6 men + 10 boys = 2 × (3 men) + 2 × (5 boys) = the work force of 4 "teams", each able to finish in 40 days → 40 ÷ 4 = 10 days.
+
+   **Step 1 (rates):** 3 men finish in 40 days, so 1 man does $\dfrac{1}{3 \times 40} = \dfrac{1}{120}$ of the job per day. 5 boys finish in 40 days, so 1 boy does $\dfrac{1}{5 \times 40} = \dfrac{1}{200}$ per day.
+
+   **Step 2 (together):** $6 \times \dfrac{1}{120} + 10 \times \dfrac{1}{200} = \dfrac{1}{20} + \dfrac{1}{20} = \dfrac{1}{10}$ per day.
+
+   **Step 3:** Time = $1 \div \dfrac{1}{10} = 10$ days.
+
+   Equivalence method: 3 men = 5 boys, so 6 men = 10 boys. Then 6 men + 10 boys = 20 boys. 5 boys take 40 days, so 20 boys take $\dfrac{5 \times 40}{20} = 10$ days.
+
+   Why the other options are wrong:
+
+   - **(b) 8 days, (c) 12 days, (d) 15 days** — none of them makes the daily work equal 1/10; 20 days would be the time for 6 men alone or 10 boys alone, and the two groups together halve it.
+
+   **Remember for the exam**
+
+   - Work formula: $M_1 D_1 = M_2 D_2$ (same job). With hours: $M_1 D_1 H_1 = M_2 D_2 H_2$.
+   - Convert everyone into one unit (all men or all boys) first, then use the formula.
+   - Daily work of one person = $\dfrac{1}{\text{persons} \times \text{days}}$.
+
+   </details>
+
+4. **A pipe can fill a water tank in 20 minutes, and a second pipe can fill the tank in 30 minutes. If both pipes are opened together, how long will it take to fill the tank?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
+   (a) 10 minutes  
+   (b) 12 minutes  
+   (c) 15 minutes  
+   (d) 25 minutes
+
+   answer: b — 12 minutes  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 12 minutes.** Together the pipes fill 1/20 + 1/30 = 1/12 of the tank each minute, so the full tank takes 12 minutes.
+
+   A pipe that fills a tank in n minutes fills $\dfrac{1}{n}$ of it every minute. When pipes work together, these parts add.
+
+   **Step 1:** Pipe A: $\dfrac{1}{20}$ per minute. Pipe B: $\dfrac{1}{30}$ per minute.
+
+   **Step 2:** Together: $\dfrac{1}{20} + \dfrac{1}{30} = \dfrac{3}{60} + \dfrac{2}{60} = \dfrac{5}{60} = \dfrac{1}{12}$ per minute.
+
+   **Step 3:** Time = 12 minutes.
+
+   Shortcut: $\dfrac{20 \times 30}{20 + 30} = \dfrac{600}{50} = 12$ minutes.
+
+   Why the other options are wrong:
+
+   - **(a) 10 minutes** — would need a combined rate of 1/10, more than the two pipes give.
+   - **(c) 15 minutes** — 1/15 per minute is less than the true combined rate.
+   - **(d) 25 minutes** — the simple average of 20 and 30; it is even slower than pipe A alone, which is impossible when both run.
+
+   **Remember for the exam**
+
+   - Two inlets: $\dfrac{ab}{a+b}$; inlet a and outlet b: $\dfrac{ab}{b-a}$
+   - LCM method: take tank = LCM(20, 30) = 60 litres; A gives 3 L/min, B gives 2 L/min, total 5 L/min → 60 ÷ 5 = 12 minutes.
+   - The answer must be smaller than the faster pipe's time (20 min).
+
+   </details>
+
+5. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*  
+   ক. ৪ দিন  
+   খ. ৫ দিন  
+   গ. ৬ দিন  
+   ঘ. ৭ দিন
+
+   answer: ক — ৪ দিন  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) 4 days.** Solving the two conditions gives 1 man's daily work = 1/100 and 1 boy's = 1/200; then 15 men + 20 boys do 15/100 + 20/200 = 1/4 of the work per day, so they need 4 days.
+
+   Let m = one man's work per day and b = one boy's work per day (as a fraction of the whole job).
+
+   **Step 1 (write the equations):**
+
+   - 6 men + 8 boys in 10 days: $10(6m + 8b) = 1$ → $60m + 80b = 1$
+   - 26 men + 48 boys in 2 days: $2(26m + 48b) = 1$ → $52m + 96b = 1$
+
+   **Step 2 (solve):** Set them equal: $60m + 80b = 52m + 96b$ → $8m = 16b$ → $m = 2b$. So one man works like two boys.
+
+   Put $m = 2b$ in the first equation: $120b + 80b = 1$ → $b = \dfrac{1}{200}$, and $m = \dfrac{1}{100}$.
+
+   **Step 3 (new group):** $15m + 20b = \dfrac{15}{100} + \dfrac{20}{200} = 0.15 + 0.10 = 0.25 = \dfrac{1}{4}$ per day.
+
+   **Step 4:** Time = $1 \div \dfrac{1}{4} = 4$ days.
+
+   Quick check in "boy units": 15 men + 20 boys = 30 + 20 = 50 boys. One boy needs 200 days, so 50 boys need 200 ÷ 50 = 4 days. ✓
+
+   Why the other options are wrong:
+
+   - **(খ) 5, (গ) 6, (ঘ) 7 days** — they do not satisfy the rates found from the two given conditions.
+
+   **Remember for the exam**
+
+   - Two groups doing the same job → set "persons × days" totals equal to find the man : boy ratio.
+   - Convert everyone to one unit, then use $M_1 D_1 = M_2 D_2$.
+   - 1 man = 2 boys here, so total work = 200 boy-days.
+
+   </details>
+
+**পাইপ A একটি ট্যাঙ্ক ২০ মিনিটে ভর্তি করতে পারে, পাইপ B ৩০ মিনিটে ভর্তি করতে পারে এবং পাইপ C সেই ট্যাঙ্কটি ৪০ মিনিটে খালি করতে পারে। যদি এই তিনটি পাইপ একসাথে চালু করা হয়, তাহলে ট্যাঙ্কটি ভর্তি হতে কত সময় লাগবে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+   ক. ১৭.১৪ মিনিট
+   খ. ২০ মিনিট
+   গ. ৮ মিনিট
+   ঘ. কোনোটিই নয়
+
+   answer: ক — ১৭.১৪ মিনিট
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ১ মিনিটে ট্যাঙ্কটি ভর্তি হয় ১/২০ + ১/৩০ - ১/৪০ = ৭/১২০ অংশ। সম্পূর্ণ ভর্তি হতে সময় লাগবে ১২০/৭ = ১৭.১৪ মিনিট।
+
+   </details>
+
+6. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 496]]*  
+   (a) Tk. 18,000  
+   (b) Tk. 16,000  
+   (c) Tk. 15,000  
+   (d) None of these
+
+   answer: a — Tk. 18,000  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Tk. 18,000.** Banks use simple interest with a 360-day year, so 360 = P × 6/100 × 120/360, which gives P = 18,000.
+
+   *Simple interest* is $I = P \times r \times t$, where P is the principal (amount borrowed), r the yearly rate and t the time in years. A *banker* usually counts a year as 360 days for short loans; this is called *ordinary interest* or the banker's rule.
+
+   **Step 1:** Time in years = $\dfrac{120}{360} = \dfrac{1}{3}$ year.
+
+   **Step 2:** $360 = P \times \dfrac{6}{100} \times \dfrac{1}{3} = 0.02P$
+
+   **Step 3:** $P = \dfrac{360}{0.02} = 18{,}000$ taka.
+
+   Note: with a 365-day year the principal would be $\dfrac{360 \times 365}{0.06 \times 120} = 18{,}250$ taka, which is not a printed option. The word "banker" and the options show the 360-day convention is intended.
+
+   Why the other options are wrong:
+
+   - **(b) Tk. 16,000** — gives interest $16000 \times 0.02 = 320$, not 360.
+   - **(c) Tk. 15,000** — gives interest 300.
+   - **(d) None of these** — 18,000 is listed and fits exactly.
+
+   **Remember for the exam**
+
+   | Formula | Use |
+   |---|---|
+   | $I = \dfrac{P \times r \times t}{100}$ | simple interest (r in %, t in years) |
+   | $P = \dfrac{100 \times I}{r \times t}$ | find the principal |
+   | Amount $A = P + I$ | total paid back |
+   | Ordinary (banker's) interest | days ÷ 360 |
+   | Exact interest | days ÷ 365 |
+
+   </details>
+
+7. **Math: 15 marks** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
+   i. যদি x^a = y^b = z^c এবং xyz = 1 হয় তবে ab + bc + ca এর মান নির্ণয় করুন।  
+   ii. একটি বৃত্তের ব্যাসার্ধ ২ সেমি ঐ বৃত্তের অন্তস্থ বর্গের ক্ষেত্রফল কত?  
+   iii. কোন একটি গ্রামের জনসংখ্যার ৯০% পুরুষ ৫০% যদি ৩০% পুরুষ বিবাহিত তাহলে ঐ গ্রামের মোট জনসংখ্যার কত ভাগ মহিলা অবিবাহিত।
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   This written item has three parts. Answers: **(i) ab + bc + ca = 0, (ii) 8 sq cm, (iii) the printed question is garbled; with the usual version (50% men, 30% of men married) the answer is 35% of the population.**
+
+   **Part (i): If $x^a = y^b = z^c$ and $xyz = 1$, find $ab + bc + ca$.**
+
+   **Step 1:** Let $x^a = y^b = z^c = k$. Then $x = k^{1/a}$, $y = k^{1/b}$, $z = k^{1/c}$.
+
+   **Step 2:** $xyz = k^{1/a} \cdot k^{1/b} \cdot k^{1/c} = k^{\frac{1}{a} + \frac{1}{b} + \frac{1}{c}} = 1 = k^0$
+
+   **Step 3:** So $\dfrac{1}{a} + \dfrac{1}{b} + \dfrac{1}{c} = 0$ → $\dfrac{bc + ca + ab}{abc} = 0$ → $ab + bc + ca = 0$.
+
+   Check with a = 1, b = 1, c = −1/2: 1/a + 1/b + 1/c = 1 + 1 − 2 = 0 and ab + bc + ca = 1 − 0.5 − 0.5 = 0. ✓
+
+   **Part (ii): Radius of a circle is 2 cm. Find the area of the square drawn inside it (inscribed square).**
+
+   **Step 1:** The corners of an inscribed square touch the circle, so the square's *diagonal* equals the circle's diameter = 2 × 2 = 4 cm.
+
+   **Step 2:** Area of a square from its diagonal d: $\dfrac{d^2}{2} = \dfrac{4^2}{2} = 8$ sq cm. (Side = $\dfrac{4}{\sqrt{2}} = 2\sqrt{2}$ cm, and $(2\sqrt{2})^2 = 8$.)
+
+   **Part (iii): What part of the village population is unmarried women?**
+
+   The printed text ("90% men 50% … 30% men married") is broken, so no single answer is certain. The common form of this problem is: 50% of the people are men and 30% of the men are married. Assuming each married man has one wife in the same village:
+
+   - Married men = 30% of 50% = 15% of the population
+   - Married women = 15% of the population
+   - Women = 50%, so unmarried women = 50% − 15% = **35%** of the population.
+
+   **Remember for the exam**
+
+   - $x^a = y^b = z^c$ and $xyz = 1$ → $\frac{1}{a} + \frac{1}{b} + \frac{1}{c} = 0$ → $ab + bc + ca = 0$
+   - Square inscribed in a circle of radius r: diagonal = 2r, area = $2r^2$
+   - Circle inscribed in a square of side s: radius = s/2
+   - Square area from diagonal: $d^2/2$
+
+   </details>
+
+8. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women? [ ৭ জন পুরুষ এবং ৩ জন মহিলার মধ্য থেকে ৫ জন পুরুষ ও ২ জন মহিলার একটি দল কতভাবে গঠন করা যাবে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+   (a) 45  
+   (b) 90  
+   (c) 63  
+   (d) 126
+
+   answer: c — 63  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 63.** Choose 5 men from 7 and 2 women from 3, then multiply: C(7,5) × C(3,2) = 21 × 3 = 63.
+
+   A *combination* counts selections where order does not matter. The number of ways to choose r things from n is:
+
+   $C(n, r) = \dfrac{n!}{r!\,(n-r)!}$
+
+   **Step 1 (men):** $C(7, 5) = C(7, 2) = \dfrac{7 \times 6}{2 \times 1} = 21$
+
+   **Step 2 (women):** $C(3, 2) = C(3, 1) = 3$
+
+   **Step 3:** The two choices are independent, so multiply (multiplication principle): $21 \times 3 = 63$.
+
+   Why the other options are wrong:
+
+   - **(a) 45** — wrong value of C(7,5) or C(3,2).
+   - **(b) 90** — does not match any correct product here.
+   - **(d) 126** — this is $C(9, 4)$ or $2 \times 63$; it double-counts.
+
+   **Remember for the exam**
+
+   - "And" between two choices → multiply; "or" → add.
+   - $C(n, r) = C(n, n-r)$ — use the smaller r to save time ($C(7,5) = C(7,2)$).
+   - Order matters (arrangement) → permutation $P(n, r) = \dfrac{n!}{(n-r)!}$; order does not matter (group/committee) → combination.
+   - "At least one woman" type questions: add the cases, or use total − none.
+
+   </details>
+
+9. **A takes three times as long as B to do a piece of work. A and B together can finish the work in 15 days. A alone can do it in-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+   (a) 15 days  
+   (b) 25 days  
+   (c) 45 days  
+   (d) 60 days
+
+   answer: d — 60 days  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 60 days.** If B takes t days, A takes 3t; their rates add to 1/15, which gives t = 20 and A = 60 days.
+
+   **Step 1:** Let B finish the work alone in t days. Then A takes 3t days (A is slower).
+
+   **Step 2:** One day's work together: $\dfrac{1}{3t} + \dfrac{1}{t} = \dfrac{1 + 3}{3t} = \dfrac{4}{3t}$
+
+   **Step 3:** This equals $\dfrac{1}{15}$: $\dfrac{4}{3t} = \dfrac{1}{15}$ → $3t = 60$ → $t = 20$.
+
+   So **A alone takes 60 days** and B alone takes 20 days.
+
+   Check: $\dfrac{1}{60} + \dfrac{1}{20} = \dfrac{1}{60} + \dfrac{3}{60} = \dfrac{4}{60} = \dfrac{1}{15}$ ✓
+
+   Efficiency method: A's efficiency : B's efficiency = 1 : 3 (inverse of time). Together 4 units/day × 15 days = 60 units of work. A alone does 1 unit/day → 60 days.
+
+   Why the other options are wrong:
+
+   - **(a) 15 days** — this is the time for both together.
+   - **(b) 25 days** — fits neither A nor B.
+   - **(c) 45 days** — this is 15 × 3; it forgets that B also helps.
+
+   **Remember for the exam**
+
+   - If A takes k times as long as B and together they take T days: A = $T(k+1)$, B = $T \cdot \dfrac{k+1}{k}$. Here A = 15 × 4 = 60, B = 15 × 4/3 = 20.
+   - Time ratio 3 : 1 means efficiency ratio 1 : 3.
 
    </details>
 
