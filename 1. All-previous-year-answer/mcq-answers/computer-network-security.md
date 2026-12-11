@@ -2636,7 +2636,7 @@
 
    A **terminal** is a device used to enter data into a central computer and get results back. In banking, an **ATM (Automated Teller Machine)** is a self-service terminal. A customer inserts a card and types a **PIN** (Personal Identification Number). The ATM sends the request over a network link to the bank's central system, which checks the balance and tells the ATM to pay out cash. So the bank can issue cash at a shopping mall or a petrol pump without a human teller.
 
-   The question is loosely worded. An ATM is also described as an electronic *telecommunications* device, because it depends on a data link to the bank. Most answer keys for this question still mark "terminals", since the machine itself is the terminal.
+   The question is loosely worded. An ATM is also described as an electronic *telecommunications* device, because it depends on a data link to the bank. The exam key still marks "terminals", since the machine itself is the terminal, but (D) can also be argued.
 
    **Why the other options are less suitable**
 
