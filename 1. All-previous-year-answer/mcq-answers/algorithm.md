@@ -28,7 +28,11 @@
    (d) O(nlogn), O(2n)
 
    answer: b — O(n log n), O(n²)  
-   explanation: **Correct answer: (b) O(n log n), O(n²).** A random pivot makes a bad split unlikely, so the *expected* time is O(n log n), but a very unlucky run of pivots can still give O(n²).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) O(n log n), O(n²).** A random pivot makes a bad split unlikely, so the *expected* time is O(n log n), but a very unlucky run of pivots can still give O(n²).
 
    **Randomized quicksort** is normal quicksort with one change: the *pivot* (the element used to split the array) is picked at random. Quicksort's speed depends on how evenly the pivot splits the array. An even split gives about log n levels of recursion, each costing O(n) work, so O(n log n). If the pivot is always the smallest or largest element, one side is empty and the other has n − 1 elements. That gives n levels and O(n²) work. Random choice makes this very unlikely for **any** input, but it does not make it impossible. So the worst-case bound stays O(n²).
 
@@ -49,6 +53,8 @@
    - Quicksort is in-place, not stable, and uses O(log n) stack space on average.
    - Recurrence for the worst case: T(n) = T(n−1) + O(n).
 
+   </details>
+
 2. **Which of the following correctly describes the Bubble Sort algorithm?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves  
@@ -56,7 +62,11 @@
    (d) It inserts each element into its correct position in the sorted part of the array.
 
    answer: c — It repeatedly compares adjacent elements and swaps them if out of order.  
-   explanation: **Correct answer: (c) It repeatedly compares adjacent elements and swaps them if out of order.** That is exactly how Bubble Sort works.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) It repeatedly compares adjacent elements and swaps them if out of order.** That is exactly how Bubble Sort works.
 
    Bubble Sort walks through the array from left to right. At each step it looks at two **adjacent** (side-by-side) elements. If the left one is bigger, it swaps them. After the first full pass, the largest element has "bubbled up" to the last position. After the second pass, the second-largest is in place, and so on. An optimized version stops early when a whole pass makes no swap, because then the array is already sorted.
 
@@ -77,6 +87,8 @@
 
    - All three simple sorts (Bubble, Selection, Insertion) are in-place with O(1) extra space.
 
+   </details>
+
 3. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 882]*  
    (a) N(N-1)/2  
    (b) N²/2  
@@ -84,7 +96,11 @@
    (d) N
 
    answer: a — N(N-1)/2  
-   explanation: **Correct answer: (a) N(N−1)/2.** A reverse-sorted array is Bubble Sort's worst case: every pair of elements is in the wrong order, and each swap fixes exactly one such pair.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) N(N−1)/2.** A reverse-sorted array is Bubble Sort's worst case: every pair of elements is in the wrong order, and each swap fixes exactly one such pair.
 
    An **inversion** is a pair of positions (i, j) with i < j but A[i] > A[j], that is, a bigger value sitting before a smaller one. Bubble Sort only swaps *adjacent* elements, and one adjacent swap removes exactly one inversion. So the number of swaps Bubble Sort makes equals the number of inversions in the input.
 
@@ -107,6 +123,8 @@
    - Insertion Sort shifts = number of inversions, too.
    - Selection Sort makes at most N − 1 swaps, the fewest of the simple sorts.
 
+   </details>
+
 4. **In the worst case, the number of comparisons in the Insertion sort algorithm is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) n(n + 1)  
    (b) n loge n  
@@ -114,7 +132,11 @@
    (d) n(n - 1) / 4
 
    answer: c — n(n - 1) / 2  
-   explanation: **Correct answer: (c) n(n − 1)/2.** In the worst case (a reverse-sorted array) each new element is compared with every element already in the sorted part.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) n(n − 1)/2.** In the worst case (a reverse-sorted array) each new element is compared with every element already in the sorted part.
 
    **Insertion Sort** keeps a sorted part on the left. In each pass it takes the next element (the *key*) and moves it left, past every larger element, until it reaches its right place.
 
@@ -146,6 +168,8 @@
 
    - Insertion Sort is stable, in-place, *adaptive* (faster on nearly sorted data) and *online* (can sort items as they arrive).
 
+   </details>
+
 5. **Which sorting algorithm below is not comparison based?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) Merge sort  
    (b) Heap sort  
@@ -153,7 +177,11 @@
    (d) Quick sort
 
    answer: c — Counting sort  
-   explanation: **Correct answer: (c) Counting sort.** Counting sort never compares two elements; it counts how many times each value occurs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Counting sort.** Counting sort never compares two elements; it counts how many times each value occurs.
 
    A **comparison-based sort** decides the order only by asking "is a < b?". Counting sort works differently. It creates a count array with one slot for every possible value from 0 to k. It walks through the input once and adds 1 to the slot of each value. Then it uses running totals (prefix sums) of the counts to place every element directly in its final position. Its time is O(n + k), where k is the range of values. This beats the O(n log n) limit, but only when k is not too large and the keys are integers (or can be mapped to integers).
 
@@ -174,6 +202,8 @@
    - Any comparison sort needs **Ω(n log n)** comparisons in the worst case.
    - Counting sort is stable and needs O(n + k) extra space.
 
+   </details>
+
 6. **Which sorting algorithm guarantees O(n log n) time complexity in the worst case?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Quick Sort  
    (b) Bubble Sort  
@@ -181,7 +211,11 @@
    (d) Insertion Sort
 
    answer: c — Merge Sort  
-   explanation: **Correct answer: (c) Merge Sort.** Merge Sort always splits the array exactly in half, so it takes O(n log n) time in the best, average and worst case.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Merge Sort.** Merge Sort always splits the array exactly in half, so it takes O(n log n) time in the best, average and worst case.
 
    Merge Sort uses **divide and conquer**: break the problem into smaller parts, solve them, and combine the answers. It splits the array into two halves, sorts each half recursively, and then merges the two sorted halves in O(n) time. Because the split is always in the middle, there are only about log₂ n levels, and each level does O(n) merging work. The split never depends on the values, so no input can make it slower. Its recurrence is T(n) = 2T(n/2) + O(n) = O(n log n).
 
@@ -203,6 +237,8 @@
 
    - Both **Merge Sort and Heap Sort** guarantee O(n log n); Merge Sort is stable, Heap Sort is in-place.
 
+   </details>
+
 7. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 901]*  
    (a) Insertion sort  
    (b) Quick sort  
@@ -210,7 +246,11 @@
    (d) Merge sort
 
    answer: d — Merge sort  
-   explanation: **Correct answer: (d) Merge sort.** Merge sort only needs to walk a list from start to end, which is exactly what a linked list does well, and it still runs in O(n log n).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Merge sort.** Merge sort only needs to walk a list from start to end, which is exactly what a linked list does well, and it still runs in O(n log n).
 
    A **linked list** stores items in nodes joined by pointers. You cannot jump straight to the i-th node; reaching it means walking from the head, which costs O(n). This is called the lack of **random access**.
 
@@ -235,6 +275,8 @@
    - Merge sort is also the choice for **external sorting** (data bigger than RAM).
    - Finding the middle node: slow pointer moves 1 step, fast pointer moves 2 steps.
 
+   </details>
+
 8. **What is the complexity of Merge sort?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) O(n² log n)  
    (b) O(n log n)  
@@ -242,7 +284,11 @@
    (d) O(n)
 
    answer: b — O(n log n)  
-   explanation: **Correct answer: (b) O(n log n).** Merge sort takes O(n log n) time in the best, average and worst case.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) O(n log n).** Merge sort takes O(n log n) time in the best, average and worst case.
 
    Merge sort is a **divide and conquer** algorithm. It cuts the array into two halves, sorts each half, and merges the two sorted halves. Think of it as a tree of calls:
 
@@ -265,6 +311,8 @@
    - Binary search recurrence: T(n) = T(n/2) + O(1) → O(log n).
    - Quick sort worst case recurrence: T(n) = T(n−1) + O(n) → O(n²).
 
+   </details>
+
 9. **Which of the following sort algorithms has execution time that is least dependent on initial ordering of the input?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Merge Sort  
    (b) Insertion Sort  
@@ -272,7 +320,11 @@
    (d) Quick Sort
 
    answer: c — Selection Sort  
-   explanation: **Correct answer (as printed): (c) Selection Sort.** Selection Sort does the same number of comparisons, n(n−1)/2, whatever the starting order of the input. So its running time hardly changes between sorted, reversed and random data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as printed): (c) Selection Sort.** Selection Sort does the same number of comparisons, n(n−1)/2, whatever the starting order of the input. So its running time hardly changes between sorted, reversed and random data.
 
    How much an algorithm's time changes with the starting order is called its *sensitivity to input order*. In every pass, Selection Sort scans the **whole** unsorted part to find the smallest element and swaps it to the front. The scan can never stop early, even when the array is already sorted, because the algorithm has no way to "notice" that. Sedgewick's *Algorithms* (Princeton) gives its cost as about n²/2 compares and n exchanges for an array of length n. Only the number of useful swaps can change, and it is never more than n − 1.
 
@@ -298,6 +350,8 @@
    - "Adaptive" sort = faster on nearly sorted input (Insertion, Bubble).
    - Selection Sort makes the fewest swaps (at most n − 1), so it suits cases where writing to memory is costly.
 
+   </details>
+
 10. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) merge sort  
    b) Bubble sort  
@@ -305,7 +359,11 @@
    d) Counting sort
 
    answer: a — merge sort  
-   explanation: **Correct answer: (a) merge sort.** Merge sort is the classic divide and conquer sort: it splits the array in half, sorts each half recursively, and merges the results.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) merge sort.** Merge sort is the classic divide and conquer sort: it splits the array in half, sorts each half recursively, and merges the results.
 
    **Divide and conquer** solves a problem in three steps:
 
@@ -334,6 +392,8 @@
 
    - Merge sort: easy divide, hard combine. Quick sort: hard divide (partition), no combine step.
 
+   </details>
+
 11. **If we have a very small amount of additional memory, but a large number of items to sort, which of the following sorting algorithm should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) Merge sort  
    (খ) Heap sort  
@@ -341,7 +401,11 @@
    (ঘ) Bogo sort
 
    answer: খ — Heap sort  
-   explanation: **Correct answer: (খ) Heap sort.** Heap sort sorts inside the original array using only O(1) extra memory, and it still runs in O(n log n) for a large number of items.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Heap sort.** Heap sort sorts inside the original array using only O(1) extra memory, and it still runs in O(n log n) for a large number of items.
 
    An algorithm that needs only a constant amount of extra memory is called **in-place**. Heap sort is in-place. It first turns the array itself into a **max-heap** (a complete binary tree stored in the array, where every parent is at least as large as its children). The largest item is then at index 0. It swaps that item with the last item, shrinks the heap by one, and repairs the heap with a *heapify* step (O(log n)). Repeating this n times sorts the array. Total time is O(n log n) in every case, and no second array is ever created.
 
@@ -365,6 +429,8 @@
 
    - Heap sort: in-place, not stable, building the heap takes O(n).
 
+   </details>
+
 12. **Which is correct characteristic of Selection Sort?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Time complexity O(n)  
    b) Not Comparison-based sorting algorithm  
@@ -372,7 +438,11 @@
    d) It is not in place sort
 
    answer: c — Time complexity O(n²)  
-   explanation: **Correct answer: c) Time complexity O(n²).** Selection Sort always scans the whole unsorted part to find the minimum, so it does n(n−1)/2 comparisons for every input.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Time complexity O(n²).** Selection Sort always scans the whole unsorted part to find the minimum, so it does n(n−1)/2 comparisons for every input.
 
    **Selection Sort** divides the array into a sorted part (left) and an unsorted part (right). In each pass it finds the smallest element in the unsorted part and swaps it into the first unsorted position. Finding the minimum needs n − 1 comparisons in the first pass, n − 2 in the second, and so on:
 
@@ -393,6 +463,8 @@
    - Number of passes = n − 1.
    - Not stable because a long-distance swap can jump an element over an equal one, e.g. [4a, 4b, 1] → [1, 4b, 4a].
 
+   </details>
+
 13. **Which is correct for Merge sort–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Time complexity, O(n²)  
    b) Time complexity, O (n log n)  
@@ -400,7 +472,11 @@
    d) Not stable sort
 
    answer: b — Time complexity, O (n log n)  
-   explanation: **Correct answer: b) Time complexity, O(n log n).** Merge sort always splits the array in half and merges in linear time, giving O(n log n) in every case.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Time complexity, O(n log n).** Merge sort always splits the array in half and merges in linear time, giving O(n log n) in every case.
 
    Merge sort is a divide and conquer sort. It cuts the array into two equal halves, sorts each half recursively, and then **merges** them: it compares the front items of the two sorted halves and copies the smaller one into a new array, again and again. Merging n items costs O(n), and halving gives about log₂ n levels, so the total is O(n log n).
 
@@ -425,6 +501,8 @@
 
    - Stable sorts: Bubble, Insertion, Merge, Counting, Radix. Unstable: Selection, Quick, Heap.
 
+   </details>
+
 14. **An inversion in an array A[] is a pair (A[i], A[j]) such that A[i]>A[j] and i<j. An array will have maximum number of inversions if it is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    a. Sorted in increasing order  
    b. Sorted in decreasing order  
@@ -432,7 +510,11 @@
    d. Both A and B
 
    answer: b — Sorted in decreasing order  
-   explanation: **Correct answer: b. Sorted in decreasing order.** In a decreasing array every earlier element is bigger than every later one, so every pair is an inversion.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Sorted in decreasing order.** In a decreasing array every earlier element is bigger than every later one, so every pair is an inversion.
 
    An **inversion** is a pair (A[i], A[j]) with i < j but A[i] > A[j]. It measures how far an array is from being sorted in increasing order.
 
@@ -456,6 +538,8 @@
    - Inversions can be counted in O(n log n) with a modified merge sort.
    - Example: [2, 4, 1, 3, 5] has 3 inversions: (2,1), (4,1), (4,3).
 
+   </details>
+
 15. **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    a. Insertion sort  
    b. Selection sort  
@@ -463,7 +547,11 @@
    d. Heap sort
 
    answer: c — Merge sort  
-   explanation: **Correct answer: c. Merge sort.** Standard merge sort copies elements into a temporary array of size n while merging, so it needs O(n) extra memory and is not in-place.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Merge sort.** Standard merge sort copies elements into a temporary array of size n while merging, so it needs O(n) extra memory and is not in-place.
 
    An **in-place algorithm** transforms its input using only a small, constant amount of extra memory, O(1) (some definitions also allow O(log n) for a recursion stack). It works by swapping or shifting elements inside the same array.
 
@@ -492,6 +580,8 @@
 
    - Only Merge sort is both stable and guaranteed O(n log n) among the common sorts; only Heap sort is both in-place and guaranteed O(n log n).
 
+   </details>
+
 16. **কোন Algorithm টি দ্রুত sorting করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 124], [BPSC Assistant Programmer 2020 nipu bhai mcq 155]*  
     A) Bubble sort  
     B) Selection sort  
@@ -499,7 +589,11 @@
     D) Insertion sort
 
    answer: C — Quick sort  
-   explanation: **Correct answer: C) Quick sort.** Quick sort runs in O(n log n) on average, while the other three options are O(n²) sorts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Quick sort.** Quick sort runs in O(n log n) on average, while the other three options are O(n²) sorts.
 
    **Quick sort** picks a *pivot* element and **partitions** the array: smaller items go to the left of the pivot and larger items to the right. The pivot is now in its final place. It then sorts the left and right parts the same way, recursively. With reasonable pivots the array is split roughly in half each time, giving about log n levels of O(n) work, so O(n log n). In practice it is often the fastest general sort because it works in-place and touches memory in order, which suits the CPU cache.
 
@@ -522,6 +616,8 @@
 
    - Quick sort's worst case is avoided in practice with a random pivot or median-of-three.
 
+   </details>
+
 17. **Given a sequence, S= {1, 2, 3, 8, 15, 10}; which of the following algorithms will be the fastest to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
     a) Bubble sort  
     b) Merge sort  
@@ -529,7 +625,11 @@
     d) Heap sort
 
    answer: a — Bubble sort  
-   explanation: **Correct answer: a) Bubble sort.** The list is almost sorted (only 15 and 10 are out of order), and Bubble sort with an early-exit check finishes it in just two linear passes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Bubble sort.** The list is almost sorted (only 15 and 10 are out of order), and Bubble sort with an early-exit check finishes it in just two linear passes.
 
    An algorithm that runs faster on nearly sorted input is called **adaptive**. Optimized Bubble sort is adaptive: it stops as soon as a whole pass makes no swap.
 
@@ -556,6 +656,8 @@
 
    - Best case of Bubble sort is O(n) only with the "no swap → stop" flag.
 
+   </details>
+
 18. **Which of the following algorithm implementations is similar to that of an insertion sort?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    (a) Binary heap  
    (b) Quick sort  
@@ -563,7 +665,11 @@
    (d) Radix sort
 
    answer: a — Binary heap  
-   explanation: **Correct answer: (a) Binary heap.** Inserting into a binary heap works like one step of insertion sort: the new item is placed at the end and then moved up step by step, using a temporary variable, until it reaches its correct place.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Binary heap.** Inserting into a binary heap works like one step of insertion sort: the new item is placed at the end and then moved up step by step, using a temporary variable, until it reaches its correct place.
 
    In **insertion sort**, the next element is held in a temporary variable (the *key*). Larger elements in the sorted part are shifted one place to the right, and the key is dropped into the gap that is left.
 
@@ -584,6 +690,8 @@
    - In the array form, the parent of index i is at (i − 1)/2; children are at 2i + 1 and 2i + 2.
    - Heap sort is closer to **selection sort**: it repeatedly takes out the largest item.
 
+   </details>
+
 19. **The complexity of Bubble sort algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
     A) O(n)  
     B) O(log n)  
@@ -591,7 +699,11 @@
     D) O(n log n)
 
    answer: C — O(n²)  
-   explanation: **Correct answer: C) O(n²).** Bubble sort makes up to n − 1 passes, and each pass makes up to n − 1 comparisons, so its average and worst-case time is O(n²).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) O(n²).** Bubble sort makes up to n − 1 passes, and each pass makes up to n − 1 comparisons, so its average and worst-case time is O(n²).
 
    Bubble sort compares each pair of neighbouring elements and swaps them if they are in the wrong order. After pass 1 the largest item sits at the end; after pass 2 the second largest is in place, and so on. The comparisons are:
 
@@ -616,6 +728,8 @@
    | Extra space | O(1), in-place |
    | Stable? | Yes |
 
+   </details>
+
 20. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) Selection Sort  
     B) Quick Sort  
@@ -623,7 +737,11 @@
     D) Insertion Sort
 
    answer: B — Quick Sort  
-   explanation: **Correct answer: B) Quick Sort.** Quick Sort's partition step swaps elements that are far apart, so two equal keys can end up in the opposite order. This is the answer the standard (GeeksforGeeks) version of this question gives.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Quick Sort.** Quick Sort's partition step swaps elements that are far apart, so two equal keys can end up in the opposite order. This is the answer the standard (GeeksforGeeks) version of this question gives.
 
    A **stable** sort keeps items with equal keys in the same relative order they had in the input. Example: sort students by marks; if Rahim (80) came before Karim (80), a stable sort keeps Rahim before Karim. This matters when you sort by one field after another.
 
@@ -645,6 +763,8 @@
 
    - Any unstable sort can be made stable by comparing (key, original index), at the cost of extra space.
 
+   </details>
+
 21. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) Heap sort  
     B) Insertion sort  
@@ -652,7 +772,11 @@
     D) Merge sort
 
    answer: D — Merge sort  
-   explanation: **Correct answer: D) Merge sort.** When data (1 GB) is bigger than main memory (100 MB), we must use **external sorting**, and the standard external sort is external merge sort.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Merge sort.** When data (1 GB) is bigger than main memory (100 MB), we must use **external sorting**, and the standard external sort is external merge sort.
 
    **External sorting** means sorting data that does not fit in RAM and must stay on disk. Disk is slow, especially for jumping around (random access), so the method must read and write data in long sequential runs. External merge sort works in two phases:
 
@@ -674,6 +798,8 @@
    - Linked list → Merge sort; little extra memory → Heap sort.
    - External merge sort time is O(N log N) overall; the real cost is counted in disk I/O passes.
 
+   </details>
+
 22. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
     A) O(n)  
     B) O(n²)  
@@ -681,7 +807,11 @@
     D) O(n!)
 
    answer: B — O(n²)  
-   explanation: **Correct answer: B) O(n²).** A random pivot makes bad splits very unlikely, but it cannot rule them out, so the worst case is still O(n²). The expected time is O(n log n).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) O(n²).** A random pivot makes bad splits very unlikely, but it cannot rule them out, so the worst case is still O(n²). The expected time is O(n log n).
 
    Quicksort's speed depends on the pivot. A good pivot splits the array into two similar halves: about log n levels, O(n log n). The worst pivot is the smallest or largest element: one side is empty, the other has n − 1 items. If that happens at every step, the work is n + (n−1) + … + 1 = n(n+1)/2, which is O(n²).
 
@@ -699,6 +829,8 @@
    - Worst-case recurrence: T(n) = T(n−1) + O(n) = O(n²). Best: T(n) = 2T(n/2) + O(n) = O(n log n).
    - To guarantee O(n log n), use the median-of-medians pivot or switch to Heap sort (Introsort does this).
 
+   </details>
+
 23. **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
     A) O(n²) Comparisons  
     B) O(n) Comparisons  
@@ -706,7 +838,11 @@
     D) O(n) Comparisons
 
    answer: A — O(n²) Comparisons  
-   explanation: **Correct answer: A) O(n²) Comparisons.** Bubble sort compares neighbouring pairs in n − 1 passes, which adds up to n(n − 1)/2 comparisons, that is O(n²).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) O(n²) Comparisons.** Bubble sort compares neighbouring pairs in n − 1 passes, which adds up to n(n − 1)/2 comparisons, that is O(n²).
 
    Count the comparisons of plain Bubble sort on n items:
 
@@ -734,6 +870,8 @@
    - Bubble, Selection and Insertion sort are the "quadratic" O(n²) sorts.
    - Lower bound for any comparison sort: Ω(n log n) comparisons.
 
+   </details>
+
 24. **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
     A) Brute force technique  
     B) Divide and conquer  
@@ -741,7 +879,11 @@
     D) Dynamic programming
 
    answer: B — Divide and conquer  
-   explanation: **Correct answer: B) Divide and conquer.** Quicksort splits the array around a pivot into two smaller parts, sorts each part recursively, and needs no work to combine them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Divide and conquer.** Quicksort splits the array around a pivot into two smaller parts, sorts each part recursively, and needs no work to combine them.
 
    **Divide and conquer** breaks a problem into smaller sub-problems of the same kind, solves them recursively, and combines the results. Quicksort follows it like this:
 
@@ -769,6 +911,8 @@
 
    - Other divide and conquer algorithms: Binary search, Strassen's matrix multiplication, closest pair of points.
 
+   </details>
+
 25. **The complexity of the bubble sort algorithm is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 727]*  
    (a) O(n)  
    (b) O(log n)  
@@ -776,7 +920,11 @@
    (d) O(n log n)
 
    answer: c — O(n²)  
-   explanation: **Correct answer: (c) O(n²).** Bubble sort uses two nested loops over the array, giving about n²/2 comparisons, so its average and worst-case time is O(n²).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) O(n²).** Bubble sort uses two nested loops over the array, giving about n²/2 comparisons, so its average and worst-case time is O(n²).
 
    Bubble sort repeatedly walks through the array and swaps neighbouring items that are in the wrong order. The outer loop runs up to n − 1 passes. The inner loop compares up to n − 1 pairs in each pass. Two nested loops over n items mean the work grows with n × n. The exact count is n(n − 1)/2 comparisons, which is O(n²).
 
@@ -798,6 +946,8 @@
 
    - Bubble sort is stable and in-place; it is mainly taught for learning, not used for large data.
 
+   </details>
+
 26. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
     A) O(n)  
     B) O(log n)  
@@ -805,7 +955,11 @@
     D) O(n log n)
 
    answer: C — O(n²)  
-   explanation: **Correct answer: C) O(n²).** Bubble sort's average and worst-case running time is O(n²) because it compares every neighbouring pair in up to n − 1 passes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) O(n²).** Bubble sort's average and worst-case running time is O(n²) because it compares every neighbouring pair in up to n − 1 passes.
 
    Bubble sort works with two nested loops. The inner loop goes through the array and swaps any two neighbours that are out of order, so the largest remaining item "bubbles" to the end. The outer loop repeats this up to n − 1 times. Total comparisons = (n−1) + (n−2) + … + 1 = n(n−1)/2, which grows like n², so the time is **O(n²)**.
 
@@ -828,6 +982,8 @@
    | Stable / In-place | Yes / Yes |
    | Passes needed (worst) | n − 1 |
 
+   </details>
+
 27. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
     A) Bubble Sort  
     B) Quick sort  
@@ -835,7 +991,11 @@
     D) None
 
    answer: A — Bubble Sort  
-   explanation: **Correct answer: A) Bubble Sort.** Bubble sort takes O(n²) time on average, while Quick sort and Heap sort take O(n log n), so Bubble sort is the slowest here.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Bubble Sort.** Bubble sort takes O(n²) time on average, while Quick sort and Heap sort take O(n log n), so Bubble sort is the slowest here.
 
    The speed of a sort is compared by how its running time grows with the input size n:
 
@@ -862,6 +1022,8 @@
    - Among the O(n²) sorts, Insertion sort is usually fastest in practice and Bubble sort slowest.
    - Bogo sort (random shuffle until sorted) is a joke algorithm, even slower: expected O(n × n!).
 
+   </details>
+
 28. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Insertion  
    (b) Quick  
@@ -869,7 +1031,11 @@
    (d) Selection
 
    answer: b — Quick  
-   explanation: **Correct answer: (b) Quick.** Quick sort divides the array around a pivot and sorts the parts recursively, which is the divide and conquer approach.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Quick.** Quick sort divides the array around a pivot and sorts the parts recursively, which is the divide and conquer approach.
 
    **Divide and conquer** has three steps: divide the problem into smaller sub-problems, conquer (solve) them recursively, and combine the results. Quick sort fits this:
 
@@ -892,6 +1058,8 @@
    - Binary search recurrence: T(n) = T(n/2) + O(1) → O(log n).
    - Insertion sort is sometimes called a "decrease and conquer" (incremental) method.
 
+   </details>
+
 ### Off-topic / Misplaced (Data Compression) (1)
 
 1. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
@@ -901,7 +1069,11 @@
    d) Red Black Tree
 
    answer: c — Huffman Coding  
-   explanation: **Correct answer: c) Huffman Coding.** Huffman coding is a popular **lossless** data compression method: it gives short bit codes to frequent characters and long codes to rare ones.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Huffman Coding.** Huffman coding is a popular **lossless** data compression method: it gives short bit codes to frequent characters and long codes to rare ones.
 
    Normal text uses a fixed number of bits per character (8 bits in ASCII). Huffman coding instead builds a **variable-length** code from the character frequencies. It is a **greedy algorithm**: put every character in a min-heap (priority queue) by frequency, then repeatedly take the two smallest, join them under a new node whose weight is their sum, and put it back. The last node left is the root of the Huffman tree. Reading the path from the root (left = 0, right = 1) gives each character's code.
 
@@ -922,6 +1094,8 @@
    - Used inside ZIP/DEFLATE, JPEG and MP3 (as the final entropy-coding stage).
    - Other lossless methods: Run-Length Encoding (RLE), LZW (GIF), Arithmetic coding. Lossy: JPEG, MP3, MPEG.
 
+   </details>
+
 ## Graph Algorithms (23)
 
 1. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -931,7 +1105,11 @@
    D) Backtracking
 
    answer: B — BFS  
-   explanation: **Correct answer: B) BFS.** Breadth-First Search visits the start vertex, then all its neighbours (level 1), then their neighbours (level 2), and so on, using a FIFO queue.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) BFS.** Breadth-First Search visits the start vertex, then all its neighbours (level 1), then their neighbours (level 2), and so on, using a FIFO queue.
 
    **BFS** starts at a source vertex and puts it in a **queue** (First In, First Out). It repeatedly removes the front vertex, visits it, and adds all of its unvisited neighbours to the back of the queue. A *visited* array stops it from visiting a vertex twice. Because of the queue, every vertex at distance 1 is visited before any vertex at distance 2, so the graph is explored **level by level**.
 
@@ -966,6 +1144,8 @@
 
    - DFS is used for topological sort, cycle detection and strongly connected components; BFS for shortest paths and bipartite checking.
 
+   </details>
+
 2. **Which algorithm is most suitable for finding the shortest path between two vertices in an unweighted graph?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
    (a) Prim's algorithm  
    (b) Depth-First Search (DFS)  
@@ -973,7 +1153,11 @@
    (d) Kruskal's algorithm
 
    answer: c — Breadth-First Search (BFS)  
-   explanation: **Correct answer: (c) Breadth-First Search (BFS).** In an unweighted graph every edge "costs" the same, so the shortest path is simply the path with the fewest edges, and BFS finds exactly that.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Breadth-First Search (BFS).** In an unweighted graph every edge "costs" the same, so the shortest path is simply the path with the fewest edges, and BFS finds exactly that.
 
    **Why BFS works:** BFS (Breadth-First Search) starts at the source and visits vertices *level by level* using a **queue** (a First-In-First-Out list). First it visits all vertices 1 edge away, then all vertices 2 edges away, and so on. So the first time BFS reaches a vertex, it has reached it by the smallest possible number of edges. If we store each vertex's *parent* (the vertex we came from), we can walk back from the destination and rebuild the shortest path. It runs in O(V + E) time, where V is the number of vertices and E the number of edges.
 
@@ -995,6 +1179,8 @@
    - BFS uses a **queue**; DFS uses a **stack** (or recursion).
    - "Unweighted shortest path = BFS = queue = O(V + E)".
 
+   </details>
+
 3. **Which algorithm finds the shortest paths from a single source in a graph with non-negative edge weights?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
    (a) Prim's algorithm  
    (b) Kruskal's algorithm  
@@ -1002,7 +1188,11 @@
    (d) Binary search
 
    answer: c — Dijkstra's algorithm  
-   explanation: **Correct answer: (c) Dijkstra's algorithm.** Dijkstra's algorithm finds the shortest distance from one source vertex to every other vertex when all edge weights are zero or positive.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Dijkstra's algorithm.** Dijkstra's algorithm finds the shortest distance from one source vertex to every other vertex when all edge weights are zero or positive.
 
    **How it works:** Dijkstra is a *greedy* algorithm (it always takes the best-looking choice right now). It keeps a distance value for every vertex: 0 for the source and infinity (∞) for the rest. In each step it picks the unvisited vertex with the **smallest** current distance, marks it as final, and *relaxes* its edges. Relaxing an edge u → v means: if `dist[u] + weight(u, v) < dist[v]`, update `dist[v]`. A min-priority queue (min-heap) is used to pick the smallest vertex quickly.
 
@@ -1027,6 +1217,8 @@
 
    - Dijkstra = greedy; Bellman-Ford and Floyd-Warshall = dynamic programming.
 
+   </details>
+
 4. **Which algorithm is commonly used to find strongly connected components in a directed graph?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 778]*  
    (a) Prim's algorithm  
    (b) Kruskal's algorithm  
@@ -1034,7 +1226,11 @@
    (d) A\\* search
 
    answer: c — Tarjan's algorithm  
-   explanation: **Correct answer: (c) Tarjan's algorithm.** Tarjan's algorithm finds all the strongly connected components of a directed graph with a single DFS pass, in linear time O(V + E).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Tarjan's algorithm.** Tarjan's algorithm finds all the strongly connected components of a directed graph with a single DFS pass, in linear time O(V + E).
 
    **What is an SCC?** In a directed graph, a *strongly connected component* (SCC) is a largest group of vertices in which every vertex can reach every other vertex by following the arrows.
 
@@ -1053,6 +1249,8 @@
    - Directed graph is **strongly connected** if there is a path both ways between every pair; **weakly connected** if it is connected after ignoring arrow directions.
    - Tarjan's name is also on other algorithms (bridges, articulation points), all based on DFS low-link values.
 
+   </details>
+
 5. **Which algorithm finds the shortest paths in a weighted graph with non-negative edge weights?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
    (a) BFS  
    (b) Dijkstra  
@@ -1060,7 +1258,11 @@
    (d) Prim
 
    answer: b — Dijkstra  
-   explanation: **Correct answer: (b) Dijkstra.** Dijkstra's algorithm finds the shortest paths from one source vertex to all other vertices in a weighted graph whose edge weights are all non-negative.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Dijkstra.** Dijkstra's algorithm finds the shortest paths from one source vertex to all other vertices in a weighted graph whose edge weights are all non-negative.
 
    **Why it is right:** Dijkstra is a greedy algorithm. It keeps a tentative distance for every vertex, repeatedly picks the unvisited vertex with the smallest distance, fixes that distance as final, and updates (relaxes) its neighbours. This greedy choice is safe only because a non-negative edge can never make a path shorter. That is why Dijkstra strictly needs non-negative weights; with a negative edge it can give a wrong answer.
 
@@ -1076,6 +1278,8 @@
    - Unweighted graph → **BFS** (O(V + E)).
    - Dijkstra works on both directed and undirected graphs.
 
+   </details>
+
 6. **A Hamiltonian Cycle must visit:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) all edges once  
    (b) some vertices  
@@ -1083,7 +1287,11 @@
    (d) All vertices once
 
    answer: d — All vertices once  
-   explanation: **Correct answer: (d) All vertices once.** A Hamiltonian cycle visits every vertex of the graph exactly once and then returns to the starting vertex.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All vertices once.** A Hamiltonian cycle visits every vertex of the graph exactly once and then returns to the starting vertex.
 
    **Why it is right:** A *cycle* is a path that ends where it started. A *Hamiltonian* cycle is a special cycle that passes through **each vertex exactly one time** (only the start vertex is repeated, at the end). It does not need to use every edge. A graph that has such a cycle is called a *Hamiltonian graph*.
 
@@ -1107,6 +1315,8 @@
    - The Travelling Salesman Problem asks for the *cheapest* Hamiltonian cycle.
    - Hamiltonian cycle is usually solved by **backtracking**.
 
+   </details>
+
 7. **What is the number of edges in a complete graph with 5 nodes?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) 1  
    b) 4  
@@ -1114,7 +1324,11 @@
    d) 10
 
    answer: d — 10  
-   explanation: **Correct answer: (d) 10.** A complete graph with n vertices has n(n − 1)/2 edges, so for n = 5 it has 5 × 4 / 2 = 10 edges.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 10.** A complete graph with n vertices has n(n − 1)/2 edges, so for n = 5 it has 5 × 4 / 2 = 10 edges.
 
    **Why it is right:** A *complete graph* (written $K_n$) is a simple undirected graph in which every pair of distinct vertices is joined by exactly one edge.
 
@@ -1143,6 +1357,8 @@
    - Complete **directed** graph: n(n − 1) edges (one each way).
    - Spanning trees of $K_n$ (Cayley's formula): $n^{n-2}$.
 
+   </details>
+
 8. **What is the maximum number of possible nonzero values in an adjacency matrix of a simple graph with n vertices?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    (a) n(n-1)/2  
    (b) n(n+1)/2  
@@ -1150,7 +1366,11 @@
    (d) n(n+1)
 
    answer: c — n(n-1)  
-   explanation: **Correct answer: (c) n(n−1).** An n × n adjacency matrix has n² cells; in a simple graph the n diagonal cells are always 0, so at most n² − n = n(n − 1) cells can be nonzero.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) n(n−1).** An n × n adjacency matrix has n² cells; in a simple graph the n diagonal cells are always 0, so at most n² − n = n(n − 1) cells can be nonzero.
 
    **Why it is right:** An *adjacency matrix* is an n × n table where cell A[i][j] is 1 if there is an edge from vertex i to vertex j, and 0 otherwise. A *simple graph* has no self-loops (no edge from a vertex to itself) and no repeated edges.
 
@@ -1172,6 +1392,8 @@
    - Row sum of vertex i (undirected, no loops) = degree of i.
    - Matrix is good for dense graphs and O(1) edge checks; list is good for sparse graphs.
 
+   </details>
+
 9. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
    (ক) Undirected Cyclic graph  
    (খ) Directed Cyclic graph  
@@ -1179,7 +1401,11 @@
    (ঘ) Directed Acyclic graph
 
    answer: ঘ — Directed Acyclic graph  
-   explanation: **Correct answer: (ঘ) Directed Acyclic graph.** A topological sort can be done only on a Directed Acyclic Graph (DAG), a graph whose edges have directions and which contains no cycle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Directed Acyclic graph.** A topological sort can be done only on a Directed Acyclic Graph (DAG), a graph whose edges have directions and which contains no cycle.
 
    **Why it is right:** A *topological sort* is a straight-line ordering of the vertices such that for every directed edge u → v, u comes before v. Think of tasks: if task u must finish before task v, u must appear first in the list.
 
@@ -1199,6 +1425,8 @@
    - If Kahn's algorithm cannot remove all vertices, the graph has a cycle.
    - Uses: task scheduling, course prerequisites, build/compile order (e.g. `make`), resolving package dependencies.
 
+   </details>
+
 10. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (a) Undirected Cyclic graph  
    (b) Directed Cyclic graph  
@@ -1206,7 +1434,11 @@
    (d) Directed Aylic graph
 
    answer: d — Directed Aylic graph  
-   explanation: **Correct answer: (d) Directed Acyclic graph.** Topological sorting is possible only in a Directed Acyclic Graph (DAG). (The option is printed as "Aylic", a typo for "Acyclic".)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Directed Acyclic graph.** Topological sorting is possible only in a Directed Acyclic Graph (DAG). (The option is printed as "Aylic", a typo for "Acyclic".)
 
    **Why it is right:** A *topological sort* lists the vertices in a line so that for every directed edge u → v, vertex u appears before vertex v. It is like ordering tasks so that every task comes after the tasks it depends on.
 
@@ -1229,6 +1461,8 @@
    - If Kahn's algorithm cannot remove all vertices, the graph has a cycle.
    - Uses: task scheduling, course prerequisites, build/compile order (e.g. `make`), resolving package dependencies.
 
+   </details>
+
 11. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
    a) 4  
    b) 8  
@@ -1236,7 +1470,11 @@
    d) 1
 
    answer: c — 16  
-   explanation: **Correct answer: c) 16.** By Cayley's formula, a complete graph on 4 vertices has $4^{4-2} = 16$ spanning trees, and if all edges have equal weight, every one of them is a minimum spanning tree.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 16.** By Cayley's formula, a complete graph on 4 vertices has $4^{4-2} = 16$ spanning trees, and if all edges have equal weight, every one of them is a minimum spanning tree.
 
    **Why it is right:** A *spanning tree* of a connected graph is a tree that includes **all** the vertices and uses exactly n − 1 edges, with no cycle. A *Minimum Spanning Tree* (MST) is a spanning tree whose total edge weight is as small as possible.
 
@@ -1266,6 +1504,8 @@
    - Distinct edge weights → MST is **unique**.
    - MST algorithms: **Kruskal** (sort edges, add if no cycle, uses Union-Find) and **Prim** (grow one tree from a start vertex, uses a min-heap); both greedy, O(E log V).
 
+   </details>
+
 12. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
    a. Adjacency Matrix  
    b. Adjacency List  
@@ -1273,7 +1513,11 @@
    d. Incidence List
 
    answer: a — Adjacency Matrix  
-   explanation: **Correct answer: a. Adjacency Matrix.** Floyd-Warshall keeps a distance for every pair of vertices and reads/updates `dist[i][j]` again and again, so a 2-D matrix with O(1) access is the natural representation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Adjacency Matrix.** Floyd-Warshall keeps a distance for every pair of vertices and reads/updates `dist[i][j]` again and again, so a 2-D matrix with O(1) access is the natural representation.
 
    **Why it is right:** The *Floyd-Warshall algorithm* finds the shortest path between **every pair** of vertices (all-pairs shortest path). It is a dynamic programming algorithm with three nested loops:
 
@@ -1299,6 +1543,8 @@
    - Single source instead of all pairs → Dijkstra (non-negative) or Bellman-Ford (negative allowed).
    - Warshall's algorithm (same loop shape, with OR/AND) computes the **transitive closure**.
 
+   </details>
+
 13. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a. 0  
    b. 4  
@@ -1306,7 +1552,11 @@
    d. ∞
 
    answer: c — -5  
-   explanation: **Correct answer: c. -5.** The path 1 → 3 → 4 costs 2 + (−7) = −5, which is lower than the only other path 1 → 2 → 4, which costs 3 + 1 = 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. -5.** The path 1 → 3 → 4 costs 2 + (−7) = −5, which is lower than the only other path 1 → 2 → 4, which costs 3 + 1 = 4.
 
    **Why it is right:** The *cost* of a path is the sum of the weights of its edges. The shortest path is the one with the smallest total cost, even if that total is negative. From the figure, there are two ways to go from node 1 to node 4:
 
@@ -1328,6 +1578,8 @@
    - **Floyd-Warshall** also allows negative edges (all pairs, O(V³)).
    - In an **undirected** graph, one negative edge already forms a negative cycle (go back and forth on it).
 
+   </details>
+
 14. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    a. Queue  
    b. Stack  
@@ -1335,7 +1587,11 @@
    d. B-Tree
 
    answer: a — Queue  
-   explanation: **Correct answer: a. Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
 
    **Why it is right:** Normal Dijkstra uses a *priority queue* (a min-heap) to pick the vertex with the smallest distance, which costs O(log V) per operation, giving O((V + E) log V) in total.
 
@@ -1357,6 +1613,8 @@
 
    - This is GATE CS 2006, and the official answer is Queue.
 
+   </details>
+
 15. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    P: Number of odd degree vertices is even  
    Q: Sum of degrees of all vertices is even  
@@ -1366,7 +1624,11 @@
    d. Neither P nor Q
 
    answer: c — Both P and Q  
-   explanation: **Correct answer: c. Both P and Q.** Both statements follow from the *Handshaking Lemma*: in any undirected graph the sum of all vertex degrees equals twice the number of edges.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Both P and Q.** Both statements follow from the *Handshaking Lemma*: in any undirected graph the sum of all vertex degrees equals twice the number of edges.
 
    **Why it is right:** The *degree* of a vertex is the number of edges touching it. Every edge has two ends, so each edge adds 1 to the degree of **two** vertices (a self-loop adds 2 to one vertex). Therefore:
 
@@ -1389,6 +1651,8 @@
    - Euler circuit: all degrees even; Euler path: exactly 0 or 2 odd-degree vertices.
    - $K_n$: every vertex has degree n − 1, so degree sum = n(n − 1).
 
+   </details>
+
 16. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) Queue  
    (b) Stack  
@@ -1396,7 +1660,11 @@
    (d) B-Tree
 
    answer: a — Queue  
-   explanation: **Correct answer: (a) Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
 
    **Why it is right:** Normal Dijkstra uses a *priority queue* (a min-heap) to pick the vertex with the smallest distance, which costs O(log V) per operation, giving O((V + E) log V) in total.
 
@@ -1418,6 +1686,8 @@
 
    - This is GATE CS 2006, and the official answer is Queue.
 
+   </details>
+
 17. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
     ```
     (1)
@@ -1434,7 +1704,11 @@
     d) -∞
 
    answer: c — -5  
-   explanation: **Correct answer: c) -5.** Following the figure, the path 1 → 3 → 4 costs 2 + (−7) = −5, which beats the path 1 → 2 → 4 with cost 3 + 1 = 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) -5.** Following the figure, the path 1 → 3 → 4 costs 2 + (−7) = −5, which beats the path 1 → 2 → 4 with cost 3 + 1 = 4.
 
    **Why it is right:** The *cost* of a path is the sum of the weights of its edges. The shortest path is the one with the smallest total cost, even if that total is negative. From the figure, there are two ways to go from node 1 to node 4:
 
@@ -1456,6 +1730,8 @@
    - **Floyd-Warshall** also allows negative edges (all pairs, O(V³)).
    - In an **undirected** graph, one negative edge already forms a negative cycle (go back and forth on it).
 
+   </details>
+
 18. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 8  
@@ -1463,7 +1739,11 @@
    (d) 1
 
    answer: c — 16  
-   explanation: **Correct answer: (c) 16.** The question means a *complete* undirected graph with 4 nodes ("compiled" is a typo). By Cayley's formula it has $4^{4-2} = 16$ spanning trees, and if all edges have equal weight, all 16 are minimum spanning trees.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 16.** The question means a *complete* undirected graph with 4 nodes ("compiled" is a typo). By Cayley's formula it has $4^{4-2} = 16$ spanning trees, and if all edges have equal weight, all 16 are minimum spanning trees.
 
    **Why it is right:** A *spanning tree* of a connected graph is a tree that includes **all** the vertices and uses exactly n − 1 edges, with no cycle. A *Minimum Spanning Tree* (MST) is a spanning tree whose total edge weight is as small as possible.
 
@@ -1493,6 +1773,8 @@
    - Distinct edge weights → MST is **unique**.
    - MST algorithms: **Kruskal** (sort edges, add if no cycle, uses Union-Find) and **Prim** (grow one tree from a start vertex, uses a min-heap); both greedy, O(E log V).
 
+   </details>
+
 19. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
     a) Breadth First Search  
     b) Depth First Search  
@@ -1500,7 +1782,11 @@
     d) Floyd-Warshall algorithm
 
    answer: c — Dijkstra's algorithm  
-   explanation: **Correct answer: c) Dijkstra's algorithm.** For one pair of nodes in a weighted graph (with non-negative weights, as normal road-like weights are), Dijkstra's algorithm is the most efficient choice among the options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Dijkstra's algorithm.** For one pair of nodes in a weighted graph (with non-negative weights, as normal road-like weights are), Dijkstra's algorithm is the most efficient choice among the options.
 
    **Why it is right:** Dijkstra's algorithm starts at the source, always expands the closest unvisited vertex next, and updates neighbour distances (called *relaxing* edges). With a min-heap it runs in O((V + E) log V). For a single target, it can even **stop early** as soon as the target vertex is taken out of the heap, because its distance is then final. An undirected weighted graph is handled by treating each edge as two directed edges with the same weight.
 
@@ -1517,6 +1803,8 @@
    - With a good distance estimate (heuristic) to the goal → **A\*** search, an extension of Dijkstra.
    - Dijkstra and Prim look similar (both use a min-heap), but Prim builds an MST, not shortest paths.
 
+   </details>
+
 20. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Disjoint Set Data Structure  
    b) Breadth First Search  
@@ -1524,7 +1812,11 @@
    d) Floyd-Warshall algorithm
 
    answer: d — Floyd-Warshall algorithm  
-   explanation: **Correct answer: d) Floyd-Warshall algorithm.** Floyd-Warshall is an all-pairs shortest-path algorithm; it is not a method for detecting cycles in an undirected, unweighted graph, while the other three are standard cycle-detection methods.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) Floyd-Warshall algorithm.** Floyd-Warshall is an all-pairs shortest-path algorithm; it is not a method for detecting cycles in an undirected, unweighted graph, while the other three are standard cycle-detection methods.
 
    **Why it is right:** A *cycle* is a path that starts and ends at the same vertex without reusing an edge.
    - **DFS (Depth-First Search):** while exploring, if we meet a neighbour that is already visited and is **not the parent** we came from, we have found a cycle.
@@ -1548,6 +1840,8 @@
 
    - DFS/BFS cycle detection runs in O(V + E).
 
+   </details>
+
 21. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
     A) Tightly connected  
     B) Strongly connected  
@@ -1555,7 +1849,11 @@
     D) Loosely connected
 
    answer: B — Strongly connected  
-   explanation: **Correct answer: B) Strongly connected** (the printed key). If every vertex has an edge to every other vertex, you can reach any vertex from any other vertex, so the graph is strongly connected. The precise textbook name for such a graph is a **complete graph**, which is not among the options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Strongly connected** (the printed key). If every vertex has an edge to every other vertex, you can reach any vertex from any other vertex, so the graph is strongly connected. The precise textbook name for such a graph is a **complete graph**, which is not among the options.
 
    **Why it is right:** A directed graph is *strongly connected* when there is a directed path from every vertex to every other vertex. In the graph described here, every vertex has a **direct edge** to every other vertex. A direct edge is the shortest possible path, so every vertex can reach every other one in a single step. The graph therefore meets the definition of strongly connected. Of the four options, it is the only standard graph-theory term that correctly describes this graph.
 
@@ -1578,6 +1876,8 @@
 
    - Every complete directed graph is strongly connected, but a strongly connected graph need not be complete.
 
+   </details>
+
 22. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
     A) Number of Vertices in a Graph  
     B) Number of vertices incident with the Vertex  
@@ -1585,7 +1885,11 @@
     D) Number of edges incident to the vertex of the graph
 
    answer: D — Number of edges incident to the vertex of the graph  
-   explanation: **Correct answer: D) Number of edges incident to the vertex of the graph.** The degree of a vertex is the number of edges that touch it (are *incident* to it), with a self-loop counted twice.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Number of edges incident to the vertex of the graph.** The degree of a vertex is the number of edges that touch it (are *incident* to it), with a self-loop counted twice.
 
    **Why it is right:** An edge is *incident* to a vertex when the vertex is one of the edge's two ends. The *degree* deg(v) counts these edges. A *self-loop* (an edge from v back to v) has both ends at v, so it adds **2** to the degree. This convention keeps the Handshaking Lemma true: the sum of all degrees equals twice the number of edges.
 
@@ -1601,6 +1905,8 @@
    - In $K_n$, every vertex has degree n − 1.
    - A graph where all vertices have the same degree k is called *k-regular*.
 
+   </details>
+
 23. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Prim’s  
    (b) Kruskal’s  
@@ -1608,7 +1914,11 @@
    (d) DFS
 
    answer: c — Dijkstra’s  
-   explanation: **Correct answer: (c) Dijkstra's.** Dijkstra's algorithm finds the shortest path from a source vertex to every other vertex when all edge weights are positive (or zero).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Dijkstra's.** Dijkstra's algorithm finds the shortest path from a source vertex to every other vertex when all edge weights are positive (or zero).
 
    **Why it is right:** Dijkstra keeps a tentative distance for each vertex (0 for the source, ∞ for the rest). It repeatedly picks the unvisited vertex with the smallest distance, makes that distance final, and *relaxes* its edges: if going through this vertex gives a neighbour a shorter distance, update it. Because weights are positive, a distance that has been made final can never be improved later. That is exactly why the question says "positive weighted graph".
 
@@ -1626,6 +1936,8 @@
    | Floyd-Warshall | **All-pairs** shortest paths | Yes (no negative cycles) | O(V³) |
    | Prim / Kruskal | Minimum Spanning Tree (not shortest path) | — | O(E log V) |
 
+   </details>
+
 ## Searching Algorithms (22)
 
 1. **Consider a sorted array containing 1024 elements. Approximately how many comparisons are required in the worst case for binary search?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
@@ -1635,7 +1947,11 @@
    (d) 1024
 
    answer: a — 10  
-   explanation: **Correct answer: (a) 10.** Binary search halves the search range after every comparison, so for n = 1024 = 2¹⁰ it needs about $\log_2 1024 = 10$ comparisons in the worst case.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10.** Binary search halves the search range after every comparison, so for n = 1024 = 2¹⁰ it needs about $\log_2 1024 = 10$ comparisons in the worst case.
 
    **Why it is right:** *Binary search* works on a sorted array. It compares the target with the middle element. If they are equal, it stops. If the target is smaller, it keeps only the left half; if larger, only the right half. Every comparison cuts the range in half:
 
@@ -1657,6 +1973,8 @@
    - Needs **sorted** data and **random access** (array).
    - Mid formula that avoids overflow: `mid = low + (high - low) / 2`.
 
+   </details>
+
 2. **Which searching algorithm requires sorted data?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Linear  
     খ) Binary  
@@ -1664,7 +1982,11 @@
     ঘ) Hash
 
    answer: খ — Binary  
-   explanation: **Correct answer: (খ) Binary.** Binary search works only on sorted data, because it decides which half to throw away by comparing the target with the middle element.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Binary.** Binary search works only on sorted data, because it decides which half to throw away by comparing the target with the middle element.
 
    **Why it is right:** Binary search looks at the middle element. If the target is smaller, it continues in the left half; if larger, in the right half. This decision is correct **only if** all smaller values are on the left and all larger values are on the right, which is true only when the data is sorted. On unsorted data it may discard the half that holds the target.
 
@@ -1683,6 +2005,8 @@
    | Jump | Yes | O(√n) |
    | Hashing | No (needs hash table) | O(1) average, O(n) worst |
 
+   </details>
+
 3. **Which one is an example of a palindrome?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Argentina  
     খ) Brazil  
@@ -1690,7 +2014,11 @@
     ঘ) 1024
 
    answer: গ — 1234321  
-   explanation: **Correct answer: (গ) 1234321.** A palindrome reads the same forwards and backwards, and 1234321 reversed is still 1234321.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 1234321.** A palindrome reads the same forwards and backwards, and 1234321 reversed is still 1234321.
 
    **Why it is right:** A *palindrome* is a word, number or sequence that stays the same when you reverse it. Check 1234321 by comparing digits from both ends: 1 = 1, 2 = 2, 3 = 3, and the middle digit 4 stands alone. Every pair matches, so it is a palindrome.
 
@@ -1705,6 +2033,8 @@
    - A **stack** can also check a palindrome: push all characters, then pop them; the popped order is the reverse.
    - Examples: "madam", "level", "racecar", 121, 12321.
 
+   </details>
+
 4. **What are the advantages of Linear Search over Binary Search?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) The array is ordered.  
    (b) Less number of comparison  
@@ -1712,7 +2042,11 @@
    (d) Linear search can be used irrespective of whether the array is sorted or not
 
    answer: d — Linear search can be used irrespective of whether the array is sorted or not  
-   explanation: **Correct answer: (d) Linear search can be used irrespective of whether the array is sorted or not.** Linear search has no precondition on the data, while binary search works only on sorted data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Linear search can be used irrespective of whether the array is sorted or not.** Linear search has no precondition on the data, while binary search works only on sorted data.
 
    **Why it is right:** *Linear search* (also called sequential search) checks the elements one by one from the start until it finds the target or reaches the end. It never uses the order of the elements, so it works on sorted and unsorted arrays alike. It also works on a linked list, where you cannot jump straight to the middle. *Binary search* needs the data to be sorted and needs random access to the middle element. If the data is unsorted and you search only once, sorting first (O(n log n)) costs more than one linear search (O(n)).
 
@@ -1731,6 +2065,8 @@
    | Works on linked list? | Yes | Not efficiently |
    | Approach | Sequential | Divide and conquer |
 
+   </details>
+
 5. **Linear search is also called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Random Search  
    b) Sequential search  
@@ -1738,7 +2074,11 @@
    d) None
 
    answer: b — Sequential search  
-   explanation: **Correct answer: b) Sequential search.** Linear search is also called sequential search because it checks the elements in sequence, one after another.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Sequential search.** Linear search is also called sequential search because it checks the elements in sequence, one after another.
 
    **Why it is right:** Linear search starts at the first element and compares each element with the target in order. It stops when it finds a match (and returns the position) or when it reaches the end (target not found). Because it moves through the list step by step in sequence, it is called *sequential search*. It works on sorted or unsorted data and on arrays or linked lists.
 
@@ -1754,6 +2094,8 @@
    - *Sentinel linear search* puts the target at the end of the array to remove the "end of array" check in each step.
    - Binary search is also called *half-interval search* or *logarithmic search*.
 
+   </details>
+
 6. **Which of the following is not the required condition for a binary search algorithm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) The list must be sorted  
    (b) There should be direct access to the middle element in any sub list  
@@ -1761,7 +2103,11 @@
    (d) Number values should only be present
 
    answer: c — There must be a mechanism to delete and/or insert elements in the list.  
-   explanation: **Correct answer: (c) There must be a mechanism to delete and/or insert elements in the list.** Binary search only reads the list; it never inserts or deletes, so an insert/delete mechanism is not a requirement.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) There must be a mechanism to delete and/or insert elements in the list.** Binary search only reads the list; it never inserts or deletes, so an insert/delete mechanism is not a requirement.
 
    **Why it is right:** Binary search repeatedly compares the target with the middle element and throws away half of the list. For that it needs only two things:
    - **The list must be sorted**, so that one comparison tells us which half can hold the target.
@@ -1780,6 +2126,8 @@
    - Sorted array: search O(log n), but insert/delete O(n) because elements must be shifted.
    - For fast search **and** fast insert/delete, use a balanced BST (AVL, Red-Black): O(log n) for all three.
 
+   </details>
+
 7. **What is the worst case time complexity of linear search algorithm?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) O(1)  
    (খ) O(n)  
@@ -1787,7 +2135,11 @@
    (ঘ) O(n²)
 
    answer: খ — O(n)  
-   explanation: **Correct answer: (খ) O(n).** In the worst case, linear search must compare the target with all n elements, so its worst-case time is O(n).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) O(n).** In the worst case, linear search must compare the target with all n elements, so its worst-case time is O(n).
 
    **Why it is right:** Linear search checks elements one by one from the start. The worst case happens when the target is the **last** element or is **not in the list at all**. Then every one of the n elements is checked, giving n comparisons, which is O(n). The time grows in a straight line with the input size, which is where the name "linear" comes from.
 
@@ -1808,6 +2160,8 @@
 
    - Linear search uses O(1) extra space.
 
+   </details>
+
 8. **Which of the following search algorithm requires less memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Optimal Search  
    (খ) Breadth-First Search  
@@ -1815,7 +2169,11 @@
    (ঘ) Linear Search
 
    answer: গ — Depth First Search  
-   explanation: **Correct answer: (গ) Depth First Search.** Among these search strategies, DFS needs the least memory, because it stores only the current path from the start node, not a whole level of nodes like BFS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Depth First Search.** Among these search strategies, DFS needs the least memory, because it stores only the current path from the start node, not a whole level of nodes like BFS.
 
    **Why it is right:** This is an Artificial Intelligence search question, where a problem is solved by searching a tree of states.
    - **DFS (Depth-First Search)** goes deep along one branch and backtracks. It keeps only the nodes on the current path (plus their unexplored siblings) on a **stack**. Memory is **O(b·d)**, where b is the branching factor (children per node) and d is the depth. This grows only *linearly* with depth.
@@ -1838,6 +2196,8 @@
 
    - Iterative deepening combines BFS's completeness with DFS's low memory.
 
+   </details>
+
 9. **Which searching algorithm can take O (1) time to find a data from a list?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Tree search  
    b) Linear Search  
@@ -1845,7 +2205,11 @@
    d) Hashing
 
    answer: d — Hashing  
-   explanation: **Correct answer: (d) Hashing.** Hashing can find an item in O(1) time on average, because a hash function jumps straight to the place where the item is stored.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Hashing.** Hashing can find an item in O(1) time on average, because a hash function jumps straight to the place where the item is stored.
 
    **Why it is right:** In hashing, a *hash function* turns the search key into an array index. For example, with `h(key) = key % 10`, the key 47 goes to slot 7. To search for 47 later, we compute `h(47) = 7` again and look at slot 7 directly. No scanning and no halving is needed, so the time does not grow with the number of items. This is called *constant time*, written O(1).
 
@@ -1865,6 +2229,8 @@
    - *Load factor* α = number of keys / table size. Lower α means fewer collisions.
    - Linear O(n) > Binary O(log n) > Hashing O(1) — from slowest to fastest search.
 
+   </details>
+
 10. **In binary search, what is the average number of comparison required for search an element in a list if the number of elements is n–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) 2/n  
    b) n  
@@ -1872,7 +2238,11 @@
    d) n - 1
 
    answer: c — log2n  
-   explanation: **Correct answer: (c) log₂n.** Binary search cuts the search range in half after every comparison, so it needs about log₂n comparisons.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) log₂n.** Binary search cuts the search range in half after every comparison, so it needs about log₂n comparisons.
 
    **Why it is right:** *Binary search* works on a sorted list. It compares the target with the middle item. If the target is smaller, it keeps only the left half; if larger, only the right half. So the range shrinks like this:
 
@@ -1900,6 +2270,8 @@
    - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
    - Binary search needs **random access** (an array), so it is not efficient on a linked list.
 
+   </details>
+
 11. **The Average-case Time Complexity of the binary search algorithm is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
    (a) O(n/2 logn)  
    (b) O(n log n)  
@@ -1907,7 +2279,11 @@
    (d) O(1)
 
    answer: c — O(log n)  
-   explanation: **Correct answer: (c) O(log n).** On average, binary search finishes in O(log n) time because each comparison throws away half of the remaining items.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) O(log n).** On average, binary search finishes in O(log n) time because each comparison throws away half of the remaining items.
 
    **Why it is right:** *Time complexity* tells how the running time grows as the input size n grows. Binary search looks at the middle of a sorted array. If it is not the target, half of the array is ignored from then on. A range of n items can be halved only about log₂n times before one item is left. So both the average case and the worst case are O(log n). The best case is O(1), when the very first middle item is the target.
 
@@ -1930,6 +2306,8 @@
    - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
    - Binary search needs **random access** (an array), so it is not efficient on a linked list.
 
+   </details>
+
 12. **The binary search algorithm is used to search for a given item when items are sorted. If the number of items is 1 million, which of the following is the closest to the maximum number of comparisons required to find the item.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
    (a) 15  
    (b) 20  
@@ -1937,7 +2315,11 @@
    (d) 30
 
    answer: b — 20  
-   explanation: **Correct answer: (b) 20.** Binary search needs at most about log₂n comparisons, and log₂(1,000,000) ≈ 19.93, which rounds up to 20.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 20.** Binary search needs at most about log₂n comparisons, and log₂(1,000,000) ≈ 19.93, which rounds up to 20.
 
    **Why it is right:** Each comparison in binary search halves the number of items still in play. So the question is: how many times can we halve 1,000,000 before only one item is left?
 
@@ -1963,6 +2345,8 @@
    - Formula: max comparisons = $\lceil \log_2(n+1) \rceil$.
    - Linear search on the same million items: up to 1,000,000 comparisons.
 
+   </details>
+
 13. **Suppose you searching student data using student number as the key. Which of following arrangement of the student data is suited for binary search?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
     a. Student data are arranged in the positions indicated by the student numbers hash values.  
     b. Student data are arranged randomly irrespective of the student numbers.  
@@ -1970,7 +2354,11 @@
     d. Student data are arranged in the order of the cell addresses of the student numbers' locations.
 
    answer: c — Student data are arranged in ascending order of student numbers.  
-   explanation: **Correct answer: (c) Student data are arranged in ascending order of student numbers.** Binary search only works when the data are sorted by the search key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Student data are arranged in ascending order of student numbers.** Binary search only works when the data are sorted by the search key.
 
    **Why it is right:** The *search key* is the value we look for — here, the student number. Binary search compares the target number with the middle record. If the target is smaller, it goes left; if larger, it goes right. This decision is correct only if all smaller student numbers are on the left and all larger ones on the right. That is exactly what "sorted in ascending order of student number" guarantees. The data must also be stored where any position can be reached directly (an array), so the middle can be found in one step.
 
@@ -1985,6 +2373,8 @@
    - Hash-arranged data → hashing, average O(1).
    - Binary search on a linked list is slow because finding the middle takes O(n).
 
+   </details>
+
 14. **The minimum number of comparisons required to determine if an integer appears more than n/2 times in a sorted array of n integers is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
     a. Θ(n)  
     b. Θ(log n)  
@@ -1992,7 +2382,11 @@
     d. Θ(1)
 
    answer: b — Θ(log n)  
-   explanation: **Correct answer: (b) Θ(log n).** Two binary searches are enough to count how many times a value appears in a sorted array, so the answer is Θ(log n).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Θ(log n).** Two binary searches are enough to count how many times a value appears in a sorted array, so the answer is Θ(log n).
 
    **Why it is right:** An element that appears more than n/2 times is called a *majority element*. In a sorted array, equal values sit next to each other in one block. A block longer than n/2 must cover the middle index. So:
 
@@ -2012,6 +2406,8 @@
    - Count of x in a sorted array = last − first + 1, still O(log n).
    - Majority element in an **unsorted** array: Boyer–Moore voting algorithm, O(n) time, O(1) space.
 
+   </details>
+
 15. **Which of the following operations is not O(1) for an array of sorted data. You may assume that array elements are distinct.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
     a. Find the ith largest element  
     b. Delete an element  
@@ -2019,7 +2415,11 @@
     d. All of the above
 
    answer: b — Delete an element  
-   explanation: **Correct answer: (b) Delete an element.** Deleting from a sorted array needs shifting of the elements after it, so it takes O(n) time, not O(1).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Delete an element.** Deleting from a sorted array needs shifting of the elements after it, so it takes O(n) time, not O(1).
 
    **Why it is right:** An *array* stores items in consecutive memory cells, so any index can be read in O(1) time. When the array is sorted (smallest first) and the elements are distinct:
 
@@ -2044,6 +2444,8 @@
    - On an **unsorted** array, finding the i-th smallest takes O(n) on average (quickselect).
    - On a linked list, delete after you hold the node is O(1), but access by index is O(n).
 
+   </details>
+
 16. **The order of the binary search algorithm is** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 151]*  
    (a) n  
    (b) n²  
@@ -2051,7 +2453,11 @@
    (d) log(n)
 
    answer: d — log(n)  
-   explanation: **Correct answer: (d) log(n).** Binary search halves the search range at every step, so its order of growth is log n.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) log(n).** Binary search halves the search range at every step, so its order of growth is log n.
 
    **Why it is right:** The *order* of an algorithm means how its running time grows with input size n (Big-O). Binary search works on a sorted array. It checks the middle element and then keeps only one half. After one step n items become n/2, after two steps n/4, and so on. The range reaches one item after about log₂n steps. So the order is O(log n).
 
@@ -2072,6 +2478,8 @@
    - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
    - Binary search needs **random access** (an array), so it is not efficient on a linked list.
 
+   </details>
+
 17. **The average number of key comparisons done in a successful sequential search in a list of length n, it is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
     A) log n  
     B) (n+1)/2  
@@ -2079,7 +2487,11 @@
     D) n/2
 
    answer: B — (n+1)/2  
-   explanation: **Correct answer: (B) (n+1)/2.** In a successful linear search each position is equally likely, so the average number of comparisons is (1 + 2 + … + n)/n = (n+1)/2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) (n+1)/2.** In a successful linear search each position is equally likely, so the average number of comparisons is (1 + 2 + … + n)/n = (n+1)/2.
 
    **Why it is right:** *Sequential search* (linear search) compares the key with item 1, then item 2, and so on, until it finds it. "Successful" means the key is surely in the list. If the key is at position i, the search makes exactly i comparisons. With every position equally likely:
 
@@ -2104,6 +2516,8 @@
 
    - Order of all these except best case: O(n).
 
+   </details>
+
 18. **The complexity of Binary search algorithm is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
     A) O(n)  
     B) O(log n)  
@@ -2111,7 +2525,11 @@
     D) O(n log n)
 
    answer: B — O(log n)  
-   explanation: **Correct answer: (B) O(log n).** Binary search removes half of the remaining items with each comparison, so its time complexity is O(log n).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) O(log n).** Binary search removes half of the remaining items with each comparison, so its time complexity is O(log n).
 
    **Why it is right:** Binary search needs a sorted array. It looks at the middle item. If the target is smaller, it searches only the left half; if larger, only the right half. Halving n again and again reaches 1 after about log₂n steps. *log₂n* simply means "how many times can n be divided by 2 before it becomes 1". For n = 1,000 that is about 10; for n = 1,000,000 it is about 20.
 
@@ -2132,6 +2550,8 @@
    - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
    - Binary search needs **random access** (an array), so it is not efficient on a linked list.
 
+   </details>
+
 19. **The time complexity of binary search is -----** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
     A) constant  
     B) quadratic  
@@ -2139,7 +2559,11 @@
     D) logarithmic
 
    answer: D — logarithmic  
-   explanation: **Correct answer: (D) logarithmic.** Binary search runs in O(log n) time, and O(log n) is called *logarithmic* time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (D) logarithmic.** Binary search runs in O(log n) time, and O(log n) is called *logarithmic* time.
 
    **Why it is right:** Each comparison in binary search cuts the sorted search range in half. The number of halvings needed to go from n items to 1 item is log₂n. A running time that grows like log n is called logarithmic. It grows very slowly: doubling the input adds only one more step. Even for n = 10⁹ items, binary search needs only about 30 comparisons.
 
@@ -2160,6 +2584,8 @@
    | Exponential | O(2ⁿ) | Naive recursive Fibonacci |
    | Factorial | O(n!) | Brute-force TSP |
 
+   </details>
+
 20. **When the linear search used?** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
     A) When the list has only few elements.  
     B) When performing a single search in an unordered list  
@@ -2167,7 +2593,11 @@
     D) When the list has only a few elements and when performing a single search in an unordered list
 
    answer: D — When the list has only a few elements and when performing a single search in an unordered list  
-   explanation: **Correct answer: (D) When the list has only a few elements and when performing a single search in an unordered list.** Linear search is the practical choice in both of these cases, so the option that names both is correct.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (D) When the list has only a few elements and when performing a single search in an unordered list.** Linear search is the practical choice in both of these cases, so the option that names both is correct.
 
    **Why it is right:** *Linear search* checks the items one by one from the start. It is O(n), but it is very simple and it does **not** need sorted data.
 
@@ -2186,6 +2616,8 @@
    - Many searches on the same data → sort once, then use binary search; or build a hash table.
    - *Sentinel linear search* puts the key at the end to remove one comparison per step.
 
+   </details>
+
 21. **Binary search worst time complexity is-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
     a. O(n)  
     b. O(log n)  
@@ -2193,7 +2625,11 @@
     d. O(n²)
 
    answer: b — O(log n)  
-   explanation: **Correct answer: (b) O(log n).** Even in the worst case, binary search needs only about log₂n comparisons, because each comparison halves the remaining range.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) O(log n).** Even in the worst case, binary search needs only about log₂n comparisons, because each comparison halves the remaining range.
 
    **Why it is right:** The *worst case* is the input that makes an algorithm do the most work. For binary search, that happens when the target is found only at the last possible step, or is not in the array at all. Even then, the range goes n → n/2 → n/4 → … → 1, which takes at most $\lceil \log_2(n+1) \rceil$ comparisons. So the worst case is O(log n).
 
@@ -2214,6 +2650,8 @@
    - Max comparisons in binary search = $\lceil \log_2(n+1) \rceil$.
    - Binary search needs **random access** (an array), so it is not efficient on a linked list.
 
+   </details>
+
 22. **For s sorted linear array, which is the fastest algorithm to find the location?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
     a. Linear search  
     b. Binary search  
@@ -2221,7 +2659,11 @@
     d. Selection search
 
    answer: b — Binary search  
-   explanation: **Correct answer: (b) Binary search.** For a sorted array, binary search is the fastest of the given methods, at O(log n).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Binary search.** For a sorted array, binary search is the fastest of the given methods, at O(log n).
 
    **Why it is right:** When an array is sorted, we can use the order. Binary search compares the key with the middle element and throws away the half that cannot hold the key. After about log₂n steps the location is found (or proven absent). Linear search ignores the order and takes O(n). For 1,000,000 items that is about 20 steps against up to 1,000,000 steps.
 
@@ -2237,6 +2679,8 @@
    - *Exponential search*: O(log i) where i is the target's position; good for unbounded lists.
    - Hashing gives average O(1) but needs a hash table, not just a sorted array.
 
+   </details>
+
 ## Dynamic Programming & Greedy (14)
 
 1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
@@ -2246,7 +2690,11 @@
    (d) The greedy method and the optimal solution both use 3 coins 24
 
    answer: b — The greedy method uses 3 coins, but the optimal solution uses 2 coins  
-   explanation: **Correct answer: (b) The greedy method uses 3 coins, but the optimal solution uses 2 coins.** Greedy picks 4 + 1 + 1, while the best answer is 3 + 3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) The greedy method uses 3 coins, but the optimal solution uses 2 coins.** Greedy picks 4 + 1 + 1, while the best answer is 3 + 3.
 
    **Why it is right:** A *greedy method* makes the choice that looks best right now and never changes it. For coin change, that means "always take the largest coin that still fits".
 
@@ -2267,6 +2715,8 @@
    - Minimum-coin problem in general → dynamic programming, O(n × amount).
    - Greedy is optimal only when the problem has the *greedy choice property* and *optimal substructure*.
 
+   </details>
+
 2. **Which algorithmic technique is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
    (a) Greedy selection by value-to-weight ratio  
    (b) Dynamic programming  
@@ -2274,7 +2724,11 @@
    (d) Binary search
 
    answer: b — Dynamic programming  
-   explanation: **Correct answer: (b) Dynamic programming.** The 0/1 knapsack problem is solved optimally with a dynamic programming table of size n × W, which is practical when the capacity W is a manageable integer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Dynamic programming.** The 0/1 knapsack problem is solved optimally with a dynamic programming table of size n × W, which is practical when the capacity W is a manageable integer.
 
    **Why it is right:** In the *0/1 knapsack* problem, each item has a weight and a value. You either take an item whole (1) or leave it (0), and the total weight must not exceed capacity W. *Dynamic programming (DP)* solves it by filling a table:
 
@@ -2299,6 +2753,8 @@
 
    - 0/1 knapsack is NP-complete in general; the DP is pseudo-polynomial.
 
+   </details>
+
 3. **Which dynamic programming approach starts solving from the smallest sub problems?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
    (a) Greedy approach  
    (b) Recursive approach  
@@ -2306,7 +2762,11 @@
    (d) Bottom-up approach
 
    answer: d — Bottom-up approach  
-   explanation: **Correct answer: (d) Bottom-up approach.** The bottom-up approach (also called *tabulation*) starts with the smallest subproblems and builds up to the answer of the big problem.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Bottom-up approach.** The bottom-up approach (also called *tabulation*) starts with the smallest subproblems and builds up to the answer of the big problem.
 
    **Why it is right:** *Dynamic programming (DP)* breaks a problem into smaller subproblems and stores their answers so they are never solved twice. There are two ways to do this:
 
@@ -2329,6 +2789,8 @@
    | Solves | Only needed subproblems | All subproblems in order |
    | Overhead | Recursion stack | No recursion |
 
+   </details>
+
 4. **Random search is algorithm.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) a greedy  
    (b) a local optimization  
@@ -2336,7 +2798,11 @@
    (d) a global optimization
 
    answer: d — a global optimization  
-   explanation: **Correct answer: (d) a global optimization.** Random search samples candidate points at random from the whole search space, so it is classed as a global optimization method.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) a global optimization.** Random search samples candidate points at random from the whole search space, so it is classed as a global optimization method.
 
    **Why it is right:** *Optimization* means finding the input that gives the best (lowest or highest) value of a function. A *local* method improves a solution by looking only at nearby points, so it can get stuck in a *local optimum* — a point that is best only in its neighbourhood. A *global* method tries to find the best point over the entire space.
 
@@ -2352,6 +2818,8 @@
    - Global / stochastic methods: random search, simulated annealing, genetic algorithms, particle swarm.
    - Random-restart hill climbing = random search + local hill climbing.
 
+   </details>
+
 5. **Which one of the following algorithm design techniques is used in finding all pairs of shortest distances in a graph?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 164]*  
    (a) Dynamic programming  
    (b) Backtracking  
@@ -2359,7 +2827,11 @@
    (d) Divide and Conquer
 
    answer: a — Dynamic programming  
-   explanation: **Correct answer: (a) Dynamic programming.** The all-pairs shortest path problem is solved by the Floyd–Warshall algorithm, which is a dynamic programming algorithm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Dynamic programming.** The all-pairs shortest path problem is solved by the Floyd–Warshall algorithm, which is a dynamic programming algorithm.
 
    **Why it is right:** The *all-pairs shortest path* problem asks for the shortest distance between **every** pair of vertices in a weighted graph. Floyd–Warshall solves it by allowing intermediate vertices one at a time. For each vertex k, it checks whether going through k makes the path from i to j shorter:
 
@@ -2381,6 +2853,8 @@
    | Floyd–Warshall | All pairs | Dynamic programming | O(V³) |
    | Johnson's | All pairs, sparse graphs | Bellman–Ford + Dijkstra | O(V² log V + VE) |
 
+   </details>
+
 6. **Which algorithm used in memoization?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) Dynamic Programming  
    (b) Backtraking  
@@ -2388,7 +2862,11 @@
    (d) Xtreme Programming
 
    answer: a — Dynamic Programming  
-   explanation: **Correct answer: (a) Dynamic Programming.** Memoization is the top-down form of dynamic programming: it stores the result of each subproblem so it never has to be computed again.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Dynamic Programming.** Memoization is the top-down form of dynamic programming: it stores the result of each subproblem so it never has to be computed again.
 
    **Why it is right:** *Memoization* means "write it down in a memo". When a recursive function solves a subproblem for the first time, it saves the result in a cache (an array or a hash map). Next time the same subproblem appears, the function returns the saved value at once. This is useful only when the same subproblems come up again and again — the *overlapping subproblems* property that *dynamic programming (DP)* is built on. For example, naive recursive Fibonacci recomputes `fib(3)` many times; with memoization each `fib(k)` is computed once, so time falls from O(2ⁿ) to O(n).
 
@@ -2404,6 +2882,8 @@
    - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
    - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
 
+   </details>
+
 7. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
    (a) Fibonacci series  
    (b) Tower of Hanoi  
@@ -2411,7 +2891,11 @@
    (d) None of this
 
    answer: a — Fibonacci series  
-   explanation: **Correct answer: (a) Fibonacci series.** Computing Fibonacci numbers is the classic example of dynamic programming, because the same smaller Fibonacci values are needed again and again.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Fibonacci series.** Computing Fibonacci numbers is the classic example of dynamic programming, because the same smaller Fibonacci values are needed again and again.
 
    **Why it is right:** *Dynamic programming (DP)* is used when a problem has *overlapping subproblems* (the same small problem appears many times) and *optimal substructure* (the answer is built from answers of smaller problems). Fibonacci has both: `F(n) = F(n-1) + F(n-2)`. Plain recursion for `F(5)` computes `F(3)` twice and `F(2)` three times. DP stores each `F(k)` once (in a table or cache), so the work drops from O(2ⁿ) to O(n).
 
@@ -2427,6 +2911,8 @@
    - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
    - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
 
+   </details>
+
 8. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) Fibonacci Series  
    b) Tower of Hanoi  
@@ -2434,7 +2920,11 @@
    d) None of the above
 
    answer: a — Fibonacci Series  
-   explanation: **Correct answer: (a) Fibonacci Series.** Fibonacci is the textbook example of dynamic programming because its plain recursion solves the same subproblems many times.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Fibonacci Series.** Fibonacci is the textbook example of dynamic programming because its plain recursion solves the same subproblems many times.
 
    **Why it is right:** *Dynamic programming (DP)* stores the answer to every subproblem and reuses it. It helps when two properties hold:
 
@@ -2458,6 +2948,8 @@
    - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
    - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
 
+   </details>
+
 9. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Greedy algorithms  
    b) Dynamic Programming  
@@ -2465,7 +2957,11 @@
    d) None of them
 
    answer: b — Dynamic Programming  
-   explanation: **Correct answer: (b) Dynamic Programming.** Memoization — saving the result of each subproblem the first time it is solved — is the top-down way of doing dynamic programming.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Dynamic Programming.** Memoization — saving the result of each subproblem the first time it is solved — is the top-down way of doing dynamic programming.
 
    **Why it is right:** Dynamic programming is useful when the same subproblems appear many times. *Memoization* keeps a cache. Before solving a subproblem, the function checks the cache; if the answer is there, it returns it at once, otherwise it computes it and stores it. This turns many exponential recursive solutions into polynomial ones. DP has two styles: *top-down* (recursion + memoization) and *bottom-up* (iteration + table, called tabulation).
 
@@ -2481,6 +2977,8 @@
    - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
    - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
 
+   </details>
+
 10. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) Brute force  
    B) divide and conquer  
@@ -2488,7 +2986,11 @@
    D) All the above
 
    answer: C — Dynamic programming  
-   explanation: **Correct answer: (C) Dynamic programming.** Dynamic programming computes each step from the stored results of previous steps instead of recomputing them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (C) Dynamic programming.** Dynamic programming computes each step from the stored results of previous steps instead of recomputing them.
 
    **Why it is right:** In *dynamic programming (DP)* a big problem is broken into smaller subproblems. Their answers are kept in a table, and each new entry is calculated from entries already filled. For example, Fibonacci in DP is `dp[i] = dp[i-1] + dp[i-2]`: step i uses the results of steps i−1 and i−2. The same idea appears in knapsack (`dp[i][w]` uses row i−1) and in Floyd–Warshall (each round uses the distances of the previous round). Using previous results is what makes DP fast.
 
@@ -2507,6 +3009,8 @@
    | Dynamic programming | Store and reuse subproblem results | Fibonacci, knapsack, LCS, Floyd–Warshall |
    | Backtracking | Try, and undo bad choices | N-Queens, Sudoku |
 
+   </details>
+
 11. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
    a. Dijkstra Algorithm  
    b. Kruskal's Algorithm  
@@ -2514,7 +3018,11 @@
    d. None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** Dijkstra's, Kruskal's and Prim's algorithms are all *greedy* algorithms, not dynamic programming.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** Dijkstra's, Kruskal's and Prim's algorithms are all *greedy* algorithms, not dynamic programming.
 
    **Why it is right:** A *greedy* algorithm makes the best-looking choice at each step and never changes it. All three listed algorithms work this way:
 
@@ -2539,6 +3047,8 @@
    | Floyd–Warshall | Dynamic programming | All-pairs shortest path |
    | Huffman coding | Greedy | Optimal prefix codes |
 
+   </details>
+
 12. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) with the highest frequency  
    (b) with the lowest frequency  
@@ -2546,7 +3056,11 @@
    (d) picked arbitrarily
 
    answer: b — with the lowest frequency  
-   explanation: **Correct answer: (b) with the lowest frequency.** Huffman coding always takes the two nodes with the smallest frequencies and merges them into a new node.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) with the lowest frequency.** Huffman coding always takes the two nodes with the smallest frequencies and merges them into a new node.
 
    **Why it is right:** *Huffman coding* is a greedy method that gives short binary codes to frequent characters and long codes to rare ones. The steps are:
 
@@ -2570,6 +3084,8 @@
    - Time complexity: O(n log n) with a min-heap, for n characters.
    - Used in lossless compression (ZIP/DEFLATE, JPEG, MP3 entropy stage).
 
+   </details>
+
 13. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Overlapping SP  
    (b) Optimal substructure  
@@ -2577,7 +3093,11 @@
    (d) Repeated computation of SP
 
    answer: c — Independent SP  
-   explanation: **Correct answer: (c) Independent SP.** Dynamic programming is useful only when subproblems overlap; when subproblems are independent, there is nothing to reuse and divide and conquer is the right tool.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Independent SP.** Dynamic programming is useful only when subproblems overlap; when subproblems are independent, there is nothing to reuse and divide and conquer is the right tool.
 
    **Why it is right:** *Dynamic programming (DP)* saves the answer of each *subproblem* (SP) and reuses it. A problem is suited to DP when:
 
@@ -2600,13 +3120,19 @@
    | Stores results? | No | Yes (memo/table) | No |
    | Example | Merge sort | Fibonacci, LCS, 0/1 knapsack | Huffman, Prim |
 
+   </details>
+
 14. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
    (a) Overlapping sub problems exist  
    (b) problems have optimal substructure and greedy choice property  
    (c) divide and conquer can be applied
 
    answer: b — problems have optimal substructure and greedy choice property  
-   explanation: **Correct answer: (b) problems have optimal substructure and greedy choice property.** A greedy algorithm is guaranteed to be optimal only when both of these properties hold.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) problems have optimal substructure and greedy choice property.** A greedy algorithm is guaranteed to be optimal only when both of these properties hold.
 
    **Why it is right:** A *greedy* algorithm picks the choice that looks best right now and never goes back. That is safe only if:
 
@@ -2625,6 +3151,8 @@
    - Fractional knapsack → greedy works; 0/1 knapsack → greedy fails, use DP.
    - Greedy is usually faster than DP, but correct only for specific problems.
 
+   </details>
+
 ## Algorithm Design Paradigms (9)
 
 ### Algorithm Design Paradigms (5)
@@ -2636,7 +3164,11 @@
    (d) Merge sort
 
    answer: d — Merge sort  
-   explanation: **Correct answer: (d) Merge sort.** Merge sort is an algorithm built on the *divide and conquer* paradigm, while the other options are names of problems, not algorithms.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Merge sort.** Merge sort is an algorithm built on the *divide and conquer* paradigm, while the other options are names of problems, not algorithms.
 
    **Why it is right:** An *algorithm paradigm* (or design technique) is a general strategy for designing algorithms, such as divide and conquer, greedy, dynamic programming or backtracking. Merge sort is a direct use of divide and conquer:
 
@@ -2659,6 +3191,8 @@
    - Merge sort recurrence: T(n) = 2T(n/2) + O(n) → O(n log n).
    - Merge sort is *stable* but not *in-place*; quick sort is in-place but not stable.
 
+   </details>
+
 2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) Greedy approach  
    (খ) Improved binary search  
@@ -2666,7 +3200,11 @@
    (ঘ) Divide and conquer
 
    answer: ঘ — Divide and conquer  
-   explanation: **Correct answer: (ঘ) Divide and conquer.** Quick sort splits the array around a pivot and sorts the two parts separately, which is the divide and conquer technique.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Divide and conquer.** Quick sort splits the array around a pivot and sorts the two parts separately, which is the divide and conquer technique.
 
    **Why it is right:** *Divide and conquer* solves a problem in three steps: divide it into smaller independent parts, solve each part recursively, and combine the results. Quick sort does this:
 
@@ -2691,6 +3229,8 @@
 
    - Both quick sort and merge sort are divide and conquer; quick sort does its work in the *divide* step, merge sort in the *combine* step.
 
+   </details>
+
 3. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
    (ক) Polynomial time  
    (খ) NP Complete  
@@ -2698,7 +3238,11 @@
    (ঘ) NP-Hard
 
    answer: ঘ — NP-Hard  
-   explanation: **Correct answer: (ঘ) NP-Hard.** The Travelling Salesperson Problem (TSP) asks for the shortest tour that visits every city once and comes back to the start. This optimisation problem is NP-Hard.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) NP-Hard.** The Travelling Salesperson Problem (TSP) asks for the shortest tour that visits every city once and comes back to the start. This optimisation problem is NP-Hard.
 
    **Why it is right**
 
@@ -2732,6 +3276,8 @@
    - P ⊆ NP. Whether P = NP is still unsolved.
    - TSP with dynamic programming (Held–Karp) runs in $O(n^2 2^n)$.
 
+   </details>
+
 4. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Fibonacci series  
    (খ) Tower of Hanoi  
@@ -2739,7 +3285,11 @@
    (ঘ) Both (ক) and (খ)
 
    answer: গ — None of (ক) and (খ)  
-   explanation: **Correct answer: (গ) None of (ক) and (খ).** Both the Fibonacci series and the Tower of Hanoi can be written without recursion, using loops (and a stack if needed).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) None of (ক) and (খ).** Both the Fibonacci series and the Tower of Hanoi can be written without recursion, using loops (and a stack if needed).
 
    **Why it is right**
 
@@ -2769,6 +3319,8 @@
    - *Tail recursion* (recursive call is the last statement) can be turned into a loop by the compiler.
    - The Ackermann function is the classic example that is not *primitive recursive*, but even it can be computed with loops and an explicit stack.
 
+   </details>
+
 5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
    a. Merge sort  
    b. Bubble sort  
@@ -2776,7 +3328,11 @@
    d. Both a & c
 
    answer: d — Both a & c  
-   explanation: **Correct answer: d. Both a & c.** Merge sort and Quick sort both break the array into smaller parts, sort each part recursively and then join the results. That is the Divide and Conquer method.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. Both a & c.** Merge sort and Quick sort both break the array into smaller parts, sort each part recursively and then join the results. That is the Divide and Conquer method.
 
    **Why it is right**
 
@@ -2811,6 +3367,8 @@
    - Merge sort recurrence: $T(n) = 2T(n/2) + O(n)$.
    - Other D&C examples: Karatsuba multiplication, closest pair of points, Quickhull.
 
+   </details>
+
 ### Algorithm Fundamentals & Definition (4)
 
 1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
@@ -2820,7 +3378,11 @@
    D) a sequential structure
 
    answer: A — an algorithm  
-   explanation: **Correct answer: A) an algorithm.** An algorithm is a finite list of clear, step-by-step instructions that solves a problem.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) an algorithm.** An algorithm is a finite list of clear, step-by-step instructions that solves a problem.
 
    **Why it is right**
 
@@ -2847,6 +3409,8 @@
    - An algorithm that never stops is not an algorithm (it breaks finiteness).
    - The word comes from the Persian mathematician **Al-Khwarizmi**.
 
+   </details>
+
 2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
    A) An algorithm  
    B) A list  
@@ -2854,7 +3418,11 @@
    D) None of the above
 
    answer: A — An algorithm  
-   explanation: **Correct answer: A) An algorithm.** The step-by-step instructions that solve a problem are called an algorithm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) An algorithm.** The step-by-step instructions that solve a problem are called an algorithm.
 
    **Why it is right**
 
@@ -2880,6 +3448,8 @@
    - "Algorithm" comes from the name of **Al-Khwarizmi**.
    - Efficiency of an algorithm is measured by **time complexity** and **space complexity**.
 
+   </details>
+
 3. **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) An algorithm  
    B) A list  
@@ -2887,7 +3457,11 @@
    D) None of them
 
    answer: A — An algorithm  
-   explanation: **Correct answer: A) An algorithm.** A finite, ordered set of clear steps that solves a problem is called an algorithm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) An algorithm.** A finite, ordered set of clear steps that solves a problem is called an algorithm.
 
    **Why it is right**
 
@@ -2916,6 +3490,8 @@
    - Efficiency is measured with **Big-O notation** for time and space.
    - Common design methods: divide and conquer, greedy, dynamic programming, backtracking, branch and bound.
 
+   </details>
+
 4. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Instructions  
    b. Algorithms  
@@ -2923,7 +3499,11 @@
    d. Debugging
 
    answer: b — Algorithms  
-   explanation: **Correct answer: b. Algorithms.** The ordered sequence of steps that a computer follows to solve a problem is called an algorithm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Algorithms.** The ordered sequence of steps that a computer follows to solve a problem is called an algorithm.
 
    **Why it is right**
 
@@ -2950,6 +3530,8 @@
    - **Program** = algorithm written in a programming language.
    - **Bug** = error in a program; **debugging** = removing it.
 
+   </details>
+
 ## Complexity & Analysis (9)
 
 1. **Which sorting algorithm has an average time complexity of O(nlog n)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
@@ -2959,7 +3541,11 @@
    (d) Linear search
 
    answer: c — Merge sort  
-   explanation: **Correct answer: (c) Merge sort.** Merge sort keeps halving the array and then merges the halves, so its average (and worst) time is $O(n \log n)$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Merge sort.** Merge sort keeps halving the array and then merges the halves, so its average (and worst) time is $O(n \log n)$.
 
    **Why it is right**
 
@@ -2984,6 +3570,8 @@
 
    - No comparison-based sort can beat $O(n \log n)$ in the worst case.
 
+   </details>
+
 2. **What is the time complexity of binary search?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
     ক) O(n)  
     খ) O(n^2)  
@@ -2991,7 +3579,11 @@
     ঘ) O(1)
 
    answer: গ — O(\log n)  
-   explanation: **Correct answer: (গ) O(log n).** Binary search cuts the search range in half at every step, so it needs only about $\log_2 n$ steps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) O(log n).** Binary search cuts the search range in half at every step, so it needs only about $\log_2 n$ steps.
 
    **Why it is right**
 
@@ -3023,6 +3615,8 @@
    - Searching in a balanced BST is also $O(\log n)$; in a skewed BST it becomes $O(n)$.
    - Middle index: `mid = low + (high - low) / 2` avoids integer overflow.
 
+   </details>
+
 3. **_____ method is often used to prove lower bounds in sorting.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
    (a) Recursion tree  
    (b) Master theorem  
@@ -3030,7 +3624,11 @@
    (d) Dynamic programming
 
    answer: c — Decision tree  
-   explanation: **Correct answer: (c) Decision tree.** The decision tree model is used to prove that any comparison-based sort needs at least $\Omega(n \log n)$ comparisons in the worst case.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Decision tree.** The decision tree model is used to prove that any comparison-based sort needs at least $\Omega(n \log n)$ comparisons in the worst case.
 
    **Why it is right**
 
@@ -3058,6 +3656,8 @@
    - To sort 3 elements: $3! = 6$ leaves, so at least $\lceil \log_2 6 \rceil = 3$ comparisons are needed in the worst case.
    - Recursion tree, substitution and the Master theorem are the three ways to solve recurrences.
 
+   </details>
+
 4. **Which of the following runs the fastest?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) O(log(n))  
    (b) O(n)  
@@ -3065,7 +3665,11 @@
    (d) O()
 
    answer: a — O(log(n))  
-   explanation: **Correct answer: (a) O(log(n)).** Among the readable options, $O(\log n)$ grows the slowest, so that algorithm finishes fastest for large n.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) O(log(n)).** Among the readable options, $O(\log n)$ grows the slowest, so that algorithm finishes fastest for large n.
 
    **Why it is right**
 
@@ -3097,6 +3701,8 @@
    - $O(n)$: linear search; $O(n \log n)$: merge sort, heap sort.
    - $O(n^2)$: bubble, selection, insertion sort; $O(2^n)$: naive recursive Fibonacci.
 
+   </details>
+
 5. **The time taken by NP-class sorting algorithm is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
    (a) O (1)  
    (b) O (log n)  
@@ -3104,7 +3710,11 @@
    (d) O(n)
 
    answer: c — O(n²)  
-   explanation: **Correct answer: (c) O(n²)** (as per the exam key). The question's wording is non-standard: sorting is actually a **P** problem, and simple sorting algorithms take polynomial time $O(n^2)$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) O(n²)** (as per the exam key). The question's wording is non-standard: sorting is actually a **P** problem, and simple sorting algorithms take polynomial time $O(n^2)$.
 
    **Why it is right**
 
@@ -3133,6 +3743,8 @@
    - Bubble / selection / insertion sort: $O(n^2)$; merge / heap sort: $O(n \log n)$.
    - P ⊆ NP; whether P = NP is still an open question.
 
+   </details>
+
 6. **The Θ notation in asymptotic evaluation represents—** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Best case  
    b) Base case  
@@ -3140,7 +3752,11 @@
    d) Worst case
 
    answer: c — Average case  
-   explanation: **Correct answer: c) Average case.** Θ (Theta) gives a *tight bound* – the running time is bounded from above and below by the same function – and exam keys (and GeeksforGeeks) link it to average-case analysis.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Average case.** Θ (Theta) gives a *tight bound* – the running time is bounded from above and below by the same function – and exam keys (and GeeksforGeeks) link it to average-case analysis.
 
    **Why it is right**
 
@@ -3174,6 +3790,8 @@
    - If $f(n) = O(g(n))$ and $f(n) = \Omega(g(n))$, then $f(n) = \Theta(g(n))$.
    - Merge sort is $\Theta(n \log n)$ in every case.
 
+   </details>
+
 7. **What is time complexity of Huffman coding?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [nipu bhai mcq clouditorg exam]*  
    A) O(n)  
    B) O(n log n)  
@@ -3181,7 +3799,11 @@
    D) O(n²)
 
    answer: B — O(n log n)  
-   explanation: **Correct answer: B) O(n log n).** Huffman coding builds its tree with a min-heap: it does about n heap operations, and each one costs $O(\log n)$, so the total is $O(n \log n)$ (n = number of unique characters).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) O(n log n).** Huffman coding builds its tree with a min-heap: it does about n heap operations, and each one costs $O(\log n)$, so the total is $O(n \log n)$ (n = number of unique characters).
 
    **Why it is right**
 
@@ -3210,6 +3832,8 @@
    - Number of internal nodes in the tree = n − 1.
    - Other greedy algorithms: Prim's and Kruskal's MST, Dijkstra, fractional knapsack, activity selection.
 
+   </details>
+
 8. **Two main measures for the efficiency of an algorithm are?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
    A) Processor and memory  
    B) complexity and capacity  
@@ -3217,7 +3841,11 @@
    D) Data and space
 
    answer: C — Time and space  
-   explanation: **Correct answer: C) Time and space.** The efficiency of an algorithm is measured by how much **time** it takes and how much **memory (space)** it uses, both as a function of the input size n.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Time and space.** The efficiency of an algorithm is measured by how much **time** it takes and how much **memory (space)** it uses, both as a function of the input size n.
 
    **Why it is right**
 
@@ -3245,6 +3873,8 @@
    - *In-place* algorithm = uses only $O(1)$ extra space.
    - Analysis done before coding (on the algorithm) is *a priori*; measuring the running program is *a posteriori*.
 
+   </details>
+
 9. **What will be the time complexity of the following algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    ```c
    sum = 0;
@@ -3257,7 +3887,11 @@
    (d) O(n log n)
 
    answer: d — O(n log n)  
-   explanation: **Correct answer: (d) O(n log n).** The outer loop doubles `i` each time, so it runs about $\log_2 n$ times; the inner loop runs n times for each of those; total $n \log n$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) O(n log n).** The outer loop doubles `i` each time, so it runs about $\log_2 n$ times; the inner loop runs n times for each of those; total $n \log n$.
 
    **Why it is right**
 
@@ -3294,6 +3928,8 @@
    | outer `i*=2`, inner `j` up to `i` | $O(n)$ (1+2+4+…+n ≈ 2n) |
    | `for (i=1; i*i<=n; i++)` | $O(\sqrt{n})$ |
 
+   </details>
+
 ## NP-Completeness & Computability (1)
 
 1. **Travelling Salesperson Problem is an example of-** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
@@ -3303,7 +3939,11 @@
    (d) NP-Hard
 
    answer: b — NP-Complete  
-   explanation: **Correct answer: (b) NP-Complete.** The Travelling Salesperson Problem (TSP) - find the shortest route that visits every city exactly once and comes back home - is the textbook example of an NP-Complete problem, when it is asked as a yes/no (decision) question.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) NP-Complete.** The Travelling Salesperson Problem (TSP) - find the shortest route that visits every city exactly once and comes back home - is the textbook example of an NP-Complete problem, when it is asked as a yes/no (decision) question.
 
    **Why it is right**
 
@@ -3328,3 +3968,5 @@
    - Classic NP-Complete problems: 3-SAT, vertex cover, clique, Hamiltonian cycle, subset sum, graph colouring (k ≥ 3), 0/1 knapsack (decision).
    - The **Halting problem** is NP-Hard but not in NP (it is undecidable).
    - If any NP-Complete problem gets a polynomial algorithm, then P = NP.
+
+   </details>
