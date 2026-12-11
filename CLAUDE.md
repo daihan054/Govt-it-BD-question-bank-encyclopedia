@@ -1,13 +1,14 @@
 # Rule 1 (formatting)
 Jekuno md file e formatting nicher rules follow korbe:
-1) md file er topic hobe heading1 (#) , topic er niche subtopic hobe heading2 (##), subtopic er niche question hobe heading 3 (###).
+1) md file er topic hobe heading1 (#) , topic er niche subtopic hobe heading2 (##), subtopic er niche question hobe heading 3 (###). Question er leading and traling e bold korar jonno j asterick (**) ase shegula shorate hobe. Question er style hobe heading style jeta bollam.
 For instance:
 # TopicName
 ## Subtopic name
 ### question 1?
 answer/options
 
-2) md file er topic hobe heading1 (#), jodi subtopic na thake direct question thake tobe question hobe heading2 (##).
+2) md file er topic hobe heading1 (#), jodi subtopic na thake direct question thake tobe question hobe heading2 (##). Question er leading and traling e bold korar jonno j asterick (**) ase shegula shorate hobe. Question er style hobe heading style jeta bollam.
+
 For instance:
 # TopicName
 ## Question 1 ?
