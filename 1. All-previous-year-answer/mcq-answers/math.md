@@ -5525,6 +5525,8 @@
    - (খ) ১০.০৯ — the decimal point is in the wrong place (and 4.006 ÷ 4 = 1.0015, not 1.009).
    - (গ) ১০০.৯ — close in size but wrong; 0.04 × 100.9 = 4.036, not 4.006.
 
+   Note: an older aptitude-book version of this sum uses **4.036** ÷ 0.04, which gives exactly 100.9 (option গ). The printed number here is 4.006, so with the question as printed the answer is (ঘ).
+
    **Remember for the exam**
 
    - Dividing by 0.1 = × 10; by 0.01 = × 100; by 0.04 = × 25.
