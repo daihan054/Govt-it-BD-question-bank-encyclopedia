@@ -401,7 +401,7 @@
    answer: D — All of these  
    explanation: **Correct answer: D) All of these.** iAWSManager was an iPhone app for managing Amazon Web Services, and it could control EC2 instances, Elastic Load Balancers (ELB) and SQS queues.
 
-   **Why it is right:** Early iPhone apps for AWS let an administrator check and control cloud resources from a phone instead of a laptop. The cloud-computing textbook this question comes from lists iAWSManager as able to manage all three services named here. Amazon's own official mobile app (AWS Console) later offered the same kind of control.
+   **Why it is right:** Early iPhone apps for AWS let an administrator check and control cloud resources from a phone instead of a laptop. No web page about iAWSManager itself survives, so this follows the exam key. It fits what such apps did: Amazon's own official mobile app (AWS Console) manages EC2, Elastic Load Balancing and SQS from a phone.
 
    **What each service is:**
    - **EC2 (Elastic Compute Cloud)** – rents virtual servers in the cloud. This is IaaS.
