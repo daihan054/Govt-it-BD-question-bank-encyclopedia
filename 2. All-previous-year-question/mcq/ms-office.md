@@ -21,7 +21,7 @@
    (c) +  
    (d) =
 
-2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 475 (ET: BUET)]*
 
 3. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
@@ -119,13 +119,13 @@
 
 ### English Language & Literature (2)
 
-1. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+1. **Find the correctly spelt word** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    a) aggrandize  
    b) aggrandiize  
    c) aggrandice  
    d) aggrandise
 
-2. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+2. **The most famous romantic poet of English literature is-** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    a. John Dryden  
    b. Alexander Pope  
    c. William Wordsworth  
@@ -133,7 +133,7 @@
 
 ### General Computer & OS Knowledge (1)
 
-1. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+1. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (a) MS Word  
    (b) Google Chrome  
    (c) Operating System  

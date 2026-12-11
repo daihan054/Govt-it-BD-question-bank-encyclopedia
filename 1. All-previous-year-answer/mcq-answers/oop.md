@@ -215,7 +215,7 @@
 
    </details>
 
-6. **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+6. **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 512 (ET: ANZA)]*  
    **submarine.dive (depth); What can you say for sure?**  
    (a) depth must be an int  
    (b) dive must be the name of an instance field  
@@ -247,7 +247,7 @@
 
    </details>
 
-7. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
+7. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)]*  
    (a) A reference variable  
    (b) A method variable  
    (c) An instance variable  
@@ -444,7 +444,7 @@
 
    </details>
 
-12. **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*  
+12. **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 346 (ET: ANZA)]*  
    a) Extended  
    b) Implemented  
    c) Overridden  
@@ -495,7 +495,7 @@ public class main\{
 
     \}
 
-\}** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*
+\}** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 346 (ET: ANZA)]*
    a) The program will cause an runtime exception because the variable “i” was not initialized.
    b) The program will cause an compile error because the object “t” was not initialized.
    c) 0
@@ -4337,7 +4337,7 @@ public class main\{
 
    </details>
 
-9. **We have a library and library has number of books. Each book has a title, an ISBN number, and an author. You are asked to design a software system for managing a library. The system should be able to keep track of the total number of books in the library and the number of books that have been borrowed.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 383]]*
+9. **We have a library and library has number of books. Each book has a title, an ISBN number, and an author. You are asked to design a software system for managing a library. The system should be able to keep track of the total number of books in the library and the number of books that have been borrowed.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 383 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5022,7 +5022,7 @@ public class main\{
 
    </details>
 
-2. **(b) Class C has some features. Class D uses all features of Class C and has some extra features of its own. Identify the concept used here in Object-Oriented Programming (OOP) and explain with an example.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 230]]*
+2. **(b) Class C has some features. Class D uses all features of Class C and has some extra features of its own. Identify the concept used here in Object-Oriented Programming (OOP) and explain with an example.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 230]*
 
    <details>
    <summary><b>Explanation</b></summary>

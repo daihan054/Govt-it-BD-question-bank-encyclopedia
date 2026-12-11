@@ -100,19 +100,19 @@
    (c) Bitwise OR with 0000 1111  
    (d) Bitwise XOR with 0000 1111
 
-15. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?** *[Senior Officer (IT) 2025 nipu bhai mcq 226], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
+15. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?** *[Senior Officer (IT) 2025 nipu bhai mcq 226], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 214]*  
    (a) 0111 1111 and 1111 1110  
    (b) 0111 1111 and 0111 1110  
    (c) 1000 0000 and 0111 0000  
    (d) 1111 1111 and 1111 1111
 
-16. **For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?** *[Senior Officer (IT) 2025 nipu bhai mcq 227], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
+16. **For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?** *[Senior Officer (IT) 2025 nipu bhai mcq 227], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 216]*  
    (a) Bitwise AND with 7  
    (b) Bitwise AND with 248  
    (c) Bitwise OR with 8  
    (d) Bitwise OR with 15
 
-17. **(123.4)_\{10\} = ()_\{16\}?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
+17. **(123.4)_\{10\} = ()_\{16\}?** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 219]*  
    (a) (7B.4)_\{16\}  
    (b) (7B.6)_\{16\}  
    (c) (7B.8)_\{16\}  
@@ -505,13 +505,13 @@
    (c) OR  
    (d) NOT
 
-6. **What is the lowest number of NAND gates required to make in inverter?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+6. **What is the lowest number of NAND gates required to make in inverter?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
    (a) 1  
    (b) 2  
    (c) 3  
    (d) 4
 
-7. **৩ ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট ০ হলে আউটপুট কত?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+7. **৩ ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট ০ হলে আউটপুট কত?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. ০  
    খ. ১  
    গ. ৩  
@@ -643,11 +643,11 @@
    (c) Distributive Theorem  
    (d) Complement Theorem
 
-4. **(b) Simplify using K-map. F(A,B,C) = A'BC' + A'BC + AB'C' + AB'C + ABC' + ABC** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 231]]*
+4. **(b) Simplify using K-map. F(A,B,C) = A'BC' + A'BC + AB'C' + AB'C + ABC' + ABC** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 231]*
 
 5. **What is the simplified form of ((A' + C) · (B + D'))'?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
 
-6. **In a 3-input logic circuit (inputs A, B, and** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 436]]*  
+6. **In a 3-input logic circuit (inputs A, B, and** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 436 (ET: JOCL)]*  
    C) , the output F is 1 if at least two or all three inputs are  
    1.  
    (a) Construct the truth table.  
@@ -749,7 +749,7 @@
    (c) Inputs  
    (d) None of the above
 
-6. **In which flip flop the present input will be the next output?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499-500]]*  
+6. **In which flip flop the present input will be the next output?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499-500 (ET: ANZA)]*  
    (a) S-R  
    (b) J-K  
    (c) D  
@@ -834,19 +834,19 @@
    (c) 4  
    (d) 5
 
-4. **How many select line would be there if the inputs of a MUX are 8?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+4. **How many select line would be there if the inputs of a MUX are 8?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
    (a) 2  
    (b) 3  
    (c) 4  
    (d) 5
 
-5. **A decoder has four input lines. How many output lines will be there?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+5. **A decoder has four input lines. How many output lines will be there?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
    (a) 4  
    (b) 8  
    (c) 16  
    (d) 32
 
-6. **নিম্নে অঙ্কিত 4x1 Multiplexer এর আউটপুট লিখুন।** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 477]]*
+6. **নিম্নে অঙ্কিত 4x1 Multiplexer এর আউটপুট লিখুন।** *[Petrobangla Sub-Assistant Engineer 07.06.2024 bitbox it book 477 (ET: BUET)]*
 
 7. **Which of the following is a combinational circuit?** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Counter  
@@ -856,25 +856,25 @@
 
 ## Digital Logic & Number Systems (4)
 
-1. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal? [ একটি 32-bit register-এ থাকা hexadecimal মান ABCD কে logically right shift করা হলো 2 bit। তাহলে resulting hexadecimal মান কোনটি হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
+1. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal? [ একটি 32-bit register-এ থাকা hexadecimal মান ABCD কে logically right shift করা হলো 2 bit। তাহলে resulting hexadecimal মান কোনটি হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 212]*  
    (a) 2AF3  
    (b) 6AF3  
    (c) AF34  
    (d) EAF3
 
-2. **Which of the following is the Octal equivalent of the hexadecimal number 7B5? [ নিচের হেক্সাডেসিমাল সংখ্যা 7B5-এর সমতুল্য অক্টাল সংখ্যা কী হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
+2. **Which of the following is the Octal equivalent of the hexadecimal number 7B5? [ নিচের হেক্সাডেসিমাল সংখ্যা 7B5-এর সমতুল্য অক্টাল সংখ্যা কী হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 216]*  
    (a) 735  
    (b) 7551  
    (c) 3665  
    (d) 7561
 
-3. **What is the result of the binary sum?[ নিচের বাইনারি যোগফলের ফলাফল কত? ] 10101 + 1011** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
+3. **What is the result of the binary sum?[ নিচের বাইনারি যোগফলের ফলাফল কত? ] 10101 + 1011** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
    (a) 10000  
    (b) 101010  
    (c) 100000  
    (d) 111100
 
-4. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+4. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (a) Decimal  
    (b) Octal  
    (c) Binary  

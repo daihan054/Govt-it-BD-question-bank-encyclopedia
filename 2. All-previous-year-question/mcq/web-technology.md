@@ -273,9 +273,9 @@
    (c) JavaScript  
    (d) ASP.NET
 
-2. **(a) Write a JavaScript function to validate an email.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
+2. **(a) Write a JavaScript function to validate an email.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 236]*
 
-3. **a) JS Query তে Ajax কেন ব্যবহার করা হয়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 449]]*
+3. **a) JS Query তে Ajax কেন ব্যবহার করা হয়?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 449 (ET: BUET)]*
 
 4. **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    A) <head>  

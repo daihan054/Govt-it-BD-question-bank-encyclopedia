@@ -50,7 +50,7 @@
 
 int f(int \*a, int n)\{
 
-    if (n <=** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 311]]*
+    if (n <=** *[BREB Assistant Programmer 21.12.2025 bitbox it book 311]*
    0) return 0;
 
     else if (\*a % 2 ==
@@ -73,7 +73,7 @@ int main ()\{
 
 \}
 
-4. **(a) Find the output of this program.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 230]]*
+4. **(a) Find the output of this program.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 230]*
 
 5. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
    ```cpp
@@ -109,7 +109,7 @@ int main ()\{
    (c) 25  
    (d) 5
 
-7. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+7. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 511 (ET: ANZA)]*
    ```c
    int main() {
    int x = 107;
@@ -123,7 +123,7 @@ int main ()\{
    (c) k, Q  
    (d) Q, K
 
-8. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+8. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 511 (ET: ANZA)]*
    ```c
    int main() {
    int data [2][3][2]={0,1,2,3,4,5,6,7,8,9,10,11};
@@ -137,7 +137,7 @@ int main ()\{
    (c) 6  
    (d) 11
 
-9. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*
+9. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 509 (ET: ANZA)]*
    ```c
    int main() {
    int x=20, y=10, z=5;
@@ -150,7 +150,7 @@ int main ()\{
    (c) 0  
    (d) 1
 
-10. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509-510]]*
+10. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 509-510 (ET: ANZA)]*
    ```c
    int main() {
    double k=0;
@@ -164,7 +164,7 @@ int main ()\{
    (c) muli is printed twice  
    (d) muli is printed thrice
 
-11. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*
+11. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 510 (ET: ANZA)]*
    ```c
    int main() {
    int i,j, count;
@@ -182,7 +182,7 @@ int main ()\{
    (c) 10  
    (d) 25
 
-12. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+12. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 511 (ET: ANZA)]*
    ```c
    int main() {
    int i= 11, j = 3;
@@ -210,7 +210,7 @@ int main ()\{
    c) 57.000000  
    d) The program has errors and will not run.
 
-14. **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*
+14. **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*
    ```c
    #include <stdio.h>
    int main() {
@@ -226,7 +226,7 @@ int main ()\{
    (C) 4 4 4 4  
    (D) 0 0 0 0
 
-15. **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*
+15. **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*
    ```c
    #include <stdio.h>
    int main() {
@@ -249,7 +249,7 @@ int main() \{
 
     int a = 5\*p+5.0;
 
-    printf("%d\\n",** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*
+    printf("%d\\n",** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 346 (ET: ANZA)]*
    a) ;
 
     return 0;
@@ -753,7 +753,7 @@ int main() \{
    c) The loop condition must always be false for the loop to execute.  
    d) The "do while" loop and "while" loop have identical behavior in all cases.
 
-7. **Write a C program to check whether a given integer is a palindrome number or not.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 381-382]]*
+7. **Write a C program to check whether a given integer is a palindrome number or not.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 381-382 (ET: BUET)]*
 
 8. **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** break statement
@@ -1112,7 +1112,7 @@ int main() \{
 
 ## Arrays & Functions (19)
 
-1. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450-451]]*
+1. **c) একটি Array তে সংখ্যক n পুর্নসংখ্যা রয়েছে, সেখান থেকে সর্বোচ্চবার রয়েছে এমন সংখ্যা বের করার জন্য পছন্দমত ভাষায় কোড লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 450-451 (ET: BUET)]*
 
 2. **Which of the following correctly accesses the seventh element stored in arr, an array with 100 elements?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    a) arr[6]  
@@ -1368,25 +1368,25 @@ int main() \{
 
 ### Programming & OOP Concepts (11)
 
-1. **Which of the following is used to restrict access to certain details of an object in OOP? [ OOP-এ কোনটি object-এর কিছু বিস্তারিত তথ্য অ্যাক্সেস সীমিত করতে ব্যবহৃত হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+1. **Which of the following is used to restrict access to certain details of an object in OOP? [ OOP-এ কোনটি object-এর কিছু বিস্তারিত তথ্য অ্যাক্সেস সীমিত করতে ব্যবহৃত হয়?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 218]*  
    (a) Polymorphism  
    (b) Inheritance  
    (c) Abstraction  
    (d) Encapsulation
 
-2. **Which for loop has range of similar indexes of ‘i’ used in for(i=0; i<n; i++)?[ for(i=0; i<n; i++) লুপের সমান ইনডেক্স রেঞ্জ নিচের কোন লুপটিতে ব্যবহৃত হয়েছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
+2. **Which for loop has range of similar indexes of ‘i’ used in for(i=0; i<n; i++)?[ for(i=0; i<n; i++) লুপের সমান ইনডেক্স রেঞ্জ নিচের কোন লুপটিতে ব্যবহৃত হয়েছে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 508 (ET: ANZA)]*  
    (a) for (i=n; i>0; i--)  
    (b) for (i=n-1; i>0; i--)  
    (c) for (i=0; i=0; i--)  
    (d) for (i=n-1; i>=0; i--)
 
-3. **A collection of objects that use common structure and a common behavior is known as—[ একই কাঠামো এবং একই আচরণ ব্যবহার করে এমন অবজেক্টের সংগ্রহকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
+3. **A collection of objects that use common structure and a common behavior is known as—[ একই কাঠামো এবং একই আচরণ ব্যবহার করে এমন অবজেক্টের সংগ্রহকে কী বলা হয়? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 509 (ET: ANZA)]*  
    (a) Object  
    (b) Entity  
    (c) Instance  
    (d) Class
 
-4. **In a doubly linked list, the number of pointers affected in insertion operation will be— [ ডাবলি লিঙ্কড লিস্টে ইনসারশন অপারেশনে কতটি পয়েন্টার প্রভাবিত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
+4. **In a doubly linked list, the number of pointers affected in insertion operation will be— [ ডাবলি লিঙ্কড লিস্টে ইনসারশন অপারেশনে কতটি পয়েন্টার প্রভাবিত হয়? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
    (A) 5  
    (B) 0  
    (C) 1  
@@ -1593,20 +1593,20 @@ int main() \{
 
 ## Storage Classes & Scope (4)
 
-1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
    (A) auto  
    (B) register  
    (C) static  
    (D) extern  
    (E) volatile
 
-2. **In C, static storage class cannot be used with:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+2. **In C, static storage class cannot be used with:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (A) Global variabl  
    (B) Function parameter  
    (C) Function name  
    (D) Local variable
 
-3. **Which of the following storage classes have global visibility in C/C++?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+3. **Which of the following storage classes have global visibility in C/C++?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (A) Auto  
    (B) Extern  
    (C) Static  

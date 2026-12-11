@@ -15,7 +15,7 @@
 
 ## Bangladesh Affairs (221)
 
-1. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+1. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) 798th World Heritage Site  
    (b) 997th World Heritage Site  
    (c) 879th World Heritage Site  
@@ -44,7 +44,7 @@
 
    </details>
 
-2. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+2. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ফজলুর রহমান  
    খ) ইউসুফ আলী  
    গ) তাজউদ্দিন আহমেদ  
@@ -81,7 +81,7 @@
 
    </details>
 
-3. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+3. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
    (a) Bangladesh is a lower middle-income country.  
    (b) Bangladesh is an upper middle-income country.  
    (c) Bangladesh is a low-income country.  
@@ -6980,7 +6980,7 @@
 
 ## International Affairs (158)
 
-1. **** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+1. **** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
    (02)  
    (খ) দুটি মহাদেশের অংশ এমন একটি দেশের নাম লিখুন।  
@@ -7011,7 +7011,7 @@
 
    </details>
 
-2. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+2. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499 (ET: ANZA)]*  
    (a) Elon Musk  
    (b) Eric Yuan  
    (c) Ray Tomlinson  
@@ -7043,7 +7043,7 @@
 
    </details>
 
-3. **What is the name of the data center that EU unveils to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+3. **What is the name of the data center that EU unveils to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499 (ET: ANZA)]*  
    (a) Tulip  
    (b) Metro  
    (c) Game Changer  
@@ -7072,7 +7072,7 @@
 
    </details>
 
-4. **Martin Cooper is known for his invention of—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+4. **Martin Cooper is known for his invention of—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499 (ET: ANZA)]*  
    (a) Digital Camera  
    (b) X-ray  
    (c) Solar Energy  
@@ -7104,7 +7104,7 @@
 
    </details>
 
-5. **বেথেলহাম কোথায় অবস্থিত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+5. **বেথেলহাম কোথায় অবস্থিত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) তেহরান  
    খ) থাইল্যান্ড  
    গ) ফিলিস্তিন  
@@ -7137,7 +7137,7 @@
 
    </details>
 
-6. **The Mona Lisa portrait was painted by Leonardo da Vinci in the-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+6. **The Mona Lisa portrait was painted by Leonardo da Vinci in the-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
    (a) 15th century  
    (b) 14th century  
    (c) 16th century  
@@ -7167,7 +7167,7 @@
 
    </details>
 
-7. **Who wrote the book 'Politics'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+7. **Who wrote the book 'Politics'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
    a) Aristotle  
    (b) Socrates  
    (c) Plato  
@@ -7198,7 +7198,7 @@
 
    </details>
 
-8. **Pythagoras was a Greek-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+8. **Pythagoras was a Greek-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
    (a) Philosopher  
    (b) Mathematician  
    (c) Accountant  
@@ -7229,7 +7229,7 @@
 
    </details>
 
-9. **What is the name of American built spacecraft landed in the lunar's southern polar region of February 22, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+9. **What is the name of American built spacecraft landed in the lunar's southern polar region of February 22, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
    (a) Apollo-17  
    (b) Odysseus  
    (c) Chandrayaan-3  
@@ -8482,7 +8482,7 @@
 
    </details>
 
-46. **When will Bangladesh exit from the LDC category?[ বাংলাদেশ কখন LDC ক্যাটাগরি থেকে বের হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+46. **When will Bangladesh exit from the LDC category?[ বাংলাদেশ কখন LDC ক্যাটাগরি থেকে বের হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) 2024  
    (b) 2025  
    (c) 2026  
@@ -8509,7 +8509,7 @@
 
    </details>
 
-47. **The documentary film based on the liberation war, ‘Rupali Shoikot’ was directed by— [ মুক্তিযুদ্ধভিত্তিক ডকুমেন্টারি ‘রুপালি সৈকত’ পরিচালনা করেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+47. **The documentary film based on the liberation war, ‘Rupali Shoikot’ was directed by— [ মুক্তিযুদ্ধভিত্তিক ডকুমেন্টারি ‘রুপালি সৈকত’ পরিচালনা করেছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) Alamgir Kabir  
    (b) Tanvir Mokammel  
    (c) Zahir Raihan  
@@ -8540,7 +8540,7 @@
 
    </details>
 
-48. **The highest densely populated country of the world is— [ বিশ্বের সবচেয়ে ঘনবসতি দেশ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+48. **The highest densely populated country of the world is— [ বিশ্বের সবচেয়ে ঘনবসতি দেশ কোনটি? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) Bangladesh  
    (b) China  
    (c) Monaco  
@@ -8568,7 +8568,7 @@
 
    </details>
 
-49. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+49. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) Japan  
    (b) France  
    (c) United Kingdom  
@@ -8602,7 +8602,7 @@
 
    </details>
 
-50. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
+50. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 486 (ET: BUET)]*  
    i. ওজোন দিবস কত তারিখ?  
    ii. বিশ্ব সাক্ষরতা দিবস কত তারিখ?  
    iii. জার্মানির বর্তমান চ্যান্সেলর এর নাম কি?  
@@ -8635,7 +8635,7 @@
 
    </details>
 
-51. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+51. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ৫  
    খ) ৭  
    গ) ৯  
@@ -8665,7 +8665,7 @@
 
    </details>
 
-52. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+52. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) সত্যজিত রায়  
    খ) জহির রায়হান  
    গ) সুকুমার সেন  
@@ -8692,7 +8692,7 @@
 
    </details>
 
-53. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+53. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ১  
    খ) ২  
    গ) ৩  
@@ -8823,7 +8823,7 @@
 
    </details>
 
-57. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+57. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. লাইবেরিয়া  
    খ. নামিবিয়া  
    গ. ভুটান  
@@ -11359,7 +11359,7 @@
    (c) Portuguese  
    (d) Spanish
 
-**বিশ্ব শরণার্থী দিবস কোনটি** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**বিশ্ব শরণার্থী দিবস কোনটি** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. ৫ জুন
    খ. ২১ জুন
    গ. ২৫ জুন
@@ -11374,7 +11374,7 @@
 
    </details>
 
-**আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট অবস্থিত-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট অবস্থিত-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. টোকিও
    খ. ম্যানিলা
    গ. নয়াদিল্লি
@@ -11389,7 +11389,7 @@
 
    </details>
 
-**মার্কিন প্রেসিডেন্ট 'ডোনাল্ড ট্রাম্প' কততম প্রেসিডেন্ট?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**মার্কিন প্রেসিডেন্ট 'ডোনাল্ড ট্রাম্প' কততম প্রেসিডেন্ট?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. ৪৩ তম
    খ. ৪৭তম
    গ. ৪৮তম
@@ -11404,7 +11404,7 @@
 
    </details>
 
-**বাংলাদেশের জাতীয় প্রতীকের ডিজাইনার কে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**বাংলাদেশের জাতীয় প্রতীকের ডিজাইনার কে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. জয়নুল আবেদীন
    খ. কামরুল হাসান
    গ. নভেরা আহমেদ
@@ -11419,7 +11419,7 @@
 
    </details>
 
-**বাংলাদেশ স্ট্রিট কোথায় অবস্থিত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**বাংলাদেশ স্ট্রিট কোথায় অবস্থিত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. সিয়েরালিওন
    খ. লাইবেরিয়া
    গ. তানজানিয়া
@@ -11434,7 +11434,7 @@
 
    </details>
 
-**প্রফেসর ড. মুহাম্মদ ইউনুস কত সালে নোবেল পুরষ্কার লাভ** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**প্রফেসর ড. মুহাম্মদ ইউনুস কত সালে নোবেল পুরষ্কার লাভ** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. ২০০৬
    খ. ২০০৭
    গ. ২০০৮
@@ -11449,7 +11449,7 @@
 
    </details>
 
-**খ্রিস্টান ধর্মের ধর্মীয় গুরু পোপ ফ্রান্সিস মারা যান--** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**খ্রিস্টান ধর্মের ধর্মীয় গুরু পোপ ফ্রান্সিস মারা যান--** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. ২০ এপ্রিল ২০২৫
    খ. ২১ এপ্রিল ২০২৫
    গ ২২ এপ্রিল ২০২৫
@@ -11464,7 +11464,7 @@
 
    </details>
 
-**বাংলাদেশে পারমাণবিক বিদ্যুৎ কেন্দ্র স্থাপিত হয় –** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**বাংলাদেশে পারমাণবিক বিদ্যুৎ কেন্দ্র স্থাপিত হয় –** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. রামপাল
    খ. মাতারবাড়ি
    গ রুপপুর
@@ -11479,7 +11479,7 @@
 
    </details>
 
-**বর্তমানে দেশে কত শতাংশ বিদ্যুৎ গ্যাসের মাধ্যমে উৎপাদিত হয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**বর্তমানে দেশে কত শতাংশ বিদ্যুৎ গ্যাসের মাধ্যমে উৎপাদিত হয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. ৩৮%
    খ. ৪০%
    গ. ৪৭%
@@ -11494,7 +11494,7 @@
 
    </details>
 
-**ভারত থেকে আমদানিকৃত বিদ্যুৎ HVDC লাইন দেশের কোন জেলা দিয়ে প্রবেশ করেছে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**ভারত থেকে আমদানিকৃত বিদ্যুৎ HVDC লাইন দেশের কোন জেলা দিয়ে প্রবেশ করেছে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. কুমিল্লা
    খ. পঞ্চগড়
    গ. কুড়িগ্রাম
@@ -11509,7 +11509,7 @@
 
    </details>
 
-**বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. সৌর বিদ্যুৎ
    খ. বায়োগ্যাস
    গ. বায়ু বিদ্যুৎ
@@ -11524,7 +11524,7 @@
 
    </details>
 
-**বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. ৭৬৫ কেভি
    খ. ৪০০ কেভি
    গ. ২৩০ কেভি
@@ -12010,7 +12010,7 @@
 
    </details>
 
-5. **তরল পদার্থে তাপ স্থানান্তর প্রক্রিয়ার নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+5. **তরল পদার্থে তাপ স্থানান্তর প্রক্রিয়ার নাম কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. পরিচালন
    খ. পরিবহন
    গ. বিকিরণ
@@ -12040,7 +12040,7 @@
 
    </details>
 
-6. **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+6. **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. ২৭৩± সেন্টিগ্রেড
    খ. -২৭৩± ফারেনহাইট
    গ. ০± সেন্টিগ্রেড
@@ -12069,7 +12069,7 @@
 
    </details>
 
-7. **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+7. **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. মাইক্রোমিটার
    খ. জেনারেটর
    গ. আর্দ্রতামিটার
@@ -12104,7 +12104,7 @@
 
    </details>
 
-8. **আকাশে রংধনু সৃষ্টির কারণ-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+8. **আকাশে রংধনু সৃষ্টির কারণ-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. ধূলিকণা
    খ. বৃষ্টির কণা
    গ. বায়োস্তর
@@ -12135,7 +12135,7 @@
 
    </details>
 
-9. **কোনটি মৌলিক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+9. **কোনটি মৌলিক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. লোহা
    খ. ব্রোঞ্জ
    গ. পানি
@@ -12170,7 +12170,7 @@
 
    </details>
 
-10. **কোনটি চুম্বক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+10. **কোনটি চুম্বক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. পারদ
    খ. কোবাল্ট
    গ. বিসমাথ
@@ -12202,7 +12202,7 @@
 
    </details>
 
-11. **কোন ঋতুতে শব্দ বায়ু মাধ্যমে দ্রুততম চলে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+11. **কোন ঋতুতে শব্দ বায়ু মাধ্যমে দ্রুততম চলে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
    ক. শীতকালে
    খ. গ্রীষ্মকালে
    গ. বর্ষাকালে
@@ -12230,7 +12230,7 @@
 
    </details>
 
-12. **Thalassemia is a hereditary disease affecting— [ থ্যালাসেমিয়া কোন রোগকে প্রভাবিত করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+12. **Thalassemia is a hereditary disease affecting— [ থ্যালাসেমিয়া কোন রোগকে প্রভাবিত করে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) Blood  
    (b) Heart  
    (c) Kidney  
@@ -12293,7 +12293,7 @@
 
    </details>
 
-14. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+14. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. নাপাম  
    খ. নিউট্রন  
    গ. হাইড্রোজেন  
@@ -12330,7 +12330,7 @@
 
    </details>
 
-15. **বিদ্যুৎধারায় সবচেয়ে বেশি প্রচলিত ধাতু কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+15. **বিদ্যুৎধারায় সবচেয়ে বেশি প্রচলিত ধাতু কোনটি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. হাইড্রোজেন  
    খ. তামা  
    গ. কার্বন ডাই-অক্সাইড  
@@ -12359,7 +12359,7 @@
 
    </details>
 
-16. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+16. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. ট্রপোমণ্ডল  
    খ. স্ট্র্যাটোমণ্ডল  
    গ. মেসোমণ্ডল  
@@ -12393,7 +12393,7 @@
 
    </details>
 
-17. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+17. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. মিথেন  
    খ. ইথেন  
    গ. নাইট্রোজেন  
@@ -12425,7 +12425,7 @@
 
    </details>
 
-18. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+18. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. সোডিয়াম কার্বোনেট  
    খ. সোডিয়াম বাই কার্বোনেট  
    গ. ক্যালসিয়াম বাই কার্বোনেট  
@@ -12453,7 +12453,7 @@
 
    </details>
 
-19. **নিউক্লিয়াসে কি থাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+19. **নিউক্লিয়াসে কি থাকে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. নিউট্রন  
    খ. ইলেকট্রন  
    গ. প্রোটন ও নিউট্রন  
@@ -12486,7 +12486,7 @@
 
    </details>
 
-20. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+20. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. লোহিত রক্তকণিকা  
    খ. শ্বেত রক্তকণিকা  
    গ. রক্তরস  
@@ -15071,7 +15071,7 @@
 
 ## Geography & Environment (34)
 
-1. **** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+1. **** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
    (02)  
    (খ) পরিবেশ রক্ষায় কোন ধরনের উৎস হতে বিদ্যুৎ উৎপাদনের মনোযোগ দেয়া আবশ্যক বলে আপনি মনে করেন।  
@@ -15100,7 +15100,7 @@
 
    </details>
 
-2. **Which of the following ecosystem covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+2. **Which of the following ecosystem covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) Desert Ecosystem  
    (b) Grassland Ecosystem  
    (c) Mountain Ecosystem  
@@ -16125,7 +16125,7 @@
 
    </details>
 
-2. **কোন জ্বালানিতে বিদ্যুৎ উৎপাদন খরচ সবচেয়ে বেশি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+2. **কোন জ্বালানিতে বিদ্যুৎ উৎপাদন খরচ সবচেয়ে বেশি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. কয়লা
    খ. তরল জ্বালানি
    গ. গ্যাস
@@ -16159,7 +16159,7 @@
 
    </details>
 
-3. **কোন সংস্থা কর্তৃক বিদ্যুতের ট্যারিফ নির্ধারিত হয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+3. **কোন সংস্থা কর্তৃক বিদ্যুতের ট্যারিফ নির্ধারিত হয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. বিপিডিবি
    খ. পেট্রোবাংলা
    গ. বিইআরসি
@@ -17159,7 +17159,7 @@
 
    </details>
 
-10. **Who is the fastest woman after winning 100 metre sprint titles of the 44th National Athletics Championship held in January, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+10. **Who is the fastest woman after winning 100 metre sprint titles of the 44th National Athletics Championship held in January, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
    (a) Tahmina Rahman  
    (b) Sonia Akhtar  
    (c) Sharifa Khatun  

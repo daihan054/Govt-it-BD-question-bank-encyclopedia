@@ -175,7 +175,7 @@
 
    </details>
 
-5. **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
+5. **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*  
    (a) CFG  
    (b) regular  
    (c) CSG  
@@ -217,7 +217,7 @@
 
    </details>
 
-6. **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
+6. **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*  
    (a) 4  
    (b) 3  
    (c) 2  
@@ -255,7 +255,7 @@
 
    </details>
 
-7. **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
+7. **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 510 (ET: ANZA)]*  
    (a) Delete  
    (b) Pushod  
    (c) Insert  

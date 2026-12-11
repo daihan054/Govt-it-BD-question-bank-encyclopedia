@@ -45,31 +45,31 @@
    c) মৌলিক  
    d) যোগরূঢ়
 
-4. **কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+4. **কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. মুসাফির
    খ. তকদির
    গ. পেরেশান
    ঘ. মজলুম
 
-5. **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+5. **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 492 (ET: ANZA)]*  
    (a) দেশী  
    (b) বিদেশী  
    (c) তৎসম  
    (d) তদ্ভব
 
-6. **অর্থ অনুসারে শব্দ কত প্রকার?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+6. **অর্থ অনুসারে শব্দ কত প্রকার?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    ক) ২  
    খ) ৪  
    গ) ৩  
    ঘ) ৬
 
-7. **"কিন্ডারগার্টেন" কোন ভাষার শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+7. **"কিন্ডারগার্টেন" কোন ভাষার শব্দ?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. জার্মান  
    খ. আরবি  
    গ. ফারসি  
    ঘ. স্প্যানিশ
 
-8. **নিচের কোনটি রূঢ়ি শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+8. **নিচের কোনটি রূঢ়ি শব্দ?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    ক. জলদ  
    খ. প্রবীণ  
    গ. সুহৃদ  
@@ -300,7 +300,7 @@
 
 ### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)
 
-1. **'কপর্দকহীন' অর্থ-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+1. **'কপর্দকহীন' অর্থ-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. বোকা
    খ. নিঃস্ব
    গ. অসহায়
@@ -324,13 +324,13 @@
    গ) রুচি  
    ঘ) অহংকার
 
-5. **'শম' শব্দের অর্থ কি?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+5. **'শম' শব্দের অর্থ কি?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
    (a) সমীরন  
    (b) শব  
    (c) শান্তি  
    (d) সমান
 
-6. **'বর্ষার রূপ ভারি মনোমুগ্ধকর' এখানে 'ভারি' শব্দটি কি অর্থে -** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+6. **'বর্ষার রূপ ভারি মনোমুগ্ধকর' এখানে 'ভারি' শব্দটি কি অর্থে -** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    ক) বেশি ওজন  
    খ) ওজন  
    গ) বেশি  
@@ -342,7 +342,7 @@
    c) নারী  
    d) রাত্রি
 
-8. **"Lyric" শব্দের প্রতিশব্দ-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+8. **"Lyric" শব্দের প্রতিশব্দ-** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. সংগীত  
    খ. সুর  
    গ. গীতি কবিতা  
@@ -505,7 +505,7 @@
 
 ### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (31)
 
-1. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+1. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. বিষমীভবন  
    খ. সমীভবন  
    গ. ব্যঞ্জন বিকৃতি  
@@ -565,7 +565,7 @@
    গ. প-বর্গ  
    ঘ. ক-বর্গ
 
-11. **নিচের কোনটি বাগযন্ত্রের সাহায্যে উচ্চারিত হয়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+11. **নিচের কোনটি বাগযন্ত্রের সাহায্যে উচ্চারিত হয়?** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 492 (ET: ANZA)]*  
    (a) শব্দ  
    (b) বর্ণ  
    (c) ধ্বনি  
@@ -692,31 +692,31 @@
 
 ### বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (20)
 
-1. **কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না কোন বাচ্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+1. **কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না কোন বাচ্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 492 (ET: ANZA)]*  
    (a) ভাববাচ্য  
    (b) কর্তৃবাচ্য  
    (c) কর্মবাচ্য  
    (d) কর্মকর্তৃবাচ্য
 
-2. **নিচের কোনটি শুদ্ধ বাক্য?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+2. **নিচের কোনটি শুদ্ধ বাক্য?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
    (a) ইহার আবশ্যকতা নাই  
    (b) ইহা প্রমাণ হইয়াছে  
    (c) আমি সন্তোষ হইলাম  
    (d) তুমি নির্দোষীন
 
-3. **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব কোন বাক্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+3. **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব কোন বাক্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
    (a) যৌগিক  
    (b) সরল  
    (c) জটিল  
    (d) নির্দেশক
 
-4. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+4. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
    (a) হাইফেন  
    (b) সেমিকোলন  
    (c) ড্যাশ  
    (d) কমা
 
-5. **কোনটি অস্তিবাচক বাক্য-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+5. **কোনটি অস্তিবাচক বাক্য-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
    (a) সে কিছুতেই সন্তুষ্ট নয়  
    (b) দুবারের বেশী ফোন করিনি  
    (c) আমি অন্য কোথাও যাব না  
@@ -728,43 +728,43 @@
    (c) সংলাপের অনুপযোগী  
    (d) শব্দবিন্যাস সুনির্দিষ্ট
 
-**কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+**কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. মুসাফির
    খ. তকদির
    গ. পেরেশান
    ঘ. মজলুম
 
-**নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+**নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. ত্রিভুজ
    খ বৃত্ত
    গ. ডিম্বাকার
    ঘ গোলক
 
-**সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+**সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. ঘাস
    খ. বন
    গ. ঠোঁট
    ঘ ঝোপঝাড়
 
-**সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+**সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. বিড়াল
    খ ক্যাঙ্গারু
    গ. পেঙ্গুইন
    ঘ হাঁস
 
-**নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+**নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. Diagnosis
    খ Rebuild
    গ. Manufacture
    ঘ Postmortem
 
-**নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+**নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. Candid
    খ. Direct
    গ. Forthright
    ঘ. Genuine
 
-**নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+**নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. Kind : Cruel
    খ. Slow : Sluggish
    গ. Stale : Fresh
@@ -1200,49 +1200,49 @@
 
 ## বাংলা সাহিত্য (141)
 
-1. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+1. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 492 (ET: ANZA)]*  
    (a) বুদ্ধদেব বসু  
    (b) বিভূতিভূষণ  
    (c) কর্মবাস  
    (d) জসিমউদ্দীন
 
-2. **‘কালের কলস’ কাব্যগ্রন্থটির রচয়িতা কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+2. **‘কালের কলস’ কাব্যগ্রন্থটির রচয়িতা কে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    ক) আল মাহমুদ  
    খ) শামসুর রহমান  
    গ) শহীদ কাদরী  
    ঘ) রফিক আজাদ
 
-3. **বাংলা গদ্যে প্রথম যতিচিহ্ন ব্যবহার করেন কে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+3. **বাংলা গদ্যে প্রথম যতিচিহ্ন ব্যবহার করেন কে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    ক) প্রমথ চৌধুরী  
    খ) রামমোহন রায়  
    গ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
    ঘ) রামায়ণ
 
-4. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+4. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. মুহম্মদ শহীদুল্লাহ  
    খ. মুহম্মদ এনামুল হক  
    গ. মুহম্মদ মনসুর উদ্দীন  
    ঘ. মুহম্মদ আবদুল হাই
 
-5. **'কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি' এই কবিতাটির রচয়িতা কে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+5. **'কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি' এই কবিতাটির রচয়িতা কে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    ক. জহির রায়হান  
    খ. শামসুর রাহমান  
    গ. মাহবুব-উল-আলম  
    ঘ. সৈয়দ শামসুল হক
 
-6. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+6. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    ক) আবুল ফজল  
    খ) শেখর আহমদ  
    গ) অর্থ অপুর্বর  
    ঘ) সিরাজুল ইসলাম চৌধুরী
 
-7. **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+7. **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
    (a) ধান শালিকের দেশ  
    (b) লাঙল  
    (c) বার্তা  
    (d) উত্তরাধিকার
 
-8. **The poem 'Shadhinota Tumi' is written by-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+8. **The poem 'Shadhinota Tumi' is written by-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
    (a) Kazi Nazrul Islam  
    (b) Ahmed Sofa  
    (c) Shamsur Rahman  
@@ -1350,13 +1350,13 @@
    গ. চট্টগ্রাম  
    ঘ. রাজশাহী
 
-26. **কোনটি রবীন্দ্রনাথ ঠাকুরের প্রবন্ধগ্রন্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+26. **কোনটি রবীন্দ্রনাথ ঠাকুরের প্রবন্ধগ্রন্থ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. কালান্তর
    খ. চিত্রা
    গ. বলাকা
    ঘ. সোনার তরি
 
-27. **কোন পত্রিকাটি কাজী নজরুল ইসলাম কর্তৃক সম্পাদিত?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+27. **কোন পত্রিকাটি কাজী নজরুল ইসলাম কর্তৃক সম্পাদিত?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
    (a) সবুজপত্র  
    (b) বিজলী  
    (c) কল্লোল  
@@ -1374,31 +1374,31 @@
    c) অমিয় চক্রবর্তী  
    d) জীবনানন্দ দাশ
 
-30. **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+30. **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. কাব্যগ্রন্থ  
    খ. ইতিহাসগ্রন্থ  
    গ. উপন্যাস  
    ঘ. জীবনীগ্রন্থ
 
-31. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+31. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
    ক. বাংলা সাহিত্যের ইতিহাস  
    খ. বঙ্গভাষা ও সাহিত্য  
    গ. বাংলা সাহিত্যের রূপরেখা  
    ঘ. বাংলা সাহিত্যের গল্প
 
-32. **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+32. **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. দ্বিজেন্দ্রলাল রায়  
    খ. কামিনী রায়  
    গ. শামসুর রহমান  
    ঘ. রবীন্দ্রনাথ ঠাকুর
 
-33. **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+33. **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. মাইকেল মধুসূদন  
    খ. বঙ্কিমচন্দ্র  
    গ. রবীন্দ্রনাথ  
    ঘ. বিহারীলাল
 
-34. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+34. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    ক. রবীন্দ্রনাথ ঠাকুর  
    খ. রাজশেখর বসু  
    গ. ঈশ্বরচন্দ্র বিদ্যাসাগর  
@@ -1452,7 +1452,7 @@
    গ. হেলাল হাফিজ  
    ঘ. রফিক আজাদ
 
-43. **‘জীবন আমার বোন’ কোন ধরণের সাহিত্যকর্ম?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+43. **‘জীবন আমার বোন’ কোন ধরণের সাহিত্যকর্ম?** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
    (a) নাটক  
    (b) প্রবন্ধ  
    (c) উপন্যাস  
@@ -2001,7 +2001,7 @@
    (c) সেলিম আল দীন  
    (d) মুনীর চৌধুরী
 
-**কোনটি রবীন্দ্রনাথ ঠাকুরের প্রবন্ধগ্রন্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+**কোনটি রবীন্দ্রনাথ ঠাকুরের প্রবন্ধগ্রন্থ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. কালান্তর
    খ. চিত্রা
    গ. বলাকা
@@ -2033,13 +2033,13 @@
 
 ## বাগধারা ও প্রবাদ (22)
 
-1. **"ইতর-বিশেষ" বলতে বুঝায়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+1. **"ইতর-বিশেষ" বলতে বুঝায়?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. দুর্বৃত্ত  
    খ. অপদার্থ  
    গ. চালাকি  
    ঘ. পার্থক্য
 
-2. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+2. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. গভীর আঘাত  
    খ. ধাতব পদার্থের আঘাত  
    গ. পুরানা ক্ষত  
@@ -2081,7 +2081,7 @@
    গ. বিলাসবহুল খাবার  
    ঘ. বিশেষ উৎসবের খাবার
 
-9. **বাগধারা লিখুন: (০৩)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*  
+9. **বাগধারা লিখুন: (০৩)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 315]*  
    (ক) একাদশে বৃহস্পতি  
    (খ) অতি দর্পে হত লঙ্কা  
    (গ) অগস্ত্য যাত্রা
@@ -2098,7 +2098,7 @@
    গ. অর্থের কুপ্রভাব  
    ঘ. তামা থেকে উৎপন্ন বিষ
 
-12. **বাগধারাগুলোর অর্থ লিখুন।** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*  
+12. **বাগধারাগুলোর অর্থ লিখুন।** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*  
    i. তামার বিষ  
    ii. দুধের মাছি  
    iii. ব্যাঙের সর্দি
@@ -2174,13 +2174,13 @@
    (c) দুর্গম  
    (d) দুর্বিনীত
 
-3. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+3. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. দুর্জয়  
    খ. দুর্জন  
    গ. দুস্তর  
    ঘ. দুর্লভ
 
-4. **যে স্বামীর স্ত্রী প্রবাসে থাকে তাকে কী বলে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+4. **যে স্বামীর স্ত্রী প্রবাসে থাকে তাকে কী বলে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. প্রোষিতভর্তৃকা  
    খ. প্রোষিতা  
    গ. প্রবাসিনী  
@@ -2204,7 +2204,7 @@
    (c) পান্ডুর  
    (d) বাসন্তি
 
-8. **সাদাটে হলুদ বর্ণকে কী বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+8. **সাদাটে হলুদ বর্ণকে কী বলা হয়?** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
    (a) হলদেটে  
    (b) ফিকে  
    (c) পাণ্ডুর  
@@ -2233,7 +2233,7 @@
 
 ## বাংলা ভাষা বিষয়ক তথ্য (6)
 
-1. **ভাষাভাষী জনসংখ্যার দিক থেকে বাংলা পৃথিবীর কোন স্থানে অবস্থান করছে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+1. **ভাষাভাষী জনসংখ্যার দিক থেকে বাংলা পৃথিবীর কোন স্থানে অবস্থান করছে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    ক. সপ্তম  
    খ. ষষ্ঠ  
    গ. চতুর্থ  
@@ -2277,19 +2277,19 @@
    (c) পরি + ঈক্ষা  
    (d) পর + ইক্ষা
 
-2. **'মাথায়' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
+2. **'মাথায়' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
    ক. মাথা+আয়  
    খ মাথা+য়  
    গ. মাথা+অয়া  
    ঘ মাথা+এ
 
-3. **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+3. **'গীতাঞ্জলি' কোন সন্ধির উদাহরণ?** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 492 (ET: ANZA)]*  
    (a) সংস্কৃত স্বরসন্ধি  
    (b) সংস্কৃত ব্যঞ্জনসন্ধি  
    (c) সংস্কৃত বিসর্গ সন্ধি  
    (d) কোনটিই নয়
 
-4. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 342]]*  
+4. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
    (a) প্রত্যয় দ্বারা  
    (b) উপসর্গ দ্বারা  
    (c) সন্ধি দ্বারা  
@@ -2303,24 +2303,24 @@
 
 ## কারক ও বিভক্তি (4)
 
-1. **কারক ও বিভক্তি নির্ণয় করুন: (০৩)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*  
+1. **কারক ও বিভক্তি নির্ণয় করুন: (০৩)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 315]*  
    (ক) কাননে কুসুম কলি সকলি ফুটিল  
    (খ) চিত্ত যেথা ভয়শূন্য উচ্চ সেথা শির  
    (গ) গগনে গরজে মেঘ ঘন বর্ষা
 
-2. **'ঘোড়া গাড়ি টানে।' কোন কারক?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
+2. **'ঘোড়া গাড়ি টানে।' কোন কারক?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
    ক. কর্তৃকারক  
    খ. কর্মকারক  
    গ. অপাদান কারক  
    ঘ. অধিকরণ কারক
 
-3. **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+3. **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    ক. কর্তায় ৬ষ্ঠী  
    খ. কর্মে ৬ষ্ঠী  
    গ. করণে ৬ষ্ঠী  
    ঘ. সম্প্রদানে ৬ষ্ঠী
 
-4. **‘আপন পাঠেতে করহ নিবেশ’, বাক্যে ‘পাঠেতে’ শব্দটি কোন কারকে কোন বিভক্তি?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+4. **‘আপন পাঠেতে করহ নিবেশ’, বাক্যে ‘পাঠেতে’ শব্দটি কোন কারকে কোন বিভক্তি?** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
    (a) কর্মকারকে তৃতীয়া  
    (b) করণ কারকে পঞ্চমী  
    (c) অধিকরণ কারকে সপ্তমী  
@@ -2328,13 +2328,13 @@
 
 ## সমাস (3)
 
-1. **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+1. **তৎপুরুষ সমাসের উদাহরণ কোনটি?** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 492 (ET: ANZA)]*  
    (a) বি-ভাত  
    (b) গমনাগমন  
    (c) তেমাথা  
    (d) জীবনানন্দ
 
-2. **'সপ্তাহ' কোন সমাস?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+2. **'সপ্তাহ' কোন সমাস?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. দ্বন্দ্ব  
    খ. তৎপুরুষ  
    গ. কর্মধারয়  
@@ -2348,13 +2348,13 @@
 
 ## বানান ও শুদ্ধিকরণ (3)
 
-1. **নিচের কোন বানানটি শুদ্ধ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*  
+1. **নিচের কোন বানানটি শুদ্ধ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
    ক. মুমুর্ষু  
    খ মুমূর্ষ  
    গ. মুমূর্ষু  
    ঘ মুমুষর্
 
-2. **Identify the word with correct spelling from the following options. [ নিচের কোন শব্দটির বানান সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+2. **Identify the word with correct spelling from the following options. [ নিচের কোন শব্দটির বানান সঠিক? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
    (a) Counterfiet  
    (b) Counterfiet  
    (c) Counterfite  

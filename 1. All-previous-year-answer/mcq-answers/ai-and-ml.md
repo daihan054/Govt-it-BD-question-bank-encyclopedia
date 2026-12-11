@@ -971,7 +971,7 @@
 
    </details>
 
-25. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+25. **The main drawback of hill climbing is— [Hill climbing-এর প্রধান দুর্বলতা কী?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 218]*  
    (a) Expands all nodes  
    (b) Requires heuristic functions  
    (c) Can get stuck in local optima  
@@ -1296,7 +1296,7 @@
 
    </details>
 
-33. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+33. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
    (a) Unsupervised learning  
    (b) Reinforced learning  
    (c) Supervised learning  
@@ -1327,7 +1327,7 @@
 
    </details>
 
-34. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+34. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
    (a) Gradient Boosting oldeara  
    (b) k-means clustering  
    (c) Principal component Analysis  
@@ -1356,7 +1356,7 @@
 
    </details>
 
-35. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+35. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
    (a) Parameter learned by the model during training  
    (b) Parameter that define the structure of the model  
    (c) Parameter used to make prediction  
@@ -1393,7 +1393,7 @@
 
    </details>
 
-36. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+36. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
    (a) To classify data into categories  
    (b) To optimize a system for maximum efficiency  
    (c) To make prediction based on historical data  
@@ -1430,7 +1430,7 @@
 
    </details>
 
-37. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
+37. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
    (a) The process of validating the results of a neural network  
    (b) The process of training a model on multiple datasets  
    (c) The process of splitting data into training and testing sets  
@@ -1462,7 +1462,7 @@
 
    </details>
 
-38. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+38. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
    (a) General Pre-trained Transformer.  
    (b) Generative Program Technology.  
    (c) Generative Process Technology.  
@@ -1966,7 +1966,7 @@
 
    </details>
 
-53. **Explain the concepts of:** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222-223]]*  
+53. **Explain the concepts of:** *[Senior Officer (IT) 17.10.2015 bitbox it book 222-223]*  
    a. Reinforcement Learning (RL)  
    b. Deep Learning (DL)  
    c. Federated Learning (FL) Differentiate them in terms of learning method, data usage, and provide one real-world example for each.

@@ -25,7 +25,7 @@
 
 ### Prepositions (39)
 
-1. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+1. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
    (a) to seeing  
    (b) seeing  
    (c) to see  
@@ -60,7 +60,7 @@
 
    </details>
 
-2. **Sincere work are indispensable ---- our country.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+2. **Sincere work are indispensable ---- our country.** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    a) for  
    b) in  
    c) to  
@@ -513,7 +513,7 @@
 
    </details>
 
-15. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+15. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
    (a) in  
    (b) on  
    (c) by  
@@ -1363,7 +1363,7 @@
 
 ### Sentence Correction, Transformation & Structure (39)
 
-1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+1. **Fill in the blanks: (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (a) You cannot count ________ him to get the job done.  
    (b) We must adapt ourselves ________ all circumstances.  
    (c) No sooner had I seen the bird ________ it flew away.  
@@ -1391,7 +1391,7 @@
 
    </details>
 
-2. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+2. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 495 (ET: ANZA)]*  
    (a) The man was tall who stole my bag  
    (b) The man stole my bag who was tall  
    (c) The man who stole my bag was tall  
@@ -1420,7 +1420,7 @@
 
    </details>
 
-3. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+3. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
    (a) I will  
    (b) always  
    (c) remember  
@@ -2941,7 +2941,7 @@
 
    </details>
 
-10. **Please stop ------ so many mistake.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+10. **Please stop ------ so many mistake.** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    a) to make  
    b) make  
    c) making  
@@ -2981,7 +2981,7 @@
 
    </details>
 
-11. **The price of gold as well as silver ------ risen.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+11. **The price of gold as well as silver ------ risen.** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    a) is  
    b) have  
    c) has  
@@ -3019,7 +3019,7 @@
 
    </details>
 
-12. **My doctor knew that I would eventually recover and do kind of work "I would be doing" before.** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+12. **My doctor knew that I would eventually recover and do kind of work "I would be doing" before.** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
    a) would have been doing  
    b) would have done  
    c) had been done  
@@ -3859,7 +3859,7 @@
 
 ### Idioms, Phrasal Verbs & Vocabulary Usage (25)
 
-1. **Please look ... the word in the dictionary.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+1. **Please look ... the word in the dictionary.** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. Up
    খ. into
    গ. To
@@ -3897,7 +3897,7 @@
 
    </details>
 
-2. **I took an aspirin to ... the pain in my knee.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+2. **I took an aspirin to ... the pain in my knee.** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. accelerate
    খ. deviate
    গ. alleviate
@@ -4784,7 +4784,7 @@
 
    </details>
 
-5. **The word 'Friendly' is-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+5. **The word 'Friendly' is-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. adverb
    খ. adjective
    গ. noun
@@ -5589,7 +5589,7 @@
 
    </details>
 
-5. **The correct passive form of 'Someone has stolen his pen'.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+5. **The correct passive form of 'Someone has stolen his pen'.** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. His pen was stolen.
    খ. His pen has been stolen.
    গ. His pen was being stolen.
@@ -5629,7 +5629,7 @@
 
    </details>
 
-6. **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+6. **Who taught her such things? [ (Passive Voice) ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
    (a) She was taught such things by boy.  
    (b) She was taught such things by who.  
    (c) By whom she was taught such things?  
@@ -5673,7 +5673,7 @@
 
    </details>
 
-7. **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+7. **We hope that we shall win the match. (Passive Voice)** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
    (a) It is hoped to be won by us.  
    (b) It is hoped that the match will be won by us.  
    (c) Winning the match is hoped by us.  
@@ -6131,7 +6131,7 @@
 
    </details>
 
-3. **What is the plural of the word 'index'?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+3. **What is the plural of the word 'index'?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. indices
    খ. Indexes
    গ. Index
@@ -6673,7 +6673,7 @@
 
    </details>
 
-2. **Omar Khayyam is seldom born.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+2. **Omar Khayyam is seldom born.** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. A
    খ. The
    গ. An
@@ -7080,7 +7080,7 @@
 
 ### Narration (Direct & Indirect Speech) (11)
 
-1. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+1. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
    (a) did not  
    (b) has not  
    (c) had not  
@@ -7112,7 +7112,7 @@
 
    </details>
 
-2. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+2. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 344 (ET: ANZA)]*  
    (a) He asked me that could I sing and I refused.  
    (b) He asked me if I could sing and I said that I could't.  
    (c) I denied, when he asked me if I could sing.  
@@ -7142,7 +7142,7 @@
 
    </details>
 
-3. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+3. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 344 (ET: ANZA)]*  
    (a) He asked them will you listen to such a man.  
    (b) He asked them are you listening to such a man.  
    (c) He asked them whether they would listen to such a man.  
@@ -7182,7 +7182,7 @@
 
    </details>
 
-4. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+4. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 344 (ET: ANZA)]*  
    (a) The Manager asked what he could do for him.  
    (b) The Manager wondered what he could do for him.  
    (c) The Manager wanted to know what he could do for him.  
@@ -7754,7 +7754,7 @@
 
 ## Vocabulary, Synonyms & Antonyms (82)
 
-1. **নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+1. **নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. Diagnosis
    খ. Rebuild
    গ. Manufacture
@@ -7786,7 +7786,7 @@
 
    </details>
 
-2. **নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+2. **নিচে প্রদত্ত শব্দটির সম্পূর্ণ বিপরীত অর্থ প্রকাশ করে এমন শব্দটি নির্বাচন করুন। 'FRAUDULENT'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. Candid
    খ. Direct
    গ. Forthright
@@ -7820,7 +7820,7 @@
 
    </details>
 
-3. **নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+3. **নিচের শব্দজোড়াগুলোর মধ্যে কোনটি ভিন্ন ধরনের সম্পর্কযুক্ত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
    ক. Kind : Cruel
    খ. Slow : Sluggish
    গ. Stale : Fresh
@@ -7848,7 +7848,7 @@
 
    </details>
 
-4. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+4. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
    (a) Crafty  
    (b) Inane  
    (c) Incompetent  
@@ -7880,7 +7880,7 @@
 
    </details>
 
-5. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+5. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
    (a) Obstruction  
    (b) Nonsense  
    (c) Flaw  
@@ -8313,7 +8313,7 @@
 
    </details>
 
-18. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+18. **Make sentences with meaning: (03)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (a) Look up from  
    (b) In the face of  
    (c) Barking on
@@ -8355,7 +8355,7 @@
 
    </details>
 
-19. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+19. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. Malignity
    খ. Revolt
    গ. Moron
@@ -10745,7 +10745,7 @@
 
    </details>
 
-6. **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+6. **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
    (a) Primal face  
    (b) At first sight  
    (c) Main facilities  
@@ -10886,7 +10886,7 @@
 
    </details>
 
-10. **Phrase and idioms:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*  
+10. **Phrase and idioms:** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*  
    a) Black Sheep  
    b) Ins and Outs  
    c) Fresh Blood
@@ -11741,7 +11741,7 @@
 
 ## English Literature (25)
 
-1. **William Shakespeare was born in ....** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+1. **William Shakespeare was born in ....** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    a. 1546  
    b. 1564  
    c. 1616  
@@ -11775,7 +11775,7 @@
 
    </details>
 
-2. **Who is the author of the drama 'You never can tell'?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+2. **Who is the author of the drama 'You never can tell'?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    a. William Shakespeare  
    b. George Bernard Shaw  
    c. Ben Jonson  

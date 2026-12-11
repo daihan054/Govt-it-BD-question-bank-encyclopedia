@@ -1030,7 +1030,7 @@
 
    </details>
 
-33. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+33. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 476 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -1059,7 +1059,7 @@
 
    </details>
 
-34. **DHCP কি এবং এর কাজ কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 475]]*
+34. **DHCP কি এবং এর কাজ কি?** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 475 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3408,7 +3408,7 @@
 
    </details>
 
-11. **Short Questions: 5\*2=10** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*  
+11. **Short Questions: 5\*2=10** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 240]*  
    a) Which are the transmission protocols?  
    b) What is SSL?  
    c) What is DHCP?  
@@ -3440,7 +3440,7 @@
 
    </details>
 
-12. **What is the primary function of a Repeater in a computer network?** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
+12. **What is the primary function of a Repeater in a computer network?** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 217]*  
    (a) To filter network traffic and manage bandwidth  
    (b) To route data packets between different networks based on IP addresses  
    (c) To regenerate and amplify signals to extend the physical length of the network  
@@ -3478,7 +3478,7 @@
 
    </details>
 
-13. **(b) Which transmission medium is usually used in a LAN? What is its maximum length and bit rate? Write the name of data at different layers of the TCP/IP model.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
+13. **(b) Which transmission medium is usually used in a LAN? What is its maximum length and bit rate? Write the name of data at different layers of the TCP/IP model.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 236]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3514,7 +3514,7 @@
 
    </details>
 
-14. **Which of these is the default port number when using HTTPS?[ HTTPS ব্যবহারের সময় ডিফল্ট পোর্ট নম্বর কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+14. **Which of these is the default port number when using HTTPS?[ HTTPS ব্যবহারের সময় ডিফল্ট পোর্ট নম্বর কোনটি? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
    (a) 443  
    (b) 80  
    (c) 20  
@@ -3554,7 +3554,7 @@
 
    </details>
 
-15. **In a network, the response and transit time is used to assess—[ নেটওয়ার্কে রেসপন্স এবং ট্রানজিট টাইম কী মূল্যায়নের জন্য ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
+15. **In a network, the response and transit time is used to assess—[ নেটওয়ার্কে রেসপন্স এবং ট্রানজিট টাইম কী মূল্যায়নের জন্য ব্যবহৃত হয়? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
    (a) Reliability  
    (b) Longevity  
    (c) Performance  
@@ -3628,7 +3628,7 @@
 
    </details>
 
-17. **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*  
+17. **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 397 (ET: JOCL)]*  
    i. Find the range of valid host address?  
    ii. Find Network Address?  
    iii. Find Broadcast address?
@@ -3706,7 +3706,7 @@
 
    </details>
 
-19. **a) Write full form: DHCP and ARP** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 402]]*  
+19. **a) Write full form: DHCP and ARP** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 402 (ET: FRCB)]*  
    b) Answer the following question give IP  
    192. 168.10.100/26  
    (i) Find Network address.  
@@ -3756,7 +3756,7 @@
 
    </details>
 
-20. **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[Bakhrabad Gas Distribution Company limited (BGDCL) Post: Assistant Engineer Date: 15 March, 2024 Exam Taker: BUET Marks: 20 MCQ; Written: 5\*8=40 [bitbox it book 382]]*
+20. **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 382 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3786,7 +3786,7 @@
 
    </details>
 
-21. **You are given the IP address 192.168.10.100/26. Answer the following question.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378]]*  
+21. **You are given the IP address 192.168.10.100/26. Answer the following question.** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 378 (ET: NSDA)]*  
    a) What is the subnet address?  
    b) What is the first valid host address?  
    c) What is the last valid host address?  
@@ -3829,7 +3829,7 @@
 
    </details>
 
-22. **Which protocol is used to send emails? [ ইমেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
+22. **Which protocol is used to send emails? [ ইমেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (a) FTP  
    (b) HTTP  
    (c) SMTP  
@@ -5315,7 +5315,7 @@
    c. Webiner  
    d. Video conferencing
 
-**Starlink একটি-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
+**Starlink একটি-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
    ক. কম্পিউটার
    খ. সফটওয়্যার
    গ. স্যাটেলাইট
@@ -6325,7 +6325,7 @@
 
    </details>
 
-18. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
+18. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 218]*  
    (a) Switch  
    (b) Hub  
    (c) Router  
@@ -8267,7 +8267,7 @@
 
    </details>
 
-17. **** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 233]]*  
+17. **** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 233]*  
    (a) You are given the network  
    128. 0.0.0/16. You need to create 492 subnets.  
    (i) Calculate the number of hosts per subnet.  
@@ -8390,7 +8390,7 @@
 
    </details>
 
-20. **What is the class and subnet mask if the subnet mask is 255.224.0.0? [ সাবনেট মাস্ক 255.224.0.0 হলে এর ক্লাস এবং মাস্ক বিট কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+20. **What is the class and subnet mask if the subnet mask is 255.224.0.0? [ সাবনেট মাস্ক 255.224.0.0 হলে এর ক্লাস এবং মাস্ক বিট কত? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
    (A) Class A, 8  
    (B) Class A, 3  
    (C) Class B, 3  
@@ -10768,7 +10768,7 @@
 
    </details>
 
-5. **Bluetooth is a type of radio wave information transmission system that is good for about-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
+5. **Bluetooth is a type of radio wave information transmission system that is good for about-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 512 (ET: ANZA)]*  
    (a) 30 feet  
    (b) 30 yards  
    (c) 30 miles  
@@ -11660,7 +11660,7 @@
 
    </details>
 
-4. **A signal has a frequency range of 300 Hz to 3400 Hz. A Pulse Code Modulation (PCM) system is used to digitize the signal. The maximum quantization error is \\pm\\Delta/2 = \\pm 1\\% full scale, and the signal voltage ranges from -1 V to +1 V. Determine the number of bits per sample (n) and the bit rate of the PCM system.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 237]]*
+4. **A signal has a frequency range of 300 Hz to 3400 Hz. A Pulse Code Modulation (PCM) system is used to digitize the signal. The maximum quantization error is \\pm\\Delta/2 = \\pm 1\\% full scale, and the signal voltage ranges from -1 V to +1 V. Determine the number of bits per sample (n) and the bit rate of the PCM system.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 237]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -11872,7 +11872,7 @@
 
    </details>
 
-9. **A communication channel has a signal power of P_s = 50\\text\{ mW\} and a noise power of P_n = 5\\text\{ mW\}** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 85]]*  
+9. **A communication channel has a signal power of P_s = 50\\text\{ mW\} and a noise power of P_n = 5\\text\{ mW\}** *[DPDC Junior Assistant Manager 27.06.2025 bitbox it book 85 (ET: BUET)]*  
    a) Find the Signal-to-Noise Ratio (SNR) in linear form and decibels  
    (dB) .  
    b) If the bandwidth of the channel is B=3 MHz, calculate the channel capacity using Shannon's formula.
@@ -13635,7 +13635,7 @@
 
    </details>
 
-5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
+5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
    (A) unicast addressing  
    (B) multicast addressing  
    (C) broadcast addressing  
@@ -15511,7 +15511,7 @@
 
    </details>
 
-2. **Which of the following is an error-detection method where, on the sender side, the data is sent together with the remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
+2. **Which of the following is an error-detection method where, on the sender side, the data is sent together with the remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 212]*  
    (a) CRC  
    (b) Hamming code  
    (c) Horizontal parity check  

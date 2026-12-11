@@ -95,7 +95,7 @@
 
 ## Thermodynamics & Heat Transfer (9)
 
-1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+1. **আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. \text{J/Kg}
    খ. \text{Pa-5}
    গ. \text{J/Kg-K}
@@ -149,7 +149,7 @@
    (c) \text{PV}^\alpha = \text{constant}  
    (d) \text{PV}^\circ = \text{constant}
 
-**আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+**আপেক্ষিক তাপের একক কি ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. \\text\{J/Kg\}
    খ. \\text\{Pa-5\}
    গ. \\text\{J/Kg-K\}
