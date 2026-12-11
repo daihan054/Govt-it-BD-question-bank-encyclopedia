@@ -425,7 +425,7 @@
    - **চার, পাঁচ, দুই প্রকার** – none matches the standard grammar classification of three kinds.
 
    **Remember for the exam**
-   - সাধিত ধাতু has three sub-kinds: *নাম ধাতু* (from a noun, e.g. "ঘুমা"), *প্রযোজক ধাতু* (causing someone else to act, e.g. "করা", "পড়া") and *কর্মবাচ্যের ধাতু* (passive, e.g. "দেখা যায়").
+   - সাধিত ধাতু has three sub-kinds: *নাম ধাতু* (from a noun, e.g. "ঘুমা"), *প্রযোজক ধাতু* (causing someone else to act, e.g. "করা", "পড়া") and *কর্মবাচ্যের ধাতু* (root + "আ" used in a passive sense, e.g. "দেখা" in "কাজটা ভালো দেখায় না").
    - The sign "√" is written before a root: √কৃ, √গম্.
 
 18. **কোনটি তারিখবাচক শব্দ?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
@@ -567,27 +567,29 @@
    d) সম্বোধন আবেগ
 
    answer: a — সিদ্ধান্ত আবেগ  
-   explanation: **Correct answer: (a) সিদ্ধান্ত আবেগ.** In "ঠিক, তুমি সত্য বলেছ", the word "ঠিক" shows that the speaker agrees and has reached a decision. Such words are called *সিদ্ধান্তবাচক* (decision-showing) আবেগ words.
+   explanation: **Correct answer: (a) সিদ্ধান্ত আবেগ.** In "ঠিক, তুমি সত্য বলেছ", the word "ঠিক" shows that the speaker agrees and accepts what was said. Words that show agreement or a decision are called *সিদ্ধান্তবাচক* আবেগ শব্দ.
 
-   *আবেগ শব্দ* (interjection) are words that show a feeling or reaction of the speaker, usually at the start of a sentence and followed by a comma or "!". They are grouped by the feeling they show. Agreement, approval or a final decision is shown by "ঠিক", "বেশ", "আচ্ছা", "হ্যাঁ" – the সিদ্ধান্তবাচক group.
+   *আবেগ শব্দ* (interjection) are words that show a feeling or reaction of the speaker. They usually come at the start of a sentence and are followed by a comma or "!". Grammar books group them by the feeling they show. Agreement, approval or a final decision is shown by words like "হ্যাঁ", "বেশ", "ঠিক", "আচ্ছা" – this is the সিদ্ধান্ত group.
 
    Why the other options are wrong:
-   - **প্রশংসা আবেগ** – praise words are "বাহ্", "শাবাশ", "চমৎকার".
-   - **অলংকার আবেগ** – ornamental words like "তো", "যে", "না" add sweetness or emphasis, not a decision.
-   - **সম্বোধন আবেগ** – calling words are "হে", "ওগো", "ওরে".
+   - **প্রশংসা আবেগ** – praise words are "শাবাশ", "বাহ্".
+   - **অলংকার আবেগ** – these only add colour or softness to speech, e.g. "দূর", "যাকগে" ("দূর পাগল, এসব নিয়ে ভাবতে নেই").
+   - **সম্বোধন আবেগ** – calling words are "হে", "ওগো".
 
    **Remember for the exam**
 
    | Kind of আবেগ | Examples |
    |---|---|
-   | সিদ্ধান্তবাচক | ঠিক, বেশ, আচ্ছা, হ্যাঁ |
-   | প্রশংসাবাচক | বাহ্, শাবাশ, সাবাস |
-   | বিরক্তিবাচক | ছি, ধুৎ, দূর |
-   | যন্ত্রণাবাচক | উহ্, আহ্, উফ্ |
-   | বিস্ময়বাচক | আরে, ইস, অ্যাঁ |
-   | সম্বোধনবাচক | হে, ওগো, ওরে |
-   | অনুকম্পাবাচক | আহা, আহারে |
-   | আলংকারিক | তো, যে, না, বা |
+   | সিদ্ধান্তবাচক | হ্যাঁ, বেশ, ঠিক, আচ্ছা |
+   | প্রশংসাবাচক | শাবাশ, বাহ্ |
+   | বিরক্তিবাচক | ছি ছি, জ্বালা |
+   | আতঙ্ক / যন্ত্রণাবাচক | উহ্, বাপরে বাপ |
+   | বিস্ময়বাচক | আরে, আহা |
+   | করুণাবাচক | আহা, হায় হায় |
+   | সম্বোধনবাচক | হে, ওগো |
+   | অলংকারবাচক | দূর, যাকগে |
+
+   - "আহা" can show বিস্ময় or করুণা, depending on the sentence.
 
 25. **বিদেশাগত বাংলা শব্দের ভিন্ন জাতীয় শব্দগুচ্ছ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. পোশাক-পছন্দ-হিসাব  
@@ -596,20 +598,22 @@
    d. দোকান-শনাক্ত-নিশান
 
    answer: b — আড়ং-রং-মোরগ  
-   explanation: **Correct answer: (b) আড়ং-রং-মোরগ.** Published solutions of this NSI paper mark this group as the odd one, because it is not a clean set of Persian or Arabic loan-words like the other three groups.
+   explanation: **Correct answer (exam key): (b) আড়ং-রং-মোরগ.** The exam key marks this group as the one that is different from the others.
 
-   Check each group against the Bangla Academy dictionary:
-   - **পোশাক-পছন্দ-হিসাব** – "পোশাক" (Persian), "পছন্দ" (Persian), "হিসাব" (Arabic): all are Persian-Arabic loan-words.
-   - **আলাদা-লোকসান-জেলা** – "আলাদা" (Arabic), "লোকসান" (Arabic), "জেলা" (Arabic): all Arabic.
-   - **দোকান-শনাক্ত-নিশান** – "দোকান" (Persian), "শনাক্ত" (Persian), "নিশান" (Persian): all Persian.
-   - **আড়ং-রং-মোরগ** – "মোরগ" is Persian, but "রং" is linked in the dictionary to Sanskrit "রঙ্গ" as well as Persian, and "আড়ং" (a market/fair) is treated by many grammar guides as a দেশি word. So this group does not belong to the same Persian-Arabic family.
+   **Why it is right**
 
-   The question is a little loose, because one guide calls the whole group Persian. Still, the standard exam answer is (b).
+   Most foreign (*বিদেশি*) words that came into Bengali during Muslim rule are from **Arabic** or **Persian**, because Persian was the court language and Arabic was the language of religion and law. Each option here is a group of such loan-words, and the question asks which group is "of a different kind".
+
+   The original key explains it like this: the three words of (b) come from one language, Persian ("রং" from Persian *rang*, "মোরগ" from Persian *murgh*, and "আড়ং", a market or village fair), while the other groups put words of different origin side by side — for example "হিসাব" (Arabic) next to "পোশাক" and "পছন্দ" (Persian) in option (a).
+
+   Note: word-origin lists in different grammar guides do not fully agree for some of the other words (such as "জেলা", "লোকসান" and "শনাক্ত"), so the question is loosely set. Learn the key answer (b) for the exam.
 
    **Remember for the exam**
-   - Arabic: "হিসাব, আলাদা, লোকসান, জেলা, কলম, আদালত, সাবেক".
-   - Persian: "পোশাক, পছন্দ, দোকান, শনাক্ত, নিশান, মোরগ, আবাদ".
-   - An "odd one out" question tests word origin – learn the common Arabic and Persian lists.
+
+   - Arabic words: "হিসাব, কলম, আদালত, উকিল, সাবেক, কিতাব".
+   - Persian words: "পোশাক, পছন্দ, দোকান, রং, মোরগ, আবাদ, চশমা, কারখানা".
+   - Do not mix up **ফারসি** (Persian) with **ফরাসি** (French).
+   - An "odd one out" question on word origin is easiest if you learn the common Arabic and Persian lists.
 
 26. **‘Graphic’ এর বাংলা পরিভাষা কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. নকশা  
@@ -618,9 +622,9 @@
    d. অঙ্কন
 
    answer: b — রৈখিক  
-   explanation: **Correct answer: (b) রৈখিক.** The Bangla Academy-style পরিভাষা (official Bengali technical term) for *Graphic* is "রৈখিক" (also seen as "লৈখিক"), meaning "made of lines / shown by lines".
+   explanation: **Correct answer: (b) রৈখিক.** The Bangla Academy-style পরিভাষা (official Bengali technical term) for *Graphic* is "রৈখিক", meaning "made of lines / shown by lines".
 
-   A *পরিভাষা* is an official Bengali term created to replace an English technical or office word. "রৈখিক" is formed as রেখা (line) + ইক (Bangla Academy dictionary), so it means "related to lines" – which is what a graphic (a drawing, graph or chart made of lines) is.
+   A *পরিভাষা* is an official Bengali term created to replace an English technical or office word. "রৈখিক" is formed as রেখা (line) + ইক; dictionaries give its meaning as "related to lines" or "made with lines" (as in "রৈখিক চিত্র") – which is what a graphic (a drawing, graph or chart made of lines) is.
 
    Why the other options are wrong:
    - **নকশা** – the Bengali word for *Design* or *Plan*.
@@ -631,7 +635,7 @@
 
    | English | পরিভাষা |
    |---|---|
-   | Graphic | রৈখিক / লৈখিক |
+   | Graphic | রৈখিক |
    | Draft | খসড়া |
    | Design | নকশা |
    | Drawing | অঙ্কন |
@@ -1573,7 +1577,6 @@
    | Word | Antonym |
    |---|---|
    | দাতা | গ্রহীতা |
-   | ঋণী | ঋণদাতা / উত্তমর্ণ |
    | অধমর্ণ (debtor) | উত্তমর্ণ (creditor) |
    | আদান | প্রদান |
    | ক্রেতা | বিক্রেতা |
@@ -1688,27 +1691,28 @@
    c. কৃশ-মূল  
    d. আর্বাচীন-আধুনিক
 
-   answer: d — আর্বাচীন-আধুনিক  
-   explanation: **Correct answer: (d) আর্বাচীন-আধুনিক** (as intended; see the note on option c). 'অর্বাচীন' means new, recent or immature. 'আধুনিক' also means modern, so the two words are close in meaning — they are **not** opposites. The real antonym of 'অর্বাচীন' is 'প্রাচীন' (old).
+   answer: c — কৃশ-মূল  
+   explanation: **Correct answer (as printed): (c) কৃশ-মূল.** 'কৃশ' means thin. Its real antonym is 'স্থূল' (fat), not 'মূল' (root, origin). So 'কৃশ-মূল' is not an antonym pair.
 
-   An antonym pair (বিপরীতার্থক শব্দ) must have opposite meanings. The examiner used 'অর্বাচীন' as a trap: many students think it means "old" because it sounds unusual, but it actually means "new".
+   An antonym pair (বিপরীতার্থক শব্দ) is a pair of words with opposite meanings. To check a pair, find the meaning of each word and ask: are they opposites? 'মূল' has nothing to do with being thin or fat, so pair (c) fails the test.
+
+   **Important: option (d) is also wrong as printed.** 'অর্বাচীন' means new, recent or immature. 'আধুনিক' also means modern, so the two words are close in meaning, not opposite. The real antonym of 'অর্বাচীন' is 'প্রাচীন' (old). Many students think 'অর্বাচীন' means "old" because it sounds old-fashioned, and examiners like this trap. If 'মূল' in (c) is a printing error for 'স্থূল', then (c) becomes correct and the intended answer would be (d). This bank keeps the printed key (c), but in the exam hall, if you see 'কৃশ-স্থূল', choose 'অর্বাচীন-আধুনিক'.
 
    **Checking the other pairs**
 
    - (a) অমৃত-গরল — nectar vs poison. Correct pair.
    - (b) তস্কর-সাধু — thief vs honest person. Correct pair.
-   - (c) কৃশ-মূল — as printed this pair is also wrong: 'কৃশ' (thin) is opposite to 'স্থূল' (fat). 'মূল' is almost certainly a copying error for 'স্থূল' (the two look alike in print), and 'কৃশ-স্থূল' is a correct pair. So the intended odd one out is (d).
 
    **Remember for the exam**
 
    | Word | Antonym |
    |---|---|
-   | অর্বাচীন | প্রাচীন |
    | কৃশ | স্থূল |
-   | অমৃত | গরল / বিষ |
+   | অর্বাচীন | প্রাচীন |
+   | অমৃত | গরল |
    | তস্কর | সাধু |
-   | আধুনিক | প্রাচীন / সেকেলে |
    | নবীন | প্রবীণ |
+   | উত্থান | পতন |
 
 25. **“Every man is for himself” এর সঠিক বাংলা অনুবাদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. ইচ্ছা থাকলে উপায় হয়  
@@ -1747,11 +1751,11 @@
    answer: d — গুপ্ত  
    explanation: **Correct answer: (d) গুপ্ত.** 'ব্যক্ত' means expressed or made known. 'গুপ্ত' means hidden or secret. So 'গুপ্ত' is its opposite.
 
-   'ব্যক্ত' is a Sanskrit-origin word; we use it in phrases like 'মনের কথা ব্যক্ত করা' (to say what is in one's mind). Anything kept hidden is the reverse of that. Grammar books give both 'অব্যক্ত' and 'গুপ্ত' as its antonym; only 'গুপ্ত' is printed here.
+   'ব্যক্ত' is a Sanskrit-origin word; we use it in phrases like 'মনের কথা ব্যক্ত করা' (to say what is in one's mind). Anything kept hidden is the reverse of that. Antonym lists give 'গুপ্ত' (and also 'গূঢ়', hidden) as its opposite; going the other way, the antonym of 'গুপ্ত' is 'প্রকাশিত' (revealed).
 
    **Why the other options are wrong**
 
-   - (a) ত্যক্ত — abandoned or annoyed; it is the opposite of 'গৃহীত', not of 'ব্যক্ত'.
+   - (a) ত্যক্ত — abandoned or annoyed; it only rhymes with 'ব্যক্ত' and is not its opposite.
    - (b) গ্রাহ্য — acceptable; its opposite is 'অগ্রাহ্য'.
    - (c) দৃঢ় — firm, strong; its opposite is 'শিথিল'.
 
@@ -1759,9 +1763,10 @@
 
    | Word | Antonym |
    |---|---|
-   | ব্যক্ত | অব্যক্ত / গুপ্ত |
+   | ব্যক্ত | গুপ্ত / গূঢ় |
+   | গুপ্ত | প্রকাশিত |
    | প্রকাশ্য | গোপন |
-   | গ্রাহ্য | অগ্রাহ্য / ত্যাজ্য |
+   | গ্রাহ্য | অগ্রাহ্য |
    | দৃঢ় | শিথিল |
    | স্পষ্ট | অস্পষ্ট |
 
@@ -1800,26 +1805,26 @@
    (d) মুদিখানা
 
    answer: b — পণ্যাগার  
-   explanation: **Correct answer: (b) পণ্যাগার.** In ancient Greek cities the 'agora' was the central open place where traders kept and sold their goods. The Bangla term that carries this idea of "a place of goods" is 'পণ্যাগার' ('পণ্য' = goods + 'আগার' = house, store).
+   explanation: **Correct answer (as keyed): (b) পণ্যাগার.** None of the printed options is the standard term, but 'পণ্যাগার' is the closest. In ancient Greek cities the 'agora' was the central open public place, used both for meetings and as the market where goods were sold. 'পণ্যাগার' ('পণ্য' = goods + 'আগার' = house, store) carries the "market of goods" part of that meaning.
 
-   A পরিভাষা is the fixed Bangla term chosen for an English technical or official word. To find it, break the Bangla word into parts: 'আগার' means a house or storehouse (as in 'গ্রন্থাগার' = library, 'কোষাগার' = treasury). So 'পণ্যাগার' = storehouse or market of goods.
+   A পরিভাষা is the fixed Bangla term chosen for an English technical or official word. Note the dispute: the পারিভাষিক শব্দ list on sattacademy gives **Agora = মুক্তাঞ্চল** ("open area"), which reflects the "open public place" meaning. That word is not among the options here, so the book key picked the option that matches the market meaning. If 'মুক্তাঞ্চল' ever appears as an option, choose it.
 
    **Why the other options are wrong**
 
-   - (a) পণ্য — only "goods" (commodity), not the place.
+   - (a) পণ্য — only "goods" (commodity), not a place.
    - (c) মুদি — a grocer (a person).
-   - (d) মুদিখানা — a grocer's shop; it is narrower than a general market of goods.
+   - (d) মুদিখানা — a grocer's shop; much narrower than a public market place.
 
    **Remember for the exam**
 
-   | Bangla word with 'আগার' | Meaning |
+   | Item | Meaning |
    |---|---|
+   | Agora (standard পরিভাষা) | মুক্তাঞ্চল |
    | পণ্যাগার | store / market of goods |
    | গ্রন্থাগার | library |
    | কোষাগার | treasury |
    | শস্যাগার | granary |
    | কারাগার | jail |
-   | অস্ত্রাগার | armoury |
 
 29. **“For good’ এর অনুবাদ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. ভালর জন্য  
@@ -1969,17 +1974,17 @@
    **Why the other options are wrong**
 
    - (a) সৌম্য — calm and pleasant-looking; its opposite is 'উগ্র'.
-   - (b) শুভ্র — white, bright; its opposite is 'মলিন' or 'কৃষ্ণ'.
+   - (b) শুভ্র — white, bright; its opposite is 'কৃষ্ণ' (black).
    - (d) শান্ত — quiet, calm; its opposite is 'অশান্ত' or 'দুরন্ত'.
 
    **Remember for the exam**
 
    | Word | Antonym |
    |---|---|
-   | ঋজু | বক্র / কুটিল |
+   | ঋজু | বক্র / বঙ্কিম |
    | সরল | কুটিল / জটিল |
    | সৌম্য | উগ্র |
-   | শুভ্র | মলিন |
+   | শুভ্র | কৃষ্ণ |
    | শান্ত | অশান্ত / দুরন্ত |
 
 35. **কোনটি "কোকিল" শব্দের সমার্থক শব্দ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -2003,13 +2008,12 @@
 
    | Group | Synonyms |
    |---|---|
-   | কোকিল | পরভৃত, পিক, বসন্তদূত, কলকণ্ঠ, পিকবর |
-   | কাক | বায়স, পরভৃৎ (the raiser), ধ্বাঙ্ক্ষ |
+   | কোকিল | পরভৃত, পিক, বসন্তদূত |
    | পাখি | বিহঙ্গ, বিহগ, খগ, পক্ষী, দ্বিজ, শকুন্ত |
    | সাপ | অহি, ভুজঙ্গ, উরগ, সর্প, ফণী |
-   | গরু | ধেনু, গাভী |
+   | গরু | গো, ধেনু, গাভী |
 
-   - Trap: 'পরভৃত' (raised by others) = cuckoo, while 'পরভৃৎ' (one who raises others) = crow.
+   - Trap: 'বিহঙ্গ' means any bird, so it is not the special word for the cuckoo.
 
 ### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (30)
 
@@ -2075,7 +2079,7 @@
    **Why the other options are wrong**
 
    - (ক) ট, ক, ব, ত — all are 1st/3rd letters, i.e. অল্পপ্রাণ.
-   - (খ) দ, স, খ, হ — 'দ' is অল্পপ্রাণ (3rd letter). (স and হ are not বর্গীয় stops.)
+   - (খ) দ, স, খ, হ — 'দ' (3rd letter) and 'স' are অল্পপ্রাণ, so the set is mixed. ('খ' and 'হ' are মহাপ্রাণ.)
    - (গ) ট, ব, খ, গ — only 'খ' is মহাপ্রাণ.
 
    **Remember for the exam**
@@ -2133,7 +2137,7 @@
    answer: খ — দন্তমূলীয়  
    explanation: **Correct answer: (খ) দন্তমূলীয়.** In 'আসমান' the letter 'স' is spoken as a real [s] sound (not as [শ]). To make [s], the tip of the tongue comes close to the gum ridge just behind the upper teeth (দন্তমূল). So its place of articulation is 'দন্তমূলীয়' (alveolar).
 
-   The উচ্চারণস্থান (place of articulation) of a consonant is the spot where the tongue or lips block the air. Modern Bangla phonology (for example the consonant chart of Bengali phonology on Bangla Wikipedia, and recent school grammar books) puts ন, র, ল and the [s]-sound of স in the দন্তমূলীয় group, while দন্ত্য is only ত, থ, দ, ধ, where the tongue touches the teeth themselves. 'আসমান' is a Persian loanword, and loanwords keep the [s] sound, which is why the question picks this word.
+   The উচ্চারণস্থান (place of articulation) of a consonant is the spot where the tongue or lips block the air. The NCTB school grammar (class 9-10) puts ন, র, ল and the [s]-sound of স in the দন্তমূলীয় group, while দন্ত্য is only ত, থ, দ, ধ, where the tongue touches the teeth themselves. Its own example is 'সালাম'. 'আসমান' is a Persian loanword of the same kind: loanwords keep the [s] sound, which is why the question picks this word.
 
    **Why the other options are wrong**
 
@@ -2149,7 +2153,7 @@
    | দন্ত্য | ত থ দ ধ |
    | দন্তমূলীয় | ন র ল স |
    | মূর্ধন্য | ট ঠ ড ঢ ড় ঢ় |
-   | তালব্য | চ ছ জ ঝ শ য |
+   | তালব্য | চ ছ জ ঝ শ |
    | কণ্ঠ্য | ক খ গ ঘ ঙ |
    | কণ্ঠনালীয় | হ |
 
@@ -2180,7 +2184,6 @@
    | দক্ষ | দোক্‌খো |
    | লক্ষ | লোক্‌খো |
    | পক্ষ | পোক্‌খো |
-   | লক্ষণ | লোক্‌খোন্ |
    | অধ্যক্ষ | ওদ্‌ধোক্‌খো |
    | ক্ষমা (at start) | খমা |
 
@@ -2882,22 +2885,25 @@
    গ) একটা গোপনীয় কথা বলি  
    ঘ) একটি গোপণ কথা বলি
 
-   answer: ক — একটি গোপন কথা বলি  
-   explanation: **Correct answer: ক) 'একটি গোপন কথা বলি'.** This is the standard correct sentence; the other options have a wrong word or a wrong spelling.
+   answer: গ — একটা গোপনীয় কথা বলি  
+   explanation: **Correct answer: গ) 'একটা গোপনীয় কথা বলি'.** In sentence-correction questions, exam keys treat 'গোপনীয় কথা' (a confidential matter) as the correct phrase and 'গোপন কথা' as faulty.
 
-   'গোপন' means secret or hidden, and it sits naturally before 'কথা'. 'গোপনীয়' means "that which ought to be kept secret". Once you are telling the thing, you are not keeping it secret, so 'গোপনীয়' does not fit here; guidebooks mark such sentences as faulty. 'একটি' is also the standard counting word in formal Bangla.
+   A "শুদ্ধ বাক্য" (correct sentence) question checks whether every word has the right form for its job. The word in front of 'কথা' must be an adjective (বিশেষণ) that describes the talk. The answer keys explain that 'গোপনীয়' is the proper adjective here. It is formed from 'গোপন' with the suffix 'ঈয়', just like 'স্মরণ' → 'স্মরণীয়' and 'পালন' → 'পালনীয়'. So 'একটা গোপনীয় কথা বলি' is the sentence they accept. 'একটা' is the colloquial (চলিত) form of 'একটি'. It fits a চলিত sentence like this one, which ends in 'বলি', so it is not an error.
+
+   In everyday speech, people say 'গোপন কথা' all the time. Exam keys still follow the stricter written rule, so pick 'গোপনীয়' when both appear as options.
 
    Why the other options are wrong:
 
-   - খ) 'গুহ্য' is a bookish word for "hidden" that is not used in plain speech like this, so the sentence sounds wrong.
-   - গ) 'একটা গোপনীয় কথা বলি' uses 'গোপনীয়' in the wrong sense (see above).
-   - ঘ) 'গোপণ' is a misspelling. By the 'ণত্ব বিধান' rule, 'ণ' comes only after 'ঋ', 'র' or 'ষ' (as in 'ঋণ', 'বর্ণ', 'কৃষ্ণ'). None of these is in 'গোপন', so it takes 'ন'.
+   - ক) 'একটি গোপন কথা বলি': exam keys mark this wrong, because 'গোপন' is used where they want the adjective 'গোপনীয়'. (This was the old key here.)
+   - খ) 'গুহ্য' is a rare, bookish word for "hidden". It does not suit a plain everyday sentence.
+   - ঘ) 'গোপণ' is a misspelling. Under the 'ণত্ব বিধান' rule, 'ণ' is used after 'ঋ', 'র' or 'ষ' (as in 'ঋণ', 'বর্ণ', 'কৃষ্ণ'). 'গোপন' has none of these, so it takes 'ন'.
 
    **Remember for the exam**
 
-   - 'ণত্ব বিধান': 'ঋ', 'র', 'ষ' followed by 'ন' usually makes it 'ণ' — 'ঋণ', 'বর্ণ', 'কারণ', 'বিষ্ণু'.
+   - The suffix 'ঈয়' makes adjectives: 'দর্শন' → 'দর্শনীয়', 'স্মরণ' → 'স্মরণীয়', 'গোপন' → 'গোপনীয়'.
+   - 'ণত্ব বিধান': after 'ঋ', 'র' or 'ষ', 'ন' usually becomes 'ণ', as in 'ঋণ', 'বর্ণ', 'কারণ', 'বিষ্ণু'.
    - Words of foreign origin never take 'ণ': 'কোরান', 'গভর্নর', 'জার্মান'.
-   - In correct-sentence questions, first check spelling ('ণ/ন', 'শ/ষ/স', 'ই/ঈ'), then check if a word is used in the right sense.
+   - In correct-sentence questions, check spelling first ('ণ/ন', 'শ/ষ/স', 'ই/ঈ'). Then check that each word has the right form (noun or adjective) for its place.
 
 2. **ইঙ্গিতময়, অর্থপূর্ণ, ভাবঘন বাক্যকে সম্প্রসারিত করার নাম কী?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) সারাংশ  
@@ -3319,7 +3325,7 @@
    - "হে স্বাধীনতা" — just an address (সম্বোধন); it is not a clause.
    - "সখিনা বিবির কপাল ভাঙল" — the main clause (প্রধান খণ্ডবাক্য), with the finite verb *ভাঙল*.
 
-   One main clause + one dependent clause = মিশ্র (জটিল) বাক্য. Published solutions of the 33rd BCS and other government exams that asked this same line also give মিশ্র.
+   One main clause + one dependent clause = মিশ্র (জটিল) বাক্য. Published job-exam solutions for this same line (for example on Satt Academy) also mark মিশ্র, and the similar sentence "তুমি আসবে বলে আমি অপেক্ষা করছি" is keyed as জটিল.
 
    **Why the other options are wrong:**
 
@@ -3417,7 +3423,7 @@
    - ছি! তুমি এত খারাপ।
    - হুররে! আমরা খেলায় জিতেছি।
 
-   "এ আমার কী হল" is not a real question asking for information. It is a cry of sorrow, so it does not take a question mark. Note the spelling *কী* (with long ঈ), which marks an exclamation-type "what", not a yes/no question.
+   "এ আমার কী হল" is not a real question asking for information. It is a cry of sorrow, so it does not take a question mark. Note the spelling *কী* (long ঈ): it is the pronoun "what", while short-ই *কি* is the yes/no question word.
 
    **Why the other options are wrong:**
 
@@ -3764,17 +3770,19 @@
    d. জাত্যাভিমান, ব্রহ্মপুত্র, প্রবেশক
 
    answer: d — জাত্যাভিমান, ব্রহ্মপুত্র, প্রবেশক  
-   explanation: **Correct answer: (d) জাত্যাভিমান, ব্রহ্মপুত্র, প্রবেশক.** All three words in this set are spelled correctly; every other set has at least one mistake.
+   explanation: **Correct answer: (d) জাত্যাভিমান, ব্রহ্মপুত্র, প্রবেশক.** Set (d) is the intended answer. ব্রহ্মপুত্র and প্রবেশক are correct, and the first word is meant to be **জাত্যভিমান**. Every other set has a clear mistake.
+
+   A note on the printed form: by sandhi, জাতি + অভিমান gives **জাত্যভিমান**. The rule is ই + অ → য-ফলা + অ, the same as অতি + অন্ত = অত্যন্ত. The form printed here, "জাত্যাভিমান", has an extra আ-কার. This is most likely a slip made when the question was copied, because the other three sets contain real, well-known errors.
 
    Check option (d):
 
-   - **জাত্যাভিমান** — জাতি + অভিমান. By sandhi, ই + অ becomes য-ফলা + আ, giving জাত্যাভিমান (pride in one's group).
+   - **জাত্যভিমান** — জাতি + অভিমান, pride in one's own group or caste.
    - **ব্রহ্মপুত্র** — the river's name, written with হ্ম and ত্র.
-   - **প্রবেশক** — a correct word for an introductory part, e.g. the short opening scene of a drama.
+   - **প্রবেশক** — a correct তৎসম word (প্রবেশ + ক), meaning something that leads in or introduces.
 
    **Why the other options are wrong:**
 
-   - (a) রুগ্ন — the correct form is **রুগ্‌ণ** (with ণ), so this set fails.
+   - (a) রুগ্ন — the standard form is **রুগ্‌ণ** (with ণ), so this set fails.
    - (b) ধরণ — the correct form is **ধরন** (type, manner). It is not a তৎসম word, so ণ-ত্ব বিধান does not apply and it takes dental ন.
    - (c) দারুন, দৈন্যতা, বৈচিত্র — all three are wrong: **দারুণ**, **দৈন্য** (adding -তা is a suffix error) and **বৈচিত্র্য**.
 
@@ -3787,8 +3795,10 @@
    | রুগ্ন | রুগ্‌ণ |
    | দৈন্যতা | দৈন্য |
    | বৈচিত্র | বৈচিত্র্য |
-   | জাত্যাভিমাণ | জাত্যাভিমান |
+   | জাত্যাভিমান | জাত্যভিমান |
+   | অত্যান্ত | অত্যন্ত |
 
+   - Sandhi: ই/ঈ + অ → য-ফলা + অ (জাতি + অভিমান = জাত্যভিমান); ই/ঈ + আ → য-ফলা + আ (ইতি + আদি = ইত্যাদি).
    - ণ-ত্ব বিধান (rules for ণ) and ষ-ত্ব বিধান apply only to তৎসম words; native and foreign words like ধরন, পরন, কান use dental ন.
 
 13. **নিচের কোনটি সঠিক বানান?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
@@ -4010,7 +4020,7 @@
 
    **Why the other options are wrong:**
 
-   - (a) বি-ভাত — not a তৎপুরুষ example; with the negative prefix বি (without) it follows the pattern of a বহুব্রীহি word that points to someone or something else.
+   - (a) বি-ভাত — not a standard compound as printed; it is most likely a copying slip for **ঘি-ভাত** (ঘি মাখানো ভাত), where the middle word মাখানো drops out. That is a **মধ্যপদলোপী কর্মধারয়**, not a তৎপুরুষ.
    - (b) গমনাগমন — গমন ও আগমন (going and coming); both parts are equal, so it is **দ্বন্দ্ব**.
    - (c) তেমাথা — তিন মাথার সমাহার (a meeting of three roads); a number + noun meaning a group, so it is **দ্বিগু**.
 
@@ -4582,7 +4592,7 @@
    answer: c — Incompetent  
    explanation: **Correct answer: (c) Incompetent.** *Ingenious* means clever, skilful and inventive (উদ্ভাবনী, দক্ষ); *incompetent* means lacking skill or ability (অদক্ষ, অযোগ্য), so it is the opposite.
 
-   **Why:** An *ingenious* person finds smart, original solutions — e.g. "an ingenious plan". The quality is skill plus cleverness. Thesauruses list *incompetent*, *inept*, *unskilled*, *unimaginative* and *stupid* among its antonyms. Among the printed choices, only *incompetent* means "lacking skill".
+   **Why:** An *ingenious* person finds smart, original solutions — e.g. "an ingenious plan". The quality is skill plus cleverness. Thesauruses list *incompetent*, *inept*, *untalented*, *unimaginative* and *stupid* among its antonyms. Among the printed choices, only *incompetent* means "lacking skill".
 
    **Why the others are wrong:**
    - (a) Crafty — clever in a tricky way; close to a synonym, not an opposite.
@@ -4829,7 +4839,7 @@
    **Remember for the exam — how to solve jumbled-word questions:**
    - Look at the category options first (city, country, river, animal), then try names from that group.
    - Try common starting letters: a consonant followed by a vowel usually starts the word (P-A…).
-   - Practice examples: NIAPS → SPAIN (country); LIEN → NILE (river); DNOLON → LONDON (city); AIDNI → INDIA (country); ATHKAD → DHAKA (city).
+   - Practice examples: NIAPS → SPAIN (country); LIEN → NILE (river); DNOLON → LONDON (city); AIDNI → INDIA (country); KADHA → DHAKA (city).
 
 17. **নিচের কোনটি সাধু রীতির বৈশিষ্ট্য নয়?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) তৎসম শব্দবহুল  
@@ -6406,9 +6416,9 @@
    | Work | Type |
    |---|---|
    | *Kobor* (1953) | Original play — Language Movement, written in jail |
-   | *Roktakto Prantor* (1959) | Original play — Third Battle of Panipat |
+   | *Roktakto Prantor* | Original play — Third Battle of Panipat |
    | *Chithi*, *Dondokaronno*, *Palashi Barrack* | Original plays |
-   | *Mukhora Romoni Boshikoron* | Translation of *The Taming of the Shrew* |
+   | *Mukhora Romoni Boshikoron* (1970) | Translation of *The Taming of the Shrew* |
    | *Keu Kichhu Bolte Pare Na* | Translation of Bernard Shaw's *You Never Can Tell* |
    | *Rupar Kouta* | Translation of Galsworthy's *The Silver Box* |
    | *Mir Manas*, *Tulonamulok Somalochona* | Literary criticism |
@@ -7776,21 +7786,25 @@
    d. জাহান্নাম হইতে বিদায়
 
    answer: d — জাহান্নাম হইতে বিদায়  
-   explanation: **Correct answer: (d) 'জাহান্নাম হইতে বিদায়'.** It is a short Liberation War novel by Shawkat Osman (1971), not an epic novel. The published solutions of this NSI exam give this answer.
+   explanation: **Correct answer: (d) 'জাহান্নাম হইতে বিদায়'.** It is a short Liberation War novel by Shawkat Osman, first published in 1971, so it is not an epic novel. The other three are long novels that cover many years of history.
 
    An *epic novel* (মহাকাব্যিক উপন্যাস) is a very large novel that follows many people over a long stretch of history, the way an epic poem covers a whole age. The other three titles fit that idea:
-   - 'সংশপ্তক' by Shahidullah Kaiser follows village and city life from the 1940s to the 1960s and is often called an epic novel.
-   - 'গায়ত্রী সন্ধ্যা' by Selina Hossain is a three-part novel (1994–96) covering Bengal's history from 1947 to 1975.
-   - 'আগুনপাখি' (2006) by Hasan Azizul Haque tells, in one village woman's voice, the story of a family through the World Wars, famine, riots and Partition — a wide historical sweep.
 
-   **Why (d) is the odd one out:** 'জাহান্নাম হইতে বিদায়' is a short novel set inside the nine months of 1971. It is narrow in time and scope, so it is not counted as epic.
+   - 'সংশপ্তক' by Shahidullah Kaiser follows village and city life over several decades before independence and is often called an epic novel.
+   - 'গায়ত্রী সন্ধ্যা' by Selina Hossain is a three-part novel (1994–96) of about 800 pages that covers Bengal's political history from 1947 onward.
+   - 'আগুনপাখি' (2006) by Hasan Azizul Haque tells, in one village woman's voice, the story of a family through the World War, a terrible famine, communal riots and Partition — a wide historical sweep.
 
-   **Why the old answer (c) is wrong:** 'আগুনপাখি' is told by one narrator, but its time span (several decades of Bengal's history) makes it a saga, so the exam treats it as epic.
+   **Why (d) is the odd one out:** 'জাহান্নাম হইতে বিদায়' is a short novel of seven chapters, set inside the months of the 1971 war. It is narrow in time and scope, so it is not counted as epic.
+
+   **Why the old answer (c) is wrong:** 'আগুনপাখি' is told by one narrator, but its time span (several decades of Bengal's history) makes it a saga, so it is grouped with the epic novels.
+
+   Note: the question's own answer key printed (c); no published solution for this exact question could be found online, so this choice rests on the size and time span of the four novels.
 
    **Remember for the exam**
-   - Shawkat Osman's Liberation War novels: 'জাহান্নাম হইতে বিদায়' (1971), 'নেকড়ে অরণ্য' (1973), 'দুই সৈনিক' (1973), 'জলাঙ্গী' (1974).
-   - Shawkat Osman's other famous novels: 'জননী' (1958, first novel), 'ক্রীতদাসের হাসি' (1962).
-   - 'আগুনপাখি' won the Prothom Alo Book of the Year (2007) and the Ananda Puraskar (2008).
+
+   - 'জাহান্নাম হইতে বিদায়' — Shawkat Osman's first Liberation War novel (1971). His other Liberation War novels: 'নেকড়ে অরণ্য', 'দুই সৈনিক', 'জলাঙ্গী'.
+   - Shawkat Osman's other famous novels: 'জননী', 'ক্রীতদাসের হাসি'.
+   - 'আগুনপাখি' is written in the Rarh (Burdwan) dialect and won the Ananda Puraskar (2008).
    - 'সংশপ্তক' — Shahidullah Kaiser; he also wrote 'সারেং বৌ'.
 
 97. **‘বিমলা-কুমুদিনী’ কোন দুটি উপন্যাসের কেন্দ্রীয় চরিত্র?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
