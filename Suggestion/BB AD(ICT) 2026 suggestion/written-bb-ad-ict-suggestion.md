@@ -1,12 +1,12 @@
 # বাংলাদেশ ব্যাংক সহকারী পরিচালক (ICT) ২০২৬ — লিখিত সাজেশন
 
-**ভিত্তি:** [`2. All-previous-year-question/`](../../2.%20All-previous-year-question/)-এর ৫০টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৫,৯১০টি প্রশ্ন, ৩৫০টি আলাদা পরীক্ষা, ২০১১–২০২৬। লিখিত অংশে ৩,১৬৮টি প্রশ্ন (IT ২,৬২৩ + General ৫৪৫)। বাংলাদেশ ব্যাংকের ১১টি পরীক্ষার **১৩৪টি লিখিত রেকর্ড**।
+**ভিত্তি:** [`2. All-previous-year-question/`](../../2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। লিখিত অংশে ৩,৫৪০টি প্রশ্ন (IT ২,৯৫৩ + General ৫৮৭)। বাংলাদেশ ব্যাংকের ১২টি পরীক্ষার **১৩৪টি লিখিত রেকর্ড**।
 
 **চারটা মূল রেফারেন্স:**
 1. `Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)` — মার্জ হওয়া পদের একমাত্র পরীক্ষা, **১১টি লিখিত প্রশ্ন**।
-2. `Bangladesh Bank Senior Officer (IT), Grade-9 2024` — **২৪টি প্রশ্ন**, যার **২২-এর মধ্যে ২০টি** `SO IT 25-07-2026`-এ হুবহু পুনর্ব্যবহৃত হয়েছে।
+2. `Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024` — **২৪টি প্রশ্ন**, যার **২২-এর মধ্যে ২০টি** `SO IT 25-07-2026`-এ হুবহু পুনর্ব্যবহৃত হয়েছে।
 3. **DU IIT সিলেবাস (BSSE Curriculum 2022–2023) ও অন্যান্য `ET: DU` পরীক্ষা** (`BB AP'19`, `Combined Bank SO(IT/ICT)'19`, `Sonali & Janata IT'20`, `Sadharan Bima'20`, `BCC'19`, `NU AP'20`) — **২০২৬-এর প্রশ্নকর্তা DU IIT** হওয়ায় নিচের **"DU IIT ফ্যাক্টর"** অংশটি প্রধান ভিত্তি হিসেবে যুক্ত করা হয়েছে।
-4. `Rupali Bank Limited Assistant Network Engineer (ANE) 2021 (ET: CTI)` — **১৩টি লিখিত প্রশ্ন**, আগের CTI অনুমানের সময় যোগ করা হাতে-কলমে সমাধানের বাড়তি রেফারেন্স।
+4. `Rupali Bank Limited Assistant Network Engineer (ANE) 2021 (ET: CTI)` — **১২টি লিখিত প্রশ্ন**, আগের CTI অনুমানের সময় যোগ করা হাতে-কলমে সমাধানের বাড়তি রেফারেন্স।
 
 **বাংলাদেশ ব্যাংকের অফিশিয়াল সিলেবাস (বিজ্ঞপ্তি নং: ৯৫/২০২৬, তারিখ: ০৩ ডিসেম্বর ২০২৬):**
 - **মার্ক ডিস্ট্রিবিউশন (মোট ২০০ নম্বর):**
@@ -27,7 +27,7 @@
 | ★★ | আছে, কিন্তু ঘনত্ব কম |
 | ★ | বিরল — সময় থাকলে দেখবেন |
 
-`AD'25` = BB Assistant Director (ICT) 07.02.2025 · `SO'24` = BB Senior Officer (IT) Grade-9 2024 · `CTI'21` = Rupali Bank ANE 2021 (ET: CTI) · `(১০৯)` = ঐ সাবটপিকে মোট প্রশ্ন
+`AD'25` = Bangladesh Bank Assistant Director (ICT) 07.02.2025 · `SO'24` = Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 · `CTI'21` = Rupali Bank Limited Assistant Network Engineer (ANE) 2021 (ET: CTI) · `(১২৫)` = ঐ সাবটপিকে মোট প্রশ্ন
 
 **CTI-র নিয়ম:** যে সাবটপিকে `CTI'21` লেখা আছে, তার স্টার আগের চেয়ে এক ধাপ উপরে তোলা হয়েছে (সর্বোচ্চ ★★★★★)। কারণ ২০২৬-এর প্রশ্নকর্তা CTI হলে ওরা যে ধাঁচের প্রশ্ন আগে করেছে, সেই ধাঁচ আবার আসার সম্ভাবনা বেশি।
 
@@ -49,9 +49,9 @@
 
 ## CTI ফ্যাক্টর — আগের অনুমান ও অতিরিক্ত হাতে-কলমে রেফারেন্স
 
-**আগে সৎ কথাটা:** CTI-র ডেটা মাত্র **একটা পরীক্ষা, ১৩টা প্রশ্ন**, আর সেটা Network Engineer পদের। এটা ধাঁচের ইঙ্গিত, প্রমাণ নয়। তাই BB-র নিজের প্যাটার্ন (AD'25, SO'24-এর পুনরাবৃত্তি) বাদ দেওয়া হয়নি — CTI-র ইঙ্গিত তার **ওপর** বসানো হয়েছে। MCQ-তে CTI-র কোনো রেকর্ড নেই।
+**আগে সৎ কথাটা:** এই শিটের CTI বিশ্লেষণ মাত্র **একটা পরীক্ষা, ১২টা প্রশ্ন**-র ওপর, আর সেটা Network Engineer পদের। (ভাণ্ডারে এখন CTI-র আরেকটা পরীক্ষাও আছে — `Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)`, ১৯টি লিখিত প্রশ্ন — সেটা এই শিটে বিশ্লেষণ করা হয়নি।) এটা ধাঁচের ইঙ্গিত, প্রমাণ নয়। তাই BB-র নিজের প্যাটার্ন (AD'25, SO'24-এর পুনরাবৃত্তি) বাদ দেওয়া হয়নি — CTI-র ইঙ্গিত তার **ওপর** বসানো হয়েছে। MCQ-তে CTI-র কোনো রেকর্ড নেই।
 
-### CTI'21-এর ১৩টা প্রশ্ন, এই শিটের কোন সাবটপিকে পড়ে
+### CTI'21-এর ১২টা প্রশ্ন, এই শিটের কোন সাবটপিকে পড়ে
 
 | # | CTI'21-এর প্রশ্ন | ধরন | এই শিটের সাবটপিক | স্টার পরিবর্তন |
 |---|---|---|---|---|
@@ -66,21 +66,21 @@
 | ৯ | TDM channel-এ ২টা ফাইল (৫০০০০০ bit) পাঠাতে সময় | হিসাব | Networks — Multiplexing & Bandwidth | ★★★★ → ★★★★★ |
 | ১০ | Employee/Leave/Holiday টেবিল: mapping cardinality, leave count query, HR-এ ৫+ ছুটির query | SQL + তত্ত্ব | Database — SQL Queries + Relational Model | Relational Model ★★★ → ★★★★ |
 | ১১ | ফুটবল গেমের ER diagram আঁকা | আঁকা | Database — ER Diagram | ★★★★ → ★★★★★ |
-| ১২ | ঐ ER diagram থেকে টেবিলে রূপান্তর | আঁকা | Database — ER Diagram | (১১-এর সাথে) |
+| ১২ | ঐ ER diagram থেকে টেবিলে রূপান্তর | আঁকা | Database — ER Diagram | (১১-এর সাথে; ভাণ্ডারে (i)(ii) মিলে একটাই প্রশ্ন) |
 | ১৩ | 7-segment display, 2-to-4 line decoder/de-multiplexer সার্কিট | সার্কিট আঁকা | DLD — Combinational Circuits | ★★★★ → ★★★★★ |
 
 ### CTI-র প্রশ্নের ধাঁচ (শিক্ষক হিসেবে যা দেখছি)
 
-1. **প্রায় সবই "করো", "লেখো" নয়।** ১৩টার মধ্যে সংজ্ঞা/পার্থক্য ধাঁচের তত্ত্ব মাত্র **১টা** (5G)। বাকি ২টা রচনা আর **১০টা হিসাব, আঁকা, কোড বা query**। BB-র নিজের প্যাটার্নেও (AD'25) এটা মেলে — Banker's, normalization, firewall ডায়াগ্রাম, truth table, heap — সবই "করে দেখাও"।
+1. **প্রায় সবই "করো", "লেখো" নয়।** ১২টার মধ্যে সংজ্ঞা/পার্থক্য ধাঁচের তত্ত্ব মাত্র **১টা** (5G)। বাকি ২টা রচনা আর **৯টা হিসাব, আঁকা, কোড বা query**। BB-র নিজের প্যাটার্নেও (AD'25) এটা মেলে — Banker's, normalization, firewall ডায়াগ্রাম, truth table, heap — সবই "করে দেখাও"।
 2. **দৃশ্যপট দেওয়া থাকে, সংখ্যা দেওয়া থাকে।** একটা IP block, একটা টেবিল, একটা disk-এর মাপ। মুখস্থ উত্তর চলে না; প্রক্রিয়াটা হাতে করে অভ্যাস করতে হয়।
 3. **বেশিরভাগ প্রশ্ন ভেঙে (i)(ii)(iii) বা (a)(b)(c) হয়** (OS, Disk, Database, ER)। এক ধাপ ভুল হলে পরের ধাপে carry হয়, তাই পার্শিয়াল মার্কের জন্য প্রতিটা ধাপ আলাদা করে লিখতে হবে।
-4. **প্রায় সব IT বিষয় থেকে ১টা করে, Networks আর Database থেকে বেশি।** ১১টা IT সারির মধ্যে Networks ৩টা (VLSM, 5G, TDM), Database ৩টা (SQL, ER, ER→টেবিল), বাকি ৫টা আলাদা ৫ বিষয় (C, Microprocessor, OS, Data Structure, DLD)। মানে **একটা বিষয় পুরোপুরি বাদ দেওয়া ঝুঁকির**।
+4. **প্রায় সব IT বিষয় থেকে ১টা করে, Networks আর Database থেকে বেশি।** ১০টা IT প্রশ্নের মধ্যে Networks ৩টা (VLSM, 5G, TDM), Database ২টা (SQL, ER + ER→টেবিল), বাকি ৫টা আলাদা ৫ বিষয় (C, Microprocessor, OS, Data Structure, DLD)। মানে **একটা বিষয় পুরোপুরি বাদ দেওয়া ঝুঁকির**।
 5. **কোড কাগজে লিখতে হয়।** IPv4 class আর `sumNodes` — দুটোই "syntax ঠিক আছে কি না compiler দেখে দেবে না" ধরনের। হাতে লেখা অভ্যাস দরকার।
-6. **এই পত্রে Security, Software Engineering, OOP, Algorithm, Cloud, Web-এর কোনো প্রশ্ন নেই।** কিন্তু ১৩টা প্রশ্নের একটা পত্র থেকে "আসবে না" বলা যায় না। এগুলো BB-র নিজের প্যাটার্নে ★★★★★ (Firewall/DMZ, Hashing vs Encryption, Testing), তাই আমার পরামর্শ: **এগুলো ছাড়বেন না, শুধু CTI-র হিসাব-ধাঁচের বিষয়গুলোর পরে রাখুন।**
+6. **এই পত্রে Security, Software Engineering, OOP, Algorithm, Cloud, Web-এর কোনো প্রশ্ন নেই।** কিন্তু ১২টা প্রশ্নের একটা পত্র থেকে "আসবে না" বলা যায় না। এগুলো BB-র নিজের প্যাটার্নে ★★★★★ (Firewall/DMZ, Hashing vs Encryption, Testing), তাই আমার পরামর্শ: **এগুলো ছাড়বেন না, শুধু CTI-র হিসাব-ধাঁচের বিষয়গুলোর পরে রাখুন।**
 
 ### একটা সতর্কতা — CTI-র VLSM প্রশ্নে একটা ফাঁদ আছে
 
-প্রশ্নে `192.168.0.0/20` দেওয়া, কিন্তু চার বিভাগের মোট প্রয়োজন **৮১৯২ + ৮১৯২ + ২০৪৮ + ১০২৪ = ১৯,৪৫৬ address**, আর /20 ব্লকে আছে মাত্র **৪০৯৬**। মানে দেওয়া ব্লকে প্রশ্নটাই মেলে না। পরীক্ষায় এমন হলে: প্রথমেই লিখুন "/20-তে ২^১২ = ৪০৯৬ address, লাগবে ১৯,৪৫৬ — তাই ন্যূনতম /17 লাগবে", তারপর /17 ধরে বড় ব্লক আগে বসিয়ে হিসাব করুন। এই যাচাই-করা ধাপটার জন্যই নম্বর আছে। বিস্তারিত উত্তর: `1. All-previous-year-answer/written-answers/computer-networks.md` (প্রশ্ন ৫৫)।
+প্রশ্নে `192.168.0.0/20` দেওয়া, কিন্তু চার বিভাগের মোট প্রয়োজন **৮১৯২ + ৮১৯২ + ২০৪৮ + ১০২৪ = ১৯,৪৫৬ address**, আর /20 ব্লকে আছে মাত্র **৪০৯৬**। মানে দেওয়া ব্লকে প্রশ্নটাই মেলে না। পরীক্ষায় এমন হলে: প্রথমেই লিখুন "/20-তে ২^১২ = ৪০৯৬ address, লাগবে ১৯,৪৫৬ — তাই ন্যূনতম /17 লাগবে", তারপর /17 ধরে বড় ব্লক আগে বসিয়ে হিসাব করুন। এই যাচাই-করা ধাপটার জন্যই নম্বর আছে। বিস্তারিত উত্তর: `1. All-previous-year-answer/written-answers/computer-networks.md` (প্রশ্ন ৬৭)।
 
 ---
 
@@ -88,130 +88,130 @@
 
 | Topic | ★ | Subtopic | ★ | প্রমাণ |
 |---|---|---|---|---|
-| **Computer Networks** | ★★★★★ | Subnetting & IP Addressing — network/broadcast/mask/usable range, VLSM | ★★★★★ | **(১০৯) পুরো ভাণ্ডারের সর্ববৃহৎ** · SO'24 → '২৬ · **CTI'21** (VLSM, ৪ বিভাগ) · BB AME'17 · এক প্রশ্ন ৪ পরীক্ষায় |
-| | | Email Architecture — SMTP/POP3/IMAP, mail-এর ধাপ | ★★★★★ | **AD'25** · (১০) · BB AME'17 |
-| | | Error Detection & Data Communication — total latency, CRC, throughput | ★★★★★ | **AD'25** (latency) · (১৪) · BB AME'23 |
-| | | OSI & TCP/IP Reference Model — layer/function/protocol/device টেবিল | ★★★★★ | (৫২) · BB AP'23 · BB AP'19 |
-| | | Multiplexing & Bandwidth — TDM/FDM/WDM, guard band | ★★★★★ | (১৮) · **SO'24 → '২৬** · **CTI'21** (TDM-এ ফাইল পাঠানোর সময়) · TDMA math ৩ পরীক্ষায় |
-| | | Transport Layer (TCP & UDP) — ৩-way handshake | ★★★★ | (১৭) · BB'20 · ৩ পরীক্ষায় হুবহু |
+| **Computer Networks** | ★★★★★ | Subnetting & IP Addressing — network/broadcast/mask/usable range, VLSM | ★★★★★ | **(১২৫) networks-এর সর্ববৃহৎ** · SO'24 → '২৬ · **CTI'21** (VLSM, ৪ বিভাগ) · BB AME'17 · এক প্রশ্ন ৪ পরীক্ষায় |
+| | | Email Architecture — SMTP/POP3/IMAP, mail-এর ধাপ | ★★★★★ | **AD'25** · (১০) |
+| | | Error Detection & Data Communication — total latency, CRC, throughput | ★★★★★ | **AD'25** (latency) · (১৫) · BB AME'23 |
+| | | OSI & TCP/IP Reference Model — layer/function/protocol/device টেবিল | ★★★★★ | (৫৯) · BB AP'23 |
+| | | Multiplexing & Bandwidth — TDM/FDM/WDM, guard band | ★★★★★ | (১৯) · **SO'24 → '২৬** · **CTI'21** (TDM-এ ফাইল পাঠানোর সময়) · TDMA math ৩ পরীক্ষায় |
+| | | Transport Layer (TCP & UDP) — ৩-way handshake | ★★★★ | (২২) · BB'20 · ৩ পরীক্ষায় হুবহু |
 | | | Data Rate & Channel Capacity — Nyquist, Shannon, SNR | ★★★★ | (১৬) · BB AME'23 ×২ |
-| | | Application Layer (DNS, DHCP, HTTPS) — troubleshooting | ★★★★ | (২২) · BB AME'17 |
-| | | Networking Devices — hub/switch/router/bridge/gateway | ★★★★ | (১৯) · ৩ পরীক্ষায় হুবহু |
-| | | IPv6 Addressing — IPv4 vs IPv6 | ★★★★ | (১৩) · ৪ পরীক্ষায় হুবহু |
-| | | NAT & PAT — topology diagram | ★★★ | (১৩) |
+| | | Application Layer (DNS, DHCP, HTTPS) — troubleshooting | ★★★★ | (২৬) · BB AME'17 |
+| | | Networking Devices — hub/switch/router/bridge/gateway | ★★★★ | (২৪) · ৩ পরীক্ষায় হুবহু |
+| | | IPv6 Addressing — IPv4 vs IPv6 | ★★★★ | (১৫) · ৪ পরীক্ষায় হুবহু |
+| | | NAT & PAT — topology diagram | ★★★ | (১৮) |
 | | | Network Address / Network Services (DHCP flow) | ★★★ | (১১) · ২ পরীক্ষায় হুবহু |
 | | | Networking Fundamentals — bandwidth, latency, MAC vs IP | ★★★ | (৩২) · BB AME'19 |
-| | | Network Topologies — bus/ring/star/mesh, link সংখ্যা | ★★★ | (১৪) |
-| | | Physical Layer & Media — UTP/STP/coaxial/fiber, straight vs crossover | ★★★ | (১৫) · BB AME'11 |
+| | | Network Topologies — bus/ring/star/mesh, link সংখ্যা | ★★★ | (১৫) |
+| | | Physical Layer & Media — UTP/STP/coaxial/fiber, straight vs crossover | ★★★ | (২১) · BB AME'11 |
 | | | Optical Fiber — attenuation, power budget math | ★★★ | (১৩) |
-| | | Flow Control & Data Link — stop-and-wait, sliding window, congestion | ★★★ | (১২) · BB AP'19 |
-| | | Routing Protocols — static/dynamic, distance vector vs link state, OSPF/BGP | ★★★ | (১৮) |
+| | | Flow Control & Data Link — stop-and-wait, sliding window, congestion | ★★★ | (১৫) · BB AP'19 |
+| | | Routing Protocols — static/dynamic, distance vector vs link state, OSPF/BGP | ★★★ | (২২) |
 | | | Communication System & Transmission Modes — simplex/half/full duplex | ★★★ | (১৭) |
-| | | Digital Modulation — BPSK/QPSK/QAM constellation | ★★ | (১০) |
-| | | Wireless & IoT — Wi-Fi/WiMAX/LTE/5G — সুবিধা-অসুবিধা | ★★★ | (১৯) · **CTI'21** (5G-র অসুবিধা) |
+| | | Digital Modulation — BPSK/QPSK/QAM constellation | ★★ | (১১) |
+| | | Wireless & IoT — Wi-Fi/WiMAX/LTE/5G — সুবিধা-অসুবিধা | ★★★ | (১৯) · **CTI'21** (5G-র অসুবিধা) · BB Recruitment Test'20 |
 | | | PCM & Signal Processing | ★★ | (৬) |
 | | | Well-Known Port Numbers | ★★ | (৬) · ৩ পরীক্ষায় হুবহু |
 | | | Switching (circuit vs packet) · WAN (SONET/ATM/WDM) · Fragmentation · Satellite · CDMA · Line coding · ARP · VLAN · VRRP | ★★ | প্রত্যেকটি (১)–(৫) |
-| **Database** | ★★★★★ | SQL Queries — GROUP BY aggregation, join, গড়ের বেশি, n-তম সর্বোচ্চ | ★★★★★ | **(৮৭)** · **SO'24 → '২৬** · **CTI'21** (leave count, HAVING ≥ ৫) · BB AP'23 · BB AP'16 · BB'20 |
-| | | Normalization & Database Design — ব্যাংক schema, 1NF→BCNF | ★★★★★ | **AD'25** · (২১) |
-| | | Keys in DBMS — primary/candidate/super/foreign | ★★★★★ | (৩৪) · BB AP'23 · BB AP'16 |
-| | | ER Diagram & Database Design — দৃশ্যপট → ERD → টেবিল | ★★★★★ | (২৫) · **CTI'21** (ফুটবল ERD + টেবিলে রূপান্তর, ২ ধাপ) · ২ পরীক্ষায় হুবহু |
-| | | Transaction Management & ACID | ★★★★ | (১৪) |
-| | | SQL Commands (DDL/DML/DCL/TCL) | ★★★★ | (১৮) · **BB Recruitment Test'20** |
+| **Database** | ★★★★★ | SQL Queries — GROUP BY aggregation, join, গড়ের বেশি, n-তম সর্বোচ্চ | ★★★★★ | **(৯৯)** · **SO'24 → '২৬** · **CTI'21** (leave count, HAVING ≥ ৫) · BB AP'23 |
+| | | Normalization & Database Design — ব্যাংক schema, 1NF→BCNF | ★★★★★ | **AD'25** · (২৩) |
+| | | Keys in DBMS — primary/candidate/super/foreign | ★★★★★ | (৩৪) · BB AP'16 |
+| | | ER Diagram & Database Design — দৃশ্যপট → ERD → টেবিল | ★★★★★ | (২৬) · **CTI'21** (ফুটবল ERD + টেবিলে রূপান্তর, ২ ধাপ) · ২ পরীক্ষায় হুবহু |
+| | | Transaction Management & ACID | ★★★★ | (১৭) · BB Recruitment Test'20 |
+| | | SQL Commands (DDL/DML/DCL/TCL) | ★★★★ | (১৯) · **BB Recruitment Test'20** |
 | | | Indexing & Query Optimization (B-Tree, B+ Tree) | ★★★ | (১০) |
 | | | DBMS Architecture & Features — 3-tier, DBA-র কাজ, view | ★★★ | (২৬) · BB AP'19 |
 | | | Relational Data Model — weak entity, cardinality, integrity | ★★★★ | (১৪) · **CTI'21** (mapping cardinality) · BB AP'16 |
-| | | Database Backup & Disaster Recovery — incremental vs differential | ★★★ | (৮) |
+| | | Database Backup & Disaster Recovery — incremental vs differential | ★★★ | (৯) |
 | | | Data Warehousing, Data Mining & BI | ★★★ | (৯) |
 | | | PL/SQL & Database Triggers | ★★ | (৭) |
 | | | SQL Joins — left/right/full outer | ★★ | (৭) |
 | | | Distributed & Parallel DB · NoSQL · JDBC · Data types | ★★ | প্রত্যেকটি (২)–(৫) · BB AME'19 |
-| **C Programming** | ★★★★★ | Basic Programs — prime, factorial, Fibonacci, series, pattern, array max | ★★★★★ | **(১১১) সর্ববৃহৎ** · BB AP'23 · BB AP'16 · BB AP'19 · BB'20 |
+| **C Programming** | ★★★★★ | Basic Programs — prime, factorial, Fibonacci, series, pattern, array max | ★★★★★ | **(১৩৫) লিখিত অংশের সর্ববৃহৎ** · BB AP'23 · BB AP'16 · BB AP'19 · BB'20 · BB AD(ICT) 2025 (habib collection) |
 | | | Output Tracing & Control Flow | ★★★★ | (৫৭) · ২ পরীক্ষায় হুবহু |
-| | | Recursion & Functions — factorial, digit sum, call by value/reference | ★★★★ | (৩৮) · **BB Recruitment Test'20** · ২ পরীক্ষায় হুবহু |
-| | | Operators, Data Types & Language Concepts — `++i` vs `i++`, structure vs array | ★★★ | (২৫) |
-| | | String Manipulation — palindrome, reverse, case conversion, string parse করে সিদ্ধান্ত | ★★★★ | (১৪) · **CTI'21** (IPv4 string থেকে class) |
+| | | Recursion & Functions — factorial, digit sum, call by value/reference | ★★★★ | (৩৯) · **BB Recruitment Test'20** · ২ পরীক্ষায় হুবহু |
+| | | Operators, Data Types & Language Concepts — `++i` vs `i++`, structure vs array | ★★★ | (২৬) |
+| | | String Manipulation — palindrome, reverse, case conversion, string parse করে সিদ্ধান্ত | ★★★★ | (১৬) · **CTI'21** (IPv4 string থেকে class) |
 | | | Flowcharts & Algorithms | ★★★ | (১৬) |
 | | | Pointers — malloc/calloc, array vs pointer | ★★★ | (৪) |
 | | | File Handling | ★★ | (৪) |
-| **Operating System** | ★★★★★ | Deadlock & Resource Allocation — **Banker's Algorithm**, ৪ শর্ত | ★★★★★ | **AD'25** · (২৩) · RAKUB'21-এ একই instance |
-| | | CPU Scheduling — FCFS/SJF/Priority/RR, Gantt, AWT, ATAT | ★★★★★ | (২৫)+(৬) · **CTI'21** (FCFS + Preemptive SJF + RR q=3 এক প্রশ্নে) · সমগোত্রীয় BPSC AD(ICT)'25 · BB AME'11 |
-| | | Linux / Unix Commands & Administration | ★★★★ | **(৪৭) OS-র সর্ববৃহৎ** |
+| **Operating System** | ★★★★★ | Deadlock & Resource Allocation — **Banker's Algorithm**, ৪ শর্ত | ★★★★★ | **AD'25** · (২৪) · RAKUB'21-এ একই instance |
+| | | CPU Scheduling — FCFS/SJF/Priority/RR, Gantt, AWT, ATAT | ★★★★★ | (২৭)+(৬) · **CTI'21** (FCFS + Preemptive SJF + RR q=3 এক প্রশ্নে) · সমগোত্রীয় BPSC AD(ICT)'25 · BB AME'11 |
+| | | Linux / Unix Commands & Administration | ★★★★ | **(৫৩) OS-র সর্ববৃহৎ** |
 | | | Virtual Memory & Page Replacement — FIFO/LRU/Optimal, thrashing | ★★★★ | (১৬) |
-| | | Memory Management & Paging — paging vs segmentation, page table size | ★★★★ | (১৬) · সমগোত্রীয় BPSC AD(ICT)'25 |
-| | | OS Concepts — kernel, context switching, multitasking vs multiprocessing | ★★★ | (২৪) · BB AME'19 |
+| | | Memory Management & Paging — paging vs segmentation, page table size | ★★★★ | (১৮) · সমগোত্রীয় BPSC AD(ICT)'25 |
+| | | OS Concepts — kernel, context switching, multitasking vs multiprocessing | ★★★ | (২৫) · BB AME'19 |
 | | | Process Management & States — PCB, state diagram, process vs thread | ★★★ | (১২) |
-| | | Concurrency & Threads — multithreading, `fork()` output | ★★★ | (১১) |
+| | | Concurrency & Threads — multithreading, `fork()` output | ★★★ | (১২) |
 | | | Process Synchronization — semaphore, race condition, critical section | ★★★ | (৪) |
-| | | File Systems & Disk — inode, NTFS, I/O utilization | ★★ | (৭) · BB AME'11 |
-| | | Windows & System Administration — Active Directory, booting | ★★ | (৫) · BB AP'16 |
-| **Computer / Network Security** | ★★★★★ | Firewalls & Network Defense — **ব্যাংক সার্ভারের DMZ ডায়াগ্রাম** | ★★★★★ | **AD'25 + BB AP'19 — একই কাজ দুইবার** · (২০) |
-| | | Cryptography — hashing vs encryption, symmetric vs asymmetric, RSA, Caesar | ★★★★★ | **SO'24 → '২৬** · (৩১) · BB AP'23 |
-| | | Security Principles (CIA Triad) — আক্রমণের সাথে ম্যাপিং | ★★★★ | (৮) · **BB AP'23** |
-| | | Social Engineering & Cyber Attacks — DoS/DDoS, MITM, phishing, ARP/DNS poisoning | ★★★★ | **(৩২) সর্ববৃহৎ** · BB AP'23 |
-| | | Web Security — SQL injection, XSS, CSRF | ★★★★ | (১৯) · ৩ পরীক্ষায় হুবহু · BB AME'17 |
-| | | Authentication & Access Control — 2FA, digital signature, digital certificate | ★★★★ | (১৬) · ২ পরীক্ষায় হুবহু |
+| | | File Systems & Disk — inode, NTFS, I/O utilization | ★★ | (৭) |
+| | | Windows & System Administration — Active Directory, booting | ★★ | (৬) · BB AP'16 |
+| **Computer / Network Security** | ★★★★★ | Firewalls & Network Defense — **ব্যাংক সার্ভারের DMZ ডায়াগ্রাম** | ★★★★★ | **AD'25 + BB AP'19 — একই কাজ দুইবার** · (২২) |
+| | | Cryptography — hashing vs encryption, symmetric vs asymmetric, RSA, Caesar | ★★★★★ | **SO'24 → '২৬** · (৩১) |
+| | | Security Principles (CIA Triad) — আক্রমণের সাথে ম্যাপিং | ★★★★ | (৯) · **BB AP'23** |
+| | | Social Engineering & Cyber Attacks — DoS/DDoS, MITM, phishing, ARP/DNS poisoning | ★★★★ | **(৩৫) সর্ববৃহৎ** · BB AP'23 |
+| | | Web Security — SQL injection, XSS, CSRF | ★★★★ | (২১) · ৩ পরীক্ষায় হুবহু · BB AME'17 ×২ |
+| | | Authentication & Access Control — 2FA, digital signature, digital certificate | ★★★★ | (১৭) · ২ পরীক্ষায় হুবহু |
 | | | Security Protocols — SSL/TLS/HTTPS | ★★★ | (১২) · BB AME'19 |
-| | | Malware — virus/worm/trojan/ransomware/rootkit | ★★★ | (২০) · BB AP'19 |
+| | | Malware — virus/worm/trojan/ransomware/rootkit | ★★★ | (২১) · BB AP'19 |
 | | | Cyber Crime & Security — সাইবার আইন, threat/vulnerability/risk | ★★★ | (১০) |
-| | | VPN & Tunneling — site-to-site vs remote access, IPsec | ★★★ | (৬) |
+| | | VPN & Tunneling — site-to-site vs remote access, IPsec | ★★★ | (৭) |
 | | | Cryptography Scenarios · CII · Email security · Buffer overflow | ★★ | প্রত্যেকটি (১)–(৩) |
-| **Software Engineering** | ★★★★ | Software Testing & Evaluation — unit vs integration, black-box vs white-box, V&V | ★★★★★ | **SO'24 → '২৬** · (৪০) · **৫ পরীক্ষায় হুবহু** · BB AME'23 · BB AME'19 · BB'20 |
-| | | SDLC Phases & Models — waterfall vs agile, কোন মডেল কখন | ★★★★ | **(৪৫) সর্ববৃহৎ** |
+| **Software Engineering** | ★★★★ | Software Testing & Evaluation — unit vs integration, black-box vs white-box, V&V | ★★★★★ | **SO'24 → '২৬** · (৪২) · **৫ পরীক্ষায় হুবহু** · BB AME'23 · BB AME'19 · BB'20 |
+| | | SDLC Phases & Models — waterfall vs agile, কোন মডেল কখন | ★★★★ | **(৪৮) সর্ববৃহৎ** |
 | | | UML Diagrams — class diagram, use case diagram | ★★★★ | (১৪) · **BB AP'23** |
 | | | Software Architecture & Design Patterns (MVC) | ★★★ | (১৩) · ২ পরীক্ষায় হুবহু |
 | | | Software Requirements Engineering — functional vs non-functional, SRS | ★★★ | (১০) |
 | | | IT Governance, Audit & Risk Management | ★★★ | (৪) · **BB AME'23** (payment gateway audit) |
 | | | Software Design Principles — coupling & cohesion | ★★★ | (৫) |
-| | | Software Project Management · Cost estimation (build vs buy) | ★★ | (৯)+(৪) |
+| | | Software Project Management · Cost estimation (build vs buy) | ★★ | (১০)+(৪) |
 | | | DFD · Code smells · Open source · CI/CD · UI/UX | ★★ | প্রত্যেকটি (১)–(২) |
-| **DLD (ডিজিটাল লজিক)** | ★★★★ | Logic Gates & Universal Gates — **expression → truth table**, NAND/NOR universality | ★★★★★ | **AD'25** · **(৩৩) সর্ববৃহৎ** · BB AME'19 · BB AME'11 |
-| | | Karnaugh Map (K-Map) — minimal SOP, loop এঁকে | ★★★★★ | **SO'24 → '২৬** · (১৯) · ২টা instance ২ পরীক্ষায় |
+| **DLD (ডিজিটাল লজিক)** | ★★★★ | Logic Gates & Universal Gates — **expression → truth table**, NAND/NOR universality | ★★★★★ | **AD'25** · **(৩৪) সর্ববৃহৎ** · BB AME'19 · BB AME'11 |
+| | | Karnaugh Map (K-Map) — minimal SOP, loop এঁকে | ★★★★★ | **SO'24 → '২৬** · (২৪) · ২টা instance ২ পরীক্ষায় |
 | | | Boolean Algebra & De Morgan's Theorem | ★★★★ | (১৯) |
-| | | Combinational Circuits — half/full adder, MUX, decoder, 7-segment | ★★★★★ | (২৩) · **CTI'21** (7-segment + 2-to-4 decoder/DEMUX) |
+| | | Combinational Circuits — half/full adder, MUX, decoder, 7-segment | ★★★★★ | (২৪) · **CTI'21** (7-segment + 2-to-4 decoder/DEMUX) |
 | | | Number Systems & Base Conversions | ★★★★ | (২৬) · **BB Recruitment Test'20** · BB AP'19 |
 | | | Sequential Circuits — latch vs flip-flop, counter, register | ★★★ | (১৭) · **BB AME'17** · ২ পরীক্ষায় হুবহু |
 | | | 2's Complement & Binary Arithmetic — BCD addition | ★★★ | (৪) |
 | | | Logic Families (TTL vs CMOS) — fan-in/fan-out | ★★ | (৬) |
 | | | Finite State Machines (FSM) | ★★ | (১) |
-| **Microprocessor & Computer Architecture** | ★★★★ | Cache Memory — miss-এর ধরন, direct-mapped field, average access time | ★★★★★ | **BB ৩ পরীক্ষায়: SO'24, AME'23, AME'17** · (১৪) |
+| **Microprocessor & Computer Architecture** | ★★★★ | Cache Memory — miss-এর ধরন, direct-mapped field, average access time | ★★★★★ | **BB ৩ পরীক্ষায়: SO'24, AME'23, AME'17** · (১৫) |
 | | | Instruction Pipelining & Hazards | ★★★★★ | **BB ৩ পরীক্ষায়: SO'24, AME'19, AME'11** · (৯) |
-| | | Memory Hierarchy & Storage — SRAM vs DRAM, RAM vs ROM, ক্রম সাজানো | ★★★★ | (২৬) |
-| | | RAID Architecture — level 0/1/5, ব্যাংকের জন্য কোনটা | ★★★★ | (১৫) · ২ পরীক্ষায় হুবহু |
-| | | Microprocessor Architecture — 8086, flag register, bus, ALU/CU, GPU | ★★★★ | **(৩৫) সর্ববৃহৎ** · BB AME'11 |
-| | | Assembly Language & Addressing Modes | ★★★ | (৮) · **BB AME'17** · BB AME'11 |
+| | | Memory Hierarchy & Storage — SRAM vs DRAM, RAM vs ROM, ক্রম সাজানো | ★★★★ | (২৭) |
+| | | RAID Architecture — level 0/1/5, ব্যাংকের জন্য কোনটা | ★★★★ | (১৬) · ২ পরীক্ষায় হুবহু |
+| | | Microprocessor Architecture — 8086, flag register, bus, ALU/CU, GPU | ★★★★ | **(৩৮) সর্ববৃহৎ** · BB AME'11 ×২ |
+| | | Assembly Language & Addressing Modes | ★★★ | (৮) · **BB AME'17** |
 | | | Secondary Storage (HDD vs SSD) — disk capacity, transfer rate math | ★★★★ | (১০) · **CTI'21** (disk pack: capacity, formatted space, transfer rate) |
-| | | CPU Performance — clock cycle, MIPS, execution time | ★★★ | (৬) |
+| | | CPU Performance — clock cycle, MIPS, execution time | ★★★ | (৮) |
 | | | RISC vs CISC · Multi-core & hyper-threading | ★★★ | (৪)+(৫) |
 | **Algorithm** | ★★★★ | Heap & Priority Queue — **min/max heap নির্মাণ, heapify** | ★★★★★ | **AD'25** · (২)+(৮ data-structure-এ) |
-| | | Sorting Algorithms & Complexity — trace + best/worst টেবিল | ★★★★ | **(৩৬) সর্ববৃহৎ** · **BB Recruitment Test'20** |
+| | | Sorting Algorithms & Complexity — trace + best/worst টেবিল | ★★★★ | **(৪০) সর্ববৃহৎ** · **BB Recruitment Test'20** |
 | | | Searching Algorithms — binary search, কোনটা কখন | ★★★★ | (১৪) · **SO'24 → '২৬** |
-| | | Graph Algorithms (MST & Shortest Path) — Kruskal, Prim, Dijkstra | ★★★★ | (১৫) · সমগোত্রীয় BPSC AD(ICT)'25 |
+| | | Graph Algorithms (MST & Shortest Path) — Kruskal, Prim, Dijkstra | ★★★★ | (১৬) · সমগোত্রীয় BPSC AD(ICT)'25 |
 | | | Graph Traversal (BFS & DFS) — পার্থক্য, tree আঁকা | ★★★★ | (১৭) · ৩ পরীক্ষায় হুবহু |
-| | | Algorithm Analysis — Big-O, recurrence relation | ★★★★ | (১৪) · **BB AP'16** · BB'20 |
+| | | Algorithm Analysis — Big-O, recurrence relation | ★★★★ | (১৫) · **BB AP'16** · BB'20 |
 | | | Dynamic Programming & Greedy — পার্থক্য, principle of optimality | ★★★ | (৯)+(৫) |
 | | | Fractional Knapsack / Activity selection | ★★★ | (৬) |
 | | | Graph Theory & Isomorphism · Graph representation | ★★★ | (৭)+(৪) · **BB AP'23** (adjacency list ↔ matrix) |
 | | | Divide & Conquer · Huffman coding · NP-completeness | ★★ | প্রত্যেকটি (১)–(৩) |
-| **OOP** | ★★★★ | OOP Concepts (Inheritance & Polymorphism) — overloading vs overriding, কোডসহ | ★★★★★ | **BB ৪ পরীক্ষায়: AP'23, '20, AP'16, AP'19** · **(৫৪) সর্ববৃহৎ** |
+| **OOP** | ★★★★ | OOP Concepts (Inheritance & Polymorphism) — overloading vs overriding, কোডসহ | ★★★★★ | **BB ৪ পরীক্ষায়: AP'23, '20, AP'16, AP'19** · **(৫৬) সর্ববৃহৎ** |
 | | | Output Tracing & Recursion — static variable সহ Java | ★★★★★ | **SO'24 → '২৬** · (১০) |
-| | | Java Programming & Methods — JDK/JRE/JVM, static method, garbage collection | ★★★★ | (১৮) · **BB AP'23** |
-| | | Class Design & OO Modeling — ব্যাংক অ্যাকাউন্ট class লেখা | ★★★★ | (১১) · **BB AP'19** (Overdraft Account, multi-thread) |
+| | | Java Programming & Methods — JDK/JRE/JVM, static method, garbage collection | ★★★★ | (১৯) · **BB AP'23** |
+| | | Class Design & OO Modeling — ব্যাংক অ্যাকাউন্ট class লেখা | ★★★★ | (১২) · **BB AP'19** (Overdraft Account, multi-thread) |
 | | | Encapsulation & Access Modifiers — public/private/protected টেবিল | ★★★ | (৭) |
 | | | Constructors & Destructors — copy constructor, static/dynamic binding | ★★★ | (৮) |
 | | | Exception Handling — throw vs throws, try/catch/finally | ★★ | (৪) |
 | | | Friend Function · Interface vs Abstract class | ★★ | (৩)+(২) |
-| **Data Structure** | ★★★★ | Tree — দুই traversal থেকে গাছ, height/node সংখ্যা | ★★★★★ | **(২৭) সর্ববৃহৎ** · **SO'24 → '২৬** (tree পরিভাষা) · **CTI'21** (preorder+inorder → গাছ + `sumNodes()` কোড) |
+| **Data Structure** | ★★★★ | Tree — দুই traversal থেকে গাছ, height/node সংখ্যা | ★★★★★ | **(২৮) সর্ববৃহৎ** · **SO'24 → '২৬** (tree পরিভাষা) · **CTI'21** (preorder+inorder → গাছ + `sumNodes()` কোড) |
 | | | Stack — infix/prefix/postfix, balanced parenthesis | ★★★★ | (২০) · **BB AP'16** |
 | | | Queue — circular vs linear queue | ★★★★ | (৬) · **SO'24 → '২৬** · **BB Recruitment Test'20** |
 | | | Priority Queues & Heaps | ★★★★ | (৮) · AD'25-এর min heap এখানেই |
-| | | Hashing & Hash Tables — linear probing | ★★★★ | (৬) · **BB AP'23** |
+| | | Hashing & Hash Tables — linear probing | ★★★★ | (৭) · **BB AP'23** |
 | | | Linked List — singly/doubly/circular, array vs linked list | ★★★ | (১৫) |
-| | | Binary Search Tree (BST) — insert/delete, complexity | ★★★ | (৯) |
+| | | Binary Search Tree (BST) — insert/delete, complexity | ★★★ | (১০) |
 | | | Data Structure Fundamentals — linear vs non-linear | ★★★ | (৬) |
-| **Cloud Computing & Virtualization** | ★★★★ | Cloud Service Models — IaaS/PaaS/SaaS, কোনটা কখন | ★★★★★ | **SO'24 → '২৬** · (১৩) · **BB AME'23 ×২** · অফিশিয়াল ২০২৬ সিলেবাসে স্বতন্ত্র টপিক |
-| | | Virtualization & Containers — VM vs container, hypervisor type 1/2, Docker/Kubernetes | ★★★★★ | (৮) · **BB AME'23** · অফিশিয়াল ২০২৬ সিলেবাসে স্বতন্ত্র টপিক |
-| | | Cloud Fundamentals — সংজ্ঞা, সুবিধা-অসুবিধা | ★★★ | (৬) |
+| **Cloud Computing & Virtualization** | ★★★★ | Cloud Service Models — IaaS/PaaS/SaaS, কোনটা কখন | ★★★★★ | **SO'24 → '২৬** · (১৪) · **BB AME'23** · অফিশিয়াল ২০২৬ সিলেবাসে স্বতন্ত্র টপিক |
+| | | Virtualization & Containers — VM vs container, hypervisor type 1/2, Docker/Kubernetes | ★★★★★ | (৯) · **BB AME'23** · অফিশিয়াল ২০২৬ সিলেবাসে স্বতন্ত্র টপিক |
+| | | Cloud Fundamentals — সংজ্ঞা, সুবিধা-অসুবিধা | ★★★ | (৭) |
 | | | Cluster/Grid/Distributed · Scalability · Edge computing · Cloud security | ★★ | প্রত্যেকটি (১)–(৪) |
 | **Fintech, Payment Systems & CBDC** *(২০২৬ সিলেবাস)* | ★★★★★ | Central Bank Digital Currency (CBDC) — Retail vs Wholesale, Digital Taka, DLT vs centralized, প্রভাব | ★★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে সরাসরি যুক্ত** |
 | | | Payment Systems — RTGS, BEFTN, NPSB, Binimoy, SWIFT, ISO 20022, card & QR settlement | ★★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে সরাসরি যুক্ত** · SO'24 → '২৬ (NPSB) |
@@ -220,35 +220,35 @@
 | | | Data Security — Encryption at rest/transit, DLP, tokenization, masking, HSM, BB ICT Security Guideline | ★★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে সরাসরি যুক্ত** |
 | | | Secure Programming — OWASP Top 10, input validation, parameterized query, SAST/DAST, secure SDLC | ★★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে সরাসরি যুক্ত** |
 | **Computer Fundamental & Data Centre** | ★★★★ | Data Center Infrastructure — Tier I–IV, N+1/2N, PUE, UPS, cooling, DR/BCP, RPO/RTO | ★★★★★ | (১০) · **BB AME'23** · অফিশিয়াল ২০২৬ সিলেবাসে **Data Centre** স্বতন্ত্র টপিক |
-| | | Computer Fundamentals & Acronyms — HTTP/SMTP/DHCP/RAID/VIRUS-এর পূর্ণরূপ | ★★★★ | **(৫৯) সর্ববৃহৎ** · **BB AME'16 ×২** · BB AME'11 |
+| | | Computer Fundamentals & Acronyms — HTTP/SMTP/DHCP/RAID/VIRUS-এর পূর্ণরূপ | ★★★★ | **(১১৪) সর্ববৃহৎ** · **BB AME'16 ×২** · BB AME'11 |
 | | | Blockchain & Emerging Tech — কীভাবে কাজ করে, কেন নিরাপদ | ★★★ | (৮) |
 | | | Digital Banking & Financial Inclusion | ★★★ | (২) · ব্যাংক-নির্দিষ্ট |
-| | | Hardware Components & BIOS — booting, CMOS, UEFI | ★★★ | (২৪) · **BB AME'16 ×২** |
+| | | Hardware Components & BIOS — booting, CMOS, UEFI | ★★★ | (২৫) · **BB AME'16 ×২** |
 | | | ICT in Society & Governance — e-commerce, IR 4.0, e-Government | ★★★ | (২৪) · **BB Recruitment Test'20 ×২** |
 | | | Software Types — system vs application | ★★★ | (১৭) · **BB AME'16** |
 | | | Server Hardware — SAS vs SATA, server maintenance | ★★★ | (৫) |
 | | | Quantum Computing · CLI vs GUI | ★★ | (৩)+(১) |
 | **Client-Server & Web Technology** | ★★★★ | Client-Server Architecture — 2-tier/3-tier/N-tier, microservices, load balancer, reverse proxy | ★★★★★ | **অফিশিয়াল ২০২৬ সিলেবাসে স্বতন্ত্র টপিক** |
-| | | HTTP Protocol — status code, GET vs POST, cookie vs session, JWT, stateless | ★★★★★ | **SO'24 → '২৬** (200/403/503) · (১০) |
-| | | HTML & Web Fundamentals — টেবিল/লিস্টের কোড, static vs dynamic | ★★★ | (৩০) · **BB AP'16** |
+| | | HTTP Protocol — status code, GET vs POST, cookie vs session, JWT, stateless | ★★★★★ | **SO'24 → '২৬** (200/403/503) · (১১) |
+| | | HTML & Web Fundamentals — টেবিল/লিস্টের কোড, static vs dynamic | ★★★ | (৩২) · **BB AP'16** |
 | | | Web Services & APIs — REST vs SOAP | ★★★ | (৮) · **BB AP'19** (SOAP) |
 | | | JavaScript & jQuery — validation, DOM, `$.ajax()` vs `$.get()` | ★★ | (১৬) |
-| | | Full Stack & Backend — three-tier architecture, framework | ★★ | (৭) · BB AME'19 |
+| | | Full Stack & Backend — three-tier architecture, framework | ★★ | (৮) · BB AME'19 |
 | | | CSS & Styling · Same-origin / CORS | ★★ | (৪)+(২) |
 | **AI & ML** | ★★★ | ML Paradigms — supervised vs unsupervised vs reinforcement | ★★★★ | (৬) · **৩ পরীক্ষায় হুবহু** |
-| | | Generative AI & LLM — ব্যাংকিংয়ে প্রয়োগ | ★★★★ | (৪) · **AD'25-এর ইংরেজি রচনার টপিকই ছিল ব্যাংকিং সাইবার-আক্রমণে AI** |
+| | | Generative AI & LLM — ব্যাংকিংয়ে প্রয়োগ | ★★★★ | (৯) · **AD'25-এর ইংরেজি রচনার টপিকই ছিল ব্যাংকিং সাইবার-আক্রমণে AI** |
 | | | Deep Learning & Neural Networks — ANN/CNN/RNN, activation function | ★★★ | (৮) |
-| | | Model Evaluation — accuracy/precision/recall/F1, confusion matrix | ★★★ | (৫) · সমগোত্রীয় BPSC AD(ICT)'25 |
-| | | AI & Expert Systems · Decision tree · Search algorithms · Clustering | ★★ | প্রত্যেকটি (১)–(৮) |
+| | | Model Evaluation — accuracy/precision/recall/F1, confusion matrix | ★★★ | (৬) · সমগোত্রীয় BPSC AD(ICT)'25 |
+| | | AI & Expert Systems · Decision tree · Search algorithms · Clustering | ★★ | প্রত্যেকটি (১)–(৯) |
 | **Electrical & Electronics** | ★★★ | Transistors (BJT & FET) — cut-off/saturation/active region, JFET | ★★★★ | (৯) · **BB AME'23** |
-| | | Electrical Circuits & Protection — fuse/MCB/relay, Norton/Thevenin | ★★★ | (১৩) · **BB AME'17** (battery vs capacitor) |
+| | | Electrical Circuits & Protection — fuse/MCB/relay, Norton/Thevenin | ★★★ | (১৪) · **BB AME'17** (battery vs capacitor) |
 | | | Electrical Machines — alternator, induction motor, slip | ★★★ | (১) · **BB AME'19** |
-| | | Semiconductor & Diodes · DAC/ADC · Op-amp · AC power | ★★★ | প্রত্যেকটি (২)–(৪) |
-| **Compiler & TOC** | ★★★ | Compiler vs Interpreter — পার্থক্য, compiler-এর phase | ★★★★ | (৭) · **৬ পরীক্ষায় হুবহু** |
+| | | Semiconductor & Diodes · DAC/ADC · Op-amp · AC power | ★★★ | প্রত্যেকটি (২)–(৫) |
+| **Compiler & TOC** | ★★★ | Compiler vs Interpreter — পার্থক্য, compiler-এর phase | ★★★★ | (৮) · **৬ পরীক্ষায় হুবহু** |
 | | | Grammar & Ambiguity — CFG, derivation tree | ★★★★ | (৫) · **SO'24 → '২৬** |
 | | | Regular Expressions & Finite Automata — DFA/NFA design | ★★★ | (৭) |
 | | | Lexical Analysis & Phases · Linker & Loader | ★★ | (৫)+(১) |
-| **Programming Languages** | ★★ | .NET Framework — component, CLR, garbage collection | ★★ | (৬) · সবই ২০১৭–২০১৯-এর ব্যাংক পরীক্ষা |
+| **Programming Languages** | ★★ | .NET Framework — component, CLR, garbage collection | ★★ | (৬) · প্রায় সবই ২০১৭–২০১৯-এর ব্যাংক পরীক্ষা |
 | **Image Processing** | ★ | Vector vs Raster · Color model · Edge detection · Morphology | ★ | (৭) · কোনো BB hit নেই |
 | **MS Office** | ★ | Excel function | ★ | (১) |
 
@@ -262,17 +262,17 @@
 | | | Probability & Distributions — Conditional Probability, Bayes' Theorem, Binomial, Poisson, Normal | ★★★★★ | **AD'25** (Probability) + **অফিশিয়াল ২০২৬ সিলেবাস** |
 | | | Correlation, Regression & Hypothesis Testing — Pearson r, linear regression, p-value, t-test/chi-square ধারণা | ★★★★ | **অফিশিয়াল ২০২৬ সিলেবাস (Fundamentals of Statistics)** |
 | **গণিত (General Math ২০ নম্বর)** | ★★★★★ | Calculus & Integration | ★★★★★ | **AD'25** (∫₀²(2x²+3x)dx) · (২) |
-| | | Arithmetic & Algebra — `x+1/x`, সরলীকরণ, করণী | ★★★★ | (১৬) · **BB AP'23 ×২** · **BB AME'23** |
+| | | Arithmetic & Algebra — `x+1/x`, সরলীকরণ, করণী | ★★★★ | (২০) · **BB AP'23 ×২** · **BB AME'23** |
 | | | Percentage, Profit & Loss, সুদ | ★★★★ | (১২) · **BB AP'23** · **BB AME'23 ×২** |
 | | | Geometry & Coordinate Geometry | ★★★★ | (১০) · **BB AP'23** · **BB AME'23** |
-| | | Set Theory & Discrete Math | ★★★ | (১৩) |
-| | | Propositional Logic — tautology, truth table | ★★★ | (৪) · **BB AP'16** |
-| | | Basic Arithmetic & Average · Ratio · Speed-Time-Distance | ★★★ | (১১)+(৪)+(৪) |
+| | | Set Theory & Discrete Math | ★★★ | (১৪) |
+| | | Propositional Logic — tautology, truth table | ★★★ | (৫) · **BB AP'16** |
+| | | Basic Arithmetic & Average · Ratio · Speed-Time-Distance | ★★★ | (১১)+(৬)+(৫) |
 | | | Permutations & Combinations | ★★★ | (৬) |
 | | | Recurrence Relation & Induction · Numerical Methods · Analytical Reasoning | ★★ | প্রত্যেকটি (২)–(৩) |
-| **ইংরেজি (২০ নম্বর)** | ★★★★★ | Focus Writing in English (১০ নম্বর) — ব্যাংকিং/প্রযুক্তি/Fintech/Cybersecurity টপিক | ★★★★★ | **AD'25** · **(৩৭) সর্ববৃহৎ** · SO'24 · **অফিশিয়াল সিলেবাসে ১০ নম্বর** |
-| | | Bangla to English Translation (১০ নম্বর) | ★★★★★ | **AD'25** · (১৮) · SO'24 · BB AP'23 · **অফিশিয়াল সিলেবাসে ১০ নম্বর** |
-| | | English Grammar / Reading Comprehension / Letter / Vocabulary | ★ | (২৯)+(৫)+(৬)+(৭) · অফিশিয়াল ২০২৬ সিলেবাসের নম্বর বিভাজনে নেই |
+| **ইংরেজি (২০ নম্বর)** | ★★★★★ | Focus Writing in English (১০ নম্বর) — ব্যাংকিং/প্রযুক্তি/Fintech/Cybersecurity টপিক | ★★★★★ | **AD'25** · **(৪১) সর্ববৃহৎ** · SO'24 · **অফিশিয়াল সিলেবাসে ১০ নম্বর** |
+| | | Bangla to English Translation (১০ নম্বর) | ★★★★★ | **AD'25** · (২০) · SO'24 · BB AP'23 · **অফিশিয়াল সিলেবাসে ১০ নম্বর** |
+| | | English Grammar / Reading Comprehension / Letter / Vocabulary | ★ | (৩০)+(৫)+(৬)+(৭) · অফিশিয়াল ২০২৬ সিলেবাসের নম্বর বিভাজনে নেই |
 | **বাংলা** | ★ | Focus Writing / Translation / ব্যাকরণ | ★ | AD'25-এ **০টি** · অফিশিয়াল ২০২৬ সিলেবাসের নম্বর বিভাজনে নেই |
 | **GK (লিখিত অংশে)** | ★ | Banking & ICT Abbreviations / Bangladesh / International | ★ | অফিশিয়াল ২০২৬ সিলেবাসের লিখিত নম্বর বিভাজনে নেই (MCQ-তে ১০ নম্বর) |
 
@@ -302,19 +302,19 @@
 
 | # | যা আসবে | কেন | ★ |
 |---|---|---|---|
-| ১২ | **Subnetting** — ব্লক ভাগ করে network/broadcast/mask/usable range; VLSM | SO'24 (14.24.74.0/24, ১২০+৬০ host) → '২৬-এ হুবহু; **(১০৯) ভাণ্ডারের সর্ববৃহৎ**; এক প্রশ্ন ৪ পরীক্ষায় | ★★★★★ |
-| ১৩ | **SQL aggregation query** — `GROUP BY` + `COUNT` + `AVG`, ডিপার্টমেন্টভিত্তিক | SO'24 → '২৬-এ হুবহু; (৮৭); BB AP'23, BB AP'16-এও SQL | ★★★★★ |
+| ১২ | **Subnetting** — ব্লক ভাগ করে network/broadcast/mask/usable range; VLSM | SO'24 (14.24.74.0/24, ১২০+৬০ host) → '২৬-এ হুবহু; **(১২৫) networks-এর সর্ববৃহৎ**; এক প্রশ্ন ৪ পরীক্ষায় | ★★★★★ |
+| ১৩ | **SQL aggregation query** — `GROUP BY` + `COUNT` + `AVG`, ডিপার্টমেন্টভিত্তিক | SO'24 → '২৬-এ হুবহু; (৯৯); BB AP'23-এও SQL | ★★★★★ |
 | ১৪ | **K-map দিয়ে minimal SOP** — grid এঁকে, loop দেখিয়ে | SO'24 (Σm(0,3,5,7,8,10,11,12,13,14,15)) → '২৬-এ হুবহু; ২টা আলাদা instance ২ পরীক্ষায় | ★★★★★ |
 | ১৫ | **Hashing vs Encryption-এর পার্থক্য** | SO'24 → '২৬-এ হুবহু; আরও DESCO'22, BKSP'22 — **৪ পরীক্ষা** | ★★★★★ |
 | ১৬ | **Unit testing vs Integration testing** | SO'24 → '২৬-এ হুবহু; black-box vs white-box **৫ পরীক্ষায় হুবহু** | ★★★★★ |
 | ১৭ | **Cache: compulsory vs capacity miss; direct-mapped tag/index/offset; average access time** | **BB ৩ পরীক্ষায় — SO'24, AME'23, AME'17** | ★★★★★ |
 | ১৮ | **Pipelining কেন single-cycle-এর চেয়ে ভালো; pipeline stage ও hazard** | **BB ৩ পরীক্ষায় — SO'24, AME'19, AME'11** | ★★★★★ |
 | ১৯ | **Circular queue কেন linear queue-র চেয়ে ভালো** | SO'24 → '২৬-এ হুবহু; BB Recruitment Test'20-এ enqueue-র ধাপ | ★★★★ |
-| ২০ | **Tree-র পরিভাষা** (tree, leaf node, internal node, height) + দুই traversal থেকে গাছ | SO'24 → '২৬-এ হুবহু; **(২৭) data-structure-এর সর্ববৃহৎ** | ★★★★ |
+| ২০ | **Tree-র পরিভাষা** (tree, leaf node, internal node, height) + দুই traversal থেকে গাছ | SO'24 → '২৬-এ হুবহু; **(২৮) data-structure-এর সর্ববৃহৎ** | ★★★★ |
 | ২১ | **Multiplexing guard band** — n×bandwidth + (n−1)×guard band | SO'24 → '২৬-এ হুবহু; TDMA data-rate math **৩ পরীক্ষায় হুবহু** | ★★★★ |
 | ২২ | **HTTP status code-এর সঠিক standard phrase** (200/403/503) | SO'24 → '২৬-এ হুবহু; AD'25-এর MCQ-তেও 500 | ★★★★ |
 | ২৩ | **Java output tracing — static variable + recursion** | SO'24 → '২৬-এ হুবহু; (৫৭) C output tracing সহ | ★★★★ |
-| ২৪ | **PaaS/IaaS/SaaS — দৃশ্যপট দিয়ে কোনটা বাছবেন** | SO'24 → '২৬-এ হুবহু; **BB AME'23 ×২** | ★★★★ |
+| ২৪ | **PaaS/IaaS/SaaS — দৃশ্যপট দিয়ে কোনটা বাছবেন** | SO'24 → '২৬-এ হুবহু; **BB AME'23** | ★★★★ |
 | ২৫ | **দশ লক্ষ sorted সংখ্যায় কোন search + যুক্তি** | SO'24 → '২৬-এ হুবহু | ★★★★ |
 | ২৬ | **Grammar ambiguity — `E → E+E \| E*E \| id`, `id+id*id`** | SO'24 → '২৬-এ হুবহু | ★★★★ |
 | ২৭ | **ব্যাংকিং GK short answer** — NPSB-র পূর্ণরূপ, জাতীয় স্মৃতিসৌধের স্থপতি, UK-র কেন্দ্রীয় ব্যাংক, WEO প্রকাশক, প্রথম সাবমেরিন কেবল | SO'24-এর ৫টাই → '২৬-এ হুবহু | ★★★★ |
@@ -323,42 +323,42 @@
 
 | # | যা আসবে | কেন | ★ |
 |---|---|---|---|
-| ২৮ | **CPU scheduling** — FCFS/SJF/Priority/RR-এর Gantt chart + AWT + ATAT | (২৫)+(৬); সমগোত্রীয় **BPSC AD(ICT) (CS/CSE) 29.05.2025**-এ পাঁচ-process টেবিল; BB AME'11-এ turnaround time | ★★★★ |
+| ২৮ | **CPU scheduling** — FCFS/SJF/Priority/RR-এর Gantt chart + AWT + ATAT | (২৭)+(৬); সমগোত্রীয় **BPSC AD(ICT) (CS/CSE) 29.05.2025**-এ পাঁচ-process টেবিল; BB AME'11-এ turnaround time | ★★★★ |
 | ২৯ | **OOP: polymorphism, overloading vs overriding, inheritance — কোড উদাহরণসহ** | **BB ৪ পরীক্ষায় — AP'23 (method overload/override/hide), '20 (inheritance types), AP'16, AP'19 (Overdraft Account class)** | ★★★★ |
 | ৩০ | **CIA triad ও আক্রমণের সাথে ম্যাপিং** | **BB AP'23** (falsification/interception/masquerade/DoS-এর সাথে মেলানো) | ★★★★ |
 | ৩১ | **Hash table — linear probing দিয়ে collision resolution** | **BB AP'23** (size 13, h(k)=k mod 13, keys 10/3/6/16/17/19) | ★★★★ |
 | ৩২ | **UML class diagram দৃশ্যপট থেকে** | **BB AP'23** (token-ring LAN class diagram); ATM/online-banking use case ৩ ব্যাংক পরীক্ষায় | ★★★★ |
-| ৩৩ | **C প্রোগ্রাম লেখা** — prime/factorial/Fibonacci/series/array max | **(১১১) সর্ববৃহৎ**; BB AP'23 (LCM), BB AP'16 (Fibonacci), BB AP'19 (২০ আইটেমের max), BB'20 (overtime বেতন) | ★★★★ |
-| ৩৪ | **Recursion — factorial/digit sum, iterative রূপসহ** | (৩৮); **BB Recruitment Test'20** | ★★★★ |
-| ৩৫ | **Sorting — ধাপে ধাপে trace + complexity টেবিল** | **(৩৬) সর্ববৃহৎ**; **BB Recruitment Test'20** (insertion sort) | ★★★★ |
+| ৩৩ | **C প্রোগ্রাম লেখা** — prime/factorial/Fibonacci/series/array max | **(১৩৫) সর্ববৃহৎ**; BB AP'23 (LCM), BB AP'16 (Fibonacci), BB AP'19 (২০ আইটেমের max), BB'20 (overtime বেতন) | ★★★★ |
+| ৩৪ | **Recursion — factorial/digit sum, iterative রূপসহ** | (৩৯); **BB Recruitment Test'20** | ★★★★ |
+| ৩৫ | **Sorting — ধাপে ধাপে trace + complexity টেবিল** | **(৪০) সর্ববৃহৎ**; **BB Recruitment Test'20** (insertion sort) | ★★★★ |
 | ৩৬ | **Adjacency list ↔ adjacency matrix রূপান্তর** | **BB AP'23** (৭ vertex complete binary tree) | ★★★★ |
 | ৩৭ | **ATM/payment gateway testing বা audit দৃশ্যপট** | **BB AME'19** (ATM testing ১০ ধাপ) · **BB AME'23** (payment gateway risk audit) | ★★★★ |
 | ৩৮ | **Data centre — energy efficiency, TIER, DR/BCP** | **BB AME'23** (data center energy efficiency); Combined Bank SO'24 (DR plan) | ★★★★ |
-| ৩৯ | **OSI layer — কোন layer-এ কী, বা design সিদ্ধান্ত** | (৫২); **BB AP'23** (end-to-end encryption কোন layer-এ) · **BB AP'19** (flow control কোন দুই layer) | ★★★★ |
+| ৩৯ | **OSI layer — কোন layer-এ কী, বা design সিদ্ধান্ত** | (৫৯); **BB AP'23** (end-to-end encryption কোন layer-এ) · **BB AP'19** (flow control কোন দুই layer) | ★★★★ |
 | ৪০ | **Number system conversion + parity/error detection** | (২৬); **BB Recruitment Test'20** · **BB AP'19** (`(12345)₁₀ = (?)₈`) · **BB AME'23** (parity, "Delta"-র ASCII) | ★★★★ |
-| ৪১ | **RAID level — কোনটা ব্যাংকের জন্য, কেন** | (১৫); ২ পরীক্ষায় হুবহু; Sonali PLC DBA'24-এ ডেটাবেজে RAID | ★★★ |
-| ৪২ | **Linux command** — permission, listing, search, disk, network | **(৪৭) OS-র সর্ববৃহৎ**; ব্যাংকের লিখিতে প্রমিত অংশ | ★★★ |
-| ৪৩ | **Interpreter vs Compiler** | **৬ পরীক্ষায় হুবহু** — লিখিত অংশের সবচেয়ে বেশি পুনরাবৃত্ত প্রশ্ন | ★★★ |
+| ৪১ | **RAID level — কোনটা ব্যাংকের জন্য, কেন** | (১৬); ২ পরীক্ষায় হুবহু; Sonali PLC DBA'24-এ ডেটাবেজে RAID | ★★★ |
+| ৪২ | **Linux command** — permission, listing, search, disk, network | **(৫৩) OS-র সর্ববৃহৎ**; ব্যাংকের লিখিতে প্রমিত অংশ | ★★★ |
+| ৪৩ | **Interpreter vs Compiler** | **৬ পরীক্ষায় হুবহু** — লিখিত IT অংশের সবচেয়ে বেশি পুনরাবৃত্ত প্রশ্ন | ★★★ |
 | ৪৪ | **SQL injection / XSS — কীভাবে হয়, কীভাবে ঠেকাবেন** | **৩ পরীক্ষায় হুবহু**; **BB AME'17** (web server সুরক্ষার ধাপ) | ★★★ |
-| ৪৫ | **ER diagram দৃশ্যপট থেকে → টেবিলে রূপান্তর** | (২৫); RAKUB ME'21-এ "SKY Bank Ltd."-এর ERD | ★★★ |
+| ৪৫ | **ER diagram দৃশ্যপট থেকে → টেবিলে রূপান্তর** | (২৬); RAKUB ME'21-এ "SKY Bank Ltd."-এর ERD | ★★★ |
 | ৪৬ | **TCP vs UDP + ৩-way handshake ডায়াগ্রাম** | **৩ পরীক্ষায় হুবহু**; **BB Recruitment Test'20** (TCP কীভাবে reliability দেয়) | ★★★ |
 | ৪৭ | **Page replacement — FIFO/LRU/Optimal-এ page fault গোনা** | (১৬); BSCCPL'26, BPDB'21, BPDB'24, Combined Bank'23 | ★★★ |
-| ৪৮ | **Digital signature + 2FA কীভাবে কাজ করে** | (১৬); ২ পরীক্ষায় হুবহু; AD'25-এর MCQ-তে digital signature দুইবার | ★★★ |
+| ৪৮ | **Digital signature + 2FA কীভাবে কাজ করে** | (১৭); ২ পরীক্ষায় হুবহু; AD'25-এর MCQ-তে digital signature তিনবার | ★★★ |
 | ৪৯ | **8086 addressing mode / assembly instruction** | (৮); **BB AME'17** (8086 addressing mode) · **BB AME'11** (8086 vs 8088, flag) | ★★★ |
 | ৫০ | **Latch vs Flip-flop** | **BB AME'17**; SPCBL'21-এ হুবহু | ★★★ |
 
 ### ঘ. CTI-র ধাঁচ — প্রশ্নকর্তা CTI হলে অতিরিক্ত যা আসতে পারে
 
-*(এগুলো CTI'21-এর ১৩ প্রশ্ন থেকে। একটা পত্রের ডেটা, তাই স্টার সাবধানে দেওয়া। যেখানে BB-র নিজের প্যাটার্নের সাথেও মিলেছে, সেখানে আলাদা করে লেখা আছে।)*
+*(এগুলো CTI'21-এর ১২ প্রশ্ন থেকে। একটা পত্রের ডেটা, তাই স্টার সাবধানে দেওয়া। যেখানে BB-র নিজের প্যাটার্নের সাথেও মিলেছে, সেখানে আলাদা করে লেখা আছে।)*
 
 | # | যা আসতে পারে | কেন | ★ |
 |---|---|---|---|
-| ৫১ | **তিন algorithm, এক টেবিল, এক প্রশ্নে** — FCFS + **Preemptive SJF (SRTF)** + Round Robin (quantum দেওয়া) — Gantt chart ও average waiting time | CTI'21 হুবহু এই তিনটা একসাথে চেয়েছে; #২৮-এর সাথে মেলে। **Preemptive SJF-এ students সবচেয়ে বেশি ভুল করে**, কারণ প্রতিটা নতুন arrival-এ running process-এর *remaining* time-এর সাথে তুলনা করতে হয়। *(ভাণ্ডারে এই প্রশ্নের process টেবিলটা ছাপা নেই; উত্তরে একটা নমুনা টেবিল ধরে পদ্ধতি দেখানো হয়েছে — `1. All-previous-year-answer/written-answers/operating-system.md`, প্রশ্ন ১৮।)* | ★★★★ |
+| ৫১ | **তিন algorithm, এক টেবিল, এক প্রশ্নে** — FCFS + **Preemptive SJF (SRTF)** + Round Robin (quantum দেওয়া) — Gantt chart ও average waiting time | CTI'21 হুবহু এই তিনটা একসাথে চেয়েছে; #২৮-এর সাথে মেলে। **Preemptive SJF-এ students সবচেয়ে বেশি ভুল করে**, কারণ প্রতিটা নতুন arrival-এ running process-এর *remaining* time-এর সাথে তুলনা করতে হয়। *(ভাণ্ডারে এই প্রশ্নের process টেবিলটা ছাপা নেই; উত্তরে একটা নমুনা টেবিল ধরে পদ্ধতি দেখানো হয়েছে — `1. All-previous-year-answer/written-answers/operating-system.md`, প্রশ্ন ২০।)* | ★★★★ |
 | ৫২ | **VLSM, বড় ব্লক আগে, দেওয়া prefix যথেষ্ট কি না যাচাই** | CTI'21 (/20-তে ১৯,৪৫৬ address লাগে, আছে ৪০৯৬); #১২-এর সাথে মেলে। আগে size-check, তারপর allocate | ★★★★★ |
 | ৫৩ | **Disk হিসাব** — surface × track × sector × byte = capacity; sector-প্রতি overhead বাদ দিয়ে formatted space; rpm থেকে transfer rate | CTI'21। সূত্র ছোট, কিন্তু ইউনিট (B → KB → MB) রূপান্তরে ভুল হয় | ★★★★ |
 | ৫৪ | **TDM-এ ফাইল পাঠানোর মোট সময়** — slot, channel bit rate, delay দেওয়া | CTI'21; TDMA math ৩ পরীক্ষায় হুবহু (#২১-এর সাথে মেলে) | ★★★★ |
 | ৫৫ | **Preorder + Inorder → গাছ আঁকো, তারপর একটা recursive function লেখো** (`sumNodes`, height, leaf গোনা) | CTI'21; #২০-এর সাথে মেলে। শুধু গাছ আঁকা শিখলে অর্ধেক, function-টা লেখাও অভ্যাস করুন | ★★★★★ |
-| ৫৬ | **তিন টেবিল, তিন query** — প্রতি employee-র ছুটির সংখ্যা (`GROUP BY` + `JOIN`), বিভাগ ফিল্টার + `HAVING COUNT(*) >= ৫`, আর টেবিলদুটোর mapping cardinality (1:1 / 1:N / M:N) | CTI'21; #১৩-এর সাথে মেলে। **Employee আর Holiday-র মধ্যে সরাসরি কোনো যোগসূত্র (foreign key) নেই** — বাড়তি নম্বরের জন্য লিখুন: ধারণাগতভাবে M:N, আর সংযোগ হতে পারে শুধু `Leave.date` ↔ `Holiday.Date`-এর মাধ্যমে (`1. All-previous-year-answer/written-answers/database.md`, প্রশ্ন ৪৭) | ★★★★ |
+| ৫৬ | **তিন টেবিল, তিন query** — প্রতি employee-র ছুটির সংখ্যা (`GROUP BY` + `JOIN`), বিভাগ ফিল্টার + `HAVING COUNT(*) >= ৫`, আর টেবিলদুটোর mapping cardinality (1:1 / 1:N / M:N) | CTI'21; #১৩-এর সাথে মেলে। **Employee আর Holiday-র মধ্যে সরাসরি কোনো যোগসূত্র (foreign key) নেই** — বাড়তি নম্বরের জন্য লিখুন: ধারণাগতভাবে M:N, আর সংযোগ হতে পারে শুধু `Leave.date` ↔ `Holiday.Date`-এর মাধ্যমে (`1. All-previous-year-answer/written-answers/database.md`, প্রশ্ন ৫৬) | ★★★★ |
 | ৫৭ | **দৃশ্যপট থেকে ER diagram, তারপর টেবিল** — Game/Team/Referee/Player/Stadium/Match ধাঁচের ৫–৬ entity | CTI'21; #৪৫-এর সাথে মেলে; Janata Bank ASA'21-এও একই ERD। **দুই ধাপই আলাদা নম্বরের** | ★★★★ |
 | ৫৮ | **7-segment display** (BCD → a–g) ও **2-to-4 decoder/DEMUX** | CTI'21। শুধু truth table নয়, **সার্কিট আঁকাও** লাগবে | ★★★ |
 | ৫৯ | **C কোড: string parse করে সিদ্ধান্ত** — IPv4 string থেকে প্রথম octet বের করে class A/B/C/D/E বলা | CTI'21। `sscanf`/`atoi`/manual parse, তারপর range check (১–১২৬ A, ১২৮–১৯১ B, ১৯২–২২৩ C, ২২৪–২৩৯ D, ২৪০+ E; ১২৭ loopback) | ★★★ |
@@ -417,4 +417,4 @@
 
 ## যাচাইকরণ নোট
 
-সব স্টার, সংখ্যা আর পরীক্ষার নাম `2. All-previous-year-question/`-এর ভেতরের আসল exam tag থেকে গোনা — কোনোটাই অনুমান করা নয়। মার্ক ডিস্ট্রিবিউশন ও নতুন টপিকগুলো বাংলাদেশ ব্যাংকের অফিশিয়াল বিজ্ঞপ্তি (**বিজ্ঞপ্তি নং: ৯৫/২০২৬, তারিখ: ০৩ ডিসেম্বর ২০২৬**) থেকে আপডেট করা হয়েছে। DU IIT অংশটা `ET: DU` exam tag ও DU IIT-র *BSSE Curriculum (2022–2023)* (`1705208336BSSECurriculum2022-2023.pdf`) থেকে বিশ্লেষণ করে যোগ করা হয়েছে। CTI অংশটা ১৩টা প্রশ্নের (`ET: CTI` tag) ওপর দাঁড়ানো; ভাণ্ডারে CTI-র আর কোনো পরীক্ষা নেই। **CTI-র নাম বা পূর্ণরূপ ভাণ্ডারে কোথাও লেখা নেই**, তাই এখানে শুধু tag-টাই ব্যবহার করা হয়েছে। Prediction অংশটা ঐতিহাসিক প্যাটার্ন ও সিলেবাস থেকে করা পূর্বাভাস, নিশ্চয়তা নয়।
+সব স্টার, সংখ্যা আর পরীক্ষার নাম `2. All-previous-year-question/`-এর ভেতরের আসল exam tag থেকে গোনা — কোনোটাই অনুমান করা নয়। মার্ক ডিস্ট্রিবিউশন ও নতুন টপিকগুলো বাংলাদেশ ব্যাংকের অফিশিয়াল বিজ্ঞপ্তি (**বিজ্ঞপ্তি নং: ৯৫/২০২৬, তারিখ: ০৩ ডিসেম্বর ২০২৬**) থেকে আপডেট করা হয়েছে। DU IIT অংশটা `ET: DU` exam tag ও DU IIT-র *BSSE Curriculum (2022–2023)* (`1705208336BSSECurriculum2022-2023.pdf`) থেকে বিশ্লেষণ করে যোগ করা হয়েছে। CTI অংশটা `Rupali Bank Limited Assistant Network Engineer (ANE) 2021`-এর ১২টা প্রশ্নের (`ET: CTI` tag) ওপর দাঁড়ানো; ভাণ্ডারে CTI-র আরেকটা পরীক্ষা — `Combined Bank Assistant Engineer (IT) 28.11.2026` (১৯টি লিখিত প্রশ্ন) — আছে, কিন্তু সেটা এই শিটে বিশ্লেষণ করা হয়নি। **CTI-র নাম বা পূর্ণরূপ ভাণ্ডারে কোথাও লেখা নেই**, তাই এখানে শুধু tag-টাই ব্যবহার করা হয়েছে। Prediction অংশটা ঐতিহাসিক প্যাটার্ন ও সিলেবাস থেকে করা পূর্বাভাস, নিশ্চয়তা নয়।

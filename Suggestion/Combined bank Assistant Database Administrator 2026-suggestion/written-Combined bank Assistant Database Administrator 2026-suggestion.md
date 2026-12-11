@@ -1,6 +1,6 @@
 # কম্বাইন্ড ব্যাংক অ্যাসিস্ট্যান্ট ডেটাবেজ অ্যাডমিনিস্ট্রেটর ২০২৬ — লিখিত সাজেশন
 
-**ভিত্তি:** [`2. All-previous-year-question/`](../../2.%20All-previous-year-question/)-এর ৫০টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৫,৯১০টি প্রশ্ন, ৩৫০টি আলাদা পরীক্ষা, ২০১১–২০২৬। লিখিত অংশে ৩,১৬৮টি প্রশ্ন। এই পদের **১৩২টি লিখিত রেকর্ড**।
+**ভিত্তি:** [`2. All-previous-year-question/`](../../2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। লিখিত অংশে ৩,৫৪০টি প্রশ্ন। এই পদের **১৩২টি লিখিত রেকর্ড**।
 
 **মূল রেফারেন্স প্রশ্নপত্র — সবগুলো সম্পূর্ণ পড়া:**
 
@@ -20,7 +20,7 @@
 দুটো জিনিস খেয়াল করার মতো:
 
 1. **ডেটাবেজ সবচেয়ে বড় (২৭), কিন্তু MCQ-র মতো একচেটিয়া নয়।** লিখিততে GK (২৫) আর নেটওয়ার্কিং (২৩) প্রায় সমান জায়গা নেয় — শুধু ডেটাবেজ পড়ে লিখিতে পাশ করা যাবে না।
-2. **`RAKUB ADBA 2020`-এর ১২টি প্রশ্নের ১২টিই ডেটাবেজ থেকে।** অর্থাৎ কোনো কোনো পত্র পুরোপুরি ডেটাবেজকেন্দ্রিকও হতে পারে — দুই ধরনের পত্রের জন্যই প্রস্তুত থাকতে হবে।
+2. **`RAKUB Assistant Database Administrator 2020`-এর ১২টি প্রশ্নের ১২টিই ডেটাবেজ থেকে।** অর্থাৎ কোনো কোনো পত্র পুরোপুরি ডেটাবেজকেন্দ্রিকও হতে পারে — দুই ধরনের পত্রের জন্যই প্রস্তুত থাকতে হবে।
 
 ### স্টারের অর্থ
 
@@ -32,7 +32,7 @@
 | ★★ | আছে, কিন্তু ঘনত্ব কম |
 | ★ | বিরল — সময় থাকলে দেখবেন |
 
-`SB'24` = Sonali Bank PLC ADBA 23.02.2024 · `SJ'22` = Sonali & Janata Bank ADBA 2022 · `RAKUB'20` = RAKUB ADBA 2020 · `(৮৭)` = ঐ সাবটপিকে মোট প্রশ্ন
+`SB'24` = Sonali Bank PLC Assistant Database Administrator 23.02.2024 · `SJ'22` = Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 · `RAKUB'20` = RAKUB Assistant Database Administrator 2020 · `(৯৯)` = ঐ সাবটপিকে মোট প্রশ্ন
 
 ---
 
@@ -40,69 +40,69 @@
 
 | Topic | ★ | Subtopic | ★ | প্রমাণ |
 |---|---|---|---|---|
-| **Database** | ★★★★★ | SQL Queries — **জোড় সংখ্যা বের করা; দুই টেবিলের UNCOMMON নাম; HR schema (minimum salary > 10000); parent থেকে child টেবিলে কপি; শীর্ষ n% বের করা** | ★★★★★ | **RAKUB'20-এ ৪টি আলাদা query** · ×৫ · **(৮৭) সর্ববৃহৎ** |
+| **Database** | ★★★★★ | SQL Queries — **জোড় সংখ্যা বের করা; দুই টেবিলের UNCOMMON নাম; HR schema (minimum salary > 10000); parent থেকে child টেবিলে কপি; শীর্ষ n% বের করা** | ★★★★★ | **RAKUB'20-এ ৪টি আলাদা query** · ×৫ · **(৯৯) সর্ববৃহৎ** |
 | | | DBMS Architecture & Features — **DBA/Database Engineer-এর দায়িত্ব; View বনাম Materialized View ও কখন কোনটা** | ★★★★★ | **RAKUB'20-এ ২টি** · **SJ'22** · **SB'24** · ×৪ · (২৬) |
 | | | Keys in DBMS — **Primary key বনাম Unique key; Drop বনাম Purge; Delete বনাম Truncate; functional dependency থেকে candidate key; primary/candidate/super key** | ★★★★★ | **RAKUB'20** · **SJ'22-এ ২টি** · ×৩ · (৩৪) |
-| | | Database Backup & Disaster Recovery — **incremental বনাম differential backup, ব্যাংকিং সিস্টেমে কোনটা; ডেটা না হারানোর উপায়** | ★★★★★ | **SB'24-এ ২টি** · **RAKUB'20** · ×৩ · (৮) |
-| | | Transaction Management & ACID — **ACID properties; case study দিয়ে সমাধান** | ★★★★★ | **RAKUB'20** · **SB'24** · ×২ · (১৪) |
-| | | Normalization & Database Design — **ডেটাবেজ normalize করে ER Diagram আঁকা** | ★★★★★ | **SB'24** · ×২ · (২১) |
+| | | Database Backup & Disaster Recovery — **incremental বনাম differential backup, ব্যাংকিং সিস্টেমে কোনটা; ডেটা না হারানোর উপায়** | ★★★★★ | **SB'24-এ ২টি** · **RAKUB'20** · ×৩ · (৯) |
+| | | Transaction Management & ACID — **ACID properties; case study দিয়ে সমাধান** | ★★★★★ | **RAKUB'20** · **SB'24** · ×২ · (১৭) |
+| | | Normalization & Database Design — **ডেটাবেজ normalize করে ER Diagram আঁকা** | ★★★★★ | **SB'24** · ×২ · (২৩) |
 | | | Relational Data Model & ER Relationships — **constraint কী, table-level বনাম column-level constraint; weak বনাম strong entity** | ★★★★★ | **RAKUB'20** · **SJ'22** · ×২ · (১৪) |
-| | | ER Diagram & Database Design — **দৃশ্যপট থেকে ER ডায়াগ্রাম আঁকা (যেমন BPL)** | ★★★★★ | **SJ'22** · (২৫) |
-| | | SQL Commands (DDL, DML, DCL, TCL) — **ডুপ্লিকেট ডেটা খুঁজে বের করা; DDL ও DML ব্যাখ্যা** | ★★★★★ | **RAKUB'20** · ×২ · (১৮) |
+| | | ER Diagram & Database Design — **দৃশ্যপট থেকে ER ডায়াগ্রাম আঁকা (যেমন BPL)** | ★★★★★ | **SJ'22** · (২৬) |
+| | | SQL Commands (DDL, DML, DCL, TCL) — **ডুপ্লিকেট ডেটা খুঁজে বের করা; DDL ও DML ব্যাখ্যা** | ★★★★★ | **RAKUB'20** · ×২ · (১৯) |
 | | | Indexing & Query Optimization — **Indexing কী, কোথায় ব্যবহার হয়** | ★★★★★ | **RAKUB'20** · (১০) |
 | | | PL/SQL & Database Triggers — **টেবিল থেকে সুদের হার বের করতে SQL প্রোগ্রাম** | ★★★★★ | **SB'24** · (৭) |
 | | | Distributed & Parallel Databases — distributed database কী | ★★★★★ | **SJ'22** · (৫) |
 | | | Data Warehousing, Data Mining & BI · SQL Joins · NoSQL · JDBC | ★★★ | (৯)+(৭)+(২)+(২) |
-| **GK (সাধারণ অংশ)** | ★★★★★ | Bangladesh Affairs — **GI পণ্য কী; ECNEC-এর কাজ; সার্বিক অর্থনীতি ও মূল্যস্ফীতি** | ★★★★★ | **SB'24-এ ৩টি** · ×১০ · **(১১৪) সর্ববৃহৎ** |
-| | | International Affairs — **Green Economy বনাম Blue Economy; Westminster সরকার ব্যবস্থা** | ★★★★★ | **SB'24-এ ২টি** · ×৯ · (৭০) |
-| | | Everyday Science & Environment — **ECG বনাম ECHO; "ট্রানজিস্টরের আবিষ্কার পৃথিবী বদলে দিয়েছে" — ব্যাখ্যা** | ★★★★★ | **SB'24-এ ২টি** · ×৬ · (২২) |
+| **GK (সাধারণ অংশ)** | ★★★★★ | Bangladesh Affairs — **GI পণ্য কী; ECNEC-এর কাজ; সার্বিক অর্থনীতি ও মূল্যস্ফীতি** | ★★★★★ | **SB'24-এ ৩টি** · ×১০ · **(১১৭) সর্ববৃহৎ** |
+| | | International Affairs — **Green Economy বনাম Blue Economy; Westminster সরকার ব্যবস্থা** | ★★★★★ | **SB'24-এ ২টি** · ×৯ · (৭৩) |
+| | | Everyday Science & Environment — **ECG বনাম ECHO; "ট্রানজিস্টরের আবিষ্কার পৃথিবী বদলে দিয়েছে" — ব্যাখ্যা** | ★★★★★ | **SB'24-এ ২টি** · ×৬ · (২৩) |
 | | | Banking & ICT Abbreviations — RTGS, NPSB, BEFTN | ★★★★ | (৮) |
-| **Computer Networks** | ★★★★ | Multiplexing & Bandwidth — TDM/FDM/WDM | ★★★★★ | ×৩ · (১৮) |
-| | | Digital Modulation & Signal Processing — BPSK/QPSK/QAM constellation | ★★★★★ | ×৩ · (১০) |
-| | | Subnetting & IP Addressing — **classful থেকে classless ঠিকানায় যাওয়ার মূল কারণ** | ★★★★★ | **SB'24** · **(১০৯) ভাণ্ডারের সর্ববৃহৎ** |
+| **Computer Networks** | ★★★★ | Multiplexing & Bandwidth — TDM/FDM/WDM | ★★★★★ | ×৩ · (১৯) |
+| | | Digital Modulation & Signal Processing — BPSK/QPSK/QAM constellation | ★★★★★ | ×৩ · (১১) |
+| | | Subnetting & IP Addressing — **classful থেকে classless ঠিকানায় যাওয়ার মূল কারণ** | ★★★★★ | **SB'24** · **(১২৫) networks-এর সর্ববৃহৎ** |
 | | | Pulse Code Modulation (PCM) · Network Layer (Fragmentation & Tunneling) | ★★★★ | ×২ · (৬)+(৪) |
 | | | Spread Spectrum & Multiple Access (CDMA, FHSS, DSSS) | ★★★★ | ×২ · (৩) |
-| | | OSI & TCP/IP · Transport Layer · Application Layer · Networking Devices | ★★★ | (৫২)+(১৭)+(২২)+(১৯) |
-| | | Error Detection · Data Rate · Topologies · IPv6 · Routing · Optical Fiber | ★★★ | (১৪)+(১৬)+(১৪)+(১৩)+(১৮)+(১৩) |
-| **DLD** | ★★★★ | Logic Gates & Universal Gates — **Boolean expression-এর লজিক সার্কিট এঁকে নির্দিষ্ট ইনপুটে আউটপুট** | ★★★★★ | **SB'24** (Q = C̄ + ĀB + BC(B+C)‾) · ×২ · **(৩৩) সর্ববৃহৎ** |
-| | | Combinational Circuits — **সার্কিট থেকে truth table (2-bit full adder with carry)** | ★★★★★ | **SB'24** · (২৩) |
-| | | Number Systems · Boolean Algebra · K-Map · Sequential Circuits | ★★★ | (২৬)+(১৯)+(১৯)+(১৭) |
+| | | OSI & TCP/IP · Transport Layer · Application Layer · Networking Devices | ★★★ | (৫৯)+(২২)+(২৬)+(২৪) |
+| | | Error Detection · Data Rate · Topologies · IPv6 · Routing · Optical Fiber | ★★★ | (১৫)+(১৬)+(১৫)+(১৫)+(২২)+(১৩) |
+| **DLD** | ★★★★ | Logic Gates & Universal Gates — **Boolean expression-এর লজিক সার্কিট এঁকে নির্দিষ্ট ইনপুটে আউটপুট** | ★★★★★ | **SB'24** (Q = C̄ + ĀB + BC(B+C)‾) · ×২ · **(৩৪) সর্ববৃহৎ** |
+| | | Combinational Circuits — **সার্কিট থেকে truth table (2-bit full adder with carry)** | ★★★★★ | **SB'24** · (২৪) |
+| | | Number Systems · Boolean Algebra · K-Map · Sequential Circuits | ★★★ | (২৬)+(১৯)+(২৪)+(১৭) |
 | **Computer Fundamental** | ★★★★ | Server Hardware & Enterprise Systems — **সার্ভার কেনার আগে কী কী যাচাই করবেন** | ★★★★★ | **SB'24** · (৫) |
-| | | Computer Fundamentals & Acronyms · Hardware Components & BIOS (CMOS ব্যাটারি) | ★★★★ | ×২ প্রত্যেকটি · (৫৯)+(২৪) |
+| | | Computer Fundamentals & Acronyms · Hardware Components & BIOS (CMOS ব্যাটারি) | ★★★★ | ×২ প্রত্যেকটি · (১১৪)+(২৫) |
 | | | Data Center Infrastructure · ICT in Society · Blockchain | ★★★ | (১০)+(২৪)+(৮) |
-| **C Programming / প্রোগ্রাম লেখা** | ★★★★ | Recursion & Functions | ★★★★★ | ×৩ · (৩৮) |
-| | | Basic Programs & Control Statements — **`eˣ = 1 + x/1 + x²/2! + …` ধারার প্রোগ্রাম** | ★★★★★ | **SB'24** · **(১১১) ভাণ্ডারের সর্ববৃহৎ** |
-| | | String Manipulation & Algorithms — **লাইব্রেরি ফাংশন ছাড়া string reverse** | ★★★★★ | **SJ'22** · (১৪) |
+| **C Programming / প্রোগ্রাম লেখা** | ★★★★ | Recursion & Functions | ★★★★★ | ×৩ · (৩৯) |
+| | | Basic Programs & Control Statements — **`eˣ = 1 + x/1 + x²/2! + …` ধারার প্রোগ্রাম** | ★★★★★ | **SB'24** · **(১৩৫) ভাণ্ডারের সর্ববৃহৎ** |
+| | | String Manipulation & Algorithms — **লাইব্রেরি ফাংশন ছাড়া string reverse** | ★★★★★ | **SJ'22** · (১৬) |
 | | | Output Tracing & Control Flow · Flowcharts | ★★★ | (৫৭)+(১৬) |
-| **Microprocessor & Architecture** | ★★★★ | RAID Architecture & Storage — **কোন RAID level সবচেয়ে ভালো ও কেন; ডেটাবেজে RAID-র প্রাসঙ্গিকতা ও ব্যবহার** | ★★★★★ | **SB'24-এ ২টি আলাদা প্রশ্ন** · ×২ · (১৫) |
-| | | Memory Hierarchy & Storage · Cache Memory · Secondary Storage (HDD বনাম SSD) | ★★★ | (২৬)+(১৪)+(১০) |
-| **Operating System** | ★★★★ | CPU Scheduling Algorithms — **FCFS ও SJF; AWT ও ATAT নির্ণয়** | ★★★★★ | **SB'24** · (২৫) |
-| | | Linux / Unix Commands & Administration — **লুকানো ফাইলসহ ডিরেক্টরি তালিকা** | ★★★★★ | **SJ'22** · **(৪৭) OS-র সর্ববৃহৎ** |
-| | | Deadlock · Virtual Memory · Memory Management · Concurrency | ★★★ | (২৩)+(১৬)+(১৬)+(১১) |
-| **Algorithm** | ★★★ | Sorting Algorithms & Complexity · Dynamic Programming | ★★★★ | ×২ প্রত্যেকটি · (৩৬)+(৫) |
-| | | Searching · Graph Traversal · Graph Algorithms · Complexity Analysis | ★★★ | (১৪)+(১৭)+(১৫)+(১৪) |
+| **Microprocessor & Architecture** | ★★★★ | RAID Architecture & Storage — **কোন RAID level সবচেয়ে ভালো ও কেন; ডেটাবেজে RAID-র প্রাসঙ্গিকতা ও ব্যবহার** | ★★★★★ | **SB'24-এ ২টি আলাদা প্রশ্ন** · ×২ · (১৬) |
+| | | Memory Hierarchy & Storage · Cache Memory · Secondary Storage (HDD বনাম SSD) | ★★★ | (২৭)+(১৫)+(১০) |
+| **Operating System** | ★★★★ | CPU Scheduling Algorithms — **FCFS ও SJF; AWT ও ATAT নির্ণয়** | ★★★★★ | **SB'24** · (২৭) |
+| | | Linux / Unix Commands & Administration — **লুকানো ফাইলসহ ডিরেক্টরি তালিকা** | ★★★★★ | **SJ'22** · **(৫৩) OS-র সর্ববৃহৎ** |
+| | | Deadlock · Virtual Memory · Memory Management · Concurrency | ★★★ | (২৪)+(১৬)+(১৮)+(১২) |
+| **Algorithm** | ★★★ | Sorting Algorithms & Complexity · Dynamic Programming | ★★★★ | ×২ প্রত্যেকটি · (৪০)+(৫) |
+| | | Searching · Graph Traversal · Graph Algorithms · Complexity Analysis | ★★★ | (১৪)+(১৭)+(১৬)+(১৫) |
 | **Computer / Network Security** | ★★★ | Security Protocols (SSL/TLS, HTTPS) — **ক্লায়েন্ট অ্যাপ ও ডেটাবেজ সার্ভারের মধ্যে নিরাপদ যোগাযোগ নিশ্চিত করা** | ★★★★★ | **SB'24** · (১২) |
-| | | Web Security Vulnerabilities — **SQL Injection** | ★★★★ | (১৯) — DBA পদে সবচেয়ে প্রাসঙ্গিক নিরাপত্তা প্রশ্ন |
-| | | Cryptography · Authentication & Access Control · Firewalls | ★★★ | (৩১)+(১৬)+(২০) |
-| **Data Structure** | ★★★ | Hashing & Hash Tables — **separate chaining দিয়ে hash function-এর অঙ্ক** | ★★★★★ | **SJ'22** · (৬) |
-| | | Tree · Stack · Linked List · BST · Priority Queue & Heap | ★★★ | (২৭)+(২০)+(১৫)+(৯)+(৮) |
-| **Compiler & TOC** | ★★★ | Compiler vs Interpreter | ★★★★★ | ×২ · **৬ পরীক্ষায় হুবহু — লিখিতের সবচেয়ে পুনরাবৃত্ত প্রশ্ন** |
-| **Web Technology** | ★★★ | Full Stack & Backend — **ক্লায়েন্ট, ডেটাবেজ ও লগইন পেজসহ প্রোগ্রাম** | ★★★★★ | **SB'24** · (৭) |
-| | | HTML · JavaScript & jQuery · HTTP Protocol | ★★★ | (৩০)+(১৬)+(১০) |
-| **Image Processing** | ★★★ | Vector বনাম Raster · Color Model · Edge Detection | ★★★ | ×৩ · (৭) — শুধু এই পদের ঘরানাতেই দেখা গেছে |
-| **OOP** | ★★ | OOP Concepts (Inheritance & Polymorphism) · Java Programming | ★★★ | (৫৪)+(১৮) |
-| **Software Engineering** | ★★ | SDLC · Software Testing · UML | ★★★ | (৪৫)+(৪০)+(১৪) |
-| **গণিত** | ★★ | Arithmetic & Algebra · Percentage & সুদ · Set Theory | ★★ | (১৬)+(১২)+(১৩) |
+| | | Web Security Vulnerabilities — **SQL Injection** | ★★★★ | (২১) — DBA পদে সবচেয়ে প্রাসঙ্গিক নিরাপত্তা প্রশ্ন |
+| | | Cryptography · Authentication & Access Control · Firewalls | ★★★ | (৩১)+(১৭)+(২২) |
+| **Data Structure** | ★★★ | Hashing & Hash Tables — **separate chaining দিয়ে hash function-এর অঙ্ক** | ★★★★★ | **SJ'22** · (৭) |
+| | | Tree · Stack · Linked List · BST · Priority Queue & Heap | ★★★ | (২৮)+(২০)+(১৫)+(১০)+(৮) |
+| **Compiler & TOC** | ★★★ | Compiler vs Interpreter | ★★★★★ | ×২ · (৮) · **৬ পরীক্ষায় হুবহু — লিখিতের IT অংশের সবচেয়ে পুনরাবৃত্ত প্রশ্ন** |
+| **Web Technology** | ★★★ | Full Stack & Backend — **ক্লায়েন্ট, ডেটাবেজ ও লগইন পেজসহ প্রোগ্রাম** | ★★★★★ | **SB'24** · (৮) |
+| | | HTML · JavaScript & jQuery · HTTP Protocol | ★★★ | (৩২)+(১৬)+(১১) |
+| **Image Processing** | ★★★ | Edge Detection · Frequency Domain Filtering · Morphological Operations | ★★★ | ×৩ · (৭) — পুরো image-processing-এর ৭টির ৩টিই BPSC ADBA (ICT)'22 থেকে |
+| **OOP** | ★★ | OOP Concepts (Inheritance & Polymorphism) · Java Programming | ★★★ | (৫৬)+(১৯) |
+| **Software Engineering** | ★★ | SDLC · Software Testing · UML | ★★★ | (৪৮)+(৪২)+(১৪) |
+| **গণিত** | ★★ | Arithmetic & Algebra · Percentage & সুদ · Set Theory | ★★ | Set Theory ×১ · (২০)+(১২)+(১৪) |
 
 ### General section — বাংলা ও ইংরেজি
 
 | Topic | ★ | Subtopic | ★ | প্রমাণ |
 |---|---|---|---|---|
-| **বাংলা** | ★★★★★ | Focus Writing — **প্রকাশনার মান, প্রযুক্তির অপকারিতা** ঘরানার রচনা | ★★★★★ | **SB'24** ("প্রকাশনার মান উন্নয়নে সু-সম্পাদিত পাণ্ডুলিপি") · **SJ'22** (প্রযুক্তির অপকারিতা) · ×৩ · (২৫) |
+| **বাংলা** | ★★★★★ | Focus Writing — **প্রকাশনার মান, প্রযুক্তির অপকারিতা** ঘরানার রচনা | ★★★★★ | **SB'24** ("প্রকাশনার মান উন্নয়নে সু-সম্পাদিত পাণ্ডুলিপি") · **SJ'22** (প্রযুক্তির অপকারিতা) · ×৩ · (৪২) |
 | | | Translation (ইংরেজি → বাংলা) | ★★★★★ | **SB'24** (বিদ্যালয়ের সৃজনশীলতা) · ×২ · (১৯) |
-| | | ব্যাকরণ ও সাহিত্য · সারমর্ম · পত্র লিখন | ★★★ | ×২ · (৬১)+(৬)+(৭) |
-| **ইংরেজি** | ★★★★★ | Focus Writing — **পরিবেশ, সামাজিক সমস্যা** ঘরানার রচনা | ★★★★★ | **SB'24** ("Roadside tree plantation in reducing noise pollution") · **SJ'22** ("Harm of drugs") · ×৩ · **(৩৭) সর্ববৃহৎ** |
-| | | Translation (বাংলা → ইংরেজি) · English Grammar · Idioms | ★★★ | (১৮)+(২৯)+(৯) |
+| | | ব্যাকরণ ও সাহিত্য · সারমর্ম · পত্র লিখন | ★★★ | ×২+×১+×১ · (৬১)+(৬)+(৭) |
+| **ইংরেজি** | ★★★★★ | Focus Writing — **পরিবেশ, সামাজিক সমস্যা** ঘরানার রচনা | ★★★★★ | **SB'24** ("Roadside tree plantation in reducing noise pollution") · **SJ'22** ("Harm of drugs") · ×৩ · **(৪১) সর্ববৃহৎ** |
+| | | Translation (বাংলা → ইংরেজি) · English Grammar · Idioms | ★★★ | Grammar ও Idioms ×১ করে · (২০)+(৩০)+(৯) |
 
 ---
 
@@ -114,7 +114,7 @@
 
 | # | যা আসবে | কেন | ★ |
 |---|---|---|---|
-| ১ | **SQL query লেখা — জোড় সংখ্যা; দুই টেবিলের অমিল নাম; HR schema-য় শর্তসাপেক্ষ SELECT; parent থেকে child টেবিলে কপি** | **RAKUB'20-এর ১২ প্রশ্নের ৪টিই SQL query**; **(৮৭) সর্ববৃহৎ** | ★★★★★ |
+| ১ | **SQL query লেখা — জোড় সংখ্যা; দুই টেবিলের অমিল নাম; HR schema-য় শর্তসাপেক্ষ SELECT; parent থেকে child টেবিলে কপি** | **RAKUB'20-এর ১২ প্রশ্নের ৪টিই SQL query**; **(৯৯) সর্ববৃহৎ** | ★★★★★ |
 | ২ | **DBA / Database Engineer-এর দায়িত্ব** | **RAKUB'20** · **SJ'22** — দুই পত্রেই; পদের নামেই DBA | ★★★★★ |
 | ৩ | **View বনাম Materialized View — পার্থক্য ও কখন কোনটা ব্যবহার করবেন** | **RAKUB'20**-এ হুবহু | ★★★★★ |
 | ৪ | **Primary key বনাম Unique key; Drop বনাম Purge; Delete বনাম Truncate** | **RAKUB'20**-এ এক প্রশ্নে তিনটি জোড়াই | ★★★★★ |
@@ -132,12 +132,12 @@
 | ১৬ | **সার্ভার কেনার আগে কী কী যাচাই করবেন** | **SB'24**-এ হুবহু; Rupali ANE'23-এও সার্ভার হার্ডওয়্যার | ★★★★★ |
 | ১৭ | **FCFS ও SJF scheduling — AWT ও ATAT নির্ণয়** | **SB'24**-এ হুবহু; SO'25 ও Officer(IT) '২৬-এও CPU scheduling | ★★★★★ |
 | ১৮ | **Boolean expression-এর লজিক সার্কিট এঁকে নির্দিষ্ট ইনপুটে আউটপুট; সার্কিট থেকে truth table** | **SB'24-এ ২টি আলাদা প্রশ্ন** (Q = C̄ + ĀB + BC(B+C)‾ এবং 2-bit full adder) | ★★★★★ |
-| ১৯ | **ধারার প্রোগ্রাম — `eˣ = 1 + x/1 + x²/2! + x³/3! + …`** | **SB'24**-এ হুবহু; **(১১১) ভাণ্ডারের সর্ববৃহৎ** | ★★★★★ |
+| ১৯ | **ধারার প্রোগ্রাম — `eˣ = 1 + x/1 + x²/2! + x³/3! + …`** | **SB'24**-এ হুবহু; **(১৩৫) ভাণ্ডারের সর্ববৃহৎ** | ★★★★★ |
 | ২০ | **লাইব্রেরি ফাংশন ছাড়া string reverse** | **SJ'22**-এ হুবহু | ★★★★★ |
 | ২১ | **Separate chaining দিয়ে hash function-এর অঙ্ক** | **SJ'22**-এ হুবহু; **BB AP'23**-এ linear probing | ★★★★★ |
 | ২২ | **Distributed database কী** | **SJ'22**-এ হুবহু | ★★★★★ |
-| ২৩ | **Linux command — লুকানো ফাইলসহ ডিরেক্টরি তালিকা** | **SJ'22**; **(৪৭) OS-র সর্ববৃহৎ** | ★★★★★ |
-| ২৪ | **Classful থেকে classless IP ঠিকানায় যাওয়ার মূল কারণ** | **SB'24**-এ হুবহু; **(১০৯) ভাণ্ডারের সর্ববৃহৎ** | ★★★★★ |
+| ২৩ | **Linux command — লুকানো ফাইলসহ ডিরেক্টরি তালিকা** | **SJ'22**; **(৫৩) OS-র সর্ববৃহৎ** | ★★★★★ |
+| ২৪ | **Classful থেকে classless IP ঠিকানায় যাওয়ার মূল কারণ** | **SB'24**-এ হুবহু; **(১২৫) networks-এর সর্ববৃহৎ** | ★★★★★ |
 | ২৫ | **ক্লায়েন্ট, ডেটাবেজ ও লগইন পেজসহ প্রোগ্রাম লেখা** | **SB'24**-এ হুবহু; SO'26-এও login ফ্লোচার্ট | ★★★★★ |
 | ২৬ | **GK — GI পণ্য, ECNEC-এর কাজ, মূল্যস্ফীতি, Green বনাম Blue Economy, Westminster ব্যবস্থা** | **SB'24-এ ৫টি**; লিখিততে GK ২৫ হিট — ডেটাবেজের প্রায় সমান | ★★★★★ |
 | ২৭ | **ব্যাখ্যামূলক বিজ্ঞান — ECG বনাম ECHO; "ট্রানজিস্টর পৃথিবী বদলে দিয়েছে"** | **SB'24-এ ২টি** — ADBA লিখিতে এই ঘরানার প্রশ্ন আসে | ★★★★★ |
@@ -148,17 +148,17 @@
 
 | # | যা আসবে | কেন | ★ |
 |---|---|---|---|
-| ৩০ | **Compiler বনাম Interpreter** | ×২; **৬ পরীক্ষায় হুবহু — লিখিত অংশের সবচেয়ে পুনরাবৃত্ত প্রশ্ন**; BPSC ADBA (ICT)'22-এও | ★★★★★ |
-| ৩১ | **SQL Injection — কীভাবে হয়, কীভাবে ঠেকাবেন** | (১৯); **৩ পরীক্ষায় হুবহু**; DBA পদে সবচেয়ে প্রাসঙ্গিক নিরাপত্তা প্রশ্ন | ★★★★★ |
+| ৩০ | **Compiler বনাম Interpreter** | ×২; **৬ পরীক্ষায় হুবহু — লিখিত অংশের IT প্রশ্নের মধ্যে সবচেয়ে পুনরাবৃত্ত**; BPSC ADBA (ICT)'22-এও | ★★★★★ |
+| ৩১ | **SQL Injection — কীভাবে হয়, কীভাবে ঠেকাবেন** | (২১); **৩ পরীক্ষায় হুবহু**; DBA পদে সবচেয়ে প্রাসঙ্গিক নিরাপত্তা প্রশ্ন | ★★★★★ |
 | ৩২ | **Multiplexing (TDM/FDM/WDM) ও PCM** | ×৩+×২; নেটওয়ার্ক লিখিতে ২৩ হিট | ★★★★ |
-| ৩৩ | **Digital modulation — BPSK/QPSK/QAM constellation** | ×৩; (১০) | ★★★★ |
+| ৩৩ | **Digital modulation — BPSK/QPSK/QAM constellation** | ×৩; (১১) | ★★★★ |
 | ৩৪ | **CDMA/FHSS/DSSS; packet fragmentation ও tunneling** | ×২ প্রত্যেকটি | ★★★★ |
 | ৩৫ | **Data warehouse বনাম data mining; OLTP বনাম OLAP** | (৯); SO'23-এ পরপর ৩টি BI প্রশ্ন | ★★★★ |
-| ৩৬ | **Recursion দিয়ে প্রোগ্রাম ও আউটপুট** | ×৩; (৩৮) | ★★★★ |
+| ৩৬ | **Recursion দিয়ে প্রোগ্রাম ও আউটপুট** | ×৩; (৩৯) | ★★★★ |
 | ৩৭ | **Sorting-এর trace ও complexity; dynamic programming** | ×২ প্রত্যেকটি | ★★★★ |
-| ৩৮ | **CMOS ব্যাটারি ও BIOS; কম্পিউটার সংক্রান্ত পূর্ণরূপ** | ×২ প্রত্যেকটি; **(৫৯) সর্ববৃহৎ** | ★★★★ |
-| ৩৯ | **Vector বনাম raster; color model; edge detection** | ×৩ — image-processing শুধু এই ঘরানাতেই দেখা গেছে | ★★★ |
-| ৪০ | **OSI layer ও TCP বনাম UDP** | (৫২)+(১৭); প্রায় প্রতিটি ব্যাংক লিখিততেই | ★★★★ |
+| ৩৮ | **CMOS ব্যাটারি ও BIOS; কম্পিউটার সংক্রান্ত পূর্ণরূপ** | ×২ প্রত্যেকটি; **(১১৪) সর্ববৃহৎ** | ★★★★ |
+| ৩৯ | **Edge detection; frequency domain filtering; morphological operations** | ×৩ — image-processing-এর ৭টির ৩টিই BPSC ADBA (ICT)'22 থেকে | ★★★ |
+| ৪০ | **OSI layer ও TCP বনাম UDP** | (৫৯)+(২২); প্রায় প্রতিটি ব্যাংক লিখিততেই | ★★★★ |
 
 ---
 
