@@ -479,23 +479,20 @@
 
    </details>
 
-13. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ] class Test \{
+13. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 346 (ET: ANZA)]*
 
-    int i = 1;
+    ```java
+    class Test {
+        int i = 1;
+    }
 
-\}
-
-public class main\{
-
-    public static void main(String args[]) \{
-
-        Test t ;
-
-        System.out.println(t.i);
-
-    \}
-
-\}** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 346 (ET: ANZA)]*
+    public class main {
+        public static void main(String args[]) {
+            Test t;
+            System.out.println(t.i);
+        }
+    }
+    ```
    a) The program will cause an runtime exception because the variable “i” was not initialized.
    b) The program will cause an compile error because the object “t” was not initialized.
    c) 0
