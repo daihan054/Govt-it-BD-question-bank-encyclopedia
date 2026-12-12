@@ -1,5 +1,5 @@
 # Rule 1 (formatting)
-Jekuno md file e formatting nicher rules follow korbe:
+written-answer er md file e formatting nicher rules follow korbe:
 1) md file er topic hobe heading1 (#) , topic er niche subtopic hobe heading2 (##), subtopic er niche question hobe heading 3 (###). Question er leading and traling e bold korar jonno j asterick (**) ase shegula shorate hobe. Question er style hobe heading style jeta bollam.
 For instance:
 ```
