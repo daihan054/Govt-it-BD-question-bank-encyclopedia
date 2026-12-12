@@ -11,9 +11,9 @@
 
 ---
 
-## Computer Graphics (Vector & Raster) (3)
+# Computer Graphics (Vector & Raster) (3)
 
-1. **(ক) Vector এবং Raster graphics- এর সংজ্ঞাসহ পার্থক্য লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+## 1. (ক) Vector এবং Raster graphics- এর সংজ্ঞাসহ পার্থক্য লিখুন। *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `Vector graphics` describes an image with `mathematical objects` — points, lines, curves and polygons — each with its own coordinates, colour and thickness. The file stores instructions to draw the picture, not the picture itself, so it is redrawn from equations at any size with `no loss of quality`. Formats: `SVG, AI, EPS, PDF, CDR`.
 
@@ -49,7 +49,7 @@ Answer: (Answered in English, as required for IT topics.) `Vector graphics` desc
 
    *বড় করলেই পার্থক্যটা ধরা পড়ে। **Raster** ছবি পিক্সেলের গ্রিড — বড় করলে পিক্সেলগুলো চোখে পড়ে এবং ছবি ঝাপসা হয়ে যায় (JPEG, PNG, BMP, GIF)। **Vector** ছবি গাণিতিক সমীকরণে আঁকা রেখা ও বক্ররেখা — যত বড়ই করুন, কম্পিউটার আবার হিসাব করে আঁকে, তাই কখনো ভাঙে না (SVG, AI, EPS)। তাই লোগো ও ব্যানার vector-এ, আর আলোকচিত্র raster-এ রাখা হয়। (Diagram: GeeksforGeeks, "Vector vs Raster Graphics".)*
 
-2. **(b) Differentiate between vector graphics and raster graphics. What are the applications of computer Graphics?** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888-889 (ET: N/A)]*
+## 2. (b) Differentiate between vector graphics and raster graphics. What are the applications of computer Graphics? *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 888-889 (ET: N/A)]*
 
 Answer: `Vector graphics` describes an image with mathematical objects — points, lines, curves and polygons — each with coordinates, colour and thickness. It is redrawn from equations at any size, so it scales with `no loss of quality`. Formats: `SVG, AI, EPS, PDF, CDR`.
 
@@ -86,7 +86,7 @@ Answer: `Vector graphics` describes an image with mathematical objects — point
 
    ***Raster** — a fixed grid of coloured pixels; resolution-dependent, large files, perfect for photographs and anything with continuous tone. **Vector** — a description in terms of points, lines and curves; resolution-independent, tiny files, perfect for logos, typefaces, maps and technical drawings. Computer graphics applications: CAD, animation, games, GIS, medical imaging, data visualisation and user interfaces. (Diagram: GeeksforGeeks, "Vector vs Raster Graphics".)*
 
-3. **Raster Image কাকে বলে?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+## 3. Raster Image কাকে বলে? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `raster image` is an image stored as a rectangular `grid of pixels`, where each pixel holds a colour value. It is also called a `bitmap` image.
 
@@ -133,9 +133,9 @@ Answer: (Answered in English, as required for IT topics.) A `raster image` is an
 
    *যে ছবি সারি ও কলামে সাজানো অসংখ্য **পিক্সেলের** সমষ্টি, তাকে raster বা bitmap image বলে। প্রতিটি পিক্সেলে একটি রঙের মান থাকে, আর ছবির মান নির্ভর করে **resolution**-এর উপর (যেমন ১৯২০ × ১০৮০)। ক্যামেরার তোলা সব ছবিই raster। (Diagram: GeeksforGeeks, "Vector vs Raster Graphics".)*
 
-## Color Models (1)
+# Color Models (1)
 
-1. **(ক) বিভিন্ন Color model-এর নাম লিখুন। CMY color model-এর ব্যবহার কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+## 1. (ক) বিভিন্ন Color model-এর নাম লিখুন। CMY color model-এর ব্যবহার কী? *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `colour model` is a mathematical way of describing a colour as a set of numbers, so a computer can store, transmit and reproduce it.
 
@@ -159,9 +159,9 @@ Answer: (Answered in English, as required for IT topics.) A `colour model` is a 
    - Printers actually use `CMYK`, not CMY: mixing all three inks gives a muddy dark brown rather than true black, wastes costly colour ink, and blurs black text needing perfect registration. A separate `K` (black) ink is added instead — cheaper and genuinely black (`black generation`/`under-colour removal`).
    - Consequence: a design bright on an RGB monitor looks duller printed, because the CMYK `gamut` is smaller than RGB's — so designers work in CMYK for print.
 
-## Frequency Domain Filtering (1)
+# Frequency Domain Filtering (1)
 
-1. **How does Butterworth High pass Filter works?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+## 1. How does Butterworth High pass Filter works? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 
 Answer: A `high-pass filter` in the frequency domain keeps the `high frequencies` — edges, fine detail and noise — and suppresses the `low frequencies`, which carry the smooth, slowly varying background. The result is a sharpened image with edges standing out.
 
@@ -237,9 +237,9 @@ Answer: A `high-pass filter` in the frequency domain keeps the `high frequencies
 
    - Since the DC term is zero, output loses average brightness and looks dark; a `high-frequency emphasis` filter (`H' = a + b.H(u,v)`) fixes this by retaining some low frequencies.
 
-## Edge Detection (1)
+# Edge Detection (1)
 
-1. **What are the basic objectives of canny edge detection method?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+## 1. What are the basic objectives of canny edge detection method? *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 
 Answer: The `Canny edge detector` (John F. Canny, 1986) was designed around three mathematical objectives, which the algorithm's steps exist to satisfy.
 
@@ -289,9 +289,9 @@ Answer: The `Canny edge detector` (John F. Canny, 1986) was designed around thre
    - Hysteresis matters because a single threshold either breaks edges (too high) or lets noise through (too low); with two thresholds, strong evidence starts an edge and weak evidence is kept only where it connects to one. Usual ratio `T(high):T(low) = 2:1 or 3:1`.
    - Trade-off: a large `sigma` removes more noise but blurs/displaces edges; a small sigma keeps detail but lets noise through.
 
-## Morphological Operations (1)
+# Morphological Operations (1)
 
-1. **Define: (i) Erosion and Dilation; (ii) Opening and Closing.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
+## 1. Define: (i) Erosion and Dilation; (ii) Opening and Closing. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 
 Answer: `Morphological operations` process the `shape` of objects in a binary (or grayscale) image. Each one slides a small shape called a `structuring element (SE)` over the image and decides each output pixel from the neighbourhood the SE covers.
 
