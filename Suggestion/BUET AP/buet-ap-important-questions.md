@@ -452,6 +452,10 @@ WHERE salary < (SELECT MAX(salary) FROM Employee);
 
 Answer: **Normalization** is the step-by-step process of organizing database tables to remove duplicate data and prevent insertion, update, and deletion anomalies.
 
+![Diagram showing the database normalization hierarchy from 1NF through 2NF, 3NF, and BCNF.](images/normalization-hierarchy.webp)
+
+*Each normal form removes a specific type of dependency, moving from atomic columns in 1NF to strict super-key determinants in BCNF.*
+
 Step-by-step normalization
 1. **1NF (First Normal Form):** Every cell must hold a single atomic value, and the composite primary key is `(student_id, course_id)`.
 2. **2NF (Second Normal Form — remove partial dependencies):** `student_name`, `dept_name`, `dept_head` depend only on `student_id`, and `course_title` depends only on `course_id`. Split into three tables:
@@ -519,6 +523,10 @@ Cardinality summary
 
 Answer: **ACID** is a set of four guarantees that keep database transactions reliable even during errors or power failures.
 
+![Diagram illustrating the four ACID properties of a database transaction: Atomicity, Consistency, Isolation, and Durability.](images/acid-properties.webp)
+
+*ACID properties protect database reliability whenever multiple transactions run concurrently or a crash occurs.*
+
 1. **Atomicity ("All or Nothing"):** Every operation in a transaction must succeed, or none of them take effect.
 2. **Consistency:** A transaction moves the database from one valid state to another, obeying all constraints (PK, FK, check rules).
 3. **Isolation:** Concurrent transactions do not interfere with each other; intermediate changes stay hidden until committed.
@@ -544,6 +552,10 @@ Answer: `DELETE`, `TRUNCATE`, and `DROP` all remove data, but they work at diffe
 
 Answer: **Indexing** is a data structure technique (similar to a book's index) that speeds up `SELECT` queries by letting the database locate rows without scanning the entire table.
 
+![Diagram showing the tree structure of a B-Tree index with root, internal, and leaf nodes.](images/btree-structure.png)
+
+*Tree-based indexes keep search paths shallow so the database finds matching rows in a few disk reads.*
+
 | Feature | B-Tree | B+ Tree |
 |---|---|---|
 | **Data Pointers** | Stored in both internal nodes and leaf nodes | Stored **only in leaf nodes**; internal nodes hold keys only |
@@ -562,6 +574,10 @@ Why indexing can degrade write performance
 ### 1. Differentiate between Circuit Switching and Packet Switching. Identify which of the two is predominantly used in Internet communication and justify why.
 
 Answer: **Packet Switching** is predominantly used in Internet communication because it shares network bandwidth efficiently across millions of users and routes around link failures.
+
+![Diagram illustrating circuit switching where a dedicated path is established between sender and receiver through intermediate switches.](images/circuit-switching.webp)
+
+*Circuit switching reserves a dedicated end-to-end path before data flows, whereas packet switching shares links dynamically.*
 
 | Feature | Circuit Switching | Packet Switching |
 |---|---|---|
@@ -607,6 +623,14 @@ Step-by-step calculation
 
 Answer: Both models organize network communication into layers, where OSI is a theoretical reference model and TCP/IP is the practical model used on the Internet.
 
+![Diagram showing the seven layers of the OSI model and how data flows down at the sender and up at the receiver.](images/osi-data-flow.png)
+
+*In the OSI model, each layer adds its own header during encapsulation at the sender and removes it at the receiver.*
+
+![Diagram showing the four layers of the TCP/IP protocol suite from Network Access up to Application.](images/tcpip-four-layers.webp)
+
+*The practical TCP/IP model combines OSI's top three layers into Application and bottom two into Network Access.*
+
 ```text
 +-----------------------+      +-----------------------+
 |   7. Application      |      |                       |
@@ -630,6 +654,10 @@ Key PDUs and Protocols
 ### 5. Differentiate between TCP and UDP. Why does DNS primarily use UDP, whereas HTTP/HTTPS uses TCP?
 
 Answer: TCP provides reliable, ordered delivery with connection setup, while UDP provides fast, connectionless delivery without reliability guarantees.
+
+![Diagram showing the TCP three-way handshake with SYN, SYN-ACK, and ACK messages between client and server.](images/tcp-three-way-handshake.png)
+
+*TCP establishes a reliable session using a three-way handshake before sending data, whereas UDP sends datagrams immediately.*
 
 | Feature | TCP (Transmission Control Protocol) | UDP (User Datagram Protocol) |
 |---|---|---|
@@ -697,6 +725,10 @@ Points to note
 ### 1. What is Deadlock? State the four necessary conditions for Deadlock (Coffman conditions) and explain Deadlock prevention vs. Deadlock avoidance (Banker's Algorithm).
 
 Answer: **Deadlock** is a permanent blocking situation where a group of processes cannot move forward because each process holds a resource and waits for another resource held by a different process in the same group.
+
+![Wait-for graph diagram illustrating a circular wait cycle among processes that causes a deadlock.](images/wait-for-graph.png)
+
+*A cycle in the wait-for graph shows a circular wait, meaning none of the involved processes can proceed.*
 
 Four necessary Coffman conditions (all 4 must hold together)
 1. **Mutual Exclusion:** At least one resource is non-shareable (only one process can use it at a time).
@@ -786,6 +818,10 @@ Answer: **(a) FIFO produces 9 page faults** and **(b) LRU produces 8 page faults
 
 Answer: **Thrashing** happens when a system spends more time swapping pages between RAM and disk than executing actual instructions, causing CPU utilization to drop sharply.
 
+![Diagram showing virtual memory mapping pages from disk into physical RAM frames using a page table.](images/virtual-memory-gfg.webp)
+
+*Virtual memory maps active pages into RAM frames; when too few frames are available, constant page swapping causes thrashing.*
+
 How it happens
 - Too many processes run at once, so each process gets fewer RAM frames than it actively needs.
 - Processes keep causing page faults, which makes the OS think the CPU is idle and load even more processes, worsening the problem.
@@ -797,6 +833,10 @@ How the Working Set model prevents it
 ### 5. Differentiate between Process and Thread. Why is Multithreading preferred over multi-process architecture in a web/exam-portal server?
 
 Answer: A **process** is an independent running program with its own isolated memory space, while a **thread** is a lightweight execution unit inside a process that shares memory with other threads of the same process.
+
+![Diagram comparing a single-threaded process and a multi-threaded process sharing code, data, and files while keeping separate registers and stacks.](images/threads-process-gfg.png)
+
+*Threads inside the same process share code and heap memory, making context switching much faster than switching processes.*
 
 | Feature | Process | Thread |
 |---|---|---|
@@ -922,6 +962,10 @@ Final Max-Heap Tree:
 
 Answer: **Binary Search** finds a target value in a **sorted** array by repeatedly cutting the search space in half.
 
+![Step-by-step diagram showing how Binary Search compares the target with the middle element and halves the search interval.](images/binary-search-steps-gfg.webp)
+
+*Each comparison eliminates half of the remaining elements, giving $O(\log n)$ worst-case search time.*
+
 ```c
 int binarySearch(int arr[], int n, int target) {
     int low = 0, high = n - 1;
@@ -1013,6 +1057,10 @@ Answer: SRAM and DRAM are both volatile RAM types used for speed vs. capacity, w
 
 Answer: The **Memory Hierarchy** balances speed and cost by placing small, ultra-fast memory near the CPU and large, cheaper storage farther away.
 
+![Pyramid diagram of the computer memory hierarchy from CPU registers and cache down to main memory and secondary storage.](images/memory-hierarchy-gfg.webp)
+
+*Moving down the memory hierarchy increases storage capacity while decreasing speed and cost per bit.*
+
 ```text
           /\          Registers      (Fastest, Highest Cost/bit, Smallest)
          /  \
@@ -1029,6 +1077,10 @@ Answer: The **Memory Hierarchy** balances speed and cost by placing small, ultra
 ### 3. Differentiate between RISC and CISC architectures with examples.
 
 Answer: RISC uses simple, fixed-length instructions that execute quickly, while CISC uses rich, variable-length instructions that do more work per instruction.
+
+![Diagram comparing RISC and CISC processor architectures, highlighting simple single-cycle instructions versus complex multi-cycle instructions.](images/risc-vs-cisc-gfg.webp)
+
+*RISC relies on simple load/store instructions and more registers, whereas CISC embeds complex operations into hardware instructions.*
 
 | Feature | RISC (Reduced Instruction Set Computer) | CISC (Complex Instruction Set Computer) |
 |---|---|---|
@@ -1167,6 +1219,10 @@ Answer: `(110101.101)_2` = **`(65.5)_8`** = **`(35.A)_16`**, and `25 - 39` = **`
 ### 1. What is Polymorphism in OOP? Explain Compile-time Polymorphism (Method Overloading) and Runtime Polymorphism (Method Overriding) with C++ or Java code examples.
 
 Answer: **Polymorphism** ("many forms") allows a single function name or parent reference to behave differently depending on the inputs or the actual object type.
+
+![Diagram dividing polymorphism into compile-time method overloading and runtime method overriding.](images/polymorphism-gfg.webp)
+
+*Compile-time polymorphism resolves calls using parameter signatures, while runtime polymorphism resolves overridden methods using the actual object type.*
 
 1. **Compile-time Polymorphism (Method Overloading):** Multiple methods in the same class share the same name but have **different parameter lists** (number or types of parameters). The compiler decides which one to call at compile time.
 2. **Runtime Polymorphism (Method Overriding):** A child class provides its own version of a method already defined in the parent class with the **exact same signature**. The JVM (or C++ `virtual` table) decides which version to run at runtime based on the actual object.
@@ -1311,6 +1367,10 @@ Points to note
 
 Answer: **HTTP** sends web data in plain text over port `80`, while **HTTPS** wraps HTTP inside **TLS/SSL** encryption over port `443` so eavesdroppers cannot read or alter the data.
 
+![Diagram showing the SSL/TLS handshake steps between a client and server to verify certificates and establish a shared session key.](images/ssl-handshake-gfg.webp)
+
+*During the TLS handshake, the client and server authenticate via certificates and agree on a shared symmetric key for encrypted communication.*
+
 | Feature | HTTP | HTTPS |
 |---|---|---|
 | **Security** | Plain text (no encryption) | Encrypted via TLS/SSL |
@@ -1354,6 +1414,10 @@ Why cross-origin DOM access is dangerous
 
 Answer: **SQL Injection (SQLi)** occurs when untrusted user input is concatenated directly into an SQL string, allowing an attacker to alter the query's logic and bypass authentication or steal data.
 
+![Diagram illustrating how an attacker injects malicious SQL syntax into an input field to manipulate a backend database query.](images/sql-injection-gfg.webp)
+
+*Without parameterization, attacker input becomes executable SQL code inside the database query.*
+
 Vulnerable query example
 ```php
 // Vulnerable: direct string concatenation
@@ -1372,6 +1436,14 @@ $stmt->execute([$_POST['user'], $_POST['pass']]);
 ### 6. Differentiate between XSS (Cross-Site Scripting) and CSRF (Cross-Site Request Forgery), and state one mitigation for each.
 
 Answer: **XSS** tricks the victim's browser into running attacker-injected JavaScript on a trusted site, whereas **CSRF** tricks an authenticated victim's browser into sending an unwanted request to a trusted site.
+
+![Diagram showing how a Cross-Site Scripting (XSS) attack injects malicious script into a web page that executes in the victim's browser.](images/xss-attack-gfg.webp)
+
+*In XSS, malicious script runs inside the victim's trusted browser session.*
+
+![Diagram showing how a Cross-Site Request Forgery (CSRF) attack tricks an authenticated user's browser into sending an unintended request.](images/csrf-attack-gfg.webp)
+
+*In CSRF, the attacker abuses the victim's existing authentication cookies to perform unauthorized actions.*
 
 | Feature | XSS (Cross-Site Scripting) | CSRF (Cross-Site Request Forgery) |
 |---|---|---|
@@ -1397,6 +1469,10 @@ Why TLS combines both
 
 Answer: A **Firewall** is a network security device or software that monitors and filters incoming and outgoing traffic based on security rules.
 
+![Diagram showing a firewall positioned between an untrusted external network and a trusted internal network, filtering traffic based on rules.](images/firewall-gfg.webp)
+
+*A firewall inspects traffic at the network boundary and blocks unauthorized packets or requests according to security policies.*
+
 | Firewall Type | OSI Layer | How It Filters Traffic |
 |---|---|---|
 | **Packet-Filtering** | Layer 3 & 4 | Checks each packet independently by IP address, port, and protocol (no connection memory) |
@@ -1410,6 +1486,10 @@ Answer: A **Firewall** is a network security device or software that monitors an
 ### 1. Compare the Waterfall model and Agile (Scrum) methodology. Which one is better suited for a university Exam Result Processing System with evolving academic rules, and why?
 
 Answer: **Agile (Scrum)** is better suited for a university Exam Result Processing System with evolving academic rules because it welcomes requirement changes in short iterations instead of locking everything upfront.
+
+![Diagram illustrating the iterative Agile software development lifecycle with planning, design, development, testing, deployment, and review cycles.](images/agile-model-gfg.webp)
+
+*Agile delivers working software in short iterations so changing academic rules can be incorporated in upcoming sprints.*
 
 | Feature | Waterfall Model | Agile (Scrum) |
 |---|---|---|
