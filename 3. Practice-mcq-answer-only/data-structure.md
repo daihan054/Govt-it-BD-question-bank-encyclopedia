@@ -27,6 +27,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Undo/Redo operations in a notepad.** Undo/redo is done with a **stack**, not a tree, so it is not an advantage of trees.
 
@@ -50,6 +51,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Prefix search, autocomplete, IP routing | Trie |
    | Priority queue | Heap |
 
+   </blockquote>
    </details>
 
 2. **A binary tree T has n leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq 113]*  
@@ -62,6 +64,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) n − 1.** In every binary tree, the number of nodes with two children is always one less than the number of leaves.
 
@@ -84,6 +87,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A full binary tree with i internal nodes has i + 1 leaves and 2i + 1 nodes in total.
    - Maximum nodes at level k (root at level 0) = 2ᵏ.
 
+   </blockquote>
    </details>
 
 3. **Which of the following statements is false?** *[nipu bhai mcq 114]*  
@@ -96,6 +100,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b).** Preorder and postorder together do **not** fix a binary tree uniquely, so statement (b) is false.
 
@@ -118,6 +123,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Preorder + Postorder | No (only for a full binary tree) |
    | Any single traversal | No (except BST: preorder alone is enough) |
 
+   </blockquote>
    </details>
 
 4. **In tree construction, which one will be suitable and efficient data structure?** *[nipu bhai mcq 116]*  
@@ -130,6 +136,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) linked list.** A linked (pointer-based) representation is the usual and most efficient way to build a general tree.
 
@@ -148,6 +155,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Array representation (1-based): left = 2i, right = 2i + 1, parent = ⌊i/2⌋.
    - Heaps are almost always stored in arrays because a heap is a complete binary tree.
 
+   </blockquote>
    </details>
 
 5. **How many children does a binary tree have?** *[nipu bhai mcq 116], [nipu bhai mcq clouditorg exam]*  
@@ -160,6 +168,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 0 or 1 or 2.** In a binary tree each node can have **at most two** children, so a node may have none, one or two.
 
@@ -184,6 +193,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | B-tree of order m | at most m children |
    | Skewed tree | 0 or 1 (all on one side) |
 
+   </blockquote>
    </details>
 
 6. **Can a tree stored in an array using either one of inorder or post order or pre order traversals be again reformed?** *[nipu bhai mcq 116]*  
@@ -196,6 +206,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) No, we need one more traversal to form a tree.** A single traversal does not tell us the shape of the tree, so we cannot rebuild it from that alone.
 
@@ -214,6 +225,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For a **BST**, preorder or postorder alone is enough, because inorder is simply the sorted order of keys.
    - In preorder the first element is the root; in postorder the last element is the root.
 
+   </blockquote>
    </details>
 
 7. **In the balanced binary tree in the figure given below, how many nodes will become unbalanced when a node is inserted as a child of the node "g"?** *[nipu bhai mcq 117]*  
@@ -226,6 +238,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3.** After the new node is added below g, three ancestors on the path to the root get a balance factor of ±2.
 
@@ -249,6 +262,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Fixing the **lowest** unbalanced ancestor with one rotation (single or double) balances the whole tree again.
    - Rotation cases: LL → right rotation, RR → left rotation, LR → left then right, RL → right then left.
 
+   </blockquote>
    </details>
 
 8. **Which of the following sequences denotes the post order traversal sequence of the tree of above question?** *[nipu bhai mcq 117]*  
@@ -261,6 +275,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) gcdbfea.** Postorder visits the left subtree, then the right subtree, and the root last.
 
@@ -289,6 +304,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Postorder is used to delete a tree and to evaluate expression trees (it gives postfix).
 
+   </blockquote>
    </details>
 
 9. **A binary search tree is generated by inserting in order of the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 117]*  
@@ -301,6 +317,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (7, 4).** The first key, 50, becomes the root; every smaller key goes into its left subtree and every larger key into its right subtree.
 
@@ -323,6 +340,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Search, insert, delete: O(h); O(log n) if balanced, O(n) if skewed (e.g. keys inserted in sorted order).
    - Number of nodes in the left subtree of root = number of keys smaller than the root.
 
+   </blockquote>
    </details>
 
 10. **A binary search tree contains the values 1, 2, 3, 4, 5, 6, 7, 8. The tree is traversed in pre-order and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 117], [nipu bhai mcq clouditorg exam]*  
@@ -335,6 +353,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** Each printed sequence breaks the BST preorder rule somewhere.
 
@@ -352,6 +371,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Quick test: walk through the sequence keeping a "lower bound"; once you go right of a node, all later keys in that part must be bigger than that node.
    - GATE 2008 asked the valid version: 5 3 1 2 4 7 6 8 is a valid preorder of this BST.
 
+   </blockquote>
    </details>
 
 11. **A complete n-ary tree is one in which every node has 0 or n sons. If x is the number of internal nodes of a complete n-ary tree, the number of leaves in it is given by** *[nipu bhai mcq 118]*  
@@ -364,6 +384,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) x(n − 1) + 1.** In a complete n-ary tree, each internal node has exactly n children, so leaves = x(n − 1) + 1.
 
@@ -387,6 +408,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Full binary tree: leaves = x + 1, total = 2x + 1.
    - Ternary (0 or 3 children): leaves = 2x + 1, total = 3x + 1.
 
+   </blockquote>
    </details>
 
 12. **Consider the following nested representation of binary trees: (X Y Z) indicates Y and Z are the left and right subtrees, respectively, of node X. Note that Y and Z may be NULL, or further nested. Which of the following represents a valid binary tree?** *[nipu bhai mcq 118]*  
@@ -399,6 +421,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c).** This is the only option where each node is written as one group of three — the node, then its left part, then its right part.
 
@@ -416,6 +439,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A leaf can be written just as its label (like 3), or as (3 NULL NULL).
    - Same idea is used for writing expression trees in prefix form: (+ a b).
 
+   </blockquote>
    </details>
 
 13. **Let LASTPOST, LASTIN and LASTPRE denote the last vertex visited in a post order, in order and preorder traversal. Respectively, of a complete binary tree. Which of the following is always true?** *[nipu bhai mcq 118]*  
@@ -428,6 +452,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** For a complete binary tree, none of the three equalities is true in every case.
 
@@ -453,6 +478,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - First in inorder = leftmost node; last in inorder = rightmost node.
    - In a BST, last in inorder = the maximum key.
 
+   </blockquote>
    </details>
 
 14. **The number of leaf nodes in a rooted tree of n nodes, with each node having 0 or 3 children is** *[nipu bhai mcq 118]*  
@@ -465,6 +491,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ⌈(2n + 1)/3⌉.** When every node has 0 or 3 children, the number of leaves is (2n + 1)/3.
 
@@ -488,6 +515,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | 0 or 3 children | 3i + 1 | 2i + 1 = (2n + 1)/3 |
    | 0 or k children | ki + 1 | (k − 1)i + 1 |
 
+   </blockquote>
    </details>
 
 15. **Let T(n) be the number of different binary search trees on n distinct elements. Then T(n)= Σ T(k − 1) T(x), where x is** *[nipu bhai mcq 119]*  
@@ -500,6 +528,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) n − k.** If key k is the root, the left subtree gets the k − 1 smaller keys and the right subtree gets the n − k larger keys.
 
@@ -521,6 +550,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Number of **unlabelled binary tree shapes** with n nodes = also $C_n$.
    - Number of **labelled binary trees** with n nodes = $C_n \times n!$.
 
+   </blockquote>
    </details>
 
 16. **A data structure is required for storing a set of integers such that each of the following operations can be done in O(logn) time, where n is the number of elements in the set.** *[nipu bhai mcq 119]*  
@@ -539,6 +569,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A balanced binary search tree can be used but not a heap.** Both operations take O(log n) in a balanced BST, but "insert only if not already present" needs a search, which costs O(n) in a heap.
 
@@ -561,6 +592,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Balanced BST: search, insert, delete, min, max all O(log n); inorder gives sorted order.
    - Unbalanced BST: worst case O(n) (skewed tree).
 
+   </blockquote>
    </details>
 
 17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 732]*  
@@ -573,6 +605,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3.** The longest root-to-leaf path is 10 → 1 → 3 → 5, which has 3 edges.
 
@@ -604,6 +637,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Inserting keys in sorted order makes a skewed BST of height n − 1.
    - Minimum height of a binary tree with n nodes = ⌈log₂(n + 1)⌉ − 1.
 
+   </blockquote>
    </details>
 
 18. **Level order traversal of a rooted tree can be done by starting from the root and performing** *[nipu bhai mcq 127]*  
@@ -616,6 +650,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Breadth first search.** Level-order traversal visits the tree level by level, which is exactly what BFS does.
 
@@ -639,6 +674,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Time for any traversal of n nodes: O(n).
 
+   </blockquote>
    </details>
 
 19. **The maximum number of nodes in a binary tree of height $h$ is:** *[nipu bhai mcq 127]*  
@@ -651,6 +687,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) $2^{h+1} - 1$.** Here height counts edges, so the levels are 0, 1, ..., h, and a full tree of that height has $2^{h+1} - 1$ nodes.
 
@@ -674,6 +711,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Maximum nodes at level k (root at level 0) = 2ᵏ.
    - Minimum height for n nodes = ⌈log₂(n + 1)⌉ − 1 (edges).
 
+   </blockquote>
    </details>
 
 20. **In a full binary tree, every non-leaf node has:** *[nipu bhai mcq 127]*  
@@ -686,6 +724,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Either 0 or 2 children.** A full binary tree is one where every node has 0 or 2 children — so every non-leaf node has exactly two.
 
@@ -710,6 +749,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Full binary tree: leaves = internal nodes + 1; total nodes = 2 × internal + 1 (always odd).
 
+   </blockquote>
    </details>
 
 21. **The numbers 1, 2,..., n are inserted in a binary search tree in some order. In the resulting tree, the right subtree of the root contains p nodes. The first number to be inserted in the tree must be** *[nipu bhai mcq 127]*  
@@ -722,6 +762,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) n − p.** The first number inserted becomes the root, and exactly the p largest numbers end up in its right subtree.
 
@@ -741,6 +782,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Keys 1..n with root r: left subtree has r − 1 nodes, right subtree has n − r nodes.
    - So right subtree size p gives r = n − p; left subtree size q gives r = q + 1.
 
+   </blockquote>
    </details>
 
 22. **A binary search tree contains the numbers 1,2, 3, 4, 5, 6, 7, 8. When the tree is traversed in preorder and the values in each node printed out, the sequence of values obtained is 5, 3, 1, 2, 4, 6, 8, 7. If the tree is traversed in post order, the sequence obtained would be** *[nipu bhai mcq 128]*  
@@ -753,6 +795,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2, 1, 4, 3, 7, 8, 6, 5.** Rebuild the BST from the preorder, then list it Left, Right, Root.
 
@@ -785,6 +828,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For a BST, inorder = sorted keys, so preorder (or postorder) alone fixes the tree.
    - Postorder always ends with the root; preorder always starts with it.
 
+   </blockquote>
    </details>
 
 23. **How many distinct binary search trees can be created out of 4 distinct keys?** *[nipu bhai mcq 128]*  
@@ -797,6 +841,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 14.** The number of distinct BSTs on n keys is the nth Catalan number, and C₄ = 14.
 
@@ -821,6 +866,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Labelled binary trees with n nodes = Cₙ × n!.
 
+   </blockquote>
    </details>
 
 24. **In a binary tree, the number of internal nodes of degree 1 is 5, and the number of internal nodes of degree 2 is 10. The number of leaf nodes in the binary tree is** *[nipu bhai mcq 128]*  
@@ -833,6 +879,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 11.** In any binary tree, leaves = (nodes of degree 2) + 1 = 10 + 1 = 11.
 
@@ -854,6 +901,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - General tree: $n_0 = 1 + \sum_{k \ge 2} (k - 1) n_k$, where $n_k$ = nodes with k children.
    - Example: ternary tree — leaves = 2 × (nodes with 3 children) + (nodes with 2 children) + 1.
 
+   </blockquote>
    </details>
 
 25. **The inorder and preorder traversal of a binary tree are "dbeafcg" and "abdecfg" respectively. The postorder traversal of the binary tree is** *[nipu bhai mcq 128]*  
@@ -866,6 +914,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) debfgca.** Use preorder to find each root and inorder to split left from right, then read the tree in postorder.
 
@@ -895,6 +944,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Inorder splits the remaining nodes into left and right subtrees.
    - Inorder + preorder (or + postorder) gives a unique binary tree.
 
+   </blockquote>
    </details>
 
 26. **How many distinct BSTS can be constructed with 3 distinct keys?** *[nipu bhai mcq 128], [nipu bhai mcq clouditorg exam]*  
@@ -907,6 +957,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 5.** With 3 keys, the number of BSTs is the Catalan number C₃ = 5.
 
@@ -929,6 +980,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Binary trees with n labelled nodes = Cₙ × n! (for n = 3: 5 × 6 = 30).
    - Only one of those 30 labelled trees is a BST for each shape.
 
+   </blockquote>
    </details>
 
 27. **What is the maximum height of any AVL-tree with 7 nodes? Assume that the height of a tree with a single node is 0** *[nipu bhai mcq 128]*  
@@ -941,6 +993,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3.** The fewest nodes needed for an AVL tree of height h are 1, 2, 4, 7 for h = 0, 1, 2, 3 — so 7 nodes are enough for height 3 but not for height 4.
 
@@ -966,6 +1019,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - AVL height is at most about 1.44 log₂ n, so search, insert, delete are O(log n).
    - Min nodes N(h): 1, 2, 4, 7, 12, 20, 33 (Fibonacci-like).
 
+   </blockquote>
    </details>
 
 28. **The height of a tree with a single node is:** *[nipu bhai mcq 128]*  
@@ -978,6 +1032,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0.** Height is the number of edges on the longest path from the root down to a leaf; a single node has no edges, so its height is 0.
 
@@ -1003,6 +1058,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Depth of root = 0; level of root = 0 (some books say 1).
 
+   </blockquote>
    </details>
 
 29. **We are given a set of n distinct elements and an unlabeled binary tree with n nodes. In how many ways can we populate the tree with the given. set so that it becomes a binary search tree?** *[nipu bhai mcq 128]*  
@@ -1015,6 +1071,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1.** For a fixed tree shape, there is exactly one way to place n distinct keys so that it becomes a BST.
 
@@ -1034,6 +1091,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Different shapes for n keys → Cₙ BSTs.
    - Fixed shape + distinct keys, any binary tree (not BST) → n! fillings.
 
+   </blockquote>
    </details>
 
 30. **Which of the following is not a type of binary tree?** *[nipu bhai mcq 128]*  
@@ -1046,6 +1104,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Circular Binary Tree.** Full, complete and skewed binary trees are standard types; "circular binary tree" is not a recognised type.
 
@@ -1073,6 +1132,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Threaded | null links point to inorder predecessor/successor |
    | Circular | linked list / queue, not a tree type |
 
+   </blockquote>
    </details>
 
 31. **The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are** *[nipu bhai mcq 129]*  
@@ -1085,6 +1145,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 63 and 6, respectively.** Height 5 (counted in edges) means 6 levels: at most 2⁶ − 1 = 63 nodes, and at least 6 nodes in a single chain.
 
@@ -1109,6 +1170,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - If height is counted in levels instead, max = 2ʰ − 1 and min = h.
 
+   </blockquote>
    </details>
 
 32. **While inserting the elements 71, 65, 84, 69, 67, 83 in an empty Binary Search Tree (BST) in the sequence shown, the element in the lowest level is** *[nipu bhai mcq 129]*  
@@ -1121,6 +1183,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 67.** After all insertions, 67 sits at depth 3, deeper than any other key.
 
@@ -1151,6 +1214,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - To place a key, compare it at every node from the root down.
    - The depth of a key depends on the insertion order, not just on the set of keys.
 
+   </blockquote>
    </details>
 
 33. **A complete binary tree of level 5 has how many nodes? (Assume root node at level 0)** *[nipu bhai mcq 129]*  
@@ -1163,6 +1227,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 63.** Levels 0 to 5 completely filled hold 2⁶ − 1 = 63 nodes.
 
@@ -1181,6 +1246,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Complete binary tree of height h: between 2ʰ and 2ʰ⁺¹ − 1 nodes.
    - Nodes on level k: at most 2ᵏ.
 
+   </blockquote>
    </details>
 
 34. **How many child nodes does each node of K-ary Tree contain?** *[nipu bhai mcq 131]*  
@@ -1193,6 +1259,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) at most k.** In a k-ary tree every node can have up to k children, and possibly fewer.
 
@@ -1211,6 +1278,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Max nodes in a k-ary tree of height h: (kʰ⁺¹ − 1)/(k − 1).
    - B-tree of order m is an m-way search tree: at most m children, at most m − 1 keys per node.
 
+   </blockquote>
    </details>
 
 35. **What maximum difference in heights between the leafs of a AVL tree is possible?** *[nipu bhai mcq 132]*  
@@ -1223,6 +1291,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) log(n), where n is the number of nodes.** AVL only limits the height difference between the two subtrees of each node; leaves at very different depths can still differ by about log n levels.
 
@@ -1239,6 +1308,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - AVL height ≤ about 1.44 log₂(n + 2), so search, insert, delete = O(log n).
    - Insertion needs at most one (single or double) rotation; deletion may need O(log n) rotations.
 
+   </blockquote>
    </details>
 
 36. **Associative arrays can be implemented using ______** *[nipu bhai mcq 132]*  
@@ -1251,6 +1321,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A self-balancing binary search tree.** It stores key–value pairs in sorted order and gives O(log n) insert, delete and lookup, which is exactly what an associative array needs.
 
@@ -1273,6 +1344,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Linked list | O(n) | No | — |
    | B / B+ tree | O(log n), few disk reads | Yes | database index |
 
+   </blockquote>
    </details>
 
 37. **Which one of the following data structures are preferred in database-system implementation?** *[nipu bhai mcq 132]*  
@@ -1285,6 +1357,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) B+ tree.** Databases prefer B+ trees because they keep the tree very short and link all the data in their leaves, so lookups and range queries need very few disk reads.
 
@@ -1308,6 +1381,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Range query | slower | fast |
    | Duplicate keys in internal nodes | No | Yes (copies of leaf keys) |
 
+   </blockquote>
    </details>
 
 38. **A binary search tree contains the values -1, 2, 3, 4, 5, 6, 7 and 8. The tree is traversed in preorder and the values are printed out. Which of the following sequences is a valid output?** *[nipu bhai mcq 157]*  
@@ -1320,6 +1394,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 5 3 1 2 4 7 6 8.** It is the only sequence where every key stays inside the correct subtree for a BST preorder.
 
@@ -1348,6 +1423,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A BST is rebuilt uniquely from its preorder alone (inorder = sorted keys).
    - In preorder, the first key is the root and the first key greater than the root starts the right subtree.
 
+   </blockquote>
    </details>
 
 39. **A binary search tree is generated by inserting in order the following integers: 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq 164]*  
@@ -1360,6 +1436,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (7, 4).** The first key, 50, is the root; 7 keys are smaller than 50 and 4 keys are larger.
 
@@ -1377,6 +1454,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Inorder traversal of a BST gives the keys in ascending order.
    - Search, insert and delete in a BST take O(h): O(log n) if balanced, O(n) if skewed.
 
+   </blockquote>
    </details>
 
 40. **A B-tree of order 4 is built from scratch by 10 successive insertions. What is the maximum number of node splitting operations that may take place?** *[nipu bhai mcq 164]*  
@@ -1389,6 +1467,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5.** In the worst insertion order, 10 insertions into an order-4 B-tree can cause 5 node splits.
 
@@ -1410,6 +1489,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Order m: max m children, max m − 1 keys; non-root min ⌈m/2⌉ children.
    - A split moves the median key up; the tree grows only at the **root**, so all leaves stay at the same depth.
 
+   </blockquote>
    </details>
 
 41. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 10 leaf nodes** *[nipu bhai mcq 167]*  
@@ -1422,6 +1502,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Has exactly 19 nodes.** In a strictly binary tree, internal nodes = leaves − 1, so 10 leaves give 9 internal nodes and 19 nodes in total.
 
@@ -1445,6 +1526,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - With i internal nodes: 2i + 1 nodes, i + 1 leaves.
    - The total number of nodes is always odd.
 
+   </blockquote>
    </details>
 
 42. **A complete binary tree with n non-leaf nodes contains** *[nipu bhai mcq 169]*  
@@ -1457,6 +1539,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2n + 1 nodes** (options (c) and (d) are printed the same). Each of the n non-leaf nodes has 2 children, giving n + 1 leaves and 2n + 1 nodes.
 
@@ -1476,6 +1559,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - In any binary tree: leaves = (nodes with 2 children) + 1.
    - Many old exam papers say "complete" when they mean "full/strict".
 
+   </blockquote>
    </details>
 
 43. **If a node has K children in B tree, then the node contains exactly ______keys.** *[nipu bhai mcq 170]*  
@@ -1488,6 +1572,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) K − 1.** In a B-tree, a node with K children holds exactly K − 1 keys, which act as dividers between the children.
 
@@ -1506,6 +1591,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Root: at least 2 children (unless it is a leaf).
    - All leaves are at the same level.
 
+   </blockquote>
    </details>
 
 44. **Consider the following tree: If this tree is used for sorting, then a new number8 should be place as the** *[nipu bhai mcq 171]*  
@@ -1518,6 +1604,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Left child of the node labeled 10.** "Used for sorting" means the tree is a binary search tree, so 8 is placed by comparing it from the root down.
 
@@ -1538,6 +1625,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A new key always becomes a leaf in a BST.
    - Tree sort: build a BST, then inorder traversal → O(n log n) average, O(n²) worst (skewed).
 
+   </blockquote>
    </details>
 
 45. **The order of a B-tree is defined as the** *[nipu bhai mcq 172]*  
@@ -1550,6 +1638,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Maximum number of pointers in any node.** In the common (Knuth) definition, the order of a B-tree is the maximum number of children — that is, child pointers — a node may have.
 
@@ -1576,6 +1665,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | 4 | 3 | 4 | 2 |
    | 5 | 4 | 5 | 3 |
 
+   </blockquote>
    </details>
 
 46. **The depth of a perfect binary tree with 'n' nodes is (log is to the base two)** *[nipu bhai mcq 172]*  
@@ -1588,6 +1678,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) log(n + 1) − 1.** A perfect binary tree of depth d has n = 2ᵈ⁺¹ − 1 nodes; solving for d gives d = log₂(n + 1) − 1.
 
@@ -1609,6 +1700,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Minimum height of any binary tree with n nodes: ⌈log₂(n + 1)⌉ − 1.
    - Height of a complete binary tree (heap) with n nodes: ⌊log₂ n⌋.
 
+   </blockquote>
    </details>
 
 47. **Preorder is same as** *[nipu bhai mcq 172]*  
@@ -1621,6 +1713,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Depth-first order.** Preorder visits a node and then goes as deep as possible into its left subtree before coming back — that is depth-first order.
 
@@ -1639,6 +1732,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - DFS uses a stack (or recursion); BFS uses a queue.
    - Preorder of an expression tree gives **prefix** (Polish) notation; postorder gives **postfix**; inorder gives **infix**.
 
+   </blockquote>
    </details>
 
 48. **Which of the following traversal techniques lists the nodes of a binary search tree in ascending order?** *[nipu bhai mcq 172]*  
@@ -1651,6 +1745,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) In-order.** In-order traversal (Left, Root, Right) of a BST lists the keys in ascending order.
 
@@ -1669,6 +1764,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Checking whether a binary tree is a BST: do in-order and check that the sequence is strictly increasing.
    - Tree sort = insert all keys into a BST, then in-order traversal.
 
+   </blockquote>
    </details>
 
 49. **The number of possible binary search trees with 3 nodes is** *[nipu bhai mcq 172]*  
@@ -1681,6 +1777,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5.** The number of BSTs with 3 distinct keys is the Catalan number C₃ = 5.
 
@@ -1704,6 +1801,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Recurrence: T(n) = Σ T(k − 1) · T(n − k), k = 1..n.
    - Unlabelled binary tree shapes with n nodes = Cₙ; labelled binary trees = Cₙ × n!.
 
+   </blockquote>
    </details>
 
 50. **A binary tree has n leaf nodes. The maximum numbers of nodes of degree 2 in this tree is** *[nipu bhai mcq 172]*  
@@ -1716,6 +1814,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) n − 1.** In every binary tree, nodes of degree 2 = leaves − 1, so with n leaves there are exactly n − 1 such nodes (and that is also the maximum).
 
@@ -1736,6 +1835,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Full binary tree with n leaves: n − 1 internal nodes, 2n − 1 nodes in total.
    - Nodes with one child do not change the number of leaves.
 
+   </blockquote>
    </details>
 
 51. **Each non root node in a B-tree of order n contains at least** *[nipu bhai mcq 173]*  
@@ -1748,6 +1848,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) (n − 1)/2 keys.** In a B-tree of order n, each non-root node has at least ⌈n/2⌉ children, so it holds at least about (n − 1)/2 keys.
 
@@ -1772,6 +1873,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - The root may have as few as 1 key.
 
+   </blockquote>
    </details>
 
 52. **A node that has no child is called a** *[nipu bhai mcq clouditorg exam]*  
@@ -1784,6 +1886,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) leaf.** A node with no children is called a leaf (or external / terminal) node.
 
@@ -1809,6 +1912,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Depth = edges from root to the node; height = edges from the node to its deepest leaf.
    - A tree with N nodes has N − 1 edges.
 
+   </blockquote>
    </details>
 
 53. **Inorder traversal of a Binary Search Tree gives** *[nipu bhai mcq clouditorg exam]*  
@@ -1821,6 +1925,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ascending sorted order.** Inorder (Left, Root, Right) of a BST prints the smaller keys first, then the node, then the larger keys — so the output is sorted.
 
@@ -1838,6 +1943,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - First node in inorder = minimum key (leftmost node); last = maximum key (rightmost node).
    - Inorder successor of a node with a right child = leftmost node of its right subtree.
 
+   </blockquote>
    </details>
 
 54. **In a BST, the left subtree of a node contains** *[nipu bhai mcq clouditorg exam]*  
@@ -1850,6 +1956,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) values smaller than the node.** By the BST property, every key in the left subtree is smaller than the node, and every key in the right subtree is larger.
 
@@ -1873,6 +1980,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Search / insert / delete: O(h) — O(log n) balanced, O(n) skewed.
    - Inorder traversal of a BST is sorted.
 
+   </blockquote>
    </details>
 
 55. **Worst-case search time in a skewed BST is** *[nipu bhai mcq clouditorg exam]*  
@@ -1885,6 +1993,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) O(n).** A skewed BST is basically a linked list, so a search may have to visit all n nodes.
 
@@ -1908,6 +2017,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Self-balancing trees (AVL, Red-Black) keep height O(log n) and avoid this worst case.
 
+   </blockquote>
    </details>
 
 56. **What is the minimum possible height of a binary tree with 31 nodes (height of a single node = 0)?** *[nipu bhai mcq clouditorg exam]*  
@@ -1920,6 +2030,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4.** A binary tree of height h holds at most 2ʰ⁺¹ − 1 nodes; for h = 4 that is exactly 31, so 31 nodes fit in height 4.
 
@@ -1942,6 +2053,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Maximum height with n nodes = n − 1 (skewed tree).
    - Perfect tree sizes: 1, 3, 7, 15, 31, 63, 127 (heights 0 to 6).
 
+   </blockquote>
    </details>
 
 57. **A binary tree has preorder 1 2 4 5 3 6 and inorder 4 2 5 1 6 3. Its postorder traversal is** *[nipu bhai mcq clouditorg exam]*  
@@ -1954,6 +2066,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4 5 2 6 3 1.** Use preorder to find each root and inorder to split left and right, then read the tree in postorder.
 
@@ -1982,6 +2095,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Preorder: first = root. Postorder: last = root.
    - Inorder + preorder (or postorder) → unique binary tree.
 
+   </blockquote>
    </details>
 
 58. **Keys 8, 3, 10, 1, 6, 14, 4, 7, 13 are inserted into an empty BST. What is the inorder successor of 6?** *[nipu bhai mcq clouditorg exam]*  
@@ -1994,6 +2108,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 7.** The inorder sequence is 1 3 4 6 7 8 10 13 14, and the key just after 6 is 7.
 
@@ -2018,6 +2133,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Predecessor = rightmost node of the left subtree (if it exists).
    - Deleting a node with two children replaces it with its inorder successor (or predecessor).
 
+   </blockquote>
    </details>
 
 59. **For the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, what is its height (the maximum number of edges from the root to a leaf)?** *[nipu bhai mcq clouditorg exam]*  
@@ -2030,6 +2146,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 3.** The longest root-to-leaf paths, 8 → 3 → 6 → 4 (or 7) and 8 → 10 → 14 → 13, each have 3 edges.
 
@@ -2059,6 +2176,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Number of levels = height (edges) + 1.
    - Height of a BST depends on insertion order: sorted input → height n − 1.
 
+   </blockquote>
    </details>
 
 60. **In the BST built from 8, 3, 10, 1, 6, 14, 4, 7, 13, node 3 is deleted and replaced by its inorder successor. The new left child of the root is** *[nipu bhai mcq clouditorg exam]*  
@@ -2071,6 +2189,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 4.** Node 3 has two children, so it is replaced by its inorder successor — the smallest key in its right subtree, which is 4.
 
@@ -2102,6 +2221,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Two-child delete: use inorder successor (min of right subtree) or predecessor (max of left subtree).
    - The successor never has a left child, so removing it is always an easy case.
 
+   </blockquote>
    </details>
 
 61. **Keys 10, 20, 30 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
@@ -2114,6 +2234,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Single left rotation (RR case).** Inserting 10, 20, 30 makes a chain going right; node 10 becomes right-heavy, and one left rotation fixes it.
 
@@ -2149,6 +2270,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Straight line → single rotation; zig-zag → double rotation.
 
+   </blockquote>
    </details>
 
 62. **Keys 30, 10, 20 are inserted into an empty AVL tree. Which rotation restores balance?** *[nipu bhai mcq clouditorg exam]*  
@@ -2161,6 +2283,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Left-right double rotation.** 20 goes to the right of 10, which is the left child of 30 — a zig-zag shape, the LR case.
 
@@ -2197,6 +2320,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | LR | left child's right subtree | left rotation on child, then right rotation |
    | RL | right child's left subtree | right rotation on child, then left rotation |
 
+   </blockquote>
    </details>
 
 63. **The minimum number of nodes in an AVL tree of height 6 (single node has height 0) is** *[nipu bhai mcq clouditorg exam]*  
@@ -2209,6 +2333,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 33.** The minimum number of nodes in an AVL tree of height h follows N(h) = N(h − 1) + N(h − 2) + 1, which gives 33 for h = 6.
 
@@ -2230,6 +2355,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Maximum nodes of height h = 2ʰ⁺¹ − 1 (perfect tree).
    - Maximum height with n nodes ≈ 1.44 log₂ n → AVL operations are O(log n).
 
+   </blockquote>
    </details>
 
 64. **In a B-tree of order 5, the minimum number of keys in a non-root node is** *[nipu bhai mcq clouditorg exam]*  
@@ -2242,6 +2368,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.** A non-root node in a B-tree of order 5 must have at least ⌈5/2⌉ = 3 children, so it holds at least 3 − 1 = 2 keys.
 
@@ -2270,6 +2397,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | 5 | 4 | 2 |
    | 6 | 5 | 2 |
 
+   </blockquote>
    </details>
 
 65. **A recursive inorder traversal of a completely skewed BST with n nodes uses how much call-stack space?** *[nipu bhai mcq clouditorg exam]*  
@@ -2282,6 +2410,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) O(n).** Recursion goes as deep as the tree is tall, and a completely skewed tree with n nodes has height n − 1.
 
@@ -2306,6 +2435,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Morris (threaded) | O(n) | O(1) |
    | Level order with queue | O(n) | O(w), w = max width |
 
+   </blockquote>
    </details>
 
 66. **A binary search tree is generated by inserting in order the integers 45, 20, 60, 10, 30, 55, 80, 5, 15, 25, 35, 70. The number of nodes in the left subtree and right subtree of the root respectively is** *[nipu bhai mcq clouditorg exam]*  
@@ -2318,6 +2448,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (7, 4).** 45 is the first key, so it is the root; 7 keys are smaller and 4 are larger.
 
@@ -2336,6 +2467,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Inorder of the BST = all 12 keys in ascending order.
    - Insertion order changes the shape, not which keys lie on each side of the root.
 
+   </blockquote>
    </details>
 
 67. **The following numbers are inserted into an empty binary search tree in the given order: 15, 4, 6, 9, 12, 30, 22, 40. What is the height of the tree (the maximum distance of a leaf node from the root)?** *[nipu bhai mcq clouditorg exam]*  
@@ -2348,6 +2480,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4.** The keys 15, 4, 6, 9, 12 form a path 15 → 4 → 6 → 9 → 12 with 4 edges.
 
@@ -2381,6 +2514,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Keys inserted in increasing order (like 4, 6, 9, 12) build a right-leaning chain and increase height.
    - Height in edges: single node = 0.
 
+   </blockquote>
    </details>
 
 68. **A complete 4-ary tree is one in which every node has 0 or 4 children. If it has 6 internal nodes, the number of leaves is** *[nipu bhai mcq clouditorg exam]*  
@@ -2393,6 +2527,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 19.** In a full 4-ary tree, leaves = (4 − 1) × internal + 1 = 3 × 6 + 1 = 19.
 
@@ -2414,6 +2549,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Ternary (k = 3) | 3i + 1 | 2i + 1 |
    | 4-ary (k = 4) | 4i + 1 | 3i + 1 |
 
+   </blockquote>
    </details>
 
 69. **A binary tree in which every non-leaf node has non-empty left and right subtrees is called a strictly binary tree. Such a tree with 12 leaf nodes has exactly** *[nipu bhai mcq clouditorg exam]*  
@@ -2426,6 +2562,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 23 nodes.** A strictly binary tree with L leaves always has L − 1 internal nodes, so 12 + 11 = 23 nodes.
 
@@ -2447,6 +2584,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - 10 leaves → 19 nodes, 12 leaves → 23, 13 leaves → 25.
    - Any binary tree: leaves = (nodes with 2 children) + 1.
 
+   </blockquote>
    </details>
 
 70. **A binary tree T has 15 leaf nodes. The number of nodes of degree 2 in T is** *[nipu bhai mcq clouditorg exam]*  
@@ -2459,6 +2597,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 14.** In any binary tree, the nodes with two children are always one fewer than the leaves: 15 − 1 = 14.
 
@@ -2478,6 +2617,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Full binary tree with L leaves: L − 1 internal nodes, 2L − 1 nodes.
    - A tree with N nodes has N − 1 edges.
 
+   </blockquote>
    </details>
 
 71. **The number of possible binary search trees with 4 nodes is** *[nipu bhai mcq clouditorg exam]*  
@@ -2490,6 +2630,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 14.** The number of BSTs on 4 distinct keys is the Catalan number C₄ = 14.
 
@@ -2514,6 +2655,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Same numbers count unlabelled binary tree shapes with n nodes.
 
+   </blockquote>
    </details>
 
 72. **What is the minimum height of a binary search tree with 16 nodes? (Height is counted in edges, with the root at height 0.)** *[nipu bhai mcq clouditorg exam]*  
@@ -2526,6 +2668,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4.** Heights 0 to 3 can hold at most 15 nodes, so a 16th node forces height 4.
 
@@ -2545,6 +2688,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Maximum height with n nodes = n − 1 (skewed tree).
    - Nodes 8–15 → min height 3; nodes 16–31 → min height 4.
 
+   </blockquote>
    </details>
 
 73. **A binary tree is stored in an array with 1-based indexing. Where is the right child of the node at position 10?** *[nipu bhai mcq clouditorg exam]*  
@@ -2557,6 +2701,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 21.** With 1-based array indexing, the children of the node at index i are at 2i and 2i + 1, so the right child of node 10 is at 21.
 
@@ -2582,6 +2727,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - In a heap with n elements (1-based), leaves are at indices ⌊n/2⌋ + 1 to n.
 
+   </blockquote>
    </details>
 
 74. **Searching a binary search tree takes O(log n) time in the best case. What is the worst case?** *[nipu bhai mcq clouditorg exam]*  
@@ -2594,6 +2740,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) O(n).** If keys are inserted in sorted order the BST becomes a straight chain, and a search may have to check all n nodes.
 
@@ -2613,6 +2760,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - BST worst case (search/insert/delete) = O(n); AVL and Red-Black trees guarantee O(log n).
    - Best case of any BST search = O(1) (key at root).
 
+   </blockquote>
    </details>
 
 75. **A binary tree is stored in an array X with 1-based indexing: the root is at X[1], and for a node at X[i] the left child is at X[2i] and the right child at X[2i + 1]. To be able to store any binary tree with n vertices, the minimum size of X must be** *[nipu bhai mcq clouditorg exam]*  
@@ -2625,6 +2773,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2ⁿ − 1.** The worst case is a right-skewed tree: the nodes land at indices 1, 3, 7, 15, ..., so the n-th node needs index 2ⁿ − 1.
 
@@ -2646,6 +2795,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Array (sequential) representation suits complete binary trees; it wastes space for skewed or sparse trees.
    - Linked representation uses exactly n nodes and 2n pointers, n + 1 of them NULL.
 
+   </blockquote>
    </details>
 
 76. **How many different binary trees can be formed with 3 unlabelled nodes?** *[nipu bhai mcq clouditorg exam]*  
@@ -2658,6 +2808,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 5.** The number of different shapes of a binary tree with n unlabelled nodes is the Catalan number; C₃ = 5.
 
@@ -2675,6 +2826,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Labelled binary trees with n nodes = Cₙ × n! (for n = 3: 30).
    - BSTs with n distinct keys = Cₙ (labels are forced by the shape).
 
+   </blockquote>
    </details>
 
 77. **What is the height of a perfectly balanced binary tree with 15 nodes?** *[nipu bhai mcq clouditorg exam]*  
@@ -2687,6 +2839,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 3.** A perfect binary tree with 15 = 2⁴ − 1 nodes has 4 levels (0 to 3), so its height is 3.
 
@@ -2708,6 +2861,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Perfect tree of height h: 2ʰ leaves and 2ʰ − 1 internal nodes.
 
+   </blockquote>
    </details>
 
 78. **What is the total number of NULL pointers in a standard Binary Tree containing N nodes?** *[nipu bhai mcq clouditorg exam]*  
@@ -2720,6 +2874,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) N + 1.** N nodes have 2N child pointers, N − 1 of them are used as edges, and the remaining N + 1 are NULL.
 
@@ -2739,6 +2894,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - **Threaded binary trees** reuse these N + 1 NULL pointers to point to the inorder predecessor/successor, so inorder traversal needs no stack.
    - Edges in any tree = N − 1.
 
+   </blockquote>
    </details>
 
 79. **Which traversal uses a queue internally?** *[nipu bhai mcq clouditorg exam]*  
@@ -2751,6 +2907,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Level Order.** Level-order traversal visits nodes level by level, and a queue (first in, first out) keeps them in exactly that order.
 
@@ -2775,6 +2932,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Dijkstra / Prim | Priority queue (min-heap) |
    | Topological sort (Kahn's) | Queue |
 
+   </blockquote>
    </details>
 
 80. **If the pre-order traversal sequence of a Binary Search Tree is given, what other traversal sequence can be deduced automatically?** *[nipu bhai mcq clouditorg exam]*  
@@ -2787,6 +2945,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) In-order.** In-order of any BST is just its keys in ascending order, so sorting the preorder sequence directly gives the in-order sequence.
 
@@ -2805,6 +2964,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - General binary tree: you need in-order plus one other traversal.
    - Rebuilding a BST from preorder can be done in O(n) using value bounds.
 
+   </blockquote>
    </details>
 
 81. **Which data structure is commonly used for autocomplete?** *[nipu bhai mcq clouditorg exam]*  
@@ -2817,6 +2977,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Trie.** A trie stores words character by character along paths, so all words sharing a prefix sit in one subtree — perfect for autocomplete.
 
@@ -2836,6 +2997,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Uses: autocomplete, spell checkers, IP routing (longest prefix match), dictionary lookups.
    - Downside: high memory use (many pointers per node); a compressed trie (radix tree) saves space.
 
+   </blockquote>
    </details>
 
 82. **In an AVL tree, what are the permitted values for the balance factor of any node?** *[nipu bhai mcq clouditorg exam]*  
@@ -2848,6 +3010,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) −1, 0, 1.** The balance factor (left height − right height) of every AVL node must be −1, 0 or +1.
 
@@ -2872,6 +3035,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - AVL = Adelson-Velsky and Landis (1962), the first self-balancing BST.
    - Red-Black trees are less strictly balanced (longest path ≤ 2 × shortest), so they rotate less on insert/delete.
 
+   </blockquote>
    </details>
 
 83. **Are all Full Binary Trees also Complete Binary Trees?** *[nipu bhai mcq clouditorg exam]*  
@@ -2884,6 +3048,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) No, a full binary tree is not necessarily complete.** "Full" is about how many children each node has; "complete" is about how the levels are filled. One does not imply the other.
 
@@ -2909,6 +3074,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Every perfect tree is both full and complete.
 
+   </blockquote>
    </details>
 
 84. **Keys 8, 3, 10, 1, 6 are inserted into an empty BST. Its inorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2921,6 +3087,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1, 3, 6, 8, 10.** Inorder traversal of a BST lists its keys in ascending order.
 
@@ -2945,6 +3112,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Preorder: Root, Left, Right. Inorder: Left, Root, Right. Postorder: Left, Right, Root.
    - For a BST, inorder is always sorted — a quick way to check any answer.
 
+   </blockquote>
    </details>
 
 85. **Keys 12, 5, 18, 2, 9, 15, 20, 1 are inserted into an empty BST. How many nodes are in the left subtree of the root?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2957,6 +3125,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 4.** 12 is the root; the keys smaller than 12 (5, 2, 9, 1) all go into its left subtree.
 
@@ -2983,6 +3152,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Left subtree size of the root = number of keys smaller than the root.
    - Depth of 1 here is 3, so the tree height is 3.
 
+   </blockquote>
    </details>
 
 86. **A binary tree has root 20, left child 10 and right child 30. Its post-order traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2995,6 +3165,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 10, 30, 20.** Postorder visits the left child, then the right child, and the root last.
 
@@ -3018,6 +3189,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - The root is **first** in preorder, **in the middle** in inorder, and **last** in postorder.
    - Postorder is used to delete a tree and to get the postfix form of an expression tree.
 
+   </blockquote>
    </details>
 
 87. **Keys 25, 10, 12, 15, 30, 28, 35 are inserted into an empty BST. What is its height (maximum distance of a leaf from the root)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -3030,6 +3202,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3.** The longest path is 25 → 10 → 12 → 15, which has 3 edges.
 
@@ -3060,6 +3233,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Height (edges) of a single node = 0.
    - Increasing keys (10, 12, 15) inserted one after another form a right chain and raise the height.
 
+   </blockquote>
    </details>
 
 88. **Keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted into an empty BST. Its preorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -3072,6 +3246,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 50, 30, 20, 40, 35, 70, 60, 80.** 35 ends up as the left child of 40, and preorder lists Root, Left, Right.
 
@@ -3102,6 +3277,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Preorder of a BST always starts with the root (the first inserted key).
    - Inorder here = 20, 30, 35, 40, 50, 60, 70, 80 (sorted).
 
+   </blockquote>
    </details>
 
 89. **The minimum number of nodes in an AVL tree of height 4 (a single node has height 0) is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -3114,6 +3290,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 12.** The minimum node count of an AVL tree satisfies N(h) = N(h − 1) + N(h − 2) + 1; for h = 4 it is 12.
 
@@ -3135,6 +3312,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - So a tree with 12 nodes can be at most height 4; with 11 nodes, at most height 3.
    - AVL height ≤ about 1.44 log₂ n.
 
+   </blockquote>
    </details>
 
 90. **A strictly binary tree (every node has 0 or 2 children) has 13 leaves. The total number of nodes is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -3147,6 +3325,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 25.** A strictly binary tree with L leaves has 2L − 1 nodes: 2 × 13 − 1 = 25.
 
@@ -3168,6 +3347,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Full binary tree: N = 2L − 1 = 2i + 1, L = i + 1.
    - The number of nodes in a full binary tree is always odd.
 
+   </blockquote>
    </details>
 
 91. **The preorder traversal of a BST is 7, 3, 1, 5, 9, 8. Its postorder traversal is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -3180,6 +3360,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1, 5, 3, 8, 9, 7.** Rebuild the BST from the preorder list, then read it Left → Right → Root.
 
@@ -3220,6 +3401,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For a BST, preorder alone (or postorder alone) is enough to rebuild the tree, because inorder is just the sorted keys.
    - For a general binary tree you need inorder plus one of preorder/postorder.
 
+   </blockquote>
    </details>
 
 92. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
@@ -3232,6 +3414,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0.** If a node had exactly one child, its descendant count would be even, which the question forbids.
 
@@ -3257,6 +3440,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - L = I + 1.
    - Any tree with n nodes has n − 1 edges.
 
+   </blockquote>
    </details>
 
 93. **To represent hierarchical relationships between elements, which data structure is suitable?** *[nipu bhai mcq 731]*  
@@ -3269,6 +3453,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Tree.** A tree is a non-linear, hierarchical data structure: one root at the top, and every other node has exactly one parent.
 
@@ -3291,6 +3476,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A tree with n nodes has n − 1 edges and no cycles.
    - Real uses of trees: file systems, organisation charts, HTML DOM, database indexes (B-tree / B+ tree), expression trees.
 
+   </blockquote>
    </details>
 
 94. **Tree is more suitable for represent hierarchical relationships. Its store data hierarchically in memory.** *[nipu bhai mcq 731]*  
@@ -3306,6 +3492,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4.** With a = 4, b = 2, c = 2, d = 1: a/b + c*d = 4/2 + 2*1 = 2 + 2 = 4.
 
@@ -3330,6 +3517,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - The same expression in postfix is `a b / c d * +`, and in prefix is `+ / a b * c d`.
    - A stack is used to evaluate postfix expressions and to convert infix to postfix.
 
+   </blockquote>
    </details>
 
 95. **A binary search tree (BST) is constructed by inserting the following sequence of keys one by one into an initially empty BST:** *[nipu bhai mcq 762]*  
@@ -3346,6 +3534,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 8, 12, 10, 18, 25, 20, 15.** Build the BST, then visit Left → Right → Root.
 
@@ -3383,6 +3572,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Inorder of any BST is the keys in ascending order.
    - Level order of this tree: 15, 10, 20, 8, 12, 18, 25.
 
+   </blockquote>
    </details>
 
 ## Stack & Queue (79)
@@ -3397,6 +3587,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Both push and pop would require linear time.** If the top is fixed at index [0], every push and every pop must shift all the other elements by one place.
 
@@ -3425,6 +3616,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - In a linked-list stack, the top must be the **head**; using the tail would make pop O(n) in a singly linked list.
 
+   </blockquote>
    </details>
 
 2. **The following sequence of operations is performed on a stack: PUSH (10), PUSH (20), POP, PUSH (10), PUSH (20), POP, POP, POP, PUSH (20), POP The sequence of values popped out is:** *[nipu bhai mcq 106]*  
@@ -3437,6 +3629,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 20, 20, 10, 10, 20.** A stack is LIFO (Last In, First Out), so each POP removes the item pushed most recently.
 
@@ -3470,6 +3663,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - **Overflow** = push on a full stack; **underflow** = pop on an empty stack.
    - Fast trick for these traces: write the stack contents after every step, like the table above.
 
+   </blockquote>
    </details>
 
 3. **Which of the following permutations can be obtained in the output (in the same order) using a stack assuming that the input is the sequence 1, 2, 3, 4, 5 in that order?** *[nipu bhai mcq 106]*  
@@ -3482,6 +3676,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3, 4, 5, 2, 1.** Push 1, 2, 3 → pop 3; push 4 → pop 4; push 5 → pop 5; then pop 2 and pop 1.
 
@@ -3498,6 +3693,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - With n distinct inputs, the number of different stack output orders is the **Catalan number** C(n) = (2n)! / ((n+1)! n!). For n = 3 it is 5; for n = 4 it is 14; for n = 5 it is 42.
    - Reverse order (5, 4, 3, 2, 1) and same order (1, 2, 3, 4, 5) are always possible.
 
+   </blockquote>
    </details>
 
 4. **The best data structure to check whether an arithmetic expression has balanced parentheses is a** *[nipu bhai mcq 106]*  
@@ -3510,6 +3706,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) stack.** Push every opening bracket; when a closing bracket comes, pop and check that it matches. The expression is balanced only if the stack is empty at the end.
 
@@ -3533,6 +3730,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - If only one kind of bracket `( )` is used, a simple counter is enough (+1 for `(`, −1 for `)`, never below 0, end at 0).
    - Other stack uses: function calls / recursion, undo, browser back, infix → postfix, postfix evaluation, DFS.
 
+   </blockquote>
    </details>
 
 5. **Which of the following is essential for converting an infix expression to the postfix form efficiently?** *[nipu bhai mcq 106], [nipu bhai mcq clouditorg exam]*  
@@ -3545,6 +3743,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) An operator stack.** In infix-to-postfix conversion, operands go straight to the output; only operators (and the `(` bracket) wait on a stack.
 
@@ -3573,6 +3772,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Both conversion and evaluation run in O(n) time.
    - Postfix = Reverse Polish Notation; prefix = Polish Notation.
 
+   </blockquote>
    </details>
 
 6. **The postfix expression for the infix expression A + B \* (C+D)/F+D\*E is** *[nipu bhai mcq 106], [nipu bhai mcq clouditorg exam]*  
@@ -3585,6 +3785,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ABCD + \*F/+DE\*+.** Convert the brackets first, then apply precedence (`*`, `/` before `+`) and left-to-right order.
 
@@ -3609,6 +3810,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Quick check: a valid postfix of n operands with binary operators has n − 1 operators, and every prefix of it has more operands than operators.
    - Prefix (Polish) of the same expression: `+ + A / * B + C D F * D E`.
 
+   </blockquote>
    </details>
 
 7. **An item that is read as input can be either pushed to a stack and later popped and printed, or printed directly. Which of the following will be the output if the input is the sequence of items:- 1, 2, 3, 4, 5?** *[nipu bhai mcq 107]*  
@@ -3621,6 +3823,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3, 4, 5, 2, 1.** Push 1 and 2, print 3, 4 and 5 directly, then pop 2 and 1.
 
@@ -3638,6 +3841,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Impossible pattern: an output where some x is followed later by a, then b, with a < b < x (like 3 … 1 … 2).
    - Number of possible stack permutations of n items = Catalan number: 1, 2, 5, 14, 42 for n = 1…5.
 
+   </blockquote>
    </details>
 
 8. **The best data structure to check whether an arithmetic expression has balanced parentheses is a** *[nipu bhai mcq 107]*  
@@ -3650,6 +3854,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Stack.** Brackets close in the reverse order they open, which is the LIFO (Last In, First Out) rule of a stack.
 
@@ -3672,6 +3877,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Three ways to fail: wrong pair, closer with an empty stack, or openers left on the stack at the end.
    - Other stack applications: recursion, undo/redo, browser back button, infix → postfix, postfix evaluation, DFS.
 
+   </blockquote>
    </details>
 
 9. **Consider the following statements:** *[nipu bhai mcq 107]*  
@@ -3692,6 +3898,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) (ii), (iii) are true.** Statements (i) and (iv) swap the jobs of stacks and queues; (ii) and (iii) are true (GATE CSE 1996 answer key).
 
@@ -3717,6 +3924,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Circular queue next index: `rear = (rear + 1) % size`.
 
+   </blockquote>
    </details>
 
 10. **A program attempts to generate as many permutations as possible of the string, 'abcd' by pushing the characters a, b, c, d in the same order onto a stack, but it may pop off the top character at any time. Which one of the following strings cannot be generated using this program?** *[nipu bhai mcq 107]*  
@@ -3729,6 +3937,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) cabd.** To output c first, a and b must already be on the stack with b on top of a, so a can never come out before b.
 
@@ -3745,6 +3954,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Number of valid stack permutations of n items is the Catalan number: for n = 4 it is **14** out of 4! = 24 orders.
    - Reverse order (dcba) and the original order (abcd) are always possible.
 
+   </blockquote>
    </details>
 
 11. **The following postfix expression with single digit operands in evaluated using a stack 8 2 3^ / 2 3 \* + 5 1\* − Note that ^ is the exponentiation operator. The top two elements of the stack after the first\* is evaluated are** *[nipu bhai mcq 108]*  
@@ -3757,6 +3967,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 6, 1.** After the first `*`, the stack holds 1 at the bottom and 6 on top.
 
@@ -3790,6 +4001,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Order matters for `-`, `/` and `^`: the first popped is the **right** operand.
    - Prefix is evaluated the same way but scanning from **right to left**.
 
+   </blockquote>
    </details>
 
 12. **What can we say about the array representation of a circular queue when it contains only one element?** *[nipu bhai mcq 108]*  
@@ -3802,6 +4014,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Front = Rear ≠ Null.** With exactly one element, front and rear both point to that same valid slot.
 
@@ -3827,6 +4040,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - After deleting the last remaining element, reset front = rear = −1.
    - Circular queues fix the wasted-space problem of a simple linear array queue.
 
+   </blockquote>
    </details>
 
 13. **Stack is useful for implementing** *[nipu bhai mcq 108]*  
@@ -3839,6 +4053,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) recursion.** Every function call is pushed on the **call stack** and popped when it returns, so recursion works on a stack.
 
@@ -3864,6 +4079,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Too-deep recursion fills the call stack → **stack overflow**.
 
+   </blockquote>
    </details>
 
 14. **Reverse polish notation is often called** *[nipu bhai mcq 108]*  
@@ -3876,6 +4092,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) postfix.** Reverse Polish Notation (RPN) writes the operator after its operands, e.g. `A B +`.
 
@@ -3901,6 +4118,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Postfix is evaluated left to right with a stack; prefix right to left.
    - RPN was used in HP calculators and in stack-based machines/bytecode.
 
+   </blockquote>
    </details>
 
 15. **Consider the following operations performed on a stack of size 5 : Push (a); Pop() ; Push(b); Push(c); Pop(); Push(d); Pop();Pop(); Push (e) Which of the following statements is correct?** *[nipu bhai mcq 108]*  
@@ -3913,6 +4131,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Stack operations are performed smoothly.** The stack never holds more than 2 items and is never popped while empty.
 
@@ -3946,6 +4165,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Check `isFull()` before push and `isEmpty()` before pop.
    - Number of items at any time = pushes so far − pops so far.
 
+   </blockquote>
    </details>
 
 16. **In an empty queue rear and front can be initialized as** *[nipu bhai mcq 110]*  
@@ -3958,6 +4178,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) rear = front = −1.** −1 is not a valid array index, so it clearly marks "no element yet". (Some books instead use front = 0, rear = −1; the standard MCQ answer is (a).)
 
@@ -3986,6 +4207,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Enqueue happens at the **rear**, dequeue at the **front**.
 
+   </blockquote>
    </details>
 
 17. **Deque is called** *[nipu bhai mcq 110]*  
@@ -3998,6 +4220,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) double ended queue.** A deque (pronounced "deck") lets you insert and delete at **both** the front and the rear.
 
@@ -4025,6 +4248,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Uses: sliding-window maximum, palindrome checking, undo/redo history, the A-Steal job scheduling algorithm.
    - In C++ it is `std::deque`; in Java `ArrayDeque`; in Python `collections.deque`.
 
+   </blockquote>
    </details>
 
 18. **A priority queue Q is used to implement a stack that stores characters. PUSH (C) is implemented INSERT (Q, C, K) where K is an appropriate integer key chosen by the implementation. POP is implemented as DELETE MIN(Q). For a sequence of operations, the keys chosen are in** *[nipu bhai mcq 110]*  
@@ -4037,6 +4261,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Strictly decreasing order.** DELETE-MIN must always return the item pushed last, so every new push needs a key smaller than all keys already in Q.
 
@@ -4062,6 +4287,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - A priority queue is usually built with a **binary heap**: insert and delete-min take O(log n).
 
+   </blockquote>
    </details>
 
 19. **Suppose a stack implementation supports an instruction REVERSE, which reverses the order of elements on the stack, in addition to the PUSH and POP instructions. Which one of the following statements is TRUE with respect to this modified stack?** *[nipu bhai mcq 111]*  
@@ -4074,6 +4300,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ENQUEUE takes three instructions and DEQUEUE takes one.** ENQUEUE = REVERSE, PUSH, REVERSE; DEQUEUE = POP. (GATE CSE 2014.)
 
@@ -4097,6 +4324,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Without REVERSE, a queue needs **two stacks**; amortized cost of each operation is O(1).
    - A stack can be built from two queues too (push or pop becomes O(n)).
 
+   </blockquote>
    </details>
 
 20. **The result evaluating the postfix expression 10 5 + 60 6/\* 8 – is** *[nipu bhai mcq 111]*  
@@ -4109,6 +4337,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 142.** Evaluate left to right with a stack: (10 + 5) × (60 / 6) − 8 = 15 × 10 − 8 = 142.
 
@@ -4136,6 +4365,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For `-` and `/`, the **first** number popped is the **right** operand: `a b -` means a − b.
    - At the end, exactly one value must remain on the stack; otherwise the expression is invalid.
 
+   </blockquote>
    </details>
 
 21. **The initial configuration of a queue is a, b, c, d, ('a' is in the front end). To get the configuration d. c. b. a. one needs a minimum of** *[nipu bhai mcq 111]*  
@@ -4148,6 +4378,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3 deletions and 3 additions.** Delete a, b, c (leaving d), then add them back in the order c, b, a.
 
@@ -4172,6 +4403,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - With only queue rotations (delete then add the same item), the cyclic order never changes, so a full reversal needs extra storage.
    - Number of additions always equals number of deletions if the queue keeps its size.
 
+   </blockquote>
    </details>
 
 22. **If the sequence of operations: push(1), push(2). pop. push(1), push (2), pop, pop, pop, push (2). pop, are performed on a stack, the sequence of popped out values are** *[nipu bhai mcq 111]*  
@@ -4184,6 +4416,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2, 2, 1, 1, 2.** Each pop removes the most recently pushed value (LIFO).
 
@@ -4214,6 +4447,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Pop on an empty stack = **underflow**; push on a full stack = **overflow**.
    - Always write the stack after every step; these questions are pure bookkeeping.
 
+   </blockquote>
    </details>
 
 23. **The postfix equivalent of the prefix \* + ab – c d is** *[nipu bhai mcq 125]*  
@@ -4226,6 +4460,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ab + cd – \*.** The prefix `* + a b - c d` means (a + b) * (c − d), and its postfix is `ab+cd-*`.
 
@@ -4252,6 +4487,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Prefix → postfix: scan right to left with a stack. Postfix → prefix: scan left to right.
    - Infix of this expression: (a + b) * (c − d).
 
+   </blockquote>
    </details>
 
 24. **Stacks cannot be used to** *[nipu bhai mcq 125]*  
@@ -4264,6 +4500,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Allocate resources (like CPU) by the operating system.** CPU and other resource allocation is done with **queues**, not stacks.
 
@@ -4285,6 +4522,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | balanced brackets | BFS (Breadth First Search) |
    | DFS, undo, browser back | keyboard buffer, network packets |
 
+   </blockquote>
    </details>
 
 25. **The postfix expression for the infix expression: A + B\* (C + D)/F+ D\*E is:** *[nipu bhai mcq 125]*  
@@ -4297,6 +4535,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ABCD + \*F/ + DE\* +.** Handle the bracket, then `*` and `/` left to right, then the two `+` left to right.
 
@@ -4334,6 +4573,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - On equal precedence with a left-associative operator, pop the stack first, then push.
    - Operands never change their order in the conversion.
 
+   </blockquote>
    </details>
 
 26. **Stack is useful for implementing** *[nipu bhai mcq 125]*  
@@ -4346,6 +4586,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (a) and (c).** Recursion and Depth First Search (DFS) both depend on a stack, because both must "go deep first and come back later".
 
@@ -4367,6 +4608,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | CPU scheduling, printer spooling | Queue |
    | Undo in an editor, browser Back button | Stack |
 
+   </blockquote>
    </details>
 
 27. **Which of the following is useful in implementing quick sort?** *[nipu bhai mcq 125]*  
@@ -4379,6 +4621,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Stack.** Quick sort is a divide-and-conquer algorithm, and its pending sub-arrays are kept on a stack.
 
@@ -4395,6 +4638,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Quick sort is **in-place** and **not stable**; merge sort is stable but needs $O(n)$ extra space.
    - Recursion depth of quick sort: $O(\log n)$ on average, $O(n)$ in the worst case.
 
+   </blockquote>
    </details>
 
 28. **The following sequence of operations is performed on a stack, PUSH(10), PUSH (20), POP, PUSH (10), PUSH (20), POP, POP, POP, PUSH(20), POP The sequence of values popped out is** *[nipu bhai mcq 126]*  
@@ -4407,6 +4651,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 20, 20, 10, 10, 20.** A POP always removes the value currently at the top of the stack.
 
@@ -4438,6 +4683,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - All stack operations (push, pop, peek, isEmpty) take $O(1)$ time.
    - For such questions, always draw the stack after every operation — it avoids silly mistakes.
 
+   </blockquote>
    </details>
 
 29. **The post fix form A + (B\* C) is** *[nipu bhai mcq 126]*  
@@ -4450,6 +4696,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options. The postfix form of A + (B * C) is `ABC*+`.**
 
@@ -4477,6 +4724,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Postfix and prefix need no brackets and no precedence rules.
    - Infix → postfix conversion uses a **stack of operators**.
 
+   </blockquote>
    </details>
 
 30. **The post fix form of (A + B) \* C is** *[nipu bhai mcq 126]*  
@@ -4489,6 +4737,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) AB+C\*.** The bracket makes A + B happen first, and its result is then multiplied by C.
 
@@ -4510,6 +4759,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - (A + B) * C → postfix `AB+C*`, prefix `*+ABC`.
    - Postfix is evaluated with a stack of **operands**; infix → postfix conversion uses a stack of **operators**.
 
+   </blockquote>
    </details>
 
 31. **The post fix form of A$ B * C – D + E/F/ (G + H) is** *[nipu bhai mcq 126]*  
@@ -4522,6 +4772,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) AB$C\*D–EF/GH+/+.** Here `$` means exponent (power), which has the highest precedence.
 
@@ -4549,6 +4800,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - `$` or `^` (power) is right-associative: A $ B $ C = A $ (B $ C) → `ABC$$`.
    - `*`, `/`, `+`, `-` are left-associative: A / B / C = (A / B) / C → `AB/C/`.
 
+   </blockquote>
    </details>
 
 32. **The postfix form of A – B/(C*D$E) is** *[nipu bhai mcq 126], [nipu bhai mcq clouditorg exam]*  
@@ -4561,6 +4813,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ABCDE$\*/–.** Inside the bracket the power `$` is done first, then `*`, then `/`, and the subtraction is done last.
 
@@ -4589,6 +4842,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Postfix: operator **after** its operands. Prefix: operator **before** its operands.
    - In postfix, the operator evaluated first appears first; in prefix, the operator evaluated **last** (the main operator) appears first.
 
+   </blockquote>
    </details>
 
 33. **The prefix form of A – B/(C*D$ E) is** *[nipu bhai mcq 126]*  
@@ -4601,6 +4855,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) – A/B C$DE**, which is the prefix form `-A/B*C$DE` with the `*` lost in printing.
 
@@ -4632,6 +4887,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Prefix is evaluated by scanning **right to left** with an operand stack; postfix is scanned **left to right**.
 
+   </blockquote>
    </details>
 
 34. **The prefix of (A + B)** *[nipu bhai mcq 126]*  
@@ -4644,6 +4900,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) \*+AB–CD.** The question is cut off in print; from the options, the full expression is (A + B) * (C − D), and its prefix form is `*+AB-CD`.
 
@@ -4670,6 +4927,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Quick check: in prefix, the **first** symbol is always the operator evaluated **last**.
    - Postfix of the same expression: `AB+CD-*` (the main operator is the last symbol).
 
+   </blockquote>
    </details>
 
 35. **What is the post fix form of the following prefix – A/B* C$DE** *[nipu bhai mcq 126]*  
@@ -4682,6 +4940,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ABCDE$\*/–.** The prefix `-A/B*C$DE` means A − (B / (C * (D $ E))), and that expression in postfix is `ABCDE$*/-`.
 
@@ -4714,6 +4973,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Postfix → prefix: scan **left to right**, result = `operator op1 op2`.
    - Converting between forms never changes the order of the operands (A B C D E stay in order).
 
+   </blockquote>
    </details>
 
 36. **Deque is called** *[nipu bhai mcq 127]*  
@@ -4726,6 +4986,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Double ended queue.** A *deque* (pronounced "deck") lets you insert and delete at **both** ends — front and rear.
 
@@ -4751,6 +5012,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - C++ has `std::deque`; Java has `ArrayDeque`; Python has `collections.deque`.
    - Sliding-window maximum problems are solved with a deque.
 
+   </blockquote>
    </details>
 
 37. **The correct pop function is** *[nipu bhai mcq 127]*  
@@ -4763,6 +5025,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) `S->arr[(S->top)--];`** Pop must return the top element **and** move `top` down by one; only option (a) does both.
 
@@ -4789,6 +5052,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Empty stack: `top == -1`. Full stack: `top == MAX - 1`.
    - Peek: `return S->arr[S->top];` (no change to `top`).
 
+   </blockquote>
    </details>
 
 38. **In an empty queue, rear and front can be initialized as** *[nipu bhai mcq 127]*  
@@ -4801,6 +5065,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) rear = front = –1.** The usual textbook convention marks an empty array queue by setting both indexes to −1, a value that is not a valid array position.
 
@@ -4823,6 +5088,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A linear array queue wastes the space before `front`; a **circular queue** fixes this with `rear = (rear + 1) % MAX`.
    - Circular queue full: `(rear + 1) % MAX == front`.
 
+   </blockquote>
    </details>
 
 39. **A stack follows which principle?** *[nipu bhai mcq clouditorg exam]*  
@@ -4835,6 +5101,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) LIFO.** A stack follows *Last In, First Out*: the element pushed last is the first one popped.
 
@@ -4859,6 +5126,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Stack operations: push, pop, peek/top, isEmpty, isFull — all $O(1)$.
    - Pop on empty stack → **underflow**; push on full stack → **overflow**.
 
+   </blockquote>
    </details>
 
 40. **The value of the postfix expression 2 3 + 4 \* is** *[nipu bhai mcq clouditorg exam]*  
@@ -4871,6 +5139,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 20.** The postfix `2 3 + 4 *` means (2 + 3) * 4 = 20.
 
@@ -4897,6 +5166,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - At the end, exactly one value must be left on the stack; otherwise the expression is invalid.
    - Prefix evaluation is the same idea but scans **right to left**, and the first popped is the **left** operand.
 
+   </blockquote>
    </details>
 
 41. **A circular queue uses an array of size 8. The front is at index 6 and the rear (last element) is at index 1. How many elements are in the queue?** *[nipu bhai mcq clouditorg exam]*  
@@ -4909,6 +5179,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4.** The elements sit at indexes 6, 7, 0 and 1, because the circular queue wraps from the last index back to 0.
 
@@ -4935,6 +5206,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Empty: `front == -1` (or a separate `count == 0`).
    - Circular queue fixes the wasted space of a simple array queue.
 
+   </blockquote>
    </details>
 
 42. **The value of the postfix expression 5 6 2 + \* 12 4 / - is** *[nipu bhai mcq clouditorg exam]*  
@@ -4947,6 +5219,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 37.** The postfix `5 6 2 + * 12 4 / -` means 5 * (6 + 2) − 12 / 4 = 40 − 3 = 37.
 
@@ -4974,6 +5247,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Order of the two popped values: first pop = **right** operand. So `12 4 /` is 12 / 4, not 4 / 12.
    - The maximum stack size here is 3 — such "maximum stack size" questions are also common.
 
+   </blockquote>
    </details>
 
 43. **If the numbers 1, 2, 3, 4 are pushed in this order and pops may occur at any time, how many different pop orders are possible?** *[nipu bhai mcq clouditorg exam]*  
@@ -4986,6 +5260,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 14.** The number of different pop orders (stack permutations) for n items pushed in a fixed order is the n-th **Catalan number**, and $C_4 = 14$.
 
@@ -5011,6 +5286,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - distinct binary tree shapes with n nodes,
    - valid strings of n pairs of balanced parentheses.
 
+   </blockquote>
    </details>
 
 44. **A queue is implemented using two stacks. The amortised cost of dequeue is** *[nipu bhai mcq clouditorg exam]*  
@@ -5023,6 +5299,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) O(1).** With two stacks, each element is moved from the input stack to the output stack at most once, so the cost per dequeue, averaged over many operations, is constant.
 
@@ -5047,6 +5324,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A stack can also be built with two queues (push or pop becomes O(n)).
    - Minimum number of stacks needed to make a queue: **2**.
 
+   </blockquote>
    </details>
 
 45. **The following sequence of operations is performed on a stack: PUSH(5), PUSH(8), POP, PUSH(3), PUSH(9), POP, POP, POP, PUSH(7), POP. The sequence of values popped out is:** *[nipu bhai mcq clouditorg exam]*  
@@ -5059,6 +5337,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8, 9, 3, 5, 7.** Every POP removes the value at the top of the stack at that moment.
 
@@ -5089,6 +5368,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - If the stack is empty and POP is called → **underflow**.
    - Tip: in such questions, a value pushed later can never leave after a value pushed earlier that is still below it.
 
+   </blockquote>
    </details>
 
 46. **Which of the following permutations can be obtained in the output (in the same order) using a stack, assuming the input is the sequence 1, 2, 3, 4, 5 in that order?** *[nipu bhai mcq clouditorg exam]*  
@@ -5101,6 +5381,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2, 3, 5, 4, 1.** It can be produced by pushing 1 to 5 in order and popping at the right moments; the other three orders are impossible.
 
@@ -5127,6 +5408,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Number of possible stack permutations of n items = Catalan number: 1, 2, 5, 14, 42 for n = 1 to 5.
    - With a **queue** instead of a stack, only one output order is possible (the same as the input).
 
+   </blockquote>
    </details>
 
 47. **The result of evaluating the postfix expression 12 3 + 40 8 / \* 5 - is** *[nipu bhai mcq clouditorg exam]*  
@@ -5139,6 +5421,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 70.** The postfix `12 3 + 40 8 / * 5 -` means (12 + 3) * (40 / 8) − 5 = 15 * 5 − 5 = 70.
 
@@ -5166,6 +5449,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Pop order matters for `-` and `/`: `40 8 /` = 40 / 8 = 5.
    - Time $O(n)$ for an expression of n tokens; no brackets or precedence are needed in postfix.
 
+   </blockquote>
    </details>
 
 48. **The postfix expression for the infix expression A \* B + (C - D) / F \* E is** *[nipu bhai mcq clouditorg exam]*  
@@ -5178,6 +5462,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) AB\*CD-F/E\*+.** With brackets made clear, the expression is (A * B) + (((C − D) / F) * E).
 
@@ -5203,6 +5488,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - `^` is right-associative: A ^ B ^ C → `ABC^^`.
    - Infix → postfix with a stack runs in $O(n)$.
 
+   </blockquote>
    </details>
 
 49. **The initial configuration of a queue is p, q, r, s, t (p is at the front). To get the configuration t, s, r, q, p one needs a minimum of** *[nipu bhai mcq clouditorg exam]*  
@@ -5215,6 +5501,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4 deletions and 4 additions.** To bring t to the front, the four elements in front of it (p, q, r, s) must be deleted, and each of them must be added back — 4 deletions and 4 additions.
 
@@ -5243,6 +5530,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Reversing a queue needs extra storage, usually a **stack** (or recursion).
    - Queue: insert at rear (enqueue), delete at front (dequeue), FIFO.
 
+   </blockquote>
    </details>
 
 50. **Which data structure follows the FIFO principle?** *[nipu bhai mcq clouditorg exam]*  
@@ -5255,6 +5543,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Queue.** A queue follows FIFO — *First In, First Out* — so the element inserted first is removed first.
 
@@ -5277,6 +5566,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Pointers | top | front, rear |
    | Used in | recursion, DFS, undo, expression evaluation | BFS, CPU scheduling, printer spooling, buffers |
 
+   </blockquote>
    </details>
 
 51. **Which of the following applications may use a stack?** *[nipu bhai mcq clouditorg exam]*  
@@ -5289,6 +5579,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Bracket matching, run-time local variables and compiler syntax analysis all rely on a stack.
 
@@ -5312,6 +5603,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | DFS, backtracking (maze, N-Queens) | Call-centre waiting lines |
    | Parsing in compilers | Round Robin scheduling |
 
+   </blockquote>
    </details>
 
 52. **What is the maximum number of parentheses on the stack at any one time when a balancing algorithm analyzes ((())(())(()))?** *[nipu bhai mcq clouditorg exam]*  
@@ -5324,6 +5616,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3.** The deepest nesting in `((())(())(()))` is 3 levels, so at most three `(` are on the stack together.
 
@@ -5347,6 +5640,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For mixed brackets `( ) { } [ ]`, the popped opening bracket must be the same type as the closing one.
    - Time $O(n)$, extra space $O(n)$ in the worst case.
 
+   </blockquote>
    </details>
 
 53. **Evaluate the postfix expression: 6 9 2 + \* 12 3 / -** *[nipu bhai mcq clouditorg exam]*  
@@ -5359,6 +5653,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 62.** The postfix `6 9 2 + * 12 3 / -` means 6 * (9 + 2) − 12 / 3 = 66 − 4 = 62.
 
@@ -5386,6 +5681,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Pop order: the first value popped is the **right** operand (`12 3 /` = 12 / 3).
    - Infix form of this postfix: 6 * (9 + 2) − 12 / 3.
 
+   </blockquote>
    </details>
 
 54. **What is the prefix form of [a + (b - c)] \* [(d - e) / (f + g - h)]?** *[nipu bhai mcq clouditorg exam]*  
@@ -5398,6 +5694,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) \* + a - b c / - d e - + f g h.** Convert each part to **prefix** (operator before operands), then join them under the main operator `*`.
 
@@ -5423,6 +5720,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Left-associative chain: a − b + c → prefix `+ - a b c`, postfix `a b - c +`.
    - Right-associative power: a ^ b ^ c → prefix `^ a ^ b c`, postfix `a b c ^ ^`.
 
+   </blockquote>
    </details>
 
 55. **The following operations are performed on an empty stack:** *[nipu bhai mcq clouditorg exam]*  
@@ -5439,6 +5737,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** The real popped sequence is 20, 20, 10, 10, 20, and none of options (a)–(c) shows it.
 
@@ -5469,6 +5768,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A POP right after a PUSH(x) always returns x.
    - Draw the stack after every step; most wrong options come from popping the bottom instead of the top.
 
+   </blockquote>
    </details>
 
 56. **Assume +, - and \* are left-associative and ^ is right-associative, with precedence ^ > \* > + = -. What is the postfix form of a + b \* c - d ^ e ^ f?** *[nipu bhai mcq clouditorg exam]*  
@@ -5481,6 +5781,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) abc\*+def^^-.** `b * c` is done first, then `a + (b*c)`, and because `^` is right-associative, `d ^ e ^ f` means `d ^ (e ^ f)`, which becomes `def^^`.
 
@@ -5514,6 +5815,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A postfix expression needs no brackets, and its operand order is the same as in infix.
    - This exact question is GATE CS 2004.
 
+   </blockquote>
    </details>
 
 57. **In a circular queue of size 'n', which condition indicates that the queue is full? (Assume 'front' and 'rear' are initialized to 0)** *[nipu bhai mcq clouditorg exam]*  
@@ -5526,6 +5828,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (rear + 1) % n == front.** In an array circular queue that keeps one slot empty, the queue is full when the slot just after `rear` is `front`. Note that option (d) is the very same test written the other way round, so (d) is also logically correct; the book's key gives (b).
 
@@ -5554,6 +5857,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Number of items: `(rear - front + n) % n` (when `rear` points just past the last item).
    - This is GATE CS 2012.
 
+   </blockquote>
    </details>
 
 58. **Which data structure allows insertion/deletion at both ends?** *[nipu bhai mcq clouditorg exam]*  
@@ -5566,6 +5870,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Deque.** A deque (*double-ended queue*, said "deck") lets you insert and delete at **both** the front and the rear.
 
@@ -5585,6 +5890,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A deque can act as **both** a stack and a queue.
    - Uses: sliding-window maximum, palindrome check, undo/redo lists, the A-Steal job scheduling algorithm.
 
+   </blockquote>
    </details>
 
 59. **What is the result of evaluating the postfix expression: 5 3 + 8 2 / - ?** *[nipu bhai mcq clouditorg exam]*  
@@ -5597,6 +5903,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4.** The expression means `(5 + 3) - (8 / 2)` = 8 − 4 = 4.
 
@@ -5625,6 +5932,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For `-` and `/` the order matters: result = (second popped) op (first popped).
    - At the end exactly one value must be left on the stack; otherwise the expression was invalid.
 
+   </blockquote>
    </details>
 
 60. **If you implement a Queue using two Stacks, what is the amortized time complexity of the enqueue operation? (Assuming enqueue pushes directly to Stack 1)** *[nipu bhai mcq clouditorg exam]*  
@@ -5637,6 +5945,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) O(1).** If enqueue just pushes the new item onto Stack 1, it does one push, which is constant time.
 
@@ -5662,6 +5971,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Minimum queues needed to make a stack: **2** (or 1 queue with rotation).
    - *Amortized* time = total cost of a long sequence of operations divided by the number of operations.
 
+   </blockquote>
    </details>
 
 61. **The value of the postfix expression 4 5 + 3 \* is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -5674,6 +5984,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 27.** `4 5 + 3 *` means `(4 + 5) × 3` = 9 × 3 = 27.
 
@@ -5696,6 +6007,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Postfix and prefix never need brackets.
    - Postfix is evaluated left to right; prefix is evaluated right to left.
 
+   </blockquote>
    </details>
 
 62. **The value of the postfix expression 9 3 / 4 2 \* + 6 - is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -5708,6 +6020,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 5.** The expression means `((9 / 3) + (4 * 2)) - 6` = (3 + 8) − 6 = 5.
 
@@ -5732,6 +6045,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Order matters for `-` and `/`: compute (lower value) op (top value).
    - The postfix evaluation algorithm runs in O(n) time with one stack.
 
+   </blockquote>
    </details>
 
 63. **The operations PUSH(4), PUSH(7), POP, PUSH(2), POP, PUSH(9), POP, POP are performed on an empty stack. The values popped, in order, are** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -5744,6 +6058,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 7, 2, 9, 4.** A stack is LIFO (last in, first out), so each POP removes the most recent item still in the stack.
 
@@ -5770,6 +6085,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - POP on an empty stack = **underflow**; PUSH on a full stack = **overflow**.
    - To trace such questions, always draw the stack after every step.
 
+   </blockquote>
    </details>
 
 64. **A circular queue uses an array of size 6. The front is at index 4 and the rear (last element) is at index 1. How many elements does it hold?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -5782,6 +6098,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 4.** The items sit at indexes 4, 5, 0 and 1, because the queue wraps from the end of the array back to index 0.
 
@@ -5808,6 +6125,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Move forward with `i = (i + 1) % n`.
    - Circular queues avoid the wasted space of a linear array queue.
 
+   </blockquote>
    </details>
 
 65. **How many stacks are required for evaluation of prefix expression?** *[nipu bhai mcq 732]*  
@@ -5820,6 +6138,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) one.** A prefix expression is evaluated with a **single stack** of operands, scanning from right to left. The book key says "two", copied from a quiz site that imagines one stack for numbers and one for operators, but the standard algorithm never needs a second stack.
 
@@ -5846,6 +6165,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Infix → postfix | 1 (operators) | left → right |
    | Evaluate infix directly | 2 (operands + operators) | left → right |
 
+   </blockquote>
    </details>
 
 66. **While evaluating a prefix expression, the string is read from?** *[nipu bhai mcq 732]*  
@@ -5858,6 +6178,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) right to left.** In prefix form the operands come **after** their operator, so reading from the right lets us push the operands first and meet the operator when both operands are ready.
 
@@ -5885,6 +6206,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Both need only one stack and O(n) time.
    - Another way: reverse the prefix string and scan it left to right.
 
+   </blockquote>
    </details>
 
 67. **Which of the following data structures is linear type?** *[nipu bhai mcq 728]*  
@@ -5897,6 +6219,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Stack.** A stack stores its items one after another in a single line, so it is a **linear** data structure.
 
@@ -5922,6 +6245,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Stack = LIFO, Queue = FIFO; both are linear.
    - A heap is stored in an array but is logically a tree, so it counts as non-linear.
 
+   </blockquote>
    </details>
 
 68. **Process of inserting an element in stack is called ______** *[nipu bhai mcq 728]*  
@@ -5934,6 +6258,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Push.** Push means adding a new element on the **top** of a stack.
 
@@ -5961,6 +6286,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Push on a full stack → **overflow**; pop on an empty stack → **underflow**.
    - Array stack: `top = -1` means empty; `top = n - 1` means full.
 
+   </blockquote>
    </details>
 
 69. **In a stack, if a user tries to remove an element from empty stack it is called ______** *[nipu bhai mcq 728]*  
@@ -5973,6 +6299,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Underflow.** Trying to POP (remove) from a stack that has no elements is called **stack underflow**.
 
@@ -5994,6 +6321,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A linked-list stack never overflows unless the system runs out of memory, but it can still underflow.
    - In recursion, too many nested calls fill the **call stack** and cause a "stack overflow" error.
 
+   </blockquote>
    </details>
 
 70. **What is the value of the postfix expression 6 3 2 4 + – \\*:** *[nipu bhai mcq 729]*  
@@ -6006,6 +6334,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) -18.** The expression means `6 * (3 - (2 + 4))` = 6 × (3 − 6) = 6 × (−3) = −18.
 
@@ -6031,6 +6360,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For `-` and `/`: answer = (value below) op (value on top).
    - Converting back: `6 3 2 4 + - *` → `6 * (3 - (2 + 4))`.
 
+   </blockquote>
    </details>
 
 71. **Stack A has the entries a, b, c (with a on top). Stack B is empty. An entry popped out of stack A can be printed immediately or pushed to stack B. An entry popped out of the stack B can be only be printed. In this arrangement, which of the following permutations of a, b, c are not possible?** *[nipu bhai mcq 729]*  
@@ -6043,6 +6373,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) c a b.** To print `c` first, both `a` and `b` must already be in stack B with `b` on top, so after `c` the next print must be `b`, never `a`.
 
@@ -6059,6 +6390,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - With n distinct items pushed in a fixed order and popped at any time, the number of possible output orders is the **Catalan number** $C_n = \frac{1}{n+1}\binom{2n}{n}$; for n = 3 that is 5 of the 6 orders.
    - For input order 1, 2, 3 the one impossible output is 3, 1, 2 — the same pattern as `c a b` here.
 
+   </blockquote>
    </details>
 
 72. **A linear list of elements in which deletion can be done from one end (front) and insertion can take place only at the other end (rear) is known as a ?** *[nipu bhai mcq 730]*  
@@ -6071,6 +6403,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Queue.** A queue inserts at one end (the **rear**) and deletes from the other end (the **front**), so the first item added is the first one removed.
 
@@ -6096,6 +6429,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Queue uses: CPU scheduling, printer spooling, BFS in graphs, keyboard buffer.
    - Removing from an empty queue = underflow; adding to a full queue = overflow.
 
+   </blockquote>
    </details>
 
 73. **Circular Queue is also known as ______** *[nipu bhai mcq 731]*  
@@ -6108,6 +6442,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Ring Buffer.** A circular queue is also called a **ring buffer** (or *circular buffer* / *cyclic buffer*) because its last slot connects back to its first slot, forming a ring.
 
@@ -6125,6 +6460,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Advantage over a linear array queue: no wasted space after deletions.
    - Uses: keyboard buffers, audio/video streaming, network packet buffers, CPU round-robin scheduling.
 
+   </blockquote>
    </details>
 
 74. **If the elements “A”, “B”, “C” and “D” are placed in a queue and are deleted one at a time, in what order will they be removed?** *[nipu bhai mcq 731]*  
@@ -6137,6 +6473,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ABCD.** A queue is FIFO (first in, first out), so items leave in exactly the order they came in.
 
@@ -6156,6 +6493,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A queue built from two stacks still gives FIFO order, because the second stack reverses the reversal.
    - In a **priority queue**, order depends on priority, not on arrival time.
 
+   </blockquote>
    </details>
 
 75. **The infix expression A + (B - C)\\* D is correctly represented in prefix notation as** *[nipu bhai mcq 732]*  
@@ -6168,6 +6506,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) + A \* − B C D.** In **prefix** form each operator is written before its two operands, and the conversion follows the brackets and precedence of the infix expression.
 
@@ -6197,6 +6536,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - In all three forms the **operands keep the same order** (A, B, C, D); only the operators move.
    - A quick way to get prefix: reverse the infix (swap brackets), convert to postfix, then reverse the result.
 
+   </blockquote>
    </details>
 
 76. **Which of the following statements is true ?** *[nipu bhai mcq 751]*  
@@ -6209,6 +6549,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Stack works on the principle of LIFO.** A stack removes the item that was added last, so it is *Last In, First Out*.
 
@@ -6234,6 +6575,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | IR (Instruction Register) | holds the instruction now being executed |
    | SP (Stack Pointer) | address of the top of the stack in memory |
 
+   </blockquote>
    </details>
 
 77. **Consider the following sequence of operations on an empty stack. Push(54); push(52); pop(); push(55); push(62); s=pop(); Consider the following sequence of operations on an empty queue. enqueue(21); enqueue(24); dequeue(); enqueue(28); enqueue(32); q=dequeue(); The value of s+q is ______.** *[nipu bhai mcq 729]*  
@@ -6246,6 +6588,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 86.** The stack gives back the last item pushed, so s = 62. The queue gives back the oldest item still waiting, so q = 24. So s + q = 62 + 24 = 86.
 
@@ -6288,6 +6631,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Quick trick: a stack pop returns the **newest** item still inside; a queue dequeue returns the **oldest** item still inside.
    - Stack uses: recursion, undo, balanced brackets, DFS. Queue uses: BFS, CPU scheduling, printer jobs.
 
+   </blockquote>
    </details>
 
 78. **Consider the following operation performed on a stack of size 5. Push(1); Pop(); Push(2); Push(3); Pop(); Push(4); Pop(); Pop(); Push(5); After the completion of all operation, the number of elements present in stack are** *[nipu bhai mcq 730]*  
@@ -6300,6 +6644,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1.** After all nine operations, only the element 5 is left in the stack.
 
@@ -6330,6 +6675,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Elements left = pushes − pops, as long as no underflow happened.
    - Push, Pop and Peek (look at the top without removing it) all take O(1) time.
 
+   </blockquote>
    </details>
 
 79. **Consider the following statements:** *[nipu bhai mcq 730]*  
@@ -6347,6 +6693,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) (iii) is true.** Statement (iii) is true without any doubt, (i) and (iv) are clearly false, and (ii) is only partly true, so (c) is the safest choice here.
 
@@ -6377,6 +6724,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Insert/delete at a known place | O(n) (shifting) | O(1) |
    | Size | fixed | grows as needed |
 
+   </blockquote>
    </details>
 
 ## Graphs & Graph Theory (37)
@@ -6391,6 +6739,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 10.** A simple graph with n vertices has at most n(n − 1)/2 edges, and for n = 5 that is 5 × 4 / 2 = 10.
 
@@ -6420,6 +6769,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Each vertex in $K_n$ has degree n − 1.
    - Number of simple graphs possible on n labelled vertices: $2^{n(n-1)/2}$.
 
+   </blockquote>
    </details>
 
 2. **A graph in which every pair of vertices is connected by an edge is called:** *[nipu bhai mcq 121]*  
@@ -6432,6 +6782,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Complete Graph.** A complete graph joins **every** pair of distinct vertices with exactly one edge.
 
@@ -6459,6 +6810,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - $K_5$ and $K_{3,3}$ are the two basic **non-planar** graphs (Kuratowski's theorem).
 
+   </blockquote>
    </details>
 
 3. **What is the degree of a vertex?** *[nipu bhai mcq 121]*  
@@ -6471,6 +6823,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Number of edges connected to the vertex.** The degree of a vertex v, written deg(v), counts the edges that touch v.
 
@@ -6494,6 +6847,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Directed graph: sum of in-degrees = sum of out-degrees = number of edges.
    - Every vertex of $K_n$ has degree n − 1; in a k-regular graph every vertex has degree k.
 
+   </blockquote>
    </details>
 
 4. **In any undirected graph, the sum of all vertex degrees equals:** *[nipu bhai mcq 121]*  
@@ -6506,6 +6860,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Twice the number of edges.** Every edge has two ends, and each end adds 1 to the degree of the vertex it touches, so the degrees add up to 2 × edges.
 
@@ -6529,6 +6884,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A graph where every vertex has odd degree must have an even number of vertices.
    - Directed graph: sum of in-degrees = sum of out-degrees = |E|.
 
+   </blockquote>
    </details>
 
 5. **A tree with n vertices contains how many edges?** *[nipu bhai mcq 121], [nipu bhai mcq clouditorg exam]*  
@@ -6541,6 +6897,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) n − 1.** Every tree with n vertices has exactly n − 1 edges.
 
@@ -6561,6 +6918,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A **spanning tree** of a connected graph with n vertices also has n − 1 edges.
    - Number of labelled trees on n vertices (Cayley's formula): $n^{n-2}$.
 
+   </blockquote>
    </details>
 
 6. **Which graph contains no cycles?** *[nipu bhai mcq 121]*  
@@ -6573,6 +6931,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Tree.** A tree is defined as a connected graph with **no cycles**, so it is the only option that is always acyclic.
 
@@ -6596,6 +6955,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A tree with n vertices has n − 1 edges; adding any one edge creates exactly one cycle.
    - Cycle detection: DFS in O(V + E); topological sort exists only for a DAG.
 
+   </blockquote>
    </details>
 
 7. **A graph whose vertices can be divided into two disjoint sets such that no two vertices in the same set are adjacent is called:** *[nipu bhai mcq 122]*  
@@ -6608,6 +6968,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Bipartite Graph.** In a bipartite graph the vertices form two separate groups, and every edge goes from one group to the other, never inside a group.
 
@@ -6629,6 +6990,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Complete bipartite graph $K_{m,n}$ has m × n edges; $K_{3,3}$ is non-planar.
    - Uses: job–applicant matching, maximum matching problems.
 
+   </blockquote>
    </details>
 
 8. **A graph is a collection of:** *[nipu bhai mcq 129]*  
@@ -6641,6 +7003,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Nodes and edges.** A graph G = (V, E) is made of a set of vertices V (also called nodes) and a set of edges E, where each edge joins a pair of vertices.
 
@@ -6663,6 +7026,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - BFS uses a **queue**; DFS uses a **stack** (or recursion). Both take O(V + E) with an adjacency list.
    - A tree is a connected graph with no cycles.
 
+   </blockquote>
    </details>
 
 9. **In a connected graph with n vertices and n – 1 edges, the graph must be:** *[nipu bhai mcq 129]*  
@@ -6675,6 +7039,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A tree.** A connected graph with n vertices and exactly n − 1 edges can have no cycle, so it is a tree.
 
@@ -6700,6 +7065,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Removing any edge disconnects it; adding any edge creates exactly one cycle.
    - A spanning tree of any connected graph with n vertices has n − 1 edges.
 
+   </blockquote>
    </details>
 
 10. **Which of the following abstract data types can be used to represent a many to many relation?** *[nipu bhai mcq 131]*  
@@ -6712,6 +7078,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Graph.** In a graph, any vertex can be joined to any number of other vertices, so it can show a *many-to-many* relation.
 
@@ -6733,6 +7100,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A tree is a special graph: connected, no cycle, and n − 1 edges for n nodes.
    - Graphs are used for road maps, social networks, computer networks and web links.
 
+   </blockquote>
    </details>
 
 11. **The eccentricity of node labeled 5 in the graph in the figure** *[nipu bhai mcq 167]*  
@@ -6745,6 +7113,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 7 (book's key).** The *eccentricity* of a vertex is its largest shortest-path distance to any other vertex. In the book's figure, the vertex farthest from node 5 is 7 steps away.
 
@@ -6771,6 +7140,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For any connected graph: radius ≤ diameter ≤ 2 × radius.
    - In a tree, the center is always one vertex or two adjacent vertices.
 
+   </blockquote>
    </details>
 
 12. **The center of the graph in above questions is the node labeled** *[nipu bhai mcq 167]*  
@@ -6783,6 +7153,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4 (book's key).** The *center* of a graph is the vertex with the smallest eccentricity. In the book's figure that vertex is node 4.
 
@@ -6802,6 +7173,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A tree has a center of exactly one vertex or two adjacent vertices. You find it by removing all leaves again and again until one or two vertices remain.
    - Eccentricity of every vertex can be found by running BFS from each vertex, O(V × (V + E)) in total for an unweighted graph.
 
+   </blockquote>
    </details>
 
 13. **Consider the graph in:** *[nipu bhai mcq 168]*  
@@ -6816,6 +7188,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a, b, c (book's key).** In the book's figure, a, b and c lie on one directed cycle, so each of them can reach the other two. That makes them a strongly connected component.
 
@@ -6835,6 +7208,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Algorithms: **Kosaraju** (two DFS passes, second on the reversed graph) and **Tarjan** (one DFS with low-link values). Both run in O(V + E).
    - Reversing every edge does not change the SCCs.
 
+   </blockquote>
    </details>
 
 14. **The minimum number of colors needed to color a graph having n (> 3) vertices and 2 edges is** *[nipu bhai mcq 168]*  
@@ -6847,6 +7221,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.** A graph with only 2 edges cannot contain a cycle at all, so it is bipartite, and every bipartite graph with at least one edge needs exactly 2 colours.
 
@@ -6873,6 +7248,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Complete graph Kₙ | n |
    | Any planar graph | at most 4 (Four Colour Theorem) |
 
+   </blockquote>
    </details>
 
 15. **The number of edges in a regular graph of degree d and n vertices is** *[nipu bhai mcq 168]*  
@@ -6885,6 +7261,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) nd/2.** Each of the n vertices has degree d, so the degrees add up to nd. Every edge is counted twice in that sum (once at each end), so the number of edges is nd/2.
 
@@ -6908,6 +7285,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - The complete graph Kₙ is (n − 1)-regular, so it has n(n − 1)/2 edges.
    - A cycle Cₙ is 2-regular and has n edges.
 
+   </blockquote>
    </details>
 
 16. **The maximum number of edges in n-nodes undirected graph without self loops is** *[nipu bhai mcq 169], [nipu bhai mcq 658]*  
@@ -6920,6 +7298,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) n(n − 1)/2.** In a simple undirected graph, each pair of different vertices can have at most one edge, and there are n(n − 1)/2 such pairs.
 
@@ -6946,6 +7325,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Number of possible simple graphs on n labelled vertices = 2^(n(n − 1)/2).
 
+   </blockquote>
    </details>
 
 17. **The minimum number of edges in a connected cyclic graph on n vertices is** *[nipu bhai mcq 173]*  
@@ -6958,6 +7338,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) n.** A connected graph on n vertices needs at least n − 1 edges, and with exactly n − 1 it is a tree, which has no cycle. Adding one more edge always creates a cycle, so the minimum for a connected *cyclic* graph is n.
 
@@ -6980,6 +7361,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A connected graph with E edges and V vertices has E − V + 1 independent cycles (the *cyclomatic number*).
    - A forest with k trees on n vertices has n − k edges.
 
+   </blockquote>
    </details>
 
 18. **Graph edges (undirected): A-B, A-C, B-D, C-D, D-E. Neighbours are visited alphabetically. The BFS order from A is** *[nipu bhai mcq clouditorg exam]*  
@@ -6992,6 +7374,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A B C D E.** BFS visits vertices level by level: first A, then all neighbours of A (B, C), then their new neighbours (D), then E.
 
@@ -7021,6 +7404,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Both take O(V + E) time with an adjacency list, O(V²) with an adjacency matrix.
    - BFS on a tree gives the *level-order traversal*.
 
+   </blockquote>
    </details>
 
 19. **For the same graph (A-B, A-C, B-D, C-D, D-E, alphabetical neighbours), the DFS order from A is** *[nipu bhai mcq clouditorg exam]*  
@@ -7033,6 +7417,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A B D C E.** DFS goes as deep as it can first: A → B → D → C. C has no unvisited neighbour, so it backtracks to D and then visits E.
 
@@ -7063,6 +7448,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Uses | Shortest path, level order | Topological sort, cycle detection, SCC |
    | Time (adjacency list) | O(V + E) | O(V + E) |
 
+   </blockquote>
    </details>
 
 20. **A graph has 1000 vertices and 2000 edges. Which representation is more space efficient?** *[nipu bhai mcq clouditorg exam]*  
@@ -7075,6 +7461,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Adjacency list.** An adjacency list needs space for V + E entries, about 1,000 + 2 × 2,000 = 5,000. An adjacency matrix needs V² = 1,000,000 cells.
 
@@ -7104,6 +7491,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Find all neighbours of u | O(V) | O(degree of u) |
    | Best for | Dense graphs | Sparse graphs |
 
+   </blockquote>
    </details>
 
 21. **An undirected graph has degree sequence 3, 3, 2, 2, 2. How many edges does it have?** *[nipu bhai mcq clouditorg exam]*  
@@ -7116,6 +7504,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 6.** The degrees add up to 3 + 3 + 2 + 2 + 2 = 12. Each edge adds 2 to this sum, so the number of edges is 12 / 2 = 6.
 
@@ -7145,6 +7534,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - In a directed graph: sum of in-degrees = sum of out-degrees = E.
    - To check if a sequence can be a simple graph, use the *Havel–Hakimi* test.
 
+   </blockquote>
    </details>
 
 22. **The DAG has edges A→B, A→C, B→D, C→D. How many valid topological orders does it have?** *[nipu bhai mcq clouditorg exam]*  
@@ -7157,6 +7547,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2.** A must come first and D must come last. B and C have no edge between them, so they can appear in either order: **A B C D** and **A C B D**.
 
@@ -7178,6 +7569,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - If Kahn's algorithm cannot remove all vertices, the graph has a cycle.
    - Uses: task scheduling, course prerequisites, build order (make files), compilers.
 
+   </blockquote>
    </details>
 
 23. **A graph contains a cycle of length 5. Which statement is true?** *[nipu bhai mcq clouditorg exam]*  
@@ -7190,6 +7582,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) It is not bipartite.** A graph is bipartite if and only if it has no odd-length cycle. A cycle of length 5 is odd, so the graph cannot be bipartite.
 
@@ -7211,6 +7604,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Test it with BFS or DFS by colouring neighbours with the opposite colour, in O(V + E).
    - Complete bipartite graph K(m, n) has m × n edges. A bipartite graph on n vertices has at most n²/4 edges.
 
+   </blockquote>
    </details>
 
 24. **What is the maximum number of edges in a simple graph with 8 vertices?** *[nipu bhai mcq clouditorg exam]*  
@@ -7223,6 +7617,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 28.** A simple graph on n vertices can have at most n(n − 1)/2 edges. For n = 8: 8 × 7 / 2 = 28.
 
@@ -7250,6 +7645,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Directed simple graph: n(n − 1). Tree: n − 1. Planar simple graph: 3n − 6.
 
+   </blockquote>
    </details>
 
 25. **The number of spanning trees for a complete graph with six vertices is** *[nipu bhai mcq clouditorg exam]*  
@@ -7262,6 +7658,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1296.** By Cayley's formula, the complete graph Kₙ has n^(n − 2) spanning trees. For n = 6: 6⁴ = 1296.
 
@@ -7290,6 +7687,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For a general graph, use *Kirchhoff's matrix-tree theorem*.
    - Complete bipartite K(m, n) has m^(n − 1) × n^(m − 1) spanning trees.
 
+   </blockquote>
    </details>
 
 26. **Which data structure is used to traverse a graph by breadth-first search (BFS)?** *[nipu bhai mcq clouditorg exam]*  
@@ -7302,6 +7700,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Queue.** BFS visits vertices level by level, and a queue (first in, first out) makes sure the vertices found first are processed first.
 
@@ -7326,6 +7725,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Dijkstra's algorithm → priority queue (min-heap).
    - Time: O(V + E) with adjacency list, O(V²) with adjacency matrix.
 
+   </blockquote>
    </details>
 
 27. **What is the maximum number of edges in a spanning tree of a connected graph with 'V' vertices and 'E' edges?** *[nipu bhai mcq clouditorg exam]*  
@@ -7338,6 +7738,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) V − 1.** Every spanning tree of a connected graph with V vertices has exactly V − 1 edges, no matter how many edges E the original graph has. So V − 1 is both the maximum and the minimum.
 
@@ -7362,6 +7763,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - *Minimum spanning tree* (MST): the spanning tree with the least total edge weight; found by **Kruskal's** or **Prim's** algorithm.
    - Kₙ has n^(n − 2) spanning trees (Cayley's formula).
 
+   </blockquote>
    </details>
 
 28. **In a connected bipartite graph, what is the minimum length of an odd cycle?** *[nipu bhai mcq clouditorg exam]*  
@@ -7374,6 +7776,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Odd cycles do not exist.** A bipartite graph never contains a cycle of odd length, so there is no "minimum odd cycle" to measure.
 
@@ -7395,6 +7798,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - K(m, n) = complete bipartite graph, m × n edges. K(3, 3) is non-planar.
    - Check with BFS/DFS 2-colouring in O(V + E).
 
+   </blockquote>
    </details>
 
 29. **A complete graph with 4 vertices has how many distinct spanning trees?** *[nipu bhai mcq clouditorg exam]*  
@@ -7407,6 +7811,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16.** By Cayley's formula, the complete graph Kₙ has n^(n − 2) spanning trees. For n = 4: 4² = 16.
 
@@ -7432,6 +7837,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - For other graphs, use *Kirchhoff's matrix-tree theorem* (determinant of the Laplacian with one row and column removed).
    - A cycle Cₙ has n spanning trees (remove any one edge).
 
+   </blockquote>
    </details>
 
 30. **Which graph traversal can detect cycles in an undirected graph using parent tracking?** *[nipu bhai mcq clouditorg exam]*  
@@ -7444,6 +7850,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both BFS and DFS.** In an undirected graph, both traversals can find a cycle by remembering each vertex's *parent* (the vertex it was reached from).
 
@@ -7469,6 +7876,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Parent tracking does **not** work for directed graphs; there you need the recursion-stack (colour) method.
    - A connected undirected graph with E ≥ V has a cycle.
 
+   </blockquote>
    </details>
 
 31. **What is the maximum number of edges in a simple graph with 6 vertices?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -7481,6 +7889,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 15.** A simple graph on n vertices has at most n(n − 1)/2 edges. For n = 6: 6 × 5 / 2 = 15.
 
@@ -7500,6 +7909,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Tree: n − 1. Simple planar (n ≥ 3): at most 3n − 6 (12 for n = 6).
    - Complete graph Kₙ is (n − 1)-regular; K₆ has degree 5 at each vertex, and 6 × 5 / 2 = 15 by the handshaking lemma.
 
+   </blockquote>
    </details>
 
 32. **Which data structure is used for Breadth First Traversal of a graph?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -7512,6 +7922,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Queue.** Breadth-first traversal visits vertices level by level, and a queue (first in, first out) keeps them in that order.
 
@@ -7534,6 +7945,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Kruskal | Disjoint set (Union-Find) |
    | Topological sort (Kahn) | Queue |
 
+   </blockquote>
    </details>
 
 33. **A non-planar graph with minimum number of vertices has** *[nipu bhai mcq 658]*  
@@ -7546,6 +7958,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10 edges, 5 vertices.** The non-planar graph with the fewest vertices is K₅, the complete graph on 5 vertices, which has 5 × 4 / 2 = 10 edges.
 
@@ -7573,6 +7986,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Simple planar: E ≤ 3V − 6. Planar with no triangle: E ≤ 2V − 4 (this proves K₃,₃ is non-planar).
    - Every planar graph can be coloured with 4 colours.
 
+   </blockquote>
    </details>
 
 34. **The degree sequence of a simple graph is the sequence of the degrees of the nodes in the graph in decreasing order. Which of the following sequences can not be the degree sequence of any graph?** *[nipu bhai mcq 658]*  
@@ -7590,6 +8004,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) II and IV.** Sequence IV has a vertex of degree 8 in a graph of only 8 vertices, which is impossible. Sequence II fails the Havel–Hakimi test. Sequences I and III pass, so they are valid.
 
@@ -7627,6 +8042,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Number of odd-degree vertices is always even.
    - Havel–Hakimi and Erdős–Gallai are the two standard tests.
 
+   </blockquote>
    </details>
 
 35. **In the ....... traversal we process all of a vertex’s descendants before we move to an adjacent vertex.** *[nipu bhai mcq 732]*  
@@ -7639,6 +8055,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Depth First.** Depth-first traversal goes as deep as possible from a vertex, finishing all its descendants, before it moves to the next adjacent vertex.
 
@@ -7659,6 +8076,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Typical uses | Topological sort, cycle detection, SCC, maze solving | Shortest path in unweighted graph, nearest neighbours |
    | Time | O(V + E) | O(V + E) |
 
+   </blockquote>
    </details>
 
 36. **The data structure required for Breadth First Traversal on a graph is?** *[nipu bhai mcq 730]*  
@@ -7671,6 +8089,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Queue.** Breadth-first traversal must process vertices in the order they were discovered, which is the first-in, first-out (FIFO) rule of a queue.
 
@@ -7690,6 +8109,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A circular queue reuses empty slots at the front, so it wastes no space, unlike a simple linear array queue.
    - BFS time: O(V + E) with adjacency list; O(V²) with adjacency matrix.
 
+   </blockquote>
    </details>
 
 37. **Which one of the following is TRUE for any smole connected undirected graph with more mar 2 vertices** *[nipu bhai mcq 658]*  
@@ -7702,6 +8122,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) At least two vertices have the same degree.** In a connected simple graph with n > 2 vertices, every degree is between 1 and n − 1. That is only n − 1 possible values for n vertices, so by the pigeonhole principle two vertices must share a degree.
 
@@ -7724,6 +8145,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Handshaking lemma: Σ deg = 2E; the number of odd-degree vertices is even.
    - Connected graph minimum edges = n − 1; simple graph maximum edges = n(n − 1)/2.
 
+   </blockquote>
    </details>
 
 ## Data Structure Basics (33)
@@ -7738,6 +8160,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Array of Structure.** An array holds many items of the **same** type. If that type is a structure, and a structure holds members of **different** types, the result is an array of structures.
 
@@ -7772,6 +8195,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A structure can contain an array (`char name[20]`), and an array can contain structures.
    - Access a member with `.` for a variable and `->` for a pointer.
 
+   </blockquote>
    </details>
 
 2. **Which of the following expressions accesses the (i, j)$^{th}$ entry of a (m × n) matrix stored in column major form?** *[nipu bhai mcq 125]*  
@@ -7784,6 +8208,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) m × (j − 1) + i.** In column-major order the matrix is stored one column after another. Before column j there are j − 1 full columns of m elements each, and then element (i, j) is the i-th one in its own column.
 
@@ -7815,6 +8240,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - With 0-based indices: row-major = i × n + j, column-major = j × m + i.
 
+   </blockquote>
    </details>
 
 3. **The process of accessing data stored in tape is similar to manipulating data on a** *[nipu bhai mcq 125]*  
@@ -7827,6 +8253,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) List.** A tape is a *sequential-access* device: to reach a record you must pass over every record before it. A list (especially a linked list) is accessed the same way — you start at the head and walk node by node.
 
@@ -7852,6 +8279,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Sequential access = must go in order; random access = jump straight to any position by its address or index.
 
+   </blockquote>
    </details>
 
 4. **Sparse matrices have** *[nipu bhai mcq 132]*  
@@ -7864,6 +8292,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Many zero entries.** A *sparse matrix* is a matrix in which most of the elements are 0.
 
@@ -7884,6 +8313,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Triplet storage needs 3 × (number of non-zeros) values, so it only saves space when non-zeros are fewer than about one-third of all cells.
    - Special sparse matrices: **diagonal**, **tridiagonal**, **lower triangular**, **upper triangular**.
 
+   </blockquote>
    </details>
 
 5. **In which of the following cases, linked list implementations of sparse matrices consume the same memory space as the conventional way of storing the entire array? (Assume all data-types need the same amount of storage.)** *[nipu bhai mcq 168]*  
@@ -7896,6 +8326,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 6 x 5 matrix with 8 non-zero entries.** In the linked list model used by this question, a matrix needs one head pointer per row plus 3 fields for every non-zero entry, and only 6 + 3 × 8 = 30 equals the 6 × 5 = 30 cells of the full array.
 
@@ -7925,6 +8356,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Linked storage adds link fields, so it saves space only when the matrix is really sparse.
    - The answer depends on the node layout the book assumes; this question assumes row heads + (column, value, link) nodes.
 
+   </blockquote>
    </details>
 
 6. **How many real links are required to store a sparse matrix of 10 rows, 10 columns, and 15 non-zero entries, (Pick the closest answer)** *[nipu bhai mcq 168]*  
@@ -7937,6 +8369,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 15.** A *real link* is a link that actually points to a node (not a NULL link). With 15 non-zero entries there are 15 nodes, and each node is reached by exactly one real link, so about 15 real links are needed.
 
@@ -7957,6 +8390,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Orthogonal (cross) list: each node is in a row list and a column list, so about 2 links per entry (here it would be about 30).
    - NULL links (end of a list) are not counted as real links.
 
+   </blockquote>
    </details>
 
 7. **An Abstract Data Type (ADT) is** *[nipu bhai mcq 86]*  
@@ -7969,6 +8403,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A data type for which only the operations defined on it can be used, but none else.** An *Abstract Data Type (ADT)* is defined by what it does — its operations — and hides how it is built.
 
@@ -7993,6 +8428,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - ADT = **what** (operations); data structure = **how** (actual implementation).
 
+   </blockquote>
    </details>
 
 8. **What is a data structure?** *[nipu bhai mcq 98]*  
@@ -8005,6 +8441,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A way to store and organize data.** A *data structure* is a way of arranging data in memory so it can be used (searched, inserted, deleted, sorted) efficiently.
 
@@ -8031,6 +8468,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Program = Algorithm + Data Structure (Niklaus Wirth).
 
+   </blockquote>
    </details>
 
 9. **Abstract Data Type (ADT) specifies** *[nipu bhai mcq 99]*  
@@ -8043,6 +8481,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both (a) and (b).** An *Abstract Data Type (ADT)* specifies its components (the data) with their structural relationship, and the list of operations allowed on them.
 
@@ -8068,6 +8507,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - The same ADT can have many implementations: a Stack ADT can be built using an array or a linked list.
    - Hiding the implementation is called *abstraction* or *information hiding*.
 
+   </blockquote>
    </details>
 
 10. **Let A be a two-dimensional array declared as follows:** *[nipu bhai mcq 99]*  
@@ -8083,6 +8523,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 15i + j + 84.** In row-major order, A[i][j] comes after (i − 1) full rows of 15 elements and (j − 1) elements of its own row, so its address is 100 + 15(i − 1) + (j − 1) = 15i + j + 84.
 
@@ -8123,6 +8564,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - N = number of columns, M = number of rows.
    - 1-D array: Address of A[i] = B + W × (i − LB).
 
+   </blockquote>
    </details>
 
 11. **In a compact single dimensional array representation for lower triangular matrices (i.e all the elements above the diagonal are zero of size n x n, non-zero elements (i.e. elements o the lower triangle of each row) are stored one after another, starting from the first row, the index o the (i, j)th element of the lower triangular matrix in this new representation is:** *[nipu bhai mcq 100]*  
@@ -8135,6 +8577,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) (j − 1) + i(i − 1)/2.** Before row i begin the rows 1 to i − 1, which hold 1 + 2 + … + (i − 1) = i(i − 1)/2 elements; inside row i, element (i, j) has j − 1 elements before it.
 
@@ -8163,6 +8606,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Lower triangular, column-major: the count uses the columns before j instead.
    - Tridiagonal matrix: non-zeros = 3n − 2.
 
+   </blockquote>
    </details>
 
 12. **Suppose you are given an array s[1...n] and a procedure reverse (s, i. j) which reverses the order of elements in between positions i and j (both inclusive). What does the following sequence do, where 1 ≤ k ≤ n:** *[nipu bhai mcq 100]*  
@@ -8181,6 +8625,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Rotates s left by k positions.** Reverse the first k elements, reverse the rest, then reverse the whole array — this is the well-known *reversal algorithm* for left rotation.
 
@@ -8218,6 +8663,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Right rotation by k: reverse the whole array first, then reverse the first k and the last n − k.
    - Rotating by k is the same as rotating by k mod n.
 
+   </blockquote>
    </details>
 
 13. **A program P reads in 500 integers in the range (0, 100) representing the scores of 500 students. If prints the frequency of each score above 50, what would be the best way for P to store the frequencies?** *[nipu bhai mcq 100]*  
@@ -8230,6 +8676,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) An array of 50 numbers.** Only the scores above 50 — that is 51 to 100 — need a counter, and there are exactly 50 such scores.
 
@@ -8260,6 +8707,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Index = value − smallest value (here score − 51).
    - This is the idea behind *counting sort*: O(n + k) time, where k is the range of values.
 
+   </blockquote>
    </details>
 
 14. **Let A be a square matrix of size n x n. Consider the following pseudo code. What is the expected output?** *[nipu bhai mcq 101]*  
@@ -8286,6 +8734,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) The matrix A itself.** The code swaps A[i][j] with A[j][i], but because both loops run over all of 1..n, every pair is swapped twice — once at (i, j) and again at (j, i) — so everything returns to its first place.
 
@@ -8321,6 +8770,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Swapping a pair twice returns the original values.
    - This question is GATE CS 2014 (Set 3).
 
+   </blockquote>
    </details>
 
 15. **If an array is declared as int A[-3..5], then total number of elements in the array is:** *[nipu bhai mcq 102]*  
@@ -8333,6 +8783,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 9.** The number of elements in an array with lower bound LB and upper bound UB is UB − LB + 1, so here it is 5 − (−3) + 1 = 9.
 
@@ -8355,6 +8806,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - In C, the lower bound is always 0, so `int a[n]` has indexes 0 to n − 1.
    - 2-D array A[LR..UR][LC..UC] has (UR − LR + 1) × (UC − LC + 1) elements.
 
+   </blockquote>
    </details>
 
 16. **Record in C is called—** *[nipu bhai mcq 102]*  
@@ -8367,6 +8819,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) structure.** A *record* is a group of related fields of possibly different types, and in C it is made with the `struct` keyword.
 
@@ -8400,6 +8853,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Member access: `.` for a variable, `->` for a pointer.
 
+   </blockquote>
    </details>
 
 17. **The array is a ___ data structure and a linked list is a ___ data structure?** *[nipu bhai mcq 102]*  
@@ -8412,6 +8866,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) static, dynamic.** An array's size is fixed when it is created (static), while a linked list can grow or shrink while the program runs (dynamic).
 
@@ -8437,6 +8892,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Insert/delete in middle | O(n) shifting | O(1) once the position is found |
    | Extra memory | none | a pointer per node |
 
+   </blockquote>
    </details>
 
 18. **An integer array a[10] (0-indexed) starts at address 2000 and each int takes 4 bytes. What is the address of a[7]?** *[nipu bhai mcq clouditorg exam]*  
@@ -8449,6 +8905,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2028.** For a 0-indexed 1-D array, Address of a[i] = Base + i × size, so a[7] is at 2000 + 7 × 4 = 2028.
 
@@ -8475,6 +8932,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Total memory of `int a[10]` with 4-byte int = 10 × 4 = 40 bytes, from 2000 to 2039.
    - Because the address is computed with one formula, array access is O(1).
 
+   </blockquote>
    </details>
 
 19. **int m[5][6] is stored in row-major order starting at address 1000, and each element takes 2 bytes (0-indexed). The address of m[3][4] is** *[nipu bhai mcq clouditorg exam]*  
@@ -8487,6 +8945,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1044.** In row-major order, m[3][4] comes after 3 full rows of 6 elements plus 4 elements, so its address is 1000 + (3 × 6 + 4) × 2 = 1044.
 
@@ -8517,6 +8976,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Size of `int m[5][6]` with 2-byte int = 30 × 2 = 60 bytes.
    - C stores 2-D arrays in row-major order.
 
+   </blockquote>
    </details>
 
 20. **A 100 x 100 sparse matrix has 50 non-zero entries stored in triplet form (row, column, value). How many values are stored (ignoring any header)?** *[nipu bhai mcq clouditorg exam]*  
@@ -8529,6 +8989,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 150.** In triplet form every non-zero entry is stored as three values — row, column and value — so 50 entries need 50 × 3 = 150 values.
 
@@ -8555,6 +9016,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - It saves space only when 3k < m × n, i.e., when fewer than one-third of the cells are non-zero.
    - Linked list representation: each node has row, column, value and next → 4 fields per non-zero.
 
+   </blockquote>
    </details>
 
 21. **char a[50][80]; Assuming byte addressing and that the array starts at address 0, the address of a[20][30] is** *[nipu bhai mcq clouditorg exam]*  
@@ -8567,6 +9029,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1630.** C stores 2-D arrays in row-major order, so a[20][30] comes after 20 full rows of 80 chars plus 30 chars: (20 × 80 + 30) × 1 = 1630.
 
@@ -8592,6 +9055,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Column-major (Fortran): B + (j × M + i) × W; here it would be 30 × 50 + 20 = 1520.
    - Total size of `char a[50][80]` = 4000 bytes (addresses 0 to 3999).
 
+   </blockquote>
    </details>
 
 22. **Let A be a two-dimensional array declared as A: array [1..8][1..12] of integer. Each integer takes one memory location, the array is stored in row-major order and the first element is at location 200. The address of A[i][j] is** *[nipu bhai mcq clouditorg exam]*  
@@ -8604,6 +9068,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 12i + j + 187.** In row-major order with 12 columns and both bounds starting at 1, Address = 200 + (i − 1) × 12 + (j − 1) = 12i + j + 187.
 
@@ -8631,6 +9096,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Column-major → multiply the column offset by the number of **rows** (M).
    - Always check your formula with the first element: it must give the base address.
 
+   </blockquote>
    </details>
 
 23. **If an array is declared as int A[-5..4], then the total number of elements in the array is** *[nipu bhai mcq clouditorg exam]*  
@@ -8643,6 +9109,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 10.** Number of elements = UB − LB + 1 = 4 − (−5) + 1 = 10.
 
@@ -8666,6 +9133,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Address of A[i] = B + W × (i − LB).
    - For A[−5..4] with base 1000 and 2-byte elements, A[0] is at 1000 + 2 × (0 − (−5)) = 1010.
 
+   </blockquote>
    </details>
 
 24. **Given an array S[1..8] = [1,2,3,4,5,6,7,8] and the sequence reverse(S,1,3); reverse(S,4,8); reverse(S,1,8); what does S contain afterwards?** *[nipu bhai mcq clouditorg exam]*  
@@ -8678,6 +9146,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) [4,5,6,7,8,1,2,3].** The three reversals (first 3, then the rest, then everything) rotate the array left by 3 positions.
 
@@ -8706,6 +9175,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - reverse(1, n); reverse(1, k); reverse(k+1, n) → right rotate by k.
    - Time O(n), extra space O(1).
 
+   </blockquote>
    </details>
 
 25. **What is the amortized complexity of push_back in dynamic array/vector?** *[nipu bhai mcq clouditorg exam]*  
@@ -8718,6 +9188,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) O(1).** A single `push_back` is usually O(1); only when the array is full does it copy everything (O(n)). Because the capacity doubles each time, those costly copies are rare, so the average (amortized) cost per push is O(1).
 
@@ -8749,6 +9220,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Growing by a fixed amount (e.g., +10) instead of doubling makes push_back O(n) amortized.
 
+   </blockquote>
    </details>
 
 26. **Which of the following highly uses the concept of an array?** *[nipu bhai mcq clouditorg exam]*  
@@ -8761,6 +9233,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Spatial locality.** Array elements are stored in neighbouring memory locations, so reading one element and then the next is the textbook example of *spatial locality*.
 
@@ -8786,6 +9259,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Arrays are cache-friendly; linked lists are less cache-friendly because nodes are scattered.
    - In C, traversing a 2-D array row by row (row-major) gives better spatial locality than column by column.
 
+   </blockquote>
    </details>
 
 27. **What is an array?** *[nipu bhai mcq 720]*  
@@ -8798,6 +9272,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) An array is a collection of variables that are of the same data type.** All elements of an array share one type and one name, and each is reached by its index.
 
@@ -8819,6 +9294,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Structure = heterogeneous (different types), accessed by field name.
    - Access time O(1); insertion or deletion in the middle O(n).
 
+   </blockquote>
    </details>
 
 28. **An array elements are always stored in ________ memory locations.** *[nipu bhai mcq 720]*  
@@ -8831,6 +9307,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Sequential.** Array elements are always stored in consecutive (contiguous) memory locations, one right after another.
 
@@ -8856,6 +9333,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Linked list: nodes scattered in memory, access is sequential.
    - Contiguous storage gives good spatial locality, so arrays are cache-friendly.
 
+   </blockquote>
    </details>
 
 29. **Which of the following best distinguishes a subarray from a subsequence of a 1-D array?** *[nipu bhai mcq 722]*  
@@ -8868,6 +9346,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both b and c.** A subarray is a contiguous block of the array, while a subsequence may skip elements; therefore every subarray is a subsequence, but not every subsequence is a subarray.
 
@@ -8895,6 +9374,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Classic problems: maximum subarray sum (Kadane's algorithm), longest common subsequence (LCS).
 
+   </blockquote>
    </details>
 
 30. **Which of the following data structure can’t store the nonhomogeneous data elements?** *[nipu bhai mcq 728]*  
@@ -8907,6 +9387,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Arrays.** An array can hold elements of only one data type, so it cannot store non-homogeneous (mixed-type) data.
 
@@ -8932,6 +9413,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - An *array of structures* is the usual way to store many mixed-type records, e.g. `struct Student s[100];`.
 
+   </blockquote>
    </details>
 
 31. **Elements in an array are accessed ______** *[nipu bhai mcq 728]*  
@@ -8944,6 +9426,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) randomly.** Any array element can be reached directly by its index in O(1) time, without passing through the others — this is called *random access*.
 
@@ -8970,6 +9453,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Do not confuse *accessing by index* (O(1)) with *searching for a value* (O(n) linear, O(log n) binary on a sorted array).
 
+   </blockquote>
    </details>
 
 32. **Which in-place procedure deletes the element at index k from a 1D array of length n (shifting remaining)?** *[nipu bhai mcq 722]*  
@@ -8982,6 +9466,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) For i from k to n−2, set A[i] = A[i+1].** This shifts every element after index k one step left, which removes A[k] while keeping the order of the rest; then the length is reduced by 1.
 
@@ -9021,6 +9506,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Insertion shifts **right** starting from the end; deletion shifts **left** starting from k.
 
+   </blockquote>
    </details>
 
 33. **What are the advantages of arrays?** *[nipu bhai mcq 728]*  
@@ -9033,6 +9519,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Easier to store elements of same data type.** An array is built to hold many values of one data type, one after another in memory.
 
@@ -9054,6 +9541,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Address of `A[i]` = Base + i × (size of one element), for 0-based indexing.
    - Arrays give good cache performance because elements are next to each other.
 
+   </blockquote>
    </details>
 
 ## Hashing & Hash Tables (29)
@@ -9074,6 +9562,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) I and III only.** A hash function turns input of any length into a fixed-length output, and two different inputs can sometimes give the same output.
 
@@ -9092,6 +9581,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Small change in input gives a very different hash (*avalanche effect*).
    - In a hash table, collisions are handled by **chaining** or **open addressing**.
 
+   </blockquote>
    </details>
 
 2. **An advantage of chained hash table (external hashing) over the open addressing scheme is** *[nipu bhai mcq 130]*  
@@ -9104,6 +9594,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Deletion is easier.** In chaining you just remove the node from a linked list; in open addressing a deleted slot must be specially marked.
 
@@ -9126,6 +9617,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Cache performance | Poor | Better |
    | Extra space | Pointers | None |
 
+   </blockquote>
    </details>
 
 3. **Given the following input (4322, 1334, 1471, 9679, 1989, 6171, 6173, 4199) and the hash function x mod 10, which of the following statements are true?** *[nipu bhai mcq 130]*  
@@ -9146,6 +9638,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 and 2 only.** The function `x mod 10` keeps only the last digit of each number, so we just look at last digits.
 
@@ -9177,6 +9670,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Two different keys with the same hash value is called a *collision*.
    - Keys that hash to the same slot are called *synonyms*.
 
+   </blockquote>
    </details>
 
 4. **A hash table contains 10 buckets and uses linear probing to resolve collisions. The key values are integers and the hash function used is key % 10. If the values 43, 165, 62, 123, 142 are inserted in the table, in what location would the key value 142 be inserted?** *[nipu bhai mcq 130]*  
@@ -9189,6 +9683,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 6.** Key 142 hashes to slot 2, and slots 2, 3, 4 and 5 are already full, so linear probing places it in slot 6.
 
@@ -9215,6 +9710,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Double hashing: $(h_1(k) + i \cdot h_2(k)) \bmod m$.
    - Linear probing suffers from *primary clustering* (long runs of filled slots), but has the best cache performance.
 
+   </blockquote>
    </details>
 
 5. **What is the main advantage of using a hash table?** *[nipu bhai mcq 130]*  
@@ -9227,6 +9723,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Constant time search on average.** A hash table computes where a key lives, so it can find it in O(1) time on average.
 
@@ -9252,6 +9749,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - *Load factor* α = n / m (keys / slots). Smaller α means fewer collisions.
    - Used in dictionaries, symbol tables of compilers, caches and database indexing.
 
+   </blockquote>
    </details>
 
 6. **Consider the hash table of size seven, with starting index zero, and a hash function (3r + 4) mod 7. Assuming the has table is initially empty, which of the following is the contents of the table when the sequence 1, 3, 8, 10 is inserted into the table using closed hashing? Note that- denotes an empty location in the table (b) 1, 8, 10, –, –, –, 3** *[nipu bhai mcq 130]*  
@@ -9264,6 +9762,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1, 8, 10, –, –, –, 3.** With h(r) = (3r + 4) mod 7 and linear probing, the keys end up in slots 0, 1, 2 and 6.
 
@@ -9288,6 +9787,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Always wrap around with mod m when probing past the last index.
    - Insertion order matters: an earlier key takes the free slot first.
 
+   </blockquote>
    </details>
 
 7. **Consider a hash table of size 11 that uses open addressing with linear probing. Let /(k) k mod 11 be the hash function used. A sequence of records with keys 43 36 92 87 11 4 71 13 14 is inserted into an initially empty hash table, the bins of which are indexed from zero to ten. What is the index of the bin into which the last record is inserted?** *[nipu bhai mcq 130]*  
@@ -9300,6 +9800,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 7.** The last key, 14, hashes to slot 3, and slots 3, 4, 5 and 6 are already full, so it goes to slot 7.
 
@@ -9327,6 +9828,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A run of filled slots grows and grows: this is *primary clustering*, the main weakness of linear probing.
    - Number of probes for 14 here = 5 (slots 3, 4, 5, 6, 7).
 
+   </blockquote>
    </details>
 
 8. **Consider a hash table with 9 slots. The hash function is h(k) = k mod 9. The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17, 10 The maximum, minimum, and average chain lengths in the hash table, respectively, are** *[nipu bhai mcq 130]*  
@@ -9339,6 +9841,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 3, 0 and 1.** The longest chain has 3 keys, some slots are empty (length 0), and the average is 9 keys / 9 slots = 1.
 
@@ -9371,6 +9874,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Expected search time in chaining = O(1 + α).
    - Worst case = all keys in one chain = O(n).
 
+   </blockquote>
    </details>
 
 9. **Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple uniform hashing, what is the probability that the first 3 slots are unfilled after the first 3 insertions?** *[nipu bhai mcq 131]*  
@@ -9383,6 +9887,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) $(97 \times 97 \times 97)/100^3$.** Each of the 3 keys must avoid the first 3 slots, and each has 97 safe slots out of 100.
 
@@ -9403,6 +9908,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Probability that n keys all avoid k given slots = $((m-k)/m)^n$.
    - Probability of no collision among n keys = $\frac{m(m-1)\cdots(m-n+1)}{m^n}$ (birthday-problem style).
 
+   </blockquote>
    </details>
 
 10. **A hash function f defined as f(key) key mod 7, with linear probing, is used to insert the keys 37, 38, 72, 48, 98, 11, 56, into a table indexed from 0 to 6. What will be the location of key 11?** *[nipu bhai mcq 131]*  
@@ -9415,6 +9921,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5.** Key 11 hashes to slot 4, which is already taken by 72, so linear probing moves it to slot 5.
 
@@ -9439,6 +9946,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - In linear probing, a key that collided (like 72) occupies another key's home slot; this causes more collisions later. This growth of filled runs is *primary clustering*.
    - After all 7 keys, the table is full (load factor α = 7/7 = 1). An open addressing table cannot take any more keys.
 
+   </blockquote>
    </details>
 
 11. **Which among the following is the best technique to handle collision?** *[nipu bhai mcq 131]*  
@@ -9451,6 +9959,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as keyed by the source MCQ bank): (a) Quadratic probing.** It removes the *primary clustering* problem of linear probing. The question is loosely worded, because no collision method is best in every case.
 
@@ -9474,6 +9983,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Double hashing | h₁ + i·h₂ | Almost none | Poor |
    | Separate chaining | linked list per slot | None | Poor |
 
+   </blockquote>
    </details>
 
 12. **An advantage of chained hash table over the open addressing scheme is** *[nipu bhai mcq 131]*  
@@ -9486,6 +9996,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Deletion easier.** In a chained hash table you just unlink the key from its list; open addressing needs special "deleted" markers.
 
@@ -9504,6 +10015,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Chaining = *open hashing*; open addressing = *closed hashing*.
    - Open addressing has better cache performance; chaining has easier deletion.
 
+   </blockquote>
    </details>
 
 13. **The goal of hashing is to produce a search that takes** *[nipu bhai mcq 131]*  
@@ -9516,6 +10028,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) O(1) time.** Hashing computes the position of a key directly, so the goal is to find it in constant time.
 
@@ -9538,6 +10051,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Load factor α = n/m; keeping α small keeps hashing close to O(1).
 
+   </blockquote>
    </details>
 
 14. **What is the hash function used in Double Hashing?** *[nipu bhai mcq 131]*  
@@ -9550,6 +10064,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) $(h_1(k) + i \cdot h_2(k)) \bmod m$.** Double hashing starts at $h_1(k)$ and jumps by a step of $h_2(k)$ on each collision.
 
@@ -9573,6 +10088,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Table size m should be prime so every slot can be reached.
    - Double hashing: least clustering, but poor cache performance and extra computation.
 
+   </blockquote>
    </details>
 
 15. **Which of the following techniques offer better cache performance?** *[nipu bhai mcq 131]*  
@@ -9585,6 +10101,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Linear probing.** Linear probing checks slots that sit next to each other in memory, so they are usually already in the CPU cache.
 
@@ -9606,6 +10123,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Double hashing | Poor | Almost none |
    | Separate chaining | Poor (linked nodes) | None |
 
+   </blockquote>
    </details>
 
 16. **The average search time of hashing with linear probing will be less if the load factor** *[nipu bhai mcq 166]*  
@@ -9618,6 +10136,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Is far less than one.** A small load factor means the table is mostly empty, so collisions are rare and probe sequences are short.
 
@@ -9636,6 +10155,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Separate chaining: α can be more than 1; expected search time is O(1 + α).
    - When α crosses a limit, the table is *rehashed* into a bigger table (usually about double the size).
 
+   </blockquote>
    </details>
 
 17. **A hash table can store a maximum of 10 records. Currently there are records in locations 1, 3, 4, 7,8,9,10. The probability of a new record going into location 2, with a hash function resolving collisions by linear probing is** *[nipu bhai mcq 166]*  
@@ -9648,6 +10168,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0.6.** A new record reaches location 2 if it hashes to 2 itself, or to any full location in the run just before 2 (7, 8, 9, 10 and 1, wrapping around).
 
@@ -9674,6 +10195,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Probability an empty slot gets the next key = (1 + length of the full run just before it) / m.
    - This is why big clusters grow even bigger: *primary clustering*.
 
+   </blockquote>
    </details>
 
 18. **Consider a hashing function that resolves collision by quadratic probing. Assume the address space is indexed from 1 to 8. Which of the following locations will never be probed if a collision occurs at position 4?** *[nipu bhai mcq 166]*  
@@ -9686,6 +10208,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2.** Quadratic probing from position 4 only ever reaches positions 4, 5 and 8, so location 2 is never probed.
 
@@ -9714,6 +10237,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - If m is prime and the table is at most half full (α ≤ 0.5), quadratic probing is guaranteed to find an empty slot.
    - Quadratic probing removes primary clustering but still has *secondary clustering*.
 
+   </blockquote>
    </details>
 
 19. **A hash table has space for 100 records. What is the probability of collision before the table is 10% full?** *[nipu bhai mcq 166]*  
@@ -9726,6 +10250,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (standard key): (a) 0.45.** Ten records fill 10% of the table. Record k collides with chance (k − 1)/100, and the key adds these chances: (0 + 1 + 2 + … + 9)/100 = 45/100 = 0.45.
 
@@ -9753,6 +10278,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Exact chance of **no** collision: $\frac{m(m-1)\cdots(m-n+1)}{m^n}$.
    - Same idea as the *birthday paradox*: collisions appear much earlier than people expect.
 
+   </blockquote>
    </details>
 
 20. **A hash function randomly distributes records one by one in a space that can hold x number of records. The probability that the m$^{th}$ record is the first record to result in collision is** *[nipu bhai mcq 166]*  
@@ -9765,6 +10291,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) $(x-1)(x-2)\cdots(x-(m-2))(m-1)/x^{m-1}$.** The first m − 1 records must all land in different places, and the m-th record must land in one of those m − 1 used places.
 
@@ -9792,6 +10319,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - "First collision at record m" = (no collision in first m − 1) × ((m − 1)/x).
    - Same reasoning as the *birthday problem*.
 
+   </blockquote>
    </details>
 
 21. **Keys 10, 17, 24, 5, 12 are inserted into a hash table of size 7 using h(k) = k mod 7 with chaining. The length of the longest chain is** *[nipu bhai mcq clouditorg exam]*  
@@ -9804,6 +10332,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3.** Keys 10, 17 and 24 all give 3 when divided by 7, so slot 3 has a chain of 3 keys.
 
@@ -9832,6 +10361,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Average chain length = load factor α = n/m = 5/7 here.
    - Searching a chain of length L takes O(L) time.
 
+   </blockquote>
    </details>
 
 22. **A table of size 10 uses h(k) = k mod 10 with linear probing. After inserting 27, 18, 29, 28, 39 in order, key 39 is stored at index** *[nipu bhai mcq clouditorg exam]*  
@@ -9844,6 +10374,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1.** Key 39 hashes to 9; slots 9 and 0 are already full, so linear probing wraps around and places it at index 1.
 
@@ -9866,6 +10397,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Linear probing formula: $(h(k) + i) \bmod m$. The mod makes the search wrap from the last index back to 0.
    - Keys from different home slots (28 from 8, 39 from 9) join the same run — this is *primary clustering*.
 
+   </blockquote>
    </details>
 
 23. **A hash table can store a maximum of 10 records (locations 1 to 10). Currently there are records in locations 2, 3, 5, 6, 7, 8 and 9. The probability of a new record going into location 4, with collisions resolved by linear probing, is** *[nipu bhai mcq clouditorg exam]*  
@@ -9878,6 +10410,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 0.3.** A new record ends at location 4 only if it hashes to 2, 3 or 4, which is 3 out of 10 locations.
 
@@ -9903,6 +10436,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Here: run before 4 is {2, 3} → (1 + 2)/10 = 0.3; run before 10 is {5,…,9} → (1 + 5)/10 = 0.6.
    - Big runs attract more keys and grow bigger: *primary clustering*.
 
+   </blockquote>
    </details>
 
 24. **A hash table has space for 80 records. What is the probability of collision before the table is 10% full?** *[nipu bhai mcq clouditorg exam]*  
@@ -9915,6 +10449,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0.35.** 10% of 80 is 8 records. Record k collides with chance (k − 1)/80, and the standard method adds these: (1 + 2 + … + 7)/80 = 28/80 = 0.35.
 
@@ -9941,6 +10476,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Quick formula: $\frac{n(n-1)}{2m}$ for n records in m slots. Here $\frac{8 \times 7}{2 \times 80} = 0.35$.
    - For 100 slots and 10 records: $\frac{10 \times 9}{200} = 0.45$.
 
+   </blockquote>
    </details>
 
 25. **Which collision resolution method uses linked lists?** *[nipu bhai mcq clouditorg exam]*  
@@ -9953,6 +10489,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Chaining.** In chaining, every slot of the hash table points to a linked list that holds all keys hashed to that slot.
 
@@ -9973,6 +10510,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Expected search time with chaining = O(1 + α); worst case O(n).
    - Java 8+ `HashMap` turns a long chain into a balanced tree (Red-Black tree).
 
+   </blockquote>
    </details>
 
 26. **What is the worst-case time complexity of searching for an element in a Hash Table that uses chaining for collision resolution?** *[nipu bhai mcq clouditorg exam]*  
@@ -9985,6 +10523,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) O(n).** In the worst case every key hashes to the same slot, so the table becomes one long linked list that must be searched one by one.
 
@@ -10007,6 +10546,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Java 8+ `HashMap` converts a long chain into a Red-Black tree to keep the worst case O(log n).
    - Open addressing also has O(n) worst-case search.
 
+   </blockquote>
    </details>
 
 27. **Which data structure gives O(1) average search time?** *[nipu bhai mcq clouditorg exam]*  
@@ -10019,6 +10559,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Hash Table.** A hash table computes the slot of a key directly, so it finds the key in O(1) time on average.
 
@@ -10039,6 +10580,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Unbalanced BST | O(log n) average, O(n) worst |
    | Hash table | O(1) average, O(n) worst |
 
+   </blockquote>
    </details>
 
 28. **A hash table of size 7 uses h(k) = k mod 7 with linear probing. After inserting 15, 22, 8, 29, 1 in this order, at which index is key 1 stored?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -10051,6 +10593,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5.** All five keys hash to slot 1, so linear probing pushes each new key one place further; key 1 ends at index 5.
 
@@ -10074,6 +10617,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - The i-th key with the same home slot needs i probes in linear probing; total probes grow like 1 + 2 + … + n.
    - This long run of filled slots is *primary clustering*.
 
+   </blockquote>
    </details>
 
 29. **A hash table of length 10 uses open addressing with hash function h(k)=k mod 10, and linear probing. After inserting 6 values into an empty hash table, the table is as shown below.** *[nipu bhai mcq 733]*  
@@ -10099,6 +10643,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 46, 34, 42, 23, 52, 33.** Inserting this order with h(k) = k mod 10 and linear probing builds exactly the given table.
 
@@ -10123,6 +10668,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A key that probed must come **after** every key sitting in the slots it skipped.
    - Quick check trick: for each displaced key, list the slots it jumped over; those keys must appear earlier in the order.
 
+   </blockquote>
    </details>
 
 ## Linked List (24)
@@ -10137,6 +10683,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) n.** In the worst case, the item is at the last node or is not in the list at all, so you must compare it with every one of the n nodes.
 
@@ -10160,6 +10707,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Best case of search: 1 comparison (key is at the head).
    - Average case of a successful search: about (n + 1)/2 comparisons.
 
+   </blockquote>
    </details>
 
 2. **Consider the function defined below:** *[nipu bhai mcq 104]*  
@@ -10187,6 +10735,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The elements in the list are sorted in non-decreasing order of data value.** This is GATE CS 2003. In the original question the last part is `f(p->next)`, a recursive call, so the function checks every pair of neighbouring nodes.
 
@@ -10221,6 +10770,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - `>=` → non-increasing; `>` → strictly decreasing.
    - This check runs in O(n) time; the recursive version also uses O(n) stack space.
 
+   </blockquote>
    </details>
 
 3. **In a circularly linked list organization, insertion of a record involves the modification of** *[nipu bhai mcq 125]*  
@@ -10233,6 +10783,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2 pointers.** To insert a new node into a circular linked list, you set the new node's `next` to its successor and change the predecessor's `next` to point to the new node. That is two pointer changes.
 
@@ -10261,6 +10812,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - In a circular list, insert at the front is O(1) if you keep a pointer to the **last** node, because `last->next` is the first node.
 
+   </blockquote>
    </details>
 
 4. **Linked lists is not suitable for implementing** *[nipu bhai mcq 125]*  
@@ -10273,6 +10825,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Binary search.** Binary search must jump straight to the middle element again and again. A linked list cannot jump; it has to walk from the head, so binary search loses its speed.
 
@@ -10294,6 +10847,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - A *skip list* (a linked list with extra express links) allows O(log n) search.
 
+   </blockquote>
    </details>
 
 5. **Which of the following operations is performed more efficiently by double linked list than by linear linked list?** *[nipu bhai mcq 126]*  
@@ -10306,6 +10860,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Deleting nodes whose location is given.** In a doubly linked list, each node knows its previous node, so a node can be removed in O(1) time once you have a pointer to it. A singly linked list must first walk from the head to find the previous node.
 
@@ -10332,6 +10887,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - DLL costs: one extra pointer per node (more memory) and more links to update.
    - Deleting a node in a DLL changes 2 pointers; inserting changes 4.
 
+   </blockquote>
    </details>
 
 6. **If we want to find last node of a linked list then the correct coding is** *[nipu bhai mcq 126]*  
@@ -10344,6 +10900,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) `while (temp → link != NULL) temp = temp → link`.** This loop keeps moving forward as long as the current node has a next node, so it stops exactly on the last node.
 
@@ -10368,6 +10925,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - `while (temp->link != NULL)` → ends **on** the last node (used for insert at end).
    - Finding the last node takes O(n) time unless you store a separate tail pointer.
 
+   </blockquote>
    </details>
 
 7. **In linked list data is stored in** *[nipu bhai mcq 126]*  
@@ -10380,6 +10938,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Different location in memory.** The nodes of a linked list can be placed anywhere in memory. Each node stores the address of the next node, and those links join them in order.
 
@@ -10402,6 +10961,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Extra memory | None | One pointer per node |
    | Memory area (in C) | Stack or static | Heap (via `malloc`) |
 
+   </blockquote>
    </details>
 
 8. **---- is called self referential structure** *[nipu bhai mcq 126]*  
@@ -10414,6 +10974,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Linked list.** A linked list node contains a pointer to another node of the same structure type. A structure that points to its own type is called a *self-referential structure*.
 
@@ -10438,6 +10999,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Singly linked node: 1 self-pointer; doubly linked node: 2 (`prev`, `next`); binary tree node: 2 (`left`, `right`).
    - The struct tag (`node`) is needed so the pointer can name its own type.
 
+   </blockquote>
    </details>
 
 9. **Correct declaration of linked list is** *[nipu bhai mcq 127]*  
@@ -10478,6 +11040,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a).** It is the only option that uses `struct node` correctly, both as the structure name and as the type of the link pointer: `struct node * link`.
 
@@ -10512,6 +11075,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - In C++, `node *link;` is allowed, because a struct name is already a type name there.
    - Every structure definition ends with `};`.
 
+   </blockquote>
    </details>
 
 10. **Which of the following is not good for linked list?** *[nipu bhai mcq 127]*  
@@ -10524,6 +11088,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Binary reach** (a misprint of *binary search*). Binary search needs fast access to the middle element, and a linked list can reach the middle only by walking node by node.
 
@@ -10539,6 +11104,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Poor uses: binary search, anything needing random access by index (like `a[i]`).
    - Best sort for a linked list: merge sort, O(n log n).
 
+   </blockquote>
    </details>
 
 11. **If we want to make the above function a last node then we want to have** *[nipu bhai mcq 127]*  
@@ -10551,6 +11117,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) `temp → link = NULL`.** A node becomes the last node of a singly linked list when its link (next pointer) is set to NULL.
 
@@ -10576,6 +11143,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Empty list: `head == NULL`.
    - Doubly linked list: first node's `prev == NULL`, last node's `next == NULL`.
 
+   </blockquote>
    </details>
 
 12. **void function (struct node \*\*q, int num)** *[nipu bhai mcq 131]*  
@@ -10600,6 +11168,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Beginning.** The new node is linked to the current first node (`temp → link = *q`), and then the head pointer is moved to the new node (`*q = temp`). So the new node becomes the first node.
 
@@ -10630,6 +11199,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - `struct node **q` (double pointer) is used because the head pointer itself must change.
 
+   </blockquote>
    </details>
 
 13. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101], [nipu bhai mcq 731]*  
@@ -10642,6 +11212,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Circular doubly linked list.** From its head, a circular doubly linked list reaches its last node in one step (`head->prev`). So two lists can be joined by changing a fixed number of pointers, which is O(1) time.
 
@@ -10666,6 +11237,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Concatenation, insert at end and delete at end are all O(1) in a circular doubly linked list.
    - No node in a circular list holds NULL.
 
+   </blockquote>
    </details>
 
 14. **The address field of linked list** *[nipu bhai mcq 103]*  
@@ -10678,6 +11250,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (a) and (c).** The address (link) field of a node stores the address of the next node, and in the last node it holds NULL.
 
@@ -10698,6 +11271,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Doubly linked node: `prev` + data + `next`; the first node's `prev` and the last node's `next` are NULL.
    - Following a NULL link (dereferencing NULL) crashes the program.
 
+   </blockquote>
    </details>
 
 15. **A list can be initialized to the empty list by which operation?** *[nipu bhai mcq 103]*  
@@ -10710,6 +11284,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) List = Null.** An empty list has no nodes, so its head pointer is set to NULL.
 
@@ -10733,6 +11308,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Empty queue (linked): `front == NULL` (and `rear == NULL`).
    - Empty stack (linked): `top == NULL`.
 
+   </blockquote>
    </details>
 
 16. **In a circular linked list organization, insertion of a record involves modification of** *[nipu bhai mcq 103]*  
@@ -10745,6 +11321,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Two pointers.** To add a node to a circular linked list, the new node's `next` must point to its successor, and the predecessor's `next` must point to the new node: two changes.
 
@@ -10769,6 +11346,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Delete in a doubly linked list: 2 pointer changes.
    - In a circular list you can start traversal from any node; stop when you come back to the start.
 
+   </blockquote>
    </details>
 
 17. **Linked lists are not suitable data structures of which one of the following problems?** *[nipu bhai mcq 103]*  
@@ -10781,6 +11359,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Binary search.** Binary search keeps jumping to the middle of the data. A linked list can only be walked from the head, so finding the middle costs O(n) every time and the method loses its O(log n) speed.
 
@@ -10797,6 +11376,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Linked list applications: polynomials, sparse matrices, stacks, queues, hash chaining, graph adjacency lists.
    - Merge sort is the best sort for a linked list.
 
+   </blockquote>
    </details>
 
 18. **What are the time and extra space needed to reverse a singly linked list of n nodes iteratively?** *[nipu bhai mcq clouditorg exam]*  
@@ -10809,6 +11389,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) O(n) time, O(1) space.** The iterative method walks the list once and reverses each link in place using only three pointers.
 
@@ -10842,6 +11423,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - After the loop, `prev` points to the new head.
 
+   </blockquote>
    </details>
 
 19. **Which technique detects a cycle in a linked list using O(1) extra space?** *[nipu bhai mcq clouditorg exam]*  
@@ -10854,6 +11436,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Floyd's tortoise and hare.** It moves one pointer by one step and another by two steps. If the list has a cycle, the fast pointer catches up with the slow pointer inside the loop. It needs only two pointers, so the extra space is O(1).
 
@@ -10884,6 +11467,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - To find the loop's start: after they meet, move one pointer to head; move both one step at a time; they meet at the loop's first node.
    - The same slow/fast idea finds the middle of a list in one pass.
 
+   </blockquote>
    </details>
 
 20. **Where does this function insert the new node in a linked list?** *[nipu bhai mcq clouditorg exam]*  
@@ -10905,6 +11489,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) At the beginning.** The new node first points to the current first node (`temp->link = *q`), then the head pointer is changed to the new node (`*q = temp`). So the new node becomes the head.
 
@@ -10927,6 +11512,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A stack built on a linked list pushes at the beginning, so push is O(1).
    - If the function took `struct node *q` (single pointer), changing `q` would not change the caller's head; that is why `**q` is used.
 
+   </blockquote>
    </details>
 
 21. **What is the time complexity of deleting a specific node from a Doubly Linked List, given a pointer directly to that node?** *[nipu bhai mcq clouditorg exam]*  
@@ -10939,6 +11525,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) O(1).** A node of a doubly linked list knows both its previous and next node, so you can unlink it by changing a fixed number of pointers, with no traversal.
 
@@ -10970,6 +11557,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Insert before it | O(n) | O(1) |
    | Search by value | O(n) | O(n) |
 
+   </blockquote>
    </details>
 
 22. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
@@ -10982,6 +11570,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Binary search.** Binary search needs direct access to the middle element. A linked list can only be read node by node from the head, so reaching the middle costs O(n) and binary search loses its benefit.
 
@@ -10997,6 +11586,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Binary search on an array: O(log n). On a linked list: no gain; use linear search, O(n).
    - A skip list adds express links to a linked list and gives O(log n) search.
 
+   </blockquote>
    </details>
 
 23. **Linked list is considered as an example of ___________ type of memory allocation.** *[nipu bhai mcq 731]*  
@@ -11009,6 +11599,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Dynamic.** Linked list nodes are created and freed while the program runs, using `malloc()`/`free()` in C or `new`/`delete` in C++. Getting memory at run time is called *dynamic memory allocation*.
 
@@ -11034,6 +11625,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Forgetting `free` causes a *memory leak*.
 
+   </blockquote>
    </details>
 
 24. **What differentiates a circular linked list from a normal linked list?** *[nipu bhai mcq 731]*  
@@ -11046,6 +11638,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) You may or may not have the 'next' pointer point to null in a circular linked list.** This is the answer given in the standard MCQ banks (Sanfoundry). Their reason: in a circular list the last node points back to the first node, and the head is NULL only when the list is empty; also, any node can serve as the starting point.
 
@@ -11067,6 +11660,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Uses: round-robin CPU scheduling, multiplayer turn order, circular buffers.
    - Traversal loop: `do { ... p = p->next; } while (p != head);`
 
+   </blockquote>
    </details>
 
 ## Priority Queue & Heap (17)
@@ -11081,6 +11675,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Time sharing system.** Classic data structure textbooks (Lipschutz, Schaum's Outline) call the time-sharing system the *prototype* (the model example) of a priority queue. Programs with higher priority run first, and programs with equal priority wait in a normal queue.
 
@@ -11100,6 +11695,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Applications: CPU scheduling, Dijkstra's and Prim's algorithms, Huffman coding, interrupt handling, event simulation.
    - Ascending priority queue removes the smallest first; descending removes the largest first.
 
+   </blockquote>
    </details>
 
 2. **Binary heap data structure look like** *[nipu bhai mcq 116], [nipu bhai mcq clouditorg exam]*  
@@ -11112,6 +11708,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Complete binary tree.** A binary heap is always a complete binary tree: every level is completely filled except possibly the last, and the last level is filled from left to right.
 
@@ -11141,6 +11738,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Leaves are at array indices ⌊n/2⌋ to n − 1 (0-based).
 
+   </blockquote>
    </details>
 
 3. **In a heap with n elements with the smallest element at the root, the 7th smallest element can be found in time.** *[nipu bhai mcq 118]*  
@@ -11153,6 +11751,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) θ(1).** In a min-heap, the 7th smallest element can only be in the top 7 levels. Those levels hold at most 1 + 2 + 4 + 8 + 16 + 32 + 64 = 127 nodes, a fixed number that does not depend on n. So the search takes constant time. This is GATE CS 2003.
 
@@ -11171,6 +11770,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - k-th smallest for a general k: O(k log k) using a helper priority queue.
    - Largest in a min-heap: θ(n) — it is somewhere among the leaves.
 
+   </blockquote>
    </details>
 
 4. **Which of the following is not an application of priority queue?** *[nipu bhai mcq 125]*  
@@ -11183,6 +11783,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Undo operation in text editors.** Undo must reverse the most recent action first. That is "Last In, First Out", which is the rule of a **stack**, not a priority queue.
 
@@ -11202,6 +11803,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Priority queue | By priority | Huffman coding, Dijkstra, Prim, interrupts, job scheduling, event simulation |
    | Deque | Both ends | Sliding window, palindrome check |
 
+   </blockquote>
    </details>
 
 5. **In a binary max heap containing n numbers, the smallest element can be found in time** *[nipu bhai mcq 128], [nipu bhai mcq clouditorg exam]*  
@@ -11214,6 +11816,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) θ(n).** In a max-heap the smallest element must be a leaf, and about half of all nodes are leaves. You have to check every leaf, which is about n/2 comparisons, so the time is θ(n). This is GATE CS 2006.
 
@@ -11239,6 +11842,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    - Number of leaves in a heap of n nodes: ⌈n/2⌉.
 
+   </blockquote>
    </details>
 
 6. **Consider the process of inserting an element into a Max Heap, where the Max Heap is represented by an array. Suppose we perform a binary search on the path from the new leaf to the root to find the position for the newly inserted element, the number of comparisons performed is** *[nipu bhai mcq 128]*  
@@ -11251,6 +11855,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) θ(log₂ log₂ n).** The path from a new leaf up to the root has about log n nodes, and these values are already in sorted order. Binary search on a sorted list of log n items takes log(log n) comparisons. This is GATE CS 2007.
 
@@ -11271,6 +11876,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Insert with binary search on the path: θ(log log n) comparisons, θ(log n) moves.
    - In a 1-based array: parent of i = ⌊i/2⌋, children = 2i and 2i + 1.
 
+   </blockquote>
    </details>
 
 7. **A priority queue is implemented as a Max-Heap Initially, it has 5 elements. The level-order traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that order. The level-order traversal of the heap after the insertion of the elements is:** *[nipu bhai mcq 129]*  
@@ -11283,6 +11889,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 10, 8, 7, 3, 2, 1, 5.** In a max-heap, a new element is put in the next free spot of the last level and then moved up (swapped with its parent) while it is bigger than its parent.
 
@@ -11310,6 +11917,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Array formulas (0-based): left = 2i + 1, right = 2i + 2, parent = ⌊(i − 1)/2⌋.
    - Array formulas (1-based): left = 2i, right = 2i + 1, parent = ⌊i/2⌋.
 
+   </blockquote>
    </details>
 
 8. **Consider the following array of elements (89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100). The minimum number of interchanges needed to convert it into a max-heap is** *[nipu bhai mcq 129]*  
@@ -11322,6 +11930,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 3.** Only one element, 100, is out of place. It has to climb from the bottom of the tree to the root, and that takes exactly 3 swaps.
 
@@ -11353,6 +11962,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - The number of swaps for one element moving up is at most the tree height, ⌊log₂ n⌋.
    - Build-heap (bottom-up) takes O(n) time; inserting n elements one by one takes O(n log n).
 
+   </blockquote>
    </details>
 
 9. **Insert 60 into the max-heap array [50, 30, 40, 10, 20]. The resulting array is** *[nipu bhai mcq clouditorg exam]*  
@@ -11365,6 +11975,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) [60, 30, 50, 10, 20, 40].** The new value 60 goes to the end of the array and then moves up, swapping with each smaller parent, until it reaches the root.
 
@@ -11391,6 +12002,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Only the nodes on the path from the new leaf to the root can change.
    - Min-heap insert is the same, but the new item moves up while it is *smaller* than its parent.
 
+   </blockquote>
    </details>
 
 10. **The time to build a binary heap from n unsorted elements using bottom-up heapify is** *[nipu bhai mcq clouditorg exam]*  
@@ -11403,6 +12015,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Θ(n).** Bottom-up heap construction (Floyd's method) runs in linear time, because most nodes sit near the bottom and can only sink a few levels.
 
@@ -11432,6 +12045,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Heap sort | O(n log n), in-place, not stable |
    | Heapify one node at height h | O(h) |
 
+   </blockquote>
    </details>
 
 11. **Merging k sorted lists with a total of n elements using a min-heap takes** *[nipu bhai mcq clouditorg exam]*  
@@ -11444,6 +12058,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) O(n log k).** The min-heap never holds more than k items, so each heap step costs O(log k), and there are n such steps — one for each element.
 
@@ -11465,6 +12080,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Merging just 2 sorted lists of total size n takes O(n).
    - Related heap tricks: k-th largest element with a min-heap of size k → O(n log k); sorting a "k-sorted" (nearly sorted) array → O(n log k).
 
+   </blockquote>
    </details>
 
 12. **An unordered list is used as a priority queue with n nodes. How many nodes must be examined for an insertion and for a deletion?** *[nipu bhai mcq clouditorg exam]*  
@@ -11477,6 +12093,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) One node, n nodes.** With an unordered list, a new item can be dropped anywhere (for example at the front), but removing the highest-priority item means searching the whole list for it.
 
@@ -11502,6 +12119,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - An ordered list is the mirror case: insertion examines up to n nodes, deletion examines one.
    - The binary heap is the usual choice because both operations are O(log n).
 
+   </blockquote>
    </details>
 
 13. **Which of the following is the max-heap property, where A is the heap array and i is an index?** *[nipu bhai mcq clouditorg exam]*  
@@ -11514,6 +12132,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A[parent(i)] ≥ A[i].** In a max-heap, every node except the root has a value that is less than or equal to its parent's value.
 
@@ -11534,6 +12153,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - A heap has no rule between left and right siblings — unlike a binary search tree.
    - A sorted array in descending order is always a max-heap; ascending order is always a min-heap.
 
+   </blockquote>
    </details>
 
 14. **A heap is a** *[nipu bhai mcq clouditorg exam]*  
@@ -11546,6 +12166,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Complete binary tree.** A binary heap is always a complete binary tree: all levels are full except maybe the last, and the last level is filled from left to right.
 
@@ -11571,6 +12192,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Height of a heap with n nodes = ⌊log₂ n⌋.
    - Number of leaves in a heap of n nodes = ⌈n/2⌉.
 
+   </blockquote>
    </details>
 
 15. **What is the worst-case time complexity of inserting a new element into a heap of n elements?** *[nipu bhai mcq clouditorg exam]*  
@@ -11583,6 +12205,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Θ(log n).** The new element starts at the bottom and may have to climb all the way to the root, and a heap with n elements has height ⌊log₂ n⌋.
 
@@ -11609,6 +12232,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    | Search any element | O(n) |
    | Build heap from n items | O(n) |
 
+   </blockquote>
    </details>
 
 16. **What is the time complexity to find the minimum element in a Max-Heap?** *[nipu bhai mcq clouditorg exam]*  
@@ -11621,6 +12245,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) O(n).** In a max-heap the minimum must be a leaf, but there are about n/2 leaves and the heap gives no order among them, so we have to check them all.
 
@@ -11640,6 +12265,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Searching for any given value in a heap is O(n), because a heap is not a search tree.
    - To get both min and max in O(1), use a *min-max heap* or keep two heaps.
 
+   </blockquote>
    </details>
 
 17. **Insert 1 into the min-heap array [2, 5, 8, 9, 6, 10]. The resulting array is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -11652,6 +12278,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) [1, 5, 2, 9, 6, 10, 8].** The new value 1 is added at the end and then moves up past every larger parent; since it is the smallest, it ends at the root.
 
@@ -11678,4 +12305,5 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    - Min-heap is used for Dijkstra's and Prim's algorithms, and for merging k sorted lists.
    - Delete-min: move the last element to the root, then sift it down by swapping with the *smaller* child.
 
+   </blockquote>
    </details>

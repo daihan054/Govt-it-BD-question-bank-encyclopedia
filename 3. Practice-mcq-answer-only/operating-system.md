@@ -26,6 +26,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Program.** A program is a *passive* (static) entity: just a file of instructions stored on disk. It does nothing until it is loaded and run.
 
@@ -47,6 +48,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A process in memory has four parts: **text (code), data, heap, stack**.
    - Every process is described by a **Process Control Block (PCB)**.
 
+   </blockquote>
    </details>
 
 2. **If a time quantum used in round-robin preemptive CPU scheduling is allowed to grow too large, the algorithm degenerates to:** *[nipu bhai mcq clouditorg exam]*  
@@ -59,6 +61,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) First-Come-First-Served (FCFS).** If the time quantum is larger than every CPU burst, no process is ever preempted, so processes simply run to completion in arrival order. That is exactly FCFS.
 
@@ -80,6 +83,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RR has **no starvation**; every process gets a turn.
    - RR gives good **response time** but often higher average turnaround time than SJF.
 
+   </blockquote>
    </details>
 
 3. **A process that has all the resources it needs and is waiting only to be assigned the CPU is in which state?** *[nipu bhai mcq clouditorg exam]*  
@@ -92,6 +96,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Ready.** A ready process is loaded in main memory and has every resource it needs. The only thing missing is the CPU, so it waits in the *ready queue* for the scheduler to pick it.
 
@@ -111,6 +116,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Waiting → Ready happens when **I/O completes**.
    - Extra states in the seven-state model: **Suspended Ready** and **Suspended Blocked** (process swapped out to disk).
 
+   </blockquote>
    </details>
 
 4. **A running process moves to the Waiting state when it:** *[nipu bhai mcq clouditorg exam]*  
@@ -123,6 +129,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Requests an I/O operation or waits for an event.** A running process that cannot continue until something outside the CPU happens (disk read, keyboard input, a signal) gives up the CPU and goes to the Waiting (Blocked) state.
 
@@ -145,6 +152,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A Waiting process can **never** go directly to Running.
 
+   </blockquote>
    </details>
 
 5. **Information such as process ID, process state, priority and program counter is stored in the:** *[nipu bhai mcq clouditorg exam]*  
@@ -157,6 +165,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Process Control Block (PCB).** The OS keeps one PCB for every process, and that PCB stores everything the OS needs to manage the process: its ID, state, priority, program counter and more.
 
@@ -179,6 +188,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Accounting info** – CPU time used, time limits
    - **I/O status info** – list of open files and devices
 
+   </blockquote>
    </details>
 
 6. **Which statement is TRUE when comparing threads with processes?** *[nipu bhai mcq clouditorg exam]*  
@@ -191,6 +201,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Threads of the same process share code, data and files.** All threads of a process live in the same address space, so they share its code section, data section and open files. Each thread keeps only its own registers, program counter and stack.
 
@@ -216,6 +227,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **User-level threads** are managed by a library; **kernel-level threads** are managed by the OS.
 
+   </blockquote>
    </details>
 
 7. **In UNIX, a child process that has terminated but whose exit status has not yet been read by its parent is called a(n):** *[nipu bhai mcq clouditorg exam]*  
@@ -228,6 +240,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Zombie process.** A zombie (also called a *defunct* process) has finished running, but its entry still sits in the process table because the parent has not yet read its exit status.
 
@@ -248,6 +261,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - `fork()` creates a child; `exit()` ends it; `wait()` reaps it.
    - A zombie cannot be killed with `kill -9`; you must make the parent call `wait()` or end the parent.
 
+   </blockquote>
    </details>
 
 8. **After the short-term scheduler selects a process, which module actually gives that process control of the CPU?** *[nipu bhai mcq clouditorg exam]*  
@@ -260,6 +274,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Dispatcher.** The short-term scheduler only *chooses* the next process. The dispatcher is the module that actually *gives* that process the CPU.
 
@@ -279,6 +294,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Scheduler = **decision maker**; dispatcher = **action taker**.
 
+   </blockquote>
    </details>
 
 9. **Which scheduling criterion is defined as the number of processes completed per unit time?** *[nipu bhai mcq clouditorg exam]*  
@@ -291,6 +307,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Throughput.** Throughput is the number of processes that finish their work in one unit of time, for example 10 processes per second.
 
@@ -313,6 +330,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **SJF** gives the minimum average waiting time.
    - **Round Robin** gives good response time for interactive users.
 
+   </blockquote>
    </details>
 
 10. **If the time quantum of round-robin scheduling becomes very large, the algorithm degenerates into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -325,6 +343,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) First-Come-First-Served (FCFS).** When the time quantum is larger than every CPU burst, no process is ever interrupted, so each one runs to completion in the order it arrived. That is FCFS.
 
@@ -344,6 +363,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Priority | Either | Yes (fixed by *aging*) | Smaller number often = higher priority |
    | Round Robin | Yes | No | Time quantum; large quantum → FCFS |
 
+   </blockquote>
    </details>
 
 11. **Four processes arrive at time 0 with CPU bursts 6, 8, 7 and 3. The average waiting time under SJF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -356,6 +376,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 7.** SJF runs the shortest burst first, so the order is 3, 6, 7, 8. The waiting times are 0, 3, 9, 16 and their average is 28 / 4 = 7.
 
@@ -381,6 +402,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SJF is **optimal**: it gives the **minimum average waiting time** for a given set of processes.
    - SJF can cause **starvation** of long jobs, and the real burst length is hard to know in advance (it is predicted with *exponential averaging*).
 
+   </blockquote>
    </details>
 
 12. **What is turn around time (rounding to the nearest hundredth) for process 'B'?** *[nipu bhai mcq 557]*  
@@ -393,6 +415,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 11.** Process B finishes at 12.0001 and arrived at 1.0001, so its turnaround time is 12.0001 − 1.0001 = 11.00.
 
@@ -424,6 +447,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Waiting time = Turnaround time − Burst time (B: 11 − 3 = 8).
    - Priority scheduling can cause **starvation**; the fix is **aging** (slowly raising the priority of waiting processes).
 
+   </blockquote>
    </details>
 
 13. **What is the average turn around time (rounding to the nearest hundredth)** *[nipu bhai mcq 557]*  
@@ -436,6 +460,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 9.** The four turnaround times are 15, 11, 3 and 7. They add up to 36, and 36 / 4 = 9.00.
 
@@ -461,6 +486,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Average waiting time = average TAT − average burst. Here: 9 − 15/4 = 9 − 3.75 = 5.25.
    - The odd arrival times like 1.0001 are used only so that no two events happen at exactly the same moment, which removes tie-breaking doubts.
 
+   </blockquote>
    </details>
 
 14. **Mutual exclusion problem occurs** *[nipu bhai mcq 561]*  
@@ -473,6 +499,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Among processes that share resources.** Mutual exclusion is needed only when two or more processes use the same resource (shared data, a printer, a file) and could otherwise use it at the same time and corrupt it.
 
@@ -489,6 +516,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Tools: **semaphores**, **mutex locks**, **monitors**, Peterson's solution, `test-and-set` instruction.
    - Mutual exclusion is also one of the **four Coffman conditions for deadlock** (with hold-and-wait, no preemption, circular wait).
 
+   </blockquote>
    </details>
 
 15. **The main function of shared memory is to** *[nipu bhai mcq 572]*  
@@ -501,6 +529,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Do inter process communication.** Shared memory is a block of memory that two or more processes can all read and write, so they can pass data to each other through it.
 
@@ -520,6 +549,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Other IPC methods: **pipes**, named pipes (FIFOs), **message queues**, **sockets**, **signals**.
    - Message passing is easier for distributed systems; shared memory needs synchronisation by the programmer.
 
+   </blockquote>
    </details>
 
 16. **CPU-bound process spends more time in:** *[nipu bhai mcq 586]*  
@@ -532,6 +562,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) CPU.** A CPU-bound process spends most of its time doing calculations, so it uses long CPU bursts and asks for I/O only rarely.
 
@@ -552,6 +583,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - If all are CPU-bound, device queues are empty and devices sit idle.
    - FCFS with one CPU-bound job and many I/O-bound jobs causes the **convoy effect**.
 
+   </blockquote>
    </details>
 
 17. **The bounded buffer problem is also known as ________** *[nipu bhai mcq 589]*  
@@ -564,6 +596,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Producer–Consumer problem.** The bounded buffer problem and the producer–consumer problem are the same classic synchronisation problem.
 
@@ -587,6 +620,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Dining Philosophers | Many processes needing several shared resources; deadlock |
    | Sleeping Barber | Waiting room with limited chairs |
 
+   </blockquote>
    </details>
 
 18. **Which of the following system calls does not return control to the calling point, on termination?** *[nipu bhai mcq 590]*  
@@ -599,6 +633,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) exec.** A successful `exec` replaces the calling process's whole memory image (code, data, stack) with a new program, so there is no old code left to return to.
 
@@ -624,6 +659,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The usual way to run a new program in UNIX is **fork + exec**.
 
+   </blockquote>
    </details>
 
 19. **Concurrent processes are processes that** *[nipu bhai mcq 545], [nipu bhai mcq 590]*  
@@ -636,6 +672,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Overlap in time.** Two processes are *concurrent* when their lifetimes overlap: one starts before the other has finished, even if they never run at the very same instant.
 
@@ -656,6 +693,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Concurrent processes that share data need **synchronisation** to avoid race conditions.
    - *Multiprogramming* gives concurrency on one CPU by keeping several jobs in memory.
 
+   </blockquote>
    </details>
 
 20. **Context switching involves:** *[nipu bhai mcq 585]*  
@@ -668,6 +706,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Saving/restoring CPU state.** A context switch saves the CPU state (registers, program counter and so on) of the running process into its PCB, then loads the saved state of the next process from that process's PCB.
 
@@ -686,6 +725,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **dispatcher** performs the context switch.
    - Triggers: timer interrupt (quantum over), I/O request, I/O completion interrupt, higher-priority process arriving, system call.
 
+   </blockquote>
    </details>
 
 21. **Which causes context switching?** *[nipu bhai mcq 586]*  
@@ -698,6 +738,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Any event that hands control to the OS and changes who should run can lead to a context switch, and all three listed events can do that.
 
@@ -714,6 +755,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **mode switch** (user ↔ kernel) is not the same as a context switch; it can happen without changing the running process.
    - Context switch time is pure overhead.
 
+   </blockquote>
    </details>
 
 22. **I/O-bound process spends more time in:** *[nipu bhai mcq 586]*  
@@ -726,6 +768,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) I/O.** An I/O-bound process spends most of its life waiting for input/output devices such as disks, keyboards or networks, and uses the CPU only in short bursts.
 
@@ -745,6 +788,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **long-term scheduler** tries to admit a balanced mix of both types.
    - I/O-bound processes spend most time in the **waiting (blocked)** state and in **device queues**.
 
+   </blockquote>
    </details>
 
 23. **Suppose that a process is in 'BLOCKED' state waiting for some I/O service. When the service is completed, it goes to the** *[nipu bhai mcq 545]*  
@@ -757,6 +801,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) READY state.** When the I/O a blocked process was waiting for is finished, the process becomes able to run again, so it moves to the Ready state and joins the ready queue. It does not go straight to Running.
 
@@ -778,6 +823,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - There is **no** Blocked → Running transition in any standard state model.
 
+   </blockquote>
    </details>
 
 24. **The processes that are residing in main memory and are ready and waiting to execute are kept on a list called ________** *[nipu bhai mcq 584]*  
@@ -790,6 +836,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ready queue.** The ready queue holds all processes that are in main memory, ready to run, and only waiting for the CPU.
 
@@ -814,6 +861,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **long-term scheduler** moves jobs from the job pool on disk into memory (into the ready queue).
    - A process moves among these queues many times in its life (shown in a *queueing diagram*).
 
+   </blockquote>
    </details>
 
 25. **Ready queue contains:** *[nipu bhai mcq 585]*  
@@ -826,6 +874,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Ready-to-run processes.** The ready queue holds processes that are in main memory and have everything they need except the CPU.
 
@@ -842,6 +891,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The ready queue is usually stored as a **linked list of PCBs**.
    - The number of processes in the ready queue is not limited by the number of CPUs; it depends on memory and queue size.
 
+   </blockquote>
    </details>
 
 26. **Bounded capacity and Unbounded capacity queues are referred to as ________** *[nipu bhai mcq 590]*  
@@ -854,6 +904,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Automatic buffering.** In message passing, a link with a bounded or unbounded queue stores messages for the receiver automatically, so these two cases are called *automatic buffering*. The zero-capacity case is called *no buffering*.
 
@@ -879,6 +930,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Message passing can also be **blocking (synchronous)** or **non-blocking (asynchronous)** for both send and receive.
 
+   </blockquote>
    </details>
 
 27. **If a system contains n processors and n processes then what will be maximum and minimum processes in running state respectively.** *[nipu bhai mcq 554]*  
@@ -891,6 +943,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) n, 0.** Each processor can run only one process at a time, so at most n processes can be running. At the other extreme, all n processes could be ready or blocked at the same moment, so the minimum is 0.
 
@@ -914,6 +967,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - On a **single CPU**, at most **one** process can be running at any instant.
    - The number of ready or blocked processes does **not** depend on the number of CPUs.
 
+   </blockquote>
    </details>
 
 28. **PCB stands for:** *[nipu bhai mcq 584]*  
@@ -926,6 +980,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Process Control Block.** PCB stands for Process Control Block, the kernel data structure that stores all the information the OS needs about one process.
 
@@ -944,6 +999,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Other names: **Task Control Block (TCB)** or **process descriptor**. In Linux it is `struct task_struct`.
    - For threads, each thread has a **Thread Control Block** holding its own registers, PC and stack pointer.
 
+   </blockquote>
    </details>
 
 29. **A process is:** *[nipu bhai mcq 584]*  
@@ -956,6 +1012,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) An instance of a program in execution.** A process is a program that has been loaded into memory and is being run, together with its current activity.
 
@@ -977,6 +1034,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - One program can create **many processes** (e.g. two browser windows).
    - Process states: **New, Ready, Running, Waiting, Terminated**.
 
+   </blockquote>
    </details>
 
 30. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 578]*  
@@ -997,6 +1055,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A-2, B-4, C-1, D-3.** Disk scheduling uses SCAN, batch processing uses FIFO, time sharing uses Round Robin, and interrupt processing follows LIFO. This is GATE CS 1997, and the accepted answer is (c).
 
@@ -1022,6 +1081,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | C-SCAN | Sweep one way, jump back to start |
    | LOOK / C-LOOK | Like SCAN / C-SCAN but turn at the last request |
 
+   </blockquote>
    </details>
 
 31. **Processes can communicate with each other using ____ and ____.** *[nipu bhai mcq 580]*  
@@ -1034,6 +1094,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Shared Memory and Message Passing.** These are the two basic models of *inter-process communication (IPC)*, the ways separate processes exchange data.
 
@@ -1066,6 +1127,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Message passing is implemented with **pipes, message queues and sockets**.
    - Processes that share data are called *cooperating processes*; independent processes do not need IPC.
 
+   </blockquote>
    </details>
 
 32. **In preemptive scheduling:** *[nipu bhai mcq 585]*  
@@ -1078,6 +1140,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) CPU can be taken any time.** In *preemptive scheduling* the operating system can take the CPU away from a running process before it finishes.
 
@@ -1104,6 +1167,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Preemption causes more **context switches** (saving one process's state and loading another's), which adds overhead.
    - Time-sharing and real-time systems need preemptive scheduling.
 
+   </blockquote>
    </details>
 
 33. **Thread is:** *[nipu bhai mcq 585]*  
@@ -1116,6 +1180,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Lightweight process.** A *thread* is the smallest unit of execution inside a process, and it is called a lightweight process because it needs far fewer resources than a full process.
 
@@ -1135,6 +1200,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Thread context switch is faster than process context switch.
    - Using many threads in one process is called **multithreading**.
 
+   </blockquote>
    </details>
 
 34. **Consider three CPU-intensive processes which required 10, 20 and 30 time units and arrives at times 0, 2 and 6 respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switch at time 0 and at the end.** *[nipu bhai mcq 558]*  
@@ -1147,6 +1213,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2.** Under Shortest Remaining Time First, P1 is never preempted, so the CPU switches only twice: P1 to P2, and P2 to P3.
 
@@ -1177,6 +1244,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SRTF gives the **minimum average waiting time** but can **starve** long processes.
    - This is a GATE CS 2011 question; read carefully whether the first and last switches are counted.
 
+   </blockquote>
    </details>
 
 35. **What is a medium-term scheduler?** *[nipu bhai mcq 589]*  
@@ -1189,6 +1257,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) It selects which process to remove from memory by swapping.** The medium-term scheduler handles *swapping*: it moves a process out of main memory to disk, and later brings it back.
 
@@ -1214,6 +1283,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **dispatcher** is the module that actually gives the CPU to the process chosen by the short-term scheduler.
    - Time-sharing systems often have no long-term scheduler but do use a medium-term scheduler.
 
+   </blockquote>
    </details>
 
 36. **In a time-sharing operating system, when the time slot given to a process is completed, the process goes from the RUNNING state to the** *[nipu bhai mcq 545]*  
@@ -1226,6 +1296,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) READY state.** When its time slice ends, the process is not finished and is not waiting for anything; it simply lost the CPU, so it goes back to the ready queue.
 
@@ -1253,6 +1324,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A blocked process can **never** go directly to Running; it must go to Ready first.
 
+   </blockquote>
    </details>
 
 37. **Starvation occurs when:** *[nipu bhai mcq 585]*  
@@ -1265,6 +1337,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Process waits indefinitely.** *Starvation* means a ready process keeps waiting for the CPU (or another resource) for an unbounded time, because the scheduler keeps choosing other processes.
 
@@ -1291,6 +1364,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Starvation vs deadlock:** in starvation, other processes still make progress; in deadlock, a group of processes all wait for each other and **none** can proceed.
    - Cure for starvation: **aging**.
 
+   </blockquote>
    </details>
 
 38. **Which of the following best defines the term 'process' in the context of an operating system?** *[nipu bhai mcq 588]*  
@@ -1303,6 +1377,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A program in execution.** A *process* is a program that is currently running, together with everything the OS needs to run it.
 
@@ -1323,6 +1398,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **thread** is a lightweight unit of execution inside a process.
    - A new process is created in UNIX with the `fork()` system call.
 
+   </blockquote>
    </details>
 
 39. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
@@ -1335,6 +1411,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Preemptive scheduling.** Round Robin takes the CPU away from a process as soon as its time quantum ends, even if the process is not finished. Taking the CPU away is exactly what *preemptive* means.
 
@@ -1356,6 +1433,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Its ready queue is a **circular (FIFO) queue**.
    - RR usually has a higher average turnaround time than SJF, but much better **response time**.
 
+   </blockquote>
    </details>
 
 40. **Consider the 3 processes, P1, P2 and P3 shown in the table.** *[nipu bhai mcq 552]*  
@@ -1375,6 +1453,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) FCFS: P1, P2, P3 / RR2: P1, P3, P2.** FCFS simply finishes jobs in arrival order, while Round Robin with quantum 2 lets the short P3 finish before the long P2.
 
@@ -1411,6 +1490,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Tie rule: a newly arriving process enters the queue **before** the process just preempted at the same instant.
    - Turnaround time = completion time - arrival time; waiting time = turnaround time - burst time.
 
+   </blockquote>
    </details>
 
 41. **What is PCB (Process control block)?** *[nipu bhai mcq 554]*  
@@ -1423,6 +1503,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A PCB contains information about the process, i.e. registers.** The *Process Control Block (PCB)* is the data structure in which the OS stores everything about one process, including its saved CPU register values.
 
@@ -1445,6 +1526,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The OS keeps all PCBs in a **process table**.
    - Context switching = save state into old PCB + load state from new PCB.
 
+   </blockquote>
    </details>
 
 42. **Process Control Block (PCB) of all running process reside in which of the following?** *[nipu bhai mcq 554]*  
@@ -1457,6 +1539,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) RAM.** PCBs are kept in main memory (RAM), inside the kernel's protected area, because the OS needs to read and update them very quickly.
 
@@ -1476,6 +1559,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - PCB is created at process creation and deleted at termination.
    - Saving and loading PCBs is the overhead of a **context switch**.
 
+   </blockquote>
    </details>
 
 43. **Starvation can be avoided by which of the following statements:** *[nipu bhai mcq 555]*  
@@ -1491,6 +1575,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2 only.** First-Come First-Served avoids starvation because every process is served in arrival order, so each one is sure to reach the front of the queue. Shortest Job First does not avoid it.
 
@@ -1518,6 +1603,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The general cure for starvation is **aging** (raising the priority of a process the longer it waits).
 
+   </blockquote>
    </details>
 
 44. **Suppose a system contains n processes and system uses the round robin algorithm for CPU scheduling then which data structure is best suited ready queue of the processes.** *[nipu bhai mcq 555]*  
@@ -1530,6 +1616,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Circular queue.** In Round Robin the scheduler goes through the ready processes one after another and, after the last one, comes back to the first, which is exactly how a circular queue works.
 
@@ -1555,6 +1642,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - RR is **preemptive** and **starvation-free**, and it is designed for **time-sharing** systems.
 
+   </blockquote>
    </details>
 
 45. **If a system contains CPU bound processes then which of the following scheduling algorithm produces maximum efficiency of the CPU.** *[nipu bhai mcq 555]*  
@@ -1567,6 +1655,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SJF.** Shortest Job First finishes the largest number of jobs in a given time, so it gives the maximum *throughput*, which is how this question measures CPU efficiency.
 
@@ -1593,6 +1682,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SJF needs the next CPU burst length in advance, so in practice it is **predicted** (exponential averaging).
    - SJF can **starve** long jobs.
 
+   </blockquote>
    </details>
 
 46. **The time interval between the time of submission of a process to the time of completion of at process is known as which of the following?** *[nipu bhai mcq 555]*  
@@ -1605,6 +1695,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Turn around time.** *Turnaround time* is the total time from when a process is submitted until it is completed.
 
@@ -1633,6 +1724,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Burst time (BT) is the CPU time a process needs.
    - For a non-preemptive algorithm, response time = waiting time.
 
+   </blockquote>
    </details>
 
 47. **The jobs are assumed to have arrived at time 0 and in the order p, q, r, s, t. Calculate the departure time for job p if scheduling is round- robin with time slice of 1.** *[nipu bhai mcq 556]*  
@@ -1653,6 +1745,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 11.** With a time slice of 1, job p gets one unit every round, and its fourth (last) unit ends at time 11.
 
@@ -1682,6 +1775,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Completion times here: q = 2, s = 4, t = 8, p = 11, r = 16.
    - Turnaround time of p = 11 - 0 = 11; waiting time of p = 11 - 4 = 7.
 
+   </blockquote>
    </details>
 
 48. **Below process arrive in the order P1, P2, P3 and are served in FCFS order. The average turn around and average waiting time is______ time is______** *[nipu bhai mcq 556]*  
@@ -1701,6 +1795,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8 millisec, 4.75 millisec.** Average turnaround time is 32/4 = 8 ms and average waiting time is 19/4 = 4.75 ms.
 
@@ -1737,6 +1832,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FCFS suffers from the **convoy effect**: here tiny P4 (1 ms) waits 9 ms behind longer jobs. SJF would reduce the average waiting time.
    - Always check that the average uses the number of processes in the table.
 
+   </blockquote>
    </details>
 
 49. **Consider the following performance table for FCFS scheduling For this batch of processes, the throughout with be------** *[nipu bhai mcq 557]*  
@@ -1757,6 +1853,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 0.192.** Throughput = jobs completed / time taken = 5 / (29 - 3) = 5 / 26 ≈ 0.192 jobs per time unit.
 
@@ -1786,6 +1883,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Throughput should be **maximised**; the time metrics should be **minimised**.
    - With the same table you can also find turnaround times: 5, 2, 6, 6, 14 (average 33/5 = 6.6).
 
+   </blockquote>
    </details>
 
 50. **Consider we have four processes P1, P2, P3 and P4 and consider the following table. Consider the a < b < c < d where a, b, c and d is the execution time of P1, P2, P3 and P4 respectively** *[nipu bhai mcq 557]*  
@@ -1806,6 +1904,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (4a + 3b + 2c + d)/4.** SJF runs the jobs in order a, b, c, d; the shortest job's time is added into all four completion times, so it gets weight 4.
 
@@ -1838,6 +1937,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Average waiting time here = (0 + a + (a+b) + (a+b+c))/4 = (3a + 2b + c)/4.
    - SJF is optimal but needs burst times in advance and can **starve** long jobs.
 
+   </blockquote>
    </details>
 
 51. **Which of the following Statement is TRUE for Shortest-Job-First Scheduling** *[nipu bhai mcq 558]*  
@@ -1855,6 +1955,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1, 3, 4.** Statement 2 is false: the standard textbook (Silberschatz) says SJF *cannot* be implemented exactly at the level of short-term CPU scheduling, because the length of the next CPU burst is not known in advance.
 
@@ -1881,6 +1982,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Prediction formula | $\tau_{n+1} = \alpha t_n + (1-\alpha)\tau_n$ |
    | Risk | Starvation of long jobs |
 
+   </blockquote>
    </details>
 
 52. **Match List-I and List-II and select correct answer using codes given below:** *[nipu bhai mcq 558]*  
@@ -1901,6 +2003,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A-2, B-3, C-4, D-1.** Fork creates a process, the dispatcher does the context switch, the long-term scheduler controls the degree of multiprogramming, and message passing is a form of inter-process communication.
 
@@ -1927,6 +2030,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Short-term scheduler | Picks next process for CPU |
    | IPC models | Shared memory, message passing |
 
+   </blockquote>
    </details>
 
 53. **A thread** *[nipu bhai mcq 560]*  
@@ -1939,6 +2043,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) is a light weight process where the context switching is low.** Threads of the same process share most of their resources, so switching between them saves and loads very little, which makes the context-switch cost **low**, not high.
 
@@ -1965,6 +2070,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Thread context switch is cheaper still for **user-level threads** (no kernel involvement) than for **kernel-level threads**.
 
+   </blockquote>
    </details>
 
 54. **Which scheduling algorithm may lead to starvation?** *[nipu bhai mcq 584]*  
@@ -1977,6 +2083,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SJF.** Shortest Job First can starve a long process, because new short processes may keep arriving and always get the CPU first.
 
@@ -2004,6 +2111,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Solution to starvation: **aging** – slowly increase the priority of a process the longer it waits.
    - Starvation is different from **deadlock**: in starvation others still make progress; in deadlock none of the involved processes can proceed.
 
+   </blockquote>
    </details>
 
 55. **The primary difference between a process and a thread is:** *[nipu bhai mcq 584]*  
@@ -2016,6 +2124,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A thread is a part of a process.** A process is a running program with its own resources, and a thread is a single flow of execution that lives inside a process.
 
@@ -2041,6 +2150,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A crash in one thread can bring down the whole process; a crash in one process usually does not affect others.
 
+   </blockquote>
    </details>
 
 56. **Best for time-sharing systems:** *[nipu bhai mcq 585]*  
@@ -2053,6 +2163,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Round Robin.** Round Robin was designed for *time-sharing* systems: it gives each process a small fixed slice of CPU time in turn, so every user gets a quick response.
 
@@ -2076,6 +2187,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RR is preemptive and starvation-free.
    - A quantum that is too small causes too many context switches; one that is too large turns RR into FCFS.
 
+   </blockquote>
    </details>
 
 57. **Not a CPU scheduling algorithm:** *[nipu bhai mcq 585]*  
@@ -2088,6 +2200,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) LIFO.** LIFO (Last In, First Out) is the rule of a *stack*, not a standard CPU scheduling algorithm.
 
@@ -2113,6 +2226,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    Other "FIFO/LRU/Optimal" names belong to **page replacement**, and "SCAN/C-SCAN/SSTF" belong to **disk scheduling** – do not mix them up.
 
+   </blockquote>
    </details>
 
 58. **Starvation-free algorithm:** *[nipu bhai mcq 585]*  
@@ -2125,6 +2239,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) FCFS.** First-Come First-Served is starvation-free: processes are served strictly in arrival order, so every process eventually reaches the front of the queue.
 
@@ -2150,6 +2265,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Aging** = gradually raising the priority of a process that has waited long; it removes starvation from priority-based schemes.
    - FCFS weakness: **convoy effect** and high average waiting time; RR weakness: context-switch overhead.
 
+   </blockquote>
    </details>
 
 59. **Dispatcher is responsible for:** *[nipu bhai mcq 585]*  
@@ -2162,6 +2278,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) CPU allocation.** The *dispatcher* is the OS module that actually hands the CPU to the process chosen by the short-term scheduler.
 
@@ -2190,6 +2307,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Scheduler = **decides**; dispatcher = **executes the decision**.
 
+   </blockquote>
    </details>
 
 60. **Which of the following is a major disadvantage of the round-robin scheduling algorithm?** *[nipu bhai mcq 587]*  
@@ -2202,6 +2320,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) High turnaround time for processes.** Round Robin keeps interrupting every process to give others a turn, so each process takes longer to finish overall; its average turnaround time is usually higher than SJF's.
 
@@ -2227,6 +2346,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Performance of RR depends heavily on the size of the time quantum.
    - RR does not consider priority or burst length; every process is treated the same.
 
+   </blockquote>
    </details>
 
 61. **Which of the following scheduling algorithms is used in real-time systems?** *[nipu bhai mcq 588]*  
@@ -2239,6 +2359,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Priority Scheduling.** A real-time system must finish urgent tasks before their deadlines, so its scheduler always runs the most urgent (highest-priority) task first and lets it preempt less urgent work.
 
@@ -2265,6 +2386,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RM is the best **static**-priority method; EDF is the best **dynamic**-priority method and can use up to 100% of the CPU.
    - Problem of priority scheduling: **starvation** of low-priority processes; cure: **aging** (slowly raising the priority of a waiting process).
 
+   </blockquote>
    </details>
 
 62. **Which of the following is a feature of the "multilevel queue scheduling" algorithm?** *[nipu bhai mcq 588]*  
@@ -2277,6 +2399,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Processes are divided into multiple queues based on priority.** In multilevel queue (MLQ) scheduling, the ready queue is split into several separate queues, and each process is placed in one of them by its priority or type.
 
@@ -2306,6 +2429,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - In MLFQ a process that uses too much CPU is moved **down**; a process that waits too long is moved **up** (aging).
 
+   </blockquote>
    </details>
 
 63. **Which is NOT a valid process state?** *[nipu bhai mcq 590]*  
@@ -2318,6 +2442,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Compiling.** Compiling is a job that a program (the compiler) does; it is not one of the states an operating system uses to track a process.
 
@@ -2347,6 +2472,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A process can go to **Running only from Ready**.
    - The OS keeps each process's state in its **PCB** (Process Control Block).
 
+   </blockquote>
    </details>
 
 64. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
@@ -2367,6 +2493,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options. The average waiting time is 7.5 ms.** In FCFS the processes simply run in arrival order (P1, P2, P3, P4), and the waits add up to 30 ms for 4 processes.
 
@@ -2399,6 +2526,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FCFS suffers from the **convoy effect**: short jobs wait behind a long job.
    - Turnaround Time = Completion Time − Arrival Time; Response Time = First CPU time − Arrival Time.
 
+   </blockquote>
    </details>
 
 65. **Which system call creates the new process in Linux?** *[nipu bhai mcq 580]*  
@@ -2411,6 +2539,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Fork.** In Linux and other UNIX systems, the `fork()` system call creates a new process (the *child*) that is an almost exact copy of the calling process (the *parent*).
 
@@ -2443,6 +2572,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A child whose parent has not called `wait()` after it ends is a **zombie**; a child whose parent died first is an **orphan** (adopted by `init`/`systemd`).
    - Windows uses `CreateProcess()` instead of `fork()`.
 
+   </blockquote>
    </details>
 
 ## Virtual Memory & Paging (59)
@@ -2457,6 +2587,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Excessive paging that degrades performance.** Thrashing happens when the system spends more time moving pages between RAM and disk than running the actual programs.
 
@@ -2481,6 +2612,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
      - Reduce multiprogramming, add more RAM, use local page replacement.
    - Thrashing is explained by the **locality of reference** principle.
 
+   </blockquote>
    </details>
 
 2. **Which memory management technique divides memory into fixed-size blocks?** *[nipu bhai mcq clouditorg exam]*  
@@ -2493,6 +2625,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Paging.** Paging splits a process's logical memory into fixed-size blocks called *pages* and physical memory into blocks of the same size called *frames*.
 
@@ -2517,6 +2650,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Logical address in paging = page number (p) + page offset (d).
    - Internal fragmentation in paging is at most one page minus one byte, on the last page of a process.
 
+   </blockquote>
    </details>
 
 3. **The address generated by the CPU, which is mapped to a physical address at run time, is also known as a:** *[nipu bhai mcq clouditorg exam]*  
@@ -2529,6 +2663,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Virtual address.** The address the CPU produces is called a *logical address*; when it is mapped to a physical address at run time it is usually called a *virtual address*.
 
@@ -2552,6 +2687,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Set of all logical addresses = **logical address space**; set of all physical addresses = **physical address space**.
    - The user program can never see physical addresses directly.
 
+   </blockquote>
    </details>
 
 4. **Which hardware unit translates virtual addresses into physical addresses while a program is running?** *[nipu bhai mcq clouditorg exam]*  
@@ -2564,6 +2700,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Memory Management Unit (MMU).** The MMU is the hardware device that converts every virtual (logical) address made by the CPU into a physical RAM address while the program runs.
 
@@ -2585,6 +2722,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **TLB** (Translation Lookaside Buffer) is a cache inside the MMU that stores recent page-to-frame translations.
    - Translation at run time = **execution-time binding**; it lets the OS move a process in memory.
 
+   </blockquote>
    </details>
 
 5. **In paging, physical memory is divided into fixed-size blocks called ______, and logical memory is divided into blocks of the same size called ______.** *[nipu bhai mcq clouditorg exam]*  
@@ -2597,6 +2735,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) frames, pages.** In paging, physical memory (RAM) is cut into fixed-size blocks called **frames**, and a process's logical memory is cut into blocks of the same size called **pages**.
 
@@ -2619,6 +2758,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Paging removes **external** fragmentation but can leave **internal** fragmentation in the last page.
    - Backing store (disk) is divided into blocks of the same size as frames.
 
+   </blockquote>
    </details>
 
 6. **In demand paging, the lazy swapper brings a page into memory:** *[nipu bhai mcq clouditorg exam]*  
@@ -2631,6 +2771,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Only when that page is actually needed.** A lazy swapper never brings a page into memory unless the running program actually asks for it.
 
@@ -2656,6 +2797,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Effective access time = (1 − p) × memory access + p × page-fault service time, where p is the page-fault rate.
    - Demand paging works well because of **locality of reference**.
 
+   </blockquote>
    </details>
 
 7. **Which page replacement algorithm replaces the page that has not been used for the longest period of time?** *[nipu bhai mcq clouditorg exam]*  
@@ -2668,6 +2810,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) LRU.** Least Recently Used replaces the page whose last use is furthest in the past, that is, the page that has not been used for the longest time.
 
@@ -2694,6 +2837,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **LFU** removes the page with the smallest use count; **MFU** removes the page with the largest use count.
    - **Second-chance (Clock)** algorithm is a cheap approximation of LRU using a reference bit.
 
+   </blockquote>
    </details>
 
 8. **Why is the Optimal page replacement algorithm considered the best?** *[nipu bhai mcq clouditorg exam]*  
@@ -2706,6 +2850,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) It replaces the page that will not be used for the longest time in future.** By throwing out the page needed farthest in the future, the Optimal algorithm causes the fewest possible page faults for any reference string.
 
@@ -2724,6 +2869,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Example: for 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 with 3 frames, Optimal gives 7 faults, LRU gives 9 and FIFO gives 10.
    - Optimal is mainly used in comparison studies and exam calculations.
 
+   </blockquote>
    </details>
 
 9. **Which is a disadvantage of FIFO page replacement?** *[nipu bhai mcq clouditorg exam]*  
@@ -2736,6 +2882,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Suffers from Belady's Anomaly.** With FIFO page replacement, giving a process **more** frames can sometimes cause **more** page faults; this odd result is called Belady's anomaly.
 
@@ -2756,6 +2903,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Belady's anomaly was found by **László Bélády** in 1969.
    - FIFO advantage: easy to understand and to program; low overhead.
 
+   </blockquote>
    </details>
 
 10. **Paging divides memory into** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2768,6 +2916,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Fixed-size blocks.** Paging cuts logical memory into fixed-size *pages* and physical memory into *frames* of exactly the same size.
 
@@ -2786,6 +2935,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Segmented paging combines both: each segment is itself divided into pages.
    - Page size is a power of 2, so splitting an address into page number and offset is just splitting its bits.
 
+   </blockquote>
    </details>
 
 11. **The reference string 7,0,1,2,0,3,0,4,2,3,0,3,2 is processed with 3 frames using LRU. The number of page faults is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -2798,6 +2948,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 9.** Simulating LRU with 3 frames on the string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2 gives 9 page faults and 4 hits.
 
@@ -2837,6 +2988,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Hit ratio = hits / total references = 4 / 13 here.
    - Optimal ≤ LRU in faults for any string; LRU and Optimal never show Belady's anomaly.
 
+   </blockquote>
    </details>
 
 12. **TLB access 10 ns, memory access 80 ns, TLB hit ratio 90%. The effective memory access time is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -2849,6 +3001,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 98 ns.** A TLB hit costs one TLB lookup plus one memory access (90 ns); a TLB miss costs the TLB lookup plus two memory accesses (170 ns); weighting them by 90% and 10% gives 98 ns.
 
@@ -2883,6 +3036,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Higher hit ratio → EMAT moves closer to c + m.
    - With a k-level page table, a miss costs c + (k + 1)m.
 
+   </blockquote>
    </details>
 
 13. **32-bit virtual addresses, 8 KB pages, 4-byte page table entries, single-level page table. The page table size is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -2895,6 +3049,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2 MB.** The page table needs one entry per virtual page: 2^32 / 2^13 = 2^19 entries, and 2^19 × 4 bytes = 2^21 bytes = 2 MB.
 
@@ -2925,6 +3080,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Large page tables are reduced with **multilevel (hierarchical) paging**, **hashed page tables** or **inverted page tables** (one entry per physical frame).
    - 2^10 = 1 K, 2^20 = 1 M, 2^30 = 1 G.
 
+   </blockquote>
    </details>
 
 14. **The first-fit. best-fit and the worst-fit algorithm can be used for** *[nipu bhai mcq 571]*  
@@ -2937,6 +3093,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Contiguous allocation of memory.** First-fit, best-fit and worst-fit are rules for choosing a free hole when each process must get one continuous block of memory.
 
@@ -2965,6 +3122,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - External fragmentation is fixed by **compaction** (moving processes together) or avoided by **paging**.
    - Fixed partitioning causes **internal** fragmentation; variable partitioning causes **external** fragmentation.
 
+   </blockquote>
    </details>
 
 15. **____ Address is an actual location in main memory whereas ____ address is a reference to a memory location.** *[nipu bhai mcq 554]*  
@@ -2977,6 +3135,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Physical address and virtual address.** A physical address is the real location of a byte in main memory, while a virtual (logical) address is only a reference that the program uses and that must be translated.
 
@@ -2999,6 +3158,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Logical and physical addresses are **the same** with compile-time and load-time binding; they **differ** with execution-time binding.
 
+   </blockquote>
    </details>
 
 16. **Which of the following binding methods generated identical logical and physical addresses?** *[nipu bhai mcq 574]*  
@@ -3015,6 +3175,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1 and 2 only.** Compile-time and load-time binding produce identical logical and physical addresses; only execution-time binding makes them different.
 
@@ -3039,6 +3200,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Most modern operating systems use **execution-time binding**; it needs hardware support (MMU, relocation register).
 
+   </blockquote>
    </details>
 
 17. **A system contains 16 MB of primary memory and fixed partitions, all of the size 65536 bytes What is the minimum number of bits needed in an entry in the process table to record all of the partitions.** *[nipu bhai mcq 574]*  
@@ -3051,6 +3213,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 8 bits.** 16 MB divided into 64 KB partitions gives 2^24 / 2^16 = 2^8 = 256 partitions, and 8 bits are enough to number 256 partitions.
 
@@ -3077,6 +3240,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - In this system, the limit register needs 16 bits and a full physical address needs 24 bits (8 for partition + 16 for offset).
    - Fixed partitioning suffers from **internal fragmentation** (unused space inside a partition) and limits the degree of multiprogramming to the number of partitions.
 
+   </blockquote>
    </details>
 
 18. **Consider an address of 16 bit, with 4 bit as segment number, then maximum possible segment size is** *[nipu bhai mcq 575]*  
@@ -3089,6 +3253,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 4096.** Of the 16 address bits, 4 select the segment, so the remaining 12 bits form the offset, and 2^12 = 4096 is the largest possible segment size.
 
@@ -3115,6 +3280,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Physical address = base + offset, but only if offset < limit; otherwise a trap (segmentation fault).
    - Segmentation has variable-size segments, so it causes **external** fragmentation but no internal fragmentation.
 
+   </blockquote>
    </details>
 
 19. **Consider the 23 bit logical address specified as** *[nipu bhai mcq 576]*  
@@ -3132,6 +3298,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 256 K words.** The segment number takes 5 of the 23 bits, so the page and word fields together (9 + 9 = 18 bits) address one segment, and 2^18 words = 256 K words.
 
@@ -3156,6 +3323,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - In segmented paging each segment has its own page table, which removes external fragmentation of segments.
    - Quick powers: 2^16 = 64 K, 2^17 = 128 K, 2^18 = 256 K, 2^19 = 512 K, 2^20 = 1 M.
 
+   </blockquote>
    </details>
 
 20. **LRU stands for:** *[nipu bhai mcq 587]*  
@@ -3168,6 +3336,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Least Recently Used.** LRU is a page replacement algorithm that removes the page which has not been used for the longest time.
 
@@ -3193,6 +3362,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - LRU can be implemented with a **counter** (time of last use) per page or a **stack** of page numbers; the Clock (second-chance) algorithm approximates it.
    - LRU is also widely used for cache replacement.
 
+   </blockquote>
    </details>
 
 21. **A FIFO replacement algorithm associates with each page the** *[nipu bhai mcq 570]*  
@@ -3205,6 +3375,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) time it was brought into memory.** FIFO needs to know which page entered memory first, so it links each page with its loading time (or simply keeps pages in a queue in loading order).
 
@@ -3226,6 +3397,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FIFO suffers from **Belady's anomaly** (more frames can give more faults).
    - Second-chance (Clock) improves FIFO by giving a page with reference bit = 1 another chance.
 
+   </blockquote>
    </details>
 
 22. **If there are 32 segments, each of size 1 K bytes, then the logical address should have** *[nipu bhai mcq 572]*  
@@ -3238,6 +3410,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 15 bits.** 5 bits are needed to choose one of 32 segments and 10 bits to choose one of the 1024 bytes inside a 1 KB segment, so the logical address needs 5 + 10 = 15 bits.
 
@@ -3266,6 +3439,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Physical address = base (from the segment table) + offset, if offset < limit.
    - 2^10 = 1 K, 2^5 = 32, 2^15 = 32 K.
 
+   </blockquote>
    </details>
 
 23. **Consider a system with 80% hit ratio, 50 ns time search the associative registers, 750 ns to access memory. Find the effective access time.** *[nipu bhai mcq 575]*  
@@ -3278,6 +3452,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 950 ns.** A hit costs 50 + 750 = 800 ns, a miss costs 50 + 750 + 750 = 1550 ns, and 0.8 × 800 + 0.2 × 1550 = 640 + 310 = 950 ns.
 
@@ -3309,6 +3484,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - If the TLB and memory are searched in parallel, do not add the TLB time on a miss.
    - Higher hit ratio → lower EAT.
 
+   </blockquote>
    </details>
 
 24. **In pages memory, the page hit ratio is unity. The time required to access a page in primary memory is 20 ns, then the average time required to access page is** *[nipu bhai mcq 577]*  
@@ -3321,6 +3497,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 20 ns.** A hit ratio of unity (1, i.e. 100%) means every page access is a hit, so the average access time is exactly the primary-memory access time, 20 ns.
 
@@ -3343,6 +3520,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - For demand paging: EAT = (1 − p) × memory time + p × page-fault service time, where p is the page-fault rate.
    - Even a tiny page-fault rate makes EAT much larger, because a page fault (disk access) takes milliseconds while memory takes nanoseconds.
 
+   </blockquote>
    </details>
 
 25. **The minimum number of page frames that must be allocated to a running process in a virtual memory environment is determined by ____________** *[nipu bhai mcq 586]*  
@@ -3355,6 +3533,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) the instruction set architecture.** The minimum number of frames a process must get equals the largest number of pages one machine instruction can touch, and that depends on the instruction set.
 
@@ -3374,6 +3553,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Global replacement** can take a frame from any process; **local replacement** only from the process's own frames.
    - Giving a process fewer frames than it actively needs leads to **thrashing**.
 
+   </blockquote>
    </details>
 
 26. **Example 1: Determine the page faults when FIFO is applied to the following string with 3 frames 2, 4, 3, 1, 5, 3, 2, 5, 3, 1, 4, 2** *[nipu bhai mcq 569]*  
@@ -3388,6 +3568,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 10.** FIFO (First In, First Out) always throws out the page that came into memory first. With 3 frames, this string gives 10 page faults and only 2 hits.
 
@@ -3423,6 +3604,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Optimal: remove the page that will not be used for the longest time in the future; gives the fewest faults.
    - Hit ratio = hits / total references (here 2/12).
 
+   </blockquote>
    </details>
 
 27. **Virtual memory is** *[nipu bhai mcq 570]*  
@@ -3435,6 +3617,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) An illusion of an extremely large memory.** Virtual memory is a technique that makes each program feel it has a very large main memory, even though the real RAM is small.
 
@@ -3455,6 +3638,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Too many page faults → **thrashing**.
    - Drawback: disk is slow, so heavy use of virtual memory slows the system.
 
+   </blockquote>
    </details>
 
 28. **Page fault occurs when** *[nipu bhai mcq 570], [nipu bhai mcq 585]*  
@@ -3467,6 +3651,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The page is not in main memory.** A page fault is raised when a program uses a page that is valid but is not loaded in RAM at that moment.
 
@@ -3488,6 +3673,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Very frequent page faults → **thrashing**.
    - With demand paging, the first use of every page is always a fault.
 
+   </blockquote>
    </details>
 
 29. **Which of the following page replacement algorithms suffers from Belady's Anomaly?** *[nipu bhai mcq 570], [nipu bhai mcq 571]*  
@@ -3500,6 +3686,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) FIFO.** Belady's anomaly means that giving a process *more* frames can produce *more* page faults. FIFO can show this, but Optimal and LRU never do.
 
@@ -3527,6 +3714,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Classic string: 1 2 3 4 1 2 5 1 2 3 4 5 → FIFO: 3 frames = 9 faults, 4 frames = 10 faults.
 
+   </blockquote>
    </details>
 
 30. **The page replacement policy that sometimes leads to more page faults when the size of the memory is increased is** *[nipu bhai mcq 571]*  
@@ -3539,6 +3727,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) FIFO.** The situation where more memory (more frames) leads to more page faults is called *Belady's anomaly*, and FIFO is the policy that shows it.
 
@@ -3556,6 +3745,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Stack property: pages in memory with n frames ⊆ pages in memory with n+1 frames.
    - Not every string shows the anomaly under FIFO; only some do.
 
+   </blockquote>
    </details>
 
 31. **Overlay is** *[nipu bhai mcq 571]*  
@@ -3568,6 +3758,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A single contiguous memory that was used in the olden days for running large programs by swapping.** Overlaying is an old technique that lets a program larger than memory run by keeping only the needed part in one memory area and swapping other parts into the same area when required.
 
@@ -3587,6 +3778,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Classic example: two-pass assembler — Pass 1 and Pass 2 share the same area; symbol table and common routines stay loaded.
    - Replaced in modern systems by **virtual memory**, which does the same job automatically.
 
+   </blockquote>
    </details>
 
 32. **Fragmentation is** *[nipu bhai mcq 571]*  
@@ -3599,6 +3791,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Fragments of memory words unused in a page.** Fragmentation means memory that is wasted because it cannot be used. In paging, the unused words left inside a page are exactly such waste.
 
@@ -3625,6 +3818,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Cure for external fragmentation: **compaction** or paging.
    - Average internal waste in paging ≈ half a page per process.
 
+   </blockquote>
    </details>
 
 33. **In partitioned memory allocation scheme, the** *[nipu bhai mcq 572]*  
@@ -3637,6 +3831,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Superiority of the first fit and best-fit algorithms depend on the sequence of memory requests.** Neither algorithm wins every time; which one is better depends on the order and sizes of the requests.
 
@@ -3662,6 +3857,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - All of them suffer from **external fragmentation**.
 
+   </blockquote>
    </details>
 
 34. **In a paged segmented scheme of memory management, the segment table itself must have a page table because** *[nipu bhai mcq 572]*  
@@ -3674,6 +3870,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) The segment table is often too large to fit in one page.** When the segment table grows bigger than one page, it cannot be kept as one contiguous block, so the segment table itself is split into pages and needs its own page table.
 
@@ -3691,6 +3888,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Logical address in segmentation + paging: (segment no., page no., offset).
    - Intel x86 (protected mode) combined segmentation with paging.
 
+   </blockquote>
    </details>
 
 35. **Locality of reference implies that the page reference being made by a process** *[nipu bhai mcq 573]*  
@@ -3703,6 +3901,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Is likely to be one of the pages used in the last few page references.** Locality of reference says a program tends to keep using the same small set of pages for a while, so the next reference is very likely to be a recently used page.
 
@@ -3724,6 +3923,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - If the frames given are smaller than the working set (locality), the process **thrashes**.
    - Loops and arrays show strong locality; random jumps (like linked lists spread in memory) show weak locality.
 
+   </blockquote>
    </details>
 
 36. **Dirty bit for a page in a page table** *[nipu bhai mcq 573]*  
@@ -3736,6 +3936,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Helps avoid unnecessary writes on a paging device.** The dirty bit tells the OS whether a page was changed after it was loaded. If it was not changed, the page can be thrown away without writing it back to disk.
 
@@ -3760,6 +3961,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Protection | Read / write / execute rights |
    | Caching disabled | Do not cache this page (used for device memory) |
 
+   </blockquote>
    </details>
 
 37. **Suppose that a certain computer will paged virtual memory has 4 KB pages, a 32-bit byte- addressable virtual address space and, 30 bit byte-addressable physical address space. The system manages an inverted page table. Where each entry includes the page number plus 12 overhead bits. How big is the basic inverted page table including page number and overhead bits?** *[nipu bhai mcq 573]*  
@@ -3772,6 +3974,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2^20 B.** An inverted page table has one entry per physical frame. There are 2^18 frames and each entry is 32 bits (4 bytes), so the table is 2^18 × 4 = 2^20 bytes.
 
@@ -3798,6 +4001,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Saves memory, but lookup needs a **search**, so hashing and a TLB are used.
    - Sharing pages is harder, since each frame has only one entry.
 
+   </blockquote>
    </details>
 
 38. **Which of the following statements is true?** *[nipu bhai mcq 574]*  
@@ -3810,6 +4014,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Paging is faster than segmentation.** Standard comparisons (for example, GeeksforGeeks' paging vs segmentation table) list paging as faster, because fixed-size pages make address translation and memory allocation simple.
 
@@ -3833,6 +4038,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Speed | Faster | Slower |
    | Address | page no. + offset | segment no. + offset |
 
+   </blockquote>
    </details>
 
 39. **Consider a paging system with 16 MB of physical memory, 256 pages of logical address space and a page size of 1 KB.** *[nipu bhai mcq 574]*  
@@ -3847,6 +4053,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 18 bits.** The logical address space is 256 pages × 1 KB = 2^8 × 2^10 = 2^18 bytes, so 18 bits are needed to address every byte.
 
@@ -3870,6 +4077,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Page size = frame size, so the **offset bits are the same** in both addresses.
    - Number of frames = physical memory / frame size (here 2^24 / 2^10 = 2^14 frames).
 
+   </blockquote>
    </details>
 
 40. **A page frame needed how many memory space?** *[nipu bhai mcq 575]*  
@@ -3882,6 +4090,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1 KB.** This question follows the previous one, where the page size is 1 KB. A page frame is always the same size as a page, so each frame needs 1 KB of memory.
 
@@ -3901,6 +4110,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Number of pages = logical memory / page size.
    - Bigger pages → smaller page table but more internal fragmentation.
 
+   </blockquote>
    </details>
 
 41. **In a simple paging system with 2^24 bytes of physical memory, 256 pages of logical address space, and a page size of 2^10 bytes, how many bits are in logical address.** *[nipu bhai mcq 575]*  
@@ -3913,6 +4123,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 18.** The logical address space is 256 pages × 2^10 bytes = 2^8 × 2^10 = 2^18 bytes, so the logical address has 18 bits.
 
@@ -3936,6 +4147,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Offset bits are the same in both, because page size = frame size.
    - Page table entries = number of pages (here 256); each entry holds a frame number (here 14 bits).
 
+   </blockquote>
    </details>
 
 42. **Assume a machine with 64 MB physical memory and 32 bits virtual address space. If the page size is 4 KB, what is the approximate size of the page table?** *[nipu bhai mcq 575]*  
@@ -3948,6 +4160,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2 MB.** The page table has 2^20 entries, and each entry needs a 14-bit frame number (about 2 bytes). So the size is about 2^20 × 2 B = 2 MB.
 
@@ -3971,6 +4184,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Entry size ≥ frame number bits = log₂(physical memory / page size), plus any control bits.
    - Large page tables are reduced with **multi-level paging**, **hashed** or **inverted** page tables.
 
+   </blockquote>
    </details>
 
 43. **On a system using simple segmentation, following is the segment table:** *[nipu bhai mcq 576]*  
@@ -3991,6 +4205,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 720.** Logical address 3.222 means segment 3, offset 222. Segment 3 has base 498 and length 302. Since 222 < 302, the address is valid, and the physical address = 498 + 222 = 720.
 
@@ -4017,6 +4232,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Segment table registers: **STBR** (base of table) and **STLR** (number of segments).
    - Segmentation gives external fragmentation, but no internal fragmentation.
 
+   </blockquote>
    </details>
 
 44. **Consider virtual address space of 32 bits and page size is of 4 KB. Consider RAM of 128 KB. Then what will be ratio of page table and inverted page table size if each entry in both is of 4 B?** *[nipu bhai mcq 576]*  
@@ -4029,6 +4245,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2^15 : 1.** The normal page table has 2^20 entries (one per virtual page), while the inverted page table has only 2^5 entries (one per frame). With the same entry size, the ratio is 2^20 : 2^5 = 2^15 : 1.
 
@@ -4053,6 +4270,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Inverted table saves space but needs a search; hashing and a TLB speed it up.
    - When entry sizes are equal, the ratio is simply pages : frames.
 
+   </blockquote>
    </details>
 
 45. **On s system using paging and segmentation, the virtual address space consists of up to 8 segments where each segment can be upto 2^29 bytes long. The hard ware pages each segment into 256 bytes pages. How many bits in the virtual address specify the page number?** *[nipu bhai mcq 576]*  
@@ -4065,6 +4283,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 21.** Each segment can be 2^29 bytes, and each page is 256 = 2^8 bytes, so one segment has 2^29 / 2^8 = 2^21 pages. Picking one of 2^21 pages needs 21 bits.
 
@@ -4091,6 +4310,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Offset bits = log₂(page size).
    - Each segment has its **own page table**; the segment table entry points to it.
 
+   </blockquote>
    </details>
 
 46. **Match List-I with List-II select the correct answer using the codes given below the lists:** *[nipu bhai mcq 577], [nipu bhai mcq 555]*  
@@ -4112,6 +4332,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A-3, B-1, C-4, D-2.** Next fit continues from where it stopped last time, the buddy system splits memory into small blocks, best fit is fastest when holes are sorted by size, and first fit is fastest when holes are sorted by address.
 
@@ -4134,6 +4355,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - First fit: fastest in general. Best fit: smallest leftover holes. Worst fit: largest leftover hole.
    - Variable partitioning methods suffer from **external fragmentation**.
 
+   </blockquote>
    </details>
 
 47. **Thrashing** *[nipu bhai mcq 579]*  
@@ -4146,6 +4368,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Implies excessive page I/O.** Thrashing is the state where the system spends most of its time moving pages between RAM and disk instead of doing useful work.
 
@@ -4165,6 +4388,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Solutions: **working set model**, **page fault frequency (PFF)** control, local page replacement, suspending some processes, adding RAM.
    - If the frames given < the process's locality (working set) → thrashing.
 
+   </blockquote>
    </details>
 
 48. **On a system the average process size be 128 KB and each page entry requires 8 bytes then what will be the optimal page size.** *[nipu bhai mcq 579]*  
@@ -4177,6 +4401,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1448 bytes.** The page size that gives the least overhead is $p = \sqrt{2se}$. With s = 128 KB and e = 8 bytes, $p = \sqrt{2 \times 2^{17} \times 2^3} = \sqrt{2^{21}} = 2^{10}\sqrt{2} \approx 1448$ bytes.
 
@@ -4201,6 +4426,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Large pages: smaller page table, faster disk transfer, more internal fragmentation.
    - Average internal fragmentation per process = half a page.
 
+   </blockquote>
    </details>
 
 49. **Thrashing is caused by:** *[nipu bhai mcq 586]*  
@@ -4213,6 +4439,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Too many processes.** Thrashing is *caused* by a very high degree of multiprogramming: so many processes are in memory that none of them gets enough frames. "Excessive paging" is what thrashing *is*, not what causes it.
 
@@ -4235,6 +4462,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Fix: **working set model**, **page fault frequency** control, reduce multiprogramming, add RAM.
    - Local page replacement limits thrashing to one process; global replacement can spread it.
 
+   </blockquote>
    </details>
 
 50. **Paging eliminates:** *[nipu bhai mcq 586]*  
@@ -4247,6 +4475,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) External fragmentation.** In paging, memory is split into equal frames, and any free frame can hold any page, so scattered free holes are never a problem. But the last page of a process may be partly empty, so internal fragmentation still exists.
 
@@ -4271,6 +4500,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Compaction** is another way to solve external fragmentation, but it is slow.
 
+   </blockquote>
    </details>
 
 51. **Segmentation allows:** *[nipu bhai mcq 587]*  
@@ -4283,6 +4513,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Variable-size memory allocation.** Segmentation divides a program into logical parts (segments) of different sizes, and each segment gets exactly as much memory as it needs.
 
@@ -4302,6 +4533,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Address check: offset must be < limit, otherwise a trap (segmentation fault).
    - Segments make **sharing and protection** easy (for example, a read-only code segment).
 
+   </blockquote>
    </details>
 
 52. **Optimal page replacement needs:** *[nipu bhai mcq 587]*  
@@ -4314,6 +4546,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Future knowledge.** The Optimal algorithm replaces the page that will not be used for the longest time in the future, so it must know the future page references.
 
@@ -4337,6 +4570,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Optimal gives the **minimum** page faults for any string and frame count.
 
+   </blockquote>
    </details>
 
 53. **Which of the following is an advantage of using virtual memory?** *[nipu bhai mcq 587]*  
@@ -4349,6 +4583,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Greater program size than physical memory.** Virtual memory lets a program run even when it is larger than the RAM, because only the parts in use need to be in RAM; the rest stays on disk.
 
@@ -4365,6 +4600,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Implemented by **demand paging** or demand segmentation.
    - Missing page → **page fault** → OS loads it from disk.
 
+   </blockquote>
    </details>
 
 54. **Which page replacement algorithm suffers from Belady's anomaly?** *[nipu bhai mcq 587]*  
@@ -4377,6 +4613,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) FIFO.** With FIFO, giving a process more frames can sometimes increase the number of page faults. This strange effect is called Belady's anomaly.
 
@@ -4393,6 +4630,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Not shown by **LRU** and **Optimal** (stack algorithms).
    - Stack property: pages in memory with n frames ⊆ pages in memory with n+1 frames.
 
+   </blockquote>
    </details>
 
 55. **Which of the following is NOT a page replacement algorithm?** *[nipu bhai mcq 587]*  
@@ -4405,6 +4643,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Round Robin.** Round Robin is a *CPU scheduling* algorithm. It decides which process gets the CPU next; it does not decide which page to remove from memory.
 
@@ -4428,6 +4667,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FIFO appears in both lists (as FIFO for pages and FCFS for CPU), but Round Robin is only for CPU scheduling.
    - Round Robin is preemptive and is used in time-sharing systems.
 
+   </blockquote>
    </details>
 
 56. **Which of the following is NOT a form of memory management?** *[nipu bhai mcq 588]*  
@@ -4440,6 +4680,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Preemption.** Preemption is a CPU scheduling idea, not a way of managing memory.
 
@@ -4462,6 +4703,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Paging causes *internal* fragmentation; segmentation causes *external* fragmentation.
 
+   </blockquote>
    </details>
 
 57. **Which of the following are valid memory management techniques?** *[nipu bhai mcq 588]*  
@@ -4474,6 +4716,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Contiguous allocation, paging and segmentation are all standard memory management techniques.
 
@@ -4500,6 +4743,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Compaction** fixes external fragmentation by sliding used blocks together.
    - Placement strategies for variable partitions: first fit, best fit, worst fit (first fit is usually fastest).
 
+   </blockquote>
    </details>
 
 58. **Which of the following is/are advantages of virtual memory ?** *[nipu bhai mcq 751]*  
@@ -4512,6 +4756,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Programs larger than the physical memory size can be run.** This is the classic, defining advantage of virtual memory.
 
@@ -4532,6 +4777,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The hardware that translates virtual to physical addresses is the **MMU** (Memory Management Unit).
    - In GATE CS 1999 the answer to the same idea was "protected address spaces **and** larger programs".
 
+   </blockquote>
    </details>
 
 59. **Which algorithm replaces the page that has not been used for the longest time?** *[nipu bhai mcq 764]*  
@@ -4544,6 +4790,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) LRU.** LRU (Least Recently Used) removes the page whose last use is furthest in the past.
 
@@ -4571,6 +4818,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Optimal gives the fewest faults but cannot be built, because the future is unknown; it is used as a benchmark.
    - LRU and Optimal are **stack algorithms**, so they never show Belady's anomaly.
 
+   </blockquote>
    </details>
 
 ## OS Concepts & Multiprogramming (55)
@@ -4585,6 +4833,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) System calls.** A system call is not a service by itself; it is the *doorway* a program uses to ask the OS for a service.
 
@@ -4601,6 +4850,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - System call types: process control (`fork`, `exit`), file management (`open`, `read`), device management, information maintenance (`getpid`, `time`), communication (`pipe`), protection (`chmod`).
    - A system call switches the CPU from **user mode** to **kernel mode**.
 
+   </blockquote>
    </details>
 
 2. **Which of the following best describes an operating system?** *[nipu bhai mcq clouditorg exam]*  
@@ -4613,6 +4863,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Software that acts as an interface between the user and the computer hardware.** That is the standard textbook definition of an operating system.
 
@@ -4630,6 +4881,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Kernel** = core of the OS; **shell** = command interpreter between user and kernel.
    - First OS for PCs from Microsoft: MS-DOS; Linux kernel was created by Linus Torvalds (1991).
 
+   </blockquote>
    </details>
 
 3. **When a computer is powered on, the bootstrap program that starts it is usually stored in:** *[nipu bhai mcq clouditorg exam]*  
@@ -4642,6 +4894,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ROM or EEPROM (firmware).** The bootstrap program must still be there after power is switched off, so it lives in non-volatile memory.
 
@@ -4659,6 +4912,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Cold boot** = starting from power-off; **warm boot** = restart without cutting power.
    - ROM, PROM, EPROM, EEPROM, flash = non-volatile; RAM, cache, registers = volatile.
 
+   </blockquote>
    </details>
 
 4. **Which part of the operating system is loaded into memory first during booting and stays there for the whole session?** *[nipu bhai mcq clouditorg exam]*  
@@ -4671,6 +4925,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Kernel.** The kernel is the first part of the OS loaded during booting, and it stays in main memory until the computer shuts down.
 
@@ -4690,6 +4945,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel types: **monolithic** (Linux), **microkernel** (MINIX, QNX), **hybrid** (Windows NT, macOS XNU), exokernel, nanokernel.
    - In Linux the kernel file is usually `vmlinuz`; the first user process is `init`/`systemd` (PID 1).
 
+   </blockquote>
    </details>
 
 5. **A user program asks the operating system for a service, such as reading a file, through a:** *[nipu bhai mcq clouditorg exam]*  
@@ -4702,6 +4958,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) System call.** A system call is how a running program asks the operating system to do something for it, such as reading a file.
 
@@ -4726,6 +4983,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A system call is triggered by a **software interrupt / trap** instruction.
    - **API** (e.g. POSIX, Win32) is the library layer programmers call; it makes the system call underneath.
 
+   </blockquote>
    </details>
 
 6. **In which type of kernel are most operating system services run in a separate address space from the core kernel?** *[nipu bhai mcq clouditorg exam]*  
@@ -4738,6 +4996,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Microkernel.** A microkernel keeps only the bare minimum inside the kernel and runs most OS services as separate programs in user space.
 
@@ -4763,6 +5022,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Hybrid kernel** mixes both: Windows NT/10, macOS (XNU).
 
+   </blockquote>
    </details>
 
 7. **The program that reads and interprets the commands typed by a user is called the:** *[nipu bhai mcq clouditorg exam]*  
@@ -4775,6 +5035,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Shell.** The shell is the command interpreter: it reads what the user types and gets the kernel to carry it out.
 
@@ -4792,6 +5053,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **shell script** is a file of shell commands run together.
    - Program build chain: **compiler → assembler → linker → loader**.
 
+   </blockquote>
    </details>
 
 8. **In a batch operating system:** *[nipu bhai mcq clouditorg exam]*  
@@ -4804,6 +5066,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Users prepare jobs offline and submit them to an operator, with no direct interaction.** This is exactly how a batch operating system works.
 
@@ -4829,6 +5092,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Main drawback of batch: CPU sits **idle during I/O** and turnaround time is long.
 
+   </blockquote>
    </details>
 
 9. **Which type of operating system suits military and space systems, where input must be processed within a very short, fixed time?** *[nipu bhai mcq clouditorg exam]*  
@@ -4841,6 +5105,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Real-time OS.** A real-time OS is built to respond to input within a very short, guaranteed time — vital in military and space systems.
 
@@ -4862,6 +5127,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Hard real-time systems usually **avoid virtual memory** because page faults make timing unpredictable.
    - Popular RTOS names: VxWorks, QNX, FreeRTOS, RTLinux.
 
+   </blockquote>
    </details>
 
 10. **Which statement about a 64-bit operating system is correct?** *[nipu bhai mcq clouditorg exam]*  
@@ -4874,6 +5140,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It can address far more RAM than a 32-bit operating system.** A 64-bit address can name vastly more memory locations than a 32-bit one.
 
@@ -4896,6 +5163,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Windows naming: 32-bit is often written **x86**; 64-bit is **x64** or **AMD64**.
    - Unit chain: KB → MB → GB → TB → PB → EB (each step × 1024).
 
+   </blockquote>
    </details>
 
 11. **The main advantage of multiprogramming is that it:** *[nipu bhai mcq clouditorg exam]*  
@@ -4908,6 +5176,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Keeps the CPU busy by always having a job to run, increasing CPU utilization.** That is the whole reason multiprogramming exists.
 
@@ -4932,6 +5201,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Degree of multiprogramming** = number of processes in memory; it is controlled by the **long-term scheduler**.
 
+   </blockquote>
    </details>
 
 12. **The ability of a computer system to use two or more CPUs at the same time is called:** *[nipu bhai mcq clouditorg exam]*  
@@ -4944,6 +5214,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Multiprocessing.** Using two or more CPUs at the same time is called multiprocessing.
 
@@ -4964,6 +5235,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A multi-core chip (dual-core, quad-core) is multiprocessing on one chip.
    - Multiprocessing = true **parallelism**; multiprogramming on one CPU = only **concurrency** (interleaving).
 
+   </blockquote>
    </details>
 
 13. **Initial program needed for computer start-up is** *[nipu bhai mcq clouditorg exam]*  
@@ -4976,6 +5248,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Bootstrap program.** The initial program that runs when the computer is switched on is called the bootstrap program (bootstrap loader).
 
@@ -4993,6 +5266,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The boot sector of a disk is the **MBR** (Master Boot Record) or a **GPT** partition with UEFI.
    - The term "booting" itself comes from *bootstrapping*.
 
+   </blockquote>
    </details>
 
 14. **Identify one of the following which need not be part of operating system?** *[nipu bhai mcq 551]*  
@@ -5005,6 +5279,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Compiler.** A compiler is an application program that translates code; the OS does not need it to work.
 
@@ -5021,6 +5296,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Language translators: **compiler** (whole program at once, e.g. C), **interpreter** (line by line, e.g. Python), **assembler** (assembly → machine code).
    - System software = OS + utilities + translators + drivers; application software = programs for end users.
 
+   </blockquote>
    </details>
 
 15. **Which of the following is a service not supported by the operating system?** *[nipu bhai mcq 571]*  
@@ -5033,6 +5309,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Compilation.** Compiling source code is done by a compiler program, not by the operating system.
 
@@ -5049,6 +5326,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Things the OS does **not** do: compile code, edit documents, run a DBMS query engine — these are separate software.
    - Compiler converts the **whole** program at once; interpreter converts **line by line**.
 
+   </blockquote>
    </details>
 
 16. **Memory protection is normally done by the** *[nipu bhai mcq 572]*  
@@ -5061,6 +5339,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Processor and the associated hardware.** Every single memory access is checked by hardware, because software would be far too slow to check each one.
 
@@ -5078,6 +5357,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **MMU** translates logical addresses to physical addresses at run time.
    - **MPU** (Memory Protection Unit) is a simpler protection-only unit used in small embedded CPUs.
 
+   </blockquote>
    </details>
 
 17. **Kernel is:** *[nipu bhai mcq 585]*  
@@ -5090,6 +5370,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Core of OS.** The kernel is the central, most important part of the operating system.
 
@@ -5113,6 +5394,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Linux is technically only a **kernel**, written by Linus Torvalds in 1991; a full system is called a *distribution* (Ubuntu, Fedora).
    - Switching from user mode to kernel mode happens on a **system call, interrupt or trap**.
 
+   </blockquote>
    </details>
 
 18. **Which of the following are real-time systems?** *[nipu bhai mcq 544], [nipu bhai mcq 590]*  
@@ -5130,6 +5412,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2 and 3.** A process control system and an aircraft control system must react within strict time limits, so they are real-time systems.
 
@@ -5153,6 +5436,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Batch** examples: payroll, billing, bank statements, mailing labels.
    - **On-line / interactive** examples: railway or airline reservation, ATM, online banking.
 
+   </blockquote>
    </details>
 
 19. **Which of the following operations need not to be privileged?** *[nipu bhai mcq 551]*  
@@ -5165,6 +5449,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Read the clock.** Reading the clock cannot harm the system or other users, so it does not need to be a privileged instruction.
 
@@ -5189,6 +5474,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The **mode bit** in hardware tells the current mode: 0 = kernel, 1 = user (Silberschatz convention).
    - Going from user to kernel mode happens only through a **trap, interrupt or system call**.
 
+   </blockquote>
    </details>
 
 20. **Which of the following applications are well suited for batch processing?** *[nipu bhai mcq 553]*  
@@ -5206,6 +5492,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3 and 4 only.** Preparing pay bills and mailing addresses are large, repeated jobs with no need for an instant reply — perfect for batch processing.
 
@@ -5227,6 +5514,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Real-time jobs: process control, aircraft control, missile systems, robotics.
    - Interactive / time-sharing jobs: games, text editing, online reservation.
 
+   </blockquote>
    </details>
 
 21. **A system with multiple CPU's is called** *[nipu bhai mcq 553]*  
@@ -5239,6 +5527,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Parallel system.** A computer with two or more CPUs that work together is called a parallel system (also a multiprocessor or tightly coupled system).
 
@@ -5260,6 +5549,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Multiprocessor types: **symmetric (SMP)** — all CPUs equal; **asymmetric** — one master CPU controls the others.
    - **Graceful degradation**: the system keeps working (slower) when a part fails; **fault tolerant** systems keep working with no slowdown.
 
+   </blockquote>
    </details>
 
 22. **Which of the following features will characterize an OS as multi programmed OS?** *[nipu bhai mcq 580]*  
@@ -5276,6 +5566,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (1) and (2) only.** Several programs in memory plus switching to another program when one waits are what make an OS multiprogrammed. Feature (3) does not.
 
@@ -5298,6 +5589,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Degree of multiprogramming** = number of processes in memory; controlled by the **long-term (job) scheduler**.
    - Too high a degree of multiprogramming with virtual memory → **thrashing**.
 
+   </blockquote>
    </details>
 
 23. **Which of the following is a feature of a distributed system?** *[nipu bhai mcq 588]*  
@@ -5310,6 +5602,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Multiple independent systems coordinate together.** A distributed system is a group of separate computers that work together over a network and look like one system to the user.
 
@@ -5327,6 +5620,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Examples of distributed OS: LOCUS, Amoeba, MICROS; examples of distributed systems: the Internet, cloud services, Google search cluster.
    - **Network OS** (e.g. Windows Server) — users know which machine they are using; **distributed OS** — the machines appear as one.
 
+   </blockquote>
    </details>
 
 24. **An operating system's primary function includes which of the following?** *[nipu bhai mcq 584]*  
@@ -5339,6 +5633,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Giving a user interface, managing hardware, and tracking every byte of main memory are all functions of an operating system.
 
@@ -5366,6 +5661,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Error detection | Detect and handle hardware/software errors |
    | Accounting | Record resource usage per user |
 
+   </blockquote>
    </details>
 
 25. **Which of the following is an example of a SPOOLED device?** *[nipu bhai mcq 545]*  
@@ -5378,6 +5674,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A line printer used to print the output of a number of jobs.** A shared printer is the classic example of a spooled device.
 
@@ -5402,6 +5699,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A spooled device is a **dedicated device made to look shared** (a virtual device).
    - Spooling was first used with card readers and line printers in batch systems.
 
+   </blockquote>
    </details>
 
 26. **What is an operating system?** *[nipu bhai mcq 542]*  
@@ -5414,6 +5712,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of the mentioned.** An operating system is an interface between hardware and programs, a set of programs that manages hardware, and a provider of services to applications — all at once.
 
@@ -5433,6 +5732,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Popular OS: Windows, Linux, macOS, UNIX (desktop/server); Android, iOS (mobile).
    - The OS is the first software loaded at boot (after the bootstrap program) and the one program always running is the **kernel**.
 
+   </blockquote>
    </details>
 
 27. **How many types of the operating system are there?** *[nipu bhai mcq 542]*  
@@ -5445,6 +5745,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 7.** The commonly quoted list has seven types: Batch, Multitasking (Time-sharing), Multiprocessing, Real-time, Distributed, Network and Mobile OS.
 
@@ -5467,6 +5768,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Network | Server shares files and printers over a LAN | Novell NetWare, Windows Server |
    | Mobile | Runs phones and tablets | Android, iOS |
 
+   </blockquote>
    </details>
 
 28. **Which of the following is the feature of the operating system?** *[nipu bhai mcq 542]*  
@@ -5479,6 +5781,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Error detection, control over system performance, job accounting and coordination between software and users are all standard features of an operating system.
 
@@ -5499,6 +5802,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Job accounting, error detection, performance control
    - User interface (CLI or GUI)
 
+   </blockquote>
    </details>
 
 29. **The software that contains the core components of the operating system is called** *[nipu bhai mcq 543]*  
@@ -5511,6 +5815,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Kernel.** The kernel is the core part of the operating system; it holds the most basic services such as process, memory and device management.
 
@@ -5532,6 +5837,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The **shell** is the outer layer that takes user commands and passes them to the kernel.
 
+   </blockquote>
    </details>
 
 30. **When a computer is switched on, where is the operating system loaded?** *[nipu bhai mcq 543]*  
@@ -5544,6 +5850,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) RAM.** At start-up the OS is copied from the disk (secondary storage) into RAM (main memory), because the CPU can run only the code that is in main memory.
 
@@ -5562,6 +5869,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel starts, then the login screen or shell appears
    - **Cold boot** = start from power off; **warm boot** = restart without switching power off (e.g. Ctrl+Alt+Del)
 
+   </blockquote>
    </details>
 
 31. **The Operating System is responsible for** *[nipu bhai mcq 543]*  
@@ -5574,6 +5882,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Controlling devices, giving the user an interface to run programs and handle files, and managing files on disk are all jobs of the OS.
 
@@ -5590,6 +5899,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A **device driver** is the translator between the OS and one particular device.
    - The OS acts as a **resource manager** (shares CPU, memory, devices) and as an **extended machine** (hides hardware details behind simple calls).
 
+   </blockquote>
    </details>
 
 32. **Which of the following operating system does not interact with the computer directly, in fact in this operating system each user prepares his job in an offline device and submits it to the computer?** *[nipu bhai mcq 543]*  
@@ -5602,6 +5912,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Batch Operating System.** In a batch OS, users never talk to the computer directly; they prepare jobs offline and hand them to an operator, who runs them in groups called *batches*.
 
@@ -5620,6 +5931,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Example: IBM OS/360; payroll and bank statement processing.
    - Batch → multiprogramming (keep several jobs in memory) → time-sharing (add interaction with time slices).
 
+   </blockquote>
    </details>
 
 33. **____ Operating system is a technique that enables many people, located at various terminals, to use a particular computer system at the same time?** *[nipu bhai mcq 543]*  
@@ -5632,6 +5944,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Time-sharing Operating System.** A time-sharing OS lets many users at different terminals use one computer at the same time by giving each user a small slice of CPU time in turn.
 
@@ -5651,6 +5964,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - CPU scheduling used: **Round Robin**.
    - Examples: UNIX, Multics.
 
+   </blockquote>
    </details>
 
 34. **Which of the following Operating systems use multiple central processors to serve multiple real-time applications and multiple users?** *[nipu bhai mcq 543]*  
@@ -5663,6 +5977,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Distributed Operating System.** A distributed OS uses many separate CPUs (often in different machines) linked by a network to serve many real-time applications and many users, while looking like one single system.
 
@@ -5681,6 +5996,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Advantages: resource sharing, speed-up, reliability, easy expansion.
    - Examples: Amoeba, Plan 9, LOCUS.
 
+   </blockquote>
    </details>
 
 35. **____ is the heart of an operating system?** *[nipu bhai mcq 544]*  
@@ -5693,6 +6009,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Kernel.** The kernel is called the heart of the operating system because it controls everything else: CPU time, memory, devices and files.
 
@@ -5712,6 +6029,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel jobs: process scheduling, memory management, device drivers, file system, system calls, interrupt handling.
    - Linux is a monolithic kernel; Minix and QNX are microkernels; Windows NT and macOS are hybrid.
 
+   </blockquote>
    </details>
 
 36. **In a multiprogramming environment** *[nipu bhai mcq 545]*  
@@ -5724,6 +6042,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) More than one process resides in the memory.** Multiprogramming means the OS keeps several programs in main memory at the same time, so the CPU always has another job to run when the current one waits.
 
@@ -5743,6 +6062,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Multitasking/time-sharing = multiprogramming + time slices for quick response.
    - Multiprocessing = more than one CPU, true parallel execution.
 
+   </blockquote>
    </details>
 
 37. **Distributed systems should** *[nipu bhai mcq 553]*  
@@ -5755,6 +6075,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Aim better resource sharing.** The main reason to build a distributed system is to let users on one computer use the resources — files, printers, data, CPU power — of other computers on the network.
 
@@ -5772,6 +6093,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Communication** — users at different sites exchange data and mail.
    - Distributed = loosely coupled; examples: Amoeba, Plan 9, LOCUS.
 
+   </blockquote>
    </details>
 
 38. **Which of the following is not a function of operating system?** *[nipu bhai mcq 553]*  
@@ -5784,6 +6106,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Network management.** In the classic list of OS functions, network management is not included; it is usually done by separate network software and tools, while process, device and power management are standard OS jobs.
 
@@ -5800,6 +6123,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Core OS functions: process, memory, file, device, security, user interface.
    - Not OS functions (usual MCQ keys): virus protection (antivirus), network management, compiling programs (compiler), database management (DBMS).
 
+   </blockquote>
    </details>
 
 39. **When more than one processes are running concurrently on a system** *[nipu bhai mcq 553]*  
@@ -5812,6 +6136,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Multi programming system.** When more than one process runs concurrently — that is, several processes are in memory and the CPU switches among them — the system is a multiprogramming system.
 
@@ -5833,6 +6158,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Concurrency = dealing with many tasks at once; parallelism = doing many tasks at the same instant.
 
+   </blockquote>
    </details>
 
 40. **Consider the following statements:** *[nipu bhai mcq 554]*  
@@ -5849,6 +6175,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) S1 is true, S2 is false.** An OS is designed to make the best use of resources, but a *control program* manages the execution of **user** programs, not the system programs.
 
@@ -5866,6 +6193,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Goals: convenience (user view) and efficiency/resource utilization (system view).
    - **System programs** = utilities shipped with the OS (file manager, compiler, shell), not part of the kernel.
 
+   </blockquote>
    </details>
 
 41. **Kernel is** *[nipu bhai mcq 560]*  
@@ -5878,6 +6206,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The set of primitive functions upon which the rest of operating system functions are built up.** The kernel provides the most basic services; every other part of the OS is built on top of them.
 
@@ -5894,6 +6223,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel stays resident in RAM from boot to shutdown.
    - **Microkernel** keeps only the minimum primitives (IPC, basic scheduling, memory) in the kernel; **monolithic** kernel puts all services inside.
 
+   </blockquote>
    </details>
 
 42. **Supervisor call** *[nipu bhai mcq 560]*  
@@ -5906,6 +6236,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Privileged calls that are used to perform resource management functions, which are controlled by the operating system.** A supervisor call is the way a user program asks the OS (the "supervisor") to do a privileged job for it.
 
@@ -5922,6 +6253,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Privileged instructions (I/O, set timer, disable interrupts, change mode bit to kernel) run only in kernel mode.
    - Switching from user to kernel mode happens on a system call, an interrupt or an exception.
 
+   </blockquote>
    </details>
 
 43. **By using the specific system call, we can ____________** *[nipu bhai mcq 578]*  
@@ -5934,6 +6266,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of the mentioned.** Opening, reading and writing a file are each done through system calls — for example `open()`, `read()` and `write()` in UNIX/Linux.
 
@@ -5964,6 +6297,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Programs usually call system calls through an **API** (POSIX, Win32) rather than directly.
 
+   </blockquote>
    </details>
 
 44. **In a multiprocessing system, processes:** *[nipu bhai mcq 584]*  
@@ -5976,6 +6310,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Are executed in parallel.** A multiprocessing system has two or more CPUs (or cores), so several processes truly run at the same instant — one on each processor.
 
@@ -5997,6 +6332,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Advantages: higher throughput, reliability (*graceful degradation* when one CPU fails), economy of scale.
 
+   </blockquote>
    </details>
 
 45. **System with strict deadlines:** *[nipu bhai mcq 585]*  
@@ -6009,6 +6345,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Real-time.** A real-time operating system must finish each task within a fixed time limit (deadline); a late answer counts as a wrong answer.
 
@@ -6030,6 +6367,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - RTOS examples: VxWorks, QNX, RTLinux, FreeRTOS.
    - RTOS scheduling: priority-based preemptive, Rate Monotonic, Earliest Deadline First (EDF).
 
+   </blockquote>
    </details>
 
 46. **Which is true about the operating system kernel?** *[nipu bhai mcq 588]*  
@@ -6042,6 +6380,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It is the central control program of the system.** The kernel is the core of the OS; it controls processes, memory, devices and files, and it talks directly to the hardware.
 
@@ -6058,6 +6397,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Kernel types: monolithic (Linux), microkernel (Minix, QNX), hybrid (Windows NT, macOS).
    - A crash in kernel mode can bring down the whole system (e.g. Windows "blue screen", Linux "kernel panic").
 
+   </blockquote>
    </details>
 
 47. **Which of the following is NOT a valid OS resource?** *[nipu bhai mcq 588]*  
@@ -6070,6 +6410,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Web browser.** A web browser is an application program that the OS runs; it is not a resource that the OS manages and shares.
 
@@ -6086,6 +6427,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Non-preemptable** resources cannot be taken back without harm (printer in use, tape drive) — these cause deadlocks.
    - Applications (browser, MS Word, games) are **application software**; the OS is **system software**.
 
+   </blockquote>
    </details>
 
 48. **The processes of starting or restarting a computer system by loading instructions from a secondary storage device into the completer memory is called** *[nipu bhai mcq 714]*  
@@ -6098,6 +6440,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) booting.** Booting is the process of starting or restarting a computer by loading the operating system from secondary storage (hard disk or SSD) into main memory (RAM).
 
@@ -6117,6 +6460,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **MBR** (Master Boot Record) = first sector of the disk, 512 bytes; holds the first-stage boot loader.
    - Common boot loaders: GRUB (Linux), Windows Boot Manager (bootmgr), NTLDR (older Windows).
 
+   </blockquote>
    </details>
 
 49. **Time sharing provides** *[nipu bhai mcq 554]*  
@@ -6129,6 +6473,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Concurrent execution.** Time-sharing lets many users' programs make progress at the same time by switching the CPU among them very quickly; this is concurrent execution.
 
@@ -6146,6 +6491,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Too small a quantum → too many context switches; too large → behaves like FCFS.
    - First well-known time-sharing systems: CTSS and Multics; UNIX followed.
 
+   </blockquote>
    </details>
 
 50. **Which of the following is not a network operating system?** *[nipu bhai mcq 544]*  
@@ -6158,6 +6504,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Oracle.** Oracle is a database management system (DBMS), not an operating system of any kind, so it cannot be a network operating system.
 
@@ -6175,6 +6522,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - NOS vs distributed OS: in a NOS users know the machines are separate; a distributed OS hides that and looks like one computer.
    - Oracle, MySQL, SQL Server = DBMS (application software).
 
+   </blockquote>
    </details>
 
 51. **Which of the following are single-user operating system?** *[nipu bhai mcq 544]*  
@@ -6187,6 +6535,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) DOS.** MS-DOS is a single-user, single-tasking operating system: one person uses it, and it runs one program at a time.
 
@@ -6209,6 +6558,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - MS-DOS is command-line (CLI); command interpreter is `COMMAND.COM`.
    - Palm OS and early Mac OS are also single-user examples.
 
+   </blockquote>
    </details>
 
 52. **Which one of the following is not a real time operating system?** *[nipu bhai mcq 583]*  
@@ -6221,6 +6571,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Palm OS.** Palm OS was a general-purpose OS for handheld PDAs (personal digital assistants); it was not built to guarantee deadlines, so it is not a real-time OS.
 
@@ -6237,6 +6588,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Hard RTOS** — missing a deadline is failure; **soft RTOS** — a late result lowers quality but is tolerated.
    - Key RTOS properties: determinism, low interrupt latency, priority-based preemptive scheduling.
 
+   </blockquote>
    </details>
 
 53. **Which of the following is not a type of operating system?** *[nipu bhai mcq 584]*  
@@ -6249,6 +6601,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Sequential Operating System.** There is no recognised category called "Sequential Operating System"; batch, real-time and distributed are all standard OS types.
 
@@ -6272,6 +6625,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Multiprocessing | Two or more CPUs | Linux on multicore |
    | Mobile | Phones and tablets | Android, iOS |
 
+   </blockquote>
    </details>
 
 54. **What is a bootstrap program?** *[nipu bhai mcq 544]*  
@@ -6284,6 +6638,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) It is the first code that is executed when the computer system is started.** The bootstrap program is the small start-up program that runs at power-on, sets up the hardware and loads the OS kernel into memory.
 
@@ -6300,6 +6655,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Two-stage booting: a tiny loader in ROM reads a larger boot program from the disk's **boot block / MBR**, which then loads the kernel.
    - Examples of later-stage boot loaders: GRUB (Linux), Windows Boot Manager.
 
+   </blockquote>
    </details>
 
 55. **Bootstrap loader is always stored in** *[nipu bhai mcq 573]*  
@@ -6312,6 +6668,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ROM.** The bootstrap loader is kept in ROM (read-only, non-volatile memory) so that it is always there when the power comes on.
 
@@ -6327,6 +6684,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - BIOS and bootstrap code are called **firmware** — software stored in ROM.
    - Boot order: ROM bootstrap → POST → boot sector/MBR → kernel loaded into RAM.
 
+   </blockquote>
    </details>
 
 ## Deadlock (35)
@@ -6341,6 +6699,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Preemption.** The four necessary conditions for deadlock are mutual exclusion, hold and wait, **no** preemption and circular wait; "preemption" itself is the opposite of a deadlock condition.
 
@@ -6363,6 +6722,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - **Detection**: wait-for graph cycle (single instance resources).
    - **Ignore** it: Ostrich algorithm (used by UNIX and Windows).
 
+   </blockquote>
    </details>
 
 2. **Which of the following is NOT one of the four necessary conditions for a deadlock?** *[nipu bhai mcq clouditorg exam]*  
@@ -6375,6 +6735,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Preemption.** The four necessary conditions are mutual exclusion, hold and wait, **no** preemption and circular wait. "Preemption" is the opposite of a deadlock condition.
 
@@ -6399,6 +6760,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - All four must hold together; break any one and deadlock cannot happen.
    - These are also called the **Coffman conditions** (1971).
 
+   </blockquote>
    </details>
 
 3. **Banker's algorithm is used for:** *[nipu bhai mcq clouditorg exam]*  
@@ -6411,6 +6773,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Deadlock avoidance.** The Banker's algorithm grants a resource request only if the system stays in a *safe state* after the grant.
 
@@ -6428,6 +6791,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Drawbacks: maximum need must be known in advance, and the number of processes and resources must be fixed.
    - Avoidance = decide at run time using safe states; Prevention = remove one of the four conditions by design.
 
+   </blockquote>
    </details>
 
 4. **Requiring every process to request resources in a fixed, increasing order of resource types prevents which deadlock condition?** *[nipu bhai mcq clouditorg exam]*  
@@ -6440,6 +6804,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Circular wait.** If every process must request resource types in one fixed increasing order, a closed loop of waiting processes can never form.
 
@@ -6460,6 +6825,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - "Spool everything" (e.g. printer spooling) attacks **mutual exclusion**.
    - "Order resources numerically" breaks **circular wait**.
 
+   </blockquote>
    </details>
 
 5. **The resource allocation graph is not applicable to a resource allocation system ________** *[nipu bhai mcq 589]*  
@@ -6472,6 +6838,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) with multiple instances of each resource type.** The basic resource allocation graph (RAG) cycle test works only when each resource type has one instance. With multiple instances, a cycle does not prove deadlock.
 
@@ -6494,6 +6861,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A *wait-for graph* (RAG with resource nodes removed) is used for deadlock detection with single instances.
    - A *claim edge* (dashed line) is used in the RAG avoidance algorithm.
 
+   </blockquote>
    </details>
 
 6. **Referring to below system state diagram how many resources are available?** *[nipu bhai mcq 564]*  
@@ -6510,6 +6878,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as per the book key): (b) Only 2.** The figure for this question is missing, so the answer follows the source key: in the given graph, the instances of R2 are counted as free.
 
@@ -6530,6 +6899,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Available = total instances − allocated instances.
    - Single instance + cycle = deadlock; multiple instances + cycle = maybe deadlock.
 
+   </blockquote>
    </details>
 
 7. **An operating system implements a policy that requires a process to release all resources before making a request for another resource.** *[nipu bhai mcq 566]*  
@@ -6542,6 +6912,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Starvation can occur but deadlock cannot occur.** Releasing everything before a new request breaks the *hold and wait* condition, so deadlock is impossible, but a process may keep losing the resources it needs and starve.
 
@@ -6557,6 +6928,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Every deadlocked process is starving, but a starving process is not necessarily deadlocked.
    - **Aging** (slowly raising the priority of a waiting process) is the usual cure for starvation.
 
+   </blockquote>
    </details>
 
 8. **Banker's Algorithm works only if:** *[nipu bhai mcq 563]*  
@@ -6569,6 +6941,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Maximum resource need is known.** The Banker's algorithm can judge whether a state is safe only if each process declares, in advance, the maximum number of each resource it may ever need.
 
@@ -6585,6 +6958,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Time complexity of the safety algorithm is about $O(m \times n^2)$ for m resource types and n processes.
    - It is an **avoidance** method, proposed by **Dijkstra**.
 
+   </blockquote>
    </details>
 
 9. **Banker's Algorithm is used for:** *[nipu bhai mcq 563]*  
@@ -6597,6 +6971,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Deadlock avoidance.** Before granting any request, the Banker's algorithm checks whether the system would still be in a safe state, and makes the process wait if not.
 
@@ -6615,6 +6990,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Detection & recovery | After deadlock | Wait-for graph, kill process, preempt |
    | Ignorance | Never | Ostrich algorithm (UNIX, Windows) |
 
+   </blockquote>
    </details>
 
 10. **Which condition indicates a safe state?** *[nipu bhai mcq 563]*  
@@ -6627,6 +7003,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Safe sequence exists.** A system is in a *safe state* when there is at least one order of processes in which each one can get all it still needs, finish, and release its resources.
 
@@ -6644,6 +7021,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - There can be more than one safe sequence for the same state.
    - The Banker's *safety algorithm* finds a safe sequence.
 
+   </blockquote>
    </details>
 
 11. **Necessary conditions for deadlock are** *[nipu bhai mcq 564]*  
@@ -6656,6 +7034,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both (a) and (b).** The four necessary conditions are mutual exclusion, hold and wait (also called *partial allocation*), no preemption (non-preemption) and circular wait. Option (a) names two of them and option (b) names the other two.
 
@@ -6676,6 +7055,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - All four are **necessary**; together they are **sufficient** only when each resource has a single instance.
 
+   </blockquote>
    </details>
 
 12. **Which of the following statements is not true?** *[nipu bhai mcq 564]*  
@@ -6688,6 +7068,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) If the resource allocation graph depicts a cycle then deadlock has certainly occurred.** This statement is false, because when a resource type has several instances, a cycle may exist without any deadlock.
 
@@ -6708,6 +7089,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Cycle + multiple instances → deadlock possible, check with the detection algorithm.
    - Breaking any one of the four conditions is enough to prevent deadlock.
 
+   </blockquote>
    </details>
 
 13. **A process must be holding at least one resource and waiting to acquire additional resources that are currently being held by other processes. This condition for deadlock is known as ________.** *[nipu bhai mcq 564]*  
@@ -6720,6 +7102,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Hold and wait.** A process that holds at least one resource while waiting for more resources held by others is in the *hold and wait* condition.
 
@@ -6738,6 +7121,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - To prevent it: (i) a process requests all its resources before it starts, or (ii) a process may request only when it holds nothing.
    - Both methods cause **low resource utilization** and possible **starvation**.
 
+   </blockquote>
    </details>
 
 14. **Which of the following resources can cause deadlock?** *[nipu bhai mcq 564]*  
@@ -6750,6 +7134,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) printers.** A printer is a *non-sharable* resource: only one process can use it at a time, so processes may hold it and wait for each other, which can lead to deadlock.
 
@@ -6769,6 +7154,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - **Spooling** a printer makes it act sharable, which attacks mutual exclusion.
 
+   </blockquote>
    </details>
 
 15. **Minimum number of processes required for deadlock is** *[nipu bhai mcq 565]*  
@@ -6781,6 +7167,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.** Deadlock needs a *circular wait*: at least two processes, each holding a resource the other needs.
 
@@ -6796,6 +7183,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Classic resource-count formula: with n processes each needing at most k units of one resource, deadlock is impossible if total units $\ge n(k-1)+1$.
    - Example: 3 processes each needing 2 units → minimum $3(2-1)+1 = 4$ units guarantees no deadlock.
 
+   </blockquote>
    </details>
 
 16. **Dijkstra's banking algorithm in an operating system performs** *[nipu bhai mcq 565]*  
@@ -6808,6 +7196,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Deadlock avoidance.** Dijkstra's Banker's algorithm allocates resources only if the system will stay in a safe state, so deadlock never gets a chance to form.
 
@@ -6823,6 +7212,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Banker's = avoidance; resource ordering = prevention; wait-for graph = detection.
    - Banker's needs prior knowledge of **maximum claims**.
 
+   </blockquote>
    </details>
 
 17. **To avoid deadlock ________.** *[nipu bhai mcq 565]*  
@@ -6835,6 +7225,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) There must be a fixed number of resources to allocate.** Deadlock avoidance (for example, the Banker's algorithm) can decide whether a state is safe only when the total number of each resource is fixed and known.
 
@@ -6850,6 +7241,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Avoidance is less restrictive than prevention, so resource utilization is better.
    - Avoidance tools: Banker's algorithm (multiple instances), RAG with *claim edges* (single instance).
 
+   </blockquote>
    </details>
 
 18. **Which of the following approach is used to recover a process from deadlock?** *[nipu bhai mcq 565]*  
@@ -6862,6 +7254,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Resource preemption, process termination and manual handling by the operator are all accepted ways to recover from deadlock.
 
@@ -6876,6 +7269,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Resource preemption issues: **selecting a victim** (minimum cost), **rollback** (total or partial), and **starvation** (the same process may be chosen every time; fix by counting rollbacks in the cost).
    - Recovery comes after **detection**; it is not prevention or avoidance.
 
+   </blockquote>
    </details>
 
 19. **Suppose we have a system in which processes is in hold and wait condition then which of the following approach prevent the deadlock.** *[nipu bhai mcq 565]*  
@@ -6888,6 +7282,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Request all resources initially.** If a process must get every resource it needs before it starts, it never holds some while waiting for others, so the *hold and wait* condition is broken.
 
@@ -6908,6 +7303,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - This four-row table (from Tanenbaum) is asked very often in MCQs.
 
+   </blockquote>
    </details>
 
 20. **An operating system makes use of Banker's algorithm to allocate 12 printers. Printers will be allocated to a process requesting them only if there are enough available printers to allow it to run to completion.** *[nipu bhai mcq 565]*  
@@ -6923,6 +7319,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The operating system will grant a printer to User 3 only.** Only User 3's request leaves the system in a safe state.
 
@@ -6953,6 +7350,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A request is granted only if the state after granting is safe.
    - Look for a process whose Need ≤ Available, let it finish, add back its Allocation, repeat.
 
+   </blockquote>
    </details>
 
 21. **A state is safe if the system can allocate resources to each process (up to its maximum) in some order and still avoid deadlock, which of the following is/are true** *[nipu bhai mcq 566]*  
@@ -6970,6 +7368,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1, 2 and 4.** Every deadlocked state is unsafe, an unsafe state *may* lead to deadlock, and deadlocked states form a subset of unsafe states. Statement 3 is false.
 
@@ -6994,6 +7393,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - The Banker's algorithm keeps the system **only** in safe states.
 
+   </blockquote>
    </details>
 
 22. **Which of the following is NOT true of deadlock prevention and deadlock avoidance schemes?** *[nipu bhai mcq 566]*  
@@ -7006,6 +7406,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) In deadlock prevention, the request for resources is always granted if the resulting state is safe.** This is false. Prevention does not check safe states at all; it simply blocks any request that breaks its design rule.
 
@@ -7025,6 +7426,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Restrictiveness | More restrictive | Less restrictive |
    | Example | Resource ordering | Banker's algorithm |
 
+   </blockquote>
    </details>
 
 23. **When all the low priority processes got blocked, while the high priority processes execute then this situation is termed as ____.** *[nipu bhai mcq 580]*  
@@ -7037,6 +7439,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Starvation.** When low-priority processes wait for a very long (possibly infinite) time because high-priority processes keep getting the CPU or resources, the situation is called *starvation*.
 
@@ -7053,6 +7456,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Cure for starvation: **aging**.
    - Cure for priority inversion: **priority inheritance** (used to fix the Mars Pathfinder bug).
 
+   </blockquote>
    </details>
 
 24. **Every starvation is a deadlock?** *[nipu bhai mcq 580]*  
@@ -7065,6 +7469,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Not necessary.** Every deadlock causes starvation, but a starving process is not necessarily deadlocked.
 
@@ -7085,6 +7490,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - *Livelock*: processes keep changing state but still make no progress.
 
+   </blockquote>
    </details>
 
 25. **Which of the following scenarios best demonstrates a deadlock?** *[nipu bhai mcq 586]*  
@@ -7097,6 +7503,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes.** This is the textbook definition of deadlock.
 
@@ -7112,6 +7519,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Infinite loop = busy, not blocked; livelock = active but no progress; starvation = waiting while others progress.
    - Deadlock needs all four Coffman conditions at the same time.
 
+   </blockquote>
    </details>
 
 26. **Deadlock occurs when:** *[nipu bhai mcq 586]*  
@@ -7124,6 +7532,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** This loosely worded question lists features that are all present in a deadlock: processes wait forever, the resources involved are not sharable, and processes hold resources while waiting for more.
 
@@ -7142,6 +7551,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Necessary conditions: mutual exclusion, hold and wait, no preemption, circular wait.
    - Missing any one condition → no deadlock.
 
+   </blockquote>
    </details>
 
 27. **Not a deadlock condition:** *[nipu bhai mcq 586]*  
@@ -7154,6 +7564,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Preemption.** The deadlock condition is **no** preemption. Plain "preemption" means resources can be taken away, which works against deadlock.
 
@@ -7169,6 +7580,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Preemption works well for resources whose state is easy to save, such as CPU registers and memory; it is hard for printers or tape drives.
    - If a process cannot get a resource, one prevention rule makes it release everything it holds (implicit preemption).
 
+   </blockquote>
    </details>
 
 28. **In which of the following cases is deadlock least likely to occur?** *[nipu bhai mcq 586]*  
@@ -7181,6 +7593,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) If the system uses resource allocation graphs.** Among the choices, only the RAG is a deadlock-handling tool; the other three options describe conditions that make deadlock more likely.
 
@@ -7197,6 +7610,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Wait-for graph (RAG without resource nodes): used for deadlock **detection** with single instances.
    - Banker's algorithm: avoidance with multiple instances.
 
+   </blockquote>
    </details>
 
 29. **Acyclic graph is used in:** *[nipu bhai mcq 587]*  
@@ -7209,6 +7623,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Directory structure.** The *acyclic-graph directory* is a standard file-system directory structure that lets a file or subdirectory be shared by several directories without ever forming a cycle.
 
@@ -7233,6 +7648,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - Deleting in an acyclic graph needs a *reference count* to avoid dangling links.
 
+   </blockquote>
    </details>
 
 30. **Which of the following is NOT part of the deadlock prevention strategy?** *[nipu bhai mcq 588]*  
@@ -7245,6 +7661,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Mutual exclusion.** Deadlock prevention can practically attack hold and wait, no preemption and circular wait, but it generally cannot remove mutual exclusion, because some resources (like a printer) are non-sharable by nature.
 
@@ -7261,6 +7678,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - No preemption: preempt resources whose state is easy to save (CPU, memory).
    - Circular wait: total ordering of resource types; the most practical method.
 
+   </blockquote>
    </details>
 
 31. **Deadlock prevention technique:** *[nipu bhai mcq 590]*  
@@ -7273,6 +7691,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None.** The Banker's algorithm is a deadlock **avoidance** technique, not a prevention technique, and Round Robin and SJF are CPU scheduling algorithms. So none of the listed options is a deadlock prevention technique.
 
@@ -7295,6 +7714,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Recovery | Kill process, preempt resources, rollback |
    | Ignorance | Ostrich algorithm |
 
+   </blockquote>
    </details>
 
 32. **With a single resource, deadlock occurs** *[nipu bhai mcq 753]*  
@@ -7307,6 +7727,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) none of these.** A deadlock needs at least two resources, because each process must *hold* one resource while *waiting* for another. With only one resource, no circular wait can form.
 
@@ -7332,6 +7753,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Waiting for a busy resource is *blocking*, not deadlock.
    - In a resource-allocation graph with single-instance resources, a cycle means deadlock.
 
+   </blockquote>
    </details>
 
 33. **A state is safe if the system can allocate resources to each process (up to its maximum) in some order and still avoid deadlock. Then** *[nipu bhai mcq 753]*  
@@ -7344,6 +7766,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of these.** Every deadlocked state is unsafe, an unsafe state may (but need not) lead to deadlock, and so the set of deadlocked states sits inside the set of unsafe states.
 
@@ -7364,6 +7787,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Banker's algorithm needs each process's *maximum* need in advance and uses the matrices Available, Max, Allocation and Need (Need = Max − Allocation).
    - Prevention breaks one Coffman condition; avoidance checks safety; detection and recovery lets deadlock happen and then fixes it.
 
+   </blockquote>
    </details>
 
 34. **'m' processes share 'n' resources of the same type. The maximum need of each process doesn't exceed 'n' and the sum all the their maximum needs is always less than m + n. In this set up** *[nipu bhai mcq 754]*  
@@ -7376,6 +7800,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) deadlock can never occur.** If the sum of all maximum needs is less than m + n, the processes can never hold all n resources while each still waits for one more.
 
@@ -7398,6 +7823,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Minimum resources to guarantee no deadlock = $\sum (S_i - 1) + 1$.
    - Maximum resources with which deadlock is still possible = $\sum (S_i - 1)$.
 
+   </blockquote>
    </details>
 
 35. **A system has 3 processes sharing 4 resources. If each process needs a maximum of 2 units, then** *[nipu bhai mcq 754]*  
@@ -7410,6 +7836,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) deadlock can never occur.** Even in the worst case, at least one process can always get its second unit, finish, and free its resources.
 
@@ -7440,6 +7867,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - With R units and each process needing k, the *largest* number of processes that is still deadlock-free is $\lfloor (R - 1)/(k - 1) \rfloor$.
    - With n processes each needing k, the *largest* R at which deadlock is still possible is $n(k - 1)$.
 
+   </blockquote>
    </details>
 
 ## File Systems & Disk Management (21)
@@ -7454,6 +7882,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Seek time.** Seek time is the time the disk arm takes to move the read/write head to the track (cylinder) that holds the data.
 
@@ -7477,6 +7906,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Transfer time = data size ÷ transfer rate.
    - FCFS, SSTF, SCAN, C-SCAN, LOOK and C-LOOK are disk scheduling algorithms that aim to cut total seek time.
 
+   </blockquote>
    </details>
 
 2. **FAT stands for** *[nipu bhai mcq clouditorg exam]*  
@@ -7489,6 +7919,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) File Allocation Table.** FAT is a file system named after its main data structure, a table that records which disk clusters belong to which file.
 
@@ -7510,6 +7941,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FAT was made by Microsoft for MS-DOS.
    - NTFS = New Technology File System (Windows NT and later).
 
+   </blockquote>
    </details>
 
 3. **Maximum size supported by FAT (as given)** *[nipu bhai mcq clouditorg exam]*  
@@ -7522,6 +7954,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4GB.** In FAT32, the largest single file is 4 GB minus 1 byte, because the file size is stored in a 32-bit field.
 
@@ -7546,6 +7979,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Windows' own format tool creates FAT32 volumes only up to 32 GB, though larger ones can be mounted.
    - Move to NTFS or exFAT when you need files larger than 4 GB.
 
+   </blockquote>
    </details>
 
 4. **NTFS refers to** *[nipu bhai mcq clouditorg exam]*  
@@ -7558,6 +7992,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) New Technology File System.** NTFS is the standard file system of Windows, first released with Windows NT 3.1 in 1993.
 
@@ -7582,6 +8017,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | HFS+ / APFS | Hierarchical File System Plus / Apple File System | macOS |
    | ReFS | Resilient File System | Windows Server |
 
+   </blockquote>
    </details>
 
 5. **Maximum size supported by NTFS (as per provided key)** *[nipu bhai mcq clouditorg exam]*  
@@ -7594,6 +8030,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16TB.** With the default 4 KB cluster size, classic NTFS (as in Windows XP/7) supports files and volumes up to about 16 TB.
 
@@ -7619,6 +8056,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - FAT32: max file 4 GB, max volume about 2 TB.
    - NTFS supports journaling, permissions (ACLs), compression, encryption and quotas; FAT32 does not.
 
+   </blockquote>
    </details>
 
 6. **The disk head is at 50. Requests: 82, 170, 43, 140, 24, 16, 190. The total head movement using SSTF is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -7631,6 +8069,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 208.** SSTF always moves the head to the pending request that is nearest to its current position.
 
@@ -7668,6 +8107,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - SSTF is like Shortest Job First for disks: low average seek time, but not optimal and can starve requests.
 
+   </blockquote>
    </details>
 
 7. **What is the advantage of caching in remote file access?** *[nipu bhai mcq 590]*  
@@ -7680,6 +8120,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Reduced network traffic by retaining recently accessed disk blocks.** The client keeps a local copy of recently used blocks, so repeated reads do not travel over the network.
 
@@ -7706,6 +8147,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Consistency check approaches: *client-initiated* (client asks the server if its copy is valid) and *server-initiated* (server tells clients when data changes).
    - Cache location: main memory (fast) or local disk (larger, survives a reboot).
 
+   </blockquote>
    </details>
 
 8. **Suppose that the head of a moving head disk with 192 tracks, numbered 0 to 191, is currently serving a request at track 80 and has just finished at track 62. The queue of the request is kept in the FIFO order: 119, 58, 114, 28, 111, 55, 103, 30, 75. What is the total number of tracks traversed by head movements needed to satisfy these request for the Elevator disk-scheduling algorithms?** *[nipu bhai mcq 579]*  
@@ -7718,6 +8160,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 130.** The head is moving upward (62 → 80), so the elevator algorithm serves all higher requests first, then reverses and serves the lower ones: (119 − 80) + (119 − 28) = 39 + 91 = 130.
 
@@ -7748,6 +8191,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - SCAN = elevator, goes to the disk end; LOOK goes only to the last request.
    - C-SCAN and C-LOOK serve in one direction only and jump back.
 
+   </blockquote>
    </details>
 
 9. **Which of the following is a hierarchical file organization?** *[nipu bhai mcq 590]*  
@@ -7760,6 +8204,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Tree-structured directory.** A tree-structured directory lets directories contain subdirectories to any depth, which forms a hierarchy (a tree) with one root.
 
@@ -7788,6 +8233,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - *Absolute path* starts from the root; *relative path* starts from the current working directory.
 
+   </blockquote>
    </details>
 
 10. **Disk requests come to a disk driver for cylinders 98, 183, 37, 122, 14, 124, 65, 67 in that order at a time when the disk drive is reading from cylinder 53. The total seek time, if the disk arm scheduling algorithm is shortest seek time first, is** *[nipu bhai mcq 579]*  
@@ -7800,6 +8246,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 236.** Shortest Seek Time First always serves the request nearest to the current head position; the order is 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183.
 
@@ -7835,6 +8282,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Watch the close call at step 3: from 67, 37 is 30 away and 98 is 31 away, so SSTF goes to 37.
    - SSTF can cause starvation of far-away requests.
 
+   </blockquote>
    </details>
 
 11. **In SSTF, the next request is:** *[nipu bhai mcq 587]*  
@@ -7847,6 +8295,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Closest to current.** SSTF picks the pending request that is closest to the current head position, so each seek is as short as possible.
 
@@ -7866,6 +8315,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - LOOK and C-LOOK are SCAN and C-SCAN that turn back at the last request instead of the disk edge.
    - FCFS is the fairest and has no starvation, but usually has the largest total head movement.
 
+   </blockquote>
    </details>
 
 12. **The cylinder skew problem is concern with which of the following** *[nipu bhai mcq 579]*  
@@ -7878,6 +8328,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Interleaving.** Cylinder skew is a way of laying out sector numbers on the disk, just like interleaving, so that the head does not miss the next sector and lose a full rotation.
 
@@ -7896,6 +8347,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - *Interleave factor* 1:1 means no interleaving; 1:2 means one sector is skipped between logical sectors.
    - All three reduce wasted rotational latency.
 
+   </blockquote>
    </details>
 
 13. **FCFS disk scheduling leads to:** *[nipu bhai mcq 587]*  
@@ -7908,6 +8360,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Long wait times.** FCFS serves disk requests strictly in arrival order, without looking at where they are, so the head swings back and forth and requests wait a long time.
 
@@ -7931,6 +8384,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - On a lightly loaded disk (queue nearly empty), all algorithms behave like FCFS.
 
+   </blockquote>
    </details>
 
 14. **------is a unique tag, usually a number , identifies the file within the file system.** *[nipu bhai mcq 577]*  
@@ -7943,6 +8397,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) File identifier.** The identifier is a unique tag, usually a number, that the file system uses internally to tell one file from every other file.
 
@@ -7968,6 +8423,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - All these attributes together are the file's *metadata*.
    - Directory entries map a name to the identifier (e.g. name → inode number).
 
+   </blockquote>
    </details>
 
 15. **To create a file** *[nipu bhai mcq 578]*  
@@ -7980,6 +8436,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both (a) and (b).** To create a file the OS must first find free space for it in the file system, and then add an entry for the new file in a directory.
 
@@ -8007,6 +8464,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - `open()` puts the file into the *open-file table* so later calls avoid searching the directory again; `close()` removes it.
 
+   </blockquote>
    </details>
 
 16. **The data block of a very large file in the Unix file system are allocated using** *[nipu bhai mcq 579]*  
@@ -8019,6 +8477,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) An extension of indexed allocation.** Unix keeps the block addresses of a file in its inode, using direct pointers plus single, double and triple indirect pointers. This multi-level index is an extended form of indexed allocation.
 
@@ -8042,6 +8501,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Inode holds metadata (owner, permissions, size, times, link count) but **not** the file name; the name lives in the directory entry.
    - Indexed allocation gives direct (random) access and no external fragmentation.
 
+   </blockquote>
    </details>
 
 17. **What is the reference count field in the Inode?** *[nipu bhai mcq 580]*  
@@ -8054,6 +8514,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It counts the number of hard links presently pointing at a particular inode.** The inode's link (reference) count tells how many directory entries (names) point to the same file; the file's data is freed only when this count drops to zero.
 
@@ -8085,6 +8546,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - A new directory starts with link count 2 (its name and its own `.` entry).
 
+   </blockquote>
    </details>
 
 18. **File system manages:** *[nipu bhai mcq 587]*  
@@ -8097,6 +8559,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Files and directories.** The file system is the part of the OS that stores, names, organises and protects files and directories on storage devices.
 
@@ -8125,6 +8588,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Common file systems: FAT32, exFAT, NTFS (Windows), ext4 (Linux), APFS (macOS).
    - File allocation methods: contiguous, linked, indexed.
 
+   </blockquote>
    </details>
 
 19. **Which is NOT a file allocation method?** *[nipu bhai mcq 587]*  
@@ -8137,6 +8601,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Graph.** The three standard file allocation methods are contiguous, linked and indexed. "Graph" is not an allocation method.
 
@@ -8158,6 +8623,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - "Graph" is a *directory* structure (acyclic graph, general graph), not an allocation method.
 
+   </blockquote>
    </details>
 
 20. **What is a file system?** *[nipu bhai mcq 589]*  
@@ -8170,6 +8636,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A way to organize and store files on storage devices.** A file system is the method and set of data structures an OS uses to store, name, find and manage files on a disk, SSD or other storage.
 
@@ -8196,6 +8663,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    - *Journaling* (NTFS, ext3, ext4) logs changes so the file system recovers fast after a crash; FAT32 and ext2 have no journal.
 
+   </blockquote>
    </details>
 
 21. **Which file system attribute stores the file type, size, and timestamps?** *[nipu bhai mcq 590]*  
@@ -8208,6 +8676,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) File metadata.** Metadata is "data about data": the information that describes a file, such as its type, size, owner, permissions and timestamps, kept separately from the file's actual contents.
 
@@ -8227,6 +8696,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - The inode stores metadata and block pointers, but **not** the file name; the name is in the directory entry.
    - Common file attributes: name, identifier, type, location, size, protection, time/date/user ID.
 
+   </blockquote>
    </details>
 
 ## Process Synchronization (8)
@@ -8241,6 +8711,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A set of instructions that access common shared resource which exclude one another in time.** A critical region (critical section) is the part of a program that uses shared data, and only one process may run it at a time.
 
@@ -8264,6 +8735,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Code structure: entry section → critical section → exit section → remainder section.
    - Tools: Peterson's algorithm, test-and-set, semaphores, mutex locks, monitors.
 
+   </blockquote>
    </details>
 
 2. **----is a high level abstraction over semaphore.** *[nipu bhai mcq 560]*  
@@ -8276,6 +8748,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Monitor.** A monitor is a high-level synchronization construct that hides the low-level wait and signal operations of semaphores inside a safe, structured package.
 
@@ -8297,6 +8770,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Monitor: high level; mutual exclusion is automatic; uses condition variables.
    - If no process is waiting, `x.signal()` on a monitor condition has no effect, unlike semaphore `signal()`, which always increments the value.
 
+   </blockquote>
    </details>
 
 3. **At a particular time, the value of a counting semaphore is 10. It will become 7 after** *[nipu bhai mcq 560]*  
@@ -8314,6 +8788,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2 and 4.** A P (wait) operation subtracts 1 from a counting semaphore and a V (signal) operation adds 1, so we need a net change of −3.
 
@@ -8343,6 +8818,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - A *binary semaphore* takes only 0 or 1 and works like a mutex lock.
    - Counting semaphores control access to a resource with several identical instances.
 
+   </blockquote>
    </details>
 
 4. **Semaphores are used to solve the problem of** *[nipu bhai mcq 561]*  
@@ -8359,6 +8835,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) All of the above.** Semaphores are a synchronization tool, and they are used to enforce mutual exclusion, which in turn prevents race conditions.
 
@@ -8381,6 +8858,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Busy-waiting semaphores are called *spinlocks*.
    - Wrong order of `wait()` calls can cause **deadlock**; semaphores do not prevent deadlock by themselves.
 
+   </blockquote>
    </details>
 
 5. **Peterson's algorithm is the solution of which of the following problem.** *[nipu bhai mcq 561]*  
@@ -8393,6 +8871,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Mutual exclusion.** Peterson's algorithm is a software solution to the critical-section problem for two processes; it guarantees that only one of them is in its critical section at a time.
 
@@ -8423,6 +8902,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Bakery algorithm (Lamport) solves it for n processes.
    - On modern CPUs, instruction reordering can break it without memory barriers.
 
+   </blockquote>
    </details>
 
 6. **Semaphore is used for:** *[nipu bhai mcq 585]*  
@@ -8435,6 +8915,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Process synchronization.** A semaphore is a tool that makes processes take turns when they use a shared resource, so it is used for process synchronization.
 
@@ -8466,6 +8947,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    | Misuse | wrong order of wait() calls can cause deadlock |
    | Classic problems | producer-consumer, readers-writers, dining philosophers |
 
+   </blockquote>
    </details>
 
 7. **Critical section is used to:** *[nipu bhai mcq 586]*  
@@ -8478,6 +8960,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Avoid race conditions.** The critical section is the part of a program that uses shared data. Letting only one process run it at a time is how we avoid race conditions.
 
@@ -8513,6 +8996,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Hardware solutions: Test-and-Set, Compare-and-Swap, disabling interrupts.
    - OS tools: mutex locks, semaphores, monitors.
 
+   </blockquote>
    </details>
 
 8. **In operating systems, a semaphore is:** *[nipu bhai mcq 588]*  
@@ -8525,6 +9009,7 @@ MCQ **practice questions** for **Operating System** — with answers and explana
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A signal mechanism.** A semaphore is a synchronization tool: processes use it to signal each other about when a shared resource is free.
 
@@ -8555,4 +9040,5 @@ MCQ **practice questions** for **Operating System** — with answers and explana
    - Busy-waiting semaphores are called **spinlocks**.
    - Bad use of semaphores can cause **deadlock**, **starvation** and **priority inversion**.
 
+   </blockquote>
    </details>

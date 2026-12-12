@@ -37,6 +37,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) সাহেবান.** Here the plural is made with the Persian plural ending "-আন", the way the word's source language (Persian/Urdu usage) makes plurals, not with a Bengali plural marker.
 
@@ -53,6 +54,7 @@
    - Two plural markers never sit together: "সকল ছাত্ররা" is wrong; write "সকল ছাত্র" or "ছাত্ররা".
    - Foreign plural kept from the source language: "সাহেবান", "বুজুর্গান".
 
+   </blockquote>
    </details>
 
 2. **নিচের কোনটি দেশি শব্দ?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -65,6 +67,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) খোকা.** Bengali grammar books list "খোকা" among *দেশি* words, i.e. words that came from the languages of the original inhabitants of Bengal, not from Sanskrit or a foreign language.
 
@@ -85,6 +88,7 @@
    | দেশি | from local early peoples | খোকা, ডাব, ঢেঁকি, কুলা |
    | বিদেশি | from foreign languages | লুঙ্গি (Burmese), সাবেক (Arabic) |
 
+   </blockquote>
    </details>
 
 3. **'জলধি' কোন শব্দ?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -97,6 +101,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) যোগরূঢ়.** "জলধি" is built from its parts ("জল" + √ধা, "that which holds water"), but it is used only for one fixed thing – the sea (সমুদ্র).
 
@@ -120,6 +125,7 @@
    | রূঢ়ি | হস্তী, প্রবীণ, গবেষণা, বাঁশি, তৈল, সন্দেশ |
    | যোগরূঢ় | জলধি, জলদ, পঙ্কজ, রাজপুত, মহাযাত্রা |
 
+   </blockquote>
    </details>
 
 4. **কোনটি ফারসি শব্দ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
@@ -132,6 +138,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) পেরেশান.** "পেরেশান" (worried, troubled) comes from the Persian word *parishan / pereshan*.
 
@@ -153,6 +160,7 @@
 
    - Tip: many Arabic words follow the pattern মু-/ম- + root (মুসাফির, মজলুম, মাহফিল).
 
+   </blockquote>
    </details>
 
 5. **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 492 (ET: ANZA)]*  
@@ -165,6 +173,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) বিদেশী.** "আবাদ" (cultivation, farming) comes from Persian, so it is a foreign (*বিদেশি*) word.
 
@@ -180,6 +189,7 @@
    - Arabic words: "কলম, হিসাব, আদালত, উকিল, সাবেক, লোকসান, জেলা".
    - Persian came into Bengali in large numbers because it was the official language of the Muslim rulers.
 
+   </blockquote>
    </details>
 
 6. **অর্থ অনুসারে শব্দ কত প্রকার?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
@@ -192,6 +202,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ৩.** By meaning (অর্থ অনুসারে), Bengali words are of three kinds: *যৌগিক*, *রূঢ়ি* and *যোগরূঢ়*.
 
@@ -210,6 +221,7 @@
    | By structure (গঠন) | 2 | মৌলিক, সাধিত |
    | By origin (উৎস) | 5 | তৎসম, অর্ধ-তৎসম, তদ্ভব, দেশি, বিদেশি |
 
+   </blockquote>
    </details>
 
 7. **"কিন্ডারগার্টেন" কোন ভাষার শব্দ?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -222,6 +234,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) জার্মান.** "কিন্ডারগার্টেন" (kindergarten) is a German word: *Kinder* = children and *Garten* = garden, so it means "garden of children".
 
@@ -244,6 +257,7 @@
    | Burmese | লুঙ্গি, ফুঙ্গি |
    | Chinese | চা, চিনি, লিচু |
 
+   </blockquote>
    </details>
 
 8. **নিচের কোনটি রূঢ়ি শব্দ?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
@@ -256,6 +270,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) প্রবীণ.** "প্রবীণ" by its parts means "one who plays the veena (বীণা) very well", but today it means an old or experienced person. The meaning has moved away from the parts, so it is a *রূঢ়ি* word.
 
@@ -274,6 +289,7 @@
    | যোগরূঢ় | জলদ, জলধি, পঙ্কজ, রাজপুত |
    | যৌগিক | গায়ক, কর্তব্য, মিতালি, জ্যাঠামি |
 
+   </blockquote>
    </details>
 
 9. **'কিন্ডারগার্টেন' কোন ভাষার শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -286,6 +302,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) জার্মান.** "কিন্ডারগার্টেন" comes from German *Kindergarten*: *Kinder* (children) + *Garten* (garden), i.e. "garden of children".
 
@@ -303,6 +320,7 @@
    - Portuguese: "আনারস, আলমারি, পেঁপে, চাবি, বোতাম".
    - Japanese: "রিকশা, হারিকিরি".
 
+   </blockquote>
    </details>
 
 10. **কোনটি রূঢ়ি শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
@@ -315,6 +333,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) হস্তী.** "হস্তী" is formed as হস্ত + ইন (that which has a hand), but it means only the elephant. Since the real meaning is not what the parts say, it is a *রূঢ়ি* word.
 
@@ -333,6 +352,7 @@
    | রূঢ়ি | meaning has drifted | হস্তী, প্রবীণ, গবেষণা, সন্দেশ |
    | যোগরূঢ় | parts' meaning fixed on one thing | জলদ, জলধি, পঙ্কজ |
 
+   </blockquote>
    </details>
 
 11. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
@@ -345,6 +365,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) সন্ধি দ্বারা.** "আবির্ভাব" = "আবিঃ" + "ভাব". The *বিসর্গ* (ঃ) of "আবিঃ" changes into "র্" before "ভ", so the word is made by *বিসর্গ সন্ধি*.
 
@@ -360,6 +381,7 @@
    - নিঃ + রব = নীরব, নিঃ + রস = নীরস (ঃ is dropped and the vowel becomes long before র).
    - সন্ধি has three kinds: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি.
 
+   </blockquote>
    </details>
 
 12. **রেস্তোরা কোন ভাষার শব্দ?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -367,6 +389,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ফরাসি (French).** "রেস্তোরাঁ" (also written "রেস্তরাঁ") comes from the French word *restaurant*, a place where food is served.
 
@@ -379,6 +402,7 @@
    - German: "কিন্ডারগার্টেন".
    - Japanese: "রিকশা, হারিকিরি".
 
+   </blockquote>
    </details>
 
 13. **কোন শব্দটি ইংরেজি ভাষা হতে আগত-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -386,6 +410,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: এজেন্ট.** "এজেন্ট" comes from the English word *agent* (a person who acts for someone else), so it is a foreign word of English origin.
 
@@ -396,6 +421,7 @@
    - English words changed in Bengali: "হাসপাতাল (hospital), বোতল (bottle), লাট (lord), আপিস (office)".
    - Foreign (বিদেশি) words in Bengali come mainly from Arabic, Persian and English, and fewer from Portuguese, French, Dutch, Turkish and others.
 
+   </blockquote>
    </details>
 
 14. **বাংলা ভাষায় কয় প্রকারের উপসর্গ আছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -409,6 +435,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) তিন প্রকার.** Bengali *উপসর্গ* (prefixes) are of three kinds: তৎসম (Sanskrit) উপসর্গ, খাঁটি বাংলা উপসর্গ and বিদেশি উপসর্গ.
 
@@ -429,6 +456,7 @@
    - "অতি" and "প্রতি" are the only উপসর্গ that can also be used on their own.
    - তৎসম উপসর্গ join তৎসম words; বাংলা উপসর্গ join বাংলা words.
 
+   </blockquote>
    </details>
 
 15. **‘কলম’ শব্দটি কোন ভাষা থেকে এসেছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -442,6 +470,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) আরবি.** "কলম" (pen) is an Arabic word (Arabic *qalam*), so it is a foreign word from Arabic.
 
@@ -458,6 +487,7 @@
    - Turkish: "চাকর, চাকু, দারোগা, তোপ, কাঁচি".
    - Do not mix up **ফারসি** (Persian) with **ফরাসি** (French).
 
+   </blockquote>
    </details>
 
 16. **‘পহেলা’ কোন ধরণের শব্দ?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -471,6 +501,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) তারিখ বাচক.** "পহেলা" names the first day of a month (as in "পহেলা বৈশাখ"), so it is a *তারিখবাচক* (date-naming) word.
 
@@ -497,6 +528,7 @@
    | 5 – 18 | পাঁচই … আঠারোই |
    | 19 onward | উনিশে, বিশে … |
 
+   </blockquote>
    </details>
 
 17. **চন্দ্র কোন শব্দের উদাহরণ?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -510,6 +542,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) তৎসম.** "চন্দ্র" (moon) is a Sanskrit word used in Bengali without any change, so it is a *তৎসম* word.
 
@@ -531,6 +564,7 @@
    | বন্য | বুনো |
    | তৈল | তেল |
 
+   </blockquote>
    </details>
 
 18. **ধাতু কয় প্রকার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -543,6 +577,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) তিন প্রকার.** A *ধাতু* (verb root) in Bengali is of three kinds: *মৌলিক* (basic) ধাতু, *সাধিত* (derived) ধাতু and *সংযোগমূলক* (compound) ধাতু.
 
@@ -558,6 +593,7 @@
    - সাধিত ধাতু has three sub-kinds: *নাম ধাতু* (from a noun, e.g. "ঘুমা"), *প্রযোজক ধাতু* (causing someone else to act, e.g. "করা", "পড়া") and *কর্মবাচ্যের ধাতু* (root + "আ" used in a passive sense, e.g. "দেখা" in "কাজটা ভালো দেখায় না").
    - The sign "√" is written before a root: √কৃ, √গম্.
 
+   </blockquote>
    </details>
 
 19. **কোনটি তারিখবাচক শব্দ?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
@@ -570,6 +606,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) পহেলা.** "পহেলা" is used to name the first day of a month ("পহেলা বৈশাখ"), so it is a *তারিখবাচক* (date-naming) word.
 
@@ -588,6 +625,7 @@
    | পূরণবাচক | position | প্রথম, দ্বিতীয়, তৃতীয় |
    | তারিখবাচক | day of month | পহেলা, দোসরা, তেসরা, চৌঠা |
 
+   </blockquote>
    </details>
 
 20. **'সুন্দর মাত্রেরই একটি আকর্ষণ শক্তি আছে'। এই বাক্যে 'সুন্দর' শব্দটি কোন পদ?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -601,6 +639,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) বিশেষ্য.** In this sentence "সুন্দর" means "anything that is beautiful". It stands as the subject of the sentence and takes the ending "মাত্রেরই", so it works as a noun (*বিশেষ্য*).
 
@@ -616,12 +655,14 @@
    - "সুন্দর ফুল" → সুন্দর = বিশেষণ; "সুন্দর মাত্রেরই আকর্ষণ আছে" → সুন্দর = বিশেষ্য.
    - A word that takes a case ending or acts as subject/object is usually working as a বিশেষ্য.
 
+   </blockquote>
    </details>
 
 21. **কোনটি যৌগিক শব্দ? **Ans: গায়ক = গৈ + অক (অক) – অর্থ : গান করে যে।**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: গায়ক.** "গায়ক" = √গৈ + অক, meaning "one who sings". Its meaning is exactly the sum of its root and suffix, so it is a *যৌগিক* word.
 
@@ -635,6 +676,7 @@
    | রূঢ়ি | meaning has drifted from parts | হস্তী, প্রবীণ, গবেষণা, সন্দেশ |
    | যোগরূঢ় | parts' meaning fixed on one thing | জলধি, জলদ, পঙ্কজ, রাজপুত |
 
+   </blockquote>
    </details>
 
 22. **‘আনারস’ শব্দটি কোন ভাষা থেকে আগত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -647,6 +689,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) পর্তুগিজ.** "আনারস" (pineapple) comes from the Portuguese word *ananás*. The Portuguese traders brought both the fruit and its name to Bengal.
 
@@ -662,6 +705,7 @@
    - Dutch: "হরতন, রুইতন, ইস্কাপন, তুরুপ".
    - French: "রেস্তোরাঁ, কার্তুজ, কুপন".
 
+   </blockquote>
    </details>
 
 23. **বন্য শব্দের চলিত রূপ কোনটি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -674,6 +718,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বুনো.** "বন্য" (wild) is the তৎসম/সাধু form; its everyday চলিত (colloquial) form is "বুনো", as in "বুনো হাঁস".
 
@@ -694,6 +739,7 @@
    | হস্ত | হাত |
    | চন্দ্র | চাঁদ |
 
+   </blockquote>
    </details>
 
 24. **নিচের কোনটি মৌলিক শব্দ নয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -706,6 +752,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) গায়ক.** "গায়ক" = √গৈ + অক (one who sings). It is made by adding a প্রত্যয় (suffix) to a root, so it is a *সাধিত* (derived) word, not a *মৌলিক* one.
 
@@ -725,6 +772,7 @@
    - সাধিত by প্রত্যয়: "গায়ক (√গৈ + অক), ঢাকাই (ঢাকা + আই), চলন্ত (√চল্ + অন্ত)".
    - সাধিত by সমাস: "চাঁদমুখ, নীলাকাশ".
 
+   </blockquote>
    </details>
 
 25. **‘ঠিক’, তুমি সত্য বলেছ।’–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -737,6 +785,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) সিদ্ধান্ত আবেগ.** In "ঠিক, তুমি সত্য বলেছ", the word "ঠিক" shows that the speaker agrees and accepts what was said. Words that show agreement or a decision are called *সিদ্ধান্তবাচক* আবেগ শব্দ.
 
@@ -762,6 +811,7 @@
 
    - "আহা" can show বিস্ময় or করুণা, depending on the sentence.
 
+   </blockquote>
    </details>
 
 26. **বিদেশাগত বাংলা শব্দের ভিন্ন জাতীয় শব্দগুচ্ছ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -774,6 +824,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (exam key): (b) আড়ং-রং-মোরগ.** The exam key marks this group as the one that is different from the others.
 
@@ -792,6 +843,7 @@
    - Do not mix up **ফারসি** (Persian) with **ফরাসি** (French).
    - An "odd one out" question on word origin is easiest if you learn the common Arabic and Persian lists.
 
+   </blockquote>
    </details>
 
 27. **‘Graphic’ এর বাংলা পরিভাষা কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -804,6 +856,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) রৈখিক.** The Bangla Academy-style পরিভাষা (official Bengali technical term) for *Graphic* is "রৈখিক", meaning "made of lines / shown by lines".
 
@@ -823,6 +876,7 @@
    | Design | নকশা |
    | Drawing | অঙ্কন |
 
+   </blockquote>
    </details>
 
 28. **কোনটি মৌলিক শব্দ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -835,6 +889,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) মা.** "মা" cannot be broken into smaller meaningful parts, so it is a *মৌলিক* (basic) word.
 
@@ -851,6 +906,7 @@
    - যোগরূঢ়: "জলধি, জলদ, পঙ্কজ".
    - Only সাধিত words are further divided into যৌগিক, রূঢ়ি and যোগরূঢ়.
 
+   </blockquote>
    </details>
 
 29. **'সাহচর্য' শব্দের শুদ্ধ গঠন কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -863,6 +919,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) সহচর+য.** "সাহচর্য" (companionship) = "সহচর" + the Sanskrit তদ্ধিত প্রত্যয় "য" (ষ্যঞ্). The first vowel grows from "অ" to "আ", so "সহ-" becomes "সাহ-".
 
@@ -877,6 +934,7 @@
    - Same pattern (word + য, with বৃদ্ধি): "সুজন + য = সৌজন্য", "মধুর + য = মাধুর্য", "সুন্দর + য = সৌন্দর্য", "স্বাস্থ্য (স্বস্থ + য)".
    - বৃদ্ধি rule: অ → আ, ই/ঈ/এ → ঐ, উ/ঊ/ও → ঔ.
 
+   </blockquote>
    </details>
 
 30. **চৌ-হদ্দি শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -889,6 +947,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ফারসি + আরবি.** Bengali grammar textbooks list "চৌ-হদ্দি" (the four boundaries of a piece of land) as a *মিশ্র শব্দ* (mixed word) made of ফারসি "চৌ" (four) + আরবি "হদ্দ" (boundary).
 
@@ -914,6 +973,7 @@
    | পকেটমার | ইংরেজি + বাংলা |
    | চৌ-হদ্দি | ফারসি + আরবি |
 
+   </blockquote>
    </details>
 
 31. **উপসর্গ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -926,6 +986,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) অতি.** "অতি" is one of the 20 Sanskrit (তৎসম) *উপসর্গ*; it sits **before** a word and adds the meaning "too much / beyond", as in "অতিরিক্ত", "অতিমানব".
 
@@ -941,6 +1002,7 @@
    - উপসর্গ goes **before** a word; অনুসর্গ comes **after** a word.
    - Common অনুসর্গ: "থেকে, চেয়ে, দ্বারা, দিয়ে, কর্তৃক, সঙ্গে, জন্য, হতে".
 
+   </blockquote>
    </details>
 
 32. **‘মেটেকলসী’ – শব্দবন্ধে ‘মেটে’ কোন প্রকার বিশেষণ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -953,6 +1015,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) উপাদানবাচক.** ‘মেটে’ means "made of clay (মাটি)", so it tells us what the কলসী (water pot) is made of.
 
@@ -977,6 +1040,7 @@
    | প্রশ্নবাচক | question | কোন বই? |
    | সংজ্ঞাবাচক | from a proper noun | ঢাকাই মসলিন |
 
+   </blockquote>
    </details>
 
 33. **Civil Society এর পারিভাষিক শব্দ কোনটি?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
@@ -989,6 +1053,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) সুশীল সমাজ.** The accepted Bangla পারিভাষিক শব্দ (official term) for *Civil Society* is ‘সুশীল সমাজ’.
 
@@ -1011,6 +1076,7 @@
    | Civil Defence | বেসামরিক প্রতিরক্ষা |
    | Civil Rights | নাগরিক অধিকার |
 
+   </blockquote>
    </details>
 
 34. **“লা, খাস, আম " কোন ধরনের উপসর্গ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -1023,6 +1089,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক) আরবি.** ‘লা’, ‘খাস’ and ‘আম’ are prefixes (উপসর্গ) that came into Bangla from Arabic.
 
@@ -1046,6 +1113,7 @@
    - ‘লা’ (Arabic) and ‘না’ (Persian) both mean "not": লাপাত্তা vs নারাজ.
    - A few older books put some of these with Persian; exams follow the NCTB list above.
 
+   </blockquote>
    </details>
 
 35. **Cinema, Pistol ইংরেজি কিনা?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -1058,6 +1126,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) পর্তুগীজ.** Standard Bangla grammar lists put ‘পিস্তল’ among the words that came from Portuguese, so the answer key marks পর্তুগীজ.
 
@@ -1077,6 +1146,7 @@
    | ফরাসি | কার্তুজ, কুপন, ডিপো, রেস্তোরাঁ |
    | ইংরেজি | অফিস, কলেজ, স্কুল, চেয়ার, টেবিল, হাসপাতাল, বোতল, সিনেমা |
 
+   </blockquote>
    </details>
 
 36. **না কোন পদ?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
@@ -1089,6 +1159,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) অব্যয়.** ‘না’ never changes its form and only adds the sense of "no / not" to a sentence, so it is an **অব্যয়** (indeclinable word). Option (d) is printed with the same word by mistake.
 
@@ -1108,6 +1179,7 @@
    | নঞর্থক | shows "no / not" | না, নি, নাই, নয় |
    | ধ্বন্যাত্মক | imitates a sound | ঝমঝম, কনকন, হনহন |
 
+   </blockquote>
    </details>
 
 37. **'সর্বাঙ্গীণ' এর প্রকৃতি-প্রত্যয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -1120,6 +1192,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক. সর্বাঙ্গ + ঈন.** The word ‘সর্বাঙ্গীণ’ is made by adding the suffix ‘ঈন’ to the base ‘সর্বাঙ্গ’ (the whole body).
 
@@ -1137,6 +1210,7 @@
    - প্রাক্ + ঈন = প্রাচীন
    - কৃৎ প্রত্যয় is added to a ধাতু (verb root); তদ্ধিত প্রত্যয় is added to a নাম-প্রকৃতি (noun/adjective base).
 
+   </blockquote>
    </details>
 
 38. **বাবা শব্দটি কোন ভাষা থেকে আগত?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -1149,6 +1223,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ. তুর্কি.** ‘বাবা’ (father) is one of the well-known Turkish words in Bangla.
 
@@ -1167,6 +1242,7 @@
    | ফারসি | চশমা, আয়না, দেয়াল, কিনারা, গ্রেফতার, মামলা, নামাজ, রোজা, খোদা |
    | আরবি | আদালত, উকিল, হাকিম, কলম, কেতাব, ইসলাম |
 
+   </blockquote>
    </details>
 
 39. **শব্দের মূলকে কি বলে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -1179,6 +1255,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ. প্রকৃতি.** The root or base of a word — the part to which a suffix is added — is called **প্রকৃতি**.
 
@@ -1197,6 +1274,7 @@
    - The verb root is shown with the sign √ (‘√চল্’).
    - বিভক্তি shows the word's job in the sentence; প্রত্যয় makes a new word.
 
+   </blockquote>
    </details>
 
 40. **লিঙ্গান্তর হয় না, এমন শব্দ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -1209,6 +1287,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. কবিরাজ.** ‘কবিরাজ’ has no feminine form, so its gender (লিঙ্গ) cannot be changed.
 
@@ -1228,6 +1307,7 @@
    | উভয় লিঙ্গ (both) | শিশু, সন্তান, জন |
    | ক্লীব লিঙ্গ (neither) | বই, কলম, গাছ |
 
+   </blockquote>
    </details>
 
 41. **অবাক হয়ে ওর দিকে তাকিয়ে থাকে ওরা। এখানে ‘দিকে ’ শব্দটি-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -1240,6 +1320,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) অনুসর্গ.** In ‘ওর দিকে তাকিয়ে থাকে’, the word ‘দিকে’ comes *after* the pronoun ‘ওর’ and shows direction, so it is an **অনুসর্গ**.
 
@@ -1255,6 +1336,7 @@
    - Two kinds: **সাধারণ (নাম) অনুসর্গ** (দ্বারা, কর্তৃক, জন্য) and **ক্রিয়াজাত অনুসর্গ**, made from verbs (দিয়ে, থেকে, হয়ে, করে).
    - উপসর্গ = before the word, joined; অনুসর্গ = after the word, separate.
 
+   </blockquote>
    </details>
 
 42. **‘চশমা’ শব্দটি কোন ভাষা থেকে এসেছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -1267,6 +1349,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ফারসি.** ‘চশমা’ (spectacles) came into Bangla from Persian.
 
@@ -1286,6 +1369,7 @@
    | তুর্কি | বাবা, বেগম, বাবুর্চি, দারোগা, চাকু, তোপ, কাঁচি, লাশ |
    | পর্তুগিজ | আনারস, আলমারি, চাবি, গির্জা, বালতি, পাউরুটি |
 
+   </blockquote>
    </details>
 
 43. **নিচের কোনটি দেশী শব্দ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -1298,6 +1382,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ডাব.** ‘ডাব’ (green coconut) is a **দেশি শব্দ** — a word from the original people of this land.
 
@@ -1318,6 +1403,7 @@
    | দেশি | from original local people | ডাব, ঢেঁকি, কুলা, চুলা, ঝাঁটা, ডিঙা |
    | বিদেশি | foreign languages | তোশক (তুর্কি), চশমা (ফারসি), চাবি (পর্তুগিজ) |
 
+   </blockquote>
    </details>
 
 44. **'বুদ্ধিমান' এর বিশেষ্য পদ কী?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -1330,6 +1416,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) বুদ্ধি** (as the answer key gives). ‘বুদ্ধিমান’ is an adjective made from the noun ‘বুদ্ধি’ (বুদ্ধি + মান), so ‘বুদ্ধি’ is taken as its বিশেষ্য (noun) form.
 
@@ -1355,6 +1442,7 @@
 
    And বিশেষণ → abstract noun: সুন্দর → সৌন্দর্য, মধুর → মাধুর্য, দীন → দৈন্য, বুদ্ধিমান → বুদ্ধিমত্তা.
 
+   </blockquote>
    </details>
 
 45. **"কুণ্ঠিত" শব্দের প্রকৃতি-প্রত্যয় কোনটি?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -1367,6 +1455,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) কুণ্ঠ + ইত.** The suffix ‘ইত’ added to ‘কুণ্ঠ’ gives ‘কুণ্ঠিত’, meaning "hesitant, shy, reluctant".
 
@@ -1387,6 +1476,7 @@
 
    Do not mix this up with the কৃৎ suffix ‘ক্ত’ (shown as ‘ত’) that joins a verb root: √গম্ + ক্ত = গত, √কৃ + ক্ত = কৃত.
 
+   </blockquote>
    </details>
 
 46. **কোনটি "অজ" উপসর্গের যথাযথ প্রয়োগ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -1399,6 +1489,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) অজপাড়াগাঁ.** ‘অজ’ is a খাঁটি বাংলা prefix meaning "utterly / very", and ‘অজপাড়াগাঁ’ means a very remote village.
 
@@ -1421,6 +1512,7 @@
    | রাম | রামছাগল, রামদা |
    | হা | হাভাতে, হাপিত্যেশ |
 
+   </blockquote>
    </details>
 
 ### শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)
@@ -1435,6 +1527,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) নিঃস্ব.** 'কপর্দকহীন' means a person who does not have even a single *kaparda* (a cowrie shell once used as tiny money) — that is, someone completely penniless, 'নিঃস্ব'.
 
@@ -1457,6 +1550,7 @@
    | অকিঞ্চন | very poor, owning nothing |
    | হতদরিদ্র | extremely poor |
 
+   </blockquote>
    </details>
 
 2. **“হরণ” শব্দের বিপরীত শব্দ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -1469,6 +1563,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: গ) পূরণ.** ‘হরণ’ means taking something away; its opposite is ‘পূরণ’, which means filling up or adding.
 
@@ -1492,6 +1587,7 @@
    | সৃষ্টি | ধ্বংস, প্রলয় |
    | ঋজু | বক্র, কুটিল |
 
+   </blockquote>
    </details>
 
 3. **“Call it a day”-এর যথার্থ অনুবাদ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -1504,6 +1600,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the options.** "Call it a day" means **আজকের মতো কাজ শেষ করা / কাজে ইতি টানা** — to stop working because enough has been done for now. None of the four printed options says this.
 
@@ -1527,6 +1624,7 @@
    | Red-letter day | স্মরণীয় দিন |
    | Day in, day out | প্রতিদিন একটানা |
 
+   </blockquote>
    </details>
 
 4. **‘মতি’ শব্দের সমার্থক শব্দ-** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -1539,6 +1637,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: খ) বুদ্ধি.** The main meaning of ‘মতি’ is intelligence or mind, so its synonym (সমার্থক শব্দ) is ‘বুদ্ধি’.
 
@@ -1555,6 +1654,7 @@
    - ইচ্ছা: অভিলাষ, বাসনা, স্পৃহা, আকাঙ্ক্ষা.
    - মুক্তা: মোতি, মুক্তা.
 
+   </blockquote>
    </details>
 
 5. **'শম' শব্দের অর্থ কি?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
@@ -1567,6 +1667,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) শান্তি.** ‘শম’ means calmness, peace of mind and self-control — in one word, ‘শান্তি’.
 
@@ -1588,6 +1689,7 @@
 
    Related words: উপশম, প্রশম, প্রশমন, শান্ত, শান্তি.
 
+   </blockquote>
    </details>
 
 6. **'বর্ষার রূপ ভারি মনোমুগ্ধকর' এখানে 'ভারি' শব্দটি কি অর্থে -** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
@@ -1600,6 +1702,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ) খুব.** In ‘বর্ষার রূপ ভারি মনোমুগ্ধকর’, ‘ভারি’ does not mean heavy; it means "very", so it is the same as ‘খুব’.
 
@@ -1615,6 +1718,7 @@
    - Other senses of ‘ভারী’: ভারী কাজ (difficult), ভারী মুখ (glum), ভারী আবহাওয়া (gloomy), ভারী লোক (important person).
    - The dictionary spelling is ‘ভারী’; ‘ভারি’ is the common spelling for the "very" sense.
 
+   </blockquote>
    </details>
 
 7. **'বিভাবরী' অর্থ?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
@@ -1627,6 +1731,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) রাত্রি.** ‘বিভাবরী’ is a literary word for the night.
 
@@ -1642,6 +1747,7 @@
 
    Trap pairs: ‘যামিনী’ = night, but ‘দামিনী’ = lightning; ‘তটিনী’ = river.
 
+   </blockquote>
    </details>
 
 8. **"Lyric" শব্দের প্রতিশব্দ-** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -1654,6 +1760,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: গ. গীতি কবিতা.** A *lyric* is a short poem that expresses the poet's own feelings, and its Bangla term is ‘গীতিকবিতা’.
 
@@ -1678,6 +1785,7 @@
 
    - বিহারীলাল চক্রবর্তী is called the father of Bangla গীতিকবিতা (‘ভোরের পাখি’, a title given by Rabindranath).
 
+   </blockquote>
    </details>
 
 9. **‘Lyric’ শব্দের প্রতিশব্দ-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -1690,6 +1798,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: গ. গীতি কবিতা.** The Bangla term for *lyric* is ‘গীতিকবিতা’ — a short, song-like poem about the poet's own feelings.
 
@@ -1714,6 +1823,7 @@
 
    - The first Bangla poet to write true গীতিকবিতা in the modern sense was বিহারীলাল চক্রবর্তী, called ‘ভোরের পাখি’.
 
+   </blockquote>
    </details>
 
 10. **শশাঙ্ক শব্দের প্রতিশব্দ-** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -1721,6 +1831,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: সুধাংশু.** Both ‘শশাঙ্ক’ and ‘সুধাংশু’ mean the moon, so ‘সুধাংশু’ is a প্রতিশব্দ (synonym) of ‘শশাঙ্ক’.
 
@@ -1737,6 +1848,7 @@
 
    Trap: words ending in ‘-অংশু’ with a cool idea (হিমাংশু, শীতাংশু, সুধাংশু) are the moon; ‘অংশুমালী’ (garland of rays) is the sun.
 
+   </blockquote>
    </details>
 
 11. **অনুরোধ এর বিপরীত শব্দ কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -1744,6 +1856,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: প্রত্যাখ্যান.** ‘অনুরোধ’ means a request; the opposite action is ‘প্রত্যাখ্যান’ — refusing or turning down. (The ‘Ans:’ line printed in the entry repeats the question word by mistake.)
 
@@ -1762,6 +1875,7 @@
 
    Notice the pattern: ‘অনু’ (towards, after) is often opposed by ‘বি’, ‘প্রতি’ or ‘নি’.
 
+   </blockquote>
    </details>
 
 12. **কাদম্বিনী শব্দের অর্থ কি?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -1775,6 +1889,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) মেঘমালা.** ‘কাদম্বিনী’ means a mass or row of clouds — ‘মেঘমালা’.
 
@@ -1790,6 +1905,7 @@
 
    All of them mean "giver or holder of water": জল/বারি/নীর/পয়ঃ/অম্বু/তোয় all mean water, and ‘-দ’ means giver.
 
+   </blockquote>
    </details>
 
 13. **'অম্বর' এর সমার্থক শব্দ কোনটি?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
@@ -1803,6 +1919,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক) আকাশ.** ‘অম্বর’ means the sky, so its synonym is ‘আকাশ’.
 
@@ -1822,6 +1939,7 @@
    | সমুদ্র | সাগর, অর্ণব, জলধি, পারাবার, পয়োধি, রত্নাকর |
    | পৃথিবী | ধরা, ধরিত্রী, বসুধা, মেদিনী, অবনী |
 
+   </blockquote>
    </details>
 
 14. **'সূর্য' শব্দের সমার্থক শব্দ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
@@ -1834,6 +1952,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) আদিত্য.** ‘আদিত্য’ is a name of the sun (and of the sun-god), so it is a synonym of ‘সূর্য’.
 
@@ -1853,6 +1972,7 @@
    | সমুদ্র | অর্ণব, জলধি, সাগর, পারাবার |
    | চুল | কেশ, কুন্তল, অলক, চিকুর |
 
+   </blockquote>
    </details>
 
 15. **‘শিষ্টাচার’ শব্দের সমার্থক কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -1865,6 +1985,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) সদাচার.** ‘শিষ্টাচার’ means polite, decent behaviour, and ‘সদাচার’ means good, proper conduct — the two are synonyms.
 
@@ -1880,6 +2001,7 @@
    - Opposites: সদাচার — কদাচার / অনাচার; শিষ্ট — অশিষ্ট / দুষ্ট.
    - Sandhi: সৎ + আচার = সদাচার; শিষ্ট + আচার = শিষ্টাচার; সৎ + উপদেশ = সদুপদেশ.
 
+   </blockquote>
    </details>
 
 16. **'ব্যক্ত' শব্দের বিপরীতার্থক শব্দ কোনটি?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -1893,6 +2015,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ) গূঢ়.** ‘ব্যক্ত’ means expressed or made open; ‘গূঢ়’ means hidden or secret — so they are opposites.
 
@@ -1914,6 +2037,7 @@
    | গ্রাহ্য | অগ্রাহ্য, ত্যাজ্য |
    | সরল | কুটিল, জটিল |
 
+   </blockquote>
    </details>
 
 17. **বৃক্ষ শব্দের সমার্থক শব্দ কোনটি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -1921,6 +2045,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 'বিটপী'.** 'বিটপী' is a synonym (a word with the same meaning) of 'বৃক্ষ', which means *tree*.
 
@@ -1940,12 +2065,14 @@
    - 'মহীরুহ' = the one that grows out of the earth; it usually means a very large tree.
    - A common trap: 'কানন' looks like a tree word but it means a forest or garden.
 
+   </blockquote>
    </details>
 
 18. **“কাদম্বিনী” শব্দের অর্থ কী? **Ans: মেঘ**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 'মেঘ'.** 'কাদম্বিনী' means a line or mass of clouds (মেঘমালা), so the short answer is 'মেঘ' (cloud).
 
@@ -1964,6 +2091,7 @@
    - Many cloud words end in "-দ" or "-ধর" because they mean "giver / holder of water": জল + দ = জলদ.
    - Do not mix up 'কাদম্বিনী' (clouds) with 'সৌদামিনী' (lightning).
 
+   </blockquote>
    </details>
 
 19. **সাপ এর সমার্থক শব্দ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -1971,6 +2099,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 'অহি'.** 'অহি' is a তৎসম (Sanskrit-origin) synonym of 'সাপ' (snake).
 
@@ -1989,6 +2118,7 @@
 
    - 'নাগ' also means elephant in some texts, but in synonym MCQs it is listed for snake.
 
+   </blockquote>
    </details>
 
 20. **'দাতা' শব্দের বিপরীত শব্দ কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
@@ -2001,6 +2131,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) গ্রহীতা.** 'দাতা' is the person who gives; 'গ্রহীতা' is the person who receives. Giving and receiving are opposite actions, so they form an antonym (বিপরীতার্থক শব্দ) pair.
 
@@ -2021,6 +2152,7 @@
    | আদান | প্রদান |
    | ক্রেতা | বিক্রেতা |
 
+   </blockquote>
    </details>
 
 21. **'যে উপকারীর অপকার করে' তাকে এক কথায় বলে-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -2033,6 +2165,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) কৃতঘ্ন.** A person who harms the very person who helped him is called 'কৃতঘ্ন'.
 
@@ -2054,6 +2187,7 @@
    | যে উপকার করে | উপকারী |
    | যে অন্যের ভালো সহ্য করতে পারে না | পরশ্রীকাতর |
 
+   </blockquote>
    </details>
 
 22. **কোনটি ‘খবর’ শব্দের সমার্থক নয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -2066,6 +2200,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) গুজব.** 'গুজব' means a rumour — talk that spreads without any proof. A real 'খবর' (news) is confirmed information, so 'গুজব' is not its synonym.
 
@@ -2083,6 +2218,7 @@
    - গুজব = জনশ্রুতি, রটনা, কানাঘুষা — words for unconfirmed talk.
    - 'সন্দেশ' (news) and 'সন্দেশ' (sweet) are the same spelling with two meanings, so read the question carefully.
 
+   </blockquote>
    </details>
 
 23. **নিচের কোনটি “সূর্য” এর সমার্থক শব্দ?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -2095,6 +2231,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) সবিতা.** 'সবিতা' is a Sanskrit-origin word for the Sun ('সূর্য').
 
@@ -2116,6 +2253,7 @@
 
    - Tip: words with 'শশ' (hare), 'সুধা' (nectar), 'হিম' (cool) or 'নিশা' (night) are Moon words; words with 'দিবা'/'দিন' (day) or 'ভা' (light) are Sun words.
 
+   </blockquote>
    </details>
 
 24. **‘অর্ণব’ শব্দের অর্থ কী?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -2128,6 +2266,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) সাগর.** 'অর্ণব' is a Sanskrit-origin word that means the sea or ocean ('সাগর', 'সমুদ্র').
 
@@ -2149,6 +2288,7 @@
 
    - Do not confuse 'অর্ণব' (sea) with 'অর্ক' (Sun).
 
+   </blockquote>
    </details>
 
 25. **বিপরীতার্থক শব্দের ক্ষেত্রে নিচের কোনটি ভুল?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -2161,6 +2301,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as printed): (c) কৃশ-মূল.** 'কৃশ' means thin. Its real antonym is 'স্থূল' (fat), not 'মূল' (root, origin). So 'কৃশ-মূল' is not an antonym pair.
 
@@ -2184,6 +2325,7 @@
    | নবীন | প্রবীণ |
    | উত্থান | পতন |
 
+   </blockquote>
    </details>
 
 26. **“Every man is for himself” এর সঠিক বাংলা অনুবাদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -2196,6 +2338,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) চাচা আপন প্রাণ বাঁচা.** "Every man is for himself" means that in danger each person looks after only his own safety. The Bangla proverb 'চাচা আপন প্রাণ বাঁচা' says exactly the same thing.
 
@@ -2218,6 +2361,7 @@
    | Might is right | জোর যার মুল্লুক তার |
    | A friend in need is a friend indeed | অসময়ের বন্ধুই প্রকৃত বন্ধু |
 
+   </blockquote>
    </details>
 
 27. **'ব্যক্ত' শব্দের বিপরীতার্থক শব্দ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -2230,6 +2374,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) গুপ্ত.** 'ব্যক্ত' means expressed or made known. 'গুপ্ত' means hidden or secret. So 'গুপ্ত' is its opposite.
 
@@ -2252,6 +2397,7 @@
    | দৃঢ় | শিথিল |
    | স্পষ্ট | অস্পষ্ট |
 
+   </blockquote>
    </details>
 
 28. **নিচের কোন বিপরীত শব্দগুচ্ছ সঠিক নয়?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -2264,6 +2410,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) আগ্রহ-নিগ্রহ.** 'নিগ্রহ' (punishment, oppression) is the antonym of 'অনুগ্রহ' (kindness, favour), not of 'আগ্রহ'. The antonym of 'আগ্রহ' (interest, eagerness) is 'অনাগ্রহ' or 'নিরাগ্রহ'.
 
@@ -2286,6 +2433,7 @@
    | অর্বাচীন | প্রাচীন |
    | উত্থান | পতন |
 
+   </blockquote>
    </details>
 
 29. **‘Agora’ শব্দের বাংলা পরিভাষা -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -2298,6 +2446,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as keyed): (b) পণ্যাগার.** None of the printed options is the standard term, but 'পণ্যাগার' is the closest. In ancient Greek cities the 'agora' was the central open public place, used both for meetings and as the market where goods were sold. 'পণ্যাগার' ('পণ্য' = goods + 'আগার' = house, store) carries the "market of goods" part of that meaning.
 
@@ -2320,6 +2469,7 @@
    | শস্যাগার | granary |
    | কারাগার | jail |
 
+   </blockquote>
    </details>
 
 30. **“For good’ এর অনুবাদ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
@@ -2332,6 +2482,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. চিরতরে.** The English phrase "for good" means **forever / permanently**. Its Bangla meaning is 'চিরতরে' or 'চিরকালের জন্য'.
 
@@ -2354,6 +2505,7 @@
    | by and by | ক্রমে ক্রমে |
    | off and on | মাঝে মাঝে |
 
+   </blockquote>
    </details>
 
 31. **অলস এর বাগধারা কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -2366,6 +2518,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) গোঁফখেজুরে.** The বাগধারা (idiom) 'গোঁফখেজুরে' means an extremely lazy person.
 
@@ -2388,6 +2541,7 @@
    | কূপমণ্ডূক | সীমিত জ্ঞানসম্পন্ন |
    | ননীর পুতুল | শ্রমবিমুখ / অতি কোমল |
 
+   </blockquote>
    </details>
 
 32. **সূর্য শব্দের সমার্থক কী?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -2400,6 +2554,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: খ. অর্ক.** 'অর্ক' is a Sanskrit-origin synonym of 'সূর্য' (the Sun).
 
@@ -2419,6 +2574,7 @@
    | সমুদ্র | অর্ণব, জলধি, সিন্ধু, বারিধি, পারাবার, রত্নাকর |
    | পল্লব | কিশলয়, নবপত্র |
 
+   </blockquote>
    </details>
 
 33. **কোনটি সূর্য এর সমার্থক শব্দ?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -2431,6 +2587,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) রবি.** 'রবি' means the Sun, so it is a synonym of 'সূর্য'.
 
@@ -2451,6 +2608,7 @@
    | বাতাস | পবন, অনিল, সমীর, বায়ু, মারুত, সমীরণ |
    | পৃথিবী | বসুধা, ধরা, মেদিনী, বসুন্ধরা, অবনী, ধরিত্রী |
 
+   </blockquote>
    </details>
 
 34. **বৃক্ষ শব্দের সমার্থক নয় কোনটি?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -2463,6 +2621,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) কানন.** 'কানন' means a forest or a garden, not a single tree. So it is **not** a synonym of 'বৃক্ষ' (tree).
 
@@ -2484,6 +2643,7 @@
 
    - Common trap: 'কানন' and 'অরণ্য' are forest words, not tree words.
 
+   </blockquote>
    </details>
 
 35. **'ঋজু' শব্দের বিপরীত শব্দ কোনটি?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -2496,6 +2656,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) বক্র.** 'ঋজু' means straight or upright (সোজা). Its opposite is 'বক্র', which means bent or crooked (বাঁকা).
 
@@ -2517,6 +2678,7 @@
    | শুভ্র | কৃষ্ণ |
    | শান্ত | অশান্ত / দুরন্ত |
 
+   </blockquote>
    </details>
 
 36. **কোনটি "কোকিল" শব্দের সমার্থক শব্দ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -2529,6 +2691,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) পরভৃত.** 'পরভৃত' is a synonym of 'কোকিল' (cuckoo).
 
@@ -2551,6 +2714,7 @@
 
    - Trap: 'বিহঙ্গ' means any bird, so it is not the special word for the cuckoo.
 
+   </blockquote>
    </details>
 
 ### ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (30)
@@ -2565,6 +2729,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 'ধ্বনি'.** A 'ধ্বনি' (speech sound) is exactly the thing we produce with our speech organs, which Bangla grammar calls 'বাগযন্ত্র'.
 
@@ -2594,6 +2759,7 @@
    - Basic element and smallest unit of a sentence: **'শব্দ'**.
    - The three basic parts of every language: 'ধ্বনি', 'শব্দ', 'বাক্য' (add 'অর্থ' when four are asked).
 
+   </blockquote>
    </details>
 
 2. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -2606,6 +2772,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) ব্যঞ্জন দ্বিত্ব (consonant doubling).** In "বড় > বড্ড", the consonant sound is doubled to add stress, so it is ব্যঞ্জনদ্বিত্ব.
 
@@ -2627,6 +2794,7 @@
    | ব্যঞ্জন বিকৃতি | কবাট > কপাট |
    | ব্যঞ্জনচ্যুতি | বউদিদি > বউদি |
 
+   </blockquote>
    </details>
 
 3. **বাগযন্ত্রের অংশ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -2639,6 +2807,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) সবকটি.** 'বাগযন্ত্র' means all the body organs that work together to produce speech sounds. The voice box (স্বরযন্ত্র), the lungs (ফুসফুস) and the teeth (দাঁত) are all part of it.
 
@@ -2654,6 +2823,7 @@
    - The smallest unit of sound made by বাগযন্ত্র is ধ্বনি; the written sign of a sound is বর্ণ.
    - The **ফুসফুস** is the source of the air stream; the **স্বরতন্ত্রী** decides whether a sound is ঘোষ (voiced) or অঘোষ (voiceless).
 
+   </blockquote>
    </details>
 
 4. **ক থেকে ঙ পর্যন্ত পাঁচটি ধ্বনি হচ্ছে—** *[CAAB Assistant Programmer 03-12-26]*  
@@ -2666,6 +2836,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) কণ্ঠ্য ধ্বনি.** The first group of consonants — ক, খ, গ, ঘ, ঙ (the ক-বর্গ) — is spoken by raising the back of the tongue (জিহ্বামূল) to the soft palate near the throat. Bangla grammar calls them 'কণ্ঠ্য' (throat sounds); some books also call them 'জিহ্বামূলীয়'.
 
@@ -2687,6 +2858,7 @@
    | ত-বর্গ | ত থ দ ধ ন | দন্ত্য |
    | প-বর্গ | প ফ ব ভ ম | ওষ্ঠ্য |
 
+   </blockquote>
    </details>
 
 5. **কোনগুলো মহাপ্রাণ ব্যঞ্জনের উদাহরণ?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -2699,6 +2871,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) ফ, ভ, ঘ, ধ.** All four are মহাপ্রাণ consonants. A মহাপ্রাণ (aspirated) sound is spoken with a strong puff of breath; an অল্পপ্রাণ (unaspirated) sound is spoken with little breath.
 
@@ -2723,6 +2896,7 @@
    - ঘোষ (voiced) = 3rd, 4th, 5th letters; অঘোষ (voiceless) = 1st, 2nd letters.
    - So ঘ, ঝ, ঢ, ধ, ভ are both ঘোষ **and** মহাপ্রাণ.
 
+   </blockquote>
    </details>
 
 6. **“সুন্দর” শব্দের প্রমিত উচ্চারণ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -2735,6 +2909,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) শুন্দোর্.** In standard (প্রমিত) Bangla, 'সুন্দর' is pronounced [শুন্‌দোর্] — "shun-dor".
 
@@ -2762,6 +2937,7 @@
    | মর্যাদা | মোর্‌জাদা |
    | অতঃপর | অতোপ্‌পর্ |
 
+   </blockquote>
    </details>
 
 7. **“আসমান” শব্দে “স” এর উচ্চারণ হলো—** *[CAAB Assistant Programmer 03-12-26]*  
@@ -2774,6 +2950,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) দন্তমূলীয়.** In 'আসমান' the letter 'স' is spoken as a real [s] sound (not as [শ]). To make [s], the tip of the tongue comes close to the gum ridge just behind the upper teeth (দন্তমূল). So its place of articulation is 'দন্তমূলীয়' (alveolar).
 
@@ -2797,6 +2974,7 @@
    | কণ্ঠ্য | ক খ গ ঘ ঙ |
    | কণ্ঠনালীয় | হ |
 
+   </blockquote>
    </details>
 
 8. **‘দক্ষ’-এর সঠিক উচ্চারণ-** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -2809,6 +2987,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) দোকখো.** The standard (প্রমিত) pronunciation of 'দক্ষ' is [দোক্‌খো].
 
@@ -2835,6 +3014,7 @@
 
    - At the start of a word 'ক্ষ' sounds like [খ] (ক্ষমা → খমা); inside a word it is [ক্‌খ].
 
+   </blockquote>
    </details>
 
 9. **বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -2847,6 +3027,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ৭ টি.** Bangla has **7** মৌলিক স্বরধ্বনি (basic vowel sounds): ই, এ, অ্যা, আ, অ, ও, উ.
 
@@ -2868,6 +3049,7 @@
    | মোট বর্ণ | 50 |
    | মাত্রাহীন বর্ণ | 10 (এ ঐ ও ঔ ঙ ঞ ৎ ং ঃ ঁ) |
 
+   </blockquote>
    </details>
 
 10. **‘Phonology’ শব্দের অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -2880,6 +3062,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ধ্বনিতত্ব** (correct spelling: 'ধ্বনিতত্ত্ব'). Phonology is the part of grammar that studies speech sounds — how they are made, grouped and changed. Its Bangla term is 'ধ্বনিতত্ত্ব'.
 
@@ -2902,6 +3085,7 @@
 
    - সন্ধি is studied under ধ্বনিতত্ত্ব; সমাস is studied under রূপতত্ত্ব.
 
+   </blockquote>
    </details>
 
 11. **কোন বর্গীয় ধ্বনির আগে মূর্ধন্য ণ হয় না?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -2914,6 +3098,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ত-বর্গ.** By the ণত্ব বিধান (the rules for using মূর্ধন্য 'ণ'), a nasal joined with a ত-বর্গ letter (ত, থ, দ, ধ) is always দন্ত্য 'ন', never 'ণ'. Examples: অন্ত, গ্রন্থ, বৃন্দ, ক্রন্দন.
 
@@ -2933,6 +3118,7 @@
    - বিদেশি শব্দে ণ হয় না: কোরান, জার্মান.
    - সমাসবদ্ধ শব্দে সাধারণত ণ হয় না: ত্রিনয়ন, সর্বনাম.
 
+   </blockquote>
    </details>
 
 12. **বড় থেকে বড্ড কোন ধরনের পরিবর্তন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -2945,6 +3131,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ. 'ব্যঞ্জনদ্বিত্ব'.** In 'বড় > বড্ড' the consonant sound is said twice ('ড্ড') to give the word extra force. Doubling a consonant like this is called 'ব্যঞ্জনদ্বিত্ব' (consonant doubling).
 
@@ -2970,6 +3157,7 @@
    | 'স্বরভক্তি' / 'বিপ্রকর্ষ' | a vowel is inserted inside a conjunct | 'প্রীতি > পিরীতি' |
    | 'সম্প্রকর্ষ' / 'স্বরলোপ' | a vowel is dropped | 'জানালা > জান্‌লা' |
 
+   </blockquote>
    </details>
 
 13. **হ্ম কোন কোন বর্ণের সমন্বয়ে তৈরি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -2977,6 +3165,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 'হ্ম' = 'হ্' + 'ম'.** The conjunct letter 'হ্ম' is formed by joining 'হ্' ('হ' without its built-in vowel) with 'ম'.
 
@@ -2998,6 +3187,7 @@
    | 'ঞ্চ' | 'ঞ্' + 'চ' | 'অঞ্চল' |
    | 'ষ্ণ' | 'ষ্' + 'ণ' | 'কৃষ্ণ' |
 
+   </blockquote>
    </details>
 
 14. **কোন দুটি মূল স্বরধ্বনি নয়?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -3011,6 +3201,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 'ঐ, ঔ'.** 'ঐ' and 'ঔ' are compound vowels ('যৌগিক স্বরধ্বনি'), not basic vowels ('মৌলিক স্বরধ্বনি'). (Options (a) and (d) are printed the same, so both carry this answer; the key marks (d).)
 
@@ -3035,6 +3226,7 @@
    - Bangla has only two compound vowel **letters**: 'ঐ' and 'ঔ'.
    - The basic sound 'অ্যা' has no letter of its own; it is written with 'এ' or 'য-ফলা + আ-কার' (e.g. 'দেখা', 'ব্যাকরণ').
 
+   </blockquote>
    </details>
 
 15. **ভাষার মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -3048,6 +3240,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: খ. 'ধ্বনি'.** Standard Bangla grammar books say the main element ('মূল উপাদান') of language is 'ধ্বনি' (speech sound).
 
@@ -3069,6 +3262,7 @@
 
    Read the question word carefully: 'উপাদান' → 'ধ্বনি', 'উপকরণ' → 'বাক্য'.
 
+   </blockquote>
    </details>
 
 16. **ভাষার মূল উপকরণ কী?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -3081,6 +3275,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ. 'বাক্য'.** Bangla grammar texts state: "ভাষার মূল উপকরণ বাক্য, বাক্যের মৌলিক উপাদান শব্দ" — the main material of language is the sentence, and the basic element of a sentence is the word.
 
@@ -3102,6 +3297,7 @@
 
    Some guidebooks mix up 'উপাদান' and 'উপকরণ', so read the exact word in the question before answering.
 
+   </blockquote>
    </details>
 
 17. **বাংলা বর্ণমালায় কয়টি ফলা?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -3114,6 +3310,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: খ. ছয়টি (six).** Bangla has six 'ফলা': 'য-ফলা', 'র-ফলা', 'ল-ফলা', 'ব-ফলা', 'ম-ফলা' and 'ন-ফলা'.
 
@@ -3137,6 +3334,7 @@
    - Letters without a top line ('মাত্রাহীন'): 10; half-line ('অর্ধমাত্রা'): 8; full-line ('পূর্ণমাত্রা'): 32.
    - Total letters 50 = 11 vowels + 39 consonants.
 
+   </blockquote>
    </details>
 
 18. **ভাষার ক্ষুদ্রতম একক কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -3149,6 +3347,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক. 'ধ্বনি'.** The smallest unit of language is the speech sound, 'ধ্বনি'.
 
@@ -3176,6 +3375,7 @@
    - Basic element and smallest unit of a sentence: **'শব্দ'**.
    - The three basic parts of every language: 'ধ্বনি', 'শব্দ', 'বাক্য' (add 'অর্থ' when four are asked).
 
+   </blockquote>
    </details>
 
 19. **কোন দুটি মূল স্বরধ্বনি নয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -3188,6 +3388,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ. 'ঐ, ঔ'.** 'ঐ' and 'ঔ' are compound vowels ('যৌগিক স্বরধ্বনি'), each made of two vowel sounds, so they are not basic vowels ('মৌলিক স্বরধ্বনি').
 
@@ -3210,6 +3411,7 @@
    | Consonant letters ('ব্যঞ্জনবর্ণ') | 39 |
    | Total letters | 50 |
 
+   </blockquote>
    </details>
 
 20. **‘তীক্ষ্ণ’ শব্দের যুক্তব্যঞ্জনের সঠিক বিশ্লেষণ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -3222,6 +3424,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b), meant as 'ক্ + ষ্ + ণ'.** In 'তীক্ষ্ণ' (sharp) the conjunct 'ক্ষ্ণ' is made of three consonants: 'ক্' + 'ষ্' + 'ণ'. The printed option (b) has been garbled in transcription ('ক্+ষ্ণ+ন'), but it is the only option that starts with 'ক্' and contains 'ষ' and 'ণ', so it stands for the right analysis.
 
@@ -3244,6 +3447,7 @@
    | 'হ্ম' | 'হ্' + 'ম' | 'ব্রাহ্মণ' |
    | 'জ্ঞ' | 'জ্' + 'ঞ' | 'জ্ঞান' |
 
+   </blockquote>
    </details>
 
 21. **'বন্ধন' শব্দের সঠিক অক্ষর বিন্যাস কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -3256,6 +3460,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 'বন্ + ধন্'.** The word 'বন্ধন' is said in two breath-pushes, 'বন্' and 'ধন্', so it has these two syllables ('অক্ষর').
 
@@ -3274,6 +3479,7 @@
    - More examples: 'কলম' = 'ক' + 'লম্'; 'আমরা' = 'আম্' + 'রা'; 'সংগীত' = 'সং' + 'গীত্'.
    - A syllable is a unit of pronunciation; a letter ('বর্ণ') is a unit of writing.
 
+   </blockquote>
    </details>
 
 22. **কোনটি ঘোষ মহাপ্রাণ ধ্বনি-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -3286,6 +3492,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 'ঝ'.** In every consonant group ('বর্গ') the 4th letter is 'ঘোষ মহাপ্রাণ' (voiced and aspirated), and 'ঝ' is the 4th letter of the 'চ-বর্গ'.
 
@@ -3315,6 +3522,7 @@
    - The 5th letter of each group is a nasal ('নাসিক্য') sound and is voiced.
    - 'হ' is also a voiced aspirated ('ঘোষ মহাপ্রাণ') sound outside the groups.
 
+   </blockquote>
    </details>
 
 23. **প্রত্যেক ভাষারই তিনটি মৌলিক অংশ হলো?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -3327,6 +3535,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক. 'ধ্বনি, শব্দ, বাক্য'.** Every language is built from three basic parts: sounds, words and sentences.
 
@@ -3349,6 +3558,7 @@
 
    - 'সন্ধি' is discussed in 'ধ্বনিতত্ত্ব'; 'সমাস', 'প্রত্যয়', 'উপসর্গ' in 'শব্দতত্ত্ব'.
 
+   </blockquote>
    </details>
 
 24. **বাংলা স্বরধ্বনি কয়টি?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -3361,6 +3571,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: গ. ৭টি (seven).** Bangla has seven basic vowel sounds ('মৌলিক স্বরধ্বনি'): 'অ', 'আ', 'ই', 'উ', 'এ', 'ও' and 'অ্যা'.
 
@@ -3385,6 +3596,7 @@
 
    - If a question says 'স্বরবর্ণ' (vowel letters), the answer is 11; if it says 'স্বরধ্বনি' or 'মৌলিক স্বরধ্বনি' (vowel sounds), the answer is 7.
 
+   </blockquote>
    </details>
 
 25. **ভাষার ক্ষুদ্রতম একক হচ্ছে-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
@@ -3397,6 +3609,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক. 'ধ্বনি'.** The smallest unit of language is the speech sound ('ধ্বনি'); a letter ('বর্ণ') is only its written form.
 
@@ -3417,6 +3630,7 @@
    - The three basic parts of every language: 'ধ্বনি', 'শব্দ', 'বাক্য' (add 'অর্থ' when four are asked).
    - Letter = written form of a sound ('ধ্বনির লিখিত রূপ বর্ণ').
 
+   </blockquote>
    </details>
 
 26. **দুটি ব্যঞ্জনবর্ণের পরস্পর পরিবর্তন কে বলে-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -3429,6 +3643,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 'ধ্বনি বিপর্যয়'.** When two consonants inside a word swap their places, the change is called 'ধ্বনি বিপর্যয়' (metathesis).
 
@@ -3454,6 +3669,7 @@
    | 'স্বরভক্তি' / 'বিপ্রকর্ষ' | a vowel is inserted inside a conjunct | 'প্রীতি > পিরীতি' |
    | 'সম্প্রকর্ষ' / 'স্বরলোপ' | a vowel is dropped | 'জানালা > জান্‌লা' |
 
+   </blockquote>
    </details>
 
 27. **ব্রাহ্মণশব্দে ‘হ্ম’-এর বিশ্লেষিত রূপ-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -3466,6 +3682,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 'হ্+ম'.** The conjunct 'হ্ম' in 'ব্রাহ্মণ' is made of 'হ্' ('হ' without its built-in vowel) and 'ম'.
 
@@ -3488,6 +3705,7 @@
    | 'ক্ষ্ণ' | 'ক্' + 'ষ্' + 'ণ' | 'তীক্ষ্ণ' |
    | 'জ্ঞ' | 'জ্' + 'ঞ' | 'বিজ্ঞান' |
 
+   </blockquote>
    </details>
 
 28. **'Morphology' এর সমার্থক বাংলা প্রতিশব্দ হল?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -3500,6 +3718,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 'শব্দতত্ত্ব'.** Morphology is the study of how words are formed, and in Bangla grammar that branch is called 'শব্দতত্ত্ব' (also 'রূপতত্ত্ব').
 
@@ -3520,6 +3739,7 @@
    | Syntax | 'বাক্যতত্ত্ব' | sentence types, 'বাচ্য', punctuation |
    | Semantics | 'অর্থতত্ত্ব' | meaning, synonyms, antonyms |
 
+   </blockquote>
    </details>
 
 29. **বাংলা স্বরবর্ণে স্বরধ্বনিমূল কয়টি?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -3532,6 +3752,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) সাতটি (seven).** Bangla has seven basic vowel sounds, also called vowel phonemes ('স্বরধ্বনিমূল' or 'মৌলিক স্বরধ্বনি'): 'অ', 'আ', 'ই', 'উ', 'এ', 'ও' and 'অ্যা'.
 
@@ -3550,6 +3771,7 @@
    | Consonant letters ('ব্যঞ্জনবর্ণ') | 39 |
    | Total letters | 50 |
 
+   </blockquote>
    </details>
 
 30. **স্বরসঙ্গতির উদাহরণ কোনটি?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -3562,6 +3784,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 'দেশি > দিশি'.** Vowel harmony ('স্বরসঙ্গতি') means one vowel in a word changes to become like another vowel in the same word. In 'দেশি > দিশি' the 'এ' changes to 'ই' to match the final 'ই'.
 
@@ -3589,6 +3812,7 @@
 
    - Other kinds of 'স্বরসঙ্গতি': 'মধ্যগত' ('বিলাতি > বিলিতি') and 'অন্যোন্য' ('মোজা > মুজো').
 
+   </blockquote>
    </details>
 
 ### বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (20)
@@ -3603,6 +3827,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 'কর্তৃবাচ্য'.** In "কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না" the doer ('অপূর্ব') is the main person of the sentence and the verb 'পারিল না' agrees with him, so it is in the active voice ('কর্তৃবাচ্য').
 
@@ -3623,6 +3848,7 @@
    | 'ভাববাচ্য' | the action | 'আমার ভাত খাওয়া হয়' |
    | 'কর্মকর্তৃবাচ্য' | object acts as doer | 'বাঁশি বাজে', 'কলমটা লেখে ভালো' |
 
+   </blockquote>
    </details>
 
 2. **নিচের কোনটি শুদ্ধ বাক্য?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
@@ -3635,6 +3861,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 'ইহার আবশ্যকতা নাই'.** It is the only sentence with no grammatical error; each of the other three uses a wrong word form.
 
@@ -3659,6 +3886,7 @@
 
    - Adding '-তা' to a word that is already a noun ('সৌজন্য', 'দারিদ্র্য') is a common error.
 
+   </blockquote>
    </details>
 
 3. **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব কোন বাক্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
@@ -3671,6 +3899,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 'যৌগিক'.** The sentence has two independent clauses — "বিবাহ করিতে আসিয়াছি" and "বিবাহ করিয়া যাইব" — placed side by side, and neither depends on the other. Two or more independent clauses in one sentence make a compound sentence ('যৌগিক বাক্য').
 
@@ -3692,6 +3921,7 @@
 
    - Joining words of 'যৌগিক': 'এবং', 'ও', 'কিন্তু', 'অথবা', 'তথাপি', 'সুতরাং'.
 
+   </blockquote>
    </details>
 
 4. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
@@ -3704,6 +3934,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) সেমিকোলন (';').** The rule in Bangla punctuation is: when several independent sentences are written as one sentence, a semicolon is placed between them.
 
@@ -3727,6 +3958,7 @@
    | Dash ('—') | one second |
    | Hyphen ('-') | no pause |
 
+   </blockquote>
    </details>
 
 5. **কোনটি অস্তিবাচক বাক্য-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
@@ -3739,6 +3971,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 'আপনি আমায় অবিশ্বাস করেছেন'.** An affirmative sentence ('অস্তিবাচক বাক্য') states something positively and has no negative word such as 'না', 'নয়', 'নি', 'নেই'. Only option (d) has no such word.
 
@@ -3757,6 +3990,7 @@
    - Sentence types by meaning: statement ('বিবৃতিমূলক': affirmative or negative), question ('প্রশ্নবোধক'), command ('অনুজ্ঞাসূচক'), wish ('ইচ্ছা' / 'প্রার্থনাসূচক'), emotion ('আবেগসূচক').
    - Sentence types by structure: 'সরল', 'জটিল', 'যৌগিক'.
 
+   </blockquote>
    </details>
 
 6. **নিচের কোনটি সাধু রীতির বৈশিষ্ট্য নয়?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -3769,6 +4003,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) তদ্ভব শব্দবহুল.** Having many তদ্ভব words is a feature of **চলিত** (colloquial standard) Bengali, not of **সাধু** (formal literary) Bengali. সাধু রীতি is full of তৎসম words.
 
@@ -3794,6 +4029,7 @@
    | Word order | fixed | flexible |
    | Mixing both styles | a fault called গুরুচণ্ডালী দোষ | |
 
+   </blockquote>
    </details>
 
 7. **কোনটি শুদ্ধ বাক্য?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -3806,6 +4042,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: গ) 'একটা গোপনীয় কথা বলি'.** In sentence-correction questions, exam keys treat 'গোপনীয় কথা' (a confidential matter) as the correct phrase and 'গোপন কথা' as faulty.
 
@@ -3826,6 +4063,7 @@
    - Words of foreign origin never take 'ণ': 'কোরান', 'গভর্নর', 'জার্মান'.
    - In correct-sentence questions, check spelling first ('ণ/ন', 'শ/ষ/স', 'ই/ঈ'). Then check that each word has the right form (noun or adjective) for its place.
 
+   </blockquote>
    </details>
 
 8. **ইঙ্গিতময়, অর্থপূর্ণ, ভাবঘন বাক্যকে সম্প্রসারিত করার নাম কী?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -3838,6 +4076,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) 'ভাব-সম্প্রসারণ'.** Expanding a short, suggestive and meaning-packed sentence to bring out its hidden idea is called 'ভাব-সম্প্রসারণ' (expansion of an idea).
 
@@ -3859,12 +4098,14 @@
    | 'রচনা' | write a full essay | a topic |
    | 'অনুচ্ছেদ' | one short paragraph on one idea | a topic |
 
+   </blockquote>
    </details>
 
 9. **নিচের কোনটি সরল বাক্য?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **No answer can be given: the options of this question are missing in the source.** The paper's four sentences were not recorded, so we cannot say which one is simple.
 
@@ -3886,6 +4127,7 @@
 
    - 'হলে' is a non-finite verb, so "বৃষ্টি হলে আমি যাব না" is simple even though it has a condition.
 
+   </blockquote>
    </details>
 
 10. **কমার বিরতিকাল কতক্ষণ?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
@@ -3898,6 +4140,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) '১ বলতে যে সময় লাগে'.** When reading, we pause at a comma only for as long as it takes to say "এক" (one).
 
@@ -3922,6 +4165,7 @@
    | Dash ('—') | 1 second |
    | Hyphen ('-') | no pause |
 
+   </blockquote>
    </details>
 
 11. **সাধু ও চলিত রীতির মিশ্রণে বাক্য কোন দোষে দুষ্ট হয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
@@ -3934,6 +4178,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 'গুরুচণ্ডালী দোষে'.** Mixing the formal 'সাধু' style and the everyday 'চলিত' style in one sentence is a fault called 'গুরুচণ্ডালী দোষ'.
 
@@ -3956,6 +4201,7 @@
 
    - A good sentence needs three qualities: 'আকাঙ্ক্ষা' (expectancy), 'আসত্তি' (proper order) and 'যোগ্যতা' (meaningful fit).
 
+   </blockquote>
    </details>
 
 12. **তার বয়স বেড়েছে কিন্তু বুদ্ধি বাড়েনি- এটি কোন ধরনের বাক্য ?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -3969,6 +4215,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) যৌগিক বাক্য.** The sentence has two independent parts joined by the conjunction "কিন্তু" (but), and that makes it a compound sentence.
 
@@ -3996,6 +4243,7 @@
    - A *finite verb* (সমাপিকা ক্রিয়া) completes the meaning, e.g. ভাঙল, করে. A *non-finite verb* (অসমাপিকা ক্রিয়া) does not, e.g. করে (having done), গিয়ে.
    - Count the finite verbs and look at the linking word: no link = simple, subordinating link = complex, coordinating link = compound.
 
+   </blockquote>
    </details>
 
 13. **কোনটিতে সকর্মক ক্রিয়া রয়েছে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
@@ -4009,6 +4257,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) আমি বই পড়ছি.** The verb *পড়ছি* has an object, *বই*, so it is a transitive verb (সকর্মক ক্রিয়া).
 
@@ -4034,6 +4283,7 @@
    - "কী" finds the thing-object; "কাকে" finds the person-object.
    - A সকর্মক verb used without an object acts as অকর্মক (সে খায় না, শুধু ঘুমায়).
 
+   </blockquote>
    </details>
 
 14. **সাধুভাষা থেকে চলিত বাংলায় লিখতে কোন পদযুগলের পরিবর্তন ঘটে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -4046,6 +4296,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) সর্বনাম ও ক্রিয়া.** When you turn *sadhu bhasha* (the old formal written style) into *cholito bhasha* (the modern standard style), the pronouns and the verbs change form.
 
@@ -4074,6 +4325,7 @@
    - Mixing sadhu and cholito forms in one piece is a fault called **গুরুচণ্ডালী দোষ** (e.g. "শবপোড়া" or "মড়াদাহ" in place of "শবদাহ").
    - Sadhu bhasha is fixed and unchanging; cholito bhasha is lively and fits speech and drama.
 
+   </blockquote>
    </details>
 
 15. **আমি ______ প্রার্থনা করি। শূন্যস্থানে বসবে?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -4086,6 +4338,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) কায়মনোবাক্যে.** The word joins কায় (body), মন (mind) and বাক্য (speech), and the correct joined form is *কায়মনোবাক্য*, written as one word.
 
@@ -4109,6 +4362,7 @@
    - Rule: *অঃ* + a voiced consonant (গ, জ, দ, ব, ম, য, র, ল ...) → *ও*.
    - A compound word is always written as one word, with no space inside.
 
+   </blockquote>
    </details>
 
 16. **“যে পরিশ্রম করে, সে-ই সুখলাভ করে”। কোন ধরনের বাক্য?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
@@ -4121,6 +4375,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) মিশ্র বাক্য.** The sentence has one main clause and one dependent clause linked by the pair "যে ... সে-ই", so it is a complex (মিশ্র or জটিল) sentence.
 
@@ -4148,6 +4403,7 @@
    - A *finite verb* (সমাপিকা ক্রিয়া) completes the meaning, e.g. ভাঙল, করে. A *non-finite verb* (অসমাপিকা ক্রিয়া) does not, e.g. করে (having done), গিয়ে.
    - Count the finite verbs and look at the linking word: no link = simple, subordinating link = complex, coordinating link = compound.
 
+   </blockquote>
    </details>
 
 17. **তুমি আসবে বলে হে স্বাধীনতা সখিনা বিবির কপাল ভাঙল। এটি কোন বাক্য?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -4160,6 +4416,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) মিশ্র বা জটিল.** "তুমি আসবে বলে" is a dependent clause that gives the reason, and "সখিনা বিবির কপাল ভাঙল" is the main clause, so the sentence is complex.
 
@@ -4188,6 +4445,7 @@
    - A *finite verb* (সমাপিকা ক্রিয়া) completes the meaning, e.g. ভাঙল, করে. A *non-finite verb* (অসমাপিকা ক্রিয়া) does not, e.g. করে (having done), গিয়ে.
    - Count the finite verbs and look at the linking word: no link = simple, subordinating link = complex, coordinating link = compound.
 
+   </blockquote>
    </details>
 
 18. **কোনটি সার্থক বাক্যের গুণাবলীর মধ্যে পড়ে না-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -4200,6 +4458,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) আসক্তি.** The three qualities of a meaningful sentence are আকাঙ্ক্ষা, আসত্তি and যোগ্যতা. "আসক্তি" (attachment, addiction) is not one of them.
 
@@ -4227,6 +4486,7 @@
    - Changing an idiom always kills যোগ্যতা: "অরণ্যে রোদন" → "বনে ক্রন্দন" is wrong.
    - পদক্রম (word order) is part of আসত্তি, not a separate quality.
 
+   </blockquote>
    </details>
 
 19. **‘কাজটি শেষ করার জন্য সে আদা-কাঁচকলা খেয়ে নেমেছে।’ বাক্যটি কী হারিয়েছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -4239,6 +4499,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) যোগ্যতা.** The sentence has twisted a fixed idiom, so its words no longer make sense together, and it loses *যোগ্যতা* (compatibility of meaning).
 
@@ -4264,6 +4525,7 @@
    - Changing an idiom always kills যোগ্যতা: "অরণ্যে রোদন" → "বনে ক্রন্দন" is wrong.
    - পদক্রম (word order) is part of আসত্তি, not a separate quality.
 
+   </blockquote>
    </details>
 
 20. **"হায় এ আমার কী হল" বাক্যটিতে পর্যায়ক্রমে কোন বিরামচিহ্ন বসবে?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -4276,6 +4538,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) বিস্ময়সূচক, দাঁড়ি.** The correct form is **"হায়! এ আমার কী হল।"** — an exclamation mark after the emotional word *হায়*, and a full stop (দাঁড়ি) at the end.
 
@@ -4304,6 +4567,7 @@
    | ; | সেমিকোলন | pause longer than a comma |
    | — | ড্যাশ | to add an explanation or example |
 
+   </blockquote>
    </details>
 
 ### বানান ও শুদ্ধিকরণ (17)
@@ -4318,6 +4582,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) শুধুমাত্র.** The other three are clear spelling mistakes; "শুধুমাত্র" is the only form that is in normal accepted use.
 
@@ -4341,6 +4606,7 @@
    | সকল ... গণ (সকল ছাত্রগণ) | সকল ছাত্র / ছাত্রগণ | বাহুল্য দোষ |
    | চলাকালীন সময়ে | চলাকালে | বাহুল্য দোষ |
 
+   </blockquote>
    </details>
 
 2. **নিচের কোন বানানটি শুদ্ধ?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -4353,6 +4619,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) নিরীহ.** The correct spelling is *নিরীহ*: short ই-কার on নি, long ঈ-কার on রী.
 
@@ -4376,12 +4643,14 @@
 
    - Trick: নিঃ + র... becomes **নী** (long ঈ) because the visarga drops and the vowel lengthens: নীরব, নীরস, নীরোগ. But নির্ + a vowel keeps the short ই: নিরীহ, নিরীক্ষা, নিরাপদ.
 
+   </blockquote>
    </details>
 
 3. **ষত্ববিধানের বহুল ব্যবহৃত অঙ্গ কোনটি?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: তৎসম শব্দ (Sanskrit-origin words).** The rules of ষ-ত্ব বিধান are used mainly with তৎসম words, so that is the area where they apply.
 
@@ -4402,6 +4671,7 @@
 
    - The twin rule for ন and ণ is **ণ-ত্ব বিধান**; it also applies to তৎসম words only.
 
+   </blockquote>
    </details>
 
 4. **উৎকর্ষতা কি কারণে অশুদ্ধ?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
@@ -4414,6 +4684,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) প্রত্যয়জনিত.** "উৎকর্ষ" already means "excellence" as a noun, so adding the suffix *-তা* again is an extra, wrong suffix (a প্রত্যয় error).
 
@@ -4438,6 +4709,7 @@
 
    - Trick: words that already start with an ঐ / ঔ vowel change (দৈন্য, সৌজন্য, ঔদার্য) are already nouns; never add -তা to them.
 
+   </blockquote>
    </details>
 
 5. **নিচের কোন বানানটি সঠিক?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -4445,6 +4717,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: জিগীষা.** The correct spelling has a short ই-কার on জি, a long ঈ-কার on গী and a retroflex ষ: **জিগীষা**, meaning "the wish to win".
 
@@ -4465,6 +4738,7 @@
 
    - Watch the long vowels: শুশ্রূষা (long ঊ on শ্রূ), মুমূর্ষু (long ঊ on মূ), জিজীবিষা (long ঈ on জী).
 
+   </blockquote>
    </details>
 
 6. **সঠিক বানান চিহ্নিত করুনঃ** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -4478,6 +4752,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) চরিত্র.** "চরিত্র" is spelled correctly, and it is the answer in the exam key. Note, though, that (ক) বীণাপাণি and (গ) মূঢ় are also printed in their correct forms, so the question as printed is faulty; only (ঘ) is clearly wrong.
 
@@ -4501,6 +4776,7 @@
 
    - Sandhi trick: ই + ঊ → যূ (প্রতি + ঊষা = প্রত্যূষ), while ই + উ → যু (প্রতি + উত্তর = প্রত্যুত্তর).
 
+   </blockquote>
    </details>
 
 7. **কোনটি সঠিক বানান-** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
@@ -4514,6 +4790,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) গীতাঞ্জলি.** The correct spelling has a long ঈ-কার in *গী* and a short ই-কার at the end: **গীতাঞ্জলি**.
 
@@ -4540,6 +4817,7 @@
    | গীতিকবিতা | গীতিকবীতা |
    | সংগীত | সংগিত |
 
+   </blockquote>
    </details>
 
 8. **সঠিক শব্দ কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -4552,6 +4830,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) চলাকালে.** "কাল" already means "time", so adding "সময়" (time) again repeats the same idea. The clean, correct form is **চলাকালে** (while it is going on).
 
@@ -4575,6 +4854,7 @@
    | সব মানুষেরা | সব মানুষ / মানুষেরা |
    | বিনা অনুমতিতে কেউ প্রবেশ করবেন না | বিনা অনুমতিতে প্রবেশ নিষেধ |
 
+   </blockquote>
    </details>
 
 9. **সঠিক কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -4587,6 +4867,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) চলাকালে.** "কাল" and "সময়" both mean "time", so using them together is redundant. The correct form is **চলাকালে**.
 
@@ -4610,6 +4891,7 @@
    | সব মানুষেরা | সব মানুষ / মানুষেরা |
    | বিনা অনুমতিতে কেউ প্রবেশ করবেন না | বিনা অনুমতিতে প্রবেশ নিষেধ |
 
+   </blockquote>
    </details>
 
 10. **কোন বানানটি শুদ্ধ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -4622,6 +4904,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) দ্বন্দ্ব.** The correct spelling has a ব-ফলা (্ব) both at the start and at the end: **দ্বন্দ্ব**, meaning "conflict" or "pair".
 
@@ -4649,6 +4932,7 @@
    | তত্ত্ব | তত্ব |
    | মাহাত্ম্য | মাহাত্ম |
 
+   </blockquote>
    </details>
 
 11. **কোনটি শুদ্ধ বানান?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -4661,6 +4945,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) উপর্যুক্ত.** The word is formed by উপরি + উক্ত, and by sandhi the ই + উ becomes *যু*, giving **উপর্যুক্ত** (mentioned above).
 
@@ -4689,6 +4974,7 @@
 
    - Rule: ই/ঈ + a different vowel → য-ফলা + that vowel.
 
+   </blockquote>
    </details>
 
 12. **কোন শব্দগুচ্ছের বানান শুদ্ধ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -4701,6 +4987,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) জাত্যাভিমান, ব্রহ্মপুত্র, প্রবেশক.** Set (d) is the intended answer. ব্রহ্মপুত্র and প্রবেশক are correct, and the first word is meant to be **জাত্যভিমান**. Every other set has a clear mistake.
 
@@ -4733,6 +5020,7 @@
    - Sandhi: ই/ঈ + অ → য-ফলা + অ (জাতি + অভিমান = জাত্যভিমান); ই/ঈ + আ → য-ফলা + আ (ইতি + আদি = ইত্যাদি).
    - ণ-ত্ব বিধান (rules for ণ) and ষ-ত্ব বিধান apply only to তৎসম words; native and foreign words like ধরন, পরন, কান use dental ন.
 
+   </blockquote>
    </details>
 
 13. **নিচের কোনটি সঠিক বানান?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
@@ -4745,6 +5033,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) শাশ্বত.** The correct spelling is **শাশ্বত** (eternal, everlasting): শ in both places, with a ব-ফলা only on the second শ. Option (d) is printed exactly the same, so (b) and (d) are both the right word.
 
@@ -4766,6 +5055,7 @@
    | স্বাস্থ্য | সাস্থ্য |
    | বিশ্বাস | বিস্বাস |
 
+   </blockquote>
    </details>
 
 14. **কোন বানানটি শুদ্ধ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -4778,6 +5068,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) সমীচীন.** The correct spelling has a long ঈ-কার in both places: স**মী**চী**ন**. It means "proper, fitting".
 
@@ -4801,6 +5092,7 @@
 
    - Words ending in *-চীন / -ঈন* (meaning "belonging to") take a long ঈ: প্রাচীন, সমীচীন, অর্বাচীন, কুলীন, গ্রামীণ.
 
+   </blockquote>
    </details>
 
 15. **লক্ষন এর বানান কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -4813,6 +5105,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) লক্ষণ.** The correct spelling uses the retroflex *ণ* (মূর্ধন্য-ণ): **লক্ষণ** (sign, symptom). Option (c) is printed exactly the same, so it is also correct as printed.
 
@@ -4833,6 +5126,7 @@
    | ত-বর্গ (ত থ দ ধ) joins with ন | অন্ত, গ্রন্থ, ক্রন্দন |
    | non-তৎসম words keep ন | ধরন, পরন, কান, সোনা |
 
+   </blockquote>
    </details>
 
 16. **কোনটি সঠিক বানান?** *[BREB Assistant Enforcement Coordinator 2021 compact it 138 (ET: N/A)]*  
@@ -4845,6 +5139,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) সমীচীন.** The word has two long ঈ-কার: one on *মী* and one on *চী*. It means "proper" or "fitting".
 
@@ -4868,6 +5163,7 @@
 
    - Words ending in *-চীন / -ঈন* (meaning "belonging to") take a long ঈ: প্রাচীন, সমীচীন, অর্বাচীন, কুলীন, গ্রামীণ.
 
+   </blockquote>
    </details>
 
 17. **কোন বানানটি বিশুদ্ধ?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -4880,6 +5176,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) আষাঢ়.** The third month of the Bangla calendar is spelled **আষাঢ়**, with a retroflex ষ and ঢ় (ঢ with a dot). Option (ঘ) is printed exactly the same, so it is also the right word as printed.
 
@@ -4903,6 +5200,7 @@
 
    - Spelling traps: জ্যৈষ্ঠ (জ্য + ৈ + ষ্ঠ), শ্রাবণ (ণ), অগ্রহায়ণ (ণ), ফাল্গুন (ন).
 
+   </blockquote>
    </details>
 
 ### সমাস (17)
@@ -4917,6 +5215,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) জীবনানন্দ.** জীবনানন্দ = *জীবনের আনন্দ* (the joy of life). The possessive ending "-এর" of the first word drops, and the meaning rests on the second word (আনন্দ), so it is a ষষ্ঠী তৎপুরুষ compound.
 
@@ -4941,6 +5240,7 @@
 
    - Kinds of কর্মধারয়: উপমান (ভ্রমরকৃষ্ণ, তুষারশুভ্র), উপমিত (মুখচন্দ্র, পুরুষসিংহ), রূপক (বিষাদসিন্ধু), মধ্যপদলোপী (সিংহাসন = সিংহ চিহ্নিত আসন).
 
+   </blockquote>
    </details>
 
 2. **“হাভাতে” কোন সমাস?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -4953,6 +5253,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) বহুব্রীহি.** "হাভাতে" means "হা (নেই) ভাত যার" — a person who has no rice. Neither "হা" nor "ভাত" is the meaning; the word points to a third thing, a poor person, so it is a বহুব্রীহি compound.
 
@@ -4977,6 +5278,7 @@
 
    - Kinds of কর্মধারয়: উপমান (ভ্রমরকৃষ্ণ, তুষারশুভ্র), উপমিত (মুখচন্দ্র, পুরুষসিংহ), রূপক (বিষাদসিন্ধু), মধ্যপদলোপী (সিংহাসন = সিংহ চিহ্নিত আসন).
 
+   </blockquote>
    </details>
 
 3. **‘ভ্রমর কালো’ কোন সমাস?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -4989,6 +5291,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) উপমান কর্মধারয়.** "ভ্রমর কালো" means *ভ্রমরের ন্যায় কালো* (black like a bumblebee). A thing used for comparison (ভ্রমর) joins the shared quality (কালো), and that is an উপমান কর্মধারয়.
 
@@ -5017,6 +5320,7 @@
 
    - Trick: উপমান has "ন্যায়" + a quality word; উপমিত has "ন্যায়" but no quality word; রূপক uses "রূপ".
 
+   </blockquote>
    </details>
 
 4. **'সপ্তাহ' কোন সমাস?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
@@ -5029,6 +5333,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) দ্বিগু.** সপ্তাহ = *সপ্ত অহের সমাহার* (a group of seven days). A number word comes first and the compound means a collection, so it is a দ্বিগু compound.
 
@@ -5053,6 +5358,7 @@
 
    - Do not confuse with **সংখ্যাবাচক বহুব্রীহি**: দশানন (দশ আনন যার = Ravana) — here a third person is meant, not a group.
 
+   </blockquote>
    </details>
 
 5. **সমাস ভাষাকে কি করে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -5060,6 +5366,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: সমাস makes language short (it "condenses" the language — ভাষাকে সংক্ষিপ্ত করে).** A *samas* (compound) joins two or more meaningful words into one word, so fewer words carry the same meaning.
 
@@ -5078,6 +5385,7 @@
    - Main types: দ্বন্দ্ব, কর্মধারয়, তৎপুরুষ, বহুব্রীহি, দ্বিগু, অব্যয়ীভাব (plus নিত্য, প্রাদি, অলুক and others).
    - Samas makes language **short (সংক্ষিপ্ত)**, **smooth** and **beautiful**.
 
+   </blockquote>
    </details>
 
 6. **উপমিত কর্মধারায় সমাসের উদাহরণ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -5091,6 +5399,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) চন্দ্রমুখ** — read as "মুখ চন্দ্রের ন্যায়" (a face like the moon). The setter treats this as উপমিত কর্মধারয়.
 
@@ -5111,6 +5420,7 @@
    | উপমিত কর্মধারয় | upameya + upaman, quality hidden | মুখ চন্দ্রের ন্যায় = চন্দ্রমুখ; পুরুষ সিংহের ন্যায় = সিংহপুরুষ |
    | রূপক কর্মধারয় | upameya **is** the upaman ("রূপ") | বিদ্যা রূপ ধন = বিদ্যাধন; ক্রোধ রূপ অনল = ক্রোধানল |
 
+   </blockquote>
    </details>
 
 7. **‘ক্রোধানল’ শব্দটি কোন সমাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
@@ -5123,6 +5433,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) রূপক কর্মধারয়.** ক্রোধানল = ক্রোধ রূপ অনল (anger that is itself a fire).
 
@@ -5144,6 +5455,7 @@
    | সিংহপুরুষ | পুরুষ সিংহের ন্যায় | উপমিত |
    | ঘিভাত | ঘি মিশ্রিত ভাত | মধ্যপদলোপী |
 
+   </blockquote>
    </details>
 
 8. **পুষ্পসৌরভ কোন সমাস?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -5151,6 +5463,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ষষ্ঠী তৎপুরুষ সমাস.** পুষ্পসৌরভ = পুষ্পের সৌরভ (the fragrance of a flower).
 
@@ -5169,6 +5482,7 @@
 
    - If the ending does **not** drop, it is **অলুক তৎপুরুষ**: ঘোড়ার ডিম, গায়ে পড়া.
 
+   </blockquote>
    </details>
 
 9. **ঢেঁকি ছাঁটা কোন সমাস?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -5176,6 +5490,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: তৃতীয়া তৎপুরুষ সমাস.** ঢেঁকিছাঁটা = ঢেঁকি দ্বারা ছাঁটা (husked by a *dhenki*, the wooden rice-husking tool).
 
@@ -5194,6 +5509,7 @@
 
    - Words ending in **হীন, শূন্য, ঊন** often form তৃতীয়া তৎপুরুষ (বিদ্যাহীন, জ্ঞানশূন্য).
 
+   </blockquote>
    </details>
 
 10. **নিচের কোনটি ‘বহুব্রীহি’ সমাস?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -5206,6 +5522,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) বীণাপাণি.** বীণা পাণিতে যার = বীণাপাণি; the word means goddess Saraswati, not the lute or the hand.
 
@@ -5227,6 +5544,7 @@
    | নিখুঁত | নেই খুঁত যার | নঞ্ বহুব্রীহি |
    | সস্ত্রীক | স্ত্রীর সহিত বর্তমান | সহার্থক বহুব্রীহি |
 
+   </blockquote>
    </details>
 
 11. **‘কানে-কলম’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -5239,6 +5557,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) অলুক বহুব্রীহি.** কানে-কলম = কানে কলম যার (a person who keeps a pen behind the ear, i.e. a clerk).
 
@@ -5258,6 +5577,7 @@
 
    Contrast: অলুক তৎপুরুষ (ending stays, last word main) — ঘোড়ার ডিম, গায়েপড়া, মামার বাড়ি.
 
+   </blockquote>
    </details>
 
 12. **‘চৌরাস্তা’ কোন সমাসের উদাহরণ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -5270,6 +5590,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) দ্বিগু (printed as "দ্বিগু কর্মধারায়").** চৌরাস্তা = চৌ (চার) রাস্তার সমাহার — the meeting point of four roads.
 
@@ -5293,6 +5614,7 @@
 
    - Key test: **সমাহার** → দ্বিগু; **যার/যে** → সংখ্যাবাচক বহুব্রীহি.
 
+   </blockquote>
    </details>
 
 13. **সমাসবদ্ধ শব্দ আনত কোন সমাসের উদাহরণ?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -5305,6 +5627,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) অব্যয়ীভাব.** আনত = ঈষৎ নত (slightly bent). The prefix "আ" here means "ঈষৎ" (slightly).
 
@@ -5327,6 +5650,7 @@
 
    - Other অব্যয়ীভাব signs: প্রতি (প্রতিদিন = দিন দিন), উপ (উপকূল = কূলের সমীপে), নিঃ (নির্ভয় = ভয়ের অভাব), যথা (যথাশক্তি = শক্তিকে অতিক্রম না করে).
 
+   </blockquote>
    </details>
 
 14. **বহুব্রীহি সমাসবদ্ধ পদ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -5339,6 +5663,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as keyed): (b) অনমনীয়** — read as নঞ্ বহুব্রীহি: "নমনীয় নয় যে / যা" (something or someone that does not bend). No other option can be read as বহুব্রীহি at all.
 
@@ -5362,6 +5687,7 @@
 
    - Test: if the ব্যাসবাক্য needs "যার / যে", it is বহুব্রীহি; if it is just "ন + word", it is তৎপুরুষ.
 
+   </blockquote>
    </details>
 
 15. **দ্বন্দ্ব সমাসে দ্বন্দ্ব শব্দের অর্থ হল-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -5374,6 +5700,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) জোড়া.** The word "দ্বন্দ্ব" in দ্বন্দ্ব সমাস means a pair (জোড়া / মিলন / যুগল).
 
@@ -5396,6 +5723,7 @@
 
    - Kinds of দ্বন্দ্ব: অলুক (দুধে-ভাতে), সমার্থক (হাট-বাজার), বিপরীতার্থক (আয়-ব্যয়), বহুপদী (সাহেব-বিবি-গোলাম), একশেষ (আমরা = তুমি, সে ও আমি).
 
+   </blockquote>
    </details>
 
 16. **জায়া ও পতি এর সমাস করলে কি হবে?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
@@ -5408,6 +5736,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) দম্পতি.** জায়া ও পতি = দম্পতি (also written জায়াপতি) — a married couple.
 
@@ -5428,6 +5757,7 @@
    | অহ ও রাত্রি | অহোরাত্র |
    | কুশ ও লব | কুশীলব |
 
+   </blockquote>
    </details>
 
 17. **নিচের কোনটি নিত্য সমাস-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -5440,6 +5770,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) গৃহান্তর.** গৃহান্তর = অন্য গৃহ (another house). It is a **নিত্য সমাস**.
 
@@ -5463,6 +5794,7 @@
 
    - Shortcut: most "-অন্তর" words meaning "another ___" are নিত্য সমাস.
 
+   </blockquote>
    </details>
 
 ### সন্ধি ও বিচ্ছেদ (14)
@@ -5477,6 +5809,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) সংস্কৃত স্বরসন্ধি** (printed as "সংস্কৃতি", a typo). "গীতাঞ্জলি" = গীত + অঞ্জলি, where অ + অ join to make আ. Two vowels meet, so it is a vowel sandhi.
 
@@ -5495,6 +5828,7 @@
    - গীত + অঞ্জলি = গীতাঞ্জলি
    - Three kinds of Sanskrit sandhi: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি. Bangla (খাঁটি বাংলা) sandhi has only two: স্বর and ব্যঞ্জন.
 
+   </blockquote>
    </details>
 
 2. **“শান্ত” শব্দটির সন্ধি বিচ্ছেদ কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -5507,6 +5841,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) শম্ + ত.** The word "শান্ত" is formed by joining "শম্" and "ত". The final ম্ of the first part changes to ন্ because the next sound is ত.
 
@@ -5528,6 +5863,7 @@
    | সংসার | সম্ + সার | ম্ + স → ং |
    | সম্মান | সম্ + মান | ম্ + ম → ম্ম |
 
+   </blockquote>
    </details>
 
 3. **তন্ময় এর সন্ধি বিচ্ছেদ কি?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
@@ -5540,6 +5876,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) তদ্ + ময়.** The দ্ at the end of "তদ্" turns into ন্ because the next sound is the nasal ম, giving "তন্ময়" (absorbed in that).
 
@@ -5558,6 +5895,7 @@
    - উৎ + নতি = উন্নতি
    - Related rule: ত্/দ্ + চ/ছ → চ্চ/চ্ছ (উৎ + চারণ = উচ্চারণ), ত্/দ্ + জ → জ্জ (সৎ + জন = সজ্জন).
 
+   </blockquote>
    </details>
 
 4. **বাগাড়ম্বর শব্দের সন্ধি বিচ্ছেদ করুন-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -5565,6 +5903,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: বাক্ + আড়ম্বর.** The final ক্ of "বাক্" becomes গ্ because a vowel (আ) follows it, so বাক্ + আড়ম্বর = বাগাড়ম্বর (showy, empty talk).
 
@@ -5581,6 +5920,7 @@
    - সুপ্ + অন্ত = সুবন্ত
    - Similar rule with voiced consonants: বাক্ + দান = বাগ্দান, দিক্ + গজ = দিগ্গজ.
 
+   </blockquote>
    </details>
 
 5. **জনৈক এর সন্ধি বিচ্ছেদ কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -5588,6 +5928,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: জন + এক.** The hidden অ at the end of "জন" meets the এ of "এক", and অ + এ become ঐ, so জন + এক = জনৈক (a certain person).
 
@@ -5604,6 +5945,7 @@
    | অ/আ + ই/ঈ = এ | নর + ইন্দ্র = নরেন্দ্র, মহা + ঈশ = মহেশ |
    | অ/আ + উ/ঊ = ও | সূর্য + উদয় = সূর্যোদয়, যথা + উচিত = যথোচিত |
 
+   </blockquote>
    </details>
 
 6. **'বহ্ন্যুৎসব' শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -5617,6 +5959,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) বহ্নি + উৎসব** (option গ is printed the same way). The ই at the end of "বহ্নি" (fire) meets the উ of "উৎসব", and ই turns into য-ফলা, giving বহ্ন্যুৎসব (fire festival).
 
@@ -5634,6 +5977,7 @@
    - সু + আগত = স্বাগত
    - অনু + এষণ = অন্বেষণ
 
+   </blockquote>
    </details>
 
 7. **‘স্বাগত’ শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -5647,6 +5991,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) সু + আগত.** The উ of "সু" (good, well) meets the আ of "আগত" (arrived), and উ turns into ব-ফলা, giving স্বাগত (welcome).
 
@@ -5665,6 +6010,7 @@
    - পশু + অধম = পশ্বধম
    - Partner rule: ই/ঈ + other vowel → য-ফলা (ইতি + আদি = ইত্যাদি).
 
+   </blockquote>
    </details>
 
 8. **অহরহ শব্দের সন্ধি বিচ্ছেদ কর?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -5672,6 +6018,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: অহঃ + অহ.** The বিসর্গ (ঃ) at the end of "অহঃ" (day) changes to র when a vowel follows, so অহঃ + অহ = অহরহ (day after day, always).
 
@@ -5688,6 +6035,7 @@
    - Compare বিসর্গ → ও: মনঃ + যোগ = মনোযোগ, তপঃ + বন = তপোবন.
    - A common trap: "অহঃ + রহ" is **wrong**; the second part is অহ.
 
+   </blockquote>
    </details>
 
 9. **‘পিতালয়’ এর সন্ধি বিচ্ছেদ কোনটি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -5700,6 +6048,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) পিতৃ + আলয়.** The standard word is "পিত্রালয়" (father's house). The ঋ at the end of "পিতৃ" becomes র-ফলা before আ, giving পিত্রালয়. The question prints it as "পিতালয়", which is almost certainly a spelling slip for পিত্রালয়.
 
@@ -5716,6 +6065,7 @@
    - ভ্রাতৃ + উপদেশ = ভ্রাত্রুপদেশ
    - পিতৃ + আজ্ঞা = পিত্রাজ্ঞা
 
+   </blockquote>
    </details>
 
 10. **‘সন্ধি’ ব্যাকরণের কোন অংশে আলোচিত হয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -5728,6 +6078,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ধ্বনিতত্ত্ব.** Sandhi is the joining of two sounds (ধ্বনি) that sit next to each other, so it is studied in the sound part of grammar, *ধ্বনিতত্ত্ব* (phonology).
 
@@ -5749,6 +6100,7 @@
 
    - Main purpose of sandhi: ease of pronunciation (উচ্চারণের সহজতা) and sound sweetness (শ্রুতিমাধুর্য).
 
+   </blockquote>
    </details>
 
 11. **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -5761,6 +6113,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) বন + পতি = বনস্পতি.** This is a correct split. It is a *নিপাতনে সিদ্ধ* sandhi — a sandhi that follows no regular rule but is accepted because it is in standard use (here an extra স্ appears from nowhere).
 
@@ -5782,6 +6135,7 @@
    - পরি + কার = পরিষ্কার
    - মনস্ + ঈষা = মনীষা
 
+   </blockquote>
    </details>
 
 12. **‘ক্ষুৎপিপাসা’ শব্দের সন্ধি বিচ্ছেদ কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -5794,6 +6148,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ক্ষুধ + পিপাসা** (properly written ক্ষুধ্ + পিপাসা). The ধ্ at the end of "ক্ষুধ্" (hunger) becomes ৎ (ত্) because the next sound প is unvoiced, giving ক্ষুৎপিপাসা (hunger and thirst).
 
@@ -5811,6 +6166,7 @@
    - তদ্ + সম = তৎসম
    - Reverse direction (unvoiced → voiced before a vowel/voiced sound): উৎ + যোগ = উদ্যোগ, সৎ + ভাব = সদ্ভাব.
 
+   </blockquote>
    </details>
 
 13. **সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -5823,6 +6179,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) পরি + কার = পরিষ্কার.** This is a correct sandhi. It is a *নিপাতনে সিদ্ধ* sandhi: an extra ষ appears without a regular rule, and the form is accepted by tradition.
 
@@ -5844,6 +6201,7 @@
    | চক্ষুরোগ | চক্ষুঃ + রোগ | বিসর্গ → র (then one র drops) |
    | নমস্কার | নমঃ + কার | বিসর্গ → স |
 
+   </blockquote>
    </details>
 
 14. **সন্ধি ব্যাকরণের কোন অংশে আলোচিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -5856,6 +6214,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ধ্বনি তত্ত্ব.** Sandhi is the joining of two neighbouring sounds (ধ্বনি), so it is discussed in *ধ্বনিতত্ত্ব* (phonology), the part of grammar that studies sounds.
 
@@ -5873,6 +6232,7 @@
    - Types: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি (বিসর্গসন্ধি only in Sanskrit-origin words).
    - ণত্ব-ষত্ব বিধান and ধ্বনি পরিবর্তন (অপিনিহিতি, অভিশ্রুতি, স্বরসংগতি) also belong to ধ্বনিতত্ত্ব.
 
+   </blockquote>
    </details>
 
 ### কারক ও বিভক্তি (12)
@@ -5887,6 +6247,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) অধিকরণ কারকে সপ্তমী.** "পাঠেতে" means "in your studies" — it names the field or subject in which the mind should be placed. A word that shows the place, time or subject of an action is in the *অধিকরণ কারক*, and the ending "-এতে" is a mark of *সপ্তমী বিভক্তি*.
 
@@ -5907,6 +6268,7 @@
    | বিষয়াধিকরণ (subject/matter) | আপন পাঠেতে করহ নিবেশ, মায়ের চোখে জল |
    | ভাবাধিকরণ (one action during another) | সূর্যোদয়ে অন্ধকার দূর হয় |
 
+   </blockquote>
    </details>
 
 2. **“তিলে তৈল আছে” বাক্যে “তিলে” কোন কারক?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -5919,6 +6281,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) অধিকরণ কারক.** Oil is spread through every part of the sesame seed, so "তিলে" tells us *where* the oil is. A word that shows the place or time of an action is in the *অধিকরণ কারক* (locative case); here it takes the "এ" ending, which is সপ্তমী বিভক্তি.
 
@@ -5939,6 +6302,7 @@
    | বনে বাঘ আছে | অধিকরণে সপ্তমী (ঐকদেশিক) |
    | সারারাত বৃষ্টি হয়েছে | অধিকরণে শূন্য (কালাধিকরণ) |
 
+   </blockquote>
    </details>
 
 3. **আরিফ বই পড়ে। "বই" শব্দটি কোন কারক ও বিভক্তি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -5951,6 +6315,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) কর্মকারকে শূন্য.** Ask the verb "পড়ে" the question "কী পড়ে?" — the answer is "বই". The thing on which the action falls is the object, so "বই" is in the *কর্ম কারক*. It has no case ending attached, so the বিভক্তি is *শূন্য* (zero).
 
@@ -5967,6 +6332,7 @@
    - ডাক্তার ডাক → কর্মে শূন্য; শিক্ষক ছাত্রকে পড়ান → কর্মে দ্বিতীয়া (কে).
    - Non-living object → usually শূন্য; living object → usually "কে".
 
+   </blockquote>
    </details>
 
 4. **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
@@ -5979,6 +6345,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) কর্মে ষষ্ঠী.** The action "ফিরায়ে লয়ে যায়" (takes back) is done to "দেবতার ধন" (the god's wealth), so it is the object — *কর্ম কারক*. The ending "-র" is the mark of *ষষ্ঠী বিভক্তি*.
 
@@ -5996,6 +6363,7 @@
    - ডাক্তার ডাক — কর্মে শূন্য
    - ষষ্ঠী endings: -র, -এর, -কার; সপ্তমী endings: -এ, -য়, -তে, -এতে.
 
+   </blockquote>
    </details>
 
 5. **যখন পড়বে না মোর পায়ের চিহ্ন। বাক্যে নিম্নরেখ শব্দটি কোন কারকে কোন বিভক্তি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -6003,6 +6371,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: করণ কারকে ষষ্ঠী** (for the word "পায়ের"). The footprint is made *by* the foot, so the foot is the instrument of the action — *করণ কারক*. The ending "-এর" marks *ষষ্ঠী বিভক্তি*.
 
@@ -6018,6 +6387,7 @@
    - টাকায় কী না হয় — করণে সপ্তমী
    - করণ asks "কী দিয়ে / কীসের দ্বারা?"; অধিকরণ asks "কোথায় / কখন?".
 
+   </blockquote>
    </details>
 
 6. **সারারাত বৃষ্টি হয়েছে। 'সারারাত' কোন কারকে কোন বিভক্তি?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -6031,6 +6401,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) অধিকরণ কারকে শূন্য.** "সারারাত" tells us *when* the rain fell. A word that shows the time of an action is in the *অধিকরণ কারক* (this kind is called *কালাধিকরণ*, locative of time). It carries no ending, so the বিভক্তি is *শূন্য* (zero).
 
@@ -6048,6 +6419,7 @@
    - প্রভাতে সূর্য ওঠে — অধিকরণে সপ্তমী (কালাধিকরণ)
    - তিলে তৈল আছে — অধিকরণে সপ্তমী (ব্যাপ্তিবাচক)
 
+   </blockquote>
    </details>
 
 7. **'দুধ থেকে দই হয়'- এখানে 'দুধ থেকে' কোন অর্থে অপাদান কারক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -6060,6 +6432,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) জাত.** Curd (দই) is *produced* from milk, so "দুধ থেকে" shows the source from which something is born or made. This is the *জাত* (produced-from) meaning of the *অপাদান কারক*.
 
@@ -6083,6 +6456,7 @@
    | ভীত (feared) | বাঘকে ভয় পায় না কে? |
    | আরম্ভ (start) | সোমবার থেকে পরীক্ষা |
 
+   </blockquote>
    </details>
 
 8. **“পলাতক দাসে দাও স্বাধীনতা” এখানে “দাসে” কোন কারকে কোন বিভক্তি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -6095,6 +6469,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) সম্প্রদানে সপ্তমী.** Freedom is given away to the runaway slave for good, with nothing expected back. The one who receives such a gift is in the *সম্প্রদান কারক*, and the ending "-এ" in "দাসে" is a mark of *সপ্তমী বিভক্তি*.
 
@@ -6113,6 +6488,7 @@
    - ধোপাকে কাপড় দাও — কর্মে দ্বিতীয়া (no স্বত্বত্যাগ)
    - Key test: if ownership is given up → সম্প্রদান; if not → কর্ম.
 
+   </blockquote>
    </details>
 
 9. **বিভক্তিহীন নাম শব্দকে কী বলে?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -6125,6 +6501,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) প্রাতিপদিক.** A noun-type word before any case ending (বিভক্তি) is added is called a *প্রাতিপদিক* (nominal stem).
 
@@ -6143,6 +6520,7 @@
    - শব্দ + বিভক্তি = পদ; ধাতু + বিভক্তি = ক্রিয়াপদ
    - বিভক্তি two kinds: শব্দ বিভক্তি (noun endings) and ক্রিয়া বিভক্তি (verb endings).
 
+   </blockquote>
    </details>
 
 10. **কারক ও বিভক্তি নির্ণয় করুন: কাননে কুসুমকলি সকলি ফুটিল।** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -6155,6 +6533,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) কর্তায় শূন্য** (for "কুসুমকলি"). The flower buds are the ones that bloom, so they are the doer of the action — *কর্তৃ কারক*. They have no case ending, so the বিভক্তি is *শূন্য*.
 
@@ -6172,6 +6551,7 @@
    - রাজায় রাজায় যুদ্ধ হয় → কর্তায় সপ্তমী.
    - কর্তা asks "কে?"; কর্ম asks "কী/কাকে?".
 
+   </blockquote>
    </details>
 
 11. **‘প্রিয়জনে যাহা দিতে চাই তাই দিই দেবতারে’। কারক ও বিভক্তি নির্ণয় করুন।** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -6184,6 +6564,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) কর্মে সপ্তমী** (for "প্রিয়জনে"). The ending "-এ" in "প্রিয়জনে" is a *সপ্তমী বিভক্তি*, and the loved one is the person to whom the speaker gives things. Of the printed options, only কর্মে সপ্তমী has the right ending and a sensible role.
 
@@ -6201,6 +6582,7 @@
    - Ownership fully given up → সম্প্রদান; otherwise → কর্ম.
    - Endings: দ্বিতীয়া -কে/-রে; ষষ্ঠী -র/-এর; সপ্তমী -এ/-য়/-তে.
 
+   </blockquote>
    </details>
 
 12. **‘আমি কি ডরাই সখি ভিখারি রাঘবে?’ কোন কারকে কোন বিভক্তি?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -6213,6 +6595,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) অপাদানে সপ্তমী.** The speaker asks, "Do I fear Raghab (Rama), a beggar?" The person or thing one is afraid of is treated as the *অপাদান কারক* in the "fear" (*ভীত*) sense. The ending "-এ" in "রাঘবে" is *সপ্তমী বিভক্তি*.
 
@@ -6230,6 +6613,7 @@
    - মেঘ থেকে বৃষ্টি পড়ে — অপাদানে পঞ্চমী (গৃহীত)
    - তিলে তৈল হয় — অপাদানে সপ্তমী (জাত)
 
+   </blockquote>
    </details>
 
 ## বাংলা সাহিত্য (140)
@@ -6244,6 +6628,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) জীবনানন্দ দাশ (Jibanananda Das).** Jibanananda Das is called the *poet of solitude* (নির্জনতার কবি) because his poems are full of loneliness, silence and a quiet love of nature.
 
@@ -6260,6 +6645,7 @@
    - Famous poems: ‘বনলতা সেন’, ‘আবার আসিব ফিরে’.
    - Titles of other poets: বিদ্রোহী কবি — Nazrul; পল্লীকবি — Jasimuddin; ছন্দের জাদুকর — Satyendranath Dutta.
 
+   </blockquote>
    </details>
 
 2. **‘কালের কলস’ কাব্যগ্রন্থটির রচয়িতা কে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
@@ -6272,6 +6658,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) আল মাহমুদ (Al Mahmud).** "কালের কলস" (1966) is a book of poems by Al Mahmud.
 
@@ -6288,6 +6675,7 @@
    - Al Mahmud's poetry books: "লোক লোকান্তর" (1963), "কালের কলস" (1966), "সোনালী কাবিন" (1973).
    - His novel "উপমহাদেশ" and story "পানকৌড়ির রক্ত" are also asked.
 
+   </blockquote>
    </details>
 
 3. **বাংলা গদ্যে প্রথম যতিচিহ্ন ব্যবহার করেন কে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
@@ -6300,6 +6688,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর (Ishwar Chandra Vidyasagar).** He was the first to use punctuation marks (যতিচিহ্ন) properly and regularly in Bangla prose.
 
@@ -6320,6 +6709,7 @@
    | চলিত রীতির প্রবর্তক | প্রমথ চৌধুরী |
    | First Bangla novel, "আলালের ঘরের দুলাল" (1858) | প্যারীচাঁদ মিত্র |
 
+   </blockquote>
    </details>
 
 4. **বাংলা একাডেমির 'আঞ্চলিক অভিধান' সম্পাদনা কে করেন?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -6332,6 +6722,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) মুহম্মদ শহীদুল্লাহ (Dr. Muhammad Shahidullah).** He was the chief editor of Bangla Academy's dictionary of regional (আঞ্চলিক) Bangla, first published in 1965.
 
@@ -6352,6 +6743,7 @@
    | হারামণি (লোকগীতি সংকলন) | মুহম্মদ মনসুর উদ্‌দীন |
    | Shahidullah's famous linguistic book | "বাঙ্গালা ভাষার ইতিবৃত্ত" |
 
+   </blockquote>
    </details>
 
 5. **'কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি' এই কবিতাটির রচয়িতা কে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
@@ -6364,6 +6756,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) মাহবুব-উল-আলম** — meaning the poet **মাহবুব উল আলম চৌধুরী**, who wrote "কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি", the first poem of the Language Movement.
 
@@ -6386,6 +6779,7 @@
    | আরেক ফাল্গুন | জহির রায়হান | novel |
    | একুশে ফেব্রুয়ারী | হাসান হাফিজুর রহমান (ed.) | first compilation |
 
+   </blockquote>
    </details>
 
 6. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
@@ -6398,6 +6792,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Abul Fazal.** The famous line "একুশ মানে মাথা নত না করা" ("Ekushe means never bowing the head") is a saying of the writer Abul Fazal about the spirit of the 1952 Language Movement.
 
@@ -6419,6 +6814,7 @@
    | Novel "আরেক ফাল্গুন" | Zahir Raihan |
    | UNESCO declared 21 February International Mother Language Day | 17 November 1999 |
 
+   </blockquote>
    </details>
 
 7. **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
@@ -6431,6 +6827,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) উত্তরাধিকার (*Uttaradhikar*).** It is the monthly literary magazine published by Bangla Academy.
 
@@ -6450,6 +6847,7 @@
    | Bangla Academy Patrika | Quarterly | Research |
    | Bangla Academy Journal | Half-yearly | Research, in English |
 
+   </blockquote>
    </details>
 
 8. **The poem 'Shadhinota Tumi' is written by-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
@@ -6462,6 +6860,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Shamsur Rahman.** The poem 'স্বাধীনতা তুমি' (*Shadhinota Tumi*, "Freedom, you are...") was written by Shamsur Rahman in 1971.
 
@@ -6478,6 +6877,7 @@
    - 'Borno Mala, Amar Dukhini Borno Mala' — Shamsur Rahman (on the Language Movement).
    - Shamsur Rahman's first book of poems: *Prothom Gan, Dwitiyo Mrittyur Age* (1960).
 
+   </blockquote>
    </details>
 
 9. **'জীবন আমার বোন' কোন ধরনের সাহিত্যকর্ম?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
@@ -6490,6 +6890,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Novel.** 'জীবন আমার বোন' (*Jibon Amar Bon*, "Life, My Sister") is a novel by Mahmudul Haque, published in 1976.
 
@@ -6506,6 +6907,7 @@
    - *Ekattorer Dinguli* — Jahanara Imam (diary, not a novel)
    - *Jochhona O Jononir Golpo* — Humayun Ahmed
 
+   </blockquote>
    </details>
 
 10. **ঈশ্বরচন্দ্র বিদ্যাসাগরকে কবে “বিদ্যাসাগর” উপাধি দেওয়া হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -6518,6 +6920,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ১৮৩৯.** Ishwar Chandra Bandyopadhyay received the title "বিদ্যাসাগর" (ocean of learning) in 1839, while he was a student of Sanskrit College, Calcutta.
 
@@ -6535,6 +6938,7 @@
    - Social reform: the Hindu Widow Remarriage Act, 1856, was passed largely through his campaign.
    - Pen-name works: অতি অল্প হইল, আবার অতি অল্প হইল (as "কস্যচিৎ উপযুক্ত ভাইপোস্য").
 
+   </blockquote>
    </details>
 
 11. **“অনাহারে মরিয়া যাইবার জন্য এ পৃথিবীতে কেহ আইসে নাই”—উক্তিটি কার?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -6547,6 +6951,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) মার্জার.** The line "অনাহারে মরিয়া যাইবার জন্য এ পৃথিবীতে কেহ আইসে নাই" is spoken by the cat (*মার্জার*) in Bankim Chandra Chattopadhyay's essay "বিড়াল", part of *কমলাকান্তের দপ্তর*.
 
@@ -6563,6 +6968,7 @@
    - Bankim's other essay books: লোকরহস্য, বিজ্ঞানরহস্য, সাম্য, কৃষ্ণচরিত্র.
    - Bankim is called the first successful Bangla novelist (দুর্গেশনন্দিনী, 1865) and the "সাহিত্য সম্রাট".
 
+   </blockquote>
    </details>
 
 12. **কাজী নজরুল ইসলাম রচিত “রাজবন্দীর জবানবন্দী” একটি—** *[CAAB Assistant Programmer 03-12-26]*  
@@ -6575,6 +6981,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) প্রবন্ধগ্রন্থ.** "রাজবন্দীর জবানবন্দী" is a prose essay (*প্রবন্ধ*) by Kazi Nazrul Islam — the written statement he gave to the court while he was a political prisoner in 1923.
 
@@ -6591,6 +6998,7 @@
    - First novel: বাঁধনহারা (letter-form novel).
    - Magazine he edited: ধূমকেতু (1922), নবযুগ, লাঙল.
 
+   </blockquote>
    </details>
 
 13. **“কবর” নাটকটির লেখক—** *[CAAB Assistant Programmer 03-12-26]*  
@@ -6603,6 +7011,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) মুনীর চৌধুরী.** Munier Chowdhury wrote the one-act play *কবর* in 1953, while he was a prisoner in jail for supporting the Language Movement.
 
@@ -6620,6 +7029,7 @@
    - Killed on 14 December 1971 as one of the martyred intellectuals.
    - Jasimuddin's "কবর" is a poem in রাখালী (1927); Munier's "কবর" is a one-act play.
 
+   </blockquote>
    </details>
 
 14. **“ছড়া” কোন ছন্দে রচিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -6632,6 +7042,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) স্বরবৃত্ত (Swarabritta).** Rhymes (ছড়া) are written in Swarabritta metre, which is why this metre is also called *the rhyme metre* (ছড়ার ছন্দ).
 
@@ -6653,6 +7064,7 @@
    - Swarabritta's standard foot has 4 matras.
    - অমিত্রাক্ষর ছন্দ (blank verse) is a form of অক্ষরবৃত্ত.
 
+   </blockquote>
    </details>
 
 15. **‘আম আঁটির ভেঁপু’ রচনাটি কোন উপন্যাসের সঙ্গে সম্পর্কিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6665,6 +7077,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) পথের পাঁচালী (Pather Panchali).** ‘আম আঁটির ভেঁপু’ is the shortened children's version of Bibhutibhushan Bandyopadhyay's novel *Pather Panchali*.
 
@@ -6680,6 +7093,7 @@
    - Other works by him: আরণ্যক, ইছামতী, চাঁদের পাহাড়, দেবযান.
    - Main characters of *Pather Panchali*: Apu, Durga, Harihar, Sarbajaya, Indir Thakrun.
 
+   </blockquote>
    </details>
 
 16. **‘রবল’ কার ছদ্মনাম?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6692,6 +7106,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) প্রমথ চৌধুরী (Pramatha Chaudhuri).** ‘বীরবল’ (Birbal) is the pen name of Pramatha Chaudhuri; the question prints it wrongly as ‘রবল’.
 
@@ -6714,6 +7129,7 @@
 
    - Pramatha Chaudhuri's books: ‘বীরবলের হালখাতা’, ‘চার-ইয়ারী কথা’.
 
+   </blockquote>
    </details>
 
 17. **‘বঙ্গবাণী’ কবিতার রচয়িতা--** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6726,6 +7142,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) আব্দুল হাকিম (Abdul Hakim).** The poem ‘বঙ্গবাণী’ was written by the 17th-century poet Abdul Hakim and is part of his book ‘নূরনামা’ (Nurnama).
 
@@ -6745,6 +7162,7 @@
    - ‘বঙ্গভাষা’ (sonnet) → Michael Madhusudan Dutt.
    - Other books of Abdul Hakim: ‘ইউসুফ-জোলেখা’, ‘লালমতি সয়ফুলমুলুক’.
 
+   </blockquote>
    </details>
 
 18. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6757,6 +7175,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) রাইফেল রোটি আওরাত (Rifle Roti Awrat).** This novel by Anwar Pasha is set in the 1971 Liberation War and is known as the first novel on the war.
 
@@ -6780,6 +7199,7 @@
 
    - Language Movement novel: ‘আরেক ফাগুন’ (Zahir Raihan).
 
+   </blockquote>
    </details>
 
 19. **‘বর্ণপরিচয়’-এর রচয়িতা কে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6792,6 +7212,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর (Ishwar Chandra Vidyasagar).** Vidyasagar wrote ‘বর্ণপরিচয়’, the famous Bengali alphabet primer, published in 1855.
 
@@ -6807,6 +7228,7 @@
    - He led the widow remarriage movement (Widow Remarriage Act 1856).
    - He first used the comma (যতিচিহ্ন) properly in Bengali prose.
 
+   </blockquote>
    </details>
 
 20. **‘শ্রীকৃষ্ণকীর্তন’ আবিষ্কৃত হয় কত সালে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6819,6 +7241,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ১৯০৯ সালে (1909).** Basanta Ranjan Roy Bidvatballav found the manuscript of ‘শ্রীকৃষ্ণকীর্তন’ in 1909 (১৩১৬ বঙ্গাব্দ).
 
@@ -6839,6 +7262,7 @@
 
    - ‘শ্রীকৃষ্ণকীর্তন’ has 13 খণ্ড (sections); its main characters are Radha, Krishna and Baral (বড়াই).
 
+   </blockquote>
    </details>
 
 21. **বাংলা গদ্যের বিকাশে কোন প্রতিষ্ঠানটির ভূমিকা রয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6851,6 +7275,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ফোর্ট উইলিয়াম কলেজ (Fort William College).** Fort William College in Calcutta, founded in 1800, produced the first printed prose books in Bengali and so gave Bengali prose its start.
 
@@ -6867,6 +7292,7 @@
    - Head pundit: Mrityunjay Vidyalankar (‘বত্রিশ সিংহাসন’, ‘প্রবোধচন্দ্রিকা’).
    - First Bengali prose book by a Bengali: ‘রাজা প্রতাপাদিত্য চরিত্র’ — Ramram Basu.
 
+   </blockquote>
    </details>
 
 22. **শরৎচন্দ্র চট্টোপাধ্যায়ের কোন উপন্যাসটি ব্রিটিশ সরকার কর্তৃক বাজেয়াপ্ত হয়েছিল?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6879,6 +7305,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) পথের দাবী (Pather Dabi).** Sarat Chandra's political novel ‘পথের দাবী’ (1926) was banned (বাজেয়াপ্ত) by the British government for spreading anti-British ideas.
 
@@ -6894,6 +7321,7 @@
    - His famous novels: ‘শ্রীকান্ত’, ‘দেবদাস’, ‘পল্লীসমাজ’, ‘গৃহদাহ’, ‘শেষ প্রশ্ন’, ‘দত্তা’, ‘বিরাজ বৌ’.
    - Other works banned by the British: Nazrul's ‘যুগবাণী’, ‘বিষের বাঁশী’, ‘ভাঙার গান’; the English translation of Dinabandhu Mitra's ‘নীলদর্পণ’ led to the trial of Rev. James Long.
 
+   </blockquote>
    </details>
 
 23. **কোনটি বেগম রোকেয়া সাখাওয়াত হোসেনের রচনা?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6906,6 +7334,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) অবরোধবাসিনী (Abarodhbasini).** ‘অবরোধবাসিনী’ (1931) is a book by Begum Rokeya Sakhawat Hossain.
 
@@ -6921,6 +7350,7 @@
    - She founded Sakhawat Memorial Girls' School and the women's group ‘আঞ্জুমানে খাওয়াতিনে ইসলাম’.
    - 9 December is observed as Rokeya Day in Bangladesh.
 
+   </blockquote>
    </details>
 
 24. **মধ্যযুগের শেষ কবির নাম কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6933,6 +7363,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ভারতচন্দ্র রায় গুণাকর (Bharatchandra Ray Gunakar).** Bharatchandra (1712–1760) is called the last great poet of the Middle Age of Bengali literature.
 
@@ -6948,6 +7379,7 @@
    - Famous line: ‘আমার সন্তান যেন থাকে দুধে-ভাতে’ (prayer of Ishwari Patni).
    - 1760–1860 is called the *যুগসন্ধিক্ষণ* or dark age (অন্ধকার যুগ is 1201–1350).
 
+   </blockquote>
    </details>
 
 25. **‘ডাকঘর’ কোন ধরনের রচনা?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -6960,6 +7392,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) নাটক (drama).** ‘ডাকঘর’ (1912) is a symbolic play by Rabindranath Tagore.
 
@@ -6975,6 +7408,7 @@
    - Main character of ‘ডাকঘর’: অমল; of ‘রক্তকরবী’: নন্দিনী.
    - Other Tagore plays: ‘বিসর্জন’, ‘চিত্রাঙ্গদা’ (dance drama), ‘বাল্মীকি প্রতিভা’ (musical play).
 
+   </blockquote>
    </details>
 
 26. **পালাগান কোথাকার সংস্কৃতি?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -6987,6 +7421,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ময়মনসিংহ (Mymensingh).** Palagan (পালাগান) is a folk tradition of greater Mymensingh.
 
@@ -7003,6 +7438,7 @@
    - ‘মহুয়া’ pala was composed by দ্বিজ কানাই.
    - Later collection: ‘পূর্ববঙ্গ গীতিকা’ (1926, in volumes).
 
+   </blockquote>
    </details>
 
 27. **কোনটি রবীন্দ্রনাথ ঠাকুরের প্রবন্ধগ্রন্থ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
@@ -7015,6 +7451,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) কালান্তর (Kalantar).** ‘কালান্তর’ (1937) is a book of essays (প্রবন্ধগ্রন্থ) by Rabindranath Tagore.
 
@@ -7035,6 +7472,7 @@
 
    - ‘সভ্যতার সংকট’ (1941) was his last essay.
 
+   </blockquote>
    </details>
 
 28. **কোন পত্রিকাটি কাজী নজরুল ইসলাম কর্তৃক সম্পাদিত?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
@@ -7047,6 +7485,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) নবযুগ (Nabajug).** Kazi Nazrul Islam edited the daily ‘নবযুগ’, started in 1920 by A. K. Fazlul Huq.
 
@@ -7068,6 +7507,7 @@
    - Tagore greeted ‘ধূমকেতু’ with a blessing poem: ‘আয় চলে আয়, রে ধূমকেতু’.
    - ‘বিদ্রোহী’ first appeared in ‘বিজলী’ on 6 January 1922.
 
+   </blockquote>
    </details>
 
 29. **বঙ্কিমচন্দ্রের জন্ম ও মৃত্যু সাল কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
@@ -7080,6 +7520,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1838 – 8 April 1894.** Bankim Chandra Chattopadhyay was born in 1838 and died on 8 April 1894. Option (b) is the only one with both correct years and the correct death date. Note: his real birth date is 26 (some sources say 27) June 1838, so the ‘7 June’ in the option is a printing error.
 
@@ -7097,6 +7538,7 @@
    - He edited the magazine ‘বঙ্গদর্শন’ (1872).
    - Title: সাহিত্য সম্রাট.
 
+   </blockquote>
    </details>
 
 30. **সকলে কবি নন, কেউ কেউ কবি- উক্তিটি কার?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
@@ -7109,6 +7551,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) জীবনানন্দ দাশ (Jibanananda Das).** The line ‘সকলেই কবি নয়, কেউ কেউ কবি’ (*Not everyone is a poet; only some are poets*) is the opening of Jibanananda Das's essay ‘কবিতার কথা’.
 
@@ -7124,6 +7567,7 @@
    - His poetry books: ‘ঝরা পালক’, ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘মহাপৃথিবী’, ‘সাতটি তারার তিমির’, ‘রূপসী বাংলা’.
    - Title: নির্জনতার কবি / রূপসী বাংলার কবি.
 
+   </blockquote>
    </details>
 
 31. **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -7136,6 +7580,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) উপন্যাস (novel).** Mir Mosharraf Hossain's ‘বিষাদ-সিন্ধু’ is a historical novel based on the tragedy of Karbala.
 
@@ -7151,6 +7596,7 @@
    - Mir Mosharraf's other works: ‘জমীদার দর্পণ’ (play), ‘গাজী মিয়াঁর বস্তানী’, ‘উদাসীন পথিকের মনের কথা’ (novel), ‘রত্নবতী’ (his first novel).
    - He is counted as the first major Muslim prose writer of modern Bengali literature.
 
+   </blockquote>
    </details>
 
 32. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -7163,6 +7609,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বঙ্গভাষা ও সাহিত্য.** Dr. Dinesh Chandra Sen's ‘বঙ্গভাষা ও সাহিত্য’ (1896) is regarded as the first full history of Bengali literature.
 
@@ -7179,6 +7626,7 @@
    - ‘বাংলা সাহিত্যের রূপরেখা’ — Gopal Haldar.
    - ‘বাংলা সাহিত্যের কথা’ — Muhammad Shahidullah (2 volumes).
 
+   </blockquote>
    </details>
 
 33. **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -7191,6 +7639,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) দ্বিজেন্দ্রলাল রায় (Dwijendralal Ray).** The patriotic song ‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ was written by Dwijendralal Ray (D. L. Ray).
 
@@ -7207,6 +7656,7 @@
    - His collection of humorous songs: ‘হাসির গান’.
    - His son Dilip Kumar Roy was also a famous singer.
 
+   </blockquote>
    </details>
 
 34. **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -7219,6 +7669,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) মাইকেল মধুসূদন দত্ত (Michael Madhusudan Dutt).** Madhusudan introduced *blank verse* (অমিত্রাক্ষর ছন্দ) to Bengali poetry; it reached its full form in his ‘মেঘনাদবধ কাব্য’.
 
@@ -7235,6 +7686,7 @@
    - Blank verse is a form of অক্ষরবৃত্ত metre with 14-syllable lines.
    - In ‘মেঘনাদবধ কাব্য’ he made Ravana and Meghnad the heroes.
 
+   </blockquote>
    </details>
 
 35. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
@@ -7247,6 +7699,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) বিহারীলাল চক্রবর্তী (Biharilal Chakraborty).** Rabindranath Tagore called Biharilal Chakraborty the *ভোরের পাখি* (bird of the dawn) of Bengali poetry.
 
@@ -7262,6 +7715,7 @@
    - Title: father of modern Bengali lyric poetry (আধুনিক গীতিকবিতার জনক).
    - Other titles: বাংলা গদ্যের জনক — বিদ্যাসাগর; সাহিত্য সম্রাট — বঙ্কিমচন্দ্র; বিদ্রোহী কবি — নজরুল.
 
+   </blockquote>
    </details>
 
 36. **মীর মশাররফ হোসেনের “বিষাদ সিন্ধু” একটি-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7274,6 +7728,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) উপন্যাস (novel).** Mir Mosharraf Hossain's ‘বিষাদ-সিন্ধু’ is a historical novel based on the tragedy of Karbala.
 
@@ -7289,6 +7744,7 @@
    - Mir Mosharraf's other works: ‘জমীদার দর্পণ’ (play), ‘গাজী মিয়াঁর বস্তানী’, ‘উদাসীন পথিকের মনের কথা’ (novel), ‘রত্নবতী’ (his first novel).
    - He is counted as the first major Muslim prose writer of modern Bengali literature.
 
+   </blockquote>
    </details>
 
 37. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7301,6 +7757,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বঙ্গভাষা ও সাহিত্য.** Dr. Dinesh Chandra Sen's ‘বঙ্গভাষা ও সাহিত্য’ (1896) is regarded as the first full history of Bengali literature.
 
@@ -7317,6 +7774,7 @@
    - ‘বাংলা সাহিত্যের রূপরেখা’ — Gopal Haldar.
    - ‘বাংলা সাহিত্যের কথা’ — Muhammad Shahidullah (2 volumes).
 
+   </blockquote>
    </details>
 
 38. **‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ চরণের রচয়িতা-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7329,6 +7787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) দ্বিজেন্দ্রলাল রায় (Dwijendralal Ray).** The patriotic song ‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ was written by Dwijendralal Ray (D. L. Ray).
 
@@ -7345,6 +7804,7 @@
    - His collection of humorous songs: ‘হাসির গান’.
    - His son Dilip Kumar Roy was also a famous singer.
 
+   </blockquote>
    </details>
 
 39. **'সতীময়না ও লোরচন্দ্রানী' কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7357,6 +7817,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) দৌলত কাজী (Daulat Qazi).** ‘সতীময়না ও লোরচন্দ্রানী’ was written by Daulat Qazi, a poet of the Arakan royal court; he died before finishing it, and Alaol completed it later.
 
@@ -7372,6 +7833,7 @@
    - Alaol's works: ‘পদ্মাবতী’, ‘সয়ফুলমুলুক বদিউজ্জামাল’, ‘সপ্তপয়কর’, ‘সিকান্দারনামা’, ‘তোহফা’.
    - Other Arakan court poets: কোরেশী মাগন ঠাকুর (‘চন্দ্রাবতী’), মরদন, আব্দুল করিম খোন্দকার.
 
+   </blockquote>
    </details>
 
 40. **‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ এর সম্পাদক-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7384,6 +7846,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) আহমদ শরীফ (Ahmed Sharif).** The ‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ (Bangla Academy Concise Bengali Dictionary) was edited by Ahmed Sharif.
 
@@ -7404,6 +7867,7 @@
    | আধুনিক বাংলা অভিধান | জামিল চৌধুরী |
    | English-Bengali Dictionary | জিল্লুর রহমান সিদ্দিকী |
 
+   </blockquote>
    </details>
 
 41. **অমিত্রাক্ষর ছন্দের প্রবর্তক কে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7416,6 +7880,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) মাইকেল মধুসূদন দত্ত (Michael Madhusudan Dutt).** Madhusudan introduced *blank verse* (অমিত্রাক্ষর ছন্দ) to Bengali poetry; it reached its full form in his ‘মেঘনাদবধ কাব্য’.
 
@@ -7432,6 +7897,7 @@
    - Blank verse is a form of অক্ষরবৃত্ত metre with 14-syllable lines.
    - In ‘মেঘনাদবধ কাব্য’ he made Ravana and Meghnad the heroes.
 
+   </blockquote>
    </details>
 
 42. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7444,6 +7910,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) বিহারীলাল চক্রবর্তী (Biharilal Chakraborty).** Rabindranath Tagore called Biharilal Chakraborty the *ভোরের পাখি* (bird of the dawn) of Bengali poetry.
 
@@ -7459,6 +7926,7 @@
    - Title: father of modern Bengali lyric poetry (আধুনিক গীতিকবিতার জনক).
    - Other titles: বাংলা গদ্যের জনক — বিদ্যাসাগর; সাহিত্য সম্রাট — বঙ্কিমচন্দ্র; বিদ্রোহী কবি — নজরুল.
 
+   </blockquote>
    </details>
 
 43. **‘ কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি' - কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -7471,6 +7939,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Mahbub Ul Alam Chowdhury.** He wrote the poem 'কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি' ("I have not come to weep, I have come demanding the gallows") on the night of 21 February 1952.
 
@@ -7491,6 +7960,7 @@
    | Play on the Language Movement | *Kobor* — Munier Chowdhury |
    | Novel on the Language Movement | *Arek Falgun* — Zahir Raihan |
 
+   </blockquote>
    </details>
 
 44. **কোনদিন কর্মহীন পূর্ণ অবকাশে বসন্ত বাতাসে অতীতের তীর হতে যে রাত্রে বহিবে দীর্ঘশ্বাস, ঝরা বকুলের কান্না ব্যথিবে আকাশ। উপরিউক্ত চরণের রচয়িতা কে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -7503,6 +7973,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Rabindranath Tagore.** These lines come from the poem at the end of Tagore's novel *Shesher Kobita* (1929), the poem that begins 'কালের যাত্রার ধ্বনি শুনিতে কি পাও'.
 
@@ -7518,6 +7989,7 @@
    - 'Hey bondhu, biday' — last line of that poem.
    - Tagore's other famous novels: *Gora*, *Chokher Bali*, *Ghare Baire*, *Chaturanga*, *Jogajog*.
 
+   </blockquote>
    </details>
 
 45. **মুখরা রমণী বশীকরণ মুনির চৌধুরীর কি ধরনের লেখা?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -7525,6 +7997,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: A translated drama (অনুবাদ নাটক).** Munier Chowdhury's 'মুখরা রমণী বশীকরণ' is a Bangla translation of William Shakespeare's comedy *The Taming of the Shrew*.
 
@@ -7544,6 +8017,7 @@
 
    He was killed on 14 December 1971 (Martyred Intellectuals Day).
 
+   </blockquote>
    </details>
 
 46. **রক্তাক্ত প্রান্তর এর বিষয়বস্তু কি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -7551,6 +8025,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: The Third Battle of Panipat (পানিপথের তৃতীয় যুদ্ধ).** Munier Chowdhury's historical play *Roktakto Prantor* ("The Blood-Soaked Field", 1959) is set in the Third Battle of Panipat of 1761.
 
@@ -7567,6 +8042,7 @@
    - Main characters of *Roktakto Prantor*: Ibrahim Kardi and his wife Zohra.
    - Another Munier Chowdhury play: *Kobor* (Language Movement, 1953).
 
+   </blockquote>
    </details>
 
 47. **ঠাকুরমার ঝুলি কোন ধরনের রচনা?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -7574,6 +8050,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Fairy tales (রূপকথা).** 'ঠাকুরমার ঝুলি' is a collection of Bengali fairy tales and folk tales, compiled by Dakshinaranjan Mitra Majumder and published in 1907.
 
@@ -7591,6 +8068,7 @@
    - Tagore wrote the introduction of *Thakurmar Jhuli*.
    - *Tuntunir Boi* (children's stories) is by Upendrakishore Ray Chowdhury, not Dakshinaranjan.
 
+   </blockquote>
    </details>
 
 48. **আত্মঘাতী বাঙালি কার রচিত গ্রন্থ?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -7598,6 +8076,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Nirad C. Chaudhuri (নীরদচন্দ্র চৌধুরী).** 'আত্মঘাতী বাঙালি' ("The Self-Destructive Bengali", 1988) is a Bangla essay book by Nirad C. Chaudhuri.
 
@@ -7610,6 +8089,7 @@
    - *Atmaghati Bangali* (1988) and *Atmaghati Rabindranath* — Bangla essays.
    - *Aji Hote Shatabarsha Age* — Bangla autobiography.
 
+   </blockquote>
    </details>
 
 49. **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -7617,6 +8097,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: ধূমকেতু (*Dhumketu*).** Kazi Nazrul Islam started and edited the bi-weekly magazine *Dhumketu* ("The Comet") on 12 August 1922.
 
@@ -7632,6 +8113,7 @@
 
    - *Dhumketu* is also the answer to "Nazrul edited which bi-weekly?"
 
+   </blockquote>
    </details>
 
 50. **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -7639,6 +8121,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Shah Muhammad Saghir (শাহ মুহম্মদ সগীর).** He is accepted as the first Muslim poet of Bengali literature.
 
@@ -7653,6 +8136,7 @@
    | Daulat Kazi | 17th century, Arakan court | *Sati Mayna O Lor Chandrani* (first Bangla poet of the Arakan court) |
    | Alaol | 17th century, Arakan court | *Padmabati* |
 
+   </blockquote>
    </details>
 
 51. **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -7660,6 +8144,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Syed Mujtaba Ali (সৈয়দ মুজতবা আলী).** *Chacha Kahini* is his collection of humorous stories.
 
@@ -7677,6 +8162,7 @@
 
    - His pen names included *Satyapir* and *Raybahadur*.
 
+   </blockquote>
    </details>
 
 52. **বাংলা সাহিত্যের প্রথম মহিলা ঔপন্যাসিক কে?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -7690,6 +8176,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Swarnakumari Devi.** She is called the first Bengali woman novelist; her novel *Deepnirban* came out in the 1870s (exam books give 1876).
 
@@ -7708,6 +8195,7 @@
    - First Bangla novel (usually accepted) — *Alaler Ghorer Dulal* by Pyarichand Mitra (Tekchand Thakur).
    - First successful/artistic Bangla novel — *Durgeshnandini* by Bankim Chandra.
 
+   </blockquote>
    </details>
 
 53. **‘প্রাগৈতিহাসিক’ গল্পের রচয়িতা কে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -7721,6 +8209,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Manik Bandopadhyay.** 'প্রাগৈতিহাসিক' ("Primeval") is one of Manik Bandopadhyay's most famous short stories.
 
@@ -7737,6 +8226,7 @@
    - Main characters of *Padma Nadir Majhi*: Kuber, Kapila, Hossain Miya.
    - His real name: Prabodh Kumar Bandopadhyay.
 
+   </blockquote>
    </details>
 
 54. **ভাষা আন্দোলনের পটভূমিতে রচিত নাটক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -7750,6 +8240,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) কবর (*Kobor*).** Munier Chowdhury wrote this one-act play in 1953, inside Dhaka Central Jail, on the theme of the 1952 Language Movement.
 
@@ -7768,6 +8259,7 @@
    | *Ekushey February* | First compilation | Hasan Hafizur Rahman (ed.) |
    | *Smritistombho* ('Smritir minar bhengechhe tomar?') | Poem | Alauddin Al Azad |
 
+   </blockquote>
    </details>
 
 55. **প্রথম বাংলা সাময়িক পত্র কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -7781,6 +8273,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) দিগদর্শন (*Digdarshan*).** It was the first periodical in the Bangla language, first published in April 1818 by the Serampore (Srirampur) Baptist Mission.
 
@@ -7801,6 +8294,7 @@
    | Bangla daily | *Sambad Prabhakar* (daily from 1839, ed. Ishwar Chandra Gupta) |
    | Bangla newspaper by a Bengali | *Bangal Gazette* (1818, Gangakishore Bhattacharya) |
 
+   </blockquote>
    </details>
 
 56. **‘অচলা’ কোন উপন্যাসের চরিত্র?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -7814,6 +8308,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) গৃহদাহ (*Grihadaha*).** 'অচলা' (Achala) is the heroine of Sarat Chandra Chattopadhyay's novel *Grihadaha* (1920).
 
@@ -7835,6 +8330,7 @@
    | *Palli Samaj* | Ramesh, Roma |
    | *Datta* | Bijoya, Narendra |
 
+   </blockquote>
    </details>
 
 57. **বাংলা সাহিত্যের প্রথম মুসলমান কবি হচ্ছেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -7848,6 +8344,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Shah Muhammad Saghir.** He is the first Muslim poet of Bengali literature, known for the romantic poem *Yusuf-Zulekha*.
 
@@ -7867,6 +8364,7 @@
    | Daulat Kazi | 17th century, Arakan court | *Sati Mayna O Lor Chandrani* (first Bangla poet of the Arakan court) |
    | Alaol | 17th century, Arakan court | *Padmabati* |
 
+   </blockquote>
    </details>
 
 58. **কাজী নজরুল ইসলামের জন্ম তারিখ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -7880,6 +8378,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ১১ জ্যৈষ্ঠ (11 Joishtho).** Kazi Nazrul Islam was born on 11 Joishtho 1306 of the Bengali calendar, which is 24 May 1899.
 
@@ -7900,6 +8399,7 @@
    - Nazrul is buried beside the Dhaka University Central Mosque.
    - He was brought to Bangladesh on 24 May 1972 and is honoured as the National Poet.
 
+   </blockquote>
    </details>
 
 59. **সবুজপত্র পত্রিকা বাংলা সাহিত্যে কোন ভাষারীতির প্রবর্তনে অগ্রণী ভূমিকা রেখেছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -7913,6 +8413,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) চলিত ভাষা (the colloquial / standard spoken style).** *Sabuj Patra*, edited by Pramatha Chaudhuri from 1914, led the way in making the *cholito* style the language of serious literature.
 
@@ -7928,6 +8429,7 @@
    - First book in full *cholito* style: *Hutom Pyanchar Naksha* (Kaliprasanna Singha); *Alaler Ghorer Dulal* uses a mixed spoken style (*Alali bhasha*).
    - Famous essay by Pramatha Chaudhuri: *Boi Pora*.
 
+   </blockquote>
    </details>
 
 60. **কোন উপন্যাসটি মুক্তিযুদ্ধভিত্তিক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -7941,6 +8443,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) হাঙর নদী গ্রেনেড (*Hangor Nodi Grenade*).** This novel by Selina Hossain (1976) is set during the 1971 Liberation War.
 
@@ -7961,6 +8464,7 @@
    | *Raifel Roti Aurat* | Anwar Pasha |
    | *Ekattorer Dinguli* (diary) | Jahanara Imam |
 
+   </blockquote>
    </details>
 
 61. **‘বই পড়া’ প্রবন্ধটি কার লেখা?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -7974,6 +8478,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Pramatha Chaudhuri.** 'বই পড়া' ("Reading Books") is a well-known essay by Pramatha Chaudhuri, taken from his *Probondho Songroho*.
 
@@ -7990,6 +8495,7 @@
    - His books: *Tel-Nun-Lakri*, *Birbaler Halkhata*, *Char-Iyari Katha* (stories), *Nana Kotha*.
    - He married Indira Devi, daughter of Satyendranath Tagore and niece of Rabindranath Tagore.
 
+   </blockquote>
    </details>
 
 62. **ভারতচন্দ্র রায়গুণাকর কোন কাব্য রচনা করেছেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -8003,6 +8509,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) অন্নদামঙ্গল (*Annadamangal*).** Bharatchandra Raygunakar wrote *Annadamangal* in 1752–53.
 
@@ -8025,6 +8532,7 @@
 
    - Famous line from *Annadamangal*: 'Amar Shontan Jeno Thake Dudhe-Bhate' (spoken by Ishwari Patni).
 
+   </blockquote>
    </details>
 
 63. **কোন গ্রন্থটি কাজী নজরুল ইসলামের লেখা নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -8038,6 +8546,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) আরেক ফাল্গুন (*Arek Falgun*).** It is a novel by **Zahir Raihan** (1969) about the Language Movement, so it is not Nazrul's work.
 
@@ -8059,6 +8568,7 @@
 
    Zahir Raihan's other novels: *Hajar Bochhor Dhore*, *Borof Gola Nodi*, *Shesh Bikeler Meye*.
 
+   </blockquote>
    </details>
 
 64. **গীতাঞ্জলি কোন সালে প্রকাশিত হয়** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
@@ -8072,6 +8582,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) ১৯১০ (1910).** The Bengali book *Gitanjali* by Rabindranath Tagore was published in 1910 (1317 in the Bengali calendar).
 
@@ -8093,6 +8604,7 @@
 
    - Tagore was the first Asian to win a Nobel Prize.
 
+   </blockquote>
    </details>
 
 65. **‘বঙ্গীয় মুসলমান সাহিত্য সমাজ’ প্রতিষ্ঠিত হয় কত সালে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 51 (ET: N/A)]*  
@@ -8105,6 +8617,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ১৯১১ সালে (1911).** The organisation meant here, the **Bangiya Musalman Sahitya Samiti**, was founded in Kolkata in 1911. The question says *Samaj* instead of *Samiti*; that is a wording slip.
 
@@ -8128,6 +8641,7 @@
    - Leaders of the *Buddhir Mukti* movement: Abul Hussain, Kazi Abdul Wadud, Kazi Motahar Hossain, Abul Fazal.
    - Motto printed on *Shikha*: 'Gyan jekhane simaboddho, buddhi sekhane awrishto, mukti sekhane osombhob'.
 
+   </blockquote>
    </details>
 
 66. **বাংলা ভাষার ছন্দের যাদুকর কাকে বলা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
@@ -8140,6 +8654,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Satyendranath Dutta.** He is called the "wizard of rhythm" ('ছন্দের যাদুকর') of Bangla poetry.
 
@@ -8161,6 +8676,7 @@
    | Sukanta Bhattacharya | Poet of youth (*Kishor Kobi*) |
    | Sufia Kamal | Jononi Shahosika |
 
+   </blockquote>
    </details>
 
 67. **রবীন্দ্রনাথের কোন ছোট গল্পটি উপন্যাসের পর্যায়ে পড়ে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
@@ -8173,6 +8689,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) নষ্টনীড় (*Noshtonir*).** Tagore's *Noshtonir* ("The Broken Nest", 1901) is so long and so full in plot that it is treated as a **novelette** (*boro golpo*), close to a novel.
 
@@ -8187,6 +8704,7 @@
    - Main characters: *Postmaster* — Ratan; *Chhuti* — Fatik; *Khokababur Prottaborton* — Raicharan; *Noshtonir* — Charulata, Bhupati, Amal.
    - Satyajit Ray films from Tagore: *Charulata* (*Noshtonir*), *Teen Kanya*, *Ghare Baire*.
 
+   </blockquote>
    </details>
 
 68. **‘কাঁদো নদী কাঁদো’- এর রচয়িতা কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
@@ -8199,6 +8717,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Syed Waliullah.** *Kando Nodi Kando* ("Cry, O River", 1968) is a novel by Syed Waliullah.
 
@@ -8219,6 +8738,7 @@
    | *Bohipir*, *Torongobhongo*, *Surongo* | Plays | — |
    | *Nayanchara* | Short stories | — |
 
+   </blockquote>
    </details>
 
 69. **বাংলা সাহিত্যে কখন গদ্যের সূচনা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
@@ -8231,6 +8751,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) উনিশ শতকে (the 19th century).** Bengali prose as a real literary form began in the 19th century, after Fort William College was set up in Calcutta in 1800.
 
@@ -8253,6 +8774,7 @@
    | Father of Bengali prose | Ishwar Chandra Vidyasagar |
    | Sukumar Sen's four stages of prose | up to 1800, 1800 to 1847, 1847 to 1865 (Vidyasagar), from 1865 (Bankim) |
 
+   </blockquote>
    </details>
 
 70. **কোন গ্রন্থটি মহাকাব্য?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
@@ -8265,6 +8787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বৃত্রসংহার (Britrasanghar).** It is an epic (মহাকাব্য) by Hemchandra Bandyopadhyay, published in two parts in 1875 to 1877.
 
@@ -8287,6 +8810,7 @@
    - বীরাঙ্গনা কাব্য is the first patrakavya (letter-poem) in Bengali.
    - Kaykobad is called the first epic poet among Bengali Muslims.
 
+   </blockquote>
    </details>
 
 71. **বাঙালি রচিত বাংলা অক্ষরে মুদ্রিত প্রথম গ্রন্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
@@ -8299,6 +8823,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) রাজা প্রতাপাদিত্য চরিত্র (Raja Pratapaditya Charitra).** Ramram Basu wrote it, and it was printed in 1801. It is the first original book written by a Bengali and printed in Bengali letters.
 
@@ -8319,6 +8844,7 @@
    | Head of its Bengali department | William Carey |
    | Carey's Bengali works | কথোপকথন, ইতিহাসমালা |
 
+   </blockquote>
    </details>
 
 72. **'আমার দেখা নয়াচীন' গ্রন্থের লেখক কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -8331,6 +8857,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) শেখ মুজিবুর রহমান (Sheikh Mujibur Rahman).** আমার দেখা নয়াচীন is Bangabandhu's travel account of his visit to China in 1952.
 
@@ -8351,6 +8878,7 @@
 
    - All three were written while he was in jail, and all were published long after his death.
 
+   </blockquote>
    </details>
 
 73. **মধ্যযুগের বাংলা সাহিত্যের প্রথম মুসলমান কবি কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -8363,6 +8891,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) শাহ মুহম্মদ সগীর (Shah Muhammad Sagir).** He is accepted as the first Muslim poet of Bengali literature. His famous work is the romantic poem ইউসুফ-জোলেখা.
 
@@ -8383,6 +8912,7 @@
    - Medieval Bengali romantic poems: লায়লী-মজনু (Daulat Uzir Bahram Khan), পদ্মাবতী (Alaol), সতীময়না ও লোরচন্দ্রানী (Daulat Kazi).
    - Daulat Kazi was the first poet of the Arakan royal court.
 
+   </blockquote>
    </details>
 
 74. **বাংলা সাহিত্যের প্রাচীনতম শাখা কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -8395,6 +8925,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) কাব্য (poetry).** Poetry is the oldest branch of Bengali literature. The very first Bengali literary work, the Charyapada, is a set of poems.
 
@@ -8415,6 +8946,7 @@
    | Novel | 19th century | দুর্গেশনন্দিনী (1865, Bankim), first successful novel |
    | Short story | late 19th century | দেনাপাওনা (Rabindranath) |
 
+   </blockquote>
    </details>
 
 75. **ফররুখ আহমেদের 'নৌফেল ও হাতেম' কোন শ্রেণির নাটক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -8427,6 +8959,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) কাব্যধর্মী নাটক (verse drama).** Farrukh Ahmad's নৌফেল ও হাতেম (1961) is a *kavyanatya*, that is, a play written in poetic language.
 
@@ -8450,6 +8983,7 @@
    - Farrukh Ahmad is called the poet of Muslim renaissance.
    - Another famous verse drama: পায়ের আওয়াজ পাওয়া যায় by Syed Shamsul Haq.
 
+   </blockquote>
    </details>
 
 76. **কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -8462,6 +8996,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) আগুনের পরশমণি (Aguner Poroshmoni).** It is Humayun Ahmed's novel about the 1971 Liberation War. He himself made a film from it in 1994.
 
@@ -8484,6 +9019,7 @@
 
    - একাত্তরের দিনগুলি: Jahanara Imam, called শহীদ জননী.
 
+   </blockquote>
    </details>
 
 77. **‘সবার উপরে মানুষ সত্য, তাহার উপরে নাই’- কে বলেছেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -8496,6 +9032,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) চণ্ডীদাস (Chandidas).** The famous line সবার উপরে মানুষ সত্য, তাহার উপরে নাই comes from a Vaishnava song signed by Chandidas.
 
@@ -8517,6 +9054,7 @@
 
    - Vidyapati is called মৈথিল কোকিল; he never wrote in Bengali.
 
+   </blockquote>
    </details>
 
 78. **কাজী নজরুল ইসলামের অগ্নিবীণা কাব্যের প্রথম কবিতা কোনটি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -8524,6 +9062,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: প্রলয়োল্লাস (Proloyollash).** It is the first poem of Kazi Nazrul Islam's অগ্নিবীণা (Agnibina).
 
@@ -8544,12 +9083,14 @@
    | His first novel | বাঁধনহারা |
    | Magazine he edited | ধূমকেতু (1922) |
 
+   </blockquote>
    </details>
 
 79. **“রক্তাক্ত প্রান্তর” নাটকটির রচয়িতা কে? **Ans: মুনীর চৌধুরী**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: মুনীর চৌধুরী (Munier Chowdhury).** রক্তাক্ত প্রান্তর (1962) is his historical play.
 
@@ -8568,6 +9109,7 @@
 
    - He was killed by the Al-Badr force on 14 December 1971, as one of the martyred intellectuals.
 
+   </blockquote>
    </details>
 
 80. **আমি কিংবদন্তীর কথা বলছি’ কবিতাটির লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -8575,6 +9117,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: আবু জাফর ওবায়দুল্লাহ (Abu Zafar Obaidullah).** He wrote the long poem আমি কিংবদন্তির কথা বলছি.
 
@@ -8590,6 +9133,7 @@
    | কোন এক মাকে (opens with মাগো, ওরা বলে) | Abu Zafar Obaidullah, about the Language Movement |
    | বৃষ্টি ও সাহসী পুরুষের জন্য প্রার্থনা | Abu Zafar Obaidullah (poetry book) |
 
+   </blockquote>
    </details>
 
 81. **‘তিতাস একটি নদীর নাম’ উপন্যাসটি রচয়িতা কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -8602,6 +9146,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) অদ্বৈত মল্লবর্মণ (Adwaita Mallabarman).** তিতাস একটি নদীর নাম (1956) is his only novel.
 
@@ -8622,6 +9167,7 @@
    | কর্ণফুলী | Alauddin Al Azad |
    | ইছামতী | Bibhutibhushan Bandyopadhyay |
 
+   </blockquote>
    </details>
 
 82. **'পদ্মাবতী' কাব্যের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
@@ -8634,6 +9180,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) আলাওল (Alaol).** He wrote পদ্মাবতী (about 1648) at the royal court of Arakan.
 
@@ -8653,6 +9200,7 @@
 
    - পদ্মাবতী is based on Jayasi's Hindi *Padmavat*.
 
+   </blockquote>
    </details>
 
 83. **'তত্ত্ববোধিনী' পত্রিকার সম্পাদক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
@@ -8665,6 +9213,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) অক্ষয়কুমার দত্ত (Akshay Kumar Datta).** He was the first and best-known editor of তত্ত্ববোধিনী পত্রিকা, started in 1843.
 
@@ -8686,6 +9235,7 @@
    | বঙ্গদর্শন (1872) | Bankim Chandra Chattopadhyay |
    | সবুজপত্র (1914) | Pramatha Chaudhuri |
 
+   </blockquote>
    </details>
 
 84. **‘চর্যাপদ’ আবিষ্কৃত হয় কত সালে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -8698,6 +9248,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ১৯০৭ সালে (in 1907).** Haraprasad Shastri found the Charyapada manuscript in 1907 in the royal library of Nepal.
 
@@ -8719,6 +9270,7 @@
    | Most padas | Kanhapa (13) |
    | First pada | Luipa |
 
+   </blockquote>
    </details>
 
 85. **রবীন্দ্রনাথ ঠাকুরের ‘শেষের কবিতা’ একটি—** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -8731,6 +9283,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) উপন্যাস (novel).** শেষের কবিতা is a novel by Rabindranath Tagore, published as a book in 1929.
 
@@ -8752,6 +9305,7 @@
    | শেষের কবিতা | main characters Amit and Labanya |
    | যোগাযোগ, চতুরঙ্গ, নৌকাডুবি | other novels |
 
+   </blockquote>
    </details>
 
 86. **‘প্রাগৈতিহাসিক’ গল্পটি কার রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -8764,6 +9318,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) মানিক বন্দ্যোপাধ্যায় (Manik Bandyopadhyay).** প্রাগৈতিহাসিক is one of his most famous short stories, and also the name of his story collection (1937).
 
@@ -8786,6 +9341,7 @@
 
    - His real name was Prabodh Kumar Bandyopadhyay.
 
+   </blockquote>
    </details>
 
 87. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -8798,6 +9354,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) আগুনের পরশমণি (Aguner Poroshmoni).** Humayun Ahmed's novel is set in Dhaka during the 1971 Liberation War.
 
@@ -8817,6 +9374,7 @@
    | Tebhaga movement, partition | খোয়াবনামা (Akhtaruzzaman Elias) |
    | Liberation War | আগুনের পরশমণি, জোছনা ও জননীর গল্প (Humayun Ahmed); হাঙর নদী গ্রেনেড (Selina Hossain); রাইফেল রোটি আওরাত (Anwar Pasha) |
 
+   </blockquote>
    </details>
 
 88. **‘আমার দেখা নয়াচীন’ গ্রন্থের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -8829,6 +9387,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) শেখ মুজিবুর রহমান (Sheikh Mujibur Rahman).** আমার দেখা নয়াচীন is Bangabandhu's travelogue about his visit to China in 1952.
 
@@ -8849,6 +9408,7 @@
 
    - Other famous Bengali travelogues: জাপান যাত্রী (Rabindranath), দেশে বিদেশে (Syed Mujtaba Ali).
 
+   </blockquote>
    </details>
 
 89. **“মেঘদূত” কাব্যটি কার লেখা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -8861,6 +9421,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) কালিদাস (Kalidasa).** মেঘদূত (*Meghaduta*) is a famous Sanskrit poem by Kalidasa.
 
@@ -8882,6 +9443,7 @@
 
    - Vidyasagar's শকুন্তলা is a Bengali prose retelling of Kalidasa's drama.
 
+   </blockquote>
    </details>
 
 90. **‘ভোরের পাখি’ কার ছদ্ম নাম?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -8894,6 +9456,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বিহারীলাল চক্রবর্তী (Biharilal Chakraborty).** Rabindranath Tagore called him the ভোরের পাখি ("bird of the dawn") of Bengali lyric poetry.
 
@@ -8916,6 +9479,7 @@
 
    - Biharilal's famous books: সারদামঙ্গল, বঙ্গসুন্দরী.
 
+   </blockquote>
    </details>
 
 91. **‘পায়ের আওয়াজ পাওয়া যায়’ নাটকটির লেখক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -8928,6 +9492,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) সৈয়দ শামসুল হক (Syed Shamsul Haq).** পায়ের আওয়াজ পাওয়া যায় (1976) is his verse play about the Liberation War.
 
@@ -8949,6 +9514,7 @@
 
    - He is called সব্যসাচী লেখক because he wrote in every branch of literature.
 
+   </blockquote>
    </details>
 
 92. **কোনটি কাজী নজরুল ইসলামের রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -8961,6 +9527,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) মৃত্যুক্ষুধা (Mrityukshudha).** It is a novel by Kazi Nazrul Islam, published in 1930.
 
@@ -8983,6 +9550,7 @@
    - His story collections: ব্যথার দান, রিক্তের বেদন, শিউলিমালা.
    - His plays: ঝিলিমিলি, আলেয়া.
 
+   </blockquote>
    </details>
 
 93. **ইসলামের ইতিহাস ও ঐতিহ্য কোন কাব্যের উপজীব্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
@@ -8990,6 +9558,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: সাত সাগরের মাঝি (Sat Sagorer Majhi), by Farrukh Ahmad.** This poetry book (1944) takes the history and heritage of Islam as its main subject.
 
@@ -9009,6 +9578,7 @@
 
    - Another poet linked with Islamic history: Kaykobad (মহাশ্মশান, an epic about the Third Battle of Panipat).
 
+   </blockquote>
    </details>
 
 94. **কোনটি জসিম উদ্দিনের নাটক?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -9021,6 +9591,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) বেদের মেয়ে (Beder Meye).** It is a folk play (লোকনাট্য) by Jasimuddin.
 
@@ -9043,6 +9614,7 @@
 
    - His poem কবর was included in a school syllabus while he was still a student.
 
+   </blockquote>
    </details>
 
 95. **‘রক্তাক্ত প্রান্তর’ নাটকের পটভূমি–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -9055,6 +9627,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) পানিপথের যুদ্ধ (the Battle of Panipat).** Munier Chowdhury set রক্তাক্ত প্রান্তর (1962) in the Third Battle of Panipat, fought in 1761.
 
@@ -9075,6 +9648,7 @@
    | মহাশ্মশান (Kaykobad, an epic) | Third Battle of Panipat |
    | নূরলদীনের সারাজীবন (Syed Shamsul Haq) | peasant revolt of 1783 |
 
+   </blockquote>
    </details>
 
 96. **বাংলাদেশের নাটকে ‘কথানাট্যের’ পথিকৃৎ–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -9087,6 +9661,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) সেলিম আল দীন (Selim Al Deen).** He introduced the *kathanatya* (narrative play) form in Bangladeshi drama in the early 1990s.
 
@@ -9108,6 +9683,7 @@
 
    - Kathanatya pioneer: Selim Al Deen. Verse drama in Bangladesh: Syed Shamsul Haq.
 
+   </blockquote>
    </details>
 
 97. **‘তুমি আসবে বলে হে স্বাধীনতা’- কার রচনা?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -9120,6 +9696,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) শামসুর রাহমান (Shamsur Rahman).** The line তুমি আসবে ব'লে, হে স্বাধীনতা comes from his poem তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা.
 
@@ -9141,6 +9718,7 @@
    | প্রথম গান, দ্বিতীয় মৃত্যুর আগে | his first poetry book |
    | আসাদের শার্ট | 1969 mass uprising |
 
+   </blockquote>
    </details>
 
 98. **চর্যাপদে কোন পদকর্তার রচনা সর্বাধিক?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
@@ -9153,6 +9731,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) কাহ্ন পা (Kanhapa).** Kanhapa wrote the most songs (*pada*) in the Charyapada: 13 of them.
 
@@ -9176,6 +9755,7 @@
    - Discovered by Haraprasad Shastri in 1907, in the Nepal royal library.
    - Total padas: 50 (Shahidullah) or 51 (Sukumar Sen); 46 and a half found.
 
+   </blockquote>
    </details>
 
 99. **‘শোকার্ত তরবারী’ কাব্যগ্রন্থের রচয়িতা কে?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
@@ -9188,6 +9768,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Hasan Hafizur Rahman.** 'শোকার্ত তরবারী' (*Shokarto Tarbari*, "The Grieving Sword") is a poetry collection by Hasan Hafizur Rahman, published in 1981.
 
@@ -9212,6 +9793,7 @@
    - Edited 'একুশে ফেব্রুয়ারী' (1953) — the first Language Movement anthology.
    - Edited *Bangladesher Swadhinata Juddha: Dalilpatra* (16 volumes, 1982–83).
 
+   </blockquote>
    </details>
 
 100. **মহাকাব্যিক উপন্যাস নয় কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
@@ -9224,6 +9806,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 'জাহান্নাম হইতে বিদায়'.** It is a short Liberation War novel by Shawkat Osman, first published in 1971, so it is not an epic novel. The other three are long novels that cover many years of history.
 
@@ -9246,6 +9829,7 @@
    - 'আগুনপাখি' is written in the Rarh (Burdwan) dialect and won the Ananda Puraskar (2008).
    - 'সংশপ্তক' — Shahidullah Kaiser; he also wrote 'সারেং বৌ'.
 
+   </blockquote>
    </details>
 
 101. **‘বিমলা-কুমুদিনী’ কোন দুটি উপন্যাসের কেন্দ্রীয় চরিত্র?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
@@ -9258,6 +9842,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 'ঘরে-বাইরে', 'যোগাযোগ'.** Bimala is the heroine of Rabindranath Tagore's 'ঘরে-বাইরে' (1916), and Kumudini is the heroine of his 'যোগাযোগ' (1929).
 
@@ -9281,6 +9866,7 @@
 
    - Satyajit Ray filmed 'ঘরে-বাইরে' in 1984.
 
+   </blockquote>
    </details>
 
 102. **মোহাম্মদ নাসিরউদ্দিন কোন পত্রিকা সম্পাদনা করেছিলেন?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
@@ -9293,6 +9879,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 'সওগাত'.** Mohammad Nasiruddin founded and edited the monthly 'সওগাত', whose first issue came out in Kolkata on 2 December 1918.
 
@@ -9309,6 +9896,7 @@
    - Awards: Ekushey Padak (1977), Swadhinata Padak (1984).
    - Other pairs: 'সবুজপত্র' — Pramatha Chaudhuri; 'ধূমকেতু' and 'লাঙল' — Nazrul; 'শিখা' — Abul Hussain (Muslim Sahitya Samaj).
 
+   </blockquote>
    </details>
 
 103. **বৈষ্ণব পদাবলির সঙ্গে কোন তথ্য সম্পর্কিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -9321,6 +9909,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Brajabuli.** Most of the Vaishnava *padavali* (devotional songs about Radha and Krishna) were written in Brajabuli, an artificial poetic language.
 
@@ -9339,6 +9928,7 @@
    - Rabindranath wrote 'ভানুসিংহ ঠাকুরের পদাবলী' in Brajabuli.
    - Vaishnava padavali belong to the Middle Age of Bengali literature.
 
+   </blockquote>
    </details>
 
 104. **‘কেন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ’- কার লেখা?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -9351,6 +9941,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Krishnachandra Majumdar.** The couplet "কেন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ / উদ্যম বিহনে কার পুরে মনোরথ" is by Krishnachandra Majumdar; it was also asked in the 33rd BCS preliminary.
 
@@ -9366,6 +9957,7 @@
    - His works: 'সদ্ভাবশতক' (1861), 'রাবণবধ' (play), 'মোহভোগ', 'কৈবল্যতত্ত্ব'.
    - 'সদ্ভাবশতক' follows the style of Persian poets (Hafiz, Sa'di).
 
+   </blockquote>
    </details>
 
 105. **বাংলা গদ্যের জনক কে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -9378,6 +9970,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Ishwarchandra Vidyasagar.** He is called the father of Bengali prose because he was the first to give Bengali prose a clear, rhythmic and artistic form.
 
@@ -9393,6 +9986,7 @@
    - Introducer of *chalit* (colloquial) prose in literature: Pramatha Chaudhuri ('সবুজপত্র').
    - First original Bengali prose book by a Bengali: 'রাজা প্রতাপাদিত্য চরিত্র' (Ramram Basu, 1801).
 
+   </blockquote>
    </details>
 
 106. **বাংলা ভাষার আদি নিদর্শন চর্যাপদ আবিষ্কৃত হয় কত সালে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -9405,6 +9999,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 1907 (১৯০৭).** Haraprasad Shastri found the manuscript of the 'চর্যাপদ' in 1907 in the Royal Library of Nepal.
 
@@ -9429,6 +10024,7 @@
    | Proved it Bengali | Suniti Kumar Chatterji (1926) |
    | Language name | *Sandhyabhasha* |
 
+   </blockquote>
    </details>
 
 107. **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -9441,6 +10037,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 'কৃপার শাস্ত্রের অর্থভেদ'.** 'কৃপার শাস্ত্রের অর্থভেদ' was written by the Portuguese priest Manoel da Assumpção and printed in **1743 in Lisbon**, in Roman letters. It is taken as the first printed prose book in spoken (colloquial) Bengali.
 
@@ -9456,6 +10053,7 @@
    - 'ব্রাহ্মণ-রোমান-ক্যাথলিক সংবাদ' by Dom Antonio is another early Bengali prose dialogue.
    - First Bengali book printed in Bengali letters: Halhed's grammar (1778, Hooghly), types cut by Panchanan Karmakar.
 
+   </blockquote>
    </details>
 
 108. **মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -9468,6 +10066,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 'বন্দী শিবির থেকে'.** It is Shamsur Rahman's poetry collection (1972) written during the Liberation War of 1971.
 
@@ -9484,6 +10083,7 @@
    - His poem 'আসাদের শার্ট' is about the 1969 mass uprising.
    - Pen name in 1971: 'মজলুম আদিব'.
 
+   </blockquote>
    </details>
 
 109. **কাজী নজরুল ইসলামের 'অগ্নি-বীণা' কাব্যের প্রথম কবিতা কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -9496,6 +10096,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 'প্রলয়োল্লাস'.** The first poem of Kazi Nazrul Islam's 'অগ্নি-বীণা' (1922) is 'প্রলয়োল্লাস'; the famous 'বিদ্রোহী' comes second.
 
@@ -9513,6 +10114,7 @@
    - Cover planned by Abanindranath Tagore, drawn by Bireswar Sen.
    - 'বিদ্রোহী' was first printed in the weekly 'বিজলী' (1922).
 
+   </blockquote>
    </details>
 
 110. **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্যগ্রন্থ?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -9525,6 +10127,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 'শেষ লেখা'.** 'শেষ লেখা' is Rabindranath Tagore's last poetry book, published in 1941 after his death.
 
@@ -9548,6 +10151,7 @@
    - Rabindranath's first printed poetry book: 'কবিকাহিনী' (1878).
    - 'গীতাঞ্জলি' (1910) → *Gitanjali: Song Offerings* won the Nobel Prize in 1913.
 
+   </blockquote>
    </details>
 
 111. **মুনীর চৌধুরীর 'মুখরা রমণী বশীকরণ' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -9560,6 +10164,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a translated play.** Munier Chowdhury's 'মুখরা রমণী বশীকরণ' (1970) is a Bengali translation of Shakespeare's comedy *The Taming of the Shrew*.
 
@@ -9583,6 +10188,7 @@
 
    - He also designed the Munier Optima Bengali typewriter keyboard.
 
+   </blockquote>
    </details>
 
 112. **'বিষাদ সিন্ধু' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -9595,6 +10201,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) a history-based novel.** Mir Mosharraf Hossain's 'বিষাদ-সিন্ধু' is a novel built on the historical tragedy of Karbala.
 
@@ -9611,6 +10218,7 @@
    - His play 'জমীদার দর্পণ' (1873) is about oppression by landlords.
    - His first novel: 'রত্নবতী' (1869).
 
+   </blockquote>
    </details>
 
 113. **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -9623,6 +10231,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 'কৃপার শাস্ত্রের অর্থভেদ'.** 'কৃপার শাস্ত্রের অর্থভেদ' was written by the Portuguese priest Manoel da Assumpção and printed in **1743 in Lisbon**, in Roman letters. It is taken as the first printed prose book in spoken (colloquial) Bengali.
 
@@ -9638,6 +10247,7 @@
    - 'ব্রাহ্মণ-রোমান-ক্যাথলিক সংবাদ' by Dom Antonio is another early Bengali prose dialogue.
    - First Bengali book printed in Bengali letters: Halhed's grammar (1778, Hooghly).
 
+   </blockquote>
    </details>
 
 114. **'দুহাতে দুই আদিম পাথর'- কার রচিত কাব্য গ্রন্থ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -9650,6 +10260,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Ahsan Habib.** 'দুই হাতে দুই আদিম পাথর' (1980) is a poetry book by Ahsan Habib.
 
@@ -9674,6 +10285,7 @@
 
    - Novels: 'অরণ্য নীলিমা' (1960), 'রাণীখালের সাঁকো' (1965), 'জাফরানী রং পায়রা'.
 
+   </blockquote>
    </details>
 
 115. **কোনটি মুক্তিযুদ্ধ ভিত্তিক উপন্যাস?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -9686,6 +10298,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 'নিষিদ্ধ লোবান'.** It is a novel by Syed Shamsul Haq set in the Liberation War of 1971.
 
@@ -9708,6 +10321,7 @@
 
    - Language Movement novel: 'আরেক ফাল্গুন' (Zahir Raihan).
 
+   </blockquote>
    </details>
 
 116. **রবীন্দ্রনাথ ঠাকুর ও কাজী নজরুল ইসলামের বয়সের পার্থক্য কত?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -9720,6 +10334,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 38 years (৩৮ বছর).** Rabindranath Tagore was born in 1861 and Kazi Nazrul Islam in 1899, so the gap is 1899 − 1861 = 38 years.
 
@@ -9743,6 +10358,7 @@
 
    - 'বসন্ত' — first book Rabindranath dedicated to someone outside his family.
 
+   </blockquote>
    </details>
 
 117. **"সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত" এই উক্তি কার?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -9755,6 +10371,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Pramatha Chaudhuri.** The line "সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত" ("every truly educated person is self-educated") comes from his essay 'বই পড়া'.
 
@@ -9772,6 +10389,7 @@
    - Stories: 'চার-ইয়ারী কথা'. Poetry: 'সনেট পঞ্চাশৎ'.
    - Another famous line from 'বই পড়া': "লাইব্রেরির সার্থকতা হাসপাতালের চাইতে কিছু কম নয়".
 
+   </blockquote>
    </details>
 
 118. **“যে সবে বঙ্গেতে জন্মি হিংসেই বঙ্গবাণী/ সে সব কাহার জন্ম নির্ণয় ন’ জানি।” কবিতাটি কার রচনা?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
@@ -9784,6 +10402,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Abdul Hakim.** The couplet "যে সবে বঙ্গেতে জন্মি হিংসে বঙ্গবাণী / সে সব কাহার জন্ম নির্ণয় ন জানি" is from Abdul Hakim's poem 'বঙ্গবাণী', part of his book 'নূরনামা'.
 
@@ -9799,6 +10418,7 @@
    - Another line from 'বঙ্গবাণী': "দেশী ভাষা বিদ্যা যার মনে ন জুয়ায় / নিজ দেশ তেয়াগী কেন বিদেশ ন যায়".
    - He belongs to the Middle Age of Bengali literature.
 
+   </blockquote>
    </details>
 
 119. **দ্বার বন্ধ করে ভ্রমটাকে রুধি, সত্য বলে, আমি কোথা দিয়ে ঢুকি” নীতিকবিতাংশটির রচয়িতা কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
@@ -9811,6 +10431,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) Rabindranath Tagore.** The couplet "দ্বার বন্ধ করে দিয়ে ভ্রমটারে রুখি / সত্য বলে, আমি তবে কোথা দিয়ে ঢুকি?" is Rabindranath's short poem 'একই পথ' from his book 'কণিকা' (1899).
 
@@ -9826,6 +10447,7 @@
    - Other moral-verse poets: Krishnachandra Majumdar ("চিরসুখী জন ভ্রমে কি কখন..."), Rajanikanta Sen ('বাবুই পাখিরে ডাকি...' — 'স্বাধীনতার সুখ').
    - 'কণিকা' belongs to his middle period, near 'কথা' and 'কাহিনী'.
 
+   </blockquote>
    </details>
 
 120. **'শেখ রাসেল' কে লিখেছেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
@@ -9838,6 +10460,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Sheikh Hasina.** Among the options, Sheikh Hasina is the one who wrote about her youngest brother Sheikh Russel; her book on him is 'আমাদের ছোট রাসেল সোনা'.
 
@@ -9853,6 +10476,7 @@
    - Sheikh Russel was named after the philosopher Bertrand Russell.
    - 18 October is observed as 'শেখ রাসেল দিবস'.
 
+   </blockquote>
    </details>
 
 121. **ছন্দের জাদুকর কোন কবি?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -9865,6 +10489,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Satyendranath Dutta.** Satyendranath Dutta (1882–1922) is called 'ছন্দের জাদুকর' ("the wizard of rhythm"), a title Rabindranath gave him.
 
@@ -9889,6 +10514,7 @@
 
    - Satyendranath's pen name: 'নবকুমার'. Books: 'বেণু ও বীণা', 'কুহু ও কেকা', 'তীর্থরেণু' (translations).
 
+   </blockquote>
    </details>
 
 122. **শেষের কবিতা কোন ধরনের রচনা?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -9901,6 +10527,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) a novel.** 'শেষের কবিতা' is a novel by Rabindranath Tagore, even though its name means "The Last Poem".
 
@@ -9917,6 +10544,7 @@
    - Other Tagore novels: 'বৌ-ঠাকুরাণীর হাট' (first, 1883), 'চোখের বালি', 'গোরা', 'ঘরে-বাইরে', 'যোগাযোগ', 'চার অধ্যায়' (last, 1934).
    - Similar trap: 'শেষ লেখা' is a poetry book, 'শেষ প্রশ্ন' is Sarat Chandra's novel.
 
+   </blockquote>
    </details>
 
 123. **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্য নয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -9929,6 +10557,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 'চোখের বালি'.** 'চোখের বালি' (1903) is a novel by Rabindranath Tagore, not a poetry book.
 
@@ -9954,6 +10583,7 @@
 
    - Tagore novels: 'চোখের বালি', 'নৌকাডুবি', 'গোরা', 'ঘরে-বাইরে', 'যোগাযোগ', 'শেষের কবিতা'.
 
+   </blockquote>
    </details>
 
 124. **পল্লী কবি জসিম উদ্দীনের জন্মস্থান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -9966,6 +10596,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Faridpur.** Jasimuddin, the 'পল্লীকবি' (rural poet), was born on 1 January 1903 in Tambulkhana village, Faridpur district.
 
@@ -9983,6 +10614,7 @@
    - Died 14 March 1976; buried at Ambikapur, Faridpur.
    - He declined the Bangla Academy Award (1974); got the Ekushey Padak (1976).
 
+   </blockquote>
    </details>
 
 125. **শওকত ওসমান কবে জন্ম গ্রহণ করেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -9995,6 +10627,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 1917 (১৯১৭ সালে).** Shawkat Osman was born on 2 January 1917 in Sabalsinghpur village, Hooghly district, West Bengal.
 
@@ -10017,6 +10650,7 @@
    - Real name: Sheikh Azizur Rahman.
    - Do not mix up: 'জননী' is Shawkat Osman's novel; 'হাঙর নদী গ্রেনেড' is Selina Hossain's.
 
+   </blockquote>
    </details>
 
 126. **“নীল ময়ূরের যৌবন” উপন্যাস এর রচয়িতার নাম-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -10029,6 +10663,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Selina Hossain.** 'নীল ময়ূরের যৌবন' is Selina Hossain's historical novel set in the age of the 'চর্যাপদ'.
 
@@ -10050,6 +10685,7 @@
    | 'যাপিত জীবন' | Language Movement and Partition |
    | 'কাঁটাতারে প্রজাপতি' | Nachol rebellion (Ila Mitra) |
 
+   </blockquote>
    </details>
 
 127. **“কাশবনের কন্যা”-উপন্যাসের রচয়িতার নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -10062,6 +10698,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Shamsuddin Abul Kalam.** 'কাশবনের কন্যা' is a novel by Shamsuddin Abul Kalam, first published in the 1950s (Goodreads lists 1954).
 
@@ -10076,6 +10713,7 @@
    - Shamsuddin Abul Kalam's other works: 'আলমনগরের উপকথা' (novel), 'পথ জানা নাই' (short stories).
    - Do not confuse him with the journalist Abul Kalam Shamsuddin, editor of 'দৈনিক আজাদ'.
 
+   </blockquote>
    </details>
 
 128. **ঢাকা বিশ্ববিদ্যালয়ে কোন তারিখে রবীন্দ্রনাথ ঠাকুর তাঁর প্রথম বক্তৃতা করেন-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -10088,6 +10726,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 10 February 1926.** Rabindranath Tagore gave his first lecture at Dhaka University on 10 February 1926, at Curzon Hall, on *The Meaning of Art*.
 
@@ -10108,6 +10747,7 @@
 
    - Dhaka University started classes on 1 July 1921.
 
+   </blockquote>
    </details>
 
 129. **প্রমথ চৌধুরীর ছদ্মনাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -10120,6 +10760,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) বীরবল.** Pramatha Chaudhuri (1868–1946) wrote many of his witty essays under the pen name 'বীরবল'.
 
@@ -10145,6 +10786,7 @@
    | নীললোহিত | Sunil Gangopadhyay |
    | যাযাবর | Binoy Mukhopadhyay |
 
+   </blockquote>
    </details>
 
 130. **মুক্তিযুদ্ধের পটভূমিতে লেখা কাব্যগ্রন্থ কোনটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -10157,6 +10799,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) বন্দী শিবির থেকে.** It is a book of poems (*কাব্যগ্রন্থ*) by Shamsur Rahman, written during the 1971 Liberation War and published in 1972.
 
@@ -10175,6 +10818,7 @@
    - 'একাত্তরের দিনগুলি' by Jahanara Imam is a diary, not a novel.
    - Trap: a question that says *কাব্যগ্রন্থ* wants poetry; *উপন্যাস* wants a novel.
 
+   </blockquote>
    </details>
 
 131. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -10187,6 +10831,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) কাজী নজরুল ইসলাম.** Bangladesh's war song (*রণসংগীত*) is Nazrul's song 'চল্‌ চল্‌ চল্‌, ঊর্ধ্বগগনে বাজে মাদল'.
 
@@ -10207,6 +10852,7 @@
    | National poet | Kazi Nazrul Islam |
    | Nazrul's title | বিদ্রোহী কবি (the rebel poet) |
 
+   </blockquote>
    </details>
 
 132. **বাংলা সাহিত্যে সার্থক মহাকাব্যের রচয়িতা-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -10219,6 +10865,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) মাইকেল মধুসূদন দত্ত.** His 'মেঘনাদবধ কাব্য' (1861) is the first successful epic (*সার্থক মহাকাব্য*) in Bangla literature.
 
@@ -10236,6 +10883,7 @@
    - Other works: 'তিলোত্তমাসম্ভব কাব্য' (first blank-verse poem), 'বীরাঙ্গনা কাব্য' (letter-poems).
    - Kaykobad = 'মহাশ্মশান'; Mir Mosharraf Hossain = 'বিষাদ-সিন্ধু'.
 
+   </blockquote>
    </details>
 
 133. **“রচনায় শিল্পগুণ” প্রবন্ধটি কার লেখা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -10248,6 +10896,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বঙ্কিম চন্দ্র চট্টোপাধ্যায়.** Exam answer keys credit the essay 'রচনার শিল্পগুণ' to Bankim Chandra, the great novelist who was also one of the leading essayists of 19th-century Bangla.
 
@@ -10266,6 +10915,7 @@
    - He edited the magazine 'বঙ্গদর্শন' (1872).
    - Title: 'সাহিত্য সম্রাট'.
 
+   </blockquote>
    </details>
 
 134. **“দৈনিক আজাদ” পত্রিকার সম্পাদকের নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -10278,6 +10928,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) মোহাম্মদ আকরাম খাঁ.** Maulana Mohammad Akram Khan founded the daily 'আজাদ' in Kolkata on 31 October 1936 and was its first editor.
 
@@ -10301,6 +10952,7 @@
    | সবুজপত্র | Pramatha Chaudhuri |
    | বঙ্গদর্শন | Bankim Chandra Chattopadhyay |
 
+   </blockquote>
    </details>
 
 135. **“লালসালু” সৈয়দ ওয়ালিউল্লাহর কোনজাতীয় রচনা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -10313,6 +10965,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) উপন্যাস.** 'লালসালু' (1948) is a novel (*উপন্যাস*), the first and most famous novel of Syed Waliullah.
 
@@ -10334,6 +10987,7 @@
 
    - Main character of 'লালসালু': মজিদ.
 
+   </blockquote>
    </details>
 
 136. **ভাষা আন্দোলনের পটভূমিতে কবর নাটকটি রচনা করেন-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -10346,6 +11000,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) মুনীর চৌধুরী.** Munier Chowdhury wrote the one-act play 'কবর' in 1953 while he was a prisoner in Dhaka Central Jail.
 
@@ -10367,6 +11022,7 @@
      - 'একুশে ফেব্রুয়ারি' — first collection — edited by Hasan Hafizur Rahman.
    - Munier Chowdhury's other plays: 'রক্তাক্ত প্রান্তর', 'চিঠি'. He was killed as a martyred intellectual in December 1971.
 
+   </blockquote>
    </details>
 
 137. **'একটি ধানের শীষের উপর একটি শিশির বিন্দু'- পঙক্তিটির রচয়িতা কে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -10379,6 +11035,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) রবীন্দ্রনাথ ঠাকুর.** The line 'একটি ধানের শিষের উপরে একটি শিশিরবিন্দু' comes from a short poem by Rabindranath Tagore.
 
@@ -10396,6 +11053,7 @@
    - His first poetry book: 'কবিকাহিনী'; his pen name in youth: ভানুসিংহ ঠাকুর ('ভানুসিংহ ঠাকুরের পদাবলী').
    - He wrote the national anthems of Bangladesh ('আমার সোনার বাংলা') and India ('জনগণমন').
 
+   </blockquote>
    </details>
 
 138. **'স্বদেশে পূজ্যতে রাজা বিদ্বান সর্বত্র পূজ্যতে'- এ শ্লোকের রচয়িতা কে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -10408,6 +11066,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) চাণক্য পণ্ডিত.** The Sanskrit verse (*শ্লোক*) 'স্বদেশে পূজ্যতে রাজা বিদ্বান সর্বত্র পূজ্যতে' is known in Bangla as a Chanakya verse (*চাণক্য শ্লোক*).
 
@@ -10425,6 +11084,7 @@
    - Bhartrihari: 'নীতিশতক', 'শৃঙ্গারশতক', 'বৈরাগ্যশতক' (together 'শতকত্রয়').
    - Panchatantra: collection of animal fables credited to Vishnu Sharma.
 
+   </blockquote>
    </details>
 
 139. **বাংলা কাব্যের "চিত্ররূপময়" কবি-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -10437,6 +11097,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) জীবনানন্দ দাশ.** Rabindranath Tagore called Jibanananda Das's poetry *চিত্ররূপময়* ("full of pictures") after reading his poems.
 
@@ -10459,6 +11120,7 @@
 
    - Works: 'ঝরা পালক' (first book), 'ধূসর পাণ্ডুলিপি', 'বনলতা সেন', 'মহাপৃথিবী', 'রূপসী বাংলা'; novel 'মাল্যবান'.
 
+   </blockquote>
    </details>
 
 140. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -10471,6 +11133,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) জীবন আমার বোন.** This novel by Mahmudul Haque (published 1976) is set in Dhaka in March 1971, on the eve of the Liberation War, and is listed among the major Liberation War novels.
 
@@ -10493,6 +11156,7 @@
    | জাহান্নাম হইতে বিদায়, নেকড়ে অরণ্য | Shawkat Osman |
    | জোছনা ও জননীর গল্প | Humayun Ahmed |
 
+   </blockquote>
    </details>
 
 ## বাগধারা ও প্রবাদ (22)
@@ -10507,6 +11171,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) পার্থক্য (difference).** The idiom (বাগধারা) "ইতর-বিশেষ" means a difference or distinction between things or people.
 
@@ -10527,6 +11192,7 @@
    | অকালকুষ্মাণ্ড | অপদার্থ |
    | ঝাঁকের কৈ | একই দলের লোক |
 
+   </blockquote>
    </details>
 
 2. **'তামার বিষ' বাগধারাটির অর্থ কি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -10539,6 +11205,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) অর্থের কুপ্রভাব (the bad influence of money).** The idiom "তামার বিষ" means the harm money does to a person's mind and morals.
 
@@ -10559,6 +11226,7 @@
    | টাকার কুমির | অত্যন্ত ধনী |
    | অর্ধচন্দ্র | গলাধাক্কা |
 
+   </blockquote>
    </details>
 
 3. **কোন প্রবচন বাক্য ব্যবহারিক দিক থেকে সঠিক?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -10571,6 +11239,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) অধিক সন্ন্যাসীতে গাজন নষ্ট.** This option is the only one written in its correct, accepted form.
 
@@ -10592,6 +11261,7 @@
    | যেখানে বাঘের ভয় সেখানে সন্ধ্যা হয় | trouble comes where it is feared |
    | চোর পালালে বুদ্ধি বাড়ে | being wise after the damage is done |
 
+   </blockquote>
    </details>
 
 4. **“মাছের মা” বাগধারার অর্থ—** *[CAAB Assistant Programmer 03-12-26]*  
@@ -10604,6 +11274,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) নিষ্ঠুর.** The idiom (*বাগধারা*) 'মাছের মা' means a heartless, cruel person (*নিষ্ঠুর* or *নির্মম*).
 
@@ -10625,6 +11296,7 @@
    | রাঘব বোয়াল | a powerful wrongdoer |
    | চুনোপুঁটি | an unimportant person |
 
+   </blockquote>
    </details>
 
 5. **‘আমড়া কাঠের ঢেঁকি’ বাগধারাটির অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -10637,6 +11309,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) অপদার্থ.** 'আমড়া কাঠের ঢেঁকি' means a useless, good-for-nothing person.
 
@@ -10658,6 +11331,7 @@
    | ডুমুরের ফুল | something rarely seen |
    | অর্ধচন্দ্র | pushing out by the neck |
 
+   </blockquote>
    </details>
 
 6. **‘নদীর পাড়ের গাছ’ প্রবাদটির অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -10670,6 +11344,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) অনিশ্চিত অস্তিত্ব.** 'নদীর পাড়ের গাছ' describes something whose existence is never secure — it may be lost at any moment.
 
@@ -10690,6 +11365,7 @@
    | বালির বাঁধ | something that will not last |
    | শাঁখের করাত | trouble either way (dilemma) |
 
+   </blockquote>
    </details>
 
 7. **'ভাড়েও ভবানী' বলতে কী বোঝায়?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -10702,6 +11378,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বিপদে পড়া** — the closest option. The real idiom is 'ভাঁড়ে মা ভবানী', and dictionaries give its meaning as *ভাণ্ডার শূন্য, নিঃস্ব অবস্থা* — the store is empty and the person has nothing left.
 
@@ -10723,6 +11400,7 @@
    | অকূল পাথার | great danger with no way out |
    | গোঁফ খেজুরে | extremely lazy |
 
+   </blockquote>
    </details>
 
 8. **'ডালভাত' কথাটি কোন অর্থে ব্যবহৃত হয়েছে?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -10735,6 +11413,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) সাধারণ ও সহজলভ্য বিষয়.** The idiom 'ডালভাত' means something very ordinary and easy — a thing that is no big deal.
 
@@ -10756,6 +11435,7 @@
    | এলাহি কাণ্ড | a huge arrangement |
    | বাঁ হাতের ব্যাপার | bribery |
 
+   </blockquote>
    </details>
 
 9. **বাগধারা লিখুন: (০৩)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 315]*  
@@ -10767,6 +11447,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** (ক) একাদশে বৃহস্পতি — great good fortune; (খ) অতি দর্পে হত লঙ্কা — too much pride brings a fall; (গ) অগস্ত্য যাত্রা — leaving forever.
 
@@ -10785,6 +11466,7 @@
    | অগস্ত্য যাত্রা | leaving forever | — |
    | পোয়া বারো | very good fortune | — |
 
+   </blockquote>
    </details>
 
 10. **‘ইতর-বিশেষ’ বলতে বুঝায়-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -10797,6 +11479,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) পার্থক্য.** 'ইতর-বিশেষ' means difference or variation (*পার্থক্য, তারতম্য*).
 
@@ -10817,6 +11500,7 @@
    | আকাশ-পাতাল | a huge difference |
    | জিলাপির প্যাঁচ | crookedness, trickery |
 
+   </blockquote>
    </details>
 
 11. **' তামার বিষ' অর্থ কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
@@ -10829,6 +11513,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) অর্থের কুপ্রভাব.** 'তামার বিষ' means the bad influence of money.
 
@@ -10850,6 +11535,7 @@
    | অকূল পাথার | great danger |
    | কলুর বলদ | one who toils endlessly |
 
+   </blockquote>
    </details>
 
 12. **বাগধারাগুলোর অর্থ লিখুন।** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*  
@@ -10859,6 +11545,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** (i) তামার বিষ — the bad influence of money; (ii) দুধের মাছি — a friend only in good times; (iii) ব্যাঙের সর্দি — something impossible.
 
@@ -10878,6 +11565,7 @@
    | সোনার পাথরবাটি | an impossible thing |
    | ঘোড়ার ডিম | nothing at all / unreal |
 
+   </blockquote>
    </details>
 
 13. **হাতকামড়ানো বাগধারাটির অর্থ কি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -10885,6 +11573,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: আফসোস করা** — 'হাত কামড়ানো' means to regret bitterly (*অনুশোচনা করা*), usually after losing a chance.
 
@@ -10900,6 +11589,7 @@
    | হাত টান | the habit of stealing |
    | হাতে হাতে | at once, immediately |
 
+   </blockquote>
    </details>
 
 14. **“ইঁদুর কপালে” - এর বিপরীত বাগধারা কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -10912,6 +11602,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) একাদশে বৃহস্পতি.** 'ইঁদুর কপালে' means very bad luck, and 'একাদশে বৃহস্পতি' means great good luck, so they are opposites.
 
@@ -10933,6 +11624,7 @@
    | অদৃষ্টের পরিহাস | irony of fate |
    | কেউকেটা | an important person |
 
+   </blockquote>
    </details>
 
 15. **'ঢাকের কাঠি' বাগধারাটির অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
@@ -10945,6 +11637,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) মো-সাহেব.** 'ঢাকের কাঠি' means a flatterer (*তোষামুদে* or *মোসাহেব*) — someone who always says yes to a powerful person.
 
@@ -10966,6 +11659,7 @@
    | কলুর বলদ | one who toils without reward |
    | বক ধার্মিক | hypocrite |
 
+   </blockquote>
    </details>
 
 16. **‘সাক্ষী গোপাল’ বাগধারাটির অর্থ কী?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -10978,6 +11672,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) নিষ্ক্রিয় দর্শক.** 'সাক্ষী গোপাল' means a person who only watches and does nothing — a passive onlooker.
 
@@ -10999,6 +11694,7 @@
    | অকাল কুষ্মাণ্ড | worthless person |
    | কাঠের পুতুল | lifeless, without will |
 
+   </blockquote>
    </details>
 
 17. **নিচের কোন বাগধারাটি ব্যতিক্রম?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -11011,6 +11707,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ধর্মপুত্র যুধিষ্ঠির.** The first three idioms all describe a hypocrite (*ভণ্ড*), while 'ধর্মপুত্র যুধিষ্ঠির' describes a truly honest, righteous person.
 
@@ -11032,6 +11729,7 @@
    | ধর্মপুত্র যুধিষ্ঠির | a truly honest person |
    | ভেক ধরা | to put on a false look |
 
+   </blockquote>
    </details>
 
 18. **শিব রাত্রির সলতে- বাগধারাটির অর্থ কী?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -11044,6 +11742,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) একমাত্র সন্তান.** 'শিবরাত্রির সলতে' means the only child — the one surviving child or heir of a family. A Bangla dictionary defines it as *একমাত্র সন্তান বা জীবিত বংশধর*.
 
@@ -11065,6 +11764,7 @@
    | নয়নের মণি | very dear person |
    | কুলপ্রদীপ | a child who brings glory to the family |
 
+   </blockquote>
    </details>
 
 19. **'কেতাদুরস্ত' বাগধারাটির অর্থ-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -11077,6 +11777,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) পরিপাটি.** 'কেতাদুরস্ত' means neat, well-dressed and correct in manners.
 
@@ -11097,6 +11798,7 @@
    | ফুলবাবু | a dandy who loves fine clothes |
    | গোঁফ খেজুরে | extremely lazy |
 
+   </blockquote>
    </details>
 
 20. **“দহরম মহরম” এর বিপরীতার্থক বাগধারা কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
@@ -11109,6 +11811,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. অহিনকুল.** 'দহরম মহরম' means very close friendship, while 'অহি-নকুল' means permanent enmity, so they are opposites.
 
@@ -11130,6 +11833,7 @@
    | অহি-নকুল / সাপে-নেউলে | permanent enmity |
    | দা-কুমড়া সম্পর্ক | bitter enmity |
 
+   </blockquote>
    </details>
 
 21. **অরণ্যে রোদন কী?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -11142,6 +11846,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) নিষ্ফল আবেদন.** The idiom 'অরণ্যে রোদন' means a request or complaint that brings no result.
 
@@ -11161,6 +11866,7 @@
    | ভস্মে ঘি ঢালা | পণ্ডশ্রম (wasted labour) |
    | অকাল কুষ্মাণ্ড | অপদার্থ (a useless person) |
 
+   </blockquote>
    </details>
 
 22. **"Fair words butter no parsnips"-এর সমার্থক প্রবচন-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -11173,6 +11879,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) শুধু কথায় চিড়ে ভেজে না.** Both proverbs say that sweet words alone get nothing done; you need real action.
 
@@ -11189,6 +11896,7 @@
    - Barking dogs seldom bite = যত গর্জে তত বর্ষে না
    - Too many cooks spoil the broth = অধিক সন্ন্যাসীতে গাজন নষ্ট
 
+   </blockquote>
    </details>
 
 ## এক কথায় প্রকাশ (11)
@@ -11203,6 +11911,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) অনিবার্য.** Something that cannot be stopped or prevented at all is called 'অনিবার্য'.
 
@@ -11224,6 +11933,7 @@
    | যেখানে কষ্টে গমন করা যায় | দুর্গম |
    | যা সহজে পার হওয়া যায় না | দুস্তর |
 
+   </blockquote>
    </details>
 
 2. **যা দমন করা কষ্টকর, তাকে এক কথায় কী বলে?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
@@ -11236,6 +11946,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) দুর্দমনীয়.** 'দুর্দমনীয়' means something that is hard to control or suppress (যা দমন করা কষ্টকর).
 
@@ -11253,6 +11964,7 @@
    - যা নিবারণ করা যায় না – অনিবার্য
    - যা সহজে পার হওয়া যায় না – দুস্তর
 
+   </blockquote>
    </details>
 
 3. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -11265,6 +11977,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) দুস্তর.** "দুস্তর" means something that is very hard to cross or get over, like a wide river or a big difficulty.
 
@@ -11286,6 +11999,7 @@
    | যা সহজে দমন করা যায় না | দুর্দমনীয় / অদম্য |
    | যা অতিক্রম করা যায় না | অনতিক্রম্য |
 
+   </blockquote>
    </details>
 
 4. **যে স্বামীর স্ত্রী প্রবাসে থাকে তাকে কী বলে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -11298,6 +12012,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) প্রোষিতপত্নীক.** A husband whose wife lives abroad (far away from home) is called "প্রোষিতপত্নীক".
 
@@ -11321,6 +12036,7 @@
 
    - Trick: the word ends with the person who is **away** — "-পত্নীক" means the wife is away, so it describes the husband; "-ভর্তৃকা" means the husband is away, so it describes the wife.
 
+   </blockquote>
    </details>
 
 5. **যা সহজে উত্তীর্ণ হওয়া যায় না-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -11333,6 +12049,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) দুস্তর.** Something that is very hard to cross or get over (যা সহজে উত্তীর্ণ হওয়া যায় না) is called 'দুস্তর'.
 
@@ -11353,6 +12070,7 @@
    | যা সহজে পাওয়া যায় না | দুর্লভ |
    | যা সহজে লঙ্ঘন করা যায় না | দুর্লঙ্ঘ্য |
 
+   </blockquote>
    </details>
 
 6. **যে নারীর স্বামী বিদেশে থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -11365,6 +12083,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) প্রোষিতভর্তৃকা.** A woman whose husband lives abroad (যে নারীর স্বামী বিদেশে থাকে) is called 'প্রোষিতভর্তৃকা'.
 
@@ -11382,6 +12101,7 @@
    - যে নারী নিজে স্বামী বেছে নেয় – স্বয়ংবরা
    - যে নারীর হাসি সুন্দর – সুস্মিতা / সুহাসিনী
 
+   </blockquote>
    </details>
 
 7. **সাদাতে হলুদ বর্ণকে কী বলা হয়?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 341 (ET: ANZA)]*  
@@ -11394,6 +12114,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) পান্ডুর (standard spelling 'পাণ্ডুর').** A pale colour made of white mixed with a little yellow (সাদাতে হলুদ মেশানো রং) is called 'পাণ্ডুর'.
 
@@ -11410,6 +12131,7 @@
    - নীল ও লাল মেশানো রং – বেগুনি
    - ঈষৎ লাল – আরক্ত / আরক্তিম
 
+   </blockquote>
    </details>
 
 8. **এককথায় প্রকাশ করুন: যে ভবিষ্যৎ না ভেবে কাজ করে:** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -11417,6 +12139,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: অবিমৃষ্যকারী.** A person who acts without thinking about the future (যে ভবিষ্যৎ না ভেবে কাজ করে) is called 'অবিমৃষ্যকারী'.
 
@@ -11435,6 +12158,7 @@
 
    Spelling tip: write *ষ্য* (ষ + য-ফলা), not *ষ্ঠ* or *স্য*.
 
+   </blockquote>
    </details>
 
 9. **এক কথায় প্রকাশ করুন: অক্ষির অভিমুখে—** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
@@ -11447,6 +12171,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) প্রত্যক্ষ.** 'অক্ষির অভিমুখে' (facing the eye, right in front of one's eyes) is expressed in one word as 'প্রত্যক্ষ'.
 
@@ -11467,6 +12192,7 @@
    | চক্ষুর সম্মুখে সংঘটিত | চাক্ষুষ |
    | চোখের নিমেষ পড়ে না যার | অনিমেষ |
 
+   </blockquote>
    </details>
 
 10. **‘যা আঘাত পায়নি’ বাক্যটির এককথায় প্রকাশ নিচের কোনটি?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -11479,6 +12205,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) অনাহত.** Something that has not been hurt or struck (যা আঘাত পায়নি) is called 'অনাহত'.
 
@@ -11496,6 +12223,7 @@
    - যা বলা হয়নি – অনুক্ত
    - যা কখনো শোনা যায়নি – অশ্রুতপূর্ব
 
+   </blockquote>
    </details>
 
 11. **'যিনি বিদ্যা লাভ করিয়াছেন'- এক কথায় কী বলে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -11508,6 +12236,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) কৃতবিদ্য.** A person who has gained learning (যিনি বিদ্যা লাভ করিয়াছেন) is called 'কৃতবিদ্য'.
 
@@ -11525,6 +12254,7 @@
    - যে কাজে সফল হয়েছে – কৃতকার্য
    - যিনি বহু বিষয়ে জানেন – বহুদর্শী / বহুজ্ঞ
 
+   </blockquote>
    </details>
 
 ## বাংলা ভাষা বিষয়ক তথ্য (6)
@@ -11539,6 +12269,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) সপ্তম.** By total number of speakers (native + second-language), Bengali is the **7th** most spoken language in the world.
 
@@ -11559,6 +12290,7 @@
    | Bengali made a state language of Pakistan | 1956 constitution |
    | Script | Bengali script, from Brahmi |
 
+   </blockquote>
    </details>
 
 2. **“ব্রজবুলি” কোন স্থানের ভাষা?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -11571,6 +12303,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) মিথিলা.** ব্রজবুলি grew out of the language of মিথিলা (Maithili) mixed with Bangla.
 
@@ -11587,6 +12320,7 @@
    - Best Bengali poet in ব্রজবুলি: গোবিন্দদাস কবিরাজ
    - Rabindranath wrote *ভানুসিংহ ঠাকুরের পদাবলী* in ব্রজবুলি
 
+   </blockquote>
    </details>
 
 3. **কোনটি উৎপাদনমূলক ভাষাদক্ষতা নির্দেশ করে?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -11599,6 +12333,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) লেখা ও বলা.** Speaking and writing are the *productive* (উৎপাদনমূলক) language skills, because in them we create language ourselves.
 
@@ -11620,6 +12355,7 @@
 
    Natural order of learning a mother tongue: শোনা → বলা → পড়া → লেখা.
 
+   </blockquote>
    </details>
 
 4. **ভাষাভাষী জনসংখ্যার দিক দিয়ে বাংলা ভাষার অবস্থান-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
@@ -11632,6 +12368,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ৭ম.** By the total number of people who speak it, Bangla is the 7th largest language in the world.
 
@@ -11648,6 +12385,7 @@
    - Top three by total speakers: English, Mandarin Chinese, Hindi
    - বাংলা বাংলাদেশের রাষ্ট্রভাষা; ভারতের পশ্চিমবঙ্গ, ত্রিপুরা ও আসামের বরাক উপত্যকায় প্রচলিত
 
+   </blockquote>
    </details>
 
 5. **"মিনতি" শব্দটি যে শব্দযোগে তৈরি হয়েছে-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -11660,6 +12398,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) সংস্কৃত ও আরবি.** Bangla dictionaries trace 'মিনতি' to a blend of the Sanskrit word 'বিনতি' and the Arabic word 'মিন্নত'.
 
@@ -11680,6 +12419,7 @@
    | ডাক্তারখানা | ইংরেজি + ফারসি |
    | শাক-সবজি | তৎসম + ফারসি |
 
+   </blockquote>
    </details>
 
 6. **"দারোগা" শব্দটি যে ভাষা থেকে আগত-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -11692,6 +12432,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) তুর্কি.** 'দারোগা' (police officer in charge of a police station) is listed as a Turkish word in Bangla grammar books.
 
@@ -11711,6 +12452,7 @@
    | ফারসি | খোদা, নামাজ, রোজা, দোকান, কারখানা, বাদশা |
    | আরবি | আদালত, উকিল, ইসলাম, কলম, হাকিম |
 
+   </blockquote>
    </details>
 
 ## সন্ধি ও বিচ্ছেদ (3)
@@ -11725,6 +12467,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) পরি + ঈক্ষা.** 'পরীক্ষা' is formed by joining the prefix 'পরি' with the word 'ঈক্ষা' (seeing, examining).
 
@@ -11742,6 +12485,7 @@
    - সতী + ঈশ = সতীশ
    - মহী + ইন্দ্র = মহীন্দ্র
 
+   </blockquote>
    </details>
 
 2. **'মাথায়' শব্দটির সঠিক সন্ধি-বিচ্ছেদ কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
@@ -11754,6 +12498,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) মাথা + এ.** In 'মাথায়', the ending *-এ* is added to 'মাথা', and because মাথা ends in *আ*, the *এ* is heard and written as *য়*.
 
@@ -11770,6 +12515,7 @@
    - ঢাকা + এ = ঢাকায়
    - But after a consonant-ending word the ending stays *-এ*: ঘর + এ = ঘরে, বন + এ = বনে.
 
+   </blockquote>
    </details>
 
 3. **নিচের কোন শব্দটি সন্ধিযোগে গঠিত?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -11782,6 +12528,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) সঞ্চয়.** 'সঞ্চয়' = সম্ + চয়; the ম্ changes to ঞ্ before চ, which is a ব্যঞ্জনসন্ধি (consonant sandhi).
 
@@ -11799,6 +12546,7 @@
    - কিম্ + কর = কিঙ্কর
    - সম্ + সার = সংসার (before অন্তঃস্থ/উষ্ম letters ম্ becomes ং)
 
+   </blockquote>
    </details>
 
 ## কারক ও বিভক্তি (3)
@@ -11812,6 +12560,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer:** (ক) 'কাননে' – অধিকরণ কারকে সপ্তমী বিভক্তি; (খ) 'চিত্ত' – কর্তৃকারকে শূন্য বিভক্তি; (গ) 'গগনে' – অধিকরণ কারকে সপ্তমী বিভক্তি.
 
@@ -11834,6 +12583,7 @@
    | -র, -এর | ষষ্ঠী |
    | -এ, -য়, -তে | সপ্তমী |
 
+   </blockquote>
    </details>
 
 2. **'ঘোড়া গাড়ি টানে।' কোন কারক?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
@@ -11846,6 +12596,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) কর্তৃকারক.** In 'ঘোড়া গাড়ি টানে', the horse does the pulling, so 'ঘোড়া' is the কর্তা (doer) and is in কর্তৃকারক.
 
@@ -11867,6 +12618,7 @@
    | অপাদান | কোথা থেকে / কী হতে? |
    | অধিকরণ | কোথায় / কখন? |
 
+   </blockquote>
    </details>
 
 3. **'দেবতার ধন কে যায় ফিরায়ে লয়ে' কোন কারকে কোন বিভক্তি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
@@ -11879,6 +12631,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) সম্প্রদানে ৬ষ্ঠী.** In 'দেবতার ধন কে যায় ফিরায়ে লয়ে', 'দেবতার' is the god to whom the wealth was given, so it is সম্প্রদান কারক, and its ending -র is the ষষ্ঠী বিভক্তি.
 
@@ -11896,6 +12649,7 @@
    - অপাদানে ষষ্ঠী: বাঘের ভয় / যমের অরুচি।
    - Rule of thumb: in সম্প্রদান the giver gives up ownership; if ownership stays (e.g. ধোপাকে কাপড় দাও), it is কর্মকারক.
 
+   </blockquote>
    </details>
 
 ## সমাস (2)
@@ -11910,6 +12664,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) দ্বিগু.** 'সপ্তাহ' = সপ্ত অহের সমাহার (a group of seven days); a number word first + the idea of a group = দ্বিগু সমাস.
 
@@ -11927,6 +12682,7 @@
    - পঞ্চবটী = পঞ্চ বটের সমাহার
    - তেমাথা = তিন মাথার সমাহার
 
+   </blockquote>
    </details>
 
 2. **'অধরপল্লব' কোন সমাসের উদাহরণ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -11939,6 +12695,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) কর্মধারয়.** 'অধরপল্লব' = অধর পল্লবের ন্যায় (lips like a tender new leaf); this is উপমিত কর্মধারয় সমাস, a kind of কর্মধারয়.
 
@@ -11957,6 +12714,7 @@
    | উপমিত কর্মধারয় | উপমেয় + উপমান, quality hidden | পুরুষসিংহ, অধরপল্লব, চাঁদমুখ |
    | রূপক কর্মধারয় | উপমেয় = উপমান (রূপ) | বিষাদসিন্ধু (বিষাদ রূপ সিন্ধু) |
 
+   </blockquote>
    </details>
 
 ## বানান ও শুদ্ধিকরণ (2)
@@ -11971,6 +12729,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) মুমূর্ষু.** The correct spelling is 'মুমূর্ষু' — short উ-কার on the first ম, long ঊ-কার on the second ম, and short উ-কার at the end.
 
@@ -11988,6 +12747,7 @@
    - স্বায়ত্তশাসন (not সায়ত্বশাসন)
    - উজ্জ্বল (not উজ্জল)
 
+   </blockquote>
    </details>
 
 2. **চন্দ্রবিন্দুর ভুল প্রয়োগ ঘটেছে কোনটিতে?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -12000,6 +12760,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) কাঁচ.** The word for glass is written **"কাচ"**, with no চন্দ্রবিন্দু (ঁ), so "কাঁচ" is the wrong use.
 
@@ -12030,4 +12791,5 @@
    - With ঁ: "কাঁচা" (raw), "পঁচিশ", "পঁচাত্তর", "পঁচানব্বই" (from "পঞ্চ").
    - Pairs to watch: "কাচ" (glass) vs "কাঁচা" (raw); "পচা" (rotten) vs "পঁচিশ" (twenty-five).
 
+   </blockquote>
    </details>

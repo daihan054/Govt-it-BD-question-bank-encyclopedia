@@ -26,6 +26,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) বলাইচাঁদ মুখোপাধ্যায়.** ‘বনফুল’ is the pen name of the Bengali writer Balai Chand Mukhopadhyay (1899–1979).
 
@@ -50,6 +51,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | নীললোহিত | সুনীল গঙ্গোপাধ্যায় |
    | মানিক বন্দ্যোপাধ্যায় | প্রবোধকুমার বন্দ্যোপাধ্যায় |
 
+   </blockquote>
    </details>
 
 2. **‘মেঘনাদবধ কাব্য’ কোন ছন্দে রচিত?** *[nipu bhai mcq clouditorg exam]*  
@@ -62,6 +64,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) অমিত্রাক্ষর.** Michael Madhusudan Dutt wrote *মেঘনাদবধ কাব্য* (1861) in অমিত্রাক্ষর ছন্দ, the Bangla form of *blank verse*.
 
@@ -80,6 +83,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - Madhusudan also wrote the first Bangla sonnets: *চতুর্দশপদী কবিতাবলী* (sonnet = চতুর্দশপদী, 14 lines).
    - His first Bangla play: *শর্মিষ্ঠা*; his farces: *একেই কি বলে সভ্যতা?*, *বুড়ো শালিকের ঘাড়ে রোঁ*.
 
+   </blockquote>
    </details>
 
 3. **‘ধূমকেতু’ পত্রিকার সম্পাদক কে ছিলেন?** *[nipu bhai mcq clouditorg exam]*  
@@ -92,6 +96,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) কাজী নজরুল ইসলাম.** Nazrul started and edited the paper *ধূমকেতু* ("The Comet") in Kolkata in 1922.
 
@@ -113,6 +118,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    - Nazrul is called *বিদ্রোহী কবি* (the rebel poet) and is the national poet of Bangladesh.
 
+   </blockquote>
    </details>
 
 4. **বাংলা ভাষার আদি নিদর্শন কোনটি?** *[nipu bhai mcq clouditorg exam]*  
@@ -125,6 +131,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) চর্যাপদ.** *চর্যাপদ* is the oldest known written sample of the Bangla language and literature.
 
@@ -144,6 +151,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - Date: ড. মুহম্মদ শহীদুল্লাহ said 650–1200 AD; সুনীতিকুমার চট্টোপাধ্যায় said 950–1200 AD.
    - *শ্রীকৃষ্ণকীর্তন* was found in 1909 by বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ.
 
+   </blockquote>
    </details>
 
 5. **‘হাজার বছর ধরে’ উপন্যাসের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
@@ -156,6 +164,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) জহির রায়হান.** The novel *হাজার বছর ধরে* (1964) was written by Zahir Raihan.
 
@@ -173,6 +182,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - His films: *জীবন থেকে নেয়া* (1970) and the Liberation War documentary *Stop Genocide*.
    - Do not mix up the line "হাজার বছর ধরে আমি পথ হাঁটিতেছি পৃথিবীর পথে" — that is from জীবনানন্দ দাশের *বনলতা সেন*, a poem, not this novel.
 
+   </blockquote>
    </details>
 
 6. **‘বিদ্রোহী’ কবিতার কবি কে?** *[nipu bhai mcq clouditorg exam]*  
@@ -185,6 +195,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) কাজী নজরুল ইসলাম.** *বিদ্রোহী* ("The Rebel") is Nazrul's most famous poem and gave him the title *বিদ্রোহী কবি*.
 
@@ -206,6 +217,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | National poet of Bangladesh | কাজী নজরুল ইসলাম |
    | War song (রণসংগীত) of Bangladesh | "চল্ চল্ চল্" — Nazrul |
 
+   </blockquote>
    </details>
 
 7. **‘রাখিব বন্ধনহীন গ্রন্থি’ পঙক্তিটি কার?** *[nipu bhai mcq clouditorg exam]*  
@@ -218,6 +230,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) রবীন্দ্রনাথ ঠাকুর.** The phrase "বন্ধনহীন গ্রন্থি" comes from Rabindranath Tagore's poem *পথের বাঁধন*.
 
@@ -239,6 +252,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | আবার আসিব ফিরে ধানসিড়িটির তীরে | জীবনানন্দ দাশ (*রূপসী বাংলা*) |
    | এসেছে নতুন শিশু, তাকে ছেড়ে দিতে হবে স্থান | সুকান্ত ভট্টাচার্য (*ছাড়পত্র*) |
 
+   </blockquote>
    </details>
 
 8. **‘কাবুলিওয়ালা’ গল্পের রচয়িতা কে?** *[nipu bhai mcq clouditorg exam]*  
@@ -251,6 +265,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) রবীন্দ্রনাথ ঠাকুর.** *কাবুলিওয়ালা* is a short story by Rabindranath Tagore, collected in his *গল্পগুচ্ছ*.
 
@@ -269,6 +284,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - *গল্পগুচ্ছ* is the collected volume of Tagore's short stories.
    - Tagore won the Nobel Prize in Literature in 1913 for the English *Gitanjali (Song Offerings)*.
 
+   </blockquote>
    </details>
 
 9. **‘পদ্মা নদীর মাঝি’ উপন্যাসের লেখক কে?** *[nipu bhai mcq clouditorg exam]*  
@@ -281,6 +297,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) মানিক বন্দ্যোপাধ্যায়.** *পদ্মা নদীর মাঝি* (1936) is the best-known novel of Manik Bandyopadhyay.
 
@@ -303,6 +320,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | কাঁদো নদী কাঁদো | সৈয়দ ওয়ালীউল্লাহ |
    | হাঁসুলী বাঁকের উপকথা | তারাশঙ্কর বন্দ্যোপাধ্যায় |
 
+   </blockquote>
    </details>
 
 ## বাংলা ব্যাকরণ (5)
@@ -317,6 +335,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) অব.** ‘অবশেষে’ = অব (prefix) + শেষ (root word) + এ (case ending).
 
@@ -334,6 +353,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - Words with ‘অব’: অবনতি, অবজ্ঞা, অবরোহণ, অবক্ষয়, অবশেষ.
    - উপসর্গ sits **before** a word; প্রত্যয় (suffix) sits **after** a root; বিভক্তি is added to a word to show its role in a sentence.
 
+   </blockquote>
    </details>
 
 2. **‘অপভ্রংশ’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
@@ -346,6 +366,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ভাষার বিকৃত রূপ.** ‘অপভ্রংশ’ literally means a corrupted or changed (*বিকৃত*) form of a word or language.
 
@@ -364,6 +385,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - ড. মুহম্মদ শহীদুল্লাহ: Bangla came from গৌড়ীয় প্রাকৃত (through গৌড়ীয় অপভ্রংশ).
    - A related word: *অপভ্রষ্ট* = a word that has become corrupted.
 
+   </blockquote>
    </details>
 
 3. **‘কপোলকল্পিত’ শব্দের সঠিক অর্থ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
@@ -376,6 +398,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) কল্পিত.** ‘কপোলকল্পিত’ means made up in one's own mind, not real (*মনগড়া*, *কাল্পনিক*).
 
@@ -394,6 +417,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - কপোল = গাল (cheek); কপোলে = on the cheek.
    - Similar exam words: *আকাশকুসুম* = an impossible dream; *গালগল্প* = idle tall talk.
 
+   </blockquote>
    </details>
 
 4. **‘নদী’ শব্দের সমার্থক নয় কোনটি?** *[nipu bhai mcq clouditorg exam]*  
@@ -406,6 +430,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) বারিধি.** ‘বারিধি’ means the sea (*সমুদ্র*), not a river, so it is not a synonym of ‘নদী’.
 
@@ -428,6 +453,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    - Tip: a word ending in ‘-ধি’ or ‘-নিধি’ (store) usually means the sea: জলধি, বারিধি, পয়োধি.
 
+   </blockquote>
    </details>
 
 5. **‘অদ্য’ শব্দের অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
@@ -440,6 +466,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) আজ.** ‘অদ্য’ is a তৎসম (Sanskrit) word that means "today".
 
@@ -461,6 +488,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | অদ্যাপি | আজও, এখনও (still) |
    | অদ্যাবধি | আজ পর্যন্ত (up to today) |
 
+   </blockquote>
    </details>
 
 ## বাগধারা ও প্রবাদ (2)
@@ -475,6 +503,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) মূর্ছা যাওয়া (closest option).** ‘চোখে সর্ষেফুল দেখা’ means to be so shocked by a sudden danger or loss that one feels dizzy, sees darkness and becomes helpless (*দিশেহারা*).
 
@@ -495,6 +524,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | চোখের বালি | চক্ষুশূল, দুই চোখের বিষ |
    | চোখের মণি | অতি প্রিয় |
 
+   </blockquote>
    </details>
 
 2. **‘মাথা নত করা’ বাগধারার অর্থ কী?** *[nipu bhai mcq clouditorg exam]*  
@@ -507,6 +537,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) পরাজয় স্বীকার করা.** ‘মাথা নত করা’ means to give in, to accept defeat or someone else's power.
 
@@ -529,6 +560,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | মাথায় হাত দেওয়া | হতাশ হওয়া, বিপদে পড়া |
    | মাথা খাওয়া | সর্বনাশ করা |
 
+   </blockquote>
    </details>
 
 ## সন্ধি ও বিচ্ছেদ (2)
@@ -543,6 +575,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) মিলন.** The word ‘সন্ধি’ means joining or union (*মিলন*).
 
@@ -561,6 +594,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    - সন্ধি joins **sounds (বর্ণ/ধ্বনি)**; সমাস joins **words (পদ)**.
    - Examples: বিদ্যা + আলয় = বিদ্যালয়; নর + ইন্দ্র = নরেন্দ্র; সৎ + জন = সজ্জন; নিঃ + আকার = নিরাকার.
 
+   </blockquote>
    </details>
 
 2. **‘যদ্যপি’ এর সঠিক সন্ধি বিচ্ছেদ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
@@ -573,6 +607,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) যদি+অপি.** যদি + অপি = যদ্যপি. The ই at the end of ‘যদি’ meets the অ of ‘অপি’ and turns into য-ফলা (্য).
 
@@ -596,6 +631,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    - Similar rule for উ/ঊ: it becomes ব-ফলা before a different vowel. সু + আগত = স্বাগত; অনু + এষণ = অন্বেষণ.
 
+   </blockquote>
    </details>
 
 ## বাংলা ভাষা বিষয়ক তথ্য (1)
@@ -610,6 +646,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) আন্তর্জাতিক মাতৃভাষা দিবস.** 21 February is observed all over the world as International Mother Language Day.
 
@@ -632,6 +669,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | Designer of the Central Shaheed Minar | হামিদুর রহমান |
    | Song "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি" | lyrics: আবদুল গাফ্‌ফার চৌধুরী; tune: আলতাফ মাহমুদ |
 
+   </blockquote>
    </details>
 
 ## সমাস (1)
@@ -646,6 +684,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) তৎপুরুষ.** Read as শিক্ষার গুরু = শিক্ষাগুরু, the word is a ষষ্ঠী তৎপুরুষ সমাস, because the ষষ্ঠী ending ‘-র’ of the first word drops out.
 
@@ -670,4 +709,5 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | বহুব্রীহি | a third, outside thing | দশ আনন যার = দশানন |
    | দ্বিগু | number + noun, a group | তিন মাথার সমাহার = তেমাথা |
 
+   </blockquote>
    </details>

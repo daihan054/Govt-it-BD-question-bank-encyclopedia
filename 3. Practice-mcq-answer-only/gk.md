@@ -24,6 +24,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Sector 2.** During the 1971 Liberation War, Dhaka fell inside Sector 2, which was first led by Major Khaled Mosharraf and later by Major A.T.M. Haider.
 
@@ -51,6 +52,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    - Total sectors: **11**. Commander-in-Chief: **M.A.G. Osmani**.
    - The three brigade forces were **Z Force** (Ziaur Rahman), **K Force** (Khaled Mosharraf) and **S Force** (K.M. Shafiullah).
 
+   </blockquote>
    </details>
 
 2. **মুজিবনগর সরকার কবে গঠিত হয়?** *[nipu bhai mcq clouditorg exam]*  
@@ -63,6 +65,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 10 April 1971.** The Mujibnagar Government, the first government of Bangladesh, was **formed** on 10 April 1971 and **took its oath** a week later, on 17 April 1971.
 
@@ -91,6 +94,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    - Oath was read by **Professor Yusuf Ali**, who also read out the Proclamation of Independence.
    - Mujibnagar is in **Meherpur** district (Khulna division).
 
+   </blockquote>
    </details>
 
 3. **বাংলাদেশের কেন্দ্রীয় ব্যাংকের নাম কী?** *[nipu bhai mcq clouditorg exam]*  
@@ -103,6 +107,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Bangladesh Bank.** Bangladesh Bank is the **central bank** of Bangladesh, the bank that controls money and supervises all other banks.
 
@@ -121,6 +126,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    - Central banks of other countries: India - Reserve Bank of India; USA - Federal Reserve; UK - Bank of England; Japan - Bank of Japan.
    - The Bangladesh Bank Order gives it the power to hold and manage the official foreign exchange reserve.
 
+   </blockquote>
    </details>
 
 4. **পদ্মা সেতুর দৈর্ঘ্য কত কিলোমিটার?** *[nipu bhai mcq clouditorg exam]*  
@@ -133,6 +139,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 6.15 km.** The Padma Multipurpose Bridge is 6.15 kilometres long, which makes it the longest bridge in Bangladesh.
 
@@ -158,6 +165,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    - Bangabandhu (Jamuna) Bridge: 4.8 km, opened 1998.
 
+   </blockquote>
    </details>
 
 5. **মহাস্থানগড় কোন নদীর তীরে অবস্থিত?** *[nipu bhai mcq clouditorg exam]*  
@@ -170,6 +178,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Karatoya.** Mahasthangarh lies on the western bank of the Karatoya river, about 13 km north of Bogura town.
 
@@ -192,6 +201,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    - Ancient name of Mahasthangarh: **Pundranagara**.
 
+   </blockquote>
    </details>
 
 6. **বাংলাদেশের সংবিধান কতবার সংশোধন করা হয়েছে?** *[nipu bhai mcq clouditorg exam]*  
@@ -204,6 +214,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 17 times.** As of December 2026, the Constitution of Bangladesh has been amended 17 times; the last one, the Seventeenth Amendment, was passed in 2018.
 
@@ -229,6 +240,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    - Article 7 says the constitution is the supreme law of the republic.
 
+   </blockquote>
    </details>
 
 7. **জাতীয় স্মৃতিসৌধের স্থপতি কে?** *[nipu bhai mcq clouditorg exam]*  
@@ -241,6 +253,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Mainul Hossain.** The National Martyrs' Memorial (Jatiyo Smriti Soudho) at Savar was designed by the architect **Syed Mainul Hossain**.
 
@@ -262,6 +275,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | Martyred Intellectuals Memorial | Rayer Bazar | Farid U. Ahmed and Jami Al Shafi |
    | National Parliament House | Sher-e-Bangla Nagar | Louis I. Kahn |
 
+   </blockquote>
    </details>
 
 8. **বঙ্গবন্ধুর অসমাপ্ত আত্মজীবনী কত সালে প্রকাশিত হয়?** *[nipu bhai mcq clouditorg exam]*  
@@ -274,6 +288,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2012.** *Oshomapto Attojiboni* (The Unfinished Memoirs) by Sheikh Mujibur Rahman was first published in **June 2012**.
 
@@ -296,6 +311,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    - English translator of *The Unfinished Memoirs*: **Fakrul Alam**.
    - The memoir was written in jail during 1967-1969.
 
+   </blockquote>
    </details>
 
 ## International Affairs (6)
@@ -310,6 +326,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 17 November 1999.** UNESCO declared 21 February as **International Mother Language Day** on 17 November 1999, at its 30th General Conference in Paris.
 
@@ -330,6 +347,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    - Language Movement martyrs include Salam, Barkat, Rafiq, Jabbar and Shafiur.
    - The International Mother Language Institute is in **Dhaka** (Segunbagicha).
 
+   </blockquote>
    </details>
 
 2. **বিমস্টেক (BIMSTEC) এর সচিবালয় কোথায় অবস্থিত?** *[nipu bhai mcq clouditorg exam]*  
@@ -342,6 +360,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Dhaka.** The permanent secretariat of BIMSTEC is in **Dhaka**, Bangladesh. It was inaugurated on 13 September 2014.
 
@@ -366,6 +385,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    - BIMSTEC has **7 members**: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand.
    - Five members are from South Asia and two (Myanmar, Thailand) from South-East Asia.
 
+   </blockquote>
    </details>
 
 3. **কোন দেশকে 'সমুদ্রের বধূ' বলা হয়?** *[nipu bhai mcq clouditorg exam]*  
@@ -378,6 +398,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Great Britain.** In Bangladeshi general-knowledge books, Great Britain is called the "Bride of the Sea" because it is an island nation completely surrounded by sea.
 
@@ -402,6 +423,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | Sugar Bowl of the World | Cuba |
    | Land of a Thousand Lakes | Finland |
 
+   </blockquote>
    </details>
 
 4. **জাপানের মুদ্রার নাম কী?** *[nipu bhai mcq clouditorg exam]*  
@@ -414,6 +436,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Yen.** The currency of Japan is the **Yen**. Its symbol is **¥** and its international code is **JPY**.
 
@@ -439,6 +462,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | Thailand | Baht | THB |
    | Saudi Arabia | Riyal | SAR |
 
+   </blockquote>
    </details>
 
 5. **লাইন অফ কন্ট্রোল (Line of Control) কোন দুটি দেশের সীমানা?** *[nipu bhai mcq clouditorg exam]*  
@@ -451,6 +475,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) India and Pakistan.** The Line of Control (LoC) is the military control line that divides the Kashmir region between **India and Pakistan**.
 
@@ -475,6 +500,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | 49th Parallel | USA - Canada |
    | Oder-Neisse Line | Germany - Poland |
 
+   </blockquote>
    </details>
 
 6. **বিশ্ব স্বাস্থ্য সংস্থা (WHO) এর সদর দপ্তর কোথায়?** *[nipu bhai mcq clouditorg exam]*  
@@ -487,6 +513,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Geneva.** The World Health Organization (WHO) has its headquarters in **Geneva, Switzerland**.
 
@@ -512,6 +539,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    - WHO's South-East Asia regional office is in **New Delhi**; Bangladesh belongs to this region.
 
+   </blockquote>
    </details>
 
 ## Geography & Environment (3)
@@ -526,6 +554,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) St. Martin's Island.** St. Martin's Island is the only coral island of Bangladesh. It lies in the Bay of Bengal under **Teknaf upazila of Cox's Bazar** district.
 
@@ -548,6 +577,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | Nijhum Dwip | Hatiya, Noakhali; famous for deer |
    | Kutubdia | Lighthouse |
 
+   </blockquote>
    </details>
 
 2. **বিশ্বের বৃহত্তম মরুভূমি কোনটি?** *[nipu bhai mcq clouditorg exam]*  
@@ -560,6 +590,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Sahara Desert.** Among the given options, the Sahara is the largest. It is the largest **hot** desert in the world, about 9.2 million km² across North Africa.
 
@@ -583,6 +614,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | Atacama | Chile | Driest non-polar desert |
    | Thar | India, Pakistan | Great Indian Desert |
 
+   </blockquote>
    </details>
 
 3. **বাংলাদেশের বৃহত্তম জেলা কোনটি (আয়তনে)?** *[nipu bhai mcq clouditorg exam]*  
@@ -595,6 +627,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Rangamati.** Rangamati Hill District is the largest district of Bangladesh by area, about **6,116 km²**.
 
@@ -617,6 +650,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | Largest man-made lake | Kaptai Lake (Rangamati) |
    | District bordering two countries | Rangamati (India, Myanmar) |
 
+   </blockquote>
    </details>
 
 ## Everyday Science (2)
@@ -631,6 +665,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Compressed Natural Gas.** CNG means **Compressed Natural Gas**: natural gas squeezed under very high pressure so that it fits into a small tank.
 
@@ -651,6 +686,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    - Main component of natural gas: **methane**.
    - Bangladesh imports LNG through floating terminals at Maheshkhali.
 
+   </blockquote>
    </details>
 
 2. **সৌরজগতের ক্ষুদ্রতম গ্রহ কোনটি?** *[nipu bhai mcq clouditorg exam]*  
@@ -663,6 +699,7 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Mercury.** Mercury is the smallest planet in the Solar System and also the planet closest to the Sun.
 
@@ -685,4 +722,5 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    | Saturn | Famous rings; lowest density |
    | Neptune | Farthest planet from the Sun |
 
+   </blockquote>
    </details>

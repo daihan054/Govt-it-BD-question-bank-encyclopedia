@@ -21,6 +21,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (a) and (b).** `<SELECT>` and `<BODY>` are both container tags, because each one has an opening tag, some content, and a closing tag.
 
@@ -54,6 +55,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - A container tag can hold other tags, even empty ones: `<p>Hello<br>World</p>`.
    - If you forget a container's closing tag, the layout can break. An empty tag has nothing to close.
 
+   </blockquote>
    </details>
 
 2. **Which of the following tag is used to mark the beginning of a paragraph ?** *[nipu bhai mcq 753]*  
@@ -66,6 +68,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) `<P>`.** The `<p>` tag starts a paragraph, and `</p>` ends it.
 
@@ -93,6 +96,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    | `<table>`, `<tr>`, `<td>`, `<th>` | Table, row, data cell, header cell |
    | `<h1>`–`<h6>` | Headings, `<h1>` is the largest |
 
+   </blockquote>
    </details>
 
 3. **The attribute of \<form> tag** *[nipu bhai mcq 753]*  
@@ -105,6 +109,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both (a) & (b).** `method` and `action` are both attributes of the `<form>` tag.
 
@@ -138,6 +143,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - If `method` is not written, the default is `GET`.
    - Other form attributes: `name`, `target`, `enctype` (use `multipart/form-data` for file uploads), `autocomplete`.
 
+   </blockquote>
    </details>
 
 4. **www is based on which model?** *[nipu bhai mcq 753]*  
@@ -150,6 +156,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Client-server.** On the World Wide Web, a browser (the client) asks for a page, and a web server sends the page back.
 
@@ -175,6 +182,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - Default ports: HTTP 80, HTTPS 443.
    - The Internet is the network; the WWW is one service that runs on it.
 
+   </blockquote>
    </details>
 
 5. **Which of the tag is used to creates a number list?** *[nipu bhai mcq 753]*  
@@ -187,6 +195,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) `<LI>` and `<OL>`.** A numbered list is built with the `<ol>` tag, and each item inside it is written with an `<li>` tag.
 
@@ -221,6 +230,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - `<ol type="A">`, `type="a"`, `type="I"`, `type="i"` change the numbering to letters or Roman numerals.
    - `<ol start="5">` starts counting from 5; `<ol reversed>` counts down.
 
+   </blockquote>
    </details>
 
 6. **How can you make an e-mail link?** *[nipu bhai mcq 753]*  
@@ -233,6 +243,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b).** An e-mail link is an ordinary anchor tag whose `href` uses the `mailto:` scheme. The correct code is `<a href="mailto:xxx@y.com">`.
 
@@ -258,6 +269,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - A phone link uses `tel:`, for example `<a href="tel:+8801700000000">`.
    - An image link: put `<img>` inside `<a>`. A page link: `<a href="https://...">`.
 
+   </blockquote>
    </details>
 
 7. **HTML stands for?** *[nipu bhai mcq 752]*  
@@ -270,6 +282,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Hyper Text Markup Language.** HTML is the standard language used to build the structure of web pages.
 
@@ -298,6 +311,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    - HTML files are saved as `.html` or `.htm`.
    - HTML is a markup language, not a programming language.
 
+   </blockquote>
    </details>
 
 8. **Which of the following statements is not correct ?** *[nipu bhai mcq 753]*  
@@ -310,6 +324,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) HTML is a programming language.** This statement is not correct. HTML is a *markup* language, not a programming language.
 
@@ -333,6 +348,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    - **DOM** (Document Object Model) is the tree of page elements that JavaScript can change.
 
+   </blockquote>
    </details>
 
 9. **How can you open a link in a new browser window?** *[nipu bhai mcq 753]*  
@@ -345,6 +361,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) `<a href="url" target="_blank">`.** The value `_blank` of the `target` attribute opens the link in a new browser window or tab.
 
@@ -372,6 +389,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
    | `_top` | Full body of the window, leaving all frames |
    | *framename* | A named frame or window |
 
+   </blockquote>
    </details>
 
 10. **What i s the correct HTML for adding a background color?** *[nipu bhai mcq 753]*  
@@ -384,6 +402,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c).** The old HTML way to colour a page is the `bgcolor` attribute of the `<body>` tag: `<body bgcolor="yellow">`.
 
@@ -420,6 +439,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    - `bgcolor` also worked on `<table>`, `<tr>` and `<td>`.
 
+   </blockquote>
    </details>
 
 11. **The web standard allows programmers on many different computer platforms to dispersed format and display the information server. These programs are called** *[nipu bhai mcq 753]*  
@@ -432,6 +452,7 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Web Browsers.** A web browser is the program that fetches web pages from a server and formats and displays them on the user's computer.
 
@@ -463,4 +484,5 @@ MCQ **practice questions** for **Web Technology** — with answers and explanati
 
    - Browser = client side. Web server (Apache, Nginx, IIS) = server side.
 
+   </blockquote>
    </details>

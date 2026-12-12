@@ -25,6 +25,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) πDN/60.** In one turn a pulley of diameter D pulls in a length of rope equal to its circumference, πD. At N rpm it makes N/60 turns every second.
 
@@ -55,6 +56,7 @@
    | Linear (peripheral) speed | $v = \omega r = \dfrac{\pi D N}{60}$ |
    | Belt speed ratio | $N_1 D_1 = N_2 D_2$ (no slip) |
 
+   </blockquote>
    </details>
 
 2. **কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -67,6 +69,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Modulus of toughness.** The whole area under the stress–strain curve, from zero load up to the breaking point, is the energy a unit volume of material absorbs before it breaks. This is called the modulus of toughness.
 
@@ -95,6 +98,7 @@
    | Ductility | large strain before fracture |
    | Brittle material | small area, breaks with little stretch |
 
+   </blockquote>
    </details>
 
 3. **একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
@@ -107,6 +111,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1/2.** In a thin cylinder the longitudinal stress is $pd/4t$ and the circumferential (hoop) stress is $pd/2t$, so longitudinal : hoop = 1 : 2.
 
@@ -138,6 +143,7 @@
    | Thin sphere | in any direction | $pd/4t$ |
    | Thin cylinder | longitudinal joint is designed for | hoop stress (the larger one) |
 
+   </blockquote>
    </details>
 
 4. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -150,6 +156,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) mm⁴.** Area moment of inertia is area multiplied by distance squared, so its unit is length to the fourth power (mm⁴ or m⁴).
 
@@ -181,6 +188,7 @@
 
    - Rectangle: $I = bd^3/12$; solid circle: $I = \pi D^4/64$.
 
+   </blockquote>
    </details>
 
 5. **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -193,6 +201,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Modulus of rigidity.** Shear stress divided by shear strain, within the elastic limit, is the modulus of rigidity (also called shear modulus, symbol G or C).
 
@@ -220,6 +229,7 @@
    - Relations: $E = 2G(1+\mu)$, $E = 3K(1-2\mu)$, $E = \dfrac{9KG}{3K+G}$.
    - Poisson's ratio for most metals is 0.25–0.33; its maximum possible value is 0.5.
 
+   </blockquote>
    </details>
 
 6. **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -232,6 +242,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **No answer can be confirmed.** The question asks "how many degrees of freedom?" but does not say *of what* — the figure or system it refers to is missing from the paper. Without it, none of the options (9, 12, 11, 18) can be checked, so the answer is left blank.
 
@@ -260,6 +271,7 @@
    - For a spatial mechanism: $F = 6(n-1) - 5j_1 - 4j_2 - 3j_3 - 2j_4 - j_5$.
    - A spherical (ball) joint has 3 DOF; a revolute (hinge) joint and a prismatic (sliding) joint have 1 each.
 
+   </blockquote>
    </details>
 
 7. **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -272,6 +284,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Coplanar concurrent forces.** Lami's theorem applies to **three** forces that lie in one plane (coplanar), meet at one point (concurrent) and keep that point in equilibrium.
 
@@ -300,6 +313,7 @@
    - Triangle law of forces: three forces in equilibrium can be drawn as the sides of a closed triangle taken in order.
    - Polygon law: more than three forces in equilibrium form a closed polygon.
 
+   </blockquote>
    </details>
 
 8. **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -312,6 +326,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) √(I/A).** The radius of gyration is defined by $I = A\,k^2$, so $k = \sqrt{I/A}$.
 
@@ -338,6 +353,7 @@
    - Slenderness ratio = effective length ÷ least radius of gyration ($L_e/k_{min}$).
    - For a mass: $I = M k^2$ (mass moment of inertia).
 
+   </blockquote>
    </details>
 
 9. **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -350,6 +366,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) πD³/32.** The section modulus of a solid circular section is $Z = I/y_{max} = \dfrac{\pi D^4/64}{D/2} = \dfrac{\pi D^3}{32}$.
 
@@ -382,6 +399,7 @@
    - Polar moment of inertia of solid shaft $J = \pi D^4/32$; torque $T = \dfrac{\pi}{16}\tau D^3$.
    - Bending moment $M = \dfrac{\pi}{32}\sigma D^3$.
 
+   </blockquote>
    </details>
 
 10. **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -394,6 +412,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Strength and rigidity.** A shaft is designed so that it does not fail under the load (strength) and does not twist or bend too much (rigidity).
 
@@ -417,6 +436,7 @@
    - Combined bending and torsion: equivalent torque $T_e = \sqrt{M^2 + T^2}$, equivalent bending moment $M_e = \tfrac{1}{2}(M + \sqrt{M^2 + T^2})$.
    - Common shaft material: mild steel / plain carbon steel.
 
+   </blockquote>
    </details>
 
 11. **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -429,6 +449,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Zero.** Principal planes are, by definition, the planes on which shear stress is zero; only normal stress (the principal stress) acts on them.
 
@@ -452,6 +473,7 @@
    - Maximum shear stress $\tau_{max} = \dfrac{\sigma_1 - \sigma_2}{2}$ = radius of Mohr's circle; its plane is at 45° to the principal planes.
    - On planes of maximum shear the normal stress is **not** zero; it equals $(\sigma_1 + \sigma_2)/2$.
 
+   </blockquote>
    </details>
 
 12. **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -464,6 +486,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Velocity.** The rate of change of position (displacement) of a body with time is its velocity. (Strictly, the rate of change of *distance* is *speed*, but speed is not among the options, so the question means velocity.)
 
@@ -497,6 +520,7 @@
    - Equations of motion: $v = u + at$, $s = ut + \tfrac{1}{2}at^2$, $v^2 = u^2 + 2as$.
    - Slope of a displacement–time graph = velocity; slope of a velocity–time graph = acceleration; area under a v–t graph = displacement.
 
+   </blockquote>
    </details>
 
 13. **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -509,6 +533,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Minimum or maximum.** Where the shear force is zero (or changes sign), the bending moment has a maximum or a minimum value.
 
@@ -535,6 +560,7 @@
    - Cantilever, end point load W: max BM = $WL$ at the fixed end; with UDL: $wL^2/2$.
    - Under a UDL, SFD is linear and BMD is parabolic; under point loads only, SFD is stepped and BMD is straight lines.
 
+   </blockquote>
    </details>
 
 ## Thermodynamics & Heat Transfer (9)
@@ -549,6 +575,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) J/kg-K.** Specific heat is heat energy per unit mass per unit rise in temperature, so its unit is joule per kilogram per kelvin.
 
@@ -577,6 +604,7 @@
    - Specific heat of water ≈ 4186 J/(kg·K), or 1 cal/(g·°C) — one of the highest of common substances.
    - For gases there are two values: $C_p$ (constant pressure) and $C_v$ (constant volume); $C_p > C_v$ and $\gamma = C_p/C_v$ (about 1.4 for air).
 
+   </blockquote>
    </details>
 
 2. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -589,6 +617,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Evaporator.** In a refrigeration cycle the refrigerant takes heat from the cold space inside the evaporator, where it boils from liquid to vapour.
 
@@ -622,6 +651,7 @@
    - COP of refrigerator = refrigerating effect ÷ compressor work.
    - 1 ton of refrigeration (TR) = 3.5 kW (about 210 kJ/min).
 
+   </blockquote>
    </details>
 
 3. **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -634,6 +664,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 1.033 kg/cm².** One standard atmosphere is about 1.033 kilogram-force per square centimetre. (The option prints "kg/cm", but the intended unit is kg/cm²; pressure always needs an area unit.)
 
@@ -662,6 +693,7 @@
    - 1 bar = 10⁵ Pa = 100 kPa (slightly less than 1 atm).
    - Absolute pressure = gauge pressure + atmospheric pressure.
 
+   </blockquote>
    </details>
 
 4. **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -674,6 +706,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Inside the cylinder.** In an internal combustion (IC) engine, fuel burns inside the engine cylinder itself, and the hot gases push the piston directly.
 
@@ -700,6 +733,7 @@
    - Diesel engine = **CI** (compression ignition), works on the **Diesel** cycle; it has no spark plug.
    - Four-stroke order: suction → compression → power → exhaust.
 
+   </blockquote>
    </details>
 
 5. **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -712,6 +746,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Water level indicator.** The water level indicator (gauge glass) shows the exact water level inside a boiler at any moment.
 
@@ -739,6 +774,7 @@
 
    - **Accessories** (efficiency): economiser (heats feed water), air preheater (heats air for combustion), superheater (makes steam superheated), feed pump, injector.
 
+   </blockquote>
    </details>
 
 6. **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -751,6 +787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Greater than 1.0.** A domestic refrigerator removes more heat from the food space than the electrical work its compressor uses, so its COP is above 1 (typically about 2 to 4).
 
@@ -775,6 +812,7 @@
    - COP falls when the gap between condenser and evaporator temperature grows.
    - 1 TR (ton of refrigeration) = 3.5 kW.
 
+   </blockquote>
    </details>
 
 7. **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -787,6 +825,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Both (খ) and (গ).** Centrifugal and axial compressors are both non-positive-displacement (dynamic) compressors.
 
@@ -813,6 +852,7 @@
 
    - Surging is a problem of dynamic (centrifugal/axial) compressors at low flow.
 
+   </blockquote>
    </details>
 
 8. **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -825,6 +865,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) W = JH.** In its classic (Joule) form, the first law of thermodynamics says that work and heat are equivalent: the work done is proportional to the heat produced, $W = J\,H$.
 
@@ -852,6 +893,7 @@
 
    - A machine that creates energy from nothing is a **perpetual motion machine of the first kind (PMM-1)** — the first law says it is impossible.
 
+   </blockquote>
    </details>
 
 9. **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
@@ -864,6 +906,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) PV^γ = constant.** In an adiabatic process of an ideal gas, pressure and volume are linked by $PV^\gamma = \text{constant}$, where $\gamma = C_p/C_v$.
 
@@ -894,6 +937,7 @@
    - Other adiabatic forms: $TV^{\gamma-1} = C$ and $T^\gamma P^{1-\gamma} = C$.
    - On a P–V graph, the adiabatic curve is **steeper** than the isothermal curve.
 
+   </blockquote>
    </details>
 
 ## Engineering Materials & Manufacturing (7)
@@ -908,6 +952,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Steel.** Most power-transmitting gears are made of steel because it is strong, tough, wears well and can be surface-hardened.
 
@@ -931,6 +976,7 @@
    - Lewis equation is used for **bending strength** of gear teeth; Buckingham's equation for **dynamic load** and **wear**.
    - In a gear pair, the **pinion** (smaller gear) is usually made of a harder/stronger material, because its teeth engage more often.
 
+   </blockquote>
    </details>
 
 2. **ধাতুর যে ধর্মের কারনে পিটিয়ে পাত (sheet) এ পরিণত করা যায় তা হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -943,6 +989,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Malleability.** Malleability is the property of a metal that lets it be hammered or rolled into thin sheets without cracking.
 
@@ -968,6 +1015,7 @@
 
    - Lead is very malleable but has poor ductility; malleability and ductility are not the same.
 
+   </blockquote>
    </details>
 
 3. **Cast Iron তৈরিতে ব্যবহৃত ফার্নেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -980,6 +1028,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Cupola furnace.** The cupola is the furnace used in foundries to melt pig iron and scrap to produce cast iron for castings.
 
@@ -1007,6 +1056,7 @@
 
    - Charge of a cupola: coke + pig iron/scrap + limestone (flux).
 
+   </blockquote>
    </details>
 
 4. **Investment casting ব্যবহৃত হয় কোন Pattern?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -1019,6 +1069,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Wax pattern.** Investment casting, also called the *lost-wax process*, uses a pattern made of wax that is melted out before the metal is poured.
 
@@ -1050,6 +1101,7 @@
 
    - Other pattern materials for expendable patterns: mercury (Mercast process), plaster.
 
+   </blockquote>
    </details>
 
 5. **Rubber এর অপর নাম-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -1062,6 +1114,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Elastomer.** Rubber is called an elastomer: a polymer that can be stretched to several times its length and springs back to its original shape when released.
 
@@ -1084,6 +1137,7 @@
    - Vulcanisation (Charles Goodyear) = heating rubber with sulphur.
    - Natural rubber is a polymer of **isoprene**; neoprene is a polymer of chloroprene.
 
+   </blockquote>
    </details>
 
 6. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -1096,6 +1150,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Copper.** Among these four, copper can be stretched the most before breaking, so it has the highest ductility.
 
@@ -1125,6 +1180,7 @@
    - Ductile materials fail with a **cup-and-cone** fracture; brittle materials (cast iron) fail with a flat fracture.
    - A material with less than about 5 % elongation is usually called brittle.
 
+   </blockquote>
    </details>
 
 7. **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -1137,6 +1193,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Hardness.** Hardness is a mechanical property because it describes how a material behaves under an applied force — its resistance to indentation, scratching and wear.
 
@@ -1163,6 +1220,7 @@
    - Hardness tests: Brinell (BHN), Vickers (VHN, diamond pyramid), Rockwell (B and C scales), Mohs scale (scratch; diamond = 10).
    - **Fatigue** = failure under repeated (cyclic) loading; **creep** = slow deformation under constant load at high temperature.
 
+   </blockquote>
    </details>
 
 ## Machining & Workshop Practice (6)
@@ -1177,6 +1235,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) All of these.** Besides drilling, a drilling machine can do spot facing, reaming, boring and several other hole-making operations by changing the tool.
 
@@ -1208,6 +1267,7 @@
    - A reamer is held loosely in a floating holder so it follows the drilled hole.
    - Radial drilling machine — used for large, heavy jobs; the drill head moves along a radial arm.
 
+   </blockquote>
    </details>
 
 2. **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -1220,6 +1280,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Tool steel.** Tool steel is the steel made specially for cutting tools: it is hard, wear-resistant and keeps its edge under the heat of cutting.
 
@@ -1243,6 +1304,7 @@
    | Cubic boron nitride (CBN) | very high | For hardened steel |
    | Diamond | hardest | Not for steel (reacts with iron) |
 
+   </blockquote>
    </details>
 
 3. **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -1255,6 +1317,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Depth of thread.** The gap between the major diameter and the minor diameter of a screw thread comes from the *depth of thread*. To be exact, Major dia − Minor dia = 2 × depth of thread, because the thread depth is lost on both sides of the axis.
 
@@ -1286,6 +1349,7 @@
    | Pitch | Axial distance between two neighbouring crests |
    | Lead | Axial advance in one full turn = pitch × number of starts |
 
+   </blockquote>
    </details>
 
 4. **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -1298,6 +1362,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) the workpiece moves.** On a planer machine, the work is clamped on a long table that moves back and forth under a fixed cutting tool.
 
@@ -1321,6 +1386,7 @@
    | Tools used at once | Usually one | Several can be used |
    | Quick-return mechanism | Crank and slotted link (common) | Reversing drive of the table |
 
+   </blockquote>
    </details>
 
 5. **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -1333,6 +1399,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) screw pair.** When a nut turns on a bolt, it rotates and moves along the axis at the same time, and that combined motion defines a screw pair.
 
@@ -1359,6 +1426,7 @@
    - Lower pair = surface contact (sliding, turning, screw, spherical).
    - Higher pair = point or line contact (cam and follower, gear teeth).
 
+   </blockquote>
    </details>
 
 6. **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
@@ -1371,6 +1439,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Lathe.** A dead centre is a pointed support fitted in the tailstock of a lathe. It holds the free end of a long job and does not turn with it.
 
@@ -1398,6 +1467,7 @@
    - Dead centre = does not turn (tailstock side).
    - Setting over the tailstock is one method of taper turning.
 
+   </blockquote>
    </details>
 
 ## Industrial & Production Engineering (3)
@@ -1412,6 +1482,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 18.** The standard list of therbligs used in motion study has 18 basic hand motions.
 
@@ -1433,6 +1504,7 @@
    - Motion study → Gilbreths. Time study → F. W. Taylor (father of scientific management).
    - SIMO chart and micromotion study use therbligs and film.
 
+   </blockquote>
    </details>
 
 2. **Product life cycle এর পর্যায় কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -1445,6 +1517,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 4.** The standard product life cycle (PLC) has four stages: introduction, growth, maturity and decline.
 
@@ -1474,6 +1547,7 @@
    - The PLC curve is S-shaped, then turns down.
    - Maturity is usually the longest stage.
 
+   </blockquote>
    </details>
 
 3. **উৎপাদন এর ক্ষেত্রে কোন নির্দিষ্ট সময়ে Output/Input এর অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
@@ -1486,6 +1560,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Productivity.** Productivity is the ratio of output to input over a given period of time.
 
@@ -1513,6 +1588,7 @@
    - Efficiency = doing things right; effectiveness = doing the right things.
    - Higher productivity means lower cost per unit.
 
+   </blockquote>
    </details>
 
 ## Engineering Drawing (1)
@@ -1527,6 +1603,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Representative fraction.** The ratio of a length on the drawing to the real length of the object is called the representative fraction (R.F.).
 
@@ -1557,6 +1634,7 @@
    - Length of scale = R.F. × maximum length to be measured.
    - Recommended scales (BIS/ISO): reducing 1:2, 1:5, 1:10 …; enlarging 2:1, 5:1, 10:1.
 
+   </blockquote>
    </details>
 
 ## Fluid Mechanics (1)
@@ -1571,6 +1649,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) zero.** A fluid at rest has no shear stress, because shear stress in a fluid appears only when its layers move relative to each other.
 
@@ -1595,4 +1674,5 @@
    - Non-Newtonian fluid: $\tau$ not proportional to $du/dy$ (blood, paint, toothpaste).
    - Unit of dynamic viscosity: Pa·s (N·s/m²); 1 poise = 0.1 Pa·s.
 
+   </blockquote>
    </details>

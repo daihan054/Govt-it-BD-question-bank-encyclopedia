@@ -21,6 +21,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) both a and b.** Machine language and assembly language are both *low level languages*, because both are written for one particular processor and work very close to the hardware.
 
@@ -50,6 +51,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    - Machine language = **first generation (1GL)**, assembly = **second generation (2GL)**, high level = **third generation (3GL)**.
    - The only language a computer understands directly is machine language.
 
+   </blockquote>
    </details>
 
 2. **Which of the following is machine independence program?** *[nipu bhai mcq 718]*  
@@ -62,6 +64,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) high level language.** A high level language program does not depend on one type of machine, so the same source code can run on different computers after it is translated for each one.
 
@@ -80,6 +83,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    - Java goes one step further: it compiles to *bytecode* that runs on any machine with a JVM — "write once, run anywhere".
    - Translators: assembler (assembly to machine code), compiler (whole program at once), interpreter (one line at a time).
 
+   </blockquote>
    </details>
 
 3. **FORTRAN is** *[nipu bhai mcq 713]*  
@@ -92,6 +96,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Formula Translation.** The name FORTRAN comes from **FORmula TRANslation**, because the language was made to turn mathematical formulas into computer programs.
 
@@ -114,6 +119,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    - John Backus also co-created **BNF (Backus-Naur Form)**, a notation for writing the grammar of a language.
 
+   </blockquote>
    </details>
 
 4. **Which of the following is not a programming language?** *[nipu bhai mcq 717]*  
@@ -126,6 +132,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) LASER.** LASER is not a programming language. It is a short form of **Light Amplification by Stimulated Emission of Radiation**, a device that makes a narrow, strong beam of light.
 
@@ -143,6 +150,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    - HTML is a *markup* language, not a programming language, because it only describes the structure of a web page.
    - Language creators often asked: FORTRAN – John Backus; C – Dennis Ritchie; C++ – Bjarne Stroustrup; Java – James Gosling; Pascal – Niklaus Wirth; Python – Guido van Rossum.
 
+   </blockquote>
    </details>
 
 5. **A complier is a translating program which** *[nipu bhai mcq 718]*  
@@ -155,6 +163,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of them.** A compiler translates a high level program into machine language, it translates the whole program in one go, and once that is done the compiler is not needed to run the program — so all three statements are true.
 
@@ -182,6 +191,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    - A compiler needs more memory (it stores object code); an interpreter is easier for debugging.
 
+   </blockquote>
    </details>
 
 6. **Which is the limitation of high level language?** *[nipu bhai mcq 719]*  
@@ -194,6 +204,7 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) lower efficiency.** A high level language program usually runs slower and uses more memory than the same program written in a low level language, so lower efficiency is its main limitation.
 
@@ -215,4 +226,5 @@ MCQ **practice questions** for **Programming Languages** — with answers and ex
    - High level code is called *problem oriented*; low level code is called *machine oriented*.
    - System software like device drivers and boot code often uses assembly when speed and control matter most.
 
+   </blockquote>
    </details>

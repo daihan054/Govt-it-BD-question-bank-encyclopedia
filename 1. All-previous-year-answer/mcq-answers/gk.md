@@ -25,6 +25,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 798th World Heritage Site.** The Bangladesh part of the Sundarbans was inscribed by UNESCO in 1997 under reference number 798, which exams phrase as the "798th World Heritage Site".
 
@@ -42,6 +43,7 @@
    - 14 February is observed as **Sundarbans Day** in Bangladesh.
    - Sundarbans was declared a Ramsar site in 1992.
 
+   </blockquote>
    </details>
 
 2. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
@@ -54,6 +56,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2026.** At the time of this exam, Bangladesh was scheduled to leave the LDC (Least Developed Country) group on 24 November 2026.
 
@@ -71,6 +74,7 @@
    - The three criteria: GNI per capita, HAI, EVI.
    - Bangladesh became a lower-middle-income country (World Bank) in 2015.
 
+   </blockquote>
    </details>
 
 3. **The documentary film, based on the liberation war, 'Rupali Shoikot' was directed by** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
@@ -83,6 +87,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Alamgir Kabir.** *Rupali Saikate* ("The Silver Beach", 1979) was written and directed by Alamgir Kabir.
 
@@ -100,6 +105,7 @@
    - *Muktir Gaan*: **Tareque and Catherine Masud**.
    - *Aguner Poroshmoni* (1994): **Humayun Ahmed**.
 
+   </blockquote>
    </details>
 
 4. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -112,6 +118,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Mansur Ali.** Captain M. Mansur Ali was the Finance Minister of the Mujibnagar Government (the provisional government of Bangladesh in 1971).
 
@@ -137,6 +144,7 @@
 
    - Formed 10 April 1971; oath 17 April 1971 at Baidyanathtala (Mujibnagar), Meherpur.
 
+   </blockquote>
    </details>
 
 5. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
@@ -149,6 +157,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Bangladesh is a lower middle-income country.** The World Bank moved Bangladesh from "low-income" to "lower-middle-income" in July 2015, and it was still in that group at the time of this 2024 exam (and still is).
 
@@ -173,6 +182,7 @@
 
    Do not mix up the two: "lower-middle-income" is a World Bank income label, while "LDC" (Least Developed Country) is a UN category.
 
+   </blockquote>
    </details>
 
 6. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
@@ -186,6 +196,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 5 : 3.** The national flag of Bangladesh has a length-to-width ratio of 10 : 6, which is the same as 5 : 3.
 
@@ -206,6 +217,7 @@
    - Designer of the final flag: Quamrul Hassan. The first flag of 1971 had a yellow map of Bangladesh inside the red circle.
    - First hoisted on 2 March 1971 at Dhaka University (by A.S.M. Abdur Rab).
 
+   </blockquote>
    </details>
 
 7. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
@@ -219,6 +231,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) মোহাম্মদ উল্লাহ (Mohammad Ullah).** He was the Speaker of the first Jatiya Sangsad (parliament) of independent Bangladesh, formed in 1973.
 
@@ -245,6 +258,7 @@
    | First woman Speaker | Dr. Shirin Sharmin Chaudhury (2013) |
    | Leader of the House, 1st Sangsad | Bangabandhu Sheikh Mujibur Rahman |
 
+   </blockquote>
    </details>
 
 8. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -257,6 +271,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 16th December.** Bangladesh celebrates **Victory Day** on 16 December, the day in 1971 when the Pakistani forces surrendered in Dhaka and the Liberation War ended.
 
@@ -280,6 +295,7 @@
 
    - Grammar tip: we say *"16th December **is observed as** Victory Day"* — the passive form of *observe* (to celebrate formally).
 
+   </blockquote>
    </details>
 
 9. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -292,6 +308,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 2026.** The Ganges (Ganga) Water Sharing Treaty was signed on 12 December 1996 for a term of 30 years, so it runs out in December 2026.
 
@@ -311,6 +328,7 @@
    | Season covered | Dry season, 1 January to 31 May |
    | Ganges in Bangladesh | Called the Padma |
 
+   </blockquote>
    </details>
 
 10. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -323,6 +341,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 1955.** Bangla Academy was founded on **3 December 1955** in Dhaka.
 
@@ -339,6 +358,7 @@
    - Organises the month-long **Ekushey Book Fair** every February (started in its current form in 1979).
    - Gives the **Bangla Academy Literary Award** (since 1960).
 
+   </blockquote>
    </details>
 
 11. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -351,6 +371,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Songs.** Atulprasad Sen (1871–1934) is famous as a songwriter, composer and singer of Bengali songs.
 
@@ -364,6 +385,7 @@
    - Born in Dhaka (1871); family home in Faridpur; lived and died in Lucknow (1934).
    - Famous song: "Modero gorob, modero asha, a mori Bangla bhasha".
 
+   </blockquote>
    </details>
 
 12. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -376,6 +398,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Bharatchandra Ray Gunakar.** The line "Amar santan jeno thake dudhe bhate" (May my child live on milk and rice) comes from his long poem *Annadamangal* (1752).
 
@@ -391,6 +414,7 @@
    - Bharatchandra is called the last great poet of the Middle Age of Bengali literature.
    - His other well-known line: "Nagar puriley debaloy ki eray?" (When a town burns, can the temple escape?).
 
+   </blockquote>
    </details>
 
 13. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -403,6 +427,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Bir Sreshtho.** Bir Sreshtho (bravest of the brave) is the highest gallantry award of Bangladesh for the 1971 Liberation War.
 
@@ -424,6 +449,7 @@
 
    The seven Bir Sreshtho: Captain Mohiuddin Jahangir, Sepoy Hamidur Rahman, Sepoy Mostafa Kamal, ERA Mohammad Ruhul Amin, Flight Lieutenant Matiur Rahman, Lance Nayek Munshi Abdur Rouf and Lance Nayek Nur Mohammad Sheikh.
 
+   </blockquote>
    </details>
 
 14. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -436,6 +462,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Sierra Leone.** In December 2002 news reports said that Sierra Leone's President Ahmad Tejan Kabbah declared Bangla an **honorary** official language, to thank Bangladeshi peacekeepers.
 
@@ -451,6 +478,7 @@
    - Reason: role of Bangladeshi peacekeepers in UNAMSIL.
    - 21 February is International Mother Language Day (UNESCO, 17 November 1999).
 
+   </blockquote>
    </details>
 
 15. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -463,6 +491,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Kazi Nazrul Islam.** The national marching song (rana sangeet) of Bangladesh is "Chol Chol Chol", written and set to music by Kazi Nazrul Islam.
 
@@ -481,6 +510,7 @@
    | Marching song | "Chol Chol Chol" — Nazrul; 21 lines used, adopted 13 Jan 1972 |
    | National poet | Kazi Nazrul Islam |
 
+   </blockquote>
    </details>
 
 16. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -493,6 +523,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Rajbari.** The planned Padma (Ganges) Barrage is to be built at **Pangsha upazila of Rajbari district**.
 
@@ -508,6 +539,7 @@
    - Reason: dry-season water shortage caused by the Farakka Barrage.
    - Ganges Water Treaty: signed 1996, 30 years.
 
+   </blockquote>
    </details>
 
 17. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -520,6 +552,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Maulana Bhashani.** The Kagmari Conference (6–10 February 1957, Kagmari, Tangail) was led and presided over by Maulana Abdul Hamid Khan Bhashani.
 
@@ -536,6 +569,7 @@
    - NAP formed: 1957, by Bhashani.
    - Bhashani is called "Mazlum Jananeta" (leader of the oppressed).
 
+   </blockquote>
    </details>
 
 18. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -548,6 +582,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 1940.** The historic Lahore Resolution was adopted at the All-India Muslim League session in Lahore on **23 March 1940**.
 
@@ -564,6 +599,7 @@
    - 1946 Delhi Convention: the Muslim League changed "states" to one "state".
    - Fazlul Huq is called "Sher-e-Bangla" (Tiger of Bengal).
 
+   </blockquote>
    </details>
 
 19. **Where is the Ethnic Cultural Academy at Birisiri situated?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -576,6 +612,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Netrokona (Durgapur/Birisiri).** The Birisiri Small Ethnic Groups Cultural Academy is at Birisiri in **Durgapur upazila of Netrokona district**.
 
@@ -591,6 +628,7 @@
    - Other ethnic cultural academies/institutes: Rangamati, Bandarban, Khagrachhari (hill tracts), Cox's Bazar, Rajshahi and others.
    - Hajong Revolt (Tanka movement) took place in this region.
 
+   </blockquote>
    </details>
 
 20. **From which two countries does Bangladesh import most of its soybean oil?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -603,6 +641,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Argentina and Brazil.** Most of the soybean oil that Bangladesh imports comes from **Argentina and Brazil**, the two biggest soybean oil exporters in the world.
 
@@ -621,6 +660,7 @@
    | Palm oil | Indonesia, Malaysia |
    | Mustard | Grown at home; seed also imported |
 
+   </blockquote>
    </details>
 
 21. **Which scientist led the work on sequencing the jute genome?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -633,6 +673,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Professor Maqsudul Alam.** Bangladeshi-born scientist Professor Maqsudul Alam led the team that decoded the **jute genome**.
 
@@ -648,6 +689,7 @@
    - Jute genome: tossa jute announced 2010; white jute 2013; jute-killing fungus 2012.
    - Jute is called the "golden fibre" of Bangladesh.
 
+   </blockquote>
    </details>
 
 22. **Which of the following is a plainland Indigenous community in Bangladesh?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -660,6 +702,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Santal.** The Santals are an Indigenous (small ethnic) community of the **plains**, living mainly in the north-western districts of Bangladesh.
 
@@ -680,6 +723,7 @@
 
    - Santal Rebellion: 1855–56, led by Sidhu and Kanu.
 
+   </blockquote>
    </details>
 
 23. **The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -692,6 +736,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Equitable allocation of dry-season water.** The Teesta dispute is mainly about how India and Bangladesh should **share the river's water fairly in the dry season**.
 
@@ -706,6 +751,7 @@
    - Teesta Barrage in Bangladesh: Dalia, Lalmonirhat. Indian barrage: Gajoldoba.
    - Ganges Water Treaty: 1996 (30 years) — the only signed water treaty; 54 rivers are shared with India.
 
+   </blockquote>
    </details>
 
 24. **What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -718,6 +764,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Secularism as a state principle.** The Fifteenth Amendment (passed on 30 June 2011) restored **secularism** as one of the fundamental principles of state policy.
 
@@ -738,6 +785,7 @@
    | 15th (2011) | Secularism restored; caretaker system abolished |
    | 16th (2014) | Power to remove judges given to Parliament |
 
+   </blockquote>
    </details>
 
 25. **The previous name of Bangladesh Bank was—** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -750,6 +798,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) State Bank of Pakistan.** Bangladesh Bank was formed from the **Dhaka branch of the State Bank of Pakistan**.
 
@@ -765,6 +814,7 @@
    - First governor: A. N. M. Hamidullah.
    - Issues the bank notes; the small Tk 1 and Tk 2 "government notes" come from the Ministry of Finance.
 
+   </blockquote>
    </details>
 
 26. **Tumbru Rohingya Camp of Bangladesh is located in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -777,6 +827,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Bandarban.** The Tumbru (Tambru) Rohingya camp is on the "zero line" of the Myanmar border in **Ghumdhum union of Naikhongchhari upazila, Bandarban district**.
 
@@ -792,6 +843,7 @@
    - Tumbru zero-line camp: Naikhongchhari, Bandarban.
    - Major Rohingya influx: from 25 August 2017.
 
+   </blockquote>
    </details>
 
 27. **Which is the largest single source of revenue for the Government of Bangladesh?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -804,6 +856,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Value Added Tax.** VAT is the largest single source of revenue for the Government of Bangladesh, giving about **38%** of the revenue collected by the National Board of Revenue (NBR).
 
@@ -820,6 +873,7 @@
    - Revenue collector: National Board of Revenue (NBR), set up in 1972.
    - Indirect taxes give about two-thirds of NBR revenue.
 
+   </blockquote>
    </details>
 
 28. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -832,6 +886,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Dr. Muhammad Yunus.** In 1971 Muhammad Yunus, then a young economics teacher in Tennessee, USA, set up the **Bangladesh Citizens' Committee** in Nashville to support the Liberation War.
 
@@ -847,6 +902,7 @@
    - Abu Sayeed Chowdhury: 1971 envoy in London; later the second President of Bangladesh.
    - Fazle Hasan Abed: founder of BRAC (1972).
 
+   </blockquote>
    </details>
 
 29. **Who serves as the Chairperson of Bangladesh's Executive Committee of the National Economic Council (ECNEC)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -859,6 +915,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Prime Minister.** The Prime Minister is the chairperson of the **ECNEC** (Executive Committee of the National Economic Council).
 
@@ -875,6 +932,7 @@
    - Planning Commission: chaired by the Prime Minister; set up in 1972.
    - The Annual Development Programme (ADP) is approved by the NEC.
 
+   </blockquote>
    </details>
 
 30. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -887,6 +945,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 1973.** The first general (parliamentary) election of independent Bangladesh was held on **7 March 1973**.
 
@@ -907,6 +966,7 @@
    | First Parliament sat | 7 April 1973 |
    | First Speaker | Mohammad Mohammadullah |
 
+   </blockquote>
    </details>
 
 31. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -919,6 +979,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Mongla Port.** Mongla in Bagerhat district is the second-largest seaport of Bangladesh, after Chittagong.
 
@@ -938,6 +999,7 @@
    | Payra | Patuakhali | Third; Rabnabad channel; 2013 |
    | Matarbari | Cox's Bazar | First deep-sea port (under construction) |
 
+   </blockquote>
    </details>
 
 32. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -950,6 +1012,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Padma.** Bangladeshi general-knowledge guides list the **Padma** as the river that flows through or along the most districts — about a dozen.
 
@@ -965,6 +1028,7 @@
    - Widest river: Meghna. Fastest flowing: Padma.
    - Padma meets Jamuna at Goalundo (Rajbari) and Meghna at Chandpur.
 
+   </blockquote>
    </details>
 
 33. **In which year was the Tk 1000 bank note introduced in Bangladesh?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -977,6 +1041,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2008.** Bangladesh Bank first issued the **Tk 1000** note in **2008**, and it is still the highest-value note in Bangladesh.
 
@@ -990,6 +1055,7 @@
    - Bangladesh Bank issues most notes; the Ministry of Finance issues the small "government notes" (Tk 1 and Tk 2).
    - Bangladesh's first notes came out on 4 March 1972.
 
+   </blockquote>
    </details>
 
 34. **Which district of Bangladesh is Char Jongli located in?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -1002,6 +1068,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Bhola.** Char Jongli is one of the many chars of **Bhola district**, in the Meghna estuary.
 
@@ -1018,6 +1085,7 @@
    - Noakhali islands: Hatiya, Nijhum Dwip, Bhasan Char (Rohingya relocation).
    - Only coral island: St. Martin's (Cox's Bazar).
 
+   </blockquote>
    </details>
 
 35. **Which numbered General Election was held in Bangladesh in 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -1030,6 +1098,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 13th.** The general election held on **12 February 2026** was Bangladesh's **13th** parliamentary (Jatiya Sangsad) election.
 
@@ -1049,6 +1118,7 @@
    | 12th | 7 January 2024 |
    | 13th | 12 February 2026 (with July Charter referendum) |
 
+   </blockquote>
    </details>
 
 36. **ইরিটম কী?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -1061,6 +1131,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options.** "Iritom" (more often spelt **Iratom**, as in **Iratom-24**) is a **high-yielding rice variety**, not a musical instrument, coin, dance or festival.
 
@@ -1075,6 +1146,7 @@
    - BRRI (Bangladesh Rice Research Institute, Gazipur) develops the "BRRI dhan" series.
    - Iratom-24: a BINA mutant rice variety (made by radiation-induced mutation).
 
+   </blockquote>
    </details>
 
 37. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -1087,6 +1159,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) AB Bank Limited.** AB Bank, first named **Arab Bangladesh Bank Limited**, was the **first private commercial bank** of Bangladesh. It was incorporated on 31 December 1981 and started business on 12 April 1982.
 
@@ -1106,6 +1179,7 @@
    | Largest state-owned commercial bank | Sonali Bank |
    | Central bank | Bangladesh Bank (1971/1972) |
 
+   </blockquote>
    </details>
 
 38. **What is the official fiscal year (financial year) of Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -1118,6 +1192,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) July to June.** The fiscal year of Bangladesh runs from **1 July to 30 June** of the next year.
 
@@ -1137,6 +1212,7 @@
    | USA | 1 October – 30 September |
    | China | 1 January – 31 December |
 
+   </blockquote>
    </details>
 
 39. **Which institution acts as the "Clearing House" for all scheduled banks in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -1149,6 +1225,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Bangladesh Bank.** Bangladesh Bank is the central bank, and by law it is the body that runs the clearing house for all scheduled banks.
 
@@ -1165,6 +1242,7 @@
    - Central bank functions: note issue, banker to the government, banker to banks, lender of last resort, controller of credit, custodian of foreign exchange reserves.
    - Bangladesh Bank was set up under the Bangladesh Bank Order, 1972 (effective from 16 December 1971).
 
+   </blockquote>
    </details>
 
 40. **Which is the only coral island in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -1177,6 +1255,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Saint Martin's.** St. Martin's Island in the Bay of Bengal is the only coral island of Bangladesh.
 
@@ -1192,6 +1271,7 @@
    - Largest island: **Bhola**. Only hilly island: **Maheshkhali**. Only coral island: **St. Martin's**.
    - St. Martin's is part of Teknaf upazila; it was declared an Ecologically Critical Area in 1999 and a Marine Protected Area in 2022.
 
+   </blockquote>
    </details>
 
 41. **During the Liberation War of 1971, the city of Dhaka was under which sector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -1204,6 +1284,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Sector 2.** During the 1971 Liberation War, Dhaka city fell under Sector 2.
 
@@ -1220,6 +1301,7 @@
    - Three brigade forces: **Z Force** (Ziaur Rahman), **K Force** (Khaled Mosharraf), **S Force** (K.M. Shafiullah).
    - Sector 1: Chattogram and Chittagong Hill Tracts (Ziaur Rahman, then Rafiqul Islam).
 
+   </blockquote>
    </details>
 
 42. **Which country is the largest trading partner of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -1232,6 +1314,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) China.** China is Bangladesh's largest trading partner when imports and exports are added together.
 
@@ -1248,6 +1331,7 @@
    - Main export product: ready-made garments (RMG), over 80% of export earnings.
    - Bangladesh has a large trade deficit with China.
 
+   </blockquote>
    </details>
 
 43. **Which of the following countries is NOT a neighbor of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -1260,6 +1344,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Afghanistan.** Afghanistan is far away in Central/South Asia and is not counted as a neighbour of Bangladesh.
 
@@ -1276,6 +1361,7 @@
    - Bangladesh districts bordering Myanmar: Cox's Bazar, Bandarban, Rangamati.
    - BBIN = Bangladesh, Bhutan, India, Nepal.
 
+   </blockquote>
    </details>
 
 44. **Which river separates Bangladesh from Myanmar?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
@@ -1288,6 +1374,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Naf.** The Naf river forms part of the boundary between Bangladesh and Myanmar.
 
@@ -1304,6 +1391,7 @@
    - Halda: natural fish (carp) breeding ground; declared Bangabandhu Fisheries Heritage.
    - Kaptai Lake was created on the Karnaphuli.
 
+   </blockquote>
    </details>
 
 45. **Which organization regulates the stock market in Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
@@ -1316,6 +1404,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) BSEC.** The Bangladesh Securities and Exchange Commission (BSEC) is the regulator of the stock (capital) market.
 
@@ -1332,6 +1421,7 @@
    - Insurance is regulated by **IDRA**; microcredit by **MRA**.
    - Before 1993, the market was controlled under the Capital Issues Act 1947.
 
+   </blockquote>
    </details>
 
 46. **The Padma Multipurpose Bridge is how many kilometers long?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
@@ -1344,6 +1434,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 6.15 km.** The Padma Multipurpose Bridge is 6.15 km long, the longest bridge in Bangladesh.
 
@@ -1359,6 +1450,7 @@
    - Rail link on the bridge opened in October 2023.
    - Bangabandhu (Jamuna) Bridge: 4.8 km, opened 1998.
 
+   </blockquote>
    </details>
 
 47. **Which year did Bangladesh become a member of the United Nations?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -1371,6 +1463,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1974.** Bangladesh became the 136th member of the United Nations on 17 September 1974.
 
@@ -1387,6 +1480,7 @@
    - First Bangla speech at the UN: 25 September 1974.
    - Bangladesh is one of the largest troop contributors to UN peacekeeping.
 
+   </blockquote>
    </details>
 
 48. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -1399,6 +1493,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 495.** At the time of this exam (June 2025), Bangladesh had 495 upazilas.
 
@@ -1416,6 +1511,7 @@
    - Largest upazila by area: Shyamnagar (Satkhira).
    - Unions: about 4,500.
 
+   </blockquote>
    </details>
 
 49. **বাংলাদেশের সবচেয়ে বড় জেলা কোনটি (আয়তনের দিক থেকে)?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -1428,6 +1524,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Rangamati.** Rangamati Hill District is the largest district of Bangladesh by area, about 6,116 sq km.
 
@@ -1443,6 +1540,7 @@
    - Largest division by area: **Chattogram**; smallest: **Mymensingh**.
    - Most populous district: **Dhaka**; least populous: **Bandarban**.
 
+   </blockquote>
    </details>
 
 50. **বাংলাদেশের মোট সাক্ষরতার হার (শিক্ষিতের হার) কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -1455,6 +1553,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 75%.** The Population and Housing Census 2022 put Bangladesh's literacy rate at 74.66%, which rounds to about 75%.
 
@@ -1470,6 +1569,7 @@
    - Highest division: Dhaka (78.09%); lowest: Mymensingh (67.09%).
    - Total population (Census 2022, adjusted): about 169.8 million.
 
+   </blockquote>
    </details>
 
 51. **বীরশ্রেষ্ঠ মতিউর রহমান কোথায় জন্মগ্রহণ করেন?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -1482,6 +1582,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Dhaka.** Bir Sreshtho Flight Lieutenant Matiur Rahman was born in Dhaka on 29 October 1941.
 
@@ -1497,6 +1598,7 @@
    - Only Air Force Bir Sreshtho: **Matiur Rahman**. Only Navy: **Ruhul Amin**.
    - Bangladesh Air Force base in Jashore is named after Matiur Rahman.
 
+   </blockquote>
    </details>
 
 52. **The highest peak in Bangladesh is-** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -1509,6 +1611,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Saka Haphong.** Saka Haphong (also called Mowdok Mual) in Thanchi, Bandarban, is measured at about 1,052–1,064 m and is widely accepted as the highest peak of Bangladesh.
 
@@ -1524,6 +1627,7 @@
    - Highest peak: **Saka Haphong (Mowdok Mual)**; old answers: Tajingdong (Bijoy), Keokradong.
    - Keokradong is about 986 m, clearly lower than Saka Haphong.
 
+   </blockquote>
    </details>
 
 53. **Which one of the following is not a part of the local government in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -1536,6 +1640,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) National Parliament.** The National Parliament (Jatiya Sangsad) is the central law-making body, not part of local government.
 
@@ -1552,6 +1657,7 @@
    - Constitution articles on local government: **59 and 60**.
    - National Parliament: Article 65; 350 seats (300 + 50 reserved).
 
+   </blockquote>
    </details>
 
 54. **What is the highest temperature ever recorded in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -1564,6 +1670,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 45.1°C.** The highest temperature ever recorded in Bangladesh is 45.1°C, at Rajshahi in May 1972.
 
@@ -1578,6 +1685,7 @@
    - Lowest recorded temperature: **2.6°C, Sreemangal (Moulvibazar), 1968**; after independence, **2.6°C at Tetulia (Panchagarh), 2018**.
    - Hottest region: north-west (Rajshahi, Chuadanga, Jashore). Highest rainfall: **Lalakhal, Sylhet**; lowest: **Lalpur, Natore**.
 
+   </blockquote>
    </details>
 
 55. **Who received the Ekushey Padak 2024 in Social Service in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -1590,6 +1698,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Md Ziaul Haque and Rafique Ahmed.** These two received the Ekushey Padak 2024 in the *Social Service* category.
 
@@ -1605,6 +1714,7 @@
    - Second highest: **Ekushey Padak** (from 1976), given in February.
    - Ekushey Padak categories include language movement, liberation war, art, literature, education, social service, research, economy, and others.
 
+   </blockquote>
    </details>
 
 56. **What is Bangladesh's ranking as a remittance recipient globally?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -1617,6 +1727,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 7th.** According to the World Bank's Migration and Development Brief of December 2023, Bangladesh was the world's 7th largest remittance recipient, with about US$23 billion in 2023.
 
@@ -1633,6 +1744,7 @@
    - Largest source country of remittance for Bangladesh: usually **Saudi Arabia** or the **UAE** (in some recent years the UAE or USA has led).
    - Reports: World Bank–KNOMAD *Migration and Development Brief*; IOM *World Migration Report* (every two years).
 
+   </blockquote>
    </details>
 
 57. **বাংলাদেশের ২৯তম গ্যাসক্ষেত্র কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1645,6 +1757,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Bhola Sadar.** The 29th gas field of Bangladesh is **Ilisha-1**, in Ilisha union of Bhola Sadar upazila, Bhola, declared in May 2023.
 
@@ -1662,6 +1775,7 @@
    - 28th: Zakiganj (2021); 29th: Ilisha-1, Bhola (2023).
    - Bhola also holds Shahbazpur and Bhola North gas fields.
 
+   </blockquote>
    </details>
 
 58. **বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1674,6 +1788,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Sepoy.** Bir Sreshtho Mohammad Hamidur Rahman held the rank of *Sepoy* (sipahi) in the East Bengal Regiment.
 
@@ -1696,6 +1811,7 @@
    | Munshi Abdur Rouf | Lance Naik | EPR |
    | Nur Mohammad Sheikh | Lance Naik | EPR |
 
+   </blockquote>
    </details>
 
 59. **বাংলাদেশের জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1708,6 +1824,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Service.** The service sector makes the largest contribution to Bangladesh's GDP, a little over 51%.
 
@@ -1723,6 +1840,7 @@
    - Within industry, **manufacturing** is the largest part; RMG leads exports.
    - Source of these figures: **Bangladesh Economic Review** (Finance Division) and BBS.
 
+   </blockquote>
    </details>
 
 60. **বাংলাদেশে বিশেষ ক্ষমতা আইন কত সালে প্রণীত হয়েছিল?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1735,6 +1853,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 1974.** The Special Powers Act was made in 1974 (Act No. XIV of 1974), promulgated on 9 February 1974.
 
@@ -1749,6 +1868,7 @@
    - An **Advisory Board** reviews detentions under this Act.
    - Other 1974 events: UN membership (17 September), Mujib–Indira Land Boundary Agreement (16 May).
 
+   </blockquote>
    </details>
 
 61. **বাংলাদেশের জাতীয় প্রতীকে কয়টি তারকা আছে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1761,6 +1881,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 4.** The national emblem of Bangladesh has four stars, two on each side of the jute leaves.
 
@@ -1783,6 +1904,7 @@
    - National flower: Shapla. National fruit: Jackfruit. National tree: Mango.
    - Flag ratio: 10:6; the red circle's radius is one-fifth of the length.
 
+   </blockquote>
    </details>
 
 62. **ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1795,6 +1917,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Ishwardi.** The Bangladesh Sugarcane (now Sugarcrop) Research Institute is at Ishwardi, Pabna.
 
@@ -1817,6 +1940,7 @@
    | Fisheries Research Institute (BFRI) | Mymensingh |
    | Agricultural Research Institute (BARI) | Gazipur |
 
+   </blockquote>
    </details>
 
 63. **বাংলাদেশের বৃহত্তম গ্রাম কোন জেলায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1829,6 +1953,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Habiganj.** The largest village in Bangladesh, **Baniachong**, is in Habiganj district.
 
@@ -1842,6 +1967,7 @@
    - Habiganj also has **Bibiyana gas field** and **Satchari National Park**; Rema-Kalenga wildlife sanctuary is also in Habiganj.
    - Largest haor: **Hakaluki** (Moulvibazar–Sylhet). Tanguar haor is in Sunamganj.
 
+   </blockquote>
    </details>
 
 64. **শহীদ আসাদ দিবস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1854,6 +1980,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 20 January.** Shaheed Asad Day is observed on 20 January, the day student leader Asaduzzaman was shot dead in 1969.
 
@@ -1871,6 +1998,7 @@
    - 15 February 1969: Sergeant **Zahurul Haque** killed in custody.
    - The upsurge led to Ayub Khan's fall (25 March 1969) and the withdrawal of the Agartala Conspiracy Case.
 
+   </blockquote>
    </details>
 
 65. **বাংলাদেশে কোন ধরনের জ্বালানি থেকে বেশি বিদ্যুৎ উৎপাদিত হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1883,6 +2011,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Gas.** Natural gas is the main fuel for electricity generation in Bangladesh.
 
@@ -1900,6 +2029,7 @@
    - First nuclear plant: **Rooppur** (Ishwardi, Pabna), built with Russia.
    - Largest power plant by capacity: **Payra** (1,320 MW, coal) and **Rampal** (1,320 MW, coal).
 
+   </blockquote>
    </details>
 
 66. **ওআইসি'র কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1912,6 +2042,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ka) 2nd summit.** Bangabandhu Sheikh Mujibur Rahman joined the 2nd Summit of the OIC, held in Lahore, Pakistan, in February 1974.
 
@@ -1936,6 +2067,7 @@
    | Pakistan recognised Bangladesh | 22 February 1974, on the eve of the Lahore summit |
    | Bangabandhu's first speech in Bangla at the UN | 25 September 1974 |
 
+   </blockquote>
    </details>
 
 67. **বঙ্গভঙ্গের কারণে সৃষ্ট প্রদেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -1948,6 +2080,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (kha) Eastern Bengal and Assam.** The Partition of Bengal in 1905 created a new province called "Eastern Bengal and Assam", with Dhaka as its capital.
 
@@ -1969,6 +2102,7 @@
    - Partition cancelled: 1911 (Delhi Durbar, King George V); came into effect in 1912.
    - Movement against it: the Swadeshi (boycott of British goods) movement.
 
+   </blockquote>
    </details>
 
 68. **Biggest district in Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
@@ -1981,6 +2115,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Rangamati.** Rangamati Hill District is the largest district of Bangladesh by area, about 6,116 sq km.
 
@@ -2005,6 +2140,7 @@
    | Three hill districts | Rangamati, Khagrachhari, Bandarban |
    | Largest man-made lake | Kaptai Lake (Rangamati) |
 
+   </blockquote>
    </details>
 
 69. **Which located in largest Coal Mine of Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
@@ -2017,6 +2153,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Barapukuria in Dinajpur.** Barapukuria in Parbatipur upazila of Dinajpur is the country's best-known coal mine and the only one producing coal.
 
@@ -2042,6 +2179,7 @@
 
    - Maddhapara (Dinajpur) is a hard-rock (granite) mine, not a coal mine.
 
+   </blockquote>
    </details>
 
 70. **Name of the first Prime Minister of Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
@@ -2054,6 +2192,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Tajuddin Ahmad.** Tajuddin Ahmad was the first Prime Minister of Bangladesh. He led the wartime Mujibnagar government in 1971.
 
@@ -2079,6 +2218,7 @@
    | Home, Relief and Rehabilitation | A. H. M. Qamaruzzaman |
    | Commander-in-Chief | Colonel (later General) M. A. G. Osmani |
 
+   </blockquote>
    </details>
 
 71. **Who is the famous artist in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -2091,6 +2231,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Zainul Abedin.** Zainul Abedin is the most famous artist of Bangladesh and is honoured with the title *Shilpacharya* ("great teacher of art").
 
@@ -2116,6 +2257,7 @@
    | Murtaja Baseer | Murals; "Epitaph for the Martyrs" |
    | Hamidur Rahman | Designer of the Central Shaheed Minar |
 
+   </blockquote>
    </details>
 
 72. **ECNEC under which ministry?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -2128,6 +2270,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Planning.** ECNEC is linked with the Ministry of Planning, because the Planning Division of that ministry works as its secretariat (its office that prepares and handles its work).
 
@@ -2154,6 +2297,7 @@
 
    Note: some sources say ECNEC sits "under the Cabinet Division" because the Cabinet Division created it; the Planning Ministry answer refers to its secretariat.
 
+   </blockquote>
    </details>
 
 73. **Full meaning of GDP ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -2166,6 +2310,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Gross Domestic Product.** GDP is the total market value of all final goods and services produced inside a country in a given period, usually one year.
 
@@ -2195,6 +2340,7 @@
 
    - In Bangladesh, GDP and per capita income are calculated by the Bangladesh Bureau of Statistics (BBS).
 
+   </blockquote>
    </details>
 
 74. **Three connecting point name of padma bridge of Bangladesh.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -2202,6 +2348,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Louhajang Upazila (Munshiganj), Zajira Upazila (Shariatpur) and a small part of Shibchar Upazila (Madaripur).** The Padma Bridge joins these three upazilas across the Padma River.
 
@@ -2223,6 +2370,7 @@
    | Built with | Bangladesh's own funds |
    | Main contractor | China Major Bridge Engineering Company |
 
+   </blockquote>
    </details>
 
 75. **How many sector liberation war in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -2235,6 +2383,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 11.** During the 1971 Liberation War the whole of Bangladesh was divided into 11 sectors (military zones), each led by a sector commander.
 
@@ -2256,6 +2405,7 @@
    | Sector 11 | Mymensingh-Tangail-Kurigram area; commanders Abu Taher, then M. Hamidullah Khan |
    | Brigade forces | Z Force (Ziaur Rahman), K Force (Khaled Mosharraf), S Force (K. M. Shafiullah) |
 
+   </blockquote>
    </details>
 
 76. **তিন বিঘা করিডোর কোথায় অবস্থিত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -2263,6 +2413,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Lalmonirhat (Patgram upazila).** The Tin Bigha Corridor is the link between the Dahagram-Angarpota enclave in Patgram upazila of Lalmonirhat district and the Bangladesh mainland.
 
@@ -2282,6 +2433,7 @@
    | Open 24 hours since | 2011 |
    | Enclave exchange | 31 July 2015 (111 Indian enclaves to Bangladesh, 51 Bangladeshi enclaves to India) |
 
+   </blockquote>
    </details>
 
 77. **When was International Mother Language Day Declaration by UNESCO?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
@@ -2294,6 +2446,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) November, 1999.** UNESCO's General Conference declared 21 February as International Mother Language Day on 17 November 1999.
 
@@ -2319,6 +2472,7 @@
    | Proposal first raised by | Rafiqul Islam and Abdus Salam (Canada-based Bangladeshis), then by the Bangladesh government |
    | International Mother Language Institute | Dhaka (Segunbagicha) |
 
+   </blockquote>
    </details>
 
 78. **কুতুবদিয়া বাতিঘর নির্মাণ করা হয় কত সালে?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
@@ -2331,6 +2485,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1846.** The Kutubdia lighthouse was built in 1846 on Kutubdia island in Cox's Bazar district.
 
@@ -2352,6 +2507,7 @@
    | Kutubdia is famous for | the lighthouse and salt production |
    | Island in the Bay of Bengal with coral | St. Martin's Island |
 
+   </blockquote>
    </details>
 
 79. **বাংলাদেশের একমাত্র পাহাড়ী দ্বীপ কোনটি?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
@@ -2364,6 +2520,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Maheshkhali.** Maheshkhali in Cox's Bazar district is the only hilly island of Bangladesh.
 
@@ -2388,6 +2545,7 @@
    | Nijhum Dwip | Deer; national park |
    | Sonadia | Near Maheshkhali; planned deep-sea port site |
 
+   </blockquote>
    </details>
 
 80. **তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
@@ -2400,6 +2558,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Dawki.** Across the Tamabil border in Sylhet lies Dawki, a town in Meghalaya, India.
 
@@ -2426,6 +2585,7 @@
    | Hili (Dinajpur) | Hili (West Bengal) |
    | Darshana (Chuadanga) | Gede (West Bengal) |
 
+   </blockquote>
    </details>
 
 81. **দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
@@ -2438,6 +2598,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Hariabhanga.** South Talpatti was a small island that rose at the mouth of the Hariabhanga River, on the Bangladesh-India border in the Bay of Bengal.
 
@@ -2463,6 +2624,7 @@
    | Sea boundary verdict with India | 7 July 2014 (Bangladesh got about 19,467 sq km of 25,602 sq km) |
    | Sea boundary verdict with Myanmar | 14 March 2012 (ITLOS) |
 
+   </blockquote>
    </details>
 
 82. **বাংলা একাডেমি প্রতিষ্ঠা হয় কবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -2470,6 +2632,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 1955.** Bangla Academy was founded on 3 December 1955 at Burdwan House in Dhaka.
 
@@ -2487,6 +2650,7 @@
    | Promise made in | United Front's 21-point programme (1954) |
    | Known for | Ekushey Book Fair every February; Bangla Academy Literary Award |
 
+   </blockquote>
    </details>
 
 83. **স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলিত হয়েছিল ১৯৭১ সালের-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -2494,6 +2658,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 2 March 1971.** The first flag of independent Bangladesh was raised on 2 March 1971 at the Arts Faculty of Dhaka University (the Bat-tala area).
 
@@ -2512,6 +2677,7 @@
    | Final flag design (without map) | Quamrul Hassan |
    | Flag ratio | 10 : 6 (length : width) |
 
+   </blockquote>
    </details>
 
 84. **চন্দ্রদ্বীপ অঞ্চলের পূর্বনাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -2519,6 +2685,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Barisal (Barishal).** In ancient times the Barisal region was called *Chandradwip* (also written Chandradvipa).
 
@@ -2539,6 +2706,7 @@
    | Sonargaon (Suvarnagram) | Narayanganj area |
    | Gaur / Lakhnauti | Chapainawabganj-Malda area |
 
+   </blockquote>
    </details>
 
 85. **সর্ব কনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা হলেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -2552,6 +2720,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ka) Shahidul Islam Lalu.** Shahidul Islam Lalu is known as the youngest freedom fighter to receive a gallantry title; he got the *Bir Protik* title for his role in 1971.
 
@@ -2577,6 +2746,7 @@
    - Youngest Bir Sreshtho: Hamidur Rahman.
    - Women Bir Protik: Taramon Bibi and Dr. Sitara Begum.
 
+   </blockquote>
    </details>
 
 86. **পার্বত্য চট্টগ্রাম শান্তি চুক্তি কবে সম্পাদিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -2590,6 +2760,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (kha) 2 December 1997.** The Chittagong Hill Tracts (CHT) Peace Accord was signed on 2 December 1997 in Dhaka.
 
@@ -2612,6 +2783,7 @@
    | Bodies created | CHT Regional Council; Ministry of CHT Affairs (1998) |
    | UNESCO Peace Prize for the accord | Sheikh Hasina, 1998 (Houphouet-Boigny Peace Prize) |
 
+   </blockquote>
    </details>
 
 87. **কোন আরব দেশ বাংলাদেশকে প্রথম স্বীকৃতি দেয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -2625,6 +2797,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ga) Iraq.** Iraq was the first Arab country to recognise Bangladesh, on 8 July 1972.
 
@@ -2651,6 +2824,7 @@
    | Pakistan | 22 February 1974 |
    | Saudi Arabia and China | August 1975 |
 
+   </blockquote>
    </details>
 
 88. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -2664,6 +2838,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ga) 153.** The Constitution of Bangladesh has 153 articles, arranged in 11 parts.
 
@@ -2691,6 +2866,7 @@
    | Article 48 | President |
    | Article 72 | Summoning and dissolving Parliament |
 
+   </blockquote>
    </details>
 
 89. **মুক্তিযুদ্ধা তারামন বিবি যুদ্ধ করেছেন কোন সেক্টরে?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -2704,6 +2880,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (gha) Sector 11.** Taramon Bibi fought in Sector 11 during the 1971 Liberation War and received the *Bir Protik* gallantry title.
 
@@ -2728,6 +2905,7 @@
    | Other woman Bir Protik | Dr. Sitara Begum (Sector 2, field hospital) |
    | Sector 11 commanders | Abu Taher, then M. Hamidullah Khan |
 
+   </blockquote>
    </details>
 
 90. **বাংলাদেশের জাতীয় সংসদের অধিবেশন কে আহ্বান করেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -2741,6 +2919,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ga) the President.** Under Article 72 of the Constitution, the President summons (calls), prorogues (ends a session) and dissolves Parliament by public notice.
 
@@ -2767,6 +2946,7 @@
    | Election after dissolution | within 90 days |
    | Quorum | 60 members |
 
+   </blockquote>
    </details>
 
 91. **দহগ্রাম ছিটমহল কোন জেলায় অবস্থিত?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -2780,6 +2960,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ga) Lalmonirhat.** The Dahagram-Angarpota enclave is in Patgram upazila of Lalmonirhat district.
 
@@ -2804,6 +2985,7 @@
    | Bangladeshi enclaves that went to India | 51 |
    | Based on | Land Boundary Agreement 1974 (Mujib-Indira) and its 2011 protocol |
 
+   </blockquote>
    </details>
 
 92. **বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন হয় কোন তারিখে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
@@ -2816,6 +2998,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ka) 7 March 1973.** The first general election of the national Parliament of independent Bangladesh was held on 7 March 1973.
 
@@ -2838,6 +3021,7 @@
    | First Speaker | Muhammadullah (Constituent Assembly: Shah Abdul Hamid) |
    | Seats reserved for women (1st Parliament) | 15 |
 
+   </blockquote>
    </details>
 
 93. **খাদ্য নিরাপত্তার ক্ষেত্রে যে সকল বিষয় বিবেচনা করতে হয়-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
@@ -2850,6 +3034,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (gha) all three of the above.** Food security depends on food being available, people having the money to buy it, and its price being within reach — so all three listed points must be considered.
 
@@ -2878,6 +3063,7 @@
    | World Food Day | 16 October |
    | UN SDG on hunger | SDG 2: Zero Hunger |
 
+   </blockquote>
    </details>
 
 94. **ভারতের সাথে বাংলাদেশের সীমানা কত কিলোমিটার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -2890,6 +3076,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as per the exam key): (ka) 3,715 km.** Older Bangladeshi textbooks and guide books give the Bangladesh-India border as 3,715 km, and this is the answer the exam expected. Note that newer official figures are larger.
 
@@ -2921,6 +3108,7 @@
    | Bangladeshi districts on the Indian border | 30 |
    | Coastline (textbook) | 716 km |
 
+   </blockquote>
    </details>
 
 95. **প্রতিদিন বাংলাদেশে গড়ে কি পরিমাণ খাদ্যশস্য Consume হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -2933,6 +3121,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 1 lakh tonnes.** Bangladesh uses roughly 3.5 to 4 crore tonnes of food grain (mainly rice and wheat) a year, and that divided by 365 days is about 1 lakh tonnes per day.
 
@@ -2949,6 +3138,7 @@
    - Per-person rice intake was about 329 grams a day in the HIES 2022 survey (down from about 367 grams in 2016).
    - The Food Planning and Monitoring Unit (FPMU) of the Ministry of Food tracks these figures.
 
+   </blockquote>
    </details>
 
 96. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -2961,6 +3151,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) A constitutional post.** The office of the Comptroller and Auditor-General (CAG) is created by Article 127 of the Constitution of Bangladesh.
 
@@ -2984,6 +3175,7 @@
    - The CAG is appointed by the President.
    - The first CAG of Bangladesh was appointed on 11 May 1973.
 
+   </blockquote>
    </details>
 
 97. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চ ভাষণে অ্যাসেম্বলিতে বসার জন্য তৎকালীন সরকারকে কয়টি শর্ত দিয়েছিলেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -2996,6 +3188,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 4.** In his speech of 7 March 1971 at the Race Course (now Suhrawardy Udyan), Bangabandhu said he would join the National Assembly session only if four conditions were met.
 
@@ -3018,6 +3211,7 @@
    - UNESCO added the speech to its *Memory of the World* International Register on 30 October 2017.
    - The speech lasted about 18–19 minutes and had no written script.
 
+   </blockquote>
    </details>
 
 98. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান এ যাবৎ কতটি সংশোধনী হয়েছে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -3030,6 +3224,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 17.** By the exam date (September 2022), the Constitution of Bangladesh had been amended 17 times; the last one was the Seventeenth Amendment of 8 July 2018.
 
@@ -3054,6 +3249,7 @@
 
    - Amendment rule: Article 142.
 
+   </blockquote>
    </details>
 
 99. **বঙ্গবন্ধু কোথায় ঐতিহাসিক ছয় দফা পেশ করেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -3066,6 +3262,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Lahore.** Bangabandhu placed the historic Six-point demand at a national conference of the opposition parties in Lahore, West Pakistan, in February 1966.
 
@@ -3081,6 +3278,7 @@
    - The Agartala Conspiracy Case (1968) was filed against Bangabandhu after the Six-point movement.
    - The first point demanded a federal, parliamentary government; the second kept only defence and foreign affairs with the centre.
 
+   </blockquote>
    </details>
 
 100. **Who was the commander in chief of the mukti bahini?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -3094,6 +3292,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) M.A.G. Osmani.** General Muhammad Ataul Gani Osmani was the Commander-in-Chief of the Bangladesh Forces (the Mukti Bahini) during the Liberation War of 1971.
 
@@ -3115,6 +3314,7 @@
 
    - Osmani was not present at the Pakistani surrender on 16 December 1971; A.K. Khandker represented Bangladesh.
 
+   </blockquote>
    </details>
 
 101. **Total amount of budget of Bangladesh for FY 2022-2023 was-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -3128,6 +3328,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Tk 6,78,064 crore.** The national budget for FY 2022-23 was Tk 6,78,064 crore (about Tk 6.78 lakh crore).
 
@@ -3150,6 +3351,7 @@
    - FY 2022-23 targets: GDP growth 7.5%, revenue about Tk 4.33 lakh crore, deficit about 5.5% of GDP.
    - The first budget of Bangladesh (FY 1972-73) was Tk 786 crore, placed by Tajuddin Ahmad.
 
+   </blockquote>
    </details>
 
 102. **What is the current rank of Bangladesh of SDG?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -3163,6 +3365,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 104.** In the *Sustainable Development Report 2022* (published June 2022), Bangladesh ranked 104th out of 163 countries on the SDG Index.
 
@@ -3179,6 +3382,7 @@
    - Before the SDGs came the MDGs (8 goals, 2000–2015).
    - The SDG Index is not the HDI: the HDI (Human Development Index) is published by UNDP.
 
+   </blockquote>
    </details>
 
 103. **The span of the Padma bridge are-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -3192,6 +3396,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 41.** The Padma Multipurpose Bridge has 41 spans that rest on 42 pillars, giving a total length of 6.15 km.
 
@@ -3209,6 +3414,7 @@
    - Opened 25 June 2022; joins Mawa (Munshiganj) with Janjira (Shariatpur).
    - It connects the south-western districts with Dhaka.
 
+   </blockquote>
    </details>
 
 104. **Install capacity of payra-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -3222,6 +3428,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1320 MW.** The Payra coal-fired power plant in Patuakhali has two units of 660 MW each, so its installed capacity is 1320 MW.
 
@@ -3243,6 +3450,7 @@
 
    - Payra was the first ultra-supercritical coal plant of Bangladesh.
 
+   </blockquote>
    </details>
 
 105. **When china did recognized Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
@@ -3256,6 +3464,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1975.** China recognised Bangladesh on 31 August 1975, a few weeks after the political change of 15 August 1975.
 
@@ -3280,6 +3489,7 @@
 
    - China used its first-ever UN Security Council veto (1972) against Bangladesh's UN membership; Bangladesh joined the UN on 17 September 1974.
 
+   </blockquote>
    </details>
 
 106. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -3293,6 +3503,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Meherpur.** The cabinet of the Mujibnagar Government took its oath on 17 April 1971 in a mango grove at Baidyanathtala, in Meherpur (now Mujibnagar Upazila, Meherpur district).
 
@@ -3309,6 +3520,7 @@
    - Members: President Bangabandhu, Acting President Syed Nazrul Islam, PM Tajuddin Ahmad, Finance M. Mansur Ali, Home and Relief A.H.M. Qamaruzzaman, Foreign Affairs Khondaker Mostaq Ahmad.
    - Commander-in-Chief: M.A.G. Osmani.
 
+   </blockquote>
    </details>
 
 107. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
@@ -3322,6 +3534,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2.** During the Liberation War of 1971, Dhaka fell inside Sector 2, which was commanded first by Major Khaled Mosharraf and later by Major A.T.M. Haider.
 
@@ -3346,6 +3559,7 @@
    | 10 | Naval (coastal and inland waters) | No fixed commander |
    | 11 | Mymensingh, Tangail, Kurigram | Abu Taher, then M. Hamidullah Khan |
 
+   </blockquote>
    </details>
 
 108. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
@@ -3359,6 +3573,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1955.** The first natural gas field of the country was discovered at Haripur, Sylhet, in 1955.
 
@@ -3379,6 +3594,7 @@
    | First commercial gas supply | Chhatak Cement Factory (1960) |
    | State company for exploration | BAPEX |
 
+   </blockquote>
    </details>
 
 109. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
@@ -3392,6 +3608,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) W.A.S. Ouderland.** William A. S. Ouderland, a Dutch-born Australian, is the only foreign national to receive the *Bir Protik* award for the Liberation War of 1971.
 
@@ -3414,6 +3631,7 @@
    - Only two women received Bir Protik: Taramon Bibi and Dr. Sitara Begum.
    - Ouderland is the only foreigner with a gallantry award for 1971.
 
+   </blockquote>
    </details>
 
 110. **When established Bangladesh Rapid Action Battalion (RAB)?** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
@@ -3421,6 +3639,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 2004.** The Rapid Action Battalion (RAB) was formed on 26 March 2004 and began operations on 14 April 2004.
 
@@ -3434,6 +3653,7 @@
    - Predecessor: Rapid Action Team (RAT), 2003.
    - In December 2021 the USA placed sanctions on RAB and some of its officers over human rights abuses.
 
+   </blockquote>
    </details>
 
 111. **যুক্তরাষ্ট্রের নিউইয়র্কে কনসার্ট ফর বাংলাদেশ কে এরেঞ্জ করেন?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -3441,6 +3661,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Pandit Ravi Shankar (together with George Harrison).** The idea came from Ravi Shankar, and his friend George Harrison of the Beatles organised and led the *Concert for Bangladesh* on 1 August 1971 at Madison Square Garden, New York.
 
@@ -3456,12 +3677,14 @@
    - Ali Akbar Khan (sarod) also played with Ravi Shankar.
    - It is called the first big charity rock concert of its kind; a live album and a film followed.
 
+   </blockquote>
    </details>
 
 112. **একুশে ফেব্রুয়ারিকে কখন আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করা হয়? **Ans: ১৯৯৯ সারে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 1999.** UNESCO declared 21 February as International Mother Language Day on 17 November 1999, at its 30th General Conference in Paris.
 
@@ -3476,12 +3699,14 @@
    - Martyrs of 1952 include Salam, Barkat, Rafiq, Jabbar and Shafiur.
    - The International Mother Language Institute is in Dhaka.
 
+   </blockquote>
    </details>
 
 113. **বাংলাদেশের ও মায়ানমার পৃথককারী নদী কোনটি? **Ans: নাফ**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: The Naf River.** The Naf River separates Bangladesh from Myanmar in the far south-east, beside Teknaf in Cox's Bazar district.
 
@@ -3495,12 +3720,14 @@
    - Bangladesh shares borders with only two countries: India (about 4,156 km) and Myanmar.
    - The Bangladesh–Myanmar sea boundary was settled by ITLOS in 2012.
 
+   </blockquote>
    </details>
 
 114. **বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ কখন পাকিস্তান থেকে বাংলাদেশ ফিরিয়ে আনা হয়? **Ans: ২০০৬ সালে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 2006.** The remains of Bir Sreshtho Flight Lieutenant Matiur Rahman were brought back from Karachi, Pakistan, on 24 June 2006 and reburied at the Martyred Intellectuals Graveyard in Mirpur, Dhaka, with full state honours.
 
@@ -3523,12 +3750,14 @@
    - Hamidur Rahman's remains were brought back from India in 2007.
    - Seven people received Bir Sreshtho.
 
+   </blockquote>
    </details>
 
 115. **বাংলাদেশকে কোন আরব দেশ প্রথম স্বীকৃতি দেয়? **Ans: ইরাক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Iraq.** Iraq became the first Arab country to recognise Bangladesh, on 8 July 1972.
 
@@ -3547,12 +3776,14 @@
    | First Western power | United Kingdom | 4 February 1972 |
    | First South-East Asian country | Burma (Myanmar) | 13 January 1972 |
 
+   </blockquote>
    </details>
 
 116. **২০২১ সালে GDP প্রবৃদ্ধির হার কত? **Ans: ৬.৯৪%**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 6.94%.** The final estimate of the Bangladesh Bureau of Statistics (BBS) puts GDP growth in FY 2020-21 at 6.94%.
 
@@ -3566,12 +3797,14 @@
    - GDP base year was changed from 2005-06 to **2015-16** in 2021.
    - Provisional estimates come first; final estimates are published about a year later, so figures change.
 
+   </blockquote>
    </details>
 
 117. **বাংলাদেশের সর্বোচ্চ বেসামরিক পুরস্কার কোনটি? **Ans: স্বাধীনতা পুরস্কার**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Independence Award (Swadhinata Puroskar).** It is the highest civilian (non-military) state award of Bangladesh.
 
@@ -3590,6 +3823,7 @@
 
    - The Independence Award is given by the Cabinet Division; Ekushey Padak by the Ministry of Cultural Affairs.
 
+   </blockquote>
    </details>
 
 118. **বাংলাদেশের প্রথম ন্যানো স্যাটেলাইটের নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -3597,6 +3831,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: BRAC Onnesha.** BRAC Onnesha was the first nanosatellite of Bangladesh, sent to space in June 2017.
 
@@ -3610,6 +3845,7 @@
    - Bangladesh became the 57th country to own a satellite with Bangabandhu-1.
    - BRAC Onnesha's builders: Abdulla Hil Kafi, Maisun Ibn Monowar and Raihana Shams Islam Antara.
 
+   </blockquote>
    </details>
 
 119. **তারামন বিবি কোন সেক্টরে যুদ্ধ করেছে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -3617,6 +3853,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Sector 11.** Bir Protik Taramon Bibi fought in the Liberation War under Sector 11, led by sector commander Major Abu Taher.
 
@@ -3632,6 +3869,7 @@
    - Sector 11 commanders: Abu Taher (wounded in November 1971), then Squadron Leader M. Hamidullah Khan.
    - Bir Protik is the fourth-highest gallantry award; 426 people received it.
 
+   </blockquote>
    </details>
 
 120. **পাকিস্তান কবে শেখ মুজিবুর রহমানকে কারাগার থেকে মুক্তি দেয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -3639,6 +3877,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 8 January 1972.** Pakistan released Bangabandhu Sheikh Mujibur Rahman from prison on 8 January 1972, and he flew to London the same day.
 
@@ -3652,6 +3891,7 @@
    - Homecoming Day: 10 January 1972.
    - Took oath as Prime Minister: 12 January 1972.
 
+   </blockquote>
    </details>
 
 121. **বঙ্গবন্ধু স্যাটেলাইট-১ কত তারিখে উৎক্ষেপন করা হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -3659,6 +3899,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 12 May 2018 (Bangladesh time).** Bangabandhu Satellite-1 was launched on a SpaceX Falcon 9 rocket from the Kennedy Space Center, Florida, USA.
 
@@ -3673,6 +3914,7 @@
    - Ground stations: Gazipur (main) and Betbunia, Rangamati.
    - Bangladesh became the 57th country with its own satellite.
 
+   </blockquote>
    </details>
 
 122. **বঙ্গবন্ধু স্যাটেলাইট এর ট্রান্সপন্ডার সংখ্যা কতটি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -3680,6 +3922,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 40 transponders.** Bangabandhu Satellite-1 carries 40 transponders: 26 in the Ku-band and 14 in the C-band.
 
@@ -3699,6 +3942,7 @@
    | Operator | Bangladesh Satellite Company Limited (BSCL) |
    | Expected life | about 15 years |
 
+   </blockquote>
    </details>
 
 123. **MNP সার্ভিস BTRC কবে প্রণয়ন করে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -3706,6 +3950,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 2017 (the year usually keyed), but read the timeline below.** In Bangladesh, the work on Mobile Number Portability (MNP) moved in steps from 2016 to 2018, and BTRC handed out the MNP licence in 2017.
 
@@ -3730,6 +3975,7 @@
    | Regulator | BTRC (formed 2002 under the Telecommunication Act 2001) |
    | Rule | You must wait 90 days before switching again |
 
+   </blockquote>
    </details>
 
 124. **বাংলাদেশ কবে SAE-ME-WE এর সদস্য হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -3737,6 +3983,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 21 May 2006.** On that day Bangladesh formally started using the **SEA-ME-WE 4** undersea cable. The landing station at Jhilongja in Cox's Bazar was inaugurated that day.
 
@@ -3755,6 +4002,7 @@
    - The company that runs the cables: **BSCPLC** (Bangladesh Submarine Cables PLC), formed in 2008. Its old name was BSCCL.
    - Bangladesh's first satellite: **Bangabandhu Satellite-1**, launched 12 May 2018.
 
+   </blockquote>
    </details>
 
 125. **বাংলাদেশে প্রধান নির্বাচন কমিশনার নিয়োগ দেন কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -3767,6 +4015,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) রাষ্ট্রপতি (the President).** Article 118 of the Constitution of Bangladesh says the President appoints the Chief Election Commissioner (CEC) and the other Election Commissioners.
 
@@ -3786,6 +4035,7 @@
    - The first search committee was formed in 2012; the first one under a law was formed on 5 February 2022.
    - The President also appoints the Chief Justice, the Attorney General and the Comptroller and Auditor General.
 
+   </blockquote>
    </details>
 
 126. **বঙ্গবন্ধু শেখ মুজিবুর রহমানকে কবে জাতির জনক ঘোষণা করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -3798,6 +4048,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ০৩ই মার্চ ১৯৭১ (3 March 1971).** On this day, at a mass rally at Paltan Maidan in Dhaka, the student leaders read out the "Manifesto of Independence" (স্বাধীনতার ইশতেহার), which named Sheikh Mujibur Rahman the Father of the Nation (জাতির পিতা).
 
@@ -3820,6 +4071,7 @@
    | 26 Mar 1971 | Declaration of independence |
    | 10 Jan 1972 | Return to independent Bangladesh |
 
+   </blockquote>
    </details>
 
 127. **কোনটি মায়ানমার-বাংলাদেশের অভিন্ন নদী নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -3832,6 +4084,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) কর্ণফুলী (Karnaphuli).** Karnaphuli is not a Bangladesh–Myanmar common river. It starts in the Lushai Hills of **Mizoram, India**, and flows through Rangamati and Chattogram into the Bay of Bengal.
 
@@ -3850,6 +4103,7 @@
    - **Karnaphuli:** origin Mizoram (Lushai Hills); Kaptai dam and Kaptai lake are on it; Chattogram port sits on it; the Bangabandhu tunnel runs under it.
    - **Halda** (Chattogram) rises and ends inside Bangladesh and is a natural carp breeding ground.
 
+   </blockquote>
    </details>
 
 128. **কত তারিখে বাংলাদেশের সংবিধান কার্যকর হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -3862,6 +4116,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ১৬ ডিসেম্বর ১৯৭২.** The Constitution of Bangladesh came into effect on 16 December 1972, the first anniversary of Victory Day.
 
@@ -3884,6 +4139,7 @@
    | Hand-written by | A.K.M. Abdur Rouf |
    | Size | 11 parts, 153 articles |
 
+   </blockquote>
    </details>
 
 129. **বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর এর কবর কোন জেলায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
@@ -3896,6 +4152,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) চাঁপাইনবাবগঞ্জ (Chapainawabganj).** Bir Sreshtho Captain Mohiuddin Jahangir is buried in the premises of the historic **Choto Sona Masjid** at Shibganj in Chapainawabganj.
 
@@ -3917,6 +4174,7 @@
    | Hamidur Rahman | Army | Mirpur Martyred Intellectuals' Graveyard (brought from Tripura, 2007) |
    | Matiur Rahman | Air Force | Mirpur Martyred Intellectuals' Graveyard (brought from Karachi, 2006) |
 
+   </blockquote>
    </details>
 
 130. **স্বাধীনতার সুবর্ণজয়ন্তীর লোগোর নকশা করেন কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -3929,6 +4187,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer as keyed: (গ) সব্যসাচী হাজরা (Sabyasachi Hazra).** Question banks credit the artist Sabyasachi Hazra with the logo of the Golden Jubilee of Independence (স্বাধীনতার সুবর্ণজয়ন্তী).
 
@@ -3947,6 +4206,7 @@
    - Bangladesh got final UN approval to graduate from LDC status on 24 November 2021, during the jubilee year.
    - 50 years of Victory: 16 December 2021.
 
+   </blockquote>
    </details>
 
 131. **বাংলাদেশের সর্বাধিক বৈদেশিক মুদ্রা অর্জনকারী শিল্প কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -3959,6 +4219,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) তৈরী পোশাক (ready-made garments).** The ready-made garments (RMG) sector earns more foreign currency from exports than any other industry in Bangladesh, about 81–84% of total export income.
 
@@ -3977,6 +4238,7 @@
    - Garment trade body: **BGMEA** (woven) and **BKMEA** (knitwear).
    - Remittance (money sent by workers abroad) is the other big source of foreign currency, but it is not an industry.
 
+   </blockquote>
    </details>
 
 132. **২০২০-২০২১ অর্থবছরে বাংলাদেশের মাথাপিছু আয় মার্কিন ডলারে কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -3989,6 +4251,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ২২২৭.** For FY2020-21, the Bangladesh Bureau of Statistics (BBS) gave the per capita income as **US$2,227** (provisional estimate, May 2021).
 
@@ -4013,6 +4276,7 @@
    - Base year changed from **2005-06 to 2015-16** in 2021.
    - In 2021, Bangladesh's per capita income passed India's.
 
+   </blockquote>
    </details>
 
 133. **কাপাসিয়া মডেল কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -4025,6 +4289,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) মাতৃত্বমৃত্যু কমানোর সফল মডেল (a successful model for cutting maternal deaths).** The "Kapasia model" is a way of caring for pregnant women, started in Kapasia upazila of Gazipur, that brought maternal deaths there close to zero.
 
@@ -4047,6 +4312,7 @@
    - Bangladesh got the UN **MDG Award** in 2010 for cutting child mortality.
    - SDG target 3.1: maternal mortality below **70 per 100,000** live births by 2030.
 
+   </blockquote>
    </details>
 
 134. **বাংলাদেশে বর্তমানে বিদ্যুৎ উৎপাদন ক্ষমতা কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -4059,6 +4325,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ২২ হাজার মেগাওয়াট (about 22,000 MW).** At the time of this 2022 exam, Bangladesh's grid-connected power generation capacity was about **22,000 megawatts**.
 
@@ -4078,6 +4345,7 @@
    - **Payra** (Patuakhali): 1,320 MW coal plant; **Rampal** (Bagerhat): 1,320 MW coal plant.
    - Power sector regulator: **BERC**; main generator/buyer: **BPDB**.
 
+   </blockquote>
    </details>
 
 135. **বেসরকারি বিল কাকে বলে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -4090,6 +4358,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) সংসদ সদস্যদের উত্থাপিত বিল.** A private member's bill (বেসরকারি বিল) is a bill introduced by a Member of Parliament who is **not a minister**.
 
@@ -4112,6 +4381,7 @@
    - **Money bill:** defined in Article 81; under Article 82 it can be introduced only on the President's recommendation.
    - Rules for procedure come from the **Rules of Procedure** of the Jatiya Sangsad (under Article 75).
 
+   </blockquote>
    </details>
 
 136. **২০২১ সাল থেকে বাংলাদেশ সরকার নতুন কোন পদক প্রদান করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -4124,6 +4394,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার (Bangamata Begum Fazilatunnesa Mujib award).** The government introduced this award in 2021 to honour women's contributions to the nation.
 
@@ -4144,6 +4415,7 @@
    | Bangamata Padak | For women, first given 8 August 2021 |
    | Begum Rokeya Padak | For women's advancement, given on 9 December |
 
+   </blockquote>
    </details>
 
 137. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান দিবস কত তারিখ?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
@@ -4157,6 +4429,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ৪ নভেম্বর.** Constitution Day of Bangladesh is 4 November, because the Constituent Assembly adopted the constitution on 4 November 1972.
 
@@ -4177,6 +4450,7 @@
    | In force | 16 December 1972 |
    | Four fundamental principles | Nationalism, socialism, democracy, secularism |
 
+   </blockquote>
    </details>
 
 138. **বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
@@ -4190,6 +4464,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) পাবনা (Pabna).** The Bangladesh Sugarcrop Research Institute (BSRI) has its head office at **Ishwardi in Pabna** district.
 
@@ -4215,6 +4490,7 @@
    | Livestock (BLRI) | Savar, Dhaka |
    | Wheat and Maize (BWMRI) | Dinajpur |
 
+   </blockquote>
    </details>
 
 139. **তেভাগা আন্দোলনের নেত্রী?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
@@ -4228,6 +4504,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ইলা মিত্র (Ila Mitra).** Ila Mitra led the Tebhaga peasant movement among the Santal and other peasants at **Nachole** in Chapainawabganj, so people called her *Nacholer Rani* (Queen of Nachole).
 
@@ -4246,6 +4523,7 @@
    - Ila Mitra's title: **Nacholer Rani** / Rani Ma.
    - Other peasant movements: Indigo revolt (1859–60), Faraizi movement (Haji Shariatullah), Titumir's Bansher Kella (1831).
 
+   </blockquote>
    </details>
 
 140. **রাতারগুল কোন ধরণের বন?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -4258,6 +4536,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) জলাবন (swamp forest).** Ratargul in Sylhet is a **freshwater swamp forest**, famous as the main swamp forest of Bangladesh.
 
@@ -4280,6 +4559,7 @@
    | Kaptai lake (Rangamati) | Largest artificial lake |
    | Lawachara (Moulvibazar) | Rain forest, national park |
 
+   </blockquote>
    </details>
 
 141. **ছয়দফা কতসালে প্রস্তাব করা হয়?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -4292,6 +4572,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) ১৯৬৬.** Sheikh Mujibur Rahman put forward the Six-Point demand in **February 1966** in Lahore.
 
@@ -4315,6 +4596,7 @@
    | 1970 | General election |
    | 1971 | Liberation War |
 
+   </blockquote>
    </details>
 
 142. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -4327,6 +4609,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer as keyed: (গ) মেঘনা (Meghna).** School textbooks and most question banks give the Meghna as Bangladesh's longest river (and also its widest). The answer depends on how length is measured, so read the note below.
 
@@ -4347,6 +4630,7 @@
    - Padma + Jamuna meet at **Goalundo (Rajbari)**; Padma + Meghna meet at **Chandpur**.
    - River that rises and ends inside Bangladesh: **Halda**.
 
+   </blockquote>
    </details>
 
 143. **Who is the Chairman of BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
@@ -4359,6 +4643,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Shah Md. Imdadul Haque.** At the time of this 2022 exam, Shah Md. Imdadul Haque was the Chairman of BCIC (Bangladesh Chemical Industries Corporation).
 
@@ -4375,6 +4660,7 @@
    - Main products: urea and other fertilisers, paper, cement, glass, sanitaryware.
    - Other corporations under the same ministry: **BSFIC** (sugar and food), **BSEC** (steel and engineering).
 
+   </blockquote>
    </details>
 
 144. **Bangladesh Chemical Industries Corporation (BCIC), fully owned by the Gob, was established in ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
@@ -4387,6 +4673,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 1st July, 1976.** BCIC (Bangladesh Chemical Industries Corporation) was established on **1 July 1976** by a Presidential Order.
 
@@ -4410,6 +4697,7 @@
    - Today: about **18** enterprises under its control (11 running), including **7 fertiliser factories** (5 urea, 1 DAP, 1 TSP).
    - Ministry: **Industries**; head office: BCIC Bhaban, Motijheel.
 
+   </blockquote>
    </details>
 
 145. **How many enterprise under BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
@@ -4422,6 +4710,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer as keyed: (ঘ) none of a, b and c.** Around the time of this 2022 exam, BCIC's own profile said it ran **13** large and medium industrial enterprises, which matches none of 11, 17 or 23.
 
@@ -4443,6 +4732,7 @@
    | Enterprises (BCIC profile) | 13 + 10 joint ventures |
    | Fertiliser factories | 7 (5 urea, 1 DAP, 1 TSP) |
 
+   </blockquote>
    </details>
 
 146. **How much number of enterprise of BCIC at founded period?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
@@ -4455,6 +4745,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 88.** When BCIC was founded in 1976, it started with **88** industrial enterprises under its control.
 
@@ -4473,6 +4764,7 @@
    - Fertiliser factories: **7** (5 urea, 1 DAP, 1 TSP).
    - BCIC has posted losses in most years since the 1990s, mainly because of gas shortages and old machinery.
 
+   </blockquote>
    </details>
 
 147. **Number of fertilize enterprise of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
@@ -4485,6 +4777,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 5.** BCIC runs **5 urea fertiliser factories**, and this is the number the question expects.
 
@@ -4510,6 +4803,7 @@
    - Total BCIC fertiliser units: **7** (5 urea + TSP + DAP).
    - Joint-venture urea plant with foreign partners: **KAFCO** (Karnaphuli Fertilizer Company), Chattogram.
 
+   </blockquote>
    </details>
 
 148. **The number of board of director of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
@@ -4522,6 +4816,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer as keyed: (ঘ) 7.** The question bank says BCIC's board of directors has **7** members: the chairman and the directors who head its main divisions.
 
@@ -4537,6 +4832,7 @@
    - Controlling ministry: **Ministry of Industries**.
    - Each BCIC factory is run as a company with its own managing director, under the BCIC board.
 
+   </blockquote>
    </details>
 
 149. **The Most Loss making enterprise of BCIC in 2020–2021 is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
@@ -4549,6 +4845,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer as keyed: (গ) Karnophuli Paper Mills Ltd.** The question bank names Karnaphuli Paper Mills (KPM) as BCIC's most loss-making enterprise in 2020–21. Read the note below, because the evidence is mixed.
 
@@ -4568,6 +4865,7 @@
    - BCIC's largest loss so far: about **Tk 913 crore** in FY2023-24.
    - Main cause of urea-factory losses: **gas shortage**.
 
+   </blockquote>
    </details>
 
 150. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -4580,6 +4878,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) February 5, 1966.** On 5 February 1966, at the opposition parties' national conference in **Lahore**, Sheikh Mujibur Rahman placed the historic Six-Point demand before the subject committee.
 
@@ -4604,6 +4903,7 @@
 
    Other facts: called the **Magna Carta of the Bengalis**; **7 June** is Six-Point Day (1966 strike).
 
+   </blockquote>
    </details>
 
 151. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -4616,6 +4916,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 20.10 km.** When the question was set (2021), Dhaka's first metro line, MRT Line-6, was planned to run 20.10 km from Uttara to Motijheel.
 
@@ -4638,6 +4939,7 @@
    | Operator | Dhaka Mass Transit Company Limited (DMTCL) |
    | First section opened | Uttara–Agargaon, December 2022 |
 
+   </blockquote>
    </details>
 
 152. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -4650,6 +4952,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Falgun.** In the revised Bangla calendar of 2019, Falgun normally has 29 days and gets one extra day (30 days) in a leap year.
 
@@ -4668,6 +4971,7 @@
    - After the revision: 21 February = 8 Falgun, 26 March = 12 Chaitra, 16 December = 1 Poush.
    - The Bangla year (Bangabda) is traced to Mughal Emperor Akbar's reform of the harvest-tax calendar.
 
+   </blockquote>
    </details>
 
 153. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -4680,6 +4984,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Shaesta Khan.** The Sat Gumbad (seven-domed) Mosque in Mohammadpur, Dhaka, is a Mughal mosque of about 1680, built during Shaista Khan's rule as Subahdar (governor) of Bengal.
 
@@ -4701,6 +5006,7 @@
 
    - Shaista Khan's rule is remembered for cheap rice: 8 maunds for one taka.
 
+   </blockquote>
    </details>
 
 154. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -4713,6 +5019,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1991.** Bangladesh moved decisively to a *free market economy* in 1991, when the newly elected government launched wide economic reforms.
 
@@ -4729,6 +5036,7 @@
    - Main reform tools: lower tariffs, end of import quotas, privatisation of state firms, more room for private banks.
    - Reforms were linked to IMF and World Bank *structural adjustment* lending (loans given on condition of policy changes).
 
+   </blockquote>
    </details>
 
 155. **Who was the first English translator of Bangladesh national anthem?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -4741,6 +5049,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Syed Ali Ahsan.** Professor Syed Ali Ahsan, a poet and scholar, made the English translation of "Amar Sonar Bangla" that is used as the official English version.
 
@@ -4759,6 +5068,7 @@
    - Tagore wrote the national anthems of both Bangladesh and India.
    - National flag's final design: Kamrul Hasan.
 
+   </blockquote>
    </details>
 
 156. **Which one was the Naval Sector in the liberation war of Bangladesh?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -4771,6 +5081,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10.** Sector 10 was the naval sector of the 1971 Liberation War, made up of naval commandos who attacked ships and ports along the coast and inland rivers.
 
@@ -4797,6 +5108,7 @@
    - Total sectors: 11.
    - Naval commando operation: Operation Jackpot (August 1971).
 
+   </blockquote>
    </details>
 
 157. **Which project of Bangladesh is related to the concept of “One city Two Towns”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -4809,6 +5121,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Karnaphuli River tunnel.** The tunnel under the Karnaphuli River was planned to join Chattogram city with the Anwara side across the river, so that both banks grow like "one city, two towns", following the model of Shanghai in China.
 
@@ -4828,6 +5141,7 @@
    | Dhaka Metro Rail (MRT Line-6) | First section opened December 2022 |
    | Kuril Flyover | Dhaka; opened 2013 |
 
+   </blockquote>
    </details>
 
 158. **Recently HPM record award at UN for ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -4840,6 +5154,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) SDG.** "HPM" stands for Honourable Prime Minister. In September 2021, Prime Minister Sheikh Hasina received the **SDG Progress Award** for Bangladesh's progress on the Sustainable Development Goals.
 
@@ -4862,12 +5177,14 @@
    - SDGs: 17 goals, 169 targets, deadline 2030.
    - MDGs: 8 goals, 2000–2015.
 
+   </blockquote>
    </details>
 
 159. **In which district the ‘Tin Bigha Corridor’ is located?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Lalmonirhat.** The Tin Bigha Corridor lies at Patgram upazila of Lalmonirhat district. It links mainland Bangladesh with the Dahagram–Angarpota enclave.
 
@@ -4882,12 +5199,14 @@
    - Enclave exchange under the Land Boundary Agreement took effect in 2015: 111 Indian enclaves went to Bangladesh and 51 Bangladeshi enclaves went to India; Dahagram–Angarpota stayed with Bangladesh.
    - Burimari land port is also in Patgram, Lalmonirhat.
 
+   </blockquote>
    </details>
 
 160. **Which Bangladeshi has been awarded the ‘Padma Bhushan 2020’ by the government of India?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Syed Muazzem Ali.** India gave the Padma Bhushan 2020 to Syed Muazzem Ali, Bangladesh's former High Commissioner to India, *posthumously* (after his death).
 
@@ -4906,12 +5225,14 @@
    - Padma Shri 2020: Bangladeshi archaeologist Enamul Haque, in the same year's list.
    - Gandhi Peace Prize 2020 (announced 2021): Bangabandhu Sheikh Mujibur Rahman, posthumously.
 
+   </blockquote>
    </details>
 
 161. **According to WEF’s (World Economic forum) Global Gender Gap Report. what is the ranking of Bangladesh in South Asia?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: First (1st) in South Asia.** In the WEF Global Gender Gap Report 2021 (the latest report at the time of this October 2021 exam), Bangladesh ranked 65th out of 156 countries and was the top-ranked country in South Asia.
 
@@ -4930,6 +5251,7 @@
    - The four sub-indexes: economic participation, education, health and survival, political empowerment.
    - Rankings change each year, so always check which year's report the question means.
 
+   </blockquote>
    </details>
 
 162. **বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন কখন হয়?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -4942,6 +5264,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 7 March 1973.** The first general election to the Jatiya Sangsad (national parliament) of independent Bangladesh was held on 7 March 1973.
 
@@ -4962,6 +5285,7 @@
    | First Speaker of the Jatiya Sangsad | Mohammad Mohammadullah |
    | First Chief Election Commissioner | Justice Md. Idris |
 
+   </blockquote>
    </details>
 
 163. **কত সালে আওয়ামী লীগের ৬দফা পেশ করা হয়েছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -4974,6 +5298,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1966.** Sheikh Mujibur Rahman placed the Six-Point demand at a conference of opposition parties in Lahore in February 1966.
 
@@ -4994,6 +5319,7 @@
    | Agartala Conspiracy Case | 1968 |
    | Students' 11-point programme, Mass Uprising | 1969 |
 
+   </blockquote>
    </details>
 
 164. **নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -5006,6 +5332,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Article 22.** Article 22 of the Constitution of Bangladesh says the State shall ensure the separation of the judiciary from the executive organs of the State.
 
@@ -5032,6 +5359,7 @@
    - Part II (Articles 8–25): Fundamental Principles of State Policy.
    - Part III (Articles 26–47A): Fundamental Rights.
 
+   </blockquote>
    </details>
 
 165. **১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের কি প্রতীক ছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -5044,6 +5372,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Boat (Nouka).** In the 1954 East Bengal provincial election, the United Front (Jukta Front) fought with the boat as its election symbol.
 
@@ -5061,6 +5390,7 @@
    - Result: 223 of 237 Muslim seats for the Front; 9 for the Muslim League.
    - Chief Minister: A.K. Fazlul Huq. The central government dismissed his ministry within about two months.
 
+   </blockquote>
    </details>
 
 166. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -5073,6 +5403,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16 December 1972.** The Constitution of Bangladesh was adopted by the Constituent Assembly on 4 November 1972 and came into force on 16 December 1972, the first anniversary of Victory Day.
 
@@ -5094,6 +5425,7 @@
    | Parts / articles | 11 parts, 153 articles |
    | Supremacy of constitution | Article 7 |
 
+   </blockquote>
    </details>
 
 167. **বঙ্গবন্ধু আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কতজন?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -5106,6 +5438,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 35.** The Agartala Conspiracy Case named 35 accused, with Sheikh Mujibur Rahman as accused number one.
 
@@ -5122,6 +5455,7 @@
    - Case withdrawn, Mujib released: 22 February 1969.
    - Next day, 23 February 1969: Sheikh Mujib was given the title "Bangabandhu".
 
+   </blockquote>
    </details>
 
 168. **আইন প্রণয়নের ক্ষমতা-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -5134,6 +5468,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Jatiya Sangsad (National Parliament).** Article 65 of the constitution vests the legislative powers of the Republic in Parliament, known as the House of the Nation (Jatiya Sangsad).
 
@@ -5156,6 +5491,7 @@
    - Total seats: 300 general + 50 reserved for women = 350.
    - Parliament is unicameral (one house).
 
+   </blockquote>
    </details>
 
 169. **পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -5168,6 +5504,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1997.** The Chittagong Hill Tracts Peace Accord was signed on 2 December 1997.
 
@@ -5184,6 +5521,7 @@
    - Prime Minister Sheikh Hasina received the UNESCO Félix Houphouët-Boigny Peace Prize for this accord.
    - Ministry of CHT Affairs was created after the accord.
 
+   </blockquote>
    </details>
 
 170. **বাংলাদেশের প্রথম স্বাধীন নবাব কে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -5196,6 +5534,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Murshid Quli Khan.** Murshid Quli Khan is regarded as the first independent Nawab of Bengal, because he ruled Bengal in practice free from the Mughal emperor's control.
 
@@ -5212,6 +5551,7 @@
    - Nawab line: Murshid Quli Khan → Shujauddin → Sarfaraz Khan → Alivardi Khan → Sirajuddaula.
    - First Sultan to unite all Bengal: Shamsuddin Ilyas Shah ("Shah-i-Bangalah").
 
+   </blockquote>
    </details>
 
 171. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -5224,6 +5564,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 17.** Article 17 of the Constitution of Bangladesh directs the State to build a uniform, mass-oriented, universal system of education and to give free and compulsory education to all children up to a level set by law.
 
@@ -5249,6 +5590,7 @@
    - Part II (Articles 8–25): Fundamental Principles — not enforceable in court.
    - Part III (Articles 26–47A): Fundamental Rights — enforceable in court.
 
+   </blockquote>
    </details>
 
 172. **The mosque of Binot Bibi is located at -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -5261,6 +5603,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Dhaka.** The Binat Bibi (Bakht Binat's) Mosque stands at Narinda in Old Dhaka and is the oldest surviving mosque in Dhaka city.
 
@@ -5281,6 +5624,7 @@
    | Star Mosque (Tara Masjid) | Armanitola, Dhaka | Decorated with star motifs |
    | Baitul Mukarram | Dhaka | National mosque |
 
+   </blockquote>
    </details>
 
 173. **The total border district of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -5293,6 +5637,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 32.** Thirty-two districts of Bangladesh lie on an international border: 30 touch India and 3 touch Myanmar.
 
@@ -5315,6 +5660,7 @@
    | Indian states on the border | 5: West Bengal, Assam, Meghalaya, Tripura, Mizoram |
    | Longest border with an Indian state | West Bengal |
 
+   </blockquote>
    </details>
 
 174. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -5327,6 +5673,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Sabyasachi Hazra.** The official logo of Mujib Borsho (the birth centenary year of Bangabandhu) was designed by the artist Sabyasachi Hazra.
 
@@ -5344,6 +5691,7 @@
    - Official website: mujib100.gov.bd, made by the ICT Division.
    - UNESCO's 40th General Conference agreed to celebrate the centenary jointly with Bangladesh.
 
+   </blockquote>
    </details>
 
 175. **Name of the bank established under Bangladesh Police Welfare Trust-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -5356,6 +5704,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Community Bank Bangladesh Limited.** Community Bank Bangladesh Limited is the bank sponsored by the Bangladesh Police Kallyan (Welfare) Trust. (The option prints the name slightly out of order, but it clearly means this bank.)
 
@@ -5375,6 +5724,7 @@
    | Ansar-VDP Unnayan Bank | Ansar and VDP |
    | Probashi Kallyan Bank | For expatriate (migrant) workers |
 
+   </blockquote>
    </details>
 
 176. **Which sector has the largest contribution in GDP of Bangladesh** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -5387,6 +5737,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Industry.** Among the four options, industry makes the largest contribution to Bangladesh's GDP (about 35% in FY2020-21). The service sector is bigger still (about 53%), but it is not listed.
 
@@ -5410,6 +5761,7 @@
    - Largest employer: agriculture (about 40% of workers).
    - GDP figures are published by the Bangladesh Bureau of Statistics (BBS).
 
+   </blockquote>
    </details>
 
 177. **Dhaka was the under the sector in liberation war.** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -5422,6 +5774,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2.** Dhaka city fell under Sector 2 during the 1971 Liberation War.
 
@@ -5447,6 +5800,7 @@
    - Crack Platoon (Dhaka urban guerrillas): Sector 2.
    - Brigade-size forces: Z Force (Ziaur Rahman), K Force (Khaled Mosharraf), S Force (K.M. Shafiullah).
 
+   </blockquote>
    </details>
 
 178. **বাংলাদেশে কোন তারিখ হতে আনুষ্ঠানিকভাবে কোভিড-১৯ এর টিকাদার কর্মসূচী চালু হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -5459,6 +5813,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) 27 January 2021.** Bangladesh formally started its COVID-19 vaccination programme on 27 January 2021, when a nurse at Kurmitola General Hospital in Dhaka received the first dose.
 
@@ -5480,6 +5835,7 @@
    | Registration platform | Surokkha (website and app) |
    | First COVID-19 cases found in Bangladesh | 8 March 2020 |
 
+   </blockquote>
    </details>
 
 179. **ডিজিটাল বাংলাদেশ দিবস কবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
@@ -5492,6 +5848,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 12 December.** Digital Bangladesh Day is 12 December, because on 12 December 2008 the Awami League announced the "Digital Bangladesh" vision in its election manifesto.
 
@@ -5509,6 +5866,7 @@
    - Linked plan: Vision 2021; its follow-up was "Smart Bangladesh" by 2041.
    - Information and Communication Technology Act: 2006.
 
+   </blockquote>
    </details>
 
 180. **বঙ্গবন্ধু উপাধি পান কত সালে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
@@ -5521,6 +5879,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1969.** Sheikh Mujibur Rahman was given the title "Bangabandhu" (Friend of Bengal) on 23 February 1969 at a huge public reception at the Race Course Maidan in Dhaka.
 
@@ -5538,6 +5897,7 @@
    - Newsweek called him the "Poet of Politics" (April 1971).
    - Joliot-Curie Peace Prize from the World Peace Council: 1973.
 
+   </blockquote>
    </details>
 
 181. **How many accused were in ‘Agartala Conspiracy Case’ including Bangabandhu?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -5550,6 +5910,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 35.** The Pakistan government charged 35 people in the Agartala Conspiracy Case, and Sheikh Mujibur Rahman was accused number one.
 
@@ -5574,6 +5935,7 @@
    | Case withdrawn | 22 February 1969 |
    | Title "Bangabandhu" given | 23 February 1969, at Racecourse Maidan, by Tofail Ahmed |
 
+   </blockquote>
    </details>
 
 182. **Under which sector Dhaka was during our Liberation War in 1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -5586,6 +5948,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 2.** Dhaka city fell inside Sector 2 of the 1971 Liberation War.
 
@@ -5613,6 +5976,7 @@
    | 10 | Naval sector, no fixed commander (under C-in-C) | — |
    | 11 | Mymensingh, Tangail | Abu Taher |
 
+   </blockquote>
    </details>
 
 183. **Who appoints the Chief Justice in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -5625,6 +5989,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) President.** Article 95 of the Constitution says the President appoints the Chief Justice of Bangladesh.
 
@@ -5654,6 +6019,7 @@
    | Oath of the Chief Justice is given by | the President |
    | Oath of the President is given by | the Speaker |
 
+   </blockquote>
    </details>
 
 184. **Who was F.R Khan?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -5666,6 +6032,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Architect.** Dr. Fazlur Rahman Khan (F. R. Khan) was a Bangladeshi-American structural engineer and architect who designed some of the world's tallest buildings.
 
@@ -5684,6 +6051,7 @@
    - Born 3 April 1929, Dhaka; died 1982 in Jeddah.
    - Do not confuse with: **Syed Mainul Hossain** (National Martyrs' Memorial), **Hamidur Rahman** (Central Shaheed Minar), **Louis Kahn** (National Parliament House).
 
+   </blockquote>
    </details>
 
 185. **Architect of national monument of Bangladesh is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -5696,6 +6064,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Sayed Mainul Hossian.** Architect Syed Mainul Hossain designed the National Martyrs' Memorial (*Jatiya Smriti Soudho*) at Savar.
 
@@ -5720,6 +6089,7 @@
    | National Parliament House | Louis I. Kahn |
    | Mujibnagar Memorial | Tanvir Karim |
 
+   </blockquote>
    </details>
 
 186. **What is the per capita income ($US) of Bangladesh in 2021?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -5732,6 +6102,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 2554.** In November 2021 the Bangladesh Bureau of Statistics (BBS) put per capita income for FY 2020-21 at **US$ 2,554**.
 
@@ -5756,6 +6127,7 @@
    | FY 2020-21, final | $2,591 |
    | Agency that calculates it | Bangladesh Bureau of Statistics (BBS) |
 
+   </blockquote>
    </details>
 
 187. **How may freedom fighters have received gallantry awards for contributions in our Liberation War-1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -5768,6 +6140,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 676.** In total 676 freedom fighters received state gallantry awards for the 1971 Liberation War: 7 + 68 + 175 + 426 = 676.
 
@@ -5794,6 +6167,7 @@
    - Female Bir Protik recipients: **Taramon Bibi** and **Captain Dr. Sitara Begum**.
    - Only Bir Sreshtho from the Air Force: **Flight Lieutenant Matiur Rahman**; from the Navy: **Ruhul Amin**.
 
+   </blockquote>
    </details>
 
 188. **Who is the Head of the State of Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -5806,6 +6180,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) President.** Under Article 48 of the Constitution, the President is the Head of State of Bangladesh.
 
@@ -5834,6 +6209,7 @@
    | President's term | 5 years, maximum two terms | 50 |
    | Acting President when post is vacant | Speaker | 54 |
 
+   </blockquote>
    </details>
 
 189. **বাংলাদেশ কোন সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হিসাবে স্বীকৃতি লাভ করবে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -5846,6 +6222,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 2026.** In November 2021 the UN General Assembly approved Bangladesh's graduation from the Least Developed Country (LDC) group, effective **24 November 2026**. This was the correct answer at the time of the 2021 exam.
 
@@ -5877,6 +6254,7 @@
    | New date after deferral | 24 November 2029 |
    | Lower-middle-income country (World Bank) | July 2015 |
 
+   </blockquote>
    </details>
 
 190. **রাতারগুল কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -5889,6 +6267,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Sylhet.** Ratargul Swamp Forest is in Gowainghat Upazila of Sylhet district.
 
@@ -5913,6 +6292,7 @@
    | Lawachara National Park | Moulvibazar |
    | Madhabkunda waterfall | Moulvibazar |
 
+   </blockquote>
    </details>
 
 191. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -5925,6 +6305,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 153.** The Constitution of the People's Republic of Bangladesh has 153 articles.
 
@@ -5948,6 +6329,7 @@
    | Drafting committee head | Dr. Kamal Hossain (34 members) |
    | Handwritten by | A. K. M. Abdur Rouf |
 
+   </blockquote>
    </details>
 
 192. **নির্মাণাধীন পদ্মা সেতুর স্প্যান সংখ্যা কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -5960,6 +6342,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 41.** The Padma Multipurpose Bridge has 41 spans resting on 42 pillars.
 
@@ -5985,6 +6368,7 @@
    | Main contractor | China Major Bridge Engineering Company |
    | Funding | Bangladesh's own funds |
 
+   </blockquote>
    </details>
 
 193. **দুই টাকার নোটে কার স্বাক্ষর থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -5997,6 +6381,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Finance Secretary.** The 2-taka note is a government note, so it carries the signature of the Finance Secretary, not the Bangladesh Bank Governor.
 
@@ -6025,6 +6410,7 @@
    - Bangladesh's currency: Taka; first notes issued on 4 March 1972.
    - Notes are printed at The Security Printing Corporation (Bangladesh) Ltd., Gazipur.
 
+   </blockquote>
    </details>
 
 194. **বাংলাদেশে কোভিড ১৯ এর ভ্যাকসিন প্রথম ব্যবহৃত হয়েছে–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -6037,6 +6423,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Oxford-AstraZeneca Covishield.** Bangladesh began COVID-19 vaccination with the Oxford-AstraZeneca vaccine made by the Serum Institute of India under the name *Covishield*.
 
@@ -6061,6 +6448,7 @@
    | First vaccine used | Oxford-AstraZeneca (Covishield) |
    | Registration app/portal | Surokkha |
 
+   </blockquote>
    </details>
 
 195. **নাচোল বিদ্রোহের নেত্রির নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -6073,6 +6461,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Ila Mitra.** Ila Mitra led the Nachole peasant uprising of the Santal people in 1950.
 
@@ -6096,6 +6485,7 @@
    | Pahartali Club attack | Pritilata Waddedar | 1932, Chattogram |
    | Chattogram Armoury Raid | Masterda Surya Sen | 1930 |
 
+   </blockquote>
    </details>
 
 196. **বাংলাদেশের মহান মুক্তিযুদ্ধে বীর প্রতীক খেতাব প্রাপ্ত একমাত্র বিদেশি উইলিয়াম এ এস ওডারল্যান্ড কোন দেশের নাগরিক?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -6108,6 +6498,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Australia.** William A. S. Ouderland was a Dutch-born Australian citizen, and he is the only foreigner to receive the Bir Protik award.
 
@@ -6127,6 +6518,7 @@
    - Ouderland's birthplace: Amsterdam (Netherlands); citizenship: Australia; employer in Dhaka: Bata.
    - Do not confuse with the *Friends of Liberation War Honour*, a separate honour given to many foreigners in 2012-2013.
 
+   </blockquote>
    </details>
 
 197. **বাংলাদেশের সর্বপ্রথম জাদুঘর কোথায় প্রতিষ্ঠিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -6139,6 +6531,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Varendra.** The Varendra Research Museum in Rajshahi, set up in 1910, is the first and oldest museum in Bangladesh.
 
@@ -6161,6 +6554,7 @@
    | Liberation War Museum | Dhaka (Agargaon) | 1996 |
    | Bangabandhu Memorial Museum | Dhanmondi 32, Dhaka | 1994 |
 
+   </blockquote>
    </details>
 
 198. **ভাসানচর কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
@@ -6173,6 +6567,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Noakhali.** At the time of this 2021 exam, Bhasan Char was officially part of Hatiya Upazila in Noakhali district.
 
@@ -6198,6 +6593,7 @@
    | Moheshkhali (only hilly island) | Cox's Bazar |
    | Bhola (largest island) | Bhola |
 
+   </blockquote>
    </details>
 
 199. **Exclusive Economic Zone (EEZ)- এর দৈর্ঘ্য কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -6210,6 +6606,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 200 nautical miles.** Under the UN Convention on the Law of the Sea (UNCLOS) 1982, a country's Exclusive Economic Zone reaches up to 200 nautical miles from its coastal baseline.
 
@@ -6233,6 +6630,7 @@
 
    - Bangladesh won its sea-boundary cases against Myanmar (ITLOS, 2012) and India (Hague arbitration, 2014), gaining about 1,18,813 sq km of sea area.
 
+   </blockquote>
    </details>
 
 200. **বঙ্গবন্ধু ঐতিহাসিক ছয়দফা কর্মসূচি কোথায় ঘোষণা করেছিলেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -6245,6 +6643,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Lahore.** Sheikh Mujibur Rahman put forward the historic Six-Point programme at a conference of opposition parties in Lahore in February 1966.
 
@@ -6266,6 +6665,7 @@
    - Main idea of each point: federation on the Lahore Resolution; centre keeps only defence and foreign affairs; separate currency or safeguards; taxes with the provinces; separate foreign exchange accounts; separate militia for East Pakistan.
    - The Lahore Resolution itself was moved by A. K. Fazlul Huq in 1940.
 
+   </blockquote>
    </details>
 
 201. **হালদা নদী কিসের জন্য বিখ্যাত?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -6278,6 +6678,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) the fish-stock option ("matro matsya bhandar").** The Halda river is famous as the natural breeding ground of carp fish. The option text seems to be a misprint of *matri matsya* ("mother fish"), but it is the only option about fish breeding, so it is the intended answer.
 
@@ -6301,6 +6702,7 @@
    | Heritage status | Bangabandhu Fisheries Heritage (2020) |
    | Ramsar sites of Bangladesh | Sundarbans (1992), Tanguar Haor (2000) |
 
+   </blockquote>
    </details>
 
 202. **মুক্তিযুদ্ধে “ক্র্যাক প্লাটুন” কোন শহরে সক্রিয় ছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
@@ -6313,6 +6715,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Dhaka.** The *Crack Platoon* was an urban guerrilla group of Sector 2 that carried out attacks inside Dhaka city in 1971.
 
@@ -6331,6 +6734,7 @@
    - Jahanara Imam's book: *Ekattorer Dinguli*.
    - Operation Jackpot: the naval commando attack on sea and river ports (August 1971), Sector 10.
 
+   </blockquote>
    </details>
 
 203. **কোভিড ১৯ ভাইরাস বাংলাদেশে প্রথম কবে সনাক্ত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
@@ -6343,6 +6747,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 8 March 2020.** On 8 March 2020 the IEDCR announced the first three confirmed COVID-19 cases in Bangladesh.
 
@@ -6368,6 +6773,7 @@
    | General holiday began | 26 March 2020 |
    | Mass vaccination began | 7 February 2021 |
 
+   </blockquote>
    </details>
 
 204. **What is the position of Bangladesh in the financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
@@ -6380,6 +6786,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 54th.** The index meant here is the **Financial Secrecy Index (FSI) 2020** of the Tax Justice Network, where Bangladesh ranked **54th out of 133** jurisdictions.
 
@@ -6405,6 +6812,7 @@
    - FSI 2020: Bangladesh 54th; top of the list: Cayman Islands, USA, Switzerland.
    - FSI 2022: Bangladesh 52nd.
 
+   </blockquote>
    </details>
 
 205. **The river Padma enters into Bangladesh through-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -6417,6 +6825,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Rajshahi.** The Ganges enters Bangladesh at Shibganj in Chapai Nawabganj district, in Rajshahi division, and from there it is called the Padma.
 
@@ -6443,6 +6852,7 @@
    - Padma + Meghna meet at **Chandpur**.
    - Farakka Barrage on the Ganges is in India (Murshidabad).
 
+   </blockquote>
    </details>
 
 206. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -6455,6 +6865,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 34 members.** The Constitution Drafting Committee formed in April 1972 had 34 members, with Dr. Kamal Hossain as its chairman.
 
@@ -6479,6 +6890,7 @@
    | In force | 16 December 1972 |
    | Handwritten by | A. K. M. Abdur Rouf |
 
+   </blockquote>
    </details>
 
 207. **Which bank was the first to Introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -6491,6 +6903,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as per the book key): (d) AB Bank.** AB Bank launched a Visa dual-currency debit card in 2018, and exam keys credit it as the first. No news report clearly calls it the *first*, so treat this "first" claim with care.
 
@@ -6513,6 +6926,7 @@
    | American Express card issuer | City Bank |
    | Domestic card scheme "Taka Pay" | Bangladesh Bank (2023) |
 
+   </blockquote>
    </details>
 
 208. **The number of tribes lives in the Chattogram Hill Tracts is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -6525,6 +6939,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 11.** Eleven indigenous ethnic groups live in the Chattogram (Chittagong) Hill Tracts.
 
@@ -6554,6 +6969,7 @@
    | Garo live mainly in | Mymensingh / Netrokona / Tangail (Madhupur) |
    | Santal live mainly in | Rajshahi and Dinajpur region |
 
+   </blockquote>
    </details>
 
 209. **প্রধানমন্ত্রী শেখ হাসিনা কোন সনে জাতিসংঘের পরিবেশ বিষয়ে সর্বোচ্চ সম্মাননা 'চ্যাম্পিয়ন অব দ্য আর্থ' খেতাবে ভূষিত হন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -6566,6 +6982,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2015.** Sheikh Hasina received the UN's "Champions of the Earth" award in 2015, in the *Policy Leadership* category.
 
@@ -6593,6 +7010,7 @@
    | Planet 50-50 Champion (UN Women) | 2016 |
    | Vaccine Hero (GAVI) | 2019 |
 
+   </blockquote>
    </details>
 
 210. **২০২০-২০২১ অর্থবছরের বাজেট বাংলাদেশের কততম বাজেট?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -6605,6 +7023,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 49th.** The budget for FY 2020-21 was the 49th budget of Bangladesh.
 
@@ -6631,6 +7050,7 @@
 
    - Most budgets placed: M. Saifur Rahman and A. M. A. Muhith (12 each).
 
+   </blockquote>
    </details>
 
 211. **বঙ্গবন্ধুর গ্রামটি কোন নদীর তীরে অবস্থিত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
@@ -6643,6 +7063,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Baigar.** Bangabandhu Sheikh Mujibur Rahman's home village, **Tungipara** in Gopalganj district, stands on the bank of the **Baigar river**, a small river that flows into the Madhumati.
 
@@ -6662,6 +7083,7 @@
    | River beside his village | Baigar (flows into the Madhumati) |
    | Where he is buried | Tungipara (mausoleum opened 2001) |
 
+   </blockquote>
    </details>
 
 212. **বাংলাদেশে প্রথম করোনা রোগী সনাক্ত হয় কবে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
@@ -6674,6 +7096,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8 March 2020.** On Sunday, 8 March 2020, the IEDCR announced that three people in Bangladesh had tested positive for COVID-19. These were the country's first confirmed cases.
 
@@ -6690,6 +7113,7 @@
    - WHO declared COVID-19 a pandemic on **11 March 2020**.
    - Nationwide "general holiday" (lockdown) began on **26 March 2020**.
 
+   </blockquote>
    </details>
 
 213. **বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী নারী মুক্তিযোদ্ধা কতজন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
@@ -6702,6 +7126,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 203 (as keyed).** The book that printed this question gives **203** as the number of officially listed women freedom fighters of the 1971 Liberation War. We could not find an official web source that confirms this exact figure, so treat it as the exam key's number.
 
@@ -6717,6 +7142,7 @@
    - In the 1973 gallantry list, two women got the *Bir Protik* award: **Captain Sitara Begum** and **Taramon Bibi**.
    - Ministry of Liberation War Affairs was set up in **2001**.
 
+   </blockquote>
    </details>
 
 214. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -6729,6 +7155,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Statutory Liquidity Ratio.** SLR is the part of a bank's deposits that the law says it must keep in safe, liquid assets such as cash, gold and approved government securities.
 
@@ -6746,6 +7173,7 @@
    | Repo | Repurchase agreement | central bank lends to banks | short-term rate |
    | Reverse repo | — | banks park money with central bank | absorbs extra cash |
 
+   </blockquote>
    </details>
 
 215. **When did Bangladesh become a member of the OIC?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -6758,6 +7186,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1974.** Bangladesh became a member of the **OIC** in **February 1974**, at the Second Islamic Summit held in Lahore, Pakistan, which Bangabandhu Sheikh Mujibur Rahman attended.
 
@@ -6779,6 +7208,7 @@
 
    - OIC founded: **1969** (Rabat); headquarters: **Jeddah**, Saudi Arabia.
 
+   </blockquote>
    </details>
 
 216. **Bangladesh Bank introduced its e-library on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -6791,6 +7221,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 13 May 2012.** News reports say Governor Dr Atiur Rahman inaugurated Bangladesh Bank's online library (e-library) and e-news clipping software at the head office in Dhaka on **Sunday, 13 May 2012**.
 
@@ -6805,6 +7236,7 @@
    - Governor at the time of the e-library launch: **Dr Atiur Rahman** (2009–2016).
    - Bangladesh Bank's e-services of that era: e-library, e-news clipping, online CIB, e-recruitment.
 
+   </blockquote>
    </details>
 
 217. **কোন সালে Bangladesh এ স্বয়ংক্রিয় Digital IT-Ex service শুরু করে?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
@@ -6817,6 +7249,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. 1983.** "IT-Ex" here means **ITX**, the *International Trunk Exchange*. Bangladesh started its automatic digital ITX in Dhaka in **1983**.
 
@@ -6837,6 +7270,7 @@
    | 1989 | First mobile phone company (Hutchison Bangladesh Telecom) |
    | 2002 | BTRC formed (under the Bangladesh Telecommunication Act 2001) |
 
+   </blockquote>
    </details>
 
 218. **Pundranagar is the previous name of:** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
@@ -6849,6 +7283,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Bogura.** Pundranagar (Pundranagara) was an ancient city whose ruins are now called **Mahasthangarh**, in Shibganj upazila of **Bogura** district.
 
@@ -6870,6 +7305,7 @@
    | Sylhet | Jalalabad |
    | Cumilla | Tripura (Samatata region) |
 
+   </blockquote>
    </details>
 
 219. **Answer the following questions (i–x)** *[compact it 522]*  
@@ -6886,6 +7322,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answers:** i. Bangla Academy; ii. USA (New York); iii. 28 September; iv. 2020; v. Matir Moina (The Clay Bird); vi. ICAN; vii. September on Jessore Road; viii. 4 (see note below); ix. Diamond; x. 2041.
 
@@ -6904,6 +7341,7 @@
    - Bangladesh won the maritime cases with Myanmar (2012) and India (2014), which opened up the blue economy.
    - Smart Bangladesh has four pillars: Smart Citizen, Smart Government, Smart Economy, Smart Society.
 
+   </blockquote>
    </details>
 
 ## International Affairs (155)
@@ -6919,6 +7357,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: (ক) the United States, (খ) Turkey (Türkiye), (গ) International Rice Research Institute.** This is a short written-style question with three parts and no options.
 
@@ -6937,6 +7376,7 @@
    | IRRI headquarters | Los Baños, Philippines |
    | BRRI (Bangladesh Rice Research Institute) | Gazipur |
 
+   </blockquote>
    </details>
 
 2. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499 (ET: ANZA)]*  
@@ -6949,6 +7389,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Elon Musk.** Elon Musk founded SpaceX in **2002** in California.
 
@@ -6969,6 +7410,7 @@
    | Zoom | Eric Yuan |
    | Facebook (Meta) | Mark Zuckerberg |
 
+   </blockquote>
    </details>
 
 3. **What is the name of the data center that EU unveils to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499 (ET: ANZA)]*  
@@ -6981,6 +7423,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** The EU's data centre for evidence of crimes in Ukraine is called the **Core International Crimes Evidence Database (CICED)**. None of the printed names is correct.
 
@@ -6998,6 +7441,7 @@
    - Legal basis: an EU regulation of 2022 that allowed Eurojust to store such evidence.
    - Core international crimes: genocide, crimes against humanity, war crimes.
 
+   </blockquote>
    </details>
 
 4. **Martin Cooper is known for his invention of—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499 (ET: ANZA)]*  
@@ -7010,6 +7454,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first call on a handheld mobile phone on **3 April 1973**.
 
@@ -7030,6 +7475,7 @@
    | Digital camera | Steven Sasson |
    | Email | Ray Tomlinson |
 
+   </blockquote>
    </details>
 
 5. **বেথেলহাম কোথায় অবস্থিত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -7042,6 +7488,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Palestine.** Bethlehem is a city in the West Bank, in the State of Palestine, about 10 km south of Jerusalem.
 
@@ -7063,6 +7510,7 @@
    | Vatican City | Inside Rome, Italy | Centre of the Catholic Church |
    | Palestine's administrative centre | Ramallah | — |
 
+   </blockquote>
    </details>
 
 6. **The Mona Lisa portrait was painted by Leonardo da Vinci in the-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
@@ -7075,6 +7523,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16th century.** Leonardo da Vinci began painting the Mona Lisa around **1503**, and the Louvre dates it **c. 1503–1519**. Every year from 1501 to 1600 belongs to the 16th century.
 
@@ -7093,6 +7542,7 @@
    - Where it is now: **Louvre Museum, Paris**.
    - Another famous Leonardo painting: *The Last Supper*.
 
+   </blockquote>
    </details>
 
 7. **Who wrote the book 'Politics'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
@@ -7105,6 +7555,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Aristotle.** *Politics* is a work by the ancient Greek philosopher **Aristotle**.
 
@@ -7124,6 +7575,7 @@
    | Aristotle | student of Plato; wrote *Politics*; "father of political science" |
    | Teacher-student chain | Socrates → Plato → Aristotle → Alexander the Great |
 
+   </blockquote>
    </details>
 
 8. **Pythagoras was a Greek-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
@@ -7136,6 +7588,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a & b.** Pythagoras was an ancient Greek **philosopher** and **mathematician**, so both (a) and (b) are true.
 
@@ -7155,6 +7608,7 @@
    - Pythagorean theorem: $a^2 + b^2 = c^2$ for a right-angled triangle.
    - Simple example: sides 3, 4 → hypotenuse 5, because $9 + 16 = 25$.
 
+   </blockquote>
    </details>
 
 9. **What is the name of American built spacecraft landed in the lunar's southern polar region of February 22, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
@@ -7167,6 +7621,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Odysseus.** *Odysseus* was the lander of the **IM-1** mission by the US company **Intuitive Machines**. It landed near the Moon's south pole on **22 February 2024**.
 
@@ -7189,6 +7644,7 @@
    | Luna-25 | Russia | crashed, August 2023 |
    | Apollo 17 | USA (NASA) | last crewed Moon landing, 1972 |
 
+   </blockquote>
    </details>
 
 10. **১৯৪৭ সালে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা জাতিসংঘের কোন প্রস্তাবের মাধ্যমে গৃহীত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7201,6 +7657,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Resolution No. 181.** On 29 November 1947 the UN General Assembly adopted Resolution 181 (II), which recommended dividing (partitioning) Palestine into an Arab state and a Jewish state.
 
@@ -7230,6 +7687,7 @@
    | Israel's independence | declared in May 1948, when the British mandate ended |
    | 29 November today | International Day of Solidarity with the Palestinian People |
 
+   </blockquote>
    </details>
 
 11. **COP-28 সম্মেলনটি কী সম্পর্কিত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7242,6 +7700,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Climate change.** COP-28 was the 28th *Conference of the Parties* to the UN Framework Convention on Climate Change (UNFCCC). It was held in Dubai, United Arab Emirates, from 30 November to 12 December 2023.
 
@@ -7267,6 +7726,7 @@
    | COP-29 | 2024 | Baku, Azerbaijan | Climate finance goal |
    | COP-30 | 2025 | Belém, Brazil | first COP held in the Amazon region |
 
+   </blockquote>
    </details>
 
 12. **ফেসবুকের সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7279,6 +7739,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) California.** Facebook's parent company, Meta Platforms, has its headquarters at 1 Hacker Way, Menlo Park, California, USA.
 
@@ -7305,6 +7766,7 @@
    - Facebook founder: Mark Zuckerberg (2004).
    - Rename to Meta: October 2021.
 
+   </blockquote>
    </details>
 
 13. **“আন্তর্জাতিক গণতন্ত্র দিবস” কোন তারিখে পালিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7317,6 +7779,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 15 September.** The UN General Assembly declared 15 September as the International Day of Democracy in 2007, and the day was first observed in 2008.
 
@@ -7344,6 +7807,7 @@
    - Established by: UN General Assembly resolution 62/7 (2007).
    - First observed: 2008.
 
+   </blockquote>
    </details>
 
 14. **সাফটা (SAFTA) চুক্তি কত সালে সম্পাদিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7356,6 +7820,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 2004.** The SAFTA agreement was signed on 6 January 2004 at the 12th SAARC Summit in Islamabad, Pakistan. It came into force on 1 January 2006.
 
@@ -7381,6 +7846,7 @@
    | SAARC Secretariat | Kathmandu, Nepal |
    | Members | 8 (Afghanistan joined in 2007) |
 
+   </blockquote>
    </details>
 
 15. **কোথায় ঐতিহাসিক ট্রয় নগর অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7393,6 +7859,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Turkey.** The ruins of ancient Troy lie at a mound called Hisarlik, in Çanakkale Province in north-western Turkey (Türkiye).
 
@@ -7417,6 +7884,7 @@
    | UNESCO World Heritage | 1998 |
    | Layers | nine main city layers |
 
+   </blockquote>
    </details>
 
 16. **WIPO-এর সদর দপ্তর কোথায় অবস্থিত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7429,6 +7897,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Geneva.** The World Intellectual Property Organization (WIPO) has its headquarters in Geneva, Switzerland.
 
@@ -7459,6 +7928,7 @@
    - UN specialized agency since 1974.
    - World Intellectual Property Day: 26 April.
 
+   </blockquote>
    </details>
 
 17. **নিচের কোন মুসলিম দেশ NATO-এর সদস্য?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7471,6 +7941,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Turkey.** Turkey (Türkiye) joined NATO on 18 February 1952, together with Greece. Among the options, it is the only NATO member.
 
@@ -7497,6 +7968,7 @@
    | Members after Sweden joined | 32 |
    | Article 5 | an attack on one member is an attack on all |
 
+   </blockquote>
    </details>
 
 18. **কোন দেশ থেকে “আরব বসন্ত”-এর সূচনা হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7509,6 +7981,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Tunisia.** The Arab Spring began in Tunisia after a street vendor, Mohamed Bouazizi, set himself on fire in the town of Sidi Bouzid on 17 December 2010.
 
@@ -7534,6 +8007,7 @@
 
    - Spark: Mohamed Bouazizi, Sidi Bouzid, 17 December 2010.
 
+   </blockquote>
    </details>
 
 19. **Which global currency is gaining traction in cross-border trade settlements as part of de-dollarization efforts?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -7546,6 +8020,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Chinese Yuan (Renminbi).** As some countries try to depend less on the US dollar (*de-dollarization*), the Chinese yuan is the currency whose use in settling cross-border trade has grown the most.
 
@@ -7570,6 +8045,7 @@
    | Global messaging network | SWIFT (based in Belgium) |
    | Still the top world currency | US dollar |
 
+   </blockquote>
    </details>
 
 20. **Which organization formulated the European Green Deal?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -7582,6 +8058,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) European Union / European Commission.** The European Green Deal was presented by the European Commission, the executive body of the European Union, on 11 December 2019.
 
@@ -7607,6 +8084,7 @@
    | Legal backing | European Climate Law |
    | Commission President then | Ursula von der Leyen |
 
+   </blockquote>
    </details>
 
 21. **The Treaty of Westphalia (1648) is often considered foundational to modern international relations. Which principle is most associated with it?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -7619,6 +8097,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Sovereignty of states.** The Peace of Westphalia (1648) is linked with the idea that each state has full authority over its own territory and that other states should not interfere in its internal affairs. This idea is called *Westphalian sovereignty*.
 
@@ -7642,6 +8121,7 @@
    | Key principle | state sovereignty and non-interference |
    | Term used today | Westphalian sovereignty / Westphalian system |
 
+   </blockquote>
    </details>
 
 22. **Which one of the following policies was formulated by the European Union?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -7654,6 +8134,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) The Green Deal.** The European Green Deal is the European Union's policy plan, presented by the European Commission in December 2019, to make Europe climate-neutral by 2050.
 
@@ -7677,6 +8158,7 @@
    | Belt and Road Initiative (2013) | China | global infrastructure and trade links |
    | Fit for 55 | European Union | cut emissions by at least 55% by 2030 (vs 1990) |
 
+   </blockquote>
    </details>
 
 23. **Which of the following is a Japanese multinational conglomerate investment company?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -7689,6 +8171,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) SoftBank.** SoftBank Group Corp. is a Japanese multinational holding company based in Tokyo, best known for investing in technology companies around the world.
 
@@ -7714,6 +8197,7 @@
 
    - SoftBank founder: Masayoshi Son (1981).
 
+   </blockquote>
    </details>
 
 24. **Which country has no official capital city?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -7726,6 +8210,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Nauru.** Nauru has no official capital city. Its Parliament and most government offices are in Yaren District, which is treated as the *de facto* (in practice) capital.
 
@@ -7752,6 +8237,7 @@
 
    - Smallest countries by area: Vatican City, then Monaco, then Nauru.
 
+   </blockquote>
    </details>
 
 25. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7764,6 +8250,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Winston Churchill.** Winston Churchill was the Prime Minister of the United Kingdom for most of World War II, from 10 May 1940 to 26 July 1945.
 
@@ -7790,6 +8277,7 @@
 
    - Churchill won the Nobel Prize in Literature (1953).
 
+   </blockquote>
    </details>
 
 26. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7802,6 +8290,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Bangladesh.** Bangladesh became the chair of BIMSTEC on 4 April 2025, at the end of the 6th BIMSTEC Summit in Bangkok, and holds the chair for 2025–2027. So it was the chair at the time of this exam (October 2026).
 
@@ -7822,6 +8311,7 @@
    | Current chair | Bangladesh (2025–2027) |
    | Chair rotation | Alphabetical order |
 
+   </blockquote>
    </details>
 
 27. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7834,6 +8324,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Women.** CEDAW is the UN treaty on the rights of women. Its full name is the *Convention on the Elimination of All Forms of Discrimination Against Women*.
 
@@ -7853,6 +8344,7 @@
    | Monitoring body | CEDAW Committee |
    | Child-rights treaty | CRC, 1989 |
 
+   </blockquote>
    </details>
 
 28. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7865,6 +8357,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Nauru.** Among the four options, Nauru (about 21 km²) is the smallest UN member by area. The single smallest UN member overall is **Monaco** (about 2 km²), but Monaco is not in the options.
 
@@ -7884,6 +8377,7 @@
    | 3 | Tuvalu | ~26 km² | 2000 |
    | Not a member (observer) | Vatican City | ~0.44 km² | — |
 
+   </blockquote>
    </details>
 
 29. **Persona-non-grata-এর অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7896,6 +8390,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) An unacceptable person.** *Persona non grata* is a Latin phrase that literally means "a person not welcome".
 
@@ -7912,6 +8407,7 @@
    - Legal basis: Article 9, Vienna Convention on Diplomatic Relations, 1961.
    - No reason has to be given by the host state.
 
+   </blockquote>
    </details>
 
 30. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7924,6 +8420,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Climate change.** The Kyoto Protocol is an international treaty that made rich, industrialised countries cut their greenhouse gas emissions to fight climate change.
 
@@ -7944,6 +8441,7 @@
    | Paris Agreement | 2015 | Climate change, all countries |
    | Montreal Protocol | 1987 | Ozone layer |
 
+   </blockquote>
    </details>
 
 31. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7956,6 +8454,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Germany.** In Germany the head of government is called the **Chancellor** (German: *Bundeskanzler*).
 
@@ -7978,6 +8477,7 @@
 
    - Germany's Chancellor: Friedrich Merz (since 6 May 2025); before him Olaf Scholz (2021–2025).
 
+   </blockquote>
    </details>
 
 32. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7990,6 +8490,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Turkey (Türkiye).** COP31, the 2026 UN climate change conference, was held in **Antalya, Türkiye**, on 9–20 November 2026.
 
@@ -8009,6 +8510,7 @@
    | COP30 | 2025 | Belém, Brazil |
    | COP31 | 2026 | Antalya, Türkiye (Australia leads negotiations) |
 
+   </blockquote>
    </details>
 
 33. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -8021,6 +8523,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Saudi Arabia.** FIFA named Saudi Arabia as the sole host of the 2034 men's World Cup on 11 December 2024.
 
@@ -8040,6 +8543,7 @@
    | 2030 | Spain, Portugal, Morocco |
    | 2034 | Saudi Arabia |
 
+   </blockquote>
    </details>
 
 34. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -8052,6 +8556,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) New York.** UNICEF's headquarters is in New York City, USA.
 
@@ -8074,6 +8579,7 @@
 
    - UNICEF founded: 11 December 1946; Nobel Peace Prize: 1965.
 
+   </blockquote>
    </details>
 
 35. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -8086,6 +8592,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) New York, USA.** UNDP has its headquarters in New York City, inside the UN headquarters area.
 
@@ -8101,6 +8608,7 @@
    - Other New York–based UN bodies: UN Secretariat, UNICEF, UN Women, UNFPA.
    - International Court of Justice: The Hague, Netherlands.
 
+   </blockquote>
    </details>
 
 36. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -8113,6 +8621,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 24 October 1945.** The UN Charter came into force on 24 October 1945, and that day is celebrated every year as **United Nations Day**.
 
@@ -8133,6 +8642,7 @@
    | Structure | Preamble + 19 chapters + 111 articles |
    | UN Day | 24 October |
 
+   </blockquote>
    </details>
 
 37. **The President of the 81st Session of the United Nations General Assembly was from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -8145,6 +8655,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Bangladesh.** Khalilur Rahman, Bangladesh's Foreign Minister, was elected President of the 81st session of the UN General Assembly on 2 June 2026.
 
@@ -8165,6 +8676,7 @@
 
    - Earlier Bangladeshi UNGA President: Humayun Rasheed Choudhury, 41st session (1986).
 
+   </blockquote>
    </details>
 
 38. **The Republic গ্রন্থটি কার লেখা?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -8177,6 +8689,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Plato.** *The Republic* was written by the ancient Greek philosopher Plato, around 375 BC.
 
@@ -8198,6 +8711,7 @@
 
    - Teacher–student chain: Socrates → Plato → Aristotle.
 
+   </blockquote>
    </details>
 
 39. **The Last Supper চিত্রকর্মটির শিল্পী কে?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -8210,6 +8724,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Leonardo da Vinci.** *The Last Supper* was painted by the Italian Renaissance artist Leonardo da Vinci, around 1495–1498.
 
@@ -8229,6 +8744,7 @@
    | *Guernica* | Pablo Picasso |
    | *The Starry Night*, *Sunflowers* | Vincent van Gogh |
 
+   </blockquote>
    </details>
 
 40. **What is the capital city of Australia?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -8241,6 +8757,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Canberra.** Canberra is the capital city of Australia.
 
@@ -8256,6 +8773,7 @@
    - Australia's currency: Australian dollar.
    - Canberra's territory: Australian Capital Territory (ACT).
 
+   </blockquote>
    </details>
 
 41. **Where is the headquarters of SAARC (South Asian Association for Regional Cooperation) located?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -8268,6 +8786,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Kathmandu.** The SAARC Secretariat is in Kathmandu, the capital of Nepal.
 
@@ -8288,6 +8807,7 @@
    | Members (8) | Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka |
    | Newest member | Afghanistan (2007) |
 
+   </blockquote>
    </details>
 
 42. **Where is the headquarters of the World Bank located?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -8300,6 +8820,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Washington D.C.** The World Bank's headquarters is in Washington, D.C., USA.
 
@@ -8322,6 +8843,7 @@
 
    - World Bank Group's five institutions: IBRD (1944), IFC (1956), IDA (1960), ICSID (1965), MIGA (1988).
 
+   </blockquote>
    </details>
 
 43. **Which index is primarily used to measure the inflation rate in a country?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
@@ -8334,6 +8856,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) CPI.** Inflation is usually measured with the **Consumer Price Index (CPI)**.
 
@@ -8349,6 +8872,7 @@
    - Other price measures: Wholesale Price Index (WPI), Producer Price Index (PPI), GDP deflator.
    - Opposite of inflation: *deflation* (prices falling).
 
+   </blockquote>
    </details>
 
 44. **Who won Nobel Peace prize in 2024?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -8361,6 +8885,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Nihon Hidankyo.** The 2024 Nobel Peace Prize went to Nihon Hidankyo, a Japanese group of atomic-bomb survivors.
 
@@ -8377,6 +8902,7 @@
    - The Peace Prize is awarded in **Oslo, Norway**; all other Nobel prizes are awarded in Stockholm, Sweden.
    - Bangladesh's Nobel Peace laureates: Muhammad Yunus and Grameen Bank (2006).
 
+   </blockquote>
    </details>
 
 45. **Strasbourg belongs to which country?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -8389,6 +8915,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) France.** Strasbourg is a city in north-eastern France, in the Alsace area of the Grand Est region.
 
@@ -8408,6 +8935,7 @@
    | Frankfurt (Germany) | European Central Bank |
    | The Hague (Netherlands) | International Court of Justice |
 
+   </blockquote>
    </details>
 
 46. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
@@ -8420,6 +8948,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) France.** The 2024 Summer Olympics were held in **Paris, France**, from 26 July to 11 August 2024.
 
@@ -8442,6 +8971,7 @@
 
    - Cities that hosted the Summer Games three times: London (1908, 1948, 2012) and Paris (1900, 1924, 2024).
 
+   </blockquote>
    </details>
 
 47. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 486 (ET: BUET)]*  
@@ -8453,6 +8983,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answers:** (i) 16 September (ii) 8 September (iii) Olaf Scholz — at the exam date, July 2024 (iv) Senegal (v) about 74.66%.
 
@@ -8475,6 +9006,7 @@
 
    - First country to recognise Bangladesh: Bhutan; first African country: Senegal.
 
+   </blockquote>
    </details>
 
 48. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -8487,6 +9019,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 5.** The UN Security Council has five permanent members: the **USA, UK, Russia, France and China**.
 
@@ -8505,6 +9038,7 @@
    | Special power of P5 | Veto |
    | Headquarters | New York |
 
+   </blockquote>
    </details>
 
 49. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -8517,6 +9051,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Satyajit Ray.** Satyajit Ray received an **Honorary Academy Award (Oscar)** in **1992**, becoming the first Bengali — and the first Indian filmmaker — to be given this honour.
 
@@ -8532,6 +9067,7 @@
    - He is still the only Indian to receive an Honorary Oscar.
    - Rabindranath Tagore: first Asian Nobel laureate (Literature, 1913), for *Gitanjali*.
 
+   </blockquote>
    </details>
 
 50. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -8544,6 +9080,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 2.** Only two women received the *Bir Protik* gallantry award for the 1971 Liberation War: **Taramon Bibi** and **Dr. Captain Sitara Begum**.
 
@@ -8565,6 +9102,7 @@
    | Bir Bikrom | third |
    | Bir Protik | fourth; the only two women winners are Taramon Bibi and Sitara Begum |
 
+   </blockquote>
    </details>
 
 51. **Who are the Permanent members of the United Nations Security Council?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -8577,6 +9115,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) China, France, Russia, United Kingdom, and United States.** These five countries are the permanent members of the UN Security Council, often called the **P5**.
 
@@ -8595,6 +9134,7 @@
    - Easy memory trick for the P5: **"CFRUU"** — China, France, Russia, UK, US.
    - Germany and Japan are often named in exam options as distractors; neither is a permanent member.
 
+   </blockquote>
    </details>
 
 52. **Who is the writer of "On Liberty"?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -8607,6 +9147,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) John Stuart Mill.** *On Liberty* is a famous essay by the English philosopher John Stuart Mill, first published in **1859**.
 
@@ -8628,6 +9169,7 @@
    | Politics | Aristotle |
    | The Republic | Plato |
 
+   </blockquote>
    </details>
 
 53. **How many members of NATO?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -8640,6 +9182,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 32.** At the time of this exam (May 2024), NATO had **32 member countries**. Sweden became the 32nd member on **7 March 2024**.
 
@@ -8663,6 +9206,7 @@
 
    Because member counts can change, always answer with the number that was true on the exam date.
 
+   </blockquote>
    </details>
 
 54. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
@@ -8675,6 +9219,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
 
@@ -8691,6 +9236,7 @@
    - President who announced it: Ahmad Tejan Kabbah.
    - The real (legal) official language of Sierra Leone is **English**.
 
+   </blockquote>
    </details>
 
 55. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -8703,6 +9249,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
 
@@ -8719,6 +9266,7 @@
    - President who announced it: Ahmad Tejan Kabbah.
    - The real (legal) official language of Sierra Leone is **English**.
 
+   </blockquote>
    </details>
 
 56. **ভূমধ্যসাগরকে লোহিত সাগরের সাথে যুক্ত করেছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -8731,6 +9279,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Suez Canal.** The Suez Canal in Egypt joins the **Mediterranean Sea** in the north with the **Red Sea** in the south.
 
@@ -8750,6 +9299,7 @@
    | Bering Strait | Asia and North America |
    | Palk Strait | India and Sri Lanka |
 
+   </blockquote>
    </details>
 
 57. **জাতিসংঘের দাপ্তরিক ভাষা নয় কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -8762,6 +9312,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
 
@@ -8782,6 +9333,7 @@
    - Working languages of the UN Secretariat: **English and French**.
    - Languages often used as wrong options: Portuguese, German, Hindi, Japanese, Bangla — none of these is an official UN language.
 
+   </blockquote>
    </details>
 
 58. **সর্বশেষ বিশ্বশান্তি সূচকে শীর্ষ দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -8794,6 +9346,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Iceland.** In the Global Peace Index that was latest at the time of this exam (the 2023 edition), Iceland ranked **first** as the most peaceful country in the world.
 
@@ -8815,6 +9368,7 @@
 
    Rankings change every year, so always answer with the edition that was current on the exam date.
 
+   </blockquote>
    </details>
 
 59. **মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
@@ -8827,6 +9381,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Franklin D. Roosevelt.** Franklin D. Roosevelt (FDR) served as US President for about **12 years**, from **4 March 1933 to 12 April 1945**.
 
@@ -8844,6 +9399,7 @@
    - Amendment that limits a president to two elected terms: **22nd Amendment** (ratified 1951).
    - FDR's successor: **Harry S. Truman**.
 
+   </blockquote>
    </details>
 
 60. **Who is the name current China President?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
@@ -8856,6 +9412,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Xi Jinping.** At the time of this exam (February 2023), **Xi Jinping** was the President of China. He has held this post since **March 2013**, and in March 2023 he was re-elected for a third term.
 
@@ -8873,6 +9430,7 @@
 
    Office holders change, so always answer for the exam date.
 
+   </blockquote>
    </details>
 
 61. **What is the name of capital city of Ukraine?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
@@ -8885,6 +9443,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Kyiv.** Kyiv is the capital and the largest city of Ukraine. It stands on the **Dnipro** river.
 
@@ -8904,6 +9463,7 @@
    | Finland | Helsinki |
    | France | Paris |
 
+   </blockquote>
    </details>
 
 62. **Which is the name of Sri Lanka currency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
@@ -8916,6 +9476,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Sri Lankan rupee.** The currency of Sri Lanka is the **Sri Lankan rupee** (ISO code **LKR**). It is issued by the **Central Bank of Sri Lanka** and is divided into 100 cents.
 
@@ -8937,6 +9498,7 @@
    | Nepal | Nepalese rupee |
    | Bangladesh | Taka |
 
+   </blockquote>
    </details>
 
 63. **Who is the CEO of Tesla company?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
@@ -8949,6 +9511,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Elon Musk.** Elon Musk is the CEO of Tesla. He was CEO at the time of this exam (February 2023), and he still is in recent news reports.
 
@@ -8968,6 +9531,7 @@
    | Google / Alphabet | Sundar Pichai |
    | Meta (Facebook) | Mark Zuckerberg |
 
+   </blockquote>
    </details>
 
 64. **Who is not space Agency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -8980,6 +9544,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SPACE.** "SPACE" is not the name of any space agency. The other three are real government space agencies.
 
@@ -9003,6 +9568,7 @@
    | ESA | Europe (many countries together) |
    | CNSA | China |
 
+   </blockquote>
    </details>
 
 65. **The Summer Olympic 2024 held on ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
@@ -9015,6 +9581,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Paris.** The 2024 Summer Olympic Games were held in **Paris, France**, from **26 July to 11 August 2024**.
 
@@ -9035,6 +9602,7 @@
    | 2028 | Los Angeles |
    | 2032 | Brisbane |
 
+   </blockquote>
    </details>
 
 66. **What's was the central place of recent Egyptian Protest?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -9047,6 +9615,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Tahrir Square.** Tahrir Square in **Cairo** was the centre of the big Egyptian protests of **2011**, which forced President **Hosni Mubarak** to step down.
 
@@ -9066,6 +9635,7 @@
    | Tiananmen Square | Beijing, China | 1989 protests |
    | Red Square | Moscow, Russia | Kremlin, parades |
 
+   </blockquote>
    </details>
 
 67. **তুরস্ক ও সিরিয়ায় ভূমিকম্পের মাত্রা কত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
@@ -9073,6 +9643,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 7.8.** The great earthquake that hit Türkiye and Syria on **6 February 2023** had a magnitude of **7.8** ($M_w$ 7.8).
 
@@ -9087,6 +9658,7 @@
    - Instrument that records earthquakes: **seismograph**.
    - The point on the surface right above where the quake starts: **epicentre**; the starting point underground: **focus (hypocentre)**.
 
+   </blockquote>
    </details>
 
 68. **Which country is known as the 'Rainbow nation'?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
@@ -9099,6 +9671,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) South Africa.** South Africa is called the **"Rainbow Nation"**. The name was coined by **Archbishop Desmond Tutu** for the new, post-apartheid South Africa after its first democratic election in **1994**.
 
@@ -9116,6 +9689,7 @@
    | Land of the Thunder Dragon | Bhutan |
    | Land of the Midnight Sun | Norway |
 
+   </blockquote>
    </details>
 
 69. **Which is the third largest economic country?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
@@ -9128,6 +9702,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Japan.** At the time of this exam (February 2023), Japan was the world's **third-largest economy** by nominal GDP, after the United States and China.
 
@@ -9149,6 +9724,7 @@
    | 3 | Japan | Germany |
    | 4 | Germany | Japan |
 
+   </blockquote>
    </details>
 
 70. **The lead character in the film 'The Bandit Queen' has been played by –** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
@@ -9161,6 +9737,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Seema Biswas.** Seema Biswas played the lead role of **Phoolan Devi** in the 1994 Hindi film *Bandit Queen*.
 
@@ -9175,6 +9752,7 @@
    - Director: **Shekhar Kapur**.
    - Based on the book: *India's Bandit Queen* by **Mala Sen**.
 
+   </blockquote>
    </details>
 
 71. **World environment day is celebrated on ______ of every year.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
@@ -9187,6 +9765,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 5th June.** World Environment Day is celebrated every year on **5 June**.
 
@@ -9204,6 +9783,7 @@
    | First celebrated | 1973, theme "Only One Earth" |
    | Organiser | UNEP |
 
+   </blockquote>
    </details>
 
 72. **OPEC থেকে কোন দেশ নিজেকে প্রত্যাহার করে নেয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
@@ -9216,6 +9796,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Qatar.** Qatar left OPEC on **1 January 2019**, after about 57 years as a member. It said it wanted to focus on **natural gas**, especially **LNG** (liquefied natural gas).
 
@@ -9230,6 +9811,7 @@
    - OPEC's founding members (1960): Iran, Iraq, Kuwait, Saudi Arabia, Venezuela.
    - OPEC headquarters: **Vienna, Austria**.
 
+   </blockquote>
    </details>
 
 73. **ইসলামি সংস্থা ওআইসি এর সদর দপ্তর কোথায়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -9237,6 +9819,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Jeddah, Saudi Arabia.** The headquarters of the **OIC** (Organisation of Islamic Cooperation) is in **Jeddah**.
 
@@ -9251,6 +9834,7 @@
    | Arab League | Cairo, Egypt |
    | OPEC | Vienna, Austria |
 
+   </blockquote>
    </details>
 
 74. **পারস্য উপসাগরের আঞ্চলিক জোটের নাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -9258,6 +9842,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: GCC (Gulf Cooperation Council).** The regional alliance of the Arab countries of the Persian Gulf is the **Gulf Cooperation Council**, usually called the **GCC**.
 
@@ -9276,6 +9861,7 @@
    - Members: **6** (Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman).
    - Iran and Iraq also border the Persian Gulf but are **not** GCC members.
 
+   </blockquote>
    </details>
 
 75. **ট্রাফালগার স্কয়ার কোথায় অবস্থিত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -9283,6 +9869,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: London.** Trafalgar Square is a famous public square in central **London** (in the City of Westminster), United Kingdom.
 
@@ -9298,6 +9885,7 @@
    | Tahrir Square | Cairo |
    | Times Square | New York |
 
+   </blockquote>
    </details>
 
 76. **What is the name of Russian foreign minister?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -9311,6 +9899,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Sergey Lavrov.** Sergey Lavrov has been Russia's Minister of Foreign Affairs since 2004, so he held the post at the time of this December 2022 exam (and he still held it in late 2025).
 
@@ -9331,6 +9920,7 @@
    | Dmytro Kuleba | Foreign Minister of Ukraine (until Sept 2024) |
    | Volodymyr Zelenskyy | President of Ukraine |
 
+   </blockquote>
    </details>
 
 77. **NATO কোন বছর প্রতিষ্ঠিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -9344,6 +9934,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 1949.** NATO (North Atlantic Treaty Organization) was created when 12 countries signed the North Atlantic Treaty in Washington, D.C. on **4 April 1949**.
 
@@ -9360,6 +9951,7 @@
    - Members: 30 at the time of this 2022 exam; Finland joined in 2023 and Sweden in 2024, making 32.
    - Rival bloc in the Cold War: Warsaw Pact (1955), dissolved in 1991.
 
+   </blockquote>
    </details>
 
 78. **কোন দেশটির ভেটো ক্ষমতা নেই?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -9373,6 +9965,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Germany.** Only the five **permanent members** of the UN Security Council have veto power, and Germany is not one of them.
 
@@ -9391,6 +9984,7 @@
    | Votes needed to pass a resolution | 9, with no P5 veto |
    | Countries seeking a permanent seat (G4) | Germany, Japan, India, Brazil |
 
+   </blockquote>
    </details>
 
 79. **কোন দেশটি Group of Seven (G-7) এর সদস্য নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -9404,6 +9998,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Sweden.** The G7 (Group of Seven) has exactly seven member countries — Canada, France, Germany, Italy, Japan, the United Kingdom and the United States — and Sweden is not one of them.
 
@@ -9420,6 +10015,7 @@
    - G8 = G7 + Russia; Russia was suspended in 2014.
    - G20 is a bigger group of 19 countries plus the EU (and the African Union since 2023).
 
+   </blockquote>
    </details>
 
 80. **এশীয় উন্নয়ন ব্যাংক এর সদর দপ্তর কোথায়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -9433,6 +10029,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Manila.** The Asian Development Bank (ADB) has its headquarters in Metro Manila, the Philippines (6 ADB Avenue, Mandaluyong City).
 
@@ -9453,6 +10050,7 @@
    | World Bank and IMF | Washington, D.C., USA |
    | New Development Bank (BRICS bank) | Shanghai, China |
 
+   </blockquote>
    </details>
 
 81. **জনসংখ্যার ভিত্তিতে সবচেয়ে বড় মুসলিম দেশ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
@@ -9466,6 +10064,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Indonesia.** Indonesia has the largest number of Muslims of any country in the world — more than 200 million people, about 13% of all Muslims on Earth.
 
@@ -9481,6 +10080,7 @@
    - Indonesia is the largest country in the world made up of islands (an *archipelago*); capital Jakarta.
    - "Largest Muslim population" (count) is different from "highest share of Muslims" (percentage).
 
+   </blockquote>
    </details>
 
 82. **ভারতের কোন রাজ্য Seven Sisters এর অন্তর্ভুক্ত নয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
@@ -9493,6 +10093,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Himachal Pradesh** (the given key). Himachal Pradesh is a Himalayan state in **north** India, far from the north-east, so it is not one of the Seven Sisters. Note: (ঘ) Sikkim is also not one of the Seven Sisters, so this question has two defensible answers.
 
@@ -9508,6 +10109,7 @@
    - The "brother": Sikkim.
    - Link to mainland India: Siliguri Corridor ("Chicken's Neck") in West Bengal.
 
+   </blockquote>
    </details>
 
 83. **CIRDAP এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
@@ -9520,6 +10122,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Dhaka.** CIRDAP (Centre on Integrated Rural Development for Asia and the Pacific) has its headquarters in Dhaka, at Chameli House, 17 Topkhana Road.
 
@@ -9536,6 +10139,7 @@
    - SAARC Agriculture Centre — Dhaka.
    - (By contrast, the SAARC Secretariat is in Kathmandu, Nepal.)
 
+   </blockquote>
    </details>
 
 84. **মানব উন্নয়ন সূচক (HDI) কোন সংস্থা প্রকাশ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -9548,6 +10152,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) UNDP.** The Human Development Index (HDI) is published by the **United Nations Development Programme (UNDP)** in its yearly *Human Development Report*.
 
@@ -9567,6 +10172,7 @@
    | Global Gender Gap Index | World Economic Forum |
    | Corruption Perceptions Index | Transparency International |
 
+   </blockquote>
    </details>
 
 85. **পৃথিবীর সর্বাপেক্ষা জ্বালানি তেল উৎপাদনকারী দেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -9579,6 +10185,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) United States.** The USA has been the world's largest crude oil producer since 2018, and it was still first in 2022 (the year of this exam).
 
@@ -9596,6 +10203,7 @@
    - Largest proven oil reserves: Venezuela.
    - OPEC headquarters: Vienna, Austria.
 
+   </blockquote>
    </details>
 
 86. **জাতিসংঘের কোন অঙ্গ সংস্থা কোনো দেশের LDC থেকে Developing Country এবং Developing Country থেকে Developed Country এর বিষয়টি নির্ধারণ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -9608,6 +10216,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Economic and Social Council (ECOSOC).** Decisions on whether a country leaves the Least Developed Country (LDC) list are prepared inside ECOSOC, through its expert body called the **Committee for Development Policy (CDP)**.
 
@@ -9623,6 +10232,7 @@
    - Review body: Committee for Development Policy (CDP), under ECOSOC; review every 3 years.
    - Bangladesh: first met the criteria in 2018; recommended for graduation in 2021.
 
+   </blockquote>
    </details>
 
 87. **ফ্রান্সের সম্রাট নেপোলিয়ান মারা যান কোথায়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -9635,6 +10245,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Saint Helena island.** Napoleon Bonaparte died in exile on the island of Saint Helena in the South Atlantic Ocean on **5 May 1821**.
 
@@ -9655,6 +10266,7 @@
    | 1815–1821 | Second exile, on Saint Helena (South Atlantic) |
    | 5 May 1821 | Dies on Saint Helena |
 
+   </blockquote>
    </details>
 
 88. **গুড ফ্রাইডে চুক্তি কোন দেশের শান্তির জন্য হয়েছিল?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
@@ -9667,6 +10279,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Ireland** — more exactly, **Northern Ireland**. The Good Friday Agreement (also called the Belfast Agreement) was signed on **10 April 1998** to bring peace to Northern Ireland.
 
@@ -9682,6 +10295,7 @@
    - Oslo Accords (1993): Israel and the PLO.
    - Camp David Accords (1978): Egypt and Israel.
 
+   </blockquote>
    </details>
 
 89. **গ্রীনল্যান্ড কোন দেশ দ্বারা শাসিত অথবা নিয়ন্ত্রিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
@@ -9694,6 +10308,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Denmark.** Greenland is an **autonomous territory** inside the Kingdom of Denmark.
 
@@ -9709,6 +10324,7 @@
    - Home rule 1979; self-government 21 June 2009.
    - The **Faroe Islands** are the other self-governing territory of Denmark.
 
+   </blockquote>
    </details>
 
 90. **Which country has Bengali as official language in Africa?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -9722,6 +10338,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Sierra Leone.** In 2002 the West African country Sierra Leone declared Bangla (Bengali) an **honorary official language**, to thank Bangladeshi UN peacekeepers.
 
@@ -9738,6 +10355,7 @@
    - In India, Bangla is an official language of **West Bengal** and **Tripura**.
    - **21 February** is International Mother Language Day, declared by UNESCO in 1999.
 
+   </blockquote>
    </details>
 
 91. **ন্যাশনাল কংগ্রেস কত সালে গঠিত হয়?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -9745,6 +10363,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 1885.** The Indian National Congress was founded on **28 December 1885** in Bombay (now Mumbai).
 
@@ -9760,6 +10379,7 @@
    | Delegates at first session | 72 |
    | All-India Muslim League | founded 1906, Dhaka |
 
+   </blockquote>
    </details>
 
 92. **World Trade Organization (WTO)- এর সদর দপ্তর কোথায় অবস্থিত?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -9767,6 +10387,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Geneva, Switzerland.** The World Trade Organization (WTO) has its headquarters in Geneva, in a building called the Centre William Rappard.
 
@@ -9778,12 +10399,14 @@
    - Highest decision body: the Ministerial Conference, which meets about every two years.
    - Other Geneva bodies: WHO, ILO, UNHCR, Red Cross (ICRC).
 
+   </blockquote>
    </details>
 
 93. **দক্ষিণ এশিয়ার দীর্ঘতম টাওয়ার কোথায় অবস্থিত? **Ans: কলম্বো**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Colombo (Sri Lanka).** The **Lotus Tower** in Colombo is the tallest tower in South Asia — about **350 m** (351.5 m by some measurements).
 
@@ -9794,12 +10417,14 @@
    - It is a self-supported tower; a taller guyed radio mast in India (held up by cables) is not counted as a tower.
    - Tallest building in the world: **Burj Khalifa**, Dubai (about 828 m).
 
+   </blockquote>
    </details>
 
 94. **International Day for Total Elimination of Nuclear Weapons 2022? **Ans: ২৬ সেপ্টেম্বর**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 26 September.** The International Day for the Total Elimination of Nuclear Weapons is observed every year on **26 September**, including in 2022.
 
@@ -9814,12 +10439,14 @@
    | Hiroshima atomic bombing | 6 August 1945 |
    | Nagasaki atomic bombing | 9 August 1945 |
 
+   </blockquote>
    </details>
 
 95. **আন্তর্জাতিক ট্রান্সলেশন দিবসের থিম কি? **Ans: A world without Barriers**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: "A World without Barriers".** This was the theme of **International Translation Day 2022**.
 
@@ -9831,12 +10458,14 @@
    - Theme chosen by: International Federation of Translators (FIT).
    - International Mother Language Day: 21 February (UNESCO).
 
+   </blockquote>
    </details>
 
 96. **নোবেল পুরস্কার ২০২২, সাহিত্যে নোবেল কে পেয়েছেন **Ans: এনি আরনেল**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Annie Ernaux (France).** The French writer Annie Ernaux won the **Nobel Prize in Literature 2022**. The answer printed with the question is a misspelling of her name.
 
@@ -9850,6 +10479,7 @@
    | Nobel Peace 2022 | Ales Bialiatski (Belarus) with Memorial (Russia) and Center for Civil Liberties (Ukraine) |
    | Nobel prizes awarded by | Swedish Academy (Literature); Norwegian Nobel Committee (Peace) |
 
+   </blockquote>
    </details>
 
 97. **MoTiV কোন দেশের প্রতিষ্ঠান?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -9857,6 +10487,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Uganda.** MoTIV is a creative hub and *makerspace* in Kampala, the capital of Uganda.
 
@@ -9867,6 +10498,7 @@
    - Won the inaugural UNESCO–Bangladesh prize for the creative economy (2021).
    - Uganda: capital Kampala; East African country on Lake Victoria.
 
+   </blockquote>
    </details>
 
 98. **SDG এর Goal কয়টি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -9874,6 +10506,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 17.** The Sustainable Development Goals (SDGs) have **17 goals** and **169 targets**.
 
@@ -9890,6 +10523,7 @@
 
    - Goal 1: No Poverty; Goal 2: Zero Hunger; Goal 4: Quality Education; Goal 13: Climate Action; Goal 17: Partnerships for the Goals.
 
+   </blockquote>
    </details>
 
 99. **প্লেগ মহামারী/ব্ল্যাক ডেথ শুরু হয় কোথায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
@@ -9902,6 +10536,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Italy.** Among the options, the Black Death entered Western Europe through Italy: in **October 1347** Genoese ships from the Black Sea brought the plague to the port of **Messina in Sicily**, and from there it spread across Europe.
 
@@ -9917,6 +10552,7 @@
    - Origin: Central Asia → Caffa (Crimea) → Messina, Sicily (Italy), October 1347.
    - Death toll: about one-third of Europe's population (25–30 million by common estimates).
 
+   </blockquote>
    </details>
 
 100. **বর্তমান বিশ্বের কোন দেশটির সংবিধানকে "শান্তি সংবিধান" বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -9929,6 +10565,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Japan.** Japan's constitution is called the **"Peace Constitution"** because its **Article 9** gives up war forever as a way to settle international disputes.
 
@@ -9945,6 +10582,7 @@
    - Germany's constitution: Basic Law (1949).
    - Unwritten constitution: United Kingdom.
 
+   </blockquote>
    </details>
 
 101. **বিশ্বে প্রথম দেশ হিসেবে করোনা গণটিকা প্রদান কার্যক্রম শুরু করে কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -9957,6 +10595,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) United Kingdom.** The UK began the world's first mass vaccination programme with a fully tested and approved COVID-19 vaccine on **8 December 2020**.
 
@@ -9971,6 +10610,7 @@
    - First person vaccinated in that rollout: Margaret Keenan (90).
    - Pfizer–BioNTech and Moderna are **mRNA** vaccines; Oxford–AstraZeneca uses a viral vector.
 
+   </blockquote>
    </details>
 
 102. **জনসংখ্যা বৃদ্ধির হার সর্বনিম্ন কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -9983,6 +10623,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Bulgaria** (the given key, with a caveat). Bulgaria is widely called the **world's fastest-shrinking country**, because a low birth rate, a high death rate and heavy emigration make its population fall every year. But note that different data sources rank the three Baltic/Balkan options differently.
 
@@ -10006,6 +10647,7 @@
    - Among the fastest-growing populations: African countries such as Niger and Somalia.
    - Main causes of decline: low fertility, emigration, ageing population.
 
+   </blockquote>
    </details>
 
 103. **এলিসি প্রাসাদ কোন দেশের প্রেসিডেন্টের বাসভবন?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
@@ -10018,6 +10660,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) France.** The **Élysée Palace** in Paris is the official residence and office of the President of France.
 
@@ -10037,6 +10680,7 @@
    | 10 Downing Street, London | Prime Minister of the UK |
    | Bangabhaban, Dhaka | President of Bangladesh |
 
+   </blockquote>
    </details>
 
 104. **ওয়াটার লু কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -10049,6 +10693,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Belgium.** Waterloo is a town in present-day **Belgium**, a little south of the capital Brussels.
 
@@ -10064,6 +10709,7 @@
    - Winners: Duke of Wellington (Britain) and Blücher (Prussia).
    - Napoleon's exiles: Elba (1814), Saint Helena (1815–1821).
 
+   </blockquote>
    </details>
 
 105. **জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -10076,6 +10722,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Kuril Islands.** Japan and Russia dispute the four southernmost islands of the **Kuril chain**, which Japan calls the **Northern Territories** and Russia calls the **Southern Kurils**.
 
@@ -10097,6 +10744,7 @@
    | Falkland (Malvinas) Islands | UK – Argentina |
    | Chagos Archipelago (Diego Garcia) | UK – Mauritius |
 
+   </blockquote>
    </details>
 
 106. **"Impossible is a word to be found in a fools dictionary" উক্তিটি কার?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -10109,6 +10757,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Napoleon.** The famous line "Impossible is a word to be found only in the dictionary of fools" is popularly credited to Napoleon Bonaparte, the French general and emperor.
 
@@ -10123,6 +10772,7 @@
    - Napoleon Bonaparte was a French military leader who became Emperor of the French.
    - The quote is often shortened to "Impossible is a word found only in a fool's dictionary."
 
+   </blockquote>
    </details>
 
 107. **মহেঞ্জোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
@@ -10136,6 +10786,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Indus (সিন্ধু).** Mohenjo-daro was one of the largest cities of the Indus Valley Civilisation, also called the Harappan Civilisation.
 
@@ -10156,6 +10807,7 @@
    | UNESCO World Heritage Site | 1980 |
    | Other key sites | Harappa, Lothal, Dholavira, Kalibangan |
 
+   </blockquote>
    </details>
 
 108. **হরপ্পা মহেনজোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
@@ -10168,6 +10820,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Indus (সিন্ধু).** Harappa and Mohenjo-daro were both major cities of the Indus Valley Civilisation, which is also called the Harappan Civilisation after Harappa.
 
@@ -10187,6 +10840,7 @@
    - Mature phase: about 2600–1900 BCE (Bronze Age).
    - Other well-known sites: Lothal, Dholavira, Kalibangan, Rakhigarhi.
 
+   </blockquote>
    </details>
 
 109. **ISO কিসের সাথে সম্পর্কিত?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -10199,6 +10853,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Apple.** The question really means **iOS**, the mobile operating system made by Apple. "ISO" is a typing mistake in the question.
 
@@ -10218,6 +10873,7 @@
    | Android | Google |
    | Windows | Microsoft |
 
+   </blockquote>
    </details>
 
 110. **জাতিসংঘের কোন সংস্থাটি রিফিউজি নিয়ে কাজ করে?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -10230,6 +10886,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) UNHCR.** The Office of the United Nations High Commissioner for Refugees (UNHCR) is the UN body that protects and helps refugees.
 
@@ -10248,6 +10905,7 @@
    | Headquarters | Geneva, Switzerland |
    | Nobel Peace Prize | 1954 and 1981 |
 
+   </blockquote>
    </details>
 
 111. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -10260,6 +10918,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) The Bahamas.** Nassau is the capital and largest city of The Bahamas.
 
@@ -10277,6 +10936,7 @@
    | Cuba | Havana |
    | Madagascar | Antananarivo |
 
+   </blockquote>
    </details>
 
 112. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -10289,6 +10949,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) France.** The people of France gave the Statue of Liberty to the United States as a gift of friendship.
 
@@ -10308,6 +10969,7 @@
    | Location | Liberty Island, New York Harbor |
    | UNESCO World Heritage Site | 1984 |
 
+   </blockquote>
    </details>
 
 113. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -10320,6 +10982,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) August 30.** The International Day of the Victims of Enforced Disappearances is observed every year on 30 August.
 
@@ -10332,6 +10995,7 @@
    - Victims of Enforced Disappearances Day: **30 August**.
    - The UN General Assembly's 1992 Declaration on the Protection of all Persons from Enforced Disappearance is the key early UN document on this issue.
 
+   </blockquote>
    </details>
 
 114. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -10344,6 +11008,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Afghanistan, Iran and Pakistan.** The *Golden Crescent* is the region where these three countries meet, one of Asia's two big areas of illegal opium production.
 
@@ -10360,6 +11025,7 @@
    | Golden Crescent | Afghanistan, Iran, Pakistan | opium / heroin |
    | Golden Triangle | Myanmar, Laos, Thailand | opium / heroin |
 
+   </blockquote>
    </details>
 
 115. **Who is the new secretary General of BIMSTEC?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -10372,6 +11038,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Tenzin Lekphell (Bhutan).** At the time of this exam (October 2021), the BIMSTEC Secretary General was Tenzin Lekphell of Bhutan. He took office on 6 November 2020.
 
@@ -10387,6 +11054,7 @@
    - Tenzin Lekphell (Bhutan): third Secretary General, 6 Nov 2020 – 6 Nov 2023.
    - He followed M. Shahidul Islam of Bangladesh.
 
+   </blockquote>
    </details>
 
 116. **Who is the writer of the book named A Promise Land?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -10399,6 +11067,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Barack Obama.** *A Promised Land* is a memoir written by Barack Obama, the 44th President of the United States (2009–2017).
 
@@ -10414,6 +11083,7 @@
    | *The Audacity of Hope* | 2006 |
    | *A Promised Land* | 2020 |
 
+   </blockquote>
    </details>
 
 117. **According to the ‘Sustainable Development goals (SFG) Index 2020’ Bangladesh has been ranked ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -10426,6 +11096,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 109th.** In the SDG Index 2020, Bangladesh ranked **109th**, up 7 places from 116th in 2019.
 
@@ -10444,6 +11115,7 @@
 
    - South Asia 2020: India 117th, Pakistan 134th, Afghanistan 139th.
 
+   </blockquote>
    </details>
 
 118. **Which word is named as “Word of the year 2020” in Cambridge Dictionary?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -10456,6 +11128,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Quarantine.** Cambridge Dictionary chose **"quarantine"** as its Word of the Year 2020, not "lockdown".
 
@@ -10473,6 +11146,7 @@
    | Collins | lockdown |
    | Oxford | no single word (named several words instead) |
 
+   </blockquote>
    </details>
 
 119. **Which of the following is the Scandinavian Country?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -10485,6 +11159,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Norway** — but note that **(b) Sweden** and **(d) Denmark** are also Scandinavian, so the question has three correct options. Only **(c) Netherland** is wrong.
 
@@ -10502,6 +11177,7 @@
    | Nordic countries | the above + Finland, Iceland |
    | Low Countries (Benelux) | Belgium, Netherlands, Luxembourg |
 
+   </blockquote>
    </details>
 
 120. **Where did Leandso dis Vind draw his farmers from “The Last Supper”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -10514,6 +11190,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Milan.** Leonardo da Vinci painted his famous mural *The Last Supper* in Milan, Italy. (The question is badly typed; it means "Where did Leonardo da Vinci paint his famous *The Last Supper*?")
 
@@ -10530,6 +11207,7 @@
    | *The Last Supper* | Santa Maria delle Grazie, Milan |
    | *Mona Lisa* | Louvre Museum, Paris |
 
+   </blockquote>
    </details>
 
 121. **Which of the SDG google speaks about women empowerment?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -10542,6 +11220,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) SDG 5.** Sustainable Development Goal 5 is "Achieve gender equality and empower all women and girls".
 
@@ -10562,12 +11241,14 @@
 
    - 17 goals, adopted in 2015, target year 2030.
 
+   </blockquote>
    </details>
 
 122. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: "BRICS: Challenges of the Time for the Youth".** This was the theme of the 6th BRICS Youth Summit, hosted by Russia, the BRICS chair, at the end of November 2020 (it closed on 1 December), mostly online.
 
@@ -10582,6 +11263,7 @@
    | 6th BRICS Youth Summit | BRICS: Challenges of the Time for the Youth |
    | 12th BRICS Summit / BRICS year 2020 | BRICS Partnership for Global Stability, Shared Security and Innovative Growth |
 
+   </blockquote>
    </details>
 
 123. **স্টিফেন হকিং একজন-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -10594,6 +11276,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Physicist (পদার্থবিদ).** Stephen Hawking was an English theoretical physicist and cosmologist.
 
@@ -10613,6 +11296,7 @@
    | Post | Lucasian Professor of Mathematics, Cambridge (1979–2009) |
    | Life | 1942–2018 |
 
+   </blockquote>
    </details>
 
 124. **চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -10625,6 +11309,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Uyghur (উইঘুর).** The Uyghurs are the main Muslim community of China's Xinjiang region.
 
@@ -10640,6 +11325,7 @@
    - Uyghurs: Turkic language, mostly Sunni Islam.
    - Other Muslim minorities in China include the Hui, Kazakhs and Kyrgyz.
 
+   </blockquote>
    </details>
 
 125. **বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -10652,6 +11338,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IFC.** The International Finance Corporation is the World Bank Group member that invests in and advises **private-sector** businesses in developing countries.
 
@@ -10671,6 +11358,7 @@
    | MIGA | political-risk guarantees |
    | ICSID | investment dispute settlement |
 
+   </blockquote>
    </details>
 
 126. **সামন্তবাদ কোন ইউরোপীয় দেশে প্রথম সূত্রপাত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -10683,6 +11371,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) France (ফ্রান্স).** Feudalism first took shape in the Frankish kingdom — the land that became France — in the 9th century.
 
@@ -10696,6 +11385,7 @@
    - Feudalism began in the Frankish lands (France), 9th century.
    - Key terms: *fief* = land grant; *vassal* = person who holds land from a lord; *serf* = peasant tied to the land.
 
+   </blockquote>
    </details>
 
 127. **ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -10708,6 +11398,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Rio de Janeiro, Brazil (ব্রাজিলের রিওডিজেনিরোতে).** The Earth Summit was held in Rio de Janeiro from 3 to 14 June 1992.
 
@@ -10726,6 +11417,7 @@
 
    - Outputs of 1992: UNFCCC, CBD, Agenda 21, Rio Declaration.
 
+   </blockquote>
    </details>
 
 128. **'কালাপানি' কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -10738,6 +11430,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) India and Nepal (ভারত ও নেপাল).** Kalapani is a border area that India administers and Nepal claims.
 
@@ -10751,6 +11444,7 @@
    - River: Kali / Mahakali.
    - Nepal's new map: May 2020.
 
+   </blockquote>
    </details>
 
 129. **Black Monday is related to -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -10763,6 +11457,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Stock market.** "Black Monday" is the name for Monday, 19 October 1987, when stock markets around the world crashed.
 
@@ -10775,6 +11470,7 @@
    - Black Monday: 19 October 1987, global stock market crash.
    - Dow Jones fell 22.6% in one day.
 
+   </blockquote>
    </details>
 
 130. **Which of the following countries is the latest member of the United Nations?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -10787,6 +11483,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) South Sudan.** South Sudan is the newest member of the United Nations. It was admitted on 14 July 2011 as the 193rd member.
 
@@ -10805,6 +11502,7 @@
    | Observer states | Holy See (Vatican) and Palestine |
    | Bangladesh joined | 17 September 1974 |
 
+   </blockquote>
    </details>
 
 131. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -10817,6 +11515,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Bhutan.** Bhutan is known as the "Land of the Thunder Dragon"; exam books phrase it as "Thunderbolt of Asia" or "Land of Thunderbolt".
 
@@ -10831,6 +11530,7 @@
    - Bhutan = Druk Yul = Land of the Thunder Dragon.
    - Capital of Bhutan: Thimphu.
 
+   </blockquote>
    </details>
 
 132. **The name of the parliament of USA is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
@@ -10843,6 +11543,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Congress.** The national parliament (legislature) of the USA is called the **Congress**.
 
@@ -10860,6 +11561,7 @@
    | UK | Parliament (House of Lords + House of Commons) |
    | Bangladesh | Jatiya Sangsad (unicameral) |
 
+   </blockquote>
    </details>
 
 133. **Which of the following organization is concerned for the climate change?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
@@ -10872,6 +11574,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IPCC.** The Intergovernmental Panel on Climate Change is the UN body set up specifically to study climate change.
 
@@ -10890,6 +11593,7 @@
    | Nobel Peace Prize | 2007 (with Al Gore) |
    | Main output | Assessment Reports |
 
+   </blockquote>
    </details>
 
 134. **The owner of the Greenland is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
@@ -10902,6 +11606,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Denmark.** Greenland is an autonomous territory within the Kingdom of Denmark.
 
@@ -10919,6 +11624,7 @@
    | Self-rule | 2009 |
    | Record | world's largest island |
 
+   </blockquote>
    </details>
 
 135. **Theme of AIDS day of 2021 is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
@@ -10931,6 +11637,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) "End Inequalities, End AIDS".** This was the theme of World AIDS Day 2021, used by WHO and UNAIDS.
 
@@ -10944,6 +11651,7 @@
    - 2021 theme: "End inequalities. End AIDS." (UNAIDS: "... End pandemics.")
    - The theme links to the UN Global AIDS Strategy 2021–2026.
 
+   </blockquote>
    </details>
 
 136. **Who was the director of the film “Let there be Light”?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -10956,6 +11664,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Zahir Raihan.** *Let There Be Light* was an English-language film that Zahir Raihan started but never finished.
 
@@ -10976,6 +11685,7 @@
    | *Hajar Bachhor Dhore* | His famous novel |
    | Disappearance | 30 January 1972, Mirpur |
 
+   </blockquote>
    </details>
 
 137. **Which country first gave recognition to Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -10988,6 +11698,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Bhutan.** Bhutan was the first country to recognise Bangladesh as an independent state, on 6 December 1971.
 
@@ -11003,6 +11714,7 @@
    - Second: **India** (same day, a few hours later).
    - Questions sometimes ask "first country to recognise" and give India as an option; the correct answer remains Bhutan.
 
+   </blockquote>
    </details>
 
 138. **Omicron, the new variant of COVID-19 is originated from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -11015,6 +11727,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) South Africa.** South Africa first reported the Omicron variant of COVID-19 to the World Health Organization (WHO) on 24 November 2021.
 
@@ -11036,6 +11749,7 @@
 
    - WHO names variants with Greek letters so that no country is blamed by name.
 
+   </blockquote>
    </details>
 
 139. **Country participated as "Observer"in "Victory Day Parade 2021";** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -11048,6 +11762,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) USA.** At the Victory Day Parade of 16 December 2021, the United States sent a military *observer* group, while India, Russia and Bhutan sent marching contingents.
 
@@ -11066,6 +11781,7 @@
    - Observer groups: **USA, Mexico**.
    - Guest of Honour: Indian President **Ram Nath Kovind**.
 
+   </blockquote>
    </details>
 
 140. **The Nobel Laureate Adbulrazak Gurnah is from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -11078,6 +11794,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Tanzania.** Abdulrazak Gurnah, winner of the 2021 Nobel Prize in Literature, was born in Zanzibar, which is part of Tanzania.
 
@@ -11093,6 +11810,7 @@
    - Famous novel: ***Paradise***.
    - Main themes: colonialism and refugees.
 
+   </blockquote>
    </details>
 
 141. **২০২০ সালে শান্তিতে নোবেল পুরস্কার লাভ করে?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -11105,6 +11823,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) World Food Programme.** The UN World Food Programme (WFP) won the 2020 Nobel Peace Prize for its fight against hunger.
 
@@ -11125,6 +11844,7 @@
 
    - WFP headquarters: **Rome, Italy**.
 
+   </blockquote>
    </details>
 
 142. **বিশ্বস্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -11137,6 +11857,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Geneva.** The headquarters of the World Health Organization (WHO) is in Geneva, Switzerland.
 
@@ -11160,6 +11881,7 @@
 
    - World Health Day: **7 April**.
 
+   </blockquote>
    </details>
 
 143. **রাখাইনের পূর্ব নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
@@ -11172,6 +11894,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Arakan.** Rakhine State in Myanmar was earlier called Arakan.
 
@@ -11193,6 +11916,7 @@
    - Rakhine borders Bangladesh; most Rohingya refugees come from here.
    - Bangladesh's border with Myanmar is the river **Naf**.
 
+   </blockquote>
    </details>
 
 144. **Which one of the following is not an official language of United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
@@ -11211,9 +11935,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    ২০ জুন বিশ্ব শরণার্থী দিবস পালন করা হয়।
 
+   </blockquote>
    </details>
 
 **আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট অবস্থিত-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11226,9 +11952,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট (IRRI) ফিলিপাইনের ম্যানিলায় (লস ব্যানোস) অবস্থিত।
 
+   </blockquote>
    </details>
 
 **মার্কিন প্রেসিডেন্ট 'ডোনাল্ড ট্রাম্প' কততম প্রেসিডেন্ট?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11241,9 +11969,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    ডোনাল্ড ট্রাম্প যুক্তরাষ্ট্রের ৪৭তম প্রেসিডেন্ট।
 
+   </blockquote>
    </details>
 
 **বাংলাদেশের জাতীয় প্রতীকের ডিজাইনার কে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11256,9 +11986,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    বাংলাদেশের জাতীয় প্রতীকের নকশাকার শিল্পী কামরুল হাসান।
 
+   </blockquote>
    </details>
 
 **বাংলাদেশ স্ট্রিট কোথায় অবস্থিত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11271,9 +12003,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    বাংলাদেশ স্ট্রিট আইভরি কোস্টে অবস্থিত। কিন্তু অপশনগুলোতে আইভরি কোস্ট নেই। উল্লেখ্য, লাইবেরিয়ায় রয়েছে "বাংলাদেশ স্কয়ার"।
 
+   </blockquote>
    </details>
 
 **প্রফেসর ড. মুহাম্মদ ইউনুস কত সালে নোবেল পুরষ্কার লাভ** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11286,9 +12020,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    ড. মুহাম্মদ ইউনূস এবং গ্রামীণ ব্যাংক ২০০৬ সালে শান্তিতে নোবেল পুরস্কার লাভ করেন।
 
+   </blockquote>
    </details>
 
 **খ্রিস্টান ধর্মের ধর্মীয় গুরু পোপ ফ্রান্সিস মারা যান--** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11301,9 +12037,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    পোপ ফ্রান্সিস মারা যান ২১ এপ্রিল ২০২৫ সালে। তাই সঠিক উত্তর অপশন খ।
 
+   </blockquote>
    </details>
 
 **বাংলাদেশে পারমাণবিক বিদ্যুৎ কেন্দ্র স্থাপিত হয় –** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11316,9 +12054,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎ কেন্দ্র পাবনার রূপপুরে স্থাপিত হচ্ছে।
 
+   </blockquote>
    </details>
 
 **বর্তমানে দেশে কত শতাংশ বিদ্যুৎ গ্যাসের মাধ্যমে উৎপাদিত হয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11331,9 +12071,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    বর্তমানে দেশের বিদ্যুৎ উৎপাদনের প্রায় অর্ধেক (৪৭%-৫২%) প্রাকৃতিক গ্যাস ব্যবহার করে উৎপাদিত হয়।
 
+   </blockquote>
    </details>
 
 **ভারত থেকে আমদানিকৃত বিদ্যুৎ HVDC লাইন দেশের কোন জেলা দিয়ে প্রবেশ করেছে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11346,9 +12088,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    ভারত থেকে আমদানিকৃত বিদ্যুৎ ভেড়ামারা, কুষ্টিয়া (HVDC) সাবস্টেশন দিয়ে বাংলাদেশে প্রবেশ করেছে।
 
+   </blockquote>
    </details>
 
 **বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11361,9 +12105,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    বাংলাদেশে নবায়নযোগ্য জ্বালানির প্রধান উৎস হলো সৌর বিদ্যুৎ (সোলার পাওয়ার)।
 
+   </blockquote>
    </details>
 
 **বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -11376,15 +12122,18 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    বর্তমানে বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন হলো ৪০০ কেভি (400 kV)।
 
+   </blockquote>
    </details>
 
    answer: c — Portuguese  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
 
@@ -11403,6 +12152,7 @@
    - Working languages of the Secretariat: **English and French**.
    - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
 
+   </blockquote>
    </details>
 
 145. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -11415,6 +12165,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 54.** In 2020, when this exam was held, the Commonwealth of Nations had 54 member countries.
 
@@ -11432,6 +12183,7 @@
    - Bangladesh joined in **1972**.
    - Headquarters: Marlborough House, **London**.
 
+   </blockquote>
    </details>
 
 146. **What is the position of Bangladesh in the Financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -11444,6 +12196,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 54th.** In the Tax Justice Network's **Financial Secrecy Index (FSI) 2020**, Bangladesh was ranked 54th.
 
@@ -11457,6 +12210,7 @@
    - Bangladesh: **54th in 2020** (first time ranked), **52nd in 2022**.
    - The index measures financial secrecy, not privacy of ordinary users.
 
+   </blockquote>
    </details>
 
 147. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -11469,6 +12223,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Cologny.** The World Economic Forum (WEF) has its headquarters in Cologny, a town just outside Geneva, Switzerland.
 
@@ -11486,6 +12241,7 @@
    - Founder: **Klaus Schwab**, 1971.
    - WEF publishes the Global Competitiveness Report and the Global Gender Gap Report.
 
+   </blockquote>
    </details>
 
 148. **The term of a non-permanent member of the UN security council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
@@ -11498,6 +12254,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2 years.** Each non-permanent member of the UN Security Council serves a two-year term.
 
@@ -11518,6 +12275,7 @@
 
    - Bangladesh has served as a non-permanent member twice (1979–80 and 2000–01).
 
+   </blockquote>
    </details>
 
 149. **Which one of the following is not an official language of the United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -11530,6 +12288,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
 
@@ -11548,6 +12307,7 @@
    - Working languages of the Secretariat: **English and French**.
    - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
 
+   </blockquote>
    </details>
 
 150. **প্রতিবছর বিশ্ব তামাকমুক্ত দিবস পালিত হয় কোন তারিখে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -11560,6 +12320,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 31 May.** World No Tobacco Day is observed every year on 31 May.
 
@@ -11580,6 +12341,7 @@
 
    - World No Tobacco Day is run by **WHO**.
 
+   </blockquote>
    </details>
 
 151. **'জোংখা' কোন দেশের ভাষা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -11592,6 +12354,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Bhutan.** "জোংখা" (Dzongkha) is the national and official language of Bhutan.
 
@@ -11614,6 +12377,7 @@
 
    - Bhutan's currency: Ngultrum.
 
+   </blockquote>
    </details>
 
 152. **করোনা ভাইরাস নিয়ে তথ্য গোপন করার অভিযোগ এনে যুক্তরাষ্ট্রের কোন অঙ্গরাজ্য চীনের বিরুদ্ধে মামলা করেছে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
@@ -11626,6 +12390,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Missouri.** On 21 April 2020, the US state of Missouri sued the Chinese government, accusing it of hiding information about the coronavirus outbreak.
 
@@ -11638,6 +12403,7 @@
    - First US state to sue China over COVID-19: **Missouri** (April 2020).
    - China called the lawsuit "absurd".
 
+   </blockquote>
    </details>
 
 153. **'লিটল বাংলাদেশ' এর অবস্থান কোথায়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
@@ -11650,6 +12416,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Los Angeles.** "Little Bangladesh" is an officially named neighbourhood in Los Angeles, California, USA.
 
@@ -11664,6 +12431,7 @@
    - Little Bangladesh: **Los Angeles, USA** (named 2010).
    - Banglatown: **Brick Lane, East London, UK**.
 
+   </blockquote>
    </details>
 
 154. **Which one is not a part of the World Bank Group?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -11676,6 +12444,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IMF.** The International Monetary Fund (IMF) is a separate organisation; it is not part of the World Bank Group.
 
@@ -11696,6 +12465,7 @@
    - "World Bank" = IBRD + IDA.
    - Bretton Woods twins: **World Bank and IMF**; both have headquarters in **Washington, D.C.**
 
+   </blockquote>
    </details>
 
 155. **World Literacy Day is observed on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -11708,6 +12478,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) September 8.** International (World) Literacy Day is observed every year on 8 September.
 
@@ -11721,6 +12492,7 @@
    - Declared by **UNESCO** in **1966**; first observed in **1967**.
    - Related: International Mother Language Day is **21 February** (also declared by UNESCO).
 
+   </blockquote>
    </details>
 
 ## Everyday Science (98)
@@ -11735,6 +12507,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Mars.** Mars is called the **Red Planet** because its surface rocks and dust are rich in **iron oxide** (rust), which looks reddish-orange.
 
@@ -11757,6 +12530,7 @@
    | Green planet / rolls on its side | Uranus |
    | Smallest and closest to the Sun | Mercury |
 
+   </blockquote>
    </details>
 
 2. **Which vitamin is naturally produced in the human body when exposed to sunlight?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
@@ -11769,6 +12543,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Vitamin D.** The skin makes vitamin D when it is exposed to the **ultraviolet-B (UVB)** rays in sunlight, so it is called the *sunshine vitamin*.
 
@@ -11791,6 +12566,7 @@
 
    - Fat-soluble vitamins: **A, D, E, K**.
 
+   </blockquote>
    </details>
 
 3. **For velocity (V) frequency (f), and wavelength (λ), we have:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
@@ -11803,6 +12579,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) v = f × λ.** The speed of a wave equals its **frequency multiplied by its wavelength**.
 
@@ -11822,6 +12599,7 @@
    - Speed of sound in air ≈ 332 m/s at 0 °C (about 343 m/s at 20 °C).
    - When a wave goes into a new medium, its **frequency stays the same**; speed and wavelength change.
 
+   </blockquote>
    </details>
 
 4. **____ equation describes the wave nature of particles.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
@@ -11834,6 +12612,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Schrödinger.** The **Schrödinger equation** describes how the *wave function* of a particle such as an electron behaves, so it is the equation of the wave nature of matter.
 
@@ -11850,6 +12629,7 @@
    - Planck: energy of light comes in packets, E = hf.
    - Einstein: photoelectric effect (Nobel Prize 1921).
 
+   </blockquote>
    </details>
 
 5. **তরল পদার্থে তাপ স্থানান্তর প্রক্রিয়ার নাম কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
@@ -11862,6 +12642,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) convection.** In liquids (and gases), heat moves mainly by **convection**. Option (ক) is printed as "Porichalon", which is a misprint of "Poricholon", the Bengali word for convection, so (ক) is the intended answer.
 
@@ -11880,6 +12661,7 @@
    | Convection | yes | liquids and gases | boiling water, sea breeze |
    | Radiation | no | vacuum too | Sun's heat reaching Earth |
 
+   </blockquote>
    </details>
 
 6. **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -11892,6 +12674,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 0 kelvin.** Absolute zero is **0 K**, which equals **−273.15 °C** (often rounded to −273 °C). The "±" in the printed options is a misprint of the degree sign.
 
@@ -11909,6 +12692,7 @@
    - Normal human body temperature: 37 °C = 98.6 °F.
    - Water freezes at 0 °C / 32 °F / 273 K and boils at 100 °C / 212 °F / 373 K.
 
+   </blockquote>
    </details>
 
 7. **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -11921,6 +12705,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Hygrometer.** A **hygrometer** is the instrument that measures the **humidity** (amount of water vapour) in the air.
 
@@ -11944,6 +12729,7 @@
    | Hydrometer | specific gravity (density) of liquids |
    | Odometer | distance travelled by a vehicle |
 
+   </blockquote>
    </details>
 
 8. **আকাশে রংধনু সৃষ্টির কারণ-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -11956,6 +12742,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) raindrops.** A rainbow forms when sunlight passes through **raindrops** (water droplets) floating in the air. Each drop acts like a small prism.
 
@@ -11975,6 +12762,7 @@
    - A secondary rainbow comes from two reflections; its colours are reversed.
    - Blue sky: scattering of light by air molecules.
 
+   </blockquote>
    </details>
 
 9. **কোনটি মৌলিক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -11987,6 +12775,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Iron.** Iron (Fe) is an **element** (a basic substance), because it is made of only one kind of atom and cannot be broken into simpler substances by chemical means.
 
@@ -12010,6 +12799,7 @@
 
    - Number of known elements: **118**; most abundant element in Earth's crust: oxygen; most abundant metal in the crust: aluminium.
 
+   </blockquote>
    </details>
 
 10. **কোনটি চুম্বক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -12022,6 +12812,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Cobalt.** Cobalt is a **ferromagnetic** (strongly magnetic) substance: a magnet attracts it strongly and it can itself be made into a magnet.
 
@@ -12042,6 +12833,7 @@
 
    - Permanent magnets are often made of **alnico** (aluminium + nickel + cobalt) or steel; soft iron is used for temporary electromagnets.
 
+   </blockquote>
    </details>
 
 11. **কোন ঋতুতে শব্দ বায়ু মাধ্যমে দ্রুততম চলে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -12054,6 +12846,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) rainy season.** By the standard textbook rule, sound travels faster in **moist air** than in dry air, and air is most humid in the rainy season, so this is the answer exam keys give.
 
@@ -12070,6 +12863,7 @@
    - Change of **pressure alone** (at constant temperature) does not change the speed of sound in a gas.
    - Sound cannot travel in a vacuum.
 
+   </blockquote>
    </details>
 
 12. **Thalassemia is a hereditary disease affecting— [ থ্যালাসেমিয়া কোন রোগকে প্রভাবিত করে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
@@ -12082,6 +12876,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Blood.** Thalassaemia is an **inherited blood disorder** in which the body cannot make enough normal **haemoglobin**, the oxygen-carrying protein in red blood cells.
 
@@ -12101,6 +12896,7 @@
    - World Thalassaemia Day: **8 May**.
    - If both parents are carriers, each child has a 25% chance of thalassaemia major.
 
+   </blockquote>
    </details>
 
 13. **'Thalassemia' is a hereditary disease affecting-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
@@ -12113,6 +12909,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Blood.** Thalassaemia is an **inherited blood disorder**: a faulty gene stops the body from making enough normal **haemoglobin**, the protein in red blood cells that carries oxygen.
 
@@ -12133,6 +12930,7 @@
    - World Thalassaemia Day: **8 May**.
    - Thalassaemia is common in South Asia, the Mediterranean and the Middle East.
 
+   </blockquote>
    </details>
 
 14. **কোন বোমায় মানুষ মরে, কিন্তু কোন স্থাপনার ক্ষতি হয় না?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -12145,6 +12943,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Neutron bomb.** A neutron bomb kills living things mainly with a burst of neutron radiation, while its blast is kept small, so buildings suffer much less damage.
 
@@ -12170,6 +12969,7 @@
    - The neutron bomb idea is credited to **Samuel T. Cohen** (USA, 1958).
    - First atom bomb used in war: **Hiroshima, 6 August 1945** ("Little Boy").
 
+   </blockquote>
    </details>
 
 15. **বিদ্যুৎধারায় সবচেয়ে বেশি প্রচলিত ধাতু কোনটি?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -12182,6 +12982,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: খ — "তামা" (copper).** Copper is the metal used most commonly for carrying electric current, because it conducts electricity very well and is much cheaper than silver.
 
@@ -12199,6 +13000,7 @@
    - Nichrome is used for heating coils (high resistance).
    - Rubber, glass and plastic are insulators.
 
+   </blockquote>
    </details>
 
 16. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -12211,6 +13013,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) stratosphere.** The ozone layer lies mainly in the lower **stratosphere**, about **15–35 km** above the Earth's surface.
 
@@ -12233,6 +13036,7 @@
 
    - Ozone is measured in **Dobson Units**; Ozone Day: **16 September**; Montreal Protocol: **1987**.
 
+   </blockquote>
    </details>
 
 17. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -12245,6 +13049,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Chloropicrin.** In the GK books used for these exams, the chemical name given for tear gas is **chloropicrin** (CCl₃NO₂), a substance that makes the eyes burn and water.
 
@@ -12265,6 +13070,7 @@
    | Dry ice | solid carbon dioxide |
    | Mustard gas | a chemical weapon (blister agent) |
 
+   </blockquote>
    </details>
 
 18. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -12277,6 +13083,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) calcium bicarbonate** (as keyed). Strictly, the main mineral of teeth is **calcium phosphate**, in the form called **hydroxyapatite**. No printed option names it, so the key picks the calcium carbonate-type compound, because tooth enamel also contains a small amount of carbonate.
 
@@ -12293,6 +13100,7 @@
    - Vitamin D helps absorb calcium; its lack causes rickets.
    - Adult humans have **32** teeth; children have **20** milk teeth.
 
+   </blockquote>
    </details>
 
 19. **নিউক্লিয়াসে কি থাকে?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -12305,6 +13113,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) protons and neutrons.** The nucleus at the centre of an atom contains **protons** (positive charge) and **neutrons** (no charge). Electrons move around the nucleus in shells (orbits).
 
@@ -12326,6 +13135,7 @@
    - Nucleus discovered by **Rutherford** (gold foil experiment, 1911).
    - Isotopes: same protons, different neutrons.
 
+   </blockquote>
    </details>
 
 20. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 404 (ET: ANZA)]*  
@@ -12338,6 +13148,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) red blood cells** (as keyed). The question is badly worded, but it asks which of these is a *blood cell* (blood corpuscle). Of the options, only red and white blood cells are cells; the key picks **red blood cells**, the most numerous blood cells.
 
@@ -12359,6 +13170,7 @@
    - RBCs are made in the **red bone marrow**; mature human RBCs have **no nucleus**.
    - Universal donor: **O negative**; universal recipient: **AB positive**.
 
+   </blockquote>
    </details>
 
 21. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -12371,6 +13183,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Silver bromide.** A photographic plate or film is coated with an *emulsion* (a thin layer of gelatin) holding tiny light-sensitive crystals of **silver bromide (AgBr)**.
 
@@ -12387,6 +13200,7 @@
    - Silver iodide: used in **cloud seeding** (artificial rain).
    - Silver nitrate: used in indelible (voting) ink.
 
+   </blockquote>
    </details>
 
 22. **কোন রঙের কাপে চা তাড়াতাড়ি ঠান্ডা হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -12399,6 +13213,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Black.** By the textbook rule, a **black** surface is the **best emitter** (radiator) of heat, so a black cup gives off heat fastest and the tea cools quickly.
 
@@ -12414,6 +13229,7 @@
    - Thermos (vacuum) flask walls are **silvered** to stop heat loss by radiation.
    - People wear white clothes in summer (reflect heat) and dark clothes in winter (absorb heat).
 
+   </blockquote>
    </details>
 
 23. **কাঁদানে গ্যাসের অপর নাম কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -12426,6 +13242,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Chloropicrin.** Bangladeshi general-science books give *chloropicrin* as the other (chemical) name of tear gas.
 
@@ -12443,6 +13260,7 @@
    - Mustard gas = a blister agent used in World War I.
    - Gas used in Bhopal disaster (1984) = methyl isocyanate (MIC).
 
+   </blockquote>
    </details>
 
 24. **বিশ্বব্রহ্মাণ্ডে সবচেয়ে বেশি প্রাপ্ত গ্যাস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -12455,6 +13273,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Hydrogen.** Hydrogen is the most abundant element in the universe — about 74% of all normal matter by mass.
 
@@ -12475,6 +13294,7 @@
    | Most abundant metal in the crust | Aluminium |
    | Human body (by mass) | Oxygen |
 
+   </blockquote>
    </details>
 
 25. **কোন যৌগটি কাপড়ের দাগ তুলতে সাহায্য করে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -12487,6 +13307,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Sodium carbonate.** Sodium carbonate (Na₂CO₃), called *washing soda*, is used to remove stains and clean clothes.
 
@@ -12507,6 +13328,7 @@
    | Bleaching powder | Calcium oxychloride, CaOCl₂ |
    | Limestone / marble | Calcium carbonate, CaCO₃ |
 
+   </blockquote>
    </details>
 
 26. **রঙিন টেলিভিশন থেকে যে ক্ষতিকর রশি বের হয় তার নাম?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -12519,6 +13341,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) X-rays (Röntgen rays).** Old colour TV sets with a picture tube give off a small amount of X-rays.
 
@@ -12534,6 +13357,7 @@
    - X-rays are used to see broken bones and to check luggage at airports.
    - Lead is the usual shield against X-rays and gamma rays.
 
+   </blockquote>
    </details>
 
 27. **কোন বোমায় মানুষ মরে, কিন্তু কোনো স্থাপনার ক্ষতি হয় না?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
@@ -12546,6 +13370,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Neutron bomb.** A neutron bomb kills living things with a burst of radiation but causes much less damage to buildings.
 
@@ -12562,6 +13387,7 @@
    - Neutron bomb was developed in the USA; Samuel Cohen is called its inventor.
    - First atom bombs used in war: Hiroshima (6 August 1945) and Nagasaki (9 August 1945).
 
+   </blockquote>
    </details>
 
 28. **কোন রংগুলিকে মৌলিক রং বলা হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -12569,6 +13395,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: it depends on what is being mixed.** For **light**, the primary colours are **red, green and blue**. For **paints** (the traditional artist's model), they are **red, yellow and blue** — the answer printed here.
 
@@ -12591,6 +13418,7 @@
    - Yellow, cyan and magenta are the **secondary colours** of light.
    - Two colours that make white light together are *complementary* (e.g. blue and yellow).
 
+   </blockquote>
    </details>
 
 29. **যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -12598,6 +13426,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 105 decibels (dB).** Bangladeshi general-knowledge books say sound louder than about 105 dB can make a person deaf.
 
@@ -12617,6 +13446,7 @@
    - Human hearing range: **20 Hz to 20,000 Hz**. Below 20 Hz is *infrasound*; above 20,000 Hz is *ultrasound*.
    - Hertz (Hz) measures pitch (frequency); decibel measures loudness.
 
+   </blockquote>
    </details>
 
 30. **মহাবিশ্বে মৌলিক বল কয়টি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -12630,6 +13460,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 4.** Nature has four fundamental forces: gravitation, electromagnetic force, strong nuclear force and weak nuclear force.
 
@@ -12654,6 +13485,7 @@
 
    - Electromagnetic + weak force are joined in the *electroweak theory*.
 
+   </blockquote>
    </details>
 
 31. **কোন রশ্মির ভেদন ক্ষমতা বেশি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -12667,6 +13499,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Gamma.** Gamma rays have the highest penetrating power, much more than alpha or beta rays.
 
@@ -12694,6 +13527,7 @@
    | Ionising power | Highest | Medium | Lowest |
    | Bent by electric/magnetic field | Yes | Yes (opposite way) | No |
 
+   </blockquote>
    </details>
 
 32. **পৃথিবীর কেন্দ্রে অভিকর্ষক ত্বরনের মান কত?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -12707,6 +13541,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Zero.** The acceleration due to gravity, *g*, is zero at the centre of the Earth.
 
@@ -12727,6 +13562,7 @@
    - Mass never changes; **weight = mg**, so weight at the centre of the Earth is zero.
    - On the Moon, g is about 1/6 of Earth's (about 1.62 m/s²).
 
+   </blockquote>
    </details>
 
 33. **কোনটি গ্রীন হাউজ গ্যাস নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -12740,6 +13576,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) O₂ (oxygen).** Oxygen does not absorb the heat (infrared) radiation given off by the Earth, so it is not a greenhouse gas.
 
@@ -12756,6 +13593,7 @@
    - **Kyoto Protocol** (1997) set limits on greenhouse gas emissions; **Paris Agreement** (2015) aims to keep warming well below 2 °C.
    - CFCs also destroy the ozone layer; the **Montreal Protocol** (1987) controls them.
 
+   </blockquote>
    </details>
 
 34. **লেন্সের ক্ষমতার একক কী?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -12769,6 +13607,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Dioptre.** The power of a lens is measured in dioptres (D).
 
@@ -12789,6 +13628,7 @@
    - For thin lenses placed together, total power = sum of powers: $P = P_1 + P_2$.
    - A doctor's prescription of "−2.0" means a concave lens of power −2 D (focal length 0.5 m).
 
+   </blockquote>
    </details>
 
 35. **কোন বস্তুকে ভূ-পৃষ্ঠ হতে 19.6\text{m} উপর থেকে ছেড়ে পৌঁছাতে বস্তুটি কত সময় লাগবে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -12802,6 +13642,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 2 sec.** An object dropped from 19.6 m takes 2 seconds to reach the ground (taking g = 9.8 m/s²).
 
@@ -12828,6 +13669,7 @@
    - In free fall (no air resistance), a heavy and a light object fall at the **same** rate — Galileo's result.
    - Distances fallen in the 1st, 2nd, 3rd second are in the ratio 1 : 3 : 5.
 
+   </blockquote>
    </details>
 
 36. **কোনটি মুদ্রা ধাতু নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -12841,6 +13683,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Roentgenium.** Copper, silver and gold are the *coinage metals*; roentgenium is a man-made radioactive element that has never been used for coins.
 
@@ -12855,6 +13698,7 @@
    - Roentgenium is named after **Wilhelm Röntgen**, the discoverer of X-rays.
    - Bronze = copper + tin; brass = copper + zinc.
 
+   </blockquote>
    </details>
 
 37. **CNG এর মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -12868,6 +13712,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Methane.** CNG (Compressed Natural Gas) is mainly methane (CH₄).
 
@@ -12888,6 +13733,7 @@
 
    - Methane is also called *marsh gas*; it is the main gas in biogas too.
 
+   </blockquote>
    </details>
 
 38. **তাপমাত্রা বাড়লে পরিবাহীর রোধ ---** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -12901,6 +13747,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Increases.** When the temperature of a metallic conductor rises, its resistance increases.
 
@@ -12923,6 +13770,7 @@
    - $R_t = R_0(1 + \alpha t)$, where α is the temperature coefficient.
    - Resistance also depends on length (R ∝ L) and cross-section area (R ∝ 1/A).
 
+   </blockquote>
    </details>
 
 39. **কোন ধাতু কক্ষ তাপমাত্রার তরল থাকে?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -12936,6 +13784,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Mercury.** Mercury (Hg) is the only metal that is liquid at normal room temperature.
 
@@ -12952,6 +13801,7 @@
    - Mercury's old name is *quicksilver*; it is poisonous.
    - Lightest metal: lithium; heaviest (densest) metal: osmium.
 
+   </blockquote>
    </details>
 
 40. **পাকস্থলীতে কোন এসিড উৎপন্ন হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -12965,6 +13815,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) HCl (hydrochloric acid).** The stomach produces hydrochloric acid.
 
@@ -12993,6 +13844,7 @@
 
    - Too much stomach acid causes *acidity*; antacids (bases like magnesium hydroxide) neutralise it.
 
+   </blockquote>
    </details>
 
 41. **কোন পদার্থ আন্তকণা আকর্ষণ বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -13006,6 +13858,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Sugar.** Sugar is a solid, and the attraction between particles is strongest in solids.
 
@@ -13031,6 +13884,7 @@
 
    - Changing solid → gas directly is *sublimation* (e.g. camphor, naphthalene, dry ice).
 
+   </blockquote>
    </details>
 
 42. **কোনটির তরঙ্গ দৈর্ঘ্য বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -13044,6 +13898,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Radio waves.** Radio waves have the longest wavelength in the electromagnetic spectrum.
 
@@ -13063,6 +13918,7 @@
    - Visible range: about 400 nm (violet) to 700 nm (red). Mnemonic: VIBGYOR.
    - All EM waves travel at about 3 × 10⁸ m/s in vacuum.
 
+   </blockquote>
    </details>
 
 43. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -13076,6 +13932,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Less.** Moist (humid) air is less dense than dry air at the same temperature and pressure.
 
@@ -13092,6 +13949,7 @@
    - Humidity is measured with a **hygrometer**; air pressure with a **barometer**.
    - Molar masses: H₂O = 18, N₂ = 28, O₂ = 32, average dry air ≈ 29 g/mol.
 
+   </blockquote>
    </details>
 
 44. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13105,6 +13963,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Solid.** The expected answer is solid, because in a solid the particles are held in fixed positions by strong attractive forces, so their energy is stored mainly as position-based (potential) energy rather than as motion.
 
@@ -13125,6 +13984,7 @@
    - Gravitational potential energy of a body: $E_p = mgh$; kinetic energy: $E_k = \frac{1}{2}mv^2$.
    - A stretched spring or a raised stone stores potential energy.
 
+   </blockquote>
    </details>
 
 45. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13138,6 +13998,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) H₂O (water).** Pure water is a weak electrolyte because only a tiny fraction of its molecules break into ions.
 
@@ -13162,6 +14023,7 @@
 
    - Ionic product of water at 25 °C: $K_w = [H^+][OH^-] = 10^{-14}$, so pure water has pH 7.
 
+   </blockquote>
    </details>
 
 46. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13175,6 +14037,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 91.67%.** 22-carat gold has 22 parts pure gold out of 24 parts, which is 91.67%.
 
@@ -13203,6 +14066,7 @@
 
    - Note: "carat" is also a unit of mass for gemstones (1 carat = 200 mg) — a different meaning.
 
+   </blockquote>
    </details>
 
 47. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13216,6 +14080,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) +6.** The oxidation number of sulfur in H₂SO₄ is +6.
 
@@ -13250,6 +14115,7 @@
 
    - H₂SO₄ is called the *king of chemicals*; it is made by the **contact process**.
 
+   </blockquote>
    </details>
 
 48. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13263,6 +14129,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Decibel.** The intensity level of sound (loudness level) is measured in decibels (dB).
 
@@ -13283,6 +14150,7 @@
    - Sound cannot travel through a vacuum; it travels fastest in solids.
    - Speed of sound in air is about 332 m/s at 0 °C (about 343 m/s at 20 °C).
 
+   </blockquote>
    </details>
 
 49. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13296,6 +14164,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) DNA and protein.** A chromosome is made of DNA tightly wound around proteins.
 
@@ -13313,6 +14182,7 @@
    - DNA bases: adenine pairs with thymine, guanine pairs with cytosine.
    - The word *chromosome* was coined by Waldeyer (1888).
 
+   </blockquote>
    </details>
 
 50. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13326,6 +14196,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Speed.** The knot is a unit of speed equal to one nautical mile per hour.
 
@@ -13351,6 +14222,7 @@
    | Mach number | Speed compared with the speed of sound |
    | Light-year | Distance (in astronomy) |
 
+   </blockquote>
    </details>
 
 51. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13364,6 +14236,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Insulator.** At absolute zero (0 K), a pure semiconductor behaves like an insulator.
 
@@ -13384,6 +14257,7 @@
    - Adding a group-15 impurity (phosphorus, arsenic) makes an **n-type**; a group-13 impurity (boron, gallium) makes a **p-type** semiconductor.
    - Forbidden gap: conductor ≈ 0, semiconductor ≈ 1 eV, insulator > 5 eV.
 
+   </blockquote>
    </details>
 
 52. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13397,6 +14271,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Leukaemia.** Cancer of the blood cells (and the bone marrow that makes them) is called leukaemia.
 
@@ -13420,6 +14295,7 @@
 
    - Leukaemia is often treated with chemotherapy and **bone marrow transplant**.
 
+   </blockquote>
    </details>
 
 53. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -13433,6 +14309,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Reflection (pratiphalan).** An echo is a sound we hear again because the sound wave bounced back from a wall, hill or building — that bouncing back is *reflection of sound*.
 
@@ -13449,6 +14326,7 @@
    - Repeated reflections that make sound linger in a hall = **reverberation**.
    - Light also reflects; reflection of light gives us images in mirrors.
 
+   </blockquote>
    </details>
 
 54. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -13462,6 +14340,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Periscope.** A simple periscope is a tube with two **plane mirrors** (flat mirrors), one at each end, parallel to each other and tilted at 45° to the tube.
 
@@ -13482,6 +14361,7 @@
    | Convex lens | Camera, microscope, magnifying glass, correcting long sight |
    | Concave lens | Correcting short sight (myopia) |
 
+   </blockquote>
    </details>
 
 55. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -13495,6 +14375,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Copper and tin.** Bronze is an **alloy** (a mixture of metals melted together) made mainly of copper with about 10–12% tin.
 
@@ -13518,6 +14399,7 @@
    | Duralumin | Aluminium + Copper + Magnesium + Manganese |
    | Amalgam | Mercury + any other metal |
 
+   </blockquote>
    </details>
 
 56. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -13531,6 +14413,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Mass.** Mass is the measure of inertia — the more mass a body has, the harder it is to start, stop or turn it.
 
@@ -13546,6 +14429,7 @@
    - Newton's first law is also called the **law of inertia**.
    - Mass stays the same everywhere; **weight** (mass × g) changes from place to place.
 
+   </blockquote>
    </details>
 
 57. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -13559,6 +14443,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) $10^{-7}$ mole.** At 25°C, one litre of pure water contains about $10^{-7}$ mole of hydrogen ions (H⁺).
 
@@ -13575,6 +14460,7 @@
    - Human blood pH ≈ 7.4 (slightly basic); lemon juice ≈ 2; stomach acid ≈ 1–2.
    - $K_w$ grows with temperature, so hot pure water has pH a little below 7 but is still neutral.
 
+   </blockquote>
    </details>
 
 58. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -13588,6 +14474,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) $NH_3$ (ammonia).** Ammonia dissolves in water and gives hydroxide ions (OH⁻), so its solution behaves as an alkali (a base that dissolves in water).
 
@@ -13604,6 +14491,7 @@
    - Bases turn red litmus **blue** and taste bitter; acids turn blue litmus **red** and taste sour.
    - Acid + base → salt + water (neutralisation).
 
+   </blockquote>
    </details>
 
 59. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
@@ -13617,6 +14505,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) $H_2$ (hydrogen).** Hydrogen is the lightest gas, and by Graham's law the lightest gas spreads (diffuses) the fastest.
 
@@ -13632,6 +14521,7 @@
    - Hydrogen is also the lightest element and the most abundant element in the universe.
    - Lighter-than-air gases (H₂, He) are used in balloons; helium is preferred because hydrogen burns.
 
+   </blockquote>
    </details>
 
 60. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
@@ -13645,6 +14535,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Momentum.** Momentum has both size and direction, so it is a vector quantity. (Note: force, option ঘ, is also a vector, so this question has two correct options; the official key takes momentum.)
 
@@ -13664,6 +14555,7 @@
    | Torque, electric field | Work, energy, power |
    | | Pressure, density, volume, electric current (treated as scalar) |
 
+   </blockquote>
    </details>
 
 61. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
@@ -13677,6 +14569,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Water.** Water has the highest specific heat of the four — about 4200 J kg⁻¹ K⁻¹.
 
@@ -13700,6 +14593,7 @@
    - Among common liquids water has a very high specific heat; among elements, hydrogen gas has the highest.
    - SI unit of specific heat: J kg⁻¹ K⁻¹.
 
+   </blockquote>
    </details>
 
 62. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
@@ -13713,6 +14607,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 3.** Hydrogen has three natural isotopes: protium, deuterium and tritium.
 
@@ -13733,6 +14628,7 @@
    - Heavy water (D₂O) is used as a **moderator** in some nuclear reactors.
    - Deuterium and tritium are the fuel of nuclear **fusion** (hydrogen bomb, the Sun-like reactions).
 
+   </blockquote>
    </details>
 
 63. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
@@ -13746,6 +14642,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 4°C.** Water is densest at about 4°C (more exactly 3.98°C), where 1 cm³ weighs about 1 g (1000 kg/m³).
 
@@ -13761,6 +14658,7 @@
    - Water pipes burst in very cold countries because water expands on freezing.
    - Freezing point 0°C (273 K), boiling point 100°C (373 K) at normal pressure.
 
+   </blockquote>
    </details>
 
 64. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -13774,6 +14672,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) $Ca(OCl)Cl$.** Bleaching powder is *calcium oxychloride* (also called chlorinated lime), usually written $Ca(OCl)Cl$ or $CaOCl_2$.
 
@@ -13798,6 +14697,7 @@
 
    - Uses of bleaching powder: purifying drinking water, bleaching cotton and paper, disinfecting.
 
+   </blockquote>
    </details>
 
 65. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
@@ -13811,6 +14711,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Yellow.** Chlorophyll absorbs red and blue light strongly but absorbs very little yellow-green light, so photosynthesis is weakest in yellow (and green) light.
 
@@ -13827,6 +14728,7 @@
    - Equation: $6CO_2 + 6H_2O \xrightarrow{light} C_6H_{12}O_6 + 6O_2$.
    - A graph of photosynthesis rate against colour is called the **action spectrum**.
 
+   </blockquote>
    </details>
 
 66. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
@@ -13839,6 +14741,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 8 minutes.** Sunlight takes about 8 minutes 20 seconds (about 500 seconds) to reach the Earth.
 
@@ -13853,6 +14756,7 @@
    - Average Sun–Earth distance = **1 Astronomical Unit (AU)** ≈ 149.6 million km.
    - The light-year is a unit of **distance**, not time.
 
+   </blockquote>
    </details>
 
 67. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
@@ -13865,6 +14769,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Diamond.** Diamond is the hardest substance found in nature; it sits at 10, the top of the Mohs hardness scale.
 
@@ -13881,6 +14786,7 @@
    - Diamond and **graphite** are both pure carbon (allotropes); graphite is soft and conducts electricity, diamond does not.
    - Hard but brittle: a diamond can still shatter if struck sharply.
 
+   </blockquote>
    </details>
 
 68. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -13893,6 +14799,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The Moon is between the Earth and the Sun.** In a solar eclipse the Moon comes in a straight line between the Sun and the Earth, and its shadow falls on the Earth, hiding the Sun.
 
@@ -13917,6 +14824,7 @@
    - Dark central shadow = **umbra**; lighter outer shadow = **penumbra**.
    - **Annular** eclipse: Moon is far from Earth, looks smaller, so a bright ring of the Sun stays visible.
 
+   </blockquote>
    </details>
 
 69. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -13929,6 +14837,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) It is a natural remedy.** A "superfood" is a natural, usually plant-based food that is unusually rich in nutrients, so it is promoted as a natural way to protect health rather than a cure for one specific problem.
 
@@ -13942,6 +14851,7 @@
    - **Antioxidants** protect body cells from damage by unstable molecules called *free radicals*.
    - Experts warn that superfoods are not a cure-all; a balanced diet matters more than any single food.
 
+   </blockquote>
    </details>
 
 70. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -13954,6 +14864,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 15°C.** The Earth's average surface temperature is about 15°C (59°F), the figure NASA and most textbooks quote.
 
@@ -13969,6 +14880,7 @@
    - Paris Agreement (2015) target: keep warming well below 2°C, aiming for 1.5°C above pre-industrial levels.
    - 2024 was the warmest year on record so far (about 1.5°C above the 1850–1900 average).
 
+   </blockquote>
    </details>
 
 71. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
@@ -13981,6 +14893,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Low-lying land will go under water.** The greenhouse effect warms the Earth and raises the sea level, and since much of Bangladesh is a low, flat delta, large coastal areas would be permanently flooded.
 
@@ -13997,6 +14910,7 @@
    - Climate-related displacement makes Bangladesh one of the most climate-vulnerable countries.
    - UN climate conference = **COP** (Conference of the Parties) under the UNFCCC.
 
+   </blockquote>
    </details>
 
 72. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
@@ -14009,6 +14923,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Skin cancer.** Ultraviolet (UV) rays damage the DNA in skin cells, and this damage is the main cause of skin cancer.
 
@@ -14030,6 +14945,7 @@
    - The **ozone layer** (in the stratosphere) absorbs harmful UV.
    - UV also helps the skin make **vitamin D** and can cause eye cataracts.
 
+   </blockquote>
    </details>
 
 73. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -14042,6 +14958,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Cuckoo (koel).** The koel is called *'অন্যপুষ্ট'* ("raised by others") because it does not raise its own young — it lays its eggs in a crow's nest and the crow hatches and feeds the chicks.
 
@@ -14057,6 +14974,7 @@
    - Scientific name of Asian koel: *Eudynamys scolopaceus*.
    - National bird of Bangladesh: **Doel (magpie robin)**.
 
+   </blockquote>
    </details>
 
 74. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
@@ -14069,6 +14987,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) A protein.** Collagen is a fibrous structural protein and the most abundant protein in the human body.
 
@@ -14084,6 +15003,7 @@
    - **Keratin** — protein of hair, nails and horns. **Haemoglobin** — protein that carries oxygen in blood. **Insulin** — a protein hormone.
    - Gelatine is made by boiling collagen.
 
+   </blockquote>
    </details>
 
 75. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
@@ -14097,6 +15017,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Curie.** The curie (Ci) is the traditional unit of radioactivity; the SI unit is the becquerel (Bq).
 
@@ -14118,12 +15039,14 @@
 
    - Radioactive rays: alpha (α, helium nucleus), beta (β, electron), gamma (γ, electromagnetic wave — most penetrating).
 
+   </blockquote>
    </details>
 
 76. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Cadmium** (other common materials are boron and hafnium). Control rods are made of materials that absorb neutrons, and cadmium is a strong neutron absorber.
 
@@ -14142,12 +15065,14 @@
 
    - Bangladesh's first nuclear power plant: **Rooppur** (Pabna), built with Russian help.
 
+   </blockquote>
    </details>
 
 77. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: When light goes from a denser medium to a rarer medium and the angle of incidence is greater than the critical angle.** Both conditions must be true; then no light passes out and all of it reflects back into the denser medium.
 
@@ -14162,6 +15087,7 @@
    - Uses of TIR: **optical fibre** (light trapped in the core by the lower-index cladding), sparkle of **diamond** (very small critical angle, about 24°), **mirage**, prism binoculars and periscopes.
    - Light going from rarer to denser medium can never undergo TIR.
 
+   </blockquote>
    </details>
 
 78. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
@@ -14174,6 +15100,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Curie.** The curie (Ci) is the traditional unit of radioactivity; its SI replacement is the becquerel (Bq).
 
@@ -14191,6 +15118,7 @@
    - Instrument to detect radiation: **Geiger–Müller counter**.
    - Half-life = time for half the radioactive nuclei in a sample to decay.
 
+   </blockquote>
    </details>
 
 79. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -14203,6 +15131,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Cancer research.** Oncology is the branch of medicine that studies, diagnoses, treats and prevents cancer.
 
@@ -14227,6 +15156,7 @@
    | Gastroenterology | Stomach and intestines |
    | Paediatrics | Children's diseases |
 
+   </blockquote>
    </details>
 
 80. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -14239,6 +15169,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Perseverance.** The rover NASA sent to Mars most recently at the time of this exam is **Perseverance**, which landed in Jezero Crater on 18 February 2021. (The question text is garbled; it means "What is the name of the latest rover NASA sent to Mars?")
 
@@ -14261,6 +15192,7 @@
 
    - Mars is called the **Red Planet** because of iron oxide (rust) in its soil.
 
+   </blockquote>
    </details>
 
 81. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -14273,6 +15205,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Ionosphere.** The ionosphere, a layer of the upper atmosphere full of charged particles, bends radio waves back to Earth, which lets radio signals travel very long distances.
 
@@ -14289,6 +15222,7 @@
    - Aurora (northern and southern lights) happens in the ionosphere.
    - Communication satellites use frequencies that **pass through** the ionosphere.
 
+   </blockquote>
    </details>
 
 82. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
@@ -14301,6 +15235,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Reflection.** When light in a denser medium hits the boundary at an angle greater than the critical angle, it cannot pass out at all and is reflected back completely — this is *total internal reflection*.
 
@@ -14319,6 +15254,7 @@
    - $\sin\theta_c = \frac{n_2}{n_1}$; glass–air $\theta_c \approx 42°$.
    - Optical fibres carry internet data by TIR at the core–cladding boundary; the core has a higher refractive index than the cladding.
 
+   </blockquote>
    </details>
 
 83. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
@@ -14331,6 +15267,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Venus.** Venus is the brightest planet in Earth's sky. At its best it reaches an apparent magnitude of about −4.9, which makes it the brightest natural object after the Moon.
 
@@ -14357,6 +15294,7 @@
    | Red Planet | Mars |
    | Smallest planet, closest to the Sun | Mercury |
 
+   </blockquote>
    </details>
 
 84. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -14369,6 +15307,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. 5 N.** When two forces act at right angles (perpendicular) to each other, the resultant is found with Pythagoras: $R = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$ N.
 
@@ -14395,6 +15334,7 @@
    - The resultant always lies between $P - Q$ and $P + Q$.
    - Direction for perpendicular forces: $\tan\alpha = Q/P$ = 4/3, so the resultant makes about 53° with the 3 N force.
 
+   </blockquote>
    </details>
 
 85. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -14407,6 +15347,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. 400 years.** If 75% of the element has decayed, 25% is left. 25% is one quarter, which is what remains after 2 half-lives. So the time is 2 × 200 = 400 years.
 
@@ -14436,6 +15377,7 @@
    - Half-life does not depend on how much material you start with, or on temperature and pressure.
    - Example: Carbon-14 has a half-life of about 5,730 years; it is used for carbon dating.
 
+   </blockquote>
    </details>
 
 86. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
@@ -14448,6 +15390,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Cation.** An electron carries a negative charge. When an atom loses one, it has more protons (+) than electrons (−), so it becomes a positively charged ion, called a *cation*.
 
@@ -14474,6 +15417,7 @@
    - A cation is smaller than its parent atom; an anion is larger.
    - Cations go to the cathode (−) and anions go to the anode (+) in electrolysis.
 
+   </blockquote>
    </details>
 
 87. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -14486,6 +15430,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Carbon dioxide.** Dry ice is solid carbon dioxide (CO₂). It is called "dry" because it does not melt into a liquid; it changes straight into gas.
 
@@ -14504,6 +15449,7 @@
    - Other substances that sublime: camphor, naphthalene (moth balls), iodine, ammonium chloride.
    - Laughing gas = nitrous oxide (N₂O); marsh gas = methane (CH₄).
 
+   </blockquote>
    </details>
 
 88. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -14516,6 +15462,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Chromosome.** DNA is found in chromosomes. A chromosome is a long thread of DNA wound tightly around proteins called *histones*.
 
@@ -14538,6 +15485,7 @@
    | Unit of heredity | Gene (a segment of DNA) |
    | Powerhouse of the cell | Mitochondria |
 
+   </blockquote>
    </details>
 
 89. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -14550,6 +15498,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Penicillin.** Penicillin is an antibiotic, a medicine that kills bacteria or stops them from growing.
 
@@ -14574,6 +15523,7 @@
    - Antibiotics are useless against viruses.
    - Overuse of antibiotics leads to *antibiotic resistance*.
 
+   </blockquote>
    </details>
 
 90. **Which word does NOT match with the other words?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
@@ -14586,6 +15536,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Auricle.** Pharynx, bronchiole and alveoli are all parts of the respiratory (breathing) system. The auricle belongs to the heart (or the outer ear), so it is the odd one out.
 
@@ -14617,6 +15568,7 @@
    - Voice box = larynx; windpipe = trachea.
    - The left ventricle has the thickest wall because it pumps blood to the whole body.
 
+   </blockquote>
    </details>
 
 91. **How many feet are equal to 1 nautical mile?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -14629,6 +15581,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 6076.** One nautical mile is exactly 1,852 metres, which is about 6,076 feet.
 
@@ -14652,6 +15605,7 @@
    - Ships' and aircraft speeds are given in knots.
    - 1 degree of latitude ≈ 60 nautical miles.
 
+   </blockquote>
    </details>
 
 92. **Contact lenses are made from-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -14664,6 +15618,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Perspex.** The classic hard contact lens is made of Perspex, the trade name of PMMA (polymethyl methacrylate), a clear, light and strong plastic.
 
@@ -14685,6 +15640,7 @@
    | Bakelite | electrical switches (first synthetic plastic) |
    | Nylon | ropes, clothes (first synthetic fibre) |
 
+   </blockquote>
    </details>
 
 93. **Which virus causes swine flu?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -14697,6 +15653,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) H1N1.** Swine flu is caused by the influenza A virus of subtype H1N1. A new H1N1 strain caused the 2009 swine flu pandemic.
 
@@ -14720,6 +15677,7 @@
    - H = hemagglutinin, N = neuraminidase.
    - Antibiotics do not work against flu, because it is a virus.
 
+   </blockquote>
    </details>
 
 94. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
@@ -14732,6 +15690,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. 980 (watts).** Power = work done per second. Lifting 10 litres (10 kg) of water through 10 m every second needs $P = mgh/t = 10 \times 9.8 \times 10 / 1 = 980$ W. The option prints the unit as "J" by mistake; the correct unit of power is the watt (W = J/s).
 
@@ -14763,6 +15722,7 @@
 
    - kWh is a unit of **energy**, not power.
 
+   </blockquote>
    </details>
 
 95. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
@@ -14775,6 +15735,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. Potential energy.** A stretched or compressed spring stores *elastic potential energy*. The energy comes from the work done to deform the spring, and it is given back when the spring returns to its normal shape.
 
@@ -14802,6 +15763,7 @@
    - Hooke's law: $F = kx$ (within the elastic limit).
    - When a spring is released, potential energy changes into kinetic energy.
 
+   </blockquote>
    </details>
 
 96. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
@@ -14814,6 +15776,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. Mass.** A force can change an object's shape, size (length, volume), speed and direction, but it cannot change its mass. Mass is the amount of matter in the object.
 
@@ -14832,6 +15795,7 @@
    - SI unit of force: newton (N); of mass: kilogram (kg).
    - Newton's second law: $F = ma$.
 
+   </blockquote>
    </details>
 
 97. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
@@ -14844,6 +15808,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. 2 × 10⁶ N.** Doubling the length means the extension equals the original length, so the strain is 1. Then $F = Y \times A \times \text{strain} = 2\times10^{11} \times 1\times10^{-5} \times 1 = 2\times10^{6}$ N.
 
@@ -14870,6 +15835,7 @@
    - Steel has a higher Young's modulus than rubber, so steel is *more elastic* in physics terms.
    - Hooke's law: within the elastic limit, stress ∝ strain.
 
+   </blockquote>
    </details>
 
 98. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
@@ -14882,6 +15848,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. h/2π.** In Bohr's model, an electron's angular momentum in the $n$-th orbit is $L = nh/2\pi$. For the lowest orbit, $n = 1$, so $L = h/2\pi$ (also written ħ, "h-bar"). The question's "election" means *electron*.
 
@@ -14909,6 +15876,7 @@
 
    - Modern quantum mechanics shows the true ground-state angular momentum is 0, but for exams use Bohr's value $h/2\pi$.
 
+   </blockquote>
    </details>
 
 ## Geography & Environment (34)
@@ -14923,6 +15891,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: (ক) the United States, (খ) renewable sources such as solar, wind and hydropower.** This is a short written-style question with no options.
 
@@ -14940,6 +15909,7 @@
    | Coal | No | Payra, Rampal |
    | Nuclear | No (not renewable, but low-carbon) | Rooppur |
 
+   </blockquote>
    </details>
 
 2. **Which of the following ecosystem covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
@@ -14952,6 +15922,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Marine Ecosystem.** The oceans and seas cover about 71% of the earth's surface, so the marine ecosystem is larger than any land ecosystem.
 
@@ -14968,6 +15939,7 @@
    - The largest ocean is the **Pacific Ocean**.
    - Coral reefs are called the "rainforests of the sea" because they are so rich in life.
 
+   </blockquote>
    </details>
 
 3. **The highest densely populated country of the world is –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
@@ -14980,6 +15952,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Monaco.** Monaco has the highest population density of any country in the world.
 
@@ -14996,6 +15969,7 @@
    - Population density = total population ÷ land area.
    - Monaco is also the second-smallest country in the world by area, after Vatican City.
 
+   </blockquote>
    </details>
 
 4. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -15008,6 +15982,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) fish breeding.** The Halda river in Chattogram is famous as Bangladesh's main natural breeding ground of carp fish.
 
@@ -15023,6 +15998,7 @@
    - Kaptai: only hydroelectric power plant (Karnaphuli river).
    - Main hilsa rivers: Padma and Meghna.
 
+   </blockquote>
    </details>
 
 5. **Which is the deepest lake in the world?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -15035,6 +16011,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Lake Baikal.** Lake Baikal in Siberia, Russia, is the deepest lake in the world, at about 1,642 m.
 
@@ -15054,6 +16031,7 @@
    | Largest by area (any lake) | Caspian Sea |
    | Largest freshwater lake by area | Lake Superior |
 
+   </blockquote>
    </details>
 
 6. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -15066,6 +16044,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Amazon rainforest.** The Amazon rainforest in South America is popularly called the "Lungs of the Earth".
 
@@ -15083,6 +16062,7 @@
    - Largest mangrove forest: **Sundarbans** (Bangladesh and India).
    - Most of the world's oxygen: **ocean phytoplankton**.
 
+   </blockquote>
    </details>
 
 7. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -15095,6 +16075,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Brazil ("ব্রাজিল").** Brazil is the largest country in South America by area. It is also the largest by population.
 
@@ -15114,6 +16095,7 @@
    | Share of the Amazon rainforest inside Brazil | about 60% |
    | Official language of Brazil | Portuguese (most other South American countries speak Spanish) |
 
+   </blockquote>
    </details>
 
 8. **Which strait separates the continents of Africa and Europe?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -15126,6 +16108,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Strait of Gibraltar.** This narrow sea passage lies between Spain (southern tip of Europe) and Morocco (north-west Africa), so it separates the two continents.
 
@@ -15146,6 +16129,7 @@
    | Hormuz | Persian Gulf and Gulf of Oman |
    | Palk | India and Sri Lanka |
 
+   </blockquote>
    </details>
 
 9. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -15158,6 +16142,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Mediterranean Sea and Red Sea.** The Suez Canal in Egypt joins the Mediterranean Sea in the north to the Red Sea in the south.
 
@@ -15179,6 +16164,7 @@
    - The Suez Canal separates **Asia** (Sinai side) from **Africa**.
    - Egypt nationalised the Suez Canal in 1956 under President Nasser.
 
+   </blockquote>
    </details>
 
 10. **দুই নদীর মধ্যবর্তী ভূমিকে কি বলে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -15191,6 +16177,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) "দোয়াব" (Doab).** The strip of land lying between two rivers is called a doab.
 
@@ -15212,6 +16199,7 @@
    | Island | Land with water on all sides |
    | Isthmus | Narrow land strip joining two larger land areas |
 
+   </blockquote>
    </details>
 
 11. **বিশ্বের উচ্চতম জলপ্রপাত কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
@@ -15224,6 +16212,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Angel Falls ("অ্যাঙ্গেল").** Angel Falls in Venezuela is the highest waterfall in the world, with a total height of about 979 metres.
 
@@ -15242,6 +16231,7 @@
    | Niagara Falls | USA–Canada border | Large volume, very famous |
    | Victoria Falls | Zambia–Zimbabwe (Zambezi River) | Very wide curtain of water |
 
+   </blockquote>
    </details>
 
 12. **এশিয়া মহাদেশের সবচেয়ে ছোট দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
@@ -15254,6 +16244,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Maldives ("মালদ্বীপ").** The Maldives is the smallest country in Asia, with a land area of only about 298 square kilometres.
 
@@ -15270,6 +16261,7 @@
    - Maldives is a member of **SAARC** and its capital is **Malé**.
    - Smallest country of the world: **Vatican City**.
 
+   </blockquote>
    </details>
 
 13. **শীতল মরুভূমি কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
@@ -15282,6 +16274,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Ladakh ("লাদাখ").** Ladakh is a cold desert: it gets very little rain, and it is cold because it lies at a very high altitude in the Himalayas.
 
@@ -15301,6 +16294,7 @@
    | Thar (India–Pakistan) | Antarctica (largest desert of all) |
    | Kalahari (southern Africa) | Patagonian (Argentina) |
 
+   </blockquote>
    </details>
 
 14. **পৃথিবীর সর্বাধিক দ্বীপপুঞ্জের দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
@@ -15313,6 +16307,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Indonesia ("ইন্দোনেশিয়া").** Indonesia is made up of more than 17,000 islands and is called the world's largest *archipelagic* country.
 
@@ -15330,6 +16325,7 @@
    - Indonesia is the most populous **Muslim-majority** country in the world.
    - Largest island of the world: **Greenland**.
 
+   </blockquote>
    </details>
 
 15. **পেনাং কোন দেশের সমুদ্রবন্দর?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
@@ -15342,6 +16338,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Malaysia ("মালয়েশিয়া").** Penang is an island state of Malaysia, and its port is one of Malaysia's main seaports.
 
@@ -15362,12 +16359,14 @@
    | Colombo, Hambantota | Sri Lanka |
    | Rotterdam | Netherlands |
 
+   </blockquote>
    </details>
 
 16. **সমুদ্র স্রোত সৃষ্টির প্রধান কারণ কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: steady prevailing winds ("নিয়ত বায়ুপ্রবাহ").** The main cause of surface ocean currents is the steady wind that keeps blowing over the sea in the same direction.
 
@@ -15384,6 +16383,7 @@
    - Large circular current systems in an ocean are called **gyres**.
    - Warm current example: Gulf Stream; cold current example: Labrador Current.
 
+   </blockquote>
    </details>
 
 17. **এশিয়ার দীর্ঘতম নদী কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -15397,6 +16397,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Yangtze ("ইয়াংসিকিয়াং").** The Yangtze in China is the longest river in Asia, at about 6,300 km.
 
@@ -15412,6 +16413,7 @@
    - Sorrow of China: **Huang He**.
    - Three Gorges Dam is on the **Yangtze**.
 
+   </blockquote>
    </details>
 
 18. **কোন রেখার উপর সূর্য সারা বছর লম্বভাবে কিরণ দেয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -15425,6 +16427,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Equator ("নিরক্ষ রেখা").** The equator gets almost vertical sunlight throughout the year, so it is the standard answer.
 
@@ -15446,6 +16449,7 @@
    | About 23 September | Equator (equinox) |
    | About 22 December | Tropic of Capricorn (shortest day in the north) |
 
+   </blockquote>
    </details>
 
 19. **Green House কথাটি প্রথম ব্যবহৃত হয় কোন সালে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -15459,6 +16463,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 1896.** This is the year Swedish scientist Svante Arrhenius published his work on how carbon dioxide in the air warms the earth, and most Bangladeshi exam books give it as the answer.
 
@@ -15474,6 +16479,7 @@
    - Main greenhouse gases: CO₂, methane (CH₄), nitrous oxide (N₂O), water vapour, CFCs.
    - Kyoto Protocol (1997) and Paris Agreement (2015) are international treaties to cut greenhouse gas emissions.
 
+   </blockquote>
    </details>
 
 20. **পৃথিবীর ক্ষুদ্রতম মহাদেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
@@ -15486,6 +16492,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Oceania ("ওশেনিয়া").** Oceania (Australia) is the smallest of the seven continents by area.
 
@@ -15508,6 +16515,7 @@
    | 6th | Europe |
    | Smallest | Australia / Oceania |
 
+   </blockquote>
    </details>
 
 21. **Which of the following countries is the largest emitter of \text{CO}_2?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
@@ -15521,6 +16529,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) China.** China releases more carbon dioxide (CO₂) every year than any other country, mainly because it burns a lot of coal to make electricity and run its industry.
 
@@ -15536,6 +16545,7 @@
    - Largest emitter in total over history: **USA**.
    - Per-person emissions are much higher in rich countries such as the USA than in China or India.
 
+   </blockquote>
    </details>
 
 22. **সুয়েজ খাল কোন কোন মহাদেশকে বিভক্ত করেছে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -15548,6 +16558,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Asia and Africa ("এশিয়া ও আফ্রিকা").** The Suez Canal cuts through Egypt, with the Sinai Peninsula (Asia) on its east side and mainland Egypt (Africa) on its west side.
 
@@ -15568,6 +16579,7 @@
    - Strait of Gibraltar separates Europe and Africa.
    - Bering Strait separates Asia and North America.
 
+   </blockquote>
    </details>
 
 23. **পৃথিবীর সর্ববৃহৎ প্রবাল প্রাচীর কোনটি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -15580,6 +16592,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Great Barrier Reef ("গ্রেট ব্যারিয়ার রিফ").** It lies off the north-east coast of Australia and is the largest coral reef system in the world.
 
@@ -15594,6 +16607,7 @@
    - Bangladesh's only coral island: **Saint Martin's Island** ("নারিকেল জিঞ্জিরা").
    - Coral reefs are called the "rainforests of the sea".
 
+   </blockquote>
    </details>
 
 24. **আমাজন বনের মোট আয়তনের ৬০% কোন দেশে অবস্থিত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -15606,6 +16620,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Brazil ("ব্রাজিল").** About 60% of the Amazon rainforest lies inside Brazil.
 
@@ -15627,6 +16642,7 @@
    - The Amazon is called the "lungs of the earth".
    - The Amazon River is the largest river in the world by water volume.
 
+   </blockquote>
    </details>
 
 25. **পৃথিবীর বর্তমান জনসংখ্যা কত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -15639,6 +16655,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) about 800 crore (8 billion).** According to the United Nations, the world's population reached 8 billion in November 2022, the year of this exam.
 
@@ -15655,6 +16672,7 @@
    - India passed China as the most populous country in **2023**.
    - 1 crore = 10 million; 100 crore = 1 billion.
 
+   </blockquote>
    </details>
 
 26. **গ্রিনিচমান সময়ের সঙ্গে বাংলাদেশের সময়ের পার্থক্য কত ঘণ্টা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
@@ -15668,6 +16686,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 6 hours ("৬ ঘণ্টা").** Bangladesh Standard Time is 6 hours ahead of Greenwich Mean Time (GMT+6).
 
@@ -15689,6 +16708,7 @@
    - India uses GMT+5:30; Pakistan uses GMT+5.
    - Going east, time is ahead; going west, time is behind.
 
+   </blockquote>
    </details>
 
 27. **Dead sea is a ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
@@ -15701,6 +16721,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Lake.** Despite its name, the Dead Sea is a salt lake, because it is closed in by land on all sides and has no outlet to the ocean.
 
@@ -15716,6 +16737,7 @@
    - Caspian Sea: the **largest lake** in the world, also called a "sea" though it is a lake.
    - Both show that a water body named "sea" can actually be a lake.
 
+   </blockquote>
    </details>
 
 28. **সলোমন দ্বীপপুঞ্জ কোন মহাসাগরে অবস্থিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -15728,6 +16750,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Pacific Ocean ("প্রশান্ত মহাসাগর").** The Solomon Islands lie in the south-western Pacific Ocean, to the east of Papua New Guinea.
 
@@ -15743,6 +16766,7 @@
    - Pacific island countries: Solomon Islands, Fiji, Papua New Guinea, Tuvalu, Nauru, Samoa, Tonga.
    - Pacific Ocean regions: **Melanesia**, **Micronesia** and **Polynesia**.
 
+   </blockquote>
    </details>
 
 29. **In the which sea would you find the Great Barrier Reef?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -15755,6 +16779,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Coral Sea.** The Great Barrier Reef lies in the Coral Sea, off the coast of Queensland in north-eastern Australia.
 
@@ -15770,6 +16795,7 @@
    - It is a **UNESCO World Heritage Site**.
    - The Aral Sea and the Dead Sea are actually lakes.
 
+   </blockquote>
    </details>
 
 30. **Niagara Falls is located in** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
@@ -15782,6 +16808,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) North America.** Niagara Falls lies on the Niagara River, on the border between the USA (New York state) and Canada (Ontario).
 
@@ -15800,6 +16827,7 @@
    | Angel Falls (highest) | Venezuela (South America) |
    | Victoria Falls | Zambia–Zimbabwe (Africa) |
 
+   </blockquote>
    </details>
 
 31. **The biggest desert of the world is** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
@@ -15812,6 +16840,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Sahara Desert.** The Sahara in North Africa is the largest hot desert in the world, covering about 9 million square kilometres, so it is the biggest desert among the options.
 
@@ -15830,6 +16859,7 @@
    - Largest desert in Asia: **Gobi**; in Australia: **Great Victoria**.
    - Thar Desert lies on the India–Pakistan border.
 
+   </blockquote>
    </details>
 
 32. **The city which is known as the city of Culture is** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
@@ -15842,6 +16872,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Paris.** Paris is the answer given in exam books, because the French capital is famous worldwide as a centre of art, fashion, museums and culture.
 
@@ -15864,6 +16895,7 @@
    | San Francisco | City of the Golden Gate |
    | Dhaka | City of Mosques |
 
+   </blockquote>
    </details>
 
 33. **পৃথিবীতে কোন তারিখে সর্বত্র দিনরাতের দৈর্ঘ্য সমান হয়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
@@ -15876,6 +16908,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 23 September ("২৩ সেপ্টেম্বর").** On the September equinox the sun is directly over the equator, so day and night are about equal (12 hours each) everywhere on earth.
 
@@ -15898,6 +16931,7 @@
    | About 23 September | September (autumn) equinox – day = night | Equator |
    | About 22 December | December solstice – shortest day in the north | Tropic of Capricorn |
 
+   </blockquote>
    </details>
 
 34. **Which city is called the city of the Golden Gate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -15910,6 +16944,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) San Francisco.** San Francisco in California, USA, is called the City of the Golden Gate after the Golden Gate strait and the famous Golden Gate Bridge that crosses it.
 
@@ -15930,6 +16965,7 @@
    | Rome | Eternal City |
    | Venice | Queen of the Adriatic |
 
+   </blockquote>
    </details>
 
 ## Power Sector & Energy (Bangladesh) (28)
@@ -15944,6 +16980,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Titas.** Titas gas field in Brahmanbaria is the largest gas field of Bangladesh when we compare total gas reserve (the amount of gas that can be taken out of the ground).
 
@@ -15965,6 +17002,7 @@
 
    Read the question carefully: "by reserve" means Titas, "by production" means Bibiyana.
 
+   </blockquote>
    </details>
 
 2. **কোন জ্বালানিতে বিদ্যুৎ উৎপাদন খরচ সবচেয়ে বেশি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -15977,6 +17015,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Liquid fuel.** Making electricity with liquid fuel (diesel and furnace oil) costs the most per unit in Bangladesh, because the oil is imported and expensive.
 
@@ -15999,6 +17038,7 @@
 
    - Imported LNG makes gas power much costlier than domestic gas power.
 
+   </blockquote>
    </details>
 
 3. **কোন সংস্থা কর্তৃক বিদ্যুতের ট্যারিফ নির্ধারিত হয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
@@ -16011,6 +17051,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) BERC.** The Bangladesh Energy Regulatory Commission (BERC) fixes the electricity tariff (the price consumers pay per unit).
 
@@ -16028,6 +17069,7 @@
    - A 2023 amendment also let the government set energy prices in special circumstances.
    - Before BERC, the ministry fixed prices with help from BPDB (power) and Petrobangla (gas).
 
+   </blockquote>
    </details>
 
 4. **What will be the generation capacity target by 2041 in Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -16041,6 +17083,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 60,000 MW.** The Power System Master Plan 2016 (PSMP 2016) set a target of 60,000 MW of generation capacity for Bangladesh by 2041.
 
@@ -16062,6 +17105,7 @@
    - PSMP 2016 was made with JICA support.
    - Some sources describe the 60,000 MW figure as expected peak demand for 2041; either way, 60,000 MW is the number to remember.
 
+   </blockquote>
    </details>
 
 5. **ইজিসিবি'র মোট বিদ্যুৎ ক্ষমতা প্রায় কত মেগাওয়াট (প্রায়)?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 63 (ET: BUET)]*  
@@ -16074,6 +17118,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 950 MW.** The plants of Electricity Generation Company of Bangladesh (EGCB) add up to about 957 MW, which rounds to about 950 MW.
 
@@ -16098,6 +17143,7 @@
    - Haripur 412 MW combined cycle plant began commercial operation in 2014.
    - A solar project at Sonagazi (Feni) is EGCB's renewable project.
 
+   </blockquote>
    </details>
 
 6. **সর্বশেষ কোন বিদ্যুৎ বিতরণ প্রতিষ্ঠানের আত্মপ্রকাশ ঘটে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
@@ -16110,6 +17156,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) NESCO.** Northern Electricity Supply Company (NESCO) is the newest of the listed power distribution companies; it took over distribution in the Rajshahi and Rangpur divisions on 1 October 2016.
 
@@ -16131,6 +17178,7 @@
    | NESCO | Rajshahi and Rangpur divisions (from 2016) |
    | BPDB | Some remaining urban zones |
 
+   </blockquote>
    </details>
 
 7. **দেশে সর্বশেষ বিদ্যুৎ বিপর্যয় ঘটে কোন অঞ্চলে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
@@ -16143,6 +17191,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Eastern region.** The most recent large grid failure (blackout) in Bangladesh began in the eastern part of the national grid on 4 October 2022.
 
@@ -16162,6 +17211,7 @@
 
    - If the exam was held before October 2022, the "last" failure meant would be the November 2014 one.
 
+   </blockquote>
    </details>
 
 8. **ইজিসিবি'র পাওয়ার প্লান্ট কোথায় আছে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
@@ -16174,6 +17224,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Haripur.** EGCB (Electricity Generation Company of Bangladesh) has a power plant at Haripur in Narayanganj, along with plants at nearby Siddhirganj.
 
@@ -16194,6 +17245,7 @@
    | Rooppur (Pabna) | Nuclear power plant |
    | Kaptai | Only hydro power plant |
 
+   </blockquote>
    </details>
 
 9. **ইজিসিবি'র কোন ধরণের কোম্পানী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
@@ -16206,6 +17258,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Public.** EGCB is a **public limited company**: it is registered under the Companies Act, even though the government (through BPDB) owns it.
 
@@ -16224,6 +17277,7 @@
    | BREB | Statutory body (created in 1977) |
    | EGCB, NESCO, DESCO, PGCB | Public limited companies |
 
+   </blockquote>
    </details>
 
 10. **বাংলাদেশে সর্বোচ্চ বিদ্যুৎ পিক আওয়ার কোন সময়কে ধরা হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
@@ -16236,6 +17290,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 5 pm.** In Bangladesh the official **peak hour** for electricity is counted from 5 pm, and it runs until 11 pm.
 
@@ -16251,6 +17306,7 @@
    - A tariff with different rates for different hours is called a *Time-of-Use (TOU)* tariff.
    - Some industrial tariffs use a narrower evening peak (6 pm to 9 pm).
 
+   </blockquote>
    </details>
 
 11. **একটি পল্লি বিদ্যুৎ সমিতির অফিস প্রধানের পদবী কী?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
@@ -16263,6 +17319,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) General Manager.** The head of a Palli Bidyut Samity (PBS) office is the **General Manager (GM)**.
 
@@ -16279,12 +17336,14 @@
    - PBSs work under BREB, which was set up in 1977.
    - About 80 PBSs operate across Bangladesh.
 
+   </blockquote>
    </details>
 
 12. **পিজিসিবি এর ক্ষমতা কত? **Ans: 950MW**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: about 950 MW — but this figure belongs to EGCB, not PGCB.** PGCB (Power Grid Company of Bangladesh) is a *transmission* company, so it has no generation capacity in megawatts; the 950 MW answer is the capacity of EGCB (Electricity Generation Company of Bangladesh).
 
@@ -16299,12 +17358,14 @@
    | BREB, DPDC, DESCO, NESCO, WZPDCL | Distribution |
    | BPDB | Generation, single buyer, some distribution |
 
+   </blockquote>
    </details>
 
 13. **ইজিসিবি কোন ধরনের কোম্পানী? **Ans: পাবলিক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: a public limited company.** EGCB (Electricity Generation Company of Bangladesh) is owned by the state through BPDB, but its legal form is a public limited company registered under the Companies Act.
 
@@ -16318,12 +17379,14 @@
    | EGCB, PGCB, DESCO, NESCO | Public limited companies |
    | Palli Bidyut Samity | Rural electric cooperative under BREB |
 
+   </blockquote>
    </details>
 
 14. **নিচের কোনটি সর্বশেষ প্রতিষ্ঠিত হয়েছে? **Ans: NESCO (2016)**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: NESCO (2016).** Northern Electricity Supply Company (NESCO) is the newest power distribution company in Bangladesh; it took over distribution in the Rajshahi and Rangpur divisions on 1 October 2016.
 
@@ -16339,12 +17402,14 @@
    | WZPDCL | Khulna and Barishal divisions |
    | NESCO | Rajshahi and Rangpur divisions (from 2016) |
 
+   </blockquote>
    </details>
 
 15. **সর্বশেষ কোথায় গ্রীড বিপর্যয় হয়? **Ans: Eastern**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: the Eastern grid (eastern zone).** The latest major grid failure before this exam began in the eastern part of the national grid on 4 October 2022.
 
@@ -16357,12 +17422,14 @@
    | 4 October 2022 | Eastern zone, around 2 pm, about 7 hours |
    | November 2014 | Nationwide, about 10 hours |
 
+   </blockquote>
    </details>
 
 16. **পিক আওয়ার কখন ঘটে? **Ans: 5pm**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 5 pm.** In Bangladesh the electricity peak hour is counted from 5 pm and lasts until 11 pm.
 
@@ -16374,6 +17441,7 @@
    - Higher rate in peak hours, lower rate in off-peak hours.
    - Some industrial tariffs use a narrower peak of 6 pm to 9 pm.
 
+   </blockquote>
    </details>
 
 17. **বাংলাদেশের কত শতাংশ এলাকা বিদ্যুতায়িত হয়েছে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
@@ -16386,6 +17454,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 99.5.** In 2021 the government reported that about 99.5% of the country had come under electricity coverage; full (100%) coverage was announced only in March 2022.
 
@@ -16405,6 +17474,7 @@
 
    - Off-grid remote villages and chars were covered with solar and other off-grid solutions.
 
+   </blockquote>
    </details>
 
 18. **পল্লীবিদ্যুৎ এর গ্রাহক সংখ্যা কত?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -16417,6 +17487,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) about 3.13 crore.** This was the figure given for BREB (Bangladesh Rural Electrification Board) consumers at the time of the 2021 exam.
 
@@ -16430,6 +17501,7 @@
    - It works through about 80 Palli Bidyut Samitis.
    - It has the largest consumer base of any distributor (well over 3 crore).
 
+   </blockquote>
    </details>
 
 19. **বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড কত পার্সেন্ট বিদ্যুৎ শেয়ার করে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -16442,6 +17514,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 50%.** BREB (Bangladesh Rural Electrification Board) distributes roughly half or a little more of the country's electricity, so 50% is the closest option.
 
@@ -16456,6 +17529,7 @@
    - BREB's share of electricity sold: about half.
    - BREB = largest distributor in Bangladesh, both by consumers and by area.
 
+   </blockquote>
    </details>
 
 20. **How Many Number of 33/11KV Sub-station?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
@@ -16468,6 +17542,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1136 Nos.** This is the number of 33/11 kV substations under BREB (Bangladesh Rural Electrification Board) that was quoted at the time of the 2021 exam.
 
@@ -16485,6 +17560,7 @@
    | 11 kV | Distribution lines |
    | 400 / 230 V | Consumers |
 
+   </blockquote>
    </details>
 
 21. **What is the peak demand of BREB?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
@@ -16497,6 +17573,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 7100 MW.** This was the peak demand of BREB (Bangladesh Rural Electrification Board) quoted at the time of the 2021 exam.
 
@@ -16510,6 +17587,7 @@
    - National peak generation in FY2020-21: 13,792 MW.
    - BREB carries about half of the national load.
 
+   </blockquote>
    </details>
 
 22. **Sources its produce electricity in Bangladesh;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -16522,6 +17600,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) All of them.** Bangladesh makes electricity from natural gas, from mineral oil (furnace oil and diesel) and from river water (hydro power at Kaptai), so all three options are sources.
 
@@ -16543,6 +17622,7 @@
    | Nuclear | Rooppur (Pabna) |
    | Solar | Rooftop and solar parks |
 
+   </blockquote>
    </details>
 
 23. **SDG-30 এর কত নম্বর Goal এ বিদ্যুতের বর্ণনা রয়েছে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -16555,6 +17635,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 7.** SDG 7 is about energy: "Ensure access to affordable, reliable, sustainable and modern energy for all", which includes electricity.
 
@@ -16578,6 +17659,7 @@
 
    - Total SDGs: 17; adopted 2015; deadline 2030.
 
+   </blockquote>
    </details>
 
 24. **The urgency of rural electrification is described in which article of constitution?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -16590,6 +17672,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 16.** Article 16 of the Constitution of Bangladesh tells the state to transform rural areas through an agricultural revolution, **rural electrification**, cottage industries, and better education, communication and public health.
 
@@ -16609,6 +17692,7 @@
    | 17 | Free and compulsory education |
    | 18 | Public health and morality |
 
+   </blockquote>
    </details>
 
 25. **What is the maximum operating transmission voltage (KV) in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -16621,6 +17705,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 400 kV.** The highest transmission voltage in operation in Bangladesh is 400 kV.
 
@@ -16641,6 +17726,7 @@
    | 33 kV, 11 kV | Distribution |
    | 400 / 230 V | Consumer supply |
 
+   </blockquote>
    </details>
 
 26. **The nature of electricity being produced using sun rays is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -16653,6 +17739,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) DC.** A solar cell (photovoltaic cell) produces **direct current (DC)**.
 
@@ -16670,6 +17757,7 @@
    - Solar cell material: mostly silicon (a semiconductor).
    - Solar cell turns light energy directly into electrical energy.
 
+   </blockquote>
    </details>
 
 27. **Function of distribution sub-station is to;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -16682,6 +17770,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) step down voltage.** A distribution substation lowers (steps down) the high voltage coming from the transmission or sub-transmission lines to the lower voltage used by distribution lines and consumers.
 
@@ -16701,6 +17790,7 @@
    - Bangladesh distribution substation: 33/11 kV.
    - Transformers work only on AC.
 
+   </blockquote>
    </details>
 
 28. **BREB has about ________ consumers of the country in its load.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -16713,6 +17803,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 80%.** BREB (Bangladesh Rural Electrification Board) serves roughly four out of every five electricity consumers in Bangladesh, so 80% is the best option.
 
@@ -16727,6 +17818,7 @@
    - BREB share of electricity sold: about half.
    - BREB set up: 1977; about 80 Palli Bidyut Samitis.
 
+   </blockquote>
    </details>
 
 ## Sports (27)
@@ -16741,6 +17833,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Mushfiqur Rahim.** Mushfiqur Rahim became the first Bangladeshi cricketer to play 100 Test matches, in November 2025, in the second Test against Ireland at Mirpur.
 
@@ -16759,6 +17852,7 @@
    | First Bangladeshi Test double hundred (Galle, 2013) | Mushfiqur Rahim |
    | First Bangladeshi to 5,000 Test runs (May 2022, vs Sri Lanka) | Mushfiqur Rahim |
 
+   </blockquote>
    </details>
 
 2. **The 2026 AFC Women's Asian Cup is being held in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
@@ -16771,6 +17865,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Australia.** The 2026 AFC Women's Asian Cup was hosted by Australia, from 1 to 21 March 2026.
 
@@ -16787,6 +17882,7 @@
    - Australia joined the AFC (moving from Oceania) in 2006.
    - AFC = Asian Football Confederation.
 
+   </blockquote>
    </details>
 
 3. **Usain Bolt is from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -16799,6 +17895,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Jamaica.** Usain Bolt is a sprinter from Jamaica, an island country in the Caribbean Sea.
 
@@ -16818,6 +17915,7 @@
    | 200 m world record | 19.19 s (2009) |
    | Olympic gold medals | 8 |
 
+   </blockquote>
    </details>
 
 4. **Ety Khatun is a Bangladeshi sportsperson associated with which sports?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -16830,6 +17928,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Archery.** Ety Khatun is a Bangladeshi archer from Chuadanga.
 
@@ -16844,6 +17943,7 @@
    - Ety Khatun → archery → 3 gold medals at the 13th South Asian Games, Nepal, 2019.
    - Archery is one of Bangladesh's most successful sports at the South Asian Games.
 
+   </blockquote>
    </details>
 
 5. **Which two country is hosting FIFA ASEAN Cup 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -16856,6 +17956,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Indonesia and Hongkong.** FIFA confirmed Indonesia and Hong Kong, China as the two hosts of the first FIFA ASEAN Cup in 2026.
 
@@ -16876,6 +17977,7 @@
    | Teams | 14, in two divisions |
    | Guest teams | Bangladesh, Pakistan |
 
+   </blockquote>
    </details>
 
 6. **Who is first ICC ODI men's world Cup winner captain?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
@@ -16888,6 +17990,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Clive Lloyd.** Clive Lloyd led the West Indies to win the first men's ODI Cricket World Cup in 1975.
 
@@ -16908,6 +18011,7 @@
    | 1987 | Australia | Allan Border |
    | 1999 | Australia | Steve Waugh |
 
+   </blockquote>
    </details>
 
 7. **Who was the captain of the team that won the first ICC Men's ODI Cricket World Cup?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -16920,6 +18024,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Clive Lloyd.** The first men's ODI Cricket World Cup (1975) was won by the West Indies under captain Clive Lloyd.
 
@@ -16940,6 +18045,7 @@
    | 1987 | Australia | Allan Border |
    | 1999 | Australia | Steve Waugh |
 
+   </blockquote>
    </details>
 
 8. **The 2024 Summer Olympics will be hosted in –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
@@ -16952,6 +18058,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) France.** The 2024 Summer Olympics were held in **Paris, France**, from 26 July to 11 August 2024.
 
@@ -16972,6 +18079,7 @@
    | 2024 | Paris, France |
    | 2028 | Los Angeles, USA |
 
+   </blockquote>
    </details>
 
 9. **Who has won the most gold medals at a single Olympics-** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -16984,6 +18092,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Michael Phelps.** The American swimmer Michael Phelps won **8 gold medals** at the 2008 Beijing Olympics, the most ever won by one athlete at a single Games.
 
@@ -16999,6 +18108,7 @@
    - Previous record: Mark Spitz, 7 (Munich 1972).
    - Most Olympic medals overall: Michael Phelps, 28 (23 gold).
 
+   </blockquote>
    </details>
 
 10. **Who is the fastest woman after winning 100 metre sprint titles of the 44th National Athletics Championship held in January, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 343 (ET: ANZA)]*  
@@ -17011,6 +18121,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Shirin Akhtar.** Shirin Akhter of the Bangladesh Navy won the women's 100 m sprint at the National Athletics Championship, becoming the country's fastest woman again.
 
@@ -17028,6 +18139,7 @@
    | 44th (Jan 2021) | Shirin Akhter | Mohammad Ismail Hossain |
    | 47th (Feb 2024) | Shirin Akhter | Imranur Rahman |
 
+   </blockquote>
    </details>
 
 11. **Who get Balon d'Or cup 2022?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
@@ -17040,6 +18152,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Karim Benzema.** The French striker Karim Benzema of Real Madrid won the 2022 Ballon d'Or.
 
@@ -17055,6 +18168,7 @@
    - 2022 women's Ballon d'Or: Alexia Putellas (Barcelona).
    - Do not mix it up with the 2022 World Cup awards: Golden Ball (best player) – Messi; Golden Boot (top scorer) – Mbappé.
 
+   </blockquote>
    </details>
 
 12. **Who is the most wicket taker in T20?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
@@ -17068,6 +18182,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Shakib al hasan.** At the time of this exam (2022), Bangladesh's Shakib Al Hasan was the leading wicket-taker in men's T20 Internationals.
 
@@ -17085,12 +18200,14 @@
    - Record holders over time: Malinga → Shakib (2021) → Southee (October 2022).
    - For "most wickets" questions, always check the exam date.
 
+   </blockquote>
    </details>
 
 13. **রজার ফেদেরার মোট কয়টি উইম্বলডন জয়লাভ করেন? **Ans: ৮টি**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 8 titles.** Roger Federer won the Wimbledon men's singles title **eight times**, a record for a man.
 
@@ -17105,12 +18222,14 @@
    | Federer's Grand Slam singles titles | 20 |
    | Wimbledon surface | Grass |
 
+   </blockquote>
    </details>
 
 14. **টি-২০ বিশ্বকাপ ২০২২ কোথায় অনুষ্ঠিত হয়েছে? **Ans: অস্ট্রেলিয়া**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Australia.** The ICC Men's T20 World Cup 2022 was held in **Australia**, from 16 October to 13 November 2022.
 
@@ -17123,6 +18242,7 @@
    | 2021 | UAE and Oman (BCCI official host) | Australia | New Zealand | David Warner |
    | 2022 | Australia | England | Pakistan | Sam Curran |
 
+   </blockquote>
    </details>
 
 15. **T-20 বিশ্বকাপ ২০২১ এ ম্যান অব দ্যা সিরিজ হন কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -17130,6 +18250,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: David Warner.** Australia's opening batsman David Warner was named Player of the Tournament ("man of the series") at the ICC Men's T20 World Cup 2021.
 
@@ -17148,6 +18269,7 @@
    | Most runs | Babar Azam (303) |
    | Most wickets | Wanindu Hasaranga (16) |
 
+   </blockquote>
    </details>
 
 16. **বাংলাদেশ কবে টেস্ট ক্রিকেটের মর্যাদা লাভ করে?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
@@ -17155,6 +18277,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 26 June 2000.** On 26 June 2000 the ICC gave Bangladesh *Test status* and full membership, making it the **10th Test-playing nation**.
 
@@ -17170,6 +18293,7 @@
    | Venue of first Test | Bangabandhu National Stadium, Dhaka |
    | Result of first Test | India won by 9 wickets |
 
+   </blockquote>
    </details>
 
 17. **কিংবদন্তি মোহাম্মদ আলি কিসের জন্য বিখ্যাত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
@@ -17182,6 +18306,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Boxing.** Muhammad Ali was a legendary American heavyweight boxer, often called "The Greatest".
 
@@ -17198,6 +18323,7 @@
    - Nicknames: "The Greatest", "The Louisville Lip".
    - Famous wins: Sonny Liston (1964), George Foreman (1974).
 
+   </blockquote>
    </details>
 
 18. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
@@ -17210,6 +18336,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Dimples.** The small hollows on the surface of a golf ball are called *dimples*.
 
@@ -17231,6 +18358,7 @@
    | Bogey | 1 over par |
    | Hole-in-one | Ball goes in with the first stroke |
 
+   </blockquote>
    </details>
 
 19. **টেস্ট ক্রিকেটে বাংলাদেশের পক্ষে কে প্রথম ডাবল সেঞ্চুরি করেন?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
@@ -17243,6 +18371,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Mushfiq.** Mushfiqur Rahim was the first Bangladeshi to score a Test double century: **200 against Sri Lanka at Galle, March 2013**.
 
@@ -17258,6 +18387,7 @@
    - Record 5th-wicket stand: 267 (Mushfiqur–Ashraful) in the same innings.
    - Mohammad Ashraful made 190 in that innings.
 
+   </blockquote>
    </details>
 
 20. **টেস্ট ক্রিকেট বাংলাদেশের দ্রুততম উইকেটের সেঞ্চুরিয়ান বোলার কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -17270,6 +18400,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. Mehedi Hasan Miraz.** Mehidy Hasan Miraz became the fastest Bangladeshi bowler to 100 Test wickets in **February 2021**, reaching the mark in only his **24th Test**.
 
@@ -17293,6 +18424,7 @@
    | Shakib Al Hasan | 28 |
    | Mohammad Rafique | 33 (first Bangladeshi to 100) |
 
+   </blockquote>
    </details>
 
 21. **২০২২ ফুটবল বিশ্বকাপ কোথায় হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
@@ -17305,6 +18437,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Qatar.** The 2022 FIFA World Cup was held in **Qatar**, from 20 November to 18 December 2022.
 
@@ -17326,6 +18459,7 @@
    | Golden Ball | Lionel Messi |
    | Golden Boot | Kylian Mbappé (8 goals) |
 
+   </blockquote>
    </details>
 
 22. **বাংলাদেশ অস্ট্রেলিয়া সিরিজের ফলাফল কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
@@ -17338,6 +18472,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 4-1.** Bangladesh beat Australia **4–1** in the five-match T20 International series played in Dhaka in August 2021.
 
@@ -17352,6 +18487,7 @@
    - Result: Bangladesh won 4–1 – their first series win over Australia.
    - Australia all out for 62 in the 5th T20I – their lowest men's T20I total.
 
+   </blockquote>
    </details>
 
 23. **অলিম্পিক ২০২০ এ সবচেয়ে বেশি পদকপ্রাপ্ত দেশ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
@@ -17364,6 +18500,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) United States.** At the Tokyo 2020 Olympics (held in 2021 because of COVID-19), the United States won the most medals: **113 in total, including 39 gold**.
 
@@ -17384,6 +18521,7 @@
 
    - Tokyo 2020 was held in 2021 but kept the name "2020".
 
+   </blockquote>
    </details>
 
 24. **Who scored the only goal in the final match of 2021 SAFF U-19 Women's Championship?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -17396,6 +18534,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: খ. Anai Mogini.** Anai Mogini scored the only goal as Bangladesh beat India **1–0** in the final of the 2021 SAFF U-19 Women's Championship.
 
@@ -17412,6 +18551,7 @@
    - Tournament top scorer: Shaheda Akter Ripa (5 goals).
    - Venue: Dhaka, 22 December 2021.
 
+   </blockquote>
    </details>
 
 25. **Ping Pong means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -17424,6 +18564,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: খ. Table Tennis.** "Ping-pong" is simply another name for table tennis.
 
@@ -17439,6 +18580,7 @@
    - Origin: England (Victorian era).
    - Ball: 40 mm diameter, 2.7 g.
 
+   </blockquote>
    </details>
 
 26. **বঙ্গবন্ধু টি-২০ কাপ ২০২০ মোট কয়টি দল অংশ নিয়েছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -17451,6 +18593,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ঘ. 5 teams.** Five teams took part in the Bangabandhu T20 Cup 2020.
 
@@ -17470,6 +18613,7 @@
    | Player of the Series | Mustafizur Rahman (22 wickets) |
    | Most runs | Liton Das (393) |
 
+   </blockquote>
    </details>
 
 27. **In which of the following countries did the game of chess originate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -17482,6 +18626,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) India.** Chess began in **India** about 1,500 years ago as a game called **chaturanga**.
 
@@ -17502,6 +18647,7 @@
 
    - Chaturanga's four divisions: infantry → pawn, cavalry → knight, elephants → bishop, chariots → rook.
 
+   </blockquote>
    </details>
 
 ## Economics & Banking (1)
@@ -17516,6 +18662,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Money that people want to hold for transactions and daily needs.** *Demand for money* means how much wealth people choose to keep as money – cash or bank deposits – instead of putting it into investments such as bonds.
 
@@ -17536,4 +18683,5 @@
    - Liquidity preference = Keynes's name for the demand for money.
    - Higher income → more money demand; higher interest rate → less money demand.
 
+   </blockquote>
    </details>

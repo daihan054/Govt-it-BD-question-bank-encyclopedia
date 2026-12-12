@@ -30,6 +30,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Program counter.** The Program Counter (PC) holds the memory address of the instruction that will be executed next, so it keeps track of where the program is.
 
@@ -53,6 +54,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The PC is also called the *Instruction Pointer* (IP) in Intel x86 processors.
    - After every fetch: `PC ← PC + 1` (next instruction).
 
+   </blockquote>
    </details>
 
 2. **The register which contains the data to be written into or read out of the addressed location is known as** *[nipu bhai mcq 253]*  
@@ -65,6 +67,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Memory data register.** The Memory Data Register (MDR) holds the actual data that is being written into, or read out of, the memory location chosen by the address.
 
@@ -80,6 +83,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - MAR = address, MDR = data, PC = next instruction address, IR = current instruction, AC = ALU result.
    - MDR and MBR are two names for the same register.
 
+   </blockquote>
    </details>
 
 3. **—— is a piece of hardware that executes a set of machine-language instructions.** *[nipu bhai mcq 257]*  
@@ -92,6 +96,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Processor.** A processor (CPU) is the hardware that reads and carries out machine-language instructions.
 
@@ -107,6 +112,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The set of instructions a processor understands is its *Instruction Set Architecture* (ISA), e.g. x86, ARM.
    - Processor speed is measured in clock rate (GHz) and in MIPS (million instructions per second).
 
+   </blockquote>
    </details>
 
 4. **An instruction cycle refers to** *[nipu bhai mcq 260]*  
@@ -119,6 +125,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Fetching, decoding and executing an instruction.** An instruction cycle is the full set of steps the CPU goes through for one instruction: fetch it, decode it, and execute it.
 
@@ -137,6 +144,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Extra sub-cycles may appear: *indirect cycle* (fetch an operand's real address) and *interrupt cycle* (check for interrupts after execution).
    - Machine cycle = one memory or I/O operation; one instruction cycle may contain several machine cycles.
 
+   </blockquote>
    </details>
 
 5. **Which of following registers processor used for fetch and execute operations?** *[nipu bhai mcq 261]*  
@@ -153,6 +161,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1, 2 and 3.** The processor uses the Program Counter, the Instruction Register and the Address Register together to fetch an instruction and then execute it.
 
@@ -175,6 +184,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The PC and AR are 12 bits because memory has $2^{12}$ = 4096 words.
    - Fetch always ends with the PC being incremented.
 
+   </blockquote>
    </details>
 
 6. **The register which holds the address of the location to or from which data are to be transferred is known as** *[nipu bhai mcq 261]*  
@@ -187,6 +197,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Memory address register.** The Memory Address Register (MAR) holds the address of the memory location that data is to be read from or written to.
 
@@ -205,6 +216,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - MDR/MBR → data bus (two-way: read and write).
    - Width of MAR decides how much memory can be addressed: a $k$-bit MAR can address $2^k$ locations.
 
+   </blockquote>
    </details>
 
 7. **The sequence of events that happen during a typical fetch operation is** *[nipu bhai mcq 262]*  
@@ -217,6 +229,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) PC → MAR → Memory → MDR → IR.** The address in the PC is copied to the MAR, memory is read at that address, the instruction lands in the MDR, and is then moved into the IR.
 
@@ -240,6 +253,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Memory read for an operand: `MAR ← address`, `MDR ← M[MAR]`.
    - Memory write: `MAR ← address`, `MDR ← data`, `M[MAR] ← MDR`.
 
+   </blockquote>
    </details>
 
 8. **Which of the following serves as a bridge between hardware and software?** *[nipu bhai mcq 236]*  
@@ -252,6 +266,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Computer architecture.** Computer architecture describes the machine as the programmer and compiler see it, so it is the layer that links software to the hardware.
 
@@ -273,6 +288,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Example: "Does the CPU have a multiply instruction?" is architecture; "Is multiply done by a special circuit or by repeated addition?" is organization.
 
+   </blockquote>
    </details>
 
 9. **In a Von Neumann architecture, where are the data and instructions stored?** *[nipu bhai mcq 237]*  
@@ -285,6 +301,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Main memory.** In the Von Neumann architecture, both the program's instructions and its data are stored together in the same main memory.
 
@@ -309,6 +326,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - *Von Neumann bottleneck*: the CPU waits because instructions and data share one path; caches help reduce it.
 
+   </blockquote>
    </details>
 
 10. **Which of the following is the correct order of the CPU components that process data?** *[nipu bhai mcq 243]*  
@@ -321,6 +339,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Register → ALU → CU** (the book's key). Data to be processed is first held in registers, the ALU then works on it, and the result and its status flags are reported back under the control unit, which decides the next step.
 
@@ -339,6 +358,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The CU is called the *nerve centre* of the computer.
    - Speed order: registers > cache > main memory > secondary storage.
 
+   </blockquote>
    </details>
 
 11. **Which register in a CPU holds the result of an arithmetic or logical operation?** *[nipu bhai mcq 246]*  
@@ -351,6 +371,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Accumulator (AC).** The accumulator is the register where the ALU places the result of an arithmetic or logical operation.
 
@@ -366,6 +387,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The ALU also sets *flags* (zero, carry, sign, parity, auxiliary carry in 8085) in the flag/status register after an operation.
    - One-address instruction format (e.g. `ADD X` meaning `AC ← AC + M[X]`) assumes the accumulator as the hidden second operand.
 
+   </blockquote>
    </details>
 
 12. **What is Microprocessor?** *[nipu bhai mcq 274]*  
@@ -378,6 +400,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A multipurpose PLD that accepts binary data as input.** A microprocessor is a multipurpose, programmable logic device that reads binary data, processes it according to instructions stored in memory, and gives binary results.
 
@@ -393,6 +416,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - First microprocessor: Intel 4004 (1971, 4-bit). Intel 8085 is 8-bit; 8086 is 16-bit.
    - Microprocessor = CPU on a chip; *microcontroller* = CPU + memory + I/O on a chip.
 
+   </blockquote>
    </details>
 
 13. **What is the role of a microprocessor in a computer system?** *[nipu bhai mcq 274]*  
@@ -405,6 +429,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) To process instructions.** The microprocessor is the computer's CPU, and its main job is to fetch, decode and execute program instructions.
 
@@ -420,6 +445,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Buses from the processor: *address bus* (one-way), *data bus* (two-way), *control bus*.
    - 8085 address bus = 16 bits (64 KB memory); 8086 address bus = 20 bits (1 MB memory).
 
+   </blockquote>
    </details>
 
 14. **The instruction that is used when either of the logical processors is idle is** *[nipu bhai mcq 276]*  
@@ -432,6 +458,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) HALT.** In a Hyper-Threading processor, an idle logical processor is stopped with the HALT (HLT) instruction so that its share of the core goes to the other, busy logical processor.
 
@@ -447,6 +474,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - For short waits, Intel recommends the `PAUSE` instruction inside spin-wait loops; for longer idle time, `HLT` (or MONITOR/MWAIT).
    - HOLD/HLDA = DMA bus request/grant pair in 8085/8086.
 
+   </blockquote>
    </details>
 
 15. **The additional functionality that can be placed on the same chip of RISC is ___** *[nipu bhai mcq 276]*  
@@ -459,6 +487,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Memory management and floating point arithmetic units.** Because a RISC control unit is small and simple, the saved chip area can be used to place a memory management unit and a floating-point unit on the same chip.
 
@@ -480,6 +509,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Memory access | Only load/store | Many instructions access memory |
    | Examples | ARM, MIPS, RISC-V | Intel x86, VAX |
 
+   </blockquote>
    </details>
 
 16. **The instruction cycle of a microprocessor consists of:** *[nipu bhai mcq 277]*  
@@ -492,6 +522,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Fetch, Decode, Execute.** The basic instruction cycle has three phases: fetch the instruction, decode it, and execute it.
 
@@ -507,6 +538,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Classic 5-stage RISC pipeline: IF (instruction fetch), ID (instruction decode), EX (execute), MEM (memory access), WB (write back).
    - Each instruction cycle is made of one or more *machine cycles*, and each machine cycle of several *T-states* (clock periods).
 
+   </blockquote>
    </details>
 
 17. **In a tightly coupled system, when a processor is using the bus then the local bus of other processors is in ______** *[nipu bhai mcq 278]*  
@@ -519,6 +551,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) high impedance state.** When one processor owns the shared bus, the other processors disconnect their local buses from it by putting their bus drivers into the high-impedance (tri-state) state.
 
@@ -540,6 +573,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - A *bus arbiter* decides which processor gets the shared bus next.
 
+   </blockquote>
    </details>
 
 18. **If the segment descriptor bit, S=0, then the descriptor is** *[nipu bhai mcq 278]*  
@@ -552,6 +586,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) system descriptor.** In an x86 (80286/80386 and later) segment descriptor, the S bit is 0 for a system descriptor and 1 for a code or data descriptor.
 
@@ -568,6 +603,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - GDT = Global Descriptor Table; LDT = Local Descriptor Table; IDT = Interrupt Descriptor Table.
    - Protected mode first appeared in the Intel 80286.
 
+   </blockquote>
    </details>
 
 19. **Each logical processor maintains a set of architecture state which consists of ______** *[nipu bhai mcq 278]*  
@@ -580,6 +616,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of the mentioned.** Each logical processor in a Hyper-Threading core keeps its own copy of the architecture state: general-purpose registers, control and machine-state registers, and its own APIC.
 
@@ -601,6 +638,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Hyper-Threading first shipped on the Intel Xeon/Pentium 4 (2002).
 
+   </blockquote>
    </details>
 
 20. **What is computer architecture?** *[nipu bhai mcq 267]*  
@@ -613,6 +651,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) set of principles and methods that specify the functioning, organisation, and implementation of computer systems.** This is the standard textbook definition of computer architecture.
 
@@ -628,6 +667,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Main types of architecture: Von Neumann (shared memory for code and data) and Harvard (separate memories).
    - ISA examples: x86, ARM, MIPS, RISC-V.
 
+   </blockquote>
    </details>
 
 21. **The basic functional units of a computer are:** *[nipu bhai mcq 267]*  
@@ -640,6 +680,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Input, Output, CPU, Memory.** Every computer is built from four basic functional units: an input unit, a central processing unit, a memory unit and an output unit.
 
@@ -658,6 +699,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The CU is the "nerve centre"; the CPU is the "brain".
    - Primary memory (RAM/ROM) is directly reached by the CPU; secondary storage (HDD/SSD) is not.
 
+   </blockquote>
    </details>
 
 22. **The part of CPU which performs arithmetic and logical operations is:** *[nipu bhai mcq 267]*  
@@ -670,6 +712,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ALU.** The Arithmetic Logic Unit (ALU) is the part of the CPU that performs arithmetic and logical operations.
 
@@ -685,6 +728,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The ALU's two inputs are *operands*; the code that selects the operation is the *opcode*.
    - Floating-point (real-number) arithmetic is usually done by a separate *FPU* (floating-point unit), once called the math coprocessor (e.g. Intel 8087).
 
+   </blockquote>
    </details>
 
 23. **Which register holds the address of the next instruction to be executed?** *[nipu bhai mcq 267]*  
@@ -697,6 +741,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) PC.** The Program Counter (PC) holds the address of the next instruction to be executed.
 
@@ -719,6 +764,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - In x86 the PC is called the *Instruction Pointer* (IP / EIP / RIP).
 
+   </blockquote>
    </details>
 
 24. **Which register holds the instruction currently being executed?** *[nipu bhai mcq 268]*  
@@ -731,6 +777,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) IR.** The Instruction Register (IR) holds the instruction that the CPU is currently decoding and executing.
 
@@ -746,6 +793,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Fetch path: `PC → MAR → Memory → MDR → IR`.
    - The IR's output goes to the *instruction decoder* in the control unit.
 
+   </blockquote>
    </details>
 
 25. **The primary function of MAR (Memory Address Register) is:** *[nipu bhai mcq 268]*  
@@ -758,6 +806,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Store memory address.** The MAR (Memory Address Register) holds the address of the memory location that the CPU wants to read from or write to.
 
@@ -773,6 +822,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Size of MAR decides addressable memory: $n$ bits → $2^n$ locations. Example: 16-bit MAR → 65,536 (64 K) locations.
    - Size of MDR equals the *word size* (bits read/written at a time).
 
+   </blockquote>
    </details>
 
 26. **A register that stores the result of arithmetic and logic operations is:** *[nipu bhai mcq 268]*  
@@ -785,6 +835,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Accumulator.** The accumulator is the CPU register that receives the results of arithmetic and logic operations done by the ALU.
 
@@ -800,6 +851,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - After every ALU operation the *flag register* is updated (zero, sign, carry, parity, auxiliary carry in 8085).
    - Accumulator-based CPUs use *one-address instructions*, e.g. `LOAD X`, `ADD Y`, `STORE Z`.
 
+   </blockquote>
    </details>
 
 27. **An instruction cycle refers to** *[nipu bhai mcq 268]*  
@@ -812,6 +864,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) fetching, decoding and executing an instruction.** One instruction cycle covers everything the CPU does for one instruction: fetch it from memory, decode it, and execute it.
 
@@ -827,6 +880,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Time for one instruction = number of clock cycles × clock period.
    - *CPI* = average clock cycles per instruction; CPU time = Instruction count × CPI × clock period.
 
+   </blockquote>
    </details>
 
 28. **In computer organization, MIPS stands for:** *[nipu bhai mcq 269]*  
@@ -839,6 +893,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Million Instructions Per Second.** MIPS is a rough measure of processor speed: how many millions of instructions it can execute in one second.
 
@@ -858,6 +913,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - *FLOPS* = Floating-point Operations Per Second (used for supercomputers; MFLOPS, GFLOPS, TFLOPS).
    - MIPS is also the name of a RISC processor family ("Microprocessor without Interlocked Pipeline Stages") - a different meaning.
 
+   </blockquote>
    </details>
 
 29. **The CPU register which stores memory data being transferred is:** *[nipu bhai mcq 269]*  
@@ -870,6 +926,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) MDR.** The Memory Data Register (MDR) holds the data word that is being read from memory or written to memory.
 
@@ -885,6 +942,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - MAR sits on the **address bus** and works in one direction (CPU to memory).
    - Memory read: `MAR ← address`, `MDR ← M[MAR]`. Memory write: `MDR ← data`, `M[MAR] ← MDR`.
 
+   </blockquote>
    </details>
 
 30. **The stack in computer organization works on:** *[nipu bhai mcq 270]*  
@@ -897,6 +955,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) LIFO.** A stack works on the Last-In, First-Out principle: the item pushed last is the first one popped out.
 
@@ -916,6 +975,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - CALL pushes the return address; RET pops it back into the PC.
    - *Zero-address instructions* (e.g. `ADD` with no operands) are used in stack-organized computers.
 
+   </blockquote>
    </details>
 
 31. **Which memory is located inside the CPU?** *[nipu bhai mcq 270]*  
@@ -928,6 +988,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Registers.** Registers are tiny storage cells built inside the CPU itself, so they are the fastest memory in a computer.
 
@@ -950,6 +1011,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Going down the memory hierarchy: speed and cost per bit fall, size rises.
    - Registers and cache are built from SRAM-style circuits; main memory uses DRAM.
 
+   </blockquote>
    </details>
 
 32. **The instruction cycle consists of:** *[nipu bhai mcq 270]*  
@@ -962,6 +1024,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Fetch, Decode, Execute.** The CPU runs every instruction in a repeating loop of three basic phases: fetch it, decode it, then execute it.
 
@@ -985,6 +1048,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - If an operand address is indirect, an extra *indirect cycle* is added; if an interrupt is pending, an *interrupt cycle* runs after execute.
    - The time for one full instruction is the *instruction cycle*; one step of it may take several *machine cycles*, and each machine cycle takes several *clock cycles (T-states)*.
 
+   </blockquote>
    </details>
 
 33. **The average CPI (cycles per instruction) depends on:** *[nipu bhai mcq 270]*  
@@ -997,6 +1061,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** Average CPI is found from how many cycles each kind of instruction takes and how often each kind appears (the instruction mix); in real machines the clock rate also changes it through memory stall cycles.
 
@@ -1018,6 +1083,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Ideal pipelined CPI = 1; RISC aims for CPI close to 1, CISC instructions often need several cycles.
    - Example: 50% ALU (1 cycle), 30% load (2 cycles), 20% branch (3 cycles) gives CPI = 0.5 + 0.6 + 0.6 = 1.7.
 
+   </blockquote>
    </details>
 
 34. **The instructions which can be run only supervisor mode are?** *[nipu bhai mcq 273]*  
@@ -1030,6 +1096,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Privileged instructions.** Instructions that can harm the whole system if misused are marked *privileged*, and the CPU allows them only in supervisor (kernel) mode.
 
@@ -1056,6 +1123,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - A user program asks for a privileged service through a **system call**, which switches the CPU to kernel mode in a controlled way.
 
+   </blockquote>
    </details>
 
 35. **A privilege exception is raised ______** *[nipu bhai mcq 274]*  
@@ -1068,6 +1136,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** Each listed action needs supervisor rights, so a user process that tries any of them causes a privilege exception.
 
@@ -1086,6 +1155,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Trap = software-generated interrupt (system calls use traps).
    - Mode bit: 0 = kernel mode, 1 = user mode (common textbook convention).
 
+   </blockquote>
    </details>
 
 36. **How many Single Precision 32 bit Floating point registers are available in the MIPS32 ISA** *[nipu bhai mcq clouditorg exam]*  
@@ -1098,6 +1168,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 32.** The MIPS32 floating-point unit (Coprocessor 1) has 32 floating-point registers, named `$f0` to `$f31`, and each one can hold a 32-bit single-precision number.
 
@@ -1115,6 +1186,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Single precision (IEEE 754) = 32 bits (1 sign, 8 exponent, 23 fraction); double = 64 bits (1, 11, 52).
    - MIPS instructions are all 32 bits long, in three formats: R, I and J.
 
+   </blockquote>
    </details>
 
 37. **The Program Counter (PC) holds:** *[nipu bhai mcq clouditorg exam]*  
@@ -1127,6 +1199,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The address of the next instruction to be executed.** The Program Counter (PC) is the CPU register that always points to where the next instruction is in memory.
 
@@ -1151,6 +1224,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - In the 8085, PC and SP are 16-bit registers.
 
+   </blockquote>
    </details>
 
 38. **Which register holds the memory address of the next instruction to be fetched and executed?** *[nipu bhai mcq clouditorg exam]*  
@@ -1163,6 +1237,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Program counter.** The Program Counter (PC) holds the memory address of the next instruction that the CPU will fetch and execute.
 
@@ -1179,6 +1254,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - On an interrupt, the PC is saved so the CPU can return to the interrupted program.
    - 8085: PC and SP are 16-bit (they hold 16-bit addresses for 64 KB of memory); 8086 uses CS:IP.
 
+   </blockquote>
    </details>
 
 39. **Zero, Carry and Sign bits, which are set or reset after an ALU operation, are known as:** *[nipu bhai mcq clouditorg exam]*  
@@ -1191,6 +1267,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Flags.** Zero, Carry and Sign are *flag bits*: single bits that the ALU sets (1) or resets (0) after an operation to describe the result.
 
@@ -1215,6 +1292,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085 has 5 flags (S, Z, AC, P, CY) in an 8-bit flag register.
    - 8086 has 9 flags: 6 status (CF, PF, AF, ZF, SF, OF) + 3 control (TF, IF, DF).
 
+   </blockquote>
    </details>
 
 40. **Which unit of the CPU tells the memory, ALU and I/O devices how to respond to a program's instructions?** *[nipu bhai mcq clouditorg exam]*  
@@ -1227,6 +1305,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Control unit.** The Control Unit (CU) is the part of the CPU that reads each instruction and sends control signals telling memory, the ALU and the I/O devices what to do and when.
 
@@ -1250,6 +1329,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - The CU uses the clock to keep every operation in step.
 
+   </blockquote>
    </details>
 
 41. **Which of the following statements is false about CISC architectures?** *[nipu bhai mcq 261]*  
@@ -1262,6 +1342,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c).** "All arithmetic/logic instructions must be register based" is a rule of RISC (load-store) machines, not of CISC, so statement (c) is the false one.
 
@@ -1286,6 +1367,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Registers | many | fewer |
    | Examples | ARM, MIPS, SPARC, RISC-V | x86, VAX, Motorola 68000 |
 
+   </blockquote>
    </details>
 
 42. **Which was the first commercial microprocessor?** *[nipu bhai mcq 274]*  
@@ -1298,6 +1380,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Intel 4004.** The Intel 4004, released in 1971, was the first commercially available single-chip microprocessor.
 
@@ -1322,6 +1405,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Intel 80486 | 1989 | 32-bit, on-chip FPU and cache |
    | Pentium | 1993 | 32-bit, superscalar |
 
+   </blockquote>
    </details>
 
 43. **Which of the following microprocessors is a 32-bit processor?** *[nipu bhai mcq 278]*  
@@ -1334,6 +1418,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 80386.** The Intel 80386 (1985) was Intel's first 32-bit x86 microprocessor: its registers, data bus and address bus are all 32 bits wide.
 
@@ -1357,6 +1442,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Memory size = 2^(number of address lines).
 
+   </blockquote>
    </details>
 
 44. **Which of the following is a type of microprocessor?** *[nipu bhai mcq 279]*  
@@ -1369,6 +1455,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** CISC, RISC and EPIC are all recognised types of microprocessor, classified by the style of their instruction set.
 
@@ -1384,6 +1471,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - *VLIW* (Very Long Instruction Word) is the idea EPIC is built on: one long instruction word holds several operations that run together.
    - *Superscalar* = the hardware itself issues more than one instruction per clock cycle (e.g. Pentium).
 
+   </blockquote>
    </details>
 
 45. **Which type of architecture is used in most modern computers?** *[nipu bhai mcq 268]*  
@@ -1396,6 +1484,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Von Neumann.** Most general-purpose computers follow the Von Neumann (stored-program) design, where instructions and data live in the same main memory and travel over the same bus.
 
@@ -1415,6 +1504,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Stored-program concept = Von Neumann concept.
    - Von Neumann bottleneck is reduced by cache memory, pipelining and split instruction/data caches.
 
+   </blockquote>
    </details>
 
 46. **Which of the following is the subcategories of computer architecture?** *[nipu bhai mcq 268]*  
@@ -1427,6 +1517,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** Computer architecture is commonly divided into three subcategories: Instruction Set Architecture, Microarchitecture and Systems Design.
 
@@ -1442,6 +1533,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Two machines can share one architecture but have different organizations (e.g. Intel Core and AMD Ryzen both run x86).
    - Some lists also name Von Neumann and Harvard as *types* of computer architecture.
 
+   </blockquote>
    </details>
 
 47. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 268]*  
@@ -1454,6 +1546,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Transistors.** In the standard RISC vs CISC comparison, CISC chips spend their transistors on storing and decoding complex instructions, while RISC chips spend them on registers.
 
@@ -1477,6 +1570,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Both CISC and RISC were designed to reduce the *semantic gap* between high-level languages and machine code.
 
+   </blockquote>
    </details>
 
 48. **Flynn's classification with a single instruction and single data stream is:** *[nipu bhai mcq 269]*  
@@ -1489,6 +1583,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) SISD.** SISD stands for Single Instruction stream, Single Data stream: one processor runs one instruction at a time on one piece of data.
 
@@ -1513,6 +1608,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - MISD is the least used class in practice.
 
+   </blockquote>
    </details>
 
 49. **Which of the following is an example of SIMD?** *[nipu bhai mcq 269]*  
@@ -1525,6 +1621,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Vector processor.** A vector processor applies one instruction to a whole array (vector) of data elements at once, which is exactly Single Instruction, Multiple Data (SIMD).
 
@@ -1545,6 +1642,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - MIMD: many instructions, many data (multicore, SMP, clusters).
    - SIMD exploits *data-level parallelism*; MIMD exploits *thread/task-level parallelism*.
 
+   </blockquote>
    </details>
 
 50. **RISC architecture emphasizes:** *[nipu bhai mcq 269]*  
@@ -1557,6 +1655,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Simple instructions.** RISC (Reduced Instruction Set Computer) is built around a small set of simple instructions that each finish in about one clock cycle.
 
@@ -1575,6 +1674,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Examples: ARM (phones), MIPS, SPARC, PowerPC, RISC-V.
    - CISC examples: Intel x86, VAX, Motorola 68000.
 
+   </blockquote>
    </details>
 
 51. **CISC architecture emphasizes:** *[nipu bhai mcq 269]*  
@@ -1587,6 +1687,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Complex instruction set.** CISC stands for Complex Instruction Set Computer: it offers a large set of powerful instructions, many of which do several low-level steps and take several clock cycles.
 
@@ -1603,6 +1704,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - CISC: variable-length instructions, many addressing modes, memory-to-memory operations, fewer registers, microprogrammed control.
    - Examples: Intel x86 (8086 onwards), VAX, IBM System/360, Motorola 68000.
 
+   </blockquote>
    </details>
 
 52. **Which technique allows multiple processors to execute tasks simultaneously?** *[nipu bhai mcq 269]*  
@@ -1615,6 +1717,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Multiprocessing.** Multiprocessing means using two or more processors (or cores) in one system, so that several tasks really run at the same instant.
 
@@ -1638,6 +1741,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **Asymmetric multiprocessing:** one master CPU assigns work to slave CPUs.
    - Tightly coupled = shared memory; loosely coupled = each processor has its own memory (e.g. clusters).
 
+   </blockquote>
    </details>
 
 53. **Which architecture uses separate memory for instructions and data?** *[nipu bhai mcq 269]*  
@@ -1650,6 +1754,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Harvard.** Harvard architecture keeps instructions and data in two separate memories, each with its own bus, so the CPU can fetch an instruction and access data at the same time.
 
@@ -1675,6 +1780,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - *Modified Harvard* = separate instruction and data caches but one main memory; used inside modern CPUs.
 
+   </blockquote>
    </details>
 
 54. **In Flynn's classification, MIMD stands for:** *[nipu bhai mcq 270]*  
@@ -1687,6 +1793,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Multiple Instruction, Multiple Data.** In MIMD, several processors each run their own instruction stream on their own data, all at the same time.
 
@@ -1707,6 +1814,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - MIMD sub-types by programming style: **SPMD** (Single Program, Multiple Data, the most common) and **MPMD** (Multiple Program, Multiple Data).
    - Flynn's taxonomy was proposed by Michael J. Flynn in 1966.
 
+   </blockquote>
    </details>
 
 55. **Which of the following is a key difference between RISC and CISC architectures?** *[nipu bhai mcq 271]*  
@@ -1719,6 +1827,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** RISC uses simpler instructions and a smaller instruction set, while CISC offers many more instructions, so all three statements describe real RISC-CISC differences.
 
@@ -1748,6 +1857,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Pipelining | easy | difficult |
    | Examples | ARM, MIPS, SPARC | x86, VAX, 68000 |
 
+   </blockquote>
    </details>
 
 56. **The set of loosely connected computers are called as ______** *[nipu bhai mcq 272]*  
@@ -1760,6 +1870,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Cluster.** A *cluster* is a group of loosely connected, independent computers that work together on a task so that they behave like one system.
 
@@ -1776,6 +1887,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - In Flynn's taxonomy a cluster is MIMD with distributed memory.
    - *Grid computing* links loosely coupled, often geographically spread, computers owned by different organisations.
 
+   </blockquote>
    </details>
 
 57. **Each computer in a cluster is connected using ______** *[nipu bhai mcq 272]*  
@@ -1788,6 +1900,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RJ-45.** The nodes of a cluster are normally joined by an Ethernet LAN, and the standard Ethernet cable plugs into each computer through an RJ-45 connector.
 
@@ -1811,6 +1924,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Ethernet twisted-pair maximum segment length is 100 m.
    - Very large clusters may use faster links such as InfiniBand or fibre.
 
+   </blockquote>
    </details>
 
 58. **In the client server model of the cluster ______ approach is used.** *[nipu bhai mcq 272]*  
@@ -1823,6 +1937,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Round robin.** In a client-server cluster, incoming client requests are commonly handed to the server nodes in turn (round robin), which spreads the load evenly and improves performance.
 
@@ -1838,6 +1953,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Round robin in CPU scheduling: each process gets a fixed time slice (*time quantum*); it is preemptive and starvation-free.
    - Cluster types: load-balancing, high-availability (failover), high-performance computing.
 
+   </blockquote>
    </details>
 
 59. **Both the CISC and RISC architectures have been developed to reduce the ______** *[nipu bhai mcq 272]*  
@@ -1850,6 +1966,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Semantic gap.** Both CISC and RISC were designed to reduce the *semantic gap*: the difference between what high-level language statements express and what simple machine instructions can do.
 
@@ -1869,6 +1986,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - RISC: more instructions per program, about one cycle per instruction.
    - CPU time = Instruction count × CPI × clock cycle time: CISC attacks the instruction count, RISC attacks the CPI.
 
+   </blockquote>
    </details>
 
 60. **In CISC architecture most of the complex instructions are stored in ______** *[nipu bhai mcq 273]*  
@@ -1881,6 +1999,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Transistors.** In the standard RISC vs CISC comparison, CISC chips use their transistors to store and decode complex instructions, while RISC chips use theirs mainly for registers.
 
@@ -1904,6 +2023,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Both architectures aim to reduce the *semantic gap*.
 
+   </blockquote>
    </details>
 
 61. **Which one is the 14th Generation intel processor?** *[nipu bhai mcq clouditorg exam]*  
@@ -1916,6 +2036,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Intel core i9-1400k.** The printed name is a typo for the **Intel Core i9-14900K**, which is a 14th Generation Intel desktop processor.
 
@@ -1942,6 +2063,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | `K` / `F` / `H` / `U` | unlocked / no built-in graphics / laptop high-power / laptop low-power |
    | After 14th gen | Intel renamed the line "Core Ultra" |
 
+   </blockquote>
    </details>
 
 62. **Which of the following is a type of computer architecture?** *[nipu bhai mcq clouditorg exam]*  
@@ -1954,6 +2076,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** Von Neumann architecture, Harvard architecture and microarchitecture are all recognised types (or levels) of computer architecture.
 
@@ -1981,6 +2104,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Typical use | General PCs | DSPs, microcontrollers (e.g. AVR, PIC) |
    | Modified Harvard | Separate L1 instruction/data caches over one main memory (modern CPUs) | |
 
+   </blockquote>
    </details>
 
 63. **The system bus is made up of** *[nipu bhai mcq 256]*  
@@ -1993,6 +2117,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Data bus, control bus and address bus.** The system bus is the main highway that links the CPU, memory and I/O, and it is made of three groups of lines: data, address and control.
 
@@ -2021,6 +2146,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - 8085: 16-bit address bus (64 KB), 8-bit data bus.
 
+   </blockquote>
    </details>
 
 64. **To prevent signals from colliding on the bus, —— prioritize access to memory by channels and processors.** *[nipu bhai mcq 257]*  
@@ -2033,6 +2159,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A controller.** A controller (a bus or memory controller) decides which processor or I/O channel may use the shared bus to reach memory, so two signals never collide on the bus.
 
@@ -2052,6 +2179,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **Distributed arbitration:** no single arbiter; devices compete using their IDs (used by SCSI).
    - A **DMA controller** asks the CPU for the bus with a bus-request (HOLD) signal and gets a bus-grant (HLDA).
 
+   </blockquote>
    </details>
 
 65. **—— improve system performance by temporarily storing data during transfers between devices or processes that operate at different speeds.** *[nipu bhai mcq 257]*  
@@ -2064,6 +2192,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Buffers.** A buffer is a temporary holding area that lets a fast device and a slow device exchange data without one waiting for the other at every step.
 
@@ -2085,6 +2214,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Double buffering | Two buffers: one is filled while the other is emptied |
    | Circular buffer | Fixed-size buffer whose end wraps around to its start |
 
+   </blockquote>
    </details>
 
 66. **A bi-directional bus between a memory and CPU, possibly has three states. While the bus behaves like a open circuit, the output does not carry a signal in other state it carry signal in both direction, Which one of the following is 3rd state?** *[nipu bhai mcq 257]*  
@@ -2097,6 +2227,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) High impedance.** A bus driver has three states — logic 0, logic 1 and **high impedance** — and in the high-impedance state its output acts like an open circuit, as if it were disconnected from the bus.
 
@@ -2122,6 +2253,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Used to build shared buses and bidirectional data lines.
    - Read/write direction on the bus is chosen by control signals; buffers in the Hi-Z state stay out of the way.
 
+   </blockquote>
    </details>
 
 67. **The read/write line** *[nipu bhai mcq 244]*  
@@ -2134,6 +2266,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Belongs to the control bus.** The read/write line tells memory or I/O whether the CPU wants to read or write, and such command signals are carried by the control bus.
 
@@ -2158,6 +2291,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | HOLD / HLDA | DMA bus request / grant |
    | CLK, RESET | Clock and reset |
 
+   </blockquote>
    </details>
 
 68. **How does a microprocessor communicate with memory?** *[nipu bhai mcq 274]*  
@@ -2170,6 +2304,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Using buses.** The microprocessor reaches memory through the system bus: it puts the address on the address bus, the command on the control bus, and the data moves on the data bus.
 
@@ -2194,6 +2329,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - In the 8085 the lower address byte and data share pins AD0–AD7 (*multiplexed bus*), split using the ALE signal.
    - **Memory-mapped I/O:** I/O devices get memory addresses; **I/O-mapped (isolated) I/O:** separate IN/OUT instructions.
 
+   </blockquote>
    </details>
 
 69. **Which bus carries control signals between CPU and other units?** *[nipu bhai mcq 268]*  
@@ -2206,6 +2342,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Control bus.** The control bus carries command and timing signals — such as read, write, interrupt request and clock — between the CPU and memory or I/O.
 
@@ -2227,6 +2364,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Control signals = *what to do*; timing signals = *when to do it*.
 
+   </blockquote>
    </details>
 
 70. **The width of the data bus determines:** *[nipu bhai mcq 268]*  
@@ -2239,6 +2377,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Number of bits transferred at a time.** Each data-bus line carries one bit, so a data bus with *n* lines moves *n* bits in a single transfer.
 
@@ -2262,6 +2401,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Data bus width → word size and bits per transfer.
    - Address bus width → addressable memory.
 
+   </blockquote>
    </details>
 
 71. **The bandwidth of a system depends on:** *[nipu bhai mcq 269]*  
@@ -2274,6 +2414,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both a and b.** Bus bandwidth — how much data can be moved per second — depends on both how many bits go in one transfer (bus width) and how many transfers happen per second (clock speed).
 
@@ -2296,6 +2437,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **Latency** = delay before the first data arrives; **bandwidth** = amount of data per second after that. They are different.
    - Wider address bus increases *memory size*, not bandwidth.
 
+   </blockquote>
    </details>
 
 72. **Which bus is unidirectional?** *[nipu bhai mcq 270]*  
@@ -2308,6 +2450,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Address bus.** Addresses are produced only by the CPU (or another bus master) and sent out to memory and I/O, so the address bus carries signals in one direction only.
 
@@ -2331,6 +2474,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - In the 8085, pins AD0–AD7 carry the low address byte first and then data, so they are a *multiplexed* bus.
 
+   </blockquote>
    </details>
 
 73. **ISO stands for ______** *[nipu bhai mcq 273]*  
@@ -2343,6 +2487,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) International Standards Organisation.** ISO is popularly expanded this way; its official name is the *International Organization for Standardization*.
 
@@ -2366,6 +2511,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | ANSI | American National Standards Institute |
    | ITU | International Telecommunication Union |
 
+   </blockquote>
    </details>
 
 74. **In a data transfer operation involving SCSI BUS, the control is with ______** *[nipu bhai mcq 273]*  
@@ -2378,6 +2524,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Target Controller.** In SCSI, the initiator wins the bus and selects a target, but once data transfer begins, the **target controller** controls the bus and the flow of data.
 
@@ -2401,6 +2548,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Narrow SCSI: 8 devices (IDs 0–7); wide SCSI: 16 devices.
    - Data moves with a REQ/ACK handshake.
 
+   </blockquote>
    </details>
 
 75. **The SCSI BUS uses ______ arbitration.** *[nipu bhai mcq 273]*  
@@ -2413,6 +2561,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Distributed.** SCSI has no central arbiter; every device that wants the bus puts its own ID on the bus at the same time, and the device with the highest ID wins.
 
@@ -2435,6 +2584,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Independent request | Centralised | Each device has its own request/grant lines; fastest but most wires |
    | Distributed (SCSI) | Distributed | Devices compare IDs themselves; highest ID wins |
 
+   </blockquote>
    </details>
 
 76. **What is the size of limit register?** *[nipu bhai mcq 574]*  
@@ -2447,6 +2597,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16 bits.** In the textbook problem behind this question, main memory is $2^{24}$ bytes and is split into fixed partitions of $2^{16}$ bytes each, so the limit register needs 16 bits to hold any offset inside one partition.
 
@@ -2470,6 +2621,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Physical address = base + logical address (checked against limit first).
    - Fixed partitioning → internal fragmentation; dynamic partitioning → external fragmentation.
 
+   </blockquote>
    </details>
 
 77. **Program counter specifies the address of** *[nipu bhai mcq 554]*  
@@ -2482,6 +2634,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The next instruction to execute.** The program counter (PC) always holds the memory address of the next instruction the CPU will fetch.
 
@@ -2508,6 +2661,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - In x86 the PC is called the **Instruction Pointer (IP/EIP/RIP)**.
 
+   </blockquote>
    </details>
 
 78. **Registers, which are partially visible to users and used to hold conditional, are known as** *[nipu bhai mcq 713]*  
@@ -2520,6 +2674,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) flags.** Registers that are only *partially visible* to the user and hold *condition codes* are the **flags** (condition-code registers).
 
@@ -2549,6 +2704,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8086 adds Overflow, Direction, Interrupt and Trap flags (9 flags in total).
    - Flags + accumulator together form the **PSW** (Program Status Word) in the 8085.
 
+   </blockquote>
    </details>
 
 79. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[nipu bhai mcq 719]*  
@@ -2561,6 +2717,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) instruction register.** In the fetch cycle, the word stored at the address held in the PC is read from memory and placed in the instruction register (IR), where it is decoded.
 
@@ -2587,6 +2744,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Instruction cycle = **Fetch → Decode → Execute** (plus indirect and interrupt cycles in some designs).
    - Fetch uses PC, MAR, MDR and IR; decode is done by the control unit on the IR.
 
+   </blockquote>
    </details>
 
 80. **The register used as a working area in CPU is** *[nipu bhai mcq 751]*  
@@ -2599,6 +2757,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Accumulator.** The accumulator is the CPU's main working register: it usually supplies one operand to the ALU and receives the result back.
 
@@ -2623,6 +2782,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085 has six general-purpose 8-bit registers B, C, D, E, H, L, used as pairs BC, DE, HL for 16-bit work.
    - **Accumulator architecture:** one operand is implied (the accumulator), giving one-address instructions like `ADD X`.
 
+   </blockquote>
    </details>
 
 81. **The size of program counter (P C) is** *[nipu bhai mcq 751]*  
@@ -2635,6 +2795,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16 bits.** In the standard textbook machine for this chapter, the 8085 microprocessor, the program counter is a 16-bit register because the address bus has 16 lines.
 
@@ -2658,6 +2819,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Mano basic computer | 12-bit PC and AR | 4096 words |
    | 80386 | 32-bit EIP | 4 GB |
 
+   </blockquote>
    </details>
 
 82. **Which register contains the address of the next instruction?** *[nipu bhai mcq 764]*  
@@ -2670,6 +2832,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) PC.** The Program Counter holds the memory address of the next instruction to be fetched.
 
@@ -2694,6 +2857,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - In x86 the PC is called IP (Instruction Pointer).
 
+   </blockquote>
    </details>
 
 83. **Which of the following is used as storage locations both in the ALU and the control section of a computer ?** *[nipu bhai mcq 751]*  
@@ -2706,6 +2870,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Register.** Registers are small, very fast storage cells inside the CPU, and both the ALU and the control unit use them to hold operands, results, instructions and addresses.
 
@@ -2729,6 +2894,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **Shift register** moves its bits left or right; **counter** is a register that counts pulses.
    - Register transfer is written like `R2 ← R1`.
 
+   </blockquote>
    </details>
 
 84. **One of the main feature that distinguish microprocessors from micro-computers is** *[nipu bhai mcq 713]*  
@@ -2741,6 +2907,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) microprocessors does not contain I/O devices.** A microprocessor is only the CPU on a chip; a microcomputer is a complete computer built around it, with memory and input/output.
 
@@ -2765,6 +2932,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - First microprocessor: Intel 4004 (1971), 4-bit.
    - First 8-bit: Intel 8008 (1972); popular 8-bit: 8085 (1976); first 16-bit x86: 8086 (1978).
 
+   </blockquote>
    </details>
 
 85. **ALU is** *[nipu bhai mcq 715]*  
@@ -2777,6 +2945,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Arithmetic Logic Unit.** ALU stands for Arithmetic Logic Unit, the part of the CPU that does all calculations and logical decisions.
 
@@ -2799,6 +2968,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **FPU** (Floating-Point Unit) handles real-number arithmetic.
    - The flags (status register) record facts about the last ALU result.
 
+   </blockquote>
    </details>
 
 86. **Who invented the microprocessor?** *[nipu bhai mcq 715]*  
@@ -2811,6 +2981,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Marcian E Huff.** Marcian Edward "Ted" **Hoff** of Intel proposed the idea of putting a whole CPU on one chip, which led to the **Intel 4004**, the first commercial microprocessor (1971). The option misspells his name as "Huff".
 
@@ -2835,6 +3006,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Intel founders: Robert Noyce and Gordon Moore (1968).
 
+   </blockquote>
    </details>
 
 87. **The ALU of a computer responds to the commands coming from** *[nipu bhai mcq 717]*  
@@ -2847,6 +3019,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) control section.** The control unit decodes each instruction and sends control signals that tell the ALU which operation to perform and when.
 
@@ -2867,6 +3040,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - The CU is the "brain's manager"; the ALU is the "calculator".
 
+   </blockquote>
    </details>
 
 88. **The basic architecture of computer was developed by** *[nipu bhai mcq 711]*  
@@ -2879,6 +3053,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) John Von Neumann.** In 1945 John von Neumann described the *stored-program* design, in which instructions and data are kept in the same memory; nearly every modern computer still follows this basic architecture.
 
@@ -2904,6 +3079,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **Harvard architecture:** separate memories and buses for instructions and data (no such bottleneck).
    - EDVAC was a stored-program computer; ENIAC (1946) originally was not.
 
+   </blockquote>
    </details>
 
 ## Memory Hierarchy (75)
@@ -2918,6 +3094,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) PROM.** PROM keeps its stored data when power is switched off, so non-volatility is one of its key advantages. Note that EPROM (option d) is non-volatile too, so the question really has two correct options; the book's key is PROM.
 
@@ -2943,6 +3120,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | EEPROM | No | Erased electrically, byte by byte |
    | Flash | No | Erased electrically, block by block |
 
+   </blockquote>
    </details>
 
 2. **Which of the following memory medium is not used as main memory system?** *[nipu bhai mcq 224], [nipu bhai mcq 712]*  
@@ -2955,6 +3133,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Magnetic tape.** Magnetic tape is a slow, *sequential-access* storage medium, so it is used only for backup and archives, never as main memory.
 
@@ -2980,6 +3159,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Moving down the hierarchy: capacity ↑, access time ↑, cost per bit ↓.
    - Tape is used for backup and archiving because it is cheap per byte.
 
+   </blockquote>
    </details>
 
 3. **EE-ROM is** *[nipu bhai mcq 224]*  
@@ -2992,6 +3172,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Electrically erasable.** EE-ROM (EEPROM) stands for **Electrically Erasable Programmable Read-Only Memory**.
 
@@ -3015,6 +3196,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - All ROM types are non-volatile.
    - BIOS chips on old PCs used EPROM; modern ones use flash.
 
+   </blockquote>
    </details>
 
 4. **EPROM consist of** *[nipu bhai mcq 224]*  
@@ -3027,6 +3209,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) MOSFETs.** Each cell of an EPROM is a special **floating-gate MOSFET**.
 
@@ -3047,6 +3230,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The same floating-gate MOSFET idea is used in **EPROM, EEPROM and flash memory**.
    - Each erase cycle damages the oxide a little, so an EPROM survives only a limited number of erase cycles (around thousands).
 
+   </blockquote>
    </details>
 
 5. **Which of the following memories has the shortest access time?** *[nipu bhai mcq 224]*  
@@ -3059,6 +3243,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Cache memory.** Cache is built from fast SRAM placed very close to the CPU, so it has the shortest access time of these four.
 
@@ -3075,6 +3260,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - If "registers" is one of the options, registers win; if not, cache wins.
    - Magnetic core memory was non-volatile; magnetic bubble memory was also non-volatile but slow.
 
+   </blockquote>
    </details>
 
 6. **Semiconductor memory is** *[nipu bhai mcq 225]*  
@@ -3087,6 +3273,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A volatile memory.** Semiconductor RAM (SRAM and DRAM) loses everything stored in it when the power goes off, so it is volatile.
 
@@ -3113,6 +3300,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Magnetic core, magnetic disk, tape | No |
    | Registers, cache | Yes |
 
+   </blockquote>
    </details>
 
 7. **What is the primary purpose of a cache memory?** *[nipu bhai mcq 243]*  
@@ -3125,6 +3313,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Store frequently accessed data to speed up processing.** Cache keeps copies of the data and instructions the CPU uses most often, right next to the CPU, so the CPU does not have to wait for slow main memory.
 
@@ -3148,6 +3337,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Cache reduces the **average (effective) memory access time**.
    - Cache is managed by **hardware**, so it is invisible (transparent) to the programmer.
 
+   </blockquote>
    </details>
 
 8. **Cache memory** *[nipu bhai mcq 244]*  
@@ -3160,6 +3350,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Faster to access than RAM.** Cache sits between the CPU registers and RAM in the memory hierarchy: it is faster than RAM but slower than registers.
 
@@ -3181,6 +3372,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Going down the hierarchy: size goes up, speed goes down, cost per bit goes down.
 
+   </blockquote>
    </details>
 
 9. **Which of the following lists memory types from highest to lowest access speed?** *[nipu bhai mcq 244]*  
@@ -3193,6 +3385,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Registers, cache, main memory, secondary storage.** This is the memory hierarchy from top (fastest) to bottom (slowest).
 
@@ -3217,6 +3410,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Registers, cache and RAM are **volatile**; disk, optical disk and tape are **non-volatile**.
    - Full order: Registers → Cache → Main memory → Magnetic disk → Optical disk → Magnetic tape.
 
+   </blockquote>
    </details>
 
 10. **Which of the following statements is false about dynamic RAM?** *[nipu bhai mcq 244]*  
@@ -3229,6 +3423,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Power consumption of dynamic RAMs is more than that of static RAMs.** Standard textbooks (for example Morris Mano) say DRAM offers **reduced** power consumption and larger capacity per chip, so statement (a) is the false one.
 
@@ -3254,6 +3449,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Cost per bit | High | Low |
    | Used for | Cache | Main memory |
 
+   </blockquote>
    </details>
 
 11. **More than one words are put in one cache block to** *[nipu bhai mcq 244]*  
@@ -3266,6 +3462,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) exploit the spatial locality of reference in program.** When one word is needed, the whole block with its neighbouring words is brought into the cache, because the program is likely to use those nearby words next.
 
@@ -3286,6 +3483,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Keeping recently used blocks (LRU replacement) → exploits temporal locality.
    - This is GATE CS 2001 question; answer (b).
 
+   </blockquote>
    </details>
 
 12. **Which of the following is not a form of main memory?** *[nipu bhai mcq 245]*  
@@ -3298,6 +3496,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Instruction opcode.** An opcode is a part of an instruction (a bit pattern that names the operation), not a place where data is stored, so it is not a form of memory.
 
@@ -3315,6 +3514,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - TLB = a cache for the page table.
    - This is GATE CS 2002 question; answer (c).
 
+   </blockquote>
    </details>
 
 13. **A 32-bit address bus allows access to a memory of capacity** *[nipu bhai mcq 245]*  
@@ -3327,6 +3527,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4 GB.** A 32-bit address bus can form $2^{32}$ different addresses, and with one byte per address that is 4 GB.
 
@@ -3357,6 +3558,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - $2^{10}$ = 1 K, $2^{20}$ = 1 M, $2^{30}$ = 1 G, $2^{40}$ = 1 T.
    - Memory size = $2^{\text{address bits}} \times$ word size. The **data bus** width decides how many bits move at once, not the capacity.
 
+   </blockquote>
    </details>
 
 14. **Cache memory enhances** *[nipu bhai mcq 245]*  
@@ -3369,6 +3571,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Effective memory access time.** Cache does not make RAM itself faster; it lowers the *average* (effective) time the CPU waits for memory.
 
@@ -3391,6 +3594,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Some books use $T_{eff} = h T_c + (1-h)(T_c + T_m)$ when the cache is checked first on every miss (hierarchical access).
    - Virtual memory increases the *apparent* memory capacity; cache improves *speed*.
 
+   </blockquote>
    </details>
 
 15. **Which of the following statements is false with regard to fully associative and direct mapped cache organizations?** *[nipu bhai mcq 245]*  
@@ -3403,6 +3607,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d)** is the false statement. In a direct mapped cache, misses come from **different** memory blocks that share the same **index** (cache line), not from words that share a single tag value.
 
@@ -3430,6 +3635,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Set-associative (k-way) | any line in one set | needed | medium | fewer |
    | Fully associative | any line | needed | highest | none |
 
+   </blockquote>
    </details>
 
 16. **The minimum time delay between the initiations of two independent memory operations is called** *[nipu bhai mcq 246]*  
@@ -3442,6 +3648,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cycle time.** Memory cycle time is the minimum gap between the start of one memory operation and the start of the next independent operation.
 
@@ -3462,6 +3669,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - For a disk: access time = seek time + rotational latency + transfer time.
    - SRAM: cycle time ≈ access time; DRAM: cycle time > access time.
 
+   </blockquote>
    </details>
 
 17. **A computer system has 4 K-word cache organized in a block-set-associative manner, with 4 blocks per set, 64 words per block. Memory is word addressable. The number of bits in the SET and WORD fields of the main memory address format is** *[nipu bhai mcq 246], [nipu bhai mcq 572]*  
@@ -3474,6 +3682,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4, 6.** The cache has 16 sets, so SET needs 4 bits; each block has 64 words, so WORD needs 6 bits.
 
@@ -3503,6 +3712,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - TAG bits = total address bits − SET bits − WORD bits.
    - This is GATE CS 1995 question; answer (d).
 
+   </blockquote>
    </details>
 
 18. **According to temporal locality, processes are likely to reference pages that ——** *[nipu bhai mcq 246]*  
@@ -3515,6 +3725,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Have been referenced recently.** Temporal locality is *locality in time*: a page or word that was used recently is likely to be used again soon.
 
@@ -3537,6 +3748,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Locality of reference is the reason caches and virtual memory work at all.
    - The *working set* of a process is the set of pages it used in the recent window – built on temporal locality.
 
+   </blockquote>
    </details>
 
 19. **In caching system, the memory reference made in any short time interval tend to use only a small fraction of the total memory is called ——** *[nipu bhai mcq 246]*  
@@ -3549,6 +3761,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Locality principle.** In any short time interval, a program uses only a small part of its total memory; this is the *principle of locality of reference*.
 
@@ -3565,6 +3778,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Good locality → high hit ratio → low effective access time.
    - Checkerboarding = external fragmentation; fixed by **compaction** or paging.
 
+   </blockquote>
    </details>
 
 20. **Which of the following is the fastest memory in a microprocessor system?** *[nipu bhai mcq 278]*  
@@ -3577,6 +3791,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Cache.** Among the listed options, cache is the fastest memory in a microprocessor system.
 
@@ -3593,6 +3808,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Cache uses SRAM; RAM uses DRAM.
    - ROM is non-volatile; RAM and cache are volatile.
 
+   </blockquote>
    </details>
 
 21. **The page table cache is also known as ___** *[nipu bhai mcq 279]*  
@@ -3605,6 +3821,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) translation look aside buffer.** The TLB is a small, fast hardware cache that stores recently used page-table entries.
 
@@ -3627,6 +3844,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The **PTBR** (page table base register) points to the page table in memory.
    - TLB is often flushed on a context switch unless entries carry an ASID (address-space ID).
 
+   </blockquote>
    </details>
 
 22. **The small extremely fast, RAM's all called as ______** *[nipu bhai mcq 267]*  
@@ -3639,6 +3857,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Cache.** Cache memory is a small, extremely fast RAM placed between the CPU and main memory.
 
@@ -3655,6 +3874,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Performance is measured by **hit ratio** = hits ÷ total accesses.
    - Cache works because of **locality of reference**.
 
+   </blockquote>
    </details>
 
 23. **Which memory unit has lowest access time?** *[nipu bhai mcq 267]*  
@@ -3667,6 +3887,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Registers.** Registers are inside the CPU itself, so they have the lowest access time of all memory types.
 
@@ -3685,6 +3906,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Registers are managed by the **compiler**; cache by **hardware**; main and virtual memory by the **operating system**.
    - Common registers: PC, IR, MAR, MDR, accumulator, general-purpose registers, stack pointer, flag register.
 
+   </blockquote>
    </details>
 
 24. **The smallest unit of data in computer memory is:** *[nipu bhai mcq 267]*  
@@ -3697,6 +3919,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Bit.** A bit (short for *binary digit*) is the smallest unit of data a computer can store; it holds just one value, 0 or 1.
 
@@ -3723,6 +3946,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Smallest unit of data = **bit**; smallest addressable unit = **byte**.
    - One hexadecimal digit = 4 bits = one nibble.
 
+   </blockquote>
    </details>
 
 25. **The memory which is fastest to access is:** *[nipu bhai mcq 267]*  
@@ -3735,6 +3959,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Cache.** Of the options given, cache memory is the fastest to access because it is small SRAM placed right next to the CPU.
 
@@ -3751,6 +3976,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Virtual memory gives *more capacity*, not more speed; cache gives *more speed*, not more capacity.
    - A *page fault* happens when a needed page is not in RAM and must be read from disk.
 
+   </blockquote>
    </details>
 
 26. **More than one word are put in one cache block to** *[nipu bhai mcq 267]*  
@@ -3763,6 +3989,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) exploit the spatial locality of reference in a program.** A multi-word block brings the requested word *and its neighbours* into the cache, and programs usually use those neighbours next.
 
@@ -3785,6 +4012,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Very large blocks → fewer blocks fit → more misses and higher miss penalty.
    - Same question appeared in GATE CS 2001; answer (b).
 
+   </blockquote>
    </details>
 
 27. **Cache memory works on the principle of:** *[nipu bhai mcq 268]*  
@@ -3797,6 +4025,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Locality of reference.** A cache works because programs tend to reuse the same data (temporal locality) and to use data stored close together (spatial locality).
 
@@ -3816,6 +4045,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Replacement policies: LRU, FIFO, LFU, random.
    - Write policies: write-through and write-back.
 
+   </blockquote>
    </details>
 
 28. **Virtual memory is implemented using:** *[nipu bhai mcq 268]*  
@@ -3828,6 +4058,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Secondary storage.** Virtual memory uses part of the secondary storage (hard disk or SSD) as an extension of RAM.
 
@@ -3847,6 +4078,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Benefits: programs larger than RAM can run, and more programs fit in memory at once.
    - Cache improves **speed**; virtual memory improves **apparent capacity**.
 
+   </blockquote>
    </details>
 
 29. **Which mapping technique is simplest in cache memory?** *[nipu bhai mcq 269]*  
@@ -3859,6 +4091,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Direct mapping.** Direct mapping is the simplest because each memory block can go to only **one** fixed cache line, so only one tag needs to be checked.
 
@@ -3886,6 +4119,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Direct mapping = 1-way set-associative. Fully associative = one set holding all lines.
 
+   </blockquote>
    </details>
 
 30. **The hit ratio in cache memory refers to:** *[nipu bhai mcq 269]*  
@@ -3898,6 +4132,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cache access successes.** The hit ratio is the fraction of memory accesses that are found in the cache (the successful look-ups).
 
@@ -3922,6 +4157,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Example: $T_c$ = 10 ns, $T_m$ = 100 ns, $h$ = 0.9 → $T_{avg}$ = 9 + 10 = 19 ns.
    - Types of misses (the "3 Cs"): **compulsory** (first access), **capacity** (cache too small), **conflict** (blocks fighting for the same line/set).
 
+   </blockquote>
    </details>
 
 31. **Which memory is used to improve average memory access time?** *[nipu bhai mcq 269]*  
@@ -3934,6 +4170,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cache.** A cache keeps frequently used data close to the CPU, so most accesses are fast hits, and the **average** memory access time drops.
 
@@ -3954,6 +4191,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Cache = SRAM; main memory = DRAM.
    - Cache is transparent to the programmer – it is managed entirely by hardware.
 
+   </blockquote>
    </details>
 
 32. **Which computer memory has the shortest access time?** *[nipu bhai mcq 270]*  
@@ -3966,6 +4204,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Registers.** Registers are built inside the CPU, so they have the shortest access time of any memory.
 
@@ -3988,6 +4227,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - If registers are an option, they are the fastest; if not, cache is.
    - Registers are the costliest per bit and the smallest in capacity.
 
+   </blockquote>
    </details>
 
 33. **Which logic circuit is used for memory address decoding?** *[nipu bhai mcq 270]*  
@@ -4000,6 +4240,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Decoder.** A decoder takes the address bits and turns on exactly one output line, so exactly one memory location (or one memory chip) is selected.
 
@@ -4030,6 +4271,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The 74LS138 (3-to-8 decoder) is the classic address-decoder chip.
    - High-order address bits → decoder → chip select; low-order bits → address pins of each chip.
 
+   </blockquote>
    </details>
 
 34. **The main advantage of virtual memory is:** *[nipu bhai mcq 270]*  
@@ -4042,6 +4284,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Larger address space.** Virtual memory lets a program use an address space that is bigger than the physical RAM installed in the machine.
 
@@ -4067,6 +4310,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Page table maps page number → frame number; the *TLB* caches recent translations.
    - Too many page faults → *thrashing* (CPU busy swapping pages, little useful work).
 
+   </blockquote>
    </details>
 
 35. **Which of the following statements is false?** *[nipu bhai mcq 271]*  
@@ -4079,6 +4323,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Virtual memory reduces the context-switching overhead.** This statement is false: virtual memory does not reduce context-switching cost; it adds a little to it. (This is GATE CS 2001.)
 
@@ -4102,6 +4347,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Speed of a single access | Slower (translation + possible page fault) |
    | Too many page faults | Thrashing |
 
+   </blockquote>
    </details>
 
 36. **The reason for the cells to lose their state over time is ________** *[nipu bhai mcq 271]*  
@@ -4114,6 +4360,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Usage of capacitors to store the charge.** A DRAM cell stores its bit as charge on a tiny capacitor, and that charge slowly leaks away, so the cell loses its state over time.
 
@@ -4136,6 +4383,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Both SRAM and DRAM are *volatile*: they lose data when power is switched off.
    - Reading a DRAM row also refreshes that row, because the sense amplifier rewrites the value.
 
+   </blockquote>
    </details>
 
 37. **In order to read multiple bytes of a row at the same time, we make use of ______** *[nipu bhai mcq 271]*  
@@ -4148,6 +4396,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Latch.** The whole row of a DRAM is copied into latches, so several bytes of that row can then be read one after another just by giving consecutive column addresses.
 
@@ -4170,6 +4419,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Fast page mode: one row opened, many column reads.
    - SDRAM: burst mode, column counter generates the next column addresses internally.
 
+   </blockquote>
    </details>
 
 38. **The difference in the address and data connection between DRAM's and SDRAM's is ______** *[nipu bhai mcq 271]*  
@@ -4182,6 +4432,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The usage of a buffer in SDRAM's.** In an SDRAM, the address and data connections are buffered by registers, while the cell array is the same as in an ordinary (asynchronous) DRAM.
 
@@ -4208,6 +4459,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - DDR SDRAM transfers data on both clock edges.
 
+   </blockquote>
    </details>
 
 39. **The chip can be disabled or cut off from an external connection using ______** *[nipu bhai mcq 272]*  
@@ -4220,6 +4472,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Chip select.** When the Chip Select (CS) input is inactive, the chip is disabled and its data lines are cut off from the bus.
 
@@ -4240,6 +4493,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Unselected chips use *three-state (tri-state)* outputs: 0, 1 or high-impedance.
    - High address bits → decoder → CS of each chip; low address bits → address pins of every chip.
 
+   </blockquote>
    </details>
 
 40. **The controller multiplexes the addresses after getting the ______ signal.** *[nipu bhai mcq 272]*  
@@ -4252,6 +4506,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Request.** The processor sends a Request signal to the memory controller; the controller then splits and multiplexes the address into row and column parts for the DRAM.
 
@@ -4277,6 +4532,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - SRAM has a simple interface and may not need a memory controller.
    - DRAM needs one because of address multiplexing and refresh.
 
+   </blockquote>
    </details>
 
 41. **The data is transferred over the RAMBUS as ______** *[nipu bhai mcq 272]*  
@@ -4289,6 +4545,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Swing voltages.** Rambus sends each bit as a small voltage swing above or below a reference voltage, instead of a full 0 V / supply-voltage signal.
 
@@ -4311,6 +4568,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Communication: master (processor/controller) ↔ slaves (RDRAMs) using request, acknowledge and data packets.
    - Data is transferred on both edges of the clock.
 
+   </blockquote>
    </details>
 
 42. **The memory devices which are similar to EEPROM but differ in the cost effectiveness is ______** *[nipu bhai mcq 272]*  
@@ -4323,6 +4581,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Flash memory.** Flash memory works like EEPROM (electrically erased and rewritten) but is denser and cheaper per bit, because it erases a whole block at once.
 
@@ -4348,6 +4607,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Flash wears out after many write/erase cycles; *wear levelling* spreads writes evenly.
 
+   </blockquote>
    </details>
 
 43. **The flash memory modules designed to replace the functioning of a hard disk is ______** *[nipu bhai mcq 272]*  
@@ -4360,6 +4620,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Flash drives.** Flash drives are large flash memory modules built to emulate a hard disk, so they can replace it.
 
@@ -4380,6 +4641,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Flash drive / SSD → replaces the hard disk.
    - Flash vs hard disk: faster, silent, low power, shock-proof; but costlier per bit and limited write cycles.
 
+   </blockquote>
    </details>
 
 44. **The virtual memory basically stores the next segment of data to be executed on the ______** *[nipu bhai mcq 273]*  
@@ -4392,6 +4654,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Secondary storage.** In virtual memory, the parts of a program that are not in use right now are kept on secondary storage, and are brought into RAM only when needed.
 
@@ -4414,6 +4677,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Swap space / page file lives on secondary storage.
    - Very frequent page faults → *thrashing*.
 
+   </blockquote>
    </details>
 
 45. **The associatively mapped virtual memory makes use of ______** *[nipu bhai mcq 273]*  
@@ -4426,6 +4690,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) TLB.** Associative mapping of virtual addresses is done with the TLB (Translation Lookaside Buffer), a small associative memory that holds recently used page-table entries.
 
@@ -4451,6 +4716,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Effective access time = hit ratio × (TLB + memory) + miss ratio × (TLB + 2 × memory).
    - TLB is a *content-addressable (associative) memory*.
 
+   </blockquote>
    </details>
 
 46. **The method of mapping the consecutive memory blocks to consecutive cache blocks is called ______** *[nipu bhai mcq 273]*  
@@ -4463,6 +4729,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Direct.** In direct mapping, consecutive main-memory blocks go to consecutive cache blocks, wrapping around: memory block j goes to cache block j mod (number of cache blocks).
 
@@ -4492,6 +4759,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Fully associative | Any line | Tag, Word | Costliest, no conflict misses |
    | k-way set associative | Any line of one set (j mod sets) | Tag, Set, Word | Middle ground |
 
+   </blockquote>
    </details>
 
 47. **While using the direct mapping technique, in a 16 bit system the higher order 5 bits are used for ______** *[nipu bhai mcq 273]*  
@@ -4504,6 +4772,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Tag.** In the standard example (16-bit address, 128-block cache, 16 words per block), the high-order 5 bits are the tag bits.
 
@@ -4532,6 +4801,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Set associative (e.g. 64 sets): Tag | Set | Word → 6 | 6 | 4.
    - Tag bits = address bits − index bits − offset bits.
 
+   </blockquote>
    </details>
 
 48. **In LRU, the referenced blocks counter is set to'0' and that of the previous blocks are incremented by one and others remain same, in the case of ______** *[nipu bhai mcq 273]*  
@@ -4544,6 +4814,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Hit.** On a cache hit, the counter of the referenced block is set to 0, the counters that were lower than its old value go up by one, and all other counters stay the same.
 
@@ -4574,6 +4845,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Random: pick any block – cheap and surprisingly effective.
    - Hit ratio = hits ÷ total accesses.
 
+   </blockquote>
    </details>
 
 49. **The main memory is structured into modules each with its own address register called ______** *[nipu bhai mcq 273]*  
@@ -4586,6 +4858,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ABR.** When main memory is built as separate modules (memory interleaving), each module has its own Address Buffer Register (ABR) and Data Buffer Register (DBR).
 
@@ -4613,6 +4886,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Low-order interleaving: low bits select the module → consecutive words in different modules (better for block transfer).
    - CPU-side registers: MAR (address) and MDR/MBR (data); module-side: ABR and DBR.
 
+   </blockquote>
    </details>
 
 50. **Which of the following would most likely be at the top of the memory storage hierarchy?** *[nipu bhai mcq clouditorg exam]*  
@@ -4625,6 +4899,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Registers.** CPU registers sit at the top of the memory hierarchy: they are the fastest, smallest and costliest storage per bit.
 
@@ -4654,6 +4929,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Internal memory: registers, cache, main memory. External: disk, optical, tape.
    - The hierarchy works because of *locality of reference*.
 
+   </blockquote>
    </details>
 
 51. **Cache memory is placed between:** *[nipu bhai mcq clouditorg exam]*  
@@ -4666,6 +4942,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) The CPU and main memory.** Cache is a small, fast memory placed between the processor and the main memory (RAM) to cut down the time the CPU waits for data.
 
@@ -4692,6 +4969,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Average access time = hit time + miss rate × miss penalty.
    - Cache works because of *locality of reference*.
 
+   </blockquote>
    </details>
 
 52. **Cache memory improves performance because programs tend to access the same and nearby memory locations repeatedly. This principle is called:** *[nipu bhai mcq clouditorg exam]*  
@@ -4704,6 +4982,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Locality of reference.** Programs tend to reuse the same memory locations and nearby locations within a short time; this is called locality of reference, and it is why caches work.
 
@@ -4731,6 +5010,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Locality is also why the whole memory hierarchy and virtual memory perform well.
 
+   </blockquote>
    </details>
 
 53. **The small, extremely fast memory placed between the CPU and main memory is called:** *[nipu bhai mcq clouditorg exam]*  
@@ -4743,6 +5023,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Cache memory.** The small, very fast memory between the CPU and main memory is the cache.
 
@@ -4763,6 +5044,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Hit ratio = hits ÷ total accesses.
    - Write policies: *write-through* (update cache and memory together) vs *write-back* (update memory only when the block is replaced).
 
+   </blockquote>
    </details>
 
 54. **Main memory (RAM) is generally made of:** *[nipu bhai mcq clouditorg exam]*  
@@ -4775,6 +5057,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Semiconductors.** Main memory (RAM) is built from semiconductor chips (DRAM), so it works at electronic speed with no moving parts.
 
@@ -4795,6 +5078,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - ROM, PROM, EPROM, EEPROM, flash are also semiconductor memories, but non-volatile.
    - Secondary storage is non-volatile and much slower: magnetic (HDD, tape), optical (CD/DVD), flash (SSD).
 
+   </blockquote>
    </details>
 
 55. **Which of the following is at the top (fastest) of the memory hierarchy?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -4807,6 +5091,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Registers.** Registers inside the CPU are the fastest and smallest storage, so they sit at the top of the memory hierarchy.
 
@@ -4826,6 +5111,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Registers and cache: volatile; disk and tape: non-volatile.
    - Common CPU registers: PC (next instruction address), IR (current instruction), MAR (memory address), MDR/MBR (memory data), ACC (accumulator).
 
+   </blockquote>
    </details>
 
 56. **A 64 KB direct-mapped cache with 32-byte blocks and 32-bit addresses has how many tag bits?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -4838,6 +5124,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16.** A 32-bit address splits into 16 tag bits, 11 index bits and 5 offset bits.
 
@@ -4869,6 +5156,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Fully associative: no index field, so tag = address bits − offset bits (here 32 − 5 = 27).
    - Total tag storage = number of lines × tag bits (here 2048 × 16 = 32 Kbit).
 
+   </blockquote>
    </details>
 
 57. **EEPROM stands for** *[nipu bhai mcq 714]*  
@@ -4881,6 +5169,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Electrically Erasable Programmable Read Only Memory.** EEPROM is non-volatile memory that can be erased and reprogrammed with electrical signals, without removing it from the circuit.
 
@@ -4904,6 +5193,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | EEPROM | Electrically Erasable Programmable ROM | Electric signal (byte-wise) |
    | Flash | (EEPROM family) | Electric signal (block-wise) |
 
+   </blockquote>
    </details>
 
 58. **Which of the following memories must be refreshed many times per second?** *[nipu bhai mcq 717]*  
@@ -4916,6 +5206,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) dynamic RAM.** DRAM stores each bit as charge on a tiny capacitor that leaks, so every row must be refreshed many times per second.
 
@@ -4940,6 +5231,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Cost per bit | Higher | Lower |
    | Used for | Cache | Main memory |
 
+   </blockquote>
    </details>
 
 59. **Which memory is difficult to interface with processor ?** *[nipu bhai mcq 750]*  
@@ -4952,6 +5244,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Dynamic memory.** DRAM is harder to connect to a processor because it needs refresh circuitry and multiplexed row/column addresses.
 
@@ -4977,6 +5270,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - SRAM interface needs: address lines, data lines, CS and R/W only.
    - In exchange, DRAM is cheaper and denser, so it is used for main memory.
 
+   </blockquote>
    </details>
 
 60. **In comparison with static RAM memory, the dynamic RAM memory has** *[nipu bhai mcq 750]*  
@@ -4989,6 +5283,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Higher bit density and low power consumption.** A DRAM cell uses only one transistor and one capacitor, so DRAM packs more bits per chip and uses less power per bit than SRAM.
 
@@ -5016,6 +5311,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - SRAM: lower density, higher cost per bit, faster, no refresh → cache.
    - Both are volatile.
 
+   </blockquote>
    </details>
 
 61. **Disadvantage of dynamic RAM over static RAM is** *[nipu bhai mcq 751]*  
@@ -5028,6 +5324,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Need to refresh the capacitor charge every once in two milliseconds.** DRAM's main disadvantage is that its leaking capacitors must be refreshed again and again.
 
@@ -5051,6 +5348,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Refresh methods: burst refresh (all rows at once) and distributed refresh (one row at a time spread over the period).
 
+   </blockquote>
    </details>
 
 62. **Which of the following is the internal memory of the system (computer) ?** *[nipu bhai mcq 751]*  
@@ -5063,6 +5361,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** CPU registers, cache and main memory are all internal memory, because the processor can reach them directly without going through an I/O module.
 
@@ -5090,6 +5389,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Faster, smaller, costlier | Slower, larger, cheaper |
    | Mostly volatile (except ROM) | Non-volatile |
 
+   </blockquote>
    </details>
 
 63. **An advantage of memory interfacing is that** *[nipu bhai mcq 751]*  
@@ -5102,6 +5402,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Effective speed of the memory is increased.** This is the classic question on *memory interleaving* (the word "interfacing" in the question is a misprint): splitting memory into banks that work in parallel makes memory look faster to the CPU.
 
@@ -5121,6 +5422,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | m-way interleaving | Up to m accesses can overlap |
    | Goal | Reduce effective access time of main memory |
 
+   </blockquote>
    </details>
 
 64. **Desirable characteristic(s) of a memory system is(are)** *[nipu bhai mcq 750]*  
@@ -5133,6 +5435,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All.** A good memory system should be fast, reliable, low in power use, durable and compact, so every listed property is desirable.
 
@@ -5153,6 +5456,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Faster memory usually costs more per bit and has a smaller size.
    - Semiconductor memory (no moving parts) is more durable and compact than disks.
 
+   </blockquote>
    </details>
 
 65. **The minimum time delay required between initiation of two successive memory operations is called** *[nipu bhai mcq 750]*  
@@ -5165,6 +5469,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Memory cycle time.** Memory cycle time is the minimum time that must pass between the start of one memory operation and the start of the next one.
 
@@ -5184,6 +5489,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Transfer rate | Data moved per second |
    | Bandwidth = 1 / cycle time | For one word per cycle |
 
+   </blockquote>
    </details>
 
 66. **Four memory chips of 16 x 4 size have their address bases connected together. The system will be of size** *[nipu bhai mcq 751]*  
@@ -5196,6 +5502,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16 x 16.** When the address buses are tied together, the chips are placed side by side: the number of locations stays 16, and the word width becomes 4 + 4 + 4 + 4 = 16 bits.
 
@@ -5220,6 +5527,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Address lines needed = $\log_2(\text{number of words})$.
    - Chips needed = (target size) / (chip size), e.g. 64 x 8 from 16 x 4 needs (64/16) x (8/4) = 8 chips.
 
+   </blockquote>
    </details>
 
 67. **The big-endian format is one in which** *[nipu bhai mcq 531]*  
@@ -5232,6 +5540,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) the most significant byte is stored in the low-address byte position.** Big-endian stores the "big end" (the most significant byte) first, at the lowest address.
 
@@ -5255,6 +5564,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - The names come from *Gulliver's Travels* (which end of an egg to break).
 
+   </blockquote>
    </details>
 
 68. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
@@ -5267,6 +5577,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Longer than the access time.** Cycle time includes the access time plus the extra recovery time the memory needs before it can accept the next request.
 
@@ -5287,6 +5598,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Memory bandwidth depends on cycle time, not access time.
    - Interleaving hides the cycle time by letting other banks start while one bank recovers.
 
+   </blockquote>
    </details>
 
 69. **Memory consisting of electronic circuits attached into silicon chip is known as** *[nipu bhai mcq 751]*  
@@ -5299,6 +5611,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Semiconductor memory.** Memory built from electronic circuits (transistors and capacitors) on a silicon chip is called semiconductor memory.
 
@@ -5320,6 +5633,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - *Volatile* means data is lost when power is turned off.
 
+   </blockquote>
    </details>
 
 70. **A dynamic RAM consists of** *[nipu bhai mcq 751]*  
@@ -5332,6 +5646,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 transistor and 1 capacitor.** One DRAM cell stores a bit as charge on a single capacitor, with a single transistor acting as the on/off switch to reach it.
 
@@ -5355,6 +5670,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Density / cost per bit | Low density, costly | High density, cheap |
    | Used as | Cache | Main memory |
 
+   </blockquote>
    </details>
 
 71. **Spatial locality refers to the property that once a location is referenced** *[nipu bhai mcq 570]*  
@@ -5367,6 +5683,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A nearby location will be referenced soon.** Spatial locality means that after a program uses one memory address, it is likely to use addresses close to it very soon.
 
@@ -5386,6 +5703,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Locality is the reason cache memory and the memory hierarchy work at all.
 
+   </blockquote>
    </details>
 
 72. **A storage area used to store data to compensate for the difference in speed at which the different units can handle data is** *[nipu bhai mcq 718]*  
@@ -5398,6 +5716,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) buffer.** A buffer is a temporary storage area that holds data while it moves between two devices that work at different speeds.
 
@@ -5413,6 +5732,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Spooling (Simultaneous Peripheral Operations On-Line) → uses a disk as a large buffer for slow devices like printers.
    - Cache → a small fast memory that keeps frequently used data close to the CPU; a buffer just passes data through.
 
+   </blockquote>
    </details>
 
 73. **Dirty bit is used to show the** *[nipu bhai mcq 571]*  
@@ -5425,6 +5745,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Page that is modified after being loaded into cache memory.** The dirty bit is a 1-bit flag that is set when a block (or page) has been changed since it was loaded.
 
@@ -5449,6 +5770,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Write-through | Cache and memory written together; no dirty bit needed |
    | Write-back | Only cache written; needs dirty bit |
 
+   </blockquote>
    </details>
 
 74. **In memory hierarchy moving from register to hard disk. Which of the following are false?** *[nipu bhai mcq 573]*  
@@ -5461,6 +5783,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Access time decreases.** This is the false statement: moving from registers down to the hard disk, access time *increases* (memory gets slower), it does not decrease.
 
@@ -5490,6 +5813,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Registers and cache are built from SRAM; main memory from DRAM.
 
+   </blockquote>
    </details>
 
 75. **Cache Memory** *[nipu bhai mcq 764]*  
@@ -5504,6 +5828,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Fully associative mapping.** In fully associative mapping, any main-memory block can be placed in any line of the cache.
 
@@ -5527,6 +5852,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Direct mapping = 1-way set associative; fully associative = m-way (m = number of lines).
 
+   </blockquote>
    </details>
 
 ## Intel 8085 & 8086 Microprocessors (38)
@@ -5541,6 +5867,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16.** The Intel 8086 is a 16-bit processor: its ALU, registers and data bus all handle 16 bits at a time.
 
@@ -5562,6 +5889,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | 80286 | 16 | 24 | 16 MB |
    | 80386 | 32 | 32 | 4 GB |
 
+   </blockquote>
    </details>
 
 2. **Maximum memory addressable by Intel 8086 is:** *[nipu bhai mcq 275]*  
@@ -5574,6 +5902,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 MB.** The 8086 has 20 address lines, so it can address $2^{20}$ = 1,048,576 bytes = 1 MB.
 
@@ -5593,6 +5922,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085: 16 lines → 64 KB; 8086: 20 lines → 1 MB; 80286: 24 lines → 16 MB; 80386: 32 lines → 4 GB.
    - 8086 I/O space: 16-bit port address → 64K ports.
 
+   </blockquote>
    </details>
 
 3. **Number of general-purpose registers in 8086 is:** *[nipu bhai mcq 275]*  
@@ -5605,6 +5935,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8.** The 8086 has eight 16-bit general-purpose registers: AX, BX, CX, DX, SP, BP, SI and DI.
 
@@ -5630,6 +5961,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Total programmer-visible registers in the 8086: 14 (8 general + 4 segment + IP + FLAGS).
 
+   </blockquote>
    </details>
 
 4. **Segment registers in 8086 are:** *[nipu bhai mcq 275]*  
@@ -5642,6 +5974,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 4.** The 8086 has four 16-bit segment registers: CS, DS, SS and ES.
 
@@ -5668,6 +6001,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Each segment ≤ 64 KB; physical address = Segment x 10H + Offset.
 
+   </blockquote>
    </details>
 
 5. **Each segment in 8086 has a maximum size of:** *[nipu bhai mcq 275]*  
@@ -5680,6 +6014,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 64 KB.** The offset inside a segment is a 16-bit number, so a segment can span at most $2^{16}$ = 65,536 bytes = 64 KB.
 
@@ -5695,6 +6030,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 1 MB / 64 KB = 16 non-overlapping segments possible.
    - Only 4 segments (CS, DS, SS, ES) are active at a time.
 
+   </blockquote>
    </details>
 
 6. **Physical address calculation in 8086 is:** *[nipu bhai mcq 275]*  
@@ -5707,6 +6043,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Segment x 16 + Offset.** The 8086 shifts the 16-bit segment value left by 4 bits (multiplies by 16 = 10H) and adds the 16-bit offset to get a 20-bit physical address.
 
@@ -5730,6 +6067,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Many logical addresses can map to the same physical address (segments overlap).
    - Highest address = FFFFFH; the adder (Σ) that builds the address sits in the BIU.
 
+   </blockquote>
    </details>
 
 7. **Instruction queue size in 8086 is:** *[nipu bhai mcq 275]*  
@@ -5742,6 +6080,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 6 bytes.** The Bus Interface Unit of the 8086 has a 6-byte FIFO queue that prefetches upcoming instruction bytes.
 
@@ -5756,6 +6095,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The BIU fetches a new word when at least 2 bytes of the queue are empty.
    - Queue is flushed on branch (JMP, CALL, RET, interrupts).
 
+   </blockquote>
    </details>
 
 8. **The two main units of 8086 are:** *[nipu bhai mcq 275]*  
@@ -5768,6 +6108,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) EU & BIU.** The 8086 is split into two independent units: the Execution Unit (EU), which executes instructions, and the Bus Interface Unit (BIU), which talks to memory and I/O.
 
@@ -5794,6 +6135,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | 6-byte queue | ALU, flag register |
    | Address adder (Σ) | Control unit / decoder |
 
+   </blockquote>
    </details>
 
 9. **The flag register in 8086 is of size:** *[nipu bhai mcq 275]*  
@@ -5806,6 +6148,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16 bits.** The 8086 flag register is 16 bits wide, but only 9 of those bits are used as flags.
 
@@ -5828,6 +6171,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - OF and the 3 control flags (TF, IF, DF) are new in the 8086; the 8085 does not have them.
 
+   </blockquote>
    </details>
 
 10. **The Intel 8085 microprocessor is a ___ bit processor.** *[nipu bhai mcq 275]*  
@@ -5840,6 +6184,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 8.** The Intel 8085 is an 8-bit microprocessor: it has an 8-bit data bus, an 8-bit ALU and 8-bit registers.
 
@@ -5862,6 +6207,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Flags | 5 (S, Z, AC, P, CY) |
    | Interrupts | 5 hardware: TRAP, RST 7.5, RST 6.5, RST 5.5, INTR |
 
+   </blockquote>
    </details>
 
 11. **Clock frequency of Intel 8085 is typically:** *[nipu bhai mcq 275]*  
@@ -5874,6 +6220,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3 MHz.** The standard Intel 8085 runs at 3 MHz; a 6 MHz crystal is connected to pins X1 and X2, and the chip divides it by 2 internally.
 
@@ -5889,6 +6236,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - T-state at 3 MHz = 1/3 MHz ≈ 0.33 µs.
    - 8086 clock: 5 MHz (8086), 8 MHz (8086-2), 10 MHz (8086-1); its clock comes from the external 8284 clock generator.
 
+   </blockquote>
    </details>
 
 12. **The Intel 8085 uses how many address lines?** *[nipu bhai mcq 275]*  
@@ -5901,6 +6249,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16.** The 8085 has 16 address lines, A0–A15, so it can address $2^{16}$ = 65,536 bytes = 64 KB of memory.
 
@@ -5917,6 +6266,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085 I/O addresses: 8-bit port number → 256 input + 256 output ports.
    - 8086 multiplexes AD0–AD15 and A16–A19/S3–S6.
 
+   </blockquote>
    </details>
 
 13. **Intel 8086 belongs to which generation of microprocessors?** *[nipu bhai mcq 275]*  
@@ -5929,6 +6279,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Third.** Microprocessor generations are usually grouped by word size: 4-bit is first, 8-bit is second, 16-bit is third, so the 16-bit 8086 is a third-generation processor.
 
@@ -5954,6 +6305,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The 8088 (8-bit external bus version of 8086) was used in the first IBM PC (1981).
    - The 80286 introduced protected mode; the 80386 was the first 32-bit x86.
 
+   </blockquote>
    </details>
 
 14. **The stack in 8086 grows in which direction?** *[nipu bhai mcq 275]*  
@@ -5966,6 +6318,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Downward.** In the 8086 the stack grows toward lower memory addresses: SP is decreased by 2 on every PUSH and increased by 2 on every POP.
 
@@ -5986,6 +6339,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Stack address = SS x 10H + SP; BP is used to reach data inside the stack.
    - CALL pushes the return address; RET pops it.
 
+   </blockquote>
    </details>
 
 15. **Which register holds the address of the next instruction to be executed?** *[nipu bhai mcq 276]*  
@@ -5998,6 +6352,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IP.** In the 8086, the Instruction Pointer (IP) holds the offset address of the next instruction to be fetched and executed.
 
@@ -6020,6 +6375,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Programmers cannot write to IP with MOV; only jumps, calls, returns and interrupts change it.
 
+   </blockquote>
    </details>
 
 16. **Intel 8086 supports how many addressing modes?** *[nipu bhai mcq 276]*  
@@ -6032,6 +6388,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8.** The most common textbook list (for example on Tutorialspoint) gives 8 data addressing modes for the 8086.
 
@@ -6057,6 +6414,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - `[BP]` uses the stack segment (SS) by default; `[BX]`, `[SI]`, `[DI]` use the data segment (DS).
    - 8085 has 5 addressing modes: immediate, register, direct, register indirect, implied.
 
+   </blockquote>
    </details>
 
 17. **The 8086 divides memory into blocks called:** *[nipu bhai mcq 276]*  
@@ -6069,6 +6427,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Segments.** The 8086 divides its 1 MB memory into logical blocks called segments, each up to 64 KB long.
 
@@ -6089,6 +6448,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Physical address | Segment x 10H + Offset |
    | Benefit | 20-bit address from 16-bit registers; code/data/stack kept separate; easy relocation |
 
+   </blockquote>
    </details>
 
 18. **The minimum and maximum mode in 8086 are decided by:** *[nipu bhai mcq 276]*  
@@ -6101,6 +6461,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) MN/MX pin.** Pin 33 of the 8086, called MN/MX̄ (minimum/maximum), tells the chip which mode to work in.
 
@@ -6125,6 +6486,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - The 8086 is a 40-pin chip; some pins have different jobs in the two modes.
 
+   </blockquote>
    </details>
 
 19. **Which of the following is NOT a flag in 8086?** *[nipu bhai mcq 276]*  
@@ -6137,6 +6499,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Program Counter Flag.** There is no flag with this name. The 8086 does not even have a "program counter"; it uses the **IP (Instruction Pointer)** register for that job.
 
@@ -6166,6 +6529,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - 8085 has only 5 flags (S, Z, AC, P, CY); 8086 adds OF, TF, IF, DF.
 
+   </blockquote>
    </details>
 
 20. **The maximum clock frequency of Intel 8086 is:** *[nipu bhai mcq 276]*  
@@ -6178,6 +6542,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10 MHz.** Intel sold the 8086 in three speed grades, and the fastest one, the 8086-1, runs at 10 MHz.
 
@@ -6203,6 +6568,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The 8088 is the same CPU but with an 8-bit external data bus; it was used in the first IBM PC.
    - The 8085 runs at about 3 MHz (3.07 MHz typical).
 
+   </blockquote>
    </details>
 
 21. **In 8086, the BIU (Bus Interface Unit) is responsible for:** *[nipu bhai mcq 276]*  
@@ -6215,6 +6581,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Fetching instructions and data.** The BIU (Bus Interface Unit) is the part of the 8086 that talks to memory and I/O. It fetches instructions and reads/writes data over the bus.
 
@@ -6242,6 +6609,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Address adder (Σ) | ALU |
    | 6-byte queue | Flag register, control unit |
 
+   </blockquote>
    </details>
 
 22. **Which microprocessor introduced the concept of pipelining first?** *[nipu bhai mcq 276]*  
@@ -6254,6 +6622,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Intel 8086.** The 8086 was the first Intel processor to overlap fetching and executing instructions, using its **instruction prefetch queue**.
 
@@ -6274,6 +6643,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | 80486 | 1989 | 5-stage pipeline, on-chip cache and FPU |
    | Pentium | 1993 | Superscalar: two pipelines (U and V) |
 
+   </blockquote>
    </details>
 
 23. **The size of an instruction in 8086 can vary from:** *[nipu bhai mcq 276]*  
@@ -6286,6 +6656,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 to 6 bytes.** An 8086 instruction is between 1 and 6 bytes long, and this is why its prefetch queue is also 6 bytes.
 
@@ -6314,6 +6685,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - The 6-byte queue size was chosen to match the longest instruction.
 
+   </blockquote>
    </details>
 
 24. **In 8086, the default segment register for stack operations is:** *[nipu bhai mcq 277]*  
@@ -6326,6 +6698,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SS.** SS (Stack Segment) is the default segment for all stack work, such as PUSH, POP, CALL and RET.
 
@@ -6351,6 +6724,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - A segment override prefix (like `ES:`) can change the default segment, but CS:IP and SS:SP for PUSH/POP cannot be overridden.
 
+   </blockquote>
    </details>
 
 25. **Which register in 8086 holds the address of the next instruction within a code segment?** *[nipu bhai mcq 277]*  
@@ -6363,6 +6737,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) IP.** IP (Instruction Pointer) holds the offset of the next instruction to be fetched inside the code segment (CS).
 
@@ -6387,6 +6762,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - IP is in the **BIU**; AX, BX, CX, DX, SP, BP, SI, DI are in the **EU**.
 
+   </blockquote>
    </details>
 
 26. **What is the size of the address bus in 8085?** *[nipu bhai mcq 277]*  
@@ -6399,6 +6775,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16 bits.** The 8085 has 16 address lines (A0–A15), so its address bus is 16 bits wide.
 
@@ -6422,6 +6799,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | I/O ports | 256 (8-bit port address) | 65,536 |
    | Pins | 40 | 40 |
 
+   </blockquote>
    </details>
 
 27. **In 8086, which flag is set when the result of an operation is zero?** *[nipu bhai mcq 277]*  
@@ -6434,6 +6812,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ZF.** ZF (Zero Flag) becomes 1 when the result of an arithmetic or logic operation is zero.
 
@@ -6456,6 +6835,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - The 8086 has 9 flags: 6 status (CF, PF, AF, ZF, SF, OF) and 3 control (TF, IF, DF).
 
+   </blockquote>
    </details>
 
 28. **What is the size of the program counter in 8085?** *[nipu bhai mcq 277]*  
@@ -6468,6 +6848,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16 bits.** The program counter (PC) of the 8085 is 16 bits, because it must hold a full 16-bit memory address.
 
@@ -6492,6 +6873,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - The 8085 has 6 general-purpose 8-bit registers.
 
+   </blockquote>
    </details>
 
 29. **The 8086 microprocessor can access up to how much memory?** *[nipu bhai mcq 277]*  
@@ -6504,6 +6886,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 MB.** The 8086 has a 20-bit address bus, and $2^{20} = 1{,}048{,}576$ bytes = **1 MB**.
 
@@ -6528,6 +6911,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | 80386 / 80486 | 32-bit | 4 GB |
    | Pentium Pro | 36-bit | 64 GB |
 
+   </blockquote>
    </details>
 
 30. **In 8085, which register pair is used as a 16-bit register?** *[nipu bhai mcq 277]*  
@@ -6540,6 +6924,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** In the 8085, BC, DE and HL can each join two 8-bit registers into one 16-bit register pair.
 
@@ -6562,6 +6947,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - HL = memory pointer (M). `XCHG` swaps HL with DE.
    - PC and SP are 16-bit registers on their own, not pairs.
 
+   </blockquote>
    </details>
 
 31. **The 8086 microprocessor has how many pins?** *[nipu bhai mcq 277]*  
@@ -6574,6 +6960,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 40.** The 8086 comes in a 40-pin DIP (Dual In-line Package).
 
@@ -6602,6 +6989,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Power: Vcc pin 40, GND pins 1 and 20. Clock: pin 19. RESET: pin 21.
 
+   </blockquote>
    </details>
 
 32. **Which flag indicates arithmetic overflow in 8086?** *[nipu bhai mcq 277]*  
@@ -6614,6 +7002,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) OF.** OF (Overflow Flag) is set when a **signed** arithmetic result is too big or too small to fit in the register.
 
@@ -6636,6 +7025,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - `INTO` calls interrupt type 4 if OF = 1. `JO` jumps if OF = 1.
    - The 8085 has **no** overflow flag; the 8086 added it.
 
+   </blockquote>
    </details>
 
 33. **The 8085 microprocessor has how many machine cycles?** *[nipu bhai mcq 278]*  
@@ -6648,6 +7038,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 5.** The 8085 has five basic machine cycles: Opcode Fetch, Memory Read, Memory Write, I/O Read and I/O Write.
 
@@ -6674,6 +7065,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Instruction cycle = fetch + execute; it is made of machine cycles, which are made of T-states.
 
+   </blockquote>
    </details>
 
 34. **Which of the following is a general-purpose register in Intel 80386/80486?** *[nipu bhai mcq 278]*  
@@ -6686,6 +7078,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** In the 80386/80486, AX, BX and CX are the lower 16 bits of the 32-bit general-purpose registers EAX, EBX and ECX, so all three are general-purpose registers.
 
@@ -6710,6 +7103,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The 80386 has **8** 32-bit general-purpose registers, a **32-bit** data bus and a **32-bit** address bus (4 GB).
    - EFLAGS and EIP are the 32-bit versions of FLAGS and IP.
 
+   </blockquote>
    </details>
 
 35. **The Intel 8085 microprocessor has a 16-bit address bus. How much memory can it address?** *[nipu bhai mcq clouditorg exam]*  
@@ -6722,6 +7116,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 64 KB.** A 16-bit address bus can make $2^{16} = 65{,}536$ different addresses, and 65,536 bytes = 64 KB.
 
@@ -6751,6 +7146,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Quick rule: 10 lines = 1 K, 20 lines = 1 M, 30 lines = 1 G. Each extra line doubles the memory.
    - Number of address lines needed = $\log_2(\text{memory size in bytes})$.
 
+   </blockquote>
    </details>
 
 36. **Which statement correctly compares the 8085 and 8086 microprocessors?** *[nipu bhai mcq clouditorg exam]*  
@@ -6763,6 +7159,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 8086 can access 1 MB of memory while 8085 can access only 64 KB.** The 8086 has a 20-bit address bus ($2^{20}$ = 1 MB) and the 8085 has a 16-bit address bus ($2^{16}$ = 64 KB).
 
@@ -6787,6 +7184,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Clock | ~3 MHz | 5–10 MHz |
    | Year | 1976 | 1978 |
 
+   </blockquote>
    </details>
 
 37. **In the 8086, the fetch stage can prefetch up to how many instruction bytes into the instruction queue?** *[nipu bhai mcq clouditorg exam]*  
@@ -6799,6 +7197,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 6.** The 8086 has a **6-byte instruction queue**, so the BIU can prefetch up to 6 instruction bytes ahead.
 
@@ -6820,6 +7219,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Queue is FIFO and is flushed on a branch.
    - Max 8086 instruction length = 6 bytes.
 
+   </blockquote>
    </details>
 
 38. **8085 microprocessor has ______ hardware interrupts.** *[nipu bhai mcq 751]*  
@@ -6832,6 +7232,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 5.** The 8085 has five hardware interrupt pins: TRAP, RST 7.5, RST 6.5, RST 5.5 and INTR.
 
@@ -6859,6 +7260,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Vector address of RST n = n × 8 (in hex). E.g. RST 7.5 → 7.5 × 8 = 60 = 3CH.
    - `SIM` sets interrupt masks; `RIM` reads them. `EI`/`DI` enable/disable all maskable interrupts.
 
+   </blockquote>
    </details>
 
 ## Pipelining & Hazards (34)
@@ -6873,6 +7275,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The introduction of parallelism.** Pipelining lets several instructions be worked on at the same time, each in a different stage, so more instructions finish per unit of time.
 
@@ -6895,6 +7298,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Pipelining improves **throughput**, not the latency of a single instruction.
    - Hazards (structural, data, control) cause stalls and reduce speedup.
 
+   </blockquote>
    </details>
 
 2. **Given a 5 stage pipeline with stages taking 1, 2, 3, 1, 1 units of time, the clock period of the pipeline is** *[nipu bhai mcq 261]*  
@@ -6907,6 +7311,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 3.** In a pipeline, every stage must finish inside one clock cycle, so the clock period equals the **slowest stage**: max(1, 2, 3, 1, 1) = **3** units.
 
@@ -6931,6 +7336,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Time for n instructions = $(k + n - 1) \times t_p$.
    - Balancing stages (making them equal) gives the best pipeline.
 
+   </blockquote>
    </details>
 
 3. **Consider a case where 4-segment pipeline with a clock cycle time 20 ns in each sub operation to execute 100 tasks. Assume that a non pipeline. unit that can perform the same operation. Pipelined system will take how much time to complete the task?** *[nipu bhai mcq 261]*  
@@ -6943,6 +7349,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2060 ns.** A k-stage pipeline needs $(k + n - 1)$ clock cycles for n tasks, so the time is $(4 + 100 - 1) \times 20 = 2060$ ns.
 
@@ -6970,6 +7377,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Efficiency | speedup / k | 3.88 / 4 ≈ 0.97 |
    | Throughput | $n / ((k + n - 1) t_p)$ | 100 / 2060 ns |
 
+   </blockquote>
    </details>
 
 4. **Find out the speed-up ratio between pipelined and non-pipelined system?** *[nipu bhai mcq 262]*  
@@ -6982,6 +7390,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3.88.** Using the data of the previous question (4 stages, 20 ns per stage, 100 tasks), speedup = 8000 / 2060 ≈ **3.88**.
 
@@ -7006,6 +7415,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Efficiency = S / k = 3.88 / 4 ≈ 97%.
    - Speedup can never be more than k in an ideal pipeline.
 
+   </blockquote>
    </details>
 
 5. **Assume that the time required for the eight functional units, which operate in each of the eight cycles, are as follows 5 ns, 8 ns, 6 ns, 10 ns, 15 ns, 12 ns, 6 ns.8t Assume that pipe lining adds 1 ns of overhead Find the speedup versus the single cycle data path.** *[nipu bhai mcq 262]*  
@@ -7018,6 +7428,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4.375.** The single-cycle datapath needs one long clock equal to the sum of all units (70 ns), while the pipeline clock is the slowest unit plus overhead (15 + 1 = 16 ns), so speedup = 70 / 16 = **4.375**.
 
@@ -7042,6 +7453,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The slowest stage is the bottleneck; balancing stages raises speedup.
    - Ideal maximum speedup = number of stages (8 here), but unequal stages and overhead lower it.
 
+   </blockquote>
    </details>
 
 6. **How many minimum number of processor are required to get the parallelism?** *[nipu bhai mcq 262]*  
@@ -7054,6 +7466,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2.** To run tasks in true parallel (at the very same moment), you need at least **two** processors.
 
@@ -7075,6 +7488,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Parallelism raises **throughput**; concurrency mainly improves **response time**.
    - Amdahl's law: the serial part of a program limits the speedup from adding processors.
 
+   </blockquote>
    </details>
 
 7. **The main purpose of pipelining in a processor is to:** *[nipu bhai mcq 262]*  
@@ -7087,6 +7501,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) increase instruction throughput.** Pipelining overlaps the steps of different instructions, so more instructions finish per unit of time.
 
@@ -7105,6 +7520,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Three hazards reduce performance: **structural** (resource clash), **data** (dependency on result), **control** (branches).
    - Superscalar = more than one pipeline, so CPI can go below 1.
 
+   </blockquote>
    </details>
 
 8. **Which of the following is not a stage of the classic 5-stage pipeline?** *[nipu bhai mcq 263]*  
@@ -7117,6 +7533,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) interrupt handling (IH).** The classic 5-stage RISC pipeline is IF, ID, EX, MEM and WB. "Interrupt handling" is not one of the stages.
 
@@ -7144,6 +7561,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Data forwarding (bypassing) sends a result from EX/MEM straight to the next instruction's EX.
    - A load followed by an instruction that uses its value still needs **1 stall** (load-use hazard).
 
+   </blockquote>
    </details>
 
 9. **A hazard that occurs when an instruction depends on the result of a previous instruction is called:** *[nipu bhai mcq 263]*  
@@ -7156,6 +7574,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) data hazard.** A data hazard happens when an instruction needs a result that an earlier instruction has not produced yet.
 
@@ -7189,6 +7608,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - RAR (Read After Read) is **not** a hazard.
 
+   </blockquote>
    </details>
 
 10. **Which hazard occurs when two instructions require the same hardware resource at the same time?** *[nipu bhai mcq 263]*  
@@ -7201,6 +7621,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) structural hazard.** A structural hazard happens when two instructions in the pipeline want to use the same piece of hardware in the same clock cycle.
 
@@ -7222,6 +7643,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Structural hazards are removed by adding hardware; the classic example is one shared memory for instructions and data.
    - A *stall* (also called a *bubble*) is an empty cycle inserted to make an instruction wait.
 
+   </blockquote>
    </details>
 
 11. **RAW hazard stands for:** *[nipu bhai mcq 263]*  
@@ -7234,6 +7656,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Read After Write.** A RAW hazard happens when an instruction tries to *read* a register before an earlier instruction has finished *writing* to it.
 
@@ -7261,6 +7684,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Only RAW can occur in a simple in-order pipeline; WAR and WAW appear mainly with out-of-order execution.
 
+   </blockquote>
    </details>
 
 12. **Which hazard is also known as true dependency?** *[nipu bhai mcq 263]*  
@@ -7273,6 +7697,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) RAW.** RAW (Read After Write) is called the *true dependency* (or *flow dependency*) because a real value flows from the first instruction to the second.
 
@@ -7295,6 +7720,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - True dependency = RAW = flow dependency. Anti = WAR. Output = WAW.
 
+   </blockquote>
    </details>
 
 13. **WAR hazard can be effectively removed using:** *[nipu bhai mcq 263]*  
@@ -7307,6 +7733,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) register renaming.** A WAR hazard is a false (name) dependency, and register renaming removes it by giving the writing instruction a different physical register.
 
@@ -7330,6 +7757,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Branch prediction reduces **control** hazard stalls.
    - Renaming is done in hardware (e.g. Tomasulo's algorithm) or by the compiler using spare registers.
 
+   </blockquote>
    </details>
 
 14. **Which of the following hazards mostly occurs in out-of-order execution?** *[nipu bhai mcq 263]*  
@@ -7342,6 +7770,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) WAR.** WAR (Write After Read) hazards appear mainly when instructions are executed *out of order*, so that a later instruction can write a register before an earlier instruction has read it.
 
@@ -7358,6 +7787,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - WAR and WAW are removed by register renaming; RAW needs forwarding or stalling.
    - Out-of-order processors keep results in a *reorder buffer* so that instructions still commit in program order.
 
+   </blockquote>
    </details>
 
 15. **Control hazards are mainly caused by:** *[nipu bhai mcq 263]*  
@@ -7370,6 +7800,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) branch instructions.** A control hazard happens because a branch or jump changes which instruction should be fetched next, and the pipeline does not know the answer in time.
 
@@ -7391,6 +7822,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Control hazards are also called *branch hazards*.
    - Fixes: stall until the branch is resolved, *branch prediction*, *delayed branch* (fill the slot after the branch with a useful instruction), and resolving the branch earlier in the pipeline.
 
+   </blockquote>
    </details>
 
 16. **Which technique reduces the penalty of control hazards?** *[nipu bhai mcq 263]*  
@@ -7403,6 +7835,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) branch prediction.** Branch prediction guesses the outcome of a branch early, so the pipeline keeps fetching useful instructions instead of waiting.
 
@@ -7421,6 +7854,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Other fixes: delayed branch (branch delay slot), early branch resolution, branch target buffer.
    - Branch penalty per instruction = branch frequency x misprediction rate x cycles lost.
 
+   </blockquote>
    </details>
 
 17. **A pipeline in computer architecture improves:** *[nipu bhai mcq 268]*  
@@ -7433,6 +7867,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Instruction throughput.** Pipelining overlaps the stages of different instructions, so more instructions finish per unit of time.
 
@@ -7452,6 +7887,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Ideal CPI of a pipeline = 1.
    - Pipelining improves throughput, not single-instruction latency.
 
+   </blockquote>
    </details>
 
 18. **The hazard in pipelining due to dependency is called:** *[nipu bhai mcq 268]*  
@@ -7464,6 +7900,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Data hazard.** A data hazard occurs when an instruction depends on the result of an earlier instruction that has not finished yet.
 
@@ -7488,6 +7925,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Data hazards come in three kinds: RAW (true dependency), WAR (anti-dependency), WAW (output dependency).
    - A *load-use* hazard (using a value right after loading it) still needs one stall even with forwarding.
 
+   </blockquote>
    </details>
 
 19. **Instruction pipelining reduces:** *[nipu bhai mcq 269]*  
@@ -7500,6 +7938,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None.** Pipelining does not reduce the latency of a single instruction, and it *increases* (not reduces) throughput, so neither (a), (b) nor (c) is true.
 
@@ -7518,6 +7957,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Pipelined time for n instructions = (k + n - 1) cycles.
    - Ideal CPI = 1; stalls make the real CPI greater than 1.
 
+   </blockquote>
    </details>
 
 20. **Control hazards in pipeline occur due to:** *[nipu bhai mcq 270]*  
@@ -7530,6 +7970,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Branch instructions.** Control hazards come from branches and jumps, because the pipeline does not yet know which instruction to fetch next.
 
@@ -7551,6 +7992,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Control hazards are also called *branch hazards*.
    - If the branch target is known only after stage k, there are k - 1 stall cycles per taken branch without prediction.
 
+   </blockquote>
    </details>
 
 21. **Which scheduling algorithm is used in pipelining?** *[nipu bhai mcq 270]*  
@@ -7563,6 +8005,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Instruction scheduling.** Instruction scheduling reorders instructions so that the pipeline has fewer stalls caused by hazards.
 
@@ -7585,6 +8028,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Scoreboarding (CDC 6600) and Tomasulo's algorithm (IBM 360/91) are classic dynamic scheduling methods; Tomasulo also does register renaming.
    - Loop unrolling and software pipelining are compiler techniques that give the scheduler more independent instructions.
 
+   </blockquote>
    </details>
 
 22. **Superscalar processors improve performance by:** *[nipu bhai mcq 270]*  
@@ -7597,6 +8041,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Executing multiple instructions per cycle.** A superscalar processor has several pipelines (multiple execution units), so it can issue and complete more than one instruction in the same clock cycle.
 
@@ -7616,6 +8061,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Superscalar processors usually use out-of-order execution, register renaming and branch prediction.
    - Examples: Intel Pentium (first superscalar x86, two pipelines U and V).
 
+   </blockquote>
    </details>
 
 23. **Which of the following are NOT true in a pipelined processor? I. Bypassing can handle all RAW hazards. II. Register renaming can eliminate all register carried WAR hazards. III. Control hazard penalties can be eliminated by dynamic branch prediction.** *[nipu bhai mcq 271]*  
@@ -7628,6 +8074,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) I and III only.** Statement I and statement III are false; statement II is true. (This is GATE CSE 2008.)
 
@@ -7652,6 +8099,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Renaming removes WAR and WAW, never RAW.
    - Branch prediction reduces, never fully removes, control penalties.
 
+   </blockquote>
    </details>
 
 24. **______ have been developed specifically for pipelined systems.** *[nipu bhai mcq 272]*  
@@ -7664,6 +8112,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Optimizing compilers.** Optimizing compilers were developed to rearrange and improve machine code so that it runs well on pipelined processors.
 
@@ -7679,6 +8128,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Hardware techniques for the same goal: forwarding, branch prediction, out-of-order execution.
    - RISC designs rely heavily on optimizing compilers to keep the pipeline busy.
 
+   </blockquote>
    </details>
 
 25. **The pipelining process is also called as ______** *[nipu bhai mcq 272]*  
@@ -7691,6 +8141,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Assembly line operation.** Pipelining is called an assembly line operation because, like a factory assembly line, each stage does one part of the job and passes the work on, while every stage stays busy with a different item.
 
@@ -7707,6 +8158,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Classic RISC pipeline has 5 stages: IF, ID, EX, MEM, WB.
    - Ideal speedup of a k-stage pipeline approaches k.
 
+   </blockquote>
    </details>
 
 26. **The fetch and execution cycles are interleaved with the help of ______** *[nipu bhai mcq 272]*  
@@ -7719,6 +8171,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Clock.** The fetch and execute steps of different instructions are overlapped (interleaved) in step with the processor clock.
 
@@ -7734,6 +8187,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Pipeline registers (latches) between stages hold intermediate results at each clock edge.
    - The simplest two-stage overlap is fetch and execute; the 8086 does this with its BIU (fetch, prefetch queue) and EU (execute).
 
+   </blockquote>
    </details>
 
 27. **In super-scalar processors, ______ mode of execution is used.** *[nipu bhai mcq 272]*  
@@ -7746,6 +8200,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Out of order.** Superscalar processors usually use *out-of-order execution* so that their several execution units are kept busy.
 
@@ -7763,6 +8218,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Reorder buffer (ROB): holds results so instructions *commit* in program order.
    - Tomasulo's algorithm: classic hardware for dynamic (out-of-order) scheduling.
 
+   </blockquote>
    </details>
 
 28. **Since it uses the out of order mode of execution, the results are stored in ______** *[nipu bhai mcq 272]*  
@@ -7775,6 +8231,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Temporary registers.** In out-of-order execution, results are first kept in temporary (hidden) registers and are written to the real registers later, in program order.
 
@@ -7793,6 +8250,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Register renaming uses extra physical registers to remove WAR and WAW hazards.
    - TLB = address translation cache used in paging.
 
+   </blockquote>
    </details>
 
 29. **Pipe-lining is a unique feature of ______** *[nipu bhai mcq 272]*  
@@ -7805,6 +8263,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) RISC.** Pipelining is a key, defining feature of RISC (Reduced Instruction Set Computer) design.
 
@@ -7832,6 +8291,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - RISC examples: ARM, MIPS, SPARC, RISC-V. CISC examples: x86, VAX.
 
+   </blockquote>
    </details>
 
 30. **What causes a data hazard in pipelining?** *[nipu bhai mcq clouditorg exam]*  
@@ -7844,6 +8304,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) An instruction depending on the result of a previous instruction.** That dependency is exactly what a data hazard is.
 
@@ -7864,6 +8325,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - RAW is the common data hazard in in-order pipelines; WAR and WAW appear with out-of-order execution.
 
+   </blockquote>
    </details>
 
 31. **What is the primary advantage of instruction pipelining?** *[nipu bhai mcq clouditorg exam]*  
@@ -7876,6 +8338,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Increased throughput.** The main benefit of instruction pipelining is that more instructions are completed per unit time.
 
@@ -7892,6 +8355,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Throughput = n / ((k + n - 1) x cycle time).
    - Disadvantages: hazards, more complex control, extra latch delay per stage.
 
+   </blockquote>
    </details>
 
 32. **A processor with multiple pipelines that can execute more than one instruction per clock cycle is called a:** *[nipu bhai mcq clouditorg exam]*  
@@ -7904,6 +8368,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Superscalar processor.** A superscalar processor has more than one pipeline and can issue and complete more than one instruction in each clock cycle.
 
@@ -7925,6 +8390,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Pentium: first superscalar x86 (2 pipelines). Pentium Pro: added out-of-order execution.
 
+   </blockquote>
    </details>
 
 33. **Which technique reduces data hazards in pipelining?** *[nipu bhai mcq clouditorg exam]*  
@@ -7937,6 +8403,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Data forwarding (bypassing).** Forwarding sends a result directly from the stage where it is produced to the stage that needs it, so the dependent instruction does not have to wait for write-back.
 
@@ -7955,6 +8422,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Forwarding = bypassing = short-circuiting.
    - Load-use hazard: 1 stall even with forwarding.
 
+   </blockquote>
    </details>
 
 34. **A 4-stage pipeline executes 200 instructions with no stalls (non-pipelined: 4 cycles each). The speedup is approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -7967,6 +8435,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 3.94.** Speedup = non-pipelined time / pipelined time = 800 / 203, which is about 3.94.
 
@@ -7994,6 +8463,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Throughput = n / ((k + n - 1) x cycle time).
    - If stages have different delays, the pipeline cycle time = the slowest stage delay.
 
+   </blockquote>
    </details>
 
 ## Addressing Modes & Instruction Formats (29)
@@ -8008,6 +8478,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) INR A.** INR A (increment the accumulator) is a 1-byte 8085 instruction, so it occupies only one memory address.
 
@@ -8031,6 +8502,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - In a 3-byte instruction, the low-order byte of the address is stored first, then the high-order byte.
 
+   </blockquote>
    </details>
 
 2. **Match List-1 with List-II and select the correct answer using the codes given below the lists.** *[nipu bhai mcq 252]*  
@@ -8058,6 +8530,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A-2, B-1, C-3.** A uses only registers (Register mode), B adds a constant written in the instruction (Immediate mode), and C reads memory at an address taken from a register (displacement-type mode).
 
@@ -8084,6 +8557,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Direct (absolute) | ADD R4, (1001) | Regs[R4] <- Regs[R4] + Mem[1001] |
    | Memory indirect | ADD R4, @(R3) | Regs[R4] <- Regs[R4] + Mem[Mem[Regs[R3]]] |
 
+   </blockquote>
    </details>
 
 3. **The address mode in an instruction of the form ADD 05,06 is---** *[nipu bhai mcq 253]*  
@@ -8096,6 +8570,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) absolute.** In `ADD 05,06` the numbers 05 and 06 are the *addresses* of the operands, written directly in the instruction, so the mode is absolute (also called direct) addressing.
 
@@ -8120,6 +8595,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Indexed | Memory | EA = address field + index register |
    | Relative | Memory | EA = PC + offset |
 
+   </blockquote>
    </details>
 
 4. **In a certain processor, a 2 byte Jump instruction is encountered at memory address 3010 H, the Jump instruction is in PC relative mode. The instruction is JMP-7 where-7 is signed byte. Determine the Branch Target Address** *[nipu bhai mcq 253]*  
@@ -8132,6 +8608,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the options. The branch target is 300B H.** The book's 3005 H comes from doing the subtraction in decimal, but the addresses are in hexadecimal.
 
@@ -8157,6 +8634,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Relative addressing makes code *position-independent* (relocatable), because only the distance matters.
    - Always do address arithmetic in hexadecimal: 10 H = 16.
 
+   </blockquote>
    </details>
 
 5. **Relative Addressing Mode is used to write Position-independent code because** *[nipu bhai mcq 253]*  
@@ -8169,6 +8647,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The code in this mode is easy to relocate in the memory.** In relative addressing, an address is stored as a distance from the current PC, not as a fixed memory address, so the program still works wherever it is loaded.
 
@@ -8186,6 +8665,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Absolute (direct) addresses must be fixed up by the loader if the program moves.
    - A relative jump needs a shorter offset field, so the instruction is usually smaller (e.g. 2-byte short jump).
 
+   </blockquote>
    </details>
 
 6. **The immediate addressing modes can be used for——** *[nipu bhai mcq 253]*  
@@ -8201,6 +8681,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Either 1 or 2.** Immediate addressing can be used for both jobs: to load a register with a starting value, and to do arithmetic or logic with a constant.
 
@@ -8223,6 +8704,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085 immediate instructions: MVI, LXI, ADI, ACI, SUI, SBI, ANI, ORI, XRI, CPI.
    - Typical uses: constants, loop counters, initial register values.
 
+   </blockquote>
    </details>
 
 7. **Processor XYZ supports only the immediate and the direct addressing modes. Which of the following programming language data structures cannot be implemented on this processors?** *[nipu bhai mcq 253]*  
@@ -8239,6 +8721,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1, 2 and 3.** Pointers, arrays and records all need an address that is worked out while the program runs, and a processor with only immediate and direct modes has no way to use such an address.
 
@@ -8268,6 +8751,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Loop over array `*p++` | Auto-increment |
    | Branch, position-independent code | PC-relative |
 
+   </blockquote>
    </details>
 
 8. **The most relevant addressing mode to write position-independent codes is** *[nipu bhai mcq 254]*  
@@ -8280,6 +8764,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Relative mode.** In relative mode the address is "PC + displacement", so the code still works wherever it is loaded in memory.
 
@@ -8305,6 +8790,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Relocation at run time is supported by base and relative modes.
    - Relative offsets are small and signed, so they save instruction bits.
 
+   </blockquote>
    </details>
 
 9. **Match List-1 with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 254]*  
@@ -8332,6 +8818,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2 3 1.** `A[I] = B[J]` uses indexed addressing, `while (*A++)` uses auto-increment, and `int temp = *x` uses indirect addressing.
 
@@ -8361,6 +8848,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | `s.field`, local variable | Base + displacement |
    | `goto` / loop branch | PC-relative |
 
+   </blockquote>
    </details>
 
 10. **Assume that the memory is word addressable. The number of memory references for accessing the data in executing the program completely is** *[nipu bhai mcq 254]*  
@@ -8373,6 +8861,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 21.** One data read before the loop, plus one data read and one data write in each of the 10 loop passes: 1 + 10 × 2 = 21.
 
@@ -8410,6 +8899,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Count loop passes from the counter: a counter starting at n with "decrement, branch if not zero" runs n times.
    - Linked GATE 2006 questions: memory location 2010 still holds 100 after the run, and an interrupt during INC R3 pushes return address 1024 (byte addressable, 4-byte words, program at 1000).
 
+   </blockquote>
    </details>
 
 11. **Assume that the memory is word addressable. After the execution of this program, the content of memory location 2010 is** *[nipu bhai mcq 254]*  
@@ -8422,6 +8912,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 100.** The loop updates only locations 2000 to 2009, so location 2010 is never touched and keeps its starting value of 100.
 
@@ -8465,6 +8956,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Data memory references for the whole run = 1 + 10 × 2 = 21.
    - `INC R3` adds 1 because memory is word addressable (one address per word).
 
+   </blockquote>
    </details>
 
 12. **A CPU has 24-bit instructions. A program starts at address 300 (in decimal). Which one of the following is a legal program counter (all values in decimal)?** *[nipu bhai mcq 255]*  
@@ -8477,6 +8969,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 600.** Each instruction is 24 bits = 3 bytes, so every instruction starts at 300 + 3k; only 600 fits that pattern.
 
@@ -8498,6 +8991,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - After fetching one instruction, PC = PC + instruction size (for 32-bit instructions on byte-addressable memory, PC + 4).
    - In word-addressable memory, PC increases by 1 per word instead of by the byte count.
 
+   </blockquote>
    </details>
 
 13. **The memory locations 1000, 1001 and 1020 have data values 18, 1 and 16 respectively before the following program is executed.** *[nipu bhai mcq 255]*  
@@ -8519,6 +9013,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Memory location 1001 has value 20.** Rd ends up holding 1001, and the last instruction stores 20 at the address in Rd.
 
@@ -8544,6 +9039,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - An *I* suffix (MOVI, ADDI, STOREI) means one operand is an immediate constant.
    - In a trace question, write down every register and memory value after each line; do not jump ahead.
 
+   </blockquote>
    </details>
 
 14. **The addressing mode in an instruction of the form ADD 05, 06 is** *[nipu bhai mcq 255]*  
@@ -8556,6 +9052,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) immediate.** In `ADD 05, 06` the operands are plain numbers written inside the instruction, so the data comes with the instruction itself — that is immediate addressing.
 
@@ -8579,6 +9076,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Register indirect | `MOV AX, [BX]` | At the address held in BX |
    | Indexed | `ADD X(R1)` | At X + R1 |
 
+   </blockquote>
    </details>
 
 15. **An instruction is stored at location 300 with its address field at location 301. The address field has the value 400. A processor register R₁ contains the number 200. The effective as if the addressing mode is Immediate:-** *[nipu bhai mcq 263]*  
@@ -8591,6 +9089,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 301.** In immediate mode the operand is the address field itself, and that field is stored at location 301, so the effective address is 301.
 
@@ -8615,6 +9114,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - After fetching a two-word instruction at 300–301, the PC holds 302. That is why relative mode adds 302, not 300 or 301.
 
+   </blockquote>
    </details>
 
 16. **(Use Previous question) Index with R₁ as the index register** *[nipu bhai mcq 263]*  
@@ -8627,6 +9127,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 600.** In index mode, EA = address field + index register = 400 + 200 = 600.
 
@@ -8657,6 +9158,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Base register mode: EA = base register + address field (used for relocation).
    - Relative mode: EA = PC + address field (used for branches).
 
+   </blockquote>
    </details>
 
 17. **Consider an (n + k) bit instruction with a k-bit opcode and single n-bit address. Then this instruction allow —— operations and —— addressable memory cells.** *[nipu bhai mcq 247]*  
@@ -8669,6 +9171,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) $2^k$, $2^n$.** A k-bit opcode can name $2^k$ different operations, and an n-bit address can point to $2^n$ different memory cells.
 
@@ -8695,6 +9198,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Addressable cells = $2^{\text{address bits}}$; for a memory of M words you need $\lceil \log_2 M \rceil$ address bits.
    - Mano's basic computer: 16-bit instruction = 1 bit I (direct/indirect) + 3-bit opcode + 12-bit address → 4096 words of memory.
 
+   </blockquote>
    </details>
 
 18. **In assembly, what does the instruction ADD R1, R2, R3 do?** *[nipu bhai mcq 278]*  
@@ -8707,6 +9211,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Adds R2 and R3 and stores in R1.** In the usual three-address format the first operand is the destination, so `ADD R1, R2, R3` means R1 ← R2 + R3.
 
@@ -8734,6 +9239,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | One-address | `LOAD A`, `ADD B`, `STORE X` | Uses an accumulator (AC) |
    | Zero-address | `PUSH A`, `PUSH B`, `ADD`, `POP X` | Stack machine |
 
+   </blockquote>
    </details>
 
 19. **Which of the following addressing method does the instruction, MOV AX,[BX] represent?** *[nipu bhai mcq 279]*  
@@ -8746,6 +9252,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) register indirect addressing mode.** In `MOV AX, [BX]` the square brackets mean "the memory location whose address is in BX", so the register holds the address, not the data.
 
@@ -8775,6 +9282,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Based indexed | `MOV AX, [BX+SI]` |
    | Based indexed with displacement | `MOV AX, [BX+SI+8]` |
 
+   </blockquote>
    </details>
 
 20. **Which addressing mode uses actual data in the instruction?** *[nipu bhai mcq 268]*  
@@ -8787,6 +9295,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Immediate.** In immediate addressing the instruction carries the actual data (the operand), not an address.
 
@@ -8812,6 +9321,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Register indirect | a register holding the address | 1 |
    | Memory indirect | address of the address | 2 |
 
+   </blockquote>
    </details>
 
 21. **Which of the following addressing modes are suit able for program relocation at run time? (i) Absolute addressing (ii) Base addressing (iii) Relative addressing (iv) Indirect addressing** *[nipu bhai mcq 271]*  
@@ -8824,6 +9334,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) (ii) and (iii).** Base addressing and relative addressing compute the address from a register at run time, so the program can be moved in memory without changing its code.
 
@@ -8844,6 +9355,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Auto-increment / auto-decrement → stepping through arrays, stack push/pop.
    - Absolute (direct) and memory indirect modes are not relocatable without patching.
 
+   </blockquote>
    </details>
 
 22. **The addressing mode which makes use of in-direction pointers is ______** *[nipu bhai mcq 273]*  
@@ -8856,6 +9368,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Indirect addressing mode.** In indirect mode the instruction points to a location that holds a *pointer* (the address of the real data), so the CPU follows that pointer to reach the operand.
 
@@ -8881,6 +9394,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Mano's basic computer uses an I bit: I = 0 direct, I = 1 indirect.
    - Indirect mode is used for pointers and for passing parameters by reference.
 
+   </blockquote>
    </details>
 
 23. **______ addressing mode is most suitable to change the normal sequence of execution of instructions.** *[nipu bhai mcq 273]*  
@@ -8893,6 +9407,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Relative.** Branch and jump instructions change the normal flow of a program, and they most often use relative (PC-relative) addressing, where the new address is PC + offset.
 
@@ -8915,6 +9430,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8086 short jump: 8-bit signed displacement, range −128 to +127 bytes.
    - Relative mode supports position-independent code and run-time relocation.
 
+   </blockquote>
    </details>
 
 24. **The 8085 instruction MVI B, 45H (load the value 45H into register B) uses which addressing mode?** *[nipu bhai mcq clouditorg exam]*  
@@ -8927,6 +9443,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Immediate.** In `MVI B, 45H` the data 45H is written inside the instruction itself, which is immediate addressing.
 
@@ -8949,6 +9466,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Immediate instructions end with **I** (MVI, ADI, SUI, ANI, ORI, XRI, CPI) or are LXI.
 
+   </blockquote>
    </details>
 
 25. **The instruction LDA 3050H (load the accumulator with the content of memory location 3050H) uses:** *[nipu bhai mcq clouditorg exam]*  
@@ -8961,6 +9479,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Direct addressing.** The instruction `LDA 3050H` carries the full memory address 3050H of the data, so it is direct (absolute) addressing.
 
@@ -8982,6 +9501,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Direct mode is simple but gives fixed addresses, so it is not relocatable.
    - Compare: `LDA 3050H` (direct) vs `LDAX B` (register indirect, address in BC).
 
+   </blockquote>
    </details>
 
 26. **In the 8085 instruction MOV B, M, the memory address of the operand is taken from the HL register pair. This is:** *[nipu bhai mcq clouditorg exam]*  
@@ -8994,6 +9514,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Register indirect addressing.** In `MOV B, M` the letter M stands for the memory location whose address is in the HL pair, so a register pair supplies the address.
 
@@ -9012,6 +9533,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Load the pointer first with `LXI H, 2050H` (immediate), then use M.
    - 8086 equivalent: `MOV AX, [BX]`.
 
+   </blockquote>
    </details>
 
 27. **Instructions such as RLC and RRC, which work only on the accumulator and need no operand address, use:** *[nipu bhai mcq clouditorg exam]*  
@@ -9024,6 +9546,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Implicit addressing.** RLC and RRC always work on the accumulator, so the operand is understood from the opcode and never written — that is implicit (implied) addressing.
 
@@ -9043,6 +9566,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Stack (zero-address) machines also use implied operands: `ADD` takes the top two stack items.
    - Implied instructions are usually 1 byte long.
 
+   </blockquote>
    </details>
 
 28. **Which addressing mode uses a register to store the address of operand?** *[nipu bhai mcq clouditorg exam]*  
@@ -9055,6 +9579,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Register Indirect Addressing.** In register indirect mode, a register holds the memory address of the operand, and the CPU reads the operand from that address.
 
@@ -9081,6 +9606,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Register indirect is faster than memory indirect (1 memory access vs 2).
    - It is the hardware form of a C pointer `*p`.
 
+   </blockquote>
    </details>
 
 29. **Which of the following is not a form of memory ?** *[nipu bhai mcq 750]*  
@@ -9093,6 +9619,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Instruction opcode.** An opcode is just the bit pattern that names an operation (ADD, LOAD ...); it is information, not a place that stores bits. The instruction cache and the instruction register are both storage, so they are forms of memory.
 
@@ -9113,6 +9640,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - MAR holds an address for memory; MBR/MDR holds data going to or from memory.
    - Separate instruction and data caches (L1-I and L1-D) are a modified Harvard design.
 
+   </blockquote>
    </details>
 
 ## Interrupts & I/O (23)
@@ -9127,6 +9655,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both (a) and (b).** In a vectored interrupt, the interrupting device supplies branch information called the *interrupt vector*; in some computers this vector is itself an address that points to where the start address of the service routine is kept.
 
@@ -9150,6 +9679,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Vectored interrupts are faster than polling because the CPU need not search for the source.
    - *Daisy chaining* is a hardware way to give priority among devices that share one interrupt line.
 
+   </blockquote>
    </details>
 
 2. **Consider the following I/O instruction format for IBM 370 I/O channel** *[nipu bhai mcq 252]*  
@@ -9172,6 +9702,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1, 2, 3 and 4.** The operation code of an IBM 370 I/O instruction can specify Test I/O, Test Channel, Store Channel Identification and Halt Device, along with several other I/O commands.
 
@@ -9196,6 +9727,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The status of an I/O operation is stored in the *channel status word* (CSW).
    - An I/O channel (or I/O processor, IOP) is a step beyond DMA: it executes its own I/O instructions.
 
+   </blockquote>
    </details>
 
 3. **Assume that the memory is byte addressable and the word size is 32 bits. If an interrupt occurs during the execution of the instruction "INC R3". What return address will be pushed on to the stack?** *[nipu bhai mcq 255]*  
@@ -9217,6 +9749,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1024.** An interrupt is serviced only after the current instruction finishes, so the address pushed is the address of the *next* instruction after INC R3, which is 1024.
 
@@ -9252,6 +9785,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - On an interrupt, the CPU saves the PC (and usually the status flags) on the stack, then loads the ISR address.
    - `IRET`/`RETI` pops these back to resume the program.
 
+   </blockquote>
    </details>
 
 4. **A device employing INTA line for device interrupt puts the CALL instruction on the data bus while** *[nipu bhai mcq 255]*  
@@ -9264,6 +9798,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) INTA is active.** After the CPU accepts an INTR request, it sends the interrupt acknowledge signal INTA; while INTA is active (low), the device places a CALL or RST instruction on the data bus.
 
@@ -9286,6 +9821,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - RST n jumps to address n × 8 (RST 7 → 0038H).
    - Related pins: HOLD/HLDA (DMA), READY (wait states), RESET IN/RESET OUT.
 
+   </blockquote>
    </details>
 
 5. **An interrupt that can be temporarily ignored by the counter is known as** *[nipu bhai mcq 255]*  
@@ -9298,6 +9834,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Maskable interrupt.** A maskable interrupt can be disabled, or "masked", by software, so the processor may ignore it for a while.
 
@@ -9319,6 +9856,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085 instructions: `EI` / `DI` enable or disable all maskable interrupts; `SIM` masks individual RST 7.5/6.5/5.5; `RIM` reads the mask and pending status.
    - TRAP is both edge- and level-triggered.
 
+   </blockquote>
    </details>
 
 6. **A hardware interrupt is** *[nipu bhai mcq 256]*  
@@ -9331,6 +9869,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Also called an external interrupt.** A hardware interrupt comes from a device outside the CPU through an interrupt pin, so textbooks also call it an external interrupt.
 
@@ -9357,6 +9896,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Internal and software interrupts are *synchronous* (happen at the same point every run); external ones are *asynchronous*.
 
+   </blockquote>
    </details>
 
 7. **What is signified by the term Direct Memory Access (DMA) ?** *[nipu bhai mcq 245]*  
@@ -9369,6 +9909,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A more efficient I/O mechanism than 'programmed I/O' for single byte transfer operations.** With DMA, a separate controller moves each byte straight between the device and memory, so the CPU does not have to copy the byte itself.
 
@@ -9390,6 +9931,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - DMA modes: **burst** (whole block at once), **cycle stealing** (one word at a time), **transparent** (only when CPU is not using the bus).
    - Common DMA chips: Intel **8237** and **8257**.
 
+   </blockquote>
    </details>
 
 8. **Which one is required while establishing the communication link between CPU and peripherals?** *[nipu bhai mcq 245]*  
@@ -9402,6 +9944,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** A peripheral differs from the CPU in signal type, speed and working mode, so the link between them must handle all three.
 
@@ -9419,6 +9962,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Common interface chips: **8255** (programmable peripheral interface, parallel), **8251** (USART, serial), **8259** (interrupt controller), **8237/8257** (DMA controller).
    - Three ways to transfer data through the interface: programmed I/O, interrupt-driven I/O and DMA.
 
+   </blockquote>
    </details>
 
 9. **Which one is not a type of I/O channel?** *[nipu bhai mcq 246]*  
@@ -9431,6 +9975,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** Multiplexer, selector and block-multiplexer are all real types of I/O channel, so none of the listed items is "not a type".
 
@@ -9455,6 +10000,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - I/O channel = "DMA + its own processor". It is the most advanced level of the I/O evolution: programmed I/O, then interrupt I/O, then DMA, then I/O channel, then I/O processor.
 
+   </blockquote>
    </details>
 
 10. **The interrupt request that is independent of IF flag is** *[nipu bhai mcq 274]*  
@@ -9467,6 +10013,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** In the 8086, the IF (Interrupt Flag) only masks the INTR pin. NMI, TRAP (single-step) and divide-by-zero are not affected by IF.
 
@@ -9493,6 +10040,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8086 has 256 interrupt types; the vector table is in the first 1 KB of memory (00000H to 003FFH), 4 bytes per type.
    - Only **INTR** is maskable by IF.
 
+   </blockquote>
    </details>
 
 11. **Which type of interrupts are triggered by external devices?** *[nipu bhai mcq 277]*  
@@ -9505,6 +10053,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Hardware interrupts.** An interrupt that an external device raises by sending a signal on the CPU's interrupt pin is called a hardware interrupt.
 
@@ -9520,6 +10069,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Software interrupt = synchronous, caused by an instruction; hardware interrupt = asynchronous, caused by a device.
    - Exceptions (also called traps) such as divide by zero are raised by the CPU itself.
 
+   </blockquote>
    </details>
 
 12. **Which of the following is a non-maskable interrupt in 8085?** *[nipu bhai mcq 277]*  
@@ -9532,6 +10082,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) TRAP.** TRAP is the only non-maskable hardware interrupt of the 8085, and it also has the highest priority.
 
@@ -9556,6 +10107,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Vector address of RST n = n × 8 (in hex), e.g. RST 7.5 → 7.5 × 8 = 60 = 3CH.
    - `SIM` sets the masks; `RIM` reads them. `EI`/`DI` enable or disable all maskable interrupts.
 
+   </blockquote>
    </details>
 
 13. **Which interrupt type is used by the INT instruction in 8086?** *[nipu bhai mcq 277]*  
@@ -9568,6 +10120,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Software interrupt.** `INT n` is an instruction written inside the program, so the interrupt it causes is a software interrupt.
 
@@ -9585,6 +10138,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Vector table: 256 entries × 4 bytes = 1 KB, at 00000H–003FFH.
    - In 8085 the software interrupts are `RST 0` to `RST 7`.
 
+   </blockquote>
    </details>
 
 14. **During DMA transfer, the DMA controller takes over the buses to manage the transfer** *[nipu bhai mcq 267]*  
@@ -9597,6 +10151,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Directly between the I/O device and memory.** The whole point of DMA is that data goes from the device to memory (or back) without passing through the CPU.
 
@@ -9615,6 +10170,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **Cycle stealing**: the controller "steals" one bus cycle at a time from the CPU.
    - **Burst mode**: whole block in one go; fastest, but the CPU waits longer.
 
+   </blockquote>
    </details>
 
 15. **Which of the following is an input-output technique?** *[nipu bhai mcq 270]*  
@@ -9627,6 +10183,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** Programmed I/O, interrupt-driven I/O and DMA are the three standard techniques for moving data between the CPU/memory and I/O devices.
 
@@ -9650,6 +10207,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Beyond DMA come the **I/O channel** and **I/O processor**, which run their own I/O programs.
    - Polling is another name for the status checking used in programmed I/O.
 
+   </blockquote>
    </details>
 
 16. **DMA stands for:** *[nipu bhai mcq 270]*  
@@ -9662,6 +10220,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Direct Memory Access.** DMA lets a device read or write main memory directly, without the CPU copying every byte.
 
@@ -9678,6 +10237,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Modes: burst, cycle stealing, transparent.
    - **RDMA** = Remote Direct Memory Access (memory access between two computers over a network).
 
+   </blockquote>
    </details>
 
 17. **Which of the following requires a device driver** *[nipu bhai mcq 271]*  
@@ -9690,6 +10250,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Disk.** A disk is an I/O device, and every I/O device needs a device driver so the operating system can control it.
 
@@ -9706,6 +10267,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - The driver usually runs in kernel mode and is often loaded as a module (Windows `.sys`, Linux kernel module).
    - This question appeared in GATE CS 1996.
 
+   </blockquote>
    </details>
 
 18. **Which of the following is hardware generated signal?** *[nipu bhai mcq 552]*  
@@ -9718,6 +10280,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Interrupt.** An interrupt is generated by hardware, while a trap is generated by software.
 
@@ -9742,6 +10305,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Both make the CPU switch to kernel mode and run a handler routine.
    - In 8085, "TRAP" is also the name of a non-maskable hardware pin; do not mix that up with the OS meaning.
 
+   </blockquote>
    </details>
 
 19. **When an interrupt occurs, an operating system** *[nipu bhai mcq 553]*  
@@ -9754,6 +10318,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) May change the state of the interrupted process to "blocked" and schedule another process.** After an interrupt, the OS does not always do the same thing; what happens to the interrupted process depends on the interrupt.
 
@@ -9779,6 +10344,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Blocked → Ready: the awaited event (often an I/O-completion interrupt) has happened.
    - Saving one process's state and loading another's is called a **context switch**.
 
+   </blockquote>
    </details>
 
 20. **DMA stands for** *[nipu bhai mcq 573]*  
@@ -9791,6 +10357,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Direct memory access.** DMA is the I/O method where a controller moves data between a device and main memory without the CPU copying each word.
 
@@ -9805,6 +10372,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - DMA transfer modes: burst, cycle stealing, transparent.
    - Related acronyms: **DMI** = Direct Media Interface (Intel chipset link), **RDMA** = Remote DMA.
 
+   </blockquote>
    </details>
 
 21. **A signal is a virtual interrupt which is created by which of the following** *[nipu bhai mcq 573]*  
@@ -9817,6 +10385,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) OS.** A signal is a software notification that the operating system (kernel) delivers to a process, so it behaves like a "virtual" interrupt created by the OS.
 
@@ -9840,6 +10409,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - `SIGKILL` and `SIGSTOP` cannot be caught, blocked or ignored.
    - The `signal()` / `sigaction()` calls install a handler.
 
+   </blockquote>
    </details>
 
 22. **An interrupt in a computer system is:** *[nipu bhai mcq 589]*  
@@ -9852,6 +10422,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A signal indicating the completion of an I/O operation.** Among the given choices, this is the classic textbook use of an interrupt: a device tells the CPU that its I/O job is finished.
 
@@ -9869,6 +10440,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - **Interrupt vector table** stores the ISR addresses.
    - Interrupt-driven I/O removes the busy waiting of programmed I/O.
 
+   </blockquote>
    </details>
 
 23. **The register that stores all interrupt requests is :** *[nipu bhai mcq 752]*  
@@ -9881,6 +10453,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Interrupt request register.** In the 8259 Programmable Interrupt Controller, the Interrupt Request Register (IRR) stores every interrupt request that arrives on the IR0–IR7 lines.
 
@@ -9905,6 +10478,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - It is programmed with **ICWs** (Initialization Command Words, ICW1–ICW4) and **OCWs** (Operation Command Words, OCW1–OCW3).
    - Cascade lines: CAS0–CAS2.
 
+   </blockquote>
    </details>
 
 ## Assembly Language & Machine Code (18)
@@ -9919,6 +10493,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) MOV.** In x86-style assembly (for example 8086), `MOV` copies data from a source to a destination, so `MOV AX, [1234H]` loads a word from memory into register AX.
 
@@ -9940,6 +10515,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - On load/store (RISC) machines the names are `LOAD`/`LD`/`LW` and `STORE`/`ST`/`SW`.
    - In 8085: `LDA addr` loads A from memory, `STA addr` stores A to memory, `MOV r1, r2` copies register to register, `MVI` loads an immediate value.
 
+   </blockquote>
    </details>
 
 2. **Which instruction sets the carry flag?** *[nipu bhai mcq 274]*  
@@ -9952,6 +10528,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) STC.** STC means "Set Carry"; it makes the carry flag CF equal to 1.
 
@@ -9972,6 +10549,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - In 8085 the equivalents are **STC** (set carry) and **CMC** (complement carry); 8085 has no "clear carry" instruction.
 
+   </blockquote>
    </details>
 
 3. **Which instruction is used to restart execution from a specific memory location in 8085?** *[nipu bhai mcq 276]*  
@@ -9984,6 +10562,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) RST.** `RST n` (Restart) is a one-byte instruction that makes the 8085 jump to the fixed address n × 8, so execution restarts from that specific memory location.
 
@@ -10006,6 +10585,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Hardware vectors: TRAP 0024H, RST 5.5 002CH, RST 6.5 0034H, RST 7.5 003CH.
    - `RST 0` gives the same address as a reset (0000H).
 
+   </blockquote>
    </details>
 
 4. **Which instruction in 8086 is used to halt the CPU?** *[nipu bhai mcq 276]*  
@@ -10018,6 +10598,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) HLT.** `HLT` (Halt) stops the 8086 from executing further instructions until an interrupt or a reset arrives.
 
@@ -10033,6 +10614,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085 also has `HLT` (opcode 76H).
    - In x86, `HLT` is a privileged instruction in protected mode.
 
+   </blockquote>
    </details>
 
 5. **In 8086, the MOV instruction is used for:** *[nipu bhai mcq 277]*  
@@ -10045,6 +10627,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Data transfer.** `MOV` copies data from a source operand to a destination operand, so it belongs to the data transfer group of 8086 instructions.
 
@@ -10067,6 +10650,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - `MOV` does not affect flags; memory-to-memory MOV is not allowed.
 
+   </blockquote>
    </details>
 
 6. **Which instruction is used to load the effective address into a register?** *[nipu bhai mcq 277]*  
@@ -10079,6 +10663,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) LEA.** `LEA` (Load Effective Address) puts the *address* (offset) of a memory operand into a register, not the data stored at that address.
 
@@ -10099,6 +10684,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - LEA, LDS and LES do not affect any flags.
    - 8085 pair: `LDA` (load A from address) and `STA` (store A to address); `LXI` loads a 16-bit immediate into a register pair.
 
+   </blockquote>
    </details>
 
 7. **In 8086, which instruction is used to divide two numbers?** *[nipu bhai mcq 277]*  
@@ -10111,6 +10697,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) DIV.** `DIV` is the 8086 divide instruction for unsigned numbers. Note: `IDIV` also divides (signed numbers), but the general answer expected is DIV.
 
@@ -10137,6 +10724,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Before a signed word division, use `CWD` to sign-extend AX into DX; for a byte, `CBW` extends AL into AX.
 
+   </blockquote>
    </details>
 
 8. **Which instruction is used to multiply numbers in 8086?** *[nipu bhai mcq 277]*  
@@ -10149,6 +10737,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) MUL.** `MUL` multiplies unsigned numbers in 8086. `IMUL` also multiplies, but it is for signed numbers; the general answer expected is MUL.
 
@@ -10170,6 +10759,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Matching divide pair: `DIV` (unsigned) and `IDIV` (signed).
    - The 8085 has **no** multiply or divide instruction; it multiplies by repeated addition.
 
+   </blockquote>
    </details>
 
 9. **Which of the following is a conditional jump instruction in 8086?** *[nipu bhai mcq 278]*  
@@ -10182,6 +10772,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) JZ.** `JZ` (Jump if Zero) jumps only when the zero flag ZF = 1, so it is a conditional jump.
 
@@ -10212,6 +10803,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8086 conditional jumps are short jumps: range −128 to +127 bytes.
    - `JCXZ` jumps if CX = 0; `LOOP` decrements CX and jumps while CX ≠ 0.
 
+   </blockquote>
    </details>
 
 10. **The instruction RAL in 8085 performs:** *[nipu bhai mcq 278]*  
@@ -10224,6 +10816,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Rotate left through carry.** `RAL` shifts every bit of the accumulator one place left; D7 goes into the carry flag, and the old carry goes into D0.
 
@@ -10252,6 +10845,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Rotating left once multiplies by 2 (if no bit is lost); rotating right divides by 2.
    - 8086 versions: `ROL`, `ROR`, `RCL`, `RCR`.
 
+   </blockquote>
    </details>
 
 11. **Which instruction in assembly language can exchange the contents of two registers?** *[nipu bhai mcq 278]*  
@@ -10264,6 +10858,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) XCHG.** `XCHG` swaps (exchanges) the contents of two operands, for example two registers.
 
@@ -10279,6 +10874,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - `XCHG AX, AX` is the same as `NOP` in 8086 (opcode 90H).
    - Without XCHG, a swap needs three MOVs and a temporary register.
 
+   </blockquote>
    </details>
 
 12. **Which instruction is used to increment the contents of a register in assembly language?** *[nipu bhai mcq 278]*  
@@ -10291,6 +10887,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) INC.** `INC` (Increment) adds 1 to a register or memory operand.
 
@@ -10306,6 +10903,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8085: `INR r` increments an 8-bit register, `INX rp` increments a register pair (16-bit, affects no flags), `DCR` and `DCX` decrement.
    - `INC` and `DEC` work on a byte or a word.
 
+   </blockquote>
    </details>
 
 13. **The instruction CALL in 8086 is used for:** *[nipu bhai mcq 278]*  
@@ -10318,6 +10916,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Subroutine call.** `CALL` saves the return address on the stack and jumps to a subroutine (procedure).
 
@@ -10342,6 +10941,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - `RET` returns from CALL; `IRET` returns from an interrupt (it also pops the flags).
    - 8085: `CALL addr` (3 bytes), conditional calls such as `CZ`, `CNZ`, `CC`; return with `RET`.
 
+   </blockquote>
    </details>
 
 14. **RET instruction in 8086 is used for:** *[nipu bhai mcq 279]*  
@@ -10354,6 +10954,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Returning from a subroutine.** `RET` takes the return address off the stack and loads it back, so the program continues right after the `CALL` that started the subroutine.
 
@@ -10375,6 +10976,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | `INT n` | software interrupt | pushes FLAGS, `CS`, `IP` |
    | `IRET` | returns from interrupt | `IP`, `CS`, FLAGS |
 
+   </blockquote>
    </details>
 
 15. **The two facilities provided by the debugger is ______** *[nipu bhai mcq 274]*  
@@ -10387,6 +10989,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both Trace and Break points.** A debugger mainly gives two facilities for finding errors: *breakpoints* and *tracepoints* (tracing).
 
@@ -10406,6 +11009,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Debug tools in DOS: `DEBUG` (commands `T` = trace, `G` = go, `P` = proceed).
    - Assembler translates, linker joins object files, loader puts the program in memory, debugger finds errors.
 
+   </blockquote>
    </details>
 
 16. **What is the result of executing this MIPS instruction sequence?** *[nipu bhai mcq clouditorg exam]*  
@@ -10421,6 +11025,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A[4] = A[6] + g.** The code loads `A[6]`, adds `g` to it, and stores the sum into `A[4]`.
 
@@ -10448,6 +11053,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - MIPS is a *load/store* architecture: arithmetic works only on registers, so memory data must be loaded first.
    - `$s0`–`$s7` hold saved variables, `$t0`–`$t9` hold temporaries.
 
+   </blockquote>
    </details>
 
 17. **Given that the array A is stored at base address in $s4 and each element is 4 bytes, what is the byte offset for A[4]?** *[nipu bhai mcq clouditorg exam]*  
@@ -10460,6 +11066,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16.** Byte offset = index × element size = 4 × 4 = 16.
 
@@ -10487,6 +11094,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - In a loop you often compute the offset with a shift: `sll $t1, $i, 2` (shift left by 2 = multiply by 4).
    - Word addresses must be multiples of 4 (alignment rule).
 
+   </blockquote>
    </details>
 
 18. **What is the purpose of the following instruction** *[nipu bhai mcq clouditorg exam]*  
@@ -10502,6 +11110,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Load the value of A[6] into $t0.** `lw $t0, 24($s4)` reads the word at address `$s4 + 24`, and 24 bytes / 4 bytes per word = index 6.
 
@@ -10518,6 +11127,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - `lb`/`sb` work on one byte; `lh`/`sh` on a halfword.
    - Index from offset: index = offset ÷ 4 (for words).
 
+   </blockquote>
    </details>
 
 ## Control Unit & Microprogramming (18)
@@ -10532,6 +11142,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) micro programming.** Microprogramming is low-level programming that decides, step by step, which paths inside the CPU data moves along.
 
@@ -10548,6 +11159,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Microinstruction = one word of control memory; microprogram = a sequence of microinstructions.
    - Control Address Register (CAR) holds the address of the next microinstruction; Control Data Register (CDR) holds the current one.
 
+   </blockquote>
    </details>
 
 2. **The control signal indicates** *[nipu bhai mcq 256]*  
@@ -10560,6 +11172,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Control signals tell every part of the system what kind of transfer is happening and when it can happen.
 
@@ -10576,6 +11189,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - 8086: `M/IO`, `RD`, `WR`, `ALE`, `DT/R`, `DEN`, `READY`.
    - `ALE` (Address Latch Enable) separates the address from data on a multiplexed bus.
 
+   </blockquote>
    </details>
 
 3. **The ____ unit is often known as the computer system's nerve center.** *[nipu bhai mcq 256]*  
@@ -10588,6 +11202,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Control unit.** Like the nervous system in the body, the control unit (CU) sends signals that tell every other part of the computer what to do and when.
 
@@ -10604,6 +11219,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Two ways to build a CU: *hardwired* (logic gates, faster) and *microprogrammed* (control memory, easier to change).
    - Registers the CU uses: PC (address of next instruction), IR (current instruction).
 
+   </blockquote>
    </details>
 
 4. **Halt operation comes under——** *[nipu bhai mcq 257]*  
@@ -10616,6 +11232,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Control transfer.** HALT changes the normal flow of execution: it stops the processor from fetching the next instruction, so textbooks such as Stallings list it under transfer-of-control operations.
 
@@ -10640,6 +11257,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    In the 8085 the instruction is `HLT`; in the 8086 it is `HLT` too, and both are listed as machine-control instructions in Intel's own grouping.
 
+   </blockquote>
    </details>
 
 5. **Horizontal microinstruction have which of the following attributes?** *[nipu bhai mcq 257]*  
@@ -10660,6 +11278,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** All three listed attributes describe *vertical* microinstructions. Horizontal microinstructions are the opposite: long, highly parallel and with little or no encoding.
 
@@ -10687,6 +11306,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    Speed order: hardwired > horizontal microprogrammed > vertical microprogrammed.
 
+   </blockquote>
    </details>
 
 6. **The above circuit represents** *[nipu bhai mcq 258]*  
@@ -10702,6 +11322,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both 1 and 2.** A PLA plus a state register is just a way to *build* control logic, and that logic can come from either a hardwired design or a microprogram.
 
@@ -10721,6 +11342,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - PLA is usually smaller than a ROM for sparse control functions; ROM is easier to change.
    - In a microprogrammed unit the state register is called the micro-program counter (μPC).
 
+   </blockquote>
    </details>
 
 7. **A micro programmed control unit** *[nipu bhai mcq 258]*  
@@ -10733,6 +11355,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Facilitates easy implementation of new instructions.** In a microprogrammed control unit the control steps are stored as data in control memory, so adding or changing an instruction only means writing new microcode.
 
@@ -10756,6 +11379,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | Suits | RISC | CISC |
    | Cost of complex ISA | high | lower |
 
+   </blockquote>
    </details>
 
 8. **The microinstructions stored in the control memory of a processor have a width of 26 bits. Each microinstruction is divided into three fields: a micro-operation field of 13 bits, a next address field (X), and a MUX select field (Y). There are 8 status bits in the inputs of the MUX. How many bits are there in the X and Y fields, and what is the size of the control memory in number of words?** *[nipu bhai mcq 258]*  
@@ -10768,6 +11392,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 10, 3, 1024.** Eight status inputs need 3 select bits, the next-address field gets the remaining 10 bits, and 10 address bits can reach $2^{10} = 1024$ words.
 
@@ -10790,6 +11415,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Control memory size in bits = words × word width (here 1024 × 26).
    - This is a classic GATE question on microinstruction formats.
 
+   </blockquote>
    </details>
 
 9. **Horizontal microprogramming** *[nipu bhai mcq 258]*  
@@ -10802,6 +11428,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** A horizontal microinstruction gives one bit to every control signal, so it needs no decoders and is longer than a vertical one.
 
@@ -10821,6 +11448,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Mixed designs (some fields encoded, some not) are sometimes called *diagonal* microprogramming.
    - *Nanoprogramming* adds a second level of memory to cut control memory size further.
 
+   </blockquote>
    </details>
 
 10. **Which of the following units is used to superwise each instruction in the CPU?** *[nipu bhai mcq 258]*  
@@ -10833,6 +11461,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Control logic unit.** The control logic unit (the control unit) watches over every instruction: it fetches it, decodes it and sends the signals that make it run.
 
@@ -10849,6 +11478,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Accumulator: default register for ALU results in 8085.
    - Flag (status) register records results such as zero, carry, sign and overflow.
 
+   </blockquote>
    </details>
 
 11. **Which of the following units is responsible for coordinating various operations using timing signals?** *[nipu bhai mcq 258]*  
@@ -10861,6 +11491,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) control unit.** The control unit uses *timing signals* from the system clock to make each operation happen at the right moment and in the right order.
 
@@ -10876,6 +11507,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - In the 8085, opcode fetch takes 4 T-states, a memory read takes 3.
    - Control unit outputs: control signals; ALU output: results and flags.
 
+   </blockquote>
    </details>
 
 12. **A—— is required to translate such microprogram into executable programs that can be stored in the control memory in micro- programming.** *[nipu bhai mcq 261]*  
@@ -10888,6 +11520,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Micro assembler.** A micro assembler translates a microprogram written in symbolic form into binary microinstructions that can be placed in control memory.
 
@@ -10903,6 +11536,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Control memory = where microcode lives; usually ROM (sometimes writable control store).
    - Control Address Register (CAR) addresses control memory; the *sequencer* decides the next address.
 
+   </blockquote>
    </details>
 
 13. **The program controllers for digital computers work** *[nipu bhai mcq 225]*  
@@ -10915,6 +11549,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Synchronously.** The program controller (control unit) of a digital computer works in step with the system clock, so every action starts on a clock pulse.
 
@@ -10931,6 +11566,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Clock speed is measured in Hz; one period = one T-state.
    - Asynchronous data transfer methods: strobe control and handshaking.
 
+   </blockquote>
    </details>
 
 14. **The control unit is responsible for:** *[nipu bhai mcq 268]*  
@@ -10943,6 +11579,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Directing data flow and execution.** The control unit decides where data moves and in what order each instruction is carried out.
 
@@ -10964,6 +11601,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - CU types: hardwired and microprogrammed.
 
+   </blockquote>
    </details>
 
 15. **Which organization of control unit uses hardwired control signals?** *[nipu bhai mcq 269]*  
@@ -10976,6 +11614,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Hardwired control unit.** A hardwired control unit produces its control signals with fixed logic circuits — gates, decoders, flip-flops and counters.
 
@@ -10995,6 +11634,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Hardwired parts: instruction decoder, step (sequence) counter, timing decoder, logic gates.
    - Microprogrammed parts: control memory, control address register, sequencer.
 
+   </blockquote>
    </details>
 
 16. **Microprogramming is stored in:** *[nipu bhai mcq 269]*  
@@ -11007,6 +11647,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ROM.** The microprogram is stored in the *control memory*, which is normally a ROM because the control steps must not change while the computer runs.
 
@@ -11023,6 +11664,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Control Data Register (CDR) / microinstruction register → current microinstruction.
    - Firmware = programs permanently stored in ROM (e.g. BIOS, microcode).
 
+   </blockquote>
    </details>
 
 17. **Which is not a type of micro-operation?** *[nipu bhai mcq 270]*  
@@ -11035,6 +11677,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Control.** The standard types of micro-operation are register transfer (data transfer), arithmetic, logic and shift. "Control" is not one of them.
 
@@ -11062,6 +11705,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - Register Transfer Language (RTL) is the notation used to write micro-operations.
 
+   </blockquote>
    </details>
 
 18. **What is the main function of the Control Unit in a computer?** *[nipu bhai mcq 271]*  
@@ -11074,6 +11718,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) To execute instructions.** The control unit's main job is to get instructions carried out: it fetches each instruction, decodes it and directs its execution.
 
@@ -11090,6 +11735,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - CU generates control signals and timing signals.
    - ALU = calculation, CU = coordination, memory = storage.
 
+   </blockquote>
    </details>
 
 ## Secondary Storage (HDD & Disk Organization) (6)
@@ -11104,6 +11750,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Track.** The concentric rings on each platter surface are called *tracks*. Each track is further cut into *sectors*.
 
@@ -11123,6 +11770,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Disk access time = seek time + rotational latency + transfer time.
    - Disk capacity = surfaces × tracks per surface × sectors per track × bytes per sector.
 
+   </blockquote>
    </details>
 
 2. **Which of the following is not a magnetic memory?** *[nipu bhai mcq 225]*  
@@ -11135,6 +11783,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Flip-flop.** A flip-flop stores a bit electronically with transistors, so it is semiconductor memory, not magnetic memory.
 
@@ -11155,6 +11804,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - SRAM cell ≈ flip-flop (6 transistors); DRAM cell = 1 transistor + 1 capacitor (needs refresh).
 
+   </blockquote>
    </details>
 
 3. **For a magnetic disk with concentric circular tracks, the seek latency is not linearly proportional to the seek distance due to** *[nipu bhai mcq 271]*  
@@ -11167,6 +11817,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) arm starting and stopping inertia.** The disk arm must speed up, move and then slow down and settle, and that start-and-stop time does not grow in a straight line with distance.
 
@@ -11186,6 +11837,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Seek time is usually the largest part of access time.
    - Disk scheduling algorithms try to reduce total seek distance.
 
+   </blockquote>
    </details>
 
 4. **IDE stands for ______** *[nipu bhai mcq 273]*  
@@ -11198,6 +11850,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Integrated Device Electronics.** IDE is properly expanded as *Integrated Drive Electronics*; option (a) is the closest printed choice and is the intended answer.
 
@@ -11220,6 +11873,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    - One IDE channel supports two devices: master and slave.
 
+   </blockquote>
    </details>
 
 5. **A Hard disk with 4 disc platters normally has 8 surfaces and ...... read/write heads** *[nipu bhai mcq clouditorg exam]*  
@@ -11232,6 +11886,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 8.** A hard disk normally has one read/write head for each recording surface, and 4 platters × 2 sides = 8 surfaces, so 8 heads.
 
@@ -11248,6 +11903,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Capacity = cylinders × heads × sectors per track × bytes per sector.
    - In CHS addressing, C = cylinder, H = head (surface), S = sector.
 
+   </blockquote>
    </details>
 
 6. **Before a disk drive can access any sector record, a computer program has to provide the record's disk address. What information does this address specify?** *[nipu bhai mcq 716]*  
@@ -11260,6 +11916,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of them.** To find a record, the drive must know which surface (head), which track (cylinder) and which sector to go to, so the disk address carries all three.
 
@@ -11280,6 +11937,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - CHS → LBA: LBA = (C × heads + H) × sectors per track + (S − 1).
    - Seek time moves the arm to the track; rotational latency waits for the sector.
 
+   </blockquote>
    </details>
 
 ## RAID & Storage Architecture (3)
@@ -11294,6 +11952,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RAID 1.** RAID 1 keeps an exact copy (mirror) of the data on another disk, so it survives a disk failure without using any parity.
 
@@ -11322,6 +11981,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    | RAID 6 | striping + double parity | 4 | 2 |
    | RAID 10 | mirroring + striping | 4 | 1 per pair |
 
+   </blockquote>
    </details>
 
 2. **Which RAID level gives the highest speed at the cost of reliability?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -11334,6 +11994,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RAID 0.** RAID 0 splits data across all disks with no backup copy, so it is the fastest level but one disk failure destroys everything.
 
@@ -11364,6 +12025,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - RAID 3 and RAID 4 use one *dedicated* parity disk; RAID 5 *distributes* parity over all disks.
    - RAID is not a backup: deleted or corrupted files are not saved by it.
 
+   </blockquote>
    </details>
 
 3. **Which RAID level uses mirroring?** *[nipu bhai mcq 765]*  
@@ -11376,6 +12038,7 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RAID 1.** RAID 1 is the RAID level defined by **mirroring**: every block is written to two disks, so each disk is an exact copy of the other.
 
@@ -11407,4 +12070,5 @@ MCQ **practice questions** for **Microprocessor & Computer Architecture** — wi
    - Mirroring is also called *shadowing*.
    - RAID 0 gives speed only; RAID 1 gives reliability; RAID 10 gives both but wastes half the space.
 
+   </blockquote>
    </details>

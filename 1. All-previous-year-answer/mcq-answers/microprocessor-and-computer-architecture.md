@@ -32,6 +32,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Hyper-Threading.** Hyper-Threading is Intel's technology that lets one physical core run two threads at the same time.
 
@@ -52,6 +53,7 @@
    | Logical processor | What the OS sees; 4 cores with HT = 8 logical processors |
    | Multiprocessing | More than one CPU working together |
 
+   </blockquote>
    </details>
 
 2. **Communication between processors using a common system bus and common memory takes place in ______** *[nipu bhai mcq 278], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
@@ -64,6 +66,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) tightly coupled system.** In a tightly coupled multiprocessor, all processors share one common memory and reach it over a common system bus, so they communicate by reading and writing that shared memory.
 
@@ -90,6 +93,7 @@
    | Fault tolerance | Lower | Higher |
    | Other name | Shared-memory multiprocessor | Distributed system / multicomputer |
 
+   </blockquote>
    </details>
 
 3. **During which specific CPU operational phase does the Program Counter (PC) copy its contents over to the Memory Address Register (MAR)?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
@@ -102,6 +106,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Fetch Cycle.** The first micro-step of the fetch cycle is to copy the address in the Program Counter (PC) into the Memory Address Register (MAR).
 
@@ -125,6 +130,7 @@
    - MAR holds an address; MDR/MBR holds data going to or from memory.
    - Order: Fetch → Decode → Execute (then interrupt check, then repeat).
 
+   </blockquote>
    </details>
 
 4. **Context switching occurs in:** *[Officer (IT) 2026 nipu bhai mcq 265], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
@@ -137,6 +143,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) CPU.** Context switching is the act of the CPU stopping one process, saving its state, and loading the saved state of another process so that it can run.
 
@@ -153,6 +160,7 @@
    - Switching between threads of the same process is cheaper than switching between processes.
    - Too many switches lower CPU efficiency.
 
+   </blockquote>
    </details>
 
 5. **Which component is often referred to as the "brain" of the computer?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
@@ -165,6 +173,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Central Processing Unit (CPU).** The CPU is called the "brain" of the computer because it carries out every instruction and controls all other parts.
 
@@ -181,6 +190,7 @@
    - Motherboard = main circuit board that connects all parts.
    - RAM is volatile (loses data when power goes off); hard disk is non-volatile.
 
+   </blockquote>
    </details>
 
 6. **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
@@ -193,6 +203,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Program counter.** The Program Counter (PC) is the special register that holds the memory address of the next instruction to be fetched.
 
@@ -216,6 +227,7 @@
 
    - Other names for PC: instruction pointer (IP in Intel x86), sequence control register.
 
+   </blockquote>
    </details>
 
 7. **Von-Neumann architecture uses memory for data and instructions.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
@@ -228,6 +240,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) same.** Von Neumann architecture keeps both instructions and data in the **same** memory and moves them over the same bus.
 
@@ -250,6 +263,7 @@
    | Fetch instruction + data at once | No | Yes |
    | Typical use | General-purpose PCs | Microcontrollers, DSPs |
 
+   </blockquote>
    </details>
 
 8. **Which of the following is not a main component of a CPU?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
@@ -262,6 +276,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Cache.** The three main components of a CPU are the Control Unit, the ALU and the registers. Cache is a separate fast memory that helps the CPU, so it is not counted as one of its main components.
 
@@ -282,6 +297,7 @@
    - L1 is inside each core; L3 is shared by all cores.
    - Cache is built from SRAM; main memory from DRAM.
 
+   </blockquote>
    </details>
 
 9. **The execution time (in sec) to execute $10^9$ instructions with CPI 2 and clock frequency = 1GHz is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
@@ -294,6 +310,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.** CPU time = instruction count × CPI ÷ clock rate = $10^9 \times 2 \div 10^9 = 2$ seconds.
 
@@ -316,6 +333,7 @@
    - MIPS = clock rate ÷ (CPI × $10^6$). Here MIPS = $10^9 \div (2 \times 10^6)$ = 500.
    - Performance = 1 ÷ execution time; speed-up = old time ÷ new time.
 
+   </blockquote>
    </details>
 
 10. **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
@@ -328,6 +346,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Accumulator.** The accumulator is a CPU register that holds one operand for an arithmetic or logic operation and then receives the result.
 
@@ -344,6 +363,7 @@
    - Flag register records facts about the result (zero, carry, sign, parity).
    - General-purpose registers (B, C, D, E, H, L in 8085) hold other temporary data.
 
+   </blockquote>
    </details>
 
 11. **______ are used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
@@ -356,6 +376,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Registers.** Registers are tiny, very fast storage cells inside the CPU that accept, hold and pass on the data and instructions the CPU is using right now.
 
@@ -375,6 +396,7 @@
    - Cost per bit is highest for registers.
    - Registers and cache are volatile.
 
+   </blockquote>
    </details>
 
 12. **Which feature is not applicable for memory mapped I/O?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
@@ -387,6 +409,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) New instructions are required to access the device registers.** Memory-mapped I/O uses the normal memory instructions (load, store, move) for devices, so no new instructions are needed.
 
@@ -409,6 +432,7 @@
    | 8085 control signals | MEMR / MEMW | IOR / IOW |
    | 8085 address width for I/O | 16-bit | 8-bit (256 ports) |
 
+   </blockquote>
    </details>
 
 13. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
@@ -421,6 +445,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Instruction register.** During the fetch cycle, the word stored at the address in the PC is read from memory and placed in the Instruction Register (IR), where it waits to be decoded.
 
@@ -439,6 +464,7 @@
    - IR is not visible to the programmer.
    - The opcode part of the IR goes to the decoder in the control unit.
 
+   </blockquote>
    </details>
 
 14. **Which one is not the flag of the 8086 Microprocessor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
@@ -451,6 +477,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) State Plag.** The 8086 has no "state flag". Carry, parity and zero are all real 8086 flags. ("Plag" is a printing mistake for "Flag".)
 
@@ -479,6 +506,7 @@
 
    - 8085 has 5 flags: S, Z, AC, P, CY (no overflow flag).
 
+   </blockquote>
    </details>
 
 15. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
@@ -491,6 +519,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A Computer works with Hexa-Decimal number system.** This statement is false. Inside the machine, every value is stored and processed as **binary** — only 0s and 1s.
 
@@ -512,6 +541,7 @@
 
    - 32-bit address space = 4 GB; 64-bit = $2^{64}$ bytes (16 exabytes).
 
+   </blockquote>
    </details>
 
 16. **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -524,6 +554,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. IN** (with the note that **D. OUT** is equally absent). Memory-mapped I/O reaches devices with ordinary memory instructions, so the special port instructions IN and OUT are not used.
 
@@ -541,6 +572,7 @@
    - Isolated I/O: uses IN/OUT, IOR/IOW signals, 8-bit port address in 8085 (256 input + 256 output ports).
    - 8085 uses IO/M' pin to tell memory and I/O cycles apart.
 
+   </blockquote>
    </details>
 
 17. **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
@@ -553,6 +585,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Address hazard.** The three kinds of pipeline hazards are structural (resource), data and control. There is no "address hazard".
 
@@ -579,6 +612,7 @@
 
    - Data hazard types: RAW (true dependence), WAR (anti), WAW (output). Register renaming removes WAR and WAW.
 
+   </blockquote>
    </details>
 
 18. **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
@@ -591,6 +625,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Fetch instruction.** When the processor reads an instruction from memory, that step is called *instruction fetch*. It is the first step of the instruction cycle.
 
@@ -609,6 +644,7 @@
    - **Write data** – store the result.
    - The time to fetch one instruction is the *fetch cycle*; fetch + execute together make the *instruction cycle*.
 
+   </blockquote>
    </details>
 
 19. **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
@@ -621,6 +657,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Cache hits.** When the processor asks for a memory word and finds it already in the cache, that reference is called a *cache hit*.
 
@@ -638,6 +675,7 @@
    - Miss types (3 C's): compulsory, capacity, conflict.
    - Mapping methods: direct, fully associative, set-associative.
 
+   </blockquote>
    </details>
 
 20. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
@@ -650,6 +688,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Processing Unit.** The ALU is part of the unit that actually processes data – the processing (execution) unit of the microprocessor.
 
@@ -666,6 +705,7 @@
    - EU: ALU, general registers (AX, BX, CX, DX), pointer/index registers, flag register.
    - Fetching by BIU while EU executes = simple **pipelining** in 8086.
 
+   </blockquote>
    </details>
 
 21. **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -678,6 +718,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Bitwise OR.** A bitwise OR is the simplest and fastest of these operations, because each bit of the result depends only on the two bits in the same position – no carry has to travel from bit to bit.
 
@@ -694,6 +735,7 @@
    - Compilers replace slow operations with shifts and adds (*strength reduction*).
    - `x & 1` tests whether x is odd; `x | mask` sets bits; `x ^ x` = 0.
 
+   </blockquote>
    </details>
 
 22. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
@@ -706,6 +748,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Program Counter.** The *sequence control register* is another name for the program counter, because it controls the sequence (order) in which instructions are executed.
 
@@ -728,6 +771,7 @@
 
    - The PC in 8085 is 16-bit; the IP in 8086 is 16-bit.
 
+   </blockquote>
    </details>
 
 23. **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
@@ -740,6 +784,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) 100.** Average CPI = 7 cycles, so MIPS = 700 MHz ÷ 7 = 100.
 
@@ -764,6 +809,7 @@
    - CPU time = instruction count × CPI ÷ clock rate.
    - A higher MIPS does not always mean faster on real programs, because instruction sets differ.
 
+   </blockquote>
    </details>
 
 24. **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
@@ -776,6 +822,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Processor.** A *processor* is the general name for any hardware device that can execute a sequence of instructions (a program).
 
@@ -792,6 +839,7 @@
    - A computer can have more than one processor (multiprocessor); a chip can have many cores.
    - Program = sequence of instructions; process = a program in execution.
 
+   </blockquote>
    </details>
 
 25. **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)]*  
@@ -804,6 +852,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 16.** The Intel 8086 is a 16-bit microprocessor, so its main registers are 16 bits wide.
 
@@ -826,6 +875,7 @@
 
    - 8088 = 8086 with an 8-bit external data bus (4-byte queue).
 
+   </blockquote>
    </details>
 
 26. **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
@@ -838,6 +888,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Opcode.** In `START: MOV AX, BX`, the word `MOV` names the operation to perform, so it is the **opcode** (operation code, written as a mnemonic).
 
@@ -864,6 +915,7 @@
    - `MOV` copies data; it does not change flags.
    - `MOV` cannot copy memory to memory directly in 8086.
 
+   </blockquote>
    </details>
 
 27. **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
@@ -876,6 +928,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Amplifier.** An amplifier is an analog circuit that makes a signal stronger. It does not store bits, so it does not use register circuits.
 
@@ -893,6 +946,7 @@
    - Ring counter and Johnson counter are built from shift registers.
    - Amplifier, oscillator and filter are analog circuits.
 
+   </blockquote>
    </details>
 
 28. **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
@@ -905,6 +959,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Program counter.** The CPU always fetches the next instruction from the memory address stored in the Program Counter (PC).
 
@@ -921,6 +976,7 @@
    - Jump/branch/call change the PC; RET loads the PC from the stack.
    - In 8085, PSW = Accumulator + Flag register (16 bits).
 
+   </blockquote>
    </details>
 
 29. **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
@@ -933,6 +989,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Accumulator.** In an accumulator-based CPU, the ALU writes the result of an arithmetic or logic operation straight into the accumulator.
 
@@ -949,6 +1006,7 @@
    - Stack machines use zero-address instructions.
    - Flags are updated together with the accumulator after ALU operations.
 
+   </blockquote>
    </details>
 
 30. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
@@ -961,6 +1019,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Bits.** Word length (word size) is the number of **bits** the CPU handles as one unit, for example 16-bit, 32-bit or 64-bit.
 
@@ -976,6 +1035,7 @@
    - In Intel x86 terms, WORD = 16 bits, DWORD = 32 bits, QWORD = 64 bits.
    - A 32-bit address can reach $2^{32}$ bytes = 4 GB of memory.
 
+   </blockquote>
    </details>
 
 31. **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
@@ -988,6 +1048,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Arithmetic logic and control unit.** The CPU (Central Processing Unit) is built from the ALU, the control unit and a set of registers.
 
@@ -1020,6 +1081,7 @@
    - CPU = ALU + CU (+ registers).
    - A microprocessor is a whole CPU on one chip.
 
+   </blockquote>
    </details>
 
 32. **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
@@ -1032,6 +1094,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) None of the above.** The control unit (CU) only directs the work: it fetches, decodes and sends control signals. It does none of the three jobs listed.
 
@@ -1055,6 +1118,7 @@
    - The CU drives the **instruction cycle**: fetch -> decode -> execute.
    - The ALU computes; the CU coordinates; registers hold the values.
 
+   </blockquote>
    </details>
 
 33. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS nipu bhai mcq 264]*  
@@ -1067,6 +1131,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Program Counter (PC).** The Program Counter holds the memory address of the next instruction the CPU will fetch.
 
@@ -1091,6 +1156,7 @@
 
    - In x86 (8086) the PC is called **IP**.
 
+   </blockquote>
    </details>
 
 34. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
@@ -1103,6 +1169,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) PC.** PC stands for **Program Counter**; it always holds the address of the next instruction to be fetched and executed.
 
@@ -1127,6 +1194,7 @@
 
    - PC = **Program Counter** (not "Pointer Counter").
 
+   </blockquote>
    </details>
 
 35. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
@@ -1139,6 +1207,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Points to the top of the stack.** SP (Stack Pointer) is a register that holds the memory address of the top of the stack.
 
@@ -1164,6 +1233,7 @@
    - CALL pushes the return address; RET pops it back into the PC.
    - PC -> next instruction; SP -> top of stack; IR -> current instruction.
 
+   </blockquote>
    </details>
 
 ### Bus Architecture & Interfaces (14)
@@ -1178,6 +1248,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) PCIe.** PCI Express (PCIe) is the high-speed expansion interface inside a PC, and graphics cards (GPUs) normally sit in a PCIe x16 slot.
 
@@ -1201,6 +1272,7 @@
    | USB | External plug-and-play peripherals |
    | SCSI | Disks, tape drives in servers |
 
+   </blockquote>
    </details>
 
 2. **How many address lines are multiplexed with the data lines in Intel 8086?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
@@ -1213,6 +1285,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 16.** In the Intel 8086 the lower 16 address lines are shared with the 16 data lines; these pins are named **AD0–AD15**.
 
@@ -1242,6 +1315,7 @@
 
    - ALE separates address from data in both chips.
 
+   </blockquote>
    </details>
 
 3. **The address bus flow in——** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
@@ -1254,6 +1328,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Unidirectional.** The address bus carries addresses only one way: from the CPU out to memory and I/O devices.
 
@@ -1278,6 +1353,7 @@
    | Data bus | Bidirectional | How many bits move at once |
    | Control bus | Each line one way, mixed overall | Timing and command signals |
 
+   </blockquote>
    </details>
 
 4. **What is the typical speed of USB version 3.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
@@ -1290,6 +1366,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both a and b.** USB 3.0 (*SuperSpeed USB*) is rated at about **4.8–5 Gbit/s**. Divided by 8, that is about **600 MB per second**, which is what option (b) is trying to say.
 
@@ -1318,6 +1395,7 @@
    - USB 3.0 ports are often blue inside.
    - 1 byte = 8 bits; "b" = bits and "B" = bytes.
 
+   </blockquote>
    </details>
 
 5. **Communication path between a computer microprocessor and main memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
@@ -1330,6 +1408,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) System bus.** The system bus is the set of lines that joins the processor to main memory (and to I/O), made of the address, data and control buses.
 
@@ -1355,6 +1434,7 @@
    - Expansion buses: ISA -> PCI -> AGP -> PCIe.
    - Address bus width decides addressable memory; data bus width decides bits per transfer.
 
+   </blockquote>
    </details>
 
 6. **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -1367,6 +1447,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 20-bit.** The Intel 8086 has a 20-bit external address bus (A0–A19), so it can address $2^{20}$ = 1,048,576 bytes = **1 MB** of memory.
 
@@ -1392,6 +1473,7 @@
    | 80286 | 16-bit | 24-bit | 16 MB |
    | 80386 | 32-bit | 32-bit | 4 GB |
 
+   </blockquote>
    </details>
 
 7. **What is the Address bit for an 8-bit Microprocessor?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
@@ -1404,6 +1486,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 16.** Typical 8-bit microprocessors such as the Intel 8085 and Zilog Z80 have a **16-bit address bus**, so they can address $2^{16}$ = 65,536 bytes = **64 KB**.
 
@@ -1422,6 +1505,7 @@
    - 8086: 16-bit data bus, 20-bit address bus, 1 MB memory.
    - 10 lines = 1 K, 16 lines = 64 K, 20 lines = 1 M, 32 lines = 4 G.
 
+   </blockquote>
    </details>
 
 8. **Physical connection between Microprocessor Memory and other parts is called-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
@@ -1434,6 +1518,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Data Bus.** The physical lines that connect the microprocessor, memory and other parts are called a **bus**; of the options, the data bus is the one that carries the actual information between all of them.
 
@@ -1461,6 +1546,7 @@
 
    - All three together form the **system bus**.
 
+   </blockquote>
    </details>
 
 9. **USB stands for-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
@@ -1473,6 +1559,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Universal Serial Bus.** USB is the standard port for connecting peripherals such as keyboards, mice, printers and flash drives.
 
@@ -1496,6 +1583,7 @@
    - USB supports **hot plugging** (connect without restarting) and up to 127 devices per host controller.
    - USB Type-C is a connector shape, not a speed.
 
+   </blockquote>
    </details>
 
 10. **A single communication system that transfers and connects the data between major components inside a computer is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
@@ -1508,6 +1596,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) System Bus.** The system bus is the single shared communication system that connects the major components inside a computer — CPU, main memory and I/O.
 
@@ -1532,6 +1621,7 @@
    - Address width -> memory size ($2^n$ locations). Data width -> bits moved per transfer.
    - Modern PCs use several buses (memory bus, PCIe, USB) instead of one single system bus.
 
+   </blockquote>
    </details>
 
 11. **Which bus used to connect the monitor to the CPU?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
@@ -1544,6 +1634,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) PCI bus.** A monitor plugs into the graphics (video) card, and that card connects to the CPU through the PCI expansion bus (today PCI Express).
 
@@ -1568,6 +1659,7 @@
    | SCSI / SATA | Storage devices |
    | USB | External peripherals |
 
+   </blockquote>
    </details>
 
 12. **What does the term SCSI stand for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
@@ -1580,6 +1672,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Small Computer System Interface.** SCSI, pronounced "scuzzy", is a set of standards for connecting computers to devices and moving data between them.
 
@@ -1601,6 +1694,7 @@
    | IDE | Integrated Drive Electronics |
    | USB | Universal Serial Bus |
 
+   </blockquote>
    </details>
 
 13. **Intel 8086 (16-bit) microprocessor has a —— bit address bus.** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
@@ -1613,6 +1707,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 20.** The 8086 is a 16-bit processor, but it has a 20-bit address bus, so it can address $2^{20}$ = 1,048,576 bytes = **1 MB**.
 
@@ -1637,6 +1732,7 @@
    - Segment registers: CS, DS, SS, ES. Each segment is at most 64 KB.
    - The 8086 has two units: BIU (Bus Interface Unit) and EU (Execution Unit).
 
+   </blockquote>
    </details>
 
 14. **A 16-bit address bus can address a maximum of KB memory.** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
@@ -1649,6 +1745,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 64.** A 16-bit address bus can make $2^{16}$ = 65,536 different addresses; at one byte per address that is 65,536 / 1024 = **64 KB**.
 
@@ -1680,6 +1777,7 @@
 
    - Reverse question: memory of $M$ bytes needs $\log_2 M$ address lines (e.g. 4 KB needs 12 lines).
 
+   </blockquote>
    </details>
 
 ### Processor Generations & RISC vs CISC (10)
@@ -1694,6 +1792,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Mechanical storage of instructions.** Modern microprocessors are fully electronic chips; they keep instructions and data in electronic circuits (registers, cache), with no moving parts.
 
@@ -1711,6 +1810,7 @@
    - Cache levels: L1 (smallest, fastest, per core) -> L2 -> L3 (largest, shared).
    - Moore's Law: the number of transistors on a chip roughly doubles about every two years.
 
+   </blockquote>
    </details>
 
 2. **Intel 4004, the first microprocessor (introduced in 1971), was a:** *[nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
@@ -1723,6 +1823,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4-bit processor.** The Intel 4004, released in November 1971, was the first commercial single-chip microprocessor, and it worked on 4 bits of data at a time.
 
@@ -1747,6 +1848,7 @@
 
    - The microprocessor marks the **fourth generation** of computers.
 
+   </blockquote>
    </details>
 
 3. **Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
@@ -1759,6 +1861,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SIMD.** SIMD stands for **Single Instruction, Multiple Data**: one instruction is applied to many data items at the same time.
 
@@ -1782,6 +1885,7 @@
    | MISD | Many | 1 | Fault-tolerant systems (rare) |
    | MIMD | Many | Many | Multicore, multiprocessors, clusters |
 
+   </blockquote>
    </details>
 
 4. **How many core/threads does the Intel Core i7-9700K processor have?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [nipu bhai mcq 236], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 939]*  
@@ -1794,6 +1898,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8/8.** The Intel Core i7-9700K has **8 cores and 8 threads**. It does not support Hyper-Threading, so each core runs only one thread.
 
@@ -1819,6 +1924,7 @@
    - Threads = cores × 2 when Hyper-Threading is on; threads = cores when it is off.
    - The "K" suffix means the chip is unlocked for overclocking.
 
+   </blockquote>
    </details>
 
 5. **Ice Lake CPU is intel’s code name for the processor of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
@@ -1831,6 +1937,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) 10th generation.** Ice Lake is Intel's code name for its 10th-generation Core processors for laptops, launched in 2019 on Intel's 10 nm process.
 
@@ -1855,6 +1962,7 @@
    | 12th | Alder Lake (hybrid P-cores + E-cores) |
    | 13th | Raptor Lake |
 
+   </blockquote>
    </details>
 
 6. **In core i7-8650U processor, here U means:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
@@ -1867,6 +1975,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Ultra low power.** The **U** suffix marks a laptop chip built for low power use (about 15 W) and long battery life; it is commonly called "ultra-low power".
 
@@ -1896,6 +2005,7 @@
    | G1–G7 | Graphics level on newer mobile chips |
    | T | Power-optimised desktop |
 
+   </blockquote>
    </details>
 
 7. **Which one is the 7$^{th}$ Generation intel processor?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
@@ -1908,6 +2018,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Intel core i5-7200U.** In Intel Core model numbers, the digits right after the dash start with the generation; **7**200U is therefore 7th generation (Kaby Lake).
 
@@ -1937,6 +2048,7 @@
    | i7-1065G7 | 10th | Ice Lake |
    | i7-1165G7 | 11th | Tiger Lake |
 
+   </blockquote>
    </details>
 
 8. **Compared to CISC and RISC, processors (at the same clock) are -----** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
@@ -1949,6 +2061,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Faster.** At the same clock speed, a RISC processor is generally faster than a CISC one, because its simple instructions mostly finish in one clock cycle and are easy to pipeline.
 
@@ -1980,6 +2093,7 @@
 
    - CPU time = Instructions per program x Cycles per instruction x Time per cycle.
 
+   </blockquote>
    </details>
 
 9. **At the same clock speed compared to CISC, RISC processor works ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
@@ -1992,6 +2106,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. faster.** With the same clock, RISC is faster because most of its simple instructions complete in a single cycle and flow smoothly through the pipeline.
 
@@ -2023,6 +2138,7 @@
 
    - CPU time = Instructions per program x Cycles per instruction x Time per cycle.
 
+   </blockquote>
    </details>
 
 10. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
@@ -2035,6 +2151,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 8.** The Intel 8085 is an 8-bit microprocessor: its ALU, accumulator and data bus all handle 8 bits at a time.
 
@@ -2058,6 +2175,7 @@
    - 8085 flags (5): Sign, Zero, Auxiliary Carry, Parity, Carry.
    - 8086: 16-bit, 20-bit address bus (1 MB).
 
+   </blockquote>
    </details>
 
 ## Memory Hierarchy (51)
@@ -2072,6 +2190,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) ECC RAM.** ECC (Error-Correcting Code) memory stores extra check bits so it can detect and correct memory errors, which is why servers use it.
 
@@ -2090,6 +2209,7 @@
    - ECC costs a little more and can be slightly slower (about 2–3%).
    - Registered (buffered) ECC DIMMs are typical in servers.
 
+   </blockquote>
    </details>
 
 2. **Which of the following is the fastest storage location?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
@@ -2102,6 +2222,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) CPU register.** Registers are built inside the CPU core itself, so the processor can read them in a single clock cycle — faster than any cache, RAM or disk.
 
@@ -2124,6 +2245,7 @@
    - Cache uses **SRAM**; main memory uses **DRAM**.
    - The hierarchy works because of **locality of reference** (programs reuse recent and nearby data).
 
+   </blockquote>
    </details>
 
 3. **Which cache mapping technique allows a main-memory block to be placed in any cache line?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
@@ -2136,6 +2258,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Fully associative map.** In fully associative mapping, a block from main memory can be put into **any** free line of the cache.
 
@@ -2160,6 +2283,7 @@
 
    - Direct mapping = 1-way set-associative; fully associative = one set holding all lines.
 
+   </blockquote>
    </details>
 
 4. **Which type of memory is generally the fastest among the following?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
@@ -2172,6 +2296,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) CPU registers.** Registers are tiny storage cells built inside the CPU core itself, so the processor can read them in about one clock cycle.
 
@@ -2191,6 +2316,7 @@
    - Cache is made of SRAM; main memory is made of DRAM.
    - Registers, cache and RAM are volatile; SSD, HDD, ROM are non-volatile.
 
+   </blockquote>
    </details>
 
 5. **The dirty bit(D) is set, before which operation is carried out** *[nipu bhai mcq 274], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
@@ -2203,6 +2329,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) write.** The dirty bit of a cache block is set when the CPU writes to (changes) that block, so the cache knows the block must be copied back to main memory later.
 
@@ -2224,6 +2351,7 @@
    - No-write allocate (write around) usually pairs with write-through.
    - In paging, the same idea is called the *modified bit* of a page.
 
+   </blockquote>
    </details>
 
 6. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 nipu bhai mcq 243], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
@@ -2236,6 +2364,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ROM.** The BIOS is firmware that must survive power-off, so it is stored in ROM (Read Only Memory), which is non-volatile.
 
@@ -2258,6 +2387,7 @@
 
    - BIOS settings (date, boot order) are kept in CMOS RAM powered by a small CMOS battery.
 
+   </blockquote>
    </details>
 
 7. **Which of the following memories is the fastest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
@@ -2270,6 +2400,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Register.** Registers are inside the CPU, so they are the fastest memory of all.
 
@@ -2294,6 +2425,7 @@
    - Fastest memory: register. Fastest memory *outside* the CPU core: cache (L1).
    - Largest and cheapest per bit: secondary storage (HDD / tape).
 
+   </blockquote>
    </details>
 
 8. **Which storage device generally provides the fastest data access?** *[Officer (IT) 2026 nipu bhai mcq 243], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
@@ -2306,6 +2438,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SSD.** A Solid State Drive stores data in flash memory chips with no moving parts, so it gives the fastest access among these four devices.
 
@@ -2328,6 +2461,7 @@
 
    - SSD: faster, silent, shock-resistant, costlier per GB. HDD: cheaper, larger capacity.
 
+   </blockquote>
    </details>
 
 9. **The memory that is allocated for any object is** *[Officer (IT) 2026 nipu bhai mcq 265], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
@@ -2340,6 +2474,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) RAM.** When a program creates an object (or a variable), the memory for it is taken from main memory, that is, RAM.
 
@@ -2356,6 +2491,7 @@
    - Both stack and heap are parts of a process's memory in RAM.
    - If RAM is full, the OS uses virtual memory (pages swapped to disk), which is much slower.
 
+   </blockquote>
    </details>
 
 10. **Which storage has fastest access speed?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
@@ -2368,6 +2504,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Cache.** Cache memory sits closest to the CPU and is built from fast SRAM, so it has the fastest access of the four.
 
@@ -2384,6 +2521,7 @@
    - *Cache hit*: data found in cache. *Cache miss*: data must be fetched from main memory.
    - Hit ratio = hits / (hits + misses).
 
+   </blockquote>
    </details>
 
 11. **Which of the following is a type of memory that retains its contents even when the power is turned off?** *[Officer (IT) 2026 nipu bhai mcq 265], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
@@ -2396,6 +2534,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ROM.** ROM (Read Only Memory) is *non-volatile*, which means it keeps its contents even when the power is switched off.
 
@@ -2417,6 +2556,7 @@
 
    - Main memory is RAM + ROM; secondary storage is always non-volatile.
 
+   </blockquote>
    </details>
 
 12. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Senior Officer (IT) 2025 nipu bhai mcq 581], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
@@ -2429,6 +2569,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Write back.** In write-back, a write changes only the cache; main memory is updated later, when that cache block is replaced. This cuts down the number of writes to main memory.
 
@@ -2449,6 +2590,7 @@
    | Memory always up to date | yes | no |
    | Usual pairing on a write miss | no-write allocate | write allocate |
 
+   </blockquote>
    </details>
 
 13. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 213]*  
@@ -2461,6 +2603,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) When a cache miss occurs, the CPU fetches data from main memory.** If the data is not in the cache, the CPU must get it from the next, slower level — main memory (RAM).
 
@@ -2477,6 +2620,7 @@
    - Kinds of misses (the "3 C's"): compulsory (first access), capacity (cache too small), conflict (two blocks fight for the same line).
    - Locality makes caches work: *temporal* (same data used again soon) and *spatial* (nearby data used soon).
 
+   </blockquote>
    </details>
 
 14. **Which of the following statements about SRAM and DRAM is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 214]*  
@@ -2489,6 +2633,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SRAM does not need refreshing while DRAM does.** SRAM holds each bit in a flip-flop (a latch), which keeps its value as long as power is on. DRAM holds each bit as charge in a tiny capacitor, which leaks away, so it must be refreshed thousands of times a second.
 
@@ -2514,6 +2659,7 @@
    | Used for | cache | main memory |
    | Volatile? | yes | yes |
 
+   </blockquote>
    </details>
 
 15. **Which of the following statements about flash memory is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 215]*  
@@ -2526,6 +2672,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Its content can be erased electrically in blocks.** Flash memory is a kind of EEPROM that erases a whole block of cells at once using an electrical signal.
 
@@ -2548,6 +2695,7 @@
    - NOR flash: fast random reads, used to store code/firmware.
    - Flash is non-volatile and needs no refresh.
 
+   </blockquote>
    </details>
 
 16. **____ mapping is not a useful cache mapping technique.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
@@ -2560,6 +2708,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Random.** There are only three cache mapping techniques — direct, fully associative and set associative. "Random mapping" is not a mapping technique.
 
@@ -2589,6 +2738,7 @@
    - Replacement policies: LRU, FIFO, LFU, Random, Optimal.
    - Direct mapping needs no replacement policy (only one possible line).
 
+   </blockquote>
    </details>
 
 17. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
@@ -2601,6 +2751,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Register>Cache>RAM>SSD HDD.** Speed falls as you move away from the CPU: registers, then cache, then RAM, then SSD, then HDD. (The ">" between SSD and HDD is missing in the printed option, but the order is still right.)
 
@@ -2620,6 +2771,7 @@
    - Going up: speed ↑, cost per bit ↑, size ↓.
    - Primary memory = registers, cache, RAM, ROM; secondary = SSD, HDD, optical, tape.
 
+   </blockquote>
    </details>
 
 18. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
@@ -2632,6 +2784,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) instruction opcode.** An opcode is just a field (a group of bits) inside an instruction that names the operation, such as ADD or LOAD. It does not store anything, so it is not a form of memory.
 
@@ -2658,6 +2811,7 @@
    - On a TLB miss the page table in main memory is consulted.
    - L1 cache is usually split into an I-cache and a D-cache.
 
+   </blockquote>
    </details>
 
 19. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 501 (ET: ANZA)]*  
@@ -2670,6 +2824,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Fewer page faults occur.** With more RAM, more pages of the running programs fit in physical memory, so the CPU has to fetch pages from the slow disk less often.
 
@@ -2689,6 +2844,7 @@
    - *Belady's anomaly*: with FIFO, more frames can sometimes cause more page faults.
    - GeeksforGeeks' GATE question bank gives the same answer: fewer page faults occur.
 
+   </blockquote>
    </details>
 
 20. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 499 (ET: ANZA)]*  
@@ -2701,6 +2857,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cache > RAM > SSD > HDD.** Memory gets slower (but larger and cheaper per bit) as you move away from the CPU: cache, then main memory (RAM), then the SSD, then the mechanical hard disk.
 
@@ -2723,12 +2880,14 @@
    - Going down the hierarchy: capacity ↑, access time ↑, cost per bit ↓.
    - Registers, cache and RAM are volatile; SSD, HDD, optical and tape are non-volatile.
 
+   </blockquote>
    </details>
 
 21. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 476 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** Cache memory is a very small, very fast memory (made of SRAM) that sits between the CPU and main memory (RAM). It is located inside the processor chip or very close to it. If the cache is too small, it holds fewer useful data, so more requests *miss* and must go to slow RAM, and the computer runs slower.
 
@@ -2761,12 +2920,14 @@
    - Cache is made of SRAM; main memory is DRAM.
    - Mapping methods: direct, fully associative, set-associative.
 
+   </blockquote>
    </details>
 
 22. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 450 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Register > Cache > RAM (main memory) > SSD > HDD (magnetic disk) > Magnetic tape**, from fastest to slowest. The closer a memory sits to the CPU, the faster it is.
 
@@ -2798,6 +2959,7 @@
    - Registers, cache and RAM are volatile; SSD, HDD and tape are non-volatile.
    - Levels: L1 cache is faster and smaller than L2, which is faster than L3.
 
+   </blockquote>
    </details>
 
 23. **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
@@ -2810,6 +2972,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Register.** Registers are inside the CPU and can be read in a single clock cycle, so they are the fastest memory that holds information.
 
@@ -2833,6 +2996,7 @@
 
    - Common registers: PC, IR, MAR, MDR, Accumulator, general-purpose registers, flag/status register.
 
+   </blockquote>
    </details>
 
 24. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
@@ -2845,6 +3009,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) DMA.** Direct Memory Access lets an I/O device move a whole block of data straight to or from memory without the CPU copying each word, so it is the fastest way to move data between a device and memory.
 
@@ -2867,6 +3032,7 @@
    - DMA transfer modes: burst (block), cycle stealing, transparent.
    - DMA controller chips: Intel 8237 / 8257.
 
+   </blockquote>
    </details>
 
 25. **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
@@ -2879,6 +3045,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Decrease in hit ratio.** If the hit ratio falls, more accesses miss the cache and must go to slow main memory, so the average memory access time goes up.
 
@@ -2900,6 +3067,7 @@
    - Hierarchical access (miss checks cache first): AMAT = $h \cdot t_c + (1-h)(t_c + t_m)$.
    - Ways to cut AMAT: reduce hit time (small L1), reduce miss rate (bigger cache, higher associativity), reduce miss penalty (add L2/L3 cache).
 
+   </blockquote>
    </details>
 
 26. **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
@@ -2912,6 +3080,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Random Access Memory.** RAM is *volatile* — it loses everything when the power is switched off — so it is not a non-volatile storage device.
 
@@ -2927,6 +3096,7 @@
    - Non-volatile: ROM family (PROM, EPROM, EEPROM), flash, SSD, HDD, CD/DVD, tape, NVRAM.
    - Flash is the best-known type of NVRAM.
 
+   </blockquote>
    </details>
 
 27. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
@@ -2939,6 +3109,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** LPDDR stands for **Low-Power Double Data Rate** (SDRAM). None of the three printed expansions says that.
 
@@ -2955,6 +3126,7 @@
    - GDDR = Graphics DDR, used on graphics cards.
    - LPDDR and DDR follow separate JEDEC standards; same version numbers do not mean same technology.
 
+   </blockquote>
    </details>
 
 28. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
@@ -2967,6 +3139,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse.** Cache keeps copies of the most-used items from main memory so the CPU can get them very quickly.
 
@@ -2986,6 +3159,7 @@
    - Hit ratio = hits ÷ (hits + misses).
    - Cache works because of **locality of reference** (temporal and spatial).
 
+   </blockquote>
    </details>
 
 29. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
@@ -2998,6 +3172,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 42 nsec.** Average access time $= h \times t_c + (1-h) \times t_m = 0.98 \times 12 + 0.02 \times 1500 = 41.76 \approx 42$ ns.
 
@@ -3021,6 +3196,7 @@
    - Hit ratio = hits ÷ total accesses; miss ratio = 1 − hit ratio.
    - A small rise in hit ratio cuts average time a lot, because the main-memory time is so large.
 
+   </blockquote>
    </details>
 
 30. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 243], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 929]*  
@@ -3033,6 +3209,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) They don't have actuator arms.** An SSD has no moving parts — no spinning platters and no actuator arm with a read/write head — so shocks, drops and vibration cannot cause the mechanical damage that kills hard disks.
 
@@ -3052,6 +3229,7 @@
    - SSD weakness: limited write/erase cycles; the controller uses wear levelling and TRIM.
    - HDD parts: platter, spindle, read/write head, actuator arm.
 
+   </blockquote>
    </details>
 
 31. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
@@ -3064,6 +3242,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. SRAM.** Each SRAM cell is a flip-flop (a latch made of cross-coupled transistors), which holds its bit as long as power is on and needs no refreshing.
 
@@ -3084,6 +3263,7 @@
 
    - "Static" = holds data without refresh; "Dynamic" = needs refresh.
 
+   </blockquote>
    </details>
 
 32. **কোন বৈশিষ্ট্যের কারণে RAM স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -3096,6 +3276,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. Volatility.** RAM is *volatile*: it loses all its data when the power is cut, so it cannot be used for permanent storage.
 
@@ -3111,6 +3292,7 @@
    - RAM = working (primary) memory; SSD/HDD = permanent (secondary) storage.
    - Data in RAM must be saved to disk before shutdown, or it is lost.
 
+   </blockquote>
    </details>
 
 33. **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
@@ -3123,6 +3305,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. Cache Memory.** Cache is the fastest of the four, because it is made of SRAM and sits right next to the CPU.
 
@@ -3138,6 +3321,7 @@
    - Cache is made of SRAM; RAM is made of DRAM.
    - L1 cache is the fastest cache level; L3 is the largest and is shared by all cores.
 
+   </blockquote>
    </details>
 
 34. **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
@@ -3150,6 +3334,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. Accumulator.** The accumulator is the CPU register that holds one operand of an arithmetic or logic operation and receives the result from the ALU.
 
@@ -3167,6 +3352,7 @@
    - MAR: memory address; MDR/MBR: data going to or from memory.
    - CPU = ALU + Control Unit + Registers.
 
+   </blockquote>
    </details>
 
 35. **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
@@ -3179,6 +3365,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. RAM.** RAM is the main (primary) memory that the CPU reads and writes directly while programs run.
 
@@ -3194,6 +3381,7 @@
    - Secondary memory: HDD, SSD, CD/DVD, floppy, USB drive, tape (non-volatile, larger, slower).
    - Main memory is built from DRAM; cache from SRAM.
 
+   </blockquote>
    </details>
 
 36. **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
@@ -3206,6 +3394,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. Monitor.** A monitor only shows the output; it does not take part in processing, so it does not affect how fast the computer processes data.
 
@@ -3225,6 +3414,7 @@
    - More cores do not double speed, because cores must coordinate.
    - A monitor, keyboard or printer are I/O devices; they do not change processing speed.
 
+   </blockquote>
    </details>
 
 37. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
@@ -3237,6 +3427,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) PC frequently freezes, reboots.** Faulty RAM corrupts the data and code held in memory, which shows up as random freezes, sudden restarts and blue screens.
 
@@ -3253,6 +3444,7 @@
    - Overheating CPU: sudden shutdowns under load.
    - Failing HDD: clicking sounds, very slow file access, bad sectors.
 
+   </blockquote>
    </details>
 
 38. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
@@ -3265,6 +3457,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Integrated Circuit.** An SSD stores data on flash memory chips — integrated circuits — that can be accessed instantly, with no moving parts.
 
@@ -3281,6 +3474,7 @@
    - SSD interfaces: SATA (older, ~550 MB/s) and NVMe over PCIe (3000+ MB/s).
    - HDD stores data magnetically on spinning platters.
 
+   </blockquote>
    </details>
 
 39. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
@@ -3293,6 +3487,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ROM.** Here "ROM" means classic *mask ROM*: its data is fixed into the chip when the chip is made, so it can never be erased or written again.
 
@@ -3319,6 +3514,7 @@
    - PROM is also called OTP (One-Time Programmable).
    - All ROM types are non-volatile.
 
+   </blockquote>
    </details>
 
 40. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
@@ -3331,6 +3527,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) ROM.** ROM stands for *Read Only Memory*. In normal use the computer can only read it, not write to it.
 
@@ -3354,6 +3551,7 @@
    | Typical use | Running programs and data | BIOS, firmware, boot code |
    | Types | SRAM, DRAM | Mask ROM, PROM, EPROM, EEPROM, Flash |
 
+   </blockquote>
    </details>
 
 41. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
@@ -3366,6 +3564,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) RAM.** RAM is the main (primary) memory. The CPU reads and writes it directly while programs run.
 
@@ -3391,6 +3590,7 @@
    | Volatile? | RAM: yes | No |
    | Other names | Main memory, internal memory | Auxiliary memory, backing store |
 
+   </blockquote>
    </details>
 
 42. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
@@ -3403,6 +3603,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Secondary storage unit.** Secondary storage (hard disk, SSD, tape, CD/DVD) is *non-volatile*: it keeps data even after the power is switched off, so it holds data permanently.
 
@@ -3423,6 +3624,7 @@
    - Non-volatile = keeps data without power (ROM, HDD, SSD, flash, CD/DVD, tape).
    - Secondary storage is larger, cheaper per bit and slower than primary memory.
 
+   </blockquote>
    </details>
 
 43. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
@@ -3435,6 +3637,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All of them.** Magnetic tape stores data for the long term (secondary storage), it can feed data into a computer (input), and the computer can write results onto it (output).
 
@@ -3462,6 +3665,7 @@
 
    - In the memory hierarchy, magnetic tape sits at the bottom: the largest, slowest and cheapest per bit.
 
+   </blockquote>
    </details>
 
 44. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
@@ -3474,6 +3678,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. Cache.** Cache memory is the fastest of the four. It is built from SRAM and sits right next to (or inside) the CPU.
 
@@ -3497,6 +3702,7 @@
    - Cache uses SRAM; main memory uses DRAM.
    - Cache works because of *locality of reference*.
 
+   </blockquote>
    </details>
 
 45. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 719]*  
@@ -3509,6 +3715,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Temporary.** Main memory (RAM) holds data and programs only while they are being used and while the power is on, so it is *temporary* storage.
 
@@ -3532,6 +3739,7 @@
    | Speed | Fast | Slow |
    | Other names | Primary / internal memory | Auxiliary memory, backing store |
 
+   </blockquote>
    </details>
 
 46. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
@@ -3544,6 +3752,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) RAM.** RAM is *internal memory*. It sits on the motherboard, and the CPU reaches it directly over the system bus.
 
@@ -3566,6 +3775,7 @@
    | Small, fast, costly per bit | Large, slower, cheaper per bit |
    | RAM is volatile | Non-volatile |
 
+   </blockquote>
    </details>
 
 47. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
@@ -3578,6 +3788,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) DRAM.** DRAM stores each bit as charge on a tiny capacitor. The charge slowly leaks away, so every cell must be read and rewritten (*refreshed*) again and again, usually every few milliseconds.
 
@@ -3606,6 +3817,7 @@
 
    - Both SRAM and DRAM are volatile: they lose data when the power goes.
 
+   </blockquote>
    </details>
 
 48. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
@@ -3618,6 +3830,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) EEPROM.** A pen drive (USB flash drive) uses **flash memory**, and flash memory is a fast, high-density form of EEPROM.
 
@@ -3643,6 +3856,7 @@
    - EEPROM: erased electrically, byte by byte.
    - Flash: erased electrically, block by block.
 
+   </blockquote>
    </details>
 
 49. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
@@ -3655,6 +3869,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2 Bytes.** In the label "2M × 16", the second number is the word size: each word is **16 bits**, and 16 bits = **2 bytes**.
 
@@ -3689,6 +3904,7 @@
    - Data lines = word size in bits.
    - Capacity = words × word size.
 
+   </blockquote>
    </details>
 
 50. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
@@ -3701,6 +3917,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 15.** With *hierarchical access* (the CPU checks the cache first, and goes to main memory only after a miss), the effective access time is 0.8 × 5 + 0.2 × (5 + 50) = **15 ns**.
 
@@ -3732,6 +3949,7 @@
    - Hit ratio = hits ÷ total memory references; miss ratio = 1 − hit ratio.
    - A higher hit ratio pushes the effective time toward the cache time.
 
+   </blockquote>
    </details>
 
 51. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
@@ -3744,6 +3962,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Improve cache performance.** Programs tend to reuse the same data and to use data stored close together. A cache keeps exactly that data near the CPU, so the hit rate goes up.
 
@@ -3771,6 +3990,7 @@
 
    - Locality is also why paging and TLBs work well in virtual memory.
 
+   </blockquote>
    </details>
 
 ## Secondary Storage (HDD & Disk Organization) (14)
@@ -3785,6 +4005,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SATA.** SATA (Serial ATA) is the standard interface that connects an internal hard disk or SSD to the motherboard.
 
@@ -3809,6 +4030,7 @@
    | USB, eSATA | External drives | – |
    | HDMI, DisplayPort, VGA, DVI | Video output | – |
 
+   </blockquote>
    </details>
 
 2. **Which are not performance characteristics of hard disk?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
@@ -3821,6 +4043,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) shelf life.** Shelf life is how long a drive can sit unused in storage before it degrades. It is about lifespan, not about how fast the disk works.
 
@@ -3847,6 +4070,7 @@
    - Average rotational latency = half of one rotation. For 7200 RPM: one rotation = 60/7200 s ≈ 8.33 ms, so the average is ≈ 4.17 ms.
    - Reliability measures: MTBF, shelf life, error rate.
 
+   </blockquote>
    </details>
 
 3. **A hard disk is divided into tracks which are further subdivided into ______** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
@@ -3859,6 +4083,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Sectors.** Each track (a ring on the disk surface) is divided into small pieces called *sectors*. A sector is the smallest unit the disk reads or writes, traditionally 512 bytes (4096 bytes on newer disks).
 
@@ -3888,6 +4113,7 @@
 
    - Disk capacity = surfaces × tracks per surface × sectors per track × bytes per sector.
 
+   </blockquote>
    </details>
 
 4. **Consider a magnetic disk packed with 32 surfaces. Each surface is divided into 128 tracks while 256 sectors per track. If the size of a sector is 1024 bytes, then what is the total capacity of the disk?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
@@ -3900,6 +4126,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) 2³⁰ bytes.** Capacity = surfaces × tracks per surface × sectors per track × bytes per sector = 32 × 128 × 256 × 1024 = 2³⁰ bytes = **1 GB**.
 
@@ -3931,6 +4158,7 @@
    - 2¹⁰ = 1 K, 2²⁰ = 1 M, 2³⁰ = 1 G, 2⁴⁰ = 1 T.
    - Data transfer rate = rotations per second × bytes per track (per head).
 
+   </blockquote>
    </details>
 
 5. **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -3943,6 +4171,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Blue Ray disk.** A Blu-ray disc holds **25 GB per layer** (50 GB dual-layer), while a DVD holds only **4.7 GB per layer**. So Blu-ray stores about five times more data than a DVD.
 
@@ -3967,6 +4196,7 @@
 
    - Shorter wavelength → smaller pits → more capacity.
 
+   </blockquote>
    </details>
 
 6. **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
@@ -3979,6 +4209,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Backing store.** *Backing store* is another name for secondary storage – hard disks, SSDs, tapes and optical discs that hold large amounts of data outside the CPU and main memory.
 
@@ -3999,6 +4230,7 @@
    - Properties: non-volatile, large capacity, cheaper per bit, slower than RAM.
    - The CPU cannot use it directly; data must first be loaded into RAM.
 
+   </blockquote>
    </details>
 
 7. **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
@@ -4011,6 +4243,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Seek time.** Seek time – the time to move the read/write head to the right track – is usually the largest part of disk access time, because it is a mechanical movement of the arm.
 
@@ -4038,6 +4271,7 @@
    - SCAN is the "elevator" algorithm.
    - SSDs have no seek time or rotational latency.
 
+   </blockquote>
    </details>
 
 8. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
@@ -4050,6 +4284,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Laser.** A compact disc (CD) is an *optical* disc. It is read by a laser beam that bounces off its shiny surface.
 
@@ -4074,6 +4309,7 @@
 
    - CD ≈ 700 MB, DVD 4.7 GB, Blu-ray 25 GB per layer.
 
+   </blockquote>
    </details>
 
 9. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
@@ -4086,6 +4322,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All of them.** Magnetic tape, hard disks and floppy disks all keep data permanently, so all three are storage devices.
 
@@ -4111,6 +4348,7 @@
    | CD / DVD / Blu-ray | Optical | Direct | 700 MB / 4.7 GB / 25 GB |
    | SSD, pen drive | Flash (electronic) | Direct | GBs to TBs |
 
+   </blockquote>
    </details>
 
 10. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
@@ -4123,6 +4361,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Both B and C.** A disk drive *reads* the data stored on the disk, and through that it lets a program be *loaded from the disk into main memory*.
 
@@ -4142,6 +4381,7 @@
    - Programs must be loaded into RAM before the CPU can run them; the CPU never runs code straight from the disk.
    - Disk access time = seek time + rotational latency + transfer time.
 
+   </blockquote>
    </details>
 
 11. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
@@ -4154,6 +4394,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All of them.** Removable hard disk cartridges, magneto-optical disks and flexible (floppy) disk cartridges can all be taken out of the drive and carried away, so all three are removable storage media.
 
@@ -4180,6 +4421,7 @@
 
    - Optical: CD/DVD/Blu-ray. Magnetic: floppy, tape, hard disk cartridge. Magneto-optical: MO disk. Flash: pen drive, SD card.
 
+   </blockquote>
    </details>
 
 12. **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
@@ -4192,6 +4434,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Formatted.** A new disk must be *formatted* before it can store data. Formatting prepares the disk's layout and creates a file system that the operating system can use.
 
@@ -4222,6 +4465,7 @@
    - A "quick format" only writes a new empty file system; a full format also checks every sector for bad blocks.
    - Formatting removes the file table, so the old data is no longer visible.
 
+   </blockquote>
    </details>
 
 13. **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
@@ -4234,6 +4478,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Sectors.** Each track of a hard disk is cut into small pieces called *sectors*. A sector is the smallest unit the disk can read or write.
 
@@ -4254,6 +4499,7 @@
    - Disk capacity = surfaces × tracks per surface × sectors per track × bytes per sector.
    - Disk access time = seek time (move head to the track) + rotational latency (wait for the sector) + transfer time.
 
+   </blockquote>
    </details>
 
 14. **Garbage collection is required in SSD, because:** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
@@ -4266,6 +4512,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) SSD cells must be erased before being written.** NAND flash, the memory inside an SSD, cannot overwrite old data in place. A cell must be erased first, and erasing works only on a whole block, so the SSD needs garbage collection to prepare empty blocks.
 
@@ -4283,6 +4530,7 @@
    - **Write amplification**: the SSD writes more data internally than the host asked for, because of garbage collection copies.
    - SSD has no moving parts, so there is no seek time or rotational latency.
 
+   </blockquote>
    </details>
 
 ## RAID & Storage Architecture (14)
@@ -4297,6 +4545,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) RAID 1.** RAID 1 writes exactly the same data to two (or more) disks. This copying is called *mirroring*, and it gives fault tolerance without any parity calculation.
 
@@ -4320,6 +4569,7 @@
    | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
    | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
 
+   </blockquote>
    </details>
 
 2. **A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -4332,6 +4582,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 4 TB.** RAID 10 keeps two copies of every block, so only half of the raw space is usable: (4 × 2 TB) / 2 = 4 TB.
 
@@ -4356,6 +4607,7 @@
    - RAID 6: (N - 2) × B, needs at least 4 disks
    - RAID 10 needs at least 4 disks and survives one failed disk in each mirror pair.
 
+   </blockquote>
    </details>
 
 3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
@@ -4368,6 +4620,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) RAID 5.** RAID 5 splits data into blocks across the disks (block-level striping) and spreads the parity blocks over all disks (distributed parity). It can survive the failure of any one disk.
 
@@ -4393,6 +4646,7 @@
 
    - RAID 2 = bit-level striping with Hamming code; RAID 3 = byte-level striping with a dedicated parity disk; RAID 4 = block-level striping with a dedicated parity disk.
 
+   </blockquote>
    </details>
 
 4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
@@ -4405,6 +4659,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring).** RAID 10 is a *nested* RAID level: it builds RAID 1 mirror pairs and then stripes data across those pairs with RAID 0.
 
@@ -4424,6 +4679,7 @@
    - **RAID 50** = RAID 5 sets striped together; **RAID 60** = RAID 6 sets striped together.
    - Usable space for RAID 10 = 50%; minimum disks = 4.
 
+   </blockquote>
    </details>
 
 5. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
@@ -4436,6 +4692,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RAID 1.** In RAID 1 every disk has a mirror copy, so when one disk fails the data is still complete on the other disk.
 
@@ -4461,6 +4718,7 @@
    | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
    | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
 
+   </blockquote>
    </details>
 
 6. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 213]*  
@@ -4473,6 +4731,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) RAID 0.** RAID 0 stripes data across all disks with no copy and no parity, so all disks read and write at the same time. It gives the highest speed, but if any one disk fails, all data is lost.
 
@@ -4498,6 +4757,7 @@
 
    - Fastest, no protection: **RAID 0**. Simplest protection: **RAID 1**. Best balance of space and protection: **RAID 5**.
 
+   </blockquote>
    </details>
 
 7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 217]*  
@@ -4510,6 +4770,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Block-level striping with distributed parity disks.** RAID 5 spreads data blocks across the disks and also spreads the parity blocks across all disks, instead of keeping them on one parity disk.
 
@@ -4535,6 +4796,7 @@
 
    - RAID 5 needs at least 3 disks; usable space = (N - 1) disks.
 
+   </blockquote>
    </details>
 
 8. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 214]*  
@@ -4547,6 +4809,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) RAID 5.** RAID 5 stores *parity* information spread over all disks. If one disk fails, its data is rebuilt from the remaining data and parity. This is the classic textbook answer for "recovery after one disk fails".
 
@@ -4570,6 +4833,7 @@
    | 6 | 2 failures | double distributed parity, min 4 disks |
    | 10 | 1 per mirror pair | mirror + stripe, min 4 disks |
 
+   </blockquote>
    </details>
 
 9. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
@@ -4582,6 +4846,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) RAID Level 1.** RAID 1 is *mirroring*: every disk has an identical copy, so the array holds a mirror of all the data.
 
@@ -4600,6 +4865,7 @@
    - RAID 1 usable capacity = 50%; minimum 2 disks.
    - *Duplexing* = mirroring where each disk also has its own controller, so even a controller failure is survived.
 
+   </blockquote>
    </details>
 
 10. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
@@ -4612,6 +4878,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) RAID-0.** RAID 0 stripes data over all disks and keeps no extra copy or parity, so every disk works in parallel and 100% of the space holds user data.
 
@@ -4630,6 +4897,7 @@
    - RAID 0 is used where speed matters and data can be re-created, for example video editing scratch disks.
    - RAID 0 is the only standard level with **no redundancy**, so some say it is "not really RAID".
 
+   </blockquote>
    </details>
 
 11. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
@@ -4642,6 +4910,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Using either data mirroring or parity.** RAID protects data by storing *redundant* (extra) information: either a full copy of the data (mirroring) or a calculated parity value that can rebuild lost data.
 
@@ -4659,6 +4928,7 @@
    - RAID 5 = single parity (1 failure); RAID 6 = double parity (2 failures).
    - RAID is **not a backup**: deleting a file or a virus attack affects all copies at once.
 
+   </blockquote>
    </details>
 
 12. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
@@ -4671,6 +4941,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) RAID 1+0.** The figure for this question is missing here, but the same exam question (repeated in this bank with its figure) shows two RAID 1 mirror pairs joined at the top by RAID 0 striping. A stripe of mirrors is RAID 1+0.
 
@@ -4690,6 +4961,7 @@
    - RAID 10 survives one failure in each mirror pair; RAID 01 loses a whole stripe set when one disk fails, so RAID 10 is more fault tolerant and rebuilds faster.
    - Both need at least 4 disks and give 50% usable space.
 
+   </blockquote>
    </details>
 
 13. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
@@ -4702,6 +4974,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Both a & b.** RAID improves performance by spreading reads and writes over many disks, and it was designed to cut cost by using many cheap disks instead of one large, expensive disk.
 
@@ -4721,6 +4994,7 @@
    - Three goals: performance (striping), reliability (mirroring/parity), lower cost (cheap disks).
    - Databases often use **RAID 10** for busy transaction data (fast writes) and **RAID 5/6** for read-mostly data.
 
+   </blockquote>
    </details>
 
 14. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
@@ -4745,6 +5019,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RAID 1+0.** Each pair of disks holds the same blocks (a RAID 1 mirror), and data is striped across the two pairs (RAID 0). Mirror first, then stripe = RAID 1+0.
 
@@ -4767,6 +5042,7 @@
    - RAID 10 survives one disk failure in each mirror pair; RAID 01 is weaker, because one failed disk takes its whole stripe set offline.
    - Both need at least 4 disks and give 50% usable capacity.
 
+   </blockquote>
    </details>
 
 ## Assembly Language & Machine Code (6)
@@ -4781,6 +5057,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) copies content of BX to AX.** In Intel 8086 assembly the format is `MOV destination, source`, so `MOV AX, BX` means AX ← BX.
 
@@ -4802,6 +5079,7 @@
    - Not allowed in 8086: memory-to-memory MOV (`MOV [SI], [DI]`), loading an immediate value straight into a segment register (`MOV DS, 1000h`), moving into CS, and mixing sizes (`MOV AX, BL`).
    - `XCHG AX, BX` swaps the two registers; MOV only copies.
 
+   </blockquote>
    </details>
 
 2. **In which addressing mode, the effective address of the operand is generated by adding a constant value to the contents of the register?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [nipu bhai mcq 254]*  
@@ -4814,6 +5092,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Index mode.** In index (also called *indexed* or *displacement*) addressing, the effective address is found by adding a constant written in the instruction to the contents of a register: EA = X + [R].
 
@@ -4836,6 +5115,7 @@
    | Base-indexed | EA = [base] + [index] (+ disp) | `MOV AX, [BX+SI+10]` |
    | PC-relative | EA = PC + offset | used by branch instructions |
 
+   </blockquote>
    </details>
 
 3. **Consider the following program fragment in assembly language:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)]*
@@ -4856,6 +5136,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ax = FFF6 h and cx = 0h.** CX = 0Ah = 10, so the loop body runs 10 times. AX goes from 0 down to -10, which is FFF6h in 16-bit two's complement, and LOOP leaves CX at 0.
 
@@ -4889,6 +5170,7 @@
    - `JCXZ` jumps if CX = 0 (used to skip a loop when the count is already 0).
    - If CX starts at 0, LOOP runs 65,536 times, because 0 - 1 wraps to FFFFh.
 
+   </blockquote>
    </details>
 
 4. **Consider the following program fragment in assembly language. After completing the loop, what are the values of the ax and cx registers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*
@@ -4909,6 +5191,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ax = FFF6h and cx = 0h.** CX = 0Ah = 10, so `dec ax` runs 10 times and AX goes from 0 to -10 = FFF6h. LOOP stops when CX reaches 0.
 
@@ -4941,6 +5224,7 @@
    - `DEC` changes SF, ZF, OF, AF, PF but **not CF**.
    - Starting with CX = 0 makes LOOP run 65,536 times (0 - 1 wraps to FFFFh); `JCXZ` is used to guard against that.
 
+   </blockquote>
    </details>
 
 5. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
@@ -4953,6 +5237,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) MOV AX, 1000.** The value 1000 is written inside the instruction itself, so the CPU gets the operand directly without any memory or register lookup. That is *immediate addressing*.
 
@@ -4974,6 +5259,7 @@
    - Based / indexed: `MOV AX, [BX+10]`, `MOV AX, [SI+10]`; based-indexed: `MOV AX, [BX+SI+10]`.
    - The destination can never be an immediate value (`MOV 1000, AX` is invalid).
 
+   </blockquote>
    </details>
 
 3.1. **Consider the following relation-**
@@ -5007,6 +5293,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Machine codes are in Binary & Mnemonic codes are in shorthand English.** Machine code is the pattern of 0s and 1s the CPU executes directly, while mnemonic codes are short English-like words (such as MOV, ADD, JMP) that stand for those binary patterns.
 
@@ -5023,6 +5310,7 @@
    - An instruction = **opcode** (what to do, e.g. MOV) + **operands** (what to work on, e.g. AX, BX).
    - Both machine code and assembly are **machine dependent** (each CPU family has its own instruction set).
 
+   </blockquote>
    </details>
 
 ## Interrupts & I/O (6)
@@ -5037,6 +5325,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Division by zero.** An *internal interrupt* (also called a *trap*) is caused by the program that the CPU is running, for example an illegal operation like dividing by zero. The other options come from hardware outside the running instruction.
 
@@ -5056,6 +5345,7 @@
    - In 8086, divide error is **type 0** interrupt; NMI (non-maskable, used for power failure / parity error) is **type 2**.
    - Maskable interrupts can be disabled (8086 INTR, controlled by the IF flag); NMI cannot.
 
+   </blockquote>
    </details>
 
 2. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
@@ -5068,6 +5358,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Interrupt caused by performing a divide-by-zero operation.** A divide-by-zero happens inside the CPU while it executes an instruction of the program, so it is an *internal interrupt* (also called a *trap*).
 
@@ -5086,6 +5377,7 @@
    - 8086 interrupt type 0 = divide error, type 1 = single step, type 2 = NMI, type 3 = breakpoint, type 4 = overflow (INTO).
    - An *exception* is the general name for internal events like traps, faults and aborts.
 
+   </blockquote>
    </details>
 
 3. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
@@ -5098,6 +5390,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 98%.** Each second, the printer causes 400 interrupts of 50 µs each, which is 20 ms (2%) of CPU time. So 100% - 2% = 98% of the CPU is free for other work.
 
@@ -5120,6 +5413,7 @@
    - **DMA** costs only one interrupt per *block*, so it is best for fast devices like disks.
    - 1 ms = 1000 µs; 1 s = 1,000,000 µs.
 
+   </blockquote>
    </details>
 
 4. **Which mode in 8255 PPI allows handshake I/O?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
@@ -5132,6 +5426,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Mode-1.** In the 8255 PPI, Mode 1 is called *strobed I/O* or *handshake I/O*: Port A and/or Port B transfer data while some Port C lines carry the handshake signals.
 
@@ -5156,6 +5451,7 @@
 
    - Control word bit D7 = 1 → I/O mode; D7 = 0 → BSR mode.
 
+   </blockquote>
    </details>
 
 5. **Direct Memory Access allows:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
@@ -5168,6 +5464,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) CPU to execute instructions while I/O transfers data directly to memory.** With *Direct Memory Access (DMA)*, a DMA controller moves data between an I/O device and main memory without the CPU copying each word, so the CPU is free to do other work.
 
@@ -5191,6 +5488,7 @@
    - Intel DMA controller chips: **8237** / 8257.
    - Best for fast block devices like disks and network cards.
 
+   </blockquote>
    </details>
 
 6. **Interrupt-driven I/O is preferred over polling because it:** *[49th Special BCS nipu bhai mcq 264], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
@@ -5203,6 +5501,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) reduces CPU idle time.** With interrupt-driven I/O the CPU keeps doing useful work and attends to the device only when the device raises an interrupt, instead of wasting time checking it again and again.
 
@@ -5223,6 +5522,7 @@
 
    - Downside of interrupts: each one costs a context save/restore (overhead), so for very fast data rates DMA is used instead.
 
+   </blockquote>
    </details>
 
 ## Intel 8085 & 8086 Microprocessors (3)
@@ -5237,6 +5537,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ESC.** The 8086 uses the *ESC (escape)* instruction to pass an instruction (opcode) and its memory operand to the 8087 math coprocessor.
 
@@ -5252,6 +5553,7 @@
    - 8087 has an 8-register stack, each register **80 bits** wide (ST0 to ST7).
    - Other Intel helper chips: 8089 (I/O processor), 8288 (bus controller), 8284 (clock generator), 8259 (interrupt controller), 8255 (PPI), 8237 (DMA).
 
+   </blockquote>
    </details>
 
 2. **Calculate the physical address in 8086 with segment and offset addresses 2000H and 0020H, respectively:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
@@ -5264,6 +5566,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 20020H.** The 8086 makes a 20-bit physical address as segment × 10H + offset, so 2000H × 10H + 0020H = 20000H + 0020H = 20020H.
 
@@ -5290,6 +5593,7 @@
    - Each segment is at most 64 KB (offset is 16 bits); a segment starts at an address divisible by 16 (a *paragraph* boundary).
    - Many segment:offset pairs can name the same physical address, e.g. 2002H:0000H = 20020H too.
 
+   </blockquote>
    </details>
 
 3. **After RESET, 8086 starts from memory location:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -5302,6 +5606,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) FFFF0H.** After a RESET, the 8086 loads CS = FFFFH and IP = 0000H, so it fetches its first instruction from physical address FFFF0H.
 
@@ -5333,6 +5638,7 @@
    | 8085 after RESET | PC = 0000H, so it starts at 0000H |
    | 80286 / 80386+ reset address | FFFFF0H / FFFFFFF0H |
 
+   </blockquote>
    </details>
 
 ## Addressing Modes & Instruction Formats (2)
@@ -5346,6 +5652,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** The three modes differ in *where the operand (the data) is*. In **immediate** addressing the data is inside the instruction itself, in **register** addressing it is in a CPU register, and in **direct** addressing the instruction gives the memory address where the data is stored.
 
@@ -5390,6 +5697,7 @@
    - Memory-to-memory `MOV` is not allowed in the 8086.
    - Other 8086 modes: register indirect `[BX]`, based `[BX+disp]`, indexed `[SI+disp]`, based-indexed `[BX+SI]`, based-indexed with displacement `[BX+SI+disp]`.
 
+   </blockquote>
    </details>
 
 2. **Which one is not an addressing mode?** *[49th Special BCS nipu bhai mcq 264], [49th Special BCS (Computer Science) nipu bhai mcq 833]*  
@@ -5402,6 +5710,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Sequential.** "Sequential" is not an addressing mode; it describes the normal order in which instructions run, not how an instruction finds its operand.
 
@@ -5431,6 +5740,7 @@
    - Indexed mode suits arrays; auto-increment/decrement suits stacks and loops.
    - 8085 has five modes: immediate, register, direct, register indirect, implied.
 
+   </blockquote>
    </details>
 
 ## Parallel Processing & Pipelining (1)
@@ -5445,6 +5755,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Pipeline.** In *instruction pipelining*, the steps of several instructions overlap in time, each instruction starting one stage after the previous one.
 
@@ -5470,4 +5781,5 @@
    - Fixes: forwarding/bypassing for data hazards, branch prediction for control hazards, inserting stalls ("bubbles").
    - Superscalar = several pipelines, so more than one instruction can be issued per cycle.
 
+   </blockquote>
    </details>

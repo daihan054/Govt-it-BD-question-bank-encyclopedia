@@ -21,6 +21,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Neural network.** A neural network is a computer system built to copy the way the human brain works, using many small connected units called *neurons*.
 
@@ -44,6 +45,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - The simplest neural network is the **perceptron** (Frank Rosenblatt, 1958).
    - Deep learning means a neural network with many hidden layers.
 
+   </blockquote>
    </details>
 
 2. **The two most fundamental concerns of AI researchers are:** *[nipu bhai mcq clouditorg exam]*  
@@ -56,6 +58,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Knowledge Representation and Search.** Almost every AI problem needs two things: a way to store what the system knows, and a way to search through possible solutions.
 
@@ -73,6 +76,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Search types: **uninformed** (blind) search such as BFS, DFS, uniform-cost; **informed** (heuristic) search such as greedy best-first, A*.
    - Early successful AI areas: heuristic search, knowledge representation and neural networks.
 
+   </blockquote>
    </details>
 
 3. **...... is a process of achieving a specific goal based on the given knowledge.** *[nipu bhai mcq clouditorg exam]*  
@@ -85,6 +89,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Planning.** In AI, *planning* means finding a sequence of actions that takes the system from its current state to a desired goal, using the knowledge it has about what each action does.
 
@@ -103,6 +108,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Forward (progression) planning** starts from the initial state; **backward (regression) planning** starts from the goal.
    - Partial-order planning does not fix the order of actions that do not depend on each other.
 
+   </blockquote>
    </details>
 
 4. **Which is not the commonly used programming language for AI?** *[nipu bhai mcq clouditorg exam]*  
@@ -115,6 +121,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) JavaScript.** PROLOG, LISP and Java are all well-known languages for building AI systems, while JavaScript is mainly a language for web pages and is not traditionally counted as an AI language.
 
@@ -141,6 +148,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | R | Statistics and data analysis |
    | Java | Weka, Deeplearning4j, large enterprise AI |
 
+   </blockquote>
    </details>
 
 5. **Who coined the term 'Artificial Intelligence' in 1956?** *[nipu bhai mcq clouditorg exam]*  
@@ -153,6 +161,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) John McCarthy.** John McCarthy introduced the term "Artificial Intelligence" for the Dartmouth Summer Research Project, held in 1956, which is seen as the birth of AI as a field.
 
@@ -174,6 +183,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Allen Newell & Herbert Simon | Logic Theorist, the first AI program (1956) |
    | Geoffrey Hinton | Backpropagation, "godfather of deep learning" |
 
+   </blockquote>
    </details>
 
 6. **The Turing Test is used to evaluate:** *[nipu bhai mcq clouditorg exam]*  
@@ -186,6 +196,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A machine's ability to exhibit human-like intelligent behaviour.** The Turing Test checks whether a machine can talk so much like a human that a person cannot tell it is a machine.
 
@@ -205,6 +216,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Chinese Room** argument (John Searle, 1980) is the famous criticism: passing the test does not prove real understanding.
    - **ELIZA** (1966) was an early chatbot that fooled some users.
 
+   </blockquote>
    </details>
 
 7. **In the A\* search algorithm, the evaluation function is:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -217,6 +229,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) f(n) = g(n) + h(n).** A* scores each node by adding the cost already paid to reach it and the estimated cost still needed to reach the goal.
 
@@ -245,6 +258,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Admissible heuristic → A* is **optimal**; A* is also **complete** on finite graphs.
    - Common heuristics on grids: **Manhattan distance** (4 directions), **Euclidean distance** (any direction).
 
+   </blockquote>
    </details>
 
 8. **Which programming languages are traditionally associated with Artificial Intelligence?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -257,6 +271,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) LISP and PROLOG.** These two languages were designed for symbolic AI, where a program works with symbols, facts and rules instead of only numbers.
 
@@ -281,6 +296,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - A PROLOG fact looks like `parent(karim, rahim).`; a rule uses `:-` meaning "if".
 
+   </blockquote>
    </details>
 
 9. **Minimax: a MAX root has three MIN children with leaf values [5,3], [6,9] and [1,2]. The value of the root is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -293,6 +309,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 6.** Each MIN node takes the smallest leaf below it (3, 6 and 1), and then the MAX root takes the largest of these, which is 6.
 
@@ -323,6 +340,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Alpha-beta pruning** gives the same answer as minimax but skips branches that cannot change the result. In the best case it cuts the time to **O(b^(d/2))**.
    - Alpha = best value MAX can guarantee so far; beta = best value MIN can guarantee so far; prune when alpha ≥ beta.
 
+   </blockquote>
    </details>
 
 10. **2% of people have a disease. A test has 95% sensitivity and a 4% false-positive rate. P(disease | positive test) is approximately** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -335,6 +353,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 32.6%.** By Bayes' theorem, only about one in three people who test positive actually have the disease, because the disease is rare and false positives are common.
 
@@ -372,6 +391,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - The rarer the disease, the lower the posterior, even with a good test.
    - **Naive Bayes** classifiers use this theorem.
 
+   </blockquote>
    </details>
 
 11. **Which of the following are valid Machine Learning algorithms?** *[nipu bhai mcq 692], [nipu bhai mcq 698]*  
@@ -384,6 +404,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Linear Regression, K-Means Clustering and Naive Bayes are all standard machine learning algorithms; they just belong to different types of learning.
 
@@ -409,6 +430,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - Despite its name, **logistic regression** is a *classification* algorithm.
 
+   </blockquote>
    </details>
 
 12. **Which learning type uses labeled input-output pairs?** *[nipu bhai mcq 693], [nipu bhai mcq 699]*  
@@ -421,6 +443,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Supervised learning.** Supervised learning trains a model on **labelled data**, meaning every input comes with the correct output, so the model learns the mapping from input to output.
 
@@ -443,6 +466,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - Classification output = category (discrete); regression output = number (continuous).
 
+   </blockquote>
    </details>
 
 13. **A self-driving car learning through rewards and penalties uses:** *[nipu bhai mcq 693], [nipu bhai mcq 699]*  
@@ -455,6 +479,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Reinforcement learning.** Learning by trial and error, where good actions earn rewards and bad actions earn penalties, is exactly what reinforcement learning (RL) does.
 
@@ -473,6 +498,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Exploration** = trying new actions; **exploitation** = using the best known action.
    - Famous use: **AlphaGo** (game of Go), robotics, game-playing agents, self-driving cars.
 
+   </blockquote>
    </details>
 
 14. **Principal Component Analysis (PCA) is used for:** *[nipu bhai mcq 694], [nipu bhai mcq 699]*  
@@ -485,6 +511,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Dimensionality reduction.** PCA reduces the number of features (columns) in a dataset while keeping as much of the important information as possible.
 
@@ -503,6 +530,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Data should be **standardised** (scaled) before PCA.
    - Other dimensionality reduction methods: **LDA** (supervised), **t-SNE** (for visualisation), autoencoders.
 
+   </blockquote>
    </details>
 
 15. **Max pooling layers in CNN are primarily used to:** *[nipu bhai mcq 694], [nipu bhai mcq 700]*  
@@ -515,6 +543,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Reduce spatial dimensions and computation.** Max pooling shrinks the width and height of a feature map by keeping only the largest value in each small window.
 
@@ -547,6 +576,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - Output size = (n − f) / s + 1, where n = input size, f = window size, s = stride.
 
+   </blockquote>
    </details>
 
 16. **Over fitting occurs when:** *[nipu bhai mcq 694], [nipu bhai mcq 700]*  
@@ -559,6 +589,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The model captures noise and performs poorly on unseen data.** An overfitted model memorises the training data, including its random noise, so it scores very well on training data but badly on new data.
 
@@ -581,6 +612,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - **Dropout** randomly switches off neurons during training to stop a neural network from overfitting.
 
+   </blockquote>
    </details>
 
 17. **In a confusion matrix, precision measures:** *[nipu bhai mcq 695], [nipu bhai mcq 700]*  
@@ -593,6 +625,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The proportion of predicted positives that are correct.** Precision = TP / (TP + FP): out of everything the model called positive, how many really were positive.
 
@@ -624,6 +657,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - FP = **Type I error**; FN = **Type II error**.
    - Recall matters most when missing a positive is dangerous (for example, cancer screening).
 
+   </blockquote>
    </details>
 
 18. **Which technique balances imbalanced datasets by generating synthetic samples?** *[nipu bhai mcq 695], [nipu bhai mcq 700]*  
@@ -636,6 +670,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SMOTE (Synthetic Minority Over-sampling Technique).** SMOTE balances a dataset by creating new, artificial examples of the minority class.
 
@@ -666,6 +701,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - On imbalanced data, accuracy is misleading; use precision, recall, F1-score or ROC-AUC.
    - Apply SMOTE only to the **training** set, never to the test set.
 
+   </blockquote>
    </details>
 
 19. **LIME explains model predictions by:** *[nipu bhai mcq 695], [nipu bhai mcq 700]*  
@@ -678,6 +714,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Creating a simple interpretable model around a single prediction.** LIME explains one prediction at a time by fitting a simple model, such as a small linear model, that copies the complex model's behaviour only near that one data point.
 
@@ -704,6 +741,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Grad-CAM | Heatmap of important image regions in a CNN |
    | Decision tree | Interpretable by design (if-then rules) |
 
+   </blockquote>
    </details>
 
 20. **Grad-CAM is mainly used for:** *[nipu bhai mcq 695], [nipu bhai mcq 701]*  
@@ -716,6 +754,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Highlighting important regions in images in deep learning models.** Grad-CAM draws a heatmap over an image to show which parts made a CNN choose its answer.
 
@@ -739,6 +778,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - It is **model-specific** (for CNNs), while LIME and SHAP are **model-agnostic**.
    - Limitation: the heatmap is coarse (low resolution).
 
+   </blockquote>
    </details>
 
 21. **Which metric is the harmonic mean of precision and recall?** *[nipu bhai mcq 695], [nipu bhai mcq 701]*  
@@ -751,6 +791,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) F1-score.** The F1-score is the harmonic mean of precision and recall, so it is high only when both of them are high.
 
@@ -772,6 +813,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **F-beta score** gives recall β times as much importance as precision (F2 favours recall, F0.5 favours precision).
    - On imbalanced data, prefer **F1, precision, recall, ROC-AUC** over plain accuracy.
 
+   </blockquote>
    </details>
 
 22. **Which type of AI learning combines a small amount of labeled data with large unlabeled data?** *[nipu bhai mcq 696], [nipu bhai mcq 701]*  
@@ -784,6 +826,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Semi-supervised learning.** Semi-supervised learning trains on a small set of labelled examples together with a large set of unlabelled ones.
 
@@ -807,6 +850,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Semi-supervised methods: self-training, co-training, label propagation, some GAN-based methods.
    - Uses: speech recognition, web page classification, medical imaging.
 
+   </blockquote>
    </details>
 
 23. **Pretrained models are used because they:** *[nipu bhai mcq 696], [nipu bhai mcq 701]*  
@@ -819,6 +863,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Reduce training time and require less data.** A pretrained model has already learned useful features from a huge dataset, so we only need to adjust it for our task instead of training from scratch.
 
@@ -841,6 +886,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Fine-tuning**: unfreeze some layers and retrain them with a small learning rate.
    - Small, similar dataset → freeze more; large or different dataset → fine-tune more.
 
+   </blockquote>
    </details>
 
 24. **Which is considered the branch of Artificial Intelligence?** *[nipu bhai mcq 697], [nipu bhai mcq 689]*  
@@ -853,6 +899,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Machine Learning.** Machine Learning (ML) is a core branch of AI in which computers learn patterns from data and improve with experience, without being given every rule explicitly.
 
@@ -870,6 +917,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Main branches of AI: Machine Learning, Deep Learning, **Natural Language Processing (NLP)**, **Computer Vision**, **Robotics**, **Expert Systems**, **Fuzzy Logic**, **Neural Networks**.
    - Term "Machine Learning" was coined by **Arthur Samuel** (1959), known for his checkers-playing program.
 
+   </blockquote>
    </details>
 
 25. **Customer segmentation without labeled data is an example of:** *[nipu bhai mcq 699], [nipu bhai mcq 693]*  
@@ -882,6 +930,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Unsupervised learning.** Grouping customers when there are no labels is a **clustering** task, and clustering is a type of unsupervised learning.
 
@@ -904,6 +953,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - In K-Means, *k* (number of clusters) must be chosen in advance, often with the **elbow method**.
 
+   </blockquote>
    </details>
 
 26. **Which algorithm is commonly used for image classification in supervised learning?** *[nipu bhai mcq 699], [nipu bhai mcq 693]*  
@@ -916,6 +966,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) k-Nearest Neighbors (k-NN).** k-NN is a classic supervised classification algorithm and the standard first example of an image classifier: it labels a new image with the class of the most similar training images.
 
@@ -934,6 +985,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Classification algorithms: logistic regression, k-NN, decision tree, random forest, SVM, Naive Bayes.
    - Modern image classification mostly uses **CNNs** (deep learning).
 
+   </blockquote>
    </details>
 
 27. **Which of the following is a reinforcement learning algorithm?** *[nipu bhai mcq 699], [nipu bhai mcq 693]*  
@@ -946,6 +998,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Q-Learning.** Q-Learning is a reinforcement learning algorithm in which an agent learns, by trial and error, how good each action is in each state.
 
@@ -972,6 +1025,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - The update rule is based on the **Bellman equation**.
    - **Epsilon-greedy**: pick a random action with probability ε (explore), otherwise the best action (exploit).
 
+   </blockquote>
    </details>
 
 28. **Which of the following is a generative AI application?** *[nipu bhai mcq 700], [nipu bhai mcq 694]*  
@@ -984,6 +1038,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ChatGPT.** ChatGPT is a generative AI application because it creates new content, here human-like text, from a prompt.
 
@@ -1009,6 +1064,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Generative model types: **GAN** (generator vs discriminator), **VAE** (variational autoencoder), **transformer**, **diffusion models**.
    - ChatGPT was released by **OpenAI** in November 2022; GPT = Generative Pre-trained Transformer.
 
+   </blockquote>
    </details>
 
 29. **Decision trees are considered interpretable because:** *[nipu bhai mcq 701], [nipu bhai mcq 695]*  
@@ -1021,6 +1077,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) They split data into branches using simple if-then-else rules.** A person can follow the path from the root to a leaf and see exactly which conditions led to the decision.
 
@@ -1046,6 +1103,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Main weakness: deep trees **overfit**; fixed by **pruning** or limiting depth.
    - Random forest = many trees + majority vote; more accurate but less interpretable.
 
+   </blockquote>
    </details>
 
 30. **Explainable AI (XAI) helps in:** *[nipu bhai mcq 701], [nipu bhai mcq 696]*  
@@ -1058,6 +1116,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Making black-box models more transparent and interpretable.** Explainable AI (XAI) gives methods that show *why* a model made a decision, so people can understand and trust it.
 
@@ -1082,6 +1141,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Interpretable by design** (white-box) models: decision trees, linear regression, rule-based systems.
    - **Model-agnostic** methods (LIME, SHAP) work with any model; **model-specific** ones (Grad-CAM) need a particular kind of model.
 
+   </blockquote>
    </details>
 
 31. **Which of the following produces hypotheses that are easy to read for humans?** *[nipu bhai mcq 702]*  
@@ -1094,6 +1154,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ILP.** Inductive Logic Programming (ILP) learns its result as a set of logic rules, and logic rules read almost like plain sentences, so a human can read and check them.
 
@@ -1122,6 +1183,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | First-order (predicate) logic | Adds objects, predicates, variables and quantifiers (∀, ∃) |
    | Prolog | Logic programming language used to write ILP rules |
 
+   </blockquote>
    </details>
 
 32. **Which ML type uses labeled training data?** *[nipu bhai mcq 765]*  
@@ -1134,6 +1196,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Supervised learning.** In supervised learning, every training example comes with the correct answer, called a *label*.
 
@@ -1159,6 +1222,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Semi-supervised | Small labeled + large unlabeled | Text and image labeling at scale |
    | Reinforcement | Rewards from an environment | Game playing, robots; Q-learning |
 
+   </blockquote>
    </details>
 
 33. **What is the primary goal of Artificial Intelligence?** *[nipu bhai mcq 689], [nipu bhai mcq 692], [nipu bhai mcq 699]*  
@@ -1171,6 +1235,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) To develop systems that simulate human intelligence processes.** AI tries to build computer systems that can do things which normally need a human mind, such as learning, reasoning and solving problems.
 
@@ -1194,6 +1259,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Types of AI by capability: **Narrow (Weak) AI** → one task only, e.g. Siri; **General (Strong) AI** → human-level thinking on any task; **Super AI** → smarter than humans (still a theory).
    - Main sub-fields: Machine Learning, Natural Language Processing (NLP), Computer Vision, Robotics, Expert Systems.
 
+   </blockquote>
    </details>
 
 34. **What is meant by Artificial Intelligence?** *[nipu bhai mcq 689], [nipu bhai mcq 697]*  
@@ -1206,6 +1272,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A field aiming to develop intelligent machines.** Artificial Intelligence is the part of computer science that builds machines which can think, learn and act intelligently.
 
@@ -1225,6 +1292,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Weak (Narrow) AI** does one specific task; **Strong (General) AI** would think like a human on any task.
    - Early AI languages: **LISP** (McCarthy, 1958) and **PROLOG** (logic programming). Today **Python** is the most used.
 
+   </blockquote>
    </details>
 
 35. **What is the main aim of Artificial Intelligence?** *[nipu bhai mcq 690], [nipu bhai mcq 697]*  
@@ -1237,6 +1305,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) To explain different sorts of intelligence.** In the quiz banks this question comes from, the *scientific* aim of AI is to understand and explain the many kinds of intelligence, so that machines can copy them.
 
@@ -1259,6 +1328,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Other common goals: build expert systems, add human intelligence to machines, learn from data.
    - **What is AI?** → "A field aiming to develop intelligent machines" / "making a machine intelligent".
 
+   </blockquote>
    </details>
 
 36. **Artificial Intelligence is classified into ____ category processes.** *[nipu bhai mcq 690], [nipu bhai mcq 697]*  
@@ -1271,6 +1341,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3.** The quiz banks group the processes of AI into three categories: **sensing**, **reasoning** and **acting**.
 
@@ -1297,6 +1368,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Agent types (Russell–Norvig) | 5 | Simple reflex, model-based, goal-based, utility-based, learning |
    | Quantifiers in FOL | 2 | Universal (∀), existential (∃) |
 
+   </blockquote>
    </details>
 
 37. **Which of the following are the proposition symbols in Artificial Intelligence?** *[nipu bhai mcq 690], [nipu bhai mcq 697]*  
@@ -1309,6 +1381,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) true and false.** In propositional logic, *True* and *False* are the two fixed proposition symbols, and every proposition must have one of these two values.
 
@@ -1333,6 +1406,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - A question ("Where is Rahim?") or a command is **not** a proposition, because it is neither true nor false.
    - Propositional logic cannot use variables or "for all"; for that we need **first-order (predicate) logic**.
 
+   </blockquote>
    </details>
 
 38. **____ is a component of AI.** *[nipu bhai mcq 690], [nipu bhai mcq 697]*  
@@ -1345,6 +1419,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Learning.** Learning is one of the main components of AI, because it lets a system get better from data and experience instead of being programmed for every case.
 
@@ -1364,6 +1439,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Perception**: getting information from the world through sensors (vision, hearing).
    - **Language understanding**: understanding and producing human language (NLP).
 
+   </blockquote>
    </details>
 
 39. **____ was originally called ‘the Imitation game’.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -1376,6 +1452,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) The Turing Test.** Alan Turing described his test in 1950 as the "Imitation Game", and today we call it the Turing Test.
 
@@ -1399,6 +1476,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Father of AI | John McCarthy (term "AI", 1956) |
    | Father of computer science / theoretical CS | Alan Turing |
 
+   </blockquote>
    </details>
 
 40. **____ are the compositions for Artificial Intelligence Agents.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -1411,6 +1489,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both Program and Architecture.** In AI an agent is made of two parts, written as the formula **Agent = Architecture + Program**.
 
@@ -1435,6 +1514,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **PEAS** describes an agent's task: **P**erformance measure, **E**nvironment, **A**ctuators, **S**ensors.
    - A **rational agent** chooses the action that is expected to give the best performance measure.
 
+   </blockquote>
    </details>
 
 41. **____ is an example of an Artificial Intelligence Agent.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -1447,6 +1527,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** A human, an autonomous spacecraft and a robot all sense their environment and act on it, so each one fits the definition of an agent.
 
@@ -1471,6 +1552,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - A **web crawler** and a **thermostat** are also common examples of agents.
 
+   </blockquote>
    </details>
 
 42. **Who is known as the inventor of Artificial Intelligence?** *[nipu bhai mcq 697], [nipu bhai mcq 689]*  
@@ -1483,6 +1565,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) John McCarthy.** John McCarthy coined the term "Artificial Intelligence" in 1956 and is known as the father of AI.
 
@@ -1505,6 +1588,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Geoffrey Hinton | "Godfather of deep learning", backpropagation |
    | Frank Rosenblatt | Perceptron (1958) |
 
+   </blockquote>
    </details>
 
 43. **____ is the common language for AI.** *[nipu bhai mcq 697], [nipu bhai mcq 690]*  
@@ -1517,6 +1601,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Python.** Today Python is the most widely used language for AI and machine learning, because it is simple and has strong AI libraries.
 
@@ -1545,6 +1630,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | R | Statistics and data analysis |
    | Perl, PHP | Not AI languages; scripting / web |
 
+   </blockquote>
    </details>
 
 44. **Which of the following is not the commonly used  programming language for Artificial Intelligence?** *[nipu bhai mcq 701]*  
@@ -1557,6 +1643,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Perl.** Perl is a general-purpose scripting language used mainly for text processing and system tasks, so it is not a common AI language.
 
@@ -1579,6 +1666,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - LISP is a *functional* language; PROLOG is a *logic (declarative)* language.
    - Expert system shells were often written in LISP or PROLOG.
 
+   </blockquote>
    </details>
 
 45. **What is the name of the Artificial Intelligence system developed by Daniel Bobrow?** *[nipu bhai mcq 702]*  
@@ -1591,6 +1679,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) system known as STUDENT.** Daniel Bobrow wrote STUDENT in 1964 at MIT as his PhD thesis; it could read and solve algebra word problems written in English.
 
@@ -1613,6 +1702,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | DENDRAL | Feigenbaum and others | First expert system; chemistry |
    | Logic Theorist | Newell and Simon (1956) | Proved math theorems; often called the first AI program |
 
+   </blockquote>
    </details>
 
 46. **On which of the following approach A basic line following robot is based?** *[nipu bhai mcq 702]*  
@@ -1625,6 +1715,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Weak approach.** A basic line-following robot does one narrow task by following fixed sensor rules, so it belongs to the *weak AI* approach.
 
@@ -1647,6 +1738,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Applied AI | Build useful commercial smart systems | Expert systems, security systems |
    | Cognitive AI | Use computers to test theories of the human mind | Models of memory and learning |
 
+   </blockquote>
    </details>
 
 47. **Artificial Intelligence has evolved extremely in all the fields except for ________** *[nipu bhai mcq 702]*  
@@ -1659,6 +1751,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** The standard MCQ answer says AI had not yet fully mastered any of the three listed tasks, so all three are the "except" fields.
 
@@ -1680,6 +1773,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Areas called "not done yet" in old MCQs: robust natural language understanding, real-time planning in dynamic worlds, web mining.
    - **NLP** = Natural Language Processing; the hardest part is understanding meaning and context.
 
+   </blockquote>
    </details>
 
 48. **Which of the following is an expansion of Artificial Intelligence application?** *[nipu bhai mcq 702]*  
@@ -1692,6 +1786,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** Game playing, planning and scheduling, and diagnosis are all well-known application areas of AI.
 
@@ -1716,6 +1811,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Computer vision | Face recognition, self-driving cars |
    | Robotics | Industrial robots, robot vacuum cleaners |
 
+   </blockquote>
    </details>
 
 49. **What is the name of Artificial Intelligence which allows machines to handle vague information with a deftness that mimics human intuition?** *[nipu bhai mcq 702]*  
@@ -1728,6 +1824,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Fuzzy logic.** Fuzzy logic lets a machine handle vague ideas like "warm" or "a little fast" by using degrees of truth, much like human intuition.
 
@@ -1751,6 +1848,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Steps | Fuzzification → rule evaluation (inference) → defuzzification |
    | Uses | Washing machines, AC, cameras, ABS brakes, train control |
 
+   </blockquote>
    </details>
 
 50. **What is the total number of quantification available in artificial intelligence?** *[nipu bhai mcq 702]*  
@@ -1763,6 +1861,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2.** First-order logic, which AI uses to represent knowledge, has two quantifiers: the **universal quantifier (∀)** and the **existential quantifier (∃)**.
 
@@ -1786,6 +1885,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Two quantifiers of the same type can swap places; ∀ and ∃ mixed together cannot.
    - Propositional logic has **no** quantifiers; that is the main thing FOL adds.
 
+   </blockquote>
    </details>
 
 51. **In case a machine is capable of changing its course of action based on the external environment without any external help then the machine is called ____.** *[nipu bhai mcq 689], [nipu bhai mcq 697]*  
@@ -1798,6 +1898,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Intelligent.** A machine that changes its course of action by itself, based on what it senses around it, is called an intelligent machine.
 
@@ -1816,6 +1917,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Intelligent agent** properties: perceives the environment, acts autonomously, learns, works toward goals.
    - Example adaptive behaviour: a robot vacuum that turns when it bumps a wall; a self-driving car that brakes for a pedestrian.
 
+   </blockquote>
    </details>
 
 52. **____ is considered a type of artificial intelligence agent.** *[nipu bhai mcq 690], [nipu bhai mcq 697]*  
@@ -1828,6 +1930,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Simple reflex, learning and goal-based agents are all standard types of AI agents.
 
@@ -1853,6 +1956,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Utility-based | Yes | Picks the action with the highest utility |
    | Learning | Yes | Learning element, critic, performance element, problem generator |
 
+   </blockquote>
    </details>
 
 53. **AI agent can interact with its environment by using ____.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -1865,6 +1969,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) sensors and perceivers.** An agent needs one part to take in information and another part to act; among these options, "sensors and perceivers" is the pair the answer key accepts.
 
@@ -1891,6 +1996,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Percept** = one input at a moment; **percept sequence** = the full history of inputs.
    - Human agent: eyes/ears are sensors; hands/legs are actuators.
 
+   </blockquote>
    </details>
 
 54. **There are ____ types of observing environments?** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -1903,6 +2009,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.** By how much the agent can see, environments are of two types: **fully observable** and **partially observable**.
 
@@ -1928,6 +2035,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | States | Discrete / Continuous | Chess / Taxi driving |
    | Agents | Single-agent / Multi-agent | Crossword / Chess |
 
+   </blockquote>
    </details>
 
 55. **____ environment is considered strategic.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -1940,6 +2048,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Deterministic.** A strategic environment is a deterministic environment in which the only uncertainty comes from what *other agents* do.
 
@@ -1963,6 +2072,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Competitive multi-agent | Agents work against each other | Chess |
    | Cooperative multi-agent | Agents work together | Taxis avoiding collisions |
 
+   </blockquote>
    </details>
 
 56. **Which of the following is the function of an AI Agent?** *[nipu bhai mcq 692], [nipu bhai mcq 698]*  
@@ -1975,6 +2085,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) To map the percept sequence to an action.** The job of an AI agent is to look at everything it has perceived so far and choose an action; this mapping is called the **agent function**.
 
@@ -1997,6 +2108,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - An agent works in the cycle **perceive → think → act**.
    - A **rational agent** picks, for each percept sequence, the action expected to maximise its performance measure.
 
+   </blockquote>
    </details>
 
 57. **Which type of AI agent acts only on the current percept without considering the past?** *[nipu bhai mcq 693], [nipu bhai mcq 699]*  
@@ -2009,6 +2121,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Simple reflex agent.** A simple reflex agent looks only at what it senses right now and ignores all past percepts.
 
@@ -2029,6 +2142,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Weakness: needs a fully observable environment; can loop forever when it cannot see everything.
    - Fix: add memory → **model-based reflex agent**.
 
+   </blockquote>
    </details>
 
 58. **A GPS navigation system is an example of which type of AI agent?** *[nipu bhai mcq 693], [nipu bhai mcq 699]*  
@@ -2041,6 +2155,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Goal-based agent.** A GPS navigation system has a clear goal — the destination — and plans a sequence of turns to reach it, which is exactly how a goal-based agent works.
 
@@ -2064,6 +2179,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Utility-based | Route chooser that minimises time/cost, trading agent |
    | Learning | Spam filter, recommendation system that improves with feedback |
 
+   </blockquote>
    </details>
 
 59. **In AI, which of the following is an example of a model-based agent?** *[nipu bhai mcq 695], [nipu bhai mcq 701]*  
@@ -2076,6 +2192,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Robot vacuum cleaner.** A robot vacuum keeps an internal map of the room and remembers which parts it has already cleaned, so it is a model-based agent.
 
@@ -2097,6 +2214,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Its model answers two questions: *How does the world evolve?* and *What do my actions do?*
    - Other examples: a self-driving car tracking nearby cars it cannot currently see.
 
+   </blockquote>
    </details>
 
 60. **Which of the following is an example of artificial intelligent agent/agents?** *[nipu bhai mcq 702]*  
@@ -2109,6 +2227,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** An autonomous spacecraft, a human and a robot each sense their surroundings and act on them, so all three are agents.
 
@@ -2129,6 +2248,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Intelligent agent** = an agent that acts autonomously and rationally to reach its goals.
    - **PEAS** for a robot vacuum: Performance = cleanliness; Environment = room; Actuators = wheels, brushes; Sensors = camera, dirt sensor, bump sensor.
 
+   </blockquote>
    </details>
 
 61. **On which approach the face recognition system is based?** *[nipu bhai mcq 690], [nipu bhai mcq 698]*  
@@ -2141,6 +2261,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Applied AI Approach.** A face recognition system is a practical, commercial "smart" product, and building such products is the goal of *applied AI*.
 
@@ -2161,6 +2282,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Applied AI | Commercial, practical "smart" systems | Face recognition, expert systems |
    | Cognitive simulation | Test theories of the human mind | Models of memory and face recognition |
 
+   </blockquote>
    </details>
 
 62. **____ is considered the expansion of Artificial intelligence applications.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -2173,6 +2295,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Planning and scheduling, diagnosis and game playing are all well-known areas where AI applications have grown.
 
@@ -2199,6 +2322,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Natural language processing | Machine translation, chatbots |
    | Vision and robotics | Self-driving cars, face recognition |
 
+   </blockquote>
    </details>
 
 63. **Which of the following are valid 3D image processing techniques?** *[nipu bhai mcq 692], [nipu bhai mcq 698]*  
@@ -2211,6 +2335,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Motion, texture and contour are all cues a vision system uses to recover 3D shape from 2D images.
 
@@ -2236,6 +2361,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Shading | One image | Brightness changes show surface curve |
    | Contour | One image | Outline shape shows 3D form |
 
+   </blockquote>
    </details>
 
 64. **____ is not an application of AI.** *[nipu bhai mcq 697], [nipu bhai mcq 690]*  
@@ -2248,6 +2374,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Database Management System.** A DBMS stores and fetches data by fixed rules, so it is ordinary software, not an AI application.
 
@@ -2267,6 +2394,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Not AI by themselves: DBMS, word processors, spreadsheet formulas, compilers, plain calculators.
    - Tip: if a tool only follows fixed, exact rules and never learns or reasons, it is usually *not* AI.
 
+   </blockquote>
    </details>
 
 65. **The recognition system in AI is of how many types?** *[nipu bhai mcq 698], [nipu bhai mcq 691]*  
@@ -2279,6 +2407,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 3.** MCQ sources list three types of recognition systems in AI: content-based image retrieval, biometric identification and handwriting recognition.
 
@@ -2304,6 +2433,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - All three are part of **pattern recognition**, a field of AI and machine learning.
 
+   </blockquote>
    </details>
 
 66. **Which of the following is NOT a common AI application?** *[nipu bhai mcq 699], [nipu bhai mcq 693]*  
@@ -2316,6 +2446,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Spreadsheet calculations.** A spreadsheet formula only does exact arithmetic that the user writes, so it needs no artificial intelligence.
 
@@ -2342,6 +2473,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - Not AI: spreadsheet formulas, DBMS, calculators, simple word processing.
 
+   </blockquote>
    </details>
 
 67. **Which AI concept is focused on analyzing and generating human language?** *[nipu bhai mcq 701]*  
@@ -2354,6 +2486,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Natural Language Processing (NLP).** NLP is the branch of AI whose whole job is to analyse (understand) and generate human language.
 
@@ -2374,6 +2507,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Steps of NLP: lexical analysis, syntactic analysis (parsing), semantic analysis, discourse integration, pragmatic analysis.
    - Examples: Google Translate, Siri, Alexa, ChatGPT, spam filters.
 
+   </blockquote>
    </details>
 
 68. **What is the function of the system Student?** *[nipu bhai mcq 702]*  
@@ -2386,6 +2520,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) system which can read and solve algebra word problems.** STUDENT read algebra word problems written in English and then solved them.
 
@@ -2413,6 +2548,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | SHRDLU | Winograd, 1970 | Understood commands about a blocks world |
    | MYCIN | Shortliffe, 1970s | Expert system for blood infections |
 
+   </blockquote>
    </details>
 
 69. **Which of the following is not an application of artificial intelligence?** *[nipu bhai mcq 702]*  
@@ -2425,6 +2561,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) DBMS.** A DBMS only stores and manages data by fixed rules, so it is not an application of AI.
 
@@ -2442,6 +2579,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Not AI by themselves: DBMS, spreadsheet calculations, compilers, simple calculators.
    - LIDAR measures distance with laser light; RADAR uses radio waves; SONAR uses sound waves.
 
+   </blockquote>
    </details>
 
 70. **What is Machine Translation?** *[nipu bhai mcq 703]*  
@@ -2454,6 +2592,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Converts one human language to another.** Machine Translation (MT) uses a computer to translate text or speech from one natural language to another, for example English to Bangla.
 
@@ -2479,6 +2618,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Assembler | Assembly language to machine code |
    | Speech recognition | Spoken words to text |
 
+   </blockquote>
    </details>
 
 71. **Which of the following includes major tasks of NLP?** *[nipu bhai mcq 703]*  
@@ -2491,6 +2631,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** Automatic summarization, discourse analysis and machine translation are all standard major tasks of NLP.
 
@@ -2518,6 +2659,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Speech recognition | Turns speech into text |
    | Question answering | Answers questions from text |
 
+   </blockquote>
    </details>
 
 72. **Transfer learning in deep learning:** *[nipu bhai mcq 694], [nipu bhai mcq 700]*  
@@ -2530,6 +2672,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Reuses knowledge from a pretrained model for a related task.** Transfer learning takes a model already trained on a big dataset and adapts it to a new, related task.
 
@@ -2552,6 +2695,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Fine-tuning** = continuing to train a pretrained model on new data.
    - **Negative transfer** = when the old task is too different and transfer makes results worse.
 
+   </blockquote>
    </details>
 
 73. **SHAP values are based on:** *[nipu bhai mcq 695], [nipu bhai mcq 701]*  
@@ -2564,6 +2708,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Game theory.** SHAP values come from the *Shapley value*, an idea from cooperative game theory for sharing a reward fairly among players.
 
@@ -2590,6 +2735,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | LIME | Simple surrogate model around one prediction | Local |
    | Feature importance | Drop in accuracy when a feature is shuffled | Global |
 
+   </blockquote>
    </details>
 
 74. **Which of the following deep learning algorithms is used for generating new data?** *[nipu bhai mcq 696], [nipu bhai mcq 701]*  
@@ -2602,6 +2748,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) GAN.** A Generative Adversarial Network is built to create new, realistic data such as images.
 
@@ -2631,6 +2778,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - GAN types: DCGAN, Conditional GAN, CycleGAN, StyleGAN, SRGAN (super resolution).
 
+   </blockquote>
    </details>
 
 75. **Which deep learning model is most suitable for sequential data like text or speech?** *[nipu bhai mcq 699], [nipu bhai mcq 694]*  
@@ -2643,6 +2791,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RNN.** A Recurrent Neural Network has a memory (hidden state) that carries information from earlier steps, so it suits sequential data like text and speech.
 
@@ -2668,6 +2817,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - LSTM gates: input, forget, output. GRU gates: update, reset.
    - RNNs are trained with **Backpropagation Through Time (BPTT)**.
 
+   </blockquote>
    </details>
 
 76. **Which of the following best describes a Convolutional Neural Network (CNN)?** *[nipu bhai mcq 700], [nipu bhai mcq 694]*  
@@ -2680,6 +2830,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Automatically extracts hierarchical features from grid-like data.** A CNN learns features by itself from data arranged in a grid, such as the pixels of an image.
 
@@ -2707,6 +2858,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Famous CNNs: LeNet-5 (Yann LeCun), AlexNet (2012), VGG, ResNet, Inception.
    - Key ideas: **local connections** and **weight sharing**, so CNNs need far fewer weights than fully connected networks.
 
+   </blockquote>
    </details>
 
 77. **The activation function ReLU in CNN is used to:** *[nipu bhai mcq 700], [nipu bhai mcq 694]*  
@@ -2719,6 +2871,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Introduce non-linearity.** ReLU bends the straight-line output of a layer, so the CNN can learn complex, non-linear patterns.
 
@@ -2748,6 +2901,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Tanh | Range (-1, 1) | Zero-centred |
    | Softmax | Probabilities that sum to 1 | Multi-class output layer |
 
+   </blockquote>
    </details>
 
 78. **Which type of Generative AI model works by starting with random noise and gradually refining it into realistic images?** *[nipu bhai mcq 701]*  
@@ -2760,6 +2914,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Diffusion Models.** A diffusion model starts from pure random noise and removes the noise step by step until a realistic image appears.
 
@@ -2787,6 +2942,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - Diffusion models often give higher quality than GANs and avoid **mode collapse**, but they are slower to sample.
 
+   </blockquote>
    </details>
 
 79. **What is perceptron?** *[nipu bhai mcq 703]*  
@@ -2799,6 +2955,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) a single layer feed-forward neural network with pre-processing.** The perceptron has one layer of trainable weights, signals flow only forward, and its input passes through a fixed pre-processing stage first.
 
@@ -2819,6 +2976,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - A **Multi-Layer Perceptron (MLP)** with hidden layers, trained by **backpropagation**, can solve XOR.
    - Perceptron learning rule: $w \leftarrow w + \eta (t - y) x$.
 
+   </blockquote>
    </details>
 
 80. **AI systems that use neuron structures to, recognize patterns in data, is** *[nipu bhai mcq 755]*  
@@ -2831,6 +2989,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) neural network.** An artificial neural network copies the structure of brain neurons and is especially good at recognising patterns in data.
 
@@ -2851,6 +3010,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Fuzzy logic | Human vague reasoning | Control with imprecise data |
    | Expert system | Human expert knowledge | Rule-based advice |
 
+   </blockquote>
    </details>
 
 81. **Procedural Domain Knowledge in a rule-based system is classified in the form of ____.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
@@ -2863,6 +3023,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Production Rules.** In a rule-based system, procedural (how-to) domain knowledge is stored as production rules of the form IF condition THEN action.
 
@@ -2892,6 +3053,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - MYCIN used backward chaining; many configuration systems (e.g. XCON / R1) used forward chaining.
    - Other knowledge representations: semantic networks, frames, predicate logic.
 
+   </blockquote>
    </details>
 
 82. **What does the Bayesian network provide?** *[nipu bhai mcq 702], [nipu bhai mcq 703]*  
@@ -2904,6 +3066,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Complete description of the domain.** A Bayesian network lets you calculate every entry of the full joint probability distribution, so it describes the whole domain.
 
@@ -2932,6 +3095,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - It saves space: the CPTs are much smaller than a full joint table with $2^n$ rows.
    - A **hybrid** Bayesian network has both discrete and continuous variables.
 
+   </blockquote>
    </details>
 
 83. **How the bayesian network can be used to answer any query?** *[nipu bhai mcq 703]*  
@@ -2944,6 +3108,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Joint distribution.** A Bayesian network represents the full joint distribution, and any query can be answered by adding up the relevant joint entries.
 
@@ -2976,6 +3141,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    - Exact inference in a general Bayesian network is **NP-hard**.
 
+   </blockquote>
    </details>
 
 84. **The room temperature is hot. Here the hot (use of linguistic variable is used) can be represented by _______** *[nipu bhai mcq 703]*  
@@ -2988,6 +3154,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Fuzzy Set.** A vague word like "hot" is a linguistic value, and it is represented by a fuzzy set, where each temperature belongs to "hot" to some degree between 0 and 1.
 
@@ -3017,6 +3184,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - A fuzzy system has four parts: **fuzzification**, **rule base**, **inference engine**, **defuzzification**.
    - Uses: washing machines, air conditioners, car anti-lock brakes, camera autofocus.
 
+   </blockquote>
    </details>
 
 85. **Fuzzy Set theory defines fuzzy operators. Choose the fuzzy operators from the following.** *[nipu bhai mcq 703]*  
@@ -3029,6 +3197,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** Fuzzy set theory defines fuzzy AND, OR and NOT, usually computed as minimum, maximum and complement.
 
@@ -3057,6 +3226,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - In fuzzy logic, the **law of excluded middle** does not always hold: $\mu_A \text{ OR } \mu_{\bar{A}}$ can be less than 1.
    - **Defuzzification** turns the fuzzy output into one crisp number; the **centroid** (centre of gravity) method is the most common.
 
+   </blockquote>
    </details>
 
 86. **Blind Search is used for which of the mentioned situations?** *[nipu bhai mcq 689], [nipu bhai mcq 697]*  
@@ -3069,6 +3239,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Small Search Space.** Blind search has no domain knowledge to guide it, so it is practical only when the search space is small.
 
@@ -3091,6 +3262,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | Iterative Deepening DFS | Repeated DFS with growing limit | Yes | Yes (equal step cost) |
    | Bidirectional search | Two searches meet in the middle | Yes | Yes (with BFS) |
 
+   </blockquote>
    </details>
 
 87. **____ is the informed search method.** *[nipu bhai mcq 690], [nipu bhai mcq 697]*  
@@ -3103,6 +3275,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Memory-bounded heuristic search, A* search and best-first search all use a heuristic, so all are informed search methods.
 
@@ -3126,6 +3299,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    | SMA* | A* within fixed memory | Drops worst nodes when memory is full |
    | Hill climbing | Local search on $h$ | Can get stuck at local maxima |
 
+   </blockquote>
    </details>
 
 88. **Which of the following are informed search methods?** *[nipu bhai mcq 692], [nipu bhai mcq 698]*  
@@ -3138,6 +3312,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Best-first search, A* search and memory-bounded heuristic search all use a heuristic to guide the search, so all are informed search methods.
 
@@ -3162,6 +3337,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Admissible** heuristic: $h(n) \le$ true cost. **Consistent** heuristic: $h(n) \le c(n, n') + h(n')$.
    - For the 8-puzzle, common heuristics are misplaced tiles and Manhattan distance.
 
+   </blockquote>
    </details>
 
 89. **In AI, which type of search algorithm is used when agents have opposing goals?** *[nipu bhai mcq 699], [nipu bhai mcq 693]*  
@@ -3174,6 +3350,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Adversarial search.** Adversarial search is used when two or more agents have opposing goals, as in two-player games.
 
@@ -3200,6 +3377,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - **Expectiminimax** is used when the game has chance, like dice (backgammon).
    - Deep Blue (chess) used Minimax with alpha-beta pruning.
 
+   </blockquote>
    </details>
 
 90. **Which search is equal to minimax search but eliminates the branches that can’t influence the final decision?** *[nipu bhai mcq 702]*  
@@ -3212,6 +3390,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Alpha-beta pruning.** Alpha-beta pruning gives exactly the same move as Minimax but skips (prunes) branches that cannot affect the final decision.
 
@@ -3238,6 +3417,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Worst case $O(b^m)$; best case (perfect move ordering) $O(b^{m/2})$, so it can search about twice as deep in the same time.
    - MAX nodes update α; MIN nodes update β.
 
+   </blockquote>
    </details>
 
 91. **Which value is assigned to alpha and beta in the alpha-beta pruning?** *[nipu bhai mcq 703]*  
@@ -3250,6 +3430,7 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both Alpha = max & Beta = min.** In alpha-beta pruning, *alpha* belongs to the MAX player and *beta* belongs to the MIN player.
 
@@ -3281,4 +3462,5 @@ MCQ **practice questions** for **AI & Machine Learning** — with answers and ex
    - Minimax uses **depth-first search** (DFS) of the game tree.
    - Move ordering matters: if the best moves are tried first, more branches are pruned.
 
+   </blockquote>
    </details>

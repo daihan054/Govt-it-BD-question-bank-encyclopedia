@@ -28,6 +28,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) When object goes out of scope.** The memory of an object is given back as soon as the object's lifetime ends, and for a normal (local) object that happens when it goes out of scope.
 
@@ -51,6 +52,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Java and C# have a *garbage collector* that frees an object some time after no reference points to it; an object can be made eligible by setting its reference to `null`.
    - Destructor name in C++: `~ClassName()`; it takes no arguments and returns nothing.
 
+   </blockquote>
    </details>
 
 2. **What is the syntax for using abstract method?** *[nipu bhai mcq 76]*  
@@ -63,6 +65,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) `<access-modifier> abstract <return-type> method_name (parameter)`.** An abstract method is written with an access modifier first, then the keyword `abstract`, then the return type, the name and the parameter list, and it ends with a semicolon instead of a body.
 
@@ -90,6 +93,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A concrete (normal) subclass must override every inherited abstract method, or it must also be declared abstract.
    - In C++ the same idea is a *pure virtual function*: `virtual void draw() = 0;`
 
+   </blockquote>
    </details>
 
 3. **Which of the following is not a feature of OOP?** *[nipu bhai mcq 83]*  
@@ -102,6 +106,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Compilation.** Compilation is the step that turns source code into machine code. Every language that is compiled does it, so it is not a feature of object-oriented programming.
 
@@ -129,6 +134,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Things that are **not** OOP features: compilation, procedures/`goto`, pointers, top-down design.
    - Top-down approach belongs to procedural programming (C); OOP follows a bottom-up approach.
 
+   </blockquote>
    </details>
 
 4. **Which of the following best describes abstraction?** *[nipu bhai mcq 84]*  
@@ -141,6 +147,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Showing only essential details while hiding implementation.** Abstraction means the user sees *what* an object does, not *how* it does it.
 
@@ -158,6 +165,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - *Data hiding* is the result of encapsulation using access specifiers.
    - Real-life examples often asked: ATM machine, TV remote, car — all show abstraction.
 
+   </blockquote>
    </details>
 
 5. **The static member functions can only use _______** *[nipu bhai mcq 85]*  
@@ -170,6 +178,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Static data members.** A static member function belongs to the class, not to any object, so it can directly use only static data members and other static member functions.
 
@@ -197,6 +206,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A static data member exists even when no object of the class exists.
    - A non-static function can use both static and non-static members.
 
+   </blockquote>
    </details>
 
 6. **Which type of data can a local class access from the function in which it is defined?** *[nipu bhai mcq 85]*  
@@ -209,6 +219,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Static and extern.** A local class can use the static variables and the extern (global) variables of the function it is defined in, but not the function's ordinary local variables.
 
@@ -238,6 +249,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - All member functions of a local class must be defined inside the class, so they are inline.
    - The enclosing function cannot reach the private members of the local class (unless it is a friend).
 
+   </blockquote>
    </details>
 
 7. **All the member functions of local classes are _______ by default.** *[nipu bhai mcq 85]*  
@@ -250,6 +262,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Inline.** Member functions of a local class must be written inside the class body, and any member function defined inside a class body is automatically inline.
 
@@ -276,6 +289,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Local class: member functions defined inside, no static data members, can use only static/extern variables of the enclosing function.
    - A *nested class* (class inside another class) is different from a *local class* (class inside a function).
 
+   </blockquote>
    </details>
 
 8. **Pass by address passes the address of object _______ and pass by reference passes the address of the object _______** *[nipu bhai mcq 85]*  
@@ -288,6 +302,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Explicitly, Implicitly.** In pass by address you write the address yourself (`&obj` and a pointer), while in pass by reference the compiler passes the address for you behind the scenes.
 
@@ -317,6 +332,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C supports only pass by value (pointers are used to imitate pass by reference); C++ adds real references.
    - Java passes everything by value; for objects, the value copied is the reference.
 
+   </blockquote>
    </details>
 
 9. **Which of the following function can be used for dynamic memory allocation of objects?** *[nipu bhai mcq 85]*  
@@ -329,6 +345,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) malloc() and calloc().** Both `malloc()` and `calloc()` reserve memory at run time on the heap, so either one can be used to get memory for an object.
 
@@ -361,6 +378,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - These functions are declared in `<stdlib.h>` / `<cstdlib>`.
    - `new` is an operator, `malloc` is a function; `new` never needs a type cast.
 
+   </blockquote>
    </details>
 
 10. **How much memory will be allocated for an object of class given below?** *[nipu bhai mcq 85]*  
@@ -383,6 +401,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 22 Bytes** (the textbook answer, which simply adds the sizes of the members). On a real compiler `sizeof(Test)` is usually 24 because of padding, so the question is ambiguous.
 
@@ -411,6 +430,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - An empty class has size 1 byte in C++, so two objects get different addresses.
    - A class with a virtual function also stores a hidden *vptr* (usually 8 bytes on 64-bit).
 
+   </blockquote>
    </details>
 
 11. **Which of the following are essential features of an object-oriented programming languages?** *[nipu bhai mcq 86]*  
@@ -428,6 +448,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1 and 4 only.** The essential features of an object-oriented language are abstraction with encapsulation, and polymorphism together with inheritance. Strict typing and type safety are not required (this is GATE CSE 2005).
 
@@ -448,6 +469,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C++ is a *multi-paradigm* language: it supports both procedural and OOP style.
    - First OOP language: Simula 67; first fully object-oriented: Smalltalk.
 
+   </blockquote>
    </details>
 
 12. **If a class have all the abstract methods the class will be known as _______** *[nipu bhai mcq 86]*  
@@ -460,6 +482,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Abstract class.** A class whose methods are all abstract cannot be instantiated, and it must be declared as an abstract class.
 
@@ -484,6 +507,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C++ has no `abstract` keyword: a class with at least one *pure virtual function* (`= 0`) is abstract.
    - A pure abstract class in C++ (all functions pure virtual) is the C++ way to write an interface.
 
+   </blockquote>
    </details>
 
 13. **Who invented OOP?** *[nipu bhai mcq 292]*  
@@ -496,6 +520,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Alan Kay.** Alan Kay coined the term "object-oriented programming" and led the design of Smalltalk at Xerox PARC in the 1970s.
 
@@ -517,6 +542,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    | Dennis Ritchie | C language, UNIX |
    | Anders Hejlsberg | C# |
 
+   </blockquote>
    </details>
 
 14. **Which is not a feature of OOP in general definitions?** *[nipu bhai mcq 292]*  
@@ -529,6 +555,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Duplicate/Redundant data.** OOP is designed to *reduce* duplication through classes and inheritance. Whether a program still has redundant data depends on the programmer, so it is not a feature OOP gives you.
 
@@ -548,6 +575,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Procedural programming focuses on **functions**; OOP focuses on **data/objects**.
    - Procedural uses a top-down approach; OOP uses a bottom-up approach.
 
+   </blockquote>
    </details>
 
 15. **A class in Java is best described as:** *[nipu bhai mcq 298]*  
@@ -560,6 +588,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A blueprint of an object.** A class is a template that describes what data (fields) and what behaviour (methods) its objects will have.
 
@@ -590,6 +619,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    | declared once with `class` | created many times with `new` |
    | no memory for fields when declared | memory allocated on creation |
 
+   </blockquote>
    </details>
 
 16. **An object is:** *[nipu bhai mcq 298]*  
@@ -602,6 +632,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) An instance of a class.** An object is one real copy built from a class, with its own values for the class's fields.
 
@@ -622,6 +653,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Memory for fields is allocated when an object is created, not when a class is declared.
    - Ways to create an object in Java: `new`, `clone()`, deserialization, reflection (`newInstance()`).
 
+   </blockquote>
    </details>
 
 17. **Which of the following consumes memory?** *[nipu bhai mcq 298]*  
@@ -634,6 +666,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Object.** Memory for data is allocated only when an object is created; a class declaration by itself reserves no memory for its fields.
 
@@ -650,6 +683,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In Java, objects live on the heap; references to them live on the stack.
    - An empty class object in C++ still takes 1 byte.
 
+   </blockquote>
    </details>
 
 18. **Which of the following is true?** *[nipu bhai mcq 299]*  
@@ -662,6 +696,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Objects can be created multiple times.** From one class you can create as many objects as you need, each with its own values.
 
@@ -690,6 +725,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    | Memory | none for fields at declaration | allocated at creation |
    | Example | `class Car {}` | `new Car()` |
 
+   </blockquote>
    </details>
 
 19. **Which of the following statements is correct?** *[nipu bhai mcq 299]*  
@@ -702,6 +738,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Class is created using class keyword.** In Java and C++, a class is declared with the keyword `class`, for example `class Car { ... }`.
 
@@ -726,6 +763,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A class definition in C++ ends with a semicolon: `class A { };`
    - An *interface* in Java is declared with `interface`, not `class`.
 
+   </blockquote>
    </details>
 
 20. **Instance of which type of class can't be created?** *[nipu bhai mcq 304]*  
@@ -738,6 +776,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Abstract class.** You cannot create an object of an abstract class, because the class is declared incomplete on purpose; only its concrete subclasses can be instantiated.
 
@@ -763,6 +802,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A subclass that does not override every abstract method must itself be abstract.
    - `abstract` and `final` cannot be used together on a class.
 
+   </blockquote>
    </details>
 
 21. **Which of the following is NOT a feature of OOP?** *[nipu bhai mcq 316]*  
@@ -775,6 +815,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Compilation.** Compilation is the translation of source code into machine code. It happens in procedural languages too, so it is not an OOP feature.
 
@@ -795,6 +836,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Compile-time polymorphism = function/operator overloading (*static binding*).
    - Run-time polymorphism = method overriding with virtual functions (*dynamic binding*).
 
+   </blockquote>
    </details>
 
 22. **What is Abstraction?** *[nipu bhai mcq 317]*  
@@ -807,6 +849,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Showing essential features and hiding details.** Abstraction lets the user work with *what* an object does, while the *how* stays hidden inside.
 
@@ -829,6 +872,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Abstraction is about **design**; encapsulation is about **implementation**.
    - Interface (classic Java) gives 100% abstraction; abstract class gives partial (0–100%).
 
+   </blockquote>
    </details>
 
 23. **What happens if a class does not implement all methods of an interface?** *[nipu bhai mcq 318]*  
@@ -841,6 +885,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It becomes abstract.** In Java, a class that does not implement every method of its interface must be declared `abstract`; if it is not, the program will not compile.
 
@@ -871,6 +916,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A class can implement many interfaces (this is how Java gets multiple inheritance of type).
    - Implementing methods must be `public`.
 
+   </blockquote>
    </details>
 
 24. **What is the additional feature in classes that was not in structures?** *[nipu bhai mcq 319]*  
@@ -883,6 +929,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Member functions.** In C, a structure can hold only data. A class adds functions as members, so data and the code that works on it live together.
 
@@ -907,6 +954,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A C++ class supports constructors, destructors, access specifiers, inheritance and polymorphism.
    - Memory is allocated for structure and class variables only when they are created.
 
+   </blockquote>
    </details>
 
 25. **Which header file is required in C++ to use OOP?** *[nipu bhai mcq 319]*  
@@ -919,6 +967,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) OOP can be used without using any header file.** Classes, objects, inheritance and the other OOP features are part of the C++ language itself, so no header file is needed to use them.
 
@@ -950,6 +999,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `<cmath>`: `sqrt`, `pow`; `<cstdlib>`: `malloc`, `rand`, `exit`.
    - OOP keywords (`class`, `virtual`, `friend`, `this`, `new`, `delete`) need no header.
 
+   </blockquote>
    </details>
 
 26. **What is the scope of a class nested inside another class?** *[nipu bhai mcq 319]*  
@@ -962,6 +1012,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Depends on access specifier and inheritance used.** A nested class lives inside the enclosing class's scope, and who can use it from outside depends on the access specifier it is declared under and on how the enclosing class is inherited.
 
@@ -991,6 +1042,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In Java, a non-static nested class is called an *inner class*; a `static` nested class needs no outer object.
    - An *anonymous class* is a class with no name, defined and instantiated in one expression.
 
+   </blockquote>
    </details>
 
 27. **Instance of which type of class can't be created?** *[nipu bhai mcq 319]*  
@@ -1003,6 +1055,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Abstract class.** An abstract class is incomplete by design, so the compiler does not let you create an object of it with `new`.
 
@@ -1022,6 +1075,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Abstract class reference + subclass object = run-time polymorphism: `Shape s = new Circle();`
    - A class cannot be both `abstract` and `final`.
 
+   </blockquote>
    </details>
 
 28. **On which specifier's data, does the size of a class's object depend?** *[nipu bhai mcq 320]*  
@@ -1034,6 +1088,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) All the data members are added.** The size of an object is the total size of all its non-static data members, whatever access specifier (`private`, `protected` or `public`) they are under.
 
@@ -1059,6 +1114,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - An empty class has size 1 in C++.
    - A derived class object contains the base class part too, so its size includes the base members.
 
+   </blockquote>
    </details>
 
 29. **Which among the following is not allowed for data member declaration?** *[nipu bhai mcq 320]*  
@@ -1071,6 +1127,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) `abstract a;`** The keyword `abstract` can be applied only to classes and methods, never to data members (fields). Also, `abstract a;` has no data type, so it is not a valid declaration at all.
 
@@ -1093,6 +1150,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - `abstract` cannot be combined with `final`, `private` or `static` on a method.
 
+   </blockquote>
    </details>
 
 30. **What is correct about the static data member of a class?** *[nipu bhai mcq 747]*  
@@ -1105,6 +1163,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both A and B.** A static member function can use only static members, and a static data member is shared by all objects of the class.
 
@@ -1133,6 +1192,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Static member function: no `this`, cannot be `virtual` or `const`.
    - Static members are not counted in `sizeof` of an object.
 
+   </blockquote>
    </details>
 
 31. **Which of the following is correct about class and structure?** *[nipu bhai mcq 746]*  
@@ -1145,6 +1205,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) class data members are private by default while that of structure are public by default.** In C++ this default access level is the main difference between a `class` and a `struct`.
 
@@ -1171,6 +1232,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - A C structure (not C++) cannot have member functions or access specifiers.
 
+   </blockquote>
    </details>
 
 32. **Which of the following concept of oops allows compiler to insert arguments in a function call if it is not specified?** *[nipu bhai mcq 746]*  
@@ -1183,6 +1245,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Default arguments.** A default argument is a value written in the function declaration that the compiler puts in by itself when the call leaves that argument out.
 
@@ -1205,6 +1268,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Default arguments are a C++ feature; Java does not have them (Java uses method overloading instead).
    - Overloading plus default arguments can make a call ambiguous, e.g. `f(int)` and `f(int, int = 0)` called as `f(5)`.
 
+   </blockquote>
    </details>
 
 33. **OOPs is invented by ______** *[nipu bhai mcq 744]*  
@@ -1217,6 +1281,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Alan Kay.** Alan Kay coined the term "object-oriented programming" and led the design of Smalltalk, so MCQ books name him as the inventor of OOP.
 
@@ -1238,6 +1303,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    | Dennis Ritchie | C |
    | Guido van Rossum | Python |
 
+   </blockquote>
    </details>
 
 34. **Which of the following is an abstract data type?** *[nipu bhai mcq 744]*  
@@ -1250,6 +1316,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Class.** A class lets you define your own type: its data plus the operations allowed on that data, while hiding how it is stored inside. That is exactly what an abstract data type is.
 
@@ -1266,6 +1333,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A class is a **user-defined data type**; an object is a variable of that type.
    - Hiding the details is *abstraction*; bundling data and code is *encapsulation*.
 
+   </blockquote>
    </details>
 
 35. **Which of the following term is used for a function defined inside a class?** *[nipu bhai mcq 746]*  
@@ -1278,6 +1346,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Member function.** A function written inside a class is called a member function; in Java and many other languages it is called a *method*.
 
@@ -1304,6 +1373,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A **friend function** is *not* a member function, even though it can access private data.
    - Java name: method; C++ name: member function.
 
+   </blockquote>
    </details>
 
 36. **Which of the following statements is correct?** *[nipu bhai mcq 747]*  
@@ -1316,6 +1386,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Object is an instance of a class.** A class is a blueprint, and each object made from that blueprint is called an instance of the class.
 
@@ -1339,6 +1410,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    | Declared once | Many objects can be created |
    | `class Dog { }` | `Dog d = new Dog();` |
 
+   </blockquote>
    </details>
 
 37. **Which of following is shared structure of a set of similar objects** *[nipu bhai mcq 744]*  
@@ -1351,6 +1423,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A Class.** A class is the common structure (the blueprint) that a set of similar objects share.
 
@@ -1367,6 +1440,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Four pillars of OOP: encapsulation, abstraction, inheritance, polymorphism.
    - One class can create any number of objects.
 
+   </blockquote>
    </details>
 
 38. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
@@ -1379,6 +1453,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Structure and Union.** Structure and union come from C, a procedural language. They only group data together, so they are not OOP concepts.
 
@@ -1399,6 +1474,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - In C++, `struct` was extended and can behave like a class (only the default access differs).
 
+   </blockquote>
    </details>
 
 39. **Which of the following is not the member of class?** *[nipu bhai mcq 745]*  
@@ -1411,6 +1487,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Friend function.** A friend function is declared inside a class with the keyword `friend`, but it is not a member of that class. It is an outside function that the class allows to use its private and protected members.
 
@@ -1435,6 +1512,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - The `friend` keyword is used only in the declaration inside the class, not at the call or definition.
    - Friend functions are often used to overload `<<` and `>>` operators.
 
+   </blockquote>
    </details>
 
 ## Java Programming (19)
@@ -1449,6 +1527,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Garbage collector.** In Java, the garbage collector automatically finds objects that are no longer used and frees their memory.
 
@@ -1465,6 +1544,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `finalize()` was called before an object was collected (now deprecated).
    - Objects live on the heap; local variables and method calls live on the stack.
 
+   </blockquote>
    </details>
 
 2. **Which keyword among the following can be used to declare an array of objects in java?** *[nipu bhai mcq 86]*  
@@ -1477,6 +1557,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) new.** In Java, an array — including an array of objects — is created with the `new` keyword.
 
@@ -1500,6 +1581,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Arrays in Java are objects and live on the heap.
    - A short form also works: `int[] a = {1, 2, 3};` (no `new` needed in a declaration).
 
+   </blockquote>
    </details>
 
 3. **Which of the following is a feature of Java?** *[nipu bhai mcq 298]*  
@@ -1512,6 +1594,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Simple.** Simplicity is one of Java's official features: its syntax is close to C/C++ but it removes hard parts such as explicit pointers and operator overloading.
 
@@ -1532,6 +1615,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Distributed (built-in networking support, RMI)
    - Dynamic (classes are loaded at run time)
 
+   </blockquote>
    </details>
 
 4. **Java is called platform independent because of:** *[nipu bhai mcq 298]*  
@@ -1544,6 +1628,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) JVM (Java Virtual Machine).** Java code is compiled into bytecode, and every platform has its own JVM that runs this same bytecode, so one program runs everywhere.
 
@@ -1563,6 +1648,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - JVM = runs bytecode; contains class loader, bytecode verifier, interpreter and JIT compiler.
    - Bytecode: platform independent; JVM: platform dependent.
 
+   </blockquote>
    </details>
 
 5. **Java source code is compiled into:** *[nipu bhai mcq 298]*  
@@ -1575,6 +1661,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Bytecode.** The Java compiler `javac` turns `.java` source code into bytecode, stored in `.class` files, which the JVM then runs.
 
@@ -1596,6 +1683,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C/C++: source → object code → executable (platform dependent).
    - Java: source → bytecode → JVM (platform independent).
 
+   </blockquote>
    </details>
 
 6. **Which feature of Java allows multiple tasks to run simultaneously?** *[nipu bhai mcq 298]*  
@@ -1608,6 +1696,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Multithreaded.** Java's multithreading feature lets one program run several tasks, called threads, at the same time.
 
@@ -1631,6 +1720,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Thread states: New, Runnable, Blocked/Waiting, Timed Waiting, Terminated.
    - The `synchronized` keyword stops two threads from changing shared data at the same time.
 
+   </blockquote>
    </details>
 
 7. **Which Java feature allows programs to run on different machines without modification?** *[nipu bhai mcq 298]*  
@@ -1643,6 +1733,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Platform Independent.** Because Java is compiled into bytecode that any JVM can run, the same program runs on Windows, Linux or macOS without changing the code.
 
@@ -1659,6 +1750,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - *Portable* is a close cousin: Java fixes the size of data types (e.g. `int` is always 32 bits), so results are the same everywhere.
    - C and C++ are platform dependent; their compiled output runs only on the platform it was built for.
 
+   </blockquote>
    </details>
 
 8. **Which keyword is used to create an object in Java?** *[nipu bhai mcq 298]*  
@@ -1671,6 +1763,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) new.** The `new` keyword creates an object in Java: it reserves memory for the object on the heap and calls the class's constructor.
 
@@ -1691,6 +1784,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `new` returns a reference to the object, not the object itself.
    - An object with no references left is removed by the garbage collector.
 
+   </blockquote>
    </details>
 
 9. **Which keyword refers to the current object?** *[nipu bhai mcq 317]*  
@@ -1703,6 +1797,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) this.** `this` is a reference variable that points to the current object — the object whose method or constructor is running right now.
 
@@ -1733,6 +1828,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `this` cannot be used inside a **static** method, because a static method has no current object.
    - `this` can be passed as an argument or returned from a method.
 
+   </blockquote>
    </details>
 
 10. **Which keyword is used to create an object in Java?** *[nipu bhai mcq 317]*  
@@ -1745,6 +1841,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) new.** In Java, an object is created with the `new` keyword, which gives memory on the heap and calls the constructor.
 
@@ -1765,6 +1862,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Objects are stored on the **heap**; the reference variable is stored on the **stack** (if local).
    - In C++, `new` also exists and returns a pointer; memory must be freed with `delete`.
 
+   </blockquote>
    </details>
 
 11. **Which of the following cannot be declared static?** *[nipu bhai mcq 317]*  
@@ -1777,6 +1875,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Constructor.** A constructor cannot be declared `static` in Java. Writing `static Car() { }` gives the compile error "modifier static not allowed here".
 
@@ -1793,6 +1892,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Static methods cannot be overridden (they are hidden instead).
    - Order when a class is first used: static blocks (once) → instance blocks → constructor (for every object).
 
+   </blockquote>
    </details>
 
 12. **Which method is used to compare two objects for equality?** *[nipu bhai mcq 318]*  
@@ -1805,6 +1905,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) equals().** `equals()` is the method used to check whether two objects are equal in content (logical equality).
 
@@ -1828,6 +1929,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `equalsIgnoreCase()` compares two Strings ignoring upper/lower case.
    - `compareTo()` (from `Comparable`) gives an order: 0 means equal.
 
+   </blockquote>
    </details>
 
 13. **Which primitive type could be promoted to another type?** *[nipu bhai mcq clouditorg exam]*  
@@ -1840,6 +1942,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) int.** `int` can be promoted (widened) to `long`, `float` or `double`, so it is the type the question expects.
 
@@ -1863,6 +1966,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `int` → `float` and `long` → `float`/`double` can lose precision, even though they are widening.
    - `boolean` can never be converted to or from any number type.
 
+   </blockquote>
    </details>
 
 14. **The keyword used at method declaration to specify the method returns nothing is** *[nipu bhai mcq clouditorg exam]*  
@@ -1875,6 +1979,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) void.** The return type `void` tells the compiler that a method returns no value.
 
@@ -1901,6 +2006,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Constructors have **no** return type at all, not even `void`. Adding `void` turns it into an ordinary method.
    - A non-void method must return a value on every path, or the code does not compile.
 
+   </blockquote>
    </details>
 
 15. **Any field declared with keyword ___ is constant.** *[nipu bhai mcq clouditorg exam]*  
@@ -1913,6 +2019,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) final.** In Java, a variable declared with `final` gets its value only once and cannot be changed after that, so it acts as a constant.
 
@@ -1940,6 +2047,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `const` and `goto` are reserved but unused keywords in Java.
    - For a `final` object reference, the reference cannot change, but the object's fields still can.
 
+   </blockquote>
    </details>
 
 16. **For int[] array={7,2,12,9,3,10,11,8,3}; expression result is** *[nipu bhai mcq clouditorg exam]*  
@@ -1952,6 +2060,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Given answer: (a) 18.** The question is incomplete: the expression to evaluate was lost from the source, so this answer cannot be checked. The book's key is kept.
 
@@ -1979,6 +2088,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `array[9]` throws `ArrayIndexOutOfBoundsException` at run time.
    - `length` is a field for arrays (no brackets), but `length()` is a method for Strings.
 
+   </blockquote>
    </details>
 
 17. **To check if two strings str1 and str2 have same value, use** *[nipu bhai mcq clouditorg exam]*  
@@ -1991,6 +2101,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) str1.equals(str2).** `equals()` compares the actual characters of two Strings, which is what "same value" means.
 
@@ -2014,6 +2125,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `compareTo()` returns 0 when two Strings are equal, a negative or positive number otherwise.
    - Strings are **immutable**: once created, their content cannot change.
 
+   </blockquote>
    </details>
 
 18. **Parameter list in method header and method call arguments must agree in** *[nipu bhai mcq clouditorg exam]*  
@@ -2026,6 +2138,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All the above.** The arguments in a method call must match the parameter list in the method header in number, in type and in order.
 
@@ -2051,6 +2164,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Java passes every argument **by value** (for objects, the reference is copied).
    - Varargs (`int... nums`) let a method accept any number of arguments of one type.
 
+   </blockquote>
    </details>
 
 19. **Java primitive type with largest integer range is** *[nipu bhai mcq clouditorg exam]*  
@@ -2063,6 +2177,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) long.** `long` is a 64-bit integer type, the widest of Java's integer types, so it has the largest range.
 
@@ -2087,6 +2202,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `char` is 16-bit **unsigned** (0 to 65,535); `float` is 32-bit and `double` is 64-bit decimal types.
    - For numbers even bigger than `long`, use the `BigInteger` class.
 
+   </blockquote>
    </details>
 
 ## Polymorphism & Overloading (19)
@@ -2101,6 +2217,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Runtime polymorphism.** When a virtual function is called through a pointer or reference of an abstract base class, the actual function to run is chosen at run time, based on the real object.
 
@@ -2129,6 +2246,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - C++ uses a **vtable** (virtual table) to find the right function at run time.
 
+   </blockquote>
    </details>
 
 2. **Which OOP concept allows creating multiple functions with the same name but different parameters?** *[nipu bhai mcq 83]*  
@@ -2141,6 +2259,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Polymorphism.** Writing several functions with the same name but different parameters is *function overloading*, which is a form of compile-time polymorphism.
 
@@ -2170,6 +2289,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - Changing **only the return type** is not overloading; it gives a compile error.
 
+   </blockquote>
    </details>
 
 3. **Which feature of OOP is exhibited by the function overriding?** *[nipu bhai mcq 306]*  
@@ -2182,6 +2302,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Polymorphism.** Function overriding lets one function name give different behaviour in different classes, and that is exactly what polymorphism means.
 
@@ -2198,6 +2319,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In C++ overriding works through `virtual` functions; in Java every non-static, non-final, non-private method can be overridden.
    - Four pillars of OOP: Encapsulation, Abstraction, Inheritance, Polymorphism.
 
+   </blockquote>
    </details>
 
 4. **Which of these keywords can be used to prevent Method overriding?** *[nipu bhai mcq 310]*  
@@ -2210,6 +2332,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) final.** In Java, a method marked `final` cannot be overridden by any subclass.
 
@@ -2236,6 +2359,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `private` and `static` methods are also not overridden (private is not inherited; static is hidden).
    - C++11 also has a `final` specifier for virtual functions and classes.
 
+   </blockquote>
    </details>
 
 5. **Which concept of OOP allows using the same function name for different purposes?** *[nipu bhai mcq 316]*  
@@ -2248,6 +2372,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Polymorphism.** Polymorphism lets the same function name do different jobs in different situations.
 
@@ -2265,6 +2390,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - "One interface, many methods" is the classic one-line definition of polymorphism.
    - Java does not support user-defined operator overloading; C++ does.
 
+   </blockquote>
    </details>
 
 6. **What is method overloading?** *[nipu bhai mcq 316]*  
@@ -2277,6 +2403,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Same method name with different parameters.** Method overloading means one class has two or more methods with the same name but different parameter lists.
 
@@ -2301,6 +2428,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Overloading → same class, compile time. Overriding → parent/child classes, run time.
    - In Java, `static` and `final` methods can be overloaded, but they cannot be overridden.
 
+   </blockquote>
    </details>
 
 7. **Which of these is achieved using method overriding?** *[nipu bhai mcq 316]*  
@@ -2313,6 +2441,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Runtime polymorphism.** With method overriding, the method that runs is chosen while the program runs, based on the actual object.
 
@@ -2336,6 +2465,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Rules for overriding in Java: same name, same parameters, return type same or a subtype (covariant), access must not be more restrictive.
    - `@Override` annotation asks the compiler to check that you really are overriding.
 
+   </blockquote>
    </details>
 
 8. **Which of these is an example of runtime polymorphism?** *[nipu bhai mcq 317]*  
@@ -2348,6 +2478,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Method overriding.** Method overriding is resolved at run time by looking at the real object, so it is runtime polymorphism.
 
@@ -2366,6 +2497,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Compile-time polymorphism = overloading (function, constructor, operator) + templates/generics.
    - Synonyms: runtime = dynamic = late binding; compile-time = static = early binding.
 
+   </blockquote>
    </details>
 
 9. **Which binding is used in method overriding?** *[nipu bhai mcq 317]*  
@@ -2378,6 +2510,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Dynamic binding.** For an overridden method, the call is linked to the method body at run time, from the real type of the object. That is dynamic (late) binding.
 
@@ -2397,6 +2530,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In C++, a function is late-bound only if it is `virtual` **and** called through a pointer or reference.
    - vtable = one per class; vptr = one per object.
 
+   </blockquote>
    </details>
 
 10. **Which concept allows object to take many forms?** *[nipu bhai mcq 318]*  
@@ -2409,6 +2543,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Polymorphism.** The word comes from Greek: *poly* = many, *morph* = form. So polymorphism literally means "many forms".
 
@@ -2424,6 +2559,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Compile-time polymorphism → overloading; runtime polymorphism → overriding.
    - Polymorphism helps write general code like `for (Shape s : shapes) s.draw();` that works for any new subclass.
 
+   </blockquote>
    </details>
 
 11. **Which of the following is an example of compile-time polymorphism?** *[nipu bhai mcq 318]*  
@@ -2436,6 +2572,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Method overloading.** With overloading, the compiler picks which method to call by looking at the arguments, so it is decided at compile time.
 
@@ -2456,6 +2593,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    | Needs inheritance? | No | Yes |
    | Speed | Faster (no lookup at run time) | Slightly slower (lookup at run time) |
 
+   </blockquote>
    </details>
 
 12. **Which problem may arise if we use abstract class functions for polymorphism?** *[nipu bhai mcq 319]*  
@@ -2468,6 +2606,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) All the derived classes must implement the undefined functions.** An abstract function has no body, so every derived class that wants to create objects is forced to write a body for every such function.
 
@@ -2484,6 +2623,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - An abstract class can have constructors, data members and normal (defined) functions.
    - In Java, a subclass must implement all abstract methods or be declared `abstract` itself.
 
+   </blockquote>
    </details>
 
 13. **Function overloading is an example of:** *[nipu bhai mcq clouditorg exam]*  
@@ -2496,6 +2636,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Compile-time polymorphism.** The compiler chooses which overloaded function to call by matching the number and types of the arguments.
 
@@ -2512,6 +2653,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Compile-time polymorphism: function overloading, operator overloading, templates.
    - Runtime polymorphism: function overriding (virtual functions).
 
+   </blockquote>
    </details>
 
 14. **A class that contains at least one pure virtual function is called:** *[nipu bhai mcq clouditorg exam]*  
@@ -2524,6 +2666,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Abstract class.** In C++, a class that has at least one pure virtual function is an abstract class, and you cannot create objects of it.
 
@@ -2550,6 +2693,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In Java: `abstract` keyword on the class; an interface (before Java 8) has only abstract methods.
    - A class with only pure virtual functions acts like an *interface* in C++.
 
+   </blockquote>
    </details>
 
 15. **An overloaded method is one that** *[nipu bhai mcq clouditorg exam]*  
@@ -2562,6 +2706,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) same name with different number/types of parameters.** An overloaded method shares its name with another method in the same class but takes a different parameter list.
 
@@ -2584,6 +2729,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Constructors are commonly overloaded (default, parameterized, copy).
    - Return type and access modifier may differ in overloaded methods, but they alone cannot make an overload.
 
+   </blockquote>
    </details>
 
 16. **Which OOP feature allows the same operation to behave differently depending on the object?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2596,6 +2742,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Polymorphism.** Polymorphism lets one operation, such as `area()` or `speak()`, behave differently depending on which object it is called on.
 
@@ -2611,6 +2758,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Runtime polymorphism: overriding via virtual functions / dynamic method dispatch.
    - The behaviour of a call depending on the *object* (not the argument types) is runtime polymorphism.
 
+   </blockquote>
    </details>
 
 17. **Which OOP feature allows the same interface/method call to behave differently for different objects?** *[nipu bhai mcq 746]*  
@@ -2623,6 +2771,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Polymorphism.** One interface (the same method call) giving different behaviour for different objects is the definition of polymorphism.
 
@@ -2645,6 +2794,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Runtime polymorphism needs: inheritance + overriding + parent reference to child object.
    - Benefit: new subclasses can be added without changing the calling code (open/closed principle).
 
+   </blockquote>
    </details>
 
 18. **Which of the following concepts means waiting until runtime to determine which function to call?** *[nipu bhai mcq 747]*  
@@ -2657,6 +2807,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Dynamic binding.** Dynamic binding (late binding) waits until run time to decide which function body a call should run.
 
@@ -2673,6 +2824,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Dynamic linking (DLL / .so) and dynamic loading are OS/linker ideas, not OOP binding.
    - Dynamic binding is what makes runtime polymorphism possible.
 
+   </blockquote>
    </details>
 
 19. **Which of the following is a mechanism of static polymorphism?** *[nipu bhai mcq 747]*  
@@ -2685,6 +2837,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Operator overloading, function overloading and templates are all resolved by the compiler, so all three are mechanisms of static (compile-time) polymorphism.
 
@@ -2711,6 +2864,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Virtual functions are the C++ mechanism for dynamic (runtime) polymorphism.
    - Java generics are the Java counterpart of templates (but work by type erasure).
 
+   </blockquote>
    </details>
 
 ## Constructors & Destructors (17)
@@ -2725,6 +2879,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ~C() then ~B() then ~A().** Destructors run in the reverse order of constructors.
 
@@ -2748,6 +2903,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In multiple inheritance (`class C : public A, public B`), base constructors run in the order the bases are **listed**, and destructors in the reverse.
    - Make the base destructor `virtual` when deleting a derived object through a base pointer.
 
+   </blockquote>
    </details>
 
 2. **Which among the following function can be used to call default constructor implicitly in java?** *[nipu bhai mcq 84], [nipu bhai mcq 319]*  
@@ -2760,6 +2916,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) super().** In Java, `super()` calls the parent class's default (no-argument) constructor, and the compiler inserts this call by itself when you do not write it.
 
@@ -2786,6 +2943,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - If a class has no constructor at all, the compiler gives a default one whose body is just `super();`.
    - Constructors are not inherited, but they are chained from parent to child.
 
+   </blockquote>
    </details>
 
 3. **Which constructor will be called from the object created in the code below?** *[nipu bhai mcq 84]*  
@@ -2808,6 +2966,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Compile time error.** The code cannot compile, so no constructor runs.
 
@@ -2828,6 +2987,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Two default constructors in one class make `A obj;` ambiguous → compile error.
    - A private constructor is used deliberately in the Singleton pattern.
 
+   </blockquote>
    </details>
 
 4. **Choose the correct sequence of destructors being called for the following code.** *[nipu bhai mcq 85]*  
@@ -2846,6 +3006,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ~C(), ~B(), ~A().** Destructors run in the exact reverse of the constructor order.
 
@@ -2870,6 +3031,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Order inside one object: base classes → member objects (in declaration order) → the class's own constructor body; destructors reverse this.
    - Virtual base classes are constructed before all non-virtual bases.
 
+   </blockquote>
    </details>
 
 5. **When is the destructor of a global object called?** *[nipu bhai mcq 85]*  
@@ -2882,6 +3044,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Just before end of program.** A global object is destroyed as the program finishes, after `main()` returns and before the program fully exits.
 
@@ -2899,6 +3062,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Objects are destroyed in reverse order of creation.
    - If the program ends with `abort()`, destructors of global objects are not called.
 
+   </blockquote>
    </details>
 
 6. **If a class has all the private members, which specifier will be used for its implicit constructor?** *[nipu bhai mcq 85], [nipu bhai mcq 320]*  
@@ -2911,6 +3075,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Public.** The constructor that the C++ compiler creates by itself is always a public member, no matter how the data members are declared.
 
@@ -2934,6 +3099,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Once you write **any** constructor yourself, the compiler no longer generates the default constructor.
    - `class` members default to private; `struct` members default to public.
 
+   </blockquote>
    </details>
 
 7. **If in multiple inheritance, class C inherits class B, and Class B inherits class A. In which sequence are their destructors called if an object of class C was declared?** *[nipu bhai mcq 303]*  
@@ -2946,6 +3112,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ~C() then ~B() then ~A().** Destructors are called in the reverse order of the constructors.
 
@@ -2967,6 +3134,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - For `class C : public A, public B` (true multiple inheritance), constructors follow the listed order A, B, then C, and destructors are ~C, ~B, ~A.
    - Destructors cannot be overloaded and take no arguments; there is only one per class.
 
+   </blockquote>
    </details>
 
 8. **Which method is called automatically when an object is created?** *[nipu bhai mcq 317]*  
@@ -2979,6 +3147,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) constructor.** A constructor runs automatically every time an object is created.
 
@@ -2996,6 +3165,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Types (C++): default, parameterized, copy (and move from C++11).
    - A constructor cannot be `virtual`, `static` or `final`; a destructor can be `virtual`.
 
+   </blockquote>
    </details>
 
 9. **Can a constructor be inherited?** *[nipu bhai mcq 317]*  
@@ -3008,6 +3178,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) No.** A constructor is not inherited by a subclass; the subclass can only call the parent's constructor.
 
@@ -3024,6 +3195,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Parent constructor always runs before the child constructor.
    - Because constructors are not inherited, they cannot be overridden either (but they can be overloaded).
 
+   </blockquote>
    </details>
 
 10. **Which of these is not a type of constructor?** *[nipu bhai mcq 318]*  
@@ -3036,6 +3208,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Static.** Default, parameterized and copy are the standard types of constructor; a constructor cannot be declared `static` in C++ or Java.
 
@@ -3059,6 +3232,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A constructor cannot be `static`, `virtual`, `final` or `abstract`, and has no return type.
    - Copy constructor parameter must be a reference; passing by value would recurse forever.
 
+   </blockquote>
    </details>
 
 11. **Can an abstract class have a constructor?** *[nipu bhai mcq 318]*  
@@ -3071,6 +3245,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Yes.** An abstract class can have a constructor; it runs when an object of a concrete subclass is created.
 
@@ -3099,6 +3274,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In C++, an abstract class (one with a pure virtual function) can also have constructors and should usually have a virtual destructor.
    - An abstract class may even have zero abstract methods in Java (just marked `abstract`).
 
+   </blockquote>
    </details>
 
 12. **Which among the following is not true for copy constructor?** *[nipu bhai mcq 319], [nipu bhai mcq 745]*  
@@ -3111,6 +3287,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It can be defined with zero arguments.** This is the false statement – a copy constructor must take one argument, the object to copy from.
 
@@ -3137,6 +3314,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - The compiler-generated copy constructor does a *shallow copy*; write your own for a *deep copy* when the class owns pointers.
    - Signature: `ClassName(const ClassName &obj)`.
 
+   </blockquote>
    </details>
 
 13. **Which class destructor will be called first, when following code go out of scope?** *[nipu bhai mcq 319]*  
@@ -3158,6 +3336,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ~C().** Local objects are destroyed in the reverse order of their creation, so the last object created, `c`, is destroyed first.
 
@@ -3183,6 +3362,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Global/static objects are destroyed after `main()` returns, also in reverse order.
    - Heap objects (`new`) are destroyed only on `delete`.
 
+   </blockquote>
    </details>
 
 14. **If a derived class object is created, which constructor is called first?** *[nipu bhai mcq 320]*  
@@ -3195,6 +3375,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Base class constructor.** A derived object contains a base part inside it, so the base part must be built first. Only then can the derived constructor run.
 
@@ -3215,6 +3396,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A parameterized base constructor must be called from the derived constructor's initializer list: `Derived(int x) : Base(x) {}`.
    - In Java, `super(...)` calls the parent constructor and must be the first statement.
 
+   </blockquote>
    </details>
 
 15. **Which statement about a constructor is TRUE?** *[nipu bhai mcq 746]*  
@@ -3227,6 +3409,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) It is used to initialize an object.** A constructor runs automatically when an object is created and gives its data members their starting values.
 
@@ -3245,6 +3428,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - If you write no constructor, the compiler supplies a default (no-argument) one.
    - Kinds: default, parameterized, copy (C++); Java has no built-in copy constructor.
 
+   </blockquote>
    </details>
 
 16. **Which of the following is not a type of constructor?** *[nipu bhai mcq 746]*  
@@ -3257,6 +3441,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Friend constructor.** There is no such thing as a "friend constructor" in C++. The real kinds are default, parameterized and copy constructors.
 
@@ -3279,6 +3464,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A class can have many constructors (constructor overloading).
    - A class has only one destructor, and it cannot be overloaded.
 
+   </blockquote>
    </details>
 
 17. **Which statement is TRUE about a destructor in C++?** *[nipu bhai mcq 748]*  
@@ -3291,6 +3477,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It is called when an object is destroyed.** A destructor runs automatically at the end of an object's life to clean up.
 
@@ -3309,6 +3496,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A constructor cannot be virtual.
    - Java has no destructors; the garbage collector frees memory.
 
+   </blockquote>
    </details>
 
 ## Inheritance (17)
@@ -3323,6 +3511,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Inheritance.** Inheritance is the mechanism of creating a new class (derived class) from an existing class (base class), so the new class gets the old class's members.
 
@@ -3341,6 +3530,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Types: single, multiple, multilevel, hierarchical, hybrid.
    - Java does not allow multiple inheritance with classes (only with interfaces).
 
+   </blockquote>
    </details>
 
 2. **Which among the following can restrict class members to get inherited?** *[nipu bhai mcq 85]*  
@@ -3353,6 +3543,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Private.** A private member of the base class cannot be accessed in the derived class, so in practice it is not inherited for use.
 
@@ -3376,6 +3567,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - To share data only with child classes, use `protected`.
    - In Java, `final` on a class stops the whole class from being inherited.
 
+   </blockquote>
    </details>
 
 3. **Which keyword is used to inherit a class in Java?** *[nipu bhai mcq 316]*  
@@ -3388,6 +3580,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) extends.** In Java, a class inherits another class with the keyword `extends`, as in `class Dog extends Animal { }`.
 
@@ -3411,6 +3604,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C++ uses a colon instead: `class Dog : public Animal { };`
    - Every Java class silently extends `java.lang.Object` if no parent is written.
 
+   </blockquote>
    </details>
 
 4. **Which keyword is used to prevent inheritance?** *[nipu bhai mcq 316]*  
@@ -3423,6 +3617,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) final.** In Java, a class declared `final` cannot be extended, so `final` prevents inheritance.
 
@@ -3446,6 +3641,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C++11 also has `final`: `class A final { };`
    - C# uses `sealed` for the same idea.
 
+   </blockquote>
    </details>
 
 5. **Which of the following supports multiple inheritance in Java?** *[nipu bhai mcq 317]*  
@@ -3458,6 +3654,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Interface.** A Java class can extend only one class, but it can implement many interfaces, so multiple inheritance in Java is achieved through interfaces.
 
@@ -3475,6 +3672,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - If two interfaces have the same default method, the class must override it.
    - C++ supports multiple inheritance with classes; it uses `virtual` base classes to fix the diamond problem.
 
+   </blockquote>
    </details>
 
 6. **Which class is the superclass of all classes in Java?** *[nipu bhai mcq 317]*  
@@ -3487,6 +3685,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Object.** `java.lang.Object` is the root of the Java class hierarchy, so every class is directly or indirectly a subclass of `Object`.
 
@@ -3503,6 +3702,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `getClass()`, `wait()`, `notify()` and `notifyAll()` are final, so they cannot be overridden.
    - In C#, the root class is `System.Object`; C++ has no single root class.
 
+   </blockquote>
    </details>
 
 7. **Which keyword is used to call parent class constructor?** *[nipu bhai mcq 317]*  
@@ -3515,6 +3715,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) super.** In Java, `super()` calls the constructor of the parent class from inside the child class constructor.
 
@@ -3541,6 +3742,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `super.field` reaches a parent field hidden by a child field.
    - In C++, the parent constructor is called in the initializer list: `Dog() : Animal("Tom") {}`.
 
+   </blockquote>
    </details>
 
 8. **Which feature of OOP indicates code reusability?** *[nipu bhai mcq 317]*  
@@ -3553,6 +3755,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Inheritance.** Inheritance lets a new class reuse the code of an existing class instead of writing it again, so it is the OOP feature that shows code reusability.
 
@@ -3574,6 +3777,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - Composition ("has-a") is another way to reuse code.
 
+   </blockquote>
    </details>
 
 9. **What is the use of final keyword with a method?** *[nipu bhai mcq 318]*  
@@ -3586,6 +3790,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Method cannot be overridden.** When a method is declared `final` in Java, no subclass can override it.
 
@@ -3602,6 +3807,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Calls to final methods can be bound at compile time (early binding).
    - In C++11, `virtual void f() final;` stops further overriding.
 
+   </blockquote>
    </details>
 
 10. **Which keyword is used to implement an interface?** *[nipu bhai mcq 318]*  
@@ -3614,6 +3820,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) implements.** In Java, a class uses the keyword `implements` to implement an interface, for example `class Car implements Drivable { }`.
 
@@ -3636,6 +3843,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Interface methods are `public` and `abstract` by default; fields are `public static final`.
    - Since Java 8, interfaces can have `default` and `static` methods.
 
+   </blockquote>
    </details>
 
 11. **Which Feature of OOP illustrated the code reusability?** *[nipu bhai mcq 319], [nipu bhai mcq 745]*  
@@ -3648,6 +3856,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Inheritance.** Inheritance shows code reusability: code written once in a base class is reused by every class derived from it.
 
@@ -3666,6 +3875,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Inheritance models an "is-a" relationship (a Circle is a Shape).
    - Base class = parent = superclass; derived class = child = subclass.
 
+   </blockquote>
    </details>
 
 12. **Which is the correct syntax of inheritance?** *[nipu bhai mcq 320]*  
@@ -3678,6 +3888,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) `class derived_classname : access base_classname { };`** In C++, the derived class name comes first, then a colon, then the access mode, then the base class name.
 
@@ -3702,6 +3913,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Java uses a keyword instead of a colon: `class Derived extends Base { }`.
    - C# uses a colon too, but without an access mode: `class Derived : Base { }`.
 
+   </blockquote>
    </details>
 
 13. **Which access type data gets derived as private member in derived class?** *[nipu bhai mcq 320]*  
@@ -3714,6 +3926,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Private.** When a class is inherited in *private* mode, the base class's public and protected members become private members of the derived class.
 
@@ -3735,6 +3948,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Default mode for `class` is private; for `struct` it is public.
    - Rule of thumb: the inherited member takes the more restrictive of (its own access, the mode).
 
+   </blockquote>
    </details>
 
 14. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
@@ -3747,6 +3961,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Derived class pointer cannot point to base class.** A base class pointer can safely point to a derived object, but a derived class pointer cannot point to a base object without an explicit cast.
 
@@ -3768,6 +3983,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Downcasting (base → derived): needs a cast; `dynamic_cast` checks it at runtime and returns `nullptr` if wrong.
    - Through a base pointer, only base members are visible; virtual functions make the derived version run.
 
+   </blockquote>
    </details>
 
 15. **Which language doesn't support single level inheritance?** *[nipu bhai mcq 745]*  
@@ -3780,6 +3996,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) C language.** C is a procedural language with no classes, so it has no inheritance at all, not even single level inheritance.
 
@@ -3802,6 +4019,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - C++ was originally called "C with Classes"; classes are what it added to C.
 
+   </blockquote>
    </details>
 
 16. **Which of the following is not a type of inheritance?** *[nipu bhai mcq 747]*  
@@ -3814,6 +4032,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Distributive.** There is no "distributive inheritance" in OOP. The standard types are single, multiple, multilevel, hierarchical and hybrid.
 
@@ -3840,6 +4059,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Java supports multiple and hybrid inheritance only through interfaces.
    - C++ fixes the diamond problem with `virtual` base classes.
 
+   </blockquote>
    </details>
 
 17. **Which inheritance type is used in the class given below?** *[nipu bhai mcq 747]*  
@@ -3857,6 +4077,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Multiple inheritance.** In `class A : public X, public Y`, class `A` derives from two base classes, `X` and `Y`, at the same time. One child with more than one parent is multiple inheritance.
 
@@ -3876,6 +4097,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Diamond problem: X and Y both derive from Z; use `class X : virtual public Z` to keep only one copy of Z.
    - Java does not allow this with classes; use `implements` with several interfaces instead.
 
+   </blockquote>
    </details>
 
 ## Encapsulation & Access Modifiers (15)
@@ -3890,6 +4112,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Encapsulation.** Encapsulation keeps the data private inside a class and allows access only through the class's methods. This is how data hiding is achieved.
 
@@ -3914,6 +4137,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A fully encapsulated Java class has all fields private.
    - Abstraction is achieved with abstract classes and interfaces; encapsulation with access modifiers.
 
+   </blockquote>
    </details>
 
 2. **How many private member functions are allowed in a class?** *[nipu bhai mcq 86]*  
@@ -3926,6 +4150,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) As many as required.** C++ and Java put no fixed limit on how many private member functions a class can have.
 
@@ -3941,6 +4166,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Private members are reachable only inside the class and by its `friend` functions or classes.
    - Private methods are not inherited for use and cannot be overridden.
 
+   </blockquote>
    </details>
 
 3. **Which access modifier allows access only within the same class?** *[nipu bhai mcq 317]*  
@@ -3953,6 +4179,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) private.** A `private` member can be used only inside the class where it is declared.
 
@@ -3976,6 +4203,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A top-level class can be only `public` or default.
    - In C++ there is no "default" modifier; class members are private by default.
 
+   </blockquote>
    </details>
 
 4. **What is Encapsulation?** *[nipu bhai mcq 317]*  
@@ -3988,6 +4216,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Wrapping data and code into a single unit.** Encapsulation means putting data (variables) and the code that works on that data (methods) together in one unit, the class.
 
@@ -4009,6 +4238,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Encapsulation gives data hiding, control over data, and easier maintenance.
    - A Java Bean (all private fields + getters/setters) is a fully encapsulated class.
 
+   </blockquote>
    </details>
 
 5. **Which access modifier makes members visible to subclasses only?** *[nipu bhai mcq 318]*  
@@ -4021,6 +4251,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) protected.** A `protected` member is designed to be visible to subclasses, while staying hidden from unrelated outside code.
 
@@ -4043,6 +4274,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C++ has three access specifiers (public, protected, private); Java has four (adds default).
    - A protected member under public inheritance stays protected in the derived class.
 
+   </blockquote>
    </details>
 
 6. **Which OOP concept improves security by hiding data?** *[nipu bhai mcq 318]*  
@@ -4055,6 +4287,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Encapsulation.** Encapsulation improves security by keeping data `private` and allowing changes only through controlled methods.
 
@@ -4072,6 +4305,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Encapsulation also makes code easier to change, because the inside can change without breaking outside code.
    - Abstraction hides *how*; encapsulation hides *data*.
 
+   </blockquote>
    </details>
 
 7. **Using encapsulation data security is ______** *[nipu bhai mcq 319]*  
@@ -4084,6 +4318,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Ensured to some extent.** Encapsulation protects data, but not completely. It can still be bypassed, so it gives security only to some extent.
 
@@ -4100,6 +4335,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Benefits: controlled access, validation in setters, easier maintenance, flexibility.
    - Data hiding is achieved by encapsulation together with access specifiers.
 
+   </blockquote>
    </details>
 
 8. **Which OOP concept binds data and the methods that operate on it and hides internal details?** *[nipu bhai mcq clouditorg exam]*  
@@ -4112,6 +4348,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Encapsulation.** Encapsulation binds data and the methods that work on that data into a class, and hides the internal details from outside code.
 
@@ -4134,6 +4371,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Class = unit of encapsulation; object = instance of a class.
    - Encapsulation is implemented with access specifiers (private, protected, public).
 
+   </blockquote>
    </details>
 
 9. **Which OOP characteristic binds data and methods together as one unit?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -4146,6 +4384,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Encapsulation.** Encapsulation binds data and the methods that use that data together into a single unit, the class.
 
@@ -4163,6 +4402,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Implemented with `private` fields and public getters/setters.
    - Benefits: security, control over data, easier maintenance and testing.
 
+   </blockquote>
    </details>
 
 10. **In oops public, private & protected are** *[nipu bhai mcq 744]*  
@@ -4175,6 +4415,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Access Modifiers.** `public`, `private` and `protected` are keywords that decide *who* is allowed to use a class member (a field or a method). Such keywords are called **access modifiers** (in C++ they are also called *access specifiers*).
 
@@ -4203,6 +4444,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - C++ has only three: private, protected, public. A C++ `class` is private by default; a `struct` is public by default.
    - Non-access modifiers (static, final, abstract) are a different group.
 
+   </blockquote>
    </details>
 
 11. **Which statement is TRUE regarding protected members?** *[nipu bhai mcq 745]*  
@@ -4215,6 +4457,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) They can be accessed directly by derived classes.** The keyword `protected` hides a member from outside code but still lets child (derived) classes use it directly.
 
@@ -4250,6 +4493,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In C++, `friend` functions/classes can also reach private and protected members.
    - In Java, `protected` also gives access to every class in the same package.
 
+   </blockquote>
    </details>
 
 12. **A private member of a class is visible to** *[nipu bhai mcq 744]*  
@@ -4262,6 +4506,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) only members of same class.** A `private` member can be used only by code written inside the class that declares it.
 
@@ -4291,6 +4536,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Private methods cannot be overridden, because a subclass cannot see them.
    - A constructor can be private (used in the Singleton pattern).
 
+   </blockquote>
    </details>
 
 13. **Consider:** *[nipu bhai mcq 744], [nipu bhai mcq 745], [nipu bhai mcq 747]*  
@@ -4311,6 +4557,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Member functions/friends with permitted access of class A.** In C++, a `private` member such as `x` can be used directly only by the member functions of class `A` and by functions or classes that `A` declares as its `friend`.
 
@@ -4341,6 +4588,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Access in C++ is per class, not per object: a member function of `A` can read `x` of another `A` object.
    - Friendship is not inherited and not mutual.
 
+   </blockquote>
    </details>
 
 14. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
@@ -4355,6 +4603,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) No.** A derived class B can never directly use a `private` member of its base class A.
 
@@ -4386,6 +4635,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - Private members are not inherited in the usable sense, and private methods cannot be overridden.
 
+   </blockquote>
    </details>
 
 15. **Which statement best distinguishes abstraction from encapsulation?** *[nipu bhai mcq 747]*  
@@ -4398,6 +4648,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Abstraction hides implementation details; encapsulation controls access to data.** Abstraction is about *showing only what the user needs*. Encapsulation is about *wrapping data and methods together and guarding the data*.
 
@@ -4423,6 +4674,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - The four pillars of OOP: Encapsulation, Abstraction, Inheritance, Polymorphism.
    - Data hiding is a result of encapsulation.
 
+   </blockquote>
    </details>
 
 ## Exception Handling (11)
@@ -4437,6 +4689,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Before derived class is not allowed by compiler.** In Java, if a `catch` for a base (parent) exception comes before a `catch` for its derived (child) exception, the child's catch can never run, so the compiler reports an error.
 
@@ -4462,6 +4715,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Java: wrong order → compile error. C++: wrong order compiles (maybe with a warning), but the derived handler never runs.
    - In a multi-catch (`catch (A | B e)`), A and B must not be parent and child.
 
+   </blockquote>
    </details>
 
 2. **To catch more than one exception in one catch block, how are the exceptions separated in the syntax?** *[nipu bhai mcq 84]*  
@@ -4474,6 +4728,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Vertical bar.** From Java 7, one catch block can handle several exception types by separating them with the pipe symbol `|`, which is called the vertical bar.
 
@@ -4500,6 +4755,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Java 7 also added **try-with-resources**, which closes resources automatically.
    - C# uses `when` filters instead; Python uses a tuple: `except (A, B):`.
 
+   </blockquote>
    </details>
 
 3. **Which among the following handles the undefined class in program?** *[nipu bhai mcq 84]*  
@@ -4512,6 +4768,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ClassNotFoundException.** When a program tries to load a class by its name at run time and that class does not exist on the classpath, Java throws `ClassNotFoundException`.
 
@@ -4539,6 +4796,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - Other common ones: `NullPointerException`, `ArithmeticException` (divide by zero), `ArrayIndexOutOfBoundsException`, `NumberFormatException`.
 
+   </blockquote>
    </details>
 
 4. **What is an exception?** *[nipu bhai mcq 84]*  
@@ -4551,6 +4809,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Problem arising during runtime.** An exception is an unwanted event that happens while the program is running and breaks the normal flow of instructions.
 
@@ -4569,6 +4828,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - **Unchecked** exceptions (subclasses of `RuntimeException`) are not checked by the compiler.
    - **Error** (e.g. `OutOfMemoryError`, `StackOverflowError`) means a serious JVM problem that a program usually should not catch.
 
+   </blockquote>
    </details>
 
 5. **What are two exception classes in hierarchy of java exceptions class?** *[nipu bhai mcq 84]*  
@@ -4581,6 +4841,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Runtime exceptions and other exceptions.** The `Exception` class in Java has two kinds of children: `RuntimeException` and its subclasses (unchecked), and all the *other* exceptions (checked).
 
@@ -4605,6 +4866,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - Root of all exceptions and errors: `Throwable` (whose parent is `Object`).
 
+   </blockquote>
    </details>
 
 6. **Which are the two blocks that are used to check error and handle the error?** *[nipu bhai mcq 84]*  
@@ -4617,6 +4879,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Try and catch.** The `try` block holds the code that might cause an error, and the `catch` block holds the code that handles that error.
 
@@ -4648,6 +4911,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - A `try` must be followed by at least one `catch` or a `finally` (or be a try-with-resources).
 
+   </blockquote>
    </details>
 
 7. **Which of these keywords is not a part of exception handling?** *[nipu bhai mcq 306]*  
@@ -4660,6 +4924,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) thrown.** `thrown` is not a Java keyword. Java's exception handling uses exactly five keywords: `try`, `catch`, `finally`, `throw` and `throws`.
 
@@ -4687,6 +4952,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    - `final`, `finally` and `finalize()` are three different things: a modifier, an exception block, and an old clean-up method of `Object`.
 
+   </blockquote>
    </details>
 
 8. **Which of the following is a universal class for exception handling?** *[nipu bhai mcq 745]*  
@@ -4699,6 +4965,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Exceptions.** The `Exception` class can catch any normal exception, because all ordinary exceptions are subclasses of it. So it acts as the universal (catch-all) handler class.
 
@@ -4723,6 +4990,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - In C++, `catch (...)` is the catch-all handler.
    - A general catch must come after the specific ones, or Java gives a compile error.
 
+   </blockquote>
    </details>
 
 9. **Which among the following handles the undefined class exception in the program?** *[nipu bhai mcq 745]*  
@@ -4735,6 +5003,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ClassNotFoundException.** When a program tries to load a class by name at run time and that class cannot be found, Java throws `ClassNotFoundException`. Option (d) is the one that names this class.
 
@@ -4760,6 +5029,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - `NoClassDefFoundError` → an Error, thrown by the JVM when a class that existed at compile time is missing at run time.
    - Typical cause: a missing JDBC driver JAR when calling `Class.forName(...)`.
 
+   </blockquote>
    </details>
 
 10. **How many catch blocks can you use with a single Try block?** *[nipu bhai mcq 746]*  
@@ -4772,6 +5042,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) As many as required.** One `try` block can be followed by any number of `catch` blocks — one for each kind of exception you want to handle differently. There is no fixed limit.
 
@@ -4805,6 +5076,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Only one `finally` block is allowed per `try`.
    - Java 7 multi-catch: `catch (A | B e)`.
 
+   </blockquote>
    </details>
 
 11. **When does the Array Index Out Of Bounds Exception occur?** *[nipu bhai mcq 728]*  
@@ -4817,6 +5089,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Run-time.** `ArrayIndexOutOfBoundsException` happens while the program is running, when code tries to use an array index that is negative or greater than or equal to the array's length.
 
@@ -4842,6 +5115,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - Valid array index range: `0` to `length - 1`.
    - In C/C++ there is no such check; an out-of-range index gives **undefined behaviour** instead of an exception.
 
+   </blockquote>
    </details>
 
 ## Abstract Classes (2)
@@ -4856,6 +5130,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Abstract class.** An abstract class cannot be instantiated — you cannot write `new Shape()` if `Shape` is abstract — because it is incomplete.
 
@@ -4884,6 +5159,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A class cannot be both `abstract` and `final`.
    - In C++, a class with at least one pure virtual function (`virtual void f() = 0;`) is abstract.
 
+   </blockquote>
    </details>
 
 2. **Which of following does not have a body** *[nipu bhai mcq 744]*  
@@ -4896,6 +5172,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) An Abstract Method.** An abstract method is declared with only its signature (name, parameters and return type) and ends with a semicolon — it has no body `{ }`.
 
@@ -4923,4 +5200,5 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    - A subclass must override all abstract methods, or it must be declared abstract itself.
    - C++ equivalent: a **pure virtual function**, `virtual void sound() = 0;`.
 
+   </blockquote>
    </details>

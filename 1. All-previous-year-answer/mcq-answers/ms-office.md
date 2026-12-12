@@ -25,6 +25,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) =.** In Excel, every formula starts with the equal sign (`=`). The `=` tells Excel: "do not store this as plain text, calculate it."
 
@@ -41,12 +42,14 @@
    - Relative reference `A1`, absolute `$A$1`, mixed `$A1` or `A$1`; F4 cycles through them.
    - Common errors: `#DIV/0!` (divide by zero), `#NAME?` (unknown name), `#REF!` (bad reference), `#VALUE!` (wrong data type), `#####` (column too narrow).
 
+   </blockquote>
    </details>
 
 2. **একটি অফিসের কর্মচারীর ১০০০ টাকার কম সেলারে বের করার এবং ১০% কমিশন যুক্ত করার এক্সেল syntax লিখুন। HTML এর কোন tag ব্যবহার করে স্ক্রলিং text করা হয়।** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 475 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Excel — `=IF(A2<1000, A2*1.1, A2)` (or `=IF(A2<1000, A2*10%, 0)` for the commission alone); HTML — the `<marquee>` tag makes scrolling text.**
 
@@ -87,6 +90,7 @@
    - `COUNTIF(A2:A100,"<1000")` counts how many salaries are below 1000; `SUMIF` adds them.
    - `<marquee>` = scrolling, `<blink>` = blinking (both obsolete).
 
+   </blockquote>
    </details>
 
 3. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
@@ -99,6 +103,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) = sum(C9:C12).** It starts with `=`, so Excel treats it as a formula, and `SUM(C9:C12)` adds every cell from C9 to C12.
 
@@ -114,6 +119,7 @@
    - Other common functions: `AVERAGE`, `MAX`, `MIN`, `COUNT` (counts numbers), `COUNTA` (counts non-empty cells), `IF`, `VLOOKUP`.
    - Colon `:` = range operator; comma `,` = union (list of separate cells).
 
+   </blockquote>
    </details>
 
 4. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
@@ -126,6 +132,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Array Formula.** An array formula can do several calculations inside one formula and give back one result or many results.
 
@@ -141,6 +148,7 @@
    - Microsoft 365 *dynamic arrays* spill results; `#SPILL!` error means the spill area is blocked.
    - Dynamic-array functions: `SORT`, `FILTER`, `UNIQUE`, `SEQUENCE`.
 
+   </blockquote>
    </details>
 
 5. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
@@ -153,6 +161,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Formula bar.** The formula bar is the long box just above the column letters. You type or edit a value or formula there, and it goes into the *active cell* (the cell that is selected now).
 
@@ -168,6 +177,7 @@
    - **F2** = edit the active cell; **Esc** = cancel the edit; **Enter** = confirm.
    - **Ctrl + `** (grave accent) shows formulas instead of results in all cells.
 
+   </blockquote>
    </details>
 
 6. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
@@ -180,6 +190,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Labels.** Labels are the text entries — titles, column headings and row headings — that tell the reader what the numbers in a worksheet mean.
 
@@ -195,6 +206,7 @@
    - To store a number as text, start it with an apostrophe: `'0171...`.
    - A *macro* automates repeated work; Excel macros are written in VBA and saved in `.xlsm` files.
 
+   </blockquote>
    </details>
 
 7. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
@@ -207,6 +219,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. MS Excel.** The question asks which program is used to work out different statistical measures. Excel is a spreadsheet program with many built-in statistical functions.
 
@@ -228,6 +241,7 @@
    | Largest / smallest | `MAX` / `MIN` |
    | Correlation | `CORREL` |
 
+   </blockquote>
    </details>
 
 8. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
@@ -240,6 +254,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. Ctrl+Shift+C** (printed as "Clt+Shift+C"). The question asks for the shortcut to copy formatting. In Microsoft Word and PowerPoint, **Ctrl + Shift + C** copies only the formatting, and **Ctrl + Shift + V** pastes that formatting onto other text.
 
@@ -256,6 +271,7 @@
    - **Ctrl + Space** (Word) = remove character formatting.
    - **Ctrl + Alt + V** = Paste Special.
 
+   </blockquote>
    </details>
 
 9. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
@@ -268,6 +284,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) MS Excel.** Microsoft Excel is spreadsheet software — a program that arranges data in rows and columns of cells and calculates with it.
 
@@ -288,6 +305,7 @@
 
    - Excel file extensions: `.xlsx` (2007+), `.xls` (old), `.xlsm` (with macros).
 
+   </blockquote>
    </details>
 
 10. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
@@ -300,6 +318,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. The date value for the day according to system clock.** `=TODAY()` returns today's date, read from the computer's clock, as a date *serial number* that Excel shows in date format.
 
@@ -315,6 +334,7 @@
    - Date serial 1 = 1-Jan-1900 (Windows Excel).
    - Other date functions: `DAY`, `MONTH`, `YEAR`, `DATEDIF`, `NETWORKDAYS`.
 
+   </blockquote>
    </details>
 
 11. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
@@ -327,6 +347,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. The cells selected are marked for cutting.** In Excel, Ctrl+X does not remove anything yet. It draws a moving dotted border (called "marching ants") round the cells and marks them to be moved.
 
@@ -342,6 +363,7 @@
    - **Delete** key clears contents only (cell stays).
    - **Ctrl + Alt + V** = Paste Special (values, formats, transpose ...).
 
+   </blockquote>
    </details>
 
 12. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
@@ -354,6 +376,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Excel.** Microsoft Excel is the Office program used to create spreadsheets.
 
@@ -369,6 +392,7 @@
    - Cell address = column letter + row number, e.g. `B7`.
    - Default file extension: `.xlsx`.
 
+   </blockquote>
    </details>
 
 ## MS Word (5)
@@ -383,6 +407,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. From 8 to Large 72.** The Font Size drop-down list in MS Word shows ready-made sizes starting at 8 points and ending at 72 points.
 
@@ -398,6 +423,7 @@
    - **Ctrl + ]** / **Ctrl + [** = increase / decrease by 1 point.
    - **Ctrl + Shift + P** = jump to the font size box.
 
+   </blockquote>
    </details>
 
 2. **By default, Footers are printed on:** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
@@ -410,6 +436,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. All Pages.** By default, the footer you create in Word is printed at the bottom of every page of the document (more exactly, every page of that section).
 
@@ -425,6 +452,7 @@
    - Double-click the top or bottom margin to edit the header/footer.
    - *Footnote* is different: it appears at the bottom of one page and explains a specific word (Ctrl + Alt + F); *endnote* goes at the end of the document.
 
+   </blockquote>
    </details>
 
 3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
@@ -437,6 +465,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Auto correct.** AutoCorrect in MS Word fixes common typing mistakes, misspellings and capitalization errors automatically, while you type.
 
@@ -453,6 +482,7 @@
    - **AutoFormat As You Type** = turns `1.` into a numbered list, `--` into a dash, etc.
    - **Shift + F7** = Thesaurus.
 
+   </blockquote>
    </details>
 
 4. **Where can you find the horizontal split bar on MS Word screen?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
@@ -465,6 +495,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. On the top of vertical scroll bar.** In MS Word (classic versions), the split bar — a thin box — sits just above the up arrow of the vertical scroll bar.
 
@@ -479,6 +510,7 @@
    - Maximum two panes in one Word window.
    - **View → New Window** opens a second window of the same document; **View Side by Side** compares two documents.
 
+   </blockquote>
    </details>
 
 5. **You cannot close MS Word application by ________.** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
@@ -491,6 +523,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. From File Menu choose close Sub Menu.** File → Close closes only the current document. Word itself stays open, so this does not close the Word application.
 
@@ -506,6 +539,7 @@
    - **Ctrl + N** = new, **Ctrl + O** = open, **Ctrl + S** = save, **F12** = Save As, **Ctrl + P** = print.
    - If the file has unsaved changes, Word asks to save before closing.
 
+   </blockquote>
    </details>
 
 ## MS Office & Shortcuts (3)
@@ -522,6 +556,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) aggrandize.** "Aggrandize" (double *g*, single *d*, ending *-ize*) is the standard dictionary spelling. It means to make something greater in power, wealth, rank or importance, or to make it seem greater than it is.
 
@@ -536,6 +571,7 @@
    - Similar double-letter words often misspelt: **accommodate, embarrass, occurrence, committee, millennium, harass** (one *r*, two *s*).
    - -ize/-ise pairs: organize/organise, realize/realise, recognize/recognise. But some words are **-ise only**: advise, advertise, compromise, exercise, supervise, surprise.
 
+   </blockquote>
    </details>
 
 2. **The most famous romantic poet of English literature is-** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
@@ -548,6 +584,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. William Wordsworth.** Wordsworth is the most famous English Romantic poet. With Samuel Taylor Coleridge he published *Lyrical Ballads* (1798), the book that started the Romantic Movement in English literature.
 
@@ -564,6 +601,7 @@
    - Keats: *Ode to a Nightingale*; Shelley: *Ode to the West Wind*; Byron: *Don Juan*.
    - Father of English poetry: Geoffrey Chaucer.
 
+   </blockquote>
    </details>
 
 ### General Computer & OS Knowledge (1)
@@ -578,6 +616,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Operating System.** An operating system is system software: it manages the computer's hardware and gives a platform on which all other programs run.
 
@@ -599,6 +638,7 @@
 
    - System software runs in the background; application software is what the user works with directly.
 
+   </blockquote>
    </details>
 
 ## MS PowerPoint (3)
@@ -613,6 +653,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) All of the above.** PowerPoint lets you insert `.jpg` and `.gif` pictures and `.wav` sound files into a slide, so all three formats can be added to a show.
 
@@ -628,6 +669,7 @@
    - Images: `.jpg`, `.png` (supports transparency), `.gif` (animation), `.bmp`, `.svg`.
    - A presentation can be saved as a video (`.mp4`) or as PDF.
 
+   </blockquote>
    </details>
 
 2. **Which shortcut key on the keyboard can be used to view slide show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
@@ -640,6 +682,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) F5.** In PowerPoint, pressing **F5** starts the slide show from the first slide.
 
@@ -656,6 +699,7 @@
    - Type a slide number then **Enter** = jump to that slide.
    - **Ctrl + M** = new slide; **Ctrl + D** = duplicate slide.
 
+   </blockquote>
    </details>
 
 3. **What is term used when you press and hold the left mouse key and move the mouse round the slide?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
@@ -668,6 +712,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Dragging.** Pressing and holding the left mouse button while moving the mouse is called *dragging*.
 
@@ -688,6 +733,7 @@
    | Drag and drop | hold, move, release |
    | Hover / point | rest the pointer on an item without clicking |
 
+   </blockquote>
    </details>
 
 ## MS Access (2)
@@ -702,6 +748,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Text.** A name such as "Rahim Uddin" is made of letters, so it is stored as **Text** data (called *Short Text* in Access).
 
@@ -725,6 +772,7 @@
    | OLE Object / Attachment | pictures and files |
    | Hyperlink | web or file links |
 
+   </blockquote>
    </details>
 
 2. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
@@ -737,6 +785,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Worksheets.** A worksheet is part of Microsoft Excel, not an Access database object.
 
@@ -752,4 +801,5 @@
    - Access file extension: `.accdb` (2007+), `.mdb` (old).
    - Worksheet / workbook belong to **Excel**; slide belongs to **PowerPoint**; document belongs to **Word**.
 
+   </blockquote>
    </details>

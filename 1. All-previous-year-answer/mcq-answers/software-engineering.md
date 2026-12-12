@@ -26,6 +26,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Acceptance testing.** Acceptance testing checks whether the finished system meets the customer's business requirements, so the customer can decide to *accept* it and allow release.
 
@@ -49,6 +50,7 @@
    - Types of acceptance testing: User Acceptance Testing (UAT), Business (BAT), Contract (CAT), Regulatory (RAT), Operational (OAT), **Alpha** and **Beta** testing.
    - Acceptance testing is a form of *validation* ("are we building the right product?").
 
+   </blockquote>
    </details>
 
 2. **Which testing level verifies interactions between integrated software components?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
@@ -61,6 +63,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Integration testing.** Integration testing checks how separately built units work **together** — whether they call each other and pass data correctly once they are joined.
 
@@ -80,6 +83,7 @@
    - A *stub* stands in for a called (lower) module; a *driver* stands in for a calling (upper) module.
    - Order of levels: Unit → Integration → System → Acceptance.
 
+   </blockquote>
    </details>
 
 3. **What is a Bug?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
@@ -92,6 +96,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) An error or defect in a software program.** A *bug* is a flaw in software that makes it give a wrong result, behave unexpectedly, or not do what its requirements say.
 
@@ -114,6 +119,7 @@
    - A defect that reaches the end customer and shows up there is called a *failure*.
    - The word "bug" became popular after a real moth was found stuck in the Harvard Mark II computer in 1947.
 
+   </blockquote>
    </details>
 
 4. **Which test ensures that interfaces and linkages between software modules work properly?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 883]*  
@@ -126,6 +132,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Integration test.** An integration test checks the **interfaces** (the connection points) between modules — that one module calls another correctly and the data passed between them is right.
 
@@ -145,6 +152,7 @@
    - Top-down integration uses **stubs**; bottom-up integration uses **drivers**.
    - Big-Bang integration joins all modules at once, which makes it hard to find where a fault is.
 
+   </blockquote>
    </details>
 
 5. **Which one is not a focus of white box testing method?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
@@ -157,6 +165,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) User perspective.** White box testing looks *inside* the code, so it focuses on code logic, code coverage and data flow. Looking at the software only from the user's point of view is the job of black box testing.
 
@@ -177,6 +186,7 @@
    | Main techniques | Statement, branch, condition, path coverage; basis path (cyclomatic complexity); loop testing; data flow testing | Equivalence partitioning, boundary value analysis, decision table, state transition |
    | Usually done by | Developers | Testers / users |
 
+   </blockquote>
    </details>
 
 6. **In software testing, which technique is called structural testing?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
@@ -189,6 +199,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) White box.** White box testing is also called **structural testing**, because its test cases are built from the internal structure of the program — its code, branches, loops and paths.
 
@@ -206,6 +217,7 @@
    - White box techniques: statement coverage, branch (decision) coverage, condition coverage, path coverage, basis path testing using **cyclomatic complexity**, loop testing, data flow testing.
    - Black box techniques: equivalence partitioning, **boundary value analysis**, decision table, cause-effect graph, state transition.
 
+   </blockquote>
    </details>
 
 7. **Integration testing is the process of testing the _____ between two software units or modules.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
@@ -218,6 +230,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Interface.** Integration testing tests the **interface** between two units or modules — the point where one module calls another or passes data to it.
 
@@ -236,6 +249,7 @@
    - **Sandwich / Hybrid** = top-down and bottom-up at the same time, meeting in the middle.
    - Integration testing can be done as black box (testing through interfaces) or white box (looking at the code of the calls).
 
+   </blockquote>
    </details>
 
 8. **Which of the following testing strategy is related to the boundary value analysis?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 419], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)]*  
@@ -248,6 +262,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Black box testing.** Boundary value analysis (BVA) is a **black box** test design technique: test inputs are chosen from the edges of the valid input ranges written in the specification, without looking at the code.
 
@@ -265,6 +280,7 @@
    - For n input variables, basic BVA gives **4n + 1** test cases; robust BVA (adding min−1 and max+1) gives **6n + 1**.
    - BVA and EP are usually used together.
 
+   </blockquote>
    </details>
 
 9. **Objective of integration testing is to find _____** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
@@ -277,6 +293,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) interface error.** The objective of integration testing is to find errors in the **interfaces** between modules — the faults that appear only when separately tested units are joined together.
 
@@ -298,6 +315,7 @@
 
    - Top-down integration → uses **stubs**; bottom-up integration → uses **drivers**.
 
+   </blockquote>
    </details>
 
 10. **______ is a type of software testing where a group of individuals, usually from within the organization, use the software in a simulated or controlled environment to uncover defects.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
@@ -310,6 +328,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Alpha Testing.** Alpha testing is done **inside the organisation**, by its own developers and testers (sometimes with a few invited users), in a controlled or simulated environment at the developer's site, to find defects before the product goes out to real customers.
 
@@ -333,6 +352,7 @@
    - Both alpha and beta are types of **acceptance testing**.
    - Gamma testing is sometimes named as a final check just before release.
 
+   </blockquote>
    </details>
 
 11. **Which of the following testing techniques includes how well the user will understand and interact with the system?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
@@ -345,6 +365,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Usability Testing.** Usability testing checks how easily real users can **understand, learn and use** the system — exactly what the question describes.
 
@@ -360,6 +381,7 @@
    - Common methods: think-aloud testing, moderated and unmoderated sessions, A/B testing, eye-tracking.
    - Other non-functional tests: performance, load, stress, security, compatibility, reliability, recovery, portability.
 
+   </blockquote>
    </details>
 
 12. **______ testing is a testing technique where the actual data verified in the real environment.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
@@ -372,6 +394,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Beta Testing.** Beta testing is done by real users, using **real data in their own, real environment**, before the final release.
 
@@ -388,6 +411,7 @@
    - Beta comes **after** alpha. Both are types of acceptance testing.
    - A product being beta tested is often released as a "beta version" (open beta = anyone can join; closed beta = invited users only).
 
+   </blockquote>
    </details>
 
 13. **Which of the below testing is related to Non-functional testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
@@ -400,6 +424,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Performance testing.** Performance testing is **non-functional testing**: it checks *how well* the system works — its speed, response time, stability and resource use — not *what* it does.
 
@@ -421,6 +446,7 @@
    - **Stress testing** = load beyond the limit, to see how it breaks and recovers.
    - Load and stress testing are both sub-types of performance testing.
 
+   </blockquote>
    </details>
 
 14. **Which of the following testing is also called Acceptance testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
@@ -433,6 +459,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Beta testing.** Beta testing is done by real end users in their own environment to decide whether the product is acceptable, so it is commonly called **user acceptance testing** in exam keys.
 
@@ -453,6 +480,7 @@
    - Types: UAT, BAT (business), CAT (contract), RAT (regulatory), OAT (operational), alpha, beta.
    - Acceptance testing is **validation** ("are we building the right product?").
 
+   </blockquote>
    </details>
 
 15. **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
@@ -465,6 +493,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) A logical error in a program.** A bug is a fault that makes a program run but give a wrong or unexpected result. Among the options, "a logical error in a program" is the closest to this meaning.
 
@@ -486,6 +515,7 @@
    - Error (human mistake) → Defect/Bug (flaw in code) → Failure (wrong behaviour the user sees).
    - Debugging = locating and fixing bugs.
 
+   </blockquote>
    </details>
 
 16. **Which of the following is the appropriate set of test cases, (A, B) when the part of a program shown is tested by decision condition coverage (branch coverage)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*
@@ -502,6 +532,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. {(False, False), (True, True)}.** Branch (decision) coverage needs the whole decision `A OR B` to come out **True at least once and False at least once**, so both the `if` branch and the `else` branch run. Only set d does that.
 
@@ -529,6 +560,7 @@
    - Decision/condition coverage = condition coverage + branch coverage.
    - Multiple condition coverage = all combinations; for 2 conditions that is $2^2 = 4$ tests.
 
+   </blockquote>
    </details>
 
 17. **Software goes through a phase in which errors are verified and studied on simulated user environments. This is referred as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
@@ -541,6 +573,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Alpha testing.** In alpha testing, errors are found and studied in a **simulated user environment** at the developer's site, before the software is given to real users.
 
@@ -563,6 +596,7 @@
    - Order: Alpha → Beta → (Gamma, if used) → Release.
    - Alpha and beta are both kinds of acceptance testing.
 
+   </blockquote>
    </details>
 
 18. **________ is an integration testing that is commonly used when software products are being developed. It is designed as a pacing mechanism for time-critical project, allowing the software team to assess its project on a frequent basis.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)]*  
@@ -575,6 +609,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Smoke testing.** Smoke testing is an integration testing approach often used when software products are being built. The current build is checked often (even daily) so the team can judge the project's progress on a regular basis. This is why it is called a *pacing mechanism* for time-critical projects.
 
@@ -596,6 +631,7 @@
    - Benefits of daily smoke tests: integration risk falls, errors are easier to find, and progress is easy to measure.
    - Smoke testing does not replace detailed functional, regression or non-functional testing.
 
+   </blockquote>
    </details>
 
 19. **কোন Testing দিয়ে Input-Output ঠিক আছে কিনা বুঝা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
@@ -608,6 +644,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Black-box Testing.** Black-box testing gives the program inputs and checks whether the outputs are correct, as the requirements say, **without looking at the code**. So it is the testing used to see whether input and output are right.
 
@@ -627,6 +664,7 @@
    - White box = structural = glass box; based on the code; techniques: statement, branch, path coverage, cyclomatic complexity.
    - Grey box = a mix of both.
 
+   </blockquote>
    </details>
 
 20. **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
@@ -639,6 +677,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Gamma testing.** Gamma testing is described as the **final stage of testing just before release**. The product is checked once more for readiness, and usually no new features are changed; only very serious defects are fixed.
 
@@ -661,6 +700,7 @@
 
    - All three come after system testing and are linked with acceptance of the product.
 
+   </blockquote>
    </details>
 
 21. **Modified software goes through a phase where it is tested in the user’s site or live environment. This is referred as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
@@ -673,6 +713,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Beta testing.** Beta testing is done at the **user's site, in the live environment**, by real users before the final release.
 
@@ -690,6 +731,7 @@
    - A **beta version** may be closed (invited users) or open (anyone can join).
    - Alpha = developer's site, simulated environment, internal testers, before beta.
 
+   </blockquote>
    </details>
 
 22. **A Non-Functional Software testing is done to check if the user interface is easy to use and understand-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
@@ -702,6 +744,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Usability Testing.** Usability testing is a **non-functional** test that checks whether the user interface is easy to use, learn and understand.
 
@@ -718,6 +761,7 @@
    - Other non-functional tests: performance, load, stress, security, compatibility, reliability, recovery.
    - *Accessibility testing* is a close cousin: it checks that people with disabilities (for example, blind users with screen readers) can use the system.
 
+   </blockquote>
    </details>
 
 23. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
@@ -730,6 +774,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Regression testing.** Regression testing re-runs existing tests after a change — a bug fix, a new feature or any code edit — to make sure the features that already worked are **not broken** by the change.
 
@@ -749,6 +794,7 @@
    - Types: retest-all (run every test), regression test selection (run only affected tests), test case prioritisation (run the most important first).
    - Regression tests are the best candidates for **automation** (e.g. Selenium).
 
+   </blockquote>
    </details>
 
 24. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
@@ -761,6 +807,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Bottom-up testing.** Bottom-up integration testing starts with the **lowest-level (fundamental) modules** first and then moves upward, joining higher-level modules one level at a time.
 
@@ -785,6 +832,7 @@
 
    - Top-down shows a working skeleton of the system early; bottom-up tests the basic modules thoroughly early.
 
+   </blockquote>
    </details>
 
 25. **Testing of software with actual data and in actual environment is known as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
@@ -797,6 +845,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Beta testing.** Testing with **actual data in the actual environment**, by real users at their own site, is called beta testing.
 
@@ -819,6 +868,7 @@
 
    - Both are types of acceptance testing; beta is also called field testing.
 
+   </blockquote>
    </details>
 
 26. **Test case is written by-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
@@ -831,6 +881,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Tester.** A *test case* is a written set of steps, input data and expected results used to check one feature. Writing test cases is the main job of the tester (also called the QA or test engineer).
 
@@ -853,6 +904,7 @@
    - A test case has: Test case ID, description, pre-conditions, test steps, test data, expected result, actual result, status (pass/fail).
    - Test cases are written in the *test case development* phase of the STLC (Software Testing Life Cycle).
 
+   </blockquote>
    </details>
 
 27. **testing is performed without knowledge of the internal implementation?** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
@@ -865,6 +917,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Black box.** In black box testing the tester checks the software only through its inputs and outputs, without looking at the internal code.
 
@@ -888,6 +941,7 @@
    | Techniques | Equivalence partitioning, boundary value analysis, decision table | Statement, branch and path coverage, cyclomatic complexity |
    | Grey box | Partial knowledge of the code | |
 
+   </blockquote>
    </details>
 
 ## SDLC Models (27)
@@ -902,6 +956,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Incident register.** An incident register (also called an incident log) is the record where an IT team writes down every incident and how it was solved.
 
@@ -919,6 +974,7 @@
    - **Change register / change log** = records approved changes to systems.
    - **Service desk** = the single point of contact where users report incidents.
 
+   </blockquote>
    </details>
 
 2. **Which maintenance activity is appropriate when a bank must comply with a new regulatory requirement?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -931,6 +987,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Adaptive.** Adaptive maintenance changes software so it keeps working when its outside environment changes — and a new government or bank regulation is such a change.
 
@@ -953,6 +1010,7 @@
    - Swanson first gave three types (corrective, adaptive, perfective); preventive was added later.
    - Perfective maintenance usually takes the biggest share of maintenance effort.
 
+   </blockquote>
    </details>
 
 3. **In the Software Development Life Cycle (SDLC), which phase primarily identifies user needs and system requirements?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
@@ -965,6 +1023,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Requirements analysis.** The requirements analysis phase is where the team finds out what users need and what the system must do.
 
@@ -984,6 +1043,7 @@
    - Requirement elicitation techniques: interview, brainstorming, questionnaire, JAD session, prototyping, use cases.
    - Errors made in the requirements phase are the most costly to fix later.
 
+   </blockquote>
    </details>
 
 4. **In Scrum, a fixed-length iteration that produces a potentially shippable increment is called a:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
@@ -996,6 +1056,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Sprint.** In Scrum, a sprint is a fixed-length time box, usually one to four weeks, in which the team builds a usable piece of the product called an *increment*.
 
@@ -1021,6 +1082,7 @@
    | Daily scrum | 15-minute daily meeting |
    | Increment | Usable output that meets the "Definition of Done" |
 
+   </blockquote>
    </details>
 
 5. **Which development model emphasizes short iterations and frequent feedback?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
@@ -1033,6 +1095,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Agile.** The Agile model builds software in short iterations and asks the customer for feedback at the end of each one.
 
@@ -1049,6 +1112,7 @@
    - Popular Agile methods: Scrum, Extreme Programming (XP), Kanban, Feature Driven Development (FDD), DSDM, Crystal.
    - XP practices: pair programming, test-driven development, continuous integration, small releases.
 
+   </blockquote>
    </details>
 
 6. **Which model is known as linear sequential model?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
@@ -1061,6 +1125,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Waterfall.** The waterfall model is also called the *linear sequential model* (or classic life cycle) because its phases run one after another in a straight line.
 
@@ -1082,6 +1147,7 @@
    | RAD | Rapid Application Development, very short cycle (60–90 days) |
    | Incremental | Delivers the product in parts (increments) |
 
+   </blockquote>
    </details>
 
 7. **Which of the following is a key principle of "Agile" project management?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
@@ -1094,6 +1160,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Iterative development and customer collaboration.** Agile builds software in small repeated cycles and keeps the customer involved all the time.
 
@@ -1115,6 +1182,7 @@
    - Key principles: satisfy the customer by early and continuous delivery; welcome changing requirements even late; deliver working software frequently (weeks, not months); business people and developers work together daily; working software is the main measure of progress; face-to-face talk is the best way to share information.
    - A trick question often flips one value (e.g. "plan over change") — the flipped version is always wrong.
 
+   </blockquote>
    </details>
 
 8. **Which of the following explains a Sprint in Scrum methodology?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 883]*  
@@ -1127,6 +1195,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A fixed-length period to develop a product increment.** A sprint is a time box of one month or less (usually 1–4 weeks) in which the Scrum team builds a usable increment of the product.
 
@@ -1149,12 +1218,14 @@
    - Three Scrum artifacts: product backlog, sprint backlog, increment.
    - Three roles: Product Owner, Scrum Master, Developers.
 
+   </blockquote>
    </details>
 
 9. **(b) What is the advantage of the Agile methodology over the Waterfall methodology?** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 235]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Model answer: Agile delivers working software in short cycles and welcomes changing requirements, while Waterfall finishes each phase fully before the next starts, so late changes are hard and costly.**
 
@@ -1178,6 +1249,7 @@
    - Agile Manifesto (2001) values: individuals and interactions, working software, customer collaboration, responding to change.
    - Waterfall is also called the *linear sequential* model.
 
+   </blockquote>
    </details>
 
 10. **Key disadvantage of the sequential waterfall model is:** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
@@ -1190,6 +1262,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Lack of client feedback.** In the sequential waterfall model the client sees working software only near the end, so there is very little chance to give feedback during development.
 
@@ -1205,6 +1278,7 @@
    - **Disadvantages:** no feedback path / little client involvement; hard to handle requirement changes; testing comes late, so bugs are found late; no working software until the end; high risk for large or unclear projects.
    - Fix: the *iterative waterfall model* adds feedback paths to earlier phases.
 
+   </blockquote>
    </details>
 
 11. **What is the major drawback of waterfall Model?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
@@ -1217,6 +1291,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) It is inflexible and not suitable for changing requirements.** The waterfall model freezes requirements at the start, so a change later forces the team to go back through every phase.
 
@@ -1240,12 +1315,14 @@
 
    - Waterfall also: testing comes late, and working software appears only at the end.
 
+   </blockquote>
    </details>
 
 12. **ধরুন একটি প্রজেক্ট ডেভেলপমেন্ট করবেন এতে আনুষাঙ্গিক অনেক কিছুই প্রয়োজন। একটি প্রজেক্ট ডেভেলপ করা পরিপূর্ণ ভাবে করা সম্ভব না সে ক্ষেত্রে এর কস্টিং বা বাজেট সাশ্রয়ী করা দরকার এর জন্যে agile বা waterfall প্রজেক্ট ডেভেলপ করার ক্ষেত্রে আপনি কোনটি নির্বাচন করবেন? কেন করবেন ব্যাখ্যা করুন।** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 475 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Agile.** When the full project cannot be defined in advance and the budget must be kept low, Agile is the better choice, because it builds the software in small pieces, gets feedback after each piece, and spends money only on the features that matter most.
 
@@ -1277,6 +1354,7 @@
    | Best for | small, stable, well-defined projects | unclear or changing requirements |
    | Popular frameworks | — | Scrum, Kanban, XP |
 
+   </blockquote>
    </details>
 
 13. **How many steps in waterfall model?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
@@ -1289,6 +1367,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 6.** The waterfall model is usually taught with six phases: Requirements, Design, Development (coding), Testing, Deployment and Maintenance.
 
@@ -1313,6 +1392,7 @@
    - Each phase ends with a document (SRS, design document, code, test report).
    - Classical waterfall has no feedback path; the iterative waterfall adds feedback paths.
 
+   </blockquote>
    </details>
 
 14. **Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
@@ -1325,6 +1405,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Adaptive maintenance.** Adaptive maintenance changes a system so it keeps working when its software environment changes, such as a new operating system, compiler, database or hardware.
 
@@ -1348,6 +1429,7 @@
    - Maintenance as a whole is the most costly phase over a product's life.
    - *Reverse engineering* and *re-engineering* are activities used during maintenance of old (legacy) systems.
 
+   </blockquote>
    </details>
 
 15. **A branch office, location or other data processing centers, where a newly developed system is used under normal operating conditions for several months, to test it, is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
@@ -1360,6 +1442,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Beta test data.** Running a new system at a real branch or user site, under normal working conditions, for weeks or months is called *beta testing*, and the real data used there is beta test data.
 
@@ -1386,6 +1469,7 @@
 
    - Both are forms of acceptance testing.
 
+   </blockquote>
    </details>
 
 16. **________ is natural language statements that look like programming code.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
@@ -1398,6 +1482,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Pseudo code.** Pseudocode is a way of writing an algorithm in plain English statements that look like program code but follow no real language's rules.
 
@@ -1422,6 +1507,7 @@
    - Pseudocode has no standard syntax and cannot be compiled or run.
    - Flowchart symbols: oval = start/end, rectangle = process, diamond = decision, parallelogram = input/output.
 
+   </blockquote>
    </details>
 
 17. **The process of making object code form one system work on another type of system is called ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
@@ -1434,6 +1520,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Porting.** Porting is the process of changing a program so that it runs on a different type of computer system, such as a different CPU or operating system.
 
@@ -1451,6 +1538,7 @@
    - **Compiler** turns source code into object code; **linker** joins object files into an executable; **loader** loads it into memory.
    - *Cross compiler* = runs on one machine but produces code for another machine.
 
+   </blockquote>
    </details>
 
 18. **Programmers being roughly out the logic they will use in the ________ stage of software SDLC.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
@@ -1463,6 +1551,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Design.** Programmers rough out (sketch) the logic of a program in the design stage, before any code is written.
 
@@ -1479,6 +1568,7 @@
    - *Top-down design* breaks the problem into smaller modules step by step (stepwise refinement).
    - *Desk checking* means tracing the logic by hand on paper before running it.
 
+   </blockquote>
    </details>
 
 19. **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
@@ -1491,6 +1581,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Both A & B.** PERT and CPM are both project scheduling methods, and both can be used to schedule a software project.
 
@@ -1508,6 +1599,7 @@
    - CMM levels: Initial → Repeatable → Defined → Managed → Optimizing.
    - Effort estimation (not scheduling) tools: COCOMO, function point analysis.
 
+   </blockquote>
    </details>
 
 20. **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
@@ -1520,6 +1612,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) operations detail.** Program background, program functions and computing requirements describe how the program works in use, so they belong to the *operations detail* part of the program documentation.
 
@@ -1535,6 +1628,7 @@
    - *Program documentation* includes: program description, program specification, flowcharts or pseudocode, source listing, test data and results, and an operations (user/operator) manual.
    - Good documentation makes maintenance much easier.
 
+   </blockquote>
    </details>
 
 21. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 395], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
@@ -1547,6 +1641,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Test Closure.** Test closure is the last phase of the *Software Testing Life Cycle (STLC)*, not a phase of the Software Development Life Cycle (SDLC).
 
@@ -1572,6 +1667,7 @@
    - STLC runs inside the testing part of the SDLC.
    - The main output of test planning is the *test plan*; of test closure, the *test closure report*.
 
+   </blockquote>
    </details>
 
 22. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
@@ -1584,6 +1680,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Testing.** Among the phases given, testing usually takes the most time and effort, because the software is tested at many levels and every bug found must be fixed and re-tested.
 
@@ -1602,6 +1699,7 @@
    - Most expensive errors to fix → errors made in the **requirements** phase.
    - Levels of testing (in order): unit → integration → system → acceptance.
 
+   </blockquote>
    </details>
 
 23. **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
@@ -1614,6 +1712,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) modeling.** In Pressman's waterfall model, the *modeling* phase is where analysis and design are done — the system design is prepared and the overall architecture is defined.
 
@@ -1644,6 +1743,7 @@
    - These five activities form the *generic process framework* used by every Pressman process model.
    - *Umbrella activities* (project tracking, risk management, quality assurance, configuration management) run across all of them.
 
+   </blockquote>
    </details>
 
 24. **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
@@ -1656,6 +1756,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) top-down method.** The top-down method is the standard approach for writing and designing a program: start with the whole problem and break it step by step into smaller parts.
 
@@ -1677,6 +1778,7 @@
 
    - Other names for top-down design: stepwise refinement, structured design, modular programming.
 
+   </blockquote>
    </details>
 
 25. **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
@@ -1689,6 +1791,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Evolutionary-model.** A prototype is developed in the evolutionary (prototyping) model, which builds a quick working model early and keeps improving it from user feedback.
 
@@ -1709,6 +1812,7 @@
    - Other types: incremental prototyping, extreme prototyping (web apps).
    - Drawback: users may think the prototype is the finished product.
 
+   </blockquote>
    </details>
 
 26. **In Agile, backlog refers to the list of:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
@@ -1721,6 +1825,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) features and tasks to be developed.** In Agile, the backlog is an ordered list of all the features, user stories, fixes and tasks that the team still has to build.
 
@@ -1743,6 +1848,7 @@
    | Burndown chart | Shows remaining work against time |
    | Velocity | Story points finished per sprint |
 
+   </blockquote>
    </details>
 
 27. **In Agile, software is delivered:** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
@@ -1755,6 +1861,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) in small incremental iterations.** Agile delivers working software little by little, at the end of every short iteration, instead of one big delivery at the end.
 
@@ -1771,6 +1878,7 @@
    - Working software is the primary measure of progress.
    - Continuous integration (CI) and continuous delivery (CD) support frequent delivery.
 
+   </blockquote>
    </details>
 
 ## Software Design & Metrics (15)
@@ -1785,6 +1893,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Microservices architecture.** In microservices, each part of the application is a separate small service, so each one can be scaled on its own.
 
@@ -1808,6 +1917,7 @@
    - Services talk through APIs (often REST) or message brokers; an *API gateway* is the single entry point for clients.
    - Docker (containers) and Kubernetes (orchestration) are commonly used to run microservices.
 
+   </blockquote>
    </details>
 
 2. **Which architecture decomposes an application into small, independently deployable services?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
@@ -1820,6 +1930,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Microservices.** Microservices architecture breaks an application into small services, each doing one business job, and each service can be deployed on its own.
 
@@ -1839,6 +1950,7 @@
    - Older related idea: **SOA** (Service-Oriented Architecture) uses larger services, often linked by an enterprise service bus (ESB).
    - Moving a monolith to microservices step by step uses the *Strangler Fig* pattern.
 
+   </blockquote>
    </details>
 
 3. **A control-flow graph (one connected component) has 14 edges and 11 nodes. Its cyclomatic complexity is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
@@ -1851,6 +1963,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5.** For a control-flow graph, cyclomatic complexity is $V(G) = E - N + 2P$, and here that gives 14 − 11 + 2 = 5.
 
@@ -1886,6 +1999,7 @@
    - V(G) = number of independent paths = minimum number of test cases for basis path coverage.
    - 1–10 is usually treated as simple, low-risk code; above 10 the code gets harder to test.
 
+   </blockquote>
    </details>
 
 4. **A good software design should have:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
@@ -1898,6 +2012,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) High cohesion and low coupling.** A good module does one focused job (high cohesion) and depends on other modules as little as possible (low coupling).
 
@@ -1925,6 +2040,7 @@
    - Best coupling = data coupling; worst coupling = content coupling.
    - Cohesion is an *intra*-module measure; coupling is an *inter*-module measure.
 
+   </blockquote>
    </details>
 
 5. **What is a key characteristic of microservices?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
@@ -1937,6 +2053,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Independent deployment.** In a microservices system, each small service can be built, deployed and scaled on its own, without redeploying the rest of the application.
 
@@ -1964,6 +2081,7 @@
    - **API Gateway**: the single entry point that routes client requests to the right service.
    - Common challenges: network latency, data consistency, harder testing and debugging.
 
+   </blockquote>
    </details>
 
 6. **Which UML diagram is primarily used to represent the interactions between users and a software system?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 2026 nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
@@ -1976,6 +2094,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Use Case Diagram.** A use case diagram shows the users (actors) of a system and the functions (use cases) they can use.
 
@@ -2004,6 +2123,7 @@
    - Behavioral: use case, activity, state machine, plus 4 interaction diagrams (sequence, communication, timing, interaction overview).
    - `<<include>>` = always performed; `<<extend>>` = optional or conditional behaviour.
 
+   </blockquote>
    </details>
 
 7. **Which principle is followed during user interface design?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
@@ -2016,6 +2136,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) User-centered design.** A user interface (UI) should be designed around the needs, goals and abilities of the people who will use it.
 
@@ -2033,6 +2154,7 @@
    - Shneiderman's "golden rules" of UI design include: strive for consistency, offer informative feedback, prevent errors, permit easy reversal of actions (undo), and reduce short-term memory load.
    - **Usability** is the quality goal of UI design: learnability, efficiency, memorability, few errors, satisfaction.
 
+   </blockquote>
    </details>
 
 8. **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)]*  
@@ -2045,6 +2167,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 45.** A class is maximally cohesive when every method is connected to every other method, and 10 methods have 10 × 9 / 2 = 45 such pairs.
 
@@ -2071,6 +2194,7 @@
    - **LCOM** (Lack of Cohesion of Methods) counts method pairs that share *no* variable; lower LCOM = better cohesion.
    - Good design: **high cohesion, low coupling**.
 
+   </blockquote>
    </details>
 
 9. **Cyclomatic complexity is a software metric used in _____** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 419], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
@@ -2083,6 +2207,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) White box testing.** Cyclomatic complexity is computed from the program's control-flow graph, so the tester must see the code's internal structure — that is white box testing.
 
@@ -2106,6 +2231,7 @@
    - V(G) = E − N + 2 = decision nodes + 1 = number of regions.
    - Cyclomatic complexity was introduced by **Thomas McCabe** (1976).
 
+   </blockquote>
    </details>
 
 10. **The degree of interaction between two modules is known as-** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
@@ -2118,6 +2244,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Coupling.** Coupling is the degree of interaction, or interdependence, between two modules.
 
@@ -2146,6 +2273,7 @@
    - Coupling = *inter*-module; cohesion = *intra*-module.
    - Good design: **low coupling, high cohesion**.
 
+   </blockquote>
    </details>
 
 11. **Assuming the existence of a start and end nodes for a program graph (PG), the total number of Paths is equivalent to _______ set of test data required to test software.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 939]*  
@@ -2158,6 +2286,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Minimum.** Each path from the start node to the end node must be run by at least one test case, so the number of paths gives the *minimum* number of test data sets needed.
 
@@ -2178,6 +2307,7 @@
    - Coverage strength: path coverage ⊃ branch coverage ⊃ statement coverage.
    - A loop can make the total number of paths infinite, which is why basis paths are used.
 
+   </blockquote>
    </details>
 
 12. **In software development, value adjustment factors include the following among others:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936], [nipu bhai mcq 414]*  
@@ -2190,6 +2320,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) the criticality of the performance and reusability of the code.** The value adjustment factor (VAF) in function point analysis is built from 14 general system characteristics, and *performance criticality* and *code reusability* are two of them.
 
@@ -2211,6 +2342,7 @@
    - VAF range 0.65–1.35 (each GSC 0–5, so F is 0–70).
    - VAF is also called CAF (Complexity Adjustment Factor) in some books.
 
+   </blockquote>
    </details>
 
 13. **________ is qualitative measure that refers to the number of connections between a ‘calling’ and a ‘called’ module and the complexity of these connections.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -2223,6 +2355,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Coupling.** Coupling describes how many connections exist between a calling module and a called module, and how complex those connections are.
 
@@ -2242,6 +2375,7 @@
    - Pressman: coupling is "a qualitative indication of the degree to which a module is connected to other modules"; cohesion is "a qualitative indication of the degree to which a module focuses on just one thing".
    - Goal: **low coupling, high cohesion**.
 
+   </blockquote>
    </details>
 
 14. **ISO 9126 quality factors consist of –** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
@@ -2254,6 +2388,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) functionality, reliability, effectiveness, usability, maintainability and portability.** ISO 9126 defines six quality characteristics; option b lists them, except that the standard's word is **efficiency**, not "effectiveness".
 
@@ -2284,6 +2419,7 @@
    - ISO 9126 was replaced by **ISO/IEC 25010** (2011), which has eight characteristics: it adds **security** and **compatibility**.
    - Other quality models: McCall (1977), Boehm (1978).
 
+   </blockquote>
    </details>
 
 15. **DFD stands for-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
@@ -2296,6 +2432,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) data flow diagram.** A DFD is a picture that shows how data moves through a system — from where it enters, through the processes that change it, to where it is stored or sent out.
 
@@ -2321,6 +2458,7 @@
    - DFD is a tool of **structured analysis**; a **data dictionary** describes every data item used in the DFD.
    - A DFD shows *data* flow; a flowchart shows *control* flow.
 
+   </blockquote>
    </details>
 
 ## Software Engineering Fundamentals (8)
@@ -2335,6 +2473,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Annual change traffic.** In Boehm's maintenance model, ACT is the fraction of a program's source code that is changed (added, deleted or modified) in one year.
 
@@ -2358,6 +2497,7 @@
    - Perfective maintenance usually takes the biggest share of maintenance effort.
    - Other maintenance models: Quick-fix, Iterative enhancement, Reuse-oriented, Boehm, Taute.
 
+   </blockquote>
    </details>
 
 2. **Which of the following tools is primarily used for version control?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
@@ -2370,6 +2510,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Git.** Git is a version control system: it records every change to the source code so that a team can see the history, work in parallel and go back to an older version.
 
@@ -2395,6 +2536,7 @@
 
    - Centralized VCS: SVN, CVS (one central server). Distributed VCS: Git, Mercurial.
 
+   </blockquote>
    </details>
 
 3. **Which Git command is used in file local repository?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
@@ -2407,6 +2549,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) git init.** `git init` creates a new, empty Git repository in the current folder on your own computer — a *local* repository.
 
@@ -2440,6 +2583,7 @@
    | `git status` | show changed and staged files |
    | `git log` | show commit history |
 
+   </blockquote>
    </details>
 
 4. **Which tool is used for version control?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
@@ -2452,6 +2596,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Git.** Git tracks every change made to source code and lets developers manage versions, branches and history.
 
@@ -2470,6 +2615,7 @@
    - Git was created by **Linus Torvalds** in 2005 for Linux kernel development.
    - DevOps toolchain at a glance: Git (code) → Maven/Gradle (build) → Jenkins (CI/CD) → Docker (container) → Kubernetes (orchestration).
 
+   </blockquote>
    </details>
 
 5. **Source code translation and Program modularization are the activities of** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
@@ -2482,6 +2628,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Reengineering.** Source code translation and program modularisation are two of the activities in the software **re-engineering** process, as listed by Ian Sommerville.
 
@@ -2509,6 +2656,7 @@
    - **Sommerville's** activities: source code translation, reverse engineering, program structure improvement, program modularisation, data re-engineering.
    - Reverse engineering goes from code to design (higher abstraction); forward engineering goes from design to code.
 
+   </blockquote>
    </details>
 
 6. **The main goal of project scheduling is to:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
@@ -2521,6 +2669,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) allocate resources & set deadlines.** Project scheduling decides which task is done when and by whom, so that people and other resources are assigned and every task gets a deadline.
 
@@ -2544,6 +2693,7 @@
    - PERT expected time = (O + 4M + P) / 6.
    - Activities on the critical path have zero slack (float).
 
+   </blockquote>
    </details>
 
 7. **Alpha-Beta pruning can: ?** *[49th Special BCS nipu bhai mcq 419]*  
@@ -2556,6 +2706,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Only reduces the number of nodes evaluated.** Alpha-beta pruning skips branches that cannot change the final decision, so it gives exactly the same result as plain minimax while looking at fewer nodes.
 
@@ -2584,6 +2735,7 @@
    - Best case lets the search go about twice as deep in the same time.
    - Move ordering matters: checking the best moves first gives the most pruning.
 
+   </blockquote>
    </details>
 
 8. **Adaptive maintenance is required when:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
@@ -2596,6 +2748,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) the environment such as OS, hardware changes.** Adaptive maintenance changes the software so that it keeps working when its environment changes — a new operating system, new hardware, a new database or new laws and rules.
 
@@ -2619,6 +2772,7 @@
    - Perfective maintenance usually takes the largest share (about 50%) of maintenance effort.
    - Preventive maintenance is also called *re-engineering* in some books.
 
+   </blockquote>
    </details>
 
 ## Design Patterns (5)
@@ -2633,6 +2787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Singleton.** The Singleton pattern makes sure a class has only one object (instance) and gives one global way to reach it.
 
@@ -2671,6 +2826,7 @@
 
    - GoF = "Gang of Four" (Gamma, Helm, Johnson, Vlissides), 23 patterns in total.
 
+   </blockquote>
    </details>
 
 2. **In the Model-View-Controller (MVC) architecture used in web applications, which component is responsible for handling HTTP requests such as GET and POST?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
@@ -2683,6 +2839,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Controller.** In MVC, the Controller receives the user's request (such as an HTTP GET or POST), decides what to do, talks to the Model and then picks the View to send back.
 
@@ -2710,6 +2867,7 @@
    - Related patterns: **MVP** (Model–View–Presenter), **MVVM** (Model–View–ViewModel, used with data binding).
    - Django calls its version **MVT** (Model–View–Template).
 
+   </blockquote>
    </details>
 
 3. **Design pattern for hierarchical structure is ______** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
@@ -2722,6 +2880,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Structure chart.** A structure chart shows the hierarchical structure of a program's modules — which module calls which, from the top module down.
 
@@ -2752,6 +2911,7 @@
 
    - A structure chart shows *what* each module calls, not the order or logic inside a module.
 
+   </blockquote>
    </details>
 
 4. **Which of the following is a design pattern?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
@@ -2764,6 +2924,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Factory.** Factory is a creational design pattern; List and Queue are data structures, not design patterns.
 
@@ -2784,6 +2945,7 @@
    - **Iterator** is a pattern that *walks through* a list or queue; the list itself is not a pattern.
    - Architectural patterns: MVC, layered, client-server, microservices.
 
+   </blockquote>
    </details>
 
 5. **Which of the following is a design pattern?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
@@ -2796,6 +2958,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Factory.** The Factory pattern is a creational design pattern; List and Queue are data structures.
 
@@ -2821,6 +2984,7 @@
 
    - GoF book (1994): 23 patterns — 5 creational, 7 structural, 11 behavioral.
 
+   </blockquote>
    </details>
 
 ## Cost Estimation & COCOMO (4)
@@ -2835,6 +2999,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Work completed measured in terms of budget authorized for that work.** Earned value (EV) is the budgeted cost of the work that has actually been done so far.
 
@@ -2865,6 +3030,7 @@
    - **BAC** (Budget at Completion) = total planned budget of the project.
    - EV is always the first term in every variance and index.
 
+   </blockquote>
    </details>
 
 2. **Which of the following explains the COCOMO model in software estimation?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 883]*  
@@ -2877,6 +3043,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Effort and duration estimated from software size.** COCOMO takes the size of the software (in KLOC, thousands of lines of code) and calculates the effort in person-months and the development time in months.
 
@@ -2907,6 +3074,7 @@
    - Three levels: **Basic** (size only), **Intermediate** (adds 15 cost drivers → EAF), **Detailed** (cost drivers per phase and module).
    - **COCOMO II** (1995/2000) has three sub-models: Application Composition, Early Design, Post-Architecture.
 
+   </blockquote>
    </details>
 
 3. **Which one is used for Software development project scheduling?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
@@ -2919,6 +3087,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Gantt chart.** A Gantt chart is the standard tool for showing a software project's schedule: every task is a horizontal bar placed on a timeline.
 
@@ -2955,6 +3124,7 @@
    - PERT expected time: $t_e = (t_o + 4t_m + t_p)/6$.
    - A task on the critical path has zero *slack* (float); delaying it delays the whole project.
 
+   </blockquote>
    </details>
 
 4. **There are 32 kilo lines of code of an organic software. The normal development time (in months) using COCOMO model:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
@@ -2967,6 +3137,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 14.** Using the Basic COCOMO formulas for an organic project, 32 KLOC needs about 91 person-months of effort and about 14 months of development time.
 
@@ -3005,6 +3176,7 @@
    - Effort is in person-months; time is in months; people = effort / time.
    - Basic COCOMO uses only size; Intermediate COCOMO adds 15 *cost drivers* (EAF); Detailed COCOMO applies drivers phase by phase.
 
+   </blockquote>
    </details>
 
 ## Software Quality & Reliability (3)
@@ -3019,6 +3191,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A standby site updated in real time via network, allowing immediate resumption.** A *hot site* is a fully ready backup site that keeps a live copy of the data, so work can move there almost at once.
 
@@ -3047,6 +3220,7 @@
    - *RPO* (Recovery Point Objective): how much recent data loss is acceptable.
    - A low RTO and low RPO need a hot site.
 
+   </blockquote>
    </details>
 
 2. **Which of the following is an example of a fail-safe concept for improving the security and reliability of an information system?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
@@ -3059,6 +3233,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) When a device configuring the system fails, damage can be minimized by enabling the system to stop safely.** *Fail-safe* means that when something breaks, the system moves to a safe state, even if that means stopping.
 
@@ -3090,6 +3265,7 @@
    | Fault avoidance | Prevent faults from happening (better parts, testing, maintenance) |
    | Fool-proof | Design so that users cannot make dangerous mistakes |
 
+   </blockquote>
    </details>
 
 3. **Which of the following describes a fail-over system?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
@@ -3102,6 +3278,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) When a device fails, the system automatically switches to another standby system.** That automatic switch from a failed main system to a backup is what *fail-over* means.
 
@@ -3124,6 +3301,7 @@
    - **Hot standby**: backup is running and up to date, so takeover is almost instant. **Cold standby**: backup must be started and loaded first, so takeover is slow.
    - Fail-safe = stop safely; fail-soft = keep running with reduced function; fool-proof = guard against user mistakes.
 
+   </blockquote>
    </details>
 
 ## Software Requirements Engineering (2)
@@ -3138,6 +3316,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Security.** Security is a *non-functional* property: it says how well the system protects itself, not what job the system does.
 
@@ -3170,6 +3349,7 @@
 
    - Functional requirements are often shown with *use cases*; non-functional ones are often called *quality attributes* or "-ilities".
 
+   </blockquote>
    </details>
 
 2. **If every requirement can be checked by a cost-effective process, then software requirement specification (SRS) is called-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
@@ -3182,6 +3362,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Verifiable.** By the IEEE 830 definition, an SRS is *verifiable* when for every requirement there is some finite, cost-effective process (a test, an inspection or an analysis) that can check whether the software meets it.
 
@@ -3210,4 +3391,5 @@
 
    - These eight qualities come from IEEE Std 830-1998.
 
+   </blockquote>
    </details>

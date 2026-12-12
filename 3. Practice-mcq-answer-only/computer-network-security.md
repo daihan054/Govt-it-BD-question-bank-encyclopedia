@@ -28,6 +28,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) DDoS.** A *Distributed Denial of Service* (DDoS) attack floods a server with so much traffic, sent from many computers at once, that real users cannot reach it.
 
@@ -50,6 +51,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | CIA goal hit | **Availability** |
    | Defences | Rate limiting, CDN, traffic scrubbing, firewall rules |
 
+   </blockquote>
    </details>
 
 2. **Inserting malicious SQL code through an input field is** *[nipu bhai mcq clouditorg exam]*  
@@ -62,6 +64,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SQL injection.** In SQL injection, the attacker types SQL code into an input field (like a login box), and the website runs that code on its database.
 
@@ -87,6 +90,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - SQL injection attacks the **database (server side)**; XSS injects scripts that run in the **user's browser**.
    - It is listed under "Injection" in the OWASP Top 10.
 
+   </blockquote>
    </details>
 
 3. **Sending fake emails to trick users into giving passwords is** *[nipu bhai mcq clouditorg exam]*  
@@ -99,6 +103,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) phishing.** Phishing sends fake emails or messages that look real, so that the user gives away passwords, card numbers or other secrets.
 
@@ -122,6 +127,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Defences: check the sender and link, never type passwords from email links, use multi-factor authentication (MFA) and spam filters.
 
+   </blockquote>
    </details>
 
 4. **An attacker puts false entries into a DNS server's cache so that users who type a real website name are sent to a fake site. This is called:** *[nipu bhai mcq clouditorg exam]*  
@@ -134,6 +140,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) DNS poisoning.** Putting false entries into a DNS server's cache, so a real website name points to a fake IP address, is called *DNS poisoning* (also *DNS spoofing* or *DNS cache poisoning*).
 
@@ -154,6 +161,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - DNS poisoning used to steal logins is also called **pharming**.
    - DNS spoofing works on names → IP; **ARP spoofing** works on IP → MAC inside a LAN.
 
+   </blockquote>
    </details>
 
 5. **In IP spoofing, what does the attacker fake?** *[nipu bhai mcq clouditorg exam]*  
@@ -166,6 +174,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The source IP address of the packets.** In IP spoofing, the attacker writes a fake *source IP address* in the packet header, so the packet seems to come from someone else.
 
@@ -189,6 +198,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Email spoofing | Sender address of an email |
    | MAC spoofing | Hardware (MAC) address |
 
+   </blockquote>
    </details>
 
 6. **Which pairing of attack type and example is correct?** *[nipu bhai mcq clouditorg exam]*  
@@ -201,6 +211,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Passive: packet sniffing; Active: man-in-the-middle.** Sniffing only listens to traffic, so it is passive. A man-in-the-middle (MITM) attacker can change the messages, so it is active.
 
@@ -224,6 +235,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Active → easier to detect, so the focus is **detection and recovery**.
    - This classification comes from the X.800 security model used in William Stallings' book.
 
+   </blockquote>
    </details>
 
 7. **An attacker steals a logged-in user's session ID through XSS and then acts as that user without knowing the password. This attack is:** *[nipu bhai mcq clouditorg exam]*  
@@ -236,6 +248,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Session hijacking.** Stealing a logged-in user's session ID and using it to act as that user is called *session hijacking*.
 
@@ -255,6 +268,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
      - Use short session timeouts and log out properly.
    - Session hijacking is an **active** attack on a logged-in user.
 
+   </blockquote>
    </details>
 
 8. **Which of the following is a passive attack?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -267,6 +281,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Packet sniffing.** Packet sniffing only captures and reads network packets. It changes nothing, so it is a passive attack.
 
@@ -286,6 +301,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Passive attacks threaten **confidentiality**; active attacks threaten **integrity and availability**.
    - Main defence against sniffing: **encryption** (HTTPS, SSH, VPN instead of HTTP, Telnet, FTP).
 
+   </blockquote>
    </details>
 
 9. **Which of the following is an active attack?** *[nipu bhai mcq clouditorg exam]*  
@@ -298,6 +314,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Replay attack.** A replay attack captures a valid message and sends it again later. Because the attacker sends data into the system, it is an active attack.
 
@@ -320,6 +337,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences against replay: **nonce** (a number used only once), **timestamps**, **sequence numbers**, one-time session keys.
    - Active attacks are easier to detect than passive ones; passive attacks are easier to prevent with encryption.
 
+   </blockquote>
    </details>
 
 10. **What is the main difference between DoS and DDoS?** *[nipu bhai mcq clouditorg exam]*  
@@ -332,6 +350,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) DDoS uses many sources at the same time.** A DoS attack comes from one source. A DDoS (Distributed DoS) attack comes from many sources together.
 
@@ -357,6 +376,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - DDoS types: **volumetric** (UDP/ICMP flood), **protocol** (SYN flood, Ping of Death), **application layer** (HTTP flood).
    - Both hit **availability** in the CIA triad.
 
+   </blockquote>
    </details>
 
 11. **Which protection helps most against a man-in-the-middle (MITM) attack?** *[nipu bhai mcq clouditorg exam]*  
@@ -369,6 +389,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) HTTPS/TLS.** HTTPS uses *TLS* (Transport Layer Security), which encrypts the traffic and checks the server's certificate, so a man-in-the-middle cannot read or secretly change the data.
 
@@ -390,6 +411,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Other MITM defences: **HSTS** (forces the browser to use HTTPS), VPN, avoiding public Wi-Fi, never clicking through certificate warnings.
    - Common MITM methods: ARP spoofing, DNS spoofing, rogue Wi-Fi hotspots, SSL stripping (downgrading HTTPS to HTTP).
 
+   </blockquote>
    </details>
 
 12. **Phishing is:** *[nipu bhai mcq clouditorg exam]*  
@@ -402,6 +424,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A fake email or website that tricks users into giving secret information.** Phishing is a social engineering attack that uses messages or sites which look real to steal passwords, card numbers or OTPs.
 
@@ -417,6 +440,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Warning signs: urgent tone, wrong spelling in the sender's domain, links whose real address differs from the shown text, requests for OTP or PIN.
    - Defences: multi-factor authentication (MFA), user awareness training, email filters, checking the URL and HTTPS certificate before typing a password.
 
+   </blockquote>
    </details>
 
 13. **Why are passive attacks such as sniffing hard to notice?** *[nipu bhai mcq clouditorg exam]*  
@@ -429,6 +453,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) They do not change the data or disturb the service.** A passive attacker only listens, so the messages arrive normally and the system keeps working. The victim sees nothing unusual.
 
@@ -452,6 +477,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Note: traffic analysis can still work on encrypted traffic, because it studies patterns (who, when, how much), not the content.
 
+   </blockquote>
    </details>
 
 14. **An attacker records a valid payment request and sends it again later. Which control stops this even if the message is encrypted?** *[nipu bhai mcq clouditorg exam]*  
@@ -464,6 +490,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A nonce or timestamp.** A nonce or timestamp makes every message unique in time, so an old copy that is sent again is recognised and rejected.
 
@@ -483,6 +510,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Kerberos** uses timestamps (so clocks must be in sync) to stop replay.
    - **IPsec** has built-in anti-replay protection using sequence numbers.
 
+   </blockquote>
    </details>
 
 15. **ARP spoofing can be carried out only by an attacker who is:** *[nipu bhai mcq clouditorg exam]*  
@@ -495,6 +523,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) In the same local network (LAN).** ARP spoofing only works when the attacker is on the same local network segment as the victim, because ARP messages never leave the LAN.
 
@@ -513,6 +542,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - ARP works between Layer 2 (Data Link) and Layer 3 (Network).
    - Defences: **Dynamic ARP Inspection (DAI)**, static ARP entries, port security, encryption (HTTPS/VPN).
 
+   </blockquote>
    </details>
 
 16. **Why is a DDoS attack harder to stop than a simple DoS attack with IP-based blocking?** *[nipu bhai mcq clouditorg exam]*  
@@ -525,6 +555,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The traffic comes from thousands of different IP addresses.** In a DDoS attack, the flood comes from a whole botnet, so blocking one IP address removes only a tiny part of the attack.
 
@@ -545,6 +576,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - DoS = one source, easy to block; DDoS = many sources, hard to trace and block.
    - DDoS targets **availability** in the CIA triad.
 
+   </blockquote>
    </details>
 
 17. **A DDoS attack makes a website unreachable but steals no data. It is best classified as:** *[nipu bhai mcq clouditorg exam]*  
@@ -557,6 +589,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) An active attack on availability.** DDoS disturbs the service, so it is active. It stops real users from reaching the site, so it attacks availability.
 
@@ -583,6 +616,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Passive attacks threaten confidentiality; active attacks threaten integrity and availability.
    - The extended model adds **authenticity** and **non-repudiation**.
 
+   </blockquote>
    </details>
 
 18. **A firewall** *[nipu bhai mcq clouditorg exam]*  
@@ -595,6 +629,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) filters network traffic using security rules.** A firewall checks traffic going in and out of a network and allows or blocks it according to a set of rules.
 
@@ -618,6 +653,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A firewall **prevents** by rules; an IDS **detects and alerts**; an IPS **detects and blocks**.
    - A firewall does not remove viruses from files; that is antivirus work.
 
+   </blockquote>
    </details>
 
 19. **Where is a firewall normally placed?** *[nipu bhai mcq clouditorg exam]*  
@@ -630,6 +666,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Between a trusted network and an untrusted network (like the internet).** A firewall sits at the border of the inside network, so every packet that goes in or out must pass through it and be checked.
 
@@ -649,6 +686,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A firewall controls both **inbound** (coming in) and **outbound** (going out) traffic.
    - Typical order in a bank network: Internet → router → firewall → (DMZ servers) → internal LAN.
 
+   </blockquote>
    </details>
 
 20. **Which system monitors the activity of a single computer (host) and alerts about suspicious behaviour?** *[nipu bhai mcq clouditorg exam]*  
@@ -661,6 +699,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) HIDS.** A *Host-based Intrusion Detection System* (HIDS) runs on one computer and watches that computer's activity, such as log files, system files and running processes.
 
@@ -684,6 +723,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Snort** and **Suricata** are well-known NIDS/IPS tools.
    - HIDS can see what happens after encrypted traffic is decrypted on the host; NIDS cannot read encrypted packets.
 
+   </blockquote>
    </details>
 
 21. **Which device stands between users and the internet, can hide the user's IP address and store web pages in a cache?** *[nipu bhai mcq clouditorg exam]*  
@@ -696,6 +736,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Proxy server.** A proxy server stands between users and the internet, sends requests on their behalf, hides their IP address, and caches web pages.
 
@@ -718,6 +759,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Squid is a common forward/caching proxy; Nginx and HAProxy are common reverse proxies.
    - Proxy (application-level gateway) firewalls work at the **application layer**.
 
+   </blockquote>
    </details>
 
 22. **What is the main job of a firewall?** *[nipu bhai mcq clouditorg exam]*  
@@ -730,6 +772,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) To allow or block network traffic using rules.** The main job of a firewall is to filter traffic: it lets allowed traffic pass and stops everything that breaks its security rules.
 
@@ -749,6 +792,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
      - IDS — watches and **alerts** only.
      - IPS — watches and **blocks** automatically (inline).
 
+   </blockquote>
    </details>
 
 23. **An IDS (Intrusion Detection System) will:** *[nipu bhai mcq clouditorg exam]*  
@@ -761,6 +805,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Detect suspicious activity and send an alert.** An IDS watches network or system activity, and when it sees something suspicious, it raises an alert for the administrator. It does not stop the attack by itself.
 
@@ -780,6 +825,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **False positive**: alert on normal activity. **False negative**: a real attack is missed.
    - Types: HIDS (one host), NIDS (whole network).
 
+   </blockquote>
    </details>
 
 24. **Which device detects an attack and also blocks it automatically?** *[nipu bhai mcq clouditorg exam]*  
@@ -792,6 +838,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IPS.** An *Intrusion Prevention System* (IPS) detects an attack and also blocks it automatically, because it sits inline in the traffic path.
 
@@ -814,6 +861,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Types of IPS: NIPS (network), HIPS (host), WIPS (wireless), NBA (network behaviour analysis).
    - Modern **NGFWs** have an IPS built in.
 
+   </blockquote>
    </details>
 
 25. **Why can an IPS block an attack while an IDS only raises an alert?** *[nipu bhai mcq clouditorg exam]*  
@@ -826,6 +874,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) An IPS sits inline in the traffic path.** Because all traffic must pass through the IPS, it can drop bad packets before they reach the target. An IDS only gets a copy of the traffic, so it can only report.
 
@@ -842,6 +891,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - An IPS running in "tap mode" (not inline) behaves like an IDS.
    - Both use signature-based and anomaly-based detection.
 
+   </blockquote>
    </details>
 
 26. **Which security tool is specially designed to protect web applications from attacks like SQL injection and XSS?** *[nipu bhai mcq clouditorg exam]*  
@@ -854,6 +904,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) WAF.** A *Web Application Firewall* (WAF) checks HTTP/HTTPS requests to a web application and blocks attacks like SQL injection and XSS.
 
@@ -871,6 +922,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Examples: ModSecurity, AWS WAF, Cloudflare WAF.
    - A WAF does not replace secure code; prepared statements are still the real fix for SQL injection.
 
+   </blockquote>
    </details>
 
 27. **A reverse proxy is placed:** *[nipu bhai mcq clouditorg exam]*  
@@ -883,6 +935,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) In front of servers to protect them and share the load.** A reverse proxy receives requests from outside users first and then passes them to the real servers behind it.
 
@@ -909,6 +962,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A **load balancer** is a common kind of reverse proxy.
    - A **CDN** works like a large, worldwide reverse proxy cache.
 
+   </blockquote>
    </details>
 
 28. **Which firewall type adds deep packet inspection (DPI) and threat prevention?** *[nipu bhai mcq clouditorg exam]*  
@@ -921,6 +975,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) NGFW.** A *Next-Generation Firewall* (NGFW) adds deep packet inspection, a built-in IPS and application control on top of normal stateful filtering.
 
@@ -943,6 +998,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **UTM** (Unified Threat Management) also bundles firewall, IPS, antivirus and content filtering, mostly for small offices.
    - Vendors: Palo Alto, Fortinet (FortiGate), Cisco Firepower, Check Point.
 
+   </blockquote>
    </details>
 
 29. **A stateful firewall differs from a simple packet filter because it:** *[nipu bhai mcq clouditorg exam]*  
@@ -955,6 +1011,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Remembers active connections.** A stateful firewall keeps a *state table* of current connections and uses it to decide whether each packet belongs to a valid conversation.
 
@@ -978,6 +1035,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Stateful inspection is the base of most modern firewalls and NGFWs.
    - Its state table can be filled up by a flood, so stateful firewalls can be hit by DoS/DDoS.
 
+   </blockquote>
    </details>
 
 30. **Which detection method can discover new, previously unknown attacks, but may also produce more false alarms?** *[nipu bhai mcq clouditorg exam]*  
@@ -990,6 +1048,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Anomaly-based detection.** Anomaly-based detection learns what normal activity looks like and flags anything unusual, so it can catch new attacks, but it also raises more false alarms.
 
@@ -1012,6 +1071,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **False positive** = alarm without a real attack. **False negative** = real attack missed (the more dangerous one).
    - Some systems also use **stateful protocol analysis** (specification-based), which compares traffic with the protocol's expected behaviour.
 
+   </blockquote>
    </details>
 
 31. **A company's web application is being hit by SQL injection attempts over HTTPS. Which device is the best fit to block these requests?** *[nipu bhai mcq clouditorg exam]*  
@@ -1024,6 +1084,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A WAF.** A *Web Application Firewall* (WAF) reads the content of web (HTTP/HTTPS) requests, so it can spot and block SQL injection text inside them.
 
@@ -1047,6 +1108,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Blocklist WAF stops known attacks; allowlist WAF allows only approved traffic.
    - The real fix for SQL injection in code is **parameterized queries (prepared statements)**; a WAF is an extra layer.
 
+   </blockquote>
    </details>
 
 32. **Which statement about IDS and IPS is correct?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -1059,6 +1121,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) IDS detects and alerts; IPS detects and blocks.** An IDS only watches and raises an alarm, while an IPS sits in the traffic path and can stop the attack itself.
 
@@ -1086,6 +1149,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Detection methods: **signature-based** (known patterns) and **anomaly-based** (unusual behaviour).
    - Types: NIDS/NIPS (network), HIDS/HIPS (host), WIPS (wireless).
 
+   </blockquote>
    </details>
 
 33. **Which pair consists of two active attacks?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -1098,6 +1162,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Man-in-the-middle and replay.** Both of these attacks change, insert or resend data, so both are *active* attacks.
 
@@ -1124,6 +1189,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Passive attacks are hard to **detect**, so the defence is to **prevent** them (encryption).
    - Active attacks are hard to prevent, so the defence is to **detect and recover**.
 
+   </blockquote>
    </details>
 
 34. **Which control stops a replay attack even when the message is encrypted?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -1136,6 +1202,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A nonce or timestamp.** These make every message "fresh", so the receiver can see that a copied old message is a repeat and reject it.
 
@@ -1155,6 +1222,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - TLS/IPsec use **sequence numbers** to stop replay.
    - Defences in one line: nonce, timestamp, sequence number, session ID, OTP.
 
+   </blockquote>
    </details>
 
 35. **In which year the term hacking was coined?** *[nipu bhai mcq 505]*  
@@ -1167,6 +1235,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1955-60.** The word "hack" in its technical sense was coined at MIT in the late 1950s.
 
@@ -1183,6 +1252,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Metasploit framework (point-and-click exploits): released in **2003** by H. D. Moore.
    - DEF CON hacker conference: started **1993**, held in Las Vegas.
 
+   </blockquote>
    </details>
 
 36. **From where the term 'hacker' first came to existence?** *[nipu bhai mcq 505]*  
@@ -1195,6 +1265,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) MIT.** The word "hacker" was born at the Massachusetts Institute of Technology (MIT) in the late 1950s.
 
@@ -1211,6 +1282,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - First well-known hacker conference asked in MCQs: **DEF CON** (Las Vegas).
    - **Phreaking** = early phone-system hacking.
 
+   </blockquote>
    </details>
 
 37. **What is the name of the first hacker's conference?** *[nipu bhai mcq 505]*  
@@ -1223,6 +1295,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) DEFCON.** Among the given options, DEF CON is the hacker conference; the others are not hacker conferences in this sense.
 
@@ -1239,6 +1312,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Term "hacker" came from **MIT**, coined **1955-60**.
    - **Metasploit** (2003) made exploiting point-and-click.
 
+   </blockquote>
    </details>
 
 38. **______ framework made cracking of vulnerabilities easy like point and click.** *[nipu bhai mcq 527]*  
@@ -1251,6 +1325,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Metasploit.** The Metasploit Framework, released in 2003, made finding and exploiting vulnerabilities as easy as choosing a module and clicking run.
 
@@ -1272,6 +1347,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | John the Ripper, Hashcat | Password cracking |
    | Burp Suite | Web application testing |
 
+   </blockquote>
    </details>
 
 39. **Hackers who sometimes violate laws but do not have malicious intent are called:** *[nipu bhai mcq 534]*  
@@ -1284,6 +1360,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Grey hat.** A grey hat hacker may break into a system without permission (which is illegal) but has no evil goal, and often reports the flaw afterwards.
 
@@ -1311,6 +1388,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Hacktivist | No | Political/social cause |
    | State-sponsored | Government | Spying, cyber war |
 
+   </blockquote>
    </details>
 
 40. **Which method of hacking will record all your keystrokes?** *[nipu bhai mcq 513]*  
@@ -1323,6 +1401,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Keylogging.** Keylogging means secretly recording every key a user presses on the keyboard.
 
@@ -1340,6 +1419,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defence: antivirus/anti-keylogger, **on-screen (virtual) keyboard**, **two-factor authentication**, and checking cables and USB ports.
    - Related terms: *shoulder surfing* = watching someone type; *clickjacking* = tricking a user into clicking a hidden element.
 
+   </blockquote>
    </details>
 
 41. **Which of the following is not a cybercrime?** *[nipu bhai mcq 533]*  
@@ -1352,6 +1432,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) AES.** AES is an encryption algorithm that **protects** data; it is a security tool, not a crime.
 
@@ -1372,6 +1453,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | RSA | Asymmetric (public key) | 1024–4096-bit |
    | SHA-256, MD5 | Hash (not encryption) | — |
 
+   </blockquote>
    </details>
 
 42. **Which of the following is used in an attempt to render a computer resource unavailable to its intended users?** *[nipu bhai mcq 490]*  
@@ -1384,6 +1466,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) denial-of-service attack.** A Denial-of-Service (DoS) attack aims to make a computer, server or network unavailable to the people who should be able to use it.
 
@@ -1402,6 +1485,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **DDoS** = Distributed DoS: many machines (a botnet) attack at once; harder to block.
    - Defences: rate limiting, firewalls/IPS, SYN cookies, load balancers, CDN and scrubbing services.
 
+   </blockquote>
    </details>
 
 43. **________ is the oldest phone hacking techniques used by hackers to make free calls.** *[nipu bhai mcq 505]*  
@@ -1414,6 +1498,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Phreaking.** Phreaking ("phone" + "freak") is the oldest phone-hacking method, used to make free long-distance calls by fooling the telephone network.
 
@@ -1431,6 +1516,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **War dialing** = automatically dialing many numbers to find modems.
    - The words "hack/hacker" came from **MIT** (1955-60).
 
+   </blockquote>
    </details>
 
 44. **An attempt to harm, damage or cause threat to a system or network is broadly termed as ________** *[nipu bhai mcq 506]*  
@@ -1443,6 +1529,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cyber Attack.** Any attempt to harm, damage, steal from or threaten a computer system or network is called a cyber attack.
 
@@ -1465,6 +1552,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Attacks can be **active** (change data: DoS, replay, MITM) or **passive** (only listen: eavesdropping, traffic analysis).
 
+   </blockquote>
    </details>
 
 45. **Which is the legal form of hacking based on which jobs are provided in IT industries and firms?** *[nipu bhai mcq 506]*  
@@ -1477,6 +1565,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Ethical hacking.** Ethical hacking is hacking done **with the owner's permission** to find and fix weaknesses, so it is legal and is a real job in IT firms.
 
@@ -1492,6 +1581,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Black-box test: tester knows nothing about the system; white-box: knows everything; grey-box: knows partly.
    - Common tools: Nmap (scanning), Metasploit (exploits), Wireshark (packet analysis), Burp Suite (web testing).
 
+   </blockquote>
    </details>
 
 46. **An attacker sends an email that appears to be from a victim's bank and asks the victim to click a link and verify account credentials. This attack is best classified as:** *[nipu bhai mcq 512]*  
@@ -1504,6 +1594,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Phishing.** A fake email that pretends to come from a trusted bank and asks you to click a link and enter your login details is a phishing attack.
 
@@ -1523,6 +1614,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Pharming** — redirects users to fake sites by poisoning DNS, even when they type the right URL.
    - Defence: check the sender and URL, never share OTPs, use multi-factor authentication.
 
+   </blockquote>
    </details>
 
 47. **Consider the following statements about phishing:** *[nipu bhai mcq 512]*  
@@ -1541,6 +1633,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1, 2 and 3 only.** Phishing uses social engineering, disguised emails or websites, and aims to steal credentials, but it does **not** need any software vulnerability.
 
@@ -1562,6 +1655,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Attacks that **do** exploit software bugs: buffer overflow, SQL injection, zero-day exploits.
    - Best defence against phishing: user awareness training + multi-factor authentication.
 
+   </blockquote>
    </details>
 
 48. **Which of the following is not an example of physical data leakage?** *[nipu bhai mcq 513]*  
@@ -1574,6 +1668,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Phishing.** Phishing steals data electronically (by email, SMS or fake websites), so it is not a *physical* way of leaking data.
 
@@ -1589,6 +1684,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences: shred papers, wipe or destroy old disks, use privacy screens, lock screens, use access cards at doors.
    - Digital social engineering: phishing, smishing, vishing, pretexting by email.
 
+   </blockquote>
    </details>
 
 49. **Which of the following best distinguishes DDoS from a conventional DoS attack?** *[nipu bhai mcq 514]*  
@@ -1601,6 +1697,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) DDoS uses multiple distributed sources.** A DoS attack comes from one machine, while a Distributed DoS (DDoS) comes from many machines at the same time.
 
@@ -1626,6 +1723,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Botnet controller = **C&C (command-and-control) server**; the attacker = **bot herder**.
    - Famous DDoS: Mirai botnet (2016) using IoT devices.
 
+   </blockquote>
    </details>
 
 50. **From the options below, which of them is not a vulnerability to information security?** *[nipu bhai mcq 516]*  
@@ -1638,6 +1736,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) flood.** A flood is a natural disaster, so it is a **threat**, not a **vulnerability**.
 
@@ -1662,6 +1761,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Attack | The actual attempt | Running the exploit |
    | Risk | Chance × damage | Risk = Likelihood × Impact |
 
+   </blockquote>
    </details>
 
 51. **Compromising confidential information comes under ______** *[nipu bhai mcq 517]*  
@@ -1674,6 +1774,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Threat.** Compromising (leaking or exposing) confidential information is a kind of harm that a system faces, so it is classed as a threat.
 
@@ -1695,6 +1796,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Threat to **availability**: DoS/DDoS, flood, fire.
    - "Lack of access control policy" → **vulnerability**; "flood" → **threat** (not vulnerability).
 
+   </blockquote>
    </details>
 
 52. **Lack of access control policy is a ______** *[nipu bhai mcq 517]*  
@@ -1707,6 +1809,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Vulnerability.** Not having an access control policy is a weakness in the system's security, and a weakness is called a vulnerability.
 
@@ -1726,6 +1829,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Principle of least privilege** — give each user only the access needed for the job.
    - AAA = **Authentication, Authorization, Accounting**.
 
+   </blockquote>
    </details>
 
 53. **What is Cyber Security?** *[nipu bhai mcq 527]*  
@@ -1738,6 +1842,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the mentioned.** Cyber security protects systems against malware, against cyber-terrorists and against cyber attacks in general, so every option is true.
 
@@ -1755,6 +1860,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Main areas: **network security**, **application security**, **information (data) security**, **cloud security**, **endpoint security**, **operational security**, **disaster recovery and business continuity**, and **end-user education**.
    - Common tools: firewall, IDS/IPS, antivirus, encryption, VPN, multi-factor authentication.
 
+   </blockquote>
    </details>
 
 54. **What are the features of cyber security?** *[nipu bhai mcq 527]*  
@@ -1767,6 +1873,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** A good cyber security program should meet compliance rules, defend against insiders and prevent threats, so all three are its features.
 
@@ -1782,6 +1889,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Security controls by nature: **technical**, **administrative** (policies, training), **physical** (locks, guards, CCTV).
    - Defense in depth = several layers of security, so one failure does not expose everything.
 
+   </blockquote>
    </details>
 
 55. **Which of the following is an example of network layer vulnerability?** *[nipu bhai mcq 527]*  
@@ -1794,6 +1902,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Route spoofing.** Routing is the job of the network layer (Layer 3), so faking routing information is a network layer vulnerability.
 
@@ -1815,6 +1924,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Session (5) | Weak authentication, session hijacking |
    | Application (7) | SQL injection, XSS, DNS spoofing, phishing |
 
+   </blockquote>
    </details>
 
 56. **Which of the following best describes a zero-day vulnerability?** *[nipu bhai mcq 531]*  
@@ -1827,6 +1937,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A security flaw exploited before the vendor is aware of it.** A zero-day vulnerability is a flaw the software maker does not know about yet, so no patch exists when attackers use it.
 
@@ -1847,6 +1958,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences: quick patching once a fix appears, behaviour-based (anomaly) detection, IPS, sandboxing, least privilege.
    - A known, publicly listed vulnerability gets a **CVE** ID (Common Vulnerabilities and Exposures).
 
+   </blockquote>
    </details>
 
 57. **Which of the following is not an example of DNS hijacking?** *[nipu bhai mcq 532]*  
@@ -1859,6 +1971,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) HTTP-based DNS hacking.** This is not a recognized type of DNS hijacking; the other three are well-known forms of it.
 
@@ -1877,6 +1990,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences: **DNSSEC** (digitally signed DNS records), secure router passwords, trusted DNS resolvers, DNS over HTTPS/TLS.
    - DNS uses port **53** (UDP for queries, TCP for zone transfers).
 
+   </blockquote>
    </details>
 
 58. **Which of the following acts violates cyber security?** *[nipu bhai mcq 532]*  
@@ -1889,6 +2003,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Attack.** An attack is an actual action that breaks security, so it is the act that violates cyber security.
 
@@ -1916,6 +2031,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Sequence: vulnerability exists → threat could use it → exploit is made → attack happens → risk becomes real loss.
 
+   </blockquote>
    </details>
 
 59. **Which of the following actions compromise cyber security?** *[nipu bhai mcq 532]*  
@@ -1928,6 +2044,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Threat.** In the standard definition, a threat is any action or event that *might compromise* security, so the book's key for this wording is "Threat".
 
@@ -1949,6 +2066,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Exploit = **method/code** that uses a weakness.
    - Risk = **Likelihood × Impact** of a threat using a vulnerability.
 
+   </blockquote>
    </details>
 
 60. **Which of the following is not a type of peer-to-peer cyber-crime?** *[nipu bhai mcq 532]*  
@@ -1961,6 +2079,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Credit card details leak in the deep web.** A mass leak of card data is classed as a "computer-as-weapon" cybercrime, not a peer-to-peer one.
 
@@ -1980,6 +2099,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Deep web** = not indexed (e-mail inbox, bank pages); **dark web** = hidden part needing Tor, used by many criminal markets.
    - **Carding** = trading stolen credit card data.
 
+   </blockquote>
    </details>
 
 61. **A cyber-criminal or penetration tester uses the additional data that stores certain special instructions in the memory for activities to break the system in which of the following attacks?** *[nipu bhai mcq 532]*  
@@ -1992,6 +2112,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Buffer-overflow.** In a buffer-overflow attack, the attacker sends more data than a memory buffer can hold, and the extra data carries special instructions that overwrite nearby memory.
 
@@ -2011,6 +2132,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences: bounds checking, stack canaries, ASLR (Address Space Layout Randomization), DEP/NX (non-executable stack).
    - The 1988 **Morris worm** spread using a buffer overflow.
 
+   </blockquote>
    </details>
 
 62. **Which of the following is defined as an attempt to harm damage or cause threat to a system or network?** *[nipu bhai mcq 533]*  
@@ -2023,6 +2145,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Cyber Attack.** A cyber attack is any deliberate attempt to harm, damage, steal from or threaten a computer system or network.
 
@@ -2045,6 +2168,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - **Active attack** changes data or stops a service (DoS, modification); **passive attack** only watches (eavesdropping, traffic analysis).
 
+   </blockquote>
    </details>
 
 63. **Which of the following is a type of cyber security?** *[nipu bhai mcq 533]*  
@@ -2057,6 +2181,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Cloud security, network security and application security are all recognised branches of cyber security.
 
@@ -2080,6 +2205,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - The three goals of security are the **CIA triad**: Confidentiality, Integrity, Availability.
 
+   </blockquote>
    </details>
 
 64. **Before performing any penetration test, through legal procedure, which key points listed below is not mandatory?** *[nipu bhai mcq 533]*  
@@ -2092,6 +2218,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Type of broadband company used by the firm.** Which internet provider the firm uses has no effect on the legal preparation for a penetration test.
 
@@ -2111,6 +2238,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Black box**: tester knows nothing; **white box**: tester knows everything (code, network map); **grey box**: partial knowledge.
    - A *vulnerability assessment* only lists weaknesses; a *pen test* actually tries to exploit them.
 
+   </blockquote>
    </details>
 
 65. **Which of them is not an example of physical data leakage?** *[nipu bhai mcq 534]*  
@@ -2123,6 +2251,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) phishing.** Phishing steals data online through fake messages, so it is not a *physical* way of leaking data.
 
@@ -2141,6 +2270,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Vishing** = voice phishing (phone call), **smishing** = SMS phishing, **spear phishing** = targeted at one person, **whaling** = targeted at a senior executive.
    - Defences against physical leakage: shred papers, wipe or destroy old drives, use privacy screens, clean-desk policy, lock printers and server rooms.
 
+   </blockquote>
    </details>
 
 66. **Which of the following is not an advantage of cyber security?** *[nipu bhai mcq 527]*  
@@ -2153,6 +2283,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Makes the system slower.** Slowing the system down is a *disadvantage* of cyber security tools, not an advantage.
 
@@ -2173,6 +2304,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Faster recovery after a breach | Software must be updated constantly |
    | Fewer crashes and freezes | Costly for small users |
 
+   </blockquote>
    </details>
 
 67. **Which of the following is the hacking approach where cyber-criminals design fake websites or pages for tricking or gaining additional traffic?** *[nipu bhai mcq 532]*  
@@ -2185,6 +2317,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Pharming.** Pharming sends users to a fake website that looks like the real one, so the attacker can steal their logins or gain traffic.
 
@@ -2210,6 +2343,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Defences against pharming: DNSSEC, HTTPS with valid certificates, keeping routers and OS updated.
 
+   </blockquote>
    </details>
 
 68. **Which of the following do Cyber attackers commonly target for fetching IP addresses of a target or victim user?** *[nipu bhai mcq 532]*  
@@ -2222,6 +2356,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) websites.** Attackers commonly use websites to collect the IP addresses of people who visit them.
 
@@ -2237,6 +2372,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Passive** reconnaissance does not touch the target (WHOIS, Google search); **active** reconnaissance sends packets to it (ping, port scan).
    - Common tools: `nmap` (port scanning), `whois`, `nslookup`, `traceroute`.
 
+   </blockquote>
    </details>
 
 69. **When there is an excessive amount of data flow, which the system cannot handle, ______ attack takes place.** *[nipu bhai mcq 512]*  
@@ -2249,6 +2385,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Buffer Overflow attack.** When more data arrives in a buffer than it can hold, the extra data overflows into the memory next to it - this is a buffer overflow attack.
 
@@ -2273,6 +2410,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Safe C coding: use `fgets()` instead of `gets()`, `strncpy()` instead of `strcpy()`.
 
+   </blockquote>
    </details>
 
 70. **Which of this is an example of physical hacking?** *[nipu bhai mcq 513]*  
@@ -2285,6 +2423,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Inserting malware loaded USB to a system.** Physical hacking needs the attacker to be physically present with the device, and plugging in an infected USB drive is exactly that.
 
@@ -2300,6 +2439,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **USB drop attack (baiting)**: leaving infected pen drives in a car park hoping someone plugs one in - it mixes physical access with social engineering.
    - Defences: locked server rooms, ID cards, CCTV, disabling USB autorun, endpoint protection.
 
+   </blockquote>
    </details>
 
 71. **The primary objective of a Denial-of-Service attack is to:** *[nipu bhai mcq 514]*  
@@ -2312,6 +2452,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Make a service unavailable to legitimate users.** A Denial-of-Service (DoS) attack tries to stop real users from using a service, by using up its bandwidth, connections, memory or CPU.
 
@@ -2328,6 +2469,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Smurf attack** uses ICMP echo requests sent to a broadcast address with a spoofed source IP.
    - Defences: rate limiting, firewalls/IPS, traffic scrubbing services, CDNs.
 
+   </blockquote>
    </details>
 
 72. **Consider the following:** *[nipu bhai mcq 514]*  
@@ -2345,6 +2487,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) DDoS.** A huge number of requests that come from many compromised machines and lock real users out is a Distributed Denial-of-Service attack.
 
@@ -2372,6 +2515,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Famous example: the **Mirai** botnet (2016) used hacked IoT cameras and routers.
 
+   </blockquote>
    </details>
 
 73. **An attacker repeatedly tries different password combinations until the correct password is found. This is:** *[nipu bhai mcq 514]*  
@@ -2384,6 +2528,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Brute-force attack.** Trying one password after another until the right one is found is called a brute-force attack.
 
@@ -2406,6 +2551,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Defences: long passwords, account lockout after a few failed tries, CAPTCHA, multi-factor authentication (MFA), salted slow hashing (bcrypt, Argon2).
 
+   </blockquote>
    </details>
 
 74. **Match the following:** *[nipu bhai mcq 514]*  
@@ -2426,6 +2572,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) P-2, Q-3, R-1, S-4.** Each attack matches the one feature that defines it.
 
@@ -2451,6 +2598,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Brute force | Confidentiality | Account lockout, strong passwords, MFA |
    | DDoS | Availability | Rate limiting, scrubbing, CDN |
 
+   </blockquote>
    </details>
 
 75. **Which of the following is a type of cyber attack?** *[nipu bhai mcq 533]*  
@@ -2463,6 +2611,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Phishing, SQL injection and password attacks are all common types of cyber attack.
 
@@ -2478,6 +2627,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Virus** needs a host file and a user action to spread; **worm** spreads by itself across a network; **trojan** pretends to be useful software.
    - **Ransomware** encrypts the victim's files and demands payment for the key (e.g. WannaCry, 2017).
 
+   </blockquote>
    </details>
 
 76. **Which of the following is an example of social engineering attack?** *[nipu bhai mcq 534]*  
@@ -2490,6 +2640,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Phishing email.** A phishing email tricks a person, not a machine, into giving away secret information - that is what social engineering means.
 
@@ -2515,6 +2666,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Best defence: user awareness training.
 
+   </blockquote>
    </details>
 
 77. **Compromising a user's session for exploiting the user's data and do malicious activities or misuse user's credentials is called ______** *[nipu bhai mcq 513]*  
@@ -2527,6 +2679,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Session Hijacking.** Taking over a logged-in user's session to misuse their data or credentials is called session hijacking.
 
@@ -2544,6 +2697,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences: HTTPS everywhere (plus HSTS), `Secure` and `HttpOnly` cookie flags, long random session IDs, a new session ID after login, session timeouts, MFA.
    - TCP session hijacking works by predicting TCP sequence numbers.
 
+   </blockquote>
    </details>
 
 78. **An attacker scans large numbers of websites looking for a common vulnerable CMS plugin rather than selecting one particular organization. This is best described as:** *[nipu bhai mcq 514]*  
@@ -2556,6 +2710,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Non-targeted website attack.** The attacker is not after one chosen victim; they scan many websites and attack whichever ones have the same weak plugin.
 
@@ -2576,6 +2731,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Best defence against non-targeted attacks: patch and update CMS core and plugins quickly; remove unused plugins.
 
+   </blockquote>
    </details>
 
 ## Cryptography (70)
@@ -2590,6 +2746,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) AES.** AES uses the same secret key to encrypt and to decrypt, so it is a symmetric-key algorithm.
 
@@ -2610,6 +2767,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - For *n* users: symmetric needs $n(n-1)/2$ keys; asymmetric needs $2n$ keys.
    - DES: 56-bit key, 64-bit block, 16 rounds. AES rounds: 10 / 12 / 14 for 128 / 192 / 256-bit keys.
 
+   </blockquote>
    </details>
 
 2. **Which one is an asymmetric (public-key) algorithm?** *[nipu bhai mcq clouditorg exam]*  
@@ -2622,6 +2780,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) RSA.** RSA uses a pair of keys - a public key to encrypt and a matching private key to decrypt - so it is an asymmetric (public-key) algorithm.
 
@@ -2639,6 +2798,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Typical RSA key: 2048 bits or more; a 256-bit ECC key gives similar strength to 3072-bit RSA.
    - Real systems (TLS/HTTPS) are *hybrid*: asymmetric to exchange a session key, then symmetric (AES) for the data.
 
+   </blockquote>
    </details>
 
 3. **Which one is a hashing algorithm?** *[nipu bhai mcq clouditorg exam]*  
@@ -2651,6 +2811,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SHA-256.** SHA-256 is a hash function: it turns any input into a fixed 256-bit value and cannot be reversed.
 
@@ -2674,6 +2835,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Good hash properties: one-way (pre-image resistant), second pre-image resistant, collision resistant, avalanche effect.
    - Uses: password storage, file integrity checks, digital signatures, blockchain.
 
+   </blockquote>
    </details>
 
 4. **Which of the following is mainly used to check the integrity of a file?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2686,6 +2848,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A hash function (e.g. SHA-256).** A hash acts like a fingerprint of a file: if even one bit of the file changes, its hash changes completely, so comparing hashes shows whether the file was altered.
 
@@ -2709,6 +2872,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A plain hash can be recomputed by an attacker who changes the file; an **HMAC** (hash + secret key) or a **digital signature** also proves who made it.
    - A simple **checksum/CRC** detects accidental errors but not deliberate tampering.
 
+   </blockquote>
    </details>
 
 5. **Which of the following is NOT provided by a digital signature alone?** *[nipu bhai mcq clouditorg exam]*  
@@ -2721,6 +2885,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Confidentiality.** A digital signature proves who sent a message and that it was not changed, but it does not hide the message, so it gives no confidentiality.
 
@@ -2746,6 +2911,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - To get all four: sign with your private key, then encrypt with the receiver's public key.
    - Signature algorithms: RSA, DSA, ECDSA.
 
+   </blockquote>
    </details>
 
 6. **Diffie-Hellman key exchange is vulnerable to a MITM attack unless:** *[nipu bhai mcq clouditorg exam]*  
@@ -2758,6 +2924,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Authentication is added.** Plain Diffie-Hellman never checks *who* is on the other end, so an attacker in the middle can run a separate key exchange with each side; adding authentication stops this.
 
@@ -2777,6 +2944,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Station-to-Station (STS)** protocol and authenticated TLS handshakes add signatures to DH.
    - **ECDH** = Diffie-Hellman on elliptic curves; **DHE/ECDHE** (ephemeral) give *perfect forward secrecy*.
 
+   </blockquote>
    </details>
 
 7. **Which technique makes pre-computed rainbow table attacks on stored password hashes fail?** *[nipu bhai mcq clouditorg exam]*  
@@ -2789,6 +2957,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Adding a random salt before hashing.** A unique random salt changes every password's hash, so a pre-computed table of hashes no longer matches anything.
 
@@ -2807,6 +2976,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Fast hashes such as MD5 or plain SHA-256 alone are a poor choice for passwords.
    - Rainbow tables trade storage space for cracking time compared with brute force.
 
+   </blockquote>
    </details>
 
 8. **A digital signature is created with the ____ and verified with the ____.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -2819,6 +2989,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) sender's private key, sender's public key.** Only the sender has the private key, so only the sender can sign; everyone has the sender's public key, so anyone can verify.
 
@@ -2846,6 +3017,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A **digital certificate** (X.509), issued by a *Certificate Authority (CA)*, binds a public key to its owner.
    - Signature gives authentication, integrity and non-repudiation - not confidentiality.
 
+   </blockquote>
    </details>
 
 9. **RSA with p = 5, q = 11, e = 3 (so d = 27). Encrypting m = 4 gives the ciphertext** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -2858,6 +3030,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 9.** RSA encryption is $C = M^e \bmod n$, and $4^3 \bmod 55 = 9$.
 
@@ -2891,6 +3064,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Signing uses $d$ (private) and verifying uses $e$ (public).
    - Security comes from the difficulty of factoring $n$ back into $p$ and $q$.
 
+   </blockquote>
    </details>
 
 10. **Diffie-Hellman with p = 23, g = 5, Alice's secret a = 4 and Bob's secret b = 3. The shared secret key is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -2903,6 +3077,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 18.** Both sides reach the same secret: $10^4 \bmod 23 = 18$ and $4^3 \bmod 23 = 18$.
 
@@ -2935,6 +3110,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - The key itself is never sent over the network.
    - Security rests on the *discrete logarithm problem*; without authentication DH is open to a man-in-the-middle attack.
 
+   </blockquote>
    </details>
 
 11. **What is the number of round computation steps in the SHA-256 algorithm?** *[nipu bhai mcq 530]*  
@@ -2947,6 +3123,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 64.** SHA-256's compression function runs 64 rounds on every 512-bit message block.
 
@@ -2969,6 +3146,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - SHA-256 uses 32-bit words; SHA-512 uses 64-bit words.
    - SHA-1 and SHA-2 follow the *Merkle-Damgard* construction; SHA-3 uses a *sponge* construction.
 
+   </blockquote>
    </details>
 
 12. **The original readable message is called:** *[nipu bhai mcq 520]*  
@@ -2981,6 +3159,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Plaintext.** The original, readable message before encryption is called plaintext.
 
@@ -2996,6 +3175,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Cleartext** is often used as a synonym of plaintext.
    - **Substitution cipher** replaces letters (e.g. Caesar cipher); **transposition cipher** rearranges their order (e.g. rail fence).
 
+   </blockquote>
    </details>
 
 13. **What is a trial-and-error method used to decode encrypted data through exhaustive effort rather than employing intellectual strategies?** *[nipu bhai mcq 528]*  
@@ -3008,6 +3188,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Brute-force cracking.** A brute-force attack simply tries every possible key or password, one after another, until the right one works. It uses raw computing power, not clever thinking.
 
@@ -3030,6 +3211,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Defence against brute force: longer keys, account lock-out after failed tries, slow password hashing.
 
+   </blockquote>
    </details>
 
 14. **What is the inclusion of a secret message in otherwise unencrypted text or images called?** *[nipu bhai mcq 528]*  
@@ -3042,6 +3224,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Steganography.** Steganography hides a secret message *inside* an ordinary-looking file, such as an image, audio clip or text, so nobody even notices that a message exists.
 
@@ -3066,6 +3249,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - The two are often combined: encrypt the message first, then hide it.
    - Common method: LSB (least significant bit) substitution in image pixels.
 
+   </blockquote>
    </details>
 
 15. **Which of the following was commonly used in cryptography during World War II?** *[nipu bhai mcq 528]*  
@@ -3078,6 +3262,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) One-time pad.** The one-time pad was widely used during World War II, for example by spies and resistance groups working for the British Special Operations Executive, and by German and Soviet services.
 
@@ -3095,6 +3280,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Vernam cipher (1917-1919) = the XOR form of the one-time pad.
    - Other famous WWII machine: the German **Enigma** rotor machine, broken by the Allies at Bletchley Park.
 
+   </blockquote>
    </details>
 
 16. **The message in SHA-512 is padded so that it's length is** *[nipu bhai mcq 529]*  
@@ -3107,6 +3293,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 896 mod 1024.** SHA-512 pads the message until its length is 896 bits more than a multiple of 1024. The last 128 bits of the block are then filled with the original message length, making a full 1024-bit block.
 
@@ -3132,6 +3319,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Word size | 32 bits | 32 bits | 64 bits |
    | Rounds | 80 | 64 | 80 |
 
+   </blockquote>
    </details>
 
 17. **What is the maximum length of the message (in bits) that can be taken by SHA-512?** *[nipu bhai mcq 529]*  
@@ -3144,6 +3332,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2^128.** SHA-512 stores the message length in a 128-bit field, so the message must be shorter than $2^{128}$ bits.
 
@@ -3159,6 +3348,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - SHA-384 / SHA-512: length field 128 bits, so max message $< 2^{128}$ bits.
    - SHA-512 output (digest) = 512 bits; block = 1024 bits; 80 rounds.
 
+   </blockquote>
    </details>
 
 18. **Which attack requires the least effort/computations?** *[nipu bhai mcq 530]*  
@@ -3171,6 +3361,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Collision.** A collision attack needs only about $2^{m/2}$ tries for an m-bit hash, while pre-image and second pre-image attacks need about $2^{m}$ tries. So collision is the cheapest attack.
 
@@ -3195,6 +3386,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - So a 128-bit hash gives only 64-bit security against collisions; that is why SHA-256 and SHA-512 are preferred today.
 
+   </blockquote>
    </details>
 
 19. **Certificate extensions fall into 3 categories. Which one of the following is not a Certificate extensions category?** *[nipu bhai mcq 530]*  
@@ -3207,6 +3399,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** X.509 version 3 certificate extensions fall into three categories: *key and policy information*, *subject and issuer attributes*, and *certification path constraints*. Options (a), (b) and (c) are all real categories, so "All of the above" is the one that is not a category.
 
@@ -3224,6 +3417,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Version 2 added issuer and subject unique identifiers; version 3 added extensions.
    - A revoked certificate is listed in a CRL (Certificate Revocation List) or checked with OCSP.
 
+   </blockquote>
    </details>
 
 20. **Which systems use a timestamp?** *[nipu bhai mcq 531]*  
@@ -3241,6 +3435,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) i) and iv).** Public-key certificates and a public-key authority both put a timestamp in their messages, so a user can tell that the key is current and not an old, replayed one.
 
@@ -3265,6 +3460,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Timestamps and *nonces* (random one-time numbers) both protect against replay attacks.
 
+   </blockquote>
    </details>
 
 21. **In the SHA-512 processing of a single 1024- bit block, the round constants are obtained** *[nipu bhai mcq 529]*  
@@ -3277,6 +3473,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) by taking the first 64 bits of the fractional parts of the cube roots of the first 80 prime numbers.** SHA-512 has 80 rounds, and each round adds its own 64-bit constant $K_t$; these 80 constants come from the cube roots of the first 80 primes.
 
@@ -3295,6 +3492,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Round constants $K_0 \dots K_{79}$ | Cube roots of the first 80 primes |
    | Message words $W_0 \dots W_{79}$ | First 16 from the 1024-bit block, rest by the message schedule |
 
+   </blockquote>
    </details>
 
 22. **What is the size of W (in bits) in the SHA-512 processing of a single 1024- bit block?** *[nipu bhai mcq 529]*  
@@ -3307,6 +3505,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 64.** In SHA-512 every word of the message schedule, $W_t$, is 64 bits long, because SHA-512 works on 64-bit words.
 
@@ -3322,6 +3521,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Hash buffer = 8 registers (a to h) of 64 bits = 512 bits.
    - SHA-256: word = 32 bits, block = 512 bits = 16 words, 64 rounds.
 
+   </blockquote>
    </details>
 
 23. **In SHA-512, the message is divided into blocks of size __bits for the hash computation.** *[nipu bhai mcq 529]*  
@@ -3334,6 +3534,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1024.** SHA-512 splits the padded message into 1024-bit blocks and processes them one at a time.
 
@@ -3356,6 +3557,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Tip: do not mix up "block size" (input chunk) with "digest size" (output).
 
+   </blockquote>
    </details>
 
 24. **For an m bit hash value, if we pick data blocks at random we can expect to find two data blocks with the same hash value within ___attempts.** *[nipu bhai mcq 530]*  
@@ -3368,6 +3570,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2^(m/2).** Because of the *birthday paradox*, if you hash random data blocks you will probably find two with the same m-bit hash after only about $2^{m/2}$ tries.
 
@@ -3386,6 +3589,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - So the hash length should be at least twice the security level wanted: SHA-256 gives 128-bit collision security.
    - MD5 (128-bit) gives at most $2^{64}$ collision security, and real collisions have been found, so it is broken.
 
+   </blockquote>
    </details>
 
 25. **For an m-bit value, the adversary would have to try ___values to generate a given hash value h.** *[nipu bhai mcq 530]*  
@@ -3398,6 +3602,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2^(m-1).** To find an input whose hash equals one given value $h$, the attacker must try random inputs until one matches. For an m-bit hash this takes, on average, $2^{m-1}$ tries.
 
@@ -3416,6 +3621,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Find y with H(y) = H(x) for given x (second pre-image) | $2^{m-1}$ on average ($\approx 2^m$) |
    | Find any x, y with H(x) = H(y) (collision) | $\approx 2^{m/2}$ |
 
+   </blockquote>
    </details>
 
 26. **What is the effectiveness of an n-bit hash value?** *[nipu bhai mcq 530]*  
@@ -3428,6 +3634,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2^-n.** If every n-bit hash value is equally likely, the chance that a random change in the data leaves the hash unchanged is $1/2^n = 2^{-n}$. Textbooks call this the "effectiveness" of an n-bit hash.
 
@@ -3443,6 +3650,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - This assumes each hash value is equally likely. For data with a fixed pattern (for example, ASCII text whose top bit is always 0), a simple XOR hash is less effective, e.g. a 128-bit hash on text gives only $2^{-112}$.
    - Simple XOR hash: $C_i = b_{i1} \oplus b_{i2} \oplus \dots \oplus b_{im}$ (bit-by-bit XOR of all blocks).
 
+   </blockquote>
    </details>
 
 27. **What is the effectiveness of a 128 bit hash value?** *[nipu bhai mcq 530]*  
@@ -3455,6 +3663,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2^-112.** This question comes from William Stallings' discussion of the simple XOR hash on ordinary text. There, a 128-bit hash does not give the ideal $2^{-128}$; it gives only $2^{-112}$, because 16 of its bits are always zero.
 
@@ -3472,6 +3681,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Predictable data patterns make a simple hash weaker: 128-bit XOR hash on ASCII text gives $2^{-112}$.
    - Improvement: rotate the running hash by 1 bit before XORing each new block (rotated XOR), which spreads the data bits better.
 
+   </blockquote>
    </details>
 
 28. **The private key in public key encryption is used for** *[nipu bhai mcq 473]*  
@@ -3484,6 +3694,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Decryption.** In public-key encryption the public key is used to encrypt, and only the matching private key can decrypt. So the private key's job is decryption.
 
@@ -3505,6 +3716,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Examples of public-key algorithms: RSA, ECC, ElGamal, Diffie-Hellman (key exchange), DSA (signatures only).
 
+   </blockquote>
    </details>
 
 29. **A sender is employing public key cryptography to send a secret message to a receiver. Which one of the following statements is TRUE?** *[nipu bhai mcq 473], [nipu bhai mcq 531]*  
@@ -3517,6 +3729,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Sender encrypts using receiver's public key.** To send a secret message, the sender locks it with the receiver's public key. Only the receiver's private key can open it, and only the receiver has that key.
 
@@ -3539,6 +3752,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Signature: sign with **sender's private**, verify with **sender's public**.
    - Both together: first sign with sender's private key, then encrypt with receiver's public key.
 
+   </blockquote>
    </details>
 
 30. **Suppose that two parties A and B wish to setup a common secret key (D-H key) between themselves using the Diffie-Hellman key exchange technique. They agree on 7 as the modulus and 3 as the primitive root. Party A chooses 2 and party B chooses 5 as their respective secrets. Their D-H key is** *[nipu bhai mcq 474]*  
@@ -3551,6 +3765,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4.** With modulus $p = 7$, primitive root $g = 3$, and secrets $a = 2$ and $b = 5$, both parties end up with the shared key $3^{2 \times 5} \bmod 7 = 4$.
 
@@ -3582,6 +3797,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Diffie-Hellman only exchanges a key; it does not encrypt data or sign.
    - Plain Diffie-Hellman has no authentication, so it is open to a **man-in-the-middle attack**.
 
+   </blockquote>
    </details>
 
 31. **Data ______ is used to ensure confidentiality.** *[nipu bhai mcq 516]*  
@@ -3594,6 +3810,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Encryption.** Encryption turns readable data into scrambled ciphertext, so only people with the right key can read it. Keeping data secret from unauthorized people is exactly what *confidentiality* means.
 
@@ -3614,6 +3831,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Extra goals: authentication (who are you?) and non-repudiation (you cannot deny you sent it, via digital signatures).
 
+   </blockquote>
    </details>
 
 32. **What is the primary function of adding a 'Salt' to a password before hashing it?** *[nipu bhai mcq 518]*  
@@ -3626,6 +3844,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) To make identical passwords result in different hash outputs.** A *salt* is a random value added to each password before hashing. Two users with the same password get different salts, so their stored hashes are different.
 
@@ -3642,6 +3861,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Good password hashing functions: bcrypt, scrypt, Argon2, PBKDF2 (salted and deliberately slow).
    - Salting does not stop a slow brute-force guess on one account; strong passwords are still needed.
 
+   </blockquote>
    </details>
 
 33. **In asymmetric encryption, if User A wants to send a confidential encrypted message to User B, which key should User A use to encrypt the message?** *[nipu bhai mcq 520]*  
@@ -3654,6 +3874,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) User B's Public Key.** To keep a message secret for B, A encrypts it with B's public key. Only B's private key can decrypt it, and only B holds that key.
 
@@ -3674,6 +3895,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A key pair is mathematically linked: what one key locks, only the other unlocks.
    - Common algorithms: RSA, ECC, ElGamal.
 
+   </blockquote>
    </details>
 
 34. **Which symmetric encryption standard is currently considered the most secure and widely adopted global benchmark?** *[nipu bhai mcq 520]*  
@@ -3686,6 +3908,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) AES (Advanced Encryption Standard).** AES is the symmetric cipher chosen by the US NIST in 2001 to replace DES. It is used worldwide - in HTTPS, Wi-Fi WPA2/WPA3, disk encryption and VPNs - and no practical attack on full AES is known.
 
@@ -3708,6 +3931,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - AES rounds: 10 (128-bit key), 12 (192-bit), 14 (256-bit).
 
+   </blockquote>
    </details>
 
 35. **A Caesar cipher is a:** *[nipu bhai mcq 521]*  
@@ -3720,6 +3944,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Substitution cipher.** The Caesar cipher replaces each letter with the letter a fixed number of places further down the alphabet. Replacing letters with other letters is what a *substitution cipher* does.
 
@@ -3743,6 +3968,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Other substitution ciphers: Playfair, Vigenere (polyalphabetic), Hill, monoalphabetic.
    - Transposition ciphers: Rail Fence, Columnar.
 
+   </blockquote>
    </details>
 
 36. **In a transposition cipher, the main operation is to:** *[nipu bhai mcq 521]*  
@@ -3755,6 +3981,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Rearrange symbols.** A transposition cipher keeps every letter of the message but moves the letters to new positions. The order changes; the letters themselves do not.
 
@@ -3782,6 +4009,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Modern block ciphers mix both ideas: substitution gives *confusion*, permutation gives *diffusion* (Shannon).
 
+   </blockquote>
    </details>
 
 37. **Symmetric cryptography uses:** *[nipu bhai mcq 521]*  
@@ -3794,6 +4022,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) One shared secret key.** In symmetric cryptography the sender and the receiver use the same secret key: one key locks the data and the same key unlocks it.
 
@@ -3815,6 +4044,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Number of keys for n users: symmetric needs $n(n-1)/2$ keys; asymmetric needs $2n$ keys.
 
+   </blockquote>
    </details>
 
 38. **Which is a symmetric block cipher?** *[nipu bhai mcq 521]*  
@@ -3827,6 +4057,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) AES.** AES is a symmetric block cipher: the same secret key encrypts and decrypts, and the data is processed in fixed blocks of 128 bits.
 
@@ -3844,6 +4075,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Hash functions: MD5, SHA-1, SHA-2 (SHA-256, SHA-512), SHA-3.
    - Block cipher *modes*: ECB, CBC, CFB, OFB, CTR, GCM.
 
+   </blockquote>
    </details>
 
 39. **AES has a block size of:** *[nipu bhai mcq 521]*  
@@ -3856,6 +4088,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 128 bits.** AES always encrypts data in blocks of 128 bits (16 bytes), no matter which key size is used.
 
@@ -3883,6 +4116,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - AES is a substitution-permutation network (SPN), not a Feistel cipher like DES.
 
+   </blockquote>
    </details>
 
 40. **Which is NOT an AES key size?** *[nipu bhai mcq 521]*  
@@ -3895,6 +4129,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 512 bits.** The AES standard allows only three key sizes: 128, 192 and 256 bits. A 512-bit key does not exist in AES.
 
@@ -3911,6 +4146,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - 512 bits is the *output size* of SHA-512 and the *block size* of SHA-256 - do not confuse it with an AES key.
    - DES key: 56 bits (64 with parity). 3DES key: 112 or 168 bits.
 
+   </blockquote>
    </details>
 
 41. **Asymmetric cryptography uses:** *[nipu bhai mcq 521]*  
@@ -3923,6 +4159,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Public and private keys.** Asymmetric cryptography gives each user a pair of linked keys: a public key that anyone may know and a private key kept secret by the owner.
 
@@ -3939,6 +4176,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - For n users: asymmetric needs $2n$ keys (one pair each); symmetric needs $n(n-1)/2$ keys.
    - Public keys are bound to identities by digital certificates (X.509) issued by a Certificate Authority.
 
+   </blockquote>
    </details>
 
 42. **RSA is an example of:** *[nipu bhai mcq 521]*  
@@ -3951,6 +4189,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Asymmetric cryptography.** RSA is a public-key algorithm: it uses a public key to encrypt (or verify) and a different private key to decrypt (or sign).
 
@@ -3972,6 +4211,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Common RSA key sizes today: 2048 or 3072 bits.
    - ECC gives the same security with much smaller keys (a 256-bit ECC key is about as strong as a 3072-bit RSA key).
 
+   </blockquote>
    </details>
 
 43. **Which key should normally be kept secret in public-key cryptography?** *[nipu bhai mcq 521]*  
@@ -3984,6 +4224,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Private key.** In public-key cryptography the private key must stay secret with its owner; the public key can be shared with everyone.
 
@@ -4005,6 +4246,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Examples of asymmetric algorithms: RSA, ECC, Diffie-Hellman, ElGamal, DSA.
    - Public keys are bound to their owner by a **digital certificate** issued by a **Certificate Authority (CA)**.
 
+   </blockquote>
    </details>
 
 44. **A cryptographic hash function produces:** *[nipu bhai mcq 521]*  
@@ -4017,6 +4259,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A fixed-size digest.** A cryptographic hash function takes input of any length and always gives an output of the same fixed length, called a *digest* or *hash value*.
 
@@ -4037,6 +4280,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Output sizes: MD5 = 128 bits, SHA-1 = 160 bits, SHA-256 = 256 bits, SHA-512 = 512 bits.
    - Hashing uses **no key**; a hash with a secret key is a **MAC/HMAC**.
 
+   </blockquote>
    </details>
 
 45. **Digital signature is a.** *[nipu bhai mcq 525]*  
@@ -4049,6 +4293,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both a and b.** A digital signature is an electronic ID attached to a web page, e-mail or message, and it is used to verify that what was sent is genuine and unchanged.
 
@@ -4066,6 +4311,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Common signature algorithms: **RSA, DSA, ECDSA**. The US standard is **DSS** (Digital Signature Standard).
    - In Bangladesh, digital signatures are given legal value by the **ICT Act 2006**.
 
+   </blockquote>
    </details>
 
 46. **How many algorithms digital signature consists of?** *[nipu bhai mcq 525]*  
@@ -4078,6 +4324,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3.** A digital signature scheme is made of three algorithms: key generation, signing, and signature verification.
 
@@ -4099,6 +4346,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Algorithms used: **RSA, DSA, ECDSA**; US standard: **DSS (FIPS 186)**.
    - The public key is trusted because a **Certificate Authority** signs it inside a **digital certificate (X.509)**.
 
+   </blockquote>
    </details>
 
 47. **Which of the following is not a type of digital signature?** *[nipu bhai mcq 525]*  
@@ -4111,6 +4359,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Non-Certified Signatures.** The usual list of digital signature types is Certified, Approval, Visible and Invisible; there is no type called "Non-Certified".
 
@@ -4131,6 +4380,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - It provides **authentication, integrity and non-repudiation**.
    - Signing key = **sender's private key**; verifying key = **sender's public key**.
 
+   </blockquote>
    </details>
 
 48. **Which mode of operation for a block cipher has the characteristic that each possible block of plaintext has a defined corresponding cipher text value and vice versa?** *[nipu bhai mcq 527]*  
@@ -4143,6 +4393,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Electronic code book.** In ECB mode every plaintext block is encrypted on its own with the same key, so one plaintext block always maps to one fixed ciphertext block, just like looking up a word in a code book.
 
@@ -4166,6 +4417,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | OFB | Yes | No (keystream) | Bit errors do not spread |
    | CTR | Nonce/counter | No | Fully parallel, very fast |
 
+   </blockquote>
    </details>
 
 49. **What is the name of the issuer of public key infrastructure certificates?** *[nipu bhai mcq 527]*  
@@ -4178,6 +4430,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Certificate authority.** A Certificate Authority (CA) is the trusted organisation that issues digital certificates in a Public Key Infrastructure (PKI).
 
@@ -4195,6 +4448,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Examples of CAs: DigiCert, Let's Encrypt, GlobalSign. In Bangladesh, CAs are licensed by the **CCA** (Controller of Certifying Authorities).
    - HTTPS (SSL/TLS) depends on PKI certificates.
 
+   </blockquote>
    </details>
 
 50. **Which of the following was not a final contender in NIST's assessment of Data Encryption Standard, or DES, replacements?** *[nipu bhai mcq 528]*  
@@ -4207,6 +4461,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Blowfish.** The five finalists in NIST's competition to replace DES were MARS, RC6, Rijndael, Serpent and Twofish; Blowfish was not one of them.
 
@@ -4223,6 +4478,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **3DES** was the stop-gap between DES and AES.
    - Blowfish: 64-bit block, variable key 32–448 bits, by Bruce Schneier (1993).
 
+   </blockquote>
    </details>
 
 51. **Which encryption algorithm supplanted DES?** *[nipu bhai mcq 528]*  
@@ -4235,6 +4491,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Rijndael.** Rijndael won NIST's AES competition and became the Advanced Encryption Standard, which replaced DES.
 
@@ -4257,6 +4514,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - **3DES** (Triple DES) was used as a temporary fix before AES.
 
+   </blockquote>
    </details>
 
 52. **What is the Diffie-Hellman key exchange vulnerable to?** *[nipu bhai mcq 528]*  
@@ -4269,6 +4527,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Man-in-the-middle attacks.** Plain Diffie-Hellman has no authentication, so an attacker in the middle can swap the public values and set up a separate key with each side.
 
@@ -4286,6 +4545,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Station-to-Station (STS)** protocol is an authenticated version of Diffie-Hellman.
    - **ECDH** is the elliptic-curve version.
 
+   </blockquote>
    </details>
 
 53. **What is a widely used privacy-ensuring program by individuals and corporations?** *[nipu bhai mcq 528]*  
@@ -4298,6 +4558,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Pretty Good Privacy.** PGP is a widely used encryption program that people and companies use to keep e-mails and files private and to sign them.
 
@@ -4314,6 +4575,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - PGP trust model = **web of trust**; PKI trust model = **hierarchy of CAs**.
    - PGP author: **Phil Zimmermann (1991)**.
 
+   </blockquote>
    </details>
 
 54. **Until when will 2,048-bit RSA keys be sufficient?** *[nipu bhai mcq 528]*  
@@ -4326,6 +4588,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2030.** NIST guidance says a 2,048-bit RSA key gives about 112 bits of security, and 112-bit security is acceptable only up to the year 2030.
 
@@ -4348,6 +4611,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - RSA-1024 is no longer considered safe.
 
+   </blockquote>
    </details>
 
 55. **What is the name of the encryption/decryption key known only to the party or parties that exchange secret messages?** *[nipu bhai mcq 528]*  
@@ -4360,6 +4624,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Private key.** A key that is known only to the person or the parties who exchange secret messages is called a private key (also called a *secret key*).
 
@@ -4376,6 +4641,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - For N users: symmetric needs **N(N−1)/2** keys; asymmetric needs **2N** keys.
    - If a private key is stolen, the matching certificate must be **revoked** (CRL / OCSP).
 
+   </blockquote>
    </details>
 
 56. **How long would a 10-bit message be after being encrypted by a stream cipher?** *[nipu bhai mcq 528]*  
@@ -4388,6 +4654,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10 bits.** A stream cipher encrypts one bit (or byte) at a time, so the ciphertext has exactly the same length as the plaintext.
 
@@ -4413,6 +4680,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - The **one-time pad** is the perfect stream cipher: the key is truly random and as long as the message.
    - Never reuse the same keystream twice; XOR of two ciphertexts then reveals the XOR of the plaintexts.
 
+   </blockquote>
    </details>
 
 57. **Which of the following are possible security violations-** *[nipu bhai mcq 528]*  
@@ -4430,6 +4698,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (I) only.** Only the sender S can use a birthday attack here, because only S holds the private key and can sign a message that collides with a fraudulent one. This is a GATE CS question and its official key is (I) only.
 
@@ -4447,6 +4716,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A 128-bit hash (MD5) gives only about **64-bit** collision resistance.
    - **Collision resistance** is the property that stops birthday attacks.
 
+   </blockquote>
    </details>
 
 58. **Suppose that everyone in a group of N people wants to communicate secretly with the N-1 others using a symmetric key cryptographic system. The communication between any two persons should not be decode able by the others in the group. The number of keys required in the system as a whole to satisfy the confidentiality requirement is** *[nipu bhai mcq 529]*  
@@ -4459,6 +4729,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) N(N-1)/2.** Every pair of people needs its own secret key, and the number of pairs in a group of N people is N(N-1)/2.
 
@@ -4485,6 +4756,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - A **KDC** (Key Distribution Center, used in Kerberos) solves the problem by giving each user one key shared with the KDC.
 
+   </blockquote>
    </details>
 
 59. **Which one of the following is not an application hash function?** *[nipu bhai mcq 530]*  
@@ -4497,6 +4769,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Key wrapping.** Key wrapping means encrypting one key with another key, which is a job for a symmetric cipher such as AES, not for a hash function.
 
@@ -4517,6 +4790,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Hashing is **one-way and keyless**; encryption is **two-way and keyed**.
    - Salting a password hash defeats **rainbow-table** attacks.
 
+   </blockquote>
    </details>
 
 60. **Public key encryption/decryption is not preferred because** *[nipu bhai mcq 530]*  
@@ -4529,6 +4803,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of the mentioned.** Public-key encryption is slow, needs a lot of computing power from hardware and software, and has a high computational load, so it is not used for bulk data.
 
@@ -4545,6 +4820,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Hybrid encryption** = asymmetric for the key + symmetric for the data.
    - Typical sizes: AES-128/256 vs RSA-2048/3072 for similar real-world security.
 
+   </blockquote>
    </details>
 
 61. **Which of the following public key distribution systems is most secure?** *[nipu bhai mcq 530]*  
@@ -4557,6 +4833,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Public-Key Certificates.** Certificates signed by a trusted Certificate Authority are the most secure of the four classic ways to distribute public keys.
 
@@ -4578,6 +4855,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Certificate contents: owner name, public key, validity period, serial number, issuer name, CA's signature.
    - Revocation: **CRL** or **OCSP**.
 
+   </blockquote>
    </details>
 
 62. **Symmetric encryption is also known as** *[nipu bhai mcq 531]*  
@@ -4590,6 +4868,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Conventional encryption.** Symmetric encryption is also called conventional encryption (and also secret-key or single-key encryption), because it was the only kind of encryption before public-key cryptography appeared in 1976.
 
@@ -4612,6 +4891,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Other names for symmetric: **secret-key, single-key, private-key, shared-key** encryption.
 
+   </blockquote>
    </details>
 
 63. **Which cryptographic method is commonly used to ensure data integrity?** *[nipu bhai mcq 532]*  
@@ -4624,6 +4904,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Hashing.** Hashing is the standard way to check data integrity: if even one bit of the data changes, its hash changes too.
 
@@ -4646,6 +4927,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - MD5 and SHA-1 are now considered broken for collision resistance; use SHA-256 or SHA-3.
 
+   </blockquote>
    </details>
 
 64. **Which process converts plaintext into ciphertext?** *[nipu bhai mcq 520]*  
@@ -4658,6 +4940,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Encryption.** Encryption is the process that turns readable plaintext into unreadable ciphertext using an algorithm and a key.
 
@@ -4674,6 +4957,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Encryption protects **confidentiality**.
    - Two families: **symmetric** (one key) and **asymmetric** (public/private key pair).
 
+   </blockquote>
    </details>
 
 65. **Which of the following statement is/are FALSE?** *[nipu bhai mcq 493]*  
@@ -4690,6 +4974,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Only (ii).** Statement (ii) is false because digital signatures *do* provide non-repudiation; statements (i) and (iii) are true.
 
@@ -4708,6 +4993,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Firewall types: **packet filter**, **stateful inspection**, **application-level gateway (proxy)**, **circuit-level gateway**, **next-generation firewall**.
    - Packet filters work at the **network layer** (and look at transport-layer ports); proxies work at the **application layer**.
 
+   </blockquote>
    </details>
 
 66. **Cryptography primarily deals with:** *[nipu bhai mcq 520]*  
@@ -4720,6 +5006,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Secure communication.** Cryptography is the study of techniques that keep communication and data secure when an attacker might be watching.
 
@@ -4736,6 +5023,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Types: **symmetric** (AES, DES), **asymmetric** (RSA, ECC), **hash functions** (SHA-2, MD5).
    - **Steganography** hides the *existence* of a message; cryptography hides its *meaning*.
 
+   </blockquote>
    </details>
 
 67. **On comparing AES with DES, which of the following functions from DES does not have an equivalent AES function?** *[nipu bhai mcq 529]*  
@@ -4748,6 +5036,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) swapping of halves.** DES swaps its left and right halves in every round because it is a Feistel cipher; AES does not split the block into halves, so it has no swap step.
 
@@ -4770,6 +5059,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Rounds | 16 | 10 / 12 / 14 |
    | Works on | Half the block per round | Whole block per round |
 
+   </blockquote>
    </details>
 
 68. **What is a one-way password file?** *[nipu bhai mcq 530]*  
@@ -4782,6 +5072,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A scheme in which the hash of the password is stored.** In a one-way password file the system never stores the real password; it stores only its hash.
 
@@ -4797,6 +5088,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Salt** defeats rainbow tables; **slow hashes** (bcrypt, scrypt, Argon2, PBKDF2) slow down brute force.
    - In Linux, password hashes are kept in **/etc/shadow**, not /etc/passwd.
 
+   </blockquote>
    </details>
 
 69. **Which of the following is false for ECB mode of operation?** *[nipu bhai mcq 529]*  
@@ -4814,6 +5106,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) i) and iv).** Statement i) is false because the block size is 128 **bits**, not 128 bytes, and statement iv) is false because ECB uses the **same key** for every block, not a new random key per block.
 
@@ -4834,6 +5127,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **CTR** and **OFB** turn a block cipher into a stream cipher; CTR can run fully in parallel.
    - An error in one ECB ciphertext block affects only that one block.
 
+   </blockquote>
    </details>
 
 70. **Which cryptography approach is most often used by today's internet businesses and users?** *[nipu bhai mcq 527]*  
@@ -4846,6 +5140,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Public key infrastructure.** PKI, with its certificates and Certificate Authorities, is the cryptography approach that almost every internet business and user relies on every day, for example in HTTPS.
 
@@ -4861,6 +5156,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - HTTPS = HTTP over **TLS** (port **443**); TLS uses PKI for authentication.
    - PKI uses **asymmetric** cryptography for keys and signatures and **symmetric** cryptography for bulk data.
 
+   </blockquote>
    </details>
 
 ## Security Principles (CIA Triad) (34)
@@ -4875,6 +5171,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Confidentiality, Integrity, Availability.** The CIA triad is the basic model of information security, made of three goals: confidentiality, integrity and availability.
 
@@ -4903,6 +5200,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - The opposite model is **DAD**: Disclosure, Alteration, Destruction.
    - An extended model adds **authentication** and **non-repudiation**.
 
+   </blockquote>
    </details>
 
 2. **Encryption mainly protects which goal of the CIA Triad?** *[nipu bhai mcq clouditorg exam]*  
@@ -4915,6 +5213,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Confidentiality.** Encryption turns data into unreadable ciphertext so that only someone with the right key can read it, which is exactly the goal of confidentiality.
 
@@ -4932,6 +5231,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Digital signature → also **authentication** and **non-repudiation**.
    - **AAA** = Authentication, Authorization, Accounting (used by RADIUS and TACACS+).
 
+   </blockquote>
    </details>
 
 3. **Which of the following is NOT one of the three goals of the CIA Triad?** *[nipu bhai mcq clouditorg exam]*  
@@ -4944,6 +5244,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Authorization.** The CIA Triad has only three goals: Confidentiality, Integrity and Availability. Authorization is an access-control step, not one of the three goals.
 
@@ -4975,6 +5276,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - The opposite model, used to describe attacks, is **DAD**: Disclosure, Alteration, Destruction/Denial.
    - AAA (Authentication, Authorization, Accounting) is a *different* model about access control.
 
+   </blockquote>
    </details>
 
 4. **An attacker secretly changes the balance in a bank record. Which CIA goal is violated?** *[nipu bhai mcq clouditorg exam]*  
@@ -4987,6 +5289,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Integrity.** Secretly changing a bank balance is an unauthorized change to data, and protecting data from unauthorized change is exactly what integrity means.
 
@@ -5003,6 +5306,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Stopping users from using the data → **Availability** violated (e.g. DoS, ransomware, power cut).
    - Tools for integrity: hash functions (MD5, SHA), MAC, digital signatures, file permissions, audit trails.
 
+   </blockquote>
    </details>
 
 5. **Regular backups and redundant servers mainly support which CIA goal?** *[nipu bhai mcq clouditorg exam]*  
@@ -5015,6 +5319,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Availability.** Backups and redundant (extra, standby) servers keep data and services usable even when a disk fails or a server goes down, which is the goal of availability.
 
@@ -5032,6 +5337,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Load balancers and DDoS protection
    - Disaster Recovery (DR) site and Business Continuity Plan (BCP)
 
+   </blockquote>
    </details>
 
 6. **Which comes first in a secure login process?** *[nipu bhai mcq clouditorg exam]*  
@@ -5044,6 +5350,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Authentication, then authorization.** A system must first know *who you are* (authentication) before it can decide *what you are allowed to do* (authorization).
 
@@ -5065,6 +5372,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - **AAA** = Authentication, Authorization, Accounting (accounting = logging what the user did).
 
+   </blockquote>
    </details>
 
 7. **A DoS attack mainly affects which goal of the CIA triad?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -5077,6 +5385,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Availability.** A Denial of Service (DoS) attack floods a server or network with fake traffic so that real users cannot use the service. Stopping legitimate use is a direct attack on availability.
 
@@ -5092,6 +5401,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences: firewalls and rate limiting, load balancers, CDN/DDoS scrubbing services, redundancy.
    - Attack → CIA goal: **sniffing/eavesdropping → Confidentiality**, **tampering/MITM modification → Integrity**, **DoS/DDoS, ransomware → Availability**.
 
+   </blockquote>
    </details>
 
 8. **An attacker secretly changes the transaction amount while a message is in transit. This is an active attack that violates** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -5104,6 +5414,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Integrity.** Changing the transaction amount while the message travels is an unauthorized modification of data, so integrity is violated.
 
@@ -5126,6 +5437,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Passive attacks are hard to *detect*, so we *prevent* them (encryption). Active attacks are hard to *prevent*, so we *detect* them (hash, MAC).
 
+   </blockquote>
    </details>
 
 9. **Which of the following represents the three standard categories of authentication factors?** *[nipu bhai mcq 518]*  
@@ -5138,6 +5450,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Something you know, something you have, something you are.** These are the three standard classes of authentication factors used in every security textbook.
 
@@ -5159,6 +5472,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - 2FA / 2-step verification = two factors from different classes, e.g. password + OTP.
    - Biometrics are the strongest of the three but cannot be "changed" if stolen, unlike a password.
 
+   </blockquote>
    </details>
 
 10. **Installing an Uninterruptible Power Supply (UPS) in a bank server room primarily protects which security objective?** *[nipu bhai mcq 507]*  
@@ -5171,6 +5485,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Availability.** A UPS keeps servers running during a power cut, so the system stays up and usable. Keeping systems usable is the goal of availability.
 
@@ -5188,6 +5503,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Regular backups and a Disaster Recovery site
    - Threats to availability: power failure, hardware failure, natural disaster, DoS/DDoS, ransomware.
 
+   </blockquote>
    </details>
 
 11. **In general how many key elements constitute the entire security structure?** *[nipu bhai mcq 513]*  
@@ -5200,6 +5516,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4.** In this question set (taken from the Sanfoundry "Elements of Security" MCQs), the security structure is built on four key elements: **confidentiality, integrity, authenticity and availability**.
 
@@ -5221,6 +5538,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Non-repudiation (a sender cannot deny sending) is another common add-on, provided by digital signatures.
 
+   </blockquote>
    </details>
 
 12. **This is the model designed for guiding the policies of Information security within a company, firm or organization. What is "this" referred to here?** *[nipu bhai mcq 514]*  
@@ -5233,6 +5551,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) CIA Triad.** The CIA Triad is the model used to guide information security policies in a company or organization.
 
@@ -5248,6 +5567,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - The attacker's view of CIA is **DAD**: Disclosure (vs Confidentiality), Alteration (vs Integrity), Destruction/Denial (vs Availability).
    - Other models: **Parkerian Hexad** (adds possession, authenticity, utility), **AAA** (Authentication, Authorization, Accounting), **Bell–LaPadula** (confidentiality: "no read up, no write down"), **Biba** (integrity: "no read down, no write up").
 
+   </blockquote>
    </details>
 
 13. **When you use the word ______ it means you are protecting your data from getting disclosed.** *[nipu bhai mcq 515]*  
@@ -5260,6 +5580,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Confidentiality.** Confidentiality means protecting data from being disclosed (shown or leaked) to people who are not allowed to see it.
 
@@ -5277,6 +5598,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - origin, genuine source → **Authenticity**
    - cannot deny sending → **Non-repudiation**
 
+   </blockquote>
    </details>
 
 14. **______ means the protection of data from modification by unauthorised users.** *[nipu bhai mcq 515]*  
@@ -5289,6 +5611,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Integrity.** Integrity means protecting data from being modified by unauthorized users, so what the receiver gets is exactly what the sender sent or stored.
 
@@ -5304,6 +5627,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Integrity threats: tampering, man-in-the-middle modification, viruses that alter files, unauthorized database updates.
    - Encryption alone gives confidentiality, **not** integrity.
 
+   </blockquote>
    </details>
 
 15. **______ of information means, only authorised users are capable of accessing the information.** *[nipu bhai mcq 515]*  
@@ -5316,6 +5640,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Confidentiality.** The key word is *"only"*: making sure *only* authorized users can access information means keeping it away from everyone else, which is confidentiality.
 
@@ -5332,6 +5657,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - "cannot be **modified** by unauthorized users" → Integrity
    - "assures the information is from the **original source**" → Authenticity
 
+   </blockquote>
    </details>
 
 16. **Why these 4 elements (confidentiality, integrity, authenticity & availability) are considered fundamental?** *[nipu bhai mcq 515]*  
@@ -5344,6 +5670,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) They help understand security and its components better.** Confidentiality, integrity, authenticity and availability are called fundamental because they are the basic pillars from which every part of security can be explained.
 
@@ -5363,6 +5690,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Authenticity | Data/user is genuine, from the real source | Digital certificate, signature |
    | Availability | Data is usable when needed | Backup, UPS, redundancy |
 
+   </blockquote>
    </details>
 
 17. **This helps in identifying the origin of information and authentic user. This referred to here as ______** *[nipu bhai mcq 515]*  
@@ -5375,6 +5703,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Authenticity.** Authenticity is the element that confirms where information really came from and that a user is genuine.
 
@@ -5391,6 +5720,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A **digital signature** gives authenticity + integrity + non-repudiation together.
    - A **MAC** gives authenticity + integrity, but not non-repudiation (both sides share the same key).
 
+   </blockquote>
    </details>
 
 18. **Which of these is not a proper method of maintaining confidentiality?** *[nipu bhai mcq 516]*  
@@ -5403,6 +5733,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) switching off the phone.** Turning off a phone is not a real security method; it just stops you using the device. Proper confidentiality methods control *who* can access data.
 
@@ -5423,6 +5754,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Confidentiality controls: encryption, access control lists (ACL), authentication (password, biometrics, OTP, 2FA), data classification, physical locks.
    - Confidentiality threats: eavesdropping, sniffing, shoulder surfing, social engineering, phishing, stolen devices.
 
+   </blockquote>
    </details>
 
 19. **Data integrity gets compromised when ______ and ______ are taken control off.** *[nipu bhai mcq 516]*  
@@ -5435,6 +5767,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Access control, file permission.** Integrity is lost when an attacker gets control of access control and file permissions, because these are what decide who may change data.
 
@@ -5450,6 +5783,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Integrity is **verified** by: checksums, hash functions (SHA), MACs, digital signatures.
    - In Linux, permissions are r (read), w (write), x (execute); the **w** bit is the one that matters for integrity.
 
+   </blockquote>
    </details>
 
 20. **One common way to maintain data availability is ______** *[nipu bhai mcq 516]*  
@@ -5462,6 +5796,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Data backup.** Keeping backup copies of data is the most common way to make sure data is still available after loss, damage or disaster.
 
@@ -5477,6 +5812,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Backup types: **Full** (everything), **Incremental** (changes since the last backup of any type), **Differential** (changes since the last full backup).
    - Other availability tools: RAID, redundant servers, UPS, load balancing, Disaster Recovery site.
 
+   </blockquote>
    </details>
 
 21. **Which objective ensures that unauthorized users cannot read information?** *[nipu bhai mcq 520]*  
@@ -5489,6 +5825,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Confidentiality.** Confidentiality is the objective that stops unauthorized users from reading (seeing) information.
 
@@ -5504,6 +5841,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Encryption gives confidentiality; hashing gives integrity; digital signatures give authenticity, integrity and non-repudiation.
    - A passive attack such as eavesdropping or sniffing threatens confidentiality.
 
+   </blockquote>
    </details>
 
 22. **Which objective concerns detecting unauthorized modification?** *[nipu bhai mcq 521]*  
@@ -5516,6 +5854,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Integrity.** Integrity is the security objective concerned with preventing and detecting unauthorized modification of data.
 
@@ -5532,6 +5871,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **MAC / HMAC** (hash + shared secret key) gives integrity + message authentication.
    - **Digital signature** (hash + sender's private key) gives integrity + authentication + non-repudiation.
 
+   </blockquote>
    </details>
 
 23. **A digital signature is a mathematical technique which validates?** *[nipu bhai mcq 525]*  
@@ -5544,6 +5884,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** A digital signature proves who sent a message (authenticity), proves it was not changed (integrity), and stops the sender from later denying it (non-repudiation).
 
@@ -5564,6 +5905,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - A digital signature does **not** give confidentiality by itself.
    - Algorithms: RSA, DSA, ECDSA. A **digital certificate** (issued by a Certificate Authority) binds a public key to its owner.
 
+   </blockquote>
    </details>
 
 24. **Which of the following is an objective of network security?** *[nipu bhai mcq 527]*  
@@ -5576,6 +5918,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Confidentiality, integrity and availability are together the three main objectives of network security, known as the CIA Triad.
 
@@ -5598,6 +5941,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Integrity | Message modification, replay | Hash, MAC, digital signature |
    | Availability | DoS, DDoS, cable cut | Firewall, IPS, redundancy, load balancer |
 
+   </blockquote>
    </details>
 
 25. **To check integrity of a message, or document, receiver creates the-** *[nipu bhai mcq 531]*  
@@ -5610,6 +5954,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Hash tag.** To check integrity, the receiver runs the same hash function on the received message to create a new hash value (also called a *message digest* or *tag*) and compares it with the one the sender attached.
 
@@ -5634,6 +5979,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **MDC** proves integrity only; **MAC** (hash + secret key) proves integrity and the sender's identity.
    - Digest sizes: MD5 = 128 bits, SHA-1 = 160 bits, SHA-256 = 256 bits.
 
+   </blockquote>
    </details>
 
 26. **Encryption and decryption provide secrecy, or confidentiality, but not** *[nipu bhai mcq 531]*  
@@ -5646,6 +5992,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Integrity.** Encryption and decryption keep a message secret (confidentiality), but they do not by themselves prove that the message was not changed. That property, integrity, needs a hash, MAC or digital signature.
 
@@ -5665,6 +6012,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | MAC / HMAC | No | Yes | Yes | No |
    | Digital signature | No | Yes | Yes | Yes |
 
+   </blockquote>
    </details>
 
 27. **Digest created by a hash function is normally called a** *[nipu bhai mcq 531]*  
@@ -5677,6 +6025,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Modification detection code (MDC).** The digest produced by a cryptographic hash function is called a Modification Detection Code because its job is to detect any change (modification) in a message.
 
@@ -5696,6 +6045,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Gives | Integrity only | Integrity + message authentication |
    | Example | SHA-256 digest | HMAC-SHA256 |
 
+   </blockquote>
    </details>
 
 28. **When data must arrive at receiver exactly as they were sent, its called** *[nipu bhai mcq 531]*  
@@ -5708,6 +6058,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Message Integrity.** When data must arrive at the receiver exactly as it was sent, with no change at all, the property is called message integrity.
 
@@ -5725,6 +6076,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Message non-repudiation** – sender cannot deny sending it.
    - **Entity authentication** – the identity of a user is verified before access (e.g. login).
 
+   </blockquote>
    </details>
 
 29. **In cyber security, the principle of least privilege means:** *[nipu bhai mcq 532]*  
@@ -5737,6 +6089,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Providing users with only the minimum access needed to perform their tasks.** The principle of least privilege says every user, program or process should get just enough access to do its job and nothing more.
 
@@ -5754,6 +6107,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Zero trust** – "never trust, always verify", even inside the network.
    - **RBAC (Role-Based Access Control)** is a common way to apply least privilege.
 
+   </blockquote>
    </details>
 
 30. **Many social media sites and services provide ______ for legitimate account verification.** *[nipu bhai mcq 533]*  
@@ -5766,6 +6120,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2-step verification.** Social media sites such as Facebook, Google and X offer 2-step verification so that a real account owner can prove their identity with a second check after the password.
 
@@ -5782,6 +6137,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **CAPTCHA** = Completely Automated Public Turing test to tell Computers and Humans Apart.
    - True 2FA uses factors from two *different* classes: something you know + something you have/are.
 
+   </blockquote>
    </details>
 
 31. **Which pillar of the CIA Triad is compromised if an unauthorized hacker modifies account balances in a bank database?** *[nipu bhai mcq 507]*  
@@ -5794,6 +6150,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Integrity.** Modifying account balances without permission is unauthorized change of data, which is a direct violation of integrity.
 
@@ -5809,6 +6166,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - "modifies / alters / tampers with / deletes" the data → **Integrity**
    - "blocks / crashes / floods / encrypts for ransom" the system → **Availability**
 
+   </blockquote>
    </details>
 
 32. **______ is the practice and precautions taken to protect valuable information from unauthorised access, recording, disclosure or destruction.** *[nipu bhai mcq 516]*  
@@ -5821,6 +6179,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Information Security.** Information Security (InfoSec) is the practice of protecting valuable information from unauthorized access, recording, disclosure, modification or destruction.
 
@@ -5837,6 +6196,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Network security** – protects network infrastructure and data moving across it.
    - InfoSec standard: **ISO/IEC 27001** (Information Security Management System, ISMS).
 
+   </blockquote>
    </details>
 
 33. **Which of the following is a component of cyber security?** *[nipu bhai mcq 533]*  
@@ -5849,6 +6209,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Internet Of Things.** This question comes from a well-known MCQ set (Sanfoundry), and its answer key picks Internet of Things (IoT) as the "component" because IoT devices are a big area that cyber security must protect.
 
@@ -5874,6 +6235,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Goals of security = **CIA triad**: Confidentiality, Integrity, Availability.
 
+   </blockquote>
    </details>
 
 34. **When integrity is lacking in a security system, ______ occurs.** *[nipu bhai mcq 515]*  
@@ -5886,6 +6248,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Data tampering.** Integrity means data stays correct and unchanged; when integrity is missing, someone can change (tamper with) the data without being noticed.
 
@@ -5912,6 +6275,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Integrity | data is modified | tampering, MITM | hashing, MAC, digital signature |
    | Availability | service is down | DoS / DDoS, deletion | backups, redundancy, firewalls |
 
+   </blockquote>
    </details>
 
 ## Malware & Security Threats (10)
@@ -5926,6 +6290,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Malicious Software.** "Malware" is short for **mal**icious soft**ware** — any program written on purpose to harm a computer, steal data or take control of a system.
 
@@ -5949,6 +6314,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Adware | Shows unwanted ads |
    | Rootkit | Hides deep in the OS to keep secret control |
 
+   </blockquote>
    </details>
 
 2. **Which malware spreads by itself across a network without needing a host file or user action?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -5961,6 +6327,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Worm.** A worm is malware that copies itself and spreads across a network on its own, without attaching to a host file and without the user doing anything.
 
@@ -5983,6 +6350,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - First worm on the internet: **Morris worm (1988)**.
    - Worm protection: patch systems quickly, firewall, IDS/IPS.
 
+   </blockquote>
    </details>
 
 3. **What is the best way to recover from a ransomware attack?** *[nipu bhai mcq clouditorg exam]*  
@@ -5995,6 +6363,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Restore from an offline backup.** A clean backup kept offline (not connected to the infected network) lets you wipe the infected system and get your files back without paying anyone.
 
@@ -6011,6 +6380,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **WannaCry (2017)** spread as a worm using the EternalBlue SMB flaw.
    - Prevention: patching, anti-malware, user training, least privilege, offline backups.
 
+   </blockquote>
    </details>
 
 4. **Ransomware is malware that:** *[nipu bhai mcq clouditorg exam]*  
@@ -6023,6 +6393,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Encrypts the victim's files and demands payment.** Ransomware locks a victim's data by encrypting it and then asks for a ransom (usually in cryptocurrency) in exchange for the decryption key.
 
@@ -6045,6 +6416,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Payment is usually demanded in **Bitcoin** or other cryptocurrency.
    - Best defence: offline backups, patching, not opening suspicious attachments.
 
+   </blockquote>
    </details>
 
 5. **From the options below, which of them is not a threat to information security?** *[nipu bhai mcq 516]*  
@@ -6057,6 +6429,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Regular data backup.** Taking regular backups is a *protection* measure, not a threat. The other three options can all damage information.
 
@@ -6078,6 +6451,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Risk = Threat × Vulnerability (× Impact).
 
+   </blockquote>
    </details>
 
 6. **Which of the following is an anti-virus program?** *[nipu bhai mcq 510]*  
@@ -6090,6 +6464,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** Norton, K7 and Quick Heal are all antivirus programs, so every listed option is correct.
 
@@ -6103,6 +6478,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Not** antivirus (common trap options): Firefox, Oracle, MS Word, Linux, Nessus (vulnerability scanner), Wireshark (packet analyzer).
    - First antivirus-style program: **Reaper**, written to remove the **Creeper** worm (1970s).
 
+   </blockquote>
    </details>
 
 7. **All of the following are examples of real security and privacy threats except:** *[nipu bhai mcq 510]*  
@@ -6115,6 +6491,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Spam.** Spam is unwanted bulk email — annoying, but on its own it does not break into or damage a system, so it is the "except" option.
 
@@ -6130,6 +6507,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Phishing** = fake email/website to steal passwords or card numbers; **Spear phishing** = phishing aimed at one person; **Whaling** = phishing aimed at top executives.
    - Spam filters work on keywords, sender reputation and blacklists.
 
+   </blockquote>
    </details>
 
 8. **Firewall is a type of ______** *[nipu bhai mcq 510]*  
@@ -6142,6 +6520,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** A firewall is a *security device or program* that protects a network; it is not a virus, a threat or a worm.
 
@@ -6164,6 +6543,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    - Hardware firewall protects a whole network; software firewall protects one host.
 
+   </blockquote>
    </details>
 
 9. **These are a collective term for malicious spying programs used for secretly monitoring someone's activity and actions over a digital medium.** *[nipu bhai mcq 513]*  
@@ -6176,6 +6556,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Spyware.** Spyware is the collective name for malicious programs that secretly watch what a user does on a device and send that information to someone else.
 
@@ -6197,6 +6578,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Stalkerware | Spyware used to watch a specific person (partner, child) |
    | Pegasus | Famous government-grade phone spyware (NSO Group) |
 
+   </blockquote>
    </details>
 
 10. **Computer viruses are ______** *[nipu bhai mcq 510]*  
@@ -6209,6 +6591,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Man Made.** A computer virus is a program, and every program is written deliberately by a human programmer. Viruses do not appear by themselves.
 
@@ -6226,6 +6609,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Brain** (1986) — first PC (MS-DOS) virus, made by two brothers in **Pakistan**; a boot-sector virus.
    - Virus types: boot-sector, file infector, macro, polymorphic (changes its code), stealth, resident.
 
+   </blockquote>
    </details>
 
 ## Security Devices & Firewalls (7)
@@ -6240,6 +6624,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Filtering incoming and outgoing network traffic.** A firewall's main job is to check network packets against security rules and allow or block them.
 
@@ -6259,6 +6644,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Firewall **prevents/blocks**; IDS **detects and alerts**; IPS **detects and blocks**.
    - Default rule of a secure firewall: **deny all**, then allow what is needed (implicit deny).
 
+   </blockquote>
    </details>
 
 2. **When discussing IDS/IPS, what is a signature?** *[nipu bhai mcq 488]*  
@@ -6271,6 +6657,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Attack-definition file.** In IDS/IPS, a *signature* is a stored pattern that describes a known attack; the system compares traffic against these attack definitions.
 
@@ -6294,6 +6681,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **NIDS** watches the network; **HIDS** watches one host.
    - Popular open-source IDS/IPS: **Snort**, **Suricata**, **Zeek (Bro)**.
 
+   </blockquote>
    </details>
 
 3. **A stateful firewall maintains a ________ which is a list of active connections.** *[nipu bhai mcq 494]*  
@@ -6306,6 +6694,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) State table.** A stateful firewall remembers every active connection in a *state table* (also called a connection-state table) and uses it to decide whether a packet belongs to an allowed connection.
 
@@ -6328,6 +6717,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Stateful inspection was introduced by **Check Point** (FireWall-1, early 1990s).
    - Router → routing table; switch → MAC address (CAM) table; stateful firewall → state table.
 
+   </blockquote>
    </details>
 
 4. **______ is the kind of firewall is connected between the device and the network connecting to internet.** *[nipu bhai mcq 517]*  
@@ -6340,6 +6730,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Hardware Firewall.** A hardware firewall is a separate physical device placed between the internet connection (modem/router) and the internal network, so it filters traffic for every device behind it.
 
@@ -6359,6 +6750,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Cost | Higher | Low / free (built into OS) |
    | Examples | Cisco ASA, Fortinet FortiGate, Palo Alto | Windows Defender Firewall, iptables, macOS firewall |
 
+   </blockquote>
    </details>
 
 5. **A firewall protects which of the following attacks?** *[nipu bhai mcq 523]*  
@@ -6371,6 +6763,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Denial of Service (DoS).** A firewall filters network traffic, so with proper rules it can block or limit the flood of packets used in a DoS attack. The other three options are human/social attacks that do not travel as network traffic a firewall can stop.
 
@@ -6386,6 +6779,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Common DoS types: **SYN flood**, **Ping of Death**, **Smurf attack** (ICMP broadcast), **Teardrop** (overlapping fragments), **UDP flood**.
    - **Social engineering** attacks (phishing, pretexting, baiting, tailgating, shoulder surfing, dumpster diving) target people, not network filters.
 
+   </blockquote>
    </details>
 
 6. **Which of the following deals with network intrusion detection and real-time traffic analysis?** *[nipu bhai mcq 533]*  
@@ -6398,6 +6792,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Snort.** Snort is a free, open-source network intrusion detection and prevention system (NIDS/IPS) that analyzes traffic in real time and logs packets.
 
@@ -6423,6 +6818,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | John the Ripper, Hashcat, L0phtCrack | Password cracking |
    | Aircrack-ng | Wi-Fi (WEP/WPA) cracking |
 
+   </blockquote>
    </details>
 
 7. **______ is software that is installed using an internet connection or they come by-default with operating systems.** *[nipu bhai mcq 517]*  
@@ -6435,6 +6831,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Software Firewall.** A software firewall is a program installed on a computer like any other application (often downloaded over the internet), and many operating systems include one by default.
 
@@ -6451,6 +6848,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Best practice: use both (defence in depth).
    - Personal firewall products: ZoneAlarm, Comodo, Norton/Kaspersky suites.
 
+   </blockquote>
    </details>
 
 ## Cyber Ethics & Cyber Law (5)
@@ -6465,6 +6863,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Family privacy.** Digital privacy is usually divided into three categories — information privacy, individual privacy and communication privacy. "Family privacy" is not one of them.
 
@@ -6481,6 +6880,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Tools that protect privacy: encryption, VPN, end-to-end encrypted messaging, privacy settings, two-factor authentication.
    - **PII** = Personally Identifiable Information (name, NID number, phone, email).
 
+   </blockquote>
    </details>
 
 2. **Which of the following is not an example of a computer as weapon cyber-crime?** *[nipu bhai mcq 533]*  
@@ -6493,6 +6893,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Spying someone using keylogger.** In the "computer as weapon" category, the computer is a *tool* used to commit a real-world crime such as fraud, piracy or pornography. Planting a keylogger attacks the victim's computer itself, so it fits the "computer as target" category instead.
 
@@ -6515,6 +6916,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Computer as weapon/tool | Credit card fraud, EFT fraud, IPR violation, pornography, cyber terrorism, cyberstalking |
    | Computer as incidental | Storing records of a crime (e.g. drug sale logs) |
 
+   </blockquote>
    </details>
 
 3. **They are nefarious hackers, and their main motive is to gain financial profit by doing cyber crimes. Who are "they" referred to here?** *[nipu bhai mcq 533]*  
@@ -6527,6 +6929,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Black Hat Hackers.** Black hat hackers break into systems illegally, with bad intent, usually to make money — stealing data, card numbers or planting ransomware.
 
@@ -6551,6 +6954,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | Blue hat | — | Revenge, or outside testers invited before a product launch |
    | Red hat | — | Vigilantes who attack black hats |
 
+   </blockquote>
    </details>
 
 4. **Who coined the term "cyberspace"?** *[nipu bhai mcq 506]*  
@@ -6563,6 +6967,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) William Gibson.** The American-Canadian science-fiction writer William Gibson coined the word "cyberspace" in his short story *Burning Chrome* (Omni magazine, 1982) and made it famous in his novel *Neuromancer* (1984).
 
@@ -6579,6 +6984,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Internet** pioneers: Vint Cerf and Bob Kahn (TCP/IP); **WWW**: Tim Berners-Lee (1989).
    - First computer worm on the internet: Morris worm (1988).
 
+   </blockquote>
    </details>
 
 5. **The amateur or newbie in the field of hacking who don't have many skills about coding and in-depth working of security and hacking tools are called ________** *[nipu bhai mcq 506]*  
@@ -6591,6 +6997,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Script Kiddies.** Script kiddies are unskilled beginners who cannot write their own exploits; they download ready-made hacking tools and scripts made by others and run them.
 
@@ -6607,6 +7014,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **Elite hacker** = highly skilled, discovers new vulnerabilities.
    - **Insider threat** = a current/former employee who misuses access.
 
+   </blockquote>
    </details>
 
 ## Security Protocols (4)
@@ -6621,6 +7029,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) a secure encrypted tunnel over a public network.** A VPN (Virtual Private Network) encrypts your traffic and sends it through a protected "tunnel" across the public internet, so it behaves like a private network.
 
@@ -6639,6 +7048,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - VPN gives **confidentiality** (encryption), **integrity** and **authentication**.
    - Common protocols: IPsec, OpenVPN (SSL/TLS), WireGuard, IKEv2, L2TP/IPsec; PPTP is outdated.
 
+   </blockquote>
    </details>
 
 2. **Which of these is commonly used for VPN?** *[nipu bhai mcq clouditorg exam]*  
@@ -6651,6 +7061,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) IPsec.** IPsec (Internet Protocol Security) is a suite of protocols that encrypts and authenticates IP packets, and it is one of the most widely used technologies for building VPNs.
 
@@ -6675,6 +7086,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | L2TP/IPsec | Data link tunnel + IPsec | L2TP alone has no encryption |
    | PPTP | Data link | Oldest, insecure |
 
+   </blockquote>
    </details>
 
 3. **Which of the following VPN protocols is considered weak and outdated?** *[nipu bhai mcq clouditorg exam]*  
@@ -6687,6 +7099,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) PPTP.** PPTP (Point-to-Point Tunneling Protocol) is the oldest common VPN protocol, from the 1990s, and its encryption and authentication have well-known weaknesses, so it is considered insecure and outdated.
 
@@ -6707,6 +7120,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    | OpenVPN | Strong | Medium | Open-source, SSL/TLS |
    | WireGuard | Strong | Very fast | Modern, lightweight |
 
+   </blockquote>
    </details>
 
 4. **A VPN mainly provides:** *[nipu bhai mcq clouditorg exam]*  
@@ -6719,6 +7133,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) An encrypted tunnel over a public network.** The main purpose of a VPN is to create a private, encrypted connection over a shared network like the internet, so outsiders cannot read or change the data.
 
@@ -6735,6 +7150,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Tunneling = **encapsulation** of one packet inside another.
    - Key protocols: IPsec, OpenVPN, WireGuard, IKEv2 (strong); PPTP (weak).
 
+   </blockquote>
    </details>
 
 ## Web Security Vulnerabilities (4)
@@ -6749,6 +7165,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Cross Site Scripting.** XSS stands for Cross-Site Scripting — a web attack where the attacker injects malicious script (usually JavaScript) into a trusted website, and the script runs in other users' browsers.
 
@@ -6769,6 +7186,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - **CSRF** (Cross-Site Request Forgery) is different: it tricks a logged-in user's browser into sending an unwanted request.
    - OWASP Top 10 groups XSS under **Injection**.
 
+   </blockquote>
    </details>
 
 2. **Consider the following statements:** *[nipu bhai mcq 514]*  
@@ -6787,6 +7205,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1, 2 and 3 only.** SQL injection attacks database queries, can expose confidential data, and is prevented mainly by parameterized queries — but it is a software (application-layer) attack, not a physical one.
 
@@ -6809,6 +7228,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Classic test input: `' OR 1=1 --`
    - SQLi is in the **Injection** category of the OWASP Top 10.
 
+   </blockquote>
    </details>
 
 3. **______ is a code injecting method used for attacking the database of a system website.** *[nipu bhai mcq 510]*  
@@ -6821,6 +7241,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SQL Injection.** SQL Injection (SQLi) is a code injection attack where the attacker types SQL commands into a website's input box so that the website runs them against its own database.
 
@@ -6844,6 +7265,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Injection attacks are in the OWASP Top 10 list of web risks.
    - SQLi targets the **server's database**; XSS targets the **user's browser**.
 
+   </blockquote>
    </details>
 
 4. **This attack can be deployed by injection a malicious code in a website's comment section. What is "this" attack referred to here?** *[nipu bhai mcq 512]*  
@@ -6856,6 +7278,7 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Cross Site Scripting (XSS).** In XSS, the attacker puts a malicious script (usually JavaScript) into a page, for example in a comment box, and the script runs automatically in the browser of every user who opens that page.
 
@@ -6878,4 +7301,5 @@ MCQ **practice questions** for **Computer Network Security** — with answers an
    - Defences: output encoding/escaping, input validation, Content Security Policy (CSP), and `HttpOnly` cookies.
    - CSRF defence: anti-CSRF tokens and `SameSite` cookies.
 
+   </blockquote>
    </details>

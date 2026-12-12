@@ -25,6 +25,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) of.** The adjective *devoid* is always followed by the preposition *of*. "Devoid of something" means completely without it.
 
@@ -48,6 +49,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    Do not mix up: *free **from*** (worry, danger), *deficient **in*** (vitamin), *lacking **in*** (courage).
 
+   </blockquote>
    </details>
 
 2. **She parted ___ her friends in tears.** *[nipu bhai mcq clouditorg exam]*  
@@ -60,6 +62,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) from.** We *part **from*** a person, but we *part **with*** a thing. Friends are people, so "She parted from her friends" is correct.
 
@@ -85,6 +88,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    | differ from (thing) / differ with (person, opinion) | |
    | quarrel with (person) / quarrel over (thing) | |
 
+   </blockquote>
    </details>
 
 3. **If I had known you were coming, I ___ to the station.** *[nipu bhai mcq clouditorg exam]*  
@@ -97,6 +101,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) would have gone.** This is a *third conditional*. The *if*-clause uses the past perfect (*had known*), so the main clause must use *would have + past participle* (*would have gone*).
 
@@ -124,6 +129,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - Inverted third conditional: *Had I known, I would have gone.* (no *if*)
    - In the second conditional use *were* for all subjects: *If I were you…*
 
+   </blockquote>
    </details>
 
 4. **It is high time we ___ the place.** *[nipu bhai mcq clouditorg exam]*  
@@ -136,6 +142,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) left.** After *It is time / It is high time / It is about time + subject*, English uses the **past form** of the verb, even though the meaning is present.
 
@@ -158,6 +165,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    | would rather + sub + past | I would rather you stayed here. |
    | If only + past | If only I had a car! |
 
+   </blockquote>
    </details>
 
 5. **One of my friends ___ a lawyer.** *[nipu bhai mcq clouditorg exam]*  
@@ -170,6 +178,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) is.** In "One of my friends ___ a lawyer", the real subject is **one**, not *friends*. *One* is singular, so the verb must be singular: **is**.
 
@@ -190,6 +199,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - Exception — *one of those who*: the verb in the *who*-clause agrees with the plural noun. *He is one of those men who **work** hard.*
    - *The number of* + plural noun + singular verb (*The number of students **is** small*), but *A number of* + plural noun + plural verb (*A number of students **are** absent*).
 
+   </blockquote>
    </details>
 
 6. **The superlative degree of 'bad' is:** *[nipu bhai mcq clouditorg exam]*  
@@ -202,6 +212,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) worst.** *Bad* is an irregular adjective. Its three degrees are **bad – worse – worst**, so the superlative is *worst*.
 
@@ -231,6 +242,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - *Elder/eldest* are used only for family members: *my elder brother*.
    - *Later/latest* refer to time; *latter/last* refer to order.
 
+   </blockquote>
    </details>
 
 7. **Let you and ___ go there.** *[nipu bhai mcq clouditorg exam]*  
@@ -243,6 +255,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) me.** The verb *let* takes an **object**. Object pronouns are *me, us, him, her, them*. So the correct form is *Let you and **me** go there*.
 
@@ -261,6 +274,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - After the verb *be*, formal grammar uses the subjective case: *It is **I**.*
    - Order of pronouns for politeness: second person, third person, first person — *You, he and I*.
 
+   </blockquote>
    </details>
 
 8. **He is ___ European.** *[nipu bhai mcq clouditorg exam]*  
@@ -273,6 +287,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) a.** We choose *a* or *an* by the **first sound**, not the first letter. *European* begins with a "yoo" sound (/j/, like the *y* in *yellow*), which is a consonant sound, so we say **a European**.
 
@@ -296,6 +311,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    | a useful book, a unique idea | an umbrella, an uncle |
    | a historic event (common usage) | an X-ray ("eks") |
 
+   </blockquote>
    </details>
 
 9. **Choose the correct passive voice: 'Who is calling me?'** *[nipu bhai mcq clouditorg exam]*  
@@ -308,6 +324,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) By whom am I being called?** "Who is calling me?" is a *present continuous* question. Its passive form needs *by whom + am/is/are + subject + being + V3*.
 
@@ -335,6 +352,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - *Whom did you see?* → *Who was seen by you?*
    - Continuous tenses add **being**; perfect tenses add **been**.
 
+   </blockquote>
    </details>
 
 10. **He said, 'I have been working for two hours.' (Choose the correct indirect narration)** *[nipu bhai mcq clouditorg exam]*  
@@ -347,6 +365,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) He said that he had been working for two hours.** When the reporting verb is in the past (*said*), the *present perfect continuous* (*have been working*) moves one step back to the *past perfect continuous* (*had been working*).
 
@@ -372,6 +391,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - No change if the reporting verb is present (*He says…*) or the quote is a universal truth (*The earth moves round the sun*).
    - *Now → then, today → that day, here → there, this → that, tomorrow → the next day.*
 
+   </blockquote>
    </details>
 
 ## Vocabulary, Synonyms & Antonyms (6)
@@ -386,6 +406,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Frank.** *Candid* means honest and open — saying what you really think, even if it is unpleasant. *Frank* means the same.
 
@@ -401,6 +422,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - Antonyms of *candid*: deceptive, evasive, guarded, secretive, hypocritical.
    - Related word: *candour* (noun) = frankness.
 
+   </blockquote>
    </details>
 
 2. **What is the synonym of 'Amicable'?** *[nipu bhai mcq clouditorg exam]*  
@@ -413,6 +435,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Friendly.** *Amicable* means friendly and peaceful, without anger or quarrel.
 
@@ -428,6 +451,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - Antonyms: hostile, unfriendly, antagonistic, quarrelsome.
    - Do not confuse *amicable* (used for relations/agreements) with *amiable* (used for a person's pleasant nature).
 
+   </blockquote>
    </details>
 
 3. **What is the antonym of 'Diligence'?** *[nipu bhai mcq clouditorg exam]*  
@@ -440,6 +464,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Laziness.** *Diligence* means careful, steady and hard work. Its opposite is *laziness* — not wanting to work.
 
@@ -455,6 +480,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - Antonyms: laziness, idleness, indolence, sloth, negligence, lethargy.
    - Adjective forms: *diligent* ↔ *lazy, indolent*.
 
+   </blockquote>
    </details>
 
 4. **What is the antonym of 'Mitigate'?** *[nipu bhai mcq clouditorg exam]*  
@@ -467,6 +493,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Aggravate.** *Mitigate* means to make something less serious or less painful. *Aggravate* means to make it worse, so it is the antonym.
 
@@ -481,6 +508,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - *Mitigating circumstances* = facts that make a crime seem less serious.
    - Do not confuse *mitigate* with *militate* (*militate against* = work against).
 
+   </blockquote>
    </details>
 
 5. **What is the synonym of 'Lucid'?** *[nipu bhai mcq clouditorg exam]*  
@@ -493,6 +521,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Clear.** *Lucid* means clear and easy to understand. A lucid explanation needs no second reading.
 
@@ -508,6 +537,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - Antonyms: obscure, vague, ambiguous, confusing, unclear.
    - Related words from the same root: *lucidity* (noun), *elucidate* (to explain clearly), *translucent* (letting light pass through).
 
+   </blockquote>
    </details>
 
 6. **An error in software or hardware is called a bug. What is the alternative computer jargon for it?** *[nipu bhai mcq 713]*  
@@ -520,6 +550,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) glitch.** A *glitch* is a sudden, usually small and temporary, malfunction in a machine or program. In computer jargon it is often used as another word for a *bug*.
 
@@ -543,6 +574,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    - The word *bug* became famous in 1947 when a real moth was found in the Harvard Mark II computer (recorded by Grace Hopper's team).
 
+   </blockquote>
    </details>
 
 ## English Literature (3)
@@ -557,6 +589,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) William Shakespeare.** *Hamlet* is a tragedy by William Shakespeare, written around 1600–1601.
 
@@ -577,6 +610,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    - Characters to know: Shylock (*Merchant of Venice*), Iago (*Othello*), Ophelia (*Hamlet*), Lady Macbeth (*Macbeth*).
 
+   </blockquote>
    </details>
 
 2. **'A thing of beauty is a joy forever' - was stated by:** *[nipu bhai mcq clouditorg exam]*  
@@ -589,6 +623,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) John Keats.** "A thing of beauty is a joy for ever" is the opening line of Keats's long poem *Endymion* (1818).
 
@@ -609,6 +644,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    | P.B. Shelley | *Ode to the West Wind*, *Ozymandias* |
    | Lord Byron | *Don Juan*, *She Walks in Beauty* |
 
+   </blockquote>
    </details>
 
 3. **Who is known as the poet of nature in English literature?** *[nipu bhai mcq clouditorg exam]*  
@@ -621,6 +657,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) William Wordsworth.** Wordsworth is called the "poet of nature" because nature — mountains, lakes, flowers — is the centre of his poetry and, for him, a teacher and comforter of the human soul.
 
@@ -636,6 +673,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    - Wordsworth, Coleridge and Southey are called the **Lake Poets**.
    - Other titles: Chaucer — Father of English poetry; Spenser — Poet's poet; Shakespeare — Bard of Avon; Keats — Poet of beauty.
 
+   </blockquote>
    </details>
 
 ## Idioms & Phrases (1)
@@ -650,6 +688,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) To suspect a trick or deceit.** *To smell a rat* means to feel that something is wrong — that someone may be cheating or lying.
 
@@ -672,6 +711,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    | the lion's share | the largest part |
    | a wolf in sheep's clothing | an enemy who pretends to be a friend |
 
+   </blockquote>
    </details>
 
 ## Spelling (1)
@@ -686,6 +726,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Accommodation.** The correct spelling has a **double c** and a **double m**: *a-c-c-o-m-m-o-d-a-t-i-o-n*.
 
@@ -711,4 +752,5 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    | recommend | reccomend |
    | questionnaire | questionaire |
 
+   </blockquote>
    </details>

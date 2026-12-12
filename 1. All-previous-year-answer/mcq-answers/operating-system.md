@@ -35,6 +35,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Aging.** Aging slowly raises the priority of a process the longer it waits, so even a low-priority process finally gets the CPU.
 
@@ -54,6 +55,7 @@
    | Thrashing | Too many page faults | Working-set model, fewer processes |
    | Deadlock | Processes wait for each other in a cycle | Prevention, avoidance (Banker's), detection |
 
+   </blockquote>
    </details>
 
 2. **Which CPU scheduling algorithm may Cause starvation of low-priority processes?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
@@ -66,6 +68,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Priority Scheduling.** It always picks the highest-priority process, so a low-priority process can be skipped again and again and may never run.
 
@@ -87,6 +90,7 @@
    | Round Robin | Yes | No |
    | Multilevel Queue (fixed priority) | Yes | Yes (lower queues) |
 
+   </blockquote>
    </details>
 
 3. **Which of the following is private to each thread within a process?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
@@ -99,6 +103,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Stack.** Each thread has its own stack, because each thread runs its own chain of function calls.
 
@@ -124,6 +129,7 @@
    | Heap | Program counter |
    | Open files, signals | Thread ID, thread state |
 
+   </blockquote>
    </details>
 
 4. **Processes P1, P2 and P3 arrive at time 0 with burst times 6, 8, and 3 ms and run in FCFS order. The average waiting time is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
@@ -136,6 +142,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 20/3 ms.** In FCFS the processes run in the order P1, P2, P3, and their waiting times are 0, 6 and 14 ms.
 
@@ -166,6 +173,7 @@
    - If the order were P3, P1, P2 (SJF), waits would be 0, 3, 9 → average 4 ms. SJF gives the minimum average waiting time.
    - A long job in front of short ones in FCFS causes the **convoy effect**.
 
+   </blockquote>
    </details>
 
 5. **Which CPU scheduling algorithm gives each process a fixed time quantum in turn?** *[nipu bhai mcq clouditorg exam], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
@@ -178,6 +186,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Round Robin.** Round Robin gives every process a fixed piece of CPU time, called a *time quantum*, one after another in a circle.
 
@@ -198,6 +207,7 @@
    - A good rule: about 80% of CPU bursts should be shorter than the quantum.
    - With n processes and quantum q, no process waits more than (n − 1) × q for its next turn.
 
+   </blockquote>
    </details>
 
 6. **Which scheduling algorithm always executes a fixed time slice?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
@@ -210,6 +220,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Round Robin.** Round Robin lets each process run for one fixed time slice (the *time quantum*) and then moves on to the next process.
 
@@ -233,6 +244,7 @@
    - RR with a huge quantum = FCFS.
    - RR with a tiny quantum = too many context switches.
 
+   </blockquote>
    </details>
 
 7. **Which scheduling algorithm may cause starvation?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
@@ -245,6 +257,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Priority.** Priority scheduling always serves the highest-priority process first, so low-priority processes may wait forever. This is the textbook example of starvation.
 
@@ -261,6 +274,7 @@
    - Fix for starvation: **Aging**.
    - Multilevel *Feedback* Queue can move a long-waiting process to a higher queue, which works like aging.
 
+   </blockquote>
    </details>
 
 8. **Which scheduling algorithm gives minimum average waiting time** *[Officer (IT) 2026 nipu bhai mcq 551], [Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
@@ -273,6 +287,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SJF.** Shortest Job First gives the minimum average waiting time for a given set of processes.
 
@@ -289,6 +304,7 @@
    - RR gives the best **response time** in time-sharing systems.
    - FCFS is the simplest and is non-preemptive.
 
+   </blockquote>
    </details>
 
 9. **Which one of these is NOT shared by the same process's threads?** *[Officer (IT) 2026 nipu bhai mcq 552], [Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
@@ -301,6 +317,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Stack.** Every thread has its own stack; the other three items belong to the whole process and are shared.
 
@@ -317,6 +334,7 @@
    - Creating and switching threads is cheaper than processes because the address space is not copied.
    - Threads are often called **lightweight processes (LWP)**.
 
+   </blockquote>
    </details>
 
 10. **Which of the following is an appropriate description of throughput in a computer system?** *[Senior Officer (IT) 2025 nipu bhai mcq 582], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
@@ -329,6 +347,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The number of processes completed in a unit of time.** Throughput measures how much work the system finishes per second (or per hour).
 
@@ -349,6 +368,7 @@
    | Waiting time | Turnaround − Burst | Minimise |
    | Response time | First CPU time − Arrival | Minimise |
 
+   </blockquote>
    </details>
 
 11. **A real-time OS performs pre-emptive priority scheduling for tasks A and B, with A having higher priority. Which of the following is the action that the OS takes?** *[Senior Officer (IT) 2025 nipu bhai mcq 581], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
@@ -361,6 +381,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) When A is launched during B's execution, B is put into a ready state and A executes.** In preemptive priority scheduling, a newly arrived higher-priority task takes the CPU at once, and the interrupted task goes back to the ready state.
 
@@ -379,6 +400,7 @@
    - Waiting → Ready: the I/O or event completes.
    - Real-time OSes (RTOS) mostly use **preemptive priority** scheduling so urgent tasks run immediately.
 
+   </blockquote>
    </details>
 
 12. **In a First-Come-First-Serve (FCFS) scheduling algorithm, which of the following is the correct combination of waiting times (in ms) for four processes P1–P4 having arrival and burst times as given?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
@@ -391,6 +413,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0, 2, 4, 5** (the book's key). The arrival/burst table from the original exam is missing in this entry, so the numbers cannot be rechecked here; the method below is how the waiting times are found.
 
@@ -412,6 +435,7 @@
    - Turnaround time = completion − arrival; waiting time = turnaround − burst.
    - FCFS never causes starvation.
 
+   </blockquote>
    </details>
 
 13. **Process control block includes:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
@@ -424,6 +448,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) all of the above.** The Process Control Block stores the process ID, the process state, the program counter and much more.
 
@@ -449,6 +474,7 @@
    - PCBs are kept in kernel memory, in the **process table**.
    - Context switch = save state into the old PCB + load state from the new PCB. It is pure overhead.
 
+   </blockquote>
    </details>
 
 14. **A zombie process in Unix is:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
@@ -461,6 +487,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) a process whose parent has not acknowledged its exit status.** A zombie has finished running, but its entry stays in the process table until the parent reads its exit status.
 
@@ -482,6 +509,7 @@
    - Too many zombies can fill the process table, so no new process can be created.
    - Prevent zombies by calling `wait()`, handling `SIGCHLD`, or ignoring `SIGCHLD`.
 
+   </blockquote>
    </details>
 
 15. **A process needs I/O operations, it switches to _____** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
@@ -494,6 +522,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Waiting (Blocked).** A running process that asks for I/O cannot continue until the I/O finishes, so the OS moves it to the waiting (blocked) state and gives the CPU to another process.
 
@@ -515,6 +544,7 @@
    - Waiting → Ready: I/O or event completed (never directly to Running).
    - Running → Terminated: process finishes.
 
+   </blockquote>
    </details>
 
 16. **Consider the following processes (all arriving at time 0) with their burst times and priorities. Using non-preemptive priority scheduling (lower number = higher priority), what is the average turnaround time (TAT)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*
@@ -535,6 +565,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 12.** Running the processes in priority order P2 → P5 → P1 → P3 → P4 gives turnaround times 1, 6, 16, 18 and 19, whose average is 60 / 5 = 12.
 
@@ -565,12 +596,14 @@
    - Total of all bursts = 19 = finish time of the last process (no idle time).
    - Priority scheduling can starve low-priority processes; fix with **aging**.
 
+   </blockquote>
    </details>
 
 17. **c) CPU Scheduling কি? ২টি CPU Scheduling algorithm এর নাম লিখুন।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 449 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** CPU scheduling is the job of the operating system that decides which process in the ready queue gets the CPU next. Two CPU scheduling algorithms are **First Come First Served (FCFS)** and **Round Robin (RR)**.
 
@@ -597,6 +630,7 @@
 
    - Criteria: CPU utilisation, throughput, turnaround time, waiting time, response time.
 
+   </blockquote>
    </details>
 
 18. **Which scheduling algorithm may cause starvation? [ কোন শিডিউলিং অ্যালগরিদমে স্টারভেশন (Starvation) হতে পারে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 350 (ET: ANZA)]*  
@@ -609,6 +643,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Priority Scheduling.** In priority scheduling the CPU always goes to the highest-priority process. If high-priority processes keep arriving, a low-priority process may wait forever — this is called *starvation*.
 
@@ -634,6 +669,7 @@
    | Multilevel Queue | Yes | Yes | Fixed queues by type |
    | Multilevel Feedback Queue | Yes | Reduced | Processes move between queues |
 
+   </blockquote>
    </details>
 
 19. **Which of the following scheduling algorithm is non preemptive?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 552], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
@@ -646,6 +682,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) FCFS.** First-Come, First-Served is always non-preemptive: once a process gets the CPU, it keeps it until it finishes or blocks for I/O.
 
@@ -667,6 +704,7 @@
    | Round Robin | Always preemptive |
    | Multilevel Feedback Queue | Preemptive |
 
+   </blockquote>
    </details>
 
 20. **Time during which a job is processed by the Computer is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -679,6 +717,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Execution time.** Execution time (also called run time or CPU/service time) is the time during which the computer is actually processing the job.
 
@@ -696,6 +735,7 @@
    - Response time: arrival → first time on the CPU.
    - Elapsed (wall-clock) time = user time + system time + time spent not running.
 
+   </blockquote>
    </details>
 
 21. **In Unix operating system, which system call is used for creating a new process?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
@@ -708,6 +748,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Fork ().** In Unix, `fork()` is the system call that creates a new process.
 
@@ -733,6 +774,7 @@
    - `exit()` ends a process; `getpid()` / `getppid()` return own / parent PID.
    - `vfork()` creates a child that shares the parent's memory until it calls `exec()`.
 
+   </blockquote>
    </details>
 
 22. **Which of the following Process scheduling algorithm is highly improbable to be implemented?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
@@ -745,6 +787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Shortest Job First Scheduling.** SJF needs to know how long each process will use the CPU *before* it runs, and the OS cannot know this exactly, so true SJF cannot really be implemented.
 
@@ -761,6 +804,7 @@
    - SJF and SRTF can **starve** long jobs.
    - Prediction formula: exponential averaging with $0 \le \alpha \le 1$ (often 0.5).
 
+   </blockquote>
    </details>
 
 23. **Which one of the following statements is true with respect to Printer Daemon process?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
@@ -773,6 +817,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Printer daemon runs as a service in Operating System.** A daemon is a background service process, and the printer daemon (for example, `lpd` or `cupsd`) keeps running in the background waiting for print jobs.
 
@@ -789,6 +834,7 @@
    - `crond` runs scheduled jobs, `sshd` serves SSH logins, `httpd` serves web pages.
    - A daemon has no controlling terminal and is often a child of `init`/`systemd`.
 
+   </blockquote>
    </details>
 
 24. **A job which is schedule to run periodically at fixed times or intervals is known as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 99 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
@@ -801,6 +847,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cron job.** A cron job is a command that the `cron` daemon runs automatically at fixed times, dates or intervals.
 
@@ -825,6 +872,7 @@
    - `at` runs a job **once** at a given time; cron runs it **repeatedly**.
    - Windows equivalent: **Task Scheduler**.
 
+   </blockquote>
    </details>
 
 25. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)]*  
@@ -837,6 +885,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Difficulty in managing concurrency.** When many threads share the same data, keeping them from interfering with each other is hard, so concurrency is the main disadvantage of multithreading.
 
@@ -856,6 +905,7 @@
    | Economy (cheap to create and switch) | Hard to test and debug |
    | Uses multi-core CPUs (scalability) | One bad thread can crash the whole process |
 
+   </blockquote>
    </details>
 
 26. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
@@ -868,6 +918,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Difficulty in managing concurrency.** When many threads share the same data, keeping them from interfering with each other is hard, so concurrency is the main disadvantage of multithreading.
 
@@ -887,6 +938,7 @@
    | Economy (cheap to create and switch) | Hard to test and debug |
    | Uses multi-core CPUs (scalability) | One bad thread can crash the whole process |
 
+   </blockquote>
    </details>
 
 27. **The time needs from the process arrival to the completion of that process is called** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
@@ -899,6 +951,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Turnaround time.** Turnaround time is the total time from when a process arrives until it completes.
 
@@ -921,6 +974,7 @@
    - For FCFS and non-preemptive algorithms, response time = waiting time.
    - SJF minimises average waiting (and turnaround) time.
 
+   </blockquote>
    </details>
 
 28. **Which is not the state of a process in an Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
@@ -933,6 +987,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Sleep.** The standard process states are New, Ready, Running, Waiting (Blocked) and Terminated. "Sleep" is not one of the standard state names.
 
@@ -956,6 +1011,7 @@
    - The **PCB** stores the current state of each process.
    - Long-term scheduler: New → Ready. Short-term scheduler: Ready → Running. Medium-term scheduler: suspend/resume (swapping).
 
+   </blockquote>
    </details>
 
 29. **A common representation of process scheduling is -** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
@@ -968,6 +1024,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Queuing diagram.** Operating-system textbooks (Silberschatz/Galvin) state that a common way to show process scheduling is a *queueing diagram*.
 
@@ -990,6 +1047,7 @@
    - Queues are usually stored as **linked lists of PCBs**.
    - Long-term, short-term and medium-term schedulers move processes between these queues.
 
+   </blockquote>
    </details>
 
 30. **The scheduling queue is generally stored as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
@@ -1002,6 +1060,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A linked list.** A scheduling queue such as the ready queue is generally stored as a linked list of PCBs.
 
@@ -1018,6 +1077,7 @@
    - Priority queues can be built with a heap or sorted list.
    - Linux's Completely Fair Scheduler (CFS) uses a **red-black tree** ordered by virtual runtime.
 
+   </blockquote>
    </details>
 
 31. **To execute a program, an OS creates a number of ________, each one for, running a different program.** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
@@ -1030,6 +1090,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Virtual processors.** To run several programs, the OS creates a number of *virtual processors*, one for each program, and shares the single real CPU among them.
 
@@ -1045,6 +1106,7 @@
    - Concurrency transparency: processes sharing a CPU do not notice each other.
    - Context switching between processes is costly (save/restore registers, change memory maps); threads make it cheaper.
 
+   </blockquote>
    </details>
 
 32. **The maximum number of processes that can be in ready state in computer system with n CPU's is—** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013], [nipu bhai mcq clouditorg exam]*  
@@ -1057,6 +1119,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) independent of n.** The number of CPUs limits how many processes can be *running*, not how many can be *ready*.
 
@@ -1077,6 +1140,7 @@
    - Minimum number of running processes can be 0 (all CPUs idle).
    - The number of processes in memory is the **degree of multiprogramming**, controlled by the long-term scheduler.
 
+   </blockquote>
    </details>
 
 33. **In UNIX, processes that have finished execution but have not yet had their status collected are known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
@@ -1089,6 +1153,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Zombie processes.** A zombie is a process that has finished running, but its entry still sits in the process table because its parent has not yet read its exit status.
 
@@ -1110,6 +1175,7 @@
    - A zombie cannot be killed with `kill -9`, because it is already dead. Kill or fix the parent instead.
    - If the parent of a zombie dies, `init` adopts the zombie and reaps it.
 
+   </blockquote>
    </details>
 
 34. **Which of the following process scheduling algorithm may lead to starvation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
@@ -1122,6 +1188,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Shortest Job Next.** Shortest Job Next (SJN, also called Shortest Job First, SJF) always picks the shortest waiting job, so a long job can keep waiting forever if short jobs keep arriving.
 
@@ -1144,6 +1211,7 @@
 
    - SJF gives the minimum average waiting time, but it needs the burst time in advance.
 
+   </blockquote>
    </details>
 
 35. **What is long term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
@@ -1156,6 +1224,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) It selects which process has to be brought into the ready queue.** The long-term scheduler, also called the *job scheduler*, decides which new jobs are admitted from disk into main memory, where they join the ready queue.
 
@@ -1180,6 +1249,7 @@
    - Long-term scheduler controls the degree of multiprogramming; the medium-term scheduler can reduce it by swapping out.
    - The *dispatcher* is the module that actually hands the CPU to the process picked by the short-term scheduler.
 
+   </blockquote>
    </details>
 
 36. **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
@@ -1192,6 +1262,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) more prone to deadlocks.** Threads of one program share the same resources and use locks to protect them, so it is easy for two threads to wait for each other forever.
 
@@ -1211,6 +1282,7 @@
    - Other multithreading problems: *race condition* (result depends on timing) and *starvation*.
    - Threads are cheaper to create and switch than processes because they share memory.
 
+   </blockquote>
    </details>
 
 37. **Which of the following is not the state of a process in process Control Block (PCB)?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 555], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
@@ -1223,6 +1295,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Old.** "Old" is not a process state. The states a PCB can record are New, Ready, Running, Waiting (Blocked) and Terminated.
 
@@ -1242,6 +1315,7 @@
    - Seven-state model adds **Ready Suspended** and **Blocked Suspended** (process swapped out to disk).
    - The PCB is saved and reloaded during a **context switch**.
 
+   </blockquote>
    </details>
 
 38. **The interval from the time of submission of a process to the time of completion is termed is ________.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
@@ -1254,6 +1328,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) turnaround time.** Turnaround time is the total time from when a process is submitted (arrives) until it completes.
 
@@ -1277,6 +1352,7 @@
    - Scheduling aims: maximise CPU utilization and throughput; minimise turnaround, waiting and response time.
    - Response time matters most in interactive (time-sharing) systems.
 
+   </blockquote>
    </details>
 
 39. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
@@ -1289,6 +1365,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) FCFS.** First Come First Served is non-preemptive: once a process gets the CPU, it keeps it until its CPU burst is finished.
 
@@ -1312,6 +1389,7 @@
 
    - RR with a very large quantum behaves like FCFS.
 
+   </blockquote>
    </details>
 
 40. **Hyper-threading:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
@@ -1324,6 +1402,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Allows a single physical core to execute multiple threads simultaneously.** Hyper-Threading makes one physical core appear as two *logical processors*, so the core can work on two threads at the same time.
 
@@ -1342,6 +1421,7 @@
    - *Multi-core* means several real cores; *Hyper-Threading* means more threads per core.
    - Threads on one core share execution units, cache and bus.
 
+   </blockquote>
    </details>
 
 41. **Assuming P1, P2, P3 have burst time (ms) 6, 8, 3 respectively, which statement is true about SJF?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
@@ -1354,6 +1434,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Waiting time of P1 is 3 ms.** Under SJF the order is P3 → P1 → P2, so P1 starts at 3 ms and waits exactly 3 ms.
 
@@ -1391,6 +1472,7 @@
    - For comparison, FCFS (P1, P2, P3) here gives WT = 0, 6, 14 → average 6.67 ms.
    - SJF can starve long jobs; its preemptive form is SRTF.
 
+   </blockquote>
    </details>
 
 ### Digital Logic Circuits (1)
@@ -1421,6 +1503,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Option (a) and (b).** The warning circuit gives $W = T \cdot (P + \overline{R})$, so the light turns on when the temperature is high **and** either the pressure is high **or** the speed is low.
 
@@ -1450,6 +1533,7 @@
    - A sensor that outputs 0 "below the limit" outputs 1 "above the limit"; for a "too low" condition you need the inverted signal.
    - With T = 0 (normal temperature), the light never turns on, no matter what P and R are.
 
+   </blockquote>
    </details>
 
 ### Virtual Memory & Paging (1)
@@ -1464,6 +1548,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) a two-level paging algorithm.** With a large logical address space, a single page table becomes huge, so the page table itself is paged — this is two-level (hierarchical) paging.
 
@@ -1483,6 +1568,7 @@
    - Inverted page table: one entry per physical frame, not per page.
    - Number of pages = logical address space / page size.
 
+   </blockquote>
    </details>
 
 ### File System Mounting (1)
@@ -1497,6 +1583,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) attaching portion of the file system into a directory structure.** Mounting attaches a file system (for example, a disk partition or USB drive) to a directory, so its files become reachable through that directory.
 
@@ -1513,6 +1600,7 @@
    - `/etc/fstab` lists file systems to mount automatically at boot.
    - In Linux there is one single directory tree starting at `/`; every disk is mounted somewhere inside it.
 
+   </blockquote>
    </details>
 
 ### OS Kernel Concept (1)
@@ -1527,6 +1615,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) kernel.** The kernel is the core, central program of an operating system. It is loaded first at boot and stays in memory the whole time.
 
@@ -1551,6 +1640,7 @@
    - The **shell** is the interface between the user and the kernel.
    - System call = the way a program requests a kernel service.
 
+   </blockquote>
    </details>
 
 ## OS Concepts & Multiprogramming (29)
@@ -1565,6 +1655,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Group Policy.** Group Policy lets an administrator set rules once and apply them centrally to many users and computers in a Windows domain.
 
@@ -1581,6 +1672,7 @@
    - `gpupdate /force` = apply policy now; `gpresult /r` = show applied policies.
    - GPO apply order: **Local → Site → Domain → OU (LSDOU)**; the last applied wins.
 
+   </blockquote>
    </details>
 
 2. **Which Windows command scans and repairs corrupted system files using cached copies?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -1593,6 +1685,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) sfc /scannow.** System File Checker (`sfc`) scans all protected Windows system files and replaces damaged or missing ones with a correct cached copy.
 
@@ -1613,6 +1706,7 @@
    | `ipconfig /all`, `/release`, `/renew` | View and renew IP settings |
    | `diskpart` | Partition management |
 
+   </blockquote>
    </details>
 
 3. **Which Windows startup mode loads the operating system with minimal drivers and services for troubleshooting?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -1625,6 +1719,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Safe Mode.** Safe Mode starts Windows with only the basic drivers and services, which makes it easy to find and fix problems.
 
@@ -1640,6 +1735,7 @@
    - `msconfig` → Boot tab → "Safe boot" also starts Safe Mode.
    - Safe Mode is used for driver problems, malware removal and system restore.
 
+   </blockquote>
    </details>
 
 4. **Which of the following is responsible for managing processes, memory, and hardware resources?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
@@ -1652,6 +1748,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Operating system.** The operating system (OS) is the system software that manages processes, memory and hardware for all other programs.
 
@@ -1668,6 +1765,7 @@
    - Core of the OS = **kernel**; user interface to it = **shell** (CLI or GUI).
    - OS types: batch, time-sharing, real-time, distributed, network, embedded.
 
+   </blockquote>
    </details>
 
 5. **Which one is the example of open-source operating system?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -1680,6 +1778,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: the fourth option, Linux.** Linux is an open-source operating system: its source code is free for anyone to read, change and share.
 
@@ -1702,6 +1801,7 @@
    - Linux mascot: the penguin **Tux**.
    - Other open-source software: Firefox, LibreOffice, Apache, MySQL.
 
+   </blockquote>
    </details>
 
 6. **A computer operator in an organization has accidentally deleted an important document. How can the document be recovered?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
@@ -1714,6 +1814,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) By restoring from the Recycle Bin or backup copy.** A file deleted in Windows normally goes to the Recycle Bin first, and it can be put back from there or copied back from a backup.
 
@@ -1730,6 +1831,7 @@
    - macOS calls it **Trash**.
    - Regular backups (3-2-1 rule: 3 copies, 2 media, 1 off-site) are the safest protection.
 
+   </blockquote>
    </details>
 
 7. **If a process fails, most operating system write the error information to a ----** *[Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
@@ -1742,6 +1844,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) log file.** When a process fails, the operating system writes the error information to a log file so that the problem can be studied later.
 
@@ -1757,6 +1860,7 @@
    - Windows uses the **Event Viewer** (`eventvwr.msc`) with Application, System and Security logs.
    - **Core dump** = memory image of a crashed process; **crash dump** = memory image when the whole OS crashes.
 
+   </blockquote>
    </details>
 
 8. **Which OS concept allows multiple processes to run simultaneously? [ কোন OS concept একাধিক process একসাথে চলার অনুমতি দেয়?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 219]*  
@@ -1769,6 +1873,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Multiprocessing.** Multiprocessing uses two or more CPUs (or cores), so several processes really run at the same instant, one on each processor.
 
@@ -1791,6 +1896,7 @@
    - Symmetric multiprocessing (SMP): every CPU is equal and runs the OS. Asymmetric: one master CPU controls the others.
    - Creating a process is costly; creating a thread is cheap.
 
+   </blockquote>
    </details>
 
 9. **Spooling is generally used for:** *[49th Special BCS nipu bhai mcq 580], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
@@ -1803,6 +1909,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) printer management.** Spooling stores print jobs on disk in a queue, and the printer takes them one by one, so programs do not have to wait for the slow printer.
 
@@ -1826,12 +1933,14 @@
 
    - Classic example: print spooler; another example: batch job input from card readers.
 
+   </blockquote>
    </details>
 
 10. **Multi Programming (Or Multi-tasking) enables more than a single process to apparently execute simultaneously. How is this achieved on a uniprocessor?** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 383 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** On a single CPU, multiprogramming is achieved by **time-sharing the CPU with fast context switching**. The OS runs one process for a short time, then saves its state and switches to another, so quickly that all of them appear to run at the same time.
 
@@ -1856,6 +1965,7 @@
    | PCB | Stores process ID, state, program counter, registers |
    | Concurrency vs parallelism | Interleaved on one CPU vs at the same time on many CPUs |
 
+   </blockquote>
    </details>
 
 11. **The ______ system may manage a high degree of interaction between processes and is very useful for high speed and real-time processing.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
@@ -1868,6 +1978,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) strongly coupled and strongly cohesive.** A *strongly (tightly) coupled* multiprocessor system shares memory and a common clock, so its processes can interact a lot and very fast, which suits high-speed and real-time work.
 
@@ -1890,6 +2001,7 @@
    | Multiprocessor | Distributed system / multicomputer |
    | Suits real-time, high-speed tasks | Suits jobs with little interaction |
 
+   </blockquote>
    </details>
 
 12. **Which one is an embedded operating system?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
@@ -1902,6 +2014,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: the third option, Windows CE.** Windows CE is Microsoft's compact operating system built for embedded and handheld devices.
 
@@ -1917,6 +2030,7 @@
    - Windows CE → Windows Mobile → Windows Phone 7 (CE-based).
    - Hard real-time = deadlines must never be missed (e.g., airbag); soft real-time = an occasional miss is tolerated (e.g., video streaming).
 
+   </blockquote>
    </details>
 
 13. **Which initial program is called at the starting of a computer?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
@@ -1929,6 +2043,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Bootstrap Loader.** The bootstrap loader is the first small program that runs when a computer is switched on; it loads the operating system into memory.
 
@@ -1948,6 +2063,7 @@
    - **Cold boot** = starting from power-off; **warm boot** = restart without cutting power (Ctrl+Alt+Del).
    - MBR is the first sector (512 bytes) of the disk.
 
+   </blockquote>
    </details>
 
 14. **What is the mean of the Booting in the system?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
@@ -1960,6 +2076,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. Restarting computer.** Booting means starting (or restarting) a computer so that the operating system is loaded into memory and made ready to use. Among the given options, only "restarting computer" describes this.
 
@@ -1980,6 +2097,7 @@
    | Bootstrap loader | First program that loads the OS |
    | Dual boot | Choice of two OS at start-up |
 
+   </blockquote>
    </details>
 
 15. **What is LINUX?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -1992,6 +2110,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: the first option, Operating System.** Linux is an open-source, Unix-like operating system.
 
@@ -2008,6 +2127,7 @@
    - Default shell in most distributions: **bash**.
    - Android is based on the Linux kernel.
 
+   </blockquote>
    </details>
 
 16. **In a computer, folder opening is denied by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)]*  
@@ -2020,6 +2140,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) con.** `CON` is a reserved device name in Windows (it means the *console*: keyboard and screen), so a file or folder cannot be created or opened with that name.
 
@@ -2043,6 +2164,7 @@
 
    - Characters not allowed in Windows file names: `\ / : * ? " < > |`.
 
+   </blockquote>
    </details>
 
 17. **Which of the following contains configuration information of a window?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
@@ -2055,6 +2177,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) .ini.** An `.ini` (initialization) file is a plain-text file that stores configuration settings for Windows and for programs.
 
@@ -2077,6 +2200,7 @@
    - Comments in INI files start with `;`.
    - Modern Windows stores most configuration in the **Registry** (edited with `regedit`).
 
+   </blockquote>
    </details>
 
 18. **Where is the Boot strapping program stored?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
@@ -2089,6 +2213,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) ROM.** The bootstrap program is stored in ROM (firmware), because it must already be there the moment the power is switched on.
 
@@ -2105,6 +2230,7 @@
    - After the bootstrap program, the **kernel** is loaded into RAM.
    - **MBR** = first 512-byte sector of the boot disk; holds the boot loader and partition table.
 
+   </blockquote>
    </details>
 
 19. **Which one of the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
@@ -2117,6 +2243,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Linux.** Of the four options, Linux was the first to run as a 64-bit operating system: it was ported to DEC's 64-bit Alpha processor in the mid-1990s (1994–1995).
 
@@ -2132,6 +2259,7 @@
    - First 64-bit Windows: **Windows XP 64-Bit Edition (2001, Itanium)**.
    - 64-bit x86 architecture is called **x86-64 / AMD64** (designed by AMD, 2003).
 
+   </blockquote>
    </details>
 
 20. **Which one is the first 64-bit operating system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
@@ -2144,6 +2272,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Mac.** Of the four options only Windows Vista and Mac are operating systems, and Apple's Mac OS X added 64-bit support before Windows Vista was released.
 
@@ -2168,6 +2297,7 @@
    - A 32-bit OS can address at most $2^{32}$ bytes = 4 GB of memory.
    - Worm, virus, trojan, spyware and ransomware are all types of **malware**.
 
+   </blockquote>
    </details>
 
 21. **Who preside the interface between a process and the OS?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
@@ -2180,6 +2310,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) System calls.** A *system call* is the programming interface through which a running process asks the operating system to do something for it.
 
@@ -2203,6 +2334,7 @@
    - User ↔ OS interface: **shell / GUI**. Process ↔ OS interface: **system call**.
    - A system call causes a switch from user mode to kernel mode (a *mode switch*).
 
+   </blockquote>
    </details>
 
 22. **Which O/S is recommended for real time system?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
@@ -2215,6 +2347,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) None of this.** A real-time system needs a **real-time operating system (RTOS)**, and none of the printed options is one.
 
@@ -2236,6 +2369,7 @@
    - Examples of RTOS: **VxWorks, QNX, FreeRTOS, µC/OS (MicroC/OS), RTLinux, Windows CE**.
    - Key RTOS terms: deadline, determinism, low latency, priority-based preemptive scheduling.
 
+   </blockquote>
    </details>
 
 23. **Which OS is recommended for a real-time system?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 583]*  
@@ -2248,6 +2382,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) µC/OS.** µC/OS (MicroC/OS) is a **real-time operating system (RTOS)** kernel made for small embedded devices, so it is the right choice for a real-time system.
 
@@ -2264,6 +2399,7 @@
    - RTOS scheduling is usually **priority-based and preemptive**; Rate Monotonic and Earliest Deadline First (EDF) are classic real-time scheduling algorithms.
    - General-purpose OS goal = high throughput and fairness; RTOS goal = predictability and meeting deadlines.
 
+   </blockquote>
    </details>
 
 24. **Generally what type of server OS is chosen, where security concern is a great issue?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
@@ -2276,6 +2412,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) UNIX.** When security is the main concern, a UNIX (or Unix-like) server OS is generally chosen because security is built into its design.
 
@@ -2293,6 +2430,7 @@
    - Passwords are stored in hashed form in `/etc/shadow`, readable only by root; `/etc/passwd` holds account information.
    - Unix-like server OSs: Linux, FreeBSD, Solaris, AIX, HP-UX.
 
+   </blockquote>
    </details>
 
 25. **The command password issued without an argument with change the password of –** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
@@ -2305,6 +2443,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Current user.** The command (`passwd`) run with no user name changes the password of the user who is logged in and running it.
 
@@ -2328,6 +2467,7 @@
    - `/etc/passwd` stores account information; `/etc/shadow` stores the hashed passwords and is readable only by root.
    - Root (superuser) always has UID 0.
 
+   </blockquote>
    </details>
 
 26. **Which one loads first when you boot up your Computer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
@@ -2340,6 +2480,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) BIOS.** When you switch on a computer, the BIOS is the first program that runs; it checks the hardware and then starts loading the operating system.
 
@@ -2364,6 +2505,7 @@
    - BIOS settings are kept in **CMOS** memory, powered by a small battery.
    - MBR is the first sector (512 bytes) of the disk; UEFI systems use **GPT** instead.
 
+   </blockquote>
    </details>
 
 27. **Which OS is recommended for real time systems?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
@@ -2376,6 +2518,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) None of them.** A real-time system needs a dedicated **real-time operating system (RTOS)**, and Windows, Unix and Oracle are not RTOSs.
 
@@ -2397,6 +2540,7 @@
 
    - Hard real-time: a missed deadline is a failure. Soft real-time: a missed deadline only lowers quality.
 
+   </blockquote>
    </details>
 
 28. **Multiprogramming systems ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
@@ -2409,6 +2553,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Execute more jobs in the same time.** Multiprogramming keeps the CPU busy by switching to another job whenever the current one waits for I/O, so more jobs finish in a given time.
 
@@ -2433,6 +2578,7 @@
 
    - Degree of multiprogramming = number of processes in memory; if it is too high, **thrashing** can occur.
 
+   </blockquote>
    </details>
 
 29. **OS System Calls performs the following basic operations on files:** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
@@ -2445,6 +2591,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Read, Write, Delete.** Reading, writing and deleting are basic file operations that a program performs through OS system calls.
 
@@ -2469,6 +2616,7 @@
 
    - The OS keeps an **open-file table** with the file pointer, open count and access rights of every open file.
 
+   </blockquote>
    </details>
 
 ## Virtual Memory & Paging (25)
@@ -2483,6 +2631,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Best Fit.** Best Fit searches all free memory blocks and picks the *smallest* block that is still big enough for the request.
 
@@ -2510,6 +2659,7 @@
    - First Fit and Best Fit are generally better than Worst Fit in both speed and memory use.
    - External fragmentation is fixed by **compaction** or avoided by **paging**.
 
+   </blockquote>
    </details>
 
 2. **Which page replacement algorithm can exhibit Belady's anomaly?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
@@ -2522,6 +2672,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) FIFO.** FIFO page replacement can show Belady's anomaly, where giving a process *more* frames causes *more* page faults.
 
@@ -2545,6 +2696,7 @@
    - Optimal gives the fewest faults but needs future knowledge, so it is used only as a benchmark.
    - Belady's anomaly happens only for *some* reference strings, not all.
 
+   </blockquote>
    </details>
 
 3. **A computer system uses a 32-bit virtual address and a page size 4 KB. How many bits are required for the page offset?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
@@ -2557,6 +2709,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 12 bits.** The page offset must be able to point to every byte inside one page, so offset bits = $\log_2(\text{page size})$ = $\log_2(4096)$ = 12.
 
@@ -2581,6 +2734,7 @@
    - Example: 32-bit address, 4 KB page, 4-byte entry → $2^{20}$ × 4 B = 4 MB page table.
    - The frame size always equals the page size, so the offset is the same in the logical and physical address.
 
+   </blockquote>
    </details>
 
 4. **Virtual memory allows:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
@@ -2593,6 +2747,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Execution of programs larger than physical RAM.** Virtual memory keeps only the needed parts of a program in RAM and the rest on disk, so a program bigger than RAM can still run.
 
@@ -2612,6 +2767,7 @@
    - Implemented by **demand paging** (most common) or **demand segmentation**.
    - Swap space = page file (`pagefile.sys` in Windows, swap partition/file in Linux).
 
+   </blockquote>
    </details>
 
 5. **There are minor and major page faults in an Operating System (OS). Which of the fault following is an appropriate action of the OS when a major page.** *[Senior Officer (IT) 2025 nipu bhai mcq 581], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
@@ -2624,6 +2780,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Looking for a page in virtual memory on the hard disk.** A major page fault means the page is not in RAM at all, so the OS must read it from the backing store (swap area) on the disk.
 
@@ -2647,6 +2804,7 @@
    - The **valid–invalid bit** in the page table tells whether a page is in memory.
    - Effective access time = $(1-p) \times$ memory time + $p \times$ page-fault service time, where p is the page fault rate.
 
+   </blockquote>
    </details>
 
 6. **Which of the following correctly describes thrashing in virtual memory"** *[Senior Officer (IT) 2025 nipu bhai mcq 582], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
@@ -2659,6 +2817,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Paging activity so frequent that CPU utilization drops.** Thrashing is the state where the system spends most of its time moving pages between RAM and disk instead of running programs.
 
@@ -2678,6 +2837,7 @@
    - Fixes: **working set model**, **page fault frequency (PFF)** control, reduce the degree of multiprogramming (suspend some processes), add more RAM.
    - Thrashing is explained by the **locality of reference** principle.
 
+   </blockquote>
    </details>
 
 7. **Thrashing occurs when:** *[49th Special BCS nipu bhai mcq 582], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
@@ -2690,6 +2850,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) processes spend more time swapping pages than executing instructions.** That is the exact meaning of thrashing.
 
@@ -2712,6 +2873,7 @@
 
    - Local page replacement (a process replaces only its own pages) limits thrashing to that one process.
 
+   </blockquote>
    </details>
 
 8. **To keep track of how many frames have been allocated, how many are there, and how many are available, operating system maintain a—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*  
@@ -2724,6 +2886,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) frame table.** The OS keeps a *frame table* to know which physical frames are allocated, which are free, and how many frames there are in total.
 
@@ -2746,6 +2909,7 @@
    - The OS also keeps a **free-frame list** to find free frames quickly.
    - The page table base is held in the **PTBR** (page-table base register).
 
+   </blockquote>
    </details>
 
 9. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
@@ -2758,6 +2922,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) FIFO.** Only FIFO can show Belady's anomaly here; LRU and Optimal are *stack algorithms* and never do.
 
@@ -2781,6 +2946,7 @@
    - Optimal gives the minimum possible faults but needs knowledge of future references.
    - LRU is usually implemented with counters/timestamps or a stack, or approximated with a reference bit.
 
+   </blockquote>
    </details>
 
 10. **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
@@ -2793,6 +2959,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 15 bits.** The page number is 20 bits; 5 of them pick the TLB set, so the remaining 15 bits must be stored as the tag. This is GATE CS 2006, and its official answer is 15 bits.
 
@@ -2816,6 +2983,7 @@
    - Fully associative → 0 index bits; direct-mapped → sets = entries.
    - Effective access time with TLB = hit ratio × (TLB time + memory time) + miss ratio × (TLB time + 2 × memory time).
 
+   </blockquote>
    </details>
 
 11. **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
@@ -2828,6 +2996,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Pages.** In paging, *logical* memory is divided into equal-sized blocks called **pages**, and *physical* memory is divided into blocks of the same size called **frames**.
 
@@ -2851,6 +3020,7 @@
    - Paging removes external fragmentation but can cause internal fragmentation.
    - Segmentation divides memory into *variable-size* segments (code, data, stack) and can cause external fragmentation.
 
+   </blockquote>
    </details>
 
 12. **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 570], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
@@ -2863,6 +3033,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) When pages are created in disks, it is called a virtual memory.** Paging is the usual way to *build* virtual memory: pages that do not fit in RAM are kept on the disk, and that disk area together with RAM forms virtual memory.
 
@@ -2885,6 +3056,7 @@
    - Ways to implement virtual memory: **demand paging** (most common) and **demand segmentation**.
    - Swap space / page file lives on secondary storage (hard disk / SSD).
 
+   </blockquote>
    </details>
 
 13. **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
@@ -2897,6 +3069,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Sometimes increase the number of page faults.** Because of *Belady's anomaly*, adding frames under FIFO usually lowers the faults but, for some reference strings, raises them.
 
@@ -2915,6 +3088,7 @@
    - LRU, Optimal and LFU are stack algorithms and never show it.
    - Belady's anomaly depends on the reference string: it shows up only for some strings, never for all.
 
+   </blockquote>
    </details>
 
 14. **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
@@ -2927,6 +3101,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 4.** Tracing LRU with 3 frames that already hold pages 1 and 2 gives page faults on 4, 5, 1 and 4 — four faults.
 
@@ -2955,6 +3130,7 @@
    - LRU and Optimal never suffer from Belady's anomaly; FIFO can.
    - A hit updates the page's "last used" time in LRU but does **not** change its position in FIFO.
 
+   </blockquote>
    </details>
 
 15. **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
@@ -2967,6 +3143,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. 3.** FIFO with 3 frames gives 6 page faults, but the first 3 only fill empty frames; a *replacement* happens only for 4, 5 and 3, so there are 3 page replacements.
 
@@ -2997,6 +3174,7 @@
    - In FIFO a hit does not change the order; in LRU a hit makes the page "most recent".
    - FIFO can suffer from Belady's anomaly; LRU and Optimal cannot.
 
+   </blockquote>
    </details>
 
 16. **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
@@ -3009,6 +3187,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Hard drive.** Virtual memory uses a reserved area of the hard drive — a *swap file* or *swap partition* — as an extension of RAM.
 
@@ -3025,6 +3204,7 @@
    - Too much paging → **thrashing**.
    - The MMU (memory management unit) translates virtual addresses into physical addresses.
 
+   </blockquote>
    </details>
 
 17. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
@@ -3037,6 +3217,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Hard disk.** Along with RAM, virtual memory uses space on the hard disk (the *swap area* or *page file*).
 
@@ -3053,6 +3234,7 @@
    - Linux: swap partition / swap file. Windows: `pagefile.sys`.
    - Too much swapping causes **thrashing**.
 
+   </blockquote>
    </details>
 
 18. **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
@@ -3065,6 +3247,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Paging.** Paging is the memory-management scheme by which a computer stores and retrieves data from secondary storage for use in main memory — the question's wording is the standard definition of paging.
 
@@ -3081,6 +3264,7 @@
    - **Demand paging**: a page is loaded only when it is first used (lazy loading).
    - **Swapping** moves a whole process between RAM and disk; paging moves single pages.
 
+   </blockquote>
    </details>
 
 19. **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
@@ -3093,6 +3277,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) secondary memory.** Swap space is a reserved area on the hard disk or SSD, which is secondary memory.
 
@@ -3109,6 +3294,7 @@
    - Linux commands: `swapon`, `swapoff`, `free -h` (shows swap use).
    - Heavy swap use with low CPU utilization is a sign of **thrashing**.
 
+   </blockquote>
    </details>
 
 20. **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
@@ -3121,6 +3307,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. When the page is not in the memory.** A page fault is raised when a program uses a page that is not currently loaded in main memory (RAM).
 
@@ -3141,6 +3328,7 @@
    - Very high page-fault rate → **thrashing**.
    - Minor fault: page already in RAM, just not mapped; major fault: page must be read from disk.
 
+   </blockquote>
    </details>
 
 21. **____ replaces the page that has not been used for the longest time:** *[49th Special BCS nipu bhai mcq 572], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 846]*  
@@ -3153,6 +3341,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) LRU.** LRU (Least Recently Used) throws out the page that has gone unused for the longest time.
 
@@ -3178,6 +3367,7 @@
 
    - LRU can be built with a counter (timestamp) per page or with a stack of page numbers.
 
+   </blockquote>
    </details>
 
 22. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
@@ -3190,6 +3380,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Virtual memory.** Virtual memory uses part of the disk as if it were extra RAM.
 
@@ -3210,6 +3401,7 @@
    - The hardware unit that turns a virtual address into a physical address is the **MMU**; the **TLB** caches recent translations.
    - Effective access time with page faults: $EAT = (1-p) \times m + p \times s$, where $p$ is the page fault rate, $m$ the memory access time and $s$ the fault service time.
 
+   </blockquote>
    </details>
 
 23. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
@@ -3222,6 +3414,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) page is not found in memory.** A page fault happens when a program uses a page that is not in physical memory (RAM) right now.
 
@@ -3245,6 +3438,7 @@
    - Many page faults in a short time lead to **thrashing**.
    - With **pure demand paging**, the very first reference to every page is a fault.
 
+   </blockquote>
    </details>
 
 24. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
@@ -3257,6 +3451,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The system spends more time swapping pages than executing processes.** That is the definition of thrashing.
 
@@ -3279,6 +3474,7 @@
      - Lower the degree of multiprogramming or add more RAM.
    - Thrashing is explained by the **locality of reference** idea: a process needs its whole current locality in memory.
 
+   </blockquote>
    </details>
 
 25. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
@@ -3291,6 +3487,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) translate virtual address to physical address quickly.** The TLB is a small, fast cache of recent page-to-frame translations.
 
@@ -3312,6 +3509,7 @@
    - The TLB is part of the **MMU**, and it is usually flushed (or tagged with an ASID) on a context switch.
    - A TLB miss is **not** a page fault: the page may still be in RAM.
 
+   </blockquote>
    </details>
 
 ## Linux Commands & Administration (20)
@@ -3328,6 +3526,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) top.** `top` shows the running processes and system load in real time, and refreshes the screen every few seconds.
 
@@ -3350,6 +3549,7 @@
    | `free -h` | RAM and swap usage |
    | `uptime` | how long the system is up, and load average |
 
+   </blockquote>
    </details>
 
 2. **Which Linux command modifies file permissions?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3362,6 +3562,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) chmod.** `chmod` (change mode) changes the read, write and execute permissions of a file or directory.
 
@@ -3379,6 +3580,7 @@
    - `chgrp` changes only the group; `umask` sets the default permissions for new files.
    - `ls -l` shows the current permissions.
 
+   </blockquote>
    </details>
 
 3. **Which Linux command displays free and used disk space on mounted filesystems in human-readable format?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3391,6 +3593,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) df -h.** `df` (disk free) reports total, used and free space of every mounted filesystem, and `-h` prints the sizes in human-readable units such as M and G.
 
@@ -3412,6 +3615,7 @@
    | `lsblk` | block devices and partitions as a tree |
    | `mount` | mounted filesystems |
 
+   </blockquote>
    </details>
 
 4. **Which log file commonly stores authentication-related events on Debian-based Linux systems?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3424,6 +3628,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) /var/log/auth.log.** On Debian and Ubuntu, authentication events such as logins, `sudo` use and SSH attempts are written to `/var/log/auth.log`.
 
@@ -3446,6 +3651,7 @@
    | `/var/log/journal` | systemd journal (binary, read with `journalctl`) |
    | `/etc/shadow` | password hashes |
 
+   </blockquote>
    </details>
 
 5. **Where are system and kernel log files primarily stored in Linux?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3458,6 +3664,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) /var/log.** Linux keeps system, kernel and service log files in the `/var/log` directory.
 
@@ -3482,6 +3689,7 @@
    | `/dev` | device files |
    | `/proc` | virtual files with process and kernel info |
 
+   </blockquote>
    </details>
 
 6. **Which Linux command can identify filesystem and block-device information for a partition?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3494,6 +3702,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) blkid.** `blkid` prints the attributes of block devices (disks and partitions), such as the filesystem **UUID**, filesystem **TYPE** and **LABEL**.
 
@@ -3511,6 +3720,7 @@
    - `/etc/fstab` lists which filesystems to mount at boot (often by UUID).
    - `mkfs` creates a filesystem; `fsck` checks and repairs one.
 
+   </blockquote>
    </details>
 
 7. **What permissions does chmod 640 assign?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3523,6 +3733,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Owner rw, group r, others none.** `chmod 640` sets `rw-r-----`.
 
@@ -3547,6 +3758,7 @@
    - A fourth leading digit sets special bits: 4 = setuid, 2 = setgid, 1 = sticky bit (e.g. `chmod 1777 /tmp`).
    - Default permissions come from `umask`: 666 - 022 = 644 for files, 777 - 022 = 755 for directories.
 
+   </blockquote>
    </details>
 
 8. **In Linux system administration, which file contains the local host-to-IP address static mappings?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
@@ -3559,6 +3771,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) /etc/hosts.** `/etc/hosts` is a plain text table that maps IP addresses to host names on the local machine.
 
@@ -3579,6 +3792,7 @@
    | `/etc/hostname` | this machine's name |
    | Windows equivalent | `C:\Windows\System32\drivers\etc\hosts` |
 
+   </blockquote>
    </details>
 
 9. **Which command in Linux is used to change the permissions of a file?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
@@ -3591,6 +3805,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) chmod.** `chmod` changes the permission bits (read, write, execute) of a file or directory.
 
@@ -3614,12 +3829,14 @@
    - r = 4, w = 2, x = 1; so 755 = `rwxr-xr-x`, 644 = `rw-r--r--`.
    - Add `-R` to any of chmod/chown/chgrp to apply it to a whole directory tree.
 
+   </blockquote>
    </details>
 
 10. **(a) Write the Linux/Unix commands.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 235]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **No option answer.** This item is part of a written exam question ("Write the Linux/Unix commands"), not an MCQ. It has no options, and the actual list of tasks that followed the instruction is missing from the question. So only a general guide can be given.
 
@@ -3645,6 +3862,7 @@
 
    - In `chmod 755`, each digit is read(4) + write(2) + execute(1) for owner, group and others.
 
+   </blockquote>
    </details>
 
 11. **What is the maximum size of a file allowed in Linux with the following data Block Size = 4KB, inode data pointer size = 4 byte?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)]*  
@@ -3657,6 +3875,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) More than 4 TB.** With 4 KB blocks and 4-byte pointers, the standard Linux (ext2-style) inode can address about 4 TB + 4 GB + 4 MB + 48 KB.
 
@@ -3688,6 +3907,7 @@
    - With 1 KB blocks and 4-byte pointers: n = 256, max ≈ 16 GB.
    - In practice, real ext2 with 4 KB blocks is limited to 2 TiB by its 32-bit `i_blocks` counter; exam questions only want the pointer calculation.
 
+   </blockquote>
    </details>
 
 12. **User passwords in Linux are stored as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 583], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
@@ -3700,6 +3920,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Encrypted using some sort of hashing function.** Linux stores a salted, one-way hash of each password, not the password itself.
 
@@ -3717,6 +3938,7 @@
    - `passwd` changes a password; `chage` changes password ageing.
    - Salt defeats precomputed *rainbow table* attacks.
 
+   </blockquote>
    </details>
 
 13. **Which of the following Linux command has incorrect syntax?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 936]*  
@@ -3729,6 +3951,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) chmoda+rx viewer.sh.** There is no command called `chmoda`; the command name and the mode must be separated by a space: `chmod a+rx viewer.sh`.
 
@@ -3752,6 +3975,7 @@
    - `sort -r` = reverse, `sort -n` = numeric, `sort -u` = unique.
    - `|` (pipe) sends the output of one command into the next.
 
+   </blockquote>
    </details>
 
 14. **Which UNIX/Linux command is used to make all files and sub-directories in the directory "progs" executable by all users?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
@@ -3764,6 +3988,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) chmod -R a+x progs.** `-R` makes chmod work recursively, and `a+x` adds execute permission for all users.
 
@@ -3787,6 +4012,7 @@
    - Octal: r = 4, w = 2, x = 1, so `chmod -R 755 progs` is a common way to make a whole tree executable and readable for everyone while only the owner can write.
    - Execute on a **directory** means permission to enter it (`cd`).
 
+   </blockquote>
    </details>
 
 15. **What command is used to remove files UNIX?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
@@ -3799,6 +4025,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) rm.** `rm` (remove) deletes files in UNIX and Linux.
 
@@ -3822,6 +4049,7 @@
    | `mv` | move or rename |
    | `touch` | create an empty file / update its time |
 
+   </blockquote>
    </details>
 
 16. **In UNIX, the login prompt can be changed by changing the content of the file-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
@@ -3834,6 +4062,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) gettydefs.** In UNIX System V, the login prompt text is stored in `/etc/gettydefs`, so editing that file changes the prompt.
 
@@ -3850,6 +4079,7 @@
    - `/etc/motd` - "message of the day", shown *after* a successful login.
    - Modern Linux uses `agetty` started by systemd instead of inittab.
 
+   </blockquote>
    </details>
 
 17. **Which of the following UNIX commands allows scheduling a program to be executed at specifies time?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 583]*  
@@ -3862,6 +4092,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) cron.** `cron` is the UNIX service that runs commands automatically at fixed times or intervals.
 
@@ -3891,6 +4122,7 @@
 
    - Field ranges: minute 0-59, hour 0-23, day 1-31, month 1-12, weekday 0-7 (0 and 7 = Sunday).
 
+   </blockquote>
    </details>
 
 ### Windows Networking Utilities (2)
@@ -3905,6 +4137,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) nbtstat.** `nbtstat` shows NetBIOS over TCP/IP (NetBT) protocol statistics and NetBIOS name tables on Windows.
 
@@ -3932,6 +4165,7 @@
    | `nslookup` | query DNS |
    | `arp -a` | ARP cache (IP to MAC) |
 
+   </blockquote>
    </details>
 
 2. **You need to determine whether IP information has been assigned to your Windows NT. Which utility should you use?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
@@ -3944,6 +4178,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) IPCONFIG.** On Windows NT (and later Windows), `ipconfig` shows the IP address, subnet mask and default gateway of each network adapter.
 
@@ -3959,6 +4194,7 @@
    - Linux/UNIX: `ifconfig` (older) or `ip addr` (newer).
    - `ping` tests if a host is reachable; `tracert` shows the route; `nslookup` checks DNS.
 
+   </blockquote>
    </details>
 
 ### Database Roles & Privileges (1)
@@ -3985,6 +4221,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Roles.** A *role* is a named group of privileges. Here two roles, *Account MGR* and *Inventory MGR*, each hold some privileges and are granted to two users.
 
@@ -4010,6 +4247,7 @@
    - GRANT and REVOKE are **DCL** (Data Control Language) commands.
    - Note: the figure labels say "Stord Procedures" - a typing error in the paper.
 
+   </blockquote>
    </details>
 
 ## Deadlock (13)
@@ -4024,6 +4262,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Circular wait.** Circular wait is one of the four conditions that must all hold at the same time for a deadlock to happen.
 
@@ -4049,6 +4288,7 @@
    - All four must hold together; break any one and deadlock cannot occur.
    - Handling methods: prevention, avoidance (Banker's algorithm), detection and recovery, ignore (Ostrich algorithm).
 
+   </blockquote>
    </details>
 
 2. **Which of the following is NOT one of the four necessary conditions for deadlock?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
@@ -4061,6 +4301,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Preemption is allowed.** The correct condition is **No preemption**. If preemption is allowed, that actually helps *prevent* deadlock.
 
@@ -4081,6 +4322,7 @@
    - Deadlock **prevention** breaks one condition; **avoidance** (Banker's algorithm) keeps the system in a safe state; **detection** finds a deadlock after it happens.
    - Starvation is different from deadlock: in starvation a process waits a very long time, but the others keep running.
 
+   </blockquote>
    </details>
 
 3. **Requiring a process to request execution begins prevents which once before all its resources deadlock condition" -** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
@@ -4093,6 +4335,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Hold and wait.** If a process must ask for **all** its resources at once, before it starts running, it can never hold some resources while waiting for others.
 
@@ -4116,6 +4359,7 @@
    | No preemption | preempt resources from waiting processes |
    | Circular wait | total ordering of resource types |
 
+   </blockquote>
    </details>
 
 4. **A deadlock avoidance algorithm dynamically examines ____ to ensure that a circular wait condition can never exist.** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
@@ -4128,6 +4372,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Resource allocation.** A deadlock avoidance algorithm checks the **resource-allocation state** each time, so that a circular wait can never form.
 
@@ -4145,6 +4390,7 @@
    - Need = Max - Allocation.
    - Prevention breaks a Coffman condition; avoidance decides request by request.
 
+   </blockquote>
    </details>
 
 5. **_____ algorithm is the most prominent method to avoid deadlock.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
@@ -4157,6 +4403,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Banker's.** The Banker's algorithm, by Edsger Dijkstra, is the best-known deadlock avoidance algorithm.
 
@@ -4179,6 +4426,7 @@
    - Its weaknesses: processes must know their maximum need in advance, and the number of processes must be fixed.
    - Deadlock **detection** uses a similar algorithm, but with current requests instead of maximum needs.
 
+   </blockquote>
    </details>
 
 6. **A system has 4 processes and 3 resources. To avoid deadlock, the maximum number of processes that can be simultaneously executed is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -4191,6 +4439,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 3.** There are only 3 resource units, so at most 3 processes can be running with a resource at the same time; the 4th must wait. (The question does not state each process's need, so it is incomplete; this is the reading behind the given key.)
 
@@ -4219,6 +4468,7 @@
    - Minimum units to guarantee no deadlock = $n(k-1) + 1$; maximum units that can still deadlock = $n(k-1)$.
    - Example: 3 processes, each needs 2 units, 4 units exist: 3(1)+1 = 4, so no deadlock.
 
+   </blockquote>
    </details>
 
 7. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 500 (ET: ANZA)]*  
@@ -4231,6 +4481,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options.** With 6 resources and at most 2 per process, deadlock becomes possible only when N = 6 or more, so none of 1, 2, 3 or 4 can deadlock.
 
@@ -4257,6 +4508,7 @@
 
    - With different maximum needs $S_i$: deadlock-free if $R \ge \sum (S_i - 1) + 1$.
 
+   </blockquote>
    </details>
 
 8. **Which one of the following is the deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
@@ -4269,6 +4521,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Banker's algorithm.** The Banker's algorithm is the classic *deadlock avoidance* algorithm: it grants a request only if the system stays in a *safe state*.
 
@@ -4293,6 +4546,7 @@
    - It needs each process to declare its maximum need in advance.
    - Unsafe state does not always mean deadlock; it only means deadlock *may* happen.
 
+   </blockquote>
    </details>
 
 9. **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
@@ -4305,6 +4559,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Deadlock annihilation.** There is no deadlock handling method with this name; prevention, timeout and detection-and-recovery are all real strategies.
 
@@ -4331,6 +4586,7 @@
    - DBMS prevention schemes: *wait-die* (older waits, younger dies) and *wound-wait* (older wounds younger, younger waits).
    - Most general-purpose OSes (Windows, Linux) use the Ostrich approach.
 
+   </blockquote>
    </details>
 
 10. **A system has 12 magnetic tape drives and 3 processes: PO, PI, and P2. Process PO requires 10 tape drives, P1 requires 4 and P2 requires 9 tape drives. The current allocation tape drives of processes P0, PI and P2 is 5, 2, 2, respectively. Which of the following sequence is a safe sequence?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
@@ -4343,6 +4599,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) P1, P0, P2.** Only this order lets every process get its remaining drives, finish and release them.
 
@@ -4377,6 +4634,7 @@
    - A state is *safe* if at least one safe sequence exists; there may be more than one.
    - This is the classic tape-drive example from Silberschatz's *Operating System Concepts*.
 
+   </blockquote>
    </details>
 
 11. **A computer system has 6 type drives and each process may need 3 type drives. What is the maximum number of processes than is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
@@ -4389,6 +4647,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.** With 6 drives and 3 per process, at most 2 processes are guaranteed to be deadlock-free.
 
@@ -4417,6 +4676,7 @@
 
    - Example: 3 processes each needing 2 resources → minimum 3(1) + 1 = 4 resources.
 
+   </blockquote>
    </details>
 
 12. **The request and release of resources are-** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
@@ -4429,6 +4689,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) System calls.** A process asks the operating system for a resource and gives it back through system calls.
 
@@ -4453,6 +4714,7 @@
    - Types of system calls: process control (`fork`, `exit`), file management (`open`, `read`), device management (`ioctl`), information (`getpid`), communication (`pipe`).
    - The OS keeps a system table showing whether each resource is free or allocated, and to whom.
 
+   </blockquote>
    </details>
 
 13. **Consider 3 processes (P1, P2, P3) and 2 resources (R1, R2). If P1 holds R1 & requests R2, P2 holds R2 & requests R1, what is the minimum number of additional resource units of R1 or R2 needed to avoid deadlock assuming no preemption?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
@@ -4465,6 +4727,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1 unit of R1 or 1 unit of R2.** One extra unit of either resource breaks the circular wait, so one process can finish and free the other.
 
@@ -4492,6 +4755,7 @@
    - In a resource-allocation graph with single-instance resources, a cycle means deadlock. With multiple instances, a cycle means deadlock is only *possible*.
    - Breaking any one condition prevents deadlock; adding resources removes the shortage that keeps the circular wait alive.
 
+   </blockquote>
    </details>
 
 ## File Systems & Disk Management (12)
@@ -4506,6 +4770,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Tree.** A hierarchical file system has a root directory with folders inside folders, which is exactly a tree's parent-child shape.
 
@@ -4535,6 +4800,7 @@
    | Acyclic graph | allows sharing via links, but no cycles |
    | General graph | allows cycles; needs garbage collection |
 
+   </blockquote>
    </details>
 
 2. **Which type of backup can preserve a point-in-time view of a system or data?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
@@ -4547,6 +4813,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Snapshot.** A snapshot freezes the state of a disk, volume, virtual machine or database exactly as it was at one moment in time.
 
@@ -4569,6 +4836,7 @@
 
    - Incremental: fastest backup, slowest restore. Differential: grows each day, faster restore.
 
+   </blockquote>
    </details>
 
 3. **Among different types of backup methods, which of the following describes incremental backup? In the first backup, all files are backed up and the information indicating file updates is reset.** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
@@ -4581,6 +4849,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Only files marked as updated are backed up, and the update information is reset.** That is how an incremental backup works.
 
@@ -4608,6 +4877,7 @@
    - Restore from incremental: last full + every incremental in order.
    - Restore from differential: last full + only the latest differential.
 
+   </blockquote>
    </details>
 
 4. **A system has two IDE hard drives that are each divided into primary and extended partitions, which drive letter is assigned to the primary partition of the second drive?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 42 (ET: N/A)]*  
@@ -4620,6 +4890,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) D.** DOS and Windows first give a letter to the primary partition of every hard drive, so drive 1's primary is C and drive 2's primary is D.
 
@@ -4649,6 +4920,7 @@
    - GPT disk: up to 128 partitions in Windows, no extended partition needed.
    - A and B are reserved for floppy drives; the first hard disk partition is C.
 
+   </blockquote>
    </details>
 
 5. **Which of the following is not a true statement?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
@@ -4661,6 +4933,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Disk space can be increased by sending files into recycle bin.** This is false, because a file in the Recycle Bin still takes up the same disk space.
 
@@ -4680,6 +4953,7 @@
    - The hidden folder is `$Recycle.Bin` (older Windows: `RECYCLER` or `RECYCLED`).
    - Even after emptying, data can often be recovered with undelete tools until the space is overwritten.
 
+   </blockquote>
    </details>
 
 6. **A Unix-style i-node has 10 direct pointers and one single, one double, and one triple indirect pointer. Disk block size is 1 Kbyte, the disk block address is 32 bits, and 48-bit integers are used. What is the maximum possible file size?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
@@ -4692,6 +4966,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) $2^{34}$ bytes.** The triple indirect pointer reaches about $2^{24}$ blocks of $2^{10}$ bytes each, giving $2^{34}$ bytes.
 
@@ -4727,6 +5002,7 @@
    - Max file size = (direct + p + $p^2$ + $p^3$) × block size, where p = pointers per block.
    - This is GATE CSE 2004; answer $2^{34}$ bytes.
 
+   </blockquote>
    </details>
 
 7. **In Windows, creating a folder with which of the following names is denied?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
@@ -4739,6 +5015,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) con.** CON is a reserved device name in Windows, so a file or folder cannot be named "con".
 
@@ -4764,6 +5041,7 @@
    - Characters not allowed in Windows file names: `< > : " / \ | ? *`
    - A name cannot end with a space or a period.
 
+   </blockquote>
    </details>
 
 8. **Which of the following files contains the configuration information of a Windows program?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
@@ -4776,6 +5054,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) .ini.** An .ini file is a plain-text file that stores the configuration settings of Windows and its programs.
 
@@ -4806,6 +5085,7 @@
    | .tmp | temporary file |
    | .dll | shared code library |
 
+   </blockquote>
    </details>
 
 9. **In a computer, folder operation is defined by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
@@ -4818,6 +5098,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Book answer: (c) mark.** The question and options are garbled in the source, and no Windows or DOS rule gives "mark" (or any of these names) a special folder meaning, so this key cannot be verified.
 
@@ -4836,6 +5117,7 @@
    - They are reserved even with an extension, such as `nul.txt`.
    - Forbidden characters in names: `< > : " / \ | ? *`
 
+   </blockquote>
    </details>
 
 10. **Which of the following files contains configuration information in Windows?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
@@ -4848,6 +5130,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) .ini.** An .ini (initialization) file holds configuration settings for Windows and its programs as plain text.
 
@@ -4867,6 +5150,7 @@
    - .cfg and .conf are also used for configuration, mostly by other programs and Linux.
    - The Registry replaced most .ini files from Windows 95 onward.
 
+   </blockquote>
    </details>
 
 11. **Which of the following file name extension suggests that the file is backup of another file?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
@@ -4879,6 +5163,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) BAK.** The .BAK extension marks a backup copy of another file.
 
@@ -4901,6 +5186,7 @@
    | .SYS | system / driver file |
    | .INI | configuration file |
 
+   </blockquote>
    </details>
 
 12. **"INI" extension refers usually what kind of file?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
@@ -4913,6 +5199,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) System file.** An INI file is an initialization (configuration) file used by Windows and its programs, which is the closest match among the options.
 
@@ -4932,6 +5219,7 @@
    - .bak — backup copy.
    - From Windows 95 onward, most settings moved from .ini files to the Windows Registry.
 
+   </blockquote>
    </details>
 
 ## Process Synchronization (4)
@@ -4946,6 +5234,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) mutual exclusion.** Allowing only one process at a time inside its critical section is called mutual exclusion.
 
@@ -4970,6 +5259,7 @@
    - Tools: mutex locks, semaphores, monitors, Peterson's solution (2 processes), test-and-set.
    - Mutual exclusion is also the first of the four deadlock conditions.
 
+   </blockquote>
    </details>
 
 2. **A critical section is a program segment-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 501 (ET: ANZA)]*  
@@ -4982,6 +5272,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) where shared resources are accessed.** A critical section is the part of a program that reads or writes shared data or a shared device.
 
@@ -5003,6 +5294,7 @@
    - Hardware support: test-and-set and compare-and-swap instructions.
    - This is GATE CSE 1996; answer (c).
 
+   </blockquote>
    </details>
 
 3. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is___** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 501 (ET: ANZA)]*  
@@ -5015,6 +5307,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8.** Each wait subtracts 1 and each signal adds 1, so 10 − 6 + 4 = 8.
 
@@ -5042,6 +5335,7 @@
    - Binary semaphore: only 0 or 1, used for mutual exclusion. Counting semaphore: 0 to any number, used for a pool of resources.
    - Semaphores were introduced by Edsger Dijkstra; P and V come from Dutch words.
 
+   </blockquote>
    </details>
 
 4. **Which criterion is not mandatory for a solution of a critical section problem?** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
@@ -5054,6 +5348,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Circular waiting.** Circular wait is a condition for deadlock, not a requirement of a critical-section solution.
 
@@ -5083,4 +5378,5 @@
    - Mutual exclusion appears in both lists — a common exam trap.
    - Bounded waiting prevents starvation; progress prevents needless blocking.
 
+   </blockquote>
    </details>

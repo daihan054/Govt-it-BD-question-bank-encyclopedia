@@ -37,6 +37,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Printing of starting address of the function main.** In C, a function name written without `()` is not a call. It turns into a pointer to the function, that is, the memory address where the function's code starts.
 
@@ -62,6 +63,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    | `int (*fp)(void) = main;` | function pointer storing that address |
    | `%p` | correct format specifier for printing an address |
 
+   </blockquote>
    </details>
 
 2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 719]*  
@@ -74,6 +76,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 11.** The conditional operator `?:` groups from right to left, so `10 ? 0 ? 5 : 11 : 12` means `10 ? (0 ? 5 : 11) : 12`, which gives 11.
 
@@ -103,6 +106,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In C, any non-zero value is true; only 0 is false.
    - Its precedence is very low: just above assignment (`=`) and the comma operator.
 
+   </blockquote>
    </details>
 
 3. **The statement printf("%d", (a++)); prints** *[nipu bhai mcq 42]*  
@@ -115,6 +119,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) The current value of a.** `a++` is *post-increment*: the expression gives the old value of `a`, and only after that is `a` increased by 1.
 
@@ -151,6 +156,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `++` and `--` need a variable (an *lvalue*); `5++` or `++5` is an error.
    - Changing the same variable twice in one statement, like `a = a++ + ++a;`, is undefined behaviour.
 
+   </blockquote>
    </details>
 
 4. **The statement printf("%d", ++5); prints** *[nipu bhai mcq 42]*  
@@ -163,6 +169,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) An error message.** The `++` operator must change its operand, so the operand must be a variable. `5` is a constant, so `++5` is a compile-time error ("lvalue required as increment operand").
 
@@ -185,6 +192,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A `const int c = 3;` is an lvalue, but not modifiable, so `c++` is also an error.
    - Legal: `x++`, `++arr[i]`, `(*p)++`, `p++` for a pointer variable `p`.
 
+   </blockquote>
    </details>
 
 5. **The statement printf("%d", size of ("")); prints** *[nipu bhai mcq 43]*  
@@ -197,6 +205,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1.** A string literal always ends with a hidden null character `'\0'`. The empty string `""` has no visible characters but still has that one `'\0'`, so `sizeof("")` is 1 byte.
 
@@ -228,6 +237,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    | `sizeof('a')` in C | 4 (usually) | a character constant has type `int` in C |
    | `char s[10] = "hi"; sizeof(s)` | 10 | size of the whole array |
 
+   </blockquote>
    </details>
 
 6. **printf("%c", 50);** *[nipu bhai mcq 44]*  
@@ -240,6 +250,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Prints the ASCII equivalent of 50.** The `%c` format prints the character whose code is the given number. ASCII code 50 is the digit character `'2'`, so the output is `2`.
 
@@ -279,6 +290,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Lowercase = uppercase + 32 (e.g. `'a'` 97 = `'A'` 65 + 32).
    - Digit value from its character: `'7' - '0'` = 7.
 
+   </blockquote>
    </details>
 
 7. **The following program fragment:** *[nipu bhai mcq 44]*  
@@ -296,6 +308,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Prints 0.** `a == b` compares 4 with 6. They are not equal, so the comparison is false, and in C a false comparison has the value 0.
 
@@ -328,6 +341,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Do not confuse `==` (compare) with `=` (assign). `if (a = b)` assigns and then tests the new value of `a`.
    - Results of comparisons are always exactly 0 or 1, but *any* non-zero value counts as true in a condition.
 
+   </blockquote>
    </details>
 
 8. **The following program fragment** *[nipu bhai mcq 45]*  
@@ -345,6 +359,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Prints 1.** `a != b` asks "is 4 not equal to 6?". The answer is yes, so the expression is true, and in C a true comparison has the value 1.
 
@@ -366,6 +381,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In an `if` or a loop condition, any non-zero value is treated as true.
    - Classic trap: `printf("%d", 5 > 3 > 1);` prints 0, because `(5 > 3)` is 1 and `1 > 1` is 0.
 
+   </blockquote>
    </details>
 
 9. **The following program:** *[nipu bhai mcq 59]*  
@@ -392,6 +408,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) PSU.** `b` is a `float` holding about 0.69999999, which is a little less than the `double` constant `0.7`, so `b <= 0.7` is true. Then `a < 0.5` is false (0.5 is stored exactly), so the `else` that belongs to the inner `if` runs and prints `PSU`.
 
@@ -427,6 +444,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A literal like `0.7` is `double`; `0.7f` is `float`.
    - An `else` matches the closest unmatched `if`. Use braces to avoid the *dangling else* problem.
 
+   </blockquote>
    </details>
 
 10. **Consider the following program:** *[nipu bhai mcq 60]*  
@@ -451,6 +469,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) efg.** `change(&x[4])` passes the address of the fifth character. Inside `change`, the array parameter `a` starts at that character, so `puts(a)` prints from `'e'` to the end: `efg`.
 
@@ -490,6 +509,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `scanf("%s", x)` reads up to the first space and adds `'\0'` itself.
    - `puts(s)` prints `s` plus a newline; `printf("%s", s)` prints no newline.
 
+   </blockquote>
    </details>
 
 11. **What is the output of the following program segment?** *[nipu bhai mcq 61]*  
@@ -514,6 +534,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 0.** C passes arguments *by value*. `max()` gets a copy of `k` in its parameter `m`, so `m = x` changes only the copy. `k` in `main` stays 0.
 
@@ -548,6 +569,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Arrays look like they are passed by reference, because their address is what gets copied.
    - `swap(a, b)` with `int` parameters does not swap anything in the caller.
 
+   </blockquote>
    </details>
 
 12. **Consider the following program:** *[nipu bhai mcq 70]*  
@@ -572,6 +594,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) putchar('a'); second(); printf("%c", 'a');** With this body the program prints `M`, `a`, `d`, `a`, `m` in order, which spells `Madam`, the output the original question asks for.
 
@@ -602,6 +625,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Function calls run in order, and after a function ends, control returns to the line just after the call.
    - `getchar()` reads one character; `puts(s)` prints a string and a newline.
 
+   </blockquote>
    </details>
 
 13. **What does the following program print?** *[nipu bhai mcq 76]*  
@@ -629,6 +653,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 0 2.** Inside `f`, `p = q` makes the local pointer `p` point to `j` instead of `i`. Then `*p = 2` stores 2 into `j`. `i` is never changed, so the output is `0 2`.
 
@@ -668,6 +693,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Changing a pointer parameter (`p = ...`) inside a function does not affect the caller's pointer; changing `*p` does affect the caller's variable.
    - To change the caller's pointer itself, pass a pointer to pointer (`int **pp`).
 
+   </blockquote>
    </details>
 
 14. **What is the value printed by the following C program?** *[nipu bhai mcq 77]*  
@@ -697,6 +723,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 15.** The function adds the next result for even numbers and subtracts it for odd numbers. Expanding gives 12 + (7 − (13 − (4 + (11 − (6 + 0))))) = 15.
 
@@ -735,6 +762,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `*a` is the element the pointer points to; `a + 1` points to the next element (moves by `sizeof(int)` bytes).
    - `x % 2 == 0` tests for even numbers.
 
+   </blockquote>
    </details>
 
 15. **What does the following fragment of C program print?** *[nipu bhai mcq 77]*  
@@ -753,6 +781,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2011** (for the original GATE CS 2011 question). `p[3]` is `'E'` (69) and `p[1]` is `'A'` (65). Their difference is 4, so `p + 4` points to the part after `"GATE"`, and printing that string gives `2011`.
 
@@ -786,6 +815,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `p[i]` is the same as `*(p + i)`.
    - `%s` prints from the given address up to the first `'\0'`.
 
+   </blockquote>
    </details>
 
 16. **Consider the C function given below:** *[nipu bhai mcq 78]*  
@@ -812,6 +842,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) The function will exhaust the runtime stack or run into an infinite loop when j = 50.** When `j` is 50, the test `i == j` is true, and `f(i)` calls `f(50)` again. Every new call sees the same values, so the calls never stop.
 
@@ -852,6 +883,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Recursion with no changing argument and no reachable base case leads to stack overflow.
    - Each recursive call uses a new stack frame; deep recursion costs memory.
 
+   </blockquote>
    </details>
 
 17. **Consider the following C program segment:** *[nipu bhai mcq 78]*  
@@ -875,6 +907,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1204.** `p = s1 + 2` points to `s1[2]`, which holds `'3'`. `*p = '0'` replaces it with `'0'`, so the string becomes `"1204"`, and `printf("%s", s1)` prints `1204`.
 
@@ -911,6 +944,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `s1 + 2` is the same as `&s1[2]`.
    - Changing a `char` array is legal; changing a string literal through `char *p = "1234";` is undefined behaviour.
 
+   </blockquote>
    </details>
 
 18. **Consider the function:** *[nipu bhai mcq 81]*  
@@ -929,6 +963,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Minimum of a, b.** `find(x, y)` returns `x - y` when `x >= y` and 0 otherwise. Working out `find(a, find(a, b))` in both cases (a ≥ b and a < b) always gives the smaller of `a` and `b`.
 
@@ -966,6 +1001,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    | `a - find(a, b)` | min(a, b) |
    | `b + find(a, b)` | max(a, b) |
 
+   </blockquote>
    </details>
 
 19. **Let a, b be two non-negative integers. Which of the following calls, finds the positive difference of a and b?** *[nipu bhai mcq 81]*  
@@ -978,6 +1014,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) find(a, b) + find(b, a).** One of the two calls is always 0 and the other is the larger number minus the smaller one, so their sum is |a − b|, the positive difference.
 
@@ -1015,6 +1052,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Tip: test such options with two quick examples, one with `a > b` and one with `a < b`.
 
+   </blockquote>
    </details>
 
 20. **The program fragment:** *[nipu bhai mcq 81]*  
@@ -1032,6 +1070,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Rings the bell.** `putchar` converts its `int` argument to `unsigned char` before printing. 263 does not fit in one byte, so it wraps around to 263 − 256 = 7, and ASCII 7 is the *bell* (BEL) character, which makes the terminal beep.
 
@@ -1064,6 +1103,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `putchar(c)` is equivalent to `putc(c, stdout)` and returns the character written (as `unsigned char` converted to `int`) or `EOF`.
    - Similar trick: `putchar(321)` prints `'A'` because 321 − 256 = 65.
 
+   </blockquote>
    </details>
 
 21. **The following statement:** *[nipu bhai mcq 82]*  
@@ -1081,6 +1121,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** `9/5` uses two integers, so it is *integer division* and gives the `int` 1, not 1.8. Passing an `int` where `%f` expects a `double` is *undefined behaviour*, so the output is unpredictable (often `0.000000`), and none of 1.8, 1.0 or 2.0 is guaranteed.
 
@@ -1109,6 +1150,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    | `(float)(9/5)` | float | 1.0 |
    | `-9/5` | int | −1 (truncates toward zero) |
 
+   </blockquote>
    </details>
 
 22. **The statements:** *[nipu bhai mcq 82]*  
@@ -1126,6 +1168,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1.8.** The *cast* `(float)` applies to `9` first, making it 9.0. Now the division is floating-point: 9.0 / 5 = 1.8, and `%f` prints `1.800000`.
 
@@ -1159,6 +1202,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In an arithmetic expression, if either side is floating-point, the whole operation is floating-point.
    - `float` and `char`/`short` arguments to `printf` are promoted to `double` and `int`.
 
+   </blockquote>
    </details>
 
 23. **The following program fragment:** *[nipu bhai mcq 82]*  
@@ -1178,6 +1222,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 8 × y.** `x += x` doubles `x`. The loop body runs 3 times (for i = 1, 2, 3), so `x` becomes 4 × 2 × 2 × 2 = 32. Since `y` is 4, the result 32 equals 8 × y.
 
@@ -1207,6 +1252,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Compound operators: `x += y` is `x = x + y`; similarly `-=`, `*=`, `/=`, `%=`.
    - Without braces, only the first statement after `for`, `while` or `if` belongs to it.
 
+   </blockquote>
    </details>
 
 24. **The following program fragment:** *[nipu bhai mcq 82]*  
@@ -1227,6 +1273,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) a is not zero.** `a = 0` is an *assignment*, not a comparison. It stores 0 in `a`, and the value of the whole expression is 0. Zero means false in C, so the `else` part runs and prints `a is not zero`.
 
@@ -1256,6 +1303,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Only 0 is false in C; every non-zero value (even negative) is true.
 
+   </blockquote>
    </details>
 
 25. **The following loop:** *[nipu bhai mcq 82]*  
@@ -1274,6 +1322,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1 10 2 9 3 8 4 7 5 6.** The *comma operator* lets the `for` loop start two variables and update both each time: `i` goes up 1, 2, 3, 4, 5 while `j` goes down 10, 9, 8, 7, 6. Each pass prints one `i j` pair.
 
@@ -1307,6 +1356,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Commas in a declaration (`int a, b;`) or in a function call are separators, not the comma operator.
    - `for (a, b; cond; c, d)` is the standard way to run two loop variables together.
 
+   </blockquote>
    </details>
 
 26. **The following loop:** *[nipu bhai mcq 82]*  
@@ -1325,6 +1375,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Catratratrat....** `putchar` returns the character it prints. The condition `putchar('a')` returns 97, which is non-zero (true), every time. So the loop never stops, and it keeps printing `c` once followed by `atr` again and again.
 
@@ -1361,6 +1412,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `for (;;)` and `while (1)` are standard infinite loops.
    - A `for` condition is checked before every pass, including the first one.
 
+   </blockquote>
    </details>
 
 27. **The following program:** *[nipu bhai mcq 82]*  
@@ -1383,6 +1435,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Execution termination, without printing anything.** `i` is 5, so `if (i == 5)` is true and `return;` ends `main` at once. The `else` part is skipped, and the line `printf("over");` is never reached.
 
@@ -1420,6 +1473,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `break` leaves a loop or `switch`; `continue` jumps to the next loop pass.
    - Without braces, `else` controls only the single statement after it.
 
+   </blockquote>
    </details>
 
 28. **The following program fragment:** *[nipu bhai mcq 83]*  
@@ -1441,6 +1495,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) i 5 h 4 g 3 f 2 e 1.** Each pass prints the character with code `i + 100` and then the number `i`, after which `i` drops by 1. With `i` going 5, 4, 3, 2, 1, the codes are 105 to 101, i.e. `i`, `h`, `g`, `f`, `e`.
 
@@ -1479,6 +1534,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `do { … } while (cond);` needs a semicolon after the `while`.
    - Lowercase letters `a`–`z` have ASCII codes 97–122, so 100 is `d` and 105 is `i`.
 
+   </blockquote>
    </details>
 
 29. **The following program fragment:** *[nipu bhai mcq 83]*  
@@ -1497,6 +1553,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Printing of k.** `x` is 5, so `x > 7` is false and the conditional operator picks the format string `"%c"`. `printf("%c", 107)` prints the character with ASCII code 107, which is `k`.
 
@@ -1530,6 +1587,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Useful codes: `'A'` = 65, `'Z'` = 90, `'a'` = 97, `'k'` = 107, `'z'` = 122, `'0'` = 48.
    - If the test were true (`x > 7`), the output would be `107`.
 
+   </blockquote>
    </details>
 
 30. **Replacing > by < in the previous question results in** *[nipu bhai mcq 83]*  
@@ -1542,6 +1600,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Printing of 107.** After the change, the condition is `x < 7`, i.e. `5 < 7`, which is true. So the conditional operator picks `"%d"`, and `printf("%d", 107)` prints the number `107`.
 
@@ -1581,6 +1640,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `%d` decimal integer, `%c` character, `%o` octal (107 → `153`), `%x` hex (107 → `6b`).
    - `cond ? A : B` evaluates only the chosen branch.
 
+   </blockquote>
    </details>
 
 31. **The following loop:** *[nipu bhai mcq 83]*  
@@ -1598,6 +1658,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** The loop prints `az2by` again and again forever, and none of the given outputs matches that.
 
@@ -1631,6 +1692,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Inner `printf` runs before outer `printf`, because the argument must be known first.
    - In C, 0 is false and every non-zero value is true.
 
+   </blockquote>
    </details>
 
 32. **The following statements:** *[nipu bhai mcq 83]*  
@@ -1652,6 +1714,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3 7 11** — for the intended loop `for (i = 3; i < 15; i += 3)`. The condition was misprinted as `i = 5`; read literally, the code prints `5` forever and matches no option.
 
@@ -1683,6 +1746,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Order of a `for` loop: init, then (condition, body, update) repeated.
    - A change to the loop variable inside the body adds to the update step.
 
+   </blockquote>
    </details>
 
 33. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
@@ -1708,6 +1772,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) CloudIT.com.** Writing `const` before a function's return type is legal C, so the program compiles and prints `CloudIT.com` once.
 
@@ -1730,6 +1795,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `const` on a returned pointer (`const char *f()`) does matter: the caller cannot modify data through it.
    - `const` on a plain returned `int` is allowed but ignored.
 
+   </blockquote>
    </details>
 
 34. **What will be the output of the following C code considering the size of a short int is 2, char is 1 and int is 4 bytes?** *[nipu bhai mcq 87]*  
@@ -1753,6 +1819,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2, 1, 4** — for the intended call `printf("%d, %d, %d\n", sizeof(i), sizeof(c), sizeof(c + i));`. The parentheses in the printed code are misplaced (see the last paragraph).
 
@@ -1780,6 +1847,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `sizeof` does not evaluate its operand: `sizeof(i++)` leaves `i` unchanged.
    - The correct format for a `sizeof` result is `%zu`.
 
+   </blockquote>
    </details>
 
 35. **What is the output for the following C code segment?** *[nipu bhai mcq clouditorg exam]*  
@@ -1795,6 +1863,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 127.** `printf("12")` prints `12` and returns 2, which is true, so `i` becomes 7 and the next `printf` prints `7`.
 
@@ -1819,6 +1888,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `if (printf(""))` is false, because 0 characters were printed.
    - A `printf` that returns a negative value means an output error.
 
+   </blockquote>
    </details>
 
 36. **#define DIVIDE(a,b) a/b** *[nipu bhai mcq clouditorg exam]*  
@@ -1836,6 +1906,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 13.** A macro is pure text replacement, so `DIVIDE(y+x, y+x)` becomes `y+x/y+x`, and `/` is done before `+`.
 
@@ -1859,6 +1930,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `int / int` in C gives an `int`; the fraction is cut off (8/3 = 2).
    - Macro arguments with side effects can run twice: `SQUARE(i++)` is risky.
 
+   </blockquote>
    </details>
 
 37. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -1875,6 +1947,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Output may vary from compiler to compiler.** The variable `i` is changed twice in one call with nothing to fix the order, so the behaviour is *undefined*.
 
@@ -1899,6 +1972,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Order of evaluating function arguments is unspecified, not left-to-right.
    - In exam MCQs, the answer for such code is "compiler dependent" or "undefined".
 
+   </blockquote>
    </details>
 
 38. **What does this print?** *[nipu bhai mcq clouditorg exam]*  
@@ -1915,6 +1989,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1234 1234 1234.** A width like `%2d` is a *minimum* width; a wider number is printed in full and never cut.
 
@@ -1947,6 +2022,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    | `%.2f` | 3.14159 | `3.14` (precision = digits after point) |
    | `%.3s` | "Hello" | `Hel` (precision does cut strings) |
 
+   </blockquote>
    </details>
 
 39. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
@@ -1965,6 +2041,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1.** The preprocessor turns `int i = 97;` into `char i = 97;`, and `sizeof(char)` is always 1.
 
@@ -1989,6 +2066,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `#define PTR int*` then `PTR a, b;` makes only `a` a pointer; `typedef int* PTR;` makes both pointers.
    - `sizeof(char)` = 1 always; `sizeof(int)` is usually 4 but depends on the system.
 
+   </blockquote>
    </details>
 
 40. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
@@ -2008,6 +2086,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Compiler error.** `##` glues `var` and `10` into one new name, `var10`, and no variable called `var10` exists.
 
@@ -2036,6 +2115,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `##` cannot be the first or last thing in a macro body.
    - The pasted result must be one valid token, otherwise it is an error.
 
+   </blockquote>
    </details>
 
 41. **What is the output of: int a=5; printf('%d', a++);** *[nipu bhai mcq clouditorg exam]*  
@@ -2048,6 +2128,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 5.** `a++` is a *post-increment*: the expression gives the old value 5, and only then does `a` become 6.
 
@@ -2077,6 +2158,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `'A'` is a character constant (an `int` in C); `"A"` is a string.
 
+   </blockquote>
    </details>
 
 42. **Output of code with i=5; a=i++; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
@@ -2089,6 +2171,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 5.** In `a = i++;` the old value of `i` (5) is stored in `a` first, and only then `i` becomes 6.
 
@@ -2117,6 +2200,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Postfix `++` has higher precedence than prefix `++`.
    - `i = i++;` is undefined behaviour — do not rely on its result.
 
+   </blockquote>
    </details>
 
 43. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2132,6 +2216,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 46.** `printf("4")` prints `4` and returns 1, which is true, so `i = 6` and the next `printf` prints `6`.
 
@@ -2155,6 +2240,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The text printed by a condition is part of the output.
    - `scanf` returns how many values it read successfully (or `EOF` on end of input).
 
+   </blockquote>
    </details>
 
 44. **What is the output of: char \*s = "Computer"; printf("%d", strlen(s));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -2167,6 +2253,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 8.** `strlen` counts the characters before the terminating null character, and "Computer" has 8 letters.
 
@@ -2192,6 +2279,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `strlen` returns `size_t`; the exact format is `%zu`.
 
+   </blockquote>
    </details>
 
 45. **What is the output of the following C code?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -2207,6 +2295,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ab7.** `printf("ab")` prints `ab` and returns 2; since `2 > 1` is true, `i = 7`, which is printed next.
 
@@ -2230,6 +2319,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Relational operators (`>`, `<`, `==` …) give 1 for true and 0 for false.
    - The output of a call made inside a condition appears before anything printed in the branch.
 
+   </blockquote>
    </details>
 
 46. **The statement printf(“%c”, 100); will print?** *[nipu bhai mcq 719]*  
@@ -2242,6 +2332,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) prints ASCII equivalent of 100.** `%c` prints the character whose code is 100, which is the lowercase letter `d`.
 
@@ -2272,6 +2363,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Lowercase = uppercase + 32 (`'a'` − `'A'` = 32).
    - `printf("%d", 'A')` prints 65; `printf("%c", 65)` prints `A`.
 
+   </blockquote>
    </details>
 
 47. **What will be the output of the following statements ?** *[nipu bhai mcq 720]*  
@@ -2290,6 +2382,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) infinite number of times.** `main()` calls itself with no stopping condition, so "hello" is printed again and again until the program runs out of stack space.
 
@@ -2311,6 +2404,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Recursion without a base case leads to stack overflow (a run-time crash), not a compile error.
    - With a static counter, recursion of `main` can be stopped: `static int n = 3; if (n--) main();`.
 
+   </blockquote>
    </details>
 
 48. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
@@ -2332,6 +2426,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 9.** The shift operator `>>` has lower precedence than `/` and `-`, so the expression is `36 >> ((36 / 9) - 2)` = `36 >> 2` = 9.
 
@@ -2364,6 +2459,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `x << n` = x × 2ⁿ; `x >> n` = x ÷ 2ⁿ (for non-negative x).
    - `1 << 3 + 1` is `1 << 4` = 16, because `+` binds tighter than `<<`.
 
+   </blockquote>
    </details>
 
 49. **Find the output of the following program. void main() { int i=01289; printf("%d", i); }** *[nipu bhai mcq 720]*  
@@ -2376,6 +2472,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Syntax error.** A number starting with `0` is an *octal* (base-8) constant, and octal digits are only 0–7, so `01289` is invalid and the program does not compile.
 
@@ -2403,6 +2500,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `printf("%o", 8)` prints `10`; `printf("%x", 255)` prints `ff`.
 
+   </blockquote>
    </details>
 
 50. **What is the output?** *[nipu bhai mcq 724]*  
@@ -2427,6 +2525,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Nothing is printed.** The comma operator returns its **last** operand, so `if (a, b, x, y)` tests only `y`, which is 0 (false).
 
@@ -2452,6 +2551,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - It is a sequence point: the left part is fully finished before the right part starts.
    - Commas between function arguments and in declarations are separators, not the comma operator.
 
+   </blockquote>
    </details>
 
 51. **What is the output of this program?** *[nipu bhai mcq 725]*  
@@ -2464,6 +2564,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) program will not compile.** The book's program (its listing was misplaced into the previous question's old explanation) applies `*` and `->` to a structure that is not a pointer, which is a compile-time error.
 
@@ -2501,6 +2602,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `p->m` is shorthand for `(*p).m`.
    - `*p.m` means `*(p.m)`, because `.` binds tighter than `*`.
 
+   </blockquote>
    </details>
 
 52. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
@@ -2528,6 +2630,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) error.** `continue` can be used only inside a loop; here it is inside a `switch` with no loop around it, so the program does not compile.
 
@@ -2557,6 +2660,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `case` labels must be constant integer expressions; duplicates are an error.
    - `default` may appear anywhere inside a `switch`.
 
+   </blockquote>
    </details>
 
 53. **What is the output of the following code?** *[nipu bhai mcq 724]*  
@@ -2582,6 +2686,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) — the output is `1 6 2`.** The printed options are garbled (each value list appears twice, e.g. "1 6 2" + "1 6 2" became "1 6 21 6 2"); option (b) is the one that stands for `1 6 2`.
 
@@ -2614,6 +2719,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `int (*p)[3]` — pointer to an array of 3 ints; `int *p[3]` — array of 3 pointers.
    - For `int a[2][3]`, `a + 1` jumps 3 × 4 = 12 bytes; `*a + 1` jumps 4 bytes.
 
+   </blockquote>
    </details>
 
 54. **What is the output of the following code?** *[nipu bhai mcq 722]*  
@@ -2637,6 +2743,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 14 14 1.** `a + 4` and `&a[4]` are the same address, so both pointers point to `a[4]` (value 14), and comparing them gives 1 (true).
 
@@ -2666,6 +2773,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Subtracting two pointers into the same array gives the number of elements between them: `&a[7] - &a[2]` = 5.
    - Relational and equality operators give 1 (true) or 0 (false).
 
+   </blockquote>
    </details>
 
 ## Arrays & Functions (50)
@@ -2680,6 +2788,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Structure stores data of the same type.** This is false: a structure can hold members of **different** types; holding only one type is a feature of arrays.
 
@@ -2713,6 +2822,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - A *union* also groups different types, but all members share the same memory.
 
+   </blockquote>
    </details>
 
 2. **Pick the correct answers.** *[nipu bhai mcq 52]*  
@@ -2727,6 +2837,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (b) and (c)** — with option (c) read as `*(x + i)` is same as `x[i]`, as in the original book. The `*` of option (c) was lost in transcription; read literally, `(x + i)` is an address, not the value `x[i]`, and only (b) would hold.
 
@@ -2756,6 +2867,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `i[x]` is legal and equal to `x[i]`, because `*(x + i)` = `*(i + x)`.
 
+   </blockquote>
    </details>
 
 3. **Let x be an array. Which of the following operations are illegal?** *[nipu bhai mcq 53]*  
@@ -2773,6 +2885,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1, 3 and 4.** An array name is not a variable you can change, so `++x` and `x++` are illegal; multiplying an address (`x * 2`) is also illegal. Only `x + 1` is allowed.
 
@@ -2801,6 +2914,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Fix: copy into a pointer variable — `int *p = x; p++;` is legal.
    - `x = another_array;` is also illegal; arrays cannot be assigned.
 
+   </blockquote>
    </details>
 
 4. **If func is a function needing three arguments a1, a2, a3, then func can be invoked by** *[nipu bhai mcq 53]*  
@@ -2813,6 +2927,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (a) and (b).** A function name automatically turns into a pointer to the function, so `func(a1, a2, a3)` and `(*func)(a1, a2, a3)` call the same function.
 
@@ -2841,6 +2956,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `int *fp(int, int)` — a function returning `int *` (no brackets means no function pointer).
    - Function pointers are used for callbacks, e.g. the comparator passed to `qsort`.
 
+   </blockquote>
    </details>
 
 5. **The following program fragment:** *[nipu bhai mcq 53]*  
@@ -2860,6 +2976,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Makes the given matrix x, symmetric.** The loop overwrites the upper half with the lower half and leaves the lower half as it was, so every `x[i][j]` ends up equal to `x[j][i]`.
 
@@ -2899,6 +3016,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - This in-place swap over the upper half is the correct transpose.
    - A matrix equal to its own transpose is symmetric.
 
+   </blockquote>
    </details>
 
 6. **Consider the array definition:** *[nipu bhai mcq 53]*  
@@ -2916,6 +3034,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The value of num[3] is 0.** When an array is given fewer initial values than its size, every remaining element is set to 0, so `num[3]` is 0.
 
@@ -2942,6 +3061,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Valid indexes of `int a[n]` are 0 to n − 1; `a[n]` is out of bounds.
    - `int a[3] = {1, 2, 3, 4};` — more values than the size is not allowed (the compiler reports "excess elements in array initializer").
 
+   </blockquote>
    </details>
 
 7. **Consider the following type definition.** *[nipu bhai mcq 54]*  
@@ -2960,6 +3080,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 50 bytes.** `x` is a new name for "an array of 10 chars", so `myArray` is 5 such arrays, which is 5 × 10 = 50 bytes.
 
@@ -2984,6 +3105,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `typedef` makes an alias; `#define` does plain text replacement by the preprocessor.
    - `sizeof(char)` is always 1 byte by definition.
 
+   </blockquote>
    </details>
 
 8. **While passing an array as an actual argument, the function call must have the array name** *[nipu bhai mcq 54]*  
@@ -2996,6 +3118,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Alone.** To pass an array to a function, you write only its name, such as `sum(marks)`.
 
@@ -3022,6 +3145,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - For a 2-D array parameter, every size except the first must be given: `void f(int a[][4])`.
    - Inside the function, `sizeof(a)` gives the size of a pointer, not of the whole array.
 
+   </blockquote>
    </details>
 
 9. **Consider the statement:** *[nipu bhai mcq 54]*  
@@ -3039,6 +3163,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** In row-major order the value 4 is stored at `val[0][3]`, and that position is not among the options.
 
@@ -3067,6 +3192,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Missing values in an initializer are set to 0: `int a[2][3] = {1, 2};` gives `1 2 0 / 0 0 0`.
    - Only the first size can be left empty: `int a[][4] = {1,2,3,4,5};` makes 2 rows.
 
+   </blockquote>
    </details>
 
 10. **The maximum number of dimension an array can have in C is** *[nipu bhai mcq 54]*  
@@ -3079,6 +3205,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** The C language does not fix a maximum number of array dimensions. The real limit depends on the compiler and the memory available.
 
@@ -3102,6 +3229,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In a multi-dimensional parameter, only the first size may be left empty: `void f(int a[][3][4])`.
    - Elements are stored row-major, so the last index changes fastest.
 
+   </blockquote>
    </details>
 
 11. **Under which of the following conditions, the size of an one-dimensional array needs to be specified?** *[nipu bhai mcq 54]*  
@@ -3114,6 +3242,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** In all three listed cases C lets you leave the size of a 1-D array out, so none of them is a case where the size *must* be given.
 
@@ -3137,6 +3266,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `char s[] = "abc";` gives size 4 (3 letters + `'\0'`).
    - If the size is larger than the initializer list, the extra elements become 0.
 
+   </blockquote>
    </details>
 
 12. **If n has the value 3, then the statement** *[nipu bhai mcq 54]*  
@@ -3153,6 +3283,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) What is assigned is compiler-dependent.** The statement changes `n` twice with no sequence point between the changes, which is *undefined behaviour*, so different compilers give different results.
 
@@ -3179,6 +3310,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Well defined: `i++; i++;` (separate statements) and `x = i++ && i++;` (`&&` is a sequence point).
    - The order in which function arguments are evaluated is unspecified in C.
 
+   </blockquote>
    </details>
 
 13. **Lengths of the string "correct" and "correct string" are** *[nipu bhai mcq 55]*  
@@ -3191,6 +3323,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 7, 14.** `strlen()` counts the characters before the null character `'\0'`, and a space is a character too.
 
@@ -3220,6 +3353,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `strlen` is in `<string.h>` and returns `size_t`.
 
+   </blockquote>
    </details>
 
 14. **Consider the declaration:** *[nipu bhai mcq 60]*  
@@ -3238,6 +3372,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) The output of puts(x) and puts(y) will be the same.** Both `x` and `y` lead to the same characters `SUCCESS` ending in `'\0'`, so `puts` prints `SUCCESS` (and a newline) for both.
 
@@ -3264,6 +3399,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `puts(s)` adds a newline; `printf("%s", s)` does not.
 
+   </blockquote>
    </details>
 
 15. **In which of the following case(s) is it possible to obtain different results for call-by-reference and call-by-name parameter passing?** *[nipu bhai mcq 61]*  
@@ -3276,6 +3412,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Passing an array element as a parameter.** With call-by-name, `a[i]` is re-calculated every time it is used, so if `i` changes inside the function, a different element is used. Call-by-reference fixes the element once, at the time of the call.
 
@@ -3312,6 +3449,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - C uses only call-by-value; "reference" in C is simulated with pointers.
 
+   </blockquote>
    </details>
 
 16. **In which one of the following cases is it possible to obtain different results for call-by reference and call-by-name parameter passing methods?** *[nipu bhai mcq 62]*  
@@ -3324,6 +3462,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Passing an array element as a parameter.** Under call-by-name the index of `a[i]` is evaluated again on every use, so if `i` changes inside the procedure a different element is touched. Call-by-reference binds to one fixed element at the call.
 
@@ -3350,6 +3489,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Call-by-name was introduced by **Algol 60**; it is a form of lazy (non-strict) evaluation.
    - Call-by-value-result (copy-in/copy-out) is used by Ada for `in out` parameters of scalar type.
 
+   </blockquote>
    </details>
 
 17. **Consider the following C function** *[nipu bhai mcq 62]*  
@@ -3373,6 +3513,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) swap (x, y) cannot be used as the parameters are passed by value.** The function only swaps its own copies `a` and `b`; the real `x` and `y` in the caller do not change.
 
@@ -3406,6 +3547,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - C has only call by value; passing an address *by value* simulates call by reference.
 
+   </blockquote>
    </details>
 
 18. **Use of functions:** *[nipu bhai mcq 63]*  
@@ -3423,6 +3565,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1, 2, 3 and 4.** All four statements are real advantages of writing functions.
 
@@ -3447,6 +3590,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Three parts: **declaration/prototype**, **definition**, and **call**.
    - A function can return at most one value; `void` means it returns nothing.
 
+   </blockquote>
    </details>
 
 19. **Pick the correct statements:** *[nipu bhai mcq 63]*  
@@ -3459,6 +3603,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (b) and (c).** A function may contain many `return` statements, but any single call ends at the first `return` it reaches, so it sends back only one value.
 
@@ -3486,6 +3631,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `return` can return only one value; to send back several, use pointers or a `struct`.
    - `main()` returns `int`; `return 0;` means success.
 
+   </blockquote>
    </details>
 
 20. **Max is a function that returns the larger of the two integers, given as arguments. Which of the following statements does not finds the large of three given numbers?** *[nipu bhai mcq 63]*  
@@ -3498,6 +3644,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) max (a, max (a, c)).** This expression compares only `a` and `c`. It never looks at `b`, so if `b` is the largest number the answer is wrong.
 
@@ -3520,6 +3667,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - With the ternary operator: `big = (a > b) ? (a > c ? a : c) : (b > c ? b : c);`
    - A macro `#define MAX(x, y) ((x) > (y) ? (x) : (y))` can evaluate an argument twice, so avoid passing `i++` to it.
 
+   </blockquote>
    </details>
 
 21. **Forward declaration is absolutely necessary** *[nipu bhai mcq 63]*  
@@ -3532,6 +3680,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) If the function call precedes its definition and the function returns a non integer quantity.** In classic C (C89), a function used before it is declared is assumed to return `int`. That guess is wrong only when the function really returns something else, so a declaration is then a must.
 
@@ -3564,6 +3713,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Header files like `<stdio.h>` and `<math.h>` contain prototypes of library functions.
    - Missing prototype for `sqrt()` in C89 made it "return int", giving garbage output.
 
+   </blockquote>
    </details>
 
 22. **The results returned by function under value-result and reference parameter passing conventions** *[nipu bhai mcq 67]*  
@@ -3576,6 +3726,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) May differ in the presence of exception.** Value-result copies the final value back only when the function returns normally. If an exception stops the function early, the copy-back never happens, while changes made by reference have already reached the caller.
 
@@ -3603,6 +3754,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Value-result is used by Ada (`in out` scalars) and in remote procedure calls.
 
+   </blockquote>
    </details>
 
 23. **Consider the following declaration of a two-dimensional array in C** *[nipu bhai mcq 67]*  
@@ -3620,6 +3772,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4050.** In row-major order, `a[40][50]` comes after 40 full rows of 100 bytes plus 50 more bytes: 40 × 100 + 50 = 4050.
 
@@ -3650,6 +3803,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - If indexes start at a lower bound L, use `(i − L1)` and `(j − L2)` in place of i and j.
    - For `int` (4 bytes) the same element would be at 4050 × 4 = 16200.
 
+   </blockquote>
    </details>
 
 24. **C does no automatic array bound checking. This is** *[nipu bhai mcq 78]*  
@@ -3662,6 +3816,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) C's shortcoming and always true.** It is always true that C does not check array bounds, and the standard answer key treats this as a weakness (shortcoming) of C.
 
@@ -3687,6 +3842,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Safer choices: `fgets()` instead of `gets()`, `strncpy()` instead of `strcpy()`.
    - Java, C# and Python check bounds at run time; C and C++ (plain arrays) do not.
 
+   </blockquote>
    </details>
 
 25. **If arr is a two dimensional array of 10 rows and 12 columns, then arr [5] logically points to the** *[nipu bhai mcq 80]*  
@@ -3699,6 +3855,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Sixth row.** Array indexes in C start at 0, so `arr[5]` is row number 6 when you count from 1.
 
@@ -3719,6 +3876,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `arr[i][j]` is the same as `*(*(arr + i) + j)`.
    - Last valid element of `arr[10][12]` is `arr[9][11]`.
 
+   </blockquote>
    </details>
 
 26. **A string that is a formal parameter can be declared** *[nipu bhai mcq 80]*  
@@ -3731,6 +3889,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (a) and (b) above.** A string parameter can be written as `char s[]` or as `char *s`; in a parameter list both mean "pointer to char".
 
@@ -3756,6 +3915,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `sizeof(s)` inside the function gives the pointer size, not the string length; use `strlen(s)`.
    - Add `const` (`const char *s`) when the function should not change the string.
 
+   </blockquote>
    </details>
 
 27. **Choose the correct statements:** *[nipu bhai mcq 80]*  
@@ -3768,6 +3928,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (a) and (b).** You can pass a whole array (by its name) or a part of it (by the address of a middle element). Changes are **not** local, because the function works on the original memory.
 
@@ -3796,6 +3957,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - To stop a function from changing the array, declare the parameter `const int *p`.
    - To pass a real copy of an array by value, wrap it inside a `struct`.
 
+   </blockquote>
    </details>
 
 28. **What is the output of the above program?** *[nipu bhai mcq 99]*  
@@ -3816,6 +3978,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1200 10.** `arr` as a value is the address of its first element (1200), and `sizeof(arr)` is the size of the whole array, 5 × 2 = 10 bytes.
 
@@ -3845,6 +4008,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - An array does not decay with `sizeof`, `&` and a string literal used to initialise a char array.
 
+   </blockquote>
    </details>
 
 29. **What is the default parameter passing method in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -3857,6 +4021,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Call by value.** C always passes a *copy* of each argument to the function, so changing the parameter does not change the caller's variable.
 
@@ -3888,6 +4053,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Arrays seem to be passed "by reference" in C only because the array name becomes an address, which is then passed by value.
 
+   </blockquote>
    </details>
 
 30. **The program myprog is run as: myprog friday tuesday sunday. What is printed?** *[nipu bhai mcq clouditorg exam]*  
@@ -3905,6 +4071,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) f.** After `++argv`, `argv` points to `argv[1]` = `"friday"`; the first `*` gives that string, and the second `*` gives its first character, `'f'`.
 
@@ -3943,6 +4110,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `*++argv[1]` (different!) moves inside the string "friday" and gives `'r'`.
    - The full form is `int main(int argc, char *argv[])` or `char **argv`.
 
+   </blockquote>
    </details>
 
 31. **You want to exchange the values of x and y using this function:** *[nipu bhai mcq clouditorg exam]*  
@@ -3961,6 +4129,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) swap(x, y) cannot be used as the parameters are passed by value.** `a` and `b` are only copies of `x` and `y`, so swapping them inside the function leaves `x` and `y` unchanged.
 
@@ -3991,6 +4160,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In C++ you can write `void swap(int &a, int &b)` and call `swap(x, y)`; C has no `&` references.
    - A swap without a temp: `a ^= b; b ^= a; a ^= b;` (fails if both point to the same variable).
 
+   </blockquote>
    </details>
 
 32. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -4007,6 +4177,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 0 0 0.** If an array is given fewer initial values than its size, C sets all the remaining elements to 0.
 
@@ -4031,6 +4202,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Too many initializers (`int a[2] = {1, 2, 3};`) is a compile-time error/warning.
    - `char s[10] = "hi";` fills the remaining 7 characters with `'\0'`.
 
+   </blockquote>
    </details>
 
 33. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
@@ -4055,6 +4227,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Compiler error.** `a` is an array name, and an array name cannot be changed, so `a++` is rejected by the compiler.
 
@@ -4085,6 +4258,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `a[i]` is the same as `*(a + i)`, and even `i[a]`.
    - An array parameter (`void f(int a[])`) is really a pointer, so `a++` **is** allowed inside such a function.
 
+   </blockquote>
    </details>
 
 34. **What does scanf('%d%d', &a, &b) return?** *[nipu bhai mcq clouditorg exam]*  
@@ -4097,6 +4271,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Number of inputs successfully read.** `scanf` returns how many input items it matched and stored; here it returns 2 when both numbers are read.
 
@@ -4135,6 +4310,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Example: `printf("%d", printf("Hello"));` prints `Hello5`.
 
+   </blockquote>
    </details>
 
 35. **What does putchar('A') return?** *[nipu bhai mcq clouditorg exam]*  
@@ -4147,6 +4323,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** On success `putchar('A')` returns the character it wrote, which is 65, the ASCII code of `'A'`; on failure it returns `EOF`.
 
@@ -4179,6 +4356,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - ASCII: `'A'` = 65, `'a'` = 97, `'0'` = 48, space = 32.
    - Store `getchar()` in an `int`, not a `char`, so that EOF can be detected.
 
+   </blockquote>
    </details>
 
 36. **What does 'gets()' do?** *[nipu bhai mcq clouditorg exam]*  
@@ -4191,6 +4369,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Reads string with spaces until newline.** `gets()` reads a whole line from the keyboard, spaces included, stops at the newline, and replaces the newline with `'\0'`.
 
@@ -4220,6 +4399,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `puts()` is the output partner of `gets()`; it adds a newline after the string.
 
+   </blockquote>
    </details>
 
 37. **Which of the following is not an I/O function?** *[nipu bhai mcq clouditorg exam]*  
@@ -4232,6 +4412,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) strcpy.** `strcpy()` copies one string into another inside memory. It does not read from the keyboard or write to the screen, so it is not an I/O function.
 
@@ -4261,6 +4442,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Formatted I/O: `printf`, `scanf`. Unformatted I/O: `getchar`, `putchar`, `gets`, `puts`.
 
+   </blockquote>
    </details>
 
 38. **Which function is used to print output in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -4273,6 +4455,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) printf().** `printf()` is the standard C library function that prints formatted output to the screen (the *standard output*, `stdout`).
 
@@ -4296,6 +4479,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `puts()` prints a string and adds a newline; `putchar()` prints one character.
    - `printf()` returns the count of characters printed; `scanf()` returns the count of items read successfully.
 
+   </blockquote>
    </details>
 
 39. **Which header file is required for printf() function?** *[nipu bhai mcq clouditorg exam]*  
@@ -4308,6 +4492,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) stdio.h.** The declaration (prototype) of `printf()` is in the standard header `<stdio.h>`, so a program that uses `printf()` must write `#include <stdio.h>`.
 
@@ -4326,6 +4511,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `#include <file.h>` searches the system folders; `#include "file.h"` searches the current folder first.
    - `conio.h` is not part of standard C.
 
+   </blockquote>
    </details>
 
 40. **Which function is used to take input from user in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -4338,6 +4524,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) scanf().** `scanf()` is the standard C function that reads formatted input from the keyboard (the *standard input*, `stdin`).
 
@@ -4361,6 +4548,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Forgetting `&` in `scanf("%d", n)` is a classic bug.
    - `scanf()` is declared in `<stdio.h>`.
 
+   </blockquote>
    </details>
 
 41. **What is the return type of main() function in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -4373,6 +4561,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) int.** The C standard says `main()` returns an `int`. That value goes back to the operating system as the program's *exit status*.
 
@@ -4399,6 +4588,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In old C (C89), a function with no return type was assumed to return `int` ("implicit int").
    - `EXIT_SUCCESS` and `EXIT_FAILURE` are defined in `<stdlib.h>`.
 
+   </blockquote>
    </details>
 
 42. **Which of the following function is more appropriate for reading in a multi-word string?** *[nipu bhai mcq 725]*  
@@ -4411,6 +4601,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) gets().** Of the given functions, `gets()` is the one meant for reading a whole line, including spaces, so it can read a multi-word string such as `Hello World`.
 
@@ -4434,6 +4625,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `puts(str)` prints a string and adds a newline at the end.
    - `scanf("%[^\n]", str)` is another way to read a line with spaces.
 
+   </blockquote>
    </details>
 
 43. **Out of fgets() and gets() which function is safe to use?** *[nipu bhai mcq 726]*  
@@ -4446,6 +4638,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) fgets().** `fgets()` is safe because you tell it the size of the buffer, so it never writes more characters than the array can hold. `gets()` has no size limit and can overflow the array.
 
@@ -4473,6 +4666,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    | Input source | only `stdin` | any stream (`stdin` or a file) |
    | Status in standard C | removed in C11 | standard |
 
+   </blockquote>
    </details>
 
 44. **If the two strings are identical, then strcmp() function returns** *[nipu bhai mcq 725]*  
@@ -4485,6 +4679,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 0.** `strcmp(s1, s2)` returns 0 when the two strings are exactly the same, character by character.
 
@@ -4515,6 +4710,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `strncmp(s1, s2, n)` compares only the first `n` characters.
    - Other `<string.h>` functions: `strlen` (length without `'\0'`), `strcpy` (copy), `strcat` (join).
 
+   </blockquote>
    </details>
 
 45. **What will happen if in a C program you assign a value to an array element whose subscript exceeds the size of array?** *[nipu bhai mcq 722]*  
@@ -4527,6 +4723,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The program may crash if some important data gets overwritten.** C does no bounds checking on arrays, so writing past the end silently overwrites whatever memory lies there. The result is *undefined behaviour*.
 
@@ -4550,6 +4747,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `sizeof(a) / sizeof(a[0])` gives the number of elements of an array.
    - Java throws `ArrayIndexOutOfBoundsException`; C gives undefined behaviour.
 
+   </blockquote>
    </details>
 
 46. **What is function?** *[nipu bhai mcq 721]*  
@@ -4562,6 +4760,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All the above.** Each of the three statements describes a function correctly: it is a named, reusable block of code that does one specific task, and it is the basic modular unit of a C program.
 
@@ -4590,6 +4789,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Every C program must have exactly one `main()` function; execution starts there.
    - A function that returns nothing has return type `void`.
 
+   </blockquote>
    </details>
 
 47. **The Default Parameter Passing Mechanism is called as** *[nipu bhai mcq 721]*  
@@ -4602,6 +4802,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Call by Value.** In C, arguments are passed by value by default: the function gets a *copy* of each argument, so changing the parameter inside the function does not change the caller's variable.
 
@@ -4635,6 +4836,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Arrays look like they are passed "by reference", because the array name turns into a pointer to its first element.
    - The classic test: a `swap(int a, int b)` function written with call by value does not swap the caller's variables.
 
+   </blockquote>
    </details>
 
 48. **int testarray[3][2][2] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};** *[nipu bhai mcq 722]*  
@@ -4649,6 +4851,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 11.** C stores the array in *row-major order* and fills it from the flat list in that order, so `testarray[2][1][0]` is the 11th value, which is 11.
 
@@ -4686,6 +4889,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Only the first dimension may be left empty: `int a[][2][2] = {...};`.
    - Missing values in an initializer list become 0.
 
+   </blockquote>
    </details>
 
 49. **Prototype of a function means ______** *[nipu bhai mcq 725]*  
@@ -4698,6 +4902,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Declaration of Function.** A function prototype is a declaration that tells the compiler the function's name, its return type, and the number and types of its parameters, before the function is used.
 
@@ -4729,6 +4934,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Prototypes of library functions are in header files, such as `printf` in `<stdio.h>`.
    - A function *signature* = name + parameter types.
 
+   </blockquote>
    </details>
 
 50. **What is right way to Initialization array?** *[nipu bhai mcq 720]*  
@@ -4741,6 +4947,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) `int num[6] = { 2, 4, 12, 5, 45, 5 } ;`** In C an array is declared with square brackets `[ ]` for its size, and it is initialized with a list of values inside curly braces `{ }`.
 
@@ -4771,6 +4978,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Elements of an array are stored in contiguous (side-by-side) memory.
    - A string can be initialized as `char s[] = "Hi";` which has size 3 because of the hidden `'\0'`.
 
+   </blockquote>
    </details>
 
 ## Operators & Expressions (42)
@@ -4785,6 +4993,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Multiplying a by 2.** `a << 1` shifts every bit of `a` one place to the left and puts a 0 at the right end. In binary that is the same as multiplying by 2, as long as no 1-bit falls off the left end (no overflow).
 
@@ -4811,6 +5020,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Shifting by a negative amount, or by at least the width of the type (e.g. `1 << 32` for a 32-bit int), is undefined behaviour.
    - Left-shifting a negative signed number is undefined behaviour in C.
 
+   </blockquote>
    </details>
 
 2. **The most significant bit will be lost in which of the following operations?** *[nipu bhai mcq 34]*  
@@ -4823,6 +5033,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) <<.** A left shift moves every bit one place to the left. The leftmost bit, the *most significant bit* (MSB), has no place to go, so it is discarded, and a 0 enters at the right.
 
@@ -4849,6 +5060,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - For a negative signed number, `>>` usually copies the sign bit in from the left (*arithmetic shift*), but this is implementation-defined in C.
    - In two's complement, `~x` equals `-x - 1`.
 
+   </blockquote>
    </details>
 
 3. **In an expression involving || operator, evaluation** *[nipu bhai mcq 43]*  
@@ -4866,6 +5078,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2 and 4.** The `||` (logical OR) operator is evaluated from left to right, and it stops as soon as one operand is true, because the whole result is then already known to be true.
 
@@ -4900,6 +5113,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The result of `&&`, `||` and `!` is always 0 or 1.
    - The bitwise operators `&` and `|` do not short-circuit.
 
+   </blockquote>
    </details>
 
 4. **What does the following code do?** *[nipu bhai mcq 62]*  
@@ -4921,6 +5135,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Exchanges (a) and (b).** The three statements use addition and subtraction to swap the two values without any third (temporary) variable.
 
@@ -4954,6 +5169,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The XOR and arithmetic tricks give 0 if both names refer to the same memory location (e.g. swapping `x[i]` with `x[i]`).
    - The usual safe swap uses one temporary variable: `t = a; a = b; b = t;`
 
+   </blockquote>
    </details>
 
 5. **The order in which actual arguments are evaluated in a function call** *[nipu bhai mcq 66]*  
@@ -4966,6 +5182,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Is compiler-dependent.** The C standard does not fix the order in which the arguments of a function call are evaluated. Each compiler may choose its own order, so the order is *unspecified*.
 
@@ -4990,6 +5207,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Operators that do fix order of evaluation: `&&`, `||`, `?:` and the comma operator `,`.
    - The commas that separate function arguments are not the comma operator.
 
+   </blockquote>
    </details>
 
 6. **What will be the value of the following assignment expression?** *[nipu bhai mcq 76]*  
@@ -5006,6 +5224,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1.** First `x = foo()` stores 2 in `x`, and this assignment has the value 2. Then `2 != 1` is true, and in C a true comparison has the value 1.
 
@@ -5036,6 +5255,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The common pattern `if ((c = getchar()) != EOF)` needs these parentheses for the same reason.
    - `if (x = 5)` assigns 5 and is always true; `if (x == 5)` compares.
 
+   </blockquote>
    </details>
 
 7. **Which combination of the integer variables x, y and z makes the variable a get the value 4 in the following expression?** *[nipu bhai mcq 76]*  
@@ -5052,6 +5272,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) x = 3, y = 4, z = 2.** The nested conditional expression returns the largest of x, y and z. Only in option (a) is the largest value 4.
 
@@ -5082,6 +5303,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Only one of the two branches is evaluated.
    - Largest of two: `max = (a > b) ? a : b;`
 
+   </blockquote>
    </details>
 
 8. **The minimum number of temporary variables needed to swap the contents of two variables is** *[nipu bhai mcq 79]*  
@@ -5094,6 +5316,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 0.** Two variables can be swapped with no temporary variable at all, by using arithmetic (+ and −) or the bitwise XOR operator.
 
@@ -5129,6 +5352,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - If both names point to the same memory location, the XOR trick sets the value to 0, so check `if (&a != &b)` first.
    - In practice the temporary-variable swap is clearer and often just as fast.
 
+   </blockquote>
    </details>
 
 9. **The purpose of the following program fragment** *[nipu bhai mcq 79]*  
@@ -5148,6 +5372,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Exchange (swap) the contents of s and b.** The three statements swap the two integers using addition and subtraction, without a temporary variable.
 
@@ -5181,6 +5406,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The sum `s + b` may overflow if both values are very large.
    - Swapping inside a function needs pointers: `void swap(int *p, int *q)`.
 
+   </blockquote>
    </details>
 
 10. **Let a, b be two positive integers. Which of the following options correctly relates / and %?** *[nipu bhai mcq 81]*  
@@ -5193,6 +5419,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) a = (a/b) b + a%b**, that is, `a = (a / b) * b + a % b`. The quotient times the divisor plus the remainder always gives back the original number (the dividend).
 
@@ -5217,6 +5444,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The identity `a == (a/b)*b + a%b` holds for negative numbers too.
    - Dividing by zero with `/` or `%` is undefined behaviour.
 
+   </blockquote>
    </details>
 
 11. **If y is of integer type then the expressions:** *[nipu bhai mcq 81]*  
@@ -5231,6 +5459,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) May or may not yield the same value.** Integer division drops the fraction, so the result depends on whether you multiply by 3 before or after dividing by 9.
 
@@ -5259,6 +5488,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `*`, `/` and `%` have equal precedence and are left-associative.
    - To keep accuracy in integer code, multiply before dividing (watch for overflow).
 
+   </blockquote>
    </details>
 
 12. **The following code fragment:** *[nipu bhai mcq 81]*  
@@ -5277,6 +5507,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Prints 6 or 8 depending on the compiler implementation.** The code changes `y` in one operand of `+` and reads `y` in the other operand, and C does not say which operand is evaluated first.
 
@@ -5306,6 +5537,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Classic undefined examples: `i = i++;`, `a[i] = i++;`, `printf("%d %d", i, i++);`.
    - Safe rewrite: `y *= 2; z = a = y; x = y + z;` always gives 8.
 
+   </blockquote>
    </details>
 
 13. **The expression 5-2-3 5-2 will evaluate to 18, if** *[nipu bhai mcq 81]*  
@@ -5318,6 +5550,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) - is right associative and - has precedence over \*.** The expression is `5 - 2 - 3 * 5 - 2` (the `*` was lost in printing). Under these two rules it groups as `(5 - (2 - 3)) * (5 - 2)`, which is 6 × 3 = 18.
 
@@ -5349,6 +5582,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Right-associative operators in C: assignment (`=`, `+=`, ...), the ternary `?:`, and unary operators (`!`, `~`, `++`, `--`, unary `-`, `*`, `&`, `sizeof`).
    - Parentheses always override precedence and associativity.
 
+   </blockquote>
    </details>
 
 14. **Choose the correct statements:** *[nipu bhai mcq 81]*  
@@ -5361,6 +5595,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0 represents a false condition.** In C, the value 0 means false, and every non-zero value (1, −5, 100 and so on) means true. (The option prints the letter O for the digit 0.)
 
@@ -5387,6 +5622,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A null pointer acts as false in a condition, so `if (ptr)` tests that a pointer is not NULL.
    - `while (1)` is an infinite loop because 1 is always true.
 
+   </blockquote>
    </details>
 
 15. **In C, the operator used to get the address of a variable is** *[nipu bhai mcq clouditorg exam]*  
@@ -5399,6 +5635,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) &.** The unary `&` operator, called the *address-of operator*, gives the memory address of a variable.
 
@@ -5425,6 +5662,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `%p` is the `printf` format specifier for printing an address.
    - `&` cannot be applied to a constant or to a `register` variable.
 
+   </blockquote>
    </details>
 
 16. **The statement printf("%d", 7 ? 0 ? 4 : 9 : 6); prints** *[nipu bhai mcq clouditorg exam]*  
@@ -5437,6 +5675,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 9.** The nested conditional groups as `7 ? (0 ? 4 : 9) : 6`. Since 7 is true, the inner part is chosen, and since 0 is false, the inner part gives 9.
 
@@ -5461,6 +5700,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Its precedence is just above assignment and the comma operator.
    - `x = (a > b) ? a : b;` is the classic one-line maximum.
 
+   </blockquote>
    </details>
 
 17. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
@@ -5476,6 +5716,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1.** `x > y > z` is read as `(x > y) > z`. `30 > 20` gives 1, and then `1 > 0` also gives 1.
 
@@ -5501,6 +5742,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Classic trap: `x = 5, y = 3, z = 1` gives `(5 > 3) > 1` = `1 > 1` = **0**.
    - Precedence order: relational (`< > <= >=`) is higher than equality (`== !=`).
 
+   </blockquote>
    </details>
 
 18. **What does this fragment print?** *[nipu bhai mcq clouditorg exam]*  
@@ -5517,6 +5759,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 0.** `k` is -7, which is non-zero (true), so `!k` is 0. Then `0 < 0` is false, and C prints false as 0.
 
@@ -5540,6 +5783,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `!!x` turns any value into 0 or 1.
    - Unary operators (`!`, `~`, `++`, `--`, unary `-`, `sizeof`) bind tighter than all binary operators.
 
+   </blockquote>
    </details>
 
 19. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -5557,6 +5801,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0 0 1 3 1.** All three `&&` parts run, the `&&` chain ends false, so `||` also runs `l++`, which makes `m` = 1.
 
@@ -5582,6 +5827,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The result of `&&` / `||` is always 0 or 1, not the operand's value.
    - Side effects (`++`, function calls) on the skipped side never happen.
 
+   </blockquote>
    </details>
 
 20. **In what order are the functions called?** *[nipu bhai mcq clouditorg exam]*  
@@ -5597,6 +5843,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The order may vary from compiler to compiler.** C does not say which operand of `*` or `+` is evaluated first, so `f1`, `f2` and `f3` may be called in any order.
 
@@ -5616,6 +5863,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The order of evaluating function arguments, as in `printf("%d %d", i++, i++)`, is also unspecified; modifying `i` twice there is undefined behaviour.
    - To force an order, call the functions in separate statements and store the results in variables.
 
+   </blockquote>
    </details>
 
 21. **If a = 9, b = 5 and c = 3, the expression (a - a / b \* b % c) > a % b % c evaluates to** *[nipu bhai mcq clouditorg exam]*  
@@ -5628,6 +5876,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) true.** The left side works out to 7 and the right side to 1, and `7 > 1` is true (C gives the value 1).
 
@@ -5658,6 +5907,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `* / %` are evaluated before `+ -`; relational operators come after both.
    - A true comparison prints as 1 with `%d`.
 
+   </blockquote>
    </details>
 
 22. **What is printed?** *[nipu bhai mcq clouditorg exam]*  
@@ -5674,6 +5924,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 6.** The compiler reads `a+++b` as `(a++) + b`, which is `4 + 2 = 6`. After the statement, `a` becomes 5.
 
@@ -5701,6 +5952,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Add spaces to make your meaning clear: `a + ++b`.
    - `x++` returns the old value; `++x` returns the new value.
 
+   </blockquote>
    </details>
 
 23. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -5718,6 +5970,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) -2 2 0 1.** `&&` binds tighter than `||`, so this is `(++i && j) || ++k`. The left side is true, so `||` skips `++k`, and `m` = 1.
 
@@ -5742,6 +5995,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Any non-zero value, including negative numbers, is true.
    - The result of a logical operator is always exactly 0 or 1.
 
+   </blockquote>
    </details>
 
 24. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
@@ -5758,6 +6012,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Compiler error.** The tokenizer splits `i+++++i` into `i ++ ++ + i`, which means `(i++)++ + i`. The second `++` is applied to `i++`, which is not an lvalue, so compilation fails.
 
@@ -5782,6 +6037,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `++` and `--` need an lvalue: `5++`, `(a+b)++` and `(i++)++` are all errors.
    - Modifying the same variable twice between sequence points (`i++ + ++i`) is undefined behaviour.
 
+   </blockquote>
    </details>
 
 25. **What does the 'sizeof' operator return?** *[nipu bhai mcq clouditorg exam]*  
@@ -5794,6 +6050,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Size of variable in bytes.** `sizeof` tells how many **bytes** of memory a variable, expression or data type takes.
 
@@ -5816,6 +6073,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The expression inside `sizeof` is not evaluated: `sizeof(i++)` does not change `i`.
    - For an array declared in the same scope, `sizeof(arr)/sizeof(arr[0])` gives the number of elements.
 
+   </blockquote>
    </details>
 
 26. **What is the result of 5 & 3 in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -5828,6 +6086,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1.** In binary, 5 is `101` and 3 is `011`. Bitwise AND keeps a 1 only where both numbers have a 1, which gives `001` = 1.
 
@@ -5858,6 +6117,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `x & 1` is 1 when `x` is odd: a quick odd/even test.
 
+   </blockquote>
    </details>
 
 27. **Which operator has the highest precedence?** *[nipu bhai mcq clouditorg exam]*  
@@ -5870,6 +6130,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ().** Parentheses, used for function calls and for grouping, sit at the very top of the C precedence table, above `==`, `&&` and `||`.
 
@@ -5899,6 +6160,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    | Assignment | `= += -=` ... | right to left |
    | Comma | `,` | left to right |
 
+   </blockquote>
    </details>
 
 28. **What is the result of printf('%d', 5 > 3 ? 1 : 0);** *[nipu bhai mcq clouditorg exam]*  
@@ -5911,6 +6173,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1.** The condition `5 > 3` is true, so the conditional operator picks its second operand, 1.
 
@@ -5933,6 +6196,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Its precedence is just above assignment, and it has a sequence point after the condition.
    - Classic use: `max = (a > b) ? a : b;`
 
+   </blockquote>
    </details>
 
 29. **What is the output: int x=5; int y= x---2; printf('%d', y);** *[nipu bhai mcq clouditorg exam]*  
@@ -5945,6 +6209,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 3.** `x---2` is read as `(x--) - 2`. Post-decrement gives the old value 5, so `y = 5 - 2 = 3`, and then `x` becomes 4.
 
@@ -5971,6 +6236,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `a+++++b` is a compile error, because it becomes `(a++)++ + b`.
    - `x--` uses then decreases; `--x` decreases then uses.
 
+   </blockquote>
    </details>
 
 30. **Which of these is a logical operator?** *[nipu bhai mcq clouditorg exam]*  
@@ -5983,6 +6249,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) &&.** `&&` is the *logical AND* operator. It treats each operand as simply true or false and gives 1 or 0.
 
@@ -6011,6 +6278,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Only the logical ones short-circuit.
    - Logical results are always 0 or 1.
 
+   </blockquote>
    </details>
 
 31. **Output of code with a=b=c=10; then a=b=c=50; printf("%d", a);** *[nipu bhai mcq clouditorg exam]*  
@@ -6023,6 +6291,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 50.** The second chained assignment `a = b = c = 50` gives all three variables the value 50, so `printf` prints 50.
 
@@ -6051,6 +6320,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `int a = b = c = 10;` is an error if `b` and `c` are not declared before; chain assignment does not declare variables.
    - `if (x = 5)` assigns, and the condition is then always true. Use `==` to compare.
 
+   </blockquote>
    </details>
 
 32. **Which operator is used to perform a bitwise AND operation in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -6063,6 +6333,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) &.** A single ampersand `&` between two integers performs bitwise AND, bit by bit.
 
@@ -6082,6 +6353,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `x & (x - 1)` clears the lowest set bit; it is 0 when `x` is a power of 2.
    - Masking: `x & 0xFF` keeps only the lowest 8 bits.
 
+   </blockquote>
    </details>
 
 33. **What does the sizeof operator do in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -6094,6 +6366,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Returns the size of a variable type in bytes.** `sizeof` gives the number of bytes a type, variable or expression occupies in memory.
 
@@ -6117,6 +6390,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The operand is not evaluated: `sizeof(x++)` leaves `x` unchanged.
    - An array passed to a function becomes a pointer, so `sizeof` inside the function gives the pointer size (4 or 8), not the array size.
 
+   </blockquote>
    </details>
 
 34. **The statement printf("%d", 4 ? 0 ? 3 : 8 : 5); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -6129,6 +6403,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 8.** The expression groups as `4 ? (0 ? 3 : 8) : 5`. Since 4 is true, the inner part is chosen, and because 0 is false, the inner part gives 8.
 
@@ -6153,6 +6428,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Only the selected branch is evaluated, so side effects in the other branch do not happen.
    - Nested ternary is like `if (4) { if (0) 3; else 8; } else 5;`.
 
+   </blockquote>
    </details>
 
 35. **#define SQ(x) x\*x What is printed by printf("%d", SQ(4+1));** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -6165,6 +6441,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 9.** The preprocessor pastes the text `4+1` in place of `x`, giving `4+1*4+1`. Multiplication runs first: `4 + 4 + 1 = 9`.
 
@@ -6190,6 +6467,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Macro arguments with side effects are evaluated more than once: `SQ(i++)` changes `i` twice (undefined behaviour).
    - Prefer an inline function when you need type checking and single evaluation.
 
+   </blockquote>
    </details>
 
 36. **The statement printf("%d", 0 ? 5 : 3 ? 9 : 1); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -6202,6 +6480,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 9.** The conditional operator is right-associative, so the expression is `0 ? 5 : (3 ? 9 : 1)`. 0 is false, so we go to `3 ? 9 : 1`; 3 is true, so the result is 9.
 
@@ -6233,6 +6512,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `4 ? 0 ? 3 : 8 : 5` is `4 ? (0 ? 3 : 8) : 5` = 8.
    - Only the chosen branch is evaluated.
 
+   </blockquote>
    </details>
 
 37. **#define MUL(a,b) a\*b int x = 4; printf("%d", MUL(x+2, x+3)); What is printed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -6245,6 +6525,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 15.** The macro is pure text replacement, so `MUL(x+2, x+3)` becomes `x+2*x+3`. With `x = 4` that is `4 + 8 + 3 = 15`.
 
@@ -6272,6 +6553,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The preprocessor runs before compilation and does no type checking.
    - Macros can be faster than functions (no call overhead), but they are harder to debug.
 
+   </blockquote>
    </details>
 
 38. **What does printf("%d", x > y > z); print for x = 5, y = 3, z = 1?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -6284,6 +6566,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 0.** `x > y > z` means `(x > y) > z`. `5 > 3` is 1, and then `1 > 1` is false, so the result is 0.
 
@@ -6306,6 +6589,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `a == b == c` works the same way: `(a == b) == c`. For `a = b = c = 5` it gives `1 == 5` = 0.
    - Relational operators (`< > <= >=`) have higher precedence than equality (`== !=`).
 
+   </blockquote>
    </details>
 
 39. **What is the output of printf("%d", 12 & 10 | 3);** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -6318,6 +6602,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 11.** `&` has higher precedence than `|`, so the expression is `(12 & 10) | 3` = `8 | 3` = 11.
 
@@ -6343,6 +6628,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - All three binary bitwise operators (`& ^ |`) are lower than `==` and `!=`. So `x & 1 == 0` means `x & (1 == 0)`, a classic bug; write `(x & 1) == 0`.
    - `a | b` is never smaller than `a` or `b`; `a & b` is never larger than either (for non-negative values).
 
+   </blockquote>
    </details>
 
 40. **Which of the following is allowed in a C Arithmetic instruction** *[nipu bhai mcq 719]*  
@@ -6355,6 +6641,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ().** In a C arithmetic statement, only ordinary round brackets `( )` may be used to group parts of the expression.
 
@@ -6375,6 +6662,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The `*` must be written: `2a` is an error; write `2 * a`.
    - Integer division drops the fraction: `5 / 2` is 2, while `5.0 / 2` is 2.5.
 
+   </blockquote>
    </details>
 
 41. **Which of the following shows the correct hierarchy of arithmetic operations in C** *[nipu bhai mcq 720]*  
@@ -6387,6 +6675,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) \* / + –.** Multiplication and division are done first, and addition and subtraction after them.
 
@@ -6408,6 +6697,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `2 + 3 * 4` = 14; `(2 + 3) * 4` = 20.
    - Unary minus (as in `-a`) is higher than all binary arithmetic operators.
 
+   </blockquote>
    </details>
 
 42. **Bitwise operators can operate upon?** *[nipu bhai mcq 721]*  
@@ -6420,6 +6710,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ints and chars.** Bitwise operators work on the individual bits of *integer types*, and `char` is a small integer type, so `int` and `char` are allowed.
 
@@ -6443,6 +6734,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `x << n` is `x * 2^n`, and `x >> n` is `x / 2^n` for non-negative `x`.
    - `ch | 32` makes an ASCII letter lowercase; `ch & ~32` makes it uppercase.
 
+   </blockquote>
    </details>
 
 ## Data Types & Variables (42)
@@ -6457,6 +6749,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Variable names cannot start with a digit.** A C identifier must begin with a letter or an underscore `_`; a digit can only appear after the first character.
 
@@ -6479,6 +6772,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - C has 32 keywords in C89 (C99 added 5 more, C11 added 7).
    - Names starting with `_` followed by a capital letter, or with `__`, are reserved for the implementation.
 
+   </blockquote>
    </details>
 
 2. **How many bits are absolutely necessary to store an ASCII character?** *[nipu bhai mcq 33]*  
@@ -6491,6 +6785,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 7.** Standard ASCII defines exactly 128 characters (codes 0 to 127), and $2^7 = 128$, so 7 bits are enough.
 
@@ -6512,6 +6807,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Saving 1 bit of 8 means a 12.5% storage reduction.
    - In C, `char` is 1 byte (usually 8 bits); `CHAR_BIT` in `<limits.h>` gives the exact number.
 
+   </blockquote>
    </details>
 
 3. **If 7 bits are used to store a character, the percentage reduction of needed storage will be** *[nipu bhai mcq 33]*  
@@ -6524,6 +6820,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 12.5.** Storing a character in 7 bits instead of the usual 8 bits saves 1 bit out of 8, and $1/8 = 0.125 = 12.5\%$.
 
@@ -6545,6 +6842,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - 7-bit vs 8-bit: 12.5% saving. 8 bits is 14.29% **more** than 7 bits (1/7), a common trap.
    - n bits give $2^n$ codes: 7 bits = 128 (ASCII), 8 bits = 256 (extended ASCII), 16 bits = 65,536.
 
+   </blockquote>
    </details>
 
 4. **Choose the correct comments: In a bit-field** *[nipu bhai mcq 33]*  
@@ -6557,6 +6855,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A field can be un-named.** Option (b) is also true, but only for an unnamed field; the book key lists both (a) and (b).
 
@@ -6585,6 +6884,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Arrays of bit-fields and pointers to bit-fields are not allowed.
    - Allowed types: `int`, `signed int`, `unsigned int` and `_Bool` (others are implementation-defined).
 
+   </blockquote>
    </details>
 
 5. **The declaration : int x: 4; means** *[nipu bhai mcq 33]*  
@@ -6597,6 +6897,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) x is a four-bit integer.** The `: 4` after a structure member makes it a *bit-field* that uses only 4 bits of storage.
 
@@ -6623,6 +6924,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - You cannot take the address (`&`) of a bit-field, and you cannot make an array of bit-fields.
    - Whether a plain `int` bit-field is signed or unsigned is implementation-defined, so use `unsigned int` for safety.
 
+   </blockquote>
    </details>
 
 6. **Bit-fields will be accommodated in a word** *[nipu bhai mcq 33]*  
@@ -6635,6 +6937,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) In a way that depends on the implementation.** The C standard does not fix the order of bit-fields inside a storage word; each compiler decides it.
 
@@ -6652,6 +6955,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - An unnamed field of width 0 (`int : 0;`) forces the next bit-field to start in a new storage unit.
    - `sizeof` cannot be applied to a bit-field, and `&` cannot be applied to it.
 
+   </blockquote>
    </details>
 
 7. **Choose the correct statements:** *[nipu bhai mcq 43]*  
@@ -6664,6 +6968,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (b) and (c).** *Coercion* is the automatic (implicit) type conversion done by the compiler, and *casting* is the explicit conversion written by the programmer.
 
@@ -6693,6 +6998,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In mixed arithmetic the smaller type is promoted toward the larger: `char`/`short` → `int` → `long` → `float` → `double`.
    - A cast to a smaller type can lose data, e.g. `(int)3.9` gives `3` (the fraction is cut off, not rounded).
 
+   </blockquote>
    </details>
 
 8. **Choose the correct statements:** *[nipu bhai mcq 66]*  
@@ -6705,6 +7011,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Enum values are just named integer constants, so enum variables can be assigned and compared, and enums make code clearer without adding new power to C.
 
@@ -6733,6 +7040,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Enum constants have type `int` in C.
    - Two enums in the same scope cannot reuse the same constant name.
 
+   </blockquote>
    </details>
 
 9. **The declaration** *[nipu bhai mcq 66]*  
@@ -6751,6 +7059,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) jessore and natore.** `jessore` gets 1 automatically (it follows `barisal = 0`), and `natore` is set to 1 by hand.
 
@@ -6783,6 +7092,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - After an explicit value, counting restarts from that value: `enum { a = 3, b = 2, c };` gives a = 3, b = 2, c = 3.
    - Duplicate values are legal; duplicate names are not.
 
+   </blockquote>
    </details>
 
 10. **Bit field** *[nipu bhai mcq 69]*  
@@ -6795,6 +7105,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Is a member of a structure whose size is specified in terms of bits.** A bit-field is one member of a `struct` (or `union`) with a width given in bits.
 
@@ -6823,6 +7134,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Width 0 (`unsigned : 0;`) forces the next field to start in a new storage unit.
    - The order of fields in memory is implementation-defined.
 
+   </blockquote>
    </details>
 
 11. **Which of the following are not keywords in C?** *[nipu bhai mcq 78]*  
@@ -6835,6 +7147,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a), (b) and (c) are all non-keywords; the printed key keeps (a).** None of `printf`, `main` or `IF` is a keyword in C.
 
@@ -6854,6 +7167,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `include` and `define` are preprocessor directive names, not keywords.
    - `sizeof` **is** a keyword (it is an operator, not a function).
 
+   </blockquote>
    </details>
 
 12. **If integer needs two bytes of storage, then maximum value of an unsigned integer is** *[nipu bhai mcq 79]*  
@@ -6866,6 +7180,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) $2^{16} - 1$.** A 2-byte unsigned integer has 16 bits, and all of them store the value, so the largest value is $2^{16} - 1 = 65535$.
 
@@ -6893,6 +7208,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - The values are in `<limits.h>`: `UINT_MAX`, `INT_MAX`, `INT_MIN`.
 
+   </blockquote>
    </details>
 
 13. **If integer needs two bytes of storage, then maximum value of a signed integer is** *[nipu bhai mcq 79]*  
@@ -6905,6 +7221,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) $2^{15} - 1$.** In a 16-bit signed integer one bit holds the sign, so only 15 bits are left for the size of the number, giving a maximum of $2^{15} - 1 = 32767$.
 
@@ -6927,6 +7244,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - 32767 + 1 in a 16-bit signed int is overflow (undefined behaviour in C); on most machines it wraps to -32768.
    - 16-bit int was common on old Turbo C (DOS) compilers; modern compilers use a 32-bit int.
 
+   </blockquote>
    </details>
 
 14. **Choose the false statements:** *[nipu bhai mcq 80]*  
@@ -6939,6 +7257,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the four statements is false.** All four statements about C identifiers are true, so there is nothing to choose.
 
@@ -6964,6 +7283,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Names that start with `_` + capital letter, or with two underscores, are reserved for the compiler and library, so avoid them in your own code.
    - Old C89 guaranteed only 6 significant characters for external names; C99 raised it to 31.
 
+   </blockquote>
    </details>
 
 15. **int i = 5; is a statement in a C program. Which of the following are true?** *[nipu bhai mcq 80]*  
@@ -6976,6 +7296,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) and (c) are both true; the printed key keeps (a).** During one run `i` keeps one address while its value can change, and a new run (or a new call of the function) may put `i` at a different address.
 
@@ -6995,6 +7316,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Local (auto) variables live on the stack and are created fresh on each call.
    - Global and `static` variables keep one address for the whole run.
 
+   </blockquote>
    </details>
 
 16. **What is the sizeof(char) in a 32-bit C compiler?** *[nipu bhai mcq 87]*  
@@ -7007,6 +7329,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 Byte.** The C standard defines `sizeof(char)` to be exactly 1 on every compiler, 16-bit, 32-bit or 64-bit.
 
@@ -7032,6 +7355,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `sizeof` returns a value of type `size_t` and is a keyword, not a function.
    - `sizeof('A')` in C is `sizeof(int)` (usually 4), because a character constant has type `int` in C.
 
+   </blockquote>
    </details>
 
 17. **What will be the output of the following C code?** *[nipu bhai mcq 87]*  
@@ -7055,6 +7379,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) -128.** 128 does not fit in a signed char (range -128 to 127), so on normal two's-complement compilers it wraps around to -128.
 
@@ -7083,6 +7408,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - For `unsigned char`, out-of-range values are reduced modulo 256 by rule: `unsigned char u = 256;` gives 0.
    - Whether plain `char` is signed or unsigned is implementation-defined (signed on x86 GCC).
 
+   </blockquote>
    </details>
 
 18. **On a typical 64-bit platform (char=1, int=4, double=8 bytes with natural alignment), what is the size of struct S { char a; double b; int c; }?** *[nipu bhai mcq clouditorg exam]*  
@@ -7095,6 +7421,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 24 bytes.** The compiler adds 7 padding bytes before `b` and 4 padding bytes at the end, so 1 + 7 + 8 + 4 + 4 = 24.
 
@@ -7129,6 +7456,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `#pragma pack(1)` or `__attribute__((packed))` removes padding (size becomes 13 here).
    - A `union`'s size is the size of its largest member (plus any tail padding).
 
+   </blockquote>
    </details>
 
 19. **How many keywords are there in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -7141,6 +7469,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 32.** The original ANSI C standard (C89/C90), which exam questions follow, has 32 keywords.
 
@@ -7167,6 +7496,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `printf`, `main`, `include`, `define` are **not** keywords.
    - For comparison: C++ has many more keywords (over 60 in C++98); Java has around 50.
 
+   </blockquote>
    </details>
 
 20. **What does the following declaration define?** *[nipu bhai mcq clouditorg exam]*  
@@ -7183,6 +7513,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) men and women as 100-element floating-point arrays.** `typedef float ht[100];` makes `ht` a new name for the type "array of 100 floats", so every variable declared with `ht` is such an array.
 
@@ -7209,6 +7540,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `typedef` is handled by the compiler; `#define` is plain text replacement by the preprocessor.
    - `typedef` is a storage-class specifier keyword in C.
 
+   </blockquote>
    </details>
 
 21. **Which of the following is an invalid character constant?** *[nipu bhai mcq clouditorg exam]*  
@@ -7221,6 +7553,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) '/n'.** It uses a forward slash, so it is not an escape sequence; it is two separate characters inside single quotes, which is not a valid single character constant.
 
@@ -7249,6 +7582,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A character constant has type `int` in C, so `sizeof('a')` is usually 4.
    - A string literal uses double quotes and ends with a hidden `'\0'`.
 
+   </blockquote>
    </details>
 
 22. **What is the output? (Assume a 4-byte int and an 8-byte double)** *[nipu bhai mcq clouditorg exam]*  
@@ -7266,6 +7600,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8 4 2.** `2.5` is a `double` (8 bytes), `2` is an `int` (4 bytes), and `"A"` is a char array holding `'A'` and the terminating `'\0'` (2 bytes).
 
@@ -7297,6 +7632,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `strlen("A")` is 1 (it does not count `'\0'`), but `sizeof("A")` is 2.
    - `sizeof` returns `size_t`; the correct format specifier is `%zu`. Using `%d` works on most compilers but is technically wrong.
 
+   </blockquote>
    </details>
 
 23. **By default, a real (floating-point) constant such as 3.14 in C is treated as** *[nipu bhai mcq clouditorg exam]*  
@@ -7309,6 +7645,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) double.** In C, a floating-point constant written without a suffix, like `3.14`, has type `double`.
 
@@ -7339,6 +7676,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Classic trap: `float f = 0.1; if (f == 0.1)` is **false**, because `0.1` (double) is more precise than `f` (float).
    - `printf` uses `%f` for both float and double (floats are promoted to double); `scanf` needs `%f` for float and `%lf` for double.
 
+   </blockquote>
    </details>
 
 24. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
@@ -7359,6 +7697,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Compiler error.** C does not allow a structure member to be given a value inside the structure declaration, so `int x = 5;` inside `struct a { ... }` is a syntax error.
 
@@ -7389,6 +7728,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Members are accessed with `.` for a variable and `->` for a pointer.
    - An array or string member cannot be assigned with `=` after declaration; use `strcpy`.
 
+   </blockquote>
    </details>
 
 25. **Which of the following is a valid token in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -7401,6 +7741,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) `+=`.** `+=` is one operator token, even though it is written with two characters. Note that `printf` and `int` are also single tokens; only `main()` is not, because it is three tokens.
 
@@ -7430,6 +7771,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Multi-character operators (`++`, `--`, `==`, `!=`, `<=`, `&&`, `->`, `<<=`) each count as one token.
    - Comments and white space are removed before tokenizing; they are not tokens.
 
+   </blockquote>
    </details>
 
 26. **What is the size of 'int' on a typical 32-bit compiler?** *[nipu bhai mcq clouditorg exam]*  
@@ -7442,6 +7784,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4 bytes.** On a typical 32-bit compiler (GCC, Clang, MSVC) an `int` is 32 bits, which is 4 bytes.
 
@@ -7465,6 +7808,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Use `sizeof(int)` to check the real size on your system.
    - `<stdint.h>` gives fixed-size types such as `int32_t` when the size must be exact.
 
+   </blockquote>
    </details>
 
 27. **Which is a valid string literal?** *[nipu bhai mcq clouditorg exam]*  
@@ -7477,6 +7821,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) "Hello".** A string literal in C is a sequence of characters inside **double quotes**. Note that `"H"` in (d) is also a valid (one-character) string literal; (b) is the intended answer.
 
@@ -7500,6 +7845,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Adjacent string literals are joined at compile time: `"Hel" "lo"` becomes `"Hello"`.
    - Modifying a string literal (e.g. `char *p = "Hi"; p[0] = 'h';`) is undefined behaviour.
 
+   </blockquote>
    </details>
 
 28. **Which of the following is a valid identifier?** *[nipu bhai mcq clouditorg exam]*  
@@ -7512,6 +7858,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) _Auto.** It starts with an underscore, contains only letters after that, and is not a keyword, so it is a valid identifier.
 
@@ -7537,6 +7884,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Valid: `_x`, `total_1`, `Auto`, `AUTO`. Invalid: `1st`, `my-name`, `float`, `a b`, `$x` (the `$` is not standard C).
    - `main` and `printf` are identifiers, not keywords.
 
+   </blockquote>
    </details>
 
 29. **What is the type of 5.0?** *[nipu bhai mcq clouditorg exam]*  
@@ -7549,6 +7897,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) double.** A floating-point constant without a suffix, such as `5.0`, has type `double` in C.
 
@@ -7581,6 +7930,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `5.` and `.5` are also valid double constants; `5e2` (= 500.0) is a double too.
 
+   </blockquote>
    </details>
 
 30. **Which of the following is not a valid escape sequence?** *[nipu bhai mcq clouditorg exam]*  
@@ -7593,6 +7943,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) \s.** C has no escape sequence `\s`; `\n`, `\t` and `\b` are all standard.
 
@@ -7621,6 +7972,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Other made-up escapes that exams use as wrong options: `\s`, `\c`, `\e` (non-standard), `\d`.
 
+   </blockquote>
    </details>
 
 31. **Which of the following is a valid integer constant?** *[nipu bhai mcq clouditorg exam]*  
@@ -7633,6 +7985,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 123.** It is a plain decimal integer; every other option breaks a rule for integer constants.
 
@@ -7658,6 +8011,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Commas and spaces are not allowed: `1,000` and `1 000` are invalid.
    - `0` by itself is technically an octal constant, with value 0.
 
+   </blockquote>
    </details>
 
 32. **Which of the following is a valid C data type?** *[nipu bhai mcq clouditorg exam]*  
@@ -7670,6 +8024,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) float.** `float` is a built-in C data type for single-precision decimal numbers; the other three are not C type names.
 
@@ -7696,6 +8051,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - There is no built-in `string` or `bool` keyword in C89; strings are `char` arrays and `bool` comes from `<stdbool.h>` (C99).
    - Format specifiers: `%d` int, `%c` char, `%f` float, `%lf` double (in `scanf`).
 
+   </blockquote>
    </details>
 
 33. **Which keyword is used to define a constant in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -7708,6 +8064,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) const.** The `const` keyword makes a variable read-only, so its value cannot be changed after it is initialized.
 
@@ -7737,6 +8094,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `enum` constants are a third way to name integer constants.
    - `volatile` is the other type qualifier in C89; it tells the compiler the value may change unexpectedly.
 
+   </blockquote>
    </details>
 
 34. **Correct syntax?** *[nipu bhai mcq clouditorg exam]*  
@@ -7749,6 +8107,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) `int variable_name;`.** The type comes first, then a valid identifier, then a semicolon, and `variable_name` follows all identifier rules.
 
@@ -7772,6 +8131,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Spaces, hyphens, `@`, `#`, `$` and `%` are not allowed in names.
    - Names are case-sensitive: `Sum`, `sum` and `SUM` are three different variables.
 
+   </blockquote>
    </details>
 
 35. **Suppose a C program has the floating constant 2.5. What is the best way to treat it as a float data type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -7784,6 +8144,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.5f.** In C, a floating constant such as `2.5` has type `double` by default. Adding the suffix `f` (or `F`) makes it a `float` constant.
 
@@ -7813,6 +8174,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A cast like `(float)2.5` also gives a float, but the suffix is the clean, standard way.
    - Mixing a double literal in a float expression promotes the whole expression to double.
 
+   </blockquote>
    </details>
 
 36. **On a typical 64-bit platform (char=1, int=4, double=8, natural alignment), the size of struct S { int a; char b; double c; char d; } is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -7825,6 +8187,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 24 bytes.** The compiler adds *padding* bytes so that every member starts at an address that is a multiple of its own size, and it rounds the whole struct up to a multiple of its largest member (8 for `double`).
 
@@ -7852,6 +8215,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `#pragma pack(1)` or `__attribute__((packed))` removes padding (size = sum of members).
    - A `union`'s size is the size of its largest member (plus any end padding).
 
+   </blockquote>
    </details>
 
 37. **Which one is not a reserve keyword in C Language?** *[nipu bhai mcq 725]*  
@@ -7864,6 +8228,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) main.** `main` is not a keyword in C. It is only the name of the function where program execution starts.
 
@@ -7881,6 +8246,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - C99 added `inline`, `restrict`, `_Bool`, `_Complex`, `_Imaginary`.
    - All C keywords are written in lowercase.
 
+   </blockquote>
    </details>
 
 38. **A C variable cannot start with** *[nipu bhai mcq 719], [nipu bhai mcq 720]*  
@@ -7893,6 +8259,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) both (b) and (c).** A C variable name must start with a letter or an underscore, so it can start neither with a digit nor with any special symbol other than `_`.
 
@@ -7922,6 +8289,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - C89 guarantees only the first 31 characters of an internal identifier are significant (63 in C99).
 
+   </blockquote>
    </details>
 
 39. **Which is the right way to declare constant in C?** *[nipu bhai mcq 719]*  
@@ -7934,6 +8302,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) B & C Both.** The `const` qualifier can be written before or after the base type, so `const int var = 10;` and `int const var = 10;` declare exactly the same read-only integer.
 
@@ -7962,6 +8331,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Another way to make a constant is `#define PI 3.14`, which is a preprocessor text replacement with no type.
    - `enum` constants are a third way to name integer constants.
 
+   </blockquote>
    </details>
 
 40. **Which one of the following is not a valid identifier?** *[nipu bhai mcq 720]*  
@@ -7974,6 +8344,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1examveda.** An identifier cannot begin with a digit, and `1examveda` begins with `1`.
 
@@ -7991,6 +8362,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - C is case-sensitive: `Exam`, `exam` and `EXAM` are three different names.
    - Names starting with `_` followed by a capital letter or another `_` (like `_Exam`, `__x`) are reserved for the compiler and library, so avoid them in real programs even though they compile.
 
+   </blockquote>
    </details>
 
 41. **Which of the following is not a correct variable type?** *[nipu bhai mcq 720]*  
@@ -8003,6 +8375,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) real.** C has no data type called `real`. Real (fractional) numbers in C are stored using `float`, `double` or `long double`.
 
@@ -8026,6 +8399,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `sizeof(char)` is always 1.
    - Not C types: `real`, `string`, `boolean` (C99 has `_Bool`, and `bool` via `<stdbool.h>`).
 
+   </blockquote>
    </details>
 
 42. **What is the difference between a declaration and a definition of a variable?** *[nipu bhai mcq 720]*  
@@ -8038,6 +8412,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A definition occurs once, but a declaration may occur many times.** A declaration only announces a name and its type, so it can be repeated; a definition actually creates the variable in memory, so there must be exactly one.
 
@@ -8067,6 +8442,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Every definition is also a declaration, but not every declaration is a definition.
    - `extern` with an initialiser (`extern int a = 5;`) becomes a definition.
 
+   </blockquote>
    </details>
 
 ## Programming Concepts (36)
@@ -8081,6 +8457,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Dennis Ritchie.** Dennis Ritchie created the C language at AT&T Bell Laboratories around 1972, mainly to rewrite the UNIX operating system.
 
@@ -8106,6 +8483,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Standards: ANSI C / C89 (1989), C90, C99, C11, C17, C23.
    - C is called a *middle-level* language because it mixes high-level syntax with low-level features like pointers.
 
+   </blockquote>
    </details>
 
 2. **Which is not true? The scope of a macro definition** *[nipu bhai mcq 34]*  
@@ -8118,6 +8496,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Is the entire program.** A macro is visible only from the line where it is `#define`d to the end of that same source file (or until an `#undef`). It does not cover the entire program.
 
@@ -8139,6 +8518,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `#undef NAME` removes a macro; you can then `#define` it again with a new value.
    - Sharing a macro across files is done by putting it in a header file and including it.
 
+   </blockquote>
    </details>
 
 3. **For C preprocessor, which of the following is/are true?** *[nipu bhai mcq 43]*  
@@ -8156,6 +8536,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** The C preprocessor runs before the actual compilation and handles all `#` directives: macros, file inclusion and conditional compilation.
 
@@ -8185,6 +8566,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Predefined macros: `__FILE__`, `__LINE__`, `__DATE__`, `__TIME__`, `__STDC__`.
    - `#include <file>` searches the system folders; `#include "file"` searches the current folder first.
 
+   </blockquote>
    </details>
 
 4. **Choose the correct statements:** *[nipu bhai mcq 43]*  
@@ -8197,6 +8579,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** All three facts are done by the compiler before the program runs: constant expressions are calculated, adjacent strings are joined, and the size of an ordinary array is fixed.
 
@@ -8222,6 +8605,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Memory from `malloc()`/`calloc()` is allocated at run time; normal arrays get their size at compile time.
    - A `case` label in `switch` must also be a compile-time integer constant.
 
+   </blockquote>
    </details>
 
 5. **The correct matching for the following pairs is** *[nipu bhai mcq 44]*  
@@ -8243,6 +8627,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A-3, B-4, C-2, D-1.** An activation record is created on a subroutine call, the location counter is kept by the assembler, reference counts are a garbage-collection method, and address relocation is done by the linking loader.
 
@@ -8268,6 +8653,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Reference counting cannot free cyclic structures; mark-and-sweep can.
 
+   </blockquote>
    </details>
 
 6. **It is not advisable to use macros instead of functions because** *[nipu bhai mcq 62]*  
@@ -8280,6 +8666,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** A macro is only text replacement done by the preprocessor, so it has no type checking, it makes the code bigger, it cannot call itself recursively, and it has no address that a pointer can hold.
 
@@ -8306,6 +8693,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Arguments with side effects (`SQUARE(i++)`) may be evaluated twice in a macro.
    - C99 `inline` functions give macro-like speed with full type checking.
 
+   </blockquote>
    </details>
 
 7. **Use of macro instead of function is recommended** *[nipu bhai mcq 62]*  
@@ -8318,6 +8706,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) In (a) and (b) above.** A macro is pasted directly into the code, so it removes the cost of a function call. That saves time, and the saving matters most inside a loop where the call would happen again and again.
 
@@ -8336,6 +8725,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Use macros for small, frequently used code; use functions for large or reused logic.
    - Modern compilers often *inline* small functions automatically, giving the same speed benefit safely.
 
+   </blockquote>
    </details>
 
 8. **A file is preferable to an array of structures because** *[nipu bhai mcq 66]*  
@@ -8348,6 +8738,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** A file stays after the program ends, it is kept on disk instead of using main memory, and the operating system provides many tools to work with files.
 
@@ -8365,6 +8756,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Binary I/O for structures: `fwrite(&rec, sizeof(rec), 1, fp)` and `fread(...)`.
    - RAM is *volatile* (data lost when power goes); disk is *non-volatile*.
 
+   </blockquote>
    </details>
 
 9. **In the C language** *[nipu bhai mcq 67]*  
@@ -8377,6 +8769,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The number of activation records between the current activation record and the activation record for main depends on the actual function calling sequence.** This is GATE CS 2002. Each call pushes one new record, so the depth of the stack depends on which functions were called at run time.
 
@@ -8397,6 +8790,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - C has no nested functions, so it needs no access links or displays.
    - Too deep recursion causes *stack overflow*.
 
+   </blockquote>
    </details>
 
 10. **The goal of structured programming is to** *[nipu bhai mcq 68]*  
@@ -8409,6 +8803,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Be able to infer the flow of control from the program text.** This is GATE CS 2004. Structured programming wants the order in which statements run to be clear just by reading the source code.
 
@@ -8430,6 +8825,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Structured languages: C, Pascal, ALGOL; unstructured style: early BASIC, assembly.
    - Benefits: easier to read, test, debug and maintain; supports top-down design.
 
+   </blockquote>
    </details>
 
 11. **If a file is opened in w+ mode then which is not possible?** *[nipu bhai mcq 68]*  
@@ -8442,6 +8838,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Appending is possible.** Mode `"w+"` erases (truncates) the file to zero length when it opens, so the old contents are gone and there is nothing to append to. Reading and writing are both allowed.
 
@@ -8477,6 +8874,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Add `b` for binary files: `"rb"`, `"wb+"`, `"ab"`.
 
+   </blockquote>
    </details>
 
 12. **If a file is opened in r+ mode then** *[nipu bhai mcq 68]*  
@@ -8493,6 +8891,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 and 2 are true.** Mode `"r+"` opens an existing file for both reading and writing, but it does not create a new file. If the file is missing, `fopen()` fails and returns `NULL`.
 
@@ -8521,6 +8920,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Always check `fopen()` for `NULL` before using the file.
    - When switching between reading and writing in `+` modes, call `fseek()`, `fflush()` or `rewind()` in between.
 
+   </blockquote>
    </details>
 
 13. **The contents of a file will be lost if it is opened in** *[nipu bhai mcq 68]*  
@@ -8533,6 +8933,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) w mode and w+ mode.** Opening an existing file in `"w"` or `"w+"` *truncates* it, which means its length is cut to zero and all old contents are lost.
 
@@ -8558,6 +8959,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - To protect data, open in `"a"` instead of `"w"` when you only want to add records.
    - C11 added `"x"` (e.g. `"wx"`), which fails if the file already exists instead of erasing it.
 
+   </blockquote>
    </details>
 
 14. **Which is false about ftell?** *[nipu bhai mcq 69]*  
@@ -8570,6 +8972,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Is meant for checking whether a given file exists or not.** `ftell()` only returns the current position in an open file. It has nothing to do with checking whether a file exists.
 
@@ -8602,6 +9005,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Origins for `fseek`: `SEEK_SET` (0, start), `SEEK_CUR` (1, current), `SEEK_END` (2, end).
 
+   </blockquote>
    </details>
 
 15. **Which of the following is true about fseek function** *[nipu bhai mcq 69]*  
@@ -8614,6 +9018,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It makes the rewind function unnecessary.** `fseek(fp, 0, SEEK_SET)` moves the file position to the beginning, which is exactly what `rewind(fp)` does, so `fseek` can replace `rewind`.
 
@@ -8642,6 +9047,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `ftell(fp)` gives the current position; `fseek` + `ftell` gives the file size.
    - `fseek` is used for *random access* in files (jumping straight to record n with `fseek(fp, n * sizeof(rec), SEEK_SET)`).
 
+   </blockquote>
    </details>
 
 16. **Consider the following statements:** *[nipu bhai mcq 69]*  
@@ -8659,6 +9065,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Finds the square root of 3\*a + 4\*b + 5.** The macro does not put brackets around its parameters, so after text replacement the multiplication binds to the wrong terms.
 
@@ -8684,6 +9091,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Macros substitute text before compilation; they never evaluate arguments first.
    - No space is allowed between a function-like macro's name and its `(`.
 
+   </blockquote>
    </details>
 
 17. **For the previous question, which of the following macro-calls, will find the hypotenuse of a right angled triangle with sides a + 1 and b + 1?** *[nipu bhai mcq 69]*  
@@ -8696,6 +9104,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** With the macro `#define hypotenuse(a, b) sqrt(a*a + b*b);`, none of the given calls computes `sqrt((a+1)² + (b+1)²)`, because the parameters are not bracketed and each argument is pasted in twice.
 
@@ -8714,6 +9123,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Modifying one variable twice between sequence points (e.g. `i = i++ + ++i`) is undefined behaviour.
    - An `inline` function avoids all these macro traps.
 
+   </blockquote>
    </details>
 
 18. **Faster access to non-local variables is achieved using an array of pointers to activation records called a** *[nipu bhai mcq 70]*  
@@ -8726,6 +9136,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Display.** A *display* is an array of pointers in which entry `i` points to the most recent activation record at nesting depth `i`, so a non-local variable can be reached in one step.
 
@@ -8750,6 +9161,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Control link (dynamic link) = pointer to the caller's record.
    - C has no nested functions, so C compilers need neither displays nor access links.
 
+   </blockquote>
    </details>
 
 19. **Match the programming paradigms and languages given in the following table:** *[nipu bhai mcq 76]*  
@@ -8771,6 +9183,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) I-C, II-D, III-B, IV-A.** Fortran 77 and Pascal are imperative, C++/Smalltalk/Java are object-oriented, Lisp is functional, and Prolog is a logic language.
 
@@ -8797,6 +9210,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - *Declarative* paradigms (functional, logic, SQL) say *what* to compute; imperative says *how*.
 
+   </blockquote>
    </details>
 
 20. **Which of the following comments are not true?** *[nipu bhai mcq 78]*  
@@ -8814,6 +9228,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** All four statements are true about the C language itself, so none of them is "not true".
 
@@ -8831,6 +9246,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - I/O, strings, maths and memory functions all come from library headers: `<stdio.h>`, `<string.h>`, `<math.h>`, `<stdlib.h>`.
    - C has 32 keywords in C89; none of them is for input/output.
 
+   </blockquote>
    </details>
 
 21. **Any C program** *[nipu bhai mcq 78]*  
@@ -8843,6 +9259,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Must contain at least one function.** Every complete C program must have the function `main()`, because that is where execution starts. So a C program always has at least one function.
 
@@ -8869,6 +9286,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `main` is not a keyword; it is a user-defined function with a special role.
    - Execution always starts at `main`, no matter where it appears in the file.
 
+   </blockquote>
    </details>
 
 22. **Preprocessing is typically done** *[nipu bhai mcq 79]*  
@@ -8881,6 +9299,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Either before or at the beginning of the compilation process.** Preprocessing is the very first stage of building a C program. It handles every `#` directive before the compiler proper starts translating code.
 
@@ -8905,6 +9324,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Order: preprocessor → compiler → assembler → linker → loader.
    - Macro errors often show up as compiler errors, because the compiler sees only the expanded text.
 
+   </blockquote>
    </details>
 
 23. **Which of the following comments about the preprocessor directive # are correct?** *[nipu bhai mcq 79]*  
@@ -8917,6 +9337,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) It converts the formal argument in the macro definition into a string.** The `#` operator inside a macro body is called the *stringizing operator*. It turns a macro argument into a string literal.
 
@@ -8949,6 +9370,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Adjacent string literals are joined automatically: `"Hello " "World"` → `"Hello World"`.
    - `#` does not macro-expand its argument first; use a two-level macro if you need that.
 
+   </blockquote>
    </details>
 
 24. **In a program constant is defined** *[nipu bhai mcq 79]*  
@@ -8961,6 +9383,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Anywhere, but starting on a new line.** A symbolic constant made with `#define` is a preprocessor directive, and a directive may appear anywhere in the file as long as it starts on its own line.
 
@@ -8990,6 +9413,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `const int MAX = 10;` is a real typed variable; `#define` is plain text replacement with no type.
    - A directive ends at the end of the line; use `\` at the end of a line to continue it.
 
+   </blockquote>
    </details>
 
 25. **Which of the following about conditional compilation is not true?** *[nipu bhai mcq 79]*  
@@ -9007,6 +9431,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 and 2.** Conditional compilation is done by the *preprocessor*, not by the compiler (so 1 is false), and it is about choosing which code to compile, not about setting compiler options (so 2 is false).
 
@@ -9043,6 +9468,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `#if` can only test constant integer expressions known to the preprocessor.
    - Every `#if...` must be closed with `#endif`.
 
+   </blockquote>
    </details>
 
 26. **A common property of logic programming languages and functional languages is** *[nipu bhai mcq 86]*  
@@ -9055,6 +9481,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both are declarative.** Logic languages (like Prolog) and functional languages (like Haskell, Lisp) both describe *what* result is wanted, not the step-by-step *how*, so both are declarative.
 
@@ -9084,6 +9511,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - SQL is also a declarative language.
 
+   </blockquote>
    </details>
 
 27. **Early binding refers to a binding performed at compile time and late binding refers to a binding performed at execution time. Consider the following statements** *[nipu bhai mcq 86]*  
@@ -9102,6 +9530,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Early, late, increase, decrease.** Static scope lets the compiler bind names early; dynamic scope needs late (run-time) binding. Early binding makes programs faster, late binding makes them slower.
 
@@ -9130,6 +9559,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - C, C++, Java, Pascal use static scope; old Lisp and some shell languages use dynamic scope.
 
+   </blockquote>
    </details>
 
 28. **What is meant by ‘a’ in the following C operation?** *[nipu bhai mcq 87]*  
@@ -9146,6 +9576,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Append.** The mode `"a"` in `fopen()` opens a file in *append* mode: whatever you write is added at the end of the file.
 
@@ -9177,6 +9608,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Add `b` for binary files: `"rb"`, `"wb"`, `"ab"`.
    - Always check `if (fp == NULL)` after `fopen()`, and close the file with `fclose(fp)`.
 
+   </blockquote>
    </details>
 
 29. **The (C) preprocessors are specified with _______ symbol.** *[nipu bhai mcq 87]*  
@@ -9189,6 +9621,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) #.** Every C preprocessor directive starts with the `#` (hash) symbol, for example `#include` and `#define`.
 
@@ -9216,6 +9649,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Directives do not end with a semicolon.
    - `<stdio.h>` searches system folders; `"myfile.h"` searches the current folder first.
 
+   </blockquote>
    </details>
 
 30. **Which of the following is a correct comment in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -9228,6 +9662,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) // comment.** In C, `//` starts a single-line comment: everything after it to the end of the line is ignored.
 
@@ -9261,6 +9696,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `/* */` comments cannot be nested in C.
    - Comments are removed before compilation, so they never slow a program down.
 
+   </blockquote>
    </details>
 
 31. **Which of the following is a high-level computer programming language?** *[nipu bhai mcq clouditorg exam]*  
@@ -9273,6 +9709,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) none of the above.** Machine language and assembly language are low-level languages, and "Japan language" is not a programming language, so none of the options is a high-level language.
 
@@ -9301,6 +9738,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - C is often called a "middle-level" language because it is high-level but can also work with memory and bits directly.
 
+   </blockquote>
    </details>
 
 32. **The number of tokens in the following C statement** *[nipu bhai mcq 618], [nipu bhai mcq 619], [nipu bhai mcq 629], [nipu bhai mcq 630]*  
@@ -9315,6 +9753,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10.** The statement `printf("%d, &i = %x", i,&i);` breaks into 10 tokens. The whole string in double quotes counts as just one token.
 
@@ -9349,6 +9788,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Comments and whitespace are removed; they are not tokens.
    - `printf("i = %d, &i = %x", i, &i);` also has 10 tokens.
 
+   </blockquote>
    </details>
 
 33. **Which of the following operations can be performed on the file "NOTES.TXT" using the below code?** *[nipu bhai mcq 726]*  
@@ -9366,6 +9806,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Read and Write.** Mode `"r+"` opens an *existing* file for update, which means you can both read from it and write to it.
 
@@ -9396,6 +9837,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Between a read and a write on an update stream, call `fseek()`, `rewind()` or `fflush()`.
    - `"rb+"` / `"r+b"` is the same mode for binary files.
 
+   </blockquote>
    </details>
 
 34. **What is C Tokens?** *[nipu bhai mcq 721]*  
@@ -9408,6 +9850,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a & b Both.** C tokens are the smallest individual units of a C program, and they are also the basic elements the compiler recognises. Both statements describe the same idea.
 
@@ -9437,6 +9880,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Whitespace and comments are not tokens.
    - ANSI C has 32 keywords.
 
+   </blockquote>
    </details>
 
 35. **Standard ANSI C recognizes ______ number of keywords?** *[nipu bhai mcq 720]*  
@@ -9449,6 +9893,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 32.** Standard ANSI C (C89/C90) has exactly 32 keywords.
 
@@ -9478,6 +9923,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - All C keywords are lowercase; `printf`, `main` and `NULL` are not keywords.
    - `sizeof` is the only keyword that is also an operator.
 
+   </blockquote>
    </details>
 
 36. **C was primarily developed as** *[nipu bhai mcq 719]*  
@@ -9490,6 +9936,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) System programming language.** Dennis Ritchie created C at Bell Labs (1972) to write the UNIX operating system, so it was first built as a system programming language.
 
@@ -9516,6 +9963,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - C is called a "middle-level" language and is the base of C++, Java and C#.
 
+   </blockquote>
    </details>
 
 ## Pointers & Memory Allocation (33)
@@ -9530,6 +9978,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Address is bound to a variable by the compiler.** This is the false statement, because most variables get their real memory address only when the program is loaded or run, not at compile time.
 
@@ -9559,6 +10008,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `&x` gives the address of `x`; `%p` prints it.
 
+   </blockquote>
    </details>
 
 2. **If p is pointer to an integer and t is a pointer to a character then size of (p) will be** *[nipu bhai mcq 58]*  
@@ -9571,6 +10021,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Same as that of sizeof (t).** A pointer stores only an address, and on one machine every data address has the same size, whatever type it points to.
 
@@ -9601,6 +10052,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `p + 1` moves by `sizeof(int)` bytes; `t + 1` moves by 1 byte.
    - Function pointers may differ in size from data pointers on unusual machines, but data pointers are the same size on normal systems.
 
+   </blockquote>
    </details>
 
 3. **Which of the following comments about arrays and pointers is/are true?** *[nipu bhai mcq 58]*  
@@ -9618,6 +10070,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2, 3 and 4.** Arrays and pointers are closely related but not exactly the same, so statement 1 is false. The other three describe how they are used in practice, and (c) is the only option without statement 1.
 
@@ -9649,6 +10102,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `a[i]`, `*(a + i)`, `*(i + a)` and `i[a]` are all the same.
 
+   </blockquote>
    </details>
 
 4. **While sorting a set of names, representing the names as an array of pointers is preferable to representing the name as a two dimensional. array of characters, because** *[nipu bhai mcq 58]*  
@@ -9661,6 +10115,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** An array of pointers saves memory, and sorting only swaps pointers instead of whole strings, so it is faster and easier.
 
@@ -9692,6 +10147,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The same "sort pointers, not records" idea is used for sorting large structures.
    - `argv` in `main(int argc, char *argv[])` is an array of pointers to strings.
 
+   </blockquote>
    </details>
 
 5. **Consider the two declarations:** *[nipu bhai mcq 59]*  
@@ -9710,6 +10166,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) and (b).** In C, a `void *` can be assigned to any object pointer and any object pointer can be assigned to a `void *` without a cast. So `voidPtr = charPtr` and `charPtr = voidPtr` are both legal.
 
@@ -9738,6 +10195,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `malloc()`, `calloc()` and `realloc()` return `void *`.
    - A `NULL` pointer points nowhere; a `void *` points to an unknown type. They are different ideas.
 
+   </blockquote>
    </details>
 
 6. **The declaration int (\*p) [5]; means** *[nipu bhai mcq 59]*  
@@ -9750,6 +10208,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) p is a pointer to a 5 element integer array.** The parentheses make `*p` bind first, so `p` is a pointer, and what it points to is an array of 5 ints.
 
@@ -9784,6 +10243,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Precedence: `()` and `[]` bind tighter than `*`.
 
+   </blockquote>
    </details>
 
 7. **The possible output of printf("%d %d", ptr, ptr + 1); is** *[nipu bhai mcq 59]*  
@@ -9796,6 +10256,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 262 266.** Adding 1 to a pointer moves it forward by the size of the type it points to. With a 4-byte `int`, `ptr + 1` is 4 bytes after `ptr`, so 262 becomes 266.
 
@@ -9830,6 +10291,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `p2 - p1` gives the number of elements between them, not bytes.
    - You can add/subtract an integer to a pointer, and subtract two pointers, but you cannot add or multiply two pointers.
 
+   </blockquote>
    </details>
 
 8. **For the previous problem the function calls change (x); and change (ptr);** *[nipu bhai mcq 60]*  
@@ -9842,6 +10304,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The second call is illegal.** In the book's earlier problem, `change()` is written to take a plain value like `x`, while `ptr` is a pointer. Passing a pointer where a non-pointer is expected is a type mismatch, so `change(ptr)` is the illegal call.
 
@@ -9871,6 +10334,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - If `x` were an array (`int x[5]`) and `ptr = x`, then `change(x)` and `change(ptr)` would pass the same address, because an array name passed to a function becomes a pointer to its first element.
    - C always uses *call by value*; passing a pointer is how C simulates *call by reference*.
 
+   </blockquote>
    </details>
 
 9. **Consider the declaration:** *[nipu bhai mcq 60]*  
@@ -9889,6 +10353,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) first(second);** `first` expects a pointer to a function that takes `(char, float)` and returns `int`. The name `second` alone is such a function, and a function name automatically turns into a pointer to that function.
 
@@ -9915,6 +10380,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `fp('a', 2.5f)` and `(*fp)('a', 2.5f)` both call the function.
    - Function pointers are used for callbacks, e.g. the comparator in `qsort()`.
 
+   </blockquote>
    </details>
 
 10. **A function q that accepts a pointer to a character as argument and returns a pointer to an array c integer can be declared as** *[nipu bhai mcq 61]*  
@@ -9927,6 +10393,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) `int (*q(char *))[]`.** Read it from `q` outward: `q(char *)` is a function taking `char *`, the `*` before it means it returns a pointer, and `[]` with `int` means that pointer points to an array of `int`.
 
@@ -9958,6 +10425,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Functions cannot return arrays or functions, only pointers to them.
 
+   </blockquote>
    </details>
 
 11. **Consider the declaration:** *[nipu bhai mcq 61]*  
@@ -9979,6 +10447,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) An error message.** Here `b` is meant to be a pointer (`int a = 5, *b = &a;`). `a*b` tries to multiply an `int` by a pointer, which C does not allow, so the compiler reports an error.
 
@@ -10009,6 +10478,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - The same symbol `*` means "pointer" in a declaration, "dereference" when used before one operand, and "multiply" between two operands.
 
+   </blockquote>
    </details>
 
 12. **In the previous question, printf("%d", a\*\*b); prints** *[nipu bhai mcq 61]*  
@@ -10021,6 +10491,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 25.** `a**b` is read as `a * (*b)`. Since `b` points to `a`, `*b` is 5, so the result is 5 × 5 = 25.
 
@@ -10047,6 +10518,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `*&a` is `a`; `&*b` is `b`.
    - `**pp` with a double pointer means "value at the address stored at the address in pp".
 
+   </blockquote>
    </details>
 
 13. **a -> b is syntactically correct if** *[nipu bhai mcq 64]*  
@@ -10059,6 +10531,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a is a pointer to a structure in which b is a field.** The arrow operator `->` needs a pointer to a structure (or union) on its left and the name of a member of that structure on its right.
 
@@ -10091,6 +10564,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - In a linked list, `node->next->data` follows two pointers.
    - `->` also works with pointers to unions.
 
+   </blockquote>
    </details>
 
 14. **The following C declarations** *[nipu bhai mcq 67]*  
@@ -10111,6 +10585,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) An array, each element of which is a pointer to a structure of type node.** `struct node *s[10];` declares `s` as an array of 10 elements, and each element is a `struct node *`.
 
@@ -10144,6 +10619,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - This is GATE CS 2000 style; the official answer is (a).
 
+   </blockquote>
    </details>
 
 15. **The most appropriate matching for the following pairs:** *[nipu bhai mcq 67]*  
@@ -10164,6 +10640,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) X - 3, Y - 1, Z - 2.** X loses the only pointer to allocated memory (lost memory / leak), Y uses a pointer after `free()` (dangling pointer), and Z writes through a pointer that was never given an address (uninitialized pointer).
 
@@ -10192,6 +10669,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - This is GATE CS 2000 Q; the official answer is X-3, Y-1, Z-2.
 
+   </blockquote>
    </details>
 
 16. **Heap allocation is required for languages** *[nipu bhai mcq 69]*  
@@ -10204,6 +10682,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) That support dynamic data structures.** Structures such as linked lists and trees grow and shrink at any time and must outlive the function that created them, so their memory must come from a *heap*.
 
@@ -10235,6 +10714,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - FORTRAN 77 needed neither recursion nor heap: all storage was static.
    - Garbage collection (Java, Lisp) reclaims unreachable heap memory automatically.
 
+   </blockquote>
    </details>
 
 17. **Consider the following program in C language:** *[nipu bhai mcq 77]*  
@@ -10259,6 +10739,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) On execution, the value printed is 5 more than the integer value entered.** `pi` holds the address of `i`, so `scanf` stores the typed number straight into `i`.
 
@@ -10296,6 +10777,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `scanf` arguments must be addresses; `printf` arguments are values.
    - For a string, `scanf("%s", str)` needs no `&`, because an array name already gives an address.
 
+   </blockquote>
    </details>
 
 18. **The statements** *[nipu bhai mcq 80]*  
@@ -10312,6 +10794,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) is syntactically and semantically correct.** `int **a;` declares `a` as a *pointer to a pointer to int*, also called a double pointer.
 
@@ -10344,6 +10827,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `*a` = the pointer it points to; `**a` = the final value.
    - Triple pointers (`int ***`) and deeper levels are also legal.
 
+   </blockquote>
    </details>
 
 19. **Consider the following declaration** *[nipu bhai mcq 80]*  
@@ -10365,6 +10849,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Assigns 5 to a.** `c` points to `b`, and `b` points to `a`, so `**c` is just another name for `a`.
 
@@ -10410,6 +10895,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Writing through `*b` or `**c` changes the original variable `a`.
    - The number of `*` used when reading must match the levels of the pointer to reach the final value.
 
+   </blockquote>
    </details>
 
 20. **Pointers are of** *[nipu bhai mcq 80]*  
@@ -10422,6 +10908,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** A pointer is its own kind of type, a *derived* type that holds a memory address. It is not an integer, character or unsigned integer type.
 
@@ -10449,6 +10936,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Allowed pointer arithmetic: pointer + int, pointer − int, pointer − pointer (same array), and comparison. Not allowed: pointer + pointer, pointer × anything.
    - To store an address in an integer type, C provides `intptr_t` / `uintptr_t` in `<stdint.h>`.
 
+   </blockquote>
    </details>
 
 21. **A pointer variable cannot be** *[nipu bhai mcq 80]*  
@@ -10461,6 +10949,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Assigned an integer value.** A pointer must hold an address, so C does not let you assign an ordinary integer (like `p = 100;`) to it. The only integer allowed directly is the constant `0`, which means the null pointer.
 
@@ -10497,6 +10986,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Returning the address of a local variable gives a *dangling pointer*, because the local dies when the function ends.
 
+   </blockquote>
    </details>
 
 22. **What does the following C-statement declare?** *[nipu bhai mcq 86]*  
@@ -10513,6 +11003,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A pointer to a function that takes an integer pointer as argument and returns an integer.** The brackets around `*f` make `f` a pointer first; the rest describes the function it points to.
 
@@ -10555,6 +11046,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Function pointers are used for callbacks, e.g. the comparator passed to `qsort()`.
    - A function name alone (without `()`) gives its address, so `f = square;` and `f = &square;` both work.
 
+   </blockquote>
    </details>
 
 23. **How many number of pointer (\*) does C have against a pointer variable declaration?** *[nipu bhai mcq 87]*  
@@ -10567,6 +11059,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) No limits.** The C language sets no fixed maximum on how many `*` (levels of indirection) a pointer declaration can have; the practical limit is set by the compiler and memory.
 
@@ -10595,6 +11088,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - All levels of data pointers have the same size on one machine.
    - In practice code rarely goes beyond 2 levels (`int **`), e.g. `char **argv`.
 
+   </blockquote>
    </details>
 
 24. **A pointer variable stores** *[nipu bhai mcq clouditorg exam]*  
@@ -10607,6 +11101,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) the address of another variable.** A pointer is a variable whose value is a memory address.
 
@@ -10636,6 +11131,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Wild pointer: declared but never initialised.
    - Dangling pointer: points to memory that was freed or went out of scope.
 
+   </blockquote>
    </details>
 
 25. **What is the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
@@ -10651,6 +11147,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 15.** `p` points to `arr[3]`, so `p[-1]` means one element before it, which is `arr[2]` = 15.
 
@@ -10686,6 +11183,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Pointer − pointer (same array) gives the number of elements between them, e.g. `(arr + 3) - arr` = 3.
    - Going outside the array (before index 0 or after the last element + 1) is undefined behaviour.
 
+   </blockquote>
    </details>
 
 26. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -10703,6 +11201,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Compiler error.** `p` is a pointer to a `const int`, so `++(*p)` tries to change a read-only value, and the compiler rejects it.
 
@@ -10735,6 +11234,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Trick: read right to left — `int *const p` is "p is a const pointer to int".
    - `++*p` and `++(*p)` both increment the pointed value; `*p++` increments the pointer.
 
+   </blockquote>
    </details>
 
 27. **What is true after free(P) is called?** *[nipu bhai mcq clouditorg exam]*  
@@ -10747,6 +11247,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The address P holds is unchanged, but the data at that address is now undefined.** `free(P)` gives the memory back but does not touch the variable `P`.
 
@@ -10782,6 +11283,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Forgetting to `free` causes a **memory leak**.
    - Only free memory that came from `malloc`/`calloc`/`realloc` — never a normal local variable.
 
+   </blockquote>
    </details>
 
 28. **Given int \*A[10], B[10][10]; which of these can be used on the left-hand side of an assignment without a compile-time error?** *[nipu bhai mcq clouditorg exam]*  
@@ -10800,6 +11302,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1, 2 and 4.** `A[2]`, `A[2][3]` and `B[2][3]` are modifiable lvalues; `B[1]` is a whole array, and an array cannot be assigned to.
 
@@ -10833,6 +11336,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `B[1]` decays to `&B[1][0]` (type `int *`) in expressions, but is still not assignable.
    - To copy arrays use a loop or `memcpy`, not `=`. Structs, however, can be assigned with `=`.
 
+   </blockquote>
    </details>
 
 29. **Which operator is used for member selection via pointer?** *[nipu bhai mcq clouditorg exam]*  
@@ -10845,6 +11349,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) ->.** The arrow operator `->` reaches a structure (or union) member through a pointer to that structure.
 
@@ -10882,6 +11387,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `->` is mostly used with dynamic structures such as linked lists: `node->next`.
    - Both operators also work for `union`.
 
+   </blockquote>
    </details>
 
 30. **int a[] = {3, 6, 9, 12, 15}; int \*p = a + 1; printf("%d", \*(p+2) - p[-1]); prints** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -10894,6 +11400,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 9.** `p` points to `a[1]`; `*(p+2)` is `a[3]` = 12 and `p[-1]` is `a[0]` = 3, so the result is 12 − 3 = 9.
 
@@ -10926,6 +11433,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `*p + 2` ≠ `*(p + 2)`: the first adds 2 to the *value*, the second moves the *pointer*.
    - `*p++` reads the current element then moves `p`; `(*p)++` increments the value.
 
+   </blockquote>
    </details>
 
 31. **The ________ memory allocation function modifies the previous allocated space.** *[nipu bhai mcq 721]*  
@@ -10938,6 +11446,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) realloc.** `realloc()` changes the size of a memory block that was already allocated, keeping the old data.
 
@@ -10972,6 +11481,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - `realloc(NULL, size)` acts like `malloc(size)`.
 
+   </blockquote>
    </details>
 
 32. **A pointer is** *[nipu bhai mcq 725]*  
@@ -10984,6 +11494,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A variable that stores address of other variable.** That is the standard definition of a pointer in C.
 
@@ -11012,6 +11523,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Uninitialised pointer = *wild* pointer; pointer to freed memory = *dangling* pointer; pointer with value `NULL` = *null* pointer.
    - `void *` = generic pointer; it must be cast before dereferencing.
 
+   </blockquote>
    </details>
 
 33. **Specify the 2 library functions to dynamically allocate memory?** *[nipu bhai mcq 726]*  
@@ -11024,6 +11536,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) malloc() and calloc().** These are the two standard C library functions that allocate memory at run time.
 
@@ -11058,6 +11571,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `realloc()` resizes, `free()` releases.
    - Memory from these functions stays until `free()` is called; forgetting it causes a memory leak.
 
+   </blockquote>
    </details>
 
 ## Control Statements & Loops (22)
@@ -11072,6 +11586,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Makes debugging difficult.** Free jumps with `goto` make the flow of control hard to follow, so finding and fixing bugs becomes hard.
 
@@ -11098,6 +11613,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - An accepted use of `goto`: leaving several nested loops at once, or jumping to one clean-up/error block.
    - `goto` cannot jump into another function.
 
+   </blockquote>
    </details>
 
 2. **An unrestricted use of the "goto" statement is harmful because** *[nipu bhai mcq 45]*  
@@ -11110,6 +11626,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) It makes it more difficult to verify programs.** Unrestricted jumps destroy the clear structure of the program, so proving that it is correct becomes very hard. (GATE CS 1994.)
 
@@ -11130,6 +11647,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Harm of `goto` = poor readability, hard debugging, hard verification ("spaghetti code").
    - `goto` is still accepted for jumping out of deeply nested loops or to a common error-handling label.
 
+   </blockquote>
    </details>
 
 3. **Which of the following is/are syntactically correct?** *[nipu bhai mcq 45]*  
@@ -11142,6 +11660,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) `for (;;);`** A `for` header must always contain exactly two semicolons; every part between them is optional.
 
@@ -11179,6 +11698,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Other infinite loops: `while (1)` and `do { } while (1);`.
    - A stray `;` after the header, `for (i = 0; i < 5; i++);`, makes the body empty — a common trap.
 
+   </blockquote>
    </details>
 
 4. **In a for loop, if the condition is missing, then, which of the following is true** *[nipu bhai mcq 45]*  
@@ -11191,6 +11711,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) It is assumed to be present and taken to be true and infinite loop can not be avoided by a continue statement.** A missing condition counts as always true, and `continue` only starts the next pass, so it can never end the loop.
 
@@ -11222,6 +11743,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - An empty condition in `for` is allowed; an empty condition in `while ()` is a syntax error.
    - `continue` in a `for` loop jumps to the **update** part; in `while`/`do-while` it jumps to the **condition**.
 
+   </blockquote>
    </details>
 
 5. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
@@ -11239,6 +11761,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) All are correct.** Each of the four statements is a true property of the C `for` loop (when the index is declared before the loop, as in classic C).
 
@@ -11274,6 +11797,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A common bug: `for (i = 0; i < n; i++);` with a semicolon makes the loop body empty.
    - `break` leaves only the innermost loop; `goto` can leave several at once.
 
+   </blockquote>
    </details>
 
 6. **Which of the following comments about for loop are correct?** *[nipu bhai mcq 46]*  
@@ -11291,6 +11815,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) All are correct.** `break` acts like a `goto` to the statement just after the loop, `continue` skips the rest of the current pass, the comma operator gives its right operand's value, and any `for` loop can be rewritten as a `while` loop.
 
@@ -11327,6 +11852,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Comma operator: lowest precedence of all C operators; evaluates left to right; value = last operand.
    - `x = 1, 2;` sets `x` to 1 (because `=` binds tighter), but `x = (1, 2);` sets `x` to 2.
 
+   </blockquote>
    </details>
 
 7. **Consider the following program fragment:** *[nipu bhai mcq 46]*  
@@ -11347,6 +11873,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a > b and b <= c.** In C an `else` belongs to the **nearest** unmatched `if`, so `S2` is the else-part of `if (b > c)`, which is reached only when `a > b`.
 
@@ -11387,6 +11914,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - To attach `else` to the outer `if`, use braces: `if (a > b) { if (b > c) S1; } else S2;`
    - GCC warns with `-Wdangling-else` when braces are missing.
 
+   </blockquote>
    </details>
 
 8. **If switch feature is used, then** *[nipu bhai mcq 46]*  
@@ -11399,6 +11927,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Default case, if used, can be placed anywhere.** `default` is optional, and C allows it before, between or after the `case` labels.
 
@@ -11430,6 +11959,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Without `break`, execution **falls through** to the next label.
    - `break` inside a `switch` leaves the `switch`; `continue` is not allowed in a `switch` unless it is inside a loop.
 
+   </blockquote>
    </details>
 
 9. **Choose the correct statement:** *[nipu bhai mcq 79]*  
@@ -11442,6 +11972,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Use goto when you want to jump out of a nested loop.** `break` leaves only one loop; a single `goto` can leave several nested loops at once.
 
@@ -11480,6 +12011,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Label syntax: `name:` followed by a statement.
    - Main drawbacks: poor readability, hard debugging and verification.
 
+   </blockquote>
    </details>
 
 10. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
@@ -11495,6 +12027,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 15.** The inner loop runs `i` times for each `i` from 0 to 5, so `count` = 0 + 1 + 2 + 3 + 4 + 5 = 15.
 
@@ -11532,6 +12065,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - This is why such nested loops are $O(n^2)$ (e.g. bubble sort, selection sort).
 
+   </blockquote>
    </details>
 
 11. **What will be the output of the following C code?** *[nipu bhai mcq clouditorg exam]*  
@@ -11547,6 +12081,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 51.** `x` grows by 3 until it is no longer less than 50; the first such value is 51.
 
@@ -11583,6 +12118,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `while`: checks first, body may run 0 times. `do-while`: body runs at least once.
    - `x += 3` is short for `x = x + 3`.
 
+   </blockquote>
    </details>
 
 12. **How many times will the loop iterate?** *[nipu bhai mcq clouditorg exam]*  
@@ -11598,6 +12134,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 5.** `i` takes the values 0, 3, 6, 9 and 12; when it becomes 15 the test `i != 15` fails, so the body runs 5 times.
 
@@ -11628,6 +12165,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Using `!=` as a loop test is risky: if the step skips the target value, the loop never ends. `<` is safer.
    - `for (i = 0; i != 15; i += 2)` is an infinite loop (i is always even).
 
+   </blockquote>
    </details>
 
 13. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -11647,6 +12185,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1 2 4 5 6.** `continue` skips the print when `i` is 3, and `break` ends the loop when `i` is 7.
 
@@ -11690,6 +12229,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `continue` cannot be used in a `switch` by itself (only inside a loop); `break` works in both.
    - Trap: in a `while` loop, a `continue` placed before the `i++` line skips the increment and can cause an infinite loop.
 
+   </blockquote>
    </details>
 
 14. **What is the value of j when the loop terminates?** *[nipu bhai mcq clouditorg exam]*  
@@ -11709,6 +12249,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 9.** The loop keeps dividing `i` by `j` and adding 1 to `j` as long as `j` divides `i` exactly. It stops when `i = 1` and `j = 9`.
 
@@ -11737,6 +12278,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - For "value after the loop" questions, make a table of every variable for each pass, and include the final failing check.
    - This exact fragment came in ISRO CSE 2015, with answer 9.
 
+   </blockquote>
    </details>
 
 15. **What does this loop output?** *[nipu bhai mcq clouditorg exam]*  
@@ -11753,6 +12295,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) catratratrat... (forever).** `putchar()` returns the character it prints, and `'a'` is non-zero, so the loop condition is always true.
 
@@ -11781,6 +12324,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The init part runs once; the update part runs after each body, before the next condition check.
    - `for(;;)` with an empty condition is also an infinite loop.
 
+   </blockquote>
    </details>
 
 16. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -11798,6 +12342,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1.** The condition `i++` uses the old value 0 (false) and then makes `i` equal to 1, so the loop ends at once and only the last `printf` prints `1`.
 
@@ -11832,6 +12377,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - The side effect of the condition happens even when the condition is false.
    - With `++i` as the condition here, the value would be 1 (true), and the loop would run forever.
 
+   </blockquote>
    </details>
 
 17. **What is the result?** *[nipu bhai mcq clouditorg exam]*  
@@ -11851,6 +12397,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Compiler error.** A `case` label must be an *integer constant expression* — a value the compiler can work out at compile time. `i` and `j` are variables, so `case i:` and `case j:` do not compile.
 
@@ -11878,6 +12425,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `default` can appear anywhere and is optional.
    - Statements written before the first `case` never run.
 
+   </blockquote>
    </details>
 
 18. **Which of the following is a loop structure in C?** *[nipu bhai mcq clouditorg exam]*  
@@ -11890,6 +12438,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) for.** `for` is a C keyword that builds a loop; `repeat`, `loop` and `iterate` are not C keywords.
 
@@ -11914,6 +12463,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `break` leaves a loop; `continue` jumps to the next pass.
    - `goto` can also make a loop, but it is a jump statement, not a loop statement.
 
+   </blockquote>
    </details>
 
 19. **How many times will the loop iterate?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -11929,6 +12479,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 4.** `i` takes the values 1, 3, 5, 7; when it becomes 9 the condition `i != 9` is false, so the body runs 4 times.
 
@@ -11954,6 +12505,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A `!=` test is risky: if the step jumps over the end value, the loop never ends. `<` or `<=` is safer.
    - Always count the failing check separately — it does not run the body.
 
+   </blockquote>
    </details>
 
 20. **Which statement terminates a loop immediately in C?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -11966,6 +12518,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) break.** `break` ends the nearest enclosing loop (or `switch`) at once, and control moves to the first statement after it.
 
@@ -11999,6 +12552,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - In nested loops, `break` exits only the inner loop.
 
+   </blockquote>
    </details>
 
 21. **How many times does the following loop execute?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
@@ -12014,6 +12568,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 5.** `i` is multiplied by 3 each time: 1, 3, 9, 27, 81. The next value, 243, is greater than 100, so the body runs 5 times.
 
@@ -12040,6 +12595,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `i += k` loops run about $n / k$ times — O(n).
    - If `i` started at 0, `i *= 3` would keep it 0 forever: an infinite loop.
 
+   </blockquote>
    </details>
 
 22. **Which one of the following sentences is true ?** *[nipu bhai mcq 719]*  
@@ -12052,6 +12608,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The body of a do … while loop is executed at least once.** A `do-while` loop runs its body first and checks the condition only after that, so the body always runs one time even when the condition is false from the start.
 
@@ -12083,6 +12640,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - Typical use of `do-while`: menu programs and input checks, where the user must see the prompt at least once.
 
+   </blockquote>
    </details>
 
 ## Storage Classes & Scope (12)
@@ -12097,6 +12655,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Unpredictable.** An automatic (local) variable that is not initialised holds a *garbage value* — whatever bits were left in that memory before — so its value cannot be predicted.
 
@@ -12129,6 +12688,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `auto` is the default storage class for local variables.
    - You cannot take the address (`&`) of a `register` variable.
 
+   </blockquote>
    </details>
 
 2. **If storage class is missing in the array definition, by default it will be taken to be** *[nipu bhai mcq 47]*  
@@ -12141,6 +12701,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Either automatic or external depending on the place of occurrence.** In C the default storage class depends on *where* the definition is written: inside a function it is `auto`, outside all functions it is external (global).
 
@@ -12166,6 +12727,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Global and `static` arrays are filled with 0; `auto` arrays hold garbage.
    - A partly initialised array (`int a[5] = {1};`) has the remaining elements set to 0, even if it is `auto`.
 
+   </blockquote>
    </details>
 
 3. **Choose the false statements:** *[nipu bhai mcq 63]*  
@@ -12178,6 +12740,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** The question asks for the *false* statement, but (a), (b) and (c) are all true, so none of them is false.
 
@@ -12205,6 +12768,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `extern int x = 5;` (with an initializer) counts as a definition.
    - Global variables reduce *modularity* and make code harder to test; prefer passing parameters.
 
+   </blockquote>
    </details>
 
 4. **If a global variable is of storage class static then** *[nipu bhai mcq 66]*  
@@ -12217,6 +12781,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (a) and (b).** A `static` global variable is visible only inside the file where it is defined, and if the whole program is in one file, that restriction changes nothing, so the keyword is unnecessary there.
 
@@ -12243,6 +12808,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - `static` function → can be called only from its own file.
    - Plain global variable / function → external linkage (usable from other files with `extern`).
 
+   </blockquote>
    </details>
 
 5. **Which of the following statements are correct?** *[nipu bhai mcq 67]*  
@@ -12255,6 +12821,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Two local variables may have the same name and scope of a local variable may be a single statement.** Local variables in different functions or blocks can share a name, and a variable declared inside a block (or a `for` header) is visible only in that block or statement.
 
@@ -12281,6 +12848,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - An inner variable with the same name *hides* (shadows) the outer one inside the inner block.
    - Scope is about **where** a name is visible; lifetime (storage duration) is about **how long** it exists.
 
+   </blockquote>
    </details>
 
 6. **The storage class static can be used to** *[nipu bhai mcq 70]*  
@@ -12293,6 +12861,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** The `static` keyword does three jobs in C: it hides a global name inside its file, it keeps a local variable's value between calls, and it makes functions private to a file.
 
@@ -12322,6 +12891,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A `static` variable must be initialised with a constant expression.
    - `static` initialisation happens only once, before the program starts.
 
+   </blockquote>
    </details>
 
 7. **To use extern variable ______** *[nipu bhai mcq 320]*  
@@ -12334,6 +12904,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The source file must be included in the new file.** To use an `extern` variable from another file, the declarations from that source must be made available to (included in or compiled together with) the new file, so the compiler knows the variable exists.
 
@@ -12358,6 +12929,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Compile together: `gcc main.c data.c -o app`.
    - Note: this is the book's (Sanfoundry-style) wording; strictly, you include the *header* with the declaration, not the `.c` file with the definition.
 
+   </blockquote>
    </details>
 
 8. **What does a header file contain for an extern variable?** *[nipu bhai mcq 320]*  
@@ -12370,6 +12942,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Only declaration of variables.** A header file should hold only `extern` declarations of shared variables; the definition (which reserves memory) goes in exactly one `.c` file.
 
@@ -12394,6 +12967,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - *Include guard*: `#ifndef CONFIG_H` / `#define CONFIG_H` / `#endif` stops a header from being pasted twice.
    - One Definition Rule idea: many declarations allowed, only one definition.
 
+   </blockquote>
    </details>
 
 9. **Which of the following results in the allocation of memory for the extern variables?** *[nipu bhai mcq 320]*  
@@ -12406,6 +12980,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Definition.** Memory for an `extern` (global) variable is allocated by its **definition**; a declaration only tells the compiler the variable exists elsewhere.
 
@@ -12429,6 +13004,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Declared but never defined, then used → **linker error** (*undefined reference*).
    - Uninitialised globals go to the *BSS* segment and start at 0; initialised ones go to the *data* segment.
 
+   </blockquote>
    </details>
 
 10. **What is the output?** *[nipu bhai mcq clouditorg exam]*  
@@ -12449,6 +13025,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4321.** `var` is `static`, so it is created and set to 4 only once and keeps its value across every recursive call of `main()`. Each call prints the value and then decreases it, until it reaches 0.
 
@@ -12476,6 +13053,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Recursion with a `static` counter shares one copy across all calls.
    - `main()` can be called recursively in C; in C++ it is not allowed.
 
+   </blockquote>
    </details>
 
 11. **What is the result? (i is not defined anywhere in the program)** *[nipu bhai mcq clouditorg exam]*  
@@ -12495,6 +13073,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Linker error.** `extern int i;` only *declares* `i`, so the compiler accepts the code. But no file *defines* `i`, so when the linker tries to find its memory, it fails with *undefined reference to `i`*.
 
@@ -12522,6 +13101,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - An `extern` declaration that is never used causes no error at all.
    - Missing function body (prototype only, then called) also gives a linker error.
 
+   </blockquote>
    </details>
 
 12. **What does the 'extern' keyword mean?** *[nipu bhai mcq clouditorg exam]*  
@@ -12534,6 +13114,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** `extern` is a storage class specifier that tells the compiler the variable is defined somewhere else (often in another file), and such a variable is a global with external linkage — so all three statements describe it.
 
@@ -12559,6 +13140,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - Functions are `extern` by default.
    - A `static` global cannot be reached from another file with `extern`.
 
+   </blockquote>
    </details>
 
 ## Recursion (5)
@@ -12573,6 +13155,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) They use static allocation for variables.** Old FORTRAN (FORTRAN 77 and earlier) gave every variable of a subprogram one fixed memory location at compile time, so a second, recursive call would overwrite the first call's values.
 
@@ -12595,6 +13178,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    - An *activation record* holds parameters, local variables, return address and saved registers.
 
+   </blockquote>
    </details>
 
 2. **Consider the following C function definition:** *[nipu bhai mcq 44]*  
@@ -12617,6 +13201,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** For some inputs, such as `a = b = c`, the function calls itself with the same arguments forever and never returns, so it does not reliably find the maximum, minimum or middle value.
 
@@ -12650,6 +13235,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A recursive call with unchanged arguments means infinite recursion.
    - Middle of three without sorting: `a + b + c - max - min`.
 
+   </blockquote>
    </details>
 
 3. **The following program:** *[nipu bhai mcq 70]*  
@@ -12668,6 +13254,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Keeps on printing tim.** `main()` calls itself with no stopping condition, so it prints `tim` again and again until the call stack runs out of memory.
 
@@ -12689,6 +13276,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - A loop without a stopping condition, by contrast, can run forever without crashing, because it uses no new stack memory per pass.
    - Every recursive function needs: a base case and a recursive case that moves toward it.
 
+   </blockquote>
    </details>
 
 4. **Every recursive function must have a** *[nipu bhai mcq clouditorg exam]*  
@@ -12701,6 +13289,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) base case.** A *base case* is the condition where the function returns a result directly, without calling itself again. It is what stops the recursion.
 
@@ -12732,6 +13321,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - *Direct* recursion: `f` calls `f`. *Indirect* recursion: `f` calls `g`, `g` calls `f`.
    - Any recursive solution can be written with a loop plus an explicit stack.
 
+   </blockquote>
    </details>
 
 5. **If fact(n) = n x fact(n-1) and fact(0) = 1, then fact(5) is** *[nipu bhai mcq clouditorg exam]*  
@@ -12744,6 +13334,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 120.** Expanding the rule until the base case `fact(0) = 1` gives fact(5) = 5 × 4 × 3 × 2 × 1 × 1 = 120.
 
@@ -12775,4 +13366,5 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    - 13! does not fit in a 32-bit `int` (overflow); use `long long` for larger values.
    - 0! = 1 by definition.
 
+   </blockquote>
    </details>

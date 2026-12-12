@@ -22,6 +22,7 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) To reduce the number of physical servers required.** Virtualization lets one physical server run many *virtual machines*, so a company needs fewer real servers.
 
@@ -40,6 +41,7 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    - Types of virtualization: server, storage, network, desktop, application, data.
    - Virtualization is the base technology that makes cloud computing (IaaS such as AWS EC2) possible.
 
+   </blockquote>
    </details>
 
 2. **In virtualization, what does a hypervisor do?** *[nipu bhai mcq 589]*  
@@ -52,6 +54,7 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Manages and creates virtual machines.** A hypervisor is the software layer that creates, runs and controls virtual machines on a physical computer.
 
@@ -78,6 +81,7 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    - The OS inside a VM is the *guest OS*; the real machine is the *host*.
    - Three modules in the hypervisor reference model: *dispatcher*, *allocator*, *interpreter*.
 
+   </blockquote>
    </details>
 
 ## Cloud Computing Fundamentals (1)
@@ -92,6 +96,7 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Access computing resources over the internet.** Cloud computing means using servers, storage, databases and software that live in a provider's data center, reached over the internet and paid for as you use them.
 
@@ -114,4 +119,5 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    - NIST's five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service (pay-as-you-go).
    - Virtualization is the core technology behind the cloud.
 
+   </blockquote>
    </details>

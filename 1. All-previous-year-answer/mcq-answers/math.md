@@ -36,6 +36,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 35.** Put x = 2 and y = 3 into the expression and follow the order of operations.
 
@@ -56,6 +57,7 @@
    - Useful identities: $(x+y)^2 = x^2 + 2xy + y^2$, $(x-y)^2 = x^2 - 2xy + y^2$, $x^2 - y^2 = (x+y)(x-y)$.
    - With x = 2, y = 3: $(x+y)^2 = 25$, $x^2 + y^2 = 13$, $x^2 - y^2 = -5$.
 
+   </blockquote>
    </details>
 
 2. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 495 (ET: ANZA)]*  
@@ -68,6 +70,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) −5/4.** Since x/y = 1/3, take x = 1 and y = 3. Then (x² + y²)/(x² − y²) = (1 + 9)/(1 − 9) = 10/(−8) = −5/4.
 
@@ -93,6 +96,7 @@
    - *Componendo-dividendo*: if a/b = c/d, then (a + b)/(a − b) = (c + d)/(c − d).
    - Shortcut: plug in the smallest numbers that fit the ratio.
 
+   </blockquote>
    </details>
 
 3. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 495 (ET: ANZA)]*  
@@ -105,6 +109,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 60.** P + C + M = C + 120, so P + M = 120. The average of Physics and Mathematics is 120 ÷ 2 = 60.
 
@@ -130,6 +135,7 @@
    - If one item is removed from a group, new total = old total − that item.
    - Before choosing "cannot be determined", check whether the unknown cancels.
 
+   </blockquote>
    </details>
 
 4. **a - \\\{a - (a + 1)\\\} = ?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -142,6 +148,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) a + 1.** Open the innermost bracket first, then the outer one: a − {a − (a + 1)} = a − {−1} = a + 1.
 
@@ -171,6 +178,7 @@
    | Two minus signs | −(−k) = +k |
    | BODMAS order | Brackets → Of → Division → Multiplication → Addition → Subtraction |
 
+   </blockquote>
    </details>
 
 5. **x² + x + 1 = 0 হলে, x²¹ + 1/x²¹ এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -183,6 +191,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ২.** From x² + x + 1 = 0 we get x³ = 1, so x²¹ = (x³)⁷ = 1 and 1/x²¹ = 1. The sum is 1 + 1 = 2.
 
@@ -212,6 +221,7 @@
    - Shortcut: divide the power by 3. Remainder 0 → answer 2; remainder 1 or 2 → answer −1.
    - Also: 1 + ω + ω² = 0 and ω³ = 1.
 
+   </blockquote>
    </details>
 
 6. **a + b = √3 এবং b = a − 2√3 হলে, a/b এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -224,6 +234,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) −৩.** Solving the two equations gives a = 3√3/2 and b = −√3/2, so a/b = −3.
 
@@ -249,6 +260,7 @@
    - When one value is negative, check the sign of a ratio before choosing.
    - √3 × √3 = 3, and √3/√3 = 1 — surds cancel when they appear in both top and bottom.
 
+   </blockquote>
    </details>
 
 7. **16x² + px + 25 রাশিটি পূর্ণবর্গ হতে হলে p-এর ধনাত্মক মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -261,6 +273,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ৪০.** 16x² + px + 25 is a perfect square only when it equals (4x + 5)² = 16x² + 40x + 25, so p = 40.
 
@@ -285,6 +298,7 @@
    - Test for ax² + bx + c: perfect square ⇔ b² = 4ac.
    - Example: 9x² − 12x + 4 = (3x − 2)² because 12 = 2 × 3 × 2.
 
+   </blockquote>
    </details>
 
 8. **logₐ √2 = 1/6 হলে a-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -297,6 +311,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ৮.** logₐ √2 = 1/6 means a^(1/6) = √2 = 2^(1/2). Raising both sides to the power 6 gives a = 2³ = 8.
 
@@ -327,6 +342,7 @@
 
    - Shortcut: write everything as powers of the same number (here 2), then compare powers.
 
+   </blockquote>
    </details>
 
 9. **যদি x³ − 1 = 0 হয়, তবে x-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -339,6 +355,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ১.** x³ − 1 = 0 means x³ = 1, and the only real number whose cube is 1 is x = 1.
 
@@ -364,6 +381,7 @@
    - A quadratic has no real roots when its discriminant b² − 4ac is negative.
    - Fast check in an MCQ: put each option into the equation and see which one gives 0.
 
+   </blockquote>
    </details>
 
 10. **The average of p, q, and r is 10. If p − q = 2 and pq = 48, what is r?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -376,6 +394,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 16.** The average gives p + q + r = 30. From p − q = 2 and pq = 48 we get p = 8, q = 6, so r = 30 − 14 = 16.
 
@@ -401,6 +420,7 @@
    - When you know a difference and a product, find the sum with the identity above, then solve the two linear equations.
    - If a square root gives ±, use the option list to pick the sign.
 
+   </blockquote>
    </details>
 
 11. **If x − y = 5 and xy = 24, what is x + y?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -413,6 +433,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) ±11.** (x + y)² = (x − y)² + 4xy = 25 + 96 = 121, so x + y = ±11.
 
@@ -441,6 +462,7 @@
 
    - A square root always has two signs (±). Use the wording ("positive", "natural number") to choose one.
 
+   </blockquote>
    </details>
 
 12. **If the roots of x² − px + q = 0 differ by 1, which relation is true?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -453,6 +475,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) p² = 4q + 1.** If the roots are α and β, then α + β = p and αβ = q. Since (α − β)² = (α + β)² − 4αβ, we get 1 = p² − 4q, i.e. p² = 4q + 1.
 
@@ -477,6 +500,7 @@
    - Roots differ by d → p² − 4q = d² (for x² ± px + q = 0).
    - Equal roots → discriminant b² − 4ac = 0.
 
+   </blockquote>
    </details>
 
 13. **If a+b+c=10 and ab+bc+ca=31, find a²+b²+c².** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -489,6 +513,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) a² + b² + c² = 38.** Using (a + b + c)² = a² + b² + c² + 2(ab + bc + ca): 100 = a² + b² + c² + 62, so a² + b² + c² = 38.
 
@@ -514,6 +539,7 @@
    - And ab + bc + ca = [(a + b + c)² − (a² + b² + c²)] ÷ 2.
    - a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca).
 
+   </blockquote>
    </details>
 
 14. **If log x = 2 and log y = 3 then log (x²y) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -526,6 +552,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 7.** log(x²y) = 2·log x + log y = 2 × 2 + 3 = 7.
 
@@ -555,6 +582,7 @@
 
    - Example: log(x³/y) = 3 log x − log y = 6 − 3 = 3 with the same values.
 
+   </blockquote>
    </details>
 
 15. **Given that a + b = 12 and a² + b² = 74. Find the value of (a − b)² ?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -567,6 +595,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4.** (a − b)² = 2(a² + b²) − (a + b)² = 2 × 74 − 12² = 148 − 144 = 4.
 
@@ -590,6 +619,7 @@
    - (a − b)² = 2(a² + b²) − (a + b)².
    - Always check by guessing small whole numbers that fit (here 7 and 5).
 
+   </blockquote>
    </details>
 
 16. **For which value of k does the equation x² - 6x + k = 0 have two equal roots?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -602,6 +632,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 9.** A quadratic has two equal roots when its discriminant is zero: (−6)² − 4 × 1 × k = 36 − 4k = 0, so k = 9.
 
@@ -629,6 +660,7 @@
 
    - Shortcut for x² + bx + k: equal roots when k = (b/2)². Here (6/2)² = 9.
 
+   </blockquote>
    </details>
 
 17. **If a + b = 10 and a² + b² = 58 what is the value of (a - b)² ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -641,6 +673,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 16.** (a − b)² = 2(a² + b²) − (a + b)² = 2 × 58 − 10² = 116 − 100 = 16.
 
@@ -663,6 +696,7 @@
    - ab = [(a + b)² − (a² + b²)] ÷ 2.
    - Quick check: guess two whole numbers with the given sum and test the sum of squares.
 
+   </blockquote>
    </details>
 
 18. **If the difference between the squares of two natural numbers is 15. What is the sum of the squares of the two numbers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -675,6 +709,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 113.** a² − b² = (a + b)(a − b) = 15. Taking a + b = 15 and a − b = 1 gives a = 8, b = 7, so a² + b² = 64 + 49 = 113.
 
@@ -701,6 +736,7 @@
    - So "difference of squares is an odd number k" often means consecutive numbers (k − 1)/2 and (k + 1)/2.
    - List all factor pairs of the difference, then use the options to choose.
 
+   </blockquote>
    </details>
 
 19. **A group of ducks and goats is in a place. The total number of legs is 16 more than twice the total number of heads. How many goats are there?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -713,6 +749,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 8.** Each goat has 2 legs more than "twice its head". Ducks have exactly twice their heads. So the extra 16 legs come only from goats: 16 ÷ 2 = 8 goats.
 
@@ -737,6 +774,7 @@
    - Example: 50 heads and 140 legs → (140 − 100) ÷ 2 = 20 four-legged animals, 30 two-legged ones.
    - If the question says "legs exceed twice the heads by k", the 4-legged count is k/2.
 
+   </blockquote>
    </details>
 
 20. **If x + y = 5 and x – y = 3, what is the value of xy?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
@@ -749,6 +787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4.** 4xy = (x + y)² − (x − y)² = 25 − 9 = 16, so xy = 4.
 
@@ -772,6 +811,7 @@
    - From x + y = S and x − y = D: x = (S + D)/2, y = (S − D)/2.
    - Shortcut: xy = (S² − D²)/4.
 
+   </blockquote>
    </details>
 
 21. **If $2^{(x+3)}$ = 32, what is the value of x?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800], [nipu bhai mcq clouditorg exam]*  
@@ -784,6 +824,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 2.** 32 = 2⁵, so 2^(x+3) = 2⁵. With the same base, the powers must be equal: x + 3 = 5, so x = 2.
 
@@ -814,6 +855,7 @@
 
    - Powers of 2 to know: 2⁵ = 32, 2⁶ = 64, 2⁷ = 128, 2⁸ = 256, 2¹⁰ = 1024.
 
+   </blockquote>
    </details>
 
 22. **If x + y = 12 and xy = 32, what is the value of x² + y²?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -826,6 +868,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 80.** x² + y² = (x + y)² − 2xy = 12² − 2 × 32 = 144 − 64 = 80.
 
@@ -849,12 +892,14 @@
    - x³ + y³ = (x + y)³ − 3xy(x + y) → here 1728 − 1152 = 576.
    - Trap options are usually (x + y)² and 2xy themselves.
 
+   </blockquote>
    </details>
 
 23. **২০ মিটার দৈর্ঘ্যের একটি মেঝেতে কার্পেট বিছাতে ৭৫০০ টাকা খরচ হয়। যদি প্রস্থ ৪ মিটার কম হতো, তাহলে ৬০০০ টাকা খরচ হতো। মেঝেটির প্রস্থ কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: width = 20 metres.** The cost is proportional to the area. The length stays 20 m, so the cost is proportional to the width: 7500 : 6000 = w : (w − 4), which gives w = 20 m.
 
@@ -876,6 +921,7 @@
    - Cost of the removed strip ÷ width of the strip = cost per metre of width.
    - Area of a rectangle = length × width; perimeter = 2(length + width).
 
+   </blockquote>
    </details>
 
 24. **(১১.৯৮ \times ১১.৯৮ + ১১.৯৮ \times X + ০.০২ \times ০.০২) এই রাশিটি একটি নিখুঁত বর্গ হবে যদি X এর মান হয়:** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -888,6 +934,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) ০.২ × ০.২.** The expression is a² + a·X + b² with a = 11.98 and b = 0.02. It is a perfect square when the middle term is 2ab, so X = 2 × 0.02 = 0.04 = 0.2 × 0.2.
 
@@ -912,6 +959,7 @@
    - Similar trick: 7.5 × 7.5 + 2.5 × 2.5 + 2 × 7.5 × 2.5 = (7.5 + 2.5)² = 100.
    - a² − 2ab + b² = (a − b)²; a² − b² = (a + b)(a − b).
 
+   </blockquote>
    </details>
 
 25. **'একটি ধনাত্মক সংখ্যা নির্ণয় কর যা ১৭ যোগ করলে, সংখ্যাটির বিপরীতের ৬০ গুণের সমান হয়'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -924,6 +972,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) ৩.** If the number is x, then x + 17 = 60 × (1/x). This gives x² + 17x − 60 = 0, i.e. (x + 20)(x − 3) = 0. The positive root is x = 3.
 
@@ -949,6 +998,7 @@
    - Always reject a root that breaks the condition ("positive", "natural", "age").
    - MCQ shortcut: put each option into the equation; the first one that balances is the answer.
 
+   </blockquote>
    </details>
 
 26. **In a T-20 cricket match, the number of boundaries scored was twice the number of over boundaries by a team. The team took 22 single runs, no two or three runs and could not score from 38 deliveries. How many runs did the team score?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*, *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 496 (ET: ANZA)]*  
@@ -961,6 +1011,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 302.** Let sixes = s, so fours = 2s. All 120 balls are used: 2s + s + 22 + 38 = 120, so s = 20 and fours = 40. Runs = 4 × 40 + 6 × 20 + 22 = 302.
 
@@ -991,6 +1042,7 @@
    - Run equation: 4 × fours + 6 × sixes + 1 × singles + 2 × twos + 3 × threes = total runs.
    - Build the ball equation first; it gives the unknown count.
 
+   </blockquote>
    </details>
 
 27. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -1003,6 +1055,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ১৮.** a² − b² = (a + b)(a − b). So 108 = (a + b) × 6, which gives a + b = 18.
 
@@ -1027,6 +1080,7 @@
    - Difference = (difference of squares) ÷ (sum).
    - Then a = (sum + difference)/2 and b = (sum − difference)/2.
 
+   </blockquote>
    </details>
 
 28. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
@@ -1039,6 +1093,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 3²¹ — none of the printed options is correct.** Adding the same number three times is the same as multiplying it by 3: 3²⁰ + 3²⁰ + 3²⁰ = 3 × 3²⁰ = 3¹ × 3²⁰ = 3²¹.
 
@@ -1063,6 +1118,7 @@
    - aᵐ × aⁿ = aᵐ⁺ⁿ, (aᵐ)ⁿ = aᵐⁿ, aᵐ + aᵐ = 2aᵐ (powers do NOT add when you add terms).
    - 9ᵏ = (3²)ᵏ = 3²ᵏ.
 
+   </blockquote>
    </details>
 
 29. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -1070,6 +1126,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 9.** (x − y)² = (x + y)² − 4xy = 7² − 4 × 10 = 49 − 40 = 9.
 
@@ -1094,6 +1151,7 @@
 
    - Here x² + y² = 49 − 20 = 29 and x − y = ±3.
 
+   </blockquote>
    </details>
 
 30. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -1107,6 +1165,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) −y.** 32^(x+y) = 16^(x+y) means 2^(5(x+y)) = 2^(4(x+y)). So 5(x + y) = 4(x + y), which forces x + y = 0, i.e. x = −y.
 
@@ -1133,6 +1192,7 @@
    - Any non-zero number to the power 0 is 1.
    - (aᵐ)ⁿ = aᵐⁿ; powers of 2: 16 = 2⁴, 32 = 2⁵, 64 = 2⁶.
 
+   </blockquote>
    </details>
 
 31. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
@@ -1146,6 +1206,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 22 — with a printing issue.** log₄x = 12 gives x = 4¹² = 2²⁴. Then log₂(x/4) = 24 − 2 = 22. As printed, log₂(4/x) = 2 − 24 = −22, which is not an option, so the question clearly intends x/4.
 
@@ -1177,6 +1238,7 @@
 
    - So log₂(4/x) and log₂(x/4) differ only in sign.
 
+   </blockquote>
    </details>
 
 32. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
@@ -1190,6 +1252,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) $2^{32}$.** Adding the same number four times is the same as multiplying it by 4, and 4 is $2^2$.
 
@@ -1218,6 +1281,7 @@
    | $3^n + 3^n + 3^n$ | $3^{n+1}$ |
    | $k$ copies of $k^n$ added | $k^{n+1}$ |
 
+   </blockquote>
    </details>
 
 33. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -1225,6 +1289,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 1.** Write $x^2-4x+5$ as $(x-2)^2+1$. A square is never negative, so the smallest value is $0+1 = 1$, reached at $x = 2$.
 
@@ -1244,6 +1309,7 @@
    - Minimum (or maximum) value $= c - \frac{b^2}{4a} = \frac{4ac-b^2}{4a}$. Here $\frac{20-16}{4} = 1$.
    - If the minimum is above 0, the graph never touches the x-axis, so the equation $x^2-4x+5=0$ has no real roots (discriminant $16-20 = -4 < 0$).
 
+   </blockquote>
    </details>
 
 34. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
@@ -1251,6 +1317,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: $-4$.** First write each root with $i$: $\sqrt{-4} = 2i$. Then $2i \times 2i = 4i^2 = -4$.
 
@@ -1277,6 +1344,7 @@
    - $\sqrt{-a}\times\sqrt{-b} = -\sqrt{ab}$ for positive $a, b$ (for example $\sqrt{-2}\sqrt{-8} = -4$).
    - $\sqrt{-a}\times\sqrt{b} = i\sqrt{ab}$ is fine, because only one number is negative.
 
+   </blockquote>
    </details>
 
 35. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -1289,6 +1357,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Always increasing.** The derivative $f'(x) = 1 - \sin x$ is never negative, so the function never goes down.
 
@@ -1315,6 +1384,7 @@
    - $f(x) = e^x$ and $f(x) = x^3$ are always increasing; $f(x) = e^{-x}$ is always decreasing.
    - $f(x) = x^2$ decreases for $x<0$ and increases for $x>0$.
 
+   </blockquote>
    </details>
 
 36. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -1327,6 +1397,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 2.** The equation gives $\sin^{-1}(x^2-6x+8.5) = \frac{\pi}{6}$, so $x^2-6x+8.5 = \frac{1}{2}$. This gives $x = 2$ or $x = 4$, and only 2 is printed.
 
@@ -1351,6 +1422,7 @@
    - Values to know: $\sin\frac{\pi}{6} = \frac{1}{2}$, $\sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}$, $\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}$, $\sin\frac{\pi}{2} = 1$.
    - Shortcut in MCQs: put each option into the equation; reject any that makes the inside of $\sin^{-1}$ bigger than 1.
 
+   </blockquote>
    </details>
 
 37. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -1363,6 +1435,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 22.** From $\log_4 x = 12$ we get $x = 4^{12} = 2^{24}$. Then $\log_2\frac{x}{4} = \log_2 2^{24} - \log_2 2^2 = 24 - 2 = 22$.
 
@@ -1387,6 +1460,7 @@
    - $\log_{b^k} M = \frac{1}{k}\log_b M$.
    - $\log_b b = 1$, $\log_b 1 = 0$, $b^{\log_b M} = M$.
 
+   </blockquote>
    </details>
 
 38. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -1399,6 +1473,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) +4 (the full answer is $k = \pm 4$).** A matrix is *singular* when its determinant is 0. Here $2k^2 - 32 = 0$, so $k = \pm 4$.
 
@@ -1424,6 +1499,7 @@
    - A matrix with two equal rows (or columns), or a full row of zeros, is always singular.
    - $\det(AB) = \det A \cdot \det B$; $\det(kA) = k^n \det A$ for an $n\times n$ matrix.
 
+   </blockquote>
    </details>
 
 39. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -1436,6 +1512,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 5/12.** Let the fraction be $\frac{n}{d}$. The two conditions give $d = 3n - 3$ and $d = 4n - 8$, so $n = 5$ and $d = 12$.
 
@@ -1460,6 +1537,7 @@
    - Fastest MCQ method: test each option against **both** conditions; only one will pass.
    - "Numerator" is the top number, "denominator" is the bottom number.
 
+   </blockquote>
    </details>
 
 40. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -1472,6 +1550,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) −10.** The scalar (dot) product multiplies matching components and adds them: $5(3) + 1(-4) + (-3)(7) = 15 - 4 - 21 = -10$.
 
@@ -1503,6 +1582,7 @@
    - $\vec a\cdot\vec b = 0$ means the vectors are perpendicular.
    - $\vec a\cdot\vec a = |\vec a|^2$.
 
+   </blockquote>
    </details>
 
 41. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -1515,6 +1595,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) x = 2, y = 3.** It is the only option that satisfies the first equation $5x + 4y = 22$, and it also fits the second equation in its likely original form $3x + 3y = 15$.
 
@@ -1541,6 +1622,7 @@
    - Elimination: multiply the equations so one variable has the same coefficient, then add or subtract.
    - In an MCQ, plugging options into the equations is often the fastest and safest method.
 
+   </blockquote>
    </details>
 
 42. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -1553,6 +1635,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2.5.** Solving gives $x = 5.5$ and $y = -0.5$, so the average is $\frac{5.5 + (-0.5)}{2} = \frac{5}{2} = 2.5$.
 
@@ -1575,6 +1658,7 @@
    - Shortcut: write $3x + 5y = 4(x + y) - (x - y)$. Then $14 = 4(x + y) - 6 \Rightarrow x + y = 5$, average $= 2.5$. No need to find $x$ and $y$ separately.
    - Look for such combinations whenever a question asks for $x + y$, $x - y$ or an average instead of $x$ and $y$.
 
+   </blockquote>
    </details>
 
 43. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -1587,6 +1671,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) $18\sqrt{3}$.** Since $\frac{1}{a} = \sqrt{3} - \sqrt{2}$, we get $a + \frac{1}{a} = 2\sqrt{3}$. Then $a^3 + \frac{1}{a^3} = (2\sqrt3)^3 - 3(2\sqrt3) = 24\sqrt3 - 6\sqrt3 = 18\sqrt3$.
 
@@ -1616,6 +1701,7 @@
 
    - $(\sqrt3 + \sqrt2)(\sqrt3 - \sqrt2) = 1$, so each is the reciprocal of the other. The same holds for $\sqrt{n+1} \pm \sqrt{n}$ and for $2 \pm \sqrt3$.
 
+   </blockquote>
    </details>
 
 44. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -1626,6 +1712,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options.** $a^3 - 7a - 6 = (a+1)(a+2)(a-3)$. Option (a) has $(a-2)$ where it should have $(a+2)$, and option (b) is garbled.
 
@@ -1652,6 +1739,7 @@
    - The product of the three roots of $a^3 + pa^2 + qa + r$ is $-r$: here $(-1)(-2)(3) = 6 = -(-6)$. A quick check of any answer.
    - No $a^2$ term means the roots add to 0: $-1 - 2 + 3 = 0$.
 
+   </blockquote>
    </details>
 
 45. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
@@ -1664,6 +1752,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 80.** The expression factors as $4(x+y)(x+4y)$, so its value is $4 \times 5 \times 4 = 80$.
 
@@ -1685,6 +1774,7 @@
    - $x^2 + (a+b)xy + aby^2 = (x + ay)(x + by)$.
    - Common ones: $x^2 - y^2 = (x+y)(x-y)$; $x^2 + 2xy + y^2 = (x+y)^2$.
 
+   </blockquote>
    </details>
 
 46. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
@@ -1697,6 +1787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4.** By the difference of squares, $a^2 - b^2 = (a+b)(a-b)$, so $20 = 5(a-b)$ and $a - b = 4$.
 
@@ -1721,6 +1812,7 @@
    - $a^2 + b^2 = \frac{(a+b)^2 + (a-b)^2}{2}$
    - $ab = \frac{(a+b)^2 - (a-b)^2}{4}$
 
+   </blockquote>
    </details>
 
 47. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -1733,6 +1825,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 15.** If a polynomial is divisible by $x + 2$, then putting $x = -2$ must give 0. That gives $15 - a = 0$, so $a = 15$.
 
@@ -1759,6 +1852,7 @@
    - Divisor $x + 2$ → put $x = -2$; divisor $2x - 1$ → put $x = \frac{1}{2}$.
    - Sum of coefficients $= f(1)$, so $(x - 1)$ is a factor when the coefficients add to 0.
 
+   </blockquote>
    </details>
 
 48. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -1771,6 +1865,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5.** Let Fred buy $p$ potatoes and $12 - p$ tomatoes. Then $0.24p + 0.76(12 - p) = 6.52$, which gives $p = 5$.
 
@@ -1796,6 +1891,7 @@
    - Two items, total count and total cost known → one unknown is enough: call one count $p$ and the other (total − $p$).
    - The "assume all of one kind" trick (like the chickens-and-rabbits puzzle) solves these in one line.
 
+   </blockquote>
    </details>
 
 49. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -1808,6 +1904,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options.** $4x^4 + 1 = (2x^2 + 2x + 1)(2x^2 - 2x + 1)$. Option (d) is the closest, but its first factor has $3x$ instead of $2x$.
 
@@ -1836,6 +1933,7 @@
    - Same trick: $x^4 + 4 = (x^2 + 2x + 2)(x^2 - 2x + 2)$; $x^4 + x^2 + 1 = (x^2 + x + 1)(x^2 - x + 1)$.
    - To check any factor option fast, substitute an easy value like $x = 1$ into both sides.
 
+   </blockquote>
    </details>
 
 50. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -1848,6 +1946,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) c + f(d − 7).** The first 7 days cost a flat $c$ cents. Every day after day 7 costs $f$ cents, and there are $d - 7$ such days.
 
@@ -1874,6 +1973,7 @@
    - Taxi fare, phone bill and parking fee questions use the same pattern.
    - Always test your formula with small made-up numbers.
 
+   </blockquote>
    </details>
 
 51. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -1886,6 +1986,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) p + 4.** If the numbers are $x$ and $y$ with $xy = p$, then $(x+2)(y+2) = xy + 2(x+y) + 4$. Subtracting twice the sum $2(x+y)$ leaves $p + 4$.
 
@@ -1911,6 +2012,7 @@
    - With equal increase $k$: $(x + k)(y + k) = xy + k(x + y) + k^2$.
    - Plugging in two simple numbers is the quickest way to check an algebra word problem.
 
+   </blockquote>
    </details>
 
 52. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -1923,6 +2025,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) a + b/c.** With positive consecutive integers, $a$ is the biggest whole number and $\frac{b}{c}$ is the only fraction bigger than 1 (bigger number on top, smaller on bottom). So $a + \frac{b}{c}$ wins.
 
@@ -1952,6 +2055,7 @@
    - Consecutive integers: $n, n+1, n+2$. Consecutive even/odd: $n, n+2, n+4$.
    - Test with the smallest easy values (1, 2, 3), but watch for hidden cases like 0 or negatives.
 
+   </blockquote>
    </details>
 
 53. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -1964,6 +2068,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 6%.** Let each item cost $x$. Together they cost $2x$. After the rise they cost $1.10x + 1.02x = 2.12x$. The increase is $0.12x$ on $2x$, which is 6%.
 
@@ -1989,6 +2094,7 @@
    - With **unequal** prices, use a *weighted average*: $\frac{p \cdot A + q \cdot B}{A + B}\%$, where $A, B$ are the original prices.
    - Two successive rises of $p\%$ then $q\%$ on the same item give $p + q + \frac{pq}{100}\%$ (a different situation).
 
+   </blockquote>
    </details>
 
 54. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -2001,6 +2107,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) n(100 − r)/100.** If $r\%$ are 12 or younger, the rest, $(100 - r)\%$, are older than 12. That percentage of $n$ is $\frac{n(100 - r)}{100}$.
 
@@ -2024,6 +2131,7 @@
    - If $r$ were a decimal fraction (0 to 1), the answer would be $n(1 - r)$ instead. Always check which scale the question uses.
    - Plug in easy numbers ($n = 100$, $r = 10$) to test each option.
 
+   </blockquote>
    </details>
 
 55. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -2036,6 +2144,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1/3.** For a number between 0 and 1, every higher power is smaller. $\left(\frac13\right)^3 = \frac{1}{27}$, $\left(\frac13\right)^2 = \frac19$, and $\frac{1}{27} < \frac19 < \frac13$.
 
@@ -2062,6 +2171,7 @@
    - $x < -1$: $x^3 < x < 0 < x^2$.
    - $x = 0$ or $x = 1$: all powers are equal.
 
+   </blockquote>
    </details>
 
 56. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
@@ -2074,6 +2184,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Alternative solution.** In the optimal simplex table, if a **non-basic** variable has $\Delta_j = Z_j - C_j = 0$, bringing it into the basis does not change the value of $Z$. So another corner point gives the same best value: the problem has *alternative (multiple) optimal solutions*.
 
@@ -2101,6 +2212,7 @@
    | A basic variable equals 0 | Degenerate solution |
    | An artificial variable stays positive at the end | Infeasible (no solution) |
 
+   </blockquote>
    </details>
 
 57. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -2113,6 +2225,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) $9^p > 9^q$.** When the base is bigger than 1, a bigger power always gives a bigger value. So $9^p > 9^q$ forces $p > q$.
 
@@ -2139,6 +2252,7 @@
    - Example of the flip: $0.5^2 = 0.25 < 0.5^1 = 0.5$, even though $2 > 1$.
    - Equal powers with the same base ($b \ne 0, 1$) → equal exponents.
 
+   </blockquote>
    </details>
 
 58. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -2151,6 +2265,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1.** Substitute one equation into the next: $a = c^z = (b^y)^z = \left((a^x)^y\right)^z = a^{xyz}$. Since $a$ is not 0 or 1, the powers must match, so $xyz = 1$.
 
@@ -2176,6 +2291,7 @@
    - Chain rule of logs: $\log_a b \cdot \log_b c \cdot \log_c a = 1$, and $\log_a b \cdot \log_b a = 1$.
    - Similar MCQ: if $a^x = b^y = c^z$ and $b^2 = ac$, then $\frac{2}{y} = \frac{1}{x} + \frac{1}{z}$.
 
+   </blockquote>
    </details>
 
 59. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -2188,6 +2304,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a + 2b.** $\log 50 = \log(2 \times 5 \times 5) = \log 2 + 2\log 5 = a + 2b$.
 
@@ -2213,6 +2330,7 @@
    - So $\log 50$ can also be written $1 + b$ or $2 - a$ (since $50 = \frac{100}{2}$). All equal $a + 2b$.
    - $\log 2 \approx 0.3010$, $\log 3 \approx 0.4771$, $\log 5 \approx 0.6990$, $\log 7 \approx 0.8451$.
 
+   </blockquote>
    </details>
 
 60. **If, x-y = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -2225,6 +2343,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ±7.** Use $(x + y)^2 = (x - y)^2 + 4xy = 25 + 24 = 49$, so $x + y = \pm 7$.
 
@@ -2253,6 +2372,7 @@
    - $x^2 + y^2 = (x - y)^2 + 2xy = 25 + 12 = 37$ here.
    - When you take a square root to find $x + y$ or $x - y$, both $+$ and $-$ are possible unless the question says $x, y > 0$.
 
+   </blockquote>
    </details>
 
 61. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -2265,6 +2385,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 3 and 1.** Adding the two equations gives $2x = 6$, so $x = 3$; then $y = 1$.
 
@@ -2287,6 +2408,7 @@
    - A pair $a_1x + b_1y = c_1$, $a_2x + b_2y = c_2$ has one unique solution when $\frac{a_1}{a_2} \ne \frac{b_1}{b_2}$.
    - In MCQs, an option must satisfy **both** equations; checking only one is a common trap (see option (ঘ)).
 
+   </blockquote>
    </details>
 
 62. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -2299,6 +2421,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 1.001.** First multiply 0.1 by 0.01, then add 1.
 
@@ -2330,6 +2453,7 @@
    - Dividing works the other way: 0.1 ÷ 0.01 = 10.
    - BODMAS: Brackets, Orders (powers), Division/Multiplication, Addition/Subtraction.
 
+   </blockquote>
    </details>
 
 63. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -2342,6 +2466,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2, 1.** From x/y = 2 we get x = 2y. Putting this in the first equation gives y = 1 and x = 2.
 
@@ -2370,6 +2495,7 @@
    - Elimination: add or subtract the equations so one variable cancels.
    - A ratio like x/y = 2 always means x = 2y (x is double y).
 
+   </blockquote>
    </details>
 
 64. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -2382,6 +2508,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) x − 1.** Putting x = 1 into the polynomial gives 0, so by the factor theorem (x − 1) is a factor.
 
@@ -2406,6 +2533,7 @@
    - **Remainder theorem:** when f(x) is divided by (x − a), the remainder is f(a). The factor theorem is the special case where the remainder is 0.
    - To test (ax − b), put x = b/a.
 
+   </blockquote>
    </details>
 
 65. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -2418,6 +2546,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 91.** The digits must add to 10 and differ by 8, which gives tens digit 9 and units digit 1.
 
@@ -2445,12 +2574,14 @@
    - (Number) + (number with digits swapped) = **11 × (sum of the digits)**.
    - So for these questions you can find "sum" and "difference" of the digits in one line each, then solve.
 
+   </blockquote>
    </details>
 
 66. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 23.** Use the identity $(a + b)^2 = a^2 + b^2 + 2ab$. The question gives both $a^2 + b^2$ and $ab$, so the sum comes out directly.
 
@@ -2480,6 +2611,7 @@
    - Here a − b = √(289 − 240) = √49 = 7, so the numbers are (23 + 7)/2 = 15 and (23 − 7)/2 = 8.
    - Learn squares up to 30: 23² = 529, 17² = 289.
 
+   </blockquote>
    </details>
 
 67. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -2492,6 +2624,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4.** 625 = 5 × 5 × 5 × 5 = $5^4$, so $\log_5 625 = 4$.
 
@@ -2522,6 +2655,7 @@
    - Change of base: $\log_b N = \dfrac{\log N}{\log b}$.
    - Useful powers: $2^{10} = 1024$, $3^5 = 243$, $5^4 = 625$, $4^4 = 256$.
 
+   </blockquote>
    </details>
 
 68. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -2534,6 +2668,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) $2\sqrt{3}$.** $\log_x 144 = 4$ means $x^4 = 144$, so $x^2 = 12$ and $x = \sqrt{12} = 2\sqrt{3}$.
 
@@ -2562,6 +2697,7 @@
    - Simplify roots by pulling out a perfect square: $\sqrt{12} = 2\sqrt{3}$, $\sqrt{18} = 3\sqrt{2}$, $\sqrt{50} = 5\sqrt{2}$.
    - Fourth powers to know: $2^4 = 16$, $3^4 = 81$, $4^4 = 256$, $5^4 = 625$.
 
+   </blockquote>
    </details>
 
 69. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
@@ -2574,6 +2710,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 2k.** Newton-Raphson has *quadratic convergence*: each iteration roughly **doubles** the number of correct digits. So if the current guess has k correct digits, the next one has about 2k.
 
@@ -2609,6 +2746,7 @@
    - Newton-Raphson needs the derivative f'(x) and can fail when f'(x) = 0.
    - Bisection always converges if f(a) and f(b) have opposite signs; Newton-Raphson may not.
 
+   </blockquote>
    </details>
 
 70. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
@@ -2621,6 +2759,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) the maximal set of numbers for which the function is defined.** The *domain* is every input value x for which f(x) gives a real, defined answer.
 
@@ -2651,6 +2790,7 @@
    | $f(x) = 1/x$ | $x \ne 0$ | $y \ne 0$ |
    | $f(x) = \log x$ | $x > 0$ | all real numbers |
 
+   </blockquote>
    </details>
 
 71. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
@@ -2663,6 +2803,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) (x + 5)/3.** Write y = 3x − 5, solve for x, then swap the letters: x = (y + 5)/3, so $f^{-1}(x) = (x + 5)/3$.
 
@@ -2693,6 +2834,7 @@
    - The graph of $f^{-1}$ is the mirror image of f in the line y = x.
    - $f(x) = x^2$ from R to R has **no** inverse (f(2) = f(−2), so not one-to-one).
 
+   </blockquote>
    </details>
 
 72. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
@@ -2705,6 +2847,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Idempotent matrix.** A square matrix A with $A^2 = A$ is called *idempotent* — multiplying it by itself gives back the same matrix.
 
@@ -2735,6 +2878,7 @@
    - Eigenvalues of an idempotent matrix are only 0 or 1, so its determinant is 0 or 1.
    - If A is idempotent, then I − A is idempotent too.
 
+   </blockquote>
    </details>
 
 ## Percentage, Profit & Loss (41)
@@ -2749,6 +2893,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 200.** After removing the rotten 10% and giving away 80% of the rest, 18% of the eggs remain, and 18% of 200 is 36.
 
@@ -2772,6 +2917,7 @@
    - "Gives away 80%" means "keeps 20%". Always work with what is left.
    - Final amount = original × (1 − first %) × (1 − second %).
 
+   </blockquote>
    </details>
 
 2. **কোন সংখ্যার ৬% বেড়ে ৩৭১ হয়?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -2784,6 +2930,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 350.** If a number grows by 6%, it becomes 106% of itself. So 1.06 × x = 371, and x = 371 ÷ 1.06 = 350.
 
@@ -2811,6 +2958,7 @@
    - After a decrease of r%: original = new value × $\dfrac{100}{100 - r}$.
    - A common trap: 6% of 371 is **not** the right amount to subtract. 371 − 6% of 371 = 348.74, which is wrong, because the 6% was taken on the **original**, not on 371.
 
+   </blockquote>
    </details>
 
 3. **২০ টাকায় ১ ডজন কলা কিনে প্রতিটি ২ টাকা দরে বিক্রি করলে শতকরা কত লাভ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -2823,6 +2971,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 20%.** Cost of 12 bananas = 20 taka. Selling 12 bananas at 2 taka each = 24 taka. Profit = 4 taka, and 4/20 × 100 = 20%.
 
@@ -2851,6 +3000,7 @@
    - SP = CP × (100 + profit%) / 100.
    - For "buy n items for Tk a, sell m items for Tk b" questions, first find the cost and selling price of the **same number** of items (use the LCM of n and m).
 
+   </blockquote>
    </details>
 
 4. **A population of 20,000 grows by 10% in year 1, decreases by 10% in year 2, and grows by 10% in year 3. What is the final population?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -2863,6 +3013,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) 21,780.** Apply each year's change as a multiplier: 20,000 × 1.10 × 0.90 × 1.10 = 21,780.
 
@@ -2890,6 +3041,7 @@
    - Here: +10%, −10% gives −1%; then −1% and +10% gives −1 + 10 − 0.1 = +8.9%. And 20,000 × 1.089 = 21,780 ✓.
    - Population after n years at r% per year: $P\left(1 + \dfrac{r}{100}\right)^n$.
 
+   </blockquote>
    </details>
 
 5. **Two items are each sold for Tk 990. One is sold at a 10% gain and the other at a 10% loss. What is the overall result?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -2902,6 +3054,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Loss of Tk 20.** The cost prices are 900 and 1,100 (total 2,000), but both sell for 990 (total 1,980). So the overall result is a loss of Tk 20.
 
@@ -2927,6 +3080,7 @@
    - Loss in money (same SP) = $\dfrac{2 \times SP \times x^2}{100^2 - x^2}$ = 2 × 990 × 100 / 9,900 = 20 ✓.
    - If instead the **cost prices** are equal, x% gain and x% loss cancel exactly: no profit, no loss.
 
+   </blockquote>
    </details>
 
 6. **A sum at compound interest doubles in 5 years. In how many years will it become 8 times?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -2939,6 +3093,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 15 years.** At compound interest the money is multiplied by the same factor in every equal time period. It doubles every 5 years, and 8 = 2 × 2 × 2, so it needs three doublings: 3 × 5 = 15 years.
 
@@ -2964,6 +3119,7 @@
    - **Simple interest:** if a sum becomes x times in t years, it becomes y times in $t \times \dfrac{y - 1}{x - 1}$ years. Example: doubles in 5 years → 8 times in 5 × 7 = 35 years.
    - Rule of 72: years to double ≈ 72 ÷ (rate %).
 
+   </blockquote>
    </details>
 
 7. **At simple interest, a sum becomes 9 times itself in 32 years many years will it become 13 times itself?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
@@ -2976,6 +3132,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 48 years.** Becoming 9 times means the interest is 8 times the principal in 32 years, so the interest per year is P/4 (25%). Becoming 13 times needs interest of 12P, which takes 12P ÷ (P/4) = 48 years.
 
@@ -3006,6 +3163,7 @@
    - Doubles in t years at SI → R = 100/t %. Doubles in 8 years → 12.5%.
    - Do not confuse with compound interest, where the times **multiply** instead of add.
 
+   </blockquote>
    </details>
 
 8. **A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -3018,6 +3176,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 20%.** Take the cost as 100. Marked price = 150. A 20% discount on 150 is 30, so the selling price is 120. Profit = 20 on a cost of 100, which is 20%.
 
@@ -3049,6 +3208,7 @@
    - Two successive discounts of a% and b% equal one discount of $a + b - \dfrac{ab}{100}$ %. Example: 20% and 10% → 28%, not 30%.
    - MP needed for profit p% after discount d%: MP/CP = (100 + p)/(100 − d).
 
+   </blockquote>
    </details>
 
 9. **Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -3061,6 +3221,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 30,000 taka.** For 2 years, CI − SI = $P \left(\dfrac{R}{100}\right)^2$. So 192 = P × (8/100)² = 0.0064P, and P = 30,000 taka.
 
@@ -3089,6 +3250,7 @@
    - In year 1 (compounded annually), CI = SI.
    - CI amount: $A = P\left(1 + \dfrac{R}{100}\right)^n$; SI = PRT/100.
 
+   </blockquote>
    </details>
 
 10. **A shopkeeper marks an article 40% above its cost price and then allows a 15% discount on the marked price. What is the profit percentage?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -3101,6 +3263,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 19%.** Take the cost as 100. Marked price = 140. A 15% discount on 140 is 21, so the selling price is 119. Profit = 19 on 100, which is 19%.
 
@@ -3127,6 +3290,7 @@
    - Example: 25% markup and 20% discount → 25 − 20 − 5 = 0% (no profit, no loss).
    - SP = MP × (100 − d)/100, and SP = CP × (100 + profit%)/100.
 
+   </blockquote>
    </details>
 
 11. **The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is 100 taka. If compound interest is calculated annually, what is the principal?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -3139,6 +3303,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10,000 taka.** For 2 years, CI − SI = $P\left(\dfrac{R}{100}\right)^2$. So 100 = P × (10/100)² = 0.01P, and P = 10,000 taka.
 
@@ -3167,6 +3332,7 @@
    - Quick trick at 10%: for 2 years the difference is always **1% of P**.
    - CI amount: $A = P\left(1 + \dfrac{R}{100}\right)^n$.
 
+   </blockquote>
    </details>
 
 12. **What is 20% of 30% of 500?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
@@ -3179,6 +3345,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 30.** Take 30% of 500 first (150), then 20% of that (30). Or multiply at once: 0.2 × 0.3 × 500 = 30.
 
@@ -3204,6 +3371,7 @@
    - x% of y = y% of x. Example: 8% of 50 = 50% of 8 = 4.
    - Fractions to learn: 12.5% = 1/8, 20% = 1/5, 25% = 1/4, 33⅓% = 1/3, 50% = 1/2.
 
+   </blockquote>
    </details>
 
 13. **If a sum of money doubles itself in 8 years at simple interest, what is the rate of interest?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -3216,6 +3384,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 12.5%.** If the sum doubles, the interest equals the principal (I = P). Then P = P × R × 8/100, so R = 100/8 = 12.5%.
 
@@ -3244,12 +3413,14 @@
    - Triples: R × T = 200. Four times: R × T = 300.
    - If a sum doubles in T years at SI, it triples in 2T years.
 
+   </blockquote>
    </details>
 
 14. **৮০ লক্ষ জনসংখ্যার একটি দেশে প্রতি হাজারে ৩০ জন মানুষ জন্মগ্রহণ করে। ৩ বছর পর দেশটির মোট জনসংখ্যা কত হবে?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: about 87,41,816 people** (≈ 87.42 lakh). 30 births per thousand is a 3% yearly growth, so after 3 years the population is 80,00,000 × (1.03)³ = 87,41,816.
 
@@ -3279,6 +3450,7 @@
    - Different rates in different years: multiply each factor, e.g. $P(1.05)(1.04)(0.98)$.
    - 1 lakh = 1,00,000; 10 lakh = 1 million; 1 crore = 100 lakh.
 
+   </blockquote>
    </details>
 
 15. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -3291,6 +3463,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 30,000TK.** He spends 30% + 20% + 10% = 60% of his salary, so the 12,000 taka left over is the other 40%.
 
@@ -3317,6 +3490,7 @@
    - Spending on different heads of the *same* salary is simply added (30 + 20 + 10). Do not multiply them.
    - If instead each expense is taken from *what remains* (e.g. 30% of salary, then 20% of the rest), multiply the left-over parts: 0.7 × 0.8 × ...
 
+   </blockquote>
    </details>
 
 16. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk.360 interest @6% per annum. What was the amount heborrowed?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
@@ -3329,6 +3503,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Tk. 18,000.** Banks count a year as 360 days (the *banker's rule*), so 120 days = 1/3 year and interest = P × 6% × 1/3 = 2% of P.
 
@@ -3361,6 +3536,7 @@
    - Ordinary interest is always a little more than exact interest (smaller denominator).
    - Amount = P + SI.
 
+   </blockquote>
    </details>
 
 17. **১২% এর মুনাফা ২০০ টাকার মুনাফা ৯৬ টাকা হয় কত বছরে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -3373,6 +3549,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 4 years.** At 12% simple interest, 200 taka earns 24 taka a year, so 96 taka takes 96 ÷ 24 = 4 years.
 
@@ -3399,6 +3576,7 @@
    - T = (SI × 100) / (P × R)
    - Amount A = P + SI. If the question gives the *amount*, subtract P first to get the interest.
 
+   </blockquote>
    </details>
 
 18. **কোন সংখ্যার ৩৭% থেকে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -3411,6 +3589,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 200.** We need a number whose 37%, minus 37, equals 37. So 37% of it must be 74, and 74 ÷ 0.37 = 200.
 
@@ -3438,6 +3617,7 @@
    - "a% of a number is b" → number = b × 100 / a.
    - Always plug the answer back into the sentence; it takes five seconds and catches sign mistakes.
 
+   </blockquote>
    </details>
 
 19. **৪ টাকায় ৫ টি করে কিনে ৫ টাকায় ৪ টি করে বিক্রি করলে শতকরা কত লাভ হবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -3445,6 +3625,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 56.25% profit.** One item costs 4/5 = 0.80 taka and sells for 5/4 = 1.25 taka, so the profit is 0.45 taka on 0.80 taka, which is 56.25%.
 
@@ -3471,6 +3652,7 @@
    - A negative result means a loss.
    - Profit % and loss % are always on CP, never on SP.
 
+   </blockquote>
    </details>
 
 20. **যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -3478,6 +3660,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: 20%.** If the price becomes 1.25 times, use must become 1/1.25 = 0.8 times to keep spending the same — a cut of 20%.
 
@@ -3509,6 +3692,7 @@
    | Fall 20% | Raise 25% |
    | Fall r% | Raise r/(100 − r) × 100% |
 
+   </blockquote>
    </details>
 
 21. **A tank is 40% full. If 16 liters of water is added to the tank, it becomes 4/5 full. The capacity of the tank is:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
@@ -3522,6 +3706,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 40 liters.** The 16 litres take the tank from 40% full to 4/5 = 80% full, so 16 litres is 40% of the tank, and the full tank is 16 ÷ 0.4 = 40 litres.
 
@@ -3547,6 +3732,7 @@
    - Convert all levels to the same type (all fractions or all percentages) before subtracting.
    - The same trick works for "a bucket is 1/3 full; after removing 5 L it is 1/4 full" → 5 ÷ (1/3 − 1/4) = 60 L.
 
+   </blockquote>
    </details>
 
 22. **In a class of 24 students, one half of the student take higher math & one third take physics and one fourth take both. How many take neither?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
@@ -3560,6 +3746,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10.** 12 take maths and 8 take physics, but 6 are counted twice, so 12 + 8 − 6 = 14 take at least one subject and 24 − 14 = 10 take neither.
 
@@ -3591,6 +3778,7 @@
    - Only A = n(A) − n(A ∩ B) → here 12 − 6 = 6 take only maths; only physics = 8 − 6 = 2.
    - Three sets: n(A ∪ B ∪ C) = A + B + C − (A∩B) − (B∩C) − (A∩C) + (A∩B∩C).
 
+   </blockquote>
    </details>
 
 23. **কোন আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
@@ -3604,6 +3792,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 8,000 taka.** From year 5 to year 10 the amount grows by 2,000 taka, so the interest for 5 years is 2,000 taka. The principal is 10,000 − 2,000 = 8,000 taka.
 
@@ -3633,6 +3822,7 @@
    - P = A₁ − t₁ × (interest per year).
    - This "equal growth" trick works only for simple interest, not compound interest.
 
+   </blockquote>
    </details>
 
 24. **একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজীতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
@@ -3646,6 +3836,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 23%.** Students failing at least one subject = 52 + 42 − 17 = 77%, so students passing both = 100 − 77 = 23%.
 
@@ -3672,6 +3863,7 @@
    - Only Bangla failed = 52 − 17 = 35%; only English failed = 42 − 17 = 25%.
    - If the question gives a number of students who passed both (say 230), the total = 230 × 100 / 23 = 1,000.
 
+   </blockquote>
    </details>
 
 25. **১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা লাভ হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
@@ -3685,6 +3877,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 44%.** Buying 12 bananas for 100 taka and selling 10 for 120 taka: cost of one = 100/12 taka, selling price of one = 12 taka, and the profit is 44% of the cost.
 
@@ -3715,6 +3908,7 @@
    - "Buy a for x, sell b for y" → Profit % = $\left(\dfrac{a \times y}{b \times x} - 1\right) \times 100$ = (12 × 120)/(10 × 100) − 1 = 1.44 − 1 = 0.44 → 44%.
    - Profit % = (SP − CP) / CP × 100; Loss % = (CP − SP) / CP × 100.
 
+   </blockquote>
    </details>
 
 26. **Alom sold a radio at the cost of 1950 taka at a loss of 25%. At what cost will he have to sell it to get a profit of 30%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -3727,6 +3921,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3380.** Selling at 1950 taka is a 25% loss, so 1950 is 75% of the cost; the cost is 1950 ÷ 0.75 = 2600 taka, and a 30% profit needs 2600 × 1.30 = 3380 taka.
 
@@ -3752,6 +3947,7 @@
    - SP = CP × (100 + gain%) / 100 or CP × (100 − loss%) / 100
    - Change from one profit/loss to another: SP₂ = SP₁ × (100 ± r₂) / (100 ± r₁), using + for gain and − for loss.
 
+   </blockquote>
    </details>
 
 27. **The loss is 30% when 10 lemons are sold per taka. How many lemons are to be sold per taka to make a profit of 40%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -3764,6 +3960,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5.** Selling 10 lemons for 1 taka is a 30% loss, so 1 taka is 70% of their cost. For a 40% profit he needs 140% of the cost = 2 taka for those 10 lemons, which is 5 lemons per taka.
 
@@ -3789,6 +3986,7 @@
    - "n items per taka" problems: new n = old n × (100 − loss%) / (100 + gain%) = 10 × 70 / 140 = 5.
    - If the loss changes to a gain, the number of items per taka must go **down** (you give fewer items for the same taka).
 
+   </blockquote>
    </details>
 
 28. **Ahmed sold a t-shirt for TK. 810, and gain 8%. How much did he purchase it for?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
@@ -3801,6 +3999,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Tk. 750.** A gain of 8% means the selling price 810 is 108% of the cost, so the cost = 810 ÷ 1.08 = 750 taka.
 
@@ -3825,6 +4024,7 @@
    - CP = SP × 100 / (100 − loss%)
    - Never subtract the percentage from the SP; always divide by (1 + r) or (1 − r).
 
+   </blockquote>
    </details>
 
 29. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
@@ -3837,6 +4037,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 50%.** After a 20% discount the price is 80% of the marked price, and this must equal 120% of the cost. So 0.8 M = 1.2 C, which gives M = 1.5 C — the marked price is 50% above cost.
 
@@ -3869,6 +4070,7 @@
    - Here (100 + 20)/(100 − 20) = 120/80 = 1.5 → 50% above cost.
    - Discount is always on the marked price; profit/loss is always on the cost price.
 
+   </blockquote>
    </details>
 
 30. **A lamp is manufactured to sell for $35.00, which yields a profit of 25% of cost. If the profit is to be reduced to 15% of cost, what will be the new retail price of the lamp?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -3881,6 +4083,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) $32.20.** $35 is 125% of the cost, so the cost is 35 ÷ 1.25 = $28. A 15% profit on $28 gives 28 × 1.15 = $32.20.
 
@@ -3906,6 +4109,7 @@
    - New SP = Old SP × (100 + new gain) / (100 + old gain) = 35 × 115 / 125 = 32.20.
    - Profit % on cost ≠ profit % on selling price. Here $7 profit is 25% of cost but only 20% of the $35 price.
 
+   </blockquote>
    </details>
 
 31. **A manufacturer sells three products i.e. A, B and C Product A costs 200 and sells for 250. Product B costs 150 and sells for 180, product C costs 1000 and sells for 110. On which product, he has maximum percentage of profit?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -3918,6 +4122,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A only.** Product A makes 50 on 200 = 25%, product B makes 30 on 150 = 20%, and product C (cost 1000, sale 110) makes a big loss. So A has the highest profit percentage.
 
@@ -3944,6 +4149,7 @@
    - To compare deals, always convert to **percentage of cost**; a bigger taka profit can still be a smaller percentage.
    - Quick ratio check: SP/CP → A = 1.25, B = 1.20, C = 0.11. The biggest ratio has the biggest profit %.
 
+   </blockquote>
    </details>
 
 32. **A wholesaler sells goods to a retailer at a profit of 20%. The retailer sells to the customer, who pays 80% more than the cost of the wholesaler. What is the retailer's profit?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -3956,6 +4162,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 50%.** Take the wholesaler's cost as 100. He sells to the retailer at 120. The customer pays 80% more than 100, i.e. 180. The retailer gains 180 − 120 = 60 on his cost of 120, which is 50%.
 
@@ -3982,6 +4189,7 @@
    - Two successive gains a% and b% = (a + b + ab/100)%. Check: 20 + 50 + 20 × 50/100 = 80% ✓
    - Base 100 is the fastest way to solve such chain questions.
 
+   </blockquote>
    </details>
 
 33. **The selling price of an article is Tk 39. If its cost price is numerically equal to its profit percent, then the cost price is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -3994,6 +4202,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 30.** If the cost price is x taka, the profit is x%. Then SP = x + x·x/100 = 39, which gives x = 30. Check: 30% of 30 = 9, and 30 + 9 = 39.
 
@@ -4023,6 +4232,7 @@
    - For quadratic word problems, **plugging in options** is usually faster than solving.
    - Reject negative roots for prices, lengths, ages and counts.
 
+   </blockquote>
    </details>
 
 34. **A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings are then increased by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -4035,6 +4245,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 35%.** Take income = 100: spending 75, savings 25. New income 120, new spending 75 × 1.15 = 86.25, new savings 33.75. The savings rise by 8.75 on 25, which is 35%.
 
@@ -4060,6 +4271,7 @@
    - Change in savings = (Change in income) − (Change in expenditure) in **taka**, not in %: 20 − 11.25 = 8.75.
    - % change in savings = that taka change ÷ old savings × 100.
 
+   </blockquote>
    </details>
 
 35. **A shopkeeper lost 7.5% by selling an article. If he had bought it at 10% less and sold it for Tk 31 more, he would have gained 20%. Find the cost price of the article.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -4072,6 +4284,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 200 TK.** Let the cost be C. Actual selling price = 0.925C. In the "what if" case, cost = 0.9C and selling price = 1.2 × 0.9C = 1.08C. The difference 1.08C − 0.925C = 0.155C = 31, so C = 200.
 
@@ -4108,6 +4321,7 @@
    - A gain on a *new* cost is taken on the new cost (1.2 × 0.9C), not on the old one.
    - Option-testing works well here: only C = 200 makes the difference exactly 31.
 
+   </blockquote>
    </details>
 
 36. **If a pen is sold at taka 55 it makes a profit of 10%. What is its purchase cost?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -4120,6 +4334,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 50.** A 10% profit means the selling price 55 is 110% of the cost, so the cost = 55 ÷ 1.10 = 50 taka.
 
@@ -4143,6 +4358,7 @@
    - CP = SP × 100 / (100 + gain%) ; CP = SP × 100 / (100 − loss%)
    - Trap: 55 − 10% of 55 = 49.5 is wrong, because the 10% is on CP, not SP.
 
+   </blockquote>
    </details>
 
 37. **What is 3% of 0.07?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -4160,15 +4376,18 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    দ্রব্যটির ক্রয়মূল্য = (১৯২০ + ১২৮০) / ২ = ১৬০০ টাকা। ২৫% লাভে বিক্রয়মূল্য = ১৬০০ * ১.২৫ = ২০০০ টাকা।
 
+   </blockquote>
    </details>
 
    answer: ঘ — 0.0021  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 0.0021.** 3% of 0.07 = 0.03 × 0.07 = 0.0021.
 
@@ -4192,6 +4411,7 @@
    - Moving from 3% to 30% to 300% multiplies the answer by 10 each time: 0.0021 → 0.021 → 0.21.
    - When multiplying decimals, the number of decimal places in the answer = total decimal places in the two numbers.
 
+   </blockquote>
    </details>
 
 38. **একটি পেনড্রাইভ বিক্রয়ে দোকানদার ৫% ডিসকাউন্ট দেয়। ৭% ডিসকাউন্টে তার ১৫ টাকা কম লাভ হত। পেনড্রাইভটির তালিকা মূল্য কত টাকা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -4204,6 +4424,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 750.** The cost does not change, so the 15 taka less profit is exactly the extra discount: 7% − 5% = 2% of the list price = 15 taka, which gives a list price of 750 taka.
 
@@ -4231,6 +4452,7 @@
    - Difference of two discounts on the same item = (d₂ − d₁)% of list price.
    - Successive discounts a% then b% = single discount of (a + b − ab/100)%. E.g. 20% then 10% = 28%, not 30%.
 
+   </blockquote>
    </details>
 
 39. **300 মিলিলিটারের মিশ্রণে 12% লবণ আছে, যদি এর সাথে 200 মিলিলিটার পানি মিলানো হয় নতুন মিশ্রণে লবণের পরিমাণ কত শতাংশ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -4243,6 +4465,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 7.2%.** 12% of 300 ml is 36 ml of salt. Adding 200 ml of water makes 500 ml but leaves the salt at 36 ml, so the new strength is 36/500 × 100 = 7.2%.
 
@@ -4270,6 +4493,7 @@
    - Removing water (evaporation): same idea, the volume shrinks so the % rises.
    - To find water to add for a target %: V₂ = C₁V₁ / C₂, water = V₂ − V₁.
 
+   </blockquote>
    </details>
 
 40. **The price of a pen is 25% more than the price of a book. The price of a pen holder is 50% more than the price of the book. By what percentage is the price of the pen holder more than the price of the pen?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -4282,6 +4506,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 20%.** Take the book's price as 100. The pen is 125 and the pen holder is 150. The holder is 25 more than the pen, and 25 out of 125 is 20%.
 
@@ -4306,6 +4531,7 @@
    - "B is r% less than A" → (A − B)/A × 100. The base is different, so the two answers are different.
    - If A is r% more than B, then B is r/(100 + r) × 100 % less than A. E.g. 25% more → 20% less.
 
+   </blockquote>
    </details>
 
 41. **The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -4318,6 +4544,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 25.** If the difference is 20% of the larger number, the smaller number is the other 80% of it. So 80% of L = 20, giving L = 25.
 
@@ -4343,6 +4570,7 @@
    - Here "smaller is 20% less than larger" → smaller = 80% of larger.
    - Do not confuse it with "difference is 20% of the *smaller*": then L = 1.2 × 20 = 24.
 
+   </blockquote>
    </details>
 
 ## Geometry (39)
@@ -4357,6 +4585,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 26 ft.** Square S: side $= 24 \div 4 = 6$, area $= 36$. Rectangle R: same area, width 4, so length $= 9$. Perimeter of R $= 2(9 + 4) = 26$ ft.
 
@@ -4382,6 +4611,7 @@
    - Square: side = perimeter ÷ 4. Rectangle: missing side = area ÷ known side.
    - Perimeter $= 2(l + w)$, Area $= l \times w$.
 
+   </blockquote>
    </details>
 
 2. **একটি রম্বসের কর্ণ 8 মি ও 6 হলে এর ক্ষেত্রফল কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -4394,6 +4624,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 24.** The area of a rhombus is half the product of its two diagonals: ½ × 8 × 6 = 24 square metres.
 
@@ -4422,6 +4653,7 @@
    | Trapezium | ½ × (sum of parallel sides) × height |
    | Kite | ½ × d₁ × d₂ |
 
+   </blockquote>
    </details>
 
 3. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm less than its length. What is the perimeter of the square?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
@@ -4434,6 +4666,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 60 cm.** Breadth $= 25 - 10 = 15$ cm, so the rectangle's area is $25 \times 15 = 375$. Three-fifths of that is 225, so the square's side is 15 cm and its perimeter is $4 \times 15 = 60$ cm.
 
@@ -4462,6 +4695,7 @@
    - Square: side $= \sqrt{\text{area}}$, perimeter $= 4 \times$ side, diagonal $= \text{side}\sqrt{2}$.
    - Perfect squares to know: $15^2 = 225$, $25^2 = 625$, $35^2 = 1225$.
 
+   </blockquote>
    </details>
 
 4. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
@@ -4469,6 +4703,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 120°.** At 4:00 the hour hand points at 4 and the minute hand at 12. Each hour gap on the dial is 30°, so the angle is $4 \times 30° = 120°$.
 
@@ -4489,6 +4724,7 @@
    - The hands are at right angles (90°) 44 times a day and in a straight line (opposite) 22 times a day.
    - At 4:20 the angle is $|120 - 110| = 10°$ — the hour hand has moved 10° past 4.
 
+   </blockquote>
    </details>
 
 5. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -4501,6 +4737,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 20 metres.** The perpendicular from the centre cuts the chord in half, so half-chord (6), distance (8) and radius make a right triangle: $r = \sqrt{6^2 + 8^2} = 10$, and diameter $= 2r = 20$ m.
 
@@ -4533,6 +4770,7 @@
    - Equal chords are equally far from the centre; a chord closer to the centre is longer.
    - Handy triples: 3-4-5, 6-8-10, 5-12-13, 8-15-17.
 
+   </blockquote>
    </details>
 
 6. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -4545,6 +4783,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 20 inches.** A square has four equal sides, so its perimeter is $4 \times \text{side} = 4 \times 5 = 20$ inches.
 
@@ -4568,6 +4807,7 @@
    - Diagonal of a square $= a\sqrt{2}$; area $= \frac{1}{2}(\text{diagonal})^2$.
    - Do not mix up perimeter (units: inch, cm) and area (units: square inch, cm²).
 
+   </blockquote>
    </details>
 
 7. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -4580,6 +4820,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 60°.** The three angles of any triangle add up to 180°. In a right triangle one angle is 90°, so the third angle is $180° - 90° - 30° = 60°$.
 
@@ -4600,6 +4841,7 @@
    - A **45°-45°-90°** triangle has sides $1 : 1 : \sqrt{2}$.
    - An exterior angle of a triangle equals the sum of the two opposite interior angles.
 
+   </blockquote>
    </details>
 
 8. **Each interior angle of a regular polygon is 135°. How many diagonals does it have?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -4612,6 +4854,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 20.** An interior angle of 135° means each exterior angle is 45°, so the polygon has $360 \div 45 = 8$ sides, and an 8-sided polygon has $\frac{8(8-3)}{2} = 20$ diagonals.
 
@@ -4645,6 +4888,7 @@
    - Sum of interior angles $= (n-2) \times 180°$; each interior angle of a regular polygon $= \frac{(n-2)180°}{n}$.
    - Each exterior angle $= \frac{360°}{n}$; quickest route to $n$.
 
+   </blockquote>
    </details>
 
 9. **The inradius of an equilateral triangle is 2√3 cm. Find its area.** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -4657,6 +4901,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) $36\sqrt{3}$ cm².** For an equilateral triangle the inradius is $r = \frac{a}{2\sqrt{3}}$, so $a = 2\sqrt{3} \times 2\sqrt{3} = 12$ cm, and the area is $\frac{\sqrt{3}}{4} \times 12^2 = 36\sqrt{3}$ cm².
 
@@ -4686,6 +4931,7 @@
    | Circumradius $R$ | $\frac{a}{\sqrt{3}}$ (two-thirds of the height) |
    | $R : r$ | $2 : 1$ |
 
+   </blockquote>
    </details>
 
 10. **What is the smaller angle between the hour hand and the minute hand at 8:25?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
@@ -4698,6 +4944,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 102.5°.** Using the clock formula $\theta = |30H - 5.5M|$: $|30 \times 8 - 5.5 \times 25| = |240 - 137.5| = 102.5°$, which is less than 180°, so it is already the smaller angle.
 
@@ -4725,6 +4972,7 @@
    - The hands overlap 11 times in 12 hours (22 times a day) and are opposite (180°) 22 times a day.
    - At 3:00 and 9:00 the angle is 90°; at 6:00 it is 180°.
 
+   </blockquote>
    </details>
 
 11. **The sum of the interior angles of a pentagon is:** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
@@ -4737,6 +4985,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 540°.** The interior angles of an $n$-sided polygon add up to $(n-2) \times 180°$. A pentagon has 5 sides, so the sum is $(5-2) \times 180 = 540°$.
 
@@ -4762,6 +5011,7 @@
 
    - Exterior angles of any polygon always add up to 360°.
 
+   </blockquote>
    </details>
 
 12. **A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square’s area is by the smaller square?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -4774,6 +5024,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 50%.** If the large square has side $d$, the circle inside it has diameter $d$, and the small square inside the circle has diagonal $d$; its area is $\frac{d^2}{2}$, exactly half of $d^2$.
 
@@ -4804,6 +5055,7 @@
    - Circle in square: circle area $= \frac{\pi}{4} \approx 78.5\%$ of the square.
    - Square in circle: square area $= \frac{2}{\pi} \approx 63.7\%$ of the circle.
 
+   </blockquote>
    </details>
 
 13. **The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -4816,6 +5068,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 96 sq cm.** From $2(l + b) = 40$ we get $l + b = 20$, so breadth $= 20 - 12 = 8$ cm, and area $= 12 \times 8 = 96$ sq cm.
 
@@ -4841,6 +5094,7 @@
    - For a fixed perimeter, the **square** gives the largest area.
    - Half-perimeter $= l + b$ — find it first, then subtract the known side.
 
+   </blockquote>
    </details>
 
 14. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks? [ দুইটি ছোট বৃত্তাকার পার্কের ব্যাসার্ধ 16m এবং 12m। এই দুটি পার্ক মিলিয়ে নতুন বড় পার্ক বানালে নতুন পার্কের ব্যাসার্ধ কত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
@@ -4853,6 +5107,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 10 metre.** The two parks have radii 8 m and 6 m. Total area $= \pi(8^2 + 6^2) = 100\pi$, so the new park's radius satisfies $r^2 = 100$, giving $r = 10$ m.
 
@@ -4880,6 +5135,7 @@
    - Area $= \pi r^2$; circumference $= 2\pi r$.
    - If the radius doubles, the area becomes 4 times.
 
+   </blockquote>
    </details>
 
 15. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
@@ -4892,6 +5148,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10 meter.** The radii are 8 m and 6 m. The combined area is $\pi(8^2 + 6^2) = 100\pi$, so the new radius is $\sqrt{100} = 10$ m.
 
@@ -4918,6 +5175,7 @@
    - 6-8-10 is the 3-4-5 triple doubled — a common exam pair.
    - Area $= \pi r^2$; doubling the radius makes the area 4 times.
 
+   </blockquote>
    </details>
 
 16. **সমকোণী ত্রিভুজের অতিভুজ 10 অপর বাহুদ্বয়ের একটি 6 হলে, অপরটি কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
@@ -4930,6 +5188,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 8.** By the Pythagorean theorem, the other side $= \sqrt{10^2 - 6^2} = \sqrt{100 - 36} = \sqrt{64} = 8$.
 
@@ -4957,6 +5216,7 @@
    - Area of a right triangle $= \frac{1}{2} \times \text{base} \times \text{height}$ (here $\frac{1}{2} \times 6 \times 8 = 24$).
    - If $c^2 = a^2 + b^2$, the triangle is right-angled; if $c^2 > a^2 + b^2$, it is obtuse.
 
+   </blockquote>
    </details>
 
 17. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -4969,6 +5229,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 360°.** When the sides of any convex polygon are extended in the same direction, the exterior angles always add up to 360°, whatever the number of sides — so a hexagon gives 360°.
 
@@ -4999,6 +5260,7 @@
    - Number of sides $= \frac{360°}{\text{one exterior angle}}$.
    - Sum of interior angles $= (n-2) \times 180°$.
 
+   </blockquote>
    </details>
 
 18. **একটি গাড়ির ঢাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে কত ডিগ্রি ঘুরবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -5011,6 +5273,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 540°.** 90 turns per minute means $90 \div 60 = 1.5$ turns per second, and $1.5 \times 360° = 540°$.
 
@@ -5037,6 +5300,7 @@
    - Distance covered by a wheel in one turn = its circumference $= 2\pi r$.
    - Clock: minute hand turns 6° per minute; second hand turns 6° per second.
 
+   </blockquote>
    </details>
 
 19. **সাড়ে ছয়টার সময় ঘণ্টা ও মিনিটের কাঁটার মধ্যে ক্ষুদ্রতম কোণের পরিমাণ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -5049,6 +5313,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 15°.** At 6:30 the minute hand is at 180° and the hour hand is halfway between 6 and 7, at 195°. The gap is $195 - 180 = 15°$. Formula: $|30 \times 6 - 5.5 \times 30| = |180 - 165| = 15°$.
 
@@ -5076,6 +5341,7 @@
    - At any "half past" time, the hour hand is 15° past its hour mark.
    - At 3:30 the angle is 75°; at 12:30 it is 165°; at 9:30 it is 105°.
 
+   </blockquote>
    </details>
 
 20. **If the radius is increased by 100% then by how much will the area of circle be increased?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
@@ -5088,6 +5354,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 300%.** Increasing the radius by 100% doubles it. Area $= \pi r^2$, so the new area is $\pi(2r)^2 = 4\pi r^2$ — four times the old area, which is an **increase** of $4 - 1 = 3$ times, i.e. 300%.
 
@@ -5123,6 +5390,7 @@
 
    - Circumference changes in the same percentage as the radius.
 
+   </blockquote>
    </details>
 
 21. **ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে a,b এবং c** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -5136,6 +5404,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) $a + b > c$.** By the *triangle inequality theorem*, the sum of any two sides of a triangle must be **greater than** the third side.
 
@@ -5157,6 +5426,7 @@
    - Third side $x$ lies between the difference and the sum: $|a - b| < x < a + b$. Example: sides 4 and 7 → $3 < x < 11$.
    - 2, 3, 6 cannot form a triangle ($2 + 3 < 6$); 3, 4, 5 can.
 
+   </blockquote>
    </details>
 
 22. **একটি কোণের পরিমাপ ১৮১° হলে তাকে কি কোণ বলে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
@@ -5170,6 +5440,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) reflex angle.** An angle greater than 180° but less than 360° is called a *reflex angle*, and 181° falls in that range.
 
@@ -5197,6 +5468,7 @@
    - Complementary angles add up to 90°; supplementary angles add up to 180°.
    - Every angle and its reflex partner add up to 360° (e.g. 100° and 260°).
 
+   </blockquote>
    </details>
 
 23. **কোনটি ত্রিমাত্রিক বস্তু?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -5210,6 +5482,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) cube.** A cube has length, breadth and height — three dimensions — so it is a three-dimensional (3D) solid.
 
@@ -5235,6 +5508,7 @@
    - Cube: 6 faces, 12 edges, 8 vertices (Euler: $F + V - E = 2$, i.e. $6 + 8 - 12 = 2$).
    - Volume of a cube $= a^3$; diagonal $= a\sqrt{3}$.
 
+   </blockquote>
    </details>
 
 24. **বৃত্তস্থ সামান্তরিক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
@@ -5248,6 +5522,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) rectangle.** A parallelogram that can be drawn inside a circle (a *cyclic* parallelogram) must be a rectangle, because its opposite angles must be both **equal** and **add up to 180°**, which forces every angle to be 90°.
 
@@ -5273,6 +5548,7 @@
    - Always cyclic: rectangle, square, isosceles trapezium.
    - Not cyclic in general: rhombus (unless square), general parallelogram, kite (unless it has two right angles).
 
+   </blockquote>
    </details>
 
 25. **With reference to a 2 dimensional coordinate system, the vertices of a uniform and thin triangular pate are given by (0,0), (1,4) and (-7, 8) points. The centroid of the plate is-** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
@@ -5280,6 +5556,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: $(-2, 4)$.** The centroid of a uniform triangular plate is the average of its three corner points: $\left(\frac{0 + 1 - 7}{3}, \frac{0 + 4 + 8}{3}\right) = (-2, 4)$.
 
@@ -5304,6 +5581,7 @@
    - Area of a triangle from coordinates: $\frac{1}{2}\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|$. Here: $\frac{1}{2}|0 + 1(8 - 0) + (-7)(0 - 4)| = \frac{1}{2}(8 + 28) = 18$.
    - Centroid, circumcentre, incentre and orthocentre all coincide in an equilateral triangle.
 
+   </blockquote>
    </details>
 
 26. **Find the area of a circle whose circumference is 22\text{ cm}?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -5316,6 +5594,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 38.5 cm².** From circumference $2\pi r = 22$, with $\pi = \frac{22}{7}$, the radius is $r = 3.5$ cm. Area $= \pi r^2 = \frac{22}{7} \times 3.5^2 = 38.5$ cm².
 
@@ -5339,6 +5618,7 @@
    - With $\pi = \frac{22}{7}$, choose $r$ as a multiple of 7 or 3.5 for clean numbers: $r = 7$ → $C = 44$, $A = 154$; $r = 3.5$ → $C = 22$, $A = 38.5$.
    - Area of a semicircle $= \frac{1}{2}\pi r^2$; perimeter of a semicircle $= \pi r + 2r$.
 
+   </blockquote>
    </details>
 
 27. **A pole 6\text{m} high casts a shadow 2\sqrt{3}\text{ m} long on the ground, they find the angle of elevation of sun.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -5351,6 +5631,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 60°.** The pole, its shadow and the sun's ray make a right triangle. $\tan\theta = \frac{\text{height}}{\text{shadow}} = \frac{6}{2\sqrt{3}} = \sqrt{3}$, and $\tan 60° = \sqrt{3}$, so $\theta = 60°$.
 
@@ -5382,6 +5663,7 @@
    - Shadow = height → sun at 45°. Higher sun → shorter shadow.
    - Shadow $= \sqrt{3} \times$ height → 30°; shadow $= \frac{\text{height}}{\sqrt{3}}$ → 60°.
 
+   </blockquote>
    </details>
 
 28. **You are looking at a billboard 40m away with an angle of elevation of 30⁰. At what height is the billboard?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -5394,6 +5676,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 20.** The exam treats 40 m as the straight line from your eye to the billboard (the *line of sight*), so height = 40 × sin 30° = 40 × ½ = 20 m.
 
@@ -5426,6 +5709,7 @@
    - sin 30° = ½, tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.
    - Angle of depression = angle measured **down** from the horizontal; it equals the angle of elevation seen from the other end.
 
+   </blockquote>
    </details>
 
 29. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -5438,6 +5722,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5 m.** The wall, the ground and the ladder make a right-angled triangle, and the ladder is the hypotenuse: √(4² + 3²) = √25 = 5 m.
 
@@ -5456,6 +5741,7 @@
    - Ladder length known, find the height: height = √(ladder² − base²).
    - If the ladder slides down, the ladder length stays the same; only base and height change.
 
+   </blockquote>
    </details>
 
 30. **The triangular base of a prism is a right triangle of sides a and b =2a. The height h of the prism is equal to 10mm and its volume is equal to 40 mm³. What will be the lengths of the sides a and b of the triangle?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -5468,6 +5754,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2 mm and 4 mm.** Volume of a prism = base area × height, so ½ × a × 2a × 10 = 10a² = 40, which gives a = 2 mm and b = 4 mm.
 
@@ -5493,6 +5780,7 @@
    | Cylinder | πr²h |
    | Pyramid / cone | ⅓ × base area × height |
 
+   </blockquote>
    </details>
 
 31. **The hypotenuse of a right triangle is 2 centimeters more than the longer side of the triangle. The shorter side of the triangle is 7 centimeters less than the longer side. Find the length of the hypotenuse.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -5505,6 +5793,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 17.** Let the longer side be x. Then the shorter side is x − 7 and the hypotenuse is x + 2. Pythagoras gives x = 15, so the hypotenuse is 15 + 2 = 17 cm.
 
@@ -5526,6 +5815,7 @@
    - Always reject a root that makes a length zero or negative.
    - Triples worth knowing: (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (20, 21, 29).
 
+   </blockquote>
    </details>
 
 32. **In a triangle the lengths of the sides are 5, 9 and x. Which statement is always true?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -5538,6 +5828,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4 < x < 14.** By the *triangle inequality*, the third side must be longer than the difference of the other two sides and shorter than their sum: 9 − 5 < x < 9 + 5.
 
@@ -5560,6 +5851,7 @@
    - Can 3, 4, 8 form a triangle? Check only the two smaller sides: 3 + 4 = 7 < 8 → No.
    - The largest side is opposite the largest angle.
 
+   </blockquote>
    </details>
 
 33. **When base is 12 inch and height is 8inch of a triangle, its area?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -5572,6 +5864,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 48 sq-in.** Area of a triangle = ½ × base × height = ½ × 12 × 8 = 48 square inches.
 
@@ -5595,6 +5888,7 @@
 
    - Area is always in square units; length and perimeter are in plain units.
 
+   </blockquote>
    </details>
 
 34. **What is the perimeter of a square, if its area is 400sq-m?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -5607,6 +5901,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 80m.** A square of area 400 m² has side √400 = 20 m, so its perimeter is 4 × 20 = 80 m.
 
@@ -5626,12 +5921,14 @@
    - Rectangle: area = l × b, perimeter = 2(l + b).
    - If the side doubles, the perimeter doubles but the area becomes 4 times.
 
+   </blockquote>
    </details>
 
 35. **xy লেখচিত্রে সমীকরণ $y = -\frac{1}{2}x - 3$ এর রেখা যদি (c, −c) বিন্দুর মধ্য দিয়ে যায়, তবে c এর মান কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: c = 6.** The point (c, −c) lies on the line, so its x and y values must satisfy the equation y = −½x − 3.
 
@@ -5651,6 +5948,7 @@
    - Two lines are parallel if their slopes are equal; perpendicular if m₁ × m₂ = −1.
    - To test whether a point lies on a line, substitute it and check both sides match.
 
+   </blockquote>
    </details>
 
 36. **If the radius of a circle is decreased by 20%, then the area is decreased by:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -5663,6 +5961,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 36%.** Area of a circle is πr², so it depends on the **square** of the radius. New area = π(0.8r)² = 0.64πr², a fall of 100% − 64% = 36%.
 
@@ -5690,6 +5989,7 @@
 
    - For volume (sphere, cube) the length is cubed: a 10% increase gives 1.1³ − 1 = 33.1% more volume.
 
+   </blockquote>
    </details>
 
 37. **If the volume of a cube is 27 cubic meters, find the surface area of the cube.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -5702,6 +6002,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 54 square meters.** Side = ∛27 = 3 m, and the surface area of a cube is 6 × side² = 6 × 9 = 54 m².
 
@@ -5727,6 +6028,7 @@
 
    - Cuboid: volume = lbh, total surface area = 2(lb + bh + hl).
 
+   </blockquote>
    </details>
 
 38. **What is the distance between the line 8x+6y=17 and 8x+6y-37=0?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
@@ -5739,6 +6041,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. 2.** The two lines have the same x and y coefficients, so they are parallel. Distance = |c₁ − c₂| / √(a² + b²) = |−17 − (−37)| / √(8² + 6²) = 20/10 = 2.
 
@@ -5761,6 +6064,7 @@
    - If the coefficients differ by a factor (e.g. 4x + 3y and 8x + 6y), first scale one line so a and b match.
    - Distance between points: √((x₂ − x₁)² + (y₂ − y₁)²).
 
+   </blockquote>
    </details>
 
 39. **A polygon with 25 sides can be triangulated into how many triangles?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
@@ -5773,6 +6077,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 23.** A polygon with n sides can be cut by non-crossing diagonals into exactly **n − 2** triangles. For n = 25: 25 − 2 = 23.
 
@@ -5795,6 +6100,7 @@
 
    - The interior-angle formula comes from the same idea: n − 2 triangles × 180° each.
 
+   </blockquote>
    </details>
 
 ## Basic Arithmetic (23)
@@ -5851,6 +6157,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 25 paisa.** The largest coin that can pay all three amounts exactly is the HCF (highest common factor) of the amounts, which is 25 paisa.
 
@@ -5883,6 +6190,7 @@
    - Largest coin / largest measure that fits several amounts exactly → **HCF**.
    - Smallest amount that several coins or periods all fit into → **LCM**.
 
+   </blockquote>
    </details>
 
 2. **এক মাইলে কত ফুট?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -5895,6 +6203,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) ৫,২৮০.** 1 mile = 1,760 yards and 1 yard = 3 feet, so 1 mile = 1,760 × 3 = 5,280 feet.
 
@@ -5918,6 +6227,7 @@
    | 1 mile | ≈ 1.609 km |
    | 1 nautical mile | 1,852 m |
 
+   </blockquote>
    </details>
 
 3. **0.1 × 0.1 × 0.1 = কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -5930,6 +6240,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 0.001.** 0.1 × 0.1 = 0.01, and 0.01 × 0.1 = 0.001.
 
@@ -5951,6 +6262,7 @@
    - Dividing by 0.1 is the same as multiplying by 10.
    - Multiplying two numbers between 0 and 1 always gives a smaller number.
 
+   </blockquote>
    </details>
 
 4. **৫, ৬ ও ৮-এর ল.সা.গু কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -5963,6 +6275,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ১২০.** 5 = 5, 6 = 2 × 3, 8 = 2³. LCM = 2³ × 3 × 5 = 120.
 
@@ -5984,6 +6297,7 @@
    - Least number leaving the same remainder r on division by several numbers = LCM + r.
    - HCF of 5, 6, 8 is 1, so here LCM = 5 × 6 × 8 ÷ 2 (because 6 and 8 share a 2) = 120.
 
+   </blockquote>
    </details>
 
 5. **Find the greatest number that divides 148, 246, and 623 leaving remainders 4, 6, and 11 respectively.** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -5996,6 +6310,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 12.** First subtract each remainder: 148 − 4 = 144, 246 − 6 = 240, 623 − 11 = 612. The required number must divide all three exactly, so it is their HCF, which is 12.
 
@@ -6022,6 +6337,7 @@
 
    - The divisor must always be larger than every remainder (12 > 11 ✓).
 
+   </blockquote>
    </details>
 
 6. **Find the least positive number that leaves a remainder of 4 when divided by 5, 6, or 8 and is also a multiple of 11.** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -6034,6 +6350,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 484.** Numbers leaving remainder 4 when divided by 5, 6 and 8 have the form 120k + 4, because LCM(5, 6, 8) = 120. The first such number that 11 divides is 484 = 11 × 44.
 
@@ -6057,6 +6374,7 @@
    - With an extra "also divisible by m" condition: write LCM × k + r and try k = 1, 2, 3 … until m divides it.
    - Divisibility by 11: (sum of digits in odd places) − (sum in even places) is 0 or a multiple of 11.
 
+   </blockquote>
    </details>
 
 7. **Which of the following is the largest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
@@ -6069,6 +6387,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4/5.** As decimals: 1/2 = 0.5, 2/3 ≈ 0.667, 3/4 = 0.75, 4/5 = 0.8. The biggest is 4/5.
 
@@ -6086,6 +6405,7 @@
    - (n + 1)/n **decreases** with n: 2/1 > 3/2 > 4/3 …
    - Cross-multiply to compare two fractions: a/b > c/d when a × d > b × c (for positive numbers). E.g. 3/4 vs 4/5: 15 < 16, so 4/5 is bigger.
 
+   </blockquote>
    </details>
 
 8. **What is the Least Common Multiple (LCM) of 12, 15, and 20?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
@@ -6098,6 +6418,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 60.** 12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5. LCM = 2² × 3 × 5 = 60.
 
@@ -6120,6 +6441,7 @@
    - LCM of fractions = LCM of numerators ÷ HCF of denominators; HCF of fractions = HCF of numerators ÷ LCM of denominators.
    - Bells ringing at 12, 15 and 20 minutes ring together again after 60 minutes — a classic LCM question.
 
+   </blockquote>
    </details>
 
 9. **তিন বছর আগে স্বামী, স্ত্রী ও তাদের সন্তানের গড় বয়স ছিল ২৭ বছর এবং পাঁচ বছর আগে স্ত্রী ও সন্তানের গড় বয়স ছিল ২০ বছর। স্বামীর বর্তমান বয়স কত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*  
@@ -6132,6 +6454,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) ৪০ বছর.** Three years ago the three ages added to 3 × 27 = 81, so now they add to 81 + 9 = 90. Five years ago the wife and child added to 2 × 20 = 40, so now they add to 40 + 10 = 50. Husband = 90 − 50 = 40 years.
 
@@ -6154,6 +6477,7 @@
    - A common trap: adding 3 years only once to the total instead of 3 years for each person.
    - After t years, the **average** age of the same group simply goes up by t (27 three years ago → 30 now).
 
+   </blockquote>
    </details>
 
 10. **৪.০০৬ কে ০.০৪ দিয়ে ভাগ করলে ফলাফল হবে-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -6166,6 +6490,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) কোনোটিই নয়.** 4.006 ÷ 0.04 = 400.6 ÷ 4 = 100.15, which is not among the options.
 
@@ -6187,6 +6512,7 @@
    - Shortcut: 4.006 × 25 = 100.15.
    - Always check by multiplying back: divisor × answer should give the dividend.
 
+   </blockquote>
    </details>
 
 11. **১ বর্গ ইঞ্চি সমান কত বর্গ সেন্টিমিটার?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -6199,6 +6525,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ৬.৪৫.** 1 inch = 2.54 cm, so 1 square inch = 2.54 × 2.54 = 6.4516 ≈ 6.45 square centimetres.
 
@@ -6222,6 +6549,7 @@
 
    - For volume, cube the length factor: 1 cubic inch ≈ 16.39 cubic cm.
 
+   </blockquote>
    </details>
 
 12. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true? [ M বয়সে N থেকে বড়, O থেকে ছোট। M, N, O-এর বয়স m, n, o। কোনটি সঠিক? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
@@ -6234,6 +6562,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) o > m > n.** M is older than N, so m > n. M is younger than O, so o > m. Joining them: o > m > n.
 
@@ -6254,6 +6583,7 @@
    - Inequalities chain (are *transitive*): if o > m and m > n, then o > n.
    - Write all relations first, then find the person who appears only on the left (largest) and only on the right (smallest).
 
+   </blockquote>
    </details>
 
 13. **When 4 is added to one half of a number, the result is 14. What is the number?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -6266,6 +6596,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 20.** Let the number be x. Then x/2 + 4 = 14, so x/2 = 10 and x = 20.
 
@@ -6286,6 +6617,7 @@
    - Fast MCQ trick: plug each option back into the sentence and see which one works.
    - Watch the wording: "half of (a number plus 4)" would be (x + 4)/2 = 14 → x = 24, a different answer.
 
+   </blockquote>
    </details>
 
 14. **If $\frac{1}{y} = 3\frac{1}{2}$, then $\frac{1}{y+2}$ = ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
@@ -6298,6 +6630,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) $\frac{7}{16}$.** 3½ = 7/2, so 1/y = 7/2 and y = 2/7. Then y + 2 = 16/7, and 1/(y + 2) = 7/16.
 
@@ -6318,6 +6651,7 @@
    - Adding a whole number to a fraction: write the whole number with the same denominator (2 = 14/7).
    - A common trap: 1/(y + 2) is **not** 1/y + 1/2.
 
+   </blockquote>
    </details>
 
 15. **What is the greatest prime factor of $(2^4)^2 - 1$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -6330,6 +6664,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 17.** $(2^4)^2 - 1 = 16^2 - 1 = 255 = 15 \times 17 = 3 \times 5 \times 17$. The greatest prime factor is 17.
 
@@ -6351,6 +6686,7 @@
    - $(a^m)^n = a^{mn}$, so $(2^4)^2 = 2^8$.
    - Numbers of the form $2^{2^k} + 1$ (3, 5, 17, 257, 65537) are the Fermat primes.
 
+   </blockquote>
    </details>
 
 16. **Which one of the following is the minimum value of the sum of two positive integers whose product is 36?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -6363,6 +6699,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 12.** Of all pairs of positive integers whose product is 36, the pair 6 × 6 has the smallest sum, 6 + 6 = 12.
 
@@ -6386,6 +6723,7 @@
    - Fixed sum S → product is **maximum** when the numbers are equal: max product = (S/2)².
    - So a rectangle of fixed area has the least perimeter when it is a square; a rectangle of fixed perimeter has the most area when it is a square.
 
+   </blockquote>
    </details>
 
 17. **A computer takes 50 nanoseconds to do an addition. How many additions can it do in 1 second?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -6398,6 +6736,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 20 million.** 1 second = $10^9$ nanoseconds, so the number of additions = $10^9 / 50 = 2 \times 10^7$ = 20 million.
 
@@ -6423,6 +6762,7 @@
    - Operations per second = 1 ÷ (time per operation). E.g. 1 ns per operation → 10⁹ operations per second (1 GHz-like rate).
    - 1 million = 10⁶, 1 billion = 10⁹.
 
+   </blockquote>
    </details>
 
 18. **What is the number of divisors of 1008?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -6435,6 +6775,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 30.** 1008 = $2^4 \times 3^2 \times 7^1$, so the number of divisors = (4 + 1)(2 + 1)(1 + 1) = 5 × 3 × 2 = 30.
 
@@ -6456,6 +6797,7 @@
    - A number has an **odd** number of divisors only if it is a perfect square.
    - Example: 36 = 2² × 3² → 3 × 3 = 9 divisors; 100 = 2² × 5² → 9 divisors.
 
+   </blockquote>
    </details>
 
 19. **দুটি সংখ্যার গুণফল ১৫৩৬, সংখ্যা দুটির ল.সা.গু. ৯৬ হলে, গ.সা.গু. কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -6468,6 +6810,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ১৬.** For any two numbers, product = LCM × HCF. So HCF = 1536 ÷ 96 = 16.
 
@@ -6488,6 +6831,7 @@
    - If the HCF is 1 (co-prime numbers), LCM = product.
    - Other number = (LCM × HCF) ÷ known number.
 
+   </blockquote>
    </details>
 
 20. **A sum of Tk 312 was divided among 100 boys and girls in such a way that each boy gets Tk 3.6 and each girl Tk 2.4. The number of girls is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
@@ -6500,6 +6844,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 40.** Let the number of boys be $x$; then the girls are $100 - x$. Writing the money equation and solving it gives 60 boys and **40 girls**.
 
@@ -6525,6 +6870,7 @@
    - The same trick solves "cows and hens with legs", "₹5 and ₹10 coins" and similar two-type mixture problems.
    - Always check the answer by putting it back into the total.
 
+   </blockquote>
    </details>
 
 21. **The value of 0.1 × 0.1 is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -6537,6 +6883,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 0.01.** $0.1 \times 0.1 = \frac{1}{10} \times \frac{1}{10} = \frac{1}{100} = 0.01$.
 
@@ -6555,6 +6902,7 @@
    - $0.1 + 0.1 = 0.2$ (addition) but $0.1 \times 0.1 = 0.01$ (multiplication) — a common trap.
    - Dividing: $0.1 \div 0.1 = 1$.
 
+   </blockquote>
    </details>
 
 22. **A nurse has to record the temperature of a COVID-19 patient in Celsius, but her thermometer reads Fahrenheit. The patient's temperature is 100.7°F. What is the temperature in Celsius?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -6567,6 +6915,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 38.2°C.** Use the formula $C = (F - 32) \times \frac{5}{9}$: $(100.7 - 32) \times \frac{5}{9} = 68.7 \times \frac{5}{9} \approx 38.17 \approx 38.2$°C.
 
@@ -6597,6 +6946,7 @@
    - −40° is the same on both scales.
    - General ratio: $\frac{C}{5} = \frac{F - 32}{9}$.
 
+   </blockquote>
    </details>
 
 23. **If the number a is $2^2 \times 3^1 \times 5^0$ and b is $2^1 \times 3^1 \times 5^1$, then the LCM of a and b is** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
@@ -6609,6 +6959,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) $2^2 \times 3^1 \times 5^1$.** The LCM (Least Common Multiple) is found by taking the **highest power** of every prime that appears in either number.
 
@@ -6633,6 +6984,7 @@
    - Product rule: HCF × LCM = $a \times b$ → $6 \times 60 = 360 = 12 \times 30$.
    - Any number to the power 0 equals 1, so $5^0 = 1$.
 
+   </blockquote>
    </details>
 
 ## Arithmetic & Number Series (20)
@@ -6647,6 +6999,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 5001.** 201 trees on 2 km leave 200 equal gaps of 10 m each. A 50 km road at 10 m gaps has 5000 gaps, which need 5000 + 1 = **5001** trees.
 
@@ -6678,6 +7031,7 @@
    - Gap length = total length ÷ (number of objects − 1) for a straight line with both ends planted.
    - If trees are on **both sides** of the road, double the one-side count.
 
+   </blockquote>
    </details>
 
 2. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
@@ -6690,6 +7044,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 99.** 99 = 9 × 11 (= $3^2 \times 11$), so it has divisors other than 1 and itself; it is a *composite* number, not a prime.
 
@@ -6711,6 +7066,7 @@
    - Divisibility tests: by 3 → digit sum divisible by 3; by 9 → digit sum divisible by 9; by 11 → difference of alternate digit sums is 0 or a multiple of 11.
    - Common "looks prime but is not": 51 (3 × 17), 57 (3 × 19), 91 (7 × 13), 87 (3 × 29).
 
+   </blockquote>
    </details>
 
 3. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
@@ -6723,6 +7079,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 23.** From the second sentence $b = 3 \times 2 + 1 = 7$, and from the first $a = 3 \times 7 + 2 = 23$.
 
@@ -6745,6 +7102,7 @@
    - For chained divisions, solve from the **last** (innermost) step backwards.
    - Shortcut: $a = 3(3 \times 2 + 1) + 2 = 9 \times 2 + 3 \times 1 + 2 = 23$.
 
+   </blockquote>
    </details>
 
 4. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -6757,6 +7115,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 82.** The integers from −40 to 40 cancel out to a sum of 0, so we need one more integer, 41, to make the sum 41. That is −40 to 41, which is 82 numbers.
 
@@ -6782,6 +7141,7 @@
    - Symmetric negative and positive numbers cancel: $-k + \dots + k = 0$.
    - Common trap: forgetting to count 0 when the range crosses zero.
 
+   </blockquote>
    </details>
 
 5. **Find the missing number in the following sequence: 2, 6, 15, 31, 56, 92?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -6794,6 +7154,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 141.** The gaps between the terms are 4, 9, 16, 25, 36 — the perfect squares $2^2, 3^2, 4^2, 5^2, 6^2$. The next gap is $7^2 = 49$, so the next term is 92 + 49 = **141**.
 
@@ -6821,6 +7182,7 @@
    - Cubes to know: 1, 8, 27, 64, 125, 216.
    - Gaps of squares → second differences are odd numbers 5, 7, 9, 11, 13 (here 9−4 = 5, 16−9 = 7, …), a quick double check.
 
+   </blockquote>
    </details>
 
 6. **What is the sum of 1 + 3 + 5 ….. + 21?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -6833,6 +7195,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 121.** 1, 3, 5, …, 21 are the first 11 odd numbers, and the sum of the first $n$ odd numbers is $n^2$, so the sum is $11^2 = 121$.
 
@@ -6862,6 +7225,7 @@
 
    - Number of odd numbers from 1 to an odd number $L$ = $\frac{L + 1}{2}$.
 
+   </blockquote>
    </details>
 
 7. **Find the missing number: 5, 11, 23, 47, ….. ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -6874,6 +7238,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 95.** Each term is the previous term doubled plus 1: 47 × 2 + 1 = **95**.
 
@@ -6898,6 +7263,7 @@
    - If the differences themselves form a doubling series (6, 12, 24, 48), the rule is "× 2 + constant".
    - Related patterns: × 2 − 1 (3, 5, 9, 17, 33), × 3 + 1 (1, 4, 13, 40), $n^2 + 1$ (2, 5, 10, 17).
 
+   </blockquote>
    </details>
 
 8. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -6910,6 +7276,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 15.** In a 3 × 3 magic square that uses the numbers 1 to 9, every row, every column and both diagonals add up to the same number, called the *magic constant*, and it equals 15.
 
@@ -6939,6 +7306,7 @@
 
    - In the 3 × 3 square the centre is always 5 (the middle number of 1–9).
 
+   </blockquote>
    </details>
 
 9. **প্রথম n সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -6951,6 +7319,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) $n^2$.** The sum of the first $n$ odd natural numbers $1 + 3 + 5 + \dots + (2n - 1)$ is always $n^2$.
 
@@ -6978,6 +7347,7 @@
 
    - $n$-th odd number = $2n - 1$; $n$-th even number = $2n$.
 
+   </blockquote>
    </details>
 
 10. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
@@ -6990,6 +7360,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) $\frac{n(n+1)(2n+1)}{6}$.** This is the formula for the sum of squares $1^2 + 2^2 + \dots + n^2$. With $n = 7$ it gives $\frac{7 \times 8 \times 15}{6} = 140$.
 
@@ -7019,6 +7390,7 @@
 
    - Sum of cubes = (sum of numbers)² — a favourite exam fact.
 
+   </blockquote>
    </details>
 
 11. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -7031,6 +7403,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 465.** The sum of the first $n$ natural numbers is $\frac{n(n+1)}{2}$, so $1 + 2 + \dots + 30 = \frac{30 \times 31}{2} = 465$.
 
@@ -7061,6 +7434,7 @@
    - Sum of an AP = $\frac{n}{2}(\text{first} + \text{last})$.
    - Sum from $a$ to $b$ = (sum 1 to $b$) − (sum 1 to $a - 1$).
 
+   </blockquote>
    </details>
 
 12. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -7068,6 +7442,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 18.** The smallest prime between 60 and 80 is 61 and the largest is 79, so the difference is 79 − 61 = **18**.
 
@@ -7092,6 +7467,7 @@
    - Count by range: 1–10 → 4, 11–20 → 4, 21–30 → 2, 31–40 → 2, 41–50 → 3, 51–60 → 2, 61–70 → 2, 71–80 → 3, 81–90 → 2, 91–100 → 1.
    - To test if $n$ is prime, divide only by primes up to $\sqrt{n}$.
 
+   </blockquote>
    </details>
 
 13. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
@@ -7105,6 +7481,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) $10^{-6}$ m³.** 1 m = 100 cm, so 1 cm = $10^{-2}$ m and 1 cm³ = $(10^{-2})^3$ m³ = $10^{-6}$ m³.
 
@@ -7133,6 +7510,7 @@
 
    - Rule: square the factor for area, cube it for volume.
 
+   </blockquote>
    </details>
 
 14. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -7145,6 +7523,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 127th.** The series is an AP with first term $a = 5$ and common difference $d = 3$. From $383 = 5 + (n - 1) \times 3$ we get $n = 127$.
 
@@ -7176,6 +7555,7 @@
 
    - Quick test: $(L - a)$ must divide exactly by $d$; otherwise $L$ is not a term of the series.
 
+   </blockquote>
    </details>
 
 15. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -7188,6 +7568,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 138.** A number that is a multiple of both 8 and 18 is a multiple of their LCM, 72. Multiples of 72 below 10,000: $\lfloor 9999 \div 72 \rfloor = 138$.
 
@@ -7212,6 +7593,7 @@
    - Number of multiples of $k$ from 1 to $N$ = $\lfloor N / k \rfloor$; for "less than $N$" use $N - 1$.
    - Multiples of $a$ **or** $b$ up to $N$ = $\lfloor N/a \rfloor + \lfloor N/b \rfloor - \lfloor N/\text{LCM} \rfloor$ (inclusion–exclusion).
 
+   </blockquote>
    </details>
 
 16. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -7224,6 +7606,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 36.** For any two numbers, HCF × LCM = product of the numbers. So $12 \times 288 = 96 \times x$, which gives $x = 36$.
 
@@ -7248,6 +7631,7 @@
    - Both numbers must be multiples of the HCF — a quick way to cancel options (34, 38 and 40 are not multiples of 12).
    - The product rule holds for **two** numbers only, not three.
 
+   </blockquote>
    </details>
 
 17. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -7260,6 +7644,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 4.** The prime numbers from 1 to 10 are 2, 3, 5 and 7 — four of them.
 
@@ -7291,6 +7676,7 @@
    - Primes up to 20: 8; up to 50: 15; up to 100: 25.
    - Sum of primes from 1 to 10 = 2 + 3 + 5 + 7 = 17.
 
+   </blockquote>
    </details>
 
 18. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -7303,6 +7689,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer (as keyed): (ক) 216.** The question is incomplete as printed. The most likely intended reading is that each of the 6 members gives 6 taka to each of the 6 members (an amount equal to the family size), so the total is $6 \times 6 \times 6 = 6^3 = 216$.
 
@@ -7323,6 +7710,7 @@
    - Sum $1 + 2 + \dots + n = \frac{n(n+1)}{2}$; for $n = 6$ it is 21.
    - Cubes to know: $4^3 = 64$, $5^3 = 125$, $6^3 = 216$, $7^3 = 343$.
 
+   </blockquote>
    </details>
 
 19. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
@@ -7335,6 +7723,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 1/100.** $\frac{1}{100} = 0.01$, which is smaller than 0.02 and 10.
 
@@ -7360,6 +7749,7 @@
    - Common fractions: 1/2 = 0.5, 1/4 = 0.25, 1/5 = 0.2, 1/8 = 0.125, 1/10 = 0.1, 1/100 = 0.01.
    - To compare fractions with different denominators, cross-multiply: for $\frac{a}{b}$ vs $\frac{c}{d}$, compare $ad$ with $bc$.
 
+   </blockquote>
    </details>
 
 20. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
@@ -7372,6 +7762,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (D) 16.** The series is an AP with $a = 5$, $d = 3$ and last term 50. Number of terms $n = \frac{50 - 5}{3} + 1 = 15 + 1 = 16$.
 
@@ -7398,6 +7789,7 @@
    - Sum of these 16 terms = $\frac{16}{2}(5 + 50) = 8 \times 55 = 440$.
    - Common trap: dividing (last − first) by $d$ gives the gaps, not the terms — always add 1.
 
+   </blockquote>
    </details>
 
 ## Set Theory (17)
@@ -7412,6 +7804,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (A) 16.** People who speak at least one language = 60 − 8 = 52. By inclusion–exclusion, both = 38 + 30 − 52 = **16**.
 
@@ -7442,6 +7835,7 @@
    - Only A = $|A| - |A \cap B|$.
    - Three sets: $|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |B \cap C| - |A \cap C| + |A \cap B \cap C|$.
 
+   </blockquote>
    </details>
 
 2. **Out of 50 students in a class, 32 passed in Bangla, 28 passed in English, and 6 failed in both. How many passed in both subjects?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -7454,6 +7848,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 16.** 6 students failed both, so 50 − 6 = 44 passed in at least one subject. Both = 32 + 28 − 44 = **16**.
 
@@ -7479,6 +7874,7 @@
    - Same method in percentages: if 70% pass A, 60% pass B and 10% fail both, both = 70 + 60 − 90 = 40%.
    - "Only one subject" = union − both = 44 − 16 = 28.
 
+   </blockquote>
    </details>
 
 3. **Which one is the principle of inclusion/exclusion of two sets intersecting each other?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -7491,6 +7887,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) $|A \cup B| = |A| + |B| - |A \cap B|$.** When two sets overlap, adding $|A|$ and $|B|$ counts the common elements twice, so we subtract $|A \cap B|$ once.
 
@@ -7514,6 +7911,7 @@
    - Disjoint sets: $|A \cup B| = |A| + |B|$ (the *sum rule*).
    - With a universal set: neither = $|U| - |A \cup B|$.
 
+   </blockquote>
    </details>
 
 4. **In a class of 40 candidates, 25 passed English and 22 passed Mathematics. If 5 failed both subjects, how many passed both subjects?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -7526,6 +7924,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 12.** 5 candidates failed both, so 40 − 5 = 35 passed at least one subject. Both = 25 + 22 − 35 = **12**.
 
@@ -7551,6 +7950,7 @@
    - "Exactly one subject" = (A + B) − 2 × Both = 47 − 24 = 23.
    - The answer can never exceed the smaller set (22 here).
 
+   </blockquote>
    </details>
 
 5. **If A⊆B then A∩B:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
@@ -7563,6 +7963,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A.** If $A \subseteq B$, every element of $A$ is already in $B$, so the elements common to both are exactly the elements of $A$. Hence $A \cap B = A$.
 
@@ -7589,6 +7990,7 @@
    - Every set is a subset of itself, and $\Phi$ is a subset of every set.
    - A set with $n$ elements has $2^n$ subsets.
 
+   </blockquote>
    </details>
 
 6. **In a group there are 100 students. 72 students can speak English and 43 can speak French. Answer the following question.** *[BPDB Assistant Engineer (ICT) 10.05.2024 bitbox it book 395 (ET: BUET)]*  
@@ -7598,6 +8000,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: (i) English only = 57, (ii) French only = 28, (iii) both = 15.** We use the rule for two overlapping sets, called the *inclusion–exclusion principle*.
 
@@ -7629,6 +8032,7 @@
    | Exactly one | n(A) + n(B) − 2·n(A ∩ B) |
    | Neither | Total − n(A ∪ B) |
 
+   </blockquote>
    </details>
 
 7. **Two sets are called disjoint if their ______ is an empty set.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -7641,6 +8045,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) Intersection.** Two sets are *disjoint* when they have no element in common, so their intersection is the empty set: $A \cap B = \varnothing$.
 
@@ -7665,6 +8070,7 @@
    | Subset | $A \subseteq B$ means $A - B = \varnothing$ and $A \cap B = A$ |
    | Empty set | the set with no element, written $\varnothing$ or { } |
 
+   </blockquote>
    </details>
 
 8. **Of 100 students 90 passed in Bangla, 85 in Mathematics and 80 in both subjects. How many students failed in both subjects?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -7677,6 +8083,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 5.** Use the inclusion-exclusion rule to find how many passed at least one subject, then subtract from 100.
 
@@ -7703,6 +8110,7 @@
    - Only A: $n(A) - n(A \cap B)$ → here only Bangla = 10, only Math = 5
    - Three sets: $n(A \cup B \cup C) = n(A)+n(B)+n(C) - n(A\cap B) - n(B\cap C) - n(A\cap C) + n(A\cap B\cap C)$
 
+   </blockquote>
    </details>
 
 9. **In a room of 36 people, 20 players play chess while 28 players play poker. How many players pay both?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -7715,6 +8123,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 12.** Everyone in the room plays at least one game, so the union is 36, and inclusion-exclusion gives both = 20 + 28 − 36 = 12.
 
@@ -7744,6 +8153,7 @@
    - Smallest possible overlap = $n(A) + n(B) - \text{Total}$ (when nobody plays neither)
    - Largest possible overlap = the smaller set (here 20)
 
+   </blockquote>
    </details>
 
 10. **In a Group of 15, 7 can speak Spanish, 8 can speak French and 3 can speak neither. What fraction of the group can speak both French and Spanish?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -7756,6 +8166,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1/5.** 12 people speak at least one language, so both = 7 + 8 − 12 = 3, and 3 out of 15 is 1/5.
 
@@ -7781,6 +8192,7 @@
    - Both = $n(A) + n(B) - \text{at least one}$
    - The question may ask for a number, a fraction or a percentage — read the last line carefully (here 3 people = 1/5 = 20%).
 
+   </blockquote>
    </details>
 
 11. **Which of the following statements is the negation of the statements “4 is odd or -9 is positive”?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
@@ -7793,6 +8205,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 4 is even and −9 is negative.** By De Morgan's law, NOT (p OR q) = (NOT p) AND (NOT q).
 
@@ -7825,6 +8238,7 @@
 
    - Same law for sets: $(A \cup B)' = A' \cap B'$ and $(A \cap B)' = A' \cup B'$.
 
+   </blockquote>
    </details>
 
 12. **If A has 4 elements and B has 8 elements, then the minimum and maximum number of elements is A \cup B respectively?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
@@ -7837,6 +8251,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 8, 12.** The union is smallest when A sits inside B (8 elements) and largest when A and B share nothing (4 + 8 = 12).
 
@@ -7862,6 +8277,7 @@
 
    - Here $n(A \cap B)$ ranges from 0 to 4.
 
+   </blockquote>
    </details>
 
 13. **What is the Cartesian product of A = {1, 2} and B = {a, b}?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
@@ -7874,6 +8290,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) {(1,a), (2,a), (1,b), (2,b)}.** A × B is the set of all ordered pairs whose first element comes from A and second element comes from B.
 
@@ -7899,6 +8316,7 @@
    - $A \times \varnothing = \varnothing$
    - Number of relations from A to B = $2^{n(A) \cdot n(B)}$ (every subset of A × B is a relation)
 
+   </blockquote>
    </details>
 
 14. **If A= {1,2,3} and B= {1,2,5} then A-B=?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
@@ -7911,6 +8329,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) {3}.** A − B keeps the elements of A that are **not** in B; only 3 is in A but not in B.
 
@@ -7944,6 +8363,7 @@
 
    - $A - B \neq B - A$ in general; $n(A - B) = n(A) - n(A \cap B)$.
 
+   </blockquote>
    </details>
 
 15. **If set A = {1, 2} and B = {3, 4}, then A × B (the Cartesian product of set A and B) is** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
@@ -7956,6 +8376,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) {(1,3), (2,4), (1,4), (2,3)}.** A × B contains every ordered pair (a, b) with a from A and b from B — here 2 × 2 = 4 pairs.
 
@@ -7979,6 +8400,7 @@
    - $A \times B$ is a set of ordered pairs; $A \cup B$ is a set of single elements
    - If $n(A) = m$ and $n(B) = n$, the number of relations from A to B is $2^{mn}$
 
+   </blockquote>
    </details>
 
 16. **Two sets are called disjoint if the ________ is an empty set.** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
@@ -7991,6 +8413,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) intersection.** Two sets are disjoint exactly when their intersection is the empty set, $A \cap B = \varnothing$.
 
@@ -8012,6 +8435,7 @@
    - *Mutually* (pairwise) disjoint sets: every pair in the family has an empty intersection
    - A *partition* of a set is a family of non-empty, pairwise disjoint subsets whose union is the whole set
 
+   </blockquote>
    </details>
 
 17. **A relation R on set B is an equivalence relation if it is:** *[49th Special BCS (Computer Science) nipu bhai mcq 830]*  
@@ -8024,6 +8448,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Reflexive, symmetric and transitive.** A relation is an *equivalence relation* only when it has all three properties together.
 
@@ -8053,6 +8478,7 @@
    - "≤" on numbers is a partial order, not an equivalence (it is not symmetric).
    - Equivalence classes always form a *partition* of the set.
 
+   </blockquote>
    </details>
 
 ## Ratio & Proportion (13)
@@ -8067,6 +8493,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক — ৩:২.** Take Rahim's salary as 100 and find everyone else's salary from it.
 
@@ -8086,6 +8513,7 @@
    - "x% of A" = x/100 × A.
    - Always reduce the final ratio by the HCF (here HCF of 210 and 140 is 70).
 
+   </blockquote>
    </details>
 
 2. **The incomes of A and B are in the ratio 5:4 and their expenses are in the ratio 3:2. Each saves Tk 4,000. What is A's income?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -8098,6 +8526,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Tk 10,000.** Write incomes and expenses with two unknowns, use "saving = income − expense" for each person, and solve.
 
@@ -8119,6 +8548,7 @@
    - Saving = Income − Expenditure; Income = Expenditure + Saving.
    - Quick option check: try A = 10,000 → B = 8,000 → expenses 6,000 and 4,000 → ratio 3:2 ✓.
 
+   </blockquote>
    </details>
 
 3. **The ratio of milk to water in a mixture is 7:4. If 18 liters of water are added, the ratio becomes 7:10. The original quantity of milk was:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -8131,6 +8561,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 21 liters.** Only water is added, so the milk stays the same. Use that fact to find the multiplier.
 
@@ -8150,6 +8581,7 @@
    - When only one item is added or removed, the **other item stays fixed** — make its ratio parts equal in both ratios, then compare.
    - 1 part = (amount added) ÷ (change in parts).
 
+   </blockquote>
    </details>
 
 4. **In an office, the ratio of male to female employees is 5:3. After 12 female employees join, the ratio becomes 5:4. How many employees were there originally?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -8162,6 +8594,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 96.** The number of men does not change, so keep the men fixed and see how many "parts" the 12 new women add.
 
@@ -8182,6 +8615,7 @@
    - An original total in ratio a : b must be a multiple of (a + b). Here 8 → only 72 and 96 are possible; quick elimination.
    - The unchanged group fixes the scale of both ratios.
 
+   </blockquote>
    </details>
 
 5. **The ratio of milk and water in 64 liters of a mixture is 5:3. What amount of water is added to make the ratio 3:5?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -8194,6 +8628,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) $42\frac{2}{3}$ litres.** Find the milk and water in the 64 L first. Milk does not change when water is added, so set up the new ratio with milk fixed.
 
@@ -8212,6 +8647,7 @@
    - Then keep the unchanged liquid fixed and write the new ratio.
    - Required water = milk × (new water part ÷ new milk part) − old water = 40 × 5/3 − 24 = 128/3.
 
+   </blockquote>
    </details>
 
 6. **The ratio of male students to female students in a class is 13 to 19. If there are 224 people in the class, including one teacher, one administrator, and thirty evaluators, how many people in the class are male students?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -8224,6 +8660,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 78.** First remove the people who are not students, then split the students in the ratio 13 : 19.
 
@@ -8243,6 +8680,7 @@
    - Read carefully: remove any people or items that are outside the ratio before dividing.
    - The answer must be a multiple of its ratio term — a fast way to rule out options.
 
+   </blockquote>
    </details>
 
 7. **Three boys have marbles in the ration of 19:5:3. If the boy with the least number has 9 marbles, how many marbles does the boy with the highest number have?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -8255,6 +8693,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 57.** The boy with the least marbles has 3 parts, and 3 parts = 9 marbles, so 1 part = 3 marbles.
 
@@ -8272,6 +8711,7 @@
    - Value of 1 part = (known amount) ÷ (its ratio term). Then multiply by any other term.
    - Unknown share = known share × (its term ÷ known term) = 9 × 19/3 = 57.
 
+   </blockquote>
    </details>
 
 8. **In distributing milk at a summer camp, it is found that a quart of milk will fill wither 3 large glass tumblers or 5 small glass tumblers. How many small glass tumblers can be filled with one large glass tumbler?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -8284,6 +8724,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5/3.** One quart fills 3 large tumblers or 5 small tumblers, so 3 large = 5 small, and 1 large = 5/3 small.
 
@@ -8301,6 +8742,7 @@
    - If the same amount fills **a** big ones or **b** small ones, then 1 big = b/a small, and 1 small = a/b big.
    - A bigger container holds more, so "small per large" must be greater than 1 — here 5/3 > 1 ✓.
 
+   </blockquote>
    </details>
 
 9. **A jar contains white, red and green marbles in the ratios 2:3:5 Six more green marbles are added to the jars, and then the ratio becomes 2:3:7. How many white marbles are there in the jar?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -8313,6 +8755,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 6.** Only green marbles are added, so white stays the same. Compare white with green before and after.
 
@@ -8333,6 +8776,7 @@
    **Remember for the exam:**
    - Items that are not changed keep the same parts — the change in parts of the changed item tells you the value of 1 part.
 
+   </blockquote>
    </details>
 
 10. **Equal amounts of water were poured into two empty jars of different capacities, which made one jar 1/4 full and the other jar 1/3 full. If the water in the jar with the lesser capacity is then poured into the jar with the greater capacity, what fraction of the larger jar will be filled with water?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
@@ -8345,6 +8789,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1/2.** Call the equal amount of water V. Then find each jar's capacity from the fractions.
 
@@ -8363,6 +8808,7 @@
    - Equal amounts filling fractions 1/a and 1/b mean capacities are in the ratio a : b. The jar with the **smaller** fraction filled is the **bigger** jar.
    - Pick a handy number for V (for example 12 L → jars 48 L and 36 L → 24/48 = 1/2) to check quickly.
 
+   </blockquote>
    </details>
 
 11. **The ratio of two numbers is 3:4 and their L.C.M. is 84. Find one of the numbers.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -8375,6 +8821,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 28.** Write the numbers as 3k and 4k. Since 3 and 4 have no common factor, their L.C.M. is 3 × 4 × k = 12k.
 
@@ -8392,6 +8839,7 @@
    - Product of two numbers = H.C.F. × L.C.M. (here 21 × 28 = 7 × 84 = 588 ✓).
    - Every number must divide its L.C.M. — use this to cut options quickly.
 
+   </blockquote>
    </details>
 
 12. **If a/b = 4/5 and b/c = 15/16, then $\frac{c^2-a^2}{c^2+a^2}$ = ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -8404,6 +8852,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 7/25.** Join the two ratios to get a/c, then put simple values for a and c.
 
@@ -8424,6 +8873,7 @@
    - Once you know a ratio, just plug in the ratio numbers (a = 3, c = 4) — the k always cancels in such "homogeneous" expressions.
    - 3, 4, 5 triangle link: 16 − 9 = 7, 16 + 9 = 25 (7-24-25 is also a Pythagorean triple).
 
+   </blockquote>
    </details>
 
 13. **If x : y = 5 : 3, then (8x − 5y) : (8x + 5y) = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -8436,6 +8886,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 5:11.** Put x = 5 and y = 3 (the ratio numbers) straight into the expressions.
 
@@ -8451,6 +8902,7 @@
    - If x : y = a : b, write x = ak, y = bk; in any expression where every term has the same power, k cancels, so you can simply use x = a, y = b.
    - Always reduce the final ratio by the H.C.F. (here 5).
 
+   </blockquote>
    </details>
 
 ## Average & Age Problems (12)
@@ -8465,6 +8917,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 41.8°C.** The first 4 days and the last 4 days together count 8 days, but a week has 7 — so the 4th day is counted twice: (160.8 + 165.2) − 284.2 = 41.8°C.
 
@@ -8496,6 +8949,7 @@
    - "First 6 + last 6" of 11 numbers → the **6th number** is common.
    - Always turn averages into sums before adding or subtracting.
 
+   </blockquote>
    </details>
 
 2. **বাবার বয়স কন্যার বয়সের চারগুণ। পাঁচ বছর পূর্বে বাবার বয়স কন্যার বয়সের সাতগুণ হলে কন্যার বর্তমান বয়স কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -8508,6 +8962,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 10 years.** If the daughter is 10, the father is 40. Five years ago they were 5 and 35, and 35 = 7 × 5 ✓.
 
@@ -8543,6 +8998,7 @@
    - The age **difference** never changes (here 40 − 10 = 30 now and 35 − 5 = 30 then).
    - Quick check in an MCQ: plug each option back into both conditions.
 
+   </blockquote>
    </details>
 
 3. **A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780], [Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -8555,6 +9011,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 12 years.** The son is 12 and the father is 36; after 12 years they will be 24 and 48, and 48 = 2 × 24 ✓.
 
@@ -8586,6 +9043,7 @@
    - Age difference is fixed: father − son = 3s − s = 2s. When the father becomes twice the son, the son's age equals that difference. So son then = 2s = 24, which means 24 − 12 = 12 now — a one-line shortcut.
    - Ratio form: if present ratio is a : b, write ages as $ak$ and $bk$, then shift both by the same years.
 
+   </blockquote>
    </details>
 
 4. **The average of six numbers is 30. The average of the first four numbers is 25, and the average of the last three numbers is 35. What is the fourth number?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -8598,6 +9056,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 25.** The first four and the last three together cover seven places, but there are only six numbers — so the 4th number is counted twice: 100 + 105 − 180 = 25.
 
@@ -8626,6 +9085,7 @@
    - The same idea works for "first 4 days and last 4 days of a week" (the 4th day is common).
    - Average of consecutive integers = the middle number (or the mean of the first and last).
 
+   </blockquote>
    </details>
 
 5. **The present ages of a father and son are in the ratio of 4:1. After 5 years, their ages will be in the ratio of 3:1. What is the present age of the son?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
@@ -8638,6 +9098,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 10 years.** If the son is 10 and the father 40 (ratio 4 : 1), after 5 years they are 15 and 45, a ratio of 3 : 1 ✓.
 
@@ -8672,6 +9133,7 @@
    - Cross-multiply the new ratio: $\frac{4x+5}{x+5} = \frac{3}{1}$.
    - Fixed difference trick: difference = 3x = 30 now, and it stays 30. When the ratio is 3 : 1 the difference is 2 parts, so 1 part = 15 = son's age after 5 years → son now 10.
 
+   </blockquote>
    </details>
 
 6. **The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -8684,6 +9146,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 6 years ago.** Six years ago the father was 30 and the son was 10, and 30 = 3 × 10 ✓.
 
@@ -8715,6 +9178,7 @@
    - Difference trick: the age gap is always 36 − 16 = 20 years. When the father is 3 times the son, the gap is 2 "parts", so 1 part = 10 = son's age then. Son was 10 → that was 16 − 10 = 6 years ago.
    - "$x$ years ago" → subtract $x$ from both; "after $x$ years" → add $x$ to both.
 
+   </blockquote>
    </details>
 
 7. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
@@ -8727,6 +9191,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) n < m < o.** M is older than N, so n < m. M is younger than O, so m < o. Joining them: n < m < o.
 
@@ -8751,6 +9216,7 @@
    - Combine two inequalities through the common person (here M) to make a chain.
    - In ordering questions, write the youngest on the left and the oldest on the right, then match the option.
 
+   </blockquote>
    </details>
 
 8. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -8763,6 +9229,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 40 years.** Both groups have the same three sons and the same size (4 people). So a 2.5-year gap in the averages means the father is 2.5 × 4 = 10 years older than the mother: 50 − 10 = 40.
 
@@ -8795,6 +9262,7 @@
    - So: difference of the two people = change in average × group size (here 2.5 × 4 = 10).
    - The same trick solves "a new student replaces one, and the average rises by…" questions.
 
+   </blockquote>
    </details>
 
 9. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
@@ -8808,6 +9276,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 11p + 6** — reading the garbled question as: "y's age is p times x's age. After 6 years, x's age will be 17. Find y's age after 6 years in terms of p."
 
@@ -8836,6 +9305,7 @@
    - "y is p times x" → $y = p \times x$, never $x + p$.
    - When an age shifts, add the years to the **whole** expression: $11p \to 11p + 6$, not $11(p + 6)$.
 
+   </blockquote>
    </details>
 
 10. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -8848,6 +9318,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 10 : 3.** The present ages are 40 and 12, and 40 : 12 = 10 : 3.
 
@@ -8887,6 +9358,7 @@
    - Reduce the final ratio by the HCF (40 and 12 → HCF 4).
    - Always do a final check with both conditions.
 
+   </blockquote>
    </details>
 
 11. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -8899,6 +9371,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 14.** The daughter is 19 now (mother 38 = 19 + 19), so five years back she was 14.
 
@@ -8929,6 +9402,7 @@
    - If "difference = child's present age", then the parent is exactly **twice** the child now.
    - Read the last line carefully: "five years back", "after 3 years" — answer the exact time asked.
 
+   </blockquote>
    </details>
 
 12. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -8941,6 +9415,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) m + 2.** The five numbers are m, m+1, m+2, m+3, m+4; their average is the middle one, m + 2.
 
@@ -8968,6 +9443,7 @@
    - For an even count (say 6 consecutive integers from m), the average = $m + 2.5$.
    - Average of first n natural numbers = $\frac{n+1}{2}$; of first n odd numbers = $n$; of first n even numbers = $n + 1$.
 
+   </blockquote>
    </details>
 
 ## Permutation & Combination (12)
@@ -8982,6 +9458,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 9.** With $n$ people, the number of handshakes is $\frac{n(n-1)}{2}$. Setting it to 36 gives $n(n-1) = 72 = 9 \times 8$, so $n = 9$.
 
@@ -9018,12 +9495,14 @@
    - Same formula: number of matches in a round-robin tournament, lines through n points, edges in a complete graph $K_n$, diagonals + sides of an n-gon.
    - Diagonals of an n-sided polygon = $\frac{n(n-3)}{2}$.
 
+   </blockquote>
    </details>
 
 2. **(a) Let A= \{1,2,3,4,5,6,7,8\}. If five integers are selected from A, prove that at least one pair of the selected integers has a sum of 9. Use the Pigeonhole Principle.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 231]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer (proof):** Split A into four pairs that each add up to 9: {1, 8}, {2, 7}, {3, 6}, {4, 5}. Choosing 5 numbers from only 4 pairs forces two of them into the same pair, and that pair sums to 9.
 
@@ -9046,6 +9525,7 @@
    - Classic examples: among 13 people, two share a birth month; among 367 people, two share a birthday.
    - The hard part is always **choosing the right pigeonholes** (here, the pairs that sum to 9).
 
+   </blockquote>
    </details>
 
 3. **If |A| = m, |B| = n then the number of injective functions A → B (m \<= n) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
@@ -9058,6 +9538,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) P(n, m).** An injective (one-to-one) function sends different elements of A to different elements of B, so we are arranging m distinct images out of n: $P(n, m) = \frac{n!}{(n-m)!}$.
 
@@ -9093,6 +9574,7 @@
    | Relations | $2^{mn}$ |
    | Injective when m > n | 0 |
 
+   </blockquote>
    </details>
 
 4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
@@ -9105,6 +9587,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 63.** Choose 5 of the 7 men in C(7, 5) = 21 ways and 2 of the 3 women in C(3, 2) = 3 ways; together 21 × 3 = 63 ways.
 
@@ -9132,6 +9615,7 @@
    - $C(n, r) = C(n, n-r)$, so C(7, 5) = C(7, 2) — always compute the smaller one.
    - $P(n, r) = C(n, r) \times r!$
 
+   </blockquote>
    </details>
 
 5. **In a class there are 4 boys and 4 girls. Two students are selected at random, what is the probability that both will be girls?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
@@ -9145,6 +9629,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 3/14.** We pick 2 students out of 8, and we want both of them to be girls. So we count "ways to pick 2 girls" and divide by "ways to pick any 2 students".
 
@@ -9169,6 +9654,7 @@
    - Same class, both boys = $^4C_2/^8C_2$ = 3/14; one boy and one girl = $\frac{4 \times 4}{28}$ = 4/7.
    - The three answers (both girls, both boys, one of each) add up to 1: 3/14 + 3/14 + 8/14 = 1.
 
+   </blockquote>
    </details>
 
 6. **১০ টি বইয়ের মধ্যে ৪টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
@@ -9181,6 +9667,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. 70.** If 2 particular books must always be left out, we choose all 4 books from the remaining 8 books, which gives $^8C_4 = 70$ ways.
 
@@ -9207,6 +9694,7 @@
    - Example: 10 books, choose 4, 2 fixed books always included → $^8C_2$ = 28.
    - $^nC_r = {}^nC_{n-r}$, so $^8C_4$ is the largest value in its row (70).
 
+   </blockquote>
    </details>
 
 7. **DIGITAL শব্দটি বর্ণগুলিকে কত প্রকারে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে থাকে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -9219,6 +9707,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. 360.** Tie the three vowels together as one block, arrange the block with the 4 consonants, then arrange the vowels inside the block.
 
@@ -9241,6 +9730,7 @@
    - All arrangements of DIGITAL = $\frac{7!}{2!}$ = 2520.
    - "Vowels never together" = total − together = 2520 − 360 = 2160.
 
+   </blockquote>
    </details>
 
 8. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -9253,6 +9743,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 68.** Count the 1-digit, 2-digit and 3-digit numbers separately, because every number below 500 has at most 3 digits.
 
@@ -9275,6 +9766,7 @@
    - With repetition, each place has the full number of choices; without repetition, the choices drop by 1 at each place.
    - Same digits, no repetition, below 500: 4 + (4 × 3) + (3 × 3 × 2) = 4 + 12 + 18 = 34.
 
+   </blockquote>
    </details>
 
 9. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
@@ -9287,6 +9779,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 38.** The exact minimum is 37 by the pigeonhole principle, but 37 is not printed. Among the printed choices, 38 is the smallest number that still guarantees it.
 
@@ -9311,6 +9804,7 @@
    - At least 2 born in the same month → 13; at least 3 → 25; at least 4 → 37.
    - Same birthday (day of year, 366 days) → 367 people.
 
+   </blockquote>
    </details>
 
 10. **How many bits string of length 4 bit possible such that they contain 2 ones and 2 zeros?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)]*  
@@ -9323,6 +9817,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 6.** A 4-bit string with two 1s and two 0s is fixed once we choose which 2 of the 4 positions hold the 1s, so the count is $^4C_2 = 6$.
 
@@ -9344,6 +9839,7 @@
    - Length 4 counts by number of 1s: 1, 4, 6, 4, 1 (sum 16) — this is a row of Pascal's triangle.
    - At least one 1 = $2^n - 1$.
 
+   </blockquote>
    </details>
 
 11. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
@@ -9356,6 +9852,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 6.** Pick which 2 of the 4 positions get the 1s: $^4C_2 = 6$ ways. The other 2 positions get 0s automatically.
 
@@ -9376,6 +9873,7 @@
    - Example: length 5 with exactly two 1s → $^5C_2$ = 10; length 8 with exactly three 1s → $^8C_3$ = 56.
    - Exactly k zeros is the same as exactly (n − k) ones, and $^nC_k = {}^nC_{n-k}$.
 
+   </blockquote>
    </details>
 
 12. **The number of binary strings of length 5 is:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
@@ -9388,6 +9886,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 32.** Each of the 5 positions can be 0 or 1, so the number of binary strings is $2^5 = 32$.
 
@@ -9410,6 +9909,7 @@
    - Strings of length n with exactly r ones = $^nC_r$.
    - Binary palindromes of length n = $2^{\lceil n/2 \rceil}$ (length 5 → 8).
 
+   </blockquote>
    </details>
 
 ## Time, Work & Distance (11)
@@ -9424,6 +9924,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.4 hours.** Together the pipes fill $\frac{1}{4} + \frac{1}{6} = \frac{5}{12}$ of the tank per hour, so the full tank takes $\frac{12}{5} = 2.4$ hours (2 hours 24 minutes).
 
@@ -9455,6 +9956,7 @@
    - Emptying (outlet) pipes get a **minus** sign.
    - Answer together is always less than the faster pipe's time.
 
+   </blockquote>
    </details>
 
 2. **একটি বানর তৈলাক্ত বাঁশ বেয়ে ১ মিনিটে ৪ ফুট উঠে, পরের মিনিটে ১ ফুট নামে। এক ক্ষেত্রে ২২ ফুট লম্বা বাঁশের শীর্ষে পৌঁছাতে কত সময় লাগবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -9467,6 +9969,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 13 minutes.** The monkey gains 3 ft net every 2 minutes. After 12 minutes it is at 18 ft, and in the 13th minute it climbs 4 ft and reaches the 22 ft top — it does not slip back after reaching the top.
 
@@ -9503,6 +10006,7 @@
    - Here: $\frac{22 - 4}{4 - 1} \times 2 + 1 = 6 \times 2 + 1 = 13$.
    - The same logic solves "frog in a well" and "snail on a wall" questions.
 
+   </blockquote>
    </details>
 
 3. **If a man rows at 5km/hr in still water and 3.5 km/hr against the current, find his rate along the current.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
@@ -9515,6 +10019,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 6.5 km/h.** Upstream speed = boat − stream, so the stream is 5 − 3.5 = 1.5 km/h; downstream speed = 5 + 1.5 = 6.5 km/h.
 
@@ -9549,6 +10054,7 @@
    | Boat speed in still water | (D + U) / 2 |
    | Stream speed | (D − U) / 2 |
 
+   </blockquote>
    </details>
 
 4. **It takes 5 hours to fill a container using machine A. The same container can be filled suing Machin B in 10 hours. When the container is full, Machine C can fully empty the container in 20 containers how long will it take for the container to be completely filled?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
@@ -9561,6 +10067,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4 hours.** Net rate = $\frac{1}{5} + \frac{1}{10} - \frac{1}{20} = \frac{1}{4}$ of the container per hour, so it fills in 4 hours.
 
@@ -9592,6 +10099,7 @@
    - LCM method: capacity = LCM of all times, efficiency = capacity ÷ time.
    - Time = 1 ÷ (net rate). If the net rate is negative, the tank empties instead.
 
+   </blockquote>
    </details>
 
 5. **Two trucks 300 km away are travelling towards each other with a constant speed. Truck A is moving at a constant speed of 50 km/h. How long does it take for them to meet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
@@ -9604,6 +10112,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3 hours** — assuming truck B also runs at 50 km/h, which is what "a constant speed" for both trucks implies. They close the gap at 50 + 50 = 100 km/h, so 300 ÷ 100 = 3 hours.
 
@@ -9633,6 +10142,7 @@
    - Meeting time = initial gap ÷ relative speed.
    - The same rule gives the crossing time of two trains (gap = sum of their lengths).
 
+   </blockquote>
    </details>
 
 6. **If 12 men work on a particular task. it takes them 24 days to complete it. On the other hand, 12 women can complete the same task in 12 days. How many days it takes if the 12 men and 12 women cooperated with each other to finish to finish the same task?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
@@ -9645,6 +10155,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 8 days.** 12 men do $\frac{1}{24}$ of the task per day and 12 women do $\frac{1}{12}$; together that is $\frac{1}{8}$ per day, so 8 days.
 
@@ -9673,6 +10184,7 @@
    - Man-days rule: $M_1 D_1 = M_2 D_2$ (for the same work). Full form: $\frac{M_1 D_1 H_1}{W_1} = \frac{M_2 D_2 H_2}{W_2}$.
    - Here one woman works twice as fast as one man (12 days vs 24 days for the same number).
 
+   </blockquote>
    </details>
 
 7. **A train 220 m long is moving at 45km/h. The time taken by the train to cross a tunnel 260m long. Is** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -9685,6 +10197,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 38 sec.** The train must cover 220 + 260 = 480 m at 45 km/h = 12.5 m/s, which takes 480 ÷ 12.5 = 38.4 s — about 38 seconds.
 
@@ -9715,6 +10228,7 @@
    - km/h → m/s: × 5/18 (45 → 12.5, 54 → 15, 72 → 20, 90 → 25).
    - If the exact answer is not printed, pick the nearest option (here 38.4 → 38).
 
+   </blockquote>
    </details>
 
 8. **A floor with dimension of 20 feet to 35 feet is needed to be tiled. Two workers can tile that floor in 2 hours and 30 minutes. If they are joined by three other workers of similar ability. How many hours will it take to tile the floor?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
@@ -9727,6 +10241,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 1 hr.** Two workers taking 2.5 hours means the job is 2 × 2.5 = 5 worker-hours. With 2 + 3 = 5 workers, it takes 5 ÷ 5 = 1 hour.
 
@@ -9755,6 +10270,7 @@
    - Convert minutes to hours first: 2 hours 30 minutes = 2.5 hours.
    - Extra data (like the floor size) is often a distractor.
 
+   </blockquote>
    </details>
 
 9. **A train went 300 km from city X to city Y at an average speed of 100 km/h. At what speed did it travel on the way back if its average speed for the whole trip was 120 km/h.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -9767,6 +10283,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 150 km/h.** The whole 600 km at an average of 120 km/h takes 5 hours. The trip out took 300 ÷ 100 = 3 hours, so the return took 2 hours: 300 ÷ 2 = 150 km/h.
 
@@ -9798,6 +10315,7 @@
    - Same **time** at each speed: average speed = $\frac{x+y}{2}$.
    - The round-trip average is always **less** than the simple average of the two speeds.
 
+   </blockquote>
    </details>
 
 10. **A boat sailing against a stream of river takes 6 hours to travel 24 kms, while sailing with the stream it takes 4 hours to travel the same distance. What is the speed of the stream?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
@@ -9810,6 +10328,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1 km/hr.** Upstream speed = 24 ÷ 6 = 4 km/h, downstream speed = 24 ÷ 4 = 6 km/h, so the stream is (6 − 4) ÷ 2 = 1 km/h.
 
@@ -9845,6 +10364,7 @@
 
    - Common trap: forgetting to divide by 2 (that would give 2 km/h).
 
+   </blockquote>
    </details>
 
 11. **Length of a train is 170 meters and speed of train is 63 km/hour. This train can pass a bridge in 30 seconds, then find the length of the bridge.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
@@ -9857,6 +10377,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 355 m.** At 63 km/h = 17.5 m/s, the train covers 17.5 × 30 = 525 m in 30 s. That distance is train + bridge, so the bridge = 525 − 170 = 355 m.
 
@@ -9881,6 +10402,7 @@
    - km/h → m/s: × 5/18 (63 → 17.5, 36 → 10, 72 → 20).
    - Unknown length = (speed × time) − known length.
 
+   </blockquote>
    </details>
 
 ## Probability & Statistics (11)
@@ -9895,6 +10417,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 22.** The data has 6 values, an even number, so the median is the average of the two middle values: (19 + 25) ÷ 2 = 22.
 
@@ -9919,6 +10442,7 @@
    | Mode (প্রচুরক) | the value that appears most often | none (all appear once) |
    | Range (পরিসর) | largest − smallest | 32 − 10 = 22 |
 
+   </blockquote>
    </details>
 
 2. **তিনটি মুদ্রা একত্রে নিক্ষেপ করা হলো। কমপক্ষে একটি হেড হওয়ার সম্ভাবনা কত?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -9931,6 +10455,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 7/8.** The only outcome with no head is TTT, so P(at least one head) = 1 − 1/8 = 7/8.
 
@@ -9953,6 +10478,7 @@
    - P(at least one head with n coins) = $1 - \frac{1}{2^n}$: 2 coins → 3/4, 3 coins → 7/8, 4 coins → 15/16.
    - P(exactly k heads with n coins) = $\frac{^nC_k}{2^n}$; for 3 coins: 1/8, 3/8, 3/8, 1/8.
 
+   </blockquote>
    </details>
 
 3. **Which chart is most suitable for showing the percentage distribution of data?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
@@ -9965,6 +10491,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Pie Chart.** A pie chart shows how a whole (100%) is split into parts, so it is the best choice for a percentage distribution.
 
@@ -9988,6 +10515,7 @@
    - Slice angle = (value ÷ total) × 360°.
    - A pie chart works best with a few categories that add up to 100%.
 
+   </blockquote>
    </details>
 
 4. **Two fair coins are tossed simultaneously. What is the probability of getting exactly one head?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
@@ -10000,6 +10528,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1/2.** Out of the 4 equally likely outcomes, exactly one head appears in 2 of them (HT and TH), so the probability is 2/4 = 1/2.
 
@@ -10021,6 +10550,7 @@
    - HT and TH are two different outcomes — never merge them.
    - 2 coins: P(0 H) = 1/4, P(1 H) = 1/2, P(2 H) = 1/4.
 
+   </blockquote>
    </details>
 
 5. **What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
@@ -10033,6 +10563,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 5/16.** "At least three heads" means exactly 3 heads or exactly 4 heads; that is 4 + 1 = 5 outcomes out of 16.
 
@@ -10054,6 +10585,7 @@
    - P(at least 1 head) = 15/16; P(at most 1 head) = 5/16; P(exactly 2) = 6/16 = 3/8.
    - "At least k" = add the counts from k up to n; or use 1 − (counts below k).
 
+   </blockquote>
    </details>
 
 6. **Random(n) is a function that returns an integer ≥ 0 and < n with uniform probability. When the following procedure is run on integer variables A, B and C, what is the probability that C will be 0?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
@@ -10072,6 +10604,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1/10.** C is 0 only when A equals B. Out of 100 equally likely (A, B) pairs, exactly 10 have A = B, so the probability is 10/100 = 1/10.
 
@@ -10094,6 +10627,7 @@
    - Here P(C ≠ 0) = 9/10; P(C > 0) = P(C < 0) = 45/100 = 9/20 (by symmetry).
    - Random(n) giving values 0 to n − 1 has n values, not n + 1.
 
+   </blockquote>
    </details>
 
 7. **In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
@@ -10106,6 +10640,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 3.** The even numbers on a six-sided die are 2, 4 and 6, so there are 3 favourable outcomes.
 
@@ -10124,6 +10659,7 @@
    - Even = {2, 4, 6}, odd = {1, 3, 5}, prime = {2, 3, 5}, multiple of 3 = {3, 6}.
    - P(even) = P(odd) = 1/2; P(prime) = 1/2; P(number > 4) = 2/6 = 1/3.
 
+   </blockquote>
    </details>
 
 8. **The mode and mean is given by 7 and 8 respectively. Then the median is:** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -10136,6 +10672,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 23/3.** Use the empirical relation Mode = 3 Median − 2 Mean: 7 = 3 × Median − 16, so Median = 23/3.
 
@@ -10159,6 +10696,7 @@
    - Symmetric data: Mean = Median = Mode.
    - Positive skew: Mean > Median > Mode; negative skew: Mean < Median < Mode.
 
+   </blockquote>
    </details>
 
 9. **If P(A) = 0.6, P(B) = 0.4, P(B/A) = 0.2 then find P(A \cup B) = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
@@ -10171,6 +10709,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) 0.88.** First find P(A ∩ B) from the conditional probability, then use the addition rule: 0.6 + 0.4 − 0.12 = 0.88.
 
@@ -10194,6 +10733,7 @@
    - Independent events: $P(A \cap B) = P(A)P(B)$; mutually exclusive: $P(A \cap B) = 0$.
    - From this question: $P(A|B) = 0.12/0.4 = 0.3$.
 
+   </blockquote>
    </details>
 
 10. **What is the probability of getting a sum of six if two dices are thrown at one?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -10206,6 +10746,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. 5/36.** Two dice give 36 equal outcomes, and 5 of them add up to 6.
 
@@ -10229,6 +10770,7 @@
    - Shortcut: for sum s from 2 to 7, ways = s − 1; for s from 7 to 12, ways = 13 − s.
    - Sum 7 is the most likely (6/36 = 1/6). A doublet (same number on both) = 6/36 = 1/6.
 
+   </blockquote>
    </details>
 
 11. **A fair six-sided die is rolled. Find the probability of getting an odd number or a number less than 4.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
@@ -10241,6 +10783,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. 2/3.** "Odd or less than 4" covers the faces {1, 2, 3, 5}, which is 4 of the 6 faces, so the probability is 4/6 = 2/3.
 
@@ -10268,6 +10811,7 @@
    - Here P(odd and less than 4) = 2/6 = 1/3.
    - If two events cannot happen together (mutually exclusive), just add.
 
+   </blockquote>
    </details>
 
 ## Analytical Reasoning (10)
@@ -10282,6 +10826,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) East.** X and Y are both 40 m from Z and equally far south, so they are on the same horizontal line; X is to the west and Y to the east, so Y is due **east** of X.
 
@@ -10307,6 +10852,7 @@
    - NE and NW at equal distances → also an East–West line.
    - Opposite directions: N ↔ S, E ↔ W, NE ↔ SW, NW ↔ SE.
 
+   </blockquote>
    </details>
 
 2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -10319,6 +10865,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Mother.** A's father's wife is A's mother; her mother is A's grandmother; the grandmother has only one child, so that child C must be A's mother.
 
@@ -10343,6 +10890,7 @@
    - Mother's mother = maternal grandmother; father's mother = paternal grandmother.
    - Mother's brother = maternal uncle (mama); father's brother = paternal uncle (chacha).
 
+   </blockquote>
    </details>
 
 3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -10355,6 +10903,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Son** (as keyed). B is A's mother, so A is B's child; the question does not state A's gender, so "Son" or "Daughter" would both fit — the key takes A as male.
 
@@ -10378,6 +10927,7 @@
    - "Only child" means the person is the parent already in the chain.
    - When gender is not given, choose the option that fits the generation; note that the key may assume male.
 
+   </blockquote>
    </details>
 
 4. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
@@ -10390,6 +10940,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) গোলক.** A গোলক (sphere) is a three-dimensional (3D) solid; the other three are flat, two-dimensional (2D) shapes.
 
@@ -10413,6 +10964,7 @@
 
    - Odd-one-out questions usually hide one rule (2D vs 3D, living vs non-living, synonym vs antonym). Find the rule that three options share.
 
+   </blockquote>
    </details>
 
 5. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
@@ -10425,6 +10977,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ঠোঁট.** This is the Bengali form of the classic analogy "Cup : Lip :: Bird : Beak". In Bengali both "lip" and "beak" are ঠোঁট.
 
@@ -10440,6 +10993,7 @@
    - Step 2: use the same sentence for the second pair ("a bird is used with its ___").
    - Common relation types: part–whole (wheel : car), worker–tool (carpenter : saw), animal–home (bird : nest, lion : den), animal–young (cow : calf, dog : puppy), synonym (big : large), antonym (hot : cold).
 
+   </blockquote>
    </details>
 
 6. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
@@ -10452,6 +11006,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) বিড়াল.** দ্বিপদ (two-footed) : চতুষ্পদ (four-footed) :: উটপাখি (ostrich, two-footed) : বিড়াল (cat, four-footed).
 
@@ -10472,6 +11027,7 @@
    | অষ্টপদ | eight legs | spider |
    | অপদ | no legs | snake |
 
+   </blockquote>
    </details>
 
 7. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -10484,6 +11040,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4.24 meters.** After cancelling the south walk, A is 3 m north and 3 m east of the start, so the straight-line distance is $\sqrt{3^2 + 3^2} = \sqrt{18} \approx 4.24$ m.
 
@@ -10509,6 +11066,7 @@
    - $\sqrt{2} \approx 1.414$, so $3\sqrt{2} \approx 4.24$, $5\sqrt{2} \approx 7.07$
    - Common triples: 3-4-5, 5-12-13, 6-8-10, 8-15-17
 
+   </blockquote>
    </details>
 
 8. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
@@ -10521,6 +11079,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2.** Split the 8 balls into groups of 3, 3 and 2. One weighing cuts the suspects to at most 3, and a second weighing finds the heavy ball.
 
@@ -10551,6 +11110,7 @@
    - Here $3^1 = 3 < 8 \leq 9 = 3^2$, so k = 2.
    - 12 balls with one odd ball (heavier **or** lighter, unknown) need 3 weighings.
 
+   </blockquote>
    </details>
 
 9. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
@@ -10565,6 +11125,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক — "২য়" (the Second Industrial Revolution).** The use of electricity as a power source is the main mark of the Second Industrial Revolution, which began in the late 19th century (around 1870).
 
@@ -10587,6 +11148,7 @@
    - The phrase "Fourth Industrial Revolution" was made popular by Klaus Schwab of the World Economic Forum (2016).
    - This block also holds the syllogism item (answered at its end) and several other RPCL 2025 questions, each with its own answer line.
 
+   </blockquote>
    </details>
 
 **ম্যারাথন যেমন একটি দৌড়, ঠিক তেমনি শীতঘুমদাতা (hibernation) হলো-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
@@ -10598,9 +11160,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    ম্যারাথন হলো এক প্রকার দৌড়, আর হাইবারনেশন (hibernation) হলো শীতকালীন ঘুম (winter sleep)।
 
+   </blockquote>
    </details>
 
 **রামন বলছে 'অনূজের মা হলো আমার মায়ের একমাত্র মেয়ে' তাহলে রামনের সাথে অনূজের সম্পর্ক কি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
@@ -10612,9 +11176,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    রামনের মায়ের একমাত্র মেয়ে হলো রামনের বোন। রামনের বোন যদি অনূজের মা হয়, তবে রামন অনূজের মামা, এবং অনূজ রামনের ভাগিনা।
 
+   </blockquote>
    </details>
 
 **এই চিত্রটিতে মোট কতটি ত্রিভুজ আছে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
@@ -10626,9 +11192,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    চিত্রটি অনুপস্থিত থাকায় সঠিক উত্তর দেওয়া সম্ভব নয়।
 
+   </blockquote>
    </details>
 
 **নিচের সংখ্যার ধারাটিতে ভুল সংখ্যা খুঁজে বের করুন: ৮,১৩, ২১, ৩২, ৪৭, ৬৩, ৮৩** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
@@ -10640,9 +11208,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    পার্থক্যগুলো হলো ৫, ৮, ১১, ১৪, ১৭, ২০ (৩ করে বাড়ছে)। ৩২ + ১৪ = ৪৬ হওয়ার কথা, কিন্তু আছে ৪৭।
 
+   </blockquote>
    </details>
 
 **একটি সারিতে ব্যক্তিদের মধ্যে, সাবিকের অবস্থান বাম দিক থেকে ২৬তম এবং ডান দিক থেকে ৩৫তম। তাহলে সারিতে মোট ছাত্রছাত্রীর সংখ্যা হবে:** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -10654,18 +11224,22 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    মোট ছাত্রছাত্রী = বাম থেকে অবস্থান + ডান থেকে অবস্থান - ১ = ২৬ + ৩৫ - ১ = ৬০ জন।
 
+   </blockquote>
    </details>
 
    answer: Syllogism  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    Two premises leading to a necessary conclusion about the subject is the classic form of a syllogism.
 
+   </blockquote>
    </details>
 
 10. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
@@ -10678,6 +11252,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) শহর.** Rearranging the letters R-A-P-I-S gives **PARIS**, the capital city of France.
 
@@ -10693,6 +11268,7 @@
    - Try common starting letters: a consonant followed by a vowel usually starts the word (P-A…).
    - Practice examples: NIAPS → SPAIN (country); LIEN → NILE (river); DNOLON → LONDON (city); AIDNI → INDIA (country); KADHA → DHAKA (city).
 
+   </blockquote>
    </details>
 
 ## Speed, Time & Distance (10)
@@ -10707,6 +11283,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক — ২৪ সেকেন্ড (24 seconds).** To cross a platform, the train must cover its own length plus the platform length.
 
@@ -10730,6 +11307,7 @@
    - km/h → m/s: × 5/18. m/s → km/h: × 18/5.
    - Same direction: relative speed = difference. Opposite direction: relative speed = sum.
 
+   </blockquote>
    </details>
 
 2. **Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -10742,6 +11320,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) 200 m.** The person sits in the slower train, so the faster train passes him at the **relative speed** (the difference of the speeds, since both go the same way). The distance covered is only the length of the faster train.
 
@@ -10761,6 +11340,7 @@
    - Passing a whole train → distance = sum of both lengths.
    - 18 km/h = 5 m/s and 36 km/h = 10 m/s — handy pairs to remember.
 
+   </blockquote>
    </details>
 
 3. **A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -10773,6 +11353,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 13 km/h.** Find the downstream and upstream speeds, then take their average to get the boat's speed in still water.
 
@@ -10793,6 +11374,7 @@
    - S (stream) = (Downstream − Upstream)/2.
    - Downstream = B + S; Upstream = B − S.
 
+   </blockquote>
    </details>
 
 4. **A boat can travel 60 km downstream in 5 hours and 42 km upstream in 6 hours. Find the speed of the boat in still?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
@@ -10805,6 +11387,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 9.5 km/h.** Work out the two speeds, then average them.
 
@@ -10823,6 +11406,7 @@
    - Speed = distance ÷ time for each leg separately — never average the distances or the times.
    - If an option equals (D − U)/2, it is the stream's speed, not the boat's.
 
+   </blockquote>
    </details>
 
 5. **Between 7 and 8 o'clock, at what time will the hour and minute hands lie on the same straight line but point in opposite directions?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
@@ -10835,6 +11419,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: ক — 7 hours 5 minutes 27 seconds** (more exactly, $5\frac{5}{11}$ minutes past 7). The hands point in opposite directions when they are 180° apart.
 
@@ -10856,6 +11441,7 @@
    - Opposite (180°): 11 times in 12 hours, 22 times a day. Right angle (90°): 22 times in 12 hours, 44 times a day.
    - Minutes gained per minute = 11/12 of a minute space (that is, 5.5°).
 
+   </blockquote>
    </details>
 
 6. **A man walking at a speed of 5 km/hr crosses a bridge in 15 minutes. What is the length of the bridge?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
@@ -10868,6 +11454,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1250 meters.** Distance = speed × time. Change the time into hours (or the speed into metres per minute) first.
 
@@ -10887,6 +11474,7 @@
    - 15 min = 1/4 h, 20 min = 1/3 h, 45 min = 3/4 h.
    - A man is a point, so the distance is just the bridge length (for a train, add the train's length).
 
+   </blockquote>
    </details>
 
 7. **A boat goes 24 km upstream and 28 km downstream in 6 hours. It goes 30 km upstream and 21 km downstream in 6 hours. What is the speed of the boat in still water?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
@@ -10899,6 +11487,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options, as the question is printed.** With both trips taking 6 hours, the boat's speed in still water works out to $8\frac{2}{3}$ km/h, which is not listed. The well-known source problem says the second trip takes **6½ hours**, and then the answer is **10 km/h** — also not listed.
 
@@ -10924,6 +11513,7 @@
    - Then B = (U + D)/2 and S = (D − U)/2.
    - Read the options carefully: exam setters often list U, D or S as traps.
 
+   </blockquote>
    </details>
 
 8. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
@@ -10941,15 +11531,18 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    ধরি মোট দূরত্ব D। (D/২)/২১ + (D/২)/২৪ = ১০ => D/৪২ + D/৪৮ = ১০ => D = ২২৪ কি.মি.।
 
+   </blockquote>
    </details>
 
    answer: গ — তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **This block holds two questions.** The answer line above belongs to the first one (viscosity); the second one (the journey) is answered below.
 
@@ -10969,6 +11562,7 @@
    - Equal *distances* at speeds u and v → average speed = 2uv/(u + v) (here 2 × 21 × 24 / 45 = 22.4 km/h, and 22.4 × 10 = 224 km).
    - Equal *times* at speeds u and v → average speed = (u + v)/2.
 
+   </blockquote>
    </details>
 
 9. **When the speed is increased by 4 km per hour, it takes 4 hours less to cover a distance of 32 km. Find the previous speed.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
@@ -10981,6 +11575,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4 km/h.** At 4 km/h the 32 km trip takes 8 hours; at 4 + 4 = 8 km/h it takes 4 hours, which is exactly 4 hours less.
 
@@ -11018,6 +11613,7 @@
    - Equation pattern: $\frac{D}{v} - \frac{D}{v+k} = t$ simplifies to $v(v+k) = \frac{Dk}{t}$. Here $\frac{32 \times 4}{4} = 32$.
    - km/h → m/s: multiply by 5/18; m/s → km/h: multiply by 18/5.
 
+   </blockquote>
    </details>
 
 10. **150 মিটার দীর্ঘ একটি ট্রেন 450 মিটার দীর্ঘ প্লাটফর্ম 40 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘন্টায় কত কিলোমিটার?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
@@ -11030,6 +11626,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 54 km/h.** To cross a platform, the train must cover its own length plus the platform's length: (150 + 450) m in 40 s = 15 m/s = 54 km/h.
 
@@ -11063,6 +11660,7 @@
    - km/h → m/s: × 5/18 (e.g. 36 km/h = 10 m/s, 54 km/h = 15 m/s, 72 km/h = 20 m/s).
    - m/s → km/h: × 18/5.
 
+   </blockquote>
    </details>
 
 ## Time & Work (8)
@@ -11077,6 +11675,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 6 hours.** Add the work done by each pipe in one hour: 1/10 + 1/15 = 1/6 of the cistern, so the full cistern takes 6 hours.
 
@@ -11101,6 +11700,7 @@
    - Three filling pipes: $T = \dfrac{abc}{ab + bc + ca}$
    - Together time is always less than the faster pipe's time alone.
 
+   </blockquote>
    </details>
 
 2. **A is twice as efficient as B. Together they finish a job in 14 days. How long would A alone take?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -11113,6 +11713,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 21 days.** A does 2 units of work per day and B does 1, so A does 2/3 of the joint work; A alone needs 14 × 3/2 = 21 days.
 
@@ -11138,6 +11739,7 @@
    - If A is k times as efficient as B and together they take T days: A alone = $T \cdot \dfrac{k+1}{k}$, B alone = $T(k+1)$.
    - "Total work = LCM" method: pick total work as a convenient number (here 42) and work in units per day.
 
+   </blockquote>
    </details>
 
 3. **A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
@@ -11150,6 +11752,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 10 days.** 3 men = 5 boys in work, so 6 men + 10 boys = 2 × (3 men) + 2 × (5 boys) = the work force of 4 "teams", each able to finish in 40 days → 40 ÷ 4 = 10 days.
 
@@ -11171,6 +11774,7 @@
    - Convert everyone into one unit (all men or all boys) first, then use the formula.
    - Daily work of one person = $\dfrac{1}{\text{persons} \times \text{days}}$.
 
+   </blockquote>
    </details>
 
 4. **A pipe can fill a water tank in 20 minutes, and a second pipe can fill the tank in 30 minutes. If both pipes are opened together, how long will it take to fill the tank?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
@@ -11183,6 +11787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 12 minutes.** Together the pipes fill 1/20 + 1/30 = 1/12 of the tank each minute, so the full tank takes 12 minutes.
 
@@ -11208,6 +11813,7 @@
    - LCM method: take tank = LCM(20, 30) = 60 litres; A gives 3 L/min, B gives 2 L/min, total 5 L/min → 60 ÷ 5 = 12 minutes.
    - The answer must be smaller than the faster pipe's time (20 min).
 
+   </blockquote>
    </details>
 
 5. **যদি ৬ জন পুরুষ ও ৮ জন ছেলে একটি কাজ ১০ দিনে শেষ করতে পারে, এবং ২৬ জন পুরুষ ও ৪৮ জন ছেলে সেই একই কাজ ২ দিনে শেষ করতে পারে, তবে ১৫ জন পুরুষ ও ২০ জন ছেলে ঐ কাজ কত দিনে শেষ করতে পারবে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*  
@@ -11220,6 +11826,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 4 days.** Solving the two conditions gives 1 man's daily work = 1/100 and 1 boy's = 1/200; then 15 men + 20 boys do 15/100 + 20/200 = 1/4 of the work per day, so they need 4 days.
 
@@ -11250,6 +11857,7 @@
    - Convert everyone to one unit, then use $M_1 D_1 = M_2 D_2$.
    - 1 man = 2 boys here, so total work = 200 boy-days.
 
+   </blockquote>
    </details>
 
 **পাইপ A একটি ট্যাঙ্ক ২০ মিনিটে ভর্তি করতে পারে, পাইপ B ৩০ মিনিটে ভর্তি করতে পারে এবং পাইপ C সেই ট্যাঙ্কটি ৪০ মিনিটে খালি করতে পারে। যদি এই তিনটি পাইপ একসাথে চালু করা হয়, তাহলে ট্যাঙ্কটি ভর্তি হতে কত সময় লাগবে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
@@ -11262,9 +11870,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    ১ মিনিটে ট্যাঙ্কটি ভর্তি হয় ১/২০ + ১/৩০ - ১/৪০ = ৭/১২০ অংশ। সম্পূর্ণ ভর্তি হতে সময় লাগবে ১২০/৭ = ১৭.১৪ মিনিট।
 
+   </blockquote>
    </details>
 
 6. **A man borrowed some money for 120 days. He asked the banker for the money and the banker charged Tk. 360 interest @ 6% per annum. What is the amount he borrowed?[ একজন ব্যক্তি ১২০ দিনের জন্য কিছু টাকা ধার নিলেন। ব্যাংক 6% বার্ষিক হারে 360 টাকা সুদ চার্জ করল। তিনি কত টাকা ধার নিয়েছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 496 (ET: ANZA)]*  
@@ -11277,6 +11887,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Tk. 18,000.** Banks use simple interest with a 360-day year, so 360 = P × 6/100 × 120/360, which gives P = 18,000.
 
@@ -11306,6 +11917,7 @@
    | Ordinary (banker's) interest | days ÷ 360 |
    | Exact interest | days ÷ 365 |
 
+   </blockquote>
    </details>
 
 7. **Math: 15 marks** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 486 (ET: BUET)]*  
@@ -11315,6 +11927,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    This written item has three parts. Answers: **(i) ab + bc + ca = 0, (ii) 8 sq cm, (iii) the printed question is garbled; with the usual version (50% men, 30% of men married) the answer is 35% of the population.**
 
@@ -11349,6 +11962,7 @@
    - Circle inscribed in a square of side s: radius = s/2
    - Square area from diagonal: $d^2/2$
 
+   </blockquote>
    </details>
 
 8. **A takes three times as long as B to do a piece of work. A and B together can finish the work in 15 days. A alone can do it in-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
@@ -11361,6 +11975,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 60 days.** If B takes t days, A takes 3t; their rates add to 1/15, which gives t = 20 and A = 60 days.
 
@@ -11387,6 +12002,7 @@
    - If A takes k times as long as B and together they take T days: A = $T(k+1)$, B = $T \cdot \dfrac{k+1}{k}$. Here A = 15 × 4 = 60, B = 15 × 4/3 = 20.
    - Time ratio 3 : 1 means efficiency ratio 1 : 3.
 
+   </blockquote>
    </details>
 
 ## Trigonometry (6)
@@ -11401,6 +12017,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 1/a.** Because $\csc^2\theta - \cot^2\theta = 1$, the product $(\csc\theta + \cot\theta)(\csc\theta - \cot\theta) = 1$. So if the first bracket is a, the second is 1/a.
 
@@ -11421,6 +12038,7 @@
    - Adding the two equations: $\csc\theta = \frac{a^2 + 1}{2a}$, $\cot\theta = \frac{a^2 - 1}{2a}$.
    - $\sin^2 + \cos^2 = 1$ is the third identity of this family.
 
+   </blockquote>
    </details>
 
 2. **A 20 m ladder leans against a wall and makes a 30° angle with the ground. How high up the wall does it reach?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -11433,6 +12051,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 10 m.** The ladder is the hypotenuse of a right triangle, and the height on the wall is the side opposite the 30° angle, so height = 20 × sin 30° = 10 m.
 
@@ -11461,6 +12080,7 @@
    - Height on wall = L sin θ; foot distance = L cos θ (θ measured from the ground).
    - A side opposite 30° in a right triangle is half the hypotenuse.
 
+   </blockquote>
    </details>
 
 3. **\sec A + \tan A = 5/2 হলে \sec A - \tan A = ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -11473,6 +12093,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 2/5.** Since $\sec^2 A - \tan^2 A = 1$, the product $(\sec A + \tan A)(\sec A - \tan A) = 1$, so $\sec A - \tan A = 1 \div \frac{5}{2} = \frac{2}{5}$.
 
@@ -11494,6 +12115,7 @@
    - If $\sec A + \tan A = p$: $\sec A - \tan A = \frac{1}{p}$, $\sec A = \frac{p^2+1}{2p}$, $\tan A = \frac{p^2-1}{2p}$, $\sin A = \frac{p^2-1}{p^2+1}$.
    - The same trick works for $\csc A + \cot A$, because $\csc^2 A - \cot^2 A = 1$.
 
+   </blockquote>
    </details>
 
 4. **একটি ৪৮ মিটার লম্বা খুঁটি ভেঙ্গে সম্পূর্ণভাবে বিচ্ছিন্ন না হয়ে ভূমির সাথে 30^\circ কোন উৎপন্ন করে। খুঁটিটি কত উচুতে ভেঙ্গে ছিল?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -11501,6 +12123,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 16 metres.** The pole breaks at height h, and the broken top piece (length 48 − h) touches the ground at 30°. Then $\sin 30° = \frac{h}{48 - h}$, which gives h = 16 m.
 
@@ -11523,6 +12146,7 @@
    - Angle 45° → $h = \frac{L}{1 + \sqrt{2}}$ ≈ 0.414 L.
    - Ground distance from foot to tip (30° case) = $(L - h)\cos 30° = 32 \times \frac{\sqrt{3}}{2} = 16\sqrt{3}$ m.
 
+   </blockquote>
    </details>
 
 5. **\tan A = 5/12 হলে, \sin A এর মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -11535,6 +12159,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. 5/13.** $\tan A = \frac{5}{12}$ means opposite = 5 and adjacent = 12 in a right triangle, so the hypotenuse is 13 and $\sin A = \frac{5}{13}$.
 
@@ -11559,6 +12184,7 @@
    - Formula: $\sin A = \frac{\tan A}{\sqrt{1 + \tan^2 A}}$, $\cos A = \frac{1}{\sqrt{1+\tan^2 A}}$.
    - Here $\sec A = 13/12$, $\csc A = 13/5$, $\cot A = 12/5$.
 
+   </blockquote>
    </details>
 
 6. **\sin A + \cos A = \sin B + \cos B এবং A + B = ?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -11571,6 +12197,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. π/2.** If $\sin A + \cos A = \sin B + \cos B$ and A ≠ B, then $A + B = \frac{\pi}{2}$ (that is, 90°).
 
@@ -11600,6 +12227,7 @@
    - $\tan A = \cot B$ → A + B = 90°.
    - $\sin A + \cos A = \sqrt{2}\sin(A + 45°)$, so its maximum value is $\sqrt{2}$.
 
+   </blockquote>
    </details>
 
 ## Numerical Methods (6)
@@ -11614,6 +12242,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) the difference between one and the next larger representable number.** Machine epsilon is the gap between 1.0 and the very next floating-point number above it.
 
@@ -11637,6 +12266,7 @@
    - Some books call half of this value (the *unit roundoff*, $2^{-53}$) "machine epsilon".
    - In C: `DBL_EPSILON`, `FLT_EPSILON`.
 
+   </blockquote>
    </details>
 
 2. **K iterations of the Newton-Raphson method for finding the square root of a number increase the accuracy (in number of correct digits) by a factor of:** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
@@ -11649,6 +12279,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) $2^K$.** Newton-Raphson has *quadratic convergence*: each iteration roughly doubles the number of correct digits, so after K iterations the correct digits grow by a factor of $2^K$.
 
@@ -11680,6 +12311,7 @@
 
    - Newton-Raphson needs f′(x); it fails if f′(x) = 0 at a guess.
 
+   </blockquote>
    </details>
 
 3. **The bisection method is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
@@ -11692,6 +12324,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) find roots of non-linear equations.** The bisection method finds a root of f(x) = 0 by halving an interval again and again.
 
@@ -11718,6 +12351,7 @@
    - After n steps the interval length is $\frac{b-a}{2^n}$.
    - Other root-finding methods: Regula Falsi (false position), Secant, Newton-Raphson.
 
+   </blockquote>
    </details>
 
 4. **Newton's backward interpolation formula is most effective when:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
@@ -11730,6 +12364,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Interpolation point is near the end.** Newton's backward formula starts from the last value in the table and uses backward differences, so it is most accurate for points near the end of the table.
 
@@ -11756,6 +12391,7 @@
    | Near the middle | Stirling's / Bessel's (central difference) |
    | Unequal spacing | Lagrange / Newton divided difference |
 
+   </blockquote>
    </details>
 
 5. **Which one below is an iterative method?** *[49th Special BCS (Computer Science) nipu bhai mcq 837]*  
@@ -11768,6 +12404,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Gauss-Seidel.** Gauss-Seidel starts from a guess and improves it again and again until the answer settles, so it is an iterative method.
 
@@ -11793,6 +12430,7 @@
 
    - Iterative methods suit large, sparse systems (mostly zeros).
 
+   </blockquote>
    </details>
 
 6. **Which of the following is a numerical method for eigenvalue problems?** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
@@ -11805,6 +12443,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Power method.** The power method is an iterative method that finds the largest (dominant) eigenvalue of a matrix and its eigenvector.
 
@@ -11829,6 +12468,7 @@
    - Other eigenvalue methods: Jacobi (symmetric matrices), QR algorithm.
    - Sum of eigenvalues = trace; product of eigenvalues = determinant.
 
+   </blockquote>
    </details>
 
 ## Mathematical Logic (3)
@@ -11843,6 +12483,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) P ∨ ¬P.** It is true whether P is true or false, so it is a *tautology*. Note: option (b) P → P is also always true, so strictly two options are tautologies; (c) is the textbook answer the key expects.
 
@@ -11867,6 +12508,7 @@
    - The negation of a tautology is a contradiction, and vice versa.
    - P → Q is false **only** when P is true and Q is false.
 
+   </blockquote>
    </details>
 
 2. **P, Q and R are propositions. It is known that P is true and both "(not P) or Q" and "(not Q) or R" are true. Which combination of truth values of Q and R is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 882]*  
@@ -11879,6 +12521,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Q = True, R = True.** Since P is true, "(not P) or Q" forces Q to be true, and then "(not Q) or R" forces R to be true.
 
@@ -11907,6 +12550,7 @@
    - So the question is really: P is true, P → Q, Q → R. By **modus ponens** (if P and P → Q, then Q) we get Q, then R.
    - Chaining P → Q and Q → R to get P → R is called the **hypothetical syllogism**.
 
+   </blockquote>
    </details>
 
 3. **Contrapositive of "If it rains, the home team wins."** *[49th Special BCS (Computer Science) nipu bhai mcq 839], [49th Special BCS nipu bhai mcq 688]*  
@@ -11919,6 +12563,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) If the home team does not win, it does not rain.** The contrapositive of "If P, then Q" is "If not Q, then not P".
 
@@ -11942,6 +12587,7 @@
    - "Q whenever P", "Q if P", "P only if Q" and "P is sufficient for Q" all mean P → Q.
    - P → Q is also equivalent to ¬P ∨ Q.
 
+   </blockquote>
    </details>
 
 ## Matrix & Determinant (2)
@@ -11956,6 +12602,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) $\sqrt{X \cdot X}$.** The norm (length) of a vector is the square root of the dot product of the vector with itself.
 
@@ -11980,6 +12627,7 @@
    - $\lVert X \rVert = 0$ only when X is the zero vector.
    - Two vectors are **orthogonal** (perpendicular) when their dot product is 0.
 
+   </blockquote>
    </details>
 
 2. **If the determinant of a matrix A is zero, then** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
@@ -11992,6 +12640,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A is a singular matrix.** A square matrix whose determinant is 0 is called *singular*, and it has no inverse.
 
@@ -12010,4 +12659,5 @@
    - A zero matrix is always singular.
    - $\det(AB) = \det(A)\det(B)$, and $\det(A^T) = \det(A)$.
 
+   </blockquote>
    </details>

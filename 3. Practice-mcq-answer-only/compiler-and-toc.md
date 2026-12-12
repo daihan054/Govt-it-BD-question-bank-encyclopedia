@@ -22,6 +22,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Semantic Analysis.** The syntax analyser (parser) builds the abstract syntax tree (AST), and the very next phase, semantic analysis, takes that tree as its input.
 
@@ -53,6 +54,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - The **symbol table** is shared by all phases.
    - Type checking is done in semantic analysis.
 
+   </blockquote>
    </details>
 
 2. **Which compiler phase converts source code into tokens?** *[nipu bhai mcq clouditorg exam]*  
@@ -65,6 +67,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Lexical analysis.** The lexical analyser, also called the *scanner*, reads the source code character by character and groups the characters into tokens.
 
@@ -86,6 +89,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Tools: **LEX / Flex** generate lexical analysers; **YACC / Bison** generate parsers.
    - Lexical analysers are built from **regular expressions** and recognised with a **finite automaton (DFA)**.
 
+   </blockquote>
    </details>
 
 3. **The output of the syntax analysis phase is:** *[nipu bhai mcq clouditorg exam]*  
@@ -98,6 +102,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Parse tree.** The syntax analyser (parser) takes the token stream and arranges it into a parse tree (also called a syntax tree) that follows the grammar of the language.
 
@@ -118,6 +123,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
      - **Bottom-up**: shift-reduce, LR(0), SLR, LALR, CLR.
    - YACC produces an **LALR** parser.
 
+   </blockquote>
    </details>
 
 4. **A missing semicolon in a C program is detected during:** *[nipu bhai mcq clouditorg exam]*  
@@ -130,6 +136,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Syntax analysis.** A missing semicolon breaks a grammar rule of C, and grammar errors are caught by the syntax analyser (parser).
 
@@ -155,6 +162,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Undefined function / missing library | Linking |
    | Division by zero, null pointer access | Run time |
 
+   </blockquote>
    </details>
 
 5. **How many tokens are contained in the following FORRTAN statement:** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
@@ -169,6 +177,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 8.** The statement splits into 8 tokens: `IF`, `(`, `NUMB`, `.EQ.`, `MAX`, `)`, `GOTO`, `500`.
 
@@ -196,6 +205,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Classic GATE item: `printf("i = %d, &i = %x", i, &i);` has **10** tokens.
    - In old FORTRAN, blanks were ignored even inside names, so `DO 10 I = 1.25` is an assignment to the variable `DO10I` — the scanner needs lookahead to tell it apart from a `DO` loop.
 
+   </blockquote>
    </details>
 
 6. **Lexical analysis is also known as:** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
@@ -208,6 +218,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Scanning.** Lexical analysis is also called scanning, because the lexical analyser *scans* the source text from left to right, one character at a time, to cut it into tokens.
 
@@ -231,6 +242,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - The **back end** (synthesis part) = code optimization and code generation.
    - **LEX** builds scanners; **YACC** builds parsers.
 
+   </blockquote>
    </details>
 
 7. **The output of lexical analysis is:** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
@@ -243,6 +255,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Tokens.** The lexical analyser reads raw characters and outputs a sequence of tokens, which the parser then uses.
 
@@ -260,6 +273,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Lexical analysis -> tokens -> syntax analysis -> parse tree -> semantic analysis -> annotated tree.
    - Regular expressions describe tokens; a **finite automaton** recognises them.
 
+   </blockquote>
    </details>
 
 8. **Which of the following is NOT a function of a lexical analyzer?** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
@@ -272,6 +286,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Building parse tree.** Building the parse tree is the job of the syntax analyser (parser), not the lexical analyser.
 
@@ -295,6 +310,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Lexical errors: illegal character, unterminated string, too-long identifier.
    - The scanner is built from regular expressions (for example with **LEX**), and the parser from a context-free grammar (for example with **YACC**).
 
+   </blockquote>
    </details>
 
 9. **In analyzing the compilation of PL/I program, the term "Machine independent optimization" is associated with** *[nipu bhai mcq 610], [nipu bhai mcq 624], [nipu bhai mcq 611]*  
@@ -307,6 +323,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Creation of more optimal matrix.** In the classic PL/I compiler model, machine-independent optimization takes the *matrix* (the compiler's intermediate code) and produces a better, smaller matrix.
 
@@ -331,6 +348,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Code generation | Use a macro processor to produce assembly code |
    | Assembly and output | Resolve symbolic addresses (labels), generate machine language |
 
+   </blockquote>
    </details>
 
 10. **In analyzing the compilation of PL/I program the description "resolving symbolic address (lables) and generating machine language" is associated with** *[nipu bhai mcq 611], [nipu bhai mcq 624]*  
@@ -343,6 +361,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Assembly and output.** In the classic PL/I compiler model, the last phase, *assembly and output*, replaces symbolic addresses (labels) with real addresses and writes out the machine language.
 
@@ -364,6 +383,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Code generation -> macro processor produces assembly code.
    - Assembly and output -> resolve symbolic addresses (labels), generate machine language.
 
+   </blockquote>
    </details>
 
 11. **In analyzing the compilation of PL/I program the description "creation of more optimal matrix" is associated with** *[nipu bhai mcq 611], [nipu bhai mcq 624]*  
@@ -376,6 +396,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Machine independent optimization.** In the classic PL/I compiler model, the machine-independent optimization phase takes the matrix (the intermediate code) and creates a more optimal matrix.
 
@@ -402,6 +423,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Use of macro processor to produce more optimal assembly code | Code generation |
    | Resolving symbolic addresses (labels), generating machine language | Assembly and output |
 
+   </blockquote>
    </details>
 
 12. **Resolution is externally defined symbols is performed by** *[nipu bhai mcq 611], [nipu bhai mcq 625]*  
@@ -414,6 +436,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Linker.** Resolving externally defined symbols — finding where a name used in one file is actually defined in another file or library — is the main job of the linker.
 
@@ -438,6 +461,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Static linking happens before running; dynamic linking (`.dll`, `.so`) happens at load time or run time.
 
+   </blockquote>
    </details>
 
 13. **A simple two-pass assembler does which of the following in the first pass?** *[nipu bhai mcq 611], [nipu bhai mcq 625]*  
@@ -455,6 +479,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 1, 2 and 3.** In the first pass, a two-pass assembler only *collects information*: it gives space to literals, works out the length of the program and builds the symbol table. Code is generated in the second pass.
 
@@ -480,6 +505,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Tables used: **MOT** (machine opcode table), **POT** (pseudo-opcode table), **symbol table**, **literal table**.
    - A one-pass assembler handles forward references by **back-patching**.
 
+   </blockquote>
    </details>
 
 14. **A compiler is** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
@@ -492,6 +518,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A program that accepts a program written in a high level language and produces an object program.** A compiler translates the whole high-level source program into an equivalent object (machine-level) program in one go.
 
@@ -515,6 +542,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Compiler errors are shown together after the whole program is scanned; an interpreter stops at the first error.
    - Compiled programs usually run faster than interpreted ones.
 
+   </blockquote>
    </details>
 
 15. **A programming language is to be designed to run on a machine that does not have a big memory. The language should** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
@@ -527,6 +555,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Each of the three choices helps a language run on a machine with very little memory.
 
@@ -545,6 +574,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - **Stack allocation** is required to support recursion.
    - **Heap allocation** is used for dynamic data (`malloc`, `new`).
 
+   </blockquote>
    </details>
 
 16. **Pass 1** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
@@ -557,6 +587,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** In a two-pass assembler, pass 1 assigns addresses to all statements, saves the value of every label for pass 2, and does part of the processing of assembler directives.
 
@@ -579,6 +610,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Forward references are the reason two passes are needed.
 
+   </blockquote>
    </details>
 
 17. **Pass 2** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
@@ -591,6 +623,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** In a two-pass assembler, pass 2 assembles the instructions and generates data, handles the directives that pass 1 left, and writes the object program and the assembly listing.
 
@@ -608,6 +641,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Object program records (SIC): **H** (header), **T** (text), **M** (modification), **E** (end).
    - A one-pass assembler uses **back-patching** instead of a second pass.
 
+   </blockquote>
    </details>
 
 18. **The task of the lexical analysis phase is** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
@@ -620,6 +654,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** In the general model of a compiler (Donovan's *Systems Programming*), the lexical phase cuts the source into tokens, builds the literal and identifier tables, and builds the uniform symbol table.
 
@@ -643,6 +678,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Matrix | Intermediate code (interpretation phase) |
    | Code productions | Permanent table used by code generation |
 
+   </blockquote>
    </details>
 
 19. **Which is a permanent database in the general model of compiler?** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
@@ -655,6 +691,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Terminal table.** In the general model of a compiler, the terminal table is a *permanent* database: it is part of the compiler itself and has one entry for each terminal symbol of the language.
 
@@ -673,6 +710,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - The lexical phase builds the uniform symbol table, identifier table and literal table.
    - The **matrix** is the intermediate form produced by the interpretation phase.
 
+   </blockquote>
    </details>
 
 20. **The output of lexical analyser is** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
@@ -685,6 +723,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Set of tokens.** The lexical analyser reads the program's characters and outputs a sequence of tokens for the parser.
 
@@ -702,6 +741,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Lexical analysis can't check brackets are balanced — that needs a context-free grammar, so the parser does it.
    - Tool: **LEX** takes regular expressions and produces a C lexical analyser (`lex.yy.c`).
 
+   </blockquote>
    </details>
 
 21. **A compiler which allows only the modified section of the source code to be recompiled is called as** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
@@ -714,6 +754,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Incremental compiler.** An incremental compiler recompiles only the parts of the source code that were changed, and reuses the old compiled code for everything else.
 
@@ -736,6 +777,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Source-to-source (transpiler) | One high-level language to another |
    | Bootstrap / self-hosting | A compiler written in its own language |
 
+   </blockquote>
    </details>
 
 22. **Which of the following system software resides in main memory always?** *[nipu bhai mcq 614], [nipu bhai mcq 626]*  
@@ -748,6 +790,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: none of the printed options. The right answer is the *Loader*.** Text editors, assemblers and linkers are loaded only when needed, so "All of these" is wrong. The original exam question (GATE 1998) had "Loader" as option (d), and the loader is the system software that stays in main memory.
 
@@ -765,6 +808,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Loader jobs: **allocation** (find memory), **linking** (in a linking loader), **relocation** (fix addresses), **loading** (copy code into memory).
    - An **absolute loader** loads code at a fixed address; a **relocating loader** can load it anywhere.
 
+   </blockquote>
    </details>
 
 23. **Pick the machine independent phase(s) of the compiler** *[nipu bhai mcq 614], [nipu bhai mcq 626]*  
@@ -777,6 +821,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Lexical analysis, syntax analysis and intermediate code generation do not depend on the target machine, so all three are machine-independent phases.
 
@@ -803,6 +848,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Front end = **analysis** part; back end = **synthesis** part.
    - With an intermediate code, *m* languages and *n* machines need only *m* front ends + *n* back ends, not *m* × *n* compilers.
 
+   </blockquote>
    </details>
 
 24. **Which of the following is used for grouping of characters into tokens?** *[nipu bhai mcq 614], [nipu bhai mcq 626], [nipu bhai mcq 615], [nipu bhai mcq 627]*  
@@ -815,6 +861,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Scanner.** The scanner, which is another name for the lexical analyser, groups the characters of the source program into tokens.
 
@@ -832,6 +879,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Scanner generator: **LEX / Flex**; parser generator: **YACC / Bison**.
    - The scanner may need one character of **lookahead**, e.g. to decide between `<` and `<=`.
 
+   </blockquote>
    </details>
 
 25. **An ideal compiler should** *[nipu bhai mcq 614], [nipu bhai mcq 627]*  
@@ -844,6 +892,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** An ideal compiler is small, compiles quickly, and produces object code that is small and runs fast.
 
@@ -862,6 +911,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Is **portable** and easy to maintain.
    - Optimization must never change the meaning of the program.
 
+   </blockquote>
    </details>
 
 26. **Cross-compiler is a compiler** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
@@ -874,6 +924,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) That runs on one machine and produces object code for another machine.** A cross compiler runs on a *host* machine but generates code for a different *target* machine.
 
@@ -894,6 +945,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - **Bootstrapping**: writing a compiler in the language it compiles, starting from a small version.
    - A **cross assembler** does the same job for assembly language.
 
+   </blockquote>
    </details>
 
 27. **The output of a lexical analyzer is** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
@@ -906,6 +958,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A stream of tokens.** The lexical analyser turns the source program's characters into a stream of tokens, which becomes the input of the syntax analyser.
 
@@ -925,6 +978,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Code generation -> **target (machine / assembly) code**.
    - The token is usually passed as a pair `<token-name, attribute>`, e.g. `<id, 1>`, where `1` points to the symbol table entry.
 
+   </blockquote>
    </details>
 
 28. **Which of the following strings of PASCAL language (When compiled) can definitely be said to be tokens without looking at the next input character?** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
@@ -937,6 +991,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) =.** In Pascal, no longer token starts with `=`, so once the scanner reads `=` it already knows the token is complete. For `case` and `end` it must look at the next character first.
 
@@ -957,6 +1012,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Keywords that look like identifiers always need lookahead.
    - The extra characters read and then pushed back are handled with an **input buffer** and a **lookahead pointer**.
 
+   </blockquote>
    </details>
 
 29. **For which of the following reasons, a compiler is preferable to an interpreter?** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
@@ -969,6 +1025,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) It can generate stand-alone programs that often take less time for execution.** A compiler translates the program once into machine code, and that machine code then runs on its own, usually much faster than interpreted code.
 
@@ -994,6 +1051,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Java uses both: the compiler makes bytecode, and the JVM interprets it or JIT-compiles it.
 
+   </blockquote>
    </details>
 
 30. **The cost of developing a compiler** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
@@ -1006,6 +1064,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** The cost of building a compiler grows with the complexity of the source language, the complexity of the target machine, and the flexibility of the target instruction set.
 
@@ -1025,6 +1084,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
      - Syntax-directed translation engines and automatic code generators.
    - A **retargetable compiler** (e.g. GCC, LLVM) can produce code for many target machines by changing only the back end.
 
+   </blockquote>
    </details>
 
 31. **An optimizing compiler** *[nipu bhai mcq 617], [nipu bhai mcq 629]*  
@@ -1037,6 +1097,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Optimized the code.** An *optimizing compiler* is a compiler that improves (optimizes) the code it produces, while keeping the program's meaning exactly the same.
 
@@ -1054,6 +1115,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Strength reduction replaces a costly operation with a cheaper one, for example `x*2` becomes `x+x` or `x<<1`.
    - In GCC, `-O1`, `-O2`, `-O3` optimize for speed and `-Os` optimizes for size.
 
+   </blockquote>
    </details>
 
 32. **In a compiler the module that checks every character of the source text is called** *[nipu bhai mcq 619], [nipu bhai mcq 630]*  
@@ -1066,6 +1128,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The lexical analyzer.** The lexical analyzer is the first phase of the compiler, and it is the only phase that reads the source program character by character.
 
@@ -1093,6 +1156,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - The scanner also enters identifiers into the *symbol table*.
    - Tools: LEX / Flex generate scanners; YACC / Bison generate parsers.
 
+   </blockquote>
    </details>
 
 33. **Type checking is normally done during** *[nipu bhai mcq 619], [nipu bhai mcq 621], [nipu bhai mcq 630], [nipu bhai mcq 632]*  
@@ -1105,6 +1169,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Syntax directed translation.** Type checking is a semantic check, and compilers usually perform it through *syntax directed translation* (SDT), by attaching type rules to the grammar productions.
 
@@ -1124,6 +1189,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - A *strongly typed* language guarantees that no type error happens at run time.
    - An SDT whose attributes are only synthesized is *S-attributed*; one that may also use inherited attributes from the left is *L-attributed*.
 
+   </blockquote>
    </details>
 
 34. **The parser which works from top to bottom by constructing a parse tree is:** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
@@ -1136,6 +1202,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Top-down parser.** A top-down parser starts at the root of the parse tree (the start symbol) and grows the tree downward until the leaves match the input.
 
@@ -1156,6 +1223,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Examples | recursive descent, LL(1) | LR(0), SLR, LALR, CLR, operator precedence |
    | Grammar limits | no left recursion; left-factored for LL(1) | handles a larger class of grammars |
 
+   </blockquote>
    </details>
 
 35. **Which parsing technique uses a stack and reduces input to start symbol?** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
@@ -1168,6 +1236,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Bottom-up parsing.** Bottom-up parsing pushes input symbols onto a stack and keeps *reducing* them until only the start symbol is left.
 
@@ -1187,6 +1256,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Bottom-up parsing traces a rightmost derivation in reverse.
    - Bottom-up parsers: operator precedence, LR(0), SLR(1), LALR(1), CLR(1).
 
+   </blockquote>
    </details>
 
 36. **Which is not true about syntax and semantic parts of a computer language** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
@@ -1199,6 +1269,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Syntax is generally checked by the programmer.** This statement is false, because syntax is checked mechanically by the compiler (the parser), not by the programmer.
 
@@ -1221,6 +1292,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Semantic | type mismatch, undeclared variable | semantic analyzer |
    | Logical | wrong formula, `<` instead of `<=` | only testing by the programmer |
 
+   </blockquote>
    </details>
 
 37. **Operator-precedence parsing method is a parsing method. Which of the following statement is false about it?** *[nipu bhai mcq 620], [nipu bhai mcq 631]*  
@@ -1237,6 +1309,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 2 only.** An operator precedence grammar must **not** contain any epsilon (empty) production, so statement 2 ("it must contain an e-production") is false.
 
@@ -1262,6 +1335,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - It is the weakest bottom-up method; LR parsers handle many more grammars.
    - Handling unary minus is hard for it, because the same symbol `-` has two precedences.
 
+   </blockquote>
    </details>
 
 38. **If conversion from one type to another type is done automatically by the compiler then, it is called** *[nipu bhai mcq 620], [nipu bhai mcq 631]*  
@@ -1274,6 +1348,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both (a) and (b).** A type conversion that the compiler does automatically is called an *implicit conversion*, and another name for it is *coercion*.
 
@@ -1296,6 +1371,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - In C, in mixed arithmetic the smaller type is promoted to the larger one: `char`/`short` to `int`, then `int` to `long` to `float` to `double`.
    - Coercions are inserted by the type checker during semantic analysis.
 
+   </blockquote>
    </details>
 
 39. **Which of the following statements is true?** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
@@ -1308,6 +1384,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Canonical LR parser is more powerful than LALR parser.** Canonical LR (CLR or LR(1)) can parse every grammar that LALR can parse, plus some more, so it is the more powerful one.
 
@@ -1334,6 +1411,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - YACC and Bison generate LALR(1) parsers.
    - Merging states in LALR can cause reduce/reduce conflicts, but never a new shift/reduce conflict.
 
+   </blockquote>
    </details>
 
 40. **Aparer with the valid prefix property is and ageous because** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
@@ -1346,6 +1424,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) It limits the amount of erroneous output passed to the next phase.** A parser with the *valid prefix property* stops at the first bad token, so very little wrong output reaches the later phases of the compiler.
 
@@ -1362,6 +1441,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Error recovery strategies: panic mode, phrase level, error productions, global correction.
    - *Panic mode* skips input tokens until a synchronizing token such as `;` or `}`.
 
+   </blockquote>
    </details>
 
 41. **A shift-reduce parser carnes out the actions specified within braces immediately after reducing, with the corresponding rule of the grammar.** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
@@ -1379,6 +1459,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 23131.** A shift-reduce parser reduces the innermost part first, so the actions print in the order 2, 3, 1, 3, 1.
 
@@ -1411,6 +1492,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Actions written at the end of a production are called *postfix* SDT; they are perfect for bottom-up parsers.
    - This question is from GATE CS 1995.
 
+   </blockquote>
    </details>
 
 42. **Consider the following C fragment:** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
@@ -1426,6 +1508,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Syntactic error.** The faults in this kind of `for` statement are faults in the grammar of the statement, so the parser (syntax analyzer) reports them, not the scanner.
 
@@ -1448,6 +1531,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - In GATE 2005, `fro (I = 0, I < N, I++);` gives **no** compile error at all: it is a call to a function `fro` with three arguments.
    - Missing `;`, extra `)`, `< =` with a space: syntax errors.
 
+   </blockquote>
    </details>
 
 43. **Recursive decent parsing belongs to the class of** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
@@ -1459,6 +1543,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Top-down parsing.** A recursive descent parser builds the parse tree from the root (start symbol) down to the leaves, so it belongs to the class of top-down parsers.
 
@@ -1477,6 +1562,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Top-down parsers cannot handle *left recursion* (`A -> A a`): the procedure for `A` would call itself forever.
    - Predictive parsers also need a *left-factored* grammar, so one token of lookahead is enough to choose a production.
 
+   </blockquote>
    </details>
 
 44. **The bottom-up parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
@@ -1489,6 +1575,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Shift-reduce parsing.** Bottom-up parsing is also called shift-reduce parsing, because its only two working moves are to *shift* a token onto a stack and to *reduce* a handle on the stack.
 
@@ -1506,6 +1593,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Finding and replacing handles step by step is called *handle pruning*.
    - LR = Left-to-right scan, Rightmost derivation in reverse.
 
+   </blockquote>
    </details>
 
 45. **The top-down parsing method is also called** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
@@ -1518,6 +1606,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Recursive descent parsing.** The best-known way to do top-down parsing is recursive descent, so textbooks and exam keys treat it as the other name for top-down parsing.
 
@@ -1540,6 +1629,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - LL(1): first L = scan Left to right, second L = Leftmost derivation, (1) = one lookahead token.
    - Top-down parsers need the grammar free of left recursion.
 
+   </blockquote>
    </details>
 
 46. **The parsing technique that avoids backtracking is** *[nipu bhai mcq 623], [nipu bhai mcq 633]*  
@@ -1551,6 +1641,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Predictive parsing.** A predictive parser looks at the next input token and *predicts* exactly which production to use, so it never has to undo a choice. That is, it avoids backtracking.
 
@@ -1566,6 +1657,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Before LL(1): remove left recursion (`A -> A a | b` becomes `A -> b A'`, `A' -> a A' | e`) and left-factor common prefixes.
    - An ambiguous grammar can never be LL(1).
 
+   </blockquote>
    </details>
 
 47. **A ________ is a string of characters which form a syntactic unit.** *[nipu bhai mcq 633]*  
@@ -1578,6 +1670,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Lexeme.** A *lexeme* is the actual sequence of characters in the source program that forms one syntactic unit, such as `count`, `=`, or `3.14`.
 
@@ -1599,6 +1692,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Comments and white space are lexemes that the scanner discards; they produce no token.
    - Counting tokens: `printf("%d", x);` has 7 tokens: `printf`, `(`, `"%d"`, `,`, `x`, `)`, `;`.
 
+   </blockquote>
    </details>
 
 48. **Which parsing method constructs the parse tree from the root towards the leaves?** *[nipu bhai mcq 634]*  
@@ -1611,6 +1705,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Top-down parsing.** Top-down parsing starts at the root of the parse tree (the start symbol) and works down towards the leaves (the input tokens).
 
@@ -1627,6 +1722,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Top-down problems: left recursion (infinite loop) and common prefixes (need left factoring), and possible backtracking.
    - Bottom-up parsers (LR family) accept a larger class of grammars than top-down LL parsers.
 
+   </blockquote>
    </details>
 
 49. **A computer program that converts an entire program into machine language is called a/an** *[nipu bhai mcq 716]*  
@@ -1639,6 +1735,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) compiler.** A *compiler* translates the **entire** high-level program into machine language (object code) in one go, before the program runs.
 
@@ -1660,6 +1757,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Compiled languages: C, C++. Interpreted: Python, JavaScript (traditionally). Java uses both: compiled to bytecode, then the JVM interprets or JIT-compiles it.
    - Other system programs: *linker* joins object files; *loader* puts the program into memory for running.
 
+   </blockquote>
    </details>
 
 50. **A computer program that translates one program instructions at a time into machine language is called a/an** *[nipu bhai mcq 717]*  
@@ -1672,6 +1770,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) interpreter.** An *interpreter* translates one statement (instruction) at a time into machine actions and runs it immediately, before moving to the next statement.
 
@@ -1693,6 +1792,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | Memory | more (object code stored) | less |
    | Examples | C, C++ | Python, BASIC, JavaScript (traditionally) |
 
+   </blockquote>
    </details>
 
 51. **C programs are converted into machine language with the help of ______.** *[nipu bhai mcq 719]*  
@@ -1705,6 +1805,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A compiler.** A C program is high-level source code, and a *compiler* is the program that translates it into machine language.
 
@@ -1723,6 +1824,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - `gcc -E` stops after preprocessing, `gcc -S` after compiling, `gcc -c` after assembling.
    - The *loader* (part of the OS) loads the executable into memory to run it.
 
+   </blockquote>
    </details>
 
 52. **A lexical analyzer uses which of the following techniques to recognize tokens?** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
@@ -1735,6 +1837,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Deterministic finite automata (DFA).** Tokens are described by regular expressions, and a lexical analyzer recognizes them by running a DFA built from those regular expressions.
 
@@ -1756,6 +1859,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Conversion path used by Lex: regular expression -> NFA (Thompson's construction) -> DFA (subset construction) -> minimized DFA.
    - The scanner follows the *longest match* rule: `<=` is read as one token, not `<` and `=`.
 
+   </blockquote>
    </details>
 
 53. **Consider the left-recursive grammar:** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
@@ -1772,6 +1876,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) S -> Aa | b, A -> bdA', A' -> cA' | e.** Removing the left recursion from `A -> Ac | bd` gives `A -> bdA'` and `A' -> cA' | e`, while the `S` rules stay the same. (In the printed option, the second `A` should be `A'`, and `e` means epsilon, the empty string.)
 
@@ -1808,6 +1913,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Left recursion removal adds a new non-terminal and an epsilon production.
    - Left factoring is a different step: it pulls out common *prefixes*, e.g. `A -> ab | ac` becomes `A -> aA'`, `A' -> b | c`.
 
+   </blockquote>
    </details>
 
 54. **Left factoring is the process of factoring out the common** *[nipu bhai mcq 620], [nipu bhai mcq 630]*  
@@ -1820,6 +1926,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Prefixes of alternates.** Left factoring takes the common *beginning part* (prefix) shared by two or more alternatives of a production and writes it only once. ("Prefixed" in the option is a misprint of "Prefixes".)
 
@@ -1848,6 +1955,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Both are needed before building an LL(1) (predictive) parser.
    - Neither transformation makes an ambiguous grammar unambiguous.
 
+   </blockquote>
    </details>
 
 55. **Which of the following derivations does a top- down parser use while parsing as input string? The input is assumed to be scanned in left to right order** *[nipu bhai mcq 620], [nipu bhai mcq 631]*  
@@ -1860,6 +1968,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Left most derivation.** A top-down parser that scans the input from left to right always expands the leftmost non-terminal first, so it traces a leftmost derivation.
 
@@ -1888,6 +1997,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - For an unambiguous grammar, every string has exactly one leftmost and exactly one rightmost derivation.
    - If a string has two different leftmost derivations, the grammar is *ambiguous*.
 
+   </blockquote>
    </details>
 
 56. **Which of the following parsers is the most powerful?** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
@@ -1900,6 +2010,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Canonical LR.** Canonical LR, also called CLR(1) or LR(1), accepts the largest class of grammars among these parsers, so it is the most powerful.
 
@@ -1916,6 +2027,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Number of states: LR(0) = SLR = LALR, and CLR has the most.
    - Most practical: LALR(1), used by YACC and Bison, because of its smaller table.
 
+   </blockquote>
    </details>
 
 57. **Handle pruning is the technique used to obtain** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
@@ -1928,6 +2040,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Canonical reduction sequence.** Handle pruning repeatedly replaces the handle with its left-side non-terminal, which gives the rightmost derivation in reverse; this reverse sequence of reductions is called the canonical reduction sequence.
 
@@ -1951,6 +2064,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - In a shift-reduce parser, the handle always appears on the top of the stack.
    - Canonical derivation = rightmost derivation.
 
+   </blockquote>
    </details>
 
 58. **Islands for** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
@@ -1963,6 +2077,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Left to right and right most derivation in reverse.** In "LR", the **L** means the input is scanned **L**eft to right, and the **R** means the parser builds a **R**ightmost derivation in reverse. (The question text "Islands for" is a misprint of "LR stands for".)
 
@@ -1986,6 +2101,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - LR(0) uses no lookahead to decide reductions.
    - LR parsers are the most powerful deterministic (no backtracking) parsers in practical use.
 
+   </blockquote>
    </details>
 
 59. **Which of the following pairs is the most powerful?** *[nipu bhai mcq 633]*  
@@ -1998,6 +2114,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SLR, Canonical LR.** This is the answer given by the standard question banks. The pair spans the full LR family, from SLR (the simplest LR parser) to Canonical LR (the most powerful LR parser).
 
@@ -2018,6 +2135,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Table size (states): LR(0) = SLR = LALR < CLR.
    - Every SLR grammar is LALR, and every LALR grammar is CLR, but not the reverse.
 
+   </blockquote>
    </details>
 
 60. **Which file is a sequence of bytes organized into blocks understandable by the system's linker?** *[nipu bhai mcq 578]*  
@@ -2030,6 +2148,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) object file.** An *object file* is the compiler's (assembler's) output: machine code arranged into blocks, called *sections*, that the linker knows how to read and combine.
 
@@ -2049,6 +2168,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - *Static linking* copies library code into the executable; *dynamic linking* links shared libraries (`.so`, `.dll`) at load or run time.
    - *Loader*: places the executable in memory and starts it.
 
+   </blockquote>
    </details>
 
 61. **Which of the following class of statement usually produces no executable code when compiled?** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
@@ -2061,6 +2181,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Declaration statements.** A declaration only tells the compiler about a name (its type, size and scope). The compiler records this in the symbol table, so no machine instruction is produced for it.
 
@@ -2086,6 +2207,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - The symbol table is built mainly during lexical and syntax analysis and is used by every later phase.
    - This question was asked in ISRO CS 2008; the key there is *declaration*.
 
+   </blockquote>
    </details>
 
 62. **A garbage is** *[nipu bhai mcq 617], [nipu bhai mcq 629]*  
@@ -2098,6 +2220,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Allocated storage with all access paths to it destroyed.** *Garbage* is memory that is still marked as in use, but no pointer or variable can reach it any more.
 
@@ -2123,6 +2246,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - **Garbage collection**: automatic reclaiming of garbage (Java, Python, C#). C and C++ need manual `free`/`delete`.
    - Common collectors: reference counting, mark-and-sweep, copying, generational.
 
+   </blockquote>
    </details>
 
 63. **In some programming languages, an identifier is permitted to be a letter followed by any number of further letters or digits. Given that** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
@@ -2139,6 +2263,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) L(L ∪ D)\*.** An identifier must start with exactly one letter, and after that it may have any number (zero or more) of letters or digits.
 
@@ -2165,6 +2290,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Number pattern often asked: `digit+` for an integer, `digit+ (. digit+)?` for a simple real number.
    - These patterns are used by the *lexical analyzer* (scanner) to recognise tokens.
 
+   </blockquote>
    </details>
 
 64. **Consider the following statements:** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
@@ -2181,6 +2307,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Both S₁ and S₂ are true.** Both sentences are the textbook definitions of *pattern* and *lexeme* used in lexical analysis.
 
@@ -2213,6 +2340,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Tokens are described by regular expressions and recognised by finite automata.
    - Whitespace and comments are removed by the lexical analyzer and are not tokens.
 
+   </blockquote>
    </details>
 
 65. **Given the following expression grammar:** *[nipu bhai mcq 618], [nipu bhai mcq 630]*  
@@ -2229,6 +2357,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) – has higher precedence than \*.** In the original grammar `E → E*F | F+E | F` and `F → F–F | id`, the minus operator sits in the lowest (deepest) rule, so it is grouped first.
 
@@ -2254,6 +2383,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - `F → F–F` is both left and right recursive, so it is ambiguous for `–` alone.
    - This is GATE CS 2000 (also ISRO 2015); the key is "– has higher precedence than \*".
 
+   </blockquote>
    </details>
 
 66. **In some programming languages an identifier is permitted to be a letter followed by any number of letters or digits. If L and D denotes the sets of letters and digits respectively. Which of the following expression defines an identifier?** *[nipu bhai mcq 619], [nipu bhai mcq 630]*  
@@ -2266,6 +2396,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) L(L + D)\*.** An identifier is one letter followed by zero or more letters or digits; here `+` means "or" (union).
 
@@ -2296,6 +2427,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Identifier: `letter(letter | digit)*`. Unsigned integer: `digit digit*` = `digit+`.
 
+   </blockquote>
    </details>
 
 67. **Which of the following grammar is LR(1)?** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
@@ -2308,6 +2440,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A → aAa, A → aAb, A → c.** Only grammar (b) can be parsed left to right with one symbol of lookahead and no conflicts. Grammar (a) needs to guess the middle of the string, and grammar (c) is ambiguous.
 
@@ -2330,6 +2463,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Palindrome-type languages (need to guess the centre) are not deterministic, so not LR(k).
    - Languages accepted by a deterministic PDA are exactly the LR(1) languages.
 
+   </blockquote>
    </details>
 
 68. **The value of k, in LR(K) cannot be** *[nipu bhai mcq 621], [nipu bhai mcq 631]*  
@@ -2342,6 +2476,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of these.** In LR(k), `k` is the number of lookahead symbols, and it can be 0, 1, 2 or any other non-negative integer.
 
@@ -2376,6 +2511,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - LL(k) = top-down, leftmost derivation; LR(k) = bottom-up, reverse rightmost derivation.
    - LALR has the same number of states as SLR/LR(0).
 
+   </blockquote>
    </details>
 
 69. **Consider the following left-associative operators, in decreasing order of precedence:** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
@@ -2394,6 +2530,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 4096.** With the given rules, the lowest-precedence operator `$` is applied last, and all operators group from the left.
 
@@ -2421,6 +2558,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Higher precedence = done first. Left-associative: `a op b op c = (a op b) op c`. Right-associative: `a op (b op c)`.
    - Usual real-world rule: exponentiation is right-associative, so `2^3^2 = 2^9 = 512`. These questions often redefine the rules, so always follow the rules given.
 
+   </blockquote>
    </details>
 
 70. **Which of the following symbols table implementation is based on the property of locality of reference?** *[nipu bhai mcq 617], [nipu bhai mcq 628]*  
@@ -2433,6 +2571,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Self-organizing list.** A self-organizing list moves recently or often used names to the front, so it takes advantage of *locality of reference*.
 
@@ -2459,6 +2598,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Reordering rules: *move-to-front*, *transpose* (swap with the one before), *count* (order by access frequency).
 
+   </blockquote>
    </details>
 
 71. **Consider a syntax directed translation scheme. If the value of an attribute of a node is a function of the attributes of its children, then the attribute is called a** *[nipu bhai mcq 622], [nipu bhai mcq 632]*  
@@ -2471,6 +2611,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Synthesized attribute.** An attribute whose value at a node is computed from the attributes of that node's children is called a *synthesized attribute*; information flows up the parse tree.
 
@@ -2501,6 +2642,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Every S-attributed SDT is also L-attributed.
    - Terminals have only synthesized attributes (their values come from the lexical analyzer).
 
+   </blockquote>
    </details>
 
 72. **Which table is a permanent data bases that has an entry for each terminal symbol?** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
@@ -2513,6 +2655,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Terminal table.** In the classic general model of a compiler, the *terminal table* is a permanent database with one entry for every terminal symbol of the language.
 
@@ -2537,6 +2680,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Databases created per program: identifier table, literal table, uniform symbol table, matrix (intermediate form), code.
    - The lexical phase creates the uniform symbol table and fills the identifier and literal tables.
 
+   </blockquote>
    </details>
 
 73. **Which of the following are language processors?** *[nipu bhai mcq 612], [nipu bhai mcq 625]*  
@@ -2549,6 +2693,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of these.** Assemblers, compilers and interpreters are all *language processors*: system programs that translate a program written in one language into a form the machine can run.
 
@@ -2579,6 +2724,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Related tools (not translators of a language): *linker* (joins object files), *loader* (puts the program into memory).
 
+   </blockquote>
    </details>
 
 74. **The disadvantage of "compile and go" loading schemes** *[nipu bhai mcq 613], [nipu bhai mcq 626]*  
@@ -2591,6 +2737,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** A "compile and go" loader has all three listed drawbacks: memory is wasted, the program must be translated every time, and multiple segments in different languages are hard to handle.
 
@@ -2618,6 +2765,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Four loader functions: allocation, linking, relocation, loading.
 
+   </blockquote>
    </details>
 
 ## Automata & Formal Languages (16)
@@ -2632,6 +2780,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Both (b) and (c) above.** A context-free language can be recognised by a pushdown automaton, and also by any more powerful machine, such as a linear bounded automaton.
 
@@ -2660,6 +2809,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - NPDA is more powerful than DPDA; DFA and NFA are equally powerful.
 
+   </blockquote>
    </details>
 
 2. **Which of the following statements is false?** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
@@ -2672,6 +2822,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) is the false statement.** A sentence of a grammar is a sentential form with **no non-terminals** (only terminals), not one "without any terminals".
 
@@ -2696,6 +2847,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Left-sentential form: from a leftmost derivation; right-sentential form: from a rightmost derivation.
    - Two grammars that generate the same language are called *equivalent*. Checking equivalence of two CFGs is undecidable.
 
+   </blockquote>
    </details>
 
 3. **A given grammar is said to be ambiguous if** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
@@ -2708,6 +2860,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) There is a sentence with more than one derivation tree corresponding to it.** That is the definition of an *ambiguous grammar*.
 
@@ -2731,6 +2884,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Ambiguity is removed by adding precedence and associativity levels (E → E+T | T, T → T*F | F, F → id).
    - No ambiguous grammar is LL(1) or LR(k).
 
+   </blockquote>
    </details>
 
 4. **Maximum number of states of a DFA converted from an NFA with n states is?** *[nipu bhai mcq 633]*  
@@ -2743,6 +2897,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c), read as 2ⁿ.** When an NFA with n states is converted to a DFA, each DFA state stands for a *set* of NFA states, and there are at most 2ⁿ such sets.
 
@@ -2767,6 +2922,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - An ε-NFA is first handled with ε-closure, then subset construction.
    - DFA minimization (merging equivalent states) gives a unique smallest DFA.
 
+   </blockquote>
    </details>
 
 5. **A language accepted by Deterministic Push down automata is closed under which of the following?** *[nipu bhai mcq 633]*  
@@ -2779,6 +2935,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Complement.** Languages accepted by a deterministic pushdown automaton (DPDA) are closed under complement, but not under union.
 
@@ -2808,6 +2965,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - DCFLs are exactly the languages of LR(1) grammars; every DCFL is unambiguous.
 
+   </blockquote>
    </details>
 
 6. **The maximum number of transition which can be performed over a state in a DFA?** *[nipu bhai mcq 633]*  
@@ -2822,6 +2980,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3.** In a DFA, every state has exactly one transition for each input symbol, so with Σ = {a, b, c} each state has exactly 3 outgoing transitions.
 
@@ -2842,6 +3001,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - A *dead (trap) state* is added to make a partial DFA complete.
    - A DFA is a 5-tuple (Q, Σ, δ, q₀, F).
 
+   </blockquote>
    </details>
 
 7. **Mealy and Moore machine can be categorized as:** *[nipu bhai mcq 633]*  
@@ -2854,6 +3014,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Transducers.** Mealy and Moore machines are finite automata that produce an output string for an input string, so they are called *transducers*.
 
@@ -2885,6 +3046,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Both are 6-tuples (Q, Σ, O, δ, λ, q₀), and they are equivalent: each can be converted to the other.
    - Neither has final (accepting) states.
 
+   </blockquote>
    </details>
 
 8. **Grammar that produce more than one Parse tree for same sentence is ________** *[nipu bhai mcq 633]*  
@@ -2897,6 +3059,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Ambiguous.** A grammar that gives more than one parse tree for the same sentence is called an *ambiguous grammar*.
 
@@ -2917,6 +3080,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Ambiguous grammars cannot be LL(1) or LR(k); parsers like YACC resolve them using precedence rules.
    - Classic ambiguous examples: `E → E+E | E*E | id` and the *dangling else* (`S → if C then S | if C then S else S`).
 
+   </blockquote>
    </details>
 
 9. **Automaton accepting the regular expression of any number of a's is ________** *[nipu bhai mcq 634]*  
@@ -2929,6 +3093,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) a\*.** The Kleene star `a*` means "zero or more a's", which is exactly "any number of a's".
 
@@ -2952,6 +3117,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    | `a*b*` | some a's, then some b's |
    | `(aa)*` | even number of a's |
 
+   </blockquote>
    </details>
 
 10. **Which of the following is the most general phase structured grammar?** *[nipu bhai mcq 614], [nipu bhai mcq 627]*  
@@ -2964,6 +3130,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Context sensitive.** Among the three grammar types listed, context-sensitive is the most general (least restricted), so it is the expected answer.
 
@@ -2998,6 +3165,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    - Regular ⊂ CFL ⊂ CSL ⊂ Recursively enumerable.
 
+   </blockquote>
    </details>
 
 11. **Which of the following grammars are not phase-structured?** *[nipu bhai mcq 614], [nipu bhai mcq 627]*  
@@ -3010,6 +3178,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** Regular, context-free and context-sensitive grammars are all special kinds of phrase-structure grammars, so none of them is "not phrase-structured".
 
@@ -3037,6 +3206,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Every Type n grammar is also a Type (n – 1) grammar, ignoring ε-rule details.
    - A grammar is a 4-tuple G = (V, T, P, S): variables, terminals, productions, start symbol.
 
+   </blockquote>
    </details>
 
 12. **A language L is defined by L = {xⁿyⁿ | n ≥ 1}** *[nipu bhai mcq 616], [nipu bhai mcq 628]*  
@@ -3051,6 +3221,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) E → xEy | xy.** This grammar always adds one `x` and one `y` together, so it produces exactly the strings xⁿyⁿ with n ≥ 1.
 
@@ -3079,6 +3250,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - xⁿyⁿzⁿ is **not** context-free (it is context-sensitive).
    - For n ≥ 0, the grammar becomes `E → xEy | ε`.
 
+   </blockquote>
    </details>
 
 13. **If w is a string of terminals and A, B are the non-terminals, then which of the following are right-linear grammars?** *[nipu bhai mcq 617], [nipu bhai mcq 629]*  
@@ -3091,6 +3263,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A → wB | w.** In a *right-linear grammar*, each rule's right side is a string of terminals optionally followed by **one** non-terminal at the right end.
 
@@ -3116,6 +3289,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Right-linear grammar ↔ finite automaton: rule `A → aB` is a transition from state A to state B on `a`; `A → a` goes to a final state.
    - A regular grammar is a right-linear or left-linear grammar.
 
+   </blockquote>
    </details>
 
 14. **The grammar E → E + E** *[nipu bhai mcq 618], [nipu bhai mcq 629]*  
@@ -3130,6 +3304,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Ambiguous.** The grammar `E → E + E | E * E | a` gives two different parse trees for a string like `a + a * a`, so it is ambiguous.
 
@@ -3157,6 +3332,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Even `a + a + a` has two trees in the original grammar (associativity problem).
    - Ambiguity of a general CFG is undecidable.
 
+   </blockquote>
    </details>
 
 15. **A grammar will be meaningless** *[nipu bhai mcq 621], [nipu bhai mcq 632]*  
@@ -3169,6 +3345,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above.** Each of the three conditions breaks the basic definition of a grammar, so a grammar with any of them has no clear meaning.
 
@@ -3192,6 +3369,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - Context-free: left side is exactly **one** non-terminal. Context-sensitive/unrestricted: left side is a string with at least one non-terminal.
    - The start symbol S belongs to V.
 
+   </blockquote>
    </details>
 
 16. **In regular expressions, the operator '\*' stands for?** *[nipu bhai mcq 633]*  
@@ -3204,6 +3382,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Iteration.** In a regular expression, `*` is the *Kleene star*: `a*` means "repeat `a` zero or more times", which is iteration (repetition).
 
@@ -3230,4 +3409,5 @@ MCQ **practice questions** for **Compiler & Theory of Computation** — with ans
    - `∅* = ε` and `ε* = ε`.
    - Regular languages are closed under union, concatenation and star.
 
+   </blockquote>
    </details>

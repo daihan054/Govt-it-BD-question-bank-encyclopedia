@@ -33,6 +33,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 443.** HTTPS (HyperText Transfer Protocol Secure) listens on TCP port 443 by default.
 
@@ -61,6 +62,7 @@
    - Ports 0–1023 are called *well-known ports*.
    - Secure versions get their own ports: POP3S 995, IMAPS 993, LDAPS 636.
 
+   </blockquote>
    </details>
 
 2. **Which protocol automatically assigns IP addresses to network devices?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -73,6 +75,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) DHCP.** DHCP (Dynamic Host Configuration Protocol) gives every device an IP address automatically when it joins the network.
 
@@ -97,6 +100,7 @@
    - A *DHCP relay agent* forwards DHCP messages between different subnets.
    - Manually typed addresses are called *static*; DHCP addresses are *dynamic*.
 
+   </blockquote>
    </details>
 
 3. **Which protocol translates domain names into IP addresses?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -109,6 +113,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) DNS.** DNS (Domain Name System) translates a domain name like `www.google.com` into the IP address that computers actually use.
 
@@ -128,6 +133,7 @@
    - Common records: **A** (IPv4), **AAAA** (IPv6), **MX** (mail server), **CNAME** (alias), **NS** (name server).
    - Hierarchy order: Root → TLD → Authoritative name server.
 
+   </blockquote>
    </details>
 
 4. **Which protocol is commonly used to securely access and manage a remote Linux server?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -140,6 +146,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) SSH.** SSH (Secure Shell) gives an encrypted command-line login to a remote Linux server.
 
@@ -160,6 +167,7 @@
    | FTP | 20/21 (TCP) | No | File transfer |
    | RDP | 3389 (TCP) | Yes | Windows remote desktop |
 
+   </blockquote>
    </details>
 
 5. **Which protocol is used to retrieve email from a mail server?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -172,6 +180,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) POP3.** POP3 (Post Office Protocol version 3) is used by an email client to fetch mail from the mail server.
 
@@ -193,6 +202,7 @@
    - SMTP = sending; POP3 and IMAP = receiving.
    - All three run over TCP.
 
+   </blockquote>
    </details>
 
 6. **Which port is used by DNS by default?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -205,6 +215,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 53.** DNS (Domain Name System) uses port 53 by default.
 
@@ -223,6 +234,7 @@
    - TFTP: UDP 69.
    - HTTP 80, HTTPS 443, FTP 20/21, SSH 22, Telnet 23 – all TCP.
 
+   </blockquote>
    </details>
 
 7. **Which protocol is commonly used to synchronize network device clocks?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -235,6 +247,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) NTP.** NTP (Network Time Protocol) keeps the clocks of computers, servers and network devices in step with each other.
 
@@ -251,6 +264,7 @@
    - SNTP is a simpler version of NTP; PTP (Precision Time Protocol) is more precise for special networks.
    - TFTP uses UDP port 69.
 
+   </blockquote>
    </details>
 
 8. **Which protocol provides directory access and is commonly used with centralized authentication services?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -263,6 +277,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) LDAP.** LDAP (Lightweight Directory Access Protocol) is used to read and manage a *directory* – a central database of users, groups, computers and other objects – and it is widely used for central login.
 
@@ -279,6 +294,7 @@
    - Directory tree terms: `dc` = domain component, `ou` = organizational unit, `cn` = common name.
    - RADIUS and TACACS+ are other central authentication protocols, often used for network devices.
 
+   </blockquote>
    </details>
 
 9. **Which protocol is commonly used to send email between mail servers?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
@@ -291,6 +307,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) SMTP.** SMTP (Simple Mail Transfer Protocol) carries email from the sender's mail server to the receiver's mail server.
 
@@ -311,6 +328,7 @@
    - MX record in DNS tells SMTP which server receives mail for a domain.
    - MIME lets email carry attachments, images and non-English text.
 
+   </blockquote>
    </details>
 
 10. **What is the default port number for HTTPS?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
@@ -323,6 +341,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 443.** HTTPS (HyperText Transfer Protocol Secure) uses TCP port 443 by default.
 
@@ -348,6 +367,7 @@
    | 143 | IMAP | TCP | Read email kept on the server |
    | 443 | HTTPS | TCP | Secure web pages |
 
+   </blockquote>
    </details>
 
 11. **Which HTTP method is commonly used to retrieve a resource from a server?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
@@ -360,6 +380,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) GET.** The HTTP GET method asks the server to send back a resource (a page, an image or some data).
 
@@ -384,6 +405,7 @@
    - *Idempotent* means sending the same request many times has the same effect as sending it once.
    - Status codes: 200 OK, 201 Created, 404 Not Found, 500 Internal Server Error.
 
+   </blockquote>
    </details>
 
 12. **Which protocol resolves domain names to IP addresses?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
@@ -396,6 +418,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) DNS.** DNS (Domain Name System) resolves (converts) a domain name into its IP address.
 
@@ -419,6 +442,7 @@
    - DNS port 53 (UDP and TCP).
    - `nslookup` and `dig` are commands to test DNS.
 
+   </blockquote>
    </details>
 
 13. **Which server is used to map ip address dynamically while connecting to the internet?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -431,6 +455,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) DHCP.** A DHCP (Dynamic Host Configuration Protocol) server assigns IP addresses to devices dynamically, that is, automatically and only for a lease period, whenever they connect.
 
@@ -448,6 +473,7 @@
    - If no DHCP server answers, Windows picks an APIPA address in `169.254.x.x`.
    - BOOTP was the older protocol that DHCP replaced.
 
+   </blockquote>
    </details>
 
 14. **Which protocol is primarily used to browse websites?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -460,6 +486,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) HTTP.** HTTP (HyperText Transfer Protocol) is the protocol a web browser uses to request and receive web pages.
 
@@ -476,6 +503,7 @@
    - A URL has parts: scheme (`https`), host (`www.example.com`), path (`/index.html`).
    - HTML is the language of the page; HTTP is the protocol that carries it.
 
+   </blockquote>
    </details>
 
 15. **Which protocol is used by network management applications to query and collect monitoring data from routers, switches, and servers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
@@ -488,6 +516,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SNMP.** SNMP (Simple Network Management Protocol) lets a central management program ask routers, switches and servers for their status and collect monitoring data.
 
@@ -506,6 +535,7 @@
    - Messages: GetRequest, GetNextRequest, GetBulkRequest, SetRequest, Response, Trap, InformRequest.
    - SNMPv1 and v2c use a plain-text *community string*; **SNMPv3** adds authentication and encryption.
 
+   </blockquote>
    </details>
 
 16. **What is the standard port number used by Secure Shell (SSH) for encrypted remote access?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
@@ -518,6 +548,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Port 22.** SSH (Secure Shell) listens on TCP port 22 by default.
 
@@ -534,6 +565,7 @@
    - Telnet (23) is the insecure, plain-text alternative that SSH replaced.
    - RDP (Windows Remote Desktop) uses port 3389.
 
+   </blockquote>
    </details>
 
 17. **What is the full form of DHCP?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
@@ -546,6 +578,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Dynamic Host Configuration Protocol.** DHCP is short for Dynamic Host Configuration Protocol.
 
@@ -561,6 +594,7 @@
    - Four steps: Discover, Offer, Request, Acknowledge (DORA).
    - Related full forms: DNS = Domain Name System; ARP = Address Resolution Protocol; NAT = Network Address Translation; APIPA = Automatic Private IP Addressing.
 
+   </blockquote>
    </details>
 
 18. **Which protocol operates at the Application Layer to provide automatic dynamic IP address configuration to host devices?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 782]*  
@@ -573,6 +607,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) DHCP.** DHCP (Dynamic Host Configuration Protocol) is the Application Layer protocol that gives hosts their IP address and other settings automatically.
 
@@ -596,6 +631,7 @@
    | IGMP | Network | Multicast groups |
    | ARP | Between Network and Data Link | IP → MAC |
 
+   </blockquote>
    </details>
 
 19. **Which protocol is commonly used to securely access a remote Linux server through a command-line interface?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
@@ -608,6 +644,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SSH.** SSH (Secure Shell) gives a secure, encrypted command-line connection to a remote Linux server.
 
@@ -624,6 +661,7 @@
    - SCP and SFTP copy files securely over SSH.
    - SSH-2 is the current version; SSH-1 is old and insecure.
 
+   </blockquote>
    </details>
 
 20. **A bank employee uses Microsoft Outlook to receive emails. Which protocol downloads emails to the local computer and usually removes them from the mail server?** *[nipu bhai mcq clouditorg exam], [Officer (IT) 2026 nipu bhai mcq 451], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 801]*  
@@ -636,6 +674,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) POP3.** POP3 (Post Office Protocol version 3) downloads email to the local computer and, by default, deletes it from the mail server.
 
@@ -657,6 +696,7 @@
 
    - SMTP (port 25/587) sends; POP3 and IMAP receive.
 
+   </blockquote>
    </details>
 
 21. **What is the Port number of HTTPS?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
@@ -669,6 +709,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 443.** HTTPS uses TCP port 443, while plain HTTP uses port 80.
 
@@ -691,6 +732,7 @@
    - CA = Certificate Authority, the trusted body that signs website certificates.
    - SSL is deprecated; modern HTTPS uses TLS 1.2 or TLS 1.3.
 
+   </blockquote>
    </details>
 
 22. **What is DHCP?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 472], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
@@ -703,6 +745,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Dynamic Host Configuration Protocol.** DHCP stands for Dynamic Host Configuration Protocol; it gives devices their IP settings automatically.
 
@@ -719,6 +762,7 @@
    - *Lease time* = how long the client may keep the address; the client tries to renew at half the lease time.
    - A *reservation* makes the DHCP server always give the same IP to one MAC address.
 
+   </blockquote>
    </details>
 
 23. **HTTP stands for** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 478], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
@@ -731,6 +775,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Hyper Text Transfer Protocol.** HTTP means HyperText Transfer Protocol – the rules for moving web pages between a browser and a web server.
 
@@ -747,6 +792,7 @@
    - FTP = File Transfer Protocol; SMTP = Simple Mail Transfer Protocol.
    - HTTP is *stateless*: each request is independent.
 
+   </blockquote>
    </details>
 
 24. **What is the HTTPs Port Number?** *[Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
@@ -759,6 +805,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 443.** The default HTTPS port is 443.
 
@@ -781,6 +828,7 @@
    | IMAP | 143 | IMAPS | 993 |
    | LDAP | 389 | LDAPS | 636 |
 
+   </blockquote>
    </details>
 
 25. **Which protocol is used for file transfer?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
@@ -793,6 +841,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) FTP.** FTP (File Transfer Protocol) is the standard protocol for uploading and downloading files between a client and a server.
 
@@ -809,6 +858,7 @@
    - SFTP: port 22 over SSH.
    - Active vs passive FTP: in passive mode the client opens both connections, which works better through firewalls.
 
+   </blockquote>
    </details>
 
 26. **Which protocol is primarily used for securely browsing the web?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
@@ -821,6 +871,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) HTTPS.** HTTPS (HyperText Transfer Protocol Secure) is the protocol for secure web browsing.
 
@@ -838,6 +889,7 @@
    - Typical algorithms: RSA or ECDHE for key exchange, AES for data encryption, SHA-256 for hashing.
    - Browser sign: padlock icon and `https://` in the address bar.
 
+   </blockquote>
    </details>
 
 27. **A user reports the internet is down. You can Ping 8.8.8.8 but cannot browse "www.google.com". What is the most likely issue?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
@@ -850,6 +902,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The DNS server is unreachable or misconfigured.** If `ping 8.8.8.8` works, the Internet path is fine; if `www.google.com` still will not open, the computer cannot turn the name into an IP address, which is a DNS problem.
 
@@ -867,6 +920,7 @@
    - `ipconfig /all` shows which DNS server the PC is using.
    - 8.8.8.8 and 8.8.4.4 are Google public DNS; 1.1.1.1 is Cloudflare DNS.
 
+   </blockquote>
    </details>
 
 28. **Which port must be open to allow sending emails from a client to a server?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
@@ -879,6 +933,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 25 or 587.** Sending email uses SMTP (Simple Mail Transfer Protocol), which works on port 25 or port 587.
 
@@ -899,6 +954,7 @@
    | 110 / 995 | POP3 / POP3S | Receive |
    | 143 / 993 | IMAP / IMAPS | Receive |
 
+   </blockquote>
    </details>
 
 29. **Which of the following service use TCP?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
@@ -911,6 +967,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SMTP.** SMTP (Simple Mail Transfer Protocol) always runs over TCP, because email must be delivered reliably.
 
@@ -930,6 +987,7 @@
    | SMTP 25, POP3 110, IMAP 143 | SNMP 161/162 |
    | DNS zone transfer (53) | TFTP 69, NTP 123 |
 
+   </blockquote>
    </details>
 
 30. **Which standard TCP port is assigned for contacting SSH servers?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
@@ -942,6 +1000,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 22.** SSH (Secure Shell) servers listen on the standard TCP port 22.
 
@@ -958,6 +1017,7 @@
    - Ports 0–1023 = well-known, 1024–49151 = registered, 49152–65535 = dynamic/private.
    - Changing SSH to a non-standard port only reduces random scans; it is not real security.
 
+   </blockquote>
    </details>
 
 31. **Which one below retrieves emails from a server?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -970,6 +1030,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) POP3.** POP3 (Post Office Protocol version 3) is the protocol a mail client uses to download (retrieve) emails from a mail server.
 
@@ -990,6 +1051,7 @@
    | SNMP | Manage network devices | UDP 161 / 162 (traps) |
    | RIP | Routing, hop count, max 15 hops | UDP 520 |
 
+   </blockquote>
    </details>
 
 32. **Which of these is the default port number for many web servers when using HTTPS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896]*  
@@ -1002,6 +1064,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 443.** HTTPS servers listen on TCP port 443 by default.
 
@@ -1028,12 +1091,14 @@
    | 443 | HTTPS |
    | 3389 | RDP (Remote Desktop) |
 
+   </blockquote>
    </details>
 
 33. **মেইল করার জন্যে কোন প্রটোকল ব্যবহার করা হয়?** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 476 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: SMTP (Simple Mail Transfer Protocol).** SMTP is the protocol used to *send* e-mail from a mail client to a mail server and from one mail server to another.
 
@@ -1057,12 +1122,14 @@
    - SMTP is an application-layer protocol that runs over **TCP**.
    - SMTP carries only 7-bit ASCII text by itself; MIME is the extension that allows attachments.
 
+   </blockquote>
    </details>
 
 34. **DHCP কি এবং এর কাজ কি?** *[Petrobangla Sub-Assistant Engineer 07.06.2024 compact it 475 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: DHCP (Dynamic Host Configuration Protocol) is a network protocol that automatically gives each device joining a network its IP address and other network settings.**
 
@@ -1097,6 +1164,7 @@
    | Older protocol it replaced | BOOTP |
    | Address when no DHCP server answers (Windows) | APIPA 169.254.x.x |
 
+   </blockquote>
    </details>
 
 35. **Expansion of FTP is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
@@ -1109,6 +1177,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) File Transfer Protocol.** FTP stands for File Transfer Protocol. It copies files between a client and a server.
 
@@ -1124,6 +1193,7 @@
    - FTPS: FTP secured with SSL/TLS (ports 990/989 for implicit mode).
    - Anonymous FTP lets users log in with the name `anonymous`.
 
+   </blockquote>
    </details>
 
 36. **What does stands for HTTPs?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
@@ -1136,6 +1206,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Hyper Text Transfer Protocol Secure.** HTTPS is HTTP that runs inside an encrypted connection.
 
@@ -1153,6 +1224,7 @@
    - URL scheme `https://`; padlock in the address bar.
    - HTML = HyperText Markup Language (the page), HTTP = the protocol that carries it.
 
+   </blockquote>
    </details>
 
 37. **Which of the following is commonly used to remotely access a computer system?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
@@ -1165,6 +1237,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) SSH.** SSH (Secure Shell) is the standard protocol for logging in to a remote computer and running commands on it over an encrypted connection.
 
@@ -1185,6 +1258,7 @@
    | RDP | TCP 3389 | Yes | Windows graphical remote desktop |
    | VNC | TCP 5900 | Optional | Graphical remote desktop |
 
+   </blockquote>
    </details>
 
 38. **Which of the following protocols is used for receiving e-mails?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
@@ -1197,6 +1271,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) POP3.** POP3 (Post Office Protocol version 3) is used by a mail client to receive, that is download, emails from the mail server.
 
@@ -1214,6 +1289,7 @@
    - IMAP = mail stays on server, multiple devices, server-side folders.
    - MIME lets email carry non-text data such as images and audio.
 
+   </blockquote>
    </details>
 
 39. **What is the port address of Oracle Database?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
@@ -1226,6 +1302,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1521.** An Oracle Database is reached through the Oracle Net *listener*, which by default listens on TCP port 1521.
 
@@ -1245,6 +1322,7 @@
    | MongoDB | 27017 |
    | Redis | 6379 |
 
+   </blockquote>
    </details>
 
 40. **What is the port address of FTP protocol?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
@@ -1257,6 +1335,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 21.** FTP (File Transfer Protocol) uses TCP port 21 for its control connection.
 
@@ -1274,6 +1353,7 @@
    - FTP control is *out-of-band*: commands and data use different connections.
    - Ports 0–1023 are *well-known ports*, 1024–49151 *registered*, 49152–65535 *dynamic/private*.
 
+   </blockquote>
    </details>
 
 41. **DNS port number is:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
@@ -1286,6 +1366,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) 53.** DNS (Domain Name System) servers listen on port 53.
 
@@ -1302,6 +1383,7 @@
    - DNS over HTTPS (DoH) uses 443; DNS over TLS (DoT) uses 853.
    - Record types: A (IPv4), AAAA (IPv6), MX (mail server), CNAME (alias), NS (name server), PTR (reverse lookup).
 
+   </blockquote>
    </details>
 
 42. **Who is controlling "Domain" in the world?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -1314,6 +1396,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) ICANN.** ICANN (Internet Corporation for Assigned Names and Numbers) coordinates the world's domain name system.
 
@@ -1335,6 +1418,7 @@
    | W3C | Web standards (HTML, CSS) |
    | BTCL | Manages Bangladesh's `.bd` domain |
 
+   </blockquote>
    </details>
 
 43. **Which protocol assigns IP address to the client connected in the internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
@@ -1347,6 +1431,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) DHCP.** DHCP (Dynamic Host Configuration Protocol) automatically gives each client an IP address when it joins a network.
 
@@ -1364,6 +1449,7 @@
    - A *DHCP relay agent* forwards requests to a server on another network.
    - If no server answers, Windows gives itself an APIPA address `169.254.x.x`.
 
+   </blockquote>
    </details>
 
 44. **In an email address "abc@xxx.bd", the portion 'xxx' indicate** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
@@ -1376,6 +1462,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Domain name.** In `abc@xxx.bd`, the part after the `@` is the domain; `xxx` is the domain name (the organisation's name) and `.bd` is its top-level domain.
 
@@ -1395,6 +1482,7 @@
    - Generic TLDs: `.com`, `.org`, `.net`, `.edu`, `.gov`; country TLDs: `.bd`, `.in`, `.uk`.
    - The MX record in DNS names the mail server for a domain.
 
+   </blockquote>
    </details>
 
 45. **Which protocol assigns IP addresses to clients connected to the Internet?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
@@ -1407,6 +1495,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) DHCP.** DHCP (Dynamic Host Configuration Protocol) assigns IP addresses to clients automatically.
 
@@ -1424,6 +1513,7 @@
    - NAT translates private addresses to a public one; it does not assign them.
    - APIPA `169.254.x.x` appears when no DHCP server answers.
 
+   </blockquote>
    </details>
 
 46. **DHCP is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
@@ -1436,6 +1526,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Dynamic Host Configuration Protocol.** DHCP stands for Dynamic Host Configuration Protocol.
 
@@ -1453,6 +1544,7 @@
    - DHCP grew out of BOOTP (Bootstrap Protocol).
    - Look-alike expansions: DNS = Domain Name System, ARP = Address Resolution Protocol.
 
+   </blockquote>
    </details>
 
 47. **A DNS client is called a ____________** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
@@ -1465,6 +1557,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) DNS resolver.** The client side of DNS, which sends name queries for applications, is called the resolver.
 
@@ -1484,6 +1577,7 @@
    - Forward lookup: name → IP; reverse lookup: IP → name (PTR record).
    - DNS uses port 53.
 
+   </blockquote>
    </details>
 
 48. **A DNS response is classified as ____ if the information comes from a cache memory.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
@@ -1496,6 +1590,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Unauthoritative.** If a DNS server answers from its cache instead of from its own zone records, the response is marked unauthoritative (non-authoritative).
 
@@ -1512,6 +1607,7 @@
    - Caching cuts lookup time and load on root servers.
    - Primary server holds the master zone file; secondary copies it by zone transfer (TCP 53).
 
+   </blockquote>
    </details>
 
 49. **An email contains a textual birthday greeting, a picture of a cake, and a song. The order is not important. What is the Content-type?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 932]*  
@@ -1524,6 +1620,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Multipart/parallel.** When an email has several parts that must all be shown and their order does not matter, MIME uses the subtype multipart/parallel.
 
@@ -1546,6 +1643,7 @@
    - MIME types: text, multipart, message, image, video, audio, application.
    - Binary data is encoded with Base64.
 
+   </blockquote>
    </details>
 
 50. **_______ is a client-server program that provides and IP address, subnet mask, IP address of a router, and IP address of a name server to a computer.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
@@ -1558,6 +1656,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) DHCP.** DHCP (Dynamic Host Configuration Protocol) is the client-server program that gives a computer its IP address, subnet mask, router (default gateway) address and name server (DNS) address.
 
@@ -1577,6 +1676,7 @@
    - Allocation types: automatic (permanent), dynamic (leased), manual (fixed by MAC address).
    - Default gateway = the router a host uses to leave its own network.
 
+   </blockquote>
    </details>
 
 51. **Which of the following services uses both TCP and UDP ports?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
@@ -1589,6 +1689,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) DNS.** DNS uses both transport protocols on port 53: UDP for ordinary queries and TCP for zone transfers and large replies.
 
@@ -1608,6 +1709,7 @@
    | Telnet 23, SMTP 25 | SNMP 161/162 | |
    | POP3 110, IMAP 143 | RIP 520, NTP 123 | |
 
+   </blockquote>
    </details>
 
 52. **What is the full form of SMTP?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
@@ -1620,6 +1722,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Simple Mail Transfer Protocol.** SMTP stands for Simple Mail Transfer Protocol.
 
@@ -1637,6 +1740,7 @@
    - SNMP (Simple *Network Management* Protocol) is a different protocol, for managing network devices.
    - MTA = Message Transfer Agent (mail server software); MUA/UA = User Agent (mail client).
 
+   </blockquote>
    </details>
 
 53. **Which protocol dynamically assigns IP addresses in a TCP/IP network?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
@@ -1649,6 +1753,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. DHCP.** DHCP (Dynamic Host Configuration Protocol) dynamically assigns IP addresses to hosts in a TCP/IP network.
 
@@ -1670,6 +1775,7 @@
    | NAT | Private IP ↔ public IP at the router |
    | RIP | Routing by hop count (max 15) |
 
+   </blockquote>
    </details>
 
 54. **Which protocol is used to send a destination network unknown message back to the originating host?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
@@ -1682,6 +1788,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. ICMP.** When a router cannot find a route to the destination network, it drops the packet and sends an ICMP "Destination Unreachable" message back to the original sender.
 
@@ -1699,6 +1806,7 @@
    - ICMP reports errors only to the source, never to routers on the way.
    - IPv6 uses ICMPv6, which also does neighbour discovery (replacing ARP).
 
+   </blockquote>
    </details>
 
 55. **A receiving host has failed to receive all of the segments that is should acknowledge what can the host do the improve the reliability of this communication session?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
@@ -1711,6 +1819,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. Decrease the window size.** A smaller TCP window means the sender puts fewer unacknowledged segments on the network at once, so the receiver is less likely to be overwhelmed and miss segments.
 
@@ -1728,6 +1837,7 @@
    - Window size 0 tells the sender to pause.
    - TCP is reliable via sequence numbers, ACKs, retransmission and checksums.
 
+   </blockquote>
    </details>
 
 56. **Which symbol must remain in e-mail address?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
@@ -1740,6 +1850,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) @.** Every email address must contain the `@` ("at") sign, which separates the user name from the domain.
 
@@ -1757,6 +1868,7 @@
    - `.` separates domain levels, e.g. `mail.example.com.bd`.
    - CC = carbon copy, BCC = blind carbon copy (hidden from other receivers).
 
+   </blockquote>
    </details>
 
 57. **নিচের কোনটি E-mail protocol?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
@@ -1769,6 +1881,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) SMTP.** SMTP (Simple Mail Transfer Protocol) is an email protocol; it is used to send and relay email.
 
@@ -1785,6 +1898,7 @@
    - MIME adds attachments to email.
    - Webmail (Gmail in a browser) reaches the user over HTTP/HTTPS.
 
+   </blockquote>
    </details>
 
 58. **E-mail service এর সাথে সম্পর্কযুক্ত কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
@@ -1797,6 +1911,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) SMTP.** SMTP (Simple Mail Transfer Protocol) is the protocol related to email service; it sends and relays email.
 
@@ -1813,6 +1928,7 @@
    - MTA (Message Transfer Agent) = mail server software that speaks SMTP.
    - MIME lets email carry images, audio and files.
 
+   </blockquote>
    </details>
 
 59. **FTP protocol নিচের কোনটি ব্যবহার করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
@@ -1825,6 +1941,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) TCP.** FTP (File Transfer Protocol) runs on top of TCP, because a file must arrive complete, without errors and in the right order.
 
@@ -1846,6 +1963,7 @@
    | DNS | UDP and TCP | 53 |
    | DHCP | UDP | 67/68 |
 
+   </blockquote>
    </details>
 
 60. **Consider the activities A1, A2 and A3 related to email:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
@@ -1862,6 +1980,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) A1: SMTP, A2: POP, A3: HTTP.** The client sends mail to its server with SMTP, downloads mail from the mailbox with POP, and reads mail in a web browser over HTTP. This is GATE CS 2011, and the official answer is (c).
 
@@ -1883,6 +2002,7 @@
    - Webmail = HTTP/HTTPS between browser and web server.
    - Mail between two servers always uses SMTP.
 
+   </blockquote>
    </details>
 
 61. **Which one of the following is the default port of HTTP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
@@ -1895,6 +2015,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) 80.** HTTP (HyperText Transfer Protocol) uses TCP port 80 by default.
 
@@ -1922,6 +2043,7 @@
 
    - HTTP is *stateless*: the server keeps no memory of earlier requests (cookies add state).
 
+   </blockquote>
    </details>
 
 62. **DHCP means?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
@@ -1934,6 +2056,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Dynamic Host Configuration Protocol.** DHCP stands for Dynamic Host Configuration Protocol.
 
@@ -1950,6 +2073,7 @@
    - What DHCP gives: IP address, subnet mask, default gateway, DNS server, lease time.
    - No DHCP reply on Windows → APIPA address `169.254.x.x`.
 
+   </blockquote>
    </details>
 
 63. **When a web browser interacts with a web server, which of the following actions takes place first?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
@@ -1962,6 +2086,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) The web browser resolves the domain name using DNS.** A browser cannot talk to a server until it knows the server's IP address, and DNS is what turns the name into that address.
 
@@ -1980,6 +2105,7 @@
    - DNS normally uses **UDP port 53**; HTTP uses **TCP port 80**; HTTPS uses **TCP port 443**.
    - The browser checks caches (browser → OS → router/ISP) before sending a fresh DNS query.
 
+   </blockquote>
    </details>
 
 64. **Which of the followings is the Protocol Data Unit (PDU) for the application layer in the Internet stack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 996]*  
@@ -1992,6 +2118,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Message.** In the Internet (TCP/IP) stack, the data unit made by the application layer is called a *message*.
 
@@ -2017,6 +2144,7 @@
 
    - Going down the stack = encapsulation; going up = decapsulation.
 
+   </blockquote>
    </details>
 
 65. **URL stands for-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
@@ -2029,6 +2157,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Uniform Resource Locator.** A URL is the standard ("uniform") way to write the address of a resource on the web.
 
@@ -2044,6 +2173,7 @@
    - **URI** = Uniform Resource *Identifier* (the general term); **URL** = locator (says where); **URN** = name (for example `urn:isbn:...`).
    - Default ports: HTTP 80, HTTPS 443, FTP 21.
 
+   </blockquote>
    </details>
 
 66. **DHCP discover message টি কোন ধরনের?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
@@ -2056,6 +2186,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Broadcast.** The DHCP Discover message is sent to everyone on the local network, because the new client has no IP address and does not know where the DHCP server is.
 
@@ -2075,6 +2206,7 @@
    - A router blocks broadcasts, so a **DHCP relay agent** (`ip helper-address`) is needed when the server is on another subnet.
    - If no server answers, Windows picks an **APIPA** address `169.254.x.x`.
 
+   </blockquote>
    </details>
 
 67. **Email service এর সাথে কোনটি সম্পৃক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
@@ -2087,6 +2219,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) SMTP.** SMTP (Simple Mail Transfer Protocol) is the protocol that sends email from your mail program to the mail server and between mail servers.
 
@@ -2108,6 +2241,7 @@
 
    - SMTP is a **push** protocol; POP3 and IMAP are **pull** protocols.
 
+   </blockquote>
    </details>
 
 68. **কোনটি UDP protocol use করে?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
@@ -2120,6 +2254,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) DNS.** DNS (Domain Name System) uses UDP for normal name lookups, because a lookup is one small question and one small answer.
 
@@ -2135,6 +2270,7 @@
    - Protocols that use **TCP**: HTTP, HTTPS, FTP, SMTP, POP3, IMAP, Telnet, SSH.
    - DNS is the classic protocol that uses **both** TCP and UDP on port 53.
 
+   </blockquote>
    </details>
 
 69. **Domain Name থেকে IP-mapping করতে কোনটি কাজ করে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 449], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 482]*  
@@ -2147,6 +2283,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) DNS.** DNS (Domain Name System) translates a human-friendly domain name such as `google.com` into the IP address that computers use.
 
@@ -2163,6 +2300,7 @@
    - Main records: **A** (name → IPv4), **AAAA** (name → IPv6), **CNAME** (alias), **MX** (mail server), **NS** (name server), **PTR** (IP → name, reverse lookup).
    - **ARP** maps IP address → MAC address; do not confuse it with DNS.
 
+   </blockquote>
    </details>
 
 70. **POP3 is a protocol for-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 478], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
@@ -2175,6 +2313,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Email Receiving.** POP3 (Post Office Protocol version 3) lets a mail client download, that is *receive*, messages from the mail server.
 
@@ -2193,6 +2332,7 @@
    - POP3 = download-and-delete (one device); IMAP = sync across many devices.
    - Message Access Agent (MAA) = POP3 or IMAP; Message Transfer Agent (MTA) = SMTP.
 
+   </blockquote>
    </details>
 
 71. **What can greatly reduce TCP/IP configuration problem?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 484]*  
@@ -2205,6 +2345,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) DHCP Server.** A DHCP server hands out the IP address and other TCP/IP settings automatically, so users no longer type them by hand and make mistakes.
 
@@ -2221,6 +2362,7 @@
    - A DHCP address is *leased* for a time and must be renewed.
    - Name services: **DNS** = domain name → IP; **WINS** = NetBIOS name → IP; **ARP** = IP → MAC.
 
+   </blockquote>
    </details>
 
 72. **Which one is used in FTP protocol?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
@@ -2233,6 +2375,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) TCP.** FTP (File Transfer Protocol) runs on top of TCP, because a file must arrive complete and in the right order.
 
@@ -2248,6 +2391,7 @@
    - **Active mode**: server opens the data connection to the client. **Passive mode** (PASV): client opens it to the server, which works better through firewalls.
    - **SFTP** runs over SSH (port 22); **FTPS** is FTP with SSL/TLS; **TFTP** uses UDP 69.
 
+   </blockquote>
    </details>
 
 73. **Which one is working IP-mapping from domain name?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 485]*  
@@ -2260,6 +2404,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) DNS.** DNS (Domain Name System) maps a domain name to its IP address.
 
@@ -2276,6 +2421,7 @@
    - **DHCP**: gives an IP address to a host automatically.
    - DNS servers: root → TLD → authoritative; the local *resolver* does the asking for you.
 
+   </blockquote>
    </details>
 
 74. **Which server can you use to dynamically assign IP addresses to the PCs in a LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
@@ -2288,6 +2434,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) DHCP Server.** A DHCP (Dynamic Host Configuration Protocol) server automatically gives (leases) IP addresses to the PCs on a LAN.
 
@@ -2305,6 +2452,7 @@
    - A *reservation* makes DHCP always give the same IP to one MAC address.
    - No DHCP reply on Windows → APIPA address **169.254.x.x**.
 
+   </blockquote>
    </details>
 
 75. **To cheek to see of the Web server you are trying to reach is available or is down, which command line utility should you use?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
@@ -2317,6 +2465,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) PING.** `ping` checks whether a host, such as a web server, is reachable and answering.
 
@@ -2339,6 +2488,7 @@
 
    - `ping 127.0.0.1` tests your own TCP/IP stack (loopback).
 
+   </blockquote>
    </details>
 
 76. **Which of the following protocol used TCP and UDP ports?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
@@ -2351,6 +2501,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) DNS.** DNS (Domain Name System) uses both UDP and TCP, on port 53.
 
@@ -2378,6 +2529,7 @@
 
    - DNS over TLS uses TCP 853; DNS over HTTPS uses TCP 443.
 
+   </blockquote>
    </details>
 
 77. **Which of the following TCP/IP address constitute the loopback address?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
@@ -2390,6 +2542,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 127.0.0.1.** 127.0.0.1 is the standard loopback address, which a computer uses to send traffic to itself.
 
@@ -2407,6 +2560,7 @@
    - Private ranges: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.
    - Class A range 1–126 skips 127 because 127 is reserved for loopback.
 
+   </blockquote>
    </details>
 
 78. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
@@ -2419,6 +2573,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) https.** HTTPS (HTTP Secure) is HTTP sent inside an encrypted TLS connection, so it is the protocol for secure web browsing.
 
@@ -2434,6 +2589,7 @@
    - HTTPS = HTTP + SSL/TLS; certificates are issued by a **Certificate Authority (CA)**.
    - Other secure versions: **SFTP/FTPS** (files), **SSH** instead of Telnet (port 22), **IMAPS 993**, **POP3S 995**.
 
+   </blockquote>
    </details>
 
 79. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
@@ -2446,6 +2602,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) tracert 192.168.1.1.** `tracert` (traceroute) lists every router (hop) on the path, so you can see at which device the packets stop.
 
@@ -2462,6 +2619,7 @@
    - `ping` asks "Are you there?"; `tracert` asks "Which way do I get to you?".
    - `pathping` (Windows) combines ping and tracert; `nslookup` checks DNS.
 
+   </blockquote>
    </details>
 
 80. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [ICB Assistant Programmer 2017 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
@@ -2474,6 +2632,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) DNS.** DNS (Domain Name System) uses both UDP and TCP, both on port 53.
 
@@ -2501,6 +2660,7 @@
 
    - Zone transfer types: **AXFR** (full) and **IXFR** (incremental), both over TCP.
 
+   </blockquote>
    </details>
 
 81. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
@@ -2513,6 +2673,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) DNS server.** A DNS (Domain Name System) server is the server that turns a domain name into an IP address.
 
@@ -2529,6 +2690,7 @@
    - **A** record = name → IPv4; **AAAA** = name → IPv6; **PTR** = IP → name.
    - Before asking a server, a PC checks its local cache and the `hosts` file.
 
+   </blockquote>
    </details>
 
 82. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1034], [ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
@@ -2541,6 +2703,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) SNMP.** SNMP (Simple Network Management Protocol) can overload the CPU of a managed device when a management station polls it too often or asks for very large tables.
 
@@ -2559,6 +2722,7 @@
    - Message types: GET, GETNEXT, GETBULK, SET, RESPONSE, TRAP, INFORM.
    - SNMPv1/v2c use plain-text *community strings*; **SNMPv3** adds authentication and encryption.
 
+   </blockquote>
    </details>
 
 83. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
@@ -2571,6 +2735,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Application layer.** Email protocols such as SMTP, POP3 and IMAP all work at the application layer.
 
@@ -2593,6 +2758,7 @@
    - *ARP is often placed between the network and data link layers.
    - Email ports: SMTP 25, POP3 110, IMAP 143.
 
+   </blockquote>
    </details>
 
 84. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
@@ -2605,6 +2771,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 4.** The Internet protocol suite (TCP/IP model) has four layers: Application, Transport, Internet and Network Access (Link).
 
@@ -2630,6 +2797,7 @@
    - OSI order (top to bottom): **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
    - TCP/IP was developed by the US DoD (ARPANET), so it is also called the **DoD model**.
 
+   </blockquote>
    </details>
 
 85. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
@@ -2642,6 +2810,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) https.** HTTPS (Hypertext Transfer Protocol Secure) is HTTP running over an encrypted SSL/TLS connection, so it gives secure web browsing.
 
@@ -2658,6 +2827,7 @@
    - HTTPS provides **confidentiality, integrity and authentication**.
    - Secure replacements: Telnet → **SSH**; FTP → **SFTP/FTPS**; HTTP → **HTTPS**.
 
+   </blockquote>
    </details>
 
 86. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
@@ -2670,6 +2840,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Email Receiving.** POP3 (Post Office Protocol version 3) is used by a mail client to receive, that is download, email from the mail server.
 
@@ -2691,6 +2862,7 @@
 
    - SMTP = push (send), port 25. POP3 and IMAP = pull (receive).
 
+   </blockquote>
    </details>
 
 87. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
@@ -2703,6 +2875,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All of these.** A DNS database holds many kinds of *resource records*, including name server records, hostname-to-address records and hostname aliases.
 
@@ -2726,6 +2899,7 @@
    | SOA | Start of Authority: main admin data of the zone |
    | TXT | Free text, e.g. SPF for email |
 
+   </blockquote>
    </details>
 
 88. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
@@ -2738,6 +2912,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. 21.** FTP (File Transfer Protocol) uses TCP port 21 for its control connection, and this is the port normally linked with FTP.
 
@@ -2763,6 +2938,7 @@
 
    - Well-known ports are **0–1023**.
 
+   </blockquote>
    </details>
 
 89. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
@@ -2775,6 +2951,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. RTP.** RTP (Real-time Transport Protocol) carries the actual voice and video data in VoIP (Voice over IP) calls.
 
@@ -2791,6 +2968,7 @@
    - VoIP needs low **latency**, low **jitter** and low **packet loss**, so it is given high **QoS** priority.
    - Real-time media prefers UDP; file transfer and web prefer TCP.
 
+   </blockquote>
    </details>
 
 90. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
@@ -2803,6 +2981,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. Server.** A DHCP *reservation* ties one fixed IP address to one device's MAC address, and the device that most needs a fixed address is a server.
 
@@ -2825,6 +3004,7 @@
    - **Lease** = the time a client may keep its address before renewing.
    - Routers, servers and printers need a fixed IP (static or reserved).
 
+   </blockquote>
    </details>
 
 91. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
@@ -2837,6 +3017,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. Simple Mail Transport protocol (intended).** SMTP really stands for **Simple Mail Transfer Protocol**. Option (a) is the closest choice; it only has "Transport" in place of "Transfer".
 
@@ -2858,6 +3039,7 @@
    | IMAP | Internet Message Access Protocol | read mail kept on server (pull) | 143 |
    | MIME | Multipurpose Internet Mail Extensions | attachments, non-ASCII text | – |
 
+   </blockquote>
    </details>
 
 92. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
@@ -2870,6 +3052,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. Voice Over Internet Protocol.** The question's "VOID" is a misprint of **VoIP**, which means Voice over Internet Protocol.
 
@@ -2889,6 +3072,7 @@
    - **PSTN** – the traditional circuit-switched telephone network that VoIP replaces.
    - VoIP uses **packet switching**; the old phone system uses **circuit switching**.
 
+   </blockquote>
    </details>
 
 93. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
@@ -2901,6 +3085,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SMTP.** SMTP (Simple Mail Transfer Protocol) is the protocol that sends email from the sender to the mail server and from one mail server to the next.
 
@@ -2920,6 +3105,7 @@
    - Webmail (Gmail in a browser) uses HTTP/HTTPS between the browser and the server, but servers still exchange mail with SMTP.
    - MIME lets email carry attachments, images and non-English text.
 
+   </blockquote>
    </details>
 
 94. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
@@ -2932,6 +3118,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Caching.** Caching keeps a copy of data you used recently, such as the IP address behind a web address, so it can be reused later without asking again.
 
@@ -2949,6 +3136,7 @@
    - Wrong data put into a DNS cache is called **DNS cache poisoning / DNS spoofing**.
    - Browsers also cache web pages and images (web cache); a **proxy server** can cache pages for many users.
 
+   </blockquote>
    </details>
 
 ## Networking Fundamentals & Terminology (78)
@@ -2965,6 +3153,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) ping.** `ping` sends small test messages to another host and waits for replies, so it shows whether the two hosts can reach each other.
 
@@ -2995,6 +3184,7 @@
 
    - `ping 127.0.0.1` tests your own TCP/IP stack (loopback).
 
+   </blockquote>
    </details>
 
 2. **Which Windows command displays the current IP configuration?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3007,6 +3197,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) ipconfig.** `ipconfig` shows the IP configuration of every network adapter in Windows: IP address, subnet mask and default gateway.
 
@@ -3032,6 +3223,7 @@
    - `getmac` also shows MAC addresses in Windows.
    - `169.254.x.x` = APIPA = DHCP failed.
 
+   </blockquote>
    </details>
 
 3. **Which Windows command displays active network connections and listening ports?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3044,6 +3236,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) netstat.** `netstat` (network statistics) lists the active TCP connections on the computer and the ports that are *listening*, i.e. waiting for incoming connections.
 
@@ -3067,6 +3260,7 @@
    - On new Linux systems `ss` replaces `netstat`.
    - Well-known listening ports you may see: 80 (HTTP), 443 (HTTPS), 22 (SSH), 3389 (RDP), 445 (SMB).
 
+   </blockquote>
    </details>
 
 4. **Which protocol resolves an IPv4 address to a MAC address on a local network?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3079,6 +3273,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) ARP.** ARP (Address Resolution Protocol) finds the MAC address that belongs to a known IPv4 address on the same local network.
 
@@ -3101,6 +3296,7 @@
    - `arp -a` shows the ARP cache.
    - Faking ARP replies is **ARP spoofing/poisoning**.
 
+   </blockquote>
    </details>
 
 5. **Which protocol is used by the ping utility to test network reachability?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -3113,6 +3309,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) ICMP.** `ping` works with ICMP (Internet Control Message Protocol): it sends an **Echo Request** and waits for an **Echo Reply**.
 
@@ -3137,6 +3334,7 @@
    - A flood of pings used as an attack is a **ping flood**; an oversized ping was the old **Ping of Death**.
    - ICMP for IPv6 is **ICMPv6**, which also does neighbor discovery.
 
+   </blockquote>
    </details>
 
 6. **An enterprise network experiences high jitter and packet drops on VoIP calls over a WAN link. Which Quality of Service (QoS) mechanism should be deployed so prioritize voice traffic into a strict priority queue?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 783]*  
@@ -3149,6 +3347,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Low Latency Queuing (LLQ).** LLQ adds a **strict priority queue** to class-based queuing, so voice packets are always sent first and suffer little delay and jitter.
 
@@ -3174,6 +3373,7 @@
 
    - Voice is usually marked **DSCP EF (46)**.
 
+   </blockquote>
    </details>
 
 7. **The client in socket programming must know which information?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792], [nipu bhai mcq 493]*  
@@ -3186,6 +3386,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Both IP address of Server & Port number.** To open a connection, the client must say *which machine* (server IP address) and *which program on that machine* (server port number) it wants to talk to.
 
@@ -3209,6 +3410,7 @@
    - In Java: `ServerSocket` on the server, `Socket` on the client.
    - The client's temporary port is called an **ephemeral port**.
 
+   </blockquote>
    </details>
 
 8. **During a packet analysis using Wireshark, a sequence shows an ICMP packet with Type 3, Code 3. What does this message represent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 782]*  
@@ -3221,6 +3423,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Destination Unreachable: Port Unreachable.** In ICMP, **Type 3** means *Destination Unreachable*, and **Code 3** inside it means the *port* was unreachable.
 
@@ -3247,6 +3450,7 @@
    - Other common types: 0 Echo Reply, 5 Redirect, 8 Echo Request, 11 Time Exceeded.
    - `traceroute` on Linux uses UDP probes and stops when it gets **Port Unreachable** from the final host.
 
+   </blockquote>
    </details>
 
 9. **Which of the following is the appropriate concept of a thin client?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
@@ -3259,6 +3463,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) A computer that relies on a server to execute applications and store data.** A thin client is a light, low-power computer that lets a central server do the real work.
 
@@ -3284,6 +3489,7 @@
    - Thin clients are common with **VDI** (Virtual Desktop Infrastructure), terminal services and Citrix.
    - A **zero client** is even simpler: no local OS at all.
 
+   </blockquote>
    </details>
 
 10. **Which device is most dependent on network connectivity to function properly?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
@@ -3296,6 +3502,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) A thin client accessing virtual desktops.** A thin client runs almost nothing by itself; its desktop, programs and files live on a remote server, so without the network it is nearly useless.
 
@@ -3312,6 +3519,7 @@
    - Drawbacks: single point of failure at the server, performance depends on network speed.
    - Similar network-dependent models: **cloud computing**, web apps, **dumb terminals** (old mainframe terminals).
 
+   </blockquote>
    </details>
 
 11. **Short Questions: 5\*2=10** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 240]*  
@@ -3324,6 +3532,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answers:** (a) **TCP and UDP**; (b) **SSL = Secure Sockets Layer**, a protocol that encrypts data between client and server; (c) **DHCP = Dynamic Host Configuration Protocol**, which gives IP settings automatically; (d) routing happens at the **Network layer (Layer 3)**. Part (e) is missing from the source paper.
 
@@ -3344,6 +3553,7 @@
    - Hub/repeater → Layer 1; switch/bridge → Layer 2; router → Layer 3.
    - Routing protocols: RIP (distance vector), OSPF (link state), BGP (between ISPs).
 
+   </blockquote>
    </details>
 
 12. **What is the primary function of a Repeater in a computer network?** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 217]*  
@@ -3356,6 +3566,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) To regenerate and amplify signals to extend the physical length of the network.** A repeater takes a weak signal, rebuilds it and sends it on, so the cable can run farther than its normal limit.
 
@@ -3382,12 +3593,14 @@
 
    - A repeater does **not** break collision domains; a switch does.
 
+   </blockquote>
    </details>
 
 13. **(b) Which transmission medium is usually used in a LAN? What is its maximum length and bit rate? Write the name of data at different layers of the TCP/IP model.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 236]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** A LAN usually uses **twisted-pair copper cable (UTP, Cat5e/Cat6)**. One cable segment can be at most **100 m** long, and Cat5e carries up to **1 Gbps** (1000BASE-T). Data names in TCP/IP: **message/data** (application), **segment** or **datagram** (transport), **packet** (internet), **frame** (network access), and **bits** on the wire.
 
@@ -3418,6 +3631,7 @@
    - Coaxial: 10BASE2 = 185 m, 10BASE5 = 500 m.
    - Multimode fiber reaches hundreds of metres; single-mode fiber reaches many kilometres.
 
+   </blockquote>
    </details>
 
 14. **Which of these is the default port number when using HTTPS?[ HTTPS ব্যবহারের সময় ডিফল্ট পোর্ট নম্বর কোনটি? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
@@ -3430,6 +3644,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 443.** HTTPS uses TCP port **443** by default, while plain HTTP uses port **80**.
 
@@ -3458,6 +3673,7 @@
 
    - Well-known ports: 0–1023; registered: 1024–49151; dynamic/ephemeral: 49152–65535.
 
+   </blockquote>
    </details>
 
 15. **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
@@ -3470,6 +3686,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Performance.** Transit time and response time tell us how fast the network moves data, which is what network *performance* means.
 
@@ -3495,6 +3712,7 @@
    - **Bandwidth** = the maximum possible rate; **throughput** = the rate actually achieved.
    - Latency = propagation time + transmission time + queuing time + processing delay.
 
+   </blockquote>
    </details>
 
 16. **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 397 (ET: JOCL)]*  
@@ -3504,6 +3722,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** Network address **102.168.1.48**; valid host range **102.168.1.49 – 102.168.1.62**; broadcast address **102.168.1.63**.
 
@@ -3540,6 +3759,7 @@
 
    - Usable hosts = 2ʰ − 2 (h = host bits); the two removed are the network and broadcast addresses.
 
+   </blockquote>
    </details>
 
 17. **Set of rules is called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
@@ -3552,6 +3772,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) protocol.** A protocol is a set of rules that devices agree on so they can communicate: how data is formatted, when it is sent, and how errors are handled.
 
@@ -3573,6 +3794,7 @@
    - Internet standards are published as **RFCs** (Request for Comments) by the IETF.
    - Five components of data communication: message, sender, receiver, medium, protocol.
 
+   </blockquote>
    </details>
 
 18. **a) Write full form: DHCP and ARP** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 402 (ET: FRCB)]*  
@@ -3588,6 +3810,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** (a) **DHCP** = Dynamic Host Configuration Protocol; **ARP** = Address Resolution Protocol. (b) For **192.168.10.100/26**: network address **192.168.10.64**, maximum hosts **62**, broadcast **192.168.10.127**. For **9.1.5.31** with the Class A default mask 255.0.0.0: network **9.0.0.0**, broadcast **9.255.255.255**.
 
@@ -3623,12 +3846,14 @@
 
    - 127.x.x.x is reserved for loopback, so Class A stops at 126.
 
+   </blockquote>
    </details>
 
 19. **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 382 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** The loopback address is **127.0.0.1**. Any address that starts with **127** is a loopback address; the whole reserved range is **127.0.0.0 – 127.255.255.255 (127.0.0.0/8)**. (The table from the question is not in the source, so pick the entry whose first octet is 127.)
 
@@ -3653,6 +3878,7 @@
    | 169.254.0.0/16 | APIPA (DHCP failed) |
    | 10/8, 172.16/12, 192.168/16 | private addresses |
 
+   </blockquote>
    </details>
 
 20. **You are given the IP address 192.168.10.100/26. Answer the following question.** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 378 (ET: NSDA)]*  
@@ -3666,6 +3892,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer:** (a) subnet address **192.168.10.64**; (b) first valid host **192.168.10.65**; (c) last valid host **192.168.10.126**; (d) broadcast **192.168.10.127**; (e) subnet mask **255.255.255.192**.
 
@@ -3696,6 +3923,7 @@
    - Quick block sizes: /25 → 128, /26 → 64, /27 → 32, /28 → 16, /29 → 8, /30 → 4.
    - A /30 (2 usable hosts) is the usual choice for a point-to-point router link.
 
+   </blockquote>
    </details>
 
 21. **Which protocol is used to send emails? [ ইমেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
@@ -3708,6 +3936,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) SMTP.** SMTP (Simple Mail Transfer Protocol) is the protocol used to send email and to pass it from one mail server to another.
 
@@ -3729,6 +3958,7 @@
 
    - Easy trick: **S**MTP = **S**end; POP3/IMAP = receive.
 
+   </blockquote>
    </details>
 
 22. **When a host on network A sends a message to a host on network B, which address does the router look at?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
@@ -3746,6 +3976,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) IP.** A router connects different networks, and it decides where to send each packet by reading the **destination IP address** in the packet header.
 
@@ -3769,6 +4000,7 @@
    - IP addresses stay the same end to end; MAC addresses change on each hop.
    - The **default gateway** is the router a host uses to reach other networks.
 
+   </blockquote>
    </details>
 
 23. **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
@@ -3781,6 +4013,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Address Resolution Protocol (ARP).** ARP takes an IP address that is already known and finds the matching MAC address on the local network.
 
@@ -3808,6 +4041,7 @@
    - **Proxy ARP**: a router answers ARP requests for hosts on another network.
    - **Gratuitous ARP**: a host announces its own IP-MAC pair, also used to detect duplicate IPs.
 
+   </blockquote>
    </details>
 
 24. **A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
@@ -3820,6 +4054,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Verify the link status on the computer's network card.** Troubleshooting starts at the bottom, at the Physical layer: first make sure the card has a working link to the switch before changing any software.
 
@@ -3836,6 +4071,7 @@
    - `169.254.x.x` address = DHCP server not reached.
    - Standard troubleshooting steps: identify the problem → theory of cause → test → plan and fix → verify → document.
 
+   </blockquote>
    </details>
 
 25. **The combination of an IP address and a port number is known as ____.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
@@ -3848,6 +4084,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) socket address.** An IP address plus a port number together form a *socket address*, written like `192.168.1.5:80`.
 
@@ -3870,6 +4107,7 @@
    - Well-known ports: 0–1023 (HTTP 80, HTTPS 443, FTP 20/21, SSH 22, Telnet 23, SMTP 25, DNS 53).
    - Registered ports: 1024–49151; dynamic (ephemeral) ports: 49152–65535.
 
+   </blockquote>
    </details>
 
 8.1. **An n x n array v is- defined as follows; v[i, j]=i-j for all i, j, 1<=i <=n, 1<=j <=n. The sum of the elements of the array v is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)]*  
@@ -3891,6 +4129,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) socket address.** An IP address plus a port number together form a *socket address*, written like `192.168.1.5:80`.
 
@@ -3913,6 +4152,7 @@
    - Well-known ports: 0–1023 (HTTP 80, HTTPS 443, FTP 20/21, SSH 22, Telnet 23, SMTP 25, DNS 53).
    - Registered ports: 1024–49151; dynamic (ephemeral) ports: 49152–65535.
 
+   </blockquote>
    </details>
 
 27. **The address resolution protocol (ARP) is used for-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
@@ -3925,6 +4165,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Finding the MAC address that corresponds to an IP address.** ARP (Address Resolution Protocol) turns a known IP address into the MAC address needed to send a frame on the local network.
 
@@ -3950,6 +4191,7 @@
 
    - ARP works between the network layer and the data link layer (often called a layer 2.5 protocol).
 
+   </blockquote>
    </details>
 
 28. **ARPANET stands for-** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
@@ -3962,6 +4204,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Advanced Research Project Agency Network.** ARPANET means *Advanced Research Projects Agency Network*, the network built by ARPA of the US Department of Defense.
 
@@ -3977,6 +4220,7 @@
    - First message: "LO" (the system crashed while typing "LOGIN").
    - Father of the internet: Vint Cerf (with Bob Kahn, designers of TCP/IP).
 
+   </blockquote>
    </details>
 
 29. **কম্পিউটারকে নিম্নলিখিতভাবে Internet এর সাথে সংযুক্ত করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
@@ -3989,6 +4233,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All of these.** A computer can reach the internet through a phone-line (dial-up) modem, through DSL, or through a cable modem.
 
@@ -4010,6 +4255,7 @@
    | FTTH | optical fibre | highest speed |
    | Wi-Fi / 4G / 5G | radio | wireless access |
 
+   </blockquote>
    </details>
 
 30. **কোনটি প্রথম Network?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
@@ -4022,6 +4268,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) ARPANET.** ARPANET, which went live in 1969, is called the first computer network and the starting point of the internet.
 
@@ -4039,6 +4286,7 @@
    - World Wide Web: invented by Tim Berners-Lee in 1989 at CERN.
    - First message on ARPANET: "LO" (part of "LOGIN").
 
+   </blockquote>
    </details>
 
 31. **ইন্টারনেট নেটওয়ার্কে Media Access করার জন্য কোন পদ্ধতি ব্যবহৃত হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -4051,6 +4299,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) CSMA/CD.** Classic Ethernet, the main wired LAN technology on the internet, uses CSMA/CD to share the medium.
 
@@ -4079,6 +4328,7 @@
 
    - Modern full-duplex switched Ethernet has no collisions, so CSMA/CD is kept only for compatibility.
 
+   </blockquote>
    </details>
 
 32. **IP address থেকে MAC address আনার protocol কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466], [BPSC Assistant Programmer 2020 nipu bhai mcq 484]*  
@@ -4091,6 +4341,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) ARP.** ARP (Address Resolution Protocol) finds the MAC address that belongs to a known IP address on the local network.
 
@@ -4114,6 +4365,7 @@
    - ARP request: broadcast. ARP reply: unicast.
    - `arp -a` shows the ARP cache on Windows.
 
+   </blockquote>
    </details>
 
 33. **Handshaking procedure takes place in ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
@@ -4126,6 +4378,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) TCP.** TCP sets up every connection with a *three-way handshake* before any data is sent.
 
@@ -4155,6 +4408,7 @@
    - Connection release uses FIN and ACK (normally four segments).
    - A SYN flood attack abuses the handshake by sending many SYNs and never the final ACK.
 
+   </blockquote>
    </details>
 
 34. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses is Bangladesh”- In which case is the above true?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
@@ -4167,6 +4421,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Satellite.** With a satellite link, the signal always goes up to the satellite and back down, so the delay is almost the same whether the two places are next door or on different continents.
 
@@ -4182,6 +4437,7 @@
    - Uplink frequency is higher than downlink (e.g. C-band 6/4 GHz).
    - Bangladesh's first satellite: Bangabandhu Satellite-1, launched 12 May 2018.
 
+   </blockquote>
    </details>
 
 35. **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
@@ -4194,6 +4450,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) PAS.** PAS is not a real standard communication protocol at all, while SDLC, SLIP and SMTP are all real protocols.
 
@@ -4216,6 +4473,7 @@
 
    - Do not confuse **PAS** with **PAP** (Password Authentication Protocol), which is real and used by PPP.
 
+   </blockquote>
    </details>
 
 36. **The abbreviation of bps stands for-** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
@@ -4228,6 +4486,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. bit per second.** *bps* means **bits per second**, the number of binary digits (0s and 1s) sent in one second.
 
@@ -4243,6 +4502,7 @@
    - **Bit rate = Baud rate × bits per symbol.** Baud rate ≤ bit rate.
    - Dial-up modem: 56 kbps; Fast Ethernet: 100 Mbps; Gigabit Ethernet: 1 Gbps.
 
+   </blockquote>
    </details>
 
 37. **FTP site are often called ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
@@ -4255,6 +4515,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. Server.** An FTP site is simply a computer running an FTP service that stores files for others to download, so it is usually called an **FTP server**.
 
@@ -4272,6 +4533,7 @@
    - Secure versions: **SFTP** (runs over SSH, port 22) and **FTPS** (FTP over TLS).
    - **TFTP** (Trivial FTP) uses UDP port 69 and has no login.
 
+   </blockquote>
    </details>
 
 38. **An email address has a user name, the @ symbol and the ________ computer's Name** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
@@ -4284,6 +4546,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. Host.** An email address is `username@hostname`: the user name, the @ sign, and the name of the host computer (mail domain) that keeps the mailbox.
 
@@ -4300,6 +4563,7 @@
    - MX record in DNS tells which server accepts mail for a domain.
    - First email over a network: Ray Tomlinson, 1971, who chose the @ symbol.
 
+   </blockquote>
    </details>
 
 39. **Wi-Fi stands for the Wireless ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
@@ -4312,6 +4576,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A. Fidelity.** Wi-Fi is popularly expanded as **Wireless Fidelity**.
 
@@ -4334,6 +4599,7 @@
    **Why the other options are wrong:**
    - **Final**, **Fidel** and **Field** are just look-alike words; none forms the name.
 
+   </blockquote>
    </details>
 
 40. **Sockets and Winsock কোন ধরনের সফটওয়্যারের উদাহরণ?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
@@ -4346,6 +4612,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. API.** Sockets and Winsock are **APIs (Application Programming Interfaces)** – sets of functions a program calls to use the network.
 
@@ -4363,6 +4630,7 @@
    - Client call order: `socket → connect → send/recv → close`.
    - Winsock lives in `ws2_32.dll` on Windows.
 
+   </blockquote>
    </details>
 
 41. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
@@ -4375,6 +4643,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B. Call completion rate (CCR).** CCR is the ratio of completed (successful) call attempts to the total number of call attempts.
 
@@ -4396,6 +4665,7 @@
    - **BHCA** – busy hour call attempts, a measure of switch capacity.
    - **GoS (Grade of Service)** – probability a call is blocked in the busy hour (e.g. 0.01).
 
+   </blockquote>
    </details>
 
 42. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
@@ -4408,6 +4678,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. 10 Hz.** ITU-T Recommendation G.810 sets 10 Hz as the dividing line: timing variation faster than 10 Hz is **jitter**, slower than 10 Hz is **wander**.
 
@@ -4427,6 +4698,7 @@
    - Network limits: G.823 (E1/2048 kbps hierarchy), G.824 (T1/1544 kbps), G.825 (SDH).
    - In VoIP, "jitter" means variation in packet delay, handled by a jitter buffer.
 
+   </blockquote>
    </details>
 
 43. **If the voice channel is free in PSTN then what would be the maximum data rate supported by 3.1 KHz bandwidth of voice channel?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
@@ -4439,6 +4711,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. 6000 bps.** For a noiseless ("free") channel, the Nyquist limit for binary signalling is $2B = 2 \times 3100 = 6200$ bps, and 6000 bps is the option closest to this.
 
@@ -4464,6 +4737,7 @@
    - Example: 3000 Hz line with SNR 3162 (35 dB) gives about 34.9 kbps – why dial-up modems top out near 33.6–56 kbps.
    - Telephone voice is sampled at 8000 samples/s (2 × 4 kHz) × 8 bits = 64 kbps (one DS0).
 
+   </blockquote>
    </details>
 
 44. **Which one transfers data at the highest speed?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
@@ -4476,6 +4750,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D. Fiber optic cable.** Optical fibre carries data as pulses of light and has by far the highest bandwidth and speed of all the listed media.
 
@@ -4499,6 +4774,7 @@
    - Fibre is the hardest to tap, so it is also the most secure.
    - Bangladesh's internet comes in through submarine fibre cables SEA-ME-WE 4 and SEA-ME-WE 5.
 
+   </blockquote>
    </details>
 
 45. **Which one acts as the backbone of global village?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
@@ -4511,6 +4787,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. Networks and connectivity.** The "global village" idea is possible only because networks connect people everywhere, so connectivity is its backbone.
 
@@ -4527,6 +4804,7 @@
    - Uses: e-commerce, e-learning, telemedicine, outsourcing/freelancing, e-governance.
    - Physical backbone of the internet: fibre optic and submarine cables.
 
+   </blockquote>
    </details>
 
 46. **Which of the following is not standard synchronous communication protocol?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
@@ -4539,6 +4817,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) PAS.** PAS is not a real standard communication protocol at all, while SDLC, SLIP and SMTP are all real protocols.
 
@@ -4561,6 +4840,7 @@
 
    - Do not confuse **PAS** with **PAP** (Password Authentication Protocol), which is real and used by PPP.
 
+   </blockquote>
    </details>
 
 47. **A path for carrying signals between a source and a destination is known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
@@ -4573,6 +4853,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Channel.** A *channel* is the path (medium plus allotted capacity) that carries a signal from the sender to the receiver.
 
@@ -4589,6 +4870,7 @@
    - Channel capacity: Nyquist $2B\log_2 L$ (noiseless), Shannon $B\log_2(1+SNR)$ (noisy).
    - Multiplexing shares one medium among many channels: FDM, TDM, WDM (for fibre).
 
+   </blockquote>
    </details>
 
 48. **Which of the following medium is used for broadband local networks?** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
@@ -4601,6 +4883,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Coaxial.** Broadband LANs are traditionally built on coaxial cable, which can carry many separate frequency channels at the same time.
 
@@ -4621,6 +4904,7 @@
    - Coax connectors: BNC (Ethernet), F-type (cable TV).
    - Baseband = one channel, digital; broadband = many channels, analog, FDM.
 
+   </blockquote>
    </details>
 
 49. **Which of the standard protocol for network management features?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
@@ -4633,6 +4917,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) SNMP.** SNMP (Simple Network Management Protocol) is the standard internet protocol for monitoring and managing network devices.
 
@@ -4657,6 +4942,7 @@
    - MIB objects are named by an **OID** (object identifier); their structure follows SMI.
    - Other management tools: RMON (remote monitoring), ICMP-based `ping`/`traceroute`.
 
+   </blockquote>
    </details>
 
 50. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
@@ -4669,6 +4955,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Three.** In the 7-layer OSI framework, the top three layers – Application, Presentation and Session – are called the *software layers*.
 
@@ -4698,6 +4985,7 @@
 
    - OSI was published by ISO in 1984.
 
+   </blockquote>
    </details>
 
 51. **The full form of “Wi-Fi” is-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
@@ -4710,6 +4998,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Wireless-Fidelity.** Wi-Fi is popularly expanded as **Wireless Fidelity**.
 
@@ -4732,6 +5021,7 @@
    **Why the other options are wrong:**
    - **Wireless Internet**, **Wireless Field** and **Wireless Fiction** – not the expansion; "Fi" comes from *Fidelity*, as in Hi-Fi.
 
+   </blockquote>
    </details>
 
 52. **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
@@ -4744,6 +5034,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) NAT.** Of the four options, only NAT (Network Address Translation) deals with addressing; it is the technique that extends the addressing capability of IPv4 networks.
 
@@ -4766,6 +5057,7 @@
    - NAT works at the network layer (it also edits ports for PAT) and hides inside hosts from outside.
    - IPv6 (128-bit addresses) removes the need for NAT to save addresses.
 
+   </blockquote>
    </details>
 
 53. **RPC provides a(an) ________ on the client side, a separate one for each remote procedure.** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
@@ -4778,6 +5070,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) stub.** RPC gives the client a *client stub* for each remote procedure; the stub makes the remote call look like a normal local function call.
 
@@ -4801,6 +5094,7 @@
    - RPC belongs to the **session layer** in many textbook OSI mappings.
    - Java's version is **RMI** (Remote Method Invocation), which uses stub and skeleton.
 
+   </blockquote>
    </details>
 
 54. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses in Bangladesh,”- In which case is the above true?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
@@ -4813,6 +5107,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Satellite.** In a satellite link the signal must climb to the satellite and come back down, so the delay is almost the same whether the two ends are 50 metres or 12,000 km apart.
 
@@ -4830,6 +5125,7 @@
    - Uplink frequency is higher than downlink frequency.
    - *Propagation delay* = distance / signal speed.
 
+   </blockquote>
    </details>
 
 55. **Which of the following is not a standard synchronous communication protocol?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
@@ -4842,6 +5138,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) PAS.** SDLC, SLIP and SMTP are all real, named communication protocols, but "PAS" is not a standard communication protocol at all.
 
@@ -4865,6 +5162,7 @@
 
    - *Synchronous* transmission sends blocks of bits timed by a shared clock; *asynchronous* sends characters with start and stop bits.
 
+   </blockquote>
    </details>
 
 56. **Which of the following medium is used for broadband local networks?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
@@ -4877,6 +5175,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Coaxial.** Classic broadband local area networks were built on coaxial cable, the same kind of cable used for cable TV.
 
@@ -4893,6 +5192,7 @@
    - Cable TV coax is RG-6 / RG-59; thin Ethernet coax is RG-58.
    - Fiber gives the highest bandwidth and is immune to electromagnetic interference.
 
+   </blockquote>
    </details>
 
 57. **Which of the following is an example of a client server model?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
@@ -4905,6 +5205,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All.** TELNET, FTP and DNS each have a client program that sends requests and a server program that answers them, so all three follow the client-server model.
 
@@ -4932,6 +5233,7 @@
    - In *peer-to-peer (P2P)*, every computer can be both client and server (e.g. BitTorrent).
    - Weak point of client-server: the server is a single point of failure and can become a bottleneck.
 
+   </blockquote>
    </details>
 
 58. **In client server system what does the client program?** *[DESCO Assistant Engineer (CSE) 2016 compact it 258 (ET: N/A)]*  
@@ -4944,6 +5246,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. Asked for information.** In a client-server system the client is the side that *requests* data or a service; the server is the side that supplies it.
 
@@ -4961,6 +5264,7 @@
    - Two-tier = client + server; three-tier = client + application server + database server.
    - Peer-to-peer: each node acts as both client and server.
 
+   </blockquote>
    </details>
 
 59. **Typical data transfer rates in LAN are of the order of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
@@ -4973,6 +5277,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Megabits per sec.** LANs typically run at 10, 100 or 1000 Mbps, so their data rate is of the order of megabits per second.
 
@@ -4995,6 +5300,7 @@
    - LAN: up to about 2 km, high speed, low error rate, privately owned.
    - WAN: slower than LAN and more error-prone because of long distances.
 
+   </blockquote>
    </details>
 
 60. **What type of architecture does Skype use while conversation?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
@@ -5007,6 +5313,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Peer to Peer Architecture.** Classic Skype carried calls over a peer-to-peer (P2P) network, so voice and video flowed directly between the two users' computers wherever possible.
 
@@ -5023,6 +5330,7 @@
    - *Supernode*: a powerful peer that helps route and index for other peers.
    - P2P advantage: no single point of failure, scales well. Disadvantage: harder to secure and manage.
 
+   </blockquote>
    </details>
 
 61. **Which approach is used in the client server model of the cluster?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
@@ -5035,6 +5343,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Round robin.** In a client-server cluster, incoming client requests are usually handed to the servers one after another in turn, which is the round-robin approach.
 
@@ -5057,6 +5366,7 @@
    - Round Robin DNS gives a different IP from a list for each lookup.
    - In CPU scheduling, Round Robin uses a fixed *time quantum*.
 
+   </blockquote>
    </details>
 
 62. **Which type of internet connection might be compared to a regular telephone call in terms of its duration?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
@@ -5069,6 +5379,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Dial up.** A dial-up connection is set up by dialling a phone number, lasts only for that session and ends when you hang up — exactly like an ordinary telephone call.
 
@@ -5085,6 +5396,7 @@
    - DSL also uses the phone line but is always on and lets you talk on the phone at the same time.
    - ISDN: digital phone line, 64 kbps per B channel (BRI = 2B + D).
 
+   </blockquote>
    </details>
 
 63. **An administrator would like to monitor the network to evaluate which employees are using an excessive amount of bandwidth on peer to peer sharing services. Which of the following monitoring techniques would be best?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
@@ -5097,6 +5409,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Packet sniffing.** A packet sniffer captures the actual traffic on the network, so the administrator can see which computers are running peer-to-peer (P2P) programs and how much bandwidth each one uses.
 
@@ -5113,6 +5426,7 @@
    - *Passive sniffing* works on hubs; *active sniffing* (e.g. ARP spoofing) is used on switches by attackers.
    - Defence against malicious sniffing: encryption (HTTPS, SSH, VPN).
 
+   </blockquote>
    </details>
 
 64. **Rules used to establish & maintain communication is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
@@ -5125,6 +5439,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Protocol.** A protocol is the set of rules that devices follow to establish, maintain and end communication.
 
@@ -5140,6 +5455,7 @@
    - A *standard* is a protocol that has been officially agreed by a body such as IEEE, ISO, ITU or IETF.
    - A collection of protocols working together is a *protocol suite* or *protocol stack* (e.g. TCP/IP).
 
+   </blockquote>
    </details>
 
 65. **Which of the following does not require a computer for transmission?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
@@ -5158,6 +5474,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Fax.** A fax machine is a stand-alone device that scans a page and sends it over the telephone line, so it needs no computer at all.
 
@@ -5173,6 +5490,7 @@
    - Most fax machines are *Group 3* (ITU-T T.4 / T.30), sending a page in about 6–15 seconds, usually at 9600–14400 bps.
    - Group 4 fax works over digital ISDN lines at 64 kbps.
 
+   </blockquote>
    </details>
 
 66. **Answer the following short questions: 5*2=10 \*\*(Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025) \*\*** *[bitbox it book 242]*  
@@ -5185,6 +5503,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    This is a short-answer question with five parts and no options, so there is no single letter answer. Each part is answered below.
 
@@ -5217,6 +5536,7 @@
 
    - Other ports: HTTP 80, HTTPS 443, FTP 20/21, SSH 22, Telnet 23, DHCP 67/68.
 
+   </blockquote>
    </details>
 
 ### Network Types & Topology (12)
@@ -5231,6 +5551,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Star Topology.** In a star topology every device has its own cable to a central switch or hub, so if one cable breaks, only the device on that cable is cut off.
 
@@ -5256,6 +5577,7 @@
    - Most modern Ethernet LANs are physically star-shaped.
    - Tree topology = several stars joined by a backbone.
 
+   </blockquote>
    </details>
 
 2. **Which one is an example of hybrid network?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
@@ -5268,6 +5590,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. WAN.** A Wide Area Network is usually built by joining many LANs and MANs through different technologies and media (fiber, leased lines, satellite, wireless), so it is the usual example of a hybrid network.
 
@@ -5283,6 +5606,7 @@
    - WAN technologies: leased lines, MPLS, Frame Relay, ATM, satellite.
    - A *hybrid topology* mixes two or more topologies, e.g. star-bus or star-ring.
 
+   </blockquote>
    </details>
 
 3. **What type of network provides access to the regional service providers and typically span distances greater than 100 miles?** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
@@ -5295,6 +5619,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) WAN.** A Wide Area Network links networks across cities, regions or countries and is provided through regional and national service providers, so it covers distances well beyond 100 miles.
 
@@ -5320,6 +5645,7 @@
    - The internet is the largest WAN.
    - WAN links: leased line, MPLS, satellite, Frame Relay.
 
+   </blockquote>
    </details>
 
 4. **Which one of the following is a private network based on public network?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)], [nipu bhai mcq 488]*  
@@ -5332,6 +5658,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Virtual Private Network.** A VPN creates a private, encrypted connection that runs over a public network such as the internet.
 
@@ -5351,6 +5678,7 @@
    - Tunnelling = wrapping one packet inside another.
    - IPsec works at the network layer.
 
+   </blockquote>
    </details>
 
 5. **Extranet allows-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 nipu bhai mcq 485]*  
@@ -5363,6 +5691,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) both inside and authentic outsides.** An extranet gives access to the organisation's own staff and also to selected outside parties who have been authorised, such as suppliers and business partners.
 
@@ -5384,6 +5713,7 @@
    - Extranets are often protected by firewalls and VPNs.
    - Example uses: supply-chain portals, B2B ordering systems.
 
+   </blockquote>
    </details>
 
 6. **Distributed Queue Dual Bus is a standard for------** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
@@ -5396,6 +5726,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) MAN.** Distributed Queue Dual Bus (DQDB) is the IEEE 802.6 standard, designed for Metropolitan Area Networks.
 
@@ -5420,6 +5751,7 @@
    | 802.15 | Wireless PAN (Bluetooth) |
    | 802.16 | WiMAX (wireless MAN) |
 
+   </blockquote>
    </details>
 
 7. **Distributed Queue Dual Bus is a standard for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
@@ -5432,6 +5764,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) MAN.** Distributed Queue Dual Bus (DQDB) is defined in IEEE 802.6, the standard for Metropolitan Area Networks.
 
@@ -5448,6 +5781,7 @@
    - Other MAN technologies: FDDI (fiber ring, 100 Mbps), Metro Ethernet, WiMAX (IEEE 802.16).
    - Ethernet = 802.3; Token Bus = 802.4; Token Ring = 802.5.
 
+   </blockquote>
    </details>
 
 8. **A network that requires human intervention of route signals is called a-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
@@ -5460,6 +5794,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) T-switched network.** In the standard answer key, a network in which a human operator has to connect the circuits by hand to route the signal is called a T-switched network.
 
@@ -5476,6 +5811,7 @@
    - *Message switching*: whole messages are stored and forwarded (old telegraph).
    - Bus, ring, star and mesh are *topologies* (physical layouts), not switching methods.
 
+   </blockquote>
    </details>
 
 9. **A communication network which is used by large organizations over regional, national or global area is called-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
@@ -5488,6 +5824,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) WAN.** A Wide Area Network is used by large organisations to connect their offices across a region, a country or the whole world.
 
@@ -5504,6 +5841,7 @@
    - WAN technologies: leased line, MPLS, Frame Relay, ATM, satellite, VSAT.
    - Example: Bangladesh Bank's network linking branches in different districts is a WAN.
 
+   </blockquote>
    </details>
 
 10. **Whole network will break if node is defect in which network topology?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
@@ -5516,6 +5854,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Star.** The question means the *central* node: in a star topology every device talks through one central hub or switch, so if that central node is defective, the whole network breaks down.
 
@@ -5537,6 +5876,7 @@
    - Ring: in a single ring, one broken node or link can stop the ring.
    - Mesh: most fault tolerant; needs n(n-1)/2 links.
 
+   </blockquote>
    </details>
 
 11. **In which network topology will the whole network break down if the central node is defective?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
@@ -5549,6 +5889,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Star.** In a star topology every node is connected to one central node (hub or switch), so if that central node fails, the whole network goes down.
 
@@ -5572,6 +5913,7 @@
    - Star needs n cables for n devices; full mesh needs n(n-1)/2.
    - Hub sends data to all ports; switch sends only to the right port (using MAC addresses).
 
+   </blockquote>
    </details>
 
 12. **Which one is false with respect to a VLAN?** *[49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 827]*  
@@ -5584,6 +5926,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Increases network management complexity.** VLANs are used mainly to *simplify* network management, so this statement is the false one.
 
@@ -5601,6 +5944,7 @@
    - Communication between VLANs needs a router or a Layer 3 switch (inter-VLAN routing).
    - VLANs reduce the size of broadcast domains.
 
+   </blockquote>
    </details>
 
 ## Network Devices & Configuration (57)
@@ -5615,6 +5959,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Repeater.** A repeater receives a weak signal, regenerates it to its original strength and sends it on, so the signal can travel farther.
 
@@ -5633,6 +5978,7 @@
    - A repeater does not filter traffic and does not break collision domains.
    - Repeater *regenerates* the signal; a plain amplifier boosts noise too.
 
+   </blockquote>
    </details>
 
 2. **Which device primarily forwards packets between different IP networks?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
@@ -5645,6 +5991,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Router.** A router connects different IP networks and forwards each packet toward its destination using the destination IP address and its routing table.
 
@@ -5667,6 +6014,7 @@
    - A router breaks both collision and broadcast domains.
    - Routing tables are filled by static routes or dynamic protocols (RIP, OSPF, BGP).
 
+   </blockquote>
    </details>
 
 3. **Which technology distributes incoming requests across multiple servers?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
@@ -5679,6 +6027,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Load balancing.** Load balancing spreads incoming client requests over several servers so that no single server is overloaded.
 
@@ -5703,6 +6052,7 @@
 
    - A reverse proxy (e.g., Nginx, HAProxy) often acts as the load balancer.
 
+   </blockquote>
    </details>
 
 4. **When using the command tcpdump -i eth0 -n "tcp port 80 and host 192.168.1.100" on a Linux server, what packet stream is captured?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
@@ -5715,6 +6065,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Only HTTP (TCP port 80) traffic involving host 192.168.1.100 on interface eth0, with IP resolution disabled.** Each part of the command narrows what is captured.
 
@@ -5742,6 +6093,7 @@
    - `-w file.pcap` saves packets; `-r file.pcap` reads them back; `-c 10` stops after 10 packets.
    - Wireshark is the graphical packet analyser that reads the same pcap files.
 
+   </blockquote>
    </details>
 
 5. **Which command-line tool provides active socket connections, listening ports, and routing tables on Linux/Windows hosts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
@@ -5754,6 +6106,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) netstat.** `netstat` (network statistics) lists active TCP/UDP connections, listening ports and the routing table, on both Windows and Linux.
 
@@ -5782,6 +6135,7 @@
    | nslookup / dig | DNS lookup |
    | arp -a | ARP cache |
 
+   </blockquote>
    </details>
 
 6. **Which device supplies power and data through a single Ethernet cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
@@ -5794,6 +6148,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) PoE switch.** A Power over Ethernet (PoE) switch sends electrical power and network data together over one Ethernet cable.
 
@@ -5814,6 +6169,7 @@
 
    - Normal PoE reach is the Ethernet limit: 100 m.
 
+   </blockquote>
    </details>
 
 7. **Which switching technology breaks loops in Ethernet networks at Layer 2?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
@@ -5826,6 +6182,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Spanning Tree Protocol (STP).** STP stops switching loops in a Layer 2 Ethernet network by blocking extra (redundant) links while keeping them ready as backups.
 
@@ -5849,6 +6206,7 @@
    - RSTP = IEEE 802.1w (fast convergence); MSTP = IEEE 802.1s.
    - Default bridge priority = 32768.
 
+   </blockquote>
    </details>
 
 8. **An engineer needs to configure an access list (ACL) to block standard web traffic (HTTP) targeting a specific web server host at 172.16.1.50. Which statement represents a valid extended ACL rule syntax?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
@@ -5861,6 +6219,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) access-list 101 deny tcp any host 172.16.1.50 eq 80.** (The printed "tep" is a typo for "tcp".) It uses an extended ACL number, names the protocol, gives source and destination, and matches destination port 80.
 
@@ -5889,6 +6248,7 @@
    - Put extended ACLs close to the **source**, standard ACLs close to the **destination**.
    - Apply with `ip access-group 101 in|out` on an interface.
 
+   </blockquote>
    </details>
 
 9. **Which network device connects multiple computers within a Local Area Network (LAN)?** *[nipu bhai mcq clouditorg exam], [Officer (IT) 2026 nipu bhai mcq 441], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
@@ -5901,6 +6261,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Switch.** A switch connects many computers inside one LAN and sends each frame only to the port where the destination computer is.
 
@@ -5916,6 +6277,7 @@
    - Each switch port is a separate collision domain.
    - A Layer 3 switch can also route between VLANs.
 
+   </blockquote>
    </details>
 
 10. **Which command is used to find the MAC (Physical) address of a computer in Windows?** *[nipu bhai mcq clouditorg exam], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
@@ -5928,6 +6290,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) ipconfig /all.** On Windows, `ipconfig /all` shows the full network settings of every adapter, including the **Physical Address**, which is the MAC address.
 
@@ -5948,6 +6311,7 @@
    | getmac | show MAC addresses |
    | ifconfig / ip link (Linux) | show interfaces and MAC |
 
+   </blockquote>
    </details>
 
 11. **Which command is used to test connectivity between devices?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
@@ -5960,6 +6324,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) ping.** `ping` checks whether another device can be reached by sending it ICMP Echo Request messages and waiting for Echo Reply messages.
 
@@ -5976,6 +6341,7 @@
    - Windows sends 4 pings by default; Linux keeps going until Ctrl+C (`-c` sets a count).
    - ICMP works at the Network layer and has no port numbers.
 
+   </blockquote>
    </details>
 
 12. **Which is a Layer 2 Device?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
@@ -5988,6 +6354,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Switch.** A switch works at Layer 2, the Data Link layer, because it forwards frames using MAC addresses.
 
@@ -6009,6 +6376,7 @@
 
    - Layer 2 data unit = **frame**; Layer 3 = **packet**.
 
+   </blockquote>
    </details>
 
 13. **Which command is used to display the IP configuration on a Windows host?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
@@ -6021,6 +6389,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) ipconfig.** `ipconfig` displays the IP configuration of a Windows computer: IPv4/IPv6 address, subnet mask and default gateway for each adapter.
 
@@ -6041,6 +6410,7 @@
    | nslookup | nslookup / dig |
    | netstat | netstat / ss |
 
+   </blockquote>
    </details>
 
 14. **Which command is used to view active connections and ports?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
@@ -6053,6 +6423,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) netstat.** `netstat` shows the computer's active network connections and the ports it is listening on.
 
@@ -6067,6 +6438,7 @@
    - `netstat -a` all sockets, `-n` numeric, `-r` routing table, `-o` (Windows) / `-p` (Linux) process ID.
    - Well-known ports: 0–1023; registered: 1024–49151; dynamic: 49152–65535.
 
+   </blockquote>
    </details>
 
 15. **An administrator is troubleshooting network connectivity and would like to view the path that packets are taking from workstation A to server: 1. Which of the following command line tools is MOST appropriate to use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
@@ -6079,6 +6451,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. traceroute.** traceroute lists every router (hop) a packet passes through on its way to the destination.
 
@@ -6097,6 +6470,7 @@
    - A `*` means a hop did not reply in time.
    - `pathping` (Windows) = ping + tracert combined.
 
+   </blockquote>
    </details>
 
 16. **Which of the following network devices extends the transmission distance by amplifying signals between segments of the same type?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
@@ -6109,6 +6483,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Repeater.** A repeater takes a weakened signal, restores it and sends it on, so two cable segments of the same type can be joined into a longer one.
 
@@ -6124,6 +6499,7 @@
    - Hub = multiport repeater.
    - Repeaters extend the same collision domain; they do not split it.
 
+   </blockquote>
    </details>
 
 17. **Which of the following network devices extends the communication range by regenerating signals?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 882]*  
@@ -6136,6 +6512,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Repeater.** A repeater regenerates a weak signal and retransmits it, so data can travel farther than one cable segment allows.
 
@@ -6156,6 +6533,7 @@
    | Switch | forwards frames to the right port | 2 |
    | Router | connects different networks | 3 |
 
+   </blockquote>
    </details>
 
 18. **Which device operates at Layer 2 of OSI? [ কোন ডিভাইস OSI Layer 2-এ কাজ করে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 218]*  
@@ -6168,6 +6546,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Switch.** A switch works at Layer 2 (Data Link layer) of the OSI model because it forwards frames using MAC addresses.
 
@@ -6191,6 +6570,7 @@
 
    - Switch: each port is a separate collision domain; hub: all ports share one collision domain.
 
+   </blockquote>
    </details>
 
 19. **Which command loads a new version of the Cisco IOS into a router** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
@@ -6203,6 +6583,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) copy tftp flash.** Cisco's `copy` command always runs as `copy <source> <destination>`. A new IOS image comes *from* a TFTP server and goes *into* the router's flash memory.
 
@@ -6228,6 +6609,7 @@
    - `show flash` – list files in flash; `show version` – IOS version.
    - Router memories: ROM (bootstrap), Flash (IOS), NVRAM (startup-config), RAM (running-config).
 
+   </blockquote>
    </details>
 
 20. **Which device converts digital to analog signal?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
@@ -6240,6 +6622,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Modem.** A modem changes the computer's digital signal into an analog signal for the telephone or cable line, and changes it back at the other end.
 
@@ -6258,12 +6641,14 @@
    - Modem speed is measured in bps; *baud* = signal changes per second.
    - A **codec** does the opposite job: analog (voice) → digital.
 
+   </blockquote>
    </details>
 
 21. **নিচের কোনটি নেটওয়ার্ক ডিভাইস নয়? **Ans: Wi-Fi**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: Wi-Fi.** The question asks which one is *not* a network device. Wi-Fi is a wireless networking **technology** (the IEEE 802.11 family of standards), not a physical device.
 
@@ -6280,6 +6665,7 @@
 
    - Bluetooth = IEEE 802.15.1; Ethernet = IEEE 802.3.
 
+   </blockquote>
    </details>
 
 22. **NIC Stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
@@ -6292,6 +6678,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Network Interface Card.** A NIC is the hardware card (or chip) that connects a computer to a network.
 
@@ -6307,6 +6694,7 @@
    - MAC address = 48 bits: first 24 bits = OUI (maker ID), last 24 bits = device ID.
    - Common speeds: 100 Mbps, 1 Gbps, 10 Gbps.
 
+   </blockquote>
    </details>
 
 23. **Which of the following is a device that is used to connect a number of LANs?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
@@ -6319,6 +6707,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Router.** A router is the device used to connect several LANs (and LANs to WANs), forwarding packets between them by IP address.
 
@@ -6334,6 +6723,7 @@
    - Bridge = 2-port Layer 2 device; switch = multiport bridge.
    - Gateway = connects networks using *different protocols*.
 
+   </blockquote>
    </details>
 
 24. **A proxy server is used as the computer–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
@@ -6346,6 +6736,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) With external access.** A proxy server is the computer that has outside (internet) access and makes requests on behalf of the internal users.
 
@@ -6364,6 +6755,7 @@
    - Forward proxy hides clients; reverse proxy hides servers and can do load balancing.
    - A transparent proxy works without any client setup.
 
+   </blockquote>
    </details>
 
 25. **A single switch port is considered as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
@@ -6376,6 +6768,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) A separate collision domain.** Each port of a switch is its own collision domain, so devices on different ports can send at the same time without colliding.
 
@@ -6397,6 +6790,7 @@
    | Switch / Bridge | 1 per port | 1 (per VLAN) |
    | Router | 1 per port | 1 per port |
 
+   </blockquote>
    </details>
 
 26. **An Ethernet LAN using the OSPF protocol with five attached routers can be called a _______ network.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
@@ -6409,6 +6803,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Transient.** In OSPF, a network with several routers attached, such as an Ethernet LAN with five routers, is called a *transient* network, because traffic can enter through one router and leave through another.
 
@@ -6429,6 +6824,7 @@
    - DR/BDR election happens only on multi-access (transient) networks.
    - Cisco calls a transient network a *transit* network.
 
+   </blockquote>
    </details>
 
 27. **Which of the following statements is FALSE regarding a bridge?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
@@ -6441,6 +6837,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Bridge is a layer 3 device.** This is false because a bridge works at **layer 2** (the Data Link layer), not layer 3.
 
@@ -6464,6 +6861,7 @@
    - A bridge is basically a switch with few ports; a switch is a "multiport bridge".
    - A **brouter** works as both bridge and router (layers 2 and 3).
 
+   </blockquote>
    </details>
 
 28. **Which of the following devices takes data sent from one network device and forward it to the destination node based on MAC address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
@@ -6476,6 +6874,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Switch.** A switch reads the destination **MAC address** of each frame and sends the frame only to the port where that device is connected.
 
@@ -6499,6 +6898,7 @@
    - MAC address = 48 bits (6 bytes), written like `00:1A:2B:3C:4D:5E`.
    - A switch is a "multiport bridge"; every port is its own collision domain.
 
+   </blockquote>
    </details>
 
 29. **Which layer 1 devices can be used to enlarge the area covered by a single LAN segment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
@@ -6511,6 +6911,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Hub and Repeater.** Both work at layer 1 (the Physical layer) and regenerate the signal, so one LAN segment can reach farther.
 
@@ -6529,6 +6930,7 @@
    - Layer 3 devices: router, layer-3 switch.
    - 10Base-T Ethernet limit: 100 m per cable segment; old **5-4-3 rule** – at most 5 segments, 4 repeaters, 3 populated segments.
 
+   </blockquote>
    </details>
 
 30. **Using Loopbacks (plug) which task can be done from the given list?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
@@ -6541,6 +6943,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Test serial and parallel port.** A loopback plug connects a port's transmit pins to its own receive pins, so the port can test itself.
 
@@ -6564,6 +6967,7 @@
 
    - The *software* loopback address is `127.0.0.1` (IPv4) or `::1` (IPv6); `ping 127.0.0.1` tests the local TCP/IP stack.
 
+   </blockquote>
    </details>
 
 **Which one is the output of the above program?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)]*  
@@ -6588,9 +6992,11 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    The embedded C program prints the characters at offset 1 and 2 of the struct. The value 'c'+3 is 99+3 = 102, which is the ASCII code for 'f'.
 
+   </blockquote>
    </details>
 
 31. **Which information is wrong for Switch?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
@@ -6603,6 +7009,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Has no memory.** This statement is wrong, because a switch does have memory: it stores the MAC address table and buffers frames.
 
@@ -6621,6 +7028,7 @@
    - Switching methods: **store-and-forward** (checks the whole frame, CRC), **cut-through** (starts forwarding after reading the destination MAC), **fragment-free** (reads first 64 bytes).
    - A hub has no MAC table; it simply repeats signals to every port.
 
+   </blockquote>
    </details>
 
 32. **Which of the following statements about connecting device between LANs is accurate?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
@@ -6633,6 +7041,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Repeater extends transmission distance by amplifying the signal between segments of the same type.** A repeater is a layer-1 device that regenerates a weak signal so a cable can run farther.
 
@@ -6655,6 +7064,7 @@
 
    - This question comes from the Japanese IT Passport / FE exam style that Bangladeshi bank exams reuse; the pattern "device ↔ layer ↔ address used" is asked very often.
 
+   </blockquote>
    </details>
 
 33. **The BNC connector is a miniature quick connect/disconnect connector that is used for ________ cable.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
@@ -6667,6 +7077,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Coaxial.** The BNC connector is a small bayonet-lock connector used on coaxial cable.
 
@@ -6691,6 +7102,7 @@
 
    - 10Base2 = 10 Mbps, baseband, about 185 m per segment, thin coax with BNC.
 
+   </blockquote>
    </details>
 
 34. **A system connects a server, two clients and a printer via LAN as shown in the figure below. This system provides access to the data stored in the server from the printer based on the commands issued by a client. If the availability of the server, each of the client and the printer is a, b and c, respectively, what is the availability of the system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
@@ -6715,6 +7127,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) $a(1-(1-b)^2)c$.** The server and the printer are in series, and the two clients are in parallel (only one is needed).
 
@@ -6745,6 +7158,7 @@
 
    - Series always lowers availability; parallel (redundancy) raises it.
 
+   </blockquote>
    </details>
 
 35. **What device separates a single network into two segments but lets the two segments appear as one to higher protocols?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
@@ -6757,6 +7171,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Bridge.** A bridge splits one LAN into two segments, but to the layers above (IP and higher) the two segments still look like one network.
 
@@ -6775,6 +7190,7 @@
    - Bridge = 2 segments, few ports, software-based; switch = many ports, hardware (ASIC) based.
    - Bridge breaks collision domains, **not** broadcast domains; a router breaks both.
 
+   </blockquote>
    </details>
 
 36. **সাধারণত Star topology LAN এর central controller কে কি বলা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
@@ -6787,6 +7203,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Hub.** In a star topology LAN, every computer is connected by its own cable to one central device, which is usually called the hub (today often a switch).
 
@@ -6813,6 +7230,7 @@
 
    - Star is the most common LAN topology (Ethernet with a switch).
 
+   </blockquote>
    </details>
 
 37. **Bridge is a ________ device.** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
@@ -6825,6 +7243,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Layer-2.** A bridge works at the Data Link layer (layer 2) because it forwards frames using MAC addresses.
 
@@ -6845,6 +7264,7 @@
    | 3 Network | Router | packet | IP (32-bit IPv4) |
    | 4–7 | Gateway | segment / data | port, application |
 
+   </blockquote>
    </details>
 
 38. **Device which converts digital signals into sound and sound from telephone handset into digital signals is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
@@ -6857,6 +7277,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) acoustic coupler.** An acoustic coupler changes digital signals into sound tones for a telephone handset and changes the returning sound back into digital signals.
 
@@ -6875,6 +7296,7 @@
    - Early acoustic couplers ran at about 300 bit/s (Bell 103 standard).
    - Modulation types: ASK (amplitude), FSK (frequency), PSK (phase), QAM (amplitude + phase).
 
+   </blockquote>
    </details>
 
 39. **Any hardware or software which is used to connect two devices by enabling them to communicate is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484]*  
@@ -6887,6 +7309,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (D) interface.** An interface is any hardware or software boundary that lets two devices (or programs) connect and exchange information.
 
@@ -6910,6 +7333,7 @@
    - **Interface vs protocol:** an interface is the meeting point; a protocol is the set of rules for the conversation.
    - Serial interface sends one bit at a time (USB, RS-232); parallel sends many bits at once (old printer port).
 
+   </blockquote>
    </details>
 
 40. **কোন device টি Broadcast traffic আটকাতে পারে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 448]*  
@@ -6922,6 +7346,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Router.** A router does not forward broadcast traffic, so it stops broadcasts from spreading into other networks.
 
@@ -6940,6 +7365,7 @@
    - **VLANs** on a switch also split broadcast domains; traffic between VLANs needs a router or layer-3 switch.
    - A *broadcast storm* happens when broadcasts loop endlessly; STP prevents switching loops.
 
+   </blockquote>
    </details>
 
 41. **How many pairs of stations can simultaneously communicate on Ethernet LAN?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
@@ -6952,6 +7378,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (A) 1.** On a classic (shared) Ethernet LAN, only one pair of stations can communicate at a time, because all stations share one medium.
 
@@ -6975,6 +7402,7 @@
    - Full-duplex switched Ethernet has no collisions, so CSMA/CD is not needed.
    - After 16 failed attempts, CSMA/CD gives up on a frame.
 
+   </blockquote>
    </details>
 
 42. **A device that allows one of several analog or digital input signals which are to be selected and transmits input that is selected into a single medium is called-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
@@ -6987,6 +7415,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) multiplexer.** A multiplexer picks one of several input signals and sends it onto a single output line or medium.
 
@@ -7010,6 +7439,7 @@
    - MUX = many-to-one; DEMUX = one-to-many.
    - Inputs = $2^n$ where $n$ = select lines.
 
+   </blockquote>
    </details>
 
 43. **Server machine is connected to—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
@@ -7022,6 +7452,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Client.** In the client-server model, a server machine is connected to client machines, and its job is to answer their requests.
 
@@ -7048,6 +7479,7 @@
    - Common servers: web (HTTP port 80/443), mail (SMTP 25), FTP (21), DNS (53), DHCP (67/68).
    - **Thin client** = little local processing, depends on server; **thick (fat) client** = does most work locally.
 
+   </blockquote>
    </details>
 
 44. **In data communication which device converts digital data to analog signal?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
@@ -7060,6 +7492,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Modem.** A modem converts digital data into an analog signal for sending, and converts the analog signal back into digital data at the receiving end.
 
@@ -7085,6 +7518,7 @@
    - **Codec** does the reverse job: analog (voice) → digital and back.
    - Types: dial-up, DSL/ADSL, cable modem, acoustic coupler (early, through the handset).
 
+   </blockquote>
    </details>
 
 45. **Which of the following devices can be used to break-up a broadcast domain?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
@@ -7097,6 +7531,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Router.** A router does not pass broadcasts from one network to another, so each router interface ends a broadcast domain.
 
@@ -7120,6 +7555,7 @@
    - A **managed** switch with **VLANs** can also split broadcast domains; an unmanaged one cannot.
    - DHCP Discover is a broadcast, so a **DHCP relay agent** (`ip helper-address`) is needed when the DHCP server is behind a router.
 
+   </blockquote>
    </details>
 
 46. **A media converter is also known as a-** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
@@ -7132,6 +7568,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) transceiver.** A media converter both transmits and receives, changing a signal from one cable type to another, so it is a kind of transceiver.
 
@@ -7150,6 +7587,7 @@
    - Media converters, hubs, repeaters and transceivers are all layer-1 devices.
    - Fibre connectors: SC, ST, LC; copper connector: RJ45.
 
+   </blockquote>
    </details>
 
 47. **Which of the following commands can be used to find the MAC address of a connecting router?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
@@ -7162,6 +7600,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) arp.** The `arp` command shows the ARP cache, which lists IP addresses with their matching MAC addresses – including the router (default gateway).
 
@@ -7194,6 +7633,7 @@
 
    - ARP: IP → MAC; **RARP**: MAC → IP (old). ARP request is a broadcast; reply is unicast.
 
+   </blockquote>
    </details>
 
 48. **Which of the following commands would MOST likely be used to list the status of all established TCP connections on port 80?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
@@ -7206,6 +7646,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) netstat -p tcp.** The `-p tcp` option makes `netstat` list only TCP connections, with their state (such as ESTABLISHED) and port numbers, so the port-80 ones can be seen.
 
@@ -7231,6 +7672,7 @@
    - Linux: `netstat -ant | grep ':80 ' | grep ESTABLISHED`; modern replacement is `ss -tn`.
    - TCP states: LISTEN, SYN_SENT, ESTABLISHED, TIME_WAIT, CLOSE_WAIT.
 
+   </blockquote>
    </details>
 
 49. **A new LAN switch is installed with on fiber ports. Which of the following would a technician need on the new switch to allow compatibility to the existing fiber network?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
@@ -7243,6 +7685,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Media converter.** The new switch has no fibre ports (the question's "on fiber ports" means "no fiber ports"), so a media converter is needed to change its copper signal into light for the existing fibre network.
 
@@ -7261,6 +7704,7 @@
    - Fibre types: **single-mode** (long distance, laser, yellow jacket) and **multimode** (short distance, LED, orange/aqua jacket).
    - Fibre is immune to electromagnetic interference (EMI) and is hard to tap.
 
+   </blockquote>
    </details>
 
 50. **The task of replacing hubs with switches reduces retransmissions by increasing which of the following?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
@@ -7273,6 +7717,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Collision domains.** Each switch port is its own collision domain, so replacing hubs with switches increases the number of collision domains and reduces collisions and retransmissions.
 
@@ -7300,6 +7745,7 @@
    | Switch (n ports) | n | 1 |
    | Router (n interfaces) | n | n |
 
+   </blockquote>
    </details>
 
 51. **Which of the following network components would be used to create VLANs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -7312,6 +7758,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Switches.** VLANs are created on (managed) switches by assigning switch ports to different VLAN numbers.
 
@@ -7331,6 +7778,7 @@
    - Cisco's older proprietary trunking protocol: **ISL**; VLAN info sharing: **VTP**.
    - VLANs split broadcast domains; switches alone split only collision domains.
 
+   </blockquote>
    </details>
 
 52. **Which of the following cables is used to connect multiple layer 2 switches?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -7343,6 +7791,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Crossover.** Two switches are "like" devices, so connecting them directly needs a crossover cable (unless the ports support Auto-MDIX).
 
@@ -7367,6 +7816,7 @@
    | Crossover | 568A–568B | switch–switch, PC–PC, PC–router, router–router |
    | Rollover | pins 1–8 reversed | PC → console port |
 
+   </blockquote>
    </details>
 
 53. **Which of the following devices will segment a network and help cut down on network congestion?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
@@ -7379,6 +7829,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Switch.** A switch divides a network into separate collision domains and sends each frame only to the port that needs it, which cuts down congestion.
 
@@ -7401,6 +7852,7 @@
    - Devices that do **not** segment: hub, repeater.
    - Hub = shared bandwidth (e.g. 100 Mbps shared by all); switch = dedicated bandwidth per port.
 
+   </blockquote>
    </details>
 
 54. **Which of the following devices uses the IEEE 1394 standard?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
@@ -7413,6 +7865,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) FireWire.** IEEE 1394 is the standard that Apple marketed as **FireWire**.
 
@@ -7436,6 +7889,7 @@
    | IEEE 802.15.4 | Zigbee |
    | IEEE 802.16 | WiMAX |
 
+   </blockquote>
    </details>
 
 55. **Which of the following devices is used to extend the signal strength on network segment?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
@@ -7448,6 +7902,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Repeater.** A repeater receives a weak signal and regenerates it to full strength, so the network segment can run farther.
 
@@ -7469,6 +7924,7 @@
    - Repeaters do not filter traffic; they extend one collision domain.
    - Wi-Fi **range extender** = wireless repeater.
 
+   </blockquote>
    </details>
 
 56. **Which of the following will list the destination MAC addresses?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
@@ -7481,6 +7937,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) arp.** The `arp -a` command lists the ARP cache, which shows destination IP addresses together with their MAC addresses.
 
@@ -7500,6 +7957,7 @@
    - **ARP spoofing/poisoning** – an attacker sends fake ARP replies to sit in the middle of traffic.
    - In IPv6, ARP is replaced by **NDP** (Neighbor Discovery Protocol).
 
+   </blockquote>
    </details>
 
 57. **Which device operates at the network layer and is used to connect different networks?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 830]*  
@@ -7512,6 +7970,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Router.** A router works at the *Network layer* (Layer 3) of the OSI model and joins two or more different networks together.
 
@@ -7537,6 +7996,7 @@
    - A Layer 3 switch can also route, but the classic answer for "connects different networks" is the router.
    - Router = separates broadcast domains; switch = separates collision domains.
 
+   </blockquote>
    </details>
 
 ## Subnetting & IP Addressing (51)
@@ -7551,6 +8011,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 30.** A /27 subnet has 32 addresses, and 2 of them (network and broadcast) cannot be given to hosts, so 30 are usable.
 
@@ -7582,6 +8043,7 @@
    - Formula: usable hosts = $2^h - 2$, where $h$ = 32 − prefix.
    - /31 is a special case (RFC 3021): 2 addresses, both usable on point-to-point links.
 
+   </blockquote>
    </details>
 
 2. **Which IPv4 address belongs to a private IP address range?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -7594,6 +8056,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 172.20.10.5.** It lies inside the private block 172.16.0.0 – 172.31.255.255 (172.16.0.0/12).
 
@@ -7617,6 +8080,7 @@
    - Carrier-grade NAT: 100.64.0.0/10 (shared space, not RFC 1918).
    - Watch the edges: 172.15.x.x and 172.32.x.x are **public**.
 
+   </blockquote>
    </details>
 
 3. **How many usable host addresses are there in a /26 IPv4 subnet?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
@@ -7629,6 +8093,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 62.** A /26 leaves 6 host bits, so it has $2^6 = 64$ addresses and $64 - 2 = 62$ usable hosts.
 
@@ -7659,6 +8124,7 @@
 
    - Block size = 256 − last non-255 octet of the mask (for /26: 256 − 192 = 64).
 
+   </blockquote>
    </details>
 
 4. **The network address of host 172.16.45.200/20 is —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
@@ -7671,6 +8137,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 172.16.32.0.** With a /20 mask the block size in the third octet is 16, and 45 falls in the block 32–47, so the network address is 172.16.32.0.
 
@@ -7695,6 +8162,7 @@
    - Usable range here: 172.16.32.1 – 172.16.47.254, which is $2^{12} - 2 = 4094$ hosts.
    - Block size trick: 256 − mask octet.
 
+   </blockquote>
    </details>
 
 5. **What is the main purpose of Network Address Translation (NAT) in modern networking?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
@@ -7707,6 +8175,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Conserving public IPv4 addresses by mapping private IPs to public IPs.** NAT lets many devices with private addresses share one (or a few) public IPv4 addresses.
 
@@ -7730,6 +8199,7 @@
 
    - NAT works mainly at the Network layer; PAT also changes Transport-layer port numbers.
 
+   </blockquote>
    </details>
 
 6. **What is the default subnet mask for a Class B IPv4 network?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
@@ -7742,6 +8212,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 255.255.0.0.** In classful addressing, a Class B address uses the first 16 bits for the network and the last 16 bits for hosts, so its default mask is 255.255.0.0 (/16).
 
@@ -7765,6 +8236,7 @@
    | D | 224–239 | none (multicast) | — | — |
    | E | 240–255 | none (reserved) | — | — |
 
+   </blockquote>
    </details>
 
 7. **What is the maximum number of unable host addresses in in IPv4 subnet with a mask of /27?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
@@ -7777,6 +8249,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 30.** ("unable" in the question is a misprint for "usable".) A /27 mask leaves 5 host bits, so there are $2^5 = 32$ addresses and $32 - 2 = 30$ usable hosts.
 
@@ -7801,6 +8274,7 @@
 
    - Formula: usable hosts = $2^{(32 - \text{prefix})} - 2$.
 
+   </blockquote>
    </details>
 
 8. **You need to subnet the 10.1.0.0/16 network into small subnets that can support at least 5 host interfaces per point-to-point link or small segment with minimal wasted IP addresses. Which subnet mask offers the maximum efficiency?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
@@ -7813,6 +8287,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) /29.** A /29 gives 6 usable hosts, the smallest block that still fits at least 5 hosts, so it wastes the fewest addresses.
 
@@ -7839,6 +8314,7 @@
    | 15–30 | 5 | /27 | 255.255.255.224 |
    | 31–62 | 6 | /26 | 255.255.255.192 |
 
+   </blockquote>
    </details>
 
 9. **A network administrator splits the network 172.16.0.0/24 into subnets of /28 how many total subnets are created, and how many usable host?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
@@ -7851,6 +8327,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Total subnets: 16, Usable hosts per subnet: 14.** Going from /24 to /28 borrows 4 bits, giving $2^4 = 16$ subnets, and each /28 has 4 host bits, giving $2^4 - 2 = 14$ usable hosts.
 
@@ -7873,6 +8350,7 @@
    - Borrowed bits + host bits = bits available (here 8).
    - Older classful books use $2^n - 2$ for subnets (no subnet-zero, no all-ones subnet); modern Cisco and CIDR count all $2^n$.
 
+   </blockquote>
    </details>
 
 10. **What is the primary function of Network Address Translation (NAT)?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810], [Officer (IT) 2026 nipu bhai mcq 465]*  
@@ -7885,6 +8363,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Convert private IP addresses into public IP addresses.** NAT rewrites private source addresses into a public address so that devices inside a private network can talk on the Internet.
 
@@ -7902,6 +8381,7 @@
    - NAT's main goal: save public IPv4 addresses. Long-term fix: IPv6.
    - Related services: DHCP gives IPs, DNS gives name → IP, ARP gives IP → MAC.
 
+   </blockquote>
    </details>
 
 11. **Which technique allows subnets of different sizes within the same network?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
@@ -7914,6 +8394,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) VLSM.** Variable Length Subnet Masking lets one network be split into subnets of different sizes, each with its own mask.
 
@@ -7930,6 +8411,7 @@
    - CIDR is the related idea for summarising (supernetting) many networks into one route.
    - Routing protocols: RIPv1 and IGRP are classful (no VLSM); RIPv2, OSPF, EIGRP, IS-IS, BGP support VLSM.
 
+   </blockquote>
    </details>
 
 12. **Which is a Class A IP Address?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 465], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
@@ -7942,6 +8424,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 10.25.16.5.** Its first octet is 10, and Class A covers first octets 1 to 126.
 
@@ -7967,6 +8450,7 @@
 
    - 10.25.16.5 is both Class A and private (10.0.0.0/8).
 
+   </blockquote>
    </details>
 
 13. **Which is a Private IP Address?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
@@ -7979,6 +8463,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 172.16.5.10.** It falls inside the private block 172.16.0.0 – 172.31.255.255.
 
@@ -7999,6 +8484,7 @@
 
    - Not private but special: 127.0.0.0/8 (loopback), 169.254.0.0/16 (APIPA / link-local), 100.64.0.0/10 (carrier-grade NAT).
 
+   </blockquote>
    </details>
 
 14. **What is the broadcast address of 192.168.10.1/26?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 466], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
@@ -8011,6 +8497,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 192.168.10.63.** A /26 block has 64 addresses, so 192.168.10.1 sits in the block 192.168.10.0 – 192.168.10.63, and the last address, .63, is the broadcast address.
 
@@ -8033,6 +8520,7 @@
    - First usable = network + 1; last usable = broadcast − 1.
    - 255.255.255.255 is the *limited broadcast* (stays in the local network); 192.168.10.63 is a *directed broadcast* to one subnet.
 
+   </blockquote>
    </details>
 
 15. **IPv4 address size is:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
@@ -8045,6 +8533,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 32-bit.** An IPv4 address is 32 bits long, written as four 8-bit octets in dotted-decimal form, such as 192.168.1.1.
 
@@ -8066,6 +8555,7 @@
    | IPv4 header | 20–60 bytes |
    | IPv6 base header | 40 bytes |
 
+   </blockquote>
    </details>
 
 16. **Which statement best describes a public IP address?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
@@ -8078,6 +8568,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Unique and globally routable on the Internet.** A public IP address is unique worldwide, so routers on the Internet can deliver traffic to it.
 
@@ -8098,6 +8589,7 @@
    | Routed on Internet? | Yes | No (needs NAT) |
    | Cost | Usually paid | Free |
 
+   </blockquote>
    </details>
 
 17. **** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 233]*  
@@ -8110,6 +8602,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: (i) 126 usable hosts per subnet; (ii) subnet mask 255.255.255.128 (/25).** To make 492 subnets we must borrow 9 host bits ($2^9 = 512 \ge 492$), so the prefix grows from /16 to /25. That leaves 7 host bits, giving $2^7 - 2 = 126$ hosts.
 
@@ -8144,6 +8637,7 @@
    | /27 | 255.255.255.224 — 30 hosts |
    | 128.x.x.x | Class B range (128–191), default mask /16 |
 
+   </blockquote>
    </details>
 
 18. **An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
@@ -8156,6 +8650,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) 255.255.255.0.** 254 usable hosts need 8 host bits ($2^8 - 2 = 254$), which means a /24 prefix, and the mask for /24 is 255.255.255.0.
 
@@ -8182,6 +8677,7 @@
    | /25 | 255.255.255.128 | 126 |
    | /26 | 255.255.255.192 | 62 |
 
+   </blockquote>
    </details>
 
 19. **What is IP class and number of sub-networks if the subnet mask is 255.224.0.0?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
@@ -8194,6 +8690,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Class A, 8.** A mask that starts 255.x.x.x with a non-255 second octet can only belong to Class A (default /8). The value 224 = 11100000 borrows 3 bits, so it makes $2^3 = 8$ subnets.
 
@@ -8221,6 +8718,7 @@
 
    - Subnets = $2^{\text{borrowed bits}}$; hosts = $2^{\text{host bits}} - 2$.
 
+   </blockquote>
    </details>
 
 20. **What is the class and subnet mask if the subnet mask is 255.224.0.0? [ সাবনেট মাস্ক 255.224.0.0 হলে এর ক্লাস এবং মাস্ক বিট কত? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
@@ -8233,6 +8731,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Class A, 3.** The mask 255.224.0.0 extends the Class A default mask (255.0.0.0) by 3 more bits, so it is a Class A network with 3 borrowed subnet bits.
 
@@ -8265,6 +8764,7 @@
    - Mask octet values: 128 (1 bit), 192 (2), 224 (3), 240 (4), 248 (5), 252 (6), 254 (7), 255 (8).
    - Subnets = $2^{\text{borrowed bits}}$; hosts per subnet = $2^{\text{host bits}} - 2$.
 
+   </blockquote>
    </details>
 
 21. **Which of the following cannot be used as a public IP address?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
@@ -8277,6 +8777,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. 192.168.13.18.** It lies in 192.168.0.0/16, a private range, so it can never be used as a public Internet address.
 
@@ -8298,6 +8799,7 @@
    - Common traps: 172.15.x.x and 172.32.x.x are public; 192.169.x.x is public; 11.x.x.x is public.
    - 127.0.0.1 (loopback) and 169.254.x.x (APIPA) also cannot be public addresses.
 
+   </blockquote>
    </details>
 
 22. **How many address is there 200.10.10.10/20** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 25 (ET: BIBM)]*  
@@ -8310,6 +8812,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4096.** A /20 prefix leaves 32 − 20 = 12 host bits, so the block holds $2^{12} = 4096$ addresses.
 
@@ -8338,6 +8841,7 @@
 
    - "Addresses" = $2^h$; "usable hosts" = $2^h - 2$.
 
+   </blockquote>
    </details>
 
 23. **Which is suitable subnet mask for 200 host?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
@@ -8350,6 +8854,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 255.255.255.0.** 200 hosts need 8 host bits ($2^8 - 2 = 254 \ge 200$), and 8 host bits means the /24 mask 255.255.255.0.
 
@@ -8368,6 +8873,7 @@
    - Valid mask octets are only: 0, 128, 192, 224, 240, 248, 252, 254, 255.
    - Hosts needed → host bits: 2 → 2, 6 → 3, 14 → 4, 30 → 5, 62 → 6, 126 → 7, 254 → 8.
 
+   </blockquote>
    </details>
 
 24. **Which one is Private IP address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
@@ -8380,6 +8886,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 192.168.10.10.** It lies in 192.168.0.0/16, the private Class C block. Note: option (d) 172.16.5.3 is also private, so the question has two correct options; (a) is the answer given by the key.
 
@@ -8400,6 +8907,7 @@
 
    - Common traps: 11.x.x.x, 172.15.x.x, 172.32.x.x and 192.169.x.x are public.
 
+   </blockquote>
    </details>
 
 25. **What is the maximum number of IP addresses that can be assigned to be the host on a local subnet that uses the 255.255.255.224 subnet mask?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
@@ -8412,6 +8920,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) 30.** The mask 255.255.255.224 is /27, which leaves 5 host bits: $2^5 = 32$ addresses, minus 2, gives 30 assignable host addresses.
 
@@ -8435,6 +8944,7 @@
    | 255.255.255.248 | /29 | 6 |
    | 255.255.255.252 | /30 | 2 |
 
+   </blockquote>
    </details>
 
 26. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
@@ -8447,6 +8957,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) /24.** To make 10 subnets you must borrow 4 bits ($2^4 = 16 \ge 10$; 3 bits give only 8). So the new prefix is 20 + 4 = /24.
 
@@ -8468,6 +8979,7 @@
    - New prefix = old prefix + borrowed bits.
    - Addresses per subnet = $2^{32 - \text{new prefix}}$.
 
+   </blockquote>
    </details>
 
 27. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
@@ -8480,6 +8992,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) 192.168.24.43.** It lies in 192.168.0.0/16, a private range; none of the other three addresses falls in any private block.
 
@@ -8500,6 +9013,7 @@
 
    - Not private but special: 127.0.0.0/8 (loopback), 169.254.0.0/16 (APIPA).
 
+   </blockquote>
    </details>
 
 28. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
@@ -8512,6 +9026,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) 178.0.0.0.** A /8 prefix keeps only the first 8 bits (the first octet) as the network part, so all other octets become 0.
 
@@ -8535,6 +9050,7 @@
    - With a mask of 255 in an octet, keep that octet; with 0, write 0.
    - For a mask octet like 240, use the block-size trick (256 − 240 = 16).
 
+   </blockquote>
    </details>
 
 29. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
@@ -8547,6 +9063,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 127.0.0.1.** 127.0.0.1 is the standard loopback address, which a computer uses to send traffic to itself.
 
@@ -8569,6 +9086,7 @@
 
    - Because 127 is reserved, Class A usable networks are 1–126.
 
+   </blockquote>
    </details>
 
 30. **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
@@ -8581,6 +9099,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 2,046.** For a Class B network, a mask of 255.255.248.0 is /21, leaving 11 host bits, so each subnet has $2^{11} - 2 = 2046$ usable hosts.
 
@@ -8606,6 +9125,7 @@
    | 255.255.248.0 | /21 | 32 | 2,046 |
    | 255.255.252.0 | /22 | 64 | 1,022 |
 
+   </blockquote>
    </details>
 
 31. **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
@@ -8618,6 +9138,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. ABCD::100::F8FF:FE75:50DF.** The double colon `::` may appear only **once** in an IPv6 address, and this address uses it twice.
 
@@ -8640,6 +9161,7 @@
    - An IPv4 octet above 255 (e.g. `192.168.1.256`) makes an IPv4 address invalid.
    - IPv6 link-local addresses start with `FE80::/10`.
 
+   </blockquote>
    </details>
 
 32. **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
@@ -8656,6 +9178,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. A and D.** Both commands give the Gateway router a **default route** (also called the *gateway of last resort*), which is what it needs to send any unknown, Internet-bound traffic to the ISP.
 
@@ -8674,6 +9197,7 @@
    - `show ip route` shows the "Gateway of last resort" line.
    - Static route syntax: `ip route <network> <mask> <next-hop-IP or exit-interface>`.
 
+   </blockquote>
    </details>
 
 33. **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
@@ -8693,6 +9217,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. 1.** The address matches two entries, and CIDR routers always pick the **longest matching prefix** – here `131.22.0.0/15`, which goes out interface 1.
 
@@ -8720,6 +9245,7 @@
    - Quick method: find the "interesting" octet, compute its block size ($2^{\text{8 - bits used in that octet}}$), and see which block holds the value.
    - This same question appeared in GATE CS (answer: interface 1).
 
+   </blockquote>
    </details>
 
 34. **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
@@ -8732,6 +9258,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. 172.16.5.17 and 172.16.5.29.** Mask 255.255.255.240 makes subnets of 16 addresses, and both .17 and .29 lie in the same subnet, 172.16.5.16 – 172.16.5.31.
 
@@ -8755,6 +9282,7 @@
    - First address of a block = network address; last = broadcast; they cannot be given to hosts.
    - Usable hosts per subnet = $2^{h} - 2$ (h = host bits). For /28: 14.
 
+   </blockquote>
    </details>
 
 35. **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
@@ -8767,6 +9295,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) 24.** In classful addressing, a Class C address uses its first **24 bits** (3 octets) as the network part and the last 8 bits as the host part.
 
@@ -8789,6 +9318,7 @@
 
    - 127.x.x.x is reserved for loopback, so it is not used as a normal Class A network.
 
+   </blockquote>
    </details>
 
 36. **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -8801,6 +9331,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 172.16.5.3.** It lies in 172.16.0.0 – 172.31.255.255, one of the three **private** IPv4 ranges set by RFC 1918.
 
@@ -8824,6 +9355,7 @@
    - 100.64.0.0/10 = carrier-grade NAT shared space.
    - 172.32.x.x is **public** – the private B range stops at 172.31.
 
+   </blockquote>
    </details>
 
 37. **A Class C IP address uses ___ bits for the network part.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
@@ -8836,6 +9368,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 24.** A Class C address keeps the first **24 bits** (three octets) for the network and only the last 8 bits for hosts.
 
@@ -8856,6 +9389,7 @@
    - Class D (`1110`, 224 – 239) = multicast; Class E (`1111`, 240 – 255) = reserved.
    - Usable hosts = $2^{\text{host bits}} - 2$: A → 16,777,214; B → 65,534; C → 254.
 
+   </blockquote>
    </details>
 
 38. **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
@@ -8868,6 +9402,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) 62.** Mask 255.255.255.192 is /26, which leaves 6 host bits, so each subnet has $2^6 - 2 = 62$ usable host addresses.
 
@@ -8898,6 +9433,7 @@
    | .248 | /29 | 5 | 32 | 3 | 6 | 8 |
    | .252 | /30 | 6 | 64 | 2 | 2 | 4 |
 
+   </blockquote>
    </details>
 
 39. **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
@@ -8910,6 +9446,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) 2^{32}.** An IPv4 address is 32 bits long, so there are $2^{32}$ possible addresses (about 4.29 billion).
 
@@ -8926,6 +9463,7 @@
    - Each IPv4 octet = 8 bits, value 0 – 255.
    - IPv4 header minimum 20 bytes; IPv6 base header fixed 40 bytes.
 
+   </blockquote>
    </details>
 
 40. **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
@@ -8938,6 +9476,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Class C.** Class C keeps only 8 bits for hosts, so one network can have at most $2^8 - 2 = 254$ host addresses.
 
@@ -8960,6 +9499,7 @@
 
    - Number of networks: Class A $2^7 = 128$ (126 usable), Class B $2^{14} = 16,384$, Class C $2^{21} = 2,097,152$.
 
+   </blockquote>
    </details>
 
 41. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
@@ -8972,6 +9512,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Class C.** The class is decided by the first octet. 192 falls in the Class C range 192 – 223.
 
@@ -8995,6 +9536,7 @@
    | D | 224 – 239 | no split | none | multicast |
    | E | 240 – 255 | no split | none | reserved / experimental |
 
+   </blockquote>
    </details>
 
 42. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [ICB Assistant Programmer 2017 nipu bhai mcq 1032], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
@@ -9007,6 +9549,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 127.0.0.1.** 127.0.0.1 is the standard **loopback** address (hostname `localhost`); traffic sent to it never leaves the computer.
 
@@ -9024,6 +9567,7 @@
    - 255.255.255.255 = limited broadcast; 169.254.x.x = APIPA (no DHCP).
    - Because 127 is reserved, Class A usable networks are 1 – 126.
 
+   </blockquote>
    </details>
 
 43. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
@@ -9036,6 +9580,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 255.255.255.240.** Borrowing 4 host bits gives 16 (old rule: 14) subnets, and the 4 remaining host bits give exactly 14 usable hosts per subnet.
 
@@ -9065,6 +9610,7 @@
    | .248 | /29 | 5 | 32 | 3 | 6 | 8 |
    | .252 | /30 | 6 | 64 | 2 | 2 | 4 |
 
+   </blockquote>
    </details>
 
 44. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
@@ -9077,6 +9623,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. 30.** Mask 255.255.255.224 is /27, which leaves 5 host bits: $2^5 = 32$ addresses, of which $32 - 2 = 30$ can be given to hosts.
 
@@ -9105,6 +9652,7 @@
 
    - /30 (2 hosts) is the usual choice for a point-to-point router link.
 
+   </blockquote>
    </details>
 
 45. **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
@@ -9117,6 +9665,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. 255.255.255.224.** It gives 8 subnets (at least 5 needed) and 30 hosts per subnet (at least 16 needed). It is the only option that meets both needs.
 
@@ -9144,6 +9693,7 @@
    | .248 | /29 | 5 | 32 | 3 | 6 | 8 |
    | .252 | /30 | 6 | 64 | 2 | 2 | 4 |
 
+   </blockquote>
    </details>
 
 46. **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
@@ -9156,6 +9706,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. 8 subnets, 8190 hosts each.** 172.16.0.0 is a Class B network (default /16). A /19 borrows 3 bits, giving $2^3 = 8$ subnets, and leaves 13 host bits, giving $2^{13} - 2 = 8190$ hosts per subnet.
 
@@ -9173,6 +9724,7 @@
    - Subnets = $2^{(\text{new prefix} - \text{default prefix})}$; hosts = $2^{(32 - \text{prefix})} - 2$.
    - Class B quick list: /17 → 2 subnets, 32,766 hosts; /18 → 4, 16,382; /19 → 8, 8,190; /20 → 16, 4,094; /21 → 32, 2,046; /22 → 64, 1,022.
 
+   </blockquote>
    </details>
 
 47. **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
@@ -9185,6 +9737,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. 172.16.64.0.** A /21 mask is 255.255.248.0, so subnets go up in steps of 8 in the third octet, and 66 falls in the subnet that starts at 64.
 
@@ -9206,6 +9759,7 @@
    - Block size = 256 − (mask value in the interesting octet).
    - Broadcast = next subnet's address − 1.
 
+   </blockquote>
    </details>
 
 48. **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
@@ -9218,6 +9772,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Class C.** The first octet is 208, and Class C covers first octets 192 – 223.
 
@@ -9238,6 +9793,7 @@
    | D | 224 – 239 | no split | none | multicast |
    | E | 240 – 255 | no split | none | reserved / experimental |
 
+   </blockquote>
    </details>
 
 49. **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
@@ -9250,6 +9806,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Change the subnet mask to 255.255.254.0.** Moving from /24 to /23 doubles the address space from 254 to 510 usable hosts, using the same addresses and the same hardware – so it costs nothing.
 
@@ -9265,6 +9822,7 @@
    - Making the prefix shorter (fewer 1s in the mask) = bigger network; longer prefix = smaller subnets.
    - **DHCP** (Dynamic Host Configuration Protocol) hands out addresses automatically from a pool called a *scope*.
 
+   </blockquote>
    </details>
 
 50. **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
@@ -9277,6 +9835,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. 255.255.240.0.** With a /20 mask, the third octet grows in blocks of 16 (0 – 15, 16 – 31, …). Both 7 and 8 fall in the 0 – 15 block, so both hosts are in subnet 192.168.0.0.
 
@@ -9295,6 +9854,7 @@
    - Any mask that covers the full third octet (255.255.255.x) can never put two addresses with different third octets together.
    - Third-octet block sizes: 255.255.248.0 → 8; 255.255.240.0 → 16; 255.255.224.0 → 32; 255.255.192.0 → 64.
 
+   </blockquote>
    </details>
 
 51. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
@@ -9307,6 +9867,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 4096.** A /20 block has $32 - 20 = 12$ host bits, so it contains $2^{12} = 4096$ IP addresses.
 
@@ -9328,6 +9889,7 @@
    - Quick list: /24 = 256, /23 = 512, /22 = 1024, /21 = 2048, /20 = 4096, /16 = 65,536.
    - The first address of a CIDR block must be divisible by the block size (here third octet 16 is a multiple of 16).
 
+   </blockquote>
    </details>
 
 ## OSI & TCP-IP Model (31)
@@ -9342,6 +9904,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Network layer.** The Network layer (Layer 3) gives each device a logical (IP) address and chooses the path a packet takes between networks – this is called routing.
 
@@ -9364,6 +9927,7 @@
    *ARP links Layer 3 and Layer 2; most books place it at the network layer in TCP/IP terms.
    - Network layer jobs: logical addressing, routing (best path), forwarding, fragmentation (IPv4).
 
+   </blockquote>
    </details>
 
 2. **Which OSI layer is responsible for routing packets between networks?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
@@ -9376,6 +9940,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Network layer.** The Network layer (Layer 3) moves packets from one network to another by choosing the best path – routing – using IP addresses.
 
@@ -9398,6 +9963,7 @@
    *ARP links Layer 3 and Layer 2; most books place it at the network layer in TCP/IP terms.
    - Network layer jobs: logical addressing, routing (best path), forwarding, fragmentation (IPv4).
 
+   </blockquote>
    </details>
 
 3. **What is the fundamental difference between TCP and UDP headers in terms of header size and fields?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
@@ -9410,6 +9976,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) TCP header minimum size is 20 bytes; UDP header fixed size is 8 bytes.** TCP needs many fields for reliable delivery, so its header is 20 – 60 bytes; UDP keeps only four 2-byte fields, so its header is always 8 bytes.
 
@@ -9433,6 +10000,7 @@
    - UDP: 8 bytes, fast, no connection, used by DNS, DHCP, SNMP, TFTP, VoIP and streaming.
    - IPv4 header: 20 – 60 bytes; IPv6 base header: 40 bytes.
 
+   </blockquote>
    </details>
 
 4. **What is the main purpose of ICMP-** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
@@ -9445,6 +10013,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Network error reporting and diagnostic messaging.** ICMP (Internet Control Message Protocol) is used by hosts and routers to report delivery problems and to run tests such as `ping` and `traceroute`.
 
@@ -9469,6 +10038,7 @@
    - ICMPv6 also does Neighbor Discovery, replacing ARP in IPv6.
    - `ping` uses Echo Request/Reply; `traceroute` relies on Time Exceeded messages.
 
+   </blockquote>
    </details>
 
 5. **An administrator executes a packet capture using Wireshark and notices TCP flags set to SYN followed by SYN-ACK, but the client repeatedly sends RST instead of ACK. What condition does this pattern most strongly indicate?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
@@ -9481,6 +10051,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Port scanning or host discovery activity.** SYN → SYN-ACK → RST is the pattern of a **TCP SYN scan** (also called a *half-open* or *stealth* scan): the client learns the port is open, then resets the connection instead of finishing it.
 
@@ -9502,6 +10073,7 @@
    - SYN flood = many SYNs with no final ACK, filling the server's half-open queue (a DoS attack).
    - Connection close uses FIN/ACK (four steps).
 
+   </blockquote>
    </details>
 
 6. **Which layer of the TCP/IP model corresponds to the combined Data Link and Physical layers of the OSI model?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
@@ -9514,6 +10086,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Network Access Layer.** The lowest TCP/IP layer, called Network Access (or Link) layer, does the work of both the OSI Data Link and Physical layers.
 
@@ -9541,6 +10114,7 @@
    - Some books show a 5-layer TCP/IP model that keeps Data Link and Physical separate.
    - Data units: data → segment → packet → frame → bits.
 
+   </blockquote>
    </details>
 
 7. **Which transport layer protocol operates in a connection-oriented, connection-based, reliable, real-time streaming environment, typically associated with live communications?** *[nipu bhai mcq clouditorg exam], [Officer (IT) 2026 nipu bhai mcq 470], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
@@ -9553,6 +10127,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Transmission Control Protocol (TCP).** TCP is the transport layer protocol that is connection-oriented and reliable, and it sends data as one ordered stream of bytes.
 
@@ -9576,6 +10151,7 @@
    | Speed | Slower | Faster |
    | Used by | HTTP/HTTPS, FTP, SMTP, SSH, Telnet | DNS, DHCP, SNMP, TFTP, VoIP, online games |
 
+   </blockquote>
    </details>
 
 8. **Routing is performed at which layer of the OSI model?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Senior Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
@@ -9588,6 +10164,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Network Layer.** Routing means choosing the path a packet takes from one network to another, and that is the job of the Network layer (Layer 3).
 
@@ -9610,6 +10187,7 @@
    - Routing protocols: RIP, OSPF, BGP, EIGRP.
    - Other network layer protocols: IP, ICMP, IGMP.
 
+   </blockquote>
    </details>
 
 9. **Which layer is responsible for routing in OSI model?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
@@ -9622,6 +10200,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Network.** The Network layer (Layer 3) of the OSI model is responsible for routing, which means finding a path for a packet across many connected networks.
 
@@ -9638,6 +10217,7 @@
    - Routing protocols: RIP (distance vector), OSPF (link state), BGP (between autonomous systems).
    - Data link device: switch; physical layer device: hub, repeater.
 
+   </blockquote>
    </details>
 
 10. **TCP দিয়ে কোনটি বোঝানো হয়?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
@@ -9650,6 +10230,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) প্রোটোকল (protocol).** TCP stands for *Transmission Control Protocol*, so it is a protocol.
 
@@ -9666,6 +10247,7 @@
    - HTTP = HyperText Transfer Protocol, FTP = File Transfer Protocol, SMTP = Simple Mail Transfer Protocol.
    - TCP is connection-oriented and reliable; UDP is connectionless and faster.
 
+   </blockquote>
    </details>
 
 11. **Which of the following pairs is an example of transport layer protocols of the OSI model?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 445], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
@@ -9678,6 +10260,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) UDP, TCP.** TCP and UDP are the two main transport layer (Layer 4) protocols, so this is the only pair where both belong to the transport layer.
 
@@ -9697,6 +10280,7 @@
    | Network | IP, ICMP, IGMP (ARP/RARP sit at the network–data link boundary) |
    | Data Link | Ethernet, PPP, HDLC |
 
+   </blockquote>
    </details>
 
 12. **Major function of a transport layer in the OSI model is to perform** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
@@ -9709,6 +10293,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Transparent transfer of data between end users.** The transport layer moves data from the sending program to the receiving program so that the upper layers do not need to know how the network below works.
 
@@ -9726,6 +10311,7 @@
    - Transport layer jobs: segmentation and reassembly, port addressing, flow control, error control, congestion control.
    - Data unit of the transport layer: **segment** (TCP) or **datagram** (UDP).
 
+   </blockquote>
    </details>
 
 13. **In the diagram shown below. L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet originates from sender S and traverses to R, as shown. The link within each ISP, and across two ISPs, are all point to point optical links. The initial value of TTL is 32. The maximum possible value of TTL field when R receives the datagram is-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 76 (ET: N/A)]*  
@@ -9738,6 +10324,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 26.** The TTL value goes down by 1 at every router (Layer 3 hop) the datagram passes. In the GATE CSE 2014 (Set 2) diagram this question comes from, the packet crosses 5 routers and is then received by R, so the maximum TTL is $32 - 6 = 26$, which is the official GATE answer.
 
@@ -9759,6 +10346,7 @@
    - `traceroute` works by sending packets with TTL = 1, 2, 3 … and reading the "Time Exceeded" replies.
    - In IPv6 the same field is called **Hop Limit**.
 
+   </blockquote>
    </details>
 
 14. **Assume that Source S and Destination D are connected through an intermediate router R. How many times a packet has to visit the network layer and data link layer during a transmission from S to D?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
@@ -9771,6 +10359,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Network layer – 3 times, Data link layer – 4 times.** The packet goes up to the network layer at S, R and D (3 times), and it passes through a data link layer at each end of each of the two links (4 times).
 
@@ -9795,6 +10384,7 @@
    - A router works at Layers 1–3, a switch at Layers 1–2, a hub at Layer 1 only.
    - The transport layer is used only at the two end hosts (end-to-end), never at routers.
 
+   </blockquote>
    </details>
 
 15. **Open System Interconnection (OSI) model has ________ layer.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
@@ -9807,6 +10397,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (D) 7.** The OSI (Open Systems Interconnection) model has seven layers.
 
@@ -9834,6 +10425,7 @@
    - Memory trick (top to bottom): **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
    - TCP/IP model: 4 layers (Application, Transport, Internet, Network Access).
 
+   </blockquote>
    </details>
 
 16. **Which layer of OSI determines the interface of the system with the user?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
@@ -9846,6 +10438,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (B) Application.** The Application layer (Layer 7) is the top layer of the OSI model and is the layer the user and user programs work with directly.
 
@@ -9862,6 +10455,7 @@
    - Application layer protocols: HTTP (80), HTTPS (443), FTP (20/21), SMTP (25), DNS (53), Telnet (23), SSH (22).
    - Presentation (6) = format, encryption, compression; Session (5) = dialog control and checkpoints.
 
+   </blockquote>
    </details>
 
 17. **________ Provides a connection oriented reliable service for sending message.** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
@@ -9874,6 +10468,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (A) TCP.** TCP (Transmission Control Protocol) gives a connection-oriented and reliable service for sending messages.
 
@@ -9893,6 +10488,7 @@
    - UDP header = 8 bytes; TCP header = 20 to 60 bytes.
    - IP and UDP are both connectionless; TCP is the only connection-oriented one of the three.
 
+   </blockquote>
    </details>
 
 18. **Congestion Control কোন layer-এ করা হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 485], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 468]*  
@@ -9905,6 +10501,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (D) Transport.** Congestion control — slowing the sender down when the network is overloaded — is done mainly at the transport layer, by TCP.
 
@@ -9923,6 +10520,7 @@
    - Leaky bucket and token bucket are *traffic shaping* algorithms used to prevent congestion.
    - UDP has no congestion control.
 
+   </blockquote>
    </details>
 
 19. **Which is not work of Data link layer?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 483], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
@@ -9935,6 +10533,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) Cabling.** Cabling is part of the Physical layer, not the Data Link layer.
 
@@ -9951,6 +10550,7 @@
    - Physical layer covers: cables, connectors, signals, bit rate, topology, transmission mode (simplex/half/full duplex). Devices: hub, repeater.
    - MAC address = 48 bits; IPv4 address = 32 bits.
 
+   </blockquote>
    </details>
 
 20. **In TCP/IP model, which one is not a valid layer?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)]*  
@@ -9963,6 +10563,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (D) Protocol Layer.** The TCP/IP model has four layers — Application, Transport, Internet and Network Access — and none of them is called a "Protocol Layer".
 
@@ -9987,6 +10588,7 @@
    - The Internet layer of TCP/IP matches the OSI Network layer.
    - TCP/IP was developed by the US Department of Defense (DoD), so it is also called the DoD model.
 
+   </blockquote>
    </details>
 
 21. **In TCP/IP model which one is not a valid layer?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
@@ -9999,6 +10601,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Physical Layer.** The standard TCP/IP model has four layers — Application, Transport, Internet and Network Access (Link) — so "Physical Layer" is the one that is not a TCP/IP layer.
 
@@ -10020,6 +10623,7 @@
    - OSI (7 layers): Application, Presentation, Session, Transport, Network, Data Link, Physical.
    - Internet layer ↔ OSI Network layer; Network Access ↔ OSI Data Link + Physical.
 
+   </blockquote>
    </details>
 
 22. **The end-to-end delivery of the entire message is the responsibility of the ________ layer.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
@@ -10032,6 +10636,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Transport.** The transport layer is responsible for *end-to-end* (process-to-process) delivery of the whole message.
 
@@ -10051,6 +10656,7 @@
    - Transport → **process-to-process** (end-to-end) delivery of the whole message.
    - Transport layer addresses = port numbers (16 bits, 0–65535).
 
+   </blockquote>
    </details>
 
 23. **Which one is a layer 3 (Network Layer) protocol?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
@@ -10063,6 +10669,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) IP.** IP (Internet Protocol) is the main Layer 3 (network layer) protocol. It carries the source and destination IP addresses that routers use to forward packets.
 
@@ -10082,6 +10689,7 @@
    | Layer 3 (Network) | IP, ICMP, IGMP, IPsec, routing protocols (OSPF, RIP) |
    | Layer 2 (Data Link) | Ethernet, PPP, HDLC, ARP (often placed here or at L2/L3) |
 
+   </blockquote>
    </details>
 
 24. **Which of the following BEST explains the functions of OSI layer 4?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
@@ -10094,6 +10702,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Reliable delivery of packets.** OSI Layer 4 is the Transport layer, and its main job is reliable end-to-end delivery of data.
 
@@ -10111,6 +10720,7 @@
    - Layer 4 Transport: segments, port numbers, TCP/UDP, reliability, flow and congestion control.
    - "Reliable" = TCP; "unreliable but fast" = UDP — both are Layer 4.
 
+   </blockquote>
    </details>
 
 25. **Which of the following transport protocols should be used to avoid retransmitting lost packets?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
@@ -10123,6 +10733,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) UDP.** UDP (User Datagram Protocol) never re-sends lost packets, so it is the transport protocol to choose when retransmission must be avoided.
 
@@ -10139,6 +10750,7 @@
    - TCP is used by: HTTP (80), HTTPS (443), FTP (20/21), SMTP (25), SSH (22), Telnet (23).
    - UDP: connectionless, unreliable, no flow or congestion control, low delay.
 
+   </blockquote>
    </details>
 
 26. **In Which layer basic packet filtering firewall works of OSI model?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -10151,6 +10763,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Layer 3.** A basic packet filtering firewall works at the network layer (Layer 3), because it decides by reading the IP header of each packet.
 
@@ -10173,6 +10786,7 @@
    | Stateful inspection | Network + Transport (3–4) | Connection state table |
    | Application gateway (proxy) | Application (7) | Full message content |
 
+   </blockquote>
    </details>
 
 27. **Which of the following OSI layers handles the routing of data across segments?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -10185,6 +10799,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Network.** The Network layer (Layer 3) handles routing of data across different segments (networks).
 
@@ -10201,6 +10816,7 @@
    - A router separates **broadcast domains**; a switch separates **collision domains**.
    - Static routing = routes typed in by the admin; dynamic routing = learned by protocols (RIP, OSPF, BGP).
 
+   </blockquote>
    </details>
 
 28. **The ______ layer of the TCP/IP model is responsible for port binding.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 836]*  
@@ -10213,6 +10829,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Transport.** In the TCP/IP model, port numbers are handled by the Transport layer, so it is the layer responsible for port binding.
 
@@ -10231,6 +10848,7 @@
    - Well-known ports: 0–1023; registered: 1024–49151; dynamic/private: 49152–65535.
    - Common ports: FTP 20/21, SSH 22, Telnet 23, SMTP 25, DNS 53, HTTP 80, POP3 110, IMAP 143, HTTPS 443.
 
+   </blockquote>
    </details>
 
 29. **The ______ OSI layer establishes, manages and terminates logical connections between applications.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
@@ -10243,6 +10861,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Session.** The Session layer (Layer 5) establishes, manages and terminates the logical connections, called *sessions*, between applications.
 
@@ -10259,6 +10878,7 @@
    - Presentation layer (6): translation, encryption/decryption, compression (e.g. JPEG, MPEG, SSL/TLS often placed here).
    - In TCP/IP, Session + Presentation + Application are merged into one Application layer.
 
+   </blockquote>
    </details>
 
 30. **UDP is a ______ protocol.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 843]*  
@@ -10271,6 +10891,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Connection-less.** UDP (User Datagram Protocol) is a connectionless transport layer protocol.
 
@@ -10288,6 +10909,7 @@
    - UDP is used by DNS, DHCP, TFTP, SNMP, VoIP, video streaming and online games.
    - UDP has a checksum, but its use is optional in IPv4 and mandatory in IPv6.
 
+   </blockquote>
    </details>
 
 31. **OSI model Data Link Layer’s primary function:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
@@ -10300,6 +10922,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Error detection & correction.** Of the given choices, only error control is a Data Link layer job; the layer makes sure frames move correctly between two neighbouring nodes.
 
@@ -10316,6 +10939,7 @@
    - ARQ protocols: Stop-and-Wait, Go-Back-N, Selective Repeat.
    - Access control methods: CSMA/CD (Ethernet), CSMA/CA (Wi-Fi), token passing.
 
+   </blockquote>
    </details>
 
 ## Wireless & Mobile Communication (28)
@@ -10330,6 +10954,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) GMSK.** GSM (Global System for Mobile Communications) uses GMSK — Gaussian Minimum Shift Keying — as its modulation technique.
 
@@ -10352,6 +10977,7 @@
 
    - GSM channel spacing = 200 kHz; it works in 900/1800 MHz bands.
 
+   </blockquote>
    </details>
 
 2. **____ is the mostly used multiple access technique in WLAN. 41.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
@@ -10364,6 +10990,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) OFDMA.** Among the given choices, OFDMA (Orthogonal Frequency Division Multiple Access) is the multiple access technique used in modern WLAN (Wi-Fi 6, IEEE 802.11ax).
 
@@ -10381,6 +11008,7 @@
    - OFDMA is used in Wi-Fi 6 (802.11ax), LTE downlink and WiMAX.
    - FDMA = by frequency (1G AMPS); TDMA = by time (2G GSM); CDMA = by code (3G); OFDMA = by subcarrier groups (4G LTE, Wi-Fi 6).
 
+   </blockquote>
    </details>
 
 3. **Identify wrong one w.r.t. IEEE standards.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
@@ -10393,6 +11021,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 802.5.** IEEE 802.11, 802.16 and 802.15.4 are all *wireless* network standards, while 802.5 is the old *wired* Token Ring LAN standard. So 802.5 is the odd one out.
 
@@ -10419,6 +11048,7 @@
    | 802.15.4 | Zigbee (low-rate WPAN) |
    | 802.16 | WiMAX (WMAN) |
 
+   </blockquote>
    </details>
 
 4. **Frequency range of the VHF band is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -10431,6 +11061,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 30–300 MHz.** The VHF (Very High Frequency) band covers 30 MHz to 300 MHz, which means wavelengths from 10 m down to 1 m.
 
@@ -10453,6 +11084,7 @@
    | SHF | 3–30 GHz | Satellite, microwave, radar |
    | EHF | 30–300 GHz | mmWave 5G, radio astronomy |
 
+   </blockquote>
    </details>
 
 5. **Bluetooth is a type of radio wave information transmission system that is good for about-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 512 (ET: ANZA)]*  
@@ -10465,6 +11097,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 30 feet.** Common Bluetooth devices (Class 2, such as phones and headsets) work up to about 10 metres, which is roughly 30 feet.
 
@@ -10481,6 +11114,7 @@
    - Bluetooth was named after the Danish king Harald Bluetooth.
    - Compare: Wi-Fi ≈ 50–100 m, Zigbee ≈ 10–100 m, NFC ≈ 4 cm.
 
+   </blockquote>
    </details>
 
 6. **LTE এর পূর্ণ নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
@@ -10488,6 +11122,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Long Term Evolution.** LTE is the full name, and it is the standard behind most 4G mobile internet.
 
@@ -10508,6 +11143,7 @@
    - VoLTE = Voice over LTE (voice calls carried as IP packets on LTE).
    - WiMAX (IEEE 802.16) was LTE's competing 4G technology.
 
+   </blockquote>
    </details>
 
 7. **নিচের networking technology গুলোর মধ্যে কোনটি সাধারণত সবচেয়ে কম দূরত্বে (বা সবচেয়ে কাছাকাছি) তথ্য প্রেরণের জন্য ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
@@ -10520,6 +11156,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Bluetooth.** Bluetooth is made for very short links, usually about 10 metres, so it covers the smallest distance of the four.
 
@@ -10543,6 +11180,7 @@
 
    - Shortest to longest: NFC < Bluetooth < Wi-Fi < WiMAX.
 
+   </blockquote>
    </details>
 
 8. **VSAT বলতে বুঝায়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
@@ -10556,6 +11194,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) Very Small Aperture Terminal.** A VSAT is a small two-way satellite dish station used to send and receive data through a satellite.
 
@@ -10572,6 +11211,7 @@
    - A geostationary link adds about 250 ms one-way delay (around 500–600 ms round trip), so satellite links have high latency.
    - Bangladesh's own satellite is **Bangabandhu Satellite-1** (launched 2018).
 
+   </blockquote>
    </details>
 
 9. **An Access point operates in which layer of OSI model?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
@@ -10584,6 +11224,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Data link Layer.** A wireless access point forwards frames between wireless devices and the wired LAN using MAC addresses, which is Layer 2 work.
 
@@ -10606,6 +11247,7 @@
    - Wi-Fi uses **CSMA/CA** (collision avoidance); wired Ethernet used **CSMA/CD** (collision detection).
    - A **wireless router** combines an AP, a switch and a router in one box.
 
+   </blockquote>
    </details>
 
 10. **Which one of the following is false with respect to 4G and 5G cellular network?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
@@ -10618,6 +11260,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) There will be data session handoff feature in 5G network which is not available in 4G network.** This is false because handoff already exists in 4G (and even in 2G and 3G).
 
@@ -10642,6 +11285,7 @@
 
    - 5G's three use cases: **eMBB** (fast broadband), **URLLC** (ultra-reliable low latency), **mMTC** (massive IoT).
 
+   </blockquote>
    </details>
 
 11. **What is the maximum data rate in IEEE 802.11n?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
@@ -10654,6 +11298,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 600 Mbps.** IEEE 802.11n (Wi-Fi 4) reaches a maximum of 600 Mbps when it uses four MIMO streams on a 40 MHz channel.
 
@@ -10675,6 +11320,7 @@
    | 802.11ac | Wi-Fi 5 | 2013 | 5 GHz | about 6.9 Gbps |
    | 802.11ax | Wi-Fi 6/6E | 2019 | 2.4 / 5 / 6 GHz | about 9.6 Gbps |
 
+   </blockquote>
    </details>
 
 12. **বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
@@ -10687,6 +11333,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C. 17 May.** World Telecommunication and Information Society Day is held every year on 17 May.
 
@@ -10701,6 +11348,7 @@
    - WTISD: first held 1969 as World Telecommunication Day; renamed in **2006**.
    - Bangladesh's telecom regulator is **BTRC** (Bangladesh Telecommunication Regulatory Commission), created under the Bangladesh Telecommunication Act **2001**.
 
+   </blockquote>
    </details>
 
 13. **GPRS এর পূর্ণরূপ কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -10713,6 +11361,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) General Packet Radio Service.** GPRS is the service that first added packet-switched data (mobile internet) to GSM phones.
 
@@ -10731,6 +11380,7 @@
    - **SMS** = Short Message Service; **MMS** = Multimedia Messaging Service (MMS uses GPRS to carry pictures).
    - **WAP** = Wireless Application Protocol (early mobile web browsing over GPRS).
 
+   </blockquote>
    </details>
 
 14. **কোনটা ওয়্যারলেস নেটওয়ার্ক হটস্পট?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -10743,6 +11393,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Wi-Fi Hotspot.** A hotspot is a place or device that gives wireless internet access through Wi-Fi.
 
@@ -10759,6 +11410,7 @@
    - Public hotspots are often open (unencrypted), so use HTTPS or a **VPN** on them.
    - Common Wi-Fi security protocols, weakest to strongest: **WEP < WPA < WPA2 < WPA3**.
 
+   </blockquote>
    </details>
 
 15. **Bluetooth কোন ধরনের device?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -10771,6 +11423,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) PAN.** Bluetooth links devices around one person, within about 10 metres, which is a Personal Area Network.
 
@@ -10793,6 +11446,7 @@
    - Size order: PAN < LAN < MAN < WAN.
    - Bluetooth piconet: 1 master + up to 7 active slaves = 8 devices.
 
+   </blockquote>
    </details>
 
 16. **Wi-fi কোন ধরনের নেটওয়ার্ক?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -10805,6 +11459,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Wifi LAN.** Wi-Fi builds a wireless local area network (WLAN) that covers a home, office or campus.
 
@@ -10827,6 +11482,7 @@
 
    - Wired LAN = IEEE 802.3 (Ethernet); wireless LAN = IEEE 802.11 (Wi-Fi).
 
+   </blockquote>
    </details>
 
 17. **Wi-Fi for?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
@@ -10839,6 +11495,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Wireless LAN.** Wi-Fi is the everyday name for IEEE 802.11, the standard for wireless local area networks.
 
@@ -10855,6 +11512,7 @@
    - Two Wi-Fi modes: **infrastructure mode** (through an access point) and **ad hoc mode** (device to device, no access point).
    - New names: 802.11n = Wi-Fi 4, 802.11ac = Wi-Fi 5, 802.11ax = Wi-Fi 6, 802.11be = Wi-Fi 7.
 
+   </blockquote>
    </details>
 
 18. **Group sms is ________** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
@@ -10867,6 +11525,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Multicast.** A group SMS goes from one sender to a chosen group of receivers, and "one to a selected group" is the definition of multicast.
 
@@ -10895,6 +11554,7 @@
    - IPv6 has **no broadcast**; it uses multicast instead.
    - Multicast group membership in IPv4 is managed by **IGMP** (Internet Group Management Protocol).
 
+   </blockquote>
    </details>
 
 19. **Which of the following modulation is used in data communication?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
@@ -10907,6 +11567,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Phase Modulation.** In data communication, digital bits are most often carried by changing the *phase* of a carrier wave, a method called Phase Shift Keying (PSK).
 
@@ -10931,6 +11592,7 @@
    - Analog → digital conversion: **PCM** (sampling → quantization → encoding).
    - **Modem** = MOdulator + DEModulator.
 
+   </blockquote>
    </details>
 
 20. **When an ongoing call or data session can communicate with two base stations at the same time, the phenomenon is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
@@ -10943,6 +11605,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Soft Handoff.** In a soft handoff the phone stays connected to two (or more) base stations at the same time while it moves from one cell to the next.
 
@@ -10969,6 +11632,7 @@
 
    - **Softer handoff**: switching between two sectors of the *same* base station.
 
+   </blockquote>
    </details>
 
 21. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
@@ -10981,6 +11645,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Wi-Fi Mesh Network Systems.** A mesh Wi-Fi system uses several units (nodes) that work together as one network, so gaming, streaming and smart home devices get strong, steady Wi-Fi in every room.
 
@@ -10996,6 +11661,7 @@
    - **Range extender** (repeater): repeats the router's signal, often with a separate SSID and about half the speed; mesh is better.
    - Newer Wi-Fi standards that help busy homes: **Wi-Fi 6 (802.11ax)** with **OFDMA** and **MU-MIMO** (serving many devices at once).
 
+   </blockquote>
    </details>
 
 22. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
@@ -11008,6 +11674,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Uses electromagnetic signal.** RFID (*Radio Frequency Identification*) uses radio waves, which are electromagnetic signals, to read data stored in a small tag without touching it.
 
@@ -11027,6 +11694,7 @@
    - **NFC** (Near Field Communication) is a short-range (about 4 cm) form of RFID used for mobile payments.
    - Barcode: optical, needs line of sight, read one at a time; RFID: radio, no line of sight, many tags at once.
 
+   </blockquote>
    </details>
 
 23. **LTE means -** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
@@ -11039,6 +11707,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Long Term Evolution.** LTE stands for Long Term Evolution, the 3GPP standard used for 4G mobile broadband.
 
@@ -11055,6 +11724,7 @@
    - LTE base station = **eNodeB**; 5G base station = **gNodeB**; 3G base station = **NodeB**; 2G = **BTS**.
    - LTE core network = **EPC** (Evolved Packet Core).
 
+   </blockquote>
    </details>
 
 24. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
@@ -11067,6 +11737,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Wireless internet system.** A hotspot is a place (or a device) where you can get internet access without cables, through Wi-Fi.
 
@@ -11083,6 +11754,7 @@
    - **SSID** (Service Set Identifier) = the name of a Wi-Fi network.
    - Public hotspot risks: eavesdropping and fake "evil twin" access points; use a **VPN**.
 
+   </blockquote>
    </details>
 
 25. **A frequency range 1\text{ GHz to }30\text{ GHz} is referred to as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
@@ -11095,6 +11767,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Micro wave.** The frequency range from about 1 GHz to 30 GHz is the microwave range used in communication.
 
@@ -11115,6 +11788,7 @@
 
    - SHF (super high frequency) = 3–30 GHz; EHF = 30–300 GHz (mmWave).
 
+   </blockquote>
    </details>
 
 26. **Which of the following wireless networks is configured without an access point?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -11127,6 +11801,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Ad-hoc.** In ad-hoc mode, wireless devices connect directly to each other, so no access point is needed.
 
@@ -11151,6 +11826,7 @@
    - **Wi-Fi Direct** is the modern form of device-to-device Wi-Fi.
    - **SSID** = network name; **BSSID** = MAC address of the AP.
 
+   </blockquote>
    </details>
 
 27. **A small office home office (SOHO) wireless user reports their new laptop is 802.11h and 802.11g capable but with not wirelessly connect faster than 11mbps. Which of the following is the cause of the problem?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
@@ -11163,6 +11839,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) The wireless router is 802.11b only.** 11 Mbps is exactly the top speed of 802.11b, so the old router is limiting the connection.
 
@@ -11185,6 +11862,7 @@
 
    - **802.11h** is a real but different amendment: spectrum and power management for 5 GHz in Europe (DFS, TPC). It does not set a speed.
 
+   </blockquote>
    </details>
 
 28. **What medium is used to communicate by mobile phones?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
@@ -11197,6 +11875,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Radio waves.** Mobile phones send and receive voice and data to the nearest cell tower (base station) using radio waves.
 
@@ -11211,6 +11890,7 @@
    - Optical fibre uses an **LED** or **laser** as its light source; laser is used for long-distance single-mode fibre.
    - A mobile network is called **cellular** because the area is divided into **cells**, usually drawn as hexagons, and frequencies are reused in cells far apart.
 
+   </blockquote>
    </details>
 
 ## Multiplexing & Data Rate (27)
@@ -11225,6 +11905,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 64.0 kbps.** PCM bit rate = sampling rate × bits per sample = 8000 × 8 = 64,000 bits per second.
 
@@ -11256,6 +11937,7 @@
    - Number of quantization levels $L = 2^n$ for n bits per sample.
    - T1 = 24 voice channels = 1.544 Mbps; E1 = 32 channels = 2.048 Mbps.
 
+   </blockquote>
    </details>
 
 2. **If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
@@ -11268,6 +11950,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 15 Mbps.** Shannon's formula gives $C = B\log_2(1+SNR) = 3\times10^6 \times \log_2 32 = 3\times10^6 \times 5 = 15$ Mbps.
 
@@ -11304,6 +11987,7 @@
    - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
    - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
 
+   </blockquote>
    </details>
 
 3. **What is the definition of "Throughput" in networking?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
@@ -11316,6 +12000,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) The actual amount of data successfully transferred over a period.** Throughput is the *real* data rate you get, measured in bits per second.
 
@@ -11345,12 +12030,14 @@
    - Latency = propagation time + transmission time + queuing time + processing delay.
    - Bandwidth–delay product = bandwidth × delay = number of bits "in flight" on the link.
 
+   </blockquote>
    </details>
 
 4. **A signal has a frequency range of 300 Hz to 3400 Hz. A Pulse Code Modulation (PCM) system is used to digitize the signal. The maximum quantization error is \\pm\\Delta/2 = \\pm 1\\% full scale, and the signal voltage ranges from -1 V to +1 V. Determine the number of bits per sample (n) and the bit rate of the PCM system.** *[DPDC Assistant Engineer (ICT) 17.10.2025 bitbox it book 237]*
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: n = 6 bits per sample and bit rate = 40.8 kbps (40,800 bits/s).** The 1% error limit needs at least 50 quantization levels, which needs 6 bits, and Nyquist sampling at 6800 samples/s gives 6800 × 6 = 40,800 bits/s.
 
@@ -11377,6 +12064,7 @@
    - Each extra bit doubles L, halves Δ and improves SQNR by about **6 dB** (SQNR ≈ 1.76 + 6.02n dB).
    - Telephone PCM (G.711): 8 kHz sampling × 8 bits = **64 kbps**.
 
+   </blockquote>
    </details>
 
 5. **Which one below is the most bandwidth efficient digital modulation?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
@@ -11389,6 +12077,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 16 QAM.** 16-QAM sends 4 bits in each symbol, so it squeezes the most data into a given bandwidth among these options.
 
@@ -11422,6 +12111,7 @@
    - Higher order → more bandwidth efficient, but needs more signal power (less power efficient).
    - ASK changes amplitude, FSK changes frequency, PSK changes phase, QAM changes amplitude + phase.
 
+   </blockquote>
    </details>
 
 6. **The main disadvantage of TDM over FDM is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -11434,6 +12124,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Complex Synchronization.** In TDM, the sender and receiver must agree exactly on when each time slot starts, so TDM needs careful synchronization. FDM does not.
 
@@ -11468,6 +12159,7 @@
 
    - **WDM** (Wavelength Division Multiplexing) is FDM for optical fiber (light).
 
+   </blockquote>
    </details>
 
 7. **Channel capacity (in kbps) of band limited Gaussian Channel (SNR = 15 bandwidth = 16 kHz) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -11480,6 +12172,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 64.** Shannon's formula gives $C = 16\text{ kHz} \times \log_2(1+15) = 16 \times 4 = 64$ kbps.
 
@@ -11512,6 +12205,7 @@
    - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
    - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
 
+   </blockquote>
    </details>
 
 8. **If the and modulating signal frequencies are 1 MHz and 10 kHz respectively, what is the required bandwidth for Amplitude modulated signal?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
@@ -11524,6 +12218,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 20 kHz.** The bandwidth of an amplitude-modulated (AM) signal is twice the modulating frequency: $BW = 2 f_m = 2 \times 10 = 20$ kHz.
 
@@ -11557,6 +12252,7 @@
    - AM broadcast channel width: 10 kHz; FM broadcast channel width: 200 kHz.
    - Modulation index of AM: $m = A_m / A_c$ (must be ≤ 1 to avoid distortion).
 
+   </blockquote>
    </details>
 
 9. **A communication channel has a signal power of P_s = 50\\text\{ mW\} and a noise power of P_n = 5\\text\{ mW\}** *[DPDC Junior Assistant Manager 27.06.2025 bitbox it book 85 (ET: BUET)]*  
@@ -11568,6 +12264,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Answer: (a) SNR = 10 (linear) = 10 dB. (b) Channel capacity C ≈ 10.38 Mbps.**
 
@@ -11597,6 +12294,7 @@
    - Shannon capacity is for a **noisy** channel. *Nyquist* bit rate is for a **noiseless** channel: $2B\log_2 L$, where L is the number of signal levels.
    - Shannon gives the upper limit; Nyquist then tells how many signal levels are needed to approach it.
 
+   </blockquote>
    </details>
 
 10. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)], [nipu bhai mcq 752]*  
@@ -11609,6 +12307,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 32 Kbps.** Transmission rate = frames per second × bits per frame = 4000 × 8 = 32,000 bps = 32 Kbps.
 
@@ -11638,6 +12337,7 @@
    - In synchronous TDM, frame duration = duration of one input unit.
    - **Synchronous TDM** gives a slot to every input even if it is idle (wastes slots); **statistical TDM** gives slots only to inputs that have data.
 
+   </blockquote>
    </details>
 
 11. **Assume we need to download text documents at the rate of 100 pages per second. A page is an average of 24 lines with 80 characters in each line and one character requires 8 bits. What is the required bit rate of the channel?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
@@ -11650,6 +12350,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 1.536 Mbps — none of the printed options is correct.** Required bit rate = 100 pages/s × 24 lines × 80 characters × 8 bits = 1,536,000 bps.
 
@@ -11674,6 +12375,7 @@
    - Related Forouzan examples: a digitized voice channel (4 kHz × 2 samples × 8 bits) = **64 kbps**; HDTV (1920 × 1080 pixels × 30 frames × 24 bits) ≈ 1.5 Gbps.
    - Bit rate (bits/s) is not the same as baud rate (signal elements/s): bit rate = baud rate × bits per signal element.
 
+   </blockquote>
    </details>
 
 12. **What is the propagation time for a 2.5-kbyte message (an e-mail) if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4 \times 10^8\text{ m/s}.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
@@ -11686,6 +12388,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 50 ms.** Propagation time = distance ÷ propagation speed = $12{,}000{,}000\text{ m} \div 2.4\times10^8\text{ m/s} = 0.05$ s = 50 ms.
 
@@ -11719,6 +12422,7 @@
    - For a short message on a fast, long link (this one), **propagation dominates**.
    - For a big file on a slow link, **transmission dominates**.
 
+   </blockquote>
    </details>
 
 13. **What is the maximum data rate of a channel with a bandwidth of 200 KHz if we use four levels of digital signaling?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
@@ -11731,6 +12435,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 800 Kbps.** Nyquist's formula gives $C = 2B\log_2 L = 2 \times 200{,}000 \times \log_2 4 = 800{,}000$ bps = 800 kbps.
 
@@ -11764,6 +12469,7 @@
    - Shannon gives the upper limit; Nyquist then tells how many levels are needed to reach it.
    - Handy logs: $\log_2 2=1$, $\log_2 4=2$, $\log_2 8=3$, $\log_2 16=4$, $\log_2 32=5$, $\log_2 64=6$.
 
+   </blockquote>
    </details>
 
 14. **Suppose we want to download text documents at the rate of 100 pages per second. Assume that a page consists of an average of 24 lines with 80 characters in each line. What is the required bit rate of the channel?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
@@ -11776,6 +12482,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1.536 Mbps.** Bit rate = 100 pages × 24 lines × 80 characters × 8 bits = 1,536,000 bps = 1.536 Mbps.
 
@@ -11802,6 +12509,7 @@
    - Digitized voice: 8000 samples/s × 8 bits = **64 kbps**.
    - Bit rate = baud rate × bits per signal element.
 
+   </blockquote>
    </details>
 
 15. **Consider a 50 Mbps satellite channel with a 500 milliseconds round top propagation delay. If the sender wants to transmit 1000 bit frames, how much time will it take for the receiver to receive the frame?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
@@ -11814,6 +12522,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 250 milliseconds.** The frame needs 0.02 ms to be put on the link plus 250 ms of one-way propagation, which is about 250 ms in total.
 
@@ -11842,6 +12551,7 @@
    - Stop-and-wait link utilization = $T_t \div (T_t + 2T_p)$. With 50 kbps: 20 ÷ 520 ≈ 4%, which is why sliding-window protocols are needed.
    - Bandwidth–delay product = bandwidth × round-trip time = number of bits the sender should keep "in flight".
 
+   </blockquote>
    </details>
 
 16. **Minimum SNR PC a pulg?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
@@ -11854,6 +12564,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: cannot be decided — the question text is garbled.** "Minimum SNR PC a pulg?" is not a readable question, so no option can be marked with certainty.
 
@@ -11870,6 +12581,7 @@
    - Raising signal power raises SNR; raising noise or bandwidth (for fixed noise density) lowers it.
    - In PCM, each extra bit per sample improves the quantisation SNR by about 6 dB.
 
+   </blockquote>
    </details>
 
 17. **A number of signal can be carried simultaneously if each signal is modulated that a different carried frequency called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
@@ -11882,6 +12594,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) FDM.** In Frequency Division Multiplexing, each signal is modulated onto its own carrier frequency, so many signals travel on one link at the same time.
 
@@ -11907,6 +12620,7 @@
    - FDM and WDM are analog techniques; TDM is a digital technique.
    - Guard bands are used in FDM; guard times are used in TDM.
 
+   </blockquote>
    </details>
 
 18. **The human voice normally contains frequencies from 0 to 4000Hz. If bits per sample?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
@@ -11919,6 +12633,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) 64 kbps.** Voice up to 4000 Hz must be sampled 8000 times per second, and with 8 bits per sample the bit rate is 8000 × 8 = 64,000 bps.
 
@@ -11941,6 +12656,7 @@
    - A voice channel: 4 kHz → 8000 samples/s → 64 kbps (DS0).
    - T1 line = 24 × 64 kbps + framing = 1.544 Mbps; E1 = 32 × 64 kbps = 2.048 Mbps.
 
+   </blockquote>
    </details>
 
 19. **Five channels, each with a 100-kHz bandwidth, are to be multiplexed together. What is the minimum bandwidth of the link if there is a need for a guard band of 5 kHz between the channels to prevent interference?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
@@ -11953,6 +12669,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 520 kHz.** Five 100-kHz channels need 500 kHz, and the 4 guard bands between them add 4 × 5 = 20 kHz, so the link needs at least 520 kHz.
 
@@ -11974,6 +12691,7 @@
    - TDM uses guard *time* instead of guard band.
    - FDM is used for analog signals (radio, TV); WDM is FDM for light in optical fibre.
 
+   </blockquote>
    </details>
 
 20. **Assume we need to download text documents at the rate of 100 pages per sec. Each page contains an average of 24 lines with 80 characters in each line. If we assume that one character requires 8 bit, what is the required bit rate of the channel?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
@@ -11986,6 +12704,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) 1.56 Mbps (exactly 1.536 Mbps).** 100 pages × 24 lines × 80 characters × 8 bits = 1,536,000 bits per second.
 
@@ -12009,6 +12728,7 @@
    - Similar textbook example: digitised voice = 8000 samples/s × 8 bits = 64 kbps.
    - Baud rate (signal elements per second) = bit rate ÷ bits per signal element.
 
+   </blockquote>
    </details>
 
 21. **Consider an extremely noisy channel in which the value of the signal-to-noise ratio is almost zero. For this channel, is the bandwidth is B then what is the channel capacity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
@@ -12021,6 +12741,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 0.** By Shannon's formula, $C = B\log_2(1 + SNR)$. When SNR is almost zero, $C = B\log_2(1) = B \times 0 = 0$.
 
@@ -12045,6 +12766,7 @@
    - For a high SNR, $C \approx B \times SNR_{dB} / 3$.
    - Shannon gives the upper limit; Nyquist then tells how many signal levels are needed.
 
+   </blockquote>
    </details>
 
 22. **A complex bandpass signal has a bandwidth of 300kHz. What is the minimum sampling rate for this signal?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
@@ -12057,6 +12779,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) None of the above.** We cannot find the minimum sampling rate of a **bandpass** signal from its bandwidth alone, because we do not know where the band starts and ends, so we do not know its highest frequency.
 
@@ -12078,6 +12801,7 @@
    - Bandpass signal: the rate depends on where the band lies; you need $f_H$ (and $f_L$).
    - Sampling below the Nyquist rate causes **aliasing** (high frequencies look like low ones).
 
+   </blockquote>
    </details>
 
 23. **Which multiplexing technique transmits digital signals?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
@@ -12090,6 +12814,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) TDM.** Time Division Multiplexing is a digital technique: it shares one link by giving each digital source its own repeating time slot.
 
@@ -12112,6 +12837,7 @@
    - Statistical (asynchronous) TDM gives slots only to sources that have data, so it carries an address in each slot.
    - T1 (1.544 Mbps) and E1 (2.048 Mbps) telephone lines use TDM.
 
+   </blockquote>
    </details>
 
 24. **The bandwidth of a channel is 1MHz. The SNR for this channel is 63. What is the bit rate?** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
@@ -12124,6 +12850,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 6 Mbps.** Using Shannon's formula, $C = B\log_2(1 + SNR) = 10^6 \times \log_2(64) = 10^6 \times 6 = 6$ Mbps.
 
@@ -12151,6 +12878,7 @@
    - Example: for 4 Mbps on a 1 MHz channel, $4 = 2 \times 1 \times \log_2 L$, so L = 4 levels.
    - If SNR is given in dB, convert first: $SNR = 10^{SNR_{dB}/10}$.
 
+   </blockquote>
    </details>
 
 25. **Maximum speed of voice band is ---** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
@@ -12163,6 +12891,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) 9600 bps.** A voice-band (telephone-grade) channel is commonly said to carry data at speeds up to 9600 bps.
 
@@ -12188,6 +12917,7 @@
 
    - A voice channel is usually taken as 4 kHz wide; digitised voice = 64 kbps.
 
+   </blockquote>
    </details>
 
 26. **Router processes packets at 1 Gbps; if 10 packets (1200 bytes each) arrive at once, queuing delay for the 10th packet (in µs) is:** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 827]*  
@@ -12200,6 +12930,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 86.4 µs.** Each packet takes 9.6 µs to send, and the 10th packet must wait while the 9 packets ahead of it are sent: 9 × 9.6 = 86.4 µs.
 
@@ -12227,6 +12958,7 @@
    - Total nodal delay = processing + queuing + transmission + propagation.
    - For N packets arriving together, the n-th packet waits (n − 1) × L/R.
 
+   </blockquote>
    </details>
 
 27. **____ combines multiple signals over a single medium by assigning different time slots.** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
@@ -12239,6 +12971,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) TDM.** Time Division Multiplexing combines several signals on one link by giving each signal its own time slot in turn.
 
@@ -12264,6 +12997,7 @@
    - Synchronous TDM: fixed slots, may waste empty slots.
    - Statistical TDM: slots only for senders with data; each slot carries an address.
 
+   </blockquote>
    </details>
 
 ## Physical Layer & Transmission Media (25)
@@ -12278,6 +13012,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) LC.** The LC connector is the standard small-form-factor fibre connector on SFP and SFP+ transceivers.
 
@@ -12299,6 +13034,7 @@
    | RJ-45 (8P8C) | twisted pair | Ethernet |
    | BNC | coaxial | CCTV, 10BASE2 |
 
+   </blockquote>
    </details>
 
 2. **Which connector is commonly used for a wired Ethernet network connection?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -12311,6 +13047,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) RJ-45.** Wired Ethernet uses twisted-pair cable that ends in an RJ-45 plug.
 
@@ -12334,6 +13071,7 @@
    - **Crossover cable** (T568A at one end, T568B at the other): PC to PC, switch to switch.
    - Maximum length of a twisted-pair Ethernet segment: **100 m**.
 
+   </blockquote>
    </details>
 
 3. **In an optical fiber communication link, if the input power to a 20 km, optical fiber is 10 mW and the fiber attenuation coefficient is 0.5 dB/km, what is the output optical power at the end of the link?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
@@ -12346,6 +13084,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1.0 mW.** The fibre loses 0.5 × 20 = 10 dB, and a 10 dB loss divides the power by 10, so 10 mW becomes 1 mW.
 
@@ -12382,6 +13121,7 @@
    - Power in dBm: $P(\text{dBm}) = 10\log_{10}(P/1\ \text{mW})$. So 10 mW = +10 dBm and 1 mW = 0 dBm; output dBm = input dBm − loss dB.
    - Typical fibre loss: about 0.2–0.35 dB/km for single-mode at 1310/1550 nm; about 2–3.5 dB/km for multimode at 850 nm.
 
+   </blockquote>
    </details>
 
 4. **Which technique reduces external electromagnetic interference in a cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
@@ -12394,6 +13134,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Shielding.** Shielding wraps the wires in a metal foil or braid that blocks outside electromagnetic noise from reaching the signal.
 
@@ -12413,6 +13154,7 @@
    - **Coaxial cable**: centre conductor + insulation + metal shield + outer jacket.
    - **Optical fibre** carries light, so it is fully **immune to EMI**.
 
+   </blockquote>
    </details>
 
 5. **What is the minimum segment length for a 1000BASE-T Ethernet connection using standard Category 6 (Cat6) twisted-pair copper cable?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 784]*  
@@ -12425,6 +13167,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 100 meters.** One 1000BASE-T (Gigabit Ethernet) cable run over Cat6 twisted pair may be up to 100 m long. Note: the question says "minimum", but 100 m is really the **maximum** allowed segment length; there is no 100 m minimum.
 
@@ -12448,6 +13191,7 @@
 
    - The number before BASE is the speed in Mbps; the number after (5, 2) is roughly the length in hundreds of metres.
 
+   </blockquote>
    </details>
 
 6. **Why are Ethernet pairs twisted?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
@@ -12460,6 +13204,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Reduce interference and crosstalk.** Twisting each pair of wires cancels out outside noise and stops the pairs from disturbing each other.
 
@@ -12479,6 +13224,7 @@
    - UTP categories: Cat5 (100 Mbps), Cat5e (1 Gbps), Cat6 (1 Gbps at 100 m, 10 Gbps at about 55 m), Cat6a (10 Gbps at 100 m).
    - Twisted pair is a **guided (wired) medium**, together with coaxial cable and optical fibre.
 
+   </blockquote>
    </details>
 
 7. **Which cable is commonly used for analog CCTV cameras?** *[nipu bhai mcq clouditorg exam], [Officer (IT) 2026 nipu bhai mcq 480], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 810]*  
@@ -12491,6 +13237,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Coaxial Cable.** Analog CCTV cameras send their video to the DVR (Digital Video Recorder) over coaxial cable, usually RG-59 with BNC connectors.
 
@@ -12512,6 +13259,7 @@
    - A **video balun** lets analog video travel over twisted-pair cable instead of coax.
    - **RG-6** coax is used for cable TV and satellite; **RG-58** (50-ohm) was used for 10BASE2 Ethernet.
 
+   </blockquote>
    </details>
 
 8. **What is Single Center Cable?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
@@ -12524,6 +13272,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Single-mode Fiber Optic Cable.** "Single Center Cable" is not a standard name; it describes a fibre with one very narrow core (centre) that lets only a single ray, or *mode*, of light travel, which is single-mode fibre.
 
@@ -12547,6 +13296,7 @@
 
    - Light stays in the fibre by **total internal reflection** (core index > cladding index).
 
+   </blockquote>
    </details>
 
 9. **অপটিক্যাল ফাইবারে আলোর কোন ঘটনাটি ঘটে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
@@ -12559,6 +13309,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) internal refraction — meaning total internal reflection.** Light stays inside an optical fiber because it keeps bouncing off the inner wall of the fiber. This bouncing is called *total internal reflection* (TIR).
 
@@ -12590,6 +13341,7 @@
    | Layers (inside to outside) | Core → Cladding → Buffer coating → Jacket |
    | Signal carried | Light (from an LED or laser) |
 
+   </blockquote>
    </details>
 
 10. **An optical fiber has a signal solid dielectric cylinder knowns as the core which is surrounded by a solid dielectric ______ is called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
@@ -12597,6 +13349,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Cladding.** The core of an optical fiber is wrapped in a second glass or plastic layer called the *cladding*.
 
@@ -12619,12 +13372,14 @@
    - **Single-mode** fiber: one light path, long distance. **Multimode** fiber: many light paths, short distance.
    - **Step-index** fiber: sharp change of refractive index at the boundary. **Graded-index** fiber: the index falls slowly from centre to edge.
 
+   </blockquote>
    </details>
 
 11. **An optical fiber has a single solid dielectric cylinder known as the core, which is surrounded by a solid dielectric layer. What is that layer called?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: Cladding.** The solid layer that surrounds the core of an optical fiber is the *cladding*.
 
@@ -12646,6 +13401,7 @@
    - If the cladding is damaged, light leaks out and the link can fail.
    - Fiber is a **guided** medium and is immune to electromagnetic interference (EMI).
 
+   </blockquote>
    </details>
 
 12. **অপটিক্যাল ফাইবার আলোর কোন নীতিতে কাজ করে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
@@ -12659,6 +13415,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) Total internal reflection.** An optical fiber keeps light trapped inside its core by total internal reflection at the core–cladding boundary.
 
@@ -12682,6 +13439,7 @@
    - Light source: LED (multimode) or laser (single-mode). Light detector: photodiode.
    - Fiber advantages: highest bandwidth, low loss, no EMI, hard to tap, light weight.
 
+   </blockquote>
    </details>
 
 13. **Submarine ক্যাবল কয়টি?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
@@ -12695,6 +13453,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) 2.** When this exam was held (October 2022), Bangladesh was connected to the global internet through two submarine cables: SEA-ME-WE 4 and SEA-ME-WE 5.
 
@@ -12723,6 +13482,7 @@
    - Operator: Bangladesh Submarine Cables PLC (BSCPLC).
    - Bangladesh also buys extra bandwidth over land through **ITC** (International Terrestrial Cable) links from India.
 
+   </blockquote>
    </details>
 
 14. **Which of the following communication medium requires ‘line-of-sight’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
@@ -12735,6 +13495,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Microwave.** Microwaves travel in straight lines, so the sending and receiving antennas must be able to "see" each other. This is called *line-of-sight* (LOS) transmission.
 
@@ -12758,6 +13519,7 @@
 
    - Satellite links also use microwaves and need LOS between the ground dish and the satellite.
 
+   </blockquote>
    </details>
 
 15. **Which is the disadvantage of Optical Fiber?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
@@ -12770,6 +13532,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Unidirectional light propagation.** In a standard fiber link, light travels in only one direction. For two-way (duplex) communication you usually need two fibers, which adds cost.
 
@@ -12794,6 +13557,7 @@
    | Light weight, small size | |
    | Resistant to corrosion | |
 
+   </blockquote>
    </details>
 
 16. **Which one of the following have higher bandwidth?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
@@ -12806,6 +13570,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Fiber optic cables.** Optical fiber carries data as light, and it has by far the highest bandwidth of all common cable types.
 
@@ -12831,6 +13596,7 @@
 
    - Only fiber is immune to electromagnetic interference (EMI).
 
+   </blockquote>
    </details>
 
 17. **Which type of cable is used to connect the COM port of a host to the COM port of a router or switch?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
@@ -12843,6 +13609,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) Rolled.** A *rolled* (rollover) cable connects a computer's COM (serial) port to the console port of a router or switch so that the device can be configured.
 
@@ -12868,6 +13635,7 @@
    - A PC with a 9-pin COM port needs an **RJ-45-to-DB-9** adapter on the PC end.
    - Modern devices with **Auto-MDIX** detect the cable type automatically, so straight-through and crossover can be swapped.
 
+   </blockquote>
    </details>
 
 18. **Which type of cable is used to connect the COM port of a host to the console port of a router or switch?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
@@ -12880,6 +13648,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Rolled.** A *rolled* (rollover) cable, also called a console cable, links a PC's COM port to the console port of a router or switch.
 
@@ -12905,6 +13674,7 @@
    - A PC with a 9-pin COM port needs an **RJ-45-to-DB-9** adapter on the PC end.
    - Modern devices with **Auto-MDIX** detect the cable type automatically, so straight-through and crossover can be swapped.
 
+   </blockquote>
    </details>
 
 19. **Which type of cable is used to connect the COM port of a host to the COM port of a router or switch?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
@@ -12917,6 +13687,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) Rolled.** The rolled (rollover) cable is the standard console cable for managing a router or switch from a PC's COM port.
 
@@ -12942,6 +13713,7 @@
    - A PC with a 9-pin COM port needs an **RJ-45-to-DB-9** adapter on the PC end.
    - Modern devices with **Auto-MDIX** detect the cable type automatically, so straight-through and crossover can be swapped.
 
+   </blockquote>
    </details>
 
 20. **Fiber optical cable is used for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
@@ -12954,6 +13726,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) data connectivity among the branches of offices.** Optical fiber is mainly chosen to link sites that are far apart, such as different office buildings or branches, because it carries very high data rates over long distances with little loss.
 
@@ -12975,6 +13748,7 @@
    - UTP Ethernet maximum length: **100 m**. Single-mode fiber: tens of kilometres.
    - Fiber is a **guided** medium and works on **total internal reflection**.
 
+   </blockquote>
    </details>
 
 21. **Which of the following wiring standards would most likely be used to connect a single network node to a switch?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
@@ -12987,6 +13761,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Straight.** A single computer (network node) is connected to a switch with a **straight-through** cable.
 
@@ -13013,6 +13788,7 @@
 
    - Easy rule: **unlike devices → straight; like devices → crossover**.
 
+   </blockquote>
    </details>
 
 22. **Which of the following WAN technologies requires fiber optics?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
@@ -13025,6 +13801,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) SONET.** SONET (Synchronous Optical Network) is a WAN standard built specifically to run over optical fiber.
 
@@ -13051,6 +13828,7 @@
    - OC-n rate = n × 51.84 Mbps.
    - SONET's equivalent elsewhere: SDH, where STM-1 = 155.52 Mbps (same as OC-3).
 
+   </blockquote>
    </details>
 
 23. **Which of the following WAN technology types does not use an Ethernet cable as a medium for communication and is used for long distances?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
@@ -13063,6 +13841,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) WiMAX.** WiMAX is a *wireless* broadband technology. It sends data through the air by radio, so it needs no cable, and one base station can cover many kilometres.
 
@@ -13088,6 +13867,7 @@
    - ATM cell size: **53 bytes** (5-byte header + 48-byte payload).
    - T1 = 1.544 Mbps, E1 = 2.048 Mbps, T3 = 44.736 Mbps, E3 = 34.368 Mbps.
 
+   </blockquote>
    </details>
 
 24. **Which of the following is strictly used to convert analog to digital signals?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -13100,6 +13880,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Modem.** A modem is the device whose job is to convert between digital and analog signals.
 
@@ -13134,6 +13915,7 @@
 
    - Modem speed was measured in **bps** (old dial-up modems: 56 kbps).
 
+   </blockquote>
    </details>
 
 25. **Which of the following is a guided transmission medium?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 481], [49th Special BCS (Computer Science) nipu bhai mcq 825]*  
@@ -13146,6 +13928,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Coaxial Cable.** A guided medium sends the signal along a physical path, such as a cable. Coaxial cable is a physical copper cable, so it is a guided medium.
 
@@ -13174,6 +13957,7 @@
    - Twisted-pair connector: **RJ-45** (LAN) / RJ-11 (telephone).
    - Fiber connectors: SC, ST, LC.
 
+   </blockquote>
    </details>
 
 ## Data Transmission & Modes (19)
@@ -13188,6 +13972,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) TQ = 2TB.** QPSK sends 2 bits in each symbol while BPSK sends only 1, so at the same bit rate a QPSK symbol lasts twice as long as a BPSK symbol.
 
@@ -13214,6 +13999,7 @@
    - Bits per symbol = $\log_2 M$ (M = number of phases/levels).
    - Baud rate = bit rate ÷ bits per symbol.
 
+   </blockquote>
    </details>
 
 2. **Which of the following offers a higher slope-overload and granular noise?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
@@ -13226,6 +14012,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) DM.** Delta Modulation sends only one bit per sample with a fixed step size, so it suffers most from both slope-overload distortion and granular noise.
 
@@ -13247,6 +14034,7 @@
    - PCM = n bits per sample; has quantization noise only.
    - DPCM = sends the difference between samples with several bits; fewer bits than PCM.
 
+   </blockquote>
    </details>
 
 3. **Communication between a computer and a keyboard involves ______ transmission.** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
@@ -13259,6 +14047,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) Simplex.** A keyboard only sends data to the computer and never receives data back, so the data flows in one direction only - that is simplex transmission.
 
@@ -13283,6 +14072,7 @@
    | Half-duplex | Both ways, one at a time | Walkie-talkie, CB radio |
    | Full-duplex | Both ways at the same time | Telephone, mobile phone call |
 
+   </blockquote>
    </details>
 
 4. **_______ is a standard to allow telephones on the public telephone network to talk to computers connected to the Internet.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 933]*  
@@ -13295,6 +14085,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) H.323.** H.323 is an ITU standard that lets ordinary telephones on the public telephone network talk to computers (called *terminals*) on the Internet.
 
@@ -13311,6 +14102,7 @@
    - **RTP** carries the real-time voice; **RTCP** reports quality.
    - **PSTN** = Public Switched Telephone Network (the ordinary phone system).
 
+   </blockquote>
    </details>
 
 5. **The _______ is an HFC network device installed inside the distribution hub that receives data from the internet and passes them to the combiner.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
@@ -13323,6 +14115,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) CMTS.** The Cable Modem Termination System sits in the cable company's distribution hub, receives data from the Internet and passes it to the combiner, which sends it down the cable to subscribers.
 
@@ -13342,6 +14135,7 @@
    - DOCSIS defines how data is sent over cable.
    - Cable bandwidth is shared by all users on the same cable; DSL gives each user a dedicated line.
 
+   </blockquote>
    </details>
 
 6. **If the end office receives two bursts of analog signals with frequencies of 697 and 1477 Hz, then the number ____ has been punched.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 929]*  
@@ -13354,6 +14148,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 3.** In touch-tone (DTMF) dialing, 697 Hz is the first row and 1477 Hz is the third column of the keypad, and that key is "3".
 
@@ -13379,6 +14174,7 @@
    - The older method, **pulse dialing**, sends digits as a series of on/off pulses.
    - Two tones are used so that normal speech cannot accidentally be mistaken for a digit.
 
+   </blockquote>
    </details>
 
 7. **A sine wave is offset \frac{1}{6} cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)]*  
@@ -13391,6 +14187,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) 60° and 1.046 rad.** One full cycle is 360°, so 1/6 of a cycle is 360/6 = 60°, and 60 × (2π/360) ≈ 1.046 radians.
 
@@ -13418,6 +14215,7 @@
    - A sine wave is described by three things: peak amplitude, frequency and phase.
    - Period T = 1/f.
 
+   </blockquote>
    </details>
 
 8. **ইন্টারনেটে নেটওয়ার্কে Media Access করার জন্য কোন পদ্ধতি ব্যবহৃত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
@@ -13430,6 +14228,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) CSMA/CD.** Wired Ethernet networks, which make up most of the Internet's LANs, control access to the shared medium with Carrier Sense Multiple Access with Collision Detection.
 
@@ -13453,6 +14252,7 @@
    - Minimum Ethernet frame (64 bytes) exists so that a collision is detected before sending ends.
    - Modern full-duplex switched Ethernet has no collisions, so CSMA/CD is not actually needed there.
 
+   </blockquote>
    </details>
 
 9. **Which one is the bandwidth for a signal transmitting at 12 Mbps for QPSK (d=0)?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976]*  
@@ -13465,6 +14265,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) 6 MHz.** QPSK carries 2 bits per signal element, so 12 Mbps needs 6 Mbaud, and with d = 0 the bandwidth equals the baud rate: 6 MHz.
 
@@ -13491,6 +14292,7 @@
    - FSK: B = (1 + d) × S + 2Δf.
    - Same example for BPSK (r = 1) would need 12 MHz - QPSK halves the bandwidth.
 
+   </blockquote>
    </details>
 
 10. **A line coding scheme of digital to digital conversion in given below. What is the name of this line coding technique?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
@@ -13503,6 +14305,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) Manchester.** The signal changes level in the middle of every bit, and the direction of that middle change tells the bit value. That is Manchester encoding.
 
@@ -13530,6 +14333,7 @@
    | Differential Manchester | Mid-bit flip always; flip at start = 0 | Token Ring |
    | AMI (bipolar) | 1s alternate +/− | T1 lines |
 
+   </blockquote>
    </details>
 
 11. **Which one is not the purpose of modulation in a communication system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
@@ -13542,6 +14346,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) To make the system simpler and cost effective.** Modulation is done to shrink antennas, increase the useful radiated power and let many signals share a medium; it adds circuits (modulator and demodulator), so making the system simpler is not its purpose.
 
@@ -13563,6 +14368,7 @@
    - Demodulation = recovering the message from the modulated carrier.
    - Antenna length ≈ λ/4, and λ = c/f.
 
+   </blockquote>
    </details>
 
 12. **The technique that is used to digitize analog signal by a codec is called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
@@ -13575,6 +14381,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) PCM.** A codec (coder-decoder) digitizes an analog signal using Pulse Code Modulation, which samples, quantizes and encodes the signal into bits.
 
@@ -13602,6 +14409,7 @@
 
    - **Codec** = coder + decoder; **Modem** = modulator + demodulator.
 
+   </blockquote>
    </details>
 
 13. **Which one of the following is the source of data communication?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
@@ -13614,6 +14422,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Computer.** The source (sender) is the device that creates the message to be sent, and among the options only a computer produces data; the others only carry or forward it.
 
@@ -13637,6 +14446,7 @@
    - Four key qualities of a data communication system: delivery, accuracy, timeliness, jitter.
    - Data flow modes: simplex, half-duplex, full-duplex.
 
+   </blockquote>
    </details>
 
 14. **If the frequency spectrum of a signal has a bandwidth of 500Hz with the highest frequency is 600Hz. What should be the sampling rate according to the Nyquist theorem?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
@@ -13649,6 +14459,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 1200 samples/S.** The Nyquist theorem says the sampling rate must be at least twice the highest frequency: 2 × 600 Hz = 1200 samples per second.
 
@@ -13671,6 +14482,7 @@
    - Voice (4 kHz) → 8000 samples/s → with 8 bits per sample, 64 kbps.
    - Sampling too slowly causes aliasing.
 
+   </blockquote>
    </details>
 
 15. **Five components that make up a data communications system are message, sender, receiver, medium and-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
@@ -13683,6 +14495,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Protocol.** The five components of a data communication system are message, sender, receiver, transmission medium and protocol.
 
@@ -13704,6 +14517,7 @@
    - Four characteristics of effective data communication: delivery, accuracy, timeliness, jitter.
    - A **standard** is an agreed protocol made by a body such as ISO, ITU, IEEE or ANSI.
 
+   </blockquote>
    </details>
 
 16. **The action of decoding a modulated signal is known as -** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
@@ -13716,6 +14530,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) None of the above.** Getting the original message back from a modulated signal is called **demodulation**, and that word is not among the options.
 
@@ -13731,6 +14546,7 @@
    - Modem = modulator + demodulator; codec = coder + decoder.
    - Encoding (digital → digital signal) is reversed by decoding; modulation is reversed by demodulation.
 
+   </blockquote>
    </details>
 
 17. **Which of the following is a digital modulation technique?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
@@ -13743,6 +14559,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. PSK.** Phase Shift Keying is a digital modulation technique: it changes the phase of a carrier wave to represent digital bits.
 
@@ -13769,6 +14586,7 @@
    | Analog → analog (analog modulation) | AM, FM, PM |
    | Digital → digital (line coding) | NRZ, Manchester, AMI |
 
+   </blockquote>
    </details>
 
 18. **The three major components of a communication system are ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
@@ -13781,6 +14599,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Transmitter, link and receiver.** Every communication system has a transmitter that sends the signal, a link (channel) that carries it, and a receiver that gets it.
 
@@ -13800,6 +14619,7 @@
    - Five components of a data communication system: message, sender, receiver, medium, protocol.
    - Noise, attenuation and distortion are the main impairments of the channel.
 
+   </blockquote>
    </details>
 
 19. **During a phone conversation, which mode of communication takes place?** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
@@ -13812,6 +14632,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Full-duplex.** In a phone call both people can talk and listen at the same time, so data flows in both directions simultaneously - that is full-duplex.
 
@@ -13835,6 +14656,7 @@
 
    - Multiplexing types (FDM, TDM, WDM) share a link; they are not transmission modes.
 
+   </blockquote>
    </details>
 
 ## IPv6 Addressing (18)
@@ -13849,6 +14671,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Unique Local (FC00::/7).** Unique Local Addresses (ULAs), defined in RFC 4193, are IPv6's version of the IPv4 private ranges of RFC 1918.
 
@@ -13873,6 +14696,7 @@
 
    - Site-local (FEC0::/10) was the old private range; it is **deprecated** (RFC 3879).
 
+   </blockquote>
    </details>
 
 2. **Which of the following statements regarding IPv6 is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
@@ -13885,6 +14709,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IPv6 supports auto configuration and has a larger address space.** IPv6 uses 128-bit addresses and lets devices configure their own address automatically.
 
@@ -13911,6 +14736,7 @@
    | IPsec | Optional | Built into the design |
    | Notation | Dotted decimal | Colon hexadecimal |
 
+   </blockquote>
    </details>
 
 3. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
@@ -13923,6 +14749,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 128 bits.** An IPv6 address is 128 bits (16 bytes) long, four times the 32 bits of IPv4.
 
@@ -13948,6 +14775,7 @@
    - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
    - Example of shortening: `2001:0db8:0000:0000:0000:0000:0000:0001` becomes `2001:db8::1`.
 
+   </blockquote>
    </details>
 
 4. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915], [BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
@@ -13960,6 +14788,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) 128 bits.** IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits separated by colons.
 
@@ -13981,6 +14810,7 @@
    - IPv6 has unicast, multicast and anycast, but **no broadcast**.
    - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
 
+   </blockquote>
    </details>
 
 5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
@@ -13993,6 +14823,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast address at all; it uses multicast in its place.
 
@@ -14019,6 +14850,7 @@
 
    - IPv6 Neighbor Discovery (ICMPv6) replaces ARP.
 
+   </blockquote>
    </details>
 
 6. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
@@ -14026,6 +14858,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 128 bits.** An IPv6 address is 128 bits (16 bytes) long.
 
@@ -14041,12 +14874,14 @@
    - IPv6 has unicast, multicast and anycast, but **no broadcast**.
    - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
 
+   </blockquote>
    </details>
 
 7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: 128 bits.** An IPv6 address is 128 bits long, which is four times the 32 bits of an IPv4 address.
 
@@ -14062,6 +14897,7 @@
    - IPv6 has unicast, multicast and anycast, but **no broadcast**.
    - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
 
+   </blockquote>
    </details>
 
 8. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
@@ -14074,6 +14910,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Tunneling.** Putting a whole IPv4 packet inside an IPv6 packet (or an IPv6 packet inside an IPv4 packet) so it can cross a network of the other version is called **tunneling**.
 
@@ -14099,6 +14936,7 @@
    - Tunnel examples: 6to4, Teredo, ISATAP, GRE, 6in4.
    - When IPv6 rides inside IPv4, the IPv4 header's protocol field is **41**.
 
+   </blockquote>
    </details>
 
 9. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
@@ -14111,6 +14949,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 128.** An IPv6 address is 128 bits long.
 
@@ -14132,6 +14971,7 @@
    - IPv6 has unicast, multicast and anycast, but **no broadcast**.
    - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
 
+   </blockquote>
    </details>
 
 10. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
@@ -14144,6 +14984,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c) 128.** IPv6 uses 128-bit addresses.
 
@@ -14165,6 +15006,7 @@
    - IPv6 has unicast, multicast and anycast, but **no broadcast**.
    - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
 
+   </blockquote>
    </details>
 
 11. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
@@ -14177,6 +15019,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 40 bytes long.** The IPv6 base header (also called the fixed header) always has the same size: 40 bytes, which is 320 bits.
 
@@ -14201,6 +15044,7 @@
    - **Next Header** (8 bits) tells which extension header or upper-layer protocol (TCP/UDP) comes next.
    - **Payload Length** is 16 bits, so normal payload is up to 65,535 bytes; bigger "jumbograms" use the Jumbo Payload option.
 
+   </blockquote>
    </details>
 
 12. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
@@ -14213,6 +15057,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 128.** An IPv6 address is 128 bits long.
 
@@ -14239,6 +15084,7 @@
    - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
    - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
+   </blockquote>
    </details>
 
 13. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
@@ -14251,6 +15097,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) 128 bits.** The length of an IPv6 address is 128 bits, which is 16 bytes.
 
@@ -14275,6 +15122,7 @@
    - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
    - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
+   </blockquote>
    </details>
 
 14. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
@@ -14287,6 +15135,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 128.** Every IPv6 address has 128 bits.
 
@@ -14311,6 +15160,7 @@
    - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
    - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
+   </blockquote>
    </details>
 
 15. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
@@ -14323,6 +15173,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 128.** An IPv6 address is 128 bits long.
 
@@ -14347,6 +15198,7 @@
    - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
    - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
+   </blockquote>
    </details>
 
 16. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
@@ -14359,6 +15211,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) 128-bits.** An IPv6 address is 128 bits (16 bytes) long.
 
@@ -14383,6 +15236,7 @@
    - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
    - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
+   </blockquote>
    </details>
 
 17. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
@@ -14395,6 +15249,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) longer address.** A longer address by itself is just a design change, not a benefit. The benefit is what it gives you: many more real (public) IP addresses, which is already option C.
 
@@ -14415,6 +15270,7 @@
    - IPv6 has no fragmentation by routers; only the sender fragments.
    - IPv6 address types: unicast, multicast, anycast (no broadcast).
 
+   </blockquote>
    </details>
 
 18. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -14427,6 +15283,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. 128.** IPv6 uses 128 bits for each address.
 
@@ -14451,6 +15308,7 @@
    - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
    - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
 
+   </blockquote>
    </details>
 
 ## Routing Protocols (17)
@@ -14465,6 +15323,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Border Gateway Protocol.** BGP is the routing protocol that connects the big independent networks of the Internet to each other.
 
@@ -14487,6 +15346,7 @@
    - **eBGP** = between routers of different ASes; **iBGP** = between routers inside the same AS.
    - Current version is BGP-4. It is often called "the protocol that runs the Internet".
 
+   </blockquote>
    </details>
 
 2. **Which routing algorithm is associated with RIP?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
@@ -14499,6 +15359,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Distance-vector.** RIP (Routing Information Protocol) is the classic distance-vector routing protocol and uses the Bellman-Ford algorithm.
 
@@ -14522,6 +15383,7 @@
    - RIP update timer: 30 seconds; hop count 16 = unreachable.
    - RIPv1 is classful and broadcasts; RIPv2 is classless and multicasts to 224.0.0.9; RIPng is for IPv6.
 
+   </blockquote>
    </details>
 
 3. **Which routing protocol uses link-state information?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
@@ -14534,6 +15396,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) OSPF.** OSPF (Open Shortest Path First) is a link-state routing protocol.
 
@@ -14557,6 +15420,7 @@
    - OSPF sends **triggered** updates (only when something changes), not periodic full tables like RIP.
    - Other link-state protocol: IS-IS.
 
+   </blockquote>
    </details>
 
 4. **The outcome of Dijkstra’s calculation is used to populate the ______** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791], [nipu bhai mcq 493]*  
@@ -14569,6 +15433,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Routing table.** In OSPF, the best paths found by Dijkstra's algorithm are written into the routing table, which the router then uses to forward packets.
 
@@ -14595,6 +15460,7 @@
    - LSA = the advertisement; LSU = the packet that carries LSAs; LSAck = acknowledgement.
    - OSPF packet types: Hello, DBD, LSR, LSU, LSAck.
 
+   </blockquote>
    </details>
 
 5. **Which Routing Protocol Uses Hop Count as a Metric?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 467], [Senior Officer (IT) 2026 nipu bhai mcq 481], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
@@ -14607,6 +15473,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) RIP.** RIP measures a route by its **hop count**, the number of routers a packet must pass through.
 
@@ -14630,6 +15497,7 @@
 
    - RIP sends full table every **30 s**; uses **UDP port 520**.
 
+   </blockquote>
    </details>
 
 6. **Which of the following pairs is an example of intra-domain routing protocols?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914], [BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
@@ -14642,6 +15510,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) OSPF, RIP.** Both OSPF and RIP are **intra-domain** routing protocols, which means they route packets inside one autonomous system.
 
@@ -14665,6 +15534,7 @@
    - IGP = inside one AS; EGP = between ASes.
    - An AS is identified by an **AS number (ASN)**.
 
+   </blockquote>
    </details>
 
 7. **Count-to-infinity problem occurs in ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
@@ -14677,6 +15547,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) Distance vector routing.** The count-to-infinity problem is a well-known weakness of distance-vector routing, such as RIP.
 
@@ -14703,6 +15574,7 @@
    - Split horizon fails in loops of three or more routers.
    - Link-state routing has a different issue: it needs more memory and CPU.
 
+   </blockquote>
    </details>
 
 8. **Which of following statements is connected with managed switch?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
@@ -14715,6 +15587,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ক) It can configure each port differently and make VLAN.** A managed switch lets the network admin log in and control each port, including grouping ports into VLANs.
 
@@ -14738,6 +15611,7 @@
 
    - A **smart switch** sits in between: a few managed features through a simple web page.
 
+   </blockquote>
    </details>
 
 9. **Which of the following pairs is an example of routing protocols?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
@@ -14750,6 +15624,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) BGP, RIP.** Both BGP and RIP are routing protocols; every other pair contains at least one protocol that does not do routing.
 
@@ -14768,6 +15643,7 @@
    - **Not routing:** ARP, DHCP, DNS, FTP, SMTP, HTTP, ALOHA, CSMA/CD.
    - Interior (IGP): RIP, OSPF, IS-IS, EIGRP. Exterior (EGP): BGP.
 
+   </blockquote>
    </details>
 
 10. **In a comparatively small organization if you want data forwarding among departments based on IP address which one of the following will be a better bet for networking?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
@@ -14780,6 +15656,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b) Using Layer-3 switches.** For IP-based forwarding between departments inside one small organisation, a layer-3 switch gives routing at switch speed and at a lower cost than a router.
 
@@ -14806,6 +15683,7 @@
 
    - Inter-VLAN routing methods: router-on-a-stick (one router + trunk) or SVI on a layer-3 switch.
 
+   </blockquote>
    </details>
 
 11. **Distance vector routing algorithm is a dynamic routing algorithm. The routing tables in distance vector routing algorithm are updated ____.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
@@ -14818,6 +15696,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d. by exchanging information with neighbor nodes.** In distance-vector routing, each router updates its table using the tables it receives from its directly connected neighbours.
 
@@ -14843,6 +15722,7 @@
    - Distance-vector suffers from **count-to-infinity**; link-state does not.
    - Example protocols: RIP, IGRP (distance-vector); OSPF, IS-IS (link-state).
 
+   </blockquote>
    </details>
 
 12. **কোন Routing Protocol এ Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
@@ -14855,6 +15735,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) OSPF.** OSPF (Open Shortest Path First) uses Dijkstra's algorithm, also called the *Shortest Path First* (SPF) algorithm; the name of the protocol comes from it.
 
@@ -14878,6 +15759,7 @@
    - Dijkstra does not work with negative edge weights; Bellman-Ford does.
    - OSPF metric = cost; RIP metric = hop count.
 
+   </blockquote>
    </details>
 
 13. **Routing is clearly the major issue for:** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
@@ -14890,6 +15772,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Network layer.** Routing, which means choosing the path a packet takes from the source network to the destination network, is the main job of the network layer (layer 3 of the OSI model).
 
@@ -14913,6 +15796,7 @@
    - Network-layer protocols: IP, ICMP, IGMP, plus routing protocols.
    - **Forwarding** = moving a packet to the right output port; **routing** = building the table that forwarding uses.
 
+   </blockquote>
    </details>
 
 14. **Which of the following is the metric used for OSPF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
@@ -14925,6 +15809,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Cost.** OSPF chooses the path with the lowest total **cost**, where each link's cost is normally worked out from its bandwidth.
 
@@ -14946,6 +15831,7 @@
    - RIP = hop count; OSPF = cost; EIGRP = bandwidth + delay; BGP = path attributes.
    - Equal-cost paths are kept together and used for load balancing (ECMP).
 
+   </blockquote>
    </details>
 
 15. **Which of the following describes a routing table that needs to be maintained manually?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
@@ -14958,6 +15844,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Static.** In static routing the network administrator types every route into the router by hand, and must also change it by hand when the network changes.
 
@@ -14982,6 +15869,7 @@
    - **Default route** (`0.0.0.0/0`) is a special static route used when no other route matches.
    - Administrative distance: connected 0, static 1, eBGP 20, OSPF 110, RIP 120.
 
+   </blockquote>
    </details>
 
 16. **How the router makes decisions for SQL server database logs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -14994,6 +15882,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. Call router.** This question comes from Cisco's call-centre routing system (Cisco ICM / Unified Contact Center Enterprise), where the **Call Router** makes the routing decisions and those decisions are logged into a SQL Server database.
 
@@ -15012,6 +15901,7 @@
    - Router and Logger are duplexed: Router A pairs with Logger A, Router B with Logger B.
    - Peripheral Gateway (PG) = connects the call centre's ACD/PBX to the central controller.
 
+   </blockquote>
    </details>
 
 17. **Which of the following routing protocols uses As-path as one of the methods to build the routing table?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
@@ -15024,6 +15914,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. BGP.** BGP is a path-vector protocol, and the **AS-path** attribute is one of the main things it uses to pick routes and avoid loops.
 
@@ -15044,6 +15935,7 @@
    - BGP = path-vector, inter-domain, TCP port 179.
    - Weight is Cisco-only and local to one router; local preference is shared inside the AS.
 
+   </blockquote>
    </details>
 
 ## Error Detection & Correction (5)
@@ -15058,6 +15950,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 9.** The rule given is: redundant bits = n + 2 for a bus that is $2^n$ bits wide. Since $128 = 2^7$, n = 7, and 7 + 2 = **9** redundant bits.
 
@@ -15093,6 +15986,7 @@
    - Hamming parity bits sit at positions that are powers of 2 (1, 2, 4, 8, ...).
    - A Hamming code has minimum distance 3 (corrects 1 error); SEC-DED has distance 4.
 
+   </blockquote>
    </details>
 
 2. **Which of the following is an error-detection method where, on the sender side, the data is sent together with the remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 212]*  
@@ -15105,6 +15999,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) CRC.** CRC (Cyclic Redundancy Check) is the method that divides the data by a fixed *generator polynomial*, sends the remainder with the data, and lets the receiver check whether the received bits divide exactly by the same polynomial.
 
@@ -15131,6 +16026,7 @@
    | CRC | modulo-2 division by generator | Detects all burst errors shorter than the CRC length; used in Ethernet, HDLC, USB |
    | Hamming code | parity bits at powers of 2 | Error *correction* (single bit) |
 
+   </blockquote>
    </details>
 
 3. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
@@ -15143,6 +16039,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Cyclic Redundancy Check.** CRC stands for Cyclic Redundancy Check.
 
@@ -15164,6 +16061,7 @@
    - CRC only **detects** errors; it does not correct them.
    - Other expansions: VRC = Vertical Redundancy Check (simple parity), LRC = Longitudinal Redundancy Check (2-D parity), FCS = Frame Check Sequence.
 
+   </blockquote>
    </details>
 
 4. **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
@@ -15176,6 +16074,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) a and b.** Both the simple parity check and the two-dimensional parity check work by adding parity bits. CRC does not.
 
@@ -15197,6 +16096,7 @@
    - Checksum uses 1's complement addition (IP, TCP, UDP); CRC uses polynomial division (Ethernet).
    - Hamming code also uses parity bits, but to *correct* errors.
 
+   </blockquote>
    </details>
 
 5. **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
@@ -15209,6 +16109,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) transmission error.** An error that happens while data travels from one device to another over a link is called a transmission error.
 
@@ -15225,6 +16126,7 @@
    - Burst errors are more common in serial transmission, because noise usually lasts longer than one bit time.
    - Detection methods: parity check, 2-D parity, checksum, CRC. Correction methods: Hamming code, retransmission (ARQ).
 
+   </blockquote>
    </details>
 
 ## Switching Techniques (4)
@@ -15239,6 +16141,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Packet Switching.** The Internet is a packet-switched network.
 
@@ -15260,6 +16163,7 @@
 
    - Two kinds of packet switching: **datagram** (each packet routed independently, e.g. IP) and **virtual circuit** (a path is set up first, e.g. X.25, Frame Relay, ATM).
 
+   </blockquote>
    </details>
 
 2. **In which type of circuit switching, delivery of data is delayed because data must be stored and retrieved from RAM.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
@@ -15272,6 +16176,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Time-division.** In time-division switching, the switch writes incoming data into RAM and reads it out later in a different order, and this store-and-read step delays the data.
 
@@ -15290,6 +16195,7 @@
    - Real telephone exchanges combine both: **TST** (time-space-time) switches.
    - Blocking: a request is refused because no free path is left inside the switch.
 
+   </blockquote>
    </details>
 
 3. **The ________ was the first wide-area packet-switching network with distributed control and one of the first networks to implement the TCP/IP protocol suite.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
@@ -15302,6 +16208,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: d) ARPANET.** ARPANET was the first wide-area packet-switching network with distributed control, and one of the first networks to run the TCP/IP protocol suite.
 
@@ -15318,6 +16225,7 @@
    - NSFNET (1986) later became the Internet backbone; ARPANET was shut down in 1990.
    - Packet switching ideas came from **Paul Baran** and **Donald Davies**.
 
+   </blockquote>
    </details>
 
 4. **The direct connection is made between sender & Receiver so data can be transmitted ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
@@ -15330,6 +16238,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Circuit switching.** In circuit switching, a direct, dedicated path is set up between the sender and the receiver before any data is sent.
 
@@ -15353,4 +16262,5 @@
    - Packet switching: no dedicated path, store-and-forward, efficient bandwidth use; used in the Internet.
    - Circuit switching is implemented with **space-division** (crossbar) or **time-division** (TSI) switches.
 
+   </blockquote>
    </details>

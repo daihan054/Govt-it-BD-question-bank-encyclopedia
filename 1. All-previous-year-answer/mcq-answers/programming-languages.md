@@ -22,6 +22,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (গ) def.** Python uses the keyword `def` to define (create) a function.
 
@@ -54,6 +55,7 @@
    - `return` sends a value back; a function with no `return` gives `None`.
    - `pass` is used for an empty function body.
 
+   </blockquote>
    </details>
 
 2. **Which function is used by the for loop in Python?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -66,6 +68,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (খ) range.** A Python `for` loop very often uses the built-in `range()` function to produce a sequence of numbers to loop over.
 
@@ -90,6 +93,7 @@
    - `enumerate(list)` gives index and value together in a `for` loop.
    - In Python 2, `range()` returned a list and `xrange()` returned a lazy object; Python 3's `range()` is lazy.
 
+   </blockquote>
    </details>
 
 3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
@@ -102,6 +106,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) def.** Python uses the keyword `def` to define (create) a function.
 
@@ -134,6 +139,7 @@
    - `return` sends a value back; a function with no `return` gives `None`.
    - `pass` is used for an empty function body.
 
+   </blockquote>
    </details>
 
 4. **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
@@ -146,6 +152,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) python.** You start the Python interpreter by typing the command `python` at the command prompt (on many systems `python3`, and on Windows also `py`).
 
@@ -172,6 +179,7 @@
    - Python source files use the `.py` extension; compiled bytecode files use `.pyc`.
    - IDLE is the simple IDE that comes with Python.
 
+   </blockquote>
    </details>
 
 5. **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*
@@ -187,6 +195,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 4.** `//` is floor division, so `9 // 2` gives the whole number 4.
 
@@ -218,6 +227,7 @@
 
    - `//` rounds toward minus infinity, so `-9 // 2` is `-5`, not `-4`.
 
+   </blockquote>
    </details>
 
 6. **If List= [1,2,3,4,5] and write List[3] = List[1] then what will be List[3]?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
@@ -230,6 +240,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) 2.** `List[1]` is 2, and the statement copies that value into position 3, so `List[3]` becomes 2.
 
@@ -261,6 +272,7 @@
    - An index past the end, like `List[5]`, raises `IndexError`.
    - Lists are mutable; tuples and strings are immutable, so `t[0] = 9` on a tuple raises `TypeError`.
 
+   </blockquote>
    </details>
 
 7. **In programming language DRY principle makes the code.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
@@ -273,6 +285,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) reusable.** DRY means *Don't Repeat Yourself*. Following it, you write a piece of logic once and reuse it, so the code becomes reusable and easy to maintain.
 
@@ -299,6 +312,7 @@
    - Related principles: **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It), and the **SOLID** principles of object-oriented design.
    - Benefits of DRY: less code, fewer bugs, easier maintenance, one place to change.
 
+   </blockquote>
    </details>
 
 8. **Which following code syntax shows a valid use of curly braces ‘{}’ in python?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
@@ -311,6 +325,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) `A={'one':1, 'two':2}`.** In Python, curly braces create a **dictionary** (key:value pairs) or a **set**; this line builds a valid dictionary.
 
@@ -342,6 +357,7 @@
    - Dictionary keys must be immutable (string, number, tuple) and unique.
    - Braces also appear in f-strings: `f"{name}"`.
 
+   </blockquote>
    </details>
 
 9. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
@@ -354,6 +370,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Python.** Python uses indentation to mark code blocks, so wrong or mixed tabs and spaces cause an `IndentationError`.
 
@@ -379,6 +396,7 @@
    - Common errors: `IndentationError: expected an indented block`, `IndentationError: unexpected indent`, `TabError`.
    - Other languages where indentation matters: Haskell, F#, YAML, and Makefiles (recipe lines must start with a tab).
 
+   </blockquote>
    </details>
 
 10. **What is the output of following code? print 9//2** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
@@ -391,6 +409,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) 4.** `//` is floor division, so `9 // 2` gives the whole number 4.
 
@@ -422,6 +441,7 @@
 
    - `//` rounds toward minus infinity, so `-9 // 2` is `-5`, not `-4`.
 
+   </blockquote>
    </details>
 
 11. **What are the values of the following expressions? 2** (3**2), (2**3) **2, 2**3**2** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
@@ -434,6 +454,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) 512, 64, 512.** The power operator `**` groups from **right to left**, so `2**3**2` means `2**(3**2)`.
 
@@ -462,6 +483,7 @@
    - `pow(2, 3)` is the same as `2 ** 3`; `pow(2, 3, 5)` gives `(2**3) % 5` = 3.
    - Precedence order (high to low): `()`, `**`, unary `+ - ~`, `* / // %`, `+ -`, comparisons, `not`, `and`, `or`.
 
+   </blockquote>
    </details>
 
 12. **What is the output of the code shown?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*
@@ -478,6 +500,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) 1 more spam.** The `%` operator with a dictionary fills each `%(key)` placeholder with the value stored under that key.
 
@@ -511,6 +534,7 @@
 
    - Newer ways to do the same: `'{} more {}'.format(1, 'spam')` and the f-string `f"{qty} more {food}"`.
 
+   </blockquote>
    </details>
 
 13. **What is the output of the following Python code?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*
@@ -527,6 +551,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) 4.** `//` is floor division; with two integers it returns the integer 4.
 
@@ -558,6 +583,7 @@
    - In Python 3, `/` always gives a float, even `4 / 2` = `2.0`.
    - In Python 2, `/` between two integers already did floor division (`9 / 2` = 4).
 
+   </blockquote>
    </details>
 
 14. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
@@ -570,6 +596,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Class.** Lists, dictionaries and tuples are built-in (core) data types of Python; a class is a user-defined blueprint, not a core data type.
 
@@ -603,6 +630,7 @@
 
    - Mutable: list, dict, set. Immutable: int, float, str, tuple, frozenset.
 
+   </blockquote>
    </details>
 
 15. **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017], [nipu bhai mcq clouditorg exam]*  
@@ -615,6 +643,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) float(x).** The built-in `float()` function converts a string (or a number) into a floating-point number.
 
@@ -645,6 +674,7 @@
    | `chr(n)` / `ord(c)` | character from code / code from character |
    | `hex(n)`, `oct(n)`, `bin(n)` | hex, octal, binary string |
 
+   </blockquote>
    </details>
 
 ## Mobile & Android Development (8)
@@ -659,6 +689,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Apple.** iOS is the mobile operating system made and sold by Apple for its iPhone.
 
@@ -685,6 +716,7 @@
    - iOS apps are written in **Swift** or **Objective-C**, built in **Xcode**, sold on the **App Store**, and packed as `.ipa` files.
    - Since 2019 iPads run **iPadOS**, a branch of iOS.
 
+   </blockquote>
    </details>
 
 2. **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
@@ -697,6 +729,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) None of the above.** Android 11 has API level **30**, which is not among the printed numbers.
 
@@ -724,6 +757,7 @@
    - Android 10 was the first version released without a public dessert name.
    - API level 1 was Android 1.0 (2008).
 
+   </blockquote>
    </details>
 
 3. **What is the Internal Codename of Android version 8.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
@@ -736,6 +770,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Oatmeal Cookie.** Android 8.0 was sold as **Oreo**, but Google's internal codename for it was **Oatmeal Cookie**.
 
@@ -762,6 +797,7 @@
 
    - Older public names in order: Cupcake (1.5), Donut, Eclair, Froyo, Gingerbread, Honeycomb, Ice Cream Sandwich, Jelly Bean, KitKat, Lollipop, Marshmallow.
 
+   </blockquote>
    </details>
 
 4. **Which language was used to build Android Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
@@ -774,6 +810,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Java.** The upper layers of Android (the application framework and system apps) are written mainly in Java, so Java is the standard answer. The lower layers are in C and C++.
 
@@ -802,6 +839,7 @@
    - Apps are packaged as `.apk` (or `.aab` for Play Store upload).
    - Official IDE: **Android Studio**. Old runtime: **Dalvik VM**; since Android 5.0: **ART**.
 
+   </blockquote>
    </details>
 
 5. **Which of the following program helps you to learn Android programming?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
@@ -814,6 +852,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Java.** Java is the classic language for writing Android apps.
 
@@ -843,6 +882,7 @@
    - Android's local database is **SQLite**.
    - Apps are packaged as **.apk** files; iOS apps use **Swift** / Objective-C and **.ipa** files.
 
+   </blockquote>
    </details>
 
 6. **Which of the following programming language helps you to learn Android programming?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
@@ -855,6 +895,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Java.** Java is the classic language for writing Android apps.
 
@@ -884,6 +925,7 @@
    - Android's local database is **SQLite**.
    - Apps are packaged as **.apk** files; iOS apps use **Swift** / Objective-C and **.ipa** files.
 
+   </blockquote>
    </details>
 
 7. **What smart phones are compatible of .apk file?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*  
@@ -896,6 +938,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) Android.** `.apk` files are Android app packages, so only Android phones can install them.
 
@@ -920,6 +963,7 @@
 
    - Installing an APK from outside the Play Store is called **sideloading**.
 
+   </blockquote>
    </details>
 
 8. **Which smartphone operating system is compatible with .apk files?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
@@ -932,6 +976,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) Android.** `.apk` files are Android app packages, so only Android can install them.
 
@@ -956,6 +1001,7 @@
 
    - Installing an APK from outside the Play Store is called **sideloading**.
 
+   </blockquote>
    </details>
 
 ## Visual Basic & .NET (7)
@@ -970,6 +1016,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) All of the above statements are true.** .NET is a general-purpose development platform, so it is used for desktop apps, microservices and containers, and cloud apps alike.
 
@@ -991,6 +1038,7 @@
    - Source code compiles to **MSIL/CIL** (intermediate language); the **JIT** compiler turns it into machine code at run time.
    - Compiled units are called **assemblies** (`.dll` or `.exe`); shared ones live in the **GAC** (Global Assembly Cache).
 
+   </blockquote>
    </details>
 
 2. **Microsoft .NET is ________** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
@@ -1003,6 +1051,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Open Source.** Modern Microsoft .NET is open source: Microsoft released .NET Core under the MIT license in 2014, and it is developed in public on GitHub.
 
@@ -1025,6 +1074,7 @@
 
    - The **.NET Foundation** (2014) is the independent body that hosts the open-source .NET projects.
 
+   </blockquote>
    </details>
 
 3. **The reference library of Visual Basic books is called ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
@@ -1037,6 +1087,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. MSDN library.** The Visual Basic reference books and documentation are provided inside the **MSDN Library**.
 
@@ -1054,6 +1105,7 @@
    - The Help window has the **Contents**, **Index** and **Search** tabs, plus the **topic pane**.
    - Pressing **F1** in the Visual Basic IDE opens context-sensitive help for the selected item.
 
+   </blockquote>
    </details>
 
 4. **A variable declared inside a method is called ________.** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
@@ -1066,6 +1118,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: b. Local variable.** A variable declared inside a method (function) is called a local variable, because it can be used only locally, inside that method.
 
@@ -1097,6 +1150,7 @@
    - Method **parameters** are also local to that method.
    - In VB, `Dim` inside a procedure makes a local variable.
 
+   </blockquote>
    </details>
 
 5. **Which of the method is used to display the form as model in VB.NET platform?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
@@ -1109,6 +1163,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. ShowDialog().** `ShowDialog()` shows a form as a **modal** dialog box. (The question's "model" means *modal*.)
 
@@ -1142,6 +1197,7 @@
    - `MessageBox.Show()` is always modal.
    - In VB6 the same thing was written `Form1.Show vbModal`.
 
+   </blockquote>
    </details>
 
 6. **The tool provided with .NET framework register assemblies for use by COM is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
@@ -1154,6 +1210,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a. Regasm.** `Regasm.exe` (the Assembly Registration Tool) registers a .NET assembly so that COM clients can use its classes.
 
@@ -1183,6 +1240,7 @@
    | `ildasm.exe` / `ilasm.exe` | disassemble / assemble MSIL |
    | `ngen.exe` | precompile to native code |
 
+   </blockquote>
    </details>
 
 7. **Find any errors in the following BankAccount constructor in C#.NET public int BankAccount(){ balance=0; }** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
@@ -1195,6 +1253,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: c. Return type.** A C# constructor must have **no return type**, not even `void`, so `public int BankAccount()` is wrong because of the `int`.
 
@@ -1228,6 +1287,7 @@
    - `this(...)` calls another constructor of the same class; `base(...)` calls the parent class constructor.
    - C# also has a finalizer (destructor) written `~BankAccount()`.
 
+   </blockquote>
    </details>
 
 ## Language Classification & Translators (1)
@@ -1242,6 +1302,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Integrated Development Environment.** An IDE is one program that puts all the main tools a programmer needs into a single window.
 
@@ -1273,4 +1334,5 @@
    - Online IDEs (for example, the GeeksforGeeks IDE, Replit) run in a web browser.
    - Other expansions often asked: **SDK** = Software Development Kit, **API** = Application Programming Interface, **JDK** = Java Development Kit.
 
+   </blockquote>
    </details>

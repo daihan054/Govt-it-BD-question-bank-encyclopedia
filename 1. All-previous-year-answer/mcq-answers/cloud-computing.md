@@ -21,6 +21,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Portability.** Portability is the ability to move an application, its data or a workload from one cloud environment to another with little or no change.
 
@@ -42,6 +43,7 @@
    | Availability | Percentage of time the service is up |
    | Vendor lock-in | Being stuck with one provider; portability is the cure |
 
+   </blockquote>
    </details>
 
 2. **A bank wants to migrate an existing application with minimal code changes. Which migration strategy is most appropriate?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -54,6 +56,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Rehosting.** Rehosting, also called *lift and shift*, moves an application to the cloud almost exactly as it is, with little or no code change.
 
@@ -77,6 +80,7 @@
 
    AWS later added a 7th R: **Relocate** (move whole VMware environments without changes).
 
+   </blockquote>
    </details>
 
 3. **Which technology delivers content and applications through geographically distributed servers?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -89,6 +93,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) CDN.** A Content Delivery Network (CDN) is a group of servers spread across many cities and countries that keep copies of web content and serve each user from the server closest to them.
 
@@ -107,6 +112,7 @@
    - Key words: origin server, edge server, PoP, caching, TTL (how long a cached copy is kept).
    - Benefits: faster load time, lower bandwidth cost, higher availability, extra DDoS protection.
 
+   </blockquote>
    </details>
 
 4. **What is "Cloud Storage"?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
@@ -119,6 +125,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Storing data on the internet servers managed by a provider.** Cloud storage keeps your files on remote servers that a third-party company owns and runs, and you reach them over the internet.
 
@@ -134,6 +141,7 @@
    - Advantages: access from anywhere, automatic backup, pay-as-you-go, easy sharing.
    - Disadvantages: needs internet, security and privacy worries, ongoing cost.
 
+   </blockquote>
    </details>
 
 5. **Which of the following is the most appropriate explanation of grid computing?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
@@ -146,6 +154,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) A computing task is distributed to several computers in the network to attain high-speed computation.** Grid computing joins many separate computers over a network so they can work together on one big job.
 
@@ -167,6 +176,7 @@
 
    Famous grid examples: SETI@home, the Worldwide LHC Computing Grid. The idea of using computing "like electricity from a power grid" came from Ian Foster and Carl Kesselman.
 
+   </blockquote>
    </details>
 
 6. **What type of computing technology refers to services and applications that typically run on a distributed network through virtualized resources?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
@@ -179,6 +189,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Cloud Computing.** Cloud computing delivers services and applications over a distributed network, and it builds them on *virtualized* resources – virtual machines, virtual storage and virtual networks.
 
@@ -198,6 +209,7 @@
 
    Service models: IaaS, PaaS, SaaS. Deployment models: public, private, hybrid, community.
 
+   </blockquote>
    </details>
 
 7. **Cloud Computing architecture is a combination of ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
@@ -210,6 +222,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Service-oriented architecture and event-driven architecture.** Textbooks and GeeksforGeeks describe cloud computing architecture as a mix of SOA and EDA.
 
@@ -231,6 +244,7 @@
    - Cloud architecture has a **front end** (client devices, browser, UI) and a **back end** (application, service, runtime cloud, storage, infrastructure, management, security), joined by the **internet**.
    - Enabling technologies: virtualization, SOA, grid computing, utility computing.
 
+   </blockquote>
    </details>
 
 8. **Which one of the following cloud concepts is related to sharing and pooling the resources?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
@@ -243,6 +257,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Virtualization.** Virtualization turns physical hardware into virtual resources that can be put into one big pool and shared by many users.
 
@@ -261,6 +276,7 @@
    - Hypervisor = Virtual Machine Monitor (VMM). Type 1 runs on bare hardware; Type 2 runs on a host OS.
    - Multi-tenancy = many customers sharing the same pooled hardware, kept isolated from each other.
 
+   </blockquote>
    </details>
 
 9. **Which of the following will not be treated as a cloud service?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
@@ -273,6 +289,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (ঘ) A web portal hosted for Public Service Commission.** It is a single website built and run for one organisation, so by itself it is not a cloud *service* that users consume on demand. The other three options are all clear examples of using cloud services.
 
@@ -290,6 +307,7 @@
    | Platform to build and deploy apps (Google App Engine, Heroku) | PaaS |
    | Ready software used in a browser (Gmail, Microsoft 365, online LMS) | SaaS |
 
+   </blockquote>
    </details>
 
 10. **Which one is not a layer of cloud computing?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
@@ -302,6 +320,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Computing as a service (CaaS).** The standard layers (service models) of cloud computing are IaaS, PaaS and SaaS. "Computing as a service" is not one of them.
 
@@ -320,6 +339,7 @@
    - The acronym CaaS is used in real life, but for **Containers as a Service** or **Communication as a Service** – never "Computing as a service", and it is not one of the three core layers.
    - Other "XaaS" terms: DBaaS (Database), FaaS (Function / serverless, e.g. AWS Lambda), DaaS (Desktop), STaaS (Storage).
 
+   </blockquote>
    </details>
 
 11. **Which of these is not a common reason businesses choose to go with a data center colocation service for disaster recovery instead of building a new data center?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)]*  
@@ -332,6 +352,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: a) Full control of hardware.** If a company wants complete control of its hardware and building, it builds its own data centre. So full control is not the usual reason for choosing colocation *instead of* building one.
 
@@ -357,6 +378,7 @@
 
    DR site types: **hot site** (ready to run at once), **warm site** (partly ready), **cold site** (only space and power).
 
+   </blockquote>
    </details>
 
 12. **কোনটি Cloud Computing এর সাথে সম্পৃক্ত নয়?** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
@@ -369,6 +391,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Key board.** A keyboard is a hardware input device. Fog computing, PaaS and SaaS are all part of the cloud computing world.
 
@@ -387,6 +410,7 @@
    | Fog computing | Network layer between devices and the cloud (gateways, routers) |
    | Edge computing | On or right next to the device itself |
 
+   </blockquote>
    </details>
 
 13. **Cloud computing is a ________ system and it is necessarily unidirectional in nature.** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
@@ -399,6 +423,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Stateless.** Cloud computing, like the internet itself, is described as a *stateless* system: the server does not remember anything about a client between two requests.
 
@@ -419,6 +444,7 @@
    - REST APIs are stateless by design.
    - To keep a "session" on a stateless protocol, web apps use cookies, tokens or server-side session stores.
 
+   </blockquote>
    </details>
 
 14. **Which of the following cloud concept is related to pooling and sharing of resources?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
@@ -431,6 +457,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Virtualization.** Virtualization is the cloud concept behind pooling and sharing resources: it turns physical servers into virtual resources that many users can share.
 
@@ -446,6 +473,7 @@
    - Hypervisor examples: Type 1 (bare-metal) – VMware ESXi, Microsoft Hyper-V, Xen, KVM; Type 2 (hosted) – Oracle VirtualBox, VMware Workstation.
    - Containers (Docker) are a lighter form of virtualization: they share the host OS kernel instead of running a full guest OS.
 
+   </blockquote>
    </details>
 
 15. **Which of the following type is not supported for mobile application viewing for Google docs?** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
@@ -458,6 +486,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Database files.** Google Docs on mobile lets you view documents, spreadsheets and presentations, but it has no viewer for database files.
 
@@ -480,6 +509,7 @@
 
    Google Docs is a classic example of **SaaS** – software you use in the browser without installing it.
 
+   </blockquote>
    </details>
 
 16. **Which of the following web service can be controlled by iAWSManager cloud app from an iPhone?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
@@ -492,6 +522,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All of these.** iAWSManager was an iPhone app for managing Amazon Web Services, and it could control EC2 instances, Elastic Load Balancers (ELB) and SQS queues.
 
@@ -516,6 +547,7 @@
    | CloudFront | CDN |
    | Route 53 | DNS |
 
+   </blockquote>
    </details>
 
 17. **Cloud computing is ________ option for small firms.** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
@@ -528,6 +560,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) rental.** For a small firm, cloud computing works like renting: it pays a monthly or per-use fee for servers and software instead of buying its own.
 
@@ -545,6 +578,7 @@
    - Provider handles maintenance, updates and backups.
    - Main worry: data security and dependence on the internet.
 
+   </blockquote>
    </details>
 
 18. **The main threat of cloud-based provisioning is-?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
@@ -557,6 +591,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Security.** The main threat in cloud-based provisioning is security: your data and systems sit on a third party's servers, so you lose direct control over who can reach them.
 
@@ -576,6 +611,7 @@
    - **Shared responsibility model**: the provider secures the cloud itself (hardware, data centre); the customer secures what they put *in* the cloud (data, users, settings).
    - Main cloud security tools: encryption, IAM (Identity and Access Management), MFA, firewalls, logging.
 
+   </blockquote>
    </details>
 
 19. **The main threat of cloud-based provisioning is—** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1037], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
@@ -588,6 +624,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: B) Security.** Security is the biggest threat when resources are provisioned from the cloud, because a third party stores and manages your data on shared hardware.
 
@@ -610,6 +647,7 @@
    | Insider threat | A trusted person misuses access |
    | DoS / DDoS | Service flooded with traffic |
 
+   </blockquote>
    </details>
 
 ## Cloud Service Models (9)
@@ -624,6 +662,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Microsoft 365.** Microsoft 365 is Software as a Service (SaaS): you use ready-made software (Word, Excel, Outlook, Teams) over the internet on a subscription.
 
@@ -642,6 +681,7 @@
    | PaaS | Only your app code and data | Google App Engine, Heroku, AWS Elastic Beanstalk, Azure App Service |
    | SaaS | Nothing except your data and usage | Microsoft 365, Gmail, Salesforce, Zoom, Dropbox |
 
+   </blockquote>
    </details>
 
 2. **Renting virtual machines, storage, OS and applications yourself is: and networks while managing the OS and applications yourself is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
@@ -654,6 +694,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IaaS.** When you rent virtual machines, storage and networks but install and manage the operating system and applications yourself, the service model is Infrastructure as a Service (IaaS).
 
@@ -673,6 +714,7 @@
    | Operating system | You | You | Provider | Provider |
    | Virtualization, servers, storage, network | You | Provider | Provider | Provider |
 
+   </blockquote>
    </details>
 
 3. **Which cloud service model provides virtual machines, storage, and networking resources on demand?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
@@ -685,6 +727,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) IaaS (printed as "laaS").** Infrastructure as a Service provides virtual machines, storage and networking resources on demand over the internet.
 
@@ -703,6 +746,7 @@
    - IaaS users: system administrators, DevOps teams, network architects.
    - IaaS = most control and most responsibility; SaaS = least control and least responsibility.
 
+   </blockquote>
    </details>
 
 4. **Which cloud service model provides virtual machines, storage, and networking resources to users?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
@@ -715,6 +759,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (c) Infrastructure as a Service (IaaS).** IaaS provides virtual machines, storage and networking resources to users, who then run their own operating systems and applications on them.
 
@@ -734,12 +779,14 @@
    | SaaS | Ordering food at a restaurant | Gmail |
    | DBaaS | Renting a ready, managed database | Amazon RDS |
 
+   </blockquote>
    </details>
 
 5. **Machine learning is a feature of cloud computing. True or False?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: True.** Machine learning is offered as a cloud feature, usually called *Machine Learning as a Service (MLaaS)*.
 
@@ -755,6 +802,7 @@
    - Why the cloud suits ML: elastic GPU power, cheap large storage, pay-per-use, managed tools.
    - Related "as a Service" terms: DBaaS (databases), FaaS (serverless functions), DaaS (desktops), STaaS (storage).
 
+   </blockquote>
    </details>
 
 6. **Which one of the following is related to the services provided by cloud?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
@@ -767,6 +815,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (d) PaaS.** Platform as a Service is one of the three standard services provided by the cloud, so it is the option directly related to cloud services.
 
@@ -784,6 +833,7 @@
    - Cloud is an **outsourcing / sourcing** model and a **pay-as-you-go (utility)** model.
    - SLA = the contract that states uptime, support and penalties.
 
+   </blockquote>
    </details>
 
 7. **Service that generally focuses on the hardware following which one of the following services models?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
@@ -796,6 +846,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) IaaS.** Infrastructure as a Service is the service model that focuses on the hardware: it provides virtual servers, storage and networking.
 
@@ -816,6 +867,7 @@
 
    The models stack: SaaS is built on PaaS, and PaaS is built on IaaS.
 
+   </blockquote>
    </details>
 
 8. **Which service(s) is/are related with Cloud Computing?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
@@ -828,6 +880,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: D) All of these.** SaaS, PaaS and IaaS are the three standard service models of cloud computing, so all of them are related to the cloud.
 
@@ -843,6 +896,7 @@
    - Deployment models: **public** (shared, e.g. AWS), **private** (one organisation), **hybrid** (mix of public and private), **community** (shared by organisations with common needs).
    - NIST's five characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.
 
+   </blockquote>
    </details>
 
 9. **Which of the following is Cloud Platform by Microsoft?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
@@ -855,6 +909,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) Azure.** Microsoft Azure is Microsoft's cloud computing platform, launched in 2010 (first named Windows Azure).
 
@@ -877,6 +932,7 @@
    | Alibaba Cloud | Alibaba |
    | OpenStack | Open source (OpenInfra Foundation) |
 
+   </blockquote>
    </details>
 
 ## Containers & Virtualization (4)
@@ -891,6 +947,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: C) Container orchestration.** Kubernetes is an open-source system that automatically deploys, scales and manages containerized applications across a group of machines.
 
@@ -921,6 +978,7 @@
 
    Docker builds and runs containers; Kubernetes orchestrates them. Other orchestrators: Docker Swarm, Apache Mesos.
 
+   </blockquote>
    </details>
 
 2. **What is a hypervisor?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
@@ -933,6 +991,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (b) Virtual machine manager.** A hypervisor is the software (or firmware) that creates, runs and manages virtual machines. It is also called a *Virtual Machine Monitor (VMM)*.
 
@@ -956,6 +1015,7 @@
    - The OS inside a VM is the **guest OS**; the machine running the hypervisor is the **host**.
    - Containers share the host OS kernel, so they are lighter than VMs and need no hypervisor.
 
+   </blockquote>
    </details>
 
 3. **What is Docker Hub and Docker?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
@@ -968,6 +1028,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: (a) Docker is a container platform, and Docker Hub is a cloud repository for Docker images.** Docker builds and runs containers; Docker Hub is the online place where Docker images are stored and shared.
 
@@ -997,6 +1058,7 @@
 
    - Containers share the host OS kernel, so they are lighter and start faster than virtual machines.
 
+   </blockquote>
    </details>
 
 4. **Which software is mostly used for virtualization?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
@@ -1009,6 +1071,7 @@
 
    <details>
    <summary><b>Explanation</b></summary>
+   <blockquote>
 
    **Correct answer: A) VMware.** VMware is a virtualization software company; its products let one physical computer run many virtual machines.
 
@@ -1033,4 +1096,5 @@
    - Type 1 is faster and more secure; it is used in data centers and cloud servers.
    - Containers (Docker) are lighter than VMs because they share the host OS kernel.
 
+   </blockquote>
    </details>
