@@ -584,11 +584,69 @@ Output: `Palindrome`. For input 3456 → r = 6543 ≠ 3456 → `Not palindrome`.
 - From highest to lowest precedence: `() [] . ->` and postfix `++ --` → unary `++ -- + - ! ~ (type) * & sizeof` → `* / %` → `+ -` → `<< >>` → `< <= > >=` → `== !=` → `&` → `^` → `|` → `&&` → `||` → `?:` → assignment (`= += -=` ...) → `,` (comma, lowest of all).
 - Multiplicative and additive groups, and most comparison/logical groups, run **left-to-right**. Unary operators, the ternary `?:`, and assignment run **right-to-left**.
 
+![Operator precedence and associativity table for C and C++ ordered from highest precedence at the top to lowest at the bottom, with C++ only operators highlighted in red.](images/c-operator-precedence-table.png)
+
+*Operators higher in the table bind tighter and run first. When two operators sit on the same row, the Associativity column decides left-to-right or right-to-left. Red rows/tokens (`::`, `dynamic_cast`, `typeid`, `.*`, `->*`, `new`, `delete`) are C++ only.*
+
 ```c
 printf("%d", 10 + 20 * 30);     // 610, NOT 900 — * runs before +
 printf("%d", 100 / 5 % 2);      // 0   — / and % share precedence, left to right: (100/5)%2 = 20%2 = 0
 int exp = 100 + 200/10 - 3*10;  // 90  — (200/10)=20 and (3*10)=30 happen first, then 100+20-30
+int x = 7 + 3 * 2;              // 13, NOT 20 — * runs before +: 7 + (3*2) = 13
 ```
+
+**Worked Example 1 — brackets, `*`, `/`, `+`, and `*=`**
+```c
+int ans = 3;
+ans *= (8 + 9 * 2 / 3) / 2;
+```
+Operators involved: `*=`, `()`, `+`, `*`, `/`.
+1. Brackets `()` run first. Inside `(8 + 9 * 2 / 3)`, `*` and `/` beat `+`, and share the same precedence so they run **left to right**:
+   - `9 * 2 = 18` → `(8 + 18 / 3)`
+   - `18 / 3 = 6` → `(8 + 6)`
+   - `8 + 6 = 14`
+2. Now the expression is `ans *= 14 / 2`. `/` beats `*=`:
+   - `14 / 2 = 7` → `ans *= 7`
+   - `ans = ans * 7 = 3 * 7 = 21`
+
+**Worked Example 2 — long chain of `*`, `/`, `+`, `-`, and integer division**
+```c
+int ans = 1;
+ans *= (8 + 54 / 3 * 9 * 4 / 3 + 5 + 9 * 2 / 3 - 4) / 2;
+```
+1. Inside `()`, evaluate all `*` and `/` **left to right**:
+   - `54 / 3 = 18` → `18 * 9 = 162` → `162 * 4 = 648` → `648 / 3 = 216`
+   - `9 * 2 = 18` → `18 / 3 = 6`
+   - Bracket simplifies to `(8 + 216 + 5 + 6 - 4)`.
+2. Now evaluate `+` and `-` **left to right**:
+   - `8 + 216 = 224` → `224 + 5 = 229` → `229 + 6 = 235` → `235 - 4 = 231`
+3. Now the expression is `ans *= 231 / 2`. `/` beats `*=` and uses **integer division** (drops `.5`):
+   - `231 / 2 = 115` → `ans = 1 * 115 = 115`
+
+**Worked Example 3 — `||` vs `&&` precedence and short-circuiting with function calls**
+```c
+int call(int n) {
+    printf("called %d\n", n);
+    return 0;
+}
+```
+
+Case A: `if (call(1) == 2 || call(2) == 0 && call(3) == 0)`
+- Because `&&` has **higher precedence** than `||`, C/C++ groups this as:
+  `call(1) == 2 || (call(2) == 0 && call(3) == 0)`
+- Both `||` and `&&` evaluate left-to-right with short-circuiting:
+  1. `call(1)` runs → prints `called 1`, returns `0`. `0 == 2` is **False**.
+  2. Left side of `||` is False, so C must check the right side `(call(2) == 0 && call(3) == 0)`.
+  3. `call(2)` runs → prints `called 2`, returns `0`. `0 == 0` is **True**.
+  4. Left side of `&&` is True, so C must check `call(3) == 0`.
+  5. `call(3)` runs → prints `called 3`, returns `0`. `0 == 0` is **True**.
+  6. Final result: `False || (True && True)` = **True**. **Calls: 1, 2, 3.**
+- *Important subtlety:* If `call(1)` had returned `2` (`True`), `True || (...)` would have short-circuited immediately and skipped **both** `call(2)` and `call(3)` because `&&` binds tighter than `||`.
+
+Case B: `if (call(1) == 0 && call(2) == 4 && call(3) == 0 && call(4) == 0)`
+1. `call(1)` runs → returns `0` → `0 == 0` is **True**.
+2. `call(2)` runs → returns `0` → `0 == 4` is **False**.
+3. `True && False` is **False**, so `&&` **short-circuits** immediately. `call(3)` and `call(4)` are **never called**. **Calls: 1, 2 only.**
 
 - **C never chains comparisons** the way some other languages do. `c > b > a` is read as `(c > b) > a`, not "is b between a and c".
   ```c
@@ -970,6 +1028,10 @@ Every C variable belongs to one of these three families.
 
 ### Operator precedence and associativity
 - **Precedence** decides which operator runs first when many appear together. **Associativity** decides the order when two operators have the **same** precedence (left-to-right or right-to-left).
+
+![Operator precedence and associativity table for C and C++ ordered from highest precedence at the top to lowest at the bottom, with C++ only operators highlighted in red.](images/c-operator-precedence-table.png)
+
+*Operators higher in the table run first; same-row operators follow Associativity (red rows/tokens are C++ only).*
 - Example: `10 + 20 * 30` = `10 + 600` = `610`, because `*` has higher precedence than `+`.
 - Example: `100 / 5 % 2` = `(100/5) % 2` = `20 % 2` = `0`, because `/` and `%` have equal precedence and go left-to-right.
 - Rough order (high → low): `() [] . ->` → unary `++ -- ! ~ (type) * & sizeof` → `* / %` → `+ -` → `<< >>` → `< <= > >=` → `== !=` → `&` → `^` → `|` → `&&` → `||` → `?:` → `= += -= ...` → `,`.
