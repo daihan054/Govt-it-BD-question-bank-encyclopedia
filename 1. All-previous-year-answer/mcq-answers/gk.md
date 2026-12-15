@@ -17707,24 +17707,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 400 kV.** The highest transmission voltage in operation in Bangladesh is 400 kV.
+   **সঠিক উত্তর: (ঘ) ৪০০ কেভি।** বাংলাদেশে চালু থাকা সর্বোচ্চ সঞ্চালন ভোল্টেজ ৪০০ কিলোভোল্ট।
 
-   *Transmission* means carrying large amounts of power over long distances from power plants to big substations. Higher voltage means lower current for the same power, so less energy is lost as heat in the wires. The national grid, run by PGCB (Power Grid Company of Bangladesh), uses 400 kV, 230 kV and 132 kV lines. Lines of 765 kV (for example Madunaghat–Bhulta) are planned, but they will first be charged at 400 kV, so 400 kV is still the top operating voltage.
+   *সঞ্চালন* মানে বিদ্যুৎকেন্দ্র থেকে বড় সাবস্টেশন পর্যন্ত দীর্ঘ পথে বিপুল পরিমাণ বিদ্যুৎ বয়ে নেওয়া। ভোল্টেজ বেশি হলে একই পরিমাণ বিদ্যুতের জন্য প্রবাহ কম লাগে, ফলে তারে তাপ হিসেবে শক্তির অপচয়ও কম হয়। পিজিসিবি (পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ) পরিচালিত জাতীয় গ্রিডে ৪০০ কেভি, ২৩০ কেভি ও ১৩২ কেভি লাইন ব্যবহৃত হয়। ৭৬৫ কেভি লাইন (যেমন মদুনাঘাট-ভুলতা) পরিকল্পনাধীন, তবে সেগুলো প্রথমে ৪০০ কেভিতেই চার্জ করা হবে, তাই এখনো সর্বোচ্চ কার্যকর ভোল্টেজ ৪০০ কেভি।
 
-   Why the other options are wrong:
-   - **33 kV** — a sub-transmission / distribution voltage used by BREB and other distributors.
-   - **132 kV** — the lowest transmission voltage of the grid.
-   - **230 kV** — a common transmission voltage, but not the highest.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৩৩ কেভি** — বিআরইবি ও অন্যান্য বিতরণকারীর ব্যবহৃত উপ-সঞ্চালন / বিতরণ ভোল্টেজ।
+   - **১৩২ কেভি** — গ্রিডের সর্বনিম্ন সঞ্চালন ভোল্টেজ।
+   - **২৩০ কেভি** — প্রচলিত একটি সঞ্চালন ভোল্টেজ, তবে সর্বোচ্চ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Voltage | Role |
+   | ভোল্টেজ | ভূমিকা |
    |---|---|
-   | 765 kV | Planned, not yet operating |
-   | 400 kV | Highest operating transmission voltage |
-   | 230 kV, 132 kV | Transmission |
-   | 33 kV, 11 kV | Distribution |
-   | 400 / 230 V | Consumer supply |
+   | ৭৬৫ কেভি | পরিকল্পনাধীন, এখনো চালু নয় |
+   | ৪০০ কেভি | সর্বোচ্চ কার্যকর সঞ্চালন ভোল্টেজ |
+   | ২৩০ কেভি, ১৩২ কেভি | সঞ্চালন |
+   | ৩৩ কেভি, ১১ কেভি | বিতরণ |
+   | ৪০০ / ২৩০ ভোল্ট | গ্রাহক সরবরাহ |
 
    </blockquote>
    </details>
@@ -17741,21 +17741,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) DC.** A solar cell (photovoltaic cell) produces **direct current (DC)**.
+   **সঠিক উত্তর: (খ) ডিসি।** সৌরকোষ (ফটোভোলটাইক সেল) **সমপ্রবাহ (ডিসি)** উৎপন্ন করে।
 
-   A *photovoltaic (PV) cell* is made of a semiconductor such as silicon. When sunlight strikes it, the light frees electrons, and the built-in electric field of the cell pushes them in one fixed direction. Current that always flows in one direction is called *direct current*. Homes and the grid use *alternating current (AC)*, which changes direction many times a second, so solar systems use an **inverter** to turn the DC into AC.
+   *ফটোভোলটাইক (পিভি) কোষ* তৈরি হয় সিলিকনের মতো অর্ধপরিবাহী দিয়ে। সূর্যালোক এতে পড়লে আলো ইলেকট্রনকে মুক্ত করে দেয়, আর কোষের ভেতরকার তড়িৎ ক্ষেত্র সেগুলোকে একটি নির্দিষ্ট দিকে ঠেলে দেয়। যে প্রবাহ সবসময় একই দিকে চলে, তাকে বলা হয় *সমপ্রবাহ*। বাসাবাড়ি ও গ্রিডে ব্যবহৃত হয় *পরিবর্তী প্রবাহ (এসি)*, যা সেকেন্ডে বহুবার দিক বদলায়, তাই সৌর ব্যবস্থায় **ইনভার্টার** ব্যবহার করে ডিসিকে এসিতে রূপান্তর করা হয়।
 
-   Why the other options are wrong:
-   - **AC** — a solar cell has no rotating parts and no reversing field, so it cannot make AC by itself.
-   - **Both AC and DC** — the cell makes only DC; any AC comes from the inverter.
-   - **None** — wrong, because the cell clearly produces DC.
+   বাকি অপশনগুলো কেন ভুল:
+   - **এসি** — সৌরকোষে ঘূর্ণায়মান কোনো অংশ নেই, দিক-বদলানো ক্ষেত্রও নেই, তাই নিজে থেকে এটি এসি তৈরি করতে পারে না।
+   - **এসি ও ডিসি দুটোই** — কোষ কেবল ডিসিই তৈরি করে; এসি আসে ইনভার্টার থেকে।
+   - **কোনোটিই নয়** — ভুল, কারণ কোষটি স্পষ্টতই ডিসি উৎপন্ন করে।
 
-   **Remember for the exam**
-   - Solar cell output: DC.
-   - Inverter: DC to AC. Rectifier: AC to DC.
-   - Batteries also store and give DC.
-   - Solar cell material: mostly silicon (a semiconductor).
-   - Solar cell turns light energy directly into electrical energy.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সৌরকোষের আউটপুট: ডিসি।
+   - ইনভার্টার: ডিসি থেকে এসি। রেক্টিফায়ার: এসি থেকে ডিসি।
+   - ব্যাটারিও ডিসি সঞ্চয় করে ও সরবরাহ করে।
+   - সৌরকোষের উপাদান: মূলত সিলিকন (একটি অর্ধপরিবাহী)।
+   - সৌরকোষ আলোকশক্তিকে সরাসরি তড়িৎশক্তিতে রূপান্তরিত করে।
 
    </blockquote>
    </details>
@@ -17772,23 +17772,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) step down voltage.** A distribution substation lowers (steps down) the high voltage coming from the transmission or sub-transmission lines to the lower voltage used by distribution lines and consumers.
+   **সঠিক উত্তর: (ক) ভোল্টেজ কমানো।** বিতরণ সাবস্টেশন সঞ্চালন বা উপ-সঞ্চালন লাইন থেকে আসা উচ্চ ভোল্টেজকে নামিয়ে (স্টেপ ডাউন করে) বিতরণ লাইন ও গ্রাহকের ব্যবহারযোগ্য নিম্ন ভোল্টেজে আনে।
 
-   Power travels in three stages: **generation → transmission → distribution**. At the power plant, a *step-up transformer* raises the voltage so that power can travel far with little loss. Near towns and villages, a *distribution substation* uses a *step-down transformer* to bring it down, for example from 33 kV to 11 kV. Pole-mounted transformers then lower it again to 400/230 V for homes.
+   বিদ্যুৎ তিনটি ধাপে চলে: **উৎপাদন → সঞ্চালন → বিতরণ**। বিদ্যুৎকেন্দ্রে *স্টেপ-আপ ট্রান্সফরমার* ভোল্টেজ বাড়িয়ে দেয়, যাতে কম অপচয়ে বিদ্যুৎ দূরে পাঠানো যায়। শহর ও গ্রামের কাছাকাছি এসে *বিতরণ সাবস্টেশন* *স্টেপ-ডাউন ট্রান্সফরমার* দিয়ে তা নামিয়ে আনে, যেমন ৩৩ কেভি থেকে ১১ কেভিতে। এরপর খুঁটিতে বসানো ট্রান্সফরমার তা আবার নামিয়ে বাসাবাড়ির জন্য ৪০০/২৩০ ভোল্ট করে।
 
-   ![Diagram of an electricity grid: generating station and step-up transformer in red, high-voltage transmission lines in blue, a substation step-down transformer and distribution lines in green, ending at industrial and house customers](images/gk-electricity-grid-generation-transmission-distribution.png)
-   *Figure: generation, transmission and distribution with step-up and step-down transformers (voltages shown are North American examples). Source: Wikimedia Commons.*
+   ![বিদ্যুৎ গ্রিডের চিত্র: লাল রঙে বিদ্যুৎকেন্দ্র ও স্টেপ-আপ ট্রান্সফরমার, নীল রঙে উচ্চ ভোল্টেজের সঞ্চালন লাইন, সবুজ রঙে সাবস্টেশনের স্টেপ-ডাউন ট্রান্সফরমার ও বিতরণ লাইন, যা শেষ হয়েছে শিল্প ও বাসাবাড়ির গ্রাহকে](images/gk-electricity-grid-generation-transmission-distribution.png)
+   *চিত্র: স্টেপ-আপ ও স্টেপ-ডাউন ট্রান্সফরমারসহ উৎপাদন, সঞ্চালন ও বিতরণ (দেখানো ভোল্টেজগুলো উত্তর আমেরিকার উদাহরণ)। সূত্র: Wikimedia Commons.*
 
-   Why the other options are wrong:
-   - **step up voltage** — that is done at the generating station, not at a distribution substation.
-   - **increase power** — a transformer cannot create power; it only changes voltage and current.
-   - **increase energy** — energy cannot be created by a substation either.
+   বাকি অপশনগুলো কেন ভুল:
+   - **ভোল্টেজ বাড়ানো** — এটি করা হয় বিদ্যুৎকেন্দ্রে, বিতরণ সাবস্টেশনে নয়।
+   - **ক্ষমতা বাড়ানো** — ট্রান্সফরমার ক্ষমতা তৈরি করতে পারে না; এটি কেবল ভোল্টেজ ও প্রবাহ বদলায়।
+   - **শক্তি বাড়ানো** — সাবস্টেশন শক্তিও তৈরি করতে পারে না।
 
-   **Remember for the exam**
-   - Power station: step-up transformer.
-   - Grid and distribution substations: step-down transformer.
-   - Bangladesh distribution substation: 33/11 kV.
-   - Transformers work only on AC.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিদ্যুৎকেন্দ্র: স্টেপ-আপ ট্রান্সফরমার।
+   - গ্রিড ও বিতরণ সাবস্টেশন: স্টেপ-ডাউন ট্রান্সফরমার।
+   - বাংলাদেশের বিতরণ সাবস্টেশন: ৩৩/১১ কেভি।
+   - ট্রান্সফরমার কেবল এসিতেই কাজ করে।
 
    </blockquote>
    </details>
@@ -17805,18 +17805,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 80%.** BREB (Bangladesh Rural Electrification Board) serves roughly four out of every five electricity consumers in Bangladesh, so 80% is the best option.
+   **সঠিক উত্তর: (খ) ৮০%।** বাংলাদেশের প্রতি পাঁচজন বিদ্যুৎ গ্রাহকের মধ্যে মোটামুটি চারজনকেই সেবা দেয় বিআরইবি (বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড), তাই ৮০%-ই সবচেয়ে উপযুক্ত অপশন।
 
-   BREB brings power to rural areas through about 80 *Palli Bidyut Samitis* (rural electric cooperatives). Since most people in Bangladesh live in villages, BREB has far more consumers than any other distributor. A Prothom Alo report gives about 3.77 crore BREB consumers out of about 4.97 crore in the whole country, which is about 76% — close to 80%, and BREB itself commonly quotes "about 80%". Note the difference: BREB has about 80% of the *consumers* but sells only about half of the *electricity*, because city industries use much more power per connection.
+   বিআরইবি প্রায় ৮০টি *পল্লী বিদ্যুৎ সমিতির* (গ্রামীণ বিদ্যুৎ সমবায়) মাধ্যমে গ্রামাঞ্চলে বিদ্যুৎ পৌঁছে দেয়। বাংলাদেশের বেশির ভাগ মানুষ যেহেতু গ্রামে বাস করে, তাই অন্য যেকোনো বিতরণকারীর চেয়ে বিআরইবির গ্রাহকসংখ্যা অনেক বেশি। প্রথম আলোর একটি প্রতিবেদনে সারা দেশের প্রায় ৪.৯৭ কোটি গ্রাহকের মধ্যে বিআরইবির গ্রাহক প্রায় ৩.৭৭ কোটি বলা হয়েছে, যা প্রায় ৭৬% — ৮০%-এর কাছাকাছি, আর বিআরইবি নিজেও সাধারণত “প্রায় ৮০%” বলে উল্লেখ করে। পার্থক্যটি খেয়াল করুন: *গ্রাহকের* প্রায় ৮০% বিআরইবির, কিন্তু *বিদ্যুতের* মাত্র প্রায় অর্ধেক এটি বিক্রি করে, কারণ শহরের শিল্পকারখানা প্রতি সংযোগে অনেক বেশি বিদ্যুৎ ব্যবহার করে।
 
-   Why the other options are wrong:
-   - **70%** — lower than the real share.
-   - **85%** and **90%** — higher than the real share.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৭০%** — প্রকৃত অংশের চেয়ে কম।
+   - **৮৫%** ও **৯০%** — প্রকৃত অংশের চেয়ে বেশি।
 
-   **Remember for the exam**
-   - BREB share of consumers: about 80%.
-   - BREB share of electricity sold: about half.
-   - BREB set up: 1977; about 80 Palli Bidyut Samitis.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - গ্রাহকে বিআরইবির অংশ: প্রায় ৮০%।
+   - বিক্রীত বিদ্যুতে বিআরইবির অংশ: প্রায় অর্ধেক।
+   - বিআরইবি প্রতিষ্ঠা: ১৯৭৭; পল্লী বিদ্যুৎ সমিতি প্রায় ৮০টি।
 
    </blockquote>
    </details>
@@ -17835,22 +17835,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Mushfiqur Rahim.** Mushfiqur Rahim became the first Bangladeshi cricketer to play 100 Test matches, in November 2025, in the second Test against Ireland at Mirpur.
+   **সঠিক উত্তর: (c) মুশফিকুর রহিম।** ২০২৫ সালের নভেম্বরে মিরপুরে আয়ারল্যান্ডের বিপক্ষে দ্বিতীয় টেস্টে মুশফিকুর রহিম বাংলাদেশের প্রথম ক্রিকেটার হিসেবে ১০০তম টেস্ট খেলেন।
 
-   A *Test match* is the longest format of cricket, played over up to five days. Playing 100 Tests needs a very long career. Mushfiqur made his Test debut in 2005, and he marked his 100th Test by scoring a century in it — the first Bangladeshi to do so, and one of only a few batters in world cricket to hit a hundred in their 100th Test.
+   *টেস্ট ম্যাচ* হলো ক্রিকেটের দীর্ঘতম সংস্করণ, যা সর্বোচ্চ পাঁচ দিন ধরে খেলা হয়। ১০০ টেস্ট খেলতে হলে দীর্ঘ ক্যারিয়ার লাগে। মুশফিকুর টেস্টে অভিষিক্ত হন ২০০৫ সালে, আর নিজের ১০০তম টেস্টে সেঞ্চুরি করে দিনটিকে স্মরণীয় করে রাখেন — বাংলাদেশের প্রথম এবং বিশ্ব ক্রিকেটের গুটিকয়েক ব্যাটারের একজন, যাঁরা নিজেদের ১০০তম টেস্টে সেঞ্চুরি করেছেন।
 
-   Why the other options are wrong:
-   - **Tamim Iqbal** — a long-serving opener, but he did not reach 100 Tests.
-   - **Shakib Al Hasan** — a great all-rounder, but he had not played 100 Tests.
-   - **Mahmudullah Riyad** — retired from Tests well short of 100.
+   বাকি অপশনগুলো কেন ভুল:
+   - **তামিম ইকবাল** — দীর্ঘদিনের ওপেনার, তবে ১০০ টেস্ট পর্যন্ত পৌঁছাতে পারেননি।
+   - **সাকিব আল হাসান** — দুর্দান্ত অলরাউন্ডার, তবে তিনি ১০০ টেস্ট খেলেননি।
+   - **মাহমুদউল্লাহ রিয়াদ** — ১০০ টেস্টের অনেক আগেই টেস্ট থেকে অবসর নেন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Record | Player |
+   | রেকর্ড | খেলোয়াড় |
    |---|---|
-   | First Bangladeshi to play 100 Tests (Nov 2025, vs Ireland, Mirpur) | Mushfiqur Rahim |
-   | First Bangladeshi Test double hundred (Galle, 2013) | Mushfiqur Rahim |
-   | First Bangladeshi to 5,000 Test runs (May 2022, vs Sri Lanka) | Mushfiqur Rahim |
+   | বাংলাদেশের প্রথম ১০০ টেস্ট খেলোয়াড় (নভেম্বর ২০২৫, আয়ারল্যান্ডের বিপক্ষে, মিরপুর) | মুশফিকুর রহিম |
+   | বাংলাদেশের প্রথম টেস্ট ডাবল সেঞ্চুরি (গল, ২০১৩) | মুশফিকুর রহিম |
+   | বাংলাদেশের প্রথম ৫,০০০ টেস্ট রান (মে ২০২২, শ্রীলঙ্কার বিপক্ষে) | মুশফিকুর রহিম |
 
    </blockquote>
    </details>
@@ -17867,20 +17867,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Australia.** The 2026 AFC Women's Asian Cup was hosted by Australia, from 1 to 21 March 2026.
+   **সঠিক উত্তর: (c) অস্ট্রেলিয়া।** ২০২৬ সালের এএফসি নারী এশিয়ান কাপের আয়োজক ছিল অস্ট্রেলিয়া, ১ থেকে ২১ মার্চ ২০২৬ পর্যন্ত।
 
-   The *AFC Women's Asian Cup* is the top women's national-team football tournament in Asia, run by the Asian Football Confederation (AFC). It also serves as Asia's qualifying route for the FIFA Women's World Cup. Australia was the only country to bid for the 2026 edition after the other bidders (Jordan, Saudi Arabia and Uzbekistan) withdrew, and the AFC confirmed it as host in 2024. Matches were played in Sydney, the Gold Coast and Perth, with 12 teams taking part.
+   *এএফসি নারী এশিয়ান কাপ* হলো এশিয়ার শীর্ষ নারী জাতীয় দলের ফুটবল টুর্নামেন্ট, যা পরিচালনা করে এশীয় ফুটবল কনফেডারেশন (এএফসি)। এটি ফিফা নারী বিশ্বকাপে এশিয়ার বাছাইপর্ব হিসেবেও কাজ করে। অন্য আগ্রহী দেশগুলো (জর্ডান, সৌদি আরব ও উজবেকিস্তান) সরে দাঁড়ানোর পর ২০২৬ আসরের জন্য একমাত্র অস্ট্রেলিয়াই দরপত্র জমা দেয়, আর এএফসি ২০২৪ সালে তাকে আয়োজক হিসেবে নিশ্চিত করে। খেলাগুলো হয়েছে সিডনি, গোল্ড কোস্ট ও পার্থে, আর অংশ নিয়েছে ১২টি দল।
 
-   Why the other options are wrong:
-   - **Japan** and **China** — strong teams in the tournament, but not the 2026 hosts.
-   - **South Africa** — it is in Africa, not a member of the Asian Football Confederation.
+   বাকি অপশনগুলো কেন ভুল:
+   - **জাপান** ও **চীন** — টুর্নামেন্টের শক্তিশালী দল, তবে ২০২৬ আসরের আয়োজক নয়।
+   - **দক্ষিণ আফ্রিকা** — এটি আফ্রিকায়, এশীয় ফুটবল কনফেডারেশনের সদস্যই নয়।
 
-   **Remember for the exam**
-   - 2026 AFC Women's Asian Cup: Australia, 1–21 March 2026.
-   - Host cities: Sydney, Gold Coast, Perth.
-   - Teams: 12.
-   - Australia joined the AFC (moving from Oceania) in 2006.
-   - AFC = Asian Football Confederation.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ২০২৬ এএফসি নারী এশিয়ান কাপ: অস্ট্রেলিয়া, ১-২১ মার্চ ২০২৬।
+   - আয়োজক শহর: সিডনি, গোল্ড কোস্ট, পার্থ।
+   - দল: ১২টি।
+   - অস্ট্রেলিয়া ওশেনিয়া ছেড়ে এএফসিতে যোগ দেয় ২০০৬ সালে।
+   - এএফসি = এশীয় ফুটবল কনফেডারেশন।
 
    </blockquote>
    </details>
