@@ -14166,21 +14166,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) DNA and protein.** A chromosome is made of DNA tightly wound around proteins.
+   **সঠিক উত্তর: (ঘ) ডিএনএ ও প্রোটিন।** ক্রোমোজোম গঠিত হয় প্রোটিনের চারপাশে শক্তভাবে জড়ানো ডিএনএ দিয়ে।
 
-   A *chromosome* is a thread-like structure inside the nucleus of a cell that carries genes. Each chromosome contains one very long DNA molecule. If stretched out, the DNA of one human cell would be about 2 metres long, so it must be packed. The DNA wraps around small proteins called **histones**, like thread around spools. One spool with its DNA is called a *nucleosome*. This DNA-protein material is called **chromatin**, and when it coils up tightly before cell division, it becomes a visible chromosome.
+   *ক্রোমোজোম* হলো কোষের নিউক্লিয়াসের ভেতরে সুতার মতো একটি গঠন, যা জিন বহন করে। প্রতিটি ক্রোমোজোমে থাকে একটি অত্যন্ত দীর্ঘ ডিএনএ অণু। মানুষের একটি কোষের ডিএনএ টেনে সোজা করলে তা প্রায় ২ মিটার লম্বা হতো, তাই একে গুছিয়ে প্যাঁচিয়ে রাখতেই হয়। ডিএনএ জড়িয়ে থাকে **হিস্টোন** নামের ছোট প্রোটিনের চারপাশে, অনেকটা নাটাইয়ে সুতা জড়ানোর মতো। ডিএনএসহ একটি নাটাইকে বলা হয় *নিউক্লিওজোম*। এই ডিএনএ-প্রোটিন উপাদানকে বলা হয় **ক্রোমাটিন**, আর কোষ বিভাজনের আগে এটি শক্তভাবে কুণ্ডলী পাকালে দৃশ্যমান ক্রোমোজোমে পরিণত হয়।
 
-   **Why the other options are wrong:**
-   - (ক) DNA alone — DNA cannot fit or stay organised without the histone proteins.
-   - (খ) Protein alone — protein gives support but does not carry the genetic code.
-   - (গ) RNA — mainly works outside the chromosome to carry instructions for making proteins; it is not the structural material of a chromosome.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) কেবল ডিএনএ — হিস্টোন প্রোটিন ছাড়া ডিএনএ এত জায়গায় আঁটতেও পারে না, গুছিয়েও থাকতে পারে না।
+   - (খ) কেবল প্রোটিন — প্রোটিন কাঠামোগত সহায়তা দেয়, কিন্তু বংশগতির সংকেত বহন করে না।
+   - (গ) আরএনএ — এটি মূলত ক্রোমোজোমের বাইরে কাজ করে, প্রোটিন তৈরির নির্দেশনা বহন করে; ক্রোমোজোমের গাঠনিক উপাদান এটি নয়।
 
-   **Remember for the exam:**
-   - Humans have **46 chromosomes (23 pairs)**: 22 pairs of autosomes + 1 pair of sex chromosomes.
-   - Female = **XX**, male = **XY**; the father's chromosome decides the baby's sex.
-   - DNA = deoxyribonucleic acid; its double-helix shape was described by **Watson and Crick** (1953).
-   - DNA bases: adenine pairs with thymine, guanine pairs with cytosine.
-   - The word *chromosome* was coined by Waldeyer (1888).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মানুষের ক্রোমোজোম সংখ্যা **৪৬টি (২৩ জোড়া)**: ২২ জোড়া অটোসোম + ১ জোড়া সেক্স ক্রোমোজোম।
+   - নারী = **XX**, পুরুষ = **XY**; সন্তানের লিঙ্গ নির্ধারণ করে বাবার ক্রোমোজোম।
+   - ডিএনএ = ডিঅক্সিরাইবোনিউক্লিক অ্যাসিড; এর দ্বি-হেলিক্স গঠন বর্ণনা করেন **ওয়াটসন ও ক্রিক** (১৯৫৩)।
+   - ডিএনএ-র ক্ষারক: অ্যাডেনিনের সঙ্গে থাইমিন, গুয়ানিনের সঙ্গে সাইটোসিন জোড় বাঁধে।
+   - *ক্রোমোজোম* শব্দটি প্রবর্তন করেন ওয়াল্ডেয়ার (১৮৮৮)।
 
    </blockquote>
    </details>
@@ -14198,29 +14198,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Speed.** The knot is a unit of speed equal to one nautical mile per hour.
+   **সঠিক উত্তর: (ক) গতি।** নট হলো গতির একক, যা ঘণ্টায় এক নটিক্যাল মাইলের সমান।
 
-   The knot is used at sea and in the air — for ships, aircraft and wind speed in weather reports.
+   নট ব্যবহৃত হয় সমুদ্রে ও আকাশে — জাহাজ, উড়োজাহাজ এবং আবহাওয়ার খবরে বাতাসের গতির জন্য।
 
-   - 1 nautical mile = **1,852 metres** (exactly).
-   - So 1 knot = 1.852 km/h ≈ 0.514 m/s ≈ 1.15 miles per hour.
+   - ১ নটিক্যাল মাইল = **১,৮৫২ মিটার** (হুবহু)।
+   - তাই ১ নট = ১.৮৫২ কিমি/ঘণ্টা ≈ ০.৫১৪ মি/সে ≈ ঘণ্টায় ১.১৫ মাইল।
 
-   The name comes from old sailing ships. Sailors threw a wooden board tied to a rope with knots at equal gaps, and counted how many knots ran out in a fixed time; that count gave the ship's speed. Because a knot already means "per hour", saying "knots per hour" is wrong.
+   নামটি এসেছে পুরোনো পালতোলা জাহাজ থেকে। নাবিকেরা সমান ব্যবধানে গিঁট দেওয়া দড়িতে বাঁধা একটি কাঠের পাটাতন পানিতে ফেলে দিতেন এবং নির্দিষ্ট সময়ে কতগুলো গিঁট বেরিয়ে গেল তা গুনতেন; সেই সংখ্যাই জাহাজের গতি বোঝাত। যেহেতু নট শব্দটির মধ্যেই “প্রতি ঘণ্টা” ধরা আছে, তাই “নট প্রতি ঘণ্টা” বলা ভুল।
 
-   **Why the other options are wrong:**
-   - (খ) Distance — the distance unit at sea is the **nautical mile**, not the knot.
-   - (গ) Depth — sea depth is measured in **fathoms** (1 fathom = 6 feet ≈ 1.83 m).
-   - (ঘ) Acceleration — measured in m/s²; the knot has no "per second" part.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) দূরত্ব — সমুদ্রে দূরত্বের একক **নটিক্যাল মাইল**, নট নয়।
+   - (গ) গভীরতা — সমুদ্রের গভীরতা মাপা হয় **ফ্যাদম**-এ (১ ফ্যাদম = ৬ ফুট ≈ ১.৮৩ মি)।
+   - (ঘ) ত্বরণ — মাপা হয় মি/সে² এককে; নট-এ “প্রতি সেকেন্ড” অংশটি নেই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Unit | Measures |
+   | একক | যা মাপে |
    |---|---|
-   | Knot | Speed of ships / aircraft / wind |
-   | Nautical mile | Distance at sea (1,852 m) |
-   | Fathom | Depth of water |
-   | Mach number | Speed compared with the speed of sound |
-   | Light-year | Distance (in astronomy) |
+   | নট | জাহাজ / উড়োজাহাজ / বাতাসের গতি |
+   | নটিক্যাল মাইল | সমুদ্রে দূরত্ব (১,৮৫২ মি) |
+   | ফ্যাদম | পানির গভীরতা |
+   | ম্যাক সংখ্যা | শব্দের গতির তুলনায় গতি |
+   | আলোকবর্ষ | দূরত্ব (জ্যোতির্বিজ্ঞানে) |
 
    </blockquote>
    </details>
@@ -14238,24 +14238,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Insulator.** At absolute zero (0 K), a pure semiconductor behaves like an insulator.
+   **সঠিক উত্তর: (খ) অন্তরক।** পরম শূন্য তাপমাত্রায় (০ K) বিশুদ্ধ অর্ধপরিবাহী অন্তরকের মতো আচরণ করে।
 
-   To explain this, we use the *band theory*. Electrons in a solid can sit in two energy ranges:
-   - the **valence band**, where electrons are bound to atoms and cannot carry current, and
-   - the **conduction band**, where electrons are free to move and carry current.
+   এটি ব্যাখ্যা করতে আমরা *ব্যান্ড তত্ত্ব* ব্যবহার করি। কঠিন পদার্থে ইলেকট্রন দুটি শক্তিপরিসরে থাকতে পারে:
+   - **যোজনী ব্যান্ড**, যেখানে ইলেকট্রন পরমাণুর সঙ্গে আবদ্ধ থাকে এবং বিদ্যুৎ বহন করতে পারে না, আর
+   - **পরিবহন ব্যান্ড**, যেখানে ইলেকট্রন মুক্তভাবে চলতে পারে ও বিদ্যুৎ বহন করে।
 
-   Between them is a *forbidden energy gap*. In a semiconductor this gap is small (about 1.1 eV for silicon, 0.7 eV for germanium). At room temperature, heat gives some electrons enough energy to jump the gap, so a little current can flow. At **0 K** there is no heat energy at all. Every electron stays in the full valence band and the conduction band is empty, so no current flows — exactly like an insulator.
+   এ দুয়ের মাঝে থাকে একটি *নিষিদ্ধ শক্তিব্যবধান*। অর্ধপরিবাহীতে এই ব্যবধান ছোট (সিলিকনে প্রায় ১.১ eV, জার্মেনিয়ামে ০.৭ eV)। কক্ষ তাপমাত্রায় তাপশক্তি কিছু ইলেকট্রনকে ব্যবধান পেরোনোর মতো শক্তি দেয়, ফলে সামান্য বিদ্যুৎ চলতে পারে। কিন্তু **০ K**-এ কোনো তাপশক্তিই থাকে না। প্রতিটি ইলেকট্রন পূর্ণ যোজনী ব্যান্ডেই থেকে যায়, পরিবহন ব্যান্ড ফাঁকা পড়ে থাকে, তাই কোনো বিদ্যুৎ চলে না — ঠিক অন্তরকের মতো।
 
-   **Why the other options are wrong:**
-   - (ক) Conductor — would need free electrons, but none exist at 0 K.
-   - (গ) Semiconductor — it shows semiconducting behaviour only when heat (or light, or impurities) frees some electrons.
-   - (ঘ) None of these — wrong, since "insulator" is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) পরিবাহী — এর জন্য মুক্ত ইলেকট্রন দরকার, কিন্তু ০ K-এ কোনো মুক্ত ইলেকট্রন থাকে না।
+   - (গ) অর্ধপরিবাহী — অর্ধপরিবাহী আচরণ দেখায় কেবল তখনই, যখন তাপ (বা আলো, বা ভেজাল) কিছু ইলেকট্রনকে মুক্ত করে।
+   - (ঘ) কোনোটিই নয় — ভুল, কারণ “অন্তরক” উত্তরটিই সঠিক।
 
-   **Remember for the exam:**
-   - Semiconductors have a **negative temperature coefficient**: resistance falls as temperature rises.
-   - Common semiconductors: **silicon (Si)** and **germanium (Ge)**, both in group 14 (4 valence electrons).
-   - Adding a group-15 impurity (phosphorus, arsenic) makes an **n-type**; a group-13 impurity (boron, gallium) makes a **p-type** semiconductor.
-   - Forbidden gap: conductor ≈ 0, semiconductor ≈ 1 eV, insulator > 5 eV.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - অর্ধপরিবাহীর **তাপমাত্রা সহগ ঋণাত্মক**: তাপমাত্রা বাড়লে রোধ কমে।
+   - প্রচলিত অর্ধপরিবাহী: **সিলিকন (Si)** ও **জার্মেনিয়াম (Ge)**, দুটিই গ্রুপ ১৪-এর (৪টি যোজনী ইলেকট্রন)।
+   - গ্রুপ-১৫-এর ভেজাল (ফসফরাস, আর্সেনিক) মেশালে হয় **n-টাইপ**; গ্রুপ-১৩-এর ভেজাল (বোরন, গ্যালিয়াম) মেশালে হয় **p-টাইপ** অর্ধপরিবাহী।
+   - নিষিদ্ধ ব্যবধান: পরিবাহী ≈ ০, অর্ধপরিবাহী ≈ ১ eV, অন্তরক > ৫ eV।
 
    </blockquote>
    </details>
@@ -14273,27 +14273,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Leukaemia.** Cancer of the blood cells (and the bone marrow that makes them) is called leukaemia.
+   **সঠিক উত্তর: (ক) লিউকেমিয়া।** রক্তকণিকার (এবং যে অস্থিমজ্জা সেগুলো তৈরি করে, তার) ক্যান্সারকে বলা হয় লিউকেমিয়া।
 
-   *Cancer* is a disease in which cells grow and divide without control. In **leukaemia**, the bone marrow — the soft tissue inside bones where new blood cells are made — starts producing huge numbers of abnormal **white blood cells**. These faulty cells do not fight infection properly, and they crowd out healthy red cells and platelets. So the patient gets frequent infections, tiredness (from too few red cells) and easy bleeding (from too few platelets). The word comes from Greek *leukos* (white) + *haima* (blood).
+   *ক্যান্সার* এমন একটি রোগ, যাতে কোষ নিয়ন্ত্রণহীনভাবে বাড়ে ও বিভাজিত হয়। **লিউকেমিয়ায়** অস্থিমজ্জা — হাড়ের ভেতরের যে নরম কলায় নতুন রক্তকণিকা তৈরি হয় — বিপুলসংখ্যক অস্বাভাবিক **শ্বেত রক্তকণিকা** বানাতে শুরু করে। এই ত্রুটিপূর্ণ কোষগুলো ঠিকমতো সংক্রমণ প্রতিরোধ করতে পারে না, উল্টো সুস্থ লোহিত কণিকা ও অণুচক্রিকার জায়গা দখল করে ফেলে। ফলে রোগীর বারবার সংক্রমণ হয়, ক্লান্তি লাগে (লোহিত কণিকা কম বলে) এবং সহজেই রক্তক্ষরণ হয় (অণুচক্রিকা কম বলে)। শব্দটি এসেছে গ্রিক *লিউকোস* (সাদা) + *হাইমা* (রক্ত) থেকে।
 
-   **Why the other options are wrong:**
-   - (খ) Anaemia — a shortage of red blood cells or haemoglobin, often from iron deficiency; not a cancer.
-   - (গ) Blood clotting — the normal process that stops bleeding; platelets and vitamin K help it.
-   - (ঘ) Angina — chest pain caused by poor blood supply to the heart muscle.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) অ্যানিমিয়া — লোহিত রক্তকণিকা বা হিমোগ্লোবিনের ঘাটতি, প্রায়ই আয়রনের অভাবে হয়; এটি ক্যান্সার নয়।
+   - (গ) রক্ত জমাট বাঁধা — রক্তক্ষরণ থামানোর স্বাভাবিক প্রক্রিয়া; এতে অণুচক্রিকা ও ভিটামিন কে সাহায্য করে।
+   - (ঘ) অ্যানজাইনা — হৃৎপেশিতে রক্ত সরবরাহ কমে যাওয়ার কারণে বুকে ব্যথা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Disease / term | Affects |
+   | রোগ / পরিভাষা | যা আক্রান্ত হয় |
    |---|---|
-   | Leukaemia | Blood cells (blood cancer) |
-   | Anaemia | Too little haemoglobin / red cells |
-   | Haemophilia | Blood fails to clot (inherited) |
-   | Thalassaemia | Inherited defect of haemoglobin |
-   | Carcinoma | Cancer of skin / lining tissues |
-   | Sarcoma | Cancer of bone / muscle / connective tissue |
+   | লিউকেমিয়া | রক্তকণিকা (ব্লাড ক্যান্সার) |
+   | অ্যানিমিয়া | হিমোগ্লোবিন / লোহিত কণিকার স্বল্পতা |
+   | হিমোফিলিয়া | রক্ত জমাট বাঁধে না (বংশগত) |
+   | থ্যালাসেমিয়া | হিমোগ্লোবিনের বংশগত ত্রুটি |
+   | কার্সিনোমা | ত্বক / আবরণী কলার ক্যান্সার |
+   | সারকোমা | হাড় / পেশি / যোজক কলার ক্যান্সার |
 
-   - Leukaemia is often treated with chemotherapy and **bone marrow transplant**.
+   - লিউকেমিয়ার চিকিৎসায় প্রায়ই কেমোথেরাপি ও **অস্থিমজ্জা প্রতিস্থাপন** করা হয়।
 
    </blockquote>
    </details>
@@ -14311,20 +14311,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Reflection (pratiphalan).** An echo is a sound we hear again because the sound wave bounced back from a wall, hill or building — that bouncing back is *reflection of sound*.
+   **সঠিক উত্তর: (ক) প্রতিফলন।** প্রতিধ্বনি হলো সেই শব্দ, যা আমরা দ্বিতীয়বার শুনি, কারণ শব্দতরঙ্গ দেয়াল, পাহাড় বা ভবন থেকে ফিরে আসে — এই ফিরে আসাই *শব্দের প্রতিফলন*।
 
-   When you shout near a tall cliff, the sound wave travels to the cliff, hits its hard surface and comes back to your ear. If it returns late enough, your brain hears it as a second, separate sound. That second sound is the echo. Our ear keeps a sound in memory for about 0.1 second, so the reflected sound must arrive at least 0.1 s after the original. Sound travels about 340 m/s, so in 0.1 s it covers 34 m (going and coming back). That means the reflecting surface must be at least **about 17 m** away.
+   উঁচু কোনো খাড়া পাহাড়ের পাশে চিৎকার করলে শব্দতরঙ্গ পাহাড়ে গিয়ে তার শক্ত তলে ধাক্কা খেয়ে আপনার কানে ফিরে আসে। যথেষ্ট দেরিতে ফিরলে আপনার মস্তিষ্ক একে দ্বিতীয় একটি আলাদা শব্দ হিসেবে শোনে। সেই দ্বিতীয় শব্দই প্রতিধ্বনি। আমাদের কান প্রায় ০.১ সেকেন্ড পর্যন্ত কোনো শব্দ স্মৃতিতে ধরে রাখে, তাই প্রতিফলিত শব্দকে মূল শব্দের অন্তত ০.১ সেকেন্ড পরে পৌঁছাতে হবে। শব্দের গতি প্রায় ৩৪০ মি/সে, তাই ০.১ সেকেন্ডে এটি যায় ৩৪ মিটার (যাওয়া ও ফেরা মিলিয়ে)। অর্থাৎ প্রতিফলক তলটিকে অন্তত **প্রায় ১৭ মিটার** দূরে থাকতে হবে।
 
-   **Why the other options are wrong:**
-   - (খ) Refraction — bending of a wave when it passes from one medium to another; it does not send sound back.
-   - (গ) Superposition — adding of two waves at the same place; it causes interference, not echo.
-   - (ঘ) The fourth option is not a wave effect that returns sound.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) প্রতিসরণ — এক মাধ্যম থেকে অন্য মাধ্যমে যাওয়ার সময় তরঙ্গের বেঁকে যাওয়া; এতে শব্দ ফিরে আসে না।
+   - (গ) উপরিপাতন — একই স্থানে দুটি তরঙ্গের যোগ হওয়া; এতে ব্যতিচার হয়, প্রতিধ্বনি নয়।
+   - (ঘ) চতুর্থ অপশনটি এমন কোনো তরঙ্গ-প্রভাব নয়, যা শব্দকে ফিরিয়ে আনে।
 
-   **Remember for the exam:**
-   - Minimum distance for a clear echo: about 17 m (at 340 m/s).
-   - Echo is used in **SONAR** (finding sea depth), by **bats** and dolphins (echolocation) and in **ultrasound** scans.
-   - Repeated reflections that make sound linger in a hall = **reverberation**.
-   - Light also reflects; reflection of light gives us images in mirrors.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - স্পষ্ট প্রতিধ্বনির জন্য ন্যূনতম দূরত্ব: প্রায় ১৭ মিটার (৩৪০ মি/সে ধরে)।
+   - প্রতিধ্বনি কাজে লাগে **সোনার**-এ (সমুদ্রের গভীরতা নির্ণয়ে), **বাদুড়** ও ডলফিনের ক্ষেত্রে (ইকোলোকেশন) এবং **আলট্রাসাউন্ড** পরীক্ষায়।
+   - বারবার প্রতিফলনের ফলে হলঘরে শব্দ রয়ে যাওয়াকে বলে **অনুরণন (রিভার্বারেশন)**।
+   - আলোও প্রতিফলিত হয়; আলোর প্রতিফলনেই আয়নায় প্রতিবিম্ব দেখা যায়।
 
    </blockquote>
    </details>
@@ -14342,24 +14342,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Periscope.** A simple periscope is a tube with two **plane mirrors** (flat mirrors), one at each end, parallel to each other and tilted at 45° to the tube.
+   **সঠিক উত্তর: (ক) পেরিস্কোপ।** সরল পেরিস্কোপ হলো একটি নল, যার দুই প্রান্তে দুটি **সমতল দর্পণ** (সমান্তরালভাবে বসানো) থাকে এবং প্রতিটি নলের সঙ্গে ৪৫° কোণে হেলানো থাকে।
 
-   Light from an object enters the top opening, hits the first mirror at 45° and turns 90° down the tube. At the bottom it hits the second mirror and turns 90° again, into the viewer's eye. So you can see over a wall or, in a submarine, above the water surface while staying hidden. A plane mirror makes an image of the same size and does not magnify, which is exactly what a periscope needs.
+   বস্তু থেকে আসা আলো উপরের ফাঁক দিয়ে ঢুকে প্রথম দর্পণে ৪৫° কোণে পড়ে এবং ৯০° ঘুরে নল বেয়ে নিচে নামে। নিচে পৌঁছে দ্বিতীয় দর্পণে পড়ে আবার ৯০° ঘুরে দর্শকের চোখে যায়। ফলে দেয়ালের ওপাশ দেখা যায়, কিংবা সাবমেরিনে লুকিয়ে থেকেও পানির উপরের দৃশ্য দেখা যায়। সমতল দর্পণ সমান আকারের প্রতিবিম্ব তৈরি করে, বিবর্ধন করে না — পেরিস্কোপের ঠিক এটিই দরকার।
 
-   **Why the other options are wrong:**
-   - (খ) Telescope — uses lenses or a large **concave** mirror to collect light from far objects.
-   - (গ) Camera — uses a **convex lens** to form an image on a sensor or film.
-   - (ঘ) Microscope — uses **convex lenses** (objective and eyepiece) to magnify tiny objects.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) টেলিস্কোপ — দূরের বস্তু থেকে আলো সংগ্রহ করতে লেন্স বা বড় **অবতল** দর্পণ ব্যবহার করে।
+   - (গ) ক্যামেরা — সেন্সর বা ফিল্মে প্রতিবিম্ব গঠনে **উত্তল লেন্স** ব্যবহার করে।
+   - (ঘ) অণুবীক্ষণ যন্ত্র — ক্ষুদ্র বস্তুকে বিবর্ধিত করতে **উত্তল লেন্স** (অবজেকটিভ ও আইপিস) ব্যবহার করে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Mirror / lens | Common use |
+   | দর্পণ / লেন্স | প্রচলিত ব্যবহার |
    |---|---|
-   | Plane mirror | Periscope, kaleidoscope, looking glass |
-   | Concave mirror | Shaving/make-up mirror, torch and car headlight reflector, dentist's mirror, reflecting telescope |
-   | Convex mirror | Rear-view (side) mirror of vehicles — wide view |
-   | Convex lens | Camera, microscope, magnifying glass, correcting long sight |
-   | Concave lens | Correcting short sight (myopia) |
+   | সমতল দর্পণ | পেরিস্কোপ, ক্যালাইডোস্কোপ, সাধারণ আয়না |
+   | অবতল দর্পণ | দাড়ি কামানো/প্রসাধনের আয়না, টর্চ ও গাড়ির হেডলাইটের প্রতিফলক, দন্তচিকিৎসকের আয়না, প্রতিফলক টেলিস্কোপ |
+   | উত্তল দর্পণ | যানবাহনের পেছন দেখার (পাশের) আয়না — বিস্তৃত দৃশ্য দেয় |
+   | উত্তল লেন্স | ক্যামেরা, অণুবীক্ষণ যন্ত্র, আতশ কাচ, দূরদৃষ্টি সংশোধন |
+   | অবতল লেন্স | ক্ষীণদৃষ্টি (মায়োপিয়া) সংশোধন |
 
    </blockquote>
    </details>
