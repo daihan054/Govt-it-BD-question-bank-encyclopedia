@@ -8691,25 +8691,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Plato.** *The Republic* was written by the ancient Greek philosopher Plato, around 375 BC.
+   **সঠিক উত্তর: (খ) প্লেটো।** *দ্য রিপাবলিক* লিখেছেন প্রাচীন গ্রিক দার্শনিক প্লেটো, আনুমানিক খ্রিষ্টপূর্ব ৩৭৫ অব্দে।
 
-   The book is a *Socratic dialogue* — a conversation in which Plato's teacher **Socrates** is the main speaker. It asks one big question: **what is justice?** To answer it, Plato describes an *ideal state* (he calls it Kallipolis) ruled by **philosopher-kings** — wise rulers trained in philosophy. The book also contains the famous **Allegory of the Cave**, a story about people who mistake shadows for reality.
+   বইটি একটি *সক্রেটীয় সংলাপ*— এমন আলাপ, যেখানে প্লেটোর শিক্ষক **সক্রেটিস** প্রধান বক্তা। এতে একটি বড় প্রশ্ন তোলা হয়: **ন্যায়বিচার কী?** এর উত্তর দিতে গিয়ে প্লেটো এমন এক *আদর্শ রাষ্ট্রের* বর্ণনা দেন (যাকে তিনি বলেন ক্যালিপোলিস), যা শাসন করেন **দার্শনিক-রাজারা**— দর্শনে প্রশিক্ষিত প্রজ্ঞাবান শাসকেরা। বইটিতে আছে বিখ্যাত **গুহার রূপক**, যেখানে মানুষ ছায়াকেই বাস্তব বলে ভুল করে।
 
-   **Why the other options are wrong:**
-   - (ক) Aristotle — Plato's student; his main political book is *Politics*.
-   - (গ) Socrates — wrote nothing himself; he appears as a speaker in Plato's books.
-   - (ঘ) Homer — epic poet who wrote the *Iliad* and the *Odyssey*.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) অ্যারিস্টটল — প্লেটোর শিষ্য; তাঁর প্রধান রাজনৈতিক গ্রন্থ *পলিটিক্স*।
+   - (গ) সক্রেটিস — নিজে কিছুই লেখেননি; প্লেটোর বইয়ে তিনি বক্তা হিসেবে হাজির হন।
+   - (ঘ) হোমার — মহাকাব্যের কবি, লিখেছেন *ইলিয়াড* ও *ওডিসি*।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Thinker | Famous work |
+   | চিন্তাবিদ | বিখ্যাত রচনা |
    |---|---|
-   | Plato | *The Republic* |
-   | Aristotle | *Politics* (called the "father of political science") |
-   | Homer | *Iliad*, *Odyssey* |
-   | Machiavelli | *The Prince* |
+   | প্লেটো | *দ্য রিপাবলিক* |
+   | অ্যারিস্টটল | *পলিটিক্স* (তাঁকে বলা হয় “রাষ্ট্রবিজ্ঞানের জনক”) |
+   | হোমার | *ইলিয়াড*, *ওডিসি* |
+   | ম্যাকিয়াভেলি | *দ্য প্রিন্স* |
 
-   - Teacher–student chain: Socrates → Plato → Aristotle.
+   - শিক্ষক-শিষ্য পরম্পরা: সক্রেটিস → প্লেটো → অ্যারিস্টটল।
 
    </blockquote>
    </details>
@@ -8726,23 +8726,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Leonardo da Vinci.** *The Last Supper* was painted by the Italian Renaissance artist Leonardo da Vinci, around 1495–1498.
+   **সঠিক উত্তর: (গ) লিওনার্দো দা ভিঞ্চি।** *দ্য লাস্ট সাপার* এঁকেছেন ইতালীয় রেনেসাঁর শিল্পী লিওনার্দো দা ভিঞ্চি, আনুমানিক ১৪৯৫-১৪৯৮ সালে।
 
-   The painting shows Jesus at his last meal with his twelve apostles, at the moment he says one of them will betray him. It is a huge **mural** (a painting made directly on a wall) in the dining hall of the **Convent of Santa Maria delle Grazie in Milan, Italy**. It was ordered by **Ludovico Sforza**, the Duke of Milan. Leonardo did not use the normal *fresco* method (painting on wet plaster). He used tempera on a dry wall, so the paint began to flake off soon after.
+   ছবিটিতে দেখা যায় যিশুকে, তাঁর বারোজন শিষ্যের সঙ্গে শেষ ভোজে— ঠিক সেই মুহূর্তে, যখন তিনি বলছেন তাঁদেরই একজন তাঁর সঙ্গে বিশ্বাসঘাতকতা করবে। এটি একটি বিশাল **ম্যুরাল** (সরাসরি দেয়ালের ওপর আঁকা চিত্র), **ইতালির মিলানে সান্তা মারিয়া দেলে গ্রাৎসিয়ে কনভেন্টের** ভোজনকক্ষে। এটি আঁকার ফরমায়েশ দিয়েছিলেন মিলানের ডিউক **লুদোভিকো স্ফোর্ৎসা**। লিওনার্দো প্রচলিত *ফ্রেস্কো* পদ্ধতি (ভেজা প্লাস্টারের ওপর আঁকা) ব্যবহার করেননি। তিনি শুকনো দেয়ালে টেম্পেরা ব্যবহার করেন, ফলে অল্পদিনেই রং খসে পড়তে শুরু করে।
 
-   **Why the other options are wrong:**
-   - (ক) Pablo Picasso — 20th-century Spanish painter, known for *Guernica*.
-   - (খ) Michelangelo — painted the Sistine Chapel ceiling and carved *David*.
-   - (ঘ) Vincent van Gogh — Dutch painter of *The Starry Night*.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) পাবলো পিকাসো — বিংশ শতকের স্প্যানিশ চিত্রকর, *গ্যের্নিকা*-র জন্য পরিচিত।
+   - (খ) মাইকেলেঞ্জেলো — সিস্টিন চ্যাপেলের ছাদ এঁকেছেন এবং *ডেভিড* ভাস্কর্য গড়েছেন।
+   - (ঘ) ভিনসেন্ট ভ্যান গঘ — *দ্য স্টারি নাইট*-এর ডাচ চিত্রকর।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Artwork | Artist |
+   | শিল্পকর্ম | শিল্পী |
    |---|---|
-   | *The Last Supper*, *Mona Lisa* | Leonardo da Vinci |
-   | Sistine Chapel ceiling, *David* | Michelangelo |
-   | *Guernica* | Pablo Picasso |
-   | *The Starry Night*, *Sunflowers* | Vincent van Gogh |
+   | *দ্য লাস্ট সাপার*, *মোনালিসা* | লিওনার্দো দা ভিঞ্চি |
+   | সিস্টিন চ্যাপেলের ছাদ, *ডেভিড* | মাইকেলেঞ্জেলো |
+   | *গ্যের্নিকা* | পাবলো পিকাসো |
+   | *দ্য স্টারি নাইট*, *সানফ্লাওয়ার্স* | ভিনসেন্ট ভ্যান গঘ |
 
    </blockquote>
    </details>
@@ -8759,19 +8759,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Canberra.** Canberra is the capital city of Australia.
+   **সঠিক উত্তর: (c) ক্যানবেরা।** ক্যানবেরা অস্ট্রেলিয়ার রাজধানী শহর।
 
-   Canberra is a **planned city**, built on purpose to be the capital. In the early 1900s Sydney and Melbourne, the two biggest cities, both wanted to be the capital. As a compromise, a new city was built between them. Canberra was founded and named in **1913**, designed by the American architects **Walter Burley Griffin and Marion Mahony Griffin**. Melbourne served as the temporary seat of government until the Parliament moved to Canberra in **1927**. Canberra lies in the **Australian Capital Territory (ACT)**.
+   ক্যানবেরা একটি **পরিকল্পিত শহর**, রাজধানী হওয়ার জন্যই উদ্দেশ্যমূলকভাবে গড়ে তোলা। বিংশ শতকের গোড়ায় দুই বৃহত্তম শহর সিডনি ও মেলবোর্ন— দুটিই রাজধানী হতে চেয়েছিল। আপসের পথ হিসেবে দুইয়ের মাঝামাঝি একটি নতুন শহর গড়া হয়। ক্যানবেরা প্রতিষ্ঠিত ও নামকরণ হয় **১৯১৩** সালে, নকশা করেন মার্কিন স্থপতি **ওয়াল্টার বার্লি গ্রিফিন ও ম্যারিয়ন মাহোনি গ্রিফিন**। পার্লামেন্ট **১৯২৭** সালে ক্যানবেরায় সরে আসার আগ পর্যন্ত মেলবোর্ন ছিল সরকারের অস্থায়ী আসন। ক্যানবেরা অবস্থিত **অস্ট্রেলিয়ান ক্যাপিটাল টেরিটরি (এসিটি)**-তে।
 
-   **Why the other options are wrong:**
-   - (a) Sydney — Australia's best-known city, but not the capital.
-   - (b) Melbourne — was only the temporary seat of government (until 1927).
-   - (d) Perth — capital of the state of Western Australia, not of the country.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) সিডনি — অস্ট্রেলিয়ার সবচেয়ে পরিচিত শহর, তবে রাজধানী নয়।
+   - (b) মেলবোর্ন — কেবল সরকারের অস্থায়ী আসন ছিল (১৯২৭ পর্যন্ত)।
+   - (d) পার্থ — ওয়েস্টার্ন অস্ট্রেলিয়া অঙ্গরাজ্যের রাজধানী, দেশের নয়।
 
-   **Remember for the exam:**
-   - Planned capitals like Canberra: Brasília (Brazil), Abuja (Nigeria), Islamabad (Pakistan), Naypyidaw (Myanmar).
-   - Australia's currency: Australian dollar.
-   - Canberra's territory: Australian Capital Territory (ACT).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ক্যানবেরার মতো পরিকল্পিত রাজধানী: ব্রাসিলিয়া (ব্রাজিল), আবুজা (নাইজেরিয়া), ইসলামাবাদ (পাকিস্তান), নেপিদো (মিয়ানমার)।
+   - অস্ট্রেলিয়ার মুদ্রা: অস্ট্রেলীয় ডলার।
+   - ক্যানবেরার অঞ্চল: অস্ট্রেলিয়ান ক্যাপিটাল টেরিটরি (এসিটি)।
 
    </blockquote>
    </details>
@@ -8788,24 +8788,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Kathmandu.** The SAARC Secretariat is in Kathmandu, the capital of Nepal.
+   **সঠিক উত্তর: (c) কাঠমান্ডু।** সার্ক সচিবালয় নেপালের রাজধানী কাঠমান্ডুতে।
 
-   SAARC (South Asian Association for Regional Cooperation) is a group of eight South Asian countries that work together on trade, culture and development. SAARC itself was founded at the first summit in **Dhaka on 8 December 1985**. The *Secretariat* — the permanent office that runs its daily work — was set up later, in **Kathmandu on 16 January 1987**. Its first Secretary-General was **Abul Ahsan** of Bangladesh. The idea of SAARC was first put forward by Bangladesh's President Ziaur Rahman.
+   সার্ক (দক্ষিণ এশীয় আঞ্চলিক সহযোগিতা সংস্থা) দক্ষিণ এশিয়ার আটটি দেশের একটি জোট, যারা বাণিজ্য, সংস্কৃতি ও উন্নয়নে একসঙ্গে কাজ করে। সার্ক নিজে প্রতিষ্ঠিত হয় প্রথম শীর্ষ সম্মেলনে, **১৯৮৫ সালের ৮ ডিসেম্বর ঢাকায়**। আর *সচিবালয়*— যে স্থায়ী দপ্তর এর দৈনন্দিন কাজ চালায়— গঠিত হয় পরে, **১৯৮৭ সালের ১৬ জানুয়ারি কাঠমান্ডুতে**। এর প্রথম মহাসচিব ছিলেন বাংলাদেশের **আবুল আহসান**। সার্ক গঠনের ভাবনাটি প্রথম উত্থাপন করেন বাংলাদেশের রাষ্ট্রপতি জিয়াউর রহমান।
 
-   **Why the other options are wrong:**
-   - (a) Dhaka — SAARC was founded here, but the Secretariat is not here (Dhaka hosts the BIMSTEC Secretariat).
-   - (b) New Delhi — not the SAARC headquarters.
-   - (d) Colombo — not the SAARC headquarters.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ঢাকা — এখানেই সার্ক প্রতিষ্ঠিত হয়, কিন্তু সচিবালয় এখানে নয় (ঢাকায় আছে বিমসটেক সচিবালয়)।
+   - (b) নয়াদিল্লি — সার্কের সদর দপ্তর নয়।
+   - (d) কলম্বো — সার্কের সদর দপ্তর নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Founded | 8 December 1985, Dhaka |
-   | Secretariat | Kathmandu, Nepal (since 16 January 1987) |
-   | First Secretary-General | Abul Ahsan (Bangladesh) |
-   | Members (8) | Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka |
-   | Newest member | Afghanistan (2007) |
+   | প্রতিষ্ঠা | ৮ ডিসেম্বর ১৯৮৫, ঢাকা |
+   | সচিবালয় | কাঠমান্ডু, নেপাল (১৬ জানুয়ারি ১৯৮৭ থেকে) |
+   | প্রথম মহাসচিব | আবুল আহসান (বাংলাদেশ) |
+   | সদস্য (৮) | আফগানিস্তান, বাংলাদেশ, ভুটান, ভারত, মালদ্বীপ, নেপাল, পাকিস্তান, শ্রীলঙ্কা |
+   | সর্বশেষ সদস্য | আফগানিস্তান (২০০৭) |
 
    </blockquote>
    </details>
@@ -8822,26 +8822,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Washington D.C.** The World Bank's headquarters is in Washington, D.C., USA.
+   **সঠিক উত্তর: (b) ওয়াশিংটন ডি.সি.।** বিশ্বব্যাংকের সদর দপ্তর যুক্তরাষ্ট্রের ওয়াশিংটন, ডি.সি.-তে।
 
-   The World Bank lends money and gives advice to developing countries for projects like roads, schools and power plants. It was created at the **Bretton Woods Conference in July 1944**, together with the **IMF** (International Monetary Fund). These two are called the *Bretton Woods twins*, and **both are headquartered in Washington, D.C.** The World Bank Group has five parts: IBRD, IDA, IFC, MIGA and ICSID.
+   বিশ্বব্যাংক উন্নয়নশীল দেশগুলোকে সড়ক, বিদ্যালয় ও বিদ্যুৎকেন্দ্রের মতো প্রকল্পের জন্য ঋণ ও পরামর্শ দেয়। এটি গঠিত হয় **১৯৪৪ সালের জুলাইয়ে ব্রেটন উডস সম্মেলনে**, **আইএমএফ** (আন্তর্জাতিক মুদ্রা তহবিল)-এর সঙ্গে একসঙ্গে। এই দুটিকে বলা হয় *ব্রেটন উডস যমজ*, আর **দুটিরই সদর দপ্তর ওয়াশিংটন, ডি.সি.-তে**। বিশ্বব্যাংক গ্রুপের পাঁচটি অংশ: আইবিআরডি, আইডিএ, আইএফসি, মিগা ও আইসিএসআইডি।
 
-   **Why the other options are wrong:**
-   - (a) New York — headquarters of the United Nations, not the World Bank.
-   - (c) Geneva — hosts the WTO and WHO.
-   - (d) London — not the World Bank's headquarters.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) নিউইয়র্ক — জাতিসংঘের সদর দপ্তর, বিশ্বব্যাংকের নয়।
+   - (c) জেনেভা — এখানে আছে ডব্লিউটিও ও ডব্লিউএইচও।
+   - (d) লন্ডন — বিশ্বব্যাংকের সদর দপ্তর নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Organisation | Headquarters |
+   | সংস্থা | সদর দপ্তর |
    |---|---|
-   | World Bank | Washington, D.C. |
-   | IMF | Washington, D.C. |
-   | United Nations | New York |
-   | WTO | Geneva |
-   | Asian Development Bank | Manila |
+   | বিশ্বব্যাংক | ওয়াশিংটন, ডি.সি. |
+   | আইএমএফ | ওয়াশিংটন, ডি.সি. |
+   | জাতিসংঘ | নিউইয়র্ক |
+   | ডব্লিউটিও | জেনেভা |
+   | এশীয় উন্নয়ন ব্যাংক | ম্যানিলা |
 
-   - World Bank Group's five institutions: IBRD (1944), IFC (1956), IDA (1960), ICSID (1965), MIGA (1988).
+   - বিশ্বব্যাংক গ্রুপের পাঁচ প্রতিষ্ঠান: আইবিআরডি (১৯৪৪), আইএফসি (১৯৫৬), আইডিএ (১৯৬০), আইসিএসআইডি (১৯৬৫), মিগা (১৯৮৮)।
 
    </blockquote>
    </details>
@@ -8858,19 +8858,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) CPI.** Inflation is usually measured with the **Consumer Price Index (CPI)**.
+   **সঠিক উত্তর: (b) সিপিআই।** মূল্যস্ফীতি সাধারণত মাপা হয় **ভোক্তা মূল্যসূচক (সিপিআই)** দিয়ে।
 
-   *Inflation* means a general rise in prices over time, so the same money buys less. The CPI tracks the prices of a fixed **basket of goods and services** that ordinary households buy — food, rent, clothes, transport, medicine and so on. Each item gets a *weight* according to how much households spend on it. The index is set to **100 in a base year**. The **inflation rate** is the percentage change in the CPI, for example from one year to the next. In Bangladesh, the Bangladesh Bureau of Statistics (BBS) publishes the CPI and inflation figures.
+   *মূল্যস্ফীতি* মানে সময়ের সঙ্গে দামের সাধারণ বৃদ্ধি, ফলে একই টাকায় আগের চেয়ে কম পণ্য মেলে। সিপিআই সাধারণ পরিবারগুলো যেসব **পণ্য ও সেবার নির্দিষ্ট ঝুড়ি** কেনে, তার দাম অনুসরণ করে— খাদ্য, বাড়িভাড়া, পোশাক, পরিবহন, ওষুধ ইত্যাদি। পরিবারগুলো কোন পণ্যে কত খরচ করে, সে অনুযায়ী প্রতিটি পণ্যের একটি *ভার* (ওয়েট) থাকে। সূচকটিকে **ভিত্তিবছরে ১০০** ধরা হয়। **মূল্যস্ফীতির হার** হলো সিপিআইয়ের শতকরা পরিবর্তন, যেমন এক বছর থেকে পরের বছরে। বাংলাদেশে সিপিআই ও মূল্যস্ফীতির হিসাব প্রকাশ করে বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস)।
 
-   **Why the other options are wrong:**
-   - (a) GDP — measures the total value of goods and services a country produces, not price change.
-   - (c) FDI — Foreign Direct Investment, money invested by foreigners in a country's businesses.
-   - (d) HDI — Human Development Index, measures health, education and income (published by UNDP).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) জিডিপি — একটি দেশ যত পণ্য ও সেবা উৎপাদন করে, তার মোট মূল্য মাপে; দামের পরিবর্তন নয়।
+   - (c) এফডিআই — বিদেশি প্রত্যক্ষ বিনিয়োগ, অর্থাৎ কোনো দেশের ব্যবসায় বিদেশিদের বিনিয়োগ করা অর্থ।
+   - (d) এইচডিআই — মানব উন্নয়ন সূচক, যা স্বাস্থ্য, শিক্ষা ও আয় মাপে (প্রকাশ করে ইউএনডিপি)।
 
-   **Remember for the exam:**
-   - Inflation rate = $\frac{CPI_{now} - CPI_{before}}{CPI_{before}} \times 100$
-   - Other price measures: Wholesale Price Index (WPI), Producer Price Index (PPI), GDP deflator.
-   - Opposite of inflation: *deflation* (prices falling).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মূল্যস্ফীতির হার = $\frac{CPI_{now} - CPI_{before}}{CPI_{before}} \times 100$
+   - দাম মাপার অন্যান্য সূচক: পাইকারি মূল্যসূচক (ডব্লিউপিআই), উৎপাদক মূল্যসূচক (পিপিআই), জিডিপি ডিফ্লেটর।
+   - মূল্যস্ফীতির বিপরীত: *মূল্যসংকোচন* (দাম কমে যাওয়া)।
 
    </blockquote>
    </details>
