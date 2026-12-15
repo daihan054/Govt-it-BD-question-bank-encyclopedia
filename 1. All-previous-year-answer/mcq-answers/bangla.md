@@ -1529,26 +1529,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) নিঃস্ব.** 'কপর্দকহীন' means a person who does not have even a single *kaparda* (a cowrie shell once used as tiny money) — that is, someone completely penniless, 'নিঃস্ব'.
+   **সঠিক উত্তর: (খ) নিঃস্ব।** 'কপর্দকহীন' মানে এমন একজন মানুষ, যার একটি *কপর্দক*-ও (কড়ি, যা একসময় সামান্য মূল্যের মুদ্রা হিসেবে চলত) নেই — অর্থাৎ সম্পূর্ণ কপর্দকশূন্য, 'নিঃস্ব'।
 
-   The word is built as কপর্দক + হীন. 'কপর্দক' means a cowrie shell (কড়ি), the smallest unit of money in old Bengal, so it also means "a very small amount of money". The suffix 'হীন' means "without". So the whole word means "without even a cowrie", i.e. having nothing at all. A similar word is 'কপর্দকশূন্য'.
+   শব্দটির গঠন কপর্দক + হীন। 'কপর্দক' অর্থ কড়ি, প্রাচীন বাংলায় মুদ্রার ক্ষুদ্রতম একক, তাই এটি "অতি সামান্য পরিমাণ অর্থ"-ও বোঝায়। 'হীন' প্রত্যয়ের অর্থ "ছাড়া / বিহীন"। সব মিলিয়ে শব্দটির অর্থ দাঁড়ায় "একটি কড়িও নেই এমন", অর্থাৎ যার কিছুই নেই। কাছাকাছি আরেকটি শব্দ হলো 'কপর্দকশূন্য'।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) বোকা — means foolish; it is about intelligence, not wealth.
-   - (গ) অসহায় — means helpless, without support; a helpless person need not be penniless.
-   - (ঘ) মলিন — means dirty or faded/gloomy; it is about appearance or mood.
+   - (ক) বোকা — অর্থ নির্বোধ; এটি বুদ্ধি নিয়ে কথা বলে, সম্পদ নিয়ে নয়।
+   - (গ) অসহায় — অর্থ নিরুপায়, সহায়হীন; অসহায় মানুষ কপর্দকশূন্য না-ও হতে পারে।
+   - (ঘ) মলিন — অর্থ ময়লা বা বিবর্ণ/বিষণ্ণ; এটি চেহারা বা মেজাজ নিয়ে কথা বলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Meaning |
+   | শব্দ | অর্থ |
    |---|---|
-   | কপর্দকহীন / কপর্দকশূন্য | penniless (নিঃস্ব) |
-   | কপর্দক | cowrie (কড়ি), a tiny sum |
-   | নিঃস্ব | having nothing |
-   | দীন / দরিদ্র | poor |
-   | অকিঞ্চন | very poor, owning nothing |
-   | হতদরিদ্র | extremely poor |
+   | কপর্দকহীন / কপর্দকশূন্য | নিঃস্ব, কপর্দকশূন্য |
+   | কপর্দক | কড়ি, অতি সামান্য অর্থ |
+   | নিঃস্ব | যার কিছুই নেই |
+   | দীন / দরিদ্র | গরিব |
+   | অকিঞ্চন | অতি দরিদ্র, সম্পদহীন |
+   | হতদরিদ্র | চরম দরিদ্র |
 
    </blockquote>
    </details>
@@ -1565,16 +1565,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: গ) পূরণ.** ‘হরণ’ means taking something away; its opposite is ‘পূরণ’, which means filling up or adding.
+   **সঠিক উত্তর: গ) পূরণ।** ‘হরণ’ মানে কোনো কিছু কেড়ে নেওয়া; এর বিপরীত ‘পূরণ’, যার অর্থ ভরে দেওয়া বা যোগ করা।
 
-   The dictionary meaning of ‘হরণ’ is "carrying off, robbing, removing" (as in ‘সীতাহরণ’, ‘ক্লান্তি হরণ’). It also has a maths meaning: division (ভাগ). ‘পূরণ’ means "filling a gap, completing", and in maths it means multiplication (গুণ). So the two words form a fixed opposite pair, **হরণ-পূরণ** — one takes away, the other fills up.
+   অভিধানে ‘হরণ’-এর অর্থ "অপহরণ করা, কেড়ে নেওয়া, দূর করা" (যেমন ‘সীতাহরণ’, ‘ক্লান্তি হরণ’)। গণিতেও এর একটি অর্থ আছে: ভাগ। ‘পূরণ’ মানে "শূন্যস্থান ভরা, সম্পূর্ণ করা", আর গণিতে এর অর্থ গুণ। তাই শব্দ দুটি মিলে একটি নির্দিষ্ট বিপরীত জোড়া তৈরি করে, **হরণ-পূরণ** — একটি কেড়ে নেয়, অন্যটি ভরে দেয়।
 
-   Why the other options are wrong:
-   - ক) গ্রহণ — "taking / accepting"; it is close to ‘হরণ’ in sense, not opposite. Its own opposite is ‘বর্জন’.
-   - খ) মুক্ত — "free"; its opposite is ‘বদ্ধ’.
-   - ঘ) মরণ — "death"; its opposite is ‘জীবন’. It only rhymes with ‘হরণ’.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক) গ্রহণ — "নেওয়া / মেনে নেওয়া"; অর্থের দিক থেকে এটি ‘হরণ’-এর কাছাকাছি, বিপরীত নয়। এর নিজের বিপরীত শব্দ ‘বর্জন’।
+   - খ) মুক্ত — "স্বাধীন"; এর বিপরীত ‘বদ্ধ’।
+   - ঘ) মরণ — "মৃত্যু"; এর বিপরীত ‘জীবন’। ‘হরণ’-এর সঙ্গে এর কেবল মিল অন্ত্যমিলে।
 
-   **Remember for the exam** — common বিপরীত শব্দ pairs:
+   **পরীক্ষার জন্য মনে রাখুন** — পরিচিত বিপরীত শব্দের জোড়া:
 
    | শব্দ | বিপরীত |
    |---|---|
@@ -1602,19 +1602,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the options.** "Call it a day" means **আজকের মতো কাজ শেষ করা / কাজে ইতি টানা** — to stop working because enough has been done for now. None of the four printed options says this.
+   **সঠিক উত্তর: কোনো অপশনই নয়।** "Call it a day" মানে **আজকের মতো কাজ শেষ করা / কাজে ইতি টানা** — এখনকার মতো যথেষ্ট হয়েছে বলে কাজ বন্ধ করা। ছাপা চারটি অপশনের একটিও এই কথা বলে না।
 
-   "Call it a day" is an English **idiom** — a group of words whose meaning cannot be guessed from the single words. You say it when you decide to stop an activity, usually at the end of a working day: *"We have worked for ten hours; let's call it a day."* It can also mean to end something for good, such as retiring from a job. The word "call" here means "declare", not "shout for someone".
+   "Call it a day" একটি ইংরেজি **বাগ্‌ধারা (idiom)** — এমন একগুচ্ছ শব্দ, যার অর্থ আলাদা আলাদা শব্দ দেখে অনুমান করা যায় না। কোনো কাজ থামানোর সিদ্ধান্ত নিলে এটি বলা হয়, সাধারণত কর্মদিবসের শেষে: *"We have worked for ten hours; let's call it a day."* এটি কোনো কিছু চিরতরে শেষ করাও বোঝাতে পারে, যেমন চাকরি থেকে অবসর নেওয়া। এখানে "call" মানে "ঘোষণা করা", কাউকে "ডাকা" নয়।
 
-   Why each printed option is wrong:
-   - ক) একটি স্মরণীয় দিন — "a memorable day"; that idea is the idiom *a red-letter day*.
-   - খ) পুনরায় শুরু করা — "to start again"; this is almost the opposite.
-   - গ) কাউকে ডেকে আনা — "to call someone"; a word-by-word reading of "call", which is a trap.
-   - ঘ) দিনটি স্মরণীয় করে রাখা — "to make the day memorable"; again *red-letter day*, not this idiom.
+   ছাপা প্রতিটি অপশন কেন ভুল:
+   - ক) একটি স্মরণীয় দিন — "a memorable day"; ওই ভাবটি বোঝায় *a red-letter day* বাগ্‌ধারাটি।
+   - খ) পুনরায় শুরু করা — "to start again"; এটি প্রায় উল্টো কথা।
+   - গ) কাউকে ডেকে আনা — "to call someone"; "call"-এর আক্ষরিক পাঠ, যা একটি ফাঁদ।
+   - ঘ) দিনটি স্মরণীয় করে রাখা — "to make the day memorable"; এটিও *red-letter day*, এই বাগ্‌ধারা নয়।
 
-   **Remember for the exam** — idioms and phrasal verbs with *call* and *day*:
+   **পরীক্ষার জন্য মনে রাখুন** — *call* ও *day* দিয়ে গঠিত বাগ্‌ধারা ও phrasal verb:
 
-   | English | বাংলা অর্থ |
+   | ইংরেজি | বাংলা অর্থ |
    |---|---|
    | Call it a day | আজকের মতো কাজ শেষ করা |
    | Call off | বাতিল করা |
@@ -1639,20 +1639,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ) বুদ্ধি.** The main meaning of ‘মতি’ is intelligence or mind, so its synonym (সমার্থক শব্দ) is ‘বুদ্ধি’.
+   **সঠিক উত্তর: খ) বুদ্ধি।** ‘মতি’-র প্রধান অর্থ বুদ্ধি বা মন, তাই এর সমার্থক শব্দ ‘বুদ্ধি’।
 
-   A **সমার্থক শব্দ** is a word with the same meaning. The dictionary gives ‘মতি’ as "intelligence, intellect; mind; attention; inclination, desire". So ‘মতি’ and ‘বুদ্ধি’ share the core meaning. Phrases like ‘মতিভ্রম’ (loss of good sense) and ‘সুমতি / কুমতি’ (good / bad sense) show ‘মতি’ used for বুদ্ধি. (A different, unrelated ‘মতি’ — from ‘মোতি’ — means a pearl.)
+   **সমার্থক শব্দ** মানে একই অর্থবোধক শব্দ। অভিধানে ‘মতি’-র অর্থ দেওয়া আছে "বুদ্ধি, মেধা; মন; মনোযোগ; ঝোঁক, ইচ্ছা"। অর্থাৎ ‘মতি’ ও ‘বুদ্ধি’ মূল অর্থে অভিন্ন। ‘মতিভ্রম’ (সুবুদ্ধি লোপ) কিংবা ‘সুমতি / কুমতি’ (সুবুদ্ধি / কুবুদ্ধি) — এসব প্রয়োগেই ‘মতি’ বুদ্ধি অর্থে ব্যবহৃত হয়েছে। (সম্পূর্ণ আলাদা আরেকটি ‘মতি’ — ‘মোতি’ থেকে আসা — অর্থ মুক্তা।)
 
-   Why the other options are wrong:
-   - ক) মনন — the act of thinking or reflecting; it is an activity of the mind, not a synonym of ‘মতি’.
-   - গ) রুচি — taste or liking.
-   - ঘ) অহংকার — pride.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক) মনন — চিন্তা বা মনন করার ক্রিয়া; এটি মনের একটি কাজ, ‘মতি’-র সমার্থক নয়।
+   - গ) রুচি — অর্থ পছন্দ বা অভিরুচি।
+   - ঘ) অহংকার — অর্থ গর্ব।
 
-   **Remember for the exam:**
-   - বুদ্ধি: মতি, ধী, মেধা, প্রজ্ঞা, মনীষা, ধীশক্তি.
-   - মন: চিত্ত, অন্তর, হৃদয়, মানস.
-   - ইচ্ছা: অভিলাষ, বাসনা, স্পৃহা, আকাঙ্ক্ষা.
-   - মুক্তা: মোতি, মুক্তা.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বুদ্ধি: মতি, ধী, মেধা, প্রজ্ঞা, মনীষা, ধীশক্তি।
+   - মন: চিত্ত, অন্তর, হৃদয়, মানস।
+   - ইচ্ছা: অভিলাষ, বাসনা, স্পৃহা, আকাঙ্ক্ষা।
+   - মুক্তা: মোতি, মুক্তা।
 
    </blockquote>
    </details>
