@@ -4792,24 +4792,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) গীতাঞ্জলি.** The correct spelling has a long ঈ-কার in *গী* and a short ই-কার at the end: **গীতাঞ্জলি**.
+   **সঠিক উত্তর: (ক) গীতাঞ্জলি।** শুদ্ধ বানানে *গী*-তে দীর্ঘ ঈ-কার আর শেষে হ্রস্ব ই-কার: **গীতাঞ্জলি**।
 
-   The word is a compound of গীত (song) + অঞ্জলি (an offering made with cupped hands), so it means "an offering of songs". Each part keeps its own spelling:
+   শব্দটি গীত (গান) + অঞ্জলি (দুই হাতের কোষে ধরে দেওয়া অর্ঘ্য)-এর সমাসবদ্ধ রূপ, অর্থাৎ "গানের অর্ঘ্য"। প্রতিটি অংশ নিজের বানান অটুট রাখে:
 
-   - *গীত* has a long ঈ (from the root গৈ, to sing).
-   - *অঞ্জলি* ends with a short ই.
+   - *গীত*-এ দীর্ঘ ঈ (গৈ ধাতু থেকে, যার অর্থ গান করা)।
+   - *অঞ্জলি* শেষ হয় হ্রস্ব ই দিয়ে।
 
-   Joining them by sandhi (অ + অ = আ) gives গীত + অঞ্জলি = **গীতাঞ্জলি**. It is Rabindranath Tagore's famous book of poems; its English version (*Song Offerings*) won him the Nobel Prize in Literature in 1913.
+   সন্ধির নিয়মে (অ + অ = আ) দুটি জুড়লে হয় গীত + অঞ্জলি = **গীতাঞ্জলি**। এটি রবীন্দ্রনাথ ঠাকুরের বিখ্যাত কাব্যগ্রন্থ; এর ইংরেজি সংস্করণ (*Song Offerings*)-এর জন্যই তিনি ১৯১৩ সালে সাহিত্যে নোবেল পুরস্কার পান।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) গীতাঞ্জলী — the ending of অঞ্জলি is a short ই, not a long ঈ.
-   - (গ) গিতাঞ্জলি — গীত needs a long ঈ.
-   - (ঘ) গিতাঞ্জলী — both vowels are wrong.
+   - (খ) গীতাঞ্জলী — অঞ্জলি শব্দের শেষে হ্রস্ব ই, দীর্ঘ ঈ নয়।
+   - (গ) গিতাঞ্জলি — গীত-এ দীর্ঘ ঈ লাগবে।
+   - (ঘ) গিতাঞ্জলী — দুটি স্বরচিহ্নই ভুল।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Correct | Wrong |
+   | শুদ্ধ | অশুদ্ধ |
    |---|---|
    | গীতাঞ্জলি | গীতাঞ্জলী |
    | অঞ্জলি, পুষ্পাঞ্জলি | অঞ্জলী |
@@ -4832,19 +4832,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) চলাকালে.** "কাল" already means "time", so adding "সময়" (time) again repeats the same idea. The clean, correct form is **চলাকালে** (while it is going on).
+   **সঠিক উত্তর: (খ) চলাকালে।** "কাল" শব্দেই "সময়" বোঝানো হয়ে যায়, তাই সঙ্গে আবার "সময়" যোগ করলে একই ভাব দুবার আসে। পরিচ্ছন্ন ও শুদ্ধ রূপটি **চলাকালে** (চলার সময়ে)।
 
-   In "চলাকালীন সময়ে", the part *-কালীন* means "of the time", and *সময়ে* means "at the time". Saying "time" twice is a fault called **বাহুল্য দোষ** (redundancy, using extra words with the same meaning). Remove the repetition and you get "চলাকালে".
+   "চলাকালীন সময়ে"-তে *-কালীন* অংশের অর্থ "সময়ের", আর *সময়ে* অর্থ "সময়ে"। একই কথা দুবার বলাকে বলা হয় **বাহুল্য দোষ** (একই অর্থের বাড়তি শব্দ ব্যবহার)। পুনরুক্তিটি বাদ দিলেই পাওয়া যায় "চলাকালে"।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) চলাকালীন সময়ে — কাল and সময় repeat the same meaning.
-   - (c) চলাকালের সময়ে — the same repetition, written another way.
-   - (d) চলাকালীন সময় — still repeats "time", and it also lacks the needed case ending.
+   - (ক) চলাকালীন সময়ে — কাল ও সময় একই অর্থের পুনরাবৃত্তি।
+   - (গ) চলাকালের সময়ে — একই পুনরাবৃত্তি, কেবল অন্যভাবে লেখা।
+   - (ঘ) চলাকালীন সময় — এতেও "সময়" দুবার আসছে, তার ওপর প্রয়োজনীয় বিভক্তিটিও নেই।
 
-   **Remember for the exam:** *বাহুল্য দোষ* means using two words of the same meaning together. Drop one of them.
+   **পরীক্ষার জন্য মনে রাখুন:** *বাহুল্য দোষ* মানে একই অর্থের দুটি শব্দ একসঙ্গে ব্যবহার করা। এর একটি বাদ দিন।
 
-   | Wrong | Right |
+   | অশুদ্ধ | শুদ্ধ |
    |---|---|
    | চলাকালীন সময়ে | চলাকালে / চলার সময়ে |
    | সকল ছাত্রগণ | সকল ছাত্র / ছাত্রগণ |
@@ -4869,19 +4869,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) চলাকালে.** "কাল" and "সময়" both mean "time", so using them together is redundant. The correct form is **চলাকালে**.
+   **সঠিক উত্তর: (খ) চলাকালে।** "কাল" ও "সময়" — দুটিরই অর্থ সময়, তাই একসঙ্গে ব্যবহার করা বাহুল্য। শুদ্ধ রূপ **চলাকালে**।
 
-   In "চলাকালীন সময়ে", *-কালীন* already says "of the time", and *সময়ে* says "at the time" again. Using two words with the same meaning side by side is called **বাহুল্য দোষ** (the fault of redundancy). Dropping the extra word gives "চলাকালে", meaning "while it is going on".
+   "চলাকালীন সময়ে"-তে *-কালীন* অংশেই বলা হয়ে গেছে "সময়ের", আর *সময়ে* দিয়ে আবারও বলা হচ্ছে "সময়ে"। একই অর্থের দুটি শব্দ পাশাপাশি বসানোকে বলে **বাহুল্য দোষ**। বাড়তি শব্দটি বাদ দিলেই পাওয়া যায় "চলাকালে", যার অর্থ "চলার সময়ে"।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) চলাকালীন সময়ে — repeats "time".
-   - (গ) চলাকালের সময়ে — also repeats "time".
-   - (ঘ) চলাকালিন সময়ে — repeats "time", and the spelling is also wrong: *-কালীন* takes a long ঈ-কার.
+   - (ক) চলাকালীন সময়ে — "সময়" দুবার আসছে।
+   - (গ) চলাকালের সময়ে — এতেও "সময়" দুবার আসছে।
+   - (ঘ) চলাকালিন সময়ে — "সময়" দুবার আসছে, তার ওপর বানানও ভুল: *-কালীন*-এ দীর্ঘ ঈ-কার হবে।
 
-   **Remember for the exam:** *বাহুল্য দোষ* means using two words of the same meaning together. Drop one of them.
+   **পরীক্ষার জন্য মনে রাখুন:** *বাহুল্য দোষ* মানে একই অর্থের দুটি শব্দ একসঙ্গে ব্যবহার করা। এর একটি বাদ দিন।
 
-   | Wrong | Right |
+   | অশুদ্ধ | শুদ্ধ |
    |---|---|
    | চলাকালীন সময়ে | চলাকালে / চলার সময়ে |
    | সকল ছাত্রগণ | সকল ছাত্র / ছাত্রগণ |
@@ -4906,24 +4906,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) দ্বন্দ্ব.** The correct spelling has a ব-ফলা (্ব) both at the start and at the end: **দ্বন্দ্ব**, meaning "conflict" or "pair".
+   **সঠিক উত্তর: (গ) দ্বন্দ্ব।** শুদ্ধ বানানে শুরুতে ও শেষে — দুই জায়গাতেই ব-ফলা (্ব) থাকে: **দ্বন্দ্ব**, যার অর্থ "কলহ" বা "জোড়া"।
 
-   *ব-ফলা* is the small "্ব" sign that joins ব to the letter before it. The word comes from Sanskrit *দ্বন্দ্ব*, which literally means "a pair of two" (it is linked to দ্বি, two). So:
+   *ব-ফলা* হলো সেই ছোট "্ব" চিহ্নটি, যা আগের বর্ণের সঙ্গে ব-কে যুক্ত করে। শব্দটি এসেছে সংস্কৃত *দ্বন্দ্ব* থেকে, যার আক্ষরিক অর্থ "দুইয়ের জোড়া" (এটি দ্বি, অর্থাৎ দুই-এর সঙ্গে সম্পর্কিত)। সুতরাং:
 
-   - the first letter is দ্ব (দ + ব-ফলা),
-   - the last part is ন্দ্ব (ন + দ + ব-ফলা).
+   - প্রথম বর্ণটি দ্ব (দ + ব-ফলা),
+   - আর শেষ অংশটি ন্দ্ব (ন + দ + ব-ফলা)।
 
-   The same word is the name of a type of compound word in grammar, **দ্বন্দ্ব সমাস**, where both parts are equally important (মা-বাবা, ভাই-বোন).
+   ব্যাকরণে সমাসের একটি ধরনের নামও এই শব্দটি — **দ্বন্দ্ব সমাস**, যেখানে উভয় পদই সমান গুরুত্বপূর্ণ (মা-বাবা, ভাই-বোন)।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) দ্বন্দ — the final ব-ফলা is missing.
-   - (খ) দন্দ — both ব-ফলা are missing.
-   - (ঘ) দন্দ্ব — the first ব-ফলা is missing.
+   - (ক) দ্বন্দ — শেষের ব-ফলা অনুপস্থিত।
+   - (খ) দন্দ — দুটি ব-ফলাই অনুপস্থিত।
+   - (ঘ) দন্দ্ব — শুরুর ব-ফলা অনুপস্থিত।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Correct | Common mistake |
+   | শুদ্ধ | প্রচলিত ভুল |
    |---|---|
    | দ্বন্দ্ব | দ্বন্দ, দন্দ্ব |
    | উজ্জ্বল | উজ্বল |
@@ -4947,23 +4947,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) উপর্যুক্ত.** The word is formed by উপরি + উক্ত, and by sandhi the ই + উ becomes *যু*, giving **উপর্যুক্ত** (mentioned above).
+   **সঠিক উত্তর: (গ) উপর্যুক্ত।** শব্দটি গঠিত উপরি + উক্ত দিয়ে, আর সন্ধির নিয়মে ই + উ হয় *যু*, ফলে দাঁড়ায় **উপর্যুক্ত** (উপরে উল্লিখিত)।
 
-   *Sandhi* (সন্ধি) is the joining of sounds when two words meet. A vowel-sandhi rule says: if a word ending in ই or ঈ meets a word starting with a different vowel, the ই becomes য (shown as য-ফলা). Here:
+   *সন্ধি* হলো দুটি শব্দ মিলিত হওয়ার সময় ধ্বনির মিলন। স্বরসন্ধির একটি নিয়ম বলে: ই বা ঈ-কারান্ত শব্দের পরে ভিন্ন কোনো স্বরধ্বনি দিয়ে শুরু হওয়া শব্দ এলে ই হয়ে যায় য (যা য-ফলা রূপে দেখা যায়)। এখানে:
 
-   - উপরি + উক্ত → উপর্ + য + উক্ত → **উপর্যুক্ত**.
+   - উপরি + উক্ত → উপর্ + য + উক্ত → **উপর্যুক্ত**।
 
-   The form "উপরিউক্ত" (written without sandhi) is also accepted, but it is not among the options.
+   সন্ধি না করে লেখা "উপরিউক্ত" রূপটিও গ্রহণযোগ্য, তবে সেটি অপশনে নেই।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) উপরেউক্ত — there is no এ-কার in উপরি.
-   - (খ) উপরোক্ত — the most common mistake; ই + উ never becomes ও.
-   - (ঘ) উপরক্ত — the উক্ত part has been lost.
+   - (ক) উপরেউক্ত — উপরি শব্দে কোনো এ-কার নেই।
+   - (খ) উপরোক্ত — সবচেয়ে প্রচলিত ভুল; ই + উ কখনোই ও হয় না।
+   - (ঘ) উপরক্ত — উক্ত অংশটিই হারিয়ে গেছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Joined form | Parts |
+   | সন্ধিবদ্ধ রূপ | অংশ |
    |---|---|
    | উপর্যুক্ত | উপরি + উক্ত |
    | প্রত্যুত্তর | প্রতি + উত্তর |
@@ -4972,7 +4972,7 @@
    | ইত্যাদি | ইতি + আদি |
    | প্রত্যেক | প্রতি + এক |
 
-   - Rule: ই/ঈ + a different vowel → য-ফলা + that vowel.
+   - নিয়ম: ই/ঈ + ভিন্ন স্বরধ্বনি → য-ফলা + সেই স্বরধ্বনি।
 
    </blockquote>
    </details>
@@ -4989,25 +4989,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) জাত্যাভিমান, ব্রহ্মপুত্র, প্রবেশক.** Set (d) is the intended answer. ব্রহ্মপুত্র and প্রবেশক are correct, and the first word is meant to be **জাত্যভিমান**. Every other set has a clear mistake.
+   **সঠিক উত্তর: (ঘ) জাত্যাভিমান, ব্রহ্মপুত্র, প্রবেশক।** (ঘ) সেটটিই অভীষ্ট উত্তর। ব্রহ্মপুত্র ও প্রবেশক শুদ্ধ, আর প্রথম শব্দটির অভীষ্ট রূপ **জাত্যভিমান**। বাকি প্রতিটি সেটেই স্পষ্ট ভুল আছে।
 
-   A note on the printed form: by sandhi, জাতি + অভিমান gives **জাত্যভিমান**. The rule is ই + অ → য-ফলা + অ, the same as অতি + অন্ত = অত্যন্ত. The form printed here, "জাত্যাভিমান", has an extra আ-কার. This is most likely a slip made when the question was copied, because the other three sets contain real, well-known errors.
+   ছাপা রূপটি নিয়ে একটি কথা: সন্ধির নিয়মে জাতি + অভিমান হয় **জাত্যভিমান**। নিয়মটি হলো ই + অ → য-ফলা + অ, ঠিক যেমন অতি + অন্ত = অত্যন্ত। এখানে ছাপা রূপ "জাত্যাভিমান"-এ একটি বাড়তি আ-কার আছে। সম্ভবত প্রশ্নটি তুলে নেওয়ার সময় এই ভুলটি ঘটেছে, কারণ বাকি তিনটি সেটে রয়েছে বহুল পরিচিত প্রকৃত ভুল।
 
-   Check option (d):
+   (ঘ) অপশনটি যাচাই করুন:
 
-   - **জাত্যভিমান** — জাতি + অভিমান, pride in one's own group or caste.
-   - **ব্রহ্মপুত্র** — the river's name, written with হ্ম and ত্র.
-   - **প্রবেশক** — a correct তৎসম word (প্রবেশ + ক), meaning something that leads in or introduces.
+   - **জাত্যভিমান** — জাতি + অভিমান, অর্থাৎ নিজের জাতি বা গোষ্ঠী নিয়ে অহংকার।
+   - **ব্রহ্মপুত্র** — নদীটির নাম, হ্ম ও ত্র দিয়ে লেখা।
+   - **প্রবেশক** — শুদ্ধ তৎসম শব্দ (প্রবেশ + ক), অর্থ যা ভেতরে নিয়ে যায় বা ভূমিকা করিয়ে দেয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) রুগ্ন — the standard form is **রুগ্‌ণ** (with ণ), so this set fails.
-   - (b) ধরণ — the correct form is **ধরন** (type, manner). It is not a তৎসম word, so ণ-ত্ব বিধান does not apply and it takes dental ন.
-   - (c) দারুন, দৈন্যতা, বৈচিত্র — all three are wrong: **দারুণ**, **দৈন্য** (adding -তা is a suffix error) and **বৈচিত্র্য**.
+   - (ক) রুগ্ন — প্রমিত রূপ **রুগ্‌ণ** (ণ দিয়ে), তাই সেটটি বাদ পড়ে।
+   - (খ) ধরণ — শুদ্ধ রূপ **ধরন** (প্রকার, রকম)। এটি তৎসম শব্দ নয়, তাই এতে ণ-ত্ব বিধান খাটে না এবং দন্ত্য ন-ই বসে।
+   - (গ) দারুন, দৈন্যতা, বৈচিত্র — তিনটিই ভুল: শুদ্ধ রূপ **দারুণ**, **দৈন্য** (সঙ্গে -তা যোগ করা প্রত্যয়জনিত ভুল) ও **বৈচিত্র্য**।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Wrong | Right |
+   | অশুদ্ধ | শুদ্ধ |
    |---|---|
    | ধরণ | ধরন |
    | দারুন | দারুণ |
@@ -5017,8 +5017,8 @@
    | জাত্যাভিমান | জাত্যভিমান |
    | অত্যান্ত | অত্যন্ত |
 
-   - Sandhi: ই/ঈ + অ → য-ফলা + অ (জাতি + অভিমান = জাত্যভিমান); ই/ঈ + আ → য-ফলা + আ (ইতি + আদি = ইত্যাদি).
-   - ণ-ত্ব বিধান (rules for ণ) and ষ-ত্ব বিধান apply only to তৎসম words; native and foreign words like ধরন, পরন, কান use dental ন.
+   - সন্ধি: ই/ঈ + অ → য-ফলা + অ (জাতি + অভিমান = জাত্যভিমান); ই/ঈ + আ → য-ফলা + আ (ইতি + আদি = ইত্যাদি)।
+   - ণ-ত্ব বিধান ও ষ-ত্ব বিধান কেবল তৎসম শব্দেই প্রযোজ্য; ধরন, পরন, কান-এর মতো দেশি ও বিদেশি শব্দে দন্ত্য ন-ই বসে।
 
    </blockquote>
    </details>
@@ -5035,19 +5035,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) শাশ্বত.** The correct spelling is **শাশ্বত** (eternal, everlasting): শ in both places, with a ব-ফলা only on the second শ. Option (d) is printed exactly the same, so (b) and (d) are both the right word.
+   **সঠিক উত্তর: (খ) শাশ্বত।** শুদ্ধ বানান **শাশ্বত** (চিরন্তন, নিত্য): দুই জায়গাতেই শ, আর ব-ফলা কেবল দ্বিতীয় শ-এর সঙ্গে। (ঘ) অপশনটিও হুবহু একইভাবে ছাপা হয়েছে, তাই (খ) ও (ঘ) দুটিই শুদ্ধ শব্দ।
 
-   *ব-ফলা* is the small "্ব" sign that joins ব to the letter before it. In *শাশ্বত* the first syllable is plain *শা*, and the second is *শ্ব* (শ + ব-ফলা). The word comes from Sanskrit শশ্বৎ (always), so it uses তালব্য-শ throughout.
+   *ব-ফলা* হলো সেই ছোট "্ব" চিহ্নটি, যা আগের বর্ণের সঙ্গে ব-কে যুক্ত করে। *শাশ্বত* শব্দে প্রথম অক্ষরটি সাদামাটা *শা*, আর দ্বিতীয়টি *শ্ব* (শ + ব-ফলা)। শব্দটি এসেছে সংস্কৃত শশ্বৎ (সর্বদা) থেকে, তাই এতে সর্বত্র তালব্য-শ ব্যবহৃত হয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) সাম্বত — wrong letters: স in place of শ and ম্ব in place of শ্ব.
-   - (c) শ্বাশত — the ব-ফলা is put on the wrong শ.
-   - (d) শাশ্বত — printed identically to (b), so it is also correct as printed; the original paper probably had a misspelling here that was lost in transcription.
+   - (ক) সাম্বত — বর্ণই ভুল: শ-এর বদলে স আর শ্ব-এর বদলে ম্ব।
+   - (গ) শ্বাশত — ব-ফলাটি ভুল শ-এর সঙ্গে বসানো হয়েছে।
+   - (ঘ) শাশ্বত — (খ)-র সঙ্গে হুবহু একইভাবে ছাপা, তাই ছাপা অবস্থায় এটিও শুদ্ধ; মূল প্রশ্নপত্রে সম্ভবত এখানে কোনো ভুল বানান ছিল, যা লিপিবদ্ধ করার সময় হারিয়ে গেছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Correct | Wrong |
+   | শুদ্ধ | অশুদ্ধ |
    |---|---|
    | শাশ্বত | শ্বাশত, সাশ্বত |
    | শ্মশান | শ্বশান, শ্মসান |
@@ -5070,19 +5070,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সমীচীন.** The correct spelling has a long ঈ-কার in both places: স**মী**চী**ন**. It means "proper, fitting".
+   **সঠিক উত্তর: (ক) সমীচীন।** শুদ্ধ বানানে দুই জায়গাতেই দীর্ঘ ঈ-কার: স**মী**চী**ন**। এর অর্থ "যথাযথ, সংগত"।
 
-   *সমীচীন* is a তৎসম word (taken unchanged from Sanskrit). It is built from সম্যক + অঞ্চ, and its ending *-চীন* is the same ending we see in প্রাচীন (old) and অর্বাচীন (foolish, recent). That ending always has a long ঈ, and the মী also has a long ঈ.
+   *সমীচীন* একটি তৎসম শব্দ (সংস্কৃত থেকে অবিকৃতভাবে আসা)। এটি গঠিত সম্যক + অঞ্চ দিয়ে, আর এর শেষাংশ *-চীন* সেই একই শেষাংশ, যা আমরা দেখি প্রাচীন (পুরাতন) ও অর্বাচীন (নির্বোধ, নতুন) শব্দে। সেই শেষাংশে সবসময় দীর্ঘ ঈ থাকে, আর মী-তেও দীর্ঘ ঈ।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) সমীচিন — the last ঈ is written short.
-   - (গ) সমিচীন — the first ঈ is written short.
-   - (ঘ) সমিচিন — both are written short.
+   - (খ) সমীচিন — শেষের ঈ হ্রস্ব করে লেখা হয়েছে।
+   - (গ) সমিচীন — প্রথম ঈ হ্রস্ব করে লেখা হয়েছে।
+   - (ঘ) সমিচিন — দুটিই হ্রস্ব করে লেখা হয়েছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Correct | Wrong |
+   | শুদ্ধ | অশুদ্ধ |
    |---|---|
    | সমীচীন | সমীচিন, সমিচীন |
    | প্রাচীন | প্রাচিন |
@@ -5090,7 +5090,7 @@
    | নবীন | নবিন |
    | কালীন (চলাকালীন) | কালিন |
 
-   - Words ending in *-চীন / -ঈন* (meaning "belonging to") take a long ঈ: প্রাচীন, সমীচীন, অর্বাচীন, কুলীন, গ্রামীণ.
+   - *-চীন / -ঈন* দিয়ে শেষ হওয়া শব্দে ("সম্পর্কিত" অর্থে) দীর্ঘ ঈ বসে: প্রাচীন, সমীচীন, অর্বাচীন, কুলীন, গ্রামীণ।
 
    </blockquote>
    </details>
@@ -5107,24 +5107,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) লক্ষণ.** The correct spelling uses the retroflex *ণ* (মূর্ধন্য-ণ): **লক্ষণ** (sign, symptom). Option (c) is printed exactly the same, so it is also correct as printed.
+   **সঠিক উত্তর: (ক) লক্ষণ।** শুদ্ধ বানানে মূর্ধন্য-*ণ* ব্যবহৃত হয়: **লক্ষণ** (চিহ্ন, উপসর্গ)। (গ) অপশনটিও হুবহু একইভাবে ছাপা হয়েছে, তাই ছাপা অবস্থায় সেটিও শুদ্ধ।
 
-   The rule here is **ণ-ত্ব বিধান**, the rule for when to write ণ instead of ন in তৎসম words (words taken unchanged from Sanskrit). One of its main rules is: after ঋ, র, রেফ (র্) or ষ, the dental ন turns into ণ. The joined letter *ক্ষ* is ক + ষ, so it contains ষ. That is why the ন after ক্ষ becomes ণ: লক্ষণ, ক্ষণ, ক্ষীণ, শিক্ষণ.
+   এখানকার নিয়মটি হলো **ণ-ত্ব বিধান**, অর্থাৎ তৎসম শব্দে (সংস্কৃত থেকে অবিকৃতভাবে আসা শব্দে) কখন ন-এর বদলে ণ লিখতে হবে তার নিয়ম। এর একটি প্রধান নিয়ম: ঋ, র, রেফ (র্) বা ষ-এর পরে দন্ত্য ন হয়ে যায় ণ। যুক্তবর্ণ *ক্ষ* আসলে ক + ষ, অর্থাৎ এতে ষ আছে। সে কারণেই ক্ষ-এর পরের ন হয়ে যায় ণ: লক্ষণ, ক্ষণ, ক্ষীণ, শিক্ষণ।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) লক্ষন and (d) লক্ষন — dental ন after ক্ষ breaks the ণ-ত্ব rule. (b) and (d) are also printed identically.
-   - (c) লক্ষণ — printed the same as (a), so it is also right; the original paper probably had a different form here.
+   - (খ) লক্ষন ও (ঘ) লক্ষন — ক্ষ-এর পরে দন্ত্য ন বসানো ণ-ত্ব বিধান ভাঙে। (খ) ও (ঘ) আবার হুবহু একইভাবে ছাপা হয়েছে।
+   - (গ) লক্ষণ — (ক)-র সঙ্গে একইভাবে ছাপা, তাই এটিও শুদ্ধ; মূল প্রশ্নপত্রে সম্ভবত এখানে অন্য কোনো রূপ ছিল।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Examples |
+   | নিয়ম | উদাহরণ |
    |---|---|
-   | ঋ, র, রেফ, ষ (also in ক্ষ) + ন → ণ | ঋণ, বর্ণ, বিষ্ণু, লক্ষণ, তৃণ |
-   | ট-বর্গ (ট ঠ ড ঢ) joins with ণ | কণ্টক, কণ্ঠ, খণ্ড |
-   | some words have ণ by nature | বাণিজ্য, লবণ, গুণ, বীণা, পুণ্য |
-   | ত-বর্গ (ত থ দ ধ) joins with ন | অন্ত, গ্রন্থ, ক্রন্দন |
-   | non-তৎসম words keep ন | ধরন, পরন, কান, সোনা |
+   | ঋ, র, রেফ, ষ (ক্ষ-এর ভেতরের ষ-সহ) + ন → ণ | ঋণ, বর্ণ, বিষ্ণু, লক্ষণ, তৃণ |
+   | ট-বর্গের (ট ঠ ড ঢ) সঙ্গে ণ যুক্ত হয় | কণ্টক, কণ্ঠ, খণ্ড |
+   | কিছু শব্দে ণ স্বভাবতই থাকে | বাণিজ্য, লবণ, গুণ, বীণা, পুণ্য |
+   | ত-বর্গের (ত থ দ ধ) সঙ্গে ন যুক্ত হয় | অন্ত, গ্রন্থ, ক্রন্দন |
+   | অ-তৎসম শব্দে ন অটুট থাকে | ধরন, পরন, কান, সোনা |
 
    </blockquote>
    </details>
@@ -5141,19 +5141,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সমীচীন.** The word has two long ঈ-কার: one on *মী* and one on *চী*. It means "proper" or "fitting".
+   **সঠিক উত্তর: (ক) সমীচীন।** শব্দটিতে দুটি দীর্ঘ ঈ-কার আছে: একটি *মী*-তে আর একটি *চী*-তে। এর অর্থ "যথাযথ" বা "সংগত"।
 
-   *সমীচীন* is a তৎসম word, which means it came unchanged from Sanskrit, so its spelling follows Sanskrit. Its ending *-চীন* is the same as in প্রাচীন and অর্বাচীন, and that ending always takes a long ঈ. The vowel on *মী* is long as well.
+   *সমীচীন* একটি তৎসম শব্দ, অর্থাৎ সংস্কৃত থেকে অবিকৃতভাবে আসা, তাই এর বানানও সংস্কৃতের নিয়ম মেনে চলে। এর শেষাংশ *-চীন* ঠিক সেটিই, যা আছে প্রাচীন ও অর্বাচীন শব্দে, আর সেই শেষাংশে সবসময় দীর্ঘ ঈ বসে। *মী*-র স্বরচিহ্নটিও দীর্ঘ।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) সমিচীন — the first vowel is short.
-   - (গ) সমীচিন — the second vowel is short.
-   - (ঘ) সমিচিন — both vowels are short.
+   - (খ) সমিচীন — প্রথম স্বরচিহ্নটি হ্রস্ব।
+   - (গ) সমীচিন — দ্বিতীয় স্বরচিহ্নটি হ্রস্ব।
+   - (ঘ) সমিচিন — দুটি স্বরচিহ্নই হ্রস্ব।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Correct | Wrong |
+   | শুদ্ধ | অশুদ্ধ |
    |---|---|
    | সমীচীন | সমীচিন, সমিচীন |
    | প্রাচীন | প্রাচিন |
@@ -5161,7 +5161,7 @@
    | নবীন | নবিন |
    | কালীন (চলাকালীন) | কালিন |
 
-   - Words ending in *-চীন / -ঈন* (meaning "belonging to") take a long ঈ: প্রাচীন, সমীচীন, অর্বাচীন, কুলীন, গ্রামীণ.
+   - *-চীন / -ঈন* দিয়ে শেষ হওয়া শব্দে ("সম্পর্কিত" অর্থে) দীর্ঘ ঈ বসে: প্রাচীন, সমীচীন, অর্বাচীন, কুলীন, গ্রামীণ।
 
    </blockquote>
    </details>
@@ -5178,18 +5178,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) আষাঢ়.** The third month of the Bangla calendar is spelled **আষাঢ়**, with a retroflex ষ and ঢ় (ঢ with a dot). Option (ঘ) is printed exactly the same, so it is also the right word as printed.
+   **সঠিক উত্তর: (গ) আষাঢ়।** বাংলা সনের তৃতীয় মাসের শুদ্ধ বানান **আষাঢ়** — মূর্ধন্য ষ এবং ঢ় (ঢ-এর নিচে বিন্দু) দিয়ে। (ঘ) অপশনটিও হুবহু একইভাবে ছাপা হয়েছে, তাই ছাপা অবস্থায় সেটিও শুদ্ধ শব্দ।
 
-   *আষাঢ়* is one of the words that have ষ by nature, not by a rule; grammar books list it as a fixed ষ-word under ষ-ত্ব বিধান (the rules for using ষ in Sanskrit-origin words). It also ends in ঢ় (the dotted ঢ), not ড় or র.
+   *আষাঢ়* সেইসব শব্দের একটি, যেগুলোতে ষ থাকে স্বভাবতই, কোনো নিয়মের কারণে নয়; ব্যাকরণ বইয়ে ষ-ত্ব বিধানের (সংস্কৃতমূলক শব্দে ষ ব্যবহারের নিয়ম) অধীনে একে নির্দিষ্ট ষ-শব্দ হিসেবেই তালিকাভুক্ত করা হয়েছে। আবার শব্দটির শেষে থাকে ঢ় (বিন্দুযুক্ত ঢ), ড় বা র নয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) আশার and (খ) আসার — these are different, real words (of hope / of coming), not the month name, and they use শ/স and র.
-   - (ঘ) আষাঢ় — printed identically to (গ), so it is also correct as printed; the original paper probably had a misspelling such as আষাড় here.
+   - (ক) আশার ও (খ) আসার — এগুলো ভিন্ন ভিন্ন প্রকৃত শব্দ (আশার / আসার), মাসের নাম নয়, আর এতে শ/স ও র ব্যবহৃত হয়েছে।
+   - (ঘ) আষাঢ় — (গ)-র সঙ্গে হুবহু একইভাবে ছাপা, তাই ছাপা অবস্থায় এটিও শুদ্ধ; মূল প্রশ্নপত্রে সম্ভবত এখানে আষাড়-জাতীয় কোনো ভুল বানান ছিল।
 
-   **Remember for the exam:** the twelve Bangla months and their spellings.
+   **পরীক্ষার জন্য মনে রাখুন:** বাংলা বারো মাসের নাম ও তাদের বানান।
 
-   | Season | Months |
+   | ঋতু | মাস |
    |---|---|
    | গ্রীষ্ম | বৈশাখ, জ্যৈষ্ঠ |
    | বর্ষা | আষাঢ়, শ্রাবণ |
@@ -5198,7 +5198,7 @@
    | শীত | পৌষ, মাঘ |
    | বসন্ত | ফাল্গুন, চৈত্র |
 
-   - Spelling traps: জ্যৈষ্ঠ (জ্য + ৈ + ষ্ঠ), শ্রাবণ (ণ), অগ্রহায়ণ (ণ), ফাল্গুন (ন).
+   - বানানের ফাঁদ: জ্যৈষ্ঠ (জ্য + ৈ + ষ্ঠ), শ্রাবণ (ণ), অগ্রহায়ণ (ণ), ফাল্গুন (ন)।
 
    </blockquote>
    </details>
@@ -5217,28 +5217,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) জীবনানন্দ.** জীবনানন্দ = *জীবনের আনন্দ* (the joy of life). The possessive ending "-এর" of the first word drops, and the meaning rests on the second word (আনন্দ), so it is a ষষ্ঠী তৎপুরুষ compound.
+   **সঠিক উত্তর: (ঘ) জীবনানন্দ।** জীবনানন্দ = *জীবনের আনন্দ*। প্রথম পদের ষষ্ঠী বিভক্তি "-এর" লোপ পেয়েছে আর অর্থের ভার পড়েছে পরপদের (আনন্দ) ওপর, তাই এটি ষষ্ঠী তৎপুরুষ সমাস।
 
-   In a **তৎপুরুষ** compound, the case ending (বিভক্তি) of the first word is dropped and the second word carries the main meaning. Its name comes from the case that was dropped. Here the dropped ending is "-এর", the possessive (ষষ্ঠী) case, so it is **ষষ্ঠী তৎপুরুষ**. Similar examples: রাজপুত্র (রাজার পুত্র), দীনবন্ধু (দীনের বন্ধু).
+   **তৎপুরুষ** সমাসে পূর্বপদের বিভক্তি লোপ পায় এবং পরপদই মূল অর্থ বহন করে। যে বিভক্তি লোপ পায়, তার নামেই সমাসটির নামকরণ হয়। এখানে লোপ পেয়েছে "-এর", অর্থাৎ ষষ্ঠী বিভক্তি, তাই এটি **ষষ্ঠী তৎপুরুষ**। অনুরূপ উদাহরণ: রাজপুত্র (রাজার পুত্র), দীনবন্ধু (দীনের বন্ধু)।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) বি-ভাত — not a standard compound as printed; it is most likely a copying slip for **ঘি-ভাত** (ঘি মাখানো ভাত), where the middle word মাখানো drops out. That is a **মধ্যপদলোপী কর্মধারয়**, not a তৎপুরুষ.
-   - (b) গমনাগমন — গমন ও আগমন (going and coming); both parts are equal, so it is **দ্বন্দ্ব**.
-   - (c) তেমাথা — তিন মাথার সমাহার (a meeting of three roads); a number + noun meaning a group, so it is **দ্বিগু**.
+   - (ক) বি-ভাত — ছাপা অবস্থায় এটি প্রমিত কোনো সমাসবদ্ধ শব্দ নয়; সম্ভবত এটি **ঘি-ভাত** (ঘি মাখানো ভাত)-এর লিপিকরণজনিত ভুল, যেখানে মধ্যপদ "মাখানো" লোপ পেয়েছে। সেটি **মধ্যপদলোপী কর্মধারয়**, তৎপুরুষ নয়।
+   - (খ) গমনাগমন — গমন ও আগমন; উভয় পদই সমান গুরুত্বপূর্ণ, তাই এটি **দ্বন্দ্ব**।
+   - (গ) তেমাথা — তিন মাথার সমাহার; সংখ্যাবাচক পদ + বিশেষ্য মিলে সমাহার বোঝাচ্ছে, তাই এটি **দ্বিগু**।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | সমাস | Which word is important | Example and its expansion (ব্যাসবাক্য) |
+   | সমাস | কোন পদ প্রধান | উদাহরণ ও তার ব্যাসবাক্য |
    |---|---|---|
-   | দ্বন্দ্ব | both words equally | মা-বাবা (মা ও বাবা), গমনাগমন (গমন ও আগমন) |
-   | কর্মধারয় | the second word; the first describes it | নীলপদ্ম (নীল যে পদ্ম) |
-   | তৎপুরুষ | the second word; the case ending of the first is dropped | জীবনানন্দ (জীবনের আনন্দ), দিবানিদ্রা |
-   | দ্বিগু | a number + a noun, meaning a group | সপ্তাহ (সপ্ত অহের সমাহার), তেমাথা, ত্রিভুজ |
-   | বহুব্রীহি | neither word; a third thing is meant | হাভাতে (হা ভাত যার), নীলকণ্ঠ |
-   | অব্যয়ীভাব | the first word, an indeclinable (অব্যয়) | উপকূল (কূলের সমীপে), প্রতিদিন |
+   | দ্বন্দ্ব | উভয় পদই সমান | মা-বাবা (মা ও বাবা), গমনাগমন (গমন ও আগমন) |
+   | কর্মধারয় | পরপদ; পূর্বপদ তাকে বিশেষিত করে | নীলপদ্ম (নীল যে পদ্ম) |
+   | তৎপুরুষ | পরপদ; পূর্বপদের বিভক্তি লোপ পায় | জীবনানন্দ (জীবনের আনন্দ), দিবানিদ্রা |
+   | দ্বিগু | সংখ্যাবাচক পদ + বিশেষ্য, সমাহার অর্থে | সপ্তাহ (সপ্ত অহের সমাহার), তেমাথা, ত্রিভুজ |
+   | বহুব্রীহি | কোনো পদই নয়; তৃতীয় আরেকটি অর্থ বোঝায় | হাভাতে (হা ভাত যার), নীলকণ্ঠ |
+   | অব্যয়ীভাব | পূর্বপদ, অর্থাৎ অব্যয়টি | উপকূল (কূলের সমীপে), প্রতিদিন |
 
-   - Kinds of কর্মধারয়: উপমান (ভ্রমরকৃষ্ণ, তুষারশুভ্র), উপমিত (মুখচন্দ্র, পুরুষসিংহ), রূপক (বিষাদসিন্ধু), মধ্যপদলোপী (সিংহাসন = সিংহ চিহ্নিত আসন).
+   - কর্মধারয়ের প্রকারভেদ: উপমান (ভ্রমরকৃষ্ণ, তুষারশুভ্র), উপমিত (মুখচন্দ্র, পুরুষসিংহ), রূপক (বিষাদসিন্ধু), মধ্যপদলোপী (সিংহাসন = সিংহ চিহ্নিত আসন)।
 
    </blockquote>
    </details>
