@@ -18094,19 +18094,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Michael Phelps.** The American swimmer Michael Phelps won **8 gold medals** at the 2008 Beijing Olympics, the most ever won by one athlete at a single Games.
+   **সঠিক উত্তর: a) মাইকেল ফেলপস।** মার্কিন সাঁতারু মাইকেল ফেলপস ২০০৮ সালের বেইজিং অলিম্পিকে **৮টি স্বর্ণপদক** জেতেন, যা একক কোনো আসরে একজন ক্রীড়াবিদের জেতা সর্বোচ্চ।
 
-   Before 2008, the record was 7 gold medals at one Games, set by swimmer Mark Spitz (USA) at Munich 1972. Phelps broke it in Beijing. Over his career, across four Olympics, he won **28 Olympic medals, 23 of them gold** – both all-time records.
+   ২০০৮ সালের আগে এক আসরে সর্বোচ্চ ৭টি স্বর্ণপদকের রেকর্ড ছিল সাঁতারু মার্ক স্পিৎজের (যুক্তরাষ্ট্র), ১৯৭২ সালের মিউনিখ অলিম্পিকে। বেইজিংয়ে ফেলপস সেটি ভেঙে দেন। চারটি অলিম্পিকজুড়ে ক্যারিয়ারে তিনি জিতেছেন **২৮টি অলিম্পিক পদক, যার ২৩টি স্বর্ণ** — দুটিই সর্বকালের রেকর্ড।
 
-   **Why the other options are wrong:**
-   - **b) Usain Bolt** – the Jamaican sprinter won 3 golds at a single Games at most; 8 golds in his whole career.
-   - **c) Simone Biles** – an American gymnast with many medals, but never 8 golds at one Games.
-   - **d) Larisa Latynina** – a Soviet gymnast famous for her large total of Olympic medals across several Games, not for golds at one Games.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **b) উসাইন বোল্ট** – এই জ্যামাইকান স্প্রিন্টার এক আসরে সর্বোচ্চ ৩টি স্বর্ণ জিতেছেন; পুরো ক্যারিয়ারে ৮টি।
+   - **c) সিমোন বাইলস** – বহু পদকজয়ী মার্কিন জিমন্যাস্ট, তবে এক আসরে ৮টি স্বর্ণ কখনো জেতেননি।
+   - **d) লারিসা লাতিনিনা** – সোভিয়েত জিমন্যাস্ট, কয়েকটি আসর মিলিয়ে বিপুলসংখ্যক অলিম্পিক পদকের জন্য বিখ্যাত, এক আসরের স্বর্ণের জন্য নয়।
 
-   **Remember for the exam:**
-   - Most golds at one Olympics: Michael Phelps, 8 (Beijing 2008).
-   - Previous record: Mark Spitz, 7 (Munich 1972).
-   - Most Olympic medals overall: Michael Phelps, 28 (23 gold).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - এক অলিম্পিকে সর্বোচ্চ স্বর্ণ: মাইকেল ফেলপস, ৮টি (বেইজিং ২০০৮)।
+   - আগের রেকর্ড: মার্ক স্পিৎজ, ৭টি (মিউনিখ ১৯৭২)।
+   - সব মিলিয়ে সর্বোচ্চ অলিম্পিক পদক: মাইকেল ফেলপস, ২৮টি (২৩টি স্বর্ণ)।
 
    </blockquote>
    </details>
@@ -18123,21 +18123,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Shirin Akhtar.** Shirin Akhter of the Bangladesh Navy won the women's 100 m sprint at the National Athletics Championship, becoming the country's fastest woman again.
+   **সঠিক উত্তর: (d) শিরিন আক্তার।** বাংলাদেশ নৌবাহিনীর শিরিন আক্তার জাতীয় অ্যাথলেটিকস চ্যাম্পিয়নশিপে নারীদের ১০০ মিটার স্প্রিন্টে জিতে আবারও দেশের দ্রুততম মানবী হন।
 
-   A *sprint* is a short, fast race; the winner of the 100 m at the national meet is called the "fastest man" or "fastest woman" of the country. Shirin Akhter has dominated this event for well over a decade. She won it at the **44th National Athletics Championship (January 2021)** in 11.8 seconds, and again at the **47th Championship (February 2024)**, when Imranur Rahman won the men's race.
+   *স্প্রিন্ট* হলো স্বল্প দূরত্বের দ্রুত দৌড়; জাতীয় আসরে ১০০ মিটারের বিজয়ীকে দেশের “দ্রুততম মানব” বা “দ্রুততম মানবী” বলা হয়। শিরিন আক্তার এক দশকেরও বেশি সময় ধরে এই ইভেন্টে রাজত্ব করছেন। তিনি **৪৪তম জাতীয় অ্যাথলেটিকস চ্যাম্পিয়নশিপে (জানুয়ারি ২০২১)** ১১.৮ সেকেন্ড সময় নিয়ে জেতেন, আবার জেতেন **৪৭তম চ্যাম্পিয়নশিপেও (ফেব্রুয়ারি ২০২৪)**, যে আসরে পুরুষদের দৌড়ে জেতেন ইমরানুর রহমান।
 
-   Note: the question mixes up the edition and the date. The 44th championship was held in January 2021, and the 2024 meet was the 47th, held in February. Shirin won both, so the answer is the same.
+   লক্ষণীয়: প্রশ্নে আসরের ক্রম ও তারিখ গুলিয়ে ফেলা হয়েছে। ৪৪তম চ্যাম্পিয়নশিপ হয়েছিল ২০২১ সালের জানুয়ারিতে, আর ২০২৪ সালের ফেব্রুয়ারির আসরটি ছিল ৪৭তম। শিরিন দুটিতেই জিতেছেন, তাই উত্তর একই থাকে।
 
-   **Why the other options are wrong:**
-   - **(a) Tahmina Rahman**, **(b) Sonia Akhtar**, **(c) Sharifa Khatun** – none of them won the women's 100 m at these championships.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) তাহমিনা রহমান**, **(b) সোনিয়া আক্তার**, **(c) শরীফা খাতুন** – এই চ্যাম্পিয়নশিপগুলোয় নারীদের ১০০ মিটারে তাঁদের কেউই জেতেননি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Championship | Fastest woman | Fastest man |
+   | চ্যাম্পিয়নশিপ | দ্রুততম মানবী | দ্রুততম মানব |
    |---|---|---|
-   | 44th (Jan 2021) | Shirin Akhter | Mohammad Ismail Hossain |
-   | 47th (Feb 2024) | Shirin Akhter | Imranur Rahman |
+   | ৪৪তম (জানুয়ারি ২০২১) | শিরিন আক্তার | মোহাম্মদ ইসমাইল হোসেন |
+   | ৪৭তম (ফেব্রুয়ারি ২০২৪) | শিরিন আক্তার | ইমরানুর রহমান |
 
    </blockquote>
    </details>
@@ -18154,19 +18154,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Karim Benzema.** The French striker Karim Benzema of Real Madrid won the 2022 Ballon d'Or.
+   **সঠিক উত্তর: (c) করিম বেনজেমা।** রিয়াল মাদ্রিদের ফরাসি স্ট্রাইকার করিম বেনজেমা ২০২২ সালের ব্যালন ডি’অর জেতেন।
 
-   The *Ballon d'Or* ("Golden Ball" in French) is the most famous yearly award for the best football player in the world, given by the magazine *France Football*. The 2022 ceremony was held on **17 October 2022** in Paris. Benzema won it after a season in which he led Real Madrid to the Spanish league and UEFA Champions League titles. Sadio Mané came second and Kevin De Bruyne third.
+   *ব্যালন ডি’অর* (ফরাসিতে “সোনার বল”) হলো বিশ্বের সেরা ফুটবলারকে দেওয়া সবচেয়ে বিখ্যাত বার্ষিক পুরস্কার, যা দেয় *ফ্রান্স ফুটবল* সাময়িকী। ২০২২ সালের অনুষ্ঠানটি হয় প্যারিসে, **১৭ অক্টোবর ২০২২** তারিখে। যে মৌসুমে বেনজেমা রিয়াল মাদ্রিদকে স্প্যানিশ লিগ ও উয়েফা চ্যাম্পিয়নস লিগের শিরোপা এনে দেন, তারপরই তিনি এটি জেতেন। দ্বিতীয় হন সাদিও মানে ও তৃতীয় হন কেভিন ডি ব্রুইনা।
 
-   **Why the other options are wrong:**
-   - **(a) Lionel Messi** – has won the award many times, but not in 2022.
-   - **(b) Kylian Mbappé** – did not win in 2022 (he won the Golden Boot at the 2022 World Cup instead).
-   - **(d) Ronaldo** – did not win in 2022.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) লিওনেল মেসি** – বহুবার এই পুরস্কার জিতেছেন, তবে ২০২২ সালে নয়।
+   - **(b) কিলিয়ান এমবাপ্পে** – ২০২২ সালে জেতেননি (বরং ২০২২ বিশ্বকাপে গোল্ডেন বুট জেতেন)।
+   - **(d) রোনালদো** – ২০২২ সালে জেতেননি।
 
-   **Remember for the exam:**
-   - 2022 men's Ballon d'Or: Karim Benzema (Real Madrid); runner-up Sadio Mané; third Kevin De Bruyne.
-   - 2022 women's Ballon d'Or: Alexia Putellas (Barcelona).
-   - Do not mix it up with the 2022 World Cup awards: Golden Ball (best player) – Messi; Golden Boot (top scorer) – Mbappé.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ২০২২ সালের পুরুষ ব্যালন ডি’অর: করিম বেনজেমা (রিয়াল মাদ্রিদ); রানার্সআপ সাদিও মানে; তৃতীয় কেভিন ডি ব্রুইনা।
+   - ২০২২ সালের নারী ব্যালন ডি’অর: আলেক্সিয়া পুতেয়াস (বার্সেলোনা)।
+   - ২০২২ বিশ্বকাপের পুরস্কারের সঙ্গে গুলিয়ে ফেলবেন না: গোল্ডেন বল (সেরা খেলোয়াড়) – মেসি; গোল্ডেন বুট (সর্বোচ্চ গোলদাতা) – এমবাপ্পে।
 
    </blockquote>
    </details>
@@ -18184,21 +18184,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Shakib al hasan.** At the time of this exam (2022), Bangladesh's Shakib Al Hasan was the leading wicket-taker in men's T20 Internationals.
+   **সঠিক উত্তর: (c) সাকিব আল হাসান।** এই পরীক্ষার সময় (২০২২) পুরুষদের টি-টোয়েন্টি আন্তর্জাতিকে সর্বোচ্চ উইকেটশিকারি ছিলেন বাংলাদেশের সাকিব আল হাসান।
 
-   A *T20 International (T20I)* is a 20-overs-per-side match between two national teams. Shakib went past Sri Lanka's Lasith Malinga (107 wickets) at the 2021 T20 World Cup and stayed on top until New Zealand's Tim Southee overtook him in **October 2022**, during the 2022 T20 World Cup. After that the record changed hands between the two a few times, so the answer depends on the date. For this 2022 exam, held before October, the answer is Shakib.
+   *টি-টোয়েন্টি আন্তর্জাতিক (T20I)* হলো দুই জাতীয় দলের মধ্যে প্রতি ইনিংসে ২০ ওভারের ম্যাচ। ২০২১ সালের টি-টোয়েন্টি বিশ্বকাপে সাকিব শ্রীলঙ্কার লাসিথ মালিঙ্গাকে (১০৭ উইকেট) ছাড়িয়ে যান এবং শীর্ষে থাকেন, যতক্ষণ না **২০২২ সালের অক্টোবরে**, ২০২২ টি-টোয়েন্টি বিশ্বকাপ চলাকালে, নিউজিল্যান্ডের টিম সাউদি তাঁকে ছাড়িয়ে যান। এরপর রেকর্ডটি দুজনের মধ্যে কয়েকবার হাতবদল হয়, তাই উত্তর নির্ভর করে তারিখের ওপর। অক্টোবরের আগে অনুষ্ঠিত ২০২২ সালের এই পরীক্ষার জন্য উত্তর সাকিব।
 
-   The question says only "T20". If it meant all T20 cricket including franchise leagues, the leader would be someone not listed (West Indies' Dwayne Bravo), so the question clearly means T20Is.
+   প্রশ্নে কেবল “টি-টোয়েন্টি” বলা হয়েছে। ফ্র্যাঞ্চাইজি লিগসহ সব ধরনের টি-টোয়েন্টি বোঝানো হলে শীর্ষে থাকতেন তালিকার বাইরের একজন (ওয়েস্ট ইন্ডিজের ডোয়াইন ব্রাভো), তাই প্রশ্নে স্পষ্টতই টি-টোয়েন্টি আন্তর্জাতিকই বোঝানো হয়েছে।
 
-   **Why the other options are wrong:**
-   - **(a) Rashid khan** – a top T20 bowler, but behind Shakib in T20Is in 2022.
-   - **(b) TG southee** – took the top spot only in October 2022, after this exam.
-   - **(d) SL Malinga** – had the record (107) until Shakib passed him in 2021.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) রশিদ খান** – টি-টোয়েন্টির শীর্ষ বোলারদের একজন, তবে ২০২২ সালে টি-টোয়েন্টি আন্তর্জাতিকে সাকিবের পেছনে ছিলেন।
+   - **(b) টিম সাউদি** – শীর্ষস্থান পান ২০২২ সালের অক্টোবরে, অর্থাৎ এই পরীক্ষার পরে।
+   - **(d) লাসিথ মালিঙ্গা** – ২০২১ সালে সাকিব তাঁকে ছাড়িয়ে যাওয়ার আগে রেকর্ডটি (১০৭) তাঁরই ছিল।
 
-   **Remember for the exam:**
-   - Shakib Al Hasan was the first men's T20I player to reach 1,000 runs and 100 wickets (August 2021, vs Australia).
-   - Record holders over time: Malinga → Shakib (2021) → Southee (October 2022).
-   - For "most wickets" questions, always check the exam date.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - পুরুষদের টি-টোয়েন্টি আন্তর্জাতিকে ১,০০০ রান ও ১০০ উইকেটের ডাবল প্রথম পূর্ণ করেন সাকিব আল হাসান (আগস্ট ২০২১, অস্ট্রেলিয়ার বিপক্ষে)।
+   - সময়ের সঙ্গে রেকর্ডধারী: মালিঙ্গা → সাকিব (২০২১) → সাউদি (অক্টোবর ২০২২)।
+   - “সর্বোচ্চ উইকেট” প্রশ্নে সবসময় পরীক্ষার তারিখ মিলিয়ে নিন।
 
    </blockquote>
    </details>
@@ -18209,18 +18209,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 8 titles.** Roger Federer won the Wimbledon men's singles title **eight times**, a record for a man.
+   **সঠিক উত্তর: ৮টি শিরোপা।** রজার ফেদেরার উইম্বলডনের পুরুষ এককের শিরোপা জিতেছেন **আটবার**, যা পুরুষদের মধ্যে রেকর্ড।
 
-   *Wimbledon* is the oldest tennis tournament in the world, played on grass in London. It is one of the four *Grand Slam* tournaments, along with the Australian Open, the French Open and the US Open. The Swiss player Federer won his first Wimbledon title in 2003 and his eighth, a record, in **2017**. In total he won **20** Grand Slam singles titles.
+   *উইম্বলডন* বিশ্বের প্রাচীনতম টেনিস টুর্নামেন্ট, যা লন্ডনে ঘাসের কোর্টে অনুষ্ঠিত হয়। অস্ট্রেলিয়ান ওপেন, ফ্রেঞ্চ ওপেন ও ইউএস ওপেনের সঙ্গে এটি চারটি *গ্র্যান্ড স্ল্যামের* একটি। সুইস খেলোয়াড় ফেদেরার প্রথম উইম্বলডন শিরোপা জেতেন ২০০৩ সালে, আর রেকর্ড গড়া অষ্টম শিরোপা জেতেন **২০১৭** সালে। সব মিলিয়ে তিনি জিতেছেন **২০টি** গ্র্যান্ড স্ল্যাম একক শিরোপা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | তথ্য | বিবরণ |
    |---|---|
-   | Federer's Wimbledon singles titles | 8 (men's record) |
-   | Year of 8th title | 2017 |
-   | Federer's Grand Slam singles titles | 20 |
-   | Wimbledon surface | Grass |
+   | ফেদেরারের উইম্বলডন একক শিরোপা | ৮টি (পুরুষদের রেকর্ড) |
+   | অষ্টম শিরোপার বছর | ২০১৭ |
+   | ফেদেরারের গ্র্যান্ড স্ল্যাম একক শিরোপা | ২০টি |
+   | উইম্বলডনের কোর্ট | ঘাস |
 
    </blockquote>
    </details>
@@ -18231,16 +18231,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Australia.** The ICC Men's T20 World Cup 2022 was held in **Australia**, from 16 October to 13 November 2022.
+   **সঠিক উত্তর: অস্ট্রেলিয়া।** আইসিসি পুরুষ টি-টোয়েন্টি বিশ্বকাপ ২০২২ অনুষ্ঠিত হয় **অস্ট্রেলিয়ায়**, ১৬ অক্টোবর থেকে ১৩ নভেম্বর ২০২২ পর্যন্ত।
 
-   The *T20 World Cup* is the ICC's world championship for Twenty20 cricket, where each side bats for 20 overs. In the 2022 final, **England beat Pakistan by five wickets** to win their second T20 World Cup title. England's Sam Curran was named both Player of the Final and Player of the Tournament.
+   *টি-টোয়েন্টি বিশ্বকাপ* হলো টোয়েন্টি২০ ক্রিকেটে আইসিসির বিশ্ব চ্যাম্পিয়নশিপ, যেখানে প্রতিটি দল ২০ ওভার করে ব্যাট করে। ২০২২ সালের ফাইনালে **ইংল্যান্ড পাকিস্তানকে পাঁচ উইকেটে হারিয়ে** দ্বিতীয়বারের মতো টি-টোয়েন্টি বিশ্বকাপ শিরোপা জেতে। ইংল্যান্ডের স্যাম কারেন ফাইনালসেরা ও টুর্নামেন্টসেরা — দুটি পুরস্কারই জেতেন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Edition | Host | Winner | Runner-up | Player of the Tournament |
+   | আসর | আয়োজক | বিজয়ী | রানার্সআপ | টুর্নামেন্টসেরা |
    |---|---|---|---|---|
-   | 2021 | UAE and Oman (BCCI official host) | Australia | New Zealand | David Warner |
-   | 2022 | Australia | England | Pakistan | Sam Curran |
+   | ২০২১ | সংযুক্ত আরব আমিরাত ও ওমান (আনুষ্ঠানিক আয়োজক বিসিসিআই) | অস্ট্রেলিয়া | নিউজিল্যান্ড | ডেভিড ওয়ার্নার |
+   | ২০২২ | অস্ট্রেলিয়া | ইংল্যান্ড | পাকিস্তান | স্যাম কারেন |
 
    </blockquote>
    </details>
