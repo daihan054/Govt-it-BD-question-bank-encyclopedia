@@ -2387,26 +2387,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 3 and 1.** Adding the two equations gives $2x = 6$, so $x = 3$; then $y = 1$.
+   **সঠিক উত্তর: (ক) ৩ ও ১।** সমীকরণ দুটি যোগ করলে পাই $2x = 6$, তাই $x = 3$; এরপর $y = 1$।
 
-   **Working (elimination)**
+   **সমাধান (অপনয়ন)**
 
-   - Step 1: Add: $(x - y) + (x + y) = 2 + 4 \Rightarrow 2x = 6 \Rightarrow x = 3$
-   - Step 2: Put $x = 3$ into $x + y = 4$: $y = 1$
+   - ধাপ ১: যোগ করুন: $(x - y) + (x + y) = 2 + 4 \Rightarrow 2x = 6 \Rightarrow x = 3$
+   - ধাপ ২: $x + y = 4$-এ $x = 3$ বসান: $y = 1$
 
-   Check: $3 - 1 = 2$ and $3 + 1 = 4$. Both correct.
+   যাচাই: $3 - 1 = 2$ এবং $3 + 1 = 4$। দুটিই ঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) 4 and 3: $4 - 3 = 1 \ne 2$.
-   - (গ) 5 and 1: $5 - 1 = 4 \ne 2$.
-   - (ঘ) −1 and −3: $-1 - (-3) = 2$ works, but $-1 + (-3) = -4 \ne 4$.
+   - (খ) ৪ ও ৩: $4 - 3 = 1 \ne 2$।
+   - (গ) ৫ ও ১: $5 - 1 = 4 \ne 2$।
+   - (ঘ) −১ ও −৩: $-1 - (-3) = 2$ মিলে যায় বটে, কিন্তু $-1 + (-3) = -4 \ne 4$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - If $x + y = S$ and $x - y = D$, then $x = \frac{S + D}{2}$ and $y = \frac{S - D}{2}$. Here $x = \frac{4 + 2}{2} = 3$, $y = \frac{4 - 2}{2} = 1$.
-   - A pair $a_1x + b_1y = c_1$, $a_2x + b_2y = c_2$ has one unique solution when $\frac{a_1}{a_2} \ne \frac{b_1}{b_2}$.
-   - In MCQs, an option must satisfy **both** equations; checking only one is a common trap (see option (ঘ)).
+   - $x + y = S$ ও $x - y = D$ হলে $x = \frac{S + D}{2}$ এবং $y = \frac{S - D}{2}$। এখানে $x = \frac{4 + 2}{2} = 3$, $y = \frac{4 - 2}{2} = 1$।
+   - $a_1x + b_1y = c_1$, $a_2x + b_2y = c_2$ জোড়ার একটিমাত্র অনন্য সমাধান থাকে যখন $\frac{a_1}{a_2} \ne \frac{b_1}{b_2}$।
+   - বহুনির্বাচনিতে অপশনটিকে **দুটি** সমীকরণই মেটাতে হবে; কেবল একটি মিলিয়ে দেখা প্রচলিত একটি ফাঁদ ((ঘ) অপশনটি দেখুন)।
 
    </blockquote>
    </details>
@@ -2423,35 +2423,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 1.001.** First multiply 0.1 by 0.01, then add 1.
+   **সঠিক উত্তর: (খ) ১.০০১।** প্রথমে ০.১-কে ০.০১ দিয়ে গুণ করুন, তারপর ১ যোগ করুন।
 
-   **Step 1: Multiply the decimals.** To multiply decimals, multiply the numbers as if there were no decimal point, then count the decimal places.
+   **ধাপ ১: দশমিক সংখ্যা দুটি গুণ করুন।** দশমিক গুণ করতে হলে দশমিক বিন্দু নেই ধরে সংখ্যা দুটি গুণ করুন, তারপর দশমিক ঘর গুনে নিন।
 
-   - 1 × 1 = 1
-   - 0.1 has **1** decimal place and 0.01 has **2**. Total = 3 places.
-   - So 0.1 × 0.01 = **0.001**
+   - ১ × ১ = ১
+   - ০.১-এ দশমিক ঘর **১**টি আর ০.০১-এ **২**টি। মোট = ৩ ঘর।
+   - তাই ০.১ × ০.০১ = **০.০০১**
 
-   **Step 2: Add 1.** 0.001 + 1 = **1.001**
+   **ধাপ ২: ১ যোগ করুন।** ০.০০১ + ১ = **১.০০১**
 
-   Remember the order of operations (BODMAS): multiplication is done **before** addition. So we do not add 0.01 + 1 first.
+   গাণিতিক ক্রিয়ার ক্রম (BODMAS) মনে রাখুন: যোগের **আগে** গুণ করতে হয়। তাই আমরা আগে ০.০১ + ১ করি না।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) 1.01 — this uses 0.01 as the product, which is wrong (0.1 × 0.01 is not 0.01).
-   - (গ) 2.01 — this looks like adding instead of multiplying.
-   - (ঘ) 0.001 — this is only the product; the "+ 1" was forgotten.
+   - (ক) ১.০১ — এখানে গুণফল ধরা হয়েছে ০.০১, যা ভুল (০.১ × ০.০১ মানে ০.০১ নয়)।
+   - (গ) ২.০১ — দেখে মনে হয় গুণের বদলে যোগ করা হয়েছে।
+   - (ঘ) ০.০০১ — এটি কেবল গুণফল; “+ ১” অংশটি বাদ পড়ে গেছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Product | Decimal places | Result |
+   | গুণ | দশমিক ঘর | ফল |
    |---|---|---|
-   | 0.1 × 0.1 | 1 + 1 = 2 | 0.01 |
-   | 0.1 × 0.01 | 1 + 2 = 3 | 0.001 |
-   | 0.01 × 0.01 | 2 + 2 = 4 | 0.0001 |
-   | 0.2 × 0.03 | 1 + 2 = 3 | 0.006 |
+   | ০.১ × ০.১ | ১ + ১ = ২ | ০.০১ |
+   | ০.১ × ০.০১ | ১ + ২ = ৩ | ০.০০১ |
+   | ০.০১ × ০.০১ | ২ + ২ = ৪ | ০.০০০১ |
+   | ০.২ × ০.০৩ | ১ + ২ = ৩ | ০.০০৬ |
 
-   - Dividing works the other way: 0.1 ÷ 0.01 = 10.
-   - BODMAS: Brackets, Orders (powers), Division/Multiplication, Addition/Subtraction.
+   - ভাগের বেলায় ব্যাপারটি উল্টো: ০.১ ÷ ০.০১ = ১০।
+   - BODMAS: বন্ধনী, ঘাত, ভাগ/গুণ, যোগ/বিয়োগ।
 
    </blockquote>
    </details>
@@ -2468,32 +2468,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 2, 1.** From x/y = 2 we get x = 2y. Putting this in the first equation gives y = 1 and x = 2.
+   **সঠিক উত্তর: (c) ২, ১।** x/y = 2 থেকে পাই x = 2y। এটি প্রথম সমীকরণে বসালে পাই y = 1 এবং x = 2।
 
-   This is a pair of *simultaneous equations* (two equations that must both be true at the same time). The easiest way is **substitution**: turn one equation into "x = something", then put it into the other.
+   এটি হলো একজোড়া *যুগপৎ সমীকরণ* (দুটি সমীকরণ, যাদের একই সঙ্গে সত্য হতে হবে)। সবচেয়ে সহজ উপায় হলো **প্রতিস্থাপন**: একটি সমীকরণকে “x = অমুক” আকারে এনে অন্যটিতে বসানো।
 
-   Step 1: x/y = 2, so x = 2y.
+   ধাপ ১: x/y = 2, তাই x = 2y।
 
-   Step 2: Put x = 2y into x + 2y = 4:
+   ধাপ ২: x + 2y = 4-এ x = 2y বসান:
 
    $2y + 2y = 4 \Rightarrow 4y = 4 \Rightarrow y = 1$
 
-   Step 3: x = 2y = 2 × 1 = **2**.
+   ধাপ ৩: x = 2y = 2 × 1 = **2**।
 
-   **Check:** x + 2y = 2 + 2 = 4 ✓ and x/y = 2/1 = 2 ✓.
+   **যাচাই:** x + 2y = 2 + 2 = 4 ✓ এবং x/y = 2/1 = 2 ✓।
 
-   **Why the other options are wrong** (options give x first, then y):
+   **বাকি অপশনগুলো কেন ভুল** (অপশনে আগে x, পরে y দেওয়া):
 
-   - (a) x = 1, y = 2 → 1 + 4 = 5 ≠ 4, and 1/2 ≠ 2. The values are swapped.
-   - (b) x = 1, y = 1 → 1 + 2 = 3 ≠ 4.
-   - (d) x = 2, y = 2 → 2 + 4 = 6 ≠ 4, and 2/2 = 1 ≠ 2.
+   - (a) x = 1, y = 2 → 1 + 4 = 5 ≠ 4, আর 1/2 ≠ 2। মান দুটি উল্টে গেছে।
+   - (b) x = 1, y = 1 → 1 + 2 = 3 ≠ 4।
+   - (d) x = 2, y = 2 → 2 + 4 = 6 ≠ 4, আর 2/2 = 1 ≠ 2।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - In an MCQ, the fastest method is often to **put each option into both equations** and see which one fits.
-   - Substitution: make one variable the subject, then replace it.
-   - Elimination: add or subtract the equations so one variable cancels.
-   - A ratio like x/y = 2 always means x = 2y (x is double y).
+   - বহুনির্বাচনিতে দ্রুততম উপায় প্রায়ই হলো **প্রতিটি অপশন দুটি সমীকরণেই বসিয়ে** দেখা কোনটি মেলে।
+   - প্রতিস্থাপন: একটি চলককে বিষয় বানিয়ে তার জায়গায় বসিয়ে দিন।
+   - অপনয়ন: সমীকরণ দুটি যোগ বা বিয়োগ করুন যাতে একটি চলক কেটে যায়।
+   - x/y = 2-এর মতো অনুপাত মানে সবসময় x = 2y (x হলো y-এর দ্বিগুণ)।
 
    </blockquote>
    </details>
@@ -2510,28 +2510,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) x − 1.** Putting x = 1 into the polynomial gives 0, so by the factor theorem (x − 1) is a factor.
+   **সঠিক উত্তর: (b) x − 1।** বহুপদীতে x = 1 বসালে মান ০ হয়, তাই উৎপাদক উপপাদ্য অনুসারে (x − 1) একটি উৎপাদক।
 
-   **Factor theorem:** for a polynomial f(x), the expression (x − a) is a factor **if and only if** f(a) = 0. So to test (x − 1) we put x = 1; to test (x + 2) we put x = −2, and so on.
+   **উৎপাদক উপপাদ্য:** কোনো বহুপদী f(x)-এর ক্ষেত্রে (x − a) উৎপাদক হবে **ঠিক তখনই, যখন** f(a) = 0। তাই (x − 1) পরীক্ষা করতে x = 1 বসাই; (x + 2) পরীক্ষা করতে x = −2 বসাই, ইত্যাদি।
 
-   Let f(x) = $2x^4 - 5x^3 + 6x^2 - 5x + 2$.
+   ধরুন f(x) = $2x^4 - 5x^3 + 6x^2 - 5x + 2$।
 
-   - f(1) = 2 − 5 + 6 − 5 + 2 = **0** → (x − 1) **is** a factor.
+   - f(1) = 2 − 5 + 6 − 5 + 2 = **0** → (x − 1) একটি উৎপাদক **হ্যাঁ**।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) x + 1 → f(−1) = 2 + 5 + 6 + 5 + 2 = 20 ≠ 0.
-   - (c) x + 2 → f(−2) = 32 + 40 + 24 + 10 + 2 = 108 ≠ 0.
-   - (d) x − 4 → f(4) = 512 − 320 + 96 − 20 + 2 = 270 ≠ 0.
+   - (a) x + 1 → f(−1) = 2 + 5 + 6 + 5 + 2 = 20 ≠ 0।
+   - (c) x + 2 → f(−2) = 32 + 40 + 24 + 10 + 2 = 108 ≠ 0।
+   - (d) x − 4 → f(4) = 512 − 320 + 96 − 20 + 2 = 270 ≠ 0।
 
-   In fact, $2x^4 - 5x^3 + 6x^2 - 5x + 2 = (x-1)^2(2x^2 - x + 2)$, so (x − 1) appears twice.
+   আসলে $2x^4 - 5x^3 + 6x^2 - 5x + 2 = (x-1)^2(2x^2 - x + 2)$, অর্থাৎ (x − 1) দুবার আছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - **Shortcut for (x − 1):** if the **sum of all coefficients is 0**, then (x − 1) is a factor. Here 2 − 5 + 6 − 5 + 2 = 0.
-   - **Shortcut for (x + 1):** if the sum of the coefficients of **even** powers equals the sum for **odd** powers, then (x + 1) is a factor.
-   - **Remainder theorem:** when f(x) is divided by (x − a), the remainder is f(a). The factor theorem is the special case where the remainder is 0.
-   - To test (ax − b), put x = b/a.
+   - **(x − 1)-এর শর্টকাট:** যদি **সব সহগের যোগফল ০** হয়, তবে (x − 1) একটি উৎপাদক। এখানে 2 − 5 + 6 − 5 + 2 = 0।
+   - **(x + 1)-এর শর্টকাট:** **জোড়** ঘাতের সহগগুলোর যোগফল যদি **বিজোড়** ঘাতের সহগগুলোর যোগফলের সমান হয়, তবে (x + 1) একটি উৎপাদক।
+   - **ভাগশেষ উপপাদ্য:** f(x)-কে (x − a) দিয়ে ভাগ করলে ভাগশেষ হয় f(a)। ভাগশেষ ০ হওয়াটাই উৎপাদক উপপাদ্যের বিশেষ ক্ষেত্র।
+   - (ax − b) পরীক্ষা করতে x = b/a বসান।
 
    </blockquote>
    </details>
@@ -2548,31 +2548,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 91.** The digits must add to 10 and differ by 8, which gives tens digit 9 and units digit 1.
+   **সঠিক উত্তর: (c) ৯১।** অঙ্ক দুটির যোগফল হতে হবে ১০ আর পার্থক্য ৮, তাতে দশক অঙ্ক ৯ ও একক অঙ্ক ১ হয়।
 
-   **How a two-digit number is written:** if the tens digit is a and the units digit is b, the number is **10a + b**. When the digits are swapped, the new number is **10b + a**.
+   **দুই অঙ্কের সংখ্যা যেভাবে লেখা হয়:** দশক অঙ্ক a ও একক অঙ্ক b হলে সংখ্যাটি **10a + b**। অঙ্ক দুটি স্থান বদল করলে নতুন সংখ্যা হয় **10b + a**।
 
-   Step 1: Sum of digits is 10: a + b = 10.
+   ধাপ ১: অঙ্কদ্বয়ের যোগফল ১০: a + b = 10।
 
-   Step 2: Subtracting 72 swaps the digits:
+   ধাপ ২: ৭২ বিয়োগ করলে অঙ্ক দুটি স্থান বদল করে:
 
    $(10a + b) - 72 = 10b + a \Rightarrow 9a - 9b = 72 \Rightarrow a - b = 8$
 
-   Step 3: Add the two equations: 2a = 18, so a = 9. Then b = 1.
+   ধাপ ৩: সমীকরণ দুটি যোগ করুন: 2a = 18, তাই a = 9। তখন b = 1।
 
-   The number is **91**. Check: 91 − 72 = 19, which is 91 with its digits swapped ✓.
+   সংখ্যাটি **৯১**। যাচাই: 91 − 72 = 19, যা ৯১-এর অঙ্ক দুটি স্থান বদল করা রূপ ✓।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 73 → digit sum 10, but 73 − 72 = 1, not 37.
-   - (b) 82 → digit sum 10, but 82 − 72 = 10, not 28.
-   - (d) 95 → digit sum is 14, not 10.
+   - (a) ৭৩ → অঙ্কদ্বয়ের যোগফল ১০, কিন্তু 73 − 72 = 1, ৩৭ নয়।
+   - (b) ৮২ → অঙ্কদ্বয়ের যোগফল ১০, কিন্তু 82 − 72 = 10, ২৮ নয়।
+   - (d) ৯৫ → অঙ্কদ্বয়ের যোগফল ১৪, ১০ নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - (Number) − (number with digits swapped) = **9 × (difference of the digits)**. Here 72 = 9 × 8, so the digits differ by 8 at once.
-   - (Number) + (number with digits swapped) = **11 × (sum of the digits)**.
-   - So for these questions you can find "sum" and "difference" of the digits in one line each, then solve.
+   - (সংখ্যা) − (অঙ্ক স্থান বদল করা সংখ্যা) = **৯ × (অঙ্ক দুটির পার্থক্য)**। এখানে 72 = 9 × 8, তাই সঙ্গে সঙ্গেই বোঝা যায় অঙ্ক দুটির পার্থক্য ৮।
+   - (সংখ্যা) + (অঙ্ক স্থান বদল করা সংখ্যা) = **১১ × (অঙ্ক দুটির যোগফল)**।
+   - তাই এ ধরনের প্রশ্নে অঙ্কদ্বয়ের “যোগফল” ও “পার্থক্য” এক লাইনেই বের করে ফেলে সমাধান করা যায়।
 
    </blockquote>
    </details>
@@ -2583,33 +2583,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 23.** Use the identity $(a + b)^2 = a^2 + b^2 + 2ab$. The question gives both $a^2 + b^2$ and $ab$, so the sum comes out directly.
+   **উত্তর: ২৩।** $(a + b)^2 = a^2 + b^2 + 2ab$ অভেদটি ব্যবহার করুন। প্রশ্নে $a^2 + b^2$ ও $ab$ দুটিই দেওয়া আছে, তাই যোগফল সরাসরিই বেরিয়ে আসে।
 
-   The question says: the product of two numbers is 120, and the sum of their squares is 289. Find the sum of the two numbers.
+   প্রশ্নে বলা হয়েছে: দুটি সংখ্যার গুণফল ১২০, আর তাদের বর্গের সমষ্টি ২৮৯। সংখ্যা দুটির যোগফল নির্ণয় করুন।
 
-   Let the numbers be a and b. Then ab = 120 and $a^2 + b^2 = 289$.
+   ধরুন সংখ্যা দুটি a ও b। তাহলে ab = 120 এবং $a^2 + b^2 = 289$।
 
-   Step 1: Write the identity: $(a + b)^2 = a^2 + b^2 + 2ab$.
+   ধাপ ১: অভেদটি লিখুন: $(a + b)^2 = a^2 + b^2 + 2ab$।
 
-   Step 2: Put in the values: $(a + b)^2 = 289 + 2 \times 120 = 289 + 240 = 529$.
+   ধাপ ২: মান বসান: $(a + b)^2 = 289 + 2 \times 120 = 289 + 240 = 529$।
 
-   Step 3: Take the square root: $a + b = \sqrt{529} = 23$.
+   ধাপ ৩: বর্গমূল নিন: $a + b = \sqrt{529} = 23$।
 
-   **Check:** the numbers are 8 and 15. 8 × 15 = 120 ✓ and 64 + 225 = 289 ✓, and 8 + 15 = 23 ✓.
+   **যাচাই:** সংখ্যা দুটি ৮ ও ১৫। 8 × 15 = 120 ✓ এবং 64 + 225 = 289 ✓, আর 8 + 15 = 23 ✓।
 
-   (The entry has no options, so the answer is stated here.)
+   (এই এন্ট্রিতে কোনো অপশন নেই, তাই উত্তরটি এখানে সরাসরি বলা হলো।)
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | You know | Use | Gives |
+   | যা জানা আছে | যা ব্যবহার করবেন | যা পাবেন |
    |---|---|---|
-   | $a^2 + b^2$ and $ab$ | $(a+b)^2 = a^2 + b^2 + 2ab$ | $a + b$ |
-   | $a^2 + b^2$ and $ab$ | $(a-b)^2 = a^2 + b^2 - 2ab$ | $a - b$ |
-   | $a + b$ and $a - b$ | $a^2 - b^2 = (a+b)(a-b)$ | $a^2 - b^2$ |
-   | $a + b$ and $ab$ | $a^2 + b^2 = (a+b)^2 - 2ab$ | $a^2 + b^2$ |
+   | $a^2 + b^2$ ও $ab$ | $(a+b)^2 = a^2 + b^2 + 2ab$ | $a + b$ |
+   | $a^2 + b^2$ ও $ab$ | $(a-b)^2 = a^2 + b^2 - 2ab$ | $a - b$ |
+   | $a + b$ ও $a - b$ | $a^2 - b^2 = (a+b)(a-b)$ | $a^2 - b^2$ |
+   | $a + b$ ও $ab$ | $a^2 + b^2 = (a+b)^2 - 2ab$ | $a^2 + b^2$ |
 
-   - Here a − b = √(289 − 240) = √49 = 7, so the numbers are (23 + 7)/2 = 15 and (23 − 7)/2 = 8.
-   - Learn squares up to 30: 23² = 529, 17² = 289.
+   - এখানে a − b = √(289 − 240) = √49 = 7, তাই সংখ্যা দুটি (23 + 7)/2 = 15 এবং (23 − 7)/2 = 8।
+   - ৩০ পর্যন্ত বর্গ মুখস্থ রাখুন: 23² = 529, 17² = 289।
 
    </blockquote>
    </details>
