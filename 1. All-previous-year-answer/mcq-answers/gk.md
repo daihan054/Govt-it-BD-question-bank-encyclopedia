@@ -3855,19 +3855,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Sector 11.** Bir Protik Taramon Bibi fought in the Liberation War under Sector 11, led by sector commander Major Abu Taher.
+   **সঠিক উত্তর: ১১ নম্বর সেক্টর।** বীর প্রতীক তারামন বিবি মুক্তিযুদ্ধে লড়েছেন ১১ নম্বর সেক্টরের অধীনে, যার সেক্টর কমান্ডার ছিলেন মেজর আবু তাহের।
 
-   *Sector 11* covered the Mymensingh, Tangail and Kurigram region (with Mahendraganj in India as its headquarters). Taramon Bibi was a young girl from Rajibpur in Kurigram. She first cooked for the freedom fighters' camp, then she was trained to use weapons by a Sector 11 soldier, Havildar Muhib (spelled Muhit in some sources), and took part in battles. She also gathered information about the Pakistani army. The government named her *Bir Protik* in 1973, but she could be found and given the award only in 1995. She died on 1 December 2018.
+   *১১ নম্বর সেক্টরের* আওতায় ছিল ময়মনসিংহ, টাঙ্গাইল ও কুড়িগ্রাম অঞ্চল (সদর দপ্তর ছিল ভারতের মহেন্দ্রগঞ্জে)। তারামন বিবি ছিলেন কুড়িগ্রামের রাজীবপুরের এক কিশোরী। প্রথমে তিনি মুক্তিযোদ্ধাদের ক্যাম্পে রান্না করতেন, পরে ১১ নম্বর সেক্টরের সৈনিক হাবিলদার মুহিব (কোনো কোনো উৎসে মুহিত) তাঁকে অস্ত্র চালানোর প্রশিক্ষণ দেন, আর তিনি যুদ্ধে অংশ নেন। পাকিস্তানি সেনাবাহিনীর তথ্যও তিনি সংগ্রহ করতেন। সরকার ১৯৭৩ সালে তাঁকে *বীর প্রতীক* ঘোষণা করলেও তাঁর সন্ধান পাওয়া ও খেতাব হস্তান্তর সম্ভব হয় ১৯৯৫ সালে। তিনি মারা যান ২০১৮ সালের ১ ডিসেম্বর।
 
-   ![Map of Bangladesh divided into the 11 sectors of the 1971 Liberation War, with Sector 2 covering the Dhaka-Comilla-Faridpur region in the middle and Sector 11 covering the Mymensingh-Tangail-Kurigram region in the north](images/gk-liberation-war-11-sectors-map.png)
-   *Figure: The 11 sectors of the Liberation War of 1971. Source: Wikimedia Commons.*
+   ![১৯৭১ সালের মুক্তিযুদ্ধের ১১টি সেক্টরে বিভক্ত বাংলাদেশের মানচিত্র, যেখানে মাঝখানে ঢাকা-কুমিল্লা-ফরিদপুর অঞ্চল নিয়ে ২ নম্বর সেক্টর এবং উত্তরে ময়মনসিংহ-টাঙ্গাইল-কুড়িগ্রাম অঞ্চল নিয়ে ১১ নম্বর সেক্টর](images/gk-liberation-war-11-sectors-map.png)
+   *চিত্র: ১৯৭১ সালের মুক্তিযুদ্ধের ১১টি সেক্টর। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - Women with the Bir Protik award: **Taramon Bibi** (Sector 11) and **Dr. Sitara Begum** (Sector 2, field hospital).
-   - Sector 11 commanders: Abu Taher (wounded in November 1971), then Squadron Leader M. Hamidullah Khan.
-   - Bir Protik is the fourth-highest gallantry award; 426 people received it.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বীর প্রতীক খেতাবপ্রাপ্ত নারী: **তারামন বিবি** (১১ নম্বর সেক্টর) ও **ডা. সিতারা বেগম** (২ নম্বর সেক্টর, ফিল্ড হাসপাতাল)।
+   - ১১ নম্বর সেক্টরের কমান্ডার: আবু তাহের (১৯৭১ সালের নভেম্বরে আহত হন), পরে স্কোয়াড্রন লিডার এম হামিদুল্লাহ খান।
+   - বীর প্রতীক চতুর্থ সর্বোচ্চ বীরত্বসূচক খেতাব; এটি পেয়েছেন ৪২৬ জন।
 
    </blockquote>
    </details>
@@ -3879,17 +3879,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 8 January 1972.** Pakistan released Bangabandhu Sheikh Mujibur Rahman from prison on 8 January 1972, and he flew to London the same day.
+   **সঠিক উত্তর: ৮ জানুয়ারি ১৯৭২।** পাকিস্তান ১৯৭২ সালের ৮ জানুয়ারি বঙ্গবন্ধু শেখ মুজিবুর রহমানকে কারাগার থেকে মুক্তি দেয়, আর সেদিনই তিনি লন্ডনের উদ্দেশে রওনা হন।
 
-   Bangabandhu was arrested on the night of 25 March 1971 and kept in jail in West Pakistan through the whole war. After Pakistan's defeat on 16 December 1971, President Zulfikar Ali Bhutto freed him under international pressure. He reached London early on 8 January 1972, then went to New Delhi, and arrived in Dhaka on **10 January 1972**, which is now observed as *Bangabandhu's Homecoming Day*.
+   ১৯৭১ সালের ২৫ মার্চ রাতে বঙ্গবন্ধুকে গ্রেপ্তার করা হয় এবং পুরো যুদ্ধের সময় তাঁকে পশ্চিম পাকিস্তানের কারাগারে রাখা হয়। ১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানের পরাজয়ের পর আন্তর্জাতিক চাপের মুখে প্রেসিডেন্ট জুলফিকার আলী ভুট্টো তাঁকে মুক্তি দেন। ১৯৭২ সালের ৮ জানুয়ারি ভোরে তিনি লন্ডনে পৌঁছান, এরপর যান নয়াদিল্লি, আর ঢাকায় আসেন **১০ জানুয়ারি ১৯৭২** তারিখে, যা এখন *বঙ্গবন্ধুর স্বদেশ প্রত্যাবর্তন দিবস* হিসেবে পালিত হয়।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - Arrested: night of 25 March 1971 (first hours of 26 March).
-   - Released: 8 January 1972 → London → New Delhi → Dhaka.
-   - Homecoming Day: 10 January 1972.
-   - Took oath as Prime Minister: 12 January 1972.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - গ্রেপ্তার: ২৫ মার্চ ১৯৭১ রাতে (২৬ মার্চের প্রথম প্রহরে)।
+   - মুক্তি: ৮ জানুয়ারি ১৯৭২ → লন্ডন → নয়াদিল্লি → ঢাকা।
+   - স্বদেশ প্রত্যাবর্তন দিবস: ১০ জানুয়ারি ১৯৭২।
+   - প্রধানমন্ত্রী হিসেবে শপথ: ১২ জানুয়ারি ১৯৭২।
 
    </blockquote>
    </details>
@@ -3901,18 +3901,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 12 May 2018 (Bangladesh time).** Bangabandhu Satellite-1 was launched on a SpaceX Falcon 9 rocket from the Kennedy Space Center, Florida, USA.
+   **সঠিক উত্তর: ১২ মে ২০১৮ (বাংলাদেশ সময়)।** বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণ করা হয় যুক্তরাষ্ট্রের ফ্লোরিডার কেনেডি স্পেস সেন্টার থেকে, স্পেসএক্সের ফ্যালকন ৯ রকেটে।
 
-   Bangabandhu Satellite-1 is the first *communication satellite* of Bangladesh. A communication satellite stays in orbit and relays TV, radio, internet and phone signals from one place on Earth to another. It sits in a *geostationary orbit* (about 36,000 km up, moving with the Earth's spin) at the orbital slot 119.1° East. The launch happened at 20:14 UTC on 11 May 2018 in the USA, which was 2:14 a.m. on **12 May 2018** in Bangladesh. So Bangladeshi sources give 12 May, while US sources may say 11 May.
+   বঙ্গবন্ধু স্যাটেলাইট-১ বাংলাদেশের প্রথম *যোগাযোগ উপগ্রহ*। যোগাযোগ উপগ্রহ কক্ষপথে থেকে টিভি, রেডিও, ইন্টারনেট ও ফোনের সংকেত পৃথিবীর এক জায়গা থেকে আরেক জায়গায় পৌঁছে দেয়। এটি আছে *ভূস্থির কক্ষপথে* (প্রায় ৩৬,০০০ কিলোমিটার উপরে, পৃথিবীর আবর্তনের সঙ্গে তাল মিলিয়ে ঘোরে), কক্ষীয় অবস্থান ১১৯.১° পূর্ব। যুক্তরাষ্ট্রে উৎক্ষেপণ হয়েছিল ১১ মে ২০১৮ তারিখে ইউটিসি ২০:১৪-তে, যা বাংলাদেশ সময়ে ছিল **১২ মে ২০১৮** রাত ২টা ১৪ মিনিট। তাই বাংলাদেশি উৎসে ১২ মে লেখা হয়, আর মার্কিন উৎসে ১১ মে থাকতে পারে।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - Launch: 12 May 2018 (BD time) from Kennedy Space Center (LC-39A), Florida; rocket: Falcon 9 Block 5 (its first flight).
-   - Built by Thales Alenia Space (France); orbital slot 119.1° E.
-   - Transponders: 40 (26 Ku-band + 14 C-band).
-   - Ground stations: Gazipur (main) and Betbunia, Rangamati.
-   - Bangladesh became the 57th country with its own satellite.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - উৎক্ষেপণ: ১২ মে ২০১৮ (বাংলাদেশ সময়), ফ্লোরিডার কেনেডি স্পেস সেন্টার (এলসি-৩৯এ) থেকে; রকেট: ফ্যালকন ৯ ব্লক ৫ (এটি ছিল এর প্রথম উড্ডয়ন)।
+   - নির্মাতা থ্যালেস অ্যালেনিয়া স্পেস (ফ্রান্স); কক্ষীয় অবস্থান ১১৯.১° পূর্ব।
+   - ট্রান্সপন্ডার: ৪০টি (২৬টি কেইউ-ব্যান্ড + ১৪টি সি-ব্যান্ড)।
+   - গ্রাউন্ড স্টেশন: গাজীপুর (প্রধান) ও বেতবুনিয়া, রাঙামাটি।
+   - বাংলাদেশ হয় নিজস্ব উপগ্রহের মালিক বিশ্বের ৫৭তম দেশ।
 
    </blockquote>
    </details>
@@ -3924,23 +3924,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 40 transponders.** Bangabandhu Satellite-1 carries 40 transponders: 26 in the Ku-band and 14 in the C-band.
+   **সঠিক উত্তর: ৪০টি ট্রান্সপন্ডার।** বঙ্গবন্ধু স্যাটেলাইট-১-এ আছে ৪০টি ট্রান্সপন্ডার: ২৬টি কেইউ-ব্যান্ডে ও ১৪টি সি-ব্যান্ডে।
 
-   A *transponder* is the part of a communication satellite that receives a signal from the ground, changes its frequency, boosts it and sends it back down. More transponders means the satellite can carry more TV channels and data links at the same time. *Ku-band* (about 12–18 GHz) gives strong signals for small dish antennas, which suits direct-to-home TV, but rain can weaken it. *C-band* (about 4–8 GHz) is less affected by rain and covers a wider area. Bangladesh planned to use about 20 transponders itself and lease the rest to other users and countries.
+   *ট্রান্সপন্ডার* হলো যোগাযোগ উপগ্রহের সেই অংশ, যা ভূপৃষ্ঠ থেকে সংকেত গ্রহণ করে, তার কম্পাঙ্ক বদলায়, সংকেতটি শক্তিশালী করে আবার নিচে পাঠায়। ট্রান্সপন্ডার যত বেশি, উপগ্রহ একসঙ্গে তত বেশি টিভি চ্যানেল ও ডেটা লিংক বহন করতে পারে। *কেইউ-ব্যান্ড* (প্রায় ১২–১৮ গিগাহার্টজ) ছোট ডিশ অ্যান্টেনার জন্য শক্তিশালী সংকেত দেয়, যা ডাইরেক্ট-টু-হোম টিভির উপযোগী, তবে বৃষ্টিতে সংকেত দুর্বল হতে পারে। *সি-ব্যান্ড* (প্রায় ৪–৮ গিগাহার্টজ) বৃষ্টিতে কম ক্ষতিগ্রস্ত হয় এবং বিস্তৃত এলাকা কভার করে। বাংলাদেশের পরিকল্পনা ছিল প্রায় ২০টি ট্রান্সপন্ডার নিজে ব্যবহার করে বাকিগুলো অন্য ব্যবহারকারী ও দেশের কাছে ভাড়া দেওয়া।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Item | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Total transponders | 40 |
-   | Ku-band | 26 (covers Bangladesh and nearby region) |
-   | C-band | 14 (wider coverage) |
-   | Maker | Thales Alenia Space, France |
-   | Orbital slot | 119.1° East |
-   | Operator | Bangladesh Satellite Company Limited (BSCL) |
-   | Expected life | about 15 years |
+   | মোট ট্রান্সপন্ডার | ৪০ |
+   | কেইউ-ব্যান্ড | ২৬ (বাংলাদেশ ও আশপাশের অঞ্চল কভার করে) |
+   | সি-ব্যান্ড | ১৪ (বিস্তৃত কভারেজ) |
+   | নির্মাতা | থ্যালেস অ্যালেনিয়া স্পেস, ফ্রান্স |
+   | কক্ষীয় অবস্থান | ১১৯.১° পূর্ব |
+   | পরিচালনাকারী | বাংলাদেশ স্যাটেলাইট কোম্পানি লিমিটেড (বিএসসিএল) |
+   | প্রত্যাশিত আয়ু | প্রায় ১৫ বছর |
 
    </blockquote>
    </details>
@@ -3952,28 +3952,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 2017 (the year usually keyed), but read the timeline below.** In Bangladesh, the work on Mobile Number Portability (MNP) moved in steps from 2016 to 2018, and BTRC handed out the MNP licence in 2017.
+   **সঠিক উত্তর: ২০১৭ (সাধারণত উত্তরপত্রে এই সালই দেওয়া হয়), তবে নিচের ধারাবাহিকতাটি দেখে নিন।** বাংলাদেশে মোবাইল নম্বর পোর্টেবিলিটির (এমএনপি) কাজ ২০১৬ থেকে ২০১৮ সাল পর্যন্ত ধাপে ধাপে এগিয়েছে, আর বিটিআরসি এমএনপি লাইসেন্স দিয়েছে ২০১৭ সালে।
 
-   *Mobile Number Portability (MNP)* means you can move from one mobile operator to another (for example from Grameenphone to Robi) and still keep your old phone number. A neutral company, called the *MNP operator*, keeps the central database that tells the network which operator now owns each number.
+   *মোবাইল নম্বর পোর্টেবিলিটি (এমএনপি)* মানে আপনি এক মোবাইল অপারেটর থেকে আরেকটিতে (যেমন গ্রামীণফোন থেকে রবিতে) যেতে পারবেন, অথচ পুরোনো নম্বরটিই রেখে দিতে পারবেন। একটি নিরপেক্ষ কোম্পানি, যাকে বলে *এমএনপি অপারেটর*, কেন্দ্রীয় ডেটাবেস রাখে, যা নেটওয়ার্ককে জানায় কোন নম্বর এখন কোন অপারেটরের।
 
-   How it happened in Bangladesh:
+   বাংলাদেশে যেভাবে হয়েছে:
 
-   - **May 2016:** The Prime Minister's Office approved the MNP guidelines.
-   - **30 November 2017:** BTRC (Bangladesh Telecommunication Regulatory Commission) gave the MNP licence to *Infozillion Teletech BD*. This is the 2017 step the exam key refers to.
-   - **1 October 2018:** The service was launched for customers. The switching fee was Tk 158 (including VAT).
+   - **মে ২০১৬:** প্রধানমন্ত্রীর কার্যালয় এমএনপি নীতিমালা অনুমোদন করে।
+   - **৩০ নভেম্বর ২০১৭:** বিটিআরসি (বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন) *ইনফোজিলিয়ন টেলিটেক বিডি*-কে এমএনপি লাইসেন্স দেয়। পরীক্ষার উত্তরপত্রে ২০১৭ বলতে এই ধাপটিই বোঝানো হয়।
+   - **১ অক্টোবর ২০১৮:** গ্রাহকদের জন্য সেবাটি চালু হয়। অপারেটর বদলের ফি ছিল ১৫৮ টাকা (ভ্যাটসহ)।
 
-   Because the question says "প্রণয়ন" (framing) without giving options, the answer depends on which step is meant. Most question banks give 2017 (licence). If the question asks when the service **started**, the answer is 1 October 2018.
+   প্রশ্নে যেহেতু অপশন ছাড়াই ‘প্রণয়ন’ শব্দটি ব্যবহৃত হয়েছে, তাই উত্তর নির্ভর করে কোন ধাপটি বোঝানো হচ্ছে তার ওপর। বেশির ভাগ প্রশ্নব্যাংকে উত্তর ২০১৭ (লাইসেন্স)। প্রশ্নে যদি সেবাটি **চালুর** সময় জানতে চাওয়া হয়, তবে উত্তর ১ অক্টোবর ২০১৮।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Item | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Full form | Mobile Number Portability |
-   | Guidelines approved | 2016 |
-   | Licence to MNP operator | 30 Nov 2017, Infozillion Teletech BD |
-   | Service launched | 1 Oct 2018 |
-   | Regulator | BTRC (formed 2002 under the Telecommunication Act 2001) |
-   | Rule | You must wait 90 days before switching again |
+   | পূর্ণরূপ | মোবাইল নম্বর পোর্টেবিলিটি |
+   | নীতিমালা অনুমোদন | ২০১৬ |
+   | এমএনপি অপারেটরকে লাইসেন্স | ৩০ নভেম্বর ২০১৭, ইনফোজিলিয়ন টেলিটেক বিডি |
+   | সেবা চালু | ১ অক্টোবর ২০১৮ |
+   | নিয়ন্ত্রক সংস্থা | বিটিআরসি (টেলিযোগাযোগ আইন ২০০১-এর অধীনে ২০০২ সালে গঠিত) |
+   | নিয়ম | আবার অপারেটর বদলাতে ৯০ দিন অপেক্ষা করতে হয় |
 
    </blockquote>
    </details>
@@ -3985,22 +3985,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 21 May 2006.** On that day Bangladesh formally started using the **SEA-ME-WE 4** undersea cable. The landing station at Jhilongja in Cox's Bazar was inaugurated that day.
+   **সঠিক উত্তর: ২১ মে ২০০৬।** ওই দিন বাংলাদেশ আনুষ্ঠানিকভাবে **সি-মি-উই ৪** সাবমেরিন কেব্‌ল ব্যবহার শুরু করে। সেদিনই কক্সবাজারের ঝিলংজায় ল্যান্ডিং স্টেশনটির উদ্বোধন হয়।
 
-   A *submarine cable* is a fibre-optic cable laid on the sea floor. It carries internet and international phone traffic between countries. **SEA-ME-WE** stands for **South East Asia – Middle East – Western Europe**. The "4" means it is the fourth cable in that series. (The question spells it "SAE-ME-WE"; that is a typo.)
+   *সাবমেরিন কেব্‌ল* হলো সমুদ্রের তলদেশে পাতা অপটিক্যাল ফাইবার কেব্‌ল। এটি দেশে দেশে ইন্টারনেট ও আন্তর্জাতিক ফোনের ট্রাফিক বহন করে। **SEA-ME-WE** মানে **সাউথ ইস্ট এশিয়া – মিডল ইস্ট – ওয়েস্টার্ন ইউরোপ**। ‘৪’ মানে এটি ওই ধারাবাহিকতার চতুর্থ কেব্‌ল। (প্রশ্নে বানান লেখা হয়েছে ‘SAE-ME-WE’; এটি মুদ্রণ-ত্রুটি।)
 
-   Before 2006 Bangladesh used only satellite links for the internet, which were slow and costly. The cable was laid near Cox's Bazar in late 2005, and BTTB began using it for some international calls before the opening. The official opening came on 21 May 2006. Full internet use came a little later, after the fibre link from Cox's Bazar to Chattogram was finished.
+   ২০০৬ সালের আগে বাংলাদেশ ইন্টারনেটের জন্য কেবল স্যাটেলাইট সংযোগ ব্যবহার করত, যা ছিল ধীর ও ব্যয়বহুল। ২০০৫ সালের শেষ দিকে কক্সবাজারের কাছে কেব্‌লটি পাতা হয়, আর উদ্বোধনের আগেই বিটিটিবি কিছু আন্তর্জাতিক কলের জন্য তা ব্যবহার শুরু করে। আনুষ্ঠানিক উদ্বোধন হয় ২১ মে ২০০৬ তারিখে। কক্সবাজার থেকে চট্টগ্রাম পর্যন্ত ফাইবার সংযোগ শেষ হওয়ার পর পুরোদমে ইন্টারনেট ব্যবহার শুরু হয় আরেকটু পরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Cable | Landing station | Live from |
+   | কেব্‌ল | ল্যান্ডিং স্টেশন | চালু |
    |---|---|---|
-   | SEA-ME-WE 4 (1st cable) | Jhilongja, Cox's Bazar | 21 May 2006 |
-   | SEA-ME-WE 5 (2nd cable) | Kuakata, Patuakhali | 2017 |
-   | SEA-ME-WE 6 (3rd cable) | Kuakata | under construction / being added |
+   | সি-মি-উই ৪ (১ম কেব্‌ল) | ঝিলংজা, কক্সবাজার | ২১ মে ২০০৬ |
+   | সি-মি-উই ৫ (২য় কেব্‌ল) | কুয়াকাটা, পটুয়াখালী | ২০১৭ |
+   | সি-মি-উই ৬ (৩য় কেব্‌ল) | কুয়াকাটা | নির্মাণাধীন / যুক্ত হচ্ছে |
 
-   - The company that runs the cables: **BSCPLC** (Bangladesh Submarine Cables PLC), formed in 2008. Its old name was BSCCL.
-   - Bangladesh's first satellite: **Bangabandhu Satellite-1**, launched 12 May 2018.
+   - কেব্‌লগুলো পরিচালনা করে যে কোম্পানি: **বিএসসিপিএলসি** (বাংলাদেশ সাবমেরিন কেব্‌লস পিএলসি), গঠিত ২০০৮ সালে। এর পুরোনো নাম ছিল বিএসসিসিএল।
+   - বাংলাদেশের প্রথম স্যাটেলাইট: **বঙ্গবন্ধু স্যাটেলাইট-১**, উৎক্ষেপণ ১২ মে ২০১৮।
 
    </blockquote>
    </details>
