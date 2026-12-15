@@ -16399,19 +16399,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Yangtze ("ইয়াংসিকিয়াং").** The Yangtze in China is the longest river in Asia, at about 6,300 km.
+   **সঠিক উত্তর: (খ) ইয়াংসিকিয়াং।** চীনের ইয়াংসিকিয়াং এশিয়ার দীর্ঘতম নদী, দৈর্ঘ্য প্রায় ৬,৩০০ কিলোমিটার।
 
-   The Yangtze rises on the Tibetan Plateau and flows east across China to the East China Sea near Shanghai. It is China's longest river and the third-longest river in the world, after the Nile and the Amazon. The Three Gorges Dam, the world's largest hydroelectric power station, is built on it.
+   ইয়াংসিকিয়াংয়ের উৎপত্তি তিব্বত মালভূমিতে এবং এটি চীনজুড়ে পূর্বদিকে বয়ে গিয়ে সাংহাইয়ের কাছে পূর্ব চীন সাগরে পড়েছে। এটি চীনের দীর্ঘতম নদী এবং নীলনদ ও আমাজনের পর বিশ্বের তৃতীয় দীর্ঘতম নদী। বিশ্বের বৃহত্তম জলবিদ্যুৎকেন্দ্র থ্রি গর্জেস ড্যাম এই নদীতেই নির্মিত।
 
-   **Why the other options are wrong:**
-   - **Huang He (Yellow River, "হোয়াংহো")** – the second-longest river of China, shorter than the Yangtze. It is called the "Sorrow of China" because of its floods.
-   - **Ganges ("গঙ্গা")** – a major river of India and Bangladesh, but much shorter.
-   - **Indus ("সিন্ধু")** – the main river of Pakistan, also much shorter.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **হোয়াংহো (পীত নদী)** – চীনের দ্বিতীয় দীর্ঘতম নদী, ইয়াংসিকিয়াংয়ের চেয়ে ছোট। বন্যার কারণে একে বলা হয় “চীনের দুঃখ”।
+   - **গঙ্গা** – ভারত ও বাংলাদেশের একটি প্রধান নদী, তবে অনেক ছোট।
+   - **সিন্ধু** – পাকিস্তানের প্রধান নদী, এটিও অনেক ছোট।
 
-   **Remember for the exam:**
-   - Longest river of Asia: **Yangtze**; longest of the world: **Nile** (Amazon is the largest by water volume).
-   - Sorrow of China: **Huang He**.
-   - Three Gorges Dam is on the **Yangtze**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - এশিয়ার দীর্ঘতম নদী: **ইয়াংসিকিয়াং**; বিশ্বের দীর্ঘতম: **নীলনদ** (পানির আয়তনে বৃহত্তম আমাজন)।
+   - চীনের দুঃখ: **হোয়াংহো**।
+   - থ্রি গর্জেস ড্যাম রয়েছে **ইয়াংসিকিয়াং**-এ।
 
    </blockquote>
    </details>
@@ -16429,25 +16429,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Equator ("নিরক্ষ রেখা").** The equator gets almost vertical sunlight throughout the year, so it is the standard answer.
+   **সঠিক উত্তর: (খ) নিরক্ষ রেখা।** নিরক্ষরেখায় সারা বছরই সূর্যের প্রায় লম্বভাবে কিরণ পড়ে, তাই এটিই প্রচলিত উত্তর।
 
-   The *equator* is the imaginary line around the middle of the earth at 0° latitude. Because the earth's axis is tilted, the point where the sun is exactly overhead moves between the Tropic of Cancer (23.5° N) and the Tropic of Capricorn (23.5° S) during the year. The sun is exactly overhead at the equator on the two equinoxes (around 21 March and 23 September). For the rest of the year it never moves far from the equator, so the equator receives nearly vertical rays all year. That is why equatorial regions are hot all year.
+   *নিরক্ষরেখা* হলো পৃথিবীর মাঝবরাবর ০° অক্ষাংশে কল্পিত রেখা। পৃথিবীর অক্ষ হেলানো বলে সূর্য যে বিন্দুর ঠিক মাথার উপরে থাকে, তা বছরজুড়ে কর্কটক্রান্তি (২৩.৫° উত্তর) ও মকরক্রান্তির (২৩.৫° দক্ষিণ) মধ্যে ওঠানামা করে। বছরের দুটি বিষুবে (প্রায় ২১ মার্চ ও ২৩ সেপ্টেম্বর) সূর্য ঠিক নিরক্ষরেখার মাথার উপরে থাকে। বছরের বাকি সময়েও এটি নিরক্ষরেখা থেকে খুব বেশি দূরে সরে না, তাই নিরক্ষরেখা সারা বছরই প্রায় লম্ব রশ্মি পায়। এ কারণেই নিরক্ষীয় অঞ্চলে সারা বছর গরম থাকে।
 
-   Strictly speaking, the sun is *exactly* vertical over the equator only on the equinoxes, but among the printed options the equator is clearly the intended answer.
+   কঠোরভাবে বললে, সূর্য নিরক্ষরেখার ঠিক *লম্বভাবে* উপরে থাকে কেবল বিষুবের দিনগুলোতেই, তবে ছাপা অপশনগুলোর মধ্যে নিরক্ষরেখাই স্পষ্টতই প্রত্যাশিত উত্তর।
 
-   **Why the other options are wrong:**
-   - **Polar line** – near the poles the sun's rays always fall very slantingly.
-   - **"অক্ষ রেখা" (axis line)** – the imaginary line through the poles about which the earth spins; it is not a line on the surface.
-   - **Longitude line ("দ্রাঘিমা রেখা")** – lines of longitude run from pole to pole; the sun crosses all of them each day, so none gets vertical sunlight all year.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **মেরুরেখা** – মেরুর কাছে সূর্যরশ্মি সবসময়ই অত্যন্ত তির্যকভাবে পড়ে।
+   - **“অক্ষ রেখা”** – মেরু দুটির মধ্য দিয়ে যাওয়া কল্পিত রেখা, যাকে কেন্দ্র করে পৃথিবী ঘোরে; এটি ভূপৃষ্ঠের কোনো রেখা নয়।
+   - **দ্রাঘিমা রেখা** – দ্রাঘিমারেখা মেরু থেকে মেরু পর্যন্ত বিস্তৃত; সূর্য প্রতিদিনই সবগুলো অতিক্রম করে, তাই কোনোটিই সারা বছর লম্ব কিরণ পায় না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Date | Sun overhead at |
+   | তারিখ | সূর্য লম্বভাবে থাকে |
    |---|---|
-   | About 21 March | Equator (equinox) |
-   | About 21 June | Tropic of Cancer (longest day in the north) |
-   | About 23 September | Equator (equinox) |
-   | About 22 December | Tropic of Capricorn (shortest day in the north) |
+   | প্রায় ২১ মার্চ | নিরক্ষরেখায় (বিষুব) |
+   | প্রায় ২১ জুন | কর্কটক্রান্তিতে (উত্তরে দীর্ঘতম দিন) |
+   | প্রায় ২৩ সেপ্টেম্বর | নিরক্ষরেখায় (বিষুব) |
+   | প্রায় ২২ ডিসেম্বর | মকরক্রান্তিতে (উত্তরে ক্ষুদ্রতম দিন) |
 
    </blockquote>
    </details>
@@ -16465,19 +16465,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 1896.** This is the year Swedish scientist Svante Arrhenius published his work on how carbon dioxide in the air warms the earth, and most Bangladeshi exam books give it as the answer.
+   **সঠিক উত্তর: (খ) ১৮৯৬।** এই বছরেই সুইডিশ বিজ্ঞানী সভান্তে আরহেনিয়াস বাতাসের কার্বন ডাই-অক্সাইড কীভাবে পৃথিবীকে উষ্ণ করে, তা নিয়ে তাঁর গবেষণা প্রকাশ করেন, আর বাংলাদেশের বেশির ভাগ পরীক্ষার বইয়ে এটিকেই উত্তর হিসেবে দেওয়া হয়।
 
-   The *greenhouse effect* is the warming of the earth's surface because certain gases in the air, such as carbon dioxide (CO₂), methane and water vapour, trap heat. Sunlight passes through the air and warms the ground. The warm ground gives off heat, and these gases absorb part of it and send it back down, just like the glass of a greenhouse keeps a plant house warm. In 1896 Arrhenius made the first calculation of how much the earth would warm if the amount of CO₂ changed.
+   *গ্রিনহাউস প্রভাব* হলো বাতাসের কিছু গ্যাস, যেমন কার্বন ডাই-অক্সাইড (CO₂), মিথেন ও জলীয় বাষ্প তাপ আটকে রাখার কারণে ভূপৃষ্ঠের উষ্ণ হয়ে ওঠা। সূর্যালোক বাতাস ভেদ করে এসে মাটি গরম করে। উষ্ণ মাটি তাপ বিকিরণ করে, আর এই গ্যাসগুলো তার একটি অংশ শোষণ করে আবার নিচের দিকে ফেরত পাঠায় — ঠিক যেমন গ্রিনহাউসের কাচ গাছের ঘরকে উষ্ণ রাখে। ১৮৯৬ সালে আরহেনিয়াস প্রথমবারের মতো হিসাব করে দেখান, CO₂-র পরিমাণ বদলালে পৃথিবী কতটা উষ্ণ হবে।
 
-   A note on history: the word "greenhouse" itself was first used in print for this effect by Nils Ekholm, a colleague of Arrhenius, in 1901. Since 1901 is not an option and the idea is credited to Arrhenius's 1896 paper, 1896 is the expected answer.
+   ইতিহাস সম্পর্কে একটি কথা: এই প্রভাব বোঝাতে “গ্রিনহাউস” শব্দটি ছাপার অক্ষরে প্রথম ব্যবহার করেন আরহেনিয়াসের সহকর্মী নিলস একহোম, ১৯০১ সালে। যেহেতু ১৯০১ অপশনে নেই এবং ধারণাটির কৃতিত্ব আরহেনিয়াসের ১৮৯৬ সালের গবেষণাপত্রকেই দেওয়া হয়, তাই প্রত্যাশিত উত্তর ১৮৯৬।
 
-   **Why the other options are wrong:**
-   - **1966, 1890, 1950** – none of these years is linked with the first use of the greenhouse idea.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **১৯৬৬, ১৮৯০, ১৯৫০** – গ্রিনহাউস ধারণার প্রথম ব্যবহারের সঙ্গে এই বছরগুলোর কোনোটিরই সম্পর্ক নেই।
 
-   **Remember for the exam:**
-   - Greenhouse idea / first CO₂ warming calculation: **Svante Arrhenius, 1896**.
-   - Main greenhouse gases: CO₂, methane (CH₄), nitrous oxide (N₂O), water vapour, CFCs.
-   - Kyoto Protocol (1997) and Paris Agreement (2015) are international treaties to cut greenhouse gas emissions.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গ্রিনহাউস ধারণা / CO₂-র উষ্ণায়নের প্রথম হিসাব: **সভান্তে আরহেনিয়াস, ১৮৯৬**।
+   - প্রধান গ্রিনহাউস গ্যাস: CO₂, মিথেন (CH₄), নাইট্রাস অক্সাইড (N₂O), জলীয় বাষ্প, সিএফসি।
+   - কিয়োটো প্রোটোকল (১৯৯৭) ও প্যারিস চুক্তি (২০১৫) হলো গ্রিনহাউস গ্যাস নিঃসরণ কমানোর আন্তর্জাতিক চুক্তি।
 
    </blockquote>
    </details>
@@ -16494,26 +16494,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Oceania ("ওশেনিয়া").** Oceania (Australia) is the smallest of the seven continents by area.
+   **সঠিক উত্তর: (ক) ওশেনিয়া।** আয়তনে সাতটি মহাদেশের মধ্যে ওশেনিয়া (অস্ট্রেলিয়া) ক্ষুদ্রতম।
 
-   A *continent* is one of the earth's very large land masses. The continent is often called **Australia**, after its main land mass; when the nearby Pacific islands such as New Zealand, Papua New Guinea and Fiji are included, the region is called **Oceania**. Either way, it is the smallest continent by area and also has the fewest people of the inhabited continents.
+   *মহাদেশ* হলো পৃথিবীর অত্যন্ত বিশাল ভূভাগগুলোর একটি। মূল ভূখণ্ডের নামে এই মহাদেশকে প্রায়ই **অস্ট্রেলিয়া** বলা হয়; নিউজিল্যান্ড, পাপুয়া নিউগিনি ও ফিজির মতো কাছের প্রশান্ত মহাসাগরীয় দ্বীপগুলোকে যুক্ত করলে অঞ্চলটিকে বলা হয় **ওশেনিয়া**। যেভাবেই দেখা হোক, আয়তনে এটিই ক্ষুদ্রতম মহাদেশ এবং জনবসতিপূর্ণ মহাদেশগুলোর মধ্যে জনসংখ্যাও সবচেয়ে কম।
 
-   **Why the other options are wrong:**
-   - **Africa** – the second-largest continent.
-   - **North America** – the third-largest continent.
-   - **Europe** – the second-smallest continent, larger than Australia/Oceania.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **আফ্রিকা** – দ্বিতীয় বৃহত্তম মহাদেশ।
+   - **উত্তর আমেরিকা** – তৃতীয় বৃহত্তম মহাদেশ।
+   - **ইউরোপ** – দ্বিতীয় ক্ষুদ্রতম মহাদেশ, অস্ট্রেলিয়া/ওশেনিয়ার চেয়ে বড়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rank by area | Continent |
+   | আয়তনে ক্রম | মহাদেশ |
    |---|---|
-   | Largest | Asia |
-   | 2nd | Africa |
-   | 3rd | North America |
-   | 4th | South America |
-   | 5th | Antarctica |
-   | 6th | Europe |
-   | Smallest | Australia / Oceania |
+   | বৃহত্তম | এশিয়া |
+   | ২য় | আফ্রিকা |
+   | ৩য় | উত্তর আমেরিকা |
+   | ৪র্থ | দক্ষিণ আমেরিকা |
+   | ৫ম | অ্যান্টার্কটিকা |
+   | ৬ষ্ঠ | ইউরোপ |
+   | ক্ষুদ্রতম | অস্ট্রেলিয়া / ওশেনিয়া |
 
    </blockquote>
    </details>
@@ -16531,19 +16531,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) China.** China releases more carbon dioxide (CO₂) every year than any other country, mainly because it burns a lot of coal to make electricity and run its industry.
+   **সঠিক উত্তর: (d) চীন।** প্রতিবছর অন্য যেকোনো দেশের চেয়ে বেশি কার্বন ডাই-অক্সাইড (CO₂) নিঃসরণ করে চীন, মূলত কারণ বিদ্যুৎ উৎপাদন ও শিল্প চালাতে দেশটি বিপুল পরিমাণ কয়লা পোড়ায়।
 
-   *CO₂ emission* means the amount of carbon dioxide a country puts into the air, mostly by burning fossil fuels such as coal, oil and gas. CO₂ is the main greenhouse gas behind global warming. China has been the world's largest yearly emitter since about 2006, when it overtook the USA. In 2023 it produced about a third of the world's fossil-fuel CO₂, nearly three times as much as the USA.
+   *CO₂ নিঃসরণ* বলতে বোঝায় কোনো দেশ বাতাসে কী পরিমাণ কার্বন ডাই-অক্সাইড ছাড়ে, যার বেশির ভাগই আসে কয়লা, তেল ও গ্যাসের মতো জীবাশ্ম জ্বালানি পোড়ানো থেকে। বৈশ্বিক উষ্ণায়নের মূল গ্রিনহাউস গ্যাস এটিই। প্রায় ২০০৬ সাল থেকে, যখন চীন যুক্তরাষ্ট্রকে ছাড়িয়ে যায়, তখন থেকেই বার্ষিক নিঃসরণে দেশটি বিশ্বে শীর্ষে। ২০২৩ সালে বিশ্বের জীবাশ্ম জ্বালানিজনিত CO₂-র প্রায় এক-তৃতীয়াংশই এসেছে চীন থেকে, যা যুক্তরাষ্ট্রের প্রায় তিন গুণ।
 
-   **Why the other options are wrong:**
-   - **(a) France** – emits relatively little, because most of its electricity comes from nuclear power.
-   - **(b) USA** – the second-largest yearly emitter, and the largest in total emissions over history, but not the largest today.
-   - **(c) India** – the third-largest yearly emitter.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) ফ্রান্স** – তুলনামূলক কম নিঃসরণ করে, কারণ এর বেশির ভাগ বিদ্যুৎ আসে পারমাণবিক শক্তি থেকে।
+   - **(b) যুক্তরাষ্ট্র** – বার্ষিক নিঃসরণে দ্বিতীয়, আর ইতিহাসের মোট নিঃসরণে প্রথম, তবে বর্তমানে শীর্ষে নয়।
+   - **(c) ভারত** – বার্ষিক নিঃসরণে তৃতীয়।
 
-   **Remember for the exam:**
-   - Largest yearly CO₂ emitter: **China**; then the **USA**, then **India**.
-   - Largest emitter in total over history: **USA**.
-   - Per-person emissions are much higher in rich countries such as the USA than in China or India.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বার্ষিক CO₂ নিঃসরণে শীর্ষ: **চীন**; এরপর **যুক্তরাষ্ট্র**, তারপর **ভারত**।
+   - ইতিহাসের মোট নিঃসরণে শীর্ষ: **যুক্তরাষ্ট্র**।
+   - মাথাপিছু নিঃসরণ যুক্তরাষ্ট্রের মতো ধনী দেশে চীন বা ভারতের চেয়ে অনেক বেশি।
 
    </blockquote>
    </details>
@@ -16560,24 +16560,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Asia and Africa ("এশিয়া ও আফ্রিকা").** The Suez Canal cuts through Egypt, with the Sinai Peninsula (Asia) on its east side and mainland Egypt (Africa) on its west side.
+   **সঠিক উত্তর: (d) এশিয়া ও আফ্রিকা।** সুয়েজ খাল মিশরের ভেতর দিয়ে গেছে, যার পূর্ব পাশে সিনাই উপদ্বীপ (এশিয়া) এবং পশ্চিম পাশে মিশরের মূল ভূখণ্ড (আফ্রিকা)।
 
-   The Suez Canal is a man-made waterway that joins the Mediterranean Sea with the Red Sea. It was dug across the Isthmus of Suez, the narrow land bridge that used to join Africa and Asia. So the canal is now taken as the boundary between the two continents. It opened in 1869 and lets ships go between Europe and Asia without sailing round Africa.
+   সুয়েজ খাল মানুষের তৈরি একটি জলপথ, যা ভূমধ্যসাগরকে লোহিত সাগরের সঙ্গে যুক্ত করেছে। এটি খনন করা হয়েছে সুয়েজ যোজকের ওপর দিয়ে, যে সরু ভূ-সেতু একসময় আফ্রিকা ও এশিয়াকে জুড়ে রেখেছিল। তাই এখন এই খালকেই দুই মহাদেশের সীমানা ধরা হয়। এটি চালু হয় ১৮৬৯ সালে এবং এর ফলে জাহাজ আফ্রিকা ঘুরে না গিয়েই ইউরোপ ও এশিয়ার মধ্যে চলাচল করতে পারে।
 
-   **Why the other options are wrong:**
-   - **(a) Asia and Australia** – these are separated by seas around Indonesia, not by any canal.
-   - **(b) America and Africa** – these are separated by the whole Atlantic Ocean.
-   - **(c) Europe and America** – also separated by the Atlantic Ocean.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) এশিয়া ও অস্ট্রেলিয়া** – এদের আলাদা করেছে ইন্দোনেশিয়ার আশপাশের সাগরগুলো, কোনো খাল নয়।
+   - **(b) আমেরিকা ও আফ্রিকা** – এদের মাঝে গোটা আটলান্টিক মহাসাগর।
+   - **(c) ইউরোপ ও আমেরিকা** – এদেরও আলাদা করেছে আটলান্টিক মহাসাগর।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Canal | Separates continents | Joins |
+   | খাল | যে মহাদেশ আলাদা করে | যা যুক্ত করে |
    |---|---|---|
-   | Suez | Asia and Africa | Mediterranean and Red Sea |
-   | Panama | North and South America | Atlantic and Pacific |
+   | সুয়েজ | এশিয়া ও আফ্রিকা | ভূমধ্যসাগর ও লোহিত সাগর |
+   | পানামা | উত্তর ও দক্ষিণ আমেরিকা | আটলান্টিক ও প্রশান্ত মহাসাগর |
 
-   - Strait of Gibraltar separates Europe and Africa.
-   - Bering Strait separates Asia and North America.
+   - জিব্রাল্টার প্রণালি ইউরোপ ও আফ্রিকাকে আলাদা করেছে।
+   - বেরিং প্রণালি এশিয়া ও উত্তর আমেরিকাকে আলাদা করেছে।
 
    </blockquote>
    </details>
