@@ -1669,25 +1669,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) শান্তি.** ‘শম’ means calmness, peace of mind and self-control — in one word, ‘শান্তি’.
+   **সঠিক উত্তর: (গ) শান্তি।** ‘শম’ বলতে বোঝায় প্রশান্তি, মনের স্থিরতা ও আত্মসংযম — এককথায় ‘শান্তি’।
 
-   The dictionary meaning of ‘শম’ is "calm, mental restraint, stopping of desire". It comes from the same root as ‘শান্ত’ (calm) and ‘শান্তি’ (peace). You meet it in words like ‘উপশম’ (relief from pain) and ‘প্রশমন’ (calming down), and in the pair ‘শম-দম’ (control of the mind and the senses).
+   অভিধানে ‘শম’ শব্দের অর্থ — "প্রশান্তি, মানসিক সংযম, কামনার নিবৃত্তি"। ‘শান্ত’ ও ‘শান্তি’ শব্দ দুটিও একই ধাতু থেকে এসেছে। ‘উপশম’ (যন্ত্রণার লাঘব) ও ‘প্রশমন’ (ঠান্ডা করা) শব্দে এবং ‘শম-দম’ (মন ও ইন্দ্রিয়ের সংযম) যুগ্মশব্দে এর ব্যবহার দেখা যায়।
 
-   Why the other options are wrong:
-   - (a) সমীরন — wind (the correct spelling is ‘সমীরণ’).
-   - (b) শব — a dead body; it only looks like ‘শম’.
-   - (d) সমান — equal; this is ‘সম’ written with dental ‘স’, a different word.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) সমীরন — বাতাস (শুদ্ধ বানান ‘সমীরণ’)।
+   - (খ) শব — মৃতদেহ; কেবল দেখতেই ‘শম’-এর কাছাকাছি।
+   - (ঘ) সমান — তুল্য; এটি দন্ত্য-স দিয়ে লেখা ‘সম’, সম্পূর্ণ আলাদা শব্দ।
 
-   **Remember for the exam** — the letters শ and স change the meaning completely:
+   **পরীক্ষার জন্য মনে রাখুন** — শ আর স বদলে গেলে অর্থই পাল্টে যায়:
 
-   | With শ | With স |
+   | শ দিয়ে | স দিয়ে |
    |---|---|
-   | শম (peace) | সম (equal) |
-   | শব (corpse) | সব (all) |
-   | শর (arrow) | সর (cream) |
-   | শাপ (curse) | সাপ (snake) |
+   | শম (শান্তি) | সম (সমান) |
+   | শব (মৃতদেহ) | সব (সকল) |
+   | শর (তির) | সর (দুধের সর) |
+   | শাপ (অভিশাপ) | সাপ (সর্প) |
 
-   Related words: উপশম, প্রশম, প্রশমন, শান্ত, শান্তি.
+   সম্পর্কিত শব্দ: উপশম, প্রশম, প্রশমন, শান্ত, শান্তি।
 
    </blockquote>
    </details>
@@ -1704,19 +1704,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ) খুব.** In ‘বর্ষার রূপ ভারি মনোমুগ্ধকর’, ‘ভারি’ does not mean heavy; it means "very", so it is the same as ‘খুব’.
+   **সঠিক উত্তর: ঘ) খুব।** ‘বর্ষার রূপ ভারি মনোমুগ্ধকর’ — এই বাক্যে ‘ভারি’ ওজনের ভারী বোঝায় না, বোঝায় "খুব"; তাই এর সমার্থক শব্দ ‘খুব’।
 
-   ‘ভারি / ভারী’ has two uses. As an adjective it means heavy (ভারী বোঝা). As an adverb it means "very, extremely". In this sentence it sits before the adjective ‘মনোমুগ্ধকর’ (charming) and tells *how much* charming — "very charming". A word that describes another adjective is called a **বিশেষণের বিশেষণ**. So here ‘ভারি’ works exactly like ‘খুব’.
+   ‘ভারি / ভারী’ শব্দটির দুই রকম ব্যবহার আছে। বিশেষণ হিসেবে এর অর্থ ওজনে বেশি (ভারী বোঝা)। আবার ক্রিয়াবিশেষণ হিসেবে এর অর্থ "খুব, অত্যন্ত"। এই বাক্যে শব্দটি ‘মনোমুগ্ধকর’ বিশেষণের আগে বসে বোঝাচ্ছে *কতটা* মনোমুগ্ধকর — অর্থাৎ "খুব মনোমুগ্ধকর"। যে শব্দ আরেকটি বিশেষণকে বিশেষিত করে তাকে বলে **বিশেষণের বিশেষণ**। সুতরাং এখানে ‘ভারি’ ঠিক ‘খুব’-এর মতোই কাজ করছে।
 
-   Why the other options are wrong:
-   - ক) বেশি ওজন — "too much weight"; the rainy season's beauty has no weight.
-   - খ) ওজন — "weight"; a noun meaning, not the sense in this sentence.
-   - গ) বেশি — "more / much" in amount; the sentence shows degree of a quality, which is ‘খুব’.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক) বেশি ওজন — "অতিরিক্ত ওজন"; বর্ষার সৌন্দর্যের তো কোনো ওজন নেই।
+   - খ) ওজন — "ভার"; এটি বিশেষ্য অর্থ, এই বাক্যের অর্থ নয়।
+   - গ) বেশি — পরিমাণে "অধিক"; কিন্তু বাক্যটিতে গুণের মাত্রা বোঝানো হয়েছে, আর সেই অর্থ প্রকাশ করে ‘খুব’।
 
-   **Remember for the exam:**
-   - Other বিশেষণের বিশেষণ: খুব, অতি, অত্যন্ত, বেশ, বড়, নিতান্ত — e.g. ‘কনক বেশ বুদ্ধিমতী মেয়ে’.
-   - Other senses of ‘ভারী’: ভারী কাজ (difficult), ভারী মুখ (glum), ভারী আবহাওয়া (gloomy), ভারী লোক (important person).
-   - The dictionary spelling is ‘ভারী’; ‘ভারি’ is the common spelling for the "very" sense.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বিশেষণের বিশেষণের আরও উদাহরণ: খুব, অতি, অত্যন্ত, বেশ, বড়, নিতান্ত — যেমন ‘কনক বেশ বুদ্ধিমতী মেয়ে’।
+   - ‘ভারী’ শব্দের অন্যান্য অর্থ: ভারী কাজ (কঠিন), ভারী মুখ (বিষণ্ন), ভারী আবহাওয়া (থমথমে), ভারী লোক (গুরুত্বপূর্ণ ব্যক্তি)।
+   - অভিধানসম্মত বানান ‘ভারী’; তবে "খুব" অর্থে সাধারণত ‘ভারি’ বানানটিই লেখা হয়।
 
    </blockquote>
    </details>
@@ -1733,19 +1733,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) রাত্রি.** ‘বিভাবরী’ is a literary word for the night.
+   **সঠিক উত্তর: ঘ) রাত্রি।** ‘বিভাবরী’ হলো রাত্রির একটি সাহিত্যিক প্রতিশব্দ।
 
-   The dictionary gives ‘বিভাবরী’ simply as "the night". It is a তৎসম (Sanskrit) word used mostly in poetry and formal writing. Exams like it because it is one of many poetic synonyms of ‘রাত্রি’, and the options try to confuse you with other feminine-sounding words.
+   অভিধানে ‘বিভাবরী’ শব্দের অর্থ দেওয়া আছে সরাসরি "রাত্রি"। এটি একটি তৎসম শব্দ, যার ব্যবহার মূলত কবিতায় ও সাধু/আনুষ্ঠানিক রচনায়। ‘রাত্রি’-র বহু কাব্যিক সমার্থক শব্দের একটি বলেই প্রশ্নকর্তারা এটি পছন্দ করেন, আর অপশনে স্ত্রীবাচক শোনায় এমন অন্য শব্দ দিয়ে বিভ্রান্ত করার চেষ্টা করা হয়।
 
-   Why the other options are wrong:
-   - a) আলোকয়াতা — not a real word; a distractor.
-   - b) নদী — synonyms are তটিনী, তরঙ্গিণী, স্রোতস্বিনী.
-   - c) নারী — synonyms are রমণী, ললনা, কামিনী.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক) আলোকয়াতা — বাস্তবে এমন কোনো শব্দ নেই; নিছক বিভ্রান্তিকর অপশন।
+   - খ) নদী — এর সমার্থক শব্দ তটিনী, তরঙ্গিণী, স্রোতস্বিনী।
+   - গ) নারী — এর সমার্থক শব্দ রমণী, ললনা, কামিনী।
 
-   **Remember for the exam** — synonyms of ‘রাত্রি’:
-   রজনী, যামিনী, শর্বরী, নিশা, নিশি, নিশীথিনী, বিভাবরী, ক্ষণদা, তমস্বিনী, ত্রিযামা.
+   **পরীক্ষার জন্য মনে রাখুন** — ‘রাত্রি’-র সমার্থক শব্দ:
+   রজনী, যামিনী, শর্বরী, নিশা, নিশি, নিশীথিনী, বিভাবরী, ক্ষণদা, তমস্বিনী, ত্রিযামা।
 
-   Trap pairs: ‘যামিনী’ = night, but ‘দামিনী’ = lightning; ‘তটিনী’ = river.
+   ফাঁদে ফেলার জোড়: ‘যামিনী’ = রাত্রি, কিন্তু ‘দামিনী’ = বিদ্যুৎ; আর ‘তটিনী’ = নদী।
 
    </blockquote>
    </details>
@@ -1762,16 +1762,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: গ. গীতি কবিতা.** A *lyric* is a short poem that expresses the poet's own feelings, and its Bangla term is ‘গীতিকবিতা’.
+   **সঠিক উত্তর: গ. গীতি কবিতা।** *Lyric* বলতে বোঝায় এমন একটি ছোট কবিতা যাতে কবি তাঁর নিজের অনুভূতি প্রকাশ করেন, আর এর বাংলা পরিভাষা ‘গীতিকবিতা’।
 
-   A **প্রতিশব্দ** here means the Bangla equivalent of an English word. The dictionary gives ‘গীতিকবিতা’ as "a lyric poem, a lyric". A lyric is short, musical and personal — the poet speaks about his or her own joy, love or sorrow. It does not tell a long story like an epic. Rabindranath Tagore's many short poems are good examples of Bangla lyrics.
+   এখানে **প্রতিশব্দ** বলতে বোঝানো হয়েছে কোনো ইংরেজি শব্দের বাংলা পরিভাষা। অভিধানে ‘গীতিকবিতা’-র ইংরেজি দেওয়া আছে "a lyric poem, a lyric"। গীতিকবিতা আকারে ছোট, সুরেলা এবং ব্যক্তিগত — কবি এতে নিজের আনন্দ, প্রেম বা বেদনার কথা বলেন। মহাকাব্যের মতো দীর্ঘ কাহিনি এতে থাকে না। রবীন্দ্রনাথ ঠাকুরের অসংখ্য ছোট কবিতা বাংলা গীতিকবিতার উৎকৃষ্ট উদাহরণ।
 
-   Why the other options are wrong:
-   - ক. সংগীত — music in general (English: *music*).
-   - খ. সুর — tune or melody (English: *tune*).
-   - ঘ. গান — a song (English: *song*); a lyric is a kind of poem, not simply a song.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক. সংগীত — সামগ্রিকভাবে সুর-সাধনা বা সংগীতশিল্প (ইংরেজি: *music*)।
+   - খ. সুর — সুর বা রাগিণী (ইংরেজি: *tune*)।
+   - ঘ. গান — গান (ইংরেজি: *song*); গীতিকবিতা আসলে কবিতারই একটি ধরন, নিছক গান নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
    | English | বাংলা পরিভাষা |
    |---|---|
@@ -1783,7 +1783,7 @@
    | Satire | ব্যঙ্গরচনা |
    | Blank verse | অমিত্রাক্ষর ছন্দ |
 
-   - বিহারীলাল চক্রবর্তী is called the father of Bangla গীতিকবিতা (‘ভোরের পাখি’, a title given by Rabindranath).
+   - বিহারীলাল চক্রবর্তীকে বলা হয় বাংলা গীতিকবিতার জনক (রবীন্দ্রনাথের দেওয়া উপাধি ‘ভোরের পাখি’)।
 
    </blockquote>
    </details>
@@ -1800,16 +1800,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: গ. গীতি কবিতা.** The Bangla term for *lyric* is ‘গীতিকবিতা’ — a short, song-like poem about the poet's own feelings.
+   **সঠিক উত্তর: গ. গীতি কবিতা।** *Lyric*-এর বাংলা পরিভাষা ‘গীতিকবিতা’ — কবির নিজের অনুভূতি নিয়ে লেখা ছোট, গানের মতো সুরেলা কবিতা।
 
-   In literature, a *lyric* is a short poem in which the poet speaks from the heart about personal emotions such as love, joy or sadness. The dictionary gives ‘গীতিকবিতা’ (also ‘গীতিকাব্য’) as its meaning. Because it is personal and musical, it is called "গীতি" (song) + "কবিতা" (poem). It is the opposite of a long story-poem like the epic.
+   সাহিত্যে *lyric* বলতে বোঝায় এমন একটি ছোট কবিতা, যেখানে কবি প্রেম, আনন্দ বা বেদনার মতো ব্যক্তিগত অনুভূতির কথা হৃদয় থেকে বলেন। অভিধানে এর অর্থ দেওয়া আছে ‘গীতিকবিতা’ (‘গীতিকাব্য’-ও বলা হয়)। ব্যক্তিগত ও সুরেলা বলেই এর নাম "গীতি" (গান) + "কবিতা"। মহাকাব্যের মতো দীর্ঘ কাহিনিকাব্যের ঠিক বিপরীত ধরন এটি।
 
-   Why the other options are wrong:
-   - ক. সংগীত — "music"; a wide term, not a kind of poem.
-   - খ. সুর — "tune, melody".
-   - ঘ. গান — "song"; a lyric is a poem, even though it is song-like.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক. সংগীত — "music"; এটি একটি ব্যাপক শব্দ, কবিতার কোনো ধরন নয়।
+   - খ. সুর — "tune, melody"।
+   - ঘ. গান — "song"; গীতিকবিতা গানের মতো শোনালেও আসলে কবিতা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
    | English | বাংলা পরিভাষা |
    |---|---|
@@ -1821,7 +1821,7 @@
    | Satire | ব্যঙ্গরচনা |
    | Blank verse | অমিত্রাক্ষর ছন্দ |
 
-   - The first Bangla poet to write true গীতিকবিতা in the modern sense was বিহারীলাল চক্রবর্তী, called ‘ভোরের পাখি’.
+   - আধুনিক অর্থে প্রকৃত গীতিকবিতা লেখা প্রথম বাঙালি কবি বিহারীলাল চক্রবর্তী, যাঁকে বলা হয় ‘ভোরের পাখি’।
 
    </blockquote>
    </details>
@@ -1833,20 +1833,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: সুধাংশু.** Both ‘শশাঙ্ক’ and ‘সুধাংশু’ mean the moon, so ‘সুধাংশু’ is a প্রতিশব্দ (synonym) of ‘শশাঙ্ক’.
+   **সঠিক উত্তর: সুধাংশু।** ‘শশাঙ্ক’ ও ‘সুধাংশু’ — দুটি শব্দেরই অর্থ চাঁদ, তাই ‘সুধাংশু’ হলো ‘শশাঙ্ক’-এর প্রতিশব্দ।
 
-   Many Bangla words for the moon are built from a picture or an idea:
-   - **শশাঙ্ক** = শশ (hare) + অঙ্ক (mark). The dark spots on the moon look like a hare, so the moon is "the one with the hare mark". The dictionary gives it as "the moon, the lunar crescent".
-   - **সুধাংশু** = সুধা (nectar) + অংশু (ray). The moon is "the one whose rays are nectar". The dictionary lists ‘সুধাংশু’ and ‘সুধাকর’ as "the moon".
+   চাঁদের বাংলা প্রতিশব্দগুলোর অনেকটিই তৈরি হয়েছে কোনো একটি চিত্রকল্প বা ভাবনা থেকে:
+   - **শশাঙ্ক** = শশ (খরগোশ) + অঙ্ক (চিহ্ন)। চাঁদের গায়ের কালো দাগগুলো দেখতে খরগোশের মতো বলেই চাঁদ হলো "খরগোশের চিহ্নধারী"। অভিধানে এর অর্থ "চন্দ্র, শশধর"।
+   - **সুধাংশু** = সুধা (অমৃত) + অংশু (কিরণ)। অর্থাৎ চাঁদ হলো "যার কিরণ অমৃতসম"। অভিধানে ‘সুধাংশু’ ও ‘সুধাকর’ দুটিরই অর্থ "চন্দ্র"।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Meaning | Synonyms |
+   | অর্থ | প্রতিশব্দ |
    |---|---|
-   | চাঁদ (moon) | শশী, শশধর, শশাঙ্ক, সুধাংশু, সুধাকর, হিমাংশু, শীতাংশু, ইন্দু, বিধু, চন্দ্র, নিশাকর, সোম, মৃগাঙ্ক |
-   | সূর্য (sun) | রবি, ভানু, তপন, দিবাকর, ভাস্কর, আদিত্য, মার্তণ্ড, অংশুমালী, সবিতা |
+   | চাঁদ | শশী, শশধর, শশাঙ্ক, সুধাংশু, সুধাকর, হিমাংশু, শীতাংশু, ইন্দু, বিধু, চন্দ্র, নিশাকর, সোম, মৃগাঙ্ক |
+   | সূর্য | রবি, ভানু, তপন, দিবাকর, ভাস্কর, আদিত্য, মার্তণ্ড, অংশুমালী, সবিতা |
 
-   Trap: words ending in ‘-অংশু’ with a cool idea (হিমাংশু, শীতাংশু, সুধাংশু) are the moon; ‘অংশুমালী’ (garland of rays) is the sun.
+   ফাঁদ: ‘-অংশু’ দিয়ে শেষ হওয়া যেসব শব্দে শীতলতার ভাব আছে (হিমাংশু, শীতাংশু, সুধাংশু) সেগুলো চাঁদ; কিন্তু ‘অংশুমালী’ (কিরণমালা যার) হলো সূর্য।
 
    </blockquote>
    </details>
@@ -1858,11 +1858,11 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: প্রত্যাখ্যান.** ‘অনুরোধ’ means a request; the opposite action is ‘প্রত্যাখ্যান’ — refusing or turning down. (The ‘Ans:’ line printed in the entry repeats the question word by mistake.)
+   **সঠিক উত্তর: প্রত্যাখ্যান।** ‘অনুরোধ’ মানে আবেদন বা অনুনয়; এর বিপরীত কাজটি হলো ‘প্রত্যাখ্যান’ — অর্থাৎ নাকচ করা বা ফিরিয়ে দেওয়া। (মূল এন্ট্রিতে ছাপা ‘Ans:’ লাইনটিতে ভুলবশত প্রশ্নের শব্দটিই আবার লেখা হয়েছে।)
 
-   The dictionary meaning of ‘অনুরোধ’ is "a request, a prayer, an earnest asking". When someone makes a request, there are two possible replies: grant it or refuse it. ‘প্রত্যাখ্যান’ means "rejection, refusal" — saying no to what was asked. So ‘অনুরোধ’ and ‘প্রত্যাখ্যান’ stand on opposite sides of the same situation.
+   অভিধানে ‘অনুরোধ’ শব্দের অর্থ "আবেদন, প্রার্থনা, সনির্বন্ধ অনুনয়"। কেউ অনুরোধ করলে তার জবাব দুই রকম হতে পারে — তা রক্ষা করা, নয়তো নাকচ করা। ‘প্রত্যাখ্যান’ শব্দের অর্থ "প্রত্যাখ্যান করা, অস্বীকার করা" — অর্থাৎ যা চাওয়া হয়েছে তাতে না বলা। তাই একই পরিস্থিতির দুই বিপরীত প্রান্তে দাঁড়িয়ে আছে ‘অনুরোধ’ ও ‘প্রত্যাখ্যান’।
 
-   **Remember for the exam** — opposite pairs of words that begin with ‘অনু-’:
+   **পরীক্ষার জন্য মনে রাখুন** — ‘অনু-’ দিয়ে শুরু হওয়া শব্দের বিপরীত শব্দজোড়:
 
    | শব্দ | বিপরীত |
    |---|---|
@@ -1873,7 +1873,7 @@
    | অনুলোম | প্রতিলোম |
    | অনুজ | অগ্রজ |
 
-   Notice the pattern: ‘অনু’ (towards, after) is often opposed by ‘বি’, ‘প্রতি’ or ‘নি’.
+   লক্ষ করুন ধরনটি: ‘অনু’ (দিকে, পরে) উপসর্গের বিপরীতে প্রায়ই বসে ‘বি’, ‘প্রতি’ বা ‘নি’।
 
    </blockquote>
    </details>
@@ -1891,19 +1891,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) মেঘমালা.** ‘কাদম্বিনী’ means a mass or row of clouds — ‘মেঘমালা’.
+   **সঠিক উত্তর: (খ) মেঘমালা।** ‘কাদম্বিনী’ অর্থ মেঘের সারি বা মেঘপুঞ্জ — অর্থাৎ ‘মেঘমালা’।
 
-   The dictionary gives ‘কাদম্বিনী’ as "a collection of clouds". It is a তৎসম, mostly poetic word. Poets use it for the dark rain clouds of the monsoon that gather in a long line across the sky. So the one-word meaning is ‘মেঘমালা’ (a garland of clouds).
+   অভিধানে ‘কাদম্বিনী’-র অর্থ "মেঘপুঞ্জ, মেঘমালা"। এটি একটি তৎসম শব্দ, ব্যবহার মূলত কাব্যে। বর্ষাকালে আকাশজুড়ে সারি বেঁধে জমা কালো মেঘ বোঝাতে কবিরা শব্দটি ব্যবহার করেন। তাই এর এক কথায় অর্থ ‘মেঘমালা’ (মেঘের মালা)।
 
-   Why the other options are wrong:
-   - (ক) নদী — river; synonyms are তটিনী, তরঙ্গিণী, স্রোতস্বিনী.
-   - (গ) হীত কামনা — wishing someone well (correct spelling ‘হিতকামনা’); this is ‘শুভেচ্ছা’.
-   - (ঘ) বলহীনা — a weak woman; it has nothing to do with clouds.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) নদী — এর প্রতিশব্দ তটিনী, তরঙ্গিণী, স্রোতস্বিনী।
+   - (গ) হীত কামনা — কারও মঙ্গল কামনা (শুদ্ধ বানান ‘হিতকামনা’); এর এক কথায় প্রকাশ ‘শুভেচ্ছা’।
+   - (ঘ) বলহীনা — শক্তিহীন নারী; মেঘের সঙ্গে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam** — synonyms of ‘মেঘ’:
-   জলদ, জলধর, বারিদ, নীরদ, পয়োদ, অম্বুদ, তোয়দ, ঘন, জীমূত, বলাহক.
+   **পরীক্ষার জন্য মনে রাখুন** — ‘মেঘ’-এর প্রতিশব্দ:
+   জলদ, জলধর, বারিদ, নীরদ, পয়োদ, অম্বুদ, তোয়দ, ঘন, জীমূত, বলাহক।
 
-   All of them mean "giver or holder of water": জল/বারি/নীর/পয়ঃ/অম্বু/তোয় all mean water, and ‘-দ’ means giver.
+   এগুলোর সবগুলোরই মানে "জলদাতা বা জলধারক": জল/বারি/নীর/পয়ঃ/অম্বু/তোয় — সবই জল বোঝায়, আর ‘-দ’ মানে দাতা।
 
    </blockquote>
    </details>
@@ -1921,18 +1921,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক) আকাশ.** ‘অম্বর’ means the sky, so its synonym is ‘আকাশ’.
+   **সঠিক উত্তর: ক) আকাশ।** ‘অম্বর’ শব্দের অর্থ আকাশ, তাই এর প্রতিশব্দ ‘আকাশ’।
 
-   The dictionary gives ‘অম্বর’ as "the sky, the firmament", and also "cloth" (as in ‘পীতাম্বর’, yellow cloth) and "ambergris". In synonym questions, the sense asked is almost always "sky". Be careful with the look-alike ‘অম্বু’, which means water — ‘অম্বুধি’ (sea) and ‘অম্বুদ’ (cloud) come from it, not from ‘অম্বর’.
+   অভিধানে ‘অম্বর’-এর অর্থ "আকাশ, গগন", সেই সঙ্গে "বস্ত্র" (যেমন ‘পীতাম্বর’ — হলুদ বস্ত্র) এবং "আম্বর নামক সুগন্ধি দ্রব্য"। প্রতিশব্দের প্রশ্নে প্রায় সবসময় "আকাশ" অর্থটিই চাওয়া হয়। সাবধান থাকুন দেখতে কাছাকাছি ‘অম্বু’ শব্দটি নিয়ে, যার অর্থ জল — ‘অম্বুধি’ (সমুদ্র) ও ‘অম্বুদ’ (মেঘ) এসেছে এই ‘অম্বু’ থেকে, ‘অম্বর’ থেকে নয়।
 
-   Why the other options are wrong:
-   - খ) পৃথিবী — earth; synonyms are ধরা, ধরিত্রী, বসুধা, মেদিনী, অবনী.
-   - গ) জল — water; that is ‘অম্বু’, not ‘অম্বর’.
-   - ঘ) সমুদ্র — sea; synonyms are অর্ণব, জলধি, পারাবার, রত্নাকর.
+   বাকি অপশনগুলো কেন ভুল:
+   - খ) পৃথিবী — এর প্রতিশব্দ ধরা, ধরিত্রী, বসুধা, মেদিনী, অবনী।
+   - গ) জল — সেটি ‘অম্বু’, ‘অম্বর’ নয়।
+   - ঘ) সমুদ্র — এর প্রতিশব্দ অর্ণব, জলধি, পারাবার, রত্নাকর।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Meaning | Synonyms |
+   | অর্থ | প্রতিশব্দ |
    |---|---|
    | আকাশ | অম্বর, গগন, নভঃ, ব্যোম, অন্তরীক্ষ, আসমান, দ্যুলোক |
    | জল | অম্বু, বারি, সলিল, নীর, উদক, তোয়, পানি |
@@ -1954,18 +1954,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) আদিত্য.** ‘আদিত্য’ is a name of the sun (and of the sun-god), so it is a synonym of ‘সূর্য’.
+   **সঠিক উত্তর: (খ) আদিত্য।** ‘আদিত্য’ সূর্যের (এবং সূর্যদেবতার) একটি নাম, তাই এটি ‘সূর্য’-এর প্রতিশব্দ।
 
-   In Hindu mythology the sun-god is a son of Aditi, so he is called ‘আদিত্য’ ("son of Aditi"). The dictionary gives ‘আদিত্য’ as "the sun-god; the sun". Many exams test whether you can separate sun words from moon words and from look-alike poetic words.
+   হিন্দু পুরাণ অনুসারে সূর্যদেব অদিতির পুত্র, সেই কারণেই তাঁর নাম ‘আদিত্য’ ("অদিতির সন্তান")। অভিধানে ‘আদিত্য’-র অর্থ "সূর্যদেব; সূর্য"। সূর্যবাচক শব্দ, চন্দ্রবাচক শব্দ আর দেখতে কাছাকাছি কাব্যিক শব্দগুলো আপনি আলাদা করতে পারেন কি না — পরীক্ষায় প্রায়ই সেটিই যাচাই করা হয়।
 
-   Why the other options are wrong:
-   - (ক) বিধু — the moon, not the sun.
-   - (গ) অর্ণব — the sea or ocean.
-   - (ঘ) অলক — a curl of hair (‘অলকগুচ্ছ’).
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) বিধু — চাঁদ, সূর্য নয়।
+   - (গ) অর্ণব — সমুদ্র বা মহাসাগর।
+   - (ঘ) অলক — চুলের গোছা বা কুন্তল (‘অলকগুচ্ছ’)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Meaning | Synonyms |
+   | অর্থ | প্রতিশব্দ |
    |---|---|
    | সূর্য | রবি, ভানু, তপন, দিবাকর, ভাস্কর, আদিত্য, মার্তণ্ড, অংশুমালী, সবিতা, দিনমণি |
    | চাঁদ | শশী, শশধর, শশাঙ্ক, ইন্দু, বিধু, সুধাংশু, হিমাংশু, নিশাকর |
@@ -1987,19 +1987,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সদাচার.** ‘শিষ্টাচার’ means polite, decent behaviour, and ‘সদাচার’ means good, proper conduct — the two are synonyms.
+   **সঠিক উত্তর: (ক) সদাচার।** ‘শিষ্টাচার’ অর্থ ভদ্র ও মার্জিত আচরণ, আর ‘সদাচার’ অর্থ সৎ ও যথাযথ আচরণ — দুটি শব্দ সমার্থক।
 
-   ‘শিষ্টাচার’ = শিষ্ট (polite, cultured) + আচার (behaviour), joined by স্বরসন্ধি (অ + আ = আ). It means good manners. ‘সদাচার’ = সৎ (good) + আচার, joined by ব্যঞ্জনসন্ধি (ত becomes দ before a vowel). The dictionary gives it as "good or virtuous practice". Both words describe proper, decent conduct, so they share the same meaning.
+   ‘শিষ্টাচার’ = শিষ্ট (ভদ্র, মার্জিত) + আচার (আচরণ), স্বরসন্ধি দিয়ে যুক্ত (অ + আ = আ)। এর অর্থ ভদ্র ব্যবহার। ‘সদাচার’ = সৎ (ভালো) + আচার, ব্যঞ্জনসন্ধি দিয়ে যুক্ত (স্বরের আগে ত হয়ে যায় দ)। অভিধানে এর অর্থ "সৎ বা শুদ্ধ আচরণ"। দুটি শব্দই যথাযথ, ভদ্র আচরণ বোঝায়, তাই অর্থও এক।
 
-   Why the other options are wrong:
-   - (খ) সততা — honesty; a quality of character, not manners.
-   - (গ) মমতা — affection, tenderness.
-   - (ঘ) সংযম — self-control; related, but it does not mean polite behaviour.
+   বাকি অপশনগুলো কেন ভুল:
+   - (খ) সততা — সত্যনিষ্ঠা; এটি চরিত্রের গুণ, আচরণবিধি নয়।
+   - (গ) মমতা — স্নেহ, কোমলতা।
+   - (ঘ) সংযম — আত্মনিয়ন্ত্রণ; সম্পর্কিত হলেও এর অর্থ ভদ্র আচরণ নয়।
 
-   **Remember for the exam:**
-   - Synonyms of শিষ্টাচার: সদাচার, ভদ্রতা, সৌজন্য, সুশীলতা.
-   - Opposites: সদাচার — কদাচার / অনাচার; শিষ্ট — অশিষ্ট / দুষ্ট.
-   - Sandhi: সৎ + আচার = সদাচার; শিষ্ট + আচার = শিষ্টাচার; সৎ + উপদেশ = সদুপদেশ.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - শিষ্টাচার-এর সমার্থক শব্দ: সদাচার, ভদ্রতা, সৌজন্য, সুশীলতা।
+   - বিপরীত শব্দ: সদাচার — কদাচার / অনাচার; শিষ্ট — অশিষ্ট / দুষ্ট।
+   - সন্ধি: সৎ + আচার = সদাচার; শিষ্ট + আচার = শিষ্টাচার; সৎ + উপদেশ = সদুপদেশ।
 
    </blockquote>
    </details>
@@ -2017,16 +2017,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ) গূঢ়.** ‘ব্যক্ত’ means expressed or made open; ‘গূঢ়’ means hidden or secret — so they are opposites.
+   **সঠিক উত্তর: ঘ) গূঢ়।** ‘ব্যক্ত’ অর্থ প্রকাশিত বা খোলাখুলি জানানো; ‘গূঢ়’ অর্থ গোপন বা লুকানো — তাই এরা পরস্পর বিপরীত।
 
-   The dictionary gives ‘ব্যক্ত’ as "expressed, revealed, made known, manifest". ‘গূঢ়’ means "hidden, secret, deep", as in ‘গূঢ় রহস্য’ (a deep secret) or ‘গূঢ়ার্থ’ (hidden meaning). Something ব্যক্ত is out in the open; something গূঢ় is kept inside. Another accepted opposite is ‘অব্যক্ত’.
+   অভিধানে ‘ব্যক্ত’-র অর্থ "প্রকাশিত, উন্মোচিত, জ্ঞাপিত, সুস্পষ্ট"। ‘গূঢ়’ মানে "গোপন, নিগূঢ়, গভীর" — যেমন ‘গূঢ় রহস্য’ (গভীর রহস্য) বা ‘গূঢ়ার্থ’ (অন্তর্নিহিত অর্থ)। যা ব্যক্ত তা সবার সামনে উন্মুক্ত, আর যা গূঢ় তা ভেতরে লুকানো। ‘অব্যক্ত’ শব্দটিও এর আরেকটি স্বীকৃত বিপরীত শব্দ।
 
-   Why the other options are wrong:
-   - ক) ত্যক্ত — "abandoned" or "annoyed" (‘ত্যক্ত-বিরক্ত’); it only rhymes with ‘ব্যক্ত’.
-   - খ) গ্রাহ্য — "acceptable"; its opposite is ‘অগ্রাহ্য’.
-   - গ) দৃঢ় — "firm, strong"; its opposite is ‘শিথিল’.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক) ত্যক্ত — "পরিত্যক্ত" বা "বিরক্ত" (‘ত্যক্ত-বিরক্ত’); কেবল ‘ব্যক্ত’-র সঙ্গে ধ্বনিতে মিল আছে।
+   - খ) গ্রাহ্য — "গ্রহণযোগ্য"; এর বিপরীত শব্দ ‘অগ্রাহ্য’।
+   - গ) দৃঢ় — "শক্ত, মজবুত"; এর বিপরীত শব্দ ‘শিথিল’।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
    | শব্দ | বিপরীত |
    |---|---|
@@ -2047,23 +2047,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 'বিটপী'.** 'বিটপী' is a synonym (a word with the same meaning) of 'বৃক্ষ', which means *tree*.
+   **সঠিক উত্তর: ‘বিটপী’।** ‘বিটপী’ হলো ‘বৃক্ষ’ শব্দের প্রতিশব্দ, অর্থাৎ সমার্থক শব্দ; দুটিরই অর্থ *গাছ*।
 
-   'বৃক্ষ' is a তৎসম word, that is, a word taken from Sanskrit without change. Bangla has many Sanskrit-origin words for "tree", and exams like to ask any one of them. 'বিটপী' comes from 'বিটপ', which means a branch or a young shoot, so 'বিটপী' is "the one that has branches" — a tree.
+   ‘বৃক্ষ’ একটি তৎসম শব্দ, অর্থাৎ সংস্কৃত থেকে অবিকৃতভাবে বাংলায় আসা শব্দ। "গাছ" বোঝাতে বাংলায় সংস্কৃতমূলক শব্দের সংখ্যা অনেক, আর পরীক্ষায় তার যেকোনো একটি ধরা হয়। ‘বিটপী’ এসেছে ‘বিটপ’ থেকে, যার অর্থ শাখা বা কচি ডাল; সুতরাং ‘বিটপী’ মানে "যার শাখা আছে" — অর্থাৎ গাছ।
 
-   The entry has no printed options, so only the answer word is checked here.
+   এই এন্ট্রিতে কোনো অপশন ছাপা নেই, তাই এখানে কেবল উত্তরশব্দটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Meaning |
+   | শব্দ | অর্থ |
    |---|---|
    | তরু, বিটপী, পাদপ, দ্রুম, শাখী, মহীরুহ | গাছ / tree |
-   | কানন, অরণ্য, বন, জঙ্গল, বিপিন, কান্তার, অটবী | forest — **not** tree |
-   | পল্লব, কিশলয় | young leaf |
+   | কানন, অরণ্য, বন, জঙ্গল, বিপিন, কান্তার, অটবী | বন — গাছ **নয়** |
+   | পল্লব, কিশলয় | কচি পাতা |
 
-   - 'পাদপ' = the one that drinks (water) with its feet, i.e. its roots.
-   - 'মহীরুহ' = the one that grows out of the earth; it usually means a very large tree.
-   - A common trap: 'কানন' looks like a tree word but it means a forest or garden.
+   - ‘পাদপ’ = যে পা দিয়ে, অর্থাৎ শিকড় দিয়ে (জল) পান করে।
+   - ‘মহীরুহ’ = যে মহী বা পৃথিবী ভেদ করে ওঠে; সাধারণত খুব বড় গাছ বোঝাতে ব্যবহৃত হয়।
+   - একটি প্রচলিত ফাঁদ: ‘কানন’ দেখতে গাছবাচক শব্দের মতো হলেও এর অর্থ বন বা উদ্যান।
 
    </blockquote>
    </details>
@@ -2074,22 +2074,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 'মেঘ'.** 'কাদম্বিনী' means a line or mass of clouds (মেঘমালা), so the short answer is 'মেঘ' (cloud).
+   **সঠিক উত্তর: ‘মেঘ’।** ‘কাদম্বিনী’ অর্থ মেঘের সারি বা মেঘপুঞ্জ (মেঘমালা), তাই সংক্ষেপে উত্তর ‘মেঘ’।
 
-   'কাদম্বিনী' is a তৎসম (Sanskrit-origin) word. It is used in poetry for a dark row of rain clouds. Because it refers to many clouds together, dictionaries give its meaning as 'মেঘমালা' or 'মেঘপুঞ্জ'. In a one-word MCQ, 'মেঘ' is accepted.
+   ‘কাদম্বিনী’ একটি তৎসম (সংস্কৃতমূলক) শব্দ। কবিতায় বর্ষার কালো মেঘের সারি বোঝাতে এটি ব্যবহৃত হয়। যেহেতু শব্দটি একসঙ্গে অনেক মেঘ বোঝায়, তাই অভিধানে এর অর্থ দেওয়া হয় ‘মেঘমালা’ বা ‘মেঘপুঞ্জ’। এক-শব্দের MCQ-তে ‘মেঘ’ উত্তরটিই গ্রহণযোগ্য।
 
-   The entry has no printed options, so only the answer word is checked here.
+   এই এন্ট্রিতে কোনো অপশন ছাপা নেই, তাই এখানে কেবল উত্তরশব্দটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Meaning |
+   | শব্দ | অর্থ |
    |---|---|
    | জলধর, জলদ, নীরদ, বারিদ, পয়োদ, অম্বুদ, ঘন, তোয়দ, বলাহক | মেঘ (cloud) |
-   | কাদম্বিনী | মেঘমালা (a mass of clouds) |
+   | কাদম্বিনী | মেঘমালা (মেঘের সারি) |
    | সৌদামিনী, বিজলি, তড়িৎ, ক্ষণপ্রভা, চপলা | বিদ্যুৎ (lightning) |
 
-   - Many cloud words end in "-দ" or "-ধর" because they mean "giver / holder of water": জল + দ = জলদ.
-   - Do not mix up 'কাদম্বিনী' (clouds) with 'সৌদামিনী' (lightning).
+   - মেঘবাচক অনেক শব্দের শেষে "-দ" বা "-ধর" থাকে, কারণ শব্দগুলোর মানে "জলদাতা / জলধারক": জল + দ = জলদ।
+   - ‘কাদম্বিনী’ (মেঘ) আর ‘সৌদামিনী’ (বিদ্যুৎ) গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>
@@ -2101,22 +2101,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 'অহি'.** 'অহি' is a তৎসম (Sanskrit-origin) synonym of 'সাপ' (snake).
+   **সঠিক উত্তর: ‘অহি’।** ‘অহি’ হলো ‘সাপ’ শব্দের একটি তৎসম (সংস্কৃতমূলক) প্রতিশব্দ।
 
-   Bangla has a long list of words for snake, and exams often place one of them among words for other animals. Many snake words describe a feature of the snake: 'ভুজঙ্গ' and 'উরগ' mean "the one that moves on its chest", and 'ফণী' means "the one with a hood (ফণা)".
+   বাংলায় সাপবাচক শব্দের তালিকা বেশ দীর্ঘ, আর পরীক্ষায় প্রায়ই তার একটি শব্দকে অন্য প্রাণীর নামের মাঝখানে বসিয়ে দেওয়া হয়। সাপবাচক অনেক শব্দই সাপের কোনো বৈশিষ্ট্য থেকে তৈরি: ‘ভুজঙ্গ’ ও ‘উরগ’ মানে "যে বুকে ভর দিয়ে চলে", আর ‘ফণী’ মানে "যার ফণা আছে"।
 
-   The entry has no printed options, so only the answer word is checked here.
+   এই এন্ট্রিতে কোনো অপশন ছাপা নেই, তাই এখানে কেবল উত্তরশব্দটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Meaning |
+   | শব্দ | অর্থ |
    |---|---|
    | অহি, সর্প, ভুজঙ্গ, ভুজগ, উরগ, ফণী, নাগ, বিষধর, আশীবিষ, পন্নগ, কুণ্ডলী | সাপ (snake) |
-   | ধেনু, গাভী | cow |
-   | পরভৃত, পিক | cuckoo |
-   | বিহঙ্গ, খগ, দ্বিজ, পক্ষী | bird |
+   | ধেনু, গাভী | গরু |
+   | পরভৃত, পিক | কোকিল |
+   | বিহঙ্গ, খগ, দ্বিজ, পক্ষী | পাখি |
 
-   - 'নাগ' also means elephant in some texts, but in synonym MCQs it is listed for snake.
+   - কোনো কোনো গ্রন্থে ‘নাগ’ শব্দে হাতিও বোঝায়, তবে প্রতিশব্দের MCQ-তে এটি সাপের তালিকাতেই ধরা হয়।
 
    </blockquote>
    </details>
@@ -2133,22 +2133,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) গ্রহীতা.** 'দাতা' is the person who gives; 'গ্রহীতা' is the person who receives. Giving and receiving are opposite actions, so they form an antonym (বিপরীতার্থক শব্দ) pair.
+   **সঠিক উত্তর: (গ) গ্রহীতা।** ‘দাতা’ হলেন যিনি দেন; ‘গ্রহীতা’ হলেন যিনি গ্রহণ করেন। দেওয়া আর নেওয়া পরস্পর বিপরীত কাজ, তাই শব্দ দুটি বিপরীতার্থক শব্দের জোড়।
 
-   An antonym is a word whose meaning is the opposite of another word. Here both words come from Sanskrit: 'দাতা' from the root দা (to give) and 'গ্রহীতা' from the root গ্রহ্ (to take).
+   বিপরীতার্থক শব্দ হলো এমন শব্দ, যার অর্থ অন্য একটি শব্দের ঠিক উল্টো। এখানে শব্দ দুটিই সংস্কৃত থেকে আসা: ‘দাতা’ এসেছে দা (দেওয়া) ধাতু থেকে, আর ‘গ্রহীতা’ এসেছে গ্রহ্ (গ্রহণ করা) ধাতু থেকে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) দাত্রী — this is the feminine form of 'দাতা' (a woman who gives), not its opposite.
-   - (খ) দানকারী — this means "one who donates", a synonym of 'দাতা'.
-   - (ঘ) গৃহীতা — a wrong spelling made to trap you; the correct word is 'গ্রহীতা'. ('গৃহীত' means "accepted".)
+   - (ক) দাত্রী — এটি ‘দাতা’-র স্ত্রীবাচক রূপ (যে নারী দান করেন), বিপরীত শব্দ নয়।
+   - (খ) দানকারী — এর অর্থ "যিনি দান করেন", অর্থাৎ ‘দাতা’-রই সমার্থক।
+   - (ঘ) গৃহীতা — ফাঁদে ফেলার জন্য দেওয়া ভুল বানান; শুদ্ধ শব্দ ‘গ্রহীতা’। (‘গৃহীত’ মানে "গ্রহণ করা হয়েছে এমন"।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Antonym |
+   | শব্দ | বিপরীত শব্দ |
    |---|---|
    | দাতা | গ্রহীতা |
-   | অধমর্ণ (debtor) | উত্তমর্ণ (creditor) |
+   | অধমর্ণ (ঋণগ্রহীতা) | উত্তমর্ণ (ঋণদাতা) |
    | আদান | প্রদান |
    | ক্রেতা | বিক্রেতা |
 
