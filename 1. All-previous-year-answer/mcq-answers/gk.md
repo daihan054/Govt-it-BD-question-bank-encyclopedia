@@ -1286,20 +1286,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Sector 2.** During the 1971 Liberation War, Dhaka city fell under Sector 2.
+   **সঠিক উত্তর: (a) ২ নম্বর সেক্টর।** ১৯৭১ সালের মুক্তিযুদ্ধে ঢাকা শহর পড়েছিল ২ নম্বর সেক্টরের অধীনে।
 
-   In July 1971 the Bangladesh Forces split the whole country into **11 sectors** so that each area had one commander. Sector 2 covered the districts of **Dhaka, Comilla and Faridpur and part of Noakhali**. Its headquarters was at **Melaghar** near Agartala, India. Its first commander was **Major Khaled Mosharraf**, and later **Major A.T.M. Haider** took over. The famous urban guerrilla group of Dhaka, the **Crack Platoon**, fought under this sector.
+   ১৯৭১ সালের জুলাই মাসে বাংলাদেশ ফোর্সেস পুরো দেশকে **১১টি সেক্টরে** ভাগ করে, যাতে প্রতিটি এলাকার জন্য একজন করে অধিনায়ক থাকে। ২ নম্বর সেক্টরের আওতায় ছিল **ঢাকা, কুমিল্লা ও ফরিদপুর জেলা এবং নোয়াখালীর একাংশ**। এর সদর দপ্তর ছিল ভারতের আগরতলার কাছে **মেলাঘরে**। প্রথম সেক্টর কমান্ডার ছিলেন **মেজর খালেদ মোশাররফ**, পরে দায়িত্ব নেন **মেজর এ টি এম হায়দার**। ঢাকার বিখ্যাত শহুরে গেরিলা দল **ক্র্যাক প্লাটুন** এই সেক্টরের অধীনেই যুদ্ধ করেছে।
 
-   Why the other options are wrong:
-   - **Sector 4** covered the Sylhet region from Habiganj to Kanairghat (commander Major C.R. Dutta).
-   - **Sector 7** covered Rajshahi, Pabna, Bogura and part of Dinajpur (commanders Major Nazmul Haque, then Major Kazi Nuruzzaman).
-   - **Sector 11** covered Mymensingh and Tangail (commanders Major Ziaur Rahman, Major Abu Taher, Squadron Leader M. Hamidullah Khan).
+   বাকি অপশনগুলো কেন ভুল:
+   - **৪ নম্বর সেক্টর** ছিল সিলেট অঞ্চলের, হবিগঞ্জ থেকে কানাইঘাট পর্যন্ত (অধিনায়ক মেজর সি আর দত্ত)।
+   - **৭ নম্বর সেক্টর** ছিল রাজশাহী, পাবনা, বগুড়া ও দিনাজপুরের একাংশ নিয়ে (অধিনায়ক মেজর নাজমুল হক, পরে মেজর কাজী নুরুজ্জামান)।
+   - **১১ নম্বর সেক্টর** ছিল ময়মনসিংহ ও টাঙ্গাইল নিয়ে (অধিনায়ক মেজর জিয়াউর রহমান, মেজর আবু তাহের, স্কোয়াড্রন লিডার এম হামিদুল্লাহ খান)।
 
-   **Remember for the exam**
-   - Total sectors: **11**; Sector 10 was the naval (and inland river port) sector with no fixed commander.
-   - Sector commanders' conference: 10–17 July 1971.
-   - Three brigade forces: **Z Force** (Ziaur Rahman), **K Force** (Khaled Mosharraf), **S Force** (K.M. Shafiullah).
-   - Sector 1: Chattogram and Chittagong Hill Tracts (Ziaur Rahman, then Rafiqul Islam).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মোট সেক্টর: **১১**টি; ১০ নম্বর সেক্টর ছিল নৌ (এবং অভ্যন্তরীণ নদীবন্দর) সেক্টর, এর কোনো নির্দিষ্ট অধিনায়ক ছিল না।
+   - সেক্টর কমান্ডারদের সম্মেলন: ১০–১৭ জুলাই ১৯৭১।
+   - তিনটি ব্রিগেড ফোর্স: **জেড ফোর্স** (জিয়াউর রহমান), **কে ফোর্স** (খালেদ মোশাররফ), **এস ফোর্স** (কে এম শফিউল্লাহ)।
+   - ১ নম্বর সেক্টর: চট্টগ্রাম ও পার্বত্য চট্টগ্রাম (জিয়াউর রহমান, পরে রফিকুল ইসলাম)।
 
    </blockquote>
    </details>
@@ -1316,20 +1316,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) China.** China is Bangladesh's largest trading partner when imports and exports are added together.
+   **সঠিক উত্তর: (c) চীন।** আমদানি ও রপ্তানি একসঙ্গে ধরলে চীনই বাংলাদেশের বৃহত্তম বাণিজ্যিক অংশীদার।
 
-   A *trading partner* is ranked by total trade, that is imports plus exports. Bangladesh buys a huge amount from China: machinery, raw cotton, yarn, fabrics, chemicals and electronics. Because these imports are so large, China comes first in total trade, even though Bangladesh sells much less to China than it buys. Bangladesh Bureau of Statistics data for FY24 showed China first and India second; reports from the Chinese embassy say China has been Bangladesh's top trading partner every year since 2010.
+   *বাণিজ্যিক অংশীদার*-এর অবস্থান ঠিক হয় মোট বাণিজ্যের ভিত্তিতে, অর্থাৎ আমদানি ও রপ্তানি যোগ করে। বাংলাদেশ চীন থেকে বিপুল পরিমাণ পণ্য কেনে: যন্ত্রপাতি, কাঁচা তুলা, সুতা, কাপড়, রাসায়নিক ও ইলেকট্রনিকস। এই আমদানির অঙ্ক এত বড় যে মোট বাণিজ্যে চীন প্রথম স্থানে থাকে, যদিও বাংলাদেশ চীনের কাছে যা বিক্রি করে তা কেনার তুলনায় অনেক কম। বাংলাদেশ পরিসংখ্যান ব্যুরোর ২০২৩-২৪ অর্থবছরের তথ্যে চীন প্রথম ও ভারত দ্বিতীয় স্থানে ছিল; চীনা দূতাবাসের প্রতিবেদন অনুযায়ী ২০১০ সাল থেকে প্রতি বছরই চীন বাংলাদেশের শীর্ষ বাণিজ্যিক অংশীদার।
 
-   Why the other options are wrong:
-   - **India** is the second-largest source of imports and usually second in total trade.
-   - **USA** is the largest *single-country* destination of Bangladesh's exports (mainly ready-made garments), but its total trade with Bangladesh is smaller than China's.
-   - **Japan** is an important development partner (biggest bilateral aid giver), not the biggest trade partner.
+   বাকি অপশনগুলো কেন ভুল:
+   - **ভারত** আমদানির দ্বিতীয় বৃহত্তম উৎস এবং সাধারণত মোট বাণিজ্যে দ্বিতীয়।
+   - **যুক্তরাষ্ট্র** বাংলাদেশের রপ্তানির বৃহত্তম *একক দেশভিত্তিক* গন্তব্য (মূলত তৈরি পোশাক), কিন্তু বাংলাদেশের সঙ্গে তার মোট বাণিজ্য চীনের চেয়ে কম।
+   - **জাপান** গুরুত্বপূর্ণ উন্নয়ন সহযোগী (বৃহত্তম দ্বিপাক্ষিক সহায়তাদাতা), বৃহত্তম বাণিজ্যিক অংশীদার নয়।
 
-   **Remember for the exam**
-   - Largest import source: **China**. Second: **India**.
-   - Largest single export destination: **USA**; largest export *region*: the **European Union**.
-   - Main export product: ready-made garments (RMG), over 80% of export earnings.
-   - Bangladesh has a large trade deficit with China.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - আমদানির বৃহত্তম উৎস: **চীন**। দ্বিতীয়: **ভারত**।
+   - রপ্তানির বৃহত্তম একক গন্তব্য: **যুক্তরাষ্ট্র**; বৃহত্তম রপ্তানি *অঞ্চল*: **ইউরোপীয় ইউনিয়ন**।
+   - প্রধান রপ্তানি পণ্য: তৈরি পোশাক (আরএমজি), রপ্তানি আয়ের ৮০ শতাংশেরও বেশি।
+   - চীনের সঙ্গে বাংলাদেশের বিশাল বাণিজ্য ঘাটতি রয়েছে।
 
    </blockquote>
    </details>
@@ -1346,20 +1346,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Afghanistan.** Afghanistan is far away in Central/South Asia and is not counted as a neighbour of Bangladesh.
+   **সঠিক উত্তর: (a) আফগানিস্তান।** আফগানিস্তান মধ্য/দক্ষিণ এশিয়ার অনেক দূরের একটি দেশ, একে বাংলাদেশের প্রতিবেশী হিসেবে গণ্য করা হয় না।
 
-   Bangladesh shares a land border with only **two** countries: **India** (on three sides, about 4,100 km) and **Myanmar** (in the south-east, about 270 km). Nepal and Bhutan do not touch Bangladesh, but they are very close: only a thin strip of Indian land, the **Siliguri Corridor** (the "chicken's neck"), lies between them and Bangladesh. That is why they are treated as near neighbours, and both are fellow members of SAARC and BBIN. Afghanistan is also a SAARC member, but it is separated from Bangladesh by India and Pakistan and lies thousands of kilometres away.
+   বাংলাদেশের স্থলসীমানা আছে কেবল **দুটি** দেশের সঙ্গে: **ভারত** (তিন দিকে, প্রায় ৪,১০০ কিলোমিটার) ও **মিয়ানমার** (দক্ষিণ-পূর্বে, প্রায় ২৭০ কিলোমিটার)। নেপাল ও ভুটান বাংলাদেশকে স্পর্শ করে না, তবে খুবই কাছে: তাদের আর বাংলাদেশের মাঝে আছে ভারতীয় ভূখণ্ডের সরু একটি ফালি, **শিলিগুড়ি করিডোর** (যাকে বলে ‘চিকেন’স নেক’)। সে কারণেই তাদের নিকট প্রতিবেশী ধরা হয়, আর দুটি দেশই সার্ক ও বিবিআইএন-এর সদস্য। আফগানিস্তানও সার্কের সদস্য, কিন্তু বাংলাদেশ থেকে একে আলাদা করে রেখেছে ভারত ও পাকিস্তান, আর দূরত্ব হাজার হাজার কিলোমিটার।
 
-   Why the other options are wrong:
-   - **Nepal**: close neighbour, just across the Siliguri Corridor.
-   - **Myanmar**: a real border neighbour.
-   - **Bhutan**: close neighbour, also across the Siliguri Corridor; Bhutan was the first country to recognise Bangladesh (6 December 1971).
+   বাকি অপশনগুলো কেন ভুল:
+   - **নেপাল**: নিকট প্রতিবেশী, শিলিগুড়ি করিডোরের ওপারেই।
+   - **মিয়ানমার**: প্রকৃত সীমান্তবর্তী প্রতিবেশী।
+   - **ভুটান**: নিকট প্রতিবেশী, এটিও করিডোরের ওপারে; ভুটানই প্রথম দেশ হিসেবে বাংলাদেশকে স্বীকৃতি দেয় (৬ ডিসেম্বর ১৯৭১)।
 
-   **Remember for the exam**
-   - Land neighbours: India and Myanmar only. Bay of Bengal lies to the south.
-   - Bangladesh–India border is the 5th longest land border in the world.
-   - Bangladesh districts bordering Myanmar: Cox's Bazar, Bandarban, Rangamati.
-   - BBIN = Bangladesh, Bhutan, India, Nepal.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - স্থল প্রতিবেশী: কেবল ভারত ও মিয়ানমার। দক্ষিণে বঙ্গোপসাগর।
+   - বাংলাদেশ–ভারত সীমান্ত বিশ্বের ৫ম দীর্ঘতম স্থলসীমান্ত।
+   - মিয়ানমার সীমান্তবর্তী বাংলাদেশি জেলা: কক্সবাজার, বান্দরবান, রাঙামাটি।
+   - বিবিআইএন = বাংলাদেশ, ভুটান, ভারত, নেপাল।
 
    </blockquote>
    </details>
@@ -1376,20 +1376,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Naf.** The Naf river forms part of the boundary between Bangladesh and Myanmar.
+   **সঠিক উত্তর: (a) নাফ।** বাংলাদেশ ও মিয়ানমারের সীমানার একটি অংশ গড়ে তুলেছে নাফ নদী।
 
-   The Naf is a tidal river in the far south-east. It flows into the Bay of Bengal between **Teknaf** (Cox's Bazar, Bangladesh) on the west bank and **Maungdaw** (Rakhine State, Myanmar) on the east bank. Because it is a border river, it is often in the news about Rohingya refugees crossing into Bangladesh. St. Martin's Island lies near its mouth.
+   নাফ দক্ষিণ-পূর্ব প্রান্তের একটি জোয়ারভাটার নদী। এটি বঙ্গোপসাগরে পড়েছে, যার পশ্চিম তীরে **টেকনাফ** (কক্সবাজার, বাংলাদেশ) আর পূর্ব তীরে **মংডু** (রাখাইন রাজ্য, মিয়ানমার)। সীমান্ত নদী হওয়ায় রোহিঙ্গা শরণার্থীদের বাংলাদেশে প্রবেশ নিয়ে সংবাদে প্রায়ই এর নাম আসে। এর মোহনার কাছেই সেন্ট মার্টিন্স দ্বীপ।
 
-   Why the other options are wrong:
-   - **Karnaphuli** flows through Chattogram city and Kaptai Lake; it is fully inside Bangladesh.
-   - **Teesta** comes from Sikkim, India, and enters Bangladesh in the north (Nilphamari/Lalmonirhat); it is an India–Bangladesh shared river.
-   - **Halda** in Chattogram is the only natural carp breeding ground of Bangladesh; it does not touch any border.
+   বাকি অপশনগুলো কেন ভুল:
+   - **কর্ণফুলী** চট্টগ্রাম শহর ও কাপ্তাই হ্রদের ভেতর দিয়ে বয়ে গেছে; এটি পুরোপুরি বাংলাদেশের ভেতরে।
+   - **তিস্তা** ভারতের সিকিম থেকে এসে উত্তরে (নীলফামারী/লালমনিরহাট) বাংলাদেশে ঢুকেছে; এটি ভারত–বাংলাদেশের অভিন্ন নদী।
+   - চট্টগ্রামের **হালদা** বাংলাদেশের একমাত্র প্রাকৃতিক কার্প মাছের প্রজননক্ষেত্র; এটি কোনো সীমান্ত স্পর্শ করে না।
 
-   **Remember for the exam**
-   - Border river with Myanmar: **Naf**.
-   - Common rivers with India: **54**; with Myanmar: **3** (Naf, Sangu, Matamuhuri are usually cited).
-   - Halda: natural fish (carp) breeding ground; declared Bangabandhu Fisheries Heritage.
-   - Kaptai Lake was created on the Karnaphuli.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মিয়ানমারের সঙ্গে সীমান্ত নদী: **নাফ**।
+   - ভারতের সঙ্গে অভিন্ন নদী: **৫৪**টি; মিয়ানমারের সঙ্গে: **৩**টি (সাধারণত নাফ, সাঙ্গু, মাতামুহুরীর নাম উল্লেখ করা হয়)।
+   - হালদা: প্রাকৃতিক মাছের (কার্প) প্রজননক্ষেত্র; ঘোষিত হয়েছে বঙ্গবন্ধু মৎস্য হেরিটেজ হিসেবে।
+   - কাপ্তাই হ্রদ তৈরি হয়েছে কর্ণফুলী নদীর ওপর।
 
    </blockquote>
    </details>
@@ -1406,20 +1406,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) BSEC.** The Bangladesh Securities and Exchange Commission (BSEC) is the regulator of the stock (capital) market.
+   **সঠিক উত্তর: (b) বিএসইসি।** বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন (বিএসইসি) হলো শেয়ারবাজারের (পুঁজিবাজারের) নিয়ন্ত্রক সংস্থা।
 
-   A *regulator* is a government body that makes the rules and checks that everyone follows them. BSEC was set up on **8 June 1993** under the Securities and Exchange Commission Act, 1993, and works under the Ministry of Finance. It approves IPOs (initial public offerings, when a company first sells shares to the public), licenses brokers and merchant banks, and protects investors. It was renamed from "SEC" to "BSEC" in 2012.
+   *নিয়ন্ত্রক সংস্থা* হলো সরকারি সেই প্রতিষ্ঠান, যা নিয়ম তৈরি করে এবং সবাই তা মানছে কি না দেখে। বিএসইসি প্রতিষ্ঠিত হয় **৮ জুন ১৯৯৩** সালে, সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন আইন, ১৯৯৩ অনুযায়ী, আর এটি কাজ করে অর্থ মন্ত্রণালয়ের অধীনে। এটি আইপিও (ইনিশিয়াল পাবলিক অফারিং, অর্থাৎ কোনো কোম্পানি প্রথমবার জনসাধারণের কাছে শেয়ার বিক্রি করা) অনুমোদন দেয়, ব্রোকার ও মার্চেন্ট ব্যাংককে লাইসেন্স দেয় এবং বিনিয়োগকারীদের স্বার্থ রক্ষা করে। ২০১২ সালে ‘এসইসি’ থেকে নাম বদলে হয় ‘বিএসইসি’।
 
-   Why the other options are wrong:
-   - **Bangladesh Bank** regulates banks and money supply, not the stock market.
-   - **NBR** (National Board of Revenue) collects taxes, customs duty and VAT.
-   - **DSE** (Dhaka Stock Exchange) is a market where shares are bought and sold; it is regulated *by* BSEC.
+   বাকি অপশনগুলো কেন ভুল:
+   - **বাংলাদেশ ব্যাংক** ব্যাংক ও অর্থ সরবরাহ নিয়ন্ত্রণ করে, শেয়ারবাজার নয়।
+   - **এনবিআর** (জাতীয় রাজস্ব বোর্ড) কর, শুল্ক ও ভ্যাট আদায় করে।
+   - **ডিএসই** (ঢাকা স্টক এক্সচেঞ্জ) হলো সেই বাজার, যেখানে শেয়ার কেনাবেচা হয়; এটি নিজেই বিএসইসি **দ্বারা** নিয়ন্ত্রিত।
 
-   **Remember for the exam**
-   - Stock exchanges: **DSE** (Dhaka, 1954) and **CSE** (Chittagong, 1995).
-   - BSEC structure: one Chairman and four Commissioners.
-   - Insurance is regulated by **IDRA**; microcredit by **MRA**.
-   - Before 1993, the market was controlled under the Capital Issues Act 1947.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - স্টক এক্সচেঞ্জ: **ডিএসই** (ঢাকা, ১৯৫৪) ও **সিএসই** (চট্টগ্রাম, ১৯৯৫)।
+   - বিএসইসির কাঠামো: একজন চেয়ারম্যান ও চারজন কমিশনার।
+   - বিমা নিয়ন্ত্রণ করে **আইডিআরএ**; ক্ষুদ্রঋণ নিয়ন্ত্রণ করে **এমআরএ**।
+   - ১৯৯৩ সালের আগে বাজার নিয়ন্ত্রিত হতো ক্যাপিটাল ইস্যুজ অ্যাক্ট ১৯৪৭-এর অধীনে।
 
    </blockquote>
    </details>
@@ -1436,19 +1436,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 6.15 km.** The Padma Multipurpose Bridge is 6.15 km long, the longest bridge in Bangladesh.
+   **সঠিক উত্তর: (c) ৬.১৫ কিলোমিটার।** পদ্মা বহুমুখী সেতুর দৈর্ঘ্য ৬.১৫ কিলোমিটার, যা বাংলাদেশের দীর্ঘতম সেতু।
 
-   It is a two-level steel-truss bridge: a four-lane road on the upper deck and a single-track railway on the lower deck. It joins **Mawa (Munshiganj)** with **Janjira (Shariatpur)** and links the south-west of the country directly with Dhaka. It was built with Bangladesh's own money after the World Bank withdrew its loan in 2012. It opened on **25 June 2022**. Its width is usually given as **18.10 m**, with 41 spans of 150 m each on 42 piers.
+   এটি দ্বিতল ইস্পাতের ট্রাস সেতু: উপরের তলায় চার লেনের সড়ক আর নিচের তলায় এক লাইনের রেলপথ। এটি **মাওয়া (মুন্সিগঞ্জ)**-কে **জাজিরা (শরীয়তপুর)**-র সঙ্গে যুক্ত করেছে এবং দেশের দক্ষিণ-পশ্চিমাঞ্চলকে সরাসরি ঢাকার সঙ্গে সংযুক্ত করেছে। ২০১২ সালে বিশ্বব্যাংক ঋণ প্রত্যাহার করে নেওয়ার পর এটি নির্মিত হয় বাংলাদেশের নিজস্ব অর্থায়নে। সেতুটি উদ্বোধন হয় **২৫ জুন ২০২২** তারিখে। এর প্রস্থ সাধারণত বলা হয় **১৮.১০ মিটার**, আর ৪২টি পিলারের ওপর ১৫০ মিটার করে ৪১টি স্প্যান রয়েছে।
 
-   Why the other options are wrong:
-   - **4.8 km** is close to the length of Bangabandhu (Jamuna) Bridge, which is about 4.8 km.
-   - **5.8 km** and **7.15 km** are not the length of any famous Bangladeshi bridge.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৪.৮ কিলোমিটার** বঙ্গবন্ধু (যমুনা) সেতুর দৈর্ঘ্যের কাছাকাছি, যা প্রায় ৪.৮ কিলোমিটার।
+   - **৫.৮ কিলোমিটার** ও **৭.১৫ কিলোমিটার** বাংলাদেশের বিখ্যাত কোনো সেতুরই দৈর্ঘ্য নয়।
 
-   **Remember for the exam**
-   - Main contractor: China Major Bridge Engineering Company; river training: Sinohydro.
-   - Spans: 41; piers: 42; each span 150 m.
-   - Rail link on the bridge opened in October 2023.
-   - Bangabandhu (Jamuna) Bridge: 4.8 km, opened 1998.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মূল ঠিকাদার: চায়না মেজর ব্রিজ ইঞ্জিনিয়ারিং কোম্পানি; নদীশাসন: সিনোহাইড্রো।
+   - স্প্যান: ৪১টি; পিলার: ৪২টি; প্রতিটি স্প্যান ১৫০ মিটার।
+   - সেতুর ওপরের রেল সংযোগ চালু হয় ২০২৩ সালের অক্টোবরে।
+   - বঙ্গবন্ধু (যমুনা) সেতু: ৪.৮ কিলোমিটার, উদ্বোধন ১৯৯৮ সালে।
 
    </blockquote>
    </details>
