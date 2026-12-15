@@ -9673,21 +9673,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) South Africa.** South Africa is called the **"Rainbow Nation"**. The name was coined by **Archbishop Desmond Tutu** for the new, post-apartheid South Africa after its first democratic election in **1994**.
+   **সঠিক উত্তর: (d) দক্ষিণ আফ্রিকা।** দক্ষিণ আফ্রিকাকে বলা হয় **“রেইনবো নেশন”** (রংধনু জাতি)। ১৯৯৪ সালে দেশটির প্রথম গণতান্ত্রিক নির্বাচনের পর বর্ণবাদ-পরবর্তী নতুন দক্ষিণ আফ্রিকার জন্য নামটি দেন **আর্চবিশপ ডেসমন্ড টুটু**।
 
-   *Apartheid* was the system of racial separation and discrimination that ruled South Africa until the early 1990s. In 1994 people of all races voted together for the first time, and **Nelson Mandela** became the first Black president. Tutu used the picture of a rainbow — many different colours living side by side in harmony — to describe the country's many races, languages and cultures coming together peacefully.
+   *অ্যাপার্টহাইড* ছিল বর্ণ-পৃথকীকরণ ও বৈষম্যের সেই ব্যবস্থা, যা নব্বইয়ের দশকের শুরু পর্যন্ত দক্ষিণ আফ্রিকা শাসন করেছে। ১৯৯৪ সালে প্রথমবারের মতো সব বর্ণের মানুষ একসঙ্গে ভোট দেন এবং **নেলসন ম্যান্ডেলা** প্রথম কৃষ্ণাঙ্গ প্রেসিডেন্ট হন। টুটু রংধনুর রূপকটি ব্যবহার করেন— নানা রং পাশাপাশি সম্প্রীতিতে থাকার ছবি— দেশটির বহু বর্ণ, ভাষা ও সংস্কৃতির শান্তিপূর্ণ মিলনকে বোঝাতে।
 
-   Why the other options are wrong:
-   - **(a) China**, **(b) South Korea** and **(c) Japan** are not known by this nickname. (Japan is called the "Land of the Rising Sun".)
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) চীন**, **(b) দক্ষিণ কোরিয়া** ও **(c) জাপান** এই ডাকনামে পরিচিত নয়। (জাপানকে বলা হয় “সূর্যোদয়ের দেশ”।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Nickname | Country |
+   | ডাকনাম | দেশ |
    |---|---|
-   | Rainbow Nation | South Africa |
-   | Land of the Rising Sun | Japan |
-   | Land of the Thunder Dragon | Bhutan |
-   | Land of the Midnight Sun | Norway |
+   | রেইনবো নেশন | দক্ষিণ আফ্রিকা |
+   | সূর্যোদয়ের দেশ | জাপান |
+   | বজ্র-ড্রাগনের দেশ | ভুটান |
+   | নিশীথ সূর্যের দেশ | নরওয়ে |
 
    </blockquote>
    </details>
@@ -9704,25 +9704,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Japan.** At the time of this exam (February 2023), Japan was the world's **third-largest economy** by nominal GDP, after the United States and China.
+   **সঠিক উত্তর: (b) জাপান।** এই পরীক্ষার সময় (ফেব্রুয়ারি ২০২৩) নামমাত্র জিডিপি অনুযায়ী জাপান ছিল বিশ্বের **তৃতীয় বৃহত্তম অর্থনীতি**, যুক্তরাষ্ট্র ও চীনের পরে।
 
-   **GDP** (Gross Domestic Product) is the total value of all goods and services a country produces in a year. *Nominal* GDP is measured in current US dollars, without adjusting for price differences between countries.
+   **জিডিপি** (মোট দেশজ উৎপাদন) হলো এক বছরে কোনো দেশের উৎপাদিত সব পণ্য ও সেবার মোট মূল্য। *নামমাত্র* জিডিপি মাপা হয় চলতি মার্কিন ডলারে, দেশভেদে দামের পার্থক্য সমন্বয় না করেই।
 
-   Japan lost third place later. Official data released in **February 2024** showed that **Germany** had overtaken Japan in **2023**, mainly because the Japanese yen fell sharply against the US dollar. So the answer depends on the date: for an exam held in early 2023, the correct answer is Japan.
+   জাপান পরে তৃতীয় স্থান হারায়। **২০২৪ সালের ফেব্রুয়ারিতে** প্রকাশিত সরকারি তথ্যে দেখা যায়, **২০২৩** সালে **জার্মানি** জাপানকে ছাড়িয়ে গেছে— মূলত মার্কিন ডলারের বিপরীতে জাপানি ইয়েনের তীব্র দরপতনের কারণে। তাই উত্তরটি তারিখনির্ভর: ২০২৩ সালের শুরুর দিকে নেওয়া পরীক্ষার জন্য সঠিক উত্তর জাপান।
 
-   Why the other options are wrong:
-   - **(a) United States** is the **largest** economy.
-   - **(c) China** is the **second-largest** economy.
-   - **(d) Kolkata** is a city in India, not a country.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) যুক্তরাষ্ট্র** **বৃহত্তম** অর্থনীতি।
+   - **(c) চীন** **দ্বিতীয় বৃহত্তম** অর্থনীতি।
+   - **(d) কলকাতা** ভারতের একটি শহর, কোনো দেশ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rank (nominal GDP) | At this exam (early 2023) | After Feb 2024 data |
+   | ক্রম (নামমাত্র জিডিপি) | এই পরীক্ষার সময় (২০২৩-এর শুরু) | ফেব্রুয়ারি ২০২৪-এর তথ্যের পর |
    |---|---|---|
-   | 1 | United States | United States |
-   | 2 | China | China |
-   | 3 | Japan | Germany |
-   | 4 | Germany | Japan |
+   | ১ | যুক্তরাষ্ট্র | যুক্তরাষ্ট্র |
+   | ২ | চীন | চীন |
+   | ৩ | জাপান | জার্মানি |
+   | ৪ | জার্মানি | জাপান |
 
    </blockquote>
    </details>
@@ -9739,18 +9739,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Seema Biswas.** Seema Biswas played the lead role of **Phoolan Devi** in the 1994 Hindi film *Bandit Queen*.
+   **সঠিক উত্তর: (b) সীমা বিশ্বাস।** ১৯৯৪ সালের হিন্দি চলচ্চিত্র *ব্যান্ডিট কুইন*-এ **ফুলন দেবীর** প্রধান চরিত্রে অভিনয় করেন সীমা বিশ্বাস।
 
-   *Bandit Queen* is a **biographical film** (a film about a real person's life). It tells the story of Phoolan Devi, a woman from a poor, low-caste family in India who suffered terrible abuse, became the leader of a gang of bandits (*dacoits*), and later surrendered and became a Member of Parliament. The film was directed by **Shekhar Kapur** and was based on the book *India's Bandit Queen* by Mala Sen. It was shown at the 1994 Cannes Film Festival, and critics praised Seema Biswas's powerful performance.
+   *ব্যান্ডিট কুইন* একটি **জীবনীভিত্তিক চলচ্চিত্র** (বাস্তব মানুষের জীবন নিয়ে তৈরি ছবি)। এতে উঠে এসেছে ফুলন দেবীর কাহিনি— ভারতের এক দরিদ্র, নিম্নবর্ণের পরিবারের নারী, যিনি ভয়াবহ নির্যাতনের শিকার হন, ডাকাত দলের (*ডাকু*) নেত্রী হয়ে ওঠেন এবং পরে আত্মসমর্পণ করে সংসদ সদস্য হন। ছবিটি পরিচালনা করেন **শেখর কাপুর**, আর এটি নির্মিত হয় মালা সেনের লেখা *ইন্ডিয়াজ ব্যান্ডিট কুইন* বইয়ের ভিত্তিতে। ছবিটি ১৯৯৪ সালের কান চলচ্চিত্র উৎসবে প্রদর্শিত হয় এবং সমালোচকেরা সীমা বিশ্বাসের শক্তিশালী অভিনয়ের ভূয়সী প্রশংসা করেন।
 
-   Why the other options are wrong:
-   - **(a) Rupa Ganguly**, **(c) Pratibha Sinha** and **(d) Shabana Azmi** are Indian actresses, but none of them played the lead in *Bandit Queen*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) রূপা গাঙ্গুলী**, **(c) প্রতিভা সিনহা** ও **(d) শাবানা আজমি** ভারতীয় অভিনেত্রী, তবে তাঁদের কেউই *ব্যান্ডিট কুইন*-এ প্রধান চরিত্রে ছিলেন না।
 
-   **Remember for the exam**
-   - Film: *Bandit Queen* (1994).
-   - Lead actress: **Seema Biswas** (as Phoolan Devi).
-   - Director: **Shekhar Kapur**.
-   - Based on the book: *India's Bandit Queen* by **Mala Sen**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - চলচ্চিত্র: *ব্যান্ডিট কুইন* (১৯৯৪)।
+   - প্রধান অভিনেত্রী: **সীমা বিশ্বাস** (ফুলন দেবীর ভূমিকায়)।
+   - পরিচালক: **শেখর কাপুর**।
+   - যে বইয়ের ভিত্তিতে: **মালা সেনের** *ইন্ডিয়াজ ব্যান্ডিট কুইন*।
 
    </blockquote>
    </details>
@@ -9767,21 +9767,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 5th June.** World Environment Day is celebrated every year on **5 June**.
+   **সঠিক উত্তর: (a) ৫ জুন।** বিশ্ব পরিবেশ দিবস পালিত হয় প্রতি বছর **৫ জুন**।
 
-   The day comes from the **Stockholm Conference** (the UN Conference on the Human Environment), the first big UN meeting on the environment, which opened in Stockholm, Sweden, on **5 June 1972**. Later that year the UN General Assembly chose 5 June as World Environment Day, and on the same day it set up the **UNEP** (United Nations Environment Programme). The first World Environment Day was held in **1973** with the theme **"Only One Earth"**. UNEP leads the celebration every year, and each year a different country hosts it with a new theme.
+   দিনটির উৎস **স্টকহোম সম্মেলন** (মানব পরিবেশবিষয়ক জাতিসংঘ সম্মেলন)— পরিবেশ নিয়ে জাতিসংঘের প্রথম বড় সম্মেলন, যা সুইডেনের স্টকহোমে শুরু হয় **১৯৭২ সালের ৫ জুন**। ওই বছরের শেষেই জাতিসংঘ সাধারণ পরিষদ ৫ জুনকে বিশ্ব পরিবেশ দিবস হিসেবে বেছে নেয়, আর একই দিনে গঠন করে **ইউএনইপি** (জাতিসংঘ পরিবেশ কর্মসূচি)। প্রথম বিশ্ব পরিবেশ দিবস পালিত হয় **১৯৭৩** সালে, প্রতিপাদ্য ছিল **“ওনলি ওয়ান আর্থ”**। প্রতি বছর ইউএনইপি উদ্‌যাপনের নেতৃত্ব দেয়, আর প্রতিবার ভিন্ন একটি দেশ নতুন প্রতিপাদ্য নিয়ে আয়োজন করে।
 
-   Why the other options are wrong:
-   - **(b) 6th June**, **(c) 2nd June** and **(d) 1st June** are not World Environment Day.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) ৬ জুন**, **(c) ২ জুন** ও **(d) ১ জুন** বিশ্ব পরিবেশ দিবস নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Value |
+   | বিষয় | মান |
    |---|---|
-   | World Environment Day | 5 June |
-   | Origin | Stockholm Conference, 5–16 June 1972 |
-   | First celebrated | 1973, theme "Only One Earth" |
-   | Organiser | UNEP |
+   | বিশ্ব পরিবেশ দিবস | ৫ জুন |
+   | উৎস | স্টকহোম সম্মেলন, ৫-১৬ জুন ১৯৭২ |
+   | প্রথম পালন | ১৯৭৩, প্রতিপাদ্য “ওনলি ওয়ান আর্থ” |
+   | আয়োজক | ইউএনইপি |
 
    </blockquote>
    </details>
@@ -9798,18 +9798,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Qatar.** Qatar left OPEC on **1 January 2019**, after about 57 years as a member. It said it wanted to focus on **natural gas**, especially **LNG** (liquefied natural gas).
+   **সঠিক উত্তর: (d) কাতার।** প্রায় ৫৭ বছর সদস্য থাকার পর কাতার ওপেক ছেড়ে যায় **২০১৯ সালের ১ জানুয়ারি**। দেশটি জানায়, তারা **প্রাকৃতিক গ্যাসে**, বিশেষত **এলএনজিতে** (তরলীকৃত প্রাকৃতিক গ্যাস) মনোযোগ দিতে চায়।
 
-   **OPEC** (Organization of the Petroleum Exporting Countries) is a group of oil-exporting countries that work together on oil production and prices. Qatar is a small oil producer but one of the world's biggest exporters of LNG. Its energy minister announced the exit on 3 December 2018. The move came during Qatar's diplomatic dispute with Saudi Arabia (OPEC's leading member), although Qatar said the decision was not political.
+   **ওপেক** (তেল রপ্তানিকারক দেশগুলোর সংস্থা) তেল রপ্তানিকারক দেশগুলোর একটি জোট, যারা তেলের উৎপাদন ও দাম নিয়ে একসঙ্গে কাজ করে। কাতার তেল উৎপাদনে ছোট, কিন্তু এলএনজি রপ্তানিতে বিশ্বের অন্যতম বৃহৎ। দেশটির জ্বালানিমন্ত্রী ২০১৮ সালের ৩ ডিসেম্বর ওপেক ছাড়ার ঘোষণা দেন। সৌদি আরবের (ওপেকের নেতৃস্থানীয় সদস্য) সঙ্গে কাতারের কূটনৈতিক বিরোধ চলাকালেই পদক্ষেপটি আসে, যদিও কাতার বলেছিল সিদ্ধান্তটি রাজনৈতিক নয়।
 
-   Why the other options are wrong:
-   - **(a) Nigeria**, **(b) Libya** and **(c) Venezuela** are OPEC members; they did not withdraw.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) নাইজেরিয়া**, **(b) লিবিয়া** ও **(c) ভেনেজুয়েলা** ওপেকের সদস্য; তারা বেরিয়ে যায়নি।
 
-   **Remember for the exam**
-   - Country that left OPEC on 1 January 2019: **Qatar**.
-   - Reason given: focus on natural gas / LNG.
-   - OPEC's founding members (1960): Iran, Iraq, Kuwait, Saudi Arabia, Venezuela.
-   - OPEC headquarters: **Vienna, Austria**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ২০১৯ সালের ১ জানুয়ারি ওপেক ছেড়ে যাওয়া দেশ: **কাতার**।
+   - যে কারণ দেখানো হয়: প্রাকৃতিক গ্যাস / এলএনজিতে মনোযোগ।
+   - ওপেকের প্রতিষ্ঠাতা সদস্য (১৯৬০): ইরান, ইরাক, কুয়েত, সৌদি আরব, ভেনেজুয়েলা।
+   - ওপেকের সদর দপ্তর: **ভিয়েনা, অস্ট্রিয়া**।
 
    </blockquote>
    </details>
@@ -9821,18 +9821,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Jeddah, Saudi Arabia.** The headquarters of the **OIC** (Organisation of Islamic Cooperation) is in **Jeddah**.
+   **সঠিক উত্তর: জেদ্দা, সৌদি আরব।** **ওআইসি** (ইসলামিক সহযোগিতা সংস্থা)-র সদর দপ্তর **জেদ্দায়**।
 
-   The OIC is the largest organization of Muslim-majority countries, with 57 member states. It was founded in **1969** (in Rabat, Morocco), after an arson attack on the Al-Aqsa Mosque in Jerusalem. Its charter says Jeddah is only a **temporary** headquarters, until **East Jerusalem** becomes free and can become the permanent seat. Until 2011 its name was the *Organisation of the Islamic Conference*. Bangladesh is a member, and the OIC set up the **Islamic University of Technology (IUT)** in Gazipur, near Dhaka.
+   ওআইসি মুসলিমপ্রধান দেশগুলোর বৃহত্তম সংগঠন, এর সদস্য ৫৭টি রাষ্ট্র। জেরুজালেমে আল-আকসা মসজিদে অগ্নিসংযোগের ঘটনার পর **১৯৬৯** সালে (মরক্কোর রাবাতে) এটি প্রতিষ্ঠিত হয়। এর সনদে বলা আছে, জেদ্দা কেবল **অস্থায়ী** সদর দপ্তর— যতদিন না **পূর্ব জেরুজালেম** মুক্ত হয়ে স্থায়ী আসনে পরিণত হতে পারে। ২০১১ সাল পর্যন্ত এর নাম ছিল *ইসলামিক কনফারেন্স সংস্থা*। বাংলাদেশ এর সদস্য, আর ওআইসি ঢাকার কাছে গাজীপুরে প্রতিষ্ঠা করেছে **ইসলামিক ইউনিভার্সিটি অব টেকনোলজি (আইইউটি)**।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Organization | Headquarters |
+   | সংস্থা | সদর দপ্তর |
    |---|---|
-   | OIC | Jeddah, Saudi Arabia |
-   | GCC | Riyadh, Saudi Arabia |
-   | Arab League | Cairo, Egypt |
-   | OPEC | Vienna, Austria |
+   | ওআইসি | জেদ্দা, সৌদি আরব |
+   | জিসিসি | রিয়াদ, সৌদি আরব |
+   | আরব লিগ | কায়রো, মিসর |
+   | ওপেক | ভিয়েনা, অস্ট্রিয়া |
 
    </blockquote>
    </details>
