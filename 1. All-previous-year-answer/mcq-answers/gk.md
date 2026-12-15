@@ -11069,19 +11069,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Barack Obama.** *A Promised Land* is a memoir written by Barack Obama, the 44th President of the United States (2009–2017).
+   **সঠিক উত্তর: (d) বারাক ওবামা।** *আ প্রমিজড ল্যান্ড* হলো যুক্তরাষ্ট্রের ৪৪তম প্রেসিডেন্ট (২০০৯-২০১৭) বারাক ওবামার লেখা স্মৃতিকথা।
 
-   A *memoir* is a book in which a person tells the story of their own life. *A Promised Land* was published on 17 November 2020. It is the first volume of Obama's planned two-part presidential memoirs. It covers his early political life and much of his first term as President. (The question writes "A Promise Land", but the real title is *A Promised Land*.)
+   *স্মৃতিকথা* হলো এমন বই, যেখানে কেউ নিজের জীবনের কাহিনি বলেন। *আ প্রমিজড ল্যান্ড* প্রকাশিত হয় ২০২০ সালের ১৭ নভেম্বর। এটি ওবামার পরিকল্পিত দুই খণ্ডের প্রেসিডেন্সি-স্মৃতিকথার প্রথম খণ্ড। এতে উঠে এসেছে তাঁর প্রাথমিক রাজনৈতিক জীবন এবং প্রেসিডেন্ট হিসেবে প্রথম মেয়াদের বড় অংশ। (প্রশ্নে লেখা হয়েছে “আ প্রমিজ ল্যান্ড”, কিন্তু প্রকৃত নাম *আ প্রমিজড ল্যান্ড*।)
 
-   - **(a) Joe Biden**, **(b) Donald Trump**, **(c) Bill Clinton** — other US presidents; none of them wrote this book.
+   - **(a) জো বাইডেন**, **(b) ডোনাল্ড ট্রাম্প**, **(c) বিল ক্লিনটন** — অন্যান্য মার্কিন প্রেসিডেন্ট; তাঁদের কেউই এই বই লেখেননি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Book by Barack Obama | Year |
+   | বারাক ওবামার বই | সাল |
    |---|---|
-   | *Dreams from My Father* | 1995 |
-   | *The Audacity of Hope* | 2006 |
-   | *A Promised Land* | 2020 |
+   | *ড্রিমস ফ্রম মাই ফাদার* | ১৯৯৫ |
+   | *দ্য অডাসিটি অব হোপ* | ২০০৬ |
+   | *আ প্রমিজড ল্যান্ড* | ২০২০ |
 
    </blockquote>
    </details>
@@ -11098,22 +11098,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 109th.** In the SDG Index 2020, Bangladesh ranked **109th**, up 7 places from 116th in 2019.
+   **সঠিক উত্তর: (b) ১০৯তম।** এসডিজি সূচক ২০২০-তে বাংলাদেশের অবস্থান ছিল **১০৯তম**, ২০১৯ সালের ১১৬তম থেকে ৭ ধাপ এগিয়ে।
 
-   The *SDG Index* is published every year in the Sustainable Development Report by the UN Sustainable Development Solutions Network (SDSN) with the Bertelsmann Stiftung. It scores each country on how far it has progressed on the 17 Sustainable Development Goals (SDGs) set by the UN in 2015 for the year 2030. In the 2020 edition, Bangladesh was ahead of its South Asian neighbours India (117th), Pakistan (134th) and Afghanistan (139th). The report said Bangladesh still faced major challenges in 7 of the 17 goals.
+   *এসডিজি সূচক* প্রতি বছর প্রকাশিত হয় সাসটেইনেবল ডেভেলপমেন্ট রিপোর্টে, যা বের করে ইউএন সাসটেইনেবল ডেভেলপমেন্ট সলিউশনস নেটওয়ার্ক (এসডিএসএন) ও বের্টেলসমান স্টিফটুং। জাতিসংঘের ২০১৫ সালে নির্ধারিত, ২০৩০ সালের জন্য ১৭টি টেকসই উন্নয়ন অভীষ্টে (এসডিজি) প্রতিটি দেশ কতদূর এগোল, এতে তার স্কোর দেওয়া হয়। ২০২০ সালের সংস্করণে বাংলাদেশ দক্ষিণ এশীয় প্রতিবেশী ভারত (১১৭তম), পাকিস্তান (১৩৪তম) ও আফগানিস্তানের (১৩৯তম) চেয়ে এগিয়ে ছিল। প্রতিবেদনে বলা হয়, ১৭টি লক্ষ্যের ৭টিতে বাংলাদেশ তখনো বড় চ্যালেঞ্জের মুখে।
 
-   - **(a) 153th** — not Bangladesh's rank.
-   - **(c) 104th** — wrong; Bangladesh's 2020 rank was 109th, as reported by Prothom Alo and TBS News.
-   - **(d) 123th** — not Bangladesh's rank.
+   - **(a) ১৫৩তম** — বাংলাদেশের অবস্থান নয়।
+   - **(c) ১০৪তম** — ভুল; প্রথম আলো ও টিবিএস নিউজের প্রতিবেদন অনুযায়ী ২০২০ সালে বাংলাদেশের অবস্থান ছিল ১০৯তম।
+   - **(d) ১২৩তম** — বাংলাদেশের অবস্থান নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | SDG Index | Bangladesh's rank |
+   | এসডিজি সূচক | বাংলাদেশের অবস্থান |
    |---|---|
-   | 2019 | 116th |
-   | 2020 | 109th (up 7 places) |
+   | ২০১৯ | ১১৬তম |
+   | ২০২০ | ১০৯তম (৭ ধাপ অগ্রগতি) |
 
-   - South Asia 2020: India 117th, Pakistan 134th, Afghanistan 139th.
+   - দক্ষিণ এশিয়া ২০২০: ভারত ১১৭তম, পাকিস্তান ১৩৪তম, আফগানিস্তান ১৩৯তম।
 
    </blockquote>
    </details>
@@ -11130,21 +11130,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Quarantine.** Cambridge Dictionary chose **"quarantine"** as its Word of the Year 2020, not "lockdown".
+   **সঠিক উত্তর: (b) কোয়ারেন্টিন।** কেমব্রিজ ডিকশনারি ২০২০ সালের ওয়ার্ড অব দ্য ইয়ার হিসেবে বেছে নেয় **“কোয়ারেন্টিন”**, “লকডাউন” নয়।
 
-   Cambridge Dictionary picks its Word of the Year from what its users look up most. In 2020, during the COVID-19 pandemic, "quarantine" was one of the most searched words on the site. It beat "lockdown" and "pandemic". Searches peaked in March 2020. Cambridge also added a new meaning: a general period when people are not allowed to leave their homes or travel freely. The word comes from Italian *quarantena*, meaning a period of 40 days.
+   কেমব্রিজ ডিকশনারি তাদের ব্যবহারকারীরা সবচেয়ে বেশি যে শব্দ খোঁজেন, তা থেকেই ওয়ার্ড অব দ্য ইয়ার বেছে নেয়। ২০২০ সালে কোভিড-১৯ মহামারির সময় সাইটটিতে সবচেয়ে বেশি খোঁজা শব্দগুলোর একটি ছিল “কোয়ারেন্টিন”। এটি “লকডাউন” ও “প্যানডেমিক”-কে পেছনে ফেলে। অনুসন্ধান সর্বোচ্চে ওঠে ২০২০ সালের মার্চে। কেমব্রিজ শব্দটিতে একটি নতুন অর্থও যোগ করে: এমন একটি সাধারণ সময়কাল, যখন মানুষ ঘর ছাড়তে বা অবাধে চলাফেরা করতে পারে না। শব্দটি এসেছে ইতালীয় *কোয়ারানতেনা* থেকে, যার অর্থ ৪০ দিনের সময়কাল।
 
-   - **(a) Lockdown** — this was **Collins Dictionary's** Word of the Year 2020, not Cambridge's. That is why it is a common trap.
-   - **(c) Pandemic** — a runner-up at Cambridge, not the winner.
-   - **(d) Sanitizer** — not chosen.
+   - **(a) লকডাউন** — এটি ছিল **কলিন্স ডিকশনারির** ২০২০ সালের ওয়ার্ড অব দ্য ইয়ার, কেমব্রিজের নয়। এ কারণেই এটি একটি প্রচলিত ফাঁদ।
+   - **(c) প্যানডেমিক** — কেমব্রিজে দৌড়ে পিছিয়ে থাকা একটি শব্দ, বিজয়ী নয়।
+   - **(d) স্যানিটাইজার** — নির্বাচিত হয়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Dictionary | Word of the Year 2020 |
+   | অভিধান | ২০২০ সালের ওয়ার্ড অব দ্য ইয়ার |
    |---|---|
-   | Cambridge | quarantine |
-   | Collins | lockdown |
-   | Oxford | no single word (named several words instead) |
+   | কেমব্রিজ | কোয়ারেন্টিন |
+   | কলিন্স | লকডাউন |
+   | অক্সফোর্ড | একক কোনো শব্দ নয় (একাধিক শব্দের নাম দেয়) |
 
    </blockquote>
    </details>
@@ -11161,21 +11161,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Norway** — but note that **(b) Sweden** and **(d) Denmark** are also Scandinavian, so the question has three correct options. Only **(c) Netherland** is wrong.
+   **সঠিক উত্তর: (a) নরওয়ে** — তবে লক্ষণীয়, **(b) সুইডেন** ও **(d) ডেনমার্কও** স্ক্যান্ডিনেভীয়, তাই এই প্রশ্নের তিনটি সঠিক অপশন আছে। কেবল **(c) নেদারল্যান্ড** ভুল।
 
-   *Scandinavia*, in its strict meaning, is the three northern European kingdoms of **Denmark, Norway and Sweden**. They share close history, culture and closely related North Germanic languages. A wider term is the *Nordic countries*: these five are Denmark, Norway, Sweden, Finland and Iceland. In everyday English the two terms are sometimes mixed up, and Finland and Iceland are then called Scandinavian too.
+   *স্ক্যান্ডিনেভিয়া* বলতে কড়া অর্থে বোঝায় উত্তর ইউরোপের তিনটি রাজ্য: **ডেনমার্ক, নরওয়ে ও সুইডেন**। এদের ইতিহাস, সংস্কৃতি ঘনিষ্ঠ এবং ভাষাগুলোও নিকটসম্পর্কিত উত্তর জার্মানিক। আরও বিস্তৃত পরিভাষা হলো *নর্ডিক দেশ*: এই পাঁচটি হলো ডেনমার্ক, নরওয়ে, সুইডেন, ফিনল্যান্ড ও আইসল্যান্ড। প্রাত্যহিক ইংরেজিতে দুটি পরিভাষা মাঝেমধ্যে গুলিয়ে যায়, আর তখন ফিনল্যান্ড ও আইসল্যান্ডকেও স্ক্যান্ডিনেভীয় বলা হয়।
 
-   - **(b) Sweden** — also Scandinavian (a correct option too).
-   - **(c) Netherland** — the Netherlands is in western Europe (the Low Countries, with Belgium and Luxembourg). It is not Scandinavian or Nordic.
-   - **(d) Denmark** — also Scandinavian (a correct option too).
+   - **(b) সুইডেন** — এটিও স্ক্যান্ডিনেভীয় (এটিও একটি সঠিক অপশন)।
+   - **(c) নেদারল্যান্ড** — নেদারল্যান্ডস পশ্চিম ইউরোপে (বেলজিয়াম ও লুক্সেমবার্গসহ লো কান্ট্রিজে)। এটি স্ক্যান্ডিনেভীয় বা নর্ডিক নয়।
+   - **(d) ডেনমার্ক** — এটিও স্ক্যান্ডিনেভীয় (এটিও একটি সঠিক অপশন)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Group | Countries |
+   | গোষ্ঠী | দেশ |
    |---|---|
-   | Scandinavia (strict) | Denmark, Norway, Sweden |
-   | Nordic countries | the above + Finland, Iceland |
-   | Low Countries (Benelux) | Belgium, Netherlands, Luxembourg |
+   | স্ক্যান্ডিনেভিয়া (কড়া অর্থে) | ডেনমার্ক, নরওয়ে, সুইডেন |
+   | নর্ডিক দেশ | উপরেরগুলো + ফিনল্যান্ড, আইসল্যান্ড |
+   | লো কান্ট্রিজ (বেনেলাক্স) | বেলজিয়াম, নেদারল্যান্ডস, লুক্সেমবার্গ |
 
    </blockquote>
    </details>
@@ -11192,20 +11192,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Milan.** Leonardo da Vinci painted his famous mural *The Last Supper* in Milan, Italy. (The question is badly typed; it means "Where did Leonardo da Vinci paint his famous *The Last Supper*?")
+   **সঠিক উত্তর: (b) মিলান।** লিওনার্দো দা ভিঞ্চি তাঁর বিখ্যাত ম্যুরাল *দ্য লাস্ট সাপার* এঁকেছিলেন ইতালির মিলানে। (প্রশ্নটি ভুলভাবে ছাপা; এর অর্থ “লিওনার্দো দা ভিঞ্চি তাঁর বিখ্যাত *দ্য লাস্ট সাপার* কোথায় এঁকেছিলেন?”)
 
-   *The Last Supper* shows Jesus at his final meal with his twelve apostles. Leonardo painted it on the wall of the refectory (dining hall) of the convent of **Santa Maria delle Grazie** in Milan, around 1495–1498. Ludovico Sforza, the Duke of Milan, ordered the work. Leonardo used tempera on a dry, sealed wall instead of true fresco. This let him rework details, but the paint started to flake soon after.
+   *দ্য লাস্ট সাপার*-এ দেখা যায় যিশুকে, তাঁর বারোজন শিষ্যের সঙ্গে শেষ ভোজে। লিওনার্দো এটি আঁকেন মিলানের **সান্তা মারিয়া দেলে গ্রাৎসিয়ে** কনভেন্টের রেফেক্টরির (ভোজনকক্ষের) দেয়ালে, আনুমানিক ১৪৯৫-১৪৯৮ সালে। কাজটির ফরমায়েশ দেন মিলানের ডিউক লুদোভিকো স্ফোর্ৎসা। লিওনার্দো প্রকৃত ফ্রেস্কোর বদলে শুকনো, সিলমারা দেয়ালে টেম্পেরা ব্যবহার করেন। এতে তিনি খুঁটিনাটি বারবার ঠিক করার সুযোগ পেলেন, কিন্তু অল্প সময়ের মধ্যেই রং খসতে শুরু করে।
 
-   - **(a) Rome** — capital of Italy; home of the Sistine Chapel, painted by Michelangelo.
-   - **(c) Venice** — not where this mural is.
-   - **(d) Florence** — Leonardo trained there, but *The Last Supper* is not there.
+   - **(a) রোম** — ইতালির রাজধানী; এখানে আছে মাইকেলেঞ্জেলোর আঁকা সিস্টিন চ্যাপেল।
+   - **(c) ভেনিস** — এই ম্যুরালটি সেখানে নেই।
+   - **(d) ফ্লোরেন্স** — লিওনার্দো সেখানে প্রশিক্ষণ নিয়েছিলেন, তবে *দ্য লাস্ট সাপার* সেখানে নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Leonardo da Vinci work | Where it is |
+   | লিওনার্দো দা ভিঞ্চির কাজ | কোথায় আছে |
    |---|---|
-   | *The Last Supper* | Santa Maria delle Grazie, Milan |
-   | *Mona Lisa* | Louvre Museum, Paris |
+   | *দ্য লাস্ট সাপার* | সান্তা মারিয়া দেলে গ্রাৎসিয়ে, মিলান |
+   | *মোনালিসা* | ল্যুভর জাদুঘর, প্যারিস |
 
    </blockquote>
    </details>
@@ -11222,24 +11222,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) SDG 5.** Sustainable Development Goal 5 is "Achieve gender equality and empower all women and girls".
+   **সঠিক উত্তর: (a) এসডিজি ৫।** টেকসই উন্নয়ন অভীষ্ট ৫ হলো “জেন্ডার সমতা অর্জন এবং সব নারী ও কন্যাশিশুর ক্ষমতায়ন”।
 
-   The *Sustainable Development Goals* (SDGs) are 17 global goals that all UN member states adopted in 2015, to be reached by 2030. Goal 5 aims to end discrimination and violence against women and girls, end harmful practices such as child marriage, and give women equal chances in leadership, work and decision-making. (The question writes "SDG google"; it means "SDG goal".)
+   *টেকসই উন্নয়ন অভীষ্ট* (এসডিজি) হলো ১৭টি বৈশ্বিক লক্ষ্য, যা সব জাতিসংঘ সদস্যরাষ্ট্র ২০১৫ সালে গ্রহণ করে এবং যা অর্জনের সময়সীমা ২০৩০। লক্ষ্য ৫-এর উদ্দেশ্য নারী ও কন্যাশিশুর প্রতি বৈষম্য ও সহিংসতার অবসান, বাল্যবিবাহের মতো ক্ষতিকর প্রথার অবসান এবং নেতৃত্ব, কর্মক্ষেত্র ও সিদ্ধান্তগ্রহণে নারীদের সমান সুযোগ নিশ্চিত করা। (প্রশ্নে লেখা হয়েছে “SDG google”; এর অর্থ “SDG goal”।)
 
-   - **(b) SDG 3** — Good Health and Well-being.
-   - **(c) SDG 9** — Industry, Innovation and Infrastructure.
-   - **(d) SDG 8** — Decent Work and Economic Growth.
+   - **(b) এসডিজি ৩** — সুস্বাস্থ্য ও কল্যাণ।
+   - **(c) এসডিজি ৯** — শিল্প, উদ্ভাবন ও অবকাঠামো।
+   - **(d) এসডিজি ৮** — শোভন কাজ ও অর্থনৈতিক প্রবৃদ্ধি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | SDG | Theme |
+   | এসডিজি | বিষয় |
    |---|---|
-   | 3 | Good Health and Well-being |
-   | 5 | Gender Equality |
-   | 8 | Decent Work and Economic Growth |
-   | 9 | Industry, Innovation and Infrastructure |
+   | ৩ | সুস্বাস্থ্য ও কল্যাণ |
+   | ৫ | জেন্ডার সমতা |
+   | ৮ | শোভন কাজ ও অর্থনৈতিক প্রবৃদ্ধি |
+   | ৯ | শিল্প, উদ্ভাবন ও অবকাঠামো |
 
-   - 17 goals, adopted in 2015, target year 2030.
+   - ১৭টি লক্ষ্য, গৃহীত ২০১৫ সালে, লক্ষ্যবছর ২০৩০।
 
    </blockquote>
    </details>
