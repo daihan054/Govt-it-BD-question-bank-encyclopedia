@@ -8492,23 +8492,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Turkey (Türkiye).** COP31, the 2026 UN climate change conference, was held in **Antalya, Türkiye**, on 9–20 November 2026.
+   **সঠিক উত্তর: (ক) তুরস্ক (তুর্কিয়ে)।** ২০২৬ সালের জাতিসংঘ জলবায়ু পরিবর্তন সম্মেলন কপ-৩১ অনুষ্ঠিত হয় **তুর্কিয়ের আন্তালিয়ায়**, ২০২৬ সালের ৯-২০ নভেম্বর।
 
-   *COP* stands for **Conference of the Parties**. It is the yearly meeting of all countries that have joined the UN climate treaty (UNFCCC). Both Türkiye and Australia wanted to host COP31. At COP30 in Belém, Brazil, they made a deal: **Türkiye hosts and holds the COP presidency**, while **Australia leads the negotiations** as "President of Negotiations". The talks centred on a proposed "Antalya Pact", and countries were sharply divided over fossil fuels and climate money.
+   *কপ* মানে **কনফারেন্স অব দ্য পার্টিজ**। জাতিসংঘের জলবায়ু চুক্তিতে (ইউএনএফসিসিসি) যুক্ত সব দেশের এটি বার্ষিক সম্মেলন। কপ-৩১ আয়োজন করতে চেয়েছিল তুর্কিয়ে ও অস্ট্রেলিয়া— দুই দেশই। ব্রাজিলের বেলেঁতে অনুষ্ঠিত কপ-৩০-এ তারা একটি সমঝোতায় পৌঁছায়: **তুর্কিয়ে আয়োজক হবে ও কপ প্রেসিডেন্সি রাখবে**, আর **অস্ট্রেলিয়া “প্রেসিডেন্ট অব নেগোসিয়েশনস” হিসেবে আলোচনার নেতৃত্ব দেবে**। আলোচনার কেন্দ্রে ছিল প্রস্তাবিত “আন্তালিয়া প্যাক্ট”, আর জীবাশ্ম জ্বালানি ও জলবায়ু অর্থায়ন নিয়ে দেশগুলো তীব্রভাবে বিভক্ত হয়ে পড়ে।
 
-   **Why the other options are wrong:**
-   - (খ) Mexico — did not host COP31.
-   - (গ) Seoul — a city in South Korea, not the host.
-   - (ঘ) Berlin — a city in Germany; the UNFCCC secretariat is in Bonn, not Berlin, and Berlin did not host COP31.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) মেক্সিকো — কপ-৩১ আয়োজন করেনি।
+   - (গ) সিউল — দক্ষিণ কোরিয়ার একটি শহর, আয়োজক নয়।
+   - (ঘ) বার্লিন — জার্মানির একটি শহর; ইউএনএফসিসিসি সচিবালয় বনে, বার্লিনে নয়, আর বার্লিন কপ-৩১ আয়োজনও করেনি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | COP | Year | Host |
+   | কপ | সাল | আয়োজক |
    |---|---|---|
-   | COP28 | 2023 | Dubai, UAE |
-   | COP29 | 2024 | Baku, Azerbaijan |
-   | COP30 | 2025 | Belém, Brazil |
-   | COP31 | 2026 | Antalya, Türkiye (Australia leads negotiations) |
+   | কপ-২৮ | ২০২৩ | দুবাই, আমিরাত |
+   | কপ-২৯ | ২০২৪ | বাকু, আজারবাইজান |
+   | কপ-৩০ | ২০২৫ | বেলেঁ, ব্রাজিল |
+   | কপ-৩১ | ২০২৬ | আন্তালিয়া, তুর্কিয়ে (আলোচনার নেতৃত্বে অস্ট্রেলিয়া) |
 
    </blockquote>
    </details>
@@ -8525,23 +8525,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Saudi Arabia.** FIFA named Saudi Arabia as the sole host of the 2034 men's World Cup on 11 December 2024.
+   **সঠিক উত্তর: (খ) সৌদি আরব।** ২০২৪ সালের ১১ ডিসেম্বর ফিফা ২০৩৪ সালের পুরুষ বিশ্বকাপের একক আয়োজক হিসেবে সৌদি আরবের নাম ঘোষণা করে।
 
-   The decision was taken at an online *Extraordinary FIFA Congress* (a special meeting of all FIFA member associations). Saudi Arabia was the only bidder, so it was chosen by *acclamation* — approval by general agreement instead of a formal count of votes. It will be the first time a single country hosts the enlarged 48-team tournament. At the same meeting FIFA confirmed the 2030 hosts.
+   সিদ্ধান্তটি নেওয়া হয় অনলাইনে অনুষ্ঠিত এক *বিশেষ ফিফা কংগ্রেসে* (ফিফার সব সদস্য অ্যাসোসিয়েশনের বিশেষ সভা)। সৌদি আরবই ছিল একমাত্র দরদাতা, তাই আনুষ্ঠানিক ভোট গণনার বদলে সর্বসম্মত সমর্থনে— *অ্যাক্লেমেশনে*— তাকে বেছে নেওয়া হয়। এবারই প্রথম কোনো একক দেশ সম্প্রসারিত ৪৮ দলের টুর্নামেন্ট আয়োজন করবে। একই সভায় ফিফা ২০৩০ সালের আয়োজকদের নামও নিশ্চিত করে।
 
-   **Why the other options are wrong:**
-   - (ক) Russia — hosted the 2018 World Cup, not 2034.
-   - (গ) Morocco and (ঘ) Spain — they are co-hosts of the **2030** World Cup (with Portugal), not 2034.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) রাশিয়া — ২০১৮ সালের বিশ্বকাপ আয়োজন করেছিল, ২০৩৪-এর নয়।
+   - (গ) মরক্কো ও (ঘ) স্পেন — তারা (পর্তুগালসহ) **২০৩০** সালের বিশ্বকাপের যৌথ আয়োজক, ২০৩৪-এর নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | World Cup | Host(s) |
+   | বিশ্বকাপ | আয়োজক |
    |---|---|
-   | 2018 | Russia |
-   | 2022 | Qatar |
-   | 2026 | USA, Canada, Mexico (first 48-team edition) |
-   | 2030 | Spain, Portugal, Morocco |
-   | 2034 | Saudi Arabia |
+   | ২০১৮ | রাশিয়া |
+   | ২০২২ | কাতার |
+   | ২০২৬ | যুক্তরাষ্ট্র, কানাডা, মেক্সিকো (প্রথম ৪৮ দলের আসর) |
+   | ২০৩০ | স্পেন, পর্তুগাল, মরক্কো |
+   | ২০৩৪ | সৌদি আরব |
 
    </blockquote>
    </details>
@@ -8558,26 +8558,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) New York.** UNICEF's headquarters is in New York City, USA.
+   **সঠিক উত্তর: (ক) নিউইয়র্ক।** ইউনিসেফের সদর দপ্তর যুক্তরাষ্ট্রের নিউইয়র্ক সিটিতে।
 
-   UNICEF is the UN agency that works for children — their health, food, education and protection. It was created on **11 December 1946** as the *United Nations International Children's Emergency Fund*, to help children after the Second World War. Its name was later shortened to the *United Nations Children's Fund*, but the old short form "UNICEF" was kept. It won the **Nobel Peace Prize in 1965**.
+   ইউনিসেফ জাতিসংঘের সেই সংস্থা, যা শিশুদের জন্য কাজ করে— তাদের স্বাস্থ্য, খাদ্য, শিক্ষা ও সুরক্ষা নিয়ে। দ্বিতীয় বিশ্বযুদ্ধের পর শিশুদের সহায়তার জন্য **১৯৪৬ সালের ১১ ডিসেম্বর** এটি গঠিত হয় *ইউনাইটেড নেশনস ইন্টারন্যাশনাল চিলড্রেনস ইমার্জেন্সি ফান্ড* নামে। পরে নামটি সংক্ষিপ্ত হয়ে হয় *ইউনাইটেড নেশনস চিলড্রেনস ফান্ড*, তবে পুরোনো সংক্ষিপ্ত রূপ “ইউনিসেফ”-ই রেখে দেওয়া হয়। সংস্থাটি **১৯৬৫ সালে নোবেল শান্তি পুরস্কার** পায়।
 
-   **Why the other options are wrong:**
-   - (খ) London — not UNICEF's headquarters.
-   - (গ) Geneva — hosts many UN bodies (WHO, UNHCR), but not UNICEF.
-   - (ঘ) Paris — headquarters of UNESCO, not UNICEF.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) লন্ডন — ইউনিসেফের সদর দপ্তর নয়।
+   - (গ) জেনেভা — জাতিসংঘের অনেক সংস্থার (ডব্লিউএইচও, ইউএনএইচসিআর) ঘাঁটি, কিন্তু ইউনিসেফের নয়।
+   - (ঘ) প্যারিস — ইউনেস্কোর সদর দপ্তর, ইউনিসেফের নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Agency | Headquarters |
+   | সংস্থা | সদর দপ্তর |
    |---|---|
-   | UNICEF | New York |
-   | UNDP | New York |
-   | UNESCO | Paris |
-   | WHO | Geneva |
-   | FAO | Rome |
+   | ইউনিসেফ | নিউইয়র্ক |
+   | ইউএনডিপি | নিউইয়র্ক |
+   | ইউনেস্কো | প্যারিস |
+   | ডব্লিউএইচও | জেনেভা |
+   | এফএও | রোম |
 
-   - UNICEF founded: 11 December 1946; Nobel Peace Prize: 1965.
+   - ইউনিসেফ প্রতিষ্ঠা: ১১ ডিসেম্বর ১৯৪৬; নোবেল শান্তি পুরস্কার: ১৯৬৫।
 
    </blockquote>
    </details>
@@ -8594,19 +8594,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) New York, USA.** UNDP has its headquarters in New York City, inside the UN headquarters area.
+   **সঠিক উত্তর: (ঘ) নিউইয়র্ক, যুক্তরাষ্ট্র।** ইউএনডিপির সদর দপ্তর নিউইয়র্ক সিটিতে, জাতিসংঘ সদর দপ্তর এলাকার ভেতরে।
 
-   UNDP (United Nations Development Programme) is the UN's main agency for development. It helps poorer countries reduce poverty, build better governments and respond to crises. It was created in **1965** by joining two older UN programmes. Every year it publishes the **Human Development Report**, which ranks countries by the **Human Development Index (HDI)** — a score based on health, education and income.
+   ইউএনডিপি (জাতিসংঘ উন্নয়ন কর্মসূচি) জাতিসংঘের প্রধান উন্নয়ন সংস্থা। এটি দরিদ্রতর দেশগুলোকে দারিদ্র্য কমাতে, উন্নততর সরকারব্যবস্থা গড়তে ও সংকট মোকাবিলায় সহায়তা করে। দুটি পুরোনো জাতিসংঘ কর্মসূচিকে যুক্ত করে **১৯৬৫** সালে এটি গঠিত হয়। প্রতি বছর এটি প্রকাশ করে **হিউম্যান ডেভেলপমেন্ট রিপোর্ট**, যেখানে **মানব উন্নয়ন সূচক (এইচডিআই)** অনুযায়ী দেশগুলোর ক্রম দেওয়া হয়— এই স্কোর তৈরি হয় স্বাস্থ্য, শিক্ষা ও আয়ের ভিত্তিতে।
 
-   **Why the other options are wrong:**
-   - (ক) Toronto, Canada — no UN agency headquarters of this kind; Canada's Montreal hosts ICAO.
-   - (খ) Amsterdam, Netherlands — the Netherlands' UN-related bodies (like the International Court of Justice) are in The Hague, not Amsterdam.
-   - (গ) London, UK — hosts the IMO, not UNDP.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) টরন্টো, কানাডা — এ ধরনের কোনো জাতিসংঘ সংস্থার সদর দপ্তর সেখানে নেই; কানাডার মন্ট্রিলে আছে আইসিএও।
+   - (খ) আমস্টারডাম, নেদারল্যান্ডস — নেদারল্যান্ডসে জাতিসংঘসংশ্লিষ্ট সংস্থাগুলো (যেমন আন্তর্জাতিক বিচার আদালত) হেগে, আমস্টারডামে নয়।
+   - (গ) লন্ডন, যুক্তরাজ্য — সেখানে আছে আইএমও, ইউএনডিপি নয়।
 
-   **Remember for the exam:**
-   - UNDP: founded 1965, HQ New York, publishes the Human Development Report and HDI.
-   - Other New York–based UN bodies: UN Secretariat, UNICEF, UN Women, UNFPA.
-   - International Court of Justice: The Hague, Netherlands.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ইউএনডিপি: প্রতিষ্ঠা ১৯৬৫, সদর দপ্তর নিউইয়র্ক, প্রকাশ করে হিউম্যান ডেভেলপমেন্ট রিপোর্ট ও এইচডিআই।
+   - নিউইয়র্কভিত্তিক অন্যান্য জাতিসংঘ সংস্থা: জাতিসংঘ সচিবালয়, ইউনিসেফ, ইউএন উইমেন, ইউএনএফপিএ।
+   - আন্তর্জাতিক বিচার আদালত: হেগ, নেদারল্যান্ডস।
 
    </blockquote>
    </details>
@@ -8623,24 +8623,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 24 October 1945.** The UN Charter came into force on 24 October 1945, and that day is celebrated every year as **United Nations Day**.
+   **সঠিক উত্তর: (খ) ২৪ অক্টোবর ১৯৪৫।** জাতিসংঘ সনদ কার্যকর হয় ১৯৪৫ সালের ২৪ অক্টোবর, আর সেই দিনটিই প্রতি বছর **জাতিসংঘ দিবস** হিসেবে পালিত হয়।
 
-   The *UN Charter* is the founding treaty of the United Nations — like a constitution for the organisation. It was drafted at the **San Francisco Conference** (April–June 1945) and **signed on 26 June 1945**. But signing alone does not make a treaty active. It came into force only after enough countries, including the five big powers, had *ratified* it (formally approved it at home). That happened on 24 October 1945, so the UN officially began on that day.
+   *জাতিসংঘ সনদ* হলো জাতিসংঘের প্রতিষ্ঠা-চুক্তি— সংস্থাটির জন্য সংবিধানের মতো। এটি রচিত হয় **সান ফ্রান্সিসকো সম্মেলনে** (এপ্রিল-জুন ১৯৪৫) এবং **স্বাক্ষরিত হয় ১৯৪৫ সালের ২৬ জুন**। কিন্তু কেবল স্বাক্ষরেই কোনো চুক্তি কার্যকর হয় না। যথেষ্টসংখ্যক দেশ, বিশেষত পাঁচ বৃহৎ শক্তি, নিজ দেশে আনুষ্ঠানিকভাবে *অনুসমর্থন* করার পরই এটি কার্যকর হয়। সেটি ঘটে ১৯৪৫ সালের ২৪ অক্টোবর, তাই সেদিন থেকেই আনুষ্ঠানিকভাবে জাতিসংঘের যাত্রা শুরু।
 
-   **Why the other options are wrong:**
-   - (ক) 26 June 1945 — the day the Charter was **signed**, not the day it came into force.
-   - (গ) 10 December 1945 — no link; 10 December is Human Rights Day (from 1948).
-   - (ঘ) 20 January 1946 — no link to the Charter's start.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ২৬ জুন ১৯৪৫ — এটি সনদ **স্বাক্ষরের** দিন, কার্যকর হওয়ার দিন নয়।
+   - (গ) ১০ ডিসেম্বর ১৯৪৫ — এর সঙ্গে কোনো সম্পর্ক নেই; ১০ ডিসেম্বর মানবাধিকার দিবস (১৯৪৮ থেকে)।
+   - (ঘ) ২০ জানুয়ারি ১৯৪৬ — সনদ কার্যকর হওয়ার সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Signed | 26 June 1945, San Francisco |
-   | In force / UN founded | 24 October 1945 |
-   | Original members | 51 |
-   | Structure | Preamble + 19 chapters + 111 articles |
-   | UN Day | 24 October |
+   | স্বাক্ষর | ২৬ জুন ১৯৪৫, সান ফ্রান্সিসকো |
+   | কার্যকর / জাতিসংঘ প্রতিষ্ঠা | ২৪ অক্টোবর ১৯৪৫ |
+   | প্রাথমিক সদস্য | ৫১ |
+   | গঠন | প্রস্তাবনা + ১৯টি অধ্যায় + ১১১টি অনুচ্ছেদ |
+   | জাতিসংঘ দিবস | ২৪ অক্টোবর |
 
    </blockquote>
    </details>
@@ -8657,24 +8657,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Bangladesh.** Khalilur Rahman, Bangladesh's Foreign Minister, was elected President of the 81st session of the UN General Assembly on 2 June 2026.
+   **সঠিক উত্তর: (d) বাংলাদেশ।** বাংলাদেশের পররাষ্ট্রমন্ত্রী খলিলুর রহমান ২০২৬ সালের ২ জুন জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি নির্বাচিত হন।
 
-   The **UN General Assembly (UNGA)** is the main meeting of all 193 UN members. Its President serves for one year, and the post **rotates among five regional groups**. The 81st session's turn belonged to the **Asia-Pacific Group**, not the African Group. Two Asia-Pacific candidates stood: Khalilur Rahman of Bangladesh and Andreas Kakouris of Cyprus. In a secret ballot, Rahman won with 99 votes out of 190 ballots. He took office when the session opened on **8 September 2026**, about a month before this exam.
+   **জাতিসংঘ সাধারণ পরিষদ (ইউএনজিএ)** হলো জাতিসংঘের ১৯৩ সদস্যের মূল সভা। এর সভাপতি এক বছরের জন্য দায়িত্ব পালন করেন, আর পদটি **পাঁচটি আঞ্চলিক গ্রুপের মধ্যে ঘুরেফিরে আসে**। ৮১তম অধিবেশনের পালা ছিল **এশিয়া-প্যাসিফিক গ্রুপের**, আফ্রিকান গ্রুপের নয়। এশিয়া-প্যাসিফিক থেকে দুজন প্রার্থী দাঁড়ান: বাংলাদেশের খলিলুর রহমান ও সাইপ্রাসের আন্দ্রেয়াস কাকোউরিস। গোপন ব্যালটে ১৯০টি ভোটের মধ্যে ৯৯ ভোট পেয়ে রহমান জয়ী হন। **২০২৬ সালের ৮ সেপ্টেম্বর** অধিবেশন শুরু হলে তিনি দায়িত্ব নেন— এই পরীক্ষার প্রায় এক মাস আগে।
 
-   **Why the other options are wrong:**
-   - (a) South Africa — the African Group's turn was the 79th session (Philemon Yang of Cameroon), and South Africa was not a candidate.
-   - (b) Portugal — Western group; its turn was the 80th session (Annalena Baerbock of Germany).
-   - (c) South Korea — Asia-Pacific, but not a candidate this time.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) দক্ষিণ আফ্রিকা — আফ্রিকান গ্রুপের পালা ছিল ৭৯তম অধিবেশনে (ক্যামেরুনের ফিলেমন ইয়াং), আর দক্ষিণ আফ্রিকা প্রার্থীই ছিল না।
+   - (b) পর্তুগাল — পশ্চিমা গ্রুপ; তাদের পালা ছিল ৮০তম অধিবেশনে (জার্মানির আনালেনা বেয়ারবক)।
+   - (c) দক্ষিণ কোরিয়া — এশিয়া-প্যাসিফিকের দেশ, তবে এবার প্রার্থী ছিল না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | UNGA session | President | Country | Regional group |
+   | ইউএনজিএ অধিবেশন | সভাপতি | দেশ | আঞ্চলিক গ্রুপ |
    |---|---|---|---|
-   | 79th (2024–25) | Philemon Yang | Cameroon | African |
-   | 80th (2025–26) | Annalena Baerbock | Germany | Western European and Others |
-   | 81st (2026–27) | Khalilur Rahman | Bangladesh | Asia-Pacific |
+   | ৭৯তম (২০২৪-২৫) | ফিলেমন ইয়াং | ক্যামেরুন | আফ্রিকান |
+   | ৮০তম (২০২৫-২৬) | আনালেনা বেয়ারবক | জার্মানি | পশ্চিম ইউরোপ ও অন্যান্য |
+   | ৮১তম (২০২৬-২৭) | খলিলুর রহমান | বাংলাদেশ | এশিয়া-প্যাসিফিক |
 
-   - Earlier Bangladeshi UNGA President: Humayun Rasheed Choudhury, 41st session (1986).
+   - এর আগে বাংলাদেশি ইউএনজিএ সভাপতি: হুমায়ুন রশীদ চৌধুরী, ৪১তম অধিবেশন (১৯৮৬)।
 
    </blockquote>
    </details>
