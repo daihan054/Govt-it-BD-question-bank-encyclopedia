@@ -1673,33 +1673,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $18\sqrt{3}$.** Since $\frac{1}{a} = \sqrt{3} - \sqrt{2}$, we get $a + \frac{1}{a} = 2\sqrt{3}$. Then $a^3 + \frac{1}{a^3} = (2\sqrt3)^3 - 3(2\sqrt3) = 24\sqrt3 - 6\sqrt3 = 18\sqrt3$.
+   **সঠিক উত্তর: (d) $18\sqrt{3}$।** যেহেতু $\frac{1}{a} = \sqrt{3} - \sqrt{2}$, তাই $a + \frac{1}{a} = 2\sqrt{3}$। তখন $a^3 + \frac{1}{a^3} = (2\sqrt3)^3 - 3(2\sqrt3) = 24\sqrt3 - 6\sqrt3 = 18\sqrt3$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: Find $\frac{1}{a}$ by *rationalising* (multiplying top and bottom by the conjugate $\sqrt3 - \sqrt2$):
+   - ধাপ ১: *মূলদীকরণ* করে $\frac{1}{a}$ বের করুন (লব ও হরকে অনুবন্ধী $\sqrt3 - \sqrt2$ দিয়ে গুণ করে):
      $\frac{1}{\sqrt3 + \sqrt2} = \frac{\sqrt3 - \sqrt2}{(\sqrt3)^2 - (\sqrt2)^2} = \frac{\sqrt3 - \sqrt2}{3 - 2} = \sqrt3 - \sqrt2$
-   - Step 2: $a + \frac{1}{a} = (\sqrt3 + \sqrt2) + (\sqrt3 - \sqrt2) = 2\sqrt3$
-   - Step 3: Use the identity $a^3 + \frac{1}{a^3} = \left(a + \frac{1}{a}\right)^3 - 3\left(a + \frac{1}{a}\right)$
-   - Step 4: $(2\sqrt3)^3 = 8 \times 3\sqrt3 = 24\sqrt3$, and $3 \times 2\sqrt3 = 6\sqrt3$
-   - Step 5: $24\sqrt3 - 6\sqrt3 = 18\sqrt3$
+   - ধাপ ২: $a + \frac{1}{a} = (\sqrt3 + \sqrt2) + (\sqrt3 - \sqrt2) = 2\sqrt3$
+   - ধাপ ৩: অভেদটি ব্যবহার করুন: $a^3 + \frac{1}{a^3} = \left(a + \frac{1}{a}\right)^3 - 3\left(a + \frac{1}{a}\right)$
+   - ধাপ ৪: $(2\sqrt3)^3 = 8 \times 3\sqrt3 = 24\sqrt3$, আর $3 \times 2\sqrt3 = 6\sqrt3$
+   - ধাপ ৫: $24\sqrt3 - 6\sqrt3 = 18\sqrt3$
 
-   Direct check: $a^3 = 9\sqrt3 + 11\sqrt2$ and $\frac{1}{a^3} = 9\sqrt3 - 11\sqrt2$; their sum is $18\sqrt3$.
+   সরাসরি যাচাই: $a^3 = 9\sqrt3 + 11\sqrt2$ ও $\frac{1}{a^3} = 9\sqrt3 - 11\sqrt2$; এদের যোগফল $18\sqrt3$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b)/(c) $12\sqrt3$: you get this if you subtract $6p$ instead of $3p$ ($24\sqrt3 - 12\sqrt3$). (b) and (c) are printed the same.
-   - (a) $10\sqrt3$: does not come from any correct step.
+   - (b)/(c) $12\sqrt3$: $3p$-এর বদলে $6p$ বিয়োগ করলে এটি পাওয়া যায় ($24\sqrt3 - 12\sqrt3$)। (b) ও (c) একই রকম ছাপা হয়েছে।
+   - (a) $10\sqrt3$: কোনো সঠিক ধাপ থেকেই এটি আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | If $a + \frac1a = p$ | Then |
+   | যদি $a + \frac1a = p$ হয় | তবে |
    |---|---|
    | $a^2 + \frac{1}{a^2}$ | $p^2 - 2$ |
    | $a^3 + \frac{1}{a^3}$ | $p^3 - 3p$ |
-   | If $a - \frac1a = q$: $a^3 - \frac{1}{a^3}$ | $q^3 + 3q$ |
+   | যদি $a - \frac1a = q$ হয়: $a^3 - \frac{1}{a^3}$ | $q^3 + 3q$ |
 
-   - $(\sqrt3 + \sqrt2)(\sqrt3 - \sqrt2) = 1$, so each is the reciprocal of the other. The same holds for $\sqrt{n+1} \pm \sqrt{n}$ and for $2 \pm \sqrt3$.
+   - $(\sqrt3 + \sqrt2)(\sqrt3 - \sqrt2) = 1$, তাই একটি অন্যটির বিপরীত। $\sqrt{n+1} \pm \sqrt{n}$ এবং $2 \pm \sqrt3$-এর ক্ষেত্রেও একই কথা খাটে।
 
    </blockquote>
    </details>
@@ -1714,30 +1714,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the printed options.** $a^3 - 7a - 6 = (a+1)(a+2)(a-3)$. Option (a) has $(a-2)$ where it should have $(a+2)$, and option (b) is garbled.
+   **সঠিক উত্তর: ছাপা অপশনগুলোর কোনোটিই নয়।** $a^3 - 7a - 6 = (a+1)(a+2)(a-3)$। (a) অপশনে $(a+2)$-এর জায়গায় $(a-2)$ আছে, আর (b) অপশনটি বিকৃতভাবে ছাপা।
 
-   **Working (factor theorem)**
+   **সমাধান (উৎপাদক উপপাদ্য)**
 
-   The *factor theorem* says: if putting $a = k$ makes a polynomial 0, then $(a - k)$ is a factor.
+   *উৎপাদক উপপাদ্য* বলে: কোনো বহুপদীতে $a = k$ বসালে যদি মান ০ হয়, তবে $(a - k)$ তার একটি উৎপাদক।
 
-   - Step 1: Try small numbers. $a = -1$: $(-1)^3 - 7(-1) - 6 = -1 + 7 - 6 = 0$. So $(a + 1)$ is a factor.
-   - Step 2: Split the expression to take out $(a+1)$:
+   - ধাপ ১: ছোট সংখ্যা বসিয়ে দেখুন। $a = -1$: $(-1)^3 - 7(-1) - 6 = -1 + 7 - 6 = 0$। তাই $(a + 1)$ একটি উৎপাদক।
+   - ধাপ ২: $(a+1)$ বের করে আনতে রাশিটি ভাগ করে লিখুন:
      $a^3 - 7a - 6 = a^3 + a^2 - a^2 - a - 6a - 6 = a^2(a+1) - a(a+1) - 6(a+1) = (a+1)(a^2 - a - 6)$
-   - Step 3: Factor the quadratic: two numbers with product $-6$ and sum $-1$ are $-3$ and $+2$. So $a^2 - a - 6 = (a - 3)(a + 2)$.
-   - Step 4: $a^3 - 7a - 6 = (a+1)(a+2)(a-3)$
+   - ধাপ ৩: দ্বিঘাত অংশের উৎপাদক বের করুন: যে দুটি সংখ্যার গুণফল $-6$ ও যোগফল $-1$, সেগুলো $-3$ ও $+2$। তাই $a^2 - a - 6 = (a - 3)(a + 2)$।
+   - ধাপ ৪: $a^3 - 7a - 6 = (a+1)(a+2)(a-3)$
 
-   Check by roots: $a = -2$ gives $-8 + 14 - 6 = 0$, and $a = 3$ gives $27 - 21 - 6 = 0$. All three roots work.
+   মূল দিয়ে যাচাই: $a = -2$ বসালে $-8 + 14 - 6 = 0$, আর $a = 3$ বসালে $27 - 21 - 6 = 0$। তিনটি মূলই মেলে।
 
-   **Why the printed options are wrong**
+   **ছাপা অপশনগুলো কেন ভুল**
 
-   - (a) $(a+1)(a-2)(a-3)$ multiplies out to $a^3 - 4a^2 + a + 6$, not $a^3 - 7a - 6$. (Test: $a = 2$ makes (a) zero, but the original gives $8 - 14 - 6 = -12$.)
-   - (b) "(a − 1)(−2)(a − 3)" is a misprint; also $a = 1$ gives $1 - 7 - 6 = -12 \ne 0$, so $(a-1)$ is not a factor.
+   - (a) $(a+1)(a-2)(a-3)$ গুণ করলে হয় $a^3 - 4a^2 + a + 6$, $a^3 - 7a - 6$ নয়। (পরীক্ষা: $a = 2$ বসালে (a) শূন্য হয়, কিন্তু মূল রাশি দেয় $8 - 14 - 6 = -12$।)
+   - (b) “(a − 1)(−2)(a − 3)” ভুল ছাপা; তা ছাড়া $a = 1$ বসালে $1 - 7 - 6 = -12 \ne 0$, তাই $(a-1)$ উৎপাদকই নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - For a cubic with leading coefficient 1, try divisors of the constant term ($\pm1, \pm2, \pm3, \pm6$ here).
-   - The product of the three roots of $a^3 + pa^2 + qa + r$ is $-r$: here $(-1)(-2)(3) = 6 = -(-6)$. A quick check of any answer.
-   - No $a^2$ term means the roots add to 0: $-1 - 2 + 3 = 0$.
+   - সর্বোচ্চ ঘাতের সহগ ১ হলে ত্রিঘাত রাশিতে ধ্রুবপদের ভাজকগুলো বসিয়ে দেখুন (এখানে $\pm1, \pm2, \pm3, \pm6$)।
+   - $a^3 + pa^2 + qa + r$-এর তিন মূলের গুণফল $-r$: এখানে $(-1)(-2)(3) = 6 = -(-6)$। যেকোনো উত্তর দ্রুত যাচাইয়ের উপায়।
+   - $a^2$ পদ না থাকার অর্থ মূলগুলোর যোগফল ০: $-1 - 2 + 3 = 0$।
 
    </blockquote>
    </details>
@@ -1754,25 +1754,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 80.** The expression factors as $4(x+y)(x+4y)$, so its value is $4 \times 5 \times 4 = 80$.
+   **সঠিক উত্তর: (d) ৮০।** রাশিটির উৎপাদক $4(x+y)(x+4y)$, তাই এর মান $4 \times 5 \times 4 = 80$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: Take out the common factor 4: $4x^2 + 20xy + 16y^2 = 4(x^2 + 5xy + 4y^2)$
-   - Step 2: Factor the bracket. We need two numbers with sum 5 and product 4: they are 1 and 4. So $x^2 + 5xy + 4y^2 = (x + y)(x + 4y)$.
-   - Step 3: Put in the given values: $4 \times (x+y) \times (x+4y) = 4 \times 5 \times 4 = 80$
+   - ধাপ ১: সাধারণ উৎপাদক ৪ বের করে আনুন: $4x^2 + 20xy + 16y^2 = 4(x^2 + 5xy + 4y^2)$
+   - ধাপ ২: বন্ধনীর ভেতরের অংশের উৎপাদক বের করুন। দরকার এমন দুটি সংখ্যা যাদের যোগফল ৫ ও গুণফল ৪: সেগুলো ১ ও ৪। তাই $x^2 + 5xy + 4y^2 = (x + y)(x + 4y)$।
+   - ধাপ ৩: দেওয়া মান বসান: $4 \times (x+y) \times (x+4y) = 4 \times 5 \times 4 = 80$
 
-   You do not need to find $x$ and $y$ at all. (If you do: $x = \frac{16}{3}$, $y = -\frac{1}{3}$, and the expression still gives 80.)
+   $x$ ও $y$ আলাদা করে বের করার দরকারই নেই। (বের করলে: $x = \frac{16}{3}$, $y = -\frac{1}{3}$, আর তাতেও রাশির মান ৮০-ই হয়।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 60, (b) 40, (c) 20: these come from dropping the factor 4 ($5 \times 4 = 20$) or from multiplying by 2 or 3 instead of 4.
+   - (a) ৬০, (b) ৪০, (c) ২০: এগুলো আসে ৪ উৎপাদকটি বাদ দিয়ে ফেললে ($5 \times 4 = 20$), কিংবা ৪-এর বদলে ২ বা ৩ দিয়ে গুণ করলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - When the question gives values of expressions like $x + y$ and $x + 4y$, try to **factor** the target so it is built from those same pieces.
-   - $x^2 + (a+b)xy + aby^2 = (x + ay)(x + by)$.
-   - Common ones: $x^2 - y^2 = (x+y)(x-y)$; $x^2 + 2xy + y^2 = (x+y)^2$.
+   - প্রশ্নে যখন $x + y$ ও $x + 4y$-এর মতো রাশির মান দেওয়া থাকে, তখন লক্ষ্য রাশিটিকে এমনভাবে **উৎপাদকে** ভাঙার চেষ্টা করুন যাতে সেই একই অংশগুলো দিয়েই তা গড়া হয়।
+   - $x^2 + (a+b)xy + aby^2 = (x + ay)(x + by)$।
+   - প্রচলিত কয়েকটি: $x^2 - y^2 = (x+y)(x-y)$; $x^2 + 2xy + y^2 = (x+y)^2$।
 
    </blockquote>
    </details>
@@ -1789,26 +1789,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 4.** By the difference of squares, $a^2 - b^2 = (a+b)(a-b)$, so $20 = 5(a-b)$ and $a - b = 4$.
+   **সঠিক উত্তর: (d) ৪।** বর্গের অন্তরের সূত্রে $a^2 - b^2 = (a+b)(a-b)$, তাই $20 = 5(a-b)$ এবং $a - b = 4$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: $a^2 - b^2 = (a + b)(a - b)$
-   - Step 2: $20 = 5 \times (a - b)$
-   - Step 3: $a - b = \frac{20}{5} = 4$
+   - ধাপ ১: $a^2 - b^2 = (a + b)(a - b)$
+   - ধাপ ২: $20 = 5 \times (a - b)$
+   - ধাপ ৩: $a - b = \frac{20}{5} = 4$
 
-   Check: $a + b = 5$ and $a - b = 4$ give $a = 4.5$, $b = 0.5$. Then $a^2 - b^2 = 20.25 - 0.25 = 20$. Correct.
+   যাচাই: $a + b = 5$ ও $a - b = 4$ থেকে পাই $a = 4.5$, $b = 0.5$। তখন $a^2 - b^2 = 20.25 - 0.25 = 20$। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 3: $5 \times 3 = 15$, not 20.
-   - (b) 15: this is $20 - 5$, subtraction instead of division.
-   - (c) 5: this is just $a + b$ again.
+   - (a) ৩: $5 \times 3 = 15$, ২০ নয়।
+   - (b) ১৫: এটি $20 - 5$, অর্থাৎ ভাগের বদলে বিয়োগ করা হয়েছে।
+   - (c) ৫: এটি তো $a + b$-ই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    - $a^2 - b^2 = (a+b)(a-b)$
-   - $(a+b)^2 = (a-b)^2 + 4ab$ and $(a-b)^2 = (a+b)^2 - 4ab$
+   - $(a+b)^2 = (a-b)^2 + 4ab$ এবং $(a-b)^2 = (a+b)^2 - 4ab$
    - $a^2 + b^2 = \frac{(a+b)^2 + (a-b)^2}{2}$
    - $ab = \frac{(a+b)^2 - (a-b)^2}{4}$
 
@@ -1827,30 +1827,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 15.** If a polynomial is divisible by $x + 2$, then putting $x = -2$ must give 0. That gives $15 - a = 0$, so $a = 15$.
+   **সঠিক উত্তর: (d) ১৫।** কোনো বহুপদী $x + 2$ দিয়ে নিঃশেষে বিভাজ্য হলে $x = -2$ বসালে মান অবশ্যই ০ হবে। তাতে পাই $15 - a = 0$, অর্থাৎ $a = 15$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The *factor theorem* says $(x - k)$ divides $f(x)$ exactly when $f(k) = 0$. Here $x + 2 = x - (-2)$, so $k = -2$.
+   *উৎপাদক উপপাদ্য* বলে, $(x - k)$ ঠিক তখনই $f(x)$-কে ভাগ করে যখন $f(k) = 0$। এখানে $x + 2 = x - (-2)$, তাই $k = -2$।
 
-   - Step 1: $f(x) = 3x^2 + ax + a + 3$
-   - Step 2: $f(-2) = 3(4) + a(-2) + a + 3 = 12 - 2a + a + 3 = 15 - a$
-   - Step 3: $15 - a = 0 \Rightarrow a = 15$
+   - ধাপ ১: $f(x) = 3x^2 + ax + a + 3$
+   - ধাপ ২: $f(-2) = 3(4) + a(-2) + a + 3 = 12 - 2a + a + 3 = 15 - a$
+   - ধাপ ৩: $15 - a = 0 \Rightarrow a = 15$
 
-   Check: $3x^2 + 15x + 18 = 3(x^2 + 5x + 6) = 3(x+2)(x+3)$. It really has $(x+2)$ as a factor.
+   যাচাই: $3x^2 + 15x + 18 = 3(x^2 + 5x + 6) = 3(x+2)(x+3)$। সত্যিই $(x+2)$ এর একটি উৎপাদক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 12: $f(-2) = 3 \ne 0$.
-   - (b) 13: $f(-2) = 2 \ne 0$.
-   - (c) 14: $f(-2) = 1 \ne 0$.
+   - (a) ১২: $f(-2) = 3 \ne 0$।
+   - (b) ১৩: $f(-2) = 2 \ne 0$।
+   - (c) ১৪: $f(-2) = 1 \ne 0$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - *Remainder theorem*: when $f(x)$ is divided by $(x - k)$, the remainder is $f(k)$.
-   - *Factor theorem*: remainder 0 means $(x - k)$ is a factor.
-   - Divisor $x + 2$ → put $x = -2$; divisor $2x - 1$ → put $x = \frac{1}{2}$.
-   - Sum of coefficients $= f(1)$, so $(x - 1)$ is a factor when the coefficients add to 0.
+   - *ভাগশেষ উপপাদ্য*: $f(x)$-কে $(x - k)$ দিয়ে ভাগ করলে ভাগশেষ হয় $f(k)$।
+   - *উৎপাদক উপপাদ্য*: ভাগশেষ ০ হওয়া মানে $(x - k)$ একটি উৎপাদক।
+   - ভাজক $x + 2$ → $x = -2$ বসান; ভাজক $2x - 1$ → $x = \frac{1}{2}$ বসান।
+   - সহগগুলোর যোগফল $= f(1)$, তাই সহগগুলো যোগ করে ০ হলে $(x - 1)$ একটি উৎপাদক।
 
    </blockquote>
    </details>
@@ -1867,29 +1867,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 5.** Let Fred buy $p$ potatoes and $12 - p$ tomatoes. Then $0.24p + 0.76(12 - p) = 6.52$, which gives $p = 5$.
+   **সঠিক উত্তর: (c) ৫।** ধরুন ফ্রেড $p$টি আলু ও $12 - p$টি টমেটো কিনেছে। তাহলে $0.24p + 0.76(12 - p) = 6.52$, যা থেকে পাই $p = 5$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: Total cost $= 0.24p + 0.76(12 - p) = 6.52$
-   - Step 2: $0.24p + 9.12 - 0.76p = 6.52$
-   - Step 3: $-0.52p = 6.52 - 9.12 = -2.60$
-   - Step 4: $p = \frac{2.60}{0.52} = 5$
+   - ধাপ ১: মোট খরচ $= 0.24p + 0.76(12 - p) = 6.52$
+   - ধাপ ২: $0.24p + 9.12 - 0.76p = 6.52$
+   - ধাপ ৩: $-0.52p = 6.52 - 9.12 = -2.60$
+   - ধাপ ৪: $p = \frac{2.60}{0.52} = 5$
 
-   Check: 5 potatoes cost $5 \times 0.24 = \$1.20$; 7 tomatoes cost $7 \times 0.76 = \$5.32$. Total $= \$6.52$. Correct.
+   যাচাই: ৫টি আলুর দাম $5 \times 0.24 = \$1.20$; ৭টি টমেটোর দাম $7 \times 0.76 = \$5.32$। মোট $= \$6.52$। সঠিক।
 
-   **Quick "all tomatoes" method:** if all 12 were tomatoes the bill would be $12 \times 0.76 = \$9.12$. The real bill is $\$2.60$ less. Each potato instead of a tomato saves $0.76 - 0.24 = \$0.52$. So potatoes $= 2.60 \div 0.52 = 5$.
+   **দ্রুত “সবই টমেটো ধরে নিই” পদ্ধতি:** ১২টিই যদি টমেটো হতো, বিল হতো $12 \times 0.76 = \$9.12$। আসল বিল এর চেয়ে $\$2.60$ কম। টমেটোর বদলে একটি আলু নিলে সাশ্রয় হয় $0.76 - 0.24 = \$0.52$। তাই আলুর সংখ্যা $= 2.60 \div 0.52 = 5$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 2: cost $= 0.48 + 7.60 = \$8.08$.
-   - (b) 7: cost $= 1.68 + 3.80 = \$5.48$.
-   - (d) 8: cost $= 1.92 + 3.04 = \$4.96$.
+   - (a) ২: খরচ $= 0.48 + 7.60 = \$8.08$।
+   - (b) ৭: খরচ $= 1.68 + 3.80 = \$5.48$।
+   - (d) ৮: খরচ $= 1.92 + 3.04 = \$4.96$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Two items, total count and total cost known → one unknown is enough: call one count $p$ and the other (total − $p$).
-   - The "assume all of one kind" trick (like the chickens-and-rabbits puzzle) solves these in one line.
+   - দুই পদের মোট সংখ্যা ও মোট খরচ জানা থাকলে একটি অজানাই যথেষ্ট: একটির সংখ্যা $p$ ধরুন, অন্যটি (মোট − $p$)।
+   - “সবগুলোই এক রকম ধরে নেওয়ার” কৌশলে (মুরগি-খরগোশের ধাঁধার মতো) এ ধরনের অঙ্ক এক লাইনেই মেলে।
 
    </blockquote>
    </details>
