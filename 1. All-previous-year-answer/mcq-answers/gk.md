@@ -11608,21 +11608,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Denmark.** Greenland is an autonomous territory within the Kingdom of Denmark.
+   **সঠিক উত্তর: (a) ডেনমার্ক।** গ্রিনল্যান্ড ডেনমার্ক রাজ্যের ভেতরে একটি স্বশাসিত ভূখণ্ড।
 
-   *Autonomous* means it governs most of its own internal affairs. Greenland has its own parliament and government, but Denmark's monarch is the head of state. Denmark still controls citizenship, money policy, defence and foreign affairs. Greenland got home rule on 1 May 1979 and wider self-rule on 21 June 2009. Its capital is Nuuk. Greenland is the world's largest island that is not a continent.
+   *স্বশাসিত* মানে এটি নিজের অভ্যন্তরীণ বেশির ভাগ বিষয় নিজেই পরিচালনা করে। গ্রিনল্যান্ডের নিজস্ব পার্লামেন্ট ও সরকার আছে, তবে রাষ্ট্রপ্রধান ডেনমার্কের রাজা-রানি। নাগরিকত্ব, মুদ্রানীতি, প্রতিরক্ষা ও পররাষ্ট্রবিষয় এখনো ডেনমার্কের নিয়ন্ত্রণে। গ্রিনল্যান্ড হোম রুল পায় ১৯৭৯ সালের ১ মে এবং আরও বিস্তৃত স্বশাসন পায় ২০০৯ সালের ২১ জুন। এর রাজধানী নুক। মহাদেশ নয়— এমন দ্বীপগুলোর মধ্যে গ্রিনল্যান্ডই বিশ্বের বৃহত্তম।
 
-   - **(b) Netherlands**, **(c) Japan**, **(d) Russia** — none of them owns Greenland.
+   - **(b) নেদারল্যান্ডস**, **(c) জাপান**, **(d) রাশিয়া** — এদের কারও অধিকারে গ্রিনল্যান্ড নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Belongs to | Kingdom of Denmark (autonomous) |
-   | Capital | Nuuk |
-   | Home rule | 1979 |
-   | Self-rule | 2009 |
-   | Record | world's largest island |
+   | কার অন্তর্ভুক্ত | ডেনমার্ক রাজ্য (স্বশাসিত) |
+   | রাজধানী | নুক |
+   | হোম রুল | ১৯৭৯ |
+   | স্বশাসন | ২০০৯ |
+   | রেকর্ড | বিশ্বের বৃহত্তম দ্বীপ |
 
    </blockquote>
    </details>
@@ -11639,17 +11639,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) "End Inequalities, End AIDS".** This was the theme of World AIDS Day 2021, used by WHO and UNAIDS.
+   **সঠিক উত্তর: (a) “এন্ড ইনইকুয়ালিটিজ, এন্ড এইডস”।** এটি ছিল বিশ্ব এইডস দিবস ২০২১-এর প্রতিপাদ্য, যা ব্যবহার করে ডব্লিউএইচও ও ইউএনএইডস।
 
-   *World AIDS Day* is held every year on **1 December** to raise awareness about HIV and AIDS and to remember people who have died of it. *HIV* is the virus that weakens the body's immune system, and *AIDS* is the late stage of HIV infection. The 2021 theme said that unequal access to health care, money and rights keeps AIDS going, so ending these inequalities is needed to end AIDS. UNAIDS used the longer form "End inequalities. End AIDS. End pandemics."
+   *বিশ্ব এইডস দিবস* পালিত হয় প্রতি বছর **১ ডিসেম্বর**, এইচআইভি ও এইডস সম্পর্কে সচেতনতা বাড়াতে এবং এতে মারা যাওয়া মানুষদের স্মরণ করতে। *এইচআইভি* হলো সেই ভাইরাস, যা শরীরের রোগপ্রতিরোধ ব্যবস্থাকে দুর্বল করে, আর *এইডস* হলো এইচআইভি সংক্রমণের শেষ পর্যায়। ২০২১ সালের প্রতিপাদ্যে বলা হয়, স্বাস্থ্যসেবা, অর্থ ও অধিকারে অসম প্রবেশাধিকারই এইডসকে টিকিয়ে রাখছে, তাই এইডসের অবসানে এই বৈষম্যগুলোর অবসান দরকার। ইউএনএইডস দীর্ঘতর রূপটি ব্যবহার করে: “এন্ড ইনইকুয়ালিটিজ। এন্ড এইডস। এন্ড প্যানডেমিকস।”
 
-   - **(b) "Global solidarity, resilient HIV services"**, **(c) "Communities Make the Difference"** and **(d) "My health, My Right"** — slogans used for World AIDS Day in earlier years, not 2021.
+   - **(b) “গ্লোবাল সলিডারিটি, রেজিলিয়েন্ট এইচআইভি সার্ভিসেস”**, **(c) “কমিউনিটিজ মেক দ্য ডিফারেন্স”** ও **(d) “মাই হেলথ, মাই রাইট”** — আগের বছরগুলোর বিশ্ব এইডস দিবসে ব্যবহৃত স্লোগান, ২০২১-এর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - World AIDS Day: 1 December every year.
-   - 2021 theme: "End inequalities. End AIDS." (UNAIDS: "... End pandemics.")
-   - The theme links to the UN Global AIDS Strategy 2021–2026.
+   - বিশ্ব এইডস দিবস: প্রতি বছর ১ ডিসেম্বর।
+   - ২০২১ সালের প্রতিপাদ্য: “এন্ড ইনইকুয়ালিটিজ। এন্ড এইডস।” (ইউএনএইডস: “... এন্ড প্যানডেমিকস।”)
+   - প্রতিপাদ্যটি যুক্ত জাতিসংঘের গ্লোবাল এইডস স্ট্র্যাটেজি ২০২১-২০২৬-এর সঙ্গে।
 
    </blockquote>
    </details>
@@ -11666,24 +11666,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Zahir Raihan.** *Let There Be Light* was an English-language film that Zahir Raihan started but never finished.
+   **সঠিক উত্তর: (ক) জহির রায়হান।** *লেট দেয়ার বি লাইট* ছিল একটি ইংরেজি ভাষার চলচ্চিত্র, যা জহির রায়হান শুরু করেছিলেন কিন্তু কখনো শেষ করতে পারেননি।
 
-   Zahir Raihan was a famous Bangladeshi film-maker and writer. He announced *Let There Be Light* in 1969 and called it his dream project. Shooting began with Babita in the lead role, but the work stopped because of the 1971 Liberation War. Zahir Raihan went missing in Mirpur, Dhaka, on 30 January 1972 while searching for his brother, the writer Shahidullah Kaiser. Because of this, the film was never completed. Only some raw footage survives.
+   জহির রায়হান ছিলেন বিখ্যাত বাংলাদেশি চলচ্চিত্রকার ও লেখক। ১৯৬৯ সালে তিনি *লেট দেয়ার বি লাইট*-এর ঘোষণা দেন এবং একে নিজের স্বপ্নের প্রকল্প বলেন। ববিতাকে প্রধান চরিত্রে নিয়ে শুটিং শুরু হয়, কিন্তু ১৯৭১ সালের মুক্তিযুদ্ধের কারণে কাজ থেমে যায়। ভাই, লেখক শহীদুল্লা কায়সারকে খুঁজতে গিয়ে ১৯৭২ সালের ৩০ জানুয়ারি ঢাকার মিরপুরে জহির রায়হান নিখোঁজ হন। এ কারণেই ছবিটি আর কখনো শেষ হয়নি। কেবল কিছু কাঁচা ফুটেজ টিকে আছে।
 
-   **Why the other options are wrong**
-   - **Amjad Hossain** was a film-maker and writer, but this was not his film.
-   - **Khan Ataur Rahman** was an actor, director and music composer, not the director of this film.
-   - **Humayun Ahmed** was a novelist who made films much later (from the 1990s).
+   **বাকি অপশনগুলো কেন ভুল**
+   - **আমজাদ হোসেন** চলচ্চিত্রকার ও লেখক ছিলেন, তবে এটি তাঁর ছবি নয়।
+   - **খান আতাউর রহমান** ছিলেন অভিনেতা, পরিচালক ও সুরকার, এই ছবির পরিচালক নন।
+   - **হুমায়ূন আহমেদ** ছিলেন ঔপন্যাসিক, যিনি চলচ্চিত্র বানান অনেক পরে (নব্বইয়ের দশক থেকে)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Zahir Raihan work | Key fact |
+   | জহির রায়হানের কাজ | গুরুত্বপূর্ণ তথ্য |
    |---|---|
-   | *Stop Genocide* (1971) | Documentary on Pakistani army killings during the war |
-   | *Jibon Theke Neya* (1970) | Feature film with the 1969 mass-uprising as background |
-   | *Let There Be Light* | Unfinished English film |
-   | *Hajar Bachhor Dhore* | His famous novel |
-   | Disappearance | 30 January 1972, Mirpur |
+   | *স্টপ জেনোসাইড* (১৯৭১) | যুদ্ধকালে পাকিস্তানি সেনাদের হত্যাযজ্ঞ নিয়ে প্রামাণ্যচিত্র |
+   | *জীবন থেকে নেয়া* (১৯৭০) | ১৯৬৯-এর গণঅভ্যুত্থানের প্রেক্ষাপটে পূর্ণদৈর্ঘ্য চলচ্চিত্র |
+   | *লেট দেয়ার বি লাইট* | অসমাপ্ত ইংরেজি চলচ্চিত্র |
+   | *হাজার বছর ধরে* | তাঁর বিখ্যাত উপন্যাস |
+   | নিখোঁজ | ৩০ জানুয়ারি ১৯৭২, মিরপুর |
 
    </blockquote>
    </details>
@@ -11700,19 +11700,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Bhutan.** Bhutan was the first country to recognise Bangladesh as an independent state, on 6 December 1971.
+   **সঠিক উত্তর: (গ) ভুটান।** স্বাধীন রাষ্ট্র হিসেবে বাংলাদেশকে প্রথম স্বীকৃতি দেয় ভুটান, ১৯৭১ সালের ৬ ডিসেম্বর।
 
-   To *recognise* a country means to officially accept it as an independent nation. On the morning of 6 December 1971, the King of Bhutan sent a telegram to Bangladesh's Acting President Syed Nazrul Islam recognising Bangladesh. India recognised Bangladesh later on the same day. Both Bhutan's foreign ministry and Bangladeshi officials confirm that Bhutan came first by a few hours.
+   কোনো দেশকে *স্বীকৃতি* দেওয়ার মানে একে স্বাধীন রাষ্ট্র হিসেবে আনুষ্ঠানিকভাবে মেনে নেওয়া। ১৯৭১ সালের ৬ ডিসেম্বর সকালে ভুটানের রাজা বাংলাদেশের ভারপ্রাপ্ত রাষ্ট্রপতি সৈয়দ নজরুল ইসলামের কাছে একটি টেলিগ্রাম পাঠিয়ে বাংলাদেশকে স্বীকৃতি দেন। ভারত একই দিনে, কিন্তু কিছু পরে স্বীকৃতি দেয়। ভুটানের পররাষ্ট্র মন্ত্রণালয় ও বাংলাদেশি কর্মকর্তারা— উভয়েই নিশ্চিত করেছেন যে ভুটান কয়েক ঘণ্টার ব্যবধানে প্রথম ছিল।
 
-   **Why the other options are wrong**
-   - **India** recognised Bangladesh on 6 December 1971 too, but a few hours after Bhutan, so it was second.
-   - **Russia** (then the Soviet Union) recognised Bangladesh only after the war ended, so it was not first.
-   - **Nepal** also recognised Bangladesh later, not first.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **ভারত** ১৯৭১ সালের ৬ ডিসেম্বরেই স্বীকৃতি দেয়, তবে ভুটানের কয়েক ঘণ্টা পরে, তাই এটি দ্বিতীয়।
+   - **রাশিয়া** (তৎকালীন সোভিয়েত ইউনিয়ন) স্বীকৃতি দেয় যুদ্ধ শেষ হওয়ার পর, তাই এটি প্রথম নয়।
+   - **নেপালও** স্বীকৃতি দেয় পরে, প্রথম নয়।
 
-   **Remember for the exam**
-   - First country to recognise Bangladesh: **Bhutan** (6 December 1971).
-   - Second: **India** (same day, a few hours later).
-   - Questions sometimes ask "first country to recognise" and give India as an option; the correct answer remains Bhutan.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলাদেশকে প্রথম স্বীকৃতিদানকারী দেশ: **ভুটান** (৬ ডিসেম্বর ১৯৭১)।
+   - দ্বিতীয়: **ভারত** (একই দিন, কয়েক ঘণ্টা পরে)।
+   - প্রশ্নে কখনো কখনো “প্রথম স্বীকৃতিদানকারী দেশ” জিজ্ঞেস করে ভারতকে অপশনে রাখা হয়; সঠিক উত্তর তবু ভুটানই।
 
    </blockquote>
    </details>
@@ -11729,25 +11729,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) South Africa.** South Africa first reported the Omicron variant of COVID-19 to the World Health Organization (WHO) on 24 November 2021.
+   **সঠিক উত্তর: (ঘ) দক্ষিণ আফ্রিকা।** কোভিড-১৯-এর ওমিক্রন ধরনটির কথা দক্ষিণ আফ্রিকা প্রথম বিশ্ব স্বাস্থ্য সংস্থাকে (ডব্লিউএইচও) জানায় ২০২১ সালের ২৪ নভেম্বর।
 
-   A *variant* is a new version of a virus that appears when its genetic code changes (mutates). Scientists in South Africa found a variant with many mutations, named B.1.1.529. It was reported to WHO on 24 November 2021. Two days later, on 26 November 2021, WHO called it a *variant of concern* and named it **Omicron**, after a letter of the Greek alphabet. Cases were also found early in nearby Botswana.
+   *ধরন (ভ্যারিয়েন্ট)* হলো কোনো ভাইরাসের নতুন সংস্করণ, যা এর জিনগত সংকেত বদলালে (মিউটেশন হলে) দেখা দেয়। দক্ষিণ আফ্রিকার বিজ্ঞানীরা বহু মিউটেশনসম্পন্ন একটি ধরন শনাক্ত করেন, যার নাম বি.১.১.৫২৯। ২০২১ সালের ২৪ নভেম্বর এটি ডব্লিউএইচওকে জানানো হয়। দুই দিন পর, ২০২১ সালের ২৬ নভেম্বর ডব্লিউএইচও একে *উদ্বেগজনক ধরন* ঘোষণা করে এবং গ্রিক বর্ণমালার একটি অক্ষরের নামে এর নাম দেয় **ওমিক্রন**। পার্শ্ববর্তী বতসোয়ানাতেও শুরুর দিকে এর সংক্রমণ মেলে।
 
-   **Why the other options are wrong**
-   - **China** is where the original coronavirus (SARS-CoV-2) was first found, in Wuhan in late 2019, not Omicron.
-   - **UK** first reported the Alpha variant, not Omicron.
-   - **America** (USA) did not first report Omicron.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **চীন** সেই দেশ, যেখানে মূল করোনাভাইরাস (সার্স-কোভ-২) প্রথম শনাক্ত হয়, ২০১৯ সালের শেষে উহানে— ওমিক্রন নয়।
+   - **যুক্তরাজ্য** প্রথম জানিয়েছিল আলফা ধরনের কথা, ওমিক্রনের নয়।
+   - **আমেরিকা** (যুক্তরাষ্ট্র) ওমিক্রনের কথা প্রথম জানায়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Variant (WHO name) | First reported in |
+   | ধরন (ডব্লিউএইচও-প্রদত্ত নাম) | প্রথম যেখানে জানানো হয় |
    |---|---|
-   | Alpha | United Kingdom |
-   | Beta | South Africa |
-   | Delta | India |
-   | Omicron | South Africa (November 2021) |
+   | আলফা | যুক্তরাজ্য |
+   | বিটা | দক্ষিণ আফ্রিকা |
+   | ডেল্টা | ভারত |
+   | ওমিক্রন | দক্ষিণ আফ্রিকা (নভেম্বর ২০২১) |
 
-   - WHO names variants with Greek letters so that no country is blamed by name.
+   - ডব্লিউএইচও ধরনগুলোর নাম রাখে গ্রিক অক্ষরে, যাতে নাম ধরে কোনো দেশকে দোষারোপ করা না হয়।
 
    </blockquote>
    </details>
@@ -11764,22 +11764,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) USA.** At the Victory Day Parade of 16 December 2021, the United States sent a military *observer* group, while India, Russia and Bhutan sent marching contingents.
+   **সঠিক উত্তর: (ক) যুক্তরাষ্ট্র।** ২০২১ সালের ১৬ ডিসেম্বরের বিজয় দিবস কুচকাওয়াজে যুক্তরাষ্ট্র পাঠিয়েছিল একটি সামরিক *পর্যবেক্ষক* দল, আর ভারত, রাশিয়া ও ভুটান পাঠিয়েছিল কুচকাওয়াজে অংশ নেওয়া সেনাদল।
 
-   The 2021 parade in Dhaka marked 50 years of Bangladesh's victory in the Liberation War (the golden jubilee). For the first time, foreign troops took part. The Daily Star reported that military **contingents** (marching groups of soldiers) came from **India, Russia and Bhutan**, and that the **United States and Mexico sent military observer groups**. An *observer* is a country that attends and watches, rather than joining as a full marching team. Indian President Ram Nath Kovind attended as the Guest of Honour.
+   ঢাকায় ২০২১ সালের কুচকাওয়াজটি ছিল মুক্তিযুদ্ধে বাংলাদেশের বিজয়ের ৫০ বছর (সুবর্ণজয়ন্তী) উপলক্ষে। প্রথমবারের মতো এতে বিদেশি সেনারা অংশ নেয়। ডেইলি স্টার জানায়, সামরিক **কন্টিনজেন্ট** (কুচকাওয়াজে অংশ নেওয়া সেনাদল) এসেছিল **ভারত, রাশিয়া ও ভুটান** থেকে, আর **যুক্তরাষ্ট্র ও মেক্সিকো সামরিক পর্যবেক্ষক দল পাঠিয়েছিল**। *পর্যবেক্ষক* হলো এমন দেশ, যারা পূর্ণাঙ্গ কুচকাওয়াজ দলে যোগ না দিয়ে উপস্থিত থেকে দেখে। ভারতের রাষ্ট্রপতি রামনাথ কোবিন্দ সম্মানিত অতিথি হিসেবে উপস্থিত ছিলেন।
 
-   So the country that took part "as Observer" among the options is the **USA**. The old key gave India, but India was a full participant, not an observer.
+   অর্থাৎ অপশনগুলোর মধ্যে যে দেশ “পর্যবেক্ষক হিসেবে” অংশ নিয়েছিল, সেটি **যুক্তরাষ্ট্র**। পুরোনো উত্তরপত্রে ভারত দেওয়া ছিল, কিন্তু ভারত ছিল পূর্ণ অংশগ্রহণকারী, পর্যবেক্ষক নয়।
 
-   **Why the other options are wrong**
-   - **Russia** sent a marching contingent, not an observer group.
-   - **India** sent the largest contingent (122 members) and its President was Guest of Honour.
-   - **Bhutan** sent a marching contingent.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **রাশিয়া** কুচকাওয়াজে সেনাদল পাঠিয়েছিল, পর্যবেক্ষক দল নয়।
+   - **ভারত** পাঠিয়েছিল বৃহত্তম দল (১২২ সদস্য) এবং দেশটির রাষ্ট্রপতি ছিলেন সম্মানিত অতিথি।
+   - **ভুটান** কুচকাওয়াজে সেনাদল পাঠিয়েছিল।
 
-   **Remember for the exam**
-   - Victory Day: **16 December**; 2021 was the **50th** anniversary.
-   - Contingents in the 2021 parade: **India, Russia, Bhutan**.
-   - Observer groups: **USA, Mexico**.
-   - Guest of Honour: Indian President **Ram Nath Kovind**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিজয় দিবস: **১৬ ডিসেম্বর**; ২০২১ ছিল **৫০তম** বার্ষিকী।
+   - ২০২১ সালের কুচকাওয়াজে কন্টিনজেন্ট: **ভারত, রাশিয়া, ভুটান**।
+   - পর্যবেক্ষক দল: **যুক্তরাষ্ট্র, মেক্সিকো**।
+   - সম্মানিত অতিথি: ভারতের রাষ্ট্রপতি **রামনাথ কোবিন্দ**।
 
    </blockquote>
    </details>
