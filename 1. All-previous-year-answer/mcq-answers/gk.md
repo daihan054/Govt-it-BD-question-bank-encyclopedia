@@ -12911,24 +12911,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Blood.** Thalassaemia is an **inherited blood disorder**: a faulty gene stops the body from making enough normal **haemoglobin**, the protein in red blood cells that carries oxygen.
+   **সঠিক উত্তর: (b) রক্ত।** থ্যালাসেমিয়া একটি **বংশগত রক্তরোগ**: ত্রুটিপূর্ণ একটি জিনের কারণে শরীর পর্যাপ্ত স্বাভাবিক **হিমোগ্লোবিন** তৈরি করতে পারে না— হিমোগ্লোবিন হলো লোহিত রক্তকণিকার সেই প্রোটিন, যা অক্সিজেন বহন করে।
 
-   Haemoglobin is built from alpha and beta protein chains. If a gene for one chain is faulty, the person gets alpha- or beta-thalassaemia. The red blood cells become small and pale and die early, which causes *anaemia* (shortage of haemoglobin), tiredness and pale skin. Severe patients need blood transfusions every few weeks. Because it is passed through genes, it is not infectious; testing couples for the carrier gene before marriage helps prevent it.
+   হিমোগ্লোবিন গঠিত হয় আলফা ও বিটা প্রোটিন শৃঙ্খল দিয়ে। কোনো একটি শৃঙ্খলের জিন ত্রুটিপূর্ণ হলে ব্যক্তির আলফা- বা বিটা-থ্যালাসেমিয়া হয়। লোহিত রক্তকণিকা ছোট ও ফ্যাকাশে হয়ে আগেভাগে মরে যায়, ফলে হয় *রক্তস্বল্পতা* (হিমোগ্লোবিনের ঘাটতি), ক্লান্তি ও ফ্যাকাশে ত্বক। তীব্র রোগীদের কয়েক সপ্তাহ পরপর রক্ত সঞ্চালন লাগে। জিনের মাধ্যমে ছড়ায় বলে এটি সংক্রামক নয়; বিয়ের আগে দম্পতির বাহক-জিন পরীক্ষা করালে এটি প্রতিরোধে সাহায্য হয়।
 
-   **Why the other options are wrong:**
-   - (a) Lungs: thalassaemia does not attack the lungs; asthma or tuberculosis are lung diseases.
-   - (c) Heart and (d) Kidney: these may suffer later from iron overload after many transfusions, but the disease itself belongs to the blood.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ফুসফুস: থ্যালাসেমিয়া ফুসফুস আক্রমণ করে না; হাঁপানি বা যক্ষ্মা ফুসফুসের রোগ।
+   - (c) হৃৎপিণ্ড ও (d) বৃক্ক: বহুবার রক্ত সঞ্চালনের পর আয়রন জমে এগুলো পরে ক্ষতিগ্রস্ত হতে পারে, তবে রোগটি নিজে রক্তেরই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Hereditary blood disease | Problem |
+   | বংশগত রক্তরোগ | সমস্যা |
    |---|---|
-   | Thalassaemia | too little normal haemoglobin, anaemia |
-   | Haemophilia | blood does not clot ("royal disease") |
-   | Sickle-cell anaemia | sickle-shaped red cells |
+   | থ্যালাসেমিয়া | স্বাভাবিক হিমোগ্লোবিন খুব কম, রক্তস্বল্পতা |
+   | হিমোফিলিয়া | রক্ত জমাট বাঁধে না (“রাজকীয় রোগ”) |
+   | সিকল-সেল অ্যানিমিয়া | কাস্তে-আকৃতির লোহিত কণিকা |
 
-   - World Thalassaemia Day: **8 May**.
-   - Thalassaemia is common in South Asia, the Mediterranean and the Middle East.
+   - বিশ্ব থ্যালাসেমিয়া দিবস: **৮ মে**।
+   - দক্ষিণ এশিয়া, ভূমধ্যসাগরীয় অঞ্চল ও মধ্যপ্রাচ্যে থ্যালাসেমিয়া বেশি দেখা যায়।
 
    </blockquote>
    </details>
@@ -12945,29 +12945,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Neutron bomb.** A neutron bomb kills living things mainly with a burst of neutron radiation, while its blast is kept small, so buildings suffer much less damage.
+   **সঠিক উত্তর: (খ) নিউট্রন বোমা।** নিউট্রন বোমা প্রধানত নিউট্রন বিকিরণের ঝলকে প্রাণ সংহার করে, আর এর বিস্ফোরণ-শক্তি কম রাখা হয়, ফলে ভবনের ক্ষতি হয় অনেক কম।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A neutron bomb is also called an *enhanced radiation weapon*. It is a small thermonuclear (fusion) bomb. Its designers moved the bomb's energy away from **blast and heat** and towards **fast neutrons**. Neutrons pass through walls and metal easily and destroy living cells. So people (and tank crews) within range get a deadly dose, but because the blast is weak, buildings and vehicles in most of that area stay standing. It also leaves little long-lasting fallout, so the area can be reused soon. That is why exams describe it as "kills people, spares buildings". (In reality buildings close to the centre are still damaged — just far less than with an ordinary atom bomb.)
+   নিউট্রন বোমাকে *এনহ্যান্সড রেডিয়েশন উইপন*-ও বলা হয়। এটি ছোট আকারের একটি তাপ-নিউক্লীয় (ফিউশন) বোমা। এর নকশাকারেরা বোমার শক্তিকে **বিস্ফোরণ ও তাপ** থেকে সরিয়ে **দ্রুতগতির নিউট্রনের** দিকে নিয়ে যান। নিউট্রন সহজেই দেয়াল ও ধাতু ভেদ করে এবং জীবকোষ ধ্বংস করে। ফলে পাল্লার ভেতরের মানুষ (এবং ট্যাংকের ক্রু) প্রাণঘাতী মাত্রা পায়, কিন্তু বিস্ফোরণ দুর্বল হওয়ায় সেই এলাকার বেশির ভাগ ভবন ও যানবাহন দাঁড়িয়ে থাকে। এটি দীর্ঘস্থায়ী তেজস্ক্রিয় ধুলাও কম রেখে যায়, তাই এলাকাটি অল্পদিনেই আবার ব্যবহার করা যায়। এ কারণেই পরীক্ষায় একে বলা হয় “মানুষ মারে, ভবন বাঁচায়”। (বাস্তবে কেন্দ্রের কাছের ভবনগুলো ক্ষতিগ্রস্ত হয়— কেবল সাধারণ পরমাণু বোমার তুলনায় অনেক কম।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) Napalm** — a sticky, burning jelly used in fire bombs. It burns buildings, forests and people alike.
-   - **(গ) Hydrogen bomb** — a huge fusion bomb with an enormous blast; it flattens cities.
-   - **(ঘ) Atom bomb** — a fission bomb (like Hiroshima). Its blast and heat destroy buildings and people.
+   - **(ক) ন্যাপাম** — আগুন-বোমায় ব্যবহৃত আঠালো, জ্বলন্ত জেলি। এটি ভবন, বন ও মানুষ— সবই পোড়ায়।
+   - **(গ) হাইড্রোজেন বোমা** — বিশাল বিস্ফোরণশক্তির এক প্রকাণ্ড ফিউশন বোমা; এটি শহর মাটিতে মিশিয়ে দেয়।
+   - **(ঘ) পরমাণু বোমা** — ফিশন বোমা (হিরোশিমার মতো)। এর বিস্ফোরণ ও তাপ ভবন ও মানুষ— দুটোই ধ্বংস করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Weapon | Works by | Main effect |
+   | অস্ত্র | যেভাবে কাজ করে | প্রধান প্রভাব |
    |---|---|---|
-   | Atom bomb | Nuclear **fission** (uranium-235 / plutonium-239) | Blast + heat + radiation |
-   | Hydrogen bomb | Nuclear **fusion** of hydrogen isotopes | Far bigger blast than an atom bomb |
-   | Neutron bomb | Small fusion bomb, extra neutrons | Kills life, little damage to buildings |
-   | Napalm | Burning gelled fuel | Fire |
+   | পরমাণু বোমা | নিউক্লীয় **ফিশন** (ইউরেনিয়াম-২৩৫ / প্লুটোনিয়াম-২৩৯) | বিস্ফোরণ + তাপ + বিকিরণ |
+   | হাইড্রোজেন বোমা | হাইড্রোজেন আইসোটোপের নিউক্লীয় **ফিউশন** | পরমাণু বোমার চেয়ে বহুগুণ বড় বিস্ফোরণ |
+   | নিউট্রন বোমা | ছোট ফিউশন বোমা, বাড়তি নিউট্রন | প্রাণ সংহার করে, ভবনের ক্ষতি সামান্য |
+   | ন্যাপাম | জেলি-রূপী জ্বালানির দহন | আগুন |
 
-   - The neutron bomb idea is credited to **Samuel T. Cohen** (USA, 1958).
-   - First atom bomb used in war: **Hiroshima, 6 August 1945** ("Little Boy").
+   - নিউট্রন বোমার ভাবনাটি **স্যামুয়েল টি. কোহেন**-এর (যুক্তরাষ্ট্র, ১৯৫৮) বলে ধরা হয়।
+   - যুদ্ধে প্রথম ব্যবহৃত পরমাণু বোমা: **হিরোশিমা, ৬ আগস্ট ১৯৪৫** (“লিটল বয়”)।
 
    </blockquote>
    </details>
@@ -12984,21 +12984,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ — "তামা" (copper).** Copper is the metal used most commonly for carrying electric current, because it conducts electricity very well and is much cheaper than silver.
+   **সঠিক উত্তর: খ — “তামা”।** বিদ্যুৎ পরিবহনে সবচেয়ে বেশি ব্যবহৃত ধাতু তামা, কারণ এটি বিদ্যুৎ খুব ভালো পরিবহন করে এবং রুপার তুলনায় অনেক সস্তা।
 
-   **Why it is right:** A good conductor lets electric current flow with little resistance. Silver is the best metal conductor, but it is too costly. Copper comes second, is affordable, easy to draw into thin wires, and does not break easily. So most house wiring, motor windings and cables are made of copper.
+   **কেন এটিই সঠিক:** ভালো পরিবাহী সামান্য রোধে বিদ্যুৎ প্রবাহিত হতে দেয়। ধাতুগুলোর মধ্যে রুপা সেরা পরিবাহী, কিন্তু তা অত্যন্ত ব্যয়বহুল। তামা দ্বিতীয়, দামে সাধ্যের মধ্যে, সহজেই সরু তারে টেনে নেওয়া যায় এবং সহজে ভাঙে না। তাই ঘরের বেশির ভাগ ওয়্যারিং, মোটরের কয়েল ও ক্যাবল তামা দিয়েই তৈরি।
 
-   **Why the other options are wrong:**
-   - ক "হাইড্রোজেন" (hydrogen) — a gas, not a metal, and not used as a conductor in wiring.
-   - গ "কার্বন ডাই-অক্সাইড" (carbon dioxide) — a gas compound; it is an insulator, not a metal.
-   - ঘ "নাইট্রোজেন" (nitrogen) — a gas, not a metal.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - ক “হাইড্রোজেন” — একটি গ্যাস, ধাতু নয়, আর ওয়্যারিংয়ে পরিবাহী হিসেবে ব্যবহৃত হয় না।
+   - গ “কার্বন ডাই-অক্সাইড” — গ্যাসীয় যৌগ; এটি অন্তরক, ধাতু নয়।
+   - ঘ “নাইট্রোজেন” — একটি গ্যাস, ধাতু নয়।
 
-   **Remember for the exam:**
-   - Best conductor of electricity: silver → then copper → gold → aluminium.
-   - Aluminium is used for overhead power transmission lines because it is light and cheap.
-   - Tungsten is used for bulb filaments (very high melting point).
-   - Nichrome is used for heating coils (high resistance).
-   - Rubber, glass and plastic are insulators.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বিদ্যুতের সেরা পরিবাহী: রুপা → এরপর তামা → সোনা → অ্যালুমিনিয়াম।
+   - উড়ন্ত (ওভারহেড) বিদ্যুৎ সঞ্চালন লাইনে অ্যালুমিনিয়াম ব্যবহৃত হয়, কারণ এটি হালকা ও সস্তা।
+   - বাল্বের ফিলামেন্টে ব্যবহৃত হয় টাংস্টেন (গলনাঙ্ক খুব উঁচু)।
+   - হিটিং কয়েলে ব্যবহৃত হয় নাইক্রোম (উচ্চ রোধ)।
+   - রাবার, কাচ ও প্লাস্টিক অন্তরক।
 
    </blockquote>
    </details>
@@ -13015,26 +13015,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) stratosphere.** The ozone layer lies mainly in the lower **stratosphere**, about **15–35 km** above the Earth's surface.
+   **সঠিক উত্তর: (খ) স্ট্র্যাটোস্ফিয়ার।** ওজোন স্তর মূলত নিম্ন **স্ট্র্যাটোস্ফিয়ারে**, ভূপৃষ্ঠ থেকে প্রায় **১৫-৩৫ কিলোমিটার** উঁচুতে।
 
-   *Ozone* (O₃) is a molecule made of three oxygen atoms. About 90% of the atmosphere's ozone is in the stratosphere. There it absorbs 97–99% of the Sun's harmful **ultraviolet (UV)** rays, which can cause skin cancer, eye damage and crop loss. Absorbing this UV also heats the stratosphere, so temperature *rises* with height in this layer. Chemicals such as CFCs (chlorofluorocarbons, once used in fridges and sprays) destroy ozone and created the "ozone hole" over Antarctica.
+   *ওজোন* (O₃) তিনটি অক্সিজেন পরমাণু দিয়ে গঠিত একটি অণু। বায়ুমণ্ডলের প্রায় ৯০% ওজোনই স্ট্র্যাটোস্ফিয়ারে। সেখানে এটি সূর্যের ক্ষতিকর **অতিবেগুনি (ইউভি)** রশ্মির ৯৭-৯৯% শুষে নেয়, যা ত্বকের ক্যানসার, চোখের ক্ষতি ও ফসলহানি ঘটাতে পারে। এই ইউভি শোষণ স্ট্র্যাটোস্ফিয়ারকে উত্তপ্তও করে, তাই এই স্তরে উচ্চতা বাড়ার সঙ্গে তাপমাত্রা *বাড়ে*। সিএফসির (ক্লোরোফ্লুরোকার্বন, একসময় ফ্রিজ ও স্প্রেতে ব্যবহৃত) মতো রাসায়নিক ওজোন ধ্বংস করে এবং অ্যান্টার্কটিকার ওপর “ওজোন গহ্বর” তৈরি করেছে।
 
-   **Why the other options are wrong:**
-   - (ক) Troposphere: the lowest layer (up to about 8–18 km) where weather, clouds and rain happen.
-   - (গ) Mesosphere: about 50–85 km; meteors burn up here.
-   - (ঘ) Thermosphere: about 85–600 km; contains the ionosphere and the auroras.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ট্রপোস্ফিয়ার: সর্বনিম্ন স্তর (প্রায় ৮-১৮ কিলোমিটার পর্যন্ত), যেখানে আবহাওয়া, মেঘ ও বৃষ্টি হয়।
+   - (গ) মেসোস্ফিয়ার: প্রায় ৫০-৮৫ কিলোমিটার; এখানেই উল্কা পুড়ে যায়।
+   - (ঘ) থার্মোস্ফিয়ার: প্রায় ৮৫-৬০০ কিলোমিটার; এতে আছে আয়নোস্ফিয়ার ও মেরুজ্যোতি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Layer (bottom to top) | Height (approx.) | Key fact |
+   | স্তর (নিচ থেকে ওপরে) | উচ্চতা (আনুমানিক) | গুরুত্বপূর্ণ তথ্য |
    |---|---|---|
-   | Troposphere | 0–8/18 km | weather; temperature falls with height |
-   | Stratosphere | up to 50 km | **ozone layer**; jet planes fly in its lower part |
-   | Mesosphere | 50–85 km | coldest layer; meteors burn |
-   | Thermosphere | 85–600 km | ionosphere reflects radio waves |
-   | Exosphere | above 600 km | satellites |
+   | ট্রপোস্ফিয়ার | ০-৮/১৮ কিমি | আবহাওয়া; উচ্চতা বাড়লে তাপমাত্রা কমে |
+   | স্ট্র্যাটোস্ফিয়ার | ৫০ কিমি পর্যন্ত | **ওজোন স্তর**; জেট বিমান এর নিচের অংশে ওড়ে |
+   | মেসোস্ফিয়ার | ৫০-৮৫ কিমি | শীতলতম স্তর; উল্কা পোড়ে |
+   | থার্মোস্ফিয়ার | ৮৫-৬০০ কিমি | আয়নোস্ফিয়ার রেডিও তরঙ্গ প্রতিফলিত করে |
+   | এক্সোস্ফিয়ার | ৬০০ কিমির ওপরে | কৃত্রিম উপগ্রহ |
 
-   - Ozone is measured in **Dobson Units**; Ozone Day: **16 September**; Montreal Protocol: **1987**.
+   - ওজোন মাপা হয় **ডবসন একক**-এ; ওজোন দিবস: **১৬ সেপ্টেম্বর**; মন্ট্রিল প্রটোকল: **১৯৮৭**।
 
    </blockquote>
    </details>
@@ -13051,24 +13051,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Chloropicrin.** In the GK books used for these exams, the chemical name given for tear gas is **chloropicrin** (CCl₃NO₂), a substance that makes the eyes burn and water.
+   **সঠিক উত্তর: (ঘ) ক্লোরোপিক্রিন।** এসব পরীক্ষায় ব্যবহৃত সাধারণ জ্ঞানের বইগুলোতে কাঁদানে গ্যাসের রাসায়নিক নাম হিসেবে দেওয়া হয় **ক্লোরোপিক্রিন** (CCl₃NO₂), যে পদার্থ চোখ জ্বালা করায় ও পানি ঝরায়।
 
-   A *lachrymator* is a chemical that irritates the eyes and causes tears. Chloropicrin is a strong lachrymator; its vapour causes eye watering, coughing and vomiting, and it was used as a tear gas in World War I. Today it is mainly a soil pesticide, and modern riot-control tear gas is usually **CS gas** or CN, but exam keys still give chloropicrin as the answer.
+   *ল্যাক্রিমেটর* হলো এমন রাসায়নিক, যা চোখে জ্বালা ধরিয়ে অশ্রু ঝরায়। ক্লোরোপিক্রিন একটি শক্তিশালী ল্যাক্রিমেটর; এর বাষ্পে চোখে পানি আসে, কাশি ও বমি হয়, আর প্রথম বিশ্বযুদ্ধে একে কাঁদানে গ্যাস হিসেবে ব্যবহার করা হয়েছিল। আজকাল এটি মূলত মাটির কীটনাশক, আর দাঙ্গা দমনের আধুনিক কাঁদানে গ্যাস সাধারণত **সিএস গ্যাস** বা সিএন; তবে পরীক্ষার উত্তরপত্রে এখনো ক্লোরোপিক্রিনই দেওয়া হয়।
 
-   **Why the other options are wrong:**
-   - (ক) Methane: a natural gas (marsh gas); it is used as fuel and is not an eye irritant.
-   - (খ) Ethane: another fuel gas from natural gas.
-   - (গ) Nitrogen: about 78% of air; colourless and harmless to the eyes.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) মিথেন: একটি প্রাকৃতিক গ্যাস (জলাভূমির গ্যাস); জ্বালানি হিসেবে ব্যবহৃত হয়, চোখে জ্বালা ধরায় না।
+   - (খ) ইথেন: প্রাকৃতিক গ্যাস থেকে পাওয়া আরেকটি জ্বালানি গ্যাস।
+   - (গ) নাইট্রোজেন: বাতাসের প্রায় ৭৮%; বর্ণহীন এবং চোখের জন্য ক্ষতিকর নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Common name | Chemical |
+   | প্রচলিত নাম | রাসায়নিক |
    |---|---|
-   | Tear gas | chloropicrin (modern: CS gas) |
-   | Laughing gas | nitrous oxide (N₂O) |
-   | Marsh gas | methane (CH₄) |
-   | Dry ice | solid carbon dioxide |
-   | Mustard gas | a chemical weapon (blister agent) |
+   | কাঁদানে গ্যাস | ক্লোরোপিক্রিন (আধুনিক: সিএস গ্যাস) |
+   | হাসির গ্যাস | নাইট্রাস অক্সাইড (N₂O) |
+   | জলাভূমির গ্যাস | মিথেন (CH₄) |
+   | শুষ্ক বরফ | কঠিন কার্বন ডাই-অক্সাইড |
+   | মাস্টার্ড গ্যাস | একটি রাসায়নিক অস্ত্র (ফোসকা সৃষ্টিকারী) |
 
    </blockquote>
    </details>
@@ -13085,20 +13085,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) calcium bicarbonate** (as keyed). Strictly, the main mineral of teeth is **calcium phosphate**, in the form called **hydroxyapatite**. No printed option names it, so the key picks the calcium carbonate-type compound, because tooth enamel also contains a small amount of carbonate.
+   **সঠিক উত্তর: (গ) ক্যালসিয়াম বাইকার্বোনেট** (উত্তরপত্র অনুযায়ী)। কড়াভাবে বললে, দাঁতের প্রধান খনিজ **ক্যালসিয়াম ফসফেট**, যার রূপটির নাম **হাইড্রোক্সিঅ্যাপাটাইট**। ছাপা অপশনগুলোর কোনোটিতেই এটি নেই, তাই উত্তরপত্র ক্যালসিয়াম কার্বনেট-ধাঁচের যৌগটিকেই বেছে নেয়, কারণ দাঁতের এনামেলেও অল্প পরিমাণ কার্বনেট থাকে।
 
-   Teeth have a hard outer layer called *enamel* and a softer inner layer called *dentin*. Both are mostly made of hydroxyapatite, Ca₁₀(PO₄)₆(OH)₂, a crystal of calcium, phosphate and hydroxide. Enamel also holds small amounts of calcium carbonate and fluoride. This is why calcium, phosphorus, vitamin D and fluoride are all important for strong teeth.
+   দাঁতের শক্ত বাইরের স্তরকে বলে *এনামেল* আর ভেতরের তুলনামূলক নরম স্তরকে বলে *ডেন্টিন*। দুটিই মূলত গঠিত হাইড্রোক্সিঅ্যাপাটাইট, Ca₁₀(PO₄)₆(OH)₂ দিয়ে— যা ক্যালসিয়াম, ফসফেট ও হাইড্রক্সাইডের একটি কেলাস। এনামেলে অল্প পরিমাণ ক্যালসিয়াম কার্বনেট ও ফ্লোরাইডও থাকে। এ কারণেই মজবুত দাঁতের জন্য ক্যালসিয়াম, ফসফরাস, ভিটামিন ডি ও ফ্লোরাইড— সবই গুরুত্বপূর্ণ।
 
-   **Why the other options are weaker:**
-   - (ক) Sodium carbonate (washing soda) and (খ) sodium bicarbonate (baking soda): contain no calcium, so they cannot build tooth mineral.
-   - (ঘ) Calcium hydroxide: used by dentists as a filling/lining material that helps new dentin form, but it is not a natural building compound of teeth. Some readers may argue for it, so the question is ambiguous.
+   **বাকি অপশনগুলো কেন দুর্বল:**
+   - (ক) সোডিয়াম কার্বনেট (ওয়াশিং সোডা) ও (খ) সোডিয়াম বাইকার্বোনেট (বেকিং সোডা): এগুলোতে ক্যালসিয়াম নেই, তাই দাঁতের খনিজ গড়তে পারে না।
+   - (ঘ) ক্যালসিয়াম হাইড্রক্সাইড: দন্তচিকিৎসকেরা একে ফিলিং/লাইনিং উপাদান হিসেবে ব্যবহার করেন, যা নতুন ডেন্টিন গঠনে সাহায্য করে; তবে এটি দাঁতের প্রাকৃতিক গাঠনিক যৌগ নয়। কেউ কেউ এর পক্ষে যুক্তি দিতে পারেন, তাই প্রশ্নটি দ্ব্যর্থবোধক।
 
-   **Remember for the exam:**
-   - Hardest substance in the human body: **tooth enamel**.
-   - Main mineral of bones and teeth: **calcium phosphate (hydroxyapatite)**.
-   - Fluoride in toothpaste turns part of the enamel into **fluorapatite**, which resists decay.
-   - Vitamin D helps absorb calcium; its lack causes rickets.
-   - Adult humans have **32** teeth; children have **20** milk teeth.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মানবদেহের কঠিনতম পদার্থ: **দাঁতের এনামেল**।
+   - হাড় ও দাঁতের প্রধান খনিজ: **ক্যালসিয়াম ফসফেট (হাইড্রোক্সিঅ্যাপাটাইট)**।
+   - টুথপেস্টের ফ্লোরাইড এনামেলের একাংশকে **ফ্লুরঅ্যাপাটাইট**-এ পরিণত করে, যা ক্ষয় প্রতিরোধী।
+   - ভিটামিন ডি ক্যালসিয়াম শোষণে সাহায্য করে; এর অভাবে রিকেটস হয়।
+   - প্রাপ্তবয়স্ক মানুষের দাঁত **৩২**টি; শিশুদের দুধদাঁত **২০**টি।
 
    </blockquote>
    </details>
