@@ -2167,19 +2167,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) কৃতঘ্ন.** A person who harms the very person who helped him is called 'কৃতঘ্ন'.
+   **সঠিক উত্তর: (খ) কৃতঘ্ন।** যে ব্যক্তি তার উপকারীরই ক্ষতি করে, তাকে বলা হয় ‘কৃতঘ্ন’।
 
-   This is an এক কথায় প্রকাশ (one-word substitution) question: a whole phrase is replaced by one word. 'কৃতঘ্ন' comes from 'কৃত' (the good that was done) + 'ঘ্ন' (one who destroys). So it means "one who destroys the good done to him" — he pays back help with harm.
+   এটি একটি এক কথায় প্রকাশের প্রশ্ন: পুরো একটি বাক্যাংশের বদলে একটি শব্দ বসানো হয়। ‘কৃতঘ্ন’ শব্দটি এসেছে ‘কৃত’ (যে উপকার করা হয়েছে) + ‘ঘ্ন’ (যে নষ্ট করে) থেকে। অর্থাৎ এর মানে "যে তার প্রতি করা উপকারকে নষ্ট করে" — সে উপকারের প্রতিদান দেয় অপকার দিয়ে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) অকৃতজ্ঞ — one who does **not acknowledge** or feel thankful for help. He does not repay the help, but he does not necessarily harm the helper.
-   - (গ) অপকারী — anyone who does harm, to anyone. It does not say the victim was his helper.
-   - (ঘ) শত্রুঘ্ন — one who kills enemies (also a name in the Ramayana).
+   - (ক) অকৃতজ্ঞ — যে উপকার **স্বীকার করে না** বা কৃতজ্ঞতা বোধ করে না। সে উপকারের প্রতিদান দেয় না ঠিকই, তবে উপকারীর ক্ষতি করে — এমনটা আবশ্যক নয়।
+   - (গ) অপকারী — যে কারও ক্ষতি করে, সে যে কেউ হতে পারে। ক্ষতিগ্রস্ত ব্যক্তি তার উপকারী ছিলেন — এ কথা এতে বলা নেই।
+   - (ঘ) শত্রুঘ্ন — যে শত্রুকে বধ করে (রামায়ণের একটি চরিত্রের নামও বটে)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Phrase | One word |
+   | বাক্যাংশ | এক কথায় প্রকাশ |
    |---|---|
    | যে উপকারীর অপকার করে | কৃতঘ্ন |
    | যে উপকারীর উপকার স্বীকার করে | কৃতজ্ঞ |
@@ -2202,21 +2202,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) গুজব.** 'গুজব' means a rumour — talk that spreads without any proof. A real 'খবর' (news) is confirmed information, so 'গুজব' is not its synonym.
+   **সঠিক উত্তর: (খ) গুজব।** ‘গুজব’ মানে রটনা — কোনো প্রমাণ ছাড়াই যে কথা ছড়িয়ে পড়ে। প্রকৃত ‘খবর’ হলো যাচাই করা তথ্য, তাই ‘গুজব’ এর সমার্থক শব্দ নয়।
 
-   A synonym (সমার্থক শব্দ) is a word with the same meaning. 'সংবাদ', 'বার্তা' and 'সন্দেশ' all mean news or a message, so they are synonyms of 'খবর'.
+   সমার্থক শব্দ মানে একই অর্থবোধক শব্দ। ‘সংবাদ’, ‘বার্তা’ ও ‘সন্দেশ’ — এই তিনটিরই অর্থ খবর বা সংবাদ, তাই এগুলো ‘খবর’-এর সমার্থক শব্দ।
 
-   **Why the other options are wrong (they are true synonyms)**
+   **বাকি অপশনগুলো কেন ভুল (এগুলো আসলে প্রকৃত সমার্থক শব্দ)**
 
-   - (ক) সন্দেশ — in Sanskrit-origin Bangla it means a message or news. (It is also the name of a sweet; that double meaning is the trap.)
-   - (গ) বার্তা — message, news.
-   - (ঘ) সংবাদ — news.
+   - (ক) সন্দেশ — সংস্কৃতমূলক বাংলায় এর অর্থ বার্তা বা সংবাদ। (এটি একটি মিষ্টান্নের নামও বটে; এই দ্ব্যর্থকতাই এখানে ফাঁদ।)
+   - (গ) বার্তা — সংবাদ, খবর।
+   - (ঘ) সংবাদ — খবর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - খবর = সংবাদ, বার্তা, সন্দেশ, সমাচার, বৃত্তান্ত.
-   - গুজব = জনশ্রুতি, রটনা, কানাঘুষা — words for unconfirmed talk.
-   - 'সন্দেশ' (news) and 'সন্দেশ' (sweet) are the same spelling with two meanings, so read the question carefully.
+   - খবর = সংবাদ, বার্তা, সন্দেশ, সমাচার, বৃত্তান্ত।
+   - গুজব = জনশ্রুতি, রটনা, কানাঘুষা — অর্থাৎ অযাচাইকৃত কথার শব্দগুলো।
+   - ‘সন্দেশ’ (সংবাদ) আর ‘সন্দেশ’ (মিষ্টি) — একই বানানে দুই অর্থ, তাই প্রশ্নটি মনোযোগ দিয়ে পড়ুন।
 
    </blockquote>
    </details>
@@ -2233,17 +2233,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) সবিতা.** 'সবিতা' is a Sanskrit-origin word for the Sun ('সূর্য').
+   **সঠিক উত্তর: (ঘ) সবিতা।** ‘সবিতা’ হলো সূর্যের একটি সংস্কৃতমূলক প্রতিশব্দ।
 
-   Exams often mix Sun words and Moon words in one question, because both groups are long lists of Sanskrit words. Here three options are Moon words and only one is a Sun word.
+   পরীক্ষায় প্রায়ই একই প্রশ্নে সূর্যবাচক ও চন্দ্রবাচক শব্দ মিশিয়ে দেওয়া হয়, কারণ দুটি তালিকাই সংস্কৃত শব্দে দীর্ঘ। এখানে চারটির মধ্যে তিনটিই চন্দ্রবাচক, কেবল একটি সূর্যবাচক।
 
-   **Why the other options are wrong (they all mean the Moon)**
+   **বাকি অপশনগুলো কেন ভুল (এগুলো সবই চাঁদ বোঝায়)**
 
-   - (ক) শশাঙ্ক — the Moon; literally "the one with a hare (শশ) mark".
-   - (খ) সুধাকর — the Moon; "the store of nectar (সুধা)".
-   - (গ) সুধাংশু — the Moon; "the one whose rays (অংশু) are nectar".
+   - (ক) শশাঙ্ক — চাঁদ; আক্ষরিক অর্থে "যার গায়ে শশ (খরগোশ)-এর চিহ্ন আছে"।
+   - (খ) সুধাকর — চাঁদ; "সুধার (অমৃতের) আকর বা ভাণ্ডার"।
+   - (গ) সুধাংশু — চাঁদ; "যার অংশু বা কিরণ অমৃতসম"।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | সূর্য (Sun) | চন্দ্র (Moon) |
    |---|---|
@@ -2251,7 +2251,7 @@
    | অর্ক, আদিত্য, দিনমণি, মার্তণ্ড, তপন | ইন্দু, হিমাংশু, নিশাকর, সোম, বিধু |
    | মিহির, অংশুমালী, প্রভাকর, অরুণ | চাঁদ, চন্দ্রমা, মৃগাঙ্ক, নিশাপতি |
 
-   - Tip: words with 'শশ' (hare), 'সুধা' (nectar), 'হিম' (cool) or 'নিশা' (night) are Moon words; words with 'দিবা'/'দিন' (day) or 'ভা' (light) are Sun words.
+   - কৌশল: যেসব শব্দে ‘শশ’ (খরগোশ), ‘সুধা’ (অমৃত), ‘হিম’ (শীতল) বা ‘নিশা’ (রাত্রি) আছে সেগুলো চন্দ্রবাচক; আর যেগুলোতে ‘দিবা’/‘দিন’ বা ‘ভা’ (আলো) আছে সেগুলো সূর্যবাচক।
 
    </blockquote>
    </details>
@@ -2268,25 +2268,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) সাগর.** 'অর্ণব' is a Sanskrit-origin word that means the sea or ocean ('সাগর', 'সমুদ্র').
+   **সঠিক উত্তর: (ক) সাগর।** ‘অর্ণব’ একটি সংস্কৃতমূলক শব্দ, যার অর্থ সমুদ্র বা মহাসাগর (‘সাগর’, ‘সমুদ্র’)।
 
-   'অর্ণব' comes from 'অর্ণস্', which means water or a flood. So 'অর্ণব' is "the one full of water" — the sea. It is a common entry in the সাগর synonym list that BCS and bank exams ask.
+   ‘অর্ণব’ এসেছে ‘অর্ণস্’ থেকে, যার অর্থ জল বা জলপ্রবাহ। সুতরাং ‘অর্ণব’ মানে "যা জলে পূর্ণ" — অর্থাৎ সমুদ্র। বিসিএস ও ব্যাংকের পরীক্ষায় জিজ্ঞাসিত সাগরের প্রতিশব্দ তালিকার এটি একটি পরিচিত নাম।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) নদী — river; its synonyms are তটিনী, তরঙ্গিণী, স্রোতস্বিনী.
-   - (c) জলাশয় — any pond or lake (a place where water is stored).
-   - (d) ঢেউ — wave; its synonyms are তরঙ্গ, ঊর্মি, লহরী.
+   - (খ) নদী — এর প্রতিশব্দ তটিনী, তরঙ্গিণী, স্রোতস্বিনী।
+   - (গ) জলাশয় — যেকোনো পুকুর বা হ্রদ (যেখানে জল জমা থাকে)।
+   - (ঘ) ঢেউ — এর প্রতিশব্দ তরঙ্গ, ঊর্মি, লহরী।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word group | Synonyms |
+   | শব্দগুচ্ছ | প্রতিশব্দ |
    |---|---|
    | সাগর / সমুদ্র | অর্ণব, জলধি, সিন্ধু, বারিধি, পারাবার, রত্নাকর, পয়োধি, অম্বুধি, জলনিধি |
    | নদী | তটিনী, তরঙ্গিণী, প্রবাহিণী, স্রোতস্বিনী, শৈবালিনী |
    | ঢেউ | তরঙ্গ, ঊর্মি, লহরী, বীচি |
 
-   - Do not confuse 'অর্ণব' (sea) with 'অর্ক' (Sun).
+   - ‘অর্ণব’ (সমুদ্র) আর ‘অর্ক’ (সূর্য) গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>
@@ -2303,20 +2303,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as printed): (c) কৃশ-মূল.** 'কৃশ' means thin. Its real antonym is 'স্থূল' (fat), not 'মূল' (root, origin). So 'কৃশ-মূল' is not an antonym pair.
+   **সঠিক উত্তর (যেভাবে ছাপা হয়েছে): (গ) কৃশ-মূল।** ‘কৃশ’ মানে রোগা। এর প্রকৃত বিপরীত শব্দ ‘স্থূল’ (মোটা), ‘মূল’ (শিকড়, উৎস) নয়। তাই ‘কৃশ-মূল’ বিপরীতার্থক শব্দজোড় নয়।
 
-   An antonym pair (বিপরীতার্থক শব্দ) is a pair of words with opposite meanings. To check a pair, find the meaning of each word and ask: are they opposites? 'মূল' has nothing to do with being thin or fat, so pair (c) fails the test.
+   বিপরীতার্থক শব্দজোড় মানে বিপরীত অর্থবোধক দুটি শব্দের জোড়া। কোনো জোড় যাচাই করতে হলে প্রতিটি শব্দের অর্থ বের করে প্রশ্ন করুন: এরা কি পরস্পর বিপরীত? ‘মূল’ শব্দের সঙ্গে রোগা বা মোটা হওয়ার কোনো সম্পর্কই নেই, তাই (গ) জোড়টি এই পরীক্ষায় উতরায় না।
 
-   **Important: option (d) is also wrong as printed.** 'অর্বাচীন' means new, recent or immature. 'আধুনিক' also means modern, so the two words are close in meaning, not opposite. The real antonym of 'অর্বাচীন' is 'প্রাচীন' (old). Many students think 'অর্বাচীন' means "old" because it sounds old-fashioned, and examiners like this trap. If 'মূল' in (c) is a printing error for 'স্থূল', then (c) becomes correct and the intended answer would be (d). This bank keeps the printed key (c), but in the exam hall, if you see 'কৃশ-স্থূল', choose 'অর্বাচীন-আধুনিক'.
+   **গুরুত্বপূর্ণ: ছাপা অবস্থায় (ঘ) অপশনটিও ভুল।** ‘অর্বাচীন’ মানে নতুন, সাম্প্রতিক বা অপরিণত। ‘আধুনিক’ মানেও নতুন বা হালফিলের, তাই শব্দ দুটি অর্থে কাছাকাছি, বিপরীত নয়। ‘অর্বাচীন’-এর প্রকৃত বিপরীত শব্দ ‘প্রাচীন’ (পুরাতন)। অনেক শিক্ষার্থী শব্দটির গড়ন শুনে ভাবেন ‘অর্বাচীন’ মানে "পুরাতন", আর প্রশ্নকর্তারা এই ফাঁদটিই পছন্দ করেন। (গ)-তে থাকা ‘মূল’ যদি ‘স্থূল’-এর ছাপার ভুল হয়, তবে (গ) শুদ্ধ জোড় হয়ে যায় এবং অভীষ্ট উত্তর দাঁড়ায় (ঘ)। এই প্রশ্নব্যাংকে ছাপা উত্তরকেই, অর্থাৎ (গ)-কেই রাখা হলো; তবে পরীক্ষার হলে যদি ‘কৃশ-স্থূল’ লেখা দেখেন, তাহলে ‘অর্বাচীন-আধুনিক’ বেছে নেবেন।
 
-   **Checking the other pairs**
+   **বাকি জোড়গুলো যাচাই**
 
-   - (a) অমৃত-গরল — nectar vs poison. Correct pair.
-   - (b) তস্কর-সাধু — thief vs honest person. Correct pair.
+   - (ক) অমৃত-গরল — অমৃত বনাম বিষ। শুদ্ধ জোড়।
+   - (খ) তস্কর-সাধু — চোর বনাম সৎ ব্যক্তি। শুদ্ধ জোড়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Antonym |
+   | শব্দ | বিপরীত শব্দ |
    |---|---|
    | কৃশ | স্থূল |
    | অর্বাচীন | প্রাচীন |
@@ -2340,19 +2340,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) চাচা আপন প্রাণ বাঁচা.** "Every man is for himself" means that in danger each person looks after only his own safety. The Bangla proverb 'চাচা আপন প্রাণ বাঁচা' says exactly the same thing.
+   **সঠিক উত্তর: (খ) চাচা আপন প্রাণ বাঁচা।** "Every man is for himself" কথাটির অর্থ — বিপদের সময় প্রত্যেকে কেবল নিজের প্রাণ বাঁচানোর কথাই ভাবে। বাংলা প্রবাদ ‘চাচা আপন প্রাণ বাঁচা’ ঠিক এই কথাটিই বলে।
 
-   This is a proverb-translation question. A proverb is not translated word by word; you look for the Bangla proverb that carries the same idea.
+   এটি প্রবাদ অনুবাদের প্রশ্ন। প্রবাদের অনুবাদ শব্দে শব্দে হয় না; খুঁজে বের করতে হয় সেই বাংলা প্রবাদটি, যা একই ভাব বহন করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) ইচ্ছা থাকলে উপায় হয় — this is "Where there is a will, there is a way".
-   - (c) প্রত্যেকে আমরা পরের তরে — "each of us lives for others"; the exact opposite idea (a line from Kamini Roy's poem).
-   - (d) সবার উপরে মানুষ সত্য — "Man is the highest truth" (Chandidas).
+   - (ক) ইচ্ছা থাকলে উপায় হয় — এটি "Where there is a will, there is a way"-এর বাংলা।
+   - (গ) প্রত্যেকে আমরা পরের তরে — "আমরা প্রত্যেকেই অন্যের জন্য বাঁচি"; ভাবটি ঠিক উল্টো (কামিনী রায়ের কবিতার চরণ)।
+   - (ঘ) সবার উপরে মানুষ সত্য — "মানুষই সর্বোচ্চ সত্য" (চণ্ডীদাস)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | English | Bangla |
+   | English | বাংলা |
    |---|---|
    | Every man for himself | চাচা আপন প্রাণ বাঁচা |
    | Where there is a will, there is a way | ইচ্ছা থাকলে উপায় হয় |
@@ -2376,19 +2376,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) গুপ্ত.** 'ব্যক্ত' means expressed or made known. 'গুপ্ত' means hidden or secret. So 'গুপ্ত' is its opposite.
+   **সঠিক উত্তর: (ঘ) গুপ্ত।** ‘ব্যক্ত’ মানে প্রকাশিত বা জ্ঞাপিত। ‘গুপ্ত’ মানে লুকানো বা গোপন। তাই ‘গুপ্ত’ই এর বিপরীত শব্দ।
 
-   'ব্যক্ত' is a Sanskrit-origin word; we use it in phrases like 'মনের কথা ব্যক্ত করা' (to say what is in one's mind). Anything kept hidden is the reverse of that. Antonym lists give 'গুপ্ত' (and also 'গূঢ়', hidden) as its opposite; going the other way, the antonym of 'গুপ্ত' is 'প্রকাশিত' (revealed).
+   ‘ব্যক্ত’ একটি সংস্কৃতমূলক শব্দ; ‘মনের কথা ব্যক্ত করা’-র মতো প্রয়োগে আমরা এটি ব্যবহার করি। যা গোপন রাখা হয়, তা এর ঠিক উল্টো। বিপরীত শব্দের তালিকায় এর বিপরীত হিসেবে ‘গুপ্ত’ (এবং ‘গূঢ়’, অর্থাৎ লুকানো) দেওয়া থাকে; আবার উল্টো দিক থেকে দেখলে ‘গুপ্ত’-র বিপরীত শব্দ ‘প্রকাশিত’।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) ত্যক্ত — abandoned or annoyed; it only rhymes with 'ব্যক্ত' and is not its opposite.
-   - (b) গ্রাহ্য — acceptable; its opposite is 'অগ্রাহ্য'.
-   - (c) দৃঢ় — firm, strong; its opposite is 'শিথিল'.
+   - (ক) ত্যক্ত — পরিত্যক্ত বা বিরক্ত; কেবল ‘ব্যক্ত’-র সঙ্গে ধ্বনিতে মিল আছে, বিপরীত শব্দ নয়।
+   - (খ) গ্রাহ্য — গ্রহণযোগ্য; এর বিপরীত শব্দ ‘অগ্রাহ্য’।
+   - (গ) দৃঢ় — শক্ত, মজবুত; এর বিপরীত শব্দ ‘শিথিল’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Antonym |
+   | শব্দ | বিপরীত শব্দ |
    |---|---|
    | ব্যক্ত | গুপ্ত / গূঢ় |
    | গুপ্ত | প্রকাশিত |
@@ -2412,19 +2412,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) আগ্রহ-নিগ্রহ.** 'নিগ্রহ' (punishment, oppression) is the antonym of 'অনুগ্রহ' (kindness, favour), not of 'আগ্রহ'. The antonym of 'আগ্রহ' (interest, eagerness) is 'অনাগ্রহ' or 'নিরাগ্রহ'.
+   **সঠিক উত্তর: (ঘ) আগ্রহ-নিগ্রহ।** ‘নিগ্রহ’ (শাস্তি, নির্যাতন) হলো ‘অনুগ্রহ’ (দয়া, অনুকম্পা)-র বিপরীত শব্দ, ‘আগ্রহ’-র নয়। ‘আগ্রহ’ (আকাঙ্ক্ষা, উৎসাহ)-র বিপরীত শব্দ ‘অনাগ্রহ’ বা ‘নিরাগ্রহ’।
 
-   The trap is that 'আগ্রহ', 'অনুগ্রহ' and 'নিগ্রহ' all share the root গ্রহ্, so they look like a family. But only 'অনুগ্রহ-নিগ্রহ' is a true opposite pair.
+   ফাঁদটি হলো — ‘আগ্রহ’, ‘অনুগ্রহ’ ও ‘নিগ্রহ’ তিনটি শব্দেরই মূলে আছে গ্রহ্ ধাতু, তাই দেখতে এরা যেন একই পরিবারের। কিন্তু এর মধ্যে কেবল ‘অনুগ্রহ-নিগ্রহ’ই প্রকৃত বিপরীত জোড়।
 
-   **Checking the other pairs (all correct)**
+   **বাকি জোড়গুলো যাচাই (সবই শুদ্ধ)**
 
-   - (a) উৎকৃষ্ট-অপকৃষ্ট — excellent vs inferior.
-   - (b) উত্তল-অবতল — convex vs concave (the option prints 'অবোতল', a spelling slip for 'অবতল').
-   - (c) অর্বাচীন-প্রাচীন — new vs old.
+   - (ক) উৎকৃষ্ট-অপকৃষ্ট — উৎকৃষ্ট বনাম নিম্নমানের।
+   - (খ) উত্তল-অবতল — বহির্বক্র বনাম অন্তর্বক্র (অপশনে ছাপা হয়েছে ‘অবোতল’, যা ‘অবতল’-এর বানানভুল)।
+   - (গ) অর্বাচীন-প্রাচীন — নতুন বনাম পুরাতন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Antonym |
+   | শব্দ | বিপরীত শব্দ |
    |---|---|
    | অনুগ্রহ | নিগ্রহ |
    | আগ্রহ | অনাগ্রহ / নিরাগ্রহ |
@@ -2448,22 +2448,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as keyed): (b) পণ্যাগার.** None of the printed options is the standard term, but 'পণ্যাগার' is the closest. In ancient Greek cities the 'agora' was the central open public place, used both for meetings and as the market where goods were sold. 'পণ্যাগার' ('পণ্য' = goods + 'আগার' = house, store) carries the "market of goods" part of that meaning.
+   **সঠিক উত্তর (প্রদত্ত উত্তরপত্র অনুযায়ী): (খ) পণ্যাগার।** ছাপা অপশনগুলোর কোনোটিই প্রমিত পরিভাষা নয়, তবে ‘পণ্যাগার’ শব্দটিই সবচেয়ে কাছাকাছি। প্রাচীন গ্রিক নগরে ‘agora’ ছিল কেন্দ্রস্থলের উন্মুক্ত জনপরিসর — যেখানে একদিকে সভা বসত, আবার অন্যদিকে পণ্য বেচাকেনার বাজারও বসত। ‘পণ্যাগার’ (‘পণ্য’ = দ্রব্য + ‘আগার’ = গৃহ, ভাণ্ডার) সেই অর্থের "পণ্যের বাজার" দিকটিকেই ধারণ করে।
 
-   A পরিভাষা is the fixed Bangla term chosen for an English technical or official word. Note the dispute: the পারিভাষিক শব্দ list on sattacademy gives **Agora = মুক্তাঞ্চল** ("open area"), which reflects the "open public place" meaning. That word is not among the options here, so the book key picked the option that matches the market meaning. If 'মুক্তাঞ্চল' ever appears as an option, choose it.
+   পরিভাষা বলতে বোঝায় কোনো ইংরেজি কারিগরি বা দাপ্তরিক শব্দের জন্য নির্ধারিত বাংলা প্রতিশব্দ। তবে এখানে মতভেদটি লক্ষ করুন: sattacademy-র পারিভাষিক শব্দের তালিকায় দেওয়া আছে **Agora = মুক্তাঞ্চল** ("উন্মুক্ত এলাকা"), যা শব্দটির "উন্মুক্ত জনপরিসর" অর্থকে তুলে ধরে। সেই শব্দটি এখানকার অপশনে নেই, তাই বইয়ের উত্তরে বাজার-অর্থের সঙ্গে মেলে এমন অপশনটিই বেছে নেওয়া হয়েছে। কখনো যদি ‘মুক্তাঞ্চল’ অপশনে থাকে, সেটিই বেছে নেবেন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) পণ্য — only "goods" (commodity), not a place.
-   - (c) মুদি — a grocer (a person).
-   - (d) মুদিখানা — a grocer's shop; much narrower than a public market place.
+   - (ক) পণ্য — কেবল "দ্রব্য" (commodity), কোনো স্থান নয়।
+   - (গ) মুদি — মুদি দোকানদার (একজন ব্যক্তি)।
+   - (ঘ) মুদিখানা — মুদির দোকান; জনসাধারণের বাজার-চত্বরের তুলনায় অনেক সংকীর্ণ অর্থ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Item | Meaning |
+   | বিষয় | অর্থ |
    |---|---|
-   | Agora (standard পরিভাষা) | মুক্তাঞ্চল |
-   | পণ্যাগার | store / market of goods |
+   | Agora (প্রমিত পরিভাষা) | মুক্তাঞ্চল |
+   | পণ্যাগার | পণ্যের ভাণ্ডার / বাজার |
    | গ্রন্থাগার | library |
    | কোষাগার | treasury |
    | শস্যাগার | granary |
@@ -2484,19 +2484,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. চিরতরে.** The English phrase "for good" means **forever / permanently**. Its Bangla meaning is 'চিরতরে' or 'চিরকালের জন্য'.
+   **সঠিক উত্তর: D. চিরতরে।** ইংরেজি "for good" বাক্যাংশটির অর্থ **চিরকালের জন্য / স্থায়ীভাবে**। এর বাংলা অর্থ ‘চিরতরে’ বা ‘চিরকালের জন্য’।
 
-   "For good" is an idiom. An idiom is a group of words whose meaning cannot be found from the meanings of the single words. Here "good" has nothing to do with goodness. Example: *He left the country for good* — 'সে চিরতরে দেশ ছেড়ে চলে গেল।'
+   "For good" একটি idiom। Idiom হলো এমন শব্দগুচ্ছ, যার অর্থ আলাদা আলাদা শব্দের অর্থ থেকে বের করা যায় না। এখানে "good" শব্দটির সঙ্গে ভালোত্বের কোনো সম্পর্কই নেই। উদাহরণ: *He left the country for good* — ‘সে চিরতরে দেশ ছেড়ে চলে গেল।’
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A. ভালর জন্য — a word-by-word translation; it misses the idiom.
-   - B. ক্ষণতরে — "for a moment", the opposite idea.
-   - C. বড়র জন্য — "for the elder / big one"; unrelated.
+   - A. ভালর জন্য — শব্দে শব্দে অনুবাদ; idiom-এর প্রকৃত অর্থ এতে ধরা পড়ে না।
+   - B. ক্ষণতরে — "ক্ষণিকের জন্য", ঠিক বিপরীত ভাব।
+   - C. বড়র জন্য — "বড়জনের জন্য"; প্রসঙ্গবহির্ভূত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | English phrase | Bangla meaning |
+   | English phrase | বাংলা অর্থ |
    |---|---|
    | for good | চিরতরে |
    | for ever | চিরকাল |
@@ -2520,19 +2520,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) গোঁফখেজুরে.** The বাগধারা (idiom) 'গোঁফখেজুরে' means an extremely lazy person.
+   **সঠিক উত্তর: (গ) গোঁফখেজুরে।** ‘গোঁফখেজুরে’ বাগধারাটির অর্থ — নিতান্ত অলস ব্যক্তি।
 
-   The idea behind it: a man is lying down and a date (খেজুর) falls onto his moustache (গোঁফ), but he is too lazy even to lift his hand and push it into his mouth. So 'গোঁফখেজুরে' describes someone who will not make even the smallest effort.
+   এর পেছনের ভাবনাটি এমন: একজন লোক শুয়ে আছে, একটি খেজুর এসে পড়েছে তার গোঁফের ওপর, অথচ হাত তুলে সেটি মুখে পুরে নেওয়ার মতো কষ্টটুকুও সে করতে রাজি নয়। তাই ‘গোঁফখেজুরে’ বলতে বোঝায় এমন কাউকে, যে সামান্যতম পরিশ্রমও করবে না।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) বালির বাঁধ — a dam made of sand; it means something that does not last (ক্ষণস্থায়ী).
-   - (b) অকালকুষ্মাণ্ড (printed 'অকালকূশ্মাণ্ড') — a pumpkin grown out of season; it means a useless, worthless person (অপদার্থ).
-   - (d) কোনটি নয় — wrong, because (c) fits.
+   - (ক) বালির বাঁধ — বালি দিয়ে বাঁধা বাঁধ; এর অর্থ যা টেকে না, অর্থাৎ ক্ষণস্থায়ী বস্তু।
+   - (খ) অকালকুষ্মাণ্ড (ছাপা হয়েছে ‘অকালকূশ্মাণ্ড’) — অসময়ে জন্মানো কুমড়ো; এর অর্থ অকেজো, অপদার্থ লোক।
+   - (ঘ) কোনটি নয় — ভুল, কারণ (গ) অপশনটি মিলে যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | বাগধারা | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
    | গোঁফখেজুরে | নিতান্ত অলস |
    | অকালকুষ্মাণ্ড | অপদার্থ / অকেজো |
@@ -2556,19 +2556,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ. অর্ক.** 'অর্ক' is a Sanskrit-origin synonym of 'সূর্য' (the Sun).
+   **সঠিক উত্তর: খ. অর্ক।** ‘অর্ক’ হলো ‘সূর্য’ শব্দের একটি সংস্কৃতমূলক প্রতিশব্দ।
 
-   'অর্ক' is one of the shorter Sun words, and exams like to place it next to 'অর্ণব', which looks similar but means the sea. Remember: অর্**ক** = Sun, অর্**ণব** = sea.
+   সূর্যবাচক ছোট শব্দগুলোর একটি ‘অর্ক’, আর পরীক্ষায় একে প্রায়ই ‘অর্ণব’-এর পাশে বসিয়ে দেওয়া হয়, যা দেখতে প্রায় একই রকম হলেও অর্থ সমুদ্র। মনে রাখুন: অর্**ক** = সূর্য, অর্**ণব** = সমুদ্র।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - ক. অর্ণব — sea / ocean.
-   - গ. পলব — a misprint of 'পল্লব', which means a young leaf.
-   - ঘ. কোনটি নয় — wrong, because 'অর্ক' fits.
+   - ক. অর্ণব — সমুদ্র / মহাসাগর।
+   - গ. পলব — ‘পল্লব’-এর ছাপার ভুল, যার অর্থ কচি পাতা।
+   - ঘ. কোনটি নয় — ভুল, কারণ ‘অর্ক’ অপশনটি মিলে যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Group | Synonyms |
+   | শব্দগুচ্ছ | প্রতিশব্দ |
    |---|---|
    | সূর্য | রবি, অর্ক, সবিতা, ভানু, ভাস্কর, দিবাকর, আদিত্য, তপন, মার্তণ্ড, মিহির |
    | সমুদ্র | অর্ণব, জলধি, সিন্ধু, বারিধি, পারাবার, রত্নাকর |
@@ -2589,19 +2589,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) রবি.** 'রবি' means the Sun, so it is a synonym of 'সূর্য'.
+   **সঠিক উত্তর: (ক) রবি।** ‘রবি’ অর্থ সূর্য, তাই এটি ‘সূর্য’-এর প্রতিশব্দ।
 
-   This is a pure vocabulary question. The other three words are synonyms of other natural things (Moon, wind and Earth), which exams often mix with Sun words.
+   এটি নিছক শব্দভান্ডারের প্রশ্ন। বাকি তিনটি শব্দ প্রকৃতির অন্য অন্য বস্তুর (চাঁদ, বাতাস ও পৃথিবী) প্রতিশব্দ, যেগুলো পরীক্ষায় প্রায়ই সূর্যবাচক শব্দের সঙ্গে মিশিয়ে দেওয়া হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) শশী — the Moon.
-   - (গ) পবন — wind (বাতাস).
-   - (ঘ) বসুধা — the Earth (পৃথিবী).
+   - (খ) শশী — চাঁদ।
+   - (গ) পবন — বাতাস।
+   - (ঘ) বসুধা — পৃথিবী।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Group | Synonyms |
+   | শব্দগুচ্ছ | প্রতিশব্দ |
    |---|---|
    | সূর্য | রবি, অর্ক, সবিতা, ভানু, ভাস্কর, দিবাকর, তপন |
    | চাঁদ | শশী, শশাঙ্ক, ইন্দু, সুধাকর, সুধাংশু, হিমাংশু |
@@ -2623,25 +2623,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) কানন.** 'কানন' means a forest or a garden, not a single tree. So it is **not** a synonym of 'বৃক্ষ' (tree).
+   **সঠিক উত্তর: (গ) কানন।** ‘কানন’ মানে বন বা উদ্যান, কোনো একক গাছ নয়। তাই এটি ‘বৃক্ষ’-এর প্রতিশব্দ **নয়**।
 
-   The question asks for the odd one out. Three options mean "tree"; one means "a place with many trees". That one — 'কানন' — is the answer.
+   প্রশ্নে চাওয়া হয়েছে বেমানান শব্দটি। চারটির মধ্যে তিনটির অর্থ "গাছ"; একটির অর্থ "যেখানে বহু গাছ আছে এমন স্থান"। সেই শব্দটিই — ‘কানন’ — উত্তর।
 
-   **Why the other options are wrong (they all mean tree)**
+   **বাকি অপশনগুলো কেন ভুল (এগুলো সবই গাছ বোঝায়)**
 
-   - (a) তরু — tree.
-   - (b) বিটপী — tree; literally "the one with branches".
-   - (d) মহীরুহ — tree, usually a very large one; literally "the one that grows out of the earth (মহী)".
+   - (ক) তরু — গাছ।
+   - (খ) বিটপী — গাছ; আক্ষরিক অর্থে "যার শাখা আছে"।
+   - (ঘ) মহীরুহ — গাছ, সাধারণত খুব বড় গাছ; আক্ষরিক অর্থে "যে মহী বা পৃথিবী ভেদ করে ওঠে"।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Group | Synonyms |
+   | শব্দগুচ্ছ | প্রতিশব্দ |
    |---|---|
    | বৃক্ষ | তরু, বিটপী, পাদপ, দ্রুম, শাখী, মহীরুহ |
    | বন | কানন, অরণ্য, বিপিন, কান্তার, জঙ্গল, অটবী |
-   | ফুল | পুষ্প, কুসুম, প্রসূন, রঙ্গন (a kind) |
+   | ফুল | পুষ্প, কুসুম, প্রসূন, রঙ্গন (একটি বিশেষ ফুল) |
 
-   - Common trap: 'কানন' and 'অরণ্য' are forest words, not tree words.
+   - প্রচলিত ফাঁদ: ‘কানন’ ও ‘অরণ্য’ বনবাচক শব্দ, গাছবাচক নয়।
 
    </blockquote>
    </details>
@@ -2658,19 +2658,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) বক্র.** 'ঋজু' means straight or upright (সোজা). Its opposite is 'বক্র', which means bent or crooked (বাঁকা).
+   **সঠিক উত্তর: (গ) বক্র।** ‘ঋজু’ মানে সোজা বা খাড়া। এর বিপরীত শব্দ ‘বক্র’, যার অর্থ বাঁকা বা কুটিল।
 
-   'ঋজু' is a Sanskrit-origin word used both for shape (a straight line) and for character (an honest, straightforward person). In both senses its antonym is 'বক্র' (a bent line / a crooked mind).
+   ‘ঋজু’ একটি সংস্কৃতমূলক শব্দ, যা আকৃতির ক্ষেত্রেও (সরলরেখা) এবং চরিত্রের ক্ষেত্রেও (সৎ, স্পষ্টবাদী মানুষ) ব্যবহৃত হয়। দুই অর্থেই এর বিপরীত শব্দ ‘বক্র’ (বাঁকা রেখা / কুটিল মন)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) সৌম্য — calm and pleasant-looking; its opposite is 'উগ্র'.
-   - (b) শুভ্র — white, bright; its opposite is 'কৃষ্ণ' (black).
-   - (d) শান্ত — quiet, calm; its opposite is 'অশান্ত' or 'দুরন্ত'.
+   - (ক) সৌম্য — শান্ত ও প্রসন্ন চেহারার; এর বিপরীত শব্দ ‘উগ্র’।
+   - (খ) শুভ্র — সাদা, উজ্জ্বল; এর বিপরীত শব্দ ‘কৃষ্ণ’ (কালো)।
+   - (ঘ) শান্ত — স্থির, নিরুদ্বেগ; এর বিপরীত শব্দ ‘অশান্ত’ বা ‘দুরন্ত’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Antonym |
+   | শব্দ | বিপরীত শব্দ |
    |---|---|
    | ঋজু | বক্র / বঙ্কিম |
    | সরল | কুটিল / জটিল |
@@ -2693,26 +2693,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) পরভৃত.** 'পরভৃত' is a synonym of 'কোকিল' (cuckoo).
+   **সঠিক উত্তর: (খ) পরভৃত।** ‘পরভৃত’ হলো ‘কোকিল’-এর প্রতিশব্দ।
 
-   The name explains itself: 'পর' = others + 'ভৃত' = raised. The cuckoo lays its eggs in a crow's nest, and the crow raises the chick as its own. So the cuckoo is "the one raised by others".
+   নামটিই নিজের ব্যাখ্যা দেয়: ‘পর’ = অন্য + ‘ভৃত’ = পালিত। কোকিল কাকের বাসায় ডিম পাড়ে, আর কাক সেই ছানাকে নিজের সন্তানের মতো লালন করে। তাই কোকিল হলো "অন্যের দ্বারা পালিত"।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) ধেনু — cow (গাভী).
-   - (c) বিহঙ্গ — any bird, not the cuckoo specifically.
-   - (d) অহি — snake.
+   - (ক) ধেনু — গরু (গাভী)।
+   - (গ) বিহঙ্গ — যেকোনো পাখি, বিশেষভাবে কোকিল নয়।
+   - (ঘ) অহি — সাপ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Group | Synonyms |
+   | শব্দগুচ্ছ | প্রতিশব্দ |
    |---|---|
    | কোকিল | পরভৃত, পিক, বসন্তদূত |
    | পাখি | বিহঙ্গ, বিহগ, খগ, পক্ষী, দ্বিজ, শকুন্ত |
    | সাপ | অহি, ভুজঙ্গ, উরগ, সর্প, ফণী |
    | গরু | গো, ধেনু, গাভী |
 
-   - Trap: 'বিহঙ্গ' means any bird, so it is not the special word for the cuckoo.
+   - ফাঁদ: ‘বিহঙ্গ’ মানে যেকোনো পাখি, তাই এটি কোকিলের নির্দিষ্ট প্রতিশব্দ নয়।
 
    </blockquote>
    </details>
@@ -2731,33 +2731,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 'ধ্বনি'.** A 'ধ্বনি' (speech sound) is exactly the thing we produce with our speech organs, which Bangla grammar calls 'বাগযন্ত্র'.
+   **সঠিক উত্তর: (গ) ‘ধ্বনি’।** আমাদের বাক্‌প্রত্যঙ্গ দিয়ে — বাংলা ব্যাকরণে যাকে বলা হয় ‘বাগযন্ত্র’ — আমরা যা সৃষ্টি করি, তা-ই ঠিক ‘ধ্বনি’।
 
-   When we speak, air comes up from the lungs. The vocal cords, tongue, palate, teeth, lips and nose shape this air into small separate sounds. Each such smallest sound is a 'ধ্বনি'. Sounds join to make words, and words join to make sentences.
+   কথা বলার সময় ফুসফুস থেকে বাতাস ওপরে উঠে আসে। স্বরতন্ত্রী, জিহ্বা, তালু, দাঁত, ঠোঁট ও নাক মিলে সেই বাতাসকে ছোট ছোট পৃথক শব্দধ্বনিতে রূপ দেয়। এমন প্রতিটি ক্ষুদ্রতম শব্দই এক একটি ‘ধ্বনি’। ধ্বনি মিলে তৈরি হয় শব্দ, আর শব্দ মিলে তৈরি হয় বাক্য।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (a) 'শব্দ' (word) is a meaningful group of sounds. It is built from sounds; it is not the basic thing the speech organs make.
-   - (b) 'বর্ণ' (letter) is only the written symbol of a sound. We write a letter; we pronounce the sound behind it.
-   - (d) 'ভাষা' (language) is the whole system of sounds, words and sentences.
+   - (ক) ‘শব্দ’ হলো অর্থবোধক ধ্বনিসমষ্টি। এটি ধ্বনি দিয়ে গঠিত; বাগযন্ত্র সরাসরি যা সৃষ্টি করে, সেই মৌলিক জিনিসটি নয়।
+   - (খ) ‘বর্ণ’ হলো ধ্বনির কেবল লিখিত প্রতীক। আমরা বর্ণ লিখি, আর উচ্চারণ করি তার পেছনের ধ্বনিটি।
+   - (ঘ) ‘ভাষা’ হলো ধ্বনি, শব্দ ও বাক্য মিলিয়ে গোটা ব্যবস্থাটি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Term | Meaning |
+   | পরিভাষা | অর্থ |
    |---|---|
-   | 'ধ্বনি' | smallest sound unit, made by the speech organs ('বাগযন্ত্র') |
-   | 'বর্ণ' | the written sign of a sound |
-   | 'অক্ষর' | a syllable: the part of a word said in one push of breath |
-   | 'শব্দ' | a meaningful group of sounds |
-   | 'বাক্য' | words arranged so that they give a complete meaning |
+   | ‘ধ্বনি’ | ক্ষুদ্রতম ধ্বনি-একক, যা বাক্‌প্রত্যঙ্গ (‘বাগযন্ত্র’) দিয়ে সৃষ্ট |
+   | ‘বর্ণ’ | ধ্বনির লিখিত চিহ্ন |
+   | ‘অক্ষর’ | শব্দের যে অংশ এক শ্বাসপ্রয়াসে উচ্চারিত হয় |
+   | ‘শব্দ’ | অর্থবোধক ধ্বনিসমষ্টি |
+   | ‘বাক্য’ | এমনভাবে সাজানো শব্দসমষ্টি, যা সম্পূর্ণ অর্থ প্রকাশ করে |
 
-   - The speech organs together are called 'বাগযন্ত্র'.
-   - The part of grammar that studies sounds is 'ধ্বনিতত্ত্ব' (Phonology).
-   - Smallest unit of language: **'ধ্বনি'**.
-   - Main element ('মূল উপাদান') of language: **'ধ্বনি'**.
-   - Main material ('মূল উপকরণ') of language: **'বাক্য'**.
-   - Basic element and smallest unit of a sentence: **'শব্দ'**.
-   - The three basic parts of every language: 'ধ্বনি', 'শব্দ', 'বাক্য' (add 'অর্থ' when four are asked).
+   - বাক্‌প্রত্যঙ্গগুলোকে একসঙ্গে বলা হয় ‘বাগযন্ত্র’।
+   - ব্যাকরণের যে অংশে ধ্বনি নিয়ে আলোচনা হয়, তার নাম ‘ধ্বনিতত্ত্ব’ (Phonology)।
+   - ভাষার ক্ষুদ্রতম একক: **‘ধ্বনি’**।
+   - ভাষার মূল উপাদান: **‘ধ্বনি’**।
+   - ভাষার মূল উপকরণ: **‘বাক্য’**।
+   - বাক্যের মৌলিক উপাদান ও ক্ষুদ্রতম একক: **‘শব্দ’**।
+   - প্রতিটি ভাষার তিনটি মৌলিক অংশ: ‘ধ্বনি’, ‘শব্দ’, ‘বাক্য’ (চারটি চাইলে সঙ্গে ‘অর্থ’ যোগ করুন)।
 
    </blockquote>
    </details>
@@ -2774,19 +2774,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) ব্যঞ্জন দ্বিত্ব (consonant doubling).** In "বড় > বড্ড", the consonant sound is doubled to add stress, so it is ব্যঞ্জনদ্বিত্ব.
+   **সঠিক উত্তর: (ঘ) ব্যঞ্জন দ্বিত্ব।** "বড় > বড্ড"-তে জোর দেওয়ার জন্য ব্যঞ্জনধ্বনিটি দ্বিত্ব হয়েছে, তাই এটি ব্যঞ্জনদ্বিত্ব।
 
-   ধ্বনি পরিবর্তন (sound change) means a word changes its sounds over time or in speech. In ব্যঞ্জনদ্বিত্ব, a single consonant becomes a double consonant, usually to give emphasis. "বড়" (big) becomes "বড্ড" (too much, very) with a doubled ড sound. The textbook examples work the same way: "পাকা > পাক্কা", "সকাল > সক্কাল".
+   ধ্বনি পরিবর্তন বলতে বোঝায়, কালক্রমে বা কথ্য উচ্চারণে কোনো শব্দের ধ্বনি বদলে যাওয়া। ব্যঞ্জনদ্বিত্বে একটিমাত্র ব্যঞ্জন দ্বিগুণ হয়ে যায়, সাধারণত জোর বা আধিক্য বোঝাতে। "বড়" (বৃহৎ) শব্দটি ড-ধ্বনির দ্বিত্ব ঘটিয়ে হয়ে যায় "বড্ড" (খুব বেশি, অত্যন্ত)। পাঠ্যবইয়ের উদাহরণগুলোও একইভাবে কাজ করে: "পাকা > পাক্কা", "সকাল > সক্কাল"।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) বিষমীভবন: two same sounds become different, e.g. "শরীর > শরীল", "লাল > নাল".
-   - (খ) সমীভবন: two different sounds become the same, e.g. "জন্ম > জন্ন", "কর্ম > কম্ম", "গল্প > গপ্প". Here the word "বড়" has only one consonant to change, so nothing is "made equal".
-   - (গ) ব্যঞ্জন বিকৃতি: a consonant changes into a different one, e.g. "কবাট > কপাট", "ধোবা > ধোপা".
+   - (ক) বিষমীভবন: দুটি একই ধ্বনি ভিন্ন হয়ে যায়, যেমন "শরীর > শরীল", "লাল > নাল"।
+   - (খ) সমীভবন: দুটি ভিন্ন ধ্বনি এক হয়ে যায়, যেমন "জন্ম > জন্ন", "কর্ম > কম্ম", "গল্প > গপ্প"। এখানে "বড়" শব্দে বদলানোর মতো ব্যঞ্জনই আছে একটি, তাই "সমীভূত" হওয়ার প্রশ্নই ওঠে না।
+   - (গ) ব্যঞ্জন বিকৃতি: একটি ব্যঞ্জন বদলে আরেকটি ব্যঞ্জন হয়ে যায়, যেমন "কবাট > কপাট", "ধোবা > ধোপা"।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Change | Example |
+   | পরিবর্তন | উদাহরণ |
    |---|---|
    | ব্যঞ্জনদ্বিত্ব | পাকা > পাক্কা, সকাল > সক্কাল, বড় > বড্ড |
    | সমীভবন | কর্ম > কম্ম, গল্প > গপ্প |
