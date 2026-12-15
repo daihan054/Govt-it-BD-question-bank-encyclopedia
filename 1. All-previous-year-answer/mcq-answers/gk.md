@@ -6307,27 +6307,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 153.** The Constitution of the People's Republic of Bangladesh has 153 articles.
+   **সঠিক উত্তর: (গ) ১৫৩।** গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে অনুচ্ছেদ আছে ১৫৩টি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   An *article* is one numbered section of the Constitution. Bangladesh's Constitution runs from Article 1 ("Bangladesh is a unitary, independent, sovereign Republic") to Article 153 (its commencement and authentic text). Amendments have added sub-articles, such as 7A or 58A, but the main numbering still ends at 153. The articles are grouped into 11 *parts* (chapters) and followed by 7 *schedules* (appendices).
+   *অনুচ্ছেদ* হলো সংবিধানের নম্বরযুক্ত একেকটি ধারা। বাংলাদেশের সংবিধান শুরু হয়েছে ১ অনুচ্ছেদ দিয়ে (‘বাংলাদেশ একটি একক, স্বাধীন ও সার্বভৌম প্রজাতন্ত্র’) এবং শেষ হয়েছে ১৫৩ অনুচ্ছেদে (সংবিধানের প্রবর্তন ও প্রামাণিক পাঠ)। সংশোধনীতে উপ-অনুচ্ছেদ যোগ হয়েছে, যেমন ৭ক বা ৫৮ক, তবে মূল নম্বর এখনো শেষ হয়েছে ১৫৩-তেই। অনুচ্ছেদগুলো সাজানো আছে ১১টি *ভাগে* (অধ্যায়ে), আর এরপর আছে ৭টি *তফসিল* (পরিশিষ্ট)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **133, 143 and 173:** none matches the numbering of the Constitution, which ends at Article 153.
+   - **১৩৩, ১৪৩ ও ১৭৩:** এর কোনোটিই সংবিধানের নম্বরের সঙ্গে মেলে না, যা শেষ হয়েছে ১৫৩ অনুচ্ছেদে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিস্তারিত |
    |---|---|
-   | Articles | 153 |
-   | Parts | 11 |
-   | Schedules | 7 |
-   | Adopted by Constituent Assembly | 4 November 1972 |
-   | Came into force | 16 December 1972 |
-   | Drafting committee head | Dr. Kamal Hossain (34 members) |
-   | Handwritten by | A. K. M. Abdur Rouf |
+   | অনুচ্ছেদ | ১৫৩ |
+   | ভাগ | ১১ |
+   | তফসিল | ৭ |
+   | গণপরিষদে গৃহীত | ৪ নভেম্বর ১৯৭২ |
+   | কার্যকর | ১৬ ডিসেম্বর ১৯৭২ |
+   | খসড়া কমিটির প্রধান | ড. কামাল হোসেন (৩৪ সদস্য) |
+   | হস্তলিখিত কপি | এ কে এম আবদুর রউফ |
 
    </blockquote>
    </details>
@@ -6344,29 +6344,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 41.** The Padma Multipurpose Bridge has 41 spans resting on 42 pillars.
+   **সঠিক উত্তর: (গ) ৪১।** পদ্মা বহুমুখী সেতুর ৪১টি স্প্যান দাঁড়িয়ে আছে ৪২টি পিলারের ওপর।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *span* is the section of a bridge between two supports (pillars). If a straight bridge has N pillars in a row, it has N − 1 spans between them. The Padma Bridge has 42 pillars, so it has 41 spans. Each steel span is about 150 m long, and 41 × 150 m gives the bridge's length of about 6.15 km. The bridge has two levels: a road deck on top and a railway below.
+   *স্প্যান* হলো সেতুর সেই অংশ, যা দুটি ভিত্তির (পিলারের) মাঝখানে থাকে। সরলরেখার কোনো সেতুতে পরপর N-সংখ্যক পিলার থাকলে তাদের মাঝে স্প্যান হয় N − 1টি। পদ্মা সেতুতে পিলার ৪২টি, তাই স্প্যান ৪১টি। প্রতিটি ইস্পাতের স্প্যান প্রায় ১৫০ মিটার লম্বা, আর ৪১ × ১৫০ মিটার মিলেই সেতুর দৈর্ঘ্য দাঁড়ায় প্রায় ৬.১৫ কিলোমিটার। সেতুটি দ্বিতল: উপরে সড়ক আর নিচে রেলপথ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **39 and 40:** too few spans for 42 pillars.
-   - **42:** this is the number of **pillars**, not spans. This is the most common trap.
+   - **৩৯ ও ৪০:** ৪২টি পিলারের জন্য স্প্যানসংখ্যা হিসেবে এগুলো কম।
+   - **৪২:** এটি **পিলারের** সংখ্যা, স্প্যানের নয়। এটিই সবচেয়ে প্রচলিত ফাঁদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিস্তারিত |
    |---|---|
-   | Length | 6.15 km |
-   | Spans / pillars | 41 / 42 |
-   | Length of each span | about 150 m |
-   | Type | Two-level steel truss (road above, rail below) |
-   | Connects | Mawa (Munshiganj) to Janjira (Shariatpur) |
-   | Inaugurated | 25 June 2022 |
-   | Main contractor | China Major Bridge Engineering Company |
-   | Funding | Bangladesh's own funds |
+   | দৈর্ঘ্য | ৬.১৫ কিলোমিটার |
+   | স্প্যান / পিলার | ৪১ / ৪২ |
+   | প্রতিটি স্প্যানের দৈর্ঘ্য | প্রায় ১৫০ মিটার |
+   | ধরন | দ্বিতল ইস্পাতের ট্রাস (উপরে সড়ক, নিচে রেল) |
+   | সংযোগ | মাওয়া (মুন্সিগঞ্জ) থেকে জাজিরা (শরীয়তপুর) |
+   | উদ্বোধন | ২৫ জুন ২০২২ |
+   | মূল ঠিকাদার | চায়না মেজর ব্রিজ ইঞ্জিনিয়ারিং কোম্পানি |
+   | অর্থায়ন | বাংলাদেশের নিজস্ব অর্থ |
 
    </blockquote>
    </details>
@@ -6383,32 +6383,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Finance Secretary.** The 2-taka note is a government note, so it carries the signature of the Finance Secretary, not the Bangladesh Bank Governor.
+   **সঠিক উত্তর: (ক) অর্থসচিব।** ২ টাকার নোট একটি সরকারি নোট, তাই এতে স্বাক্ষর থাকে অর্থসচিবের, বাংলাদেশ ব্যাংকের গভর্নরের নয়।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Bangladesh has two kinds of paper money:
+   বাংলাদেশে কাগজি মুদ্রা দুই ধরনের:
 
-   - **Government notes:** issued by the Government (Ministry of Finance) under the Bangladesh Currency Order, 1972. The 1-taka, 2-taka and 5-taka notes are in this group. They are signed by the **Finance Secretary**.
-   - **Bank notes:** issued by the central bank, Bangladesh Bank. The 10-taka and higher notes are in this group. They are signed by the **Governor of Bangladesh Bank**.
+   - **সরকারি নোট:** বাংলাদেশ কারেন্সি অর্ডার, ১৯৭২-এর অধীনে সরকার (অর্থ মন্ত্রণালয়) ইস্যু করে। ১ টাকা, ২ টাকা ও ৫ টাকার নোট এই শ্রেণির। এগুলোতে স্বাক্ষর থাকে **অর্থসচিবের**।
+   - **ব্যাংক নোট:** কেন্দ্রীয় ব্যাংক তথা বাংলাদেশ ব্যাংক ইস্যু করে। ১০ টাকা ও তার বেশি মূল্যের নোট এই শ্রেণির। এগুলোতে স্বাক্ষর থাকে **বাংলাদেশ ব্যাংকের গভর্নরের**।
 
-   All coins are also government currency.
+   সব ধাতব মুদ্রাও সরকারি মুদ্রা।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Governor of Bangladesh Bank:** signs bank notes (10 taka and above), not the 2-taka note.
-   - **Finance Minister** and **Prime Minister:** do not sign any currency note.
+   - **বাংলাদেশ ব্যাংকের গভর্নর:** ব্যাংক নোটে (১০ টাকা ও তার বেশি) স্বাক্ষর করেন, ২ টাকার নোটে নয়।
+   - **অর্থমন্ত্রী** ও **প্রধানমন্ত্রী:** কোনো নোটেই স্বাক্ষর করেন না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Currency | Issuer | Signature |
+   | মুদ্রা | ইস্যুকারী | স্বাক্ষর |
    |---|---|---|
-   | 1, 2, 5 taka notes | Government | Finance Secretary |
-   | All coins | Government | — |
-   | 10, 20, 50, 100, 200, 500, 1000 taka notes | Bangladesh Bank | Governor |
+   | ১, ২, ৫ টাকার নোট | সরকার | অর্থসচিব |
+   | সব ধাতব মুদ্রা | সরকার | — |
+   | ১০, ২০, ৫০, ১০০, ২০০, ৫০০, ১০০০ টাকার নোট | বাংলাদেশ ব্যাংক | গভর্নর |
 
-   - Bangladesh's currency: Taka; first notes issued on 4 March 1972.
-   - Notes are printed at The Security Printing Corporation (Bangladesh) Ltd., Gazipur.
+   - বাংলাদেশের মুদ্রা: টাকা; প্রথম নোট ইস্যু হয় ৪ মার্চ ১৯৭২ তারিখে।
+   - নোট ছাপা হয় দ্য সিকিউরিটি প্রিন্টিং করপোরেশন (বাংলাদেশ) লিমিটেডে, গাজীপুরে।
 
    </blockquote>
    </details>
@@ -6425,28 +6425,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Oxford-AstraZeneca Covishield.** Bangladesh began COVID-19 vaccination with the Oxford-AstraZeneca vaccine made by the Serum Institute of India under the name *Covishield*.
+   **সঠিক উত্তর: (ক) অক্সফোর্ড-অ্যাস্ট্রাজেনেকার কোভিশিল্ড।** বাংলাদেশ কোভিড-১৯ টিকাদান শুরু করে অক্সফোর্ড-অ্যাস্ট্রাজেনেকার টিকা দিয়ে, যা ভারতের সেরাম ইনস্টিটিউট *কোভিশিল্ড* নামে তৈরি করেছিল।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The Oxford-AstraZeneca vaccine was developed by Oxford University and the drug company AstraZeneca. India's Serum Institute produced it under licence and sold it as Covishield. Bangladesh received Covishield doses (a gift from India and a purchase deal through Beximco) in January 2021. The first trial shot was given on 27 January 2021 at Kurmitola General Hospital in Dhaka; nurse Runu Veronica Costa was the first person vaccinated. The nationwide mass campaign started on 7 February 2021.
+   অক্সফোর্ড-অ্যাস্ট্রাজেনেকার টিকা উদ্ভাবন করে অক্সফোর্ড বিশ্ববিদ্যালয় ও ওষুধ কোম্পানি অ্যাস্ট্রাজেনেকা। ভারতের সেরাম ইনস্টিটিউট লাইসেন্সের অধীনে এটি উৎপাদন করে কোভিশিল্ড নামে বিক্রি করত। বাংলাদেশ ২০২১ সালের জানুয়ারিতে কোভিশিল্ডের ডোজ পায় (ভারতের উপহার এবং বেক্সিমকোর মাধ্যমে ক্রয় চুক্তি মিলিয়ে)। প্রথম পরীক্ষামূলক টিকা দেওয়া হয় ২০২১ সালের ২৭ জানুয়ারি, ঢাকার কুর্মিটোলা জেনারেল হাসপাতালে; প্রথম টিকাগ্রহীতা ছিলেন নার্স রুনু ভেরোনিকা কস্তা। সারা দেশে গণটিকাদান শুরু হয় ৭ ফেব্রুয়ারি ২০২১ তারিখে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Sinovac's CoronaVac:** a Chinese vaccine used later; it was not the first.
-   - **Pfizer-BioNTech:** arrived later through COVAX, in mid-2021.
-   - **Johnson & Johnson (Janssen):** came much later.
+   - **সিনোভ্যাকের করোনাভ্যাক:** চীনা একটি টিকা, যা পরে ব্যবহৃত হয়; এটি প্রথম ছিল না।
+   - **ফাইজার-বায়োএনটেক:** কোভ্যাক্সের মাধ্যমে পরে, ২০২১ সালের মাঝামাঝি আসে।
+   - **জনসন অ্যান্ড জনসন (জ্যানসেন):** এসেছে আরও অনেক পরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Event | Date |
+   | ঘটনা | তারিখ |
    |---|---|
-   | First COVID-19 case identified | 8 March 2020 (IEDCR) |
-   | First death | 18 March 2020 |
-   | First vaccine shot (trial) | 27 January 2021 |
-   | Mass vaccination began | 7 February 2021 |
-   | First vaccine used | Oxford-AstraZeneca (Covishield) |
-   | Registration app/portal | Surokkha |
+   | প্রথম কোভিড-১৯ রোগী শনাক্ত | ৮ মার্চ ২০২০ (আইইডিসিআর) |
+   | প্রথম মৃত্যু | ১৮ মার্চ ২০২০ |
+   | প্রথম টিকা প্রদান (পরীক্ষামূলক) | ২৭ জানুয়ারি ২০২১ |
+   | গণটিকাদান শুরু | ৭ ফেব্রুয়ারি ২০২১ |
+   | প্রথম ব্যবহৃত টিকা | অক্সফোর্ড-অ্যাস্ট্রাজেনেকা (কোভিশিল্ড) |
+   | নিবন্ধন অ্যাপ/পোর্টাল | সুরক্ষা |
 
    </blockquote>
    </details>
@@ -6463,27 +6463,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Ila Mitra.** Ila Mitra led the Nachole peasant uprising of the Santal people in 1950.
+   **সঠিক উত্তর: (ঘ) ইলা মিত্র।** ১৯৫০ সালে সাঁওতালদের নাচোল কৃষক বিদ্রোহের নেতৃত্ব দেন ইলা মিত্র।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Nachole is an upazila in today's Chapai Nawabganj district. In the late 1940s the landlords (*jotedars*) took a large share of the crops grown by poor sharecroppers. The *Tebhaga movement* demanded that the sharecroppers keep two-thirds of the crop. Ila Mitra, a communist activist, organised the Santal and Bengali peasants of Nachole. On 5 January 1950 the conflict turned violent, and several policemen were killed. Ila Mitra was arrested, tortured in custody and sentenced to life imprisonment. The Santals called her **"Rani Ma"** (queen mother).
+   নাচোল আজকের চাঁপাইনবাবগঞ্জ জেলার একটি উপজেলা। চল্লিশের দশকের শেষ দিকে জমিদাররা (*জোতদার*) দরিদ্র বর্গাচাষিদের উৎপাদিত ফসলের বড় অংশ নিয়ে নিত। *তেভাগা আন্দোলনের* দাবি ছিল, বর্গাচাষিরা ফসলের দুই-তৃতীয়াংশ রাখবেন। কমিউনিস্ট কর্মী ইলা মিত্র নাচোলের সাঁওতাল ও বাঙালি কৃষকদের সংগঠিত করেন। ১৯৫০ সালের ৫ জানুয়ারি সংঘাত সহিংস রূপ নেয় এবং কয়েকজন পুলিশ নিহত হন। ইলা মিত্র গ্রেপ্তার হন, হেফাজতে নির্যাতনের শিকার হন এবং যাবজ্জীবন কারাদণ্ড পান। সাঁওতালরা তাঁকে ডাকত **‘রানি মা’** নামে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Pritilata (Waddedar):** a revolutionary who led the 1932 attack on the Pahartali European Club in Chattogram.
-   - **Lakshmi Rani:** not linked with the Nachole uprising.
-   - **Kadambini (Ganguly):** one of the first women graduates and doctors of British India.
+   - **প্রীতিলতা (ওয়াদ্দেদার):** একজন বিপ্লবী, যিনি ১৯৩২ সালে চট্টগ্রামের পাহাড়তলী ইউরোপীয় ক্লাবে আক্রমণের নেতৃত্ব দেন।
+   - **লক্ষ্মী রানি:** নাচোল বিদ্রোহের সঙ্গে সম্পর্কিত নন।
+   - **কাদম্বিনী (গঙ্গোপাধ্যায়):** ব্রিটিশ ভারতের প্রথম নারী স্নাতক ও চিকিৎসকদের একজন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Movement | Leader | Year / place |
+   | আন্দোলন | নেতৃত্ব | সাল / স্থান |
    |---|---|---|
-   | Nachole uprising | Ila Mitra | 1950, Chapai Nawabganj |
-   | Tebhaga movement | Communist Party / Krishak Sabha | 1946-47, Bengal |
-   | Tonk movement | Mani Singh | 1940s, Mymensingh (Susang-Durgapur) |
-   | Pahartali Club attack | Pritilata Waddedar | 1932, Chattogram |
-   | Chattogram Armoury Raid | Masterda Surya Sen | 1930 |
+   | নাচোল বিদ্রোহ | ইলা মিত্র | ১৯৫০, চাঁপাইনবাবগঞ্জ |
+   | তেভাগা আন্দোলন | কমিউনিস্ট পার্টি / কৃষক সভা | ১৯৪৬-৪৭, বাংলা |
+   | টঙ্ক আন্দোলন | মণি সিংহ | চল্লিশের দশক, ময়মনসিংহ (সুসং-দুর্গাপুর) |
+   | পাহাড়তলী ক্লাব আক্রমণ | প্রীতিলতা ওয়াদ্দেদার | ১৯৩২, চট্টগ্রাম |
+   | চট্টগ্রাম অস্ত্রাগার লুণ্ঠন | মাস্টারদা সূর্য সেন | ১৯৩০ |
 
    </blockquote>
    </details>
@@ -6500,23 +6500,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Australia.** William A. S. Ouderland was a Dutch-born Australian citizen, and he is the only foreigner to receive the Bir Protik award.
+   **সঠিক উত্তর: (গ) অস্ট্রেলিয়া।** উইলিয়াম এ এস ওডারল্যান্ড ছিলেন ডাচ বংশোদ্ভূত অস্ট্রেলীয় নাগরিক, আর তিনিই একমাত্র বিদেশি, যিনি বীর প্রতীক খেতাব পেয়েছেন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Ouderland was born in Amsterdam, the Netherlands, in 1917. In 1970 he came to Dhaka as an executive of the Bata Shoe Company at Tongi. When the war began in 1971, he secretly helped the freedom fighters of Sector 2. He gave them money, shelter and information, trained guerrillas, and sent photos of Pakistani army atrocities to the foreign press. For this, the Bangladesh government gave him the **Bir Protik** award. He was an Australian citizen, so the answer is Australia. He died in Perth, Australia, in 2001.
+   ওডারল্যান্ডের জন্ম ১৯১৭ সালে নেদারল্যান্ডসের আমস্টারডামে। ১৯৭০ সালে তিনি টঙ্গীতে বাটা স্যু কোম্পানির নির্বাহী হিসেবে ঢাকায় আসেন। ১৯৭১ সালে যুদ্ধ শুরু হলে তিনি গোপনে ২ নম্বর সেক্টরের মুক্তিযোদ্ধাদের সহায়তা করেন। তিনি তাঁদের অর্থ, আশ্রয় ও তথ্য দিতেন, গেরিলাদের প্রশিক্ষণ দিতেন এবং পাকিস্তানি সেনাবাহিনীর নৃশংসতার ছবি বিদেশি সংবাদমাধ্যমে পাঠাতেন। এর জন্য বাংলাদেশ সরকার তাঁকে **বীর প্রতীক** খেতাব দেয়। তিনি ছিলেন অস্ট্রেলীয় নাগরিক, তাই উত্তর অস্ট্রেলিয়া। ২০০১ সালে অস্ট্রেলিয়ার পার্থে তিনি মারা যান।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **India:** many Indians helped, but none received Bir Protik.
-   - **United Kingdom:** not his citizenship.
-   - **Japan:** not his citizenship.
+   - **ভারত:** বহু ভারতীয় সহায়তা করেছেন, তবে কেউ বীর প্রতীক পাননি।
+   - **যুক্তরাজ্য:** এটি তাঁর নাগরিকত্ব নয়।
+   - **জাপান:** এটিও তাঁর নাগরিকত্ব নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Bir Protik is the **4th** (lowest) gallantry award; total recipients **426**.
-   - Ouderland's birthplace: Amsterdam (Netherlands); citizenship: Australia; employer in Dhaka: Bata.
-   - Do not confuse with the *Friends of Liberation War Honour*, a separate honour given to many foreigners in 2012-2013.
+   - বীর প্রতীক **৪র্থ** (সর্বনিম্ন) বীরত্বসূচক খেতাব; মোট খেতাবপ্রাপ্ত **৪২৬** জন।
+   - ওডারল্যান্ডের জন্মস্থান: আমস্টারডাম (নেদারল্যান্ডস); নাগরিকত্ব: অস্ট্রেলিয়া; ঢাকায় কর্মস্থল: বাটা।
+   - গুলিয়ে ফেলবেন না *মুক্তিযুদ্ধ মৈত্রী সম্মাননার* সঙ্গে, যা ২০১২-২০১৩ সালে বহু বিদেশিকে দেওয়া আলাদা একটি সম্মাননা।
 
    </blockquote>
    </details>
