@@ -751,28 +751,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 8.** Each goat has 2 legs more than "twice its head". Ducks have exactly twice their heads. So the extra 16 legs come only from goats: 16 ÷ 2 = 8 goats.
+   **সঠিক উত্তর: (খ) ৮।** প্রতিটি ছাগলের পা “তার মাথার দ্বিগুণের” চেয়ে ২টি বেশি। হাঁসের পা ঠিক তার মাথার দ্বিগুণ। তাই অতিরিক্ত ১৬টি পা আসে কেবল ছাগল থেকেই: ১৬ ÷ ২ = ৮টি ছাগল।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Let D = number of ducks, G = number of goats.
-   - Step 2: Heads = D + G (one head each). Legs = 2D + 4G (duck 2 legs, goat 4 legs).
-   - Step 3: Legs = 2 × heads + 16 → 2D + 4G = 2(D + G) + 16.
-   - Step 4: 2D + 4G = 2D + 2G + 16 → 2G = 16 → G = **8**.
+   - ধাপ ১: ধরুন D = হাঁসের সংখ্যা, G = ছাগলের সংখ্যা।
+   - ধাপ ২: মাথা = D + G (প্রত্যেকের একটি করে মাথা)। পা = 2D + 4G (হাঁসের ২ পা, ছাগলের ৪ পা)।
+   - ধাপ ৩: পা = ২ × মাথা + ১৬ → 2D + 4G = 2(D + G) + ১৬।
+   - ধাপ ৪: 2D + 4G = 2D + 2G + ১৬ → 2G = ১৬ → G = **৮**।
 
-   Notice that D cancels. The number of ducks can be anything; the goats are always 8.
+   লক্ষ করুন, D কাটাকাটি হয়ে যায়। হাঁসের সংখ্যা যা-ই হোক না কেন, ছাগল সবসময় ৮টি।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 4: 4 goats give only 4 × 2 = 8 extra legs, not 16.
-   - (গ) 12 and (ঘ) 16: they give 24 and 32 extra legs.
+   - (ক) ৪: ৪টি ছাগল দেয় মাত্র ৪ × ২ = ৮টি অতিরিক্ত পা, ১৬টি নয়।
+   - (গ) ১২ ও (ঘ) ১৬: এগুলো দেয় যথাক্রমে ২৪ ও ৩২টি অতিরিক্ত পা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Heads-and-legs trick: if every animal had 2 legs, legs = 2 × heads. Each 4-legged animal adds 2 extra legs.
-   - Number of 4-legged animals = (total legs − 2 × heads) ÷ 2.
-   - Example: 50 heads and 140 legs → (140 − 100) ÷ 2 = 20 four-legged animals, 30 two-legged ones.
-   - If the question says "legs exceed twice the heads by k", the 4-legged count is k/2.
+   - মাথা-ও-পায়ের কৌশল: সব প্রাণীর ২টি করে পা হলে পা = ২ × মাথা। প্রতিটি চার-পেয়ে প্রাণী ২টি করে অতিরিক্ত পা যোগ করে।
+   - চার-পেয়ে প্রাণীর সংখ্যা = (মোট পা − ২ × মাথা) ÷ ২।
+   - উদাহরণ: ৫০টি মাথা ও ১৪০টি পা → (১৪০ − ১০০) ÷ ২ = ২০টি চার-পেয়ে, ৩০টি দুই-পেয়ে প্রাণী।
+   - প্রশ্নে “পায়ের সংখ্যা মাথার দ্বিগুণের চেয়ে k বেশি” বললে চার-পেয়ের সংখ্যা k/২।
 
    </blockquote>
    </details>
@@ -789,27 +789,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 4.** 4xy = (x + y)² − (x − y)² = 25 − 9 = 16, so xy = 4.
+   **সঠিক উত্তর: (a) ৪।** 4xy = (x + y)² − (x − y)² = ২৫ − ৯ = ১৬, তাই xy = ৪।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Use the identity (x + y)² − (x − y)² = 4xy.
-   - Step 2: 5² − 3² = 25 − 9 = 16.
-   - Step 3: 4xy = 16 → xy = **4**.
-   - Direct check: add the equations: 2x = 8 → x = 4; then y = 1. So xy = 4 × 1 = 4.
+   - ধাপ ১: (x + y)² − (x − y)² = 4xy সূত্রটি ব্যবহার করুন।
+   - ধাপ ২: 5² − 3² = ২৫ − ৯ = ১৬।
+   - ধাপ ৩: 4xy = ১৬ → xy = **৪**।
+   - সরাসরি যাচাই: সমীকরণ দুটি যোগ করুন: 2x = ৮ → x = ৪; তখন y = ১। তাই xy = ৪ × ১ = ৪।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 3: this is x − y, not xy.
-   - (c) 15: this is (x + y) × (x − y) = x² − y², not xy.
-   - (d) 16: this is 4xy; you must still divide by 4.
+   - (b) ৩: এটি x − y, xy নয়।
+   - (c) ১৫: এটি (x + y) × (x − y) = x² − y², xy নয়।
+   - (d) ১৬: এটি 4xy; এখনো ৪ দিয়ে ভাগ করা বাকি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - (x + y)² − (x − y)² = 4xy.
-   - (x + y)(x − y) = x² − y² (here 15 — a common trap option).
-   - From x + y = S and x − y = D: x = (S + D)/2, y = (S − D)/2.
-   - Shortcut: xy = (S² − D²)/4.
+   - (x + y)² − (x − y)² = 4xy।
+   - (x + y)(x − y) = x² − y² (এখানে ১৫ — প্রচলিত একটি ফাঁদ-অপশন)।
+   - x + y = S ও x − y = D হলে: x = (S + D)/2, y = (S − D)/2।
+   - সংক্ষিপ্ত কৌশল: xy = (S² − D²)/৪।
 
    </blockquote>
    </details>
@@ -826,34 +826,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2.** 32 = 2⁵, so 2^(x+3) = 2⁵. With the same base, the powers must be equal: x + 3 = 5, so x = 2.
+   **সঠিক উত্তর: (a) ২।** ৩২ = 2⁵, তাই 2^(x+3) = 2⁵। ভিত্তি একই হলে ঘাতও সমান হতে হবে: x + 3 = 5, অর্থাৎ x = ২।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Write 32 as a power of 2: 32 = 2 × 2 × 2 × 2 × 2 = 2⁵.
-   - Step 2: 2^(x+3) = 2⁵.
-   - Step 3: Same base on both sides → equal exponents (powers): x + 3 = 5.
-   - Step 4: x = **2**.
-   - Check: 2^(2+3) = 2⁵ = 32. Correct.
+   - ধাপ ১: ৩২-কে ২-এর ঘাত আকারে লিখুন: ৩২ = ২ × ২ × ২ × ২ × ২ = 2⁵।
+   - ধাপ ২: 2^(x+3) = 2⁵।
+   - ধাপ ৩: উভয় পক্ষের ভিত্তি একই → ঘাতও সমান: x + 3 = 5।
+   - ধাপ ৪: x = **২**।
+   - যাচাই: 2^(2+3) = 2⁵ = ৩২। সঠিক।
 
-   An *exponential equation* is one where the unknown is in the power. The standard way to solve it is to write both sides with the same base, then compare the powers.
+   *সূচকীয় সমীকরণ* হলো এমন সমীকরণ, যেখানে অজানা রাশিটি ঘাতে থাকে। এটি সমাধানের প্রচলিত উপায় হলো উভয় পক্ষকে একই ভিত্তিতে লেখা, তারপর ঘাত মিলিয়ে দেওয়া।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 3: 2^(6) = 64, not 32.
-   - (c) 4: 2^(7) = 128.
-   - (d) 5: this is the full power x + 3; you forgot to subtract 3.
+   - (b) ৩: 2⁶ = ৬৪, ৩২ নয়।
+   - (c) ৪: 2⁷ = ১২৮।
+   - (d) ৫: এটি পুরো ঘাত x + 3; ৩ বিয়োগ করতে ভুলে গেছেন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rule | Formula |
+   | নিয়ম | সূত্র |
    |---|---|
-   | Same base, equal values | aᵐ = aⁿ ⇒ m = n (a > 0, a ≠ 1) |
-   | Product | aᵐ × aⁿ = aᵐ⁺ⁿ |
-   | Power of power | (aᵐ)ⁿ = aᵐⁿ |
-   | Zero power | a⁰ = 1 |
+   | একই ভিত্তি, সমান মান | aᵐ = aⁿ ⇒ m = n (a > 0, a ≠ 1) |
+   | গুণ | aᵐ × aⁿ = aᵐ⁺ⁿ |
+   | ঘাতের ঘাত | (aᵐ)ⁿ = aᵐⁿ |
+   | শূন্য ঘাত | a⁰ = 1 |
 
-   - Powers of 2 to know: 2⁵ = 32, 2⁶ = 64, 2⁷ = 128, 2⁸ = 256, 2¹⁰ = 1024.
+   - ২-এর যে ঘাতগুলো জানা দরকার: 2⁵ = ৩২, 2⁶ = ৬৪, 2⁷ = ১২৮, 2⁸ = ২৫৬, 2¹⁰ = ১০২৪।
 
    </blockquote>
    </details>
@@ -870,27 +870,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 80.** x² + y² = (x + y)² − 2xy = 12² − 2 × 32 = 144 − 64 = 80.
+   **সঠিক উত্তর: (a) ৮০।** x² + y² = (x + y)² − 2xy = ১২² − ২ × ৩২ = ১৪৪ − ৬৪ = ৮০।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Start from (x + y)² = x² + 2xy + y².
-   - Step 2: Rearrange: x² + y² = (x + y)² − 2xy.
-   - Step 3: Put in the values: 144 − 64 = **80**.
-   - Check: x = 8, y = 4 → 8 + 4 = 12, 8 × 4 = 32, 64 + 16 = 80. Correct.
+   - ধাপ ১: শুরু করুন (x + y)² = x² + 2xy + y² থেকে।
+   - ধাপ ২: সাজিয়ে নিন: x² + y² = (x + y)² − 2xy।
+   - ধাপ ৩: মান বসান: ১৪৪ − ৬৪ = **৮০**।
+   - যাচাই: x = ৮, y = ৪ → ৮ + ৪ = ১২, ৮ × ৪ = ৩২, ৬৪ + ১৬ = ৮০। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 100: no correct step gives 100; it does not match (x + y)² − 2xy.
-   - (c) 144: this is (x + y)², before subtracting 2xy.
-   - (d) 64: this is 2xy, the part you subtract.
+   - (b) ১০০: সঠিক কোনো ধাপেই ১০০ আসে না; এটি (x + y)² − 2xy-এর সঙ্গে মেলে না।
+   - (c) ১৪৪: এটি (x + y)², 2xy বিয়োগ করার আগের মান।
+   - (d) ৬৪: এটি 2xy, অর্থাৎ যে অংশটি বিয়োগ করতে হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - x² + y² = (x + y)² − 2xy = (x − y)² + 2xy.
-   - (x − y)² = (x + y)² − 4xy → here 144 − 128 = 16, so x − y = 4.
-   - x³ + y³ = (x + y)³ − 3xy(x + y) → here 1728 − 1152 = 576.
-   - Trap options are usually (x + y)² and 2xy themselves.
+   - x² + y² = (x + y)² − 2xy = (x − y)² + 2xy।
+   - (x − y)² = (x + y)² − 4xy → এখানে ১৪৪ − ১২৮ = ১৬, তাই x − y = ৪।
+   - x³ + y³ = (x + y)³ − 3xy(x + y) → এখানে ১৭২৮ − ১১৫২ = ৫৭৬।
+   - ফাঁদ-অপশন সাধারণত (x + y)² ও 2xy নিজেরাই।
 
    </blockquote>
    </details>
@@ -901,25 +901,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: width = 20 metres.** The cost is proportional to the area. The length stays 20 m, so the cost is proportional to the width: 7500 : 6000 = w : (w − 4), which gives w = 20 m.
+   **সঠিক উত্তর: প্রস্থ = ২০ মিটার।** খরচ ক্ষেত্রফলের সমানুপাতিক। দৈর্ঘ্য ২০ মিটারই থাকছে, তাই খরচ প্রস্থের সমানুপাতিক: ৭৫০০ : ৬০০০ = w : (w − ৪), যা থেকে পাই w = ২০ মিটার।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Let the width be w metres. Area = 20 × w square metres.
-   - Step 2: The carpet rate (cost per square metre) is the same in both cases.
-   - Step 3: Rate = 7500 / (20w) = 6000 / (20(w − 4)).
-   - Step 4: Cancel 20: 7500 / w = 6000 / (w − 4).
-   - Step 5: Cross-multiply: 7500(w − 4) = 6000w → 7500w − 30000 = 6000w → 1500w = 30000 → w = **20**.
-   - Check: area 20 × 20 = 400 m², rate 7500 ÷ 400 = 18.75 tk/m². New area 20 × 16 = 320 m², cost 320 × 18.75 = 6000 tk. Correct.
+   - ধাপ ১: ধরুন প্রস্থ w মিটার। ক্ষেত্রফল = ২০ × w বর্গমিটার।
+   - ধাপ ২: কার্পেটের দর (প্রতি বর্গমিটারের খরচ) দুই ক্ষেত্রেই সমান।
+   - ধাপ ৩: দর = ৭৫০০ / (২০w) = ৬০০০ / (২০(w − ৪))।
+   - ধাপ ৪: ২০ কাটাকাটি করুন: ৭৫০০ / w = ৬০০০ / (w − ৪)।
+   - ধাপ ৫: আড়াআড়ি গুণ করুন: ৭৫০০(w − ৪) = ৬০০০w → ৭৫০০w − ৩০০০০ = ৬০০০w → ১৫০০w = ৩০০০০ → w = **২০**।
+   - যাচাই: ক্ষেত্রফল ২০ × ২০ = ৪০০ বর্গমিটার, দর ৭৫০০ ÷ ৪০০ = ১৮.৭৫ টাকা/বর্গমিটার। নতুন ক্ষেত্রফল ২০ × ১৬ = ৩২০ বর্গমিটার, খরচ ৩২০ × ১৮.৭৫ = ৬০০০ টাকা। সঠিক।
 
-   Faster way: reducing the width by 4 m reduces the cost by 7500 − 6000 = 1500 tk. So 4 m of width costs 1500 tk, and 1 m of width costs 375 tk. The full width then costs 7500 ÷ 375 = 20 m.
+   দ্রুত উপায়: প্রস্থ ৪ মিটার কমালে খরচ কমে ৭৫০০ − ৬০০০ = ১৫০০ টাকা। অর্থাৎ ৪ মিটার প্রস্থের খরচ ১৫০০ টাকা, তাই ১ মিটার প্রস্থের খরচ ৩৭৫ টাকা। তাহলে পুরো প্রস্থ = ৭৫০০ ÷ ৩৭৫ = ২০ মিটার।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Total cost = area × rate per square metre.
-   - If one side is fixed, cost changes in the same ratio as the other side.
-   - Cost of the removed strip ÷ width of the strip = cost per metre of width.
-   - Area of a rectangle = length × width; perimeter = 2(length + width).
+   - মোট খরচ = ক্ষেত্রফল × প্রতি বর্গমিটারের দর।
+   - একটি বাহু অপরিবর্তিত থাকলে খরচ অন্য বাহুর সঙ্গে একই অনুপাতে বদলায়।
+   - বাদ দেওয়া অংশের খরচ ÷ সেই অংশের প্রস্থ = প্রতি মিটার প্রস্থের খরচ।
+   - আয়তক্ষেত্রের ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ; পরিসীমা = ২(দৈর্ঘ্য + প্রস্থ)।
 
    </blockquote>
    </details>
@@ -936,28 +936,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) ০.২ × ০.২.** The expression is a² + a·X + b² with a = 11.98 and b = 0.02. It is a perfect square when the middle term is 2ab, so X = 2 × 0.02 = 0.04 = 0.2 × 0.2.
+   **সঠিক উত্তর: (ঘ) ০.২ × ০.২।** রাশিটি হলো a² + a·X + b², যেখানে a = ১১.৯৮ এবং b = ০.০২। মধ্যপদ 2ab হলেই এটি পূর্ণবর্গ হয়, তাই X = ২ × ০.০২ = ০.০৪ = ০.২ × ০.২।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Compare with (a + b)² = a² + 2ab + b².
-   - Step 2: a = 11.98 and b = 0.02. The middle term must be 2 × 11.98 × 0.02 = 11.98 × 0.04.
-   - Step 3: The given middle term is 11.98 × X. So X = **0.04**.
-   - Step 4: 0.04 = 0.2 × 0.2, which is option ঘ.
-   - Check: the expression becomes (11.98 + 0.02)² = 12² = 144.
+   - ধাপ ১: (a + b)² = a² + 2ab + b²-এর সঙ্গে মিলিয়ে দেখুন।
+   - ধাপ ২: a = ১১.৯৮ এবং b = ০.০২। মধ্যপদ হতে হবে ২ × ১১.৯৮ × ০.০২ = ১১.৯৮ × ০.০৪।
+   - ধাপ ৩: প্রদত্ত মধ্যপদ হলো ১১.৯৮ × X। তাই X = **০.০৪**।
+   - ধাপ ৪: ০.০৪ = ০.২ × ০.২, অর্থাৎ ঘ অপশন।
+   - যাচাই: রাশিটি দাঁড়ায় (১১.৯৮ + ০.০২)² = ১২² = ১৪৪।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ০.২: 11.98 × 0.2 is ten times too big for the middle term.
-   - (খ) ১/০.২ = 5: far too big.
-   - (গ) ০.২/১ = 0.2: same as option ক.
+   - (ক) ০.২: ১১.৯৮ × ০.২ মধ্যপদের জন্য দশ গুণ বেশি।
+   - (খ) ১/০.২ = ৫: অনেক বেশি।
+   - (গ) ০.২/১ = ০.২: ক অপশনের মতোই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - (a + b)² = a² + 2ab + b² — the middle term is always 2 × first × second.
-   - When numbers like 11.98 and 0.02 appear together, look for a round total (11.98 + 0.02 = 12).
-   - Similar trick: 7.5 × 7.5 + 2.5 × 2.5 + 2 × 7.5 × 2.5 = (7.5 + 2.5)² = 100.
-   - a² − 2ab + b² = (a − b)²; a² − b² = (a + b)(a − b).
+   - (a + b)² = a² + 2ab + b² — মধ্যপদ সবসময় ২ × প্রথম × দ্বিতীয়।
+   - ১১.৯৮ ও ০.০২-এর মতো সংখ্যা একসঙ্গে দেখলে গোল সংখ্যার যোগফল খুঁজুন (১১.৯৮ + ০.০২ = ১২)।
+   - অনুরূপ কৌশল: ৭.৫ × ৭.৫ + ২.৫ × ২.৫ + ২ × ৭.৫ × ২.৫ = (৭.৫ + ২.৫)² = ১০০।
+   - a² − 2ab + b² = (a − b)²; a² − b² = (a + b)(a − b)।
 
    </blockquote>
    </details>
