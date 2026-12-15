@@ -10695,19 +10695,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Belgium.** Waterloo is a town in present-day **Belgium**, a little south of the capital Brussels.
+   **সঠিক উত্তর: (ক) বেলজিয়াম।** ওয়াটারলু বর্তমান **বেলজিয়ামের** একটি শহর, রাজধানী ব্রাসেলস থেকে কিছুটা দক্ষিণে।
 
-   Waterloo is famous for the **Battle of Waterloo**, fought on **18 June 1815**. There, the French emperor **Napoleon Bonaparte** was finally defeated by a British-led allied army under the **Duke of Wellington** and a Prussian army under **Blücher**. After this defeat Napoleon gave up power for the last time and was sent into exile on the island of Saint Helena, where he died in 1821. The battle ended the long Napoleonic Wars. In everyday English, "to meet one's Waterloo" means to suffer a final, decisive defeat.
+   ওয়াটারলু বিখ্যাত **ওয়াটারলুর যুদ্ধের** জন্য, যা সংঘটিত হয় **১৮১৫ সালের ১৮ জুন**। সেখানে ফরাসি সম্রাট **নেপোলিয়ন বোনাপার্ট** চূড়ান্তভাবে পরাজিত হন **ডিউক অব ওয়েলিংটনের** নেতৃত্বাধীন ব্রিটিশ-প্রধান মিত্রবাহিনী ও **ব্লুখারের** নেতৃত্বাধীন প্রুশীয় বাহিনীর কাছে। এই পরাজয়ের পর নেপোলিয়ন শেষবারের মতো ক্ষমতা ছাড়েন এবং সেন্ট হেলেনা দ্বীপে নির্বাসিত হন, যেখানে ১৮২১ সালে তিনি মারা যান। এই যুদ্ধেই দীর্ঘ নেপোলিয়নীয় যুদ্ধের অবসান ঘটে। প্রাত্যহিক ইংরেজিতে “to meet one's Waterloo” মানে চূড়ান্ত, নিষ্পত্তিমূলক পরাজয় বরণ করা।
 
-   **Why the other options are wrong:**
-   - (খ) England — London has a famous **Waterloo railway station** named after the battle, but the battlefield is not in England.
-   - (গ) Italy — Napoleon's first exile island, Elba, is Italian, but Waterloo is not.
-   - (ঘ) Russia — the site of Napoleon's failed 1812 invasion, not Waterloo.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ইংল্যান্ড — লন্ডনে এই যুদ্ধের নামে বিখ্যাত **ওয়াটারলু রেলস্টেশন** আছে, তবে যুদ্ধক্ষেত্রটি ইংল্যান্ডে নয়।
+   - (গ) ইতালি — নেপোলিয়নের প্রথম নির্বাসনের দ্বীপ এলবা ইতালীয়, কিন্তু ওয়াটারলু নয়।
+   - (ঘ) রাশিয়া — ১৮১২ সালে নেপোলিয়নের ব্যর্থ অভিযানের স্থান, ওয়াটারলু নয়।
 
-   **Remember for the exam:**
-   - Battle of Waterloo: 18 June 1815, near Brussels, Belgium.
-   - Winners: Duke of Wellington (Britain) and Blücher (Prussia).
-   - Napoleon's exiles: Elba (1814), Saint Helena (1815–1821).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ওয়াটারলুর যুদ্ধ: ১৮ জুন ১৮১৫, ব্রাসেলসের কাছে, বেলজিয়াম।
+   - বিজয়ী: ডিউক অব ওয়েলিংটন (ব্রিটেন) ও ব্লুখার (প্রুশিয়া)।
+   - নেপোলিয়নের নির্বাসন: এলবা (১৮১৪), সেন্ট হেলেনা (১৮১৫-১৮২১)।
 
    </blockquote>
    </details>
@@ -10724,25 +10724,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Kuril Islands.** Japan and Russia dispute the four southernmost islands of the **Kuril chain**, which Japan calls the **Northern Territories** and Russia calls the **Southern Kurils**.
+   **সঠিক উত্তর: (ক) কুরিল দ্বীপপুঞ্জ।** জাপান ও রাশিয়ার বিরোধ **কুরিল শৃঙ্খলের** সবচেয়ে দক্ষিণের চারটি দ্বীপ নিয়ে, যেগুলোকে জাপান বলে **উত্তরাঞ্চলীয় ভূখণ্ড** আর রাশিয়া বলে **দক্ষিণ কুরিল**।
 
-   The Kuril Islands are a chain of volcanic islands stretching from Japan's northern island Hokkaido to Russia's Kamchatka Peninsula. The four disputed islands are **Etorofu (Iturup), Kunashiri (Kunashir), Shikotan and the Habomai group**. Soviet forces occupied them at the end of World War II in August–September 1945, and Russia still controls them. Japan says they are Japanese land that is illegally occupied. Because of this dispute, **Japan and Russia have never signed a peace treaty** to formally end World War II.
+   কুরিল দ্বীপপুঞ্জ হলো আগ্নেয় দ্বীপের একটি শৃঙ্খল, যা জাপানের উত্তরের দ্বীপ হোক্কাইদো থেকে রাশিয়ার কামচাটকা উপদ্বীপ পর্যন্ত বিস্তৃত। বিরোধপূর্ণ চারটি দ্বীপ হলো **এতোরোফু (ইতুরুপ), কুনাশিরি (কুনাশির), শিকোতান ও হাবোমাই দলভুক্ত দ্বীপগুলো**। দ্বিতীয় বিশ্বযুদ্ধের শেষে ১৯৪৫ সালের আগস্ট-সেপ্টেম্বরে সোভিয়েত বাহিনী এগুলো দখল করে, আর রাশিয়া এখনো সেগুলো নিয়ন্ত্রণ করে। জাপান বলে, এগুলো জাপানি ভূখণ্ড এবং অবৈধভাবে দখল করা। এই বিরোধের কারণেই **জাপান ও রাশিয়া দ্বিতীয় বিশ্বযুদ্ধের আনুষ্ঠানিক অবসান ঘটাতে আজও কোনো শান্তিচুক্তি স্বাক্ষর করেনি**।
 
-   **Why the other options are wrong:**
-   - (খ) Great Barrier Island — an island of New Zealand; not disputed by Japan and Russia.
-   - (গ) Marshall Islands — an independent Pacific island country.
-   - (ঘ) Diego Garcia — an island in the Chagos Archipelago (Indian Ocean), disputed between the UK and Mauritius and home to a US military base.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) গ্রেট ব্যারিয়ার আইল্যান্ড — নিউজিল্যান্ডের একটি দ্বীপ; জাপান-রাশিয়ার বিরোধে নেই।
+   - (গ) মার্শাল দ্বীপপুঞ্জ — প্রশান্ত মহাসাগরের একটি স্বাধীন দ্বীপরাষ্ট্র।
+   - (ঘ) দিয়েগো গার্সিয়া — ভারত মহাসাগরের চাগোস দ্বীপপুঞ্জের একটি দ্বীপ, যা নিয়ে যুক্তরাজ্য ও মরিশাসের বিরোধ এবং যেখানে একটি মার্কিন সামরিক ঘাঁটি আছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Disputed islands | Countries |
+   | বিরোধপূর্ণ দ্বীপ | সংশ্লিষ্ট দেশ |
    |---|---|
-   | Kuril Islands / Northern Territories | Japan – Russia |
-   | Senkaku (Diaoyu) Islands | Japan – China |
-   | Dokdo (Takeshima) | South Korea – Japan |
-   | Spratly Islands | China, Vietnam, Philippines, Malaysia and others |
-   | Falkland (Malvinas) Islands | UK – Argentina |
-   | Chagos Archipelago (Diego Garcia) | UK – Mauritius |
+   | কুরিল দ্বীপপুঞ্জ / উত্তরাঞ্চলীয় ভূখণ্ড | জাপান – রাশিয়া |
+   | সেনকাকু (দিয়াওইউ) দ্বীপপুঞ্জ | জাপান – চীন |
+   | ডোকডো (তাকেশিমা) | দক্ষিণ কোরিয়া – জাপান |
+   | স্প্র্যাটলি দ্বীপপুঞ্জ | চীন, ভিয়েতনাম, ফিলিপাইন, মালয়েশিয়াসহ অন্যান্য |
+   | ফকল্যান্ড (মালভিনাস) দ্বীপপুঞ্জ | যুক্তরাজ্য – আর্জেন্টিনা |
+   | চাগোস দ্বীপপুঞ্জ (দিয়েগো গার্সিয়া) | যুক্তরাজ্য – মরিশাস |
 
    </blockquote>
    </details>
@@ -10759,18 +10759,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Napoleon.** The famous line "Impossible is a word to be found only in the dictionary of fools" is popularly credited to Napoleon Bonaparte, the French general and emperor.
+   **সঠিক উত্তর: (খ) নেপোলিয়ন।** “অসম্ভব শব্দটি কেবল নির্বোধদের অভিধানেই পাওয়া যায়”— বিখ্যাত এই উক্তিটি জনপ্রিয়ভাবে ফরাসি সেনাপতি ও সম্রাট নেপোলিয়ন বোনাপার্টের বলে ধরা হয়।
 
-   Napoleon was known for bold military campaigns and a strong belief that will and planning could beat any obstacle. When his officers called a plan impossible, he is said to have answered with this line. Quote books and exam guides all give it to him. Note that historians have not found the exact wording in his own writings, so it is a popular attribution, but for exams the answer is always Napoleon.
+   নেপোলিয়ন পরিচিত ছিলেন দুঃসাহসী সামরিক অভিযান এবং এই দৃঢ় বিশ্বাসের জন্য যে, ইচ্ছাশক্তি ও পরিকল্পনা দিয়ে যেকোনো বাধা জয় করা যায়। তাঁর কর্মকর্তারা যখন কোনো পরিকল্পনাকে অসম্ভব বলতেন, তখন তিনি নাকি এই কথাটি বলতেন। উদ্ধৃতি-সংকলন ও পরীক্ষার গাইড— সবই উক্তিটি তাঁর নামে দেয়। লক্ষণীয়, ঐতিহাসিকেরা তাঁর নিজের লেখায় হুবহু এই বাক্য খুঁজে পাননি, তাই এটি একটি জনপ্রিয় আরোপ; তবে পরীক্ষার উত্তর সবসময় নেপোলিয়নই।
 
-   - **(ক) Plato** — a Greek philosopher who wrote *The Republic*; this quote is not his.
-   - **(গ) Che Guevara** — an Argentine-born revolutionary of the Cuban Revolution; not his line.
-   - **(ঘ) Einstein** — a physicist known for the theory of relativity; not his line.
+   - **(ক) প্লেটো** — গ্রিক দার্শনিক, যিনি *দ্য রিপাবলিক* লিখেছেন; উক্তিটি তাঁর নয়।
+   - **(গ) চে গেভারা** — কিউবান বিপ্লবের আর্জেন্টিনায় জন্ম নেওয়া বিপ্লবী; এটি তাঁর উক্তি নয়।
+   - **(ঘ) আইনস্টাইন** — আপেক্ষিকতার তত্ত্বের জন্য পরিচিত পদার্থবিদ; এটি তাঁর উক্তি নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Napoleon Bonaparte was a French military leader who became Emperor of the French.
-   - The quote is often shortened to "Impossible is a word found only in a fool's dictionary."
+   - নেপোলিয়ন বোনাপার্ট ছিলেন ফরাসি সামরিক নেতা, যিনি ফরাসিদের সম্রাট হন।
+   - উক্তিটি প্রায়ই সংক্ষেপে বলা হয়: “অসম্ভব শব্দটি কেবল নির্বোধের অভিধানেই মেলে।”
 
    </blockquote>
    </details>
@@ -10788,24 +10788,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Indus (সিন্ধু).** Mohenjo-daro was one of the largest cities of the Indus Valley Civilisation, also called the Harappan Civilisation.
+   **সঠিক উত্তর: (খ) সিন্ধু।** মহেঞ্জোদারো ছিল সিন্ধু সভ্যতার— যাকে হরপ্পা সভ্যতাও বলা হয়— অন্যতম বৃহত্তম নগর।
 
-   The Indus Valley Civilisation was a Bronze Age civilisation that grew along the Indus River in what is now Pakistan and north-west India. Mohenjo-daro lies in Larkana District, Sindh province, Pakistan, on the west bank of the Indus. It was built around 2500 BCE and is famous for its planned streets, brick houses, drains and the "Great Bath".
+   সিন্ধু সভ্যতা ছিল ব্রোঞ্জ যুগের এক সভ্যতা, যা গড়ে উঠেছিল সিন্ধু নদের ধারে, বর্তমান পাকিস্তান ও উত্তর-পশ্চিম ভারতে। মহেঞ্জোদারো অবস্থিত পাকিস্তানের সিন্ধু প্রদেশের লারকানা জেলায়, সিন্ধু নদের পশ্চিম তীরে। এটি গড়ে ওঠে প্রায় খ্রিষ্টপূর্ব ২৫০০ অব্দে এবং বিখ্যাত এর পরিকল্পিত রাস্তা, ইটের বাড়ি, নর্দমা এবং “গ্রেট বাথ”-এর জন্য।
 
-   - **(ক) Roman** — the Roman civilisation was in Italy and the Mediterranean, much later.
-   - **(গ) Greek** — Greek civilisation was in Greece and the Aegean Sea area.
-   - **(ঘ) Afghanistan** — this is a country, not a civilisation.
+   - **(ক) রোমান** — রোমান সভ্যতা ছিল ইতালি ও ভূমধ্যসাগরীয় অঞ্চলে, অনেক পরে।
+   - **(গ) গ্রিক** — গ্রিক সভ্যতা ছিল গ্রিস ও এজিয়ান সাগর অঞ্চলে।
+   - **(ঘ) আফগানিস্তান** — এটি একটি দেশ, কোনো সভ্যতা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Civilisation | Indus Valley (Harappan) Civilisation |
-   | Location | Larkana, Sindh, Pakistan |
-   | Built | about 2500 BCE |
-   | First visited for excavation | R. D. Banerji, 1919–1920 |
-   | UNESCO World Heritage Site | 1980 |
-   | Other key sites | Harappa, Lothal, Dholavira, Kalibangan |
+   | সভ্যতা | সিন্ধু (হরপ্পা) সভ্যতা |
+   | অবস্থান | লারকানা, সিন্ধু, পাকিস্তান |
+   | নির্মাণকাল | প্রায় খ্রিষ্টপূর্ব ২৫০০ অব্দ |
+   | খননের জন্য প্রথম পরিদর্শন | আর. ডি. ব্যানার্জি, ১৯১৯-১৯২০ |
+   | ইউনেস্কো বিশ্ব ঐতিহ্য | ১৯৮০ |
+   | অন্যান্য গুরুত্বপূর্ণ স্থান | হরপ্পা, লোথাল, ধোলাভিরা, কালিবঙ্গান |
 
    </blockquote>
    </details>
@@ -10822,23 +10822,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Indus (সিন্ধু).** Harappa and Mohenjo-daro were both major cities of the Indus Valley Civilisation, which is also called the Harappan Civilisation after Harappa.
+   **সঠিক উত্তর: (খ) সিন্ধু।** হরপ্পা ও মহেঞ্জোদারো— দুটিই ছিল সিন্ধু সভ্যতার প্রধান নগর, আর হরপ্পার নামেই এই সভ্যতাকে হরপ্পা সভ্যতাও বলা হয়।
 
-   A *civilisation* is a large, organised society with cities, trade and writing. The Indus Valley Civilisation grew along the Indus River and its branches in present-day Pakistan and north-west India. Its mature phase was roughly 2600–1900 BCE. Its cities had planned street grids, baked-brick houses and covered drains. Harappa was the first site to be dug, so the whole civilisation is often named after it.
+   *সভ্যতা* হলো নগর, বাণিজ্য ও লিপিসহ বড় ও সুসংগঠিত এক সমাজ। সিন্ধু সভ্যতা গড়ে ওঠে বর্তমান পাকিস্তান ও উত্তর-পশ্চিম ভারতে সিন্ধু নদ ও এর শাখাগুলোর ধারে। এর পরিণত পর্ব মোটামুটি খ্রিষ্টপূর্ব ২৬০০-১৯০০ অব্দ। এর নগরগুলোতে ছিল পরিকল্পিত রাস্তার ছক, পোড়া ইটের বাড়ি ও ঢাকা নর্দমা। হরপ্পাতেই প্রথম খননকাজ হয়, তাই পুরো সভ্যতাকে প্রায়ই এর নামেই ডাকা হয়।
 
-   ![Map of the Indus Valley Civilisation in its mature phase, showing Harappa on the Ravi river, Mohenjo-daro on the Indus, and other sites such as Lothal, Dholavira and Kalibangan](images/gk-indus-valley-civilisation-sites-map.png)
-   *Figure: Indus Valley Civilisation, mature phase, with its main cities. Source: Wikimedia Commons.*
+   ![পরিণত পর্বের সিন্ধু সভ্যতার মানচিত্র, যেখানে রাভি নদীর তীরে হরপ্পা, সিন্ধু নদের তীরে মহেঞ্জোদারো এবং লোথাল, ধোলাভিরা ও কালিবঙ্গানের মতো অন্যান্য স্থান দেখানো হয়েছে](images/gk-indus-valley-civilisation-sites-map.png)
+   *চিত্র: সিন্ধু সভ্যতা, পরিণত পর্ব, প্রধান নগরগুলোসহ। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   - **(ক) Roman** — Roman civilisation was centred on Rome, Italy.
-   - **(গ) Greek** — Greek civilisation was centred on Greece.
-   - **(ঘ) Afghanistan** — a modern country, not a civilisation.
+   - **(ক) রোমান** — রোমান সভ্যতার কেন্দ্র ছিল ইতালির রোম।
+   - **(গ) গ্রিক** — গ্রিক সভ্যতার কেন্দ্র ছিল গ্রিস।
+   - **(ঘ) আফগানিস্তান** — একটি আধুনিক দেশ, কোনো সভ্যতা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Mohenjo-daro is in Sindh, Pakistan, on the Indus River.
-   - The whole civilisation is also called the Harappan Civilisation.
-   - Mature phase: about 2600–1900 BCE (Bronze Age).
-   - Other well-known sites: Lothal, Dholavira, Kalibangan, Rakhigarhi.
+   - মহেঞ্জোদারো পাকিস্তানের সিন্ধু প্রদেশে, সিন্ধু নদের তীরে।
+   - পুরো সভ্যতাকে হরপ্পা সভ্যতাও বলা হয়।
+   - পরিণত পর্ব: প্রায় খ্রিষ্টপূর্ব ২৬০০-১৯০০ অব্দ (ব্রোঞ্জ যুগ)।
+   - অন্যান্য সুপরিচিত স্থান: লোথাল, ধোলাভিরা, কালিবঙ্গান, রাখিগড়ি।
 
    </blockquote>
    </details>
@@ -10855,23 +10855,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Apple.** The question really means **iOS**, the mobile operating system made by Apple. "ISO" is a typing mistake in the question.
+   **সঠিক উত্তর: (ক) অ্যাপল।** প্রশ্নটি আসলে বোঝাতে চেয়েছে **আইওএস (iOS)**, অ্যাপলের তৈরি মোবাইল অপারেটিং সিস্টেম। প্রশ্নে “ISO” লেখাটি ছাপার ভুল।
 
-   An *operating system* (OS) is the main software that runs a device and lets apps use its hardware. iOS is the operating system Apple created for its iPhone. It was first released in June 2007 with the first iPhone. It is a Unix-like system built on Apple's Darwin base, and it is also the base for iPadOS, watchOS and tvOS.
+   *অপারেটিং সিস্টেম* (ওএস) হলো সেই প্রধান সফটওয়্যার, যা একটি যন্ত্র চালায় এবং অ্যাপগুলোকে তার হার্ডওয়্যার ব্যবহার করতে দেয়। আইওএস হলো অ্যাপলের আইফোনের জন্য তৈরি অপারেটিং সিস্টেম। এটি প্রথম প্রকাশ পায় ২০০৭ সালের জুনে, প্রথম আইফোনের সঙ্গে। এটি অ্যাপলের ডারউইন ভিত্তির ওপর গড়া ইউনিক্স-সদৃশ ব্যবস্থা, আর এটিই আইপ্যাডওএস, ওয়াচওএস ও টিভিওএস-এরও ভিত্তি।
 
-   Taken literally, **ISO** is the *International Organization for Standardization*, a body that publishes standards (for example ISO 9001). It has nothing to do with any of these four companies, so the only sensible reading is iOS.
+   আক্ষরিক অর্থে **আইএসও (ISO)** হলো *ইন্টারন্যাশনাল অর্গানাইজেশন ফর স্ট্যান্ডার্ডাইজেশন*, যে সংস্থা নানা মান প্রকাশ করে (যেমন আইএসও ৯০০১)। এই চার কোম্পানির কারও সঙ্গেই এর সম্পর্ক নেই, তাই একমাত্র যুক্তিসংগত পাঠ হলো আইওএস।
 
-   - **(খ) Android** — a different mobile OS, not iOS.
-   - **(গ) Nokia** — a phone maker famous for Symbian phones; it never made iOS.
-   - **(ঘ) Google** — Google leads Android, the main rival of iOS.
+   - **(খ) অ্যান্ড্রয়েড** — ভিন্ন একটি মোবাইল ওএস, আইওএস নয়।
+   - **(গ) নকিয়া** — সিম্বিয়ান ফোনের জন্য পরিচিত ফোন নির্মাতা; তারা কখনো আইওএস বানায়নি।
+   - **(ঘ) গুগল** — গুগল পরিচালনা করে অ্যান্ড্রয়েড, যা আইওএসের প্রধান প্রতিদ্বন্দ্বী।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | OS | Made by |
+   | ওএস | নির্মাতা |
    |---|---|
-   | iOS / iPadOS / macOS | Apple |
-   | Android | Google |
-   | Windows | Microsoft |
+   | আইওএস / আইপ্যাডওএস / ম্যাকওএস | অ্যাপল |
+   | অ্যান্ড্রয়েড | গুগল |
+   | উইন্ডোজ | মাইক্রোসফট |
 
    </blockquote>
    </details>
