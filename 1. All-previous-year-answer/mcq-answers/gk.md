@@ -5639,26 +5639,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 32.** Thirty-two districts of Bangladesh lie on an international border: 30 touch India and 3 touch Myanmar.
+   **সঠিক উত্তর: (b) ৩২।** বাংলাদেশের ৩২টি জেলা আন্তর্জাতিক সীমান্তে অবস্থিত: ৩০টি ভারতের সঙ্গে আর ৩টি মিয়ানমারের সঙ্গে লাগোয়া।
 
-   A *border district* is a district that shares a land boundary with another country. Bangladesh shares land borders with only two countries: India (on the west, north and east) and Myanmar (on the south-east). Thirty districts touch India and three touch Myanmar (Rangamati, Bandarban and Cox's Bazar). That adds up to 33, but Rangamati touches both India and Myanmar, so it is counted only once. The total is therefore 30 + 3 − 1 = 32.
+   *সীমান্তবর্তী জেলা* হলো এমন জেলা, যার স্থলসীমানা অন্য কোনো দেশের সঙ্গে যুক্ত। বাংলাদেশের স্থলসীমান্ত আছে মাত্র দুটি দেশের সঙ্গে: ভারত (পশ্চিম, উত্তর ও পূর্বে) এবং মিয়ানমার (দক্ষিণ-পূর্বে)। ৩০টি জেলা ভারতের সঙ্গে এবং ৩টি জেলা মিয়ানমারের সঙ্গে লাগোয়া (রাঙামাটি, বান্দরবান ও কক্সবাজার)। যোগ করলে ৩৩ হয়, তবে রাঙামাটি ভারত ও মিয়ানমার দুই দেশের সঙ্গেই লাগোয়া, তাই একে একবারই গোনা হয়। সুতরাং মোট ৩০ + ৩ − ১ = ৩২।
 
-   **Why the other options are wrong**
-   - (a) 29 — fewer than the number of districts that touch India alone.
-   - (c) 45 and (d) 53 — far too many; Bangladesh has only 64 districts, and many central districts have no foreign border.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ২৯ — কেবল ভারতের সঙ্গে লাগোয়া জেলার সংখ্যার চেয়েও কম।
+   - (c) ৪৫ ও (d) ৫৩ — অনেক বেশি; বাংলাদেশে জেলাই মাত্র ৬৪টি, আর মধ্যাঞ্চলের অনেক জেলার কোনো বিদেশি সীমান্ত নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Value |
+   | বিষয় | তথ্য |
    |---|---|
-   | Total border districts | 32 |
-   | Districts bordering India | 30 |
-   | Districts bordering Myanmar | 3 (Rangamati, Bandarban, Cox's Bazar) |
-   | District bordering both countries | Rangamati |
-   | Length of border with India | about 4,156 km |
-   | Length of border with Myanmar | about 271 km |
-   | Indian states on the border | 5: West Bengal, Assam, Meghalaya, Tripura, Mizoram |
-   | Longest border with an Indian state | West Bengal |
+   | মোট সীমান্তবর্তী জেলা | ৩২ |
+   | ভারতের সঙ্গে সীমান্তবর্তী জেলা | ৩০ |
+   | মিয়ানমারের সঙ্গে সীমান্তবর্তী জেলা | ৩ (রাঙামাটি, বান্দরবান, কক্সবাজার) |
+   | দুই দেশের সঙ্গেই সীমান্তবর্তী জেলা | রাঙামাটি |
+   | ভারতের সঙ্গে সীমান্তের দৈর্ঘ্য | প্রায় ৪,১৫৬ কিলোমিটার |
+   | মিয়ানমারের সঙ্গে সীমান্তের দৈর্ঘ্য | প্রায় ২৭১ কিলোমিটার |
+   | সীমান্তবর্তী ভারতীয় রাজ্য | ৫টি: পশ্চিমবঙ্গ, আসাম, মেঘালয়, ত্রিপুরা, মিজোরাম |
+   | ভারতীয় রাজ্যগুলোর মধ্যে দীর্ঘতম সীমান্ত | পশ্চিমবঙ্গ |
 
    </blockquote>
    </details>
@@ -5675,21 +5675,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Sabyasachi Hazra.** The official logo of Mujib Borsho (the birth centenary year of Bangabandhu) was designed by the artist Sabyasachi Hazra.
+   **সঠিক উত্তর: (c) সব্যসাচী হাজরা।** মুজিববর্ষের (বঙ্গবন্ধুর জন্মশতবার্ষিকী বর্ষ) আনুষ্ঠানিক লোগোটির নকশা করেছেন শিল্পী সব্যসাচী হাজরা।
 
-   *Mujib Borsho* was the year-long celebration of the 100th birth anniversary of Bangabandhu Sheikh Mujibur Rahman, who was born on 17 March 1920. The government officially ran it from 17 March 2020 to 17 March 2021. Its logo was unveiled by Prime Minister Sheikh Hasina on 10 January 2020, Bangabandhu's Homecoming Day, when the countdown to the centenary started at the old Tejgaon airport in Dhaka. Sabyasachi Hazra, a graduate of the Faculty of Fine Art, University of Dhaka, is best known as a book-cover artist. A Mujib Borsho question-and-answer booklet on the government teachers' portal names him as the logo designer.
+   *মুজিববর্ষ* ছিল বঙ্গবন্ধু শেখ মুজিবুর রহমানের ১০০তম জন্মবার্ষিকীর বছরব্যাপী উদ্‌যাপন; তাঁর জন্ম ১৯২০ সালের ১৭ মার্চ। সরকার আনুষ্ঠানিকভাবে এটি পালন করে ২০২০ সালের ১৭ মার্চ থেকে ২০২১ সালের ১৭ মার্চ পর্যন্ত। লোগোটির মোড়ক উন্মোচন করেন প্রধানমন্ত্রী শেখ হাসিনা, ২০২০ সালের ১০ জানুয়ারি, বঙ্গবন্ধুর স্বদেশ প্রত্যাবর্তন দিবসে, যেদিন ঢাকার পুরোনো তেজগাঁও বিমানবন্দরে জন্মশতবার্ষিকীর ক্ষণগণনা শুরু হয়। ঢাকা বিশ্ববিদ্যালয়ের চারুকলা অনুষদের স্নাতক সব্যসাচী হাজরা সবচেয়ে বেশি পরিচিত প্রচ্ছদশিল্পী হিসেবে। সরকারি শিক্ষক বাতায়নে থাকা মুজিববর্ষ সংক্রান্ত প্রশ্নোত্তর পুস্তিকায় লোগোর নকশাকার হিসেবে তাঁর নামই উল্লেখ আছে।
 
-   **Why the other options are wrong**
-   - (a) Qamrul Hasan — the painter who gave the national flag its final design; he died in 1988, long before this logo.
-   - (b) Hashem Khan — a well-known painter, but not the designer of this logo.
-   - (d) Nithun Kundu — a sculptor and designer (the "Shabash Bangladesh" sculpture); not this logo.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) কামরুল হাসান — জাতীয় পতাকার চূড়ান্ত নকশাকার চিত্রশিল্পী; তিনি মারা যান ১৯৮৮ সালে, এই লোগোর অনেক আগে।
+   - (b) হাশেম খান — একজন সুপরিচিত চিত্রশিল্পী, তবে এই লোগোর নকশাকার নন।
+   - (d) নিতুন কুণ্ডু — ভাস্কর ও নকশাবিদ (‘সাবাশ বাংলাদেশ’ ভাস্কর্য); এই লোগো তাঁর নয়।
 
-   **Remember for the exam**
-   - Mujib Borsho: 17 March 2020 to 17 March 2021.
-   - Logo designer: Sabyasachi Hazra; logo unveiled: 10 January 2020.
-   - Countdown venue: old Tejgaon airport, Dhaka.
-   - Official website: mujib100.gov.bd, made by the ICT Division.
-   - UNESCO's 40th General Conference agreed to celebrate the centenary jointly with Bangladesh.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মুজিববর্ষ: ১৭ মার্চ ২০২০ থেকে ১৭ মার্চ ২০২১।
+   - লোগোর নকশাকার: সব্যসাচী হাজরা; লোগো উন্মোচন: ১০ জানুয়ারি ২০২০।
+   - ক্ষণগণনার স্থান: পুরোনো তেজগাঁও বিমানবন্দর, ঢাকা।
+   - আনুষ্ঠানিক ওয়েবসাইট: mujib100.gov.bd, তৈরি করে আইসিটি বিভাগ।
+   - ইউনেস্কোর ৪০তম সাধারণ সম্মেলন বাংলাদেশের সঙ্গে যৌথভাবে জন্মশতবার্ষিকী উদ্‌যাপনে সম্মত হয়।
 
    </blockquote>
    </details>
@@ -5706,23 +5706,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Community Bank Bangladesh Limited.** Community Bank Bangladesh Limited is the bank sponsored by the Bangladesh Police Kallyan (Welfare) Trust. (The option prints the name slightly out of order, but it clearly means this bank.)
+   **সঠিক উত্তর: (b) কমিউনিটি ব্যাংক বাংলাদেশ লিমিটেড।** বাংলাদেশ পুলিশ কল্যাণ ট্রাস্টের উদ্যোগে প্রতিষ্ঠিত ব্যাংকটি হলো কমিউনিটি ব্যাংক বাংলাদেশ লিমিটেড। (অপশনে নামটি কিছুটা এলোমেলোভাবে ছাপা হলেও এই ব্যাংকটিকেই বোঝানো হয়েছে।)
 
-   A *sponsor* of a bank is the person or body that sets it up and holds its founding shares. The Bangladesh Police Kallyan Trust is a welfare fund owned and run by Bangladesh Police for the benefit of police members and their families. It is the sponsor shareholder of Community Bank Bangladesh Limited, a private commercial bank that started operating in 2019. The Inspector General of Police serves as the bank's chairman, and the bank's profits go to the Police Welfare Trust.
+   কোনো ব্যাংকের *উদ্যোক্তা (স্পনসর)* হলো সেই ব্যক্তি বা সংস্থা, যা ব্যাংকটি প্রতিষ্ঠা করে এবং প্রতিষ্ঠাকালীন শেয়ার ধারণ করে। বাংলাদেশ পুলিশ কল্যাণ ট্রাস্ট হলো বাংলাদেশ পুলিশের মালিকানাধীন ও পরিচালিত একটি কল্যাণ তহবিল, যা পুলিশ সদস্য ও তাঁদের পরিবারের কল্যাণে কাজ করে। এটিই কমিউনিটি ব্যাংক বাংলাদেশ লিমিটেডের উদ্যোক্তা শেয়ারহোল্ডার; ব্যাংকটি একটি বেসরকারি বাণিজ্যিক ব্যাংক, যা কার্যক্রম শুরু করে ২০১৯ সালে। পুলিশের মহাপরিদর্শক (আইজিপি) ব্যাংকটির চেয়ারম্যান হিসেবে দায়িত্ব পালন করেন, আর ব্যাংকের মুনাফা যায় পুলিশ কল্যাণ ট্রাস্টে।
 
-   **Why the other options are wrong**
-   - (a) Mutual Trust Bank — a private bank set up by business people, not by the police.
-   - (c) IFIC Bank — an older private bank, not linked to the police.
-   - (d) Trust Bank — sponsored by the Army Welfare Trust of the Bangladesh Army, not the police.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) মিউচুয়াল ট্রাস্ট ব্যাংক — ব্যবসায়ীদের প্রতিষ্ঠিত একটি বেসরকারি ব্যাংক, পুলিশের নয়।
+   - (c) আইএফআইসি ব্যাংক — পুরোনো একটি বেসরকারি ব্যাংক, পুলিশের সঙ্গে সম্পর্কিত নয়।
+   - (d) ট্রাস্ট ব্যাংক — বাংলাদেশ সেনাবাহিনীর আর্মি ওয়েলফেয়ার ট্রাস্টের উদ্যোগে প্রতিষ্ঠিত, পুলিশের নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Bank | Sponsor / linked force |
+   | ব্যাংক | উদ্যোক্তা / সংশ্লিষ্ট বাহিনী |
    |---|---|
-   | Community Bank Bangladesh Ltd. | Bangladesh Police Kallyan Trust |
-   | Trust Bank Ltd. | Army Welfare Trust (Bangladesh Army) |
-   | Ansar-VDP Unnayan Bank | Ansar and VDP |
-   | Probashi Kallyan Bank | For expatriate (migrant) workers |
+   | কমিউনিটি ব্যাংক বাংলাদেশ লি. | বাংলাদেশ পুলিশ কল্যাণ ট্রাস্ট |
+   | ট্রাস্ট ব্যাংক লি. | আর্মি ওয়েলফেয়ার ট্রাস্ট (বাংলাদেশ সেনাবাহিনী) |
+   | আনসার-ভিডিপি উন্নয়ন ব্যাংক | আনসার ও ভিডিপি |
+   | প্রবাসী কল্যাণ ব্যাংক | প্রবাসী (অভিবাসী) কর্মীদের জন্য |
 
    </blockquote>
    </details>
@@ -5739,27 +5739,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Industry.** Among the four options, industry makes the largest contribution to Bangladesh's GDP (about 35% in FY2020-21). The service sector is bigger still (about 53%), but it is not listed.
+   **সঠিক উত্তর: (d) শিল্প।** চারটি অপশনের মধ্যে বাংলাদেশের জিডিপিতে সবচেয়ে বড় অবদান শিল্প খাতের (২০২০-২১ অর্থবছরে প্রায় ৩৫%)। সেবা খাতের অংশ আরও বড় (প্রায় ৫৩%), তবে সেটি অপশনে নেই।
 
-   *GDP (Gross Domestic Product)* is the total value of all goods and services produced inside a country in a year. The Bangladesh Bureau of Statistics (BBS) divides GDP into three broad sectors: agriculture, industry and services. In FY2020-21 (2015-16 base year), services were about 53%, industry about 35% and agriculture about 12%. So the right choice from the given options is industry.
+   *জিডিপি (গ্রস ডমেস্টিক প্রোডাক্ট)* হলো এক বছরে কোনো দেশের ভেতরে উৎপাদিত সব পণ্য ও সেবার মোট মূল্য। বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) জিডিপিকে তিনটি বড় খাতে ভাগ করে: কৃষি, শিল্প ও সেবা। ২০২০-২১ অর্থবছরে (ভিত্তিবছর ২০১৫-১৬) সেবা খাত ছিল প্রায় ৫৩%, শিল্প প্রায় ৩৫% ও কৃষি প্রায় ১২%। তাই দেওয়া অপশনগুলোর মধ্যে সঠিক পছন্দ শিল্প।
 
-   **Why the other options are wrong**
-   - (a) Garments — the ready-made garment (RMG) industry is a part of the industry sector (manufacturing), so on its own it is smaller than the whole industry sector.
-   - (b) Man export — sending workers abroad brings *remittance* (money sent home), which counts in national income (GNI) but is not a production sector of GDP.
-   - (c) Agriculture — only about 12–13% of GDP now, though it still employs the largest share of workers.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) পোশাক — তৈরি পোশাক (আরএমজি) শিল্প খাতেরই (ম্যানুফ্যাকচারিং) একটি অংশ, তাই এককভাবে এটি পুরো শিল্প খাতের চেয়ে ছোট।
+   - (b) জনশক্তি রপ্তানি — বিদেশে কর্মী পাঠানো থেকে আসে *রেমিট্যান্স* (দেশে পাঠানো অর্থ), যা জাতীয় আয়ে (জিএনআই) গণনা হয়, তবে এটি জিডিপির কোনো উৎপাদন খাত নয়।
+   - (c) কৃষি — এখন জিডিপির প্রায় ১২–১৩%, যদিও সবচেয়ে বেশি শ্রমিকের কর্মসংস্থান এই খাতেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Sector | Approx. share of GDP (FY2020-21) |
+   | খাত | জিডিপিতে আনুমানিক অংশ (২০২০-২১ অর্থবছর) |
    |---|---|
-   | Services | about 53% |
-   | Industry | about 35% |
-   | Agriculture | about 12% |
+   | সেবা | প্রায় ৫৩% |
+   | শিল্প | প্রায় ৩৫% |
+   | কৃষি | প্রায় ১২% |
 
-   - Largest sector overall: services.
-   - Largest export earner: ready-made garments (RMG).
-   - Largest employer: agriculture (about 40% of workers).
-   - GDP figures are published by the Bangladesh Bureau of Statistics (BBS).
+   - সামগ্রিকভাবে বৃহত্তম খাত: সেবা।
+   - সর্বাধিক রপ্তানি আয়: তৈরি পোশাক (আরএমজি)।
+   - সর্বাধিক কর্মসংস্থান: কৃষি (প্রায় ৪০% শ্রমিক)।
+   - জিডিপির হিসাব প্রকাশ করে বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস)।
 
    </blockquote>
    </details>
@@ -5776,29 +5776,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2.** Dhaka city fell under Sector 2 during the 1971 Liberation War.
+   **সঠিক উত্তর: (a) ২।** ১৯৭১ সালের মুক্তিযুদ্ধে ঢাকা শহর পড়েছিল ২ নম্বর সেক্টরে।
 
-   For the war, the Mujibnagar government divided Bangladesh into 11 *sectors*, or military zones, each led by a sector commander. Sector 2 covered Dhaka, Cumilla, Faridpur and part of Noakhali. Its headquarters was at Melaghar in Tripura, India. Major Khaled Mosharraf commanded it until he was wounded in September 1971; then Major A.T.M. Haider took over. The famous *Crack Platoon*, a group of young urban guerrillas who attacked targets inside Dhaka city, belonged to Sector 2.
+   যুদ্ধের জন্য মুজিবনগর সরকার বাংলাদেশকে ১১টি *সেক্টরে* তথা সামরিক অঞ্চলে ভাগ করে, প্রতিটির নেতৃত্বে ছিলেন একজন সেক্টর কমান্ডার। ২ নম্বর সেক্টরের আওতায় ছিল ঢাকা, কুমিল্লা, ফরিদপুর ও নোয়াখালীর একাংশ। এর সদর দপ্তর ছিল ভারতের ত্রিপুরার মেলাঘরে। মেজর খালেদ মোশাররফ ১৯৭১ সালের সেপ্টেম্বরে আহত হওয়ার আগ পর্যন্ত এর অধিনায়ক ছিলেন; এরপর দায়িত্ব নেন মেজর এ টি এম হায়দার। ঢাকা শহরের ভেতরে লক্ষ্যবস্তুতে আঘাত হানা তরুণ শহুরে গেরিলাদের বিখ্যাত দল *ক্র্যাক প্লাটুন* ছিল ২ নম্বর সেক্টরেরই।
 
-   ![Map of Bangladesh showing the eleven sectors of the 1971 Liberation War, with Sector 2 covering Dhaka, Cumilla and Faridpur](images/gk-liberation-war-11-sectors-map.png)
-   *Figure: The 11 sectors of the Liberation War; Dhaka lies inside Sector 2. Source: Wikimedia Commons.*
+   ![১৯৭১ সালের মুক্তিযুদ্ধের এগারোটি সেক্টরসহ বাংলাদেশের মানচিত্র, যেখানে ২ নম্বর সেক্টরের আওতায় ঢাকা, কুমিল্লা ও ফরিদপুর](images/gk-liberation-war-11-sectors-map.png)
+   *চিত্র: মুক্তিযুদ্ধের ১১টি সেক্টর; ঢাকা পড়েছে ২ নম্বর সেক্টরে। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   **Why the other options are wrong**
-   - (b) 4 — covered the eastern part of greater Sylhet.
-   - (c) 11 — covered Mymensingh and Tangail.
-   - (d) 8 — covered Kushtia, Jashore and nearby areas in the south-west.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) ৪ — বৃহত্তর সিলেটের পূর্বাঞ্চল নিয়ে।
+   - (c) ১১ — ময়মনসিংহ ও টাঙ্গাইল নিয়ে।
+   - (d) ৮ — দক্ষিণ-পশ্চিমাঞ্চলের কুষ্টিয়া, যশোর ও আশপাশের এলাকা নিয়ে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Sector | Area | Commander(s) |
+   | সেক্টর | এলাকা | অধিনায়ক |
    |---|---|---|
-   | 1 | Chattogram, Chattogram Hill Tracts | Ziaur Rahman, then Rafiqul Islam |
-   | 2 | Dhaka, Cumilla, Faridpur | Khaled Mosharraf, then A.T.M. Haider |
-   | 10 | Naval commandos | Directly under the C-in-C |
-   | 11 | Mymensingh, Tangail | Ziaur Rahman, then Abu Taher |
+   | ১ | চট্টগ্রাম, পার্বত্য চট্টগ্রাম | জিয়াউর রহমান, পরে রফিকুল ইসলাম |
+   | ২ | ঢাকা, কুমিল্লা, ফরিদপুর | খালেদ মোশাররফ, পরে এ টি এম হায়দার |
+   | ১০ | নৌ-কমান্ডো | সরাসরি সর্বাধিনায়কের অধীনে |
+   | ১১ | ময়মনসিংহ, টাঙ্গাইল | জিয়াউর রহমান, পরে আবু তাহের |
 
-   - Crack Platoon (Dhaka urban guerrillas): Sector 2.
-   - Brigade-size forces: Z Force (Ziaur Rahman), K Force (Khaled Mosharraf), S Force (K.M. Shafiullah).
+   - ক্র্যাক প্লাটুন (ঢাকার শহুরে গেরিলা): ২ নম্বর সেক্টর।
+   - ব্রিগেড আকারের বাহিনী: জেড ফোর্স (জিয়াউর রহমান), কে ফোর্স (খালেদ মোশাররফ), এস ফোর্স (কে এম শফিউল্লাহ)।
 
    </blockquote>
    </details>
@@ -5815,25 +5815,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (C) 27 January 2021.** Bangladesh formally started its COVID-19 vaccination programme on 27 January 2021, when a nurse at Kurmitola General Hospital in Dhaka received the first dose.
+   **সঠিক উত্তর: (C) ২৭ জানুয়ারি ২০২১।** বাংলাদেশে আনুষ্ঠানিকভাবে কোভিড-১৯ টিকাদান কর্মসূচি শুরু হয় ২০২১ সালের ২৭ জানুয়ারি, যেদিন ঢাকার কুর্মিটোলা জেনারেল হাসপাতালের একজন নার্স প্রথম ডোজ নেন।
 
-   Prime Minister Sheikh Hasina inaugurated the programme by video conference from Gono Bhaban. The first person to be vaccinated was Runu Veronica Costa, a senior staff nurse at Kurmitola General Hospital. A small group of doctors, police officers and others were vaccinated the same day, and they were watched for a week for side effects. After that, the nationwide mass vaccination began on 7 February 2021. The vaccine used was the Oxford-AstraZeneca vaccine (made by the Serum Institute of India as "Covishield").
+   প্রধানমন্ত্রী শেখ হাসিনা গণভবন থেকে ভিডিও কনফারেন্সের মাধ্যমে কর্মসূচিটির উদ্বোধন করেন। প্রথম টিকা নেন কুর্মিটোলা জেনারেল হাসপাতালের সিনিয়র স্টাফ নার্স রুনু ভেরোনিকা কস্তা। একই দিনে অল্প কয়েকজন চিকিৎসক, পুলিশ কর্মকর্তা ও অন্যদের টিকা দেওয়া হয়, আর পার্শ্বপ্রতিক্রিয়া দেখতে এক সপ্তাহ তাঁদের পর্যবেক্ষণে রাখা হয়। এরপর ২০২১ সালের ৭ ফেব্রুয়ারি সারা দেশে গণটিকাদান শুরু হয়। ব্যবহৃত টিকা ছিল অক্সফোর্ড-অ্যাস্ট্রাজেনেকার টিকা (ভারতের সেরাম ইনস্টিটিউটের তৈরি ‘কোভিশিল্ড’)।
 
-   **Why the other options are wrong**
-   - (A) 7 January 2021 — vaccines had not yet arrived in Bangladesh.
-   - (B) 17 January 2021 — no vaccination had started; the first doses arrived from India later in January.
-   - (D) 29 January 2021 — two days after the formal start.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (A) ৭ জানুয়ারি ২০২১ — তখনো বাংলাদেশে টিকা এসে পৌঁছায়নি।
+   - (B) ১৭ জানুয়ারি ২০২১ — তখনো টিকাদান শুরু হয়নি; ভারত থেকে প্রথম চালান আসে জানুয়ারির শেষ দিকে।
+   - (D) ২৯ জানুয়ারি ২০২১ — আনুষ্ঠানিক শুরুর দুদিন পরের তারিখ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Value |
+   | বিষয় | তথ্য |
    |---|---|
-   | Formal start of vaccination | 27 January 2021 |
-   | First recipient | Nurse Runu Veronica Costa, Kurmitola General Hospital |
-   | Nationwide mass vaccination began | 7 February 2021 |
-   | First vaccine used | Oxford-AstraZeneca (Covishield, Serum Institute of India) |
-   | Registration platform | Surokkha (website and app) |
-   | First COVID-19 cases found in Bangladesh | 8 March 2020 |
+   | টিকাদানের আনুষ্ঠানিক শুরু | ২৭ জানুয়ারি ২০২১ |
+   | প্রথম টিকাগ্রহীতা | নার্স রুনু ভেরোনিকা কস্তা, কুর্মিটোলা জেনারেল হাসপাতাল |
+   | সারা দেশে গণটিকাদান শুরু | ৭ ফেব্রুয়ারি ২০২১ |
+   | প্রথম ব্যবহৃত টিকা | অক্সফোর্ড-অ্যাস্ট্রাজেনেকা (কোভিশিল্ড, সেরাম ইনস্টিটিউট অব ইন্ডিয়া) |
+   | নিবন্ধন প্ল্যাটফর্ম | সুরক্ষা (ওয়েবসাইট ও অ্যাপ) |
+   | বাংলাদেশে প্রথম কোভিড-১৯ শনাক্ত | ৮ মার্চ ২০২০ |
 
    </blockquote>
    </details>
