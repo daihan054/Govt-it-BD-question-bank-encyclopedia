@@ -12135,22 +12135,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
+   **সঠিক উত্তর: (c) পর্তুগিজ।** জাতিসংঘের ছয়টি দাপ্তরিক ভাষার মধ্যে পর্তুগিজ নেই।
 
-   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
+   জাতিসংঘের *দাপ্তরিক ভাষা* হলো সেই ভাষা, যাতে জাতিসংঘের সব দাপ্তরিক নথি প্রকাশিত হয়। জাতিসংঘের দাপ্তরিক ভাষা ঠিক ছয়টি: **আরবি, চীনা, ইংরেজি, ফরাসি, রুশ ও স্প্যানিশ**। প্রথম পাঁচটি নির্ধারিত হয় ১৯৪৬ সালে। আরবি যুক্ত হয় পরে, ১৯৭৩ সালে। ইংরেজি ও ফরাসি জাতিসংঘ সচিবালয়ের *কার্যকরী ভাষা*, অর্থাৎ দৈনন্দিন দাপ্তরিক কাজে এগুলোই ব্যবহৃত হয়।
 
-   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
+   পর্তুগিজ বহু মানুষ বলেন (ব্রাজিল, পর্তুগালসহ অন্যান্য দেশে), তবে এটি জাতিসংঘের দাপ্তরিক ভাষা নয়।
 
-   **Why the other options are wrong**
-   - **Arabic** is an official language (added in 1973).
-   - **Chinese** is an official language (one of the original five).
-   - **Spanish** is an official language (one of the original five).
+   **বাকি অপশনগুলো কেন ভুল**
+   - **আরবি** দাপ্তরিক ভাষা (যুক্ত হয় ১৯৭৩ সালে)।
+   - **চীনা** দাপ্তরিক ভাষা (মূল পাঁচটির একটি)।
+   - **স্প্যানিশ** দাপ্তরিক ভাষা (মূল পাঁচটির একটি)।
 
-   **Remember for the exam**
-   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
-   - Last added: **Arabic** (1973).
-   - Working languages of the Secretariat: **English and French**.
-   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জাতিসংঘের ছয় দাপ্তরিক ভাষা: আরবি, চীনা, ইংরেজি, ফরাসি, রুশ, স্প্যানিশ।
+   - সর্বশেষ যুক্ত: **আরবি** (১৯৭৩)।
+   - সচিবালয়ের কার্যকরী ভাষা: **ইংরেজি ও ফরাসি**।
+   - দাপ্তরিক **নয়**: পর্তুগিজ, হিন্দি, বাংলা, জার্মান, জাপানি।
 
    </blockquote>
    </details>
@@ -12167,21 +12167,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 54.** In 2020, when this exam was held, the Commonwealth of Nations had 54 member countries.
+   **সঠিক উত্তর: (c) ৫৪।** ২০২০ সালে, যখন এই পরীক্ষাটি হয়, তখন কমনওয়েলথ অব নেশনসের সদস্য ছিল ৫৪টি দেশ।
 
-   The *Commonwealth of Nations* is a voluntary group of countries, most of which were once part of the British Empire. Bangladesh joined in 1972. Before 2022, the membership was 54; Rwanda (2009) was the last country to join before then.
+   *কমনওয়েলথ অব নেশনস* হলো দেশগুলোর একটি স্বেচ্ছাভিত্তিক জোট, যার বেশির ভাগই একসময় ব্রিটিশ সাম্রাজ্যের অংশ ছিল। বাংলাদেশ যোগ দেয় ১৯৭২ সালে। ২০২২ সালের আগে সদস্যসংখ্যা ছিল ৫৪; তার আগে সর্বশেষ যোগ দেওয়া দেশ ছিল রুয়ান্ডা (২০০৯)।
 
-   **Update:** In June 2022, at the summit in Kigali, Rwanda, **Gabon and Togo** joined as the 55th and 56th members. So the count is **56** today. For a question set in 2020, though, the right answer is 54.
+   **হালনাগাদ:** ২০২২ সালের জুনে রুয়ান্ডার কিগালিতে অনুষ্ঠিত শীর্ষ সম্মেলনে **গ্যাবন ও টোগো** ৫৫তম ও ৫৬তম সদস্য হিসেবে যোগ দেয়। তাই আজকের সংখ্যা **৫৬**। তবে ২০২০ সালের প্রশ্নের জন্য সঠিক উত্তর ৫৪।
 
-   **Why the other options are wrong**
-   - **47** and **51** are lower than the real count.
-   - **61** is higher than the real count, at any time.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **৪৭** ও **৫১** প্রকৃত সংখ্যার চেয়ে কম।
+   - **৬১** যেকোনো সময়ের হিসেবেই প্রকৃত সংখ্যার চেয়ে বেশি।
 
-   **Remember for the exam**
-   - Members: **54** (up to mid-2022), **56** (from June 2022).
-   - Newest members: **Gabon and Togo** (2022) — neither was a British colony.
-   - Bangladesh joined in **1972**.
-   - Headquarters: Marlborough House, **London**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সদস্য: **৫৪** (২০২২-এর মাঝামাঝি পর্যন্ত), **৫৬** (২০২২ সালের জুন থেকে)।
+   - সর্বশেষ সদস্য: **গ্যাবন ও টোগো** (২০২২) — কোনোটিই ব্রিটিশ উপনিবেশ ছিল না।
+   - বাংলাদেশ যোগ দেয় **১৯৭২** সালে।
+   - সদর দপ্তর: মার্লবোরো হাউস, **লন্ডন**।
 
    </blockquote>
    </details>
@@ -12198,17 +12198,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 54th.** In the Tax Justice Network's **Financial Secrecy Index (FSI) 2020**, Bangladesh was ranked 54th.
+   **সঠিক উত্তর: (d) ৫৪তম।** ট্যাক্স জাস্টিস নেটওয়ার্কের **ফিন্যান্সিয়াল সিক্রেসি ইনডেক্স (এফএসআই) ২০২০**-তে বাংলাদেশের অবস্থান ছিল ৫৪তম।
 
-   The question says "Financial Privacy Index", but the index meant is the *Financial Secrecy Index*. It is published by the Tax Justice Network, a research group. It ranks countries by how much their laws and banks help people hide money from tax officials and the law. A higher rank (a smaller number) means the country does more to help hide money. The 2020 edition covered 133 countries, and it was the first time Bangladesh was ranked; it came 54th.
+   প্রশ্নে লেখা আছে “ফিন্যান্সিয়াল প্রাইভেসি ইনডেক্স”, কিন্তু যে সূচকটি বোঝানো হয়েছে তা *ফিন্যান্সিয়াল সিক্রেসি ইনডেক্স*। এটি প্রকাশ করে গবেষণা সংস্থা ট্যাক্স জাস্টিস নেটওয়ার্ক। কোনো দেশের আইন ও ব্যাংক কতটা মানুষকে কর কর্তৃপক্ষ ও আইনের চোখ থেকে অর্থ লুকাতে সাহায্য করে, সেই অনুযায়ী এতে দেশগুলোর ক্রম দেওয়া হয়। উঁচু অবস্থান (ছোট সংখ্যা) মানে দেশটি অর্থ লুকাতে বেশি সহায়তা করে। ২০২০ সালের সংস্করণে ১৩৩টি দেশ অন্তর্ভুক্ত ছিল, আর এবারই প্রথম বাংলাদেশ তালিকাভুক্ত হয়; অবস্থান ৫৪তম।
 
-   **Why the other options are wrong**
-   - **29th**, **37th** and **43rd** do not match Bangladesh's reported rank in the 2020 index.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **২৯তম**, **৩৭তম** ও **৪৩তম** — ২০২০ সালের সূচকে বাংলাদেশের প্রকাশিত অবস্থানের সঙ্গে মেলে না।
 
-   **Remember for the exam**
-   - Index: **Financial Secrecy Index (FSI)**, by the **Tax Justice Network**.
-   - Bangladesh: **54th in 2020** (first time ranked), **52nd in 2022**.
-   - The index measures financial secrecy, not privacy of ordinary users.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সূচক: **ফিন্যান্সিয়াল সিক্রেসি ইনডেক্স (এফএসআই)**, প্রকাশক **ট্যাক্স জাস্টিস নেটওয়ার্ক**।
+   - বাংলাদেশ: **২০২০-তে ৫৪তম** (প্রথমবার তালিকাভুক্ত), **২০২২-এ ৫২তম**।
+   - সূচকটি আর্থিক গোপনীয়তা মাপে, সাধারণ ব্যবহারকারীর ব্যক্তিগত গোপনীয়তা নয়।
 
    </blockquote>
    </details>
@@ -12225,21 +12225,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Cologny.** The World Economic Forum (WEF) has its headquarters in Cologny, a town just outside Geneva, Switzerland.
+   **সঠিক উত্তর: (a) কোলোনি।** ওয়ার্ল্ড ইকোনমিক ফোরামের (ডব্লিউইএফ) সদর দপ্তর সুইজারল্যান্ডের জেনেভার ঠিক বাইরের শহর কোলোনিতে।
 
-   The WEF is a non-profit foundation that brings business leaders, politicians and experts together to discuss world problems. It was founded in 1971 by Klaus Schwab, first under the name *European Management Forum*, and took its present name in 1987. Its main office is a complex in **Cologny**, near Geneva. It is best known for its **Annual Meeting held in Davos**, a mountain resort in Switzerland, every January.
+   ডব্লিউইএফ একটি অলাভজনক ফাউন্ডেশন, যা ব্যবসায়ী নেতা, রাজনীতিক ও বিশেষজ্ঞদের একত্র করে বিশ্বের সমস্যাগুলো নিয়ে আলোচনার জন্য। এটি প্রতিষ্ঠা করেন ক্লাউস শোয়াব, ১৯৭১ সালে, প্রথমে *ইউরোপিয়ান ম্যানেজমেন্ট ফোরাম* নামে; বর্তমান নামটি নেয় ১৯৮৭ সালে। এর প্রধান কার্যালয় জেনেভার কাছে **কোলোনিতে** একটি কমপ্লেক্সে। তবে এটি সবচেয়ে বেশি পরিচিত প্রতি জানুয়ারিতে সুইজারল্যান্ডের পাহাড়ি অবকাশকেন্দ্র **দাভোসে অনুষ্ঠিত বার্ষিক সম্মেলনের** জন্য।
 
-   This is a trick question: many students pick Davos because of the famous meeting, but Davos is the meeting place, not the headquarters.
+   এটি একটি ফাঁদের প্রশ্ন: বিখ্যাত সম্মেলনের কারণে অনেক শিক্ষার্থী দাভোস বেছে নেন, কিন্তু দাভোস সম্মেলনের স্থান, সদর দপ্তর নয়।
 
-   **Why the other options are wrong**
-   - **Geneva** is the nearby city; the actual address is Cologny, so Cologny is the more exact answer.
-   - **Davos** hosts only the annual meeting.
-   - **San Francisco** hosts one of WEF's centres, not its headquarters.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **জেনেভা** কাছের শহর; প্রকৃত ঠিকানা কোলোনি, তাই কোলোনিই বেশি নির্ভুল উত্তর।
+   - **দাভোসে** কেবল বার্ষিক সম্মেলন হয়।
+   - **সান ফ্রান্সিসকোতে** ডব্লিউইএফের একটি কেন্দ্র আছে, সদর দপ্তর নয়।
 
-   **Remember for the exam**
-   - WEF HQ: **Cologny (near Geneva)**; Annual Meeting: **Davos**.
-   - Founder: **Klaus Schwab**, 1971.
-   - WEF publishes the Global Competitiveness Report and the Global Gender Gap Report.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ডব্লিউইএফ সদর দপ্তর: **কোলোনি (জেনেভার কাছে)**; বার্ষিক সম্মেলন: **দাভোস**।
+   - প্রতিষ্ঠাতা: **ক্লাউস শোয়াব**, ১৯৭১।
+   - ডব্লিউইএফ প্রকাশ করে গ্লোবাল কম্পিটিটিভনেস রিপোর্ট ও গ্লোবাল জেন্ডার গ্যাপ রিপোর্ট।
 
    </blockquote>
    </details>
@@ -12256,24 +12256,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2 years.** Each non-permanent member of the UN Security Council serves a two-year term.
+   **সঠিক উত্তর: (a) ২ বছর।** জাতিসংঘ নিরাপত্তা পরিষদের প্রতিটি অস্থায়ী সদস্য দুই বছর মেয়াদে দায়িত্ব পালন করে।
 
-   The Security Council is the UN organ responsible for keeping world peace. It has **15 members**. Five are *permanent members* (China, France, Russia, the UK and the USA), each with veto power. The other **ten** are *non-permanent members*. The General Assembly elects them for **two-year terms**: five seats are filled every year, so half the elected members change each year. A retiring member cannot be re-elected immediately.
+   নিরাপত্তা পরিষদ বিশ্বশান্তি রক্ষার দায়িত্বে থাকা জাতিসংঘের অঙ্গ। এর সদস্য **১৫ জন**। পাঁচজন *স্থায়ী সদস্য* (চীন, ফ্রান্স, রাশিয়া, যুক্তরাজ্য ও যুক্তরাষ্ট্র), প্রত্যেকের ভেটো ক্ষমতা আছে। বাকি **দশজন** *অস্থায়ী সদস্য*। সাধারণ পরিষদ তাঁদের নির্বাচিত করে **দুই বছর মেয়াদে**: প্রতি বছর পাঁচটি আসন পূরণ হয়, তাই প্রতি বছর নির্বাচিত সদস্যদের অর্ধেক বদলে যায়। বিদায়ী সদস্য সঙ্গে সঙ্গে পুনর্নির্বাচিত হতে পারে না।
 
-   **Why the other options are wrong**
-   - **3 years**, **5 years** and **7 years** are not Security Council terms. (For comparison, the UN Secretary-General serves 5 years and ICJ judges serve 9 years.)
+   **বাকি অপশনগুলো কেন ভুল**
+   - **৩ বছর**, **৫ বছর** ও **৭ বছর** নিরাপত্তা পরিষদের মেয়াদ নয়। (তুলনার জন্য: জাতিসংঘ মহাসচিবের মেয়াদ ৫ বছর, আর আইসিজে বিচারকদের ৯ বছর।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Item | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Total members | 15 |
-   | Permanent (P5) | China, France, Russia, UK, USA |
-   | Non-permanent | 10, elected for 2 years |
-   | Elected each year | 5 |
-   | Veto power | Only the P5 |
+   | মোট সদস্য | ১৫ |
+   | স্থায়ী (পি৫) | চীন, ফ্রান্স, রাশিয়া, যুক্তরাজ্য, যুক্তরাষ্ট্র |
+   | অস্থায়ী | ১০, ২ বছর মেয়াদে নির্বাচিত |
+   | প্রতি বছর নির্বাচিত | ৫ |
+   | ভেটো ক্ষমতা | কেবল পি৫-এর |
 
-   - Bangladesh has served as a non-permanent member twice (1979–80 and 2000–01).
+   - বাংলাদেশ দুবার অস্থায়ী সদস্য হিসেবে দায়িত্ব পালন করেছে (১৯৭৯-৮০ ও ২০০০-০১)।
 
    </blockquote>
    </details>
@@ -12290,22 +12290,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
+   **সঠিক উত্তর: (c) পর্তুগিজ।** জাতিসংঘের ছয়টি দাপ্তরিক ভাষার মধ্যে পর্তুগিজ নেই।
 
-   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
+   জাতিসংঘের *দাপ্তরিক ভাষা* হলো সেই ভাষা, যাতে জাতিসংঘের সব দাপ্তরিক নথি প্রকাশিত হয়। জাতিসংঘের দাপ্তরিক ভাষা ঠিক ছয়টি: **আরবি, চীনা, ইংরেজি, ফরাসি, রুশ ও স্প্যানিশ**। প্রথম পাঁচটি নির্ধারিত হয় ১৯৪৬ সালে। আরবি যুক্ত হয় পরে, ১৯৭৩ সালে। ইংরেজি ও ফরাসি জাতিসংঘ সচিবালয়ের *কার্যকরী ভাষা*, অর্থাৎ দৈনন্দিন দাপ্তরিক কাজে এগুলোই ব্যবহৃত হয়।
 
-   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
+   পর্তুগিজ বহু মানুষ বলেন (ব্রাজিল, পর্তুগালসহ অন্যান্য দেশে), তবে এটি জাতিসংঘের দাপ্তরিক ভাষা নয়।
 
-   **Why the other options are wrong**
-   - **Arabic** is an official language (added in 1973).
-   - **Chinese** is an official language (one of the original five).
-   - **Spanish** is an official language (one of the original five).
+   **বাকি অপশনগুলো কেন ভুল**
+   - **আরবি** দাপ্তরিক ভাষা (যুক্ত হয় ১৯৭৩ সালে)।
+   - **চীনা** দাপ্তরিক ভাষা (মূল পাঁচটির একটি)।
+   - **স্প্যানিশ** দাপ্তরিক ভাষা (মূল পাঁচটির একটি)।
 
-   **Remember for the exam**
-   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
-   - Last added: **Arabic** (1973).
-   - Working languages of the Secretariat: **English and French**.
-   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জাতিসংঘের ছয় দাপ্তরিক ভাষা: আরবি, চীনা, ইংরেজি, ফরাসি, রুশ, স্প্যানিশ।
+   - সর্বশেষ যুক্ত: **আরবি** (১৯৭৩)।
+   - সচিবালয়ের কার্যকরী ভাষা: **ইংরেজি ও ফরাসি**।
+   - দাপ্তরিক **নয়**: পর্তুগিজ, হিন্দি, বাংলা, জার্মান, জাপানি।
 
    </blockquote>
    </details>
