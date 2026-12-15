@@ -10389,15 +10389,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Geneva, Switzerland.** The World Trade Organization (WTO) has its headquarters in Geneva, in a building called the Centre William Rappard.
+   **সঠিক উত্তর: জেনেভা, সুইজারল্যান্ড।** বিশ্ব বাণিজ্য সংস্থার (ডব্লিউটিও) সদর দপ্তর জেনেভায়, সেন্টার উইলিয়াম রাপার্ড নামের একটি ভবনে।
 
-   The WTO is the international body that sets and checks the **rules of trade** between countries. It helps countries lower trade barriers (such as import taxes, called *tariffs*), and it settles trade disputes between members. It started work on **1 January 1995**, after the Uruguay Round of talks (1986–1994). It replaced the older **GATT** (General Agreement on Tariffs and Trade, 1947), although GATT's rules still live on inside the WTO agreements. Bangladesh is a founding member.
+   ডব্লিউটিও সেই আন্তর্জাতিক সংস্থা, যা দেশগুলোর মধ্যে **বাণিজ্যের নিয়ম** ঠিক করে ও তদারক করে। এটি দেশগুলোকে বাণিজ্য-প্রতিবন্ধকতা (যেমন আমদানি কর, যাকে বলে *শুল্ক*) কমাতে সহায়তা করে এবং সদস্যদের মধ্যকার বাণিজ্য-বিরোধ নিষ্পত্তি করে। উরুগুয়ে রাউন্ড আলোচনার (১৯৮৬-১৯৯৪) পর এটি কাজ শুরু করে **১৯৯৫ সালের ১ জানুয়ারি**। এটি পুরোনো **গ্যাট**-এর (শুল্ক ও বাণিজ্যবিষয়ক সাধারণ চুক্তি, ১৯৪৭) জায়গা নেয়, যদিও গ্যাটের নিয়মগুলো এখনো ডব্লিউটিও চুক্তির ভেতরেই টিকে আছে। বাংলাদেশ এর প্রতিষ্ঠাতা সদস্য।
 
-   **Remember for the exam:**
-   - WTO: founded 1 January 1995; headquarters Geneva; replaced GATT.
-   - Members: 164 at the time of this 2022 exam, 166 today.
-   - Highest decision body: the Ministerial Conference, which meets about every two years.
-   - Other Geneva bodies: WHO, ILO, UNHCR, Red Cross (ICRC).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ডব্লিউটিও: প্রতিষ্ঠা ১ জানুয়ারি ১৯৯৫; সদর দপ্তর জেনেভা; গ্যাটের উত্তরসূরি।
+   - সদস্য: ২০২২ সালের এই পরীক্ষার সময় ১৬৪, এখন ১৬৬।
+   - সর্বোচ্চ সিদ্ধান্তগ্রহণকারী সংস্থা: মন্ত্রী পর্যায়ের সম্মেলন, যা প্রায় প্রতি দুই বছর অন্তর বসে।
+   - জেনেভার অন্যান্য সংস্থা: ডব্লিউএইচও, আইএলও, ইউএনএইচসিআর, রেড ক্রস (আইসিআরসি)।
 
    </blockquote>
    </details>
@@ -10408,14 +10408,14 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Colombo (Sri Lanka).** The **Lotus Tower** in Colombo is the tallest tower in South Asia — about **350 m** (351.5 m by some measurements).
+   **সঠিক উত্তর: কলম্বো (শ্রীলঙ্কা)।** কলম্বোর **লোটাস টাওয়ার** দক্ষিণ এশিয়ার সর্বোচ্চ টাওয়ার— উচ্চতা প্রায় **৩৫০ মিটার** (কোনো কোনো পরিমাপে ৩৫১.৫ মিটার)।
 
-   The Lotus Tower (also called Colombo Lotus Tower) is shaped like a lotus flower in bud, a symbol of purity in Sri Lankan culture. It is a *self-supported tower*, meaning it stands on its own without steel cables holding it up. It is used mainly for TV and radio broadcasting and telecommunications, and it also has an observation deck, restaurants and shops for visitors. It has been the tallest structure in South Asia since 2019. Sources give slightly different heights (350 m, 351.5 m or 356 m), but all agree it is the tallest.
+   লোটাস টাওয়ারের (কলম্বো লোটাস টাওয়ার নামেও পরিচিত) আকৃতি কুঁড়ি অবস্থার পদ্মফুলের মতো, যা শ্রীলঙ্কান সংস্কৃতিতে পবিত্রতার প্রতীক। এটি একটি *সেলফ-সাপোর্টেড টাওয়ার*, অর্থাৎ ইস্পাতের তারের টানে নয়, নিজের ভরেই দাঁড়িয়ে আছে। এটি মূলত টেলিভিশন-রেডিও সম্প্রচার ও টেলিযোগাযোগে ব্যবহৃত হয়, আর দর্শনার্থীদের জন্য আছে পর্যবেক্ষণ ডেক, রেস্তোরাঁ ও দোকান। ২০১৯ সাল থেকে এটিই দক্ষিণ এশিয়ার সর্বোচ্চ স্থাপনা। উৎসভেদে উচ্চতা কিছুটা ভিন্ন (৩৫০ মি, ৩৫১.৫ মি বা ৩৫৬ মি), তবে সর্বোচ্চ হওয়ার বিষয়ে সবাই একমত।
 
-   **Remember for the exam:**
-   - Tallest tower in South Asia: **Lotus Tower, Colombo, Sri Lanka** (about 350 m).
-   - It is a self-supported tower; a taller guyed radio mast in India (held up by cables) is not counted as a tower.
-   - Tallest building in the world: **Burj Khalifa**, Dubai (about 828 m).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - দক্ষিণ এশিয়ার সর্বোচ্চ টাওয়ার: **লোটাস টাওয়ার, কলম্বো, শ্রীলঙ্কা** (প্রায় ৩৫০ মিটার)।
+   - এটি সেলফ-সাপোর্টেড টাওয়ার; ভারতে তারের টানে দাঁড়ানো আরও উঁচু একটি রেডিও মাস্ট আছে, তবে সেটিকে টাওয়ার হিসেবে গোনা হয় না।
+   - বিশ্বের সর্বোচ্চ ভবন: **বুর্জ খলিফা**, দুবাই (প্রায় ৮২৮ মিটার)।
 
    </blockquote>
    </details>
@@ -10426,18 +10426,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 26 September.** The International Day for the Total Elimination of Nuclear Weapons is observed every year on **26 September**, including in 2022.
+   **সঠিক উত্তর: ২৬ সেপ্টেম্বর।** পারমাণবিক অস্ত্রের পূর্ণ বিলোপবিষয়ক আন্তর্জাতিক দিবস পালিত হয় প্রতি বছর **২৬ সেপ্টেম্বর**, ২০২২ সালেও তা-ই ছিল।
 
-   The UN General Assembly declared this day in December 2013 (resolution 68/32). The date marks a high-level General Assembly meeting on nuclear disarmament held on 26 September 2013 in New York. The day has been observed every year since 2014. Its aim is to raise public awareness and educate people about why nuclear weapons should be completely removed from the world. *Nuclear disarmament* means reducing and finally destroying all nuclear weapons.
+   জাতিসংঘ সাধারণ পরিষদ ২০১৩ সালের ডিসেম্বরে (৬৮/৩২ প্রস্তাব) দিনটি ঘোষণা করে। তারিখটি স্মরণ করিয়ে দেয় ২০১৩ সালের ২৬ সেপ্টেম্বর নিউইয়র্কে অনুষ্ঠিত পারমাণবিক নিরস্ত্রীকরণবিষয়ক উচ্চপর্যায়ের সাধারণ পরিষদ সভাকে। ২০১৪ সাল থেকে প্রতি বছর দিনটি পালিত হচ্ছে। এর উদ্দেশ্য হলো জনসচেতনতা বাড়ানো এবং পৃথিবী থেকে পারমাণবিক অস্ত্র পুরোপুরি কেন সরানো উচিত, তা মানুষকে বোঝানো। *পারমাণবিক নিরস্ত্রীকরণ* মানে পারমাণবিক অস্ত্র কমিয়ে শেষ পর্যন্ত সব ধ্বংস করে ফেলা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Day | Date |
+   | দিবস | তারিখ |
    |---|---|
-   | International Day for the Total Elimination of Nuclear Weapons | 26 September |
-   | International Day against Nuclear Tests | 29 August |
-   | Hiroshima atomic bombing | 6 August 1945 |
-   | Nagasaki atomic bombing | 9 August 1945 |
+   | পারমাণবিক অস্ত্রের পূর্ণ বিলোপবিষয়ক আন্তর্জাতিক দিবস | ২৬ সেপ্টেম্বর |
+   | পারমাণবিক পরীক্ষাবিরোধী আন্তর্জাতিক দিবস | ২৯ আগস্ট |
+   | হিরোশিমায় পরমাণু বোমা হামলা | ৬ আগস্ট ১৯৪৫ |
+   | নাগাসাকিতে পরমাণু বোমা হামলা | ৯ আগস্ট ১৯৪৫ |
 
    </blockquote>
    </details>
@@ -10448,15 +10448,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: "A World without Barriers".** This was the theme of **International Translation Day 2022**.
+   **সঠিক উত্তর: “আ ওয়ার্ল্ড উইদাউট ব্যারিয়ার্স”।** এটি ছিল **আন্তর্জাতিক অনুবাদ দিবস ২০২২**-এর প্রতিপাদ্য।
 
-   International Translation Day is celebrated every year on **30 September**, the feast day of **St. Jerome**, who translated the Bible into Latin and is called the patron saint of translators. The UN recognised the day in 2017. Its goal is to honour the work of translators and interpreters, who help people of different languages understand each other. The full 2022 theme set by the International Federation of Translators (FIT) was *"A World without Barriers: The Role of Language Professionals in Building Culture, Understanding and Lasting Peace"*. Some events used a different subtitle (for example on indigenous languages), but the core phrase "A World without Barriers" is the same everywhere.
+   আন্তর্জাতিক অনুবাদ দিবস পালিত হয় প্রতি বছর **৩০ সেপ্টেম্বর**, **সেন্ট জেরোমের** পর্বদিনে— যিনি বাইবেল ল্যাটিনে অনুবাদ করেছিলেন এবং অনুবাদকদের পৃষ্ঠপোষক সন্ত হিসেবে পরিচিত। জাতিসংঘ দিনটিকে স্বীকৃতি দেয় ২০১৭ সালে। এর উদ্দেশ্য অনুবাদক ও দোভাষীদের কাজকে সম্মান জানানো, যাঁরা ভিন্ন ভাষার মানুষকে পরস্পরকে বুঝতে সাহায্য করেন। ইন্টারন্যাশনাল ফেডারেশন অব ট্রান্সলেটরস (এফআইটি)-এর নির্ধারিত ২০২২ সালের পূর্ণ প্রতিপাদ্য ছিল *“আ ওয়ার্ল্ড উইদাউট ব্যারিয়ার্স: দ্য রোল অব ল্যাঙ্গুয়েজ প্রফেশনালস ইন বিল্ডিং কালচার, আন্ডারস্ট্যান্ডিং অ্যান্ড লাস্টিং পিস”*। কিছু আয়োজনে ভিন্ন উপশিরোনাম ব্যবহার হয়েছিল (যেমন আদিবাসী ভাষা নিয়ে), তবে মূল শব্দবন্ধ “আ ওয়ার্ল্ড উইদাউট ব্যারিয়ার্স” সর্বত্রই এক।
 
-   **Remember for the exam:**
-   - International Translation Day: **30 September** (St. Jerome's feast day).
-   - 2022 theme: **A World without Barriers**.
-   - Theme chosen by: International Federation of Translators (FIT).
-   - International Mother Language Day: 21 February (UNESCO).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - আন্তর্জাতিক অনুবাদ দিবস: **৩০ সেপ্টেম্বর** (সেন্ট জেরোমের পর্বদিন)।
+   - ২০২২ সালের প্রতিপাদ্য: **আ ওয়ার্ল্ড উইদাউট ব্যারিয়ার্স**।
+   - প্রতিপাদ্য নির্ধারণ করে: ইন্টারন্যাশনাল ফেডারেশন অব ট্রান্সলেটরস (এফআইটি)।
+   - আন্তর্জাতিক মাতৃভাষা দিবস: ২১ ফেব্রুয়ারি (ইউনেস্কো)।
 
    </blockquote>
    </details>
@@ -10467,17 +10467,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Annie Ernaux (France).** The French writer Annie Ernaux won the **Nobel Prize in Literature 2022**. The answer printed with the question is a misspelling of her name.
+   **সঠিক উত্তর: আনি এরনো (ফ্রান্স)।** ফরাসি লেখক আনি এরনো **২০২২ সালের সাহিত্যে নোবেল পুরস্কার** পান। প্রশ্নের সঙ্গে ছাপা উত্তরটি তাঁর নামের ভুল বানান।
 
-   Annie Ernaux was born in 1940 in Lillebonne, France. She writes short books based on her own life — about her family, social class, shame and the lives of women — in a very plain, direct style. Because her books mix memoir and fiction, they are often called *autobiographical* writing. The Swedish Academy praised her for "the courage and clinical acuity" with which she uncovers the roots of personal memory. She is the first French woman to win the Literature prize. Her well-known books include *The Years*, *A Man's Place* and *Happening*.
+   আনি এরনোর জন্ম ১৯৪০ সালে ফ্রান্সের লিলবনে। তিনি নিজের জীবনের ভিত্তিতে ছোট ছোট বই লেখেন— পরিবার, সামাজিক শ্রেণি, লজ্জা এবং নারীর জীবন নিয়ে— অত্যন্ত সরল, সরাসরি ভঙ্গিতে। তাঁর বইগুলোতে স্মৃতিকথা ও কথাসাহিত্য মিশে থাকায় এগুলোকে প্রায়ই *আত্মজৈবনিক* রচনা বলা হয়। সুইডিশ একাডেমি তাঁর প্রশংসা করে “যে সাহস ও শল্যনিপুণ তীক্ষ্ণতায়” তিনি ব্যক্তিগত স্মৃতির শেকড় উন্মোচন করেন, সে জন্য। সাহিত্যে নোবেলজয়ী প্রথম ফরাসি নারী তিনিই। তাঁর সুপরিচিত বইগুলোর মধ্যে আছে *দ্য ইয়ার্স*, *আ ম্যানস প্লেস* ও *হ্যাপেনিং*।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Item | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Nobel Literature 2022 | Annie Ernaux (France) |
-   | Nobel Peace 2022 | Ales Bialiatski (Belarus) with Memorial (Russia) and Center for Civil Liberties (Ukraine) |
-   | Nobel prizes awarded by | Swedish Academy (Literature); Norwegian Nobel Committee (Peace) |
+   | সাহিত্যে নোবেল ২০২২ | আনি এরনো (ফ্রান্স) |
+   | শান্তিতে নোবেল ২০২২ | আলেস বিয়ালিয়াৎস্কি (বেলারুশ), মেমোরিয়াল (রাশিয়া) ও সেন্টার ফর সিভিল লিবার্টিজ (ইউক্রেন) |
+   | নোবেল পুরস্কার দেয় | সুইডিশ একাডেমি (সাহিত্য); নরওয়েজীয় নোবেল কমিটি (শান্তি) |
 
    </blockquote>
    </details>
@@ -10489,14 +10489,14 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Uganda.** MoTIV is a creative hub and *makerspace* in Kampala, the capital of Uganda.
+   **সঠিক উত্তর: উগান্ডা।** মোটিভ (MoTIV) হলো উগান্ডার রাজধানী কাম্পালায় অবস্থিত একটি ক্রিয়েটিভ হাব ও *মেকারস্পেস*।
 
-   A *makerspace* is a shared workshop where young entrepreneurs, designers and artists can use tools and machines, get training and sell what they make. MoTIV was set up in March 2020 in an old vehicle workshop in the Bugolobi industrial area of Kampala, and it is described as **East Africa's largest makerspace**. It is part of the Innovation Village network and is supported by the Mastercard Foundation. It is asked in Bangladeshi exams because in **2021 MoTIV won the first UNESCO–Bangladesh prize for the creative economy**, a prize funded by Bangladesh and given through UNESCO.
+   *মেকারস্পেস* হলো অংশীদারত্বভিত্তিক কর্মশালা, যেখানে তরুণ উদ্যোক্তা, ডিজাইনার ও শিল্পীরা যন্ত্রপাতি ব্যবহার করতে পারেন, প্রশিক্ষণ নিতে পারেন এবং নিজেদের তৈরি পণ্য বিক্রি করতে পারেন। মোটিভ গড়ে ওঠে ২০২০ সালের মার্চে, কাম্পালার বুগোলোবি শিল্পাঞ্চলের একটি পুরোনো গাড়ির ওয়ার্কশপে, আর একে বলা হয় **পূর্ব আফ্রিকার বৃহত্তম মেকারস্পেস**। এটি ইনোভেশন ভিলেজ নেটওয়ার্কের অংশ এবং মাস্টারকার্ড ফাউন্ডেশনের সহায়তাপুষ্ট। বাংলাদেশি পরীক্ষায় এটি আসে, কারণ **২০২১ সালে মোটিভ সৃজনশীল অর্থনীতিবিষয়ক প্রথম ইউনেস্কো-বাংলাদেশ পুরস্কার জেতে**— বাংলাদেশের অর্থায়নে ইউনেস্কোর মাধ্যমে দেওয়া একটি পুরস্কার।
 
-   **Remember for the exam:**
-   - MoTIV: makerspace / creative hub in **Kampala, Uganda**.
-   - Won the inaugural UNESCO–Bangladesh prize for the creative economy (2021).
-   - Uganda: capital Kampala; East African country on Lake Victoria.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মোটিভ: **উগান্ডার কাম্পালায়** অবস্থিত মেকারস্পেস / ক্রিয়েটিভ হাব।
+   - সৃজনশীল অর্থনীতিবিষয়ক প্রথম ইউনেস্কো-বাংলাদেশ পুরস্কার জেতে (২০২১)।
+   - উগান্ডা: রাজধানী কাম্পালা; ভিক্টোরিয়া হ্রদের তীরবর্তী পূর্ব আফ্রিকার দেশ।
 
    </blockquote>
    </details>
