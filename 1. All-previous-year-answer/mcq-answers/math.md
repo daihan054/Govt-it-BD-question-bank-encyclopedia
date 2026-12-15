@@ -38,24 +38,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 35.** Put x = 2 and y = 3 into the expression and follow the order of operations.
+   **সঠিক উত্তর: (c) ৩৫।** রাশিটিতে x = ২ এবং y = ৩ বসিয়ে গাণিতিক ক্রম মেনে হিসাব করুন।
 
-   The order of operations says: powers first, then multiplication, then addition. So square each number before multiplying by its coefficient (the number in front).
+   গাণিতিক ক্রম অনুযায়ী আগে ঘাত, তারপর গুণ, সবশেষে যোগ। তাই প্রতিটি সংখ্যাকে আগে বর্গ করতে হবে, এরপর তার সহগ (সামনের সংখ্যা) দিয়ে গুণ করতে হবে।
 
-   - Step 1: $x^2 = 2^2 = 4$ and $y^2 = 3^2 = 9$.
-   - Step 2: $2x^2 = 2 \times 4 = 8$ and $3y^2 = 3 \times 9 = 27$.
-   - Step 3: $2x^2 + 3y^2 = 8 + 27 = 35$.
+   - ধাপ ১: $x^2 = 2^2 = 4$ এবং $y^2 = 3^2 = 9$।
+   - ধাপ ২: $2x^2 = 2 \times 4 = 8$ এবং $3y^2 = 3 \times 9 = 27$।
+   - ধাপ ৩: $2x^2 + 3y^2 = 8 + 27 = 35$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 25 is the value of $(x+y)^2$, a different expression.
-   - (b) 30 and (d) 40 come from slips in multiplying or adding.
+   - (a) ২৫ হলো $(x+y)^2$-এর মান, যা ভিন্ন একটি রাশি।
+   - (b) ৩০ ও (d) ৪০ আসে গুণ বা যোগে ভুল করলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $(2x)^2 = 4x^2$, but $2x^2 = 2 \cdot x^2$. The power applies only to what is directly under it.
-   - Useful identities: $(x+y)^2 = x^2 + 2xy + y^2$, $(x-y)^2 = x^2 - 2xy + y^2$, $x^2 - y^2 = (x+y)(x-y)$.
-   - With x = 2, y = 3: $(x+y)^2 = 25$, $x^2 + y^2 = 13$, $x^2 - y^2 = -5$.
+   - $(2x)^2 = 4x^2$, কিন্তু $2x^2 = 2 \cdot x^2$। ঘাত কেবল তার ঠিক নিচের রাশির ওপরেই প্রযোজ্য।
+   - কাজের সূত্র: $(x+y)^2 = x^2 + 2xy + y^2$, $(x-y)^2 = x^2 - 2xy + y^2$, $x^2 - y^2 = (x+y)(x-y)$।
+   - x = ২, y = ৩ হলে: $(x+y)^2 = 25$, $x^2 + y^2 = 13$, $x^2 - y^2 = -5$।
 
    </blockquote>
    </details>
@@ -72,29 +72,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) −5/4.** Since x/y = 1/3, take x = 1 and y = 3. Then (x² + y²)/(x² − y²) = (1 + 9)/(1 − 9) = 10/(−8) = −5/4.
+   **সঠিক উত্তর: (c) −৫/৪।** যেহেতু x/y = ১/৩, তাই x = ১ ও y = ৩ ধরুন। তখন (x² + y²)/(x² − y²) = (১ + ৯)/(১ − ৯) = ১০/(−৮) = −৫/৪।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: x/y = 1/3 means y = 3x. Any pair in this ratio gives the same answer, so choose x = 1, y = 3.
-   - Step 2: x² + y² = 1 + 9 = 10.
-   - Step 3: x² − y² = 1 − 9 = −8.
-   - Step 4: 10/(−8) = **−5/4**.
+   - ধাপ ১: x/y = ১/৩ মানে y = ৩x। এই অনুপাতের যেকোনো জোড়াই একই উত্তর দেয়, তাই x = ১, y = ৩ বেছে নিন।
+   - ধাপ ২: x² + y² = ১ + ৯ = ১০।
+   - ধাপ ৩: x² − y² = ১ − ৯ = −৮।
+   - ধাপ ৪: ১০/(−৮) = **−৫/৪**।
 
-   General method: divide top and bottom by y². You get (x²/y² + 1)/(x²/y² − 1) = (1/9 + 1)/(1/9 − 1) = (10/9)/(−8/9) = −10/8 = −5/4.
+   সাধারণ পদ্ধতি: লব ও হরকে y² দিয়ে ভাগ করুন। পাবেন (x²/y² + 1)/(x²/y² − 1) = (১/৯ + ১)/(১/৯ − ১) = (১০/৯)/(−৮/৯) = −১০/৮ = −৫/৪।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) −10/9: this is only the top part 10/9 with a wrong sign.
-   - (b) 5/4: the sign is wrong; x² − y² is negative because y > x.
-   - (d) −5/3: an arithmetic slip; the denominator is −8, not −6.
+   - (a) −১০/৯: এটি কেবল লবের অংশ ১০/৯, তাও ভুল চিহ্নসহ।
+   - (b) ৫/৪: চিহ্ন ভুল; y > x হওয়ায় x² − y² ঋণাত্মক।
+   - (d) −৫/৩: হিসাবের ভুল; হর −৮, −৬ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - If x/y = k, then (x² + y²)/(x² − y²) = (k² + 1)/(k² − 1).
-   - And (x + y)/(x − y) = (k + 1)/(k − 1). Here (1/3 + 1)/(1/3 − 1) = −2.
-   - *Componendo-dividendo*: if a/b = c/d, then (a + b)/(a − b) = (c + d)/(c − d).
-   - Shortcut: plug in the smallest numbers that fit the ratio.
+   - যদি x/y = k হয়, তবে (x² + y²)/(x² − y²) = (k² + 1)/(k² − 1)।
+   - আবার (x + y)/(x − y) = (k + 1)/(k − 1)। এখানে (১/৩ + ১)/(১/৩ − ১) = −২।
+   - *যোগ-বিয়োগ প্রক্রিয়া (componendo-dividendo)*: a/b = c/d হলে (a + b)/(a − b) = (c + d)/(c − d)।
+   - সংক্ষিপ্ত কৌশল: অনুপাতের সঙ্গে মেলে এমন সবচেয়ে ছোট সংখ্যা বসিয়ে দিন।
 
    </blockquote>
    </details>
@@ -111,29 +111,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 60.** P + C + M = C + 120, so P + M = 120. The average of Physics and Mathematics is 120 ÷ 2 = 60.
+   **সঠিক উত্তর: (b) ৬০।** P + C + M = C + ১২০, অর্থাৎ P + M = ১২০। পদার্থবিজ্ঞান ও গণিতের গড় = ১২০ ÷ ২ = ৬০।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Let the marks be P (Physics), C (Chemistry) and M (Mathematics).
-   - Step 2: The total of all three is 120 more than Chemistry: P + C + M = C + 120.
-   - Step 3: Subtract C from both sides: P + M = 120.
-   - Step 4: *Average* = sum ÷ number of items. So the average of P and M = 120 ÷ 2 = **60**.
+   - ধাপ ১: নম্বরগুলো ধরুন P (পদার্থবিজ্ঞান), C (রসায়ন) ও M (গণিত)।
+   - ধাপ ২: তিনটির মোট নম্বর রসায়নের চেয়ে ১২০ বেশি: P + C + M = C + ১২০।
+   - ধাপ ৩: উভয় পক্ষ থেকে C বিয়োগ করুন: P + M = ১২০।
+   - ধাপ ৪: *গড়* = সমষ্টি ÷ সংখ্যা। তাই P ও M-এর গড় = ১২০ ÷ ২ = **৬০**।
 
-   The Chemistry mark cancels out, so we do not need to know it.
+   রসায়নের নম্বরটি কাটাকাটি হয়ে যায়, তাই সেটি জানার দরকারই নেই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 40: this is 120 ÷ 3, dividing by three subjects instead of two.
-   - (c) 120: this is the total P + M, not the average.
-   - (d) Cannot be determined: it can be found, because C cancels.
+   - (a) ৪০: এটি ১২০ ÷ ৩, অর্থাৎ দুইয়ের বদলে তিন বিষয় দিয়ে ভাগ করা।
+   - (c) ১২০: এটি P + M-এর সমষ্টি, গড় নয়।
+   - (d) নির্ণয় করা সম্ভব নয়: সম্ভব, কারণ C কাটাকাটি হয়ে যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Average = total ÷ count; total = average × count.
-   - "Total is k more than one item" → the sum of the other items is k.
-   - If one item is removed from a group, new total = old total − that item.
-   - Before choosing "cannot be determined", check whether the unknown cancels.
+   - গড় = সমষ্টি ÷ সংখ্যা; সমষ্টি = গড় × সংখ্যা।
+   - “সমষ্টি কোনো একটি রাশির চেয়ে k বেশি” → বাকি রাশিগুলোর সমষ্টি k।
+   - কোনো দল থেকে একটি রাশি বাদ দিলে, নতুন সমষ্টি = পুরোনো সমষ্টি − সেই রাশি।
+   - “নির্ণয় করা সম্ভব নয়” বেছে নেওয়ার আগে দেখুন অজানা রাশিটি কাটাকাটি হয়ে যায় কি না।
 
    </blockquote>
    </details>
@@ -150,33 +150,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) a + 1.** Open the innermost bracket first, then the outer one: a − {a − (a + 1)} = a − {−1} = a + 1.
+   **সঠিক উত্তর: (ঘ) a + 1।** আগে ভেতরের বন্ধনী, তারপর বাইরেরটি খুলুন: a − {a − (a + 1)} = a − {−1} = a + 1।
 
-   **Step-by-step work**
+   **ধাপে ধাপে সমাধান**
 
-   We follow the bracket rule (often called BODMAS): solve the innermost bracket first, and watch the minus sign in front of every bracket.
+   আমরা বন্ধনীর নিয়ম (যাকে প্রায়ই BODMAS বলা হয়) মেনে চলি: আগে সবচেয়ে ভেতরের বন্ধনী সমাধান করুন, আর প্রতিটি বন্ধনীর আগের বিয়োগ চিহ্নের দিকে নজর রাখুন।
 
-   - Step 1: Remove the small bracket. A minus sign in front of a bracket flips every sign inside it: a − (a + 1) = a − a − 1 = −1.
-   - Step 2: Put this back into the curly bracket: {a − (a + 1)} = {−1}.
-   - Step 3: Remove the curly bracket. Again the minus sign flips the sign: a − {−1} = a + 1.
+   - ধাপ ১: ছোট বন্ধনী সরান। বন্ধনীর আগে বিয়োগ চিহ্ন থাকলে ভেতরের প্রতিটি চিহ্ন উল্টে যায়: a − (a + 1) = a − a − 1 = −1।
+   - ধাপ ২: এটি দ্বিতীয় বন্ধনীতে বসান: {a − (a + 1)} = {−1}।
+   - ধাপ ৩: দ্বিতীয় বন্ধনী সরান। এবারও বিয়োগ চিহ্ন ভেতরের চিহ্ন উল্টে দেয়: a − {−1} = a + 1।
 
-   **Quick check:** put a = 5. Then 5 − {5 − 6} = 5 − (−1) = 6, and a + 1 = 6. It matches.
+   **দ্রুত যাচাই:** a = ৫ ধরুন। তখন ৫ − {৫ − ৬} = ৫ − (−১) = ৬, আর a + 1 = ৬। মিলে যাচ্ছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) a: you get this if you forget that a minus before a bracket changes the sign of the 1.
-   - (খ) 1: this is only the value of a − (a − 1), not of the given expression.
-   - (গ) a − 1: this comes from dropping the outer minus sign by mistake.
+   - (ক) a: বন্ধনীর আগের বিয়োগ চিহ্ন ১-এর চিহ্ন বদলে দেয়, এটি ভুলে গেলে এই উত্তর আসে।
+   - (খ) 1: এটি কেবল a − (a − 1)-এর মান, প্রদত্ত রাশির নয়।
+   - (গ) a − 1: বাইরের বিয়োগ চিহ্নটি ভুলে বাদ দিলে এটি আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rule | Example |
+   | নিয়ম | উদাহরণ |
    |---|---|
-   | Order of brackets | first ( ), then { }, then [ ] |
-   | Minus before a bracket | −(x + y) = −x − y |
-   | Plus before a bracket | +(x − y) = x − y |
-   | Two minus signs | −(−k) = +k |
-   | BODMAS order | Brackets → Of → Division → Multiplication → Addition → Subtraction |
+   | বন্ধনীর ক্রম | প্রথমে ( ), তারপর { }, তারপর [ ] |
+   | বন্ধনীর আগে বিয়োগ | −(x + y) = −x − y |
+   | বন্ধনীর আগে যোগ | +(x − y) = x − y |
+   | দুটি বিয়োগ চিহ্ন | −(−k) = +k |
+   | BODMAS ক্রম | বন্ধনী → অব → ভাগ → গুণ → যোগ → বিয়োগ |
 
    </blockquote>
    </details>
@@ -193,33 +193,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ২.** From x² + x + 1 = 0 we get x³ = 1, so x²¹ = (x³)⁷ = 1 and 1/x²¹ = 1. The sum is 1 + 1 = 2.
+   **সঠিক উত্তর: (খ) ২।** x² + x + 1 = 0 থেকে পাই x³ = 1, তাই x²¹ = (x³)⁷ = 1 এবং 1/x²¹ = 1। সমষ্টি 1 + 1 = 2।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Multiply both sides of x² + x + 1 = 0 by (x − 1).
-   - Step 2: (x − 1)(x² + x + 1) = x³ − 1. So x³ − 1 = 0, which means x³ = 1.
-   - Step 3: 21 is a multiple of 3 (21 = 3 × 7). So x²¹ = (x³)⁷ = 1⁷ = 1.
-   - Step 4: 1/x²¹ = 1/1 = 1.
-   - Step 5: x²¹ + 1/x²¹ = 1 + 1 = **2**.
+   - ধাপ ১: x² + x + 1 = 0-এর উভয় পক্ষকে (x − 1) দিয়ে গুণ করুন।
+   - ধাপ ২: (x − 1)(x² + x + 1) = x³ − 1। তাই x³ − 1 = 0, অর্থাৎ x³ = 1।
+   - ধাপ ৩: ২১ হলো ৩-এর গুণিতক (২১ = ৩ × ৭)। তাই x²¹ = (x³)⁷ = 1⁷ = 1।
+   - ধাপ ৪: 1/x²¹ = 1/1 = 1।
+   - ধাপ ৫: x²¹ + 1/x²¹ = 1 + 1 = **2**।
 
-   The roots of x² + x + 1 = 0 are not real numbers. They are the two *complex cube roots of unity* (usually written ω and ω²). "Cube root of unity" simply means a number whose cube is 1. We never need their exact value; we only need the fact x³ = 1.
+   x² + x + 1 = 0-এর মূলগুলো বাস্তব সংখ্যা নয়। এগুলো হলো *এককের দুটি জটিল ঘনমূল* (সাধারণত ω ও ω² লেখা হয়)। “এককের ঘনমূল” মানে এমন সংখ্যা, যার ঘন ১। এদের প্রকৃত মান আমাদের কখনোই লাগে না; কেবল x³ = 1 তথ্যটুকুই যথেষ্ট।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ১: this would need x²¹ + 1/x²¹ to be 1, but each part is already 1.
-   - (গ) ৪ and (ঘ) ৮: these come from wrongly squaring or cubing the result (for example (x³ + 1/x³)³ = 8 is a different question).
+   - (ক) ১: এর জন্য x²¹ + 1/x²¹ = ১ হতে হতো, অথচ প্রতিটি অংশই ইতিমধ্যে ১।
+   - (গ) ৪ ও (ঘ) ৮: ফলাফলকে ভুলভাবে বর্গ বা ঘন করলে এগুলো আসে (যেমন (x³ + 1/x³)³ = 8 সম্পূর্ণ ভিন্ন একটি প্রশ্ন)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Given | Key fact | Result for xⁿ + 1/xⁿ |
+   | প্রদত্ত | মূল তথ্য | xⁿ + 1/xⁿ-এর ফল |
    |---|---|---|
-   | x² + x + 1 = 0 | x³ = 1 | n a multiple of 3 → **2**; otherwise → **−1** |
-   | x² − x + 1 = 0 | x³ = −1 | n odd multiple of 3 → −2; even multiple of 3 → 2 |
-   | x + 1/x = 2 | x = 1 | always 2 |
+   | x² + x + 1 = 0 | x³ = 1 | n ৩-এর গুণিতক হলে → **২**; নয়তো → **−১** |
+   | x² − x + 1 = 0 | x³ = −1 | n ৩-এর বিজোড় গুণিতক হলে → −২; জোড় গুণিতক হলে → ২ |
+   | x + 1/x = 2 | x = 1 | সবসময় ২ |
 
-   - Shortcut: divide the power by 3. Remainder 0 → answer 2; remainder 1 or 2 → answer −1.
-   - Also: 1 + ω + ω² = 0 and ω³ = 1.
+   - সংক্ষিপ্ত কৌশল: ঘাতকে ৩ দিয়ে ভাগ করুন। ভাগশেষ ০ → উত্তর ২; ভাগশেষ ১ বা ২ → উত্তর −১।
+   - আরও: 1 + ω + ω² = 0 এবং ω³ = 1।
 
    </blockquote>
    </details>
@@ -236,29 +236,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) −৩.** Solving the two equations gives a = 3√3/2 and b = −√3/2, so a/b = −3.
+   **সঠিক উত্তর: (ক) −৩।** সমীকরণ দুটি সমাধান করে পাই a = ৩√৩/২ এবং b = −√৩/২, তাই a/b = −৩।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: We have a + b = √3 and b = a − 2√3.
-   - Step 2: Put the second one into the first: a + (a − 2√3) = √3.
-   - Step 3: 2a − 2√3 = √3, so 2a = 3√3, and a = 3√3/2.
-   - Step 4: b = a − 2√3 = 3√3/2 − 4√3/2 = −√3/2.
-   - Step 5: a/b = (3√3/2) ÷ (−√3/2) = 3 ÷ (−1) = **−3**.
+   - ধাপ ১: আমাদের আছে a + b = √৩ এবং b = a − ২√৩।
+   - ধাপ ২: দ্বিতীয়টি প্রথমটিতে বসান: a + (a − ২√৩) = √৩।
+   - ধাপ ৩: ২a − ২√৩ = √৩, তাই ২a = ৩√৩, অর্থাৎ a = ৩√৩/২।
+   - ধাপ ৪: b = a − ২√৩ = ৩√৩/২ − ৪√৩/২ = −√৩/২।
+   - ধাপ ৫: a/b = (৩√৩/২) ÷ (−√৩/২) = ৩ ÷ (−১) = **−৩**।
 
-   This method is called *substitution*: you take the value of one letter from one equation and put it into the other. Then only one unknown is left, and you can solve it.
+   এই পদ্ধতির নাম *প্রতিস্থাপন*: এক সমীকরণ থেকে একটি চলকের মান নিয়ে অন্যটিতে বসানো হয়। তখন কেবল একটি অজানা রাশি থাকে এবং সেটি সমাধান করা যায়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) ৩: the sign is lost. b is negative, so a/b must be negative.
-   - (গ) √3/2: this is only the size of b, not the ratio.
-   - (ঘ) −3√3: the √3 cancels in the division, so it cannot stay in the answer.
+   - (খ) ৩: চিহ্ন বাদ পড়েছে। b ঋণাত্মক, তাই a/b অবশ্যই ঋণাত্মক হবে।
+   - (গ) √৩/২: এটি কেবল b-এর মান, অনুপাত নয়।
+   - (ঘ) −৩√৩: ভাগ করার সময় √৩ কাটাকাটি হয়ে যায়, তাই এটি উত্তরে থাকতে পারে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Quick trick: subtract the two facts. From b = a − 2√3 we get a − b = 2√3. With a + b = √3, add them: 2a = 3√3; subtract them: 2b = −√3. So a : b = 3√3 : −√3 = −3.
-   - When one value is negative, check the sign of a ratio before choosing.
-   - √3 × √3 = 3, and √3/√3 = 1 — surds cancel when they appear in both top and bottom.
+   - দ্রুত কৌশল: দুটি তথ্য বিয়োগ করুন। b = a − ২√৩ থেকে পাই a − b = ২√৩। a + b = √৩-এর সঙ্গে যোগ করলে: ২a = ৩√৩; বিয়োগ করলে: ২b = −√৩। তাই a : b = ৩√৩ : −√৩ = −৩।
+   - কোনো মান ঋণাত্মক হলে অনুপাত বাছাইয়ের আগে চিহ্ন যাচাই করে নিন।
+   - √৩ × √৩ = ৩, আর √৩/√৩ = ১ — লব ও হর দুই জায়গায় থাকলে করণী কাটাকাটি হয়ে যায়।
 
    </blockquote>
    </details>
