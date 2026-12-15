@@ -12509,26 +12509,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Mars.** Mars is called the **Red Planet** because its surface rocks and dust are rich in **iron oxide** (rust), which looks reddish-orange.
+   **সঠিক উত্তর: (ক) মঙ্গল।** মঙ্গলকে **লাল গ্রহ** বলা হয়, কারণ এর পৃষ্ঠের পাথর ও ধুলায় প্রচুর **আয়রন অক্সাইড** (মরচে) আছে, যা দেখতে লালচে-কমলা।
 
-   Iron in Martian rocks reacted long ago with oxygen and water and turned into iron oxide. Wind then broke this rust into fine dust and spread it over the whole planet, so Mars looks red even from Earth. Recent ESA research suggests the main rust mineral may be a water-rich form called ferrihydrite, but the basic reason, iron oxide, stays the same.
+   মঙ্গলের পাথরে থাকা লোহা বহুকাল আগে অক্সিজেন ও পানির সঙ্গে বিক্রিয়া করে আয়রন অক্সাইডে পরিণত হয়। এরপর বাতাস সেই মরচে গুঁড়ো করে মিহি ধুলায় পরিণত করে পুরো গ্রহে ছড়িয়ে দেয়, তাই পৃথিবী থেকেও মঙ্গলকে লাল দেখায়। ইএসএ-র সাম্প্রতিক গবেষণা বলছে, প্রধান মরচে-খনিজটি হয়তো ফেরিহাইড্রাইট নামের পানিসমৃদ্ধ একটি রূপ, তবে মূল কারণ— আয়রন অক্সাইড— একই থাকে।
 
-   **Why the other options are wrong:**
-   - (খ) Mercury: the smallest planet and closest to the Sun; it is grey and rocky.
-   - (গ) Jupiter: the largest planet, a gas giant with coloured bands and the Great Red Spot, but it is not called the red planet.
-   - (ঘ) Venus: the hottest planet, covered in thick yellowish clouds; called the Morning/Evening Star.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) বুধ: ক্ষুদ্রতম গ্রহ এবং সূর্যের সবচেয়ে কাছের; এটি ধূসর ও পাথুরে।
+   - (গ) বৃহস্পতি: বৃহত্তম গ্রহ, রঙিন ব্যান্ড ও গ্রেট রেড স্পটসহ একটি গ্যাসীয় দানব, তবে একে লাল গ্রহ বলা হয় না।
+   - (ঘ) শুক্র: উষ্ণতম গ্রহ, পুরু হলদেটে মেঘে ঢাকা; একে বলা হয় শুকতারা/সন্ধ্যাতারা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Nickname | Planet |
+   | ডাকনাম | গ্রহ |
    |---|---|
-   | Red Planet | Mars |
-   | Blue Planet | Earth |
-   | Morning / Evening Star, Earth's twin | Venus |
-   | Largest planet | Jupiter |
-   | Planet with the most famous rings | Saturn |
-   | Green planet / rolls on its side | Uranus |
-   | Smallest and closest to the Sun | Mercury |
+   | লাল গ্রহ | মঙ্গল |
+   | নীল গ্রহ | পৃথিবী |
+   | শুকতারা / সন্ধ্যাতারা, পৃথিবীর যমজ | শুক্র |
+   | বৃহত্তম গ্রহ | বৃহস্পতি |
+   | সবচেয়ে বিখ্যাত বলয়যুক্ত গ্রহ | শনি |
+   | সবুজ গ্রহ / কাত হয়ে গড়িয়ে চলে | ইউরেনাস |
+   | ক্ষুদ্রতম ও সূর্যের সবচেয়ে কাছের | বুধ |
 
    </blockquote>
    </details>
@@ -12545,26 +12545,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Vitamin D.** The skin makes vitamin D when it is exposed to the **ultraviolet-B (UVB)** rays in sunlight, so it is called the *sunshine vitamin*.
+   **সঠিক উত্তর: (d) ভিটামিন ডি।** সূর্যালোকের **আল্ট্রাভায়োলেট-বি (ইউভিবি)** রশ্মির সংস্পর্শে এলে ত্বক ভিটামিন ডি তৈরি করে, তাই একে বলা হয় *সানশাইন ভিটামিন*।
 
-   The skin contains a cholesterol-like substance called *7-dehydrocholesterol*. When UVB light hits it, it changes into previtamin D3 and then into vitamin D3. The liver and kidneys later convert it into its active form. Vitamin D helps the body absorb **calcium and phosphorus**, so it keeps bones and teeth strong. Sunscreen, dark skin pigment and winter sunlight reduce how much vitamin D the skin can make.
+   ত্বকে কোলেস্টেরল-সদৃশ একটি পদার্থ থাকে, যার নাম *৭-ডিহাইড্রোকোলেস্টেরল*। ইউভিবি আলো এতে পড়লে তা প্রথমে প্রিভিটামিন ডি৩ এবং পরে ভিটামিন ডি৩-তে রূপান্তরিত হয়। এরপর যকৃৎ ও বৃক্ক একে সক্রিয় রূপে পরিণত করে। ভিটামিন ডি শরীরকে **ক্যালসিয়াম ও ফসফরাস** শোষণে সাহায্য করে, ফলে হাড় ও দাঁত মজবুত থাকে। সানস্ক্রিন, ত্বকের গাঢ় রঞ্জক ও শীতকালের সূর্যালোক ত্বকের ভিটামিন ডি তৈরির পরিমাণ কমিয়ে দেয়।
 
-   **Why the other options are wrong:**
-   - (a) Vitamin A: comes from food (carrot, liver, leafy vegetables); needed for eyesight.
-   - (b) Vitamin B: a group of water-soluble vitamins taken from food.
-   - (c) Vitamin C: humans cannot make it; we must eat citrus fruits, amla, guava and similar foods.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ভিটামিন এ: আসে খাবার থেকে (গাজর, যকৃৎ, শাকসবজি); দৃষ্টিশক্তির জন্য দরকারি।
+   - (b) ভিটামিন বি: খাবার থেকে পাওয়া পানিতে দ্রবণীয় ভিটামিনের একটি গ্রুপ।
+   - (c) ভিটামিন সি: মানুষ এটি তৈরি করতে পারে না; লেবুজাতীয় ফল, আমলকী, পেয়ারা ইত্যাদি খেতে হয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Vitamin | Deficiency disease | Note |
+   | ভিটামিন | অভাবজনিত রোগ | মন্তব্য |
    |---|---|---|
-   | A | Night blindness | fat-soluble |
-   | B1 | Beriberi | water-soluble |
-   | C | Scurvy | water-soluble; lost on heating |
-   | D | Rickets (children), osteomalacia (adults) | made in skin by sunlight |
-   | K | Blood does not clot | helps clotting |
+   | এ | রাতকানা | চর্বিতে দ্রবণীয় |
+   | বি১ | বেরিবেরি | পানিতে দ্রবণীয় |
+   | সি | স্কার্ভি | পানিতে দ্রবণীয়; তাপে নষ্ট হয় |
+   | ডি | রিকেটস (শিশু), অস্টিওম্যালেশিয়া (প্রাপ্তবয়স্ক) | সূর্যালোকে ত্বকে তৈরি হয় |
+   | কে | রক্ত জমাট বাঁধে না | রক্ত জমাট বাঁধতে সাহায্য করে |
 
-   - Fat-soluble vitamins: **A, D, E, K**.
+   - চর্বিতে দ্রবণীয় ভিটামিন: **এ, ডি, ই, কে**।
 
    </blockquote>
    </details>
@@ -12581,23 +12581,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) v = f × λ.** The speed of a wave equals its **frequency multiplied by its wavelength**.
+   **সঠিক উত্তর: (c) v = f × λ।** তরঙ্গের বেগ সমান এর **কম্পাঙ্ক গুণ তরঙ্গদৈর্ঘ্য**।
 
-   *Frequency* (f) is how many complete waves pass a point each second, measured in hertz (Hz). *Wavelength* (λ) is the length of one complete wave, measured in metres. In one second, f waves pass, and each is λ metres long, so the wave moves f × λ metres every second. That distance per second is the speed v.
+   *কম্পাঙ্ক* (f) হলো প্রতি সেকেন্ডে কোনো বিন্দু অতিক্রম করা পূর্ণ তরঙ্গের সংখ্যা, একক হার্টজ (Hz)। *তরঙ্গদৈর্ঘ্য* (λ) হলো একটি পূর্ণ তরঙ্গের দৈর্ঘ্য, একক মিটার। এক সেকেন্ডে f সংখ্যক তরঙ্গ অতিক্রম করে, আর প্রতিটির দৈর্ঘ্য λ মিটার; তাই তরঙ্গটি প্রতি সেকেন্ডে f × λ মিটার এগোয়। প্রতি সেকেন্ডের এই দূরত্বই বেগ v।
 
-   Example: a sound wave of 340 Hz with wavelength 1 m travels at 340 × 1 = 340 m/s.
+   উদাহরণ: ৩৪০ Hz কম্পাঙ্কের একটি শব্দতরঙ্গের তরঙ্গদৈর্ঘ্য ১ মিটার হলে এর বেগ ৩৪০ × ১ = ৩৪০ মি/সে।
 
-   **Why the other options are wrong:**
-   - (a) v = f / λ: units would be 1/(s·m), not m/s.
-   - (b) v = λ / f: units would be m·s, not m/s.
-   - (d) v = f + λ: you cannot add a frequency to a length.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) v = f / λ: এতে একক হবে ১/(সে·মি), মি/সে নয়।
+   - (b) v = λ / f: এতে একক হবে মি·সে, মি/সে নয়।
+   - (d) v = f + λ: কম্পাঙ্কের সঙ্গে দৈর্ঘ্য যোগ করা যায় না।
 
-   **Remember for the exam:**
-   - v = fλ, so λ = v / f and f = v / λ.
-   - Time period T = 1 / f, so v = λ / T.
-   - For light and all electromagnetic waves: c = fλ, with c ≈ 3 × 10⁸ m/s.
-   - Speed of sound in air ≈ 332 m/s at 0 °C (about 343 m/s at 20 °C).
-   - When a wave goes into a new medium, its **frequency stays the same**; speed and wavelength change.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - v = fλ, তাই λ = v / f এবং f = v / λ।
+   - পর্যায়কাল T = 1 / f, তাই v = λ / T।
+   - আলো ও সব তড়িৎচুম্বকীয় তরঙ্গের জন্য: c = fλ, যেখানে c ≈ ৩ × ১০⁸ মি/সে।
+   - বাতাসে শব্দের বেগ ০ °সে-তে ≈ ৩৩২ মি/সে (২০ °সে-তে প্রায় ৩৪৩ মি/সে)।
+   - তরঙ্গ নতুন মাধ্যমে ঢুকলে এর **কম্পাঙ্ক অপরিবর্তিত থাকে**; বেগ ও তরঙ্গদৈর্ঘ্য বদলায়।
 
    </blockquote>
    </details>
@@ -12614,20 +12614,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Schrödinger.** The **Schrödinger equation** describes how the *wave function* of a particle such as an electron behaves, so it is the equation of the wave nature of matter.
+   **সঠিক উত্তর: (a) শ্রোডিঙ্গার।** **শ্রোডিঙ্গার সমীকরণ** বর্ণনা করে ইলেকট্রনের মতো কণার *তরঙ্গ অপেক্ষক* কীভাবে আচরণ করে, অর্থাৎ এটিই পদার্থের তরঙ্গধর্মের সমীকরণ।
 
-   In 1924 Louis de Broglie suggested that every moving particle also behaves like a wave (a *matter wave*). In 1926 Erwin Schrödinger wrote an equation for this wave. Its solution, the wave function ψ (psi), tells us where the particle is likely to be: the square |ψ|² gives the probability of finding the particle at a point. This is the basis of quantum mechanics and of the modern picture of electron orbitals in atoms.
+   ১৯২৪ সালে লুই দ্য ব্রোয় প্রস্তাব করেন যে, প্রতিটি গতিশীল কণাই তরঙ্গের মতোও আচরণ করে (*পদার্থ তরঙ্গ*)। ১৯২৬ সালে এরউইন শ্রোডিঙ্গার এই তরঙ্গের জন্য একটি সমীকরণ লেখেন। এর সমাধান, তরঙ্গ অপেক্ষক ψ (সাই), আমাদের বলে কণাটি কোথায় থাকার সম্ভাবনা বেশি: ψ-এর বর্গ |ψ|² কোনো বিন্দুতে কণাটি পাওয়ার সম্ভাবনা দেয়। এটিই কোয়ান্টাম বলবিদ্যার এবং পরমাণুর ইলেকট্রন অরবিটালের আধুনিক চিত্রের ভিত্তি।
 
-   **Why the other options are wrong:**
-   - (b) Maxwell's equations: describe electric and magnetic fields and electromagnetic waves (light), not matter waves.
-   - (c) "Newton's wave equation": there is no such standard equation; Newton's laws describe classical motion.
-   - (d) Gauss-Jordan: a method in linear algebra for solving systems of equations; not a physics law.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) ম্যাক্সওয়েলের সমীকরণ: তড়িৎ ও চৌম্বক ক্ষেত্র এবং তড়িৎচুম্বকীয় তরঙ্গ (আলো) বর্ণনা করে, পদার্থ তরঙ্গ নয়।
+   - (c) “নিউটনের তরঙ্গ সমীকরণ”: এমন কোনো প্রমিত সমীকরণ নেই; নিউটনের সূত্রগুলো চিরায়ত গতি বর্ণনা করে।
+   - (d) গাউস-জর্ডান: রৈখিক বীজগণিতে সমীকরণজোট সমাধানের একটি পদ্ধতি; পদার্থবিজ্ঞানের সূত্র নয়।
 
-   **Remember for the exam:**
-   - de Broglie wavelength: λ = h / p (h = Planck's constant, p = momentum).
-   - Heisenberg: uncertainty principle (cannot know exact position and momentum together).
-   - Planck: energy of light comes in packets, E = hf.
-   - Einstein: photoelectric effect (Nobel Prize 1921).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - দ্য ব্রোয় তরঙ্গদৈর্ঘ্য: λ = h / p (h = প্ল্যাঙ্কের ধ্রুবক, p = ভরবেগ)।
+   - হাইজেনবার্গ: অনিশ্চয়তা নীতি (অবস্থান ও ভরবেগ একসঙ্গে নির্ভুলভাবে জানা যায় না)।
+   - প্ল্যাঙ্ক: আলোর শক্তি আসে প্যাকেটে, E = hf।
+   - আইনস্টাইন: আলোকতড়িৎ ক্রিয়া (নোবেল পুরস্কার ১৯২১)।
 
    </blockquote>
    </details>
@@ -12644,22 +12644,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) convection.** In liquids (and gases), heat moves mainly by **convection**. Option (ক) is printed as "Porichalon", which is a misprint of "Poricholon", the Bengali word for convection, so (ক) is the intended answer.
+   **সঠিক উত্তর: (ক) পরিচলন।** তরলে (এবং গ্যাসে) তাপ মূলত **পরিচলন** পদ্ধতিতে চলে। অপশন (ক)-তে ছাপা হয়েছে “পরিচালন”, যা “পরিচলন”-এর ছাপার ভুল; তাই (ক)-ই অভিপ্রেত উত্তর।
 
-   *Convection* means heat is carried by the moving particles of the fluid. When water at the bottom of a pot is heated, it expands, becomes lighter (less dense) and rises; cooler, heavier water sinks to take its place. This circular flow is called a *convection current*, and it spreads the heat through the whole liquid.
+   *পরিচলন* মানে তরলের চলমান কণাগুলোই তাপ বহন করে নিয়ে যায়। পাত্রের তলার পানি গরম হলে তা প্রসারিত হয়, হালকা (কম ঘন) হয়ে ওপরে ওঠে; আর ঠান্ডা, ভারী পানি নিচে নেমে তার জায়গা নেয়। এই চক্রাকার প্রবাহকে বলে *পরিচলন স্রোত*, আর এটিই পুরো তরলে তাপ ছড়িয়ে দেয়।
 
-   **Why the other options are wrong:**
-   - (খ) "Poribohon" is conduction: heat passes from particle to particle without the particles moving from their places. It is the main method in solids, especially metals; liquids are poor conductors.
-   - (গ) Radiation: heat travels as electromagnetic waves and needs no medium (sunlight reaching Earth through space).
-   - (ঘ) All of the above: only convection is the characteristic method for liquids.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) “পরিবহন” মানে কণা থেকে কণায় তাপ সঞ্চালন, কণাগুলো নিজের জায়গা না ছেড়েই। এটি কঠিন পদার্থের, বিশেষত ধাতুর প্রধান পদ্ধতি; তরল তাপের কুপরিবাহী।
+   - (গ) বিকিরণ: তাপ তড়িৎচুম্বকীয় তরঙ্গ হিসেবে চলে, কোনো মাধ্যম লাগে না (মহাশূন্য পেরিয়ে সূর্যালোকের পৃথিবীতে আসা)।
+   - (ঘ) উপরের সবগুলো: তরলের বৈশিষ্ট্যসূচক পদ্ধতি কেবল পরিচলনই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Medium needed? | Main in | Example |
+   | পদ্ধতি | মাধ্যম লাগে? | প্রধানত যেখানে | উদাহরণ |
    |---|---|---|---|
-   | Conduction | yes | solids | spoon in hot tea gets hot |
-   | Convection | yes | liquids and gases | boiling water, sea breeze |
-   | Radiation | no | vacuum too | Sun's heat reaching Earth |
+   | পরিবহন | হ্যাঁ | কঠিন | গরম চায়ে রাখা চামচ গরম হয় |
+   | পরিচলন | হ্যাঁ | তরল ও গ্যাস | পানি ফোটা, সমুদ্রবায়ু |
+   | বিকিরণ | না | শূন্যেও চলে | সূর্যের তাপ পৃথিবীতে পৌঁছানো |
 
    </blockquote>
    </details>
@@ -12676,21 +12676,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 0 kelvin.** Absolute zero is **0 K**, which equals **−273.15 °C** (often rounded to −273 °C). The "±" in the printed options is a misprint of the degree sign.
+   **সঠিক উত্তর: (ঘ) ০ কেলভিন।** পরম শূন্য তাপমাত্রা **০ K**, যা সমান **−২৭৩.১৫ °সে** (প্রায়ই −২৭৩ °সে হিসেবে ধরা হয়)। ছাপা অপশনগুলোর “±” চিহ্নটি ডিগ্রি চিহ্নের ছাপার ভুল।
 
-   *Absolute zero* is the lowest possible temperature. At this point the particles of a substance have the least possible energy, so nothing can be colder. The Kelvin scale starts from this point, which is why it is called the *absolute* scale and has no negative values.
+   *পরম শূন্য* হলো সম্ভাব্য সর্বনিম্ন তাপমাত্রা। এই অবস্থায় কোনো পদার্থের কণাগুলোর শক্তি সর্বনিম্ন, তাই এর চেয়ে ঠান্ডা আর কিছুই হতে পারে না। কেলভিন স্কেলের শুরু এই বিন্দু থেকেই, এ কারণেই একে বলা হয় *পরম* স্কেল এবং এতে কোনো ঋণাত্মক মান নেই।
 
-   **Why the other options are wrong:**
-   - (ক) 273 °C: this is a hot temperature; the correct value is **minus** 273 °C.
-   - (খ) −273 °F: wrong scale; absolute zero is −459.67 °F.
-   - (গ) 0 °C: the freezing point of water, which is 273.15 K, not absolute zero.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ২৭৩ °সে: এটি একটি উত্তপ্ত তাপমাত্রা; সঠিক মান **ঋণাত্মক** ২৭৩ °সে।
+   - (খ) −২৭৩ °ফা: ভুল স্কেল; পরম শূন্য −৪৫৯.৬৭ °ফা।
+   - (গ) ০ °সে: পানির হিমাঙ্ক, যা ২৭৩.১৫ K, পরম শূন্য নয়।
 
-   **Remember for the exam:**
-   - K = °C + 273 (precisely 273.15).
-   - °F = (9/5)°C + 32.
-   - −40 °C = −40 °F (the two scales meet here).
-   - Normal human body temperature: 37 °C = 98.6 °F.
-   - Water freezes at 0 °C / 32 °F / 273 K and boils at 100 °C / 212 °F / 373 K.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - K = °সে + ২৭৩ (সঠিকভাবে ২৭৩.১৫)।
+   - °ফা = (৯/৫)°সে + ৩২।
+   - −৪০ °সে = −৪০ °ফা (এখানেই দুই স্কেল মিলে যায়)।
+   - মানবদেহের স্বাভাবিক তাপমাত্রা: ৩৭ °সে = ৯৮.৬ °ফা।
+   - পানি জমে ০ °সে / ৩২ °ফা / ২৭৩ K-এ এবং ফোটে ১০০ °সে / ২১২ °ফা / ৩৭৩ K-এ।
 
    </blockquote>
    </details>
