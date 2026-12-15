@@ -3134,34 +3134,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 48 years.** Becoming 9 times means the interest is 8 times the principal in 32 years, so the interest per year is P/4 (25%). Becoming 13 times needs interest of 12P, which takes 12P ÷ (P/4) = 48 years.
+   **সঠিক উত্তর: (c) ৪৮ বছর।** ৯ গুণ হওয়া মানে ৩২ বছরে সুদ হয়েছে আসলের ৮ গুণ, অর্থাৎ বছরে সুদ P/4 (২৫%)। ১৩ গুণ হতে দরকার 12P সুদ, যা পেতে লাগে 12P ÷ (P/4) = ৪৮ বছর।
 
-   **Simple interest** is paid only on the original principal, so the interest grows by the same amount every year:
+   **সরল সুদ** কেবল মূল আসলের উপরেই দেওয়া হয়, তাই প্রতি বছর সুদ একই পরিমাণে বাড়ে:
 
-   $\text{Interest} = \dfrac{P \times R \times T}{100}$, and Amount = P + Interest.
+   $\text{সুদ} = \dfrac{P \times R \times T}{100}$, আর সবৃদ্ধিমূল = P + সুদ।
 
-   **Working:**
+   **সমাধান:**
 
-   Step 1: 9 times means Amount = 9P, so Interest = 9P − P = 8P in 32 years.
+   ধাপ ১: ৯ গুণ মানে সবৃদ্ধিমূল = 9P, তাই ৩২ বছরে সুদ = 9P − P = 8P।
 
-   Step 2: Find the rate: $8P = \dfrac{P \times R \times 32}{100} \Rightarrow R = \dfrac{800}{32} = 25\%$.
+   ধাপ ২: সুদের হার বের করুন: $8P = \dfrac{P \times R \times 32}{100} \Rightarrow R = \dfrac{800}{32} = 25\%$।
 
-   Step 3: 13 times means Interest = 13P − P = 12P.
+   ধাপ ৩: ১৩ গুণ মানে সুদ = 13P − P = 12P।
 
-   Step 4: $12P = \dfrac{P \times 25 \times T}{100} \Rightarrow T = \dfrac{1200}{25} = 48$ years.
+   ধাপ ৪: $12P = \dfrac{P \times 25 \times T}{100} \Rightarrow T = \dfrac{1200}{25} = 48$ বছর।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 40 years → interest = 40 × 25% = 10P, amount = 11P.
-   - (b) 44 years → interest = 11P, amount = 12P.
-   - (d) 52 years → interest = 13P, amount = 14P. (A common slip: using 13P instead of 12P as the interest.)
+   - (a) ৪০ বছর → সুদ = 40 × 25% = 10P, সবৃদ্ধিমূল = 11P।
+   - (b) ৪৪ বছর → সুদ = 11P, সবৃদ্ধিমূল = 12P।
+   - (d) ৫২ বছর → সুদ = 13P, সবৃদ্ধিমূল = 14P। (প্রচলিত একটি ভুল: সুদ হিসেবে 12P-এর বদলে 13P ধরা।)
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - **Shortcut (simple interest):** if a sum becomes x times in t years, it becomes y times in $t \times \dfrac{y - 1}{x - 1}$ years. Here 32 × 12/8 = 48 ✓.
-   - Rate for becoming x times in t years: $R = \dfrac{100(x - 1)}{t}$ %.
-   - Doubles in t years at SI → R = 100/t %. Doubles in 8 years → 12.5%.
-   - Do not confuse with compound interest, where the times **multiply** instead of add.
+   - **শর্টকাট (সরল সুদ):** কোনো টাকা t বছরে x গুণ হলে, তা y গুণ হয় $t \times \dfrac{y - 1}{x - 1}$ বছরে। এখানে 32 × 12/8 = 48 ✓।
+   - t বছরে x গুণ হওয়ার হার: $R = \dfrac{100(x - 1)}{t}$ %।
+   - সরল সুদে t বছরে দ্বিগুণ হলে → R = 100/t %। ৮ বছরে দ্বিগুণ → ১২.৫%।
+   - চক্রবৃদ্ধি সুদের সঙ্গে গুলিয়ে ফেলবেন না; সেখানে গুণগুলো যোগ না হয়ে **গুণ** হয়।
 
    </blockquote>
    </details>
@@ -3178,35 +3178,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 20%.** Take the cost as 100. Marked price = 150. A 20% discount on 150 is 30, so the selling price is 120. Profit = 20 on a cost of 100, which is 20%.
+   **সঠিক উত্তর: (d) ২০%।** ক্রয়মূল্য ১০০ ধরুন। ধার্যমূল্য = ১৫০। ১৫০-এর উপর ২০% ছাড় মানে ৩০, তাই বিক্রয়মূল্য ১২০। ১০০ ক্রয়মূল্যের উপর লাভ ২০, অর্থাৎ ২০%।
 
-   **Words to know:**
+   **জেনে রাখার শব্দগুলো:**
 
-   - **Cost price (CP)** — what the trader paid.
-   - **Marked price (MP)** — the price written on the tag.
-   - **Discount** — always taken on the **marked price**.
-   - **Profit %** — always measured on the **cost price**.
+   - **ক্রয়মূল্য (CP)** — বিক্রেতা যা দিয়ে কিনেছেন।
+   - **ধার্যমূল্য (MP)** — ট্যাগে লেখা দাম।
+   - **ছাড় (discount)** — সবসময় **ধার্যমূল্যের** উপর হিসাব হয়।
+   - **শতকরা লাভ** — সবসময় **ক্রয়মূল্যের** উপর হিসাব হয়।
 
-   **Working:**
+   **সমাধান:**
 
    - CP = 100
-   - MP = 100 + 50% of 100 = 150
-   - Discount = 20% of 150 = 30
+   - MP = 100 + ১০০-এর ৫০% = 150
+   - ছাড় = ১৫০-এর ২০% = 30
    - SP = 150 − 30 = 120
-   - Profit % = (120 − 100)/100 × 100 = **20%**
+   - শতকরা লাভ = (120 − 100)/100 × 100 = **২০%**
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 25% — no correct step gives this.
-   - (b) 10% — no correct step gives this.
-   - (c) 30% — the trap "50% − 20% = 30%". This is wrong because the 20% is taken on 150, not on 100.
+   - (a) ২৫% — কোনো সঠিক ধাপ থেকেই এটি আসে না।
+   - (b) ১০% — কোনো সঠিক ধাপ থেকেই এটি আসে না।
+   - (c) ৩০% — “৫০% − ২০% = ৩০%” এই ফাঁদ। এটি ভুল, কারণ ২০% নেওয়া হয়েছে ১৫০-এর উপর, ১০০-এর উপর নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - **Net % change** for a markup of m% followed by a discount of d%: $m - d - \dfrac{m \times d}{100}$. Here 50 − 20 − 10 = **20%** ✓.
-   - Same rule for 40% markup and 15% discount: 40 − 15 − 6 = 19%.
-   - Two successive discounts of a% and b% equal one discount of $a + b - \dfrac{ab}{100}$ %. Example: 20% and 10% → 28%, not 30%.
-   - MP needed for profit p% after discount d%: MP/CP = (100 + p)/(100 − d).
+   - m% ধার্য বৃদ্ধির পর d% ছাড়ের **নিট শতকরা পরিবর্তন**: $m - d - \dfrac{m \times d}{100}$। এখানে 50 − 20 − 10 = **২০%** ✓।
+   - ৪০% ধার্য বৃদ্ধি ও ১৫% ছাড়ের বেলায়ও একই নিয়ম: 40 − 15 − 6 = 19%।
+   - পরপর a% ও b% দুটি ছাড় মানে একটিই ছাড় $a + b - \dfrac{ab}{100}$ %। উদাহরণ: ২০% ও ১০% → ২৮%, ৩০% নয়।
+   - d% ছাড় দেওয়ার পরও p% লাভ পেতে দরকারি MP: MP/CP = (100 + p)/(100 − d)।
 
    </blockquote>
    </details>
@@ -3223,32 +3223,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 30,000 taka.** For 2 years, CI − SI = $P \left(\dfrac{R}{100}\right)^2$. So 192 = P × (8/100)² = 0.0064P, and P = 30,000 taka.
+   **সঠিক উত্তর: (a) ৩০,০০০ টাকা।** ২ বছরের জন্য চক্রবৃদ্ধি সুদ − সরল সুদ = $P \left(\dfrac{R}{100}\right)^2$। তাই 192 = P × (8/100)² = 0.0064P, অর্থাৎ P = ৩০,০০০ টাকা।
 
-   **Why CI is bigger than SI:** *simple interest* (SI) is paid only on the principal. *Compound interest* (CI) also pays interest on the interest already earned. Over 2 years the only extra part is the interest on the first year's interest, which is $P \times \dfrac{R}{100} \times \dfrac{R}{100}$.
+   **চক্রবৃদ্ধি সুদ কেন বেশি হয়:** *সরল সুদ* (SI) কেবল আসলের উপরেই দেওয়া হয়। *চক্রবৃদ্ধি সুদে* (CI) আগে অর্জিত সুদের উপরেও সুদ যোগ হয়। ২ বছরে বাড়তি অংশটুকু কেবল প্রথম বছরের সুদের উপর অর্জিত সুদ, যা হলো $P \times \dfrac{R}{100} \times \dfrac{R}{100}$।
 
-   **Working:**
+   **সমাধান:**
 
-   Step 1: Use the 2-year formula: $\text{CI} - \text{SI} = P\left(\dfrac{R}{100}\right)^2$.
+   ধাপ ১: ২ বছরের সূত্র ব্যবহার করুন: $\text{CI} - \text{SI} = P\left(\dfrac{R}{100}\right)^2$।
 
-   Step 2: Put R = 8 and the difference 192: $192 = P \times \dfrac{64}{10000}$.
+   ধাপ ২: R = 8 ও পার্থক্য ১৯২ বসান: $192 = P \times \dfrac{64}{10000}$।
 
-   Step 3: $P = \dfrac{192 \times 10000}{64} = 30{,}000$ taka.
+   ধাপ ৩: $P = \dfrac{192 \times 10000}{64} = 30{,}000$ টাকা।
 
-   **Check:** SI = 30,000 × 8 × 2/100 = 4,800. CI = 30,000 × (1.08)² − 30,000 = 34,992 − 30,000 = 4,992. Difference = 192 ✓.
+   **যাচাই:** SI = 30,000 × 8 × 2/100 = 4,800। CI = 30,000 × (1.08)² − 30,000 = 34,992 − 30,000 = 4,992। পার্থক্য = 192 ✓।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) 25,000 → difference = 25,000 × 0.0064 = 160.
-   - (c) 32,000 → difference = 204.80.
-   - (d) 28,000 → difference = 179.20.
+   - (b) ২৫,০০০ → পার্থক্য = 25,000 × 0.0064 = 160।
+   - (c) ৩২,০০০ → পার্থক্য = 204.80।
+   - (d) ২৮,০০০ → পার্থক্য = 179.20।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - 2 years: CI − SI = $P\left(\dfrac{R}{100}\right)^2$.
-   - 3 years: CI − SI = $P\left(\dfrac{R}{100}\right)^2\left(3 + \dfrac{R}{100}\right)$.
-   - In year 1 (compounded annually), CI = SI.
-   - CI amount: $A = P\left(1 + \dfrac{R}{100}\right)^n$; SI = PRT/100.
+   - ২ বছর: CI − SI = $P\left(\dfrac{R}{100}\right)^2$।
+   - ৩ বছর: CI − SI = $P\left(\dfrac{R}{100}\right)^2\left(3 + \dfrac{R}{100}\right)$।
+   - প্রথম বছরে (বার্ষিক চক্রবৃদ্ধি হলে) CI = SI।
+   - চক্রবৃদ্ধিতে সবৃদ্ধিমূল: $A = P\left(1 + \dfrac{R}{100}\right)^n$; সরল সুদ = PRT/100।
 
    </blockquote>
    </details>
@@ -3265,30 +3265,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 19%.** Take the cost as 100. Marked price = 140. A 15% discount on 140 is 21, so the selling price is 119. Profit = 19 on 100, which is 19%.
+   **সঠিক উত্তর: (b) ১৯%।** ক্রয়মূল্য ১০০ ধরুন। ধার্যমূল্য = ১৪০। ১৪০-এর উপর ১৫% ছাড় মানে ২১, তাই বিক্রয়মূল্য ১১৯। ১০০-এর উপর লাভ ১৯, অর্থাৎ ১৯%।
 
-   **Remember the bases:** the discount is taken on the **marked price**; the profit % is taken on the **cost price**.
+   **ভিত্তিগুলো মনে রাখুন:** ছাড় হিসাব হয় **ধার্যমূল্যের** উপর; শতকরা লাভ হিসাব হয় **ক্রয়মূল্যের** উপর।
 
-   **Working:**
+   **সমাধান:**
 
-   - Cost price (CP) = 100
-   - Marked price (MP) = 100 + 40% of 100 = 140
-   - Discount = 15% of 140 = 21
-   - Selling price (SP) = 140 − 21 = 119
-   - Profit % = (119 − 100)/100 × 100 = **19%**
+   - ক্রয়মূল্য (CP) = 100
+   - ধার্যমূল্য (MP) = 100 + ১০০-এর ৪০% = 140
+   - ছাড় = ১৪০-এর ১৫% = 21
+   - বিক্রয়মূল্য (SP) = 140 − 21 = 119
+   - শতকরা লাভ = (119 − 100)/100 × 100 = **১৯%**
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 15% — mixes up the discount rate with the profit.
-   - (c) 25% — the trap "40% − 15% = 25%". Wrong, because the 15% is taken on 140, not on 100.
-   - (d) 40% — that is only the markup, before any discount.
+   - (a) ১৫% — ছাড়ের হারকেই লাভ বলে গুলিয়ে ফেলা হয়েছে।
+   - (c) ২৫% — “৪০% − ১৫% = ২৫%” এই ফাঁদ। ভুল, কারণ ১৫% নেওয়া হয়েছে ১৪০-এর উপর, ১০০-এর উপর নয়।
+   - (d) ৪০% — এটি তো কেবল ধার্য বৃদ্ধি, কোনো ছাড় দেওয়ার আগের অবস্থা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Net % for markup m% then discount d%: $m - d - \dfrac{m \times d}{100}$. Here 40 − 15 − 6 = **19%** ✓.
-   - Example: 50% markup and 20% discount → 50 − 20 − 10 = 20%.
-   - Example: 25% markup and 20% discount → 25 − 20 − 5 = 0% (no profit, no loss).
-   - SP = MP × (100 − d)/100, and SP = CP × (100 + profit%)/100.
+   - m% ধার্য বৃদ্ধির পর d% ছাড়ের নিট শতকরা হার: $m - d - \dfrac{m \times d}{100}$। এখানে 40 − 15 − 6 = **১৯%** ✓।
+   - উদাহরণ: ৫০% ধার্য বৃদ্ধি ও ২০% ছাড় → 50 − 20 − 10 = 20%।
+   - উদাহরণ: ২৫% ধার্য বৃদ্ধি ও ২০% ছাড় → 25 − 20 − 5 = 0% (লাভও নয়, ক্ষতিও নয়)।
+   - SP = MP × (100 − d)/100, আর SP = CP × (100 + শতকরা লাভ)/100।
 
    </blockquote>
    </details>
@@ -3305,32 +3305,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 10,000 taka.** For 2 years, CI − SI = $P\left(\dfrac{R}{100}\right)^2$. So 100 = P × (10/100)² = 0.01P, and P = 10,000 taka.
+   **সঠিক উত্তর: (c) ১০,০০০ টাকা।** ২ বছরের জন্য CI − SI = $P\left(\dfrac{R}{100}\right)^2$। তাই 100 = P × (10/100)² = 0.01P, অর্থাৎ P = ১০,০০০ টাকা।
 
-   **Why there is a difference:** *simple interest* (SI) is paid only on the principal. *Compound interest* (CI) also earns interest on the earlier interest. In 2 years, the only extra part in CI is the interest on the first year's interest.
+   **পার্থক্য কেন হয়:** *সরল সুদ* (SI) কেবল আসলের উপরেই দেওয়া হয়। *চক্রবৃদ্ধি সুদে* (CI) আগের সুদের উপরেও সুদ অর্জিত হয়। ২ বছরে CI-তে বাড়তি অংশটুকু কেবল প্রথম বছরের সুদের উপর অর্জিত সুদ।
 
-   **Working:**
+   **সমাধান:**
 
-   Step 1: $\text{CI} - \text{SI} = P\left(\dfrac{R}{100}\right)^2$.
+   ধাপ ১: $\text{CI} - \text{SI} = P\left(\dfrac{R}{100}\right)^2$।
 
-   Step 2: $100 = P \times \left(\dfrac{10}{100}\right)^2 = \dfrac{P}{100}$.
+   ধাপ ২: $100 = P \times \left(\dfrac{10}{100}\right)^2 = \dfrac{P}{100}$।
 
-   Step 3: P = 100 × 100 = **10,000 taka**.
+   ধাপ ৩: P = 100 × 100 = **১০,০০০ টাকা**।
 
-   **Check:** SI = 10,000 × 10 × 2/100 = 2,000. CI = 10,000 × (1.1)² − 10,000 = 12,100 − 10,000 = 2,100. Difference = 100 ✓.
+   **যাচাই:** SI = 10,000 × 10 × 2/100 = 2,000। CI = 10,000 × (1.1)² − 10,000 = 12,100 − 10,000 = 2,100। পার্থক্য = 100 ✓।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 5,000 → difference = 50.
-   - (b) 8,000 → difference = 80.
-   - (d) 12,000 → difference = 120.
+   - (a) ৫,০০০ → পার্থক্য = 50।
+   - (b) ৮,০০০ → পার্থক্য = 80।
+   - (d) ১২,০০০ → পার্থক্য = 120।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - 2 years: CI − SI = $P\left(\dfrac{R}{100}\right)^2$.
-   - 3 years: CI − SI = $P\left(\dfrac{R}{100}\right)^2\left(3 + \dfrac{R}{100}\right)$.
-   - Quick trick at 10%: for 2 years the difference is always **1% of P**.
-   - CI amount: $A = P\left(1 + \dfrac{R}{100}\right)^n$.
+   - ২ বছর: CI − SI = $P\left(\dfrac{R}{100}\right)^2$।
+   - ৩ বছর: CI − SI = $P\left(\dfrac{R}{100}\right)^2\left(3 + \dfrac{R}{100}\right)$।
+   - ১০% হারে দ্রুত কৌশল: ২ বছরের পার্থক্য সবসময়ই **P-এর ১%**।
+   - চক্রবৃদ্ধিতে সবৃদ্ধিমূল: $A = P\left(1 + \dfrac{R}{100}\right)^n$।
 
    </blockquote>
    </details>
@@ -3347,29 +3347,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 30.** Take 30% of 500 first (150), then 20% of that (30). Or multiply at once: 0.2 × 0.3 × 500 = 30.
+   **সঠিক উত্তর: (b) ৩০।** আগে ৫০০-এর ৩০% নিন (১৫০), তারপর তার ২০% নিন (৩০)। কিংবা একবারেই গুণ করুন: 0.2 × 0.3 × 500 = 30।
 
-   **"Of" means multiply.** "20% of 30% of 500" is simply 20% × 30% × 500.
+   **“এর” মানে গুণ।** “৫০০-এর ৩০%-এর ২০%” মানে সোজা কথায় ২০% × ৩০% × ৫০০।
 
-   **Working:**
+   **সমাধান:**
 
-   - 30% of 500 = (30/100) × 500 = 150
-   - 20% of 150 = (20/100) × 150 = **30**
+   - ৫০০-এর ৩০% = (30/100) × 500 = 150
+   - ১৫০-এর ২০% = (20/100) × 150 = **30**
 
-   **Shortcut:** 0.2 × 0.3 = 0.06, so the whole thing is 6% of 500 = 30.
+   **শর্টকাট:** 0.2 × 0.3 = 0.06, অর্থাৎ পুরোটা হলো ৫০০-এর ৬% = ৩০।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 20 — this would be 4% of 500.
-   - (c) 40 — this would be 8% of 500.
-   - (d) 50 — this is 10% of 500, not 6% of 500.
+   - (a) ২০ — এটি হতো ৫০০-এর ৪%।
+   - (c) ৪০ — এটি হতো ৫০০-এর ৮%।
+   - (d) ৫০ — এটি ৫০০-এর ১০%, ৫০০-এর ৬% নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - a% of b% of N = $\dfrac{a \times b}{100 \times 100} \times N$.
-   - Order does not matter: 20% of 30% = 30% of 20% = 6%.
-   - x% of y = y% of x. Example: 8% of 50 = 50% of 8 = 4.
-   - Fractions to learn: 12.5% = 1/8, 20% = 1/5, 25% = 1/4, 33⅓% = 1/3, 50% = 1/2.
+   - N-এর b%-এর a% = $\dfrac{a \times b}{100 \times 100} \times N$।
+   - ক্রম বদলালেও ফল একই: ৩০%-এর ২০% = ২০%-এর ৩০% = ৬%।
+   - y-এর x% = x-এর y%। উদাহরণ: ৫০-এর ৮% = ৮-এর ৫০% = ৪।
+   - মুখস্থ রাখার মতো ভগ্নাংশ: ১২.৫% = ১/৮, ২০% = ১/৫, ২৫% = ১/৪, ৩৩⅓% = ১/৩, ৫০% = ১/২।
 
    </blockquote>
    </details>
