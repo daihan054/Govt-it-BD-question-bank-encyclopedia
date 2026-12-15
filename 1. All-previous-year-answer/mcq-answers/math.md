@@ -2626,34 +2626,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 4.** 625 = 5 × 5 × 5 × 5 = $5^4$, so $\log_5 625 = 4$.
+   **সঠিক উত্তর: (d) ৪।** 625 = 5 × 5 × 5 × 5 = $5^4$, তাই $\log_5 625 = 4$।
 
-   **What a logarithm means:** $\log_b N = k$ asks "to what power must I raise b to get N?" In other words, $\log_b N = k$ means exactly the same as $b^k = N$.
+   **লগারিদম মানে কী:** $\log_b N = k$ প্রশ্ন করে, “b-কে কোন ঘাতে উঠালে N পাওয়া যাবে?” অর্থাৎ $\log_b N = k$ আর $b^k = N$ হুবহু একই কথা।
 
-   Here the base is 5 and N = 625.
+   এখানে ভিত্তি ৫ এবং N = 625।
 
    - $5^1 = 5$
    - $5^2 = 25$
    - $5^3 = 125$
    - $5^4 = 625$ ✓
 
-   So $\log_5 625 = \log_5 5^4 = 4 \times \log_5 5 = 4 \times 1 = 4$.
+   তাই $\log_5 625 = \log_5 5^4 = 4 \times \log_5 5 = 4 \times 1 = 4$।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 1 → $5^1 = 5$, not 625.
-   - (b) 2 → $5^2 = 25$.
-   - (c) 3 → $5^3 = 125$.
+   - (a) ১ → $5^1 = 5$, ৬২৫ নয়।
+   - (b) ২ → $5^2 = 25$।
+   - (c) ৩ → $5^3 = 125$।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - $\log_b b = 1$ and $\log_b 1 = 0$ (for any valid base b).
-   - $\log_b (b^k) = k$.
-   - Product rule: $\log (MN) = \log M + \log N$.
-   - Quotient rule: $\log (M/N) = \log M - \log N$.
-   - Power rule: $\log (M^k) = k \log M$.
-   - Change of base: $\log_b N = \dfrac{\log N}{\log b}$.
-   - Useful powers: $2^{10} = 1024$, $3^5 = 243$, $5^4 = 625$, $4^4 = 256$.
+   - যেকোনো বৈধ ভিত্তি b-এর জন্য $\log_b b = 1$ এবং $\log_b 1 = 0$।
+   - $\log_b (b^k) = k$।
+   - গুণের নিয়ম: $\log (MN) = \log M + \log N$।
+   - ভাগের নিয়ম: $\log (M/N) = \log M - \log N$।
+   - ঘাতের নিয়ম: $\log (M^k) = k \log M$।
+   - ভিত্তি পরিবর্তন: $\log_b N = \dfrac{\log N}{\log b}$।
+   - কাজে লাগে এমন কিছু ঘাত: $2^{10} = 1024$, $3^5 = 243$, $5^4 = 625$, $4^4 = 256$।
 
    </blockquote>
    </details>
@@ -2670,32 +2670,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) $2\sqrt{3}$.** $\log_x 144 = 4$ means $x^4 = 144$, so $x^2 = 12$ and $x = \sqrt{12} = 2\sqrt{3}$.
+   **সঠিক উত্তর: (c) $2\sqrt{3}$।** $\log_x 144 = 4$ মানে $x^4 = 144$, তাই $x^2 = 12$ এবং $x = \sqrt{12} = 2\sqrt{3}$।
 
-   **Turn the log into a power.** $\log_b N = k$ means $b^k = N$. So $\log_x 144 = 4$ means:
+   **লগকে ঘাতে রূপান্তর করুন।** $\log_b N = k$ মানে $b^k = N$। তাই $\log_x 144 = 4$ মানে:
 
    $x^4 = 144$
 
-   Step 1: Take the square root of both sides: $x^2 = \sqrt{144} = 12$.
+   ধাপ ১: দুই পক্ষের বর্গমূল নিন: $x^2 = \sqrt{144} = 12$।
 
-   Step 2: Take the square root again: $x = \sqrt{12} = \sqrt{4 \times 3} = 2\sqrt{3}$.
+   ধাপ ২: আবার বর্গমূল নিন: $x = \sqrt{12} = \sqrt{4 \times 3} = 2\sqrt{3}$।
 
-   (The base of a log must be positive and not 1, so we keep only the positive root.)
+   (লগের ভিত্তি অবশ্যই ধনাত্মক হতে হবে এবং ১ হতে পারবে না, তাই আমরা কেবল ধনাত্মক মূলটিই রাখি।)
 
-   **Check:** $(2\sqrt{3})^2 = 4 \times 3 = 12$, and $12^2 = 144$ ✓.
+   **যাচাই:** $(2\sqrt{3})^2 = 4 \times 3 = 12$, আর $12^2 = 144$ ✓।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 16 → $16^4 = 65{,}536$, far bigger than 144.
-   - (b) $3\sqrt{2}$ → $(3\sqrt{2})^2 = 18$, and $18^2 = 324 \ne 144$.
-   - (d) $\sqrt{6}$ → $(\sqrt{6})^4 = 36 \ne 144$.
+   - (a) ১৬ → $16^4 = 65{,}536$, ১৪৪-এর তুলনায় অনেক বড়।
+   - (b) $3\sqrt{2}$ → $(3\sqrt{2})^2 = 18$, আর $18^2 = 324 \ne 144$।
+   - (d) $\sqrt{6}$ → $(\sqrt{6})^4 = 36 \ne 144$।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - $\log_x N = k \Rightarrow x = N^{1/k}$. Here $x = 144^{1/4}$.
-   - The base of a logarithm must be **positive** and **not equal to 1**.
-   - Simplify roots by pulling out a perfect square: $\sqrt{12} = 2\sqrt{3}$, $\sqrt{18} = 3\sqrt{2}$, $\sqrt{50} = 5\sqrt{2}$.
-   - Fourth powers to know: $2^4 = 16$, $3^4 = 81$, $4^4 = 256$, $5^4 = 625$.
+   - $\log_x N = k \Rightarrow x = N^{1/k}$। এখানে $x = 144^{1/4}$।
+   - লগারিদমের ভিত্তি অবশ্যই **ধনাত্মক** হতে হবে এবং **১-এর সমান নয়**।
+   - পূর্ণবর্গ বের করে এনে মূল সরল করুন: $\sqrt{12} = 2\sqrt{3}$, $\sqrt{18} = 3\sqrt{2}$, $\sqrt{50} = 5\sqrt{2}$।
+   - জেনে রাখার মতো চতুর্থ ঘাত: $2^4 = 16$, $3^4 = 81$, $4^4 = 256$, $5^4 = 625$।
 
    </blockquote>
    </details>
@@ -2712,39 +2712,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 2k.** Newton-Raphson has *quadratic convergence*: each iteration roughly **doubles** the number of correct digits. So if the current guess has k correct digits, the next one has about 2k.
+   **সঠিক উত্তর: B) 2k।** নিউটন-রাফসন পদ্ধতির *অভিসৃতি দ্বিঘাত (quadratic)*: প্রতিটি পুনরাবৃত্তিতে সঠিক অঙ্কের সংখ্যা মোটামুটি **দ্বিগুণ** হয়ে যায়। তাই বর্তমান অনুমানে k-টি অঙ্ক সঠিক থাকলে পরেরটিতে প্রায় 2k-টি অঙ্ক সঠিক হয়।
 
-   **What Newton-Raphson does:** it finds a root of f(x) = 0 by drawing the tangent line at the current guess and taking the point where that tangent hits the x-axis as the next guess:
+   **নিউটন-রাফসন যা করে:** এটি f(x) = 0-এর মূল বের করে এভাবে — বর্তমান অনুমানের বিন্দুতে স্পর্শক আঁকে, আর সেই স্পর্শক x-অক্ষকে যেখানে কাটে সেটিকেই পরের অনুমান ধরে:
 
    $x_{n+1} = x_n - \dfrac{f(x_n)}{f'(x_n)}$
 
-   For a square root of N, we use $f(x) = x^2 - N$. The formula becomes the old "Babylonian" rule:
+   N-এর বর্গমূলের জন্য আমরা নিই $f(x) = x^2 - N$। তখন সূত্রটি দাঁড়ায় পুরোনো “ব্যাবিলনীয়” নিয়মে:
 
    $x_{n+1} = \dfrac{1}{2}\left(x_n + \dfrac{N}{x_n}\right)$
 
-   ![Newton-Raphson step: the red tangent at (x_n, f(x_n)) meets the x-axis at x_(n+1), the next guess](images/math-newton-raphson-tangent-step.png)
-   *Figure: One Newton-Raphson step — follow the tangent down to the x-axis. Source: Wikimedia Commons.*
+   ![নিউটন-রাফসন ধাপ: (x_n, f(x_n)) বিন্দুতে আঁকা লাল স্পর্শক x-অক্ষকে কাটে x_(n+1)-এ, যা পরের অনুমান](images/math-newton-raphson-tangent-step.png)
+   *চিত্র: একটি নিউটন-রাফসন ধাপ — স্পর্শক ধরে নিচে নেমে x-অক্ষ পর্যন্ত যান। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   **Why digits double:** the new error is about the **square** of the old error. If the error is $10^{-3}$ (3 correct digits), the next error is about $10^{-6}$ (6 correct digits). Checking √2 from a start of 1 in Python gives about 3 → 6 → 12 → 24 → 48 correct digits on successive steps.
+   **অঙ্ক কেন দ্বিগুণ হয়:** নতুন ত্রুটি মোটামুটি আগের ত্রুটির **বর্গের** সমান হয়। ত্রুটি $10^{-3}$ হলে (৩টি অঙ্ক সঠিক), পরের ত্রুটি হয় প্রায় $10^{-6}$ (৬টি অঙ্ক সঠিক)। পাইথনে ১ থেকে শুরু করে √2 বের করলে পরপর ধাপগুলোতে সঠিক অঙ্ক দাঁড়ায় প্রায় ৩ → ৬ → ১২ → ২৪ → ৪৮।
 
-   The question's wording is loose. Strictly, k iterations multiply the digits by $2^k$. The standard MCQ answer reads it as "a guess correct to k digits becomes correct to 2k digits after one iteration", which is option B.
+   প্রশ্নের ভাষা শিথিল। কড়াভাবে বললে, k-টি পুনরাবৃত্তিতে অঙ্কসংখ্যা $2^k$ গুণ হয়। প্রচলিত বহুনির্বাচনি উত্তরে একে পড়া হয় এভাবে — “k অঙ্ক পর্যন্ত সঠিক একটি অনুমান একটি পুনরাবৃত্তির পর 2k অঙ্ক পর্যন্ত সঠিক হয়ে যায়”, যা B অপশন।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - A) k — that would mean no improvement at all.
-   - C) 3k and D) 4k — those would be cubic or quartic convergence; plain Newton-Raphson is only quadratic.
+   - A) k — এর মানে দাঁড়াত কোনো উন্নতিই হয়নি।
+   - C) 3k ও D) 4k — এগুলো হতো ত্রিঘাত বা চতুর্ঘাত অভিসৃতি; সাধারণ নিউটন-রাফসন কেবল দ্বিঘাত।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Order of convergence |
+   | পদ্ধতি | অভিসৃতির ক্রম |
    |---|---|
-   | Bisection | 1 (linear, error halves each step) |
-   | Regula Falsi (false position) | 1 (linear) |
-   | Secant | about 1.618 |
-   | Newton-Raphson | 2 (quadratic) |
+   | দ্বিভাজন (Bisection) | ১ (রৈখিক, প্রতি ধাপে ত্রুটি অর্ধেক) |
+   | রেগুলা ফলসি (মিথ্যা অবস্থান) | ১ (রৈখিক) |
+   | সেকেন্ট | প্রায় ১.৬১৮ |
+   | নিউটন-রাফসন | ২ (দ্বিঘাত) |
 
-   - Newton-Raphson needs the derivative f'(x) and can fail when f'(x) = 0.
-   - Bisection always converges if f(a) and f(b) have opposite signs; Newton-Raphson may not.
+   - নিউটন-রাফসনে অন্তরজ f'(x) লাগে, আর f'(x) = 0 হলে পদ্ধতিটি ব্যর্থ হতে পারে।
+   - f(a) ও f(b)-এর চিহ্ন বিপরীত হলে দ্বিভাজন পদ্ধতি সবসময়ই অভিসারী হয়; নিউটন-রাফসন নাও হতে পারে।
 
    </blockquote>
    </details>
@@ -2761,34 +2761,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) the maximal set of numbers for which the function is defined.** The *domain* is every input value x for which f(x) gives a real, defined answer.
+   **সঠিক উত্তর: A) যে সংখ্যাগুলোর জন্য ফাংশনটি সংজ্ঞায়িত, তাদের বৃহত্তম সেট।** *ডোমেন* হলো সেই সব ইনপুট x, যাদের জন্য f(x) একটি বাস্তব ও সংজ্ঞায়িত মান দেয়।
 
-   **Domain, codomain and range:**
+   **ডোমেন, কোডোমেন ও রেঞ্জ:**
 
-   - **Domain** — the set of all allowed **inputs** (x values).
-   - **Codomain** — the set the outputs are declared to belong to.
-   - **Range** — the set of outputs the function **actually** takes. Range is always inside the codomain.
+   - **ডোমেন** — অনুমোদিত সব **ইনপুটের** (x মানের) সেট।
+   - **কোডোমেন** — আউটপুটগুলো যে সেটের অন্তর্ভুক্ত বলে ঘোষণা করা হয়েছে, সেই সেট।
+   - **রেঞ্জ** — ফাংশনটি **আসলে** যেসব আউটপুট নেয়, তাদের সেট। রেঞ্জ সবসময় কোডোমেনের ভেতরেই থাকে।
 
-   When a function is given only by a formula, its *natural domain* is the **largest** (maximal) set of numbers for which the formula makes sense. To find it, remove the values that cause trouble:
+   ফাংশন যখন কেবল একটি সূত্র দিয়ে দেওয়া থাকে, তখন তার *স্বাভাবিক ডোমেন* হলো সেই **বৃহত্তম** সংখ্যা-সেট, যাদের জন্য সূত্রটি অর্থপূর্ণ হয়। তা বের করতে ঝামেলা তৈরি করে এমন মানগুলো বাদ দিন:
 
-   - division by zero, e.g. f(x) = 1/(x − 2) → x ≠ 2
-   - square root of a negative number, e.g. f(x) = √x → x ≥ 0
-   - log of zero or a negative number, e.g. f(x) = log x → x > 0
+   - শূন্য দিয়ে ভাগ, যেমন f(x) = 1/(x − 2) → x ≠ 2
+   - ঋণাত্মক সংখ্যার বর্গমূল, যেমন f(x) = √x → x ≥ 0
+   - শূন্য বা ঋণাত্মক সংখ্যার লগ, যেমন f(x) = log x → x > 0
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - B) "the set of values the function can take" — that describes the **range**, not the domain.
-   - C) "the set of natural numbers" — a domain need not be natural numbers; it can be any set of real numbers.
-   - D) "any set of positive numbers" — wrong; domains can include 0 and negative numbers, e.g. f(x) = 3x − 5 has domain all real numbers.
+   - B) “ফাংশনটি যেসব মান নিতে পারে তাদের সেট” — এটি **রেঞ্জের** বর্ণনা, ডোমেনের নয়।
+   - C) “স্বাভাবিক সংখ্যার সেট” — ডোমেন স্বাভাবিক সংখ্যা হতেই হবে এমন নয়; এটি বাস্তব সংখ্যার যেকোনো সেট হতে পারে।
+   - D) “ধনাত্মক সংখ্যার যেকোনো সেট” — ভুল; ডোমেনে ০ ও ঋণাত্মক সংখ্যাও থাকতে পারে, যেমন f(x) = 3x − 5-এর ডোমেন সব বাস্তব সংখ্যা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Function | Domain | Range |
+   | ফাংশন | ডোমেন | রেঞ্জ |
    |---|---|---|
-   | $f(x) = x^2$ | all real numbers | $y \ge 0$ |
+   | $f(x) = x^2$ | সব বাস্তব সংখ্যা | $y \ge 0$ |
    | $f(x) = \sqrt{x}$ | $x \ge 0$ | $y \ge 0$ |
    | $f(x) = 1/x$ | $x \ne 0$ | $y \ne 0$ |
-   | $f(x) = \log x$ | $x > 0$ | all real numbers |
+   | $f(x) = \log x$ | $x > 0$ | সব বাস্তব সংখ্যা |
 
    </blockquote>
    </details>
@@ -2805,34 +2805,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) (x + 5)/3.** Write y = 3x − 5, solve for x, then swap the letters: x = (y + 5)/3, so $f^{-1}(x) = (x + 5)/3$.
+   **সঠিক উত্তর: (b) (x + 5)/3।** y = 3x − 5 লিখে x বের করুন, তারপর অক্ষর দুটি বদলে দিন: x = (y + 5)/3, অর্থাৎ $f^{-1}(x) = (x + 5)/3$।
 
-   **What an inverse function is:** $f^{-1}$ "undoes" f. If f takes 2 to 1, then $f^{-1}$ takes 1 back to 2. An inverse exists only when f is a **bijection** — both *one-to-one* (different inputs give different outputs) and *onto* (every real number is some output).
+   **বিপরীত ফাংশন কী:** $f^{-1}$ হলো f-এর কাজটি “উল্টে দেওয়া”। f যদি ২-কে ১-এ নিয়ে যায়, তবে $f^{-1}$ ১-কে ফিরিয়ে ২-এ নিয়ে আসে। বিপরীত ফাংশন থাকে কেবল তখনই, যখন f একটি **বাইজেকশন** — অর্থাৎ একইসঙ্গে *এক-এক* (ভিন্ন ইনপুট ভিন্ন আউটপুট দেয়) এবং *সার্বিক/অন্টু* (প্রতিটি বাস্তব সংখ্যাই কোনো না কোনো আউটপুট)।
 
-   f(x) = 3x − 5 is a straight line with non-zero slope, so it is one-to-one and onto from R to R. The inverse exists.
+   f(x) = 3x − 5 হলো অশূন্য ঢালের একটি সরলরেখা, তাই এটি R থেকে R-এ এক-এক ও অন্টু। বিপরীত ফাংশন আছে।
 
-   **Steps to find it:**
+   **বের করার ধাপ:**
 
-   Step 1: Write y = 3x − 5.
+   ধাপ ১: লিখুন y = 3x − 5।
 
-   Step 2: Solve for x: 3x = y + 5, so x = (y + 5)/3.
+   ধাপ ২: x বের করুন: 3x = y + 5, তাই x = (y + 5)/3।
 
-   Step 3: Swap x and y: $f^{-1}(x) = \dfrac{x + 5}{3}$.
+   ধাপ ৩: x ও y বদলে দিন: $f^{-1}(x) = \dfrac{x + 5}{3}$।
 
-   **Check:** f(2) = 6 − 5 = 1, and $f^{-1}(1) = (1 + 5)/3 = 2$ ✓.
+   **যাচাই:** f(2) = 6 − 5 = 1, আর $f^{-1}(1) = (1 + 5)/3 = 2$ ✓।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 1/(3x − 5) — this is the **reciprocal** 1/f(x), not the inverse function.
-   - (c) "does not exist" — wrong, because 3x − 5 is a bijection on R.
-   - (d) (3x − 5)/3 — this is just f(x) divided by 3; it does not undo f.
+   - (a) 1/(3x − 5) — এটি হলো **বিপরীত রাশি** 1/f(x), বিপরীত ফাংশন নয়।
+   - (c) “নেই” — ভুল, কারণ 3x − 5 R-এ একটি বাইজেকশন।
+   - (d) (3x − 5)/3 — এটি তো f(x)-কে ৩ দিয়ে ভাগ করা মাত্র; এটি f-এর কাজ উল্টে দেয় না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Inverse of f(x) = ax + b (a ≠ 0) is $f^{-1}(x) = \dfrac{x - b}{a}$.
-   - $f(f^{-1}(x)) = x$ and $f^{-1}(f(x)) = x$.
-   - The graph of $f^{-1}$ is the mirror image of f in the line y = x.
-   - $f(x) = x^2$ from R to R has **no** inverse (f(2) = f(−2), so not one-to-one).
+   - f(x) = ax + b (a ≠ 0)-এর বিপরীত হলো $f^{-1}(x) = \dfrac{x - b}{a}$।
+   - $f(f^{-1}(x)) = x$ এবং $f^{-1}(f(x)) = x$।
+   - $f^{-1}$-এর লেখচিত্র হলো y = x রেখার সাপেক্ষে f-এর প্রতিবিম্ব।
+   - R থেকে R-এ $f(x) = x^2$-এর কোনো বিপরীত ফাংশন **নেই** (f(2) = f(−2), তাই এক-এক নয়)।
 
    </blockquote>
    </details>
@@ -2849,34 +2849,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Idempotent matrix.** A square matrix A with $A^2 = A$ is called *idempotent* — multiplying it by itself gives back the same matrix.
+   **সঠিক উত্তর: A) ইডেমপোটেন্ট ম্যাট্রিক্স।** যে বর্গ ম্যাট্রিক্স A-এর ক্ষেত্রে $A^2 = A$ হয়, তাকে *ইডেমপোটেন্ট* বলে — নিজেকে দিয়ে গুণ করলে সেই একই ম্যাট্রিক্সই ফিরে পাওয়া যায়।
 
-   The word "idempotent" means "the same power": applying the operation again changes nothing. The matrix must be **square**, because $A \times A$ is only defined when the number of columns equals the number of rows.
+   “ইডেমপোটেন্ট” শব্দের অর্থ “একই ঘাত”: ক্রিয়াটি আবার প্রয়োগ করলেও কিছুই বদলায় না। ম্যাট্রিক্সটিকে অবশ্যই **বর্গ** হতে হবে, কারণ $A \times A$ সংজ্ঞায়িত হয় কেবল তখনই যখন কলামের সংখ্যা সারির সংখ্যার সমান।
 
-   Example:
+   উদাহরণ:
 
-   $A = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, then $A^2 = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} = A$ ✓
+   $A = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ হলে $A^2 = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} = A$ ✓
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - B) Orthogonal matrix — defined by $A A^T = I$ (its transpose is its inverse), not $A^2 = A$.
-   - C) Null matrix — every entry is 0. The zero matrix does satisfy $A^2 = A$, but it is only one special case, not the name of the property.
-   - D) Identity matrix — I also satisfies $I^2 = I$, but again it is one special case. The general name is idempotent.
+   - B) অর্থোগোনাল ম্যাট্রিক্স — এর সংজ্ঞা $A A^T = I$ (ট্রান্সপোজই এর বিপরীত ম্যাট্রিক্স), $A^2 = A$ নয়।
+   - C) নাল ম্যাট্রিক্স — এতে প্রতিটি ভুক্তিই ০। শূন্য ম্যাট্রিক্স $A^2 = A$ মেটায় ঠিকই, কিন্তু সেটি কেবল একটি বিশেষ ক্ষেত্র, বৈশিষ্ট্যটির নাম নয়।
+   - D) একক (identity) ম্যাট্রিক্স — I-ও $I^2 = I$ মেটায়, তবে এটিও একটি বিশেষ ক্ষেত্র মাত্র। সাধারণ নামটি হলো ইডেমপোটেন্ট।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Name | Condition |
+   | নাম | শর্ত |
    |---|---|
-   | Idempotent | $A^2 = A$ |
-   | Involutory | $A^2 = I$ |
-   | Nilpotent | $A^k = O$ for some positive integer k |
-   | Orthogonal | $A A^T = I$ |
-   | Symmetric | $A^T = A$ |
-   | Skew-symmetric | $A^T = -A$ |
-   | Singular | det A = 0 |
+   | ইডেমপোটেন্ট | $A^2 = A$ |
+   | ইনভলুটরি | $A^2 = I$ |
+   | নিলপোটেন্ট | কোনো ধনাত্মক পূর্ণসংখ্যা k-এর জন্য $A^k = O$ |
+   | অর্থোগোনাল | $A A^T = I$ |
+   | প্রতিসম (Symmetric) | $A^T = A$ |
+   | বিপ্রতিসম (Skew-symmetric) | $A^T = -A$ |
+   | সিঙ্গুলার | det A = 0 |
 
-   - Eigenvalues of an idempotent matrix are only 0 or 1, so its determinant is 0 or 1.
-   - If A is idempotent, then I − A is idempotent too.
+   - ইডেমপোটেন্ট ম্যাট্রিক্সের আইগেনমান কেবল ০ বা ১ হয়, তাই এর নির্ণায়ক ০ বা ১।
+   - A ইডেমপোটেন্ট হলে I − A-ও ইডেমপোটেন্ট।
 
    </blockquote>
    </details>
