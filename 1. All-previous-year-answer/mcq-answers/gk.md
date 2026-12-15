@@ -5051,22 +5051,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Syed Ali Ahsan.** Professor Syed Ali Ahsan, a poet and scholar, made the English translation of "Amar Sonar Bangla" that is used as the official English version.
+   **সঠিক উত্তর: (c) সৈয়দ আলী আহসান।** কবি ও পণ্ডিত অধ্যাপক সৈয়দ আলী আহসান ‘আমার সোনার বাংলা’-র যে ইংরেজি অনুবাদ করেন, সেটিই সরকারি ইংরেজি সংস্করণ হিসেবে ব্যবহৃত হয়।
 
-   The national anthem of Bangladesh is the first ten lines of "Amar Sonar Bangla", a song Rabindranath Tagore wrote in 1905 during the movement against the Partition of Bengal. The song was adopted as the national anthem in 1972. Syed Ali Ahsan translated it into English, beginning "My Bengal of gold, I love you". He was also a noted poet, critic and university teacher.
+   বাংলাদেশের জাতীয় সংগীত হলো ‘আমার সোনার বাংলা’ গানের প্রথম দশ চরণ, যে গানটি রবীন্দ্রনাথ ঠাকুর লিখেছিলেন ১৯০৫ সালে, বঙ্গভঙ্গবিরোধী আন্দোলনের সময়। ১৯৭২ সালে গানটি জাতীয় সংগীত হিসেবে গৃহীত হয়। সৈয়দ আলী আহসান এটি ইংরেজিতে অনুবাদ করেন, যার শুরু ‘My Bengal of gold, I love you’। তিনি একজন খ্যাতিমান কবি, সমালোচক ও বিশ্ববিদ্যালয় শিক্ষকও ছিলেন।
 
-   **Why the other options are wrong**
-   - (a) Syed Ahsan Kabir — not linked to the anthem translation; a made-up distractor.
-   - (b) Kamrul Hasan — the artist who gave the national flag its final design; he did not translate the anthem.
-   - (d) Rabindranath Tagore — he wrote the Bengali song but did not translate it. His own English version "The Morning Song of India" is of "Jana Gana Mana", India's anthem.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) সৈয়দ আহসান কবির — জাতীয় সংগীতের অনুবাদের সঙ্গে কোনো সম্পর্ক নেই; এটি বানানো একটি বিভ্রান্তিকর নাম।
+   - (b) কামরুল হাসান — তিনি জাতীয় পতাকার চূড়ান্ত নকশাকার; জাতীয় সংগীত অনুবাদ করেননি।
+   - (d) রবীন্দ্রনাথ ঠাকুর — তিনি বাংলা গানটি লিখেছেন, অনুবাদ করেননি। তাঁর নিজের ইংরেজি অনুবাদ ‘The Morning Song of India’ হলো ভারতের জাতীয় সংগীত ‘জনগণমন’-এর।
 
-   **Remember for the exam**
-   - Writer and composer: Rabindranath Tagore (1905, Partition of Bengal period).
-   - Lines sung as the anthem: first 10 lines.
-   - Adopted as national anthem: 1972.
-   - English translator: Syed Ali Ahsan.
-   - Tagore wrote the national anthems of both Bangladesh and India.
-   - National flag's final design: Kamrul Hasan.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - রচয়িতা ও সুরকার: রবীন্দ্রনাথ ঠাকুর (১৯০৫, বঙ্গভঙ্গের সময়)।
+   - জাতীয় সংগীত হিসেবে গীত চরণ: প্রথম ১০ চরণ।
+   - জাতীয় সংগীত হিসেবে গৃহীত: ১৯৭২।
+   - ইংরেজি অনুবাদক: সৈয়দ আলী আহসান।
+   - বাংলাদেশ ও ভারত— দুই দেশের জাতীয় সংগীতই রবীন্দ্রনাথের লেখা।
+   - জাতীয় পতাকার চূড়ান্ত নকশা: কামরুল হাসান।
 
    </blockquote>
    </details>
@@ -5083,30 +5083,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 10.** Sector 10 was the naval sector of the 1971 Liberation War, made up of naval commandos who attacked ships and ports along the coast and inland rivers.
+   **সঠিক উত্তর: (c) ১০।** ১৯৭১ সালের মুক্তিযুদ্ধে ১০ নম্বর সেক্টর ছিল নৌ সেক্টর, যা গঠিত হয়েছিল নৌ-কমান্ডোদের নিয়ে; তাঁরা উপকূল ও অভ্যন্তরীণ নদীপথে জাহাজ ও বন্দরে আক্রমণ চালাতেন।
 
-   During the war, Bangladesh was divided into 11 *sectors* (military zones), each under a sector commander. This plan was fixed at the Sector Commanders' Conference held in July 1971. Sector 10 was different from the other ten: it had no land area of its own and no regular sector commander. It was placed directly under the Commander-in-Chief, General M.A.G. Osmani, and covered the coastal and river waters. Its naval commandos carried out *Operation Jackpot* in August 1971, sinking and damaging many Pakistani ships at Chattogram, Mongla, Chandpur and Narayanganj.
+   যুদ্ধের সময় বাংলাদেশকে ১১টি *সেক্টরে* (সামরিক অঞ্চলে) ভাগ করা হয়, প্রতিটির দায়িত্বে ছিলেন একজন সেক্টর কমান্ডার। এই পরিকল্পনা চূড়ান্ত হয় ১৯৭১ সালের জুলাইয়ে অনুষ্ঠিত সেক্টর কমান্ডারদের সম্মেলনে। ১০ নম্বর সেক্টর বাকি দশটি থেকে আলাদা ছিল: এর নিজস্ব কোনো ভূখণ্ড ছিল না, নিয়মিত কোনো সেক্টর কমান্ডারও ছিল না। এটি সরাসরি ছিল সর্বাধিনায়ক জেনারেল এম এ জি ওসমানীর অধীনে, আর এর আওতায় ছিল উপকূল ও নদীপথ। এই সেক্টরের নৌ-কমান্ডোরাই ১৯৭১ সালের আগস্টে *অপারেশন জ্যাকপট* পরিচালনা করেন এবং চট্টগ্রাম, মোংলা, চাঁদপুর ও নারায়ণগঞ্জে পাকিস্তানি বহু জাহাজ ডুবিয়ে দেন বা ক্ষতিগ্রস্ত করেন।
 
-   ![Map of Bangladesh showing the eleven sectors of the 1971 Liberation War, with Sector 10 covering the Bay of Bengal coast](images/gk-liberation-war-11-sectors-map.png)
-   *Figure: The 11 sectors of the Liberation War; Sector 10 is the coastal and river (naval) sector. Source: Wikimedia Commons.*
+   ![১৯৭১ সালের মুক্তিযুদ্ধের এগারোটি সেক্টরসহ বাংলাদেশের মানচিত্র, যেখানে ১০ নম্বর সেক্টর বঙ্গোপসাগরের উপকূল নিয়ে](images/gk-liberation-war-11-sectors-map.png)
+   *চিত্র: মুক্তিযুদ্ধের ১১টি সেক্টর; ১০ নম্বর সেক্টর হলো উপকূল ও নদীপথের (নৌ) সেক্টর। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   **Why the other options are wrong**
-   - (a) 8 — a land sector covering Kushtia and Jashore.
-   - (b) 9 — a land sector covering Barishal, Patuakhali and parts of Khulna.
-   - (d) 11 — a land sector covering Mymensingh and Tangail.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ৮ — কুষ্টিয়া ও যশোর নিয়ে একটি স্থল সেক্টর।
+   - (b) ৯ — বরিশাল, পটুয়াখালী ও খুলনার একাংশ নিয়ে একটি স্থল সেক্টর।
+   - (d) ১১ — ময়মনসিংহ ও টাঙ্গাইল নিয়ে একটি স্থল সেক্টর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Sector | Area / key fact |
+   | সেক্টর | এলাকা / গুরুত্বপূর্ণ তথ্য |
    |---|---|
-   | 1 | Chattogram, Chattogram Hill Tracts |
-   | 2 | Dhaka, Cumilla, Faridpur; Khaled Mosharraf, then A.T.M. Haider |
-   | 6 | Rangpur, Dinajpur; HQ inside Bangladesh at Burimari (Patgram) |
-   | 10 | Naval commandos; directly under the C-in-C |
-   | 11 | Mymensingh, Tangail |
+   | ১ | চট্টগ্রাম, পার্বত্য চট্টগ্রাম |
+   | ২ | ঢাকা, কুমিল্লা, ফরিদপুর; খালেদ মোশাররফ, পরে এ টি এম হায়দার |
+   | ৬ | রংপুর, দিনাজপুর; সদর দপ্তর বাংলাদেশের ভেতরে বুড়িমারীতে (পাটগ্রাম) |
+   | ১০ | নৌ-কমান্ডো; সরাসরি সর্বাধিনায়কের অধীনে |
+   | ১১ | ময়মনসিংহ, টাঙ্গাইল |
 
-   - Total sectors: 11.
-   - Naval commando operation: Operation Jackpot (August 1971).
+   - মোট সেক্টর: ১১।
+   - নৌ-কমান্ডো অভিযান: অপারেশন জ্যাকপট (আগস্ট ১৯৭১)।
 
    </blockquote>
    </details>
@@ -5123,23 +5123,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Karnaphuli River tunnel.** The tunnel under the Karnaphuli River was planned to join Chattogram city with the Anwara side across the river, so that both banks grow like "one city, two towns", following the model of Shanghai in China.
+   **সঠিক উত্তর: (d) কর্ণফুলী নদী টানেল।** কর্ণফুলী নদীর তলদেশের টানেলটির পরিকল্পনা ছিল চট্টগ্রাম শহরকে নদীর ওপারের আনোয়ারা অংশের সঙ্গে যুক্ত করা, যাতে দুই তীরই চীনের সাংহাইয়ের আদলে ‘এক শহর, দুই নগর’ হিসেবে গড়ে ওঠে।
 
-   "One city, two towns" means one city that grows on both banks of a river, with the two parts linked so closely that they work as a single city. Shanghai grew this way on both sides of the Huangpu River. In Chattogram, the city and port are on the north bank of the Karnaphuli, while Anwara and the industrial areas of south Chattogram are on the south bank. The tunnel was built under the river to link them. It was officially named the Bangabandhu Sheikh Mujibur Rahman Tunnel and opened in October 2023. It is the first tunnel under a river in South Asia.
+   ‘এক শহর, দুই নগর’ মানে এমন একটি শহর, যা নদীর দুই তীরেই বিস্তৃত হয়, আর দুই অংশ এতটাই নিবিড়ভাবে যুক্ত থাকে যে তারা একটিমাত্র শহরের মতো কাজ করে। সাংহাই এভাবেই গড়ে উঠেছে হুয়াংপু নদীর দুই পাশে। চট্টগ্রামে শহর ও বন্দর কর্ণফুলীর উত্তর তীরে, আর আনোয়ারা ও দক্ষিণ চট্টগ্রামের শিল্পাঞ্চল দক্ষিণ তীরে। এ দুটিকে যুক্ত করতেই নদীর নিচ দিয়ে টানেলটি নির্মিত হয়। এর আনুষ্ঠানিক নাম বঙ্গবন্ধু শেখ মুজিবুর রহমান টানেল, আর এটি চালু হয় ২০২৩ সালের অক্টোবরে। এটিই দক্ষিণ এশিয়ার প্রথম নদীর তলদেশের টানেল।
 
-   **Why the other options are wrong**
-   - (a) Padma Bridge — links the south-west region with Dhaka; not linked to this concept.
-   - (b) Metro Rail — a mass transit system inside Dhaka city.
-   - (c) Kuril Flyover — a road flyover in Dhaka.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) পদ্মা সেতু — দক্ষিণ-পশ্চিমাঞ্চলকে ঢাকার সঙ্গে যুক্ত করে; এই ধারণার সঙ্গে সম্পর্কিত নয়।
+   - (b) মেট্রোরেল — ঢাকা শহরের ভেতরের গণপরিবহন ব্যবস্থা।
+   - (c) কুড়িল ফ্লাইওভার — ঢাকার একটি সড়ক ফ্লাইওভার।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Project | Key facts |
+   | প্রকল্প | গুরুত্বপূর্ণ তথ্য |
    |---|---|
-   | Karnaphuli Tunnel | Main tunnel 3.32 km; two tubes; "One city, two towns"; opened October 2023 |
-   | Padma Bridge | 6.15 km; opened June 2022 |
-   | Dhaka Metro Rail (MRT Line-6) | First section opened December 2022 |
-   | Kuril Flyover | Dhaka; opened 2013 |
+   | কর্ণফুলী টানেল | মূল টানেল ৩.৩২ কিলোমিটার; দুটি টিউব; ‘এক শহর, দুই নগর’; চালু অক্টোবর ২০২৩ |
+   | পদ্মা সেতু | ৬.১৫ কিলোমিটার; চালু জুন ২০২২ |
+   | ঢাকা মেট্রোরেল (এমআরটি লাইন-৬) | প্রথম অংশ চালু ডিসেম্বর ২০২২ |
+   | কুড়িল ফ্লাইওভার | ঢাকা; চালু ২০১৩ |
 
    </blockquote>
    </details>
@@ -5156,26 +5156,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) SDG.** "HPM" stands for Honourable Prime Minister. In September 2021, Prime Minister Sheikh Hasina received the **SDG Progress Award** for Bangladesh's progress on the Sustainable Development Goals.
+   **সঠিক উত্তর: (a) এসডিজি।** ‘এইচপিএম’ মানে মাননীয় প্রধানমন্ত্রী। ২০২১ সালের সেপ্টেম্বরে প্রধানমন্ত্রী শেখ হাসিনা টেকসই উন্নয়ন লক্ষ্যমাত্রায় বাংলাদেশের অগ্রগতির জন্য **এসডিজি প্রোগ্রেস অ্যাওয়ার্ড** পান।
 
-   The *Sustainable Development Goals (SDGs)* are 17 global goals adopted by the United Nations in 2015, to be reached by 2030. They cover poverty, hunger, health, education, gender equality, climate and more. The SDG Progress Award was given by the UN-backed Sustainable Development Solutions Network (SDSN) on 20 September 2021. It recognised that Bangladesh made some of the steadiest progress on the SDGs between 2015 and 2020. The exam was held in October 2021, so this was the "recent" award.
+   *টেকসই উন্নয়ন লক্ষ্যমাত্রা (এসডিজি)* হলো ২০১৫ সালে জাতিসংঘের গৃহীত ১৭টি বৈশ্বিক লক্ষ্য, যা অর্জন করতে হবে ২০৩০ সালের মধ্যে। এতে আছে দারিদ্র্য, ক্ষুধা, স্বাস্থ্য, শিক্ষা, লিঙ্গসমতা, জলবায়ুসহ আরও অনেক বিষয়। এসডিজি প্রোগ্রেস অ্যাওয়ার্ড দেয় জাতিসংঘ–সমর্থিত সাসটেইনেবল ডেভেলপমেন্ট সলিউশনস নেটওয়ার্ক (এসডিএসএন), ২০২১ সালের ২০ সেপ্টেম্বর। এতে স্বীকৃতি দেওয়া হয় যে ২০১৫ থেকে ২০২০ সালের মধ্যে এসডিজিতে বাংলাদেশের অগ্রগতি ছিল সবচেয়ে ধারাবাহিকগুলোর একটি। পরীক্ষাটি হয়েছে ২০২১ সালের অক্টোবরে, তাই এটিই ছিল ‘সাম্প্রতিক’ পুরস্কার।
 
-   **Why the other options are wrong**
-   - (b) Climate Change — her climate award was the UNEP "Champions of the Earth" in 2015, not recent in 2021.
-   - (c) MDG — the MDG Award came in 2010, for reducing child deaths; the MDGs ended in 2015.
-   - (d) Women Empowerment — her awards for this ("Planet 50-50 Champion", "Agent of Change") came in 2016.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) জলবায়ু পরিবর্তন — জলবায়ুবিষয়ক তাঁর পুরস্কার ছিল ২০১৫ সালের ইউএনইপির ‘চ্যাম্পিয়নস অব দ্য আর্থ’, ২০২১ সালের সাম্প্রতিক পুরস্কার নয়।
+   - (c) এমডিজি — এমডিজি পুরস্কার এসেছিল ২০১০ সালে, শিশুমৃত্যু কমানোর জন্য; এমডিজির মেয়াদ শেষ হয় ২০১৫ সালে।
+   - (d) নারীর ক্ষমতায়ন — এ বিষয়ে তাঁর পুরস্কারগুলো (‘প্ল্যানেট ৫০-৫০ চ্যাম্পিয়ন’, ‘এজেন্ট অব চেঞ্জ’) এসেছে ২০১৬ সালে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Award | Year | For |
+   | পুরস্কার | সাল | যে কারণে |
    |---|---|---|
-   | MDG Award | 2010 | Reducing child mortality (MDG 4) |
-   | Champions of the Earth (UNEP) | 2015 | Climate leadership |
-   | Planet 50-50 Champion / Agent of Change | 2016 | Women empowerment |
-   | SDG Progress Award (SDSN) | 2021 | Progress on the SDGs |
+   | এমডিজি পুরস্কার | ২০১০ | শিশুমৃত্যু হ্রাস (এমডিজি ৪) |
+   | চ্যাম্পিয়নস অব দ্য আর্থ (ইউএনইপি) | ২০১৫ | জলবায়ু নেতৃত্ব |
+   | প্ল্যানেট ৫০-৫০ চ্যাম্পিয়ন / এজেন্ট অব চেঞ্জ | ২০১৬ | নারীর ক্ষমতায়ন |
+   | এসডিজি প্রোগ্রেস অ্যাওয়ার্ড (এসডিএসএন) | ২০২১ | এসডিজিতে অগ্রগতি |
 
-   - SDGs: 17 goals, 169 targets, deadline 2030.
-   - MDGs: 8 goals, 2000–2015.
+   - এসডিজি: ১৭টি লক্ষ্য, ১৬৯টি টার্গেট, সময়সীমা ২০৩০।
+   - এমডিজি: ৮টি লক্ষ্য, ২০০০–২০১৫।
 
    </blockquote>
    </details>
@@ -5186,18 +5186,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Lalmonirhat.** The Tin Bigha Corridor lies at Patgram upazila of Lalmonirhat district. It links mainland Bangladesh with the Dahagram–Angarpota enclave.
+   **সঠিক উত্তর: লালমনিরহাট।** তিন বিঘা করিডোর লালমনিরহাট জেলার পাটগ্রাম উপজেলায়। এটি বাংলাদেশের মূল ভূখণ্ডকে দহগ্রাম–আঙ্গরপোতা ছিটমহলের সঙ্গে যুক্ত করেছে।
 
-   An *enclave* is a small piece of one country's land surrounded completely by another country. Dahagram–Angarpota is a Bangladeshi enclave inside India's Cooch Behar district (West Bengal). Its people could reach mainland Bangladesh only by crossing Indian land. The Tin Bigha Corridor is a strip of Indian land, about 178 m by 85 m, that India leased to Bangladesh so people could pass. The 1974 Land Boundary Agreement promised the corridor. It opened in 1992 for limited hours and has been open 24 hours a day since 2011. The name "Tin Bigha" means "three bigha", a local land measure.
+   *ছিটমহল* হলো এক দেশের ছোট একখণ্ড ভূমি, যা চারদিকে পুরোপুরি আরেক দেশ দিয়ে ঘেরা। দহগ্রাম–আঙ্গরপোতা ভারতের কোচবিহার জেলার (পশ্চিমবঙ্গ) ভেতরে বাংলাদেশের একটি ছিটমহল। এখানকার মানুষ কেবল ভারতীয় ভূখণ্ড পেরিয়েই বাংলাদেশের মূল ভূখণ্ডে যেতে পারত। তিন বিঘা করিডোর হলো ভারতীয় ভূখণ্ডের প্রায় ১৭৮ মিটার × ৮৫ মিটারের একটি ফালি, যা ভারত বাংলাদেশকে ইজারা দিয়েছে, যাতে মানুষ যাতায়াত করতে পারে। ১৯৭৪ সালের স্থলসীমান্ত চুক্তিতে করিডোরটির প্রতিশ্রুতি ছিল। এটি ১৯৯২ সালে সীমিত সময়ের জন্য চালু হয়, আর ২০১১ সাল থেকে দিনে ২৪ ঘণ্টাই খোলা থাকে। ‘তিন বিঘা’ নামটির অর্থ ‘তিন বিঘা’, যা স্থানীয় ভূমি পরিমাপ।
 
-   **Remember for the exam**
-   - District: Lalmonirhat; upazila: Patgram.
-   - Connects mainland Bangladesh with the Dahagram–Angarpota enclave.
-   - Size: about 178 m × 85 m; leased by India to Bangladesh.
-   - Land Boundary Agreement (Mujib–Indira): 1974.
-   - Corridor opened: 1992; open 24 hours since 2011.
-   - Enclave exchange under the Land Boundary Agreement took effect in 2015: 111 Indian enclaves went to Bangladesh and 51 Bangladeshi enclaves went to India; Dahagram–Angarpota stayed with Bangladesh.
-   - Burimari land port is also in Patgram, Lalmonirhat.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জেলা: লালমনিরহাট; উপজেলা: পাটগ্রাম।
+   - যুক্ত করে বাংলাদেশের মূল ভূখণ্ড ও দহগ্রাম–আঙ্গরপোতা ছিটমহলকে।
+   - আয়তন: প্রায় ১৭৮ মিটার × ৮৫ মিটার; ভারত বাংলাদেশকে ইজারা দিয়েছে।
+   - স্থলসীমান্ত চুক্তি (মুজিব–ইন্দিরা): ১৯৭৪।
+   - করিডোর চালু: ১৯৯২; ২০১১ সাল থেকে ২৪ ঘণ্টা খোলা।
+   - স্থলসীমান্ত চুক্তির অধীনে ছিটমহল বিনিময় কার্যকর হয় ২০১৫ সালে: ১১১টি ভারতীয় ছিটমহল বাংলাদেশে এবং ৫১টি বাংলাদেশি ছিটমহল ভারতে যায়; দহগ্রাম–আঙ্গরপোতা বাংলাদেশের সঙ্গেই থেকে যায়।
+   - বুড়িমারী স্থলবন্দরও লালমনিরহাটের পাটগ্রামে।
 
    </blockquote>
    </details>
@@ -5208,22 +5208,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Syed Muazzem Ali.** India gave the Padma Bhushan 2020 to Syed Muazzem Ali, Bangladesh's former High Commissioner to India, *posthumously* (after his death).
+   **সঠিক উত্তর: সৈয়দ মোয়াজ্জেম আলী।** ভারত ২০২০ সালের পদ্মভূষণ দেয় বাংলাদেশের সাবেক ভারতীয় হাইকমিশনার সৈয়দ মোয়াজ্জেম আলীকে, *মরণোত্তরভাবে*।
 
-   Syed Muazzem Ali was a senior diplomat who served as Bangladesh's High Commissioner in New Delhi from 2014 to 2019. He died on 30 December 2019, soon after finishing his term. India named him for the Padma Bhushan in January 2020 for distinguished service in public affairs, especially his work for energy cooperation and land connectivity between the two countries. The award ceremony was delayed by COVID-19, and his wife received it from the President of India in November 2021.
+   সৈয়দ মোয়াজ্জেম আলী ছিলেন একজন জ্যেষ্ঠ কূটনীতিক, যিনি ২০১৪ থেকে ২০১৯ সাল পর্যন্ত নয়াদিল্লিতে বাংলাদেশের হাইকমিশনার হিসেবে দায়িত্ব পালন করেন। মেয়াদ শেষ হওয়ার অল্প পরেই, ২০১৯ সালের ৩০ ডিসেম্বর তিনি মারা যান। জনসেবায় বিশিষ্ট অবদানের জন্য, বিশেষত দুই দেশের জ্বালানি সহযোগিতা ও স্থল যোগাযোগ নিয়ে কাজের স্বীকৃতিতে, ভারত ২০২০ সালের জানুয়ারিতে তাঁর নাম পদ্মভূষণের জন্য ঘোষণা করে। কোভিড-১৯-এর কারণে পুরস্কার প্রদান অনুষ্ঠান পিছিয়ে যায়, আর ২০২১ সালের নভেম্বরে তাঁর স্ত্রী ভারতের রাষ্ট্রপতির কাছ থেকে তা গ্রহণ করেন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Indian civilian award (rank) | Name |
+   | ভারতীয় বেসামরিক পুরস্কার (ক্রম) | নাম |
    |---|---|
-   | 1st | Bharat Ratna |
-   | 2nd | Padma Vibhushan |
-   | 3rd | Padma Bhushan |
-   | 4th | Padma Shri |
+   | ১ম | ভারতরত্ন |
+   | ২য় | পদ্মবিভূষণ |
+   | ৩য় | পদ্মভূষণ |
+   | ৪র্থ | পদ্মশ্রী |
 
-   - Padma Bhushan 2020 (posthumous): Syed Muazzem Ali.
-   - Padma Shri 2020: Bangladeshi archaeologist Enamul Haque, in the same year's list.
-   - Gandhi Peace Prize 2020 (announced 2021): Bangabandhu Sheikh Mujibur Rahman, posthumously.
+   - পদ্মভূষণ ২০২০ (মরণোত্তর): সৈয়দ মোয়াজ্জেম আলী।
+   - পদ্মশ্রী ২০২০: একই বছরের তালিকায় বাংলাদেশি প্রত্নতত্ত্ববিদ এনামুল হক।
+   - গান্ধী শান্তি পুরস্কার ২০২০ (ঘোষণা ২০২১): বঙ্গবন্ধু শেখ মুজিবুর রহমান, মরণোত্তরভাবে।
 
    </blockquote>
    </details>
