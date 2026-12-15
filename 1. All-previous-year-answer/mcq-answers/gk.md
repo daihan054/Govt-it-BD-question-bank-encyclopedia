@@ -11796,19 +11796,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Tanzania.** Abdulrazak Gurnah, winner of the 2021 Nobel Prize in Literature, was born in Zanzibar, which is part of Tanzania.
+   **সঠিক উত্তর: (ঘ) তানজানিয়া।** ২০২১ সালের সাহিত্যে নোবেলজয়ী আব্দুলরাজাক গুরনাহর জন্ম জানজিবারে, যা তানজানিয়ার অংশ।
 
-   Gurnah was born in 1948 on the island of Zanzibar in East Africa. In the late 1960s he left as a refugee and moved to England, where he became a novelist and a university professor. He writes in English. The Swedish Academy gave him the prize for his writing about the effects of colonialism and the lives of refugees. His best-known novel, *Paradise* (1994), was shortlisted for the Booker Prize.
+   গুরনাহর জন্ম ১৯৪৮ সালে, পূর্ব আফ্রিকার জানজিবার দ্বীপে। ষাটের দশকের শেষে তিনি শরণার্থী হয়ে দেশ ছাড়েন এবং ইংল্যান্ডে পাড়ি জমান, যেখানে তিনি ঔপন্যাসিক ও বিশ্ববিদ্যালয়ের অধ্যাপক হন। তিনি ইংরেজিতে লেখেন। ঔপনিবেশিকতার প্রভাব ও শরণার্থীদের জীবন নিয়ে লেখার জন্য সুইডিশ একাডেমি তাঁকে পুরস্কারটি দেয়। তাঁর সবচেয়ে পরিচিত উপন্যাস *প্যারাডাইস* (১৯৯৪) বুকার পুরস্কারের সংক্ষিপ্ত তালিকায় উঠেছিল।
 
-   **Why the other options are wrong**
-   - **Turkey**: Orhan Pamuk (2006) is the Turkish literature laureate, not Gurnah.
-   - **Malaysia** and **Indonesia** have no link to Gurnah.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **তুরস্ক**: তুরস্কের সাহিত্যে নোবেলজয়ী ওরহান পামুক (২০০৬), গুরনাহ নন।
+   - **মালয়েশিয়া** ও **ইন্দোনেশিয়ার** সঙ্গে গুরনাহর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
-   - Nobel Literature 2021: **Abdulrazak Gurnah** (Tanzania/UK).
-   - Born in **Zanzibar**; now lives in the **United Kingdom**.
-   - Famous novel: ***Paradise***.
-   - Main themes: colonialism and refugees.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সাহিত্যে নোবেল ২০২১: **আব্দুলরাজাক গুরনাহ** (তানজানিয়া/যুক্তরাজ্য)।
+   - জন্ম **জানজিবারে**; এখন থাকেন **যুক্তরাজ্যে**।
+   - বিখ্যাত উপন্যাস: ***প্যারাডাইস***।
+   - মূল বিষয়: ঔপনিবেশিকতা ও শরণার্থী।
 
    </blockquote>
    </details>
@@ -11825,24 +11825,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) World Food Programme.** The UN World Food Programme (WFP) won the 2020 Nobel Peace Prize for its fight against hunger.
+   **সঠিক উত্তর: (খ) বিশ্ব খাদ্য কর্মসূচি।** ক্ষুধার বিরুদ্ধে লড়াইয়ের জন্য জাতিসংঘের বিশ্ব খাদ্য কর্মসূচি (ডব্লিউএফপি) ২০২০ সালের নোবেল শান্তি পুরস্কার পায়।
 
-   The Norwegian Nobel Committee announced the prize on 9 October 2020. It said WFP was honoured for its work to combat hunger, for helping build conditions for peace in war-affected areas, and for working to stop hunger from being used as a weapon of war. The committee also noted that the COVID-19 pandemic had greatly increased the number of hungry people. WFP is the UN agency that gives food aid; it helps around 97 million people each year.
+   নরওয়েজীয় নোবেল কমিটি ২০২০ সালের ৯ অক্টোবর পুরস্কারটি ঘোষণা করে। কমিটি জানায়, ডব্লিউএফপিকে সম্মানিত করা হয়েছে ক্ষুধা মোকাবিলায় কাজের জন্য, যুদ্ধবিধ্বস্ত এলাকায় শান্তির পরিবেশ গড়তে সহায়তার জন্য এবং ক্ষুধাকে যুদ্ধের অস্ত্র হিসেবে ব্যবহার ঠেকাতে কাজ করার জন্য। কমিটি আরও উল্লেখ করে, কোভিড-১৯ মহামারি ক্ষুধার্ত মানুষের সংখ্যা ব্যাপকভাবে বাড়িয়ে দিয়েছে। ডব্লিউএফপি জাতিসংঘের সেই সংস্থা, যা খাদ্যসহায়তা দেয়; প্রতি বছর এটি প্রায় ৯ কোটি ৭০ লাখ মানুষকে সহায়তা করে।
 
-   **Why the other options are wrong**
-   - **UNESCO** works on education, science and culture; it did not win in 2020.
-   - **UNICEF** (children's fund) won the Peace Prize in 1965, not 2020.
-   - **The Security Council** is a UN organ for peace and security; it has not won the prize.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **ইউনেস্কো** শিক্ষা, বিজ্ঞান ও সংস্কৃতি নিয়ে কাজ করে; ২০২০ সালে এটি জেতেনি।
+   - **ইউনিসেফ** (শিশু তহবিল) শান্তি পুরস্কার পায় ১৯৬৫ সালে, ২০২০ সালে নয়।
+   - **নিরাপত্তা পরিষদ** শান্তি ও নিরাপত্তাবিষয়ক জাতিসংঘের একটি অঙ্গ; এটি কখনো পুরস্কারটি পায়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Year | Nobel Peace Prize |
+   | সাল | নোবেল শান্তি পুরস্কার |
    |---|---|
-   | 2006 | Muhammad Yunus and Grameen Bank |
-   | 2020 | World Food Programme (WFP) |
-   | 2021 | Maria Ressa and Dmitry Muratov |
+   | ২০০৬ | মুহাম্মদ ইউনূস ও গ্রামীণ ব্যাংক |
+   | ২০২০ | বিশ্ব খাদ্য কর্মসূচি (ডব্লিউএফপি) |
+   | ২০২১ | মারিয়া রেসা ও দিমিত্রি মুরাতভ |
 
-   - WFP headquarters: **Rome, Italy**.
+   - ডব্লিউএফপির সদর দপ্তর: **রোম, ইতালি**।
 
    </blockquote>
    </details>
@@ -11859,27 +11859,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Geneva.** The headquarters of the World Health Organization (WHO) is in Geneva, Switzerland.
+   **সঠিক উত্তর: (ঘ) জেনেভা।** বিশ্ব স্বাস্থ্য সংস্থার (ডব্লিউএইচও) সদর দপ্তর সুইজারল্যান্ডের জেনেভায়।
 
-   WHO is the United Nations agency for international public health. Its constitution came into force on **7 April 1948**, and this date is now celebrated every year as **World Health Day**. From the start, WHO has been hosted by Switzerland, with its main office in Geneva.
+   ডব্লিউএইচও আন্তর্জাতিক জনস্বাস্থ্যবিষয়ক জাতিসংঘ সংস্থা। এর সংবিধান কার্যকর হয় **১৯৪৮ সালের ৭ এপ্রিল**, আর এই তারিখটিই এখন প্রতি বছর **বিশ্ব স্বাস্থ্য দিবস** হিসেবে পালিত হয়। শুরু থেকেই ডব্লিউএইচওর আতিথ্য দিচ্ছে সুইজারল্যান্ড, আর এর প্রধান কার্যালয় জেনেভায়।
 
-   **Why the other options are wrong**
-   - **Rome** hosts the Food and Agriculture Organization (FAO) and the World Food Programme (WFP).
-   - **Paris** hosts UNESCO.
-   - **The Hague** hosts the International Court of Justice (ICJ).
+   **বাকি অপশনগুলো কেন ভুল**
+   - **রোমে** আছে খাদ্য ও কৃষি সংস্থা (এফএও) ও বিশ্ব খাদ্য কর্মসূচি (ডব্লিউএফপি)।
+   - **প্যারিসে** আছে ইউনেস্কো।
+   - **হেগে** আছে আন্তর্জাতিক বিচার আদালত (আইসিজে)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Organisation | Headquarters |
+   | সংস্থা | সদর দপ্তর |
    |---|---|
-   | WHO | Geneva |
-   | ILO, WTO, UNHCR | Geneva |
-   | FAO, WFP, IFAD | Rome |
-   | UNESCO | Paris |
-   | ICJ | The Hague |
-   | UN, UNICEF | New York |
+   | ডব্লিউএইচও | জেনেভা |
+   | আইএলও, ডব্লিউটিও, ইউএনএইচসিআর | জেনেভা |
+   | এফএও, ডব্লিউএফপি, আইএফএডি | রোম |
+   | ইউনেস্কো | প্যারিস |
+   | আইসিজে | হেগ |
+   | জাতিসংঘ, ইউনিসেফ | নিউইয়র্ক |
 
-   - World Health Day: **7 April**.
+   - বিশ্ব স্বাস্থ্য দিবস: **৭ এপ্রিল**।
 
    </blockquote>
    </details>
@@ -11896,25 +11896,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Arakan.** Rakhine State in Myanmar was earlier called Arakan.
+   **সঠিক উত্তর: (খ) আরাকান।** মিয়ানমারের রাখাইন রাজ্যের আগের নাম ছিল আরাকান।
 
-   Rakhine is the state in western Myanmar that shares a border with Bangladesh (Cox's Bazar and Bandarban). In English it was historically known as **Arakan**, and it became "Arakan State" in 1974. In 1989 the military government renamed many places, and Arakan became **Rakhine State**. Most of the Rohingya people who fled to Bangladesh came from this state.
+   রাখাইন হলো পশ্চিম মিয়ানমারের সেই রাজ্য, যা বাংলাদেশের (কক্সবাজার ও বান্দরবান) সঙ্গে সীমান্ত ভাগ করে। ইংরেজিতে এটি ঐতিহাসিকভাবে পরিচিত ছিল **আরাকান** নামে, আর ১৯৭৪ সালে এটি হয় “আরাকান রাজ্য”। ১৯৮৯ সালে সামরিক সরকার অনেক জায়গার নাম বদলায়, তখন আরাকান হয়ে যায় **রাখাইন রাজ্য**। বাংলাদেশে পালিয়ে আসা রোহিঙ্গাদের বেশির ভাগই এই রাজ্য থেকে এসেছেন।
 
-   **Why the other options are wrong**
-   - **Rangoon** is the old name of **Yangon**, Myanmar's largest city, not of Rakhine.
-   - **Kachin** is a separate state in northern Myanmar.
-   - **Shan** is a separate state in eastern Myanmar.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **রেঙ্গুন** হলো মিয়ানমারের বৃহত্তম শহর **ইয়াঙ্গুনের** পুরোনো নাম, রাখাইনের নয়।
+   - **কাচিন** উত্তর মিয়ানমারের আলাদা একটি রাজ্য।
+   - **শান** পূর্ব মিয়ানমারের আলাদা একটি রাজ্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Old name | New name |
+   | পুরোনো নাম | নতুন নাম |
    |---|---|
-   | Burma | Myanmar |
-   | Rangoon | Yangon |
-   | Arakan | Rakhine |
+   | বার্মা | মিয়ানমার |
+   | রেঙ্গুন | ইয়াঙ্গুন |
+   | আরাকান | রাখাইন |
 
-   - Rakhine borders Bangladesh; most Rohingya refugees come from here.
-   - Bangladesh's border with Myanmar is the river **Naf**.
+   - রাখাইন বাংলাদেশের সীমান্তঘেঁষা; রোহিঙ্গা শরণার্থীদের বেশির ভাগই এখান থেকে এসেছেন।
+   - মিয়ানমারের সঙ্গে বাংলাদেশের সীমান্তবর্তী নদী **নাফ**।
 
    </blockquote>
    </details>
