@@ -18252,22 +18252,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: David Warner.** Australia's opening batsman David Warner was named Player of the Tournament ("man of the series") at the ICC Men's T20 World Cup 2021.
+   **সঠিক উত্তর: ডেভিড ওয়ার্নার।** আইসিসি পুরুষ টি-টোয়েন্টি বিশ্বকাপ ২০২১-এ টুর্নামেন্টসেরা (“ম্যান অব দ্য সিরিজ”) নির্বাচিত হন অস্ট্রেলিয়ার উদ্বোধনী ব্যাটসম্যান ডেভিড ওয়ার্নার।
 
-   The 2021 T20 World Cup was officially hosted by India's cricket board (BCCI), but the matches were played in the **UAE and Oman** because of COVID-19. **Australia beat New Zealand by eight wickets** in the final to win their first T20 World Cup. Warner's steady runs at the top of the order were a big reason for that win.
+   ২০২১ সালের টি-টোয়েন্টি বিশ্বকাপের আনুষ্ঠানিক আয়োজক ছিল ভারতের ক্রিকেট বোর্ড (বিসিসিআই), তবে কোভিড-১৯-এর কারণে খেলাগুলো হয়েছিল **সংযুক্ত আরব আমিরাত ও ওমানে**। ফাইনালে **অস্ট্রেলিয়া নিউজিল্যান্ডকে আট উইকেটে হারিয়ে** প্রথমবারের মতো টি-টোয়েন্টি বিশ্বকাপ জেতে। ইনিংসের শুরুতে ওয়ার্নারের ধারাবাহিক রানই ছিল সেই জয়ের বড় কারণ।
 
-   A common trap: the top run-scorer was not Warner. It was Pakistan's Babar Azam (303 runs). The top wicket-taker was Sri Lanka's Wanindu Hasaranga (16 wickets).
+   প্রচলিত একটি ফাঁদ: সর্বোচ্চ রানসংগ্রাহক কিন্তু ওয়ার্নার ছিলেন না। সেটি ছিলেন পাকিস্তানের বাবর আজম (৩০৩ রান)। সর্বোচ্চ উইকেটশিকারি ছিলেন শ্রীলঙ্কার ওয়ানিন্দু হাসারাঙ্গা (১৬ উইকেট)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | 2021 T20 World Cup | Answer |
+   | ২০২১ টি-টোয়েন্টি বিশ্বকাপ | উত্তর |
    |---|---|
-   | Venues | UAE and Oman (BCCI official host) |
-   | Champion | Australia (first T20 WC title) |
-   | Runner-up | New Zealand |
-   | Player of the Tournament | David Warner |
-   | Most runs | Babar Azam (303) |
-   | Most wickets | Wanindu Hasaranga (16) |
+   | ভেন্যু | সংযুক্ত আরব আমিরাত ও ওমান (আনুষ্ঠানিক আয়োজক বিসিসিআই) |
+   | চ্যাম্পিয়ন | অস্ট্রেলিয়া (প্রথম টি-টোয়েন্টি বিশ্বকাপ শিরোপা) |
+   | রানার্সআপ | নিউজিল্যান্ড |
+   | টুর্নামেন্টসেরা | ডেভিড ওয়ার্নার |
+   | সর্বোচ্চ রান | বাবর আজম (৩০৩) |
+   | সর্বোচ্চ উইকেট | ওয়ানিন্দু হাসারাঙ্গা (১৬) |
 
    </blockquote>
    </details>
@@ -18279,19 +18279,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 26 June 2000.** On 26 June 2000 the ICC gave Bangladesh *Test status* and full membership, making it the **10th Test-playing nation**.
+   **সঠিক উত্তর: ২৬ জুন ২০০০।** ২০০০ সালের ২৬ জুন আইসিসি বাংলাদেশকে *টেস্ট মর্যাদা* ও পূর্ণ সদস্যপদ দেয়, ফলে বাংলাদেশ হয় **১০ম টেস্ট খেলুড়ে দেশ**।
 
-   *Test cricket* is the longest form of the game: a match can last up to five days and each side bats twice. Only full members of the ICC (International Cricket Council) can play official Tests. After getting the status, Bangladesh played its first Test against **India** at the Bangabandhu National Stadium, Dhaka, on **10–13 November 2000**. India won by nine wickets.
+   *টেস্ট ক্রিকেট* খেলার দীর্ঘতম সংস্করণ: একটি ম্যাচ সর্বোচ্চ পাঁচ দিন চলতে পারে এবং প্রতিটি দল দুবার করে ব্যাট করে। কেবল আইসিসির (আন্তর্জাতিক ক্রিকেট কাউন্সিল) পূর্ণ সদস্যরাই আনুষ্ঠানিক টেস্ট খেলতে পারে। মর্যাদা পাওয়ার পর বাংলাদেশ তার প্রথম টেস্ট খেলে **ভারতের** বিপক্ষে, ঢাকার বঙ্গবন্ধু জাতীয় স্টেডিয়ামে, **১০-১৩ নভেম্বর ২০০০** তারিখে। ভারত জেতে নয় উইকেটে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | তথ্য | বিবরণ |
    |---|---|
-   | Test status date | 26 June 2000 |
-   | Position | 10th Test nation |
-   | First Test | vs India, 10–13 November 2000 |
-   | Venue of first Test | Bangabandhu National Stadium, Dhaka |
-   | Result of first Test | India won by 9 wickets |
+   | টেস্ট মর্যাদা প্রাপ্তির তারিখ | ২৬ জুন ২০০০ |
+   | অবস্থান | ১০ম টেস্ট দেশ |
+   | প্রথম টেস্ট | ভারতের বিপক্ষে, ১০-১৩ নভেম্বর ২০০০ |
+   | প্রথম টেস্টের ভেন্যু | বঙ্গবন্ধু জাতীয় স্টেডিয়াম, ঢাকা |
+   | প্রথম টেস্টের ফল | ভারত ৯ উইকেটে জয়ী |
 
    </blockquote>
    </details>
@@ -18308,20 +18308,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) Boxing.** Muhammad Ali was a legendary American heavyweight boxer, often called "The Greatest".
+   **সঠিক উত্তর: b) বক্সিং।** মুহাম্মদ আলী ছিলেন কিংবদন্তি মার্কিন হেভিওয়েট বক্সার, যাঁকে প্রায়ই বলা হয় “দ্য গ্রেটেস্ট”।
 
-   *Boxing* is a combat sport in which two fighters punch each other while wearing gloves, under set rules. Ali was born **Cassius Marcellus Clay Jr.** He won the Olympic gold medal (light heavyweight) at **Rome 1960**. He became world heavyweight champion by beating Sonny Liston in 1964, and won the title back by beating George Foreman in 1974.
+   *বক্সিং* এমন একটি লড়াইয়ের খেলা, যেখানে দুই যোদ্ধা নির্দিষ্ট নিয়মে গ্লাভস পরে একে অপরকে ঘুষি মারেন। আলীর জন্মনাম ছিল **ক্যাসিয়াস মার্সেলাস ক্লে জুনিয়র**। তিনি **রোম ১৯৬০** অলিম্পিকে (লাইট হেভিওয়েট) স্বর্ণপদক জেতেন। ১৯৬৪ সালে সনি লিস্টনকে হারিয়ে তিনি বিশ্ব হেভিওয়েট চ্যাম্পিয়ন হন, আর ১৯৭৪ সালে জর্জ ফোরম্যানকে হারিয়ে শিরোপা পুনরুদ্ধার করেন।
 
-   **Why the other options are wrong:**
-   - **a) Acting** – Ali was not known as an actor.
-   - **c) Martial arts** – famous martial artists include Bruce Lee; Ali was a boxer.
-   - **d) Music** – Ali was not a musician.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **a) অভিনয়** – আলী অভিনেতা হিসেবে পরিচিত ছিলেন না।
+   - **c) মার্শাল আর্ট** – বিখ্যাত মার্শাল আর্টিস্টদের মধ্যে আছেন ব্রুস লি; আলী ছিলেন বক্সার।
+   - **d) সংগীত** – আলী সংগীতশিল্পী ছিলেন না।
 
-   **Remember for the exam:**
-   - Birth name: Cassius Marcellus Clay Jr.
-   - Olympic gold: Rome 1960.
-   - Nicknames: "The Greatest", "The Louisville Lip".
-   - Famous wins: Sonny Liston (1964), George Foreman (1974).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - জন্মনাম: ক্যাসিয়াস মার্সেলাস ক্লে জুনিয়র।
+   - অলিম্পিক স্বর্ণ: রোম ১৯৬০।
+   - ডাকনাম: “দ্য গ্রেটেস্ট”, “দ্য লুইভিল লিপ”।
+   - বিখ্যাত জয়: সনি লিস্টন (১৯৬৪), জর্জ ফোরম্যান (১৯৭৪)।
 
    </blockquote>
    </details>
@@ -18338,25 +18338,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) Dimples.** The small hollows on the surface of a golf ball are called *dimples*.
+   **সঠিক উত্তর: d) ডিম্পল।** গলফ বলের পৃষ্ঠের ছোট ছোট গর্তগুলোকে বলা হয় *ডিম্পল*।
 
-   Dimples are not decoration – they help the ball fly further. They make the thin layer of air around the ball *turbulent* (mixed and swirling). This turbulent air stays stuck to the ball longer, so the low-pressure area behind the ball (the *wake*) becomes smaller. A smaller wake means less *drag*, the force that slows the ball down. When the ball spins backwards, the dimples also give it more *lift*, so it stays in the air longer. A typical modern ball has about 300 to 500 dimples.
+   ডিম্পল কোনো সাজসজ্জা নয় — এগুলো বলকে আরও দূরে যেতে সাহায্য করে। এগুলো বলের চারপাশের পাতলা বায়ুস্তরকে *অশান্ত (টার্বুলেন্ট)* করে তোলে, অর্থাৎ ঘূর্ণায়মান ও মিশ্রিত করে। এই অশান্ত বাতাস বলের গায়ে বেশিক্ষণ লেগে থাকে, ফলে বলের পেছনের নিম্নচাপ অঞ্চলটি (*ওয়েক*) ছোট হয়ে আসে। ওয়েক ছোট মানে *ড্র্যাগ* কম, অর্থাৎ যে বল বলকে ধীর করে দেয় তা কম। বল পেছন দিকে ঘুরতে থাকলে ডিম্পল একে বাড়তি *লিফটও* দেয়, ফলে এটি বাতাসে বেশিক্ষণ থাকে। আধুনিক একটি সাধারণ বলে প্রায় ৩০০ থেকে ৫০০টি ডিম্পল থাকে।
 
-   **Why the other options are wrong:**
-   - **a) Birdie** – a score of one stroke under par on a hole.
-   - **b) Albatross** – a score of three strokes under par on a hole.
-   - **c) Mulligan** – an informal "do-over" shot in friendly golf.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **a) বার্ডি** – কোনো হোলে পারের চেয়ে এক স্ট্রোক কম স্কোর।
+   - **b) অ্যালবাট্রস** – কোনো হোলে পারের চেয়ে তিন স্ট্রোক কম স্কোর।
+   - **c) মালিগান** – বন্ধুত্বপূর্ণ গলফে অনানুষ্ঠানিকভাবে শট আবার নেওয়া।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Golf term | Meaning |
+   | গলফ পরিভাষা | অর্থ |
    |---|---|
-   | Par | Expected number of strokes for a hole |
-   | Birdie | 1 under par |
-   | Eagle | 2 under par |
-   | Albatross | 3 under par |
-   | Bogey | 1 over par |
-   | Hole-in-one | Ball goes in with the first stroke |
+   | পার | কোনো হোলের জন্য প্রত্যাশিত স্ট্রোক সংখ্যা |
+   | বার্ডি | পারের চেয়ে ১ কম |
+   | ঈগল | পারের চেয়ে ২ কম |
+   | অ্যালবাট্রস | পারের চেয়ে ৩ কম |
+   | বগি | পারের চেয়ে ১ বেশি |
+   | হোল-ইন-ওয়ান | প্রথম স্ট্রোকেই বল গর্তে পড়া |
 
    </blockquote>
    </details>
@@ -18373,19 +18373,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Mushfiq.** Mushfiqur Rahim was the first Bangladeshi to score a Test double century: **200 against Sri Lanka at Galle, March 2013**.
+   **সঠিক উত্তর: a) মুশফিক।** টেস্টে ডাবল সেঞ্চুরি করা প্রথম বাংলাদেশি মুশফিকুর রহিম: **২০১৩ সালের মার্চে গলে শ্রীলঙ্কার বিপক্ষে ২০০ রান**।
 
-   A *double century* means 200 or more runs by one batsman in one innings. Mushfiqur, batting at number 6, reached 200 on the fourth day of the first Test at Galle. In the same innings he and Mohammad Ashraful added **267 runs for the fifth wicket**, a Bangladesh record, and Ashraful was out for 190, just ten short of his own double century. Bangladesh scored 638, then its highest Test total, and the match was drawn.
+   *ডাবল সেঞ্চুরি* মানে এক ইনিংসে একজন ব্যাটসম্যানের ২০০ বা তার বেশি রান। ছয় নম্বরে ব্যাট করতে নেমে মুশফিকুর গলে প্রথম টেস্টের চতুর্থ দিনে ২০০ রানে পৌঁছান। একই ইনিংসে তিনি ও মোহাম্মদ আশরাফুল মিলে **পঞ্চম উইকেটে ২৬৭ রান** যোগ করেন, যা বাংলাদেশের রেকর্ড, আর আশরাফুল আউট হন ১৯০ রানে, নিজের ডাবল সেঞ্চুরি থেকে মাত্র দশ রান দূরে। বাংলাদেশ করে ৬৩৮ রান, যা তখন পর্যন্ত টেস্টে দেশের সর্বোচ্চ, আর ম্যাচটি ড্র হয়।
 
-   **Why the other options are wrong:**
-   - **b) Tamim** – Tamim Iqbal scored a Test double century (206 vs Pakistan, 2015), but after Mushfiqur.
-   - **c) Sabbir** – Sabbir Rahman never scored a Test double century.
-   - **d) Liton Das** – had not scored a Test double century at the time of this exam.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **b) তামিম** – তামিম ইকবাল টেস্টে ডাবল সেঞ্চুরি করেছেন (২০৬, পাকিস্তানের বিপক্ষে, ২০১৫), তবে মুশফিকুরের পরে।
+   - **c) সাব্বির** – সাব্বির রহমান টেস্টে কখনো ডাবল সেঞ্চুরি করেননি।
+   - **d) লিটন দাস** – এই পরীক্ষার সময় পর্যন্ত টেস্টে ডাবল সেঞ্চুরি করেননি।
 
-   **Remember for the exam:**
-   - First Bangladeshi Test double century: Mushfiqur Rahim, 200 vs Sri Lanka, Galle, 2013.
-   - Record 5th-wicket stand: 267 (Mushfiqur–Ashraful) in the same innings.
-   - Mohammad Ashraful made 190 in that innings.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বাংলাদেশের প্রথম টেস্ট ডাবল সেঞ্চুরি: মুশফিকুর রহিম, ২০০ রান, শ্রীলঙ্কার বিপক্ষে, গল, ২০১৩।
+   - একই ইনিংসে পঞ্চম উইকেটে রেকর্ড জুটি: ২৬৭ (মুশফিকুর-আশরাফুল)।
+   - সেই ইনিংসে মোহাম্মদ আশরাফুল করেন ১৯০ রান।
 
    </blockquote>
    </details>
@@ -18402,27 +18402,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. Mehedi Hasan Miraz.** Mehidy Hasan Miraz became the fastest Bangladeshi bowler to 100 Test wickets in **February 2021**, reaching the mark in only his **24th Test**.
+   **সঠিক উত্তর: C. মেহেদী হাসান মিরাজ।** **২০২১ সালের ফেব্রুয়ারিতে** মেহেদী হাসান মিরাজ দ্রুততম বাংলাদেশি বোলার হিসেবে ১০০ টেস্ট উইকেট পূর্ণ করেন, মাত্র নিজের **২৪তম টেস্টেই**।
 
-   The question asks who reached 100 Test wickets in the fewest matches. The record changed hands in early 2021:
-   - **Taijul Islam** set the record in 2019, taking his 100th wicket in his **25th Test** (vs Afghanistan).
-   - **Mehidy Hasan Miraz** broke it on the third day of the Dhaka Test against the West Indies in February 2021, taking his 100th wicket in his **24th Test**. He was also the youngest Bangladeshi to the mark.
+   প্রশ্নে জানতে চাওয়া হয়েছে, কে সবচেয়ে কম ম্যাচে ১০০ টেস্ট উইকেট পেয়েছেন। ২০২১ সালের শুরুতে রেকর্ডটি হাতবদল হয়:
+   - **তাইজুল ইসলাম** ২০১৯ সালে রেকর্ডটি গড়েন, নিজের **২৫তম টেস্টে** ১০০তম উইকেট নিয়ে (আফগানিস্তানের বিপক্ষে)।
+   - **মেহেদী হাসান মিরাজ** ২০২১ সালের ফেব্রুয়ারিতে ওয়েস্ট ইন্ডিজের বিপক্ষে ঢাকা টেস্টের তৃতীয় দিনে সেটি ভেঙে দেন, নিজের **২৪তম টেস্টে** ১০০তম উইকেট নিয়ে। তিনি ছিলেন সবচেয়ে কম বয়সে এই মাইলফলক ছোঁয়া বাংলাদেশিও।
 
-   The source tag dates this exam to 2021, and Mehidy's record came in mid-February 2021, so the correct answer is Mehidy. Taijul's name would have been correct only before February 2021.
+   সূত্রের তথ্য অনুযায়ী এই পরীক্ষা ২০২১ সালের, আর মিরাজের রেকর্ড হয়েছে ২০২১ সালের ফেব্রুয়ারির মাঝামাঝি, তাই সঠিক উত্তর মিরাজ। তাইজুলের নাম সঠিক হতো কেবল ২০২১ সালের ফেব্রুয়ারির আগে।
 
-   **Why the other options are wrong:**
-   - **A. Shakib Al Hasan** – needed 28 Tests; he is Bangladesh's leading Test wicket-taker overall, but not the fastest to 100.
-   - **B. Mustafizur Rahman** – a fast bowler who plays few Tests; he never came close to this record.
-   - **D. Taijul Islam** – held the record (25 Tests) only until February 2021.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **A. সাকিব আল হাসান** – তাঁর লেগেছিল ২৮ টেস্ট; সব মিলিয়ে তিনিই বাংলাদেশের সর্বোচ্চ টেস্ট উইকেটশিকারি, তবে ১০০ উইকেটে দ্রুততম নন।
+   - **B. মুস্তাফিজুর রহমান** – একজন পেসার, যিনি টেস্ট খেলেন কম; এই রেকর্ডের ধারেকাছেও তিনি যাননি।
+   - **D. তাইজুল ইসলাম** – রেকর্ডটি (২৫ টেস্ট) তাঁর দখলে ছিল কেবল ২০২১ সালের ফেব্রুয়ারি পর্যন্ত।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Bowler | Tests taken to reach 100 wickets |
+   | বোলার | ১০০ উইকেট পেতে লাগা টেস্ট |
    |---|---|
-   | Mehidy Hasan Miraz | 24 (fastest, Feb 2021) |
-   | Taijul Islam | 25 (2019) |
-   | Shakib Al Hasan | 28 |
-   | Mohammad Rafique | 33 (first Bangladeshi to 100) |
+   | মেহেদী হাসান মিরাজ | ২৪ (দ্রুততম, ফেব্রুয়ারি ২০২১) |
+   | তাইজুল ইসলাম | ২৫ (২০১৯) |
+   | সাকিব আল হাসান | ২৮ |
+   | মোহাম্মদ রফিক | ৩৩ (১০০ উইকেট পাওয়া প্রথম বাংলাদেশি) |
 
    </blockquote>
    </details>
