@@ -515,29 +515,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) a² + b² + c² = 38.** Using (a + b + c)² = a² + b² + c² + 2(ab + bc + ca): 100 = a² + b² + c² + 62, so a² + b² + c² = 38.
+   **সঠিক উত্তর: A) a² + b² + c² = ৩৮।** (a + b + c)² = a² + b² + c² + 2(ab + bc + ca) সূত্রে: ১০০ = a² + b² + c² + ৬২, তাই a² + b² + c² = ৩৮।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Write the identity: (a + b + c)² = a² + b² + c² + 2(ab + bc + ca).
-   - Step 2: Put in the values: 10² = a² + b² + c² + 2 × 31.
-   - Step 3: 100 = a² + b² + c² + 62.
-   - Step 4: a² + b² + c² = 100 − 62 = **38**.
+   - ধাপ ১: সূত্রটি লিখুন: (a + b + c)² = a² + b² + c² + 2(ab + bc + ca)।
+   - ধাপ ২: মান বসান: 10² = a² + b² + c² + 2 × 31।
+   - ধাপ ৩: ১০০ = a² + b² + c² + ৬২।
+   - ধাপ ৪: a² + b² + c² = ১০০ − ৬২ = **৩৮**।
 
-   The options look badly printed (they mix different expressions), but only option A states a correct result.
+   অপশনগুলো দেখে মনে হয় ছাপায় গোলমাল হয়েছে (এতে ভিন্ন ভিন্ন রাশি মিশে গেছে), তবে কেবল A অপশনেই সঠিক ফলাফলটি বলা আছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - B) 31: this is ab + bc + ca, not the sum of squares.
-   - C) a + b + c = 31: the question says a + b + c = 10.
-   - D) abc = 10: abc cannot be found from the given facts alone, and 10 is a + b + c.
+   - B) ৩১: এটি ab + bc + ca, বর্গের সমষ্টি নয়।
+   - C) a + b + c = ৩১: প্রশ্নে বলা আছে a + b + c = ১০।
+   - D) abc = ১০: কেবল প্রদত্ত তথ্য দিয়ে abc বের করা যায় না, আর ১০ হলো a + b + c।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - (a + b + c)² = a² + b² + c² + 2(ab + bc + ca).
-   - So a² + b² + c² = (a + b + c)² − 2(ab + bc + ca).
-   - And ab + bc + ca = [(a + b + c)² − (a² + b² + c²)] ÷ 2.
-   - a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca).
+   - (a + b + c)² = a² + b² + c² + 2(ab + bc + ca)।
+   - তাই a² + b² + c² = (a + b + c)² − 2(ab + bc + ca)।
+   - আবার ab + bc + ca = [(a + b + c)² − (a² + b² + c²)] ÷ ২।
+   - a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca)।
 
    </blockquote>
    </details>
@@ -554,33 +554,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 7.** log(x²y) = 2·log x + log y = 2 × 2 + 3 = 7.
+   **সঠিক উত্তর: (a) ৭।** log(x²y) = 2·log x + log y = ২ × ২ + ৩ = ৭।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Product rule: log(MN) = log M + log N. So log(x²y) = log(x²) + log y.
-   - Step 2: Power rule: log(Mⁿ) = n·log M. So log(x²) = 2·log x.
-   - Step 3: log(x²y) = 2·log x + log y = 2 × 2 + 3 = **7**.
+   - ধাপ ১: গুণের নিয়ম: log(MN) = log M + log N। তাই log(x²y) = log(x²) + log y।
+   - ধাপ ২: ঘাতের নিয়ম: log(Mⁿ) = n·log M। তাই log(x²) = 2·log x।
+   - ধাপ ৩: log(x²y) = 2·log x + log y = ২ × ২ + ৩ = **৭**।
 
-   A *logarithm* turns multiplication into addition and powers into multiplication. That is why these questions become simple adding once you split the expression.
+   *লগারিদম* গুণকে যোগে এবং ঘাতকে গুণে বদলে দেয়। এ কারণেই রাশিটি ভেঙে ফেললে এ ধরনের প্রশ্ন সহজ যোগে পরিণত হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 8: no log rule gives 8; it would need log y = 4, but log y = 3.
-   - (c) 10: this is 2 × (log x + log y) = 2 × 5, which squares y too.
-   - (d) 12: this is (log x)² × log y = 4 × 3, mixing up the power rule.
+   - (b) ৮: লগের কোনো নিয়মেই ৮ আসে না; এর জন্য log y = ৪ হতে হতো, অথচ log y = ৩।
+   - (c) ১০: এটি 2 × (log x + log y) = ২ × ৫, যাতে y-কেও বর্গ করা হয়ে যায়।
+   - (d) ১২: এটি (log x)² × log y = ৪ × ৩, অর্থাৎ ঘাতের নিয়ম গুলিয়ে ফেলা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rule | Formula |
+   | নিয়ম | সূত্র |
    |---|---|
-   | Product | log(MN) = log M + log N |
-   | Quotient | log(M/N) = log M − log N |
-   | Power | log(Mⁿ) = n·log M |
-   | Root | log(√M) = ½·log M |
-   | Base change | logₐ M = log M / log a |
+   | গুণ | log(MN) = log M + log N |
+   | ভাগ | log(M/N) = log M − log N |
+   | ঘাত | log(Mⁿ) = n·log M |
+   | মূল | log(√M) = ½·log M |
+   | ভিত্তি পরিবর্তন | logₐ M = log M / log a |
 
-   - Example: log(x³/y) = 3 log x − log y = 6 − 3 = 3 with the same values.
+   - উদাহরণ: একই মানে log(x³/y) = 3 log x − log y = ৬ − ৩ = ৩।
 
    </blockquote>
    </details>
@@ -597,27 +597,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 4.** (a − b)² = 2(a² + b²) − (a + b)² = 2 × 74 − 12² = 148 − 144 = 4.
+   **সঠিক উত্তর: (a) ৪।** (a − b)² = 2(a² + b²) − (a + b)² = ২ × ৭৪ − ১২² = ১৪৮ − ১৪৪ = ৪।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: (a + b)² = a² + b² + 2ab, so 144 = 74 + 2ab, which gives 2ab = 70.
-   - Step 2: (a − b)² = a² + b² − 2ab = 74 − 70 = **4**.
-   - Check: a = 7, b = 5 → 7 + 5 = 12, 49 + 25 = 74, (7 − 5)² = 4. Correct.
+   - ধাপ ১: (a + b)² = a² + b² + 2ab, তাই ১৪৪ = ৭৪ + 2ab, অর্থাৎ 2ab = ৭০।
+   - ধাপ ২: (a − b)² = a² + b² − 2ab = ৭৪ − ৭০ = **৪**।
+   - যাচাই: a = ৭, b = ৫ → ৭ + ৫ = ১২, ৪৯ + ২৫ = ৭৪, (৭ − ৫)² = ৪। সঠিক।
 
-   The one-line shortcut comes from adding the two square identities: (a + b)² + (a − b)² = 2(a² + b²).
+   এক লাইনের কৌশলটি আসে দুটি বর্গের সূত্র যোগ করলে: (a + b)² + (a − b)² = 2(a² + b²)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 2: this is a − b, not (a − b)².
-   - (c) 8 and (d) 16: these come from mistakes such as forgetting to double a² + b².
+   - (b) ২: এটি a − b, (a − b)² নয়।
+   - (c) ৮ ও (d) ১৬: a² + b²-কে দ্বিগুণ করতে ভুলে যাওয়ার মতো ভুল থেকে এগুলো আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - (a + b)² + (a − b)² = 2(a² + b²).
-   - (a + b)² − (a − b)² = 4ab.
-   - (a − b)² = 2(a² + b²) − (a + b)².
-   - Always check by guessing small whole numbers that fit (here 7 and 5).
+   - (a + b)² + (a − b)² = 2(a² + b²)।
+   - (a + b)² − (a − b)² = 4ab।
+   - (a − b)² = 2(a² + b²) − (a + b)²।
+   - মিলে যায় এমন ছোট পূর্ণসংখ্যা অনুমান করে (এখানে ৭ ও ৫) সবসময় যাচাই করে নিন।
 
    </blockquote>
    </details>
@@ -634,31 +634,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 9.** A quadratic has two equal roots when its discriminant is zero: (−6)² − 4 × 1 × k = 36 − 4k = 0, so k = 9.
+   **সঠিক উত্তর: (c) ৯।** দ্বিঘাত সমীকরণের মূল দুটি সমান হয় যখন এর নিশ্চায়ক শূন্য: (−6)² − 4 × 1 × k = ৩৬ − 4k = 0, তাই k = ৯।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: For ax² + bx + c = 0, the *discriminant* is D = b² − 4ac. It tells us the nature of the roots.
-   - Step 2: Here a = 1, b = −6, c = k. So D = 36 − 4k.
-   - Step 3: Equal roots means D = 0: 36 − 4k = 0, so k = **9**.
-   - Check: x² − 6x + 9 = (x − 3)², so the repeated root is x = 3.
+   - ধাপ ১: ax² + bx + c = 0-এর *নিশ্চায়ক* হলো D = b² − 4ac। এটি মূলের প্রকৃতি জানায়।
+   - ধাপ ২: এখানে a = 1, b = −6, c = k। তাই D = ৩৬ − 4k।
+   - ধাপ ৩: সমান মূল মানে D = 0: ৩৬ − 4k = 0, তাই k = **৯**।
+   - যাচাই: x² − 6x + 9 = (x − 3)², তাই পুনরাবৃত্ত মূল x = ৩।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 3: D = 36 − 12 = 24 > 0 → two different real roots.
-   - (b) 6: D = 36 − 24 = 12 > 0 → two different real roots.
-   - (d) 12: D = 36 − 48 = −12 < 0 → no real roots.
+   - (a) ৩: D = ৩৬ − ১২ = ২৪ > 0 → দুটি ভিন্ন বাস্তব মূল।
+   - (b) ৬: D = ৩৬ − ২৪ = ১২ > 0 → দুটি ভিন্ন বাস্তব মূল।
+   - (d) ১২: D = ৩৬ − ৪৮ = −১২ < 0 → কোনো বাস্তব মূল নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Discriminant D = b² − 4ac | Nature of roots |
+   | নিশ্চায়ক D = b² − 4ac | মূলের প্রকৃতি |
    |---|---|
-   | D > 0 | two real, different roots |
-   | D = 0 | two real, equal roots, each = −b/2a |
-   | D < 0 | no real roots (complex) |
-   | D a perfect square (a, b, c rational) | rational roots |
+   | D > 0 | দুটি বাস্তব, ভিন্ন মূল |
+   | D = 0 | দুটি বাস্তব, সমান মূল, প্রতিটি = −b/2a |
+   | D < 0 | কোনো বাস্তব মূল নেই (জটিল) |
+   | D পূর্ণবর্গ (a, b, c মূলদ হলে) | মূলদ মূল |
 
-   - Shortcut for x² + bx + k: equal roots when k = (b/2)². Here (6/2)² = 9.
+   - x² + bx + k-এর সংক্ষিপ্ত কৌশল: k = (b/2)² হলে মূল সমান। এখানে (৬/২)² = ৯।
 
    </blockquote>
    </details>
@@ -675,26 +675,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 16.** (a − b)² = 2(a² + b²) − (a + b)² = 2 × 58 − 10² = 116 − 100 = 16.
+   **সঠিক উত্তর: (b) ১৬।** (a − b)² = 2(a² + b²) − (a + b)² = ২ × ৫৮ − ১০² = ১১৬ − ১০০ = ১৬।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: (a + b)² = a² + b² + 2ab, so 100 = 58 + 2ab, which gives 2ab = 42.
-   - Step 2: (a − b)² = a² + b² − 2ab = 58 − 42 = **16**.
-   - Check: a = 7, b = 3 → 7 + 3 = 10, 49 + 9 = 58, (7 − 3)² = 16. Correct.
+   - ধাপ ১: (a + b)² = a² + b² + 2ab, তাই ১০০ = ৫৮ + 2ab, অর্থাৎ 2ab = ৪২।
+   - ধাপ ২: (a − b)² = a² + b² − 2ab = ৫৮ − ৪২ = **১৬**।
+   - যাচাই: a = ৭, b = ৩ → ৭ + ৩ = ১০, ৪৯ + ৯ = ৫৮, (৭ − ৩)² = ১৬। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 12: no pair with sum 10 and sum of squares 58 gives this.
-   - (c) 21: this is ab, not (a − b)².
-   - (d) 42: this is 2ab, not (a − b)².
+   - (a) ১২: সমষ্টি ১০ ও বর্গের সমষ্টি ৫৮ — এমন কোনো জোড়া থেকে এটি আসে না।
+   - (c) ২১: এটি ab, (a − b)² নয়।
+   - (d) ৪২: এটি 2ab, (a − b)² নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - (a + b)² + (a − b)² = 2(a² + b²).
-   - (a + b)² − (a − b)² = 4ab.
-   - ab = [(a + b)² − (a² + b²)] ÷ 2.
-   - Quick check: guess two whole numbers with the given sum and test the sum of squares.
+   - (a + b)² + (a − b)² = 2(a² + b²)।
+   - (a + b)² − (a − b)² = 4ab।
+   - ab = [(a + b)² − (a² + b²)] ÷ ২।
+   - দ্রুত যাচাই: প্রদত্ত সমষ্টি হয় এমন দুটি পূর্ণসংখ্যা অনুমান করে বর্গের সমষ্টি মিলিয়ে দেখুন।
 
    </blockquote>
    </details>
@@ -711,30 +711,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 113.** a² − b² = (a + b)(a − b) = 15. Taking a + b = 15 and a − b = 1 gives a = 8, b = 7, so a² + b² = 64 + 49 = 113.
+   **সঠিক উত্তর: (a) ১১৩।** a² − b² = (a + b)(a − b) = ১৫। a + b = ১৫ ও a − b = ১ ধরলে পাই a = ৮, b = ৭, তাই a² + b² = ৬৪ + ৪৯ = ১১৩।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Use the identity a² − b² = (a + b)(a − b).
-   - Step 2: 15 can be written as a product of two natural numbers in two ways: 15 × 1 and 5 × 3.
-   - Step 3: Case 15 × 1: a + b = 15, a − b = 1 → a = 8, b = 7 → a² + b² = 64 + 49 = **113**.
-   - Step 4: Case 5 × 3: a + b = 5, a − b = 3 → a = 4, b = 1 → a² + b² = 16 + 1 = 17.
-   - Step 5: 17 is not in the options, so the answer is 113.
+   - ধাপ ১: a² − b² = (a + b)(a − b) সূত্রটি ব্যবহার করুন।
+   - ধাপ ২: ১৫-কে দুটি স্বাভাবিক সংখ্যার গুণফল হিসেবে দুইভাবে লেখা যায়: ১৫ × ১ এবং ৫ × ৩।
+   - ধাপ ৩: ১৫ × ১ ক্ষেত্রে: a + b = ১৫, a − b = ১ → a = ৮, b = ৭ → a² + b² = ৬৪ + ৪৯ = **১১৩**।
+   - ধাপ ৪: ৫ × ৩ ক্ষেত্রে: a + b = ৫, a − b = ৩ → a = ৪, b = ১ → a² + b² = ১৬ + ১ = ১৭।
+   - ধাপ ৫: ১৭ অপশনে নেই, তাই উত্তর ১১৩।
 
-   The question is slightly loose because two pairs work. The printed options decide it.
+   প্রশ্নটি কিছুটা শিথিল, কারণ দুটি জোড়াই মিলে যায়। ছাপা অপশনগুলোই বিষয়টি নির্ধারণ করে দেয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 116: no pair of natural numbers with square difference 15 gives 116.
-   - (c) 225: this is 15², not a sum of squares.
-   - (d) 240: this is 15 × 16; it has no link to the numbers.
+   - (b) ১১৬: বর্গের অন্তর ১৫ হয় এমন কোনো স্বাভাবিক সংখ্যার জোড়া থেকে ১১৬ আসে না।
+   - (c) ২২৫: এটি ১৫², বর্গের সমষ্টি নয়।
+   - (d) ২৪০: এটি ১৫ × ১৬; সংখ্যাগুলোর সঙ্গে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - a² − b² = (a + b)(a − b).
-   - For two consecutive numbers n and n + 1: (n + 1)² − n² = 2n + 1 = their sum.
-   - So "difference of squares is an odd number k" often means consecutive numbers (k − 1)/2 and (k + 1)/2.
-   - List all factor pairs of the difference, then use the options to choose.
+   - a² − b² = (a + b)(a − b)।
+   - পরপর দুটি সংখ্যা n ও n + 1-এর ক্ষেত্রে: (n + 1)² − n² = 2n + 1 = তাদের সমষ্টি।
+   - তাই “বর্গের অন্তর কোনো বিজোড় সংখ্যা k” বললে প্রায়ই পরপর দুটি সংখ্যা (k − 1)/2 ও (k + 1)/2 বোঝায়।
+   - অন্তরের সব উৎপাদক-জোড়া লিখে ফেলুন, তারপর অপশন দেখে বেছে নিন।
 
    </blockquote>
    </details>
