@@ -275,28 +275,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ৪০.** 16x² + px + 25 is a perfect square only when it equals (4x + 5)² = 16x² + 40x + 25, so p = 40.
+   **সঠিক উত্তর: (গ) ৪০।** 16x² + px + 25 পূর্ণবর্গ হবে কেবল তখনই, যখন এটি (4x + 5)² = 16x² + 40x + 25-এর সমান হয়, অর্থাৎ p = ৪০।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: 16x² = (4x)² and 25 = 5².
-   - Step 2: A *perfect square trinomial* (a three-term expression that is the square of a two-term expression) has the form A² + 2AB + B² = (A + B)².
-   - Step 3: Here A = 4x and B = 5, so the middle term must be 2 × 4x × 5 = 40x.
-   - Step 4: So p = 40 (or −40 for (4x − 5)²). The question asks for the positive value: **p = 40**.
+   - ধাপ ১: 16x² = (4x)² এবং 25 = 5²।
+   - ধাপ ২: *পূর্ণবর্গ ত্রিপদী* (এমন তিনপদী রাশি, যা কোনো দ্বিপদীর বর্গ)-এর রূপ A² + 2AB + B² = (A + B)²।
+   - ধাপ ৩: এখানে A = 4x ও B = 5, তাই মধ্যপদ হতে হবে 2 × 4x × 5 = 40x।
+   - ধাপ ৪: তাই p = ৪০ (অথবা (4x − 5)²-এর জন্য −৪০)। প্রশ্নে ধনাত্মক মান চাওয়া হয়েছে: **p = ৪০**।
 
-   Another way: for ax² + bx + c to be a perfect square, its discriminant must be zero, i.e. b² = 4ac. Here p² = 4 × 16 × 25 = 1600, so p = ±40.
+   আরেকটি উপায়: ax² + bx + c পূর্ণবর্গ হতে হলে এর নিশ্চায়ক শূন্য হতে হবে, অর্থাৎ b² = 4ac। এখানে p² = 4 × 16 × 25 = 1600, তাই p = ±৪০।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ২০: this is 4 × 5, but the middle term needs **2** × 4 × 5.
-   - (খ) ১০ and (ঘ) ১৫: these do not give a square; for example (4x + 5)² never has 10x or 15x as its middle term.
+   - (ক) ২০: এটি 4 × 5, কিন্তু মধ্যপদে লাগে **2** × 4 × 5।
+   - (খ) ১০ ও (ঘ) ১৫: এগুলো পূর্ণবর্গ দেয় না; যেমন (4x + 5)²-এর মধ্যপদ কখনোই 10x বা 15x হয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - (a + b)² = a² + 2ab + b²; (a − b)² = a² − 2ab + b².
-   - Middle term = 2 × √(first term) × √(last term).
-   - Test for ax² + bx + c: perfect square ⇔ b² = 4ac.
-   - Example: 9x² − 12x + 4 = (3x − 2)² because 12 = 2 × 3 × 2.
+   - (a + b)² = a² + 2ab + b²; (a − b)² = a² − 2ab + b²।
+   - মধ্যপদ = 2 × √(প্রথম পদ) × √(শেষ পদ)।
+   - ax² + bx + c-এর যাচাই: পূর্ণবর্গ ⇔ b² = 4ac।
+   - উদাহরণ: 9x² − 12x + 4 = (3x − 2)², কারণ 12 = 2 × 3 × 2।
 
    </blockquote>
    </details>
@@ -313,34 +313,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ৮.** logₐ √2 = 1/6 means a^(1/6) = √2 = 2^(1/2). Raising both sides to the power 6 gives a = 2³ = 8.
+   **সঠিক উত্তর: (গ) ৮।** logₐ √2 = 1/6 মানে a^(1/6) = √2 = 2^(1/2)। উভয় পক্ষকে ৬ ঘাতে উন্নীত করলে পাই a = 2³ = 8।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: The definition of a logarithm: logₐ N = k means aᵏ = N. ("log base a of N is the power you must put on a to get N.")
-   - Step 2: So a^(1/6) = √2 = 2^(1/2).
-   - Step 3: Raise both sides to the power 6: a = (2^(1/2))⁶ = 2³.
-   - Step 4: a = **8**.
-   - Check: 8^(1/6) = (2³)^(1/6) = 2^(1/2) = √2. Correct.
+   - ধাপ ১: লগারিদমের সংজ্ঞা: logₐ N = k মানে aᵏ = N। (“a ভিত্তিতে N-এর লগ মানে, N পেতে হলে a-এর উপর যে ঘাত বসাতে হবে।”)
+   - ধাপ ২: তাই a^(1/6) = √2 = 2^(1/2)।
+   - ধাপ ৩: উভয় পক্ষকে ৬ ঘাতে উন্নীত করুন: a = (2^(1/2))⁶ = 2³।
+   - ধাপ ৪: a = **৮**।
+   - যাচাই: 8^(1/6) = (2³)^(1/6) = 2^(1/2) = √2। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 3√2: (3√2)^(1/6) is about 1.43, not √2 ≈ 1.414.
-   - (খ) ১: the base of a logarithm can never be 1, because 1 to any power is still 1.
-   - (ঘ) 4√3: (4√3)^(1/6) ≈ 1.46, not √2.
+   - (ক) ৩√২: (৩√২)^(1/6) প্রায় ১.৪৩, √২ ≈ ১.৪১৪ নয়।
+   - (খ) ১: লগারিদমের ভিত্তি কখনোই ১ হতে পারে না, কারণ ১-এর যেকোনো ঘাতই ১।
+   - (ঘ) ৪√৩: (৪√৩)^(1/6) ≈ ১.৪৬, √২ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rule | Formula |
+   | নিয়ম | সূত্র |
    |---|---|
-   | Definition | logₐ N = k ⇔ aᵏ = N |
-   | Product | log(MN) = log M + log N |
-   | Quotient | log(M/N) = log M − log N |
-   | Power | log(Mⁿ) = n·log M |
-   | Special values | logₐ 1 = 0, logₐ a = 1 |
-   | Base rule | a > 0 and a ≠ 1 |
+   | সংজ্ঞা | logₐ N = k ⇔ aᵏ = N |
+   | গুণ | log(MN) = log M + log N |
+   | ভাগ | log(M/N) = log M − log N |
+   | ঘাত | log(Mⁿ) = n·log M |
+   | বিশেষ মান | logₐ 1 = 0, logₐ a = 1 |
+   | ভিত্তির শর্ত | a > 0 এবং a ≠ 1 |
 
-   - Shortcut: write everything as powers of the same number (here 2), then compare powers.
+   - সংক্ষিপ্ত কৌশল: সবকিছু একই সংখ্যার (এখানে ২-এর) ঘাত আকারে লিখুন, তারপর ঘাত মিলিয়ে দেখুন।
 
    </blockquote>
    </details>
@@ -357,29 +357,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ১.** x³ − 1 = 0 means x³ = 1, and the only real number whose cube is 1 is x = 1.
+   **সঠিক উত্তর: (ক) ১।** x³ − 1 = 0 মানে x³ = 1, আর যে বাস্তব সংখ্যার ঘন ১, তা কেবল x = ১।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: x³ − 1 = 0, so x³ = 1.
-   - Step 2: Factorise: x³ − 1 = (x − 1)(x² + x + 1).
-   - Step 3: x − 1 = 0 gives x = **1**.
-   - Step 4: x² + x + 1 = 0 has discriminant 1 − 4 = −3 < 0, so its two roots are not real. They are the *complex cube roots of unity* ω and ω².
+   - ধাপ ১: x³ − 1 = 0, তাই x³ = 1।
+   - ধাপ ২: উৎপাদকে বিশ্লেষণ: x³ − 1 = (x − 1)(x² + x + 1)।
+   - ধাপ ৩: x − 1 = 0 থেকে পাই x = **১**।
+   - ধাপ ৪: x² + x + 1 = 0-এর নিশ্চায়ক 1 − 4 = −3 < 0, তাই এর দুটি মূলই অবাস্তব। এগুলো হলো *এককের জটিল ঘনমূল* ω ও ω²।
 
-   So among the printed options, only 1 works. Check: 1³ − 1 = 0.
+   তাই ছাপা অপশনগুলোর মধ্যে কেবল ১-ই চলে। যাচাই: 1³ − 1 = 0।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) ০: 0³ − 1 = −1, not 0.
-   - (গ) ২: 2³ − 1 = 7.
-   - (ঘ) ৪: 4³ − 1 = 63.
+   - (খ) ০: 0³ − 1 = −1, ০ নয়।
+   - (গ) ২: 2³ − 1 = 7।
+   - (ঘ) ৪: 4³ − 1 = 63।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)(a² − ab + b²).
-   - Cube roots of unity: 1, ω, ω². Facts: ω³ = 1 and 1 + ω + ω² = 0.
-   - A quadratic has no real roots when its discriminant b² − 4ac is negative.
-   - Fast check in an MCQ: put each option into the equation and see which one gives 0.
+   - a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)(a² − ab + b²)।
+   - এককের ঘনমূল: 1, ω, ω²। তথ্য: ω³ = 1 এবং 1 + ω + ω² = 0।
+   - নিশ্চায়ক b² − 4ac ঋণাত্মক হলে দ্বিঘাত সমীকরণের কোনো বাস্তব মূল থাকে না।
+   - বহুনির্বাচনিতে দ্রুত যাচাই: প্রতিটি অপশন সমীকরণে বসিয়ে দেখুন কোনটি ০ দেয়।
 
    </blockquote>
    </details>
@@ -396,29 +396,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) 16.** The average gives p + q + r = 30. From p − q = 2 and pq = 48 we get p = 8, q = 6, so r = 30 − 14 = 16.
+   **সঠিক উত্তর: B) ১৬।** গড় থেকে পাই p + q + r = ৩০। p − q = ২ ও pq = ৪৮ থেকে পাই p = ৮, q = ৬, তাই r = ৩০ − ১৪ = ১৬।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Average = sum ÷ count. So (p + q + r)/3 = 10, which gives p + q + r = 30.
-   - Step 2: Find p + q using the identity (p + q)² = (p − q)² + 4pq.
-   - Step 3: (p + q)² = 2² + 4 × 48 = 4 + 192 = 196, so p + q = 14 (taking the positive value).
-   - Step 4: With p − q = 2 and p + q = 14: p = 8 and q = 6. Check: 8 × 6 = 48.
-   - Step 5: r = 30 − 14 = **16**.
+   - ধাপ ১: গড় = সমষ্টি ÷ সংখ্যা। তাই (p + q + r)/3 = 10, অর্থাৎ p + q + r = ৩০।
+   - ধাপ ২: (p + q)² = (p − q)² + 4pq সূত্র দিয়ে p + q বের করুন।
+   - ধাপ ৩: (p + q)² = 2² + 4 × 48 = 4 + 192 = 196, তাই p + q = ১৪ (ধনাত্মক মান নিয়ে)।
+   - ধাপ ৪: p − q = ২ ও p + q = ১৪ থেকে: p = ৮ এবং q = ৬। যাচাই: ৮ × ৬ = ৪৮।
+   - ধাপ ৫: r = ৩০ − ১৪ = **১৬**।
 
-   Note: p = −6 and q = −8 also satisfy p − q = 2 and pq = 48. That gives p + q = −14 and r = 44. Since 44 is not an option, the question clearly means the positive numbers.
+   লক্ষণীয়: p = −৬ ও q = −৮ ধরলেও p − q = ২ এবং pq = ৪৮ মেলে। তাতে p + q = −১৪ ও r = ৪৪ হতো। যেহেতু ৪৪ অপশনে নেই, তাই প্রশ্নে স্পষ্টতই ধনাত্মক সংখ্যা বোঝানো হয়েছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) 14: this is p + q, not r.
-   - C) 11 and D) 18: neither makes p + q + r equal 30 with p + q = 14.
+   - A) ১৪: এটি p + q, r নয়।
+   - C) ১১ ও D) ১৮: p + q = ১৪ ধরে এদের কোনোটিই p + q + r = ৩০ করে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Sum = average × number of items.
-   - (x + y)² = (x − y)² + 4xy and (x − y)² = (x + y)² − 4xy.
-   - When you know a difference and a product, find the sum with the identity above, then solve the two linear equations.
-   - If a square root gives ±, use the option list to pick the sign.
+   - সমষ্টি = গড় × রাশির সংখ্যা।
+   - (x + y)² = (x − y)² + 4xy এবং (x − y)² = (x + y)² − 4xy।
+   - অন্তর ও গুণফল জানা থাকলে উপরের সূত্রে সমষ্টি বের করুন, তারপর দুটি সরল সমীকরণ সমাধান করুন।
+   - বর্গমূল ± দিলে অপশনের তালিকা দেখে চিহ্ন বেছে নিন।
 
    </blockquote>
    </details>
@@ -435,32 +435,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) ±11.** (x + y)² = (x − y)² + 4xy = 25 + 96 = 121, so x + y = ±11.
+   **সঠিক উত্তর: B) ±১১।** (x + y)² = (x − y)² + 4xy = ২৫ + ৯৬ = ১২১, তাই x + y = ±১১।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Use the identity (x + y)² = (x − y)² + 4xy.
-   - Step 2: (x + y)² = 5² + 4 × 24 = 25 + 96 = 121.
-   - Step 3: x + y = √121 = ±11.
-   - Check: x = 8, y = 3 gives x − y = 5, xy = 24, x + y = 11. Also x = −3, y = −8 gives x − y = 5, xy = 24, x + y = −11.
+   - ধাপ ১: (x + y)² = (x − y)² + 4xy সূত্রটি ব্যবহার করুন।
+   - ধাপ ২: (x + y)² = 5² + 4 × 24 = 25 + 96 = 121।
+   - ধাপ ৩: x + y = √121 = ±১১।
+   - যাচাই: x = ৮, y = ৩ হলে x − y = ৫, xy = ২৪, x + y = ১১। আবার x = −৩, y = −৮ হলেও x − y = ৫, xy = ২৪, x + y = −১১।
 
-   Because the question does not say the numbers are positive, both signs are possible. Option B is the only one that covers both. If the question had said "positive numbers", the answer would be 11.
+   প্রশ্নে সংখ্যাগুলো ধনাত্মক বলা হয়নি, তাই দুটি চিহ্নই সম্ভব। একমাত্র B অপশনই দুটিকেই ধরে। প্রশ্নে “ধনাত্মক সংখ্যা” বলা থাকলে উত্তর হতো ১১।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) 7: no pair with x − y = 5 and xy = 24 adds to 7.
-   - C) 12 and D) 18: 12² = 144 and 18² = 324, not 121.
+   - A) ৭: x − y = ৫ ও xy = ২৪ মেনে চলে এমন কোনো জোড়ার যোগফল ৭ হয় না।
+   - C) ১২ ও D) ১৮: ১২² = ১৪৪ এবং ১৮² = ৩২৪, ১২১ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Known | Want | Use |
+   | জানা আছে | চাই | ব্যবহার করুন |
    |---|---|---|
    | x − y, xy | x + y | (x + y)² = (x − y)² + 4xy |
    | x + y, xy | x − y | (x − y)² = (x + y)² − 4xy |
    | x + y, xy | x² + y² | (x + y)² − 2xy |
    | x − y, xy | x² + y² | (x − y)² + 2xy |
 
-   - A square root always has two signs (±). Use the wording ("positive", "natural number") to choose one.
+   - বর্গমূলের সবসময় দুটি চিহ্ন (±) থাকে। প্রশ্নের ভাষা (“ধনাত্মক”, “স্বাভাবিক সংখ্যা”) দেখে একটি বেছে নিন।
 
    </blockquote>
    </details>
@@ -477,28 +477,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) p² = 4q + 1.** If the roots are α and β, then α + β = p and αβ = q. Since (α − β)² = (α + β)² − 4αβ, we get 1 = p² − 4q, i.e. p² = 4q + 1.
+   **সঠিক উত্তর: A) p² = 4q + 1।** মূল দুটি α ও β হলে α + β = p এবং αβ = q। যেহেতু (α − β)² = (α + β)² − 4αβ, তাই পাই 1 = p² − 4q, অর্থাৎ p² = 4q + 1।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: For x² − px + q = 0, the *sum of roots* is −(coefficient of x)/(coefficient of x²) = p, and the *product of roots* is (constant)/(coefficient of x²) = q.
-   - Step 2: The roots differ by 1, so α − β = 1 and (α − β)² = 1.
-   - Step 3: (α − β)² = (α + β)² − 4αβ = p² − 4q.
-   - Step 4: p² − 4q = 1, so **p² = 4q + 1**.
-   - Check: roots 2 and 3 → p = 5, q = 6 → 25 = 24 + 1. Correct.
+   - ধাপ ১: x² − px + q = 0-এর ক্ষেত্রে *মূলদ্বয়ের সমষ্টি* = −(x-এর সহগ)/(x²-এর সহগ) = p, আর *মূলদ্বয়ের গুণফল* = (ধ্রুবপদ)/(x²-এর সহগ) = q।
+   - ধাপ ২: মূল দুটির পার্থক্য ১, তাই α − β = 1 এবং (α − β)² = 1।
+   - ধাপ ৩: (α − β)² = (α + β)² − 4αβ = p² − 4q।
+   - ধাপ ৪: p² − 4q = 1, তাই **p² = 4q + 1**।
+   - যাচাই: মূল ২ ও ৩ → p = ৫, q = ৬ → ২৫ = ২৪ + ১। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - B) p² = 4q − 1: wrong sign; it would make (α − β)² = −1, which is impossible for real roots.
-   - C) q² = 4p + 1: p and q are swapped.
-   - D) p² = 4q: this is the condition for **equal** roots (difference 0), not difference 1.
+   - B) p² = 4q − 1: চিহ্ন ভুল; এতে (α − β)² = −1 হতো, যা বাস্তব মূলের ক্ষেত্রে অসম্ভব।
+   - C) q² = 4p + 1: এখানে p ও q অদলবদল হয়ে গেছে।
+   - D) p² = 4q: এটি **সমান** মূলের শর্ত (পার্থক্য ০), পার্থক্য ১-এর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - For ax² + bx + c = 0: α + β = −b/a, αβ = c/a.
-   - (α − β)² = (α + β)² − 4αβ = (b² − 4ac)/a².
-   - Roots differ by d → p² − 4q = d² (for x² ± px + q = 0).
-   - Equal roots → discriminant b² − 4ac = 0.
+   - ax² + bx + c = 0-এর ক্ষেত্রে: α + β = −b/a, αβ = c/a।
+   - (α − β)² = (α + β)² − 4αβ = (b² − 4ac)/a²।
+   - মূলদ্বয়ের পার্থক্য d হলে → p² − 4q = d² (x² ± px + q = 0-এর জন্য)।
+   - সমান মূল → নিশ্চায়ক b² − 4ac = 0।
 
    </blockquote>
    </details>
