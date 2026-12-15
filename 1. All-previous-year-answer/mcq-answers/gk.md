@@ -16013,23 +16013,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) Lake Baikal.** Lake Baikal in Siberia, Russia, is the deepest lake in the world, at about 1,642 m.
+   **সঠিক উত্তর: A) বৈকাল হ্রদ।** রাশিয়ার সাইবেরিয়ায় অবস্থিত বৈকাল হ্রদই পৃথিবীর গভীরতম হ্রদ, গভীরতা প্রায় ১,৬৪২ মিটার।
 
-   Baikal is a rift lake: it formed in a deep crack where the Earth's crust is pulling apart. That is why it is so deep. It is also the **oldest** lake in the world (about 25 million years), and it holds roughly **20% of the world's unfrozen fresh water**, the largest volume of any freshwater lake. It is a UNESCO World Heritage Site.
+   বৈকাল একটি রিফট হ্রদ: পৃথিবীর ভূত্বক যেখানে ফাঁক হয়ে সরে যাচ্ছে, সেই গভীর ফাটলেই এটি তৈরি হয়েছে। এ কারণেই এটি এত গভীর। এটি পৃথিবীর **প্রাচীনতম** হ্রদও (প্রায় ২ কোটি ৫০ লক্ষ বছর), আর এতে আছে **বিশ্বের অজমাট স্বাদুপানির প্রায় ২০%**, যা স্বাদুপানির যেকোনো হ্রদের মধ্যে সর্বোচ্চ আয়তনের। এটি ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান।
 
-   **Why the other options are wrong**
-   - **B) Lake Tanganyika** (Africa) is the **second** deepest (about 1,470 m) and the longest freshwater lake.
-   - **C) Lake Malawi** (Africa) is deep but not the deepest.
-   - **D) Lake Huron** (North America) is one of the Great Lakes and is much shallower.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **B) টাঙ্গানিকা হ্রদ** (আফ্রিকা) **দ্বিতীয়** গভীরতম (প্রায় ১,৪৭০ মিটার) এবং দীর্ঘতম স্বাদুপানির হ্রদ।
+   - **C) মালাউই হ্রদ** (আফ্রিকা) গভীর, তবে গভীরতম নয়।
+   - **D) হিউরন হ্রদ** (উত্তর আমেরিকা) গ্রেট লেকসের একটি এবং অনেক কম গভীর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Record | Lake |
+   | রেকর্ড | হ্রদ |
    |---|---|
-   | Deepest and oldest | Baikal (Russia) |
-   | Second deepest, longest freshwater | Tanganyika (Africa) |
-   | Largest by area (any lake) | Caspian Sea |
-   | Largest freshwater lake by area | Lake Superior |
+   | গভীরতম ও প্রাচীনতম | বৈকাল (রাশিয়া) |
+   | দ্বিতীয় গভীরতম, দীর্ঘতম স্বাদুপানির | টাঙ্গানিকা (আফ্রিকা) |
+   | আয়তনে বৃহত্তম (যেকোনো হ্রদ) | কাস্পিয়ান সাগর |
+   | আয়তনে বৃহত্তম স্বাদুপানির হ্রদ | সুপিরিয়র হ্রদ |
 
    </blockquote>
    </details>
@@ -16046,21 +16046,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Amazon rainforest.** The Amazon rainforest in South America is popularly called the "Lungs of the Earth".
+   **সঠিক উত্তর: (খ) আমাজন রেইনফরেস্ট।** দক্ষিণ আমেরিকার আমাজন রেইনফরেস্টকেই জনপ্রিয়ভাবে “পৃথিবীর ফুসফুস” বলা হয়।
 
-   The Amazon is the world's largest tropical rainforest. It covers parts of Brazil, Peru, Colombia and other countries. Its huge number of trees take in carbon dioxide and give out oxygen through *photosynthesis* (the process by which plants make food from sunlight, water and CO₂). Because of this, it is called the "lungs" of the planet.
+   আমাজন বিশ্বের বৃহত্তম ক্রান্তীয় বৃষ্টিবন। এটি ব্রাজিল, পেরু, কলম্বিয়াসহ আরও কয়েকটি দেশের অংশজুড়ে বিস্তৃত। এর অগণিত গাছ *সালোকসংশ্লেষণের* মাধ্যমে (যে প্রক্রিয়ায় উদ্ভিদ সূর্যালোক, পানি ও CO₂ থেকে খাদ্য তৈরি করে) কার্বন ডাই-অক্সাইড গ্রহণ করে ও অক্সিজেন ছাড়ে। এ কারণেই একে গ্রহের “ফুসফুস” বলা হয়।
 
-   Note: scientists say the famous claim that the Amazon makes "20% of the world's oxygen" is an overestimate. The forest uses up most of the oxygen it makes, and most of Earth's oxygen comes from tiny ocean plants called *phytoplankton*. Still, the Amazon is vital for storing carbon and controlling climate, and the nickname is the standard exam answer.
+   লক্ষণীয়: বিজ্ঞানীরা বলছেন, আমাজন “বিশ্বের ২০% অক্সিজেন তৈরি করে” — এই প্রচলিত দাবিটি অতিরঞ্জিত। বনটি নিজে যে অক্সিজেন তৈরি করে তার বেশির ভাগই নিজেই ব্যবহার করে ফেলে, আর পৃথিবীর অক্সিজেনের বড় অংশ আসে *ফাইটোপ্ল্যাংকটন* নামের সামুদ্রিক ক্ষুদ্র উদ্ভিদ থেকে। তবুও কার্বন সঞ্চয় ও জলবায়ু নিয়ন্ত্রণে আমাজন অপরিহার্য, এবং পরীক্ষায় এই ডাকনামটিই প্রচলিত উত্তর।
 
-   **Why the other options are wrong**
-   - **(ক) Sundarbans** is the world's largest mangrove forest, not the "lungs of the Earth".
-   - **(গ) Boreal forest** (taiga) is the largest land forest belt, in the far north, but it is not given this name.
-   - **(ঘ) Congo rainforest** is the second largest rainforest, but the nickname belongs to the Amazon.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **(ক) সুন্দরবন** বিশ্বের বৃহত্তম ম্যানগ্রোভ বন, “পৃথিবীর ফুসফুস” নয়।
+   - **(গ) বোরিয়াল বন** (তাইগা) সুদূর উত্তরের বৃহত্তম স্থলজ বনবলয়, তবে এই নামে পরিচিত নয়।
+   - **(ঘ) কঙ্গো রেইনফরেস্ট** দ্বিতীয় বৃহত্তম বৃষ্টিবন, তবে ডাকনামটি আমাজনেরই।
 
-   **Remember for the exam**
-   - "Lungs of the Earth": **Amazon rainforest**.
-   - Largest mangrove forest: **Sundarbans** (Bangladesh and India).
-   - Most of the world's oxygen: **ocean phytoplankton**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - “পৃথিবীর ফুসফুস”: **আমাজন রেইনফরেস্ট**।
+   - বৃহত্তম ম্যানগ্রোভ বন: **সুন্দরবন** (বাংলাদেশ ও ভারত)।
+   - বিশ্বের অক্সিজেনের বেশির ভাগ আসে: **সামুদ্রিক ফাইটোপ্ল্যাংকটন** থেকে।
 
    </blockquote>
    </details>
@@ -16077,23 +16077,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Brazil ("ব্রাজিল").** Brazil is the largest country in South America by area. It is also the largest by population.
+   **সঠিক উত্তর: (খ) ব্রাজিল।** আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ ব্রাজিল। জনসংখ্যাতেও এটি বৃহত্তম।
 
-   Brazil covers about 8.5 million square kilometres. That is close to half of the whole South American continent. It shares a border with almost every other South American country. The huge Amazon rainforest and most of the Amazon River basin lie inside Brazil.
+   ব্রাজিলের আয়তন প্রায় ৮৫ লক্ষ বর্গকিলোমিটার। এটি গোটা দক্ষিণ আমেরিকা মহাদেশের প্রায় অর্ধেকের কাছাকাছি। দক্ষিণ আমেরিকার প্রায় প্রতিটি দেশের সঙ্গেই এর সীমান্ত আছে। বিশাল আমাজন রেইনফরেস্ট ও আমাজন নদীর অববাহিকার বেশির ভাগই ব্রাজিলের ভেতরে।
 
-   **Why the other options are wrong:**
-   - **Argentina** – the second-largest country in South America, but much smaller than Brazil.
-   - **Peru** – a large Andean country, but far smaller than Brazil.
-   - **Colombia** – in the north-west of the continent; it is also much smaller.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **আর্জেন্টিনা** – দক্ষিণ আমেরিকার দ্বিতীয় বৃহত্তম দেশ, তবে ব্রাজিলের চেয়ে অনেক ছোট।
+   - **পেরু** – আন্দিজ অঞ্চলের একটি বড় দেশ, তবে ব্রাজিলের তুলনায় অনেক ছোট।
+   - **কলম্বিয়া** – মহাদেশের উত্তর-পশ্চিমে; এটিও অনেক ছোট।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Largest country of South America (area and population) | Brazil |
-   | Second-largest country of South America | Argentina |
-   | Share of the Amazon rainforest inside Brazil | about 60% |
-   | Official language of Brazil | Portuguese (most other South American countries speak Spanish) |
+   | দক্ষিণ আমেরিকার বৃহত্তম দেশ (আয়তন ও জনসংখ্যা) | ব্রাজিল |
+   | দক্ষিণ আমেরিকার দ্বিতীয় বৃহত্তম দেশ | আর্জেন্টিনা |
+   | আমাজন রেইনফরেস্টের কত অংশ ব্রাজিলে | প্রায় ৬০% |
+   | ব্রাজিলের রাষ্ট্রভাষা | পর্তুগিজ (দক্ষিণ আমেরিকার বাকি বেশির ভাগ দেশে স্প্যানিশ) |
 
    </blockquote>
    </details>
@@ -16110,24 +16110,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Strait of Gibraltar.** This narrow sea passage lies between Spain (southern tip of Europe) and Morocco (north-west Africa), so it separates the two continents.
+   **সঠিক উত্তর: (খ) জিব্রাল্টার প্রণালি।** এই সরু সমুদ্রপথটি স্পেন (ইউরোপের দক্ষিণ প্রান্ত) ও মরক্কোর (উত্তর-পশ্চিম আফ্রিকা) মাঝে অবস্থিত, তাই এটি দুই মহাদেশকে আলাদা করেছে।
 
-   A *strait* is a narrow strip of sea that joins two larger bodies of water. The Strait of Gibraltar joins the **Atlantic Ocean** with the **Mediterranean Sea**. At its narrowest point it is only a few kilometres wide, so on a clear day you can see Africa from Europe. Because every ship going from the Atlantic into the Mediterranean must pass here, it has great military and trade value.
+   *প্রণালি* হলো সমুদ্রের সরু একটি অংশ, যা দুটি বড় জলরাশিকে যুক্ত করে। জিব্রাল্টার প্রণালি **আটলান্টিক মহাসাগরকে** যুক্ত করেছে **ভূমধ্যসাগরের** সঙ্গে। সবচেয়ে সরু জায়গায় এটি মাত্র কয়েক কিলোমিটার চওড়া, তাই পরিষ্কার দিনে ইউরোপ থেকে আফ্রিকা দেখা যায়। আটলান্টিক থেকে ভূমধ্যসাগরে যাওয়া প্রতিটি জাহাজকেই এখান দিয়ে যেতে হয় বলে এর সামরিক ও বাণিজ্যিক গুরুত্ব অপরিসীম।
 
-   **Why the other options are wrong:**
-   - **Strait of Malacca** – between the Malay Peninsula and the island of Sumatra; it joins the Indian Ocean and the Pacific (South China Sea).
-   - **Bering Strait** – separates Asia (Russia) from North America (Alaska).
-   - **Strait of Hormuz** – joins the Persian Gulf with the Gulf of Oman; it lies between Iran and Oman.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **মালাক্কা প্রণালি** – মালয় উপদ্বীপ ও সুমাত্রা দ্বীপের মাঝে; এটি ভারত মহাসাগর ও প্রশান্ত মহাসাগরকে (দক্ষিণ চীন সাগর) যুক্ত করে।
+   - **বেরিং প্রণালি** – এশিয়াকে (রাশিয়া) উত্তর আমেরিকা (আলাস্কা) থেকে আলাদা করেছে।
+   - **হরমুজ প্রণালি** – পারস্য উপসাগরকে ওমান উপসাগরের সঙ্গে যুক্ত করেছে; এটি ইরান ও ওমানের মাঝে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Strait | Separates / joins |
+   | প্রণালি | যা আলাদা করে / যুক্ত করে |
    |---|---|
-   | Gibraltar | Europe and Africa; Atlantic and Mediterranean |
-   | Bering | Asia and North America |
-   | Malacca | Malaysia and Sumatra (Indonesia) |
-   | Hormuz | Persian Gulf and Gulf of Oman |
-   | Palk | India and Sri Lanka |
+   | জিব্রাল্টার | ইউরোপ ও আফ্রিকা; আটলান্টিক ও ভূমধ্যসাগর |
+   | বেরিং | এশিয়া ও উত্তর আমেরিকা |
+   | মালাক্কা | মালয়েশিয়া ও সুমাত্রা (ইন্দোনেশিয়া) |
+   | হরমুজ | পারস্য উপসাগর ও ওমান উপসাগর |
+   | পক | ভারত ও শ্রীলঙ্কা |
 
    </blockquote>
    </details>
@@ -16144,25 +16144,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Mediterranean Sea and Red Sea.** The Suez Canal in Egypt joins the Mediterranean Sea in the north to the Red Sea in the south.
+   **সঠিক উত্তর: (b) ভূমধ্যসাগর ও লোহিত সাগর।** মিশরের সুয়েজ খাল উত্তরে ভূমধ্যসাগরকে দক্ষিণে লোহিত সাগরের সঙ্গে যুক্ত করেছে।
 
-   A *canal* is a man-made waterway. Before the Suez Canal, a ship going from Europe to Asia had to sail all the way round the southern tip of Africa (the Cape of Good Hope). The canal cuts through the narrow strip of land in Egypt, so ships can go straight from the Mediterranean, through the Red Sea, into the Indian Ocean. This saves thousands of kilometres. The canal runs from Port Said on the Mediterranean to the city of Suez on the Red Sea, and it opened in 1869.
+   *খাল* হলো মানুষের তৈরি জলপথ। সুয়েজ খাল হওয়ার আগে ইউরোপ থেকে এশিয়ায় যেতে জাহাজকে আফ্রিকার দক্ষিণ প্রান্ত (উত্তমাশা অন্তরীপ) ঘুরে যেতে হতো। খালটি মিশরের সরু স্থলভাগ কেটে তৈরি, ফলে জাহাজ ভূমধ্যসাগর থেকে সরাসরি লোহিত সাগর হয়ে ভারত মহাসাগরে যেতে পারে। এতে হাজার হাজার কিলোমিটার পথ বাঁচে। খালটি ভূমধ্যসাগরের তীরের পোর্ট সাইদ থেকে লোহিত সাগরের তীরের সুয়েজ শহর পর্যন্ত বিস্তৃত এবং এটি চালু হয় ১৮৬৯ সালে।
 
-   **Why the other options are wrong:**
-   - **(a) Arabian Sea and Mediterranean Sea** – the Arabian Sea is reached only after the Red Sea and the Gulf of Aden; the canal does not touch it.
-   - **(c) Persian Gulf and Black Sea** – neither sea is joined by the Suez Canal.
-   - **(d) Black Sea and Arabian Sea** – these are far apart and not linked by any canal.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) আরব সাগর ও ভূমধ্যসাগর** – আরব সাগরে পৌঁছাতে হয় লোহিত সাগর ও এডেন উপসাগর পেরিয়ে; খালটি আরব সাগর স্পর্শই করে না।
+   - **(c) পারস্য উপসাগর ও কৃষ্ণসাগর** – সুয়েজ খাল এ দুটির কোনোটিকেই যুক্ত করেনি।
+   - **(d) কৃষ্ণসাগর ও আরব সাগর** – এ দুটি অনেক দূরে এবং কোনো খালেই যুক্ত নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Canal | Country | Joins |
+   | খাল | দেশ | যা যুক্ত করে |
    |---|---|---|
-   | Suez | Egypt | Mediterranean Sea and Red Sea |
-   | Panama | Panama | Atlantic Ocean and Pacific Ocean |
-   | Kiel | Germany | North Sea and Baltic Sea |
+   | সুয়েজ | মিশর | ভূমধ্যসাগর ও লোহিত সাগর |
+   | পানামা | পানামা | আটলান্টিক ও প্রশান্ত মহাসাগর |
+   | কিল | জার্মানি | উত্তর সাগর ও বাল্টিক সাগর |
 
-   - The Suez Canal separates **Asia** (Sinai side) from **Africa**.
-   - Egypt nationalised the Suez Canal in 1956 under President Nasser.
+   - সুয়েজ খাল **এশিয়াকে** (সিনাইয়ের দিক) **আফ্রিকা** থেকে আলাদা করেছে।
+   - ১৯৫৬ সালে প্রেসিডেন্ট নাসেরের নেতৃত্বে মিশর সুয়েজ খাল জাতীয়করণ করে।
 
    </blockquote>
    </details>
@@ -16179,25 +16179,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) "দোয়াব" (Doab).** The strip of land lying between two rivers is called a doab.
+   **সঠিক উত্তর: (ঘ) “দোয়াব”।** দুই নদীর মধ্যবর্তী ভূভাগকে বলা হয় দোয়াব।
 
-   The word comes from Persian: *do* means "two" and *ab* means "water", so *doab* literally means "two waters". A doab usually means the land between two rivers that later meet. Such land is very fertile because both rivers keep depositing fresh silt on it. The most famous example is the **Ganga–Yamuna doab** in northern India, and the five doabs of the Punjab region lie between its five rivers.
+   শব্দটি এসেছে ফারসি থেকে: *দো* মানে “দুই” আর *আব* মানে “পানি”, অর্থাৎ *দোয়াব*-এর আক্ষরিক অর্থ “দুই পানি”। দোয়াব বলতে সাধারণত এমন দুই নদীর মধ্যবর্তী ভূমি বোঝায়, যারা পরে মিলিত হয়। এ ধরনের জমি অত্যন্ত উর্বর, কারণ দুই নদীই সেখানে নতুন পলি জমাতে থাকে। সবচেয়ে বিখ্যাত উদাহরণ উত্তর ভারতের **গঙ্গা-যমুনা দোয়াব**, আর পাঞ্জাব অঞ্চলের পাঁচটি নদীর মাঝে আছে পাঁচটি দোয়াব।
 
-   **Why the other options are wrong:**
-   - **"মোহনা" (estuary / river mouth)** – the place where a river meets the sea or another large body of water, not the land between two rivers.
-   - **"দ্বীপ" (island)** – land with water on all sides, not specifically between two rivers.
-   - **"ক্বীপ"** – not a real geography term; it is a distractor.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **“মোহনা”** – নদী যেখানে সাগরে বা অন্য কোনো বড় জলরাশিতে গিয়ে মেশে, সেই স্থান; দুই নদীর মধ্যবর্তী ভূমি নয়।
+   - **“দ্বীপ”** – চারদিকে পানিবেষ্টিত ভূভাগ, বিশেষভাবে দুই নদীর মাঝের ভূমি নয়।
+   - **“ক্বীপ”** – ভূগোলের কোনো বাস্তব পরিভাষাই নয়; এটি বিভ্রান্ত করার জন্য দেওয়া অপশন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Term | Meaning |
+   | পরিভাষা | অর্থ |
    |---|---|
-   | Doab | Land between two rivers |
-   | Estuary (মোহনা) | Where a river meets the sea |
-   | Delta | Fan-shaped land made of silt at a river mouth |
-   | Peninsula | Land with water on three sides |
-   | Island | Land with water on all sides |
-   | Isthmus | Narrow land strip joining two larger land areas |
+   | দোয়াব | দুই নদীর মধ্যবর্তী ভূমি |
+   | মোহনা | নদী যেখানে সাগরে মেশে |
+   | বদ্বীপ | নদীর মোহনায় পলি জমে গড়া পাখার আকৃতির ভূভাগ |
+   | উপদ্বীপ | তিন দিকে পানিবেষ্টিত ভূভাগ |
+   | দ্বীপ | চারদিকে পানিবেষ্টিত ভূভাগ |
+   | যোজক (ইস্থমাস) | দুটি বড় ভূভাগকে যুক্ত করা সরু ভূমি |
 
    </blockquote>
    </details>
