@@ -5850,21 +5850,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 12 December.** Digital Bangladesh Day is 12 December, because on 12 December 2008 the Awami League announced the "Digital Bangladesh" vision in its election manifesto.
+   **সঠিক উত্তর: (b) ১২ ডিসেম্বর।** ডিজিটাল বাংলাদেশ দিবস ১২ ডিসেম্বর, কারণ ২০০৮ সালের ১২ ডিসেম্বর আওয়ামী লীগ তাদের নির্বাচনী ইশতেহারে ‘ডিজিটাল বাংলাদেশ’ রূপকল্প ঘোষণা করে।
 
-   *Digital Bangladesh* was a plan to use information and communication technology (ICT) to modernise government services, education, business and daily life, as part of "Vision 2021" (the 50th year of independence). The government first observed 12 December as "National ICT Day" in 2017. In 2018 the cabinet renamed it "Digital Bangladesh Day". So at the time of this 2021 exam, Digital Bangladesh Day was 12 December.
+   *ডিজিটাল বাংলাদেশ* ছিল তথ্য ও যোগাযোগ প্রযুক্তি (আইসিটি) ব্যবহার করে সরকারি সেবা, শিক্ষা, ব্যবসা ও দৈনন্দিন জীবনকে আধুনিক করার পরিকল্পনা, যা ছিল ‘রূপকল্প ২০২১’-এর (স্বাধীনতার ৫০তম বছর) অংশ। সরকার ২০১৭ সালে প্রথমবার ১২ ডিসেম্বরকে ‘জাতীয় আইসিটি দিবস’ হিসেবে পালন করে। ২০১৮ সালে মন্ত্রিসভা এর নাম বদলে রাখে ‘ডিজিটাল বাংলাদেশ দিবস’। তাই ২০২১ সালের এই পরীক্ষার সময় ডিজিটাল বাংলাদেশ দিবস ছিল ১২ ডিসেম্বর।
 
-   **Why the other options are wrong**
-   - (a) 12 November — not linked to Digital Bangladesh.
-   - (c) 6 December — the day India recognised Bangladesh in 1971 (Bangladesh–India Friendship Day).
-   - (d) 6 July — not a national ICT day.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১২ নভেম্বর — ডিজিটাল বাংলাদেশের সঙ্গে সম্পর্কিত নয়।
+   - (c) ৬ ডিসেম্বর — ১৯৭১ সালে ভারত বাংলাদেশকে স্বীকৃতি দেওয়ার দিন (বাংলাদেশ–ভারত মৈত্রী দিবস)।
+   - (d) ৬ জুলাই — জাতীয় আইসিটি দিবস নয়।
 
-   **Remember for the exam**
-   - Digital Bangladesh vision announced: 12 December 2008 (election manifesto).
-   - First observed as National ICT Day: 12 December 2017.
-   - Renamed Digital Bangladesh Day: 2018.
-   - Linked plan: Vision 2021; its follow-up was "Smart Bangladesh" by 2041.
-   - Information and Communication Technology Act: 2006.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ডিজিটাল বাংলাদেশ রূপকল্প ঘোষণা: ১২ ডিসেম্বর ২০০৮ (নির্বাচনী ইশতেহার)।
+   - জাতীয় আইসিটি দিবস হিসেবে প্রথম পালন: ১২ ডিসেম্বর ২০১৭।
+   - ডিজিটাল বাংলাদেশ দিবস নামকরণ: ২০১৮।
+   - সংশ্লিষ্ট পরিকল্পনা: রূপকল্প ২০২১; এর পরবর্তী ধাপ ছিল ২০৪১ সালের মধ্যে ‘স্মার্ট বাংলাদেশ’।
+   - তথ্য ও যোগাযোগ প্রযুক্তি আইন: ২০০৬।
 
    </blockquote>
    </details>
@@ -5881,21 +5881,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 1969.** Sheikh Mujibur Rahman was given the title "Bangabandhu" (Friend of Bengal) on 23 February 1969 at a huge public reception at the Race Course Maidan in Dhaka.
+   **সঠিক উত্তর: (d) ১৯৬৯।** শেখ মুজিবুর রহমানকে ‘বঙ্গবন্ধু’ উপাধি দেওয়া হয় ১৯৬৯ সালের ২৩ ফেব্রুয়ারি, ঢাকার রেসকোর্স ময়দানে বিশাল এক গণসংবর্ধনায়।
 
-   In 1969 a mass uprising swept East Pakistan. Under that pressure, the Ayub Khan government withdrew the Agartala Conspiracy Case on 22 February 1969 and released Sheikh Mujib. The next day, the All-Party Students' Action Committee (Sarbadaliya Chhatra Sangram Parishad) held a reception for him at the Race Course Maidan, now called Suhrawardy Udyan. Its leader, Tofail Ahmed, then Vice-President of DUCSU, announced the title "Bangabandhu" on behalf of the people, and about a million people raised their hands in support.
+   ১৯৬৯ সালে পূর্ব পাকিস্তানজুড়ে গণঅভ্যুত্থান ছড়িয়ে পড়ে। সেই চাপে আইয়ুব খান সরকার ১৯৬৯ সালের ২২ ফেব্রুয়ারি আগরতলা ষড়যন্ত্র মামলা প্রত্যাহার করে এবং শেখ মুজিবকে মুক্তি দেয়। পরদিন সর্বদলীয় ছাত্র সংগ্রাম পরিষদ রেসকোর্স ময়দানে (বর্তমানে সোহরাওয়ার্দী উদ্যান) তাঁকে সংবর্ধনা দেয়। পরিষদের নেতা, তৎকালীন ডাকসুর সহসভাপতি তোফায়েল আহমেদ জনগণের পক্ষ থেকে ‘বঙ্গবন্ধু’ উপাধি ঘোষণা করেন, আর প্রায় দশ লাখ মানুষ হাত তুলে সমর্থন জানান।
 
-   **Why the other options are wrong**
-   - (a) 1971 — the year of the Liberation War; the title was already in use by then.
-   - (b) 1952 — the year of the Language Movement.
-   - (c) 1972 — the year Bangabandhu returned home (10 January) after independence.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১৯৭১ — মুক্তিযুদ্ধের বছর; তখন এই উপাধি আগে থেকেই ব্যবহৃত হচ্ছিল।
+   - (b) ১৯৫২ — ভাষা আন্দোলনের বছর।
+   - (c) ১৯৭২ — স্বাধীনতার পর বঙ্গবন্ধুর দেশে ফেরার (১০ জানুয়ারি) বছর।
 
-   **Remember for the exam**
-   - Title "Bangabandhu": 23 February 1969, Race Course Maidan (now Suhrawardy Udyan).
-   - Title announced by: Tofail Ahmed.
-   - Agartala Case withdrawn, Mujib released: 22 February 1969.
-   - Newsweek called him the "Poet of Politics" (April 1971).
-   - Joliot-Curie Peace Prize from the World Peace Council: 1973.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ‘বঙ্গবন্ধু’ উপাধি: ২৩ ফেব্রুয়ারি ১৯৬৯, রেসকোর্স ময়দান (বর্তমানে সোহরাওয়ার্দী উদ্যান)।
+   - উপাধি ঘোষণা করেন: তোফায়েল আহমেদ।
+   - আগরতলা মামলা প্রত্যাহার ও মুজিবের মুক্তি: ২২ ফেব্রুয়ারি ১৯৬৯।
+   - নিউজউইক তাঁকে ‘পোয়েট অব পলিটিকস’ আখ্যা দেয় (এপ্রিল ১৯৭১)।
+   - বিশ্ব শান্তি পরিষদের জুলিও কুরি শান্তি পদক: ১৯৭৩।
 
    </blockquote>
    </details>
@@ -5912,28 +5912,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 35.** The Pakistan government charged 35 people in the Agartala Conspiracy Case, and Sheikh Mujibur Rahman was accused number one.
+   **সঠিক উত্তর: (খ) ৩৫।** আগরতলা ষড়যন্ত্র মামলায় পাকিস্তান সরকার ৩৫ জনের বিরুদ্ধে অভিযোগ আনে, আর শেখ মুজিবুর রহমান ছিলেন এক নম্বর আসামি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The Agartala Conspiracy Case was a sedition case filed by the Pakistan government in 1968. *Sedition* means trying to turn people against the state. The government claimed that the accused had met Indian officials in Agartala (Tripura) to plan the separation of East Pakistan. The official case name was "State vs. Sheikh Mujibur Rahman and others". The list had 35 accused in all: Sheikh Mujib, several armed forces members, and three senior civil servants.
+   আগরতলা ষড়যন্ত্র মামলা ছিল ১৯৬৮ সালে পাকিস্তান সরকারের দায়ের করা রাষ্ট্রদ্রোহ মামলা। *রাষ্ট্রদ্রোহ* মানে রাষ্ট্রের বিরুদ্ধে মানুষকে উসকে দেওয়ার চেষ্টা। সরকার দাবি করে, আসামিরা পূর্ব পাকিস্তানকে আলাদা করার পরিকল্পনা করতে আগরতলায় (ত্রিপুরা) ভারতীয় কর্মকর্তাদের সঙ্গে বৈঠক করেছেন। মামলার সরকারি নাম ছিল ‘রাষ্ট্র বনাম শেখ মুজিবুর রহমান ও অন্যান্য’। তালিকায় আসামি ছিলেন মোট ৩৫ জন: শেখ মুজিব, সশস্ত্র বাহিনীর কয়েকজন সদস্য এবং তিনজন জ্যেষ্ঠ সরকারি কর্মকর্তা।
 
-   The case backfired. People saw it as an attack on Bengali rights, and the 1969 mass uprising (*Gono-Obhyuthan*) forced the government to withdraw it.
+   মামলাটি উল্টো ফল দেয়। মানুষ একে বাঙালির অধিকারের ওপর আঘাত হিসেবে দেখে, আর ১৯৬৯ সালের *গণঅভ্যুত্থান* সরকারকে তা প্রত্যাহারে বাধ্য করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - 36, 34 and 32 do not match the official list. A common trap: "34 others + Sheikh Mujib = 35". So 34 is the number of accused *besides* Bangabandhu, not the total.
+   - ৩৬, ৩৪ ও ৩২ সরকারি তালিকার সঙ্গে মেলে না। একটি প্রচলিত ফাঁদ: ‘৩৪ জন অন্যান্য + শেখ মুজিব = ৩৫’। অর্থাৎ ৩৪ হলো বঙ্গবন্ধু *ছাড়া* বাকি আসামির সংখ্যা, মোট সংখ্যা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিস্তারিত |
    |---|---|
-   | Accused number one | Sheikh Mujibur Rahman |
-   | Total accused | 35 |
-   | Trial began | 19 June 1968, special tribunal in Dhaka Cantonment |
-   | Sergeant Zahurul Haq (an accused) killed in custody | 15 February 1969 |
-   | Case withdrawn | 22 February 1969 |
-   | Title "Bangabandhu" given | 23 February 1969, at Racecourse Maidan, by Tofail Ahmed |
+   | এক নম্বর আসামি | শেখ মুজিবুর রহমান |
+   | মোট আসামি | ৩৫ |
+   | বিচার শুরু | ১৯ জুন ১৯৬৮, ঢাকা সেনানিবাসে বিশেষ ট্রাইব্যুনালে |
+   | সার্জেন্ট জহুরুল হক (একজন আসামি) হেফাজতে নিহত | ১৫ ফেব্রুয়ারি ১৯৬৯ |
+   | মামলা প্রত্যাহার | ২২ ফেব্রুয়ারি ১৯৬৯ |
+   | ‘বঙ্গবন্ধু’ উপাধি প্রদান | ২৩ ফেব্রুয়ারি ১৯৬৯, রেসকোর্স ময়দানে, তোফায়েল আহমেদের ঘোষণায় |
 
    </blockquote>
    </details>
@@ -5950,31 +5950,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 2.** Dhaka city fell inside Sector 2 of the 1971 Liberation War.
+   **সঠিক উত্তর: (খ) ২।** ১৯৭১ সালের মুক্তিযুদ্ধের ২ নম্বর সেক্টরে পড়েছিল ঢাকা শহর।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   During the war, the Mujibnagar government divided the whole of Bangladesh into 11 military *sectors* (war zones). Each sector had its own commander. Sector 2 covered Dhaka, Comilla, Faridpur and part of Noakhali. Its headquarters was at Melaghar in Tripura. Major Khaled Mosharraf commanded it first, and Major ATM Haider took over in September 1971. The famous Dhaka guerrilla group, the *Crack Platoon*, belonged to this sector.
+   যুদ্ধের সময় মুজিবনগর সরকার পুরো বাংলাদেশকে ১১টি সামরিক *সেক্টরে* (যুদ্ধাঞ্চলে) ভাগ করে। প্রতিটি সেক্টরের নিজস্ব অধিনায়ক ছিলেন। ২ নম্বর সেক্টরের আওতায় ছিল ঢাকা, কুমিল্লা, ফরিদপুর ও নোয়াখালীর একাংশ। এর সদর দপ্তর ছিল ত্রিপুরার মেলাঘরে। প্রথমে এর অধিনায়ক ছিলেন মেজর খালেদ মোশাররফ, আর ১৯৭১ সালের সেপ্টেম্বরে দায়িত্ব নেন মেজর এ টি এম হায়দার। ঢাকার বিখ্যাত গেরিলা দল *ক্র্যাক প্লাটুন* ছিল এই সেক্টরেরই।
 
-   ![Map of Bangladesh showing the 11 sectors of the 1971 Liberation War, with Sector 2 covering the Dhaka-Comilla-Faridpur area in the centre](images/gk-liberation-war-11-sectors-map.png)
-   *Figure: The 11 sectors of the Liberation War. Source: Wikimedia Commons.*
+   ![১৯৭১ সালের মুক্তিযুদ্ধের ১১টি সেক্টরসহ বাংলাদেশের মানচিত্র, যেখানে মাঝখানে ঢাকা-কুমিল্লা-ফরিদপুর অঞ্চল নিয়ে ২ নম্বর সেক্টর](images/gk-liberation-war-11-sectors-map.png)
+   *চিত্র: মুক্তিযুদ্ধের ১১টি সেক্টর। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - Sector 1 covered Chattogram and the Chittagong Hill Tracts.
-   - Sector 3 covered parts of Sylhet, Brahmanbaria and Kishoreganj.
-   - Sector 4 covered the Sylhet border area from Habiganj to Kanaighat.
+   - ১ নম্বর সেক্টরের আওতায় ছিল চট্টগ্রাম ও পার্বত্য চট্টগ্রাম।
+   - ৩ নম্বর সেক্টরের আওতায় ছিল সিলেটের একাংশ, ব্রাহ্মণবাড়িয়া ও কিশোরগঞ্জ।
+   - ৪ নম্বর সেক্টরের আওতায় ছিল হবিগঞ্জ থেকে কানাইঘাট পর্যন্ত সিলেট সীমান্ত এলাকা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Sector | Main area | Key commander |
+   | সেক্টর | প্রধান এলাকা | গুরুত্বপূর্ণ অধিনায়ক |
    |---|---|---|
-   | 1 | Chattogram, Hill Tracts | Ziaur Rahman, then Rafiqul Islam |
-   | 2 | Dhaka, Comilla, Faridpur | Khaled Mosharraf, then ATM Haider |
-   | 3 | Habiganj, Brahmanbaria | K. M. Shafiullah |
-   | 6 | Rangpur, Dinajpur (only sector HQ inside Bangladesh, at Patgram/Burimari) | Khademul Bashar |
-   | 10 | Naval sector, no fixed commander (under C-in-C) | — |
-   | 11 | Mymensingh, Tangail | Abu Taher |
+   | ১ | চট্টগ্রাম, পার্বত্য চট্টগ্রাম | জিয়াউর রহমান, পরে রফিকুল ইসলাম |
+   | ২ | ঢাকা, কুমিল্লা, ফরিদপুর | খালেদ মোশাররফ, পরে এ টি এম হায়দার |
+   | ৩ | হবিগঞ্জ, ব্রাহ্মণবাড়িয়া | কে এম শফিউল্লাহ |
+   | ৬ | রংপুর, দিনাজপুর (একমাত্র সেক্টর, যার সদর দপ্তর বাংলাদেশের ভেতরে, পাটগ্রাম/বুড়িমারীতে) | খাদেমুল বাশার |
+   | ১০ | নৌ সেক্টর, নির্দিষ্ট অধিনায়ক ছিল না (সর্বাধিনায়কের অধীনে) | — |
+   | ১১ | ময়মনসিংহ, টাঙ্গাইল | আবু তাহের |
 
    </blockquote>
    </details>
@@ -5991,33 +5991,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) President.** Article 95 of the Constitution says the President appoints the Chief Justice of Bangladesh.
+   **সঠিক উত্তর: (গ) রাষ্ট্রপতি।** সংবিধানের ৯৫ অনুচ্ছেদ অনুযায়ী বাংলাদেশের প্রধান বিচারপতিকে নিয়োগ দেন রাষ্ট্রপতি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Bangladesh has a *parliamentary system*. In such a system the President is the formal head of state, and most of his work is done on the Prime Minister's advice (Article 48(3)). But the Constitution makes two exceptions. In these two cases the President acts on his own:
+   বাংলাদেশে *সংসদীয় ব্যবস্থা* চালু। এ ব্যবস্থায় রাষ্ট্রপতি হলেন আনুষ্ঠানিক রাষ্ট্রপ্রধান, আর তাঁর বেশির ভাগ কাজই হয় প্রধানমন্ত্রীর পরামর্শে (৪৮(৩) অনুচ্ছেদ)। তবে সংবিধান দুটি ব্যতিক্রম রেখেছে। এই দুই ক্ষেত্রে রাষ্ট্রপতি নিজের বিবেচনায় কাজ করেন:
 
-   - appointing the Prime Minister, and
-   - appointing the Chief Justice.
+   - প্রধানমন্ত্রী নিয়োগ, এবং
+   - প্রধান বিচারপতি নিয়োগ।
 
-   The other judges of the Supreme Court are also appointed by the President under Article 95, but after consulting the Chief Justice and on the Prime Minister's advice.
+   সুপ্রিম কোর্টের অন্য বিচারপতিদেরও রাষ্ট্রপতি ৯৫ অনুচ্ছেদের অধীনে নিয়োগ দেন, তবে তা প্রধান বিচারপতির সঙ্গে পরামর্শ করে এবং প্রধানমন্ত্রীর পরামর্শক্রমে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Prime Minister:** advises on many appointments, but the Chief Justice is one of the two appointments made without the PM's advice.
-   - **Parliament:** makes laws and can pass a removal motion in some periods, but it does not appoint the Chief Justice.
-   - **None:** wrong, because the Constitution clearly names the President.
+   - **প্রধানমন্ত্রী:** বহু নিয়োগেই পরামর্শ দেন, তবে প্রধান বিচারপতির নিয়োগ সেই দুটি নিয়োগের একটি, যা প্রধানমন্ত্রীর পরামর্শ ছাড়াই হয়।
+   - **সংসদ:** আইন প্রণয়ন করে এবং কোনো কোনো সময়ে অপসারণ প্রস্তাব পাস করতে পারে, তবে প্রধান বিচারপতিকে নিয়োগ দেয় না।
+   - **কোনোটিই নয়:** ভুল, কারণ সংবিধানে স্পষ্টভাবেই রাষ্ট্রপতির কথা বলা আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Item | Article |
+   | বিষয় | অনুচ্ছেদ |
    |---|---|
-   | President is head of state | 48 |
-   | President appoints the Prime Minister | 56 |
-   | President appoints the Chief Justice and judges | 95 |
-   | Supreme Court (Appellate + High Court Division) | 94 |
-   | Oath of the Chief Justice is given by | the President |
-   | Oath of the President is given by | the Speaker |
+   | রাষ্ট্রপতি রাষ্ট্রপ্রধান | ৪৮ |
+   | রাষ্ট্রপতি প্রধানমন্ত্রী নিয়োগ দেন | ৫৬ |
+   | রাষ্ট্রপতি প্রধান বিচারপতি ও বিচারপতিদের নিয়োগ দেন | ৯৫ |
+   | সুপ্রিম কোর্ট (আপিল বিভাগ + হাইকোর্ট বিভাগ) | ৯৪ |
+   | প্রধান বিচারপতিকে শপথ পড়ান | রাষ্ট্রপতি |
+   | রাষ্ট্রপতিকে শপথ পড়ান | স্পিকার |
 
    </blockquote>
    </details>
@@ -6034,22 +6034,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Architect.** Dr. Fazlur Rahman Khan (F. R. Khan) was a Bangladeshi-American structural engineer and architect who designed some of the world's tallest buildings.
+   **সঠিক উত্তর: (ঘ) স্থপতি।** ড. ফজলুর রহমান খান (এফ আর খান) ছিলেন বাংলাদেশি-আমেরিকান কাঠামো প্রকৌশলী ও স্থপতি, যিনি বিশ্বের কয়েকটি উচ্চতম ভবনের নকশা করেছেন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   F. R. Khan was born in Dhaka in 1929. He studied at Ahsanullah Engineering College (now BUET) and later in the USA. He worked at the Chicago firm Skidmore, Owings & Merrill. His big idea was the *tube structure*: the outer walls of a skyscraper work like a strong hollow tube that resists wind. This made very tall buildings cheaper and safer. Strictly, he was a **structural engineer** (the person who makes a building stand up), but he is widely called an architect, so option (ঘ) is the best printed answer.
+   এফ আর খানের জন্ম ১৯২৯ সালে ঢাকায়। তিনি পড়াশোনা করেন আহসানউল্লাহ ইঞ্জিনিয়ারিং কলেজে (বর্তমান বুয়েট) এবং পরে যুক্তরাষ্ট্রে। তিনি কাজ করতেন শিকাগোর প্রতিষ্ঠান স্কিডমোর, ওয়িংস অ্যান্ড মেরিলে। তাঁর বড় উদ্ভাবন ছিল *টিউব স্ট্রাকচার*: আকাশচুম্বী ভবনের বাইরের দেয়ালগুলো শক্ত ফাঁপা নলের মতো কাজ করে বাতাসের চাপ সামলায়। এতে অত্যন্ত উঁচু ভবন নির্মাণ হয়ে ওঠে সাশ্রয়ী ও নিরাপদ। কঠোরভাবে বললে তিনি ছিলেন **কাঠামো প্রকৌশলী** (যিনি ভবনকে দাঁড় করিয়ে রাখার কাজ করেন), তবে তাঁকে ব্যাপকভাবে স্থপতি বলা হয়, তাই মুদ্রিত অপশনগুলোর মধ্যে (ঘ)-ই সবচেয়ে উপযুক্ত।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Cancer Specialist, Nuclear Scientist, Computer Engineer:** none of these describes his work. He worked only on building design and structure.
+   - **ক্যানসার বিশেষজ্ঞ, পরমাণুবিজ্ঞানী, কম্পিউটার প্রকৌশলী:** এর কোনোটিই তাঁর কাজের বর্ণনা নয়। তিনি কাজ করেছেন কেবল ভবনের নকশা ও কাঠামো নিয়ে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Famous works: **Sears Tower** (now **Willis Tower**) and **John Hancock Center**, both in Chicago; the **Hajj Terminal** at Jeddah airport.
-   - Titles: "Father of tubular designs" and "Einstein of structural engineering".
-   - Born 3 April 1929, Dhaka; died 1982 in Jeddah.
-   - Do not confuse with: **Syed Mainul Hossain** (National Martyrs' Memorial), **Hamidur Rahman** (Central Shaheed Minar), **Louis Kahn** (National Parliament House).
+   - বিখ্যাত কাজ: শিকাগোর **সিয়ার্স টাওয়ার** (বর্তমানে **উইলিস টাওয়ার**) ও **জন হ্যানকক সেন্টার**; জেদ্দা বিমানবন্দরের **হজ টার্মিনাল**।
+   - উপাধি: ‘টিউবুলার ডিজাইনের জনক’ ও ‘কাঠামো প্রকৌশলের আইনস্টাইন’।
+   - জন্ম ৩ এপ্রিল ১৯২৯, ঢাকা; মৃত্যু ১৯৮২ সালে জেদ্দায়।
+   - গুলিয়ে ফেলবেন না: **সৈয়দ মাইনুল হোসেন** (জাতীয় স্মৃতিসৌধ), **হামিদুর রহমান** (কেন্দ্রীয় শহীদ মিনার), **লুই কান** (জাতীয় সংসদ ভবন)।
 
    </blockquote>
    </details>
