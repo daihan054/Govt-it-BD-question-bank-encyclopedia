@@ -39,20 +39,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সাহেবান.** Here the plural is made with the Persian plural ending "-আন", the way the word's source language (Persian/Urdu usage) makes plurals, not with a Bengali plural marker.
+   **সঠিক উত্তর: (ক) সাহেবান।** এখানে বহুবচন করা হয়েছে ফারসি বহুবচন-প্রত্যয় "-আন" দিয়ে — অর্থাৎ শব্দটি যে ভাষা থেকে এসেছে (ফারসি/উর্দু রীতি) সেই মূল ভাষার নিয়মে, কোনো বাংলা বহুবচন চিহ্ন দিয়ে নয়।
 
-   A Bengali noun usually becomes plural with Bengali markers such as "-রা", "-গুলো", "গণ" or "বৃন্দ". But a few foreign words keep the plural form of the language they came from. This is called *plural by following the original language* (মূল ভাষার অনুসরণে বহুবচন). "সাহেব" + Persian "-আন" gives "সাহেবান" (sirs, gentlemen). Another common example is "বুজুর্গ" + "-আন" = "বুজুর্গান".
+   বাংলা বিশেষ্য সাধারণত বাংলা চিহ্ন যেমন "-রা", "-গুলো", "গণ" বা "বৃন্দ" যোগ করে বহুবচন হয়। কিন্তু অল্প কিছু বিদেশি শব্দ নিজের উৎস-ভাষার বহুবচন রূপটাই ধরে রাখে। একে বলা হয় *মূল ভাষার অনুসরণে বহুবচন*। "সাহেব" + ফারসি "-আন" = "সাহেবান" (মহাশয়গণ, ভদ্রমহোদয়গণ)। আরেকটি পরিচিত উদাহরণ "বুজুর্গ" + "-আন" = "বুজুর্গান"।
 
-   Why the other options are wrong:
-   - **আলেমদল** – "আলেম" is foreign, but "দল" is a Bengali group word. This is a Bengali way of making the plural.
-   - **শিক্ষকবৃন্দ** – "বৃন্দ" is a Sanskrit-origin (তৎসম) group word used in Bengali.
-   - **ছাত্ররা** – "-রা" is the ordinary Bengali plural ending (বিভক্তি).
+   বাকি অপশনগুলো কেন ভুল:
+   - **আলেমদল** – "আলেম" বিদেশি শব্দ ঠিকই, কিন্তু "দল" একটি বাংলা সমষ্টিবাচক শব্দ। এটি বহুবচন করার বাংলা রীতি।
+   - **শিক্ষকবৃন্দ** – "বৃন্দ" সংস্কৃত থেকে আসা (তৎসম) সমষ্টিবাচক শব্দ, যা বাংলায় ব্যবহৃত হয়।
+   - **ছাত্ররা** – "-রা" সাধারণ বাংলা বহুবচন বিভক্তি।
 
-   **Remember for the exam**
-   - Plural markers for living beings: "রা, এরা, গণ, বৃন্দ, মণ্ডলী, বর্গ" (e.g. "শিক্ষকবৃন্দ", "মন্ত্রিপরিষদ").
-   - Plural markers for non-living things: "গুলো, গুলি, রাজি, রাশি, মালা, আবলি, গুচ্ছ" (e.g. "পর্বতমালা", "তারকারাজি").
-   - Two plural markers never sit together: "সকল ছাত্ররা" is wrong; write "সকল ছাত্র" or "ছাত্ররা".
-   - Foreign plural kept from the source language: "সাহেবান", "বুজুর্গান".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রাণিবাচক শব্দের বহুবচন চিহ্ন: "রা, এরা, গণ, বৃন্দ, মণ্ডলী, বর্গ" (যেমন "শিক্ষকবৃন্দ", "মন্ত্রিপরিষদ")।
+   - অপ্রাণিবাচক শব্দের বহুবচন চিহ্ন: "গুলো, গুলি, রাজি, রাশি, মালা, আবলি, গুচ্ছ" (যেমন "পর্বতমালা", "তারকারাজি")।
+   - দুটি বহুবচন চিহ্ন কখনো পাশাপাশি বসে না: "সকল ছাত্ররা" ভুল; লিখতে হবে "সকল ছাত্র" অথবা "ছাত্ররা"।
+   - উৎস-ভাষার বহুবচন রূপ ধরে রাখা শব্দ: "সাহেবান", "বুজুর্গান"।
 
    </blockquote>
    </details>
@@ -69,24 +69,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) খোকা.** Bengali grammar books list "খোকা" among *দেশি* words, i.e. words that came from the languages of the original inhabitants of Bengal, not from Sanskrit or a foreign language.
+   **সঠিক উত্তর: (খ) খোকা।** বাংলা ব্যাকরণ বইগুলো "খোকা"-কে *দেশি* শব্দের তালিকায় রাখে, অর্থাৎ যেসব শব্দ বাংলার আদি অধিবাসীদের ভাষা থেকে এসেছে — সংস্কৃত বা কোনো বিদেশি ভাষা থেকে নয়।
 
-   Bengali words are grouped by origin (উৎস). *দেশি* words were already used by the early local peoples (Kol, Munda, Santal and others) before Sanskrit and foreign words entered the language. Typical examples are "ডাব, ঢেঁকি, কুলা, চুলা, ডাগর, খোকা, খুকি".
+   বাংলা শব্দকে উৎস অনুযায়ী ভাগ করা হয়। সংস্কৃত ও বিদেশি শব্দ ঢোকার অনেক আগে থেকেই *দেশি* শব্দগুলো এখানকার আদি জনগোষ্ঠী (কোল, মুন্ডা, সাঁওতাল প্রভৃতি) ব্যবহার করত। সাধারণ উদাহরণ: "ডাব, ঢেঁকি, কুলা, চুলা, ডাগর, খোকা, খুকি"।
 
-   Why the other options are wrong:
-   - **লুঙ্গি** – a Burmese word (Bangla Academy dictionary: Burmese "লৌঙ্গি"), so it is *বিদেশি*.
-   - **সাবেক** – Arabic "সাবিক" (former, old), so it is *বিদেশি*.
-   - **সম্রাট** – taken from Sanskrit without change, so it is *তৎসম*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **লুঙ্গি** – বর্মি শব্দ (বাংলা একাডেমি অভিধান: বর্মি "লৌঙ্গি"), তাই এটি *বিদেশি*।
+   - **সাবেক** – আরবি "সাবিক" (পূর্বতন, আগেকার) থেকে আসা, তাই *বিদেশি*।
+   - **সম্রাট** – সংস্কৃত থেকে অবিকৃত অবস্থায় নেওয়া, তাই *তৎসম*।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Origin | Meaning | Examples |
+   | উৎস | অর্থ | উদাহরণ |
    |---|---|---|
-   | তৎসম | Sanskrit word kept unchanged | চন্দ্র, সূর্য, নক্ষত্র, সম্রাট |
-   | অর্ধ-তৎসম | Sanskrit word slightly changed | জ্যোছনা, গিন্নি, কেষ্ট |
-   | তদ্ভব | Sanskrit word changed through Prakrit | চাঁদ, হাত, বুনো |
-   | দেশি | from local early peoples | খোকা, ডাব, ঢেঁকি, কুলা |
-   | বিদেশি | from foreign languages | লুঙ্গি (Burmese), সাবেক (Arabic) |
+   | তৎসম | সংস্কৃত শব্দ অবিকৃত অবস্থায় | চন্দ্র, সূর্য, নক্ষত্র, সম্রাট |
+   | অর্ধ-তৎসম | সংস্কৃত শব্দ সামান্য পরিবর্তিত হয়ে | জ্যোছনা, গিন্নি, কেষ্ট |
+   | তদ্ভব | প্রাকৃতের মধ্য দিয়ে পরিবর্তিত সংস্কৃত শব্দ | চাঁদ, হাত, বুনো |
+   | দেশি | আদি স্থানীয় জনগোষ্ঠীর ভাষা থেকে | খোকা, ডাব, ঢেঁকি, কুলা |
+   | বিদেশি | বিদেশি ভাষা থেকে | লুঙ্গি (বর্মি), সাবেক (আরবি) |
 
    </blockquote>
    </details>
@@ -103,23 +103,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) যোগরূঢ়.** "জলধি" is built from its parts ("জল" + √ধা, "that which holds water"), but it is used only for one fixed thing – the sea (সমুদ্র).
+   **সঠিক উত্তর: (d) যোগরূঢ়।** "জলধি" শব্দটি তার অংশগুলো থেকেই গঠিত ("জল" + √ধা, অর্থাৎ "যা জল ধারণ করে"), কিন্তু এর ব্যবহার কেবল একটিমাত্র নির্দিষ্ট বস্তুর জন্য — সমুদ্র।
 
-   By meaning, Bengali words are of three kinds:
-   - *যৌগিক* – the meaning is exactly what the parts say.
-   - *রূঢ়ি* – the parts say one thing, but the word now means something else.
-   - *যোগরূঢ়* – the meaning comes from the parts, but it is narrowed to one special thing.
+   অর্থ অনুযায়ী বাংলা শব্দ তিন প্রকার:
+   - *যৌগিক* – অংশগুলো যা বোঝায়, শব্দের অর্থও ঠিক তাই।
+   - *রূঢ়ি* – অংশগুলো এক কথা বোঝায়, কিন্তু শব্দটি এখন অন্য কিছু বোঝায়।
+   - *যোগরূঢ়* – অর্থ অংশগুলো থেকেই আসে, কিন্তু তা সংকুচিত হয়ে একটিমাত্র বিশেষ বস্তুতে সীমাবদ্ধ হয়ে যায়।
 
-   A pond or a pot also "holds water", yet "জলধি" never means them; it means only the sea. The meaning comes from the parts and is then fixed on one object, so it is *যোগরূঢ়*. The Bangla Academy dictionary gives its formation as জল + √ধা + ই.
+   পুকুর বা কলসিও "জল ধারণ করে", তবু "জলধি" কখনো সেগুলো বোঝায় না; এটি কেবল সমুদ্র বোঝায়। অর্থ অংশ থেকে আসছে এবং পরে একটিমাত্র বস্তুতে স্থির হয়ে গেছে, তাই এটি *যোগরূঢ়*। বাংলা একাডেমি অভিধানে এর গঠন দেওয়া আছে জল + √ধা + ই।
 
-   Why the other options are wrong:
-   - **যৌগিক** – would mean anything that holds water, which is not how the word is used.
-   - **রূঢ়ি** – the meaning "sea" is still connected to "holding water", so it has not drifted away from its parts.
-   - **মৌলিক** – this is a class by structure (a word that cannot be broken), and "জলধি" can be broken into parts.
+   বাকি অপশনগুলো কেন ভুল:
+   - **যৌগিক** – তাহলে জল ধারণ করে এমন যেকোনো কিছুকেই বোঝাত, কিন্তু শব্দটি সেভাবে ব্যবহৃত হয় না।
+   - **রূঢ়ি** – "সমুদ্র" অর্থটি এখনো "জল ধারণ করা"-র সঙ্গে যুক্ত, তাই অর্থ তার অংশগুলো থেকে সরে যায়নি।
+   - **মৌলিক** – এটি গঠন অনুযায়ী একটি শ্রেণি (যে শব্দ ভাঙা যায় না), আর "জলধি" অংশে ভাঙা যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Examples |
+   | প্রকার | উদাহরণ |
    |---|---|
    | যৌগিক | গায়ক, কর্তব্য, মিতালি, দৌহিত্র |
    | রূঢ়ি | হস্তী, প্রবীণ, গবেষণা, বাঁশি, তৈল, সন্দেশ |
@@ -140,25 +140,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) পেরেশান.** "পেরেশান" (worried, troubled) comes from the Persian word *parishan / pereshan*.
+   **সঠিক উত্তর: (গ) পেরেশান।** "পেরেশান" (উদ্বিগ্ন, বিপর্যস্ত) এসেছে ফারসি শব্দ *parishan / pereshan* থেকে।
 
-   **Why:** Bengali has many borrowed words (বিদেশি শব্দ). Persian (ফারসি) words came in during Muslim rule, mostly about administration, religion and daily life. Dictionaries trace "pareshan" to Classical Persian (*pariš* + *-ān*), meaning distressed or upset. The same word is also used in Urdu and Hindi.
+   **কারণ:** বাংলায় ধার করা শব্দ (বিদেশি শব্দ) অনেক। মুসলিম শাসনামলে ফারসি শব্দ ঢুকেছে, যার বেশিরভাগই শাসনকাজ, ধর্ম ও দৈনন্দিন জীবন সংক্রান্ত। অভিধানগুলো "pareshan" শব্দের উৎস হিসেবে ধ্রুপদি ফারসিকে (*pariš* + *-ān*) দেখায়, যার অর্থ বিপর্যস্ত বা উদ্বিগ্ন। একই শব্দ উর্দু ও হিন্দিতেও ব্যবহৃত হয়।
 
-   **Why the others are wrong:** the other three are **Arabic (আরবি)** words.
-   - (ক) মুসাফির — Arabic *musafir*, traveller.
-   - (খ) তকদির — Arabic *taqdir*, fate.
-   - (ঘ) মজলুম — Arabic *mazlum*, oppressed person.
+   **বাকিগুলো কেন ভুল:** অন্য তিনটিই **আরবি** শব্দ।
+   - (ক) মুসাফির — আরবি *musafir*, অর্থ পথিক।
+   - (খ) তকদির — আরবি *taqdir*, অর্থ ভাগ্য।
+   - (ঘ) মজলুম — আরবি *mazlum*, অর্থ নির্যাতিত ব্যক্তি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Source | Common examples |
+   | উৎস | পরিচিত উদাহরণ |
    |---|---|
    | ফারসি | খোদা, নামাজ, রোজা, দোকান, বাদশাহ, কারখানা, দরবার, পেরেশান, সরকার, জবানবন্দি |
    | আরবি | আল্লাহ, ইসলাম, কোরআন, হজ, কলম, আদালত, উকিল, মুসাফির, তকদির, মজলুম |
    | তুর্কি | চাকু, কাঁচি, বাবুর্চি, বেগম, লাশ, দারোগা |
    | পর্তুগিজ | আলমারি, চাবি, পাউরুটি, বালতি, গির্জা |
 
-   - Tip: many Arabic words follow the pattern মু-/ম- + root (মুসাফির, মজলুম, মাহফিল).
+   - টিপস: অনেক আরবি শব্দ মু-/ম- + ধাতু গঠন অনুসরণ করে (মুসাফির, মজলুম, মাহফিল)।
 
    </blockquote>
    </details>
@@ -175,19 +175,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) বিদেশী.** "আবাদ" (cultivation, farming) comes from Persian, so it is a foreign (*বিদেশি*) word.
+   **সঠিক উত্তর: (b) বিদেশী।** "আবাদ" (চাষাবাদ, কৃষিকাজ) শব্দটি ফারসি থেকে এসেছে, তাই এটি একটি বিদেশি (*বিদেশি*) শব্দ।
 
-   The Bangla Academy dictionary marks "আবাদ" as Persian ("আবাদ"). Many words linked with land, government and daily trade entered Bengali from Persian during the Muslim rule, when Persian was the court language.
+   বাংলা একাডেমি অভিধানে "আবাদ"-কে ফারসি ("আবাদ") বলে চিহ্নিত করা হয়েছে। মুসলিম শাসনামলে ফারসি ছিল দরবারের ভাষা, আর তখনই জমি, শাসনকাজ ও দৈনন্দিন ব্যবসা-বাণিজ্য সংক্রান্ত বহু শব্দ ফারসি থেকে বাংলায় ঢুকেছে।
 
-   Why the other options are wrong:
-   - **দেশী** – দেশি words come from the early local peoples of Bengal (e.g. "ঢেঁকি", "কুলা"), not from Persian.
-   - **তৎসম** – তৎসম words are unchanged Sanskrit words (e.g. "চন্দ্র").
-   - **তদ্ভব** – তদ্ভব words come from Sanskrit through Prakrit (e.g. "হাত" from "হস্ত").
+   বাকি অপশনগুলো কেন ভুল:
+   - **দেশী** – দেশি শব্দ আসে বাংলার আদি জনগোষ্ঠীর ভাষা থেকে (যেমন "ঢেঁকি", "কুলা"), ফারসি থেকে নয়।
+   - **তৎসম** – তৎসম শব্দ হলো অবিকৃত সংস্কৃত শব্দ (যেমন "চন্দ্র")।
+   - **তদ্ভব** – তদ্ভব শব্দ সংস্কৃত থেকে প্রাকৃতের মধ্য দিয়ে এসেছে (যেমন "হস্ত" থেকে "হাত")।
 
-   **Remember for the exam**
-   - Persian words: "আবাদ, দোকান, পোশাক, পছন্দ, চশমা, কারখানা, খোদা, নামাজ, রোজা, বাদশাহ".
-   - Arabic words: "কলম, হিসাব, আদালত, উকিল, সাবেক, লোকসান, জেলা".
-   - Persian came into Bengali in large numbers because it was the official language of the Muslim rulers.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ফারসি শব্দ: "আবাদ, দোকান, পোশাক, পছন্দ, চশমা, কারখানা, খোদা, নামাজ, রোজা, বাদশাহ"।
+   - আরবি শব্দ: "কলম, হিসাব, আদালত, উকিল, সাবেক, লোকসান, জেলা"।
+   - ফারসি শব্দ বাংলায় এত বেশি ঢুকেছে, কারণ এটিই ছিল মুসলিম শাসকদের দাপ্তরিক ভাষা।
 
    </blockquote>
    </details>
@@ -204,22 +204,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ৩.** By meaning (অর্থ অনুসারে), Bengali words are of three kinds: *যৌগিক*, *রূঢ়ি* and *যোগরূঢ়*.
+   **সঠিক উত্তর: (গ) ৩।** অর্থ অনুসারে বাংলা শব্দ তিন প্রকার: *যৌগিক*, *রূঢ়ি* ও *যোগরূঢ়*।
 
-   - *যৌগিক* – the meaning is the plain sum of the parts. Example: "গায়ক" = one who sings.
-   - *রূঢ়ি* – the meaning has moved away from the parts. Example: "হস্তী" literally means "one that has a hand", but it means elephant.
-   - *যোগরূঢ়* – the meaning comes from the parts but is fixed on one thing. Example: "পঙ্কজ" literally "born in mud", but it means only the lotus.
+   - *যৌগিক* – অংশগুলোর অর্থ যোগ করলে যা দাঁড়ায়, শব্দের অর্থও ঠিক তাই। উদাহরণ: "গায়ক" = যে গান গায়।
+   - *রূঢ়ি* – অর্থ অংশগুলো থেকে সরে গেছে। উদাহরণ: "হস্তী"-র আক্ষরিক অর্থ "যার হাত আছে", কিন্তু এটি বোঝায় হাতি।
+   - *যোগরূঢ়* – অর্থ অংশগুলো থেকেই আসে, তবে তা একটিমাত্র বস্তুতে স্থির হয়ে যায়। উদাহরণ: "পঙ্কজ"-এর আক্ষরিক অর্থ "পঙ্কে জন্মে যা", কিন্তু এটি কেবল পদ্মফুল বোঝায়।
 
-   Why the other options are wrong:
-   - **২, ৪, ৬** – none of these matches the standard grammar books; there are exactly three meaning-based classes.
+   বাকি অপশনগুলো কেন ভুল:
+   - **২, ৪, ৬** – প্রমিত ব্যাকরণ বইয়ের সঙ্গে এগুলোর কোনোটিই মেলে না; অর্থভিত্তিক শ্রেণি ঠিক তিনটিই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Basis of classification | Number | Types |
+   | শ্রেণিবিভাগের ভিত্তি | সংখ্যা | প্রকারভেদ |
    |---|---|---|
-   | By meaning (অর্থ) | 3 | যৌগিক, রূঢ়ি, যোগরূঢ় |
-   | By structure (গঠন) | 2 | মৌলিক, সাধিত |
-   | By origin (উৎস) | 5 | তৎসম, অর্ধ-তৎসম, তদ্ভব, দেশি, বিদেশি |
+   | অর্থ অনুসারে | ৩ | যৌগিক, রূঢ়ি, যোগরূঢ় |
+   | গঠন অনুসারে | ২ | মৌলিক, সাধিত |
+   | উৎস অনুসারে | ৫ | তৎসম, অর্ধ-তৎসম, তদ্ভব, দেশি, বিদেশি |
 
    </blockquote>
    </details>
@@ -236,26 +236,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) জার্মান.** "কিন্ডারগার্টেন" (kindergarten) is a German word: *Kinder* = children and *Garten* = garden, so it means "garden of children".
+   **সঠিক উত্তর: (ক) জার্মান।** "কিন্ডারগার্টেন" (kindergarten) একটি জার্মান শব্দ: *Kinder* = শিশুরা এবং *Garten* = বাগান, অর্থাৎ শব্দটির মানে "শিশুদের বাগান"।
 
-   The German teacher Friedrich Fröbel made up this name in 1840 for his school for small children. He thought of children as young plants that grow well when they are cared for, like a garden. The word then spread to English, Bengali and many other languages without change.
+   জার্মান শিক্ষক ফ্রিডরিখ ফ্রয়েবেল ১৮৪০ সালে ছোট শিশুদের জন্য গড়া তাঁর বিদ্যালয়ের নাম হিসেবে এই শব্দটি তৈরি করেন। তিনি শিশুদের ভাবতেন কচি চারাগাছের মতো, যারা বাগানের মতো যত্ন পেলে সুন্দরভাবে বেড়ে ওঠে। পরে শব্দটি অবিকৃত অবস্থায় ইংরেজি, বাংলাসহ আরও বহু ভাষায় ছড়িয়ে পড়ে।
 
-   Why the other options are wrong:
-   - **আরবি** – Arabic gave words like "কলম", "হিসাব", "আদালত".
-   - **ফারসি** – Persian gave words like "আবাদ", "দোকান", "চশমা".
-   - **স্প্যানিশ** – the word has no Spanish origin.
+   বাকি অপশনগুলো কেন ভুল:
+   - **আরবি** – আরবি থেকে এসেছে "কলম", "হিসাব", "আদালত"-এর মতো শব্দ।
+   - **ফারসি** – ফারসি থেকে এসেছে "আবাদ", "দোকান", "চশমা"-র মতো শব্দ।
+   - **স্প্যানিশ** – শব্দটির সঙ্গে স্প্যানিশ ভাষার কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Language | Bengali examples |
+   | ভাষা | বাংলায় উদাহরণ |
    |---|---|
-   | German | কিন্ডারগার্টেন |
-   | French | রেস্তোরাঁ, কার্তুজ, কুপন, ডিপো |
-   | Portuguese | আনারস, আলমারি, বালতি, পেঁপে, চাবি |
-   | Dutch | হরতন, রুইতন, ইস্কাপন, তুরুপ |
-   | Japanese | রিকশা, হারিকিরি |
-   | Burmese | লুঙ্গি, ফুঙ্গি |
-   | Chinese | চা, চিনি, লিচু |
+   | জার্মান | কিন্ডারগার্টেন |
+   | ফরাসি | রেস্তোরাঁ, কার্তুজ, কুপন, ডিপো |
+   | পর্তুগিজ | আনারস, আলমারি, বালতি, পেঁপে, চাবি |
+   | ওলন্দাজ (ডাচ) | হরতন, রুইতন, ইস্কাপন, তুরুপ |
+   | জাপানি | রিকশা, হারিকিরি |
+   | বর্মি | লুঙ্গি, ফুঙ্গি |
+   | চীনা | চা, চিনি, লিচু |
 
    </blockquote>
    </details>
@@ -272,18 +272,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) প্রবীণ.** "প্রবীণ" by its parts means "one who plays the veena (বীণা) very well", but today it means an old or experienced person. The meaning has moved away from the parts, so it is a *রূঢ়ি* word.
+   **সঠিক উত্তর: (খ) প্রবীণ।** "প্রবীণ" শব্দটির অংশ ধরে অর্থ দাঁড়ায় "যে বীণা খুব ভালো বাজায়", কিন্তু আজ এটি বোঝায় বয়সে বড় বা অভিজ্ঞ ব্যক্তিকে। অর্থ তার অংশগুলো থেকে সরে গেছে, তাই এটি একটি *রূঢ়ি* শব্দ।
 
-   A *রূঢ়ি* word is a derived word whose present meaning is not what its parts say. Nobody calling an elderly man "প্রবীণ" thinks about a musical instrument. Grammar books give "প্রবীণ" as a standard example, together with "হস্তী", "গবেষণা", "বাঁশি" and "সন্দেশ".
+   *রূঢ়ি* শব্দ হলো এমন সাধিত শব্দ, যার বর্তমান অর্থ তার অংশগুলোর অর্থ নয়। কোনো বয়স্ক মানুষকে "প্রবীণ" বললে কেউই বাদ্যযন্ত্রের কথা ভাবে না। ব্যাকরণ বইগুলো "হস্তী", "গবেষণা", "বাঁশি" ও "সন্দেশ"-এর সঙ্গে "প্রবীণ"-কেও আদর্শ উদাহরণ হিসেবে দেয়।
 
-   Why the other options are wrong:
-   - **জলদ** – "জল দেয় যে" (that which gives water) and it means only the cloud (মেঘ); the meaning comes from the parts but is fixed on one thing, so it is *যোগরূঢ়*.
-   - **সুহৃদ** – "সু" (good) + "হৃদ" (heart) = a good-hearted person, a friend; the meaning still follows the parts, so it is not the রূঢ়ি answer.
-   - **জ্যাঠামী** – "জ্যাঠা" + "-আমি" = acting like an elder; the meaning is the sum of the parts, so it is *যৌগিক*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **জলদ** – "জল দেয় যে" এবং এটি কেবল মেঘ বোঝায়; অর্থ অংশ থেকে এলেও একটিমাত্র বস্তুতে স্থির, তাই এটি *যোগরূঢ়*।
+   - **সুহৃদ** – "সু" (ভালো) + "হৃদ" (হৃদয়) = ভালো হৃদয়ের মানুষ, অর্থাৎ বন্ধু; অর্থ এখনো অংশগুলোকেই অনুসরণ করে, তাই এটি রূঢ়ি উত্তর নয়।
+   - **জ্যাঠামী** – "জ্যাঠা" + "-আমি" = বড়দের মতো আচরণ; অর্থ অংশগুলোর যোগফল, তাই এটি *যৌগিক*।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Examples |
+   | প্রকার | উদাহরণ |
    |---|---|
    | রূঢ়ি | প্রবীণ, হস্তী, গবেষণা, বাঁশি, তৈল, সন্দেশ |
    | যোগরূঢ় | জলদ, জলধি, পঙ্কজ, রাজপুত |
@@ -304,21 +304,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) জার্মান.** "কিন্ডারগার্টেন" comes from German *Kindergarten*: *Kinder* (children) + *Garten* (garden), i.e. "garden of children".
+   **সঠিক উত্তর: (খ) জার্মান।** "কিন্ডারগার্টেন" এসেছে জার্মান *Kindergarten* থেকে: *Kinder* (শিশুরা) + *Garten* (বাগান), অর্থাৎ "শিশুদের বাগান"।
 
-   The German educator Friedrich Fröbel used this name in 1840 for his school for young children. Bengali borrowed the word as it is, so it is a foreign (*বিদেশি*) word of German origin.
+   জার্মান শিক্ষাবিদ ফ্রিডরিখ ফ্রয়েবেল ১৮৪০ সালে ছোট শিশুদের জন্য গড়া তাঁর বিদ্যালয়ের নামে এই শব্দটি ব্যবহার করেন। বাংলা শব্দটিকে অবিকৃত অবস্থায় গ্রহণ করেছে, তাই এটি জার্মান উৎসের একটি বিদেশি (*বিদেশি*) শব্দ।
 
-   Why the other options are wrong:
-   - **জাপানি** – Japanese gave words like "রিকশা", "হারিকিরি".
-   - **পর্তুগিজ** – Portuguese gave words like "আনারস", "আলমারি", "বালতি".
-   - **স্পেনিশ** – the word has no Spanish origin.
+   বাকি অপশনগুলো কেন ভুল:
+   - **জাপানি** – জাপানি থেকে এসেছে "রিকশা", "হারিকিরি"-র মতো শব্দ।
+   - **পর্তুগিজ** – পর্তুগিজ থেকে এসেছে "আনারস", "আলমারি", "বালতি"-র মতো শব্দ।
+   - **স্পেনিশ** – শব্দটির সঙ্গে স্প্যানিশ ভাষার কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
-   - German: "কিন্ডারগার্টেন".
-   - French: "রেস্তোরাঁ, কার্তুজ, কুপন, ডিপো".
-   - Dutch: "হরতন, রুইতন, ইস্কাপন, তুরুপ".
-   - Portuguese: "আনারস, আলমারি, পেঁপে, চাবি, বোতাম".
-   - Japanese: "রিকশা, হারিকিরি".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জার্মান: "কিন্ডারগার্টেন"।
+   - ফরাসি: "রেস্তোরাঁ, কার্তুজ, কুপন, ডিপো"।
+   - ওলন্দাজ (ডাচ): "হরতন, রুইতন, ইস্কাপন, তুরুপ"।
+   - পর্তুগিজ: "আনারস, আলমারি, পেঁপে, চাবি, বোতাম"।
+   - জাপানি: "রিকশা, হারিকিরি"।
 
    </blockquote>
    </details>
@@ -335,22 +335,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) হস্তী.** "হস্তী" is formed as হস্ত + ইন (that which has a hand), but it means only the elephant. Since the real meaning is not what the parts say, it is a *রূঢ়ি* word.
+   **সঠিক উত্তর: (ক) হস্তী।** "হস্তী" গঠিত হয়েছে হস্ত + ইন (যার হাত আছে) থেকে, কিন্তু এটি বোঝায় কেবল হাতিকে। প্রকৃত অর্থ যেহেতু অংশগুলোর অর্থ নয়, তাই এটি একটি *রূঢ়ি* শব্দ।
 
-   A *রূঢ়ি* word is a derived word whose common meaning has drifted away from the meaning of its parts. A man or a monkey also "has hands", yet nobody calls them "হস্তী". (The "hand" here is the elephant's trunk.) "হস্তী" is the most-used textbook example of রূঢ়ি. The Bangla Academy dictionary gives the formation হস্ত + ইন্.
+   *রূঢ়ি* শব্দ হলো এমন সাধিত শব্দ, যার প্রচলিত অর্থ তার অংশগুলোর অর্থ থেকে সরে গেছে। মানুষ বা বানরেরও "হাত" আছে, তবু কেউ তাদের "হস্তী" বলে না। (এখানে "হাত" বলতে হাতির শুঁড় বোঝানো হয়েছে।) রূঢ়ি শব্দের সবচেয়ে বেশি ব্যবহৃত পাঠ্যবইয়ের উদাহরণই হলো "হস্তী"। বাংলা একাডেমি অভিধানে এর গঠন দেওয়া আছে হস্ত + ইন্।
 
-   Why the other options are wrong:
-   - **জলদ** – "that which gives water" = cloud; the meaning comes from the parts but is fixed on one thing, so it is *যোগরূঢ়*.
-   - **চিকামারা** – a newer compound ("চিকা" + "মারা") used for wall writing; it is not the textbook example of রূঢ়ি, and exam keys do not take it as the answer.
-   - **দৌহিত্র** – "দুহিতা" (daughter) + প্রত্যয় = daughter's son; the meaning is exactly what the parts say, so it is *যৌগিক*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **জলদ** – "যা জল দেয়" = মেঘ; অর্থ অংশ থেকে এলেও একটিমাত্র বস্তুতে স্থির, তাই এটি *যোগরূঢ়*।
+   - **চিকামারা** – দেয়াল-লিখন বোঝাতে ব্যবহৃত একটি অপেক্ষাকৃত নতুন যৌগ শব্দ ("চিকা" + "মারা"); এটি রূঢ়ির পাঠ্যবইয়ের উদাহরণ নয়, আর পরীক্ষার উত্তরপত্রেও একে উত্তর ধরা হয় না।
+   - **দৌহিত্র** – "দুহিতা" (কন্যা) + প্রত্যয় = কন্যার পুত্র; অর্থ ঠিক অংশগুলো যা বলে তাই, তাই এটি *যৌগিক*।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Rule | Examples |
+   | প্রকার | নিয়ম | উদাহরণ |
    |---|---|---|
-   | যৌগিক | meaning = parts | গায়ক, দৌহিত্র, কর্তব্য |
-   | রূঢ়ি | meaning has drifted | হস্তী, প্রবীণ, গবেষণা, সন্দেশ |
-   | যোগরূঢ় | parts' meaning fixed on one thing | জলদ, জলধি, পঙ্কজ |
+   | যৌগিক | অর্থ = অংশগুলোর অর্থ | গায়ক, দৌহিত্র, কর্তব্য |
+   | রূঢ়ি | অর্থ সরে গেছে | হস্তী, প্রবীণ, গবেষণা, সন্দেশ |
+   | যোগরূঢ় | অংশের অর্থ একটিমাত্র বস্তুতে স্থির | জলদ, জলধি, পঙ্কজ |
 
    </blockquote>
    </details>
@@ -367,19 +367,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) সন্ধি দ্বারা.** "আবির্ভাব" = "আবিঃ" + "ভাব". The *বিসর্গ* (ঃ) of "আবিঃ" changes into "র্" before "ভ", so the word is made by *বিসর্গ সন্ধি*.
+   **সঠিক উত্তর: (c) সন্ধি দ্বারা।** "আবির্ভাব" = "আবিঃ" + "ভাব"। "আবিঃ"-এর *বিসর্গ* (ঃ) "ভ"-এর আগে "র্"-এ পরিণত হয়েছে, অর্থাৎ শব্দটি গঠিত হয়েছে *বিসর্গ সন্ধি* দিয়ে।
 
-   *সন্ধি* means the joining of two sounds that sit next to each other, which changes the sound. In *বিসর্গ সন্ধি*, the বিসর্গ (ঃ) changes when it meets the next sound. Rule: if the বিসর্গ comes after a vowel other than অ/আ (here ই in "আবিঃ") and the next letter is a voiced consonant such as "ভ", "জ", "য" or "ব", the বিসর্গ becomes "র্". So আবিঃ + ভাব = আবির্ভাব (appearance). Note that "আবিঃ" is not one of the 20 Sanskrit উপসর্গ.
+   *সন্ধি* মানে পাশাপাশি বসা দুটি ধ্বনির মিলন, যাতে ধ্বনির পরিবর্তন ঘটে। *বিসর্গ সন্ধি*-তে বিসর্গ (ঃ) পরের ধ্বনির সংস্পর্শে এসে বদলে যায়। নিয়ম: বিসর্গের আগে যদি অ/আ ছাড়া অন্য স্বর থাকে (এখানে "আবিঃ"-এ ই) এবং পরের বর্ণ যদি "ভ", "জ", "য" বা "ব"-এর মতো ঘোষ ব্যঞ্জন হয়, তবে বিসর্গ "র্" হয়ে যায়। তাই আবিঃ + ভাব = আবির্ভাব (প্রকাশ, আগমন)। লক্ষ করুন, "আবিঃ" সংস্কৃতের ২০টি উপসর্গের মধ্যে পড়ে না।
 
-   Why the other options are wrong:
-   - **প্রত্যয় দ্বারা** – a প্রত্যয় (suffix) is added at the end of a root or word; the key change here is the sound change in the middle.
-   - **উপসর্গ দ্বারা** – "আবিঃ" is not in the list of উপসর্গ (প্র, পরা, অপ, সম, নি, অব, অনু, নির, দুর, বি, অধি, সু, উৎ, পরি, প্রতি, অভি, অতি, অপি, উপ, আ).
-   - **বিভক্তি দ্বারা** – a বিভক্তি is a case ending (like "-কে", "-এ") that shows a word's role in a sentence; it does not make new words.
+   বাকি অপশনগুলো কেন ভুল:
+   - **প্রত্যয় দ্বারা** – প্রত্যয় যুক্ত হয় ধাতু বা শব্দের শেষে; এখানে মূল পরিবর্তনটি ঘটেছে শব্দের মাঝখানে ধ্বনির বদলে।
+   - **উপসর্গ দ্বারা** – "আবিঃ" উপসর্গের তালিকায় নেই (প্র, পরা, অপ, সম, নি, অব, অনু, নির, দুর, বি, অধি, সু, উৎ, পরি, প্রতি, অভি, অতি, অপি, উপ, আ)।
+   - **বিভক্তি দ্বারা** – বিভক্তি হলো কারক-চিহ্ন (যেমন "-কে", "-এ"), যা বাক্যে শব্দের ভূমিকা বোঝায়; এটি নতুন শব্দ গঠন করে না।
 
-   **Remember for the exam**
-   - নিঃ + জন = নির্জন, দুঃ + যোগ = দুর্যোগ, আশীঃ + বাদ = আশীর্বাদ, আবিঃ + ভাব = আবির্ভাব (ঃ becomes র্).
-   - নিঃ + রব = নীরব, নিঃ + রস = নীরস (ঃ is dropped and the vowel becomes long before র).
-   - সন্ধি has three kinds: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - নিঃ + জন = নির্জন, দুঃ + যোগ = দুর্যোগ, আশীঃ + বাদ = আশীর্বাদ, আবিঃ + ভাব = আবির্ভাব (ঃ হয় র্)।
+   - নিঃ + রব = নীরব, নিঃ + রস = নীরস (র-এর আগে ঃ লোপ পায় এবং স্বর দীর্ঘ হয়)।
+   - সন্ধি তিন প্রকার: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি।
 
    </blockquote>
    </details>
@@ -391,16 +391,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ফরাসি (French).** "রেস্তোরাঁ" (also written "রেস্তরাঁ") comes from the French word *restaurant*, a place where food is served.
+   **সঠিক উত্তর: ফরাসি (French)।** "রেস্তোরাঁ" (যা "রেস্তরাঁ" বানানেও লেখা হয়) এসেছে ফরাসি শব্দ *restaurant* থেকে, যার অর্থ খাবার পরিবেশন করা হয় এমন জায়গা।
 
-   In French, *restaurant* first meant a food that "restores" strength. Later it came to mean the shop that serves such food. Bengali took the word with its French nasal ending, which is why it ends in "-রাঁ".
+   ফরাসিতে *restaurant* প্রথমে বোঝাত এমন খাবার, যা শক্তি "ফিরিয়ে আনে"। পরে শব্দটি সেই খাবার পরিবেশনকারী দোকানকেই বোঝাতে শুরু করে। বাংলা শব্দটিকে ফরাসি নাসিক্য ধ্বনিসহ গ্রহণ করেছে, সেজন্যই এর শেষে "-রাঁ" আছে।
 
-   **Remember for the exam**
-   - French words in Bengali: "রেস্তোরাঁ, কার্তুজ, কুপন, ডিপো, বুর্জোয়া".
-   - Portuguese: "আনারস, আলমারি, বালতি, চাবি, পাউরুটি".
-   - Dutch: "হরতন, রুইতন, ইস্কাপন, তুরুপ".
-   - German: "কিন্ডারগার্টেন".
-   - Japanese: "রিকশা, হারিকিরি".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলায় ফরাসি শব্দ: "রেস্তোরাঁ, কার্তুজ, কুপন, ডিপো, বুর্জোয়া"।
+   - পর্তুগিজ: "আনারস, আলমারি, বালতি, চাবি, পাউরুটি"।
+   - ওলন্দাজ (ডাচ): "হরতন, রুইতন, ইস্কাপন, তুরুপ"।
+   - জার্মান: "কিন্ডারগার্টেন"।
+   - জাপানি: "রিকশা, হারিকিরি"।
 
    </blockquote>
    </details>
@@ -412,14 +412,14 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: এজেন্ট.** "এজেন্ট" comes from the English word *agent* (a person who acts for someone else), so it is a foreign word of English origin.
+   **সঠিক উত্তর: এজেন্ট।** "এজেন্ট" এসেছে ইংরেজি শব্দ *agent* (যে ব্যক্তি অন্যের পক্ষে কাজ করে) থেকে, তাই এটি ইংরেজি উৎসের একটি বিদেশি শব্দ।
 
-   English words entered Bengali during British rule and keep entering through education, trade and technology. Many are used exactly as in English ("এজেন্ট", "অফিস", "স্কুল", "টেবিল"), while some changed shape in Bengali speech ("হাসপাতাল" from *hospital*, "বোতল" from *bottle*).
+   ব্রিটিশ শাসনামলে ইংরেজি শব্দ বাংলায় ঢোকে, আর শিক্ষা, বাণিজ্য ও প্রযুক্তির হাত ধরে এখনো ঢুকছে। অনেক শব্দ ইংরেজিতে যেমন, হুবহু তেমনই ব্যবহৃত হয় ("এজেন্ট", "অফিস", "স্কুল", "টেবিল"), আবার কিছু শব্দ বাংলা উচ্চারণে রূপ বদলে গেছে (*hospital* থেকে "হাসপাতাল", *bottle* থেকে "বোতল")।
 
-   **Remember for the exam**
-   - English words used almost unchanged: "এজেন্ট, অফিস, স্কুল, ব্যাংক, টেবিল, চেয়ার, ফুটবল".
-   - English words changed in Bengali: "হাসপাতাল (hospital), বোতল (bottle), লাট (lord), আপিস (office)".
-   - Foreign (বিদেশি) words in Bengali come mainly from Arabic, Persian and English, and fewer from Portuguese, French, Dutch, Turkish and others.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রায় অবিকৃতভাবে ব্যবহৃত ইংরেজি শব্দ: "এজেন্ট, অফিস, স্কুল, ব্যাংক, টেবিল, চেয়ার, ফুটবল"।
+   - বাংলায় রূপ বদলানো ইংরেজি শব্দ: "হাসপাতাল (hospital), বোতল (bottle), লাট (lord), আপিস (office)"।
+   - বাংলায় বিদেশি শব্দ আসে মূলত আরবি, ফারসি ও ইংরেজি থেকে, আর তুলনামূলক কম আসে পর্তুগিজ, ফরাসি, ওলন্দাজ, তুর্কি প্রভৃতি ভাষা থেকে।
 
    </blockquote>
    </details>
@@ -437,24 +437,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) তিন প্রকার.** Bengali *উপসর্গ* (prefixes) are of three kinds: তৎসম (Sanskrit) উপসর্গ, খাঁটি বাংলা উপসর্গ and বিদেশি উপসর্গ.
+   **সঠিক উত্তর: (ঘ) তিন প্রকার।** বাংলা *উপসর্গ* তিন প্রকার: তৎসম (সংস্কৃত) উপসর্গ, খাঁটি বাংলা উপসর্গ এবং বিদেশি উপসর্গ।
 
-   An *উপসর্গ* is a small word-part placed **before** a word or root to change or add to its meaning. For example, "হার" + "আ" = "আহার" (food), "প্র" + "হার" = "প্রহার" (beating). An উপসর্গ has no meaning of its own when used alone, but it changes the meaning of the word it joins.
+   *উপসর্গ* হলো এমন ছোট শব্দাংশ, যা শব্দ বা ধাতুর **আগে** বসে তার অর্থ বদলে দেয় বা অর্থে নতুন মাত্রা যোগ করে। যেমন, "হার" + "আ" = "আহার" (খাদ্য), "প্র" + "হার" = "প্রহার" (মারধর)। উপসর্গের নিজের কোনো অর্থ নেই, কিন্তু যে শব্দের সঙ্গে যুক্ত হয় তার অর্থ বদলে দেয়।
 
-   Why the other options are wrong:
-   - **দুই, চার, পাঁচ প্রকার** – the standard grammar books (and the Bengali Wikipedia page on উপসর্গ) give exactly three groups.
+   বাকি অপশনগুলো কেন ভুল:
+   - **দুই, চার, পাঁচ প্রকার** – প্রমিত ব্যাকরণ বই (এবং উপসর্গ নিয়ে বাংলা উইকিপিডিয়ার পাতা) ঠিক তিনটি শ্রেণিই দেয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Kind | Count | Examples |
+   | প্রকার | সংখ্যা | উদাহরণ |
    |---|---|---|
-   | তৎসম (Sanskrit) | 20 | প্র, পরা, অপ, সম, নি, অনু, বি, সু, অতি, উপ, আ |
-   | খাঁটি বাংলা | 21 | অ, অনা, অজ, কু, নি, সা, সু, হা |
-   | বিদেশি | many | বে (Persian), লা (Arabic), হর (Hindi), হাফ, হেড (English) |
+   | তৎসম (সংস্কৃত) | ২০ | প্র, পরা, অপ, সম, নি, অনু, বি, সু, অতি, উপ, আ |
+   | খাঁটি বাংলা | ২১ | অ, অনা, অজ, কু, নি, সা, সু, হা |
+   | বিদেশি | অনেক | বে (ফারসি), লা (আরবি), হর (হিন্দি), হাফ, হেড (ইংরেজি) |
 
-   - "আ, নি, বি, সু" appear in both the Sanskrit and the Bengali lists.
-   - "অতি" and "প্রতি" are the only উপসর্গ that can also be used on their own.
-   - তৎসম উপসর্গ join তৎসম words; বাংলা উপসর্গ join বাংলা words.
+   - "আ, নি, বি, সু" সংস্কৃত ও বাংলা — দুই তালিকাতেই আছে।
+   - "অতি" ও "প্রতি" — কেবল এই দুটি উপসর্গ একা স্বাধীনভাবেও ব্যবহার করা যায়।
+   - তৎসম উপসর্গ যুক্ত হয় তৎসম শব্দের সঙ্গে; বাংলা উপসর্গ যুক্ত হয় বাংলা শব্দের সঙ্গে।
 
    </blockquote>
    </details>
@@ -472,20 +472,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) আরবি.** "কলম" (pen) is an Arabic word (Arabic *qalam*), so it is a foreign word from Arabic.
+   **সঠিক উত্তর: (ক) আরবি।** "কলম" একটি আরবি শব্দ (আরবি *qalam*), তাই এটি আরবি থেকে আসা একটি বিদেশি শব্দ।
 
-   The Bangla Academy dictionary marks "কলম" as Arabic. Arabic words came into Bengali mostly through Persian, in the fields of religion, law, writing and administration, during Muslim rule.
+   বাংলা একাডেমি অভিধানে "কলম"-কে আরবি বলে চিহ্নিত করা হয়েছে। মুসলিম শাসনামলে ধর্ম, আইন, লেখালেখি ও শাসনকাজের ক্ষেত্রে আরবি শব্দ বাংলায় ঢুকেছে, বেশিরভাগই ফারসির মাধ্যমে।
 
-   Why the other options are wrong:
-   - **ফারসি** – Persian gave words like "আবাদ", "দোকান", "চশমা".
-   - **ফরাসি** – French gave words like "রেস্তোরাঁ", "কার্তুজ".
-   - **তুর্কি** – Turkish gave words like "চাকর", "চাকু", "দারোগা", "তোপ".
+   বাকি অপশনগুলো কেন ভুল:
+   - **ফারসি** – ফারসি থেকে এসেছে "আবাদ", "দোকান", "চশমা"-র মতো শব্দ।
+   - **ফরাসি** – ফরাসি থেকে এসেছে "রেস্তোরাঁ", "কার্তুজ"-এর মতো শব্দ।
+   - **তুর্কি** – তুর্কি থেকে এসেছে "চাকর", "চাকু", "দারোগা", "তোপ"-এর মতো শব্দ।
 
-   **Remember for the exam**
-   - Arabic: "কলম, কিতাব, হিসাব, আদালত, উকিল, রায়, ইসলাম, ঈমান".
-   - Persian: "আবাদ, দোকান, পোশাক, চশমা, কারখানা, খোদা, নামাজ".
-   - Turkish: "চাকর, চাকু, দারোগা, তোপ, কাঁচি".
-   - Do not mix up **ফারসি** (Persian) with **ফরাসি** (French).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - আরবি: "কলম, কিতাব, হিসাব, আদালত, উকিল, রায়, ইসলাম, ঈমান"।
+   - ফারসি: "আবাদ, দোকান, পোশাক, চশমা, কারখানা, খোদা, নামাজ"।
+   - তুর্কি: "চাকর, চাকু, দারোগা, তোপ, কাঁচি"।
+   - **ফারসি** (Persian) আর **ফরাসি** (French) গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>
@@ -503,30 +503,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) তারিখ বাচক.** "পহেলা" names the first day of a month (as in "পহেলা বৈশাখ"), so it is a *তারিখবাচক* (date-naming) word.
+   **সঠিক উত্তর: (ঘ) তারিখ বাচক।** "পহেলা" মাসের প্রথম দিনের নাম বোঝায় (যেমন "পহেলা বৈশাখ"), তাই এটি একটি *তারিখবাচক* শব্দ।
 
-   Number words in Bengali are of three kinds:
-   - *সংখ্যাবাচক* (cardinal) – tells how many: "এক, দুই, তিন".
-   - *পূরণবাচক* (ordinal) – tells position in order: "প্রথম, দ্বিতীয়, তৃতীয়".
-   - *তারিখবাচক* (date) – tells the day of the month: "পহেলা, দোসরা, তেসরা, চৌঠা".
+   বাংলায় সংখ্যাজ্ঞাপক শব্দ তিন প্রকার:
+   - *সংখ্যাবাচক* – কতগুলো তা বোঝায়: "এক, দুই, তিন"।
+   - *পূরণবাচক* – ক্রমে অবস্থান বোঝায়: "প্রথম, দ্বিতীয়, তৃতীয়"।
+   - *তারিখবাচক* – মাসের কোন দিন তা বোঝায়: "পহেলা, দোসরা, তেসরা, চৌঠা"।
 
-   "পহেলা" is used only for dates, so it belongs to the third group. (The Bangla Academy dictionary links it to Hindi "পহলা".)
+   "পহেলা" কেবল তারিখ বোঝাতেই ব্যবহৃত হয়, তাই এটি তৃতীয় শ্রেণিভুক্ত। (বাংলা একাডেমি অভিধান একে হিন্দি "পহলা"-র সঙ্গে যুক্ত করে।)
 
-   Why the other options are wrong:
-   - **সংখ্যা বাচক** – would be "এক", which counts things.
-   - **গণনা বাচক** – counting words are cardinal numbers, not date names.
-   - **পূরণ বাচক** – would be "প্রথম", which shows order, not a date.
+   বাকি অপশনগুলো কেন ভুল:
+   - **সংখ্যা বাচক** – এ ক্ষেত্রে হতো "এক", যা সংখ্যা গণনা করে।
+   - **গণনা বাচক** – গণনাবাচক শব্দ মানে সংখ্যাবাচক শব্দ, তারিখের নাম নয়।
+   - **পূরণ বাচক** – এ ক্ষেত্রে হতো "প্রথম", যা ক্রম বোঝায়, তারিখ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Day | তারিখবাচক |
+   | দিন | তারিখবাচক |
    |---|---|
-   | 1 | পহেলা |
-   | 2 | দোসরা |
-   | 3 | তেসরা |
-   | 4 | চৌঠা |
-   | 5 – 18 | পাঁচই … আঠারোই |
-   | 19 onward | উনিশে, বিশে … |
+   | ১ | পহেলা |
+   | ২ | দোসরা |
+   | ৩ | তেসরা |
+   | ৪ | চৌঠা |
+   | ৫ – ১৮ | পাঁচই … আঠারোই |
+   | ১৯ থেকে | উনিশে, বিশে … |
 
    </blockquote>
    </details>
@@ -544,16 +544,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) তৎসম.** "চন্দ্র" (moon) is a Sanskrit word used in Bengali without any change, so it is a *তৎসম* word.
+   **সঠিক উত্তর: (ক) তৎসম।** "চন্দ্র" একটি সংস্কৃত শব্দ, যা বাংলায় কোনো পরিবর্তন ছাড়াই ব্যবহৃত হয়, তাই এটি একটি *তৎসম* শব্দ।
 
-   "তৎসম" literally means "same as that (Sanskrit)". Such words keep their Sanskrit spelling and form. When the same Sanskrit word changes through Prakrit over time, the new form is called *তদ্ভব* ("born from that"). So "চন্দ্র" is তৎসম, while its everyday form "চাঁদ" is তদ্ভব.
+   "তৎসম"-এর আক্ষরিক অর্থ "তার (সংস্কৃতের) সমান"। এ ধরনের শব্দ সংস্কৃত বানান ও রূপ অবিকৃত রাখে। একই সংস্কৃত শব্দ যখন কালক্রমে প্রাকৃতের মধ্য দিয়ে বদলে যায়, তখন সেই নতুন রূপকে বলা হয় *তদ্ভব* ("তা থেকে জন্ম")। তাই "চন্দ্র" তৎসম, আর এর দৈনন্দিন রূপ "চাঁদ" তদ্ভব।
 
-   Why the other options are wrong:
-   - **তদ্ভব** – the তদ্ভব form is "চাঁদ", not "চন্দ্র".
-   - **দেশি** – দেশি words come from the early local peoples (e.g. "ঢেঁকি", "ডাব").
-   - **বিদেশি** – "চন্দ্র" did not come from a foreign language.
+   বাকি অপশনগুলো কেন ভুল:
+   - **তদ্ভব** – তদ্ভব রূপটি "চাঁদ", "চন্দ্র" নয়।
+   - **দেশি** – দেশি শব্দ আসে আদি স্থানীয় জনগোষ্ঠীর ভাষা থেকে (যেমন "ঢেঁকি", "ডাব")।
+   - **বিদেশি** – "চন্দ্র" কোনো বিদেশি ভাষা থেকে আসেনি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | তৎসম | তদ্ভব |
    |---|---|
@@ -579,19 +579,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) তিন প্রকার.** A *ধাতু* (verb root) in Bengali is of three kinds: *মৌলিক* (basic) ধাতু, *সাধিত* (derived) ধাতু and *সংযোগমূলক* (compound) ধাতু.
+   **সঠিক উত্তর: (ক) তিন প্রকার।** বাংলায় *ধাতু* তিন প্রকার: *মৌলিক* ধাতু, *সাধিত* ধাতু এবং *সংযোগমূলক* ধাতু।
 
-   A *ধাতু* is the core part of a verb that carries its meaning. For example, in "করে", "করছি", "করব" the root is "কর্".
-   - *মৌলিক ধাতু* cannot be broken further: "কর্, পড়্, খা, যা".
-   - *সাধিত ধাতু* is made by adding a suffix ("আ") to a root or noun: "করা" (to make someone do), "ঘুমা" (from "ঘুম").
-   - *সংযোগমূলক ধাতু* is a noun/adjective/অব্যয় joined with a verb like "কর্", "দে", "পা", "হ": "যোগ কর্", "ভয় পা", "জন্ম হ".
+   *ধাতু* হলো ক্রিয়াপদের সেই মূল অংশ, যা তার অর্থ বহন করে। যেমন "করে", "করছি", "করব" — এগুলোর ধাতু "কর্"।
+   - *মৌলিক ধাতু* আর ভাঙা যায় না: "কর্, পড়্, খা, যা"।
+   - *সাধিত ধাতু* তৈরি হয় ধাতু বা বিশেষ্যের সঙ্গে প্রত্যয় ("আ") যোগ করে: "করা" (অন্যকে দিয়ে করানো), "ঘুমা" ("ঘুম" থেকে)।
+   - *সংযোগমূলক ধাতু* হলো বিশেষ্য/বিশেষণ/অব্যয়ের সঙ্গে "কর্", "দে", "পা", "হ"-এর মতো ক্রিয়ার যোগ: "যোগ কর্", "ভয় পা", "জন্ম হ"।
 
-   Why the other options are wrong:
-   - **চার, পাঁচ, দুই প্রকার** – none matches the standard grammar classification of three kinds.
+   বাকি অপশনগুলো কেন ভুল:
+   - **চার, পাঁচ, দুই প্রকার** – প্রমিত ব্যাকরণের তিন প্রকারের শ্রেণিবিভাগের সঙ্গে এগুলোর কোনোটিই মেলে না।
 
-   **Remember for the exam**
-   - সাধিত ধাতু has three sub-kinds: *নাম ধাতু* (from a noun, e.g. "ঘুমা"), *প্রযোজক ধাতু* (causing someone else to act, e.g. "করা", "পড়া") and *কর্মবাচ্যের ধাতু* (root + "আ" used in a passive sense, e.g. "দেখা" in "কাজটা ভালো দেখায় না").
-   - The sign "√" is written before a root: √কৃ, √গম্.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সাধিত ধাতুর তিনটি উপবিভাগ আছে: *নাম ধাতু* (বিশেষ্য থেকে, যেমন "ঘুমা"), *প্রযোজক ধাতু* (অন্যকে দিয়ে কাজ করানো, যেমন "করা", "পড়া") এবং *কর্মবাচ্যের ধাতু* (ধাতু + "আ", কর্মবাচ্যের অর্থে, যেমন "কাজটা ভালো দেখায় না" বাক্যে "দেখা")।
+   - ধাতুর আগে "√" চিহ্ন বসে: √কৃ, √গম্।
 
    </blockquote>
    </details>
@@ -608,22 +608,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) পহেলা.** "পহেলা" is used to name the first day of a month ("পহেলা বৈশাখ"), so it is a *তারিখবাচক* (date-naming) word.
+   **সঠিক উত্তর: (ঘ) পহেলা।** "পহেলা" মাসের প্রথম দিনের নাম বোঝাতে ব্যবহৃত হয় ("পহেলা বৈশাখ"), তাই এটি একটি *তারিখবাচক* শব্দ।
 
-   Bengali has separate word sets for counting, for order and for dates. Only date words are called তারিখবাচক: "পহেলা, দোসরা, তেসরা, চৌঠা, পাঁচই …".
+   বাংলায় গণনা, ক্রম ও তারিখের জন্য আলাদা আলাদা শব্দগুচ্ছ আছে। এর মধ্যে কেবল তারিখের শব্দগুলোকেই তারিখবাচক বলা হয়: "পহেলা, দোসরা, তেসরা, চৌঠা, পাঁচই …"।
 
-   Why the other options are wrong:
-   - **১** – a numeral (digit) written as a sign, not a date word.
-   - **এক** – a *সংখ্যাবাচক* (cardinal) word; it tells how many.
-   - **প্রথম** – a *পূরণবাচক* (ordinal) word; it tells position in order.
+   বাকি অপশনগুলো কেন ভুল:
+   - **১** – এটি চিহ্ন হিসেবে লেখা একটি অঙ্ক, তারিখবাচক শব্দ নয়।
+   - **এক** – একটি *সংখ্যাবাচক* শব্দ; এটি কতগুলো তা বোঝায়।
+   - **প্রথম** – একটি *পূরণবাচক* শব্দ; এটি ক্রমে অবস্থান বোঝায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Kind | Tells | Examples |
+   | প্রকার | যা বোঝায় | উদাহরণ |
    |---|---|---|
-   | সংখ্যাবাচক | how many | এক, দুই, তিন |
-   | পূরণবাচক | position | প্রথম, দ্বিতীয়, তৃতীয় |
-   | তারিখবাচক | day of month | পহেলা, দোসরা, তেসরা, চৌঠা |
+   | সংখ্যাবাচক | কতগুলো | এক, দুই, তিন |
+   | পূরণবাচক | অবস্থান | প্রথম, দ্বিতীয়, তৃতীয় |
+   | তারিখবাচক | মাসের কোন দিন | পহেলা, দোসরা, তেসরা, চৌঠা |
 
    </blockquote>
    </details>
