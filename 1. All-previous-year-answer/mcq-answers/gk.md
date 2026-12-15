@@ -16781,19 +16781,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Coral Sea.** The Great Barrier Reef lies in the Coral Sea, off the coast of Queensland in north-eastern Australia.
+   **সঠিক উত্তর: (a) কোরাল সাগর।** গ্রেট ব্যারিয়ার রিফ অবস্থিত কোরাল সাগরে, উত্তর-পূর্ব অস্ট্রেলিয়ার কুইন্সল্যান্ড উপকূলের অদূরে।
 
-   The Coral Sea is a part of the south-western Pacific Ocean, lying between Australia, Papua New Guinea, the Solomon Islands and Vanuatu. Its warm, clear, shallow waters near the Australian coast are ideal for coral to grow, and that is where the Great Barrier Reef, the largest coral reef system in the world, has formed.
+   কোরাল সাগর দক্ষিণ-পশ্চিম প্রশান্ত মহাসাগরের একটি অংশ, যা অস্ট্রেলিয়া, পাপুয়া নিউগিনি, সলোমন দ্বীপপুঞ্জ ও ভানুয়াতুর মাঝে অবস্থিত। অস্ট্রেলীয় উপকূলের কাছে এর উষ্ণ, স্বচ্ছ ও অগভীর পানি প্রবাল জন্মানোর জন্য আদর্শ, আর সেখানেই গড়ে উঠেছে বিশ্বের বৃহত্তম প্রবালপ্রাচীর ব্যবস্থা গ্রেট ব্যারিয়ার রিফ।
 
-   **Why the other options are wrong:**
-   - **(b) Black Sea** – between south-eastern Europe and Turkey; it has no coral reefs of this kind.
-   - **(c) Aral Sea** – a lake in Central Asia (Kazakhstan–Uzbekistan) that has largely dried up.
-   - **(d) Dead Sea** – a salt lake between Jordan and Israel; it is far too salty for coral.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(b) কৃষ্ণসাগর** – দক্ষিণ-পূর্ব ইউরোপ ও তুরস্কের মাঝে; এখানে এ ধরনের প্রবালপ্রাচীর নেই।
+   - **(c) আরল সাগর** – মধ্য এশিয়ার (কাজাখস্তান-উজবেকিস্তান) একটি হ্রদ, যা অনেকাংশে শুকিয়ে গেছে।
+   - **(d) মৃত সাগর** – জর্ডান ও ইসরায়েলের মাঝে একটি লবণাক্ত হ্রদ; প্রবালের জন্য এর পানি অতিরিক্ত লবণাক্ত।
 
-   **Remember for the exam:**
-   - Great Barrier Reef: **Coral Sea**, off **Queensland, Australia**; largest coral reef system.
-   - It is a **UNESCO World Heritage Site**.
-   - The Aral Sea and the Dead Sea are actually lakes.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গ্রেট ব্যারিয়ার রিফ: **কোরাল সাগর**, **অস্ট্রেলিয়ার কুইন্সল্যান্ড** উপকূলে; বৃহত্তম প্রবালপ্রাচীর ব্যবস্থা।
+   - এটি একটি **ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান**।
+   - আরল সাগর ও মৃত সাগর আসলে হ্রদ।
 
    </blockquote>
    </details>
@@ -16810,22 +16810,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) North America.** Niagara Falls lies on the Niagara River, on the border between the USA (New York state) and Canada (Ontario).
+   **সঠিক উত্তর: (d) উত্তর আমেরিকা।** নায়াগ্রা জলপ্রপাত অবস্থিত নায়াগ্রা নদীতে, যুক্তরাষ্ট্র (নিউইয়র্ক অঙ্গরাজ্য) ও কানাডার (অন্টারিও) সীমান্তে।
 
-   The Niagara River flows from Lake Erie to Lake Ontario, two of the Great Lakes. On the way it drops over a cliff and forms Niagara Falls. It is made of three falls: the Horseshoe Falls (mostly on the Canadian side), the American Falls and the small Bridal Veil Falls. It is not very tall, but a huge volume of water passes over it, and its water is also used to make hydroelectric power.
+   নায়াগ্রা নদী গ্রেট লেকসের দুটি হ্রদ, ইরি হ্রদ থেকে অন্টারিও হ্রদের দিকে বয়ে গেছে। পথে এটি একটি খাড়া পাহাড় বেয়ে নেমে নায়াগ্রা জলপ্রপাত তৈরি করেছে। এটি গঠিত তিনটি প্রপাত নিয়ে: হর্সশু জলপ্রপাত (বেশির ভাগই কানাডার দিকে), আমেরিকান জলপ্রপাত ও ছোট ব্রাইডাল ভেইল জলপ্রপাত। এর উচ্চতা খুব বেশি নয়, কিন্তু এর উপর দিয়ে বিপুল পরিমাণ পানি গড়িয়ে পড়ে, আর এই পানি দিয়ে জলবিদ্যুৎও উৎপাদন করা হয়।
 
-   **Why the other options are wrong:**
-   - **(a) South America** – home to Angel Falls (Venezuela), the highest waterfall, not Niagara.
-   - **(b) Africa** – home to Victoria Falls (Zambia–Zimbabwe).
-   - **(c) Australia** – not home to Niagara Falls.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) দক্ষিণ আমেরিকা** – এখানে আছে সর্বোচ্চ জলপ্রপাত অ্যাঞ্জেল (ভেনেজুয়েলা), নায়াগ্রা নয়।
+   - **(b) আফ্রিকা** – এখানে আছে ভিক্টোরিয়া জলপ্রপাত (জাম্বিয়া-জিম্বাবুয়ে)।
+   - **(c) অস্ট্রেলিয়া** – নায়াগ্রা জলপ্রপাত এখানে নেই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Waterfall | Location |
+   | জলপ্রপাত | অবস্থান |
    |---|---|
-   | Niagara Falls | USA–Canada (North America) |
-   | Angel Falls (highest) | Venezuela (South America) |
-   | Victoria Falls | Zambia–Zimbabwe (Africa) |
+   | নায়াগ্রা জলপ্রপাত | যুক্তরাষ্ট্র-কানাডা (উত্তর আমেরিকা) |
+   | অ্যাঞ্জেল জলপ্রপাত (সর্বোচ্চ) | ভেনেজুয়েলা (দক্ষিণ আমেরিকা) |
+   | ভিক্টোরিয়া জলপ্রপাত | জাম্বিয়া-জিম্বাবুয়ে (আফ্রিকা) |
 
    </blockquote>
    </details>
@@ -16842,22 +16842,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sahara Desert.** The Sahara in North Africa is the largest hot desert in the world, covering about 9 million square kilometres, so it is the biggest desert among the options.
+   **সঠিক উত্তর: (b) সাহারা মরুভূমি।** উত্তর আফ্রিকার সাহারা পৃথিবীর বৃহত্তম উষ্ণ মরুভূমি, আয়তন প্রায় ৯০ লক্ষ বর্গকিলোমিটার, তাই অপশনগুলোর মধ্যে এটিই বৃহত্তম মরুভূমি।
 
-   A *desert* is any area that gets very little rain, whether it is hot or cold. The Sahara stretches across North Africa from the Atlantic Ocean to the Red Sea and covers parts of many countries, such as Algeria, Libya, Egypt, Mali and Niger. It is almost as large as China or the USA.
+   *মরুভূমি* হলো এমন যেকোনো এলাকা, যেখানে বৃষ্টিপাত অত্যন্ত কম, তা উষ্ণ হোক বা শীতল। সাহারা উত্তর আফ্রিকাজুড়ে আটলান্টিক মহাসাগর থেকে লোহিত সাগর পর্যন্ত বিস্তৃত এবং আলজেরিয়া, লিবিয়া, মিশর, মালি ও নাইজারের মতো বহু দেশের অংশজুড়ে ছড়িয়ে আছে। এটি আয়তনে প্রায় চীন বা যুক্তরাষ্ট্রের সমান।
 
-   Note: if cold deserts are counted too, Antarctica is the largest desert of all, since it gets very little precipitation. Antarctica is not an option here, and exams usually mean the Sahara when they say "biggest desert".
+   লক্ষণীয়: শীতল মরুভূমিও গণনায় আনলে সবচেয়ে বড় মরুভূমি অ্যান্টার্কটিকা, কারণ সেখানে বৃষ্টিপাত অত্যন্ত কম। এখানে অ্যান্টার্কটিকা অপশনে নেই, আর পরীক্ষায় “বৃহত্তম মরুভূমি” বললে সাধারণত সাহারাকেই বোঝানো হয়।
 
-   **Why the other options are wrong:**
-   - **(a) Great Victoria Desert** – the largest desert in Australia, but much smaller than the Sahara.
-   - **(c) Kalahari Desert** – in southern Africa (Botswana, Namibia, South Africa), also much smaller.
-   - **(d) Tabernas Desert** – a small desert in southern Spain, one of the few in Europe.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) গ্রেট ভিক্টোরিয়া মরুভূমি** – অস্ট্রেলিয়ার বৃহত্তম মরুভূমি, তবে সাহারার চেয়ে অনেক ছোট।
+   - **(c) কালাহারি মরুভূমি** – দক্ষিণ আফ্রিকার (বতসোয়ানা, নামিবিয়া, দক্ষিণ আফ্রিকা), এটিও অনেক ছোট।
+   - **(d) তাবেরনাস মরুভূমি** – দক্ষিণ স্পেনের ছোট একটি মরুভূমি, ইউরোপের গুটিকয়েকের একটি।
 
-   **Remember for the exam:**
-   - Largest hot desert: **Sahara** (Africa).
-   - Largest desert overall (cold): **Antarctica**.
-   - Largest desert in Asia: **Gobi**; in Australia: **Great Victoria**.
-   - Thar Desert lies on the India–Pakistan border.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বৃহত্তম উষ্ণ মরুভূমি: **সাহারা** (আফ্রিকা)।
+   - সব মিলিয়ে বৃহত্তম মরুভূমি (শীতল): **অ্যান্টার্কটিকা**।
+   - এশিয়ার বৃহত্তম মরুভূমি: **গোবি**; অস্ট্রেলিয়ার: **গ্রেট ভিক্টোরিয়া**।
+   - থর মরুভূমি ভারত-পাকিস্তান সীমান্তে অবস্থিত।
 
    </blockquote>
    </details>
@@ -16874,26 +16874,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Paris.** Paris is the answer given in exam books, because the French capital is famous worldwide as a centre of art, fashion, museums and culture.
+   **সঠিক উত্তর: (b) প্যারিস।** পরীক্ষার বইয়ে এই উত্তরটিই দেওয়া হয়, কারণ ফ্রান্সের রাজধানী শিল্প, ফ্যাশন, জাদুঘর ও সংস্কৃতির কেন্দ্র হিসেবে বিশ্বজুড়ে বিখ্যাত।
 
-   Paris is home to the Louvre (the world's most-visited art museum), the Eiffel Tower and many famous theatres and galleries. Its best-known nicknames are the **City of Light** and the **City of Love**. Because of its long role in art, literature and fashion, it is often called the world's cultural capital.
+   প্যারিসেই আছে ল্যুভর (বিশ্বের সবচেয়ে বেশি দর্শনার্থীর শিল্প জাদুঘর), আইফেল টাওয়ার এবং বহু বিখ্যাত নাট্যশালা ও চিত্রশালা। এর সবচেয়ে পরিচিত ডাকনাম **আলোর শহর** ও **প্রেমের শহর**। শিল্প, সাহিত্য ও ফ্যাশনে দীর্ঘদিনের ভূমিকার কারণে একে প্রায়ই বিশ্বের সাংস্কৃতিক রাজধানী বলা হয়।
 
-   Note on ambiguity: "City of Culture" is not a fixed, official nickname of any one city. Athens was the first city to hold the official European Union title "European City of Culture", in 1985, and Paris held the same title in 1989. Exam guides for this question give Paris, so the given key is kept.
+   অস্পষ্টতা নিয়ে একটি কথা: “সংস্কৃতির শহর” কোনো একটি শহরের নির্দিষ্ট, আনুষ্ঠানিক ডাকনাম নয়। ইউরোপীয় ইউনিয়নের আনুষ্ঠানিক খেতাব “ইউরোপিয়ান সিটি অব কালচার” প্রথম পায় এথেন্স, ১৯৮৫ সালে, আর প্যারিস একই খেতাব পায় ১৯৮৯ সালে। এই প্রশ্নের জন্য পরীক্ষার গাইডগুলো প্যারিসকেই উত্তর দেয়, তাই প্রদত্ত উত্তরটিই রাখা হলো।
 
-   **Why the other options are wrong:**
-   - **(a) Rome** – called the **Eternal City** and the City of Seven Hills.
-   - **(c) Athens** – called the **City of the Violet Crown**; it is the birthplace of democracy.
-   - **(d) London** – nicknamed "The Big Smoke"; its financial district is "The Square Mile".
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) রোম** – একে বলা হয় **চিরন্তন নগরী** ও সাত পাহাড়ের শহর।
+   - **(c) এথেন্স** – একে বলা হয় **ভায়োলেট মুকুটের শহর**; এটি গণতন্ত্রের জন্মস্থান।
+   - **(d) লন্ডন** – ডাকনাম “দ্য বিগ স্মোক”; এর আর্থিক এলাকাটি “দ্য স্কয়ার মাইল”।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | City | Nickname |
+   | শহর | ডাকনাম |
    |---|---|
-   | Paris | City of Light, City of Love |
-   | Rome | Eternal City, City of Seven Hills |
-   | Athens | City of the Violet Crown |
-   | San Francisco | City of the Golden Gate |
-   | Dhaka | City of Mosques |
+   | প্যারিস | আলোর শহর, প্রেমের শহর |
+   | রোম | চিরন্তন নগরী, সাত পাহাড়ের শহর |
+   | এথেন্স | ভায়োলেট মুকুটের শহর |
+   | সান ফ্রান্সিসকো | গোল্ডেন গেটের শহর |
+   | ঢাকা | মসজিদের শহর |
 
    </blockquote>
    </details>
@@ -16910,26 +16910,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 23 September ("২৩ সেপ্টেম্বর").** On the September equinox the sun is directly over the equator, so day and night are about equal (12 hours each) everywhere on earth.
+   **সঠিক উত্তর: (d) ২৩ সেপ্টেম্বর।** সেপ্টেম্বরের বিষুবে সূর্য ঠিক নিরক্ষরেখার উপরে থাকে, তাই পৃথিবীর সর্বত্রই দিন ও রাত প্রায় সমান হয় (প্রতিটি ১২ ঘণ্টা)।
 
-   An *equinox* (from Latin, "equal night") is a day when the sun is straight above the equator at noon. On that day the line between the lit half and the dark half of the earth passes through both poles, so every place gets about 12 hours of daylight and 12 hours of darkness. This happens twice a year: around **21 March** (exam books give 21 March; astronomers say 20 or 21 March) and around **23 September** (22 or 23 September). Strictly, daylight is a few minutes longer than night because of the way the air bends sunlight, but for exams we say they are equal.
+   *বিষুব* (ল্যাটিন শব্দ থেকে, অর্থ “সমান রাত”) হলো সেই দিন, যেদিন দুপুরে সূর্য ঠিক নিরক্ষরেখার উপরে থাকে। সেদিন পৃথিবীর আলোকিত ও অন্ধকার অর্ধের মধ্যবর্তী রেখাটি দুই মেরুর ভেতর দিয়েই যায়, তাই প্রতিটি স্থানই প্রায় ১২ ঘণ্টা দিনের আলো ও ১২ ঘণ্টা অন্ধকার পায়। এটি বছরে দুবার ঘটে: প্রায় **২১ মার্চ** (পরীক্ষার বইয়ে ২১ মার্চ; জ্যোতির্বিজ্ঞানীরা বলেন ২০ বা ২১ মার্চ) এবং প্রায় **২৩ সেপ্টেম্বর** (২২ বা ২৩ সেপ্টেম্বর)। কঠোরভাবে বললে, বাতাস সূর্যরশ্মি বাঁকিয়ে দেওয়ার কারণে দিনের আলো রাতের চেয়ে কয়েক মিনিট বেশি থাকে, তবে পরীক্ষার জন্য আমরা এদের সমানই ধরি।
 
-   ![Diagram of the earth's orbit around the sun showing the March equinox, June solstice, September equinox and December solstice positions](images/gk-equinox-solstice-earth-orbit.png)
-   *Figure: Earth's orbit with the two equinoxes and two solstices. Source: Wikimedia Commons (CC0).*
+   ![সূর্যকে ঘিরে পৃথিবীর কক্ষপথের চিত্র, যেখানে মার্চের বিষুব, জুনের অয়নান্ত, সেপ্টেম্বরের বিষুব ও ডিসেম্বরের অয়নান্তের অবস্থান দেখানো হয়েছে](images/gk-equinox-solstice-earth-orbit.png)
+   *চিত্র: পৃথিবীর কক্ষপথে দুটি বিষুব ও দুটি অয়নান্ত। সূত্র: Wikimedia Commons (CC0).*
 
-   **Why the other options are wrong:**
-   - **(a) 21 December** – the December solstice: shortest day in the Northern Hemisphere.
-   - **(b) 22 March** – the March equinox falls on about 20–21 March, not 22 March, so 23 September is the safer, correct choice.
-   - **(c) 23 June** – near the June solstice (about 21 June): longest day in the Northern Hemisphere.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) ২১ ডিসেম্বর** – ডিসেম্বরের অয়নান্ত: উত্তর গোলার্ধে ক্ষুদ্রতম দিন।
+   - **(b) ২২ মার্চ** – মার্চের বিষুব হয় প্রায় ২০-২১ মার্চ, ২২ মার্চ নয়, তাই ২৩ সেপ্টেম্বরই নিরাপদ ও সঠিক উত্তর।
+   - **(c) ২৩ জুন** – জুনের অয়নান্তের (প্রায় ২১ জুন) কাছাকাছি: উত্তর গোলার্ধে দীর্ঘতম দিন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Date | Event | Sun overhead at |
+   | তারিখ | ঘটনা | সূর্য লম্বভাবে থাকে |
    |---|---|---|
-   | About 21 March | March (spring) equinox – day = night | Equator |
-   | About 21 June | June solstice – longest day in the north | Tropic of Cancer |
-   | About 23 September | September (autumn) equinox – day = night | Equator |
-   | About 22 December | December solstice – shortest day in the north | Tropic of Capricorn |
+   | প্রায় ২১ মার্চ | মার্চের (বসন্ত) বিষুব – দিন = রাত | নিরক্ষরেখায় |
+   | প্রায় ২১ জুন | জুনের অয়নান্ত – উত্তরে দীর্ঘতম দিন | কর্কটক্রান্তিতে |
+   | প্রায় ২৩ সেপ্টেম্বর | সেপ্টেম্বরের (শরৎ) বিষুব – দিন = রাত | নিরক্ষরেখায় |
+   | প্রায় ২২ ডিসেম্বর | ডিসেম্বরের অয়নান্ত – উত্তরে ক্ষুদ্রতম দিন | মকরক্রান্তিতে |
 
    </blockquote>
    </details>
@@ -16946,24 +16946,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) San Francisco.** San Francisco in California, USA, is called the City of the Golden Gate after the Golden Gate strait and the famous Golden Gate Bridge that crosses it.
+   **সঠিক উত্তর: (a) সান ফ্রান্সিসকো।** যুক্তরাষ্ট্রের ক্যালিফোর্নিয়ার সান ফ্রান্সিসকোকে বলা হয় গোল্ডেন গেটের শহর, গোল্ডেন গেট প্রণালি ও তার উপরের বিখ্যাত গোল্ডেন গেট সেতুর নামে।
 
-   The *Golden Gate* is the narrow strait that joins San Francisco Bay to the Pacific Ocean. The Golden Gate Bridge, a red-orange suspension bridge across this strait, opened in 1937 and is one of the best-known symbols of the USA. Because the city sits right at this "gate", it got the nickname City of the Golden Gate.
+   *গোল্ডেন গেট* হলো সেই সরু প্রণালি, যা সান ফ্রান্সিসকো উপসাগরকে প্রশান্ত মহাসাগরের সঙ্গে যুক্ত করেছে। এই প্রণালির উপর নির্মিত লাল-কমলা রঙের ঝুলন্ত সেতু গোল্ডেন গেট ব্রিজ চালু হয় ১৯৩৭ সালে এবং এটি যুক্তরাষ্ট্রের সবচেয়ে পরিচিত প্রতীকগুলোর একটি। শহরটি ঠিক এই “গেটের” মুখে অবস্থিত বলেই এর ডাকনাম হয়েছে গোল্ডেন গেটের শহর।
 
-   **Why the other options are wrong:**
-   - **(b) London** – known as "The Big Smoke"; its famous bridge is Tower Bridge.
-   - **(c) Paris** – known as the City of Light.
-   - **(d) New York** – known as the **Big Apple** and "the city that never sleeps".
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(b) লন্ডন** – পরিচিত “দ্য বিগ স্মোক” নামে; এর বিখ্যাত সেতু টাওয়ার ব্রিজ।
+   - **(c) প্যারিস** – পরিচিত আলোর শহর নামে।
+   - **(d) নিউইয়র্ক** – পরিচিত **বিগ অ্যাপল** ও “যে শহর কখনো ঘুমায় না” নামে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | City | Nickname |
+   | শহর | ডাকনাম |
    |---|---|
-   | San Francisco | City of the Golden Gate |
-   | New York | Big Apple |
-   | Paris | City of Light |
-   | Rome | Eternal City |
-   | Venice | Queen of the Adriatic |
+   | সান ফ্রান্সিসকো | গোল্ডেন গেটের শহর |
+   | নিউইয়র্ক | বিগ অ্যাপল |
+   | প্যারিস | আলোর শহর |
+   | রোম | চিরন্তন নগরী |
+   | ভেনিস | অ্যাড্রিয়াটিকের রানি |
 
    </blockquote>
    </details>
