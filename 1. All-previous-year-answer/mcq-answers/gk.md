@@ -4645,20 +4645,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Shah Md. Imdadul Haque.** At the time of this 2022 exam, Shah Md. Imdadul Haque was the Chairman of BCIC (Bangladesh Chemical Industries Corporation).
+   **সঠিক উত্তর: (ক) শাহ মো. ইমদাদুল হক।** ২০২২ সালের এই পরীক্ষার সময় বিসিআইসির (বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ করপোরেশন) চেয়ারম্যান ছিলেন শাহ মো. ইমদাদুল হক।
 
-   BCIC is a state-owned corporation under the **Ministry of Industries**. Its chairman is a senior government officer posted by the government, so the name changes from time to time. Shah Md. Imdadul Haque, an Additional Secretary who was then serving in the Ministry of Fisheries and Livestock, took office as BCIC chairman at the end of **June 2021**. He held the post during 2022, when this exam was held. Because the post rotates, always answer such "who is the chairman" questions as of the exam date.
+   বিসিআইসি **শিল্প মন্ত্রণালয়ের** অধীন একটি রাষ্ট্রায়ত্ত করপোরেশন। এর চেয়ারম্যান হন সরকার কর্তৃক পদায়িত একজন জ্যেষ্ঠ সরকারি কর্মকর্তা, তাই নামটি সময়ে সময়ে বদলায়। মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয়ে কর্মরত অতিরিক্ত সচিব শাহ মো. ইমদাদুল হক **২০২১ সালের জুনের শেষে** বিসিআইসির চেয়ারম্যান হিসেবে যোগ দেন। ২০২২ সালে, অর্থাৎ এই পরীক্ষার সময়ও তিনি ওই পদে ছিলেন। পদটি যেহেতু বদলায়, তাই ‘কে চেয়ারম্যান’ ধরনের প্রশ্নে সব সময় পরীক্ষার তারিখ অনুযায়ী উত্তর দিতে হবে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(খ) Mrs. Jasmin Nahar, (গ) Kazi Mohammad Saiful Islam, (ঘ) Mr. Mohammada Shaheen Kamal:** None of them was BCIC chairman in 2022. They are distractors.
+   - **(খ) মিসেস জেসমিন নাহার, (গ) কাজী মোহাম্মদ সাইফুল ইসলাম, (ঘ) জনাব মোহাম্মদ শাহীন কামাল:** ২০২২ সালে এঁদের কেউই বিসিআইসির চেয়ারম্যান ছিলেন না। এগুলো বিভ্রান্তিকর অপশন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - BCIC: established **1 July 1976**; head office at BCIC Bhaban, Motijheel, Dhaka.
-   - Controlling ministry: **Ministry of Industries**.
-   - Main products: urea and other fertilisers, paper, cement, glass, sanitaryware.
-   - Other corporations under the same ministry: **BSFIC** (sugar and food), **BSEC** (steel and engineering).
+   - বিসিআইসি: প্রতিষ্ঠা **১ জুলাই ১৯৭৬**; প্রধান কার্যালয় বিসিআইসি ভবন, মতিঝিল, ঢাকা।
+   - নিয়ন্ত্রণকারী মন্ত্রণালয়: **শিল্প মন্ত্রণালয়**।
+   - প্রধান পণ্য: ইউরিয়াসহ অন্যান্য সার, কাগজ, সিমেন্ট, কাচ, স্যানিটারিওয়্যার।
+   - একই মন্ত্রণালয়ের অধীন অন্যান্য করপোরেশন: **বিএসএফআইসি** (চিনি ও খাদ্য), **বিএসইসি** (ইস্পাত ও প্রকৌশল)।
 
    </blockquote>
    </details>
@@ -4675,27 +4675,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1st July, 1976.** BCIC (Bangladesh Chemical Industries Corporation) was established on **1 July 1976** by a Presidential Order.
+   **সঠিক উত্তর: (গ) ১ জুলাই, ১৯৭৬।** রাষ্ট্রপতির আদেশে বিসিআইসি (বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ করপোরেশন) প্রতিষ্ঠিত হয় **১৯৭৬ সালের ১ জুলাই**।
 
-   BCIC was formed by **merging three older state corporations**:
+   বিসিআইসি গঠিত হয় **তিনটি পুরোনো রাষ্ট্রায়ত্ত করপোরেশন একীভূত করে**:
 
-   - Bangladesh Chemical and Pharmaceuticals Corporation,
-   - Bangladesh Paper and Board Corporation, and
-   - Bangladesh Tanneries Corporation.
+   - বাংলাদেশ কেমিক্যাল অ্যান্ড ফার্মাসিউটিক্যালস করপোরেশন,
+   - বাংলাদেশ পেপার অ্যান্ড বোর্ড করপোরেশন, এবং
+   - বাংলাদেশ ট্যানারিজ করপোরেশন।
 
-   The aim was to run the big state-owned chemical industries (fertiliser, paper, cement, glass and others) under one body. These factories had been nationalised after independence in 1972. BCIC is fully owned by the government and works under the Ministry of Industries.
+   উদ্দেশ্য ছিল রাষ্ট্রায়ত্ত বড় রাসায়নিক শিল্পগুলোকে (সার, কাগজ, সিমেন্ট, কাচ প্রভৃতি) একটি সংস্থার অধীনে পরিচালনা করা। স্বাধীনতার পর ১৯৭২ সালে এসব কারখানা জাতীয়করণ করা হয়েছিল। বিসিআইসি পুরোপুরি সরকারি মালিকানাধীন এবং শিল্প মন্ত্রণালয়ের অধীনে কাজ করে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) 1st January, 1973 and (খ) 1st January, 1976:** Wrong month; BCIC began in July.
-   - **(ঘ) 1st July, 1973:** Right day and month, but the year is wrong. In 1973 the three separate corporations still existed; they were merged in 1976.
+   - **(ক) ১ জানুয়ারি, ১৯৭৩ ও (খ) ১ জানুয়ারি, ১৯৭৬:** মাস ভুল; বিসিআইসির যাত্রা শুরু জুলাইয়ে।
+   - **(ঘ) ১ জুলাই, ১৯৭৩:** দিন ও মাস ঠিক, কিন্তু সাল ভুল। ১৯৭৩ সালে তিনটি করপোরেশন আলাদাভাবেই ছিল; একীভূত হয় ১৯৭৬ সালে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Established: **1 July 1976**, by Presidential Order.
-   - At the start it had **88** industrial units.
-   - Today: about **18** enterprises under its control (11 running), including **7 fertiliser factories** (5 urea, 1 DAP, 1 TSP).
-   - Ministry: **Industries**; head office: BCIC Bhaban, Motijheel.
+   - প্রতিষ্ঠা: **১ জুলাই ১৯৭৬**, রাষ্ট্রপতির আদেশে।
+   - শুরুতে এর অধীনে ছিল **৮৮**টি শিল্প ইউনিট।
+   - বর্তমানে: এর নিয়ন্ত্রণে প্রায় **১৮**টি প্রতিষ্ঠান (চালু ১১টি), যার মধ্যে **৭টি সার কারখানা** (৫টি ইউরিয়া, ১টি ডিএপি, ১টি টিএসপি)।
+   - মন্ত্রণালয়: **শিল্প**; প্রধান কার্যালয়: বিসিআইসি ভবন, মতিঝিল।
 
    </blockquote>
    </details>
@@ -4712,25 +4712,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer as keyed: (ঘ) none of a, b and c.** Around the time of this 2022 exam, BCIC's own profile said it ran **13** large and medium industrial enterprises, which matches none of 11, 17 or 23.
+   **উত্তরপত্র অনুযায়ী উত্তর: (ঘ) ক, খ ও গ-এর কোনোটিই নয়।** ২০২২ সালের এই পরীক্ষার সময়কার বিসিআইসির নিজস্ব প্রোফাইলে বলা ছিল, তারা **১৩**টি বড় ও মাঝারি শিল্পপ্রতিষ্ঠান পরিচালনা করে, যা ১১, ১৭ বা ২৩— কোনোটির সঙ্গেই মেলে না।
 
-   BCIC (Bangladesh Chemical Industries Corporation) is a state corporation that owns and manages chemical-sector factories. Its count of enterprises has changed many times, because old factories closed, merged or were sold and new ones were added. BCIC's profile (as copied by the Metropolitan Chamber of Commerce) says it manages **13 large and medium-size enterprises** and also has shares in **10 joint-venture** companies. Since 13 is not among (a), (b) or (c), the keyed answer is (d).
+   বিসিআইসি (বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ করপোরেশন) একটি রাষ্ট্রায়ত্ত করপোরেশন, যা রাসায়নিক খাতের কারখানাগুলোর মালিকানা ও ব্যবস্থাপনা দেখে। এর প্রতিষ্ঠানসংখ্যা বহুবার বদলেছে, কারণ পুরোনো কারখানা বন্ধ হয়েছে, একীভূত হয়েছে বা বিক্রি হয়েছে, আর নতুন কারখানা যুক্ত হয়েছে। বিসিআইসির প্রোফাইলে (যা মেট্রোপলিটন চেম্বার অব কমার্সও উদ্ধৃত করেছে) বলা আছে, তারা **১৩টি বড় ও মাঝারি প্রতিষ্ঠান** পরিচালনা করে এবং **১০টি যৌথ উদ্যোগের** কোম্পানিতে তাদের শেয়ারও রয়েছে। যেহেতু ১৩ সংখ্যাটি (ক), (খ) বা (গ)-তে নেই, তাই উত্তরপত্রের উত্তর (ঘ)।
 
-   Be careful: the count keeps changing. A 2025 Prothom Alo report says BCIC now controls **18** factories, of which **11** are running and 7 are closed. With that newer data, 11 (option a) would fit "running enterprises". For a 2022 exam, the key (d) follows BCIC's figure of 13.
+   সতর্ক থাকুন: সংখ্যাটি বদলাতেই থাকে। ২০২৫ সালের প্রথম আলোর এক প্রতিবেদনে বলা হয়েছে, বিসিআইসির নিয়ন্ত্রণে এখন **১৮**টি কারখানা, যার **১১**টি চালু ও ৭টি বন্ধ। সেই নতুন তথ্যে ১১ (অপশন ক) ‘চালু প্রতিষ্ঠান’-এর সঙ্গে মিলে যেত। ২০২২ সালের পরীক্ষার জন্য উত্তরপত্রের (ঘ) অনুসরণ করে বিসিআইসির ১৩ সংখ্যাটিই।
 
-   Why the other options are wrong (for the 2022 data):
+   বাকি অপশনগুলো কেন ভুল (২০২২ সালের তথ্যে):
 
-   - **(a) 11:** Matches only the later count of running units, not BCIC's 2022 figure.
-   - **(b) 17, (c) 23:** Do not match any reported BCIC figure.
+   - **(ক) ১১:** এটি কেবল পরবর্তী সময়ের চালু ইউনিটের সংখ্যার সঙ্গে মেলে, ২০২২ সালের বিসিআইসির সংখ্যার সঙ্গে নয়।
+   - **(খ) ১৭, (গ) ২৩:** বিসিআইসির প্রকাশিত কোনো সংখ্যার সঙ্গেই মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | BCIC fact | Figure |
+   | বিসিআইসি সংক্রান্ত তথ্য | সংখ্যা |
    |---|---|
-   | Founded | 1 July 1976 |
-   | Units at founding | 88 |
-   | Enterprises (BCIC profile) | 13 + 10 joint ventures |
-   | Fertiliser factories | 7 (5 urea, 1 DAP, 1 TSP) |
+   | প্রতিষ্ঠা | ১ জুলাই ১৯৭৬ |
+   | প্রতিষ্ঠাকালে ইউনিট | ৮৮ |
+   | প্রতিষ্ঠান (বিসিআইসি প্রোফাইল) | ১৩ + ১০টি যৌথ উদ্যোগ |
+   | সার কারখানা | ৭ (৫ ইউরিয়া, ১ ডিএপি, ১ টিএসপি) |
 
    </blockquote>
    </details>
@@ -4747,22 +4747,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 88.** When BCIC was founded in 1976, it started with **88** industrial enterprises under its control.
+   **সঠিক উত্তর: (গ) ৮৮।** ১৯৭৬ সালে প্রতিষ্ঠার সময় বিসিআইসির নিয়ন্ত্রণে ছিল **৮৮**টি শিল্পপ্রতিষ্ঠান।
 
-   BCIC (Bangladesh Chemical Industries Corporation) was formed on 1 July 1976 by merging three state corporations (fertiliser-chemical-pharmaceutical, paper and board, and tanneries). All the nationalised factories of these three bodies came under BCIC, which gave it 88 units at the start. Over the years many units were closed, merged, sold to private owners or handed over to other bodies. An October 2024 Prothom Alo report says BCIC now has only **18** factories under its control, of which 11 are running.
+   বিসিআইসি (বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ করপোরেশন) গঠিত হয় ১৯৭৬ সালের ১ জুলাই, তিনটি রাষ্ট্রায়ত্ত করপোরেশন (সার-রাসায়নিক-ওষুধ, কাগজ ও বোর্ড, এবং ট্যানারি) একীভূত করে। এই তিন সংস্থার জাতীয়করণকৃত সব কারখানা বিসিআইসির অধীনে আসে, ফলে শুরুতেই এর ইউনিট দাঁড়ায় ৮৮টি। বছরের পর বছরে অনেক ইউনিট বন্ধ হয়েছে, একীভূত হয়েছে, বেসরকারি মালিকের কাছে বিক্রি হয়েছে বা অন্য সংস্থার কাছে হস্তান্তর হয়েছে। ২০২৪ সালের অক্টোবরের প্রথম আলোর এক প্রতিবেদন বলছে, বিসিআইসির নিয়ন্ত্রণে এখন মাত্র **১৮**টি কারখানা, যার ১১টি চালু।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) 100:** Too high; not the founding count.
-   - **(খ) 92:** Not the figure reported for 1976.
-   - **(ঘ) 8:** Far too low; this is closer to the number of fertiliser units it runs today.
+   - **(ক) ১০০:** বেশি; এটি প্রতিষ্ঠাকালীন সংখ্যা নয়।
+   - **(খ) ৯২:** ১৯৭৬ সালের জন্য এই সংখ্যা উল্লেখ করা হয়নি।
+   - **(ঘ) ৮:** অনেক কম; এটি বরং বর্তমানে পরিচালিত সার ইউনিটের সংখ্যার কাছাকাছি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - BCIC founded: **1 July 1976**, by Presidential Order.
-   - Units at founding: **88**; now about **18** (11 running).
-   - Fertiliser factories: **7** (5 urea, 1 DAP, 1 TSP).
-   - BCIC has posted losses in most years since the 1990s, mainly because of gas shortages and old machinery.
+   - বিসিআইসি প্রতিষ্ঠা: **১ জুলাই ১৯৭৬**, রাষ্ট্রপতির আদেশে।
+   - প্রতিষ্ঠাকালে ইউনিট: **৮৮**; বর্তমানে প্রায় **১৮** (চালু ১১)।
+   - সার কারখানা: **৭** (৫ ইউরিয়া, ১ ডিএপি, ১ টিএসপি)।
+   - নব্বইয়ের দশক থেকে বিসিআইসি বেশির ভাগ বছরেই লোকসান দিয়েছে, যার মূল কারণ গ্যাস–সংকট ও পুরোনো যন্ত্রপাতি।
 
    </blockquote>
    </details>
@@ -4779,29 +4779,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 5.** BCIC runs **5 urea fertiliser factories**, and this is the number the question expects.
+   **সঠিক উত্তর: (গ) ৫।** বিসিআইসি **৫টি ইউরিয়া সার কারখানা** পরিচালনা করে, আর প্রশ্নে এই সংখ্যাটিই প্রত্যাশিত।
 
-   BCIC's main business is making fertiliser, especially *urea*, a nitrogen fertiliser made from natural gas. Its five urea factories are:
+   বিসিআইসির মূল ব্যবসা সার উৎপাদন, বিশেষত *ইউরিয়া*, যা প্রাকৃতিক গ্যাস থেকে তৈরি নাইট্রোজেনঘটিত সার। এর পাঁচটি ইউরিয়া কারখানা হলো:
 
-   - **Shahjalal Fertilizer** (Fenchuganj, Sylhet), the largest,
-   - **Jamuna Fertilizer** (Tarakandi, Jamalpur),
-   - **Chittagong Urea Fertilizer (CUFL)** (Chattogram),
-   - **Ashuganj Fertilizer and Chemical** (Brahmanbaria),
-   - **Ghorasal–Polash Urea Fertilizer** (Narsingdi).
+   - **শাহজালাল ফার্টিলাইজার** (ফেঞ্চুগঞ্জ, সিলেট), সবচেয়ে বড়,
+   - **যমুনা ফার্টিলাইজার** (তারাকান্দি, জামালপুর),
+   - **চিটাগাং ইউরিয়া ফার্টিলাইজার (সিইউএফএল)** (চট্টগ্রাম),
+   - **আশুগঞ্জ ফার্টিলাইজার অ্যান্ড কেমিক্যাল** (ব্রাহ্মণবাড়িয়া),
+   - **ঘোড়াশাল–পলাশ ইউরিয়া ফার্টিলাইজার** (নরসিংদী)।
 
-   BCIC also has two **non-urea** fertiliser units: the **TSP Complex** and the **DAP Fertilizer Company**, both in Chattogram. So if you count every fertiliser unit, the total is 7. That number is not an option, so the question means urea factories, and the answer is 5.
+   বিসিআইসির **ইউরিয়া ছাড়াও** দুটি সার ইউনিট আছে: **টিএসপি কমপ্লেক্স** ও **ডিএপি ফার্টিলাইজার কোম্পানি**, দুটিই চট্টগ্রামে। অর্থাৎ সব সার ইউনিট গুনলে মোট ৭টি। সেই সংখ্যাটি অপশনে নেই, তাই প্রশ্নে ইউরিয়া কারখানাই বোঝানো হয়েছে, আর উত্তর ৫।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) 3:** Too few.
-   - **(খ) 8, (ঘ) 10:** Too many; BCIC has neither 8 nor 10 fertiliser units.
+   - **(ক) ৩:** খুব কম।
+   - **(খ) ৮, (ঘ) ১০:** বেশি; বিসিআইসির সার ইউনিট ৮টিও নয়, ১০টিও নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Urea is made from **natural gas**; gas shortages often shut these plants.
-   - Largest urea factory: **Shahjalal Fertilizer**, Sylhet.
-   - Total BCIC fertiliser units: **7** (5 urea + TSP + DAP).
-   - Joint-venture urea plant with foreign partners: **KAFCO** (Karnaphuli Fertilizer Company), Chattogram.
+   - ইউরিয়া তৈরি হয় **প্রাকৃতিক গ্যাস** থেকে; গ্যাস–সংকটে এসব কারখানা প্রায়ই বন্ধ থাকে।
+   - বৃহত্তম ইউরিয়া কারখানা: **শাহজালাল ফার্টিলাইজার**, সিলেট।
+   - বিসিআইসির মোট সার ইউনিট: **৭** (৫ ইউরিয়া + টিএসপি + ডিএপি)।
+   - বিদেশি অংশীদারদের সঙ্গে যৌথ উদ্যোগের ইউরিয়া কারখানা: **কাফকো** (কর্ণফুলী ফার্টিলাইজার কোম্পানি), চট্টগ্রাম।
 
    </blockquote>
    </details>
@@ -4818,19 +4818,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer as keyed: (ঘ) 7.** The question bank says BCIC's board of directors has **7** members: the chairman and the directors who head its main divisions.
+   **উত্তরপত্র অনুযায়ী উত্তর: (ঘ) ৭।** প্রশ্নব্যাংক অনুযায়ী বিসিআইসির পরিচালনা পর্ষদে সদস্য **৭** জন: চেয়ারম্যান এবং এর প্রধান বিভাগগুলোর দায়িত্বে থাকা পরিচালকেরা।
 
-   A *board of directors* is the top decision-making group of a corporation. In a state corporation like BCIC (Bangladesh Chemical Industries Corporation), the government appoints a **chairman** and several full-time **directors**. Each director looks after one area, such as finance, commerce, production or technical work. The board makes policy, approves budgets and oversees all BCIC factories, under the Ministry of Industries.
+   *পরিচালনা পর্ষদ* হলো কোনো করপোরেশনের সর্বোচ্চ সিদ্ধান্তগ্রহণকারী দল। বিসিআইসির (বাংলাদেশ কেমিক্যাল ইন্ডাস্ট্রিজ করপোরেশন) মতো রাষ্ট্রায়ত্ত করপোরেশনে সরকার একজন **চেয়ারম্যান** ও কয়েকজন পূর্ণকালীন **পরিচালক** নিয়োগ দেয়। প্রত্যেক পরিচালক একটি করে ক্ষেত্র দেখেন, যেমন অর্থ, বাণিজ্য, উৎপাদন বা কারিগরি বিষয়। শিল্প মন্ত্রণালয়ের অধীনে এই পর্ষদই নীতি নির্ধারণ করে, বাজেট অনুমোদন দেয় এবং বিসিআইসির সব কারখানা তদারক করে।
 
-   Why the other options are wrong (according to the key):
+   বাকি অপশনগুলো কেন ভুল (উত্তরপত্র অনুযায়ী):
 
-   - **(ক) 5, (খ) 6, (গ) 8:** Do not match the board size given in the source the key comes from.
+   - **(ক) ৫, (খ) ৬, (গ) ৮:** উত্তরপত্র যে উৎস থেকে এসেছে, সেখানে উল্লিখিত পর্ষদের আকারের সঙ্গে এগুলো মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Founded **1 July 1976**; 88 units at the start.
-   - Controlling ministry: **Ministry of Industries**.
-   - Each BCIC factory is run as a company with its own managing director, under the BCIC board.
+   - প্রতিষ্ঠা **১ জুলাই ১৯৭৬**; শুরুতে ৮৮টি ইউনিট।
+   - নিয়ন্ত্রণকারী মন্ত্রণালয়: **শিল্প মন্ত্রণালয়**।
+   - বিসিআইসির প্রতিটি কারখানা নিজস্ব ব্যবস্থাপনা পরিচালকসহ একটি কোম্পানি হিসেবে চলে, বিসিআইসি পর্ষদের অধীনে।
 
    </blockquote>
    </details>
