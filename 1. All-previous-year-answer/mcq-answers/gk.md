@@ -15133,28 +15133,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Cancer research.** Oncology is the branch of medicine that studies, diagnoses, treats and prevents cancer.
+   **সঠিক উত্তর: (খ) ক্যান্সার গবেষণা।** অনকোলজি হলো চিকিৎসাবিজ্ঞানের সেই শাখা, যেখানে ক্যান্সার নিয়ে গবেষণা, রোগনির্ণয়, চিকিৎসা ও প্রতিরোধের কাজ হয়।
 
-   The word comes from Greek *onkos* (mass, tumour) + *-logy* (study). A doctor who treats cancer is an **oncologist**. Cancer is a disease in which some body cells grow and divide out of control and can spread to other parts of the body. Oncology has sub-branches: medical oncology (drugs such as chemotherapy), radiation oncology (radiotherapy) and surgical oncology (removing tumours).
+   শব্দটি এসেছে গ্রিক *অনকোস* (পিণ্ড, টিউমার) + *-লজি* (বিদ্যা) থেকে। যে চিকিৎসক ক্যান্সারের চিকিৎসা করেন, তাঁকে বলা হয় **অনকোলজিস্ট**। ক্যান্সার এমন একটি রোগ, যাতে দেহের কিছু কোষ নিয়ন্ত্রণহীনভাবে বাড়ে ও বিভাজিত হয় এবং দেহের অন্য অংশেও ছড়িয়ে পড়তে পারে। অনকোলজির কয়েকটি উপশাখা আছে: মেডিকেল অনকোলজি (কেমোথেরাপির মতো ওষুধ), রেডিয়েশন অনকোলজি (রেডিওথেরাপি) ও সার্জিক্যাল অনকোলজি (টিউমার অপসারণ)।
 
-   **Why the other options are wrong:**
-   - (ক) Eye research — that is **ophthalmology**.
-   - (গ) Bones — that is **orthopaedics** (and *osteology* for the study of bones).
-   - (ঘ) Heart — that is **cardiology**.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) চক্ষু গবেষণা — সেটি **অপথ্যালমোলজি**।
+   - (গ) অস্থি — সেটি **অর্থোপেডিকস** (আর হাড় নিয়ে অধ্যয়ন *অস্টিওলজি*)।
+   - (ঘ) হৃৎপিণ্ড — সেটি **কার্ডিওলজি**।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Branch | Deals with |
+   | শাখা | যা নিয়ে কাজ করে |
    |---|---|
-   | Oncology | Cancer |
-   | Cardiology | Heart |
-   | Neurology | Brain and nerves |
-   | Nephrology | Kidney |
-   | Dermatology | Skin |
-   | Ophthalmology | Eye |
-   | Haematology | Blood |
-   | Gastroenterology | Stomach and intestines |
-   | Paediatrics | Children's diseases |
+   | অনকোলজি | ক্যান্সার |
+   | কার্ডিওলজি | হৃৎপিণ্ড |
+   | নিউরোলজি | মস্তিষ্ক ও স্নায়ু |
+   | নেফ্রোলজি | বৃক্ক |
+   | ডার্মাটোলজি | ত্বক |
+   | অপথ্যালমোলজি | চোখ |
+   | হেমাটোলজি | রক্ত |
+   | গ্যাস্ট্রোএন্টারোলজি | পাকস্থলী ও অন্ত্র |
+   | পেডিয়াট্রিকস | শিশুরোগ |
 
    </blockquote>
    </details>
@@ -15171,26 +15171,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Perseverance.** The rover NASA sent to Mars most recently at the time of this exam is **Perseverance**, which landed in Jezero Crater on 18 February 2021. (The question text is garbled; it means "What is the name of the latest rover NASA sent to Mars?")
+   **সঠিক উত্তর: (c) পারসিভিয়ারেন্স।** এই পরীক্ষার সময় পর্যন্ত নাসা মঙ্গলে সবচেয়ে সাম্প্রতিক যে রোভারটি পাঠিয়েছে, সেটি **পারসিভিয়ারেন্স**, যা ২০২১ সালের ১৮ ফেব্রুয়ারি জেজেরো ক্রেটারে অবতরণ করে। (প্রশ্নের ভাষা বিকৃত হয়ে আছে; এর অর্থ “নাসা মঙ্গলে পাঠানো সর্বশেষ রোভারের নাম কী?”)
 
-   A *rover* is a robot vehicle that drives across the surface of another world. Perseverance was launched on 30 July 2020 as part of NASA's **Mars 2020** mission. Its job is to look for signs of ancient microscopic life and to collect rock samples for a future return to Earth. Jezero Crater was chosen because it held a lake about 3.5 billion years ago. It carried a small helicopter, **Ingenuity**, which made the first powered flight on another planet (April 2021).
+   *রোভার* হলো এমন একটি রোবট যান, যা অন্য কোনো জগতের পৃষ্ঠে চলাচল করে। নাসার **মার্স ২০২০** অভিযানের অংশ হিসেবে পারসিভিয়ারেন্স উৎক্ষেপণ করা হয় ২০২০ সালের ৩০ জুলাই। এর কাজ প্রাচীন অণুজীবের চিহ্ন খোঁজা এবং ভবিষ্যতে পৃথিবীতে ফিরিয়ে আনার জন্য শিলার নমুনা সংগ্রহ করা। জেজেরো ক্রেটারকে বেছে নেওয়া হয়েছিল, কারণ প্রায় ৩৫০ কোটি বছর আগে সেখানে একটি হ্রদ ছিল। এটি সঙ্গে নিয়ে গিয়েছিল ছোট একটি হেলিকপ্টার, **ইনজেনুইটি**, যা অন্য গ্রহে প্রথমবারের মতো ইঞ্জিনচালিত উড্ডয়ন করে (এপ্রিল ২০২১)।
 
-   **Why the other options are wrong:**
-   - (a) Superior — not the name of any NASA Mars rover.
-   - (b) Opportunity — an older rover; landed in 2004 and stopped working in 2018.
-   - (d) Spirit — Opportunity's twin; landed in 2004, ended in 2010.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) সুপিরিয়র — নাসার কোনো মঙ্গল রোভারের নাম নয়।
+   - (b) অপরচুনিটি — পুরোনো একটি রোভার; ২০০৪ সালে অবতরণ করে এবং ২০১৮ সালে অকেজো হয়ে যায়।
+   - (d) স্পিরিট — অপরচুনিটির যমজ; ২০০৪ সালে অবতরণ করে, ২০১০ সালে কার্যক্রম শেষ হয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rover | Landed |
+   | রোভার | অবতরণ |
    |---|---|
-   | Sojourner | 1997 |
-   | Spirit, Opportunity | 2004 |
-   | Curiosity | 2012 (Gale Crater) |
-   | Perseverance | 2021 (Jezero Crater) |
-   | Zhurong (China) | 2021 |
+   | সোজার্নার | ১৯৯৭ |
+   | স্পিরিট, অপরচুনিটি | ২০০৪ |
+   | কিউরিওসিটি | ২০১২ (গেল ক্রেটার) |
+   | পারসিভিয়ারেন্স | ২০২১ (জেজেরো ক্রেটার) |
+   | ঝুরং (চীন) | ২০২১ |
 
-   - Mars is called the **Red Planet** because of iron oxide (rust) in its soil.
+   - মাটিতে আয়রন অক্সাইড (মরিচা) থাকায় মঙ্গলকে বলা হয় **লাল গ্রহ**।
 
    </blockquote>
    </details>
@@ -15207,20 +15207,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Ionosphere.** The ionosphere, a layer of the upper atmosphere full of charged particles, bends radio waves back to Earth, which lets radio signals travel very long distances.
+   **সঠিক উত্তর: (c) আয়নোস্ফিয়ার।** আধানযুক্ত কণায় ভরা ঊর্ধ্ব বায়ুমণ্ডলের স্তর আয়নোস্ফিয়ার বেতার তরঙ্গকে বাঁকিয়ে পৃথিবীতে ফিরিয়ে দেয়, ফলে বেতার সংকেত অত্যন্ত দূরে পৌঁছাতে পারে।
 
-   The Sun's ultraviolet and X-rays knock electrons off gas atoms high in the atmosphere (about 60–1000 km up). This makes a region full of **ions** (charged atoms) and free electrons — the ionosphere. When a radio wave (especially short wave, below about 30 MHz) enters this layer, the free electrons bend it gradually back down to the ground. This is called **sky-wave propagation**. By bouncing between the ground and the ionosphere several times, a signal can cross oceans.
+   সূর্যের অতিবেগুনি ও এক্স-রে বায়ুমণ্ডলের অনেক উঁচুতে (প্রায় ৬০-১০০০ কিলোমিটারে) গ্যাসের পরমাণু থেকে ইলেকট্রন ছিটকে দেয়। এতে তৈরি হয় **আয়নে** (আহিত পরমাণু) ও মুক্ত ইলেকট্রনে ভরা একটি অঞ্চল — আয়নোস্ফিয়ার। বেতার তরঙ্গ (বিশেষত প্রায় ৩০ মেগাহার্টজের নিচের শর্ট ওয়েভ) এই স্তরে ঢুকলে মুক্ত ইলেকট্রনগুলো একে ধীরে ধীরে বাঁকিয়ে আবার ভূপৃষ্ঠের দিকে নামিয়ে আনে। একে বলা হয় **স্কাই-ওয়েভ প্রোপাগেশন**। ভূপৃষ্ঠ ও আয়নোস্ফিয়ারের মধ্যে কয়েকবার লাফিয়ে সংকেত মহাসাগরও পার হতে পারে।
 
-   **Why the other options are wrong:**
-   - (a) Stratosphere — above the troposphere; holds the ozone layer and is where jet planes fly; it does not reflect radio waves.
-   - (b) Troposphere — the lowest layer, where weather happens.
-   - (d) Ozone layer — part of the stratosphere; it absorbs ultraviolet rays, not radio waves.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) স্ট্র্যাটোস্ফিয়ার — ট্রপোস্ফিয়ারের উপরে; এখানে ওজোন স্তর আছে এবং জেট বিমান চলে; এটি বেতার তরঙ্গ প্রতিফলিত করে না।
+   - (b) ট্রপোস্ফিয়ার — সবচেয়ে নিচের স্তর, যেখানে আবহাওয়ার ঘটনা ঘটে।
+   - (d) ওজোন স্তর — স্ট্র্যাটোস্ফিয়ারের অংশ; এটি অতিবেগুনি রশ্মি শোষণ করে, বেতার তরঙ্গ নয়।
 
-   **Remember for the exam:**
-   - Layers from the ground up: **Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere**. The ionosphere lies mainly in the mesosphere–thermosphere region.
-   - Ionosphere sub-layers: D (absorbs, disappears at night), E, F (F1, F2 — main reflectors for long-distance radio).
-   - Aurora (northern and southern lights) happens in the ionosphere.
-   - Communication satellites use frequencies that **pass through** the ionosphere.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ভূপৃষ্ঠ থেকে উপরের দিকে স্তরগুলো: **ট্রপোস্ফিয়ার → স্ট্র্যাটোস্ফিয়ার → মেসোস্ফিয়ার → থার্মোস্ফিয়ার → এক্সোস্ফিয়ার**। আয়নোস্ফিয়ার মূলত মেসোস্ফিয়ার-থার্মোস্ফিয়ার অঞ্চলে বিস্তৃত।
+   - আয়নোস্ফিয়ারের উপস্তর: D (শোষণ করে, রাতে মিলিয়ে যায়), E, F (F1, F2 — দূরপাল্লার বেতারের প্রধান প্রতিফলক)।
+   - মেরুজ্যোতি (সুমেরু ও কুমেরুর আলো) আয়নোস্ফিয়ারেই ঘটে।
+   - যোগাযোগ উপগ্রহ এমন কম্পাঙ্ক ব্যবহার করে, যা আয়নোস্ফিয়ার **ভেদ করে** চলে যায়।
 
    </blockquote>
    </details>
@@ -15237,22 +15237,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Reflection.** When light in a denser medium hits the boundary at an angle greater than the critical angle, it cannot pass out at all and is reflected back completely — this is *total internal reflection*.
+   **সঠিক উত্তর: (b) প্রতিফলন।** ঘন মাধ্যমে থাকা আলো সংকট কোণের চেয়ে বড় কোণে বিভেদতলে আঘাত করলে তা আর বেরোতে পারে না, পুরোপুরি ফিরে আসে — একেই বলে *পূর্ণ অভ্যন্তরীণ প্রতিফলন*।
 
-   Light bends (refracts) when it goes from one medium to another. Going from a denser medium (such as glass) to a rarer one (such as air), it bends away from the normal. The **critical angle** is the angle of incidence at which the refracted ray just runs along the boundary (angle of refraction = 90°). Beyond the critical angle, no refracted ray exists; all the light reflects back into the denser medium.
+   এক মাধ্যম থেকে অন্য মাধ্যমে গেলে আলো বেঁকে যায় (প্রতিসরণ ঘটে)। ঘন মাধ্যম (যেমন কাচ) থেকে হালকা মাধ্যমে (যেমন বাতাস) গেলে এটি অভিলম্ব থেকে দূরে সরে বাঁকে। **সংকট কোণ** হলো সেই আপতন কোণ, যেখানে প্রতিসৃত রশ্মি ঠিক বিভেদতল বরাবর চলে যায় (প্রতিসরণ কোণ = ৯০°)। সংকট কোণ ছাড়িয়ে গেলে কোনো প্রতিসৃত রশ্মিই থাকে না; সমস্ত আলো ঘন মাধ্যমে ফিরে প্রতিফলিত হয়।
 
-   ![Three rays in water hitting the water-air surface: the first refracts into air, the second at the critical angle runs along the surface, the third beyond the critical angle reflects totally back into the water](images/gk-total-internal-reflection-critical-angle.png)
-   *Figure: Refraction, the critical angle and total internal reflection. Source: Wikimedia Commons.*
+   ![পানির ভেতরের তিনটি রশ্মি পানি-বাতাসের তলে আঘাত করছে: প্রথমটি প্রতিসৃত হয়ে বাতাসে যাচ্ছে, দ্বিতীয়টি সংকট কোণে তলের গা ঘেঁষে চলছে, তৃতীয়টি সংকট কোণ ছাড়িয়ে যাওয়ায় পুরোপুরি পানিতেই প্রতিফলিত হচ্ছে](images/gk-total-internal-reflection-critical-angle.png)
+   *চিত্র: প্রতিসরণ, সংকট কোণ ও পূর্ণ অভ্যন্তরীণ প্রতিফলন। সূত্র: Wikimedia Commons.*
 
-   **Why the other options are wrong:**
-   - (a) Refraction — happens only when the angle of incidence is **less** than the critical angle.
-   - (c) Incidence — just means light falling on a surface; it is not a result.
-   - (d) Criticism — not a physics term here.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) প্রতিসরণ — এটি ঘটে কেবল তখনই, যখন আপতন কোণ সংকট কোণের চেয়ে **ছোট**।
+   - (c) আপতন — এর অর্থ কেবল আলো কোনো তলে এসে পড়া; এটি কোনো ফলাফল নয়।
+   - (d) সমালোচনা — এটি এখানে পদার্থবিজ্ঞানের কোনো পরিভাষাই নয়।
 
-   **Remember for the exam:**
-   - Two conditions for TIR: light goes from **denser to rarer** medium, and angle of incidence **> critical angle**.
-   - $\sin\theta_c = \frac{n_2}{n_1}$; glass–air $\theta_c \approx 42°$.
-   - Optical fibres carry internet data by TIR at the core–cladding boundary; the core has a higher refractive index than the cladding.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - টিআইআর-এর দুটি শর্ত: আলো যাবে **ঘন থেকে হালকা** মাধ্যমে, এবং আপতন কোণ হবে **সংকট কোণের চেয়ে বড়**।
+   - $\sin\theta_c = \frac{n_2}{n_1}$; কাচ-বাতাসে $\theta_c \approx 42°$।
+   - অপটিক্যাল ফাইবার কোর-ক্ল্যাডিং বিভেদতলে টিআইআর কাজে লাগিয়ে ইন্টারনেটের তথ্য বহন করে; কোরের প্রতিসরাঙ্ক ক্ল্যাডিংয়ের চেয়ে বেশি।
 
    </blockquote>
    </details>
@@ -15269,30 +15269,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Venus.** Venus is the brightest planet in Earth's sky. At its best it reaches an apparent magnitude of about −4.9, which makes it the brightest natural object after the Moon.
+   **সঠিক উত্তর: (a) শুক্র।** পৃথিবীর আকাশে সবচেয়ে উজ্জ্বল গ্রহ শুক্র। সর্বোচ্চ উজ্জ্বলতার সময় এর আপাত মান প্রায় −৪.৯ পর্যন্ত পৌঁছায়, যা চাঁদের পরেই সবচেয়ে উজ্জ্বল প্রাকৃতিক বস্তু করে তোলে একে।
 
-   **Why it is so bright:** *Apparent magnitude* is a number that tells how bright an object looks from Earth; the more negative the number, the brighter it looks. Venus is bright for two reasons:
+   **কেন এটি এত উজ্জ্বল:** *আপাত মান* হলো একটি সংখ্যা, যা বলে দেয় পৃথিবী থেকে কোনো বস্তু কতটা উজ্জ্বল দেখায়; সংখ্যাটি যত বেশি ঋণাত্মক, বস্তুটি তত উজ্জ্বল। শুক্র উজ্জ্বল দুটি কারণে:
 
-   - It is covered by thick, white clouds of sulphuric acid. These clouds reflect about 70% of the sunlight that falls on them (this reflecting power is called *albedo*).
-   - It comes closer to Earth than any other planet.
+   - এটি সালফিউরিক অ্যাসিডের পুরু, সাদা মেঘে ঢাকা। এই মেঘ তার ওপর পড়া সূর্যালোকের প্রায় ৭০% প্রতিফলিত করে (এই প্রতিফলন ক্ষমতাকে বলা হয় *অ্যালবেডো*)।
+   - অন্য যেকোনো গ্রহের চেয়ে এটি পৃথিবীর কাছাকাছি আসে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **Mars** looks reddish and can get bright, but it never matches Venus.
-   - **Mercury** is small and always stays close to the Sun in the sky, so it is hard to see.
-   - **Jupiter** is the second-brightest planet, but it is far away, so it is fainter than Venus.
+   - **মঙ্গল** লালচে দেখায় এবং বেশ উজ্জ্বল হতে পারে, তবে কখনোই শুক্রের সমান নয়।
+   - **বুধ** ছোট এবং আকাশে সবসময় সূর্যের কাছাকাছি থাকে, তাই একে দেখা কঠিন।
+   - **বৃহস্পতি** দ্বিতীয় উজ্জ্বলতম গ্রহ, তবে অনেক দূরে বলে শুক্রের চেয়ে ম্লান।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Planet |
+   | তথ্য | গ্রহ |
    |---|---|
-   | Brightest planet; "Morning Star" and "Evening Star" | Venus |
-   | Hottest planet (thick CO₂ greenhouse) | Venus |
-   | Rotates in the opposite direction (east to west) | Venus |
-   | Planet that comes closest to Earth | Venus |
-   | Largest planet | Jupiter |
-   | Red Planet | Mars |
-   | Smallest planet, closest to the Sun | Mercury |
+   | উজ্জ্বলতম গ্রহ; “শুকতারা” ও “সন্ধ্যাতারা” | শুক্র |
+   | উষ্ণতম গ্রহ (পুরু CO₂-র গ্রিনহাউস প্রভাব) | শুক্র |
+   | বিপরীত দিকে ঘোরে (পূর্ব থেকে পশ্চিমে) | শুক্র |
+   | পৃথিবীর সবচেয়ে কাছে আসা গ্রহ | শুক্র |
+   | বৃহত্তম গ্রহ | বৃহস্পতি |
+   | লাল গ্রহ | মঙ্গল |
+   | ক্ষুদ্রতম গ্রহ, সূর্যের সবচেয়ে কাছে | বুধ |
 
    </blockquote>
    </details>
@@ -15309,30 +15309,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. 5 N.** When two forces act at right angles (perpendicular) to each other, the resultant is found with Pythagoras: $R = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$ N.
+   **সঠিক উত্তর: C. ৫ নিউটন।** দুটি বল পরস্পর সমকোণে (লম্বভাবে) ক্রিয়া করলে লব্ধি বের করা হয় পিথাগোরাসের সূত্রে: $R = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$ নিউটন।
 
-   **Why it works:** A *resultant force* is the single force that has the same effect as all the forces acting together. Force is a vector, so it has both size and direction, and we cannot simply add 3 and 4. For two forces $P$ and $Q$ at an angle $\theta$, the parallelogram law gives:
+   **কেন এটি কাজ করে:** *লব্ধি বল* হলো সেই একক বল, যার প্রভাব সবগুলো বল একসঙ্গে ক্রিয়া করলে যা হতো, তার সমান। বল একটি ভেক্টর, অর্থাৎ এর মান ও দিক দুটিই আছে, তাই আমরা ৩ ও ৪ সরাসরি যোগ করতে পারি না। $\theta$ কোণে থাকা দুটি বল $P$ ও $Q$-এর ক্ষেত্রে সামান্তরিক সূত্র দেয়:
 
    $R = \sqrt{P^2 + Q^2 + 2PQ\cos\theta}$
 
-   When $\theta = 90°$, $\cos 90° = 0$, so the last term disappears and $R = \sqrt{P^2 + Q^2}$.
+   $\theta = 90°$ হলে $\cos 90° = 0$, তাই শেষ পদটি বাদ যায় এবং $R = \sqrt{P^2 + Q^2}$ হয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **2 N** is not possible; the smallest resultant of 3 N and 4 N is 1 N (when they act in opposite directions).
-   - **3 N** is just one of the forces.
-   - **7 N** is the resultant only when both forces act in the same direction (3 + 4).
+   - **২ নিউটন** সম্ভবই নয়; ৩ নিউটন ও ৪ নিউটনের সর্বনিম্ন লব্ধি ১ নিউটন (যখন তারা বিপরীত দিকে ক্রিয়া করে)।
+   - **৩ নিউটন** তো বলদুটির একটিই মাত্র।
+   - **৭ নিউটন** লব্ধি হয় কেবল তখনই, যখন দুটি বলই একই দিকে ক্রিয়া করে (৩ + ৪)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Angle between forces | Resultant of 3 N and 4 N |
+   | বল দুটির মধ্যবর্তী কোণ | ৩ নিউটন ও ৪ নিউটনের লব্ধি |
    |---|---|
-   | 0° (same direction) | 7 N — maximum, $P + Q$ |
-   | 90° (perpendicular) | 5 N — $\sqrt{P^2+Q^2}$ |
-   | 180° (opposite) | 1 N — minimum, $P - Q$ |
+   | ০° (একই দিকে) | ৭ নিউটন — সর্বোচ্চ, $P + Q$ |
+   | ৯০° (লম্ব) | ৫ নিউটন — $\sqrt{P^2+Q^2}$ |
+   | ১৮০° (বিপরীত) | ১ নিউটন — সর্বনিম্ন, $P - Q$ |
 
-   - The resultant always lies between $P - Q$ and $P + Q$.
-   - Direction for perpendicular forces: $\tan\alpha = Q/P$ = 4/3, so the resultant makes about 53° with the 3 N force.
+   - লব্ধি সবসময় $P - Q$ ও $P + Q$-এর মাঝেই থাকে।
+   - লম্ব বলের ক্ষেত্রে দিক: $\tan\alpha = Q/P$ = ৪/৩, অর্থাৎ লব্ধি ৩ নিউটন বলের সঙ্গে প্রায় ৫৩° কোণ তৈরি করে।
 
    </blockquote>
    </details>
