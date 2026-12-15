@@ -10098,21 +10098,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 'প্রলয়োল্লাস'.** The first poem of Kazi Nazrul Islam's 'অগ্নি-বীণা' (1922) is 'প্রলয়োল্লাস'; the famous 'বিদ্রোহী' comes second.
+   **সঠিক উত্তর: (c) ‘প্রলয়োল্লাস’।** কাজী নজরুল ইসলামের ‘অগ্নি-বীণা’ (১৯২২)-র প্রথম কবিতা ‘প্রলয়োল্লাস’; বিখ্যাত ‘বিদ্রোহী’ আছে দ্বিতীয় স্থানে।
 
-   'অগ্নি-বীণা' ("The Fire Lute") is Nazrul's first poetry collection, published in October 1922 (Kartik 1329 BS). It has 12 poems full of revolutionary energy. 'প্রলয়োল্লাস' ("joy of destruction") opens with the line "তোরা সব জয়ধ্বনি কর", which announces that the old order must be destroyed so that something new can be born.
+   ‘অগ্নি-বীণা’ নজরুলের প্রথম কাব্যগ্রন্থ, প্রকাশিত ১৯২২ সালের অক্টোবরে (কার্তিক ১৩২৯ বঙ্গাব্দ)। এতে আছে বিপ্লবী শক্তিতে ভরা ১২টি কবিতা। ‘প্রলয়োল্লাস’ (‘ধ্বংসের আনন্দ’) শুরু হয় ‘তোরা সব জয়ধ্বনি কর’ পঙ্‌ক্তি দিয়ে, যা ঘোষণা করে — নতুন কিছুর জন্ম দিতে হলে পুরোনো ব্যবস্থাকে ধ্বংস হতেই হবে।
 
-   **Why the other options are wrong**
-   - (a) 'আগমনী' is the 4th poem.
-   - (b) 'কোরবানী' is the 11th poem.
-   - (d) 'বিদ্রোহী' is the 2nd poem, the most famous one, but not the first.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ‘আগমনী’ ৪র্থ কবিতা।
+   - (b) ‘কোরবানী’ ১১তম কবিতা।
+   - (d) ‘বিদ্রোহী’ ২য় কবিতা, সবচেয়ে বিখ্যাতটি, তবে প্রথম নয়।
 
-   **Remember for the exam**
-   - Order of the first poems: 'প্রলয়োল্লাস' → 'বিদ্রোহী' → 'রক্তাম্বর-ধারিণী মা' → 'আগমনী' → 'ধূমকেতু'.
-   - Other poems in it: 'কামাল পাশা', 'আনোয়ার', 'রণভেরী', 'শাত-ইল-আরব', 'খেয়াপারের তরণী', 'কোরবানী', 'মোহররম' (last).
-   - Dedicated to the revolutionary Barindra Kumar Ghosh.
-   - Cover planned by Abanindranath Tagore, drawn by Bireswar Sen.
-   - 'বিদ্রোহী' was first printed in the weekly 'বিজলী' (1922).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রথম কবিতাগুলোর ক্রম: ‘প্রলয়োল্লাস’ → ‘বিদ্রোহী’ → ‘রক্তাম্বর-ধারিণী মা’ → ‘আগমনী’ → ‘ধূমকেতু’।
+   - এতে থাকা অন্যান্য কবিতা: ‘কামাল পাশা’, ‘আনোয়ার’, ‘রণভেরী’, ‘শাত-ইল-আরব’, ‘খেয়াপারের তরণী’, ‘কোরবানী’, ‘মোহররম’ (শেষ)।
+   - উৎসর্গ করা হয়েছে বিপ্লবী বারীন্দ্রকুমার ঘোষকে।
+   - প্রচ্ছদের পরিকল্পনা অবনীন্দ্রনাথ ঠাকুরের, আঁকেন বীরেশ্বর সেন।
+   - ‘বিদ্রোহী’ প্রথম ছাপা হয় সাপ্তাহিক ‘বিজলী’-তে (১৯২২)।
 
    </blockquote>
    </details>
@@ -10129,27 +10129,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 'শেষ লেখা'.** 'শেষ লেখা' is Rabindranath Tagore's last poetry book, published in 1941 after his death.
+   **সঠিক উত্তর: (a) ‘শেষ লেখা’।** ‘শেষ লেখা’ রবীন্দ্রনাথ ঠাকুরের শেষ কাব্যগ্রন্থ, প্রকাশিত ১৯৪১ সালে, তাঁর মৃত্যুর পরে।
 
-   A *kabyagrantha* is a book of poems. Rabindranath died on 7 August 1941 (22 Shraban 1348). In his last months he wrote 'রোগশয্যায়', 'আরোগ্য' and 'জন্মদিনে'; 'শেষ লেখা' collected his final poems and came out after his death. Its poems think about death, truth and farewell.
+   *কাব্যগ্রন্থ* মানে কবিতার বই। রবীন্দ্রনাথের মৃত্যু ১৯৪১ সালের ৭ আগস্ট (২২ শ্রাবণ ১৩৪৮)। জীবনের শেষ মাসগুলোতে তিনি লেখেন ‘রোগশয্যায়’, ‘আরোগ্য’ ও ‘জন্মদিনে’; ‘শেষ লেখা’-য় সংকলিত হয় তাঁর শেষ কবিতাগুলো এবং তা প্রকাশিত হয় মৃত্যুর পরে। এর কবিতাগুলোয় ভাবনা জুড়ে আছে মৃত্যু, সত্য ও বিদায়।
 
-   **Why the other options are wrong**
-   - (b) 'শেষ প্রশ্ন' (1931) is a novel by Sarat Chandra Chattopadhyay, not Rabindranath.
-   - (c) 'শেষ কথা' and (d) 'শেষ দিন' are not titles of Rabindranath's poetry books.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) ‘শেষ প্রশ্ন’ (১৯৩১) শরৎচন্দ্র চট্টোপাধ্যায়ের উপন্যাস, রবীন্দ্রনাথের নয়।
+   - (c) ‘শেষ কথা’ ও (d) ‘শেষ দিন’ রবীন্দ্রনাথের কোনো কাব্যগ্রন্থের নাম নয়।
 
-   Exams love look-alike titles, so learn them by type and author.
+   পরীক্ষায় কাছাকাছি নামের শিরোনাম খুব আসে, তাই এগুলো শিখুন ধরন ও লেখক ধরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Title | Type | Author |
+   | শিরোনাম | ধরন | লেখক |
    |---|---|---|
-   | 'শেষ লেখা' | poetry (last) | Rabindranath |
-   | 'শেষের কবিতা' | novel | Rabindranath |
-   | 'শেষ প্রশ্ন' | novel | Sarat Chandra |
-   | 'শেষ সপ্তক' | poetry | Rabindranath |
+   | ‘শেষ লেখা’ | কাব্য (শেষ) | রবীন্দ্রনাথ |
+   | ‘শেষের কবিতা’ | উপন্যাস | রবীন্দ্রনাথ |
+   | ‘শেষ প্রশ্ন’ | উপন্যাস | শরৎচন্দ্র |
+   | ‘শেষ সপ্তক’ | কাব্য | রবীন্দ্রনাথ |
 
-   - Rabindranath's first printed poetry book: 'কবিকাহিনী' (1878).
-   - 'গীতাঞ্জলি' (1910) → *Gitanjali: Song Offerings* won the Nobel Prize in 1913.
+   - রবীন্দ্রনাথের প্রথম মুদ্রিত কাব্যগ্রন্থ: ‘কবিকাহিনী’ (১৮৭৮)।
+   - ‘গীতাঞ্জলি’ (১৯১০) → *Gitanjali: Song Offerings* ১৯১৩ সালে নোবেল পুরস্কার পায়।
 
    </blockquote>
    </details>
@@ -10166,27 +10166,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) a translated play.** Munier Chowdhury's 'মুখরা রমণী বশীকরণ' (1970) is a Bengali translation of Shakespeare's comedy *The Taming of the Shrew*.
+   **সঠিক উত্তর: (d) অনুবাদ নাটক।** মুনীর চৌধুরীর ‘মুখরা রমণী বশীকরণ’ (১৯৭০) হলো শেকসপিয়রের কমেডি *The Taming of the Shrew*-এর বাংলা অনুবাদ।
 
-   A *translated play* (অনুবাদ নাটক) is a play first written in another language and then rewritten in Bengali. Munier Chowdhury (1925–1971), a professor at Dhaka University who was killed in the 1971 killing of intellectuals, was a fine playwright and translator. In this play he gave Shakespeare's story of taming a sharp-tongued woman a lively Bengali voice.
+   *অনুবাদ নাটক* হলো এমন নাটক, যা প্রথমে অন্য ভাষায় লেখা হয়েছে, পরে বাংলায় রূপান্তরিত হয়েছে। মুনীর চৌধুরী (১৯২৫–১৯৭১) ছিলেন ঢাকা বিশ্ববিদ্যালয়ের অধ্যাপক, যাঁকে ১৯৭১ সালে বুদ্ধিজীবী হত্যাকাণ্ডে হত্যা করা হয়; তিনি ছিলেন দক্ষ নাট্যকার ও অনুবাদক। এই নাটকে তিনি মুখরা নারীকে বশ করার শেকসপিয়রীয় কাহিনিকে দিয়েছেন প্রাণবন্ত বাংলা কণ্ঠ।
 
-   **Why the other options are wrong**
-   - (a) It is not a novel; it is written as dialogue for the stage.
-   - (b) It is not a short story.
-   - (c) It is not an essay.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) এটি উপন্যাস নয়; এটি মঞ্চের জন্য সংলাপ আকারে লেখা।
+   - (b) এটি ছোটগল্প নয়।
+   - (c) এটি প্রবন্ধ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Munier Chowdhury's work | Type / source |
+   | মুনীর চৌধুরীর রচনা | ধরন / উৎস |
    |---|---|
-   | 'কবর' (1953) | original play on the Language Movement, written in jail |
-   | 'রক্তাক্ত প্রান্তর' (1962) | original play on the Third Battle of Panipat |
-   | 'চিঠি' (1966) | original play |
-   | 'কেউ কিছু বলতে পারে না' | translation of Shaw's *You Never Can Tell* |
-   | 'রূপার কৌটা' | translation of Galsworthy's *The Silver Box* |
-   | 'মুখরা রমণী বশীকরণ' | translation of *The Taming of the Shrew* |
+   | ‘কবর’ (১৯৫৩) | ভাষা আন্দোলন নিয়ে মৌলিক নাটক, জেলে বসে লেখা |
+   | ‘রক্তাক্ত প্রান্তর’ (১৯৬২) | পানিপথের তৃতীয় যুদ্ধ নিয়ে মৌলিক নাটক |
+   | ‘চিঠি’ (১৯৬৬) | মৌলিক নাটক |
+   | ‘কেউ কিছু বলতে পারে না’ | শ’র *You Never Can Tell*-এর অনুবাদ |
+   | ‘রূপার কৌটা’ | গলসওয়ার্দির *The Silver Box*-এর অনুবাদ |
+   | ‘মুখরা রমণী বশীকরণ’ | *The Taming of the Shrew*-এর অনুবাদ |
 
-   - He also designed the Munier Optima Bengali typewriter keyboard.
+   - তিনি মুনীর অপটিমা বাংলা টাইপরাইটার কি-বোর্ডেরও নকশা করেন।
 
    </blockquote>
    </details>
@@ -10203,20 +10203,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) a history-based novel.** Mir Mosharraf Hossain's 'বিষাদ-সিন্ধু' is a novel built on the historical tragedy of Karbala.
+   **সঠিক উত্তর: (c) ইতিহাস আশ্রয়ী উপন্যাস।** মীর মশাররফ হোসেনের ‘বিষাদ-সিন্ধু’ কারবালার ঐতিহাসিক বিয়োগান্ত ঘটনার ওপর গড়ে তোলা উপন্যাস।
 
-   A *history-based novel* (ইতিহাস আশ্রয়ী উপন্যাস) takes real historical events and tells them as a story with added scenes and feelings. 'বিষাদ-সিন্ধু' ("Ocean of Sorrow") tells how Imam Hasan and Imam Husain, grandsons of the Prophet, suffered and died because of Yazid's ambition, ending in the battle of Karbala (61 AH). Its huge scale and emotional prose make some critics call it epic-like.
+   *ইতিহাস আশ্রয়ী উপন্যাস* বাস্তব ঐতিহাসিক ঘটনা নিয়ে তাতে দৃশ্য ও আবেগ যোগ করে কাহিনি হিসেবে বলে যায়। ‘বিষাদ-সিন্ধু’-তে বলা হয়েছে, এজিদের উচ্চাকাঙ্ক্ষার কারণে মহানবীর দৌহিত্র ইমাম হাসান ও ইমাম হোসেন কীভাবে দুর্ভোগ পোহান ও নিহত হন, যার পরিণতি কারবালার যুদ্ধ (৬১ হিজরি)। এর বিশাল পরিসর ও আবেগঘন গদ্যের কারণে কোনো কোনো সমালোচক একে মহাকাব্যধর্মী বলেন।
 
-   **Why the other options are wrong**
-   - (a) It is not a research book; it is a work of fiction.
-   - (b) It is not a religious essay, though its subject is religious history.
-   - (d) It is not an autobiography. Mir Mosharraf's autobiographical works are 'আমার জীবনী' and 'গাজী মিয়াঁর বস্তানী' (satire).
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) এটি গবেষণাগ্রন্থ নয়; এটি কথাসাহিত্য।
+   - (b) বিষয় ধর্মীয় ইতিহাস হলেও এটি ধর্মীয় প্রবন্ধ নয়।
+   - (d) এটি আত্মজীবনী নয়। মীর মশাররফের আত্মজীবনীমূলক রচনা ‘আমার জীবনী’ ও ‘গাজী মিয়াঁর বস্তানী’ (ব্যঙ্গরচনা)।
 
-   **Remember for the exam**
-   - Three parts: 'মহরম পর্ব' (1885), 'উদ্ধার পর্ব' (1887), 'এজিদ-বধ পর্ব' (1891).
-   - Mir Mosharraf Hossain (1847–1911), born in Lahinipara, Kushtia.
-   - His play 'জমীদার দর্পণ' (1873) is about oppression by landlords.
-   - His first novel: 'রত্নবতী' (1869).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - তিনটি পর্ব: ‘মহরম পর্ব’ (১৮৮৫), ‘উদ্ধার পর্ব’ (১৮৮৭), ‘এজিদ-বধ পর্ব’ (১৮৯১)।
+   - মীর মশাররফ হোসেন (১৮৪৭–১৯১১), জন্ম কুষ্টিয়ার লাহিনীপাড়ায়।
+   - তাঁর নাটক ‘জমীদার দর্পণ’ (১৮৭৩) জমিদারি নিপীড়ন নিয়ে লেখা।
+   - তাঁর প্রথম উপন্যাস: ‘রত্নবতী’ (১৮৬৯)।
 
    </blockquote>
    </details>
@@ -10233,19 +10233,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 'কৃপার শাস্ত্রের অর্থভেদ'.** 'কৃপার শাস্ত্রের অর্থভেদ' was written by the Portuguese priest Manoel da Assumpção and printed in **1743 in Lisbon**, in Roman letters. It is taken as the first printed prose book in spoken (colloquial) Bengali.
+   **সঠিক উত্তর: (b) ‘কৃপার শাস্ত্রের অর্থভেদ’।** ‘কৃপার শাস্ত্রের অর্থভেদ’ লিখেছেন পর্তুগিজ পাদ্রি মানোএল দা আসসুম্পসাঁও, আর এটি মুদ্রিত হয় **১৭৪৩ সালে লিসবন থেকে**, রোমান হরফে। একে ধরা হয় কথ্য (চলিত) বাংলায় লেখা প্রথম মুদ্রিত গদ্যগ্রন্থ হিসেবে।
 
-   The book is a dialogue between a teacher (*guru*) and a pupil (*shishya*) that explains Catholic teaching. Because it was meant for ordinary village people near Bhawal (today's Gazipur), it uses the everyday speech of the area, not formal literary Bengali. That is why exams call it the earliest book of *spoken* Bengali. The Portuguese text sits on one page and the Bengali, written in the Latin alphabet, on the facing page.
+   বইটি গুরু ও শিষ্যের কথোপকথনের আকারে ক্যাথলিক ধর্মতত্ত্ব ব্যাখ্যা করে। যেহেতু এটি লেখা হয়েছিল ভাওয়াল (বর্তমান গাজীপুর) অঞ্চলের সাধারণ গ্রামবাসীদের জন্য, তাই এতে ব্যবহৃত হয়েছে সেই এলাকার দৈনন্দিন মুখের ভাষা, আনুষ্ঠানিক সাহিত্যিক বাংলা নয়। এ কারণেই পরীক্ষায় একে বলা হয় *কথ্য* বাংলার প্রাচীনতম গ্রন্থ। এক পৃষ্ঠায় পর্তুগিজ লেখা, আর তার মুখোমুখি পৃষ্ঠায় ল্যাটিন বর্ণমালায় লেখা বাংলা।
 
-   **Why the other options are wrong**
-   - (a) 'প্রভু যিশুর বাণী' is not a recorded early Bengali book of this kind.
-   - (c) 'ফুলমণি ও করুণার বিবরণ' (1852) by Hannah Catherine Mullens is more than a hundred years later.
-   - (d) 'মিশনারি জীবন' is not an early spoken-Bengali book.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ‘প্রভু যিশুর বাণী’ এ ধরনের কোনো প্রাথমিক বাংলা গ্রন্থ হিসেবে নথিভুক্ত নয়।
+   - (c) হানা ক্যাথরিন ম্যুলেন্সের ‘ফুলমণি ও করুণার বিবরণ’ (১৮৫২) একশ বছরেরও বেশি পরের রচনা।
+   - (d) ‘মিশনারি জীবন’ প্রাথমিক কথ্য-বাংলার গ্রন্থ নয়।
 
-   **Remember for the exam**
-   - Manoel da Assumpção also compiled the first Bengali grammar and dictionary, *Vocabulario em idioma Bengalla e Portuguez* (1743, Lisbon).
-   - 'ব্রাহ্মণ-রোমান-ক্যাথলিক সংবাদ' by Dom Antonio is another early Bengali prose dialogue.
-   - First Bengali book printed in Bengali letters: Halhed's grammar (1778, Hooghly).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মানোএল দা আসসুম্পসাঁও প্রথম বাংলা ব্যাকরণ ও অভিধানও সংকলন করেন, *Vocabulario em idioma Bengalla e Portuguez* (১৭৪৩, লিসবন)।
+   - দোম আন্তোনিওর ‘ব্রাহ্মণ-রোমান-ক্যাথলিক সংবাদ’ আরেকটি প্রাথমিক বাংলা গদ্য-সংলাপ।
+   - বাংলা হরফে মুদ্রিত প্রথম বাংলা বই: হ্যালহেডের ব্যাকরণ (১৭৭৮, হুগলি)।
 
    </blockquote>
    </details>
@@ -10262,28 +10262,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Ahsan Habib.** 'দুই হাতে দুই আদিম পাথর' (1980) is a poetry book by Ahsan Habib.
+   **সঠিক উত্তর: (b) আহসান হাবীব।** ‘দুই হাতে দুই আদিম পাথর’ (১৯৮০) আহসান হাবীবের কাব্যগ্রন্থ।
 
-   Ahsan Habib (1917–1985), born in Pirojpur, was a poet and a long-time literary editor of the daily 'দৈনিক বাংলা'. His poems speak about ordinary, hard-working people in simple, calm language. A *kabyagrantha* is a book of poems; this one is among his later collections.
+   আহসান হাবীব (১৯১৭–১৯৮৫), জন্ম পিরোজপুরে, ছিলেন কবি এবং দীর্ঘদিন ‘দৈনিক বাংলা’-র সাহিত্য সম্পাদক। তাঁর কবিতা সহজ, শান্ত ভাষায় কথা বলে সাধারণ শ্রমজীবী মানুষ নিয়ে। *কাব্যগ্রন্থ* মানে কবিতার বই; এটি তাঁর পরবর্তী কালের সংকলনগুলোর একটি।
 
-   **Why the other options are wrong**
-   - (a) Shamsur Rahman wrote 'বন্দী শিবির থেকে', 'রৌদ্র করোটিতে', etc.
-   - (c) Shahid Qadri wrote 'উত্তরাধিকার', 'তোমাকে অভিবাদন প্রিয়তমা'.
-   - (d) Al Mahmud wrote 'সোনালী কাবিন', 'লোক লোকান্তর'.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) শামসুর রাহমান লিখেছেন ‘বন্দী শিবির থেকে’, ‘রৌদ্র করোটিতে’ প্রভৃতি।
+   - (c) শহীদ কাদরী লিখেছেন ‘উত্তরাধিকার’, ‘তোমাকে অভিবাদন প্রিয়তমা’।
+   - (d) আল মাহমুদ লিখেছেন ‘সোনালী কাবিন’, ‘লোক লোকান্তর’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Ahsan Habib's poetry book | Year |
+   | আহসান হাবীবের কাব্যগ্রন্থ | সাল |
    |---|---|
-   | 'রাত্রিশেষ' (first) | 1947 |
-   | 'ছায়াহরিণ' | 1962 |
-   | 'সারা দুপুর' | 1964 |
-   | 'আশায় বসতি' | 1974 |
-   | 'মেঘ বলে চৈত্রে যাবো' | 1976 |
-   | 'দুই হাতে দুই আদিম পাথর' | 1980 |
-   | 'বিদীর্ণ দর্পণে মুখ' | 1985 |
+   | ‘রাত্রিশেষ’ (প্রথম) | ১৯৪৭ |
+   | ‘ছায়াহরিণ’ | ১৯৬২ |
+   | ‘সারা দুপুর’ | ১৯৬৪ |
+   | ‘আশায় বসতি’ | ১৯৭৪ |
+   | ‘মেঘ বলে চৈত্রে যাবো’ | ১৯৭৬ |
+   | ‘দুই হাতে দুই আদিম পাথর’ | ১৯৮০ |
+   | ‘বিদীর্ণ দর্পণে মুখ’ | ১৯৮৫ |
 
-   - Novels: 'অরণ্য নীলিমা' (1960), 'রাণীখালের সাঁকো' (1965), 'জাফরানী রং পায়রা'.
+   - উপন্যাস: ‘অরণ্য নীলিমা’ (১৯৬০), ‘রাণীখালের সাঁকো’ (১৯৬৫), ‘জাফরানী রং পায়রা’।
 
    </blockquote>
    </details>
@@ -10300,26 +10300,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 'নিষিদ্ধ লোবান'.** It is a novel by Syed Shamsul Haq set in the Liberation War of 1971.
+   **সঠিক উত্তর: (a) ‘নিষিদ্ধ লোবান’।** এটি সৈয়দ শামসুল হকের উপন্যাস, যার পটভূমি ১৯৭১ সালের মুক্তিযুদ্ধ।
 
-   A *Liberation War novel* (মুক্তিযুদ্ধ ভিত্তিক উপন্যাস) is a novel whose story happens during the 1971 war. In 'নিষিদ্ধ লোবান', a young woman named Bilkis travels back to her home town during the war and faces the brutality of the Pakistani army. The 2011 film 'গেরিলা' is based on it.
+   *মুক্তিযুদ্ধ ভিত্তিক উপন্যাস* হলো এমন উপন্যাস, যার কাহিনি ঘটে ১৯৭১ সালের যুদ্ধের সময়। ‘নিষিদ্ধ লোবান’-এ বিলকিস নামের এক তরুণী যুদ্ধের মধ্যে নিজের শহরে ফিরে যায় এবং মুখোমুখি হয় পাকিস্তানি সেনাবাহিনীর নৃশংসতার। ২০১১ সালের চলচ্চিত্র ‘গেরিলা’ এরই ভিত্তিতে নির্মিত।
 
-   **Why the other options are wrong**
-   - (b) 'পায়ের আওয়াজ পাওয়া যায়' (1976), also by Syed Shamsul Haq, is about the Liberation War, but it is a *kabyanatya* (verse play), not a novel.
-   - (c) 'মৃত্যুক্ষুধা' (1930) is Nazrul's novel about poverty in Krishnanagar, not the war.
-   - (d) 'আরেক ফাল্গুন' (1969) by Zahir Raihan is about the Language Movement.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) ‘পায়ের আওয়াজ পাওয়া যায়’ (১৯৭৬) সৈয়দ শামসুল হকেরই রচনা এবং মুক্তিযুদ্ধ নিয়ে লেখা, তবে এটি *কাব্যনাট্য*, উপন্যাস নয়।
+   - (c) ‘মৃত্যুক্ষুধা’ (১৯৩০) কৃষ্ণনগরের দারিদ্র্য নিয়ে লেখা নজরুলের উপন্যাস, যুদ্ধ নিয়ে নয়।
+   - (d) ‘আরেক ফাল্গুন’ (১৯৬৯) জহির রায়হানের রচনা, বিষয় ভাষা আন্দোলন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Liberation War novel | Author |
+   | মুক্তিযুদ্ধভিত্তিক উপন্যাস | লেখক |
    |---|---|
-   | 'রাইফেল রোটি আওরাত' (first) | Anwar Pasha |
-   | 'জাহান্নাম হইতে বিদায়', 'নেকড়ে অরণ্য' | Shawkat Osman |
-   | 'হাঙর নদী গ্রেনেড' | Selina Hossain |
-   | 'নিষিদ্ধ লোবান', 'নীল দংশন' | Syed Shamsul Haq |
-   | 'আগুনের পরশমণি', 'জোছনা ও জননীর গল্প' | Humayun Ahmed |
+   | ‘রাইফেল রোটি আওরাত’ (প্রথম) | আনোয়ার পাশা |
+   | ‘জাহান্নাম হইতে বিদায়’, ‘নেকড়ে অরণ্য’ | শওকত ওসমান |
+   | ‘হাঙর নদী গ্রেনেড’ | সেলিনা হোসেন |
+   | ‘নিষিদ্ধ লোবান’, ‘নীল দংশন’ | সৈয়দ শামসুল হক |
+   | ‘আগুনের পরশমণি’, ‘জোছনা ও জননীর গল্প’ | হুমায়ূন আহমেদ |
 
-   - Language Movement novel: 'আরেক ফাল্গুন' (Zahir Raihan).
+   - ভাষা আন্দোলনভিত্তিক উপন্যাস: ‘আরেক ফাল্গুন’ (জহির রায়হান)।
 
    </blockquote>
    </details>
@@ -10336,27 +10336,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 38 years (৩৮ বছর).** Rabindranath Tagore was born in 1861 and Kazi Nazrul Islam in 1899, so the gap is 1899 − 1861 = 38 years.
+   **সঠিক উত্তর: (খ) ৩৮ বছর।** রবীন্দ্রনাথ ঠাকুরের জন্ম ১৮৬১ সালে আর কাজী নজরুল ইসলামের জন্ম ১৮৯৯ সালে, তাই ব্যবধান ১৮৯৯ − ১৮৬১ = ৩৮ বছর।
 
-   Step 1: Rabindranath's birth — 7 May 1861 (25 Baishakh 1268 BS), Jorasanko, Kolkata.
-   Step 2: Nazrul's birth — 24 May 1899 (11 Jyaistha 1306 BS), Churulia, Burdwan.
-   Step 3: Difference = 1899 − 1861 = 38 years (more exactly, 38 years and 17 days).
+   ধাপ ১: রবীন্দ্রনাথের জন্ম — ৭ মে ১৮৬১ (২৫ বৈশাখ ১২৬৮ বঙ্গাব্দ), জোড়াসাঁকো, কলকাতা।
+   ধাপ ২: নজরুলের জন্ম — ২৪ মে ১৮৯৯ (১১ জ্যৈষ্ঠ ১৩০৬ বঙ্গাব্দ), চুরুলিয়া, বর্ধমান।
+   ধাপ ৩: পার্থক্য = ১৮৯৯ − ১৮৬১ = ৩৮ বছর (আরও নিখুঁতভাবে ৩৮ বছর ১৭ দিন)।
 
-   Their relation was warm despite the age gap. Rabindranath dedicated his musical play 'বসন্ত' (1923) to Nazrul while Nazrul was in jail, and Nazrul dedicated 'সঞ্চিতা' to Rabindranath.
+   বয়সের এই ব্যবধান সত্ত্বেও তাঁদের সম্পর্ক ছিল হৃদ্য। নজরুল যখন কারাগারে, রবীন্দ্রনাথ তখন তাঁর গীতিনাট্য ‘বসন্ত’ (১৯২৩) নজরুলকে উৎসর্গ করেন, আর নজরুল ‘সঞ্চিতা’ উৎসর্গ করেন রবীন্দ্রনাথকে।
 
-   **Why the other options are wrong**
-   - (ক) 32, (গ) 42 and (ঘ) 46 years do not match the birth years.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) ৩২, (গ) ৪২ ও (ঘ) ৪৬ বছর — জন্মসালের সঙ্গে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | | Rabindranath | Nazrul |
+   | | রবীন্দ্রনাথ | নজরুল |
    |---|---|---|
-   | Born | 1861 | 1899 |
-   | Died | 7 Aug 1941 (22 Shraban) | 29 Aug 1976 (12 Bhadra) |
-   | Age at death | 80 | 77 |
-   | Title | Kabiguru, Bishwakabi | Bidrohi Kabi, National Poet |
+   | জন্ম | ১৮৬১ | ১৮৯৯ |
+   | মৃত্যু | ৭ আগস্ট ১৯৪১ (২২ শ্রাবণ) | ২৯ আগস্ট ১৯৭৬ (১২ ভাদ্র) |
+   | মৃত্যুকালীন বয়স | ৮০ | ৭৭ |
+   | উপাধি | কবিগুরু, বিশ্বকবি | বিদ্রোহী কবি, জাতীয় কবি |
 
-   - 'বসন্ত' — first book Rabindranath dedicated to someone outside his family.
+   - ‘বসন্ত’ — পরিবারের বাইরের কাউকে রবীন্দ্রনাথের উৎসর্গ করা প্রথম গ্রন্থ।
 
    </blockquote>
    </details>
@@ -10373,21 +10373,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Pramatha Chaudhuri.** The line "সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত" ("every truly educated person is self-educated") comes from his essay 'বই পড়া'.
+   **সঠিক উত্তর: (ঘ) প্রমথ চৌধুরী।** ‘সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত’ উক্তিটি এসেছে তাঁর ‘বই পড়া’ প্রবন্ধ থেকে।
 
-   In 'বই পড়া' ("Reading Books"), Pramatha Chaudhuri argues that nobody can pour education into another person. Real learning comes from one's own reading and thinking, so libraries matter more than schools that only push students to pass exams. The line just before it says "শিক্ষা কেউ কাউকে দিতে পারে না".
+   ‘বই পড়া’ প্রবন্ধে প্রমথ চৌধুরী যুক্তি দেন, শিক্ষা কেউ অন্যের ভেতরে ঢেলে দিতে পারে না। প্রকৃত শেখা আসে নিজের পড়া ও নিজের ভাবনা থেকে, তাই কেবল পাস করানোর তাড়া দেওয়া স্কুলের চেয়ে লাইব্রেরি বেশি গুরুত্বপূর্ণ। ঠিক এর আগের বাক্যটিই হলো ‘শিক্ষা কেউ কাউকে দিতে পারে না’।
 
-   **Why the other options are wrong**
-   - (ক) Rabindranath Tagore did not write this essay.
-   - (খ) Kazi Abdul Wadud was a leader of the *Buddhir Mukti* movement, not the author of this line.
-   - (গ) Lutfor Rahman wrote moral essays ('মহৎ জীবন', 'উন্নত জীবন'), but not this line.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) রবীন্দ্রনাথ ঠাকুর এই প্রবন্ধটি লেখেননি।
+   - (খ) কাজী আবদুল ওদুদ ছিলেন *বুদ্ধির মুক্তি* আন্দোলনের নেতা, এই উক্তির রচয়িতা নন।
+   - (গ) লুৎফর রহমান নীতিমূলক প্রবন্ধ লিখেছেন (‘মহৎ জীবন’, ‘উন্নত জীবন’), তবে এই উক্তিটি তাঁর নয়।
 
-   **Remember for the exam**
-   - Pramatha Chaudhuri (1868–1946); pen name 'বীরবল'.
-   - Edited 'সবুজপত্র' (1914), which made *chalit* (colloquial) Bengali the language of literature.
-   - Essays: 'তেল-নুন-লকড়ি', 'বীরবলের হালখাতা', 'নানাকথা', 'আমাদের শিক্ষা'.
-   - Stories: 'চার-ইয়ারী কথা'. Poetry: 'সনেট পঞ্চাশৎ'.
-   - Another famous line from 'বই পড়া': "লাইব্রেরির সার্থকতা হাসপাতালের চাইতে কিছু কম নয়".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রমথ চৌধুরী (১৮৬৮–১৯৪৬); ছদ্মনাম ‘বীরবল’।
+   - সম্পাদনা করেছেন ‘সবুজপত্র’ (১৯১৪), যা *চলিত* বাংলাকে সাহিত্যের ভাষায় পরিণত করে।
+   - প্রবন্ধ: ‘তেল-নুন-লকড়ি’, ‘বীরবলের হালখাতা’, ‘নানাকথা’, ‘আমাদের শিক্ষা’।
+   - গল্প: ‘চার-ইয়ারী কথা’। কাব্য: ‘সনেট পঞ্চাশৎ’।
+   - ‘বই পড়া’-র আরেকটি বিখ্যাত উক্তি: ‘লাইব্রেরির সার্থকতা হাসপাতালের চাইতে কিছু কম নয়’।
 
    </blockquote>
    </details>
@@ -10404,19 +10404,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (B) Abdul Hakim.** The couplet "যে সবে বঙ্গেতে জন্মি হিংসে বঙ্গবাণী / সে সব কাহার জন্ম নির্ণয় ন জানি" is from Abdul Hakim's poem 'বঙ্গবাণী', part of his book 'নূরনামা'.
+   **সঠিক উত্তর: (B) আবদুল হাকিম।** ‘যে সবে বঙ্গেতে জন্মি হিংসে বঙ্গবাণী / সে সব কাহার জন্ম নির্ণয় ন জানি’ পঙ্‌ক্তিদুটি আবদুল হাকিমের ‘বঙ্গবাণী’ কবিতার, যা তাঁর ‘নূরনামা’ গ্রন্থের অংশ।
 
-   Abdul Hakim (c. 1620–1690) was a 17th-century poet from Sandwip. In his time many educated Muslims looked down on Bengali and preferred Arabic or Persian. He answered them sharply: "Those who are born in Bengal yet hate the Bengali language — I do not know of whose birth they are." This is one of the strongest early statements of love for the mother tongue.
+   আবদুল হাকিম (আনুমানিক ১৬২০–১৬৯০) ছিলেন সন্দ্বীপের সপ্তদশ শতকের কবি। তাঁর সময়ে বহু শিক্ষিত মুসলমান বাংলাকে হেয় চোখে দেখতেন এবং আরবি বা ফারসিকে প্রাধান্য দিতেন। তিনি তাঁদের তীব্র জবাব দেন: ‘যারা বাংলায় জন্মেও বাংলা ভাষাকে হিংসা করে — তারা কার সন্তান, তা আমি জানি না।’ মাতৃভাষার প্রতি ভালোবাসার প্রাচীন ঘোষণাগুলোর মধ্যে এটি অন্যতম জোরালো।
 
-   **Why the other options are wrong**
-   - (A) Alaol is famous for 'পদ্মাবতী', written in the Arakan court.
-   - (C) Chandidas is a Vaishnava poet; Baru Chandidas wrote 'শ্রীকৃষ্ণকীর্তন'.
-   - (D) Kanaidas is not the author of this couplet.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (A) আলাওল বিখ্যাত ‘পদ্মাবতী’-র জন্য, যা আরাকান রাজসভায় রচিত।
+   - (C) চণ্ডীদাস বৈষ্ণব কবি; বড়ু চণ্ডীদাস লিখেছেন ‘শ্রীকৃষ্ণকীর্তন’।
+   - (D) কানাইদাস এই পঙ্‌ক্তির রচয়িতা নন।
 
-   **Remember for the exam**
-   - Abdul Hakim's works: 'ইউসুফ-জোলেখা', 'নূরনামা', 'লালমতি সয়ফুলমুলুক', 'শিহাবুদ্দিননামা'.
-   - Another line from 'বঙ্গবাণী': "দেশী ভাষা বিদ্যা যার মনে ন জুয়ায় / নিজ দেশ তেয়াগী কেন বিদেশ ন যায়".
-   - He belongs to the Middle Age of Bengali literature.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - আবদুল হাকিমের রচনা: ‘ইউসুফ-জোলেখা’, ‘নূরনামা’, ‘লালমতি সয়ফুলমুলুক’, ‘শিহাবুদ্দিননামা’।
+   - ‘বঙ্গবাণী’-র আরেকটি পঙ্‌ক্তি: ‘দেশী ভাষা বিদ্যা যার মনে ন জুয়ায় / নিজ দেশ তেয়াগী কেন বিদেশ ন যায়’।
+   - তিনি বাংলা সাহিত্যের মধ্যযুগের কবি।
 
    </blockquote>
    </details>
@@ -10433,19 +10433,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (C) Rabindranath Tagore.** The couplet "দ্বার বন্ধ করে দিয়ে ভ্রমটারে রুখি / সত্য বলে, আমি তবে কোথা দিয়ে ঢুকি?" is Rabindranath's short poem 'একই পথ' from his book 'কণিকা' (1899).
+   **সঠিক উত্তর: (C) রবীন্দ্রনাথ ঠাকুর।** ‘দ্বার বন্ধ করে দিয়ে ভ্রমটারে রুখি / সত্য বলে, আমি তবে কোথা দিয়ে ঢুকি?’ পঙ্‌ক্তিদুটি রবীন্দ্রনাথের ছোট কবিতা ‘একই পথ’, যা আছে তাঁর ‘কণিকা’ (১৮৯৯) গ্রন্থে।
 
-   A *moral verse* (নীতিকবিতা) is a short poem that teaches a lesson. The couplet means: "If you shut the door to keep out error, Truth asks, 'then how shall I come in?'" In other words, truth and error enter by the same door. If we never risk a mistake, we also never discover anything new. It is a common *bhab-samprasaran* (idea expansion) topic in school exams.
+   *নীতিকবিতা* হলো সংক্ষিপ্ত কবিতা, যা শিক্ষা দেয়। পঙ্‌ক্তিদুটির অর্থ: ‘ভুলকে ঠেকাতে যদি দরজা বন্ধ করে দাও, সত্য জিজ্ঞেস করে — তবে আমি ঢুকব কোন পথে?’ অর্থাৎ সত্য ও ভুল একই দরজা দিয়ে আসে। ভুলের ঝুঁকি একেবারে না নিলে নতুন কিছু আবিষ্কারও হয় না। স্কুলের পরীক্ষায় এটি প্রচলিত একটি *ভাব-সম্প্রসারণের* বিষয়।
 
-   **Why the other options are wrong**
-   - (A) Lalon Shah wrote mystic Baul songs, not this verse.
-   - (B) Michael Madhusudan Dutt wrote 'মেঘনাদবধ কাব্য' and sonnets, not this couplet.
-   - (D) Krishnachandra Majumdar wrote moral verse too ('সদ্ভাবশতক'), but this couplet is Rabindranath's.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (A) লালন শাহ মরমি বাউল গান লিখেছেন, এই পঙ্‌ক্তি নয়।
+   - (B) মাইকেল মধুসূদন দত্ত লিখেছেন ‘মেঘনাদবধ কাব্য’ ও সনেট, এই পঙ্‌ক্তি নয়।
+   - (D) কৃষ্ণচন্দ্র মজুমদারও নীতিকবিতা লিখেছেন (‘সদ্ভাবশতক’), তবে এই পঙ্‌ক্তিটি রবীন্দ্রনাথের।
 
-   **Remember for the exam**
-   - 'কণিকা' (1899) is Rabindranath's book of tiny moral poems (two to four lines each).
-   - Other moral-verse poets: Krishnachandra Majumdar ("চিরসুখী জন ভ্রমে কি কখন..."), Rajanikanta Sen ('বাবুই পাখিরে ডাকি...' — 'স্বাধীনতার সুখ').
-   - 'কণিকা' belongs to his middle period, near 'কথা' and 'কাহিনী'.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ‘কণিকা’ (১৮৯৯) রবীন্দ্রনাথের ক্ষুদ্র নীতিকবিতার (দুই থেকে চার চরণের) গ্রন্থ।
+   - নীতিকবিতার অন্যান্য কবি: কৃষ্ণচন্দ্র মজুমদার (‘চিরসুখী জন ভ্রমে কি কখন...’), রজনীকান্ত সেন (‘বাবুই পাখিরে ডাকি...’ — ‘স্বাধীনতার সুখ’)।
+   - ‘কণিকা’ তাঁর মধ্যপর্বের রচনা, ‘কথা’ ও ‘কাহিনী’-র কাছাকাছি সময়ের।
 
    </blockquote>
    </details>
@@ -10462,19 +10462,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sheikh Hasina.** Among the options, Sheikh Hasina is the one who wrote about her youngest brother Sheikh Russel; her book on him is 'আমাদের ছোট রাসেল সোনা'.
+   **সঠিক উত্তর: (b) শেখ হাসিনা।** অপশনগুলোর মধ্যে শেখ হাসিনাই নিজের কনিষ্ঠ ভাই শেখ রাসেলকে নিয়ে লিখেছেন; তাঁকে নিয়ে লেখা তাঁর গ্রন্থ ‘আমাদের ছোট রাসেল সোনা’।
 
-   Sheikh Russel (born 18 October 1964) was the youngest son of Bangabandhu Sheikh Mujibur Rahman. He was killed with most of his family on 15 August 1975, at the age of ten. Sheikh Hasina, his elder sister, wrote memoir pieces about him — his birth at the Dhanmondi 32 house, his childhood and his death. Her book 'আমাদের ছোট রাসেল সোনা' (2019) tells his life in a simple story form for children. The question's title 'শেখ রাসেল' refers to this writing on Russel; it is not a separately catalogued book with that exact name.
+   শেখ রাসেল (জন্ম ১৮ অক্টোবর ১৯৬৪) ছিলেন বঙ্গবন্ধু শেখ মুজিবুর রহমানের কনিষ্ঠ পুত্র। ১৯৭৫ সালের ১৫ আগস্ট পরিবারের প্রায় সবার সঙ্গে দশ বছর বয়সে তাঁকে হত্যা করা হয়। তাঁর বড় বোন শেখ হাসিনা তাঁকে নিয়ে স্মৃতিকথা লিখেছেন — ধানমন্ডি ৩২ নম্বরের বাড়িতে তাঁর জন্ম, শৈশব ও মৃত্যু নিয়ে। তাঁর গ্রন্থ ‘আমাদের ছোট রাসেল সোনা’ (২০১৯) শিশুদের জন্য সহজ গল্পের আকারে রাসেলের জীবন বলে যায়। প্রশ্নের শিরোনাম ‘শেখ রাসেল’ বলতে রাসেলকে নিয়ে লেখা এই রচনাকেই বোঝানো হয়েছে; ঠিক ওই নামে আলাদা তালিকাভুক্ত কোনো বই নয়।
 
-   **Why the other options are wrong**
-   - (a) Sheikh Mujibur Rahman wrote 'অসমাপ্ত আত্মজীবনী', 'কারাগারের রোজনামচা' and 'আমার দেখা নয়াচীন', not a book on Russel.
-   - (c) Sheikh Rehana is not known as the author of this work.
-   - (d) Sajeeb Wazed Joy is not the author.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) শেখ মুজিবুর রহমান লিখেছেন ‘অসমাপ্ত আত্মজীবনী’, ‘কারাগারের রোজনামচা’ ও ‘আমার দেখা নয়াচীন’, রাসেলকে নিয়ে কোনো বই নয়।
+   - (c) শেখ রেহানা এই রচনার লেখক হিসেবে পরিচিত নন।
+   - (d) সজীব ওয়াজেদ জয় এর লেখক নন।
 
-   **Remember for the exam**
-   - Sheikh Hasina's books: 'শেখ মুজিব আমার পিতা', 'ওরা টোকাই কেন', 'সাদা কালো', 'আমাদের ছোট রাসেল সোনা'.
-   - Sheikh Russel was named after the philosopher Bertrand Russell.
-   - 18 October is observed as 'শেখ রাসেল দিবস'.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - শেখ হাসিনার গ্রন্থ: ‘শেখ মুজিব আমার পিতা’, ‘ওরা টোকাই কেন’, ‘সাদা কালো’, ‘আমাদের ছোট রাসেল সোনা’।
+   - দার্শনিক বার্ট্রান্ড রাসেলের নামেই শেখ রাসেলের নামকরণ।
+   - ১৮ অক্টোবর পালিত হয় ‘শেখ রাসেল দিবস’ হিসেবে।
 
    </blockquote>
    </details>
