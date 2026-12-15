@@ -1465,20 +1465,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1974.** Bangladesh became the 136th member of the United Nations on 17 September 1974.
+   **সঠিক উত্তর: (c) ১৯৭৪।** ১৯৭৪ সালের ১৭ সেপ্টেম্বর বাংলাদেশ জাতিসংঘের ১৩৬তম সদস্যপদ লাভ করে।
 
-   To join the UN, a country first needs a recommendation from the Security Council and then a vote in the General Assembly. Bangladesh's bid was blocked in 1972 by a **Chinese veto** (China was then supporting Pakistan). After Pakistan recognised Bangladesh in February 1974, China dropped its objection. The Security Council recommended Bangladesh on 10 June 1974 (Resolution 351), and the General Assembly admitted it on **17 September 1974**. A week later, on **25 September 1974**, Bangabandhu Sheikh Mujibur Rahman gave the first-ever speech in **Bangla** at the UN General Assembly.
+   জাতিসংঘে যোগ দিতে হলে কোনো দেশকে আগে নিরাপত্তা পরিষদের সুপারিশ পেতে হয়, তারপর সাধারণ পরিষদে ভোট হয়। ১৯৭২ সালে বাংলাদেশের আবেদন আটকে যায় **চীনের ভেটোতে** (তখন চীন পাকিস্তানকে সমর্থন করছিল)। ১৯৭৪ সালের ফেব্রুয়ারিতে পাকিস্তান বাংলাদেশকে স্বীকৃতি দেওয়ার পর চীন আপত্তি তুলে নেয়। নিরাপত্তা পরিষদ ১৯৭৪ সালের ১০ জুন বাংলাদেশের পক্ষে সুপারিশ করে (প্রস্তাব ৩৫১), আর সাধারণ পরিষদ **১৭ সেপ্টেম্বর ১৯৭৪** তারিখে সদস্যপদ দেয়। এর এক সপ্তাহ পরে, **২৫ সেপ্টেম্বর ১৯৭৪** তারিখে, বঙ্গবন্ধু শেখ মুজিবুর রহমান জাতিসংঘ সাধারণ পরিষদে ইতিহাসের প্রথম **বাংলা** ভাষণ দেন।
 
-   Why the other options are wrong:
-   - **1972**: the first application was vetoed by China.
-   - **1973**: still blocked; no admission that year.
-   - **1975**: wrong; membership came a year earlier.
+   বাকি অপশনগুলো কেন ভুল:
+   - **১৯৭২**: প্রথম আবেদনে চীন ভেটো দেয়।
+   - **১৯৭৩**: তখনো আটকে ছিল; সে বছর সদস্যপদ মেলেনি।
+   - **১৯৭৫**: ভুল; সদস্যপদ এসেছে তার এক বছর আগেই।
 
-   **Remember for the exam**
-   - UN membership: 136th member, 17 September 1974.
-   - Commonwealth: 18 April 1972. OIC: February 1974 (Lahore summit).
-   - First Bangla speech at the UN: 25 September 1974.
-   - Bangladesh is one of the largest troop contributors to UN peacekeeping.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জাতিসংঘের সদস্যপদ: ১৩৬তম সদস্য, ১৭ সেপ্টেম্বর ১৯৭৪।
+   - কমনওয়েলথ: ১৮ এপ্রিল ১৯৭২। ওআইসি: ফেব্রুয়ারি ১৯৭৪ (লাহোর শীর্ষ সম্মেলন)।
+   - জাতিসংঘে প্রথম বাংলা ভাষণ: ২৫ সেপ্টেম্বর ১৯৭৪।
+   - জাতিসংঘ শান্তিরক্ষা মিশনে বাংলাদেশ সর্বাধিক সেনা প্রেরণকারী দেশগুলোর একটি।
 
    </blockquote>
    </details>
@@ -1495,21 +1495,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 495.** At the time of this exam (June 2025), Bangladesh had 495 upazilas.
+   **সঠিক উত্তর: (c) ৪৯৫।** এই পরীক্ষার সময় (জুন ২০২৫) বাংলাদেশে উপজেলার সংখ্যা ছিল ৪৯৫টি।
 
-   An *upazila* (sub-district) is the second-lowest tier of administration, below a district (*zila*) and above a union. The number keeps growing as the government splits large upazilas. In July 2021 three new upazilas were approved (including **Eidgaon** in Cox's Bazar, **Madhyanagar** in Sunamganj and **Dasar** in Madaripur), taking the total to **495**. That figure stayed in use until 2026. Note: in May 2026 the government approved five more upazilas, so later sources give about **500**. Always answer with the count valid on the exam date.
+   *উপজেলা* হলো প্রশাসনের দ্বিতীয় নিম্নতম স্তর, জেলার নিচে আর ইউনিয়নের ওপরে। বড় উপজেলা ভাগ করার কারণে সরকার সময়ে সময়ে সংখ্যা বাড়ায়। ২০২১ সালের জুলাইয়ে তিনটি নতুন উপজেলা অনুমোদন পায় (কক্সবাজারের **ঈদগাঁও**, সুনামগঞ্জের **মধ্যনগর** ও মাদারীপুরের **ডাসার**), ফলে মোট সংখ্যা দাঁড়ায় **৪৯৫**। এই সংখ্যাই ২০২৬ সাল পর্যন্ত চালু ছিল। লক্ষণীয়: ২০২৬ সালের মে মাসে সরকার আরও পাঁচটি উপজেলা অনুমোদন করে, তাই পরবর্তী উৎসগুলোতে সংখ্যা প্রায় **৫০০** দেখা যায়। পরীক্ষার তারিখে যে সংখ্যা কার্যকর, উত্তরে সেটিই লিখতে হবে।
 
-   Why the other options are wrong:
-   - **492** was the count before the 2021 additions.
-   - **595** is a distractor with no basis.
-   - **498** is not the official count at the exam date.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৪৯২** ছিল ২০২১ সালের সংযোজনের আগের সংখ্যা।
+   - **৫৯৫** ভিত্তিহীন একটি বিভ্রান্তিকর অপশন।
+   - **৪৯৮** পরীক্ষার তারিখে সরকারি সংখ্যা ছিল না।
 
-   **Remember for the exam**
-   - Divisions: **8** (newest: Mymensingh, 2015).
-   - Districts: **64**.
-   - Upazilas: **495** (2021–2025); newest additions in 2026 bring it near 500.
-   - Largest upazila by area: Shyamnagar (Satkhira).
-   - Unions: about 4,500.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিভাগ: **৮**টি (সর্বশেষ: ময়মনসিংহ, ২০১৫)।
+   - জেলা: **৬৪**টি।
+   - উপজেলা: **৪৯৫** (২০২১–২০২৫); ২০২৬ সালের নতুন সংযোজনে সংখ্যা ৫০০-র কাছাকাছি।
+   - আয়তনে বৃহত্তম উপজেলা: শ্যামনগর (সাতক্ষীরা)।
+   - ইউনিয়ন: প্রায় ৪,৫০০টি।
 
    </blockquote>
    </details>
@@ -1526,19 +1526,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Rangamati.** Rangamati Hill District is the largest district of Bangladesh by area, about 6,116 sq km.
+   **সঠিক উত্তর: (d) রাঙামাটি।** আয়তনে বাংলাদেশের বৃহত্তম জেলা রাঙামাটি পার্বত্য জেলা, প্রায় ৬,১১৬ বর্গকিলোমিটার।
 
-   Rangamati is one of the three hill districts of the Chittagong Hill Tracts (with Bandarban and Khagrachhari), in Chattogram division. About 1,290 sq km of its area is water, mostly **Kaptai Lake**, the largest man-made lake in Bangladesh. It also borders both India and Myanmar.
+   চট্টগ্রাম বিভাগের অন্তর্গত রাঙামাটি পার্বত্য চট্টগ্রামের তিন পার্বত্য জেলার একটি (বাকি দুটি বান্দরবান ও খাগড়াছড়ি)। এর প্রায় ১,২৯০ বর্গকিলোমিটার এলাকা জলভাগ, যার বড় অংশই **কাপ্তাই হ্রদ**, বাংলাদেশের বৃহত্তম কৃত্রিম হ্রদ। এই জেলার সীমানা ভারত ও মিয়ানমার দুই দেশের সঙ্গেই লেগে আছে।
 
-   Why the other options are wrong:
-   - **Chattogram** is big and very populous but smaller in area (about 5,280 sq km).
-   - **Cox's Bazar** is about 2,490 sq km.
-   - **Khulna** is about 4,390 sq km.
+   বাকি অপশনগুলো কেন ভুল:
+   - **চট্টগ্রাম** বড় ও অত্যন্ত জনবহুল হলেও আয়তনে ছোট (প্রায় ৫,২৮০ বর্গকিলোমিটার)।
+   - **কক্সবাজার** প্রায় ২,৪৯০ বর্গকিলোমিটার।
+   - **খুলনা** প্রায় ৪,৩৯০ বর্গকিলোমিটার।
 
-   **Remember for the exam**
-   - Largest district by area: **Rangamati**; smallest: **Narayanganj** (about 700 sq km).
-   - Largest division by area: **Chattogram**; smallest: **Mymensingh**.
-   - Most populous district: **Dhaka**; least populous: **Bandarban**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - আয়তনে বৃহত্তম জেলা: **রাঙামাটি**; ক্ষুদ্রতম: **নারায়ণগঞ্জ** (প্রায় ৭০০ বর্গকিলোমিটার)।
+   - আয়তনে বৃহত্তম বিভাগ: **চট্টগ্রাম**; ক্ষুদ্রতম: **ময়মনসিংহ**।
+   - সর্বাধিক জনবহুল জেলা: **ঢাকা**; সর্বনিম্ন জনসংখ্যার জেলা: **বান্দরবান**।
 
    </blockquote>
    </details>
@@ -1555,19 +1555,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 75%.** The Population and Housing Census 2022 put Bangladesh's literacy rate at 74.66%, which rounds to about 75%.
+   **সঠিক উত্তর: (c) ৭৫%।** জনশুমারি ও গৃহগণনা ২০২২ অনুযায়ী বাংলাদেশের সাক্ষরতার হার ৭৪.৬৬ শতাংশ, যা প্রায় ৭৫ শতাংশে দাঁড়ায়।
 
-   The *literacy rate* is the percentage of people (aged 7 years and above in the census) who can read and write. The 2022 census was the first digital census of Bangladesh, run by the Bangladesh Bureau of Statistics (BBS). It showed a big jump from **51.77% in 2011** to **74.66% in 2022**. Other BBS surveys give slightly different numbers (for example, HIES 2022 gave about 74%, and later Sample Vital Statistics gave near 77–78%), but the census figure of about 75% is the standard exam answer.
+   *সাক্ষরতার হার* মানে, জনসংখ্যার কত শতাংশ মানুষ (শুমারিতে ৭ বছর ও তদূর্ধ্ব) পড়তে ও লিখতে পারে। ২০২২ সালের শুমারিটি ছিল বাংলাদেশের প্রথম ডিজিটাল শুমারি, যা পরিচালনা করে বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস)। এতে বড় উল্লম্ফন দেখা যায়: **২০১১ সালের ৫১.৭৭ শতাংশ** থেকে **২০২২ সালে ৭৪.৬৬ শতাংশ**। বিবিএসের অন্য জরিপে সংখ্যা কিছুটা আলাদা আসে (যেমন এইচআইইএস ২০২২-এ প্রায় ৭৪ শতাংশ, আর পরবর্তী স্যাম্পল ভাইটাল স্ট্যাটিস্টিকসে প্রায় ৭৭–৭৮ শতাংশ), তবে পরীক্ষায় আদর্শ উত্তর শুমারির প্রায় ৭৫ শতাংশই।
 
-   Why the other options are wrong:
-   - **60%** and **70%** are below the census figure.
-   - **80%** is above any official figure for that period.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৬০%** ও **৭০%** শুমারির সংখ্যার চেয়ে কম।
+   - **৮০%** ওই সময়ের কোনো সরকারি হিসাবের চেয়েই বেশি।
 
-   **Remember for the exam**
-   - Census 2022: male literacy 76.56%, female 72.82%.
-   - Urban 81.28%, rural 71.56%.
-   - Highest division: Dhaka (78.09%); lowest: Mymensingh (67.09%).
-   - Total population (Census 2022, adjusted): about 169.8 million.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - শুমারি ২০২২: পুরুষের সাক্ষরতা ৭৬.৫৬%, নারীর ৭২.৮২%।
+   - শহরে ৮১.২৮%, গ্রামে ৭১.৫৬%।
+   - সর্বোচ্চ বিভাগ: ঢাকা (৭৮.০৯%); সর্বনিম্ন: ময়মনসিংহ (৬৭.০৯%)।
+   - মোট জনসংখ্যা (শুমারি ২০২২, সমন্বিত): প্রায় ১৬ কোটি ৯৮ লাখ।
 
    </blockquote>
    </details>
@@ -1584,19 +1584,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Dhaka.** Bir Sreshtho Flight Lieutenant Matiur Rahman was born in Dhaka on 29 October 1941.
+   **সঠিক উত্তর: (a) ঢাকা।** বীরশ্রেষ্ঠ ফ্লাইট লেফটেন্যান্ট মতিউর রহমানের জন্ম ঢাকায়, ১৯৪১ সালের ২৯ অক্টোবর।
 
-   He was born at **109 Agha Sadek Road, Old Dhaka**, in a house called "Mobarak Lodge". His ancestral (family) home is in **Ramnagar village, Raipura upazila, Narsingdi**. He was a Bengali pilot in the Pakistan Air Force. On **20 August 1971** he tried to fly a T-33 trainer jet from Karachi to India to join the Liberation War. The jet crashed near Thatta, and he died. He was given the **Bir Sreshtho**, the highest gallantry award of Bangladesh. His remains were brought back to Dhaka in 2006.
+   তাঁর জন্ম **পুরান ঢাকার ১০৯ আগা সাদেক রোডে**, ‘মোবারক লজ’ নামের বাড়িতে। তাঁর পৈতৃক নিবাস **নরসিংদীর রায়পুরা উপজেলার রামনগর গ্রামে**। তিনি ছিলেন পাকিস্তান বিমানবাহিনীর বাঙালি পাইলট। **১৯৭১ সালের ২০ আগস্ট** তিনি মুক্তিযুদ্ধে যোগ দিতে করাচি থেকে একটি টি-৩৩ প্রশিক্ষণ জেট নিয়ে ভারতের দিকে উড়াল দেওয়ার চেষ্টা করেন। থাট্টার কাছে বিমানটি বিধ্বস্ত হলে তিনি শহীদ হন। তাঁকে বাংলাদেশের সর্বোচ্চ বীরত্বসূচক খেতাব **বীরশ্রেষ্ঠ** দেওয়া হয়। ২০০৬ সালে তাঁর দেহাবশেষ ঢাকায় ফিরিয়ে আনা হয়।
 
-   Why the other options are wrong:
-   - **Gazipur**: no link to his birth.
-   - **Brahmanbaria**: Bir Sreshtho Mostafa Kamal is buried there, but it has no link to Matiur Rahman's birth.
-   - **Kishoreganj**: not his birthplace.
+   বাকি অপশনগুলো কেন ভুল:
+   - **গাজীপুর**: তাঁর জন্মের সঙ্গে কোনো সম্পর্ক নেই।
+   - **ব্রাহ্মণবাড়িয়া**: সেখানে বীরশ্রেষ্ঠ মোস্তফা কামাল সমাহিত, তবে মতিউর রহমানের জন্মের সঙ্গে এর যোগ নেই।
+   - **কিশোরগঞ্জ**: এটি তাঁর জন্মস্থান নয়।
 
-   **Remember for the exam**
-   - There are **7 Bir Sreshthos**: Mohiuddin Jahangir, Mostafa Kamal, Hamidur Rahman, Munshi Abdur Rouf, Nur Mohammad Sheikh, Ruhul Amin, Matiur Rahman.
-   - Only Air Force Bir Sreshtho: **Matiur Rahman**. Only Navy: **Ruhul Amin**.
-   - Bangladesh Air Force base in Jashore is named after Matiur Rahman.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বীরশ্রেষ্ঠ **৭ জন**: মহিউদ্দিন জাহাঙ্গীর, মোস্তফা কামাল, হামিদুর রহমান, মুন্সী আব্দুর রউফ, নূর মোহাম্মদ শেখ, রুহুল আমিন, মতিউর রহমান।
+   - বিমানবাহিনীর একমাত্র বীরশ্রেষ্ঠ: **মতিউর রহমান**। নৌবাহিনীর একমাত্র: **রুহুল আমিন**।
+   - যশোরে বাংলাদেশ বিমানবাহিনীর ঘাঁটিটি মতিউর রহমানের নামে নামকরণ করা হয়েছে।
 
    </blockquote>
    </details>
@@ -1613,19 +1613,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Saka Haphong.** Saka Haphong (also called Mowdok Mual) in Thanchi, Bandarban, is measured at about 1,052–1,064 m and is widely accepted as the highest peak of Bangladesh.
+   **সঠিক উত্তর: (a) সাকা হাফং।** বান্দরবানের থানচিতে অবস্থিত সাকা হাফং (মোদক মুয়াল নামেও পরিচিত) উচ্চতায় প্রায় ১,০৫২–১,০৬৪ মিটার, আর একেই এখন ব্যাপকভাবে বাংলাদেশের সর্বোচ্চ চূড়া ধরা হয়।
 
-   The "highest peak" has changed in textbooks over time. For years **Keokradong** (about 986 m) was taught as the highest. Later, the government named **Tajingdong** (also called **Bijoy**) as the highest. But GPS measurements by mountaineers (for example in 2006) found Saka Haphong, on the Myanmar border, to be taller than both. Most modern sources and recent exam keys now give Saka Haphong. Note that this is still not fully settled officially; the Survey of Bangladesh started a fresh survey in 2026.
+   ‘সর্বোচ্চ চূড়া’ পাঠ্যবইয়ে সময়ের সঙ্গে বদলেছে। বহু বছর **কেওক্রাডং**-কে (প্রায় ৯৮৬ মিটার) সর্বোচ্চ বলে পড়ানো হতো। পরে সরকার **তাজিংডং** (যা **বিজয়** নামেও পরিচিত)-কে সর্বোচ্চ বলে ঘোষণা করে। কিন্তু পর্বতারোহীদের জিপিএস পরিমাপে (যেমন ২০০৬ সালে) দেখা যায়, মিয়ানমার সীমান্তে অবস্থিত সাকা হাফং এ দুটির চেয়েই উঁচু। আধুনিক অধিকাংশ উৎস ও সাম্প্রতিক পরীক্ষার উত্তরপত্রে এখন সাকা হাফংয়ের নামই আসে। মনে রাখতে হবে, সরকারিভাবে বিষয়টি এখনো পুরোপুরি নিষ্পত্তি হয়নি; সার্ভে অব বাংলাদেশ ২০২৬ সালে নতুন করে জরিপ শুরু করেছে।
 
-   Why the other options are wrong:
-   - **Bijoy (Tajingdong)**: once named highest by the government, but measured lower than Saka Haphong.
-   - **Dumlong**: a peak in Rangamati, lower than Saka Haphong.
-   - **Keokradong**: the old textbook answer, about 986 m.
+   বাকি অপশনগুলো কেন ভুল:
+   - **বিজয় (তাজিংডং)**: এক সময় সরকার একে সর্বোচ্চ বলেছিল, তবে পরিমাপে এটি সাকা হাফংয়ের চেয়ে নিচু।
+   - **ডুমলং**: রাঙামাটির একটি চূড়া, সাকা হাফংয়ের চেয়ে নিচু।
+   - **কেওক্রাডং**: পুরোনো পাঠ্যবইয়ের উত্তর, প্রায় ৯৮৬ মিটার।
 
-   **Remember for the exam**
-   - All these peaks are in the **Chittagong Hill Tracts**, mostly in **Bandarban**.
-   - Highest peak: **Saka Haphong (Mowdok Mual)**; old answers: Tajingdong (Bijoy), Keokradong.
-   - Keokradong is about 986 m, clearly lower than Saka Haphong.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - এই চূড়াগুলো সবই **পার্বত্য চট্টগ্রামে**, বেশির ভাগই **বান্দরবানে**।
+   - সর্বোচ্চ চূড়া: **সাকা হাফং (মোদক মুয়াল)**; পুরোনো উত্তর: তাজিংডং (বিজয়), কেওক্রাডং।
+   - কেওক্রাডং প্রায় ৯৮৬ মিটার, সাকা হাফংয়ের চেয়ে স্পষ্টতই নিচু।
 
    </blockquote>
    </details>
