@@ -2013,21 +2013,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Gas.** Natural gas is the main fuel for electricity generation in Bangladesh.
+   **সঠিক উত্তর: (খ) গ্যাস।** বাংলাদেশে বিদ্যুৎ উৎপাদনের প্রধান জ্বালানি প্রাকৃতিক গ্যাস।
 
-   Bangladesh has its own natural gas fields, so for decades most of its power plants were built to burn gas. Gas-fired plants produced around two-thirds of the country's electricity in the ten years to 2022. Even after new coal plants (Payra, Rampal, Matarbari) came online and gas supply fell short, gas still had the largest share: about **55% of grid generation in 2023** by PGCB data (around 59% by the think-tank Ember). Coal, oil (furnace oil and diesel), imported power from India, and renewables share the rest.
+   বাংলাদেশের নিজস্ব প্রাকৃতিক গ্যাসক্ষেত্র আছে, তাই কয়েক দশক ধরে বেশির ভাগ বিদ্যুৎকেন্দ্রই তৈরি হয়েছে গ্যাস পোড়ানোর উপযোগী করে। ২০২২ সাল পর্যন্ত দশ বছরে দেশের বিদ্যুতের প্রায় দুই-তৃতীয়াংশ এসেছে গ্যাসভিত্তিক কেন্দ্র থেকে। নতুন কয়লাভিত্তিক কেন্দ্র (পায়রা, রামপাল, মাতারবাড়ী) চালু হওয়ার এবং গ্যাস সরবরাহে ঘাটতি দেখা দেওয়ার পরেও গ্যাসের অংশই সবচেয়ে বড়: পিজিসিবির তথ্য অনুযায়ী **২০২৩ সালে গ্রিড উৎপাদনের প্রায় ৫৫ শতাংশ** (গবেষণা সংস্থা এম্বারের হিসাবে প্রায় ৫৯ শতাংশ)। বাকি অংশ ভাগাভাগি করে কয়লা, তেল (ফার্নেস অয়েল ও ডিজেল), ভারত থেকে আমদানি করা বিদ্যুৎ এবং নবায়নযোগ্য উৎস।
 
-   Why the other options are wrong:
-   - **(ক) Coal**: its share rose sharply in 2023 but is still far below gas.
-   - **(গ) Oil**: used mainly in rental and peaking plants; costly and a smaller share.
-   - **(ঘ) Hydro**: only one plant, **Kaptai** (about 230 MW), a very small share.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) কয়লা**: ২০২৩ সালে এর অংশ দ্রুত বেড়েছে, তবু গ্যাসের চেয়ে অনেক কম।
+   - **(গ) তেল**: মূলত রেন্টাল ও পিকিং কেন্দ্রে ব্যবহৃত; ব্যয়বহুল এবং অংশ কম।
+   - **(ঘ) জলবিদ্যুৎ**: কেন্দ্র মাত্র একটি, **কাপ্তাই** (প্রায় ২৩০ মেগাওয়াট), অংশ খুবই সামান্য।
 
-   **Remember for the exam**
-   - Main fuel for power: **natural gas**.
-   - Only hydroelectric plant: **Kaptai** (Karnaphuli river, Rangamati).
-   - Only coal mine-mouth plant: **Barapukuria** (Dinajpur).
-   - First nuclear plant: **Rooppur** (Ishwardi, Pabna), built with Russia.
-   - Largest power plant by capacity: **Payra** (1,320 MW, coal) and **Rampal** (1,320 MW, coal).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিদ্যুতের প্রধান জ্বালানি: **প্রাকৃতিক গ্যাস**।
+   - একমাত্র জলবিদ্যুৎ কেন্দ্র: **কাপ্তাই** (কর্ণফুলী নদী, রাঙামাটি)।
+   - একমাত্র খনিমুখ কয়লাভিত্তিক কেন্দ্র: **বড়পুকুরিয়া** (দিনাজপুর)।
+   - প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র: **রূপপুর** (ঈশ্বরদী, পাবনা), রাশিয়ার সহায়তায় নির্মিত।
+   - ক্ষমতার দিক থেকে বৃহত্তম বিদ্যুৎকেন্দ্র: **পায়রা** (১,৩২০ মেগাওয়াট, কয়লা) ও **রামপাল** (১,৩২০ মেগাওয়াট, কয়লা)।
 
    </blockquote>
    </details>
@@ -2044,28 +2044,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ka) 2nd summit.** Bangabandhu Sheikh Mujibur Rahman joined the 2nd Summit of the OIC, held in Lahore, Pakistan, in February 1974.
+   **সঠিক উত্তর: (ক) ২য় শীর্ষ সম্মেলন।** বঙ্গবন্ধু শেখ মুজিবুর রহমান ১৯৭৪ সালের ফেব্রুয়ারিতে পাকিস্তানের লাহোরে অনুষ্ঠিত ওআইসির ২য় শীর্ষ সম্মেলনে যোগ দেন।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The OIC (Organisation of Islamic Cooperation; in 1974 it was called the Organisation of the Islamic Conference) is a group of Muslim-majority countries. Its "summit" is the top-level meeting where heads of state or government meet. The first summit was held in Rabat, Morocco, in 1969. The second summit was held in Lahore from 22 to 24 February 1974. Just before it opened, Pakistan formally recognised Bangladesh, and Bangabandhu then flew to Lahore and attended the summit. Bangladesh became an OIC member in 1974.
+   ওআইসি (অর্গানাইজেশন অব ইসলামিক কোঅপারেশন; ১৯৭৪ সালে এর নাম ছিল অর্গানাইজেশন অব দ্য ইসলামিক কনফারেন্স) মুসলিম–সংখ্যাগরিষ্ঠ দেশগুলোর একটি জোট। এর ‘শীর্ষ সম্মেলন’ হলো সর্বোচ্চ পর্যায়ের বৈঠক, যেখানে রাষ্ট্র বা সরকারপ্রধানরা মিলিত হন। প্রথম শীর্ষ সম্মেলন হয় ১৯৬৯ সালে মরক্কোর রাবাতে। দ্বিতীয় শীর্ষ সম্মেলন হয় লাহোরে, ১৯৭৪ সালের ২২ থেকে ২৪ ফেব্রুয়ারি। সম্মেলন শুরুর ঠিক আগে পাকিস্তান আনুষ্ঠানিকভাবে বাংলাদেশকে স্বীকৃতি দেয়, এরপরই বঙ্গবন্ধু লাহোরে উড়ে গিয়ে সম্মেলনে যোগ দেন। বাংলাদেশ ওআইসির সদস্য হয় ১৯৭৪ সালে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (kha) 3rd: the 3rd summit was held in Makkah and Taif in 1981, long after Bangabandhu's death (1975).
-   - (ga) 4th: the 4th summit was in Casablanca in 1984.
-   - (gha) 5th: the 5th summit was in Kuwait in 1987.
+   - (খ) ৩য়: ৩য় শীর্ষ সম্মেলন হয় ১৯৮১ সালে মক্কা ও তায়েফে, বঙ্গবন্ধুর মৃত্যুর (১৯৭৫) অনেক পরে।
+   - (গ) ৪র্থ: ৪র্থ শীর্ষ সম্মেলন হয় ১৯৮৪ সালে কাসাব্লাঙ্কায়।
+   - (ঘ) ৫ম: ৫ম শীর্ষ সম্মেলন হয় ১৯৮৭ সালে কুয়েতে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | OIC founded | 1969 (Rabat) |
-   | OIC headquarters | Jeddah, Saudi Arabia |
-   | 2nd OIC summit | Lahore, 22-24 February 1974 |
-   | Bangladesh joined OIC | 1974 |
-   | Pakistan recognised Bangladesh | 22 February 1974, on the eve of the Lahore summit |
-   | Bangabandhu's first speech in Bangla at the UN | 25 September 1974 |
+   | ওআইসি প্রতিষ্ঠা | ১৯৬৯ (রাবাত) |
+   | ওআইসির সদর দপ্তর | জেদ্দা, সৌদি আরব |
+   | ২য় ওআইসি শীর্ষ সম্মেলন | লাহোর, ২২-২৪ ফেব্রুয়ারি ১৯৭৪ |
+   | বাংলাদেশের ওআইসিতে যোগদান | ১৯৭৪ |
+   | পাকিস্তানের বাংলাদেশকে স্বীকৃতি | ২২ ফেব্রুয়ারি ১৯৭৪, লাহোর সম্মেলনের প্রাক্কালে |
+   | জাতিসংঘে বঙ্গবন্ধুর প্রথম বাংলা ভাষণ | ২৫ সেপ্টেম্বর ১৯৭৪ |
 
    </blockquote>
    </details>
@@ -2082,25 +2082,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (kha) Eastern Bengal and Assam.** The Partition of Bengal in 1905 created a new province called "Eastern Bengal and Assam", with Dhaka as its capital.
+   **সঠিক উত্তর: (খ) পূর্ববঙ্গ ও আসাম।** ১৯০৫ সালের বঙ্গভঙ্গে ‘পূর্ববঙ্গ ও আসাম’ নামে নতুন একটি প্রদেশ গঠিত হয়, যার রাজধানী ছিল ঢাকা।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   In 1905 the Viceroy Lord Curzon split the large Bengal Presidency into two parts. The eastern districts of Bengal were joined with Assam to form a new province, *Eastern Bengal and Assam*. Its capital was Dhaka, and Shillong was its summer capital. The partition came into force on 16 October 1905. The British said it would make administration easier, but many Bengalis saw it as a "divide and rule" move, and the protest grew into the Swadeshi movement. The partition was cancelled in 1911 (announced at the Delhi Durbar by King George V).
+   ১৯০৫ সালে বড়লাট লর্ড কার্জন বিশাল বেঙ্গল প্রেসিডেন্সিকে দুই ভাগে ভাগ করেন। বাংলার পূর্বাঞ্চলের জেলাগুলোকে আসামের সঙ্গে জুড়ে গঠিত হয় নতুন প্রদেশ *পূর্ববঙ্গ ও আসাম*। এর রাজধানী হয় ঢাকা, আর গ্রীষ্মকালীন রাজধানী শিলং। বঙ্গভঙ্গ কার্যকর হয় ১৯০৫ সালের ১৬ অক্টোবর। ব্রিটিশরা বলেছিল এতে প্রশাসন চালানো সহজ হবে, কিন্তু বহু বাঙালি একে দেখেছিলেন ‘ভাগ করো, শাসন করো’ নীতির চাল হিসেবে, আর সেই প্রতিবাদ রূপ নেয় স্বদেশি আন্দোলনে। ১৯১১ সালে বঙ্গভঙ্গ রদ করা হয় (দিল্লি দরবারে রাজা পঞ্চম জর্জ এই ঘোষণা দেন)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka) Eastern Bengal and Bihar: Bihar stayed with the western part of Bengal in 1905.
-   - (ga) Eastern Bengal and Orissa: Orissa (Odisha) also stayed with western Bengal.
-   - (gha) Eastern Bengal and West Bengal: these are two halves, not one new province.
+   - (ক) পূর্ববঙ্গ ও বিহার: ১৯০৫ সালে বিহার থেকে যায় বাংলার পশ্চিমাংশের সঙ্গে।
+   - (গ) পূর্ববঙ্গ ও উড়িষ্যা: উড়িষ্যাও (ওড়িশা) পশ্চিমবঙ্গের সঙ্গেই থেকে যায়।
+   - (ঘ) পূর্ববঙ্গ ও পশ্চিমবঙ্গ: এ দুটি তো দুই অর্ধাংশ, নতুন একটি প্রদেশ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Partition of Bengal: 1905, by Lord Curzon; took effect on 16 October 1905.
-   - New province: Eastern Bengal and Assam; capital Dhaka.
-   - First Lieutenant Governor of the new province: Sir Bampfylde Fuller.
-   - Partition cancelled: 1911 (Delhi Durbar, King George V); came into effect in 1912.
-   - Movement against it: the Swadeshi (boycott of British goods) movement.
+   - বঙ্গভঙ্গ: ১৯০৫, লর্ড কার্জনের মাধ্যমে; কার্যকর ১৬ অক্টোবর ১৯০৫।
+   - নতুন প্রদেশ: পূর্ববঙ্গ ও আসাম; রাজধানী ঢাকা।
+   - নতুন প্রদেশের প্রথম লেফটেন্যান্ট গভর্নর: স্যার ব্যামফিল্ড ফুলার।
+   - বঙ্গভঙ্গ রদ: ১৯১১ (দিল্লি দরবার, রাজা পঞ্চম জর্জ); কার্যকর হয় ১৯১২ সালে।
+   - এর বিরুদ্ধে আন্দোলন: স্বদেশি (ব্রিটিশ পণ্য বর্জন) আন্দোলন।
 
    </blockquote>
    </details>
@@ -2117,28 +2117,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Rangamati.** Rangamati Hill District is the largest district of Bangladesh by area, about 6,116 sq km.
+   **সঠিক উত্তর: (c) রাঙামাটি।** আয়তনে বাংলাদেশের বৃহত্তম জেলা রাঙামাটি পার্বত্য জেলা, প্রায় ৬,১১৬ বর্গকিলোমিটার।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Rangamati is one of the three hill districts of the Chittagong Hill Tracts. Its area is about 6,116 sq km, which is more than any other district. A big part of it is water, because Kaptai Lake — a man-made lake formed by the Kaptai Dam on the Karnaphuli River — lies inside it.
+   রাঙামাটি পার্বত্য চট্টগ্রামের তিন পার্বত্য জেলার একটি। এর আয়তন প্রায় ৬,১১৬ বর্গকিলোমিটার, যা অন্য যেকোনো জেলার চেয়ে বেশি। এর একটি বড় অংশই জলভাগ, কারণ কর্ণফুলী নদীর ওপর কাপ্তাই বাঁধ দিয়ে তৈরি কৃত্রিম হ্রদ কাপ্তাই লেক এই জেলার ভেতরেই পড়েছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Dhaka: the most populous district, but small in area.
-   - (b) Chittagong: large and important, but smaller in area than Rangamati.
-   - (d) Mymensingh: a large plain-land district, but still smaller than Rangamati.
+   - (a) ঢাকা: সর্বাধিক জনবহুল জেলা, তবে আয়তনে ছোট।
+   - (b) চট্টগ্রাম: বড় ও গুরুত্বপূর্ণ, কিন্তু আয়তনে রাঙামাটির চেয়ে ছোট।
+   - (d) ময়মনসিংহ: সমতলের একটি বড় জেলা, তবু রাঙামাটির চেয়ে ছোট।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Largest district by area | Rangamati |
-   | Smallest district by area | Narayanganj |
-   | Largest division by area | Chattogram |
-   | Largest upazila by area | Shyamnagar (Satkhira) |
-   | Three hill districts | Rangamati, Khagrachhari, Bandarban |
-   | Largest man-made lake | Kaptai Lake (Rangamati) |
+   | আয়তনে বৃহত্তম জেলা | রাঙামাটি |
+   | আয়তনে ক্ষুদ্রতম জেলা | নারায়ণগঞ্জ |
+   | আয়তনে বৃহত্তম বিভাগ | চট্টগ্রাম |
+   | আয়তনে বৃহত্তম উপজেলা | শ্যামনগর (সাতক্ষীরা) |
+   | তিন পার্বত্য জেলা | রাঙামাটি, খাগড়াছড়ি, বান্দরবান |
+   | বৃহত্তম কৃত্রিম হ্রদ | কাপ্তাই হ্রদ (রাঙামাটি) |
 
    </blockquote>
    </details>
@@ -2155,29 +2155,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Barapukuria in Dinajpur.** Barapukuria in Parbatipur upazila of Dinajpur is the country's best-known coal mine and the only one producing coal.
+   **সঠিক উত্তর: (a) দিনাজপুরের বড়পুকুরিয়া।** দিনাজপুরের পার্বতীপুর উপজেলার বড়পুকুরিয়াই দেশের সবচেয়ে পরিচিত কয়লাখনি এবং একমাত্র উৎপাদনরত কয়লাখনি।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Bangladesh's coal lies deep underground in the north-west (the Gondwana coal basins). Barapukuria is an underground mine run by Barapukuria Coal Mining Company Limited, a company under Petrobangla. It started commercial production in 2005, and its coal feeds the Barapukuria coal power plant next to it. Other coal fields such as Phulbari, Khalashpir and Jamalganj have been found, but they are not being mined, so Barapukuria is the answer exam keys expect for "largest coal mine".
+   বাংলাদেশের কয়লা রয়েছে উত্তর-পশ্চিমাঞ্চলের ভূগর্ভের গভীরে (গন্ডোয়ানা কয়লা অববাহিকায়)। বড়পুকুরিয়া একটি ভূগর্ভস্থ খনি, যা পরিচালনা করে পেট্রোবাংলার অধীন বড়পুকুরিয়া কোল মাইনিং কোম্পানি লিমিটেড। ২০০৫ সালে এখানে বাণিজ্যিক উৎপাদন শুরু হয়, আর এই খনির কয়লা দিয়েই চলে পাশের বড়পুকুরিয়া কয়লাভিত্তিক বিদ্যুৎকেন্দ্র। ফুলবাড়ী, খালাসপীর ও জামালগঞ্জের মতো অন্য কয়লাক্ষেত্রও পাওয়া গেছে, তবে সেখানে খনন হচ্ছে না; তাই ‘বৃহত্তম কয়লাখনি’ প্রশ্নে পরীক্ষার উত্তরপত্রে বড়পুকুরিয়ার নামই আশা করা হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) Sylhet: known for natural gas fields and stone/limestone, not a major coal mine.
-   - (c) Gazipur: has no coal mine.
-   - (d) Rajshahi: no working coal mine (the nearby coal fields such as Jamalganj are in Joypurhat).
+   - (b) সিলেট: পরিচিত প্রাকৃতিক গ্যাসক্ষেত্র আর পাথর/চুনাপাথরের জন্য, বড় কোনো কয়লাখনির জন্য নয়।
+   - (c) গাজীপুর: এখানে কোনো কয়লাখনি নেই।
+   - (d) রাজশাহী: সচল কোনো কয়লাখনি নেই (কাছাকাছি জামালগঞ্জের মতো কয়লাক্ষেত্র জয়পুরহাটে)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Coal field | District |
+   | কয়লাক্ষেত্র | জেলা |
    |---|---|
-   | Barapukuria (only producing mine) | Dinajpur |
-   | Phulbari | Dinajpur |
-   | Dighipara | Dinajpur |
-   | Khalashpir | Rangpur |
-   | Jamalganj (deepest) | Joypurhat |
+   | বড়পুকুরিয়া (একমাত্র উৎপাদনরত খনি) | দিনাজপুর |
+   | ফুলবাড়ী | দিনাজপুর |
+   | দীঘিপাড়া | দিনাজপুর |
+   | খালাসপীর | রংপুর |
+   | জামালগঞ্জ (গভীরতম) | জয়পুরহাট |
 
-   - Maddhapara (Dinajpur) is a hard-rock (granite) mine, not a coal mine.
+   - মধ্যপাড়া (দিনাজপুর) হলো কঠিন শিলার (গ্রানাইট) খনি, কয়লাখনি নয়।
 
    </blockquote>
    </details>
@@ -2194,29 +2194,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Tajuddin Ahmad.** Tajuddin Ahmad was the first Prime Minister of Bangladesh. He led the wartime Mujibnagar government in 1971.
+   **সঠিক উত্তর: (c) তাজউদ্দীন আহমদ।** তাজউদ্দীন আহমদ ছিলেন বাংলাদেশের প্রথম প্রধানমন্ত্রী। ১৯৭১ সালে তিনিই যুদ্ধকালীন মুজিবনগর সরকারের নেতৃত্ব দেন।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   After the Pakistan army's crackdown on 25 March 1971, Tajuddin Ahmad crossed into India and organised a government in exile. This government was formed on 10 April 1971 and took its oath on 17 April 1971 at Baidyanathtala (renamed Mujibnagar) in Meherpur. Bangabandhu Sheikh Mujibur Rahman, then held in Pakistan, was named President, Syed Nazrul Islam was Acting President, and Tajuddin Ahmad was Prime Minister. On 12 January 1972 Tajuddin stepped down so that Bangabandhu could become Prime Minister.
+   ১৯৭১ সালের ২৫ মার্চ পাকিস্তান সেনাবাহিনীর নৃশংস অভিযানের পর তাজউদ্দীন আহমদ ভারতে গিয়ে প্রবাসী সরকার গঠন করেন। এই সরকার গঠিত হয় ১৯৭১ সালের ১০ এপ্রিল এবং শপথ নেয় ১৭ এপ্রিল ১৯৭১ তারিখে, মেহেরপুরের বৈদ্যনাথতলায় (নাম বদলে রাখা হয় মুজিবনগর)। তখন পাকিস্তানে বন্দি বঙ্গবন্ধু শেখ মুজিবুর রহমানকে রাষ্ট্রপতি ঘোষণা করা হয়, সৈয়দ নজরুল ইসলাম হন অস্থায়ী রাষ্ট্রপতি, আর তাজউদ্দীন আহমদ হন প্রধানমন্ত্রী। ১৯৭২ সালের ১২ জানুয়ারি তাজউদ্দীন পদত্যাগ করেন, যাতে বঙ্গবন্ধু প্রধানমন্ত্রী হতে পারেন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Sheikh Mujibur Rahman: he was the first President; he became Prime Minister on 12 January 1972, after Tajuddin.
-   - (b) Abu Sayeed Chowdhury: he was the second President of Bangladesh (from 12 January 1972).
-   - (d) Humayun Rashid Choudhury: a diplomat and later Speaker of Parliament; never Prime Minister.
+   - (a) শেখ মুজিবুর রহমান: তিনি ছিলেন প্রথম রাষ্ট্রপতি; প্রধানমন্ত্রী হন ১৯৭২ সালের ১২ জানুয়ারি, তাজউদ্দীনের পরে।
+   - (b) আবু সাঈদ চৌধুরী: তিনি ছিলেন বাংলাদেশের দ্বিতীয় রাষ্ট্রপতি (১২ জানুয়ারি ১৯৭২ থেকে)।
+   - (d) হুমায়ুন রশীদ চৌধুরী: একজন কূটনীতিক ও পরে জাতীয় সংসদের স্পিকার; কখনো প্রধানমন্ত্রী ছিলেন না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Mujibnagar government post | Person |
+   | মুজিবনগর সরকারের পদ | ব্যক্তি |
    |---|---|
-   | President | Sheikh Mujibur Rahman |
-   | Acting President | Syed Nazrul Islam |
-   | Prime Minister | Tajuddin Ahmad |
-   | Foreign Minister | Khondaker Mostaq Ahmad |
-   | Finance Minister | M. Mansur Ali |
-   | Home, Relief and Rehabilitation | A. H. M. Qamaruzzaman |
-   | Commander-in-Chief | Colonel (later General) M. A. G. Osmani |
+   | রাষ্ট্রপতি | শেখ মুজিবুর রহমান |
+   | অস্থায়ী রাষ্ট্রপতি | সৈয়দ নজরুল ইসলাম |
+   | প্রধানমন্ত্রী | তাজউদ্দীন আহমদ |
+   | পররাষ্ট্রমন্ত্রী | খন্দকার মোশতাক আহমদ |
+   | অর্থমন্ত্রী | এম মনসুর আলী |
+   | স্বরাষ্ট্র, ত্রাণ ও পুনর্বাসন | এ এইচ এম কামারুজ্জামান |
+   | সর্বাধিনায়ক | কর্নেল (পরে জেনারেল) এম এ জি ওসমানী |
 
    </blockquote>
    </details>
