@@ -8480,20 +8480,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Pramatha Chaudhuri.** 'বই পড়া' ("Reading Books") is a well-known essay by Pramatha Chaudhuri, taken from his *Probondho Songroho*.
+   **সঠিক উত্তর: (খ) প্রমথ চৌধুরী।** ‘বই পড়া’ প্রমথ চৌধুরীর সুপরিচিত প্রবন্ধ, যা নেওয়া হয়েছে তাঁর *প্রবন্ধ সংগ্রহ* থেকে।
 
-   An **essay** (*probondho*) is a short piece of non-fiction prose that argues a point. In *Boi Pora*, Pramatha Chaudhuri argues that real education comes from reading books freely by choice, not from exam-focused schooling. He says that libraries are more important than schools and colleges for building a cultured mind, and that the habit of reading cannot be forced on anyone.
+   **প্রবন্ধ** হলো সংক্ষিপ্ত গদ্যরচনা, যেখানে যুক্তি দিয়ে কোনো বক্তব্য উপস্থাপন করা হয়। *বই পড়া* প্রবন্ধে প্রমথ চৌধুরী যুক্তি দেন, প্রকৃত শিক্ষা আসে স্বেচ্ছায় বই পড়া থেকে, পরীক্ষাকেন্দ্রিক পড়াশোনা থেকে নয়। তিনি বলেন, সংস্কৃতিমান মন গড়ে তোলার জন্য স্কুল-কলেজের চেয়ে লাইব্রেরি বেশি গুরুত্বপূর্ণ, আর বই পড়ার অভ্যাস কারও ওপর জোর করে চাপিয়ে দেওয়া যায় না।
 
-   Why the other options are wrong:
-   - **(ক) Rabindranath Tagore** — wrote many essays, but not *Boi Pora*.
-   - **(গ) Motaher Hossain Chowdhury** — wrote the essay *Sangskriti Katha* and *Shikkha O Monushotto*.
-   - **(ঘ) Hayat Mamud** — a later essayist and poet.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) রবীন্দ্রনাথ ঠাকুর** — বহু প্রবন্ধ লিখেছেন, তবে *বই পড়া* তাঁর নয়।
+   - **(গ) মোতাহের হোসেন চৌধুরী** — লিখেছেন *সংস্কৃতি কথা* ও *শিক্ষা ও মনুষ্যত্ব* প্রবন্ধ।
+   - **(ঘ) হায়াৎ মামুদ** — পরবর্তী কালের প্রাবন্ধিক ও কবি।
 
-   **Remember for the exam**
-   - Pramatha Chaudhuri's pen name: **Birbal**.
-   - He edited *Sabuj Patra* (1914), which made *cholito* Bangla the literary style.
-   - His books: *Tel-Nun-Lakri*, *Birbaler Halkhata*, *Char-Iyari Katha* (stories), *Nana Kotha*.
-   - He married Indira Devi, daughter of Satyendranath Tagore and niece of Rabindranath Tagore.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রমথ চৌধুরীর ছদ্মনাম: **বীরবল**।
+   - তিনি সম্পাদনা করেছেন *সবুজপত্র* (১৯১৪), যা চলিত বাংলাকে সাহিত্যের রীতিতে পরিণত করে।
+   - তাঁর গ্রন্থ: *তেল-নুন-লাকড়ি*, *বীরবলের হালখাতা*, *চার-ইয়ারি কথা* (গল্প), *নানা কথা*।
+   - তিনি বিয়ে করেন সত্যেন্দ্রনাথ ঠাকুরের কন্যা তথা রবীন্দ্রনাথের ভ্রাতুষ্পুত্রী ইন্দিরা দেবীকে।
 
    </blockquote>
    </details>
@@ -8511,26 +8511,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) অন্নদামঙ্গল (*Annadamangal*).** Bharatchandra Raygunakar wrote *Annadamangal* in 1752–53.
+   **সঠিক উত্তর: (গ) অন্নদামঙ্গল।** ভারতচন্দ্র রায়গুণাকর *অন্নদামঙ্গল* রচনা করেন ১৭৫২–৫৩ সালে।
 
-   A **Mangalkabya** is a long medieval Bangla poem that sings the praise of a deity and promises blessing (*mangal*) to those who hear it. Bharatchandra was the court poet of **Raja Krishnachandra Roy** of Nadia, who gave him the title *Raygunakar*. *Annadamangal* praises the goddess Annada (Annapurna) and has three parts; one part tells the story of *Vidya-Sundar*. It is regarded as the last major Mangalkabya, and with Bharatchandra's death (1760) the Middle Age of Bangla literature is said to end.
+   **মঙ্গলকাব্য** হলো মধ্যযুগের দীর্ঘ বাংলা কাব্য, যেখানে কোনো দেবদেবীর মাহাত্ম্য কীর্তন করা হয় এবং শ্রোতাদের *মঙ্গল* লাভের প্রতিশ্রুতি দেওয়া হয়। ভারতচন্দ্র ছিলেন নদীয়ার **রাজা কৃষ্ণচন্দ্র রায়ের** সভাকবি, যিনি তাঁকে *রায়গুণাকর* উপাধি দেন। *অন্নদামঙ্গল*-এ দেবী অন্নদার (অন্নপূর্ণা) মাহাত্ম্য বর্ণিত হয়েছে এবং এর তিনটি খণ্ড আছে; একটি খণ্ডে আছে *বিদ্যা-সুন্দর* উপাখ্যান। এটিকে গণ্য করা হয় শেষ উল্লেখযোগ্য মঙ্গলকাব্য হিসেবে, আর ভারতচন্দ্রের মৃত্যুর (১৭৬০) সঙ্গেই বাংলা সাহিত্যের মধ্যযুগের সমাপ্তি ধরা হয়।
 
-   Why the other options are wrong:
-   - **(ক) Abhaya Mangal** — another name for *Chandimangal* (Mukundaram's poem).
-   - **(খ) Shiva Mangal** — the *Shivayan* tradition (Rameshwar Bhattacharya), not Bharatchandra.
-   - **(ঘ) Chandi Mangal** — chief poet **Mukundaram Chakrabarti** (*Kobikonkon*).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) অভয়া মঙ্গল** — *চণ্ডীমঙ্গল*-এর (মুকুন্দরামের কাব্য) আরেক নাম।
+   - **(খ) শিব মঙ্গল** — *শিবায়ন* ধারার (রামেশ্বর ভট্টাচার্য) কাব্য, ভারতচন্দ্রের নয়।
+   - **(ঘ) চণ্ডী মঙ্গল** — প্রধান কবি **মুকুন্দরাম চক্রবর্তী** (*কবিকঙ্কণ*)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Mangalkabya | Main poet |
+   | মঙ্গলকাব্য | প্রধান কবি |
    |---|---|
-   | Manasamangal | Bijoy Gupta, Narayan Dev, Bipradas Pipilai |
-   | Chandimangal | Mukundaram Chakrabarti |
-   | Dharmamangal | Ghanaram Chakrabarti |
-   | Annadamangal | Bharatchandra Raygunakar |
-   | Shivayan | Rameshwar Bhattacharya |
+   | মনসামঙ্গল | বিজয় গুপ্ত, নারায়ণ দেব, বিপ্রদাস পিপিলাই |
+   | চণ্ডীমঙ্গল | মুকুন্দরাম চক্রবর্তী |
+   | ধর্মমঙ্গল | ঘনরাম চক্রবর্তী |
+   | অন্নদামঙ্গল | ভারতচন্দ্র রায়গুণাকর |
+   | শিবায়ন | রামেশ্বর ভট্টাচার্য |
 
-   - Famous line from *Annadamangal*: 'Amar Shontan Jeno Thake Dudhe-Bhate' (spoken by Ishwari Patni).
+   - *অন্নদামঙ্গল*-এর বিখ্যাত পঙ্‌ক্তি: ‘আমার সন্তান যেন থাকে দুধে-ভাতে’ (ঈশ্বরী পাটনীর উক্তি)।
 
    </blockquote>
    </details>
@@ -8548,25 +8548,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) আরেক ফাল্গুন (*Arek Falgun*).** It is a novel by **Zahir Raihan** (1969) about the Language Movement, so it is not Nazrul's work.
+   **সঠিক উত্তর: (ক) আরেক ফাল্গুন।** এটি **জহির রায়হানের** উপন্যাস (১৯৬৯), বিষয় ভাষা আন্দোলন; তাই এটি নজরুলের রচনা নয়।
 
-   *Arek Falgun* ("Another Spring") shows students in Dhaka observing 21 February a few years after 1952. It is one of the best-known novels on the Language Movement. Zahir Raihan was also a film-maker (*Jibon Theke Neya*, *Stop Genocide*).
+   *আরেক ফাল্গুন*-এ দেখানো হয়েছে, ১৯৫২-র কয়েক বছর পরে ঢাকার ছাত্ররা কীভাবে ২১ ফেব্রুয়ারি পালন করছে। ভাষা আন্দোলন নিয়ে লেখা সবচেয়ে পরিচিত উপন্যাসগুলোর এটি একটি। জহির রায়হান চলচ্চিত্র নির্মাতাও ছিলেন (*জীবন থেকে নেয়া*, *Stop Genocide*)।
 
-   The other three options are Nazrul's works:
-   - **(খ) Byathar Dan** (1922) — Nazrul's first collection of short stories.
-   - **(গ) Rikter Bedon** (1925) — a collection of Nazrul's short stories.
-   - **(ঘ) Mrittukshudha** (1930) — Nazrul's novel about poverty and hunger in Krishnanagar.
+   বাকি তিনটি অপশনই নজরুলের রচনা:
+   - **(খ) ব্যথার দান** (১৯২২) — নজরুলের প্রথম ছোটগল্প সংকলন।
+   - **(গ) রিক্তের বেদন** (১৯২৫) — নজরুলের ছোটগল্প সংকলন।
+   - **(ঘ) মৃত্যুক্ষুধা** (১৯৩০) — কৃষ্ণনগরের দারিদ্র্য ও ক্ষুধা নিয়ে লেখা নজরুলের উপন্যাস।
 
-   **Remember for the exam** — Nazrul's prose works:
+   **পরীক্ষার জন্য মনে রাখুন** — নজরুলের গদ্যরচনা:
 
-   | Type | Titles |
+   | ধরন | রচনা |
    |---|---|
-   | Novels | *Bandhon Hara* (first), *Mrittukshudha*, *Kuhelika* |
-   | Short stories | *Byathar Dan*, *Rikter Bedon*, *Shiulimala* |
-   | Plays | *Jhilimili*, *Aleya*, *Putuler Biye* |
-   | Essays | *Jugbani*, *Durdiner Jatri*, *Rajbondir Jobanbondi* |
+   | উপন্যাস | *বাঁধনহারা* (প্রথম), *মৃত্যুক্ষুধা*, *কুহেলিকা* |
+   | ছোটগল্প | *ব্যথার দান*, *রিক্তের বেদন*, *শিউলিমালা* |
+   | নাটক | *ঝিলিমিলি*, *আলেয়া*, *পুতুলের বিয়ে* |
+   | প্রবন্ধ | *যুগবাণী*, *দুর্দিনের যাত্রী*, *রাজবন্দীর জবানবন্দী* |
 
-   Zahir Raihan's other novels: *Hajar Bochhor Dhore*, *Borof Gola Nodi*, *Shesh Bikeler Meye*.
+   জহির রায়হানের অন্যান্য উপন্যাস: *হাজার বছর ধরে*, *বরফ গলা নদী*, *শেষ বিকেলের মেয়ে*।
 
    </blockquote>
    </details>
@@ -8584,25 +8584,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) ১৯১০ (1910).** The Bengali book *Gitanjali* by Rabindranath Tagore was published in 1910 (1317 in the Bengali calendar).
+   **সঠিক উত্তর: (ঘ) ১৯১০।** রবীন্দ্রনাথ ঠাকুরের বাংলা *গীতাঞ্জলি* গ্রন্থটি প্রকাশিত হয় ১৯১০ সালে (বাংলা ১৩১৭ সনে)।
 
-   It is easy to mix up three dates here. The Bangla *Gitanjali* (157 poems/songs) came out in 1910. In 1912 Tagore published an English book, *Song Offerings*, in London, with an introduction by W. B. Yeats. That English book was a selection of his own prose translations from *Gitanjali* and several other Bangla books. In 1913 Tagore won the Nobel Prize in Literature for *Song Offerings*.
+   এখানে তিনটি সাল গুলিয়ে ফেলা সহজ। বাংলা *গীতাঞ্জলি* (১৫৭টি কবিতা/গান) প্রকাশিত হয় ১৯১০ সালে। ১৯১২ সালে রবীন্দ্রনাথ লন্ডন থেকে প্রকাশ করেন ইংরেজি গ্রন্থ *Song Offerings*, যার ভূমিকা লেখেন ডব্লিউ. বি. ইয়েটস। ওই ইংরেজি বইটি ছিল *গীতাঞ্জলি* এবং আরও কয়েকটি বাংলা গ্রন্থ থেকে তাঁর নিজের গদ্য-অনুবাদের একটি নির্বাচিত সংকলন। ১৯১৩ সালে *Song Offerings*-এর জন্যই রবীন্দ্রনাথ সাহিত্যে নোবেল পুরস্কার পান।
 
-   Why the other options are wrong:
-   - **(ক) 1911** — no *Gitanjali* event that year.
-   - **(খ) 1913** — the year of the Nobel Prize, not of publication.
-   - **(গ) 1912** — the year of the English *Song Offerings*, not the Bangla *Gitanjali*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ১৯১১** — এই বছরে *গীতাঞ্জলি* সংক্রান্ত কোনো ঘটনা নেই।
+   - **(খ) ১৯১৩** — নোবেল পুরস্কারের বছর, প্রকাশের বছর নয়।
+   - **(গ) ১৯১২** — ইংরেজি *Song Offerings*-এর বছর, বাংলা *গীতাঞ্জলি*-র নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Event | Year |
+   | ঘটনা | সাল |
    |---|---|
-   | Bangla *Gitanjali* published | 1910 |
-   | English *Song Offerings* (London, India Society) | 1912 |
-   | Nobel Prize in Literature | 1913 |
-   | Poems in *Song Offerings* | 103 |
+   | বাংলা *গীতাঞ্জলি* প্রকাশ | ১৯১০ |
+   | ইংরেজি *Song Offerings* (লন্ডন, India Society) | ১৯১২ |
+   | সাহিত্যে নোবেল পুরস্কার | ১৯১৩ |
+   | *Song Offerings*-এ কবিতার সংখ্যা | ১০৩ |
 
-   - Tagore was the first Asian to win a Nobel Prize.
+   - রবীন্দ্রনাথই প্রথম এশীয়, যিনি নোবেল পুরস্কার পান।
 
    </blockquote>
    </details>
@@ -8619,27 +8619,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ১৯১১ সালে (1911).** The organisation meant here, the **Bangiya Musalman Sahitya Samiti**, was founded in Kolkata in 1911. The question says *Samaj* instead of *Samiti*; that is a wording slip.
+   **সঠিক উত্তর: (গ) ১৯১১ সালে।** এখানে যে সংগঠনের কথা বোঝানো হয়েছে, সেই **বঙ্গীয় মুসলমান সাহিত্য সমিতি** প্রতিষ্ঠিত হয় ১৯১১ সালে কলকাতায়। প্রশ্নে *সমিতি*-র বদলে *সমাজ* লেখা হয়েছে; এটি শব্দচয়নের ত্রুটি।
 
-   Two different Muslim literary bodies are often confused:
-   - **Bangiya Musalman Sahitya Samiti** (বঙ্গীয় মুসলমান সাহিত্য সমিতি) — founded in **1911 in Kolkata** by young Bengali Muslim writers. Dr. Muhammad Shahidullah was one of its first secretaries. Its magazine was *Bangiya Musalman Sahitya Patrika* (from 1918).
-   - **Muslim Sahitya Samaj** (মুসলিম সাহিত্য সমাজ) — founded on 19 January **1926 in Dhaka**, at the Muslim Hall of Dhaka University. Its motto was *buddhir mukti* ("freedom of the intellect"), and its yearly magazine was *Shikha* (1927).
+   মুসলমানদের দুটি আলাদা সাহিত্য সংগঠন প্রায়ই গুলিয়ে ফেলা হয়:
+   - **বঙ্গীয় মুসলমান সাহিত্য সমিতি** — প্রতিষ্ঠিত **১৯১১ সালে কলকাতায়**, তরুণ বাঙালি মুসলমান লেখকদের উদ্যোগে। ড. মুহম্মদ শহীদুল্লাহ ছিলেন এর প্রথম দিকের সম্পাদকদের একজন। এর মুখপত্র *বঙ্গীয় মুসলমান সাহিত্য পত্রিকা* (১৯১৮ থেকে)।
+   - **মুসলিম সাহিত্য সমাজ** — প্রতিষ্ঠিত **১৯২৬ সালের ১৯ জানুয়ারি ঢাকায়**, ঢাকা বিশ্ববিদ্যালয়ের মুসলিম হলে। এর মূলমন্ত্র ছিল *বুদ্ধির মুক্তি*, আর বার্ষিক মুখপত্র *শিখা* (১৯২৭)।
 
-   So the closest correct option is 1911. The year 1921 (option ঘ) is the year Dhaka University was founded, not the year of either body.
+   তাই সবচেয়ে সঠিক অপশন ১৯১১। ১৯২১ সাল (ঘ অপশন) ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার বছর, এই দুই সংগঠনের কোনোটিরই নয়।
 
-   Why the other options are wrong:
-   - **(ক) 1907** and **(খ) 1909** — no such body was founded in these years.
-   - **(ঘ) 1921** — wrong; the Dhaka body (*Muslim Sahitya Samaj*) came in 1926, and *Shikha* in 1927.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ১৯০৭** ও **(খ) ১৯০৯** — এই বছরগুলোতে এ ধরনের কোনো সংগঠন প্রতিষ্ঠিত হয়নি।
+   - **(ঘ) ১৯২১** — ভুল; ঢাকার সংগঠন (*মুসলিম সাহিত্য সমাজ*) আসে ১৯২৬ সালে, আর *শিখা* ১৯২৭ সালে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Body | Year | Place | Magazine |
+   | সংগঠন | সাল | স্থান | মুখপত্র |
    |---|---|---|---|
-   | Bangiya Musalman Sahitya Samiti | 1911 | Kolkata | *Bangiya Musalman Sahitya Patrika* (1918) |
-   | Muslim Sahitya Samaj | 1926 | Dhaka | *Shikha* (1927) |
+   | বঙ্গীয় মুসলমান সাহিত্য সমিতি | ১৯১১ | কলকাতা | *বঙ্গীয় মুসলমান সাহিত্য পত্রিকা* (১৯১৮) |
+   | মুসলিম সাহিত্য সমাজ | ১৯২৬ | ঢাকা | *শিখা* (১৯২৭) |
 
-   - Leaders of the *Buddhir Mukti* movement: Abul Hussain, Kazi Abdul Wadud, Kazi Motahar Hossain, Abul Fazal.
-   - Motto printed on *Shikha*: 'Gyan jekhane simaboddho, buddhi sekhane awrishto, mukti sekhane osombhob'.
+   - *বুদ্ধির মুক্তি* আন্দোলনের নেতৃস্থানীয়রা: আবুল হুসেন, কাজী আবদুল ওদুদ, কাজী মোতাহার হোসেন, আবুল ফজল।
+   - *শিখা* পত্রিকায় মুদ্রিত মূলমন্ত্র: ‘জ্ঞান যেখানে সীমাবদ্ধ, বুদ্ধি সেখানে আড়ষ্ট, মুক্তি সেখানে অসম্ভব’।
 
    </blockquote>
    </details>
@@ -8656,25 +8656,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Satyendranath Dutta.** He is called the "wizard of rhythm" ('ছন্দের যাদুকর') of Bangla poetry.
+   **সঠিক উত্তর: (খ) সত্যেন্দ্রনাথ দত্ত।** তাঁকেই বলা হয় বাংলা কবিতার ‘ছন্দের যাদুকর’।
 
-   *Chhondo* means metre or rhythm — the regular beat pattern in a poem. Satyendranath Dutta (1882–1922) experimented with many metres and made his lines sound like music. His poem *Palkir Gan* ('Palki chole, palki chole...') copies the rhythm of palanquin bearers. He was also among the first to use Persian and Arabic words freely in Bangla poems, and he translated many foreign poems.
+   *ছন্দ* মানে কবিতার নিয়মিত তাল বা মাত্রাবিন্যাস। সত্যেন্দ্রনাথ দত্ত (১৮৮২–১৯২২) নানা ছন্দ নিয়ে পরীক্ষা-নিরীক্ষা করেছেন এবং তাঁর চরণগুলোকে করে তুলেছেন সংগীতের মতো। তাঁর *পালকির গান* কবিতায় (‘পালকি চলে, পালকি চলে...’) ধরা পড়েছে পালকিবাহকদের ছন্দ। বাংলা কবিতায় ফারসি ও আরবি শব্দ অবাধে ব্যবহার করা প্রথম কবিদেরও তিনি একজন, আর বহু বিদেশি কবিতা তিনি অনুবাদ করেছেন।
 
-   Why the other options are wrong:
-   - **(ক) Michael Madhusudan Dutta** — introduced **blank verse** (*omitrakkhor chhondo*) and the sonnet in Bangla, but his title is "father of modern Bangla poetry".
-   - **(গ) Kazi Nazrul Islam** — the "rebel poet" (*Bidrohi Kobi*).
-   - **(ঘ) Jasimuddin** — the "rural poet" (*Polli Kobi*).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) মাইকেল মধুসূদন দত্ত** — বাংলায় **অমিত্রাক্ষর ছন্দ** ও সনেটের প্রবর্তক, তবে তাঁর উপাধি ‘আধুনিক বাংলা কাব্যের জনক’।
+   - **(গ) কাজী নজরুল ইসলাম** — ‘বিদ্রোহী কবি’।
+   - **(ঘ) জসীমউদ্‌দীন** — ‘পল্লী কবি’।
 
-   **Remember for the exam** — poets and their titles:
+   **পরীক্ষার জন্য মনে রাখুন** — কবি ও তাঁদের উপাধি:
 
-   | Poet | Title |
+   | কবি | উপাধি |
    |---|---|
-   | Satyendranath Dutta | Wizard of rhythm |
-   | Nazrul | Rebel poet |
-   | Jasimuddin | Rural poet |
-   | Jibanananda Das | Poet of Rupashi Bangla / purest poet |
-   | Sukanta Bhattacharya | Poet of youth (*Kishor Kobi*) |
-   | Sufia Kamal | Jononi Shahosika |
+   | সত্যেন্দ্রনাথ দত্ত | ছন্দের যাদুকর |
+   | নজরুল | বিদ্রোহী কবি |
+   | জসীমউদ্‌দীন | পল্লী কবি |
+   | জীবনানন্দ দাশ | রূপসী বাংলার কবি / শুদ্ধতম কবি |
+   | সুকান্ত ভট্টাচার্য | কিশোর কবি |
+   | সুফিয়া কামাল | জননী সাহসিকা |
 
    </blockquote>
    </details>
@@ -8691,18 +8691,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) নষ্টনীড় (*Noshtonir*).** Tagore's *Noshtonir* ("The Broken Nest", 1901) is so long and so full in plot that it is treated as a **novelette** (*boro golpo*), close to a novel.
+   **সঠিক উত্তর: (ঘ) নষ্টনীড়।** রবীন্দ্রনাথের *নষ্টনীড়* (১৯০১) আকারে এত দীর্ঘ এবং কাহিনিতে এত পূর্ণ যে একে গণ্য করা হয় **বড়গল্প** হিসেবে, যা উপন্যাসের কাছাকাছি।
 
-   A **short story** usually has one event and few characters. *Noshtonir* is much longer and has a full story of feelings and relationships. It tells of **Charulata**, the lonely wife of the busy newspaper editor **Bhupati**, who grows close to Bhupati's young cousin **Amal**. Because of its length and depth, critics place it among novels rather than ordinary short stories. Satyajit Ray made the famous film *Charulata* (1964) from it. It was first published in parts in 1901.
+   **ছোটগল্পে** সাধারণত থাকে একটি ঘটনা ও অল্প কয়েকটি চরিত্র। *নষ্টনীড়* অনেক দীর্ঘ এবং এতে আছে অনুভূতি ও সম্পর্কের পূর্ণাঙ্গ এক কাহিনি। এতে বলা হয়েছে **চারুলতার** কথা, যে ব্যস্ত সংবাদপত্র-সম্পাদক **ভূপতির** নিঃসঙ্গ স্ত্রী এবং ক্রমে ঘনিষ্ঠ হয়ে ওঠে ভূপতির তরুণ খুড়তুতো ভাই **অমলের** সঙ্গে। দীর্ঘতা ও গভীরতার কারণেই সমালোচকেরা একে সাধারণ ছোটগল্পের বদলে উপন্যাসের কাছাকাছি স্থান দেন। এটি অবলম্বনে সত্যজিৎ রায় নির্মাণ করেন বিখ্যাত চলচ্চিত্র *চারুলতা* (১৯৬৪)। রচনাটি প্রথম ধারাবাহিকভাবে প্রকাশিত হয় ১৯০১ সালে।
 
-   Why the other options are wrong:
-   - **(ক) Postmaster**, **(খ) Khokababur Prottaborton**, **(গ) Chhuti** — all are short, tightly focused short stories from Tagore's *Galpaguchchha*, not novel-length.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) পোস্টমাস্টার**, **(খ) খোকাবাবুর প্রত্যাবর্তন**, **(গ) ছুটি** — সবগুলোই রবীন্দ্রনাথের *গল্পগুচ্ছ*-এর সংক্ষিপ্ত, একমুখী ছোটগল্প, উপন্যাসের দৈর্ঘ্যের নয়।
 
-   **Remember for the exam**
-   - First Bangla short story (artistic): Tagore's *Denapaona* (1891).
-   - Tagore's collection of short stories: *Galpaguchchha*.
-   - Main characters: *Postmaster* — Ratan; *Chhuti* — Fatik; *Khokababur Prottaborton* — Raicharan; *Noshtonir* — Charulata, Bhupati, Amal.
-   - Satyajit Ray films from Tagore: *Charulata* (*Noshtonir*), *Teen Kanya*, *Ghare Baire*.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রথম (শিল্পসম্মত) বাংলা ছোটগল্প: রবীন্দ্রনাথের *দেনাপাওনা* (১৮৯১)।
+   - রবীন্দ্রনাথের ছোটগল্প সংকলন: *গল্পগুচ্ছ*।
+   - প্রধান চরিত্র: *পোস্টমাস্টার* — রতন; *ছুটি* — ফটিক; *খোকাবাবুর প্রত্যাবর্তন* — রাইচরণ; *নষ্টনীড়* — চারুলতা, ভূপতি, অমল।
+   - রবীন্দ্ররচনা অবলম্বনে সত্যজিৎ রায়ের চলচ্চিত্র: *চারুলতা* (*নষ্টনীড়*), *তিন কন্যা*, *ঘরে বাইরে*।
 
    </blockquote>
    </details>
@@ -8719,24 +8719,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Syed Waliullah.** *Kando Nodi Kando* ("Cry, O River", 1968) is a novel by Syed Waliullah.
+   **সঠিক উত্তর: (ঘ) সৈয়দ ওয়ালীউল্লাহ।** *কাঁদো নদী কাঁদো* (১৯৬৮) সৈয়দ ওয়ালীউল্লাহর উপন্যাস।
 
-   In this novel, the town of Kumurdi and the river beside it are seen through the memories of several characters. The story is told mostly through the inner thoughts of the characters, a method called **stream of consciousness** — the writer shows the flow of a person's thoughts and memories as they come, instead of telling events in simple order. This made the novel a landmark of modern, experimental Bangla fiction.
+   এই উপন্যাসে কুমুরডাঙা শহর ও তার পাশের নদীকে দেখা হয়েছে কয়েকটি চরিত্রের স্মৃতির ভেতর দিয়ে। কাহিনি এগিয়েছে মূলত চরিত্রদের অন্তর্গত ভাবনার মধ্য দিয়ে, যে পদ্ধতির নাম **চেতনাপ্রবাহ রীতি** — এখানে লেখক ঘটনাগুলো সরল ক্রমে না বলে, মানুষের চিন্তা ও স্মৃতি যেভাবে আসে সেভাবেই তুলে ধরেন। এ কারণেই উপন্যাসটি আধুনিক, পরীক্ষাধর্মী বাংলা কথাসাহিত্যের মাইলফলক।
 
-   Why the other options are wrong:
-   - **(ক) Munier Chowdhury** — a playwright (*Kobor*, *Roktakto Prantor*), not a novelist of this book.
-   - **(খ) Manik Bandopadhyay** — wrote *Padma Nadir Majhi* and *Putul Nacher Itikatha*.
-   - **(গ) Shahidullah Kaiser** — wrote *Sangshaptak* and *Sareng Bou*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) মুনীর চৌধুরী** — নাট্যকার (*কবর*, *রক্তাক্ত প্রান্তর*), এই বইয়ের ঔপন্যাসিক নন।
+   - **(খ) মানিক বন্দ্যোপাধ্যায়** — লিখেছেন *পদ্মানদীর মাঝি* ও *পুতুলনাচের ইতিকথা*।
+   - **(গ) শহীদুল্লা কায়সার** — লিখেছেন *সংশপ্তক* ও *সারেং বৌ*।
 
-   **Remember for the exam** — Syed Waliullah's works:
+   **পরীক্ষার জন্য মনে রাখুন** — সৈয়দ ওয়ালীউল্লাহর রচনা:
 
-   | Work | Type | Year |
+   | রচনা | ধরন | সাল |
    |---|---|---|
-   | *Lal Salu* | Novel (religious superstition) | 1948 |
-   | *Chander Amabossya* | Novel (existentialist) | 1964 |
-   | *Kando Nodi Kando* | Novel (stream of consciousness) | 1968 |
-   | *Bohipir*, *Torongobhongo*, *Surongo* | Plays | — |
-   | *Nayanchara* | Short stories | — |
+   | *লালসালু* | উপন্যাস (ধর্মীয় কুসংস্কার) | ১৯৪৮ |
+   | *চাঁদের অমাবস্যা* | উপন্যাস (অস্তিত্ববাদী) | ১৯৬৪ |
+   | *কাঁদো নদী কাঁদো* | উপন্যাস (চেতনাপ্রবাহ রীতি) | ১৯৬৮ |
+   | *বহিপীর*, *তরঙ্গভঙ্গ*, *সুড়ঙ্গ* | নাটক | — |
+   | *নয়নচারা* | ছোটগল্প | — |
 
    </blockquote>
    </details>
@@ -8753,26 +8753,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) উনিশ শতকে (the 19th century).** Bengali prose as a real literary form began in the 19th century, after Fort William College was set up in Calcutta in 1800.
+   **সঠিক উত্তর: (ঘ) উনিশ শতকে।** সাহিত্যরূপ হিসেবে বাংলা গদ্যের প্রকৃত সূচনা ঘটে উনিশ শতকে, ১৮০০ সালে কলকাতায় ফোর্ট উইলিয়াম কলেজ প্রতিষ্ঠার পরে।
 
-   Prose means ordinary written language without rhyme or metre. Before 1800, almost all Bengali literature was in verse. A few scattered prose samples exist from earlier, such as letters and legal documents, but they were not literature. When Fort William College hired Bengali pandits (scholars) to write textbooks for British officers, regular prose books started to appear. Later, Ishwar Chandra Vidyasagar gave prose a smooth, organised shape, so he is called the father of Bengali prose.
+   গদ্য বলতে বোঝায় মিল বা ছন্দ ছাড়া সাধারণ লেখ্য ভাষা। ১৮০০ সালের আগে বাংলা সাহিত্যের প্রায় সবটুকুই ছিল পদ্যে। এর আগের কিছু বিক্ষিপ্ত গদ্যনমুনা পাওয়া যায়, যেমন চিঠি ও দলিল-দস্তাবেজ, কিন্তু সেগুলো সাহিত্য ছিল না। ফোর্ট উইলিয়াম কলেজ যখন ব্রিটিশ কর্মকর্তাদের জন্য পাঠ্যবই লেখাতে বাঙালি পণ্ডিতদের নিয়োগ দেয়, তখনই নিয়মিত গদ্যগ্রন্থ প্রকাশ হতে থাকে। পরে ঈশ্বরচন্দ্র বিদ্যাসাগর গদ্যকে দেন সুষম ও সুবিন্যস্ত রূপ, সে কারণেই তাঁকে বলা হয় বাংলা গদ্যের জনক।
 
-   One point of ambiguity: the oldest known prose *specimen* is a letter written by King Naranarayan of Koch Bihar to the Ahom king in 1555, which is the 16th century. Exams that ask "when did prose begin" usually expect the 19th century; exams that ask for the "oldest specimen" expect the 1555 letter.
+   একটি দ্ব্যর্থতার দিক: গদ্যের প্রাচীনতম জ্ঞাত *নমুনা* হলো কোচবিহারের রাজা নরনারায়ণের লেখা আহোম রাজাকে পাঠানো ১৫৫৫ সালের চিঠি, অর্থাৎ ষোড়শ শতকের। ‘গদ্যের সূচনা কবে’ জানতে চাইলে পরীক্ষায় সাধারণত উনিশ শতকই প্রত্যাশিত; আর ‘প্রাচীনতম নমুনা’ জানতে চাইলে উত্তর ১৫৫৫ সালের ওই চিঠি।
 
-   Why the other options are wrong:
-   - (ক) 16th century: only an isolated letter, not the start of prose literature.
-   - (খ) 9th century: the age of the Charyapada, which is poetry.
-   - (গ) 13th century: part of the so-called dark age; no prose literature.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) ষোড়শ শতক: কেবল একটি বিচ্ছিন্ন চিঠি, গদ্যসাহিত্যের সূচনা নয়।
+   - (খ) নবম শতক: চর্যাপদের কাল, যা কবিতা।
+   - (গ) ত্রয়োদশ শতক: তথাকথিত অন্ধকার যুগের অংশ; গদ্যসাহিত্য নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Oldest Bengali prose specimen | Letter of King Naranarayan, 1555 |
-   | Prose started as literature | 19th century (Fort William College, 1800) |
-   | First printed Bengali prose book by a Bengali | রাজা প্রতাপাদিত্য চরিত্র (Ramram Basu, 1801) |
-   | Father of Bengali prose | Ishwar Chandra Vidyasagar |
-   | Sukumar Sen's four stages of prose | up to 1800, 1800 to 1847, 1847 to 1865 (Vidyasagar), from 1865 (Bankim) |
+   | বাংলা গদ্যের প্রাচীনতম নমুনা | রাজা নরনারায়ণের চিঠি, ১৫৫৫ |
+   | সাহিত্যরূপে গদ্যের সূচনা | উনিশ শতক (ফোর্ট উইলিয়াম কলেজ, ১৮০০) |
+   | বাঙালির লেখা প্রথম মুদ্রিত বাংলা গদ্যগ্রন্থ | রাজা প্রতাপাদিত্য চরিত্র (রামরাম বসু, ১৮০১) |
+   | বাংলা গদ্যের জনক | ঈশ্বরচন্দ্র বিদ্যাসাগর |
+   | সুকুমার সেনের গদ্যের চার স্তর | ১৮০০ পর্যন্ত, ১৮০০–১৮৪৭, ১৮৪৭–১৮৬৫ (বিদ্যাসাগর), ১৮৬৫ থেকে (বঙ্কিম) |
 
    </blockquote>
    </details>
@@ -8789,26 +8789,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বৃত্রসংহার (Britrasanghar).** It is an epic (মহাকাব্য) by Hemchandra Bandyopadhyay, published in two parts in 1875 to 1877.
+   **সঠিক উত্তর: (খ) বৃত্রসংহার।** এটি হেমচন্দ্র বন্দ্যোপাধ্যায়ের মহাকাব্য, দুই খণ্ডে প্রকাশিত ১৮৭৫ থেকে ১৮৭৭ সালের মধ্যে।
 
-   An epic is a long narrative poem about a heroic story, usually divided into cantos (sections called *sarga*). Hemchandra built বৃত্রসংহার on the old myth of the demon Vritra being killed, and he used it to stir patriotic feeling. It is his best-known work.
+   মহাকাব্য হলো বীরত্বপূর্ণ কাহিনি নিয়ে লেখা দীর্ঘ আখ্যানকাব্য, যা সাধারণত সর্গে সর্গে বিভক্ত। হেমচন্দ্র বৃত্রসংহার গড়ে তোলেন বৃত্রাসুর বধের প্রাচীন পুরাণকাহিনির ওপর, আর তা ব্যবহার করেন দেশপ্রেমের অনুভূতি জাগাতে। এটিই তাঁর সবচেয়ে পরিচিত রচনা।
 
-   Why the other options are wrong:
-   - (ক) অবকাশ রঞ্জিকা: a collection of short poems by Nabinchandra Sen, not an epic.
-   - (গ) বিরহ বিলাপ: the first book of Kaykobad, a short lyric work he wrote as a boy.
-   - (ঘ) বীরাঙ্গনা কাব্য: by Michael Madhusudan Dutt, but it is a *patrakavya* (a poem written as letters from heroic women), not an epic.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) অবকাশ রঞ্জিকা: নবীনচন্দ্র সেনের ছোট কবিতার সংকলন, মহাকাব্য নয়।
+   - (গ) বিরহ বিলাপ: কায়কোবাদের প্রথম গ্রন্থ, কিশোর বয়সে লেখা ছোট গীতিকাব্য।
+   - (ঘ) বীরাঙ্গনা কাব্য: মাইকেল মধুসূদন দত্তের রচনা, তবে এটি *পত্রকাব্য* (বীরাঙ্গনা নারীদের পত্রাকারে লেখা কাব্য), মহাকাব্য নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Epic (মহাকাব্য) | Poet |
+   | মহাকাব্য | কবি |
    |---|---|
-   | মেঘনাদবধ কাব্য (1861), first successful Bengali epic | Michael Madhusudan Dutt |
-   | বৃত্রসংহার | Hemchandra Bandyopadhyay |
-   | রৈবতক, কুরুক্ষেত্র, প্রভাস (trilogy) | Nabinchandra Sen |
-   | মহাশ্মশান | Kaykobad |
+   | মেঘনাদবধ কাব্য (১৮৬১), প্রথম সার্থক বাংলা মহাকাব্য | মাইকেল মধুসূদন দত্ত |
+   | বৃত্রসংহার | হেমচন্দ্র বন্দ্যোপাধ্যায় |
+   | রৈবতক, কুরুক্ষেত্র, প্রভাস (ত্রয়ী) | নবীনচন্দ্র সেন |
+   | মহাশ্মশান | কায়কোবাদ |
 
-   - বীরাঙ্গনা কাব্য is the first patrakavya (letter-poem) in Bengali.
-   - Kaykobad is called the first epic poet among Bengali Muslims.
+   - বীরাঙ্গনা কাব্য বাংলা ভাষার প্রথম পত্রকাব্য।
+   - কায়কোবাদকে বলা হয় বাঙালি মুসলমানদের মধ্যে প্রথম মহাকাব্য রচয়িতা।
 
    </blockquote>
    </details>
@@ -8825,24 +8825,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) রাজা প্রতাপাদিত্য চরিত্র (Raja Pratapaditya Charitra).** Ramram Basu wrote it, and it was printed in 1801. It is the first original book written by a Bengali and printed in Bengali letters.
+   **সঠিক উত্তর: (গ) রাজা প্রতাপাদিত্য চরিত্র।** এটি লিখেছেন রামরাম বসু, মুদ্রিত হয় ১৮০১ সালে। বাংলা অক্ষরে মুদ্রিত, কোনো বাঙালির লেখা এটিই প্রথম মৌলিক গ্রন্থ।
 
-   Ramram Basu was a pandit (scholar) at Fort William College. The college needed Bengali prose textbooks, and this biography of King Pratapaditya of Jessore was printed at the Serampore Mission Press. Note the words "in Bengali letters": some earlier Bengali books, such as Manoel da Assumpção's কৃপার শাস্ত্রের অর্থভেদ (Lisbon, 1743), were printed in Roman script, so they do not count here.
+   রামরাম বসু ছিলেন ফোর্ট উইলিয়াম কলেজের পণ্ডিত। কলেজের দরকার ছিল বাংলা গদ্যের পাঠ্যবই, আর যশোরের রাজা প্রতাপাদিত্যকে নিয়ে লেখা এই জীবনীগ্রন্থটি মুদ্রিত হয় শ্রীরামপুর মিশন প্রেস থেকে। ‘বাংলা অক্ষরে’ কথাটি খেয়াল রাখতে হবে: এর আগের কিছু বাংলা বই, যেমন মানোএল দা আসসুম্পসাঁও-এর *কৃপার শাস্ত্রের অর্থভেদ* (লিসবন, ১৭৪৩), মুদ্রিত হয়েছিল রোমান হরফে, তাই সেগুলো এখানে গণ্য হয় না।
 
-   Why the other options are wrong:
-   - (ক) মহারাজা কৃষ্ণচন্দ্র রায়স্য চরিত্রং: by Rajiblochan Mukhopadhyay, printed later, in 1805.
-   - (খ) বাজাবলি (probably রাজাবলি): by Mrityunjay Vidyalankar, printed in 1808.
-   - (ঘ) কথোপকথন: by William Carey (1801), who was English, not Bengali.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) মহারাজা কৃষ্ণচন্দ্র রায়স্য চরিত্রং: রাজীবলোচন মুখোপাধ্যায়ের রচনা, মুদ্রিত পরে, ১৮০৫ সালে।
+   - (খ) বাজাবলি (সম্ভবত রাজাবলি): মৃত্যুঞ্জয় বিদ্যালঙ্কারের রচনা, মুদ্রিত ১৮০৮ সালে।
+   - (ঘ) কথোপকথন: উইলিয়াম কেরির রচনা (১৮০১), যিনি ছিলেন ইংরেজ, বাঙালি নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | First book printed with Bengali type | Halhed's Bengali grammar, 1778 |
-   | First printed Bengali prose book by a Bengali in Bengali letters | রাজা প্রতাপাদিত্য চরিত্র, Ramram Basu, 1801 |
-   | Fort William College founded | 1800 |
-   | Head of its Bengali department | William Carey |
-   | Carey's Bengali works | কথোপকথন, ইতিহাসমালা |
+   | বাংলা হরফে মুদ্রিত প্রথম গ্রন্থ | হ্যালহেডের বাংলা ব্যাকরণ, ১৭৭৮ |
+   | বাংলা অক্ষরে বাঙালির লেখা প্রথম মুদ্রিত বাংলা গদ্যগ্রন্থ | রাজা প্রতাপাদিত্য চরিত্র, রামরাম বসু, ১৮০১ |
+   | ফোর্ট উইলিয়াম কলেজ প্রতিষ্ঠা | ১৮০০ |
+   | এর বাংলা বিভাগের প্রধান | উইলিয়াম কেরি |
+   | কেরির বাংলা রচনা | কথোপকথন, ইতিহাসমালা |
 
    </blockquote>
    </details>
@@ -8859,24 +8859,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) শেখ মুজিবুর রহমান (Sheikh Mujibur Rahman).** আমার দেখা নয়াচীন is Bangabandhu's travel account of his visit to China in 1952.
+   **সঠিক উত্তর: (ক) শেখ মুজিবুর রহমান।** আমার দেখা নয়াচীন হলো ১৯৫২ সালে চীন সফর নিয়ে লেখা বঙ্গবন্ধুর ভ্রমণকাহিনি।
 
-   In October 1952, Sheikh Mujibur Rahman went to Beijing to attend the Asia and Pacific Rim Peace Conference. Later, while in jail in 1954, he wrote down what he saw of the new communist China: its people, its farms and its government. The manuscript stayed unpublished for decades. Bangla Academy published it as a book in 2020, his birth centenary year.
+   ১৯৫২ সালের অক্টোবরে শেখ মুজিবুর রহমান এশীয় ও প্রশান্ত মহাসাগরীয় অঞ্চলের শান্তি সম্মেলনে যোগ দিতে পিকিং (বেইজিং) যান। পরে ১৯৫৪ সালে কারাগারে বসে তিনি লিখে রাখেন, নতুন কমিউনিস্ট চীনের মানুষ, কৃষিক্ষেত্র ও শাসনব্যবস্থা তিনি কেমন দেখেছেন। পাণ্ডুলিপিটি কয়েক দশক অপ্রকাশিত থেকে যায়। বাংলা একাডেমি এটি গ্রন্থাকারে প্রকাশ করে ২০২০ সালে, তাঁর জন্মশতবর্ষে।
 
-   Why the other options are wrong:
-   - (খ) আনোয়ার পাশা: a writer and martyred intellectual, known for the Liberation War novel রাইফেল রোটি আওরাত.
-   - (গ) শেখ হাসিনা: she wrote books such as শেখ মুজিব আমার পিতা, not this one.
-   - (ঘ) কবির চৌধুরী: an educationist and translator.
+   বাকি অপশনগুলো কেন ভুল:
+   - (খ) আনোয়ার পাশা: লেখক ও শহীদ বুদ্ধিজীবী, পরিচিত মুক্তিযুদ্ধভিত্তিক উপন্যাস রাইফেল রোটি আওরাত-এর জন্য।
+   - (গ) শেখ হাসিনা: তিনি লিখেছেন শেখ মুজিব আমার পিতা-র মতো গ্রন্থ, এটি নয়।
+   - (ঘ) কবীর চৌধুরী: শিক্ষাবিদ ও অনুবাদক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Book by Bangabandhu | Type | Published |
+   | বঙ্গবন্ধুর গ্রন্থ | ধরন | প্রকাশ |
    |---|---|---|
-   | অসমাপ্ত আত্মজীবনী | autobiography | 2012 |
-   | কারাগারের রোজনামচা | prison diary | 2017 |
-   | আমার দেখা নয়াচীন | travelogue (China, 1952) | 2020 |
+   | অসমাপ্ত আত্মজীবনী | আত্মজীবনী | ২০১২ |
+   | কারাগারের রোজনামচা | কারাগারের দিনলিপি | ২০১৭ |
+   | আমার দেখা নয়াচীন | ভ্রমণকাহিনি (চীন, ১৯৫২) | ২০২০ |
 
-   - All three were written while he was in jail, and all were published long after his death.
+   - তিনটিই লেখা হয়েছে কারাগারে বসে, আর তিনটিই প্রকাশিত হয়েছে তাঁর মৃত্যুর বহু পরে।
 
    </blockquote>
    </details>
