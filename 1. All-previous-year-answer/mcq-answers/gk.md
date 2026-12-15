@@ -10508,20 +10508,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 17.** The Sustainable Development Goals (SDGs) have **17 goals** and **169 targets**.
+   **সঠিক উত্তর: ১৭।** টেকসই উন্নয়ন অভীষ্টের (এসডিজি) **১৭টি লক্ষ্য** ও **১৬৯টি টার্গেট** আছে।
 
-   The SDGs are a shared plan, adopted by all UN member states in **September 2015** under the *2030 Agenda for Sustainable Development*, to end poverty, protect the planet and improve lives by **2030**. *Sustainable development* means meeting today's needs without harming the ability of future generations to meet theirs. The SDGs replaced the **Millennium Development Goals (MDGs)**, which had 8 goals for the period 2000–2015. Unlike the MDGs, the SDGs apply to every country, rich and poor.
+   এসডিজি হলো সব জাতিসংঘ সদস্যরাষ্ট্রের **২০১৫ সালের সেপ্টেম্বরে** *টেকসই উন্নয়নের জন্য ২০৩০ এজেন্ডা*-র অধীনে গৃহীত একটি অভিন্ন পরিকল্পনা, যার লক্ষ্য **২০৩০ সালের** মধ্যে দারিদ্র্যের অবসান, পৃথিবী রক্ষা ও জীবনমান উন্নয়ন। *টেকসই উন্নয়ন* মানে ভবিষ্যৎ প্রজন্মের চাহিদা মেটানোর সামর্থ্য নষ্ট না করে আজকের চাহিদা পূরণ করা। এসডিজি এসেছে **সহস্রাব্দ উন্নয়ন লক্ষ্যমাত্রার (এমডিজি)** জায়গায়, যেখানে ২০০০-২০১৫ সময়ের জন্য ছিল ৮টি লক্ষ্য। এমডিজির বিপরীতে, এসডিজি ধনী-গরিব সব দেশের জন্যই প্রযোজ্য।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Point | SDGs | MDGs |
+   | বিষয় | এসডিজি | এমডিজি |
    |---|---|---|
-   | Number of goals | 17 | 8 |
-   | Targets | 169 | (fewer, grouped under 8 goals) |
-   | Period | 2016–2030 | 2000–2015 |
-   | Adopted | 25 September 2015 | September 2000 |
+   | লক্ষ্যের সংখ্যা | ১৭ | ৮ |
+   | টার্গেট | ১৬৯ | (কম, ৮টি লক্ষ্যের অধীনে বিন্যস্ত) |
+   | সময়কাল | ২০১৬-২০৩০ | ২০০০-২০১৫ |
+   | গৃহীত | ২৫ সেপ্টেম্বর ২০১৫ | সেপ্টেম্বর ২০০০ |
 
-   - Goal 1: No Poverty; Goal 2: Zero Hunger; Goal 4: Quality Education; Goal 13: Climate Action; Goal 17: Partnerships for the Goals.
+   - লক্ষ্য ১: দারিদ্র্যমুক্তি; লক্ষ্য ২: ক্ষুধামুক্তি; লক্ষ্য ৪: মানসম্মত শিক্ষা; লক্ষ্য ১৩: জলবায়ু পদক্ষেপ; লক্ষ্য ১৭: লক্ষ্য অর্জনে অংশীদারত্ব।
 
    </blockquote>
    </details>
@@ -10538,19 +10538,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Italy.** Among the options, the Black Death entered Western Europe through Italy: in **October 1347** Genoese ships from the Black Sea brought the plague to the port of **Messina in Sicily**, and from there it spread across Europe.
+   **সঠিক উত্তর: (গ) ইতালি।** অপশনগুলোর মধ্যে ইতালি দিয়েই ব্ল্যাক ডেথ পশ্চিম ইউরোপে ঢোকে: **১৩৪৭ সালের অক্টোবরে** কৃষ্ণসাগর থেকে আসা জেনোয়ার জাহাজগুলো **সিসিলির মেসিনা** বন্দরে প্লেগ নিয়ে আসে, আর সেখান থেকেই রোগটি ইউরোপজুড়ে ছড়ায়।
 
-   The *Black Death* was a huge outbreak of **bubonic plague**, a disease caused by the bacterium *Yersinia pestis* and spread mainly by fleas living on rats. The disease itself began in **Central Asia**. It reached the Black Sea port of **Caffa** (in Crimea), which Mongol forces were attacking. Italian (Genoese) traders fled Caffa by ship and carried the plague to Sicily. From Sicily it moved to mainland Italy and to Marseille in France, and then to the rest of Europe. Between 1347 and 1351 it killed roughly one-third of Europe's people. So, strictly, the pandemic began in Asia, but its spread into Europe began in Italy, which is the answer the exam expects.
+   *ব্ল্যাক ডেথ* ছিল **বিউবোনিক প্লেগের** এক বিশাল প্রাদুর্ভাব— *ইয়ারসিনিয়া পেস্টিস* ব্যাকটেরিয়াজনিত রোগ, যা মূলত ইঁদুরের গায়ে থাকা মাছির মাধ্যমে ছড়ায়। রোগটির শুরু **মধ্য এশিয়ায়**। এটি পৌঁছায় কৃষ্ণসাগরের বন্দর **কাফা**-য় (ক্রিমিয়ায়), যেখানে তখন মোঙ্গল বাহিনী আক্রমণ চালাচ্ছিল। ইতালীয় (জেনোয়ান) বণিকেরা জাহাজে করে কাফা থেকে পালিয়ে প্লেগ নিয়ে যান সিসিলিতে। সিসিলি থেকে এটি ছড়ায় ইতালির মূল ভূখণ্ডে ও ফ্রান্সের মার্সেইতে, তারপর বাকি ইউরোপে। ১৩৪৭ থেকে ১৩৫১ সালের মধ্যে এটি ইউরোপের প্রায় এক-তৃতীয়াংশ মানুষের প্রাণ কাড়ে। অর্থাৎ কড়াভাবে বললে মহামারিটির শুরু এশিয়ায়, কিন্তু ইউরোপে এর বিস্তার শুরু হয় ইতালি থেকে— পরীক্ষায় এই উত্তরটিই প্রত্যাশিত।
 
-   **Why the other options are wrong:**
-   - (ক) Spain — the plague reached Spain later, after spreading from Italy and France.
-   - (খ) France — Marseille was infected soon after Messina, so France was not the starting point.
-   - (ঘ) Russia — Caffa in Crimea was a Genoese trading colony on the Black Sea; the plague reached Russian lands only some years later.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) স্পেন — ইতালি ও ফ্রান্স হয়ে ছড়ানোর পর প্লেগ স্পেনে পৌঁছায়, পরে।
+   - (খ) ফ্রান্স — মেসিনার অল্প পরেই মার্সেই সংক্রমিত হয়, তাই ফ্রান্স সূচনাবিন্দু নয়।
+   - (ঘ) রাশিয়া — ক্রিমিয়ার কাফা ছিল কৃষ্ণসাগরে জেনোয়ার একটি বাণিজ্য-উপনিবেশ; রুশ ভূখণ্ডে প্লেগ পৌঁছায় আরও কয়েক বছর পরে।
 
-   **Remember for the exam:**
-   - Black Death: 1347–1351; bubonic plague; cause *Yersinia pestis*, carried by rat fleas.
-   - Origin: Central Asia → Caffa (Crimea) → Messina, Sicily (Italy), October 1347.
-   - Death toll: about one-third of Europe's population (25–30 million by common estimates).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ব্ল্যাক ডেথ: ১৩৪৭-১৩৫১; বিউবোনিক প্লেগ; কারণ *ইয়ারসিনিয়া পেস্টিস*, বাহক ইঁদুরের মাছি।
+   - উৎপত্তি: মধ্য এশিয়া → কাফা (ক্রিমিয়া) → মেসিনা, সিসিলি (ইতালি), অক্টোবর ১৩৪৭।
+   - মৃতের সংখ্যা: ইউরোপের জনসংখ্যার প্রায় এক-তৃতীয়াংশ (প্রচলিত হিসাবে ২.৫-৩ কোটি)।
 
    </blockquote>
    </details>
@@ -10567,20 +10567,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Japan.** Japan's constitution is called the **"Peace Constitution"** because its **Article 9** gives up war forever as a way to settle international disputes.
+   **সঠিক উত্তর: (ঘ) জাপান।** জাপানের সংবিধানকে বলা হয় **“শান্তি সংবিধান”**, কারণ এর **৯ অনুচ্ছেদ** আন্তর্জাতিক বিরোধ নিষ্পত্তির উপায় হিসেবে যুদ্ধকে চিরতরে পরিত্যাগ করে।
 
-   After Japan lost World War II, a new constitution was written during the Allied (mainly US) occupation. It was promulgated on 3 November 1946 and came into force on **3 May 1947**. Article 9 has two parts: the first says the Japanese people **renounce war** as a sovereign right, and the second says Japan will **not keep land, sea or air forces** with war potential. In practice Japan still has the **Self-Defense Forces**, which the government explains as forces for defence only. Remarkably, the constitution has never been amended since 1947.
+   দ্বিতীয় বিশ্বযুদ্ধে পরাজয়ের পর মিত্রশক্তির (মূলত মার্কিন) দখলদারিত্বের সময় জাপানের নতুন সংবিধান লেখা হয়। এটি ঘোষিত হয় ১৯৪৬ সালের ৩ নভেম্বর এবং কার্যকর হয় **১৯৪৭ সালের ৩ মে**। ৯ অনুচ্ছেদের দুটি অংশ: প্রথমটিতে বলা আছে, জাপানি জনগণ সার্বভৌম অধিকার হিসেবে **যুদ্ধ পরিত্যাগ করছে**, আর দ্বিতীয়টিতে বলা আছে, জাপান যুদ্ধক্ষমতাসম্পন্ন **স্থল, নৌ বা বিমানবাহিনী রাখবে না**। বাস্তবে জাপানের এখনো **সেলফ-ডিফেন্স ফোর্সেস** আছে, যাকে সরকার কেবল আত্মরক্ষার বাহিনী হিসেবে ব্যাখ্যা করে। উল্লেখযোগ্য যে, ১৯৪৭ সালের পর সংবিধানটি একবারও সংশোধিত হয়নি।
 
-   **Why the other options are wrong:**
-   - (ক) Switzerland — famous for its long policy of **neutrality**, but its constitution is not called the peace constitution.
-   - (খ) Sweden — also long neutral, but not this term.
-   - (গ) Germany — its post-war constitution is called the **Basic Law** (Grundgesetz, 1949).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) সুইজারল্যান্ড — দীর্ঘদিনের **নিরপেক্ষতা** নীতির জন্য বিখ্যাত, তবে এর সংবিধানকে শান্তি সংবিধান বলা হয় না।
+   - (খ) সুইডেনও দীর্ঘকাল নিরপেক্ষ, তবে এই পরিভাষা এর জন্য নয়।
+   - (গ) জার্মানি — যুদ্ধোত্তর সংবিধানকে বলা হয় **মৌলিক আইন** (গ্রুন্ডগেজেৎস, ১৯৪৯)।
 
-   **Remember for the exam:**
-   - Peace Constitution: **Japan**, Article 9; in force since 3 May 1947.
-   - Japan's armed forces: Self-Defense Forces.
-   - Germany's constitution: Basic Law (1949).
-   - Unwritten constitution: United Kingdom.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - শান্তি সংবিধান: **জাপান**, ৯ অনুচ্ছেদ; কার্যকর ৩ মে ১৯৪৭ থেকে।
+   - জাপানের সশস্ত্র বাহিনী: সেলফ-ডিফেন্স ফোর্সেস।
+   - জার্মানির সংবিধান: মৌলিক আইন (১৯৪৯)।
+   - অলিখিত সংবিধান: যুক্তরাজ্য।
 
    </blockquote>
    </details>
@@ -10597,18 +10597,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) United Kingdom.** The UK began the world's first mass vaccination programme with a fully tested and approved COVID-19 vaccine on **8 December 2020**.
+   **সঠিক উত্তর: (ক) যুক্তরাজ্য।** পুরোপুরি পরীক্ষিত ও অনুমোদিত কোভিড-১৯ টিকা দিয়ে বিশ্বের প্রথম গণটিকাদান কর্মসূচি যুক্তরাজ্য শুরু করে **২০২০ সালের ৮ ডিসেম্বর**।
 
-   On 2 December 2020 the UK's medicines regulator approved the **Pfizer–BioNTech** vaccine, the first country to do so. Six days later, on 8 December, the National Health Service started vaccinating people over 80 and health workers at more than 50 hospitals. The first person to get the jab was **Margaret Keenan**, a 90-year-old woman, in Coventry. Some news sources call the UK the first *Western* country to start, because a few countries had given vaccines earlier under emergency or limited use; but for mass vaccination with a clinically approved vaccine, the standard answer is the UK.
+   ২০২০ সালের ২ ডিসেম্বর যুক্তরাজ্যের ওষুধ নিয়ন্ত্রক সংস্থা **ফাইজার-বায়োএনটেক** টিকার অনুমোদন দেয়— বিশ্বে প্রথম দেশ হিসেবে। ছয় দিন পর, ৮ ডিসেম্বর ন্যাশনাল হেলথ সার্ভিস ৫০টিরও বেশি হাসপাতালে ৮০ বছরের বেশি বয়সীদের ও স্বাস্থ্যকর্মীদের টিকা দেওয়া শুরু করে। প্রথম টিকা নেন কভেন্ট্রির ৯০ বছর বয়সী নারী **মার্গারেট কিনান**। কিছু সংবাদমাধ্যম যুক্তরাজ্যকে *পশ্চিমা* বিশ্বের প্রথম দেশ বলে, কারণ কয়েকটি দেশ জরুরি বা সীমিত ব্যবহারের আওতায় আগেই টিকা দিয়েছিল; তবে ক্লিনিক্যালি অনুমোদিত টিকা দিয়ে গণটিকাদানের ক্ষেত্রে প্রচলিত উত্তর যুক্তরাজ্যই।
 
-   **Why the other options are wrong:**
-   - (খ) United States — began its campaign later, on 14 December 2020.
-   - (গ) Germany and (ঘ) Italy — European Union countries started together in late December 2020, after the EU approved the vaccine.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) যুক্তরাষ্ট্র — তারা কর্মসূচি শুরু করে পরে, ২০২০ সালের ১৪ ডিসেম্বর।
+   - (গ) জার্মানি ও (ঘ) ইতালি — ইইউ টিকার অনুমোদন দেওয়ার পর ইউরোপীয় ইউনিয়নভুক্ত দেশগুলো একসঙ্গে শুরু করে ২০২০ সালের ডিসেম্বরের শেষে।
 
-   **Remember for the exam:**
-   - First approval and mass rollout of the Pfizer–BioNTech vaccine: **UK**, 8 December 2020.
-   - First person vaccinated in that rollout: Margaret Keenan (90).
-   - Pfizer–BioNTech and Moderna are **mRNA** vaccines; Oxford–AstraZeneca uses a viral vector.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ফাইজার-বায়োএনটেক টিকার প্রথম অনুমোদন ও গণপ্রয়োগ: **যুক্তরাজ্য**, ৮ ডিসেম্বর ২০২০।
+   - সেই কর্মসূচিতে প্রথম টিকাগ্রহীতা: মার্গারেট কিনান (৯০)।
+   - ফাইজার-বায়োএনটেক ও মডার্না **এমআরএনএ** টিকা; অক্সফোর্ড-অ্যাস্ট্রাজেনেকা ভাইরাল ভেক্টর ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -10625,27 +10625,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Bulgaria** (the given key, with a caveat). Bulgaria is widely called the **world's fastest-shrinking country**, because a low birth rate, a high death rate and heavy emigration make its population fall every year. But note that different data sources rank the three Baltic/Balkan options differently.
+   **সঠিক উত্তর: (ক) বুলগেরিয়া** (প্রদত্ত উত্তরপত্র অনুযায়ী, একটি সতর্কতাসহ)। বুলগেরিয়াকে ব্যাপকভাবে **বিশ্বের দ্রুততম সংকুচিত হতে থাকা দেশ** বলা হয়, কারণ নিম্ন জন্মহার, উচ্চ মৃত্যুহার ও বিপুল অভিবাসনের কারণে প্রতি বছরই এর জনসংখ্যা কমছে। তবে লক্ষণীয়, ভিন্ন ভিন্ন তথ্যসূত্রে বাল্টিক/বলকান অঞ্চলের এই তিন অপশনের ক্রম ভিন্ন আসে।
 
-   *Population growth rate* is the yearly percentage change in a country's population. It is negative when deaths plus people leaving are more than births plus people arriving. All three European options here have **negative** growth:
+   *জনসংখ্যা বৃদ্ধির হার* হলো কোনো দেশের জনসংখ্যার বার্ষিক শতকরা পরিবর্তন। মৃত্যু ও দেশত্যাগ মিলে জন্ম ও দেশে আসা মানুষের চেয়ে বেশি হলে এটি ঋণাত্মক হয়। এখানকার তিনটি ইউরোপীয় অপশনেরই হার **ঋণাত্মক**:
 
-   | Source | Bulgaria | Latvia | Lithuania |
+   | উৎস | বুলগেরিয়া | লাটভিয়া | লিথুয়ানিয়া |
    |---|---|---|---|
-   | World Bank 2020 | -1.00% | -0.70% | -0.03% |
-   | World Bank 2022 | -0.65% | -0.27% | +0.82% |
-   | CIA World Factbook 2022 estimate | about -0.67% | about -1.11% | about -1.04% |
+   | বিশ্বব্যাংক ২০২০ | -১.০০% | -০.৭০% | -০.০৩% |
+   | বিশ্বব্যাংক ২০২২ | -০.৬৫% | -০.২৭% | +০.৮২% |
+   | সিআইএ ওয়ার্ল্ড ফ্যাক্টবুক ২০২২ প্রাক্কলন | প্রায় -০.৬৭% | প্রায় -১.১১% | প্রায় -১.০৪% |
 
-   So World Bank figures for most recent years put Bulgaria lowest among the options, while the CIA estimate puts Latvia lowest. Because Bulgaria is the country most often named as the fastest-shrinking, the key Bulgaria is kept.
+   অর্থাৎ সাম্প্রতিক বছরগুলোর বিশ্বব্যাংকের হিসাবে অপশনগুলোর মধ্যে বুলগেরিয়াই সর্বনিম্ন, আর সিআইএর প্রাক্কলনে সর্বনিম্ন লাটভিয়া। যেহেতু দ্রুততম সংকুচিত দেশ হিসেবে সবচেয়ে বেশি বুলগেরিয়ার নামই আসে, তাই উত্তরপত্রের বুলগেরিয়াই রাখা হলো।
 
-   **Why the other options are wrong (or weaker):**
-   - (খ) Somalia — the opposite case: its population grows about 3% a year, one of the highest rates in the world.
-   - (গ) Latvia — also shrinking, and lowest by the CIA estimate, but not by the World Bank figures for most years.
-   - (ঘ) Lithuania — shrinking in earlier years, but it grew again in 2022 because of immigration.
+   **বাকি অপশনগুলো কেন ভুল (বা দুর্বল):**
+   - (খ) সোমালিয়া — ঠিক উল্টো ঘটনা: এর জনসংখ্যা বছরে প্রায় ৩% হারে বাড়ছে, যা বিশ্বের সর্বোচ্চ হারগুলোর একটি।
+   - (গ) লাটভিয়া — এটিও সংকুচিত হচ্ছে এবং সিআইএর প্রাক্কলনে সর্বনিম্ন, তবে বেশির ভাগ বছরের বিশ্বব্যাংক হিসাবে নয়।
+   - (ঘ) লিথুয়ানিয়া — আগের বছরগুলোতে সংকুচিত হচ্ছিল, তবে অভিবাসনের কারণে ২০২২ সালে আবার বেড়েছে।
 
-   **Remember for the exam:**
-   - Population falling fastest (commonly cited): **Bulgaria**; the Baltic states and other Eastern European countries are close behind.
-   - Among the fastest-growing populations: African countries such as Niger and Somalia.
-   - Main causes of decline: low fertility, emigration, ageing population.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - দ্রুততম হারে জনসংখ্যা কমছে (প্রচলিতভাবে উল্লিখিত): **বুলগেরিয়া**; এর ঠিক পেছনেই বাল্টিক রাষ্ট্র ও পূর্ব ইউরোপের অন্যান্য দেশ।
+   - দ্রুততম বর্ধনশীল জনসংখ্যার মধ্যে: নাইজার ও সোমালিয়ার মতো আফ্রিকান দেশ।
+   - হ্রাসের প্রধান কারণ: নিম্ন প্রজননহার, দেশত্যাগ, বার্ধক্যপ্রবণ জনসংখ্যা।
 
    </blockquote>
    </details>
@@ -10662,23 +10662,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) France.** The **Élysée Palace** in Paris is the official residence and office of the President of France.
+   **সঠিক উত্তর: (খ) ফ্রান্স।** প্যারিসের **এলিজে প্রাসাদ** ফ্রান্সের প্রেসিডেন্টের সরকারি বাসভবন ও দপ্তর।
 
-   The palace stands on Rue du Faubourg Saint-Honoré in central Paris. It was completed in 1722 for a French nobleman and later belonged to several famous people, including Napoleon. Since the mid-19th century it has been the home of French presidents. Besides being the president's home and office, it is where the **Council of Ministers** (the French cabinet) meets every week. So in the news, "the Élysée" is often used to mean the French presidency itself.
+   প্রাসাদটি প্যারিসের কেন্দ্রস্থলে রু দ্যু ফবুর সাঁ-অনোরে-তে অবস্থিত। এটি নির্মাণ শেষ হয় ১৭২২ সালে, এক ফরাসি অভিজাতের জন্য, আর পরে নেপোলিয়নসহ বেশ কয়েকজন বিখ্যাত মানুষের অধিকারে ছিল। উনিশ শতকের মাঝামাঝি থেকে এটি ফরাসি প্রেসিডেন্টদের আবাস। প্রেসিডেন্টের বাসভবন ও দপ্তর হওয়া ছাড়াও এখানেই প্রতি সপ্তাহে **মন্ত্রী পরিষদ** (ফরাসি মন্ত্রিসভা) বসে। তাই সংবাদে “এলিজে” বলতে প্রায়ই ফরাসি প্রেসিডেন্সিকেই বোঝানো হয়।
 
-   **Why the other options are wrong:**
-   - (ক) Russia — the Russian president works from the **Kremlin** in Moscow.
-   - (গ) Bolivia and (ঘ) Brazil — their presidential palaces are in La Paz and Brasília, not the Élysée.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) রাশিয়া — রুশ প্রেসিডেন্ট কাজ করেন মস্কোর **ক্রেমলিন** থেকে।
+   - (গ) বলিভিয়া ও (ঘ) ব্রাজিল — তাদের প্রেসিডেন্ট প্রাসাদ লা পাজ ও ব্রাসিলিয়ায়, এলিজেতে নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Official residence / office | Country and office holder |
+   | সরকারি বাসভবন / দপ্তর | দেশ ও পদাধিকারী |
    |---|---|
-   | Élysée Palace, Paris | President of France |
-   | Kremlin, Moscow | President of Russia |
-   | White House, Washington | President of the USA |
-   | 10 Downing Street, London | Prime Minister of the UK |
-   | Bangabhaban, Dhaka | President of Bangladesh |
+   | এলিজে প্রাসাদ, প্যারিস | ফ্রান্সের প্রেসিডেন্ট |
+   | ক্রেমলিন, মস্কো | রাশিয়ার প্রেসিডেন্ট |
+   | হোয়াইট হাউস, ওয়াশিংটন | যুক্তরাষ্ট্রের প্রেসিডেন্ট |
+   | ১০ ডাউনিং স্ট্রিট, লন্ডন | যুক্তরাজ্যের প্রধানমন্ত্রী |
+   | বঙ্গভবন, ঢাকা | বাংলাদেশের রাষ্ট্রপতি |
 
    </blockquote>
    </details>
