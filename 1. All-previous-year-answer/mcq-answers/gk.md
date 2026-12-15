@@ -14771,20 +14771,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Diamond.** Diamond is the hardest substance found in nature; it sits at 10, the top of the Mohs hardness scale.
+   **সঠিক উত্তর: (ঘ) হীরা।** প্রকৃতিতে পাওয়া সবচেয়ে কঠিন পদার্থ হীরা; মোহ্‌স কাঠিন্য স্কেলে এর অবস্থান সর্বোচ্চ, অর্থাৎ ১০।
 
-   *Hardness* means how well a material resists being scratched. Diamond is pure carbon. Each carbon atom is joined to four others by strong **covalent bonds** (shared-electron bonds) in a rigid three-dimensional network. To scratch it you must break many of these bonds, which is very hard to do. That is why diamond is used in glass cutters and drill bits.
+   *কাঠিন্য* মানে কোনো পদার্থ আঁচড় পড়ার বিরুদ্ধে কতটা টিকে থাকতে পারে। হীরা বিশুদ্ধ কার্বন। এর প্রতিটি কার্বন পরমাণু শক্তিশালী **সমযোজী বন্ধনে** (ইলেকট্রন ভাগাভাগির বন্ধন) আরও চারটি পরমাণুর সঙ্গে যুক্ত হয়ে একটি দৃঢ় ত্রিমাত্রিক জালিকা গড়ে তোলে। একে আঁচড় কাটতে হলে এরকম বহু বন্ধন ভাঙতে হয়, যা অত্যন্ত কঠিন। এ কারণেই কাচ কাটার যন্ত্র ও ড্রিল বিটে হীরা ব্যবহৃত হয়।
 
-   **Why the other options are wrong:**
-   - (ক) Brass — a copper–zinc alloy; fairly soft (about 3–4 on Mohs).
-   - (খ) Steel — hard (about 4–8 depending on type) but easily scratched by diamond.
-   - (গ) Granite — a rock made mostly of quartz and feldspar (about 6–7).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) পিতল — তামা-দস্তার সংকর ধাতু; বেশ নরম (মোহ্‌স স্কেলে প্রায় ৩-৪)।
+   - (খ) ইস্পাত — কঠিন (ধরনভেদে প্রায় ৪-৮), তবে হীরা সহজেই একে আঁচড় কাটে।
+   - (গ) গ্রানাইট — মূলত কোয়ার্টজ ও ফেল্ডস্পার দিয়ে গঠিত শিলা (প্রায় ৬-৭)।
 
-   **Remember for the exam:**
-   - Mohs scale (1 → 10): Talc, Gypsum, Calcite, Fluorite, Apatite, Feldspar, Quartz, Topaz, Corundum, **Diamond**.
-   - Softest mineral: **talc**.
-   - Diamond and **graphite** are both pure carbon (allotropes); graphite is soft and conducts electricity, diamond does not.
-   - Hard but brittle: a diamond can still shatter if struck sharply.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মোহ্‌স স্কেল (১ → ১০): ট্যাল্ক, জিপসাম, ক্যালসাইট, ফ্লোরাইট, অ্যাপাটাইট, ফেল্ডস্পার, কোয়ার্টজ, টোপাজ, করান্ডাম, **হীরা**।
+   - সবচেয়ে নরম খনিজ: **ট্যাল্ক**।
+   - হীরা ও **গ্রাফাইট** দুটিই বিশুদ্ধ কার্বন (রূপভেদ বা অ্যালোট্রোপ); গ্রাফাইট নরম এবং বিদ্যুৎ পরিবহন করে, হীরা করে না।
+   - কঠিন হলেও ভঙ্গুর: জোরে আঘাত করলে হীরাও চূর্ণ হতে পারে।
 
    </blockquote>
    </details>
@@ -14801,28 +14801,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) The Moon is between the Earth and the Sun.** In a solar eclipse the Moon comes in a straight line between the Sun and the Earth, and its shadow falls on the Earth, hiding the Sun.
+   **সঠিক উত্তর: (c) চাঁদ পৃথিবী ও সূর্যের মাঝখানে থাকে।** সূর্যগ্রহণে চাঁদ সূর্য ও পৃথিবীর মাঝখানে সরলরেখায় চলে আসে এবং তার ছায়া পৃথিবীর ওপর পড়ে সূর্যকে আড়াল করে।
 
-   The Moon orbits the Earth, and the Earth orbits the Sun. When all three line up with the Moon in the middle, the Moon blocks sunlight for the part of the Earth that falls in its shadow. This can only happen at **new moon** (amavasya), when the Moon is on the Sun's side of the Earth. It does not happen every new moon because the Moon's orbit is tilted about 5° to the Earth's orbit, so usually the shadow passes above or below the Earth.
+   চাঁদ পৃথিবীকে প্রদক্ষিণ করে, আর পৃথিবী প্রদক্ষিণ করে সূর্যকে। তিনটি যখন এক সরলরেখায় আসে এবং চাঁদ থাকে মাঝখানে, তখন চাঁদ সূর্যের আলো আটকে দেয় পৃথিবীর যে অংশ তার ছায়ায় পড়ে, তার জন্য। এটি ঘটতে পারে কেবল **অমাবস্যায়**, যখন চাঁদ পৃথিবীর সূর্যের দিকের পাশে থাকে। তবে প্রতি অমাবস্যায় এটি হয় না, কারণ চাঁদের কক্ষপথ পৃথিবীর কক্ষপথের সঙ্গে প্রায় ৫° হেলানো, ফলে সাধারণত ছায়াটি পৃথিবীর উপর দিয়ে বা নিচ দিয়ে চলে যায়।
 
-   ![Diagram of a total solar eclipse: the Moon sits between the Sun and the Earth, and its dark umbra and lighter penumbra shadows fall on the Earth](images/gk-solar-eclipse-geometry-umbra-penumbra.png)
-   *Figure: Geometry of a total solar eclipse. Source: Wikimedia Commons.*
+   ![পূর্ণ সূর্যগ্রহণের চিত্র: চাঁদ সূর্য ও পৃথিবীর মাঝখানে, আর তার গাঢ় প্রচ্ছায়া (umbra) ও হালকা উপচ্ছায়া (penumbra) পৃথিবীর ওপর পড়ছে](images/gk-solar-eclipse-geometry-umbra-penumbra.png)
+   *চিত্র: পূর্ণ সূর্যগ্রহণের জ্যামিতি। সূত্র: Wikimedia Commons.*
 
-   **Why the other options are wrong:**
-   - (a) Earth between Sun and Moon — that is a **lunar** eclipse.
-   - (b) Full moon (purnima) — lunar eclipses happen at full moon; solar eclipses happen at new moon.
-   - (d) A 90° angle between Sun, Earth and Moon gives a half-moon (quarter phase), not an eclipse.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) পৃথিবী সূর্য ও চাঁদের মাঝে — এটি **চন্দ্রগ্রহণ**।
+   - (b) পূর্ণিমা — চন্দ্রগ্রহণ হয় পূর্ণিমায়; সূর্যগ্রহণ হয় অমাবস্যায়।
+   - (d) সূর্য, পৃথিবী ও চাঁদের মধ্যে ৯০° কোণ হলে অর্ধচন্দ্র (কোয়ার্টার দশা) দেখা যায়, গ্রহণ নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | | Solar eclipse | Lunar eclipse |
+   | | সূর্যগ্রহণ | চন্দ্রগ্রহণ |
    |---|---|---|
-   | Body in the middle | Moon | Earth |
-   | Moon phase | New moon (amavasya) | Full moon (purnima) |
-   | Types | Total, partial, annular | Total, partial, penumbral |
+   | মাঝখানে থাকে | চাঁদ | পৃথিবী |
+   | চাঁদের দশা | অমাবস্যা | পূর্ণিমা |
+   | প্রকারভেদ | পূর্ণ, আংশিক, বলয়গ্রাস | পূর্ণ, আংশিক, উপচ্ছায়া |
 
-   - Dark central shadow = **umbra**; lighter outer shadow = **penumbra**.
-   - **Annular** eclipse: Moon is far from Earth, looks smaller, so a bright ring of the Sun stays visible.
+   - গাঢ় কেন্দ্রীয় ছায়া = **প্রচ্ছায়া (umbra)**; হালকা বাইরের ছায়া = **উপচ্ছায়া (penumbra)**।
+   - **বলয়গ্রাস** গ্রহণ: চাঁদ পৃথিবী থেকে দূরে থাকায় ছোট দেখায়, ফলে সূর্যের একটি উজ্জ্বল বলয় দৃশ্যমান থাকে।
 
    </blockquote>
    </details>
@@ -14839,17 +14839,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) It is a natural remedy.** A "superfood" is a natural, usually plant-based food that is unusually rich in nutrients, so it is promoted as a natural way to protect health rather than a cure for one specific problem.
+   **সঠিক উত্তর: (d) এটি একটি প্রাকৃতিক প্রতিকার।** “সুপারফুড” বলতে বোঝায় প্রাকৃতিক, সাধারণত উদ্ভিজ্জ এমন খাবার, যাতে পুষ্টি উপাদান অস্বাভাবিক রকম বেশি থাকে; তাই একে কোনো নির্দিষ্ট রোগের ওষুধ হিসেবে নয়, বরং স্বাস্থ্য রক্ষার প্রাকৃতিক উপায় হিসেবে প্রচার করা হয়।
 
-   "Superfood" is a **marketing term**, not a scientific category. No food regulator (such as the US FDA or the European Food Safety Authority) has an official definition for it. Dietitians use it for **nutrient-dense** foods — foods that give a lot of vitamins, minerals, fibre and antioxidants for relatively few calories. Examples are blueberries, spinach, kale, broccoli, nuts, seeds, quinoa, salmon, turmeric and moringa. Among the printed options, only (d) describes this general, natural-health nature; the others name one narrow effect.
+   “সুপারফুড” আসলে একটি **বিপণনের পরিভাষা**, বৈজ্ঞানিক শ্রেণিবিভাগ নয়। কোনো খাদ্য নিয়ন্ত্রক সংস্থা (যেমন যুক্তরাষ্ট্রের এফডিএ বা ইউরোপীয় খাদ্য নিরাপত্তা কর্তৃপক্ষ) এর কোনো আনুষ্ঠানিক সংজ্ঞা দেয়নি। পুষ্টিবিদেরা এটি ব্যবহার করেন **পুষ্টিঘন** খাবারের জন্য — অর্থাৎ যে খাবার তুলনামূলক কম ক্যালরিতে প্রচুর ভিটামিন, খনিজ, আঁশ ও অ্যান্টিঅক্সিডেন্ট দেয়। উদাহরণ: ব্লুবেরি, পালংশাক, কেল, ব্রকলি, বাদাম, বীজ, কিনোয়া, স্যামন মাছ, হলুদ ও সজনে। ছাপা অপশনগুলোর মধ্যে কেবল (d)-ই এই সাধারণ, প্রাকৃতিক-স্বাস্থ্যসংক্রান্ত বৈশিষ্ট্যের কথা বলে; বাকিগুলো একটি করে সংকীর্ণ প্রভাবের কথা বলে।
 
-   **Why the other options are wrong:**
-   - (a) Removes insomnia, (b) removes mental stress, (c) controls high blood pressure — a particular superfood may help with one of these, but none of them is the defining feature of superfoods as a group.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) অনিদ্রা দূর করে, (b) মানসিক চাপ দূর করে, (c) উচ্চ রক্তচাপ নিয়ন্ত্রণ করে — কোনো নির্দিষ্ট সুপারফুড হয়তো এগুলোর একটিতে সাহায্য করতে পারে, কিন্তু এর কোনোটিই গোটা সুপারফুড শ্রেণির সংজ্ঞাগত বৈশিষ্ট্য নয়।
 
-   **Remember for the exam:**
-   - Superfood = natural, nutrient-dense food high in antioxidants, vitamins and minerals.
-   - **Antioxidants** protect body cells from damage by unstable molecules called *free radicals*.
-   - Experts warn that superfoods are not a cure-all; a balanced diet matters more than any single food.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সুপারফুড = অ্যান্টিঅক্সিডেন্ট, ভিটামিন ও খনিজে সমৃদ্ধ প্রাকৃতিক, পুষ্টিঘন খাবার।
+   - **অ্যান্টিঅক্সিডেন্ট** দেহকোষকে *ফ্রি র‍্যাডিক্যাল* নামের অস্থিতিশীল অণুর ক্ষতি থেকে রক্ষা করে।
+   - বিশেষজ্ঞরা সতর্ক করেন, সুপারফুড সর্বরোগহর নয়; যেকোনো একক খাবারের চেয়ে সুষম খাদ্যই বেশি গুরুত্বপূর্ণ।
 
    </blockquote>
    </details>
@@ -14866,19 +14866,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 15°C.** The Earth's average surface temperature is about 15°C (59°F), the figure NASA and most textbooks quote.
+   **সঠিক উত্তর: (d) ১৫°C।** পৃথিবীর গড় ভূপৃষ্ঠ তাপমাত্রা প্রায় ১৫° সেলসিয়াস (৫৯° ফারেনহাইট), নাসা ও বেশির ভাগ পাঠ্যবই এই সংখ্যাটিই উল্লেখ করে।
 
-   The average surface temperature is found by combining land and sea temperature readings from all over the world, day and night, through the whole year. It stays this warm because of the natural **greenhouse effect**: gases such as water vapour, carbon dioxide (CO₂) and methane trap part of the heat the Earth gives off. Without them the average would be about −18°C and the planet would be frozen.
+   সারা বিশ্বের স্থল ও সমুদ্রের তাপমাত্রার পাঠ, দিনে-রাতে, বছরজুড়ে মিলিয়ে গড় ভূপৃষ্ঠ তাপমাত্রা বের করা হয়। এটি এতটা উষ্ণ থাকে প্রাকৃতিক **গ্রিনহাউস প্রভাবের** কারণে: জলীয় বাষ্প, কার্বন ডাই-অক্সাইড (CO₂) ও মিথেনের মতো গ্যাস পৃথিবী থেকে নির্গত তাপের একটি অংশ আটকে রাখে। এগুলো না থাকলে গড় তাপমাত্রা হতো প্রায় −১৮°C এবং গ্রহটি বরফে ঢাকা থাকত।
 
-   **Why the other options are wrong:**
-   - (a) 14°C — close; some datasets (for example NOAA's 20th-century average of about 13.9°C) give a value near 14°C, but the commonly quoted round figure is 15°C.
-   - (b) 24°C and (c) 18°C — too high for a whole-planet average.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ১৪°C — কাছাকাছি; কিছু তথ্যভান্ডারে (যেমন এনওএএ-র বিংশ শতাব্দীর গড় প্রায় ১৩.৯°C) ১৪°C-এর কাছাকাছি মান পাওয়া যায়, তবে প্রচলিত গোলাকার সংখ্যাটি ১৫°C।
+   - (b) ২৪°C ও (c) ১৮°C — গোটা গ্রহের গড় হিসেবে অনেক বেশি।
 
-   **Remember for the exam:**
-   - Without the greenhouse effect: about −18°C; with it: about +15°C — a difference of about 33°C.
-   - Main greenhouse gases: water vapour, CO₂, methane (CH₄), nitrous oxide (N₂O), CFCs.
-   - Paris Agreement (2015) target: keep warming well below 2°C, aiming for 1.5°C above pre-industrial levels.
-   - 2024 was the warmest year on record so far (about 1.5°C above the 1850–1900 average).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গ্রিনহাউস প্রভাব ছাড়া: প্রায় −১৮°C; এটি থাকলে: প্রায় +১৫°C — পার্থক্য প্রায় ৩৩°C।
+   - প্রধান গ্রিনহাউস গ্যাস: জলীয় বাষ্প, CO₂, মিথেন (CH₄), নাইট্রাস অক্সাইড (N₂O), সিএফসি।
+   - প্যারিস চুক্তির (২০১৫) লক্ষ্য: উষ্ণতা বৃদ্ধি ২°C-এর যথেষ্ট নিচে রাখা, শিল্পযুগ-পূর্ব মাত্রার চেয়ে ১.৫°C-এ সীমিত রাখার চেষ্টা।
+   - এ পর্যন্ত রেকর্ড করা উষ্ণতম বছর ছিল ২০২৪ (১৮৫০-১৯০০ সালের গড়ের চেয়ে প্রায় ১.৫°C বেশি)।
 
    </blockquote>
    </details>
@@ -14895,20 +14895,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Low-lying land will go under water.** The greenhouse effect warms the Earth and raises the sea level, and since much of Bangladesh is a low, flat delta, large coastal areas would be permanently flooded.
+   **সঠিক উত্তর: (ঘ) নিচু এলাকা পানির নিচে তলিয়ে যাবে।** গ্রিনহাউস প্রভাব পৃথিবীকে উষ্ণ করে সমুদ্রপৃষ্ঠের উচ্চতা বাড়ায়, আর বাংলাদেশের বড় অংশ যেহেতু নিচু, সমতল বদ্বীপ, তাই বিস্তীর্ণ উপকূলীয় এলাকা স্থায়ীভাবে প্লাবিত হবে।
 
-   Global warming raises the sea level in two ways: glaciers and polar ice sheets melt and add water to the oceans, and warmer sea water expands. Bangladesh lies on the Ganges–Brahmaputra–Meghna delta, and a big part of its coast is only about 1 metre above sea level. Studies estimate that a 1 m rise could flood roughly 17–20% of the country's land, push salt water into farmland and drinking-water sources, threaten the Sundarbans and displace many millions of people. This is a **direct**, permanent loss, which is why it is considered the most serious impact.
+   বৈশ্বিক উষ্ণতা দুইভাবে সমুদ্রপৃষ্ঠের উচ্চতা বাড়ায়: হিমবাহ ও মেরু অঞ্চলের বরফের চাদর গলে সমুদ্রে পানি যোগ করে, আর উষ্ণ সমুদ্রের পানি প্রসারিত হয়। বাংলাদেশ অবস্থিত গঙ্গা-ব্রহ্মপুত্র-মেঘনা বদ্বীপে, এবং এর উপকূলের বড় একটি অংশ সমুদ্রপৃষ্ঠ থেকে মাত্র প্রায় ১ মিটার উঁচু। গবেষণার হিসাব অনুযায়ী, ১ মিটার উচ্চতা বৃদ্ধিতে দেশের প্রায় ১৭-২০% ভূমি তলিয়ে যেতে পারে, কৃষিজমি ও খাবার পানির উৎসে লবণাক্ত পানি ঢুকে পড়তে পারে, সুন্দরবন হুমকিতে পড়তে পারে এবং বহু কোটি মানুষ বাস্তুচ্যুত হতে পারে। এটি একটি **প্রত্যক্ষ**, স্থায়ী ক্ষতি, তাই একেই সবচেয়ে গুরুতর প্রভাব ধরা হয়।
 
-   **Why the other options are wrong:**
-   - (ক) Less rainfall — not the main expected effect; monsoon rain is expected to become more irregular and intense, not simply less.
-   - (খ) More cyclones — cyclone intensity may grow, but this is a secondary, indirect effect.
-   - (গ) Much more heat — temperature will rise a little, but the bigger direct danger for a delta country is the sea.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) বৃষ্টিপাত কমে যাওয়া — এটি প্রধান প্রত্যাশিত প্রভাব নয়; ধারণা করা হয় মৌসুমি বৃষ্টি কেবল কমবে না, বরং আরও অনিয়মিত ও তীব্র হবে।
+   - (খ) ঘূর্ণিঝড় বেড়ে যাওয়া — ঘূর্ণিঝড়ের তীব্রতা বাড়তে পারে, তবে এটি গৌণ, পরোক্ষ প্রভাব।
+   - (গ) অনেক বেশি গরম — তাপমাত্রা কিছুটা বাড়বে, তবে বদ্বীপ-দেশের জন্য সবচেয়ে বড় প্রত্যক্ষ বিপদ সমুদ্রই।
 
-   **Remember for the exam:**
-   - Main greenhouse gas from human activity: **CO₂**.
-   - Bangladesh's long-term water and climate plan: **Bangladesh Delta Plan 2100** (approved 2018).
-   - Climate-related displacement makes Bangladesh one of the most climate-vulnerable countries.
-   - UN climate conference = **COP** (Conference of the Parties) under the UNFCCC.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মানুষের কর্মকাণ্ড থেকে আসা প্রধান গ্রিনহাউস গ্যাস: **CO₂**।
+   - বাংলাদেশের দীর্ঘমেয়াদি পানি ও জলবায়ু পরিকল্পনা: **বাংলাদেশ ডেল্টা প্ল্যান ২১০০** (অনুমোদিত ২০১৮)।
+   - জলবায়ুজনিত বাস্তুচ্যুতির কারণে বাংলাদেশ জলবায়ু-ঝুঁকিপূর্ণ দেশগুলোর অন্যতম।
+   - জাতিসংঘের জলবায়ু সম্মেলন = ইউএনএফসিসিসি-র অধীনে **কপ (COP)** বা পক্ষগুলোর সম্মেলন।
 
    </blockquote>
    </details>
@@ -14925,25 +14925,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Skin cancer.** Ultraviolet (UV) rays damage the DNA in skin cells, and this damage is the main cause of skin cancer.
+   **সঠিক উত্তর: (ঘ) ত্বকের ক্যান্সার।** অতিবেগুনি (ইউভি) রশ্মি ত্বকের কোষের ডিএনএ-র ক্ষতি করে, আর এই ক্ষতিই ত্বকের ক্যান্সারের প্রধান কারণ।
 
-   *Ultraviolet radiation* is invisible light with a shorter wavelength (more energy) than violet light. It comes mainly from the Sun, and also from sunbeds. When UV reaches the skin it can damage DNA, the cell's instruction code. If the damage is not repaired, cells may grow out of control — that is cancer. The World Health Organization states that skin cancers are caused mainly by UV exposure.
+   *অতিবেগুনি বিকিরণ* হলো অদৃশ্য আলো, যার তরঙ্গদৈর্ঘ্য বেগুনি আলোর চেয়ে কম (শক্তি বেশি)। এটি মূলত আসে সূর্য থেকে, এবং সানবেড থেকেও। ইউভি ত্বকে পৌঁছালে কোষের নির্দেশনা-সংকেত ডিএনএ-র ক্ষতি করতে পারে। সেই ক্ষতি মেরামত না হলে কোষ নিয়ন্ত্রণহীনভাবে বাড়তে পারে — সেটিই ক্যান্সার। বিশ্ব স্বাস্থ্য সংস্থা বলছে, ত্বকের ক্যান্সারের মূল কারণ ইউভি-র সংস্পর্শ।
 
-   **Why the other options are wrong:**
-   - (ক) AIDS — caused by the HIV virus, not by radiation.
-   - (খ) Brain cancer — UV cannot pass through the skin and skull to reach the brain.
-   - (গ) Blood cancer (leukaemia) — linked to things like high-energy ionising radiation and some chemicals, not sunlight UV.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) এইডস — এইচআইভি ভাইরাসে হয়, কোনো বিকিরণে নয়।
+   - (খ) মস্তিষ্কের ক্যান্সার — ইউভি ত্বক ও মাথার খুলি ভেদ করে মস্তিষ্ক পর্যন্ত পৌঁছাতে পারে না।
+   - (গ) রক্তের ক্যান্সার (লিউকেমিয়া) — এটি উচ্চশক্তির আয়নায়ক বিকিরণ ও কিছু রাসায়নিকের সঙ্গে সম্পর্কিত, সূর্যের ইউভি-র সঙ্গে নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Type | Wavelength | Reaches ground? | Effect |
+   | ধরন | তরঙ্গদৈর্ঘ্য | ভূপৃষ্ঠে পৌঁছায়? | প্রভাব |
    |---|---|---|---|
-   | UV-A | 315–400 nm | Yes (about 95% of UV at the surface) | Skin ageing, tanning |
-   | UV-B | 280–315 nm | Partly (ozone absorbs most) | Sunburn, skin cancer |
-   | UV-C | 100–280 nm | No (fully absorbed by the atmosphere) | Used in germ-killing lamps |
+   | UV-A | ৩১৫-৪০০ ন্যানোমিটার | হ্যাঁ (ভূপৃষ্ঠের ইউভি-র প্রায় ৯৫%) | ত্বকের বার্ধক্য, ট্যান পড়া |
+   | UV-B | ২৮০-৩১৫ ন্যানোমিটার | আংশিক (বেশির ভাগই ওজোন শোষণ করে) | রোদে পোড়া, ত্বকের ক্যান্সার |
+   | UV-C | ১০০-২৮০ ন্যানোমিটার | না (বায়ুমণ্ডল পুরোপুরি শোষণ করে) | জীবাণুনাশক বাতিতে ব্যবহৃত হয় |
 
-   - The **ozone layer** (in the stratosphere) absorbs harmful UV.
-   - UV also helps the skin make **vitamin D** and can cause eye cataracts.
+   - **ওজোন স্তর** (স্ট্র্যাটোস্ফিয়ারে) ক্ষতিকর ইউভি শোষণ করে।
+   - ইউভি ত্বককে **ভিটামিন ডি** তৈরিতেও সাহায্য করে এবং চোখে ছানি পড়াতে পারে।
 
    </blockquote>
    </details>
