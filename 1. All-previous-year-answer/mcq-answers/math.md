@@ -2895,27 +2895,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 200.** After removing the rotten 10% and giving away 80% of the rest, 18% of the eggs remain, and 18% of 200 is 36.
+   **সঠিক উত্তর: (c) ২০০।** ১০% পচা ডিম বাদ দেওয়ার পর বাকিগুলোর ৮০% বিলিয়ে দিলে মোট ডিমের ১৮% অবশিষ্ট থাকে, আর ২০০-এর ১৮% হলো ৩৬।
 
-   Let x be the number of eggs he bought.
+   ধরুন সে x-টি ডিম কিনেছিল।
 
-   - Step 1: 10% are rotten, so good eggs $= 90\%$ of $x = 0.9x$.
-   - Step 2: He gives 80% of the good eggs away, so he keeps $20\%$ of them: $0.2 \times 0.9x = 0.18x$.
-   - Step 3: $0.18x = 36$, so $x = 36 / 0.18 = 200$.
+   - ধাপ ১: ১০% পচা, তাই ভালো ডিম $= x$-এর $90\%$ $= 0.9x$।
+   - ধাপ ২: ভালো ডিমের ৮০% সে বিলিয়ে দেয়, অর্থাৎ রাখে সেগুলোর $20\%$: $0.2 \times 0.9x = 0.18x$।
+   - ধাপ ৩: $0.18x = 36$, তাই $x = 36 / 0.18 = 200$।
 
-   Check: 200 eggs → 20 rotten → 180 good → gives 144 away → 36 left. Correct.
+   যাচাই: ২০০টি ডিম → ২০টি পচা → ১৮০টি ভালো → ১৪৪টি বিলিয়ে দেয় → ৩৬টি বাকি। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 40: only 40 × 0.18 = 7.2 eggs would be left.
-   - (b) 100: only 18 eggs would be left.
-   - (d) 72: only about 13 eggs would be left.
+   - (a) ৪০: তাহলে বাকি থাকত মাত্র 40 × 0.18 = 7.2টি ডিম।
+   - (b) ১০০: বাকি থাকত মাত্র ১৮টি ডিম।
+   - (d) ৭২: বাকি থাকত প্রায় ১৩টি ডিম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Successive percentages multiply: keeping 90% and then 20% means keeping $0.9 \times 0.2 = 0.18 = 18\%$.
-   - "Gives away 80%" means "keeps 20%". Always work with what is left.
-   - Final amount = original × (1 − first %) × (1 − second %).
+   - পরপর শতকরা হারগুলো গুণ হয়: ৯০% রেখে তারপর ২০% রাখা মানে মোট রাখা $0.9 \times 0.2 = 0.18 = 18\%$।
+   - “৮০% বিলিয়ে দেয়” মানে “২০% রাখে”। সবসময় যা অবশিষ্ট থাকে তা নিয়েই হিসাব করুন।
+   - শেষ পরিমাণ = প্রাথমিক পরিমাণ × (১ − প্রথম %) × (১ − দ্বিতীয় %)।
 
    </blockquote>
    </details>
@@ -2932,31 +2932,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 350.** If a number grows by 6%, it becomes 106% of itself. So 1.06 × x = 371, and x = 371 ÷ 1.06 = 350.
+   **সঠিক উত্তর: (গ) ৩৫০।** কোনো সংখ্যা ৬% বাড়লে তা নিজের ১০৬% হয়ে যায়। তাই 1.06 × x = 371, অর্থাৎ x = 371 ÷ 1.06 = 350।
 
-   The question asks: which number becomes 371 after a 6% increase?
+   প্রশ্নে জানতে চাওয়া হয়েছে: কোন সংখ্যা ৬% বৃদ্ধির পর ৩৭১ হয়?
 
-   **Working:**
+   **সমাধান:**
 
-   Step 1: Let the original number be x.
+   ধাপ ১: ধরুন আসল সংখ্যাটি x।
 
-   Step 2: A 6% increase means new value = x + 6% of x = $x \times \dfrac{106}{100}$.
+   ধাপ ২: ৬% বৃদ্ধি মানে নতুন মান = x + x-এর ৬% = $x \times \dfrac{106}{100}$।
 
-   Step 3: $x \times \dfrac{106}{100} = 371 \Rightarrow x = \dfrac{371 \times 100}{106} = 350$.
+   ধাপ ৩: $x \times \dfrac{106}{100} = 371 \Rightarrow x = \dfrac{371 \times 100}{106} = 350$।
 
-   **Check:** 6% of 350 = 21, and 350 + 21 = 371 ✓.
+   **যাচাই:** ৩৫০-এর ৬% = ২১, আর 350 + 21 = 371 ✓।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) 280 → 280 × 1.06 = 296.8.
-   - (খ) 319 → 319 × 1.06 = 338.14.
-   - (ঘ) 361 → 361 × 1.06 = 382.66.
+   - (ক) ২৮০ → 280 × 1.06 = 296.8।
+   - (খ) ৩১৯ → 319 × 1.06 = 338.14।
+   - (ঘ) ৩৬১ → 361 × 1.06 = 382.66।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - After an increase of r%: original = new value × $\dfrac{100}{100 + r}$.
-   - After a decrease of r%: original = new value × $\dfrac{100}{100 - r}$.
-   - A common trap: 6% of 371 is **not** the right amount to subtract. 371 − 6% of 371 = 348.74, which is wrong, because the 6% was taken on the **original**, not on 371.
+   - r% বৃদ্ধির পর: আসল সংখ্যা = নতুন মান × $\dfrac{100}{100 + r}$।
+   - r% হ্রাসের পর: আসল সংখ্যা = নতুন মান × $\dfrac{100}{100 - r}$।
+   - প্রচলিত একটি ফাঁদ: ৩৭১-এর ৬% বিয়োগ করাটা **সঠিক নয়**। 371 − ৩৭১-এর ৬% = 348.74, যা ভুল, কারণ ৬% নেওয়া হয়েছিল **আসল** সংখ্যার উপর, ৩৭১-এর উপর নয়।
 
    </blockquote>
    </details>
@@ -2973,32 +2973,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 20%.** Cost of 12 bananas = 20 taka. Selling 12 bananas at 2 taka each = 24 taka. Profit = 4 taka, and 4/20 × 100 = 20%.
+   **সঠিক উত্তর: (ক) ২০%।** ১২টি কলার ক্রয়মূল্য = ২০ টাকা। ১২টি কলা প্রতিটি ২ টাকায় বিক্রি করলে = ২৪ টাকা। লাভ = ৪ টাকা, আর 4/20 × 100 = 20%।
 
-   The question says: 1 dozen bananas are bought for 20 taka, and each is sold for 2 taka. What is the profit percentage?
+   প্রশ্নে বলা হয়েছে: ১ ডজন কলা ২০ টাকায় কেনা হয় এবং প্রতিটি ২ টাকায় বিক্রি করা হয়। শতকরা লাভ কত?
 
-   **Working:**
+   **সমাধান:**
 
-   - Cost price (CP) of 1 dozen (12) = 20 taka
-   - Selling price (SP) of 12 = 12 × 2 = 24 taka
-   - Profit = SP − CP = 24 − 20 = 4 taka
-   - Profit % = (Profit ÷ CP) × 100 = (4 ÷ 20) × 100 = **20%**
+   - ১ ডজনের (১২টির) ক্রয়মূল্য (CP) = ২০ টাকা
+   - ১২টির বিক্রয়মূল্য (SP) = 12 × 2 = ২৪ টাকা
+   - লাভ = SP − CP = 24 − 20 = ৪ টাকা
+   - শতকরা লাভ = (লাভ ÷ CP) × 100 = (4 ÷ 20) × 100 = **২০%**
 
-   Profit % is always measured on the **cost price**, not on the selling price.
+   শতকরা লাভ সবসময় **ক্রয়মূল্যের** উপর হিসাব করা হয়, বিক্রয়মূল্যের উপর নয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) 12.5% — no correct step gives this.
-   - (গ) 15% — no correct step gives this.
-   - (ঘ) 10% — no correct step gives this.
-   - If you divide by the SP by mistake, you get 4/24 × 100 ≈ 16.67%, which is also not right.
+   - (খ) ১২.৫% — কোনো সঠিক ধাপ থেকেই এটি আসে না।
+   - (গ) ১৫% — কোনো সঠিক ধাপ থেকেই এটি আসে না।
+   - (ঘ) ১০% — কোনো সঠিক ধাপ থেকেই এটি আসে না।
+   - ভুল করে SP দিয়ে ভাগ করলে পাবেন 4/24 × 100 ≈ 16.67%, যা-ও ঠিক নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Profit % = (SP − CP) / CP × 100.
-   - Loss % = (CP − SP) / CP × 100.
-   - SP = CP × (100 + profit%) / 100.
-   - For "buy n items for Tk a, sell m items for Tk b" questions, first find the cost and selling price of the **same number** of items (use the LCM of n and m).
+   - শতকরা লাভ = (SP − CP) / CP × 100।
+   - শতকরা ক্ষতি = (CP − SP) / CP × 100।
+   - SP = CP × (100 + শতকরা লাভ) / 100।
+   - “n-টি জিনিস a টাকায় কেনা, m-টি জিনিস b টাকায় বিক্রি” ধরনের প্রশ্নে আগে **একই সংখ্যক** জিনিসের ক্রয়মূল্য ও বিক্রয়মূল্য বের করুন (n ও m-এর ল.সা.গু. ব্যবহার করুন)।
 
    </blockquote>
    </details>
@@ -3015,31 +3015,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A) 21,780.** Apply each year's change as a multiplier: 20,000 × 1.10 × 0.90 × 1.10 = 21,780.
+   **সঠিক উত্তর: A) ২১,৭৮০।** প্রতি বছরের পরিবর্তনকে গুণক হিসেবে প্রয়োগ করুন: 20,000 × 1.10 × 0.90 × 1.10 = 21,780।
 
-   **Key idea:** a percentage change is applied to the value at that moment, not to the starting value. So we multiply by a factor each year:
+   **মূল কথা:** শতকরা পরিবর্তন প্রয়োগ হয় সেই মুহূর্তের মানের উপর, শুরুর মানের উপর নয়। তাই প্রতি বছর একটি করে গুণক দিয়ে গুণ করি:
 
-   - +10% → multiply by 1.10
-   - −10% → multiply by 0.90
+   - +১০% → ১.১০ দিয়ে গুণ
+   - −১০% → ০.৯০ দিয়ে গুণ
 
-   **Working:**
+   **সমাধান:**
 
-   - Year 1: 20,000 × 1.10 = 22,000
-   - Year 2: 22,000 × 0.90 = 19,800
-   - Year 3: 19,800 × 1.10 = **21,780**
+   - ১ম বছর: 20,000 × 1.10 = 22,000
+   - ২য় বছর: 22,000 × 0.90 = 19,800
+   - ৩য় বছর: 19,800 × 1.10 = **21,780**
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - B) 22,000 — this is only the value after year 1, or the result of the wrong shortcut "+10 − 10 + 10 = +10%".
-   - C) 21,800 — a rounding slip; the exact value is 21,780.
-   - D) 22,220 — comes from 20,000 × 1.1 × 1.01, which is not the given sequence.
+   - B) ২২,০০০ — এটি কেবল ১ম বছর শেষের মান, কিংবা “+১০ − ১০ + ১০ = +১০%” এই ভুল শর্টকাটের ফল।
+   - C) ২১,৮০০ — পূর্ণসংখ্যায় আনার ভুল; সঠিক মান ২১,৭৮০।
+   - D) ২২,২২০ — এটি আসে 20,000 × 1.1 × 1.01 থেকে, যা প্রশ্নের ক্রম নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Successive changes a% and b% give a net change of $a + b + \dfrac{ab}{100}$ % (use a minus sign for a decrease).
-   - +10% then −10% = 10 − 10 − 1 = **−1%** (a net loss, not zero).
-   - Here: +10%, −10% gives −1%; then −1% and +10% gives −1 + 10 − 0.1 = +8.9%. And 20,000 × 1.089 = 21,780 ✓.
-   - Population after n years at r% per year: $P\left(1 + \dfrac{r}{100}\right)^n$.
+   - পরপর a% ও b% পরিবর্তনের মোট ফল $a + b + \dfrac{ab}{100}$ % (হ্রাসের জন্য বিয়োগ চিহ্ন বসান)।
+   - +১০% তারপর −১০% = 10 − 10 − 1 = **−১%** (মোট ক্ষতি, শূন্য নয়)।
+   - এখানে: +১০%, −১০% দেয় −১%; তারপর −১% ও +১০% দেয় −1 + 10 − 0.1 = +8.9%। আর 20,000 × 1.089 = 21,780 ✓।
+   - বার্ষিক r% হারে n বছর পর জনসংখ্যা: $P\left(1 + \dfrac{r}{100}\right)^n$।
 
    </blockquote>
    </details>
@@ -3056,29 +3056,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Loss of Tk 20.** The cost prices are 900 and 1,100 (total 2,000), but both sell for 990 (total 1,980). So the overall result is a loss of Tk 20.
+   **সঠিক উত্তর: C) ২০ টাকা ক্ষতি।** ক্রয়মূল্য দুটি ৯০০ ও ১,১০০ (মোট ২,০০০), কিন্তু দুটিই বিক্রি হয়েছে ৯৯০ টাকায় (মোট ১,৯৮০)। তাই সব মিলিয়ে ফল দাঁড়ায় ২০ টাকা ক্ষতি।
 
-   **Why there is always a loss:** the gain and the loss are both 10%, but they are taken on **different** cost prices. The 10% loss is on the bigger cost (1,100), so the loss in taka (110) is bigger than the gain in taka (90).
+   **কেন সবসময়ই ক্ষতি হয়:** লাভ ও ক্ষতি দুটিই ১০%, কিন্তু সেগুলো নেওয়া হয়েছে **ভিন্ন ভিন্ন** ক্রয়মূল্যের উপর। ১০% ক্ষতিটি বসেছে বড় ক্রয়মূল্যের (১,১০০) উপর, তাই টাকার অঙ্কে ক্ষতি (১১০) টাকার অঙ্কে লাভের (৯০) চেয়ে বেশি।
 
-   **Working:**
+   **সমাধান:**
 
-   - Item 1 (10% gain): CP = 990 × 100/110 = **900**. Gain = 90.
-   - Item 2 (10% loss): CP = 990 × 100/90 = **1,100**. Loss = 110.
-   - Total CP = 900 + 1,100 = 2,000. Total SP = 990 + 990 = 1,980.
-   - Net = 1,980 − 2,000 = **−20**, a loss of Tk 20.
+   - ১ম জিনিস (১০% লাভ): CP = 990 × 100/110 = **৯০০**। লাভ = ৯০।
+   - ২য় জিনিস (১০% ক্ষতি): CP = 990 × 100/90 = **১,১০০**। ক্ষতি = ১১০।
+   - মোট CP = 900 + 1,100 = 2,000। মোট SP = 990 + 990 = 1,980।
+   - নিট = 1,980 − 2,000 = **−২০**, অর্থাৎ ২০ টাকা ক্ষতি।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - A) No gain or loss — the common trap. Equal percentages on different bases do not cancel.
-   - B) Gain of Tk 20 — the sign is wrong; it is a loss.
-   - D) Loss of Tk 10 — the arithmetic does not give 10.
+   - A) লাভও নয় ক্ষতিও নয় — প্রচলিত ফাঁদ। ভিন্ন ভিত্তির উপর সমান শতকরা হার পরস্পরকে কাটে না।
+   - B) ২০ টাকা লাভ — চিহ্নটি ভুল; এটি ক্ষতি।
+   - D) ১০ টাকা ক্ষতি — হিসাবে ১০ আসে না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - **Shortcut:** when two items are sold at the **same selling price**, one at x% gain and the other at x% loss, there is **always a loss of $\dfrac{x^2}{100}$ %** of the total cost.
-   - Here x = 10, so loss = 1% of 2,000 = Tk 20 ✓.
-   - Loss in money (same SP) = $\dfrac{2 \times SP \times x^2}{100^2 - x^2}$ = 2 × 990 × 100 / 9,900 = 20 ✓.
-   - If instead the **cost prices** are equal, x% gain and x% loss cancel exactly: no profit, no loss.
+   - **শর্টকাট:** দুটি জিনিস **একই বিক্রয়মূল্যে** বিক্রি হলে, একটিতে x% লাভ ও অন্যটিতে x% ক্ষতি হলে, **সবসময়ই মোট ক্রয়মূল্যের $\dfrac{x^2}{100}$ % ক্ষতি হয়**।
+   - এখানে x = 10, তাই ক্ষতি = ২,০০০-এর ১% = ২০ টাকা ✓।
+   - টাকার অঙ্কে ক্ষতি (একই SP হলে) = $\dfrac{2 \times SP \times x^2}{100^2 - x^2}$ = 2 × 990 × 100 / 9,900 = 20 ✓।
+   - তার বদলে **ক্রয়মূল্য** দুটি সমান হলে x% লাভ ও x% ক্ষতি ঠিক ঠিক কেটে যায়: লাভও নয়, ক্ষতিও নয়।
 
    </blockquote>
    </details>
@@ -3095,29 +3095,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 15 years.** At compound interest the money is multiplied by the same factor in every equal time period. It doubles every 5 years, and 8 = 2 × 2 × 2, so it needs three doublings: 3 × 5 = 15 years.
+   **সঠিক উত্তর: C) ১৫ বছর।** চক্রবৃদ্ধি সুদে প্রতিটি সমান সময়ে টাকা একই গুণকে গুণিত হয়। এটি প্রতি ৫ বছরে দ্বিগুণ হয়, আর 8 = 2 × 2 × 2, অর্থাৎ তিনবার দ্বিগুণ হওয়া দরকার: 3 × 5 = ১৫ বছর।
 
-   **Why this works:** with compound interest the amount after n years is $A = P(1 + r)^n$. If $(1 + r)^5 = 2$, then:
+   **কেন এটি খাটে:** চক্রবৃদ্ধি সুদে n বছর পর পরিমাণ হয় $A = P(1 + r)^n$। যদি $(1 + r)^5 = 2$ হয়, তবে:
 
    $(1 + r)^{15} = \left[(1 + r)^5\right]^3 = 2^3 = 8$
 
-   **Working:**
+   **সমাধান:**
 
-   - After 5 years: P → 2P
-   - After 10 years: 2P → 4P
-   - After 15 years: 4P → **8P**
+   - ৫ বছর পর: P → 2P
+   - ১০ বছর পর: 2P → 4P
+   - ১৫ বছর পর: 4P → **8P**
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - A) 10 years — only gives 4 times.
-   - B) 20 years — gives 16 times.
-   - D) 40 years — that is 8 doublings, so the sum becomes $2^8 = 256$ times. (It also does not match simple interest, where 8 times would take 5 × 7 = 35 years.)
+   - A) ১০ বছর — এতে মাত্র ৪ গুণ হয়।
+   - B) ২০ বছর — এতে ১৬ গুণ হয়।
+   - D) ৪০ বছর — এটি ৮ বার দ্বিগুণ হওয়া, ফলে টাকা হয় $2^8 = 256$ গুণ। (এটি সরল সুদের সঙ্গেও মেলে না, যেখানে ৮ গুণ হতে লাগত 5 × 7 = ৩৫ বছর।)
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - **Compound interest:** if a sum becomes x times in t years, it becomes $x^n$ times in **n × t** years. Example: triples in 4 years → 9 times in 8 years → 27 times in 12 years.
-   - **Simple interest:** if a sum becomes x times in t years, it becomes y times in $t \times \dfrac{y - 1}{x - 1}$ years. Example: doubles in 5 years → 8 times in 5 × 7 = 35 years.
-   - Rule of 72: years to double ≈ 72 ÷ (rate %).
+   - **চক্রবৃদ্ধি সুদ:** কোনো টাকা t বছরে x গুণ হলে, **n × t** বছরে তা $x^n$ গুণ হয়। উদাহরণ: ৪ বছরে তিন গুণ → ৮ বছরে ৯ গুণ → ১২ বছরে ২৭ গুণ।
+   - **সরল সুদ:** কোনো টাকা t বছরে x গুণ হলে, তা y গুণ হয় $t \times \dfrac{y - 1}{x - 1}$ বছরে। উদাহরণ: ৫ বছরে দ্বিগুণ → ৮ গুণ হতে 5 × 7 = ৩৫ বছর।
+   - ৭২-এর নিয়ম: দ্বিগুণ হতে লাগা বছর ≈ 72 ÷ (সুদের হার %)।
 
    </blockquote>
    </details>
