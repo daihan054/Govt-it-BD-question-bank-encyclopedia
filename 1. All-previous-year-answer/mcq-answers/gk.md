@@ -13714,24 +13714,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Methane.** CNG (Compressed Natural Gas) is mainly methane (CH₄).
+   **সঠিক উত্তর: (খ) মিথেন।** সিএনজি (কম্প্রেসড ন্যাচারাল গ্যাস) মূলত মিথেন (CH₄)।
 
-   CNG is ordinary natural gas squeezed to a very high pressure (about 200–250 times air pressure) so that a lot of it fits into a small cylinder. This makes it usable as a fuel for cars, buses and auto-rickshaws. Natural gas is usually about 85–98% methane; the rest is small amounts of ethane, propane, butane, nitrogen and carbon dioxide. Bangladesh's natural gas is especially rich in methane (about 95% or more). CNG burns cleaner than petrol or diesel and produces less smoke.
+   সিএনজি আসলে সাধারণ প্রাকৃতিক গ্যাসকেই অত্যন্ত উচ্চ চাপে (বাতাসের চাপের প্রায় ২০০-২৫০ গুণ) চেপে সংকুচিত করা হয়, যাতে অনেকখানি গ্যাস ছোট একটি সিলিন্ডারে আঁটে। এতেই এটি গাড়ি, বাস ও অটোরিকশার জ্বালানি হিসেবে ব্যবহারযোগ্য হয়। প্রাকৃতিক গ্যাসে সাধারণত প্রায় ৮৫-৯৮% মিথেন থাকে; বাকিটা অল্প পরিমাণ ইথেন, প্রোপেন, বিউটেন, নাইট্রোজেন ও কার্বন ডাই-অক্সাইড। বাংলাদেশের প্রাকৃতিক গ্যাসে মিথেনের পরিমাণ বিশেষভাবে বেশি (প্রায় ৯৫% বা তার বেশি)। পেট্রল বা ডিজেলের চেয়ে সিএনজি পরিষ্কারভাবে পোড়ে এবং কম ধোঁয়া তৈরি করে।
 
-   **Why the other options are wrong:**
-   - (ক) Oxygen — supports burning but is not a fuel and is not in CNG.
-   - (গ) Ethane — present only in a small amount.
-   - (ঘ) Octane — a liquid hydrocarbon found in petrol; "octane rating" measures petrol quality.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) অক্সিজেন — দহনে সাহায্য করে, কিন্তু নিজে জ্বালানি নয় এবং সিএনজিতে থাকে না।
+   - (গ) ইথেন — থাকে, তবে খুবই অল্প পরিমাণে।
+   - (ঘ) অকটেন — পেট্রলে পাওয়া একটি তরল হাইড্রোকার্বন; “অকটেন রেটিং” দিয়ে পেট্রলের মান মাপা হয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fuel | Full form | Main component |
+   | জ্বালানি | পূর্ণরূপ | প্রধান উপাদান |
    |---|---|---|
-   | CNG | Compressed Natural Gas | Methane |
-   | LNG | Liquefied Natural Gas | Methane (cooled to about −162 °C) |
-   | LPG | Liquefied Petroleum Gas | Propane and butane |
+   | CNG | Compressed Natural Gas | মিথেন |
+   | LNG | Liquefied Natural Gas | মিথেন (প্রায় −১৬২ °C-এ শীতল করা) |
+   | LPG | Liquefied Petroleum Gas | প্রোপেন ও বিউটেন |
 
-   - Methane is also called *marsh gas*; it is the main gas in biogas too.
+   - মিথেনকে *মার্শ গ্যাস* বা বিল গ্যাসও বলা হয়; বায়োগ্যাসেরও প্রধান গ্যাস এটিই।
 
    </blockquote>
    </details>
@@ -13749,26 +13749,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Increases.** When the temperature of a metallic conductor rises, its resistance increases.
+   **সঠিক উত্তর: (ক) বৃদ্ধি পায়।** ধাতব পরিবাহীর তাপমাত্রা বাড়লে তার রোধ বেড়ে যায়।
 
-   *Resistance* is how much a material opposes the flow of electric current. In a metal, current is carried by free electrons moving through a regular arrangement of atoms. When the metal gets hotter, its atoms vibrate more strongly. The moving electrons bump into these vibrating atoms more often, so they are slowed down more. That means higher resistance. This is called a *positive temperature coefficient of resistance*.
+   *রোধ* হলো কোনো পদার্থ বিদ্যুৎপ্রবাহে কতটা বাধা দেয়, তার পরিমাপ। ধাতুতে বিদ্যুৎ বহন করে মুক্ত ইলেকট্রন, যারা পরমাণুর নিয়মিত বিন্যাসের মধ্য দিয়ে চলে। ধাতু গরম হলে তার পরমাণুগুলো আরও জোরে কাঁপতে থাকে। চলমান ইলেকট্রনগুলো এই কম্পমান পরমাণুর সঙ্গে আরও বেশিবার ধাক্কা খায়, ফলে তারা বেশি বাধা পায়। মানেই রোধ বেশি। একে বলা হয় *ধনাত্মক তাপমাত্রা সহগবিশিষ্ট রোধ*।
 
-   **Why the other options are wrong:**
-   - (খ) Decreases — this happens in **semiconductors** (like silicon) and insulators, not in conductors. In them, heat frees more charge carriers, so resistance falls.
-   - (গ) Stays the same — only special alloys such as manganin and constantan change very little, which is why they are used in standard resistors.
-   - (ঘ) Becomes zero — resistance becomes zero only in *superconductors*, and that happens when they are cooled to very low temperatures, not heated.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) হ্রাস পায় — এটি ঘটে **অর্ধপরিবাহীতে** (যেমন সিলিকন) ও অন্তরকে, পরিবাহীতে নয়। সেখানে তাপে আরও বেশি আধানবাহক মুক্ত হয়, তাই রোধ কমে।
+   - (গ) অপরিবর্তিত থাকে — কেবল ম্যাঙ্গানিন ও কনস্ট্যান্টানের মতো বিশেষ সংকর ধাতুতে পরিবর্তন খুব সামান্য হয়, এ কারণেই এগুলো স্ট্যান্ডার্ড রোধকে ব্যবহৃত হয়।
+   - (ঘ) শূন্য হয়ে যায় — রোধ শূন্য হয় কেবল *অতিপরিবাহীতে*, আর তা ঘটে অত্যন্ত নিম্ন তাপমাত্রায় ঠান্ডা করলে, গরম করলে নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Material | Effect of heating on resistance |
+   | পদার্থ | গরম করলে রোধে প্রভাব |
    |---|---|
-   | Metal (conductor) | Increases |
-   | Semiconductor | Decreases |
-   | Insulator | Decreases |
-   | Manganin / constantan | Almost no change |
+   | ধাতু (পরিবাহী) | বাড়ে |
+   | অর্ধপরিবাহী | কমে |
+   | অন্তরক | কমে |
+   | ম্যাঙ্গানিন / কনস্ট্যান্টান | প্রায় অপরিবর্তিত |
 
-   - $R_t = R_0(1 + \alpha t)$, where α is the temperature coefficient.
-   - Resistance also depends on length (R ∝ L) and cross-section area (R ∝ 1/A).
+   - $R_t = R_0(1 + \alpha t)$, এখানে α হলো তাপমাত্রা সহগ।
+   - রোধ দৈর্ঘ্যের ওপরও নির্ভর করে (R ∝ L) এবং প্রস্থচ্ছেদের ক্ষেত্রফলের ওপর (R ∝ 1/A)।
 
    </blockquote>
    </details>
@@ -13786,20 +13786,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Mercury.** Mercury (Hg) is the only metal that is liquid at normal room temperature.
+   **সঠিক উত্তর: (ঘ) পারদ।** সাধারণ কক্ষ তাপমাত্রায় তরল থাকে এমন একমাত্র ধাতু পারদ (Hg)।
 
-   Mercury melts at about −38.8 °C and boils at about 357 °C, so it stays liquid across all ordinary temperatures. Its outer electrons are held very tightly to the nucleus, so mercury atoms bond only weakly with each other, and this keeps it liquid. Because it expands evenly with heat and does not stick to glass, it was long used in thermometers and barometers.
+   পারদের গলনাঙ্ক প্রায় −৩৮.৮ °C এবং স্ফুটনাঙ্ক প্রায় ৩৫৭ °C, তাই স্বাভাবিক সব তাপমাত্রাতেই এটি তরল থাকে। এর বাইরের ইলেকট্রনগুলো নিউক্লিয়াসের সঙ্গে অত্যন্ত দৃঢ়ভাবে আটকে থাকে, ফলে পারদের পরমাণুগুলো পরস্পরের সঙ্গে দুর্বলভাবে যুক্ত হয়, আর এতেই এটি তরল থাকে। তাপে এটি সমানভাবে প্রসারিত হয় এবং কাচে লেগে থাকে না বলে দীর্ঘকাল থার্মোমিটার ও ব্যারোমিটারে ব্যবহৃত হয়েছে।
 
-   **Why the other options are wrong:**
-   - (ক) Radium — a solid radioactive metal (discovered by Marie and Pierre Curie).
-   - (খ) Zinc — a solid metal (melts at about 420 °C), used to galvanise iron.
-   - (গ) "Protonium" — not a metal at all; it is not a real element of the periodic table.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) রেডিয়াম — একটি কঠিন তেজস্ক্রিয় ধাতু (আবিষ্কার করেন মেরি ও পিয়েরে কুরি)।
+   - (খ) জিংক — কঠিন ধাতু (গলনাঙ্ক প্রায় ৪২০ °C), লোহায় গ্যালভানাইজ করতে ব্যবহৃত হয়।
+   - (গ) “প্রোটোনিয়াম” — এটি আদৌ কোনো ধাতু নয়; পর্যায় সারণির বাস্তব কোনো মৌলও নয়।
 
-   **Remember for the exam:**
-   - Elements that are liquid at room temperature: **mercury** (metal) and **bromine** (non-metal).
-   - **Gallium** (melts at about 30 °C) and **caesium** (about 28.5 °C) melt just above room temperature — gallium melts in your hand.
-   - Mercury's old name is *quicksilver*; it is poisonous.
-   - Lightest metal: lithium; heaviest (densest) metal: osmium.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - কক্ষ তাপমাত্রায় তরল মৌল: **পারদ** (ধাতু) ও **ব্রোমিন** (অধাতু)।
+   - **গ্যালিয়াম** (গলনাঙ্ক প্রায় ৩০ °C) ও **সিজিয়াম** (প্রায় ২৮.৫ °C) কক্ষ তাপমাত্রার একটু ওপরেই গলে যায় — গ্যালিয়াম হাতের তালুতেই গলে।
+   - পারদের পুরোনো নাম *কুইকসিলভার*; এটি বিষাক্ত।
+   - সবচেয়ে হালকা ধাতু: লিথিয়াম; সবচেয়ে ভারী (ঘন) ধাতু: অসমিয়াম।
 
    </blockquote>
    </details>
@@ -13817,32 +13817,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) HCl (hydrochloric acid).** The stomach produces hydrochloric acid.
+   **সঠিক উত্তর: (গ) HCl (হাইড্রোক্লোরিক অ্যাসিড)।** পাকস্থলী হাইড্রোক্লোরিক অ্যাসিড উৎপন্ন করে।
 
-   The inner wall of the stomach has special cells called *parietal cells*. They release hydrochloric acid (HCl) into the stomach, making the stomach juice strongly acidic (pH about 1.5–3.5). This acid has three main jobs:
-   - It changes the inactive enzyme *pepsinogen* into active **pepsin**, which starts the digestion of proteins.
-   - It kills most germs that come in with food.
-   - It helps the body absorb some minerals, such as iron.
+   পাকস্থলীর ভেতরের দেয়ালে থাকে *প্যারাইটাল কোষ* নামে বিশেষ কোষ। এরা পাকস্থলীতে হাইড্রোক্লোরিক অ্যাসিড (HCl) নিঃসরণ করে, ফলে পাকরস তীব্র অম্লীয় হয়ে ওঠে (pH প্রায় ১.৫-৩.৫)। এই অ্যাসিডের প্রধান তিনটি কাজ:
+   - এটি নিষ্ক্রিয় এনজাইম *পেপসিনোজেন*-কে সক্রিয় **পেপসিনে** রূপান্তরিত করে, যা আমিষের পরিপাক শুরু করে।
+   - খাবারের সঙ্গে আসা বেশির ভাগ জীবাণু এটি মেরে ফেলে।
+   - কিছু খনিজ, যেমন লোহা, শোষণে এটি দেহকে সাহায্য করে।
 
-   A thick layer of mucus protects the stomach wall from its own acid.
+   পুরু মিউকাসের একটি স্তর পাকস্থলীর দেয়ালকে নিজের অ্যাসিড থেকে রক্ষা করে।
 
-   **Why the other options are wrong:**
-   - (ক) HClO (hypochlorous acid) — found in bleach and used to disinfect water, not made by the stomach.
-   - (খ) HClO₄ (perchloric acid) — a very strong laboratory acid.
-   - (ঘ) HNO₃ (nitric acid) — an industrial acid used in fertilisers and explosives.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) HClO (হাইপোক্লোরাস অ্যাসিড) — ব্লিচে থাকে ও পানি জীবাণুমুক্ত করতে ব্যবহৃত হয়, পাকস্থলী এটি তৈরি করে না।
+   - (খ) HClO₄ (পারক্লোরিক অ্যাসিড) — গবেষণাগারের অত্যন্ত শক্তিশালী একটি অ্যাসিড।
+   - (ঘ) HNO₃ (নাইট্রিক অ্যাসিড) — সার ও বিস্ফোরক তৈরিতে ব্যবহৃত শিল্প-অ্যাসিড।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Acid | Found in |
+   | অ্যাসিড | যেখানে পাওয়া যায় |
    |---|---|
-   | Hydrochloric acid | Stomach |
-   | Lactic acid | Sour milk / curd, tired muscles |
-   | Citric acid | Lemon, orange |
-   | Acetic acid | Vinegar |
-   | Formic acid | Ant sting |
-   | Tartaric acid | Tamarind, grapes |
+   | হাইড্রোক্লোরিক অ্যাসিড | পাকস্থলী |
+   | ল্যাকটিক অ্যাসিড | টক দুধ / দই, ক্লান্ত পেশি |
+   | সাইট্রিক অ্যাসিড | লেবু, কমলা |
+   | অ্যাসিটিক অ্যাসিড | ভিনেগার |
+   | ফরমিক অ্যাসিড | পিঁপড়ার হুল |
+   | টারটারিক অ্যাসিড | তেঁতুল, আঙুর |
 
-   - Too much stomach acid causes *acidity*; antacids (bases like magnesium hydroxide) neutralise it.
+   - পাকস্থলীতে অ্যাসিড বেশি হলে *অম্লতা* বা অ্যাসিডিটি হয়; অ্যান্টাসিড (ম্যাগনেসিয়াম হাইড্রোক্সাইডের মতো ক্ষারক) একে প্রশমিত করে।
 
    </blockquote>
    </details>
@@ -13860,29 +13860,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Sugar.** Sugar is a solid, and the attraction between particles is strongest in solids.
+   **সঠিক উত্তর: (ক) চিনি।** চিনি একটি কঠিন পদার্থ, আর কণার মধ্যে আকর্ষণ কঠিন পদার্থেই সবচেয়ে বেশি।
 
-   *Intermolecular (interparticle) attraction* is the pulling force between the tiny particles (molecules) of a substance. How strong it is decides the state of matter:
-   - In a **solid**, particles are packed closely and held in fixed places by strong attraction. They can only vibrate. That is why a solid has a fixed shape.
-   - In a **liquid**, the attraction is weaker. Particles can slide past each other, so a liquid flows and takes the shape of its container.
-   - In a **gas**, particles are far apart and the attraction is almost zero, so a gas spreads to fill any space.
+   *আন্তঃআণবিক (আন্তঃকণা) আকর্ষণ* হলো কোনো পদার্থের ক্ষুদ্র কণাগুলোর (অণুর) মধ্যে পারস্পরিক টান। এই টান কতটা শক্তিশালী, তা-ই ঠিক করে দেয় পদার্থের অবস্থা:
+   - **কঠিন** পদার্থে কণাগুলো ঘন সন্নিবিষ্ট এবং শক্তিশালী আকর্ষণে নির্দিষ্ট স্থানে আটকে থাকে। এরা কেবল কাঁপতে পারে। এ কারণেই কঠিন পদার্থের আকার নির্দিষ্ট।
+   - **তরলে** আকর্ষণ দুর্বলতর। কণাগুলো একে অপরের পাশ দিয়ে পিছলে যেতে পারে, তাই তরল প্রবাহিত হয় এবং পাত্রের আকার ধারণ করে।
+   - **গ্যাসে** কণাগুলো অনেক দূরে দূরে থাকে এবং আকর্ষণ প্রায় শূন্য, তাই গ্যাস ছড়িয়ে পড়ে যেকোনো স্থান পূর্ণ করে।
 
-   Among the options, sugar is the only solid, so its particles attract each other most strongly.
+   অপশনগুলোর মধ্যে একমাত্র চিনিই কঠিন, তাই এর কণাগুলোর পারস্পরিক আকর্ষণই সবচেয়ে বেশি।
 
-   **Why the other options are wrong:**
-   - (খ) Water and (গ) Oil — liquids; their attraction is medium.
-   - (ঘ) Oxygen — a gas; its attraction is the weakest.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) পানি ও (গ) তেল — তরল; এদের আকর্ষণ মাঝারি।
+   - (ঘ) অক্সিজেন — গ্যাস; এর আকর্ষণ সবচেয়ে দুর্বল।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Property | Solid | Liquid | Gas |
+   | বৈশিষ্ট্য | কঠিন | তরল | গ্যাস |
    |---|---|---|---|
-   | Interparticle attraction | Strongest | Medium | Weakest |
-   | Space between particles | Least | More | Most |
-   | Kinetic energy of particles | Least | More | Most |
-   | Shape / volume | Fixed / fixed | Not fixed / fixed | Not fixed / not fixed |
+   | আন্তঃকণা আকর্ষণ | সবচেয়ে বেশি | মাঝারি | সবচেয়ে কম |
+   | কণার মধ্যে ফাঁকা স্থান | সবচেয়ে কম | বেশি | সবচেয়ে বেশি |
+   | কণার গতিশক্তি | সবচেয়ে কম | বেশি | সবচেয়ে বেশি |
+   | আকার / আয়তন | নির্দিষ্ট / নির্দিষ্ট | অনির্দিষ্ট / নির্দিষ্ট | অনির্দিষ্ট / অনির্দিষ্ট |
 
-   - Changing solid → gas directly is *sublimation* (e.g. camphor, naphthalene, dry ice).
+   - কঠিন থেকে সরাসরি গ্যাসে পরিণত হওয়াকে বলে *ঊর্ধ্বপাতন* (যেমন কর্পূর, ন্যাপথলিন, শুষ্ক বরফ)।
 
    </blockquote>
    </details>
@@ -13900,23 +13900,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Radio waves.** Radio waves have the longest wavelength in the electromagnetic spectrum.
+   **সঠিক উত্তর: (ঘ) বেতার তরঙ্গ।** তড়িৎচুম্বকীয় বর্ণালিতে বেতার তরঙ্গের তরঙ্গদৈর্ঘ্য সবচেয়ে বেশি।
 
-   The *electromagnetic (EM) spectrum* is the full range of waves that travel at the speed of light, from radio waves to gamma rays. *Wavelength* is the distance between two neighbouring crests of a wave. All these waves have the same speed in vacuum, so a longer wavelength always means a lower frequency (speed = frequency × wavelength). Radio waves can be metres or even kilometres long. Microwaves are millimetres to centimetres long. Visible light is less than a millionth of a metre.
+   *তড়িৎচুম্বকীয় (ইএম) বর্ণালি* হলো আলোর গতিতে চলা তরঙ্গগুলোর পূর্ণ পরিসর — বেতার তরঙ্গ থেকে গামা রশ্মি পর্যন্ত। *তরঙ্গদৈর্ঘ্য* হলো তরঙ্গের পাশাপাশি দুটি শীর্ষের মধ্যকার দূরত্ব। শূন্যস্থানে এই সব তরঙ্গের গতি সমান, তাই তরঙ্গদৈর্ঘ্য বেশি মানেই কম্পাঙ্ক কম (গতি = কম্পাঙ্ক × তরঙ্গদৈর্ঘ্য)। বেতার তরঙ্গ কয়েক মিটার, এমনকি কয়েক কিলোমিটারও লম্বা হতে পারে। মাইক্রোওয়েভ মিলিমিটার থেকে সেন্টিমিটার পর্যন্ত। দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্য এক মিটারের দশ লক্ষ ভাগের এক ভাগেরও কম।
 
-   ![The electromagnetic spectrum from radio waves on the left (longest wavelength, about building size) through microwave, infrared, visible, ultraviolet and X-ray to gamma rays on the right (shortest wavelength, about the size of a nucleus)](images/gk-electromagnetic-spectrum-wavelength.png)
-   *Figure: Electromagnetic spectrum, wavelength decreasing from radio to gamma. Source: Wikimedia Commons.*
+   ![তড়িৎচুম্বকীয় বর্ণালি: বাঁয়ে বেতার তরঙ্গ (সবচেয়ে বেশি তরঙ্গদৈর্ঘ্য, প্রায় একটি ভবনের সমান) থেকে মাইক্রোওয়েভ, অবলোহিত, দৃশ্যমান, অতিবেগুনি ও এক্স-রে হয়ে ডানে গামা রশ্মি (সবচেয়ে কম তরঙ্গদৈর্ঘ্য, প্রায় একটি নিউক্লিয়াসের সমান)](images/gk-electromagnetic-spectrum-wavelength.png)
+   *চিত্র: তড়িৎচুম্বকীয় বর্ণালি, বেতার থেকে গামার দিকে তরঙ্গদৈর্ঘ্য কমছে। সূত্র: Wikimedia Commons.*
 
-   **Why the other options are wrong:**
-   - (ক) Red light — the longest wavelength of **visible** light (about 700 nm), but far shorter than radio waves.
-   - (খ) Blue light — even shorter than red (about 450 nm).
-   - (গ) Microwaves — longer than light, but shorter than radio waves.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) লাল আলো — **দৃশ্যমান** আলোর মধ্যে সবচেয়ে বেশি তরঙ্গদৈর্ঘ্য (প্রায় ৭০০ ন্যানোমিটার), তবে বেতার তরঙ্গের তুলনায় বহুগুণ কম।
+   - (খ) নীল আলো — লালের চেয়েও কম (প্রায় ৪৫০ ন্যানোমিটার)।
+   - (গ) মাইক্রোওয়েভ — আলোর চেয়ে বেশি, কিন্তু বেতার তরঙ্গের চেয়ে কম।
 
-   **Remember for the exam:**
-   - Order, longest to shortest wavelength: **Radio > Microwave > Infrared > Visible (red → violet) > Ultraviolet > X-ray > Gamma**.
-   - Frequency and energy go in the **opposite** order: gamma has the highest.
-   - Visible range: about 400 nm (violet) to 700 nm (red). Mnemonic: VIBGYOR.
-   - All EM waves travel at about 3 × 10⁸ m/s in vacuum.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - তরঙ্গদৈর্ঘ্যের ক্রম, বেশি থেকে কম: **বেতার > মাইক্রোওয়েভ > অবলোহিত > দৃশ্যমান (লাল → বেগুনি) > অতিবেগুনি > এক্স-রে > গামা**।
+   - কম্পাঙ্ক ও শক্তির ক্রম ঠিক **উল্টো**: গামার সর্বোচ্চ।
+   - দৃশ্যমান পরিসর: প্রায় ৪০০ ন্যানোমিটার (বেগুনি) থেকে ৭০০ ন্যানোমিটার (লাল)। মনে রাখার কৌশল: বেনীআসহকলা (VIBGYOR)।
+   - সব তড়িৎচুম্বকীয় তরঙ্গ শূন্যস্থানে প্রায় ৩ × ১০⁸ মি/সে গতিতে চলে।
 
    </blockquote>
    </details>
