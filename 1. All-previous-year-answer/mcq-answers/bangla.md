@@ -3901,25 +3901,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 'যৌগিক'.** The sentence has two independent clauses — "বিবাহ করিতে আসিয়াছি" and "বিবাহ করিয়া যাইব" — placed side by side, and neither depends on the other. Two or more independent clauses in one sentence make a compound sentence ('যৌগিক বাক্য').
+   **সঠিক উত্তর: (ক) ‘যৌগিক’।** বাক্যটিতে দুটি স্বাধীন খণ্ডবাক্য আছে — "বিবাহ করিতে আসিয়াছি" ও "বিবাহ করিয়া যাইব" — যেগুলো পাশাপাশি বসেছে, আর কোনোটিই অন্যটির ওপর নির্ভরশীল নয়। এক বাক্যে দুই বা ততোধিক স্বাধীন খণ্ডবাক্য থাকলে তা হয় যৌগিক বাক্য।
 
-   To classify a sentence by structure, count the finite verbs ('সমাপিকা ক্রিয়া'), the verbs that finish a thought. Here there are two: 'আসিয়াছি' and 'যাইব'. 'করিতে' and 'করিয়া' are non-finite verbs ('অসমাপিকা ক্রিয়া') and do not count. Two finite verbs mean two clauses. Each clause can stand alone, and no word like 'যে', 'যদি' or 'যখন' makes one depend on the other. So the clauses are joined as equals, which is a compound sentence; the joining word ('এবং') is simply left out.
+   গঠন অনুসারে বাক্যের শ্রেণি নির্ণয় করতে হলে গুনতে হয় সমাপিকা ক্রিয়া, অর্থাৎ যে ক্রিয়া ভাব সম্পূর্ণ করে। এখানে তা দুটি: ‘আসিয়াছি’ ও ‘যাইব’। ‘করিতে’ ও ‘করিয়া’ অসমাপিকা ক্রিয়া, তাই এগুলো গণনায় আসে না। দুটি সমাপিকা ক্রিয়া মানে দুটি খণ্ডবাক্য। প্রতিটি খণ্ডবাক্যই একা দাঁড়াতে পারে, আর ‘যে’, ‘যদি’ বা ‘যখন’-এর মতো কোনো শব্দ একটিকে অন্যটির ওপর নির্ভরশীল করেনি। সুতরাং খণ্ডবাক্য দুটি সমান মর্যাদায় যুক্ত হয়েছে, অর্থাৎ এটি যৌগিক বাক্য; যোজক শব্দটি (‘এবং’) কেবল উহ্য রাখা হয়েছে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (b) 'সরল' (simple) has only **one** finite verb.
-   - (c) 'জটিল' (complex) has one main clause plus a dependent clause linked by 'যে…সে', 'যদি…তবে', 'যখন…তখন'.
-   - (d) 'নির্দেশক' (statement) is a type by **meaning**, not by structure, and the question asks for the structural type.
+   - (খ) ‘সরল’ বাক্যে সমাপিকা ক্রিয়া থাকে **একটিমাত্র**।
+   - (গ) ‘জটিল’ বাক্যে একটি প্রধান খণ্ডবাক্যের সঙ্গে থাকে ‘যে…সে’, ‘যদি…তবে’, ‘যখন…তখন’ দিয়ে যুক্ত একটি অধীন খণ্ডবাক্য।
+   - (ঘ) ‘নির্দেশক’ হলো **অর্থ** অনুসারে বাক্যের শ্রেণি, গঠন অনুসারে নয়; আর প্রশ্নে চাওয়া হয়েছে গঠনগত শ্রেণি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Rule | Example |
+   | শ্রেণি | নিয়ম | উদাহরণ |
    |---|---|---|
-   | 'সরল' | one finite verb | 'সে বাড়ি গিয়ে ভাত খেল' |
-   | 'জটিল' / 'মিশ্র' | main + dependent clause | 'যে পরিশ্রম করে, সে সফল হয়' |
-   | 'যৌগিক' | two or more independent clauses | 'সে এল এবং বসল' |
+   | ‘সরল’ | একটি সমাপিকা ক্রিয়া | ‘সে বাড়ি গিয়ে ভাত খেল’ |
+   | ‘জটিল’ / ‘মিশ্র’ | প্রধান + অধীন খণ্ডবাক্য | ‘যে পরিশ্রম করে, সে সফল হয়’ |
+   | ‘যৌগিক’ | দুই বা ততোধিক স্বাধীন খণ্ডবাক্য | ‘সে এল এবং বসল’ |
 
-   - Joining words of 'যৌগিক': 'এবং', 'ও', 'কিন্তু', 'অথবা', 'তথাপি', 'সুতরাং'.
+   - ‘যৌগিক’ বাক্যের যোজক: ‘এবং’, ‘ও’, ‘কিন্তু’, ‘অথবা’, ‘তথাপি’, ‘সুতরাং’।
 
    </blockquote>
    </details>
@@ -3936,27 +3936,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) সেমিকোলন (';').** The rule in Bangla punctuation is: when several independent sentences are written as one sentence, a semicolon is placed between them.
+   **সঠিক উত্তর: (খ) সেমিকোলন (‘;’)।** বাংলা যতিচিহ্নের নিয়ম হলো: একাধিক স্বাধীন বাক্যকে যখন একটিমাত্র বাক্যের আকারে লেখা হয়, তখন তাদের মাঝখানে বসে সেমিকোলন।
 
-   A semicolon gives a pause that is longer than a comma but shorter than a full stop ('দাঁড়ি'). That middle-sized pause is exactly right for clauses that are complete on their own but closely linked in meaning. Example: "সংসারের মায়াজালে আবদ্ধ আমরা; এ মায়ার বাঁধন কেটে বের হওয়া কঠিন।"
+   সেমিকোলন কমার চেয়ে দীর্ঘ কিন্তু দাঁড়ির চেয়ে সংক্ষিপ্ত বিরতি দেয়। মাঝারি মাপের এই বিরতিটিই ঠিক মানানসই সেসব খণ্ডবাক্যের জন্য, যেগুলো নিজেরাই সম্পূর্ণ অথচ অর্থে ঘনিষ্ঠভাবে যুক্ত। উদাহরণ: "সংসারের মায়াজালে আবদ্ধ আমরা; এ মায়ার বাঁধন কেটে বের হওয়া কঠিন।"
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (a) Hyphen ('-') joins the parts of a compound word, e.g. 'মা-বাবা'. It gives no pause.
-   - (c) Dash ('—') introduces an explanation, an example or a list.
-   - (d) Comma (',') separates words, phrases or dependent clauses inside a sentence and gives the shortest pause.
+   - (ক) হাইফেন (‘-’) সমাসবদ্ধ শব্দের অংশগুলো জোড়া লাগায়, যেমন ‘মা-বাবা’। এতে কোনো বিরতি নেই।
+   - (গ) ড্যাশ (‘—’) ব্যবহৃত হয় ব্যাখ্যা, উদাহরণ বা তালিকা শুরু করতে।
+   - (ঘ) কমা (‘,’) বাক্যের ভেতরে শব্দ, বাক্যাংশ বা অধীন খণ্ডবাক্যকে আলাদা করে এবং সবচেয়ে কম বিরতি দেয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Mark | Pause time |
+   | চিহ্ন | বিরতির পরিমাণ |
    |---|---|
-   | Comma (',') | the time to say "এক" |
-   | Semicolon (';') | twice the time to say "এক" |
-   | Full stop ('।') | one second |
-   | Question mark ('?') | one second |
-   | Exclamation ('!') | one second |
-   | Dash ('—') | one second |
-   | Hyphen ('-') | no pause |
+   | কমা (‘,’) | "এক" উচ্চারণে যে সময় লাগে |
+   | সেমিকোলন (‘;’) | "এক" উচ্চারণের দ্বিগুণ সময় |
+   | দাঁড়ি (‘।’) | এক সেকেন্ড |
+   | প্রশ্নচিহ্ন (‘?’) | এক সেকেন্ড |
+   | বিস্ময়চিহ্ন (‘!’) | এক সেকেন্ড |
+   | ড্যাশ (‘—’) | এক সেকেন্ড |
+   | হাইফেন (‘-’) | বিরতি নেই |
 
    </blockquote>
    </details>
@@ -3973,22 +3973,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 'আপনি আমায় অবিশ্বাস করেছেন'.** An affirmative sentence ('অস্তিবাচক বাক্য') states something positively and has no negative word such as 'না', 'নয়', 'নি', 'নেই'. Only option (d) has no such word.
+   **সঠিক উত্তর: (ঘ) ‘আপনি আমায় অবিশ্বাস করেছেন’।** অস্তিবাচক বাক্য কোনো কিছু ইতিবাচকভাবে জানায় এবং তাতে ‘না’, ‘নয়’, ‘নি’, ‘নেই’-এর মতো কোনো নেতিবাচক শব্দ থাকে না। কেবল (ঘ) অপশনেই এমন কোনো শব্দ নেই।
 
-   Look at the **verb**, not at the meaning of single words. 'অবিশ্বাস' carries the negative prefix 'অ-', but the sentence itself makes a positive statement: "you did distrust me". The verb 'করেছেন' is positive, so the sentence is affirmative.
+   আলাদা শব্দের অর্থ নয়, দেখতে হবে **ক্রিয়াপদ**। ‘অবিশ্বাস’ শব্দে ‘অ-’ নেতিবাচক উপসর্গ আছে বটে, কিন্তু বাক্যটি নিজে একটি ইতিবাচক বক্তব্যই দিচ্ছে: "আপনি আমাকে অবিশ্বাস করেছেন"। ক্রিয়া ‘করেছেন’ ইতিবাচক, তাই বাক্যটি অস্তিবাচক।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (a) 'সে কিছুতেই সন্তুষ্ট নয়' — has 'নয়', so it is negative ('নেতিবাচক').
-   - (b) 'দুবারের বেশী ফোন করিনি' — has 'নি' in 'করিনি', so it is negative.
-   - (c) 'আমি অন্য কোথাও যাব না' — has 'না', so it is negative.
+   - (ক) ‘সে কিছুতেই সন্তুষ্ট নয়’ — এতে ‘নয়’ আছে, তাই এটি নেতিবাচক।
+   - (খ) ‘দুবারের বেশী ফোন করিনি’ — ‘করিনি’-তে ‘নি’ আছে, তাই এটি নেতিবাচক।
+   - (গ) ‘আমি অন্য কোথাও যাব না’ — এতে ‘না’ আছে, তাই এটি নেতিবাচক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Negative → affirmative is done by using an opposite word: "সে কিছুতেই সন্তুষ্ট নয়" → "সে সব কিছুতেই অসন্তুষ্ট".
-   - Affirmative → negative: "তুমি সৎ" → "তুমি অসৎ নও".
-   - Sentence types by meaning: statement ('বিবৃতিমূলক': affirmative or negative), question ('প্রশ্নবোধক'), command ('অনুজ্ঞাসূচক'), wish ('ইচ্ছা' / 'প্রার্থনাসূচক'), emotion ('আবেগসূচক').
-   - Sentence types by structure: 'সরল', 'জটিল', 'যৌগিক'.
+   - নেতিবাচক → অস্তিবাচক করা হয় বিপরীতার্থক শব্দ বসিয়ে: "সে কিছুতেই সন্তুষ্ট নয়" → "সে সব কিছুতেই অসন্তুষ্ট"।
+   - অস্তিবাচক → নেতিবাচক: "তুমি সৎ" → "তুমি অসৎ নও"।
+   - অর্থ অনুসারে বাক্যের শ্রেণি: বিবৃতিমূলক (অস্তিবাচক বা নেতিবাচক), প্রশ্নবোধক, অনুজ্ঞাসূচক, ইচ্ছা বা প্রার্থনাসূচক, আবেগসূচক।
+   - গঠন অনুসারে বাক্যের শ্রেণি: ‘সরল’, ‘জটিল’, ‘যৌগিক’।
 
    </blockquote>
    </details>
@@ -4005,29 +4005,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) তদ্ভব শব্দবহুল.** Having many তদ্ভব words is a feature of **চলিত** (colloquial standard) Bengali, not of **সাধু** (formal literary) Bengali. সাধু রীতি is full of তৎসম words.
+   **সঠিক উত্তর: (খ) তদ্ভব শব্দবহুল।** তদ্ভব শব্দের আধিক্য **চলিত** রীতির বৈশিষ্ট্য, **সাধু** রীতির নয়। সাধু রীতি ভরা থাকে তৎসম শব্দে।
 
-   **Why:** Bengali has two written styles:
-   - **সাধু রীতি** — the older literary style. It uses many **তৎসম** words (words taken unchanged from Sanskrit, e.g. হস্ত, চন্দ্র), and full verb and pronoun forms (করিয়াছিলাম, তাহার). It sounds grave (গুরুগম্ভীর), its word order is fixed, and it is unsuitable for dialogue, speeches and drama.
-   - **চলিত রীতি** — the modern standard style. It uses many **তদ্ভব** words (Sanskrit words that changed over time, e.g. হাত, চাঁদ) and short forms (করেছিলাম, তার).
+   **কারণ:** বাংলা লেখ্য ভাষার রীতি দুটি:
+   - **সাধু রীতি** — প্রাচীনতর সাহিত্যিক রীতি। এতে ব্যবহৃত হয় প্রচুর **তৎসম** শব্দ (সংস্কৃত থেকে অবিকৃতভাবে আসা শব্দ, যেমন হস্ত, চন্দ্র), আর ক্রিয়া ও সর্বনামের পূর্ণ রূপ (করিয়াছিলাম, তাহার)। এর ধ্বনি গুরুগম্ভীর, শব্দবিন্যাস সুনির্দিষ্ট, আর সংলাপ, বক্তৃতা ও নাটকের জন্য এটি অনুপযোগী।
+   - **চলিত রীতি** — আধুনিক প্রমিত রীতি। এতে ব্যবহৃত হয় প্রচুর **তদ্ভব** শব্দ (কালক্রমে পরিবর্তিত সংস্কৃত শব্দ, যেমন হাত, চাঁদ) এবং সংক্ষিপ্ত রূপ (করেছিলাম, তার)।
 
-   So "তদ্ভব শব্দবহুল" belongs to চলিত, and it is the one that is **not** a feature of সাধু.
+   সুতরাং "তদ্ভব শব্দবহুল" বৈশিষ্ট্যটি চলিত রীতির, আর এটিই সাধু রীতির বৈশিষ্ট্য **নয়**।
 
-   **Why the others are wrong (they are real features of সাধু):**
-   - (a) তৎসম শব্দবহুল — yes, সাধু uses many Sanskrit words.
-   - (c) সংলাপের অনুপযোগী — yes, it is too formal for dialogue and drama.
-   - (d) শব্দবিন্যাস সুনির্দিষ্ট — yes, its word order is fixed.
+   **বাকিগুলো কেন ভুল (এগুলো সাধু রীতির প্রকৃত বৈশিষ্ট্য):**
+   - (ক) তৎসম শব্দবহুল — হ্যাঁ, সাধু রীতিতে সংস্কৃত শব্দ প্রচুর।
+   - (গ) সংলাপের অনুপযোগী — হ্যাঁ, সংলাপ ও নাটকের পক্ষে এটি অতিমাত্রায় আনুষ্ঠানিক।
+   - (ঘ) শব্দবিন্যাস সুনির্দিষ্ট — হ্যাঁ, এর শব্দবিন্যাস নির্দিষ্ট।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Point | সাধু | চলিত |
+   | বিষয় | সাধু | চলিত |
    |---|---|---|
-   | Word type | তৎসম-heavy | তদ্ভব-heavy |
-   | Verb form | করিতেছি, করিয়া | করছি, করে |
-   | Pronoun | তাহার, যাহা | তার, যা |
-   | Use in drama/speech | unsuitable | suitable |
-   | Word order | fixed | flexible |
-   | Mixing both styles | a fault called গুরুচণ্ডালী দোষ | |
+   | শব্দের ধরন | তৎসমপ্রধান | তদ্ভবপ্রধান |
+   | ক্রিয়ারূপ | করিতেছি, করিয়া | করছি, করে |
+   | সর্বনাম | তাহার, যাহা | তার, যা |
+   | নাটক/বক্তৃতায় ব্যবহার | অনুপযোগী | উপযোগী |
+   | শব্দবিন্যাস | সুনির্দিষ্ট | নমনীয় |
+   | দুই রীতির মিশ্রণ | গুরুচণ্ডালী দোষ নামে পরিচিত ত্রুটি | |
 
    </blockquote>
    </details>
@@ -4044,24 +4044,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: গ) 'একটা গোপনীয় কথা বলি'.** In sentence-correction questions, exam keys treat 'গোপনীয় কথা' (a confidential matter) as the correct phrase and 'গোপন কথা' as faulty.
+   **সঠিক উত্তর: গ) ‘একটা গোপনীয় কথা বলি’।** বাক্য শুদ্ধিকরণের প্রশ্নে পরীক্ষার উত্তরপত্রগুলো ‘গোপনীয় কথা’-কে শুদ্ধ রূপ এবং ‘গোপন কথা’-কে ত্রুটিপূর্ণ ধরে।
 
-   A "শুদ্ধ বাক্য" (correct sentence) question checks whether every word has the right form for its job. The word in front of 'কথা' must be an adjective (বিশেষণ) that describes the talk. The answer keys explain that 'গোপনীয়' is the proper adjective here. It is formed from 'গোপন' with the suffix 'ঈয়', just like 'স্মরণ' → 'স্মরণীয়' and 'পালন' → 'পালনীয়'. So 'একটা গোপনীয় কথা বলি' is the sentence they accept. 'একটা' is the colloquial (চলিত) form of 'একটি'. It fits a চলিত sentence like this one, which ends in 'বলি', so it is not an error.
+   "শুদ্ধ বাক্য" জাতীয় প্রশ্নে যাচাই করা হয়, প্রতিটি শব্দ তার কাজের উপযুক্ত রূপে বসেছে কি না। ‘কথা’-র আগে বসা শব্দটি হতে হবে বিশেষণ, যা কথাটিকে বিশেষিত করবে। উত্তরপত্রগুলোর ব্যাখ্যা অনুযায়ী এখানে যথাযথ বিশেষণ ‘গোপনীয়’। শব্দটি গঠিত হয়েছে ‘গোপন’-এর সঙ্গে ‘ঈয়’ প্রত্যয় যোগে, ঠিক যেমন ‘স্মরণ’ → ‘স্মরণীয়’ এবং ‘পালন’ → ‘পালনীয়’। তাই তাঁদের স্বীকৃত বাক্যটি ‘একটা গোপনীয় কথা বলি’। ‘একটা’ হলো ‘একটি’-র চলিত রূপ। এটি এমন একটি চলিত বাক্যে মানানসই, যা ‘বলি’ দিয়ে শেষ হয়েছে, তাই এটি ভুল নয়।
 
-   In everyday speech, people say 'গোপন কথা' all the time. Exam keys still follow the stricter written rule, so pick 'গোপনীয়' when both appear as options.
+   দৈনন্দিন কথাবার্তায় মানুষ অহরহই ‘গোপন কথা’ বলে। তবু পরীক্ষার উত্তরপত্র লিখিত ভাষার কঠোর নিয়মটিই অনুসরণ করে, তাই দুটিই অপশনে থাকলে ‘গোপনীয়’ বেছে নেবেন।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - ক) 'একটি গোপন কথা বলি': exam keys mark this wrong, because 'গোপন' is used where they want the adjective 'গোপনীয়'. (This was the old key here.)
-   - খ) 'গুহ্য' is a rare, bookish word for "hidden". It does not suit a plain everyday sentence.
-   - ঘ) 'গোপণ' is a misspelling. Under the 'ণত্ব বিধান' rule, 'ণ' is used after 'ঋ', 'র' or 'ষ' (as in 'ঋণ', 'বর্ণ', 'কৃষ্ণ'). 'গোপন' has none of these, so it takes 'ন'.
+   - ক) ‘একটি গোপন কথা বলি’: পরীক্ষার উত্তরপত্রে এটিকে ভুল ধরা হয়, কারণ যেখানে বিশেষণ ‘গোপনীয়’ কাম্য সেখানে ‘গোপন’ বসানো হয়েছে। (এখানে পুরোনো উত্তরপত্রে এটিই দেওয়া ছিল।)
+   - খ) ‘গুহ্য’ শব্দটি "লুকানো" অর্থে একটি দুর্লভ, পুঁথিগত শব্দ। সাদামাটা দৈনন্দিন বাক্যে এটি মানায় না।
+   - ঘ) ‘গোপণ’ একটি বানানভুল। ণত্ব বিধান অনুসারে ‘ণ’ বসে ‘ঋ’, ‘র’ বা ‘ষ’-এর পরে (যেমন ‘ঋণ’, ‘বর্ণ’, ‘কৃষ্ণ’)। ‘গোপন’ শব্দে এর কোনোটিই নেই, তাই এতে বসে ‘ন’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - The suffix 'ঈয়' makes adjectives: 'দর্শন' → 'দর্শনীয়', 'স্মরণ' → 'স্মরণীয়', 'গোপন' → 'গোপনীয়'.
-   - 'ণত্ব বিধান': after 'ঋ', 'র' or 'ষ', 'ন' usually becomes 'ণ', as in 'ঋণ', 'বর্ণ', 'কারণ', 'বিষ্ণু'.
-   - Words of foreign origin never take 'ণ': 'কোরান', 'গভর্নর', 'জার্মান'.
-   - In correct-sentence questions, check spelling first ('ণ/ন', 'শ/ষ/স', 'ই/ঈ'). Then check that each word has the right form (noun or adjective) for its place.
+   - ‘ঈয়’ প্রত্যয় বিশেষণ গঠন করে: ‘দর্শন’ → ‘দর্শনীয়’, ‘স্মরণ’ → ‘স্মরণীয়’, ‘গোপন’ → ‘গোপনীয়’।
+   - ‘ণত্ব বিধান’: ‘ঋ’, ‘র’ বা ‘ষ’-এর পরে ‘ন’ সাধারণত ‘ণ’ হয়ে যায়, যেমন ‘ঋণ’, ‘বর্ণ’, ‘কারণ’, ‘বিষ্ণু’।
+   - বিদেশি উৎসের শব্দে কখনোই ‘ণ’ হয় না: ‘কোরান’, ‘গভর্নর’, ‘জার্মান’।
+   - শুদ্ধ-বাক্য নির্ণয়ের প্রশ্নে আগে বানান যাচাই করুন (‘ণ/ন’, ‘শ/ষ/স’, ‘ই/ঈ’)। তারপর দেখুন প্রতিটি শব্দ তার স্থানের উপযোগী রূপে (বিশেষ্য না বিশেষণ) বসেছে কি না।
 
    </blockquote>
    </details>
@@ -4078,25 +4078,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: d) 'ভাব-সম্প্রসারণ'.** Expanding a short, suggestive and meaning-packed sentence to bring out its hidden idea is called 'ভাব-সম্প্রসারণ' (expansion of an idea).
+   **সঠিক উত্তর: ঘ) ‘ভাব-সম্প্রসারণ’।** সংক্ষিপ্ত, ব্যঞ্জনাময় ও অর্থগর্ভ কোনো বাক্যকে বিস্তৃত করে তার অন্তর্নিহিত ভাব ফুটিয়ে তোলাকে বলে ‘ভাব-সম্প্রসারণ’।
 
-   Many proverbs and lines of poetry say a lot in very few words. In 'ভাব-সম্প্রসারণ' the writer explains that hidden meaning in a few clear paragraphs, often with examples, so that any reader can understand it. 'ভাব' means idea and 'সম্প্রসারণ' means expansion.
+   অনেক প্রবাদ ও কবিতার চরণ খুব অল্প কথায় অনেক কিছু বলে ফেলে। ‘ভাব-সম্প্রসারণে’ লেখক সেই নিহিত অর্থটিকে কয়েকটি স্পষ্ট অনুচ্ছেদে, প্রায়ই উদাহরণসহ ব্যাখ্যা করেন, যাতে যেকোনো পাঠকই তা বুঝতে পারেন। ‘ভাব’ মানে ভাবনা বা অর্থ, আর ‘সম্প্রসারণ’ মানে বিস্তার।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - a) 'সারাংশ' is the opposite job: shortening a prose passage to its main point.
-   - b) 'সারমর্ম' is also a shortening, usually of a poem, giving its core message.
-   - c) 'রচনা' (essay) is a full, structured piece on a topic, not the expansion of one suggestive sentence.
+   - ক) ‘সারাংশ’ ঠিক উল্টো কাজ: গদ্যাংশকে সংক্ষেপ করে তার মূল বক্তব্যে নামিয়ে আনা।
+   - খ) ‘সারমর্ম’-ও সংক্ষেপণ, সাধারণত কবিতার, যাতে তার মূল বার্তাটি তুলে ধরা হয়।
+   - গ) ‘রচনা’ হলো কোনো বিষয়ে পূর্ণাঙ্গ ও সুবিন্যস্ত লেখা, কোনো একটি ব্যঞ্জনাময় বাক্যের সম্প্রসারণ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Term | Job | Usually done on |
+   | পরিভাষা | কাজ | সাধারণত যার ওপর |
    |---|---|---|
-   | 'ভাব-সম্প্রসারণ' | expand the hidden idea | a proverb or a line of poetry |
-   | 'সারাংশ' | shorten to the main point | prose |
-   | 'সারমর্ম' | shorten to the core message | poetry |
-   | 'রচনা' | write a full essay | a topic |
-   | 'অনুচ্ছেদ' | one short paragraph on one idea | a topic |
+   | ‘ভাব-সম্প্রসারণ’ | নিহিত ভাব বিস্তৃত করা | প্রবাদ বা কবিতার চরণ |
+   | ‘সারাংশ’ | মূল বক্তব্যে সংক্ষেপ করা | গদ্য |
+   | ‘সারমর্ম’ | মূল বার্তায় সংক্ষেপ করা | কবিতা |
+   | ‘রচনা’ | পূর্ণাঙ্গ প্রবন্ধ লেখা | কোনো বিষয় |
+   | ‘অনুচ্ছেদ’ | একটি ভাব নিয়ে ছোট একটি অনুচ্ছেদ | কোনো বিষয় |
 
    </blockquote>
    </details>
@@ -4107,25 +4107,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **No answer can be given: the options of this question are missing in the source.** The paper's four sentences were not recorded, so we cannot say which one is simple.
+   **কোনো উত্তর দেওয়া সম্ভব নয়: মূল সূত্রে এই প্রশ্নের অপশনগুলোই অনুপস্থিত।** প্রশ্নপত্রের চারটি বাক্য লিপিবদ্ধ হয়নি, তাই কোনটি সরল বাক্য তা বলা যাচ্ছে না।
 
-   Here is the rule needed to answer it when the options are known. A simple sentence ('সরল বাক্য') has **one subject and only one finite verb** ('সমাপিকা ক্রিয়া', the verb that completes the thought). It may also contain non-finite verbs ('অসমাপিকা ক্রিয়া') such as 'গিয়ে', 'করে', 'খেতে'; these do not make it complex. Example: "সে বাড়ি গিয়ে ভাত খেল" — only 'খেল' is finite, so it is simple.
+   অপশনগুলো জানা থাকলে উত্তর দিতে যে নিয়মটি লাগবে, সেটি এই। সরল বাক্যে থাকে **একটি কর্তা এবং একটিমাত্র সমাপিকা ক্রিয়া** (যে ক্রিয়া ভাব সম্পূর্ণ করে)। এতে ‘গিয়ে’, ‘করে’, ‘খেতে’-র মতো অসমাপিকা ক্রিয়াও থাকতে পারে; তাতে বাক্যটি জটিল হয়ে যায় না। উদাহরণ: "সে বাড়ি গিয়ে ভাত খেল" — এতে সমাপিকা ক্রিয়া কেবল ‘খেল’, তাই এটি সরল বাক্য।
 
-   How to spot the type quickly:
+   দ্রুত শ্রেণি চেনার উপায়:
 
-   - One finite verb → 'সরল'.
-   - A clause linked by 'যে…সে', 'যদি…তবে', 'যখন…তখন', 'যিনি…তিনি' → 'জটিল' (complex).
-   - Two equal clauses joined by 'এবং', 'ও', 'কিন্তু', 'অথবা', 'তাই' → 'যৌগিক' (compound).
+   - একটি সমাপিকা ক্রিয়া → ‘সরল’।
+   - ‘যে…সে’, ‘যদি…তবে’, ‘যখন…তখন’, ‘যিনি…তিনি’ দিয়ে যুক্ত খণ্ডবাক্য → ‘জটিল’।
+   - ‘এবং’, ‘ও’, ‘কিন্তু’, ‘অথবা’, ‘তাই’ দিয়ে যুক্ত দুটি সমমর্যাদার খণ্ডবাক্য → ‘যৌগিক’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Example |
+   | শ্রেণি | উদাহরণ |
    |---|---|
-   | 'সরল' | 'বৃষ্টি হলে আমি যাব না' (one finite verb 'যাব না') |
-   | 'জটিল' | 'যদি বৃষ্টি হয়, তবে আমি যাব না' |
-   | 'যৌগিক' | 'বৃষ্টি হলো, তাই আমি গেলাম না' |
+   | ‘সরল’ | ‘বৃষ্টি হলে আমি যাব না’ (একটি সমাপিকা ক্রিয়া ‘যাব না’) |
+   | ‘জটিল’ | ‘যদি বৃষ্টি হয়, তবে আমি যাব না’ |
+   | ‘যৌগিক’ | ‘বৃষ্টি হলো, তাই আমি গেলাম না’ |
 
-   - 'হলে' is a non-finite verb, so "বৃষ্টি হলে আমি যাব না" is simple even though it has a condition.
+   - ‘হলে’ একটি অসমাপিকা ক্রিয়া, তাই শর্ত থাকা সত্ত্বেও "বৃষ্টি হলে আমি যাব না" বাক্যটি সরল।
 
    </blockquote>
    </details>
@@ -4142,28 +4142,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) '১ বলতে যে সময় লাগে'.** When reading, we pause at a comma only for as long as it takes to say "এক" (one).
+   **সঠিক উত্তর: (ক) ‘১ বলতে যে সময় লাগে’।** পড়ার সময় কমায় আমরা ঠিক ততটুকুই থামি, যতটুকু সময় লাগে "এক" উচ্চারণ করতে।
 
-   Punctuation marks ('যতিচিহ্ন' or 'বিরামচিহ্ন') tell the reader where to stop and for how long. The comma gives the shortest real pause, used between words, phrases or small parts of a sentence. Bangla grammar books fix the length of each pause using the time it takes to say "এক".
+   যতিচিহ্ন বা বিরামচিহ্ন পাঠককে জানায়, কোথায় থামতে হবে এবং কতক্ষণ থামতে হবে। কমা দেয় সবচেয়ে ছোট প্রকৃত বিরতি, যা ব্যবহৃত হয় শব্দ, বাক্যাংশ বা বাক্যের ছোট ছোট অংশের মাঝে। বাংলা ব্যাকরণের বইগুলোতে প্রতিটি বিরতির দৈর্ঘ্য নির্ধারিত হয়েছে "এক" উচ্চারণে যে সময় লাগে, তার ভিত্তিতে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (b) '১ বলার দ্বিগুণ সময়' (twice the time of saying one) is the pause for a semicolon (';').
-   - (c) '১ সেকেন্ড' (one second) is the pause for a full stop ('।'), question mark and exclamation mark.
-   - (d) 'থামার প্রয়োজন নেই' (no pause) is true for a hyphen ('-').
+   - (খ) ‘১ বলার দ্বিগুণ সময়’ — এটি সেমিকোলনের (‘;’) বিরতি।
+   - (গ) ‘১ সেকেন্ড’ — এটি দাঁড়ি (‘।’), প্রশ্নচিহ্ন ও বিস্ময়চিহ্নের বিরতি।
+   - (ঘ) ‘থামার প্রয়োজন নেই’ — এটি সত্য হাইফেনের (‘-’) ক্ষেত্রে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Mark | Pause |
+   | চিহ্ন | বিরতি |
    |---|---|
-   | Comma (',') | time to say "এক" |
-   | Semicolon (';') | twice that |
-   | Full stop ('।') | 1 second |
-   | Question mark ('?') | 1 second |
-   | Exclamation ('!') | 1 second |
-   | Colon (':') | 1 second |
-   | Dash ('—') | 1 second |
-   | Hyphen ('-') | no pause |
+   | কমা (‘,’) | "এক" উচ্চারণের সময় |
+   | সেমিকোলন (‘;’) | তার দ্বিগুণ |
+   | দাঁড়ি (‘।’) | ১ সেকেন্ড |
+   | প্রশ্নচিহ্ন (‘?’) | ১ সেকেন্ড |
+   | বিস্ময়চিহ্ন (‘!’) | ১ সেকেন্ড |
+   | কোলন (‘:’) | ১ সেকেন্ড |
+   | ড্যাশ (‘—’) | ১ সেকেন্ড |
+   | হাইফেন (‘-’) | বিরতি নেই |
 
    </blockquote>
    </details>
@@ -4180,26 +4180,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 'গুরুচণ্ডালী দোষে'.** Mixing the formal 'সাধু' style and the everyday 'চলিত' style in one sentence is a fault called 'গুরুচণ্ডালী দোষ'.
+   **সঠিক উত্তর: (গ) ‘গুরুচণ্ডালী দোষে’।** এক বাক্যে আনুষ্ঠানিক ‘সাধু’ রীতি ও দৈনন্দিন ‘চলিত’ রীতি মিশিয়ে ফেলাকে বলা হয় ‘গুরুচণ্ডালী দোষ’।
 
-   Bangla has two written styles. 'সাধু রীতি' uses long verb and pronoun forms ('করিয়াছি', 'তাহারা'), while 'চলিত রীতি' uses short ones ('করেছি', 'তারা'). A sentence must stay in one style. Writing "তাহারা বাড়ি গেছে" mixes 'তাহারা' (সাধু) with 'গেছে' (চলিত), so it is faulty. The name also covers wrongly mixing a heavy Sanskrit ('তৎসম') word with a native word, as in 'শবপোড়া' instead of 'শবদাহ' or 'মড়াপোড়া'.
+   বাংলা লেখ্য ভাষার রীতি দুটি। ‘সাধু রীতি’-তে ক্রিয়া ও সর্বনামের দীর্ঘ রূপ ব্যবহৃত হয় (‘করিয়াছি’, ‘তাহারা’), আর ‘চলিত রীতি’-তে সংক্ষিপ্ত রূপ (‘করেছি’, ‘তারা’)। একটি বাক্য একটিমাত্র রীতিতেই থাকতে হবে। "তাহারা বাড়ি গেছে" লিখলে ‘তাহারা’ (সাধু)-র সঙ্গে ‘গেছে’ (চলিত) মিশে যায়, তাই এটি ত্রুটিপূর্ণ। এই নামেই আবার ধরা হয় ভারী সংস্কৃত (‘তৎসম’) শব্দের সঙ্গে দেশি শব্দের বেমানান মিশ্রণকেও, যেমন ‘শবদাহ’ বা ‘মড়াপোড়া’-র বদলে ‘শবপোড়া’ লেখা।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (a) 'উৎপ্রেক্ষা' is a figure of speech ('অলংকার') that imagines one thing as another; it is not a sentence fault.
-   - (b) 'বাহুল্য দোষ' means using extra words with the same meaning, e.g. 'সব ছাত্ররা', 'অশ্রুজল'.
-   - (d) 'আঞ্চলিক দোষ' is not the standard name for mixing the two styles.
+   - (ক) ‘উৎপ্রেক্ষা’ একটি অলংকার, যেখানে একটি বস্তুকে অন্য কিছু বলে কল্পনা করা হয়; এটি বাক্যের ত্রুটি নয়।
+   - (খ) ‘বাহুল্য দোষ’ মানে একই অর্থের বাড়তি শব্দ ব্যবহার করা, যেমন ‘সব ছাত্ররা’, ‘অশ্রুজল’।
+   - (ঘ) ‘আঞ্চলিক দোষ’ দুই রীতির মিশ্রণ বোঝানোর প্রমিত নাম নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fault | Example | Correct |
+   | দোষ | উদাহরণ | শুদ্ধ রূপ |
    |---|---|---|
-   | 'গুরুচণ্ডালী' | 'তাহারা বাড়ি গেছে' | 'তারা বাড়ি গেছে' |
-   | 'গুরুচণ্ডালী' | 'গরুর শকট' | 'গরুর গাড়ি' |
-   | 'বাহুল্য' | 'সকল ছাত্ররা' | 'সকল ছাত্র' |
-   | 'বাহুল্য' | 'অশ্রুজল' | 'অশ্রু' |
+   | ‘গুরুচণ্ডালী’ | ‘তাহারা বাড়ি গেছে’ | ‘তারা বাড়ি গেছে’ |
+   | ‘গুরুচণ্ডালী’ | ‘গরুর শকট’ | ‘গরুর গাড়ি’ |
+   | ‘বাহুল্য’ | ‘সকল ছাত্ররা’ | ‘সকল ছাত্র’ |
+   | ‘বাহুল্য’ | ‘অশ্রুজল’ | ‘অশ্রু’ |
 
-   - A good sentence needs three qualities: 'আকাঙ্ক্ষা' (expectancy), 'আসত্তি' (proper order) and 'যোগ্যতা' (meaningful fit).
+   - ভালো বাক্যের তিনটি গুণ থাকা চাই: ‘আকাঙ্ক্ষা’, ‘আসত্তি’ ও ‘যোগ্যতা’।
 
    </blockquote>
    </details>
@@ -4217,31 +4217,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) যৌগিক বাক্য.** The sentence has two independent parts joined by the conjunction "কিন্তু" (but), and that makes it a compound sentence.
+   **সঠিক উত্তর: (গ) যৌগিক বাক্য।** বাক্যটিতে দুটি স্বাধীন অংশ "কিন্তু" অব্যয় দিয়ে যুক্ত হয়েছে, আর তাতেই এটি হয়েছে যৌগিক বাক্য।
 
-   Split the sentence at "কিন্তু":
+   "কিন্তু"-র জায়গায় বাক্যটিকে ভাগ করুন:
 
-   - "তার বয়স বেড়েছে" — has its own subject and its own finite verb (*বেড়েছে*). It can stand alone.
-   - "বুদ্ধি বাড়েনি" — also has its own subject and finite verb (*বাড়েনি*). It can stand alone too.
+   - "তার বয়স বেড়েছে" — এর নিজস্ব কর্তা ও নিজস্ব সমাপিকা ক্রিয়া (*বেড়েছে*) আছে। এটি একা দাঁড়াতে পারে।
+   - "বুদ্ধি বাড়েনি" — এরও নিজস্ব কর্তা ও সমাপিকা ক্রিয়া (*বাড়েনি*) আছে। এটিও একা দাঁড়াতে পারে।
 
-   When two or more clauses that are each complete on their own are joined by a coordinating word such as এবং, ও, কিন্তু, অথবা or অথচ, the sentence is a compound sentence (যৌগিক বাক্য). Neither part depends on the other; "কিন্তু" only shows a contrast between them.
+   নিজে নিজে সম্পূর্ণ এমন দুই বা ততোধিক খণ্ডবাক্য যখন এবং, ও, কিন্তু, অথবা বা অথচ-র মতো সমুচ্চয়ী অব্যয় দিয়ে যুক্ত হয়, তখন বাক্যটি হয় যৌগিক বাক্য। এখানে কোনো অংশই অন্যটির ওপর নির্ভরশীল নয়; "কিন্তু" কেবল দুইয়ের মধ্যে বৈপরীত্যটুকু দেখাচ্ছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) সরল বাক্য — a simple sentence has only one finite verb. Here there are two.
-   - (খ) মিশ্র বাক্য — a complex sentence needs a dependent clause linked by words like যে-সে or যদি-তবে. Both clauses here are independent.
-   - (ঘ) বৈপরিত্যমূলক বাক্য — this is not a grammatical class of sentence in Bangla. "কিন্তু" shows contrast, but the sentence is still classed as যৌগিক.
+   - (ক) সরল বাক্য — সরল বাক্যে সমাপিকা ক্রিয়া থাকে একটিমাত্র। এখানে আছে দুটি।
+   - (খ) মিশ্র বাক্য — জটিল বাক্যে যে-সে বা যদি-তবে জাতীয় শব্দ দিয়ে যুক্ত একটি অধীন খণ্ডবাক্য লাগে। এখানে দুটি খণ্ডবাক্যই স্বাধীন।
+   - (ঘ) বৈপরিত্যমূলক বাক্য — বাংলায় এটি বাক্যের কোনো ব্যাকরণসম্মত শ্রেণি নয়। "কিন্তু" বৈপরীত্য বোঝালেও বাক্যটির শ্রেণি যৌগিকই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Type (Bangla name) | Structure | Linking words | Example |
+   | শ্রেণি | গঠন | যোজক শব্দ | উদাহরণ |
    |---|---|---|---|
-   | Simple (সরল) | one subject + one finite verb | none | ছেলেরা ফুটবল খেলছে। |
-   | Complex (জটিল / মিশ্র) | one main clause + one or more dependent clauses | যে-সে, যদি-তবে, যখন-তখন, যেহেতু, বলে (because) | যে পরিশ্রম করে, সে-ই সুখলাভ করে। |
-   | Compound (যৌগিক) | two or more independent clauses | এবং, ও, কিন্তু, অথবা, তবু, অথচ | সে দরিদ্র, কিন্তু সুখী। |
+   | সরল | একটি কর্তা + একটি সমাপিকা ক্রিয়া | নেই | ছেলেরা ফুটবল খেলছে। |
+   | জটিল / মিশ্র | একটি প্রধান খণ্ডবাক্য + এক বা একাধিক অধীন খণ্ডবাক্য | যে-সে, যদি-তবে, যখন-তখন, যেহেতু, বলে | যে পরিশ্রম করে, সে-ই সুখলাভ করে। |
+   | যৌগিক | দুই বা ততোধিক স্বাধীন খণ্ডবাক্য | এবং, ও, কিন্তু, অথবা, তবু, অথচ | সে দরিদ্র, কিন্তু সুখী। |
 
-   - A *finite verb* (সমাপিকা ক্রিয়া) completes the meaning, e.g. ভাঙল, করে. A *non-finite verb* (অসমাপিকা ক্রিয়া) does not, e.g. করে (having done), গিয়ে.
-   - Count the finite verbs and look at the linking word: no link = simple, subordinating link = complex, coordinating link = compound.
+   - *সমাপিকা ক্রিয়া* অর্থ সম্পূর্ণ করে, যেমন ভাঙল, করে। আর *অসমাপিকা ক্রিয়া* তা করে না, যেমন করে (করিয়া অর্থে), গিয়ে।
+   - সমাপিকা ক্রিয়া গুনুন আর যোজক শব্দটি দেখুন: যোজক নেই = সরল, অধীনতাবাচক যোজক = জটিল, সমুচ্চয়ী যোজক = যৌগিক।
 
    </blockquote>
    </details>
@@ -4259,29 +4259,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) আমি বই পড়ছি.** The verb *পড়ছি* has an object, *বই*, so it is a transitive verb (সকর্মক ক্রিয়া).
+   **সঠিক উত্তর: (ক) আমি বই পড়ছি।** *পড়ছি* ক্রিয়ার একটি কর্ম আছে — *বই*, তাই এটি সকর্মক ক্রিয়া।
 
-   A *transitive verb* (সকর্মক ক্রিয়া) is a verb that acts on an object (কর্ম). An *intransitive verb* (অকর্মক ক্রিয়া) has no object. The easy test: ask the verb "কী?" (what?) or "কাকে?" (whom?). If you get an answer, that answer is the object and the verb is সকর্মক.
+   *সকর্মক ক্রিয়া* হলো সেই ক্রিয়া, যা কোনো কর্মের ওপর ক্রিয়াশীল হয়। আর *অকর্মক ক্রিয়ার* কোনো কর্ম থাকে না। সহজ পরীক্ষা: ক্রিয়াকে প্রশ্ন করুন "কী?" বা "কাকে?"। উত্তর পেলে সেই উত্তরটিই কর্ম, আর ক্রিয়াটি সকর্মক।
 
-   - "আমি কী পড়ছি?" → "বই". We got an object, so *পড়ছি* is সকর্মক.
+   - "আমি কী পড়ছি?" → "বই"। কর্ম পাওয়া গেল, তাই *পড়ছি* সকর্মক।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (খ) সে পড়াশোনা করে — "পড়াশোনা করা" is a joined verb (যুক্ত ক্রিয়া) meaning "to study". No separate object is named, so it works as intransitive here.
-   - (গ) সে খাচ্ছে — *খাওয়া* can take an object (ভাত খাচ্ছে), but in this sentence no object is given, so the verb is used intransitively.
-   - (ঘ) সে ঘুমাতে যাবে — *ঘুমানো* and *যাওয়া* never take an object. Asking "কী যাবে?" gives no answer.
+   - (খ) সে পড়াশোনা করে — "পড়াশোনা করা" একটি যুক্ত ক্রিয়া, যার অর্থ "অধ্যয়ন করা"। আলাদা কোনো কর্ম এখানে উল্লেখ নেই, তাই এটি অকর্মক হিসেবেই কাজ করছে।
+   - (গ) সে খাচ্ছে — *খাওয়া* ক্রিয়া কর্ম নিতে পারে (ভাত খাচ্ছে), কিন্তু এই বাক্যে কোনো কর্ম দেওয়া নেই, তাই ক্রিয়াটি অকর্মকভাবে ব্যবহৃত হয়েছে।
+   - (ঘ) সে ঘুমাতে যাবে — *ঘুমানো* ও *যাওয়া* কখনোই কর্ম নেয় না। "কী যাবে?" জিজ্ঞেস করলে কোনো উত্তর মেলে না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Verb type | Objects | Example |
+   | ক্রিয়ার ধরন | কর্মের সংখ্যা | উদাহরণ |
    |---|---|---|
-   | অকর্মক | none | সে হাসছে। |
-   | সকর্মক | one | আমি ভাত খাচ্ছি। |
-   | দ্বিকর্মক | two: a thing (মুখ্য কর্ম) and a person (গৌণ কর্ম) | বাবা আমাকে একটি কলম দিলেন। |
-   | প্রযোজক | someone makes another do the work | মা শিশুকে চাঁদ দেখাচ্ছেন। |
+   | অকর্মক | নেই | সে হাসছে। |
+   | সকর্মক | একটি | আমি ভাত খাচ্ছি। |
+   | দ্বিকর্মক | দুটি: বস্তুবাচক (মুখ্য কর্ম) ও ব্যক্তিবাচক (গৌণ কর্ম) | বাবা আমাকে একটি কলম দিলেন। |
+   | প্রযোজক | একজন আরেকজনকে দিয়ে কাজটি করান | মা শিশুকে চাঁদ দেখাচ্ছেন। |
 
-   - "কী" finds the thing-object; "কাকে" finds the person-object.
-   - A সকর্মক verb used without an object acts as অকর্মক (সে খায় না, শুধু ঘুমায়).
+   - "কী" দিয়ে পাওয়া যায় বস্তুবাচক কর্ম; "কাকে" দিয়ে পাওয়া যায় ব্যক্তিবাচক কর্ম।
+   - সকর্মক ক্রিয়া কর্ম ছাড়া ব্যবহৃত হলে তা অকর্মকের মতো কাজ করে (সে খায় না, শুধু ঘুমায়)।
 
    </blockquote>
    </details>
@@ -4298,32 +4298,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) সর্বনাম ও ক্রিয়া.** When you turn *sadhu bhasha* (the old formal written style) into *cholito bhasha* (the modern standard style), the pronouns and the verbs change form.
+   **সঠিক উত্তর: (খ) সর্বনাম ও ক্রিয়া।** সাধু ভাষাকে (পুরোনো আনুষ্ঠানিক লেখ্য রীতি) চলিত ভাষায় (আধুনিক প্রমিত রীতি) রূপান্তর করলে সর্বনাম ও ক্রিয়ার রূপ বদলে যায়।
 
-   Sadhu and cholito Bangla use mostly the same nouns and adjectives. The big visible difference is in two parts of speech:
+   সাধু ও চলিত বাংলায় বিশেষ্য ও বিশেষণ বেশির ভাগই একই থাকে। চোখে পড়ার মতো বড় পার্থক্যটি দুটি পদে:
 
-   - **Pronouns (সর্বনাম):** তাহার → তার, তাহারা → তারা, ইহারা → এরা, উহাকে → ওকে.
-   - **Verbs (ক্রিয়াপদ):** করিলাম → করলাম, লিখিব → লিখব, ভাবিয়া → ভেবে, শুনিয়া → শুনে.
+   - **সর্বনাম:** তাহার → তার, তাহারা → তারা, ইহারা → এরা, উহাকে → ওকে।
+   - **ক্রিয়াপদ:** করিলাম → করলাম, লিখিব → লিখব, ভাবিয়া → ভেবে, শুনিয়া → শুনে।
 
-   So the pair that must change is সর্বনাম and ক্রিয়া.
+   সুতরাং যে জোড়টি অবশ্যই বদলায়, তা হলো সর্বনাম ও ক্রিয়া।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) বিশেষ্য ও বিশেষণ — nouns and adjectives usually stay the same; at most some Sanskrit-style nouns are swapped for simpler ones, and that is a choice, not a rule.
-   - (c) বিশেষণ ও ক্রিয়া — the verb changes, but adjectives do not have to.
-   - (d) বিশেষ্য ও নাম — "নাম" is just another word for বিশেষ্য, and nouns are not the required change.
+   - (ক) বিশেষ্য ও বিশেষণ — বিশেষ্য ও বিশেষণ সাধারণত একই থাকে; বড়জোর কিছু সংস্কৃতঘেঁষা বিশেষ্যের বদলে সহজ শব্দ বসানো হয়, আর সেটি রুচির ব্যাপার, নিয়ম নয়।
+   - (গ) বিশেষণ ও ক্রিয়া — ক্রিয়া বদলায় ঠিকই, কিন্তু বিশেষণ বদলানো আবশ্যক নয়।
+   - (ঘ) বিশেষ্য ও নাম — "নাম" আসলে বিশেষ্যেরই আরেক নাম, আর বিশেষ্য এখানে আবশ্যিক পরিবর্তন নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Point | সাধু ভাষা | চলিত ভাষা |
+   | বিষয় | সাধু ভাষা | চলিত ভাষা |
    |---|---|---|
-   | Pronoun | তাহারা, যাহা | তারা, যা |
-   | Verb | করিতেছি, গিয়াছিল | করছি, গিয়েছিল |
-   | Particle (অব্যয়) | তথাপি, যদ্যপি | তবুও, যদিও |
-   | Use | old written prose, documents | speech, modern writing, drama |
+   | সর্বনাম | তাহারা, যাহা | তারা, যা |
+   | ক্রিয়া | করিতেছি, গিয়াছিল | করছি, গিয়েছিল |
+   | অব্যয় | তথাপি, যদ্যপি | তবুও, যদিও |
+   | ব্যবহার | পুরোনো লেখ্য গদ্য, দলিলপত্র | কথ্য, আধুনিক রচনা, নাটক |
 
-   - Mixing sadhu and cholito forms in one piece is a fault called **গুরুচণ্ডালী দোষ** (e.g. "শবপোড়া" or "মড়াদাহ" in place of "শবদাহ").
-   - Sadhu bhasha is fixed and unchanging; cholito bhasha is lively and fits speech and drama.
+   - এক রচনায় সাধু ও চলিত রূপ মিশিয়ে ফেলাকে বলে **গুরুচণ্ডালী দোষ** (যেমন "শবদাহ"-র বদলে "শবপোড়া" বা "মড়াদাহ")।
+   - সাধু ভাষা নির্দিষ্ট ও অপরিবর্তনীয়; আর চলিত ভাষা প্রাণবন্ত, কথ্য ও নাটকের উপযোগী।
 
    </blockquote>
    </details>
