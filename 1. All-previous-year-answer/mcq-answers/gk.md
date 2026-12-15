@@ -10888,22 +10888,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) UNHCR.** The Office of the United Nations High Commissioner for Refugees (UNHCR) is the UN body that protects and helps refugees.
+   **সঠিক উত্তর: (গ) ইউএনএইচসিআর।** জাতিসংঘ শরণার্থীবিষয়ক হাইকমিশনারের দপ্তর (ইউএনএইচসিআর) হলো জাতিসংঘের সেই সংস্থা, যা শরণার্থীদের সুরক্ষা ও সহায়তা দেয়।
 
-   A *refugee* is a person who has fled their own country because of war, violence or persecution. UNHCR gives them shelter, food and legal protection. It also helps stateless people and people forced from their homes. It helps them go home safely, settle in the host country, or move to a third country. UNHCR was set up in December 1950 and has its headquarters in Geneva, Switzerland. In Bangladesh it works with the Rohingya refugees in Cox's Bazar.
+   *শরণার্থী* হলেন এমন ব্যক্তি, যিনি যুদ্ধ, সহিংসতা বা নিপীড়নের কারণে নিজের দেশ ছেড়ে পালিয়েছেন। ইউএনএইচসিআর তাঁদের আশ্রয়, খাদ্য ও আইনি সুরক্ষা দেয়। এটি রাষ্ট্রহীন মানুষ এবং ঘরছাড়া হতে বাধ্য হওয়া মানুষদেরও সহায়তা করে। সংস্থাটি তাঁদের নিরাপদে দেশে ফিরতে, আশ্রয়দাতা দেশে থিতু হতে, অথবা তৃতীয় কোনো দেশে যেতে সাহায্য করে। ইউএনএইচসিআর গঠিত হয় ১৯৫০ সালের ডিসেম্বরে, আর এর সদর দপ্তর সুইজারল্যান্ডের জেনেভায়। বাংলাদেশে এটি কক্সবাজারের রোহিঙ্গা শরণার্থীদের নিয়ে কাজ করে।
 
-   - **(ক) WHO** — World Health Organization; works on health.
-   - **(খ) UNDP** — UN Development Programme; works on development and poverty.
-   - **(ঘ) UNFCC** — means UNFCCC, the UN Framework Convention on Climate Change; deals with climate change.
+   - **(ক) ডব্লিউএইচও** — বিশ্ব স্বাস্থ্য সংস্থা; স্বাস্থ্য নিয়ে কাজ করে।
+   - **(খ) ইউএনডিপি** — জাতিসংঘ উন্নয়ন কর্মসূচি; উন্নয়ন ও দারিদ্র্য নিয়ে কাজ করে।
+   - **(ঘ) ইউএনএফসিসি** — বোঝানো হয়েছে ইউএনএফসিসিসি, অর্থাৎ জাতিসংঘ জলবায়ু পরিবর্তন কাঠামো সনদ; জলবায়ু পরিবর্তন নিয়ে কাজ করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Full name | Office of the UN High Commissioner for Refugees |
-   | Established | 14 December 1950 |
-   | Headquarters | Geneva, Switzerland |
-   | Nobel Peace Prize | 1954 and 1981 |
+   | পূর্ণ নাম | জাতিসংঘ শরণার্থীবিষয়ক হাইকমিশনারের দপ্তর |
+   | প্রতিষ্ঠা | ১৪ ডিসেম্বর ১৯৫০ |
+   | সদর দপ্তর | জেনেভা, সুইজারল্যান্ড |
+   | নোবেল শান্তি পুরস্কার | ১৯৫৪ ও ১৯৮১ |
 
    </blockquote>
    </details>
@@ -10920,21 +10920,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) The Bahamas.** Nassau is the capital and largest city of The Bahamas.
+   **সঠিক উত্তর: (a) বাহামা।** নাসাউ বাহামার রাজধানী ও বৃহত্তম শহর।
 
-   The Bahamas is an island country in the Atlantic Ocean, south-east of Florida (USA) and north of Cuba. It is made up of hundreds of islands. Nassau sits on **New Providence** island, which holds most of the country's people.
+   বাহামা আটলান্টিক মহাসাগরের একটি দ্বীপরাষ্ট্র, ফ্লোরিডার (যুক্তরাষ্ট্র) দক্ষিণ-পূর্বে ও কিউবার উত্তরে। এটি শত শত দ্বীপ নিয়ে গঠিত। নাসাউ অবস্থিত **নিউ প্রভিডেন্স** দ্বীপে, যেখানে দেশটির বেশির ভাগ মানুষ বাস করে।
 
-   - **(b) The Nicobar Islands** — part of India's Andaman and Nicobar Islands; not a country, and Nassau is not there.
-   - **(c) Madagascar** — an island country in the Indian Ocean; its capital is Antananarivo.
-   - **(d) The Cubies** — not a real country; a distractor that looks like "Cuba", whose capital is Havana.
+   - **(b) নিকোবর দ্বীপপুঞ্জ** — ভারতের আন্দামান ও নিকোবর দ্বীপপুঞ্জের অংশ; কোনো দেশ নয়, আর নাসাউ সেখানে নেই।
+   - **(c) মাদাগাস্কার** — ভারত মহাসাগরের একটি দ্বীপরাষ্ট্র; এর রাজধানী আন্তানানারিভো।
+   - **(d) দ্য কিউবিজ** — প্রকৃত কোনো দেশ নয়; “কিউবা”-র মতো দেখতে একটি বিভ্রান্তিকর অপশন, আর কিউবার রাজধানী হাভানা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | Capital |
+   | দেশ | রাজধানী |
    |---|---|
-   | The Bahamas | Nassau |
-   | Cuba | Havana |
-   | Madagascar | Antananarivo |
+   | বাহামা | নাসাউ |
+   | কিউবা | হাভানা |
+   | মাদাগাস্কার | আন্তানানারিভো |
 
    </blockquote>
    </details>
@@ -10951,23 +10951,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) France.** The people of France gave the Statue of Liberty to the United States as a gift of friendship.
+   **সঠিক উত্তর: (a) ফ্রান্স।** ফ্রান্সের জনগণ বন্ধুত্বের উপহার হিসেবে যুক্তরাষ্ট্রকে স্ট্যাচু অব লিবার্টি দিয়েছিল।
 
-   The statue shows Libertas, the Roman goddess of liberty, holding a torch. It stands on Liberty Island in New York Harbor. It marks the friendship between the two countries and the ideals of the American independence. The French sculptor **Frédéric Auguste Bartholdi** designed it, and **Gustave Eiffel** (the man behind the Eiffel Tower) built its inner metal framework. It was dedicated on 28 October 1886.
+   মূর্তিটিতে আছেন লিবার্টাস, স্বাধীনতার রোমান দেবী, হাতে মশাল নিয়ে। এটি দাঁড়িয়ে আছে নিউইয়র্ক বন্দরের লিবার্টি দ্বীপে। এটি দুই দেশের বন্ধুত্ব এবং মার্কিন স্বাধীনতার আদর্শের স্মারক। ফরাসি ভাস্কর **ফ্রেদেরিক অগুস্ত বার্তোলদি** এর নকশা করেন, আর ভেতরের ধাতব কাঠামো বানান **গুস্তাভ আইফেল** (আইফেল টাওয়ারের নির্মাতা)। এটি উৎসর্গ করা হয় ১৮৮৬ সালের ২৮ অক্টোবর।
 
-   - **(b) Great Britain** — the USA won independence from Britain; Britain did not give the statue.
-   - **(c) Germany** and **(d) Russia** — had no role in the statue.
+   - **(b) গ্রেট ব্রিটেন** — যুক্তরাষ্ট্র ব্রিটেনের কাছ থেকেই স্বাধীনতা অর্জন করে; ব্রিটেন মূর্তিটি দেয়নি।
+   - **(c) জার্মানি** ও **(d) রাশিয়া** — মূর্তিটির সঙ্গে এদের কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Gift from | France |
-   | Sculptor | Frédéric Auguste Bartholdi |
-   | Inner framework | Gustave Eiffel |
-   | Dedicated | 28 October 1886 |
-   | Location | Liberty Island, New York Harbor |
-   | UNESCO World Heritage Site | 1984 |
+   | উপহারদাতা | ফ্রান্স |
+   | ভাস্কর | ফ্রেদেরিক অগুস্ত বার্তোলদি |
+   | ভেতরের কাঠামো | গুস্তাভ আইফেল |
+   | উৎসর্গ | ২৮ অক্টোবর ১৮৮৬ |
+   | অবস্থান | লিবার্টি আইল্যান্ড, নিউইয়র্ক বন্দর |
+   | ইউনেস্কো বিশ্ব ঐতিহ্য | ১৯৮৪ |
 
    </blockquote>
    </details>
@@ -10984,16 +10984,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) August 30.** The International Day of the Victims of Enforced Disappearances is observed every year on 30 August.
+   **সঠিক উত্তর: (b) ৩০ আগস্ট।** গুমের শিকার ব্যক্তিদের আন্তর্জাতিক দিবস পালিত হয় প্রতি বছর ৩০ আগস্ট।
 
-   An *enforced disappearance* happens when state agents (or people acting with state support) arrest or take away a person and then refuse to say where the person is. The family is left with no information. The UN day draws attention to these victims and their families. The idea came from FEDEFAM, a Latin American federation of families of the disappeared.
+   *গুম* তখন ঘটে, যখন রাষ্ট্রীয় সংস্থার লোকজন (বা রাষ্ট্রীয় সমর্থনে কাজ করা ব্যক্তিরা) কাউকে গ্রেপ্তার বা তুলে নিয়ে যায় এবং এরপর সেই ব্যক্তি কোথায় আছেন তা জানাতে অস্বীকার করে। পরিবার কোনো তথ্যই পায় না। জাতিসংঘের এই দিবসটি এসব ভুক্তভোগী ও তাঁদের পরিবারের প্রতি দৃষ্টি আকর্ষণ করে। ভাবনাটি এসেছে ফেদেফাম (FEDEFAM) থেকে, যা গুম হওয়া ব্যক্তিদের পরিবারগুলোর একটি লাতিন আমেরিকান ফেডারেশন।
 
-   - **(a) August 15**, **(c) September 15** and **(d) September 30** — wrong dates; the UN observes this day only on 30 August.
+   - **(a) ১৫ আগস্ট**, **(c) ১৫ সেপ্টেম্বর** ও **(d) ৩০ সেপ্টেম্বর** — ভুল তারিখ; জাতিসংঘ দিবসটি কেবল ৩০ আগস্টই পালন করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Victims of Enforced Disappearances Day: **30 August**.
-   - The UN General Assembly's 1992 Declaration on the Protection of all Persons from Enforced Disappearance is the key early UN document on this issue.
+   - গুমের শিকার ব্যক্তিদের দিবস: **৩০ আগস্ট**।
+   - এ বিষয়ে জাতিসংঘের শুরুর দিকের প্রধান দলিল হলো সাধারণ পরিষদের ১৯৯২ সালের ‘গুম থেকে সব ব্যক্তির সুরক্ষাবিষয়ক ঘোষণাপত্র’।
 
    </blockquote>
    </details>
@@ -11010,20 +11010,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Afghanistan, Iran and Pakistan.** The *Golden Crescent* is the region where these three countries meet, one of Asia's two big areas of illegal opium production.
+   **সঠিক উত্তর: (a) আফগানিস্তান, ইরান ও পাকিস্তান।** *গোল্ডেন ক্রিসেন্ট* হলো এই তিন দেশের মিলনস্থলের অঞ্চল, যা এশিয়ার দুটি বড় অবৈধ আফিম উৎপাদন এলাকার একটি।
 
-   *Opium* is a drug made from the poppy plant, and much of it is turned into heroin. The Golden Crescent covers the mountain areas of Afghanistan and Pakistan and reaches into eastern Iran. Afghanistan alone has produced over 90% of the world's illegal opium in recent years. The region is called a "crescent" because of its curved shape on the map.
+   *আফিম* হলো পপি গাছ থেকে তৈরি মাদক, আর এর বড় অংশ হেরোইনে রূপান্তরিত হয়। গোল্ডেন ক্রিসেন্ট বিস্তৃত আফগানিস্তান ও পাকিস্তানের পার্বত্য এলাকা জুড়ে এবং পূর্ব ইরান পর্যন্ত পৌঁছেছে। সাম্প্রতিক বছরগুলোতে একা আফগানিস্তানই বিশ্বের অবৈধ আফিমের ৯০%-এরও বেশি উৎপাদন করেছে। মানচিত্রে বাঁকা আকৃতির কারণে অঞ্চলটিকে “ক্রিসেন্ট” (অর্ধচন্দ্র) বলা হয়।
 
-   - **(b) Afghanistan, India and Pakistan** — India is not part of it; Iran is.
-   - **(c) Iraq, Lebanon and Syria** — Middle East countries, not an opium belt (this is closer to the "Fertile Crescent" idea).
-   - **(d) Thailand, Laos and Myanmar** — this is the **Golden Triangle**, the other big opium region, in South-East Asia.
+   - **(b) আফগানিস্তান, ভারত ও পাকিস্তান** — ভারত এর অংশ নয়; ইরান অংশ।
+   - **(c) ইরাক, লেবানন ও সিরিয়া** — মধ্যপ্রাচ্যের দেশ, আফিম বলয় নয় (এটি বরং “ফার্টাইল ক্রিসেন্ট” ধারণার কাছাকাছি)।
+   - **(d) থাইল্যান্ড, লাওস ও মিয়ানমার** — এটি **গোল্ডেন ট্রায়াঙ্গেল**, দক্ষিণ-পূর্ব এশিয়ার অন্য বড় আফিম অঞ্চল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Name | Countries | Known for |
+   | নাম | দেশ | যে কারণে পরিচিত |
    |---|---|---|
-   | Golden Crescent | Afghanistan, Iran, Pakistan | opium / heroin |
-   | Golden Triangle | Myanmar, Laos, Thailand | opium / heroin |
+   | গোল্ডেন ক্রিসেন্ট | আফগানিস্তান, ইরান, পাকিস্তান | আফিম / হেরোইন |
+   | গোল্ডেন ট্রায়াঙ্গেল | মিয়ানমার, লাওস, থাইল্যান্ড | আফিম / হেরোইন |
 
    </blockquote>
    </details>
@@ -11040,19 +11040,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Tenzin Lekphell (Bhutan).** At the time of this exam (October 2021), the BIMSTEC Secretary General was Tenzin Lekphell of Bhutan. He took office on 6 November 2020.
+   **সঠিক উত্তর: (d) তেনজিন লেকফেল (ভুটান)।** এই পরীক্ষার সময় (অক্টোবর ২০২১) বিমসটেকের মহাসচিব ছিলেন ভুটানের তেনজিন লেকফেল। তিনি দায়িত্ব নেন ২০২০ সালের ৬ নভেম্বর।
 
-   *BIMSTEC* is the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation. It is a regional group of countries around the Bay of Bengal, and its permanent secretariat is in Dhaka. The Secretary General is the head of that secretariat. Tenzin Lekphell was the third Secretary General. He came after M. Shahidul Islam of Bangladesh, and his term ran from November 2020 to November 2023. So for exams after late 2023 the answer would be a different person.
+   *বিমসটেক* হলো বে অব বেঙ্গল ইনিশিয়েটিভ ফর মাল্টি-সেক্টরাল টেকনিক্যাল অ্যান্ড ইকোনমিক কোঅপারেশন। এটি বঙ্গোপসাগরঘেঁষা দেশগুলোর একটি আঞ্চলিক জোট, আর এর স্থায়ী সচিবালয় ঢাকায়। মহাসচিব সেই সচিবালয়ের প্রধান। তেনজিন লেকফেল ছিলেন তৃতীয় মহাসচিব। তিনি আসেন বাংলাদেশের এম. শহীদুল ইসলামের পরে, আর তাঁর মেয়াদ ছিল ২০২০ সালের নভেম্বর থেকে ২০২৩ সালের নভেম্বর পর্যন্ত। তাই ২০২৩ সালের শেষের পরের পরীক্ষায় উত্তর অন্য কেউ হবে।
 
-   - **(a) Saroj Chavanaviraj (Thailand)** — not the Secretary General in 2021.
-   - **(b) Sumith Nakandala (Sri Lanka)** — an earlier Secretary General (the first one), not the one in 2021.
-   - **(c) M. Shahidul Islam (Bangladesh)** — the second Secretary General, Lekphell's predecessor.
+   - **(a) সরোজ চাবনাভিরাজ (থাইল্যান্ড)** — ২০২১ সালে মহাসচিব ছিলেন না।
+   - **(b) সুমিত নাকান্দালা (শ্রীলঙ্কা)** — আগের একজন মহাসচিব (প্রথমজন), ২০২১ সালের নন।
+   - **(c) এম. শহীদুল ইসলাম (বাংলাদেশ)** — দ্বিতীয় মহাসচিব, লেকফেলের পূর্বসূরি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - BIMSTEC Secretariat: Dhaka, Bangladesh.
-   - Tenzin Lekphell (Bhutan): third Secretary General, 6 Nov 2020 – 6 Nov 2023.
-   - He followed M. Shahidul Islam of Bangladesh.
+   - বিমসটেক সচিবালয়: ঢাকা, বাংলাদেশ।
+   - তেনজিন লেকফেল (ভুটান): তৃতীয় মহাসচিব, ৬ নভেম্বর ২০২০ – ৬ নভেম্বর ২০২৩।
+   - তিনি আসেন বাংলাদেশের এম. শহীদুল ইসলামের পরে।
 
    </blockquote>
    </details>
