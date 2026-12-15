@@ -1100,23 +1100,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 13th.** The general election held on **12 February 2026** was Bangladesh's **13th** parliamentary (Jatiya Sangsad) election.
+   **সঠিক উত্তর: (c) ১৩তম।** **২০২৬ সালের ১২ ফেব্রুয়ারি** অনুষ্ঠিত সাধারণ নির্বাচনটি ছিল বাংলাদেশের **১৩তম** জাতীয় সংসদ নির্বাচন।
 
-   A **general election** is the national vote that chooses members for all 300 elected seats of Parliament. The 12th election was held in January 2024. After the July–August 2024 uprising, an interim government led by Chief Adviser Muhammad Yunus ran the country until the 13th election. In that election the **BNP** (Bangladesh Nationalist Party) won 209 of the 300 seats, and **Tarique Rahman** became Prime Minister. A referendum on the **July Charter** (a reform charter) was held on the same day.
+   **সাধারণ নির্বাচন** হলো সেই জাতীয় ভোট, যেখানে সংসদের ৩০০টি নির্বাচিত আসনের সব সদস্য বেছে নেওয়া হয়। ১২তম নির্বাচন হয়েছিল ২০২৪ সালের জানুয়ারিতে। ২০২৪ সালের জুলাই–আগস্টের গণঅভ্যুত্থানের পর প্রধান উপদেষ্টা মুহাম্মদ ইউনূসের নেতৃত্বাধীন অন্তর্বর্তী সরকার ১৩তম নির্বাচন পর্যন্ত দেশ পরিচালনা করে। সেই নির্বাচনে **বিএনপি** (বাংলাদেশ জাতীয়তাবাদী দল) ৩০০ আসনের মধ্যে ২০৯টিতে জয়ী হয়, আর **তারেক রহমান** প্রধানমন্ত্রী হন। একই দিনে **জুলাই সনদ** (একটি সংস্কার সনদ) নিয়ে গণভোটও অনুষ্ঠিত হয়।
 
-   **Why the other options are wrong:**
-   - (a) 11th — held on 30 December 2018.
-   - (b) 12th — held on 7 January 2024.
-   - (d) 14th — has not been held yet.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ১১তম — অনুষ্ঠিত ৩০ ডিসেম্বর ২০১৮।
+   - (b) ১২তম — অনুষ্ঠিত ৭ জানুয়ারি ২০২৪।
+   - (d) ১৪তম — এখনো অনুষ্ঠিত হয়নি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Election | Date |
+   | নির্বাচন | তারিখ |
    |---|---|
-   | 1st | 7 March 1973 |
-   | 11th | 30 December 2018 |
-   | 12th | 7 January 2024 |
-   | 13th | 12 February 2026 (with July Charter referendum) |
+   | ১ম | ৭ মার্চ ১৯৭৩ |
+   | ১১তম | ৩০ ডিসেম্বর ২০১৮ |
+   | ১২তম | ৭ জানুয়ারি ২০২৪ |
+   | ১৩তম | ১২ ফেব্রুয়ারি ২০২৬ (জুলাই সনদ গণভোটসহ) |
 
    </blockquote>
    </details>
@@ -1133,18 +1133,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the printed options.** "Iritom" (more often spelt **Iratom**, as in **Iratom-24**) is a **high-yielding rice variety**, not a musical instrument, coin, dance or festival.
+   **সঠিক উত্তর: মুদ্রিত অপশনগুলোর কোনোটিই নয়।** ‘ইরিটম’ (অধিকতর প্রচলিত বানান **ইরাটম**, যেমন **ইরাটম-২৪**) একটি **উচ্চফলনশীল ধানের জাত**, কোনো বাদ্যযন্ত্র, মুদ্রা, নৃত্য বা উৎসব নয়।
 
-   Iratom-24 is a rice variety made by Bangladesh's nuclear agriculture scientists, at the institute known today as **BINA** (Bangladesh Institute of Nuclear Agriculture). It came from **mutation breeding**: rice seeds are exposed to radiation, which causes small random changes in genes called **mutations**, and the plants with useful new traits are picked and grown on. An FAO document lists Iratom-24 among Bangladesh's mutant crop varieties, next to Binasail and Binadhan-6, and a research paper describes it as an Aus-season rice variety developed by BINA. The word "atom" inside the name is a reminder of this nuclear method.
+   ইরাটম-২৪ বাংলাদেশের পরমাণু কৃষিবিজ্ঞানীদের উদ্ভাবিত ধানের জাত, যে প্রতিষ্ঠানটি আজ পরিচিত **বিনা** (বাংলাদেশ পরমাণু কৃষি গবেষণা ইনস্টিটিউট) নামে। এটি এসেছে **মিউটেশন ব্রিডিং** থেকে: ধানের বীজকে তেজস্ক্রিয় বিকিরণে রাখা হয়, যা জিনে ছোট ছোট আকস্মিক পরিবর্তন ঘটায়, যাকে বলে **মিউটেশন**, আর যেসব গাছে কাজে লাগার মতো নতুন বৈশিষ্ট্য আসে সেগুলো বেছে নিয়ে চাষ করা হয়। এফএও-র একটি নথিতে বিনাশাইল ও বিনাধান-৬-এর পাশে বাংলাদেশের মিউট্যান্ট ফসলের জাতগুলোর তালিকায় ইরাটম-২৪ আছে, আর একটি গবেষণাপত্রে একে বর্ণনা করা হয়েছে বিনার উদ্ভাবিত আউশ মৌসুমের ধানের জাত হিসেবে। নামের ভেতরের ‘অ্যাটম’ শব্দটিই এই পারমাণবিক পদ্ধতির স্মারক।
 
-   **Why the printed options are wrong:**
-   - (ক) a musical instrument — no instrument of this name was found; the old key seems to be a guess.
-   - (খ) an ancient coin, (গ) a dance form, (ঘ) a folk festival — none matches.
+   **মুদ্রিত অপশনগুলো কেন ভুল:**
+   - (ক) একটি বাদ্যযন্ত্র — এই নামে কোনো বাদ্যযন্ত্র পাওয়া যায়নি; পুরোনো উত্তরটি অনুমাননির্ভর বলে মনে হয়।
+   - (খ) প্রাচীন মুদ্রা, (গ) নৃত্যরীতি, (ঘ) লোকউৎসব — কোনোটিই মেলে না।
 
-   **Remember for the exam:**
-   - BINA: Mymensingh; develops crops by nuclear (radiation) methods — "Binadhan" series (e.g. Binadhan-7, Binadhan-17).
-   - BRRI (Bangladesh Rice Research Institute, Gazipur) develops the "BRRI dhan" series.
-   - Iratom-24: a BINA mutant rice variety (made by radiation-induced mutation).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বিনা: ময়মনসিংহ; পারমাণবিক (বিকিরণ) পদ্ধতিতে ফসলের জাত উদ্ভাবন করে — ‘বিনাধান’ সিরিজ (যেমন বিনাধান-৭, বিনাধান-১৭)।
+   - ব্রি (বাংলাদেশ ধান গবেষণা ইনস্টিটিউট, গাজীপুর) উদ্ভাবন করে ‘ব্রি ধান’ সিরিজ।
+   - ইরাটম-২৪: বিনার উদ্ভাবিত মিউট্যান্ট ধানের জাত (বিকিরণজনিত মিউটেশনের মাধ্যমে উদ্ভাবিত)।
 
    </blockquote>
    </details>
@@ -1161,23 +1161,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) AB Bank Limited.** AB Bank, first named **Arab Bangladesh Bank Limited**, was the **first private commercial bank** of Bangladesh. It was incorporated on 31 December 1981 and started business on 12 April 1982.
+   **সঠিক উত্তর: (d) এবি ব্যাংক লিমিটেড।** প্রথমে **আরব বাংলাদেশ ব্যাংক লিমিটেড** নামে পরিচিত এবি ব্যাংকই ছিল বাংলাদেশের **প্রথম বেসরকারি বাণিজ্যিক ব্যাংক**। এটি নিবন্ধিত হয় ১৯৮১ সালের ৩১ ডিসেম্বর এবং কার্যক্রম শুরু করে ১৯৮২ সালের ১২ এপ্রিল।
 
-   After independence all banks were nationalised (taken over by the government). In the early 1980s the government allowed private banks again. AB Bank was set up as a joint venture of Bangladeshi and Abu Dhabi investors, and it was the first to open. It changed its name to AB Bank in 2007.
+   স্বাধীনতার পর সব ব্যাংক জাতীয়করণ করা হয় (সরকারের নিয়ন্ত্রণে নেওয়া হয়)। আশির দশকের শুরুতে সরকার আবার বেসরকারি ব্যাংকের অনুমতি দেয়। এবি ব্যাংক প্রতিষ্ঠিত হয় বাংলাদেশি ও আবুধাবির বিনিয়োগকারীদের যৌথ উদ্যোগে, আর এটিই প্রথম চালু হয়। ২০০৭ সালে এর নাম বদলে রাখা হয় এবি ব্যাংক।
 
-   **Why the other options are wrong:**
-   - (a) National Bank Limited — started in 1983, after AB Bank.
-   - (b) The City Bank Limited — also started in 1983.
-   - (c) Islami Bank Bangladesh Limited — started in 1983; it is the first **Islamic** bank of Bangladesh.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ন্যাশনাল ব্যাংক লিমিটেড — যাত্রা শুরু ১৯৮৩ সালে, এবি ব্যাংকের পরে।
+   - (b) দ্য সিটি ব্যাংক লিমিটেড — এটিও শুরু হয় ১৯৮৩ সালে।
+   - (c) ইসলামী ব্যাংক বাংলাদেশ লিমিটেড — শুরু ১৯৮৩ সালে; এটি বাংলাদেশের প্রথম **ইসলামি** ব্যাংক।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | "First" bank | Name |
+   | ‘প্রথম’ ব্যাংক | নাম |
    |---|---|
-   | First private commercial bank | AB Bank (1982) |
-   | First Islamic bank | Islami Bank Bangladesh (1983) |
-   | Largest state-owned commercial bank | Sonali Bank |
-   | Central bank | Bangladesh Bank (1971/1972) |
+   | প্রথম বেসরকারি বাণিজ্যিক ব্যাংক | এবি ব্যাংক (১৯৮২) |
+   | প্রথম ইসলামি ব্যাংক | ইসলামী ব্যাংক বাংলাদেশ (১৯৮৩) |
+   | বৃহত্তম রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক | সোনালী ব্যাংক |
+   | কেন্দ্রীয় ব্যাংক | বাংলাদেশ ব্যাংক (১৯৭১/১৯৭২) |
 
    </blockquote>
    </details>
@@ -1194,23 +1194,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) July to June.** The fiscal year of Bangladesh runs from **1 July to 30 June** of the next year.
+   **সঠিক উত্তর: (c) জুলাই থেকে জুন।** বাংলাদেশের অর্থবছর চলে **১ জুলাই থেকে পরের বছরের ৩০ জুন** পর্যন্ত।
 
-   A **fiscal year** (financial year) is the 12-month period a government uses for its budget: how much it plans to earn and spend. Because the year starts on 1 July, the Finance Minister presents the national **budget** in Parliament in **June**, and it must be passed before 30 June. For example, the FY 2026-27 budget was placed on 11 June 2026 and passed on 30 June 2026, taking effect on 1 July 2026.
+   **অর্থবছর** হলো সরকারের বাজেটের জন্য ব্যবহৃত ১২ মাসের সময়কাল: কত আয় ও কত ব্যয়ের পরিকল্পনা তা ধরা হয় এই সময়ের হিসাবে। বছর শুরু হয় ১ জুলাই, তাই অর্থমন্ত্রী জাতীয় **বাজেট** সংসদে উত্থাপন করেন **জুন** মাসে, আর তা ৩০ জুনের আগেই পাস করতে হয়। উদাহরণস্বরূপ, ২০২৬-২৭ অর্থবছরের বাজেট উত্থাপন করা হয় ২০২৬ সালের ১১ জুন এবং পাস হয় ৩০ জুন ২০২৬, কার্যকর হয় ১ জুলাই ২০২৬ থেকে।
 
-   **Why the other options are wrong:**
-   - (a) January to December — this is the calendar year, used as the fiscal year by countries such as China, not Bangladesh.
-   - (b) April to March — used by India, the UK (for tax) and Japan.
-   - (d) October to September — used by the United States federal government.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) জানুয়ারি থেকে ডিসেম্বর — এটি পঞ্জিকাবর্ষ, যা চীনের মতো দেশ অর্থবছর হিসেবে ব্যবহার করে, বাংলাদেশ নয়।
+   - (b) এপ্রিল থেকে মার্চ — ব্যবহার করে ভারত, যুক্তরাজ্য (করের জন্য) ও জাপান।
+   - (d) অক্টোবর থেকে সেপ্টেম্বর — ব্যবহার করে যুক্তরাষ্ট্রের কেন্দ্রীয় সরকার।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Country | Fiscal year |
+   | দেশ | অর্থবছর |
    |---|---|
-   | Bangladesh, Pakistan, Australia | 1 July – 30 June |
-   | India, Japan | 1 April – 31 March |
-   | USA | 1 October – 30 September |
-   | China | 1 January – 31 December |
+   | বাংলাদেশ, পাকিস্তান, অস্ট্রেলিয়া | ১ জুলাই – ৩০ জুন |
+   | ভারত, জাপান | ১ এপ্রিল – ৩১ মার্চ |
+   | যুক্তরাষ্ট্র | ১ অক্টোবর – ৩০ সেপ্টেম্বর |
+   | চীন | ১ জানুয়ারি – ৩১ ডিসেম্বর |
 
    </blockquote>
    </details>
@@ -1227,20 +1227,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Bangladesh Bank.** Bangladesh Bank is the central bank, and by law it is the body that runs the clearing house for all scheduled banks.
+   **সঠিক উত্তর: (c) বাংলাদেশ ব্যাংক।** বাংলাদেশ ব্যাংক কেন্দ্রীয় ব্যাংক, আর আইন অনুযায়ী সব তফসিলি ব্যাংকের জন্য ক্লিয়ারিং হাউস পরিচালনা করে এটিই।
 
-   A *clearing house* is a place (today, a computer system) where banks swap cheques and payment orders drawn on each other and settle only the net amount. A *scheduled bank* is a bank listed in the Bangladesh Bank Order, 1972 and supervised by Bangladesh Bank. Since 2010 the clearing is automated through **BACH** (Bangladesh Automated Clearing House), which Bangladesh Bank operates. This "banker to the banks" role is one of the classic jobs of any central bank.
+   *ক্লিয়ারিং হাউস* হলো এমন একটি জায়গা (আজকের দিনে একটি কম্পিউটার ব্যবস্থা), যেখানে ব্যাংকগুলো পরস্পরের ওপর ইস্যু করা চেক ও পেমেন্ট অর্ডার বিনিময় করে এবং কেবল নিট অঙ্কটুকু নিষ্পত্তি করে। *তফসিলি ব্যাংক* হলো সেই ব্যাংক, যা বাংলাদেশ ব্যাংক অর্ডার, ১৯৭২-এর তফসিলভুক্ত এবং বাংলাদেশ ব্যাংকের তদারকিতে চলে। ২০১০ সাল থেকে ক্লিয়ারিং স্বয়ংক্রিয় হয়েছে **ব্যাক (BACH, বাংলাদেশ অটোমেটেড ক্লিয়ারিং হাউস)**-এর মাধ্যমে, যা পরিচালনা করে বাংলাদেশ ব্যাংক। ‘ব্যাংকগুলোর ব্যাংকার’ হিসেবে এই ভূমিকা যেকোনো কেন্দ্রীয় ব্যাংকেরই চিরায়ত কাজগুলোর একটি।
 
-   Why the other options are wrong:
-   - **Sonali Bank** is the largest state-owned commercial bank. It acts as an agent of Bangladesh Bank in places with no Bangladesh Bank office, but it does not own the national clearing system.
-   - **Ministry of Finance** makes fiscal policy (budget, taxes); it does not settle bank payments.
-   - **Agrani Bank** is another state-owned commercial bank.
+   বাকি অপশনগুলো কেন ভুল:
+   - **সোনালী ব্যাংক** বৃহত্তম রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক। যেসব জায়গায় বাংলাদেশ ব্যাংকের কার্যালয় নেই সেখানে এটি বাংলাদেশ ব্যাংকের প্রতিনিধি হিসেবে কাজ করে, তবে জাতীয় ক্লিয়ারিং ব্যবস্থার মালিক এটি নয়।
+   - **অর্থ মন্ত্রণালয়** রাজস্বনীতি (বাজেট, কর) প্রণয়ন করে; ব্যাংকের লেনদেন নিষ্পত্তি করে না।
+   - **অগ্রণী ব্যাংক** আরেকটি রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক।
 
-   **Remember for the exam**
-   - BACH has two parts: **BACPS** (Bangladesh Automated Cheque Processing System, started 7 October 2010) and **BEFTN** (Bangladesh Electronic Funds Transfer Network).
-   - **RTGS** (Real Time Gross Settlement, 2015) and **NPSB** (National Payment Switch Bangladesh) are also run by Bangladesh Bank.
-   - Central bank functions: note issue, banker to the government, banker to banks, lender of last resort, controller of credit, custodian of foreign exchange reserves.
-   - Bangladesh Bank was set up under the Bangladesh Bank Order, 1972 (effective from 16 December 1971).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - BACH-এর দুটি অংশ: **BACPS** (বাংলাদেশ অটোমেটেড চেক প্রসেসিং সিস্টেম, শুরু ৭ অক্টোবর ২০১০) ও **BEFTN** (বাংলাদেশ ইলেকট্রনিক ফান্ডস ট্রান্সফার নেটওয়ার্ক)।
+   - **RTGS** (রিয়েল টাইম গ্রস সেটেলমেন্ট, ২০১৫) ও **NPSB** (ন্যাশনাল পেমেন্ট সুইচ বাংলাদেশ)-ও পরিচালনা করে বাংলাদেশ ব্যাংক।
+   - কেন্দ্রীয় ব্যাংকের কাজ: নোট ইস্যু, সরকারের ব্যাংকার, ব্যাংকগুলোর ব্যাংকার, সর্বশেষ ঋণদাতা, ঋণনিয়ন্ত্রক, বৈদেশিক মুদ্রার রিজার্ভের রক্ষক।
+   - বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় বাংলাদেশ ব্যাংক অর্ডার, ১৯৭২ অনুযায়ী (কার্যকর ১৬ ডিসেম্বর ১৯৭১ থেকে)।
 
    </blockquote>
    </details>
@@ -1257,19 +1257,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Saint Martin's.** St. Martin's Island in the Bay of Bengal is the only coral island of Bangladesh.
+   **সঠিক উত্তর: (b) সেন্ট মার্টিন্স।** বঙ্গোপসাগরের সেন্ট মার্টিন্স দ্বীপই বাংলাদেশের একমাত্র প্রবাল দ্বীপ।
 
-   A *coral island* is an island built up over time from the skeletons of tiny sea animals called corals. St. Martin's lies about 9 km south of the tip of the Cox's Bazar–Teknaf peninsula, near the mouth of the Naf river, and forms the southernmost part of Bangladesh. Its area is only a few square kilometres. Local people call it **Narikel Jinjira** ("coconut island"), and it falls under Teknaf upazila of Cox's Bazar district.
+   *প্রবাল দ্বীপ* হলো এমন দ্বীপ, যা দীর্ঘ সময় ধরে গড়ে উঠেছে প্রবাল নামের ক্ষুদ্র সামুদ্রিক প্রাণীদের কঙ্কাল জমে। সেন্ট মার্টিন্স অবস্থিত কক্সবাজার–টেকনাফ উপদ্বীপের শেষপ্রান্ত থেকে প্রায় ৯ কিলোমিটার দক্ষিণে, নাফ নদীর মোহনার কাছে, আর এটিই বাংলাদেশের দক্ষিণতম অংশ। এর আয়তন মাত্র কয়েক বর্গকিলোমিটার। স্থানীয় মানুষ একে বলেন **নারিকেল জিঞ্জিরা**, আর এটি পড়েছে কক্সবাজার জেলার টেকনাফ উপজেলায়।
 
-   Why the other options are wrong:
-   - **Maheshkhali** is the only *hilly* island of Bangladesh (Cox's Bazar).
-   - **Kutubdia** is an island in Cox's Bazar known for its lighthouse and wind power project.
-   - **Nijhum Dwip** is in Hatiya, Noakhali, known for its deer.
+   বাকি অপশনগুলো কেন ভুল:
+   - **মহেশখালী** বাংলাদেশের একমাত্র *পাহাড়ি* দ্বীপ (কক্সবাজার)।
+   - **কুতুবদিয়া** কক্সবাজারের একটি দ্বীপ, পরিচিত বাতিঘর ও বায়ুবিদ্যুৎ প্রকল্পের জন্য।
+   - **নিঝুম দ্বীপ** নোয়াখালীর হাতিয়ায়, পরিচিত হরিণের জন্য।
 
-   **Remember for the exam**
-   - Southernmost point of Bangladesh: **Chhera Dwip**, a tiny islet just south of St. Martin's.
-   - Largest island: **Bhola**. Only hilly island: **Maheshkhali**. Only coral island: **St. Martin's**.
-   - St. Martin's is part of Teknaf upazila; it was declared an Ecologically Critical Area in 1999 and a Marine Protected Area in 2022.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলাদেশের দক্ষিণতম বিন্দু: **ছেঁড়া দ্বীপ**, সেন্ট মার্টিন্সের ঠিক দক্ষিণে ছোট্ট এক দ্বীপাংশ।
+   - বৃহত্তম দ্বীপ: **ভোলা**। একমাত্র পাহাড়ি দ্বীপ: **মহেশখালী**। একমাত্র প্রবাল দ্বীপ: **সেন্ট মার্টিন্স**।
+   - সেন্ট মার্টিন্স টেকনাফ উপজেলার অংশ; ১৯৯৯ সালে একে প্রতিবেশগত সংকটাপন্ন এলাকা এবং ২০২২ সালে সামুদ্রিক সংরক্ষিত এলাকা ঘোষণা করা হয়।
 
    </blockquote>
    </details>
