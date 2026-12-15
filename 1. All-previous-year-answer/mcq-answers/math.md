@@ -974,29 +974,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ৩.** If the number is x, then x + 17 = 60 × (1/x). This gives x² + 17x − 60 = 0, i.e. (x + 20)(x − 3) = 0. The positive root is x = 3.
+   **সঠিক উত্তর: (ক) ৩।** সংখ্যাটি x হলে x + ১৭ = ৬০ × (১/x)। এ থেকে পাই x² + 17x − 60 = 0, অর্থাৎ (x + 20)(x − 3) = 0। ধনাত্মক মূল x = ৩।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: The *reciprocal* of x is 1/x. "60 times the reciprocal" is 60/x.
-   - Step 2: x + 17 = 60/x. Multiply both sides by x: x² + 17x = 60.
-   - Step 3: x² + 17x − 60 = 0.
-   - Step 4: Find two numbers whose product is −60 and sum is 17: they are 20 and −3. So (x + 20)(x − 3) = 0.
-   - Step 5: x = −20 or x = 3. The number must be positive, so x = **3**.
-   - Check: 3 + 17 = 20 and 60 × (1/3) = 20. Correct.
+   - ধাপ ১: x-এর *বিপরীত সংখ্যা* হলো ১/x। “বিপরীত সংখ্যার ৬০ গুণ” মানে ৬০/x।
+   - ধাপ ২: x + ১৭ = ৬০/x। উভয় পক্ষকে x দিয়ে গুণ করুন: x² + 17x = 60।
+   - ধাপ ৩: x² + 17x − 60 = 0।
+   - ধাপ ৪: এমন দুটি সংখ্যা বের করুন যাদের গুণফল −৬০ ও যোগফল ১৭: সেগুলো ২০ ও −৩। তাই (x + 20)(x − 3) = 0।
+   - ধাপ ৫: x = −২০ অথবা x = ৩। সংখ্যাটি ধনাত্মক হতে হবে, তাই x = **৩**।
+   - যাচাই: ৩ + ১৭ = ২০ এবং ৬০ × (১/৩) = ২০। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) ১০: 10 + 17 = 27, but 60/10 = 6.
-   - (গ) ১৭: 17 + 17 = 34, but 60/17 ≈ 3.5.
-   - (ঘ) ২০: 20 is the size of the rejected root (−20); 20 + 17 = 37, but 60/20 = 3.
+   - (খ) ১০: ১০ + ১৭ = ২৭, অথচ ৬০/১০ = ৬।
+   - (গ) ১৭: ১৭ + ১৭ = ৩৪, অথচ ৬০/১৭ ≈ ৩.৫।
+   - (ঘ) ২০: ২০ হলো বাতিল মূলের (−২০) মান; ২০ + ১৭ = ৩৭, অথচ ৬০/২০ = ৩।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Reciprocal of x = 1/x; reciprocal of a/b = b/a.
-   - To factor x² + bx + c, find two numbers with product c and sum b.
-   - Always reject a root that breaks the condition ("positive", "natural", "age").
-   - MCQ shortcut: put each option into the equation; the first one that balances is the answer.
+   - x-এর বিপরীত সংখ্যা = ১/x; a/b-এর বিপরীত সংখ্যা = b/a।
+   - x² + bx + c উৎপাদকে বিশ্লেষণ করতে এমন দুটি সংখ্যা খুঁজুন, যাদের গুণফল c ও যোগফল b।
+   - শর্ত ভাঙে এমন মূল (“ধনাত্মক”, “স্বাভাবিক”, “বয়স”) সবসময় বাদ দিন।
+   - বহুনির্বাচনির কৌশল: প্রতিটি অপশন সমীকরণে বসান; প্রথম যেটি মিলে যায়, সেটিই উত্তর।
 
    </blockquote>
    </details>
@@ -1013,34 +1013,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 302.** Let sixes = s, so fours = 2s. All 120 balls are used: 2s + s + 22 + 38 = 120, so s = 20 and fours = 40. Runs = 4 × 40 + 6 × 20 + 22 = 302.
+   **সঠিক উত্তর: (d) ৩০২।** ধরুন ছক্কা = s, তাহলে চার = 2s। মোট ১২০টি বলই ব্যবহৃত হয়েছে: 2s + s + ২২ + ৩৮ = ১২০, তাই s = ২০ এবং চার = ৪০। রান = ৪ × ৪০ + ৬ × ২০ + ২২ = ৩০২।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: A T-20 innings has 20 overs × 6 balls = **120 balls**.
-   - Step 2: "Boundary" here means a four; "over boundary" means a six (the ball goes over the rope). Let sixes = s, then fours = 2s.
-   - Step 3: Each ball gives one of: a four, a six, a single, or nothing (a *dot ball*). No twos or threes.
-   - Step 4: Count the balls: 2s + s + 22 + 38 = 120 → 3s + 60 = 120 → s = 20.
-   - Step 5: Fours = 40, sixes = 20.
-   - Step 6: Runs = 40 × 4 + 20 × 6 + 22 × 1 = 160 + 120 + 22 = **302**.
+   - ধাপ ১: টি-টোয়েন্টি ইনিংসে ২০ ওভার × ৬ বল = **১২০টি বল**।
+   - ধাপ ২: এখানে “বাউন্ডারি” মানে চার; “ওভার বাউন্ডারি” মানে ছক্কা (বল দড়ির উপর দিয়ে যায়)। ধরুন ছক্কা = s, তাহলে চার = 2s।
+   - ধাপ ৩: প্রতিটি বলে হয় একটি চার, ছক্কা, এক রান, নয়তো কিছুই নয় (*ডট বল*)। কোনো দুই বা তিন রান নেই।
+   - ধাপ ৪: বল গুনুন: 2s + s + ২২ + ৩৮ = ১২০ → 3s + ৬০ = ১২০ → s = ২০।
+   - ধাপ ৫: চার = ৪০, ছক্কা = ২০।
+   - ধাপ ৬: রান = ৪০ × ৪ + ২০ × ৬ + ২২ × ১ = ১৬০ + ১২০ + ২২ = **৩০২**।
 
-   We assume no extras (wides, no-balls) and that the full 20 overs were played, as the question intends.
+   প্রশ্নের অভিপ্রায় অনুযায়ী আমরা ধরে নিচ্ছি কোনো অতিরিক্ত রান (ওয়াইড, নো-বল) নেই এবং পুরো ২০ ওভারই খেলা হয়েছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 124, (b) 144, (c) 150: these come from counting only some of the scoring shots, or from forgetting that the 120 balls fix the number of boundaries.
+   - (a) ১২৪, (b) ১৪৪, (c) ১৫০: এগুলো আসে কেবল কিছু রান-শট গুনলে, কিংবা ১২০টি বলই যে বাউন্ডারির সংখ্যা নির্ধারণ করে দেয় তা ভুলে গেলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Format | Overs | Balls per innings |
+   | সংস্করণ | ওভার | ইনিংসে বল |
    |---|---|---|
-   | T-20 | 20 | 120 |
-   | ODI | 50 | 300 |
-   | The Hundred | — | 100 |
+   | টি-টোয়েন্টি | ২০ | ১২০ |
+   | ওয়ানডে | ৫০ | ৩০০ |
+   | দ্য হানড্রেড | — | ১০০ |
 
-   - Ball equation: fours + sixes + singles + twos + threes + dot balls = total balls.
-   - Run equation: 4 × fours + 6 × sixes + 1 × singles + 2 × twos + 3 × threes = total runs.
-   - Build the ball equation first; it gives the unknown count.
+   - বলের সমীকরণ: চার + ছক্কা + এক রান + দুই রান + তিন রান + ডট বল = মোট বল।
+   - রানের সমীকরণ: ৪ × চার + ৬ × ছক্কা + ১ × এক রান + ২ × দুই রান + ৩ × তিন রান = মোট রান।
+   - আগে বলের সমীকরণটি সাজান; সেটিই অজানা সংখ্যাটি দেয়।
 
    </blockquote>
    </details>
@@ -1057,28 +1057,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ১৮.** a² − b² = (a + b)(a − b). So 108 = (a + b) × 6, which gives a + b = 18.
+   **সঠিক উত্তর: (গ) ১৮।** a² − b² = (a + b)(a − b)। তাই ১০৮ = (a + b) × ৬, যা থেকে পাই a + b = ১৮।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Let the numbers be a and b, with a − b = 6 and a² − b² = 108.
-   - Step 2: Use the identity a² − b² = (a + b)(a − b).
-   - Step 3: 108 = (a + b) × 6.
-   - Step 4: a + b = 108 ÷ 6 = **18**.
-   - Check: a = 12, b = 6 → 12 − 6 = 6 and 144 − 36 = 108. Correct.
+   - ধাপ ১: সংখ্যা দুটি ধরুন a ও b, যেখানে a − b = ৬ এবং a² − b² = ১০৮।
+   - ধাপ ২: a² − b² = (a + b)(a − b) সূত্রটি ব্যবহার করুন।
+   - ধাপ ৩: ১০৮ = (a + b) × ৬।
+   - ধাপ ৪: a + b = ১০৮ ÷ ৬ = **১৮**।
+   - যাচাই: a = ১২, b = ৬ → ১২ − ৬ = ৬ এবং ১৪৪ − ৩৬ = ১০৮। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ৬: this is the difference, not the sum.
-   - (খ) ১২: this is the larger number, not the sum.
-   - (ঘ) ২৪: 24 × 6 = 144, not 108.
+   - (ক) ৬: এটি অন্তর, সমষ্টি নয়।
+   - (খ) ১২: এটি বড় সংখ্যাটি, সমষ্টি নয়।
+   - (ঘ) ২৪: ২৪ × ৬ = ১৪৪, ১০৮ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - a² − b² = (a + b)(a − b).
-   - Sum = (difference of squares) ÷ (difference).
-   - Difference = (difference of squares) ÷ (sum).
-   - Then a = (sum + difference)/2 and b = (sum − difference)/2.
+   - a² − b² = (a + b)(a − b)।
+   - সমষ্টি = (বর্গের অন্তর) ÷ (অন্তর)।
+   - অন্তর = (বর্গের অন্তর) ÷ (সমষ্টি)।
+   - তারপর a = (সমষ্টি + অন্তর)/২ এবং b = (সমষ্টি − অন্তর)/২।
 
    </blockquote>
    </details>
@@ -1095,28 +1095,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 3²¹ — none of the printed options is correct.** Adding the same number three times is the same as multiplying it by 3: 3²⁰ + 3²⁰ + 3²⁰ = 3 × 3²⁰ = 3¹ × 3²⁰ = 3²¹.
+   **সঠিক উত্তর: 3²¹ — ছাপা অপশনগুলোর কোনোটিই সঠিক নয়।** একই সংখ্যা তিনবার যোগ করা মানে তাকে ৩ দিয়ে গুণ করা: 3²⁰ + 3²⁰ + 3²⁰ = 3 × 3²⁰ = 3¹ × 3²⁰ = 3²¹।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Three equal terms: 3²⁰ + 3²⁰ + 3²⁰ = 3 × 3²⁰.
-   - Step 2: Write 3 as 3¹.
-   - Step 3: Product rule for powers: aᵐ × aⁿ = aᵐ⁺ⁿ. So 3¹ × 3²⁰ = 3²¹.
-   - Answer: **3²¹**. This value is not among the options, so the options seem to be from a different question.
+   - ধাপ ১: তিনটি সমান পদ: 3²⁰ + 3²⁰ + 3²⁰ = 3 × 3²⁰।
+   - ধাপ ২: ৩-কে 3¹ আকারে লিখুন।
+   - ধাপ ৩: ঘাতের গুণের নিয়ম: aᵐ × aⁿ = aᵐ⁺ⁿ। তাই 3¹ × 3²⁰ = 3²¹।
+   - উত্তর: **3²¹**। এই মানটি অপশনে নেই, তাই মনে হচ্ছে অপশনগুলো অন্য কোনো প্রশ্নের।
 
-   **Why each printed option is wrong**
+   **প্রতিটি ছাপা অপশন কেন ভুল**
 
-   - (a) 3²⁰: this is only one of the three terms.
-   - (b) 9²⁰ = 3⁴⁰: this would be 3²⁰ × 3²⁰, i.e. multiplying, not adding.
-   - (c) 9⁶⁰ = 3¹²⁰: far too large.
-   - (d) 3⁶⁰: this is 3²⁰ × 3²⁰ × 3²⁰ (multiplying three times), not adding.
+   - (a) 3²⁰: এটি তিনটি পদের কেবল একটি।
+   - (b) 9²⁰ = 3⁴⁰: এটি হতো 3²⁰ × 3²⁰, অর্থাৎ যোগ নয়, গুণ।
+   - (c) 9⁶⁰ = 3¹²⁰: অত্যধিক বড়।
+   - (d) 3⁶⁰: এটি 3²⁰ × 3²⁰ × 3²⁰ (তিনবার গুণ), যোগ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - n copies of aᵏ added together = n × aᵏ. If n = a, the result is aᵏ⁺¹.
-   - Examples: 2¹⁰ + 2¹⁰ = 2¹¹; 4⁵ + 4⁵ + 4⁵ + 4⁵ = 4⁶.
-   - aᵐ × aⁿ = aᵐ⁺ⁿ, (aᵐ)ⁿ = aᵐⁿ, aᵐ + aᵐ = 2aᵐ (powers do NOT add when you add terms).
-   - 9ᵏ = (3²)ᵏ = 3²ᵏ.
+   - aᵏ-এর n কপি যোগ করলে = n × aᵏ। n = a হলে ফল aᵏ⁺¹।
+   - উদাহরণ: 2¹⁰ + 2¹⁰ = 2¹¹; 4⁵ + 4⁵ + 4⁵ + 4⁵ = 4⁶।
+   - aᵐ × aⁿ = aᵐ⁺ⁿ, (aᵐ)ⁿ = aᵐⁿ, aᵐ + aᵐ = 2aᵐ (পদ যোগ করলে ঘাত যোগ হয় না)।
+   - 9ᵏ = (3²)ᵏ = 3²ᵏ।
 
    </blockquote>
    </details>
@@ -1128,28 +1128,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 9.** (x − y)² = (x + y)² − 4xy = 7² − 4 × 10 = 49 − 40 = 9.
+   **সঠিক উত্তর: ৯।** (x − y)² = (x + y)² − 4xy = ৭² − ৪ × ১০ = ৪৯ − ৪০ = ৯।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Use the identity (x − y)² = (x + y)² − 4xy.
-   - Step 2: (x + y)² = 7² = 49.
-   - Step 3: 4xy = 4 × 10 = 40.
-   - Step 4: (x − y)² = 49 − 40 = **9**.
-   - Check: x = 5, y = 2 → 5 + 2 = 7, 5 × 2 = 10, (5 − 2)² = 9. Correct.
+   - ধাপ ১: (x − y)² = (x + y)² − 4xy সূত্রটি ব্যবহার করুন।
+   - ধাপ ২: (x + y)² = ৭² = ৪৯।
+   - ধাপ ৩: 4xy = ৪ × ১০ = ৪০।
+   - ধাপ ৪: (x − y)² = ৪৯ − ৪০ = **৯**।
+   - যাচাই: x = ৫, y = ২ → ৫ + ২ = ৭, ৫ × ২ = ১০, (৫ − ২)² = ৯। সঠিক।
 
-   The identity comes from (x + y)² = x² + 2xy + y² and (x − y)² = x² − 2xy + y². Subtracting them gives (x + y)² − (x − y)² = 4xy.
+   সূত্রটি আসে (x + y)² = x² + 2xy + y² এবং (x − y)² = x² − 2xy + y² থেকে। এ দুটি বিয়োগ করলে পাওয়া যায় (x + y)² − (x − y)² = 4xy।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Known | Want | Use |
+   | জানা আছে | চাই | ব্যবহার করুন |
    |---|---|---|
    | x + y, xy | (x − y)² | (x + y)² − 4xy |
    | x − y, xy | (x + y)² | (x − y)² + 4xy |
    | x + y, xy | x² + y² | (x + y)² − 2xy |
-   | x + y, x − y | xy | [(x + y)² − (x − y)²] ÷ 4 |
+   | x + y, x − y | xy | [(x + y)² − (x − y)²] ÷ ৪ |
 
-   - Here x² + y² = 49 − 20 = 29 and x − y = ±3.
+   - এখানে x² + y² = ৪৯ − ২০ = ২৯ এবং x − y = ±৩।
 
    </blockquote>
    </details>
@@ -1167,30 +1167,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) −y.** 32^(x+y) = 16^(x+y) means 2^(5(x+y)) = 2^(4(x+y)). So 5(x + y) = 4(x + y), which forces x + y = 0, i.e. x = −y.
+   **সঠিক উত্তর: (b) −y।** 32^(x+y) = 16^(x+y) মানে 2^(5(x+y)) = 2^(4(x+y))। তাই 5(x + y) = 4(x + y), যা বাধ্য করে x + y = 0, অর্থাৎ x = −y।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Write both bases as powers of 2: 32 = 2⁵ and 16 = 2⁴.
-   - Step 2: (2⁵)^(x+y) = (2⁴)^(x+y) → 2^(5(x+y)) = 2^(4(x+y)).
-   - Step 3: Same base → equal powers: 5(x + y) = 4(x + y).
-   - Step 4: 5(x + y) − 4(x + y) = 0 → x + y = 0 → x = **−y**.
-   - Check: if x + y = 0, both sides are a⁰ = 1. Correct.
+   - ধাপ ১: দুটি ভিত্তিকেই ২-এর ঘাত আকারে লিখুন: ৩২ = 2⁵ এবং ১৬ = 2⁴।
+   - ধাপ ২: (2⁵)^(x+y) = (2⁴)^(x+y) → 2^(5(x+y)) = 2^(4(x+y))।
+   - ধাপ ৩: ভিত্তি একই → ঘাত সমান: 5(x + y) = 4(x + y)।
+   - ধাপ ৪: 5(x + y) − 4(x + y) = 0 → x + y = 0 → x = **−y**।
+   - যাচাই: x + y = 0 হলে উভয় পক্ষই a⁰ = 1। সঠিক।
 
-   Simple idea: two different bases (32 and 16) raised to the same power can be equal only when that power is 0, because then both become 1.
+   সহজ ধারণা: দুটি ভিন্ন ভিত্তি (৩২ ও ১৬) একই ঘাতে উন্নীত হয়ে সমান হতে পারে কেবল তখনই, যখন সেই ঘাত ০, কারণ তখন দুটিই ১ হয়ে যায়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) y: x + y = 2y, which is not 0 unless y = 0.
-   - (c) 2y: x + y = 3y, not 0 in general.
-   - (d) X(2y + 2): not a value of x at all; it still contains x.
+   - (a) y: তখন x + y = 2y, যা y = 0 না হলে ০ হয় না।
+   - (c) 2y: তখন x + y = 3y, সাধারণভাবে ০ নয়।
+   - (d) X(2y + 2): এটি x-এর কোনো মানই নয়; এতে এখনো x রয়ে গেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - aⁿ = bⁿ with a ≠ b (both positive) ⇒ n = 0.
-   - aᵐ = aⁿ (a > 0, a ≠ 1) ⇒ m = n.
-   - Any non-zero number to the power 0 is 1.
-   - (aᵐ)ⁿ = aᵐⁿ; powers of 2: 16 = 2⁴, 32 = 2⁵, 64 = 2⁶.
+   - aⁿ = bⁿ এবং a ≠ b (দুটিই ধনাত্মক) ⇒ n = 0।
+   - aᵐ = aⁿ (a > 0, a ≠ 1) ⇒ m = n।
+   - শূন্য ছাড়া যেকোনো সংখ্যার ০ ঘাত ১।
+   - (aᵐ)ⁿ = aᵐⁿ; ২-এর ঘাত: ১৬ = 2⁴, ৩২ = 2⁵, ৬৪ = 2⁶।
 
    </blockquote>
    </details>
