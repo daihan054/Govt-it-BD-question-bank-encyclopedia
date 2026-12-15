@@ -16982,25 +16982,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Titas.** Titas gas field in Brahmanbaria is the largest gas field of Bangladesh when we compare total gas reserve (the amount of gas that can be taken out of the ground).
+   **সঠিক উত্তর: (ঘ) তিতাস।** মোট গ্যাস মজুদের (ভূগর্ভ থেকে যে পরিমাণ গ্যাস তোলা সম্ভব) হিসাবে ব্রাহ্মণবাড়িয়ার তিতাস গ্যাসক্ষেত্রই বাংলাদেশের বৃহত্তম গ্যাসক্ষেত্র।
 
-   A *gas field* is an underground area that holds natural gas. Fields can be compared in two ways: by **reserve** (how much gas is stored) or by **production** (how much gas is taken out per day). Titas has the biggest recoverable reserve, and it has supplied the country for decades. It is run by Bangladesh Gas Fields Company Limited (BGFCL), a company under Petrobangla.
+   *গ্যাসক্ষেত্র* হলো ভূগর্ভের এমন একটি এলাকা, যেখানে প্রাকৃতিক গ্যাস জমা আছে। গ্যাসক্ষেত্রের তুলনা করা যায় দুইভাবে: **মজুদ** দিয়ে (কত গ্যাস সঞ্চিত আছে) অথবা **উৎপাদন** দিয়ে (দৈনিক কত গ্যাস তোলা হয়)। উত্তোলনযোগ্য মজুদে তিতাসই সবচেয়ে বড়, আর এটি কয়েক দশক ধরে দেশে গ্যাস সরবরাহ করে আসছে। এটি পরিচালনা করে পেট্রোবাংলার অধীন প্রতিষ্ঠান বাংলাদেশ গ্যাস ফিল্ডস কোম্পানি লিমিটেড (বিজিএফসিএল)।
 
-   Why the other options are wrong:
-   - **Sangu** — an offshore field in the Bay of Bengal; much smaller, and its production has ended.
-   - **Kailashtila** — a field in Sylhet; its reserve is far smaller than Titas.
-   - **Meghna** — a small field; it is not the largest.
+   বাকি অপশনগুলো কেন ভুল:
+   - **সাঙ্গু** — বঙ্গোপসাগরের একটি অফশোর ক্ষেত্র; অনেক ছোট, আর এর উৎপাদন বন্ধ হয়ে গেছে।
+   - **কৈলাশটিলা** — সিলেটের একটি ক্ষেত্র; এর মজুদ তিতাসের তুলনায় অনেক কম।
+   - **মেঘনা** — ছোট একটি ক্ষেত্র; এটি বৃহত্তম নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Point | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Largest field by reserve | Titas (Brahmanbaria) |
-   | Largest field by daily production | Bibiyana (Habiganj), operated by Chevron |
-   | Operator of Titas | BGFCL, under Petrobangla |
-   | Sangu | Offshore gas field in the Bay of Bengal |
+   | মজুদে বৃহত্তম ক্ষেত্র | তিতাস (ব্রাহ্মণবাড়িয়া) |
+   | দৈনিক উৎপাদনে বৃহত্তম ক্ষেত্র | বিবিয়ানা (হবিগঞ্জ), পরিচালনায় শেভরন |
+   | তিতাসের পরিচালক | বিজিএফসিএল, পেট্রোবাংলার অধীনে |
+   | সাঙ্গু | বঙ্গোপসাগরের অফশোর গ্যাসক্ষেত্র |
 
-   Read the question carefully: "by reserve" means Titas, "by production" means Bibiyana.
+   প্রশ্নটি মন দিয়ে পড়ুন: “মজুদে” মানে তিতাস, “উৎপাদনে” মানে বিবিয়ানা।
 
    </blockquote>
    </details>
@@ -17017,26 +17017,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Liquid fuel.** Making electricity with liquid fuel (diesel and furnace oil) costs the most per unit in Bangladesh, because the oil is imported and expensive.
+   **সঠিক উত্তর: (খ) তরল জ্বালানি।** বাংলাদেশে তরল জ্বালানি (ডিজেল ও ফার্নেস অয়েল) দিয়ে বিদ্যুৎ উৎপাদনেই প্রতি ইউনিটে খরচ সবচেয়ে বেশি, কারণ এই তেল আমদানি করতে হয় এবং তা ব্যয়বহুল।
 
-   The *generation cost* is the money spent to produce one unit (1 kWh) of electricity. Most of it is fuel cost. Bangladesh imports almost all its oil, so oil-run plants are the costliest. Reports based on Bangladesh Power Development Board (BPDB) data put furnace-oil power at about Tk 16–17 per unit, while power from domestic gas was only about Tk 3–4 per unit. Diesel plants cost even more than furnace-oil plants.
+   *উৎপাদন খরচ* হলো এক ইউনিট (১ কিলোওয়াট-ঘণ্টা) বিদ্যুৎ উৎপাদনে ব্যয়িত অর্থ। এর বেশির ভাগই জ্বালানির দাম। বাংলাদেশ তার প্রায় সমস্ত তেলই আমদানি করে, তাই তেলচালিত কেন্দ্রগুলোই সবচেয়ে ব্যয়বহুল। বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের (বিপিডিবি) তথ্যভিত্তিক প্রতিবেদনে ফার্নেস অয়েলভিত্তিক বিদ্যুতের দাম প্রতি ইউনিট প্রায় ১৬-১৭ টাকা দেখানো হয়, যেখানে দেশীয় গ্যাস থেকে পাওয়া বিদ্যুতের খরচ ছিল প্রতি ইউনিট মাত্র প্রায় ৩-৪ টাকা। ডিজেলচালিত কেন্দ্রে খরচ ফার্নেস অয়েলের চেয়েও বেশি।
 
-   Why the other options are wrong:
-   - **Coal** — cheaper than oil (reported at roughly Tk 6–8 per unit).
-   - **Gas** — domestic gas is the cheapest fuel the country burns for power.
-   - **Hydro (water)** — uses no fuel at all; water is free, so the running cost is the lowest.
+   বাকি অপশনগুলো কেন ভুল:
+   - **কয়লা** — তেলের চেয়ে সস্তা (প্রতি ইউনিট মোটামুটি ৬-৮ টাকা বলে জানানো হয়)।
+   - **গ্যাস** — বিদ্যুৎ উৎপাদনে দেশ যে জ্বালানিগুলো পোড়ায়, তার মধ্যে দেশীয় গ্যাসই সবচেয়ে সস্তা।
+   - **জলবিদ্যুৎ** — কোনো জ্বালানিই লাগে না; পানি বিনামূল্যে, তাই পরিচালন খরচ সবচেয়ে কম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Source | Cost per unit |
+   | উৎস | প্রতি ইউনিট খরচ |
    |---|---|
-   | Hydro (Kaptai) | Lowest — no fuel cost |
-   | Domestic gas | Low |
-   | Coal | Medium |
-   | Furnace oil | High |
-   | Diesel | Highest |
+   | জলবিদ্যুৎ (কাপ্তাই) | সর্বনিম্ন — জ্বালানি খরচ নেই |
+   | দেশীয় গ্যাস | কম |
+   | কয়লা | মাঝারি |
+   | ফার্নেস অয়েল | বেশি |
+   | ডিজেল | সর্বোচ্চ |
 
-   - Imported LNG makes gas power much costlier than domestic gas power.
+   - আমদানি করা এলএনজি ব্যবহার করলে গ্যাসভিত্তিক বিদ্যুৎ দেশীয় গ্যাসের তুলনায় অনেক বেশি ব্যয়বহুল হয়ে পড়ে।
 
    </blockquote>
    </details>
@@ -17053,21 +17053,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) BERC.** The Bangladesh Energy Regulatory Commission (BERC) fixes the electricity tariff (the price consumers pay per unit).
+   **সঠিক উত্তর: (গ) বিইআরসি।** বিদ্যুতের ট্যারিফ (ভোক্তা প্রতি ইউনিটে যে দাম দেন) নির্ধারণ করে বাংলাদেশ এনার্জি রেগুলেটরি কমিশন (বিইআরসি)।
 
-   A *regulatory commission* is an independent body set up by law to watch over a sector and protect consumers. BERC was created by the Bangladesh Energy Regulatory Commission Act, 2003, and started work in 2004. Under the Act, BERC fixes and revises the prices of **electricity, gas and petroleum products**. Before changing a tariff, it holds a public hearing where utilities and consumers give their views.
+   *নিয়ন্ত্রক কমিশন* হলো আইন দিয়ে গঠিত একটি স্বাধীন সংস্থা, যা কোনো খাতের তদারকি করে এবং ভোক্তার স্বার্থ রক্ষা করে। বাংলাদেশ এনার্জি রেগুলেটরি কমিশন আইন, ২০০৩ অনুযায়ী বিইআরসি গঠিত হয় এবং ২০০৪ সালে কাজ শুরু করে। আইন অনুযায়ী বিইআরসি **বিদ্যুৎ, গ্যাস ও পেট্রোলিয়াম পণ্যের** দাম নির্ধারণ ও পুনর্নির্ধারণ করে। ট্যারিফ বদলানোর আগে এটি গণশুনানির আয়োজন করে, যেখানে সরবরাহকারী সংস্থা ও ভোক্তারা মতামত দেন।
 
-   Why the other options are wrong:
-   - **BPDB** (Bangladesh Power Development Board) — generates and buys electricity; it can propose a price change but cannot fix the tariff itself.
-   - **Petrobangla** — the state oil, gas and mineral corporation; it deals with gas, not electricity prices.
-   - **BPMI** — a training institute for power-sector staff; it has no pricing role.
+   বাকি অপশনগুলো কেন ভুল:
+   - **বিপিডিবি** (বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ড) — বিদ্যুৎ উৎপাদন ও ক্রয় করে; দাম পরিবর্তনের প্রস্তাব দিতে পারে, কিন্তু নিজে ট্যারিফ নির্ধারণ করতে পারে না।
+   - **পেট্রোবাংলা** — রাষ্ট্রীয় তেল, গ্যাস ও খনিজ সম্পদ করপোরেশন; এটি গ্যাস নিয়ে কাজ করে, বিদ্যুতের দাম নিয়ে নয়।
+   - **বিপিএমআই** — বিদ্যুৎ খাতের কর্মীদের প্রশিক্ষণ প্রতিষ্ঠান; দাম নির্ধারণে এর কোনো ভূমিকা নেই।
 
-   **Remember for the exam**
-   - BERC law: Act No. 13 of 2003; BERC formed in 2004.
-   - BERC sets prices of electricity, gas and petroleum oil.
-   - Tariff changes go through a public hearing.
-   - A 2023 amendment also let the government set energy prices in special circumstances.
-   - Before BERC, the ministry fixed prices with help from BPDB (power) and Petrobangla (gas).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিইআরসি আইন: ২০০৩ সালের ১৩ নম্বর আইন; বিইআরসি গঠিত হয় ২০০৪ সালে।
+   - বিইআরসি বিদ্যুৎ, গ্যাস ও পেট্রোলিয়াম তেলের দাম নির্ধারণ করে।
+   - ট্যারিফ পরিবর্তন হয় গণশুনানির মধ্য দিয়ে।
+   - ২০২৩ সালের একটি সংশোধনীতে বিশেষ পরিস্থিতিতে সরকারকেও জ্বালানির দাম নির্ধারণের ক্ষমতা দেওয়া হয়।
+   - বিইআরসির আগে মন্ত্রণালয় বিপিডিবি (বিদ্যুৎ) ও পেট্রোবাংলার (গ্যাস) সহায়তায় দাম নির্ধারণ করত।
 
    </blockquote>
    </details>
@@ -17085,25 +17085,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 60,000 MW.** The Power System Master Plan 2016 (PSMP 2016) set a target of 60,000 MW of generation capacity for Bangladesh by 2041.
+   **সঠিক উত্তর: (b) ৬০,০০০ মেগাওয়াট।** পাওয়ার সিস্টেম মাস্টার প্ল্যান ২০১৬ (পিএসএমপি ২০১৬)-এ ২০৪১ সাল নাগাদ বাংলাদেশের জন্য ৬০,০০০ মেগাওয়াট উৎপাদন সক্ষমতার লক্ষ্যমাত্রা নির্ধারণ করা হয়।
 
-   A *master plan* is a long-term government roadmap. PSMP 2016 was prepared by the Power Division with support from JICA (Japan International Cooperation Agency). It looks ahead to 2041, the year Bangladesh aims to become a developed country, and sets step-by-step capacity goals so that supply keeps up with fast-growing demand.
+   *মাস্টার প্ল্যান* হলো সরকারের দীর্ঘমেয়াদি কর্মপরিকল্পনা। জাইকার (জাপান আন্তর্জাতিক সহযোগিতা সংস্থা) সহায়তায় বিদ্যুৎ বিভাগ পিএসএমপি ২০১৬ প্রণয়ন করে। বাংলাদেশ যে বছর উন্নত দেশ হওয়ার লক্ষ্য নিয়েছে, সেই ২০৪১ সাল পর্যন্ত এটি দৃষ্টি রাখে এবং ধাপে ধাপে সক্ষমতার লক্ষ্য নির্ধারণ করে, যাতে দ্রুত বাড়তে থাকা চাহিদার সঙ্গে সরবরাহ তাল মেলাতে পারে।
 
-   Why the other options are wrong:
-   - **40,000 MW** — this is the plan's target for 2030, not 2041.
-   - **20,000 MW** — far too low; the country had already passed this level around 2019–2021.
-   - **45,000 MW** — not a target in the plan.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৪০,০০০ মেগাওয়াট** — এটি পরিকল্পনার ২০৩০ সালের লক্ষ্যমাত্রা, ২০৪১ সালের নয়।
+   - **২০,০০০ মেগাওয়াট** — অনেক কম; দেশ প্রায় ২০১৯-২০২১ সালেই এই মাত্রা পেরিয়ে গেছে।
+   - **৪৫,০০০ মেগাওয়াট** — পরিকল্পনার কোনো লক্ষ্যমাত্রা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Year | PSMP 2016 capacity target |
+   | সাল | পিএসএমপি ২০১৬-এর সক্ষমতা লক্ষ্যমাত্রা |
    |---|---|
-   | 2021 | 24,000 MW |
-   | 2030 | 40,000 MW |
-   | 2041 | 60,000 MW |
+   | ২০২১ | ২৪,০০০ মেগাওয়াট |
+   | ২০৩০ | ৪০,০০০ মেগাওয়াট |
+   | ২০৪১ | ৬০,০০০ মেগাওয়াট |
 
-   - PSMP 2016 was made with JICA support.
-   - Some sources describe the 60,000 MW figure as expected peak demand for 2041; either way, 60,000 MW is the number to remember.
+   - পিএসএমপি ২০১৬ প্রণীত হয়েছে জাইকার সহায়তায়।
+   - কিছু সূত্রে ৬০,০০০ মেগাওয়াটকে ২০৪১ সালের প্রত্যাশিত সর্বোচ্চ চাহিদা হিসেবেও বর্ণনা করা হয়; যেভাবেই দেখা হোক, মনে রাখার সংখ্যাটি ৬০,০০০ মেগাওয়াট।
 
    </blockquote>
    </details>
@@ -17120,28 +17120,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 950 MW.** The plants of Electricity Generation Company of Bangladesh (EGCB) add up to about 957 MW, which rounds to about 950 MW.
+   **সঠিক উত্তর: (গ) ৯৫০ মেগাওয়াট।** ইলেকট্রিসিটি জেনারেশন কোম্পানি অব বাংলাদেশ (ইজিসিবি)-র কেন্দ্রগুলোর মোট সক্ষমতা প্রায় ৯৫৭ মেগাওয়াট, যা প্রায় ৯৫০ মেগাওয়াটের কাছাকাছি।
 
-   EGCB is a state-owned power *generation* company (it produces electricity; it does not distribute it). According to its official portal, it runs three gas-fired plants in the Narayanganj area:
+   ইজিসিবি একটি রাষ্ট্রায়ত্ত বিদ্যুৎ *উৎপাদন* কোম্পানি (এটি বিদ্যুৎ উৎপাদন করে; বিতরণ করে না)। এর সরকারি ওয়েবসাইট অনুযায়ী, নারায়ণগঞ্জ এলাকায় এটি তিনটি গ্যাসভিত্তিক কেন্দ্র পরিচালনা করে:
 
-   | Plant | Capacity |
+   | কেন্দ্র | সক্ষমতা |
    |---|---|
-   | Siddhirganj 2×120 MW peaking plant | 210 MW (as per PPA) |
-   | Haripur combined cycle plant | 412 MW |
-   | Siddhirganj 335 MW combined cycle plant | 335 MW |
-   | **Total** | **about 957 MW** |
+   | সিদ্ধিরগঞ্জ ২×১২০ মেগাওয়াট পিকিং প্ল্যান্ট | ২১০ মেগাওয়াট (পিপিএ অনুযায়ী) |
+   | হরিপুর কম্বাইন্ড সাইকেল কেন্দ্র | ৪১২ মেগাওয়াট |
+   | সিদ্ধিরগঞ্জ ৩৩৫ মেগাওয়াট কম্বাইন্ড সাইকেল কেন্দ্র | ৩৩৫ মেগাওয়াট |
+   | **মোট** | **প্রায় ৯৫৭ মেগাওয়াট** |
 
-   A *combined cycle* plant first burns gas in a gas turbine, then uses the hot exhaust to make steam for a steam turbine, so it gets more electricity from the same gas.
+   *কম্বাইন্ড সাইকেল* কেন্দ্রে প্রথমে গ্যাস টারবাইনে গ্যাস পোড়ানো হয়, তারপর নির্গত গরম গ্যাস দিয়ে বাষ্প তৈরি করে স্টিম টারবাইন চালানো হয়, ফলে একই গ্যাস থেকে বেশি বিদ্যুৎ পাওয়া যায়।
 
-   Why the other options are wrong:
-   - **850 MW** and **900 MW** — both are below the actual total.
-   - **10,000 MW** — far too large; this is a misprint-like figure, not EGCB's capacity.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৮৫০ মেগাওয়াট** ও **৯০০ মেগাওয়াট** — দুটিই প্রকৃত মোটের চেয়ে কম।
+   - **১০,০০০ মেগাওয়াট** — অত্যধিক বেশি; এটি ছাপার ভুলের মতো একটি সংখ্যা, ইজিসিবির সক্ষমতা নয়।
 
-   **Remember for the exam**
-   - EGCB = Electricity Generation Company of Bangladesh, a company under BPDB.
-   - Its plants are at Haripur and Siddhirganj (Narayanganj).
-   - Haripur 412 MW combined cycle plant began commercial operation in 2014.
-   - A solar project at Sonagazi (Feni) is EGCB's renewable project.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ইজিসিবি = ইলেকট্রিসিটি জেনারেশন কোম্পানি অব বাংলাদেশ, বিপিডিবির অধীন একটি কোম্পানি।
+   - এর কেন্দ্রগুলো হরিপুর ও সিদ্ধিরগঞ্জে (নারায়ণগঞ্জ)।
+   - হরিপুর ৪১২ মেগাওয়াট কম্বাইন্ড সাইকেল কেন্দ্র বাণিজ্যিক উৎপাদন শুরু করে ২০১৪ সালে।
+   - ফেনীর সোনাগাজীতে একটি সৌরবিদ্যুৎ প্রকল্প ইজিসিবির নবায়নযোগ্য প্রকল্প।
 
    </blockquote>
    </details>
@@ -17158,25 +17158,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) NESCO.** Northern Electricity Supply Company (NESCO) is the newest of the listed power distribution companies; it took over distribution in the Rajshahi and Rangpur divisions on 1 October 2016.
+   **সঠিক উত্তর: (ক) নেসকো।** তালিকাভুক্ত বিদ্যুৎ বিতরণ কোম্পানিগুলোর মধ্যে নর্দান ইলেকট্রিসিটি সাপ্লাই কোম্পানি (নেসকো) সবচেয়ে নতুন; এটি ২০১৬ সালের ১ অক্টোবর রাজশাহী ও রংপুর বিভাগের বিতরণের দায়িত্ব নেয়।
 
-   A *distribution company* delivers electricity from substations to homes, shops and factories, and collects the bills. NESCO was registered as a company earlier (2005), but it actually started work in 2016, when it took over the North-West Zone of the Bangladesh Power Development Board (BPDB). So among these options it is the most recent to appear as a working distributor.
+   *বিতরণ কোম্পানি* সাবস্টেশন থেকে বাসাবাড়ি, দোকান ও কারখানায় বিদ্যুৎ পৌঁছে দেয় এবং বিল আদায় করে। নেসকো কোম্পানি হিসেবে নিবন্ধিত হয়েছিল আরও আগে (২০০৫ সালে), তবে বাস্তবে কাজ শুরু করে ২০১৬ সালে, যখন এটি বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের (বিপিডিবি) উত্তর-পশ্চিমাঞ্চল জোনের দায়িত্ব নেয়। তাই এই অপশনগুলোর মধ্যে কার্যকর বিতরণকারী হিসেবে এটিই সর্বশেষ আত্মপ্রকাশ করেছে।
 
-   Why the other options are wrong:
-   - **WZPGCL** (West Zone Power Generation Company) — a *generation* company, not a distribution company.
-   - **DESCO** (Dhaka Electric Supply Company) — distributes power in north Dhaka; formed in the 1990s, long before NESCO.
-   - **BREB** (Bangladesh Rural Electrification Board) — set up in 1977; the oldest of these.
+   বাকি অপশনগুলো কেন ভুল:
+   - **ডব্লিউজেডপিজিসিএল** (ওয়েস্ট জোন পাওয়ার জেনারেশন কোম্পানি) — এটি একটি *উৎপাদন* কোম্পানি, বিতরণ কোম্পানি নয়।
+   - **ডেসকো** (ঢাকা ইলেকট্রিক সাপ্লাই কোম্পানি) — উত্তর ঢাকায় বিদ্যুৎ বিতরণ করে; গঠিত হয় নব্বইয়ের দশকে, নেসকোর অনেক আগে।
+   - **বিআরইবি** (বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড) — প্রতিষ্ঠিত ১৯৭৭ সালে; এদের মধ্যে প্রাচীনতম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Distributor | Area |
+   | বিতরণকারী | এলাকা |
    |---|---|
-   | BREB (through Palli Bidyut Samitis) | Rural areas across the country |
-   | DPDC | South Dhaka |
-   | DESCO | North Dhaka |
-   | WZPDCL | Khulna and Barishal divisions |
-   | NESCO | Rajshahi and Rangpur divisions (from 2016) |
-   | BPDB | Some remaining urban zones |
+   | বিআরইবি (পল্লী বিদ্যুৎ সমিতির মাধ্যমে) | সারা দেশের গ্রামাঞ্চল |
+   | ডিপিডিসি | দক্ষিণ ঢাকা |
+   | ডেসকো | উত্তর ঢাকা |
+   | ডব্লিউজেডপিডিসিএল | খুলনা ও বরিশাল বিভাগ |
+   | নেসকো | রাজশাহী ও রংপুর বিভাগ (২০১৬ সাল থেকে) |
+   | বিপিডিবি | অবশিষ্ট কিছু শহরাঞ্চল |
 
    </blockquote>
    </details>
