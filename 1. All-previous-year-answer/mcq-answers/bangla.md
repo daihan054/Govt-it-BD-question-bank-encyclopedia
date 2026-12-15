@@ -6050,16 +6050,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) পিতৃ + আলয়.** The standard word is "পিত্রালয়" (father's house). The ঋ at the end of "পিতৃ" becomes র-ফলা before আ, giving পিত্রালয়. The question prints it as "পিতালয়", which is almost certainly a spelling slip for পিত্রালয়.
+   **সঠিক উত্তর: (ঘ) পিতৃ + আলয়।** প্রমিত শব্দটি "পিত্রালয়" (পিতার বাড়ি)। "পিতৃ"-র শেষের ঋ আ-র আগে বদলে হয় র-ফলা, ফলে দাঁড়ায় পিত্রালয়। প্রশ্নে শব্দটি ছাপা হয়েছে "পিতালয়" রূপে, যা প্রায় নিশ্চিতভাবেই পিত্রালয়-এর বানানভুল।
 
-   This is a *স্বরসন্ধি* (vowel sandhi). The rule: when ঋ is followed by any other vowel, ঋ changes to র-ফলা (্র), and the next vowel joins after it. Here: ত্ + ঋ + আ → ত্ + র + আ → ত্রা. So পিতৃ + আলয় = পিত্রালয়. "পিতৃ" is the Sanskrit stem for "father" (the word used in compounds), not "পিতা".
+   এটি একটি *স্বরসন্ধি*। নিয়মটি হলো: ঋ-এর পরে অন্য যেকোনো স্বরধ্বনি এলে ঋ বদলে হয় র-ফলা (্র), আর পরের স্বরধ্বনিটি তার সঙ্গে যুক্ত হয়। এখানে: ত্ + ঋ + আ → ত্ + র + আ → ত্রা। সুতরাং পিতৃ + আলয় = পিত্রালয়। "পিতৃ" হলো "পিতা" অর্থে সংস্কৃত মূল রূপ (সমাসে যে রূপটি ব্যবহৃত হয়), "পিতা" নয়।
 
-   Why the other options are wrong:
-   - **(ক) পিতা + আলয়** — by the rule আ + আ = আ this would give "পিতালয়". It is the trap option; textbooks give পিত্রালয় = পিতৃ + আলয়. (If the spelling পিতালয় is taken literally, this is the only split that produces it.)
-   - **(খ) পিত্রি + আলয়** — "পিত্রি" is not a real stem.
-   - **(গ) পিতা + লয়** — "লয়" means destruction; it gives the wrong meaning.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) পিতা + আলয়** — আ + আ = আ নিয়মে এতে দাঁড়াত "পিতালয়"। এটিই ফাঁদের অপশন; পাঠ্যবইয়ে দেওয়া আছে পিত্রালয় = পিতৃ + আলয়। (তবে পিতালয় বানানটিকে আক্ষরিকভাবে ধরলে কেবল এই বিচ্ছেদেই সেটি পাওয়া যায়।)
+   - **(খ) পিত্রি + আলয়** — "পিত্রি" প্রকৃত কোনো মূল রূপ নয়।
+   - **(গ) পিতা + লয়** — "লয়" মানে ধ্বংস; এতে অর্থ ভুল হয়ে যায়।
 
-   **Remember for the exam** — ঋ + other vowel → র-ফলা:
+   **পরীক্ষার জন্য মনে রাখুন** — ঋ + ভিন্ন স্বরধ্বনি → র-ফলা:
    - পিতৃ + আলয় = পিত্রালয়
    - মাতৃ + আদেশ = মাত্রাদেশ
    - ভ্রাতৃ + উপদেশ = ভ্রাত্রুপদেশ
@@ -6080,25 +6080,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) ধ্বনিতত্ত্ব.** Sandhi is the joining of two sounds (ধ্বনি) that sit next to each other, so it is studied in the sound part of grammar, *ধ্বনিতত্ত্ব* (phonology).
+   **সঠিক উত্তর: (ক) ধ্বনিতত্ত্ব।** সন্ধি হলো পাশাপাশি বসা দুটি ধ্বনির মিলন, তাই এর আলোচনা হয় ব্যাকরণের ধ্বনি-সংক্রান্ত অংশে, অর্থাৎ *ধ্বনিতত্ত্বে*।
 
-   Bangla grammar is usually divided into four main parts. Each part studies one level of language: single sounds, word forms, sentences, and meaning. Sandhi deals with what happens when the last sound of one word meets the first sound of the next — for example অ + আ becoming আ in বিদ্যা + আলয় = বিদ্যালয়. Because the change happens at the level of sounds, it belongs to ধ্বনিতত্ত্ব.
+   বাংলা ব্যাকরণকে সাধারণত চারটি প্রধান ভাগে ভাগ করা হয়। প্রতিটি ভাগ ভাষার এক একটি স্তর নিয়ে আলোচনা করে: একক ধ্বনি, শব্দের রূপ, বাক্য এবং অর্থ। সন্ধিতে দেখা হয়, এক শব্দের শেষ ধ্বনি পরবর্তী শব্দের প্রথম ধ্বনির সঙ্গে মিললে কী ঘটে — যেমন বিদ্যা + আলয় = বিদ্যালয়-এ অ + আ মিলে হয় আ। পরিবর্তনটি যেহেতু ধ্বনির স্তরে ঘটে, তাই এটি ধ্বনিতত্ত্বের অন্তর্ভুক্ত।
 
-   Why the other options are wrong:
-   - **(b) অর্থতত্ত্ব** — studies the meaning of words and sentences (synonyms, antonyms, idioms).
-   - **(c) বাক্যতত্ত্ব** — studies sentences: types of sentence, voice, punctuation.
-   - **(d) রূপতত্ত্ব** — studies word forms: শব্দ, পদ, বিভক্তি, কারক, সমাস, প্রত্যয়.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) অর্থতত্ত্ব** — শব্দ ও বাক্যের অর্থ নিয়ে আলোচনা করে (সমার্থক, বিপরীতার্থক শব্দ, বাগধারা)।
+   - **(গ) বাক্যতত্ত্ব** — বাক্য নিয়ে আলোচনা: বাক্যের শ্রেণি, বাচ্য, যতিচিহ্ন।
+   - **(ঘ) রূপতত্ত্ব** — শব্দের রূপ নিয়ে আলোচনা: শব্দ, পদ, বিভক্তি, কারক, সমাস, প্রত্যয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Part of grammar | Topics studied there |
+   | ব্যাকরণের অংশ | যেসব বিষয় আলোচিত হয় |
    |---|---|
    | ধ্বনিতত্ত্ব (phonology) | ধ্বনি, বর্ণ, সন্ধি, ণত্ব-ষত্ব বিধান, ধ্বনি পরিবর্তন |
    | রূপতত্ত্ব / শব্দতত্ত্ব (morphology) | শব্দ, পদ, কারক, বিভক্তি, সমাস, প্রত্যয়, উপসর্গ |
    | বাক্যতত্ত্ব (syntax) | বাক্য, বাচ্য, উক্তি, যতিচিহ্ন |
    | অর্থতত্ত্ব (semantics) | শব্দের অর্থ, সমার্থক, বিপরীতার্থক শব্দ |
 
-   - Main purpose of sandhi: ease of pronunciation (উচ্চারণের সহজতা) and sound sweetness (শ্রুতিমাধুর্য).
+   - সন্ধির মূল উদ্দেশ্য: উচ্চারণের সহজতা ও শ্রুতিমাধুর্য।
 
    </blockquote>
    </details>
@@ -6115,16 +6115,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) বন + পতি = বনস্পতি.** This is a correct split. It is a *নিপাতনে সিদ্ধ* sandhi — a sandhi that follows no regular rule but is accepted because it is in standard use (here an extra স্ appears from nowhere).
+   **সঠিক উত্তর: (ক) বন + পতি = বনস্পতি।** এটি একটি শুদ্ধ সন্ধিবিচ্ছেদ। এটি *নিপাতনে সিদ্ধ* সন্ধি — অর্থাৎ যে সন্ধি কোনো নিয়মিত নিয়ম মানে না, তবু প্রমিত প্রয়োগে স্বীকৃত (এখানে কোথাও থেকে বাড়তি একটি স্ এসে যুক্ত হয়েছে)।
 
-   Most sandhi follows a fixed sound rule. A few common words, however, were formed in an irregular way and are simply accepted as correct. Grammar books call them *নিপাতনে সিদ্ধ* ("valid by tradition"). In বন + পতি, no rule adds স, yet the accepted word is বনস্পতি (a big tree that bears fruit without visible flowers).
+   বেশির ভাগ সন্ধিই নির্দিষ্ট ধ্বনিনিয়ম মেনে চলে। তবে কিছু পরিচিত শব্দ গঠিত হয়েছে অনিয়মিতভাবে, আর সেগুলোকে শুদ্ধ হিসেবেই মেনে নেওয়া হয়। ব্যাকরণ বইয়ে এদের বলা হয় *নিপাতনে সিদ্ধ* ("প্রয়োগেই সিদ্ধ")। বন + পতি-তে কোনো নিয়মই স যোগ করে না, তবু স্বীকৃত শব্দটি বনস্পতি (যে বড় গাছে দৃশ্যমান ফুল ছাড়াই ফল ধরে)।
 
-   Why the other options are wrong:
-   - **(b) অহঃ + রহ = অহরহ** — the correct split is অহঃ + অহ; the বিসর্গ changes to র.
-   - **(c) সং + সার = সংসার** — the first part must be the real word সম্; the rule is ম্ + স → ং (সম্ + সার = সংসার).
-   - **(d) ছেলে + মি = ছেলেমি** — this is not sandhi at all; "-মি" is a suffix (প্রত্যয়), so ছেলেমি is a suffix-derived word.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) অহঃ + রহ = অহরহ** — শুদ্ধ বিচ্ছেদ অহঃ + অহ; এখানে বিসর্গ বদলে হয় র।
+   - **(গ) সং + সার = সংসার** — পূর্বাংশটি হতে হবে প্রকৃত শব্দ সম্; নিয়মটি ম্ + স → ং (সম্ + সার = সংসার)।
+   - **(ঘ) ছেলে + মি = ছেলেমি** — এটি আদৌ সন্ধি নয়; "-মি" একটি প্রত্যয়, তাই ছেলেমি একটি প্রত্যয়সাধিত শব্দ।
 
-   **Remember for the exam** — common নিপাতনে সিদ্ধ sandhi:
+   **পরীক্ষার জন্য মনে রাখুন** — পরিচিত নিপাতনে সিদ্ধ সন্ধি:
    - বন + পতি = বনস্পতি
    - বৃহৎ + পতি = বৃহস্পতি
    - আ + চর্য = আশ্চর্য
@@ -6150,21 +6150,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ক্ষুধ + পিপাসা** (properly written ক্ষুধ্ + পিপাসা). The ধ্ at the end of "ক্ষুধ্" (hunger) becomes ৎ (ত্) because the next sound প is unvoiced, giving ক্ষুৎপিপাসা (hunger and thirst).
+   **সঠিক উত্তর: (খ) ক্ষুধ + পিপাসা** (শুদ্ধভাবে লিখলে ক্ষুধ্ + পিপাসা)। "ক্ষুধ্" (ক্ষুধা)-র শেষের ধ্ বদলে হয় ৎ (ত্), কারণ পরবর্তী ধ্বনি প অঘোষ; ফলে দাঁড়ায় ক্ষুৎপিপাসা (ক্ষুধা ও তৃষ্ণা)।
 
-   This is a *ব্যঞ্জনসন্ধি* (consonant sandhi). Some consonants are *voiced* (the vocal cords vibrate, like দ, ধ) and some are *unvoiced* (no vibration, like ক, ত, প, স). The rule: when a final দ্ or ধ্ is followed by an unvoiced consonant such as ক, ত, প or স, it changes to the unvoiced ত্ (written ৎ). The voiced sound adjusts to match its unvoiced neighbour. So ধ্ + প → ৎপ, and ক্ষুধ্ + পিপাসা = ক্ষুৎপিপাসা. The word "ক্ষুধ্" is the real Sanskrit stem for hunger (as in ক্ষুধা).
+   এটি একটি *ব্যঞ্জনসন্ধি*। কিছু ব্যঞ্জন *ঘোষ* (উচ্চারণে স্বরতন্ত্রী কাঁপে, যেমন দ, ধ) আর কিছু *অঘোষ* (কাঁপে না, যেমন ক, ত, প, স)। নিয়মটি হলো: শেষের দ্ বা ধ্-এর পরে ক, ত, প বা স-এর মতো অঘোষ ব্যঞ্জন এলে তা বদলে হয় অঘোষ ত্ (যা লেখা হয় ৎ)। ঘোষ ধ্বনিটি তার অঘোষ প্রতিবেশীর সঙ্গে মিল রেখে নিজেকে বদলে নেয়। সুতরাং ধ্ + প → ৎপ, আর ক্ষুধ্ + পিপাসা = ক্ষুৎপিপাসা। "ক্ষুধ্" হলো ক্ষুধা অর্থে প্রকৃত সংস্কৃত মূল রূপ (যেমন ক্ষুধা শব্দেও আছে)।
 
-   Why the other options are wrong:
-   - **(a) ক্ষুদ + পিপাসা** — the stem for hunger ends in ধ্, not দ্; "ক্ষুদ" is not the word for hunger.
-   - **(c) ক্ষুত্ + পিপাসা** — "ক্ষুত্" is only the *changed* form after sandhi, not the original word. A split must show the original parts. The old key marked this, but it is wrong.
-   - **(d) খুদ্ + পিপাসা** — "খুদ" means broken rice; wrong word.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ক্ষুদ + পিপাসা** — ক্ষুধা অর্থের মূল রূপটি শেষ হয় ধ্ দিয়ে, দ্ দিয়ে নয়; "ক্ষুদ" ক্ষুধা বোঝানো শব্দই নয়।
+   - **(গ) ক্ষুত্ + পিপাসা** — "ক্ষুত্" হলো সন্ধির *পরে* পাওয়া পরিবর্তিত রূপ, মূল শব্দ নয়। সন্ধিবিচ্ছেদে দেখাতে হয় মূল অংশগুলোই। পুরোনো উত্তরপত্রে এটিই চিহ্নিত ছিল, কিন্তু তা ভুল।
+   - **(ঘ) খুদ্ + পিপাসা** — "খুদ" মানে ভাঙা চাল; ভুল শব্দ।
 
-   **Remember for the exam** — দ্/ধ্ + unvoiced consonant → ৎ:
+   **পরীক্ষার জন্য মনে রাখুন** — দ্/ধ্ + অঘোষ ব্যঞ্জন → ৎ:
    - ক্ষুধ্ + পিপাসা = ক্ষুৎপিপাসা
    - তদ্ + পর = তৎপর
    - বিপদ্ + কাল = বিপৎকাল
    - তদ্ + সম = তৎসম
-   - Reverse direction (unvoiced → voiced before a vowel/voiced sound): উৎ + যোগ = উদ্যোগ, সৎ + ভাব = সদ্ভাব.
+   - উল্টো দিকের নিয়ম (স্বর বা ঘোষ ধ্বনির আগে অঘোষ → ঘোষ): উৎ + যোগ = উদ্যোগ, সৎ + ভাব = সদ্ভাব।
 
    </blockquote>
    </details>
@@ -6181,24 +6181,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) পরি + কার = পরিষ্কার.** This is a correct sandhi. It is a *নিপাতনে সিদ্ধ* sandhi: an extra ষ appears without a regular rule, and the form is accepted by tradition.
+   **সঠিক উত্তর: (গ) পরি + কার = পরিষ্কার।** এটি একটি শুদ্ধ সন্ধি। এটি *নিপাতনে সিদ্ধ* সন্ধি: কোনো নিয়মিত নিয়ম ছাড়াই একটি বাড়তি ষ এসে যুক্ত হয়েছে, আর রূপটি প্রয়োগের ঐতিহ্যেই স্বীকৃত।
 
-   *নিপাতনে সিদ্ধ* means "valid by usage" — the word does not follow the normal sound rules, but it is standard and appears in every grammar book. In পরি + কার, nothing in the normal rules adds ষ, yet the accepted word is পরিষ্কার (clean). The same happens in পরি + কৃত = পরিষ্কৃত.
+   *নিপাতনে সিদ্ধ* মানে "প্রয়োগেই সিদ্ধ" — শব্দটি স্বাভাবিক ধ্বনিনিয়ম মানে না, তবু এটি প্রমিত এবং প্রতিটি ব্যাকরণ বইয়েই আছে। পরি + কার-এ স্বাভাবিক নিয়মের কোনোটিই ষ যোগ করে না, তবু স্বীকৃত শব্দটি পরিষ্কার। একই ঘটনা ঘটে পরি + কৃত = পরিষ্কৃত শব্দেও।
 
-   Why the other options are wrong:
-   - **(a) মনঃ + কষ্ট = মনোকষ্ট** — the বিসর্গ stays before the unvoiced ক, so the correct word is মনঃকষ্ট, not "মনোকষ্ট". (মনঃ becomes মনো only before a voiced sound, as in মনঃ + যোগ = মনোযোগ.)
-   - **(b) চক্ষু + রো** — incomplete and wrong; the real word চক্ষুরোগ = চক্ষুঃ + রোগ.
-   - **(d) ইতঃ + মধ্যে** — this is a correct split of ইতোমধ্যে, but no result is written, so it is not a complete "সন্ধি বিচ্ছেদ" statement. Option (c) is the intended answer.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) মনঃ + কষ্ট = মনোকষ্ট** — অঘোষ ক-এর আগে বিসর্গ অটুট থাকে, তাই শুদ্ধ শব্দ মনঃকষ্ট, "মনোকষ্ট" নয়। (মনঃ কেবল ঘোষ ধ্বনির আগেই মনো হয়, যেমন মনঃ + যোগ = মনোযোগ।)
+   - **(খ) চক্ষু + রো** — অসম্পূর্ণ ও ভুল; প্রকৃত শব্দ চক্ষুরোগ = চক্ষুঃ + রোগ।
+   - **(ঘ) ইতঃ + মধ্যে** — এটি ইতোমধ্যে শব্দের শুদ্ধ বিচ্ছেদ, কিন্তু এখানে কোনো ফল লেখা হয়নি, তাই এটি সম্পূর্ণ "সন্ধি বিচ্ছেদ"-এর বিবৃতি নয়। (গ) অপশনটিই অভীষ্ট উত্তর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Split | Note |
+   | শব্দ | সন্ধিবিচ্ছেদ | মন্তব্য |
    |---|---|---|
    | পরিষ্কার | পরি + কার | নিপাতনে সিদ্ধ |
-   | মনঃকষ্ট | মনঃ + কষ্ট | বিসর্গ stays before ক |
-   | মনোযোগ | মনঃ + যোগ | অঃ + voiced → ও |
+   | মনঃকষ্ট | মনঃ + কষ্ট | ক-এর আগে বিসর্গ অটুট থাকে |
+   | মনোযোগ | মনঃ + যোগ | অঃ + ঘোষ ধ্বনি → ও |
    | ইতোমধ্যে | ইতঃ + মধ্যে | অঃ + ম → ও |
-   | চক্ষুরোগ | চক্ষুঃ + রোগ | বিসর্গ → র (then one র drops) |
+   | চক্ষুরোগ | চক্ষুঃ + রোগ | বিসর্গ → র (এরপর একটি র লোপ পায়) |
    | নমস্কার | নমঃ + কার | বিসর্গ → স |
 
    </blockquote>
@@ -6216,21 +6216,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ধ্বনি তত্ত্ব.** Sandhi is the joining of two neighbouring sounds (ধ্বনি), so it is discussed in *ধ্বনিতত্ত্ব* (phonology), the part of grammar that studies sounds.
+   **সঠিক উত্তর: (ক) ধ্বনি তত্ত্ব।** সন্ধি হলো পাশাপাশি বসা দুটি ধ্বনির মিলন, তাই এর আলোচনা হয় *ধ্বনিতত্ত্বে*, অর্থাৎ ব্যাকরণের যে অংশে ধ্বনি নিয়ে আলোচনা হয়।
 
-   Grammar studies language at different levels. The smallest level is the single sound. When the last sound of one word meets the first sound of the next, the two may merge or change — for example, অ + অ becoming আ in নর + অধম = নরাধম. This sound-level change is sandhi, so it belongs to ধ্বনিতত্ত্ব.
+   ব্যাকরণ ভাষাকে বিশ্লেষণ করে বিভিন্ন স্তরে। সবচেয়ে ছোট স্তরটি একক ধ্বনি। এক শব্দের শেষ ধ্বনি যখন পরবর্তী শব্দের প্রথম ধ্বনির সঙ্গে মিলিত হয়, তখন দুটি মিলে যেতে পারে বা বদলে যেতে পারে — যেমন নর + অধম = নরাধম-এ অ + অ মিলে হয় আ। ধ্বনির স্তরের এই পরিবর্তনই সন্ধি, তাই এটি ধ্বনিতত্ত্বের অন্তর্ভুক্ত।
 
-   Why the other options are wrong:
-   - **(খ) রূপতত্ত্ব** — studies word forms: পদ, কারক, বিভক্তি, সমাস, প্রত্যয়.
-   - **(গ) বাক্য তত্ত্ব** — studies how sentences are built: বাক্য, বাচ্য, উক্তি, যতিচিহ্ন.
-   - **(ঘ) বাগার্থ তত্ত্ব** — another name for অর্থতত্ত্ব; studies meaning.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) রূপতত্ত্ব** — শব্দের রূপ নিয়ে আলোচনা করে: পদ, কারক, বিভক্তি, সমাস, প্রত্যয়।
+   - **(গ) বাক্য তত্ত্ব** — বাক্য কীভাবে গঠিত হয় তা নিয়ে আলোচনা করে: বাক্য, বাচ্য, উক্তি, যতিচিহ্ন।
+   - **(ঘ) বাগার্থ তত্ত্ব** — অর্থতত্ত্বেরই আরেক নাম; অর্থ নিয়ে আলোচনা করে।
 
-   **Remember for the exam**
-   - Sandhi = ধ্বনিতত্ত্ব; সমাস, কারক, প্রত্যয় = রূপতত্ত্ব (শব্দতত্ত্ব).
-   - সন্ধি joins **sounds**; সমাস joins **words with meaning**. That is the classic difference exams ask about.
-   - Purpose of sandhi: ease of pronunciation and sweetness of sound.
-   - Types: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি (বিসর্গসন্ধি only in Sanskrit-origin words).
-   - ণত্ব-ষত্ব বিধান and ধ্বনি পরিবর্তন (অপিনিহিতি, অভিশ্রুতি, স্বরসংগতি) also belong to ধ্বনিতত্ত্ব.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সন্ধি = ধ্বনিতত্ত্ব; আর সমাস, কারক, প্রত্যয় = রূপতত্ত্ব (শব্দতত্ত্ব)।
+   - সন্ধি জোড়া লাগায় **ধ্বনি**; আর সমাস জোড়া লাগায় **অর্থযুক্ত শব্দ**। পরীক্ষায় এই চিরায়ত পার্থক্যটিই জিজ্ঞেস করা হয়।
+   - সন্ধির উদ্দেশ্য: উচ্চারণের সহজতা ও শ্রুতিমাধুর্য।
+   - প্রকারভেদ: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি (বিসর্গসন্ধি কেবল সংস্কৃতমূলক শব্দেই হয়)।
+   - ণত্ব-ষত্ব বিধান এবং ধ্বনি পরিবর্তনও (অপিনিহিতি, অভিশ্রুতি, স্বরসংগতি) ধ্বনিতত্ত্বেরই অন্তর্ভুক্ত।
 
    </blockquote>
    </details>
