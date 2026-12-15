@@ -7188,25 +7188,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 1974.** Bangladesh became a member of the **OIC** in **February 1974**, at the Second Islamic Summit held in Lahore, Pakistan, which Bangabandhu Sheikh Mujibur Rahman attended.
+   **সঠিক উত্তর: (d) ১৯৭৪।** বাংলাদেশ **ওআইসি**-র সদস্যপদ পায় **১৯৭৪ সালের ফেব্রুয়ারিতে**, পাকিস্তানের লাহোরে অনুষ্ঠিত দ্বিতীয় ইসলামি শীর্ষ সম্মেলনে, যেখানে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশ নিয়েছিলেন।
 
-   The OIC (Organisation of Islamic Cooperation, called the Organisation of the Islamic Conference until 2011) is a group of Muslim-majority countries. Pakistan formally recognised Bangladesh on **22 February 1974**, just before the Lahore summit opened, and Bangabandhu then flew to Lahore and took part. So 1974 is the year of both Pakistan's recognition and Bangladesh's OIC membership.
+   ওআইসি (ইসলামিক সহযোগিতা সংস্থা; ২০১১ সাল পর্যন্ত এর নাম ছিল ইসলামিক কনফারেন্স সংস্থা) হলো মুসলিমপ্রধান দেশগুলোর একটি জোট। লাহোর সম্মেলন শুরু হওয়ার ঠিক আগে, **২২ ফেব্রুয়ারি ১৯৭৪** তারিখে পাকিস্তান আনুষ্ঠানিকভাবে বাংলাদেশকে স্বীকৃতি দেয়; এরপরই বঙ্গবন্ধু লাহোরে গিয়ে সম্মেলনে যোগ দেন। তাই ১৯৭৪ সালই একইসঙ্গে পাকিস্তানের স্বীকৃতি ও বাংলাদেশের ওআইসি সদস্যপদের বছর।
 
-   **Why the other options are wrong:**
-   - (a) 1970: Bangladesh did not yet exist as an independent state.
-   - (b) 1975: by then Bangladesh was already a member.
-   - (c) 1973: Bangladesh joined the Commonwealth (1972) and NAM (1973) earlier, but not the OIC.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ১৯৭০: তখনো স্বাধীন রাষ্ট্র হিসেবে বাংলাদেশের অস্তিত্বই ছিল না।
+   - (b) ১৯৭৫: এর আগেই বাংলাদেশ সদস্য হয়ে গিয়েছিল।
+   - (c) ১৯৭৩: বাংলাদেশ কমনওয়েলথে (১৯৭২) ও ন্যামে (১৯৭৩) আগে যোগ দেয়, কিন্তু ওআইসিতে নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Organisation | Bangladesh joined |
+   | সংস্থা | বাংলাদেশের সদস্যপদ |
    |---|---|
-   | Commonwealth | 18 April 1972 |
-   | NAM (Non-Aligned Movement) | 1973 |
-   | OIC | February 1974 (Lahore summit) |
-   | United Nations | 17 September 1974 (136th member) |
+   | কমনওয়েলথ | ১৮ এপ্রিল ১৯৭২ |
+   | ন্যাম (জোটনিরপেক্ষ আন্দোলন) | ১৯৭৩ |
+   | ওআইসি | ফেব্রুয়ারি ১৯৭৪ (লাহোর সম্মেলন) |
+   | জাতিসংঘ | ১৭ সেপ্টেম্বর ১৯৭৪ (১৩৬তম সদস্য) |
 
-   - OIC founded: **1969** (Rabat); headquarters: **Jeddah**, Saudi Arabia.
+   - ওআইসি প্রতিষ্ঠা: **১৯৬৯** (রাবাত); সদর দপ্তর: সৌদি আরবের **জেদ্দা**।
 
    </blockquote>
    </details>
@@ -7223,18 +7223,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 13 May 2012.** News reports say Governor Dr Atiur Rahman inaugurated Bangladesh Bank's online library (e-library) and e-news clipping software at the head office in Dhaka on **Sunday, 13 May 2012**.
+   **সঠিক উত্তর: (a) ১৩ মে ২০১২।** সংবাদ প্রতিবেদন অনুযায়ী গভর্নর ড. আতিউর রহমান ঢাকায় বাংলাদেশ ব্যাংকের প্রধান কার্যালয়ে অনলাইন লাইব্রেরি (ই-লাইব্রেরি) ও ই-নিউজ ক্লিপিং সফটওয়্যারের উদ্বোধন করেন **২০১২ সালের ১৩ মে, রোববার**।
 
-   An *e-library* is a library whose catalogue and many books, journals and articles can be searched and read on a computer. Bangladesh Bank's own IT department built the software. The Daily Sun reported the launch the next day, on 14 May 2012, which is why option (b) can confuse students: the newspaper date is not the launch date.
+   *ই-লাইব্রেরি* এমন একটি গ্রন্থাগার, যার ক্যাটালগ এবং অনেক বই, জার্নাল ও প্রবন্ধ কম্পিউটারে খুঁজে পড়া যায়। সফটওয়্যারটি তৈরি করেছিল বাংলাদেশ ব্যাংকের নিজস্ব আইটি বিভাগ। ডেইলি সান পরদিন, ১৪ মে ২০১২ তারিখে উদ্বোধনের খবর ছাপে— এ কারণেই (b) অপশনটি শিক্ষার্থীদের বিভ্রান্ত করে: পত্রিকার তারিখ উদ্বোধনের তারিখ নয়।
 
-   **Why the other options are wrong:**
-   - (b) 14 May 2012: the date of the newspaper report, not of the launch.
-   - (c) 14 May 2013 and (d) 14 June 2014: no e-library launch by Bangladesh Bank is reported on these dates. (A separate, later e-library event was held in February 2016.)
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) ১৪ মে ২০১২: সংবাদ প্রকাশের তারিখ, উদ্বোধনের নয়।
+   - (c) ১৪ মে ২০১৩ ও (d) ১৪ জুন ২০১৪: এই তারিখগুলোতে বাংলাদেশ ব্যাংকের কোনো ই-লাইব্রেরি উদ্বোধনের খবর নেই। (পরে, ২০১৬ সালের ফেব্রুয়ারিতে আলাদা একটি ই-লাইব্রেরি অনুষ্ঠান হয়েছিল।)
 
-   **Remember for the exam:**
-   - Bangladesh Bank was founded on **16 December 1971** (effective by order of 1972, P.O. 127).
-   - Governor at the time of the e-library launch: **Dr Atiur Rahman** (2009–2016).
-   - Bangladesh Bank's e-services of that era: e-library, e-news clipping, online CIB, e-recruitment.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় **১৬ ডিসেম্বর ১৯৭১** তারিখে (১৯৭২ সালের আদেশ, পি.ও. ১২৭ অনুযায়ী কার্যকর)।
+   - ই-লাইব্রেরি উদ্বোধনের সময়ের গভর্নর: **ড. আতিউর রহমান** (২০০৯–২০১৬)।
+   - সে সময়ের বাংলাদেশ ব্যাংকের ই-সেবা: ই-লাইব্রেরি, ই-নিউজ ক্লিপিং, অনলাইন সিআইবি, ই-রিক্রুটমেন্ট।
 
    </blockquote>
    </details>
@@ -7251,24 +7251,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. 1983.** "IT-Ex" here means **ITX**, the *International Trunk Exchange*. Bangladesh started its automatic digital ITX in Dhaka in **1983**.
+   **সঠিক উত্তর: D. ১৯৮৩।** এখানে “IT-Ex” বলতে বোঝানো হয়েছে **ITX**, অর্থাৎ *ইন্টারন্যাশনাল ট্রাংক এক্সচেঞ্জ*। বাংলাদেশে ঢাকায় স্বয়ংক্রিয় ডিজিটাল আইটিএক্স চালু হয় **১৯৮৩** সালে।
 
-   An *exchange* is the switching system that connects one telephone line to another. A *trunk exchange* connects long-distance calls, and an *international* trunk exchange connects calls to other countries. Because the 1983 ITX was automatic and digital, people could dial abroad without an operator, and ISD (International Subscriber Dialling) became possible. Banglapedia and BTRC's own timeline list "1983: Automatic digital ITX started in Dhaka".
+   *এক্সচেঞ্জ* হলো সেই সুইচিং ব্যবস্থা, যা এক টেলিফোন লাইনকে আরেকটির সঙ্গে যুক্ত করে। *ট্রাংক এক্সচেঞ্জ* দূরপাল্লার কল যুক্ত করে, আর *আন্তর্জাতিক* ট্রাংক এক্সচেঞ্জ যুক্ত করে অন্য দেশের সঙ্গে কল। ১৯৮৩ সালের আইটিএক্স স্বয়ংক্রিয় ও ডিজিটাল হওয়ায় অপারেটর ছাড়াই বিদেশে ডায়াল করা যেত, ফলে আইএসডি (ইন্টারন্যাশনাল সাবস্ক্রাইবার ডায়ালিং) সম্ভব হয়। বাংলাপিডিয়া ও বিটিআরসির নিজস্ব কালপঞ্জিতে লেখা আছে— “১৯৮৩: ঢাকায় স্বয়ংক্রিয় ডিজিটাল আইটিএক্স চালু”।
 
-   **Why the other options are wrong:**
-   - A. 1972: the year Bangladesh's telecom department was being set up after independence.
-   - B. 1975: the Betbunia satellite earth station opened in June 1975, not the ITX.
-   - C. 1981: the first **digital telex exchange** came in 1981; this is a different service (telex, not ITX).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - A. ১৯৭২: স্বাধীনতার পর বাংলাদেশের টেলিযোগাযোগ বিভাগ গড়ে তোলার বছর।
+   - B. ১৯৭৫: ১৯৭৫ সালের জুনে বেতবুনিয়া ভূ-উপগ্রহ কেন্দ্র চালু হয়, আইটিএক্স নয়।
+   - C. ১৯৮১: ১৯৮১ সালে আসে প্রথম **ডিজিটাল টেলেক্স এক্সচেঞ্জ**; এটি ভিন্ন সেবা (টেলেক্স, আইটিএক্স নয়)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Year | Telecom milestone in Bangladesh |
+   | সাল | বাংলাদেশের টেলিযোগাযোগ মাইলফলক |
    |---|---|
-   | 1975 | Betbunia satellite earth station (Rangamati) |
-   | 1981 | First digital telex exchange |
-   | 1983 | Automatic digital ITX in Dhaka |
-   | 1989 | First mobile phone company (Hutchison Bangladesh Telecom) |
-   | 2002 | BTRC formed (under the Bangladesh Telecommunication Act 2001) |
+   | ১৯৭৫ | বেতবুনিয়া ভূ-উপগ্রহ কেন্দ্র (রাঙামাটি) |
+   | ১৯৮১ | প্রথম ডিজিটাল টেলেক্স এক্সচেঞ্জ |
+   | ১৯৮৩ | ঢাকায় স্বয়ংক্রিয় ডিজিটাল আইটিএক্স |
+   | ১৯৮৯ | প্রথম মোবাইল ফোন কোম্পানি (হাচিসন বাংলাদেশ টেলিকম) |
+   | ২০০২ | বিটিআরসি গঠন (বাংলাদেশ টেলিযোগাযোগ আইন ২০০১-এর অধীনে) |
 
    </blockquote>
    </details>
@@ -7285,25 +7285,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Bogura.** Pundranagar (Pundranagara) was an ancient city whose ruins are now called **Mahasthangarh**, in Shibganj upazila of **Bogura** district.
+   **সঠিক উত্তর: (c) বগুড়া।** পুণ্ড্রনগর (পুণ্ড্রনগরা) ছিল একটি প্রাচীন নগর, যার ধ্বংসাবশেষ এখন **মহাস্থানগড়** নামে পরিচিত; এটি **বগুড়া** জেলার শিবগঞ্জ উপজেলায় অবস্থিত।
 
-   Mahasthangarh lies about 12 km north of Bogura town, on the west bank of the Karatoya river. It was the capital of *Pundravardhana*, one of the kingdoms of ancient Bengal. A Brahmi inscription found there, from about the 3rd century BC (Maurya period), proves how old it is. It is the **oldest known urban (city) archaeological site in Bangladesh**. Alexander Cunningham identified the ruins as Pundranagara in 1879.
+   মহাস্থানগড় বগুড়া শহর থেকে প্রায় ১২ কিলোমিটার উত্তরে, করতোয়া নদীর পশ্চিম তীরে। এটি ছিল প্রাচীন বাংলার অন্যতম রাজ্য *পুণ্ড্রবর্ধন*-এর রাজধানী। সেখানে পাওয়া খ্রিষ্টপূর্ব তৃতীয় শতকের (মৌর্য আমলের) একটি ব্রাহ্মী লিপি এর প্রাচীনত্বের প্রমাণ। এটি **বাংলাদেশের জানা সবচেয়ে প্রাচীন নগর-প্রত্নস্থল**। আলেকজান্ডার কানিংহাম ১৮৭৯ সালে এই ধ্বংসাবশেষকে পুণ্ড্রনগর হিসেবে শনাক্ত করেন।
 
-   **Why the other options are wrong:**
-   - (a) Comilla: its ancient sites are Mainamati and Lalmai (old name of the region: Samatata).
-   - (b) Barishal: its old name is Chandradwip.
-   - (d) Dhaka: its old names include Jahangirnagar.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) কুমিল্লা: এর প্রাচীন নিদর্শন ময়নামতি ও লালমাই (অঞ্চলটির পুরোনো নাম: সমতট)।
+   - (b) বরিশাল: এর পুরোনো নাম চন্দ্রদ্বীপ।
+   - (d) ঢাকা: এর পুরোনো নামগুলোর একটি জাহাঙ্গীরনগর।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Place | Old name |
+   | স্থান | পুরোনো নাম |
    |---|---|
-   | Bogura (Mahasthangarh) | Pundranagar |
-   | Dhaka | Jahangirnagar |
-   | Barishal | Chandradwip |
-   | Chattogram | Chatigaon / Islamabad |
-   | Sylhet | Jalalabad |
-   | Cumilla | Tripura (Samatata region) |
+   | বগুড়া (মহাস্থানগড়) | পুণ্ড্রনগর |
+   | ঢাকা | জাহাঙ্গীরনগর |
+   | বরিশাল | চন্দ্রদ্বীপ |
+   | চট্টগ্রাম | চাটিগাঁও / ইসলামাবাদ |
+   | সিলেট | জালালাবাদ |
+   | কুমিল্লা | ত্রিপুরা (সমতট অঞ্চল) |
 
    </blockquote>
    </details>
@@ -7324,22 +7324,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answers:** i. Bangla Academy; ii. USA (New York); iii. 28 September; iv. 2020; v. Matir Moina (The Clay Bird); vi. ICAN; vii. September on Jessore Road; viii. 4 (see note below); ix. Diamond; x. 2041.
+   **উত্তরসমূহ:** i. বাংলা একাডেমি; ii. যুক্তরাষ্ট্র (নিউইয়র্ক); iii. ২৮ সেপ্টেম্বর; iv. ২০২০; v. মাটির ময়না; vi. আইক্যান (ICAN); vii. সেপ্টেম্বর অন যশোর রোড; viii. ৪ (নিচের নোট দেখুন); ix. হীরা; x. ২০৪১।
 
-   - **i. Bangla Academy** – founded on 3 December 1955 as a direct result of the 1952 Language Movement, to protect and develop the Bengali language.
-   - **ii. USA** – UNDP (United Nations Development Programme) has its headquarters in New York City.
-   - **iii. 28 September** – UNESCO declared it the *International Day for Universal Access to Information* in November 2015; the UN General Assembly also adopted it in 2019. Bangladesh observes it as Information Day (Tottho Odhikar Dibos).
-   - **iv. 2020** – the first 660 MW unit of the Payra 1,320 MW coal-fired plant in Patuakhali, the country's first ultra-supercritical plant, started operating on 15 May 2020. The full plant was inaugurated in March 2022.
-   - **v. Matir Moina** (Tareque Masud, 2002) – Bangladesh's first official submission for the Best Foreign Language Film award (75th Academy Awards).
-   - **vi. ICAN** – International Campaign to Abolish Nuclear Weapons; it won the Nobel Peace Prize in 2017.
-   - **vii. "September on Jessore Road"** – written by Allen Ginsberg in 1971 after he saw the refugee camps along Jessore Road; first published in *The New York Times*.
-   - **viii. 4** – the BIISS study on Bangladesh's blue economy names **four priority sectors**: exploration and use of resources, expanding marine activities, protection of resources, and technology acquisition. These four are a grouping made by the BIISS authors; no source gives the old key's figure of 6. Do not confuse them with the **26 sectors** of blue economy identified by the Ministry of Foreign Affairs.
-   - **ix. Diamond** – the hardest natural substance (10 on the Mohs scale).
-   - **x. 2041** – the government's target year for "Smart Bangladesh".
+   - **i. বাংলা একাডেমি** – বায়ান্নর ভাষা আন্দোলনের সরাসরি ফল হিসেবে ১৯৫৫ সালের ৩ ডিসেম্বর প্রতিষ্ঠিত, বাংলা ভাষার সংরক্ষণ ও উন্নয়নের জন্য।
+   - **ii. যুক্তরাষ্ট্র** – ইউএনডিপি (জাতিসংঘ উন্নয়ন কর্মসূচি)-র সদর দপ্তর নিউইয়র্ক সিটিতে।
+   - **iii. ২৮ সেপ্টেম্বর** – ইউনেস্কো ২০১৫ সালের নভেম্বরে এই দিনটিকে *তথ্য প্রাপ্তির সর্বজনীন অধিকার দিবস* ঘোষণা করে; জাতিসংঘ সাধারণ পরিষদও ২০১৯ সালে এটি গ্রহণ করে। বাংলাদেশে দিনটি তথ্য অধিকার দিবস হিসেবে পালিত হয়।
+   - **iv. ২০২০** – পটুয়াখালীতে ১,৩২০ মেগাওয়াট পায়রা কয়লাভিত্তিক কেন্দ্রের প্রথম ৬৬০ মেগাওয়াট ইউনিট— দেশের প্রথম আল্ট্রা-সুপারক্রিটিক্যাল কেন্দ্র— উৎপাদনে আসে ২০২০ সালের ১৫ মে। পুরো কেন্দ্রটি উদ্বোধন হয় ২০২২ সালের মার্চে।
+   - **v. মাটির ময়না** (তারেক মাসুদ, ২০০২) – সেরা বিদেশি ভাষার চলচ্চিত্র শাখায় (৭৫তম একাডেমি পুরস্কার) বাংলাদেশের প্রথম আনুষ্ঠানিক জমাকৃত ছবি।
+   - **vi. আইক্যান (ICAN)** – ইন্টারন্যাশনাল ক্যাম্পেইন টু অ্যাবলিশ নিউক্লিয়ার উইপনস; এটি ২০১৭ সালে নোবেল শান্তি পুরস্কার পায়।
+   - **vii. “সেপ্টেম্বর অন যশোর রোড”** – ১৯৭১ সালে যশোর রোডের ধারে শরণার্থী শিবির দেখে অ্যালেন গিন্সবার্গ কবিতাটি লেখেন; প্রথম প্রকাশিত হয় *দ্য নিউইয়র্ক টাইমস*-এ।
+   - **viii. ৪** – বাংলাদেশের ব্লু ইকোনমি নিয়ে বিআইআইএসএস-এর গবেষণায় **চারটি অগ্রাধিকার খাতের** কথা বলা হয়েছে: সম্পদ অনুসন্ধান ও ব্যবহার, সামুদ্রিক কর্মকাণ্ডের সম্প্রসারণ, সম্পদ সংরক্ষণ এবং প্রযুক্তি অর্জন। এই চারটি বিভাজন বিআইআইএসএস-এর লেখকদের করা; পুরোনো উত্তরপত্রে দেওয়া ৬ সংখ্যাটির সমর্থনে কোনো উৎস নেই। এগুলোকে পররাষ্ট্র মন্ত্রণালয়ের চিহ্নিত ব্লু ইকোনমির **২৬টি খাতের** সঙ্গে গুলিয়ে ফেলবেন না।
+   - **ix. হীরা** – প্রাকৃতিক পদার্থগুলোর মধ্যে সবচেয়ে কঠিন (মোহ স্কেলে ১০)।
+   - **x. ২০৪১** – “স্মার্ট বাংলাদেশ”-এর জন্য সরকারের নির্ধারিত লক্ষ্যবছর।
 
-   **Remember for the exam**
-   - Bangladesh won the maritime cases with Myanmar (2012) and India (2014), which opened up the blue economy.
-   - Smart Bangladesh has four pillars: Smart Citizen, Smart Government, Smart Economy, Smart Society.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মিয়ানমারের (২০১২) ও ভারতের (২০১৪) সঙ্গে সমুদ্রসীমা মামলায় বাংলাদেশের জয়ই ব্লু ইকোনমির দরজা খুলে দেয়।
+   - স্মার্ট বাংলাদেশের চারটি স্তম্ভ: স্মার্ট সিটিজেন, স্মার্ট গভর্নমেন্ট, স্মার্ট ইকোনমি, স্মার্ট সোসাইটি।
 
    </blockquote>
    </details>
@@ -7359,22 +7359,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: (ক) the United States, (খ) Turkey (Türkiye), (গ) International Rice Research Institute.** This is a short written-style question with three parts and no options.
+   **উত্তর: (ক) যুক্তরাষ্ট্র, (খ) তুরস্ক (তুর্কিয়ে), (গ) আন্তর্জাতিক ধান গবেষণা ইনস্টিটিউট।** এটি তিন অংশবিশিষ্ট সংক্ষিপ্ত লিখিত-ধাঁচের প্রশ্ন, এতে কোনো অপশন নেই।
 
-   - **(ক) Hawaii:** The Hawaiian Islands are a state of the United States of America. Hawaii joined on 21 August 1959 as the 50th (last) US state. Its capital is Honolulu, on the island of Oʻahu.
-   - **(খ) A country in two continents:** Turkey is the classic example. Most of it (Anatolia) is in West Asia, and a small part (East Thrace, with half of Istanbul) is in Southeast Europe. Other correct answers: Russia and Kazakhstan (Europe and Asia), Egypt (Africa and Asia, through the Sinai Peninsula).
-   - **(গ) IRRI:** International Rice Research Institute. It was founded in 1960 and its headquarters is in Los Baños, Philippines. It develops better rice varieties for poor rice-growing countries, including Bangladesh.
+   - **(ক) হাওয়াই:** হাওয়াই দ্বীপপুঞ্জ যুক্তরাষ্ট্রের একটি অঙ্গরাজ্য। ১৯৫৯ সালের ২১ আগস্ট এটি ৫০তম (সর্বশেষ) অঙ্গরাজ্য হিসেবে যুক্ত হয়। ওয়াহু দ্বীপে অবস্থিত এর রাজধানী হনোলুলু।
+   - **(খ) দুই মহাদেশে অবস্থিত দেশ:** তুরস্কই এর চিরায়ত উদাহরণ। দেশটির বেশির ভাগ অংশ (আনাতোলিয়া) পশ্চিম এশিয়ায়, আর ছোট একটি অংশ (পূর্ব থ্রেস, যার মধ্যে ইস্তাম্বুলের অর্ধেক পড়ে) দক্ষিণ-পূর্ব ইউরোপে। আরও সঠিক উত্তর: রাশিয়া ও কাজাখস্তান (ইউরোপ ও এশিয়া), মিসর (সিনাই উপদ্বীপের মাধ্যমে আফ্রিকা ও এশিয়া)।
+   - **(গ) ইরি (IRRI):** ইন্টারন্যাশনাল রাইস রিসার্চ ইনস্টিটিউট। ১৯৬০ সালে প্রতিষ্ঠিত, সদর দপ্তর ফিলিপাইনের লস বানোসে। এটি বাংলাদেশসহ দরিদ্র ধান-উৎপাদনকারী দেশগুলোর জন্য উন্নত ধানের জাত উদ্ভাবন করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | 50th US state | Hawaii (1959) |
-   | 49th US state | Alaska (1959) |
-   | Turkey's capital | Ankara |
-   | City in two continents | Istanbul |
-   | IRRI headquarters | Los Baños, Philippines |
-   | BRRI (Bangladesh Rice Research Institute) | Gazipur |
+   | যুক্তরাষ্ট্রের ৫০তম অঙ্গরাজ্য | হাওয়াই (১৯৫৯) |
+   | যুক্তরাষ্ট্রের ৪৯তম অঙ্গরাজ্য | আলাস্কা (১৯৫৯) |
+   | তুরস্কের রাজধানী | আঙ্কারা |
+   | দুই মহাদেশে অবস্থিত শহর | ইস্তাম্বুল |
+   | ইরির সদর দপ্তর | লস বানোস, ফিলিপাইন |
+   | ব্রি (বাংলাদেশ ধান গবেষণা ইনস্টিটিউট) | গাজীপুর |
 
    </blockquote>
    </details>
