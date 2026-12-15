@@ -4017,23 +4017,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) রাষ্ট্রপতি (the President).** Article 118 of the Constitution of Bangladesh says the President appoints the Chief Election Commissioner (CEC) and the other Election Commissioners.
+   **সঠিক উত্তর: (c) রাষ্ট্রপতি।** বাংলাদেশের সংবিধানের ১১৮ অনুচ্ছেদ অনুযায়ী প্রধান নির্বাচন কমিশনার (সিইসি) ও অন্যান্য নির্বাচন কমিশনারকে নিয়োগ দেন রাষ্ট্রপতি।
 
-   The *Election Commission* is the body that runs national and local elections. Article 118(1) says the President makes these appointments, *subject to any law made for that purpose*. Parliament passed that law only in January 2022: the **Chief Election Commissioner and Other Election Commissioners Appointment Act, 2022**. Under it, the President forms a six-member **search committee**, headed by an Appellate Division judge whom the Chief Justice nominates. The committee proposes two names for each post. The President then picks and appoints the CEC.
+   *নির্বাচন কমিশন* হলো সেই সংস্থা, যা জাতীয় ও স্থানীয় নির্বাচন পরিচালনা করে। ১১৮(১) অনুচ্ছেদে বলা আছে, রাষ্ট্রপতি এই নিয়োগ দেবেন, *এ বিষয়ে প্রণীত যেকোনো আইনের বিধান সাপেক্ষে*। সংসদ সেই আইনটি পাস করে ২০২২ সালের জানুয়ারিতে: **প্রধান নির্বাচন কমিশনার ও অন্যান্য নির্বাচন কমিশনার নিয়োগ আইন, ২০২২**। এ আইন অনুযায়ী রাষ্ট্রপতি ছয় সদস্যের একটি **সার্চ কমিটি** গঠন করেন, যার প্রধান হন আপিল বিভাগের একজন বিচারপতি, যাঁকে মনোনয়ন দেন প্রধান বিচারপতি। কমিটি প্রতিটি পদের জন্য দুটি করে নাম প্রস্তাব করে। এরপর রাষ্ট্রপতি বেছে নিয়ে সিইসি নিয়োগ দেন।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(a) Prime Minister:** The PM does not appoint the CEC. (In practice the President often acts on the PM's advice, but the appointing authority in the Constitution is the President.)
-   - **(b) Search committee:** It only **recommends** names; it does not appoint anyone.
-   - **(d) Chief Justice:** The Chief Justice only nominates the judge who heads the search committee.
+   - **(a) প্রধানমন্ত্রী:** প্রধানমন্ত্রী সিইসি নিয়োগ দেন না। (বাস্তবে রাষ্ট্রপতি প্রায়ই প্রধানমন্ত্রীর পরামর্শে কাজ করেন, তবে সংবিধানে নিয়োগদানকারী কর্তৃপক্ষ রাষ্ট্রপতি।)
+   - **(b) সার্চ কমিটি:** এটি কেবল নাম **সুপারিশ** করে; কাউকে নিয়োগ দেয় না।
+   - **(d) প্রধান বিচারপতি:** প্রধান বিচারপতি কেবল সার্চ কমিটির প্রধান হিসেবে বিচারপতিকে মনোনয়ন দেন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Election Commission: Articles **118–126** of the Constitution.
-   - Term of the CEC and Commissioners: **5 years**.
-   - First CEC of Bangladesh: **Justice Md. Idris** (1972).
-   - The first search committee was formed in 2012; the first one under a law was formed on 5 February 2022.
-   - The President also appoints the Chief Justice, the Attorney General and the Comptroller and Auditor General.
+   - নির্বাচন কমিশন: সংবিধানের **১১৮–১২৬** অনুচ্ছেদ।
+   - সিইসি ও কমিশনারদের মেয়াদ: **৫ বছর**।
+   - বাংলাদেশের প্রথম সিইসি: **বিচারপতি মোহাম্মদ ইদ্রিস** (১৯৭২)।
+   - প্রথম সার্চ কমিটি গঠিত হয় ২০১২ সালে; আইনের অধীনে প্রথম সার্চ কমিটি গঠিত হয় ৫ ফেব্রুয়ারি ২০২২ তারিখে।
+   - রাষ্ট্রপতি প্রধান বিচারপতি, অ্যাটর্নি জেনারেল ও মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রককেও নিয়োগ দেন।
 
    </blockquote>
    </details>
@@ -4050,26 +4050,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) ০৩ই মার্চ ১৯৭১ (3 March 1971).** On this day, at a mass rally at Paltan Maidan in Dhaka, the student leaders read out the "Manifesto of Independence" (স্বাধীনতার ইশতেহার), which named Sheikh Mujibur Rahman the Father of the Nation (জাতির পিতা).
+   **সঠিক উত্তর: (d) ০৩ই মার্চ ১৯৭১।** এই দিনে ঢাকার পল্টন ময়দানের জনসভায় ছাত্রনেতারা ‘স্বাধীনতার ইশতেহার’ পাঠ করেন, যেখানে শেখ মুজিবুর রহমানকে জাতির পিতা হিসেবে আখ্যায়িত করা হয়।
 
-   The rally was organised by the *Swadhin Bangla Kendriya Chhatra Sangram Parishad* (Central Students' Action Council for Independent Bangladesh). Chhatra League general secretary **Shajahan Siraj** read the manifesto, and Nure Alam Siddiqui chaired the meeting. The same manifesto named "Amar Sonar Bangla" as the national anthem and called Sheikh Mujib the supreme commander of the freedom struggle. Bangabandhu himself came to the rally and called for the non-cooperation movement.
+   সমাবেশটি আয়োজন করে *স্বাধীন বাংলা কেন্দ্রীয় ছাত্র সংগ্রাম পরিষদ*। ছাত্রলীগের সাধারণ সম্পাদক **শাজাহান সিরাজ** ইশতেহার পাঠ করেন, আর সভায় সভাপতিত্ব করেন নূরে আলম সিদ্দিকী। একই ইশতেহারে ‘আমার সোনার বাংলা’-কে জাতীয় সংগীত এবং শেখ মুজিবকে স্বাধীনতা সংগ্রামের সর্বাধিনায়ক ঘোষণা করা হয়। বঙ্গবন্ধু নিজে ওই সমাবেশে এসে অসহযোগ আন্দোলনের ডাক দেন।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(a) 3 January 1972:** Bangabandhu was still in Pakistan; he returned home on 10 January 1972.
-   - **(b) 16 December 1971:** That is Victory Day, when Pakistani forces surrendered.
-   - **(c) 26 March 1972:** That was the first anniversary of Independence Day, not the date of this title.
+   - **(a) ৩ জানুয়ারি ১৯৭২:** বঙ্গবন্ধু তখনো পাকিস্তানে; তিনি দেশে ফেরেন ১০ জানুয়ারি ১৯৭২-এ।
+   - **(b) ১৬ ডিসেম্বর ১৯৭১:** এটি বিজয় দিবস, যেদিন পাকিস্তানি বাহিনী আত্মসমর্পণ করে।
+   - **(c) ২৬ মার্চ ১৯৭২:** এটি স্বাধীনতা দিবসের প্রথম বার্ষিকী, এই উপাধি দেওয়ার তারিখ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Date | Event |
+   | তারিখ | ঘটনা |
    |---|---|
-   | 23 Feb 1969 | Title "Bangabandhu" given at the Race Course (Tofail Ahmed) |
-   | 2 Mar 1971 | Flag of independent Bangladesh first raised at Dhaka University (ASM Abdur Rob) |
-   | 3 Mar 1971 | Manifesto of Independence read at Paltan; "Father of the Nation" |
-   | 7 Mar 1971 | Historic speech at the Race Course |
-   | 26 Mar 1971 | Declaration of independence |
-   | 10 Jan 1972 | Return to independent Bangladesh |
+   | ২৩ ফেব্রুয়ারি ১৯৬৯ | রেসকোর্সে ‘বঙ্গবন্ধু’ উপাধি প্রদান (তোফায়েল আহমেদ) |
+   | ২ মার্চ ১৯৭১ | ঢাকা বিশ্ববিদ্যালয়ে স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলন (আ স ম আবদুর রব) |
+   | ৩ মার্চ ১৯৭১ | পল্টনে স্বাধীনতার ইশতেহার পাঠ; ‘জাতির পিতা’ |
+   | ৭ মার্চ ১৯৭১ | রেসকোর্সে ঐতিহাসিক ভাষণ |
+   | ২৬ মার্চ ১৯৭১ | স্বাধীনতার ঘোষণা |
+   | ১০ জানুয়ারি ১৯৭২ | স্বাধীন বাংলাদেশে প্রত্যাবর্তন |
 
    </blockquote>
    </details>
@@ -4086,22 +4086,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) কর্ণফুলী (Karnaphuli).** Karnaphuli is not a Bangladesh–Myanmar common river. It starts in the Lushai Hills of **Mizoram, India**, and flows through Rangamati and Chattogram into the Bay of Bengal.
+   **সঠিক উত্তর: (d) কর্ণফুলী।** কর্ণফুলী বাংলাদেশ–মিয়ানমারের অভিন্ন নদী নয়। এর উৎপত্তি **ভারতের মিজোরামের** লুসাই পাহাড়ে, আর এটি রাঙামাটি ও চট্টগ্রাম হয়ে বঙ্গোপসাগরে পড়েছে।
 
-   A *common river* (অভিন্ন নদী) is a river that flows through, or along the border of, two countries. Bangladesh shares **57** common rivers: **54 with India** and **3 with Myanmar**. The three Myanmar rivers are Naf, Sangu and Matamuhuri. They rise in, or run along, the Arakan hills on the Myanmar side.
+   *অভিন্ন নদী* হলো এমন নদী, যা দুটি দেশের ভেতর দিয়ে বা সীমানা বরাবর প্রবাহিত হয়। বাংলাদেশের অভিন্ন নদী **৫৭**টি: **ভারতের সঙ্গে ৫৪** ও **মিয়ানমারের সঙ্গে ৩**। মিয়ানমারের সঙ্গে তিনটি নদী হলো নাফ, সাঙ্গু ও মাতামুহুরী। এগুলোর উৎপত্তি মিয়ানমারের দিকের আরাকান পাহাড়ে, কিংবা এগুলো ওই পাহাড় ঘেঁষে বয়ে গেছে।
 
-   Why the other options are wrong (they **are** Myanmar common rivers):
+   বাকি অপশনগুলো কেন ভুল (এগুলো মিয়ানমারের সঙ্গে অভিন্ন নদী **হ্যাঁ**):
 
-   - **(a) Sangu:** Rises in the Arakan hills of Myanmar, flows through Bandarban and Chattogram.
-   - **(b) Matamuhuri:** Comes from the hills on the Myanmar side and flows through Bandarban and Cox's Bazar.
-   - **(c) Naf:** Its lower part forms the border between Bangladesh (Teknaf) and Myanmar.
+   - **(a) সাঙ্গু:** উৎপত্তি মিয়ানমারের আরাকান পাহাড়ে, প্রবাহিত হয়েছে বান্দরবান ও চট্টগ্রাম দিয়ে।
+   - **(b) মাতামুহুরী:** মিয়ানমারের দিকের পাহাড় থেকে এসে বয়ে গেছে বান্দরবান ও কক্সবাজার দিয়ে।
+   - **(c) নাফ:** এর নিম্নাংশ বাংলাদেশ (টেকনাফ) ও মিয়ানমারের মধ্যে সীমানা তৈরি করেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Total common rivers: **57** (India 54 + Myanmar 3).
-   - **Naf** is the border river with Myanmar; it ends in the Bay of Bengal.
-   - **Karnaphuli:** origin Mizoram (Lushai Hills); Kaptai dam and Kaptai lake are on it; Chattogram port sits on it; the Bangabandhu tunnel runs under it.
-   - **Halda** (Chattogram) rises and ends inside Bangladesh and is a natural carp breeding ground.
+   - মোট অভিন্ন নদী: **৫৭** (ভারত ৫৪ + মিয়ানমার ৩)।
+   - **নাফ** মিয়ানমারের সঙ্গে সীমান্ত নদী; এটি গিয়ে পড়েছে বঙ্গোপসাগরে।
+   - **কর্ণফুলী:** উৎপত্তি মিজোরামে (লুসাই পাহাড়); এর ওপরেই কাপ্তাই বাঁধ ও কাপ্তাই হ্রদ; এর তীরে চট্টগ্রাম বন্দর; এর নিচ দিয়ে গেছে বঙ্গবন্ধু টানেল।
+   - **হালদা** (চট্টগ্রাম) নদীর উৎপত্তি ও সমাপ্তি বাংলাদেশের ভেতরেই, আর এটি কার্প মাছের প্রাকৃতিক প্রজননক্ষেত্র।
 
    </blockquote>
    </details>
@@ -4118,26 +4118,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ১৬ ডিসেম্বর ১৯৭২.** The Constitution of Bangladesh came into effect on 16 December 1972, the first anniversary of Victory Day.
+   **সঠিক উত্তর: (b) ১৬ ডিসেম্বর ১৯৭২।** বাংলাদেশের সংবিধান কার্যকর হয় ১৯৭২ সালের ১৬ ডিসেম্বর, বিজয় দিবসের প্রথম বার্ষিকীতে।
 
-   A *constitution* is the supreme law of a country. It sets up the main organs of the state and lists the rights of citizens. Bangladesh's Constituent Assembly (গণপরিষদ) **adopted** the constitution on **4 November 1972**. It was then given effect from **16 December 1972**, so that the new law began on the first Victory Day after the war. Until then, the Proclamation of Independence and the Provisional Constitution Order ran the country.
+   *সংবিধান* হলো একটি দেশের সর্বোচ্চ আইন। এটি রাষ্ট্রের প্রধান অঙ্গগুলো প্রতিষ্ঠা করে এবং নাগরিকদের অধিকার লিপিবদ্ধ করে। বাংলাদেশের গণপরিষদ সংবিধানটি **গ্রহণ করে ৪ নভেম্বর ১৯৭২** তারিখে। এরপর একে কার্যকর করা হয় **১৬ ডিসেম্বর ১৯৭২** থেকে, যাতে যুদ্ধের পর প্রথম বিজয় দিবসেই নতুন আইনটি চালু হয়। তার আগ পর্যন্ত দেশ চলেছে স্বাধীনতার ঘোষণাপত্র ও অস্থায়ী সংবিধান আদেশের ভিত্তিতে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(a) 16 December 1971:** This is Victory Day itself; there was no constitution yet.
-   - **(c) 26 March 1972:** First anniversary of Independence Day; the draft was not even ready.
-   - **(d) 26 March 1973:** A random later date; the constitution was already in force.
+   - **(a) ১৬ ডিসেম্বর ১৯৭১:** এটি বিজয় দিবস নিজেই; তখনো কোনো সংবিধান ছিল না।
+   - **(c) ২৬ মার্চ ১৯৭২:** স্বাধীনতা দিবসের প্রথম বার্ষিকী; তখনো খসড়াই তৈরি হয়নি।
+   - **(d) ২৬ মার্চ ১৯৭৩:** পরের একটি এলোমেলো তারিখ; সংবিধান তখন কার্যকরই হয়ে গেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Event | Date / fact |
+   | ঘটনা | তারিখ / তথ্য |
    |---|---|
-   | Drafting committee formed | 11 April 1972, 34 members, head Dr. Kamal Hossain |
-   | Draft placed in the Assembly | 12 October 1972 |
-   | Adopted (Constitution Day) | 4 November 1972 |
-   | Came into force | 16 December 1972 |
-   | Hand-written by | A.K.M. Abdur Rouf |
-   | Size | 11 parts, 153 articles |
+   | খসড়া কমিটি গঠন | ১১ এপ্রিল ১৯৭২, ৩৪ সদস্য, প্রধান ড. কামাল হোসেন |
+   | গণপরিষদে খসড়া উত্থাপন | ১২ অক্টোবর ১৯৭২ |
+   | গৃহীত (সংবিধান দিবস) | ৪ নভেম্বর ১৯৭২ |
+   | কার্যকর | ১৬ ডিসেম্বর ১৯৭২ |
+   | হস্তলিখিত কপি | এ কে এম আবদুর রউফ |
+   | আকার | ১১ ভাগ, ১৫৩ অনুচ্ছেদ |
 
    </blockquote>
    </details>
@@ -4154,25 +4154,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) চাঁপাইনবাবগঞ্জ (Chapainawabganj).** Bir Sreshtho Captain Mohiuddin Jahangir is buried in the premises of the historic **Choto Sona Masjid** at Shibganj in Chapainawabganj.
+   **সঠিক উত্তর: (ঘ) চাঁপাইনবাবগঞ্জ।** বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর সমাহিত আছেন চাঁপাইনবাবগঞ্জের শিবগঞ্জে ঐতিহাসিক **ছোট সোনা মসজিদ** প্রাঙ্গণে।
 
-   *Bir Sreshtho* is the highest gallantry award of Bangladesh. Seven freedom fighters received it, all after their death. Captain Mohiuddin Jahangir fought in Sector 7. He was killed on 14 December 1971 while leading an attack on Pakistani positions at Rehaichar, near Chapainawabganj town. His comrades recovered his body and buried him at Sona Masjid, as he had wished, near another freedom fighter, Major Nazmul Haque.
+   *বীরশ্রেষ্ঠ* বাংলাদেশের সর্বোচ্চ বীরত্বসূচক খেতাব। সাতজন মুক্তিযোদ্ধা এটি পেয়েছেন, সবাই মরণোত্তরভাবে। ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর যুদ্ধ করেছেন ৭ নম্বর সেক্টরে। ১৯৭১ সালের ১৪ ডিসেম্বর চাঁপাইনবাবগঞ্জ শহরের কাছে রেহাইচরে পাকিস্তানি অবস্থানে আক্রমণের নেতৃত্ব দিতে গিয়ে তিনি শহীদ হন। সহযোদ্ধারা তাঁর মরদেহ উদ্ধার করে তাঁর ইচ্ছা অনুযায়ী সোনা মসজিদ প্রাঙ্গণে, আরেক মুক্তিযোদ্ধা মেজর নাজমুল হকের কবরের পাশে সমাহিত করেন।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) Naogaon, (খ) Natore, (গ) Joypurhat:** These are nearby districts of Rajshahi division, but his grave is not there.
+   - **(ক) নওগাঁ, (খ) নাটোর, (গ) জয়পুরহাট:** এগুলো রাজশাহী বিভাগের কাছাকাছি জেলা, তবে তাঁর কবর সেখানে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Bir Sreshtho | Force | Grave |
+   | বীরশ্রেষ্ঠ | বাহিনী | সমাধি |
    |---|---|---|
-   | Mohiuddin Jahangir | Army | Choto Sona Masjid, Chapainawabganj |
-   | Mostafa Kamal | Army | Daruin, Akhaura, Brahmanbaria |
-   | Munshi Abdur Rouf | EPR | Naniarchar, Rangamati |
-   | Nur Mohammad Sheikh | EPR | Kashipur, Sharsha, Jashore |
-   | Ruhul Amin | Navy | Bagmara, by the Rupsha river, Khulna |
-   | Hamidur Rahman | Army | Mirpur Martyred Intellectuals' Graveyard (brought from Tripura, 2007) |
-   | Matiur Rahman | Air Force | Mirpur Martyred Intellectuals' Graveyard (brought from Karachi, 2006) |
+   | মহিউদ্দিন জাহাঙ্গীর | সেনাবাহিনী | ছোট সোনা মসজিদ, চাঁপাইনবাবগঞ্জ |
+   | মোস্তফা কামাল | সেনাবাহিনী | দরুইন, আখাউড়া, ব্রাহ্মণবাড়িয়া |
+   | মুন্সী আব্দুর রউফ | ইপিআর | নানিয়ারচর, রাঙামাটি |
+   | নূর মোহাম্মদ শেখ | ইপিআর | কাশিপুর, শার্শা, যশোর |
+   | রুহুল আমিন | নৌবাহিনী | বাগমারা, রূপসা নদীর তীরে, খুলনা |
+   | হামিদুর রহমান | সেনাবাহিনী | মিরপুর শহীদ বুদ্ধিজীবী কবরস্থান (ত্রিপুরা থেকে আনা, ২০০৭) |
+   | মতিউর রহমান | বিমানবাহিনী | মিরপুর শহীদ বুদ্ধিজীবী কবরস্থান (করাচি থেকে আনা, ২০০৬) |
 
    </blockquote>
    </details>
@@ -4189,22 +4189,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer as keyed: (গ) সব্যসাচী হাজরা (Sabyasachi Hazra).** Question banks credit the artist Sabyasachi Hazra with the logo of the Golden Jubilee of Independence (স্বাধীনতার সুবর্ণজয়ন্তী).
+   **উত্তরপত্র অনুযায়ী উত্তর: (গ) সব্যসাচী হাজরা।** প্রশ্নব্যাংকগুলোতে স্বাধীনতার সুবর্ণজয়ন্তীর লোগোর নকশাকার হিসেবে শিল্পী সব্যসাচী হাজরার নাম উল্লেখ করা হয়।
 
-   The *Golden Jubilee* means the 50th anniversary. Bangladesh marked 50 years of independence from **26 March 2021**, and the celebration was later extended to 31 March 2022, alongside the *Mujib Borsho* (birth centenary of Bangabandhu, 17 March 2020 to 16 December 2021). The National Committee for the celebration released the official logo, and the Prime Minister unveiled it at the "Mujib Chirantan" programme in March 2021. Sabyasachi Hazra is a well-known Bangladeshi graphic artist and book-cover designer.
+   *সুবর্ণজয়ন্তী* মানে ৫০তম বার্ষিকী। বাংলাদেশ স্বাধীনতার ৫০ বছর উদ্‌যাপন শুরু করে **২৬ মার্চ ২০২১** থেকে, আর পরে এই উদ্‌যাপন ২০২২ সালের ৩১ মার্চ পর্যন্ত বাড়ানো হয়; পাশাপাশি চলছিল *মুজিববর্ষ* (বঙ্গবন্ধুর জন্মশতবার্ষিকী, ১৭ মার্চ ২০২০ থেকে ১৬ ডিসেম্বর ২০২১)। উদ্‌যাপনের জাতীয় বাস্তবায়ন কমিটি আনুষ্ঠানিক লোগোটি প্রকাশ করে, আর প্রধানমন্ত্রী ২০২১ সালের মার্চে ‘মুজিব চিরন্তন’ অনুষ্ঠানে এর মোড়ক উন্মোচন করেন। সব্যসাচী হাজরা বাংলাদেশের একজন সুপরিচিত গ্রাফিক শিল্পী ও প্রচ্ছদশিল্পী।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) Ramendu Majumdar:** He is a theatre personality and actor, not the logo's designer.
-   - **(খ) Pradip Chakraborty:** Not credited with this logo.
-   - **(ঘ) ক and খ both:** Wrong, because neither (ক) nor (খ) designed it.
+   - **(ক) রামেন্দু মজুমদার:** তিনি নাট্যব্যক্তিত্ব ও অভিনেতা, এই লোগোর নকশাকার নন।
+   - **(খ) প্রদীপ চক্রবর্তী:** এই লোগোর সঙ্গে তাঁর নাম যুক্ত নয়।
+   - **(ঘ) ক ও খ উভয়ই:** ভুল, কারণ (ক) বা (খ) কেউই এটি নকশা করেননি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Golden Jubilee of Independence: 26 March 2021 (50 years).
-   - Mujib Borsho (birth centenary): 17 March 2020 to 16 December 2021.
-   - Bangladesh got final UN approval to graduate from LDC status on 24 November 2021, during the jubilee year.
-   - 50 years of Victory: 16 December 2021.
+   - স্বাধীনতার সুবর্ণজয়ন্তী: ২৬ মার্চ ২০২১ (৫০ বছর)।
+   - মুজিববর্ষ (জন্মশতবার্ষিকী): ১৭ মার্চ ২০২০ থেকে ১৬ ডিসেম্বর ২০২১।
+   - এলডিসি থেকে উত্তরণের চূড়ান্ত জাতিসংঘ অনুমোদন বাংলাদেশ পায় ২৪ নভেম্বর ২০২১ তারিখে, এই জয়ন্তীবর্ষেই।
+   - বিজয়ের ৫০ বছর: ১৬ ডিসেম্বর ২০২১।
 
    </blockquote>
    </details>
