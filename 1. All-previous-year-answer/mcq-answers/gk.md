@@ -16214,22 +16214,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Angel Falls ("অ্যাঙ্গেল").** Angel Falls in Venezuela is the highest waterfall in the world, with a total height of about 979 metres.
+   **সঠিক উত্তর: (ঘ) অ্যাঞ্জেল জলপ্রপাত।** ভেনেজুয়েলার অ্যাঞ্জেল জলপ্রপাতই পৃথিবীর সর্বোচ্চ জলপ্রপাত, যার মোট উচ্চতা প্রায় ৯৭৯ মিটার।
 
-   A waterfall's *height* is how far the water falls from the top edge to the bottom. Angel Falls drops from the edge of a flat-topped mountain in the Guiana Highlands of south-eastern Venezuela. It is also the tallest *uninterrupted* waterfall: its longest single drop is about 807 metres. It is named after Jimmie Angel, an American pilot who flew over it in the 1930s.
+   জলপ্রপাতের *উচ্চতা* মানে পানি উপরের কিনারা থেকে নিচ পর্যন্ত কতটা নামে। দক্ষিণ-পূর্ব ভেনেজুয়েলার গায়ানা উচ্চভূমির একটি সমতল-চূড়া পাহাড়ের কিনারা থেকে অ্যাঞ্জেল জলপ্রপাত নেমে আসে। এটি সবচেয়ে উঁচু *অবিচ্ছিন্ন* জলপ্রপাতও: এর দীর্ঘতম একক পতন প্রায় ৮০৭ মিটার। ১৯৩০-এর দশকে এর উপর দিয়ে উড়ে যাওয়া মার্কিন পাইলট জিমি অ্যাঞ্জেলের নামে এর নামকরণ।
 
-   **Why the other options are wrong:**
-   - **Niagara Falls** – famous for its huge volume of water, but it is only about 50 metres high.
-   - **Victoria Falls** – on the Zambezi River in Africa; it is famous for being very wide, not for being the highest.
-   - **"টুভেলু" (Tuvalu)** – Tuvalu is a small island country in the Pacific, not a waterfall.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **নায়াগ্রা জলপ্রপাত** – বিপুল পানির প্রবাহের জন্য বিখ্যাত, তবে এর উচ্চতা মাত্র প্রায় ৫০ মিটার।
+   - **ভিক্টোরিয়া জলপ্রপাত** – আফ্রিকার জাম্বেজি নদীতে; এটি বিখ্যাত অত্যন্ত চওড়া হওয়ার জন্য, সর্বোচ্চ হওয়ার জন্য নয়।
+   - **“টুভালু”** – টুভালু প্রশান্ত মহাসাগরের একটি ছোট দ্বীপরাষ্ট্র, কোনো জলপ্রপাত নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Waterfall | Location | Known for |
+   | জলপ্রপাত | অবস্থান | যে কারণে পরিচিত |
    |---|---|---|
-   | Angel Falls | Venezuela | Highest in the world |
-   | Niagara Falls | USA–Canada border | Large volume, very famous |
-   | Victoria Falls | Zambia–Zimbabwe (Zambezi River) | Very wide curtain of water |
+   | অ্যাঞ্জেল জলপ্রপাত | ভেনেজুয়েলা | পৃথিবীর সর্বোচ্চ |
+   | নায়াগ্রা জলপ্রপাত | যুক্তরাষ্ট্র-কানাডা সীমান্ত | বিপুল পানির প্রবাহ, অত্যন্ত বিখ্যাত |
+   | ভিক্টোরিয়া জলপ্রপাত | জাম্বিয়া-জিম্বাবুয়ে (জাম্বেজি নদী) | পানির অত্যন্ত চওড়া পর্দা |
 
    </blockquote>
    </details>
@@ -16246,20 +16246,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Maldives ("মালদ্বীপ").** The Maldives is the smallest country in Asia, with a land area of only about 298 square kilometres.
+   **সঠিক উত্তর: (ক) মালদ্বীপ।** এশিয়ার ক্ষুদ্রতম দেশ মালদ্বীপ, যার স্থলভাগের আয়তন মাত্র প্রায় ২৯৮ বর্গকিলোমিটার।
 
-   The Maldives is a chain of about a thousand small coral islands in the Indian Ocean, south-west of Sri Lanka. Its land is very small, but it is spread over a very large area of ocean. It is also the lowest-lying country in the world, so rising sea levels are a serious danger for it. Its capital is Malé.
+   মালদ্বীপ শ্রীলঙ্কার দক্ষিণ-পশ্চিমে ভারত মহাসাগরে অবস্থিত প্রায় এক হাজার ছোট প্রবাল দ্বীপের একটি শৃঙ্খল। এর স্থলভাগ অত্যন্ত ছোট, কিন্তু তা ছড়িয়ে আছে মহাসাগরের বিশাল এলাকাজুড়ে। এটি পৃথিবীর সবচেয়ে নিচু দেশও, তাই সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধি এর জন্য মারাত্মক বিপদ। এর রাজধানী মালে।
 
-   **Why the other options are wrong:**
-   - **Kuwait** – a small Gulf country, but many times larger than the Maldives.
-   - **Bhutan** – a small Himalayan kingdom, but still far larger than the Maldives.
-   - **Brunei** – a small country on the island of Borneo, also much bigger than the Maldives.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **কুয়েত** – উপসাগরীয় অঞ্চলের ছোট দেশ, তবে মালদ্বীপের চেয়ে বহুগুণ বড়।
+   - **ভুটান** – হিমালয়ের ছোট একটি রাজ্য, তবু মালদ্বীপের চেয়ে অনেক বড়।
+   - **ব্রুনাই** – বোর্নিও দ্বীপের একটি ছোট দেশ, এটিও মালদ্বীপের চেয়ে অনেক বড়।
 
-   **Remember for the exam:**
-   - Smallest country of Asia: **Maldives** (about 298 km²).
-   - Other very small Asian countries: Singapore and Bahrain.
-   - Maldives is a member of **SAARC** and its capital is **Malé**.
-   - Smallest country of the world: **Vatican City**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - এশিয়ার ক্ষুদ্রতম দেশ: **মালদ্বীপ** (প্রায় ২৯৮ বর্গকিমি)।
+   - এশিয়ার আরও কয়েকটি অত্যন্ত ছোট দেশ: সিঙ্গাপুর ও বাহরাইন।
+   - মালদ্বীপ **সার্কের** সদস্য এবং এর রাজধানী **মালে**।
+   - পৃথিবীর ক্ষুদ্রতম দেশ: **ভ্যাটিকান সিটি**।
 
    </blockquote>
    </details>
@@ -16276,23 +16276,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Ladakh ("লাদাখ").** Ladakh is a cold desert: it gets very little rain, and it is cold because it lies at a very high altitude in the Himalayas.
+   **সঠিক উত্তর: (ঘ) লাদাখ।** লাদাখ একটি শীতল মরুভূমি: এখানে বৃষ্টি হয় অত্যন্ত কম, আর হিমালয়ের অত্যন্ত উঁচুতে অবস্থিত বলে এটি শীতল।
 
-   A *desert* is any place that gets very little rainfall, not just a hot sandy place. A *cold desert* is a desert where temperatures stay low for much of the year. Ladakh, in northern India, lies behind the high Himalayan ranges. The mountains block the rain-bearing monsoon winds, so the land stays dry. Its great height makes the air thin and cold, and winters are freezing.
+   *মরুভূমি* বলতে কেবল গরম বালুময় এলাকা বোঝায় না, বরং এমন যেকোনো স্থান বোঝায় যেখানে বৃষ্টিপাত অত্যন্ত কম। *শীতল মরুভূমি* হলো এমন মরুভূমি, যেখানে বছরের বড় অংশজুড়ে তাপমাত্রা কম থাকে। উত্তর ভারতের লাদাখ অবস্থিত উঁচু হিমালয় পর্বতশ্রেণির আড়ালে। পাহাড় বৃষ্টি বয়ে আনা মৌসুমি বায়ুকে আটকে দেয়, ফলে ভূমি শুষ্ক থেকে যায়। অত্যন্ত উঁচুতে হওয়ায় বাতাস পাতলা ও ঠান্ডা, আর শীতকাল হাড়কাঁপানো।
 
-   **Why the other options are wrong:**
-   - **Sahara** – the largest *hot* desert in the world, in North Africa.
-   - **Arabian Desert** – a hot desert covering most of the Arabian Peninsula.
-   - **"লাব আলখালি" (Rub' al Khali)** – the "Empty Quarter", a hot sandy desert that is part of the Arabian Desert.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **সাহারা** – উত্তর আফ্রিকার, পৃথিবীর বৃহত্তম *উষ্ণ* মরুভূমি।
+   - **আরব মরুভূমি** – আরব উপদ্বীপের বেশির ভাগজুড়ে বিস্তৃত একটি উষ্ণ মরুভূমি।
+   - **“রুব আল খালি”** – “শূন্য প্রান্তর”, আরব মরুভূমিরই অংশ একটি উষ্ণ বালুময় মরুভূমি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Hot deserts | Cold deserts |
+   | উষ্ণ মরুভূমি | শীতল মরুভূমি |
    |---|---|
-   | Sahara (Africa) | Ladakh (India) |
-   | Arabian / Rub' al Khali | Gobi (Mongolia–China) |
-   | Thar (India–Pakistan) | Antarctica (largest desert of all) |
-   | Kalahari (southern Africa) | Patagonian (Argentina) |
+   | সাহারা (আফ্রিকা) | লাদাখ (ভারত) |
+   | আরব / রুব আল খালি | গোবি (মঙ্গোলিয়া-চীন) |
+   | থর (ভারত-পাকিস্তান) | অ্যান্টার্কটিকা (সবচেয়ে বড় মরুভূমি) |
+   | কালাহারি (দক্ষিণ আফ্রিকা) | প্যাটাগোনিয়ান (আর্জেন্টিনা) |
 
    </blockquote>
    </details>
@@ -16309,21 +16309,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Indonesia ("ইন্দোনেশিয়া").** Indonesia is made up of more than 17,000 islands and is called the world's largest *archipelagic* country.
+   **সঠিক উত্তর: (ক) ইন্দোনেশিয়া।** ইন্দোনেশিয়া গঠিত হয়েছে ১৭,০০০-এর বেশি দ্বীপ নিয়ে এবং একে বলা হয় বিশ্বের বৃহত্তম *দ্বীপপুঞ্জ-রাষ্ট্র*।
 
-   An *archipelago* is a group or chain of islands, and an *archipelagic state* is a country made almost entirely of such islands. Indonesia stretches between the Indian Ocean and the Pacific Ocean. Its main islands include Java, Sumatra, Borneo (shared), Sulawesi and New Guinea (shared). Its capital, Jakarta, is on Java.
+   *দ্বীপপুঞ্জ* হলো দ্বীপের একটি গুচ্ছ বা শৃঙ্খল, আর *দ্বীপপুঞ্জ-রাষ্ট্র* হলো এমন দেশ, যা প্রায় পুরোটাই এ ধরনের দ্বীপ নিয়ে গঠিত। ইন্দোনেশিয়া বিস্তৃত ভারত মহাসাগর ও প্রশান্ত মহাসাগরের মাঝে। এর প্রধান দ্বীপগুলোর মধ্যে আছে জাভা, সুমাত্রা, বোর্নিও (ভাগাভাগি), সুলাওয়েসি ও নিউগিনি (ভাগাভাগি)। রাজধানী জাকার্তা জাভা দ্বীপে।
 
-   **Why the other options are wrong:**
-   - **Maldives** – an island country, but with only about a thousand small islands.
-   - **Philippines** – the second big archipelago of South-East Asia, but it has fewer islands than Indonesia.
-   - **Japan** – also an island country, with fewer islands than Indonesia.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **মালদ্বীপ** – দ্বীপরাষ্ট্র, তবে এতে দ্বীপের সংখ্যা মাত্র প্রায় এক হাজার।
+   - **ফিলিপাইন** – দক্ষিণ-পূর্ব এশিয়ার দ্বিতীয় বড় দ্বীপপুঞ্জ, তবে ইন্দোনেশিয়ার চেয়ে দ্বীপের সংখ্যা কম।
+   - **জাপান** – এটিও দ্বীপরাষ্ট্র, দ্বীপের সংখ্যা ইন্দোনেশিয়ার চেয়ে কম।
 
-   Note: if you count every tiny rocky islet, some countries such as Sweden report even more islands. Exams, however, ask about the largest *archipelago* country, and the standard answer is Indonesia.
+   লক্ষণীয়: প্রতিটি ক্ষুদ্র পাথুরে দ্বীপও গুনলে সুইডেনের মতো কিছু দেশ আরও বেশি দ্বীপের কথা জানায়। তবে পরীক্ষায় জানতে চাওয়া হয় বৃহত্তম *দ্বীপপুঞ্জ-রাষ্ট্র* কোনটি, আর তার প্রচলিত উত্তর ইন্দোনেশিয়া।
 
-   **Remember for the exam:**
-   - Largest archipelagic country: **Indonesia** (17,000+ islands).
-   - Indonesia is the most populous **Muslim-majority** country in the world.
-   - Largest island of the world: **Greenland**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বৃহত্তম দ্বীপপুঞ্জ-রাষ্ট্র: **ইন্দোনেশিয়া** (১৭,০০০+ দ্বীপ)।
+   - ইন্দোনেশিয়াই বিশ্বের সবচেয়ে জনবহুল **মুসলিম-সংখ্যাগরিষ্ঠ** দেশ।
+   - পৃথিবীর বৃহত্তম দ্বীপ: **গ্রিনল্যান্ড**।
 
    </blockquote>
    </details>
@@ -16340,24 +16340,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Malaysia ("মালয়েশিয়া").** Penang is an island state of Malaysia, and its port is one of Malaysia's main seaports.
+   **সঠিক উত্তর: (b) মালয়েশিয়া।** পেনাং মালয়েশিয়ার একটি দ্বীপ-রাজ্য, আর এর বন্দরটি মালয়েশিয়ার প্রধান সমুদ্রবন্দরগুলোর একটি।
 
-   Penang lies off the north-west coast of Peninsular Malaysia, on the busy Strait of Malacca shipping route. It is made up of Penang Island and a strip of the mainland. Its capital is George Town. The British trader Francis Light set up the Port of Penang as a free port in 1786, and George Town grew quickly as a trading hub for spices. Today the port operates from the mainland side of the state, and Penang is also a major industrial centre.
+   পেনাং উপদ্বীপীয় মালয়েশিয়ার উত্তর-পশ্চিম উপকূলের অদূরে, ব্যস্ত মালাক্কা প্রণালির জাহাজপথের গায়ে অবস্থিত। এটি গঠিত পেনাং দ্বীপ ও মূল ভূখণ্ডের একটি অংশ নিয়ে। এর রাজধানী জর্জটাউন। ব্রিটিশ বণিক ফ্রান্সিস লাইট ১৭৮৬ সালে পেনাং বন্দরকে মুক্তবন্দর হিসেবে প্রতিষ্ঠা করেন, আর মসলার বাণিজ্যকেন্দ্র হিসেবে জর্জটাউন দ্রুত বেড়ে ওঠে। বর্তমানে বন্দরটি রাজ্যের মূল ভূখণ্ডের দিক থেকে পরিচালিত হয়, এবং পেনাং একটি বড় শিল্পকেন্দ্রও বটে।
 
-   **Why the other options are wrong:**
-   - **(a) Indonesia** – its major ports include Tanjung Priok (Jakarta) and Surabaya, not Penang.
-   - **(c) Taiwan** – its main ports are Kaohsiung and Keelung.
-   - **(d) Philippines** – its main port is Manila.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) ইন্দোনেশিয়া** – এর প্রধান বন্দরগুলোর মধ্যে আছে তানজুং প্রিওক (জাকার্তা) ও সুরাবায়া, পেনাং নয়।
+   - **(c) তাইওয়ান** – এর প্রধান বন্দর কাওশিউং ও কিলুং।
+   - **(d) ফিলিপাইন** – এর প্রধান বন্দর ম্যানিলা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Seaport | Country |
+   | সমুদ্রবন্দর | দেশ |
    |---|---|
-   | Penang, Port Klang | Malaysia |
-   | Chittagong, Mongla, Payra | Bangladesh |
-   | Karachi, Gwadar | Pakistan |
-   | Colombo, Hambantota | Sri Lanka |
-   | Rotterdam | Netherlands |
+   | পেনাং, পোর্ট ক্লাং | মালয়েশিয়া |
+   | চট্টগ্রাম, মোংলা, পায়রা | বাংলাদেশ |
+   | করাচি, গোয়াদর | পাকিস্তান |
+   | কলম্বো, হাম্বানটোটা | শ্রীলঙ্কা |
+   | রটারডাম | নেদারল্যান্ডস |
 
    </blockquote>
    </details>
@@ -16368,20 +16368,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: steady prevailing winds ("নিয়ত বায়ুপ্রবাহ").** The main cause of surface ocean currents is the steady wind that keeps blowing over the sea in the same direction.
+   **সঠিক উত্তর: নিয়ত বায়ুপ্রবাহ।** সমুদ্রের উপরিভাগের স্রোতের প্রধান কারণ হলো সাগরের উপর দিয়ে একই দিকে নিরবচ্ছিন্নভাবে বয়ে চলা বাতাস।
 
-   An *ocean current* is a continuous, directed flow of sea water. When a wind blows across the sea for a long time, the friction between the moving air and the water drags the surface water along with it. The *prevailing winds* (also called planetary or permanent winds), such as the trade winds and the westerlies, blow from almost the same direction all year. So they set up the large, steady surface currents of the oceans.
+   *সমুদ্রস্রোত* হলো সমুদ্রের পানির ধারাবাহিক, নির্দিষ্ট দিকে প্রবাহ। দীর্ঘ সময় ধরে সাগরের উপর দিয়ে বাতাস বইলে চলমান বাতাস ও পানির মধ্যকার ঘর্ষণ উপরিভাগের পানিকেও টেনে নিয়ে যায়। *নিয়ত বায়ু* (একে গ্রহীয় বা স্থায়ী বায়ুও বলা হয়), যেমন অয়ন বায়ু ও পশ্চিমা বায়ু, সারা বছর প্রায় একই দিক থেকে বয়ে চলে। তাই এরাই মহাসাগরের বড় ও স্থিতিশীল উপরিভাগের স্রোত সৃষ্টি করে।
 
-   Other factors then shape these currents:
-   - **Earth's rotation (Coriolis effect)** – bends moving water to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.
-   - **Differences in temperature and salinity** – change the density of sea water; these mainly drive the slow, deep currents (called *thermohaline circulation*).
-   - **Shape of the coasts and continents** – blocks and turns the currents.
+   এরপর আরও কিছু উপাদান এই স্রোতগুলোকে রূপ দেয়:
+   - **পৃথিবীর আবর্তন (কোরিওলিস প্রভাব)** – উত্তর গোলার্ধে চলমান পানিকে ডানে এবং দক্ষিণ গোলার্ধে বাঁয়ে বাঁকিয়ে দেয়।
+   - **তাপমাত্রা ও লবণাক্ততার তারতম্য** – সমুদ্রের পানির ঘনত্ব বদলে দেয়; এগুলোই মূলত ধীরগতির গভীর স্রোত চালায় (যাকে বলা হয় *থার্মোহ্যালাইন সার্কুলেশন*)।
+   - **উপকূল ও মহাদেশের আকৃতি** – স্রোতকে বাধা দেয় ও ঘুরিয়ে দেয়।
 
-   **Remember for the exam:**
-   - Main cause of surface ocean currents: **prevailing (planetary) winds**.
-   - Deep currents: mainly **temperature and salinity (density)** differences.
-   - Large circular current systems in an ocean are called **gyres**.
-   - Warm current example: Gulf Stream; cold current example: Labrador Current.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - উপরিভাগের সমুদ্রস্রোতের প্রধান কারণ: **নিয়ত (গ্রহীয়) বায়ু**।
+   - গভীর স্রোত: মূলত **তাপমাত্রা ও লবণাক্ততার (ঘনত্বের)** তারতম্য।
+   - কোনো মহাসাগরের বড় বৃত্তাকার স্রোতব্যবস্থাকে বলা হয় **জাইর (gyre)**।
+   - উষ্ণ স্রোতের উদাহরণ: উপসাগরীয় স্রোত (গালফ স্ট্রিম); শীতল স্রোতের উদাহরণ: ল্যাব্রাডর স্রোত।
 
    </blockquote>
    </details>
