@@ -738,18 +738,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Equitable allocation of dry-season water.** The Teesta dispute is mainly about how India and Bangladesh should **share the river's water fairly in the dry season**.
+   **সঠিক উত্তর: B) শুষ্ক মৌসুমের পানির ন্যায্য বণ্টন।** তিস্তা বিরোধের মূল বিষয় হলো, শুষ্ক মৌসুমে ভারত ও বাংলাদেশ **নদীটির পানি কীভাবে ন্যায্যভাবে ভাগ করবে**।
 
-   The Teesta flows from Sikkim through West Bengal into Bangladesh (Lalmonirhat, Rangpur, Nilphamari, Kurigram, Gaibandha) and joins the Brahmaputra. India's **Gajoldoba Barrage** in West Bengal diverts much of the water upstream. So in the dry months (about December to April) very little water reaches Bangladesh's **Teesta Barrage at Dalia (Lalmonirhat)**, and farmers in the north lose irrigation water. A 1983 ad-hoc deal (India 39%, Bangladesh 36%) was never made permanent, and a draft deal in 2011 was stopped by opposition from West Bengal's Chief Minister Mamata Banerjee.
+   তিস্তা সিকিম থেকে পশ্চিমবঙ্গ হয়ে বাংলাদেশে (লালমনিরহাট, রংপুর, নীলফামারী, কুড়িগ্রাম, গাইবান্ধা) প্রবেশ করে ব্রহ্মপুত্রে মিশেছে। পশ্চিমবঙ্গে ভারতের **গজলডোবা ব্যারাজ** উজানেই বেশির ভাগ পানি সরিয়ে নেয়। ফলে শুষ্ক মাসগুলোতে (মোটামুটি ডিসেম্বর থেকে এপ্রিল) বাংলাদেশের **ডালিয়ার (লালমনিরহাট) তিস্তা ব্যারাজে** পানি আসে খুব কম, আর উত্তরাঞ্চলের কৃষকেরা সেচের পানি থেকে বঞ্চিত হন। ১৯৮৩ সালের একটি অস্থায়ী সমঝোতা (ভারত ৩৯%, বাংলাদেশ ৩৬%) কখনোই স্থায়ী রূপ পায়নি, আর ২০১১ সালের খসড়া চুক্তি আটকে যায় পশ্চিমবঙ্গের মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায়ের বিরোধিতায়।
 
-   **Why the other options are wrong:**
-   - A) Navigation rights — not the core of the Teesta dispute.
-   - C) Flood-control embankments — a local issue, not the bilateral dispute.
-   - D) Hydropower projects — exist upstream, but the dispute is about water sharing.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - A) নৌচলাচলের অধিকার — তিস্তা বিরোধের মূল বিষয় নয়।
+   - C) বন্যা নিয়ন্ত্রণ বাঁধ — এটি স্থানীয় বিষয়, দ্বিপক্ষীয় বিরোধ নয়।
+   - D) জলবিদ্যুৎ প্রকল্প — উজানে এমন প্রকল্প আছে, তবে বিরোধটি পানিবণ্টন নিয়েই।
 
-   **Remember for the exam:**
-   - Teesta Barrage in Bangladesh: Dalia, Lalmonirhat. Indian barrage: Gajoldoba.
-   - Ganges Water Treaty: 1996 (30 years) — the only signed water treaty; 54 rivers are shared with India.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বাংলাদেশে তিস্তা ব্যারাজ: ডালিয়া, লালমনিরহাট। ভারতের ব্যারাজ: গজলডোবা।
+   - গঙ্গার পানিচুক্তি: ১৯৯৬ (৩০ বছর) — একমাত্র স্বাক্ষরিত পানিচুক্তি; ভারতের সঙ্গে অভিন্ন নদী ৫৪টি।
 
    </blockquote>
    </details>
@@ -766,24 +766,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Secularism as a state principle.** The Fifteenth Amendment (passed on 30 June 2011) restored **secularism** as one of the fundamental principles of state policy.
+   **সঠিক উত্তর: B) রাষ্ট্রীয় মূলনীতি হিসেবে ধর্মনিরপেক্ষতা।** পঞ্চদশ সংশোধনী (পাস ৩০ জুন ২০১১) রাষ্ট্র পরিচালনার মূলনীতিগুলোর একটি হিসেবে **ধর্মনিরপেক্ষতা** পুনঃপ্রতিষ্ঠা করে।
 
-   The 1972 Constitution had four state principles: nationalism, socialism, democracy and secularism. Secularism means the state does not favour any religion. It was removed by a martial-law order in the late 1970s. The Fifteenth Amendment brought secularism back, and it also restored socialism. At the same time it **abolished** the caretaker government system and raised the reserved seats for women to 50.
+   ১৯৭২ সালের সংবিধানে রাষ্ট্রীয় মূলনীতি ছিল চারটি: জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা। ধর্মনিরপেক্ষতা মানে রাষ্ট্র কোনো ধর্মকে বিশেষ প্রাধান্য দেবে না। সত্তরের দশকের শেষ দিকে সামরিক ফরমানের মাধ্যমে এটি বাদ দেওয়া হয়। পঞ্চদশ সংশোধনী ধর্মনিরপেক্ষতা ফিরিয়ে আনে, সেই সঙ্গে ফেরায় সমাজতন্ত্রও। একই সঙ্গে এটি তত্ত্বাবধায়ক সরকার ব্যবস্থা **বিলুপ্ত** করে এবং নারীদের সংরক্ষিত আসন বাড়িয়ে ৫০ করে।
 
-   **Why the other options are wrong:**
-   - A) Caretaker government system — the amendment abolished it (it had been added by the Thirteenth Amendment in 1996). In December 2024 the High Court declared that part invalid, bringing the system back.
-   - C) Military rule — no amendment restores military rule.
-   - D) Parliamentary system — restored by the **Twelfth** Amendment (1991).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - A) তত্ত্বাবধায়ক সরকার ব্যবস্থা — সংশোধনীটি একে বিলুপ্ত করেছে (এটি যুক্ত হয়েছিল ১৯৯৬ সালের ত্রয়োদশ সংশোধনীতে)। ২০২৪ সালের ডিসেম্বরে হাইকোর্ট ওই অংশ অবৈধ ঘোষণা করে ব্যবস্থাটি ফিরিয়ে আনে।
+   - C) সামরিক শাসন — কোনো সংশোধনীই সামরিক শাসন পুনঃপ্রতিষ্ঠা করে না।
+   - D) সংসদীয় ব্যবস্থা — পুনঃপ্রতিষ্ঠিত হয়েছে **দ্বাদশ** সংশোধনীতে (১৯৯১)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Amendment | Key change |
+   | সংশোধনী | প্রধান পরিবর্তন |
    |---|---|
-   | 4th (1975) | One-party presidential system (BAKSAL) |
-   | 12th (1991) | Parliamentary system restored |
-   | 13th (1996) | Caretaker government introduced |
-   | 15th (2011) | Secularism restored; caretaker system abolished |
-   | 16th (2014) | Power to remove judges given to Parliament |
+   | ৪র্থ (১৯৭৫) | একদলীয় রাষ্ট্রপতিশাসিত ব্যবস্থা (বাকশাল) |
+   | ১২তম (১৯৯১) | সংসদীয় ব্যবস্থা পুনঃপ্রতিষ্ঠা |
+   | ১৩তম (১৯৯৬) | তত্ত্বাবধায়ক সরকার প্রবর্তন |
+   | ১৫তম (২০১১) | ধর্মনিরপেক্ষতা পুনঃপ্রতিষ্ঠা; তত্ত্বাবধায়ক ব্যবস্থা বিলুপ্ত |
+   | ১৬তম (২০১৪) | বিচারক অপসারণের ক্ষমতা সংসদকে প্রদান |
 
    </blockquote>
    </details>
@@ -800,19 +800,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) State Bank of Pakistan.** Bangladesh Bank was formed from the **Dhaka branch of the State Bank of Pakistan**.
+   **সঠিক উত্তর: (c) স্টেট ব্যাংক অব পাকিস্তান।** বাংলাদেশ ব্যাংক গঠিত হয়েছে **স্টেট ব্যাংক অব পাকিস্তানের ঢাকা শাখা** থেকে।
 
-   A **central bank** is the top bank of a country: it issues currency, controls the money supply and supervises other banks. Before 1971 the State Bank of Pakistan was the central bank for the whole of Pakistan, including East Pakistan. After independence its Dhaka office was turned into Bangladesh Bank by the **Bangladesh Bank Order 1972 (President's Order No. 127)**. The bank counts **16 December 1971** as its start date, though the order was passed on 7 April 1972.
+   **কেন্দ্রীয় ব্যাংক** হলো কোনো দেশের শীর্ষ ব্যাংক: এটি মুদ্রা ইস্যু করে, অর্থের সরবরাহ নিয়ন্ত্রণ করে এবং অন্য ব্যাংকগুলো তদারক করে। ১৯৭১-এর আগে পূর্ব পাকিস্তানসহ গোটা পাকিস্তানের কেন্দ্রীয় ব্যাংক ছিল স্টেট ব্যাংক অব পাকিস্তান। স্বাধীনতার পর এর ঢাকা কার্যালয়কে **বাংলাদেশ ব্যাংক অর্ডার ১৯৭২ (রাষ্ট্রপতির আদেশ নং ১২৭)** দ্বারা বাংলাদেশ ব্যাংকে রূপান্তর করা হয়। ব্যাংকটি তার সূচনার তারিখ ধরে **১৬ ডিসেম্বর ১৯৭১**, যদিও আদেশটি পাস হয় ১৯৭২ সালের ৭ এপ্রিল।
 
-   **Why the other options are wrong:**
-   - (a) Federal Bank of Pakistan and (b) Reserve Bank of Pakistan — no central bank with these names existed. (Reserve Bank is India's central bank.)
-   - (d) National Bank of Pakistan — a commercial bank, not the central bank.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ফেডারেল ব্যাংক অব পাকিস্তান ও (b) রিজার্ভ ব্যাংক অব পাকিস্তান — এই নামে কোনো কেন্দ্রীয় ব্যাংক ছিল না। (রিজার্ভ ব্যাংক ভারতের কেন্দ্রীয় ব্যাংক।)
+   - (d) ন্যাশনাল ব্যাংক অব পাকিস্তান — একটি বাণিজ্যিক ব্যাংক, কেন্দ্রীয় ব্যাংক নয়।
 
-   **Remember for the exam:**
-   - Founded: Bangladesh Bank Order 1972 (P.O. 127), effective from 16 December 1971.
-   - Headquarters: Motijheel, Dhaka.
-   - First governor: A. N. M. Hamidullah.
-   - Issues the bank notes; the small Tk 1 and Tk 2 "government notes" come from the Ministry of Finance.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - প্রতিষ্ঠা: বাংলাদেশ ব্যাংক অর্ডার ১৯৭২ (পি.ও. ১২৭), কার্যকর ১৬ ডিসেম্বর ১৯৭১ থেকে।
+   - সদর দপ্তর: মতিঝিল, ঢাকা।
+   - প্রথম গভর্নর: এ. এন. এম. হামিদুল্লাহ।
+   - ব্যাংক নোট ইস্যু করে এটিই; ১ ও ২ টাকার ছোট ‘সরকারি নোট’ আসে অর্থ মন্ত্রণালয় থেকে।
 
    </blockquote>
    </details>
@@ -829,19 +829,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Bandarban.** The Tumbru (Tambru) Rohingya camp is on the "zero line" of the Myanmar border in **Ghumdhum union of Naikhongchhari upazila, Bandarban district**.
+   **সঠিক উত্তর: (d) বান্দরবান।** তুমব্রু (তাম্বরু) রোহিঙ্গা ক্যাম্প অবস্থিত মিয়ানমার সীমান্তের ‘শূন্যরেখায়’, **বান্দরবান জেলার নাইক্ষ্যংছড়ি উপজেলার ঘুমধুম ইউনিয়নে**।
 
-   The **zero line** is the strip of no-man's land right on an international border. In 2017 about 4,000 Rohingyas who fled Myanmar settled on this strip near Tumbru bazar (the camp is also called the Konarpara camp). Because it is on the border line, only the International Committee of the Red Cross could work inside it. In 2023, after clashes between armed Rohingya groups and shelling from the Myanmar side, the people were moved to camps in Ukhiya, Cox's Bazar.
+   **শূন্যরেখা** হলো আন্তর্জাতিক সীমান্তের ঠিক ওপরে থাকা নো-ম্যানস ল্যান্ডের সরু অংশ। ২০১৭ সালে মিয়ানমার থেকে পালিয়ে আসা প্রায় ৪,০০০ রোহিঙ্গা তুমব্রু বাজারের কাছে এই অংশে বসতি গড়ে (ক্যাম্পটিকে কোনারপাড়া ক্যাম্পও বলা হয়)। সীমান্তরেখার ওপরে হওয়ায় এর ভেতরে কাজ করতে পারত কেবল আন্তর্জাতিক রেডক্রস কমিটি। ২০২৩ সালে সশস্ত্র রোহিঙ্গা গোষ্ঠীগুলোর সংঘর্ষ ও মিয়ানমারের দিক থেকে গোলাবর্ষণের পর মানুষগুলোকে সরিয়ে নেওয়া হয় কক্সবাজারের উখিয়ার ক্যাম্পে।
 
-   **Why the other options are wrong:**
-   - (a) Cox's Bazar — most Rohingya camps (Kutupalong, Balukhali and others in Ukhiya and Teknaf) are in Cox's Bazar, which is why this option looks tempting, but Tumbru itself is in Bandarban.
-   - (b) Rangamati and (c) Khagrachhari — hill districts with no Rohingya camps.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) কক্সবাজার — বেশির ভাগ রোহিঙ্গা ক্যাম্প (কুতুপালং, বালুখালীসহ উখিয়া ও টেকনাফের ক্যাম্পগুলো) কক্সবাজারেই, সে কারণেই এই অপশনটি লোভনীয় মনে হয়, তবে তুমব্রু নিজে বান্দরবানে।
+   - (b) রাঙামাটি ও (c) খাগড়াছড়ি — পার্বত্য জেলা, সেখানে কোনো রোহিঙ্গা ক্যাম্প নেই।
 
-   **Remember for the exam:**
-   - Biggest Rohingya camp: **Kutupalong**, Ukhiya, Cox's Bazar.
-   - Relocation island: **Bhasan Char**, Noakhali.
-   - Tumbru zero-line camp: Naikhongchhari, Bandarban.
-   - Major Rohingya influx: from 25 August 2017.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বৃহত্তম রোহিঙ্গা ক্যাম্প: **কুতুপালং**, উখিয়া, কক্সবাজার।
+   - স্থানান্তরের দ্বীপ: **ভাসানচর**, নোয়াখালী।
+   - তুমব্রু শূন্যরেখা ক্যাম্প: নাইক্ষ্যংছড়ি, বান্দরবান।
+   - বড় রোহিঙ্গা ঢল: ২০১৭ সালের ২৫ আগস্ট থেকে।
 
    </blockquote>
    </details>
@@ -858,20 +858,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Value Added Tax.** VAT is the largest single source of revenue for the Government of Bangladesh, giving about **38%** of the revenue collected by the National Board of Revenue (NBR).
+   **সঠিক উত্তর: (b) মূল্য সংযোজন কর (ভ্যাট)।** ভ্যাট বাংলাদেশ সরকারের একক বৃহত্তম রাজস্ব উৎস, যা জাতীয় রাজস্ব বোর্ডের (এনবিআর) আদায় করা রাজস্বের প্রায় **৩৮%** জোগায়।
 
-   **VAT (Value Added Tax)** is an indirect tax — a tax added to the price of goods and services, so the buyer pays it when buying. Because almost everyone buys goods every day, VAT brings in more money than any other tax. Bangladesh introduced VAT on **1 July 1991**, and the current law is the VAT and Supplementary Duty Act 2012. The NBR collects nearly all of the country's tax revenue.
+   **ভ্যাট (মূল্য সংযোজন কর)** একটি পরোক্ষ কর — পণ্য ও সেবার দামের সঙ্গে যুক্ত হওয়া কর, তাই ক্রেতা কেনার সময়ই তা পরিশোধ করেন। যেহেতু প্রায় সবাই প্রতিদিনই পণ্য কেনেন, তাই ভ্যাট অন্য যেকোনো করের চেয়ে বেশি অর্থ এনে দেয়। বাংলাদেশে ভ্যাট চালু হয় **১৯৯১ সালের ১ জুলাই**, আর বর্তমান আইন মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন ২০১২। দেশের প্রায় সব কর-রাজস্বই আদায় করে এনবিআর।
 
-   **Why the other options are wrong:**
-   - (d) Income Tax — the second-largest source; it is a direct tax and is still lower than VAT.
-   - (a) Land revenue — collected by the Ministry of Land; it is a very small share.
-   - (c) Export Duty — almost nil, because Bangladesh wants to encourage exports.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (d) আয়কর — দ্বিতীয় বৃহত্তম উৎস; এটি প্রত্যক্ষ কর এবং এখনো ভ্যাটের চেয়ে কম।
+   - (a) ভূমি রাজস্ব — আদায় করে ভূমি মন্ত্রণালয়; এর অংশ খুবই সামান্য।
+   - (c) রপ্তানি শুল্ক — প্রায় শূন্য, কারণ বাংলাদেশ রপ্তানিকে উৎসাহিত করতে চায়।
 
-   **Remember for the exam:**
-   - Largest revenue source: VAT; then income tax, then customs/import duty and supplementary duty.
-   - VAT introduced: 1 July 1991; standard rate 15%.
-   - Revenue collector: National Board of Revenue (NBR), set up in 1972.
-   - Indirect taxes give about two-thirds of NBR revenue.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বৃহত্তম রাজস্ব উৎস: ভ্যাট; এরপর আয়কর, তারপর শুল্ক/আমদানি শুল্ক ও সম্পূরক শুল্ক।
+   - ভ্যাট চালু: ১ জুলাই ১৯৯১; প্রমিত হার ১৫%।
+   - রাজস্ব আদায়কারী: জাতীয় রাজস্ব বোর্ড (এনবিআর), প্রতিষ্ঠা ১৯৭২ সালে।
+   - এনবিআরের রাজস্বের প্রায় দুই-তৃতীয়াংশ আসে পরোক্ষ কর থেকে।
 
    </blockquote>
    </details>
@@ -888,19 +888,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Dr. Muhammad Yunus.** In 1971 Muhammad Yunus, then a young economics teacher in Tennessee, USA, set up the **Bangladesh Citizens' Committee** in Nashville to support the Liberation War.
+   **সঠিক উত্তর: (d) ড. মুহাম্মদ ইউনূস।** ১৯৭১ সালে যুক্তরাষ্ট্রের টেনেসিতে তরুণ অর্থনীতির শিক্ষক মুহাম্মদ ইউনূস ন্যাশভিলে মুক্তিযুদ্ধের সমর্থনে গঠন করেন **বাংলাদেশ সিটিজেনস কমিটি**।
 
-   On 26 March 1971, as soon as news of the Pakistani army crackdown arrived, Yunus met the few Bengalis living around Nashville and proposed forming the committee. They issued a press release the same day. Yunus then helped run the **Bangladesh Information Center** in Washington, D.C., which lobbied US lawmakers, and he published the *Bangladesh Newsletter* from his home (first issue 17 May 1971).
+   ১৯৭১ সালের ২৬ মার্চ, পাকিস্তানি সেনাবাহিনীর অভিযানের খবর পৌঁছানোমাত্র ইউনূস ন্যাশভিলের আশপাশে বসবাসরত মুষ্টিমেয় বাঙালিদের সঙ্গে বৈঠক করে কমিটি গঠনের প্রস্তাব দেন। সেদিনই তাঁরা একটি প্রেস রিলিজ প্রকাশ করেন। এরপর ইউনূস ওয়াশিংটন ডি.সি.-তে **বাংলাদেশ ইনফরমেশন সেন্টার** পরিচালনায় সহায়তা করেন, যা মার্কিন আইনপ্রণেতাদের কাছে তদবির চালাত, আর নিজের বাসা থেকে প্রকাশ করেন *বাংলাদেশ নিউজলেটার* (প্রথম সংখ্যা ১৭ মে ১৯৭১)।
 
-   **Why the other options are wrong:**
-   - (c) Abu Sayeed Chowdhury — led the campaign for Bangladesh in **London** (United Kingdom) and at the UN as the special envoy of the Mujibnagar government, not the US citizens' committee.
-   - (a) Fazle Hasan Abed — founded "Help Bangladesh" in London and later BRAC (1972).
-   - (b) Rehman Sobhan — worked as an envoy of the Mujibnagar government in the US and Europe, but did not found this committee.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (c) বিচারপতি আবু সাঈদ চৌধুরী — মুজিবনগর সরকারের বিশেষ দূত হিসেবে **লন্ডনে** (যুক্তরাজ্য) ও জাতিসংঘে বাংলাদেশের পক্ষে প্রচার চালান, যুক্তরাষ্ট্রের এই সিটিজেনস কমিটি নয়।
+   - (a) ফজলে হাসান আবেদ — লন্ডনে ‘হেল্প বাংলাদেশ’ প্রতিষ্ঠা করেন, পরে ব্র্যাক (১৯৭২)।
+   - (b) রেহমান সোবহান — মুজিবনগর সরকারের দূত হিসেবে যুক্তরাষ্ট্র ও ইউরোপে কাজ করেন, তবে এই কমিটি প্রতিষ্ঠা করেননি।
 
-   **Remember for the exam:**
-   - Yunus: Nobel Peace Prize 2006 (with Grameen Bank); Chief Adviser of the interim government 2024–2026.
-   - Abu Sayeed Chowdhury: 1971 envoy in London; later the second President of Bangladesh.
-   - Fazle Hasan Abed: founder of BRAC (1972).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ইউনূস: শান্তিতে নোবেল পুরস্কার ২০০৬ (গ্রামীণ ব্যাংকের সঙ্গে যৌথভাবে); অন্তর্বর্তী সরকারের প্রধান উপদেষ্টা ২০২৪–২০২৬।
+   - আবু সাঈদ চৌধুরী: ১৯৭১ সালে লন্ডনে দূত; পরে বাংলাদেশের দ্বিতীয় রাষ্ট্রপতি।
+   - ফজলে হাসান আবেদ: ব্র্যাকের প্রতিষ্ঠাতা (১৯৭২)।
 
    </blockquote>
    </details>
@@ -917,20 +917,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Prime Minister.** The Prime Minister is the chairperson of the **ECNEC** (Executive Committee of the National Economic Council).
+   **সঠিক উত্তর: (b) প্রধানমন্ত্রী।** **একনেক**-এর (জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি) সভাপতি প্রধানমন্ত্রী।
 
-   The **National Economic Council (NEC)** is the top body for economic planning in Bangladesh, and the Prime Minister heads it. ECNEC is its smaller executive committee. It meets often and gives final approval to big public development projects, mainly those costing more than Tk 50 crore; smaller projects are approved by the Planning Minister. When the Prime Minister is absent, the Finance Minister chairs the meeting. As of this exam (October 2026) the chair was Prime Minister Tarique Rahman. During the 2024–2026 interim government, which had no Prime Minister, the Chief Adviser presided.
+   **জাতীয় অর্থনৈতিক পরিষদ (এনইসি)** বাংলাদেশের অর্থনৈতিক পরিকল্পনার শীর্ষ সংস্থা, আর এর প্রধান প্রধানমন্ত্রী। একনেক এরই ছোট নির্বাহী কমিটি। এটি ঘন ঘন বসে এবং বড় সরকারি উন্নয়ন প্রকল্পে, মূলত ৫০ কোটি টাকার বেশি ব্যয়ের প্রকল্পে, চূড়ান্ত অনুমোদন দেয়; ছোট প্রকল্পগুলো অনুমোদন করেন পরিকল্পনামন্ত্রী। প্রধানমন্ত্রী অনুপস্থিত থাকলে সভায় সভাপতিত্ব করেন অর্থমন্ত্রী। এই পরীক্ষার সময় (অক্টোবর ২০২৬) সভাপতি ছিলেন প্রধানমন্ত্রী তারেক রহমান। ২০২৪–২০২৬ সালের অন্তর্বর্তী সরকারে, যেখানে প্রধানমন্ত্রী ছিলেন না, সভাপতিত্ব করতেন প্রধান উপদেষ্টা।
 
-   **Why the other options are wrong:**
-   - (a) President — a constitutional head with no role in project approval.
-   - (c) Finance Minister — only the alternate who chairs in the PM's absence.
-   - (d) Bangladesh Bank Governor — runs monetary policy, not development projects.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) রাষ্ট্রপতি — সাংবিধানিক প্রধান, প্রকল্প অনুমোদনে তাঁর কোনো ভূমিকা নেই।
+   - (c) অর্থমন্ত্রী — কেবল বিকল্প, প্রধানমন্ত্রীর অনুপস্থিতিতে সভাপতিত্ব করেন।
+   - (d) বাংলাদেশ ব্যাংকের গভর্নর — মুদ্রানীতি পরিচালনা করেন, উন্নয়ন প্রকল্প নয়।
 
-   **Remember for the exam:**
-   - NEC chair: Prime Minister. ECNEC chair: Prime Minister.
-   - ECNEC approves projects above Tk 50 crore; the Planning Minister approves smaller ones.
-   - Planning Commission: chaired by the Prime Minister; set up in 1972.
-   - The Annual Development Programme (ADP) is approved by the NEC.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - এনইসির সভাপতি: প্রধানমন্ত্রী। একনেকের সভাপতি: প্রধানমন্ত্রী।
+   - একনেক অনুমোদন দেয় ৫০ কোটি টাকার বেশি প্রকল্পে; ছোটগুলো অনুমোদন করেন পরিকল্পনামন্ত্রী।
+   - পরিকল্পনা কমিশন: সভাপতি প্রধানমন্ত্রী; প্রতিষ্ঠা ১৯৭২ সালে।
+   - বার্ষিক উন্নয়ন কর্মসূচি (এডিপি) অনুমোদন করে এনইসি।
 
    </blockquote>
    </details>
@@ -947,24 +947,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1973.** The first general (parliamentary) election of independent Bangladesh was held on **7 March 1973**.
+   **সঠিক উত্তর: (গ) ১৯৭৩।** স্বাধীন বাংলাদেশের প্রথম সাধারণ (সংসদ) নির্বাচন অনুষ্ঠিত হয় **১৯৭৩ সালের ৭ মার্চ**।
 
-   After independence, the members elected in 1970 formed the Constituent Assembly, which made the Constitution (adopted 4 November 1972, effective 16 December 1972). The first election under this new Constitution took place on 7 March 1973. The Awami League led by Sheikh Mujibur Rahman won **293 of the 300** directly elected seats. The first Jatiya Sangsad (Parliament) then sat on 7 April 1973.
+   স্বাধীনতার পর ১৯৭০ সালে নির্বাচিত সদস্যরা গণপরিষদ গঠন করেন, যা সংবিধান রচনা করে (গৃহীত ৪ নভেম্বর ১৯৭২, কার্যকর ১৬ ডিসেম্বর ১৯৭২)। এই নতুন সংবিধানের অধীনে প্রথম নির্বাচন হয় ১৯৭৩ সালের ৭ মার্চ। শেখ মুজিবুর রহমানের নেতৃত্বাধীন আওয়ামী লীগ ৩০০টি সরাসরি নির্বাচিত আসনের মধ্যে **২৯৩টিতে** জয়ী হয়। এরপর প্রথম জাতীয় সংসদ বসে ১৯৭৩ সালের ৭ এপ্রিল।
 
-   **Why the other options are wrong:**
-   - (ক) 1971 — the year of the Liberation War.
-   - (খ) 1972 — the Constitution was made; no general election was held.
-   - (ঘ) 1974 — no general election was held in 1974.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ১৯৭১ — মুক্তিযুদ্ধের বছর।
+   - (খ) ১৯৭২ — সংবিধান রচিত হয়; কোনো সাধারণ নির্বাচন হয়নি।
+   - (ঘ) ১৯৭৪ — ১৯৭৪ সালে কোনো সাধারণ নির্বাচন হয়নি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Event | Date |
+   | ঘটনা | তারিখ |
    |---|---|
-   | Constitution adopted | 4 November 1972 |
-   | Constitution effective | 16 December 1972 |
-   | First general election | 7 March 1973 |
-   | First Parliament sat | 7 April 1973 |
-   | First Speaker | Mohammad Mohammadullah |
+   | সংবিধান গৃহীত | ৪ নভেম্বর ১৯৭২ |
+   | সংবিধান কার্যকর | ১৬ ডিসেম্বর ১৯৭২ |
+   | প্রথম সাধারণ নির্বাচন | ৭ মার্চ ১৯৭৩ |
+   | প্রথম সংসদ অধিবেশন | ৭ এপ্রিল ১৯৭৩ |
+   | প্রথম স্পিকার | মোহাম্মদ মোহাম্মদউল্লাহ |
 
    </blockquote>
    </details>
@@ -981,23 +981,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Mongla Port.** Mongla in Bagerhat district is the second-largest seaport of Bangladesh, after Chittagong.
+   **সঠিক উত্তর: (খ) মোংলা বন্দর।** বাগেরহাট জেলার মোংলা চট্টগ্রামের পরে বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর।
 
-   A **seaport** is a port where ocean-going ships load and unload cargo. Mongla Port started in **1950** under the name Chalna Port and later moved to Mongla. It stands where the **Pasur** and Mongla rivers meet, next to the Sundarbans, in Khulna Division. Since the Padma Bridge opened in 2022, Mongla has become much closer to Dhaka by road.
+   **সমুদ্রবন্দর** হলো এমন বন্দর, যেখানে সমুদ্রগামী জাহাজ পণ্য ওঠানো-নামানো করে। মোংলা বন্দর যাত্রা শুরু করে **১৯৫০** সালে, চালনা বন্দর নামে, পরে তা মোংলায় স্থানান্তরিত হয়। এটি অবস্থিত **পশুর** ও মোংলা নদীর মিলনস্থলে, সুন্দরবনের পাশে, খুলনা বিভাগে। ২০২২ সালে পদ্মা সেতু চালু হওয়ার পর সড়কপথে মোংলা ঢাকার অনেক কাছে চলে এসেছে।
 
-   **Why the other options are wrong:**
-   - (গ) Chittagong Port — the **largest** seaport, not the second.
-   - (ক) Payra Port — in Patuakhali; it is the **third** seaport (opened 2013).
-   - (ঘ) Matarbari — a deep-sea port still being built in Moheshkhali, Cox's Bazar.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (গ) চট্টগ্রাম বন্দর — **বৃহত্তম** সমুদ্রবন্দর, দ্বিতীয় নয়।
+   - (ক) পায়রা বন্দর — পটুয়াখালীতে; এটি **তৃতীয়** সমুদ্রবন্দর (চালু ২০১৩)।
+   - (ঘ) মাতারবাড়ী — কক্সবাজারের মহেশখালীতে নির্মাণাধীন গভীর সমুদ্রবন্দর।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Seaport | District | Rank / fact |
+   | সমুদ্রবন্দর | জেলা | ক্রম / তথ্য |
    |---|---|---|
-   | Chittagong | Chittagong | Largest; Karnaphuli River |
-   | Mongla | Bagerhat | Second; Pasur River; started 1950 |
-   | Payra | Patuakhali | Third; Rabnabad channel; 2013 |
-   | Matarbari | Cox's Bazar | First deep-sea port (under construction) |
+   | চট্টগ্রাম | চট্টগ্রাম | বৃহত্তম; কর্ণফুলী নদী |
+   | মোংলা | বাগেরহাট | দ্বিতীয়; পশুর নদী; শুরু ১৯৫০ |
+   | পায়রা | পটুয়াখালী | তৃতীয়; রাবনাবাদ চ্যানেল; ২০১৩ |
+   | মাতারবাড়ী | কক্সবাজার | প্রথম গভীর সমুদ্রবন্দর (নির্মাণাধীন) |
 
    </blockquote>
    </details>
@@ -1014,19 +1014,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Padma.** Bangladeshi general-knowledge guides list the **Padma** as the river that flows through or along the most districts — about a dozen.
+   **সঠিক উত্তর: (ক) পদ্মা।** বাংলাদেশের সাধারণ জ্ঞানের গাইডগুলোতে **পদ্মাকেই** ধরা হয় সেই নদী হিসেবে, যা সবচেয়ে বেশি জেলার ভেতর দিয়ে বা পাশ দিয়ে বয়ে গেছে — প্রায় এক ডজন।
 
-   The Ganges enters Bangladesh at Chapai Nawabganj and is called the Padma from there. It runs east and south-east past Rajshahi, Pabna, Kushtia, Rajbari, Faridpur, Manikganj, Dhaka (Dohar), Munshiganj, Shariatpur and finally joins the Meghna at **Chandpur**. Because it crosses the whole middle of the country, it touches more districts than other rivers. Note: no official river-by-district count was found online, and the Meghna also touches many districts, so the guidebook answer (Padma) is used here.
+   গঙ্গা চাঁপাইনবাবগঞ্জ দিয়ে বাংলাদেশে প্রবেশ করে এবং সেখান থেকে পদ্মা নামে পরিচিত হয়। এটি পূর্ব ও দক্ষিণ-পূর্ব দিকে রাজশাহী, পাবনা, কুষ্টিয়া, রাজবাড়ী, ফরিদপুর, মানিকগঞ্জ, ঢাকা (দোহার), মুন্সীগঞ্জ, শরীয়তপুর পেরিয়ে শেষে **চাঁদপুরে** মেঘনায় মিশেছে। দেশের গোটা মধ্যাঞ্চল অতিক্রম করে বলে এটি অন্য নদীগুলোর চেয়ে বেশি জেলা স্পর্শ করে। টীকা: জেলাভিত্তিক নদীর কোনো দাপ্তরিক হিসাব অনলাইনে পাওয়া যায়নি, আর মেঘনাও বহু জেলা স্পর্শ করে, তাই এখানে গাইডবইয়ের উত্তরই (পদ্মা) ব্যবহার করা হয়েছে।
 
-   **Why the other options are wrong:**
-   - (খ) Jamuna — the main channel of the Brahmaputra; it flows north to south through fewer districts.
-   - (গ) Meghna — also long, but guidebooks count fewer districts for it.
-   - (ঘ) Mahananda — a short river in Panchagarh and Chapai Nawabganj.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) যমুনা — ব্রহ্মপুত্রের প্রধান শাখা; এটি উত্তর থেকে দক্ষিণে কম জেলার ভেতর দিয়ে বয়ে গেছে।
+   - (গ) মেঘনা — এটিও দীর্ঘ, তবে গাইডবইয়ে এর জন্য কম জেলা গোনা হয়।
+   - (ঘ) মহানন্দা — পঞ্চগড় ও চাঁপাইনবাবগঞ্জের একটি ছোট নদী।
 
-   **Remember for the exam:**
-   - Longest river inside Bangladesh: Meghna (some sources); longest course overall: Brahmaputra–Jamuna.
-   - Widest river: Meghna. Fastest flowing: Padma.
-   - Padma meets Jamuna at Goalundo (Rajbari) and Meghna at Chandpur.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বাংলাদেশের অভ্যন্তরে দীর্ঘতম নদী: মেঘনা (কিছু সূত্রে); সামগ্রিকভাবে দীর্ঘতম গতিপথ: ব্রহ্মপুত্র–যমুনা।
+   - প্রশস্ততম নদী: মেঘনা। দ্রুততম স্রোত: পদ্মা।
+   - পদ্মা যমুনার সঙ্গে মিশেছে গোয়ালন্দে (রাজবাড়ী) এবং মেঘনার সঙ্গে চাঁদপুরে।
 
    </blockquote>
    </details>
@@ -1043,17 +1043,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 2008.** Bangladesh Bank first issued the **Tk 1000** note in **2008**, and it is still the highest-value note in Bangladesh.
+   **সঠিক উত্তর: (c) ২০০৮।** বাংলাদেশ ব্যাংক **১০০০ টাকার** নোট প্রথম ইস্যু করে **২০০৮** সালে, আর এটিই এখনো বাংলাদেশের সর্বোচ্চ মূল্যমানের নোট।
 
-   A **denomination** is the face value of a note or coin. As prices rose, people needed a larger note for big payments, so Bangladesh Bank added the Tk 1000 note in October 2008. Before that, the Tk 500 note (first issued in 1976) was the highest. A redesigned Tk 1000 note was issued in June 2025.
+   **মূল্যমান** মানে নোট বা মুদ্রার গায়ে লেখা মান। দাম বাড়তে থাকায় বড় অঙ্কের লেনদেনের জন্য মানুষের বড় নোট দরকার হয়ে পড়ে, তাই বাংলাদেশ ব্যাংক ২০০৮ সালের অক্টোবরে ১০০০ টাকার নোট যুক্ত করে। এর আগে সর্বোচ্চ ছিল ৫০০ টাকার নোট (প্রথম ইস্যু ১৯৭৬ সালে)। নতুন নকশার ১০০০ টাকার নোট ইস্যু করা হয় ২০২৫ সালের জুনে।
 
-   **Why the other options are wrong:**
-   - (a) 2006, (b) 2007 and (d) 2009 — the Tk 1000 note did not first appear in these years.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ২০০৬, (b) ২০০৭ ও (d) ২০০৯ — এই বছরগুলোতে ১০০০ টাকার নোট প্রথম আসেনি।
 
-   **Remember for the exam:**
-   - Highest note: Tk 1000 (2008). Lowest note in common use: Tk 2.
-   - Bangladesh Bank issues most notes; the Ministry of Finance issues the small "government notes" (Tk 1 and Tk 2).
-   - Bangladesh's first notes came out on 4 March 1972.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সর্বোচ্চ নোট: ১০০০ টাকা (২০০৮)। প্রচলিত সর্বনিম্ন নোট: ২ টাকা।
+   - বেশির ভাগ নোট ইস্যু করে বাংলাদেশ ব্যাংক; ছোট ‘সরকারি নোট’ (১ ও ২ টাকা) ইস্যু করে অর্থ মন্ত্রণালয়।
+   - বাংলাদেশের প্রথম নোট বাজারে আসে ১৯৭২ সালের ৪ মার্চ।
 
    </blockquote>
    </details>
@@ -1070,20 +1070,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Bhola.** Char Jongli is one of the many chars of **Bhola district**, in the Meghna estuary.
+   **সঠিক উত্তর: (b) ভোলা।** চর জংলি মেঘনার মোহনায় অবস্থিত **ভোলা জেলার** বহু চরের একটি।
 
-   A **char** is a piece of land that rises from a river bed when silt (fine soil carried by water) settles. An **estuary** is the wide mouth of a river where it meets the sea. Bhola sits where the Meghna enters the Bay of Bengal, so it has many chars. A Daily Observer report on Bhola lists Char Jongli among the district's many chars, together with Char Manika and Char Nizam.
+   **চর** হলো নদীর বুকে পলি (পানিবাহিত সূক্ষ্ম মাটি) জমে জেগে ওঠা ভূখণ্ড। **মোহনা** হলো নদীর প্রশস্ত মুখ, যেখানে তা সমুদ্রে মিশেছে। ভোলা অবস্থিত সেখানেই, যেখানে মেঘনা বঙ্গোপসাগরে প্রবেশ করে, তাই এখানে চরের সংখ্যা অনেক। ভোলা নিয়ে ডেইলি অবজারভারের একটি প্রতিবেদনে চর মানিকা ও চর নিজামের সঙ্গে জেলার বহু চরের তালিকায় চর জংলিরও উল্লেখ আছে।
 
-   **Why the other options are wrong:**
-   - (a) Patuakhali — a neighbouring coastal district with its own chars, but Char Jongli is not one of them.
-   - (c) Barguna — known for the Tengragiri (Fatrar Char) forest; Char Jongli is not there.
-   - (d) Noakhali — known for Hatiya, Nijhum Dwip and Bhasan Char.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) পটুয়াখালী — প্রতিবেশী উপকূলীয় জেলা, সেখানে নিজস্ব চর আছে, তবে চর জংলি তার একটি নয়।
+   - (c) বরগুনা — পরিচিত টেংরাগিরি (ফাতরার চর) বনের জন্য; চর জংলি সেখানে নয়।
+   - (d) নোয়াখালী — পরিচিত হাতিয়া, নিঝুম দ্বীপ ও ভাসানচরের জন্য।
 
-   **Remember for the exam:**
-   - Bhola Island is the **largest island** of Bangladesh.
-   - Chars of Bhola: Char Fasson, Char Kukri-Mukri, Char Nizam, Manpura, Dhal Char.
-   - Noakhali islands: Hatiya, Nijhum Dwip, Bhasan Char (Rohingya relocation).
-   - Only coral island: St. Martin's (Cox's Bazar).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ভোলা দ্বীপ বাংলাদেশের **বৃহত্তম দ্বীপ**।
+   - ভোলার চর: চর ফ্যাশন, চর কুকরি-মুকরি, চর নিজাম, মনপুরা, ঢাল চর।
+   - নোয়াখালীর দ্বীপ: হাতিয়া, নিঝুম দ্বীপ, ভাসানচর (রোহিঙ্গা স্থানান্তর)।
+   - একমাত্র প্রবাল দ্বীপ: সেন্ট মার্টিন্স (কক্সবাজার)।
 
    </blockquote>
    </details>
