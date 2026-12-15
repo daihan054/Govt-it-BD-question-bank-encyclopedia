@@ -9082,25 +9082,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 2.** Only two women received the *Bir Protik* gallantry award for the 1971 Liberation War: **Taramon Bibi** and **Dr. Captain Sitara Begum**.
+   **সঠিক উত্তর: (খ) ২।** ১৯৭১ সালের মুক্তিযুদ্ধে বীরত্বের জন্য *বীর প্রতীক* খেতাব পেয়েছেন মাত্র দুজন নারী: **তারামন বিবি** ও **ডা. ক্যাপ্টেন সিতারা বেগম**।
 
-   *Bir Protik* is the fourth (lowest) of Bangladesh's four gallantry awards for bravery in the Liberation War. Among all the people given these awards, only two were women.
+   *বীর প্রতীক* বাংলাদেশের চারটি বীরত্বসূচক খেতাবের মধ্যে চতুর্থ (সর্বনিম্ন)। এই খেতাবপ্রাপ্ত সবার মধ্যে নারী ছিলেন মাত্র দুজন।
 
-   - **Taramon Bibi** joined the freedom fighters as a young teenager in Kurigram. She cooked at the camp, and later pretended to be a mad woman so she could cross the river, watch Pakistani army positions and bring back the news. Her award was approved in 1973, but she was found and handed the award only in 1995.
-   - **Sitara Begum** was a doctor and an army medical officer. During the war she ran a hospital for wounded freedom fighters in Meghalaya, India.
+   - **তারামন বিবি** কুড়িগ্রামে কিশোরী বয়সেই মুক্তিযোদ্ধাদের সঙ্গে যোগ দেন। ক্যাম্পে তিনি রান্না করতেন, আর পরে পাগলি সেজে নদী পার হয়ে পাকিস্তানি সেনাদের অবস্থান দেখে এসে খবর পৌঁছে দিতেন। ১৯৭৩ সালে তাঁর খেতাব অনুমোদিত হলেও তাঁকে খুঁজে পেয়ে খেতাব তুলে দেওয়া হয় ১৯৯৫ সালে।
+   - **সিতারা বেগম** ছিলেন চিকিৎসক ও সেনাবাহিনীর মেডিকেল অফিসার। যুদ্ধের সময় তিনি ভারতের মেঘালয়ে আহত মুক্তিযোদ্ধাদের জন্য একটি হাসপাতাল পরিচালনা করেন।
 
-   Why the other options are wrong:
-   - **(ক) 1** — there were two women, not one.
-   - **(গ) 3** and **(ঘ) 5** — no third or fifth woman received a gallantry award.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ১** — নারী ছিলেন দুজন, একজন নয়।
+   - **(গ) ৩** ও **(ঘ) ৫** — তৃতীয় বা পঞ্চম কোনো নারী বীরত্বসূচক খেতাব পাননি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Award (highest to lowest) | Note |
+   | খেতাব (উপর থেকে নিচে) | মন্তব্য |
    |---|---|
-   | Bir Sreshtho | highest gallantry award |
-   | Bir Uttom | second |
-   | Bir Bikrom | third |
-   | Bir Protik | fourth; the only two women winners are Taramon Bibi and Sitara Begum |
+   | বীর শ্রেষ্ঠ | সর্বোচ্চ বীরত্বসূচক খেতাব |
+   | বীর উত্তম | দ্বিতীয় |
+   | বীর বিক্রম | তৃতীয় |
+   | বীর প্রতীক | চতুর্থ; একমাত্র দুই নারী বিজয়ী তারামন বিবি ও সিতারা বেগম |
 
    </blockquote>
    </details>
@@ -9117,22 +9117,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) China, France, Russia, United Kingdom, and United States.** These five countries are the permanent members of the UN Security Council, often called the **P5**.
+   **সঠিক উত্তর: (c) চীন, ফ্রান্স, রাশিয়া, যুক্তরাজ্য ও যুক্তরাষ্ট্র।** এই পাঁচটি দেশই জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য, যাদের প্রায়ই বলা হয় **পি৫**।
 
-   The **UN Security Council** is the UN body responsible for keeping international peace and security. It has **15 members**: 5 permanent members and 10 non-permanent members. The non-permanent members are elected for two-year terms and do not have special powers.
+   **জাতিসংঘ নিরাপত্তা পরিষদ** জাতিসংঘের সেই সংস্থা, যা আন্তর্জাতিক শান্তি ও নিরাপত্তা রক্ষার দায়িত্বে। এর **সদস্য ১৫ জন**: ৫ জন স্থায়ী ও ১০ জন অস্থায়ী সদস্য। অস্থায়ী সদস্যরা দুই বছরের জন্য নির্বাচিত হন এবং তাঁদের কোনো বিশেষ ক্ষমতা নেই।
 
-   Each of the five permanent members has **veto power**. A *veto* means "I forbid": if any one of the P5 votes "no" on an important decision, that decision fails. An abstention (not voting) or being absent does not count as a veto.
+   পাঁচ স্থায়ী সদস্যের প্রত্যেকের আছে **ভেটো ক্ষমতা**। *ভেটো* মানে “আমি নিষেধ করছি”: কোনো গুরুত্বপূর্ণ সিদ্ধান্তে পি৫-এর যেকোনো একজন “না” ভোট দিলে সেই সিদ্ধান্ত বাতিল হয়ে যায়। ভোটদানে বিরত থাকা বা অনুপস্থিত থাকা ভেটো হিসেবে গণ্য হয় না।
 
-   Why the other options are wrong:
-   - **(a)** includes Germany and leaves out France. Germany is not a permanent member.
-   - **(b)** includes Japan and leaves out Russia. Japan is not a permanent member.
-   - **(d)** includes Germany and leaves out the United Kingdom.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a)**-তে জার্মানিকে রাখা হয়েছে, বাদ পড়েছে ফ্রান্স। জার্মানি স্থায়ী সদস্য নয়।
+   - **(b)**-তে জাপানকে রাখা হয়েছে, বাদ পড়েছে রাশিয়া। জাপান স্থায়ী সদস্য নয়।
+   - **(d)**-তে জার্মানিকে রাখা হয়েছে, বাদ পড়েছে যুক্তরাজ্য।
 
-   **Remember for the exam**
-   - Total members of the Security Council: 15 (5 permanent + 10 non-permanent).
-   - Non-permanent members: 2-year terms, no veto.
-   - Easy memory trick for the P5: **"CFRUU"** — China, France, Russia, UK, US.
-   - Germany and Japan are often named in exam options as distractors; neither is a permanent member.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - নিরাপত্তা পরিষদের মোট সদস্য: ১৫ (৫ স্থায়ী + ১০ অস্থায়ী)।
+   - অস্থায়ী সদস্য: ২ বছর মেয়াদ, ভেটো নেই।
+   - পি৫ মনে রাখার সহজ কৌশল: **“CFRUU”** — চায়না, ফ্রান্স, রাশিয়া, ইউকে, ইউএস।
+   - পরীক্ষার অপশনে জার্মানি ও জাপানকে প্রায়ই বিভ্রান্তি সৃষ্টির জন্য রাখা হয়; কোনোটিই স্থায়ী সদস্য নয়।
 
    </blockquote>
    </details>
@@ -9149,25 +9149,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) John Stuart Mill.** *On Liberty* is a famous essay by the English philosopher John Stuart Mill, first published in **1859**.
+   **সঠিক উত্তর: (b) জন স্টুয়ার্ট মিল।** *অন লিবার্টি* ইংরেজ দার্শনিক জন স্টুয়ার্ট মিলের বিখ্যাত প্রবন্ধ, প্রথম প্রকাশিত হয় **১৮৫৯** সালে।
 
-   The book asks a simple question: how much power should society and the government have over one person's life? Mill's answer is called the **harm principle**. It says a person should be free to do whatever they want, as long as they do not harm other people. Mill also warned about the **"tyranny of the majority"** — the danger that the majority may crush the opinions and choices of a minority. Mill wrote that his wife, Harriet Taylor Mill, helped shape the work.
+   বইটি একটি সহজ প্রশ্ন তোলে: একজন মানুষের জীবনের ওপর সমাজ ও সরকারের কতটা ক্ষমতা থাকা উচিত? মিলের উত্তরটিকে বলা হয় **ক্ষতির নীতি (হার্ম প্রিন্সিপল)**। এতে বলা হয়, একজন মানুষ যা খুশি করার স্বাধীনতা পাবেন, যতক্ষণ তিনি অন্যের ক্ষতি না করছেন। মিল **“সংখ্যাগরিষ্ঠের স্বৈরতন্ত্র”** নিয়েও সতর্ক করেন— অর্থাৎ সংখ্যাগরিষ্ঠ মানুষ সংখ্যালঘুর মতামত ও পছন্দকে পিষে ফেলতে পারে, সেই বিপদ। মিল লিখেছেন, রচনাটি গড়ে তুলতে তাঁর স্ত্রী হ্যারিয়েট টেলর মিলের অবদান ছিল।
 
-   Why the other options are wrong:
-   - **(a) Thomas Hobbes** wrote *Leviathan*, which argues for a strong ruler.
-   - **(c) Jean-Jacques Rousseau** wrote *The Social Contract*.
-   - **(d) John Locke** wrote *Two Treatises of Government*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) টমাস হবস** লিখেছেন *লেভিয়াথান*, যেখানে শক্তিশালী শাসকের পক্ষে যুক্তি দেওয়া হয়েছে।
+   - **(c) জ্যঁ-জাক রুশো** লিখেছেন *দ্য সোশ্যাল কন্ট্রাক্ট*।
+   - **(d) জন লক** লিখেছেন *টু ট্রিটাইজেস অব গভর্নমেন্ট*।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Book | Author |
+   | বই | লেখক |
    |---|---|
-   | On Liberty | John Stuart Mill |
-   | Leviathan | Thomas Hobbes |
-   | The Social Contract | Jean-Jacques Rousseau |
-   | Two Treatises of Government | John Locke |
-   | Politics | Aristotle |
-   | The Republic | Plato |
+   | অন লিবার্টি | জন স্টুয়ার্ট মিল |
+   | লেভিয়াথান | টমাস হবস |
+   | দ্য সোশ্যাল কন্ট্রাক্ট | জ্যঁ-জাক রুশো |
+   | টু ট্রিটাইজেস অব গভর্নমেন্ট | জন লক |
+   | পলিটিক্স | অ্যারিস্টটল |
+   | দ্য রিপাবলিক | প্লেটো |
 
    </blockquote>
    </details>
@@ -9184,27 +9184,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 32.** At the time of this exam (May 2024), NATO had **32 member countries**. Sweden became the 32nd member on **7 March 2024**.
+   **সঠিক উত্তর: (b) ৩২।** এই পরীক্ষার সময় (মে ২০২৪) ন্যাটোর সদস্য ছিল **৩২টি দেশ**। সুইডেন ৩২তম সদস্য হয় **২০২৪ সালের ৭ মার্চ**।
 
-   **NATO** (North Atlantic Treaty Organization) is a military alliance of countries from North America and Europe. Its core idea is *collective defence*: an attack on one member is treated as an attack on all members.
+   **ন্যাটো** (উত্তর আটলান্টিক চুক্তি সংস্থা) উত্তর আমেরিকা ও ইউরোপের দেশগুলোর একটি সামরিক জোট। এর মূল ভাবনা *যৌথ প্রতিরক্ষা*: এক সদস্যের ওপর হামলাকে সব সদস্যের ওপর হামলা হিসেবে ধরা হয়।
 
-   NATO grew recently because of Russia's full-scale invasion of Ukraine in 2022. Two Nordic countries that had stayed neutral for a long time applied to join:
-   - **Finland** joined in April 2023 and became the **31st** member.
-   - **Sweden** applied in May 2022 but was delayed for months by Türkiye and Hungary. It finally joined on 7 March 2024 and became the **32nd** member.
+   ২০২২ সালে রাশিয়ার পূর্ণমাত্রার ইউক্রেন আগ্রাসনের কারণেই সম্প্রতি ন্যাটো বড় হয়েছে। দীর্ঘদিন নিরপেক্ষ থাকা দুটি নর্ডিক দেশ সদস্যপদের আবেদন করে:
+   - **ফিনল্যান্ড** যোগ দেয় ২০২৩ সালের এপ্রিলে, হয় **৩১তম** সদস্য।
+   - **সুইডেন** আবেদন করে ২০২২ সালের মে মাসে, কিন্তু তুর্কিয়ে ও হাঙ্গেরির কারণে কয়েক মাস আটকে থাকে। শেষমেশ ২০২৪ সালের ৭ মার্চ যোগ দিয়ে হয় **৩২তম** সদস্য।
 
-   Why the other options are wrong:
-   - **(c) 30** was the count before Finland joined.
-   - **(a) 40** and **(d) 35** — NATO has never had that many members.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(c) ৩০** ছিল ফিনল্যান্ড যোগ দেওয়ার আগের সংখ্যা।
+   - **(a) ৪০** ও **(d) ৩৫** — ন্যাটোর সদস্য কখনোই এত হয়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Value |
+   | বিষয় | মান |
    |---|---|
-   | 31st member | Finland (April 2023) |
-   | 32nd member | Sweden (7 March 2024) |
-   | Key principle | collective defence — an attack on one is an attack on all |
+   | ৩১তম সদস্য | ফিনল্যান্ড (এপ্রিল ২০২৩) |
+   | ৩২তম সদস্য | সুইডেন (৭ মার্চ ২০২৪) |
+   | মূল নীতি | যৌথ প্রতিরক্ষা— একজনের ওপর হামলা মানে সবার ওপর হামলা |
 
-   Because member counts can change, always answer with the number that was true on the exam date.
+   সদস্যসংখ্যা বদলাতে পারে, তাই সবসময় পরীক্ষার তারিখে যে সংখ্যাটি সঠিক ছিল, সেটিই লিখবেন।
 
    </blockquote>
    </details>
@@ -9221,20 +9221,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
+   **সঠিক উত্তর: (ঘ) সিয়েরা লিওন।** বাংলাদেশি জাতিসংঘ শান্তিরক্ষীদের প্রতি কৃতজ্ঞতা হিসেবে ২০০২ সালে সিয়েরা লিওন বাংলা ভাষাকে সম্মানসূচক দাপ্তরিক মর্যাদা দেয়।
 
-   Sierra Leone is a country in West Africa. In the late 1990s and early 2000s it had a long civil war, and a large group of **Bangladeshi soldiers served there as UN peacekeepers** (in the UN mission called UNAMSIL). They helped rebuild roads, schools and other facilities, and became very popular with local people. To honour them, President **Ahmad Tejan Kabbah** announced in **December 2002** that Bangla would be given an honorary place among Sierra Leone's languages.
+   সিয়েরা লিওন পশ্চিম আফ্রিকার একটি দেশ। নব্বইয়ের দশকের শেষ ও ২০০০-এর দশকের শুরুতে সেখানে দীর্ঘ গৃহযুদ্ধ চলে, আর বিপুলসংখ্যক **বাংলাদেশি সেনা সেখানে জাতিসংঘ শান্তিরক্ষী হিসেবে দায়িত্ব পালন করেন** (ইউএনএএমএসআইএল নামের জাতিসংঘ মিশনে)। তাঁরা সড়ক, বিদ্যালয়সহ নানা স্থাপনা পুনর্নির্মাণে সহায়তা করেন এবং স্থানীয় মানুষের কাছে ভীষণ জনপ্রিয় হয়ে ওঠেন। তাঁদের সম্মান জানাতে প্রেসিডেন্ট **আহমদ তেজান কাব্বাহ** **২০০২ সালের ডিসেম্বরে** ঘোষণা দেন, সিয়েরা লিওনের ভাষাগুলোর মধ্যে বাংলাকে সম্মানসূচক স্থান দেওয়া হবে।
 
-   This status is only **honorary**. English is still the only official language of Sierra Leone, and fact-checkers report that no law was ever passed to make Bangla an official language. Still, exam books give Sierra Leone as the standard answer to this question.
+   এই মর্যাদা কেবল **সম্মানসূচক**। ইংরেজিই এখনো সিয়েরা লিওনের একমাত্র দাপ্তরিক ভাষা, আর ফ্যাক্টচেকাররা জানান, বাংলাকে দাপ্তরিক ভাষা করতে কখনো কোনো আইন পাস হয়নি। তবু পরীক্ষার বইগুলোতে এই প্রশ্নের প্রচলিত উত্তর সিয়েরা লিওনই।
 
-   Why the other options are wrong:
-   - **(ক) Liberia**, **(খ) Namibia** and **(গ) Bhutan** never gave Bangla any official or honorary status.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) লাইবেরিয়া**, **(খ) নামিবিয়া** ও **(গ) ভুটান** বাংলাকে কোনো দাপ্তরিক বা সম্মানসূচক মর্যাদা দেয়নি।
 
-   **Remember for the exam**
-   - Country that gave Bangla honorary official status: **Sierra Leone** (December 2002).
-   - Reason: thanks to Bangladeshi UN peacekeepers.
-   - President who announced it: Ahmad Tejan Kabbah.
-   - The real (legal) official language of Sierra Leone is **English**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - যে দেশ বাংলাকে সম্মানসূচক দাপ্তরিক মর্যাদা দেয়: **সিয়েরা লিওন** (ডিসেম্বর ২০০২)।
+   - কারণ: বাংলাদেশি জাতিসংঘ শান্তিরক্ষীদের প্রতি কৃতজ্ঞতা।
+   - ঘোষণা দেন প্রেসিডেন্ট: আহমদ তেজান কাব্বাহ।
+   - সিয়েরা লিওনের প্রকৃত (আইনি) দাপ্তরিক ভাষা **ইংরেজি**।
 
    </blockquote>
    </details>
@@ -9251,20 +9251,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Sierra Leone.** In 2002 Sierra Leone gave the Bangla language an honorary official status, as thanks to Bangladeshi UN peacekeepers.
+   **সঠিক উত্তর: (ঘ) সিয়েরা লিওন।** বাংলাদেশি জাতিসংঘ শান্তিরক্ষীদের প্রতি কৃতজ্ঞতা হিসেবে ২০০২ সালে সিয়েরা লিওন বাংলা ভাষাকে সম্মানসূচক দাপ্তরিক মর্যাদা দেয়।
 
-   Sierra Leone is a country in West Africa. In the late 1990s and early 2000s it had a long civil war, and a large group of **Bangladeshi soldiers served there as UN peacekeepers** (in the UN mission called UNAMSIL). They helped rebuild roads, schools and other facilities, and became very popular with local people. To honour them, President **Ahmad Tejan Kabbah** announced in **December 2002** that Bangla would be given an honorary place among Sierra Leone's languages.
+   সিয়েরা লিওন পশ্চিম আফ্রিকার একটি দেশ। নব্বইয়ের দশকের শেষ ও ২০০০-এর দশকের শুরুতে সেখানে দীর্ঘ গৃহযুদ্ধ চলে, আর বিপুলসংখ্যক **বাংলাদেশি সেনা সেখানে জাতিসংঘ শান্তিরক্ষী হিসেবে দায়িত্ব পালন করেন** (ইউএনএএমএসআইএল নামের জাতিসংঘ মিশনে)। তাঁরা সড়ক, বিদ্যালয়সহ নানা স্থাপনা পুনর্নির্মাণে সহায়তা করেন এবং স্থানীয় মানুষের কাছে ভীষণ জনপ্রিয় হয়ে ওঠেন। তাঁদের সম্মান জানাতে প্রেসিডেন্ট **আহমদ তেজান কাব্বাহ** **২০০২ সালের ডিসেম্বরে** ঘোষণা দেন, সিয়েরা লিওনের ভাষাগুলোর মধ্যে বাংলাকে সম্মানসূচক স্থান দেওয়া হবে।
 
-   This status is only **honorary**. English is still the only official language of Sierra Leone, and fact-checkers report that no law was ever passed to make Bangla an official language. Still, exam books give Sierra Leone as the standard answer to this question.
+   এই মর্যাদা কেবল **সম্মানসূচক**। ইংরেজিই এখনো সিয়েরা লিওনের একমাত্র দাপ্তরিক ভাষা, আর ফ্যাক্টচেকাররা জানান, বাংলাকে দাপ্তরিক ভাষা করতে কখনো কোনো আইন পাস হয়নি। তবু পরীক্ষার বইগুলোতে এই প্রশ্নের প্রচলিত উত্তর সিয়েরা লিওনই।
 
-   Why the other options are wrong:
-   - **(ক) Liberia**, **(খ) Namibia** and **(গ) Bhutan** never gave Bangla any official or honorary status.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) লাইবেরিয়া**, **(খ) নামিবিয়া** ও **(গ) ভুটান** বাংলাকে কোনো দাপ্তরিক বা সম্মানসূচক মর্যাদা দেয়নি।
 
-   **Remember for the exam**
-   - Country that gave Bangla honorary official status: **Sierra Leone** (December 2002).
-   - Reason: thanks to Bangladeshi UN peacekeepers.
-   - President who announced it: Ahmad Tejan Kabbah.
-   - The real (legal) official language of Sierra Leone is **English**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - যে দেশ বাংলাকে সম্মানসূচক দাপ্তরিক মর্যাদা দেয়: **সিয়েরা লিওন** (ডিসেম্বর ২০০২)।
+   - কারণ: বাংলাদেশি জাতিসংঘ শান্তিরক্ষীদের প্রতি কৃতজ্ঞতা।
+   - ঘোষণা দেন প্রেসিডেন্ট: আহমদ তেজান কাব্বাহ।
+   - সিয়েরা লিওনের প্রকৃত (আইনি) দাপ্তরিক ভাষা **ইংরেজি**।
 
    </blockquote>
    </details>
