@@ -6630,20 +6630,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) জীবনানন্দ দাশ (Jibanananda Das).** Jibanananda Das is called the *poet of solitude* (নির্জনতার কবি) because his poems are full of loneliness, silence and a quiet love of nature.
+   **সঠিক উত্তর: (গ) জীবনানন্দ দাশ।** জীবনানন্দ দাশকে বলা হয় *নির্জনতার কবি*, কারণ তাঁর কবিতাজুড়ে আছে নিঃসঙ্গতা, নীরবতা আর প্রকৃতির প্রতি শান্ত এক ভালোবাসা।
 
-   Jibanananda's poems often show a lonely speaker walking through dim, misty scenes of rural Bengal. Images like an owl, a grass field or the river Dhansiri create a calm, sad mood. Buddhadeb Basu first called him the poet of solitude. He is also called the poet of *Rupashi Bangla* because of his book of sonnets about the beauty of Bengal.
+   জীবনানন্দের কবিতায় প্রায়ই দেখা যায় এক নিঃসঙ্গ বক্তাকে, যে হেঁটে চলেছে গ্রামবাংলার আবছা, কুয়াশাঘেরা দৃশ্যের মধ্য দিয়ে। পেঁচা, ঘাসের মাঠ কিংবা ধানসিঁড়ি নদীর মতো চিত্রকল্প তৈরি করে এক শান্ত, বিষণ্ন আবহ। বুদ্ধদেব বসুই প্রথম তাঁকে নির্জনতার কবি বলে অভিহিত করেন। বাংলার সৌন্দর্য নিয়ে লেখা সনেটগ্রন্থের জন্য তাঁকে রূপসী বাংলার কবিও বলা হয়।
 
-   **Why the other options are wrong**
-   - (a) বুদ্ধদেব বসু — a modern poet and editor of the magazine ‘কবিতা’; he gave Jibanananda this title, but did not carry it himself.
-   - (b) বিভূতিভূষণ — a novelist (‘পথের পাঁচালী’), not a poet with this title.
-   - (d) জসিমউদ্দীন — called *পল্লীকবি* (the rural poet).
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) বুদ্ধদেব বসু — আধুনিক কবি ও ‘কবিতা’ পত্রিকার সম্পাদক; তিনিই জীবনানন্দকে এই অভিধাটি দিয়েছিলেন, নিজে তা বহন করেননি।
+   - (খ) বিভূতিভূষণ — ঔপন্যাসিক (‘পথের পাঁচালী’), এই অভিধাধারী কোনো কবি নন।
+   - (ঘ) জসিমউদ্দীন — তাঁকে বলা হয় *পল্লীকবি*।
 
-   **Remember for the exam**
-   - Jibanananda's titles: নির্জনতার কবি, রূপসী বাংলার কবি, তিমির হননের কবি, ধূসরতার কবি.
-   - His books: ‘ঝরা পালক’ (first), ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘রূপসী বাংলা’, ‘মহাপৃথিবী’.
-   - Famous poems: ‘বনলতা সেন’, ‘আবার আসিব ফিরে’.
-   - Titles of other poets: বিদ্রোহী কবি — Nazrul; পল্লীকবি — Jasimuddin; ছন্দের জাদুকর — Satyendranath Dutta.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জীবনানন্দের অভিধা: নির্জনতার কবি, রূপসী বাংলার কবি, তিমির হননের কবি, ধূসরতার কবি।
+   - তাঁর গ্রন্থ: ‘ঝরা পালক’ (প্রথম), ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘রূপসী বাংলা’, ‘মহাপৃথিবী’।
+   - বিখ্যাত কবিতা: ‘বনলতা সেন’, ‘আবার আসিব ফিরে’।
+   - অন্য কবিদের অভিধা: বিদ্রোহী কবি — নজরুল; পল্লীকবি — জসীমউদ্‌দীন; ছন্দের জাদুকর — সত্যেন্দ্রনাথ দত্ত।
 
    </blockquote>
    </details>
@@ -6660,20 +6660,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) আল মাহমুদ (Al Mahmud).** "কালের কলস" (1966) is a book of poems by Al Mahmud.
+   **সঠিক উত্তর: (ক) আল মাহমুদ।** "কালের কলস" (১৯৬৬) আল মাহমুদের একটি কাব্যগ্রন্থ।
 
-   Al Mahmud (1936–2019) was a leading modern poet of Bangladesh, born in Brahmanbaria. His early books "লোক লোকান্তর", "কালের কলস" and "সোনালী কাবিন" made him famous. He won the Bangla Academy Award in 1968. "সোনালী কাবিন" is his best-known book.
+   আল মাহমুদ (১৯৩৬–২০১৯) ছিলেন বাংলাদেশের অন্যতম প্রধান আধুনিক কবি, জন্ম ব্রাহ্মণবাড়িয়ায়। তাঁর প্রথম দিকের গ্রন্থ "লোক লোকান্তর", "কালের কলস" ও "সোনালী কাবিন" তাঁকে খ্যাতি এনে দেয়। ১৯৬৮ সালে তিনি বাংলা একাডেমি পুরস্কার পান। "সোনালী কাবিন" তাঁর সবচেয়ে পরিচিত গ্রন্থ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) শামসুর রাহমান wrote "প্রথম গান, দ্বিতীয় মৃত্যুর আগে", "বন্দী শিবির থেকে".
-   - (গ) শহীদ কাদরী wrote "উত্তরাধিকার", "তোমাকে অভিবাদন প্রিয়তমা".
-   - (ঘ) রফিক আজাদ wrote "অসম্ভবের পায়ে", "চুনিয়া আমার আর্কেডিয়া".
+   - (খ) শামসুর রাহমান লিখেছেন "প্রথম গান, দ্বিতীয় মৃত্যুর আগে", "বন্দী শিবির থেকে"।
+   - (গ) শহীদ কাদরী লিখেছেন "উত্তরাধিকার", "তোমাকে অভিবাদন প্রিয়তমা"।
+   - (ঘ) রফিক আজাদ লিখেছেন "অসম্ভবের পায়ে", "চুনিয়া আমার আর্কেডিয়া"।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Al Mahmud's poetry books: "লোক লোকান্তর" (1963), "কালের কলস" (1966), "সোনালী কাবিন" (1973).
-   - His novel "উপমহাদেশ" and story "পানকৌড়ির রক্ত" are also asked.
+   - আল মাহমুদের কাব্যগ্রন্থ: "লোক লোকান্তর" (১৯৬৩), "কালের কলস" (১৯৬৬), "সোনালী কাবিন" (১৯৭৩)।
+   - তাঁর উপন্যাস "উপমহাদেশ" ও গল্প "পানকৌড়ির রক্ত" নিয়েও প্রশ্ন আসে।
 
    </blockquote>
    </details>
@@ -6690,24 +6690,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর (Ishwar Chandra Vidyasagar).** He was the first to use punctuation marks (যতিচিহ্ন) properly and regularly in Bangla prose.
+   **সঠিক উত্তর: (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর।** বাংলা গদ্যে যথাযথভাবে ও নিয়মিতভাবে যতিচিহ্নের ব্যবহার তিনিই প্রথম করেন।
 
-   Before Vidyasagar, Bangla prose had long sentences with almost no breaks, so it was hard to read. Following English writing, he used the comma, semicolon, question mark, exclamation mark and other marks in his books. His "বেতাল পঞ্চবিংশতি" (1847) is the first well-known book where this use is clear. Because he gave Bangla prose rhythm and order, he is called the father of Bangla prose ("বাংলা গদ্যের জনক").
+   বিদ্যাসাগরের আগে বাংলা গদ্যে থাকত দীর্ঘ দীর্ঘ বাক্য, প্রায় কোনো বিরতিই থাকত না, ফলে পড়া ছিল কষ্টসাধ্য। ইংরেজি রচনারীতি অনুসরণ করে তিনি তাঁর বইয়ে কমা, সেমিকোলন, প্রশ্নচিহ্ন, বিস্ময়চিহ্নসহ নানা যতিচিহ্ন ব্যবহার করেন। তাঁর "বেতাল পঞ্চবিংশতি" (১৮৪৭) সেই প্রথম সুপরিচিত বই, যেখানে এই ব্যবহার স্পষ্ট। বাংলা গদ্যকে ছন্দ ও শৃঙ্খলা দেওয়ার কারণেই তাঁকে বলা হয় "বাংলা গদ্যের জনক"।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) প্রমথ চৌধুরী brought the spoken style (চলিত রীতি) into literature through the magazine "সবুজপত্র" (1914).
-   - (খ) রাজা রামমোহন রায় wrote early prose like "বেদান্ত গ্রন্থ", but without proper punctuation.
-   - (ঘ) "রামায়ণ" is an epic, not a person.
+   - (ক) প্রমথ চৌধুরী "সবুজপত্র" পত্রিকার (১৯১৪) মাধ্যমে সাহিত্যে চলিত রীতি প্রবর্তন করেন।
+   - (খ) রাজা রামমোহন রায় "বেদান্ত গ্রন্থ"-এর মতো প্রাথমিক গদ্য লিখেছেন, তবে যথাযথ যতিচিহ্ন ছাড়াই।
+   - (ঘ) "রামায়ণ" একটি মহাকাব্য, কোনো ব্যক্তি নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | First to use punctuation in Bangla prose | ঈশ্বরচন্দ্র বিদ্যাসাগর |
+   | বাংলা গদ্যে প্রথম যতিচিহ্নের ব্যবহারকারী | ঈশ্বরচন্দ্র বিদ্যাসাগর |
    | বাংলা গদ্যের জনক | ঈশ্বরচন্দ্র বিদ্যাসাগর |
    | চলিত রীতির প্রবর্তক | প্রমথ চৌধুরী |
-   | First Bangla novel, "আলালের ঘরের দুলাল" (1858) | প্যারীচাঁদ মিত্র |
+   | প্রথম বাংলা উপন্যাস "আলালের ঘরের দুলাল" (১৮৫৮) | প্যারীচাঁদ মিত্র |
 
    </blockquote>
    </details>
@@ -6724,24 +6724,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) মুহম্মদ শহীদুল্লাহ (Dr. Muhammad Shahidullah).** He was the chief editor of Bangla Academy's dictionary of regional (আঞ্চলিক) Bangla, first published in 1965.
+   **সঠিক উত্তর: (ক) মুহম্মদ শহীদুল্লাহ।** বাংলা একাডেমির আঞ্চলিক বাংলা ভাষার অভিধানের প্রধান সম্পাদক ছিলেন তিনিই; অভিধানটি প্রথম প্রকাশিত হয় ১৯৬৫ সালে।
 
-   A regional dictionary collects words used in different districts, with their meanings. Bangla Academy started this work in the early 1960s and Dr. Muhammad Shahidullah led it. The first volume came out from 1965, under the title "পূর্ব পাকিস্তানী আঞ্চলিক ভাষার অভিধান". It is now known as "বাংলাদেশের আঞ্চলিক ভাষার অভিধান" and is called the first regional dictionary of Bangla.
+   আঞ্চলিক অভিধানে বিভিন্ন জেলার ব্যবহৃত শব্দ অর্থসহ সংকলিত হয়। বাংলা একাডেমি ষাটের দশকের শুরুতে এই কাজ শুরু করে, আর নেতৃত্ব দেন ড. মুহম্মদ শহীদুল্লাহ। প্রথম খণ্ড প্রকাশ পায় ১৯৬৫ সাল থেকে, "পূর্ব পাকিস্তানী আঞ্চলিক ভাষার অভিধান" নামে। এখন এটি "বাংলাদেশের আঞ্চলিক ভাষার অভিধান" নামে পরিচিত এবং একে বাংলার প্রথম আঞ্চলিক অভিধান বলা হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) মুহম্মদ এনামুল হক edited Bangla Academy's "ব্যবহারিক বাংলা অভিধান".
-   - (গ) মুহম্মদ মনসুর উদ্‌দীন is known for collecting folk songs in "হারামণি".
-   - (ঘ) মুহম্মদ আবদুল হাই is a linguist known for "ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব".
+   - (খ) মুহম্মদ এনামুল হক বাংলা একাডেমির "ব্যবহারিক বাংলা অভিধান" সম্পাদনা করেছেন।
+   - (গ) মুহম্মদ মনসুর উদ্‌দীন পরিচিত "হারামণি"-তে লোকগীতি সংগ্রহের জন্য।
+   - (ঘ) মুহম্মদ আবদুল হাই একজন ভাষাবিজ্ঞানী, যিনি পরিচিত "ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব" গ্রন্থের জন্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Work | Person |
+   | গ্রন্থ | ব্যক্তি |
    |---|---|
-   | বাংলাদেশের আঞ্চলিক ভাষার অভিধান (1965) | ড. মুহম্মদ শহীদুল্লাহ |
-   | ব্যবহারিক বাংলা অভিধান | মুহম্মদ এনামুল হক (chief editor) |
+   | বাংলাদেশের আঞ্চলিক ভাষার অভিধান (১৯৬৫) | ড. মুহম্মদ শহীদুল্লাহ |
+   | ব্যবহারিক বাংলা অভিধান | মুহম্মদ এনামুল হক (প্রধান সম্পাদক) |
    | হারামণি (লোকগীতি সংকলন) | মুহম্মদ মনসুর উদ্‌দীন |
-   | Shahidullah's famous linguistic book | "বাঙ্গালা ভাষার ইতিবৃত্ত" |
+   | শহীদুল্লাহর বিখ্যাত ভাষাতাত্ত্বিক গ্রন্থ | "বাঙ্গালা ভাষার ইতিবৃত্ত" |
 
    </blockquote>
    </details>
@@ -6758,26 +6758,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) মাহবুব-উল-আলম** — meaning the poet **মাহবুব উল আলম চৌধুরী**, who wrote "কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি", the first poem of the Language Movement.
+   **সঠিক উত্তর: (গ) মাহবুব-উল-আলম** — অর্থাৎ কবি **মাহবুব উল আলম চৌধুরী**, যিনি লিখেছেন ভাষা আন্দোলনের প্রথম কবিতা "কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি"।
 
-   **Why:** After police fired on students in Dhaka on 21 February 1952, Mahbub Ul Alam Chowdhury, then in Chattogram, wrote this long poem right away. Within days it was read out to a huge crowd at an all-party protest meeting at **Laldighi Maidan, Chattogram**, recited by **চৌধুরী হারুনুর রশীদ**. The government seized the printed copies, which only made it more famous. It is known as the first poem (প্রথম কবিতা) of the ভাষা আন্দোলন.
+   **কারণ:** ১৯৫২ সালের ২১ ফেব্রুয়ারি ঢাকায় ছাত্রদের ওপর পুলিশের গুলিবর্ষণের পর, তখন চট্টগ্রামে অবস্থানরত মাহবুব উল আলম চৌধুরী সঙ্গে সঙ্গেই এই দীর্ঘ কবিতাটি লেখেন। কয়েক দিনের মধ্যেই **চট্টগ্রামের লালদীঘি ময়দানে** সর্বদলীয় প্রতিবাদ সভায় বিশাল জনতার সামনে কবিতাটি পাঠ করা হয়, আবৃত্তি করেন **চৌধুরী হারুনুর রশীদ**। সরকার মুদ্রিত কপিগুলো বাজেয়াপ্ত করে, যাতে কবিতাটি আরও বিখ্যাত হয়ে ওঠে। এটি ভাষা আন্দোলনের প্রথম কবিতা হিসেবেই পরিচিত।
 
-   Small caution: there is another writer, মাহবুব-উল-আলম (author of "মোমেনের জবানবন্দী"). The option is meant for মাহবুব উল আলম চৌধুরী.
+   ছোট্ট একটি সতর্কতা: মাহবুব-উল-আলম নামে আরেকজন লেখকও আছেন ("মোমেনের জবানবন্দী"-র রচয়িতা)। এখানে অপশনটি দিয়ে বোঝানো হয়েছে মাহবুব উল আলম চৌধুরীকে।
 
-   **Why the others are wrong:**
-   - (ক) জহির রায়হান — novelist and filmmaker; wrote the Language Movement novel "আরেক ফাল্গুন" and made "জীবন থেকে নেয়া".
-   - (খ) শামসুর রাহমান — wrote "বর্ণমালা, আমার দুঃখিনী বর্ণমালা" and "ফেব্রুয়ারি ১৯৬৯".
-   - (ঘ) সৈয়দ শামসুল হক — wrote "নূরলদীনের সারাজীবন" and "পায়ের আওয়াজ পাওয়া যায়".
+   **বাকিগুলো কেন ভুল:**
+   - (ক) জহির রায়হান — ঔপন্যাসিক ও চলচ্চিত্রকার; লিখেছেন ভাষা আন্দোলনের উপন্যাস "আরেক ফাল্গুন", নির্মাণ করেছেন "জীবন থেকে নেয়া"।
+   - (খ) শামসুর রাহমান — লিখেছেন "বর্ণমালা, আমার দুঃখিনী বর্ণমালা" ও "ফেব্রুয়ারি ১৯৬৯"।
+   - (ঘ) সৈয়দ শামসুল হক — লিখেছেন "নূরলদীনের সারাজীবন" ও "পায়ের আওয়াজ পাওয়া যায়"।
 
-   **Remember for the exam — Language Movement literature:**
+   **পরীক্ষার জন্য মনে রাখুন — ভাষা আন্দোলনভিত্তিক সাহিত্য:**
 
-   | Work | Writer | Form |
+   | রচনা | রচয়িতা | ধরন |
    |---|---|---|
-   | কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি | মাহবুব উল আলম চৌধুরী | first poem |
-   | আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি | আবদুল গাফফার চৌধুরী | song (tune: আলতাফ মাহমুদ) |
-   | কবর | মুনীর চৌধুরী | play (written in jail, 1953) |
-   | আরেক ফাল্গুন | জহির রায়হান | novel |
-   | একুশে ফেব্রুয়ারী | হাসান হাফিজুর রহমান (ed.) | first compilation |
+   | কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি | মাহবুব উল আলম চৌধুরী | প্রথম কবিতা |
+   | আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি | আবদুল গাফফার চৌধুরী | গান (সুর: আলতাফ মাহমুদ) |
+   | কবর | মুনীর চৌধুরী | নাটক (কারাগারে রচিত, ১৯৫৩) |
+   | আরেক ফাল্গুন | জহির রায়হান | উপন্যাস |
+   | একুশে ফেব্রুয়ারী | হাসান হাফিজুর রহমান (সম্পাদিত) | প্রথম সংকলন |
 
    </blockquote>
    </details>
@@ -6794,25 +6794,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Abul Fazal.** The famous line "একুশ মানে মাথা নত না করা" ("Ekushe means never bowing the head") is a saying of the writer Abul Fazal about the spirit of the 1952 Language Movement.
+   **সঠিক উত্তর: (ক) আবুল ফজল।** বিখ্যাত উক্তি "একুশ মানে মাথা নত না করা" ১৯৫২-র ভাষা আন্দোলনের চেতনা নিয়ে লেখক আবুল ফজলেরই কথা।
 
-   **Abul Fazal** (1903–1983) was a Bangladeshi essayist, novelist and educationist. He was one of the leaders of the *Buddhir Mukti Andolon* ("Freedom of Intellect" movement) of the Muslim Sahitya Samaj in Dhaka, and later served as Vice-Chancellor of Chittagong University and as an adviser (education) to the government. His line about Ekushe is quoted every year on 21 February, because it sums up the idea that the Language Movement taught Bengalis not to surrender to injustice.
+   **আবুল ফজল** (১৯০৩–১৯৮৩) ছিলেন বাংলাদেশের একজন প্রাবন্ধিক, ঔপন্যাসিক ও শিক্ষাবিদ। ঢাকার মুসলিম সাহিত্য সমাজের *বুদ্ধির মুক্তি আন্দোলনের* অন্যতম নেতা ছিলেন তিনি, পরে চট্টগ্রাম বিশ্ববিদ্যালয়ের উপাচার্য এবং সরকারের শিক্ষা উপদেষ্টা হিসেবেও দায়িত্ব পালন করেন। একুশ নিয়ে তাঁর এই উক্তিটি প্রতিবছর ২১ ফেব্রুয়ারিতে উদ্ধৃত হয়, কারণ এতে ধরা পড়ে সেই ভাবনাটি — ভাষা আন্দোলন বাঙালিকে শিখিয়েছে অন্যায়ের কাছে মাথা নত না করতে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(খ)**, **(গ)** — these names are not linked with this line (the printed names appear garbled in the source).
-   - **(ঘ) Serajul Islam Choudhury** — a well-known essayist and professor, but this line is not his.
+   - **(খ)**, **(গ)** — এই নামগুলোর সঙ্গে উক্তিটির কোনো সম্পর্ক নেই (মূল সূত্রে নামগুলো বিকৃতভাবে ছাপা হয়েছে)।
+   - **(ঘ) সিরাজুল ইসলাম চৌধুরী** — সুপরিচিত প্রাবন্ধিক ও অধ্যাপক, তবে উক্তিটি তাঁর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Language Movement fact | Answer |
+   | ভাষা আন্দোলনের তথ্য | উত্তর |
    |---|---|
-   | "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি" — lyricist | Abdul Gaffar Choudhury |
-   | First tune of that song | Abdul Latif (present tune: Altaf Mahmud) |
-   | First poem on Ekushe, "কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি" | Mahbub Ul Alam Chowdhury |
-   | Play "কবর" on the Language Movement | Munier Choudhury |
-   | Novel "আরেক ফাল্গুন" | Zahir Raihan |
-   | UNESCO declared 21 February International Mother Language Day | 17 November 1999 |
+   | "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি" — গীতিকার | আবদুল গাফফার চৌধুরী |
+   | গানটির প্রথম সুরকার | আবদুল লতিফ (বর্তমান সুর: আলতাফ মাহমুদ) |
+   | একুশ নিয়ে প্রথম কবিতা, "কাঁদতে আসিনি ফাঁসির দাবি নিয়ে এসেছি" | মাহবুব উল আলম চৌধুরী |
+   | ভাষা আন্দোলনভিত্তিক নাটক "কবর" | মুনীর চৌধুরী |
+   | উপন্যাস "আরেক ফাল্গুন" | জহির রায়হান |
+   | ইউনেস্কো ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে | ১৭ নভেম্বর ১৯৯৯ |
 
    </blockquote>
    </details>
@@ -6829,23 +6829,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) উত্তরাধিকার (*Uttaradhikar*).** It is the monthly literary magazine published by Bangla Academy.
+   **সঠিক উত্তর: (ঘ) উত্তরাধিকার।** এটিই বাংলা একাডেমি থেকে প্রকাশিত মাসিক সাহিত্যপত্রিকা।
 
-   Bangla Academy (founded in 1955 at Burdwan House, Dhaka) publishes several periodicals. *Uttaradhikar* is its magazine for creative writing such as poems, stories and essays. It started as a monthly in 1973, became quarterly in 1983, and became monthly again from July 2009.
+   বাংলা একাডেমি (১৯৫৫ সালে ঢাকার বর্ধমান হাউসে প্রতিষ্ঠিত) একাধিক সাময়িকী প্রকাশ করে। *উত্তরাধিকার* হলো কবিতা, গল্প, প্রবন্ধের মতো সৃজনশীল রচনার পত্রিকা। ১৯৭৩ সালে এটি মাসিক হিসেবে যাত্রা শুরু করে, ১৯৮৩ সালে ত্রৈমাসিক হয়, আর ২০০৯ সালের জুলাই থেকে আবার মাসিক হয়ে ওঠে।
 
-   Why the other options are wrong:
-   - **(a) ধান শালিকের দেশ** — this is also a Bangla Academy magazine, but it is a **quarterly** (three-monthly) magazine for children and teenagers, not a monthly.
-   - **(b) লাঙল** — a weekly started in 1925 with Kazi Nazrul Islam as chief editor. Not a Bangla Academy paper.
-   - **(c) বার্তা** — not a Bangla Academy periodical.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ধান শালিকের দেশ** — এটিও বাংলা একাডেমির পত্রিকা, তবে এটি শিশু-কিশোরদের জন্য **ত্রৈমাসিক** (তিন মাস অন্তর) পত্রিকা, মাসিক নয়।
+   - **(খ) লাঙল** — ১৯২৫ সালে প্রকাশিত একটি সাপ্তাহিক, যার প্রধান সম্পাদক ছিলেন কাজী নজরুল ইসলাম। এটি বাংলা একাডেমির পত্রিকা নয়।
+   - **(গ) বার্তা** — বাংলা একাডেমির কোনো সাময়িকী নয়।
 
-   **Remember for the exam** — Bangla Academy periodicals:
+   **পরীক্ষার জন্য মনে রাখুন** — বাংলা একাডেমির সাময়িকী:
 
-   | Periodical | Frequency | Type |
+   | সাময়িকী | প্রকাশকাল | ধরন |
    |---|---|---|
-   | Uttaradhikar | Monthly | Creative literature |
-   | Dhan Shaliker Desh | Quarterly | Children / teen literature |
-   | Bangla Academy Patrika | Quarterly | Research |
-   | Bangla Academy Journal | Half-yearly | Research, in English |
+   | উত্তরাধিকার | মাসিক | সৃজনশীল সাহিত্য |
+   | ধান শালিকের দেশ | ত্রৈমাসিক | শিশু-কিশোর সাহিত্য |
+   | বাংলা একাডেমি পত্রিকা | ত্রৈমাসিক | গবেষণা |
+   | Bangla Academy Journal | ষাণ্মাসিক | গবেষণা, ইংরেজিতে |
 
    </blockquote>
    </details>
@@ -6862,20 +6862,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Shamsur Rahman.** The poem 'স্বাধীনতা তুমি' (*Shadhinota Tumi*, "Freedom, you are...") was written by Shamsur Rahman in 1971.
+   **সঠিক উত্তর: (গ) শামসুর রাহমান।** ‘স্বাধীনতা তুমি’ কবিতাটি শামসুর রাহমান লিখেছেন ১৯৭১ সালে।
 
-   Shamsur Rahman wrote this poem during the Liberation War, while living in occupied Dhaka. In it he compares freedom to many everyday, loved things, such as Rabindranath's songs, Nazrul's hair, and a farmer's smile. The poem was printed in his collection *Bondi Shibir Theke* ("From the Prison Camp"), published in 1972.
+   মুক্তিযুদ্ধ চলাকালে, অবরুদ্ধ ঢাকায় বসেই শামসুর রাহমান এই কবিতাটি লেখেন। এতে তিনি স্বাধীনতাকে তুলনা করেছেন প্রিয় ও চেনা নানা অনুষঙ্গের সঙ্গে — যেমন রবীন্দ্রনাথের গান, নজরুলের কোঁকড়ানো চুল, কৃষকের হাসি। কবিতাটি ছাপা হয় তাঁর কাব্যগ্রন্থ *বন্দী শিবির থেকে*-তে, যা প্রকাশিত হয় ১৯৭২ সালে।
 
-   Why the other options are wrong:
-   - **(a) Kazi Nazrul Islam** — wrote *Bidrohi* and *Agnibina*, long before 1971.
-   - **(b) Ahmed Sofa** — mainly a novelist and essayist (*Ongko*, *Gabhi Bittanto*).
-   - **(d) Rabindranath Tagore** — died in 1941, so he could not write about the 1971 war.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) কাজী নজরুল ইসলাম** — লিখেছেন *বিদ্রোহী* ও *অগ্নিবীণা*, ১৯৭১-এরও অনেক আগে।
+   - **(খ) আহমদ ছফা** — মূলত ঔপন্যাসিক ও প্রাবন্ধিক (*অঙ্কুর*, *গাভী বিত্তান্ত*)।
+   - **(ঘ) রবীন্দ্রনাথ ঠাকুর** — ১৯৪১ সালে প্রয়াত, তাই ১৯৭১-এর যুদ্ধ নিয়ে তাঁর লেখার প্রশ্নই ওঠে না।
 
-   **Remember for the exam**
-   - 'Tomake pawar jonno, he Shadhinota' — also Shamsur Rahman, in the same collection *Bondi Shibir Theke*.
-   - 'Asader Shirt' (1969 mass uprising) — Shamsur Rahman.
-   - 'Borno Mala, Amar Dukhini Borno Mala' — Shamsur Rahman (on the Language Movement).
-   - Shamsur Rahman's first book of poems: *Prothom Gan, Dwitiyo Mrittyur Age* (1960).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ‘তোমাকে পাওয়ার জন্য, হে স্বাধীনতা’ — এটিও শামসুর রাহমানের, একই কাব্যগ্রন্থ *বন্দী শিবির থেকে*-তে।
+   - ‘আসাদের শার্ট’ (১৯৬৯-এর গণঅভ্যুত্থান) — শামসুর রাহমান।
+   - ‘বর্ণমালা, আমার দুঃখিনী বর্ণমালা’ — শামসুর রাহমান (ভাষা আন্দোলন নিয়ে)।
+   - শামসুর রাহমানের প্রথম কাব্যগ্রন্থ: *প্রথম গান, দ্বিতীয় মৃত্যুর আগে* (১৯৬০)।
 
    </blockquote>
    </details>
@@ -6892,20 +6892,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Novel.** 'জীবন আমার বোন' (*Jibon Amar Bon*, "Life, My Sister") is a novel by Mahmudul Haque, published in 1976.
+   **সঠিক উত্তর: (গ) উপন্যাস।** ‘জীবন আমার বোন’ মাহমুদুল হকের একটি উপন্যাস, প্রকাশিত ১৯৭৬ সালে।
 
-   A **novel** is a long prose story with characters and a plot. Mahmudul Haque wrote this book soon after 1971. The story moves through the tense days of March 1971 in Dhaka, leading up to the Pakistani army's crackdown on the night of 25 March. So it is counted among the important **Liberation War novels**. The title is a tribute to Boris Pasternak's poem collection *My Sister, Life*.
+   **উপন্যাস** হলো চরিত্র ও কাহিনিবিন্যাসসমৃদ্ধ দীর্ঘ গদ্যরচনা। মাহমুদুল হক বইটি লেখেন ১৯৭১-এর অব্যবহিত পরেই। কাহিনি এগিয়ে চলে ১৯৭১-এর মার্চের উত্তপ্ত দিনগুলোর মধ্য দিয়ে, গিয়ে ঠেকে ২৫ মার্চ রাতে পাকিস্তানি সেনাবাহিনীর হামলায়। তাই একে গণ্য করা হয় গুরুত্বপূর্ণ **মুক্তিযুদ্ধভিত্তিক উপন্যাসগুলোর** একটি হিসেবে। নামটি বরিস পাস্তেরনাকের কাব্যগ্রন্থ *মাই সিস্টার, লাইফ*-এর প্রতি শ্রদ্ধাঞ্জলি।
 
-   Why the other options are wrong:
-   - **(a) Drama** — it is not written as dialogue for the stage.
-   - **(b) Essay** — it is not a non-fiction prose piece; it tells a story.
-   - **(d) Poetry** — it is written in prose, not verse.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) নাটক** — এটি মঞ্চের জন্য সংলাপ আকারে লেখা নয়।
+   - **(খ) প্রবন্ধ** — এটি কোনো তথ্যনিষ্ঠ গদ্যরচনা নয়; এটি কাহিনি বলে।
+   - **(ঘ) কবিতা** — এটি গদ্যে লেখা, পদ্যে নয়।
 
-   **Remember for the exam** — other works by Mahmudul Haque and other Liberation War novels:
-   - Mahmudul Haque: *Kalo Borof*, *Khelaghor*, *Matir Deyal*, *Nirapad Tondra*, *Onur Pathshala*.
-   - *Hangor Nodi Grenade* — Selina Hossain
-   - *Ekattorer Dinguli* — Jahanara Imam (diary, not a novel)
-   - *Jochhona O Jononir Golpo* — Humayun Ahmed
+   **পরীক্ষার জন্য মনে রাখুন** — মাহমুদুল হকের অন্যান্য রচনা ও অন্যান্য মুক্তিযুদ্ধভিত্তিক উপন্যাস:
+   - মাহমুদুল হক: *কালো বরফ*, *খেলাঘর*, *মাটির জাহাজ*, *নিরাপদ তন্দ্রা*, *অনুর পাঠশালা*।
+   - *হাঙর নদী গ্রেনেড* — সেলিনা হোসেন
+   - *একাত্তরের দিনগুলি* — জাহানারা ইমাম (দিনলিপি, উপন্যাস নয়)
+   - *জোছনা ও জননীর গল্প* — হুমায়ূন আহমেদ
 
    </blockquote>
    </details>
@@ -6922,21 +6922,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ১৮৩৯.** Ishwar Chandra Bandyopadhyay received the title "বিদ্যাসাগর" (ocean of learning) in 1839, while he was a student of Sanskrit College, Calcutta.
+   **সঠিক উত্তর: (খ) ১৮৩৯।** ঈশ্বরচন্দ্র বন্দ্যোপাধ্যায় "বিদ্যাসাগর" (বিদ্যার সাগর) উপাধি পান ১৮৩৯ সালে, তখন তিনি কলকাতা সংস্কৃত কলেজের ছাত্র।
 
-   He had passed the examination of the *Hindu Law Committee* in April 1839, and the certificate issued to him in May 1839 was the first document to add the title "বিদ্যাসাগর" to his name. Sanskrit College also confirmed the title for his deep learning in Sanskrit language and literature. From then on he was known as Ishwar Chandra Vidyasagar.
+   ১৮৩৯ সালের এপ্রিলে তিনি *হিন্দু ল কমিটির* পরীক্ষায় উত্তীর্ণ হন, আর ১৮৩৯ সালের মে মাসে তাঁকে দেওয়া সনদপত্রটিই প্রথম দলিল, যেখানে তাঁর নামের সঙ্গে "বিদ্যাসাগর" উপাধিটি যুক্ত হয়। সংস্কৃত ভাষা ও সাহিত্যে গভীর পাণ্ডিত্যের জন্য সংস্কৃত কলেজও উপাধিটি নিশ্চিত করে। সেই থেকে তিনি পরিচিত হন ঈশ্বরচন্দ্র বিদ্যাসাগর নামে।
 
-   Why the other options are wrong:
-   - **(ক) ১৮৪১** — the year he finished at Sanskrit College and joined Fort William College as head pandit.
-   - **(গ) ১৮৫১** — the year he became principal of Sanskrit College.
-   - **(ঘ) ১৮৪৭** — the year his first major book, *বেতাল পঞ্চবিংশতি*, was published.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ১৮৪১** — এই বছর তিনি সংস্কৃত কলেজের পাঠ শেষ করে ফোর্ট উইলিয়াম কলেজে প্রধান পণ্ডিত হিসেবে যোগ দেন।
+   - **(গ) ১৮৫১** — এই বছর তিনি সংস্কৃত কলেজের অধ্যক্ষ হন।
+   - **(ঘ) ১৮৪৭** — এই বছর প্রকাশিত হয় তাঁর প্রথম উল্লেখযোগ্য গ্রন্থ *বেতাল পঞ্চবিংশতি*।
 
-   **Remember for the exam**
-   - Born 1820, Birsingha village, Midnapore; died 1891.
-   - Called the "father of Bangla prose" (বাংলা গদ্যের জনক) because he first used যতিচিহ্ন (punctuation) properly in Bangla prose.
-   - Works: বেতাল পঞ্চবিংশতি (1847), শকুন্তলা (1854), সীতার বনবাস (1860), ভ্রান্তিবিলাস (1869), বর্ণপরিচয় (1855).
-   - Social reform: the Hindu Widow Remarriage Act, 1856, was passed largely through his campaign.
-   - Pen-name works: অতি অল্প হইল, আবার অতি অল্প হইল (as "কস্যচিৎ উপযুক্ত ভাইপোস্য").
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জন্ম ১৮২০, মেদিনীপুরের বীরসিংহ গ্রামে; মৃত্যু ১৮৯১।
+   - তাঁকে বলা হয় "বাংলা গদ্যের জনক", কারণ বাংলা গদ্যে যথাযথভাবে যতিচিহ্নের ব্যবহার তিনিই প্রথম করেন।
+   - রচনা: বেতাল পঞ্চবিংশতি (১৮৪৭), শকুন্তলা (১৮৫৪), সীতার বনবাস (১৮৬০), ভ্রান্তিবিলাস (১৮৬৯), বর্ণপরিচয় (১৮৫৫)।
+   - সমাজসংস্কার: মূলত তাঁরই আন্দোলনের ফলে পাস হয় হিন্দু বিধবা বিবাহ আইন, ১৮৫৬।
+   - ছদ্মনামে রচনা: অতি অল্প হইল, আবার অতি অল্প হইল (ছদ্মনাম "কস্যচিৎ উপযুক্ত ভাইপোস্য")।
 
    </blockquote>
    </details>
@@ -6953,20 +6953,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) মার্জার.** The line "অনাহারে মরিয়া যাইবার জন্য এ পৃথিবীতে কেহ আইসে নাই" is spoken by the cat (*মার্জার*) in Bankim Chandra Chattopadhyay's essay "বিড়াল", part of *কমলাকান্তের দপ্তর*.
+   **সঠিক উত্তর: (গ) মার্জার।** "অনাহারে মরিয়া যাইবার জন্য এ পৃথিবীতে কেহ আইসে নাই" উক্তিটি বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের *কমলাকান্তের দপ্তর*-এর অন্তর্গত "বিড়াল" প্রবন্ধে বিড়ালের (*মার্জারের*) বলা কথা।
 
-   In the essay, the opium-eating Kamalakanta finds that a cat has drunk his milk. When he raises a stick, the cat "argues" back like a socialist thinker: the rich hoard food while the poor go hungry, and nobody comes into this world to die of starvation. Through the cat, Bankim satirises social inequality and the selfishness of the well-fed. Kamalakanta is the listener and narrator; the speech belongs to the cat.
+   প্রবন্ধটিতে আফিমসেবী কমলাকান্ত দেখেন, একটি বিড়াল তাঁর দুধ খেয়ে ফেলেছে। তিনি লাঠি তুলতেই বিড়াল সমাজতন্ত্রী চিন্তাবিদের মতো পাল্টা "যুক্তি" দেয়: ধনীরা খাদ্য মজুত করে রাখে আর গরিব অনাহারে থাকে, অথচ অনাহারে মরার জন্য কেউই এ পৃথিবীতে আসেনি। বিড়ালের মুখ দিয়ে বঙ্কিম ব্যঙ্গ করেছেন সামাজিক বৈষম্য ও পেটভরা মানুষের স্বার্থপরতাকে। কমলাকান্ত এখানে শ্রোতা ও বর্ণনাকারী; উক্তিটি বিড়ালেরই।
 
-   Why the other options are wrong:
-   - **(ক) কমলাকান্ত** — the narrator, who hears the cat's argument and replies to it.
-   - **(খ) কালীপ্রসন্ন চট্টোপাধ্যায়** — not a character in this essay.
-   - **(ঘ) কাজী নজরুল ইসলাম** — a later poet; the quote is not his.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) কমলাকান্ত** — বর্ণনাকারী, যিনি বিড়ালের যুক্তি শোনেন ও তার জবাব দেন।
+   - **(খ) কালীপ্রসন্ন চট্টোপাধ্যায়** — এই প্রবন্ধের কোনো চরিত্রই নন।
+   - **(ঘ) কাজী নজরুল ইসলাম** — পরবর্তী কালের কবি; উক্তিটি তাঁর নয়।
 
-   **Remember for the exam**
-   - কমলাকান্তের দপ্তর (1875) — humorous-satirical essays by Bankim Chandra; narrator Kamalakanta is an opium eater.
-   - Another line exams quote from "বিড়াল": "চোর দোষী বটে, কিন্তু কৃপণ ধনী তদপেক্ষা শতগুণে দোষী" — also the cat's argument.
-   - Bankim's other essay books: লোকরহস্য, বিজ্ঞানরহস্য, সাম্য, কৃষ্ণচরিত্র.
-   - Bankim is called the first successful Bangla novelist (দুর্গেশনন্দিনী, 1865) and the "সাহিত্য সম্রাট".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - কমলাকান্তের দপ্তর (১৮৭৫) — বঙ্কিমচন্দ্রের হাস্যরসাত্মক-ব্যঙ্গাত্মক প্রবন্ধসংকলন; বর্ণনাকারী কমলাকান্ত একজন আফিমসেবী।
+   - "বিড়াল" থেকে পরীক্ষায় উদ্ধৃত আরেকটি বাক্য: "চোর দোষী বটে, কিন্তু কৃপণ ধনী তদপেক্ষা শতগুণে দোষী" — এটিও বিড়ালেরই যুক্তি।
+   - বঙ্কিমের অন্যান্য প্রবন্ধগ্রন্থ: লোকরহস্য, বিজ্ঞানরহস্য, সাম্য, কৃষ্ণচরিত্র।
+   - বঙ্কিমচন্দ্রকে বলা হয় প্রথম সার্থক বাংলা ঔপন্যাসিক (দুর্গেশনন্দিনী, ১৮৬৫) এবং "সাহিত্য সম্রাট"।
 
    </blockquote>
    </details>
@@ -6983,20 +6983,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) প্রবন্ধগ্রন্থ.** "রাজবন্দীর জবানবন্দী" is a prose essay (*প্রবন্ধ*) by Kazi Nazrul Islam — the written statement he gave to the court while he was a political prisoner in 1923.
+   **সঠিক উত্তর: (গ) প্রবন্ধগ্রন্থ।** "রাজবন্দীর জবানবন্দী" কাজী নজরুল ইসলামের একটি গদ্য প্রবন্ধ — ১৯২৩ সালে রাজবন্দী অবস্থায় আদালতে দেওয়া তাঁর লিখিত জবানবন্দি।
 
-   Nazrul was arrested for his poem "আনন্দময়ীর আগমনে", published in his magazine *ধূমকেতু* (1922). On 7 January 1923, inside Presidency Jail, Kolkata, he wrote this four-page statement defending himself and the right to speak the truth. It was published the same year in papers such as *ধূমকেতু*, *প্রবর্তক* and *উপাসনা*, and it is counted among his essays.
+   নিজের পত্রিকা *ধূমকেতু*-তে (১৯২২) প্রকাশিত "আনন্দময়ীর আগমনে" কবিতার জন্য নজরুল গ্রেপ্তার হন। ১৯২৩ সালের ৭ জানুয়ারি কলকাতার প্রেসিডেন্সি জেলে বসে তিনি এই চার পৃষ্ঠার জবানবন্দিটি লেখেন, যাতে নিজের ও সত্য বলার অধিকারের পক্ষে সওয়াল করেন। একই বছর এটি ছাপা হয় *ধূমকেতু*, *প্রবর্তক* ও *উপাসনা*-র মতো পত্রিকায়, আর এটি গণ্য হয় তাঁর প্রবন্ধেরই অন্তর্ভুক্ত হিসেবে।
 
-   Why the other options are wrong:
-   - **(ক) নাটক** — it has no dialogue or stage form; Nazrul's plays include ঝিলিমিলি, আলেয়া, মধুমালা.
-   - **(খ) গল্প** — it is not fiction; his story collections are ব্যথার দান, রিক্তের বেদন, শিউলিমালা.
-   - **(ঘ) উপন্যাস** — his novels are বাঁধনহারা, মৃত্যুক্ষুধা, কুহেলিকা.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) নাটক** — এতে সংলাপ বা মঞ্চরূপ কিছুই নেই; নজরুলের নাটকের মধ্যে আছে ঝিলিমিলি, আলেয়া, মধুমালা।
+   - **(খ) গল্প** — এটি কল্পকাহিনি নয়; তাঁর গল্পগ্রন্থ ব্যথার দান, রিক্তের বেদন, শিউলিমালা।
+   - **(ঘ) উপন্যাস** — তাঁর উপন্যাস বাঁধনহারা, মৃত্যুক্ষুধা, কুহেলিকা।
 
-   **Remember for the exam** — Nazrul's essay books:
-   - যুগবাণী (his first essay book, banned), রাজবন্দীর জবানবন্দী, দুর্দিনের যাত্রী, রুদ্র-মঙ্গল, ধূমকেতু
-   - First poem book: অগ্নিবীণা (1922); first published poem "মুক্তি".
-   - First novel: বাঁধনহারা (letter-form novel).
-   - Magazine he edited: ধূমকেতু (1922), নবযুগ, লাঙল.
+   **পরীক্ষার জন্য মনে রাখুন** — নজরুলের প্রবন্ধগ্রন্থ:
+   - যুগবাণী (তাঁর প্রথম প্রবন্ধগ্রন্থ, নিষিদ্ধ হয়েছিল), রাজবন্দীর জবানবন্দী, দুর্দিনের যাত্রী, রুদ্র-মঙ্গল, ধূমকেতু
+   - প্রথম কাব্যগ্রন্থ: অগ্নিবীণা (১৯২২); প্রথম প্রকাশিত কবিতা "মুক্তি"।
+   - প্রথম উপন্যাস: বাঁধনহারা (পত্রোপন্যাস)।
+   - সম্পাদিত পত্রিকা: ধূমকেতু (১৯২২), নবযুগ, লাঙল।
 
    </blockquote>
    </details>
