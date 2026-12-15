@@ -3536,28 +3536,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2.** During the Liberation War of 1971, Dhaka fell inside Sector 2, which was commanded first by Major Khaled Mosharraf and later by Major A.T.M. Haider.
+   **সঠিক উত্তর: (a) ২।** ১৯৭১ সালের মুক্তিযুদ্ধে ঢাকা পড়েছিল ২ নম্বর সেক্টরে, যার অধিনায়ক প্রথমে ছিলেন মেজর খালেদ মোশাররফ, পরে মেজর এ টি এম হায়দার।
 
-   For the war, the country was divided into 11 *sectors* (military zones), each with its own commander. Sector 2 covered Dhaka, Comilla, Faridpur and part of Noakhali. The famous *Crack Platoon*, the urban guerrilla group that attacked targets inside Dhaka city, was trained and sent by Sector 2.
+   যুদ্ধের জন্য দেশকে ১১টি *সেক্টরে* (সামরিক অঞ্চলে) ভাগ করা হয়, প্রতিটির জন্য ছিলেন আলাদা অধিনায়ক। ২ নম্বর সেক্টরের আওতায় ছিল ঢাকা, কুমিল্লা, ফরিদপুর ও নোয়াখালীর একাংশ। ঢাকা শহরের ভেতরে লক্ষ্যবস্তুতে আঘাত হানা বিখ্যাত শহুরে গেরিলা দল *ক্র্যাক প্লাটুন*-কে প্রশিক্ষণ দিয়ে পাঠিয়েছিল এই ২ নম্বর সেক্টরই।
 
-   ![Map of Bangladesh divided into the 11 sectors of the 1971 Liberation War, with Sector 2 covering the Dhaka-Comilla-Faridpur region in the middle and Sector 11 covering the Mymensingh-Tangail-Kurigram region in the north](images/gk-liberation-war-11-sectors-map.png)
-   *Figure: The 11 sectors of the Liberation War of 1971. Source: Wikimedia Commons.*
+   ![১৯৭১ সালের মুক্তিযুদ্ধের ১১টি সেক্টরে বিভক্ত বাংলাদেশের মানচিত্র, যেখানে মাঝখানে ঢাকা-কুমিল্লা-ফরিদপুর অঞ্চল নিয়ে ২ নম্বর সেক্টর এবং উত্তরে ময়মনসিংহ-টাঙ্গাইল-কুড়িগ্রাম অঞ্চল নিয়ে ১১ নম্বর সেক্টর](images/gk-liberation-war-11-sectors-map.png)
+   *চিত্র: ১৯৭১ সালের মুক্তিযুদ্ধের ১১টি সেক্টর। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   Why the other options are wrong:
-   - **(b) 4** — Sector 4 covered parts of Sylhet (Habiganj to Sylhet-Kanaighat area).
-   - **(c) 5** — Sector 5 covered northern Sylhet (Durgapur to Tamabil, Sunamganj area).
-   - **(d) 7** — Sector 7 covered Rajshahi, Pabna, Bogura and Dinajpur (south) region.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) ৪** — ৪ নম্বর সেক্টরের আওতায় ছিল সিলেটের একাংশ (হবিগঞ্জ থেকে সিলেট-কানাইঘাট এলাকা)।
+   - **(c) ৫** — ৫ নম্বর সেক্টরের আওতায় ছিল উত্তর সিলেট (দুর্গাপুর থেকে তামাবিল, সুনামগঞ্জ এলাকা)।
+   - **(d) ৭** — ৭ নম্বর সেক্টরের আওতায় ছিল রাজশাহী, পাবনা, বগুড়া ও দিনাজপুরের (দক্ষিণ) অঞ্চল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Sector | Main area | Commander(s) |
+   | সেক্টর | প্রধান এলাকা | অধিনায়ক |
    |---|---|---|
-   | 1 | Chattogram, Chittagong Hill Tracts | Ziaur Rahman, then Rafiqul Islam |
-   | 2 | Dhaka, Comilla, Faridpur | Khaled Mosharraf, then A.T.M. Haider |
-   | 3 | Habiganj, Kishoreganj, Brahmanbaria | K.M. Shafiullah |
-   | 8 | Kushtia, Jashore, Khulna | Abu Osman Chowdhury, then M.A. Manzur |
-   | 10 | Naval (coastal and inland waters) | No fixed commander |
-   | 11 | Mymensingh, Tangail, Kurigram | Abu Taher, then M. Hamidullah Khan |
+   | ১ | চট্টগ্রাম, পার্বত্য চট্টগ্রাম | জিয়াউর রহমান, পরে রফিকুল ইসলাম |
+   | ২ | ঢাকা, কুমিল্লা, ফরিদপুর | খালেদ মোশাররফ, পরে এ টি এম হায়দার |
+   | ৩ | হবিগঞ্জ, কিশোরগঞ্জ, ব্রাহ্মণবাড়িয়া | কে এম শফিউল্লাহ |
+   | ৮ | কুষ্টিয়া, যশোর, খুলনা | আবু ওসমান চৌধুরী, পরে এম এ মঞ্জুর |
+   | ১০ | নৌ (উপকূল ও অভ্যন্তরীণ জলপথ) | নির্দিষ্ট অধিনায়ক ছিল না |
+   | ১১ | ময়মনসিংহ, টাঙ্গাইল, কুড়িগ্রাম | আবু তাহের, পরে এম হামিদুল্লাহ খান |
 
    </blockquote>
    </details>
@@ -3575,24 +3575,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 1955.** The first natural gas field of the country was discovered at Haripur, Sylhet, in 1955.
+   **সঠিক উত্তর: (d) ১৯৫৫।** দেশের প্রথম প্রাকৃতিক গ্যাসক্ষেত্র আবিষ্কৃত হয় ১৯৫৫ সালে, সিলেটের হরিপুরে।
 
-   A *gas field* is an area under the ground where natural gas (mostly methane) is trapped in rock layers in amounts large enough to take out. The Haripur discovery was made by Pakistan Petroleum Limited (some sources credit the Burmah Oil Company) during the Pakistan period. Commercial production began in 1960, when gas from the field started to supply the Chhatak Cement Factory. Haripur is now run by Sylhet Gas Fields Limited (SGFL).
+   *গ্যাসক্ষেত্র* হলো ভূগর্ভের এমন এলাকা, যেখানে পাথরের স্তরে প্রাকৃতিক গ্যাস (মূলত মিথেন) এমন পরিমাণে আটকে আছে যে তা উত্তোলন করা লাভজনক। হরিপুরের আবিষ্কারটি করে পাকিস্তান পেট্রোলিয়াম লিমিটেড (কোনো কোনো উৎসে বার্মা অয়েল কোম্পানির কথা বলা হয়) পাকিস্তান আমলে। বাণিজ্যিক উৎপাদন শুরু হয় ১৯৬০ সালে, যখন এই ক্ষেত্রের গ্যাস ছাতক সিমেন্ট কারখানায় সরবরাহ শুরু হয়। হরিপুর এখন পরিচালনা করে সিলেট গ্যাস ফিল্ডস লিমিটেড (এসজিএফএল)।
 
-   Why the other options are wrong:
-   - **(a) 1956** and **(b) 1957** — these are near-miss years; the first discovery (Haripur) came in 1955, and later fields such as Rashidpur (1960) and Titas (1962) came after.
-   - **(c) 1986** — in 1986 the first **oil** field of Bangladesh was found, also at Haripur, Sylhet.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) ১৯৫৬** ও **(b) ১৯৫৭** — কাছাকাছি সাল; প্রথম আবিষ্কার (হরিপুর) হয়েছে ১৯৫৫ সালে, আর রশিদপুর (১৯৬০) ও তিতাসের (১৯৬২) মতো ক্ষেত্রগুলো এসেছে পরে।
+   - **(c) ১৯৮৬** — ১৯৮৬ সালে বাংলাদেশের প্রথম **তেলক্ষেত্র** পাওয়া যায়, সেটিও সিলেটের হরিপুরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | First gas field | Haripur, Sylhet (1955) |
-   | First oil field | Haripur, Sylhet (1986) |
-   | Largest gas field | Titas (Brahmanbaria) |
-   | First offshore gas field | Sangu (Bay of Bengal) |
-   | First commercial gas supply | Chhatak Cement Factory (1960) |
-   | State company for exploration | BAPEX |
+   | প্রথম গ্যাসক্ষেত্র | হরিপুর, সিলেট (১৯৫৫) |
+   | প্রথম তেলক্ষেত্র | হরিপুর, সিলেট (১৯৮৬) |
+   | বৃহত্তম গ্যাসক্ষেত্র | তিতাস (ব্রাহ্মণবাড়িয়া) |
+   | প্রথম সমুদ্রবক্ষের গ্যাসক্ষেত্র | সাঙ্গু (বঙ্গোপসাগর) |
+   | প্রথম বাণিজ্যিক গ্যাস সরবরাহ | ছাতক সিমেন্ট কারখানা (১৯৬০) |
+   | অনুসন্ধানের রাষ্ট্রীয় কোম্পানি | বাপেক্স |
 
    </blockquote>
    </details>
@@ -3610,26 +3610,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) W.A.S. Ouderland.** William A. S. Ouderland, a Dutch-born Australian, is the only foreign national to receive the *Bir Protik* award for the Liberation War of 1971.
+   **সঠিক উত্তর: (a) ডব্লিউ এ এস ওডারল্যান্ড।** ডাচ বংশোদ্ভূত অস্ট্রেলীয় উইলিয়াম এ এস ওডারল্যান্ডই একমাত্র বিদেশি নাগরিক, যিনি ১৯৭১ সালের মুক্তিযুদ্ধের জন্য *বীর প্রতীক* খেতাব পেয়েছেন।
 
-   *Bir Protik* is the fourth-highest gallantry (bravery) award of Bangladesh. In 1971 Ouderland was the managing director of the Bata Shoe Company in Tongi, Dhaka. He secretly trained and helped guerrilla fighters of Sector 2, sent them money and supplies, and passed on information about the Pakistani army to the freedom fighters. He died in Perth, Australia, in 2001.
+   *বীর প্রতীক* বাংলাদেশের চতুর্থ সর্বোচ্চ বীরত্বসূচক খেতাব। ১৯৭১ সালে ওডারল্যান্ড ছিলেন ঢাকার টঙ্গীতে বাটা স্যু কোম্পানির ব্যবস্থাপনা পরিচালক। তিনি গোপনে ২ নম্বর সেক্টরের গেরিলা যোদ্ধাদের প্রশিক্ষণ ও সহায়তা দিতেন, তাঁদের অর্থ ও রসদ পাঠাতেন এবং পাকিস্তানি সেনাবাহিনীর তথ্য মুক্তিযোদ্ধাদের কাছে পৌঁছে দিতেন। ২০০১ সালে অস্ট্রেলিয়ার পার্থে তিনি মারা যান।
 
-   Why the other options are wrong:
-   - **(b) Simon Dring** — a British journalist who reported the 25 March 1971 massacre to the world; he received a *Friends of Liberation War* honour, not Bir Protik.
-   - **(c) Sam Manekshaw** — the Indian Army Chief in 1971, not given Bir Protik.
-   - **(d) Mark Tully** — a BBC journalist who covered the war; no gallantry award.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) সাইমন ড্রিং** — ব্রিটিশ সাংবাদিক, যিনি ১৯৭১ সালের ২৫ মার্চের গণহত্যার খবর বিশ্বকে জানিয়েছিলেন; তিনি পেয়েছেন *মুক্তিযুদ্ধ মৈত্রী* সম্মাননা, বীর প্রতীক নয়।
+   - **(c) স্যাম মানেকশ** — ১৯৭১ সালের ভারতীয় সেনাপ্রধান, তাঁকে বীর প্রতীক দেওয়া হয়নি।
+   - **(d) মার্ক টালি** — বিবিসির সাংবাদিক, যিনি যুদ্ধের সংবাদ সংগ্রহ করেছেন; কোনো বীরত্বসূচক খেতাব পাননি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Gallantry award (highest first) | Number of recipients |
+   | বীরত্বসূচক খেতাব (সর্বোচ্চ থেকে) | খেতাবপ্রাপ্তের সংখ্যা |
    |---|---|
-   | Bir Sreshtho | 7 |
-   | Bir Uttom | 68 |
-   | Bir Bikrom | 175 |
-   | Bir Protik | 426 |
+   | বীরশ্রেষ্ঠ | ৭ |
+   | বীর উত্তম | ৬৮ |
+   | বীর বিক্রম | ১৭৫ |
+   | বীর প্রতীক | ৪২৬ |
 
-   - Only two women received Bir Protik: Taramon Bibi and Dr. Sitara Begum.
-   - Ouderland is the only foreigner with a gallantry award for 1971.
+   - মাত্র দুজন নারী বীর প্রতীক পেয়েছেন: তারামন বিবি ও ডা. সিতারা বেগম।
+   - ১৯৭১ সালের বীরত্বসূচক খেতাবপ্রাপ্ত একমাত্র বিদেশি ওডারল্যান্ড।
 
    </blockquote>
    </details>
@@ -3641,17 +3641,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 2004.** The Rapid Action Battalion (RAB) was formed on 26 March 2004 and began operations on 14 April 2004.
+   **সঠিক উত্তর: ২০০৪।** র‌্যাপিড অ্যাকশন ব্যাটালিয়ন (র‌্যাব) গঠিত হয় ২০০৪ সালের ২৬ মার্চ এবং কার্যক্রম শুরু করে ১৪ এপ্রিল ২০০৪ তারিখে।
 
-   RAB is an elite anti-crime and anti-terrorism unit of the Bangladesh Police. An *elite force* is a special unit made of selected, specially trained members. The legal basis is the Armed Police Battalions (Amendment) Act, 2003, which changed the Armed Police Battalions Ordinance of 1979. RAB members come from the Police and from the Army, Navy, Air Force and other forces. It replaced an earlier unit called the Rapid Action Team (RAT), formed in 2003.
+   র‌্যাব বাংলাদেশ পুলিশের একটি এলিট অপরাধ ও সন্ত্রাসবিরোধী ইউনিট। *এলিট ফোর্স* হলো বাছাই করা ও বিশেষ প্রশিক্ষণপ্রাপ্ত সদস্যদের নিয়ে গঠিত বিশেষ ইউনিট। এর আইনি ভিত্তি আর্মড পুলিশ ব্যাটালিয়নস (সংশোধন) আইন, ২০০৩, যা ১৯৭৯ সালের আর্মড পুলিশ ব্যাটালিয়নস অধ্যাদেশ সংশোধন করে। র‌্যাবের সদস্যরা আসেন পুলিশ এবং সেনা, নৌ, বিমানবাহিনীসহ অন্যান্য বাহিনী থেকে। ২০০৩ সালে গঠিত র‌্যাপিড অ্যাকশন টিম (র‌্যাট) নামের আগের একটি ইউনিটের স্থলে এটি গঠিত হয়।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - Law passed: July 2003; RAB formed: 26 March 2004; operations began: 14 April 2004.
-   - It works under the Ministry of Home Affairs as part of the Bangladesh Police.
-   - Predecessor: Rapid Action Team (RAT), 2003.
-   - In December 2021 the USA placed sanctions on RAB and some of its officers over human rights abuses.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - আইন পাস: জুলাই ২০০৩; র‌্যাব গঠন: ২৬ মার্চ ২০০৪; কার্যক্রম শুরু: ১৪ এপ্রিল ২০০৪।
+   - এটি বাংলাদেশ পুলিশের অংশ হিসেবে স্বরাষ্ট্র মন্ত্রণালয়ের অধীনে কাজ করে।
+   - পূর্বসূরি: র‌্যাপিড অ্যাকশন টিম (র‌্যাট), ২০০৩।
+   - ২০২১ সালের ডিসেম্বরে মানবাধিকার লঙ্ঘনের অভিযোগে যুক্তরাষ্ট্র র‌্যাব ও এর কয়েকজন কর্মকর্তার ওপর নিষেধাজ্ঞা দেয়।
 
    </blockquote>
    </details>
@@ -3663,19 +3663,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Pandit Ravi Shankar (together with George Harrison).** The idea came from Ravi Shankar, and his friend George Harrison of the Beatles organised and led the *Concert for Bangladesh* on 1 August 1971 at Madison Square Garden, New York.
+   **সঠিক উত্তর: পণ্ডিত রবিশঙ্কর (জর্জ হ্যারিসনের সঙ্গে)।** ভাবনাটি এসেছিল রবিশঙ্করের কাছ থেকে, আর তাঁর বন্ধু বিটলসের জর্জ হ্যারিসন ১৯৭১ সালের ১ আগস্ট নিউইয়র্কের ম্যাডিসন স্কয়ার গার্ডেনে *কনসার্ট ফর বাংলাদেশ* আয়োজন ও পরিচালনা করেন।
 
-   The concert was a *benefit concert*, that is, a show held to raise money for a cause. Ravi Shankar, an Indian sitar player of Bengali origin, was moved by the suffering of the refugees of 1971 and asked Harrison for help. Harrison brought in famous musicians such as Bob Dylan, Eric Clapton, Ringo Starr, Billy Preston and Leon Russell. Two shows were held on the same day, and the money went to the refugees through UNICEF. Harrison's song "Bangla Desh" made the name of the country known around the world.
+   কনসার্টটি ছিল একটি *বেনিফিট কনসার্ট*, অর্থাৎ কোনো উদ্দেশ্যে অর্থ সংগ্রহের জন্য আয়োজিত অনুষ্ঠান। বাঙালি বংশোদ্ভূত ভারতীয় সেতারবাদক রবিশঙ্কর ১৯৭১ সালের শরণার্থীদের দুর্দশায় ব্যথিত হয়ে হ্যারিসনের সহায়তা চান। হ্যারিসন বব ডিলান, এরিক ক্ল্যাপটন, রিঙ্গো স্টার, বিলি প্রেস্টন ও লিওন রাসেলের মতো বিখ্যাত শিল্পীদের নিয়ে আসেন। একই দিনে দুটি শো হয়, আর সংগৃহীত অর্থ ইউনিসেফের মাধ্যমে শরণার্থীদের কাছে পৌঁছায়। হ্যারিসনের গান ‘বাংলা দেশ’ দেশটির নাম বিশ্বজুড়ে পরিচিত করে তোলে।
 
-   Strictly, George Harrison is usually named as the main organiser, so an MCQ may list either name; the bank's answer (Ravi Shankar) is accepted because the concert was his idea and he co-organised it.
+   কঠোরভাবে বললে, মূল আয়োজক হিসেবে সাধারণত জর্জ হ্যারিসনের নামই বলা হয়, তাই এমসিকিউতে যেকোনো নামই থাকতে পারে; প্রশ্নব্যাংকের উত্তরটি (রবিশঙ্কর) গ্রহণযোগ্য, কারণ কনসার্টের ভাবনা তাঁরই এবং তিনি সহ-আয়োজক ছিলেন।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - Date: 1 August 1971; place: Madison Square Garden, New York.
-   - Organisers: George Harrison and Ravi Shankar.
-   - Ali Akbar Khan (sarod) also played with Ravi Shankar.
-   - It is called the first big charity rock concert of its kind; a live album and a film followed.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - তারিখ: ১ আগস্ট ১৯৭১; স্থান: ম্যাডিসন স্কয়ার গার্ডেন, নিউইয়র্ক।
+   - আয়োজক: জর্জ হ্যারিসন ও রবিশঙ্কর।
+   - রবিশঙ্করের সঙ্গে সরোদে বাজিয়েছিলেন আলী আকবর খানও।
+   - একে বলা হয় এ ধরনের প্রথম বড় দাতব্য রক কনসার্ট; পরে একটি লাইভ অ্যালবাম ও একটি চলচ্চিত্রও বের হয়।
 
    </blockquote>
    </details>
@@ -3686,18 +3686,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 1999.** UNESCO declared 21 February as International Mother Language Day on 17 November 1999, at its 30th General Conference in Paris.
+   **সঠিক উত্তর: ১৯৯৯।** ইউনেস্কো ১৯৯৯ সালের ১৭ নভেম্বর প্যারিসে তাদের ৩০তম সাধারণ সম্মেলনে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে।
 
-   *International Mother Language Day* is a world day to protect and promote all mother languages (the first language a person learns at home). The date 21 February honours the students who were shot dead in Dhaka on 21 February 1952 while demanding that Bangla be a state language of Pakistan. Bangladesh made the proposal to UNESCO, and the idea first came from two Bangladeshis living in Canada, Rafiqul Islam and Abdus Salam. The day has been observed worldwide since 21 February 2000.
+   *আন্তর্জাতিক মাতৃভাষা দিবস* হলো সব মাতৃভাষা (মানুষ ঘরে যে ভাষা প্রথম শেখে) রক্ষা ও প্রসারের জন্য একটি বিশ্বদিবস। ২১ ফেব্রুয়ারি তারিখটি সম্মান জানায় সেই শিক্ষার্থীদের, যাঁরা ১৯৫২ সালের ২১ ফেব্রুয়ারি ঢাকায় বাংলাকে পাকিস্তানের রাষ্ট্রভাষা করার দাবিতে গুলিতে প্রাণ হারান। বাংলাদেশ ইউনেস্কোতে প্রস্তাবটি দেয়, আর ভাবনাটি প্রথম আসে কানাডাপ্রবাসী দুই বাংলাদেশি রফিকুল ইসলাম ও আবদুস সালামের কাছ থেকে। ২০০০ সালের ২১ ফেব্রুয়ারি থেকে দিবসটি বিশ্বজুড়ে পালিত হয়ে আসছে।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - Declared: 17 November 1999 (UNESCO, 30th General Conference).
-   - First observed worldwide: 21 February 2000.
-   - The UN General Assembly welcomed it in 2002 (resolution 56/262); 2008 was the International Year of Languages.
-   - Martyrs of 1952 include Salam, Barkat, Rafiq, Jabbar and Shafiur.
-   - The International Mother Language Institute is in Dhaka.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ঘোষণা: ১৭ নভেম্বর ১৯৯৯ (ইউনেস্কো, ৩০তম সাধারণ সম্মেলন)।
+   - বিশ্বজুড়ে প্রথম পালন: ২১ ফেব্রুয়ারি ২০০০।
+   - জাতিসংঘ সাধারণ পরিষদ ২০০২ সালে একে স্বাগত জানায় (প্রস্তাব ৫৬/২৬২); ২০০৮ সাল ছিল আন্তর্জাতিক ভাষাবর্ষ।
+   - ১৯৫২ সালের শহীদদের মধ্যে আছেন সালাম, বরকত, রফিক, জব্বার ও শফিউর।
+   - আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট ঢাকায় অবস্থিত।
 
    </blockquote>
    </details>
