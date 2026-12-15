@@ -13309,24 +13309,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Sodium carbonate.** Sodium carbonate (Na₂CO₃), called *washing soda*, is used to remove stains and clean clothes.
+   **সঠিক উত্তর: (ক) সোডিয়াম কার্বনেট।** সোডিয়াম কার্বনেট (Na₂CO₃), যাকে বলা হয় *ওয়াশিং সোডা*, দাগ তুলতে ও কাপড় পরিষ্কার করতে ব্যবহৃত হয়।
 
-   Washing soda dissolves in water to make an alkaline (basic) solution. This alkaline solution breaks down grease and oil, so stains loosen and wash out. It also softens hard water, because it removes the calcium and magnesium that stop soap from forming lather. That is why it is used in laundry powders and for soaking dirty clothes.
+   ওয়াশিং সোডা পানিতে দ্রবীভূত হয়ে ক্ষারীয় দ্রবণ তৈরি করে। এই ক্ষারীয় দ্রবণ গ্রিজ ও তেল ভেঙে ফেলে, ফলে দাগ আলগা হয়ে ধুয়ে যায়। এটি খরপানিকে মৃদুও করে, কারণ পানির যে ক্যালসিয়াম ও ম্যাগনেসিয়াম সাবানের ফেনা তৈরিতে বাধা দেয়, তা দূর করে। এ কারণেই এটি কাপড় ধোয়ার গুঁড়ো সাবানে এবং ময়লা কাপড় ভিজিয়ে রাখতে ব্যবহৃত হয়।
 
-   **Why the other options are wrong:**
-   - (খ) Sodium bicarbonate (NaHCO₃) — *baking soda*; used in baking and as an antacid. It is much milder.
-   - (গ) Calcium carbonate (CaCO₃) — limestone, marble and chalk; it does not dissolve in water, so it cannot clean.
-   - (ঘ) Calcium bicarbonate — the compound that causes *temporary hardness* of water; it is a problem, not a cleaner.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) সোডিয়াম বাইকার্বোনেট (NaHCO₃) — *বেকিং সোডা*; বেকিংয়ে ও অ্যান্টাসিড হিসেবে ব্যবহৃত হয়। এটি অনেক মৃদু।
+   - (গ) ক্যালসিয়াম কার্বনেট (CaCO₃) — চুনাপাথর, মার্বেল ও খড়ি; এটি পানিতে দ্রবীভূত হয় না, তাই পরিষ্কার করতে পারে না।
+   - (ঘ) ক্যালসিয়াম বাইকার্বোনেট — যে যৌগ পানির *সাময়িক খরতা* ঘটায়; এটি সমস্যা, পরিষ্কারক নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Common name | Chemical |
+   | প্রচলিত নাম | রাসায়নিক |
    |---|---|
-   | Washing soda | Sodium carbonate, Na₂CO₃·10H₂O |
-   | Baking soda | Sodium bicarbonate, NaHCO₃ |
-   | Caustic soda | Sodium hydroxide, NaOH |
-   | Bleaching powder | Calcium oxychloride, CaOCl₂ |
-   | Limestone / marble | Calcium carbonate, CaCO₃ |
+   | ওয়াশিং সোডা | সোডিয়াম কার্বনেট, Na₂CO₃·10H₂O |
+   | বেকিং সোডা | সোডিয়াম বাইকার্বোনেট, NaHCO₃ |
+   | কস্টিক সোডা | সোডিয়াম হাইড্রক্সাইড, NaOH |
+   | ব্লিচিং পাউডার | ক্যালসিয়াম অক্সিক্লোরাইড, CaOCl₂ |
+   | চুনাপাথর / মার্বেল | ক্যালসিয়াম কার্বনেট, CaCO₃ |
 
    </blockquote>
    </details>
@@ -13343,19 +13343,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) X-rays (Röntgen rays).** Old colour TV sets with a picture tube give off a small amount of X-rays.
+   **সঠিক উত্তর: (খ) এক্স-রে (রঞ্জনরশ্মি)।** পিকচার টিউবযুক্ত পুরোনো রঙিন টেলিভিশন সেট সামান্য পরিমাণ এক্স-রে নিঃসরণ করে।
 
-   An old TV uses a *cathode ray tube* (CRT). Inside it, electrons are pushed to a very high speed by a high voltage (about 25,000 volts in colour sets) and then hit the screen. When fast electrons suddenly stop on a target, they produce X-rays. Colour TVs use a higher voltage than black-and-white ones, so they produce more. Makers add lead to the glass of the tube to block most of these rays. X-rays are also called *Röntgen rays*, after Wilhelm Röntgen, who discovered them in 1895.
+   পুরোনো টিভিতে ব্যবহৃত হয় *ক্যাথোড রে টিউব* (সিআরটি)। এর ভেতরে উচ্চ ভোল্টেজ (রঙিন সেটে প্রায় ২৫,০০০ ভোল্ট) ইলেকট্রনকে অত্যন্ত দ্রুতগতিতে ছুটিয়ে পর্দায় আঘাত করায়। দ্রুতগতির ইলেকট্রন হঠাৎ কোনো লক্ষ্যবস্তুতে থেমে গেলে এক্স-রে তৈরি হয়। রঙিন টিভিতে সাদা-কালোর চেয়ে বেশি ভোল্টেজ লাগে, তাই এতে বেশি এক্স-রে তৈরি হয়। নির্মাতারা টিউবের কাচে সিসা মিশিয়ে দেন, যাতে এই রশ্মির বেশির ভাগ আটকে যায়। এক্স-রেকে *রঞ্জনরশ্মি*-ও বলা হয়, ১৮৯৫ সালে এর আবিষ্কারক ভিলহেলম রন্টগেনের নামে।
 
-   **Why the other options are wrong:**
-   - (ক) Gamma rays — come from the nucleus of radioactive atoms, not from a TV tube.
-   - (গ) Beta rays — streams of electrons from radioactive decay.
-   - (ঘ) Cosmic rays — high-energy particles that come from outer space.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) গামা রশ্মি — তেজস্ক্রিয় পরমাণুর নিউক্লিয়াস থেকে আসে, টিভির টিউব থেকে নয়।
+   - (গ) বিটা রশ্মি — তেজস্ক্রিয় ক্ষয় থেকে নির্গত ইলেকট্রনের ধারা।
+   - (ঘ) মহাজাগতিক রশ্মি — মহাশূন্য থেকে আসা উচ্চশক্তির কণা।
 
-   **Remember for the exam:**
-   - X-rays were discovered by **Wilhelm Röntgen** in 1895; he won the first Nobel Prize in Physics (1901).
-   - X-rays are used to see broken bones and to check luggage at airports.
-   - Lead is the usual shield against X-rays and gamma rays.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - এক্স-রে আবিষ্কার করেন **ভিলহেলম রন্টগেন**, ১৮৯৫ সালে; তিনি পদার্থবিজ্ঞানে প্রথম নোবেল পুরস্কার পান (১৯০১)।
+   - এক্স-রে দিয়ে ভাঙা হাড় দেখা হয় এবং বিমানবন্দরে মালপত্র পরীক্ষা করা হয়।
+   - এক্স-রে ও গামা রশ্মি ঠেকাতে সাধারণত সিসা ব্যবহৃত হয়।
 
    </blockquote>
    </details>
@@ -13372,20 +13372,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Neutron bomb.** A neutron bomb kills living things with a burst of radiation but causes much less damage to buildings.
+   **সঠিক উত্তর: (খ) নিউট্রন বোমা।** নিউট্রন বোমা বিকিরণের ঝলকে প্রাণ সংহার করে, কিন্তু ভবনের ক্ষতি করে অনেক কম।
 
-   A neutron bomb is a small nuclear weapon. Its official name is *enhanced radiation weapon*. A normal nuclear bomb puts most of its energy into blast and heat, which flatten buildings. A neutron bomb is designed the other way round: a large share of its energy comes out as fast **neutrons** (particles with no charge). Neutrons pass through walls and tank armour and damage the cells of living bodies, while the smaller blast leaves most structures standing. It was designed mainly to stop tank crews.
+   নিউট্রন বোমা একটি ছোট পারমাণবিক অস্ত্র। এর আনুষ্ঠানিক নাম *এনহ্যান্সড রেডিয়েশন উইপন*। সাধারণ পারমাণবিক বোমা তার শক্তির বেশির ভাগ ঢালে বিস্ফোরণ ও তাপে, যা ভবন মাটিতে মিশিয়ে দেয়। নিউট্রন বোমার নকশা ঠিক উল্টো: এর শক্তির বড় অংশ বেরিয়ে আসে দ্রুতগতির **নিউট্রন** (আধানহীন কণা) হিসেবে। নিউট্রন দেয়াল ও ট্যাংকের বর্ম ভেদ করে জীবদেহের কোষ ধ্বংস করে, আর ছোট বিস্ফোরণে বেশির ভাগ স্থাপনা দাঁড়িয়ে থাকে। এটি মূলত ট্যাংকের ক্রুদের ঠেকাতেই নকশা করা হয়েছিল।
 
-   **Why the other options are wrong:**
-   - (ক) Napalm — a jelly-like fuel that burns everything it touches, including buildings.
-   - (গ) Hydrogen bomb — a very powerful fusion bomb with a huge blast; it destroys whole cities.
-   - (ঘ) Atom bomb — a fission bomb (like Hiroshima, 1945) whose blast and heat destroy buildings.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ন্যাপাম — জেলির মতো জ্বালানি, যা স্পর্শ করা সবকিছু পোড়ায়, ভবনসহ।
+   - (গ) হাইড্রোজেন বোমা — বিশাল বিস্ফোরণশক্তির অত্যন্ত শক্তিশালী ফিউশন বোমা; এটি গোটা শহর ধ্বংস করে।
+   - (ঘ) পরমাণু বোমা — ফিশন বোমা (যেমন হিরোশিমা, ১৯৪৫), যার বিস্ফোরণ ও তাপ ভবন ধ্বংস করে।
 
-   **Remember for the exam:**
-   - Atom bomb works by **fission** (splitting heavy nuclei like uranium-235 or plutonium-239).
-   - Hydrogen bomb works by **fusion** (joining light nuclei).
-   - Neutron bomb was developed in the USA; Samuel Cohen is called its inventor.
-   - First atom bombs used in war: Hiroshima (6 August 1945) and Nagasaki (9 August 1945).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - পরমাণু বোমা কাজ করে **ফিশনে** (ইউরেনিয়াম-২৩৫ বা প্লুটোনিয়াম-২৩৯-এর মতো ভারী নিউক্লিয়াস ভেঙে)।
+   - হাইড্রোজেন বোমা কাজ করে **ফিউশনে** (হালকা নিউক্লিয়াস জুড়ে)।
+   - নিউট্রন বোমা উদ্ভাবিত হয় যুক্তরাষ্ট্রে; স্যামুয়েল কোহেনকে এর উদ্ভাবক বলা হয়।
+   - যুদ্ধে প্রথম ব্যবহৃত পরমাণু বোমা: হিরোশিমা (৬ আগস্ট ১৯৪৫) ও নাগাসাকি (৯ আগস্ট ১৯৪৫)।
 
    </blockquote>
    </details>
@@ -13397,26 +13397,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: it depends on what is being mixed.** For **light**, the primary colours are **red, green and blue**. For **paints** (the traditional artist's model), they are **red, yellow and blue** — the answer printed here.
+   **উত্তর: কী মেশানো হচ্ছে, তার ওপর নির্ভর করে।** **আলোর** ক্ষেত্রে মৌলিক রং **লাল, সবুজ ও নীল**। **রঙের (পেইন্টের)** ক্ষেত্রে, প্রচলিত শিল্পী-মডেল অনুযায়ী, এগুলো **লাল, হলুদ ও নীল** — এখানে ছাপা উত্তরটিই।
 
-   A *primary colour* is a colour that you cannot make by mixing other colours, but which can be mixed to make many other colours. Our eyes have three kinds of colour-sensing cells, so three primaries are enough.
+   *মৌলিক রং* হলো এমন রং, যা অন্য রং মিশিয়ে তৈরি করা যায় না, কিন্তু যেগুলো মিশিয়ে আরও বহু রং বানানো যায়। আমাদের চোখে তিন ধরনের রং-সংবেদী কোষ আছে, তাই তিনটি মৌলিক রংই যথেষ্ট।
 
-   - **Light (additive mixing):** red + green + blue light together make white. TV and mobile screens use this, called **RGB**. Bangladeshi school physics books teach this set as the primary colours.
-   - **Paint (subtractive mixing):** paints absorb light. Artists traditionally use red, yellow and blue (**RYB**). Printers use cyan, magenta and yellow (**CMY**, plus black = CMYK).
+   - **আলো (যোজক মিশ্রণ):** লাল + সবুজ + নীল আলো একসঙ্গে মিশে সাদা তৈরি করে। টিভি ও মোবাইলের পর্দা এটিই ব্যবহার করে, যাকে বলে **আরজিবি**। বাংলাদেশের স্কুলের পদার্থবিজ্ঞান বইয়ে মৌলিক রং হিসেবে এই সেটটিই শেখানো হয়।
+   - **রং/পেইন্ট (বিয়োজক মিশ্রণ):** রং আলো শোষণ করে। শিল্পীরা প্রচলিতভাবে লাল, হলুদ ও নীল ব্যবহার করেন (**আরওয়াইবি**)। ছাপাখানায় ব্যবহৃত হয় সায়ান, ম্যাজেন্টা ও হলুদ (**সিএমওয়াই**, সঙ্গে কালো = সিএমওয়াইকে)।
 
-   So the printed answer "red, blue, yellow" is right for paints. If a multiple-choice version gives "red, green, blue", choose that, because that is the textbook answer for light.
+   অর্থাৎ ছাপা উত্তর “লাল, নীল, হলুদ” পেইন্টের জন্য সঠিক। যদি বহুনির্বাচনি সংস্করণে “লাল, সবুজ, নীল” থাকে, সেটিই বেছে নিন, কারণ আলোর ক্ষেত্রে পাঠ্যবইয়ের উত্তর সেটিই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Mixing | Result |
+   | মিশ্রণ | ফল |
    |---|---|
-   | Red + Green light | Yellow |
-   | Green + Blue light | Cyan |
-   | Blue + Red light | Magenta |
-   | Red + Green + Blue light | White |
+   | লাল + সবুজ আলো | হলুদ |
+   | সবুজ + নীল আলো | সায়ান |
+   | নীল + লাল আলো | ম্যাজেন্টা |
+   | লাল + সবুজ + নীল আলো | সাদা |
 
-   - Yellow, cyan and magenta are the **secondary colours** of light.
-   - Two colours that make white light together are *complementary* (e.g. blue and yellow).
+   - হলুদ, সায়ান ও ম্যাজেন্টা হলো আলোর **যৌগিক (সেকেন্ডারি) রং**।
+   - যে দুটি রং একসঙ্গে মিশে সাদা আলো তৈরি করে, সেগুলো পরস্পরের *পরিপূরক* (যেমন নীল ও হলুদ)।
 
    </blockquote>
    </details>
@@ -13428,23 +13428,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 105 decibels (dB).** Bangladeshi general-knowledge books say sound louder than about 105 dB can make a person deaf.
+   **উত্তর: ১০৫ ডেসিবেল (dB)।** বাংলাদেশের সাধারণ জ্ঞানের বইগুলোতে বলা হয়, প্রায় ১০৫ ডেসিবেলের বেশি জোরালো শব্দ মানুষকে বধির করে দিতে পারে।
 
-   The *decibel* (dB) is the unit used to measure how loud a sound is. It is a *logarithmic* scale: every 10 dB step means the sound is 10 times more intense. Inside the ear, tiny hair cells turn sound into nerve signals. Very loud sound damages these cells, and they never grow back, so the hearing loss is permanent. The louder the sound, the shorter the time needed to cause damage. Hearing-health guides say even 15 minutes a week above about 105 dB can harm hearing, and sound above about 120 dB hurts the ear straight away.
+   *ডেসিবেল* (dB) হলো শব্দ কতটা জোরালো, তা মাপার একক। এটি একটি *লগারিদমিক* স্কেল: প্রতি ১০ ডেসিবেল ধাপে শব্দের তীব্রতা ১০ গুণ বাড়ে। কানের ভেতরে অতি ক্ষুদ্র লোমকোষ শব্দকে স্নায়ু-সংকেতে রূপান্তরিত করে। অত্যন্ত জোরালো শব্দ এই কোষগুলো নষ্ট করে দেয়, আর এরা আর কখনো জন্মায় না; তাই শ্রবণক্ষমতার ক্ষতি স্থায়ী হয়। শব্দ যত জোরালো, ক্ষতি করতে তত কম সময় লাগে। শ্রবণস্বাস্থ্য নির্দেশিকা বলে, প্রায় ১০৫ ডেসিবেলের ওপরে সপ্তাহে ১৫ মিনিটও শ্রবণক্ষমতার ক্ষতি করতে পারে, আর প্রায় ১২০ ডেসিবেলের ওপরে শব্দ সঙ্গে সঙ্গেই কানে যন্ত্রণা দেয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Sound level | Example / effect |
+   | শব্দের মাত্রা | উদাহরণ / প্রভাব |
    |---|---|
-   | 0 dB | Threshold of hearing (faintest sound) |
-   | 20–30 dB | Whisper |
-   | about 60 dB | Normal talking |
-   | 85 dB and above | Long exposure damages hearing |
-   | about 105 dB | Can cause deafness (exam answer) |
-   | about 120 dB | Threshold of pain |
+   | ০ ডেসিবেল | শ্রবণের প্রান্তসীমা (ক্ষীণতম শব্দ) |
+   | ২০-৩০ ডেসিবেল | ফিসফিসানি |
+   | প্রায় ৬০ ডেসিবেল | স্বাভাবিক কথাবার্তা |
+   | ৮৫ ডেসিবেল ও তার বেশি | দীর্ঘক্ষণ থাকলে শ্রবণক্ষমতার ক্ষতি |
+   | প্রায় ১০৫ ডেসিবেল | বধিরতা ঘটাতে পারে (পরীক্ষার উত্তর) |
+   | প্রায় ১২০ ডেসিবেল | যন্ত্রণার প্রান্তসীমা |
 
-   - Human hearing range: **20 Hz to 20,000 Hz**. Below 20 Hz is *infrasound*; above 20,000 Hz is *ultrasound*.
-   - Hertz (Hz) measures pitch (frequency); decibel measures loudness.
+   - মানুষের শ্রবণসীমা: **২০ Hz থেকে ২০,০০০ Hz**। ২০ Hz-এর নিচে *ইনফ্রাসাউন্ড*; ২০,০০০ Hz-এর ওপরে *আল্ট্রাসাউন্ড*।
+   - হার্টজ (Hz) মাপে তীক্ষ্ণতা (কম্পাঙ্ক); ডেসিবেল মাপে তীব্রতা।
 
    </blockquote>
    </details>
@@ -13462,28 +13462,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 4.** Nature has four fundamental forces: gravitation, electromagnetic force, strong nuclear force and weak nuclear force.
+   **সঠিক উত্তর: (খ) ৪।** প্রকৃতিতে মৌলিক বল চারটি: মহাকর্ষ, তড়িৎচুম্বকীয় বল, সবল নিউক্লীয় বল ও দুর্বল নিউক্লীয় বল।
 
-   A *fundamental force* is a basic push or pull that cannot be explained in terms of any simpler force. Every force we see in daily life — friction, tension, the push of a spring — comes from one of these four.
+   *মৌলিক বল* হলো এমন মূল আকর্ষণ বা বিকর্ষণ, যাকে আরও সরল কোনো বল দিয়ে ব্যাখ্যা করা যায় না। দৈনন্দিন জীবনে আমরা যত বল দেখি— ঘর্ষণ, টান, স্প্রিংয়ের ধাক্কা— সবই এই চারটিরই কোনো একটি থেকে আসে।
 
-   - **Gravitational force** — attraction between any two masses. It is the weakest, but its range is endless, so it holds planets and galaxies together.
-   - **Electromagnetic force** — between electric charges. It holds atoms and molecules together and is behind light, electricity and chemistry.
-   - **Strong nuclear force** — the strongest force. It holds protons and neutrons together inside the nucleus. Its range is tiny (about the size of a nucleus).
-   - **Weak nuclear force** — causes some kinds of radioactive decay (beta decay) and helps the Sun shine. It also has a very short range.
+   - **মহাকর্ষ বল** — যেকোনো দুই ভরের মধ্যে আকর্ষণ। এটি দুর্বলতম, তবে এর পাল্লা অসীম, তাই এটিই গ্রহ ও ছায়াপথকে ধরে রাখে।
+   - **তড়িৎচুম্বকীয় বল** — তড়িৎ আধানের মধ্যে ক্রিয়াশীল। এটি পরমাণু ও অণুকে ধরে রাখে এবং আলো, বিদ্যুৎ ও রসায়নের পেছনে রয়েছে।
+   - **সবল নিউক্লীয় বল** — সবচেয়ে শক্তিশালী বল। এটি নিউক্লিয়াসের ভেতরে প্রোটন ও নিউট্রনকে ধরে রাখে। এর পাল্লা অত্যন্ত ক্ষুদ্র (প্রায় একটি নিউক্লিয়াসের আকারের সমান)।
+   - **দুর্বল নিউক্লীয় বল** — কিছু ধরনের তেজস্ক্রিয় ক্ষয় (বিটা ক্ষয়) ঘটায় এবং সূর্যকে জ্বলতে সাহায্য করে। এরও পাল্লা অত্যন্ত কম।
 
-   **Why the other options are wrong:**
-   - (ক) 3, (গ) 5, (ঘ) 6 — physics recognises exactly four. A "fifth force" has been suggested but never proven.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ৩, (গ) ৫, (ঘ) ৬ — পদার্থবিজ্ঞান ঠিক চারটিকেই স্বীকৃতি দেয়। “পঞ্চম বল”-এর প্রস্তাব উঠলেও তা কখনো প্রমাণিত হয়নি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Force | Strength order | Range | Carrier particle |
+   | বল | শক্তির ক্রম | পাল্লা | বাহক কণা |
    |---|---|---|---|
-   | Strong nuclear | Strongest | Very short | Gluon |
-   | Electromagnetic | 2nd | Infinite | Photon |
-   | Weak nuclear | 3rd | Very short | W and Z bosons |
-   | Gravitational | Weakest | Infinite | Graviton (not yet found) |
+   | সবল নিউক্লীয় | সবচেয়ে শক্তিশালী | অত্যন্ত কম | গ্লুয়ন |
+   | তড়িৎচুম্বকীয় | ২য় | অসীম | ফোটন |
+   | দুর্বল নিউক্লীয় | ৩য় | অত্যন্ত কম | ডব্লিউ ও জেড বোসন |
+   | মহাকর্ষ | দুর্বলতম | অসীম | গ্র্যাভিটন (এখনো পাওয়া যায়নি) |
 
-   - Electromagnetic + weak force are joined in the *electroweak theory*.
+   - তড়িৎচুম্বকীয় ও দুর্বল বল *ইলেকট্রোউইক তত্ত্বে* একীভূত।
 
    </blockquote>
    </details>
