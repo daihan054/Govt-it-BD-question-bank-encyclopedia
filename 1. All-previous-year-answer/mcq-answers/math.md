@@ -5596,27 +5596,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 38.5 cm².** From circumference $2\pi r = 22$, with $\pi = \frac{22}{7}$, the radius is $r = 3.5$ cm. Area $= \pi r^2 = \frac{22}{7} \times 3.5^2 = 38.5$ cm².
+   **সঠিক উত্তর: (খ) ৩৮.৫ সে.মি.²।** পরিধি $2\pi r = 22$ থেকে, $\pi = \frac{22}{7}$ ধরে, ব্যাসার্ধ $r = 3.5$ সে.মি.। ক্ষেত্রফল $= \pi r^2 = \frac{22}{7} \times 3.5^2 = 38.5$ সে.মি.²।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The *circumference* is the distance around a circle: $C = 2\pi r$. The *area* is the space inside: $A = \pi r^2$.
+   *পরিধি* হলো বৃত্তের চারপাশের দৈর্ঘ্য: $C = 2\pi r$। *ক্ষেত্রফল* হলো ভেতরের জায়গা: $A = \pi r^2$।
 
-   Step 1: $2 \times \frac{22}{7} \times r = 22$, so $\frac{44}{7} r = 22$ and $r = 22 \times \frac{7}{44} = 3.5$ cm.
+   ধাপ ১: $2 \times \frac{22}{7} \times r = 22$, তাই $\frac{44}{7} r = 22$ এবং $r = 22 \times \frac{7}{44} = 3.5$ সে.মি.।
 
-   Step 2: $A = \frac{22}{7} \times 3.5 \times 3.5 = \frac{22}{7} \times 12.25 = 38.5$ cm².
+   ধাপ ২: $A = \frac{22}{7} \times 3.5 \times 3.5 = \frac{22}{7} \times 12.25 = 38.5$ সে.মি.²।
 
-   Shortcut: $A = \frac{C^2}{4\pi} = \frac{22^2}{4 \times \frac{22}{7}} = \frac{484 \times 7}{88} = 38.5$ cm². (With $\pi = 3.1416$ you get 38.52, which still rounds to 38.5.)
+   শর্টকাট: $A = \frac{C^2}{4\pi} = \frac{22^2}{4 \times \frac{22}{7}} = \frac{484 \times 7}{88} = 38.5$ সে.মি.²। ($\pi = 3.1416$ ধরলে আসে 38.52, যা পূর্ণ করলেও 38.5 হয়।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 35.2**, **(গ) 41.7**, **(ঘ) 47.6** — none equals $\pi \times 3.5^2$; they come from using the wrong radius or skipping the square.
+   - **(ক) ৩৫.২**, **(গ) ৪১.৭**, **(ঘ) ৪৭.৬** — কোনোটিই $\pi \times 3.5^2$-এর সমান নয়; এগুলো আসে ভুল ব্যাসার্ধ ব্যবহার করা কিংবা বর্গ করতে ভুলে যাওয়া থেকে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $C = 2\pi r = \pi d$; $A = \pi r^2 = \frac{C^2}{4\pi}$.
-   - With $\pi = \frac{22}{7}$, choose $r$ as a multiple of 7 or 3.5 for clean numbers: $r = 7$ → $C = 44$, $A = 154$; $r = 3.5$ → $C = 22$, $A = 38.5$.
-   - Area of a semicircle $= \frac{1}{2}\pi r^2$; perimeter of a semicircle $= \pi r + 2r$.
+   - $C = 2\pi r = \pi d$; $A = \pi r^2 = \frac{C^2}{4\pi}$।
+   - $\pi = \frac{22}{7}$ ধরলে পরিষ্কার সংখ্যা পেতে $r$ নিন ৭ বা ৩.৫-এর গুণিতক: $r = 7$ → $C = 44$, $A = 154$; $r = 3.5$ → $C = 22$, $A = 38.5$।
+   - অর্ধবৃত্তের ক্ষেত্রফল $= \frac{1}{2}\pi r^2$; অর্ধবৃত্তের পরিসীমা $= \pi r + 2r$।
 
    </blockquote>
    </details>
@@ -5633,35 +5633,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 60°.** The pole, its shadow and the sun's ray make a right triangle. $\tan\theta = \frac{\text{height}}{\text{shadow}} = \frac{6}{2\sqrt{3}} = \sqrt{3}$, and $\tan 60° = \sqrt{3}$, so $\theta = 60°$.
+   **সঠিক উত্তর: (খ) ৬০°।** খুঁটি, তার ছায়া ও সূর্যরশ্মি মিলে একটি সমকোণী ত্রিভুজ তৈরি করে। $\tan\theta = \frac{\text{উচ্চতা}}{\text{ছায়া}} = \frac{6}{2\sqrt{3}} = \sqrt{3}$, আর $\tan 60° = \sqrt{3}$, তাই $\theta = 60°$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The *angle of elevation* is the angle between the flat ground and the line of sight looking **up** at an object — here, the sun's ray that just passes the top of the pole.
+   *উন্নতি কোণ* হলো সমতল ভূমি আর কোনো বস্তুর দিকে **উপরে** তাকানোর দৃষ্টিরেখার মধ্যবর্তী কোণ — এখানে সেই সূর্যরশ্মি, যা খুঁটির ঠিক চূড়া ঘেঁষে যায়।
 
-   - Side opposite the angle = height of the pole = 6 m.
-   - Side next to (adjacent to) the angle = shadow = $2\sqrt{3}$ m.
+   - কোণের বিপরীত বাহু = খুঁটির উচ্চতা = ৬ মি.।
+   - কোণের সংলগ্ন বাহু = ছায়া = $2\sqrt{3}$ মি.।
 
-   Step 1: $\tan\theta = \frac{\text{opposite}}{\text{adjacent}} = \frac{6}{2\sqrt{3}} = \frac{3}{\sqrt{3}} = \sqrt{3}$.
+   ধাপ ১: $\tan\theta = \frac{\text{বিপরীত}}{\text{সংলগ্ন}} = \frac{6}{2\sqrt{3}} = \frac{3}{\sqrt{3}} = \sqrt{3}$।
 
-   Step 2: $\tan 60° = \sqrt{3}$, so $\theta = 60°$.
+   ধাপ ২: $\tan 60° = \sqrt{3}$, তাই $\theta = 60°$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 30°** — $\tan 30° = \frac{1}{\sqrt{3}}$; that would need the shadow to be longer than the pole ($6\sqrt{3}$ m).
-   - **(গ) 45°** — $\tan 45° = 1$; the shadow would equal the height (6 m).
-   - **(ঘ) 90°** — the sun directly overhead; there would be no shadow at all.
+   - **(ক) ৩০°** — $\tan 30° = \frac{1}{\sqrt{3}}$; তাতে ছায়াকে খুঁটির চেয়ে লম্বা হতে হতো ($6\sqrt{3}$ মি.)।
+   - **(গ) ৪৫°** — $\tan 45° = 1$; তাতে ছায়া হতো উচ্চতার সমান (৬ মি.)।
+   - **(ঘ) ৯০°** — সূর্য ঠিক মাথার উপরে; তাহলে ছায়াই থাকত না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | $\theta$ | 0° | 30° | 45° | 60° | 90° |
    |---|---|---|---|---|---|
-   | $\sin\theta$ | 0 | $\frac{1}{2}$ | $\frac{1}{\sqrt{2}}$ | $\frac{\sqrt{3}}{2}$ | 1 |
-   | $\cos\theta$ | 1 | $\frac{\sqrt{3}}{2}$ | $\frac{1}{\sqrt{2}}$ | $\frac{1}{2}$ | 0 |
-   | $\tan\theta$ | 0 | $\frac{1}{\sqrt{3}}$ | 1 | $\sqrt{3}$ | undefined |
+   | $\sin\theta$ | ০ | $\frac{1}{2}$ | $\frac{1}{\sqrt{2}}$ | $\frac{\sqrt{3}}{2}$ | ১ |
+   | $\cos\theta$ | ১ | $\frac{\sqrt{3}}{2}$ | $\frac{1}{\sqrt{2}}$ | $\frac{1}{2}$ | ০ |
+   | $\tan\theta$ | ০ | $\frac{1}{\sqrt{3}}$ | ১ | $\sqrt{3}$ | অসংজ্ঞায়িত |
 
-   - Shadow = height → sun at 45°. Higher sun → shorter shadow.
-   - Shadow $= \sqrt{3} \times$ height → 30°; shadow $= \frac{\text{height}}{\sqrt{3}}$ → 60°.
+   - ছায়া = উচ্চতা → সূর্য ৪৫°-এ। সূর্য যত উঁচুতে, ছায়া তত ছোট।
+   - ছায়া $= \sqrt{3} \times$ উচ্চতা → ৩০°; ছায়া $= \frac{\text{উচ্চতা}}{\sqrt{3}}$ → ৬০°।
 
    </blockquote>
    </details>
@@ -5678,36 +5678,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 20.** The exam treats 40 m as the straight line from your eye to the billboard (the *line of sight*), so height = 40 × sin 30° = 40 × ½ = 20 m.
+   **সঠিক উত্তর: (a) ২০।** পরীক্ষায় ৪০ মি.-কে ধরা হয়েছে আপনার চোখ থেকে বিলবোর্ড পর্যন্ত সরলরেখা (*দৃষ্টিরেখা*) হিসেবে, তাই উচ্চতা = 40 × sin 30° = 40 × ½ = ২০ মি.।
 
-   The *angle of elevation* is the angle between the flat ground line and your line of sight when you look **up** at something. Together with the height of the object they make a right-angled triangle:
+   *উন্নতি কোণ* হলো সমতল ভূমিরেখা আর কোনো কিছুর দিকে **উপরে** তাকানোর সময়কার দৃষ্টিরেখার মধ্যবর্তী কোণ। বস্তুটির উচ্চতাসহ এরা মিলে একটি সমকোণী ত্রিভুজ তৈরি করে:
 
-   - the height is the side **opposite** the angle,
-   - the ground distance is the side **next to** (adjacent to) the angle,
-   - the line of sight is the **hypotenuse** (the longest, slanted side).
+   - উচ্চতা হলো কোণের **বিপরীত** বাহু,
+   - ভূমির দূরত্ব হলো কোণের **সংলগ্ন** বাহু,
+   - দৃষ্টিরেখা হলো **অতিভুজ** (দীর্ঘতম, হেলানো বাহু)।
 
-   ![Right triangle with an observer at the left corner, the angle of elevation a at the observer, a 50 feet horizontal side and a 30 feet vertical side](images/math-angle-of-elevation-right-triangle.jpg)
-   *Figure: Angle of elevation in a right triangle — horizontal distance at the bottom, height on the right, line of sight as the slanted side. Source: Wikimedia Commons.*
+   ![সমকোণী ত্রিভুজ, যার বাঁ কোণায় পর্যবেক্ষক, পর্যবেক্ষকের বিন্দুতে উন্নতি কোণ a, ৫০ ফুট অনুভূমিক বাহু ও ৩০ ফুট উল্লম্ব বাহু](images/math-angle-of-elevation-right-triangle.jpg)
+   *চিত্র: সমকোণী ত্রিভুজে উন্নতি কোণ — নিচে অনুভূমিক দূরত্ব, ডানে উচ্চতা, হেলানো বাহুটি দৃষ্টিরেখা। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   Step 1: Line of sight = 40 m, angle = 30°.
-   Step 2: sin θ = opposite / hypotenuse, so height = 40 × sin 30° = 40 × 0.5 = **20 m**.
+   ধাপ ১: দৃষ্টিরেখা = ৪০ মি., কোণ = ৩০°।
+   ধাপ ২: sin θ = বিপরীত / অতিভুজ, তাই উচ্চতা = 40 × sin 30° = 40 × 0.5 = **২০ মি.**।
 
-   **Ambiguity:** in most textbooks "40 m away" means the *horizontal* distance. Then height = 40 × tan 30° = 40/√3 ≈ 23.1 m, which is not among the options. So the only printed option that fits is 20 (the line-of-sight reading).
+   **দ্ব্যর্থতা:** বেশিরভাগ পাঠ্যবইয়ে “৪০ মি. দূরে” মানে *অনুভূমিক* দূরত্ব। তখন উচ্চতা = 40 × tan 30° = 40/√3 ≈ 23.1 মি., যা অপশনে নেই। তাই ছাপা অপশনগুলোর মধ্যে কেবল ২০-ই মেলে (দৃষ্টিরেখা ধরে পড়লে)।
 
-   - (b) 30 — no standard ratio of 40 at 30° gives 30.
-   - (c) 40 — that would need a 45° angle with a 40 m horizontal distance (tan 45° = 1).
-   - (d) 80 — that is 40 ÷ sin 30°, i.e. the hypotenuse if 40 were the height.
+   - (b) ৩০ — ৩০° কোণে ৪০-এর কোনো প্রচলিত অনুপাতই ৩০ দেয় না।
+   - (c) ৪০ — ৪০ মি. অনুভূমিক দূরত্বে এর জন্য লাগত ৪৫° কোণ (tan 45° = 1)।
+   - (d) ৮০ — এটি 40 ÷ sin 30°, অর্থাৎ ৪০ যদি উচ্চতা হতো তবে অতিভুজ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Known side | Want | Use |
+   | যে বাহু জানা | যা চাই | যা ব্যবহার করবেন |
    |---|---|---|
-   | Hypotenuse (line of sight) | Height | height = L × sin θ |
-   | Horizontal distance | Height | height = d × tan θ |
-   | Height | Horizontal distance | d = h × cot θ |
+   | অতিভুজ (দৃষ্টিরেখা) | উচ্চতা | উচ্চতা = L × sin θ |
+   | অনুভূমিক দূরত্ব | উচ্চতা | উচ্চতা = d × tan θ |
+   | উচ্চতা | অনুভূমিক দূরত্ব | d = h × cot θ |
 
-   - sin 30° = ½, tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.
-   - Angle of depression = angle measured **down** from the horizontal; it equals the angle of elevation seen from the other end.
+   - sin 30° = ½, tan 30° = 1/√3, tan 45° = 1, tan 60° = √3।
+   - অবনতি কোণ = অনুভূমিক রেখা থেকে **নিচের** দিকে মাপা কোণ; অন্য প্রান্ত থেকে দেখলে এটি উন্নতি কোণের সমান।
 
    </blockquote>
    </details>
@@ -5724,22 +5724,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 5 m.** The wall, the ground and the ladder make a right-angled triangle, and the ladder is the hypotenuse: √(4² + 3²) = √25 = 5 m.
+   **সঠিক উত্তর: (c) ৫ মি.।** দেয়াল, মাটি ও মই মিলে একটি সমকোণী ত্রিভুজ তৈরি করে, আর মইটিই অতিভুজ: √(4² + 3²) = √25 = ৫ মি.।
 
-   The wall stands at 90° to the ground. So the ground distance (4 m) and the height on the wall (3 m) are the two shorter sides, called *legs*. The ladder leans across from one to the other, so it is the longest side, the *hypotenuse*. The **Pythagoras theorem** says: hypotenuse² = leg₁² + leg₂².
+   দেয়াল মাটির সঙ্গে ৯০° কোণে দাঁড়ানো। তাই ভূমির দূরত্ব (৪ মি.) আর দেয়ালে উচ্চতা (৩ মি.) — এই দুটিই ছোট বাহু, যাদের বলে *বাহু* (leg)। মই একটি থেকে অন্যটিতে হেলে থাকে, তাই সেটিই দীর্ঘতম বাহু, অর্থাৎ *অতিভুজ*। **পিথাগোরাসের উপপাদ্য** বলে: অতিভুজ² = বাহু₁² + বাহু₂²।
 
-   Step 1: 4² + 3² = 16 + 9 = 25.
-   Step 2: Ladder = √25 = **5 m**.
+   ধাপ ১: 4² + 3² = 16 + 9 = 25।
+   ধাপ ২: মই = √25 = **৫ মি.**।
 
-   - (a) 7 m — this just adds 4 + 3; sides of a triangle are not added like that.
-   - (b) 35 m — not linked to the numbers in any valid way.
-   - (d) 25 m — this is the ladder length **squared**; the square root was forgotten.
+   - (a) ৭ মি. — এখানে কেবল 4 + 3 যোগ করা হয়েছে; ত্রিভুজের বাহু এভাবে যোগ হয় না।
+   - (b) ৩৫ মি. — প্রশ্নের সংখ্যাগুলোর সঙ্গে বৈধ কোনো সম্পর্কই নেই।
+   - (d) ২৫ মি. — এটি মইয়ের দৈর্ঘ্যের **বর্গ**; বর্গমূল নিতে ভুলে যাওয়া হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Common Pythagorean triples: (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (6, 8, 10).
-   - Ladder length known, find the height: height = √(ladder² − base²).
-   - If the ladder slides down, the ladder length stays the same; only base and height change.
+   - প্রচলিত পিথাগোরীয় ত্রয়ী: (৩, ৪, ৫), (৫, ১২, ১৩), (৮, ১৫, ১৭), (৭, ২৪, ২৫), (৬, ৮, ১০)।
+   - মইয়ের দৈর্ঘ্য জানা থাকলে উচ্চতা: উচ্চতা = √(মই² − ভূমি²)।
+   - মই পিছলে নামলে মইয়ের দৈর্ঘ্য একই থাকে; কেবল ভূমি ও উচ্চতা বদলায়।
 
    </blockquote>
    </details>
@@ -5756,29 +5756,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 2 mm and 4 mm.** Volume of a prism = base area × height, so ½ × a × 2a × 10 = 10a² = 40, which gives a = 2 mm and b = 4 mm.
+   **সঠিক উত্তর: (d) ২ মি.মি. ও ৪ মি.মি.।** প্রিজমের আয়তন = ভূমির ক্ষেত্রফল × উচ্চতা, তাই ½ × a × 2a × 10 = 10a² = 40, যা থেকে পাই a = ২ মি.মি. ও b = ৪ মি.মি.।
 
-   A *prism* is a solid whose two ends are the same shape and whose sides are flat. Its volume is always **area of the base × height of the prism**. Here the base is a right triangle with legs a and b = 2a. The area of a right triangle is ½ × leg × leg.
+   *প্রিজম* হলো এমন ঘনবস্তু, যার দুই প্রান্ত একই আকৃতির এবং পাশগুলো সমতল। এর আয়তন সবসময় **ভূমির ক্ষেত্রফল × প্রিজমের উচ্চতা**। এখানে ভূমি হলো a ও b = 2a বাহুবিশিষ্ট একটি সমকোণী ত্রিভুজ। সমকোণী ত্রিভুজের ক্ষেত্রফল = ½ × বাহু × বাহু।
 
-   Step 1: Base area = ½ × a × 2a = a².
-   Step 2: Volume = a² × 10 = 10a².
-   Step 3: 10a² = 40 → a² = 4 → a = 2 mm.
-   Step 4: b = 2a = **4 mm**.
-   Check: ½ × 2 × 4 × 10 = 40 mm³ ✓.
+   ধাপ ১: ভূমির ক্ষেত্রফল = ½ × a × 2a = a²।
+   ধাপ ২: আয়তন = a² × 10 = 10a²।
+   ধাপ ৩: 10a² = 40 → a² = 4 → a = ২ মি.মি.।
+   ধাপ ৪: b = 2a = **৪ মি.মি.**।
+   যাচাই: ½ × 2 × 4 × 10 = 40 মি.মি.³ ✓।
 
-   - (a) 2 and 3 — b is not 2a; volume would be 30 mm³.
-   - (b) 1 and 4 — b is not 2a; volume would be 20 mm³.
-   - (c) 2 and 2 — b is not 2a; volume would be 20 mm³.
+   - (a) ২ ও ৩ — b এখানে 2a নয়; আয়তন হতো ৩০ মি.মি.³।
+   - (b) ১ ও ৪ — b এখানে 2a নয়; আয়তন হতো ২০ মি.মি.³।
+   - (c) ২ ও ২ — b এখানে 2a নয়; আয়তন হতো ২০ মি.মি.³।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Solid | Volume |
+   | ঘনবস্তু | আয়তন |
    |---|---|
-   | Any prism | base area × height |
-   | Triangular prism | ½ × b × h × length |
-   | Cuboid | l × b × h |
-   | Cylinder | πr²h |
-   | Pyramid / cone | ⅓ × base area × height |
+   | যেকোনো প্রিজম | ভূমির ক্ষেত্রফল × উচ্চতা |
+   | ত্রিভুজাকার প্রিজম | ½ × b × h × দৈর্ঘ্য |
+   | আয়তঘন | l × b × h |
+   | সিলিন্ডার | πr²h |
+   | পিরামিড / কোণক | ⅓ × ভূমির ক্ষেত্রফল × উচ্চতা |
 
    </blockquote>
    </details>
@@ -5795,25 +5795,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 17.** Let the longer side be x. Then the shorter side is x − 7 and the hypotenuse is x + 2. Pythagoras gives x = 15, so the hypotenuse is 15 + 2 = 17 cm.
+   **সঠিক উত্তর: (c) ১৭।** ধরুন বড় বাহুটি x। তাহলে ছোট বাহু x − 7 এবং অতিভুজ x + 2। পিথাগোরাস প্রয়োগ করলে পাই x = 15, তাই অতিভুজ 15 + 2 = ১৭ সে.মি.।
 
-   In a right triangle, the *hypotenuse* is the side opposite the right angle and is the longest side. **Pythagoras theorem**: (short side)² + (long side)² = (hypotenuse)².
+   সমকোণী ত্রিভুজে *অতিভুজ* হলো সমকোণের বিপরীত বাহু এবং এটিই দীর্ঘতম। **পিথাগোরাসের উপপাদ্য**: (ছোট বাহু)² + (বড় বাহু)² = (অতিভুজ)²।
 
-   Step 1: (x − 7)² + x² = (x + 2)².
-   Step 2: x² − 14x + 49 + x² = x² + 4x + 4.
-   Step 3: x² − 18x + 45 = 0 → (x − 15)(x − 3) = 0 → x = 15 or x = 3.
-   Step 4: x = 3 makes the shorter side 3 − 7 = −4, which is impossible. So x = 15.
-   Step 5: Sides are 8, 15 and **17**. Check: 64 + 225 = 289 = 17² ✓.
+   ধাপ ১: (x − 7)² + x² = (x + 2)²।
+   ধাপ ২: x² − 14x + 49 + x² = x² + 4x + 4।
+   ধাপ ৩: x² − 18x + 45 = 0 → (x − 15)(x − 3) = 0 → x = 15 অথবা x = 3।
+   ধাপ ৪: x = 3 হলে ছোট বাহু দাঁড়ায় 3 − 7 = −4, যা অসম্ভব। তাই x = 15।
+   ধাপ ৫: বাহুগুলো ৮, ১৫ ও **১৭**। যাচাই: 64 + 225 = 289 = 17² ✓।
 
-   - (a) 13 — would make the longer side 11 and the shorter 4; 16 + 121 = 137 ≠ 169.
-   - (b) 15 — that is the longer side, not the hypotenuse.
-   - (d) 19 — would give sides 10 and 17; 100 + 289 = 389 ≠ 361.
+   - (a) ১৩ — তাতে বড় বাহু হতো ১১ আর ছোট বাহু ৪; 16 + 121 = 137 ≠ 169।
+   - (b) ১৫ — এটি বড় বাহু, অতিভুজ নয়।
+   - (d) ১৯ — তাতে বাহু হতো ১০ ও ১৭; 100 + 289 = 389 ≠ 361।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Shortcut: test each option. Hypotenuse h → longer side h − 2 → shorter side h − 9, then check Pythagoras.
-   - Always reject a root that makes a length zero or negative.
-   - Triples worth knowing: (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (20, 21, 29).
+   - শর্টকাট: প্রতিটি অপশন বসিয়ে দেখুন। অতিভুজ h → বড় বাহু h − 2 → ছোট বাহু h − 9, তারপর পিথাগোরাস মিলিয়ে নিন।
+   - যে মূল কোনো দৈর্ঘ্যকে শূন্য বা ঋণাত্মক করে দেয়, তা সবসময় বাদ দিন।
+   - জেনে রাখার মতো ত্রয়ী: (৩, ৪, ৫), (৫, ১২, ১৩), (৮, ১৫, ১৭), (৭, ২৪, ২৫), (২০, ২১, ২৯)।
 
    </blockquote>
    </details>
