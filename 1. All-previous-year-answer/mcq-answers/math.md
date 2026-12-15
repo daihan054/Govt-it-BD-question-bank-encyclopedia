@@ -2146,30 +2146,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1/3.** For a number between 0 and 1, every higher power is smaller. $\left(\frac13\right)^3 = \frac{1}{27}$, $\left(\frac13\right)^2 = \frac19$, and $\frac{1}{27} < \frac19 < \frac13$.
+   **সঠিক উত্তর: (c) ১/৩।** ০ ও ১-এর মাঝের কোনো সংখ্যার ক্ষেত্রে ঘাত যত বাড়ে, মান তত কমে। $\left(\frac13\right)^3 = \frac{1}{27}$, $\left(\frac13\right)^2 = \frac19$, আর $\frac{1}{27} < \frac19 < \frac13$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Multiplying by a number less than 1 (but more than 0) makes a positive number smaller. So for $0 < x < 1$:
+   ১-এর চেয়ে ছোট (কিন্তু ০-এর চেয়ে বড়) সংখ্যা দিয়ে গুণ করলে ধনাত্মক সংখ্যা ছোট হয়ে যায়। তাই $0 < x < 1$ হলে:
 
-   $x^3 = x^2 \cdot x < x^2$ and $x^2 = x \cdot x < x$. Hence $x^3 < x^2 < x$.
+   $x^3 = x^2 \cdot x < x^2$ এবং $x^2 = x \cdot x < x$। অর্থাৎ $x^3 < x^2 < x$।
 
-   **Checking every option**
+   **প্রতিটি অপশন যাচাই**
 
-   | Option | $x^3$ | $x^2$ | $x$ | $x^3 < x^2 < x$? |
+   | অপশন | $x^3$ | $x^2$ | $x$ | $x^3 < x^2 < x$? |
    |---|---|---|---|---|
-   | (a) 0 | 0 | 0 | 0 | no (all equal) |
-   | (b) 1 | 1 | 1 | 1 | no (all equal) |
-   | (c) 1/3 | 1/27 | 1/9 | 1/3 | **yes** |
-   | (d) $\sqrt3 \approx 1.73$ | 5.20 | 3 | 1.73 | no (order is reversed) |
+   | (a) ০ | ০ | ০ | ০ | না (সবই সমান) |
+   | (b) ১ | ১ | ১ | ১ | না (সবই সমান) |
+   | (c) ১/৩ | ১/২৭ | ১/৯ | ১/৩ | **হ্যাঁ** |
+   | (d) $\sqrt3 \approx 1.73$ | ৫.২০ | ৩ | ১.৭৩ | না (ক্রম উল্টো) |
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $x > 1$: $x < x^2 < x^3$ (powers grow).
-   - $0 < x < 1$: $x^3 < x^2 < x$ (powers shrink).
-   - $-1 < x < 0$: $x < x^3 < 0 < x^2$.
-   - $x < -1$: $x^3 < x < 0 < x^2$.
-   - $x = 0$ or $x = 1$: all powers are equal.
+   - $x > 1$: $x < x^2 < x^3$ (ঘাত বাড়লে মান বাড়ে)।
+   - $0 < x < 1$: $x^3 < x^2 < x$ (ঘাত বাড়লে মান কমে)।
+   - $-1 < x < 0$: $x < x^3 < 0 < x^2$।
+   - $x < -1$: $x^3 < x < 0 < x^2$।
+   - $x = 0$ বা $x = 1$: সব ঘাতের মানই সমান।
 
    </blockquote>
    </details>
@@ -2186,31 +2186,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Alternative solution.** In the optimal simplex table, if a **non-basic** variable has $\Delta_j = Z_j - C_j = 0$, bringing it into the basis does not change the value of $Z$. So another corner point gives the same best value: the problem has *alternative (multiple) optimal solutions*.
+   **সঠিক উত্তর: (c) বিকল্প সমাধান।** চূড়ান্ত (optimal) সিমপ্লেক্স টেবিলে যদি কোনো **অ-ভিত্তি (non-basic)** চলকের $\Delta_j = Z_j - C_j = 0$ হয়, তবে সেটিকে ভিত্তিতে আনলেও $Z$-এর মান বদলায় না। অর্থাৎ অন্য একটি কোণবিন্দুতেও একই সর্বোত্তম মান পাওয়া যায়: সমস্যাটির *বিকল্প (একাধিক) সর্বোত্তম সমাধান* আছে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   In the *simplex method* for linear programming (LP), each table shows a basic feasible solution. The $\Delta_j = Z_j - C_j$ row tells how $Z$ would change if variable $X_j$ entered the solution.
+   রৈখিক প্রোগ্রামিং (LP)-এর *সিমপ্লেক্স পদ্ধতিতে* প্রতিটি টেবিল একটি ভিত্তি-সম্ভাব্য সমাধান দেখায়। $\Delta_j = Z_j - C_j$ সারিটি জানায়, $X_j$ চলকটি সমাধানে ঢুকলে $Z$ কতটা বদলাবে।
 
-   - For a maximisation problem the table is optimal when all $\Delta_j \ge 0$.
-   - For a **basic** variable $\Delta_j$ is always 0, so that tells nothing.
-   - For a **non-basic** variable, $\Delta_j = 0$ means entering it moves to a new solution with **the same** $Z$. That is an alternative optimum. Geometrically, the objective line lies along an edge of the feasible region.
+   - সর্বোচ্চকরণ (maximisation) সমস্যায় সব $\Delta_j \ge 0$ হলে টেবিলটি চূড়ান্ত।
+   - **ভিত্তি (basic)** চলকের ক্ষেত্রে $\Delta_j$ সবসময়ই ০, তাই তা থেকে কিছু বোঝা যায় না।
+   - **অ-ভিত্তি** চলকের ক্ষেত্রে $\Delta_j = 0$ মানে সেটিকে ঢোকালে নতুন একটি সমাধানে পৌঁছানো যায়, যার $Z$ **একই**। এটিই বিকল্প সর্বোত্তম সমাধান। জ্যামিতিকভাবে, উদ্দেশ্য-রেখাটি সম্ভাব্য অঞ্চলের একটি বাহু বরাবর পড়ে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Degenerate solution: shown when a **basic** variable has value 0 (a tie in the minimum ratio test), not by $\Delta_j$.
-   - (b) Unbounded solution: shown when the entering column has **no positive** entry, so the ratio test fails.
-   - (d) Optimal solution: the table is optimal, but "optimal" alone misses the special point that the optimum is not unique.
+   - (a) অবক্ষয়ী (degenerate) সমাধান: এটি বোঝা যায় যখন কোনো **ভিত্তি** চলকের মান ০ হয় (সর্বনিম্ন অনুপাত পরীক্ষায় সমতা ঘটলে), $\Delta_j$ থেকে নয়।
+   - (b) অসীম (unbounded) সমাধান: এটি বোঝা যায় যখন প্রবেশকারী কলামে **কোনো ধনাত্মক** মানই থাকে না, ফলে অনুপাত পরীক্ষা ব্যর্থ হয়।
+   - (d) সর্বোত্তম সমাধান: টেবিলটি সর্বোত্তম বটে, কিন্তু কেবল “সর্বোত্তম” বললে বিশেষ দিকটি বাদ পড়ে যায় — এখানে সর্বোত্তম সমাধানটি অনন্য নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Signal in the simplex table | Meaning |
+   | সিমপ্লেক্স টেবিলের ইঙ্গিত | অর্থ |
    |---|---|
-   | All $Z_j - C_j \ge 0$ (max problem) | Optimal |
-   | $Z_j - C_j = 0$ for a non-basic variable at optimum | Alternative / multiple optima |
-   | Entering column has all entries $\le 0$ | Unbounded solution |
-   | A basic variable equals 0 | Degenerate solution |
-   | An artificial variable stays positive at the end | Infeasible (no solution) |
+   | সব $Z_j - C_j \ge 0$ (সর্বোচ্চকরণ সমস্যা) | সর্বোত্তম |
+   | সর্বোত্তম অবস্থায় কোনো অ-ভিত্তি চলকের $Z_j - C_j = 0$ | বিকল্প / একাধিক সর্বোত্তম সমাধান |
+   | প্রবেশকারী কলামের সব মান $\le 0$ | অসীম সমাধান |
+   | কোনো ভিত্তি চলকের মান ০ | অবক্ষয়ী সমাধান |
+   | শেষেও কোনো কৃত্রিম চলক ধনাত্মক থেকে যায় | অসম্ভব (সমাধান নেই) |
 
    </blockquote>
    </details>
@@ -2227,30 +2227,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $9^p > 9^q$.** When the base is bigger than 1, a bigger power always gives a bigger value. So $9^p > 9^q$ forces $p > q$.
+   **সঠিক উত্তর: (d) $9^p > 9^q$।** ভিত্তি ১-এর চেয়ে বড় হলে বড় ঘাত সবসময় বড় মান দেয়। তাই $9^p > 9^q$ হলে বাধ্যতামূলকভাবে $p > q$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   For a base $b > 1$, the function $b^x$ is *increasing*: as $x$ grows, $b^x$ grows. So comparing $b^p$ and $b^q$ is the same as comparing $p$ and $q$.
+   $b > 1$ ভিত্তির জন্য $b^x$ ফাংশনটি *বর্ধনশীল*: $x$ বাড়লে $b^x$ও বাড়ে। তাই $b^p$ ও $b^q$-এর তুলনা করা আর $p$ ও $q$-এর তুলনা করা একই কথা।
 
-   - $9^p > 9^q \Rightarrow p > q$. Example: $9^3 = 729 > 9^2 = 81$, and $3 > 2$.
+   - $9^p > 9^q \Rightarrow p > q$। উদাহরণ: $9^3 = 729 > 9^2 = 81$, আর $3 > 2$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) $0.9^p = 0.9^q$: same base (not 0 or 1), equal values → $p = q$, not $p > q$.
-   - (b) $0.9^p = 0.92^q$: different bases. For example $p = q = 0$ works, so $p$ need not be greater than $q$.
-   - (c) $9^p < 9^q$: base above 1 → $p < q$, the opposite.
+   - (a) $0.9^p = 0.9^q$: ভিত্তি একই (০ বা ১ নয়), মান সমান → $p = q$, $p > q$ নয়।
+   - (b) $0.9^p = 0.92^q$: ভিত্তি আলাদা। যেমন $p = q = 0$ হলেও চলে, তাই $p$-কে $q$-এর চেয়ে বড় হতেই হবে এমন নয়।
+   - (c) $9^p < 9^q$: ভিত্তি ১-এর বেশি → $p < q$, অর্থাৎ ঠিক উল্টো।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Base $b$ | If $b^p > b^q$ then |
+   | ভিত্তি $b$ | $b^p > b^q$ হলে |
    |---|---|
-   | $b > 1$ | $p > q$ (same direction) |
-   | $0 < b < 1$ | $p < q$ (direction flips) |
-   | $b = 1$ | nothing can be said ($1^p = 1^q$ always) |
+   | $b > 1$ | $p > q$ (একই দিক) |
+   | $0 < b < 1$ | $p < q$ (দিক উল্টে যায়) |
+   | $b = 1$ | কিছুই বলা যায় না ($1^p = 1^q$ সবসময়) |
 
-   - Example of the flip: $0.5^2 = 0.25 < 0.5^1 = 0.5$, even though $2 > 1$.
-   - Equal powers with the same base ($b \ne 0, 1$) → equal exponents.
+   - দিক উল্টে যাওয়ার উদাহরণ: $0.5^2 = 0.25 < 0.5^1 = 0.5$, যদিও $2 > 1$।
+   - একই ভিত্তির ($b \ne 0, 1$) ঘাত সমান হলে → ঘাতগুলোও সমান।
 
    </blockquote>
    </details>
@@ -2267,29 +2267,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1.** Substitute one equation into the next: $a = c^z = (b^y)^z = \left((a^x)^y\right)^z = a^{xyz}$. Since $a$ is not 0 or 1, the powers must match, so $xyz = 1$.
+   **সঠিক উত্তর: (b) ১।** একটি সমীকরণকে পরেরটিতে বসান: $a = c^z = (b^y)^z = \left((a^x)^y\right)^z = a^{xyz}$। যেহেতু $a$ ০ বা ১ নয়, তাই ঘাতগুলো সমান হতেই হবে, অর্থাৎ $xyz = 1$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: $c^z = a$
-   - Step 2: Replace $c$ by $b^y$: $(b^y)^z = b^{yz} = a$
-   - Step 3: Replace $b$ by $a^x$: $(a^x)^{yz} = a^{xyz} = a = a^1$
-   - Step 4: Same base $a$ (not 0 or 1) on both sides, so the exponents are equal: $xyz = 1$
+   - ধাপ ১: $c^z = a$
+   - ধাপ ২: $c$-এর জায়গায় $b^y$ বসান: $(b^y)^z = b^{yz} = a$
+   - ধাপ ৩: $b$-এর জায়গায় $a^x$ বসান: $(a^x)^{yz} = a^{xyz} = a = a^1$
+   - ধাপ ৪: দুই পক্ষেই একই ভিত্তি $a$ (০ বা ১ নয়), তাই ঘাত সমান: $xyz = 1$
 
-   **Log method:** $x = \log_a b$, $y = \log_b c$, $z = \log_c a$. Then $xyz = \frac{\log b}{\log a} \cdot \frac{\log c}{\log b} \cdot \frac{\log a}{\log c} = 1$. Everything cancels.
+   **লগ পদ্ধতি:** $x = \log_a b$, $y = \log_b c$, $z = \log_c a$। তখন $xyz = \frac{\log b}{\log a} \cdot \frac{\log c}{\log b} \cdot \frac{\log a}{\log c} = 1$। সবই কেটে যায়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 0: would give $a^0 = 1 \ne a$.
-   - (c) 2: would give $a^2 = a$, true only for $a = 0$ or $1$, which are excluded.
-   - (d) $a$: the answer is a fixed number, not depending on $a$.
+   - (a) ০: তাতে হতো $a^0 = 1 \ne a$।
+   - (c) ২: তাতে হতো $a^2 = a$, যা কেবল $a = 0$ বা $1$-এর জন্য সত্য, আর সেগুলোই বাদ দেওয়া আছে।
+   - (d) $a$: উত্তরটি একটি নির্দিষ্ট সংখ্যা, $a$-এর উপর নির্ভরশীল নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $(a^m)^n = a^{mn}$.
-   - $a^m = a^n$ with $a \ne 0, \pm1$ → $m = n$. That is why the question excludes 0 and 1.
-   - Chain rule of logs: $\log_a b \cdot \log_b c \cdot \log_c a = 1$, and $\log_a b \cdot \log_b a = 1$.
-   - Similar MCQ: if $a^x = b^y = c^z$ and $b^2 = ac$, then $\frac{2}{y} = \frac{1}{x} + \frac{1}{z}$.
+   - $(a^m)^n = a^{mn}$।
+   - $a \ne 0, \pm1$ হলে $a^m = a^n$ → $m = n$। এ কারণেই প্রশ্নে ০ ও ১ বাদ দেওয়া হয়েছে।
+   - লগের শিকল-নিয়ম: $\log_a b \cdot \log_b c \cdot \log_c a = 1$, আর $\log_a b \cdot \log_b a = 1$।
+   - এ ধরনের আরেকটি প্রশ্ন: যদি $a^x = b^y = c^z$ এবং $b^2 = ac$ হয়, তবে $\frac{2}{y} = \frac{1}{x} + \frac{1}{z}$।
 
    </blockquote>
    </details>
@@ -2306,29 +2306,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) a + 2b.** $\log 50 = \log(2 \times 5 \times 5) = \log 2 + 2\log 5 = a + 2b$.
+   **সঠিক উত্তর: (d) a + 2b।** $\log 50 = \log(2 \times 5 \times 5) = \log 2 + 2\log 5 = a + 2b$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: Break 50 into primes: $50 = 2 \times 5^2$
-   - Step 2: Product rule: $\log 50 = \log 2 + \log 5^2$
-   - Step 3: Power rule: $\log 5^2 = 2\log 5$
-   - Step 4: $\log 50 = a + 2b$
+   - ধাপ ১: ৫০-কে মৌলিক উৎপাদকে ভাঙুন: $50 = 2 \times 5^2$
+   - ধাপ ২: গুণের নিয়ম: $\log 50 = \log 2 + \log 5^2$
+   - ধাপ ৩: ঘাতের নিয়ম: $\log 5^2 = 2\log 5$
+   - ধাপ ৪: $\log 50 = a + 2b$
 
-   Number check (base 10): $\log 2 \approx 0.3010$, $\log 5 \approx 0.6990$. Then $a + 2b \approx 0.3010 + 1.3979 = 1.6990 = \log 50$. Correct.
+   সংখ্যা দিয়ে যাচাই (ভিত্তি ১০): $\log 2 \approx 0.3010$, $\log 5 \approx 0.6990$। তাহলে $a + 2b \approx 0.3010 + 1.3979 = 1.6990 = \log 50$। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) $a + b$: that is $\log 10 = 1$, not $\log 50$.
-   - (b) $a + b^2$: $(\log 5)^2$ is not $\log 25$. Squaring the log is not the same as squaring the number.
-   - (c) $ab^2$: logs of a product are **added**, not multiplied.
+   - (a) $a + b$: এটি তো $\log 10 = 1$, $\log 50$ নয়।
+   - (b) $a + b^2$: $(\log 5)^2$ মানে $\log 25$ নয়। লগের বর্গ করা আর সংখ্যার বর্গ করা এক কথা নয়।
+   - (c) $ab^2$: গুণফলের লগ **যোগ** হয়, গুণ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $\log(MN) = \log M + \log N$; $\log\frac{M}{N} = \log M - \log N$; $\log M^k = k \log M$.
-   - With $\log 2 = a$, $\log 5 = b$: $a + b = \log 10 = 1$.
-   - So $\log 50$ can also be written $1 + b$ or $2 - a$ (since $50 = \frac{100}{2}$). All equal $a + 2b$.
-   - $\log 2 \approx 0.3010$, $\log 3 \approx 0.4771$, $\log 5 \approx 0.6990$, $\log 7 \approx 0.8451$.
+   - $\log(MN) = \log M + \log N$; $\log\frac{M}{N} = \log M - \log N$; $\log M^k = k \log M$।
+   - $\log 2 = a$, $\log 5 = b$ হলে: $a + b = \log 10 = 1$।
+   - তাই $\log 50$-কে $1 + b$ বা $2 - a$ আকারেও লেখা যায় (যেহেতু $50 = \frac{100}{2}$)। সবগুলোই $a + 2b$-এর সমান।
+   - $\log 2 \approx 0.3010$, $\log 3 \approx 0.4771$, $\log 5 \approx 0.6990$, $\log 7 \approx 0.8451$।
 
    </blockquote>
    </details>
@@ -2345,32 +2345,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ±7.** Use $(x + y)^2 = (x - y)^2 + 4xy = 25 + 24 = 49$, so $x + y = \pm 7$.
+   **সঠিক উত্তর: (খ) ±৭।** $(x + y)^2 = (x - y)^2 + 4xy = 25 + 24 = 49$ ব্যবহার করুন, তাই $x + y = \pm 7$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: $(x + y)^2 = (x - y)^2 + 4xy$
-   - Step 2: $= 5^2 + 4 \times 6 = 25 + 24 = 49$
-   - Step 3: $x + y = \pm\sqrt{49} = \pm 7$
+   - ধাপ ১: $(x + y)^2 = (x - y)^2 + 4xy$
+   - ধাপ ২: $= 5^2 + 4 \times 6 = 25 + 24 = 49$
+   - ধাপ ৩: $x + y = \pm\sqrt{49} = \pm 7$
 
-   Both signs really happen:
+   দুটি চিহ্নই সত্যিই ঘটে:
 
    | $x$ | $y$ | $x - y$ | $xy$ | $x + y$ |
    |---|---|---|---|---|
-   | 6 | 1 | 5 | 6 | 7 |
-   | −1 | −6 | 5 | 6 | −7 |
+   | ৬ | ১ | ৫ | ৬ | ৭ |
+   | −১ | −৬ | ৫ | ৬ | −৭ |
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 7: only one of the two possible values.
-   - (গ) 1: this is $6 - 5$, a random subtraction.
-   - (ঘ) None: (খ) is correct.
+   - (ক) ৭: সম্ভাব্য দুটি মানের মধ্যে কেবল একটি।
+   - (গ) ১: এটি $6 - 5$, এলোমেলো একটি বিয়োগ।
+   - (ঘ) কোনোটিই নয়: (খ)ই সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $(x + y)^2 = (x - y)^2 + 4xy$ and $(x - y)^2 = (x + y)^2 - 4xy$.
-   - $x^2 + y^2 = (x - y)^2 + 2xy = 25 + 12 = 37$ here.
-   - When you take a square root to find $x + y$ or $x - y$, both $+$ and $-$ are possible unless the question says $x, y > 0$.
+   - $(x + y)^2 = (x - y)^2 + 4xy$ এবং $(x - y)^2 = (x + y)^2 - 4xy$।
+   - এখানে $x^2 + y^2 = (x - y)^2 + 2xy = 25 + 12 = 37$।
+   - $x + y$ বা $x - y$ বের করতে বর্গমূল নিলে $+$ ও $-$ দুটিই সম্ভব, যদি না প্রশ্নে $x, y > 0$ বলা থাকে।
 
    </blockquote>
    </details>
