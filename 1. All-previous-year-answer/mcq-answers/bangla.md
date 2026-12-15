@@ -9698,25 +9698,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) শামসুর রাহমান (Shamsur Rahman).** The line তুমি আসবে ব'লে, হে স্বাধীনতা comes from his poem তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা.
+   **সঠিক উত্তর: (c) শামসুর রাহমান।** ‘তুমি আসবে ব'লে, হে স্বাধীনতা’ পঙ্‌ক্তিটি এসেছে তাঁর কবিতা ‘তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা’ থেকে।
 
-   Shamsur Rahman wrote this poem in 1971, in his village Paratoli, during the Liberation War. The line "because you will come, O freedom" returns again and again, like a refrain (a repeated line). Each time, it is followed by a picture of what people lost for freedom: Sakina Bibi's ruined life, Haridasi's lost husband, burnt villages. The poem was published in his book বন্দী শিবির থেকে (1972).
+   শামসুর রাহমান কবিতাটি লেখেন ১৯৭১ সালে, মুক্তিযুদ্ধের সময়, নিজের গ্রাম পাড়াতলীতে বসে। ‘তুমি আসবে ব'লে, হে স্বাধীনতা’ কথাটি ফিরে ফিরে আসে ধুয়ার (পুনরাবৃত্ত পঙ্‌ক্তির) মতো। প্রতিবারই এর পরে আসে স্বাধীনতার জন্য মানুষের হারানোর ছবি: সকিনা বিবির বিধ্বস্ত জীবন, হরিদাসীর হারানো স্বামী, পুড়ে যাওয়া গ্রাম। কবিতাটি প্রকাশিত হয় তাঁর কাব্যগ্রন্থ ‘বন্দী শিবির থেকে’ (১৯৭২)-তে।
 
-   Why the other options are wrong:
-   - (a) আবু জাফর ওবায়দুল্লাহ: wrote কোন এক মাকে and আমি কিংবদন্তির কথা বলছি.
-   - (b) আল মাহমুদ: wrote সোনালি কাবিন.
-   - (d) নির্মলেন্দু গুণ: wrote স্বাধীনতা, এই শব্দটি কীভাবে আমাদের হলো.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) আবু জাফর ওবায়দুল্লাহ: লিখেছেন ‘কোন এক মাকে’ ও ‘আমি কিংবদন্তির কথা বলছি’।
+   - (b) আল মাহমুদ: লিখেছেন ‘সোনালি কাবিন’।
+   - (d) নির্মলেন্দু গুণ: লিখেছেন ‘স্বাধীনতা, এই শব্দটি কীভাবে আমাদের হলো’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Shamsur Rahman's poem/book | Note |
+   | শামসুর রাহমানের কবিতা/গ্রন্থ | টীকা |
    |---|---|
-   | তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা | Liberation War |
-   | স্বাধীনতা তুমি | Liberation War |
-   | বন্দী শিবির থেকে | poetry book with both poems |
-   | বর্ণমালা, আমার দুঃখিনী বর্ণমালা | Language Movement |
-   | প্রথম গান, দ্বিতীয় মৃত্যুর আগে | his first poetry book |
-   | আসাদের শার্ট | 1969 mass uprising |
+   | তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা | মুক্তিযুদ্ধ |
+   | স্বাধীনতা তুমি | মুক্তিযুদ্ধ |
+   | বন্দী শিবির থেকে | দুটি কবিতাই আছে এই কাব্যগ্রন্থে |
+   | বর্ণমালা, আমার দুঃখিনী বর্ণমালা | ভাষা আন্দোলন |
+   | প্রথম গান, দ্বিতীয় মৃত্যুর আগে | তাঁর প্রথম কাব্যগ্রন্থ |
+   | আসাদের শার্ট | ঊনসত্তরের গণঅভ্যুত্থান |
 
    </blockquote>
    </details>
@@ -9733,27 +9733,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) কাহ্ন পা (Kanhapa).** Kanhapa wrote the most songs (*pada*) in the Charyapada: 13 of them.
+   **সঠিক উত্তর: (c) কাহ্ন পা।** চর্যাপদে সবচেয়ে বেশি পদ রচনা করেছেন কাহ্নপা: ১৩টি।
 
-   The Charyapada is the oldest work of Bengali literature, a collection of Buddhist song-poems. Each song is called a *pada*, and each poet is called a *padakarta*, with the honorific *pa* (from *pada*, a respectful suffix) after the name. Kanhapa's 13 padas are Nos. 7, 9, 10, 11, 12, 13, 18, 19, 24, 36, 40, 42 and 45, though one of them (No. 24) is missing from the manuscript. Bhusukupa comes second with 8.
+   চর্যাপদ বাংলা সাহিত্যের প্রাচীনতম নিদর্শন, যা বৌদ্ধ গীতিকবিতার সংকলন। প্রতিটি গানকে বলা হয় *পদ*, আর প্রতিটি কবিকে বলা হয় *পদকর্তা*, নামের শেষে থাকে সম্মানসূচক *পা* (পদ থেকে আসা শ্রদ্ধাসূচক প্রত্যয়)। কাহ্নপার ১৩টি পদ হলো ৭, ৯, ১০, ১১, ১২, ১৩, ১৮, ১৯, ২৪, ৩৬, ৪০, ৪২ ও ৪৫ নম্বর, যদিও এর একটি (২৪ নম্বর) পুঁথিতে পাওয়া যায়নি। দ্বিতীয় স্থানে ভুসুকুপা, ৮টি পদ নিয়ে।
 
-   Why the other options are wrong:
-   - (a) লুই পা: wrote only 2, though he wrote the first pada and is often called the first poet.
-   - (b) ভুসুক পা: second highest, with 8 padas.
-   - (d) শবরী পা: wrote 2 padas.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) লুই পা: লিখেছেন মাত্র ২টি পদ, যদিও প্রথম পদটি তাঁরই এবং তাঁকেই প্রায়ই আদি কবি বলা হয়।
+   - (b) ভুসুক পা: দ্বিতীয় সর্বোচ্চ, ৮টি পদ।
+   - (d) শবরী পা: লিখেছেন ২টি পদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Padakarta | Padas |
+   | পদকর্তা | পদসংখ্যা |
    |---|---|
-   | Kanhapa | 13 (most) |
-   | Bhusukupa | 8 |
-   | Sarahapa | 4 |
-   | Kukkuripa | 3 |
-   | Luipa, Shabaripa, Shantipa | 2 each |
+   | কাহ্নপা | ১৩ (সর্বাধিক) |
+   | ভুসুকুপা | ৮ |
+   | সরহপা | ৪ |
+   | কুক্কুরীপা | ৩ |
+   | লুইপা, শবরীপা, শান্তিপা | ২টি করে |
 
-   - Discovered by Haraprasad Shastri in 1907, in the Nepal royal library.
-   - Total padas: 50 (Shahidullah) or 51 (Sukumar Sen); 46 and a half found.
+   - আবিষ্কার করেন হরপ্রসাদ শাস্ত্রী, ১৯০৭ সালে, নেপালের রাজগ্রন্থাগারে।
+   - মোট পদ: ৫০টি (শহীদুল্লাহ) বা ৫১টি (সুকুমার সেন); পাওয়া গেছে সাড়ে ৪৬টি।
 
    </blockquote>
    </details>
@@ -9770,28 +9770,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Hasan Hafizur Rahman.** 'শোকার্ত তরবারী' (*Shokarto Tarbari*, "The Grieving Sword") is a poetry collection by Hasan Hafizur Rahman, published in 1981.
+   **সঠিক উত্তর: (c) হাসান হাফিজুর রহমান।** ‘শোকার্ত তরবারী’ হাসান হাফিজুর রহমানের কাব্যগ্রন্থ, প্রকাশিত ১৯৮১ সালে।
 
-   Hasan Hafizur Rahman (1932–1983) was a poet and editor from Jamalpur. A *kabyagrantha* is a book of poems. His poems look calm on the surface but carry deep pain about war and loss, which suits the title "grieving sword". He is remembered even more as an editor: he compiled 'একুশে ফেব্রুয়ারী' (1953), the first collection of writings on the Language Movement, and he led the 16-volume *Documents of the Bangladesh Liberation War* project.
+   হাসান হাফিজুর রহমান (১৯৩২–১৯৮৩) ছিলেন জামালপুরের কবি ও সম্পাদক। *কাব্যগ্রন্থ* মানে কবিতার বই। তাঁর কবিতা বাইরে থেকে শান্ত মনে হলেও তার ভেতরে বয়ে চলে যুদ্ধ ও ক্ষতির গভীর বেদনা, যা ‘শোকার্ত তরবারী’ নামটির সঙ্গে মিলে যায়। সম্পাদক হিসেবে তিনি আরও বেশি স্মরণীয়: তিনি সংকলন করেন ‘একুশে ফেব্রুয়ারী’ (১৯৫৩), যা ভাষা আন্দোলন নিয়ে লেখার প্রথম সংকলন, আর নেতৃত্ব দেন ১৬ খণ্ডের *বাংলাদেশের স্বাধীনতা যুদ্ধ: দলিলপত্র* প্রকল্পে।
 
-   **Why the other options are wrong**
-   - (a) Shamsur Rahman wrote 'বন্দী শিবির থেকে', 'রৌদ্র করোটিতে' and others, not this book.
-   - (b) Al Mahmud is famous for 'সোনালী কাবিন'.
-   - (d) Nirmalendu Goon is famous for 'প্রেমাংশুর রক্ত চাই'.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) শামসুর রাহমান লিখেছেন ‘বন্দী শিবির থেকে’, ‘রৌদ্র করোটিতে’ প্রভৃতি, এই বইটি নয়।
+   - (b) আল মাহমুদ বিখ্যাত ‘সোনালী কাবিন’-এর জন্য।
+   - (d) নির্মলেন্দু গুণ বিখ্যাত ‘প্রেমাংশুর রক্ত চাই’-এর জন্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Poetry book of Hasan Hafizur Rahman | Year |
+   | হাসান হাফিজুর রহমানের কাব্যগ্রন্থ | সাল |
    |---|---|
-   | 'বিমুখ প্রান্তর' | 1963 |
-   | 'আর্ত শব্দাবলী' | 1968 |
-   | 'অন্তিম শরের মতো' | 1968 |
-   | 'যখন উদ্যত সঙ্গীন' | 1972 |
-   | 'শোকার্ত তরবারী' | 1981 |
-   | 'ভবিতব্যের বাণিজ্য তরী' | 1983 |
+   | ‘বিমুখ প্রান্তর’ | ১৯৬৩ |
+   | ‘আর্ত শব্দাবলী’ | ১৯৬৮ |
+   | ‘অন্তিম শরের মতো’ | ১৯৬৮ |
+   | ‘যখন উদ্যত সঙ্গীন’ | ১৯৭২ |
+   | ‘শোকার্ত তরবারী’ | ১৯৮১ |
+   | ‘ভবিতব্যের বাণিজ্য তরী’ | ১৯৮৩ |
 
-   - Edited 'একুশে ফেব্রুয়ারী' (1953) — the first Language Movement anthology.
-   - Edited *Bangladesher Swadhinata Juddha: Dalilpatra* (16 volumes, 1982–83).
+   - সম্পাদনা করেছেন ‘একুশে ফেব্রুয়ারী’ (১৯৫৩) — ভাষা আন্দোলনের প্রথম সংকলন।
+   - সম্পাদনা করেছেন *বাংলাদেশের স্বাধীনতা যুদ্ধ: দলিলপত্র* (১৬ খণ্ড, ১৯৮২–৮৩)।
 
    </blockquote>
    </details>
@@ -9808,26 +9808,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 'জাহান্নাম হইতে বিদায়'.** It is a short Liberation War novel by Shawkat Osman, first published in 1971, so it is not an epic novel. The other three are long novels that cover many years of history.
+   **সঠিক উত্তর: (d) ‘জাহান্নাম হইতে বিদায়’।** এটি শওকত ওসমানের মুক্তিযুদ্ধভিত্তিক ছোট উপন্যাস, প্রথম প্রকাশ ১৯৭১ সালে, তাই এটি মহাকাব্যিক উপন্যাস নয়। বাকি তিনটি দীর্ঘ উপন্যাস, যেগুলোতে ধরা পড়েছে বহু বছরের ইতিহাস।
 
-   An *epic novel* (মহাকাব্যিক উপন্যাস) is a very large novel that follows many people over a long stretch of history, the way an epic poem covers a whole age. The other three titles fit that idea:
+   *মহাকাব্যিক উপন্যাস* হলো এমন বিশাল উপন্যাস, যা দীর্ঘ এক ইতিহাসপর্বে বহু মানুষের জীবন অনুসরণ করে — ঠিক যেমন মহাকাব্য ধারণ করে একটি গোটা যুগকে। বাকি তিনটি নামই এই ধারণার সঙ্গে মেলে:
 
-   - 'সংশপ্তক' by Shahidullah Kaiser follows village and city life over several decades before independence and is often called an epic novel.
-   - 'গায়ত্রী সন্ধ্যা' by Selina Hossain is a three-part novel (1994–96) of about 800 pages that covers Bengal's political history from 1947 onward.
-   - 'আগুনপাখি' (2006) by Hasan Azizul Haque tells, in one village woman's voice, the story of a family through the World War, a terrible famine, communal riots and Partition — a wide historical sweep.
+   - শহীদুল্লা কায়সারের ‘সংশপ্তক’ স্বাধীনতার আগের কয়েক দশক ধরে গ্রাম ও শহরের জীবন অনুসরণ করে, আর একে প্রায়ই মহাকাব্যিক উপন্যাস বলা হয়।
+   - সেলিনা হোসেনের ‘গায়ত্রী সন্ধ্যা’ তিন খণ্ডের উপন্যাস (১৯৯৪–৯৬), প্রায় ৮০০ পৃষ্ঠা, যা ১৯৪৭ সাল থেকে বাংলার রাজনৈতিক ইতিহাসকে ধারণ করে।
+   - হাসান আজিজুল হকের ‘আগুনপাখি’ (২০০৬) এক গ্রাম্য নারীর কণ্ঠে বলে যায় একটি পরিবারের কাহিনি — বিশ্বযুদ্ধ, ভয়াবহ দুর্ভিক্ষ, সাম্প্রদায়িক দাঙ্গা ও দেশভাগের ভেতর দিয়ে; বিস্তৃত এক ঐতিহাসিক পরিক্রমা।
 
-   **Why (d) is the odd one out:** 'জাহান্নাম হইতে বিদায়' is a short novel of seven chapters, set inside the months of the 1971 war. It is narrow in time and scope, so it is not counted as epic.
+   **(d) কেন বেমানান:** ‘জাহান্নাম হইতে বিদায়’ সাত অধ্যায়ের ছোট উপন্যাস, যার পটভূমি ১৯৭১ সালের যুদ্ধের মাসগুলোর ভেতরেই সীমাবদ্ধ। সময় ও পরিধিতে এটি সংকীর্ণ, তাই একে মহাকাব্যিক গণ্য করা হয় না।
 
-   **Why the old answer (c) is wrong:** 'আগুনপাখি' is told by one narrator, but its time span (several decades of Bengal's history) makes it a saga, so it is grouped with the epic novels.
+   **পুরোনো উত্তর (c) কেন ভুল:** ‘আগুনপাখি’ একজন কথকের জবানিতে লেখা হলেও এর সময়সীমা (বাংলার কয়েক দশকের ইতিহাস) একে করে তোলে এক মহাগাথা, তাই এটি মহাকাব্যিক উপন্যাসের দলেই পড়ে।
 
-   Note: the question's own answer key printed (c); no published solution for this exact question could be found online, so this choice rests on the size and time span of the four novels.
+   টীকা: প্রশ্নের নিজস্ব উত্তরপত্রে ছাপা হয়েছে (c); ঠিক এই প্রশ্নটির কোনো প্রকাশিত সমাধান অনলাইনে পাওয়া যায়নি, তাই এই নির্বাচন দাঁড়িয়ে আছে চারটি উপন্যাসের আকার ও সময়বিস্তারের বিচারে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - 'জাহান্নাম হইতে বিদায়' — Shawkat Osman's first Liberation War novel (1971). His other Liberation War novels: 'নেকড়ে অরণ্য', 'দুই সৈনিক', 'জলাঙ্গী'.
-   - Shawkat Osman's other famous novels: 'জননী', 'ক্রীতদাসের হাসি'.
-   - 'আগুনপাখি' is written in the Rarh (Burdwan) dialect and won the Ananda Puraskar (2008).
-   - 'সংশপ্তক' — Shahidullah Kaiser; he also wrote 'সারেং বৌ'.
+   - ‘জাহান্নাম হইতে বিদায়’ — শওকত ওসমানের প্রথম মুক্তিযুদ্ধভিত্তিক উপন্যাস (১৯৭১)। তাঁর অন্যান্য মুক্তিযুদ্ধভিত্তিক উপন্যাস: ‘নেকড়ে অরণ্য’, ‘দুই সৈনিক’, ‘জলাঙ্গী’।
+   - শওকত ওসমানের অন্যান্য বিখ্যাত উপন্যাস: ‘জননী’, ‘ক্রীতদাসের হাসি’।
+   - ‘আগুনপাখি’ লেখা হয়েছে রাঢ় (বর্ধমান) অঞ্চলের উপভাষায় এবং এটি আনন্দ পুরস্কার পায় (২০০৮)।
+   - ‘সংশপ্তক’ — শহীদুল্লা কায়সার; তিনি ‘সারেং বৌ’-ও লিখেছেন।
 
    </blockquote>
    </details>
@@ -9844,27 +9844,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 'ঘরে-বাইরে', 'যোগাযোগ'.** Bimala is the heroine of Rabindranath Tagore's 'ঘরে-বাইরে' (1916), and Kumudini is the heroine of his 'যোগাযোগ' (1929).
+   **সঠিক উত্তর: (a) ‘ঘরে-বাইরে’, ‘যোগাযোগ’।** বিমলা রবীন্দ্রনাথ ঠাকুরের ‘ঘরে-বাইরে’ (১৯১৬)-র নায়িকা, আর কুমুদিনী তাঁর ‘যোগাযোগ’ (১৯২৯)-এর নায়িকা।
 
-   A *central character* is the person the story is mainly about. In 'ঘরে-বাইরে', Bimala is the wife of the gentle landlord Nikhilesh. The fiery nationalist leader Sandip draws her out of the home and into the Swadeshi movement, and the novel follows her inner change. In 'যোগাযোগ', Kumudini is a refined young woman married to the rich, rough businessman Madhusudan; the novel shows her struggle for dignity inside that marriage.
+   *কেন্দ্রীয় চরিত্র* মানে যাকে ঘিরে কাহিনি মূলত আবর্তিত হয়। ‘ঘরে-বাইরে’-তে বিমলা হলেন কোমলপ্রকৃতির জমিদার নিখিলেশের স্ত্রী। উগ্র জাতীয়তাবাদী নেতা সন্দীপ তাঁকে ঘরের বাইরে টেনে আনেন স্বদেশি আন্দোলনে, আর উপন্যাসটি অনুসরণ করে তাঁর অন্তর্গত রূপান্তর। ‘যোগাযোগ’-এ কুমুদিনী এক রুচিশীল তরুণী, যাঁর বিয়ে হয় ধনী ও রুক্ষ স্বভাবের ব্যবসায়ী মধুসূদনের সঙ্গে; উপন্যাসে ফুটে ওঠে সেই দাম্পত্যের ভেতরে তাঁর আত্মমর্যাদার লড়াই।
 
-   **Why the other options are wrong**
-   - (b) 'চতুরঙ্গ' is a Tagore novel, but its heroine is Damini, not Bimala.
-   - (c) and (d) 'শেষের কবিতা' has Labanya as its heroine (with Amit Ray), not Kumudini.
-   - (d) 'চোখের বালি' has Binodini as its heroine, not Bimala.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) ‘চতুরঙ্গ’ রবীন্দ্রনাথের উপন্যাস বটে, তবে এর নায়িকা দামিনী, বিমলা নন।
+   - (c) ও (d) ‘শেষের কবিতা’-র নায়িকা লাবণ্য (অমিত রায়ের সঙ্গে), কুমুদিনী নন।
+   - (d) ‘চোখের বালি’-র নায়িকা বিনোদিনী, বিমলা নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Tagore novel | Main characters |
+   | রবীন্দ্র-উপন্যাস | প্রধান চরিত্র |
    |---|---|
-   | 'চোখের বালি' (1903) | Binodini, Mahendra, Asha, Bihari |
-   | 'গোরা' (1910) | Gora, Sucharita, Binoy, Lolita |
-   | 'ঘরে-বাইরে' (1916) | Bimala, Nikhilesh, Sandip |
-   | 'চতুরঙ্গ' (1916) | Sachish, Damini, Sribilas |
-   | 'যোগাযোগ' (1929) | Kumudini, Madhusudan, Biprodas |
-   | 'শেষের কবিতা' (1929) | Amit Ray, Labanya |
+   | ‘চোখের বালি’ (১৯০৩) | বিনোদিনী, মহেন্দ্র, আশা, বিহারী |
+   | ‘গোরা’ (১৯১০) | গোরা, সুচরিতা, বিনয়, ললিতা |
+   | ‘ঘরে-বাইরে’ (১৯১৬) | বিমলা, নিখিলেশ, সন্দীপ |
+   | ‘চতুরঙ্গ’ (১৯১৬) | শচীশ, দামিনী, শ্রীবিলাস |
+   | ‘যোগাযোগ’ (১৯২৯) | কুমুদিনী, মধুসূদন, বিপ্রদাস |
+   | ‘শেষের কবিতা’ (১৯২৯) | অমিত রায়, লাবণ্য |
 
-   - Satyajit Ray filmed 'ঘরে-বাইরে' in 1984.
+   - সত্যজিৎ রায় ১৯৮৪ সালে ‘ঘরে-বাইরে’ নিয়ে চলচ্চিত্র নির্মাণ করেন।
 
    </blockquote>
    </details>
@@ -9881,20 +9881,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 'সওগাত'.** Mohammad Nasiruddin founded and edited the monthly 'সওগাত', whose first issue came out in Kolkata on 2 December 1918.
+   **সঠিক উত্তর: (c) ‘সওগাত’।** মোহাম্মদ নাসিরউদ্দীন প্রতিষ্ঠা ও সম্পাদনা করেন মাসিক ‘সওগাত’, যার প্রথম সংখ্যা কলকাতা থেকে প্রকাশিত হয় ১৯১৮ সালের ২ ডিসেম্বর।
 
-   Mohammad Nasiruddin (1888–1994) is called a pioneer of journalism in Muslim Bengal. A *patrika* is a magazine or periodical. Through 'সওগাত' he gave young Muslim writers, and later women writers, a place to publish, and Kazi Nazrul Islam's novel 'মৃত্যুক্ষুধা' was first serialised in it. He lived to the age of 105.
+   মোহাম্মদ নাসিরউদ্দীনকে (১৮৮৮–১৯৯৪) বলা হয় মুসলিম বাংলার সাংবাদিকতার পথিকৃৎ। *পত্রিকা* মানে সাময়িকী বা সাময়িকপত্র। ‘সওগাত’-এর মাধ্যমে তিনি তরুণ মুসলমান লেখক, পরে নারী লেখকদেরও লেখা প্রকাশের সুযোগ করে দেন, আর কাজী নজরুল ইসলামের উপন্যাস ‘মৃত্যুক্ষুধা’ প্রথম ধারাবাহিকভাবে এতেই ছাপা হয়। তিনি ১০৫ বছর বেঁচে ছিলেন।
 
-   **Why the other options are wrong**
-   - (a) 'মোসলেম ভারত' (1920) was edited by Mozammel Haque; many early Nazrul poems appeared in it.
-   - (b) 'প্রগতি' (1927, Dhaka) was edited by Buddhadeva Bose and Ajit Datta.
-   - (d) 'সমকাল' (1957) was edited by Sikandar Abu Zafar.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ‘মোসলেম ভারত’ (১৯২০) সম্পাদনা করতেন মোজাম্মেল হক; নজরুলের প্রথম দিকের অনেক কবিতা এতে প্রকাশিত হয়।
+   - (b) ‘প্রগতি’ (১৯২৭, ঢাকা) সম্পাদনা করতেন বুদ্ধদেব বসু ও অজিত দত্ত।
+   - (d) ‘সমকাল’ (১৯৫৭) সম্পাদনা করতেন সিকান্দার আবু জাফর।
 
-   **Remember for the exam**
-   - Nasiruddin's other papers: *Barshik Saogat* (1933), *Saptahik Saogat* (1934), *Mahila Saogat* (1937), weekly 'বেগম' (1947, the first weekly for women).
-   - He set up the *Saogat Sahitya Majlis* (1926).
-   - Awards: Ekushey Padak (1977), Swadhinata Padak (1984).
-   - Other pairs: 'সবুজপত্র' — Pramatha Chaudhuri; 'ধূমকেতু' and 'লাঙল' — Nazrul; 'শিখা' — Abul Hussain (Muslim Sahitya Samaj).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - নাসিরউদ্দীনের অন্যান্য পত্রিকা: *বার্ষিক সওগাত* (১৯৩৩), *সাপ্তাহিক সওগাত* (১৯৩৪), *মহিলা সওগাত* (১৯৩৭), সাপ্তাহিক ‘বেগম’ (১৯৪৭, নারীদের জন্য প্রথম সাপ্তাহিক)।
+   - তিনি গড়ে তোলেন *সওগাত সাহিত্য মজলিস* (১৯২৬)।
+   - পুরস্কার: একুশে পদক (১৯৭৭), স্বাধীনতা পদক (১৯৮৪)।
+   - অন্যান্য জুটি: ‘সবুজপত্র’ — প্রমথ চৌধুরী; ‘ধূমকেতু’ ও ‘লাঙল’ — নজরুল; ‘শিখা’ — আবুল হুসেন (মুসলিম সাহিত্য সমাজ)।
 
    </blockquote>
    </details>
@@ -9911,22 +9911,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Brajabuli.** Most of the Vaishnava *padavali* (devotional songs about Radha and Krishna) were written in Brajabuli, an artificial poetic language.
+   **সঠিক উত্তর: (c) ব্রজবুলি।** বৈষ্ণব *পদাবলির* (রাধা-কৃষ্ণ বিষয়ক ভক্তিগীতির) বেশির ভাগই রচিত হয়েছে ব্রজবুলিতে, যা একটি কৃত্রিম কাব্যভাষা।
 
-   Brajabuli is a mix of Maithili (the language of Mithila) and Bengali. It is called *artificial* because nobody ever spoke it at home; it lived only in poetry. The Maithili poet Vidyapati (c. 1374–1460) set the model, and Bengali poets such as Govindadas Kaviraj followed it. That is why Brajabuli and the Vaishnava padavali are closely linked.
+   ব্রজবুলি হলো মৈথিলি (মিথিলার ভাষা) ও বাংলার মিশ্রণ। একে *কৃত্রিম* বলা হয়, কারণ এই ভাষায় কেউ কখনো ঘরে কথা বলেনি; এর অস্তিত্ব ছিল কেবল কবিতায়। মৈথিল কবি বিদ্যাপতি (আনুমানিক ১৩৭৪–১৪৬০) এর আদর্শ গড়ে দেন, আর গোবিন্দদাস কবিরাজের মতো বাঙালি কবিরা তা অনুসরণ করেন। সে কারণেই ব্রজবুলি ও বৈষ্ণব পদাবলি ঘনিষ্ঠভাবে সম্পর্কিত।
 
-   **Why the other options are wrong**
-   - (a) *Sandhyabhasha* is the "twilight language" of the 'চর্যাপদ', whose meaning is half hidden. It is linked to the Charyapada, not the padavali.
-   - (b) *Abhibhasha* is not a literary language of medieval Bengali poetry.
-   - (d) Sanskrit is the classical language; the padavali are not mainly in Sanskrit.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) *সন্ধ্যাভাষা* হলো ‘চর্যাপদ’-এর ভাষা, যার অর্থ অর্ধেক আড়ালে থাকে। এটি চর্যাপদের সঙ্গে যুক্ত, পদাবলির সঙ্গে নয়।
+   - (b) *অভিভাষা* মধ্যযুগের বাংলা কবিতার কোনো সাহিত্যিক ভাষা নয়।
+   - (d) সংস্কৃত ধ্রুপদী ভাষা; পদাবলি মূলত সংস্কৃতে রচিত নয়।
 
-   **Remember for the exam**
-   - Creator of Brajabuli: Vidyapati — called *Maithil Kokil* ("cuckoo of Mithila").
-   - Govindadas Kaviraj is called the "second Vidyapati".
-   - First Bengali poet to write Brajabuli padas: Jashoraj Khan.
-   - Chandidas wrote padavali mostly in Bengali, not Brajabuli.
-   - Rabindranath wrote 'ভানুসিংহ ঠাকুরের পদাবলী' in Brajabuli.
-   - Vaishnava padavali belong to the Middle Age of Bengali literature.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ব্রজবুলির স্রষ্টা: বিদ্যাপতি — যাঁকে বলা হয় *মৈথিল কোকিল*।
+   - গোবিন্দদাস কবিরাজকে বলা হয় ‘দ্বিতীয় বিদ্যাপতি’।
+   - ব্রজবুলিতে পদ রচনাকারী প্রথম বাঙালি কবি: যশোরাজ খান।
+   - চণ্ডীদাস পদাবলি লিখেছেন মূলত বাংলায়, ব্রজবুলিতে নয়।
+   - রবীন্দ্রনাথ ব্রজবুলিতে লেখেন ‘ভানুসিংহ ঠাকুরের পদাবলী’।
+   - বৈষ্ণব পদাবলি বাংলা সাহিত্যের মধ্যযুগের অন্তর্গত।
 
    </blockquote>
    </details>
@@ -9943,19 +9943,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Krishnachandra Majumdar.** The couplet "কেন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ / উদ্যম বিহনে কার পুরে মনোরথ" is by Krishnachandra Majumdar; it was also asked in the 33rd BCS preliminary.
+   **সঠিক উত্তর: (a) কৃষ্ণচন্দ্র মজুমদার।** ‘কেন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ / উদ্যম বিহনে কার পুরে মনোরথ’ পঙ্‌ক্তিদুটি কৃষ্ণচন্দ্র মজুমদারের; ৩৩তম বিসিএস প্রিলিমিনারিতেও এটি জিজ্ঞেস করা হয়েছিল।
 
-   The line means: "Traveller, why do you stop when you see the long road? Without effort, whose wish has ever come true?" It is a *moral verse* (নীতিকবিতা) — a short poem that teaches a lesson, here the value of hard work. Krishnachandra Majumdar (born 1834, Senhati, Khulna) is best known for 'সদ্ভাবশতক' (1861), a book of moral verses inspired by Persian poets such as Hafiz and Sa'di.
+   পঙ্‌ক্তিটির অর্থ: ‘হে পথিক, দীর্ঘ পথ দেখে থেমে যাচ্ছ কেন? উদ্যম ছাড়া কার মনের ইচ্ছা কবে পূর্ণ হয়েছে?’ এটি একটি *নীতিকবিতা* — সংক্ষিপ্ত কবিতা, যা শিক্ষা দেয়; এখানে শেখায় পরিশ্রমের মূল্য। কৃষ্ণচন্দ্র মজুমদার (জন্ম ১৮৩৪, সেনহাটি, খুলনা) সবচেয়ে পরিচিত ‘সদ্ভাবশতক’ (১৮৬১)-এর জন্য, যা হাফিজ ও সাদির মতো ফারসি কবিদের দ্বারা অনুপ্রাণিত নীতিকবিতার বই।
 
-   **Why the other options are wrong**
-   - (b) Ishwarchandra Gupta edited 'সংবাদ প্রভাকর' and wrote satirical verse such as "কত রূপ স্নেহ করি দেশের কুকুর ধরি".
-   - (c) Kamini Roy wrote "পরের কারণে স্বার্থ দিয়া বলি" ('সুখ').
-   - (d) Jatindramohan Bagchi wrote 'কাজলা দিদি' ("বাঁশবাগানের মাথার উপর চাঁদ উঠেছে ওই").
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) ঈশ্বরচন্দ্র গুপ্ত ‘সংবাদ প্রভাকর’ সম্পাদনা করতেন এবং লিখতেন ‘কত রূপ স্নেহ করি দেশের কুকুর ধরি’-র মতো ব্যঙ্গকবিতা।
+   - (c) কামিনী রায় লিখেছেন ‘পরের কারণে স্বার্থ দিয়া বলি’ (‘সুখ’)।
+   - (d) যতীন্দ্রমোহন বাগচী লিখেছেন ‘কাজলা দিদি’ (‘বাঁশবাগানের মাথার উপর চাঁদ উঠেছে ওই’)।
 
-   **Remember for the exam**
-   - Krishnachandra Majumdar's most quoted line: "চিরসুখী জন ভ্রমে কি কখন ব্যথিত বেদন বুঝিতে পারে".
-   - His works: 'সদ্ভাবশতক' (1861), 'রাবণবধ' (play), 'মোহভোগ', 'কৈবল্যতত্ত্ব'.
-   - 'সদ্ভাবশতক' follows the style of Persian poets (Hafiz, Sa'di).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - কৃষ্ণচন্দ্র মজুমদারের সবচেয়ে উদ্ধৃত পঙ্‌ক্তি: ‘চিরসুখী জন ভ্রমে কি কখন ব্যথিত বেদন বুঝিতে পারে’।
+   - তাঁর রচনা: ‘সদ্ভাবশতক’ (১৮৬১), ‘রাবণবধ’ (নাটক), ‘মোহভোগ’, ‘কৈবল্যতত্ত্ব’।
+   - ‘সদ্ভাবশতক’ অনুসরণ করেছে ফারসি কবিদের (হাফিজ, সাদি) রীতি।
 
    </blockquote>
    </details>
@@ -9972,19 +9972,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Ishwarchandra Vidyasagar.** He is called the father of Bengali prose because he was the first to give Bengali prose a clear, rhythmic and artistic form.
+   **সঠিক উত্তর: (a) ঈশ্বরচন্দ্র বিদ্যাসাগর।** তাঁকে বাংলা গদ্যের জনক বলা হয়, কারণ তিনিই প্রথম বাংলা গদ্যকে দিয়েছেন সুস্পষ্ট, ছন্দোময় ও শিল্পসম্মত রূপ।
 
-   *Prose* (গদ্য) is ordinary written language, as opposed to verse. Bengali prose existed before Vidyasagar, but it was dry and broken. He did two big things: he used punctuation marks (comma, semicolon and so on) properly for the first time, and he built smooth, balanced sentences. His 'বেতাল পঞ্চবিংশতি' (1847) is the first book where this new prose clearly appears. Rabindranath praised him as the first true artist of Bengali prose.
+   *গদ্য* মানে সাধারণ লেখ্য ভাষা, পদ্যের বিপরীত। বিদ্যাসাগরের আগেও বাংলা গদ্য ছিল, কিন্তু তা ছিল শুষ্ক ও খাপছাড়া। তিনি দুটি বড় কাজ করেন: প্রথমবারের মতো যথাযথভাবে ব্যবহার করেন যতিচিহ্ন (কমা, সেমিকোলন প্রভৃতি), আর গড়ে তোলেন সুষম, সুগঠিত বাক্য। তাঁর ‘বেতাল পঞ্চবিংশতি’ (১৮৪৭) হলো প্রথম গ্রন্থ, যেখানে এই নতুন গদ্য স্পষ্টভাবে ধরা পড়ে। রবীন্দ্রনাথ তাঁকে বাংলা গদ্যের প্রথম প্রকৃত শিল্পী বলে প্রশংসা করেছেন।
 
-   **Why the other options are wrong**
-   - (b) Bankimchandra Chattopadhyay is the first successful Bengali novelist ('দুর্গেশনন্দিনী', 1865) and is called *Sahitya Samrat*.
-   - (c) William Carey led the Bengali department of Fort William College and wrote early textbooks ('কথোপকথন', 'ইতিহাসমালা'), but his prose was not artistic.
-   - (d) Rabindranath Tagore enriched prose greatly but came much later.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) বঙ্কিমচন্দ্র চট্টোপাধ্যায় প্রথম সার্থক বাংলা ঔপন্যাসিক (‘দুর্গেশনন্দিনী’, ১৮৬৫) এবং তাঁকে বলা হয় *সাহিত্য সম্রাট*।
+   - (c) উইলিয়াম কেরি ফোর্ট উইলিয়াম কলেজের বাংলা বিভাগের নেতৃত্ব দেন এবং প্রাথমিক পাঠ্যবই লেখেন (‘কথোপকথন’, ‘ইতিহাসমালা’), তবে তাঁর গদ্য শিল্পসম্মত ছিল না।
+   - (d) রবীন্দ্রনাথ ঠাকুর গদ্যকে প্রভূত সমৃদ্ধ করেছেন, তবে তিনি এসেছেন অনেক পরে।
 
-   **Remember for the exam**
-   - Vidyasagar's works: 'বেতাল পঞ্চবিংশতি' (1847), 'শকুন্তলা' (1854), 'বর্ণপরিচয়' (1855), 'সীতার বনবাস' (1860), 'ভ্রান্তিবিলাস'.
-   - Introducer of *chalit* (colloquial) prose in literature: Pramatha Chaudhuri ('সবুজপত্র').
-   - First original Bengali prose book by a Bengali: 'রাজা প্রতাপাদিত্য চরিত্র' (Ramram Basu, 1801).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিদ্যাসাগরের রচনা: ‘বেতাল পঞ্চবিংশতি’ (১৮৪৭), ‘শকুন্তলা’ (১৮৫৪), ‘বর্ণপরিচয়’ (১৮৫৫), ‘সীতার বনবাস’ (১৮৬০), ‘ভ্রান্তিবিলাস’।
+   - সাহিত্যে *চলিত* গদ্যের প্রবর্তক: প্রমথ চৌধুরী (‘সবুজপত্র’)।
+   - বাঙালির লেখা প্রথম মৌলিক বাংলা গদ্যগ্রন্থ: ‘রাজা প্রতাপাদিত্য চরিত্র’ (রামরাম বসু, ১৮০১)।
 
    </blockquote>
    </details>
@@ -10001,28 +10001,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 1907 (১৯০৭).** Haraprasad Shastri found the manuscript of the 'চর্যাপদ' in 1907 in the Royal Library of Nepal.
+   **সঠিক উত্তর: (খ) ১৯০৭।** হরপ্রসাদ শাস্ত্রী ১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থাগারে ‘চর্যাপদ’-এর পুঁথি খুঁজে পান।
 
-   The 'চর্যাপদ' is the oldest known specimen of the Bengali language and literature. It is a collection of Buddhist mystic songs written by Buddhist *Siddhacharyas* (holy teachers) roughly between the 8th and 12th centuries. Haraprasad Shastri found it on his third trip to Nepal, and the Bangiya Sahitya Parishad published it in 1916 under the title 'হাজার বছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধ গান ও দোহা'.
+   ‘চর্যাপদ’ বাংলা ভাষা ও সাহিত্যের প্রাচীনতম জ্ঞাত নিদর্শন। এটি বৌদ্ধ মরমি গানের সংকলন, যা রচনা করেছেন বৌদ্ধ *সিদ্ধাচার্যরা* (সাধকগুরুরা), আনুমানিক অষ্টম থেকে দ্বাদশ শতকের মধ্যে। হরপ্রসাদ শাস্ত্রী নেপালে তৃতীয়বার গিয়ে এটি খুঁজে পান, আর বঙ্গীয় সাহিত্য পরিষদ ১৯১৬ সালে এটি প্রকাশ করে ‘হাজার বছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধ গান ও দোহা’ নামে।
 
-   **Why the other options are wrong**
-   - (a) 2007 is about a hundred years too late.
-   - (c) 1909 is not linked to the discovery.
-   - (d) 1916 is the year it was *published*, not discovered — a common trap.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ২০০৭ প্রায় একশ বছর পরের।
+   - (c) ১৯০৯ আবিষ্কারের সঙ্গে সম্পর্কিত নয়।
+   - (d) ১৯১৬ হলো *প্রকাশের* বছর, আবিষ্কারের নয় — এটি একটি প্রচলিত ফাঁদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Discovered by | Haraprasad Shastri |
-   | Year / place | 1907, Royal Library of Nepal |
-   | Published | 1916, Bangiya Sahitya Parishad |
-   | Songs found | 46½ (original had 51) |
-   | Poets | 24 (some sources say 23) |
-   | Most songs | Kahnapa (13) |
-   | First poet (traditional) | Luipa |
-   | Proved it Bengali | Suniti Kumar Chatterji (1926) |
-   | Language name | *Sandhyabhasha* |
+   | আবিষ্কারক | হরপ্রসাদ শাস্ত্রী |
+   | সাল / স্থান | ১৯০৭, নেপালের রাজগ্রন্থাগার |
+   | প্রকাশ | ১৯১৬, বঙ্গীয় সাহিত্য পরিষদ |
+   | প্রাপ্ত পদ | সাড়ে ৪৬টি (মূলে ছিল ৫১টি) |
+   | কবির সংখ্যা | ২৪ (কোনো কোনো সূত্রে ২৩) |
+   | সর্বাধিক পদ | কাহ্নপা (১৩টি) |
+   | প্রথম কবি (প্রচলিত মত) | লুইপা |
+   | বাংলা ভাষা প্রমাণ করেন | সুনীতিকুমার চট্টোপাধ্যায় (১৯২৬) |
+   | ভাষার নাম | *সন্ধ্যাভাষা* |
 
    </blockquote>
    </details>
@@ -10039,19 +10039,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 'কৃপার শাস্ত্রের অর্থভেদ'.** 'কৃপার শাস্ত্রের অর্থভেদ' was written by the Portuguese priest Manoel da Assumpção and printed in **1743 in Lisbon**, in Roman letters. It is taken as the first printed prose book in spoken (colloquial) Bengali.
+   **সঠিক উত্তর: (b) ‘কৃপার শাস্ত্রের অর্থভেদ’।** ‘কৃপার শাস্ত্রের অর্থভেদ’ লিখেছেন পর্তুগিজ পাদ্রি মানোএল দা আসসুম্পসাঁও, আর এটি মুদ্রিত হয় **১৭৪৩ সালে লিসবন থেকে**, রোমান হরফে। একে ধরা হয় কথ্য (চলিত) বাংলায় লেখা প্রথম মুদ্রিত গদ্যগ্রন্থ হিসেবে।
 
-   The book is a dialogue between a teacher (*guru*) and a pupil (*shishya*) that explains Catholic teaching. Because it was meant for ordinary village people near Bhawal (today's Gazipur), it uses the everyday speech of the area, not formal literary Bengali. That is why exams call it the earliest book of *spoken* Bengali. The Portuguese text sits on one page and the Bengali, written in the Latin alphabet, on the facing page.
+   বইটি গুরু ও শিষ্যের কথোপকথনের আকারে ক্যাথলিক ধর্মতত্ত্ব ব্যাখ্যা করে। যেহেতু এটি লেখা হয়েছিল ভাওয়াল (বর্তমান গাজীপুর) অঞ্চলের সাধারণ গ্রামবাসীদের জন্য, তাই এতে ব্যবহৃত হয়েছে সেই এলাকার দৈনন্দিন মুখের ভাষা, আনুষ্ঠানিক সাহিত্যিক বাংলা নয়। এ কারণেই পরীক্ষায় একে বলা হয় *কথ্য* বাংলার প্রাচীনতম গ্রন্থ। এক পৃষ্ঠায় পর্তুগিজ লেখা, আর তার মুখোমুখি পৃষ্ঠায় ল্যাটিন বর্ণমালায় লেখা বাংলা।
 
-   **Why the other options are wrong**
-   - (a) 'প্রভু যিশুর বাণী' is not a recorded early Bengali book of this kind.
-   - (c) 'ফুলমণি ও করুণার বিবরণ' (1852) by Hannah Catherine Mullens is a much later work, often called an early novel-like story.
-   - (d) This title is not an early spoken-Bengali book.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ‘প্রভু যিশুর বাণী’ এ ধরনের কোনো প্রাথমিক বাংলা গ্রন্থ হিসেবে নথিভুক্ত নয়।
+   - (c) হানা ক্যাথরিন ম্যুলেন্সের ‘ফুলমণি ও করুণার বিবরণ’ (১৮৫২) অনেক পরের রচনা, যাকে প্রায়ই উপন্যাসধর্মী প্রাথমিক কাহিনি বলা হয়।
+   - (d) এই শিরোনামটি প্রাথমিক কথ্য-বাংলার গ্রন্থ নয়।
 
-   **Remember for the exam**
-   - Manoel da Assumpção also compiled the first Bengali grammar and dictionary, *Vocabulario em idioma Bengalla e Portuguez* (1743, Lisbon).
-   - 'ব্রাহ্মণ-রোমান-ক্যাথলিক সংবাদ' by Dom Antonio is another early Bengali prose dialogue.
-   - First Bengali book printed in Bengali letters: Halhed's grammar (1778, Hooghly), types cut by Panchanan Karmakar.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মানোএল দা আসসুম্পসাঁও প্রথম বাংলা ব্যাকরণ ও অভিধানও সংকলন করেন, *Vocabulario em idioma Bengalla e Portuguez* (১৭৪৩, লিসবন)।
+   - দোম আন্তোনিওর ‘ব্রাহ্মণ-রোমান-ক্যাথলিক সংবাদ’ আরেকটি প্রাথমিক বাংলা গদ্য-সংলাপ।
+   - বাংলা হরফে মুদ্রিত প্রথম বাংলা বই: হ্যালহেডের ব্যাকরণ (১৭৭৮, হুগলি), হরফ কেটেছিলেন পঞ্চানন কর্মকার।
 
    </blockquote>
    </details>
@@ -10068,20 +10068,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 'বন্দী শিবির থেকে'.** It is Shamsur Rahman's poetry collection (1972) written during the Liberation War of 1971.
+   **সঠিক উত্তর: (b) ‘বন্দী শিবির থেকে’।** এটি শামসুর রাহমানের কাব্যগ্রন্থ (১৯৭২), যা রচিত হয়েছে ১৯৭১ সালের মুক্তিযুদ্ধের সময়।
 
-   A *kabyagrantha* is a book of poems. Shamsur Rahman wrote most of these poems while Dhaka was under Pakistani army control in 1971. Because it was dangerous to publish under his own name, he used the pen name 'মজলুম আদিব' ("a persecuted writer"). The book holds his famous freedom poems 'স্বাধীনতা তুমি' and 'তোমাকে পাওয়ার জন্য, হে স্বাধীনতা', and it is dedicated to the martyrs of 1971.
+   *কাব্যগ্রন্থ* মানে কবিতার বই। শামসুর রাহমান এই কবিতাগুলোর বেশির ভাগই লেখেন ১৯৭১ সালে, যখন ঢাকা পাকিস্তানি সেনাবাহিনীর নিয়ন্ত্রণে। নিজের নামে প্রকাশ করা বিপজ্জনক ছিল বলে তিনি ব্যবহার করেন ছদ্মনাম ‘মজলুম আদিব’ (‘নির্যাতিত লেখক’)। গ্রন্থটিতে আছে তাঁর বিখ্যাত স্বাধীনতার কবিতা ‘স্বাধীনতা তুমি’ ও ‘তোমাকে পাওয়ার জন্য, হে স্বাধীনতা’, আর এটি উৎসর্গ করা হয়েছে ১৯৭১-এর শহীদদের।
 
-   **Why the other options are wrong**
-   - (a) 'নেকড়ে অরণ্য' (1973) by Shawkat Osman is about 1971, but it is a novel, not a poetry book.
-   - (c) 'নিষিদ্ধ লোবান' by Syed Shamsul Haq is a Liberation War novel (the film 'গেরিলা' is based on it), not poetry.
-   - (d) 'প্রিয়তমা প্রিয়তম' is not a known Liberation War poetry collection.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) শওকত ওসমানের ‘নেকড়ে অরণ্য’ (১৯৭৩) ১৯৭১ নিয়ে লেখা, তবে এটি উপন্যাস, কাব্যগ্রন্থ নয়।
+   - (c) সৈয়দ শামসুল হকের ‘নিষিদ্ধ লোবান’ মুক্তিযুদ্ধভিত্তিক উপন্যাস (এর ভিত্তিতেই নির্মিত ‘গেরিলা’ চলচ্চিত্র), কবিতা নয়।
+   - (d) ‘প্রিয়তমা প্রিয়তম’ পরিচিত কোনো মুক্তিযুদ্ধভিত্তিক কাব্যগ্রন্থ নয়।
 
-   **Remember for the exam**
-   - Shamsur Rahman's first book: 'প্রথম গান, দ্বিতীয় মৃত্যুর আগে' (1960).
-   - Other books: 'রৌদ্র করোটিতে' (1963), 'বিধ্বস্ত নিলীমা' (1967), 'নিজ বাসভূমে' (1970), 'উদ্ভট উটের পিঠে চলছে স্বদেশ' (1982).
-   - His poem 'আসাদের শার্ট' is about the 1969 mass uprising.
-   - Pen name in 1971: 'মজলুম আদিব'.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - শামসুর রাহমানের প্রথম গ্রন্থ: ‘প্রথম গান, দ্বিতীয় মৃত্যুর আগে’ (১৯৬০)।
+   - অন্যান্য গ্রন্থ: ‘রৌদ্র করোটিতে’ (১৯৬৩), ‘বিধ্বস্ত নিলীমা’ (১৯৬৭), ‘নিজ বাসভূমে’ (১৯৭০), ‘উদ্ভট উটের পিঠে চলছে স্বদেশ’ (১৯৮২)।
+   - তাঁর ‘আসাদের শার্ট’ কবিতাটি ১৯৬৯-এর গণঅভ্যুত্থান নিয়ে লেখা।
+   - ১৯৭১ সালে ব্যবহৃত ছদ্মনাম: ‘মজলুম আদিব’।
 
    </blockquote>
    </details>
