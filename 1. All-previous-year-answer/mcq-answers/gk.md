@@ -12707,27 +12707,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Hygrometer.** A **hygrometer** is the instrument that measures the **humidity** (amount of water vapour) in the air.
+   **সঠিক উত্তর: (ঘ) হাইগ্রোমিটার।** **হাইগ্রোমিটার** হলো সেই যন্ত্র, যা বাতাসের **আর্দ্রতা** (জলীয় বাষ্পের পরিমাণ) মাপে।
 
-   *Humidity* tells us how moist the air is. A common type is the wet-and-dry bulb hygrometer: one thermometer bulb is wrapped in wet cloth. Water evaporates from it and cools it, and the drier the air, the more it cools. Comparing the two readings gives the relative humidity. Weather offices use hygrometers in forecasting.
+   *আর্দ্রতা* আমাদের জানায় বাতাস কতটা ভেজা। প্রচলিত একটি ধরন হলো শুষ্ক ও সিক্ত বাল্ব হাইগ্রোমিটার: একটি থার্মোমিটারের বাল্ব ভেজা কাপড়ে মোড়ানো থাকে। সেখান থেকে পানি বাষ্পীভূত হয়ে বাল্বটিকে ঠান্ডা করে, আর বাতাস যত শুষ্ক, ঠান্ডা হয় তত বেশি। দুটি পাঠের তুলনা থেকেই আপেক্ষিক আর্দ্রতা পাওয়া যায়। আবহাওয়া দপ্তর পূর্বাভাস তৈরিতে হাইগ্রোমিটার ব্যবহার করে।
 
-   **Why the other options are wrong:**
-   - (ক) Micrometer: measures very small lengths, such as the diameter of a wire.
-   - (খ) Generator: produces electricity; it is not a measuring instrument.
-   - (গ) "Humidity-meter": not the standard scientific name; the correct name is hygrometer.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) মাইক্রোমিটার: খুব ছোট দৈর্ঘ্য মাপে, যেমন তারের ব্যাস।
+   - (খ) জেনারেটর: বিদ্যুৎ উৎপাদন করে; এটি কোনো মাপার যন্ত্র নয়।
+   - (গ) “হিউমিডিটি-মিটার”: এটি প্রমিত বৈজ্ঞানিক নাম নয়; সঠিক নাম হাইগ্রোমিটার।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Instrument | Measures |
+   | যন্ত্র | যা মাপে |
    |---|---|
-   | Hygrometer | humidity of air |
-   | Barometer | air pressure |
-   | Anemometer | wind speed |
-   | Rain gauge | rainfall |
-   | Seismograph | earthquakes |
-   | Lactometer | purity of milk |
-   | Hydrometer | specific gravity (density) of liquids |
-   | Odometer | distance travelled by a vehicle |
+   | হাইগ্রোমিটার | বাতাসের আর্দ্রতা |
+   | ব্যারোমিটার | বায়ুচাপ |
+   | অ্যানিমোমিটার | বাতাসের গতিবেগ |
+   | রেইন গেজ | বৃষ্টিপাত |
+   | সিসমোগ্রাফ | ভূমিকম্প |
+   | ল্যাকটোমিটার | দুধের বিশুদ্ধতা |
+   | হাইড্রোমিটার | তরলের আপেক্ষিক গুরুত্ব (ঘনত্ব) |
+   | ওডোমিটার | যানবাহনের অতিক্রান্ত দূরত্ব |
 
    </blockquote>
    </details>
@@ -12744,23 +12744,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) raindrops.** A rainbow forms when sunlight passes through **raindrops** (water droplets) floating in the air. Each drop acts like a small prism.
+   **সঠিক উত্তর: (খ) বৃষ্টির ফোঁটা।** বাতাসে ভাসমান **বৃষ্টির ফোঁটার** (পানির কণার) মধ্য দিয়ে সূর্যালোক গেলে রংধনু তৈরি হয়। প্রতিটি ফোঁটা ছোট একটি প্রিজমের মতো কাজ করে।
 
-   When white sunlight enters a raindrop, it bends (*refraction*). Different colours bend by different amounts, so the white light splits into its colours; this splitting is called *dispersion*. The light then reflects off the back of the drop and bends again as it leaves. Red light comes out at about 42° and violet at about 40° from the line opposite the Sun, so we see coloured arcs. That is why a rainbow appears with the Sun **behind** you and rain **in front** of you.
+   সাদা সূর্যালোক বৃষ্টির ফোঁটায় ঢুকলে তা বেঁকে যায় (*প্রতিসরণ*)। ভিন্ন ভিন্ন রং ভিন্ন পরিমাণে বাঁকে, তাই সাদা আলো তার রংগুলোতে ভাগ হয়ে যায়; এই ভাগ হওয়াকে বলে *বিচ্ছুরণ*। এরপর আলো ফোঁটার পেছনের দেয়াল থেকে প্রতিফলিত হয় এবং বেরোনোর সময় আবার বাঁকে। সূর্যের বিপরীত রেখা থেকে লাল আলো বেরোয় প্রায় ৪২° কোণে আর বেগুনি প্রায় ৪০° কোণে, তাই আমরা রঙিন বৃত্তচাপ দেখি। এ কারণেই রংধনু দেখা যায় যখন সূর্য থাকে আপনার **পেছনে** আর বৃষ্টি **সামনে**।
 
-   ![Diagram of a single raindrop: a white sunlight ray enters, bends, reflects once off the back of the drop and leaves split into rainbow colours at about 42 degrees](images/gk-rainbow-light-path-in-raindrop.png)
-   *Figure: Refraction, dispersion and internal reflection of sunlight inside one raindrop. Source: Wikimedia Commons.*
+   ![একটি বৃষ্টির ফোঁটার চিত্র: সাদা সূর্যরশ্মি ঢুকছে, বাঁকছে, ফোঁটার পেছন থেকে একবার প্রতিফলিত হচ্ছে এবং প্রায় ৪২ ডিগ্রি কোণে রংধনুর রঙে ভাগ হয়ে বেরোচ্ছে](images/gk-rainbow-light-path-in-raindrop.png)
+   *চিত্র: একটি বৃষ্টির ফোঁটার ভেতরে সূর্যালোকের প্রতিসরণ, বিচ্ছুরণ ও অভ্যন্তরীণ প্রতিফলন। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   **Why the other options are wrong:**
-   - (ক) Dust particles: scatter light and cause haze or red sunsets, not rainbows.
-   - (গ) Air layers: cause mirages, not rainbows.
-   - (ঘ) Ultraviolet rays: invisible to the eye; a rainbow is made of visible light.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ধূলিকণা: আলো বিক্ষিপ্ত করে কুয়াশাচ্ছন্ন ভাব বা লাল সূর্যাস্ত ঘটায়, রংধনু নয়।
+   - (গ) বায়ুস্তর: মরীচিকা ঘটায়, রংধনু নয়।
+   - (ঘ) অতিবেগুনি রশ্মি: চোখে অদৃশ্য; রংধনু তৈরি হয় দৃশ্যমান আলোয়।
 
-   **Remember for the exam:**
-   - Rainbow = refraction + dispersion + internal reflection inside water drops.
-   - Primary bow: **red on the outside, violet on the inside** (seven colours, VIBGYOR).
-   - A secondary rainbow comes from two reflections; its colours are reversed.
-   - Blue sky: scattering of light by air molecules.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - রংধনু = পানির ফোঁটার ভেতরে প্রতিসরণ + বিচ্ছুরণ + অভ্যন্তরীণ প্রতিফলন।
+   - প্রাথমিক রংধনু: **বাইরে লাল, ভেতরে বেগুনি** (সাতটি রং, বেনীআসহকলা)।
+   - দ্বিতীয় রংধনু তৈরি হয় দুবার প্রতিফলনে; এর রঙের ক্রম উল্টো।
+   - আকাশ নীল দেখায়: বায়ুর অণু দ্বারা আলোর বিক্ষেপণের কারণে।
 
    </blockquote>
    </details>
@@ -12777,27 +12777,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Iron.** Iron (Fe) is an **element** (a basic substance), because it is made of only one kind of atom and cannot be broken into simpler substances by chemical means.
+   **সঠিক উত্তর: (ক) লোহা।** লোহা (Fe) একটি **মৌল** (মৌলিক পদার্থ), কারণ এটি কেবল একধরনের পরমাণু দিয়েই গঠিত এবং রাসায়নিক উপায়ে একে আরও সরল পদার্থে ভাঙা যায় না।
 
-   An *element* contains only one type of atom. A *compound* is two or more elements joined chemically in a fixed ratio, and it has new properties. An *alloy* is a mixture of a metal with other elements, made by melting them together.
+   *মৌল*-এ থাকে কেবল একধরনের পরমাণু। *যৌগ* হলো দুই বা ততোধিক মৌলের নির্দিষ্ট অনুপাতে রাসায়নিক সংযোগ, আর এর ধর্ম হয় নতুন। *সংকর ধাতু* হলো কোনো ধাতুর সঙ্গে অন্য মৌলের মিশ্রণ, যা গলিয়ে একসঙ্গে মেশানো হয়।
 
-   **Why the other options are wrong:**
-   - (খ) Bronze: an alloy of copper and tin.
-   - (গ) Water (H₂O): a compound of hydrogen and oxygen.
-   - (ঘ) Steel: an alloy of iron with a small amount of carbon.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ব্রোঞ্জ: তামা ও টিনের সংকর ধাতু।
+   - (গ) পানি (H₂O): হাইড্রোজেন ও অক্সিজেনের যৌগ।
+   - (ঘ) ইস্পাত: লোহার সঙ্গে অল্প পরিমাণ কার্বনের সংকর ধাতু।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Alloy | Main components |
+   | সংকর ধাতু | প্রধান উপাদান |
    |---|---|
-   | Bronze | copper + tin |
-   | Brass | copper + zinc |
-   | Steel | iron + carbon |
-   | Stainless steel | iron + chromium + nickel (+ carbon) |
-   | Solder | tin + lead |
-   | Bell metal | copper + tin |
+   | ব্রোঞ্জ | তামা + টিন |
+   | পিতল | তামা + দস্তা |
+   | ইস্পাত | লোহা + কার্বন |
+   | স্টেইনলেস স্টিল | লোহা + ক্রোমিয়াম + নিকেল (+ কার্বন) |
+   | ঝালাই ধাতু (সোল্ডার) | টিন + সিসা |
+   | কাঁসা | তামা + টিন |
 
-   - Number of known elements: **118**; most abundant element in Earth's crust: oxygen; most abundant metal in the crust: aluminium.
+   - জানা মৌলের সংখ্যা: **১১৮**; ভূত্বকে সর্বাধিক প্রাচুর্যময় মৌল: অক্সিজেন; ভূত্বকে সর্বাধিক প্রাচুর্যময় ধাতু: অ্যালুমিনিয়াম।
 
    </blockquote>
    </details>
@@ -12814,24 +12814,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Cobalt.** Cobalt is a **ferromagnetic** (strongly magnetic) substance: a magnet attracts it strongly and it can itself be made into a magnet.
+   **সঠিক উত্তর: (খ) কোবাল্ট।** কোবাল্ট একটি **ফেরোম্যাগনেটিক** (তীব্র চৌম্বক) পদার্থ: চুম্বক একে প্রবলভাবে আকর্ষণ করে এবং একে নিজেকেও চুম্বকে পরিণত করা যায়।
 
-   Materials are grouped by how they react to a magnet. *Ferromagnetic* materials are strongly attracted; at room temperature the main ones are **iron, cobalt and nickel** (gadolinium is another). *Paramagnetic* materials are only weakly attracted (aluminium, platinum). *Diamagnetic* materials are weakly pushed away by a magnet (bismuth, mercury, antimony, copper, water).
+   চুম্বকের প্রতি আচরণ অনুযায়ী পদার্থগুলোকে ভাগ করা হয়। *ফেরোম্যাগনেটিক* পদার্থ প্রবলভাবে আকৃষ্ট হয়; কক্ষ তাপমাত্রায় প্রধান পদার্থগুলো হলো **লোহা, কোবাল্ট ও নিকেল** (গ্যাডোলিনিয়ামও একটি)। *প্যারাম্যাগনেটিক* পদার্থ কেবল দুর্বলভাবে আকৃষ্ট হয় (অ্যালুমিনিয়াম, প্ল্যাটিনাম)। *ডায়াম্যাগনেটিক* পদার্থ চুম্বক দ্বারা দুর্বলভাবে বিকর্ষিত হয় (বিসমাথ, পারদ, অ্যান্টিমনি, তামা, পানি)।
 
-   **Why the other options are wrong:**
-   - (ক) Mercury: diamagnetic, weakly repelled.
-   - (গ) Bismuth: the strongest diamagnetic element, weakly repelled.
-   - (ঘ) Antimony: diamagnetic.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) পারদ: ডায়াম্যাগনেটিক, দুর্বলভাবে বিকর্ষিত।
+   - (গ) বিসমাথ: সবচেয়ে প্রবল ডায়াম্যাগনেটিক মৌল, দুর্বলভাবে বিকর্ষিত।
+   - (ঘ) অ্যান্টিমনি: ডায়াম্যাগনেটিক।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Type | Behaviour near a magnet | Examples |
+   | ধরন | চুম্বকের কাছে আচরণ | উদাহরণ |
    |---|---|---|
-   | Ferromagnetic | strongly attracted | iron, cobalt, nickel |
-   | Paramagnetic | weakly attracted | aluminium, platinum, oxygen |
-   | Diamagnetic | weakly repelled | bismuth, mercury, copper, water |
+   | ফেরোম্যাগনেটিক | প্রবলভাবে আকৃষ্ট | লোহা, কোবাল্ট, নিকেল |
+   | প্যারাম্যাগনেটিক | দুর্বলভাবে আকৃষ্ট | অ্যালুমিনিয়াম, প্ল্যাটিনাম, অক্সিজেন |
+   | ডায়াম্যাগনেটিক | দুর্বলভাবে বিকর্ষিত | বিসমাথ, পারদ, তামা, পানি |
 
-   - Permanent magnets are often made of **alnico** (aluminium + nickel + cobalt) or steel; soft iron is used for temporary electromagnets.
+   - স্থায়ী চুম্বক প্রায়ই তৈরি হয় **অ্যালনিকো** (অ্যালুমিনিয়াম + নিকেল + কোবাল্ট) বা ইস্পাত দিয়ে; অস্থায়ী তড়িৎচুম্বকে ব্যবহৃত হয় নরম লোহা।
 
    </blockquote>
    </details>
@@ -12848,20 +12848,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) rainy season.** By the standard textbook rule, sound travels faster in **moist air** than in dry air, and air is most humid in the rainy season, so this is the answer exam keys give.
+   **সঠিক উত্তর: (গ) বর্ষাকাল।** প্রমিত পাঠ্যবইয়ের নিয়ম অনুযায়ী শব্দ শুষ্ক বাতাসের চেয়ে **আর্দ্র বাতাসে** দ্রুত চলে, আর বাতাস সবচেয়ে আর্দ্র থাকে বর্ষাকালে; তাই পরীক্ষার উত্তরপত্রে এটিই দেওয়া হয়।
 
-   Water vapour is lighter than dry air (molecular mass 18 vs about 29). When there is more vapour, the air becomes less dense, and sound moves faster through a less dense gas at the same pressure. In real life the effect is small: fully humid air carries sound only about 0.35% faster than dry air, while temperature matters more (sound speed rises by about 0.6 m/s for every 1 °C). Exam questions on this topic, however, test the humidity rule.
+   জলীয় বাষ্প শুষ্ক বাতাসের চেয়ে হালকা (আণবিক ভর ১৮ বনাম প্রায় ২৯)। বাষ্প বেশি থাকলে বাতাস কম ঘন হয়, আর একই চাপে কম ঘন গ্যাসে শব্দ দ্রুত চলে। বাস্তবে প্রভাবটি সামান্য: পূর্ণ আর্দ্র বাতাস শুষ্ক বাতাসের তুলনায় শব্দ বহন করে মাত্র ০.৩৫% দ্রুত, যেখানে তাপমাত্রার প্রভাব অনেক বেশি (প্রতি ১ °সে বৃদ্ধিতে শব্দের বেগ প্রায় ০.৬ মি/সে বাড়ে)। তবে এই বিষয়ের পরীক্ষার প্রশ্নগুলো আর্দ্রতার নিয়মটিই যাচাই করে।
 
-   **Why the other options are wrong:**
-   - (ক) Winter: air is cold and dry, so sound is slowest.
-   - (খ) Summer: warm, but usually drier than the rainy season in the textbook comparison.
-   - (ঘ) Spring: neither the most humid nor the hottest.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) শীতকাল: বাতাস ঠান্ডা ও শুষ্ক, তাই শব্দের বেগ সবচেয়ে কম।
+   - (খ) গ্রীষ্মকাল: উষ্ণ, তবে পাঠ্যবইয়ের তুলনায় সাধারণত বর্ষাকালের চেয়ে শুষ্ক।
+   - (ঘ) বসন্তকাল: সবচেয়ে আর্দ্রও নয়, সবচেয়ে উষ্ণও নয়।
 
-   **Remember for the exam:**
-   - Speed of sound: solid > liquid > gas (steel ≈ 5000 m/s, water ≈ 1500 m/s, air ≈ 332 m/s at 0 °C).
-   - Sound speed **increases** with temperature and humidity.
-   - Change of **pressure alone** (at constant temperature) does not change the speed of sound in a gas.
-   - Sound cannot travel in a vacuum.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - শব্দের বেগ: কঠিন > তরল > গ্যাস (ইস্পাতে ≈ ৫০০০ মি/সে, পানিতে ≈ ১৫০০ মি/সে, বাতাসে ০ °সে-তে ≈ ৩৩২ মি/সে)।
+   - তাপমাত্রা ও আর্দ্রতা বাড়লে শব্দের বেগ **বাড়ে**।
+   - কেবল **চাপের পরিবর্তনে** (তাপমাত্রা স্থির থাকলে) গ্যাসে শব্দের বেগ বদলায় না।
+   - শূন্য মাধ্যমে শব্দ চলতে পারে না।
 
    </blockquote>
    </details>
@@ -12878,23 +12878,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Blood.** Thalassaemia is an **inherited blood disorder** in which the body cannot make enough normal **haemoglobin**, the oxygen-carrying protein in red blood cells.
+   **সঠিক উত্তর: (a) রক্ত।** থ্যালাসেমিয়া একটি **বংশগত রক্তরোগ**, যেখানে শরীর পর্যাপ্ত স্বাভাবিক **হিমোগ্লোবিন** তৈরি করতে পারে না— হিমোগ্লোবিন হলো লোহিত রক্তকণিকার সেই প্রোটিন, যা অক্সিজেন বহন করে।
 
-   *Inherited* (hereditary) means it passes from parents to children through genes. Haemoglobin is made of protein chains called alpha and beta chains. A faulty gene for one of these chains causes alpha- or beta-thalassaemia. Red blood cells then become small and break down early, causing *anaemia* (too little haemoglobin). Patients with the severe type (beta-thalassaemia major) need regular blood transfusions. A person with only one faulty gene is a *carrier*: usually healthy, but can pass the gene on.
+   *বংশগত* মানে জিনের মাধ্যমে বাবা-মায়ের কাছ থেকে সন্তানের কাছে যায়। হিমোগ্লোবিন গঠিত হয় আলফা ও বিটা চেইন নামের প্রোটিন শৃঙ্খল দিয়ে। এর কোনো একটি চেইনের জিনে ত্রুটি থাকলে আলফা- বা বিটা-থ্যালাসেমিয়া হয়। তখন লোহিত রক্তকণিকা ছোট হয়ে যায় ও আগেভাগে ভেঙে পড়ে, ফলে হয় *রক্তস্বল্পতা* (হিমোগ্লোবিন খুব কম)। তীব্র ধরনের (বিটা-থ্যালাসেমিয়া মেজর) রোগীদের নিয়মিত রক্ত সঞ্চালন লাগে। যাঁর কেবল একটি ত্রুটিপূর্ণ জিন আছে, তিনি *বাহক*: সাধারণত সুস্থ, তবে জিনটি পরবর্তী প্রজন্মে পাঠাতে পারেন।
 
-   **Why the other options are wrong:**
-   - (b) Heart, (c) Kidney, (d) Liver: these organs can be harmed later (for example by iron overload from many transfusions), but the disease itself is a disorder of the blood.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) হৃৎপিণ্ড, (c) বৃক্ক, (d) যকৃৎ: এই অঙ্গগুলো পরে ক্ষতিগ্রস্ত হতে পারে (যেমন বহুবার রক্ত সঞ্চালনের কারণে আয়রন জমে গিয়ে), তবে রোগটি নিজে রক্তেরই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Hereditary blood disease | Problem |
+   | বংশগত রক্তরোগ | সমস্যা |
    |---|---|
-   | Thalassaemia | too little normal haemoglobin |
-   | Haemophilia | blood does not clot ("bleeder's disease") |
-   | Sickle-cell anaemia | red cells take a sickle shape |
+   | থ্যালাসেমিয়া | স্বাভাবিক হিমোগ্লোবিন খুব কম |
+   | হিমোফিলিয়া | রক্ত জমাট বাঁধে না (“ব্লিডারস ডিজিজ”) |
+   | সিকল-সেল অ্যানিমিয়া | লোহিত কণিকা কাস্তের আকার নেয় |
 
-   - World Thalassaemia Day: **8 May**.
-   - If both parents are carriers, each child has a 25% chance of thalassaemia major.
+   - বিশ্ব থ্যালাসেমিয়া দিবস: **৮ মে**।
+   - বাবা-মা দুজনই বাহক হলে প্রতিটি সন্তানের থ্যালাসেমিয়া মেজর হওয়ার আশঙ্কা ২৫%।
 
    </blockquote>
    </details>
