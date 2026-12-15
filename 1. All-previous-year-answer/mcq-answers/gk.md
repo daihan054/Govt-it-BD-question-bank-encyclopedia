@@ -5234,22 +5234,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: First (1st) in South Asia.** In the WEF Global Gender Gap Report 2021 (the latest report at the time of this October 2021 exam), Bangladesh ranked 65th out of 156 countries and was the top-ranked country in South Asia.
+   **সঠিক উত্তর: দক্ষিণ এশিয়ায় প্রথম (১ম)।** ডব্লিউইএফের গ্লোবাল জেন্ডার গ্যাপ রিপোর্ট ২০২১-এ (২০২১ সালের অক্টোবরের এই পরীক্ষার সময়কার সর্বশেষ প্রতিবেদন) ১৫৬টি দেশের মধ্যে বাংলাদেশের অবস্থান ছিল ৬৫তম, আর দক্ষিণ এশিয়ায় শীর্ষে।
 
-   The *Global Gender Gap Report* is published every year by the World Economic Forum (WEF), starting in 2006. It measures how far each country has closed the gap between women and men. It uses four sub-indexes: economic participation and opportunity, educational attainment, health and survival, and political empowerment. A higher rank means a smaller gap. In 2021 Bangladesh fell 15 places to 65th, but it still led South Asia for the seventh time in a row. Its strongest area was political empowerment, where it ranked 7th in the world.
+   *গ্লোবাল জেন্ডার গ্যাপ রিপোর্ট* প্রকাশ করে ওয়ার্ল্ড ইকোনমিক ফোরাম (ডব্লিউইএফ), ২০০৬ সাল থেকে প্রতি বছর। এটি মাপে, কোন দেশ নারী ও পুরুষের মধ্যকার ব্যবধান কতটা কমিয়ে এনেছে। এতে চারটি উপসূচক ব্যবহৃত হয়: অর্থনৈতিক অংশগ্রহণ ও সুযোগ, শিক্ষার অর্জন, স্বাস্থ্য ও টিকে থাকা, এবং রাজনৈতিক ক্ষমতায়ন। অবস্থান যত উপরে, ব্যবধান তত কম। ২০২১ সালে বাংলাদেশ ১৫ ধাপ নেমে ৬৫তম হয়, তবু টানা সপ্তমবারের মতো দক্ষিণ এশিয়ায় শীর্ষে থাকে। সবচেয়ে শক্তিশালী ক্ষেত্র ছিল রাজনৈতিক ক্ষমতায়ন, যেখানে অবস্থান ছিল বিশ্বে ৭ম।
 
-   **Remember for the exam (2021 report)**
+   **পরীক্ষার জন্য মনে রাখুন (২০২১ সালের প্রতিবেদন)**
 
-   | Item | Result |
+   | বিষয় | ফল |
    |---|---|
-   | Bangladesh overall | 65th of 156 |
-   | Bangladesh in South Asia | 1st (7th time in a row) |
-   | Bangladesh in political empowerment | 7th |
-   | World's top country | Iceland |
-   | Published by | World Economic Forum (WEF) |
+   | বাংলাদেশের সার্বিক অবস্থান | ১৫৬-এর মধ্যে ৬৫তম |
+   | দক্ষিণ এশিয়ায় বাংলাদেশ | ১ম (টানা ৭মবার) |
+   | রাজনৈতিক ক্ষমতায়নে বাংলাদেশ | ৭ম |
+   | বিশ্বের শীর্ষ দেশ | আইসল্যান্ড |
+   | প্রকাশক | ওয়ার্ল্ড ইকোনমিক ফোরাম (ডব্লিউইএফ) |
 
-   - The four sub-indexes: economic participation, education, health and survival, political empowerment.
-   - Rankings change each year, so always check which year's report the question means.
+   - চারটি উপসূচক: অর্থনৈতিক অংশগ্রহণ, শিক্ষা, স্বাস্থ্য ও টিকে থাকা, রাজনৈতিক ক্ষমতায়ন।
+   - অবস্থান প্রতি বছর বদলায়, তাই প্রশ্নে কোন বছরের প্রতিবেদন বোঝানো হয়েছে তা দেখে নিতে হবে।
 
    </blockquote>
    </details>
@@ -5266,24 +5266,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 7 March 1973.** The first general election to the Jatiya Sangsad (national parliament) of independent Bangladesh was held on 7 March 1973.
+   **সঠিক উত্তর: (c) ৭ মার্চ ১৯৭৩।** স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম সাধারণ নির্বাচন অনুষ্ঠিত হয় ১৯৭৩ সালের ৭ মার্চ।
 
-   A *general election* is a national vote in which citizens choose members of parliament. After the new constitution came into force on 16 December 1972, the first parliamentary election was held on 7 March 1973 for 300 directly elected seats. The Awami League, led by Bangabandhu Sheikh Mujibur Rahman, won 293 of the 300 seats, including 11 seats won unopposed. The first session of this parliament met on 7 April 1973.
+   *সাধারণ নির্বাচন* হলো সেই জাতীয় ভোট, যেখানে নাগরিকরা সংসদ সদস্য বেছে নেন। ১৯৭২ সালের ১৬ ডিসেম্বর নতুন সংবিধান কার্যকর হওয়ার পর ৩০০টি সরাসরি নির্বাচিত আসনের জন্য প্রথম সংসদ নির্বাচন হয় ১৯৭৩ সালের ৭ মার্চ। বঙ্গবন্ধু শেখ মুজিবুর রহমানের নেতৃত্বাধীন আওয়ামী লীগ ৩০০ আসনের মধ্যে ২৯৩টিতে জয়ী হয়, যার মধ্যে ১১টি আসনে বিনা প্রতিদ্বন্দ্বিতায়। এই সংসদের প্রথম অধিবেশন বসে ১৯৭৩ সালের ৭ এপ্রিল।
 
-   **Why the other options are wrong**
-   - (a) 7 February 1973 and (b) 7 January 1973 — no national election was held on these dates.
-   - (d) 7 April 1973 — the date of the first sitting of the first parliament, not the election.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ৭ ফেব্রুয়ারি ১৯৭৩ ও (b) ৭ জানুয়ারি ১৯৭৩ — এসব তারিখে কোনো জাতীয় নির্বাচন হয়নি।
+   - (d) ৭ এপ্রিল ১৯৭৩ — এটি প্রথম সংসদের প্রথম বৈঠকের তারিখ, নির্বাচনের নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Value |
+   | বিষয় | তথ্য |
    |---|---|
-   | First parliamentary election | 7 March 1973 |
-   | Seats contested | 300 (directly elected) |
-   | Awami League won | 293 seats |
-   | First session of parliament | 7 April 1973 |
-   | First Speaker of the Jatiya Sangsad | Mohammad Mohammadullah |
-   | First Chief Election Commissioner | Justice Md. Idris |
+   | প্রথম সংসদ নির্বাচন | ৭ মার্চ ১৯৭৩ |
+   | প্রতিদ্বন্দ্বিতাকৃত আসন | ৩০০ (সরাসরি নির্বাচিত) |
+   | আওয়ামী লীগের প্রাপ্ত আসন | ২৯৩ |
+   | সংসদের প্রথম অধিবেশন | ৭ এপ্রিল ১৯৭৩ |
+   | জাতীয় সংসদের প্রথম স্পিকার | মোহাম্মদ মোহাম্মদউল্লাহ |
+   | প্রথম প্রধান নির্বাচন কমিশনার | বিচারপতি মোহাম্মদ ইদ্রিস |
 
    </blockquote>
    </details>
@@ -5300,24 +5300,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1966.** Sheikh Mujibur Rahman placed the Six-Point demand at a conference of opposition parties in Lahore in February 1966.
+   **সঠিক উত্তর: (a) ১৯৬৬।** শেখ মুজিবুর রহমান ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে বিরোধী দলগুলোর এক সম্মেলনে ছয় দফা দাবি উত্থাপন করেন।
 
-   The *Six-Point Programme* (Chhoy Dofa) was a list of six demands for *regional autonomy*, meaning self-rule for East Pakistan inside a federal Pakistan. It asked for a federal government elected by adult vote, a central government limited to defence and foreign affairs, separate currency or measures to stop capital flight, provincial power over taxes, separate foreign-exchange accounts, and a militia for East Pakistan. Mujib presented it in Lahore on 5 February 1966, and it was later adopted by the Awami League. It is called the "Magna Carta" or charter of freedom of the Bengalis, because it led directly to the liberation movement.
+   *ছয় দফা কর্মসূচি* ছিল *আঞ্চলিক স্বায়ত্তশাসনের*, অর্থাৎ যুক্তরাষ্ট্রীয় পাকিস্তানের ভেতরে পূর্ব পাকিস্তানের স্বশাসনের ছয়টি দাবি। এতে চাওয়া হয়েছিল প্রাপ্তবয়স্কদের ভোটে নির্বাচিত যুক্তরাষ্ট্রীয় সরকার, কেন্দ্রের হাতে কেবল প্রতিরক্ষা ও পররাষ্ট্র, পৃথক মুদ্রা বা মূলধন পাচার ঠেকানোর ব্যবস্থা, করের ওপর প্রাদেশিক ক্ষমতা, পৃথক বৈদেশিক মুদ্রার হিসাব এবং পূর্ব পাকিস্তানের জন্য মিলিশিয়া। মুজিব এটি লাহোরে উত্থাপন করেন ১৯৬৬ সালের ৫ ফেব্রুয়ারি, আর পরে আওয়ামী লীগ তা গ্রহণ করে। একে বলা হয় বাঙালির ‘ম্যাগনা কার্টা’ বা মুক্তির সনদ, কারণ এখান থেকেই সরাসরি মুক্তিসংগ্রামের পথ তৈরি হয়।
 
-   **Why the other options are wrong**
-   - (b) 1967 — no major Awami League programme was announced that year.
-   - (c) 1968 — the year the Agartala Conspiracy Case was filed against Mujib.
-   - (d) 1969 — the year of the Mass Uprising and the students' 11-point programme.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) ১৯৬৭ — ওই বছর আওয়ামী লীগের বড় কোনো কর্মসূচি ঘোষিত হয়নি।
+   - (c) ১৯৬৮ — এই বছর মুজিবের বিরুদ্ধে আগরতলা ষড়যন্ত্র মামলা দায়ের হয়।
+   - (d) ১৯৬৯ — গণঅভ্যুত্থান ও ছাত্রদের ১১ দফা কর্মসূচির বছর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Event | Year |
+   | ঘটনা | সাল |
    |---|---|
-   | United Front's 21-point manifesto | 1954 election |
-   | Six-Point demand presented in Lahore | February 1966 |
-   | Six-Point Day (hartal, Manu Mia killed) | 7 June 1966 |
-   | Agartala Conspiracy Case | 1968 |
-   | Students' 11-point programme, Mass Uprising | 1969 |
+   | যুক্তফ্রন্টের ২১ দফা ইশতেহার | ১৯৫৪ সালের নির্বাচন |
+   | লাহোরে ছয় দফা উত্থাপন | ফেব্রুয়ারি ১৯৬৬ |
+   | ছয় দফা দিবস (হরতাল, মনু মিয়া নিহত) | ৭ জুন ১৯৬৬ |
+   | আগরতলা ষড়যন্ত্র মামলা | ১৯৬৮ |
+   | ছাত্রদের ১১ দফা কর্মসূচি, গণঅভ্যুত্থান | ১৯৬৯ |
 
    </blockquote>
    </details>
@@ -5334,30 +5334,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Article 22.** Article 22 of the Constitution of Bangladesh says the State shall ensure the separation of the judiciary from the executive organs of the State.
+   **সঠিক উত্তর: (d) ২২ অনুচ্ছেদ।** বাংলাদেশের সংবিধানের ২২ অনুচ্ছেদে বলা আছে, রাষ্ট্র নির্বাহী অঙ্গসমূহ থেকে বিচার বিভাগের পৃথকীকরণ নিশ্চিত করবে।
 
-   The *executive* is the part of the State that runs the government (the President, ministers and civil servants). The *judiciary* is the system of courts and judges. Separating them means judges are not controlled by the government, so they can judge fairly. Article 22 sits in Part II of the constitution, the *Fundamental Principles of State Policy*. These principles guide the State but cannot be enforced in court by a citizen. In practice, the lower courts were separated from the executive on 1 November 2007, following the Supreme Court's judgment in the Masdar Hossain case.
+   *নির্বাহী বিভাগ* হলো রাষ্ট্রের সেই অংশ, যা সরকার পরিচালনা করে (রাষ্ট্রপতি, মন্ত্রী ও সরকারি কর্মচারীরা)। *বিচার বিভাগ* হলো আদালত ও বিচারকদের ব্যবস্থা। এ দুটি পৃথক করার মানে, বিচারকরা সরকারের নিয়ন্ত্রণে থাকবেন না, ফলে তাঁরা নিরপেক্ষভাবে বিচার করতে পারবেন। ২২ অনুচ্ছেদ আছে সংবিধানের দ্বিতীয় ভাগে, *রাষ্ট্র পরিচালনার মূলনীতি*-তে। এই নীতিগুলো রাষ্ট্রকে পথ দেখায়, তবে নাগরিক আদালতে এগুলো বলবৎ করতে পারেন না। বাস্তবে মাসদার হোসেন মামলায় সুপ্রিম কোর্টের রায় অনুসরণ করে ২০০৭ সালের ১ নভেম্বর নিম্ন আদালতকে নির্বাহী বিভাগ থেকে পৃথক করা হয়।
 
-   **Why the other options are wrong**
-   - (a) Article 23 — national culture and heritage.
-   - (b) Article 24 — national monuments and places of special artistic or historic importance.
-   - (c) Article 21 — duties of citizens and of public servants.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ২৩ অনুচ্ছেদ — জাতীয় সংস্কৃতি ও ঐতিহ্য।
+   - (b) ২৪ অনুচ্ছেদ — জাতীয় স্মৃতিনিদর্শন এবং বিশেষ শিল্প বা ঐতিহাসিক গুরুত্বের স্থান।
+   - (c) ২১ অনুচ্ছেদ — নাগরিক ও সরকারি কর্মচারীদের কর্তব্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Article | Subject |
+   | অনুচ্ছেদ | বিষয় |
    |---|---|
-   | 7 | Supremacy of the constitution |
-   | 15 | Basic necessities |
-   | 17 | Free and compulsory education |
-   | 21 | Duties of citizens and public servants |
-   | 22 | Separation of judiciary from executive |
-   | 23 | National culture |
-   | 24 | National monuments |
-   | 25 | International peace and cooperation |
+   | ৭ | সংবিধানের প্রাধান্য |
+   | ১৫ | মৌলিক প্রয়োজন |
+   | ১৭ | অবৈতনিক ও বাধ্যতামূলক শিক্ষা |
+   | ২১ | নাগরিক ও সরকারি কর্মচারীদের কর্তব্য |
+   | ২২ | নির্বাহী বিভাগ থেকে বিচার বিভাগের পৃথকীকরণ |
+   | ২৩ | জাতীয় সংস্কৃতি |
+   | ২৪ | জাতীয় স্মৃতিনিদর্শন |
+   | ২৫ | আন্তর্জাতিক শান্তি ও সহযোগিতা |
 
-   - Part II (Articles 8–25): Fundamental Principles of State Policy.
-   - Part III (Articles 26–47A): Fundamental Rights.
+   - দ্বিতীয় ভাগ (৮–২৫ অনুচ্ছেদ): রাষ্ট্র পরিচালনার মূলনীতি।
+   - তৃতীয় ভাগ (২৬–৪৭ক অনুচ্ছেদ): মৌলিক অধিকার।
 
    </blockquote>
    </details>
@@ -5374,21 +5374,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Boat (Nouka).** In the 1954 East Bengal provincial election, the United Front (Jukta Front) fought with the boat as its election symbol.
+   **সঠিক উত্তর: (b) নৌকা।** ১৯৫৪ সালের পূর্ববঙ্গ প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্ট নৌকা প্রতীক নিয়ে প্রতিদ্বন্দ্বিতা করে।
 
-   The *United Front* was an alliance of opposition parties formed in 1953 to defeat the ruling Muslim League. Its main partners were the Awami League (Maulana Bhashani and H.S. Suhrawardy), A.K. Fazlul Huq's Krishak Sramik Party, Nizam-e-Islam and the Ganatantri Dal. It chose the boat because the boat is a symbol of rural, riverine Bengal. It campaigned on a 21-point manifesto, whose first demand was to make Bangla a state language. The election was held in March 1954, and the Front won 223 of the 237 Muslim seats, while the Muslim League won only 9. Fazlul Huq became Chief Minister.
+   *যুক্তফ্রন্ট* ছিল ক্ষমতাসীন মুসলিম লীগকে পরাজিত করতে ১৯৫৩ সালে গঠিত বিরোধী দলগুলোর জোট। এর প্রধান শরিক ছিল আওয়ামী লীগ (মাওলানা ভাসানী ও হোসেন শহীদ সোহ্‌রাওয়ার্দী), এ কে ফজলুল হকের কৃষক শ্রমিক পার্টি, নেজামে ইসলাম ও গণতন্ত্রী দল। নৌকা প্রতীক বেছে নেওয়া হয়, কারণ নৌকা গ্রামীণ ও নদীমাতৃক বাংলার প্রতীক। জোটটি প্রচার চালায় ২১ দফা ইশতেহার নিয়ে, যার প্রথম দাবিই ছিল বাংলাকে রাষ্ট্রভাষা করা। নির্বাচন হয় ১৯৫৪ সালের মার্চে, আর যুক্তফ্রন্ট মুসলিম আসনের ২৩৭টির মধ্যে ২২৩টিতে জয়ী হয়, মুসলিম লীগ পায় মাত্র ৯টি। ফজলুল হক মুখ্যমন্ত্রী হন।
 
-   **Why the other options are wrong**
-   - (a) Paddy sheaf — the election symbol of the BNP, a party formed in 1978.
-   - (c) Plough — the election symbol of the Jatiya Party, formed in the 1980s.
-   - (d) Bicycle — not the United Front's symbol.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ধানের শীষ — ১৯৭৮ সালে গঠিত দল বিএনপির নির্বাচনী প্রতীক।
+   - (c) লাঙল — আশির দশকে গঠিত জাতীয় পার্টির নির্বাচনী প্রতীক।
+   - (d) সাইকেল — যুক্তফ্রন্টের প্রতীক নয়।
 
-   **Remember for the exam**
-   - United Front's symbol: boat; Muslim League's symbol: hurricane lamp.
-   - Manifesto: 21 points (*Ekushey Dofa*).
-   - Leaders: A.K. Fazlul Huq, Maulana Bhashani, H.S. Suhrawardy.
-   - Result: 223 of 237 Muslim seats for the Front; 9 for the Muslim League.
-   - Chief Minister: A.K. Fazlul Huq. The central government dismissed his ministry within about two months.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - যুক্তফ্রন্টের প্রতীক: নৌকা; মুসলিম লীগের প্রতীক: হারিকেন।
+   - ইশতেহার: ২১ দফা (*একুশ দফা*)।
+   - নেতৃবৃন্দ: এ কে ফজলুল হক, মাওলানা ভাসানী, হোসেন শহীদ সোহ্‌রাওয়ার্দী।
+   - ফল: ২৩৭টি মুসলিম আসনের ২২৩টি যুক্তফ্রন্টের; ৯টি মুসলিম লীগের।
+   - মুখ্যমন্ত্রী: এ কে ফজলুল হক। কেন্দ্রীয় সরকার প্রায় দুই মাসের মধ্যেই তাঁর মন্ত্রিসভা বাতিল করে।
 
    </blockquote>
    </details>
@@ -5405,25 +5405,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 16 December 1972.** The Constitution of Bangladesh was adopted by the Constituent Assembly on 4 November 1972 and came into force on 16 December 1972, the first anniversary of Victory Day.
+   **সঠিক উত্তর: (b) ১৬ ডিসেম্বর ১৯৭২।** বাংলাদেশের সংবিধান গণপরিষদে গৃহীত হয় ১৯৭২ সালের ৪ নভেম্বর এবং কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২, বিজয় দিবসের প্রথম বার্ষিকীতে।
 
-   A *constitution* is the supreme law of a country. It sets up the main organs of the State and lists citizens' rights. Bangladesh's constitution was drafted by a 34-member committee chaired by Dr. Kamal Hossain. The Constituent Assembly passed it on 4 November 1972. It was brought into effect on 16 December 1972 so that it would start on the first anniversary of the victory in the Liberation War. "Introduced" or "brought into force" in this question means the date it took effect, not the date it was passed.
+   *সংবিধান* হলো একটি দেশের সর্বোচ্চ আইন। এটি রাষ্ট্রের প্রধান অঙ্গগুলো প্রতিষ্ঠা করে এবং নাগরিকদের অধিকার লিপিবদ্ধ করে। বাংলাদেশের সংবিধানের খসড়া তৈরি করে ড. কামাল হোসেনের সভাপতিত্বে ৩৪ সদস্যের একটি কমিটি। গণপরিষদ এটি পাস করে ১৯৭২ সালের ৪ নভেম্বর। মুক্তিযুদ্ধের বিজয়ের প্রথম বার্ষিকীতে যাতে সংবিধান চালু হয়, সে জন্য একে কার্যকর করা হয় ১৬ ডিসেম্বর ১৯৭২ থেকে। প্রশ্নে ‘প্রবর্তিত’ বা ‘কার্যকর’ বলতে কার্যকর হওয়ার তারিখকেই বোঝানো হয়েছে, পাসের তারিখকে নয়।
 
-   **Why the other options are wrong**
-   - (a) 17 April 1971 — the day the Mujibnagar government took oath.
-   - (c) 7 March 1972 — not linked to the constitution (7 March is remembered for Bangabandhu's 1971 speech).
-   - (d) 26 March 1973 — no constitutional event; 26 March is Independence Day.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১৭ এপ্রিল ১৯৭১ — মুজিবনগর সরকারের শপথ গ্রহণের দিন।
+   - (c) ৭ মার্চ ১৯৭২ — সংবিধানের সঙ্গে সম্পর্কিত নয় (৭ মার্চ স্মরণীয় ১৯৭১ সালের বঙ্গবন্ধুর ভাষণের জন্য)।
+   - (d) ২৬ মার্চ ১৯৭৩ — সাংবিধানিক কোনো ঘটনা নেই; ২৬ মার্চ স্বাধীনতা দিবস।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Value |
+   | বিষয় | তথ্য |
    |---|---|
-   | Drafting committee chair | Dr. Kamal Hossain (34 members) |
-   | Adopted (passed) | 4 November 1972 |
-   | Came into force | 16 December 1972 |
-   | Proclamation of Independence | 10 April 1971 |
-   | Parts / articles | 11 parts, 153 articles |
-   | Supremacy of constitution | Article 7 |
+   | খসড়া কমিটির সভাপতি | ড. কামাল হোসেন (৩৪ সদস্য) |
+   | গৃহীত (পাস) | ৪ নভেম্বর ১৯৭২ |
+   | কার্যকর | ১৬ ডিসেম্বর ১৯৭২ |
+   | স্বাধীনতার ঘোষণাপত্র | ১০ এপ্রিল ১৯৭১ |
+   | ভাগ / অনুচ্ছেদ | ১১ ভাগ, ১৫৩ অনুচ্ছেদ |
+   | সংবিধানের প্রাধান্য | ৭ অনুচ্ছেদ |
 
    </blockquote>
    </details>
