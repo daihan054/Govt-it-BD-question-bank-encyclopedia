@@ -7013,21 +7013,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) মুনীর চৌধুরী.** Munier Chowdhury wrote the one-act play *কবর* in 1953, while he was a prisoner in jail for supporting the Language Movement.
+   **সঠিক উত্তর: (ঘ) মুনীর চৌধুরী।** মুনীর চৌধুরী একাঙ্কিকা *কবর* লেখেন ১৯৫৩ সালে, তখন তিনি ভাষা আন্দোলনে সমর্থনের দায়ে কারাবন্দী।
 
-   His fellow prisoner, the leftist activist Ranesh Dasgupta, asked him to write a play that the prisoners could stage to mark 21 February (Language Martyrs' Day) inside the jail. Munier Chowdhury wrote *কবর*, and the first performance took place inside the prison, with prisoners playing the roles. The play is about the martyrs of 1952 who refuse to stay buried, and it attacks those in power who tried to hide the killings. It was published as a book later (1966).
+   তাঁর সহবন্দী, বামপন্থী কর্মী রণেশ দাশগুপ্ত তাঁকে অনুরোধ করেন এমন একটি নাটক লিখতে, যা কারাগারের ভেতরেই ২১ ফেব্রুয়ারি (ভাষা শহীদ দিবস) উপলক্ষে বন্দীরা মঞ্চস্থ করতে পারবেন। মুনীর চৌধুরী লেখেন *কবর*, আর প্রথম প্রদর্শনী হয় কারাগারের ভেতরেই, যেখানে চরিত্রগুলোতে অভিনয় করেন বন্দীরাই। নাটকটি ১৯৫২-র সেই শহীদদের নিয়ে, যারা কবরে শুয়ে থাকতে রাজি নয়; আর এতে আক্রমণ করা হয়েছে সেই ক্ষমতাসীনদের, যারা হত্যাকাণ্ড চাপা দিতে চেয়েছিল। বই আকারে এটি প্রকাশিত হয় পরে (১৯৬৬)।
 
-   Why the other options are wrong:
-   - **(ক) জসীম উদ্দীন** — wrote the famous *poem* "কবর" (in রাখালী), not the play. This is the classic trap.
-   - **(খ) নজরুল ইসলাম** — did not write a play named কবর.
-   - **(গ) দ্বিজেন্দ্রলাল রায়** — a playwright of historical dramas (শাজাহান, চন্দ্রগুপ্ত), not কবর.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) জসীম উদ্দীন** — তিনি লিখেছেন বিখ্যাত *কবিতা* "কবর" (রাখালী কাব্যগ্রন্থে), নাটক নয়। এটিই চিরায়ত ফাঁদ।
+   - **(খ) নজরুল ইসলাম** — কবর নামে কোনো নাটক তিনি লেখেননি।
+   - **(গ) দ্বিজেন্দ্রলাল রায়** — ঐতিহাসিক নাটকের নাট্যকার (শাজাহান, চন্দ্রগুপ্ত), কবর-এর নন।
 
-   **Remember for the exam** — Munier Chowdhury:
-   - Plays: কবর (1953), রক্তাক্ত প্রান্তর (on the Third Battle of Panipat), চিঠি, দণ্ডকারণ্য, পলাশী ব্যারাক.
-   - Translation/adaptation: মুখরা রমণী বশীকরণ (Shakespeare's *The Taming of the Shrew*), কেউ কিছু বলতে পারে না.
-   - Designed the মুনীর অপটিমা Bangla typewriter keyboard.
-   - Killed on 14 December 1971 as one of the martyred intellectuals.
-   - Jasimuddin's "কবর" is a poem in রাখালী (1927); Munier's "কবর" is a one-act play.
+   **পরীক্ষার জন্য মনে রাখুন** — মুনীর চৌধুরী:
+   - নাটক: কবর (১৯৫৩), রক্তাক্ত প্রান্তর (পানিপথের তৃতীয় যুদ্ধ নিয়ে), চিঠি, দণ্ডকারণ্য, পলাশী ব্যারাক।
+   - অনুবাদ/রূপান্তর: মুখরা রমণী বশীকরণ (শেক্‌সপিয়রের *The Taming of the Shrew*), কেউ কিছু বলতে পারে না।
+   - তিনি নকশা করেছেন মুনীর অপটিমা বাংলা টাইপরাইটার কি-বোর্ড।
+   - শহীদ বুদ্ধিজীবীদের একজন হিসেবে ১৯৭১ সালের ১৪ ডিসেম্বর নিহত হন।
+   - জসীমউদ্‌দীনের "কবর" রাখালী (১৯২৭)-র একটি কবিতা; আর মুনীর চৌধুরীর "কবর" একটি একাঙ্কিকা।
 
    </blockquote>
    </details>
@@ -7044,25 +7044,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) স্বরবৃত্ত (Swarabritta).** Rhymes (ছড়া) are written in Swarabritta metre, which is why this metre is also called *the rhyme metre* (ছড়ার ছন্দ).
+   **সঠিক উত্তর: (ঘ) স্বরবৃত্ত।** ছড়া লেখা হয় স্বরবৃত্ত ছন্দে, সে কারণেই এই ছন্দকে *ছড়ার ছন্দ*ও বলা হয়।
 
-   A *metre* (ছন্দ) is the rhythm pattern of a poem. Bengali poetry has three main metres. They differ in how they count *matra* (the time unit of a syllable) and in their speed. In Swarabritta every syllable, open or closed, counts as one matra. Each foot (পর্ব) usually has 4 matras, and the poem is read fast. This quick, bouncy beat fits children's rhymes and folk rhymes, so it became the metre of ছড়া.
+   *ছন্দ* হলো কবিতার দোলা বা ধ্বনিবিন্যাসের নিয়ম। বাংলা কবিতায় প্রধান ছন্দ তিনটি। পার্থক্য হয় মাত্রা (অক্ষরের উচ্চারণকালের একক) গণনার পদ্ধতিতে এবং লয়ে বা গতিতে। স্বরবৃত্তে মুক্ত-বদ্ধ নির্বিশেষে প্রতিটি অক্ষরই এক মাত্রা। প্রতিটি পর্বে সাধারণত ৪ মাত্রা থাকে, আর কবিতা পড়া হয় দ্রুত লয়ে। এই দ্রুত, লাফিয়ে চলা তালটি শিশুতোষ ছড়া ও লোকছড়ার সঙ্গে মানানসই, তাই এটিই হয়ে উঠেছে ছড়ার ছন্দ।
 
-   **Why the other options are wrong**
-   - (ক) অক্ষরবৃত্ত — the slow metre of পয়ার and most serious poetry, not of rhymes.
-   - (খ) মাত্রাবৃত্ত — a medium-speed metre where a closed syllable counts as 2 matras; not linked to rhymes.
-   - (গ) সামিল মুক্তক — not a standard metre name; মুক্তক means free-flowing verse.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) অক্ষরবৃত্ত — পয়ার ও অধিকাংশ গুরুগম্ভীর কবিতার ধীর ছন্দ, ছড়ার নয়।
+   - (খ) মাত্রাবৃত্ত — মধ্যম লয়ের ছন্দ, যেখানে বদ্ধ অক্ষর ২ মাত্রা গণ্য হয়; ছড়ার সঙ্গে এর সম্পর্ক নেই।
+   - (গ) সামিল মুক্তক — প্রমিত কোনো ছন্দের নামই নয়; মুক্তক বলতে বোঝায় মুক্তপ্রবাহের পদ্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Metre | Other names | Speed (লয়) | Closed syllable |
+   | ছন্দ | অন্য নাম | লয় | বদ্ধ অক্ষর |
    |---|---|---|---|
-   | স্বরবৃত্ত | দলবৃত্ত, শ্বাসাঘাতপ্রধান, লৌকিক, ছড়ার ছন্দ | fast (দ্রুত) | 1 matra |
-   | মাত্রাবৃত্ত | ধ্বনিপ্রধান, কলাবৃত্ত | medium | always 2 matras |
-   | অক্ষরবৃত্ত | তানপ্রধান, মিশ্রবৃত্ত, পয়ার | slow (ধীর) | 1 at start/middle of a word, 2 at the end |
+   | স্বরবৃত্ত | দলবৃত্ত, শ্বাসাঘাতপ্রধান, লৌকিক, ছড়ার ছন্দ | দ্রুত | ১ মাত্রা |
+   | মাত্রাবৃত্ত | ধ্বনিপ্রধান, কলাবৃত্ত | মধ্যম | সবসময় ২ মাত্রা |
+   | অক্ষরবৃত্ত | তানপ্রধান, মিশ্রবৃত্ত, পয়ার | ধীর | শব্দের শুরু/মাঝে ১, শেষে ২ |
 
-   - Swarabritta's standard foot has 4 matras.
-   - অমিত্রাক্ষর ছন্দ (blank verse) is a form of অক্ষরবৃত্ত.
+   - স্বরবৃত্তের আদর্শ পর্বে থাকে ৪ মাত্রা।
+   - অমিত্রাক্ষর ছন্দ অক্ষরবৃত্তেরই একটি রূপ।
 
    </blockquote>
    </details>
@@ -7079,19 +7079,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) পথের পাঁচালী (Pather Panchali).** ‘আম আঁটির ভেঁপু’ is the shortened children's version of Bibhutibhushan Bandyopadhyay's novel *Pather Panchali*.
+   **সঠিক উত্তর: (খ) পথের পাঁচালী।** ‘আম আঁটির ভেঁপু’ হলো বিভূতিভূষণ বন্দ্যোপাধ্যায়ের উপন্যাস *পথের পাঁচালী*-রই সংক্ষিপ্ত কিশোর সংস্করণ।
 
-   *Pather Panchali* (1929) is the story of the poor village boy Apu and his elder sister Durga. Later the author cut it down and simplified it for young readers. This kishore (teen) edition was named ‘আম আঁটির ভেঁপু’ — a toy whistle made from a mango stone, a symbol of the children's simple joys. Satyajit Ray drew the cover and pictures for it, and later made the famous film *Pather Panchali* (1955).
+   *পথের পাঁচালী* (১৯২৯) হলো দরিদ্র গ্রাম্য বালক অপু ও তার বড় বোন দুর্গার কাহিনি। পরে লেখক নিজেই কিশোর পাঠকদের জন্য বইটি সংক্ষিপ্ত ও সহজ করেন। সেই কিশোর সংস্করণটির নাম দেওয়া হয় ‘আম আঁটির ভেঁপু’ — আমের আঁটি দিয়ে বানানো খেলনা বাঁশি, যা শিশুদের সরল আনন্দের প্রতীক। এর প্রচ্ছদ ও অলংকরণ করেছিলেন সত্যজিৎ রায়, যিনি পরে নির্মাণ করেন বিখ্যাত চলচ্চিত্র *পথের পাঁচালী* (১৯৫৫)।
 
-   **Why the other options are wrong**
-   - (ক) কপালকুণ্ডলা — a novel by Bankim Chandra Chattopadhyay (1866).
-   - (গ) পুতুলনাচের ইতিকথা — a novel by Manik Bandyopadhyay (1936).
-   - (ঘ) কবি — a novel by Tarashankar Bandyopadhyay.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) কপালকুণ্ডলা — বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের উপন্যাস (১৮৬৬)।
+   - (গ) পুতুলনাচের ইতিকথা — মানিক বন্দ্যোপাধ্যায়ের উপন্যাস (১৯৩৬)।
+   - (ঘ) কবি — তারাশঙ্কর বন্দ্যোপাধ্যায়ের উপন্যাস।
 
-   **Remember for the exam**
-   - Bibhutibhushan's Apu novels: পথের পাঁচালী → অপরাজিত (sequel).
-   - Other works by him: আরণ্যক, ইছামতী, চাঁদের পাহাড়, দেবযান.
-   - Main characters of *Pather Panchali*: Apu, Durga, Harihar, Sarbajaya, Indir Thakrun.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিভূতিভূষণের অপু-উপন্যাস: পথের পাঁচালী → অপরাজিত (উত্তরপর্ব)।
+   - তাঁর অন্যান্য রচনা: আরণ্যক, ইছামতী, চাঁদের পাহাড়, দেবযান।
+   - *পথের পাঁচালী*-র প্রধান চরিত্র: অপু, দুর্গা, হরিহর, সর্বজয়া, ইন্দির ঠাকরুন।
 
    </blockquote>
    </details>
@@ -7108,18 +7108,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) প্রমথ চৌধুরী (Pramatha Chaudhuri).** ‘বীরবল’ (Birbal) is the pen name of Pramatha Chaudhuri; the question prints it wrongly as ‘রবল’.
+   **সঠিক উত্তর: (ঘ) প্রমথ চৌধুরী।** ‘বীরবল’ হলো প্রমথ চৌধুরীর ছদ্মনাম; প্রশ্নে তা ভুলভাবে ছাপা হয়েছে ‘রবল’ রূপে।
 
-   A *pen name* (ছদ্মনাম) is a false name a writer uses instead of the real one. Pramatha Chaudhuri wrote witty essays under the name Birbal. He is best known for making the *colloquial style* (চলিত রীতি) of Bengali the normal style for prose. He did this mainly through his magazine *সবুজপত্র* (Sabuj Patra), started in 1914.
+   *ছদ্মনাম* হলো প্রকৃত নামের বদলে কোনো লেখকের ব্যবহৃত কল্পিত নাম। প্রমথ চৌধুরী বীরবল নামে লিখতেন কৌতুকদীপ্ত প্রবন্ধ। তিনি সবচেয়ে বেশি পরিচিত বাংলা গদ্যে *চলিত রীতি*-কে স্বাভাবিক রীতি হিসেবে প্রতিষ্ঠিত করার জন্য। কাজটি তিনি করেন মূলত ১৯১৪ সালে প্রকাশিত নিজের পত্রিকা *সবুজপত্র*-র মাধ্যমে।
 
-   **Why the other options are wrong**
-   - (ক) বিহারীলাল চক্রবর্তী — known as the ‘ভোরের পাখি’ of Bengali lyric poetry, not as Birbal.
-   - (খ) রবীন্দ্রনাথ ঠাকুর — his best-known pen name is ‘ভানুসিংহ ঠাকুর’.
-   - (গ) সৈয়দ মুজতবা আলী — wrote as ‘সত্যপীর’ and ‘ওমর খৈয়াম’, among others.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) বিহারীলাল চক্রবর্তী — বাংলা গীতিকবিতার ‘ভোরের পাখি’ নামে পরিচিত, বীরবল নামে নয়।
+   - (খ) রবীন্দ্রনাথ ঠাকুর — তাঁর সুপরিচিত ছদ্মনাম ‘ভানুসিংহ ঠাকুর’।
+   - (গ) সৈয়দ মুজতবা আলী — লিখতেন ‘সত্যপীর’, ‘ওমর খৈয়াম’সহ কয়েকটি নামে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Pen name | Writer |
+   | ছদ্মনাম | লেখক |
    |---|---|
    | বীরবল | প্রমথ চৌধুরী |
    | ভানুসিংহ ঠাকুর | রবীন্দ্রনাথ ঠাকুর |
@@ -7127,7 +7127,7 @@
    | টেকচাঁদ ঠাকুর | প্যারীচাঁদ মিত্র |
    | হুতোম প্যাঁচা | কালীপ্রসন্ন সিংহ |
 
-   - Pramatha Chaudhuri's books: ‘বীরবলের হালখাতা’, ‘চার-ইয়ারী কথা’.
+   - প্রমথ চৌধুরীর গ্রন্থ: ‘বীরবলের হালখাতা’, ‘চার-ইয়ারী কথা’।
 
    </blockquote>
    </details>
@@ -7144,23 +7144,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) আব্দুল হাকিম (Abdul Hakim).** The poem ‘বঙ্গবাণী’ was written by the 17th-century poet Abdul Hakim and is part of his book ‘নূরনামা’ (Nurnama).
+   **সঠিক উত্তর: (ক) আব্দুল হাকিম।** ‘বঙ্গবাণী’ কবিতাটি লিখেছেন সপ্তদশ শতকের কবি আবদুল হাকিম, আর এটি তাঁর ‘নূরনামা’ গ্রন্থের অন্তর্ভুক্ত।
 
-   Abdul Hakim lived in the medieval period (about 1620–1690) and came from Sandwip. In ‘বঙ্গবাণী’ he scolds people who are born in Bengal but look down on the Bengali language. His most quoted line is:
+   আবদুল হাকিম ছিলেন মধ্যযুগের কবি (আনুমানিক ১৬২০–১৬৯০), তাঁর আদি নিবাস সন্দ্বীপ। ‘বঙ্গবাণী’-তে তিনি তিরস্কার করেছেন সেইসব মানুষকে, যারা বাংলায় জন্মেও বাংলা ভাষাকে তুচ্ছ করে। তাঁর সবচেয়ে বেশি উদ্ধৃত পঙ্‌ক্তি:
 
    ‘যে সব বঙ্গেত জন্মি হিংসে বঙ্গবাণী। সে সব কাহার জন্ম নির্ণয় ন জানি॥’
 
-   It means: I do not know whose children those people are who are born in Bengal yet hate the Bengali language. Because of this poem he is remembered for his strong love of his mother tongue.
+   অর্থাৎ — যারা বাংলায় জন্মেও বাংলা ভাষাকে হিংসা করে, তারা কাদের সন্তান তা আমি নির্ণয় করতে জানি না। এই কবিতার কারণেই তিনি স্মরণীয় মাতৃভাষার প্রতি গভীর ভালোবাসার জন্য।
 
-   **Why the other options are wrong**
-   - (খ) মাইকেল মধুসূদন দত্ত — wrote the sonnet ‘বঙ্গভাষা’ (‘হে বঙ্গ, ভাণ্ডারে তব বিবিধ রতন’), a different poem; do not mix up the two titles.
-   - (গ) কাজী নজরুল ইসলাম — not the author of this medieval poem.
-   - (ঘ) জীবনানন্দ দাশ — a modern poet; not connected to it.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (খ) মাইকেল মধুসূদন দত্ত — লিখেছেন ‘বঙ্গভাষা’ সনেটটি (‘হে বঙ্গ, ভাণ্ডারে তব বিবিধ রতন’), যা ভিন্ন একটি কবিতা; নাম দুটি গুলিয়ে ফেলবেন না।
+   - (গ) কাজী নজরুল ইসলাম — মধ্যযুগের এই কবিতার রচয়িতা নন।
+   - (ঘ) জীবনানন্দ দাশ — আধুনিক কবি; এর সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam**
-   - ‘বঙ্গবাণী’ → Abdul Hakim → from ‘নূরনামা’.
-   - ‘বঙ্গভাষা’ (sonnet) → Michael Madhusudan Dutt.
-   - Other books of Abdul Hakim: ‘ইউসুফ-জোলেখা’, ‘লালমতি সয়ফুলমুলুক’.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ‘বঙ্গবাণী’ → আবদুল হাকিম → ‘নূরনামা’ থেকে।
+   - ‘বঙ্গভাষা’ (সনেট) → মাইকেল মধুসূদন দত্ত।
+   - আবদুল হাকিমের অন্যান্য গ্রন্থ: ‘ইউসুফ-জোলেখা’, ‘লালমতি সয়ফুলমুলুক’।
 
    </blockquote>
    </details>
@@ -7177,18 +7177,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) রাইফেল রোটি আওরাত (Rifle Roti Awrat).** This novel by Anwar Pasha is set in the 1971 Liberation War and is known as the first novel on the war.
+   **সঠিক উত্তর: (খ) রাইফেল রোটি আওরাত।** আনোয়ার পাশার এই উপন্যাসের পটভূমি ১৯৭১-এর মুক্তিযুদ্ধ, আর এটি পরিচিত মুক্তিযুদ্ধভিত্তিক প্রথম উপন্যাস হিসেবে।
 
-   Anwar Pasha was a teacher of Bengali at Dhaka University. He wrote this novel during April–June 1971, while the war was going on. The story covers only a few days after the Pakistani army's attack on 25 March 1971. Anwar Pasha himself was taken away and killed on 14 December 1971, as one of the martyred intellectuals. The novel was published after independence.
+   আনোয়ার পাশা ছিলেন ঢাকা বিশ্ববিদ্যালয়ের বাংলা বিভাগের শিক্ষক। উপন্যাসটি তিনি লেখেন ১৯৭১ সালের এপ্রিল–জুন মাসে, অর্থাৎ যুদ্ধ চলাকালেই। কাহিনিতে ধরা পড়েছে ১৯৭১-এর ২৫ মার্চ পাকিস্তানি সেনাবাহিনীর হামলার পরের মাত্র কয়েকটি দিন। আনোয়ার পাশা নিজেই শহীদ বুদ্ধিজীবীদের একজন হিসেবে ১৯৭১ সালের ১৪ ডিসেম্বর ধরে নিয়ে গিয়ে হত্যা করা হয়। উপন্যাসটি প্রকাশিত হয় স্বাধীনতার পর।
 
-   **Why the other options are wrong**
-   - (ক) আরেক ফাগুন — Zahir Raihan's novel about the 1952 Language Movement, not the Liberation War.
-   - (গ) শায়বনামা — not known as a Liberation War novel.
-   - (ঘ) ক্রীতদাসের হাসি — Shawkat Osman's symbolic (allegorical) novel against military rule in the 1960s.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) আরেক ফাগুন — জহির রায়হানের উপন্যাস, যার বিষয় ১৯৫২-র ভাষা আন্দোলন, মুক্তিযুদ্ধ নয়।
+   - (গ) শায়বনামা — মুক্তিযুদ্ধভিত্তিক উপন্যাস হিসেবে পরিচিত নয়।
+   - (ঘ) ক্রীতদাসের হাসি — শওকত ওসমানের প্রতীকী (রূপকধর্মী) উপন্যাস, যা ষাটের দশকের সামরিক শাসনের বিরুদ্ধে লেখা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Liberation War novel | Writer |
+   | মুক্তিযুদ্ধভিত্তিক উপন্যাস | লেখক |
    |---|---|
    | রাইফেল রোটি আওরাত | আনোয়ার পাশা |
    | জাহান্নাম হইতে বিদায় | শওকত ওসমান |
@@ -7197,7 +7197,7 @@
    | আগুনের পরশমণি | হুমায়ূন আহমেদ |
    | নিষিদ্ধ লোবান | সৈয়দ শামসুল হক |
 
-   - Language Movement novel: ‘আরেক ফাগুন’ (Zahir Raihan).
+   - ভাষা আন্দোলনভিত্তিক উপন্যাস: ‘আরেক ফাগুন’ (জহির রায়হান)।
 
    </blockquote>
    </details>
@@ -7214,19 +7214,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর (Ishwar Chandra Vidyasagar).** Vidyasagar wrote ‘বর্ণপরিচয়’, the famous Bengali alphabet primer, published in 1855.
+   **সঠিক উত্তর: (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর।** বিদ্যাসাগর লিখেছেন বিখ্যাত বাংলা বর্ণশিক্ষার বই ‘বর্ণপরিচয়’, যা প্রকাশিত হয় ১৮৫৫ সালে।
 
-   A *primer* is a first reading book that teaches children letters and simple words. ‘বর্ণপরিচয়’ came in two parts (প্রথম ভাগ and দ্বিতীয় ভাগ). It set the order of Bengali vowels and consonants that schools still follow, and it taught generations of children to read. Vidyasagar is also called the *father of Bengali prose* (বাংলা গদ্যের জনক), because he first used punctuation and a well-ordered sentence style in Bengali prose.
+   *বর্ণশিক্ষার বই* হলো সেই প্রথম পাঠ্য, যা শিশুদের বর্ণ ও সহজ শব্দ শেখায়। ‘বর্ণপরিচয়’ প্রকাশিত হয় দুটি ভাগে (প্রথম ভাগ ও দ্বিতীয় ভাগ)। এতেই নির্ধারিত হয় বাংলা স্বরবর্ণ ও ব্যঞ্জনবর্ণের সেই ক্রম, যা স্কুলে আজও অনুসৃত হয়, আর এই বই প্রজন্মের পর প্রজন্ম শিশুকে পড়তে শিখিয়েছে। বিদ্যাসাগরকে *বাংলা গদ্যের জনক*ও বলা হয়, কারণ বাংলা গদ্যে যতিচিহ্ন ও সুবিন্যস্ত বাক্যরীতি তিনিই প্রথম ব্যবহার করেন।
 
-   **Why the other options are wrong**
-   - (ক) বঙ্কিমচন্দ্র চট্টোপাধ্যায় — a novelist (‘দুর্গেশনন্দিনী’, ‘আনন্দমঠ’), not the author of a primer.
-   - (খ) রামমোহন রায় — wrote ‘গৌড়ীয় ব্যাকরণ’, a grammar book, not ‘বর্ণপরিচয়’.
-   - (ঘ) উইলিয়াম কেরী — wrote ‘কথোপকথন’ and ‘ইতিহাসমালা’ at Fort William College.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) বঙ্কিমচন্দ্র চট্টোপাধ্যায় — ঔপন্যাসিক (‘দুর্গেশনন্দিনী’, ‘আনন্দমঠ’), কোনো বর্ণশিক্ষার বইয়ের রচয়িতা নন।
+   - (খ) রামমোহন রায় — লিখেছেন ব্যাকরণগ্রন্থ ‘গৌড়ীয় ব্যাকরণ’, ‘বর্ণপরিচয়’ নয়।
+   - (ঘ) উইলিয়াম কেরী — ফোর্ট উইলিয়াম কলেজে বসে লিখেছেন ‘কথোপকথন’ ও ‘ইতিহাসমালা’।
 
-   **Remember for the exam**
-   - Vidyasagar's other works: ‘বেতাল পঞ্চবিংশতি’ (1847), ‘শকুন্তলা’, ‘সীতার বনবাস’, ‘ভ্রান্তিবিলাস’, ‘কথামালা’, ‘বোধোদয়’.
-   - He led the widow remarriage movement (Widow Remarriage Act 1856).
-   - He first used the comma (যতিচিহ্ন) properly in Bengali prose.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিদ্যাসাগরের অন্যান্য রচনা: ‘বেতাল পঞ্চবিংশতি’ (১৮৪৭), ‘শকুন্তলা’, ‘সীতার বনবাস’, ‘ভ্রান্তিবিলাস’, ‘কথামালা’, ‘বোধোদয়’।
+   - তিনি নেতৃত্ব দেন বিধবা বিবাহ আন্দোলনে (বিধবা বিবাহ আইন ১৮৫৬)।
+   - বাংলা গদ্যে যতিচিহ্ন (কমা) যথাযথভাবে তিনিই প্রথম ব্যবহার করেন।
 
    </blockquote>
    </details>
@@ -7243,24 +7243,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ১৯০৯ সালে (1909).** Basanta Ranjan Roy Bidvatballav found the manuscript of ‘শ্রীকৃষ্ণকীর্তন’ in 1909 (১৩১৬ বঙ্গাব্দ).
+   **সঠিক উত্তর: (গ) ১৯০৯ সালে।** বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ ‘শ্রীকৃষ্ণকীর্তন’-এর পুঁথিটি আবিষ্কার করেন ১৯০৯ সালে (১৩১৬ বঙ্গাব্দে)।
 
-   ‘শ্রীকৃষ্ণকীর্তন’ is the first known Bengali work of the *Middle Age* (মধ্যযুগ), written by Baru Chandidas. It tells the love story of Radha and Krishna. The handwritten manuscript (পুঁথি) was found in the cowshed of a man named Debendranath Mukhopadhyay in Kankilya village of Bankura district. It was incomplete and had no title, so the finder named it ‘শ্রীকৃষ্ণকীর্তন’. It was then printed by the Bangiya Sahitya Parishad in 1916 (১৩২৩ বঙ্গাব্দ).
+   ‘শ্রীকৃষ্ণকীর্তন’ হলো *মধ্যযুগের* প্রথম জ্ঞাত বাংলা রচনা, রচয়িতা বড়ু চণ্ডীদাস। এতে বর্ণিত হয়েছে রাধা-কৃষ্ণের প্রেমকাহিনি। হাতে লেখা পুঁথিটি পাওয়া যায় বাঁকুড়া জেলার কাঁকিল্যা গ্রামে দেবেন্দ্রনাথ মুখোপাধ্যায় নামে এক ব্যক্তির গোয়ালঘর থেকে। পুঁথিটি ছিল অসম্পূর্ণ ও নামহীন, তাই আবিষ্কারকই এর নাম দেন ‘শ্রীকৃষ্ণকীর্তন’। পরে বঙ্গীয় সাহিত্য পরিষৎ ১৯১৬ সালে (১৩২৩ বঙ্গাব্দে) এটি মুদ্রিত করে।
 
-   **Why the other options are wrong**
-   - (ক) ১৯০৫, (খ) ১৯০৭, (ঘ) ১৯১১ — none of these is the year of discovery. Note that 1907 is the year ‘চর্যাপদ’ was found, a common trap.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) ১৯০৫, (খ) ১৯০৭, (ঘ) ১৯১১ — এর কোনোটিই আবিষ্কারের সাল নয়। লক্ষ করুন, ১৯০৭ হলো ‘চর্যাপদ’ আবিষ্কারের সাল, আর এটিই প্রচলিত ফাঁদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | ‘শ্রীকৃষ্ণকীর্তন’ | ‘চর্যাপদ’ |
+   | তথ্য | ‘শ্রীকৃষ্ণকীর্তন’ | ‘চর্যাপদ’ |
    |---|---|---|
-   | Found by | বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ | হরপ্রসাদ শাস্ত্রী |
-   | Year found | 1909 | 1907 |
-   | Where | Kankilya, Bankura | Royal library of Nepal |
-   | Published | 1916 | 1916 |
-   | Period | first work of মধ্যযুগ | only work of প্রাচীন যুগ |
+   | আবিষ্কারক | বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ | হরপ্রসাদ শাস্ত্রী |
+   | আবিষ্কারের সাল | ১৯০৯ | ১৯০৭ |
+   | কোথায় | কাঁকিল্যা, বাঁকুড়া | নেপালের রাজদরবারের গ্রন্থাগার |
+   | প্রকাশ | ১৯১৬ | ১৯১৬ |
+   | কাল | মধ্যযুগের প্রথম রচনা | প্রাচীন যুগের একমাত্র নিদর্শন |
 
-   - ‘শ্রীকৃষ্ণকীর্তন’ has 13 খণ্ড (sections); its main characters are Radha, Krishna and Baral (বড়াই).
+   - ‘শ্রীকৃষ্ণকীর্তন’-এ আছে ১৩টি খণ্ড; এর প্রধান চরিত্র রাধা, কৃষ্ণ ও বড়াই।
 
    </blockquote>
    </details>
@@ -7277,20 +7277,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ফোর্ট উইলিয়াম কলেজ (Fort William College).** Fort William College in Calcutta, founded in 1800, produced the first printed prose books in Bengali and so gave Bengali prose its start.
+   **সঠিক উত্তর: (গ) ফোর্ট উইলিয়াম কলেজ।** ১৮০০ সালে কলকাতায় প্রতিষ্ঠিত ফোর্ট উইলিয়াম কলেজ থেকেই বেরোয় প্রথম মুদ্রিত বাংলা গদ্যগ্রন্থগুলো, আর সেখান থেকেই বাংলা গদ্যের সূচনা।
 
-   Lord Wellesley set up the college to teach Indian languages to young British officers. They needed textbooks in Bengali, but there were almost none. So William Carey, head of the Bengali department, and his pundits wrote prose books for them. Ramram Basu's ‘রাজা প্রতাপাদিত্য চরিত্র’ (1801) is counted as the first Bengali prose book written by a Bengali. These books were printed at the Serampore Mission Press, which made Bengali prose spread.
+   লর্ড ওয়েলেসলি তরুণ ব্রিটিশ কর্মকর্তাদের ভারতীয় ভাষা শেখাতে কলেজটি প্রতিষ্ঠা করেন। তাঁদের জন্য দরকার ছিল বাংলা পাঠ্যবই, অথচ তেমন বই প্রায় ছিলই না। তাই বাংলা বিভাগের প্রধান উইলিয়াম কেরী ও তাঁর পণ্ডিতেরা তাঁদের জন্য গদ্যগ্রন্থ রচনা করেন। রামরাম বসুর ‘রাজা প্রতাপাদিত্য চরিত্র’ (১৮০১)-কে ধরা হয় বাঙালির লেখা প্রথম বাংলা গদ্যগ্রন্থ হিসেবে। বইগুলো মুদ্রিত হতো শ্রীরামপুর মিশন প্রেসে, যার হাত ধরেই বাংলা গদ্যের বিস্তার ঘটে।
 
-   **Why the other options are wrong**
-   - (ক) হিন্দু কলেজ — founded in 1817 for English education; not the place where Bengali prose began.
-   - (খ) সংস্কৃত কলেজ — founded in 1824 for Sanskrit studies; Vidyasagar was its principal, but the start of prose came earlier, at Fort William.
-   - (ঘ) কলিকাতা কলেজ — not linked with the birth of Bengali prose.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) হিন্দু কলেজ — ইংরেজি শিক্ষার জন্য প্রতিষ্ঠিত ১৮১৭ সালে; বাংলা গদ্যের সূচনাস্থল নয়।
+   - (খ) সংস্কৃত কলেজ — সংস্কৃত চর্চার জন্য প্রতিষ্ঠিত ১৮২৪ সালে; বিদ্যাসাগর এর অধ্যক্ষ ছিলেন, তবে গদ্যের সূচনা তারও আগে, ফোর্ট উইলিয়ামেই।
+   - (ঘ) কলিকাতা কলেজ — বাংলা গদ্যের জন্মের সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam**
-   - Founded: 1800 (classes from 1801); founder: Lord Wellesley.
-   - Bengali department head: William Carey; his books: ‘কথোপকথন’, ‘ইতিহাসমালা’.
-   - Head pundit: Mrityunjay Vidyalankar (‘বত্রিশ সিংহাসন’, ‘প্রবোধচন্দ্রিকা’).
-   - First Bengali prose book by a Bengali: ‘রাজা প্রতাপাদিত্য চরিত্র’ — Ramram Basu.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রতিষ্ঠা: ১৮০০ (পাঠদান শুরু ১৮০১ থেকে); প্রতিষ্ঠাতা: লর্ড ওয়েলেসলি।
+   - বাংলা বিভাগের প্রধান: উইলিয়াম কেরী; তাঁর গ্রন্থ: ‘কথোপকথন’, ‘ইতিহাসমালা’।
+   - প্রধান পণ্ডিত: মৃত্যুঞ্জয় বিদ্যালঙ্কার (‘বত্রিশ সিংহাসন’, ‘প্রবোধচন্দ্রিকা’)।
+   - বাঙালির লেখা প্রথম বাংলা গদ্যগ্রন্থ: ‘রাজা প্রতাপাদিত্য চরিত্র’ — রামরাম বসু।
 
    </blockquote>
    </details>
@@ -7307,19 +7307,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) পথের দাবী (Pather Dabi).** Sarat Chandra's political novel ‘পথের দাবী’ (1926) was banned (বাজেয়াপ্ত) by the British government for spreading anti-British ideas.
+   **সঠিক উত্তর: (খ) পথের দাবী।** শরৎচন্দ্রের রাজনৈতিক উপন্যাস ‘পথের দাবী’ (১৯২৬) ব্রিটিশবিরোধী ভাবনা ছড়ানোর অভিযোগে ব্রিটিশ সরকার বাজেয়াপ্ত করে।
 
-   To *ban* or *confiscate* (বাজেয়াপ্ত) a book means the government takes away its copies and forbids its sale. ‘পথের দাবী’ tells the story of Sabyasachi, a revolutionary who fights British rule. The first 5,000 copies sold out within a week. The government called the novel *seditious* (encouraging revolt against the state) and banned it in early 1927. The ban was lifted in 1939.
+   কোনো বই *বাজেয়াপ্ত* করা মানে সরকার তার কপিগুলো কেড়ে নেয় এবং বিক্রি নিষিদ্ধ করে। ‘পথের দাবী’-তে আছে সব্যসাচী নামের এক বিপ্লবীর কাহিনি, যে ব্রিটিশ শাসনের বিরুদ্ধে লড়ে। প্রথম ৫,০০০ কপি এক সপ্তাহের মধ্যেই নিঃশেষ হয়ে যায়। সরকার উপন্যাসটিকে *রাষ্ট্রদ্রোহমূলক* (রাষ্ট্রের বিরুদ্ধে বিদ্রোহে উসকানিদাতা) আখ্যা দিয়ে ১৯২৭-এর শুরুতে নিষিদ্ধ করে। নিষেধাজ্ঞা তুলে নেওয়া হয় ১৯৩৯ সালে।
 
-   **Why the other options are wrong**
-   - (ক) দেবদাস — a love story (1917); never banned.
-   - (গ) চরিত্রহীন — a social novel; criticised for its theme but not banned by the British.
-   - (ঘ) গৃহদাহ — a family/love novel; not banned.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) দেবদাস — প্রেমকাহিনি (১৯১৭); কখনো নিষিদ্ধ হয়নি।
+   - (গ) চরিত্রহীন — সামাজিক উপন্যাস; বিষয়বস্তুর জন্য সমালোচিত হলেও ব্রিটিশ সরকার একে নিষিদ্ধ করেনি।
+   - (ঘ) গৃহদাহ — পারিবারিক/প্রেমের উপন্যাস; নিষিদ্ধ হয়নি।
 
-   **Remember for the exam**
-   - Sarat Chandra is called the *অপরাজেয় কথাশিল্পী*.
-   - His famous novels: ‘শ্রীকান্ত’, ‘দেবদাস’, ‘পল্লীসমাজ’, ‘গৃহদাহ’, ‘শেষ প্রশ্ন’, ‘দত্তা’, ‘বিরাজ বৌ’.
-   - Other works banned by the British: Nazrul's ‘যুগবাণী’, ‘বিষের বাঁশী’, ‘ভাঙার গান’; the English translation of Dinabandhu Mitra's ‘নীলদর্পণ’ led to the trial of Rev. James Long.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - শরৎচন্দ্রকে বলা হয় *অপরাজেয় কথাশিল্পী*।
+   - তাঁর বিখ্যাত উপন্যাস: ‘শ্রীকান্ত’, ‘দেবদাস’, ‘পল্লীসমাজ’, ‘গৃহদাহ’, ‘শেষ প্রশ্ন’, ‘দত্তা’, ‘বিরাজ বৌ’।
+   - ব্রিটিশ সরকারের নিষিদ্ধ করা অন্যান্য রচনা: নজরুলের ‘যুগবাণী’, ‘বিষের বাঁশী’, ‘ভাঙার গান’; আর দীনবন্ধু মিত্রের ‘নীলদর্পণ’-এর ইংরেজি অনুবাদকে কেন্দ্র করেই রেভারেন্ড জেমস লঙের বিচার হয়।
 
    </blockquote>
    </details>
@@ -7336,19 +7336,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) অবরোধবাসিনী (Abarodhbasini).** ‘অবরোধবাসিনী’ (1931) is a book by Begum Rokeya Sakhawat Hossain.
+   **সঠিক উত্তর: (খ) অবরোধবাসিনী।** ‘অবরোধবাসিনী’ (১৯৩১) বেগম রোকেয়া সাখাওয়াত হোসেনের একটি গ্রন্থ।
 
-   Begum Rokeya worked all her life for the education and freedom of Muslim women in Bengal. ‘অবরোধবাসিনী’ (*The Secluded Women*) is a collection of 47 short true accounts. Each one shows how the extreme form of *purdah* (অবরোধ প্রথা — keeping women shut away from outsiders) caused women pain, danger and even death. She wrote it with sharp irony to make readers see how cruel the practice was.
+   বেগম রোকেয়া সারা জীবন কাজ করেছেন বাংলার মুসলমান নারীদের শিক্ষা ও মুক্তির জন্য। ‘অবরোধবাসিনী’ হলো ৪৭টি ছোট ছোট সত্য ঘটনার সংকলন। প্রতিটিতেই দেখানো হয়েছে, চরম আকারের *পর্দাপ্রথা* (অবরোধ প্রথা — নারীকে বাইরের জগৎ থেকে আড়াল করে রাখা) কীভাবে নারীর জন্য যন্ত্রণা, বিপদ, এমনকি মৃত্যুও ডেকে এনেছে। তীক্ষ্ণ শ্লেষের আশ্রয়ে তিনি লিখেছেন, যাতে পাঠক বুঝতে পারেন প্রথাটি কতটা নিষ্ঠুর ছিল।
 
-   **Why the other options are wrong**
-   - (ক) নারী — a book by Humayun Azad, written much later.
-   - (গ) সংস্কৃতি-কথা — an essay book by Motaher Hossain Chowdhury.
-   - (ঘ) সাঁয়ের মায়া — appears to be a misprint of ‘সাঁঝের মায়া’, a poetry book by Sufia Kamal.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) নারী — হুমায়ুন আজাদের গ্রন্থ, রচিত অনেক পরে।
+   - (গ) সংস্কৃতি-কথা — মোতাহের হোসেন চৌধুরীর প্রবন্ধগ্রন্থ।
+   - (ঘ) সাঁয়ের মায়া — এটি সম্ভবত ‘সাঁঝের মায়া’-র ছাপার ভুল, যা সুফিয়া কামালের কাব্যগ্রন্থ।
 
-   **Remember for the exam**
-   - Rokeya's works: ‘মতিচূর’ (essays), ‘সুলতানার স্বপ্ন’ (*Sultana's Dream*, written in English), ‘পদ্মরাগ’ (novel), ‘অবরোধবাসিনী’.
-   - She founded Sakhawat Memorial Girls' School and the women's group ‘আঞ্জুমানে খাওয়াতিনে ইসলাম’.
-   - 9 December is observed as Rokeya Day in Bangladesh.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - রোকেয়ার রচনা: ‘মতিচূর’ (প্রবন্ধ), ‘সুলতানার স্বপ্ন’ (*Sultana's Dream*, ইংরেজিতে রচিত), ‘পদ্মরাগ’ (উপন্যাস), ‘অবরোধবাসিনী’।
+   - তিনি প্রতিষ্ঠা করেন সাখাওয়াত মেমোরিয়াল গার্লস স্কুল এবং নারী সংগঠন ‘আঞ্জুমানে খাওয়াতিনে ইসলাম’।
+   - বাংলাদেশে ৯ ডিসেম্বর পালিত হয় রোকেয়া দিবস হিসেবে।
 
    </blockquote>
    </details>
@@ -7365,19 +7365,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ভারতচন্দ্র রায় গুণাকর (Bharatchandra Ray Gunakar).** Bharatchandra (1712–1760) is called the last great poet of the Middle Age of Bengali literature.
+   **সঠিক উত্তর: (ক) ভারতচন্দ্র রায় গুণাকর।** ভারতচন্দ্রকে (১৭১২–১৭৬০) বলা হয় বাংলা সাহিত্যের মধ্যযুগের শেষ বড় কবি।
 
-   The *Middle Age* (মধ্যযুগ) of Bengali literature runs roughly from 1201 to 1800. Its main forms were Mangal-kavya, Vaishnava padavali and translated works. Bharatchandra was the court poet of Maharaja Krishnachandra of Nadia, who gave him the title ‘গুণাকর’. His ‘অন্নদামঙ্গল’ (1752–53) is the last major Mangal-kavya, and with it the Mangal-kavya age came to an end. His death in 1760 is taken as the end of the Middle Age.
+   বাংলা সাহিত্যের *মধ্যযুগ* মোটামুটি ১২০১ থেকে ১৮০০ সাল পর্যন্ত বিস্তৃত। এই যুগের প্রধান ধারা ছিল মঙ্গলকাব্য, বৈষ্ণব পদাবলি ও অনুবাদ সাহিত্য। ভারতচন্দ্র ছিলেন নদীয়ার মহারাজা কৃষ্ণচন্দ্রের সভাকবি, যিনিই তাঁকে ‘গুণাকর’ উপাধি দেন। তাঁর ‘অন্নদামঙ্গল’ (১৭৫২–৫৩) শেষ উল্লেখযোগ্য মঙ্গলকাব্য, আর এর মধ্য দিয়েই মঙ্গলকাব্যের যুগের অবসান ঘটে। ১৭৬০ সালে তাঁর মৃত্যুকেই ধরা হয় মধ্যযুগের সমাপ্তি হিসেবে।
 
-   **Why the other options are wrong**
-   - (খ) শাহ মুহাম্মদ সগীর — an early medieval poet; the first Muslim poet of Bengali (‘ইউসুফ-জোলেখা’).
-   - (গ) চণ্ডীদাস — an early medieval poet (‘শ্রীকৃষ্ণকীর্তন’, Vaishnava padas).
-   - (ঘ) ঈশ্বরচন্দ্র গুপ্ত — called the *poet of the age of transition* (যুগসন্ধিক্ষণের কবি), between medieval and modern.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (খ) শাহ মুহাম্মদ সগীর — মধ্যযুগের গোড়ার দিকের কবি; বাংলা সাহিত্যের প্রথম মুসলমান কবি (‘ইউসুফ-জোলেখা’)।
+   - (গ) চণ্ডীদাস — মধ্যযুগের গোড়ার দিকের কবি (‘শ্রীকৃষ্ণকীর্তন’, বৈষ্ণব পদাবলি)।
+   - (ঘ) ঈশ্বরচন্দ্র গুপ্ত — তাঁকে বলা হয় *যুগসন্ধিক্ষণের কবি*, অর্থাৎ মধ্যযুগ ও আধুনিক যুগের সন্ধিক্ষণের কবি।
 
-   **Remember for the exam**
-   - ‘অন্নদামঙ্গল’ has three parts; the second is ‘বিদ্যাসুন্দর’.
-   - Famous line: ‘আমার সন্তান যেন থাকে দুধে-ভাতে’ (prayer of Ishwari Patni).
-   - 1760–1860 is called the *যুগসন্ধিক্ষণ* or dark age (অন্ধকার যুগ is 1201–1350).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ‘অন্নদামঙ্গল’-এর অংশ তিনটি; দ্বিতীয়টির নাম ‘বিদ্যাসুন্দর’।
+   - বিখ্যাত পঙ্‌ক্তি: ‘আমার সন্তান যেন থাকে দুধে-ভাতে’ (ঈশ্বরী পাটনীর প্রার্থনা)।
+   - ১৭৬০–১৮৬০ সময়কালকে বলা হয় *যুগসন্ধিক্ষণ* (আর অন্ধকার যুগ ধরা হয় ১২০১–১৩৫০)।
 
    </blockquote>
    </details>
