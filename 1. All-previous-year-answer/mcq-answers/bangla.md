@@ -2809,19 +2809,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) সবকটি.** 'বাগযন্ত্র' means all the body organs that work together to produce speech sounds. The voice box (স্বরযন্ত্র), the lungs (ফুসফুস) and the teeth (দাঁত) are all part of it.
+   **সঠিক উত্তর: (ঘ) সবকটি।** ‘বাগযন্ত্র’ বলতে বোঝায় শরীরের সেই সব প্রত্যঙ্গ, যারা একসঙ্গে কাজ করে ধ্বনি সৃষ্টি করে। স্বরযন্ত্র, ফুসফুস ও দাঁত — সবই এর অন্তর্ভুক্ত।
 
-   Speech starts in the lungs, which push air up. The air passes through the windpipe to the voice box (larynx), where the vocal cords (স্বরতন্ত্রী) can vibrate. Then the tongue, teeth, lips, palate and nose shape the air into different sounds. Because every one of these organs takes part, each is a part of বাগযন্ত্র.
+   কথা বলা শুরু হয় ফুসফুস থেকে, যা বাতাসকে ওপরের দিকে ঠেলে দেয়। সেই বাতাস শ্বাসনালি পেরিয়ে পৌঁছায় স্বরযন্ত্রে (larynx), যেখানে স্বরতন্ত্রী কম্পিত হতে পারে। এরপর জিহ্বা, দাঁত, ঠোঁট, তালু ও নাক সেই বাতাসকে বিভিন্ন ধ্বনিতে রূপ দেয়। এই প্রতিটি প্রত্যঙ্গই যেহেতু ধ্বনি সৃষ্টিতে অংশ নেয়, তাই প্রত্যেকটিই বাগযন্ত্রের অংশ।
 
-   **Why the other options alone are incomplete**
+   **বাকি অপশনগুলো একা কেন অসম্পূর্ণ**
 
-   - (ক) স্বরযন্ত্র, (খ) ফুসফুস, (গ) দাঁত — each is correct on its own, but choosing one would leave out the others. When all are correct, "সবকটি" is the answer.
+   - (ক) স্বরযন্ত্র, (খ) ফুসফুস, (গ) দাঁত — প্রতিটিই আলাদাভাবে শুদ্ধ, কিন্তু যেকোনো একটি বেছে নিলে বাকিগুলো বাদ পড়ে যায়। সবগুলোই শুদ্ধ হলে উত্তর হয় "সবকটি"।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Parts of বাগযন্ত্র: ফুসফুস, শ্বাসনালি, স্বরযন্ত্র (larynx), স্বরতন্ত্রী (vocal cords), গলনালি, মুখবিবর, জিহ্বা, দাঁত, দন্তমূল, তালু (hard and soft), আলজিভ, ঠোঁট, নাসারন্ধ্র.
-   - The smallest unit of sound made by বাগযন্ত্র is ধ্বনি; the written sign of a sound is বর্ণ.
-   - The **ফুসফুস** is the source of the air stream; the **স্বরতন্ত্রী** decides whether a sound is ঘোষ (voiced) or অঘোষ (voiceless).
+   - বাগযন্ত্রের অংশ: ফুসফুস, শ্বাসনালি, স্বরযন্ত্র (larynx), স্বরতন্ত্রী (vocal cords), গলনালি, মুখবিবর, জিহ্বা, দাঁত, দন্তমূল, তালু (শক্ত ও নরম), আলজিভ, ঠোঁট, নাসারন্ধ্র।
+   - বাগযন্ত্র দিয়ে সৃষ্ট ক্ষুদ্রতম ধ্বনি-একক হলো ধ্বনি; আর ধ্বনির লিখিত চিহ্ন হলো বর্ণ।
+   - **ফুসফুস** হলো বায়ুপ্রবাহের উৎস; আর **স্বরতন্ত্রী** ঠিক করে দেয় ধ্বনিটি ঘোষ হবে না অঘোষ।
 
    </blockquote>
    </details>
@@ -2838,19 +2838,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) কণ্ঠ্য ধ্বনি.** The first group of consonants — ক, খ, গ, ঘ, ঙ (the ক-বর্গ) — is spoken by raising the back of the tongue (জিহ্বামূল) to the soft palate near the throat. Bangla grammar calls them 'কণ্ঠ্য' (throat sounds); some books also call them 'জিহ্বামূলীয়'.
+   **সঠিক উত্তর: (গ) কণ্ঠ্য ধ্বনি।** ব্যঞ্জনবর্ণের প্রথম বর্গ — ক, খ, গ, ঘ, ঙ (ক-বর্গ) — উচ্চারিত হয় জিহ্বামূলকে গলার কাছে নরম তালুতে ঠেকিয়ে। বাংলা ব্যাকরণে এদের বলা হয় ‘কণ্ঠ্য’ ধ্বনি; কোনো কোনো বইয়ে ‘জিহ্বামূলীয়’ও বলা হয়।
 
-   Consonants are grouped by their উচ্চারণস্থান — the place in the mouth where the air is blocked. Each বর্গ (row of five letters) in the alphabet shares one place.
+   ব্যঞ্জনধ্বনিকে ভাগ করা হয় উচ্চারণস্থান অনুসারে — অর্থাৎ মুখের ঠিক কোন জায়গায় বাতাস বাধা পায় তার ভিত্তিতে। বর্ণমালার প্রতিটি বর্গের (পাঁচটি বর্ণের সারি) উচ্চারণস্থান একই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) তালব্য ধ্বনি — the চ-বর্গ (চ, ছ, জ, ঝ, ঞ), spoken at the hard palate.
-   - (খ) ঘোষ ধ্বনি — this is not a place; it is a type (voiced). Only গ, ঘ, ঙ of this row are ঘোষ; ক and খ are অঘোষ.
-   - (ঘ) ককুয্য ধ্বনি — not a real term.
+   - (ক) তালব্য ধ্বনি — চ-বর্গ (চ, ছ, জ, ঝ, ঞ), যা শক্ত তালুতে উচ্চারিত হয়।
+   - (খ) ঘোষ ধ্বনি — এটি উচ্চারণস্থান নয়, ধ্বনির প্রকৃতি (ঘোষবান)। এই সারির কেবল গ, ঘ, ঙ ঘোষ; ক ও খ অঘোষ।
+   - (ঘ) ককুয্য ধ্বনি — এমন কোনো পরিভাষাই নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | বর্গ | Letters | Place name |
+   | বর্গ | বর্ণ | উচ্চারণস্থানের নাম |
    |---|---|---|
    | ক-বর্গ | ক খ গ ঘ ঙ | কণ্ঠ্য / জিহ্বামূলীয় |
    | চ-বর্গ | চ ছ জ ঝ ঞ | তালব্য |
@@ -2873,19 +2873,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) ফ, ভ, ঘ, ধ.** All four are মহাপ্রাণ consonants. A মহাপ্রাণ (aspirated) sound is spoken with a strong puff of breath; an অল্পপ্রাণ (unaspirated) sound is spoken with little breath.
+   **সঠিক উত্তর: (ঘ) ফ, ভ, ঘ, ধ।** চারটিই মহাপ্রাণ ব্যঞ্জন। মহাপ্রাণ ধ্বনি উচ্চারিত হয় জোরালো শ্বাসপ্রবাহের সঙ্গে; আর অল্পপ্রাণ ধ্বনি উচ্চারিত হয় কম শ্বাসে।
 
-   In each বর্গ of five letters, the **2nd and 4th** letters are মহাপ্রাণ and the **1st and 3rd** are অল্পপ্রাণ. ফ is the 2nd and ভ the 4th of the প-বর্গ, ঘ is the 4th of the ক-বর্গ and ধ is the 4th of the ত-বর্গ. So every letter in option (ঘ) is মহাপ্রাণ.
+   পাঁচটি বর্ণের প্রতিটি বর্গে **২য় ও ৪র্থ** বর্ণ মহাপ্রাণ, আর **১ম ও ৩য়** বর্ণ অল্পপ্রাণ। ফ হলো প-বর্গের ২য় এবং ভ ৪র্থ, ঘ হলো ক-বর্গের ৪র্থ, আর ধ হলো ত-বর্গের ৪র্থ বর্ণ। সুতরাং (ঘ) অপশনের প্রতিটি বর্ণই মহাপ্রাণ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ট, ক, ব, ত — all are 1st/3rd letters, i.e. অল্পপ্রাণ.
-   - (খ) দ, স, খ, হ — 'দ' (3rd letter) and 'স' are অল্পপ্রাণ, so the set is mixed. ('খ' and 'হ' are মহাপ্রাণ.)
-   - (গ) ট, ব, খ, গ — only 'খ' is মহাপ্রাণ.
+   - (ক) ট, ক, ব, ত — সবগুলোই ১ম/৩য় বর্ণ, অর্থাৎ অল্পপ্রাণ।
+   - (খ) দ, স, খ, হ — ‘দ’ (৩য় বর্ণ) ও ‘স’ অল্পপ্রাণ, তাই সেটটি মিশ্র। (‘খ’ ও ‘হ’ অবশ্য মহাপ্রাণ।)
+   - (গ) ট, ব, খ, গ — এর মধ্যে কেবল ‘খ’ মহাপ্রাণ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | বর্গ | অল্পপ্রাণ (1st, 3rd) | মহাপ্রাণ (2nd, 4th) |
+   | বর্গ | অল্পপ্রাণ (১ম, ৩য়) | মহাপ্রাণ (২য়, ৪র্থ) |
    |---|---|---|
    | ক | ক, গ | খ, ঘ |
    | চ | চ, জ | ছ, ঝ |
@@ -2893,8 +2893,8 @@
    | ত | ত, দ | থ, ধ |
    | প | প, ব | ফ, ভ |
 
-   - ঘোষ (voiced) = 3rd, 4th, 5th letters; অঘোষ (voiceless) = 1st, 2nd letters.
-   - So ঘ, ঝ, ঢ, ধ, ভ are both ঘোষ **and** মহাপ্রাণ.
+   - ঘোষ = ৩য়, ৪র্থ, ৫ম বর্ণ; অঘোষ = ১ম, ২য় বর্ণ।
+   - সুতরাং ঘ, ঝ, ঢ, ধ, ভ একই সঙ্গে ঘোষ **এবং** মহাপ্রাণ।
 
    </blockquote>
    </details>
@@ -2911,25 +2911,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) শুন্দোর্.** In standard (প্রমিত) Bangla, 'সুন্দর' is pronounced [শুন্‌দোর্] — "shun-dor".
+   **সঠিক উত্তর: (খ) শুন্দোর্।** প্রমিত বাংলায় ‘সুন্দর’ শব্দটির উচ্চারণ [শুন্‌দোর্]।
 
-   Three pronunciation rules work together here:
+   এখানে একসঙ্গে তিনটি উচ্চারণবিধি কাজ করছে:
 
-   - **স → শ:** at the start of most Bangla words, a single 'স' is spoken like 'শ' ([sh]). So 'সু' becomes [শু].
-   - **Middle অ → ও:** in many two- and three-syllable words, an inherent অ in the middle is spoken as ও, as in কলম [কলোম্] and বাদল [বাদোল্]. So 'দ' becomes [দো].
-   - **Final অ dropped:** the last letter of the word is spoken with হসন্ত (no vowel). So 'র' becomes [র্].
+   - **স → শ:** বেশির ভাগ বাংলা শব্দের শুরুতে একক ‘স’ উচ্চারিত হয় ‘শ’-এর মতো। তাই ‘সু’ হয়ে যায় [শু]।
+   - **মধ্যের অ → ও:** দুই বা তিন অক্ষরের অনেক শব্দে মধ্যবর্তী অন্তর্নিহিত অ উচ্চারিত হয় ও-এর মতো, যেমন কলম [কলোম্] ও বাদল [বাদোল্]। তাই ‘দ’ হয়ে যায় [দো]।
+   - **শেষের অ লোপ:** শব্দের শেষ বর্ণটি হসন্ত হয়ে উচ্চারিত হয় (স্বরধ্বনি ছাড়া)। তাই ‘র’ হয়ে যায় [র্]।
 
-   Putting it together: [শু] + [ন্] + [দো] + [র্] = [শুন্দোর্].
+   সব মিলিয়ে: [শু] + [ন্] + [দো] + [র্] = [শুন্দোর্]।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) শুন্দর্ — keeps the middle sound as অ; that is not how the word is spoken.
-   - (গ) সুন্দর — this is the spelling, not the pronunciation; it keeps a dental [s].
-   - (ঘ) শোন্দর্ — changes the first vowel উ to ও, which never happens here.
+   - (ক) শুন্দর্ — মধ্যের ধ্বনিটিকে অ রেখে দিয়েছে; বাস্তবে শব্দটি এভাবে উচ্চারিত হয় না।
+   - (গ) সুন্দর — এটি বানান, উচ্চারণ নয়; এতে দন্ত্য [স]-ধ্বনিই রয়ে যাচ্ছে।
+   - (ঘ) শোন্দর্ — প্রথম স্বরধ্বনি উ-কে ও করে দিয়েছে, যা এখানে কখনোই হয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | প্রমিত উচ্চারণ |
+   | শব্দ | প্রমিত উচ্চারণ |
    |---|---|
    | সুন্দর | শুন্‌দোর্ |
    | দক্ষ | দোক্‌খো |
@@ -2952,19 +2952,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) দন্তমূলীয়.** In 'আসমান' the letter 'স' is spoken as a real [s] sound (not as [শ]). To make [s], the tip of the tongue comes close to the gum ridge just behind the upper teeth (দন্তমূল). So its place of articulation is 'দন্তমূলীয়' (alveolar).
+   **সঠিক উত্তর: (খ) দন্তমূলীয়।** ‘আসমান’ শব্দে ‘স’ বর্ণটি প্রকৃত [স] ধ্বনি হিসেবেই উচ্চারিত হয় ([শ] নয়)। [স] উচ্চারণ করতে জিহ্বার ডগা উপরের দাঁতের ঠিক পেছনের মাড়িতে, অর্থাৎ দন্তমূলের কাছাকাছি আসে। তাই এর উচ্চারণস্থান ‘দন্তমূলীয়’ (alveolar)।
 
-   The উচ্চারণস্থান (place of articulation) of a consonant is the spot where the tongue or lips block the air. The NCTB school grammar (class 9-10) puts ন, র, ল and the [s]-sound of স in the দন্তমূলীয় group, while দন্ত্য is only ত, থ, দ, ধ, where the tongue touches the teeth themselves. Its own example is 'সালাম'. 'আসমান' is a Persian loanword of the same kind: loanwords keep the [s] sound, which is why the question picks this word.
+   ব্যঞ্জনধ্বনির উচ্চারণস্থান মানে মুখের যে জায়গায় জিহ্বা বা ঠোঁট বাতাসকে বাধা দেয়। এনসিটিবির নবম-দশম শ্রেণির ব্যাকরণে ন, র, ল এবং স-এর [স]-ধ্বনিকে দন্তমূলীয় গোষ্ঠীতে রাখা হয়েছে, আর দন্ত্য বলা হয়েছে কেবল ত, থ, দ, ধ-কে, যেখানে জিহ্বা দাঁতেই স্পর্শ করে। বইয়ের নিজস্ব উদাহরণ ‘সালাম’। ‘আসমান’ও সেই একই ধরনের একটি ফারসি আগন্তুক শব্দ: আগন্তুক শব্দে [স]-ধ্বনি অটুট থাকে, আর সে কারণেই প্রশ্নে এই শব্দটি বেছে নেওয়া হয়েছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ওষ্ঠ্য — made with the lips: প, ফ, ব, ভ, ম.
-   - (গ) দন্ত্য — tongue against the upper teeth: ত, থ, দ, ধ. The letter is *named* "দন্ত্য স" in the alphabet, which is the trap, but the [s] sound is made at the gum ridge.
-   - (ঘ) দন্তোষ্ঠ্য — lower lip against upper teeth, like English [f] and [v].
+   - (ক) ওষ্ঠ্য — ঠোঁট দিয়ে উচ্চারিত: প, ফ, ব, ভ, ম।
+   - (গ) দন্ত্য — জিহ্বা উপরের দাঁতে ঠেকিয়ে উচ্চারিত: ত, থ, দ, ধ। বর্ণমালায় বর্ণটির *নামই* "দন্ত্য স", আর সেটিই এখানকার ফাঁদ; কিন্তু [স]-ধ্বনিটি তৈরি হয় দন্তমূলে।
+   - (ঘ) দন্তোষ্ঠ্য — নিচের ঠোঁট উপরের দাঁতে ঠেকিয়ে উচ্চারিত, যেমন ইংরেজি [f] ও [v]।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | উচ্চারণস্থান | Consonants |
+   | উচ্চারণস্থান | ব্যঞ্জনবর্ণ |
    |---|---|
    | ওষ্ঠ্য | প ফ ব ভ ম |
    | দন্ত্য | ত থ দ ধ |
@@ -2989,30 +2989,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) দোকখো.** The standard (প্রমিত) pronunciation of 'দক্ষ' is [দোক্‌খো].
+   **সঠিক উত্তর: (ক) দোকখো।** ‘দক্ষ’ শব্দটির প্রমিত উচ্চারণ [দোক্‌খো]।
 
-   Two rules explain it:
+   দুটি বিধি দিয়ে এটি ব্যাখ্যা করা যায়:
 
-   - **The conjunct ক্ষ is spoken as [ক্‌খ].** In the middle or end of a word, 'ক্ষ' sounds like 'ক' + 'খ' joined, e.g. লক্ষ [লোক্‌খো], পক্ষ [পোক্‌খো].
-   - **অ → ও:** when the first অ of a word is followed by 'ক্ষ' or a য-ফলা conjunct, that অ is spoken as ও. A final অ after a conjunct is also spoken as ও. So 'দ' becomes [দো] and the end becomes [খো].
+   - **যুক্তবর্ণ ক্ষ উচ্চারিত হয় [ক্‌খ] রূপে।** শব্দের মাঝে বা শেষে ‘ক্ষ’ শোনায় ‘ক’ + ‘খ’ জোড়া লাগা ধ্বনির মতো, যেমন লক্ষ [লোক্‌খো], পক্ষ [পোক্‌খো]।
+   - **অ → ও:** শব্দের প্রথম অ-এর পরে ‘ক্ষ’ বা য-ফলাযুক্ত যুক্তব্যঞ্জন থাকলে সেই অ উচ্চারিত হয় ও-এর মতো। আবার যুক্তব্যঞ্জনের পরে শব্দের শেষের অ-ও উচ্চারিত হয় ও রূপে। তাই ‘দ’ হয় [দো] আর শেষটা হয় [খো]।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) দোকখু — the final sound is [ও], not [উ].
-   - (গ) দকখো — the first vowel is not kept as অ; it becomes ও.
-   - (ঘ) দককো — 'ক্ষ' is not spoken as [ক্ক]; the second part is the aspirated [খ].
+   - (খ) দোকখু — শেষের ধ্বনিটি [ও], [উ] নয়।
+   - (গ) দকখো — প্রথম স্বরধ্বনিটি অ থাকে না; তা ও হয়ে যায়।
+   - (ঘ) দককো — ‘ক্ষ’ কখনোই [ক্ক] রূপে উচ্চারিত হয় না; এর দ্বিতীয় অংশটি মহাপ্রাণ [খ]।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | প্রমিত উচ্চারণ |
+   | শব্দ | প্রমিত উচ্চারণ |
    |---|---|
    | দক্ষ | দোক্‌খো |
    | লক্ষ | লোক্‌খো |
    | পক্ষ | পোক্‌খো |
    | অধ্যক্ষ | ওদ্‌ধোক্‌খো |
-   | ক্ষমা (at start) | খমা |
+   | ক্ষমা (শব্দের শুরুতে) | খমা |
 
-   - At the start of a word 'ক্ষ' sounds like [খ] (ক্ষমা → খমা); inside a word it is [ক্‌খ].
+   - শব্দের শুরুতে ‘ক্ষ’ শোনায় [খ]-এর মতো (ক্ষমা → খমা); আর শব্দের ভেতরে তা হয় [ক্‌খ]।
 
    </blockquote>
    </details>
@@ -3029,25 +3029,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ৭ টি.** Bangla has **7** মৌলিক স্বরধ্বনি (basic vowel sounds): ই, এ, অ্যা, আ, অ, ও, উ.
+   **সঠিক উত্তর: (খ) ৭ টি।** বাংলায় মৌলিক স্বরধ্বনির সংখ্যা **৭**টি: ই, এ, অ্যা, আ, অ, ও, উ।
 
-   A মৌলিক স্বরধ্বনি is a pure vowel sound that cannot be broken into two smaller vowel sounds. The alphabet has 11 vowel letters (স্বরবর্ণ), but some of them are not pure sounds: 'ঐ' (= ও + ই) and 'ঔ' (= ও + উ) are যৌগিক স্বর (diphthongs), 'ঋ' is spoken like [রি], and 'ঈ', 'ঊ' sound the same as 'ই', 'উ'. On the other hand the sound [অ্যা] has no separate letter but is a real basic vowel.
+   মৌলিক স্বরধ্বনি হলো এমন বিশুদ্ধ স্বরধ্বনি, যাকে ভেঙে আরও ছোট দুটি স্বরধ্বনিতে ভাগ করা যায় না। বর্ণমালায় স্বরবর্ণ আছে ১১টি, কিন্তু তার সবগুলো বিশুদ্ধ ধ্বনি নয়: ‘ঐ’ (= ও + ই) ও ‘ঔ’ (= ও + উ) যৌগিক স্বর, ‘ঋ’ উচ্চারিত হয় [রি]-এর মতো, আর ‘ঈ’, ‘ঊ’-এর উচ্চারণ ‘ই’, ‘উ’-র মতোই। অন্যদিকে [অ্যা] ধ্বনিটির আলাদা কোনো বর্ণ না থাকলেও এটি একটি প্রকৃত মৌলিক স্বরধ্বনি।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ১১ টি — this is the number of vowel **letters** (স্বরবর্ণ), not basic vowel sounds.
-   - (গ) ৮ টি and (ঘ) ৫ টি — neither matches the standard count.
+   - (ক) ১১ টি — এটি স্বর**বর্ণ**-এর সংখ্যা, মৌলিক স্বরধ্বনির নয়।
+   - (গ) ৮ টি এবং (ঘ) ৫ টি — কোনোটিই প্রমিত সংখ্যার সঙ্গে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Number |
+   | তথ্য | সংখ্যা |
    |---|---|
-   | মৌলিক স্বরধ্বনি | 7 (ই এ অ্যা আ অ ও উ) |
-   | স্বরবর্ণ (letters) | 11 |
-   | যৌগিক স্বরবর্ণ | 2 (ঐ, ঔ) |
-   | ব্যঞ্জনবর্ণ | 39 |
-   | মোট বর্ণ | 50 |
-   | মাত্রাহীন বর্ণ | 10 (এ ঐ ও ঔ ঙ ঞ ৎ ং ঃ ঁ) |
+   | মৌলিক স্বরধ্বনি | ৭ (ই এ অ্যা আ অ ও উ) |
+   | স্বরবর্ণ | ১১ |
+   | যৌগিক স্বরবর্ণ | ২ (ঐ, ঔ) |
+   | ব্যঞ্জনবর্ণ | ৩৯ |
+   | মোট বর্ণ | ৫০ |
+   | মাত্রাহীন বর্ণ | ১০ (এ ঐ ও ঔ ঙ ঞ ৎ ং ঃ ঁ) |
 
    </blockquote>
    </details>
@@ -3064,26 +3064,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ধ্বনিতত্ব** (correct spelling: 'ধ্বনিতত্ত্ব'). Phonology is the part of grammar that studies speech sounds — how they are made, grouped and changed. Its Bangla term is 'ধ্বনিতত্ত্ব'.
+   **সঠিক উত্তর: (ক) ধ্বনিতত্ব** (শুদ্ধ বানান: ‘ধ্বনিতত্ত্ব’)। Phonology হলো ব্যাকরণের সেই অংশ, যেখানে ধ্বনি নিয়ে আলোচনা হয় — ধ্বনি কীভাবে সৃষ্টি হয়, কীভাবে শ্রেণিবদ্ধ হয় ও কীভাবে পরিবর্তিত হয়। এর বাংলা পরিভাষা ‘ধ্বনিতত্ত্ব’।
 
-   Bangla grammar books divide grammar into four main parts, and each one has an English name. The option's spelling drops one 'ত' (it should be তত্ত্ব), but it clearly means ধ্বনিতত্ত্ব.
+   বাংলা ব্যাকরণের বইগুলোতে ব্যাকরণকে চারটি প্রধান ভাগে ভাগ করা হয়, আর প্রতিটির একটি করে ইংরেজি নামও আছে। অপশনটির বানানে একটি ‘ত’ বাদ পড়েছে (হওয়া উচিত তত্ত্ব), তবে এর দ্বারা স্পষ্টতই ধ্বনিতত্ত্ব বোঝানো হয়েছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) রূপতত্ত্ব — Morphology: the study of word forms (শব্দ ও পদ).
-   - (গ) বাক্যতত্ত্ব — Syntax: the study of sentences.
-   - (ঘ) অর্থতত্ত্ব — Semantics: the study of meaning.
+   - (খ) রূপতত্ত্ব — Morphology: শব্দ ও পদের রূপ নিয়ে আলোচনা।
+   - (গ) বাক্যতত্ত্ব — Syntax: বাক্য নিয়ে আলোচনা।
+   - (ঘ) অর্থতত্ত্ব — Semantics: অর্থ নিয়ে আলোচনা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | English | Bangla | Studies |
+   | English | বাংলা | যা নিয়ে আলোচনা |
    |---|---|---|
-   | Phonology | ধ্বনিতত্ত্ব | sounds, letters, সন্ধি, উচ্চারণ |
-   | Morphology | রূপতত্ত্ব / শব্দতত্ত্ব | words, প্রত্যয়, বিভক্তি, সমাস |
-   | Syntax | বাক্যতত্ত্ব / পদক্রম | sentences, বাক্যের গঠন |
-   | Semantics | অর্থতত্ত্ব | meaning, বাগধারা, সমার্থক শব্দ |
+   | Phonology | ধ্বনিতত্ত্ব | ধ্বনি, বর্ণ, সন্ধি, উচ্চারণ |
+   | Morphology | রূপতত্ত্ব / শব্দতত্ত্ব | শব্দ, প্রত্যয়, বিভক্তি, সমাস |
+   | Syntax | বাক্যতত্ত্ব / পদক্রম | বাক্য, বাক্যের গঠন |
+   | Semantics | অর্থতত্ত্ব | অর্থ, বাগধারা, সমার্থক শব্দ |
 
-   - সন্ধি is studied under ধ্বনিতত্ত্ব; সমাস is studied under রূপতত্ত্ব.
+   - সন্ধি আলোচিত হয় ধ্বনিতত্ত্বে; আর সমাস আলোচিত হয় রূপতত্ত্বে।
 
    </blockquote>
    </details>
@@ -3100,23 +3100,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ত-বর্গ.** By the ণত্ব বিধান (the rules for using মূর্ধন্য 'ণ'), a nasal joined with a ত-বর্গ letter (ত, থ, দ, ধ) is always দন্ত্য 'ন', never 'ণ'. Examples: অন্ত, গ্রন্থ, বৃন্দ, ক্রন্দন.
+   **সঠিক উত্তর: (খ) ত-বর্গ।** ণত্ব বিধান (মূর্ধন্য ‘ণ’ ব্যবহারের নিয়ম) অনুসারে ত-বর্গের বর্ণের (ত, থ, দ, ধ) সঙ্গে যুক্ত নাসিক্যধ্বনি সবসময় দন্ত্য ‘ন’ হয়, কখনোই ‘ণ’ নয়। উদাহরণ: অন্ত, গ্রন্থ, বৃন্দ, ক্রন্দন।
 
-   The reason is the place of articulation. ত-বর্গ letters are দন্ত্য (tongue touching the teeth), so the nasal that joins them is also the দন্ত্য nasal 'ন'. ট-বর্গ letters are মূর্ধন্য, so the nasal before them is the মূর্ধন্য nasal 'ণ': ঘণ্টা, কণ্ঠ, কাণ্ড, দণ্ড.
+   এর কারণ উচ্চারণস্থান। ত-বর্গের বর্ণগুলো দন্ত্য (জিহ্বা দাঁতে স্পর্শ করে), তাই এদের সঙ্গে যুক্ত নাসিক্যধ্বনিটিও দন্ত্য নাসিক্য ‘ন’ হয়। আবার ট-বর্গের বর্ণগুলো মূর্ধন্য, তাই এদের আগে বসে মূর্ধন্য নাসিক্য ‘ণ’: ঘণ্টা, কণ্ঠ, কাণ্ড, দণ্ড।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) ট-বর্গ — the opposite case: before ট, ঠ, ড, ঢ the nasal is always 'ণ' (কণ্টক, লুণ্ঠন).
-   - (গ) প-বর্গ and (ঘ) ক-বর্গ — these rows do not take ণ/ন as a joined nasal before them in the normal way (they use ম and ঙ: কম্প, অঙ্ক). In ণত্ব বিধান these letters matter only when they come **between** ঋ/র/ষ and ন, which turns ন into ণ (e.g. শ্রবণ, অর্পণ).
+   - (ক) ট-বর্গ — ঠিক উল্টো ক্ষেত্র: ট, ঠ, ড, ঢ-এর আগে নাসিক্যধ্বনি সবসময় ‘ণ’ হয় (কণ্টক, লুণ্ঠন)।
+   - (গ) প-বর্গ ও (ঘ) ক-বর্গ — এই বর্গগুলোর আগে স্বাভাবিক নিয়মে যুক্ত নাসিক্য হিসেবে ণ/ন বসে না (এদের ক্ষেত্রে বসে ম ও ঙ: কম্প, অঙ্ক)। ণত্ব বিধানে এই বর্ণগুলোর গুরুত্ব কেবল তখনই, যখন এরা ঋ/র/ষ এবং ন-এর **মাঝখানে** পড়ে, আর তাতে ন হয়ে যায় ণ (যেমন শ্রবণ, অর্পণ)।
 
-   **Remember for the exam (ণত্ব বিধান)**
+   **পরীক্ষার জন্য মনে রাখুন (ণত্ব বিধান)**
 
-   - ঋ, র, ষ-এর পরে ন → ণ: ঋণ, বর্ণ, বিষ্ণু.
-   - ঋ/র/ষ and ন-এর মাঝে স্বর, ক-বর্গ, প-বর্গ, য, য়, হ, ং থাকলেও ণ: শ্রবণ, কৃপণ, রামায়ণ.
-   - ট-বর্গের আগে সবসময় ণ: ঘণ্টা, কণ্ঠ.
-   - ত-বর্গের আগে সবসময় ন: অন্ত, পন্থা.
-   - বিদেশি শব্দে ণ হয় না: কোরান, জার্মান.
-   - সমাসবদ্ধ শব্দে সাধারণত ণ হয় না: ত্রিনয়ন, সর্বনাম.
+   - ঋ, র, ষ-এর পরে ন → ণ: ঋণ, বর্ণ, বিষ্ণু।
+   - ঋ/র/ষ এবং ন-এর মাঝে স্বরবর্ণ, ক-বর্গ, প-বর্গ, য, য়, হ, ং থাকলেও ণ হয়: শ্রবণ, কৃপণ, রামায়ণ।
+   - ট-বর্গের আগে সবসময় ণ: ঘণ্টা, কণ্ঠ।
+   - ত-বর্গের আগে সবসময় ন: অন্ত, পন্থা।
+   - বিদেশি শব্দে ণ হয় না: কোরান, জার্মান।
+   - সমাসবদ্ধ শব্দে সাধারণত ণ হয় না: ত্রিনয়ন, সর্বনাম।
 
    </blockquote>
    </details>
@@ -3133,29 +3133,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ. 'ব্যঞ্জনদ্বিত্ব'.** In 'বড় > বড্ড' the consonant sound is said twice ('ড্ড') to give the word extra force. Doubling a consonant like this is called 'ব্যঞ্জনদ্বিত্ব' (consonant doubling).
+   **সঠিক উত্তর: ঘ. ‘ব্যঞ্জনদ্বিত্ব’।** ‘বড় > বড্ড’-তে শব্দটিকে বাড়তি জোর দিতে ব্যঞ্জনধ্বনিটি দুবার উচ্চারিত হয়েছে (‘ড্ড’)। এভাবে ব্যঞ্জন দ্বিগুণ হওয়াকে বলে ‘ব্যঞ্জনদ্বিত্ব’।
 
-   Sound change ('ধ্বনি পরিবর্তন') means a word's sounds change in everyday speech. In 'ব্যঞ্জনদ্বিত্ব' nothing is added or dropped in meaning; the speaker only stresses the word by pressing on one consonant twice. 'বড্ড' means "very / too much" and sounds stronger than 'বড়'. Other common examples are 'পাকা > পাক্কা', 'সকাল > সক্কাল' and 'ছোট > ছোট্ট'.
+   ধ্বনি পরিবর্তন বলতে বোঝায়, দৈনন্দিন উচ্চারণে কোনো শব্দের ধ্বনি বদলে যাওয়া। ‘ব্যঞ্জনদ্বিত্বে’ অর্থে কিছু যোগ বা বাদ পড়ে না; বক্তা কেবল একটি ব্যঞ্জনে দুবার চাপ দিয়ে শব্দটিকে জোরালো করেন। ‘বড্ড’ মানে "খুব / অত্যন্ত", আর শুনতে এটি ‘বড়’-র চেয়ে জোরালো। আরও পরিচিত উদাহরণ ‘পাকা > পাক্কা’, ‘সকাল > সক্কাল’ ও ‘ছোট > ছোট্ট’।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - ক. 'বিষমীভবন' (dissimilation): two **same** consonants become different, e.g. 'শরীর > শরীল'.
-   - খ. 'সমীভবন' (assimilation): two **different** neighbouring consonants become the same, e.g. 'জন্ম > জম্ম'. In 'বড়' there is only one consonant to start with.
-   - গ. 'ব্যঞ্জন বিকৃতি': one consonant turns into a different consonant, e.g. 'কবাট > কপাট'.
+   - ক. ‘বিষমীভবন’: দুটি **একই** ব্যঞ্জন ভিন্ন হয়ে যায়, যেমন ‘শরীর > শরীল’।
+   - খ. ‘সমীভবন’: পাশাপাশি থাকা দুটি **ভিন্ন** ব্যঞ্জন এক হয়ে যায়, যেমন ‘জন্ম > জম্ম’। কিন্তু ‘বড়’ শব্দে শুরুতেই ব্যঞ্জন আছে একটিমাত্র।
+   - গ. ‘ব্যঞ্জন বিকৃতি’: একটি ব্যঞ্জন বদলে আরেকটি ব্যঞ্জন হয়ে যায়, যেমন ‘কবাট > কপাট’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | What happens | Example |
+   | ধরন | যা ঘটে | উদাহরণ |
    |---|---|---|
-   | 'অপিনিহিতি' | an 'ই'/'উ' is said earlier than its place | 'আজি > আইজ', 'সাধু > সাউধ' |
-   | 'স্বরসঙ্গতি' | one vowel becomes like another vowel | 'দেশি > দিশি', 'মুলা > মুলো' |
-   | 'ধ্বনি বিপর্যয়' | two consonants swap places | 'বাক্স > বাস্ক', 'পিশাচ > পিচাশ' |
-   | 'সমীভবন' | two different consonants become alike | 'জন্ম > জম্ম' |
-   | 'বিষমীভবন' | two same consonants become different | 'শরীর > শরীল', 'লাল > নাল' |
-   | 'ব্যঞ্জনদ্বিত্ব' | a consonant is doubled for stress | 'পাকা > পাক্কা', 'সকাল > সক্কাল' |
-   | 'ব্যঞ্জন বিকৃতি' | one consonant turns into another | 'কবাট > কপাট', 'ধোবা > ধোপা' |
-   | 'স্বরভক্তি' / 'বিপ্রকর্ষ' | a vowel is inserted inside a conjunct | 'প্রীতি > পিরীতি' |
-   | 'সম্প্রকর্ষ' / 'স্বরলোপ' | a vowel is dropped | 'জানালা > জান্‌লা' |
+   | ‘অপিনিহিতি’ | ‘ই’/‘উ’ তার স্বস্থানের আগেই উচ্চারিত হয় | ‘আজি > আইজ’, ‘সাধু > সাউধ’ |
+   | ‘স্বরসঙ্গতি’ | এক স্বরধ্বনি আরেক স্বরধ্বনির মতো হয়ে যায় | ‘দেশি > দিশি’, ‘মুলা > মুলো’ |
+   | ‘ধ্বনি বিপর্যয়’ | দুটি ব্যঞ্জন স্থান বদল করে | ‘বাক্স > বাস্ক’, ‘পিশাচ > পিচাশ’ |
+   | ‘সমীভবন’ | দুটি ভিন্ন ব্যঞ্জন একরূপ হয়ে যায় | ‘জন্ম > জম্ম’ |
+   | ‘বিষমীভবন’ | দুটি একই ব্যঞ্জন ভিন্ন হয়ে যায় | ‘শরীর > শরীল’, ‘লাল > নাল’ |
+   | ‘ব্যঞ্জনদ্বিত্ব’ | জোর দিতে ব্যঞ্জন দ্বিগুণ হয় | ‘পাকা > পাক্কা’, ‘সকাল > সক্কাল’ |
+   | ‘ব্যঞ্জন বিকৃতি’ | এক ব্যঞ্জন বদলে অন্য ব্যঞ্জন হয় | ‘কবাট > কপাট’, ‘ধোবা > ধোপা’ |
+   | ‘স্বরভক্তি’ / ‘বিপ্রকর্ষ’ | যুক্তব্যঞ্জনের ভেতরে স্বরধ্বনি যুক্ত হয় | ‘প্রীতি > পিরীতি’ |
+   | ‘সম্প্রকর্ষ’ / ‘স্বরলোপ’ | স্বরধ্বনি লোপ পায় | ‘জানালা > জান্‌লা’ |
 
    </blockquote>
    </details>
@@ -3167,25 +3167,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 'হ্ম' = 'হ্' + 'ম'.** The conjunct letter 'হ্ম' is formed by joining 'হ্' ('হ' without its built-in vowel) with 'ম'.
+   **উত্তর: ‘হ্ম’ = ‘হ্’ + ‘ম’।** ‘হ্ম’ যুক্তবর্ণটি গঠিত হয়েছে ‘হ্’ (অন্তর্নিহিত স্বরধ্বনিহীন ‘হ’)-এর সঙ্গে ‘ম’ যুক্ত হয়ে।
 
-   A conjunct letter ('যুক্তবর্ণ') is two or more consonants written together with no vowel between them. The sign '্' (called 'হসন্ত' or 'হস্‌চিহ্ন') shows that a consonant has lost its inherent 'অ' sound. So 'হ্ম' is read as h + m, as in 'ব্রাহ্মণ', 'ব্রহ্ম' and 'ব্রাহ্মী'.
+   যুক্তবর্ণ হলো দুই বা ততোধিক ব্যঞ্জনবর্ণ, যেগুলো মাঝখানে কোনো স্বরধ্বনি ছাড়াই একসঙ্গে লেখা হয়। ‘্’ চিহ্নটি (যার নাম ‘হসন্ত’ বা ‘হস্‌চিহ্ন’) বোঝায় যে ব্যঞ্জনটি তার অন্তর্নিহিত ‘অ’ ধ্বনি হারিয়েছে। তাই ‘হ্ম’ পড়া হয় হ্ + ম রূপে, যেমন ‘ব্রাহ্মণ’, ‘ব্রহ্ম’ ও ‘ব্রাহ্মী’ শব্দে।
 
-   A common trap is to confuse 'হ্ম' with 'ক্ষ্ম' (as in 'লক্ষ্মী'). They look a little alike but are made of different letters.
+   একটি প্রচলিত ফাঁদ হলো ‘হ্ম’-কে ‘ক্ষ্ম’-এর (যেমন ‘লক্ষ্মী’) সঙ্গে গুলিয়ে ফেলা। দেখতে কিছুটা কাছাকাছি হলেও এরা ভিন্ন ভিন্ন বর্ণ দিয়ে গঠিত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Conjunct | Made of | Example word |
+   | যুক্তবর্ণ | যা দিয়ে গঠিত | উদাহরণ শব্দ |
    |---|---|---|
-   | 'হ্ম' | 'হ্' + 'ম' | 'ব্রাহ্মণ' |
-   | 'হ্ন' | 'হ্' + 'ন' | 'চিহ্ন', 'অপরাহ্ন' |
-   | 'হ্ণ' | 'হ্' + 'ণ' | 'পূর্বাহ্ণ' |
-   | 'ক্ষ' | 'ক্' + 'ষ' | 'পক্ষ' |
-   | 'ক্ষ্ম' | 'ক্' + 'ষ্' + 'ম' | 'লক্ষ্মী', 'সূক্ষ্ম' |
-   | 'ক্ষ্ণ' | 'ক্' + 'ষ্' + 'ণ' | 'তীক্ষ্ণ' |
-   | 'জ্ঞ' | 'জ্' + 'ঞ' | 'বিজ্ঞান' |
-   | 'ঞ্চ' | 'ঞ্' + 'চ' | 'অঞ্চল' |
-   | 'ষ্ণ' | 'ষ্' + 'ণ' | 'কৃষ্ণ' |
+   | ‘হ্ম’ | ‘হ্’ + ‘ম’ | ‘ব্রাহ্মণ’ |
+   | ‘হ্ন’ | ‘হ্’ + ‘ন’ | ‘চিহ্ন’, ‘অপরাহ্ন’ |
+   | ‘হ্ণ’ | ‘হ্’ + ‘ণ’ | ‘পূর্বাহ্ণ’ |
+   | ‘ক্ষ’ | ‘ক্’ + ‘ষ’ | ‘পক্ষ’ |
+   | ‘ক্ষ্ম’ | ‘ক্’ + ‘ষ্’ + ‘ম’ | ‘লক্ষ্মী’, ‘সূক্ষ্ম’ |
+   | ‘ক্ষ্ণ’ | ‘ক্’ + ‘ষ্’ + ‘ণ’ | ‘তীক্ষ্ণ’ |
+   | ‘জ্ঞ’ | ‘জ্’ + ‘ঞ’ | ‘বিজ্ঞান’ |
+   | ‘ঞ্চ’ | ‘ঞ্’ + ‘চ’ | ‘অঞ্চল’ |
+   | ‘ষ্ণ’ | ‘ষ্’ + ‘ণ’ | ‘কৃষ্ণ’ |
 
    </blockquote>
    </details>
@@ -3203,28 +3203,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 'ঐ, ঔ'.** 'ঐ' and 'ঔ' are compound vowels ('যৌগিক স্বরধ্বনি'), not basic vowels ('মৌলিক স্বরধ্বনি'). (Options (a) and (d) are printed the same, so both carry this answer; the key marks (d).)
+   **সঠিক উত্তর: (ঘ) ‘ঐ, ঔ’।** ‘ঐ’ ও ‘ঔ’ হলো যৌগিক স্বরধ্বনি, মৌলিক স্বরধ্বনি নয়। (অপশন (ক) ও (ঘ) হুবহু একইভাবে ছাপা হয়েছে, তাই উত্তরটি দুটিতেই খাটে; প্রদত্ত উত্তরপত্রে (ঘ) চিহ্নিত।)
 
-   A basic vowel is one pure vowel sound that cannot be split further. A compound vowel, also called a diphthong, is two vowel sounds said together in one breath. 'ঐ' is roughly 'ও/অ' + 'ই' (as in 'বই' said quickly), and 'ঔ' is roughly 'ও/অ' + 'উ' (as in 'বউ'). Because they are made of two sounds, they are not basic.
+   মৌলিক স্বরধ্বনি হলো একটিমাত্র বিশুদ্ধ স্বরধ্বনি, যাকে আর ভাগ করা যায় না। আর যৌগিক স্বরধ্বনি, যাকে দ্বিস্বর বা diphthong-ও বলা হয়, হলো এক শ্বাসে একসঙ্গে উচ্চারিত দুটি স্বরধ্বনি। ‘ঐ’ মোটামুটি ‘ও/অ’ + ‘ই’ (দ্রুত উচ্চারিত ‘বই’-এর মতো), আর ‘ঔ’ মোটামুটি ‘ও/অ’ + ‘উ’ (যেমন ‘বউ’)। দুটি ধ্বনি দিয়ে গঠিত বলেই এরা মৌলিক নয়।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (b) 'আ' and 'ও' are both basic vowels.
-   - (c) 'ই' and 'ও' are both basic vowels.
+   - (খ) ‘আ’ ও ‘ও’ — দুটিই মৌলিক স্বরধ্বনি।
+   - (গ) ‘ই’ ও ‘ও’ — দুটিই মৌলিক স্বরধ্বনি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Number |
+   | তথ্য | সংখ্যা |
    |---|---|
-   | Vowel letters ('স্বরবর্ণ') | 11 |
-   | Basic vowel sounds ('মৌলিক স্বরধ্বনি') | 7: 'অ', 'আ', 'ই', 'উ', 'এ', 'ও', 'অ্যা' |
-   | Compound vowel letters ('যৌগিক স্বরবর্ণ') | 2: 'ঐ', 'ঔ' |
-   | Compound vowel sounds ('যৌগিক স্বরধ্বনি') | about 25 |
-   | Consonant letters ('ব্যঞ্জনবর্ণ') | 39 |
-   | Total letters | 50 |
+   | স্বরবর্ণ | ১১ |
+   | মৌলিক স্বরধ্বনি | ৭টি: ‘অ’, ‘আ’, ‘ই’, ‘উ’, ‘এ’, ‘ও’, ‘অ্যা’ |
+   | যৌগিক স্বরবর্ণ | ২টি: ‘ঐ’, ‘ঔ’ |
+   | যৌগিক স্বরধ্বনি | প্রায় ২৫টি |
+   | ব্যঞ্জনবর্ণ | ৩৯ |
+   | মোট বর্ণ | ৫০ |
 
-   - Bangla has only two compound vowel **letters**: 'ঐ' and 'ঔ'.
-   - The basic sound 'অ্যা' has no letter of its own; it is written with 'এ' or 'য-ফলা + আ-কার' (e.g. 'দেখা', 'ব্যাকরণ').
+   - বাংলায় যৌগিক স্বর**বর্ণ** মাত্র দুটি: ‘ঐ’ ও ‘ঔ’।
+   - মৌলিক ধ্বনি ‘অ্যা’-র নিজস্ব কোনো বর্ণ নেই; এটি লেখা হয় ‘এ’ দিয়ে কিংবা ‘য-ফলা + আ-কার’ দিয়ে (যেমন ‘দেখা’, ‘ব্যাকরণ’)।
 
    </blockquote>
    </details>
@@ -3242,25 +3242,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ. 'ধ্বনি'.** Standard Bangla grammar books say the main element ('মূল উপাদান') of language is 'ধ্বনি' (speech sound).
+   **সঠিক উত্তর: খ. ‘ধ্বনি’।** প্রমিত বাংলা ব্যাকরণের বইগুলো বলে, ভাষার মূল উপাদান হলো ‘ধ্বনি’।
 
-   Language is built in layers. The smallest layer is the sound. Sounds join to form words, and words join to form sentences. Since everything in spoken language finally comes from sounds, the sound is called the basic or main element of language.
+   ভাষা গড়ে ওঠে স্তরে স্তরে। সবচেয়ে নিচের স্তরটি হলো ধ্বনি। ধ্বনি মিলে তৈরি হয় শব্দ, আর শব্দ মিলে তৈরি হয় বাক্য। কথ্য ভাষার সবকিছুই যেহেতু শেষ পর্যন্ত ধ্বনি থেকেই আসে, তাই ধ্বনিকেই বলা হয় ভাষার মৌলিক বা মূল উপাদান।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - ক. 'বর্ণ' (letter) is only the written sign of a sound. Language exists in speech even without writing.
-   - গ. 'শব্দ' (word) is the basic element of a **sentence**, not of language.
-   - ঘ. 'বাক্য' (sentence) is called the main material ('মূল উপকরণ') of language. Note the different word: 'উপকরণ', not 'উপাদান'.
+   - ক. ‘বর্ণ’ হলো ধ্বনির কেবল লিখিত চিহ্ন। লিখন ছাড়াও কথ্য রূপে ভাষার অস্তিত্ব থাকে।
+   - গ. ‘শব্দ’ হলো **বাক্যের** মৌলিক উপাদান, ভাষার নয়।
+   - ঘ. ‘বাক্য’-কে বলা হয় ভাষার মূল উপকরণ। শব্দটির পার্থক্য লক্ষ করুন: ‘উপকরণ’, ‘উপাদান’ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Smallest unit of language: **'ধ্বনি'**.
-   - Main element ('মূল উপাদান') of language: **'ধ্বনি'**.
-   - Main material ('মূল উপকরণ') of language: **'বাক্য'**.
-   - Basic element and smallest unit of a sentence: **'শব্দ'**.
-   - The three basic parts of every language: 'ধ্বনি', 'শব্দ', 'বাক্য' (add 'অর্থ' when four are asked).
+   - ভাষার ক্ষুদ্রতম একক: **‘ধ্বনি’**।
+   - ভাষার মূল উপাদান: **‘ধ্বনি’**।
+   - ভাষার মূল উপকরণ: **‘বাক্য’**।
+   - বাক্যের মৌলিক উপাদান ও ক্ষুদ্রতম একক: **‘শব্দ’**।
+   - প্রতিটি ভাষার তিনটি মৌলিক অংশ: ‘ধ্বনি’, ‘শব্দ’, ‘বাক্য’ (চারটি চাইলে সঙ্গে ‘অর্থ’ যোগ করুন)।
 
-   Read the question word carefully: 'উপাদান' → 'ধ্বনি', 'উপকরণ' → 'বাক্য'.
+   প্রশ্নের শব্দটি মন দিয়ে পড়ুন: ‘উপাদান’ → ‘ধ্বনি’, ‘উপকরণ’ → ‘বাক্য’।
 
    </blockquote>
    </details>
@@ -3277,25 +3277,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ. 'বাক্য'.** Bangla grammar texts state: "ভাষার মূল উপকরণ বাক্য, বাক্যের মৌলিক উপাদান শব্দ" — the main material of language is the sentence, and the basic element of a sentence is the word.
+   **সঠিক উত্তর: ঘ. ‘বাক্য’।** বাংলা ব্যাকরণের বইয়ে স্পষ্ট লেখা আছে: "ভাষার মূল উপকরণ বাক্য, বাক্যের মৌলিক উপাদান শব্দ"।
 
-   Why the sentence? We use language to express a complete thought. A single sound or a single word usually cannot do that; a sentence can. So the sentence is the real working material of language. The word is a smaller piece that builds the sentence, and the sound is the smallest piece of all.
+   বাক্য কেন? ভাষা দিয়ে আমরা একটি সম্পূর্ণ ভাব প্রকাশ করি। একটিমাত্র ধ্বনি বা একটিমাত্র শব্দ দিয়ে সাধারণত তা সম্ভব হয় না; বাক্য দিয়ে হয়। তাই ভাষার প্রকৃত কার্যকর উপকরণ হলো বাক্য। শব্দ হলো তার চেয়ে ছোট অংশ, যা দিয়ে বাক্য গড়ে ওঠে, আর ধ্বনি হলো সবচেয়ে ছোট অংশ।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - ক. 'বর্ণ' is just the written symbol of a sound.
-   - খ. 'শব্দ' is the basic element of a **sentence**, not the main material of language. This was the old key's answer, and it mixes up the two levels.
-   - গ. 'ধ্বনি' is the main element ('মূল উপাদান') and smallest unit of language. Exams ask that with the word 'উপাদান'; this question uses 'উপকরণ'.
+   - ক. ‘বর্ণ’ কেবল ধ্বনির লিখিত প্রতীক।
+   - খ. ‘শব্দ’ হলো **বাক্যের** মৌলিক উপাদান, ভাষার মূল উপকরণ নয়। পুরোনো উত্তরপত্রে এটিই দেওয়া ছিল, যাতে দুটি স্তর গুলিয়ে ফেলা হয়েছে।
+   - গ. ‘ধ্বনি’ হলো ভাষার মূল উপাদান ও ক্ষুদ্রতম একক। পরীক্ষায় সেটি জানতে চাওয়া হয় ‘উপাদান’ শব্দ দিয়ে; এই প্রশ্নে ব্যবহৃত হয়েছে ‘উপকরণ’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Smallest unit of language: **'ধ্বনি'**.
-   - Main element ('মূল উপাদান') of language: **'ধ্বনি'**.
-   - Main material ('মূল উপকরণ') of language: **'বাক্য'**.
-   - Basic element and smallest unit of a sentence: **'শব্দ'**.
-   - The three basic parts of every language: 'ধ্বনি', 'শব্দ', 'বাক্য' (add 'অর্থ' when four are asked).
+   - ভাষার ক্ষুদ্রতম একক: **‘ধ্বনি’**।
+   - ভাষার মূল উপাদান: **‘ধ্বনি’**।
+   - ভাষার মূল উপকরণ: **‘বাক্য’**।
+   - বাক্যের মৌলিক উপাদান ও ক্ষুদ্রতম একক: **‘শব্দ’**।
+   - প্রতিটি ভাষার তিনটি মৌলিক অংশ: ‘ধ্বনি’, ‘শব্দ’, ‘বাক্য’ (চারটি চাইলে সঙ্গে ‘অর্থ’ যোগ করুন)।
 
-   Some guidebooks mix up 'উপাদান' and 'উপকরণ', so read the exact word in the question before answering.
+   কিছু গাইডবইয়ে ‘উপাদান’ ও ‘উপকরণ’ গুলিয়ে ফেলা হয়, তাই উত্তর দেওয়ার আগে প্রশ্নের ঠিক শব্দটি পড়ে নিন।
 
    </blockquote>
    </details>
@@ -3312,27 +3312,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ. ছয়টি (six).** Bangla has six 'ফলা': 'য-ফলা', 'র-ফলা', 'ল-ফলা', 'ব-ফলা', 'ম-ফলা' and 'ন-ফলা'.
+   **সঠিক উত্তর: খ. ছয়টি।** বাংলায় ফলা আছে ছয়টি: ‘য-ফলা’, ‘র-ফলা’, ‘ল-ফলা’, ‘ব-ফলা’, ‘ম-ফলা’ ও ‘ন-ফলা’।
 
-   A 'ফলা' is the short, reduced shape a consonant takes when it is joined **after** another consonant. Instead of writing the full letter, we attach a small sign to the first letter. For example, in 'বাক্য' the 'য' is written as a small 'য-ফলা' ('্য').
+   ‘ফলা’ হলো কোনো ব্যঞ্জনবর্ণ আরেকটি ব্যঞ্জনবর্ণের **পরে** যুক্ত হলে সেটি যে সংক্ষিপ্ত রূপ নেয়, তা-ই। পুরো বর্ণটি না লিখে প্রথম বর্ণটির সঙ্গে একটি ছোট চিহ্ন জুড়ে দেওয়া হয়। যেমন ‘বাক্য’ শব্দে ‘য’ লেখা হয়েছে ছোট ‘য-ফলা’ (‘্য’) রূপে।
 
-   | ফলা | Sign used in | Example |
+   | ফলা | যে চিহ্নে | উদাহরণ |
    |---|---|---|
-   | 'য-ফলা' | '্য' | 'বাক্য', 'ব্যাকরণ' |
-   | 'র-ফলা' | '্র' | 'প্রমাণ', 'ক্রয়' |
-   | 'ল-ফলা' | '্ল' | 'ক্লান্ত', 'প্লাবন' |
-   | 'ব-ফলা' | '্ব' | 'বিশ্ব', 'স্বাধীন' |
-   | 'ম-ফলা' | '্ম' | 'পদ্ম', 'আত্মা' |
-   | 'ন-ফলা' | '্ন' | 'যত্ন', 'রত্ন' |
+   | ‘য-ফলা’ | ‘্য’ | ‘বাক্য’, ‘ব্যাকরণ’ |
+   | ‘র-ফলা’ | ‘্র’ | ‘প্রমাণ’, ‘ক্রয়’ |
+   | ‘ল-ফলা’ | ‘্ল’ | ‘ক্লান্ত’, ‘প্লাবন’ |
+   | ‘ব-ফলা’ | ‘্ব’ | ‘বিশ্ব’, ‘স্বাধীন’ |
+   | ‘ম-ফলা’ | ‘্ম’ | ‘পদ্ম’, ‘আত্মা’ |
+   | ‘ন-ফলা’ | ‘্ন’ | ‘যত্ন’, ‘রত্ন’ |
 
-   Why the other options are wrong: seven, five and nine do not match the six standard 'ফলা' listed in grammar books.
+   বাকি অপশনগুলো কেন ভুল: সাতটি, পাঁচটি ও নয়টি — কোনোটিই ব্যাকরণ বইয়ে তালিকাভুক্ত প্রমিত ছয়টি ‘ফলা’-র সঙ্গে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Vowel signs ('কার') are 10 — every vowel except 'অ' has one.
-   - 'রেফ' ('র্' written on top, as in 'কর্ম') is the shape of 'র' coming **before** a consonant; it is not counted as a 'ফলা'.
-   - Letters without a top line ('মাত্রাহীন'): 10; half-line ('অর্ধমাত্রা'): 8; full-line ('পূর্ণমাত্রা'): 32.
-   - Total letters 50 = 11 vowels + 39 consonants.
+   - স্বরচিহ্ন বা ‘কার’ ১০টি — ‘অ’ ছাড়া প্রতিটি স্বরবর্ণেরই একটি করে কার আছে।
+   - ‘রেফ’ (‘র্’, যা ওপরে বসে, যেমন ‘কর্ম’) হলো ব্যঞ্জনের **আগে** আসা ‘র’-এর রূপ; এটিকে ফলা হিসেবে গণনা করা হয় না।
+   - মাত্রাহীন বর্ণ ১০টি; অর্ধমাত্রার বর্ণ ৮টি; পূর্ণমাত্রার বর্ণ ৩২টি।
+   - মোট বর্ণ ৫০ = ১১টি স্বরবর্ণ + ৩৯টি ব্যঞ্জনবর্ণ।
 
    </blockquote>
    </details>
@@ -3349,31 +3349,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক. 'ধ্বনি'.** The smallest unit of language is the speech sound, 'ধ্বনি'.
+   **সঠিক উত্তর: ক. ‘ধ্বনি’।** ভাষার ক্ষুদ্রতম একক হলো ধ্বনি।
 
-   If we keep breaking spoken language into parts, we get sentences, then words, then syllables, and finally single sounds. A sound cannot be broken further, so it is the smallest unit.
+   কথ্য ভাষাকে যদি ক্রমাগত ভাগ করতে থাকি, তাহলে পাই প্রথমে বাক্য, তারপর শব্দ, তারপর অক্ষর, আর সবশেষে একক ধ্বনি। ধ্বনিকে আর ভাগ করা যায় না, তাই এটিই ক্ষুদ্রতম একক।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - খ. 'শব্দ' (word) is made of several sounds. It is the smallest unit of a **sentence**, not of language.
-   - গ. 'বর্ণ' (letter) is the written sign of a sound. Writing is not the base of language; speech is.
-   - ঘ. 'অক্ষর' (syllable) is a group of sounds said in one push of breath, so it is bigger than one sound.
+   - খ. ‘শব্দ’ গঠিত হয় একাধিক ধ্বনি দিয়ে। এটি **বাক্যের** ক্ষুদ্রতম একক, ভাষার নয়।
+   - গ. ‘বর্ণ’ হলো ধ্বনির লিখিত চিহ্ন। লিখন ভাষার ভিত্তি নয়, ভিত্তি হলো কথন।
+   - ঘ. ‘অক্ষর’ হলো এক শ্বাসপ্রয়াসে উচ্চারিত ধ্বনিসমষ্টি, তাই এটি একটি ধ্বনির চেয়ে বড়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Term | Meaning |
+   | পরিভাষা | অর্থ |
    |---|---|
-   | 'ধ্বনি' | smallest sound unit, made by the speech organs ('বাগযন্ত্র') |
-   | 'বর্ণ' | the written sign of a sound |
-   | 'অক্ষর' | a syllable: the part of a word said in one push of breath |
-   | 'শব্দ' | a meaningful group of sounds |
-   | 'বাক্য' | words arranged so that they give a complete meaning |
+   | ‘ধ্বনি’ | ক্ষুদ্রতম ধ্বনি-একক, যা বাক্‌প্রত্যঙ্গ (‘বাগযন্ত্র’) দিয়ে সৃষ্ট |
+   | ‘বর্ণ’ | ধ্বনির লিখিত চিহ্ন |
+   | ‘অক্ষর’ | শব্দের যে অংশ এক শ্বাসপ্রয়াসে উচ্চারিত হয় |
+   | ‘শব্দ’ | অর্থবোধক ধ্বনিসমষ্টি |
+   | ‘বাক্য’ | এমনভাবে সাজানো শব্দসমষ্টি, যা সম্পূর্ণ অর্থ প্রকাশ করে |
 
-   - Smallest unit of language: **'ধ্বনি'**.
-   - Main element ('মূল উপাদান') of language: **'ধ্বনি'**.
-   - Main material ('মূল উপকরণ') of language: **'বাক্য'**.
-   - Basic element and smallest unit of a sentence: **'শব্দ'**.
-   - The three basic parts of every language: 'ধ্বনি', 'শব্দ', 'বাক্য' (add 'অর্থ' when four are asked).
+   - ভাষার ক্ষুদ্রতম একক: **‘ধ্বনি’**।
+   - ভাষার মূল উপাদান: **‘ধ্বনি’**।
+   - ভাষার মূল উপকরণ: **‘বাক্য’**।
+   - বাক্যের মৌলিক উপাদান ও ক্ষুদ্রতম একক: **‘শব্দ’**।
+   - প্রতিটি ভাষার তিনটি মৌলিক অংশ: ‘ধ্বনি’, ‘শব্দ’, ‘বাক্য’ (চারটি চাইলে সঙ্গে ‘অর্থ’ যোগ করুন)।
 
    </blockquote>
    </details>
@@ -3390,26 +3390,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ. 'ঐ, ঔ'.** 'ঐ' and 'ঔ' are compound vowels ('যৌগিক স্বরধ্বনি'), each made of two vowel sounds, so they are not basic vowels ('মৌলিক স্বরধ্বনি').
+   **সঠিক উত্তর: ঘ. ‘ঐ, ঔ’।** ‘ঐ’ ও ‘ঔ’ হলো যৌগিক স্বরধ্বনি, প্রতিটিই গঠিত দুটি স্বরধ্বনি দিয়ে, তাই এরা মৌলিক স্বরধ্বনি নয়।
 
-   A basic vowel is one pure sound. A compound vowel (diphthong) is two vowel sounds glided together in one breath: 'ঐ' ≈ 'ও/অ' + 'ই', and 'ঔ' ≈ 'ও/অ' + 'উ'. The question asks for a pair in which **both** are not basic, and only 'ঐ, ঔ' fits.
+   মৌলিক স্বরধ্বনি হলো একটিমাত্র বিশুদ্ধ ধ্বনি। আর যৌগিক স্বরধ্বনি (দ্বিস্বর) হলো এক শ্বাসে পরপর গড়িয়ে উচ্চারিত দুটি স্বরধ্বনি: ‘ঐ’ ≈ ‘ও/অ’ + ‘ই’, আর ‘ঔ’ ≈ ‘ও/অ’ + ‘উ’। প্রশ্নে চাওয়া হয়েছে এমন একটি জোড়, যার **দুটিই** মৌলিক নয় — আর কেবল ‘ঐ, ঔ’ জোড়টিই সেই শর্ত পূরণ করে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - ক. 'ঐ, অ' — 'অ' is a basic vowel.
-   - খ. 'আ, ঔ' — 'আ' is a basic vowel.
-   - গ. 'ই, ও' — both are basic vowels.
+   - ক. ‘ঐ, অ’ — ‘অ’ একটি মৌলিক স্বরধ্বনি।
+   - খ. ‘আ, ঔ’ — ‘আ’ একটি মৌলিক স্বরধ্বনি।
+   - গ. ‘ই, ও’ — দুটিই মৌলিক স্বরধ্বনি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Number |
+   | তথ্য | সংখ্যা |
    |---|---|
-   | Vowel letters ('স্বরবর্ণ') | 11 |
-   | Basic vowel sounds ('মৌলিক স্বরধ্বনি') | 7: 'অ', 'আ', 'ই', 'উ', 'এ', 'ও', 'অ্যা' |
-   | Compound vowel letters ('যৌগিক স্বরবর্ণ') | 2: 'ঐ', 'ঔ' |
-   | Compound vowel sounds ('যৌগিক স্বরধ্বনি') | about 25 |
-   | Consonant letters ('ব্যঞ্জনবর্ণ') | 39 |
-   | Total letters | 50 |
+   | স্বরবর্ণ | ১১ |
+   | মৌলিক স্বরধ্বনি | ৭টি: ‘অ’, ‘আ’, ‘ই’, ‘উ’, ‘এ’, ‘ও’, ‘অ্যা’ |
+   | যৌগিক স্বরবর্ণ | ২টি: ‘ঐ’, ‘ঔ’ |
+   | যৌগিক স্বরধ্বনি | প্রায় ২৫টি |
+   | ব্যঞ্জনবর্ণ | ৩৯ |
+   | মোট বর্ণ | ৫০ |
 
    </blockquote>
    </details>
@@ -3426,26 +3426,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b), meant as 'ক্ + ষ্ + ণ'.** In 'তীক্ষ্ণ' (sharp) the conjunct 'ক্ষ্ণ' is made of three consonants: 'ক্' + 'ষ্' + 'ণ'. The printed option (b) has been garbled in transcription ('ক্+ষ্ণ+ন'), but it is the only option that starts with 'ক্' and contains 'ষ' and 'ণ', so it stands for the right analysis.
+   **সঠিক উত্তর: (খ), যার অভীষ্ট রূপ ‘ক্ + ষ্ + ণ’।** ‘তীক্ষ্ণ’ শব্দে ‘ক্ষ্ণ’ যুক্তবর্ণটি গঠিত হয়েছে তিনটি ব্যঞ্জন দিয়ে: ‘ক্’ + ‘ষ্’ + ‘ণ’। ছাপার সময় (খ) অপশনটি বিকৃত হয়ে গেছে (‘ক্+ষ্ণ+ন’), তবু এটিই একমাত্র অপশন যা ‘ক্’ দিয়ে শুরু এবং যাতে ‘ষ’ ও ‘ণ’ দুটিই আছে, তাই এটিই শুদ্ধ বিশ্লেষণটিকে বোঝাচ্ছে।
 
-   A conjunct letter ('যুক্তবর্ণ') joins consonants with no vowel between them. Here 'ক্ষ' itself is already 'ক্' + 'ষ', and then 'ণ' is added at the bottom, giving 'ক্ষ্ণ'. Note that the last letter is 'ণ' (murdhanya), not 'ন', because by the 'ণত্ব বিধান' rule 'ষ' is followed by 'ণ' (compare 'কৃষ্ণ', 'উষ্ণ').
+   যুক্তবর্ণে একাধিক ব্যঞ্জন মাঝখানে কোনো স্বরধ্বনি ছাড়াই যুক্ত হয়। এখানে ‘ক্ষ’ নিজেই আসলে ‘ক্’ + ‘ষ’, আর তার নিচে যুক্ত হয়েছে ‘ণ’, যাতে হয়েছে ‘ক্ষ্ণ’। লক্ষ করুন, শেষ বর্ণটি ‘ণ’ (মূর্ধন্য), ‘ন’ নয় — কারণ ণত্ব বিধান অনুসারে ‘ষ’-এর পরে বসে ‘ণ’ (তুলনা করুন ‘কৃষ্ণ’, ‘উষ্ণ’)।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - (a) 'ক+ষঞ্চ' contains 'ঞ' and 'চ', which are not in the word.
-   - (c) 'ক্+ষ+ম' gives 'ক্ষ্ম', the conjunct of 'লক্ষ্মী' and 'সূক্ষ্ম', not 'তীক্ষ্ণ'.
-   - (d) 'ক্+হ+ণ' has 'হ', which is not in the word.
+   - (ক) ‘ক+ষঞ্চ’-তে আছে ‘ঞ’ ও ‘চ’, যেগুলো শব্দটিতে নেই।
+   - (গ) ‘ক্+ষ+ম’ দিয়ে হয় ‘ক্ষ্ম’, যা ‘লক্ষ্মী’ ও ‘সূক্ষ্ম’-র যুক্তবর্ণ, ‘তীক্ষ্ণ’-র নয়।
+   - (ঘ) ‘ক্+হ+ণ’-তে আছে ‘হ’, যা শব্দটিতে নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Conjunct | Made of | Example |
+   | যুক্তবর্ণ | যা দিয়ে গঠিত | উদাহরণ |
    |---|---|---|
-   | 'ক্ষ' | 'ক্' + 'ষ' | 'পক্ষ' |
-   | 'ক্ষ্ণ' | 'ক্' + 'ষ্' + 'ণ' | 'তীক্ষ্ণ' |
-   | 'ক্ষ্ম' | 'ক্' + 'ষ্' + 'ম' | 'লক্ষ্মী' |
-   | 'ষ্ণ' | 'ষ্' + 'ণ' | 'কৃষ্ণ' |
-   | 'হ্ম' | 'হ্' + 'ম' | 'ব্রাহ্মণ' |
-   | 'জ্ঞ' | 'জ্' + 'ঞ' | 'জ্ঞান' |
+   | ‘ক্ষ’ | ‘ক্’ + ‘ষ’ | ‘পক্ষ’ |
+   | ‘ক্ষ্ণ’ | ‘ক্’ + ‘ষ্’ + ‘ণ’ | ‘তীক্ষ্ণ’ |
+   | ‘ক্ষ্ম’ | ‘ক্’ + ‘ষ্’ + ‘ম’ | ‘লক্ষ্মী’ |
+   | ‘ষ্ণ’ | ‘ষ্’ + ‘ণ’ | ‘কৃষ্ণ’ |
+   | ‘হ্ম’ | ‘হ্’ + ‘ম’ | ‘ব্রাহ্মণ’ |
+   | ‘জ্ঞ’ | ‘জ্’ + ‘ঞ’ | ‘জ্ঞান’ |
 
    </blockquote>
    </details>
