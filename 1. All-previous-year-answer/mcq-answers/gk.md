@@ -15583,27 +15583,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 6076.** One nautical mile is exactly 1,852 metres, which is about 6,076 feet.
+   **সঠিক উত্তর: (d) ৬০৭৬।** এক নটিক্যাল মাইল হুবহু ১,৮৫২ মিটার, যা প্রায় ৬,০৭৬ ফুট।
 
-   **Why it is right:** 1 foot = 0.3048 metre. So 1,852 ÷ 0.3048 ≈ 6,076.1 feet. The nautical mile is used at sea and in the air because it is linked to the shape of the Earth: it was first defined as the distance of one *minute* (1/60 of a degree) of latitude.
+   **কেন এটিই সঠিক:** ১ ফুট = ০.৩০৪৮ মিটার। তাই ১,৮৫২ ÷ ০.৩০৪৮ ≈ ৬,০৭৬.১ ফুট। নটিক্যাল মাইল সমুদ্রে ও আকাশে ব্যবহৃত হয়, কারণ এটি পৃথিবীর আকৃতির সঙ্গে সম্পর্কিত: প্রথমে একে সংজ্ঞায়িত করা হয়েছিল অক্ষাংশের এক *মিনিটের* (১ ডিগ্রির ১/৬০ অংশ) দূরত্ব হিসেবে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **5220:** not a standard figure. (An ordinary land mile, the *statute mile*, is 5,280 feet — close, but different.)
-   - **7080** and **6250:** not linked to any standard mile.
+   - **৫২২০:** কোনো প্রচলিত সংখ্যা নয়। (সাধারণ স্থলভাগের মাইল, অর্থাৎ *স্ট্যাচুট মাইল*, হলো ৫,২৮০ ফুট — কাছাকাছি, কিন্তু আলাদা।)
+   - **৭০৮০** ও **৬২৫০:** কোনো প্রচলিত মাইলের সঙ্গেই সম্পর্কিত নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Unit | Value |
+   | একক | মান |
    |---|---|
-   | 1 nautical mile | 1,852 m ≈ 6,076 ft ≈ 1.15 statute miles |
-   | 1 statute (land) mile | 5,280 ft ≈ 1,609 m |
-   | 1 knot | speed of 1 nautical mile per hour |
-   | 1 fathom | 6 feet (measures sea depth) |
-   | 1 foot | 12 inches = 0.3048 m |
+   | ১ নটিক্যাল মাইল | ১,৮৫২ মি ≈ ৬,০৭৬ ফুট ≈ ১.১৫ স্ট্যাচুট মাইল |
+   | ১ স্ট্যাচুট (স্থল) মাইল | ৫,২৮০ ফুট ≈ ১,৬০৯ মি |
+   | ১ নট | ঘণ্টায় ১ নটিক্যাল মাইল গতি |
+   | ১ ফ্যাদম | ৬ ফুট (সমুদ্রের গভীরতা মাপে) |
+   | ১ ফুট | ১২ ইঞ্চি = ০.৩০৪৮ মি |
 
-   - Ships' and aircraft speeds are given in knots.
-   - 1 degree of latitude ≈ 60 nautical miles.
+   - জাহাজ ও উড়োজাহাজের গতি প্রকাশ করা হয় নট-এ।
+   - অক্ষাংশের ১ ডিগ্রি ≈ ৬০ নটিক্যাল মাইল।
 
    </blockquote>
    </details>
@@ -15620,25 +15620,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Perspex.** The classic hard contact lens is made of Perspex, the trade name of PMMA (polymethyl methacrylate), a clear, light and strong plastic.
+   **সঠিক উত্তর: (c) পারস্পেক্স।** প্রচলিত শক্ত (হার্ড) কন্টাক্ট লেন্স তৈরি হয় পারস্পেক্স দিয়ে, যা পিএমএমএ (পলিমিথাইল মিথাক্রাইলেট)-এর বাণিজ্যিক নাম; এটি একটি স্বচ্ছ, হালকা ও মজবুত প্লাস্টিক।
 
-   **Why it is right:** Early contact lenses were made of glass and were heavy. In the 1930s, the plastic PMMA (also sold as Perspex or Plexiglas) became available. It is transparent like glass but much lighter and does not shatter easily, so it was used to make the first all-plastic contact lens in 1939. Hard (rigid) lenses were made of PMMA for decades. Most modern soft lenses are made of *hydrogels* or *silicone hydrogels*, which hold water and let oxygen reach the eye, but in exam questions like this one the expected answer is Perspex.
+   **কেন এটিই সঠিক:** শুরুর দিকের কন্টাক্ট লেন্স কাচের তৈরি হতো এবং ভারী ছিল। ১৯৩০-এর দশকে পিএমএমএ প্লাস্টিক (পারস্পেক্স বা প্লেক্সিগ্লাস নামেও বিক্রি হয়) সহজলভ্য হয়। এটি কাচের মতোই স্বচ্ছ, কিন্তু অনেক হালকা এবং সহজে ভাঙে না, তাই ১৯৩৯ সালে এটি দিয়েই প্রথম সম্পূর্ণ প্লাস্টিকের কন্টাক্ট লেন্স তৈরি হয়। কয়েক দশক ধরে শক্ত (রিজিড) লেন্স বানানো হয়েছে পিএমএমএ দিয়ে। আধুনিক বেশির ভাগ নরম লেন্স তৈরি হয় *হাইড্রোজেল* বা *সিলিকন হাইড্রোজেল* দিয়ে, যা পানি ধরে রাখে ও চোখে অক্সিজেন পৌঁছাতে দেয়; তবে এ ধরনের পরীক্ষার প্রশ্নে প্রত্যাশিত উত্তর পারস্পেক্সই।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **Teflon** (PTFE): a slippery plastic used for non-stick cooking pans; it is not transparent.
-   - **Polyvinyl chloride** (PVC): used for pipes, cable insulation and raincoats; not used for lenses.
-   - **None of them:** wrong, because Perspex is used.
+   - **টেফলন** (PTFE): পিচ্ছিল একটি প্লাস্টিক, নন-স্টিক রান্নার পাত্রে ব্যবহৃত হয়; এটি স্বচ্ছ নয়।
+   - **পলিভিনাইল ক্লোরাইড** (PVC): পাইপ, তারের আবরণ ও রেইনকোটে ব্যবহৃত হয়; লেন্সে নয়।
+   - **কোনোটিই নয়:** ভুল, কারণ পারস্পেক্স ব্যবহৃত হয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Plastic | Common use |
+   | প্লাস্টিক | প্রচলিত ব্যবহার |
    |---|---|
-   | Perspex / Plexiglas (PMMA) | hard contact lenses, aircraft windows, "acrylic glass" |
-   | Teflon (PTFE) | non-stick cookware |
-   | PVC | pipes, cable insulation |
-   | Bakelite | electrical switches (first synthetic plastic) |
-   | Nylon | ropes, clothes (first synthetic fibre) |
+   | পারস্পেক্স / প্লেক্সিগ্লাস (PMMA) | শক্ত কন্টাক্ট লেন্স, উড়োজাহাজের জানালা, “অ্যাক্রিলিক গ্লাস” |
+   | টেফলন (PTFE) | নন-স্টিক রান্নার পাত্র |
+   | PVC | পাইপ, তারের আবরণ |
+   | ব্যাকেলাইট | বৈদ্যুতিক সুইচ (প্রথম কৃত্রিম প্লাস্টিক) |
+   | নাইলন | দড়ি, কাপড় (প্রথম কৃত্রিম তন্তু) |
 
    </blockquote>
    </details>
@@ -15655,27 +15655,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) H1N1.** Swine flu is caused by the influenza A virus of subtype H1N1. A new H1N1 strain caused the 2009 swine flu pandemic.
+   **সঠিক উত্তর: (d) H1N1।** সোয়াইন ফ্লু হয় ইনফ্লুয়েঞ্জা এ ভাইরাসের H1N1 উপধরনে। নতুন একটি H1N1 ধরনই ২০০৯ সালের সোয়াইন ফ্লু মহামারি ঘটায়।
 
-   **Why it is right:** Influenza A viruses are named by two proteins on their surface: *hemagglutinin* (H) and *neuraminidase* (N). Different combinations give different subtypes, such as H1N1 or H5N1. In 2009 a new H1N1 strain, with genes from pig, bird and human flu viruses, spread across the world. The World Health Organization (WHO) declared it a pandemic in June 2009. Because it was first linked to pigs, it was called "swine flu".
+   **কেন এটিই সঠিক:** ইনফ্লুয়েঞ্জা এ ভাইরাসের নামকরণ হয় এর পৃষ্ঠের দুটি প্রোটিন দিয়ে: *হেমাগ্লুটিনিন* (H) ও *নিউরামিনিডেজ* (N)। বিভিন্ন সমন্বয়ে বিভিন্ন উপধরন হয়, যেমন H1N1 বা H5N1। ২০০৯ সালে শূকর, পাখি ও মানুষের ফ্লু ভাইরাসের জিন মিলিয়ে তৈরি নতুন একটি H1N1 ধরন সারা বিশ্বে ছড়িয়ে পড়ে। বিশ্ব স্বাস্থ্য সংস্থা (ডব্লিউএইচও) ২০০৯ সালের জুনে একে মহামারি ঘোষণা করে। প্রথমে শূকরের সঙ্গে সম্পর্ক পাওয়া গিয়েছিল বলে একে “সোয়াইন ফ্লু” নাম দেওয়া হয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **H5N1:** this is the *bird flu* (avian influenza) virus.
-   - **H1N5** and **H5N5:** not the swine flu subtype.
+   - **H5N1:** এটি *বার্ড ফ্লু* (অ্যাভিয়ান ইনফ্লুয়েঞ্জা) ভাইরাস।
+   - **H1N5** ও **H5N5:** সোয়াইন ফ্লুর উপধরন নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Disease | Cause |
+   | রোগ | কারণ |
    |---|---|
-   | Swine flu | H1N1 influenza A virus (2009 pandemic) |
-   | Bird flu | H5N1 influenza A virus |
-   | COVID-19 | SARS-CoV-2 (coronavirus) |
-   | Dengue, Chikungunya | Viruses spread by *Aedes* mosquitoes |
-   | Malaria | *Plasmodium* (a parasite), spread by female *Anopheles* mosquitoes |
+   | সোয়াইন ফ্লু | H1N1 ইনফ্লুয়েঞ্জা এ ভাইরাস (২০০৯ মহামারি) |
+   | বার্ড ফ্লু | H5N1 ইনফ্লুয়েঞ্জা এ ভাইরাস |
+   | কোভিড-১৯ | সার্স-কোভ-২ (করোনাভাইরাস) |
+   | ডেঙ্গু, চিকুনগুনিয়া | *এডিস* মশাবাহিত ভাইরাস |
+   | ম্যালেরিয়া | *প্লাজমোডিয়াম* (একটি পরজীবী), বাহক স্ত্রী *অ্যানোফিলিস* মশা |
 
-   - H = hemagglutinin, N = neuraminidase.
-   - Antibiotics do not work against flu, because it is a virus.
+   - H = হেমাগ্লুটিনিন, N = নিউরামিনিডেজ।
+   - ফ্লু ভাইরাসজনিত রোগ বলে এতে অ্যান্টিবায়োটিক কাজ করে না।
 
    </blockquote>
    </details>
@@ -15692,35 +15692,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. 980 (watts).** Power = work done per second. Lifting 10 litres (10 kg) of water through 10 m every second needs $P = mgh/t = 10 \times 9.8 \times 10 / 1 = 980$ W. The option prints the unit as "J" by mistake; the correct unit of power is the watt (W = J/s).
+   **সঠিক উত্তর: A. ৯৮০ (ওয়াট)।** ক্ষমতা = প্রতি সেকেন্ডে সম্পাদিত কাজ। প্রতি সেকেন্ডে ১০ লিটার (১০ কেজি) পানি ১০ মিটার উপরে তুলতে লাগে $P = mgh/t = 10 \times 9.8 \times 10 / 1 = 980$ ওয়াট। অপশনে একক হিসেবে ভুল করে “J” ছাপা হয়েছে; ক্ষমতার সঠিক একক ওয়াট (W = J/s)।
 
-   **Step by step:**
+   **ধাপে ধাপে:**
 
-   - Mass of 10 litres of water: 1 litre of water has a mass of 1 kg, so $m = 10$ kg.
-   - Work done to lift it: $W = mgh = 10 \times 9.8 \times 10 = 980$ J.
-   - Time: $t = 1$ s.
-   - Power: $P = W/t = 980 / 1 = 980$ W.
+   - ১০ লিটার পানির ভর: ১ লিটার পানির ভর ১ কেজি, তাই $m = 10$ কেজি।
+   - তুলতে সম্পাদিত কাজ: $W = mgh = 10 \times 9.8 \times 10 = 980$ জুল।
+   - সময়: $t = 1$ সেকেন্ড।
+   - ক্ষমতা: $P = W/t = 980 / 1 = 980$ ওয়াট।
 
-   *Power* is the rate of doing work, that is, how much energy is used per second. Its SI unit is the *watt*; 1 watt = 1 joule per second.
+   *ক্ষমতা* হলো কাজ সম্পাদনের হার, অর্থাৎ প্রতি সেকেন্ডে কতটা শক্তি ব্যয় হচ্ছে। এর এসআই একক *ওয়াট*; ১ ওয়াট = প্রতি সেকেন্ডে ১ জুল।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **100 kW** = 100,000 W — about 100 times too large.
-   - **900 W** — would need $g = 9$ m/s², which is not used.
-   - **960 kW** — far too large.
+   - **১০০ কিলোওয়াট** = ১,০০,০০০ ওয়াট — প্রায় ১০০ গুণ বেশি।
+   - **৯০০ ওয়াট** — এর জন্য $g = 9$ মি/সে² ধরতে হতো, যা ব্যবহার করা হয় না।
+   - **৯৬০ কিলোওয়াট** — অত্যধিক বেশি।
 
-   So A is the only option with the right number, even though its unit is misprinted.
+   তাই একক ভুল ছাপা হলেও সঠিক সংখ্যাটি কেবল A-তেই আছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quantity | Formula | SI unit |
+   | রাশি | সূত্র | এসআই একক |
    |---|---|---|
-   | Work / energy | $W = Fs$, potential energy $= mgh$ | joule (J) |
-   | Power | $P = W/t$ | watt (W) = J/s |
-   | 1 horsepower | — | 746 W |
-   | 1 kilowatt-hour (kWh) | energy, the "unit" on the electricity bill | 3.6 × 10⁶ J |
+   | কাজ / শক্তি | $W = Fs$, বিভব শক্তি $= mgh$ | জুল (J) |
+   | ক্ষমতা | $P = W/t$ | ওয়াট (W) = J/s |
+   | ১ অশ্বক্ষমতা | — | ৭৪৬ ওয়াট |
+   | ১ কিলোওয়াট-ঘণ্টা (kWh) | শক্তি, বিদ্যুৎ বিলের “ইউনিট” | ৩.৬ × ১০⁶ জুল |
 
-   - kWh is a unit of **energy**, not power.
+   - kWh **শক্তির** একক, ক্ষমতার নয়।
 
    </blockquote>
    </details>
@@ -15737,31 +15737,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. Potential energy.** A stretched or compressed spring stores *elastic potential energy*. The energy comes from the work done to deform the spring, and it is given back when the spring returns to its normal shape.
+   **সঠিক উত্তর: A. বিভব শক্তি।** টেনে লম্বা করা বা চেপে সংকুচিত করা স্প্রিংয়ে সঞ্চিত থাকে *স্থিতিস্থাপক বিভব শক্তি*। স্প্রিংটিকে বিকৃত করতে যে কাজ করা হয়, সেখান থেকেই এই শক্তি আসে, আর স্প্রিং স্বাভাবিক আকারে ফিরে গেলে তা ফেরত দেয়।
 
-   **Why it is right:** *Potential energy* is energy stored because of an object's position or shape. When you stretch or squeeze a spring, you do work against its restoring force. That work is stored in the spring. The amount is:
+   **কেন এটিই সঠিক:** *বিভব শক্তি* হলো কোনো বস্তুর অবস্থান বা আকৃতির কারণে সঞ্চিত শক্তি। স্প্রিং টানলে বা চাপলে আপনি তার পুনরুদ্ধারকারী বলের বিরুদ্ধে কাজ করেন। সেই কাজটিই স্প্রিংয়ে সঞ্চিত হয়। এর পরিমাণ:
 
    $U = \frac{1}{2}kx^2$
 
-   where $k$ is the spring constant (how stiff the spring is) and $x$ is how far it is stretched or compressed. A wound-up toy car or a bow pulled back are everyday examples.
+   এখানে $k$ হলো স্প্রিং ধ্রুবক (স্প্রিংটি কতটা শক্ত) এবং $x$ হলো এটি কতটা প্রসারিত বা সংকুচিত হয়েছে। দম দেওয়া খেলনা গাড়ি কিংবা টেনে ধরা ধনুক দৈনন্দিন উদাহরণ।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **Kinetic energy:** energy of motion. A spring held still in a stretched state is not moving.
-   - **Chemical energy:** stored in chemical bonds, e.g. food, fuel, batteries.
-   - **Thermal energy:** energy of the random motion of particles (heat).
+   - **গতিশক্তি:** গতির শক্তি। প্রসারিত অবস্থায় স্থিরভাবে ধরে রাখা স্প্রিং তো চলছে না।
+   - **রাসায়নিক শক্তি:** রাসায়নিক বন্ধনে সঞ্চিত, যেমন খাদ্য, জ্বালানি, ব্যাটারি।
+   - **তাপশক্তি:** কণার এলোমেলো গতির শক্তি (তাপ)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Situation | Energy stored |
+   | অবস্থা | সঞ্চিত শক্তি |
    |---|---|
-   | Stretched/compressed spring, pulled bow | elastic potential energy ($\frac{1}{2}kx^2$) |
-   | Water stored in a dam, raised object | gravitational potential energy ($mgh$) |
-   | Moving car, flowing river | kinetic energy ($\frac{1}{2}mv^2$) |
-   | Food, petrol, battery | chemical energy |
+   | প্রসারিত/সংকুচিত স্প্রিং, টেনে ধরা ধনুক | স্থিতিস্থাপক বিভব শক্তি ($\frac{1}{2}kx^2$) |
+   | বাঁধে জমানো পানি, উঁচুতে তোলা বস্তু | অভিকর্ষজ বিভব শক্তি ($mgh$) |
+   | চলন্ত গাড়ি, প্রবহমান নদী | গতিশক্তি ($\frac{1}{2}mv^2$) |
+   | খাদ্য, পেট্রল, ব্যাটারি | রাসায়নিক শক্তি |
 
-   - Hooke's law: $F = kx$ (within the elastic limit).
-   - When a spring is released, potential energy changes into kinetic energy.
+   - হুকের সূত্র: $F = kx$ (স্থিতিস্থাপক সীমার মধ্যে)।
+   - স্প্রিং ছেড়ে দিলে বিভব শক্তি গতিশক্তিতে রূপান্তরিত হয়।
 
    </blockquote>
    </details>
@@ -15778,22 +15778,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B. Mass.** A force can change an object's shape, size (length, volume), speed and direction, but it cannot change its mass. Mass is the amount of matter in the object.
+   **সঠিক উত্তর: B. ভর।** বল কোনো বস্তুর আকৃতি, আকার (দৈর্ঘ্য, আয়তন), গতি ও দিক বদলাতে পারে, কিন্তু তার ভর বদলাতে পারে না। ভর হলো বস্তুতে থাকা পদার্থের পরিমাণ।
 
-   **Why it is right:** A *force* is a push or a pull. When you squeeze a rubber ball, its shape and volume change. When you stretch a rubber band, its length changes. When you kick a ball, its speed and direction change. In all of these, the amount of matter in the object stays the same, so its mass does not change. Mass decides how hard it is to change the object's motion (this resistance is called *inertia*), but the force does not change the mass itself.
+   **কেন এটিই সঠিক:** *বল* হলো ধাক্কা বা টান। রাবারের বল চাপলে তার আকৃতি ও আয়তন বদলায়। রাবার ব্যান্ড টানলে তার দৈর্ঘ্য বদলায়। বলে লাথি মারলে তার গতি ও দিক বদলায়। এর কোনোটিতেই বস্তুর ভেতরের পদার্থের পরিমাণ বদলায় না, তাই ভরও বদলায় না। ভর ঠিক করে দেয় বস্তুর গতি বদলানো কতটা কঠিন (এই বাধাকে বলা হয় *জড়তা*), কিন্তু বল নিজে ভরটাকে বদলায় না।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **Length:** a force can stretch or compress an object, e.g. pulling a spring.
-   - **Shape:** a force can bend or squash an object, e.g. pressing clay.
-   - **Volume:** a force (pressure) can squeeze an object, e.g. compressing a gas or a sponge.
+   - **দৈর্ঘ্য:** বল কোনো বস্তুকে প্রসারিত বা সংকুচিত করতে পারে, যেমন স্প্রিং টানা।
+   - **আকৃতি:** বল কোনো বস্তুকে বাঁকাতে বা চ্যাপ্টা করতে পারে, যেমন কাদামাটি চাপা।
+   - **আয়তন:** বল (চাপ) কোনো বস্তুকে সংকুচিত করতে পারে, যেমন গ্যাস বা স্পঞ্জ চাপা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Effects of a force: it can start or stop motion, change speed, change direction, and change shape or size.
-   - Mass is constant everywhere; *weight* ($W = mg$) changes with gravity. On the Moon, weight is about 1/6 of that on Earth, but mass is the same.
-   - SI unit of force: newton (N); of mass: kilogram (kg).
-   - Newton's second law: $F = ma$.
+   - বলের প্রভাব: এটি গতি শুরু বা বন্ধ করতে পারে, গতি বদলাতে পারে, দিক বদলাতে পারে এবং আকার-আকৃতি বদলাতে পারে।
+   - ভর সব জায়গায় একই থাকে; *ওজন* ($W = mg$) অভিকর্ষ অনুযায়ী বদলায়। চাঁদে ওজন পৃথিবীর প্রায় ১/৬ ভাগ, কিন্তু ভর একই।
+   - বলের এসআই একক: নিউটন (N); ভরের: কিলোগ্রাম (kg)।
+   - নিউটনের দ্বিতীয় সূত্র: $F = ma$।
 
    </blockquote>
    </details>
