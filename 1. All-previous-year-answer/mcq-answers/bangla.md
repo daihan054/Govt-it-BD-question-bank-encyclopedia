@@ -8099,19 +8099,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: ধূমকেতু (*Dhumketu*).** Kazi Nazrul Islam started and edited the bi-weekly magazine *Dhumketu* ("The Comet") on 12 August 1922.
+   **উত্তর: ধূমকেতু।** কাজী নজরুল ইসলাম ১৯২২ সালের ১২ আগস্ট প্রকাশ করেন এবং সম্পাদনা করেন অর্ধসাপ্তাহিক পত্রিকা *ধূমকেতু*।
 
-   *Dhumketu* came out twice a week. Rabindranath Tagore sent a blessing poem for its first issue ('Aay chole aay re Dhumketu'). The magazine was fiercely anti-British. Nazrul's poem 'Anondomoyeer Agomone', printed in *Dhumketu* in 1922, led to his arrest, and he was jailed for about a year. While in jail he wrote his famous court statement *Rajbondir Jobanbondi*.
+   *ধূমকেতু* সপ্তাহে দুইবার প্রকাশিত হতো। প্রথম সংখ্যার জন্য রবীন্দ্রনাথ ঠাকুর আশীর্বাণীস্বরূপ একটি কবিতা পাঠিয়েছিলেন (‘আয় চলে আয় রে ধূমকেতু’)। পত্রিকাটি ছিল তীব্র ব্রিটিশবিরোধী। ১৯২২ সালে *ধূমকেতু*-তে ছাপা নজরুলের কবিতা ‘আনন্দময়ীর আগমনে’-র কারণে তিনি গ্রেপ্তার হন এবং প্রায় এক বছর কারাভোগ করেন। কারাগারে থাকা অবস্থায় তিনি লেখেন তাঁর বিখ্যাত আদালতের জবানবন্দি *রাজবন্দীর জবানবন্দী*।
 
-   **Remember for the exam** — papers linked with Nazrul:
+   **পরীক্ষার জন্য মনে রাখুন** — নজরুলের সঙ্গে জড়িত পত্রিকা:
 
-   | Paper | Year | Type | Role |
+   | পত্রিকা | সাল | ধরন | ভূমিকা |
    |---|---|---|---|
-   | *Nabajug* (Nobojug) | 1920 | Evening daily | Joint editor (with Muzaffar Ahmed); chief editor again in 1940 |
-   | *Dhumketu* | 1922 | Bi-weekly | Founder-editor |
-   | *Langal* | 1925 | Weekly | Chief editor |
+   | *নবযুগ* | ১৯২০ | সান্ধ্য দৈনিক | যুগ্ম সম্পাদক (মুজফ্‌ফর আহমদের সঙ্গে); ১৯৪০ সালে আবার প্রধান সম্পাদক |
+   | *ধূমকেতু* | ১৯২২ | অর্ধসাপ্তাহিক | প্রতিষ্ঠাতা-সম্পাদক |
+   | *লাঙ্গল* | ১৯২৫ | সাপ্তাহিক | প্রধান সম্পাদক |
 
-   - *Dhumketu* is also the answer to "Nazrul edited which bi-weekly?"
+   - ‘নজরুল কোন অর্ধসাপ্তাহিক পত্রিকা সম্পাদনা করেন?’ — এর উত্তরও *ধূমকেতু*।
 
    </blockquote>
    </details>
@@ -8123,18 +8123,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Shah Muhammad Saghir (শাহ মুহম্মদ সগীর).** He is accepted as the first Muslim poet of Bengali literature.
+   **উত্তর: শাহ মুহম্মদ সগীর।** তাঁকেই স্বীকৃতি দেওয়া হয় বাংলা সাহিত্যের প্রথম মুসলমান কবি হিসেবে।
 
-   Shah Muhammad Saghir lived in the 14th–15th century and was a court poet of Sultan Ghiyasuddin Azam Shah of Bengal. At the Sultan's request he wrote *Yusuf-Zulekha*, a long romantic poem (*romantic kabbo*) based on the Persian love story of Yusuf and Zulekha. He was also among the first to bring Persian and Arabic words into Bengali poetry.
+   শাহ মুহম্মদ সগীর চতুর্দশ–পঞ্চদশ শতকের কবি এবং বাংলার সুলতান গিয়াসউদ্দিন আজম শাহের সভাকবি। সুলতানের অনুরোধেই তিনি রচনা করেন *ইউসুফ-জুলেখা*, যা ইউসুফ ও জুলেখার ফারসি প্রেমকাহিনি অবলম্বনে লেখা দীর্ঘ *রোমান্টিক কাব্য*। বাংলা কবিতায় ফারসি ও আরবি শব্দ প্রথম যাঁরা এনেছেন, তিনি তাঁদেরও একজন।
 
-   **Remember for the exam** — early Muslim poets of the Middle Ages:
+   **পরীক্ষার জন্য মনে রাখুন** — মধ্যযুগের প্রাথমিক মুসলমান কবিরা:
 
-   | Poet | Period | Famous work |
+   | কবি | কাল | বিখ্যাত রচনা |
    |---|---|---|
-   | Shah Muhammad Saghir | 14th–15th century | *Yusuf-Zulekha* (first Muslim poet) |
-   | Daulat Wazir Bahram Khan | 16th century | *Laili-Majnu* |
-   | Daulat Kazi | 17th century, Arakan court | *Sati Mayna O Lor Chandrani* (first Bangla poet of the Arakan court) |
-   | Alaol | 17th century, Arakan court | *Padmabati* |
+   | শাহ মুহম্মদ সগীর | চতুর্দশ–পঞ্চদশ শতক | *ইউসুফ-জুলেখা* (প্রথম মুসলমান কবি) |
+   | দৌলত উজির বাহরাম খান | ষোড়শ শতক | *লাইলী-মজনু* |
+   | দৌলত কাজী | সপ্তদশ শতক, আরাকান রাজসভা | *সতীময়না ও লোরচন্দ্রানী* (আরাকান রাজসভার প্রথম বাঙালি কবি) |
+   | আলাওল | সপ্তদশ শতক, আরাকান রাজসভা | *পদ্মাবতী* |
 
    </blockquote>
    </details>
@@ -8146,21 +8146,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Syed Mujtaba Ali (সৈয়দ মুজতবা আলী).** *Chacha Kahini* is his collection of humorous stories.
+   **উত্তর: সৈয়দ মুজতবা আলী।** *চাচা কাহিনী* তাঁরই লেখা রম্যগল্পের সংকলন।
 
-   Syed Mujtaba Ali (1904–1974) was a scholar who knew many languages. He is best known for witty, light writing called **rommo rochona** (humorous prose). *Chacha Kahini* tells funny stories about a "Chacha" (uncle) and Bengali students living in Germany, based on his own time studying there.
+   সৈয়দ মুজতবা আলী (১৯০৪–১৯৭৪) ছিলেন বহুভাষাবিদ পণ্ডিত। তিনি সবচেয়ে বেশি পরিচিত তাঁর রসিকতাপূর্ণ হালকা চালের লেখা, অর্থাৎ **রম্যরচনার** জন্য। *চাচা কাহিনী*-তে আছে জার্মানিতে বসবাসরত এক ‘চাচা’ ও বাঙালি ছাত্রদের নিয়ে মজার সব গল্প, যার ভিত্তি লেখকের নিজের সেখানে পড়াশোনার অভিজ্ঞতা।
 
-   **Remember for the exam** — Syed Mujtaba Ali's works:
+   **পরীক্ষার জন্য মনে রাখুন** — সৈয়দ মুজতবা আলীর রচনা:
 
-   | Work | Type |
+   | রচনা | ধরন |
    |---|---|
-   | *Deshe Bideshe* (1949) | Travelogue on Afghanistan (Kabul) — his first and most famous book |
-   | *Chacha Kahini* | Humorous stories |
-   | *Panchatantra*, *Moyurkonthi* | Humorous essays |
-   | *Shabnam*, *Abishwasya*, *Tunimem* | Novels |
-   | *Jole Dangay* | Travelogue |
+   | *দেশে বিদেশে* (১৯৪৯) | আফগানিস্তান (কাবুল) নিয়ে ভ্রমণকাহিনি — তাঁর প্রথম ও সবচেয়ে বিখ্যাত বই |
+   | *চাচা কাহিনী* | রম্যগল্প |
+   | *পঞ্চতন্ত্র*, *ময়ূরকণ্ঠী* | রম্যপ্রবন্ধ |
+   | *শবনম*, *অবিশ্বাস্য*, *টুনিমেম* | উপন্যাস |
+   | *জলে ডাঙায়* | ভ্রমণকাহিনি |
 
-   - His pen names included *Satyapir* and *Raybahadur*.
+   - তাঁর ছদ্মনামগুলোর মধ্যে ছিল *সত্যপীর* ও *রায়পিথোরা*।
 
    </blockquote>
    </details>
@@ -8178,22 +8178,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Swarnakumari Devi.** She is called the first Bengali woman novelist; her novel *Deepnirban* came out in the 1870s (exam books give 1876).
+   **সঠিক উত্তর: (গ) স্বর্ণকুমারী দেবী।** তাঁকেই বলা হয় প্রথম বাঙালি নারী ঔপন্যাসিক; তাঁর উপন্যাস *দীপনির্বাণ* প্রকাশিত হয় ১৮৭০-এর দশকে (পরীক্ষার বইগুলোতে সাল দেওয়া হয় ১৮৭৬)।
 
-   Swarnakumari Devi (1855–1932) was the daughter of Debendranath Tagore and an elder sister of Rabindranath Tagore. *Deepnirban* ("The Light Goes Out") is a historical novel. She also edited the magazine *Bharati* for many years. A **novelist** is a writer of novels, that is, long prose stories.
+   স্বর্ণকুমারী দেবী (১৮৫৫–১৯৩২) ছিলেন দেবেন্দ্রনাথ ঠাকুরের কন্যা এবং রবীন্দ্রনাথ ঠাকুরের বড় বোন। *দীপনির্বাণ* একটি ঐতিহাসিক উপন্যাস। তিনি দীর্ঘদিন *ভারতী* পত্রিকার সম্পাদনাও করেছেন। **ঔপন্যাসিক** মানে উপন্যাস রচয়িতা, অর্থাৎ দীর্ঘ গদ্যকাহিনির লেখক।
 
-   One point to know: *Fulmoni O Karunar Biboron* (1852), written by the European missionary **Hana Catherine Mullens**, is sometimes called the first Bangla novel. But she was not Bengali, so the standard answer for the first Bengali woman novelist is Swarnakumari Devi — and she is the only such name among the options.
+   একটি বিষয় জেনে রাখা দরকার: ইউরোপীয় মিশনারি **হানা ক্যাথরিন ম্যুলেন্স**-এর লেখা *ফুলমণি ও করুণার বিবরণ* (১৮৫২)-কে কখনো কখনো প্রথম বাংলা উপন্যাস বলা হয়। তবে তিনি বাঙালি ছিলেন না, তাই প্রথম বাঙালি নারী ঔপন্যাসিক হিসেবে প্রমিত উত্তর স্বর্ণকুমারী দেবীই — আর অপশনগুলোর মধ্যে তিনিই একমাত্র এমন নাম।
 
-   Why the other options are wrong:
-   - **(ক) Begum Rokeya** — wrote *Sultana's Dream*, *Motichur*, *Padmarag* (1924); she came later.
-   - **(খ) Sufia Kamal** — a poet (*Sanjher Maya*), not the first novelist.
-   - **(ঘ) Rizia Rahman** — a modern Bangladeshi novelist (*Rokter Okshor*).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) বেগম রোকেয়া** — লিখেছেন *Sultana's Dream*, *মতিচূর*, *পদ্মরাগ* (১৯২৪); তিনি এসেছেন পরে।
+   - **(খ) সুফিয়া কামাল** — কবি (*সাঁঝের মায়া*), প্রথম ঔপন্যাসিক নন।
+   - **(ঘ) রিজিয়া রহমান** — বাংলাদেশের আধুনিক ঔপন্যাসিক (*রক্তের অক্ষর*)।
 
-   **Remember for the exam**
-   - First Bengali woman novelist — Swarnakumari Devi (*Deepnirban*).
-   - Nawab Faizunnesa's *Rupjalal* (1876) is cited as the first book by a Bengali Muslim woman writer.
-   - First Bangla novel (usually accepted) — *Alaler Ghorer Dulal* by Pyarichand Mitra (Tekchand Thakur).
-   - First successful/artistic Bangla novel — *Durgeshnandini* by Bankim Chandra.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রথম বাঙালি নারী ঔপন্যাসিক — স্বর্ণকুমারী দেবী (*দীপনির্বাণ*)।
+   - নবাব ফয়জুন্নেসার *রূপজালাল* (১৮৭৬)-কে বলা হয় কোনো বাঙালি মুসলমান নারী লেখকের প্রথম গ্রন্থ।
+   - প্রথম বাংলা উপন্যাস (সাধারণভাবে স্বীকৃত) — প্যারীচাঁদ মিত্রের (টেকচাঁদ ঠাকুর) *আলালের ঘরের দুলাল*।
+   - প্রথম সার্থক/শিল্পসম্মত বাংলা উপন্যাস — বঙ্কিমচন্দ্রের *দুর্গেশনন্দিনী*।
 
    </blockquote>
    </details>
@@ -8211,20 +8211,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Manik Bandopadhyay.** 'প্রাগৈতিহাসিক' ("Primeval") is one of Manik Bandopadhyay's most famous short stories.
+   **সঠিক উত্তর: (ক) মানিক বন্দ্যোপাধ্যায়।** ‘প্রাগৈতিহাসিক’ মানিক বন্দ্যোপাধ্যায়ের সবচেয়ে বিখ্যাত ছোটগল্পগুলোর একটি।
 
-   A **short story** is a brief piece of prose fiction that focuses on one event or one character. In *Pragoitihasik*, the main character is **Bhikhu**, a robber who is badly wounded and later becomes a beggar. Through him, Manik shows the raw, almost "prehistoric" instincts of hunger and desire that remain in human beings. This shows the influence of Freud's ideas on his writing.
+   **ছোটগল্প** হলো সংক্ষিপ্ত গদ্য কথাসাহিত্য, যা কোনো একটি ঘটনা বা একটি চরিত্রকে কেন্দ্র করে গড়ে ওঠে। *প্রাগৈতিহাসিক*-এর প্রধান চরিত্র **ভিখু**, এক ডাকাত, যে গুরুতর আহত হয়ে পরে ভিক্ষুকে পরিণত হয়। তার মধ্য দিয়ে মানিক দেখান, ক্ষুধা ও কামনার যে আদিম, প্রায় ‘প্রাগৈতিহাসিক’ প্রবৃত্তি, তা মানুষের ভেতরে আজও রয়ে গেছে। এতে তাঁর লেখায় ফ্রয়েডীয় চিন্তার প্রভাব স্পষ্ট হয়।
 
-   Why the other options are wrong:
-   - **(খ) Bibhutibhushan Bandopadhyay** — known for *Pather Panchali* and *Aranyak*.
-   - **(গ) Abu Zafar Shamsuddin** — known for the novel *Padma Meghna Jamuna*.
-   - **(ঘ) Shawkat Osman** — known for *Kritodasher Hashi* and *Jononi*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) বিভূতিভূষণ বন্দ্যোপাধ্যায়** — পরিচিত *পথের পাঁচালী* ও *আরণ্যক*-এর জন্য।
+   - **(গ) আবু জাফর শামসুদ্দীন** — পরিচিত *পদ্মা মেঘনা যমুনা* উপন্যাসের জন্য।
+   - **(ঘ) শওকত ওসমান** — পরিচিত *ক্রীতদাসের হাসি* ও *জননী*-র জন্য।
 
-   **Remember for the exam** — Manik Bandopadhyay:
-   - Novels: *Janani* (1935, first novel), *Dibaratrir Kabya*, *Putul Nacher Itikatha* (1936), *Padma Nadir Majhi* (1936), *Chatushkon*, *Shahartoli*.
-   - Short stories: *Pragoitihasik*, *Atoshi Mami* (his first story), *Sarisrip*.
-   - Main characters of *Padma Nadir Majhi*: Kuber, Kapila, Hossain Miya.
-   - His real name: Prabodh Kumar Bandopadhyay.
+   **পরীক্ষার জন্য মনে রাখুন** — মানিক বন্দ্যোপাধ্যায়:
+   - উপন্যাস: *জননী* (১৯৩৫, প্রথম উপন্যাস), *দিবারাত্রির কাব্য*, *পুতুলনাচের ইতিকথা* (১৯৩৬), *পদ্মানদীর মাঝি* (১৯৩৬), *চতুষ্কোণ*, *শহরতলী*।
+   - ছোটগল্প: *প্রাগৈতিহাসিক*, *অতসী মামী* (তাঁর প্রথম গল্প), *সরীসৃপ*।
+   - *পদ্মানদীর মাঝি*-র প্রধান চরিত্র: কুবের, কপিলা, হোসেন মিয়া।
+   - তাঁর প্রকৃত নাম: প্রবোধকুমার বন্দ্যোপাধ্যায়।
 
    </blockquote>
    </details>
@@ -8242,22 +8242,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) কবর (*Kobor*).** Munier Chowdhury wrote this one-act play in 1953, inside Dhaka Central Jail, on the theme of the 1952 Language Movement.
+   **সঠিক উত্তর: (ঘ) কবর।** মুনীর চৌধুরী ১৯৫৩ সালে ঢাকা কেন্দ্রীয় কারাগারে বসে ১৯৫২-র ভাষা আন্দোলনকে উপজীব্য করে এই একাঙ্ক নাটকটি লেখেন।
 
-   Munier Chowdhury was arrested for supporting the Language Movement. His fellow prisoner Ranesh Das Gupta asked him to write a play that the prisoners could stage in jail on 21 February 1953. *Kobor* ("The Grave") was the result, finished on 17 January 1953. In the play, a corrupt leader and a police officer try to bury the bodies of the martyrs quickly at night, but the dead rise up and refuse to be buried. It is a powerful one-act protest play.
+   ভাষা আন্দোলনকে সমর্থন করার কারণে মুনীর চৌধুরী গ্রেপ্তার হন। তাঁর সহবন্দি রণেশ দাশগুপ্ত তাঁকে অনুরোধ করেন এমন একটি নাটক লিখতে, যা বন্দিরা ১৯৫৩ সালের ২১ ফেব্রুয়ারি জেলের ভেতরে মঞ্চস্থ করতে পারেন। তারই ফল *কবর*, যা শেষ হয় ১৯৫৩ সালের ১৭ জানুয়ারি। নাটকে এক দুর্নীতিপরায়ণ নেতা ও এক পুলিশ কর্মকর্তা রাতের অন্ধকারে দ্রুত শহীদদের লাশ পুঁতে ফেলতে চায়, কিন্তু মৃতেরা উঠে দাঁড়ায় এবং কবরস্থ হতে অস্বীকার করে। এটি এক শক্তিশালী একাঙ্ক প্রতিবাদী নাটক।
 
-   Why the other options are wrong:
-   - **(ক) Rokto**, **(খ) Makorsha**, **(গ) Ferry Ashche** — none of these is the well-known Language Movement play. The standard answer in all reference books is *Kobor*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) রক্ত**, **(খ) মাকড়সা**, **(গ) ফেরী আসছে** — এগুলোর কোনোটিই ভাষা আন্দোলন নিয়ে সুপরিচিত নাটক নয়। সব রেফারেন্স বইয়ে প্রমিত উত্তর *কবর*।
 
-   **Remember for the exam** — works on the Language Movement:
+   **পরীক্ষার জন্য মনে রাখুন** — ভাষা আন্দোলনভিত্তিক রচনা:
 
-   | Work | Type | Writer |
+   | রচনা | ধরন | লেখক |
    |---|---|---|
-   | *Kobor* | Play | Munier Chowdhury |
-   | *Arek Falgun* | Novel | Zahir Raihan |
-   | 'Kadte Ashini...' | First poem | Mahbub Ul Alam Chowdhury |
-   | *Ekushey February* | First compilation | Hasan Hafizur Rahman (ed.) |
-   | *Smritistombho* ('Smritir minar bhengechhe tomar?') | Poem | Alauddin Al Azad |
+   | *কবর* | নাটক | মুনীর চৌধুরী |
+   | *আরেক ফাল্গুন* | উপন্যাস | জহির রায়হান |
+   | ‘কাঁদতে আসিনি...’ | প্রথম কবিতা | মাহবুব উল আলম চৌধুরী |
+   | *একুশে ফেব্রুয়ারি* | প্রথম সংকলন | হাসান হাফিজুর রহমান (সম্পাদক) |
+   | *স্মৃতিস্তম্ভ* (‘স্মৃতির মিনার ভেঙেছে তোমার?’) | কবিতা | আলাউদ্দিন আল আজাদ |
 
    </blockquote>
    </details>
@@ -8275,24 +8275,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) দিগদর্শন (*Digdarshan*).** It was the first periodical in the Bangla language, first published in April 1818 by the Serampore (Srirampur) Baptist Mission.
+   **সঠিক উত্তর: (খ) দিগদর্শন।** এটিই বাংলা ভাষার প্রথম সাময়িকপত্র, প্রথম প্রকাশিত হয় ১৮১৮ সালের এপ্রিল মাসে, শ্রীরামপুর ব্যাপটিস্ট মিশন থেকে।
 
-   A **periodical** (*samoyik potro*) is a paper that comes out at regular gaps, such as monthly. *Digdarshan* was a monthly edited by John Clark Marshman. Its articles were mostly educational, for young readers. One month later, in May 1818, the same mission started *Samachar Darpan*.
+   **সাময়িকপত্র** হলো এমন পত্রিকা, যা নিয়মিত বিরতিতে প্রকাশিত হয়, যেমন মাসে একবার। *দিগদর্শন* ছিল মাসিক, সম্পাদক জন ক্লার্ক মার্শম্যান। এর লেখাগুলো ছিল মূলত শিক্ষামূলক, তরুণ পাঠকদের জন্য। এর এক মাস পরে, ১৮১৮ সালের মে মাসে, একই মিশন থেকে প্রকাশিত হয় *সমাচার দর্পণ*।
 
-   Why the other options are wrong:
-   - **(ক) Bengal Gazette** — Hicky's *Bengal Gazette* (1780) was the first newspaper in India, but it was in **English**, not Bangla.
-   - **(গ) Bangadoot** — started in 1829 by Raja Rammohan Roy and others; much later.
-   - **(ঘ) Samachar Darpan** — the first Bangla **newspaper** (weekly, 23 May 1818), not the first periodical.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) বেঙ্গল গেজেট** — হিকির *Bengal Gazette* (১৭৮০) ভারতের প্রথম সংবাদপত্র হলেও তা ছিল **ইংরেজি** ভাষায়, বাংলায় নয়।
+   - **(গ) বঙ্গদূত** — রাজা রামমোহন রায় ও অন্যদের উদ্যোগে ১৮২৯ সালে প্রকাশিত; অনেক পরের।
+   - **(ঘ) সমাচার দর্পণ** — প্রথম বাংলা **সংবাদপত্র** (সাপ্তাহিক, ২৩ মে ১৮১৮), প্রথম সাময়িকপত্র নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | First... | Answer |
+   | প্রথম... | উত্তর |
    |---|---|
-   | Bangla periodical | *Digdarshan* (1818, monthly) |
-   | Bangla newspaper | *Samachar Darpan* (1818, weekly) |
-   | Newspaper in India (English) | Hicky's *Bengal Gazette* (1780) |
-   | Bangla daily | *Sambad Prabhakar* (daily from 1839, ed. Ishwar Chandra Gupta) |
-   | Bangla newspaper by a Bengali | *Bangal Gazette* (1818, Gangakishore Bhattacharya) |
+   | বাংলা সাময়িকপত্র | *দিগদর্শন* (১৮১৮, মাসিক) |
+   | বাংলা সংবাদপত্র | *সমাচার দর্পণ* (১৮১৮, সাপ্তাহিক) |
+   | ভারতের প্রথম সংবাদপত্র (ইংরেজি) | হিকির *Bengal Gazette* (১৭৮০) |
+   | বাংলা দৈনিক | *সংবাদ প্রভাকর* (১৮৩৯ থেকে দৈনিক, সম্পাদক ঈশ্বরচন্দ্র গুপ্ত) |
+   | বাঙালির সম্পাদিত প্রথম বাংলা সংবাদপত্র | *বাঙ্গাল গেজেট* (১৮১৮, গঙ্গাকিশোর ভট্টাচার্য) |
 
    </blockquote>
    </details>
@@ -8310,25 +8310,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) গৃহদাহ (*Grihadaha*).** 'অচলা' (Achala) is the heroine of Sarat Chandra Chattopadhyay's novel *Grihadaha* (1920).
+   **সঠিক উত্তর: (গ) গৃহদাহ।** ‘অচলা’ হলো শরৎচন্দ্র চট্টোপাধ্যায়ের উপন্যাস *গৃহদাহ* (১৯২০)-র নায়িকা।
 
-   *Grihadaha* ("The House Burns") is a novel about a love triangle. Achala marries the calm and serious **Mahim**, but his friend **Suresh**, who is emotional and restless, also loves her. Achala is torn between the two men, and the story shows her inner conflict. It is one of Sarat Chandra's best-known psychological novels.
+   *গৃহদাহ* ত্রিভুজ প্রেম নিয়ে লেখা উপন্যাস। অচলা বিয়ে করে শান্ত ও গম্ভীর স্বভাবের **মহিমকে**, কিন্তু মহিমের বন্ধু **সুরেশ**, যে আবেগপ্রবণ ও অস্থির, সেও তাকে ভালোবাসে। দুই পুরুষের মাঝে অচলা দ্বিধাগ্রস্ত হয়ে পড়ে, আর কাহিনিতে ফুটে ওঠে তার অন্তর্দ্বন্দ্ব। এটি শরৎচন্দ্রের সবচেয়ে পরিচিত মনস্তাত্ত্বিক উপন্যাসগুলোর একটি।
 
-   Why the other options are wrong:
-   - **(ক) Datta** — heroine is **Bijoya**; also by Sarat Chandra.
-   - **(খ) Dena Paona** — main characters **Jibananda** and **Shorashi (Alaka)**.
-   - **(ঘ) Charitrahin** — main characters **Satish**, **Sabitri**, **Kironmoyee**.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) দত্তা** — নায়িকা **বিজয়া**; এটিও শরৎচন্দ্রের রচনা।
+   - **(খ) দেনা পাওনা** — প্রধান চরিত্র **জীবানন্দ** ও **ষোড়শী (অলকা)**।
+   - **(ঘ) চরিত্রহীন** — প্রধান চরিত্র **সতীশ**, **সাবিত্রী**, **কিরণময়ী**।
 
-   **Remember for the exam** — Sarat Chandra's novels and their main characters:
+   **পরীক্ষার জন্য মনে রাখুন** — শরৎচন্দ্রের উপন্যাস ও প্রধান চরিত্র:
 
-   | Novel | Character(s) |
+   | উপন্যাস | চরিত্র |
    |---|---|
-   | *Grihadaha* | Achala, Mahim, Suresh |
-   | *Devdas* | Devdas, Parboti, Chandramukhi |
-   | *Srikanta* | Srikanta, Rajlakshmi, Indranath |
-   | *Pather Dabi* | Sabyasachi (banned by the British) |
-   | *Palli Samaj* | Ramesh, Roma |
-   | *Datta* | Bijoya, Narendra |
+   | *গৃহদাহ* | অচলা, মহিম, সুরেশ |
+   | *দেবদাস* | দেবদাস, পার্বতী, চন্দ্রমুখী |
+   | *শ্রীকান্ত* | শ্রীকান্ত, রাজলক্ষ্মী, ইন্দ্রনাথ |
+   | *পথের দাবী* | সব্যসাচী (ব্রিটিশ সরকার নিষিদ্ধ করেছিল) |
+   | *পল্লী সমাজ* | রমেশ, রমা |
+   | *দত্তা* | বিজয়া, নরেন্দ্র |
 
    </blockquote>
    </details>
@@ -8346,23 +8346,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Shah Muhammad Saghir.** He is the first Muslim poet of Bengali literature, known for the romantic poem *Yusuf-Zulekha*.
+   **সঠিক উত্তর: (গ) শাহ মুহম্মদ সগীর।** তিনিই বাংলা সাহিত্যের প্রথম মুসলমান কবি, পরিচিত *ইউসুফ-জুলেখা* রোমান্টিক কাব্যের জন্য।
 
-   He lived in the 14th–15th century and was a court poet of Sultan Ghiyasuddin Azam Shah. *Yusuf-Zulekha* retells the Persian love story of Yusuf (Joseph) and Zulekha in Bangla verse. It is the first known Bangla poem written by a Muslim poet.
+   তিনি ছিলেন চতুর্দশ–পঞ্চদশ শতকের কবি এবং সুলতান গিয়াসউদ্দিন আজম শাহের সভাকবি। *ইউসুফ-জুলেখা*-য় ইউসুফ (জোসেফ) ও জুলেখার ফারসি প্রেমকাহিনি বাংলা পদ্যে নতুন করে বলা হয়েছে। এটিই কোনো মুসলমান কবির লেখা প্রথম জ্ঞাত বাংলা কাব্য।
 
-   Why the other options are wrong:
-   - **(ক) Daulat Wazir Bahram Khan** — 16th century, wrote *Laili-Majnu*; later than Saghir.
-   - **(খ) Alaol** — 17th century, Arakan royal court, wrote *Padmabati*.
-   - **(ঘ) Daulat Kazi** — 17th century, Arakan court, wrote *Sati Mayna O Lor Chandrani*; the first Bangla poet of the Arakan court.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) দৌলত উজির বাহরাম খান** — ষোড়শ শতক, লিখেছেন *লাইলী-মজনু*; সগীরের পরের কবি।
+   - **(খ) আলাওল** — সপ্তদশ শতক, আরাকান রাজসভা, লিখেছেন *পদ্মাবতী*।
+   - **(ঘ) দৌলত কাজী** — সপ্তদশ শতক, আরাকান রাজসভা, লিখেছেন *সতীময়না ও লোরচন্দ্রানী*; আরাকান রাজসভার প্রথম বাঙালি কবি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Poet | Period | Famous work |
+   | কবি | কাল | বিখ্যাত রচনা |
    |---|---|---|
-   | Shah Muhammad Saghir | 14th–15th century | *Yusuf-Zulekha* (first Muslim poet) |
-   | Daulat Wazir Bahram Khan | 16th century | *Laili-Majnu* |
-   | Daulat Kazi | 17th century, Arakan court | *Sati Mayna O Lor Chandrani* (first Bangla poet of the Arakan court) |
-   | Alaol | 17th century, Arakan court | *Padmabati* |
+   | শাহ মুহম্মদ সগীর | চতুর্দশ–পঞ্চদশ শতক | *ইউসুফ-জুলেখা* (প্রথম মুসলমান কবি) |
+   | দৌলত উজির বাহরাম খান | ষোড়শ শতক | *লাইলী-মজনু* |
+   | দৌলত কাজী | সপ্তদশ শতক, আরাকান রাজসভা | *সতীময়না ও লোরচন্দ্রানী* (আরাকান রাজসভার প্রথম বাঙালি কবি) |
+   | আলাওল | সপ্তদশ শতক, আরাকান রাজসভা | *পদ্মাবতী* |
 
    </blockquote>
    </details>
@@ -8380,24 +8380,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ১১ জ্যৈষ্ঠ (11 Joishtho).** Kazi Nazrul Islam was born on 11 Joishtho 1306 of the Bengali calendar, which is 24 May 1899.
+   **সঠিক উত্তর: (ক) ১১ জ্যৈষ্ঠ।** কাজী নজরুল ইসলামের জন্ম বাংলা ১৩০৬ সনের ১১ জ্যৈষ্ঠ, ইংরেজি হিসাবে ২৪ মে ১৮৯৯।
 
-   Nazrul was born in Churulia village, Burdwan (West Bengal). He is the National Poet of Bangladesh. Bengali-calendar dates are asked often, because cultural events in Bangladesh follow them.
+   নজরুলের জন্ম বর্ধমানের (পশ্চিমবঙ্গ) চুরুলিয়া গ্রামে। তিনি বাংলাদেশের জাতীয় কবি। বাংলা সনের তারিখ পরীক্ষায় প্রায়ই জিজ্ঞেস করা হয়, কারণ বাংলাদেশের সাংস্কৃতিক অনুষ্ঠানগুলো এই পঞ্জিকা অনুসরণ করে।
 
-   Why the other options are wrong:
-   - **(খ) 22 Srabon** — death date of **Rabindranath Tagore** (7 August 1941).
-   - **(গ) 12 Bhadro** — death date of **Nazrul** (29 August 1976).
-   - **(ঘ) 25 Boishakh** — birth date of **Rabindranath Tagore** (7 May 1861).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) ২২ শ্রাবণ** — **রবীন্দ্রনাথ ঠাকুরের** মৃত্যুদিন (৭ আগস্ট ১৯৪১)।
+   - **(গ) ১২ ভাদ্র** — **নজরুলের** মৃত্যুদিন (২৯ আগস্ট ১৯৭৬)।
+   - **(ঘ) ২৫ বৈশাখ** — **রবীন্দ্রনাথ ঠাকুরের** জন্মদিন (৭ মে ১৮৬১)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Poet | Born | Died |
+   | কবি | জন্ম | মৃত্যু |
    |---|---|---|
-   | Rabindranath Tagore | 25 Boishakh 1268 (7 May 1861) | 22 Srabon 1348 (7 August 1941) |
-   | Kazi Nazrul Islam | 11 Joishtho 1306 (24 May 1899) | 12 Bhadro 1383 (29 August 1976) |
+   | রবীন্দ্রনাথ ঠাকুর | ২৫ বৈশাখ ১২৬৮ (৭ মে ১৮৬১) | ২২ শ্রাবণ ১৩৪৮ (৭ আগস্ট ১৯৪১) |
+   | কাজী নজরুল ইসলাম | ১১ জ্যৈষ্ঠ ১৩০৬ (২৪ মে ১৮৯৯) | ১২ ভাদ্র ১৩৮৩ (২৯ আগস্ট ১৯৭৬) |
 
-   - Nazrul is buried beside the Dhaka University Central Mosque.
-   - He was brought to Bangladesh on 24 May 1972 and is honoured as the National Poet.
+   - নজরুলকে সমাহিত করা হয়েছে ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় মসজিদের পাশে।
+   - ১৯৭২ সালের ২৪ মে তাঁকে বাংলাদেশে আনা হয় এবং জাতীয় কবির মর্যাদা দেওয়া হয়।
 
    </blockquote>
    </details>
@@ -8415,19 +8415,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) চলিত ভাষা (the colloquial / standard spoken style).** *Sabuj Patra*, edited by Pramatha Chaudhuri from 1914, led the way in making the *cholito* style the language of serious literature.
+   **সঠিক উত্তর: (খ) চলিত ভাষা।** ১৯১৪ সাল থেকে প্রমথ চৌধুরী সম্পাদিত *সবুজপত্র* পত্রিকাই চলিত রীতিকে গুরুগম্ভীর সাহিত্যের ভাষা হিসেবে প্রতিষ্ঠা দেওয়ার পথ দেখায়।
 
-   Written Bangla has two main styles. **Sadhu bhasha** is the old, formal style with long verb forms (*koriyachhilam*). **Cholito bhasha** is based on the educated spoken language and uses short verb forms (*korechhilam*). Before *Sabuj Patra*, serious prose used *sadhu*. Pramatha Chaudhuri (pen name *Birbal*) published the magazine fully in *cholito*, and Rabindranath Tagore also began writing his prose in that style there. So *cholito* became accepted in literature.
+   লেখ্য বাংলার প্রধান রীতি দুটি। **সাধু ভাষা** হলো পুরোনো, আনুষ্ঠানিক রীতি, যেখানে ক্রিয়াপদ দীর্ঘ (*করিয়াছিলাম*)। **চলিত ভাষা** গড়ে উঠেছে শিক্ষিত মানুষের মুখের ভাষা থেকে, এতে ক্রিয়াপদ সংক্ষিপ্ত (*করেছিলাম*)। *সবুজপত্র*-র আগে গুরুগম্ভীর গদ্যে ব্যবহৃত হতো সাধু রীতি। প্রমথ চৌধুরী (ছদ্মনাম *বীরবল*) পুরো পত্রিকাটিই প্রকাশ করেন চলিত রীতিতে, আর রবীন্দ্রনাথ ঠাকুরও সেখানে এই রীতিতেই গদ্য লেখা শুরু করেন। এভাবেই চলিত রীতি সাহিত্যে স্বীকৃতি পায়।
 
-   Why the other options are wrong:
-   - **(ক) Sadhu bhasha** — this is the older style that *Sabuj Patra* moved away from.
-   - **(গ) Upobhasha (dialect)** and **(ঘ) Anchalik bhasha (regional speech)** — these are local forms of speech, not the literary standard the magazine promoted.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) সাধু ভাষা** — এটিই সেই পুরোনো রীতি, যা থেকে *সবুজপত্র* সরে এসেছে।
+   - **(গ) উপভাষা** ও **(ঘ) আঞ্চলিক ভাষা** — এগুলো নির্দিষ্ট অঞ্চলের মুখের ভাষা, পত্রিকাটির প্রচারিত সাহিত্যের প্রমিত রীতি নয়।
 
-   **Remember for the exam**
-   - *Sabuj Patra* first issue: 25 Boishakh 1321 (1914); editor **Pramatha Chaudhuri**.
-   - Pramatha Chaudhuri's pen name: **Birbal**; his style is called *Birbali* style.
-   - First book in full *cholito* style: *Hutom Pyanchar Naksha* (Kaliprasanna Singha); *Alaler Ghorer Dulal* uses a mixed spoken style (*Alali bhasha*).
-   - Famous essay by Pramatha Chaudhuri: *Boi Pora*.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - *সবুজপত্র*-র প্রথম সংখ্যা: ২৫ বৈশাখ ১৩২১ (১৯১৪); সম্পাদক **প্রমথ চৌধুরী**।
+   - প্রমথ চৌধুরীর ছদ্মনাম: **বীরবল**; তাঁর রীতিকে বলা হয় *বীরবলি* রীতি।
+   - সম্পূর্ণ চলিত রীতিতে লেখা প্রথম গ্রন্থ: *হুতোম প্যাঁচার নকশা* (কালীপ্রসন্ন সিংহ); *আলালের ঘরের দুলাল*-এ ব্যবহৃত হয়েছে মিশ্র কথ্যরীতি (*আলালী ভাষা*)।
+   - প্রমথ চৌধুরীর বিখ্যাত প্রবন্ধ: *বই পড়া*।
 
    </blockquote>
    </details>
@@ -8445,24 +8445,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) হাঙর নদী গ্রেনেড (*Hangor Nodi Grenade*).** This novel by Selina Hossain (1976) is set during the 1971 Liberation War.
+   **সঠিক উত্তর: (খ) হাঙর নদী গ্রেনেড।** সেলিনা হোসেনের এই উপন্যাসের (১৯৭৬) পটভূমি ১৯৭১ সালের মুক্তিযুদ্ধ।
 
-   The story is about **Buri**, a village mother. To protect two freedom fighters who are hiding in her house, she hands over her own disabled son, Rais, to the Pakistani army, who kill him. The novel shows the huge sacrifice of ordinary people in 1971. Satyajit Ray praised it, and Chashi Nazrul Islam made it into a film in 1997.
+   কাহিনির কেন্দ্রে আছে গ্রামের এক মা **বুড়ি**। নিজের ঘরে লুকিয়ে থাকা দুই মুক্তিযোদ্ধাকে বাঁচাতে সে পাকিস্তানি সেনাদের হাতে তুলে দেয় নিজের প্রতিবন্ধী ছেলে রইসকে, আর তারা তাকে হত্যা করে। উপন্যাসটি দেখায়, ১৯৭১ সালে সাধারণ মানুষের আত্মত্যাগ কত বিশাল ছিল। সত্যজিৎ রায় এর প্রশংসা করেছিলেন, আর ১৯৯৭ সালে চাষী নজরুল ইসলাম এটি নিয়ে চলচ্চিত্র নির্মাণ করেন।
 
-   Why the other options are wrong:
-   - **(ক) Kritodasher Hashi** — Shawkat Osman (1962); a symbolic novel against Ayub Khan's military rule, before 1971.
-   - **(গ) Abdullah** — Kazi Imdadul Haq; about social reform among Muslims of Bengal.
-   - **(ঘ) Lal Salu** — Syed Waliullah (1948); about religious superstition in a village.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ক্রীতদাসের হাসি** — শওকত ওসমান (১৯৬২); আইয়ুব খানের সামরিক শাসনের বিরুদ্ধে লেখা প্রতীকী উপন্যাস, ১৯৭১-এর আগের।
+   - **(গ) আবদুল্লাহ** — কাজী ইমদাদুল হক; বাংলার মুসলমান সমাজের সংস্কার নিয়ে লেখা।
+   - **(ঘ) লালসালু** — সৈয়দ ওয়ালীউল্লাহ (১৯৪৮); গ্রামীণ ধর্মীয় কুসংস্কার নিয়ে লেখা।
 
-   **Remember for the exam** — Liberation War novels:
+   **পরীক্ষার জন্য মনে রাখুন** — মুক্তিযুদ্ধভিত্তিক উপন্যাস:
 
-   | Novel | Writer |
+   | উপন্যাস | লেখক |
    |---|---|
-   | *Hangor Nodi Grenade* | Selina Hossain |
-   | *Jibon Amar Bon* | Mahmudul Haque |
-   | *Jochhona O Jononir Golpo* | Humayun Ahmed |
-   | *Raifel Roti Aurat* | Anwar Pasha |
-   | *Ekattorer Dinguli* (diary) | Jahanara Imam |
+   | *হাঙর নদী গ্রেনেড* | সেলিনা হোসেন |
+   | *জীবন আমার বোন* | মাহমুদুল হক |
+   | *জোছনা ও জননীর গল্প* | হুমায়ূন আহমেদ |
+   | *রাইফেল রোটি আওরাত* | আনোয়ার পাশা |
+   | *একাত্তরের দিনগুলি* (দিনলিপি) | জাহানারা ইমাম |
 
    </blockquote>
    </details>
