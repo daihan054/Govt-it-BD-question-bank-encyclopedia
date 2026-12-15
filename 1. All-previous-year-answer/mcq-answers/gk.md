@@ -12322,24 +12322,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 31 May.** World No Tobacco Day is observed every year on 31 May.
+   **সঠিক উত্তর: (c) ৩১ মে।** বিশ্ব তামাকমুক্ত দিবস পালিত হয় প্রতি বছর ৩১ মে।
 
-   The World Health Organization (WHO) started this day to warn people about the harm caused by tobacco, such as cancer, heart disease and lung disease, and to push governments to make strong anti-tobacco laws. A WHO resolution of 1987 first created the day; it is now held on **31 May** each year. Every year WHO chooses a new theme.
+   বিশ্ব স্বাস্থ্য সংস্থা (ডব্লিউএইচও) দিনটি চালু করে তামাকের ক্ষতি— যেমন ক্যানসার, হৃদরোগ ও ফুসফুসের রোগ— সম্পর্কে মানুষকে সতর্ক করতে এবং সরকারগুলোকে কঠোর তামাকবিরোধী আইন করতে উদ্বুদ্ধ করতে। ১৯৮৭ সালের একটি ডব্লিউএইচও প্রস্তাবে দিনটি প্রথম প্রবর্তিত হয়; এখন এটি প্রতি বছর **৩১ মে** পালিত হয়। প্রতি বছর ডব্লিউএইচও নতুন একটি প্রতিপাদ্য বেছে নেয়।
 
-   **Why the other options are wrong**
-   - **30 April**, **30 June** and **31 July** are not linked to this day.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **৩০ এপ্রিল**, **৩০ জুন** ও **৩১ জুলাই** এই দিবসের সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Day | Date |
+   | দিবস | তারিখ |
    |---|---|
-   | World Health Day | 7 April |
-   | World No Tobacco Day | 31 May |
-   | World Environment Day | 5 June |
-   | World Refugee Day | 20 June |
-   | International Literacy Day | 8 September |
+   | বিশ্ব স্বাস্থ্য দিবস | ৭ এপ্রিল |
+   | বিশ্ব তামাকমুক্ত দিবস | ৩১ মে |
+   | বিশ্ব পরিবেশ দিবস | ৫ জুন |
+   | বিশ্ব শরণার্থী দিবস | ২০ জুন |
+   | আন্তর্জাতিক সাক্ষরতা দিবস | ৮ সেপ্টেম্বর |
 
-   - World No Tobacco Day is run by **WHO**.
+   - বিশ্ব তামাকমুক্ত দিবস পরিচালনা করে **ডব্লিউএইচও**।
 
    </blockquote>
    </details>
@@ -12356,26 +12356,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Bhutan.** "জোংখা" (Dzongkha) is the national and official language of Bhutan.
+   **সঠিক উত্তর: (a) ভুটান।** “জোংখা” (Dzongkha) ভুটানের জাতীয় ও দাপ্তরিক ভাষা।
 
-   Dzongkha belongs to the Tibetan branch of the Sino-Tibetan language family. It is written in the Tibetan script. It is the main language of government and education in Bhutan, and every school student must study it. The word means "the language of the dzong" — a *dzong* is a fortress-monastery that serves as an office of government in Bhutan.
+   জোংখা চীনা-তিব্বতি ভাষাপরিবারের তিব্বতি শাখার অন্তর্ভুক্ত। এটি লেখা হয় তিব্বতি লিপিতে। ভুটানে সরকার ও শিক্ষার প্রধান ভাষা এটি, আর প্রতিটি শিক্ষার্থীকে এটি পড়তে হয়। শব্দটির অর্থ “জোংয়ের ভাষা”— *জোং* হলো দুর্গ-মঠ, যা ভুটানে সরকারি দপ্তর হিসেবেও কাজ করে।
 
-   **Why the other options are wrong**
-   - **Sudan** uses Arabic and English.
-   - **Kenya** uses Swahili and English.
-   - **Guinea-Bissau** uses Portuguese.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **সুদানে** ব্যবহৃত হয় আরবি ও ইংরেজি।
+   - **কেনিয়ায়** ব্যবহৃত হয় সোয়াহিলি ও ইংরেজি।
+   - **গিনি-বিসাউয়ে** ব্যবহৃত হয় পর্তুগিজ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | National / official language |
+   | দেশ | জাতীয় / দাপ্তরিক ভাষা |
    |---|---|
-   | Bhutan | Dzongkha |
-   | Nepal | Nepali |
-   | Sri Lanka | Sinhala and Tamil |
-   | Maldives | Dhivehi |
-   | Pakistan | Urdu (national), English (official) |
+   | ভুটান | জোংখা |
+   | নেপাল | নেপালি |
+   | শ্রীলঙ্কা | সিংহলি ও তামিল |
+   | মালদ্বীপ | ধিবেহি |
+   | পাকিস্তান | উর্দু (জাতীয়), ইংরেজি (দাপ্তরিক) |
 
-   - Bhutan's currency: Ngultrum.
+   - ভুটানের মুদ্রা: গুলট্রাম (এনগুলট্রাম)।
 
    </blockquote>
    </details>
@@ -12392,16 +12392,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Missouri.** On 21 April 2020, the US state of Missouri sued the Chinese government, accusing it of hiding information about the coronavirus outbreak.
+   **সঠিক উত্তর: (a) মিজৌরি।** ২০২০ সালের ২১ এপ্রিল যুক্তরাষ্ট্রের মিজৌরি অঙ্গরাজ্য চীন সরকারের বিরুদ্ধে মামলা করে, অভিযোগ— করোনাভাইরাসের প্রাদুর্ভাব নিয়ে তারা তথ্য লুকিয়েছে।
 
-   Missouri's Attorney General, Eric Schmitt, filed the case in a federal court. The suit named the Chinese government, the Communist Party of China, and the local governments of Hubei province and Wuhan city. It said China's actions at the start of the outbreak caused deaths and huge economic losses. It was the **first** such lawsuit by a US state. Experts said it would be hard to win, because a US law called the Foreign Sovereign Immunities Act usually stops people from suing foreign governments in US courts.
+   মিজৌরির অ্যাটর্নি জেনারেল এরিক শ্মিট একটি ফেডারেল আদালতে মামলাটি করেন। মামলায় বিবাদী করা হয় চীন সরকার, চীনা কমিউনিস্ট পার্টি এবং হুবেই প্রদেশ ও উহান শহরের স্থানীয় সরকারকে। এতে বলা হয়, প্রাদুর্ভাবের শুরুতে চীনের কর্মকাণ্ড মৃত্যু ও বিপুল অর্থনৈতিক ক্ষতি ডেকে এনেছে। যুক্তরাষ্ট্রের কোনো অঙ্গরাজ্যের করা এটিই ছিল **প্রথম** এমন মামলা। বিশেষজ্ঞরা বলেছিলেন, এতে জেতা কঠিন হবে, কারণ ফরেন সভরেন ইমিউনিটিজ অ্যাক্ট নামের মার্কিন একটি আইন সাধারণত মার্কিন আদালতে বিদেশি সরকারের বিরুদ্ধে মামলা করতে বাধা দেয়।
 
-   **Why the other options are wrong**
-   - **New York**, **California** and **Alaska** did not file this first state lawsuit against China.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **নিউইয়র্ক**, **ক্যালিফোর্নিয়া** ও **আলাস্কা** চীনের বিরুদ্ধে প্রথম এই অঙ্গরাজ্য-মামলাটি করেনি।
 
-   **Remember for the exam**
-   - First US state to sue China over COVID-19: **Missouri** (April 2020).
-   - China called the lawsuit "absurd".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - কোভিড-১৯ নিয়ে চীনের বিরুদ্ধে মামলাকারী প্রথম মার্কিন অঙ্গরাজ্য: **মিজৌরি** (এপ্রিল ২০২০)।
+   - চীন মামলাটিকে “অবান্তর” বলে আখ্যা দেয়।
 
    </blockquote>
    </details>
@@ -12418,18 +12418,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Los Angeles.** "Little Bangladesh" is an officially named neighbourhood in Los Angeles, California, USA.
+   **সঠিক উত্তর: (a) লস অ্যাঞ্জেলেস।** “লিটল বাংলাদেশ” হলো যুক্তরাষ্ট্রের ক্যালিফোর্নিয়ার লস অ্যাঞ্জেলেসে আনুষ্ঠানিকভাবে নামকরণ করা একটি এলাকা।
 
-   Many Bangladeshi immigrants live and run shops around **3rd Street** in central Los Angeles. After more than a year of campaigning by local residents, the Los Angeles City Council officially named the area *Little Bangladesh* in **2010**. Street signs went up in January 2011. The area sits beside Koreatown, and its naming caused some debate with the Korean community.
+   লস অ্যাঞ্জেলেসের কেন্দ্রস্থলে **থার্ড স্ট্রিট**-এর আশপাশে বহু বাংলাদেশি অভিবাসী বাস করেন ও দোকান চালান। স্থানীয় বাসিন্দাদের এক বছরেরও বেশি সময়ের আন্দোলনের পর লস অ্যাঞ্জেলেস সিটি কাউন্সিল **২০১০** সালে এলাকাটির আনুষ্ঠানিক নাম দেয় *লিটল বাংলাদেশ*। রাস্তার সাইনবোর্ড বসে ২০১১ সালের জানুয়ারিতে। এলাকাটি কোরিয়াটাউনের পাশেই, আর এর নামকরণ নিয়ে কোরীয় সম্প্রদায়ের সঙ্গে কিছু বিতর্কও হয়েছিল।
 
-   **Why the other options are wrong**
-   - **East London** has a large Bangladeshi community around Brick Lane, but that area is called **Banglatown**, not Little Bangladesh.
-   - **Zanzibar** (Tanzania) has no such neighbourhood.
-   - **Yokohama** (Japan) has no such neighbourhood.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **পূর্ব লন্ডনে** ব্রিক লেনের আশপাশে বড় বাংলাদেশি সম্প্রদায় আছে, তবে সেই এলাকাকে বলা হয় **বাংলাটাউন**, লিটল বাংলাদেশ নয়।
+   - **জানজিবারে** (তানজানিয়া) এমন কোনো এলাকা নেই।
+   - **ইয়োকোহামায়** (জাপান) এমন কোনো এলাকা নেই।
 
-   **Remember for the exam**
-   - Little Bangladesh: **Los Angeles, USA** (named 2010).
-   - Banglatown: **Brick Lane, East London, UK**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - লিটল বাংলাদেশ: **লস অ্যাঞ্জেলেস, যুক্তরাষ্ট্র** (নামকরণ ২০১০)।
+   - বাংলাটাউন: **ব্রিক লেন, পূর্ব লন্ডন, যুক্তরাজ্য**।
 
    </blockquote>
    </details>
@@ -12446,24 +12446,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) IMF.** The International Monetary Fund (IMF) is a separate organisation; it is not part of the World Bank Group.
+   **সঠিক উত্তর: (c) আইএমএফ।** আন্তর্জাতিক মুদ্রা তহবিল (আইএমএফ) আলাদা একটি সংস্থা; এটি বিশ্বব্যাংক গ্রুপের অংশ নয়।
 
-   The **World Bank Group** is made of five institutions:
-   - **IBRD** – International Bank for Reconstruction and Development: lends to middle-income countries.
-   - **IDA** – International Development Association: gives cheap loans and grants to the poorest countries.
-   - **IFC** – International Finance Corporation: invests in private companies.
-   - **MIGA** – Multilateral Investment Guarantee Agency: insures foreign investors against political risk.
-   - **ICSID** – International Centre for Settlement of Investment Disputes: settles disputes between investors and governments.
+   **বিশ্বব্যাংক গ্রুপ** গঠিত পাঁচটি প্রতিষ্ঠান নিয়ে:
+   - **আইবিআরডি** – ইন্টারন্যাশনাল ব্যাংক ফর রিকনস্ট্রাকশন অ্যান্ড ডেভেলপমেন্ট: মধ্যম আয়ের দেশগুলোকে ঋণ দেয়।
+   - **আইডিএ** – ইন্টারন্যাশনাল ডেভেলপমেন্ট অ্যাসোসিয়েশন: দরিদ্রতম দেশগুলোকে সস্তা ঋণ ও অনুদান দেয়।
+   - **আইএফসি** – ইন্টারন্যাশনাল ফাইন্যান্স করপোরেশন: বেসরকারি কোম্পানিতে বিনিয়োগ করে।
+   - **মিগা** – মাল্টিল্যাটারাল ইনভেস্টমেন্ট গ্যারান্টি এজেন্সি: রাজনৈতিক ঝুঁকির বিপরীতে বিদেশি বিনিয়োগকারীদের বিমা করে।
+   - **আইসিএসআইডি** – ইন্টারন্যাশনাল সেন্টার ফর সেটেলমেন্ট অব ইনভেস্টমেন্ট ডিসপিউটস: বিনিয়োগকারী ও সরকারের মধ্যকার বিরোধ নিষ্পত্তি করে।
 
-   Together, IBRD and IDA are what people usually call "the World Bank". The **IMF** and the World Bank were both created at the Bretton Woods conference of 1944, so they are "sister" institutions, but the IMF looks after the world's money system and balance-of-payments problems. It is not a member of the World Bank Group. (A country must join the IMF before it can join the World Bank.)
+   আইবিআরডি ও আইডিএ— এই দুটিকে একসঙ্গেই মানুষ সাধারণত “বিশ্বব্যাংক” বলে। **আইএমএফ** ও বিশ্বব্যাংক— দুটিই গঠিত হয় ১৯৪৪ সালের ব্রেটন উডস সম্মেলনে, তাই এরা “সহোদর” প্রতিষ্ঠান; তবে আইএমএফ দেখে বিশ্বের মুদ্রাব্যবস্থা ও লেনদেন-ভারসাম্যের সমস্যা। এটি বিশ্বব্যাংক গ্রুপের সদস্য নয়। (কোনো দেশকে বিশ্বব্যাংকে যোগ দেওয়ার আগে আইএমএফে যোগ দিতে হয়।)
 
-   **Why the other options are wrong**
-   - **IFC**, **IDA** and **IBRD** are all members of the World Bank Group.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **আইএফসি**, **আইডিএ** ও **আইবিআরডি**— সবই বিশ্বব্যাংক গ্রুপের সদস্য।
 
-   **Remember for the exam**
-   - World Bank Group = IBRD + IDA + IFC + MIGA + ICSID (5).
-   - "World Bank" = IBRD + IDA.
-   - Bretton Woods twins: **World Bank and IMF**; both have headquarters in **Washington, D.C.**
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিশ্বব্যাংক গ্রুপ = আইবিআরডি + আইডিএ + আইএফসি + মিগা + আইসিএসআইডি (৫)।
+   - “বিশ্বব্যাংক” = আইবিআরডি + আইডিএ।
+   - ব্রেটন উডস যমজ: **বিশ্বব্যাংক ও আইএমএফ**; দুটিরই সদর দপ্তর **ওয়াশিংটন, ডি.সি.**-তে।
 
    </blockquote>
    </details>
@@ -12480,17 +12480,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) September 8.** International (World) Literacy Day is observed every year on 8 September.
+   **সঠিক উত্তর: (b) ৮ সেপ্টেম্বর।** আন্তর্জাতিক (বিশ্ব) সাক্ষরতা দিবস পালিত হয় প্রতি বছর ৮ সেপ্টেম্বর।
 
-   *Literacy* means the ability to read and write. UNESCO declared International Literacy Day on 26 October 1966, at its 14th General Conference, and the day was first celebrated in 1967. Its goal is to remind the world that reading and writing are basic rights and are key to a better life for people and societies.
+   *সাক্ষরতা* মানে পড়তে ও লিখতে পারার সামর্থ্য। ইউনেস্কো ১৯৬৬ সালের ২৬ অক্টোবর তাদের ১৪তম সাধারণ সম্মেলনে আন্তর্জাতিক সাক্ষরতা দিবস ঘোষণা করে, আর দিনটি প্রথম পালিত হয় ১৯৬৭ সালে। এর উদ্দেশ্য বিশ্বকে মনে করিয়ে দেওয়া যে, পড়তে ও লিখতে পারা মৌলিক অধিকার এবং ব্যক্তি ও সমাজের উন্নত জীবনের চাবিকাঠি।
 
-   **Why the other options are wrong**
-   - **September 18**, **October 8** and **August 8** are not International Literacy Day.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **১৮ সেপ্টেম্বর**, **৮ অক্টোবর** ও **৮ আগস্ট** আন্তর্জাতিক সাক্ষরতা দিবস নয়।
 
-   **Remember for the exam**
-   - International Literacy Day: **8 September**.
-   - Declared by **UNESCO** in **1966**; first observed in **1967**.
-   - Related: International Mother Language Day is **21 February** (also declared by UNESCO).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - আন্তর্জাতিক সাক্ষরতা দিবস: **৮ সেপ্টেম্বর**।
+   - ঘোষণা করে **ইউনেস্কো**, **১৯৬৬** সালে; প্রথম পালিত হয় **১৯৬৭** সালে।
+   - সম্পর্কিত: আন্তর্জাতিক মাতৃভাষা দিবস **২১ ফেব্রুয়ারি** (এটিও ইউনেস্কোর ঘোষিত)।
 
    </blockquote>
    </details>
