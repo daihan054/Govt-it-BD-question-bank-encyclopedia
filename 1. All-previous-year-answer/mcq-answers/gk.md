@@ -13115,25 +13115,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) protons and neutrons.** The nucleus at the centre of an atom contains **protons** (positive charge) and **neutrons** (no charge). Electrons move around the nucleus in shells (orbits).
+   **সঠিক উত্তর: (গ) প্রোটন ও নিউট্রন।** পরমাণুর কেন্দ্রে থাকা নিউক্লিয়াসে থাকে **প্রোটন** (ধনাত্মক আধান) ও **নিউট্রন** (আধানহীন)। ইলেকট্রন নিউক্লিয়াসের চারপাশে কক্ষপথে (শেলে) ঘোরে।
 
-   An atom has a tiny, heavy centre called the *nucleus*. Protons and neutrons together are called *nucleons*, and they hold almost all of the atom's mass. The number of protons is the *atomic number*, which decides which element the atom is. Protons + neutrons is the *mass number*. Electrons are very light (about 1/1836 of a proton) and stay outside the nucleus.
+   পরমাণুর কেন্দ্রে থাকে অতি ক্ষুদ্র, ভারী অংশ— *নিউক্লিয়াস*। প্রোটন ও নিউট্রনকে একসঙ্গে বলা হয় *নিউক্লিয়ন*, আর পরমাণুর প্রায় পুরো ভরই এদের মধ্যে। প্রোটনের সংখ্যাই *পারমাণবিক সংখ্যা*, যা ঠিক করে পরমাণুটি কোন মৌলের। প্রোটন + নিউট্রন মিলে হয় *ভরসংখ্যা*। ইলেকট্রন অত্যন্ত হালকা (প্রোটনের প্রায় ১/১৮৩৬ ভাগ) এবং নিউক্লিয়াসের বাইরে থাকে।
 
-   **Why the other options are wrong:**
-   - (ক) Neutrons only: the nucleus also has protons (only ordinary hydrogen has a nucleus with a proton and no neutron).
-   - (খ) Electrons: they are outside the nucleus, not inside.
-   - (ঘ) Electrons and protons: electrons are not in the nucleus.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) কেবল নিউট্রন: নিউক্লিয়াসে প্রোটনও থাকে (কেবল সাধারণ হাইড্রোজেনের নিউক্লিয়াসে একটি প্রোটন থাকে, নিউট্রন থাকে না)।
+   - (খ) ইলেকট্রন: এরা নিউক্লিয়াসের বাইরে থাকে, ভেতরে নয়।
+   - (ঘ) ইলেকট্রন ও প্রোটন: ইলেকট্রন নিউক্লিয়াসে থাকে না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Particle | Charge | Where | Discovered by |
+   | কণা | আধান | অবস্থান | আবিষ্কারক |
    |---|---|---|---|
-   | Electron | negative | shells around nucleus | J. J. Thomson (1897) |
-   | Proton | positive | nucleus | Rutherford |
-   | Neutron | none | nucleus | James Chadwick (1932) |
+   | ইলেকট্রন | ঋণাত্মক | নিউক্লিয়াসের চারপাশের শেলে | জে. জে. থমসন (১৮৯৭) |
+   | প্রোটন | ধনাত্মক | নিউক্লিয়াস | রাদারফোর্ড |
+   | নিউট্রন | আধানহীন | নিউক্লিয়াস | জেমস চ্যাডউইক (১৯৩২) |
 
-   - Nucleus discovered by **Rutherford** (gold foil experiment, 1911).
-   - Isotopes: same protons, different neutrons.
+   - নিউক্লিয়াস আবিষ্কার করেন **রাদারফোর্ড** (স্বর্ণপাত পরীক্ষা, ১৯১১)।
+   - আইসোটোপ: প্রোটন একই, নিউট্রন ভিন্ন।
 
    </blockquote>
    </details>
@@ -13150,25 +13150,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) red blood cells** (as keyed). The question is badly worded, but it asks which of these is a *blood cell* (blood corpuscle). Of the options, only red and white blood cells are cells; the key picks **red blood cells**, the most numerous blood cells.
+   **সঠিক উত্তর: (ক) লোহিত রক্তকণিকা** (উত্তরপত্র অনুযায়ী)। প্রশ্নটি অগোছালোভাবে লেখা, তবে এতে জানতে চাওয়া হয়েছে এগুলোর মধ্যে কোনটি *রক্তকণিকা*। অপশনগুলোর মধ্যে কেবল লোহিত ও শ্বেত রক্তকণিকাই কোষ; উত্তরপত্র বেছে নেয় **লোহিত রক্তকণিকা**, যা সবচেয়ে বেশিসংখ্যক রক্তকণিকা।
 
-   Blood is a fluid *connective tissue*. It has two parts. The liquid part is **plasma**, about 55% of blood; option (গ) is simply the native Bengali word for plasma. The solid part is the **blood cells (corpuscles)**, about 45%: red blood cells (RBC, *erythrocytes*), white blood cells (WBC, *leucocytes*) and platelets (*thrombocytes*). RBCs are by far the most common and carry oxygen using haemoglobin.
+   রক্ত একটি তরল *যোজক কলা*। এর দুটি অংশ। তরল অংশ হলো **প্লাজমা**, যা রক্তের প্রায় ৫৫%; অপশন (গ) আসলে প্লাজমারই বাংলা প্রতিশব্দ। কঠিন অংশ হলো **রক্তকণিকা**, প্রায় ৪৫%: লোহিত রক্তকণিকা (আরবিসি, *এরিথ্রোসাইট*), শ্বেত রক্তকণিকা (ডব্লিউবিসি, *লিউকোসাইট*) ও অণুচক্রিকা (*থ্রম্বোসাইট*)। আরবিসিই সবচেয়ে বেশি এবং এরা হিমোগ্লোবিনের মাধ্যমে অক্সিজেন বহন করে।
 
-   **Why the other options are wrong or weaker:**
-   - (খ) White blood cells: also blood cells, so the question is ambiguous; but they are far fewer and the key picks red blood cells.
-   - (গ) Blood liquid and (ঘ) Plasma: both name the liquid part of blood, not the cells.
+   **বাকি অপশনগুলো কেন ভুল বা দুর্বল:**
+   - (খ) শ্বেত রক্তকণিকা: এটিও রক্তকণিকা, তাই প্রশ্নটি দ্ব্যর্থবোধক; তবে এদের সংখ্যা অনেক কম এবং উত্তরপত্র লোহিত রক্তকণিকাকেই বেছে নেয়।
+   - (গ) রক্তরস ও (ঘ) প্লাজমা: দুটিই রক্তের তরল অংশকে বোঝায়, কোষ নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Blood part | Job | Life span |
+   | রক্তের অংশ | কাজ | আয়ু |
    |---|---|---|
-   | Red blood cell (RBC) | carries oxygen | about 120 days |
-   | White blood cell (WBC) | fights germs | a few days |
-   | Platelet | helps blood clot | about 5–10 days |
-   | Plasma | carries food, hormones, waste | — |
+   | লোহিত রক্তকণিকা (আরবিসি) | অক্সিজেন বহন | প্রায় ১২০ দিন |
+   | শ্বেত রক্তকণিকা (ডব্লিউবিসি) | জীবাণুর বিরুদ্ধে লড়াই | কয়েক দিন |
+   | অণুচক্রিকা | রক্ত জমাট বাঁধতে সাহায্য | প্রায় ৫-১০ দিন |
+   | প্লাজমা | খাদ্যসার, হরমোন ও বর্জ্য বহন | — |
 
-   - RBCs are made in the **red bone marrow**; mature human RBCs have **no nucleus**.
-   - Universal donor: **O negative**; universal recipient: **AB positive**.
+   - আরবিসি তৈরি হয় **লাল অস্থিমজ্জায়**; পরিণত মানব আরবিসিতে **নিউক্লিয়াস থাকে না**।
+   - সর্বজনীন দাতা: **ও নেগেটিভ**; সর্বজনীন গ্রহীতা: **এবি পজিটিভ**।
 
    </blockquote>
    </details>
@@ -13185,20 +13185,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Silver bromide.** A photographic plate or film is coated with an *emulsion* (a thin layer of gelatin) holding tiny light-sensitive crystals of **silver bromide (AgBr)**.
+   **সঠিক উত্তর: (ক) সিলভার ব্রোমাইড।** ফটোগ্রাফিক প্লেট বা ফিল্মে *ইমালশনের* (জেলাটিনের পাতলা স্তরের) প্রলেপ থাকে, যাতে থাকে **সিলভার ব্রোমাইডের (AgBr)** অতি ক্ষুদ্র আলোকসংবেদী কেলাস।
 
-   When light falls on the silver bromide crystals, it frees a few silver atoms and forms an invisible *latent image*. During *developing*, a chemical turns the exposed crystals into black metallic silver, so the image becomes visible. During *fixing*, **sodium thiosulphate** ("hypo") washes away the unexposed silver bromide so the picture no longer changes in light. This gelatin silver bromide process dates from Richard Leach Maddox's work in 1871.
+   সিলভার ব্রোমাইডের কেলাসে আলো পড়লে তা কয়েকটি রুপার পরমাণু মুক্ত করে এবং তৈরি হয় অদৃশ্য একটি *সুপ্ত চিত্র*। *ডেভেলপ* করার সময় একটি রাসায়নিক আলোকিত কেলাসগুলোকে কালো ধাতব রুপায় পরিণত করে, ফলে ছবিটি দৃশ্যমান হয়। *ফিক্সিং*-এর সময় **সোডিয়াম থায়োসালফেট** (“হাইপো”) আলো না-পড়া সিলভার ব্রোমাইড ধুয়ে ফেলে, যাতে ছবিটি আর আলোয় বদলে না যায়। জেলাটিন সিলভার ব্রোমাইড পদ্ধতির সূচনা রিচার্ড লিচ ম্যাডক্সের ১৮৭১ সালের কাজ থেকে।
 
-   **Why the other options are wrong:**
-   - (খ) Silver fluoride: dissolves in water and is not used as the light-sensitive coating.
-   - (গ) Silver chloride: also light-sensitive and used in some photo papers, but the standard answer for plates and film is silver bromide.
-   - (ঘ) Ammonium chloride: not light-sensitive; used in dry cells and as a flux.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) সিলভার ফ্লোরাইড: পানিতে দ্রবীভূত হয় এবং আলোকসংবেদী প্রলেপ হিসেবে ব্যবহৃত হয় না।
+   - (গ) সিলভার ক্লোরাইড: এটিও আলোকসংবেদী এবং কিছু ফটো পেপারে ব্যবহৃত হয়, তবে প্লেট ও ফিল্মের প্রচলিত উত্তর সিলভার ব্রোমাইড।
+   - (ঘ) অ্যামোনিয়াম ক্লোরাইড: আলোকসংবেদী নয়; শুষ্ক কোষে ও ফ্লাক্স হিসেবে ব্যবহৃত হয়।
 
-   **Remember for the exam:**
-   - Light-sensitive material in photography: **silver bromide**.
-   - Fixer ("hypo"): **sodium thiosulphate**.
-   - Silver iodide: used in **cloud seeding** (artificial rain).
-   - Silver nitrate: used in indelible (voting) ink.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ফটোগ্রাফিতে আলোকসংবেদী পদার্থ: **সিলভার ব্রোমাইড**।
+   - ফিক্সার (“হাইপো”): **সোডিয়াম থায়োসালফেট**।
+   - সিলভার আয়োডাইড: ব্যবহৃত হয় **ক্লাউড সিডিংয়ে** (কৃত্রিম বৃষ্টি)।
+   - সিলভার নাইট্রেট: ব্যবহৃত হয় অমোচনীয় (ভোটের) কালিতে।
 
    </blockquote>
    </details>
@@ -13215,19 +13215,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Black.** By the textbook rule, a **black** surface is the **best emitter** (radiator) of heat, so a black cup gives off heat fastest and the tea cools quickly.
+   **সঠিক উত্তর: (খ) কালো।** পাঠ্যবইয়ের নিয়ম অনুযায়ী **কালো** পৃষ্ঠ তাপের **সেরা বিকিরক**, তাই কালো কাপ দ্রুততম হারে তাপ ছাড়ে এবং চা তাড়াতাড়ি ঠান্ডা হয়।
 
-   Hot objects lose heat by *radiation*, sending out invisible infrared waves. A good absorber of radiation is also a good emitter (this is known as Kirchhoff's law of radiation). Black surfaces absorb the most light, so they also radiate the most. A white or shiny surface is a poor absorber and a poor emitter, so it keeps the drink hot longer. In reality the cup's material and the evaporation from the tea also matter, but exam keys test this emitter rule.
+   উত্তপ্ত বস্তু *বিকিরণের* মাধ্যমে তাপ হারায়, অদৃশ্য অবলোহিত তরঙ্গ ছড়িয়ে। বিকিরণের ভালো শোষকই ভালো বিকিরক (একে বলা হয় কির্শফের বিকিরণ সূত্র)। কালো পৃষ্ঠ সবচেয়ে বেশি আলো শোষণ করে, তাই সবচেয়ে বেশি বিকিরণও করে। সাদা বা চকচকে পৃষ্ঠ দুর্বল শোষক ও দুর্বল বিকিরক, তাই পানীয় বেশিক্ষণ গরম থাকে। বাস্তবে কাপের উপাদান এবং চা থেকে বাষ্পীভবনও প্রভাব ফেলে, তবে পরীক্ষার উত্তরপত্র এই বিকিরণ-নিয়মটিই যাচাই করে।
 
-   **Why the other options are wrong:**
-   - (ক) White: a poor emitter, so tea stays hot longer.
-   - (গ) Red and (ঘ) Violet: in between; they radiate less than black in the textbook model.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) সাদা: দুর্বল বিকিরক, তাই চা বেশিক্ষণ গরম থাকে।
+   - (গ) লাল ও (ঘ) বেগুনি: মাঝামাঝি; পাঠ্যবইয়ের মডেলে এরা কালোর চেয়ে কম বিকিরণ করে।
 
-   **Remember for the exam:**
-   - Good absorber = good emitter (black body); poor absorber = poor emitter (white, shiny).
-   - Cooking pots are often black underneath to **absorb** heat faster.
-   - Thermos (vacuum) flask walls are **silvered** to stop heat loss by radiation.
-   - People wear white clothes in summer (reflect heat) and dark clothes in winter (absorb heat).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ভালো শোষক = ভালো বিকিরক (কৃষ্ণবস্তু); দুর্বল শোষক = দুর্বল বিকিরক (সাদা, চকচকে)।
+   - রান্নার পাত্রের তলা প্রায়ই কালো রাখা হয় দ্রুত তাপ **শোষণের** জন্য।
+   - থার্মোফ্লাস্কের (ভ্যাকুয়াম ফ্লাস্ক) দেয়ালে **রুপালি** প্রলেপ দেওয়া হয়, যাতে বিকিরণে তাপ না হারায়।
+   - গ্রীষ্মে মানুষ সাদা পোশাক পরে (তাপ প্রতিফলিত করে) আর শীতে গাঢ় রঙের পোশাক পরে (তাপ শোষণ করে)।
 
    </blockquote>
    </details>
@@ -13244,21 +13244,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Chloropicrin.** Bangladeshi general-science books give *chloropicrin* as the other (chemical) name of tear gas.
+   **সঠিক উত্তর: (ঘ) ক্লোরোপিক্রিন।** বাংলাদেশের সাধারণ বিজ্ঞানের বইগুলোতে কাঁদানে গ্যাসের অপর (রাসায়নিক) নাম হিসেবে দেওয়া হয় *ক্লোরোপিক্রিন*।
 
-   Tear gas is a chemical that irritates the eyes, nose and throat. It makes the eyes water heavily and causes coughing, so people cannot stay in the area. Chloropicrin (formula CCl₃NO₂) is a strong eye irritant. In World War I, German forces used it against Allied soldiers as a tear gas. Today it is mostly used in farming as a soil fumigant (a chemical that kills pests and fungi in soil).
+   কাঁদানে গ্যাস এমন একটি রাসায়নিক, যা চোখ, নাক ও গলায় জ্বালা ধরায়। এতে চোখ দিয়ে প্রচুর পানি পড়ে ও কাশি হয়, ফলে মানুষ ওই এলাকায় থাকতে পারে না। ক্লোরোপিক্রিন (সংকেত CCl₃NO₂) চোখের জন্য তীব্র জ্বালাকর। প্রথম বিশ্বযুদ্ধে জার্মান বাহিনী মিত্রবাহিনীর সেনাদের বিরুদ্ধে একে কাঁদানে গ্যাস হিসেবে ব্যবহার করে। আজকাল এটি মূলত কৃষিতে মাটির ফিউমিগ্যান্ট হিসেবে ব্যবহৃত হয় (যে রাসায়নিক মাটির কীটপতঙ্গ ও ছত্রাক মারে)।
 
-   **Why the other options are wrong:**
-   - (ক) Methane — the main part of natural gas; it is a fuel, not an irritant.
-   - (খ) Ethane — another fuel gas found in natural gas.
-   - (গ) Nitrogen — makes up about 78% of air and does not irritate the eyes.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) মিথেন — প্রাকৃতিক গ্যাসের প্রধান উপাদান; এটি জ্বালানি, জ্বালাকর নয়।
+   - (খ) ইথেন — প্রাকৃতিক গ্যাসে পাওয়া আরেকটি জ্বালানি গ্যাস।
+   - (গ) নাইট্রোজেন — বাতাসের প্রায় ৭৮% এবং এটি চোখে জ্বালা ধরায় না।
 
-   **Remember for the exam:**
-   - Tear gas = chloropicrin (the textbook answer); police today mostly use **CS gas**.
-   - Laughing gas = nitrous oxide (N₂O).
-   - Marsh gas = methane (CH₄).
-   - Mustard gas = a blister agent used in World War I.
-   - Gas used in Bhopal disaster (1984) = methyl isocyanate (MIC).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - কাঁদানে গ্যাস = ক্লোরোপিক্রিন (পাঠ্যবইয়ের উত্তর); আজকাল পুলিশ মূলত **সিএস গ্যাস** ব্যবহার করে।
+   - হাসির গ্যাস = নাইট্রাস অক্সাইড (N₂O)।
+   - জলাভূমির গ্যাস = মিথেন (CH₄)।
+   - মাস্টার্ড গ্যাস = প্রথম বিশ্বযুদ্ধে ব্যবহৃত ফোসকা সৃষ্টিকারী রাসায়নিক।
+   - ভোপাল দুর্ঘটনায় (১৯৮৪) নিঃসৃত গ্যাস = মিথাইল আইসোসায়ানেট (এমআইসি)।
 
    </blockquote>
    </details>
@@ -13275,24 +13275,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Hydrogen.** Hydrogen is the most abundant element in the universe — about 74% of all normal matter by mass.
+   **সঠিক উত্তর: (গ) হাইড্রোজেন।** মহাবিশ্বে সবচেয়ে প্রাচুর্যময় মৌল হাইড্রোজেন— ভরের হিসেবে সাধারণ পদার্থের প্রায় ৭৪%।
 
-   Most hydrogen and helium were made in the Big Bang, when the universe began. Stars, including our Sun, are mostly hydrogen. Inside a star, hydrogen nuclei join to make helium (this is called *nuclear fusion*), and this gives out the star's light and heat. Helium is second, at about 24%. All the other elements together make up only about 2%.
+   বেশির ভাগ হাইড্রোজেন ও হিলিয়াম তৈরি হয়েছিল মহাবিস্ফোরণে, মহাবিশ্বের শুরুতে। আমাদের সূর্যসহ নক্ষত্রগুলো মূলত হাইড্রোজেনেরই তৈরি। নক্ষত্রের ভেতরে হাইড্রোজেন নিউক্লিয়াস যুক্ত হয়ে হিলিয়াম তৈরি করে (একে বলে *নিউক্লীয় ফিউশন*), আর এ থেকেই আসে নক্ষত্রের আলো ও তাপ। দ্বিতীয় স্থানে হিলিয়াম, প্রায় ২৪%। বাকি সব মৌল মিলে মাত্র প্রায় ২%।
 
-   **Why the other options are wrong:**
-   - (ক) Nitrogen — the most abundant gas in Earth's **air** (about 78%), not in the universe.
-   - (খ) Oxygen — the most abundant element in Earth's **crust** and in the human body.
-   - (ঘ) Carbon dioxide — a compound, and only a small part of air (about 0.04%).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) নাইট্রোজেন — পৃথিবীর **বাতাসের** সর্বাধিক প্রাচুর্যময় গ্যাস (প্রায় ৭৮%), মহাবিশ্বের নয়।
+   - (খ) অক্সিজেন — পৃথিবীর **ভূত্বকে** ও মানবদেহে সর্বাধিক প্রাচুর্যময় মৌল।
+   - (ঘ) কার্বন ডাই-অক্সাইড — একটি যৌগ, আর বাতাসের অতি সামান্য অংশ (প্রায় ০.০৪%)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Place | Most abundant |
+   | স্থান | সর্বাধিক প্রাচুর্যময় |
    |---|---|
-   | Universe | Hydrogen (then helium) |
-   | Earth's air | Nitrogen (then oxygen) |
-   | Earth's crust | Oxygen (then silicon) |
-   | Most abundant metal in the crust | Aluminium |
-   | Human body (by mass) | Oxygen |
+   | মহাবিশ্ব | হাইড্রোজেন (এরপর হিলিয়াম) |
+   | পৃথিবীর বাতাস | নাইট্রোজেন (এরপর অক্সিজেন) |
+   | পৃথিবীর ভূত্বক | অক্সিজেন (এরপর সিলিকন) |
+   | ভূত্বকে সর্বাধিক প্রাচুর্যময় ধাতু | অ্যালুমিনিয়াম |
+   | মানবদেহে (ভর অনুযায়ী) | অক্সিজেন |
 
    </blockquote>
    </details>
