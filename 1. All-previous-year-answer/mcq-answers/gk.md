@@ -7391,24 +7391,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Elon Musk.** Elon Musk founded SpaceX in **2002** in California.
+   **সঠিক উত্তর: (a) ইলন মাস্ক।** ইলন মাস্ক ক্যালিফোর্নিয়ায় স্পেসএক্স প্রতিষ্ঠা করেন **২০০২** সালে।
 
-   SpaceX (Space Exploration Technologies Corp.) is a private American company that builds rockets and spacecraft. Its big idea is **reusable rockets** — landing the rocket's first stage after launch so it can fly again, which makes spaceflight much cheaper. Its main products are the **Falcon 9** rocket, the **Dragon** spacecraft (which carries cargo and astronauts to the International Space Station) and **Starship**, the largest rocket ever flown. It also runs **Starlink**, a network of satellites that gives internet from space. The company is now based at **Starbase, Texas**.
+   স্পেসএক্স (স্পেস এক্সপ্লোরেশন টেকনোলজিস কর্প.) একটি বেসরকারি মার্কিন কোম্পানি, যারা রকেট ও মহাকাশযান বানায়। এর মূল ভাবনা হলো **পুনর্ব্যবহারযোগ্য রকেট**— উৎক্ষেপণের পর রকেটের প্রথম ধাপটি নামিয়ে এনে আবার ব্যবহার করা, যাতে মহাকাশযাত্রার খরচ অনেক কমে। এর প্রধান পণ্য **ফ্যালকন ৯** রকেট, **ড্রাগন** মহাকাশযান (যা আন্তর্জাতিক মহাকাশ স্টেশনে মালামাল ও নভোচারী নেয়) এবং **স্টারশিপ**, এ পর্যন্ত ওড়া সবচেয়ে বড় রকেট। কোম্পানিটি **স্টারলিংক**ও পরিচালনা করে, যা স্যাটেলাইটের মাধ্যমে মহাকাশ থেকে ইন্টারনেট দেয়। এখন এর সদর দপ্তর **স্টারবেস, টেক্সাস**।
 
-   **Why the other options are wrong:**
-   - (b) Eric Yuan — founder of **Zoom** (video meetings).
-   - (c) Ray Tomlinson — sent the first **email** and chose the @ sign for addresses.
-   - (d) Larry Page — co-founder of **Google** with Sergey Brin.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) এরিক ইউয়ান — **জুম** (ভিডিও মিটিং)-এর প্রতিষ্ঠাতা।
+   - (c) রে টমলিনসন — প্রথম **ইমেইল** পাঠান এবং ঠিকানার জন্য @ চিহ্নটি বেছে নেন।
+   - (d) ল্যারি পেজ — সের্গেই ব্রিনের সঙ্গে **গুগল**-এর সহপ্রতিষ্ঠাতা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Company | Founder(s) |
+   | কোম্পানি | প্রতিষ্ঠাতা |
    |---|---|
-   | SpaceX, Tesla (early leader) | Elon Musk |
-   | Blue Origin, Amazon | Jeff Bezos |
-   | Google | Larry Page, Sergey Brin |
-   | Zoom | Eric Yuan |
-   | Facebook (Meta) | Mark Zuckerberg |
+   | স্পেসএক্স, টেসলা (শুরুর দিকের নেতৃত্ব) | ইলন মাস্ক |
+   | ব্লু অরিজিন, অ্যামাজন | জেফ বেজোস |
+   | গুগল | ল্যারি পেজ, সের্গেই ব্রিন |
+   | জুম | এরিক ইউয়ান |
+   | ফেসবুক (মেটা) | মার্ক জাকারবার্গ |
 
    </blockquote>
    </details>
@@ -7425,21 +7425,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) None of these.** The EU's data centre for evidence of crimes in Ukraine is called the **Core International Crimes Evidence Database (CICED)**. None of the printed names is correct.
+   **সঠিক উত্তর: (d) এগুলোর কোনোটিই নয়।** ইউক্রেনে সংঘটিত অপরাধের প্রমাণ সংরক্ষণের জন্য ইইউর ডেটা সেন্টারটির নাম **কোর ইন্টারন্যাশনাল ক্রাইমস এভিডেন্স ডেটাবেজ (CICED)**। ছাপা নামগুলোর কোনোটিই সঠিক নয়।
 
-   In February 2023, one year after Russia's full-scale invasion of Ukraine, **Eurojust** — the EU agency that helps national prosecutors work together, based in The Hague — unveiled a new database to **preserve, store and analyse evidence** of core international crimes. *Core international crimes* means genocide, crimes against humanity and war crimes. Prosecutors from EU countries and partner countries can upload photos, videos, satellite and drone images, witness statements and forensic reports through a secure connection. Eurojust's president described it as a **"game changer"** for investigations, and news headlines repeated that phrase.
+   রাশিয়ার পূর্ণমাত্রার আগ্রাসনের এক বছর পর, ২০২৩ সালের ফেব্রুয়ারিতে **ইউরোজাস্ট**— হেগভিত্তিক ইইউ সংস্থা, যা বিভিন্ন দেশের কৌঁসুলিদের একসঙ্গে কাজ করতে সহায়তা করে— আন্তর্জাতিক মৌলিক অপরাধের প্রমাণ **সংরক্ষণ, সঞ্চয় ও বিশ্লেষণ** করার জন্য একটি নতুন ডেটাবেজের উদ্বোধন করে। *কোর ইন্টারন্যাশনাল ক্রাইমস* বলতে বোঝায় গণহত্যা, মানবতাবিরোধী অপরাধ ও যুদ্ধাপরাধ। ইইউভুক্ত ও অংশীদার দেশের কৌঁসুলিরা নিরাপদ সংযোগের মাধ্যমে ছবি, ভিডিও, স্যাটেলাইট ও ড্রোন থেকে তোলা চিত্র, সাক্ষীর জবানবন্দি ও ফরেনসিক প্রতিবেদন আপলোড করতে পারেন। ইউরোজাস্টের প্রেসিডেন্ট একে তদন্তের ক্ষেত্রে **“গেম চেঞ্জার”** বলে বর্ণনা করেন, আর সংবাদ শিরোনামেও সেই শব্দবন্ধটিই ঘুরেফিরে আসে।
 
-   **Why the other options are wrong:**
-   - (a) Tulip — no source names the data centre "Tulip".
-   - (b) Metro — not its name.
-   - (c) Game Changer — only a description used by Eurojust's president and in headlines, not the official name.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) টিউলিপ — কোনো উৎসেই ডেটা সেন্টারটির নাম “টিউলিপ” বলা হয়নি।
+   - (b) মেট্রো — এটি এর নাম নয়।
+   - (c) গেম চেঞ্জার — এটি কেবল ইউরোজাস্টের প্রেসিডেন্টের ব্যবহৃত ও শিরোনামে আসা একটি বিশেষণ, আনুষ্ঠানিক নাম নয়।
 
-   **Remember for the exam:**
-   - Data centre name: Core International Crimes Evidence Database (CICED).
-   - Run by: Eurojust (EU Agency for Criminal Justice Cooperation), The Hague.
-   - Unveiled: February 2023.
-   - Legal basis: an EU regulation of 2022 that allowed Eurojust to store such evidence.
-   - Core international crimes: genocide, crimes against humanity, war crimes.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ডেটা সেন্টারের নাম: কোর ইন্টারন্যাশনাল ক্রাইমস এভিডেন্স ডেটাবেজ (CICED)।
+   - পরিচালনায়: ইউরোজাস্ট (ইইউ এজেন্সি ফর ক্রিমিনাল জাস্টিস কোঅপারেশন), হেগ।
+   - উদ্বোধন: ফেব্রুয়ারি ২০২৩।
+   - আইনি ভিত্তি: ২০২২ সালের একটি ইইউ রেগুলেশন, যা ইউরোজাস্টকে এ ধরনের প্রমাণ সংরক্ষণের অনুমতি দেয়।
+   - কোর ইন্টারন্যাশনাল ক্রাইমস: গণহত্যা, মানবতাবিরোধী অপরাধ, যুদ্ধাপরাধ।
 
    </blockquote>
    </details>
@@ -7456,24 +7456,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first call on a handheld mobile phone on **3 April 1973**.
+   **সঠিক উত্তর: (d) মোবাইল ফোন।** মটোরোলার প্রকৌশলী মার্টিন কুপার **১৯৭৩ সালের ৩ এপ্রিল** হাতে ধরা মোবাইল ফোন থেকে প্রথম কলটি করেন।
 
-   Before this, "mobile" phones were heavy units fixed inside cars. Cooper led the Motorola team that built a phone a person could carry in one hand — the **DynaTAC**. Standing on a street in New York, he called his rival Joel Engel at AT&T's Bell Labs to show that Motorola had got there first. The phone was large and heavy, and the commercial version (**DynaTAC 8000X**) went on sale only in **1983**. For this work Cooper is called the **"father of the mobile phone"**.
+   এর আগে “মোবাইল” ফোন বলতে বোঝাত গাড়ির ভেতরে বসানো ভারী যন্ত্র। কুপার মটোরোলার সেই দলটির নেতৃত্ব দেন, যারা এক হাতে বহনযোগ্য ফোন **ডায়নাট্যাক** তৈরি করে। নিউইয়র্কের রাস্তায় দাঁড়িয়ে তিনি প্রতিদ্বন্দ্বী এটিঅ্যান্ডটির বেল ল্যাবসের জোয়েল এঙ্গেলকে ফোন করে দেখিয়ে দেন যে মটোরোলাই আগে পৌঁছে গেছে। ফোনটি ছিল বড় ও ভারী, আর বাণিজ্যিক সংস্করণ (**ডায়নাট্যাক ৮০০০এক্স**) বাজারে আসে কেবল **১৯৮৩** সালে। এই কাজের জন্যই কুপারকে বলা হয় **“মোবাইল ফোনের জনক”**।
 
-   **Why the other options are wrong:**
-   - (a) Digital Camera — invented by Steven Sasson at Kodak (1975).
-   - (b) X-ray — discovered by Wilhelm Röntgen (1895).
-   - (c) Solar Energy — not invented by one person; Cooper had nothing to do with it.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ডিজিটাল ক্যামেরা — উদ্ভাবক কোডাকের স্টিভেন স্যাসন (১৯৭৫)।
+   - (b) এক্স-রে — আবিষ্কার করেন ভিলহেলম রন্টগেন (১৮৯৫)।
+   - (c) সৌরশক্তি — এটি কোনো একজনের উদ্ভাবন নয়; কুপারের সঙ্গে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Invention | Inventor |
+   | উদ্ভাবন | উদ্ভাবক |
    |---|---|
-   | Handheld mobile phone | Martin Cooper (Motorola, 1973) |
-   | Telephone | Alexander Graham Bell |
-   | X-ray | Wilhelm Röntgen |
-   | Digital camera | Steven Sasson |
-   | Email | Ray Tomlinson |
+   | হাতে ধরা মোবাইল ফোন | মার্টিন কুপার (মটোরোলা, ১৯৭৩) |
+   | টেলিফোন | আলেকজান্ডার গ্রাহাম বেল |
+   | এক্স-রে | ভিলহেলম রন্টগেন |
+   | ডিজিটাল ক্যামেরা | স্টিভেন স্যাসন |
+   | ইমেইল | রে টমলিনসন |
 
    </blockquote>
    </details>
@@ -7490,25 +7490,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Palestine.** Bethlehem is a city in the West Bank, in the State of Palestine, about 10 km south of Jerusalem.
+   **সঠিক উত্তর: (গ) ফিলিস্তিন।** বেথলেহেম পশ্চিম তীরে, ফিলিস্তিন রাষ্ট্রে অবস্থিত একটি শহর— জেরুজালেম থেকে প্রায় ১০ কিলোমিটার দক্ষিণে।
 
-   Bethlehem is famous as the birthplace of Jesus Christ. The Church of the Nativity stands where his birth is believed to have happened, and it is a UNESCO World Heritage Site. Every Christmas, many Christian pilgrims visit the city. It is also called the birthplace of King David.
+   বেথলেহেম বিখ্যাত যিশুখ্রিষ্টের জন্মস্থান হিসেবে। যেখানে তাঁর জন্ম হয়েছিল বলে বিশ্বাস করা হয়, সেখানেই দাঁড়িয়ে আছে চার্চ অব দ্য নেটিভিটি, যা ইউনেস্কোর বিশ্ব ঐতিহ্য তালিকাভুক্ত। প্রতি বড়দিনে বহু খ্রিষ্টান তীর্থযাত্রী এই শহরে আসেন। শহরটিকে রাজা ডেভিডের জন্মস্থানও বলা হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) Tehran is the capital of Iran, not a country, and Bethlehem is not there.
-   - (খ) Thailand is in Southeast Asia, far from the Holy Land.
-   - (ঘ) Jordan is a neighbour on the east of the West Bank, but Bethlehem is not inside Jordan.
+   - (ক) তেহরান ইরানের রাজধানী, কোনো দেশ নয়, আর বেথলেহেম সেখানে নয়।
+   - (খ) থাইল্যান্ড দক্ষিণ-পূর্ব এশিয়ায়, পুণ্যভূমি থেকে বহু দূরে।
+   - (ঘ) জর্ডান পশ্চিম তীরের পূর্ব দিকের প্রতিবেশী, কিন্তু বেথলেহেম জর্ডানের ভেতরে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Holy place | Location | Linked to |
+   | পুণ্যস্থান | অবস্থান | কীসের সঙ্গে যুক্ত |
    |---|---|---|
-   | Bethlehem | West Bank, Palestine | Birth of Jesus |
-   | Jerusalem | Holy for Jews, Christians and Muslims | Al-Aqsa Mosque, Western Wall |
-   | Nazareth | Israel | Jesus grew up here |
-   | Vatican City | Inside Rome, Italy | Centre of the Catholic Church |
-   | Palestine's administrative centre | Ramallah | — |
+   | বেথলেহেম | পশ্চিম তীর, ফিলিস্তিন | যিশুর জন্ম |
+   | জেরুজালেম | ইহুদি, খ্রিষ্টান ও মুসলিম— তিন ধর্মের কাছেই পবিত্র | আল-আকসা মসজিদ, ওয়েস্টার্ন ওয়াল |
+   | নাজারেথ | ইসরায়েল | এখানেই যিশু বড় হন |
+   | ভ্যাটিকান সিটি | ইতালির রোমের ভেতরে | ক্যাথলিক চার্চের কেন্দ্র |
+   | ফিলিস্তিনের প্রশাসনিক কেন্দ্র | রামাল্লাহ | — |
 
    </blockquote>
    </details>
@@ -7525,22 +7525,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 16th century.** Leonardo da Vinci began painting the Mona Lisa around **1503**, and the Louvre dates it **c. 1503–1519**. Every year from 1501 to 1600 belongs to the 16th century.
+   **সঠিক উত্তর: (c) ষোড়শ শতক।** লিওনার্দো দা ভিঞ্চি মোনালিসা আঁকা শুরু করেন আনুমানিক **১৫০৩** সালে, আর ল্যুভর জাদুঘর এর সময়কাল উল্লেখ করে **আনু. ১৫০৩–১৫১৯**। ১৫০১ থেকে ১৬০০ পর্যন্ত প্রতিটি বছরই ষোড়শ শতকের অন্তর্ভুক্ত।
 
-   A quick rule for centuries: the century number is **one more** than the first two digits of the year. So 1503 → 15 + 1 = **16th century**. (The 1400s are the 15th century, the 1500s are the 16th century, and so on.)
+   শতক বের করার দ্রুত নিয়ম: শতকের সংখ্যা হলো সালের প্রথম দুই অঙ্কের চেয়ে **এক বেশি**। তাই ১৫০৩ → ১৫ + ১ = **ষোড়শ শতক**। (১৪০০-র দশকগুলো পঞ্চদশ শতক, ১৫০০-র দশকগুলো ষোড়শ শতক, এভাবেই চলে।)
 
-   The *Mona Lisa* is an oil painting on a poplar wood panel. It shows Lisa Gherardini, the wife of a Florentine merchant. Leonardo kept working on it for many years, and it was still with him when he died in 1519. Today it hangs in the **Louvre Museum** in Paris.
+   *মোনালিসা* পপলার কাঠের ফলকের ওপর আঁকা একটি তৈলচিত্র। এতে আছেন লিসা ঘেরারদিনি, ফ্লোরেন্সের এক বণিকের স্ত্রী। লিওনার্দো বহু বছর ধরে ছবিটিতে কাজ করে গেছেন, এবং ১৫১৯ সালে মৃত্যুর সময়ও ছবিটি তাঁর কাছেই ছিল। এখন এটি রাখা আছে প্যারিসের **ল্যুভর জাদুঘরে**।
 
-   Why the other options are wrong:
-   - **(a) 15th century** means the 1400s — too early.
-   - **(b) 14th century** means the 1300s — too early.
-   - **(d) 17th century** means the 1600s — too late.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) পঞ্চদশ শতক** মানে ১৪০০-র দশক— অনেক আগে।
+   - **(b) চতুর্দশ শতক** মানে ১৩০০-র দশক— আরও আগে।
+   - **(d) সপ্তদশ শতক** মানে ১৬০০-র দশক— অনেক পরে।
 
-   **Remember for the exam**
-   - Painter: **Leonardo da Vinci** (Italian Renaissance artist, died 1519).
-   - Started: around **1503** (16th century).
-   - Where it is now: **Louvre Museum, Paris**.
-   - Another famous Leonardo painting: *The Last Supper*.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - চিত্রকর: **লিওনার্দো দা ভিঞ্চি** (ইতালীয় রেনেসাঁর শিল্পী, মৃত্যু ১৫১৯)।
+   - শুরু: আনুমানিক **১৫০৩** (ষোড়শ শতক)।
+   - বর্তমান অবস্থান: **ল্যুভর জাদুঘর, প্যারিস**।
+   - লিওনার্দোর আরেকটি বিখ্যাত চিত্রকর্ম: *দ্য লাস্ট সাপার*।
 
    </blockquote>
    </details>
@@ -7557,23 +7557,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Aristotle.** *Politics* is a work by the ancient Greek philosopher **Aristotle**.
+   **সঠিক উত্তর: (a) অ্যারিস্টটল।** *পলিটিক্স* গ্রন্থটি প্রাচীন গ্রিক দার্শনিক **অ্যারিস্টটল**-এর লেখা।
 
-   In *Politics*, Aristotle studies the **state** (the political community) and its different forms of government. He collected and compared the constitutions of many Greek city-states and asked what makes a government good or bad. He famously said that man is by nature a **political animal**, meaning humans naturally live in communities. Because of this work, Aristotle is often called the **father of political science**.
+   *পলিটিক্স*-এ অ্যারিস্টটল **রাষ্ট্র** (রাজনৈতিক সমাজ) ও এর বিভিন্ন শাসনব্যবস্থা নিয়ে আলোচনা করেছেন। তিনি বহু গ্রিক নগররাষ্ট্রের সংবিধান সংগ্রহ করে তুলনা করেন এবং প্রশ্ন তোলেন— কোন শাসন ভালো আর কোনটি খারাপ, তা নির্ধারণ করে কী। তাঁর বিখ্যাত উক্তি, মানুষ স্বভাবতই **রাজনৈতিক জীব**, অর্থাৎ মানুষ স্বাভাবিকভাবেই সমাজবদ্ধ হয়ে বাস করে। এই গ্রন্থের কারণেই অ্যারিস্টটলকে প্রায়ই বলা হয় **রাষ্ট্রবিজ্ঞানের জনক**।
 
-   Why the other options are wrong:
-   - **(b) Socrates** wrote no books at all; we know his ideas only through his students, mainly Plato.
-   - **(c) Plato** wrote *The Republic*, not *Politics*.
-   - **(d) Pythagoras** was a philosopher and mathematician, known for the Pythagorean theorem, not for a book on politics.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) সক্রেটিস** কোনো বই-ই লেখেননি; তাঁর চিন্তা আমরা জানি কেবল তাঁর শিষ্যদের, বিশেষত প্লেটোর মাধ্যমে।
+   - **(c) প্লেটো** লিখেছেন *দ্য রিপাবলিক*, *পলিটিক্স* নয়।
+   - **(d) পিথাগোরাস** ছিলেন দার্শনিক ও গণিতবিদ, পরিচিত পিথাগোরাসের উপপাদ্যের জন্য, রাজনীতিবিষয়ক কোনো বইয়ের জন্য নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Thinker | Link to remember |
+   | চিন্তাবিদ | যেভাবে মনে রাখবেন |
    |---|---|
-   | Socrates | teacher of Plato; wrote nothing himself |
-   | Plato | student of Socrates; wrote *The Republic* |
-   | Aristotle | student of Plato; wrote *Politics*; "father of political science" |
-   | Teacher-student chain | Socrates → Plato → Aristotle → Alexander the Great |
+   | সক্রেটিস | প্লেটোর শিক্ষক; নিজে কিছুই লেখেননি |
+   | প্লেটো | সক্রেটিসের শিষ্য; লিখেছেন *দ্য রিপাবলিক* |
+   | অ্যারিস্টটল | প্লেটোর শিষ্য; লিখেছেন *পলিটিক্স*; “রাষ্ট্রবিজ্ঞানের জনক” |
+   | শিক্ষক-শিষ্য পরম্পরা | সক্রেটিস → প্লেটো → অ্যারিস্টটল → আলেকজান্ডার দ্য গ্রেট |
 
    </blockquote>
    </details>
