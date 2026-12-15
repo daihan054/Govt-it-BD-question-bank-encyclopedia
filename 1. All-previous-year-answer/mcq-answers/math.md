@@ -3386,32 +3386,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 12.5%.** If the sum doubles, the interest equals the principal (I = P). Then P = P × R × 8/100, so R = 100/8 = 12.5%.
+   **সঠিক উত্তর: (b) ১২.৫%।** টাকা দ্বিগুণ হলে সুদ আসলের সমান হয় (I = P)। তখন P = P × R × 8/100, তাই R = 100/8 = ১২.৫%।
 
-   **Simple interest formula:** $I = \dfrac{P \times R \times T}{100}$, where P = principal, R = rate % per year, T = time in years.
+   **সরল সুদের সূত্র:** $I = \dfrac{P \times R \times T}{100}$, যেখানে P = আসল, R = বার্ষিক শতকরা হার, T = বছরে সময়।
 
-   **Working:**
+   **সমাধান:**
 
-   Step 1: The amount doubles, so Amount = 2P, and Interest = 2P − P = P.
+   ধাপ ১: সবৃদ্ধিমূল দ্বিগুণ হয়, তাই সবৃদ্ধিমূল = 2P, আর সুদ = 2P − P = P।
 
-   Step 2: $P = \dfrac{P \times R \times 8}{100}$.
+   ধাপ ২: $P = \dfrac{P \times R \times 8}{100}$।
 
-   Step 3: Cancel P: $1 = \dfrac{8R}{100} \Rightarrow R = \dfrac{100}{8} = 12.5\%$.
+   ধাপ ৩: P কাটুন: $1 = \dfrac{8R}{100} \Rightarrow R = \dfrac{100}{8} = 12.5\%$।
 
-   **Check:** on 100 taka at 12.5%, interest per year = 12.5; in 8 years = 100. Amount = 200, which is double ✓.
+   **যাচাই:** ১২.৫% হারে ১০০ টাকায় বছরে সুদ = ১২.৫; ৮ বছরে = ১০০। সবৃদ্ধিমূল = ২০০, অর্থাৎ দ্বিগুণ ✓।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 10% → in 8 years interest = 80% of P; amount = 1.8P.
-   - (c) 15% → interest = 120% of P; amount = 2.2P.
-   - (d) 20% → interest = 160% of P; amount = 2.6P.
+   - (a) ১০% → ৮ বছরে সুদ = P-এর ৮০%; সবৃদ্ধিমূল = 1.8P।
+   - (c) ১৫% → সুদ = P-এর ১২০%; সবৃদ্ধিমূল = 2.2P।
+   - (d) ২০% → সুদ = P-এর ১৬০%; সবৃদ্ধিমূল = 2.6P।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - At SI, a sum becomes **n times** in T years when $R = \dfrac{100(n - 1)}{T}$ %.
-   - Doubles: R × T = 100. So 10 years ↔ 10%, 8 years ↔ 12.5%, 5 years ↔ 20%.
-   - Triples: R × T = 200. Four times: R × T = 300.
-   - If a sum doubles in T years at SI, it triples in 2T years.
+   - সরল সুদে T বছরে কোনো টাকা **n গুণ** হয় যখন $R = \dfrac{100(n - 1)}{T}$ %।
+   - দ্বিগুণ হতে: R × T = 100। তাই ১০ বছর ↔ ১০%, ৮ বছর ↔ ১২.৫%, ৫ বছর ↔ ২০%।
+   - তিন গুণ: R × T = 200। চার গুণ: R × T = 300।
+   - সরল সুদে T বছরে দ্বিগুণ হলে 2T বছরে তিন গুণ হয়।
 
    </blockquote>
    </details>
@@ -3422,33 +3422,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: about 87,41,816 people** (≈ 87.42 lakh). 30 births per thousand is a 3% yearly growth, so after 3 years the population is 80,00,000 × (1.03)³ = 87,41,816.
+   **উত্তর: প্রায় ৮৭,৪১,৮১৬ জন** (≈ ৮৭.৪২ লক্ষ)। প্রতি হাজারে ৩০ জন জন্মহার মানে বার্ষিক ৩% বৃদ্ধি, তাই ৩ বছর পর জনসংখ্যা হবে 80,00,000 × (1.03)³ = 87,41,816।
 
-   The question says: a country has a population of 80 lakh (8,000,000). Every year 30 people are born per thousand. What will the population be after 3 years?
+   প্রশ্নে বলা হয়েছে: একটি দেশের জনসংখ্যা ৮০ লক্ষ (৮০,০০,০০০)। প্রতি বছর প্রতি হাজারে ৩০ জন জন্মগ্রহণ করে। ৩ বছর পর জনসংখ্যা কত হবে?
 
-   **Step 1: Turn "per thousand" into a percent.** 30 per 1,000 = 3 per 100 = **3%** growth each year.
+   **ধাপ ১: “প্রতি হাজারে”-কে শতকরায় আনুন।** প্রতি ১,০০০-এ ৩০ = প্রতি ১০০-এ ৩ = প্রতি বছরে **৩%** বৃদ্ধি।
 
-   **Step 2: Growth is compound.** Each year the 3% is taken on that year's population (which already includes last year's births). So we use the compound growth formula:
+   **ধাপ ২: বৃদ্ধিটি চক্রবৃদ্ধি ধরনের।** প্রতি বছর ৩% বসে সেই বছরের জনসংখ্যার উপর (যার মধ্যে আগের বছরের জন্মও ধরা আছে)। তাই আমরা চক্রবৃদ্ধি বৃদ্ধির সূত্র ব্যবহার করি:
 
    $P_n = P\left(1 + \dfrac{r}{100}\right)^n$
 
-   **Step 3: Calculate.**
+   **ধাপ ৩: হিসাব করুন।**
 
-   - After year 1: 80,00,000 × 1.03 = 82,40,000
-   - After year 2: 82,40,000 × 1.03 = 84,87,200
-   - After year 3: 84,87,200 × 1.03 = **87,41,816**
+   - ১ম বছর শেষে: 80,00,000 × 1.03 = 82,40,000
+   - ২য় বছর শেষে: 82,40,000 × 1.03 = 84,87,200
+   - ৩য় বছর শেষে: 84,87,200 × 1.03 = **87,41,816**
 
-   **Assumption:** the question gives only births, so deaths are ignored. If a death rate were also given, the growth rate would be (birth rate − death rate). If someone uses simple growth (3% × 3 = 9%), they get 87,20,000, which is wrong for population questions because growth compounds.
+   **ধরে নেওয়া শর্ত:** প্রশ্নে কেবল জন্মহার দেওয়া আছে, তাই মৃত্যুহার ধরা হয়নি। মৃত্যুহারও দেওয়া থাকলে বৃদ্ধির হার হতো (জন্মহার − মৃত্যুহার)। কেউ যদি সরল বৃদ্ধি ধরে (৩% × ৩ = ৯%) হিসাব করে, পাবে ৮৭,২০,০০০, যা জনসংখ্যার প্রশ্নে ভুল, কারণ বৃদ্ধি চক্রবৃদ্ধি হারে ঘটে।
 
-   (The entry has no options, so the answer is stated here.)
+   (এই এন্ট্রিতে কোনো অপশন নেই, তাই উত্তরটি এখানে সরাসরি বলা হলো।)
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Population after n years: $P\left(1 + \dfrac{r}{100}\right)^n$.
-   - Population n years **ago**: $\dfrac{P}{\left(1 + \frac{r}{100}\right)^n}$.
-   - Net growth rate = birth rate − death rate (both per 1,000 → divide by 10 to get %).
-   - Different rates in different years: multiply each factor, e.g. $P(1.05)(1.04)(0.98)$.
-   - 1 lakh = 1,00,000; 10 lakh = 1 million; 1 crore = 100 lakh.
+   - n বছর পরের জনসংখ্যা: $P\left(1 + \dfrac{r}{100}\right)^n$।
+   - n বছর **আগের** জনসংখ্যা: $\dfrac{P}{\left(1 + \frac{r}{100}\right)^n}$।
+   - নিট বৃদ্ধির হার = জন্মহার − মৃত্যুহার (দুটিই প্রতি ১,০০০-এ → শতকরায় আনতে ১০ দিয়ে ভাগ করুন)।
+   - বিভিন্ন বছরে বিভিন্ন হার হলে প্রতিটি গুণক গুণ করুন, যেমন $P(1.05)(1.04)(0.98)$।
+   - ১ লক্ষ = ১,০০,০০০; ১০ লক্ষ = ১ মিলিয়ন; ১ কোটি = ১০০ লক্ষ।
 
    </blockquote>
    </details>
@@ -3465,30 +3465,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 30,000TK.** He spends 30% + 20% + 10% = 60% of his salary, so the 12,000 taka left over is the other 40%.
+   **সঠিক উত্তর: (b) ৩০,০০০ টাকা।** সে বেতনের ৩০% + ২০% + ১০% = ৬০% খরচ করে, তাই অবশিষ্ট ১২,০০০ টাকাই বাকি ৪০%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The whole salary is always 100%. First add up every part that is spent, then subtract from 100% to find the part that is left. That left-over percentage is the one the question gives you in taka.
+   পুরো বেতন সবসময় ১০০%। প্রথমে খরচের প্রতিটি অংশ যোগ করুন, তারপর ১০০% থেকে বিয়োগ করে বের করুন কতটুকু অবশিষ্ট থাকে। প্রশ্নে টাকার অঙ্কে যা দেওয়া আছে, সেটি ওই অবশিষ্ট শতকরা অংশটিরই মান।
 
-   - Spent = 30% + 20% + 10% = 60%
-   - Left = 100% − 60% = 40%
-   - 40% of salary = 12,000
-   - Salary = 12,000 × 100 / 40 = **30,000 taka**
+   - খরচ = 30% + 20% + 10% = 60%
+   - অবশিষ্ট = 100% − 60% = 40%
+   - বেতনের ৪০% = 12,000
+   - বেতন = 12,000 × 100 / 40 = **৩০,০০০ টাকা**
 
-   Check: 30% of 30,000 = 9,000; 20% = 6,000; 10% = 3,000. Total spent = 18,000, and 30,000 − 18,000 = 12,000 ✓
+   যাচাই: ৩০,০০০-এর ৩০% = ৯,০০০; ২০% = ৬,০০০; ১০% = ৩,০০০। মোট খরচ = ১৮,০০০, আর 30,000 − 18,000 = 12,000 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 25,000: 40% of 25,000 is only 10,000.
-   - (c) 35,000: 40% of 35,000 is 14,000.
-   - (d) 3,000: this is only the 10% expense, not the salary.
+   - (a) ২৫,০০০: ২৫,০০০-এর ৪০% মাত্র ১০,০০০।
+   - (c) ৩৫,০০০: ৩৫,০০০-এর ৪০% হয় ১৪,০০০।
+   - (d) ৩,০০০: এটি তো কেবল ১০% খরচের অঙ্ক, বেতন নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - If x% is left and that equals R, then **Total = R × 100 / x**.
-   - Spending on different heads of the *same* salary is simply added (30 + 20 + 10). Do not multiply them.
-   - If instead each expense is taken from *what remains* (e.g. 30% of salary, then 20% of the rest), multiply the left-over parts: 0.7 × 0.8 × ...
+   - x% অবশিষ্ট থাকলে ও তার মান R হলে, **মোট = R × 100 / x**।
+   - *একই* বেতনের বিভিন্ন খাতে খরচ শুধু যোগ করতে হয় (৩০ + ২০ + ১০)। সেগুলো গুণ করবেন না।
+   - তার বদলে প্রতিটি খরচ যদি *অবশিষ্ট* অংশ থেকে নেওয়া হয় (যেমন বেতনের ৩০%, তারপর বাকিটার ২০%), তবে অবশিষ্ট অংশগুলো গুণ করুন: 0.7 × 0.8 × ...
 
    </blockquote>
    </details>
@@ -3505,36 +3505,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Tk. 18,000.** Banks count a year as 360 days (the *banker's rule*), so 120 days = 1/3 year and interest = P × 6% × 1/3 = 2% of P.
+   **সঠিক উত্তর: (a) ১৮,০০০ টাকা।** ব্যাংক বছর গণনা করে ৩৬০ দিনে (*ব্যাংকারের নিয়ম*), তাই ১২০ দিন = ১/৩ বছর এবং সুদ = P × 6% × 1/3 = P-এর ২%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   *Simple interest* is interest charged only on the original money borrowed (the *principal*, P). The formula is:
+   *সরল সুদ* মানে কেবল মূল ধার করা টাকার (*আসল*, P) উপর ধার্য সুদ। সূত্রটি হলো:
 
-   $SI = \dfrac{P \times R \times T}{100}$, where R = rate per year (%) and T = time in years.
+   $SI = \dfrac{P \times R \times T}{100}$, যেখানে R = বার্ষিক হার (%) এবং T = বছরে সময়।
 
-   When time is given in days, it is turned into years by dividing by the number of days in a year. Ordinary or banker's interest uses a **360-day year**, which is why the question says "the banker charged".
+   সময় দিনে দেওয়া থাকলে বছরের দিনসংখ্যা দিয়ে ভাগ করে তাকে বছরে আনা হয়। সাধারণ বা ব্যাংকারের সুদে ব্যবহৃত হয় **৩৬০ দিনের বছর**, আর সে কারণেই প্রশ্নে বলা হয়েছে “ব্যাংকার সুদ ধার্য করেছেন”।
 
-   - T = 120 / 360 = 1/3 year
+   - T = 120 / 360 = ১/৩ বছর
    - 360 = P × 6 × (1/3) / 100 = 2P / 100
-   - P = 360 × 100 / 2 = **18,000 taka**
+   - P = 360 × 100 / 2 = **১৮,০০০ টাকা**
 
-   Check: 6% of 18,000 = 1,080 per year; one third of that = 360 ✓
+   যাচাই: ১৮,০০০-এর ৬% = বছরে ১,০৮০; তার এক-তৃতীয়াংশ = ৩৬০ ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 16,000 gives 320 taka interest; (c) 15,000 gives 300 taka.
-   - (d) None of these: only true if you use a 365-day year (then P = 18,250). Since the banker charged the interest, the 360-day year is the intended one.
+   - (b) ১৬,০০০-এ সুদ হয় ৩২০ টাকা; (c) ১৫,০০০-এ হয় ৩০০ টাকা।
+   - (d) কোনোটিই নয়: এটি তখনই ঠিক হতো যদি ৩৬৫ দিনের বছর ধরা হতো (তখন P = ১৮,২৫০)। যেহেতু সুদ ধার্য করেছেন ব্যাংকার, তাই ৩৬০ দিনের বছরই এখানে অভিপ্রেত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Name | Days in a year | Formula with days d |
+   | নাম | বছরে দিনসংখ্যা | d দিনের সূত্র |
    |---|---|---|
-   | Ordinary / banker's interest | 360 | P × R × d / (100 × 360) |
-   | Exact interest | 365 | P × R × d / (100 × 365) |
+   | সাধারণ / ব্যাংকারের সুদ | ৩৬০ | P × R × d / (100 × 360) |
+   | নির্ভুল (exact) সুদ | ৩৬৫ | P × R × d / (100 × 365) |
 
-   - Ordinary interest is always a little more than exact interest (smaller denominator).
-   - Amount = P + SI.
+   - সাধারণ সুদ সবসময়ই নির্ভুল সুদের চেয়ে একটু বেশি হয় (হর ছোট বলে)।
+   - সবৃদ্ধিমূল = P + SI।
 
    </blockquote>
    </details>
@@ -3551,30 +3551,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 4 years.** At 12% simple interest, 200 taka earns 24 taka a year, so 96 taka takes 96 ÷ 24 = 4 years.
+   **সঠিক উত্তর: (ক) ৪ বছর।** ১২% সরল সুদে ২০০ টাকায় বছরে সুদ আসে ২৪ টাকা, তাই ৯৬ টাকা পেতে লাগে 96 ÷ 24 = ৪ বছর।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The question asks: in how many years will 200 taka give 96 taka profit (interest) at 12% per year? In *simple interest* the interest is the same every year, because it is always calculated on the original principal.
+   প্রশ্নে জানতে চাওয়া হয়েছে: বার্ষিক ১২% হারে ২০০ টাকায় কত বছরে ৯৬ টাকা মুনাফা (সুদ) হবে? *সরল সুদে* প্রতি বছরের সুদ সমান হয়, কারণ তা সবসময় মূল আসলের উপরেই হিসাব করা হয়।
 
-   $SI = \dfrac{P \times R \times T}{100}$, so $T = \dfrac{SI \times 100}{P \times R}$
+   $SI = \dfrac{P \times R \times T}{100}$, তাই $T = \dfrac{SI \times 100}{P \times R}$
 
-   - Interest for 1 year = 200 × 12 / 100 = 24 taka
-   - T = 96 / 24 = **4 years**
-   - Or directly: T = (96 × 100) / (200 × 12) = 9600 / 2400 = 4
+   - ১ বছরের সুদ = 200 × 12 / 100 = ২৪ টাকা
+   - T = 96 / 24 = **৪ বছর**
+   - কিংবা সরাসরি: T = (96 × 100) / (200 × 12) = 9600 / 2400 = 4
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) 5 years gives 120 taka.
-   - (গ) 6 years gives 144 taka.
-   - (ঘ) 7 years gives 168 taka.
+   - (খ) ৫ বছরে হয় ১২০ টাকা।
+   - (গ) ৬ বছরে হয় ১৪৪ টাকা।
+   - (ঘ) ৭ বছরে হয় ১৬৮ টাকা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    - P = (SI × 100) / (R × T)
    - R = (SI × 100) / (P × T)
    - T = (SI × 100) / (P × R)
-   - Amount A = P + SI. If the question gives the *amount*, subtract P first to get the interest.
+   - সবৃদ্ধিমূল A = P + SI। প্রশ্নে *সবৃদ্ধিমূল* দেওয়া থাকলে আগে P বিয়োগ করে সুদ বের করে নিন।
 
    </blockquote>
    </details>
@@ -3591,31 +3591,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 200.** We need a number whose 37%, minus 37, equals 37. So 37% of it must be 74, and 74 ÷ 0.37 = 200.
+   **সঠিক উত্তর: (ঘ) ২০০।** এমন একটি সংখ্যা দরকার যার ৩৭% থেকে ৩৭ বিয়োগ করলে ৩৭ হয়। অর্থাৎ তার ৩৭% হতে হবে ৭৪, আর 74 ÷ 0.37 = 200।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Turn the sentence into an equation. Let the number be x.
+   বাক্যটিকে সমীকরণে রূপ দিন। ধরুন সংখ্যাটি x।
 
-   - 37% of x − 37 = 37
+   - x-এর ৩৭% − 37 = 37
    - 0.37x = 37 + 37 = 74
    - x = 74 / 0.37 = 7400 / 37 = **200**
 
-   Check: 37% of 200 = 74, and 74 − 37 = 37 ✓
+   যাচাই: ২০০-এর ৩৭% = ৭৪, আর 74 − 37 = 37 ✓
 
-   A fast way: 37% of x = 2 × 37, so x = 2 × 100 = 200. (If a% of x = a × k, then x = 100k.)
+   দ্রুত উপায়: x-এর ৩৭% = 2 × 37, তাই x = 2 × 100 = 200। (যদি x-এর a% = a × k হয়, তবে x = 100k।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 74: 37% of 74 = 27.38, and 27.38 − 37 is negative.
-   - (খ) 111: 37% of 111 = 41.07; minus 37 = 4.07.
-   - (গ) 148: 37% of 148 = 54.76; minus 37 = 17.76.
+   - (ক) ৭৪: ৭৪-এর ৩৭% = 27.38, আর 27.38 − 37 ঋণাত্মক হয়ে যায়।
+   - (খ) ১১১: ১১১-এর ৩৭% = 41.07; বিয়োগ ৩৭ = 4.07।
+   - (গ) ১৪৮: ১৪৮-এর ৩৭% = 54.76; বিয়োগ ৩৭ = 17.76।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - x% of y = y% of x. (e.g. 37% of 200 = 200% of 37 = 74.)
-   - "a% of a number is b" → number = b × 100 / a.
-   - Always plug the answer back into the sentence; it takes five seconds and catches sign mistakes.
+   - y-এর x% = x-এর y%। (যেমন ২০০-এর ৩৭% = ৩৭-এর ২০০% = ৭৪।)
+   - “কোনো সংখ্যার a% হলো b” → সংখ্যা = b × 100 / a।
+   - উত্তরটি সবসময় প্রশ্নের বাক্যে বসিয়ে দেখুন; পাঁচ সেকেন্ড লাগে, অথচ চিহ্নের ভুল ধরা পড়ে যায়।
 
    </blockquote>
    </details>
