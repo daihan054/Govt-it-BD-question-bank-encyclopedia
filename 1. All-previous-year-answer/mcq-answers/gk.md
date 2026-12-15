@@ -13501,31 +13501,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Gamma.** Gamma rays have the highest penetrating power, much more than alpha or beta rays.
+   **সঠিক উত্তর: (গ) গামা।** গামা রশ্মির ভেদনক্ষমতা সবচেয়ে বেশি, আলফা বা বিটা রশ্মির তুলনায় অনেক বেশি।
 
-   *Penetrating power* means how deep a radiation can go into a material before it is stopped. Radioactive atoms give out three kinds of radiation:
+   *ভেদনক্ষমতা* মানে কোনো বিকিরণ থেমে যাওয়ার আগে কোনো বস্তুর কতটা ভেতরে ঢুকতে পারে। তেজস্ক্রিয় পরমাণু থেকে তিন ধরনের বিকিরণ বের হয়:
 
-   - **Alpha (α)** — a helium nucleus (2 protons + 2 neutrons). It is heavy and has a +2 charge, so it hits many atoms quickly and loses energy fast. A sheet of paper stops it.
-   - **Beta (β)** — a fast electron. It is lighter, so it goes further, but a few millimetres of aluminium stop it.
-   - **Gamma (γ)** — not a particle but an electromagnetic wave of very high energy. It has no charge and no mass, so it passes through matter easily. Only thick lead or concrete can reduce it.
+   - **আলফা (α)** — হিলিয়ামের নিউক্লিয়াস (২টি প্রোটন + ২টি নিউট্রন)। এটি ভারী এবং এর আধান +২, তাই দ্রুত অনেক পরমাণুতে ধাক্কা খায় ও দ্রুত শক্তি হারায়। এক টুকরো কাগজই একে থামিয়ে দেয়।
+   - **বিটা (β)** — দ্রুতগতির ইলেকট্রন। এটি হালকা, তাই আরও দূর যায়, তবে কয়েক মিলিমিটার অ্যালুমিনিয়াম একে থামিয়ে দেয়।
+   - **গামা (γ)** — কণা নয়, অত্যন্ত উচ্চশক্তির তড়িৎচুম্বকীয় তরঙ্গ। এর আধান নেই, ভরও নেই, তাই সহজেই পদার্থ ভেদ করে যায়। কেবল পুরু সিসা বা কংক্রিট একে দুর্বল করতে পারে।
 
-   ![Alpha particles stopped by paper, beta particles stopped by aluminium, and gamma rays passing through and only weakened by a thick lead block](images/gk-alpha-beta-gamma-penetration.png)
-   *Figure: Penetrating power of alpha, beta and gamma radiation. Source: Wikimedia Commons.*
+   ![আলফা কণা কাগজে আটকে যাচ্ছে, বিটা কণা অ্যালুমিনিয়ামে আটকে যাচ্ছে, আর গামা রশ্মি ভেদ করে যাচ্ছে এবং কেবল পুরু সিসার ব্লকে দুর্বল হচ্ছে](images/gk-alpha-beta-gamma-penetration.png)
+   *চিত্র: আলফা, বিটা ও গামা বিকিরণের ভেদনক্ষমতা। সূত্র: Wikimedia Commons.*
 
-   **Why the other options are wrong:**
-   - (ক) Alpha — the least penetrating; stopped by paper or skin.
-   - (খ) Beta — medium; stopped by thin aluminium.
-   - (ঘ) All the same — wrong, because their penetrating powers are very different.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) আলফা — ভেদনক্ষমতা সবচেয়ে কম; কাগজ বা চামড়াতেই আটকে যায়।
+   - (খ) বিটা — মাঝারি; পাতলা অ্যালুমিনিয়ামে আটকে যায়।
+   - (ঘ) সবগুলোর সমান — ভুল, কারণ তিনটির ভেদনক্ষমতা অনেক আলাদা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Property | Alpha | Beta | Gamma |
+   | বৈশিষ্ট্য | আলফা | বিটা | গামা |
    |---|---|---|---|
-   | Nature | Helium nucleus | Electron | EM wave |
-   | Charge | +2 | −1 | 0 |
-   | Penetrating power | Lowest | Medium | Highest |
-   | Ionising power | Highest | Medium | Lowest |
-   | Bent by electric/magnetic field | Yes | Yes (opposite way) | No |
+   | প্রকৃতি | হিলিয়াম নিউক্লিয়াস | ইলেকট্রন | তড়িৎচুম্বকীয় তরঙ্গ |
+   | আধান | +২ | −১ | ০ |
+   | ভেদনক্ষমতা | সবচেয়ে কম | মাঝারি | সবচেয়ে বেশি |
+   | আয়নায়ন ক্ষমতা | সবচেয়ে বেশি | মাঝারি | সবচেয়ে কম |
+   | তড়িৎ/চৌম্বক ক্ষেত্রে বিচ্যুতি | হয় | হয় (বিপরীত দিকে) | হয় না |
 
    </blockquote>
    </details>
@@ -13543,24 +13543,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Zero.** The acceleration due to gravity, *g*, is zero at the centre of the Earth.
+   **সঠিক উত্তর: (ক) শূন্য।** পৃথিবীর কেন্দ্রে অভিকর্ষজ ত্বরণ *g*-এর মান শূন্য।
 
-   *Acceleration due to gravity* (g) is how fast an object speeds up when it falls freely. At the surface it is about 9.8 m/s². When you go down into the Earth, the part of the Earth that is *above* you no longer pulls you down — its pull from all sides cancels out. Only the mass *below* you (closer to the centre) attracts you, and that mass gets smaller as you go deeper. For a uniform Earth:
+   *অভিকর্ষজ ত্বরণ* (g) বলতে বোঝায় মুক্তভাবে পড়ার সময় কোনো বস্তুর গতি কত দ্রুত বাড়ে। ভূপৃষ্ঠে এর মান প্রায় ৯.৮ মি/সে²। আপনি যখন পৃথিবীর ভেতরে নামতে থাকেন, আপনার *উপরে* থাকা অংশটি আর আপনাকে নিচের দিকে টানে না — চারপাশ থেকে তার টান পরস্পরকে কাটাকাটি করে দেয়। কেবল আপনার *নিচের* ভরটুকুই (কেন্দ্রের দিকের ভর) আপনাকে আকর্ষণ করে, আর যত গভীরে যাবেন সেই ভর তত কমতে থাকে। সমসত্ত্ব পৃথিবী ধরে নিলে:
 
    $g_d = g\left(1 - \dfrac{d}{R}\right)$
 
-   where *d* is the depth and *R* is the Earth's radius. At the centre, d = R, so $g_d = g(1 - 1) = 0$. An object there feels equal pull in every direction and is weightless.
+   এখানে *d* হলো গভীরতা এবং *R* পৃথিবীর ব্যাসার্ধ। কেন্দ্রে d = R, তাই $g_d = g(1 - 1) = 0$। সেখানে বস্তুটি সব দিক থেকে সমান টান অনুভব করে এবং ওজনহীন হয়ে যায়।
 
-   **Why the other options are wrong:**
-   - (খ) 9.8 m/s² — this is the value at the surface, not at the centre.
-   - (গ) 4.9 m/s² — this would be the value at half the depth (d = R/2), not the centre.
-   - (ঘ) Infinite — g never becomes infinite; it falls to zero.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ৯.৮ মি/সে² — এটি ভূপৃষ্ঠের মান, কেন্দ্রের নয়।
+   - (গ) ৪.৯ মি/সে² — এটি অর্ধেক গভীরতায় (d = R/2) পাওয়া মান, কেন্দ্রে নয়।
+   - (ঘ) অসীম — g কখনো অসীম হয় না; এটি কমতে কমতে শূন্য হয়।
 
-   **Remember for the exam:**
-   - g is **maximum at the poles** and **minimum at the equator** (because Earth bulges at the equator and spins).
-   - g **decreases** both when you go up (height) and when you go down (depth).
-   - Mass never changes; **weight = mg**, so weight at the centre of the Earth is zero.
-   - On the Moon, g is about 1/6 of Earth's (about 1.62 m/s²).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - g **মেরুতে সর্বোচ্চ** এবং **বিষুবরেখায় সর্বনিম্ন** (কারণ পৃথিবী বিষুবরেখায় স্ফীত এবং নিজ অক্ষে ঘোরে)।
+   - উপরে উঠলে (উচ্চতা) এবং নিচে নামলে (গভীরতা) — দুই ক্ষেত্রেই g **কমে**।
+   - ভর কখনো বদলায় না; **ওজন = mg**, তাই পৃথিবীর কেন্দ্রে ওজন শূন্য।
+   - চাঁদে g পৃথিবীর প্রায় ১/৬ অংশ (প্রায় ১.৬২ মি/সে²)।
 
    </blockquote>
    </details>
@@ -13578,20 +13578,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) O₂ (oxygen).** Oxygen does not absorb the heat (infrared) radiation given off by the Earth, so it is not a greenhouse gas.
+   **সঠিক উত্তর: (ক) O₂ (অক্সিজেন)।** পৃথিবী থেকে নির্গত তাপ (অবলোহিত) বিকিরণ অক্সিজেন শোষণ করে না, তাই এটি গ্রিনহাউস গ্যাস নয়।
 
-   A *greenhouse gas* is a gas that absorbs infrared (heat) radiation coming up from the Earth's surface and sends part of it back down. This keeps the Earth warm, like the glass of a greenhouse. A gas can do this only if its molecule changes its charge balance when it vibrates. O₂ is made of two identical atoms, so its charge stays perfectly balanced, and infrared passes through it. The same is true for nitrogen (N₂), even though N₂ and O₂ together make up about 99% of air.
+   *গ্রিনহাউস গ্যাস* হলো এমন গ্যাস, যা ভূপৃষ্ঠ থেকে উপরে ওঠা অবলোহিত (তাপ) বিকিরণ শোষণ করে এবং তার একটি অংশ আবার নিচের দিকে ফেরত পাঠায়। এতে পৃথিবী উষ্ণ থাকে, অনেকটা গ্রিনহাউসের কাচের মতো। কোনো গ্যাস এটি কেবল তখনই করতে পারে, যখন তার অণু কম্পনের সময় আধানের ভারসাম্য বদলায়। O₂ গঠিত দুটি একই রকম পরমাণু দিয়ে, তাই এর আধান পুরোপুরি ভারসাম্যে থাকে এবং অবলোহিত রশ্মি একে ভেদ করে চলে যায়। নাইট্রোজেনের (N₂) ক্ষেত্রেও একই কথা, যদিও N₂ ও O₂ মিলে বাতাসের প্রায় ৯৯% তৈরি করে।
 
-   **Why the other options are wrong:**
-   - (খ) O₃ (ozone) — has three atoms and does absorb infrared, so it is a greenhouse gas (it also blocks UV rays in the upper air).
-   - (গ) CO₂ — the best-known greenhouse gas, mainly from burning coal, oil and gas.
-   - (ঘ) Water vapour — actually the largest natural greenhouse gas.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) O₃ (ওজোন) — এতে তিনটি পরমাণু আছে এবং এটি অবলোহিত রশ্মি শোষণ করে, তাই এটি গ্রিনহাউস গ্যাস (উপরের বায়ুস্তরে এটি অতিবেগুনি রশ্মিও আটকায়)।
+   - (গ) CO₂ — সবচেয়ে পরিচিত গ্রিনহাউস গ্যাস, মূলত কয়লা, তেল ও গ্যাস পোড়ানো থেকে আসে।
+   - (ঘ) জলীয় বাষ্প — আসলে প্রাকৃতিক গ্রিনহাউস গ্যাসগুলোর মধ্যে সবচেয়ে বড়।
 
-   **Remember for the exam:**
-   - Main greenhouse gases: **water vapour, CO₂, methane (CH₄), nitrous oxide (N₂O), ozone (O₃), CFCs**.
-   - NOT greenhouse gases: **N₂, O₂, argon** and other noble gases.
-   - **Kyoto Protocol** (1997) set limits on greenhouse gas emissions; **Paris Agreement** (2015) aims to keep warming well below 2 °C.
-   - CFCs also destroy the ozone layer; the **Montreal Protocol** (1987) controls them.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - প্রধান গ্রিনহাউস গ্যাস: **জলীয় বাষ্প, CO₂, মিথেন (CH₄), নাইট্রাস অক্সাইড (N₂O), ওজোন (O₃), সিএফসি**।
+   - গ্রিনহাউস গ্যাস নয়: **N₂, O₂, আর্গন** এবং অন্যান্য নিষ্ক্রিয় গ্যাস।
+   - **কিয়োটো প্রোটোকল** (১৯৯৭) গ্রিনহাউস গ্যাস নিঃসরণের সীমা বেঁধে দেয়; **প্যারিস চুক্তি** (২০১৫) উষ্ণতা বৃদ্ধি ২ ডিগ্রি সেলসিয়াসের যথেষ্ট নিচে রাখার লক্ষ্য নির্ধারণ করে।
+   - সিএফসি ওজোন স্তরও ধ্বংস করে; **মন্ট্রিল প্রোটোকল** (১৯৮৭) এগুলো নিয়ন্ত্রণ করে।
 
    </blockquote>
    </details>
@@ -13609,24 +13609,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Dioptre.** The power of a lens is measured in dioptres (D).
+   **সঠিক উত্তর: (ক) ডায়াপ্টার।** লেন্সের ক্ষমতা মাপা হয় ডায়াপ্টার (D) এককে।
 
-   The *power* of a lens tells how strongly it bends light. A lens that bends light more brings it to a focus closer to itself, so it has a shorter *focal length* (the distance from the lens to the point where parallel rays meet). Power is defined as:
+   লেন্সের *ক্ষমতা* বলতে বোঝায় লেন্সটি আলোকে কত জোরালোভাবে বাঁকায়। যে লেন্স আলোকে বেশি বাঁকায়, সেটি আলোকে নিজের আরও কাছে ফোকাস করে, অর্থাৎ তার *ফোকাস দূরত্ব* (লেন্স থেকে যে বিন্দুতে সমান্তরাল রশ্মি মিলিত হয়, তার দূরত্ব) কম হয়। ক্ষমতার সংজ্ঞা:
 
-   $P = \dfrac{1}{f}$  (f in metres)
+   $P = \dfrac{1}{f}$  (f মিটারে)
 
-   So **1 dioptre = 1 m⁻¹**. Example: a lens with focal length 0.5 m has power 1/0.5 = 2 D.
+   অর্থাৎ **১ ডায়াপ্টার = ১ মি⁻¹**। উদাহরণ: ০.৫ মিটার ফোকাস দূরত্বের লেন্সের ক্ষমতা ১/০.৫ = ২ D।
 
-   **Why the other options are wrong:**
-   - (খ) Decibel — unit of sound intensity level (loudness).
-   - (গ) Watt — unit of power in the sense of energy per second (electrical or mechanical power), not lens power.
-   - (ঘ) Metre — unit of length; focal length is in metres, but power is its reciprocal.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ডেসিবেল — শব্দের তীব্রতার (জোরের) একক।
+   - (গ) ওয়াট — প্রতি সেকেন্ডে শক্তি অর্থে ক্ষমতার একক (বৈদ্যুতিক বা যান্ত্রিক), লেন্সের ক্ষমতার নয়।
+   - (ঘ) মিটার — দৈর্ঘ্যের একক; ফোকাস দূরত্ব মিটারে মাপা হয়, কিন্তু ক্ষমতা তার বিপরীত রাশি।
 
-   **Remember for the exam:**
-   - **Convex** (converging) lens → power is **positive**; used to correct *long-sightedness* (hypermetropia).
-   - **Concave** (diverging) lens → power is **negative**; used to correct *short-sightedness* (myopia).
-   - For thin lenses placed together, total power = sum of powers: $P = P_1 + P_2$.
-   - A doctor's prescription of "−2.0" means a concave lens of power −2 D (focal length 0.5 m).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - **উত্তল** (অভিসারী) লেন্স → ক্ষমতা **ধনাত্মক**; *দূরদৃষ্টি* (হাইপারমেট্রোপিয়া) সংশোধনে ব্যবহৃত হয়।
+   - **অবতল** (অপসারী) লেন্স → ক্ষমতা **ঋণাত্মক**; *ক্ষীণদৃষ্টি* (মায়োপিয়া) সংশোধনে ব্যবহৃত হয়।
+   - পাতলা লেন্স পাশাপাশি রাখলে মোট ক্ষমতা = ক্ষমতাগুলোর যোগফল: $P = P_1 + P_2$।
+   - ডাক্তারের ব্যবস্থাপত্রে “−২.০” মানে −২ D ক্ষমতার অবতল লেন্স (ফোকাস দূরত্ব ০.৫ মিটার)।
 
    </blockquote>
    </details>
@@ -13644,30 +13644,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 2 sec.** An object dropped from 19.6 m takes 2 seconds to reach the ground (taking g = 9.8 m/s²).
+   **সঠিক উত্তর: (ক) ২ সেকেন্ড।** ১৯.৬ মিটার উঁচু থেকে ছেড়ে দেওয়া বস্তু মাটিতে পৌঁছাতে ২ সেকেন্ড সময় নেয় (g = ৯.৮ মি/সে² ধরে)।
 
-   When an object is simply let go ("dropped"), its starting speed is zero and it falls with the constant acceleration *g*. The equation of motion for distance is:
+   কোনো বস্তুকে কেবল ছেড়ে দিলে (“ড্রপ” করলে) তার আদি বেগ শূন্য এবং এটি ধ্রুব ত্বরণ *g* নিয়ে পড়ে। দূরত্বের গতিসূত্র:
 
    $h = ut + \dfrac{1}{2}gt^2$
 
-   Step 1: Put in the values. Initial speed u = 0, h = 19.6 m, g = 9.8 m/s².
+   ধাপ ১: মান বসাই। আদি বেগ u = 0, h = ১৯.৬ মি, g = ৯.৮ মি/সে²।
 
-   Step 2: $19.6 = 0 + \dfrac{1}{2} \times 9.8 \times t^2 = 4.9\,t^2$
+   ধাপ ২: $19.6 = 0 + \dfrac{1}{2} \times 9.8 \times t^2 = 4.9\,t^2$
 
-   Step 3: $t^2 = \dfrac{19.6}{4.9} = 4$
+   ধাপ ৩: $t^2 = \dfrac{19.6}{4.9} = 4$
 
-   Step 4: $t = \sqrt{4} = 2$ seconds.
+   ধাপ ৪: $t = \sqrt{4} = 2$ সেকেন্ড।
 
-   **Why the other options are wrong:**
-   - (খ) 1 sec — in 1 s the object falls only 4.9 m.
-   - (গ) 1/2 sec — in 0.5 s it falls only about 1.2 m.
-   - (ঘ) 9 sec — in 9 s it would fall about 397 m.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ১ সেকেন্ড — ১ সেকেন্ডে বস্তুটি মাত্র ৪.৯ মিটার পড়ে।
+   - (গ) ১/২ সেকেন্ড — ০.৫ সেকেন্ডে এটি পড়ে মাত্র প্রায় ১.২ মিটার।
+   - (ঘ) ৯ সেকেন্ড — ৯ সেকেন্ডে এটি পড়ত প্রায় ৩৯৭ মিটার।
 
-   **Remember for the exam:**
-   - Three equations of motion (constant acceleration): $v = u + at$, $s = ut + \frac{1}{2}at^2$, $v^2 = u^2 + 2as$.
-   - Speed on reaching the ground here: $v = gt = 9.8 \times 2 = 19.6$ m/s.
-   - In free fall (no air resistance), a heavy and a light object fall at the **same** rate — Galileo's result.
-   - Distances fallen in the 1st, 2nd, 3rd second are in the ratio 1 : 3 : 5.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গতির তিনটি সূত্র (ধ্রুব ত্বরণে): $v = u + at$, $s = ut + \frac{1}{2}at^2$, $v^2 = u^2 + 2as$।
+   - এখানে মাটিতে পৌঁছানোর সময় বেগ: $v = gt = 9.8 \times 2 = 19.6$ মি/সে।
+   - মুক্তপতনে (বায়ুর বাধা না থাকলে) ভারী ও হালকা বস্তু **একই** হারে পড়ে — গ্যালিলিওর সিদ্ধান্ত।
+   - ১ম, ২য় ও ৩য় সেকেন্ডে অতিক্রান্ত দূরত্বের অনুপাত ১ : ৩ : ৫।
 
    </blockquote>
    </details>
@@ -13685,18 +13685,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Roentgenium.** Copper, silver and gold are the *coinage metals*; roentgenium is a man-made radioactive element that has never been used for coins.
+   **সঠিক উত্তর: (ঘ) রন্টজেনিয়াম।** তামা, রুপা ও সোনা হলো *মুদ্রা ধাতু*; রন্টজেনিয়াম একটি কৃত্রিম তেজস্ক্রিয় মৌল, যা কখনো মুদ্রা তৈরিতে ব্যবহৃত হয়নি।
 
-   The *coinage metals* are copper (Cu), silver (Ag) and gold (Au). They got this name because, for thousands of years, coins were made from them. They are found free in nature, do not rust easily, and are easy to shape. All three sit in **Group 11** of the periodic table. Roentgenium (Rg, atomic number 111) is also placed in Group 11, but it is a synthetic element: it was first made in a laboratory in 1994, only a few atoms have ever existed, and they decay within seconds. So it is not a coinage metal in any practical sense.
+   *মুদ্রা ধাতু* বলতে বোঝানো হয় তামা (Cu), রুপা (Ag) ও সোনা (Au)-কে। এই নাম এসেছে কারণ হাজার হাজার বছর ধরে এগুলো দিয়েই মুদ্রা তৈরি হয়েছে। এরা প্রকৃতিতে মুক্ত অবস্থায় পাওয়া যায়, সহজে মরিচা ধরে না এবং সহজে আকার দেওয়া যায়। তিনটিই পর্যায় সারণির **গ্রুপ ১১**-তে অবস্থিত। রন্টজেনিয়াম (Rg, পারমাণবিক সংখ্যা ১১১)-কেও গ্রুপ ১১-তে রাখা হয়েছে, কিন্তু এটি একটি কৃত্রিম মৌল: ১৯৯৪ সালে প্রথম গবেষণাগারে তৈরি হয়, এ পর্যন্ত মাত্র কয়েকটি পরমাণুই অস্তিত্ব পেয়েছে, আর সেগুলো কয়েক সেকেন্ডের মধ্যেই ক্ষয়ে যায়। তাই বাস্তবে একে কোনোভাবেই মুদ্রা ধাতু বলা যায় না।
 
-   **Why the other options are wrong:**
-   - (ক) Copper, (খ) Silver, (গ) Gold — all three are the classic coinage metals.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) তামা, (খ) রুপা, (গ) সোনা — তিনটিই ধ্রুপদি মুদ্রা ধাতু।
 
-   **Remember for the exam:**
-   - Best conductors of electricity: **silver > copper > gold**.
-   - Gold is the most *malleable* and *ductile* metal (can be beaten thinnest / drawn into the longest wire).
-   - Roentgenium is named after **Wilhelm Röntgen**, the discoverer of X-rays.
-   - Bronze = copper + tin; brass = copper + zinc.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বিদ্যুতের সেরা পরিবাহী: **রুপা > তামা > সোনা**।
+   - সোনা সবচেয়ে বেশি *নমনীয়* ও *প্রসারণযোগ্য* ধাতু (সবচেয়ে পাতলা করে পেটানো যায় / সবচেয়ে লম্বা তার বানানো যায়)।
+   - এক্স-রের আবিষ্কারক **ভিলহেলম রন্টগেন**-এর নামে রন্টজেনিয়ামের নামকরণ।
+   - ব্রোঞ্জ = তামা + টিন; পিতল = তামা + দস্তা।
 
    </blockquote>
    </details>
