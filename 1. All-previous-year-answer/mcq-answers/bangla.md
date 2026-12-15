@@ -12500,20 +12500,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) মাথা + এ.** In 'মাথায়', the ending *-এ* is added to 'মাথা', and because মাথা ends in *আ*, the *এ* is heard and written as *য়*.
+   **সঠিক উত্তর: (ঘ) মাথা + এ।** ‘মাথায়’ শব্দে ‘মাথা’-র সঙ্গে যুক্ত হয়েছে *-এ*, আর মাথা যেহেতু *আ*-কারান্ত, তাই সেই *এ* উচ্চারিত ও লিখিত হয়েছে *য়* রূপে।
 
-   Strictly speaking, 'মাথায়' is not a classical sandhi word. It is the noun 'মাথা' plus the case ending (বিভক্তি) *-এ*, which shows place (অধিকরণ, "on the head"). In Bangla, when a word ending in *আ* takes the ending *-এ*, the two vowels do not sit together comfortably, so a glide sound *য়* (called য়-শ্রুতি) appears: মাথা + এ → মাথায়. Quiz keys and the exam treat this split as the answer, and it is the only option that shows the real base parts.
+   কড়াভাবে বললে, ‘মাথায়’ ধ্রুপদী অর্থে সন্ধিবদ্ধ শব্দ নয়। এটি ‘মাথা’ বিশেষ্যের সঙ্গে *-এ* বিভক্তি যুক্ত হওয়ার ফল, যে বিভক্তি স্থান বোঝায় (অধিকরণ, ‘মাথার ওপরে’)। বাংলায় *আ*-কারান্ত শব্দের সঙ্গে *-এ* বিভক্তি যুক্ত হলে দুটি স্বর পাশাপাশি স্বচ্ছন্দ হয় না, তাই মাঝে আসে শ্রুতিধ্বনি *য়* (যাকে বলে য়-শ্রুতি): মাথা + এ → মাথায়। কুইজের উত্তরপত্র ও পরীক্ষায় এই বিচ্ছেদকেই উত্তর ধরা হয়, আর অপশনগুলোর মধ্যে একমাত্র এটিই প্রকৃত মূল অংশগুলো দেখায়।
 
-   Why the other options are wrong:
-   - **(ক) মাথা + আয়** – Bangla has no *-আয়* ending here.
-   - **(খ) মাথা + য়** – *য়* is the result, not the ending that was added.
-   - **(গ) মাথা + অয়া** – no such ending exists.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) মাথা + আয়** – এখানে বাংলায় *-আয়* বলে কোনো বিভক্তি নেই।
+   - **(খ) মাথা + য়** – *য়* হলো ফল, যুক্ত হওয়া বিভক্তি নয়।
+   - **(গ) মাথা + অয়া** – এমন কোনো বিভক্তিই নেই।
 
-   **Remember for the exam** – the same *আ + এ → আয়* pattern:
+   **পরীক্ষার জন্য মনে রাখুন** – একই *আ + এ → আয়* ধরন:
    - ছায়া + এ = ছায়ায়
    - পাতা + এ = পাতায়
    - ঢাকা + এ = ঢাকায়
-   - But after a consonant-ending word the ending stays *-এ*: ঘর + এ = ঘরে, বন + এ = বনে.
+   - তবে ব্যঞ্জনান্ত শব্দের পরে বিভক্তি থেকে যায় *-এ*: ঘর + এ = ঘরে, বন + এ = বনে।
 
    </blockquote>
    </details>
@@ -12530,21 +12530,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) সঞ্চয়.** 'সঞ্চয়' = সম্ + চয়; the ম্ changes to ঞ্ before চ, which is a ব্যঞ্জনসন্ধি (consonant sandhi).
+   **সঠিক উত্তর: (c) সঞ্চয়।** ‘সঞ্চয়’ = সম্ + চয়; চ-এর আগে ম্ পরিবর্তিত হয়ে ঞ্ হয়, যা ব্যঞ্জনসন্ধি।
 
-   In a *ব্যঞ্জনসন্ধি*, a consonant meets another sound and changes. The rule here: if ম্ is followed by a consonant of the চ-বর্গ (চ ছ জ ঝ), the ম্ becomes ঞ্ — the nasal sound of that same group. So সম্ + চয় = সঞ্চয় (saving). The other three words are made in other ways, not by sandhi.
+   *ব্যঞ্জনসন্ধিতে* একটি ব্যঞ্জনধ্বনি অন্য ধ্বনির সংস্পর্শে এসে বদলে যায়। এখানকার নিয়ম: ম্-এর পরে চ-বর্গের (চ ছ জ ঝ) কোনো ব্যঞ্জন থাকলে ম্ হয়ে যায় ঞ্ — অর্থাৎ ওই বর্গেরই নাসিক্য ধ্বনি। তাই সম্ + চয় = সঞ্চয়। বাকি তিনটি শব্দ গঠিত হয়েছে অন্য উপায়ে, সন্ধি দিয়ে নয়।
 
-   Why the other options are wrong:
-   - **(a) শীতল** – শীত + ল; it is formed with a suffix (প্রত্যয়), not sandhi.
-   - **(b) সপ্তাহ** – a compound (সমাস): সপ্ত অহের সমাহার = দ্বিগু সমাস.
-   - **(d) সুখবর** – সু + খবর; it is formed with a prefix (উপসর্গ).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) শীতল** – শীত + ল; এটি প্রত্যয়যোগে গঠিত, সন্ধি নয়।
+   - **(b) সপ্তাহ** – সমাসবদ্ধ পদ: সপ্ত অহের সমাহার = দ্বিগু সমাস।
+   - **(d) সুখবর** – সু + খবর; এটি উপসর্গযোগে গঠিত।
 
-   **Remember for the exam** – ম্ + বর্গীয় ব্যঞ্জন → that group's nasal:
+   **পরীক্ষার জন্য মনে রাখুন** – ম্ + বর্গীয় ব্যঞ্জন → ওই বর্গের নাসিক্য ধ্বনি:
    - সম্ + চয় = সঞ্চয়
    - সম্ + জীবন = সঞ্জীবন
    - সম্ + তাপ = সন্তাপ
    - কিম্ + কর = কিঙ্কর
-   - সম্ + সার = সংসার (before অন্তঃস্থ/উষ্ম letters ম্ becomes ং)
+   - সম্ + সার = সংসার (অন্তঃস্থ/উষ্ম বর্ণের আগে ম্ হয় ং)
 
    </blockquote>
    </details>
@@ -12562,19 +12562,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer:** (ক) 'কাননে' – অধিকরণ কারকে সপ্তমী বিভক্তি; (খ) 'চিত্ত' – কর্তৃকারকে শূন্য বিভক্তি; (গ) 'গগনে' – অধিকরণ কারকে সপ্তমী বিভক্তি.
+   **সঠিক উত্তর:** (ক) ‘কাননে’ – অধিকরণ কারকে সপ্তমী বিভক্তি; (খ) ‘চিত্ত’ – কর্তৃকারকে শূন্য বিভক্তি; (গ) ‘গগনে’ – অধিকরণ কারকে সপ্তমী বিভক্তি।
 
-   A *কারক* (case) shows how a noun is related to the verb of the sentence. A *বিভক্তি* (case ending) is the small ending attached to the noun, like -এ, -তে, -কে, -র; when no ending is visible, it is called শূন্য বিভক্তি (zero ending). *অধিকরণ কারক* tells the place, time or subject where the action happens; you find it by asking "কোথায়/কখন?".
+   *কারক* বোঝায়, বাক্যের ক্রিয়ার সঙ্গে কোনো বিশেষ্যের সম্পর্ক কী রকম। *বিভক্তি* হলো বিশেষ্যের সঙ্গে যুক্ত হওয়া ছোট অংশ, যেমন -এ, -তে, -কে, -র; কোনো বিভক্তি দৃশ্যমান না থাকলে তাকে বলে শূন্য বিভক্তি। *অধিকরণ কারক* জানায়, ক্রিয়াটি কোথায়, কখন বা কোন বিষয়ে ঘটছে; ‘কোথায়/কখন?’ প্রশ্ন করে একে খুঁজে নেওয়া যায়।
 
-   Step 1: "কাননে কুসুম কলি সকলি ফুটিল" – Where did the buds bloom? "কাননে" (in the garden). It is the place of the action and has the ending -এ, so অধিকরণে সপ্তমী.
+   ধাপ ১: ‘কাননে কুসুম কলি সকলি ফুটিল’ – কলিগুলো কোথায় ফুটল? ‘কাননে’ (বাগানে)। এটি ক্রিয়ার স্থান এবং এতে আছে -এ বিভক্তি, তাই অধিকরণে সপ্তমী।
 
-   Step 2: "চিত্ত যেথা ভয়শূন্য" – Who is fearless? "চিত্ত" (the mind). It is the doer/subject (কর্তা) and has no visible ending, so কর্তায় শূন্য.
+   ধাপ ২: ‘চিত্ত যেথা ভয়শূন্য’ – ভয়শূন্য কে? ‘চিত্ত’ (মন)। এটি কর্তা এবং এতে কোনো দৃশ্যমান বিভক্তি নেই, তাই কর্তায় শূন্য।
 
-   Step 3: "গগনে গরজে মেঘ" – Where does the cloud roar? "গগনে" (in the sky). Place + ending -এ, so অধিকরণে সপ্তমী. (Here 'মেঘ' is কর্তায় শূন্য.)
+   ধাপ ৩: ‘গগনে গরজে মেঘ’ – মেঘ কোথায় গর্জায়? ‘গগনে’ (আকাশে)। স্থান + -এ বিভক্তি, তাই অধিকরণে সপ্তমী। (এখানে ‘মেঘ’ কর্তায় শূন্য।)
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Ending | Called |
+   | বিভক্তি | নাম |
    |---|---|
    | শূন্য / অ | প্রথমা |
    | -কে, -রে | দ্বিতীয়া |
@@ -12598,18 +12598,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) কর্তৃকারক.** In 'ঘোড়া গাড়ি টানে', the horse does the pulling, so 'ঘোড়া' is the কর্তা (doer) and is in কর্তৃকারক.
+   **সঠিক উত্তর: (ক) কর্তৃকারক।** ‘ঘোড়া গাড়ি টানে’ বাক্যে টানার কাজটি করছে ঘোড়া, তাই ‘ঘোড়া’ কর্তা এবং এটি কর্তৃকারকে।
 
-   The question does not underline a word, so it is read as asking about the first word, 'ঘোড়া'. To find a কারক, ask a question to the verb. Ask "কে টানে?" (who pulls?) → "ঘোড়া". The answer to "কে/কারা" is the *কর্তৃকারক* (nominative case, the doer). Ask "কী টানে?" (what does it pull?) → "গাড়ি". The answer to "কী/কাকে" is the *কর্মকারক* (objective case). Both words here have no visible ending, so both take শূন্য বিভক্তি.
+   প্রশ্নে কোনো শব্দ আন্ডারলাইন করা নেই, তাই ধরে নেওয়া হচ্ছে প্রথম শব্দ ‘ঘোড়া’ নিয়েই জানতে চাওয়া হয়েছে। কারক খুঁজতে ক্রিয়াকে প্রশ্ন করুন। প্রশ্ন করুন ‘কে টানে?’ → ‘ঘোড়া’। ‘কে/কারা’-র উত্তরই *কর্তৃকারক*। প্রশ্ন করুন ‘কী টানে?’ → ‘গাড়ি’। ‘কী/কাকে’-র উত্তর *কর্মকারক*। এখানে দুটি শব্দেই কোনো দৃশ্যমান বিভক্তি নেই, তাই দুটিতেই শূন্য বিভক্তি।
 
-   Why the other options are wrong:
-   - **(খ) কর্মকারক** – fits 'গাড়ি', the thing being pulled, not 'ঘোড়া'.
-   - **(গ) অপাদান কারক** – shows where something comes from, moves away from or fears ("কোথা থেকে?"); nothing like that here.
-   - **(ঘ) অধিকরণ কারক** – shows place or time ("কোথায়/কখন?"); no place word here.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) কর্মকারক** – এটি খাটে ‘গাড়ি’-র ক্ষেত্রে, অর্থাৎ যাকে টানা হচ্ছে, ‘ঘোড়া’-র ক্ষেত্রে নয়।
+   - **(গ) অপাদান কারক** – বোঝায় কোথা থেকে কিছু আসে, সরে যায় বা কাকে ভয় পায় (‘কোথা থেকে?’); এখানে তেমন কিছু নেই।
+   - **(ঘ) অধিকরণ কারক** – বোঝায় স্থান বা কাল (‘কোথায়/কখন?’); এখানে স্থানবাচক শব্দ নেই।
 
-   **Remember for the exam** – question test for each কারক:
+   **পরীক্ষার জন্য মনে রাখুন** – প্রতিটি কারকের প্রশ্ন-পরীক্ষা:
 
-   | কারক | Ask the verb |
+   | কারক | ক্রিয়াকে প্রশ্ন |
    |---|---|
    | কর্তৃ | কে / কারা? |
    | কর্ম | কী / কাকে? |
@@ -12633,21 +12633,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) সম্প্রদানে ৬ষ্ঠী.** In 'দেবতার ধন কে যায় ফিরায়ে লয়ে', 'দেবতার' is the god to whom the wealth was given, so it is সম্প্রদান কারক, and its ending -র is the ষষ্ঠী বিভক্তি.
+   **সঠিক উত্তর: (ঘ) সম্প্রদানে ৬ষ্ঠী।** ‘দেবতার ধন কে যায় ফিরায়ে লয়ে’ বাক্যে ‘দেবতার’ হলেন সেই দেবতা, যাঁকে ধনটি দান করা হয়েছে, তাই এটি সম্প্রদান কারক, আর এর -র বিভক্তি ষষ্ঠী বিভক্তি।
 
-   *সম্প্রদান কারক* is the person or being to whom something is given, offered or donated *for good*, giving up one's own ownership. The ধন (wealth) here was offered to the god; once offered, nobody can take it back — that is the whole point of the line. So the god is the receiver of the gift, which makes 'দেবতার' সম্প্রদান. The word carries the ending *-র*, and -র/-এর is the *ষষ্ঠী বিভক্তি*. So the answer is সম্প্রদানে ষষ্ঠী.
+   *সম্প্রদান কারক* হলো সেই ব্যক্তি বা সত্তা, যাকে *স্বত্ব ত্যাগ করে* কিছু দান, অর্পণ বা উৎসর্গ করা হয়। এখানে ধন অর্পণ করা হয়েছে দেবতাকে; একবার অর্পণের পর তা আর কেউ ফিরিয়ে নিতে পারে না — চরণটির মূল কথাই তো তা-ই। তাই দেবতাই দানগ্রহীতা, যা ‘দেবতার’-কে করে সম্প্রদান। শব্দটিতে আছে *-র* বিভক্তি, আর -র/-এর হলো *ষষ্ঠী বিভক্তি*। সুতরাং উত্তর সম্প্রদানে ষষ্ঠী।
 
-   Why the other options are wrong:
-   - **(ক) কর্তায় ৬ষ্ঠী** – the doer of "ফিরায়ে লয়ে" is 'কে' (who), not 'দেবতা'.
-   - **(খ) কর্মে ৬ষ্ঠী** – the thing taken back (the object) is 'ধন', not 'দেবতা'.
-   - **(গ) করণে ৬ষ্ঠী** – করণ is the tool used to do something; the god is not a tool.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) কর্তায় ৬ষ্ঠী** – ‘ফিরায়ে লয়ে’ ক্রিয়ার কর্তা ‘কে’, ‘দেবতা’ নয়।
+   - **(খ) কর্মে ৬ষ্ঠী** – যা ফিরিয়ে নেওয়া হচ্ছে (কর্ম) তা ‘ধন’, ‘দেবতা’ নয়।
+   - **(গ) করণে ৬ষ্ঠী** – করণ হলো কাজ সম্পাদনের উপকরণ; দেবতা উপকরণ নন।
 
-   **Remember for the exam** – famous ষষ্ঠী examples by কারক:
+   **পরীক্ষার জন্য মনে রাখুন** – কারকভেদে বিখ্যাত ষষ্ঠীর উদাহরণ:
    - কর্তায় ষষ্ঠী: আমার যাওয়া হয়নি।
    - কর্মে ষষ্ঠী: তোমার দেখা পেলাম না।
    - সম্প্রদানে ষষ্ঠী: দেবতার ধন কে যায় ফিরায়ে লয়ে।
    - অপাদানে ষষ্ঠী: বাঘের ভয় / যমের অরুচি।
-   - Rule of thumb: in সম্প্রদান the giver gives up ownership; if ownership stays (e.g. ধোপাকে কাপড় দাও), it is কর্মকারক.
+   - সহজ সূত্র: সম্প্রদানে দাতা স্বত্ব ত্যাগ করেন; স্বত্ব থেকে গেলে (যেমন ধোপাকে কাপড় দাও) তা কর্মকারক।
 
    </blockquote>
    </details>
@@ -12666,16 +12666,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) দ্বিগু.** 'সপ্তাহ' = সপ্ত অহের সমাহার (a group of seven days); a number word first + the idea of a group = দ্বিগু সমাস.
+   **সঠিক উত্তর: (ঘ) দ্বিগু।** ‘সপ্তাহ’ = সপ্ত অহের সমাহার; প্রথমে সংখ্যাবাচক শব্দ + সমাহারের ভাব = দ্বিগু সমাস।
 
-   A *দ্বিগু সমাস* is a compound where the first word is a number (সংখ্যাবাচক শব্দ) and the whole word means a collection (*সমাহার*) of things. 'সপ্ত' means seven and 'অহ' means day, so 'সপ্তাহ' is "a collection of seven days", that is, a week. The key words in the ব্যাসবাক্য (the expanded form) are a number + "...এর সমাহার".
+   *দ্বিগু সমাস* হলো এমন সমাস, যেখানে প্রথম পদটি সংখ্যাবাচক শব্দ এবং সমস্ত পদটি বোঝায় কোনো কিছুর *সমাহার*। ‘সপ্ত’ মানে সাত আর ‘অহ’ মানে দিন, তাই ‘সপ্তাহ’ মানে ‘সাত দিনের সমাহার’, অর্থাৎ এক সপ্তাহ। ব্যাসবাক্যের মূল চিহ্ন হলো সংখ্যা + ‘...এর সমাহার’।
 
-   Why the other options are wrong:
-   - **(ক) দ্বন্দ্ব** – both words are equally important and joined by "ও", e.g. মা ও বাবা = মা-বাবা.
-   - **(খ) তৎপুরুষ** – the first word's case ending drops, e.g. রাজার পথ = রাজপথ; no সমাহার idea.
-   - **(গ) কর্মধারয়** – an adjective and a noun meaning the same thing, e.g. নীল যে পদ্ম = নীলপদ্ম.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) দ্বন্দ্ব** – দুটি পদই সমান গুরুত্বপূর্ণ এবং ‘ও’ দিয়ে যুক্ত, যেমন মা ও বাবা = মা-বাবা।
+   - **(খ) তৎপুরুষ** – পূর্বপদের বিভক্তি লোপ পায়, যেমন রাজার পথ = রাজপথ; সমাহারের ভাব নেই।
+   - **(গ) কর্মধারয়** – একই সত্তাকে বোঝানো বিশেষণ ও বিশেষ্যের মিলন, যেমন নীল যে পদ্ম = নীলপদ্ম।
 
-   **Remember for the exam** – common দ্বিগু words:
+   **পরীক্ষার জন্য মনে রাখুন** – প্রচলিত দ্বিগু শব্দ:
    - সপ্তাহ = সপ্ত অহের সমাহার
    - ত্রিভুবন = তিন ভুবনের সমাহার
    - শতাব্দী = শত অব্দের সমাহার
@@ -12697,21 +12697,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) কর্মধারয়.** 'অধরপল্লব' = অধর পল্লবের ন্যায় (lips like a tender new leaf); this is উপমিত কর্মধারয় সমাস, a kind of কর্মধারয়.
+   **সঠিক উত্তর: (a) কর্মধারয়।** ‘অধরপল্লব’ = অধর পল্লবের ন্যায় (পল্লবের মতো কোমল ঠোঁট); এটি উপমিত কর্মধারয় সমাস, যা কর্মধারয়েরই একটি ভেদ।
 
-   A *কর্মধারয় সমাস* joins words where one describes the other, and the second word's meaning is main. One of its types is based on comparison. In a comparison, the thing compared is the *উপমেয়* and the thing it is compared to is the *উপমান*. In *উপমিত কর্মধারয়*, the উপমেয় comes first and the উপমান second, and the shared quality (here softness and redness) is not stated. 'অধর' (lip) is the উপমেয় and 'পল্লব' (new leaf) is the উপমান, so অধরপল্লব = অধর পল্লবের ন্যায় → উপমিত কর্মধারয়.
+   *কর্মধারয় সমাসে* এমন পদ যুক্ত হয়, যেখানে একটি অন্যটিকে বিশেষিত করে, আর পরপদের অর্থই প্রধান। এর একটি ভেদ গড়ে ওঠে উপমার ওপর। উপমায় যাকে তুলনা করা হয় তা *উপমেয়*, আর যার সঙ্গে তুলনা করা হয় তা *উপমান*। *উপমিত কর্মধারয়ে* আগে বসে উপমেয়, পরে উপমান, আর সাধারণ ধর্মটি (এখানে কোমলতা ও রক্তিমতা) উল্লেখ থাকে না। ‘অধর’ (ঠোঁট) উপমেয় আর ‘পল্লব’ (কচি পাতা) উপমান, তাই অধরপল্লব = অধর পল্লবের ন্যায় → উপমিত কর্মধারয়।
 
-   Why the other options are wrong:
-   - **(b) বহুব্রীহি** – a বহুব্রীহি gives a third, new meaning (e.g. দশানন = দশ আনন যার = Ravana); অধরপল্লব still means lips.
-   - **(c) তৎপুরুষ** – no case ending of the first word has dropped.
-   - **(d) দ্বন্দ্ব** – the two words are not joined by "ও" as equals.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) বহুব্রীহি** – বহুব্রীহিতে পাওয়া যায় তৃতীয় এক নতুন অর্থ (যেমন দশানন = দশ আনন যার = রাবণ); অধরপল্লব এখনো ঠোঁটই বোঝায়।
+   - **(c) তৎপুরুষ** – এখানে পূর্বপদের কোনো বিভক্তি লোপ পায়নি।
+   - **(d) দ্বন্দ্ব** – দুটি পদ সমান মর্যাদায় ‘ও’ দিয়ে যুক্ত হয়নি।
 
-   **Remember for the exam** – three comparison types of কর্মধারয়:
+   **পরীক্ষার জন্য মনে রাখুন** – কর্মধারয়ের তিন উপমাভিত্তিক ভেদ:
 
-   | Type | Pattern | Example |
+   | ভেদ | গঠন | উদাহরণ |
    |---|---|---|
-   | উপমান কর্মধারয় | উপমান + shared quality | তুষারশুভ্র (তুষারের ন্যায় শুভ্র) |
-   | উপমিত কর্মধারয় | উপমেয় + উপমান, quality hidden | পুরুষসিংহ, অধরপল্লব, চাঁদমুখ |
+   | উপমান কর্মধারয় | উপমান + সাধারণ ধর্ম | তুষারশুভ্র (তুষারের ন্যায় শুভ্র) |
+   | উপমিত কর্মধারয় | উপমেয় + উপমান, ধর্ম উহ্য | পুরুষসিংহ, অধরপল্লব, চাঁদমুখ |
    | রূপক কর্মধারয় | উপমেয় = উপমান (রূপ) | বিষাদসিন্ধু (বিষাদ রূপ সিন্ধু) |
 
    </blockquote>
@@ -12731,21 +12731,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) মুমূর্ষু.** The correct spelling is 'মুমূর্ষু' — short উ-কার on the first ম, long ঊ-কার on the second ম, and short উ-কার at the end.
+   **সঠিক উত্তর: (গ) মুমূর্ষু।** শুদ্ধ বানান ‘মুমূর্ষু’ — প্রথম ম-এ হ্রস্ব উ-কার, দ্বিতীয় ম-এ দীর্ঘ ঊ-কার, আর শেষে হ্রস্ব উ-কার।
 
-   'মুমূর্ষু' is a তৎসম (Sanskrit) word meaning "about to die" (মরণাপন্ন), as in "মুমূর্ষু রোগী". It comes from the Sanskrit root for dying with a desire-form, and that is why the vowel marks follow a fixed order: মু (উ) – মূ (ঊ) – র্ষু (উ). Exams test this word because people easily mix up the short and long u-signs.
+   ‘মুমূর্ষু’ একটি তৎসম শব্দ, যার অর্থ ‘মরণাপন্ন’, যেমন ‘মুমূর্ষু রোগী’। এটি এসেছে সংস্কৃতে মরণবাচক ধাতুর ইচ্ছাসূচক রূপ থেকে, আর সে কারণেই স্বরচিহ্নগুলো বসে একটি নির্দিষ্ট ক্রমে: মু (উ) – মূ (ঊ) – র্ষু (উ)। পরীক্ষায় এই শব্দ আসে, কারণ হ্রস্ব ও দীর্ঘ উ-চিহ্ন মানুষ সহজেই গুলিয়ে ফেলে।
 
-   Why the other options are wrong:
-   - **(ক) মুমুর্ষু** – the second ম needs long ঊ-কার (মূ), not short.
-   - **(খ) মুমূর্ষ** – the final উ-কার (ষু) is missing.
-   - **(ঘ) মুমুষর্** – the letters are in the wrong order and the vowel signs are wrong.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) মুমুর্ষু** – দ্বিতীয় ম-এ দরকার দীর্ঘ ঊ-কার (মূ), হ্রস্ব নয়।
+   - **(খ) মুমূর্ষ** – শেষের উ-কার (ষু) নেই।
+   - **(ঘ) মুমুষর্** – বর্ণের ক্রম ভুল এবং স্বরচিহ্নও ভুল।
 
-   **Remember for the exam** – common spelling traps:
-   - মুমূর্ষু (not মুমুর্ষু)
+   **পরীক্ষার জন্য মনে রাখুন** – প্রচলিত বানান-ফাঁদ:
+   - মুমূর্ষু (মুমুর্ষু নয়)
    - মূর্ছনা, মূর্ধন্য, পূর্বাহ্ণ
-   - ভৌগোলিক (not ভৌগলিক)
-   - স্বায়ত্তশাসন (not সায়ত্বশাসন)
-   - উজ্জ্বল (not উজ্জল)
+   - ভৌগোলিক (ভৌগলিক নয়)
+   - স্বায়ত্তশাসন (সায়ত্বশাসন নয়)
+   - উজ্জ্বল (উজ্জল নয়)
 
    </blockquote>
    </details>
@@ -12762,23 +12762,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) কাঁচ.** The word for glass is written **"কাচ"**, with no চন্দ্রবিন্দু (ঁ), so "কাঁচ" is the wrong use.
+   **সঠিক উত্তর: (d) কাঁচ।** কাচ অর্থে শব্দটি লেখা হয় **‘কাচ’**, কোনো চন্দ্রবিন্দু (ঁ) ছাড়া, তাই ‘কাঁচ’ ভুল প্রয়োগ।
 
-   **Why it is right**
+   **কেন সঠিক**
 
-   চন্দ্রবিন্দু (ঁ) is the sign that makes a vowel sound *nasal* (the sound partly comes out through the nose). In standard Bangla spelling (the Bangla Academy rules), a native word usually gets চন্দ্রবিন্দু when its older source word had a nasal consonant (ঙ, ঞ, ণ, ন, ম or ং). When that nasal consonant dropped out, it left its "nose sound" on the vowel before it, and we mark this with ঁ.
+   চন্দ্রবিন্দু (ঁ) হলো সেই চিহ্ন, যা স্বরধ্বনিকে *নাসিক্য* করে তোলে (ধ্বনির কিছু অংশ নাক দিয়ে বের হয়)। প্রমিত বাংলা বানানে (বাংলা একাডেমির নিয়মে) কোনো দেশি শব্দে সাধারণত তখনই চন্দ্রবিন্দু বসে, যখন তার পুরোনো উৎস শব্দে নাসিক্য ব্যঞ্জন (ঙ, ঞ, ণ, ন, ম বা ং) ছিল। সেই নাসিক্য ব্যঞ্জন লোপ পেলে তার ‘নাকের ধ্বনি’ রয়ে যায় আগের স্বরে, আর আমরা তা চিহ্নিত করি ঁ দিয়ে।
 
-   "কাচ" comes straight from the Sanskrit word "কাচ" (glass). That source has no nasal consonant, so the standard spelling has no চন্দ্রবিন্দু. Spellings like "কাঁচের গ্লাস" are a common mistake, partly because of the different word "কাঁচা" (raw, unripe), which does take চন্দ্রবিন্দু.
+   ‘কাচ’ এসেছে সরাসরি সংস্কৃত শব্দ ‘কাচ’ থেকে। সেই উৎসে কোনো নাসিক্য ব্যঞ্জন নেই, তাই প্রমিত বানানে চন্দ্রবিন্দুও নেই। ‘কাঁচের গ্লাস’-এর মতো বানান একটি প্রচলিত ভুল, খানিকটা ভিন্ন শব্দ ‘কাঁচা’ (অপক্ব) থেকে বিভ্রান্তির কারণে, যেখানে চন্দ্রবিন্দু বসে।
 
-   **Why the other options are wrong (they are correct spellings)**
+   **বাকি অপশনগুলো কেন ভুল (এগুলো শুদ্ধ বানান)**
 
-   - (a) "কাঁধ" (shoulder) comes from "স্কন্ধ", which has "ন্ধ" — so ঁ is needed.
-   - (b) "সাঁকো" (small bridge) comes from "সংক্রম", which has "ং" — so ঁ is needed.
-   - (c) "আঁকাবাঁকা" (zigzag) is built from "আঁকা" (from "অঙ্ক") and "বাঁকা" (from "বঙ্ক"), both with "ঙ" — so ঁ is needed in both parts.
+   - (a) ‘কাঁধ’ এসেছে ‘স্কন্ধ’ থেকে, যাতে আছে ‘ন্ধ’ — তাই ঁ দরকার।
+   - (b) ‘সাঁকো’ এসেছে ‘সংক্রম’ থেকে, যাতে আছে ‘ং’ — তাই ঁ দরকার।
+   - (c) ‘আঁকাবাঁকা’ গড়া হয়েছে ‘আঁকা’ (‘অঙ্ক’ থেকে) ও ‘বাঁকা’ (‘বঙ্ক’ থেকে) দিয়ে, দুটিতেই আছে ‘ঙ’ — তাই দুই অংশেই ঁ দরকার।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Source word (nasal sound) | Bangla word with ঁ |
+   | উৎস শব্দ (নাসিক্য ধ্বনি) | ঁ-যুক্ত বাংলা শব্দ |
    |---|---|
    | চন্দ্র | চাঁদ |
    | দন্ত | দাঁত |
@@ -12787,9 +12787,9 @@
    | হংস | হাঁস |
    | স্কন্ধ | কাঁধ |
 
-   - No ঁ: "কাচ" (glass), "পচা" (rotten), "পুকুর".
-   - With ঁ: "কাঁচা" (raw), "পঁচিশ", "পঁচাত্তর", "পঁচানব্বই" (from "পঞ্চ").
-   - Pairs to watch: "কাচ" (glass) vs "কাঁচা" (raw); "পচা" (rotten) vs "পঁচিশ" (twenty-five).
+   - ঁ বসে না: ‘কাচ’ (glass), ‘পচা’, ‘পুকুর’।
+   - ঁ বসে: ‘কাঁচা’ (অপক্ব), ‘পঁচিশ’, ‘পঁচাত্তর’, ‘পঁচানব্বই’ (‘পঞ্চ’ থেকে)।
+   - খেয়াল রাখার জোড়া: ‘কাচ’ (glass) বনাম ‘কাঁচা’ (অপক্ব); ‘পচা’ (পচে যাওয়া) বনাম ‘পঁচিশ’ (২৫)।
 
    </blockquote>
    </details>
