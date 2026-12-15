@@ -7394,19 +7394,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) নাটক (drama).** ‘ডাকঘর’ (1912) is a symbolic play by Rabindranath Tagore.
+   **সঠিক উত্তর: (গ) নাটক।** ‘ডাকঘর’ (১৯১২) রবীন্দ্রনাথ ঠাকুরের একটি সাংকেতিক নাটক।
 
-   A *symbolic play* (সাংকেতিক নাটক) uses characters and events as signs for deeper ideas. In ‘ডাকঘর’ (*The Post Office*), a sick boy named Amal is kept inside a room. He dreams of the open world and waits for a letter from the king. His longing stands for the human soul's wish for freedom and for the infinite. The play was translated into many languages and staged around the world.
+   *সাংকেতিক নাটকে* চরিত্র ও ঘটনাকে ব্যবহার করা হয় গভীরতর ভাবের ইঙ্গিত হিসেবে। ‘ডাকঘর’-এ অমল নামের অসুস্থ এক বালককে ঘরের ভেতরে আটকে রাখা হয়। সে স্বপ্ন দেখে উন্মুক্ত জগতের, আর অপেক্ষা করে রাজার চিঠির। তার এই আকুলতা দাঁড়িয়ে যায় মানবাত্মার মুক্তি ও অসীমের আকাঙ্ক্ষার প্রতীক হিসেবে। নাটকটি বহু ভাষায় অনূদিত হয়েছে এবং পৃথিবীর নানা দেশে মঞ্চস্থ হয়েছে।
 
-   **Why the other options are wrong**
-   - (ক) গল্প — it is not a short story.
-   - (খ) উপন্যাস — it is not a novel.
-   - (ঘ) প্রবন্ধ — it is not an essay.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) গল্প — এটি ছোটগল্প নয়।
+   - (খ) উপন্যাস — এটি উপন্যাস নয়।
+   - (ঘ) প্রবন্ধ — এটি প্রবন্ধ নয়।
 
-   **Remember for the exam**
-   - Tagore's symbolic plays: ‘ডাকঘর’, ‘রাজা’, ‘অচলায়তন’, ‘মুক্তধারা’, ‘রক্তকরবী’.
-   - Main character of ‘ডাকঘর’: অমল; of ‘রক্তকরবী’: নন্দিনী.
-   - Other Tagore plays: ‘বিসর্জন’, ‘চিত্রাঙ্গদা’ (dance drama), ‘বাল্মীকি প্রতিভা’ (musical play).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - রবীন্দ্রনাথের সাংকেতিক নাটক: ‘ডাকঘর’, ‘রাজা’, ‘অচলায়তন’, ‘মুক্তধারা’, ‘রক্তকরবী’।
+   - ‘ডাকঘর’-এর প্রধান চরিত্র: অমল; ‘রক্তকরবী’-র: নন্দিনী।
+   - রবীন্দ্রনাথের অন্যান্য নাটক: ‘বিসর্জন’, ‘চিত্রাঙ্গদা’ (নৃত্যনাট্য), ‘বাল্মীকি প্রতিভা’ (গীতিনাট্য)।
 
    </blockquote>
    </details>
@@ -7423,20 +7423,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ময়মনসিংহ (Mymensingh).** Palagan (পালাগান) is a folk tradition of greater Mymensingh.
+   **সঠিক উত্তর: (খ) ময়মনসিংহ।** পালাগান বৃহত্তর ময়মনসিংহের একটি লোকঐতিহ্য।
 
-   A *pala* is a long story told in song and verse, performed before a village audience. In greater Mymensingh, singers kept these love-and-tragedy ballads alive by memory for centuries. Dr. Dinesh Chandra Sen edited the ballads collected there, mostly by Chandra Kumar De, and the University of Calcutta published them in 1923 as ‘মৈমনসিংহ গীতিকা’ (*Ballads of Mymensingh*). The book made this folk literature famous around the world.
+   *পালা* হলো গানে ও পদ্যে বলা দীর্ঘ এক কাহিনি, যা গ্রামের শ্রোতাদের সামনে পরিবেশিত হয়। বৃহত্তর ময়মনসিংহে গায়কেরা প্রেম ও বিয়োগান্ত এই গীতিকাগুলো শতাব্দীর পর শতাব্দী স্মৃতিতে ধরে রেখেছেন। সেখান থেকে সংগৃহীত গীতিকাগুলো — মূলত চন্দ্রকুমার দে-র সংগ্রহ — সম্পাদনা করেন ড. দীনেশচন্দ্র সেন, আর কলকাতা বিশ্ববিদ্যালয় ১৯২৩ সালে সেগুলো প্রকাশ করে ‘মৈমনসিংহ গীতিকা’ নামে। এই গ্রন্থই এই লোকসাহিত্যকে বিশ্বজুড়ে পরিচিত করে তোলে।
 
-   **Why the other options are wrong**
-   - (ক) সিলেট — known for Hason Raja's and Radharaman's mystic songs, not the Mymensingh ballads.
-   - (গ) চট্টগ্রাম — its ballads were later published in ‘পূর্ববঙ্গ গীতিকা’, but Palagan is mainly identified with Mymensingh.
-   - (ঘ) রাজশাহী — known for গম্ভীরা songs, not Palagan.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) সিলেট — পরিচিত হাছন রাজা ও রাধারমণের মরমি গানের জন্য, ময়মনসিংহ গীতিকার জন্য নয়।
+   - (গ) চট্টগ্রাম — এখানকার গীতিকা পরে প্রকাশিত হয় ‘পূর্ববঙ্গ গীতিকা’-য়, তবে পালাগান মূলত ময়মনসিংহের সঙ্গেই চিহ্নিত।
+   - (ঘ) রাজশাহী — পরিচিত গম্ভীরা গানের জন্য, পালাগানের জন্য নয়।
 
-   **Remember for the exam**
-   - ‘মৈমনসিংহ গীতিকা’ (1923): editor Dinesh Chandra Sen; main collector Chandra Kumar De.
-   - Famous palas: ‘মহুয়া’, ‘মলুয়া’, ‘চন্দ্রাবতী’, ‘দেওয়ানা মদিনা’, ‘কাজলরেখা’, ‘কমলা’.
-   - ‘মহুয়া’ pala was composed by দ্বিজ কানাই.
-   - Later collection: ‘পূর্ববঙ্গ গীতিকা’ (1926, in volumes).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ‘মৈমনসিংহ গীতিকা’ (১৯২৩): সম্পাদক দীনেশচন্দ্র সেন; প্রধান সংগ্রাহক চন্দ্রকুমার দে।
+   - বিখ্যাত পালা: ‘মহুয়া’, ‘মলুয়া’, ‘চন্দ্রাবতী’, ‘দেওয়ানা মদিনা’, ‘কাজলরেখা’, ‘কমলা’।
+   - ‘মহুয়া’ পালার রচয়িতা দ্বিজ কানাই।
+   - পরবর্তী সংকলন: ‘পূর্ববঙ্গ গীতিকা’ (১৯২৬, খণ্ডে খণ্ডে)।
 
    </blockquote>
    </details>
@@ -7453,24 +7453,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) কালান্তর (Kalantar).** ‘কালান্তর’ (1937) is a book of essays (প্রবন্ধগ্রন্থ) by Rabindranath Tagore.
+   **সঠিক উত্তর: (ক) কালান্তর।** ‘কালান্তর’ (১৯৩৭) রবীন্দ্রনাথ ঠাকুরের একটি প্রবন্ধগ্রন্থ।
 
-   An *essay* (প্রবন্ধ) is a prose piece that discusses an idea or a problem. In ‘কালান্তর’ Tagore writes about the politics, society and change of his time, such as Hindu–Muslim relations and the nationalist movement. The title means *change of era*. The other three options are all books of poems (কাব্যগ্রন্থ).
+   *প্রবন্ধ* হলো এমন গদ্যরচনা, যেখানে কোনো ভাবনা বা সমস্যা নিয়ে আলোচনা করা হয়। ‘কালান্তর’-এ রবীন্দ্রনাথ লিখেছেন তাঁর সময়ের রাজনীতি, সমাজ ও পরিবর্তন নিয়ে — যেমন হিন্দু-মুসলমান সম্পর্ক ও জাতীয়তাবাদী আন্দোলন। নামটির অর্থ *যুগের পরিবর্তন*। বাকি তিনটি অপশনই কাব্যগ্রন্থ।
 
-   **Why the other options are wrong**
-   - (খ) চিত্রা — a book of poems (1896).
-   - (গ) বলাকা — a book of poems (1916); it uses free-flowing মুক্তক verse.
-   - (ঘ) সোনার তরী — a book of poems; its title poem is very famous.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (খ) চিত্রা — কাব্যগ্রন্থ (১৮৯৬)।
+   - (গ) বলাকা — কাব্যগ্রন্থ (১৯১৬); এতে ব্যবহৃত হয়েছে মুক্তক ছন্দ।
+   - (ঘ) সোনার তরী — কাব্যগ্রন্থ; এর নাম-কবিতাটি অত্যন্ত বিখ্যাত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Tagore's works |
+   | ধরন | রবীন্দ্রনাথের রচনা |
    |---|---|
-   | Essays | কালান্তর, সভ্যতার সংকট, পঞ্চভূত, বিচিত্র প্রবন্ধ, প্রাচীন সাহিত্য |
-   | Poems | মানসী, সোনার তরী, চিত্রা, বলাকা, গীতাঞ্জলি, পুনশ্চ |
-   | Novels | চোখের বালি, গোরা, ঘরে বাইরে, শেষের কবিতা |
+   | প্রবন্ধ | কালান্তর, সভ্যতার সংকট, পঞ্চভূত, বিচিত্র প্রবন্ধ, প্রাচীন সাহিত্য |
+   | কাব্য | মানসী, সোনার তরী, চিত্রা, বলাকা, গীতাঞ্জলি, পুনশ্চ |
+   | উপন্যাস | চোখের বালি, গোরা, ঘরে বাইরে, শেষের কবিতা |
 
-   - ‘সভ্যতার সংকট’ (1941) was his last essay.
+   - ‘সভ্যতার সংকট’ (১৯৪১) ছিল তাঁর শেষ প্রবন্ধ।
 
    </blockquote>
    </details>
@@ -7487,25 +7487,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) নবযুগ (Nabajug).** Kazi Nazrul Islam edited the daily ‘নবযুগ’, started in 1920 by A. K. Fazlul Huq.
+   **সঠিক উত্তর: (ঘ) নবযুগ।** কাজী নজরুল ইসলাম সম্পাদনা করেছেন দৈনিক ‘নবযুগ’, যা ১৯২০ সালে প্রতিষ্ঠা করেন এ. কে. ফজলুল হক।
 
-   ‘নবযুগ’ (meaning *new age*) was a Bengali evening daily from Calcutta. Fazlul Huq founded it, and Nazrul and Muzaffar Ahmed ran it as joint editors. Nazrul wrote fiery editorials against British rule in it. Some of these were later collected in his first essay book ‘যুগবাণী’ (1922), which the British banned.
+   ‘নবযুগ’ (অর্থ *নতুন যুগ*) ছিল কলকাতা থেকে প্রকাশিত একটি বাংলা সান্ধ্য দৈনিক। ফজলুল হক এটি প্রতিষ্ঠা করেন, আর নজরুল ও মুজফ্‌ফর আহমদ যুগ্ম সম্পাদক হিসেবে এটি পরিচালনা করেন। নজরুল এতে ব্রিটিশ শাসনের বিরুদ্ধে অগ্নিগর্ভ সম্পাদকীয় লিখতেন। সেগুলোর কিছু পরে সংকলিত হয় তাঁর প্রথম প্রবন্ধগ্রন্থ ‘যুগবাণী’-তে (১৯২২), যা ব্রিটিশ সরকার নিষিদ্ধ করে।
 
-   **Why the other options are wrong**
-   - (a) সবুজপত্র — edited by Pramatha Chaudhuri (1914).
-   - (b) বিজলী — a weekly in which Nazrul's poem ‘বিদ্রোহী’ was first printed (1922); he did not edit it.
-   - (c) কল্লোল — edited by Dinesh Ranjan Das and Gokulchandra Nag (1923).
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) সবুজপত্র — সম্পাদক প্রমথ চৌধুরী (১৯১৪)।
+   - (খ) বিজলী — সাপ্তাহিক, যাতে নজরুলের ‘বিদ্রোহী’ কবিতাটি প্রথম ছাপা হয় (১৯২২); তিনি এটি সম্পাদনা করেননি।
+   - (গ) কল্লোল — সম্পাদক দীনেশরঞ্জন দাশ ও গোকুলচন্দ্র নাগ (১৯২৩)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Paper edited by Nazrul | Type | Year |
+   | নজরুল সম্পাদিত পত্রিকা | ধরন | সাল |
    |---|---|---|
-   | নবযুগ | daily | 1920 |
-   | ধূমকেতু | bi-weekly | 1922 |
-   | লাঙল | weekly | 1925 |
+   | নবযুগ | দৈনিক | ১৯২০ |
+   | ধূমকেতু | অর্ধসাপ্তাহিক | ১৯২২ |
+   | লাঙল | সাপ্তাহিক | ১৯২৫ |
 
-   - Tagore greeted ‘ধূমকেতু’ with a blessing poem: ‘আয় চলে আয়, রে ধূমকেতু’.
-   - ‘বিদ্রোহী’ first appeared in ‘বিজলী’ on 6 January 1922.
+   - ‘ধূমকেতু’-কে রবীন্দ্রনাথ আশীর্বাদ-কবিতা দিয়ে অভ্যর্থনা জানান: ‘আয় চলে আয়, রে ধূমকেতু’।
+   - ‘বিদ্রোহী’ প্রথম প্রকাশিত হয় ‘বিজলী’-তে, ১৯২২ সালের ৬ জানুয়ারি।
 
    </blockquote>
    </details>
@@ -7522,21 +7522,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1838 – 8 April 1894.** Bankim Chandra Chattopadhyay was born in 1838 and died on 8 April 1894. Option (b) is the only one with both correct years and the correct death date. Note: his real birth date is 26 (some sources say 27) June 1838, so the ‘7 June’ in the option is a printing error.
+   **সঠিক উত্তর: (খ) ১৮৩৮ – ৮ এপ্রিল ১৮৯৪।** বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের জন্ম ১৮৩৮ সালে, মৃত্যু ১৮৯৪ সালের ৮ এপ্রিল। একমাত্র (খ) অপশনেই দুটি সাল এবং মৃত্যুর তারিখ — সবই শুদ্ধ। লক্ষ করুন: তাঁর প্রকৃত জন্মতারিখ ২৬ জুন ১৮৩৮ (কোনো কোনো সূত্রে ২৭ জুন), তাই অপশনে থাকা ‘৭ জুন’ ছাপার ভুল।
 
-   Bankim Chandra was born at Kanthalpara near Naihati in Bengal. He was one of the first two graduates of the University of Calcutta and worked as a deputy magistrate. He is called the *father of the Bengali novel* (or *সাহিত্য সম্রাট*) because he wrote the first successful Bengali novel and set its style.
+   বঙ্কিমচন্দ্রের জন্ম বাংলার নৈহাটির কাছে কাঁঠালপাড়ায়। তিনি ছিলেন কলকাতা বিশ্ববিদ্যালয়ের প্রথম দুই স্নাতকের একজন এবং পেশায় ডেপুটি ম্যাজিস্ট্রেট। তাঁকে বলা হয় *বাংলা উপন্যাসের জনক* (বা *সাহিত্য সম্রাট*), কারণ তিনিই লেখেন প্রথম সার্থক বাংলা উপন্যাস এবং গড়ে দেন এর রীতি।
 
-   **Why the other options are wrong**
-   - (a) 1738 – 1894 — the birth year is a full century too early.
-   - (c) 15 June 1838 – 15 April 1894 — both the birth day and the death date are wrong.
-   - (d) 1848 – 1898 — both years are wrong.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) ১৭৩৮ – ১৮৯৪ — জন্মসালটি পুরো এক শতাব্দী আগে।
+   - (গ) ১৫ জুন ১৮৩৮ – ১৫ এপ্রিল ১৮৯৪ — জন্মদিন ও মৃত্যুর তারিখ দুটিই ভুল।
+   - (ঘ) ১৮৪৮ – ১৮৯৮ — দুটি সালই ভুল।
 
-   **Remember for the exam**
-   - First successful Bengali novel: ‘দুর্গেশনন্দিনী’ (1865).
-   - Other novels: ‘কপালকুণ্ডলা’, ‘বিষবৃক্ষ’, ‘কৃষ্ণকান্তের উইল’, ‘আনন্দমঠ’, ‘দেবী চৌধুরাণী’, ‘রাজসিংহ’.
-   - ‘বন্দে মাতরম্’ song is in ‘আনন্দমঠ’.
-   - He edited the magazine ‘বঙ্গদর্শন’ (1872).
-   - Title: সাহিত্য সম্রাট.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রথম সার্থক বাংলা উপন্যাস: ‘দুর্গেশনন্দিনী’ (১৮৬৫)।
+   - অন্যান্য উপন্যাস: ‘কপালকুণ্ডলা’, ‘বিষবৃক্ষ’, ‘কৃষ্ণকান্তের উইল’, ‘আনন্দমঠ’, ‘দেবী চৌধুরাণী’, ‘রাজসিংহ’।
+   - ‘বন্দে মাতরম্’ গানটি আছে ‘আনন্দমঠ’-এ।
+   - তিনি সম্পাদনা করেন ‘বঙ্গদর্শন’ পত্রিকা (১৮৭২)।
+   - উপাধি: সাহিত্য সম্রাট।
 
    </blockquote>
    </details>
@@ -7553,19 +7553,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) জীবনানন্দ দাশ (Jibanananda Das).** The line ‘সকলেই কবি নয়, কেউ কেউ কবি’ (*Not everyone is a poet; only some are poets*) is the opening of Jibanananda Das's essay ‘কবিতার কথা’.
+   **সঠিক উত্তর: (ঘ) জীবনানন্দ দাশ।** ‘সকলেই কবি নয়, কেউ কেউ কবি’ — এই পঙ্‌ক্তিটি জীবনানন্দ দাশের ‘কবিতার কথা’ প্রবন্ধের সূচনাবাক্য।
 
-   In this essay Jibanananda explains what makes a true poet. He says a real poet has imagination, and inside that imagination lies a personal depth of thought and experience. Only a few people have this, so only *some* are poets. The essay gave its name to his essay book ‘কবিতার কথা’, published after his death. The line is now one of the most quoted sentences in Bengali writing about poetry.
+   এই প্রবন্ধে জীবনানন্দ ব্যাখ্যা করেছেন, কী একজনকে প্রকৃত কবি করে তোলে। তিনি বলেন, প্রকৃত কবির থাকে কল্পনাশক্তি, আর সেই কল্পনার ভেতরে থাকে ব্যক্তিগত চিন্তা ও অভিজ্ঞতার গভীরতা। অল্প কিছু মানুষেরই তা থাকে, তাই *কেউ কেউ*ই কবি। এই প্রবন্ধের নামেই তাঁর প্রবন্ধগ্রন্থ ‘কবিতার কথা’, যা প্রকাশিত হয় তাঁর মৃত্যুর পর। পঙ্‌ক্তিটি এখন কবিতাবিষয়ক বাংলা রচনার সবচেয়ে বেশি উদ্ধৃত বাক্যগুলোর একটি।
 
-   **Why the other options are wrong**
-   - (a) বুদ্ধদেব বসু — a poet and critic, but this line is not his.
-   - (b) কাজী নজরুল ইসলাম — not the source of this line.
-   - (c) অমিয় চক্রবর্তী — a modern poet of the same era; not the author.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) বুদ্ধদেব বসু — কবি ও সমালোচক, তবে এই পঙ্‌ক্তিটি তাঁর নয়।
+   - (খ) কাজী নজরুল ইসলাম — এই উক্তির উৎস নন।
+   - (গ) অমিয় চক্রবর্তী — একই যুগের আধুনিক কবি; এর রচয়িতা নন।
 
-   **Remember for the exam**
-   - ‘কবিতার কথা’ → Jibanananda's essay book (published posthumously, 1955).
-   - His poetry books: ‘ঝরা পালক’, ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘মহাপৃথিবী’, ‘সাতটি তারার তিমির’, ‘রূপসী বাংলা’.
-   - Title: নির্জনতার কবি / রূপসী বাংলার কবি.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ‘কবিতার কথা’ → জীবনানন্দের প্রবন্ধগ্রন্থ (মরণোত্তর প্রকাশিত, ১৯৫৫)।
+   - তাঁর কাব্যগ্রন্থ: ‘ঝরা পালক’, ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘মহাপৃথিবী’, ‘সাতটি তারার তিমির’, ‘রূপসী বাংলা’।
+   - উপাধি: নির্জনতার কবি / রূপসী বাংলার কবি।
 
    </blockquote>
    </details>
@@ -7582,19 +7582,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) উপন্যাস (novel).** Mir Mosharraf Hossain's ‘বিষাদ-সিন্ধু’ is a historical novel based on the tragedy of Karbala.
+   **সঠিক উত্তর: (গ) উপন্যাস।** মীর মশাররফ হোসেনের ‘বিষাদ-সিন্ধু’ কারবালার বিয়োগান্ত ঘটনাভিত্তিক একটি ঐতিহাসিক উপন্যাস।
 
-   A *novel* (উপন্যাস) is a long prose story with characters and a plot. ‘বিষাদ-সিন্ধু’ (*Ocean of Sorrow*) tells how Imam Hasan and Imam Husain, grandsons of the Prophet, were killed in the struggle with Yazid (এজিদ). The writer takes history as a base but adds imagination, feeling and drama, so it is a novel and not a history book. It came out in three parts — in 1885, 1887 and 1891 — and later as one volume.
+   *উপন্যাস* হলো চরিত্র ও কাহিনিবিন্যাসসমৃদ্ধ দীর্ঘ গদ্যরচনা। ‘বিষাদ-সিন্ধু’-তে বর্ণিত হয়েছে, মহানবীর দৌহিত্র ইমাম হাসান ও ইমাম হোসেন কীভাবে এজিদের সঙ্গে সংঘাতে নিহত হন। লেখক ইতিহাসকে ভিত্তি করলেও তাতে যুক্ত করেছেন কল্পনা, আবেগ ও নাটকীয়তা, তাই এটি উপন্যাস, ইতিহাসগ্রন্থ নয়। এটি তিন খণ্ডে প্রকাশিত হয় — ১৮৮৫, ১৮৮৭ ও ১৮৯১ সালে — পরে এক মলাটে।
 
-   **Why the other options are wrong**
-   - (ক) কাব্যগ্রন্থ — it is written in prose, not verse.
-   - (খ) ইতিহাসগ্রন্থ — it uses a historical event, but it is imaginative fiction, not a factual history.
-   - (ঘ) জীবনীগ্রন্থ — it is not the life story of one person.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) কাব্যগ্রন্থ — এটি গদ্যে লেখা, পদ্যে নয়।
+   - (খ) ইতিহাসগ্রন্থ — এতে ঐতিহাসিক ঘটনা ব্যবহৃত হয়েছে ঠিকই, তবে এটি কল্পনানির্ভর কথাসাহিত্য, তথ্যনিষ্ঠ ইতিহাস নয়।
+   - (ঘ) জীবনীগ্রন্থ — এটি কোনো একজন ব্যক্তির জীবনকাহিনি নয়।
 
-   **Remember for the exam**
-   - Three parts: মহরম পর্ব, উদ্ধার পর্ব, এজিদ বধ পর্ব.
-   - Mir Mosharraf's other works: ‘জমীদার দর্পণ’ (play), ‘গাজী মিয়াঁর বস্তানী’, ‘উদাসীন পথিকের মনের কথা’ (novel), ‘রত্নবতী’ (his first novel).
-   - He is counted as the first major Muslim prose writer of modern Bengali literature.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - তিনটি পর্ব: মহরম পর্ব, উদ্ধার পর্ব, এজিদ বধ পর্ব।
+   - মীর মশাররফের অন্যান্য রচনা: ‘জমীদার দর্পণ’ (নাটক), ‘গাজী মিয়াঁর বস্তানী’, ‘উদাসীন পথিকের মনের কথা’ (উপন্যাস), ‘রত্নবতী’ (তাঁর প্রথম উপন্যাস)।
+   - তাঁকে গণ্য করা হয় আধুনিক বাংলা সাহিত্যের প্রথম উল্লেখযোগ্য মুসলমান গদ্যলেখক হিসেবে।
 
    </blockquote>
    </details>
@@ -7611,20 +7611,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বঙ্গভাষা ও সাহিত্য.** Dr. Dinesh Chandra Sen's ‘বঙ্গভাষা ও সাহিত্য’ (1896) is regarded as the first full history of Bengali literature.
+   **সঠিক উত্তর: (খ) বঙ্গভাষা ও সাহিত্য।** ড. দীনেশচন্দ্র সেনের ‘বঙ্গভাষা ও সাহিত্য’ (১৮৯৬)-কে ধরা হয় বাংলা সাহিত্যের প্রথম পূর্ণাঙ্গ ইতিহাস হিসেবে।
 
-   A *history of literature* is a book that describes the writers and works of a language in time order. Dinesh Chandra Sen collected old manuscripts and used them to describe Bengali literature from its beginnings to his own time. Earlier writers (such as Ramgati Nyayratna) had written shorter surveys, but this was the first complete and well-organised history, so standard references call it the first history book of Bengali literature.
+   *সাহিত্যের ইতিহাস* হলো এমন গ্রন্থ, যেখানে কোনো ভাষার লেখক ও রচনাগুলোকে কালানুক্রমে বর্ণনা করা হয়। দীনেশচন্দ্র সেন পুরোনো পুঁথি সংগ্রহ করে সেগুলোর ভিত্তিতে বাংলা সাহিত্যের সূচনা থেকে নিজের সময় পর্যন্ত বিবরণ লেখেন। আগেও কেউ কেউ (যেমন রামগতি ন্যায়রত্ন) সংক্ষিপ্ত আলোচনা লিখেছিলেন, তবে এটিই প্রথম পূর্ণাঙ্গ ও সুবিন্যস্ত ইতিহাস, সে কারণেই প্রমিত সূত্রগুলো একে বাংলা সাহিত্যের প্রথম ইতিহাসগ্রন্থ বলে।
 
-   **Why the other options are wrong**
-   - (ক) বাংলা সাহিত্যের ইতিহাস — a later work; Sukumar Sen wrote a well-known book with this title.
-   - (গ) বাংলা সাহিত্যের রূপরেখা — a later book by Gopal Haldar.
-   - (ঘ) বাংলা সাহিত্যের গল্প — not a recognised first history of Bengali literature.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) বাংলা সাহিত্যের ইতিহাস — পরবর্তী কালের রচনা; এই নামে সুপরিচিত গ্রন্থটি লিখেছেন সুকুমার সেন।
+   - (গ) বাংলা সাহিত্যের রূপরেখা — গোপাল হালদারের পরবর্তী কালের গ্রন্থ।
+   - (ঘ) বাংলা সাহিত্যের গল্প — বাংলা সাহিত্যের প্রথম ইতিহাস হিসেবে স্বীকৃত কোনো গ্রন্থ নয়।
 
-   **Remember for the exam**
-   - Dinesh Chandra Sen also edited ‘মৈমনসিংহ গীতিকা’ (1923) and wrote *History of Bengali Language and Literature* (1911, in English).
-   - ‘বাংলা সাহিত্যের ইতিহাস’ — Sukumar Sen; also Muhammad Shahidullah.
-   - ‘বাংলা সাহিত্যের রূপরেখা’ — Gopal Haldar.
-   - ‘বাংলা সাহিত্যের কথা’ — Muhammad Shahidullah (2 volumes).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - দীনেশচন্দ্র সেন ‘মৈমনসিংহ গীতিকা’ (১৯২৩)-ও সম্পাদনা করেছেন এবং ইংরেজিতে লিখেছেন *History of Bengali Language and Literature* (১৯১১)।
+   - ‘বাংলা সাহিত্যের ইতিহাস’ — সুকুমার সেন; মুহম্মদ শহীদুল্লাহও।
+   - ‘বাংলা সাহিত্যের রূপরেখা’ — গোপাল হালদার।
+   - ‘বাংলা সাহিত্যের কথা’ — মুহম্মদ শহীদুল্লাহ (২ খণ্ড)।
 
    </blockquote>
    </details>
@@ -7641,20 +7641,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) দ্বিজেন্দ্রলাল রায় (Dwijendralal Ray).** The patriotic song ‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ was written by Dwijendralal Ray (D. L. Ray).
+   **সঠিক উত্তর: (ক) দ্বিজেন্দ্রলাল রায়।** দেশাত্মবোধক গান ‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ লিখেছেন দ্বিজেন্দ্রলাল রায় (ডি. এল. রায়)।
 
-   Dwijendralal Ray (1863–1913) was a poet, playwright and song-writer. His songs are known as *দ্বিজেন্দ্রগীতি*. In this song he praises the land of Bengal, full of crops (ধনধান্য) and flowers (পুষ্প). The refrain says that you will find no country like it anywhere — ‘সকল দেশের রানী সে যে আমার জন্মভূমি’. It remains one of the best-loved patriotic songs in Bengali.
+   দ্বিজেন্দ্রলাল রায় (১৮৬৩–১৯১৩) ছিলেন কবি, নাট্যকার ও গীতিকার। তাঁর গান পরিচিত *দ্বিজেন্দ্রগীতি* নামে। এই গানে তিনি স্তুতি করেছেন ধনধান্য ও পুষ্পে ভরা বাংলার ভূমিকে। ধুয়ায় বলা হয়েছে, এমন দেশ আর কোথাও মিলবে না — ‘সকল দেশের রানী সে যে আমার জন্মভূমি’। এটি আজও বাংলা ভাষার সবচেয়ে প্রিয় দেশাত্মবোধক গানগুলোর একটি।
 
-   **Why the other options are wrong**
-   - (খ) কামিনী রায় — wrote the poem ‘সুখ’ (‘পরের কারণে স্বার্থ দিয়া বলি’); not this song.
-   - (গ) শামসুর রাহমান — a modern poet famous for ‘স্বাধীনতা তুমি’; not this song.
-   - (ঘ) রবীন্দ্রনাথ ঠাকুর — wrote ‘আমার সোনার বাংলা’ (Bangladesh's national anthem), a different patriotic song.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (খ) কামিনী রায় — লিখেছেন ‘সুখ’ কবিতাটি (‘পরের কারণে স্বার্থ দিয়া বলি’); এই গান নয়।
+   - (গ) শামসুর রাহমান — ‘স্বাধীনতা তুমি’-র জন্য বিখ্যাত আধুনিক কবি; এই গান তাঁর নয়।
+   - (ঘ) রবীন্দ্রনাথ ঠাকুর — লিখেছেন ‘আমার সোনার বাংলা’ (বাংলাদেশের জাতীয় সংগীত), ভিন্ন একটি দেশাত্মবোধক গান।
 
-   **Remember for the exam**
-   - D. L. Ray's historical plays: ‘সাজাহান’, ‘চন্দ্রগুপ্ত’, ‘মেবার পতন’, ‘নূরজাহান’, ‘রাণা প্রতাপসিংহ’.
-   - His other famous song: ‘বঙ্গ আমার! জননী আমার!’.
-   - His collection of humorous songs: ‘হাসির গান’.
-   - His son Dilip Kumar Roy was also a famous singer.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ডি. এল. রায়ের ঐতিহাসিক নাটক: ‘সাজাহান’, ‘চন্দ্রগুপ্ত’, ‘মেবার পতন’, ‘নূরজাহান’, ‘রাণা প্রতাপসিংহ’।
+   - তাঁর আরেকটি বিখ্যাত গান: ‘বঙ্গ আমার! জননী আমার!’।
+   - তাঁর হাস্যরসাত্মক গানের সংকলন: ‘হাসির গান’।
+   - তাঁর পুত্র দিলীপকুমার রায়ও ছিলেন খ্যাতিমান সংগীতশিল্পী।
 
    </blockquote>
    </details>
@@ -7671,20 +7671,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) মাইকেল মধুসূদন দত্ত (Michael Madhusudan Dutt).** Madhusudan introduced *blank verse* (অমিত্রাক্ষর ছন্দ) to Bengali poetry; it reached its full form in his ‘মেঘনাদবধ কাব্য’.
+   **সঠিক উত্তর: (ক) মাইকেল মধুসূদন দত্ত।** বাংলা কবিতায় *অমিত্রাক্ষর ছন্দ* প্রবর্তন করেন মধুসূদনই; আর তা পূর্ণ রূপ পায় তাঁর ‘মেঘনাদবধ কাব্যে’।
 
-   *Blank verse* means verse whose line-ends do not rhyme. Old Bengali পয়ার had 14-syllable lines that always rhymed in pairs and stopped at the end of each line. Madhusudan kept the 14-syllable line but removed the rhyme and let a sentence run on into the next line, stopping wherever the meaning needed. This gave Bengali poetry the freedom and power of Milton's English blank verse. He first tried it in the play ‘পদ্মাবতী’ (1860), then wrote the whole poem ‘তিলোত্তমাসম্ভব কাব্য’ in it, and perfected it in ‘মেঘনাদবধ কাব্য’ (1861).
+   *অমিত্রাক্ষর ছন্দ* মানে এমন পদ্য, যার চরণের শেষে মিল থাকে না। পুরোনো বাংলা পয়ারে ১৪ অক্ষরের চরণ জোড়ায় জোড়ায় সবসময় মিলত এবং প্রতিটি চরণেই থেমে যেত। মধুসূদন ১৪ অক্ষরের চরণ রেখে দিলেন, কিন্তু অন্ত্যমিল তুলে দিলেন এবং বাক্যকে পরের চরণে গড়িয়ে যেতে দিলেন, যাতে অর্থ যেখানে চায় সেখানেই থামা যায়। এতে বাংলা কবিতা পেল মিল্টনের ইংরেজি blank verse-এর মতো স্বাধীনতা ও শক্তি। তিনি প্রথম এটি প্রয়োগ করেন ‘পদ্মাবতী’ নাটকে (১৮৬০), এরপর এই ছন্দেই লেখেন পূর্ণাঙ্গ কাব্য ‘তিলোত্তমাসম্ভব কাব্য’, আর একে পূর্ণতা দেন ‘মেঘনাদবধ কাব্যে’ (১৮৬১)।
 
-   **Why the other options are wrong**
-   - (খ) বঙ্কিমচন্দ্র — a novelist; did not create any poetic metre.
-   - (গ) রবীন্দ্রনাথ — made famous use of free-flowing মুক্তক verse (‘বলাকা’), but blank verse came before him.
-   - (ঘ) বিহারীলাল — father of modern Bengali lyric poetry, not of blank verse.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (খ) বঙ্কিমচন্দ্র — ঔপন্যাসিক; কোনো ছন্দের স্রষ্টা নন।
+   - (গ) রবীন্দ্রনাথ — মুক্তক ছন্দের বিখ্যাত ব্যবহারকারী (‘বলাকা’), তবে অমিত্রাক্ষর ছন্দ এসেছে তাঁরও আগে।
+   - (ঘ) বিহারীলাল — আধুনিক বাংলা গীতিকবিতার জনক, অমিত্রাক্ষর ছন্দের নন।
 
-   **Remember for the exam**
-   - Madhusudan's firsts: first Bengali epic (‘মেঘনাদবধ কাব্য’), first sonnets (‘চতুর্দশপদী কবিতাবলী’, 1866), first tragedy (‘কৃষ্ণকুমারী’), first true Bengali drama (‘শর্মিষ্ঠা’, 1859), first farces (‘একেই কি বলে সভ্যতা’, ‘বুড়ো সালিকের ঘাড়ে রোঁ’).
-   - He called the sonnet *চতুর্দশপদী*.
-   - Blank verse is a form of অক্ষরবৃত্ত metre with 14-syllable lines.
-   - In ‘মেঘনাদবধ কাব্য’ he made Ravana and Meghnad the heroes.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মধুসূদনের ‘প্রথম’গুলো: প্রথম বাংলা মহাকাব্য (‘মেঘনাদবধ কাব্য’), প্রথম সনেট (‘চতুর্দশপদী কবিতাবলী’, ১৮৬৬), প্রথম ট্র্যাজেডি (‘কৃষ্ণকুমারী’), প্রথম সার্থক বাংলা নাটক (‘শর্মিষ্ঠা’, ১৮৫৯), প্রথম প্রহসন (‘একেই কি বলে সভ্যতা’, ‘বুড়ো সালিকের ঘাড়ে রোঁ’)।
+   - সনেটের বাংলা নাম তিনিই দেন *চতুর্দশপদী*।
+   - অমিত্রাক্ষর ছন্দ হলো অক্ষরবৃত্ত ছন্দেরই একটি রূপ, যেখানে চরণ ১৪ অক্ষরের।
+   - ‘মেঘনাদবধ কাব্যে’ তিনি রাবণ ও মেঘনাদকেই করেছেন নায়ক।
 
    </blockquote>
    </details>
@@ -7701,19 +7701,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) বিহারীলাল চক্রবর্তী (Biharilal Chakraborty).** Rabindranath Tagore called Biharilal Chakraborty the *ভোরের পাখি* (bird of the dawn) of Bengali poetry.
+   **সঠিক উত্তর: (ঘ) বিহারীলাল চক্রবর্তী।** রবীন্দ্রনাথ ঠাকুর বিহারীলাল চক্রবর্তীকে বাংলা কবিতার *ভোরের পাখি* বলে অভিহিত করেছিলেন।
 
-   Biharilal (1835–1894) is known as the pioneer of modern Bengali *lyric poetry* (গীতিকবিতা). A lyric poem expresses the poet's own personal feelings, like a song, instead of telling a long story about gods or kings. Before him, most Bengali poetry was long narrative verse. Biharilal was the first to write in this personal, musical way, so he began a new ‘morning’ in Bengali poetry. Young Tagore admired him and treated him as his poetic guru; he praised him as the bird that sings at dawn.
+   বিহারীলাল (১৮৩৫–১৮৯৪) পরিচিত আধুনিক বাংলা *গীতিকবিতার* পথিকৃৎ হিসেবে। গীতিকবিতায় কবি দেবতা বা রাজার দীর্ঘ কাহিনি না বলে, গানের মতো করে প্রকাশ করেন নিজের ব্যক্তিগত অনুভূতি। তাঁর আগে বাংলা কবিতার বেশির ভাগই ছিল দীর্ঘ আখ্যানকাব্য। এই ব্যক্তিগত, সুরেলা ধারায় প্রথম লেখেন বিহারীলালই, তাই তাঁর হাত ধরেই বাংলা কবিতায় শুরু হয় নতুন এক ‘ভোর’। তরুণ রবীন্দ্রনাথ তাঁকে কাব্যগুরু মানতেন এবং ভোরবেলায় গান গাওয়া পাখির সঙ্গে তুলনা করে তাঁর প্রশংসা করেন।
 
-   **Why the other options are wrong**
-   - (ক) রবীন্দ্রনাথ ঠাকুর — he gave the title; he was not given it.
-   - (খ) রাজশেখর বসু — a humour writer, known by the pen name ‘পরশুরাম’.
-   - (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর — called the father of Bengali prose, not the bird of the dawn.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) রবীন্দ্রনাথ ঠাকুর — তিনি উপাধিটি দিয়েছেন, পাননি।
+   - (খ) রাজশেখর বসু — হাস্যরসের লেখক, পরিচিত ‘পরশুরাম’ ছদ্মনামে।
+   - (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর — তাঁকে বলা হয় বাংলা গদ্যের জনক, ভোরের পাখি নয়।
 
-   **Remember for the exam**
-   - Biharilal's books: ‘সারদামঙ্গল’ (best-known), ‘বঙ্গসুন্দরী’, ‘নিসর্গ সন্দর্শন’, ‘সাধের আসন’.
-   - Title: father of modern Bengali lyric poetry (আধুনিক গীতিকবিতার জনক).
-   - Other titles: বাংলা গদ্যের জনক — বিদ্যাসাগর; সাহিত্য সম্রাট — বঙ্কিমচন্দ্র; বিদ্রোহী কবি — নজরুল.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিহারীলালের গ্রন্থ: ‘সারদামঙ্গল’ (সবচেয়ে পরিচিত), ‘বঙ্গসুন্দরী’, ‘নিসর্গ সন্দর্শন’, ‘সাধের আসন’।
+   - উপাধি: আধুনিক বাংলা গীতিকবিতার জনক।
+   - অন্যান্য উপাধি: বাংলা গদ্যের জনক — বিদ্যাসাগর; সাহিত্য সম্রাট — বঙ্কিমচন্দ্র; বিদ্রোহী কবি — নজরুল।
 
    </blockquote>
    </details>
@@ -7730,19 +7730,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) উপন্যাস (novel).** Mir Mosharraf Hossain's ‘বিষাদ-সিন্ধু’ is a historical novel based on the tragedy of Karbala.
+   **সঠিক উত্তর: (গ) উপন্যাস।** মীর মশাররফ হোসেনের ‘বিষাদ-সিন্ধু’ কারবালার বিয়োগান্ত ঘটনাভিত্তিক একটি ঐতিহাসিক উপন্যাস।
 
-   A *novel* (উপন্যাস) is a long prose story with characters and a plot. ‘বিষাদ-সিন্ধু’ (*Ocean of Sorrow*) tells how Imam Hasan and Imam Husain, grandsons of the Prophet, were killed in the struggle with Yazid (এজিদ). The writer takes history as a base but adds imagination, feeling and drama, so it is a novel and not a history book. It came out in three parts — in 1885, 1887 and 1891 — and later as one volume.
+   *উপন্যাস* হলো চরিত্র ও কাহিনিবিন্যাসসমৃদ্ধ দীর্ঘ গদ্যরচনা। ‘বিষাদ-সিন্ধু’-তে বর্ণিত হয়েছে, মহানবীর দৌহিত্র ইমাম হাসান ও ইমাম হোসেন কীভাবে এজিদের সঙ্গে সংঘাতে নিহত হন। লেখক ইতিহাসকে ভিত্তি করলেও তাতে যুক্ত করেছেন কল্পনা, আবেগ ও নাটকীয়তা, তাই এটি উপন্যাস, ইতিহাসগ্রন্থ নয়। এটি তিন খণ্ডে প্রকাশিত হয় — ১৮৮৫, ১৮৮৭ ও ১৮৯১ সালে — পরে এক মলাটে।
 
-   **Why the other options are wrong**
-   - (ক) কাব্যগ্রন্থ — it is written in prose, not verse.
-   - (খ) ইতিহাসগ্রন্থ — it uses a historical event, but it is imaginative fiction, not a factual history.
-   - (ঘ) জীবনীগ্রন্থ — it is not the life story of one person.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) কাব্যগ্রন্থ — এটি গদ্যে লেখা, পদ্যে নয়।
+   - (খ) ইতিহাসগ্রন্থ — এতে ঐতিহাসিক ঘটনা ব্যবহৃত হয়েছে ঠিকই, তবে এটি কল্পনানির্ভর কথাসাহিত্য, তথ্যনিষ্ঠ ইতিহাস নয়।
+   - (ঘ) জীবনীগ্রন্থ — এটি কোনো একজন ব্যক্তির জীবনকাহিনি নয়।
 
-   **Remember for the exam**
-   - Three parts: মহরম পর্ব, উদ্ধার পর্ব, এজিদ বধ পর্ব.
-   - Mir Mosharraf's other works: ‘জমীদার দর্পণ’ (play), ‘গাজী মিয়াঁর বস্তানী’, ‘উদাসীন পথিকের মনের কথা’ (novel), ‘রত্নবতী’ (his first novel).
-   - He is counted as the first major Muslim prose writer of modern Bengali literature.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - তিনটি পর্ব: মহরম পর্ব, উদ্ধার পর্ব, এজিদ বধ পর্ব।
+   - মীর মশাররফের অন্যান্য রচনা: ‘জমীদার দর্পণ’ (নাটক), ‘গাজী মিয়াঁর বস্তানী’, ‘উদাসীন পথিকের মনের কথা’ (উপন্যাস), ‘রত্নবতী’ (তাঁর প্রথম উপন্যাস)।
+   - তাঁকে গণ্য করা হয় আধুনিক বাংলা সাহিত্যের প্রথম উল্লেখযোগ্য মুসলমান গদ্যলেখক হিসেবে।
 
    </blockquote>
    </details>
