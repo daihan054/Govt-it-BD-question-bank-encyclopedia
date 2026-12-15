@@ -2660,22 +2660,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 2 March 1971.** The first flag of independent Bangladesh was raised on 2 March 1971 at the Arts Faculty of Dhaka University (the Bat-tala area).
+   **উত্তর: ২ মার্চ ১৯৭১।** স্বাধীন বাংলাদেশের প্রথম পতাকা উত্তোলিত হয় ১৯৭১ সালের ২ মার্চ, ঢাকা বিশ্ববিদ্যালয়ের কলা ভবন চত্বরে (বটতলা এলাকায়)।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   On 2 March 1971, at a big student rally at Dhaka University, student leader A. S. M. Abdur Rab, then Vice-President of DUCSU (Dhaka University Central Students' Union), hoisted the new flag. This first flag had a green field with a red circle, and a golden map of Bangladesh inside the circle. A few sources say the flag-raising was on 3 March, but most records, including Wikipedia and The Daily Star, give 2 March.
+   ১৯৭১ সালের ২ মার্চ ঢাকা বিশ্ববিদ্যালয়ে বিশাল এক ছাত্র সমাবেশে তৎকালীন ডাকসুর (ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় ছাত্র সংসদ) সহসভাপতি ছাত্রনেতা আ স ম আবদুর রব নতুন পতাকা উত্তোলন করেন। এই প্রথম পতাকার জমিন ছিল সবুজ, তাতে লাল বৃত্ত, আর বৃত্তের ভেতরে সোনালি রঙে বাংলাদেশের মানচিত্র। কিছু উৎসে পতাকা উত্তোলনের তারিখ ৩ মার্চ বলা হলেও উইকিপিডিয়া ও দ্য ডেইলি স্টারসহ বেশির ভাগ নথিতে ২ মার্চের কথাই আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | First flag hoisted | 2 March 1971, Dhaka University |
-   | Hoisted by | A. S. M. Abdur Rab |
-   | Flag hoisted at Bangabandhu's house (Dhanmondi 32) | 23 March 1971 |
-   | Map removed from flag | 1972 |
-   | Final flag design (without map) | Quamrul Hassan |
-   | Flag ratio | 10 : 6 (length : width) |
+   | প্রথম পতাকা উত্তোলন | ২ মার্চ ১৯৭১, ঢাকা বিশ্ববিদ্যালয় |
+   | উত্তোলন করেন | আ স ম আবদুর রব |
+   | বঙ্গবন্ধুর বাসভবনে (ধানমন্ডি ৩২) পতাকা উত্তোলন | ২৩ মার্চ ১৯৭১ |
+   | পতাকা থেকে মানচিত্র বাদ | ১৯৭২ |
+   | চূড়ান্ত পতাকার (মানচিত্রবিহীন) নকশা | কামরুল হাসান |
+   | পতাকার অনুপাত | ১০ : ৬ (দৈর্ঘ্য : প্রস্থ) |
 
    </blockquote>
    </details>
@@ -2687,24 +2687,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Barisal (Barishal).** In ancient times the Barisal region was called *Chandradwip* (also written Chandradvipa).
+   **উত্তর: বরিশাল।** প্রাচীনকালে বরিশাল অঞ্চল পরিচিত ছিল *চন্দ্রদ্বীপ* নামে (চন্দ্রদ্বীপা বানানেও লেখা হয়)।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The question is phrased the other way round, but it means: "Chandradwip is the old name of which area?" The answer is Barisal. Old records call the region Chandradwip, and in the medieval period it was also called Bakla or Bakla-Chandradwip, and Ismailpur. The Barisal district portal of the government says the district was known as Bakla-Chandradwip until 1796. The name "Barisal" came much later.
+   প্রশ্নটি উল্টোভাবে করা হলেও এর অর্থ দাঁড়ায়: ‘চন্দ্রদ্বীপ কোন অঞ্চলের পুরোনো নাম?’ উত্তর বরিশাল। পুরোনো নথিতে অঞ্চলটিকে চন্দ্রদ্বীপ বলা হয়েছে, আর মধ্যযুগে একে বাকলা বা বাকলা-চন্দ্রদ্বীপ এবং ইসমাইলপুরও বলা হতো। সরকারের বরিশাল জেলা পোর্টাল বলছে, ১৭৯৬ সাল পর্যন্ত জেলাটি বাকলা-চন্দ্রদ্বীপ নামেই পরিচিত ছিল। ‘বরিশাল’ নামটি এসেছে অনেক পরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Old name | Present name |
+   | পুরোনো নাম | বর্তমান নাম |
    |---|---|
-   | Chandradwip / Bakla | Barisal |
-   | Pundranagar / Pundravardhana | Bogura (Mahasthangarh) |
-   | Harikel | Sylhet-Chattogram area |
-   | Samatat | Cumilla-Noakhali area |
-   | Jahangirnagar | Dhaka |
-   | Islamabad | Chattogram |
-   | Sonargaon (Suvarnagram) | Narayanganj area |
-   | Gaur / Lakhnauti | Chapainawabganj-Malda area |
+   | চন্দ্রদ্বীপ / বাকলা | বরিশাল |
+   | পুণ্ড্রনগর / পুণ্ড্রবর্ধন | বগুড়া (মহাস্থানগড়) |
+   | হরিকেল | সিলেট-চট্টগ্রাম অঞ্চল |
+   | সমতট | কুমিল্লা-নোয়াখালী অঞ্চল |
+   | জাহাঙ্গীরনগর | ঢাকা |
+   | ইসলামাবাদ | চট্টগ্রাম |
+   | সোনারগাঁও (সুবর্ণগ্রাম) | নারায়ণগঞ্জ অঞ্চল |
+   | গৌড় / লখনৌতি | চাঁপাইনবাবগঞ্জ-মালদহ অঞ্চল |
 
    </blockquote>
    </details>
@@ -2722,29 +2722,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ka) Shahidul Islam Lalu.** Shahidul Islam Lalu is known as the youngest freedom fighter to receive a gallantry title; he got the *Bir Protik* title for his role in 1971.
+   **সঠিক উত্তর: (ক) শহীদুল ইসলাম লালু।** শহীদুল ইসলাম লালু পরিচিত বীরত্বসূচক খেতাবপ্রাপ্ত সর্বকনিষ্ঠ মুক্তিযোদ্ধা হিসেবে; ১৯৭১ সালের ভূমিকার জন্য তিনি *বীর প্রতীক* খেতাব পান।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Shahidul Islam Lalu was a young boy from Gopalpur, Tangail. In 1971 he joined the Kaderia Bahini (Kader Siddiqui's guerrilla force). He worked as a spy and carried grenades into Pakistani army camps, helping to free Gopalpur. For this he was given the Bir Protik title. He is widely recorded as the youngest gallantry-title holder of the Liberation War (Wikipedia and The Daily Star). One Daily Star feature calls another boy fighter, Abu Salek Bir Protik, the youngest, but standard exam answers give Lalu.
+   শহীদুল ইসলাম লালু ছিলেন টাঙ্গাইলের গোপালপুরের এক কিশোর। ১৯৭১ সালে তিনি যোগ দেন কাদেরিয়া বাহিনীতে (কাদের সিদ্দিকীর গেরিলা বাহিনী)। তিনি গুপ্তচরের কাজ করতেন এবং পাকিস্তানি সেনাক্যাম্পে গ্রেনেড নিয়ে ঢুকে পড়তেন, যা গোপালপুর মুক্ত করতে সাহায্য করে। এর স্বীকৃতিতে তাঁকে বীর প্রতীক খেতাব দেওয়া হয়। মুক্তিযুদ্ধের সর্বকনিষ্ঠ খেতাবপ্রাপ্ত যোদ্ধা হিসেবে তাঁর নামই ব্যাপকভাবে লিপিবদ্ধ (উইকিপিডিয়া ও দ্য ডেইলি স্টার)। দ্য ডেইলি স্টারের একটি ফিচারে আরেক কিশোর যোদ্ধা আবু সালেক বীর প্রতীককে সর্বকনিষ্ঠ বলা হলেও পরীক্ষার প্রচলিত উত্তর লালুই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (kha) Hamidur Rahman: a *Bir Sreshtho* (highest title); he was the youngest of the seven Bir Sreshthos, not the youngest titled freedom fighter overall.
-   - (ga) Nur Mohammad Sheikh: a Bir Sreshtho from the EPR, an adult soldier.
-   - (gha) Mostafa Kamal: a Bir Sreshtho from the army, an adult soldier.
+   - (খ) হামিদুর রহমান: একজন *বীরশ্রেষ্ঠ* (সর্বোচ্চ খেতাব); তিনি সাত বীরশ্রেষ্ঠের মধ্যে সর্বকনিষ্ঠ ছিলেন, সামগ্রিকভাবে সর্বকনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা নন।
+   - (গ) নূর মোহাম্মদ শেখ: ইপিআরের একজন বীরশ্রেষ্ঠ, পূর্ণবয়স্ক সৈনিক।
+   - (ঘ) মোস্তফা কামাল: সেনাবাহিনীর একজন বীরশ্রেষ্ঠ, পূর্ণবয়স্ক সৈনিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Gallantry title | Rank | Number of holders |
+   | বীরত্বসূচক খেতাব | ক্রম | খেতাবপ্রাপ্তের সংখ্যা |
    |---|---|---|
-   | Bir Sreshtho | 1st (highest) | 7 |
-   | Bir Uttam | 2nd | 68 |
-   | Bir Bikrom | 3rd | 175 |
-   | Bir Protik | 4th | 426 |
+   | বীরশ্রেষ্ঠ | ১ম (সর্বোচ্চ) | ৭ |
+   | বীর উত্তম | ২য় | ৬৮ |
+   | বীর বিক্রম | ৩য় | ১৭৫ |
+   | বীর প্রতীক | ৪র্থ | ৪২৬ |
 
-   - Youngest Bir Sreshtho: Hamidur Rahman.
-   - Women Bir Protik: Taramon Bibi and Dr. Sitara Begum.
+   - সর্বকনিষ্ঠ বীরশ্রেষ্ঠ: হামিদুর রহমান।
+   - নারী বীর প্রতীক: তারামন বিবি ও ডা. সিতারা বেগম।
 
    </blockquote>
    </details>
@@ -2762,26 +2762,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (kha) 2 December 1997.** The Chittagong Hill Tracts (CHT) Peace Accord was signed on 2 December 1997 in Dhaka.
+   **সঠিক উত্তর: (খ) ২ ডিসেম্বর ১৯৯৭।** পার্বত্য চট্টগ্রাম শান্তি চুক্তি স্বাক্ষরিত হয় ১৯৯৭ সালের ২ ডিসেম্বর, ঢাকায়।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   From the 1970s there was an armed conflict in the Chittagong Hill Tracts (Rangamati, Khagrachhari and Bandarban). The Parbatya Chattagram Jana Sanghati Samiti (PCJSS) led the movement, and its armed wing was the Shanti Bahini. On 2 December 1997 the government's National Committee on CHT, led by Chief Whip Abul Hasnat Abdullah, signed the peace accord with the PCJSS, led by Jyotirindra Bodhipriya Larma (Santu Larma). After the accord the Shanti Bahini handed over their weapons (10 February 1998), and a Regional Council was set up for the three hill districts.
+   সত্তরের দশক থেকে পার্বত্য চট্টগ্রামে (রাঙামাটি, খাগড়াছড়ি ও বান্দরবান) সশস্ত্র সংঘাত চলছিল। আন্দোলনের নেতৃত্বে ছিল পার্বত্য চট্টগ্রাম জনসংহতি সমিতি (পিসিজেএসএস), আর এর সশস্ত্র শাখা ছিল শান্তি বাহিনী। ১৯৯৭ সালের ২ ডিসেম্বর চিফ হুইপ আবুল হাসানাত আবদুল্লাহর নেতৃত্বাধীন সরকারের পার্বত্য চট্টগ্রাম বিষয়ক জাতীয় কমিটি জ্যোতিরিন্দ্র বোধিপ্রিয় লারমার (সন্তু লারমা) নেতৃত্বাধীন পিসিজেএসএসের সঙ্গে শান্তি চুক্তি স্বাক্ষর করে। চুক্তির পর শান্তি বাহিনী অস্ত্র সমর্পণ করে (১০ ফেব্রুয়ারি ১৯৯৮), আর তিন পার্বত্য জেলার জন্য গঠিত হয় আঞ্চলিক পরিষদ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka) 12 November 1997, (ga) 16 December 1998, (gha) 25 December 1997: none of these is the signing date.
+   - (ক) ১২ নভেম্বর ১৯৯৭, (গ) ১৬ ডিসেম্বর ১৯৯৮, (ঘ) ২৫ ডিসেম্বর ১৯৯৭: এর কোনোটিই চুক্তি স্বাক্ষরের তারিখ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Signed | 2 December 1997 |
-   | Government side | Abul Hasnat Abdullah (convener, National Committee on CHT) |
-   | PCJSS side | Jyotirindra Bodhipriya Larma (Santu Larma) |
-   | Arms surrender | 10 February 1998, Khagrachhari |
-   | Bodies created | CHT Regional Council; Ministry of CHT Affairs (1998) |
-   | UNESCO Peace Prize for the accord | Sheikh Hasina, 1998 (Houphouet-Boigny Peace Prize) |
+   | স্বাক্ষরিত | ২ ডিসেম্বর ১৯৯৭ |
+   | সরকারপক্ষ | আবুল হাসানাত আবদুল্লাহ (আহ্বায়ক, পার্বত্য চট্টগ্রাম বিষয়ক জাতীয় কমিটি) |
+   | পিসিজেএসএস পক্ষ | জ্যোতিরিন্দ্র বোধিপ্রিয় লারমা (সন্তু লারমা) |
+   | অস্ত্র সমর্পণ | ১০ ফেব্রুয়ারি ১৯৯৮, খাগড়াছড়ি |
+   | গঠিত সংস্থা | পার্বত্য চট্টগ্রাম আঞ্চলিক পরিষদ; পার্বত্য চট্টগ্রাম বিষয়ক মন্ত্রণালয় (১৯৯৮) |
+   | চুক্তির জন্য ইউনেস্কো শান্তি পুরস্কার | শেখ হাসিনা, ১৯৯৮ (হুফুয়ে-বোয়ানি শান্তি পুরস্কার) |
 
    </blockquote>
    </details>
@@ -2799,30 +2799,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ga) Iraq.** Iraq was the first Arab country to recognise Bangladesh, on 8 July 1972.
+   **সঠিক উত্তর: (গ) ইরাক।** বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম আরব দেশ ইরাক, ১৯৭২ সালের ৮ জুলাই।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   *Recognition* means a country formally accepts another as an independent state. In 1971-72 most Arab countries were close to Pakistan and waited. Iraq broke that line on 8 July 1972 and became the first Arab state to recognise Bangladesh. Other Arab countries followed later; Saudi Arabia recognised Bangladesh only in August 1975.
+   *স্বীকৃতি* মানে একটি দেশ আনুষ্ঠানিকভাবে আরেকটি দেশকে স্বাধীন রাষ্ট্র হিসেবে মেনে নেওয়া। ১৯৭১-৭২ সালে বেশির ভাগ আরব দেশ পাকিস্তানের ঘনিষ্ঠ ছিল এবং অপেক্ষা করছিল। ১৯৭২ সালের ৮ জুলাই ইরাক সেই অবস্থান ভেঙে প্রথম আরব রাষ্ট্র হিসেবে বাংলাদেশকে স্বীকৃতি দেয়। অন্য আরব দেশগুলো পরে স্বীকৃতি দেয়; সৌদি আরব বাংলাদেশকে স্বীকৃতি দেয় ১৯৭৫ সালের আগস্টে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka) Senegal: the first *Muslim-majority* (OIC) country to recognise Bangladesh, but it is in West Africa and is not an Arab country.
-   - (kha) Saudi Arabia: recognised Bangladesh late, in 1975.
-   - (gha) Egypt: an Arab country too, but it recognised Bangladesh later than Iraq.
+   - (ক) সেনেগাল: বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম *মুসলিম–সংখ্যাগরিষ্ঠ* (ওআইসি) দেশ, তবে এটি পশ্চিম আফ্রিকার দেশ, আরব দেশ নয়।
+   - (খ) সৌদি আরব: দেরিতে, ১৯৭৫ সালে স্বীকৃতি দেয়।
+   - (ঘ) মিসর: এটিও আরব দেশ, তবে ইরাকের পরে স্বীকৃতি দিয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | First to recognise Bangladesh | Country |
+   | বাংলাদেশকে প্রথম স্বীকৃতি | দেশ |
    |---|---|
-   | First country | Bhutan (6 December 1971) |
-   | Second country | India (6 December 1971, a few hours after Bhutan) |
-   | First Muslim country | Senegal |
-   | First Arab country | Iraq (8 July 1972) |
-   | First European country | East Germany (GDR) |
-   | United Kingdom | 4 February 1972 |
-   | Pakistan | 22 February 1974 |
-   | Saudi Arabia and China | August 1975 |
+   | প্রথম দেশ | ভুটান (৬ ডিসেম্বর ১৯৭১) |
+   | দ্বিতীয় দেশ | ভারত (৬ ডিসেম্বর ১৯৭১, ভুটানের কয়েক ঘণ্টা পরে) |
+   | প্রথম মুসলিম দেশ | সেনেগাল |
+   | প্রথম আরব দেশ | ইরাক (৮ জুলাই ১৯৭২) |
+   | প্রথম ইউরোপীয় দেশ | পূর্ব জার্মানি (জিডিআর) |
+   | যুক্তরাজ্য | ৪ ফেব্রুয়ারি ১৯৭২ |
+   | পাকিস্তান | ২২ ফেব্রুয়ারি ১৯৭৪ |
+   | সৌদি আরব ও চীন | আগস্ট ১৯৭৫ |
 
    </blockquote>
    </details>
@@ -2840,31 +2840,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ga) 153.** The Constitution of Bangladesh has 153 articles, arranged in 11 parts.
+   **সঠিক উত্তর: (গ) ১৫৩।** বাংলাদেশের সংবিধানে অনুচ্ছেদ আছে ১৫৩টি, যা সাজানো হয়েছে ১১টি ভাগে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   An *article* is one numbered section of a constitution, and a *part* is a chapter that groups related articles. The Constitution of Bangladesh was adopted on 4 November 1972 and came into force on 16 December 1972. It has a Preamble, 11 parts and 153 articles. Amendments have added and removed many sub-clauses, but the article numbers still run to 153 (some inserted ones carry letters, like 58A).
+   *অনুচ্ছেদ* হলো সংবিধানের নম্বরযুক্ত একেকটি ধারা, আর *ভাগ* হলো সম্পর্কিত অনুচ্ছেদগুলোকে একসঙ্গে রাখা অধ্যায়। বাংলাদেশের সংবিধান গৃহীত হয় ১৯৭২ সালের ৪ নভেম্বর এবং কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২ থেকে। এতে আছে একটি প্রস্তাবনা, ১১টি ভাগ ও ১৫৩টি অনুচ্ছেদ। সংশোধনীতে অনেক উপধারা যোগ-বিয়োগ হয়েছে, তবু অনুচ্ছেদের নম্বর ১৫৩ পর্যন্তই চলে (সংযোজিত কিছু অনুচ্ছেদে অক্ষর যুক্ত থাকে, যেমন ৫৮ক)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka) 150, (kha) 140, (gha) 151: these are not the number of articles.
+   - (ক) ১৫০, (খ) ১৪০, (ঘ) ১৫১: এগুলো অনুচ্ছেদের সংখ্যা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Adopted | 4 November 1972 (Constitution Day) |
-   | In force | 16 December 1972 |
-   | Parts | 11 |
-   | Articles | 153 |
-   | Schedules | 4 in the original text; 7 after later amendments (books differ) |
-   | Head of drafting committee | Dr. Kamal Hossain (34 members) |
-   | Calligraphy (handwritten copy) | Abdur Rouf |
-   | Article 7 | Supremacy of the Constitution |
-   | Article 65 | Parliament (Jatiya Sangsad) |
-   | Article 48 | President |
-   | Article 72 | Summoning and dissolving Parliament |
+   | গৃহীত | ৪ নভেম্বর ১৯৭২ (সংবিধান দিবস) |
+   | কার্যকর | ১৬ ডিসেম্বর ১৯৭২ |
+   | ভাগ | ১১ |
+   | অনুচ্ছেদ | ১৫৩ |
+   | তফসিল | মূল পাঠে ৪টি; পরবর্তী সংশোধনীর পর ৭টি (বইভেদে ভিন্নতা আছে) |
+   | খসড়া কমিটির প্রধান | ড. কামাল হোসেন (৩৪ সদস্য) |
+   | ক্যালিগ্রাফি (হস্তলিখিত কপি) | আবদুর রউফ |
+   | অনুচ্ছেদ ৭ | সংবিধানের প্রাধান্য |
+   | অনুচ্ছেদ ৬৫ | সংসদ (জাতীয় সংসদ) |
+   | অনুচ্ছেদ ৪৮ | রাষ্ট্রপতি |
+   | অনুচ্ছেদ ৭২ | সংসদ আহ্বান ও ভেঙে দেওয়া |
 
    </blockquote>
    </details>
