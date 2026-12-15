@@ -5665,27 +5665,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as keyed): (b) অনমনীয়** — read as নঞ্ বহুব্রীহি: "নমনীয় নয় যে / যা" (something or someone that does not bend). No other option can be read as বহুব্রীহি at all.
+   **সঠিক উত্তর (প্রদত্ত উত্তরপত্র অনুযায়ী): (খ) অনমনীয়** — নঞ্ বহুব্রীহি হিসেবে পড়া হয়: "নমনীয় নয় যে / যা" (যে বা যা নোয়ে না)। বাকি কোনো অপশনকেই বহুব্রীহি হিসেবে পড়া সম্ভব নয়।
 
-   **Why:** **বহুব্রীহি** samas points to a third person or thing, and **নঞ্ বহুব্রীহি** is the kind whose first part is a negative (ন, অ, অন, নি, বে, না) meaning "not / without". "অনমনীয়" works as an adjective for someone else ("অনমনীয় মনোভাব" — an unbending attitude), which is how the setter justifies the bahuvrihi reading.
+   **কারণ:** **বহুব্রীহি** সমাস তৃতীয় কোনো ব্যক্তি বা বস্তুকে বোঝায়, আর **নঞ্ বহুব্রীহি** হলো সেই ধরন, যার পূর্বপদ নেতিবাচক (ন, অ, অন, নি, বে, না), অর্থাৎ "নয় / নেই" অর্থবোধক। "অনমনীয়" শব্দটি অন্য কারও বিশেষণ হিসেবেই কাজ করে ("অনমনীয় মনোভাব"), আর সেই কারণেই প্রশ্নকর্তা বহুব্রীহি হিসেবে পড়াটিকে যুক্তিযুক্ত মনে করেছেন।
 
-   Ambiguity: many standard grammars break it as "ন নমনীয় = অনমনীয়" and list it as **নঞ্ তৎপুরুষ**. Read that way, none of the four options is bahuvrihi. In the exam, pick (b), because the other three are clearly not bahuvrihi.
+   দ্ব্যর্থকতা: অনেক প্রমিত ব্যাকরণ এর ব্যাসবাক্য করে "ন নমনীয় = অনমনীয়" এবং একে **নঞ্ তৎপুরুষ** হিসেবে তালিকাভুক্ত করে। সেভাবে পড়লে চারটি অপশনের কোনোটিই বহুব্রীহি নয়। পরীক্ষার হলে (খ)-ই বেছে নেবেন, কারণ বাকি তিনটি স্পষ্টভাবেই বহুব্রীহি নয়।
 
-   **Why the others are wrong:**
-   - (a) জনশ্রুতি = জনের মুখে শ্রুতি (মধ্যপদলোপী) / জন দ্বারা শ্রুতি — a তৎপুরুষ.
-   - (c) খাসমহল = খাস যে মহল — কর্মধারয়.
-   - (d) তপোবন = তপের নিমিত্ত বন — চতুর্থী তৎপুরুষ.
+   **বাকিগুলো কেন ভুল:**
+   - (ক) জনশ্রুতি = জনের মুখে শ্রুতি (মধ্যপদলোপী) / জন দ্বারা শ্রুতি — একটি তৎপুরুষ।
+   - (গ) খাসমহল = খাস যে মহল — কর্মধারয়।
+   - (ঘ) তপোবন = তপের নিমিত্ত বন — চতুর্থী তৎপুরুষ।
 
-   **Remember for the exam — নঞ্ তৎপুরুষ vs নঞ্ বহুব্রীহি:**
+   **পরীক্ষার জন্য মনে রাখুন — নঞ্ তৎপুরুষ বনাম নঞ্ বহুব্রীহি:**
 
-   | নঞ্ তৎপুরুষ (the negated thing is meant) | নঞ্ বহুব্রীহি (a third person/thing is meant) |
+   | নঞ্ তৎপুরুষ (নেতিবাচিত জিনিসটিই বোঝায়) | নঞ্ বহুব্রীহি (তৃতীয় ব্যক্তি/বস্তু বোঝায়) |
    |---|---|
    | ন আচার = অনাচার | নেই খুঁত যার = নিখুঁত |
    | ন কাতর = অকাতর | নেই জ্ঞান যার = অজ্ঞান |
    | ন বিশ্বাস = অবিশ্বাস | নেই বোধ যার = নির্বোধ |
    | ন সুখ = অসুখ | বে (নেই) হায়া যার = বেহায়া |
 
-   - Test: if the ব্যাসবাক্য needs "যার / যে", it is বহুব্রীহি; if it is just "ন + word", it is তৎপুরুষ.
+   - পরীক্ষা: ব্যাসবাক্যে যদি "যার / যে" লাগে, তবে তা বহুব্রীহি; আর যদি কেবল "ন + শব্দ" হয়, তবে তা তৎপুরুষ।
 
    </blockquote>
    </details>
@@ -5702,26 +5702,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) জোড়া.** The word "দ্বন্দ্ব" in দ্বন্দ্ব সমাস means a pair (জোড়া / মিলন / যুগল).
+   **সঠিক উত্তর: (খ) জোড়া।** দ্বন্দ্ব সমাসে "দ্বন্দ্ব" শব্দটির অর্থ জোড়া (মিলন / যুগল)।
 
-   **Why:** In everyday Bengali, "দ্বন্দ্ব" can mean a quarrel. But as the name of a samas it comes from Sanskrit "dvandva", meaning "a pair". In **দ্বন্দ্ব সমাস**, two (or more) words join as a pair, and **every word keeps equal importance**. The ব্যাসবাক্য uses "ও, এবং, আর". Example: মা ও বাবা = মা-বাবা; দিন ও রাত = দিনরাত.
+   **কারণ:** দৈনন্দিন বাংলায় "দ্বন্দ্ব" বলতে কলহ বোঝাতে পারে। কিন্তু সমাসের নাম হিসেবে শব্দটি এসেছে সংস্কৃত "দ্বন্দ্ব" থেকে, যার অর্থ "জোড়া"। **দ্বন্দ্ব সমাসে** দুটি (বা তারও বেশি) শব্দ জোড়া বেঁধে যুক্ত হয়, আর **প্রতিটি পদই সমান গুরুত্ব ধরে রাখে**। ব্যাসবাক্যে ব্যবহৃত হয় "ও, এবং, আর"। উদাহরণ: মা ও বাবা = মা-বাবা; দিন ও রাত = দিনরাত।
 
-   **Why the others are wrong:**
-   - (a) যুদ্ধ — this is the everyday meaning of the word, not its meaning as a grammar term.
-   - (c) সমোচ্চারিত — means "pronounced alike"; this is about homophones, not samas.
-   - (d) যুক্ত — means "joined"; every samas joins words, so this does not explain the name দ্বন্দ্ব.
+   **বাকিগুলো কেন ভুল:**
+   - (ক) যুদ্ধ — এটি শব্দটির দৈনন্দিন অর্থ, ব্যাকরণের পরিভাষা হিসেবে এর অর্থ নয়।
+   - (গ) সমোচ্চারিত — অর্থ "একই রকম উচ্চারণযুক্ত"; এটি সমোচ্চারিত শব্দের প্রসঙ্গ, সমাসের নয়।
+   - (ঘ) যুক্ত — অর্থ "জোড়া লাগা"; সমাস মাত্রেই শব্দ জোড়া লাগায়, তাই এতে দ্বন্দ্ব নামটির ব্যাখ্যা মেলে না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Samas | Which word's meaning is main? |
+   | সমাস | কোন পদের অর্থ মুখ্য? |
    |---|---|
-   | দ্বন্দ্ব | both words equally |
-   | তৎপুরুষ | the last word (পরপদ) |
-   | কর্মধারয় | the last word (পরপদ) |
-   | অব্যয়ীভাব | the first word (পূর্বপদ) |
-   | বহুব্রীহি | neither — a third thing |
+   | দ্বন্দ্ব | উভয় পদই সমানভাবে |
+   | তৎপুরুষ | শেষ পদ (পরপদ) |
+   | কর্মধারয় | শেষ পদ (পরপদ) |
+   | অব্যয়ীভাব | প্রথম পদ (পূর্বপদ) |
+   | বহুব্রীহি | কোনোটিই নয় — তৃতীয় আরেকটি জিনিস |
 
-   - Kinds of দ্বন্দ্ব: অলুক (দুধে-ভাতে), সমার্থক (হাট-বাজার), বিপরীতার্থক (আয়-ব্যয়), বহুপদী (সাহেব-বিবি-গোলাম), একশেষ (আমরা = তুমি, সে ও আমি).
+   - দ্বন্দ্বের প্রকারভেদ: অলুক (দুধে-ভাতে), সমার্থক (হাট-বাজার), বিপরীতার্থক (আয়-ব্যয়), বহুপদী (সাহেব-বিবি-গোলাম), একশেষ (আমরা = তুমি, সে ও আমি)।
 
    </blockquote>
    </details>
@@ -5738,18 +5738,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) দম্পতি.** জায়া ও পতি = দম্পতি (also written জায়াপতি) — a married couple.
+   **সঠিক উত্তর: (খ) দম্পতি।** জায়া ও পতি = দম্পতি (জায়াপতি রূপেও লেখা হয়) — অর্থাৎ স্বামী-স্ত্রী।
 
-   **Why:** "জায়া" means wife and "পতি" means husband. They are joined with "ও", and both words keep equal importance, so it is a **দ্বন্দ্ব samas**. The usual compound form is **দম্পতি** (sometimes জায়াপতি / জম্পতি). The form does not follow the normal joining rule, so grammarians call it **নিপাতনে সিদ্ধ** — a form accepted by usage, not by rule.
+   **কারণ:** "জায়া" মানে স্ত্রী আর "পতি" মানে স্বামী। এরা "ও" দিয়ে যুক্ত হয়েছে এবং উভয় পদই সমান গুরুত্ব ধরে রেখেছে, তাই এটি **দ্বন্দ্ব সমাস**। প্রচলিত সমাসবদ্ধ রূপটি **দম্পতি** (কখনো জায়াপতি / জম্পতি)। রূপটি স্বাভাবিক সন্ধি-নিয়ম মানে না, তাই ব্যাকরণবিদেরা একে বলেন **নিপাতনে সিদ্ধ** — অর্থাৎ নিয়মে নয়, প্রয়োগেই স্বীকৃত রূপ।
 
-   **Why the others are wrong:**
-   - (a) পতি-পত্নী — uses "পত্নী", not "জায়া"; it is a different compound.
-   - (c) জায়া-পতি — a valid alternative spelling of the same compound, but the standard answer exams expect is দম্পতি.
-   - (d) স্বামী-স্ত্রী — different words with the same meaning; not the compound of জায়া ও পতি.
+   **বাকিগুলো কেন ভুল:**
+   - (ক) পতি-পত্নী — এতে "জায়া" নয়, "পত্নী" ব্যবহৃত হয়েছে; এটি আলাদা একটি সমাসবদ্ধ শব্দ।
+   - (গ) জায়া-পতি — একই সমাসের একটি গ্রহণযোগ্য বিকল্প রূপ, তবে পরীক্ষায় প্রত্যাশিত প্রমিত উত্তর দম্পতি।
+   - (ঘ) স্বামী-স্ত্রী — একই অর্থের ভিন্ন শব্দ; জায়া ও পতি-র সমাসবদ্ধ রূপ নয়।
 
-   **Remember for the exam — special দ্বন্দ্ব forms:**
+   **পরীক্ষার জন্য মনে রাখুন — দ্বন্দ্বের বিশেষ রূপ:**
 
-   | ব্যাসবাক্য | Compound |
+   | ব্যাসবাক্য | সমাসবদ্ধ পদ |
    |---|---|
    | জায়া ও পতি | দম্পতি / জায়াপতি |
    | তুমি, সে ও আমি | আমরা (একশেষ দ্বন্দ্ব) |
@@ -5772,18 +5772,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) গৃহান্তর.** গৃহান্তর = অন্য গৃহ (another house). It is a **নিত্য সমাস**.
+   **সঠিক উত্তর: (খ) গৃহান্তর।** গৃহান্তর = অন্য গৃহ। এটি একটি **নিত্য সমাস**।
 
-   **Why:** In **নিত্য সমাস** ("always-joined compound"), the joined words cannot be split back into a normal ব্যাসবাক্য using their own parts. To explain them you must use a **different word**. "গৃহান্তর" is made from গৃহ + অন্তর, but to explain it we say "অন্য গৃহ" — the word "অন্তর" itself does not appear. That is the mark of নিত্য সমাস.
+   **কারণ:** **নিত্য সমাসে** ("সর্বদা সমাসবদ্ধ") যুক্ত পদগুলোকে তাদের নিজেদের অংশ দিয়ে স্বাভাবিক ব্যাসবাক্যে ভাঙা যায় না। ব্যাখ্যা করতে হলে ব্যবহার করতে হয় **ভিন্ন একটি শব্দ**। "গৃহান্তর" গঠিত গৃহ + অন্তর দিয়ে, কিন্তু ব্যাখ্যায় আমরা বলি "অন্য গৃহ" — "অন্তর" শব্দটি সেখানে আর থাকে না। এটিই নিত্য সমাসের চিহ্ন।
 
-   **Why the others are wrong:**
-   - (ক) রাজপুত্র = রাজার পুত্র — ষষ্ঠী তৎপুরুষ; it splits easily.
-   - (গ) সস্ত্রীক = স্ত্রীর সহিত বর্তমান — সহার্থক বহুব্রীহি.
-   - (ঘ) গায়ে হলুদ = গায়ে হলুদ দেওয়া হয় যে অনুষ্ঠানে — অলুক বহুব্রীহি.
+   **বাকিগুলো কেন ভুল:**
+   - (ক) রাজপুত্র = রাজার পুত্র — ষষ্ঠী তৎপুরুষ; সহজেই ব্যাসবাক্যে ভাঙে।
+   - (গ) সস্ত্রীক = স্ত্রীর সহিত বর্তমান — সহার্থক বহুব্রীহি।
+   - (ঘ) গায়ে হলুদ = গায়ে হলুদ দেওয়া হয় যে অনুষ্ঠানে — অলুক বহুব্রীহি।
 
-   **Remember for the exam — common নিত্য সমাস examples:**
+   **পরীক্ষার জন্য মনে রাখুন — নিত্য সমাসের পরিচিত উদাহরণ:**
 
-   | Word | Meaning used to explain it |
+   | শব্দ | যে শব্দ দিয়ে ব্যাখ্যা করতে হয় |
    |---|---|
    | দেশান্তর | অন্য দেশ |
    | গ্রামান্তর | অন্য গ্রাম |
@@ -5792,7 +5792,7 @@
    | তন্মাত্র | কেবল তা |
    | কাঁচকলা | কাঁচা কলা |
 
-   - Shortcut: most "-অন্তর" words meaning "another ___" are নিত্য সমাস.
+   - সংক্ষিপ্ত কৌশল: "অন্য ___" অর্থে "-অন্তর" দিয়ে গড়া শব্দগুলো প্রায় সবই নিত্য সমাস।
 
    </blockquote>
    </details>
@@ -5811,22 +5811,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) সংস্কৃত স্বরসন্ধি** (printed as "সংস্কৃতি", a typo). "গীতাঞ্জলি" = গীত + অঞ্জলি, where অ + অ join to make আ. Two vowels meet, so it is a vowel sandhi.
+   **সঠিক উত্তর: (ক) সংস্কৃত স্বরসন্ধি** (ছাপা হয়েছে "সংস্কৃতি", যা ছাপার ভুল)। "গীতাঞ্জলি" = গীত + অঞ্জলি, যেখানে অ + অ মিলে হয়েছে আ। দুটি স্বরধ্বনি মিলিত হয়েছে, তাই এটি স্বরসন্ধি।
 
-   *স্বরসন্ধি* (vowel sandhi) happens when the last vowel of the first word meets the first vowel of the next word. In "গীত" the hidden last sound is অ, and "অঞ্জলি" begins with অ. The rule is: অ/আ + অ/আ = আ, written as আ-কার (া) on the previous consonant. So ত + অ + অ → তা, giving গীতাঞ্জলি. Both parts are Sanskrit (*তৎসম*) words, so it is called a Sanskrit vowel sandhi.
+   *স্বরসন্ধি* ঘটে যখন পূর্ববর্তী শব্দের শেষ স্বরধ্বনি পরবর্তী শব্দের প্রথম স্বরধ্বনির সঙ্গে মিলিত হয়। "গীত" শব্দের অন্তর্নিহিত শেষ ধ্বনিটি অ, আর "অঞ্জলি" শুরু হয়েছে অ দিয়ে। নিয়মটি হলো: অ/আ + অ/আ = আ, যা আগের ব্যঞ্জনের সঙ্গে আ-কার (া) রূপে বসে। তাই ত + অ + অ → তা, ফলে হয় গীতাঞ্জলি। উভয় অংশই সংস্কৃত (*তৎসম*) শব্দ, সে কারণেই একে বলা হয় সংস্কৃত স্বরসন্ধি।
 
-   Why the other options are wrong:
-   - **(b) ব্যঞ্জনসন্ধি** — no consonant changes here; only two vowels merge.
-   - **(c) বিসর্গ সন্ধি** — there is no বিসর্গ (ঃ) in either part.
-   - **(d) কোনটিই নয়** — wrong, because (a) fits.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) ব্যঞ্জনসন্ধি** — এখানে কোনো ব্যঞ্জন বদলায়নি; কেবল দুটি স্বরধ্বনি মিলেছে।
+   - **(গ) বিসর্গ সন্ধি** — কোনো অংশেই বিসর্গ (ঃ) নেই।
+   - **(ঘ) কোনটিই নয়** — ভুল, কারণ (ক) মিলে যায়।
 
-   **Remember for the exam** — the অ/আ + অ/আ = আ family:
+   **পরীক্ষার জন্য মনে রাখুন** — অ/আ + অ/আ = আ গোত্রের উদাহরণ:
    - নর + অধম = নরাধম
    - হিম + আলয় = হিমালয়
    - যথা + অর্থ = যথার্থ
    - বিদ্যা + আলয় = বিদ্যালয়
    - গীত + অঞ্জলি = গীতাঞ্জলি
-   - Three kinds of Sanskrit sandhi: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি. Bangla (খাঁটি বাংলা) sandhi has only two: স্বর and ব্যঞ্জন.
+   - সংস্কৃত সন্ধি তিন প্রকার: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি। আর খাঁটি বাংলা সন্ধি দুই প্রকার: স্বর ও ব্যঞ্জন।
 
    </blockquote>
    </details>
@@ -5843,21 +5843,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) শম্ + ত.** The word "শান্ত" is formed by joining "শম্" and "ত". The final ম্ of the first part changes to ন্ because the next sound is ত.
+   **সঠিক উত্তর: (খ) শম্ + ত।** "শান্ত" শব্দটি গঠিত "শম্" ও "ত" যুক্ত হয়ে। পরবর্তী ধ্বনি ত হওয়ায় পূর্বাংশের শেষের ম্ বদলে হয়ে যায় ন্।
 
-   This is a *ব্যঞ্জনসন্ধি* (consonant sandhi). Sandhi means the joining of two sounds that sit next to each other. In consonant sandhi, at least one of the two joining sounds is a consonant. The rule here: when ম্ is followed by a consonant of a *বর্গ* (a row of the consonant chart), ম্ becomes the nasal (fifth letter) of that same row. ত belongs to the ত-row, whose nasal is ন. So ম্ + ত → ন্ত, and শম্ + ত = শান্ত (the vowel of শম্ also lengthens to আ in the derived word).
+   এটি একটি *ব্যঞ্জনসন্ধি*। সন্ধি মানে পাশাপাশি বসা দুটি ধ্বনির মিলন। ব্যঞ্জনসন্ধিতে মিলিত দুটি ধ্বনির অন্তত একটি ব্যঞ্জন হয়। এখানকার নিয়ম: ম্-এর পরে কোনো *বর্গের* (ব্যঞ্জনছকের সারির) বর্ণ এলে ম্ হয়ে যায় সেই সারিরই নাসিক্য (পঞ্চম) বর্ণ। ত পড়ে ত-বর্গে, যার নাসিক্য বর্ণ ন। সুতরাং ম্ + ত → ন্ত, আর শম্ + ত = শান্ত (সাধিত শব্দটিতে শম্-এর স্বরধ্বনিও দীর্ঘ হয়ে আ হয়েছে)।
 
-   Why the other options are wrong:
-   - **(ক) শা + অন্ত** — this would give "শান্ত" only by accident of spelling; "অন্ত" (end) has nothing to do with the meaning "calm".
-   - **(গ) শাম্ + অন্ত** — ম্ + অ would give "শামন্ত", not "শান্ত".
-   - **(ঘ) কোনটি নয়** — wrong, because (খ) is the standard split.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) শা + অন্ত** — এভাবে "শান্ত" দাঁড়ালেও সেটি নিছক বানানের কাকতাল; "অন্ত" (শেষ) শব্দটির সঙ্গে "শান্ত" অর্থের কোনো সম্পর্কই নেই।
+   - **(গ) শাম্ + অন্ত** — ম্ + অ হলে দাঁড়াত "শামন্ত", "শান্ত" নয়।
+   - **(ঘ) কোনটি নয়** — ভুল, কারণ (খ)-ই প্রমিত সন্ধিবিচ্ছেদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Word | Split | Rule |
+   | শব্দ | সন্ধিবিচ্ছেদ | নিয়ম |
    |---|---|---|
    | শান্ত | শম্ + ত | ম্ + ত → ন্ত |
-   | শান্তি | শম্ + তি | same rule |
+   | শান্তি | শম্ + তি | একই নিয়ম |
    | সন্তাপ | সম্ + তাপ | ম্ + ত → ন্ত |
    | কিংকর | কিম্ + কর | ম্ + ক → ং/ঙ্ক |
    | সংসার | সম্ + সার | ম্ + স → ং |
@@ -5878,22 +5878,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) তদ্ + ময়.** The দ্ at the end of "তদ্" turns into ন্ because the next sound is the nasal ম, giving "তন্ময়" (absorbed in that).
+   **সঠিক উত্তর: (ক) তদ্ + ময়।** পরবর্তী ধ্বনি নাসিক্য ম হওয়ায় "তদ্"-এর শেষের দ্ বদলে হয়ে যায় ন্, ফলে দাঁড়ায় "তন্ময়" (তাতে নিমগ্ন)।
 
-   This is a *ব্যঞ্জনসন্ধি* (consonant sandhi). The rule: when a nasal consonant such as ন or ম follows, a final ত্ or দ্ becomes ন্. Think of it as the nasal sound "pulling" the earlier sound to become nasal too. So দ্ + ম → ন্ম, and তদ্ + ময় = তন্ময়. The meaning fits as well: "তদ্" means "that" and "ময়" means "full of", so তন্ময় = fully absorbed in that.
+   এটি একটি *ব্যঞ্জনসন্ধি*। নিয়মটি হলো: পরে ন বা ম-এর মতো নাসিক্য ব্যঞ্জন এলে শেষের ত্ বা দ্ হয়ে যায় ন্। ভাবুন যেন নাসিক্য ধ্বনিটি আগের ধ্বনিটিকেও "টেনে" নাসিক্য করে নিচ্ছে। সুতরাং দ্ + ম → ন্ম, আর তদ্ + ময় = তন্ময়। অর্থের দিক থেকেও এটি মেলে: "তদ্" মানে "তা" আর "ময়" মানে "পূর্ণ", অর্থাৎ তন্ময় = তাতেই সম্পূর্ণ নিমগ্ন।
 
-   Why the other options are wrong:
-   - **(b) তন্ + অময়** — "অময়" is not a real word part, and ন্ + অ would give "তনময়".
-   - **(c) ত + ণময়** — "ণময়" is meaningless; no rule produces this.
-   - **(d) তন্ + অয়** — would give "তনয়" (son), a different word.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) তন্ + অময়** — "অময়" বলে কোনো প্রকৃত শব্দাংশ নেই, আর ন্ + অ হলে দাঁড়াত "তনময়"।
+   - **(গ) ত + ণময়** — "ণময়" অর্থহীন; কোনো নিয়মেই এমন রূপ হয় না।
+   - **(ঘ) তন্ + অয়** — এতে দাঁড়াত "তনয়" (পুত্র), সম্পূর্ণ ভিন্ন একটি শব্দ।
 
-   **Remember for the exam** — ত্/দ্ + ন/ম → ন্:
+   **পরীক্ষার জন্য মনে রাখুন** — ত্/দ্ + ন/ম → ন্:
    - তদ্ + ময় = তন্ময়
    - চিৎ + ময় = চিন্ময়
    - মৃৎ + ময় = মৃন্ময়
    - জগৎ + নাথ = জগন্নাথ
    - উৎ + নতি = উন্নতি
-   - Related rule: ত্/দ্ + চ/ছ → চ্চ/চ্ছ (উৎ + চারণ = উচ্চারণ), ত্/দ্ + জ → জ্জ (সৎ + জন = সজ্জন).
+   - সম্পর্কিত নিয়ম: ত্/দ্ + চ/ছ → চ্চ/চ্ছ (উৎ + চারণ = উচ্চারণ), ত্/দ্ + জ → জ্জ (সৎ + জন = সজ্জন)।
 
    </blockquote>
    </details>
@@ -5905,20 +5905,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: বাক্ + আড়ম্বর.** The final ক্ of "বাক্" becomes গ্ because a vowel (আ) follows it, so বাক্ + আড়ম্বর = বাগাড়ম্বর (showy, empty talk).
+   **সঠিক উত্তর: বাক্ + আড়ম্বর।** "বাক্"-এর শেষের ক্ বদলে হয়ে যায় গ্, কারণ এর পরে একটি স্বরধ্বনি (আ) আছে; তাই বাক্ + আড়ম্বর = বাগাড়ম্বর (অসার, জাঁকালো কথা)।
 
-   This is a *ব্যঞ্জনসন্ধি* (consonant sandhi). The rule: when a vowel comes after a word that ends in ক্, চ্, ট্ or প্, those hard (unvoiced) sounds become their soft (voiced) partners — ক্ → গ্, চ্ → জ্, ট্ → ড্, প্ → ব্. A vowel is a voiced sound, so it makes the consonant before it voiced too. Here ক্ → গ্, and গ্ + আ = গা, giving বাগাড়ম্বর. "বাক্" means speech and "আড়ম্বর" means show or pomp.
+   এটি একটি *ব্যঞ্জনসন্ধি*। নিয়মটি হলো: ক্, চ্, ট্ বা প্ দিয়ে শেষ হওয়া শব্দের পরে স্বরধ্বনি এলে এই কঠিন (অঘোষ) ধ্বনিগুলো বদলে হয়ে যায় তাদের নরম (ঘোষ) সঙ্গী — ক্ → গ্, চ্ → জ্, ট্ → ড্, প্ → ব্। স্বরধ্বনি নিজেই ঘোষ ধ্বনি, তাই এটি আগের ব্যঞ্জনটিকেও ঘোষ করে তোলে। এখানে ক্ → গ্, আর গ্ + আ = গা, ফলে হয় বাগাড়ম্বর। "বাক্" মানে বাক্য আর "আড়ম্বর" মানে জাঁকজমক।
 
-   The question has no options; the answer above is the standard textbook split.
+   প্রশ্নে কোনো অপশন নেই; উপরের উত্তরটিই পাঠ্যবইয়ের প্রমিত সন্ধিবিচ্ছেদ।
 
-   **Remember for the exam** — ক্/চ্/ট্/প্ + vowel → গ্/জ্/ড্/ব্:
+   **পরীক্ষার জন্য মনে রাখুন** — ক্/চ্/ট্/প্ + স্বরধ্বনি → গ্/জ্/ড্/ব্:
    - বাক্ + আড়ম্বর = বাগাড়ম্বর
    - দিক্ + অন্ত = দিগন্ত
    - বাক্ + ঈশ = বাগীশ
    - ণিচ্ + অন্ত = ণিজন্ত
    - ষট্ + আনন = ষড়ানন
    - সুপ্ + অন্ত = সুবন্ত
-   - Similar rule with voiced consonants: বাক্ + দান = বাগ্দান, দিক্ + গজ = দিগ্গজ.
+   - ঘোষ ব্যঞ্জনের ক্ষেত্রেও অনুরূপ নিয়ম: বাক্ + দান = বাগ্দান, দিক্ + গজ = দিগ্গজ।
 
    </blockquote>
    </details>
@@ -5930,15 +5930,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: জন + এক.** The hidden অ at the end of "জন" meets the এ of "এক", and অ + এ become ঐ, so জন + এক = জনৈক (a certain person).
+   **সঠিক উত্তর: জন + এক।** "জন"-এর শেষের অন্তর্নিহিত অ মিলিত হয়েছে "এক"-এর এ-র সঙ্গে, আর অ + এ মিলে হয়েছে ঐ, তাই জন + এক = জনৈক (কোনো একজন ব্যক্তি)।
 
-   This is a *স্বরসন্ধি* (vowel sandhi), the kind where the last vowel of one word joins the first vowel of the next. The rule is: অ or আ followed by এ or ঐ gives ঐ, written as ৈ (ঐ-কার) on the consonant before. So ন + অ + এ → নৈ, giving জনৈক. Grammar books call this type *বৃদ্ধি* sandhi, because the vowel "grows" to its strongest form (ঐ or ঔ).
+   এটি একটি *স্বরসন্ধি*, অর্থাৎ যে সন্ধিতে এক শব্দের শেষ স্বরধ্বনি পরবর্তী শব্দের প্রথম স্বরধ্বনির সঙ্গে মিলিত হয়। নিয়মটি হলো: অ বা আ-র পরে এ বা ঐ এলে হয় ঐ, যা আগের ব্যঞ্জনের সঙ্গে ৈ (ঐ-কার) রূপে বসে। সুতরাং ন + অ + এ → নৈ, ফলে হয় জনৈক। ব্যাকরণ বইয়ে এই ধরনকে বলা হয় *বৃদ্ধি* সন্ধি, কারণ এতে স্বরধ্বনি "বৃদ্ধি" পেয়ে তার প্রবলতম রূপে (ঐ বা ঔ) পৌঁছায়।
 
-   The question has no options; the answer above is the standard split.
+   প্রশ্নে কোনো অপশন নেই; উপরের উত্তরটিই প্রমিত সন্ধিবিচ্ছেদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rule | Example |
+   | নিয়ম | উদাহরণ |
    |---|---|
    | অ/আ + এ/ঐ = ঐ | জন + এক = জনৈক, মহা + ঐশ্বর্য = মহৈশ্বর্য, সদা + এব = সদৈব |
    | অ/আ + ও/ঔ = ঔ | বন + ওষধি = বনৌষধি, মহা + ঔষধ = মহৌষধ |
@@ -5961,15 +5961,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) বহ্নি + উৎসব** (option গ is printed the same way). The ই at the end of "বহ্নি" (fire) meets the উ of "উৎসব", and ই turns into য-ফলা, giving বহ্ন্যুৎসব (fire festival).
+   **সঠিক উত্তর: (ঘ) বহ্নি + উৎসব** ((গ) অপশনটিও একইভাবে ছাপা হয়েছে)। "বহ্নি" (আগুন)-র শেষের ই মিলিত হয়েছে "উৎসব"-এর উ-র সঙ্গে, আর ই বদলে হয়েছে য-ফলা, ফলে দাঁড়িয়েছে বহ্ন্যুৎসব (অগ্নি-উৎসব)।
 
-   This is a *স্বরসন্ধি* (vowel sandhi). The rule: when ই or ঈ is followed by a *different* vowel, the ই/ঈ changes to য-ফলা (্য), and the next vowel attaches after it. Grammar books sometimes call this *যণ্ সন্ধি*, because ই becomes "য" (and উ becomes "ব"). Here: ন্ + ই + উ → ন্ + য + উ → ন্যু. So বহ্নি + উৎসব = বহ্ন্যুৎসব.
+   এটি একটি *স্বরসন্ধি*। নিয়মটি হলো: ই বা ঈ-র পরে *ভিন্ন* কোনো স্বরধ্বনি এলে ই/ঈ বদলে হয় য-ফলা (্য), আর পরের স্বরধ্বনিটি তার সঙ্গে যুক্ত হয়। ব্যাকরণ বইয়ে একে কখনো *যণ্ সন্ধি* বলা হয়, কারণ এতে ই হয়ে যায় "য" (আর উ হয়ে যায় "ব")। এখানে: ন্ + ই + উ → ন্ + য + উ → ন্যু। সুতরাং বহ্নি + উৎসব = বহ্ন্যুৎসব।
 
-   Why the other options are wrong:
-   - **(ক) বহ্ন্য + উৎসব** and **(খ) বহ্ন্যু + উৎসব** — "বহ্ন্য" and "বহ্ন্যু" are not real words; the first part must be the real word বহ্নি.
-   - Options (গ) and (ঘ) are identical, so both are correct as printed; the official key marks (ঘ).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) বহ্ন্য + উৎসব** ও **(খ) বহ্ন্যু + উৎসব** — "বহ্ন্য" ও "বহ্ন্যু" প্রকৃত কোনো শব্দ নয়; পূর্বাংশটি হতে হবে প্রকৃত শব্দ বহ্নি।
+   - (গ) ও (ঘ) অপশন দুটি হুবহু একই, তাই ছাপা অবস্থায় দুটিই শুদ্ধ; সরকারি উত্তরপত্রে চিহ্নিত আছে (ঘ)।
 
-   **Remember for the exam** — ই/ঈ + other vowel → য-ফলা; উ/ঊ + other vowel → ব-ফলা:
+   **পরীক্ষার জন্য মনে রাখুন** — ই/ঈ + ভিন্ন স্বরধ্বনি → য-ফলা; উ/ঊ + ভিন্ন স্বরধ্বনি → ব-ফলা:
    - ইতি + আদি = ইত্যাদি
    - অতি + অন্ত = অত্যন্ত
    - প্রতি + উপকার = প্রত্যুপকার
@@ -5993,22 +5993,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সু + আগত.** The উ of "সু" (good, well) meets the আ of "আগত" (arrived), and উ turns into ব-ফলা, giving স্বাগত (welcome).
+   **সঠিক উত্তর: (ক) সু + আগত।** "সু" (ভালো, শুভ)-র উ মিলিত হয়েছে "আগত" (এসেছে এমন)-র আ-র সঙ্গে, আর উ বদলে হয়েছে ব-ফলা, ফলে দাঁড়িয়েছে স্বাগত (welcome)।
 
-   This is a *স্বরসন্ধি* (vowel sandhi). The rule: when উ or ঊ is followed by a *different* vowel, the উ/ঊ changes to ব-ফলা (্ব), and the next vowel joins after it. Here: স্ + উ + আ → স্ + ব + আ → স্বা. So সু + আগত = স্বাগত. The meaning also fits: "well-arrived", that is, "welcome".
+   এটি একটি *স্বরসন্ধি*। নিয়মটি হলো: উ বা ঊ-র পরে *ভিন্ন* কোনো স্বরধ্বনি এলে উ/ঊ বদলে হয় ব-ফলা (্ব), আর পরের স্বরধ্বনিটি তার সঙ্গে যুক্ত হয়। এখানে: স্ + উ + আ → স্ + ব + আ → স্বা। সুতরাং সু + আগত = স্বাগত। অর্থের দিক থেকেও এটি মেলে: "শুভভাবে আগত", অর্থাৎ "স্বাগতম"।
 
-   Why the other options are wrong:
-   - **(খ) স্ব + আগত** — স্ব + আ would give "স্বাগত" in spelling, but "স্ব" means "own/self", which gives the wrong meaning. Exams treat this as the trap option.
-   - **(গ) সা + আগত** — would give "সাগত".
-   - **(ঘ) স্ব্ + আগত** — "স্ব্" (with hasant) is not a word.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) স্ব + আগত** — স্ব + আ করলে বানানে "স্বাগত" দাঁড়ায় বটে, কিন্তু "স্ব" মানে "নিজ", যাতে অর্থ ভুল হয়ে যায়। পরীক্ষায় এটিকেই ফাঁদ হিসেবে ধরা হয়।
+   - **(গ) সা + আগত** — এতে দাঁড়াত "সাগত"।
+   - **(ঘ) স্ব্ + আগত** — "স্ব্" (হসন্তসহ) কোনো শব্দই নয়।
 
-   **Remember for the exam** — উ/ঊ + other vowel → ব-ফলা:
+   **পরীক্ষার জন্য মনে রাখুন** — উ/ঊ + ভিন্ন স্বরধ্বনি → ব-ফলা:
    - সু + আগত = স্বাগত
    - অনু + অয় = অন্বয়
    - অনু + এষণ = অন্বেষণ
    - তনু + অঙ্গী = তন্বঙ্গী
    - পশু + অধম = পশ্বধম
-   - Partner rule: ই/ঈ + other vowel → য-ফলা (ইতি + আদি = ইত্যাদি).
+   - সঙ্গী নিয়ম: ই/ঈ + ভিন্ন স্বরধ্বনি → য-ফলা (ইতি + আদি = ইত্যাদি)।
 
    </blockquote>
    </details>
@@ -6020,20 +6020,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: অহঃ + অহ.** The বিসর্গ (ঃ) at the end of "অহঃ" (day) changes to র when a vowel follows, so অহঃ + অহ = অহরহ (day after day, always).
+   **সঠিক উত্তর: অহঃ + অহ।** "অহঃ" (দিন)-এর শেষের বিসর্গ (ঃ) পরে স্বরধ্বনি থাকায় বদলে হয় র, তাই অহঃ + অহ = অহরহ (দিনের পর দিন, সর্বদা)।
 
-   This is a *বিসর্গসন্ধি* (visarga sandhi) — the kind where a বিসর্গ (ঃ) meets a vowel or consonant and changes. Some Sanskrit words end in a বিসর্গ that comes from an original র্ (called *র-জাত বিসর্গ*). অহঃ is one of them. When such a বিসর্গ is followed by a vowel or a voiced consonant, it returns to র. Here: অহঃ + অ → অহর, then অহর + হ = অহরহ.
+   এটি একটি *বিসর্গসন্ধি* — অর্থাৎ যে সন্ধিতে বিসর্গ (ঃ) কোনো স্বর বা ব্যঞ্জনের সঙ্গে মিলিত হয়ে বদলে যায়। কিছু সংস্কৃত শব্দের শেষে এমন বিসর্গ থাকে, যা এসেছে মূল র্ থেকে (একে বলে *র-জাত বিসর্গ*)। অহঃ তার একটি। এমন বিসর্গের পরে স্বরধ্বনি বা ঘোষ ব্যঞ্জন এলে তা আবার র-তেই ফিরে যায়। এখানে: অহঃ + অ → অহর, তারপর অহর + হ = অহরহ।
 
-   The question has no options; the answer above is the standard textbook split.
+   প্রশ্নে কোনো অপশন নেই; উপরের উত্তরটিই পাঠ্যবইয়ের প্রমিত সন্ধিবিচ্ছেদ।
 
-   **Remember for the exam** — বিসর্গ → র:
+   **পরীক্ষার জন্য মনে রাখুন** — বিসর্গ → র:
    - অহঃ + অহ = অহরহ
    - পুনঃ + আয় = পুনরায়
    - অন্তঃ + গত = অন্তর্গত
    - নিঃ + আকার = নিরাকার
    - দুঃ + যোগ = দুর্যোগ
-   - Compare বিসর্গ → ও: মনঃ + যোগ = মনোযোগ, তপঃ + বন = তপোবন.
-   - A common trap: "অহঃ + রহ" is **wrong**; the second part is অহ.
+   - তুলনা করুন বিসর্গ → ও: মনঃ + যোগ = মনোযোগ, তপঃ + বন = তপোবন।
+   - একটি প্রচলিত ফাঁদ: "অহঃ + রহ" লেখা **ভুল**; দ্বিতীয় অংশটি অহ।
 
    </blockquote>
    </details>
