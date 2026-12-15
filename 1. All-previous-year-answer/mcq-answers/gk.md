@@ -1826,19 +1826,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Service.** The service sector makes the largest contribution to Bangladesh's GDP, a little over 51%.
+   **সঠিক উত্তর: (ঘ) সেবা।** বাংলাদেশের জিডিপিতে সবচেয়ে বড় অবদান সেবা খাতের, ৫১ শতাংশের কিছু বেশি।
 
-   *GDP* (Gross Domestic Product) is the total value of all goods and services produced in a country in one year. Economists split it into three broad sectors: **agriculture** (crops, fisheries, livestock, forestry), **industry** (manufacturing, construction, power, mining) and **services** (trade, transport, banking, education, health, public administration and so on). For FY2022-23 the shares were about **51.2% services, 37.6% industry and 11.2% agriculture**; FY24 figures were similar (services about 51%).
+   *জিডিপি* (গ্রস ডমেস্টিক প্রোডাক্ট) হলো এক বছরে কোনো দেশে উৎপাদিত সব পণ্য ও সেবার মোট মূল্য। অর্থনীতিবিদরা একে তিনটি বড় খাতে ভাগ করেন: **কৃষি** (শস্য, মৎস্য, প্রাণিসম্পদ, বনজ), **শিল্প** (উৎপাদন, নির্মাণ, বিদ্যুৎ, খনিজ) ও **সেবা** (ব্যবসা, পরিবহন, ব্যাংকিং, শিক্ষা, স্বাস্থ্য, জনপ্রশাসন ইত্যাদি)। ২০২২-২৩ অর্থবছরে অংশ ছিল প্রায় **সেবা ৫১.২%, শিল্প ৩৭.৬% ও কৃষি ১১.২%**; ২০২৩-২৪ অর্থবছরের হিসাবও কাছাকাছি (সেবা প্রায় ৫১%)।
 
-   Why the other options are wrong:
-   - **(ক) Agriculture**: smallest share now (about 11%), although it still employs the largest number of workers.
-   - **(খ) Industry**: second largest (about 37–38%) and growing.
-   - **(গ) Trade**: wholesale and retail trade is only one *part* of the service sector, not a separate main sector.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) কৃষি**: এখন সবচেয়ে ছোট অংশ (প্রায় ১১%), যদিও সবচেয়ে বেশি মানুষের কর্মসংস্থান এই খাতেই।
+   - **(খ) শিল্প**: দ্বিতীয় বৃহত্তম (প্রায় ৩৭–৩৮%) এবং ক্রমবর্ধমান।
+   - **(গ) ব্যবসা**: পাইকারি ও খুচরা ব্যবসা সেবা খাতেরই একটি *অংশ*, আলাদা কোনো প্রধান খাত নয়।
 
-   **Remember for the exam**
-   - Largest GDP share: **service**. Largest employment: **agriculture**.
-   - Within industry, **manufacturing** is the largest part; RMG leads exports.
-   - Source of these figures: **Bangladesh Economic Review** (Finance Division) and BBS.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জিডিপিতে সর্বোচ্চ অংশ: **সেবা**। কর্মসংস্থানে সর্বোচ্চ: **কৃষি**।
+   - শিল্পের ভেতরে **উৎপাদন (ম্যানুফ্যাকচারিং)** সবচেয়ে বড় অংশ; রপ্তানিতে শীর্ষে তৈরি পোশাক।
+   - এই তথ্যের উৎস: **বাংলাদেশ অর্থনৈতিক সমীক্ষা** (অর্থ বিভাগ) ও বিবিএস।
 
    </blockquote>
    </details>
@@ -1855,18 +1855,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 1974.** The Special Powers Act was made in 1974 (Act No. XIV of 1974), promulgated on 9 February 1974.
+   **সঠিক উত্তর: (খ) ১৯৭৪।** বিশেষ ক্ষমতা আইন প্রণীত হয় ১৯৭৪ সালে (১৯৭৪ সালের ১৪ নম্বর আইন), জারি হয় ৯ ফেব্রুয়ারি ১৯৭৪ তারিখে।
 
-   The **Special Powers Act, 1974** gives the government power to take "special measures" against so-called *prejudicial acts*: acts that may harm the security, sovereignty, public order or economic interest of the state. Its best-known part is **preventive detention**: the government can detain a person without trial to stop him from doing such an act. It also set up special tribunals for faster trials of serious crimes (for example smuggling, hoarding, counterfeiting) with heavy punishments. It replaced older laws such as the Security Act 1952 and the Public Safety Ordinance 1958. Human rights groups have often criticised it and called for its repeal.
+   **বিশেষ ক্ষমতা আইন, ১৯৭৪** সরকারকে তথাকথিত *রাষ্ট্রবিরোধী কার্যকলাপের* বিরুদ্ধে ‘বিশেষ ব্যবস্থা’ নেওয়ার ক্ষমতা দেয়; অর্থাৎ এমন কাজ, যা রাষ্ট্রের নিরাপত্তা, সার্বভৌমত্ব, জনশৃঙ্খলা বা অর্থনৈতিক স্বার্থের ক্ষতি করতে পারে। এর সবচেয়ে পরিচিত অংশ **নিবর্তনমূলক আটক**: এমন কাজ ঠেকাতে সরকার কাউকে বিচার ছাড়াই আটক রাখতে পারে। গুরুতর অপরাধের (যেমন চোরাচালান, মজুতদারি, জাল টাকা) দ্রুত বিচারের জন্য কঠোর শাস্তির বিধানসহ বিশেষ ট্রাইব্যুনালও এই আইনে গঠিত হয়। এটি নিরাপত্তা আইন ১৯৫২ ও জননিরাপত্তা অধ্যাদেশ ১৯৫৮-এর মতো পুরোনো আইনের স্থান নেয়। মানবাধিকার সংগঠনগুলো বারবার এর সমালোচনা করেছে এবং বাতিলের দাবি তুলেছে।
 
-   Why the other options are wrong:
-   - **(ক) 1979**, **(গ) 1975**, **(ঘ) 1977**: the Act was not passed in these years.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ১৯৭৯**, **(গ) ১৯৭৫**, **(ঘ) ১৯৭৭**: এসব বছরে আইনটি পাস হয়নি।
 
-   **Remember for the exam**
-   - Special Powers Act: **1974**, Act XIV.
-   - Preventive detention is allowed by **Article 33** of the Constitution (with safeguards).
-   - An **Advisory Board** reviews detentions under this Act.
-   - Other 1974 events: UN membership (17 September), Mujib–Indira Land Boundary Agreement (16 May).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিশেষ ক্ষমতা আইন: **১৯৭৪**, আইন নম্বর ১৪।
+   - নিবর্তনমূলক আটকের অনুমোদন দেয় সংবিধানের **৩৩ অনুচ্ছেদ** (রক্ষাকবচসহ)।
+   - এই আইনের অধীন আটক পুনর্বিবেচনা করে একটি **উপদেষ্টা পর্ষদ**।
+   - ১৯৭৪ সালের অন্যান্য ঘটনা: জাতিসংঘের সদস্যপদ (১৭ সেপ্টেম্বর), মুজিব–ইন্দিরা স্থলসীমান্ত চুক্তি (১৬ মে)।
 
    </blockquote>
    </details>
@@ -1883,26 +1883,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 4.** The national emblem of Bangladesh has four stars, two on each side of the jute leaves.
+   **সঠিক উত্তর: (গ) ৪।** বাংলাদেশের জাতীয় প্রতীকে চারটি তারা আছে, পাটপাতার দুই পাশে দুটি করে।
 
-   The *national emblem* is the official seal-like symbol of the state, described in **Article 4(3)** of the Constitution. Its parts are:
-   - In the middle: the national flower **Shapla** (water lily) floating on **water**.
-   - On both sides: an ear of **paddy** (rice).
-   - On top: three connected **jute leaves**.
-   - Beside the jute leaves: **two stars on each side**, so **four stars** in total.
+   *জাতীয় প্রতীক* হলো রাষ্ট্রের সরকারি সিলমোহরতুল্য চিহ্ন, যার বর্ণনা আছে সংবিধানের **৪(৩) অনুচ্ছেদে**। এর অংশগুলো:
+   - মাঝখানে: **পানির** ওপর ভাসমান জাতীয় ফুল **শাপলা**।
+   - দুই পাশে: **ধানের** শীষ।
+   - উপরে: পরস্পর যুক্ত তিনটি **পাটপাতা**।
+   - পাটপাতার পাশে: **দুই পাশে দুটি করে তারা**, অর্থাৎ মোট **চারটি তারা**।
 
-   Wikipedia says the four stars stand for the four founding principles of the 1972 Constitution: nationalism, socialism, democracy and secularism; Banglapedia describes them as the aims and ambitions of the nation.
+   উইকিপিডিয়া বলে, চারটি তারা ১৯৭২ সালের সংবিধানের চার মূলনীতির প্রতীক: জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা; বাংলাপিডিয়ায় এগুলোকে বর্ণনা করা হয়েছে জাতির লক্ষ্য ও আকাঙ্ক্ষার প্রতীক হিসেবে।
 
-   Why the other options are wrong:
-   - **(ক) 2** counts only one side.
-   - **(খ) 3** confuses the stars with the three jute leaves.
-   - **(ঘ) 5** is not on the emblem.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ২** কেবল এক পাশের হিসাব।
+   - **(খ) ৩** তারাগুলোর সঙ্গে তিনটি পাটপাতাকে গুলিয়ে ফেলা।
+   - **(ঘ) ৫** প্রতীকে নেই।
 
-   **Remember for the exam**
-   - National emblem: Shapla, water, paddy, 3 jute leaves, 4 stars.
-   - Designed by artists **Kamrul Hassan** (with team) in 1972.
-   - National flower: Shapla. National fruit: Jackfruit. National tree: Mango.
-   - Flag ratio: 10:6; the red circle's radius is one-fifth of the length.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জাতীয় প্রতীক: শাপলা, পানি, ধানের শীষ, ৩টি পাটপাতা, ৪টি তারা।
+   - ১৯৭২ সালে নকশা করেন শিল্পী **কামরুল হাসান** (দলসহ)।
+   - জাতীয় ফুল: শাপলা। জাতীয় ফল: কাঁঠাল। জাতীয় গাছ: আম।
+   - পতাকার অনুপাত: ১০:৬; লাল বৃত্তের ব্যাসার্ধ দৈর্ঘ্যের এক-পঞ্চমাংশ।
 
    </blockquote>
    </details>
@@ -1919,26 +1919,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Ishwardi.** The Bangladesh Sugarcane (now Sugarcrop) Research Institute is at Ishwardi, Pabna.
+   **সঠিক উত্তর: (ক) ঈশ্বরদী।** বাংলাদেশ আখ (বর্তমানে চিনি ফসল) গবেষণা ইনস্টিটিউট পাবনার ঈশ্বরদীতে অবস্থিত।
 
-   This institute studies sugarcane and other sugar crops (like sugar beet, palm and date palm) and develops new high-yield varieties. Its research station was set up at **Ishwardi, Pabna in 1951**. It became an autonomous institute by an Act in **1996**. In 2015 its name changed from "Sugarcane" to **"Sugarcrop" Research Institute (BSRI)**, and a new Act was passed in 2019.
+   এই প্রতিষ্ঠানটি আখ ও অন্যান্য চিনি ফসল (যেমন সুগারবিট, তাল ও খেজুর) নিয়ে গবেষণা করে এবং নতুন উচ্চফলনশীল জাত উদ্ভাবন করে। এর গবেষণা কেন্দ্র প্রতিষ্ঠিত হয় **১৯৫১ সালে পাবনার ঈশ্বরদীতে**। **১৯৯৬ সালে** একটি আইনের মাধ্যমে এটি স্বায়ত্তশাসিত ইনস্টিটিউটে পরিণত হয়। ২০১৫ সালে ‘আখ’ থেকে নাম বদলে হয় **‘চিনি ফসল’ গবেষণা ইনস্টিটিউট (বিএসআরআই)**, আর ২০১৯ সালে নতুন একটি আইন পাস হয়।
 
-   Why the other options are wrong:
-   - **(খ) Dinajpur**: home of the Wheat and Maize Research Institute (Nashipur).
-   - **(গ) Pakshi**: in Ishwardi upazila too, but famous for the Hardinge Bridge and the Paper Mill; not the research institute.
-   - **(ঘ) Gopalganj**: not the location.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) দিনাজপুর**: সেখানে গম ও ভুট্টা গবেষণা ইনস্টিটিউট (নশিপুর)।
+   - **(গ) পাকশী**: এটিও ঈশ্বরদী উপজেলায়, তবে বিখ্যাত হার্ডিঞ্জ ব্রিজ ও পেপার মিলের জন্য; গবেষণা ইনস্টিটিউটের জন্য নয়।
+   - **(ঘ) গোপালগঞ্জ**: এটি অবস্থান নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Institute | Location |
+   | ইনস্টিটিউট | অবস্থান |
    |---|---|
-   | Rice Research Institute (BRRI) | Gazipur |
-   | Jute Research Institute (BJRI) | Dhaka (Manik Mia Avenue) |
-   | Tea Research Institute (BTRI) | Srimangal, Moulvibazar |
-   | Sugarcrop Research Institute (BSRI) | Ishwardi, Pabna |
-   | Wheat and Maize Research Institute | Dinajpur |
-   | Fisheries Research Institute (BFRI) | Mymensingh |
-   | Agricultural Research Institute (BARI) | Gazipur |
+   | ধান গবেষণা ইনস্টিটিউট (ব্রি) | গাজীপুর |
+   | পাট গবেষণা ইনস্টিটিউট (বিজেআরআই) | ঢাকা (মানিক মিয়া অ্যাভিনিউ) |
+   | চা গবেষণা ইনস্টিটিউট (বিটিআরআই) | শ্রীমঙ্গল, মৌলভীবাজার |
+   | চিনি ফসল গবেষণা ইনস্টিটিউট (বিএসআরআই) | ঈশ্বরদী, পাবনা |
+   | গম ও ভুট্টা গবেষণা ইনস্টিটিউট | দিনাজপুর |
+   | মৎস্য গবেষণা ইনস্টিটিউট (বিএফআরআই) | ময়মনসিংহ |
+   | কৃষি গবেষণা ইনস্টিটিউট (বারি) | গাজীপুর |
 
    </blockquote>
    </details>
@@ -1955,17 +1955,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Habiganj.** The largest village in Bangladesh, **Baniachong**, is in Habiganj district.
+   **সঠিক উত্তর: (ঘ) হবিগঞ্জ।** বাংলাদেশের বৃহত্তম গ্রাম **বানিয়াচং** হবিগঞ্জ জেলায় অবস্থিত।
 
-   Baniachong lies about 60 km south-west of Sylhet in the haor (wetland) area. Banglapedia says it is regarded as the largest village in Asia, and many people even call it the largest village in the world. It is so big that it is split among **four union parishads**, and about one lakh (100,000) people live in it. The upazila that contains it is also called Baniachong.
+   বানিয়াচং সিলেট থেকে প্রায় ৬০ কিলোমিটার দক্ষিণ-পশ্চিমে হাওর অঞ্চলে। বাংলাপিডিয়া বলছে, একে এশিয়ার বৃহত্তম গ্রাম ধরা হয়, আর অনেকে তো একে পৃথিবীর বৃহত্তম গ্রামই বলেন। গ্রামটি এত বড় যে এটি **চারটি ইউনিয়ন পরিষদে** ভাগ করা, আর এখানে প্রায় এক লাখ মানুষের বাস। যে উপজেলার ভেতরে এটি পড়েছে তার নামও বানিয়াচং।
 
-   Why the other options are wrong:
-   - **(ক) Noakhali**, **(খ) Kushtia** and **(গ) Chandpur** do not have the largest village.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) নোয়াখালী**, **(খ) কুষ্টিয়া** ও **(গ) চাঁদপুর**— এগুলোতে বৃহত্তম গ্রাম নেই।
 
-   **Remember for the exam**
-   - Largest village: **Baniachong, Habiganj**.
-   - Habiganj also has **Bibiyana gas field** and **Satchari National Park**; Rema-Kalenga wildlife sanctuary is also in Habiganj.
-   - Largest haor: **Hakaluki** (Moulvibazar–Sylhet). Tanguar haor is in Sunamganj.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বৃহত্তম গ্রাম: **বানিয়াচং, হবিগঞ্জ**।
+   - হবিগঞ্জে আরও আছে **বিবিয়ানা গ্যাসক্ষেত্র** ও **সাতছড়ি জাতীয় উদ্যান**; রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্যও হবিগঞ্জে।
+   - বৃহত্তম হাওর: **হাকালুকি** (মৌলভীবাজার–সিলেট)। টাঙ্গুয়ার হাওর সুনামগঞ্জে।
 
    </blockquote>
    </details>
@@ -1982,21 +1982,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 20 January.** Shaheed Asad Day is observed on 20 January, the day student leader Asaduzzaman was shot dead in 1969.
+   **সঠিক উত্তর: (খ) ২০ জানুয়ারি।** শহীদ আসাদ দিবস পালিত হয় ২০ জানুয়ারি, কারণ ১৯৬৯ সালের এই দিনে ছাত্রনেতা আসাদুজ্জামান গুলিতে নিহত হন।
 
-   **Amanullah Mohammad Asaduzzaman** was a final-year MA student of History at Dhaka University. On **20 January 1969** police fired on a student procession demanding the **11-point programme** of the Students Action Committee. Asad was killed near Dhaka Medical College. His death made the **1969 Mass Upsurge** (Gana Abhyutthan) against Ayub Khan much stronger. Ayub Gate in Dhaka was renamed **Asad Gate** in his honour.
+   **আমানুল্লাহ মোহাম্মদ আসাদুজ্জামান** ছিলেন ঢাকা বিশ্ববিদ্যালয়ের ইতিহাস বিভাগের শেষ বর্ষের এমএ শিক্ষার্থী। **১৯৬৯ সালের ২০ জানুয়ারি** ছাত্র সংগ্রাম পরিষদের **১১ দফা কর্মসূচির** দাবিতে বের হওয়া ছাত্র মিছিলে পুলিশ গুলি চালায়। ঢাকা মেডিকেল কলেজের কাছে আসাদ নিহত হন। তাঁর মৃত্যু আইয়ুব খানের বিরুদ্ধে **১৯৬৯ সালের গণঅভ্যুত্থানকে** আরও বেগবান করে। তাঁর সম্মানে ঢাকার আইয়ুব গেটের নাম বদলে রাখা হয় **আসাদ গেট**।
 
-   Why the other options are wrong:
-   - **(ক) 19 January**: no link.
-   - **(গ) 25 January**: no link; the mass upsurge day is 24 January.
-   - **(ঘ) 30 January**: no link.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ১৯ জানুয়ারি**: কোনো সম্পর্ক নেই।
+   - **(গ) ২৫ জানুয়ারি**: সম্পর্ক নেই; গণঅভ্যুত্থান দিবস ২৪ জানুয়ারি।
+   - **(ঘ) ৩০ জানুয়ারি**: সম্পর্ক নেই।
 
-   **Remember for the exam**
-   - 20 January: Shaheed Asad Day.
-   - 24 January: **Mass Upsurge Day** (student Matiur Rahman Mallik was killed).
-   - 18 February 1969: Dr. **Shamsuzzoha** (Rajshahi University) killed.
-   - 15 February 1969: Sergeant **Zahurul Haque** killed in custody.
-   - The upsurge led to Ayub Khan's fall (25 March 1969) and the withdrawal of the Agartala Conspiracy Case.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ২০ জানুয়ারি: শহীদ আসাদ দিবস।
+   - ২৪ জানুয়ারি: **গণঅভ্যুত্থান দিবস** (ছাত্র মতিউর রহমান মল্লিক নিহত হন)।
+   - ১৮ ফেব্রুয়ারি ১৯৬৯: ড. **শামসুজ্জোহা** (রাজশাহী বিশ্ববিদ্যালয়) নিহত।
+   - ১৫ ফেব্রুয়ারি ১৯৬৯: সার্জেন্ট **জহুরুল হক** হেফাজতে নিহত।
+   - এই গণঅভ্যুত্থানেই আইয়ুব খানের পতন (২৫ মার্চ ১৯৬৯) এবং আগরতলা ষড়যন্ত্র মামলা প্রত্যাহার ঘটে।
 
    </blockquote>
    </details>
