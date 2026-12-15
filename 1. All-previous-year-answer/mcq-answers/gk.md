@@ -9478,25 +9478,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sri Lankan rupee.** The currency of Sri Lanka is the **Sri Lankan rupee** (ISO code **LKR**). It is issued by the **Central Bank of Sri Lanka** and is divided into 100 cents.
+   **সঠিক উত্তর: (b) শ্রীলঙ্কান রুপি।** শ্রীলঙ্কার মুদ্রা **শ্রীলঙ্কান রুপি** (আইএসও কোড **LKR**)। এটি ইস্যু করে **সেন্ট্রাল ব্যাংক অব শ্রীলঙ্কা**, আর এক রুপি সমান ১০০ সেন্ট।
 
-   Many countries in South Asia call their money "rupee", so the full name with the country is the most exact answer. Option (c) "Rupee" is not completely wrong, but it is too general, because it could also mean the Indian, Pakistani, Nepalese or Mauritian rupee. So (b) is the best choice.
+   দক্ষিণ এশিয়ার অনেক দেশই নিজেদের মুদ্রাকে “রুপি” বলে, তাই দেশের নামসহ পূর্ণ নামটিই সবচেয়ে নির্ভুল উত্তর। (c) “রুপি” অপশনটি পুরোপুরি ভুল নয়, তবে এটি খুব সাধারণ, কারণ এতে ভারতীয়, পাকিস্তানি, নেপালি বা মরিশাসের রুপিও বোঝাতে পারে। তাই (b)-ই সবচেয়ে ভালো উত্তর।
 
-   Why the other options are wrong:
-   - **(a) Rufiyaa** is the currency of the **Maldives** (code MVR).
-   - **(c) Rupee** is too general (see above).
-   - **(d) Dollar** is used by countries such as the USA, Canada and Australia, not Sri Lanka.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) রুফিয়া** হলো **মালদ্বীপের** মুদ্রা (কোড MVR)।
+   - **(c) রুপি** অতিরিক্ত সাধারণ (উপরে দেখুন)।
+   - **(d) ডলার** ব্যবহার করে যুক্তরাষ্ট্র, কানাডা ও অস্ট্রেলিয়ার মতো দেশ, শ্রীলঙ্কা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | Currency |
+   | দেশ | মুদ্রা |
    |---|---|
-   | Sri Lanka | Sri Lankan rupee (LKR) |
-   | Maldives | Rufiyaa (MVR) |
-   | India | Indian rupee |
-   | Pakistan | Pakistani rupee |
-   | Nepal | Nepalese rupee |
-   | Bangladesh | Taka |
+   | শ্রীলঙ্কা | শ্রীলঙ্কান রুপি (LKR) |
+   | মালদ্বীপ | রুফিয়া (MVR) |
+   | ভারত | ভারতীয় রুপি |
+   | পাকিস্তান | পাকিস্তানি রুপি |
+   | নেপাল | নেপালি রুপি |
+   | বাংলাদেশ | টাকা |
 
    </blockquote>
    </details>
@@ -9513,23 +9513,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Elon Musk.** Elon Musk is the CEO of Tesla. He was CEO at the time of this exam (February 2023), and he still is in recent news reports.
+   **সঠিক উত্তর: (b) ইলন মাস্ক।** ইলন মাস্ক টেসলার সিইও। এই পরীক্ষার সময়ও (ফেব্রুয়ারি ২০২৩) তিনিই সিইও ছিলেন, আর সাম্প্রতিক সংবাদ প্রতিবেদন অনুযায়ী এখনো তিনিই আছেন।
 
-   A **CEO** (Chief Executive Officer) is the highest-ranking manager of a company; the CEO makes the big decisions and runs the company day to day. **Tesla** is an American company best known for electric cars, batteries and solar products. Musk was an early investor in Tesla and became its CEO in 2008. He also founded and leads **SpaceX**, the rocket company.
+   **সিইও** (চিফ এক্সিকিউটিভ অফিসার) হলেন কোনো কোম্পানির সর্বোচ্চ পদের ব্যবস্থাপক; তিনিই বড় সিদ্ধান্তগুলো নেন ও দৈনন্দিন কোম্পানি পরিচালনা করেন। **টেসলা** একটি মার্কিন কোম্পানি, যা বৈদ্যুতিক গাড়ি, ব্যাটারি ও সৌর পণ্যের জন্য সবচেয়ে পরিচিত। মাস্ক টেসলার শুরুর দিকের একজন বিনিয়োগকারী ছিলেন এবং ২০০৮ সালে এর সিইও হন। তিনি রকেট কোম্পানি **স্পেসএক্স**-ও প্রতিষ্ঠা করেছেন ও পরিচালনা করেন।
 
-   Why the other options are wrong:
-   - **(a) Tim Cook** is the CEO of **Apple**.
-   - **(c) Sundar Pichai** is the CEO of **Google** and its parent company **Alphabet**.
-   - **(d) Mark Zuckerberg** is the CEO of **Meta** (Facebook).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) টিম কুক** **অ্যাপলের** সিইও।
+   - **(c) সুন্দর পিচাই** **গুগল** ও এর মূল কোম্পানি **অ্যালফাবেটের** সিইও।
+   - **(d) মার্ক জাকারবার্গ** **মেটার** (ফেসবুক) সিইও।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Company | CEO (at the exam date) |
+   | কোম্পানি | সিইও (পরীক্ষার তারিখে) |
    |---|---|
-   | Tesla, SpaceX | Elon Musk |
-   | Apple | Tim Cook |
-   | Google / Alphabet | Sundar Pichai |
-   | Meta (Facebook) | Mark Zuckerberg |
+   | টেসলা, স্পেসএক্স | ইলন মাস্ক |
+   | অ্যাপল | টিম কুক |
+   | গুগল / অ্যালফাবেট | সুন্দর পিচাই |
+   | মেটা (ফেসবুক) | মার্ক জাকারবার্গ |
 
    </blockquote>
    </details>
@@ -9546,27 +9546,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) SPACE.** "SPACE" is not the name of any space agency. The other three are real government space agencies.
+   **সঠিক উত্তর: (b) স্পেস (SPACE)।** “SPACE” কোনো মহাকাশ সংস্থার নাম নয়। বাকি তিনটিই প্রকৃত সরকারি মহাকাশ সংস্থা।
 
-   A **space agency** is a government organization that runs a country's space programme: launching satellites, sending probes and training astronauts.
-   - **JAXA** — Japan Aerospace Exploration Agency (Japan), formed in 2003.
-   - **CSA** — Canadian Space Agency (Canada), formed in 1989.
-   - **Roscosmos** — the State Space Corporation of **Russia**, formed in 1992.
+   **মহাকাশ সংস্থা** হলো সরকারি প্রতিষ্ঠান, যা কোনো দেশের মহাকাশ কর্মসূচি চালায়: উপগ্রহ উৎক্ষেপণ, অনুসন্ধানযান পাঠানো ও নভোচারীদের প্রশিক্ষণ।
+   - **জাক্সা (JAXA)** — জাপান অ্যারোস্পেস এক্সপ্লোরেশন এজেন্সি (জাপান), গঠিত ২০০৩ সালে।
+   - **সিএসএ (CSA)** — কানাডিয়ান স্পেস এজেন্সি (কানাডা), গঠিত ১৯৮৯ সালে।
+   - **রসকসমস** — **রাশিয়ার** রাষ্ট্রীয় মহাকাশ করপোরেশন, গঠিত ১৯৯২ সালে।
 
-   Why the other options are wrong:
-   - **(a) JAXA**, **(c) CSA** and **(d) Roscosmos** are all real space agencies, so they cannot be the answer to "which is not a space agency".
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) জাক্সা**, **(c) সিএসএ** ও **(d) রসকসমস**— সবই প্রকৃত মহাকাশ সংস্থা, তাই “কোনটি মহাকাশ সংস্থা নয়” প্রশ্নের উত্তর এগুলো হতে পারে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Agency | Country |
+   | সংস্থা | দেশ |
    |---|---|
-   | NASA | USA |
-   | Roscosmos | Russia |
-   | JAXA | Japan |
-   | CSA | Canada |
-   | ISRO | India |
-   | ESA | Europe (many countries together) |
-   | CNSA | China |
+   | নাসা | যুক্তরাষ্ট্র |
+   | রসকসমস | রাশিয়া |
+   | জাক্সা | জাপান |
+   | সিএসএ | কানাডা |
+   | ইসরো | ভারত |
+   | ইএসএ | ইউরোপ (অনেক দেশ একসঙ্গে) |
+   | সিএনএসএ | চীন |
 
    </blockquote>
    </details>
@@ -9583,24 +9583,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Paris.** The 2024 Summer Olympic Games were held in **Paris, France**, from **26 July to 11 August 2024**.
+   **সঠিক উত্তর: (a) প্যারিস।** ২০২৪ সালের গ্রীষ্মকালীন অলিম্পিক গেমস অনুষ্ঠিত হয় **ফ্রান্সের প্যারিসে**, **২০২৪ সালের ২৬ জুলাই থেকে ১১ আগস্ট** পর্যন্ত।
 
-   The IOC (International Olympic Committee) chose Paris in 2017. Paris had hosted the Summer Olympics twice before, in 1900 and 1924, so 2024 was its third time — exactly 100 years after 1924. (At the time of this exam in February 2023, the Games were still in the future, but Paris was already the confirmed host.)
+   আইওসি (আন্তর্জাতিক অলিম্পিক কমিটি) ২০১৭ সালে প্যারিসকে বেছে নেয়। প্যারিস এর আগেও দুবার গ্রীষ্মকালীন অলিম্পিক আয়োজন করেছিল, ১৯০০ ও ১৯২৪ সালে; তাই ২০২৪ ছিল তৃতীয়বার— ১৯২৪ সালের ঠিক ১০০ বছর পর। (২০২৩ সালের ফেব্রুয়ারিতে এই পরীক্ষার সময় আসরটি তখনো ভবিষ্যতের, তবে প্যারিস আয়োজক হিসেবে আগেই নিশ্চিত হয়ে গিয়েছিল।)
 
-   Why the other options are wrong:
-   - **(b) Los Angeles** will host the **2028** Summer Olympics.
-   - **(c) Rio de Janeiro** hosted the **2016** Summer Olympics.
-   - **(d) Brisbane** will host the **2032** Summer Olympics.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) লস অ্যাঞ্জেলেস** আয়োজন করবে **২০২৮** সালের গ্রীষ্মকালীন অলিম্পিক।
+   - **(c) রিও ডি জেনিরো** আয়োজন করেছিল **২০১৬** সালের গ্রীষ্মকালীন অলিম্পিক।
+   - **(d) ব্রিসবেন** আয়োজন করবে **২০৩২** সালের গ্রীষ্মকালীন অলিম্পিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Year | Summer Olympics host |
+   | সাল | গ্রীষ্মকালীন অলিম্পিকের আয়োজক |
    |---|---|
-   | 2016 | Rio de Janeiro |
-   | 2020 (held in 2021) | Tokyo |
-   | 2024 | Paris |
-   | 2028 | Los Angeles |
-   | 2032 | Brisbane |
+   | ২০১৬ | রিও ডি জেনিরো |
+   | ২০২০ (অনুষ্ঠিত ২০২১ সালে) | টোকিও |
+   | ২০২৪ | প্যারিস |
+   | ২০২৮ | লস অ্যাঞ্জেলেস |
+   | ২০৩২ | ব্রিসবেন |
 
    </blockquote>
    </details>
@@ -9617,23 +9617,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Tahrir Square.** Tahrir Square in **Cairo** was the centre of the big Egyptian protests of **2011**, which forced President **Hosni Mubarak** to step down.
+   **সঠিক উত্তর: (b) তাহরির স্কয়ার।** **কায়রোর** তাহরির স্কয়ার ছিল **২০১১** সালের বিশাল মিসরীয় বিক্ষোভের কেন্দ্র, যার চাপে প্রেসিডেন্ট **হোসনি মুবারক** ক্ষমতা ছাড়তে বাধ্য হন।
 
-   *Tahrir* means "liberation" in Arabic, so the name means "Liberation Square". On 25 January 2011, tens of thousands of protesters occupied the square, and it stayed the heart of the uprising for 18 days. This was part of the **Arab Spring**, a wave of protests across the Arab world that began in Tunisia in late 2010. The square has also been used for many later political demonstrations.
+   আরবিতে *তাহরির* মানে “মুক্তি”, তাই নামটির অর্থ “মুক্তি চত্বর”। ২০১১ সালের ২৫ জানুয়ারি হাজার হাজার বিক্ষোভকারী চত্বরটি দখলে নেন, আর টানা ১৮ দিন এটিই ছিল অভ্যুত্থানের প্রাণকেন্দ্র। এটি ছিল **আরব বসন্তের** অংশ— ২০১০ সালের শেষে তিউনিসিয়ায় শুরু হওয়া আরব বিশ্বজুড়ে ছড়িয়ে পড়া বিক্ষোভের ঢেউ। পরবর্তী সময়েও বহু রাজনৈতিক বিক্ষোভে চত্বরটি ব্যবহৃত হয়েছে।
 
-   Why the other options are wrong:
-   - **(a) Azadi Square** is in **Tehran, Iran**. It was a key protest site in Iran's 1979 revolution.
-   - **(c) Taqdeer Square** is not the famous protest site of Egypt.
-   - **(d) Central Square** is a general name, not the Egyptian protest site.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) আজাদি স্কয়ার** **ইরানের তেহরানে**। ১৯৭৯ সালের ইরানি বিপ্লবে এটি ছিল গুরুত্বপূর্ণ বিক্ষোভস্থল।
+   - **(c) তাকদির স্কয়ার** মিসরের বিখ্যাত বিক্ষোভস্থল নয়।
+   - **(d) সেন্ট্রাল স্কয়ার** একটি সাধারণ নাম, মিসরের বিক্ষোভস্থল নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Square | City | Known for |
+   | চত্বর | শহর | যে কারণে পরিচিত |
    |---|---|---|
-   | Tahrir Square | Cairo, Egypt | 2011 Egyptian revolution |
-   | Azadi Square | Tehran, Iran | 1979 Iranian revolution protests |
-   | Tiananmen Square | Beijing, China | 1989 protests |
-   | Red Square | Moscow, Russia | Kremlin, parades |
+   | তাহরির স্কয়ার | কায়রো, মিসর | ২০১১ সালের মিসরীয় বিপ্লব |
+   | আজাদি স্কয়ার | তেহরান, ইরান | ১৯৭৯ সালের ইরানি বিপ্লবের বিক্ষোভ |
+   | তিয়েনআনমেন স্কয়ার | বেইজিং, চীন | ১৯৮৯ সালের বিক্ষোভ |
+   | রেড স্কয়ার | মস্কো, রাশিয়া | ক্রেমলিন, কুচকাওয়াজ |
 
    </blockquote>
    </details>
@@ -9645,18 +9645,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 7.8.** The great earthquake that hit Türkiye and Syria on **6 February 2023** had a magnitude of **7.8** ($M_w$ 7.8).
+   **সঠিক উত্তর: ৭.৮।** **২০২৩ সালের ৬ ফেব্রুয়ারি** তুর্কিয়ে ও সিরিয়ায় আঘাত হানা মহাভূমিকম্পের মাত্রা ছিল **৭.৮** ($M_w$ ৭.৮)।
 
-   The *magnitude* of an earthquake measures how much energy it releases. Today scientists use the **moment magnitude scale** ($M_w$), which replaced the older Richter scale for large earthquakes. Each step of 1 on the scale means about 32 times more energy.
+   ভূমিকম্পের *মাত্রা* মাপে এটি কত শক্তি নির্গত করেছে। এখন বিজ্ঞানীরা ব্যবহার করেন **মোমেন্ট ম্যাগনিচিউড স্কেল** ($M_w$), যা বড় ভূমিকম্পের ক্ষেত্রে পুরোনো রিখটার স্কেলের জায়গা নিয়েছে। এই স্কেলে ১ ধাপ বৃদ্ধি মানে প্রায় ৩২ গুণ বেশি শক্তি।
 
-   The main shock struck early in the morning near **Kahramanmaraş** in southern Türkiye, close to the Syrian border, at a shallow depth of about 10 km. Hours later a second very large shock (reported as about magnitude 7.5–7.7) hit the same region. Together they killed tens of thousands of people in Türkiye and Syria and destroyed whole towns.
+   মূল কম্পনটি আঘাত হানে ভোরে, দক্ষিণ তুর্কিয়ের **কাহরামানমারাশ**-এর কাছে, সিরীয় সীমান্তের অদূরে, প্রায় ১০ কিলোমিটার অগভীরে। কয়েক ঘণ্টা পর একই অঞ্চলে আরেকটি অতি শক্তিশালী কম্পন (প্রায় ৭.৫-৭.৭ মাত্রার বলে জানানো হয়) আঘাত হানে। দুটি মিলে তুর্কিয়ে ও সিরিয়ায় কয়েক হাজার মানুষের প্রাণ কাড়ে এবং গোটা শহর ধ্বংস করে দেয়।
 
-   **Remember for the exam**
-   - Date: **6 February 2023**.
-   - Magnitude of the main shock: **7.8**.
-   - Epicentre region: near **Kahramanmaraş / Gaziantep**, southern Türkiye.
-   - Instrument that records earthquakes: **seismograph**.
-   - The point on the surface right above where the quake starts: **epicentre**; the starting point underground: **focus (hypocentre)**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - তারিখ: **৬ ফেব্রুয়ারি ২০২৩**।
+   - মূল কম্পনের মাত্রা: **৭.৮**।
+   - উপকেন্দ্রের অঞ্চল: দক্ষিণ তুর্কিয়ের **কাহরামানমারাশ / গাজিয়ানতেপ**-এর কাছে।
+   - ভূমিকম্প রেকর্ড করার যন্ত্র: **সিসমোগ্রাফ**।
+   - ভূমিকম্প যেখানে শুরু হয়, তার ঠিক উপরের ভূপৃষ্ঠের বিন্দু: **উপকেন্দ্র**; ভূগর্ভের সূচনাবিন্দু: **কেন্দ্র (হাইপোসেন্টার)**।
 
    </blockquote>
    </details>
