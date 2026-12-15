@@ -15810,30 +15810,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. 2 × 10⁶ N.** Doubling the length means the extension equals the original length, so the strain is 1. Then $F = Y \times A \times \text{strain} = 2\times10^{11} \times 1\times10^{-5} \times 1 = 2\times10^{6}$ N.
+   **সঠিক উত্তর: A. ২ × ১০⁶ নিউটন।** দৈর্ঘ্য দ্বিগুণ করা মানে প্রসারণ মূল দৈর্ঘ্যের সমান, অর্থাৎ পীড়নবিকৃতি (strain) = ১। তখন $F = Y \times A \times \text{বিকৃতি} = 2\times10^{11} \times 1\times10^{-5} \times 1 = 2\times10^{6}$ নিউটন।
 
-   **Concept:** *Young's modulus* ($Y$) measures how stiff a material is when it is stretched. It is the ratio of stress to strain:
+   **ধারণা:** *ইয়ং-এর গুণাঙ্ক* ($Y$) দিয়ে মাপা হয় টান দিলে কোনো পদার্থ কতটা অনমনীয়। এটি পীড়ন ও বিকৃতির অনুপাত:
 
-   $Y = \dfrac{\text{stress}}{\text{strain}} = \dfrac{F/A}{\Delta L/L}$
+   $Y = \dfrac{\text{পীড়ন}}{\text{বিকৃতি}} = \dfrac{F/A}{\Delta L/L}$
 
-   - *Stress* = force per unit area ($F/A$).
-   - *Strain* = change in length divided by original length ($\Delta L / L$); it has no unit.
+   - *পীড়ন* = একক ক্ষেত্রফলে প্রযুক্ত বল ($F/A$)।
+   - *বিকৃতি* = দৈর্ঘ্যের পরিবর্তন ভাগ মূল দৈর্ঘ্য ($\Delta L / L$); এর কোনো একক নেই।
 
-   **Step by step:**
+   **ধাপে ধাপে:**
 
-   - Area: $0.1\ \text{cm}^2 = 0.1 \times 10^{-4}\ \text{m}^2 = 1 \times 10^{-5}\ \text{m}^2$ (because 1 cm² = 10⁻⁴ m²).
-   - Double the length: $\Delta L = L$, so strain $= L/L = 1$.
-   - Force: $F = Y \times A \times \text{strain} = 2\times10^{11} \times 10^{-5} \times 1 = 2\times10^{6}$ N.
+   - ক্ষেত্রফল: $0.1\ \text{সেমি}^2 = 0.1 \times 10^{-4}\ \text{মি}^2 = 1 \times 10^{-5}\ \text{মি}^2$ (কারণ ১ সেমি² = ১০⁻⁴ মি²)।
+   - দৈর্ঘ্য দ্বিগুণ: $\Delta L = L$, তাই বিকৃতি $= L/L = 1$।
+   - বল: $F = Y \times A \times \text{বিকৃতি} = 2\times10^{11} \times 10^{-5} \times 1 = 2\times10^{6}$ নিউটন।
 
-   This is a textbook idea only. A real steel wire would break long before its length doubled. The result shows a useful fact: Young's modulus equals the stress needed to double the length of a wire (if Hooke's law held all the way).
+   এটি কেবল পাঠ্যবইয়ের ধারণাগত হিসাব। বাস্তবে ইস্পাতের তার দৈর্ঘ্য দ্বিগুণ হওয়ার অনেক আগেই ছিঁড়ে যাবে। তবে ফলাফলটি একটি কাজের তথ্য দেখায়: ইয়ং-এর গুণাঙ্ক সেই পীড়নের সমান, যা কোনো তারের দৈর্ঘ্য দ্বিগুণ করতে লাগত (যদি হুকের সূত্র পুরো পথ ধরে খাটত)।
 
-   **Why the other options are wrong:** 2 × 10⁷, 2 × 10⁸ and 2 × 10⁹ N come from converting the area wrongly (for example, using 10⁻⁴ m² or 10⁻² m² instead of 10⁻⁵ m²).
+   **বাকি অপশনগুলো কেন ভুল:** ২ × ১০⁷, ২ × ১০⁸ ও ২ × ১০⁹ নিউটন আসে ক্ষেত্রফলের একক ভুলভাবে রূপান্তর করলে (যেমন ১০⁻⁵ মি²-এর বদলে ১০⁻⁴ মি² বা ১০⁻² মি² ধরলে)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Unit of Young's modulus: N/m² (pascal), same as stress.
-   - Steel has a higher Young's modulus than rubber, so steel is *more elastic* in physics terms.
-   - Hooke's law: within the elastic limit, stress ∝ strain.
+   - ইয়ং-এর গুণাঙ্কের একক: N/m² (প্যাসকেল), পীড়নের এককের মতোই।
+   - রাবারের চেয়ে ইস্পাতের ইয়ং-এর গুণাঙ্ক বেশি, তাই পদার্থবিজ্ঞানের ভাষায় ইস্পাত *বেশি স্থিতিস্থাপক*।
+   - হুকের সূত্র: স্থিতিস্থাপক সীমার মধ্যে পীড়ন ∝ বিকৃতি।
 
    </blockquote>
    </details>
@@ -15850,31 +15850,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. h/2π.** In Bohr's model, an electron's angular momentum in the $n$-th orbit is $L = nh/2\pi$. For the lowest orbit, $n = 1$, so $L = h/2\pi$ (also written ħ, "h-bar"). The question's "election" means *electron*.
+   **সঠিক উত্তর: C. h/2π।** বোরের মডেল অনুযায়ী $n$-তম কক্ষপথে ইলেকট্রনের কৌণিক ভরবেগ $L = nh/2\pi$। সর্বনিম্ন কক্ষপথে $n = 1$, তাই $L = h/2\pi$ (একে ħ বা “এইচ-বার”ও লেখা হয়)। প্রশ্নে লেখা “election” মানে আসলে *ইলেকট্রন*।
 
-   **Why it is right:** Niels Bohr (1913) said an electron can move only in certain fixed orbits around the nucleus. In these allowed orbits, its *angular momentum* (the "amount of rotation", $mvr$) must be a whole-number multiple of $h/2\pi$, where $h$ is Planck's constant:
+   **কেন এটিই সঠিক:** নিলস বোর (১৯১৩) বলেন, ইলেকট্রন নিউক্লিয়াসের চারপাশে কেবল কিছু নির্দিষ্ট কক্ষপথেই ঘুরতে পারে। এই অনুমোদিত কক্ষপথে তার *কৌণিক ভরবেগ* (“ঘূর্ণনের পরিমাণ”, $mvr$) অবশ্যই $h/2\pi$-এর পূর্ণসংখ্যা গুণিতক হতে হবে, যেখানে $h$ হলো প্ল্যাঙ্কের ধ্রুবক:
 
    $mvr = n\dfrac{h}{2\pi}, \quad n = 1, 2, 3, \dots$
 
-   So in the first orbit, $L = 1 \times h/2\pi = h/2\pi$. In the second orbit it is $2h/2\pi = h/\pi$, and so on.
+   তাই প্রথম কক্ষপথে $L = 1 \times h/2\pi = h/2\pi$। দ্বিতীয় কক্ষপথে এটি $2h/2\pi = h/\pi$, এভাবেই চলতে থাকে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **h:** that would be $n = 2\pi$, which is not a whole number.
-   - **h/2:** equals $\pi \times h/2\pi$; not allowed.
-   - **2π/h:** this is the upside-down form and has the wrong unit.
+   - **h:** এর জন্য $n = 2\pi$ হতে হতো, যা পূর্ণসংখ্যা নয়।
+   - **h/2:** এটি $\pi \times h/2\pi$-এর সমান; অনুমোদিত নয়।
+   - **2π/h:** এটি উল্টো রূপ এবং এর একক ভুল।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quantity (hydrogen, Bohr model) | Value |
+   | রাশি (হাইড্রোজেন, বোর মডেল) | মান |
    |---|---|
-   | Angular momentum in orbit $n$ | $nh/2\pi$ |
-   | Radius of first orbit (Bohr radius) | 0.529 Å |
-   | Energy of the ground state ($n = 1$) | −13.6 eV |
-   | Energy of orbit $n$ | $-13.6/n^2$ eV |
-   | Planck's constant $h$ | 6.626 × 10⁻³⁴ J·s |
+   | $n$-তম কক্ষপথে কৌণিক ভরবেগ | $nh/2\pi$ |
+   | প্রথম কক্ষপথের ব্যাসার্ধ (বোর ব্যাসার্ধ) | ০.৫২৯ Å |
+   | ভূমি অবস্থার শক্তি ($n = 1$) | −১৩.৬ eV |
+   | $n$-তম কক্ষপথের শক্তি | $-13.6/n^2$ eV |
+   | প্ল্যাঙ্কের ধ্রুবক $h$ | ৬.৬২৬ × ১০⁻³⁴ J·s |
 
-   - Modern quantum mechanics shows the true ground-state angular momentum is 0, but for exams use Bohr's value $h/2\pi$.
+   - আধুনিক কোয়ান্টাম বলবিদ্যা দেখায় ভূমি অবস্থার প্রকৃত কৌণিক ভরবেগ ০, তবে পরীক্ষার জন্য বোরের মান $h/2\pi$-ই ব্যবহার করুন।
 
    </blockquote>
    </details>
@@ -15893,21 +15893,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: (ক) the United States, (খ) renewable sources such as solar, wind and hydropower.** This is a short written-style question with no options.
+   **উত্তর: (ক) যুক্তরাষ্ট্র, (খ) সৌর, বায়ু ও জলবিদ্যুতের মতো নবায়নযোগ্য উৎস।** এটি সংক্ষিপ্ত লিখিত ধাঁচের প্রশ্ন, এতে কোনো অপশন নেই।
 
-   - **(ক) Hawaii:** The Hawaiian Islands are the 50th state of the United States. Hawaii became a state on 21 August 1959. Its capital is Honolulu.
-   - **(খ) Electricity for a cleaner environment:** We should focus on renewable energy. A renewable source is one that nature refills, so it never runs out: sunlight, wind, flowing water, and biomass. These sources give little or no carbon dioxide, the main gas behind global warming. Coal, oil and gas are fossil fuels; they pollute the air and will run out. For Bangladesh, solar power (solar home systems, rooftop and solar parks) fits best because the country gets strong sunlight all year. Wind power is possible on the coast, and the Kaptai dam already gives hydropower.
+   - **(ক) হাওয়াই:** হাওয়াই দ্বীপপুঞ্জ যুক্তরাষ্ট্রের ৫০তম অঙ্গরাজ্য। ১৯৫৯ সালের ২১ আগস্ট হাওয়াই অঙ্গরাজ্যের মর্যাদা পায়। এর রাজধানী হনোলুলু।
+   - **(খ) পরিচ্ছন্ন পরিবেশের জন্য বিদ্যুৎ:** আমাদের নবায়নযোগ্য শক্তির দিকে মনোযোগ দেওয়া উচিত। নবায়নযোগ্য উৎস সেটিই, যা প্রকৃতি বারবার পূরণ করে দেয়, তাই কখনো ফুরায় না: সূর্যালোক, বাতাস, প্রবহমান পানি ও বায়োমাস। এসব উৎস থেকে কার্বন ডাই-অক্সাইড নির্গত হয় না বললেই চলে, অথচ বৈশ্বিক উষ্ণায়নের মূল গ্যাস এটিই। কয়লা, তেল ও গ্যাস হলো জীবাশ্ম জ্বালানি; এগুলো বাতাস দূষিত করে এবং একদিন ফুরিয়ে যাবে। বাংলাদেশের জন্য সৌরবিদ্যুৎ (সোলার হোম সিস্টেম, ছাদের সোলার ও সোলার পার্ক) সবচেয়ে উপযোগী, কারণ সারা বছরই এখানে প্রখর সূর্যালোক পাওয়া যায়। উপকূলে বায়ুবিদ্যুৎ সম্ভব, আর কাপ্তাই বাঁধ থেকে ইতিমধ্যেই জলবিদ্যুৎ পাওয়া যাচ্ছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Source | Renewable? | Bangladesh example |
+   | উৎস | নবায়নযোগ্য? | বাংলাদেশের উদাহরণ |
    |---|---|---|
-   | Solar | Yes | Solar home systems |
-   | Wind | Yes | Coastal wind plants |
-   | Hydro | Yes | Kaptai (Karnaphuli) hydropower plant |
-   | Natural gas | No | Largest share of the country's power |
-   | Coal | No | Payra, Rampal |
-   | Nuclear | No (not renewable, but low-carbon) | Rooppur |
+   | সৌর | হ্যাঁ | সোলার হোম সিস্টেম |
+   | বায়ু | হ্যাঁ | উপকূলীয় বায়ুবিদ্যুৎকেন্দ্র |
+   | জল | হ্যাঁ | কাপ্তাই (কর্ণফুলী) জলবিদ্যুৎকেন্দ্র |
+   | প্রাকৃতিক গ্যাস | না | দেশের বিদ্যুতের সবচেয়ে বড় অংশ |
+   | কয়লা | না | পায়রা, রামপাল |
+   | পারমাণবিক | না (নবায়নযোগ্য নয়, তবে কম কার্বন) | রূপপুর |
 
    </blockquote>
    </details>
@@ -15924,20 +15924,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Marine Ecosystem.** The oceans and seas cover about 71% of the earth's surface, so the marine ecosystem is larger than any land ecosystem.
+   **সঠিক উত্তর: (d) সামুদ্রিক বাস্তুতন্ত্র।** মহাসাগর ও সাগর মিলে পৃথিবীর পৃষ্ঠের প্রায় ৭১% জুড়ে আছে, তাই সামুদ্রিক বাস্তুতন্ত্র স্থলভাগের যেকোনো বাস্তুতন্ত্রের চেয়ে বড়।
 
-   An *ecosystem* is a community of living things (plants, animals, microbes) together with their non-living surroundings (water, soil, air, sunlight). A *marine* ecosystem is one based in salt water: oceans, seas, coral reefs, estuaries and so on. Since about seven-tenths of the planet is covered by salt water, this ecosystem is by far the largest. It also produces a large share of the oxygen we breathe, through tiny floating plants called *phytoplankton*.
+   *বাস্তুতন্ত্র* হলো জীবজগতের (উদ্ভিদ, প্রাণী, অণুজীব) একটি সমাজ এবং তার জড় পরিবেশ (পানি, মাটি, বাতাস, সূর্যালোক) মিলিয়ে গঠিত ব্যবস্থা। *সামুদ্রিক* বাস্তুতন্ত্র গড়ে ওঠে লবণাক্ত পানিতে: মহাসাগর, সাগর, প্রবালপ্রাচীর, মোহনা ইত্যাদি। যেহেতু গ্রহের প্রায় দশ ভাগের সাত ভাগই লবণাক্ত পানিতে ঢাকা, তাই এই বাস্তুতন্ত্রই সবচেয়ে বড়। *ফাইটোপ্ল্যাংকটন* নামের ভাসমান ক্ষুদ্র উদ্ভিদের মাধ্যমে আমরা যে অক্সিজেন নিই তার বড় একটি অংশও এটিই তৈরি করে।
 
-   **Why the other options are wrong:**
-   - **(a) Desert ecosystem** – deserts are large, but they are only a part of the land, and land itself is under 30% of the surface.
-   - **(b) Grassland ecosystem** – also a land ecosystem, so it cannot beat the oceans.
-   - **(c) Mountain ecosystem** – covers an even smaller share of the surface.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) মরু বাস্তুতন্ত্র** – মরুভূমি বিশাল, কিন্তু তা স্থলভাগের একটি অংশমাত্র, আর স্থলভাগ নিজেই পৃষ্ঠের ৩০%-এর কম।
+   - **(b) তৃণভূমি বাস্তুতন্ত্র** – এটিও স্থলভাগের বাস্তুতন্ত্র, তাই মহাসাগরকে ছাড়াতে পারে না।
+   - **(c) পার্বত্য বাস্তুতন্ত্র** – পৃষ্ঠের আরও ছোট অংশ জুড়ে বিস্তৃত।
 
-   **Remember for the exam:**
-   - Water covers about 71% of the earth's surface; land covers about 29%.
-   - Ecosystems are grouped into two big kinds: **terrestrial** (land – forest, desert, grassland, mountain) and **aquatic** (water – marine and freshwater).
-   - The largest ocean is the **Pacific Ocean**.
-   - Coral reefs are called the "rainforests of the sea" because they are so rich in life.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - পানি পৃথিবীর পৃষ্ঠের প্রায় ৭১% জুড়ে আছে; স্থলভাগ প্রায় ২৯%।
+   - বাস্তুতন্ত্রকে দুই বড় ভাগে ভাগ করা হয়: **স্থলজ** (বন, মরুভূমি, তৃণভূমি, পর্বত) ও **জলজ** (সামুদ্রিক ও স্বাদুপানির)।
+   - বৃহত্তম মহাসাগর **প্রশান্ত মহাসাগর**।
+   - প্রাণবৈচিত্র্যে অসম্ভব সমৃদ্ধ বলে প্রবালপ্রাচীরকে বলা হয় “সমুদ্রের রেইনফরেস্ট”।
 
    </blockquote>
    </details>
@@ -15954,20 +15954,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Monaco.** Monaco has the highest population density of any country in the world.
+   **সঠিক উত্তর: (c) মোনাকো।** বিশ্বের সব দেশের মধ্যে মোনাকোর জনসংখ্যার ঘনত্বই সবচেয়ে বেশি।
 
-   *Population density* means how many people live on each square kilometre of land. Monaco is a tiny city-state on the Mediterranean coast next to France. Its area is only about 2 square kilometres, but tens of thousands of people live there. Different sources give between about 18,000 and 26,000 people per square kilometre, depending on the year and the population count used, but every source puts Monaco first. Singapore and Macau come next.
+   *জনসংখ্যার ঘনত্ব* মানে প্রতি বর্গকিলোমিটার জমিতে কতজন মানুষ বাস করে। মোনাকো ফ্রান্সের পাশে ভূমধ্যসাগরের তীরে অবস্থিত একটি ক্ষুদ্র নগর-রাষ্ট্র। এর আয়তন মাত্র প্রায় ২ বর্গকিলোমিটার, অথচ সেখানে বাস করে কয়েক হাজার মানুষ। বছর ও জনগণনার পদ্ধতিভেদে বিভিন্ন সূত্রে প্রতি বর্গকিলোমিটারে প্রায় ১৮,০০০ থেকে ২৬,০০০ জন পর্যন্ত দেখানো হয়, তবে সব সূত্রেই মোনাকো প্রথম। এরপর আছে সিঙ্গাপুর ও ম্যাকাও।
 
-   **Why the other options are wrong:**
-   - **(a) Bangladesh** – the most densely populated *large* country (when city-states and very small countries are left out), but its density is far below Monaco's.
-   - **(b) China** – the country with a very large population, but it is spread over a huge area, so its density is much lower.
-   - **(d) Indonesia** – also a populous country, but with moderate density.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) বাংলাদেশ** – নগর-রাষ্ট্র ও অতি ক্ষুদ্র দেশগুলো বাদ দিলে সবচেয়ে ঘনবসতিপূর্ণ *বড়* দেশ, তবে এর ঘনত্ব মোনাকোর চেয়ে অনেক কম।
+   - **(b) চীন** – জনসংখ্যা বিশাল, কিন্তু তা ছড়িয়ে আছে বিপুল আয়তনজুড়ে, তাই ঘনত্ব অনেক কম।
+   - **(d) ইন্দোনেশিয়া** – জনবহুল দেশ, তবে ঘনত্ব মাঝারি।
 
-   **Remember for the exam:**
-   - Highest population density (any country): **Monaco**; next come Singapore and Macau.
-   - Most densely populated large country: **Bangladesh**.
-   - Population density = total population ÷ land area.
-   - Monaco is also the second-smallest country in the world by area, after Vatican City.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - জনসংখ্যার ঘনত্বে শীর্ষ দেশ: **মোনাকো**; এরপর সিঙ্গাপুর ও ম্যাকাও।
+   - সবচেয়ে ঘনবসতিপূর্ণ বড় দেশ: **বাংলাদেশ**।
+   - জনসংখ্যার ঘনত্ব = মোট জনসংখ্যা ÷ ভূমির আয়তন।
+   - আয়তনে মোনাকো বিশ্বের দ্বিতীয় ক্ষুদ্রতম দেশও, ভ্যাটিকান সিটির পরেই।
 
    </blockquote>
    </details>
@@ -15984,19 +15984,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) fish breeding.** The Halda river in Chattogram is famous as Bangladesh's main natural breeding ground of carp fish.
+   **সঠিক উত্তর: (খ) মাছের প্রজনন।** চট্টগ্রামের হালদা নদী বাংলাদেশের প্রধান প্রাকৃতিক কার্পজাতীয় মাছের প্রজননক্ষেত্র হিসেবে বিখ্যাত।
 
-   Halda starts in the Chattogram Hill Tracts and joins the Karnaphuli river. Every year, mostly between April and June, female carp such as **rui, catla, mrigal and kalibaush** lay eggs in the river. This usually happens on nights with heavy rain, thunder and a flash flood. Local fishermen collect the **fertilised eggs** directly from the river, which is very rare in the world. Because of this, the government has declared Halda the country's first **"Fish Heritage"** site.
+   হালদার উৎপত্তি পার্বত্য চট্টগ্রামে এবং এটি কর্ণফুলী নদীতে গিয়ে মিশেছে। প্রতিবছর, মূলত এপ্রিল থেকে জুনের মধ্যে, **রুই, কাতলা, মৃগেল ও কালিবাউশের** মতো কার্পজাতীয় মা-মাছ এই নদীতে ডিম ছাড়ে। সাধারণত ভারী বৃষ্টি, বজ্রপাত ও পাহাড়ি ঢলের রাতেই এটি ঘটে। স্থানীয় জেলেরা নদী থেকে সরাসরি **নিষিক্ত ডিম** সংগ্রহ করেন, যা পৃথিবীতে অত্যন্ত বিরল। এ কারণেই সরকার হালদাকে দেশের প্রথম **“মৎস্য ঐতিহ্য”** ঘোষণা করেছে।
 
-   **Why the other options are wrong**
-   - **(ক) river port** – Halda is not known as a port; the main port is on the Karnaphuli.
-   - **(গ) hilsa fish** – hilsa is linked with the Padma and Meghna, not Halda; Halda is known for carp.
-   - **(ঘ) hydroelectric power station** – the only hydroelectric plant in Bangladesh is at **Kaptai**, on the Karnaphuli.
+   **বাকি অপশনগুলো কেন ভুল**
+   - **(ক) নদীবন্দর** – হালদা বন্দর হিসেবে পরিচিত নয়; প্রধান বন্দরটি কর্ণফুলীতে।
+   - **(গ) ইলিশ মাছ** – ইলিশের সঙ্গে সম্পর্ক পদ্মা ও মেঘনার, হালদার নয়; হালদা পরিচিত কার্প মাছের জন্য।
+   - **(ঘ) জলবিদ্যুৎকেন্দ্র** – বাংলাদেশের একমাত্র জলবিদ্যুৎকেন্দ্রটি কর্ণফুলী নদীর **কাপ্তাইয়ে**।
 
-   **Remember for the exam**
-   - Halda: natural carp breeding ground, **Chattogram**; first "Fish Heritage" of Bangladesh.
-   - Kaptai: only hydroelectric power plant (Karnaphuli river).
-   - Main hilsa rivers: Padma and Meghna.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - হালদা: প্রাকৃতিক কার্প প্রজননক্ষেত্র, **চট্টগ্রাম**; বাংলাদেশের প্রথম “মৎস্য ঐতিহ্য”।
+   - কাপ্তাই: একমাত্র জলবিদ্যুৎকেন্দ্র (কর্ণফুলী নদী)।
+   - ইলিশের প্রধান নদী: পদ্মা ও মেঘনা।
 
    </blockquote>
    </details>
