@@ -3123,20 +3123,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1 lakh tonnes.** Bangladesh uses roughly 3.5 to 4 crore tonnes of food grain (mainly rice and wheat) a year, and that divided by 365 days is about 1 lakh tonnes per day.
+   **সঠিক উত্তর: (গ) ১ লাখ টন।** বাংলাদেশে বছরে মোটামুটি সাড়ে ৩ থেকে ৪ কোটি টন খাদ্যশস্য (মূলত চাল ও গম) লাগে, আর তা ৩৬৫ দিন দিয়ে ভাগ করলে দাঁড়ায় দিনে প্রায় ১ লাখ টন।
 
-   *Food grain* means cereal crops that people eat as staple food, mainly rice, wheat and maize. Bangladesh produced about 3.81 crore tonnes of rice alone in FY 2021-22 (BBS), and it also imports most of its wheat every year. When the yearly need (food, seed, feed and wastage) is spread over 365 days, it comes to about 1 lakh tonnes a day. This is the round figure that exam guides and officials quote.
+   *খাদ্যশস্য* বলতে বোঝায় সেইসব দানাজাতীয় ফসল, যা মানুষ প্রধান খাদ্য হিসেবে খায়, মূলত চাল, গম ও ভুট্টা। ২০২১-২২ অর্থবছরে কেবল চালই উৎপাদিত হয়েছে প্রায় ৩ কোটি ৮১ লাখ টন (বিবিএস), আর প্রতি বছর গমের বড় অংশ আমদানি করতে হয়। বছরের মোট চাহিদাকে (খাদ্য, বীজ, পশুখাদ্য ও অপচয় মিলিয়ে) ৩৬৫ দিনে ভাগ করলে দিনে প্রায় ১ লাখ টন দাঁড়ায়। পরীক্ষার গাইড ও কর্মকর্তারা এই গোল সংখ্যাটিই উল্লেখ করেন।
 
-   Why the other options are wrong:
-   - **(ক) 2 lakh tonnes** — that would mean about 7.3 crore tonnes a year, nearly double the real need.
-   - **(খ) 50 lakh tonnes** — that is close to a whole *month's* or more of grain, not one day's.
-   - **(ঘ) 3 lakh tonnes** — about 11 crore tonnes a year, far above total production plus imports.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ২ লাখ টন** — তাহলে বছরে প্রায় ৭ কোটি ৩০ লাখ টন দাঁড়ায়, যা প্রকৃত চাহিদার প্রায় দ্বিগুণ।
+   - **(খ) ৫০ লাখ টন** — এটি তো প্রায় পুরো এক *মাস* বা তারও বেশি সময়ের শস্য, একদিনের নয়।
+   - **(ঘ) ৩ লাখ টন** — বছরে প্রায় ১১ কোটি টন, যা মোট উৎপাদন ও আমদানি মিলিয়েও অনেক বেশি।
 
-   **Remember for the exam**
-   - Daily need ≈ yearly need ÷ 365. Quick check: 1 lakh × 365 = 3.65 crore tonnes a year.
-   - Rice is the main staple; wheat is the second grain and most of it is imported.
-   - Per-person rice intake was about 329 grams a day in the HIES 2022 survey (down from about 367 grams in 2016).
-   - The Food Planning and Monitoring Unit (FPMU) of the Ministry of Food tracks these figures.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - দৈনিক চাহিদা ≈ বার্ষিক চাহিদা ÷ ৩৬৫। দ্রুত মিলিয়ে নিন: ১ লাখ × ৩৬৫ = বছরে ৩ কোটি ৬৫ লাখ টন।
+   - চাল প্রধান খাদ্য; গম দ্বিতীয় শস্য এবং এর বড় অংশই আমদানি করা।
+   - এইচআইইএস ২০২২ জরিপে মাথাপিছু দৈনিক চাল গ্রহণ ছিল প্রায় ৩২৯ গ্রাম (২০১৬ সালে ছিল প্রায় ৩৬৭ গ্রাম)।
+   - এসব হিসাব রাখে খাদ্য মন্ত্রণালয়ের খাদ্য পরিকল্পনা ও পরিধারণ ইউনিট (এফপিএমইউ)।
 
    </blockquote>
    </details>
@@ -3153,27 +3153,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) A constitutional post.** The office of the Comptroller and Auditor-General (CAG) is created by Article 127 of the Constitution of Bangladesh.
+   **সঠিক উত্তর: (গ) একটি সাংবিধানিক পদ।** মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রকের (সিএজি) পদটি সৃষ্টি হয়েছে বাংলাদেশের সংবিধানের ১২৭ অনুচ্ছেদ দ্বারা।
 
-   A *constitutional post* is an office that the Constitution itself creates. Because the post comes straight from the Constitution, an ordinary law or government order cannot abolish it. The CAG audits the accounts of the government and of public bodies and sends the reports to the President, who places them before Parliament. To keep the CAG independent, the Constitution says he can be removed only in the same way and on the same grounds as a Supreme Court judge.
+   *সাংবিধানিক পদ* হলো সেই পদ, যা সংবিধান নিজেই সৃষ্টি করে। পদটি সরাসরি সংবিধান থেকে আসে বলে সাধারণ কোনো আইন বা সরকারি আদেশে একে বিলুপ্ত করা যায় না। সিএজি সরকার ও সরকারি সংস্থাগুলোর হিসাব নিরীক্ষা করেন এবং প্রতিবেদন পাঠান রাষ্ট্রপতির কাছে, যিনি তা সংসদে উপস্থাপন করেন। সিএজির স্বাধীনতা রক্ষায় সংবিধান বলেছে, সুপ্রিম কোর্টের বিচারপতিকে অপসারণের যে পদ্ধতি ও কারণ, সেভাবেই কেবল তাঁকে অপসারণ করা যাবে।
 
-   Why the other options are wrong:
-   - **(ক) A government post** — the CAG is not an ordinary civil service job created by an executive order.
-   - **(খ) An autonomous post** — "autonomous body" means a statutory organisation (like a university), not a post named in the Constitution.
-   - **(ঘ) A semi-government post** — this refers to posts in semi-government organisations, not to the CAG.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) একটি সরকারি পদ** — সিএজি নির্বাহী আদেশে সৃষ্ট সাধারণ কোনো সিভিল সার্ভিস পদ নয়।
+   - **(খ) একটি স্বায়ত্তশাসিত পদ** — ‘স্বায়ত্তশাসিত প্রতিষ্ঠান’ মানে আইনের মাধ্যমে গঠিত সংস্থা (যেমন বিশ্ববিদ্যালয়), সংবিধানে নামোল্লিখিত পদ নয়।
+   - **(ঘ) একটি আধা-সরকারি পদ** — এটি আধা-সরকারি প্রতিষ্ঠানের পদ বোঝায়, সিএজিকে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Constitutional office | Article |
+   | সাংবিধানিক পদ | অনুচ্ছেদ |
    |---|---|
-   | Comptroller and Auditor-General | 127–132 (Part VIII) |
-   | Election Commission | 118 |
-   | Public Service Commission | 137 |
-   | Attorney-General | 64 |
-   | Ombudsman | 77 |
+   | মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রক | ১২৭–১৩২ (অষ্টম ভাগ) |
+   | নির্বাচন কমিশন | ১১৮ |
+   | সরকারি কর্ম কমিশন | ১৩৭ |
+   | অ্যাটর্নি জেনারেল | ৬৪ |
+   | ন্যায়পাল | ৭৭ |
 
-   - The CAG is appointed by the President.
-   - The first CAG of Bangladesh was appointed on 11 May 1973.
+   - সিএজিকে নিয়োগ দেন রাষ্ট্রপতি।
+   - বাংলাদেশের প্রথম সিএজি নিয়োগ পান ১৯৭৩ সালের ১১ মে।
 
    </blockquote>
    </details>
@@ -3190,26 +3190,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 4.** In his speech of 7 March 1971 at the Race Course (now Suhrawardy Udyan), Bangabandhu said he would join the National Assembly session only if four conditions were met.
+   **সঠিক উত্তর: (খ) ৪।** ১৯৭১ সালের ৭ মার্চ রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান) দেওয়া ভাষণে বঙ্গবন্ধু বলেন, চারটি শর্ত পূরণ হলেই তিনি জাতীয় পরিষদের অধিবেশনে যোগ দেবেন।
 
-   President Yahya Khan had called the National Assembly to meet on 25 March 1971. In reply, Bangabandhu set four conditions:
-   - Martial law must be withdrawn.
-   - The army must go back to the barracks.
-   - The killings of unarmed people must be investigated.
-   - Power must be handed to the elected representatives of the people.
+   প্রেসিডেন্ট ইয়াহিয়া খান ১৯৭১ সালের ২৫ মার্চ জাতীয় পরিষদের অধিবেশন আহ্বান করেছিলেন। জবাবে বঙ্গবন্ধু চারটি শর্ত দেন:
+   - সামরিক আইন প্রত্যাহার করতে হবে।
+   - সেনাবাহিনীকে ব্যারাকে ফিরিয়ে নিতে হবে।
+   - নিরস্ত্র মানুষ হত্যার তদন্ত করতে হবে।
+   - জনগণের নির্বাচিত প্রতিনিধিদের কাছে ক্ষমতা হস্তান্তর করতে হবে।
 
-   Some short summaries (for example on Wikipedia) list only three demands and leave out the inquiry, but Bangladeshi sources and exam keys count four.
+   কিছু সংক্ষিপ্ত সারসংক্ষেপে (যেমন উইকিপিডিয়ায়) কেবল তিনটি দাবির উল্লেখ থাকে এবং তদন্তের দাবিটি বাদ পড়ে, তবে বাংলাদেশি উৎস ও পরীক্ষার উত্তরপত্রে সংখ্যাটি চার।
 
-   Why the other options are wrong:
-   - **(ক) 6** — this mixes it up with the *Six-point* programme of 1966.
-   - **(গ) 3** — misses the demand for an inquiry into the killings.
-   - **(ঘ) 8** — no such list of eight demands exists in the speech.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ৬** — এটি ১৯৬৬ সালের *ছয় দফা* কর্মসূচির সঙ্গে গুলিয়ে ফেলা।
+   - **(গ) ৩** — হত্যাকাণ্ডের তদন্তের দাবিটি বাদ পড়ে যায়।
+   - **(ঘ) ৮** — ভাষণে আট দফার এমন কোনো তালিকা নেই।
 
-   **Remember for the exam**
-   - Date: 7 March 1971; place: Ramna Race Course, Dhaka.
-   - Key line: "The struggle this time is the struggle for our freedom, the struggle this time is the struggle for independence."
-   - UNESCO added the speech to its *Memory of the World* International Register on 30 October 2017.
-   - The speech lasted about 18–19 minutes and had no written script.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - তারিখ: ৭ মার্চ ১৯৭১; স্থান: রমনা রেসকোর্স ময়দান, ঢাকা।
+   - বিখ্যাত বাক্য: ‘এবারের সংগ্রাম আমাদের মুক্তির সংগ্রাম, এবারের সংগ্রাম স্বাধীনতার সংগ্রাম।’
+   - ইউনেস্কো ২০১৭ সালের ৩০ অক্টোবর ভাষণটিকে *মেমোরি অব দ্য ওয়ার্ল্ড* আন্তর্জাতিক রেজিস্টারে অন্তর্ভুক্ত করে।
+   - ভাষণটি ছিল প্রায় ১৮–১৯ মিনিটের এবং কোনো লিখিত পাণ্ডুলিপি ছিল না।
 
    </blockquote>
    </details>
@@ -3226,28 +3226,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 17.** By the exam date (September 2022), the Constitution of Bangladesh had been amended 17 times; the last one was the Seventeenth Amendment of 8 July 2018.
+   **সঠিক উত্তর: (ঘ) ১৭।** পরীক্ষার তারিখ (সেপ্টেম্বর ২০২২) পর্যন্ত বাংলাদেশের সংবিধান ১৭ বার সংশোধিত হয়েছে; সর্বশেষটি ছিল ২০১৮ সালের ৮ জুলাইয়ের সপ্তদশ সংশোধনী।
 
-   An *amendment* is a formal change to the text of the Constitution. In Bangladesh it needs a two-thirds majority of the total members of Parliament (Article 142). The Seventeenth Amendment extended the 50 reserved seats for women in Parliament for another 25 years. No later amendment had been passed by 2022.
+   *সংশোধনী* মানে সংবিধানের লেখায় আনুষ্ঠানিক পরিবর্তন। বাংলাদেশে এর জন্য সংসদের মোট সদস্যের দুই-তৃতীয়াংশের সমর্থন লাগে (১৪২ অনুচ্ছেদ)। সপ্তদশ সংশোধনীতে সংসদে নারীদের জন্য সংরক্ষিত ৫০টি আসনের মেয়াদ আরও ২৫ বছর বাড়ানো হয়। ২০২২ সাল পর্যন্ত এর পরে আর কোনো সংশোধনী পাস হয়নি।
 
-   Why the other options are wrong:
-   - **(ক) 14** — the Fourteenth Amendment was in 2004; several came after it.
-   - **(খ) 13** — the Thirteenth Amendment (1996) brought the caretaker government; it is not the latest.
-   - **(গ) 16** — the Sixteenth Amendment (2014) gave Parliament the power to remove judges; the Seventeenth came later, in 2018.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ১৪** — চতুর্দশ সংশোধনী হয় ২০০৪ সালে; এর পরেও কয়েকটি সংশোধনী এসেছে।
+   - **(খ) ১৩** — ত্রয়োদশ সংশোধনী (১৯৯৬) তত্ত্বাবধায়ক সরকার ব্যবস্থা আনে; এটি সর্বশেষ নয়।
+   - **(গ) ১৬** — ষোড়শ সংশোধনী (২০১৪) বিচারপতি অপসারণের ক্ষমতা সংসদকে দেয়; সপ্তদশ সংশোধনী এসেছে পরে, ২০১৮ সালে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Amendment | Year | Main point |
+   | সংশোধনী | সাল | মূল বিষয় |
    |---|---|---|
-   | 1st | 1973 | Trial of war criminals |
-   | 4th | 1975 | One-party (BAKSAL) presidential system |
-   | 12th | 1991 | Return to parliamentary system |
-   | 13th | 1996 | Non-party caretaker government |
-   | 15th | 2011 | Caretaker system abolished |
-   | 16th | 2014 | Parliament to remove judges |
-   | 17th | 2018 | Women's reserved seats extended 25 years |
+   | ১ম | ১৯৭৩ | যুদ্ধাপরাধীদের বিচার |
+   | ৪র্থ | ১৯৭৫ | একদলীয় (বাকশাল) রাষ্ট্রপতিশাসিত ব্যবস্থা |
+   | ১২তম | ১৯৯১ | সংসদীয় ব্যবস্থায় প্রত্যাবর্তন |
+   | ১৩তম | ১৯৯৬ | নির্দলীয় তত্ত্বাবধায়ক সরকার |
+   | ১৫তম | ২০১১ | তত্ত্বাবধায়ক ব্যবস্থা বিলুপ্ত |
+   | ১৬তম | ২০১৪ | বিচারপতি অপসারণের ক্ষমতা সংসদে |
+   | ১৭তম | ২০১৮ | নারীদের সংরক্ষিত আসনের মেয়াদ ২৫ বছর বৃদ্ধি |
 
-   - Amendment rule: Article 142.
+   - সংশোধনীর বিধান: ১৪২ অনুচ্ছেদ।
 
    </blockquote>
    </details>
@@ -3264,19 +3264,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Lahore.** Bangabandhu placed the historic Six-point demand at a national conference of the opposition parties in Lahore, West Pakistan, in February 1966.
+   **সঠিক উত্তর: (খ) লাহোর।** ১৯৬৬ সালের ফেব্রুয়ারিতে পশ্চিম পাকিস্তানের লাহোরে বিরোধী দলগুলোর একটি জাতীয় সম্মেলনে বঙ্গবন্ধু ঐতিহাসিক ছয় দফা দাবি উত্থাপন করেন।
 
-   The *Six-point programme* was a set of six demands for full autonomy of East Pakistan inside a federal Pakistan. Bangabandhu reached Lahore on 4 February 1966 and placed the demands before the conference's subject committee the next day; most sources give **5 February 1966** as the date of presentation. The organisers refused to discuss it, so he made it public. Later the Awami League adopted it, and it became known as the "charter of freedom" (*Magna Carta*) of the Bengalis.
+   *ছয় দফা কর্মসূচি* ছিল যুক্তরাষ্ট্রীয় পাকিস্তানের কাঠামোর ভেতরে পূর্ব পাকিস্তানের পূর্ণ স্বায়ত্তশাসনের ছয়টি দাবি। বঙ্গবন্ধু লাহোরে পৌঁছান ১৯৬৬ সালের ৪ ফেব্রুয়ারি এবং পরদিন সম্মেলনের বিষয় নির্ধারণী কমিটিতে দাবিগুলো উত্থাপন করেন; বেশির ভাগ উৎসে উত্থাপনের তারিখ **৫ ফেব্রুয়ারি ১৯৬৬**। আয়োজকরা এ নিয়ে আলোচনা করতে রাজি না হওয়ায় তিনি দাবিগুলো প্রকাশ্যে ঘোষণা করেন। পরে আওয়ামী লীগ তা গ্রহণ করে, আর এটি বাঙালির ‘মুক্তির সনদ’ (*ম্যাগনা কার্টা*) নামে পরিচিত হয়।
 
-   Why the other options are wrong:
-   - **(ক) Dhaka** — the demand was announced in Lahore first; 7 June 1966 hartal for it was held in Dhaka and other cities later.
-   - **(গ) Chattogram** and **(ঘ) Rajshahi** — no link with the first presentation.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ঢাকা** — দাবিটি প্রথম ঘোষিত হয় লাহোরে; এর সমর্থনে ১৯৬৬ সালের ৭ জুনের হরতাল পরে ঢাকাসহ অন্যান্য শহরে পালিত হয়।
+   - **(গ) চট্টগ্রাম** ও **(ঘ) রাজশাহী** — প্রথম উত্থাপনের সঙ্গে এগুলোর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
-   - Presented: 5 February 1966, Lahore. Formally adopted by the Awami League in March 1966.
-   - **7 June** is observed as *Six-point Day* (hartal of 7 June 1966).
-   - The Agartala Conspiracy Case (1968) was filed against Bangabandhu after the Six-point movement.
-   - The first point demanded a federal, parliamentary government; the second kept only defence and foreign affairs with the centre.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - উত্থাপন: ৫ ফেব্রুয়ারি ১৯৬৬, লাহোর। আওয়ামী লীগ আনুষ্ঠানিকভাবে গ্রহণ করে ১৯৬৬ সালের মার্চে।
+   - **৭ জুন** পালিত হয় *ছয় দফা দিবস* হিসেবে (১৯৬৬ সালের ৭ জুনের হরতাল)।
+   - ছয় দফা আন্দোলনের পর বঙ্গবন্ধুর বিরুদ্ধে আগরতলা ষড়যন্ত্র মামলা (১৯৬৮) দায়ের করা হয়।
+   - প্রথম দফায় দাবি ছিল যুক্তরাষ্ট্রীয় ও সংসদীয় সরকার; দ্বিতীয় দফায় কেন্দ্রের হাতে রাখা হয় কেবল প্রতিরক্ষা ও পররাষ্ট্র।
 
    </blockquote>
    </details>
@@ -3294,25 +3294,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) M.A.G. Osmani.** General Muhammad Ataul Gani Osmani was the Commander-in-Chief of the Bangladesh Forces (the Mukti Bahini) during the Liberation War of 1971.
+   **সঠিক উত্তর: (b) এম এ জি ওসমানী।** ১৯৭১ সালের মুক্তিযুদ্ধে বাংলাদেশ ফোর্সেস তথা মুক্তিবাহিনীর সর্বাধিনায়ক ছিলেন জেনারেল মুহাম্মদ আতাউল গনি ওসমানী।
 
-   The *Mukti Bahini* was the liberation force that fought the Pakistan Army in 1971. The Mujibnagar government appointed Colonel (later General) M.A.G. Osmani as its Commander-in-Chief in April 1971. He divided the country into 11 sectors, each led by a sector commander, and he was given the rank of a cabinet minister. He is called *Bangabir* and is seen as the founder of the Bangladesh Armed Forces.
+   *মুক্তিবাহিনী* ছিল সেই মুক্তিযোদ্ধা বাহিনী, যারা ১৯৭১ সালে পাকিস্তান সেনাবাহিনীর বিরুদ্ধে লড়েছে। মুজিবনগর সরকার ১৯৭১ সালের এপ্রিলে কর্নেল (পরে জেনারেল) এম এ জি ওসমানীকে এর সর্বাধিনায়ক নিযুক্ত করে। তিনি দেশকে ১১টি সেক্টরে ভাগ করেন, প্রতিটির নেতৃত্বে ছিলেন একজন সেক্টর কমান্ডার, আর তাঁকে দেওয়া হয় মন্ত্রীর পদমর্যাদা। তাঁকে বলা হয় *বঙ্গবীর*, আর তাঁকেই ধরা হয় বাংলাদেশ সশস্ত্র বাহিনীর প্রতিষ্ঠাতা হিসেবে।
 
-   Why the other options are wrong:
-   - **(a) M.A. Rab** — he was the Chief of Staff of the Bangladesh Forces.
-   - **(c) K.M. Shafiullah** — he was a sector commander (Sector 3) and led *S Force*; later he became the first Army Chief.
-   - **(d) A.K. Khandker** — he was the Deputy Chief of Staff (and head of the air wing).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) এম এ রব** — তিনি ছিলেন বাংলাদেশ ফোর্সেসের চিফ অব স্টাফ।
+   - **(c) কে এম শফিউল্লাহ** — তিনি ছিলেন সেক্টর কমান্ডার (৩ নম্বর সেক্টর) ও *এস ফোর্সের* নেতৃত্বদাতা; পরে তিনি প্রথম সেনাপ্রধান হন।
+   - **(d) এ কে খন্দকার** — তিনি ছিলেন ডেপুটি চিফ অব স্টাফ (এবং বিমান শাখার প্রধান)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Post in 1971 | Person |
+   | ১৯৭১ সালের পদ | ব্যক্তি |
    |---|---|
-   | Commander-in-Chief | M.A.G. Osmani |
-   | Chief of Staff | M.A. Rab |
-   | Deputy Chief of Staff | A.K. Khandker |
-   | Brigade forces | Z Force (Ziaur Rahman), K Force (Khaled Mosharraf), S Force (K.M. Shafiullah) |
+   | সর্বাধিনায়ক | এম এ জি ওসমানী |
+   | চিফ অব স্টাফ | এম এ রব |
+   | ডেপুটি চিফ অব স্টাফ | এ কে খন্দকার |
+   | ব্রিগেড ফোর্স | জেড ফোর্স (জিয়াউর রহমান), কে ফোর্স (খালেদ মোশাররফ), এস ফোর্স (কে এম শফিউল্লাহ) |
 
-   - Osmani was not present at the Pakistani surrender on 16 December 1971; A.K. Khandker represented Bangladesh.
+   - ১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানের আত্মসমর্পণের সময় ওসমানী উপস্থিত ছিলেন না; বাংলাদেশের পক্ষে প্রতিনিধিত্ব করেন এ কে খন্দকার।
 
    </blockquote>
    </details>
