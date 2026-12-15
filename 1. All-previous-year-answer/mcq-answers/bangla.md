@@ -7759,20 +7759,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বঙ্গভাষা ও সাহিত্য.** Dr. Dinesh Chandra Sen's ‘বঙ্গভাষা ও সাহিত্য’ (1896) is regarded as the first full history of Bengali literature.
+   **সঠিক উত্তর: (খ) বঙ্গভাষা ও সাহিত্য।** ড. দীনেশচন্দ্র সেনের ‘বঙ্গভাষা ও সাহিত্য’ (১৮৯৬)-কে ধরা হয় বাংলা সাহিত্যের প্রথম পূর্ণাঙ্গ ইতিহাস হিসেবে।
 
-   A *history of literature* is a book that describes the writers and works of a language in time order. Dinesh Chandra Sen collected old manuscripts and used them to describe Bengali literature from its beginnings to his own time. Earlier writers (such as Ramgati Nyayratna) had written shorter surveys, but this was the first complete and well-organised history, so standard references call it the first history book of Bengali literature.
+   *সাহিত্যের ইতিহাস* হলো এমন গ্রন্থ, যেখানে কোনো ভাষার লেখক ও রচনাগুলোকে কালানুক্রমে বর্ণনা করা হয়। দীনেশচন্দ্র সেন পুরোনো পুঁথি সংগ্রহ করে সেগুলোর ভিত্তিতে বাংলা সাহিত্যের সূচনা থেকে নিজের সময় পর্যন্ত বিবরণ লেখেন। আগেও কেউ কেউ (যেমন রামগতি ন্যায়রত্ন) সংক্ষিপ্ত আলোচনা লিখেছিলেন, তবে এটিই প্রথম পূর্ণাঙ্গ ও সুবিন্যস্ত ইতিহাস, সে কারণেই প্রমিত সূত্রগুলো একে বাংলা সাহিত্যের প্রথম ইতিহাসগ্রন্থ বলে।
 
-   **Why the other options are wrong**
-   - (ক) বাংলা সাহিত্যের ইতিহাস — a later work; Sukumar Sen wrote a well-known book with this title.
-   - (গ) বাংলা সাহিত্যের রূপরেখা — a later book by Gopal Haldar.
-   - (ঘ) বাংলা সাহিত্যের কথা — a later two-volume work by Muhammad Shahidullah.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) বাংলা সাহিত্যের ইতিহাস — পরবর্তী কালের রচনা; এই নামে সুপরিচিত গ্রন্থটি লিখেছেন সুকুমার সেন।
+   - (গ) বাংলা সাহিত্যের রূপরেখা — গোপাল হালদারের পরবর্তী কালের গ্রন্থ।
+   - (ঘ) বাংলা সাহিত্যের কথা — মুহম্মদ শহীদুল্লাহর পরবর্তী কালের দুই খণ্ডের গ্রন্থ।
 
-   **Remember for the exam**
-   - Dinesh Chandra Sen also edited ‘মৈমনসিংহ গীতিকা’ (1923) and wrote *History of Bengali Language and Literature* (1911, in English).
-   - ‘বাংলা সাহিত্যের ইতিহাস’ — Sukumar Sen; also Muhammad Shahidullah.
-   - ‘বাংলা সাহিত্যের রূপরেখা’ — Gopal Haldar.
-   - ‘বাংলা সাহিত্যের কথা’ — Muhammad Shahidullah (2 volumes).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - দীনেশচন্দ্র সেন ‘মৈমনসিংহ গীতিকা’ (১৯২৩)-ও সম্পাদনা করেছেন এবং ইংরেজিতে লিখেছেন *History of Bengali Language and Literature* (১৯১১)।
+   - ‘বাংলা সাহিত্যের ইতিহাস’ — সুকুমার সেন; মুহম্মদ শহীদুল্লাহও।
+   - ‘বাংলা সাহিত্যের রূপরেখা’ — গোপাল হালদার।
+   - ‘বাংলা সাহিত্যের কথা’ — মুহম্মদ শহীদুল্লাহ (২ খণ্ড)।
 
    </blockquote>
    </details>
@@ -7789,20 +7789,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) দ্বিজেন্দ্রলাল রায় (Dwijendralal Ray).** The patriotic song ‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ was written by Dwijendralal Ray (D. L. Ray).
+   **সঠিক উত্তর: (ক) দ্বিজেন্দ্রলাল রায়।** দেশাত্মবোধক গান ‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ লিখেছেন দ্বিজেন্দ্রলাল রায় (ডি. এল. রায়)।
 
-   Dwijendralal Ray (1863–1913) was a poet, playwright and song-writer. His songs are known as *দ্বিজেন্দ্রগীতি*. In this song he praises the land of Bengal, full of crops (ধনধান্য) and flowers (পুষ্প). The refrain says that you will find no country like it anywhere — ‘সকল দেশের রানী সে যে আমার জন্মভূমি’. It remains one of the best-loved patriotic songs in Bengali.
+   দ্বিজেন্দ্রলাল রায় (১৮৬৩–১৯১৩) ছিলেন কবি, নাট্যকার ও গীতিকার। তাঁর গান পরিচিত *দ্বিজেন্দ্রগীতি* নামে। এই গানে তিনি স্তুতি করেছেন ধনধান্য ও পুষ্পে ভরা বাংলার ভূমিকে। ধুয়ায় বলা হয়েছে, এমন দেশ আর কোথাও মিলবে না — ‘সকল দেশের রানী সে যে আমার জন্মভূমি’। এটি আজও বাংলা ভাষার সবচেয়ে প্রিয় দেশাত্মবোধক গানগুলোর একটি।
 
-   **Why the other options are wrong**
-   - (খ) কামিনী রায় — wrote the poem ‘সুখ’ (‘পরের কারণে স্বার্থ দিয়া বলি’); not this song.
-   - (গ) রবীন্দ্রনাথ বাগচী — not the author of this song.
-   - (ঘ) রবীন্দ্রনাথ ঠাকুর — wrote ‘আমার সোনার বাংলা’ (Bangladesh's national anthem), a different patriotic song.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (খ) কামিনী রায় — লিখেছেন ‘সুখ’ কবিতাটি (‘পরের কারণে স্বার্থ দিয়া বলি’); এই গান নয়।
+   - (গ) রবীন্দ্রনাথ বাগচী — এই গানের রচয়িতা নন।
+   - (ঘ) রবীন্দ্রনাথ ঠাকুর — লিখেছেন ‘আমার সোনার বাংলা’ (বাংলাদেশের জাতীয় সংগীত), ভিন্ন একটি দেশাত্মবোধক গান।
 
-   **Remember for the exam**
-   - D. L. Ray's historical plays: ‘সাজাহান’, ‘চন্দ্রগুপ্ত’, ‘মেবার পতন’, ‘নূরজাহান’, ‘রাণা প্রতাপসিংহ’.
-   - His other famous song: ‘বঙ্গ আমার! জননী আমার!’.
-   - His collection of humorous songs: ‘হাসির গান’.
-   - His son Dilip Kumar Roy was also a famous singer.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ডি. এল. রায়ের ঐতিহাসিক নাটক: ‘সাজাহান’, ‘চন্দ্রগুপ্ত’, ‘মেবার পতন’, ‘নূরজাহান’, ‘রাণা প্রতাপসিংহ’।
+   - তাঁর আরেকটি বিখ্যাত গান: ‘বঙ্গ আমার! জননী আমার!’।
+   - তাঁর হাস্যরসাত্মক গানের সংকলন: ‘হাসির গান’।
+   - তাঁর পুত্র দিলীপকুমার রায়ও ছিলেন খ্যাতিমান সংগীতশিল্পী।
 
    </blockquote>
    </details>
@@ -7819,19 +7819,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) দৌলত কাজী (Daulat Qazi).** ‘সতীময়না ও লোরচন্দ্রানী’ was written by Daulat Qazi, a poet of the Arakan royal court; he died before finishing it, and Alaol completed it later.
+   **সঠিক উত্তর: (খ) দৌলত কাজী।** ‘সতীময়না ও লোরচন্দ্রানী’ লিখেছেন আরাকান রাজসভার কবি দৌলত কাজী; রচনা শেষ করার আগেই তিনি মারা যান, পরে আলাওল তা সম্পূর্ণ করেন।
 
-   Arakan (now Rakhine in Myanmar) had a royal court in the 17th century where Bengali Muslim poets wrote under royal patronage. Daulat Qazi wrote under the patronage of Ashraf Khan, a minister of King Thiri-thu-dhamma. His book is based on a Hindi (Awadhi) tale. It tells the love story of Lor, his faithful wife Mayna, and Chandrani. Daulat Qazi finished about two-thirds of it. Alaol wrote the rest in 1659. Since the work is first his, standard references name Daulat Qazi as its author.
+   সপ্তদশ শতকে আরাকানে (বর্তমান মিয়ানমারের রাখাইন) ছিল এমন এক রাজসভা, যেখানে রাজকীয় পৃষ্ঠপোষকতায় বাঙালি মুসলমান কবিরা সাহিত্যচর্চা করতেন। দৌলত কাজী লিখতেন রাজা থিরি-থু-ধম্মার মন্ত্রী আশরাফ খানের পৃষ্ঠপোষকতায়। তাঁর কাব্যটির উৎস একটি হিন্দি (আওধি) কাহিনি। এতে বর্ণিত হয়েছে লোর, তাঁর সতী স্ত্রী ময়না ও চন্দ্রানীর প্রেমকাহিনি। দৌলত কাজী কাব্যটির প্রায় দুই-তৃতীয়াংশ লিখে যান। বাকি অংশ আলাওল লেখেন ১৬৫৯ সালে। যেহেতু রচনাটি মূলত তাঁরই, তাই প্রমিত সূত্রগুলোতে দৌলত কাজীকেই এর রচয়িতা বলা হয়।
 
-   **Why the other options are wrong**
-   - (ক) আলাওল — only completed the last part; his own masterpiece is ‘পদ্মাবতী’.
-   - (গ) মাগন ঠাকুর — a minister of Arakan and Alaol's patron for ‘পদ্মাবতী’, not the author.
-   - (ঘ) মরদন — an Arakan court poet who wrote ‘নসীরানামা’.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) আলাওল — কেবল শেষ অংশটুকু সম্পূর্ণ করেছেন; তাঁর নিজের শ্রেষ্ঠ রচনা ‘পদ্মাবতী’।
+   - (গ) মাগন ঠাকুর — আরাকানের মন্ত্রী এবং ‘পদ্মাবতী’ রচনায় আলাওলের পৃষ্ঠপোষক, রচয়িতা নন।
+   - (ঘ) মরদন — আরাকান রাজসভার কবি, যিনি লিখেছেন ‘নসীরানামা’।
 
-   **Remember for the exam**
-   - Daulat Qazi is the first poet of the Arakan court and the first to write a *secular* (non-religious, human) love story in Bengali.
-   - Alaol's works: ‘পদ্মাবতী’, ‘সয়ফুলমুলুক বদিউজ্জামাল’, ‘সপ্তপয়কর’, ‘সিকান্দারনামা’, ‘তোহফা’.
-   - Other Arakan court poets: কোরেশী মাগন ঠাকুর (‘চন্দ্রাবতী’), মরদন, আব্দুল করিম খোন্দকার.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - দৌলত কাজী আরাকান রাজসভার প্রথম কবি এবং বাংলায় প্রথম *লৌকিক* (ধর্মনিরপেক্ষ, মানবিক) প্রেমকাহিনির রচয়িতা।
+   - আলাওলের রচনা: ‘পদ্মাবতী’, ‘সয়ফুলমুলুক বদিউজ্জামাল’, ‘সপ্তপয়কর’, ‘সিকান্দারনামা’, ‘তোহফা’।
+   - আরাকান রাজসভার অন্যান্য কবি: কোরেশী মাগন ঠাকুর (‘চন্দ্রাবতী’), মরদন, আব্দুল করিম খোন্দকার।
 
    </blockquote>
    </details>
@@ -7848,18 +7848,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) আহমদ শরীফ (Ahmed Sharif).** The ‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ (Bangla Academy Concise Bengali Dictionary) was edited by Ahmed Sharif.
+   **সঠিক উত্তর: (ঘ) আহমদ শরীফ।** ‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ সম্পাদনা করেছেন আহমদ শরীফ।
 
-   A *dictionary* (অভিধান) lists the words of a language with their meanings and spellings. Bangla Academy has published several Bengali dictionaries, each with a different editor, and exams often ask to match the dictionary to its editor. Ahmed Sharif, a scholar of medieval Bengali literature, edited the concise dictionary, with Shamsuzzaman Khan as associate editor.
+   *অভিধান* হলো এমন গ্রন্থ, যেখানে কোনো ভাষার শব্দগুলো তাদের অর্থ ও বানানসহ তালিকাভুক্ত থাকে। বাংলা একাডেমি একাধিক বাংলা অভিধান প্রকাশ করেছে, প্রতিটির সম্পাদক ভিন্ন; পরীক্ষায় প্রায়ই কোন অভিধানের সম্পাদক কে — এই মিলকরণ জিজ্ঞেস করা হয়। মধ্যযুগের বাংলা সাহিত্যের গবেষক আহমদ শরীফ সংক্ষিপ্ত অভিধানটি সম্পাদনা করেন, সহযোগী সম্পাদক ছিলেন শামসুজ্জামান খান।
 
-   **Why the other options are wrong**
-   - (ক) মুহম্মদ আব্দুল হাই — a linguist known for ‘ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব’; not the editor of a Bangla Academy dictionary.
-   - (খ) মুহম্মদ শহীদুল্লাহ — edited the ‘পূর্ব পাকিস্তানের আঞ্চলিক ভাষার অভিধান’ (dictionary of regional dialects).
-   - (গ) মুহম্মদ এনামুল হক — chief editor of the ‘ব্যবহারিক বাংলা অভিধান’ (practical Bengali dictionary).
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) মুহম্মদ আব্দুল হাই — ‘ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব’-এর জন্য পরিচিত ভাষাবিজ্ঞানী; বাংলা একাডেমির কোনো অভিধানের সম্পাদক নন।
+   - (খ) মুহম্মদ শহীদুল্লাহ — সম্পাদনা করেছেন ‘পূর্ব পাকিস্তানের আঞ্চলিক ভাষার অভিধান’।
+   - (গ) মুহম্মদ এনামুল হক — ‘ব্যবহারিক বাংলা অভিধান’-এর প্রধান সম্পাদক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Bangla Academy dictionary | Editor |
+   | বাংলা একাডেমির অভিধান | সম্পাদক |
    |---|---|
    | সংক্ষিপ্ত বাংলা অভিধান | আহমদ শরীফ |
    | ব্যবহারিক বাংলা অভিধান | মুহম্মদ এনামুল হক |
@@ -7882,20 +7882,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) মাইকেল মধুসূদন দত্ত (Michael Madhusudan Dutt).** Madhusudan introduced *blank verse* (অমিত্রাক্ষর ছন্দ) to Bengali poetry; it reached its full form in his ‘মেঘনাদবধ কাব্য’.
+   **সঠিক উত্তর: (খ) মাইকেল মধুসূদন দত্ত।** বাংলা কবিতায় *অমিত্রাক্ষর ছন্দ* প্রবর্তন করেন মধুসূদনই; আর তা পূর্ণ রূপ পায় তাঁর ‘মেঘনাদবধ কাব্যে’।
 
-   *Blank verse* means verse whose line-ends do not rhyme. Old Bengali পয়ার had 14-syllable lines that always rhymed in pairs and stopped at the end of each line. Madhusudan kept the 14-syllable line but removed the rhyme and let a sentence run on into the next line, stopping wherever the meaning needed. This gave Bengali poetry the freedom and power of Milton's English blank verse. He first tried it in the play ‘পদ্মাবতী’ (1860), then wrote the whole poem ‘তিলোত্তমাসম্ভব কাব্য’ in it, and perfected it in ‘মেঘনাদবধ কাব্য’ (1861).
+   *অমিত্রাক্ষর ছন্দ* মানে এমন পদ্য, যার চরণের শেষে মিল থাকে না। পুরোনো বাংলা পয়ারে ১৪ অক্ষরের চরণ জোড়ায় জোড়ায় সবসময় মিলত এবং প্রতিটি চরণেই থেমে যেত। মধুসূদন ১৪ অক্ষরের চরণ রেখে দিলেন, কিন্তু অন্ত্যমিল তুলে দিলেন এবং বাক্যকে পরের চরণে গড়িয়ে যেতে দিলেন, যাতে অর্থ যেখানে চায় সেখানেই থামা যায়। এতে বাংলা কবিতা পেল মিল্টনের ইংরেজি blank verse-এর মতো স্বাধীনতা ও শক্তি। তিনি প্রথম এটি প্রয়োগ করেন ‘পদ্মাবতী’ নাটকে (১৮৬০), এরপর এই ছন্দেই লেখেন পূর্ণাঙ্গ কাব্য ‘তিলোত্তমাসম্ভব কাব্য’, আর একে পূর্ণতা দেন ‘মেঘনাদবধ কাব্যে’ (১৮৬১)।
 
-   **Why the other options are wrong**
-   - (ক) প্রমথ চৌধুরী — made the colloquial prose style (চলিত রীতি) popular; nothing to do with blank verse.
-   - (গ) বঙ্কিমচন্দ্র চট্টোপাধ্যায় — a novelist; did not create any poetic metre.
-   - (ঘ) রবীন্দ্রনাথ ঠাকুর — made famous use of মুক্তক verse (‘বলাকা’), but blank verse came before him.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) প্রমথ চৌধুরী — চলিত রীতির গদ্যকে জনপ্রিয় করেছেন; অমিত্রাক্ষর ছন্দের সঙ্গে তাঁর সম্পর্ক নেই।
+   - (গ) বঙ্কিমচন্দ্র চট্টোপাধ্যায় — ঔপন্যাসিক; কোনো ছন্দের স্রষ্টা নন।
+   - (ঘ) রবীন্দ্রনাথ ঠাকুর — মুক্তক ছন্দের বিখ্যাত ব্যবহারকারী (‘বলাকা’), তবে অমিত্রাক্ষর ছন্দ এসেছে তাঁরও আগে।
 
-   **Remember for the exam**
-   - Madhusudan's firsts: first Bengali epic (‘মেঘনাদবধ কাব্য’), first sonnets (‘চতুর্দশপদী কবিতাবলী’, 1866), first tragedy (‘কৃষ্ণকুমারী’), first true Bengali drama (‘শর্মিষ্ঠা’, 1859), first farces (‘একেই কি বলে সভ্যতা’, ‘বুড়ো সালিকের ঘাড়ে রোঁ’).
-   - He called the sonnet *চতুর্দশপদী*.
-   - Blank verse is a form of অক্ষরবৃত্ত metre with 14-syllable lines.
-   - In ‘মেঘনাদবধ কাব্য’ he made Ravana and Meghnad the heroes.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মধুসূদনের ‘প্রথম’গুলো: প্রথম বাংলা মহাকাব্য (‘মেঘনাদবধ কাব্য’), প্রথম সনেট (‘চতুর্দশপদী কবিতাবলী’, ১৮৬৬), প্রথম ট্র্যাজেডি (‘কৃষ্ণকুমারী’), প্রথম সার্থক বাংলা নাটক (‘শর্মিষ্ঠা’, ১৮৫৯), প্রথম প্রহসন (‘একেই কি বলে সভ্যতা’, ‘বুড়ো সালিকের ঘাড়ে রোঁ’)।
+   - সনেটের বাংলা নাম তিনিই দেন *চতুর্দশপদী*।
+   - অমিত্রাক্ষর ছন্দ হলো অক্ষরবৃত্ত ছন্দেরই একটি রূপ, যেখানে চরণ ১৪ অক্ষরের।
+   - ‘মেঘনাদবধ কাব্যে’ তিনি রাবণ ও মেঘনাদকেই করেছেন নায়ক।
 
    </blockquote>
    </details>
@@ -7912,19 +7912,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) বিহারীলাল চক্রবর্তী (Biharilal Chakraborty).** Rabindranath Tagore called Biharilal Chakraborty the *ভোরের পাখি* (bird of the dawn) of Bengali poetry.
+   **সঠিক উত্তর: (ঘ) বিহারীলাল চক্রবর্তী।** রবীন্দ্রনাথ ঠাকুর বিহারীলাল চক্রবর্তীকে বাংলা কবিতার *ভোরের পাখি* বলে অভিহিত করেছিলেন।
 
-   Biharilal (1835–1894) is known as the pioneer of modern Bengali *lyric poetry* (গীতিকবিতা). A lyric poem expresses the poet's own personal feelings, like a song, instead of telling a long story about gods or kings. Before him, most Bengali poetry was long narrative verse. Biharilal was the first to write in this personal, musical way, so he began a new ‘morning’ in Bengali poetry. Young Tagore admired him and treated him as his poetic guru; he praised him as the bird that sings at dawn.
+   বিহারীলাল (১৮৩৫–১৮৯৪) পরিচিত আধুনিক বাংলা *গীতিকবিতার* পথিকৃৎ হিসেবে। গীতিকবিতায় কবি দেবতা বা রাজার দীর্ঘ কাহিনি না বলে, গানের মতো করে প্রকাশ করেন নিজের ব্যক্তিগত অনুভূতি। তাঁর আগে বাংলা কবিতার বেশির ভাগই ছিল দীর্ঘ আখ্যানকাব্য। এই ব্যক্তিগত, সুরেলা ধারায় প্রথম লেখেন বিহারীলালই, তাই তাঁর হাত ধরেই বাংলা কবিতায় শুরু হয় নতুন এক ‘ভোর’। তরুণ রবীন্দ্রনাথ তাঁকে কাব্যগুরু মানতেন এবং ভোরবেলায় গান গাওয়া পাখির সঙ্গে তুলনা করে তাঁর প্রশংসা করেন।
 
-   **Why the other options are wrong**
-   - (ক) কাজী নজরুল ইসলাম — called the বিদ্রোহী কবি (rebel poet).
-   - (খ) রাজ শেখর বসু — a humour writer, known by the pen name ‘পরশুরাম’.
-   - (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর — called the father of Bengali prose, not the bird of the dawn.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) কাজী নজরুল ইসলাম — তাঁকে বলা হয় বিদ্রোহী কবি।
+   - (খ) রাজশেখর বসু — হাস্যরসের লেখক, পরিচিত ‘পরশুরাম’ ছদ্মনামে।
+   - (গ) ঈশ্বরচন্দ্র বিদ্যাসাগর — তাঁকে বলা হয় বাংলা গদ্যের জনক, ভোরের পাখি নয়।
 
-   **Remember for the exam**
-   - Biharilal's books: ‘সারদামঙ্গল’ (best-known), ‘বঙ্গসুন্দরী’, ‘নিসর্গ সন্দর্শন’, ‘সাধের আসন’.
-   - Title: father of modern Bengali lyric poetry (আধুনিক গীতিকবিতার জনক).
-   - Other titles: বাংলা গদ্যের জনক — বিদ্যাসাগর; সাহিত্য সম্রাট — বঙ্কিমচন্দ্র; বিদ্রোহী কবি — নজরুল.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিহারীলালের গ্রন্থ: ‘সারদামঙ্গল’ (সবচেয়ে পরিচিত), ‘বঙ্গসুন্দরী’, ‘নিসর্গ সন্দর্শন’, ‘সাধের আসন’।
+   - উপাধি: আধুনিক বাংলা গীতিকবিতার জনক।
+   - অন্যান্য উপাধি: বাংলা গদ্যের জনক — বিদ্যাসাগর; সাহিত্য সম্রাট — বঙ্কিমচন্দ্র; বিদ্রোহী কবি — নজরুল।
 
    </blockquote>
    </details>
@@ -7941,24 +7941,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Mahbub Ul Alam Chowdhury.** He wrote the poem 'কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি' ("I have not come to weep, I have come demanding the gallows") on the night of 21 February 1952.
+   **সঠিক উত্তর: (খ) মাহবুব উল আলম চৌধুরী।** ১৯৫২ সালের ২১ ফেব্রুয়ারির রাতেই তিনি লেখেন ‘কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি’ কবিতাটি।
 
-   On 21 February 1952 the police fired on students in Dhaka who were demanding Bangla as a state language. That same night, Mahbub Ul Alam Chowdhury, who was in Chittagong, wrote this long poem. It was read out at a huge rally at Laldighi Maidan, Chittagong. It is known as the **first poem of the Language Movement** (the first Ekushey poem). The government quickly banned it.
+   ১৯৫২ সালের ২১ ফেব্রুয়ারি ঢাকায় বাংলাকে রাষ্ট্রভাষা করার দাবিতে আন্দোলনরত ছাত্রদের ওপর পুলিশ গুলি চালায়। সেই রাতেই চট্টগ্রামে অবস্থানরত মাহবুব উল আলম চৌধুরী এই দীর্ঘ কবিতাটি লেখেন। চট্টগ্রামের লালদীঘি ময়দানে বিশাল এক জনসভায় কবিতাটি পাঠ করা হয়। এটিই পরিচিত **ভাষা আন্দোলনের প্রথম কবিতা** (প্রথম একুশের কবিতা) হিসেবে। সরকার দ্রুতই কবিতাটি নিষিদ্ধ করে।
 
-   Why the other options are wrong:
-   - **Hasan Hafizur Rahman** edited *Ekushey February* (1953), the first collection of writings on the Language Movement. He did not write this poem.
-   - **Helal Hafiz** is famous for the poem *Nishiddho Sompadokiyo* (1969), which begins "Ekhon joubon jar, michhile jabar tar shreshtho somoy".
-   - **Rafiq Azad** wrote the poem *Bhat De Haramjada* (1974).
+   বাকি অপশনগুলো কেন ভুল:
+   - **হাসান হাফিজুর রহমান** সম্পাদনা করেছেন *একুশে ফেব্রুয়ারি* (১৯৫৩) — ভাষা আন্দোলন নিয়ে প্রথম সংকলন। এই কবিতাটি তাঁর লেখা নয়।
+   - **হেলাল হাফিজ** বিখ্যাত *নিষিদ্ধ সম্পাদকীয়* (১৯৬৯) কবিতার জন্য, যার শুরু ‘এখন যৌবন যার, মিছিলে যাবার তার শ্রেষ্ঠ সময়’।
+   - **রফিক আজাদ** লিখেছেন *ভাত দে হারামজাদা* (১৯৭৪) কবিতাটি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | First poem of the Language Movement | 'Kadte Ashini...' — Mahbub Ul Alam Chowdhury |
-   | First collection on the Language Movement | *Ekushey February* (1953) — ed. Hasan Hafizur Rahman |
-   | Song 'Amar bhaier rokte rangano...' | Abdul Gaffar Chowdhury |
-   | Play on the Language Movement | *Kobor* — Munier Chowdhury |
-   | Novel on the Language Movement | *Arek Falgun* — Zahir Raihan |
+   | ভাষা আন্দোলনের প্রথম কবিতা | ‘কাঁদতে আসিনি...’ — মাহবুব উল আলম চৌধুরী |
+   | ভাষা আন্দোলন নিয়ে প্রথম সংকলন | *একুশে ফেব্রুয়ারি* (১৯৫৩) — সম্পাদক হাসান হাফিজুর রহমান |
+   | ‘আমার ভাইয়ের রক্তে রাঙানো...’ গান | আবদুল গাফ্‌ফার চৌধুরী |
+   | ভাষা আন্দোলন নিয়ে নাটক | *কবর* — মুনীর চৌধুরী |
+   | ভাষা আন্দোলন নিয়ে উপন্যাস | *আরেক ফাল্গুন* — জহির রায়হান |
 
    </blockquote>
    </details>
@@ -7975,19 +7975,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Rabindranath Tagore.** These lines come from the poem at the end of Tagore's novel *Shesher Kobita* (1929), the poem that begins 'কালের যাত্রার ধ্বনি শুনিতে কি পাও'.
+   **সঠিক উত্তর: (b) রবীন্দ্রনাথ ঠাকুর।** পঙ্‌ক্তিগুলো নেওয়া হয়েছে রবীন্দ্রনাথের উপন্যাস *শেষের কবিতা* (১৯২৯)-র শেষে থাকা কবিতাটি থেকে, যার শুরু ‘কালের যাত্রার ধ্বনি শুনিতে কি পাও’।
 
-   *Shesher Kobita* ("The Last Poem") is a romantic novel about Amit and Labanya. At the end, Labanya sends Amit a farewell poem. In that poem she says that some day, in a free and idle hour, when a sigh blows from the shore of the past on a spring wind, he should look back and find what she left behind in his heart. The lines in the question ('কোনদিন কর্মহীন পূর্ণ অবকাশে ... ঝরা বকুলের কান্না ব্যথিবে আকাশ') are from this poem. The poem ends with the famous words 'হে বন্ধু, বিদায়'.
+   *শেষের কবিতা* অমিত ও লাবণ্যকে নিয়ে লেখা একটি রোমান্টিক উপন্যাস। শেষ পর্যায়ে লাবণ্য অমিতকে একটি বিদায়ী কবিতা পাঠায়। সেই কবিতায় সে বলে — কোনো একদিন, কর্মহীন পূর্ণ অবকাশে, বসন্তের বাতাসে অতীতের তীর থেকে যখন দীর্ঘশ্বাস বয়ে আসবে, তখন যেন সে পিছু ফিরে তাকায় এবং খুঁজে পায়, তার হৃদয়ে লাবণ্য কী রেখে গেছে। প্রশ্নে উদ্ধৃত পঙ্‌ক্তিগুলো (‘কোনদিন কর্মহীন পূর্ণ অবকাশে ... ঝরা বকুলের কান্না ব্যথিবে আকাশ’) এই কবিতারই অংশ। কবিতাটির সমাপ্তি ঘটে বিখ্যাত সেই কথায় — ‘হে বন্ধু, বিদায়’।
 
-   Why the other options are wrong:
-   - **(a) Shamsur Rahman** — a modern poet of Bangladesh; these lines are not his.
-   - **(c) Kazi Nazrul Islam** — not his poem.
-   - **(d) None of these** — wrong, because option (b) is correct.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) শামসুর রাহমান** — বাংলাদেশের আধুনিক কবি; এই পঙ্‌ক্তি তাঁর নয়।
+   - **(c) কাজী নজরুল ইসলাম** — কবিতাটি তাঁর নয়।
+   - **(d) এগুলোর কোনোটিই নয়** — ভুল, কারণ (b) অপশনটিই সঠিক।
 
-   **Remember for the exam**
-   - *Shesher Kobita* — novel by Tagore (serialised 1928 in *Probashi*, book 1929); main characters **Amit Ray** and **Labanya**.
-   - 'Hey bondhu, biday' — last line of that poem.
-   - Tagore's other famous novels: *Gora*, *Chokher Bali*, *Ghare Baire*, *Chaturanga*, *Jogajog*.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - *শেষের কবিতা* — রবীন্দ্রনাথের উপন্যাস (১৯২৮ সালে *প্রবাসী* পত্রিকায় ধারাবাহিক, গ্রন্থাকারে ১৯২৯); প্রধান চরিত্র **অমিত রায়** ও **লাবণ্য**।
+   - ‘হে বন্ধু, বিদায়’ — ওই কবিতার শেষ চরণ।
+   - রবীন্দ্রনাথের অন্যান্য বিখ্যাত উপন্যাস: *গোরা*, *চোখের বালি*, *ঘরে বাইরে*, *চতুরঙ্গ*, *যোগাযোগ*।
 
    </blockquote>
    </details>
@@ -7999,23 +7999,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: A translated drama (অনুবাদ নাটক).** Munier Chowdhury's 'মুখরা রমণী বশীকরণ' is a Bangla translation of William Shakespeare's comedy *The Taming of the Shrew*.
+   **উত্তর: অনুবাদ নাটক।** মুনীর চৌধুরীর ‘মুখরা রমণী বশীকরণ’ হলো উইলিয়াম শেকসপিয়রের কমেডি *The Taming of the Shrew*-এর বাংলা অনুবাদ।
 
-   A **translated drama** is a play first written in one language and then rewritten in another. Munier Chowdhury (1925–1971) was a playwright, critic and teacher at Dhaka University. Besides his own plays, he translated foreign plays into Bangla. *The Taming of the Shrew* is a comedy about a sharp-tongued woman, Katherine, and the man who tries to "tame" her. The Bangla title means almost the same thing: "taming a sharp-tongued woman".
+   **অনুবাদ নাটক** হলো এমন নাটক, যা প্রথমে এক ভাষায় লেখা হয়েছে, পরে অন্য ভাষায় রূপান্তরিত হয়েছে। মুনীর চৌধুরী (১৯২৫–১৯৭১) ছিলেন নাট্যকার, সমালোচক ও ঢাকা বিশ্ববিদ্যালয়ের শিক্ষক। নিজের মৌলিক নাটকের পাশাপাশি তিনি বিদেশি নাটক বাংলায় অনুবাদ করেছেন। *The Taming of the Shrew* হলো মুখরা নারী ক্যাথরিন এবং তাকে ‘বশে আনতে’ চেষ্টা করা পুরুষটিকে নিয়ে লেখা কমেডি। বাংলা শিরোনামটির অর্থও প্রায় একই — মুখরা রমণীকে বশ করা।
 
-   **Remember for the exam** — Munier Chowdhury's main works:
+   **পরীক্ষার জন্য মনে রাখুন** — মুনীর চৌধুরীর প্রধান রচনা:
 
-   | Work | Type |
+   | রচনা | ধরন |
    |---|---|
-   | *Kobor* (1953) | Original play — Language Movement, written in jail |
-   | *Roktakto Prantor* | Original play — Third Battle of Panipat |
-   | *Chithi*, *Dondokaronno*, *Palashi Barrack* | Original plays |
-   | *Mukhora Romoni Boshikoron* (1970) | Translation of *The Taming of the Shrew* |
-   | *Keu Kichhu Bolte Pare Na* | Translation of Bernard Shaw's *You Never Can Tell* |
-   | *Rupar Kouta* | Translation of Galsworthy's *The Silver Box* |
-   | *Mir Manas*, *Tulonamulok Somalochona* | Literary criticism |
+   | *কবর* (১৯৫৩) | মৌলিক নাটক — ভাষা আন্দোলন, জেলে বসে লেখা |
+   | *রক্তাক্ত প্রান্তর* | মৌলিক নাটক — পানিপথের তৃতীয় যুদ্ধ |
+   | *চিঠি*, *দণ্ডকারণ্য*, *পলাশী ব্যারাক* | মৌলিক নাটক |
+   | *মুখরা রমণী বশীকরণ* (১৯৭০) | *The Taming of the Shrew*-এর অনুবাদ |
+   | *কেউ কিছু বলতে পারে না* | বার্নার্ড শ’র *You Never Can Tell*-এর অনুবাদ |
+   | *রূপার কৌটা* | গলসওয়ার্দির *The Silver Box*-এর অনুবাদ |
+   | *মীর-মানস*, *তুলনামূলক সমালোচনা* | সাহিত্য সমালোচনা |
 
-   He was killed on 14 December 1971 (Martyred Intellectuals Day).
+   ১৯৭১ সালের ১৪ ডিসেম্বর (শহীদ বুদ্ধিজীবী দিবস) তাঁকে হত্যা করা হয়।
 
    </blockquote>
    </details>
@@ -8027,20 +8027,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: The Third Battle of Panipat (পানিপথের তৃতীয় যুদ্ধ).** Munier Chowdhury's historical play *Roktakto Prantor* ("The Blood-Soaked Field", 1959) is set in the Third Battle of Panipat of 1761.
+   **উত্তর: পানিপথের তৃতীয় যুদ্ধ।** মুনীর চৌধুরীর ঐতিহাসিক নাটক *রক্তাক্ত প্রান্তর* (১৯৫৯)-এর পটভূমি ১৭৬১ সালের পানিপথের তৃতীয় যুদ্ধ।
 
-   The Third Battle of Panipat (1761) was fought between the Marathas and the Afghan ruler Ahmad Shah Abdali. In the play, the Maratha general Ibrahim Kardi is a Muslim fighting against a Muslim army, and his wife Zohra stands on the other side. Through this, the play shows that war destroys human love and that humanity is greater than religion or politics. It is a **historical drama** with a tragic end.
+   পানিপথের তৃতীয় যুদ্ধ (১৭৬১) সংঘটিত হয় মারাঠা বাহিনী ও আফগান শাসক আহমদ শাহ আবদালির মধ্যে। নাটকে মারাঠা সেনাপতি ইব্রাহিম কার্দি একজন মুসলমান হয়েও লড়েন মুসলিম বাহিনীর বিরুদ্ধে, আর তাঁর স্ত্রী জোহরা অবস্থান করেন উল্টো পক্ষে। এর মধ্য দিয়ে নাটকটি দেখায়, যুদ্ধ কীভাবে মানুষের ভালোবাসাকে ধ্বংস করে এবং ধর্ম বা রাজনীতির চেয়ে মানবতাই বড়। এটি একটি **ঐতিহাসিক নাটক**, যার পরিণতি বিয়োগান্ত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Battle of Panipat | Year | Winner |
+   | পানিপথের যুদ্ধ | সাল | বিজয়ী |
    |---|---|---|
-   | First | 1526 | Babur (start of the Mughal Empire) |
-   | Second | 1556 | Akbar (Bairam Khan) over Hemu |
-   | Third | 1761 | Ahmad Shah Abdali over the Marathas |
+   | প্রথম | ১৫২৬ | বাবর (মুঘল সাম্রাজ্যের সূচনা) |
+   | দ্বিতীয় | ১৫৫৬ | আকবর (বৈরাম খান), হিমুকে পরাজিত করে |
+   | তৃতীয় | ১৭৬১ | আহমদ শাহ আবদালি, মারাঠাদের পরাজিত করে |
 
-   - Main characters of *Roktakto Prantor*: Ibrahim Kardi and his wife Zohra.
-   - Another Munier Chowdhury play: *Kobor* (Language Movement, 1953).
+   - *রক্তাক্ত প্রান্তর*-এর প্রধান চরিত্র: ইব্রাহিম কার্দি ও তাঁর স্ত্রী জোহরা।
+   - মুনীর চৌধুরীর আরেকটি নাটক: *কবর* (ভাষা আন্দোলন, ১৯৫৩)।
 
    </blockquote>
    </details>
@@ -8052,21 +8052,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Fairy tales (রূপকথা).** 'ঠাকুরমার ঝুলি' is a collection of Bengali fairy tales and folk tales, compiled by Dakshinaranjan Mitra Majumder and published in 1907.
+   **উত্তর: রূপকথা।** ‘ঠাকুরমার ঝুলি’ হলো বাংলা রূপকথা ও লোককাহিনির সংকলন, যা সংগ্রহ ও সংকলন করেছেন দক্ষিণারঞ্জন মিত্র মজুমদার এবং প্রকাশিত হয় ১৯০৭ সালে।
 
-   A **fairy tale** (*rupkotha*) is a story for children full of magic, kings, princes, demons and talking animals. Dakshinaranjan collected these stories as they were told orally by grandmothers in rural Bengal and wrote them down. The title means "Grandmother's Bag". Rabindranath Tagore wrote its introduction. Famous stories in it include *Kolaboti Rajkonna*, *Saat Bhai Champa* and *Neelkomol Ar Lalkomol*.
+   **রূপকথা** হলো শিশুদের জন্য লেখা এমন গল্প, যা ভরা থাকে জাদু, রাজা, রাজপুত্র, রাক্ষস আর কথা বলা প্রাণীতে। গ্রামবাংলার ঠাকুরমারা মুখে মুখে যে গল্পগুলো বলতেন, দক্ষিণারঞ্জন সেগুলো সংগ্রহ করে লিখে রাখেন। নামের অর্থ ‘ঠাকুরমার ঝোলা’। রবীন্দ্রনাথ ঠাকুর এর ভূমিকা লিখে দিয়েছিলেন। এর বিখ্যাত গল্পগুলোর মধ্যে আছে *কলাবতী রাজকন্যা*, *সাত ভাই চম্পা* ও *নীলকমল আর লালকমল*।
 
-   **Remember for the exam** — Dakshinaranjan's other collections:
+   **পরীক্ষার জন্য মনে রাখুন** — দক্ষিণারঞ্জনের অন্যান্য সংকলন:
 
-   | Book | Meaning / type |
+   | গ্রন্থ | অর্থ / ধরন |
    |---|---|
-   | *Thakurmar Jhuli* (1907) | Fairy tales |
-   | *Thakurdadar Jhuli* | Folk stories |
-   | *Thandidir Tholay* | Folk stories |
-   | *Dadamoshayer Tholay* | Folk stories |
+   | *ঠাকুরমার ঝুলি* (১৯০৭) | রূপকথা |
+   | *ঠাকুরদাদার ঝুলি* | লোককাহিনি |
+   | *ঠান্‌দিদির থলে* | লোককাহিনি |
+   | *দাদামশায়ের থলে* | লোককাহিনি |
 
-   - Tagore wrote the introduction of *Thakurmar Jhuli*.
-   - *Tuntunir Boi* (children's stories) is by Upendrakishore Ray Chowdhury, not Dakshinaranjan.
+   - *ঠাকুরমার ঝুলি*-র ভূমিকা লিখেছেন রবীন্দ্রনাথ।
+   - *টুনটুনির বই* (শিশুতোষ গল্প) উপেন্দ্রকিশোর রায়চৌধুরীর রচনা, দক্ষিণারঞ্জনের নয়।
 
    </blockquote>
    </details>
@@ -8078,16 +8078,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Nirad C. Chaudhuri (নীরদচন্দ্র চৌধুরী).** 'আত্মঘাতী বাঙালি' ("The Self-Destructive Bengali", 1988) is a Bangla essay book by Nirad C. Chaudhuri.
+   **উত্তর: নীরদচন্দ্র চৌধুরী।** ‘আত্মঘাতী বাঙালি’ (১৯৮৮) নীরদচন্দ্র চৌধুরীর লেখা একটি বাংলা প্রবন্ধগ্রন্থ।
 
-   Nirad C. Chaudhuri (1897–1999) was a Bengali writer who wrote mostly in English. He became famous for *The Autobiography of an Unknown Indian* (1951). Later in life he also wrote a few books in Bangla. In *Atmaghati Bangali* he argues, in essay form, that Bengalis harmed themselves through their own social and political mistakes. An **essay book** (*probondho grontho*) is a non-fiction book of reasoned prose writings.
+   নীরদচন্দ্র চৌধুরী (১৮৯৭–১৯৯৯) ছিলেন বাঙালি লেখক, যিনি লিখতেন মূলত ইংরেজিতে। *The Autobiography of an Unknown Indian* (১৯৫১) গ্রন্থের জন্য তিনি খ্যাতি পান। জীবনের পরবর্তী পর্যায়ে তিনি কয়েকটি বাংলা বইও লেখেন। *আত্মঘাতী বাঙালি*-তে তিনি প্রবন্ধের আকারে যুক্তি দেন যে, বাঙালি নিজেদের সামাজিক ও রাজনৈতিক ভুলের মাধ্যমেই নিজেদের ক্ষতি করেছে। **প্রবন্ধগ্রন্থ** হলো যুক্তিনিষ্ঠ গদ্যরচনার সংকলন, যা কথাসাহিত্য নয়।
 
-   **Remember for the exam** — Nirad C. Chaudhuri's books:
-   - *The Autobiography of an Unknown Indian* (1951) — English, his most famous book.
-   - *A Passage to England*, *The Continent of Circe*, *Thy Hand, Great Anarch!* — English.
-   - *Bangali Jibone Romoni* (1968) — his first Bangla book.
-   - *Atmaghati Bangali* (1988) and *Atmaghati Rabindranath* — Bangla essays.
-   - *Aji Hote Shatabarsha Age* — Bangla autobiography.
+   **পরীক্ষার জন্য মনে রাখুন** — নীরদচন্দ্র চৌধুরীর গ্রন্থ:
+   - *The Autobiography of an Unknown Indian* (১৯৫১) — ইংরেজি, তাঁর সবচেয়ে বিখ্যাত বই।
+   - *A Passage to England*, *The Continent of Circe*, *Thy Hand, Great Anarch!* — ইংরেজি।
+   - *বাঙালী জীবনে রমণী* (১৯৬৮) — তাঁর প্রথম বাংলা বই।
+   - *আত্মঘাতী বাঙালি* (১৯৮৮) ও *আত্মঘাতী রবীন্দ্রনাথ* — বাংলা প্রবন্ধ।
+   - *আজি হতে শতবর্ষ আগে* — বাংলা আত্মজীবনী।
 
    </blockquote>
    </details>
