@@ -6533,26 +6533,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Varendra.** The Varendra Research Museum in Rajshahi, set up in 1910, is the first and oldest museum in Bangladesh.
+   **সঠিক উত্তর: (খ) বরেন্দ্র।** ১৯১০ সালে প্রতিষ্ঠিত রাজশাহীর বরেন্দ্র গবেষণা জাদুঘরই বাংলাদেশের প্রথম ও প্রাচীনতম জাদুঘর।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *museum* is a place that collects and displays objects of history, art or science. The Varendra Research Society was formed in 1910 by Sarat Kumar Ray (of the Dighapatia royal family), Akshay Kumar Maitreya and Ramaprasad Chanda. They collected ancient stone sculptures, coins and manuscripts from the Varendra region (the old name of north Bengal). Their collection became the Varendra Research Museum, opened in 1910. Since 1964 it has been run by the University of Rajshahi.
+   *জাদুঘর* হলো এমন জায়গা, যেখানে ইতিহাস, শিল্প বা বিজ্ঞানের নিদর্শন সংগ্রহ ও প্রদর্শন করা হয়। বরেন্দ্র অনুসন্ধান সমিতি গঠিত হয় ১৯১০ সালে, শরৎকুমার রায় (দিঘাপতিয়ার রাজপরিবারের), অক্ষয়কুমার মৈত্রেয় ও রমাপ্রসাদ চন্দের উদ্যোগে। তাঁরা বরেন্দ্র অঞ্চল (উত্তরবঙ্গের পুরোনো নাম) থেকে প্রাচীন পাথরের ভাস্কর্য, মুদ্রা ও পাণ্ডুলিপি সংগ্রহ করেন। তাঁদের সংগ্রহ নিয়েই গড়ে ওঠে বরেন্দ্র গবেষণা জাদুঘর, যা চালু হয় ১৯১০ সালে। ১৯৬৪ সাল থেকে এটি পরিচালনা করছে রাজশাহী বিশ্ববিদ্যালয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Dhaka:** the Dhaka Museum came in 1913; it became the Bangladesh National Museum in 1983.
-   - **Sylhet** and **Chattogram:** their museums (for example the Ethnological Museum in Chattogram, 1965) are much younger.
+   - **ঢাকা:** ঢাকা জাদুঘর প্রতিষ্ঠিত হয় ১৯১৩ সালে; ১৯৮৩ সালে এটি বাংলাদেশ জাতীয় জাদুঘরে পরিণত হয়।
+   - **সিলেট** ও **চট্টগ্রাম:** এদের জাদুঘরগুলো (যেমন চট্টগ্রামের নৃতাত্ত্বিক জাদুঘর, ১৯৬৫) অনেক পরের।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Museum | Place | Year |
+   | জাদুঘর | স্থান | সাল |
    |---|---|---|
-   | Varendra Research Museum (first) | Rajshahi | 1910 |
-   | Dhaka Museum, later National Museum | Shahbag, Dhaka | 1913 (national: 1983) |
-   | Ethnological Museum | Chattogram | 1965 |
-   | Liberation War Museum | Dhaka (Agargaon) | 1996 |
-   | Bangabandhu Memorial Museum | Dhanmondi 32, Dhaka | 1994 |
+   | বরেন্দ্র গবেষণা জাদুঘর (প্রথম) | রাজশাহী | ১৯১০ |
+   | ঢাকা জাদুঘর, পরে জাতীয় জাদুঘর | শাহবাগ, ঢাকা | ১৯১৩ (জাতীয়: ১৯৮৩) |
+   | নৃতাত্ত্বিক জাদুঘর | চট্টগ্রাম | ১৯৬৫ |
+   | মুক্তিযুদ্ধ জাদুঘর | ঢাকা (আগারগাঁও) | ১৯৯৬ |
+   | বঙ্গবন্ধু স্মৃতি জাদুঘর | ধানমন্ডি ৩২, ঢাকা | ১৯৯৪ |
 
    </blockquote>
    </details>
@@ -6569,29 +6569,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Noakhali.** At the time of this 2021 exam, Bhasan Char was officially part of Hatiya Upazila in Noakhali district.
+   **সঠিক উত্তর: (গ) নোয়াখালী।** ২০২১ সালের এই পরীক্ষার সময় ভাসানচর সরকারিভাবে নোয়াখালী জেলার হাতিয়া উপজেলার অংশ ছিল।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Bhasan Char is a young island (*char*) formed from silt in the Meghna estuary, in the Bay of Bengal. *Bhasan* means "floating", because the land rose out of the water only in recent decades. In 2017 a government gazette placed it under Hatiya Upazila, Noakhali, and from December 2020 the government moved Rohingya refugees there from the Cox's Bazar camps. So in 2021 the correct answer was Noakhali.
+   ভাসানচর বঙ্গোপসাগরের মেঘনা মোহনায় পলি জমে গড়ে ওঠা নতুন একটি দ্বীপ (*চর*)। *ভাসান* শব্দটি এসেছে ‘ভেসে ওঠা’ থেকে, কারণ ভূখণ্ডটি পানির ওপর জেগে উঠেছে সাম্প্রতিক কয়েক দশকেই। ২০১৭ সালে সরকারি এক গেজেটে একে নোয়াখালীর হাতিয়া উপজেলার অধীনে আনা হয়, আর ২০২০ সালের ডিসেম্বর থেকে সরকার কক্সবাজারের ক্যাম্প থেকে রোহিঙ্গা শরণার্থীদের সেখানে স্থানান্তর শুরু করে। তাই ২০২১ সালে সঠিক উত্তর ছিল নোয়াখালী।
 
-   **Update:** Residents of Sandwip (Chattogram) had long claimed the island. After a technical committee's mapping, the Ministry of Land decided in January 2026 that Bhasan Char's mouzas belong to **Sandwip Upazila, Chattogram**. For an exam held after that change, Chattogram would be the answer.
+   **হালনাগাদ:** সন্দ্বীপের (চট্টগ্রাম) বাসিন্দারা দীর্ঘদিন ধরে দ্বীপটির দাবি জানিয়ে আসছিলেন। একটি কারিগরি কমিটির মানচিত্রায়ণের পর ভূমি মন্ত্রণালয় ২০২৬ সালের জানুয়ারিতে সিদ্ধান্ত নেয় যে ভাসানচরের মৌজাগুলো **চট্টগ্রামের সন্দ্বীপ উপজেলার** অন্তর্ভুক্ত। সেই পরিবর্তনের পরে অনুষ্ঠিত কোনো পরীক্ষায় উত্তর হবে চট্টগ্রাম।
 
-   **Why the other options are wrong (for 2021)**
+   **বাকি অপশনগুলো কেন ভুল (২০২১ সালের প্রেক্ষাপটে)**
 
-   - **Chattogram:** Sandwip's claim was accepted only in 2026.
-   - **Bhola:** a separate island district further west.
-   - **Cox's Bazar:** where the main Rohingya camps (Kutupalong) are, not Bhasan Char.
+   - **চট্টগ্রাম:** সন্দ্বীপের দাবি গৃহীত হয়েছে কেবল ২০২৬ সালে।
+   - **ভোলা:** আরও পশ্চিমে অবস্থিত আলাদা একটি দ্বীপজেলা।
+   - **কক্সবাজার:** এখানে প্রধান রোহিঙ্গা ক্যাম্পগুলো (কুতুপালং), ভাসানচর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Island | District |
+   | দ্বীপ | জেলা |
    |---|---|
-   | Bhasan Char | Noakhali (to 2025); Chattogram/Sandwip (from 2026) |
-   | Nijhum Dwip | Noakhali (Hatiya) |
-   | Saint Martin's Island | Cox's Bazar |
-   | Moheshkhali (only hilly island) | Cox's Bazar |
-   | Bhola (largest island) | Bhola |
+   | ভাসানচর | নোয়াখালী (২০২৫ পর্যন্ত); চট্টগ্রাম/সন্দ্বীপ (২০২৬ থেকে) |
+   | নিঝুম দ্বীপ | নোয়াখালী (হাতিয়া) |
+   | সেন্ট মার্টিন্স দ্বীপ | কক্সবাজার |
+   | মহেশখালী (একমাত্র পাহাড়ি দ্বীপ) | কক্সবাজার |
+   | ভোলা (বৃহত্তম দ্বীপ) | ভোলা |
 
    </blockquote>
    </details>
@@ -6608,27 +6608,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 200 nautical miles.** Under the UN Convention on the Law of the Sea (UNCLOS) 1982, a country's Exclusive Economic Zone reaches up to 200 nautical miles from its coastal baseline.
+   **সঠিক উত্তর: (খ) ২০০ নটিক্যাল মাইল।** জাতিসংঘের সমুদ্র আইন সংক্রান্ত সনদ (আনক্লস) ১৯৮২ অনুযায়ী কোনো দেশের একচ্ছত্র অর্থনৈতিক অঞ্চল উপকূলীয় ভিত্তিরেখা থেকে ২০০ নটিক্যাল মাইল পর্যন্ত বিস্তৃত।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   An *Exclusive Economic Zone (EEZ)* is the sea area where a coastal country alone has the right to fish and to explore oil, gas and other resources. The *baseline* is the line along the coast from which all sea zones are measured. One *nautical mile* is 1.852 km, so 200 nautical miles is about 370 km. Other ships can still sail through the EEZ freely; only the resources belong to the coastal country.
+   *একচ্ছত্র অর্থনৈতিক অঞ্চল (ইইজেড)* হলো সমুদ্রের সেই এলাকা, যেখানে মাছ ধরা এবং তেল, গ্যাস ও অন্যান্য সম্পদ অনুসন্ধানের অধিকার কেবল উপকূলীয় দেশটিরই। *ভিত্তিরেখা* হলো উপকূল বরাবর সেই রেখা, যেখান থেকে সমুদ্রের সব অঞ্চল মাপা হয়। এক *নটিক্যাল মাইল* সমান ১.৮৫২ কিলোমিটার, অর্থাৎ ২০০ নটিক্যাল মাইল প্রায় ৩৭০ কিলোমিটার। অন্য দেশের জাহাজ ইইজেডের ভেতর দিয়ে অবাধে চলাচল করতে পারে; কেবল সম্পদের অধিকারটুকুই উপকূলীয় দেশের।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **100 nautical miles:** no UNCLOS zone ends at this distance.
-   - **300 and 400 nautical miles:** beyond the EEZ limit. Only the continental shelf can sometimes extend to a maximum of 350 nautical miles.
+   - **১০০ নটিক্যাল মাইল:** আনক্লসের কোনো অঞ্চলই এই দূরত্বে শেষ হয় না।
+   - **৩০০ ও ৪০০ নটিক্যাল মাইল:** ইইজেডের সীমার বাইরে। কেবল মহীসোপান কোনো কোনো ক্ষেত্রে সর্বোচ্চ ৩৫০ নটিক্যাল মাইল পর্যন্ত বিস্তৃত হতে পারে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Zone (from baseline) | Width |
+   | অঞ্চল (ভিত্তিরেখা থেকে) | বিস্তার |
    |---|---|
-   | Territorial sea (full sovereignty) | 12 nautical miles |
-   | Contiguous zone | 24 nautical miles |
-   | Exclusive Economic Zone | 200 nautical miles |
-   | Continental shelf | up to 350 nautical miles |
+   | রাষ্ট্রীয় সমুদ্রসীমা (পূর্ণ সার্বভৌমত্ব) | ১২ নটিক্যাল মাইল |
+   | সংলগ্ন অঞ্চল | ২৪ নটিক্যাল মাইল |
+   | একচ্ছত্র অর্থনৈতিক অঞ্চল | ২০০ নটিক্যাল মাইল |
+   | মহীসোপান | সর্বোচ্চ ৩৫০ নটিক্যাল মাইল |
 
-   - Bangladesh won its sea-boundary cases against Myanmar (ITLOS, 2012) and India (Hague arbitration, 2014), gaining about 1,18,813 sq km of sea area.
+   - মিয়ানমারের (ইটলস, ২০১২) ও ভারতের (হেগ সালিশ, ২০১৪) বিরুদ্ধে সমুদ্রসীমা মামলায় বাংলাদেশ জয়ী হয় এবং প্রায় ১,১৮,৮১৩ বর্গকিলোমিটার সমুদ্র এলাকা পায়।
 
    </blockquote>
    </details>
@@ -6645,25 +6645,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Lahore.** Sheikh Mujibur Rahman put forward the historic Six-Point programme at a conference of opposition parties in Lahore in February 1966.
+   **সঠিক উত্তর: (গ) লাহোর।** শেখ মুজিবুর রহমান ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে বিরোধী দলগুলোর এক সম্মেলনে ঐতিহাসিক ছয় দফা কর্মসূচি উত্থাপন করেন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The *Six-Point programme* was a set of demands for full self-rule (*autonomy*) for East Pakistan. Sheikh Mujib placed it before the subjects committee of the all-party opposition conference in Lahore on 5 February 1966, and announced it publicly there on 6 February. The West Pakistani leaders refused even to discuss it. Back home, the Awami League adopted it, and on 7 June 1966 a general strike for the Six Points took place; this date is now observed as **Six-Point Day**. The programme is called the **"Magna Carta"** (charter of freedom) of the Bengali nation.
+   *ছয় দফা কর্মসূচি* ছিল পূর্ব পাকিস্তানের পূর্ণ স্বশাসনের (*স্বায়ত্তশাসনের*) দাবিনামা। শেখ মুজিব ১৯৬৬ সালের ৫ ফেব্রুয়ারি লাহোরে সর্বদলীয় বিরোধী সম্মেলনের বিষয় নির্ধারণী কমিটিতে এটি উত্থাপন করেন এবং ৬ ফেব্রুয়ারি সেখানেই প্রকাশ্যে ঘোষণা করেন। পশ্চিম পাকিস্তানি নেতারা এ নিয়ে আলোচনা করতেও রাজি হননি। দেশে ফিরে আওয়ামী লীগ এটি গ্রহণ করে, আর ১৯৬৬ সালের ৭ জুন ছয় দফার দাবিতে হরতাল পালিত হয়; এই দিনটিই এখন **ছয় দফা দিবস** হিসেবে পালিত হয়। কর্মসূচিটিকে বলা হয় বাঙালি জাতির **‘ম্যাগনা কার্টা’** (মুক্তির সনদ)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Islamabad:** the capital, but not where the demands were placed.
-   - **Dhaka:** the Awami League approved the programme in Dhaka later, but it was first announced in Lahore.
-   - **Karachi:** not linked with the announcement.
+   - **ইসলামাবাদ:** রাজধানী হলেও দাবিগুলো সেখানে উত্থাপিত হয়নি।
+   - **ঢাকা:** আওয়ামী লীগ পরে ঢাকায় কর্মসূচিটি অনুমোদন করে, তবে প্রথম ঘোষণা হয়েছিল লাহোরে।
+   - **করাচি:** ঘোষণার সঙ্গে সম্পর্কিত নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Announced: 5-6 February 1966, Lahore.
-   - Six-Point Day: 7 June.
-   - Called: "Magna Carta of the Bengali nation" / "charter of freedom".
-   - Main idea of each point: federation on the Lahore Resolution; centre keeps only defence and foreign affairs; separate currency or safeguards; taxes with the provinces; separate foreign exchange accounts; separate militia for East Pakistan.
-   - The Lahore Resolution itself was moved by A. K. Fazlul Huq in 1940.
+   - ঘোষণা: ৫-৬ ফেব্রুয়ারি ১৯৬৬, লাহোর।
+   - ছয় দফা দিবস: ৭ জুন।
+   - যে নামে পরিচিত: ‘বাঙালি জাতির ম্যাগনা কার্টা’ / ‘মুক্তির সনদ’।
+   - প্রতিটি দফার মূল কথা: লাহোর প্রস্তাবের ভিত্তিতে যুক্তরাষ্ট্রীয় কাঠামো; কেন্দ্রের হাতে কেবল প্রতিরক্ষা ও পররাষ্ট্র; পৃথক মুদ্রা বা রক্ষাকবচ; করারোপের ক্ষমতা প্রদেশের হাতে; পৃথক বৈদেশিক মুদ্রার হিসাব; পূর্ব পাকিস্তানের জন্য পৃথক মিলিশিয়া।
+   - লাহোর প্রস্তাবটি ১৯৪০ সালে উত্থাপন করেছিলেন এ কে ফজলুল হক।
 
    </blockquote>
    </details>
@@ -6680,27 +6680,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) the fish-stock option ("matro matsya bhandar").** The Halda river is famous as the natural breeding ground of carp fish. The option text seems to be a misprint of *matri matsya* ("mother fish"), but it is the only option about fish breeding, so it is the intended answer.
+   **সঠিক উত্তর: (ক) মৎস্য ভান্ডার সংক্রান্ত অপশনটি (‘মাত্র মৎস্য ভান্ডার’)।** হালদা নদী বিখ্যাত কার্প মাছের প্রাকৃতিক প্রজননক্ষেত্র হিসেবে। অপশনের লেখাটি সম্ভবত *মাতৃ মৎস্য* (‘মা মাছ’)-এর মুদ্রণ-ত্রুটি, তবে মাছের প্রজনন নিয়ে এটিই একমাত্র অপশন, তাই এটিই উদ্দিষ্ট উত্তর।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The Halda rises in the Ramgarh hills (Khagrachhari) and flows through Fatikchhari, Hathazari and Raozan in Chattogram before joining the Karnaphuli river. Every year in April-June, after thunderstorms, the mother fish of major Indian carps (*rui*, *katla*, *mrigel*, *kalibaus*) release their eggs in the river. Local collectors gather these fertilised eggs, and fish farms across the country grow fish from them. The Halda is described as the only natural carp breeding river of its kind in Bangladesh, perhaps in South Asia. On 22 December 2020 the government declared it **"Bangabandhu Fisheries Heritage"**.
+   হালদার উৎপত্তি রামগড়ের পাহাড়ে (খাগড়াছড়ি), আর এটি চট্টগ্রামের ফটিকছড়ি, হাটহাজারী ও রাউজান হয়ে কর্ণফুলী নদীতে মিশেছে। প্রতি বছর এপ্রিল-জুনে বজ্রবৃষ্টির পর বড় ভারতীয় কার্পজাতীয় মাছের (*রুই*, *কাতলা*, *মৃগেল*, *কালিবাউশ*) মা মাছ এই নদীতে ডিম ছাড়ে। স্থানীয় সংগ্রাহকরা এই নিষিক্ত ডিম সংগ্রহ করেন, আর সারা দেশের মাছের খামারে সেগুলো থেকে মাছ চাষ হয়। হালদাকে বর্ণনা করা হয় বাংলাদেশের, সম্ভবত দক্ষিণ এশিয়ারও, এ ধরনের একমাত্র প্রাকৃতিক কার্প প্রজনন নদী হিসেবে। ২০২০ সালের ২২ ডিসেম্বর সরকার একে **‘বঙ্গবন্ধু মৎস্য হেরিটেজ’** ঘোষণা করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Tourists (option খ):** the Halda is not known mainly for tourism.
-   - **Ramsar site (option গ):** the Halda is not a Ramsar wetland; Bangladesh's Ramsar sites are the Sundarbans and Tanguar Haor.
-   - **River port (option ঘ):** the Halda is not a river port.
+   - **পর্যটক (অপশন খ):** হালদা মূলত পর্যটনের জন্য পরিচিত নয়।
+   - **রামসার সাইট (অপশন গ):** হালদা রামসার জলাভূমি নয়; বাংলাদেশের রামসার সাইট সুন্দরবন ও টাঙ্গুয়ার হাওর।
+   - **নদীবন্দর (অপশন ঘ):** হালদা কোনো নদীবন্দর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিস্তারিত |
    |---|---|
-   | Famous for | Natural breeding of carp (egg collection) |
-   | Origin | Ramgarh hills, Khagrachhari |
-   | Falls into | Karnaphuli river |
-   | Heritage status | Bangabandhu Fisheries Heritage (2020) |
-   | Ramsar sites of Bangladesh | Sundarbans (1992), Tanguar Haor (2000) |
+   | যে কারণে বিখ্যাত | কার্প মাছের প্রাকৃতিক প্রজনন (ডিম সংগ্রহ) |
+   | উৎপত্তি | রামগড়ের পাহাড়, খাগড়াছড়ি |
+   | যেখানে মিশেছে | কর্ণফুলী নদী |
+   | হেরিটেজ মর্যাদা | বঙ্গবন্ধু মৎস্য হেরিটেজ (২০২০) |
+   | বাংলাদেশের রামসার সাইট | সুন্দরবন (১৯৯২), টাঙ্গুয়ার হাওর (২০০০) |
 
    </blockquote>
    </details>
@@ -6717,22 +6717,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Dhaka.** The *Crack Platoon* was an urban guerrilla group of Sector 2 that carried out attacks inside Dhaka city in 1971.
+   **সঠিক উত্তর: (গ) ঢাকা।** *ক্র্যাক প্লাটুন* ছিল ২ নম্বর সেক্টরের শহুরে গেরিলা দল, যারা ১৯৭১ সালে ঢাকা শহরের ভেতরে আক্রমণ চালাত।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *guerrilla* is a fighter who makes quick surprise attacks and then disappears, instead of fighting in open battle. In 1971 Sector Commander Khaled Mosharraf and Captain ATM Haider trained a group of young Dhaka men at Melaghar camp in Tripura. They were sent back into Dhaka to show the world that the city was not under Pakistani control. Their best-known action was the grenade attack on the **Hotel Intercontinental** (now InterContinental Dhaka), while foreign delegates were staying there in June 1971. They also blew up power stations. Members included Shafi Imam Rumi, Bodiul Alam, Kazi Kamal Uddin and Habibul Alam. Rumi's mother, Jahanara Imam, wrote about them in *Ekattorer Dinguli*.
+   *গেরিলা* হলো সেই যোদ্ধা, যিনি খোলা যুদ্ধের বদলে দ্রুত আকস্মিক আঘাত হেনে মিলিয়ে যান। ১৯৭১ সালে সেক্টর কমান্ডার খালেদ মোশাররফ ও ক্যাপ্টেন এ টি এম হায়দার ত্রিপুরার মেলাঘর ক্যাম্পে ঢাকার একদল তরুণকে প্রশিক্ষণ দেন। বিশ্বকে দেখানোর জন্য যে শহরটি পাকিস্তানিদের নিয়ন্ত্রণে নেই, তাঁদের আবার ঢাকায় পাঠানো হয়। তাঁদের সবচেয়ে পরিচিত অভিযান ছিল **হোটেল ইন্টারকন্টিনেন্টালে** (বর্তমান ইন্টারকন্টিনেন্টাল ঢাকা) গ্রেনেড হামলা, ১৯৭১ সালের জুনে, যখন সেখানে বিদেশি প্রতিনিধিরা অবস্থান করছিলেন। তাঁরা বিদ্যুৎকেন্দ্রও উড়িয়ে দিয়েছিলেন। সদস্যদের মধ্যে ছিলেন শফি ইমাম রুমী, বদিউল আলম, কাজী কামাল উদ্দিন ও হাবিবুল আলম। রুমীর মা জাহানারা ইমাম তাঁদের নিয়ে লিখেছেন *একাত্তরের দিনগুলি*-তে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Chattogram, Khulna and Barisal:** these cities had their own resistance groups, but the Crack Platoon worked in Dhaka.
+   - **চট্টগ্রাম, খুলনা ও বরিশাল:** এসব শহরের নিজস্ব প্রতিরোধ দল ছিল, তবে ক্র্যাক প্লাটুন কাজ করত ঢাকায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Crack Platoon: Sector 2, Dhaka, trained at Melaghar.
-   - Shafi Imam Rumi: Crack Platoon member, son of Jahanara Imam (*Shaheed Janani*).
-   - Jahanara Imam's book: *Ekattorer Dinguli*.
-   - Operation Jackpot: the naval commando attack on sea and river ports (August 1971), Sector 10.
+   - ক্র্যাক প্লাটুন: ২ নম্বর সেক্টর, ঢাকা, প্রশিক্ষণ মেলাঘরে।
+   - শফি ইমাম রুমী: ক্র্যাক প্লাটুনের সদস্য, জাহানারা ইমামের (*শহীদ জননী*) ছেলে।
+   - জাহানারা ইমামের বই: *একাত্তরের দিনগুলি*।
+   - অপারেশন জ্যাকপট: সমুদ্র ও নদীবন্দরে নৌ-কমান্ডোদের আক্রমণ (আগস্ট ১৯৭১), ১০ নম্বর সেক্টর।
 
    </blockquote>
    </details>
