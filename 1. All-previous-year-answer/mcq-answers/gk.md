@@ -4431,24 +4431,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ৪ নভেম্বর.** Constitution Day of Bangladesh is 4 November, because the Constituent Assembly adopted the constitution on 4 November 1972.
+   **সঠিক উত্তর: (ক) ৪ নভেম্বর।** বাংলাদেশের সংবিধান দিবস ৪ নভেম্বর, কারণ গণপরিষদ ১৯৭২ সালের ৪ নভেম্বর সংবিধানটি গ্রহণ করে।
 
-   *Constitution Day* (সংবিধান দিবস) marks the day the country's highest law was passed. The Constituent Assembly (গণপরিষদ), made up of members elected in 1970–71, took up the draft on 12 October 1972. On 4 November 1972, in the third reading, it passed the final text. The constitution then came into effect on 16 December 1972. Do not mix up these two dates: **adopted on 4 November**, **effective on 16 December**.
+   *সংবিধান দিবস* সেই দিনটিকে চিহ্নিত করে, যেদিন দেশের সর্বোচ্চ আইনটি পাস হয়। ১৯৭০–৭১ সালে নির্বাচিত সদস্যদের নিয়ে গঠিত গণপরিষদ খসড়াটি হাতে নেয় ১৯৭২ সালের ১২ অক্টোবর। ১৯৭২ সালের ৪ নভেম্বর তৃতীয় পাঠে চূড়ান্ত পাঠটি পাস হয়। এরপর সংবিধান কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২ থেকে। এই দুটি তারিখ গুলিয়ে ফেলা চলবে না: **গৃহীত ৪ নভেম্বর**, **কার্যকর ১৬ ডিসেম্বর**।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(খ) 8 October, (গ) 4 December, (ঘ) 4 January:** None of these dates is linked to adopting or enforcing the constitution.
+   - **(খ) ৮ অক্টোবর, (গ) ৪ ডিসেম্বর, (ঘ) ৪ জানুয়ারি:** এর কোনো তারিখই সংবিধান গ্রহণ বা কার্যকর হওয়ার সঙ্গে যুক্ত নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিস্তারিত |
    |---|---|
-   | Drafting committee | 34 members, head Dr. Kamal Hossain |
-   | Member who refused to sign | Suranjit Sengupta |
-   | Adopted | 4 November 1972 |
-   | Signed by members | 14 December 1972 |
-   | In force | 16 December 1972 |
-   | Four fundamental principles | Nationalism, socialism, democracy, secularism |
+   | খসড়া কমিটি | ৩৪ সদস্য, প্রধান ড. কামাল হোসেন |
+   | যে সদস্য স্বাক্ষর করতে অস্বীকার করেন | সুরঞ্জিত সেনগুপ্ত |
+   | গৃহীত | ৪ নভেম্বর ১৯৭২ |
+   | সদস্যদের স্বাক্ষর | ১৪ ডিসেম্বর ১৯৭২ |
+   | কার্যকর | ১৬ ডিসেম্বর ১৯৭২ |
+   | চার মূলনীতি | জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র, ধর্মনিরপেক্ষতা |
 
    </blockquote>
    </details>
@@ -4466,29 +4466,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) পাবনা (Pabna).** The Bangladesh Sugarcrop Research Institute (BSRI) has its head office at **Ishwardi in Pabna** district.
+   **সঠিক উত্তর: (খ) পাবনা।** বাংলাদেশ চিনি ফসল গবেষণা ইনস্টিটিউটের (বিএসআরআই) প্রধান কার্যালয় পাবনা জেলার **ঈশ্বরদীতে**।
 
-   BSRI does research on sugarcane and other sugar crops, such as sugar beet, palm and date (khejur) for jaggery, and stevia. Its roots go back to a seedling testing station in Dhaka in the 1930s. In **1951** a Sugarcane Research Station was set up at Ishwardi. It became an autonomous institute by law in 1996. On 9 November 2015 its name changed from "Sugar**cane** Research Institute" to "Sugar**crop** Research Institute", and a new law came in 2019.
+   বিএসআরআই আখ ও অন্যান্য চিনি ফসল নিয়ে গবেষণা করে, যেমন সুগারবিট, গুড়ের জন্য তাল ও খেজুর, এবং স্টেভিয়া। এর সূচনা ত্রিশের দশকে ঢাকার একটি চারা পরীক্ষণ কেন্দ্র থেকে। **১৯৫১ সালে** ঈশ্বরদীতে আখ গবেষণা কেন্দ্র স্থাপিত হয়। ১৯৯৬ সালে আইনের মাধ্যমে এটি স্বায়ত্তশাসিত ইনস্টিটিউটে পরিণত হয়। ২০১৫ সালের ৯ নভেম্বর এর নাম ‘**আখ** গবেষণা ইনস্টিটিউট’ থেকে বদলে হয় ‘**চিনি ফসল** গবেষণা ইনস্টিটিউট’, আর নতুন আইন আসে ২০১৯ সালে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) Gazipur:** Home of BARI (agriculture) and BRRI (rice), not the sugarcrop institute.
-   - **(গ) Mymensingh:** Home of BINA (nuclear agriculture) and the fisheries research institute.
-   - **(ঘ) Rajshahi:** Has the Rajshahi sugar mill and some research stations, but not the BSRI head office.
+   - **(ক) গাজীপুর:** এখানে বারি (কৃষি) ও ব্রি (ধান), চিনি ফসল ইনস্টিটিউট নয়।
+   - **(গ) ময়মনসিংহ:** এখানে বিনা (পরমাণু কৃষি) ও মৎস্য গবেষণা ইনস্টিটিউট।
+   - **(ঘ) রাজশাহী:** এখানে রাজশাহী চিনিকল ও কিছু গবেষণা কেন্দ্র আছে, তবে বিএসআরআইয়ের প্রধান কার্যালয় নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Research institute | Location |
+   | গবেষণা ইনস্টিটিউট | অবস্থান |
    |---|---|
-   | Sugarcrop (BSRI) | Ishwardi, Pabna |
-   | Rice (BRRI) | Gazipur |
-   | Agriculture (BARI) | Gazipur |
-   | Nuclear Agriculture (BINA) | Mymensingh |
-   | Fisheries (BFRI) | Mymensingh |
-   | Jute (BJRI) | Dhaka |
-   | Tea (BTRI) | Sreemangal, Moulvibazar |
-   | Livestock (BLRI) | Savar, Dhaka |
-   | Wheat and Maize (BWMRI) | Dinajpur |
+   | চিনি ফসল (বিএসআরআই) | ঈশ্বরদী, পাবনা |
+   | ধান (ব্রি) | গাজীপুর |
+   | কৃষি (বারি) | গাজীপুর |
+   | পরমাণু কৃষি (বিনা) | ময়মনসিংহ |
+   | মৎস্য (বিএফআরআই) | ময়মনসিংহ |
+   | পাট (বিজেআরআই) | ঢাকা |
+   | চা (বিটিআরআই) | শ্রীমঙ্গল, মৌলভীবাজার |
+   | প্রাণিসম্পদ (বিএলআরআই) | সাভার, ঢাকা |
+   | গম ও ভুট্টা (বিডব্লিউএমআরআই) | দিনাজপুর |
 
    </blockquote>
    </details>
@@ -4506,22 +4506,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) ইলা মিত্র (Ila Mitra).** Ila Mitra led the Tebhaga peasant movement among the Santal and other peasants at **Nachole** in Chapainawabganj, so people called her *Nacholer Rani* (Queen of Nachole).
+   **সঠিক উত্তর: (ক) ইলা মিত্র।** ইলা মিত্র চাঁপাইনবাবগঞ্জের **নাচোলে** সাঁওতাল ও অন্যান্য কৃষকদের নিয়ে তেভাগা আন্দোলনের নেতৃত্ব দেন, তাই মানুষ তাঁকে ডাকত *নাচোলের রানি* নামে।
 
-   The *Tebhaga movement* (1946–1950) was a peasant movement in Bengal. "Tebhaga" means "three shares". Sharecroppers (বর্গাচাষি) demanded that they keep **two-thirds** of the crop, and the landlord (jotedar) get only one-third, instead of half. The Communist-led Krishak Sabha organised it. In Nachole, Ila Mitra organised the Santals and peasants. After a clash with police in January 1950 she was arrested, tortured in custody and given a life sentence. She was later released for treatment and lived in West Bengal, where she became an MLA. She died in 2002.
+   *তেভাগা আন্দোলন* (১৯৪৬–১৯৫০) ছিল বাংলার একটি কৃষক আন্দোলন। ‘তেভাগা’ মানে ‘তিন ভাগ’। বর্গাচাষিরা দাবি করেন, ফসলের অর্ধেকের বদলে তাঁরা **দুই-তৃতীয়াংশ** রাখবেন আর জমিদার (জোতদার) পাবেন এক-তৃতীয়াংশ। কমিউনিস্টদের নেতৃত্বাধীন কৃষক সভা এটি সংগঠিত করে। নাচোলে ইলা মিত্র সাঁওতাল ও কৃষকদের সংগঠিত করেন। ১৯৫০ সালের জানুয়ারিতে পুলিশের সঙ্গে সংঘর্ষের পর তিনি গ্রেপ্তার হন, হেফাজতে নির্যাতনের শিকার হন এবং যাবজ্জীবন কারাদণ্ড পান। পরে চিকিৎসার জন্য মুক্তি পেয়ে তিনি পশ্চিমবঙ্গে বসবাস শুরু করেন এবং সেখানে বিধায়ক হন। তিনি মারা যান ২০০২ সালে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(খ) Taramon Bibi:** A freedom fighter of 1971 who received the *Bir Protik* award.
-   - **(গ) Pritilata Waddedar:** Led the 1932 attack on the Pahartali European Club in Chattogram against British rule.
-   - **(ঘ) Jahanara Imam:** Known as *Shaheed Janani*; wrote *Ekattorer Dinguli* and led the movement to try war criminals.
+   - **(খ) তারামন বিবি:** ১৯৭১ সালের মুক্তিযোদ্ধা, যিনি *বীর প্রতীক* খেতাব পেয়েছেন।
+   - **(গ) প্রীতিলতা ওয়াদ্দেদার:** ব্রিটিশ শাসনের বিরুদ্ধে ১৯৩২ সালে চট্টগ্রামের পাহাড়তলী ইউরোপীয় ক্লাবে আক্রমণের নেতৃত্ব দেন।
+   - **(ঘ) জাহানারা ইমাম:** পরিচিত *শহীদ জননী* নামে; লিখেছেন *একাত্তরের দিনগুলি* এবং যুদ্ধাপরাধীদের বিচারের আন্দোলনে নেতৃত্ব দিয়েছেন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Tebhaga demand: two-thirds of the crop for the sharecropper.
-   - Nachole uprising: January 1950, Chapainawabganj.
-   - Ila Mitra's title: **Nacholer Rani** / Rani Ma.
-   - Other peasant movements: Indigo revolt (1859–60), Faraizi movement (Haji Shariatullah), Titumir's Bansher Kella (1831).
+   - তেভাগার দাবি: বর্গাচাষির জন্য ফসলের দুই-তৃতীয়াংশ।
+   - নাচোল বিদ্রোহ: জানুয়ারি ১৯৫০, চাঁপাইনবাবগঞ্জ।
+   - ইলা মিত্রের উপাধি: **নাচোলের রানি** / রানি মা।
+   - অন্যান্য কৃষক আন্দোলন: নীল বিদ্রোহ (১৮৫৯–৬০), ফরায়েজি আন্দোলন (হাজী শরীয়তুল্লাহ), তিতুমীরের বাঁশের কেল্লা (১৮৩১)।
 
    </blockquote>
    </details>
@@ -4538,26 +4538,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) জলাবন (swamp forest).** Ratargul in Sylhet is a **freshwater swamp forest**, famous as the main swamp forest of Bangladesh.
+   **সঠিক উত্তর: (খ) জলাবন।** সিলেটের রাতারগুল একটি **মিঠাপানির জলাবন**, যা বাংলাদেশের প্রধান জলাবন হিসেবে বিখ্যাত।
 
-   A *swamp forest* (জলাবন) is a forest that stands in water for part of the year. At Ratargul, on the Gowain river in **Gowainghat, Sylhet**, the trees stay under about 10–20 feet of water in the rainy season and stand on dry land in winter. Common trees are *hijal*, *koroch* and *barun*, which can live with their roots under water. People call it the "Amazon of Bangladesh". It covers about 3,325 acres, and 504 acres were declared a wildlife sanctuary in 2015. It was long called the country's *only* swamp forest; later surveys found a few smaller ones too.
+   *জলাবন* হলো এমন বন, যা বছরের একটি অংশ পানির নিচে ডুবে থাকে। **সিলেটের গোয়াইনঘাটে** গোয়াইন নদীর তীরে রাতারগুলে বর্ষাকালে গাছগুলো প্রায় ১০–২০ ফুট পানির নিচে থাকে, আর শীতে শুকনো মাটিতে দাঁড়ায়। এখানকার সাধারণ গাছ *হিজল*, *করচ* ও *বরুণ*, যেগুলো শিকড় পানির নিচে রেখেও বাঁচতে পারে। মানুষ একে বলে ‘বাংলাদেশের আমাজন’। এর আয়তন প্রায় ৩,৩২৫ একর, আর ২০১৫ সালে ৫০৪ একরকে বন্যপ্রাণী অভয়ারণ্য ঘোষণা করা হয়। দীর্ঘদিন একে দেশের *একমাত্র* জলাবন বলা হতো; পরবর্তী জরিপে আরও কয়েকটি ছোট জলাবনের সন্ধান মেলে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) Mangrove:** A mangrove forest grows in **salty**, tidal water near the sea, like the Sundarbans. Ratargul has fresh water.
-   - **(গ) Haor:** A haor is a large bowl-shaped wetland (like Hakaluki or Tanguar), not a forest.
-   - **(ঘ) Lake (হ্রদ):** A lake is an open body of water, such as Kaptai lake, not a forest.
+   - **(ক) ম্যানগ্রোভ:** ম্যানগ্রোভ বন জন্মায় সমুদ্রের কাছে **লবণাক্ত**, জোয়ারভাটার পানিতে, যেমন সুন্দরবন। রাতারগুলে পানি মিঠা।
+   - **(গ) হাওর:** হাওর হলো বড় গামলা আকৃতির জলাভূমি (যেমন হাকালুকি বা টাঙ্গুয়ার), কোনো বন নয়।
+   - **(ঘ) হ্রদ:** হ্রদ হলো খোলা জলরাশি, যেমন কাপ্তাই হ্রদ, বন নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Place | Type |
+   | স্থান | ধরন |
    |---|---|
-   | Ratargul (Sylhet) | Freshwater swamp forest |
-   | Sundarbans (Khulna) | Mangrove forest, UNESCO site (1997) |
-   | Hakaluki (Moulvibazar–Sylhet) | Largest haor |
-   | Tanguar haor (Sunamganj) | Ramsar site (2000) |
-   | Kaptai lake (Rangamati) | Largest artificial lake |
-   | Lawachara (Moulvibazar) | Rain forest, national park |
+   | রাতারগুল (সিলেট) | মিঠাপানির জলাবন |
+   | সুন্দরবন (খুলনা) | ম্যানগ্রোভ বন, ইউনেস্কো বিশ্বঐতিহ্য (১৯৯৭) |
+   | হাকালুকি (মৌলভীবাজার–সিলেট) | বৃহত্তম হাওর |
+   | টাঙ্গুয়ার হাওর (সুনামগঞ্জ) | রামসার সাইট (২০০০) |
+   | কাপ্তাই হ্রদ (রাঙামাটি) | বৃহত্তম কৃত্রিম হ্রদ |
+   | লাউয়াছড়া (মৌলভীবাজার) | রেইন ফরেস্ট, জাতীয় উদ্যান |
 
    </blockquote>
    </details>
@@ -4574,27 +4574,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) ১৯৬৬.** Sheikh Mujibur Rahman put forward the Six-Point demand in **February 1966** in Lahore.
+   **সঠিক উত্তর: (ঘ) ১৯৬৬।** শেখ মুজিবুর রহমান ছয় দফা দাবি উত্থাপন করেন **১৯৬৬ সালের ফেব্রুয়ারিতে**, লাহোরে।
 
-   The *Six Points* (ছয় দফা) were demands for autonomy for East Pakistan. On **5 February 1966**, at a conference of opposition parties in Lahore, Sheikh Mujib placed the six points before the subject committee. The other leaders rejected them and called him a separatist. He then made them public. The Awami League adopted the programme later that year, and on **7 June 1966** a general strike was held to support it; that day is observed as "Six-Point Day". The six points are called the **Magna Carta** (charter of freedom) of the Bengalis.
+   *ছয় দফা* ছিল পূর্ব পাকিস্তানের স্বায়ত্তশাসনের দাবি। **১৯৬৬ সালের ৫ ফেব্রুয়ারি** লাহোরে বিরোধী দলগুলোর এক সম্মেলনে শেখ মুজিব বিষয় নির্ধারণী কমিটিতে ছয় দফা উত্থাপন করেন। অন্য নেতারা তা প্রত্যাখ্যান করেন এবং তাঁকে বিচ্ছিন্নতাবাদী বলে আখ্যা দেন। এরপর তিনি দাবিগুলো প্রকাশ্যে ঘোষণা করেন। আওয়ামী লীগ ওই বছরই কর্মসূচিটি গ্রহণ করে, আর **১৯৬৬ সালের ৭ জুন** এর সমর্থনে হরতাল পালিত হয়; সেই দিনটিই ‘ছয় দফা দিবস’ হিসেবে পালিত হয়। ছয় দফাকে বলা হয় বাঙালির **ম্যাগনা কার্টা** (মুক্তির সনদ)।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) 1969:** The year of the mass uprising (গণঅভ্যুত্থান).
-   - **(খ) 1972:** The year of the constitution.
-   - **(গ) 1954:** The year of the United Front (যুক্তফ্রন্ট) election with its 21-point programme.
+   - **(ক) ১৯৬৯:** গণঅভ্যুত্থানের বছর।
+   - **(খ) ১৯৭২:** সংবিধানের বছর।
+   - **(গ) ১৯৫৪:** ২১ দফা কর্মসূচিসহ যুক্তফ্রন্টের নির্বাচনের বছর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Year | Event |
+   | সাল | ঘটনা |
    |---|---|
-   | 1952 | Language Movement |
-   | 1954 | United Front election, 21 points |
-   | 1966 | Six-Point demand (Lahore, 5 Feb) |
-   | 1968 | Agartala Conspiracy Case |
-   | 1969 | Mass uprising; "Bangabandhu" title (23 Feb) |
-   | 1970 | General election |
-   | 1971 | Liberation War |
+   | ১৯৫২ | ভাষা আন্দোলন |
+   | ১৯৫৪ | যুক্তফ্রন্টের নির্বাচন, ২১ দফা |
+   | ১৯৬৬ | ছয় দফা দাবি (লাহোর, ৫ ফেব্রুয়ারি) |
+   | ১৯৬৮ | আগরতলা ষড়যন্ত্র মামলা |
+   | ১৯৬৯ | গণঅভ্যুত্থান; ‘বঙ্গবন্ধু’ উপাধি (২৩ ফেব্রুয়ারি) |
+   | ১৯৭০ | সাধারণ নির্বাচন |
+   | ১৯৭১ | মুক্তিযুদ্ধ |
 
    </blockquote>
    </details>
@@ -4611,24 +4611,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer as keyed: (গ) মেঘনা (Meghna).** School textbooks and most question banks give the Meghna as Bangladesh's longest river (and also its widest). The answer depends on how length is measured, so read the note below.
+   **উত্তরপত্র অনুযায়ী উত্তর: (গ) মেঘনা।** পাঠ্যবই ও বেশির ভাগ প্রশ্নব্যাংকে মেঘনাকেই বাংলাদেশের দীর্ঘতম নদী (এবং প্রশস্ততমও) বলা হয়। দৈর্ঘ্য কীভাবে মাপা হচ্ছে তার ওপর উত্তরটি নির্ভর করে, তাই নিচের টীকাটি পড়ুন।
 
-   The *Meghna* is formed by the Surma and Kushiyara rivers that come down from the Sylhet region. It then joins the Padma at Chandpur and flows into the Bay of Bengal near Bhola. When the Surma–Kushiyara–Meghna chain is counted as one river, it is the longest river flowing **only inside Bangladesh**, which is why textbooks name it.
+   *মেঘনা* গঠিত হয়েছে সিলেট অঞ্চল থেকে নেমে আসা সুরমা ও কুশিয়ারা নদী মিলে। এরপর এটি চাঁদপুরে পদ্মার সঙ্গে মিলিত হয়ে ভোলার কাছে বঙ্গোপসাগরে পড়েছে। সুরমা–কুশিয়ারা–মেঘনা ধারাটিকে একটি নদী ধরলে এটিই **কেবল বাংলাদেশের ভেতর দিয়ে** প্রবাহিত দীর্ঘতম নদী, আর সে কারণেই পাঠ্যবইয়ে এর নাম আসে।
 
-   Official lists measure each named stretch separately and disagree. The Bangladesh Water Development Board's 2011 book, *Rivers of Bangladesh*, gives the longest single river as the **Ichamati** (334 km). The River Conservation Commission's 2023 list names the **Padma** (341 km). Because of this, examiners still treat Meghna as the standard answer for this question.
+   সরকারি তালিকাগুলো প্রতিটি নামাঙ্কিত অংশ আলাদাভাবে মাপে, আর সেগুলোর মধ্যে মিল নেই। বাংলাদেশ পানি উন্নয়ন বোর্ডের ২০১১ সালের বই *রিভার্স অব বাংলাদেশ*-এ দীর্ঘতম একক নদী বলা হয়েছে **ইছামতীকে** (৩৩৪ কিলোমিটার)। নদী রক্ষা কমিশনের ২০২৩ সালের তালিকায় নাম আছে **পদ্মার** (৩৪১ কিলোমিটার)। এ কারণেই পরীক্ষকরা এখনো এই প্রশ্নের আদর্শ উত্তর হিসেবে মেঘনাকেই ধরেন।
 
-   Why the other options are wrong (by the textbook view):
+   বাকি অপশনগুলো কেন ভুল (পাঠ্যবইয়ের দৃষ্টিতে):
 
-   - **(ক) Jamuna:** The main channel of the Brahmaputra after 1787; shorter as a named stretch.
-   - **(খ) Brahmaputra:** Very long overall, but most of it lies in Tibet and India.
-   - **(ঘ) Padma:** The Ganges inside Bangladesh; named the longest only in the 2023 commission list.
+   - **(ক) যমুনা:** ১৭৮৭ সালের পর ব্রহ্মপুত্রের মূল ধারা; নামাঙ্কিত অংশ হিসেবে এটি ছোট।
+   - **(খ) ব্রহ্মপুত্র:** সামগ্রিকভাবে অত্যন্ত দীর্ঘ, তবে এর বেশির ভাগই তিব্বত ও ভারতে।
+   - **(ঘ) পদ্মা:** বাংলাদেশের ভেতরের গঙ্গা; দীর্ঘতম বলা হয়েছে কেবল ২০২৩ সালের কমিশনের তালিকায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Widest river: **Meghna**.
-   - Common rivers: 57 (India 54, Myanmar 3).
-   - Padma + Jamuna meet at **Goalundo (Rajbari)**; Padma + Meghna meet at **Chandpur**.
-   - River that rises and ends inside Bangladesh: **Halda**.
+   - প্রশস্ততম নদী: **মেঘনা**।
+   - অভিন্ন নদী: ৫৭টি (ভারত ৫৪, মিয়ানমার ৩)।
+   - পদ্মা ও যমুনা মিলিত হয়েছে **গোয়ালন্দে (রাজবাড়ী)**; পদ্মা ও মেঘনা মিলিত হয়েছে **চাঁদপুরে**।
+   - যে নদীর উৎপত্তি ও সমাপ্তি বাংলাদেশের ভেতরেই: **হালদা**।
 
    </blockquote>
    </details>
