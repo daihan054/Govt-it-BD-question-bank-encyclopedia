@@ -4626,32 +4626,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 24.** The area of a rhombus is half the product of its two diagonals: ½ × 8 × 6 = 24 square metres.
+   **সঠিক উত্তর: (খ) ২৪।** রম্বসের ক্ষেত্রফল হলো তার দুই কর্ণের গুণফলের অর্ধেক: ½ × 8 × 6 = ২৪ বর্গমিটার।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   A *rhombus* is a four-sided shape whose four sides are all equal. Its two *diagonals* (the lines joining opposite corners) cut each other in half at a right angle. These two diagonals split the rhombus into four equal right triangles. If you add up their areas you get:
+   *রম্বস* হলো এমন চতুর্ভুজ যার চারটি বাহুই সমান। এর দুটি *কর্ণ* (বিপরীত কোণ জোড়া লাগানো রেখা) পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে। এই দুটি কর্ণ রম্বসটিকে চারটি সমান সমকোণী ত্রিভুজে ভাগ করে। সেগুলোর ক্ষেত্রফল যোগ করলে পাওয়া যায়:
 
-   $$\text{Area} = \tfrac{1}{2} \times d_1 \times d_2 = \tfrac{1}{2} \times 8 \times 6 = 24 \text{ m}^2$$
+   $$\text{ক্ষেত্রফল} = \tfrac{1}{2} \times d_1 \times d_2 = \tfrac{1}{2} \times 8 \times 6 = 24 \text{ m}^2$$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 48: this is 8 × 6 without the ½. That is the area of the rectangle drawn around the rhombus, not the rhombus itself.
-   - (গ) 64: this is 8 × 8, the square of one diagonal. It has no meaning here.
-   - (ঘ) 36: this is 6 × 6, again just one diagonal squared.
+   - (ক) ৪৮: এটি ½ ছাড়া 8 × 6। এটি রম্বসটির চারপাশে আঁকা আয়তক্ষেত্রের ক্ষেত্রফল, রম্বসের নিজের নয়।
+   - (গ) ৬৪: এটি 8 × 8, অর্থাৎ একটি কর্ণের বর্গ। এখানে এর কোনো অর্থ নেই।
+   - (ঘ) ৩৬: এটি 6 × 6, আবারও কেবল একটি কর্ণের বর্গ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Each half-diagonal is 4 m and 3 m, so each side = √(4² + 3²) = √25 = 5 m, and the perimeter = 4 × 5 = 20 m.
-   - Rhombus area can also be written as base × height, because a rhombus is a special parallelogram.
+   - কর্ণের অর্ধেকগুলো ৪ মি. ও ৩ মি., তাই প্রতিটি বাহু = √(4² + 3²) = √25 = ৫ মি., আর পরিসীমা = 4 × 5 = ২০ মি.।
+   - রম্বসের ক্ষেত্রফল ভূমি × উচ্চতা আকারেও লেখা যায়, কারণ রম্বস একটি বিশেষ সামান্তরিক।
 
-   | Shape | Area formula |
+   | আকৃতি | ক্ষেত্রফলের সূত্র |
    |---|---|
-   | Rhombus | ½ × d₁ × d₂ |
-   | Square (diagonal d) | ½ × d² |
-   | Parallelogram | base × height |
-   | Trapezium | ½ × (sum of parallel sides) × height |
-   | Kite | ½ × d₁ × d₂ |
+   | রম্বস | ½ × d₁ × d₂ |
+   | বর্গ (কর্ণ d) | ½ × d² |
+   | সামান্তরিক | ভূমি × উচ্চতা |
+   | ট্রাপিজিয়াম | ½ × (সমান্তরাল বাহুদ্বয়ের যোগফল) × উচ্চতা |
+   | ঘুড়ি (Kite) | ½ × d₁ × d₂ |
 
    </blockquote>
    </details>
@@ -4668,32 +4668,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 60 cm.** Breadth $= 25 - 10 = 15$ cm, so the rectangle's area is $25 \times 15 = 375$. Three-fifths of that is 225, so the square's side is 15 cm and its perimeter is $4 \times 15 = 60$ cm.
+   **সঠিক উত্তর: (a) ৬০ সে.মি.।** প্রস্থ $= 25 - 10 = 15$ সে.মি., তাই আয়তক্ষেত্রের ক্ষেত্রফল $25 \times 15 = 375$। এর তিন-পঞ্চমাংশ ২২৫, তাই বর্গের বাহু ১৫ সে.মি. এবং পরিসীমা $4 \times 15 = 60$ সে.মি.।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Step 1: Breadth $= 25 - 10 = 15$ cm ("10 cm less than its length").
+   ধাপ ১: প্রস্থ $= 25 - 10 = 15$ সে.মি. (“দৈর্ঘ্যের চেয়ে ১০ সে.মি. কম”)।
 
-   Step 2: Rectangle area $= 25 \times 15 = 375$ cm².
+   ধাপ ২: আয়তক্ষেত্রের ক্ষেত্রফল $= 25 \times 15 = 375$ সে.মি.²।
 
-   Step 3: Square area $= \frac{3}{5} \times 375 = 225$ cm².
+   ধাপ ৩: বর্গের ক্ষেত্রফল $= \frac{3}{5} \times 375 = 225$ সে.মি.²।
 
-   Step 4: Side of square $= \sqrt{225} = 15$ cm.
+   ধাপ ৪: বর্গের বাহু $= \sqrt{225} = 15$ সে.মি.।
 
-   Step 5: Perimeter of square $= 4 \times 15 = 60$ cm.
+   ধাপ ৫: বর্গের পরিসীমা $= 4 \times 15 = 60$ সে.মি.।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(b) 44 cm** — side 11 → area 121; does not match 225.
-   - **(c) 80 cm** — side 20 → area 400; too big.
-   - **(d) cannot be determined** — every value needed is given, so it can be found.
+   - **(b) ৪৪ সে.মি.** — বাহু ১১ → ক্ষেত্রফল ১২১; ২২৫-এর সঙ্গে মেলে না।
+   - **(c) ৮০ সে.মি.** — বাহু ২০ → ক্ষেত্রফল ৪০০; অনেক বড়।
+   - **(d) নির্ণয় করা সম্ভব নয়** — দরকারি সব মানই দেওয়া আছে, তাই এটি বের করা যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Breadth is 10 cm less than length" → $b = l - 10$; do not read it as $b = 10$.
-   - Fraction of a quantity: multiply ($\frac{3}{5} \times 375$).
-   - Square: side $= \sqrt{\text{area}}$, perimeter $= 4 \times$ side, diagonal $= \text{side}\sqrt{2}$.
-   - Perfect squares to know: $15^2 = 225$, $25^2 = 625$, $35^2 = 1225$.
+   - “প্রস্থ দৈর্ঘ্যের চেয়ে ১০ সে.মি. কম” → $b = l - 10$; একে $b = 10$ পড়বেন না।
+   - কোনো রাশির ভগ্নাংশ অংশ: গুণ করুন ($\frac{3}{5} \times 375$)।
+   - বর্গ: বাহু $= \sqrt{\text{ক্ষেত্রফল}}$, পরিসীমা $= 4 \times$ বাহু, কর্ণ $= \text{বাহু}\sqrt{2}$।
+   - জেনে রাখার মতো পূর্ণবর্গ: $15^2 = 225$, $25^2 = 625$, $35^2 = 1225$।
 
    </blockquote>
    </details>
@@ -4705,24 +4705,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 120°.** At 4:00 the hour hand points at 4 and the minute hand at 12. Each hour gap on the dial is 30°, so the angle is $4 \times 30° = 120°$.
+   **সঠিক উত্তর: ১২০°।** ৪টার সময় ঘণ্টার কাঁটা থাকে ৪-এ আর মিনিটের কাঁটা ১২-তে। ডায়ালে প্রতিটি ঘণ্টার ব্যবধান ৩০°, তাই কোণ $4 \times 30° = 120°$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The dial is 360° divided into 12 equal hour gaps: $360 \div 12 = 30°$ per gap.
+   ডায়ালের ৩৬০°-কে ১২টি সমান ঘণ্টা-ব্যবধানে ভাগ করা হয়: প্রতি ব্যবধানে $360 \div 12 = 30°$।
 
-   Step 1: Minute hand at 12 → 0°.
+   ধাপ ১: মিনিটের কাঁটা ১২-তে → ০°।
 
-   Step 2: Hour hand at 4 → $4 \times 30 = 120°$.
+   ধাপ ২: ঘণ্টার কাঁটা ৪-এ → $4 \times 30 = 120°$।
 
-   Step 3: Difference $= 120°$. Check with the formula $|30H - 5.5M| = |120 - 0| = 120°$.
+   ধাপ ৩: পার্থক্য $= 120°$। সূত্র দিয়ে যাচাই: $|30H - 5.5M| = |120 - 0| = 120°$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Angle on the hour $= 30H$ (or $360 - 30H$ if that is over 180°).
-   - Minute hand speed: 6°/min; hour hand speed: 0.5°/min; relative speed: 5.5°/min.
-   - The hands are at right angles (90°) 44 times a day and in a straight line (opposite) 22 times a day.
-   - At 4:20 the angle is $|120 - 110| = 10°$ — the hour hand has moved 10° past 4.
+   - কাঁটায় কাঁটায় ঘণ্টায় কোণ $= 30H$ (১৮০°-এর বেশি হলে $360 - 30H$)।
+   - মিনিটের কাঁটার গতি: ৬°/মিনিট; ঘণ্টার কাঁটার গতি: ০.৫°/মিনিট; আপেক্ষিক গতি: ৫.৫°/মিনিট।
+   - কাঁটা দুটি দিনে ৪৪ বার সমকোণে (৯০°) থাকে এবং ২২ বার সরলরেখায় (বিপরীতমুখী) থাকে।
+   - ৪টা ২০ মিনিটে কোণ $|120 - 110| = 10°$ — ঘণ্টার কাঁটা ৪ পেরিয়ে ১০° এগিয়ে গেছে।
 
    </blockquote>
    </details>
@@ -4739,36 +4739,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 20 metres.** The perpendicular from the centre cuts the chord in half, so half-chord (6), distance (8) and radius make a right triangle: $r = \sqrt{6^2 + 8^2} = 10$, and diameter $= 2r = 20$ m.
+   **সঠিক উত্তর: (ঘ) ২০ মিটার।** কেন্দ্র থেকে আঁকা লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে, তাই অর্ধ-জ্যা (৬), দূরত্ব (৮) ও ব্যাসার্ধ মিলে একটি সমকোণী ত্রিভুজ তৈরি করে: $r = \sqrt{6^2 + 8^2} = 10$, আর ব্যাস $= 2r = 20$ মি.।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *chord* is a straight line joining two points on a circle. A key circle rule says: **the perpendicular drawn from the centre to a chord bisects (cuts into two equal halves) the chord.** The distance of a chord from the centre means the length of this perpendicular.
+   *জ্যা* হলো বৃত্তের দুটি বিন্দু জোড়া লাগানো সরলরেখা। বৃত্তের একটি গুরুত্বপূর্ণ নিয়ম: **কেন্দ্র থেকে জ্যা-এর উপর আঁকা লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে (দুটি সমান ভাগে ভাগ করে)।** কেন্দ্র থেকে জ্যা-এর দূরত্ব মানে এই লম্বটির দৈর্ঘ্য।
 
-   ![A circle with centre O, chord AC, perpendicular OB from the centre to the chord splitting it into two halves d/2, and radius OC = r forming a right triangle OBC](images/math-chord-perpendicular-from-centre-half-chord.png)
-   *Figure: The perpendicular OB from the centre halves the chord AC, and OB, BC and the radius OC form a right triangle. Source: GeeksforGeeks.*
+   ![O কেন্দ্রবিশিষ্ট একটি বৃত্ত, AC জ্যা, কেন্দ্র থেকে জ্যা-এর উপর লম্ব OB যা জ্যাটিকে d/2 মাপের দুই ভাগে ভাগ করে, আর ব্যাসার্ধ OC = r মিলে সমকোণী ত্রিভুজ OBC গঠন করে](images/math-chord-perpendicular-from-centre-half-chord.png)
+   *চিত্র: কেন্দ্র থেকে আঁকা লম্ব OB জ্যা AC-কে অর্ধেক করে, আর OB, BC ও ব্যাসার্ধ OC মিলে একটি সমকোণী ত্রিভুজ গঠন করে। সূত্র: GeeksforGeeks।*
 
-   Step 1: Half of the chord $= 12 \div 2 = 6$ m.
+   ধাপ ১: জ্যা-এর অর্ধেক $= 12 \div 2 = 6$ মি.।
 
-   Step 2: Distance from the centre $= 8$ m. This is the other leg of the right triangle.
+   ধাপ ২: কেন্দ্র থেকে দূরত্ব $= 8$ মি.। এটি সমকোণী ত্রিভুজের অন্য বাহু।
 
-   Step 3: The radius is the hypotenuse: $r = \sqrt{6^2 + 8^2} = \sqrt{36 + 64} = \sqrt{100} = 10$ m.
+   ধাপ ৩: ব্যাসার্ধই অতিভুজ: $r = \sqrt{6^2 + 8^2} = \sqrt{36 + 64} = \sqrt{100} = 10$ মি.।
 
-   Step 4: Diameter $= 2 \times 10 = 20$ m.
+   ধাপ ৪: ব্যাস $= 2 \times 10 = 20$ মি.।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 10** — this is the radius, not the diameter.
-   - **(খ) 12** — this is just the chord length.
-   - **(গ) 18** — comes from adding 12 + 6 or similar wrong steps; it does not satisfy Pythagoras.
+   - **(ক) ১০** — এটি ব্যাসার্ধ, ব্যাস নয়।
+   - **(খ) ১২** — এটি তো কেবল জ্যা-এর দৈর্ঘ্য।
+   - **(গ) ১৮** — এটি আসে 12 + 6 যোগ করার মতো ভুল ধাপ থেকে; পিথাগোরাসের উপপাদ্য এতে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $r^2 = (\text{half chord})^2 + d^2$, where $d$ = distance from centre.
-   - Chord length $= 2\sqrt{r^2 - d^2}$.
-   - The longest chord of a circle is the **diameter**.
-   - Equal chords are equally far from the centre; a chord closer to the centre is longer.
-   - Handy triples: 3-4-5, 6-8-10, 5-12-13, 8-15-17.
+   - $r^2 = (\text{অর্ধ-জ্যা})^2 + d^2$, যেখানে $d$ = কেন্দ্র থেকে দূরত্ব।
+   - জ্যা-এর দৈর্ঘ্য $= 2\sqrt{r^2 - d^2}$।
+   - বৃত্তের দীর্ঘতম জ্যা হলো **ব্যাস**।
+   - সমান জ্যা কেন্দ্র থেকে সমান দূরত্বে থাকে; কেন্দ্রের কাছের জ্যা বেশি লম্বা হয়।
+   - কাজে লাগে এমন ত্রয়ী: ৩-৪-৫, ৬-৮-১০, ৫-১২-১৩, ৮-১৫-১৭।
 
    </blockquote>
    </details>
@@ -4785,27 +4785,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 20 inches.** A square has four equal sides, so its perimeter is $4 \times \text{side} = 4 \times 5 = 20$ inches.
+   **সঠিক উত্তর: (ক) ২০ ইঞ্চি।** বর্গের চারটি বাহুই সমান, তাই এর পরিসীমা $4 \times \text{বাহু} = 4 \times 5 = 20$ ইঞ্চি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The *perimeter* is the total length of the boundary of a shape — the distance you walk if you go once around it. A square has 4 sides of the same length, so you just add the side four times: $5 + 5 + 5 + 5 = 20$ inches.
+   *পরিসীমা* হলো কোনো আকৃতির সীমানার মোট দৈর্ঘ্য — একবার তার চারপাশ ঘুরে এলে যতটা পথ হাঁটতে হয়। বর্গের ৪টি বাহুই সমান দৈর্ঘ্যের, তাই বাহুটিকে চারবার যোগ করলেই হয়: $5 + 5 + 5 + 5 = 20$ ইঞ্চি।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(খ) 25** — this is the **area** ($5 \times 5 = 25$ square inches), not the perimeter.
-   - **(গ) 24** and **(ঘ) 26** — no correct formula gives these values.
+   - **(খ) ২৫** — এটি **ক্ষেত্রফল** ($5 \times 5 = 25$ বর্গইঞ্চি), পরিসীমা নয়।
+   - **(গ) ২৪** ও **(ঘ) ২৬** — কোনো সঠিক সূত্র এই মানগুলো দেয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Shape | Perimeter | Area |
+   | আকৃতি | পরিসীমা | ক্ষেত্রফল |
    |---|---|---|
-   | Square (side $a$) | $4a$ | $a^2$ |
-   | Rectangle ($l$, $b$) | $2(l + b)$ | $l \times b$ |
-   | Circle (radius $r$) | $2\pi r$ | $\pi r^2$ |
+   | বর্গ (বাহু $a$) | $4a$ | $a^2$ |
+   | আয়তক্ষেত্র ($l$, $b$) | $2(l + b)$ | $l \times b$ |
+   | বৃত্ত (ব্যাসার্ধ $r$) | $2\pi r$ | $\pi r^2$ |
 
-   - Diagonal of a square $= a\sqrt{2}$; area $= \frac{1}{2}(\text{diagonal})^2$.
-   - Do not mix up perimeter (units: inch, cm) and area (units: square inch, cm²).
+   - বর্গের কর্ণ $= a\sqrt{2}$; ক্ষেত্রফল $= \frac{1}{2}(\text{কর্ণ})^2$।
+   - পরিসীমা (একক: ইঞ্চি, সে.মি.) ও ক্ষেত্রফল (একক: বর্গইঞ্চি, সে.মি.²) গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>
@@ -4822,24 +4822,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 60°.** The three angles of any triangle add up to 180°. In a right triangle one angle is 90°, so the third angle is $180° - 90° - 30° = 60°$.
+   **সঠিক উত্তর: (খ) ৬০°।** যেকোনো ত্রিভুজের তিন কোণের সমষ্টি ১৮০°। সমকোণী ত্রিভুজে একটি কোণ ৯০°, তাই তৃতীয় কোণটি $180° - 90° - 30° = 60°$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *right-angled triangle* has one angle of exactly 90°. The other two angles must share the remaining $180° - 90° = 90°$. Two angles that add up to 90° are called *complementary*. So if one is 30°, the other is $90° - 30° = 60°$.
+   *সমকোণী ত্রিভুজের* একটি কোণ ঠিক ৯০°। বাকি দুটি কোণকে ভাগ করে নিতে হয় অবশিষ্ট $180° - 90° = 90°$। যে দুটি কোণের সমষ্টি ৯০°, তাদের বলে *পূরক কোণ*। তাই একটি ৩০° হলে অন্যটি $90° - 30° = 60°$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 120°** — a triangle with a 90° angle cannot also have a 120° angle; the sum would pass 180°.
-   - **(গ) 90°** — that is the right angle itself; the question asks for the *other* angle.
-   - **(ঘ) 45°** — that happens only in an isosceles right triangle (45°-45°-90°).
+   - **(ক) ১২০°** — ৯০° কোণবিশিষ্ট ত্রিভুজে ১২০° কোণ থাকতে পারে না; তাহলে সমষ্টি ১৮০° ছাড়িয়ে যেত।
+   - **(গ) ৯০°** — এটি তো সমকোণটিই; প্রশ্নে চাওয়া হয়েছে *অন্য* কোণটি।
+   - **(ঘ) ৪৫°** — এটি হয় কেবল সমদ্বিবাহু সমকোণী ত্রিভুজে (৪৫°-৪৫°-৯০°)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Sum of a triangle's angles $= 180°$; the two acute angles of a right triangle add up to $90°$.
-   - A **30°-60°-90°** triangle has sides in the ratio $1 : \sqrt{3} : 2$ (the side opposite 30° is half the hypotenuse).
-   - A **45°-45°-90°** triangle has sides $1 : 1 : \sqrt{2}$.
-   - An exterior angle of a triangle equals the sum of the two opposite interior angles.
+   - ত্রিভুজের কোণগুলোর সমষ্টি $= 180°$; সমকোণী ত্রিভুজের দুটি সূক্ষ্মকোণের সমষ্টি $= 90°$।
+   - **৩০°-৬০°-৯০°** ত্রিভুজের বাহুগুলোর অনুপাত $1 : \sqrt{3} : 2$ (৩০°-এর বিপরীত বাহু অতিভুজের অর্ধেক)।
+   - **৪৫°-৪৫°-৯০°** ত্রিভুজের বাহুগুলোর অনুপাত $1 : 1 : \sqrt{2}$।
+   - ত্রিভুজের বহিঃস্থ কোণ তার বিপরীত দুই অন্তঃস্থ কোণের সমষ্টির সমান।
 
    </blockquote>
    </details>
