@@ -17193,23 +17193,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Eastern region.** The most recent large grid failure (blackout) in Bangladesh began in the eastern part of the national grid on 4 October 2022.
+   **সঠিক উত্তর: (ক) পূর্বাঞ্চল।** বাংলাদেশে সাম্প্রতিকতম বড় গ্রিড বিপর্যয় (ব্ল্যাকআউট) শুরু হয়েছিল জাতীয় গ্রিডের পূর্বাঞ্চলে, ২০২২ সালের ৪ অক্টোবর।
 
-   A *grid failure* happens when a fault on one line causes power plants and lines to trip (switch off automatically) one after another, so a large area loses power. On 4 October 2022, at about 2 pm, a transmission line in the eastern zone tripped. The fault spread, and Dhaka, Chattogram, Sylhet and Mymensingh divisions lost power. Supply was restored after about seven hours.
+   *গ্রিড বিপর্যয়* ঘটে তখন, যখন একটি লাইনের ত্রুটির কারণে একের পর এক বিদ্যুৎকেন্দ্র ও সঞ্চালন লাইন ট্রিপ করে (স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যায়), ফলে বিশাল একটি এলাকা বিদ্যুৎহীন হয়ে পড়ে। ২০২২ সালের ৪ অক্টোবর দুপুর ২টার দিকে পূর্বাঞ্চলের একটি সঞ্চালন লাইন ট্রিপ করে। ত্রুটিটি ছড়িয়ে পড়লে ঢাকা, চট্টগ্রাম, সিলেট ও ময়মনসিংহ বিভাগ বিদ্যুৎহীন হয়ে যায়। প্রায় সাত ঘণ্টা পর সরবরাহ স্বাভাবিক হয়।
 
-   Why the other options are wrong:
-   - **Northern region** and **Western region** — the 2022 failure did not start there.
-   - Option (ঘ) repeats "Eastern region"; it is the same answer printed twice, so (ক) is taken as the key.
+   বাকি অপশনগুলো কেন ভুল:
+   - **উত্তরাঞ্চল** ও **পশ্চিমাঞ্চল** — ২০২২ সালের বিপর্যয়টি সেখানে শুরু হয়নি।
+   - (ঘ) অপশনেও “পূর্বাঞ্চল” লেখা; একই উত্তর দুবার ছাপা হয়েছে, তাই (ক)-কেই উত্তর ধরা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Grid failure | Detail |
+   | গ্রিড বিপর্যয় | বিবরণ |
    |---|---|
-   | 4 October 2022 | Began in the eastern zone around 2 pm; about 7 hours |
-   | November 2014 | Nationwide blackout, about 10 hours |
-   | Company that runs the grid | PGCB (Power Grid Company of Bangladesh) |
+   | ৪ অক্টোবর ২০২২ | দুপুর ২টার দিকে পূর্বাঞ্চলে শুরু; প্রায় ৭ ঘণ্টা |
+   | নভেম্বর ২০১৪ | সারা দেশে ব্ল্যাকআউট, প্রায় ১০ ঘণ্টা |
+   | গ্রিড পরিচালনাকারী কোম্পানি | পিজিসিবি (পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ) |
 
-   - If the exam was held before October 2022, the "last" failure meant would be the November 2014 one.
+   - পরীক্ষাটি যদি ২০২২ সালের অক্টোবরের আগে হয়ে থাকে, তাহলে “সর্বশেষ” বিপর্যয় বলতে ২০১৪ সালের নভেম্বরেরটিই বোঝানো হতো।
 
    </blockquote>
    </details>
@@ -17226,24 +17226,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Haripur.** EGCB (Electricity Generation Company of Bangladesh) has a power plant at Haripur in Narayanganj, along with plants at nearby Siddhirganj.
+   **সঠিক উত্তর: (ক) হরিপুর।** ইজিসিবির (ইলেকট্রিসিটি জেনারেশন কোম্পানি অব বাংলাদেশ) একটি বিদ্যুৎকেন্দ্র আছে নারায়ণগঞ্জের হরিপুরে, পাশাপাশি সিদ্ধিরগঞ্জেও কেন্দ্র রয়েছে।
 
-   EGCB's Haripur plant is a 412 MW *combined cycle* plant (gas turbine plus steam turbine) that started commercial operation in 2014. Its other plants are the Siddhirganj 2×120 MW peaking plant and the Siddhirganj 335 MW combined cycle plant. All of them run on natural gas.
+   ইজিসিবির হরিপুর কেন্দ্রটি ৪১২ মেগাওয়াটের একটি *কম্বাইন্ড সাইকেল* কেন্দ্র (গ্যাস টারবাইনের সঙ্গে স্টিম টারবাইন), যা ২০১৪ সালে বাণিজ্যিক উৎপাদন শুরু করে। এর অন্য কেন্দ্রগুলো হলো সিদ্ধিরগঞ্জ ২×১২০ মেগাওয়াট পিকিং প্ল্যান্ট ও সিদ্ধিরগঞ্জ ৩৩৫ মেগাওয়াট কম্বাইন্ড সাইকেল কেন্দ্র। সবগুলোই চলে প্রাকৃতিক গ্যাসে।
 
-   Why the other options are wrong:
-   - **Matarbari** — site of a large coal power plant built by CPGCBL (Coal Power Generation Company of Bangladesh Ltd.), not EGCB.
-   - **Maheshkhali** — an island in Cox's Bazar known for LNG terminals and planned power hubs, not an EGCB plant.
-   - **Payra** — site of the Payra 1320 MW coal plant run by BCPCL, not EGCB.
+   বাকি অপশনগুলো কেন ভুল:
+   - **মাতারবাড়ী** — এখানে একটি বড় কয়লাভিত্তিক কেন্দ্র নির্মাণ করেছে সিপিজিসিবিএল (কোল পাওয়ার জেনারেশন কোম্পানি অব বাংলাদেশ লিমিটেড), ইজিসিবি নয়।
+   - **মহেশখালী** — কক্সবাজারের একটি দ্বীপ, এলএনজি টার্মিনাল ও পরিকল্পিত বিদ্যুৎ হাবের জন্য পরিচিত, ইজিসিবির কেন্দ্র নয়।
+   - **পায়রা** — এখানে আছে বিসিপিসিএল পরিচালিত পায়রা ১৩২০ মেগাওয়াট কয়লা কেন্দ্র, ইজিসিবির নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Place | Power plant / owner |
+   | স্থান | বিদ্যুৎকেন্দ্র / মালিক |
    |---|---|
-   | Haripur, Siddhirganj | EGCB (gas-fired) |
-   | Payra (Patuakhali) | BCPCL coal plant |
-   | Matarbari (Cox's Bazar) | CPGCBL coal plant |
-   | Rooppur (Pabna) | Nuclear power plant |
-   | Kaptai | Only hydro power plant |
+   | হরিপুর, সিদ্ধিরগঞ্জ | ইজিসিবি (গ্যাসভিত্তিক) |
+   | পায়রা (পটুয়াখালী) | বিসিপিসিএল কয়লা কেন্দ্র |
+   | মাতারবাড়ী (কক্সবাজার) | সিপিজিসিবিএল কয়লা কেন্দ্র |
+   | রূপপুর (পাবনা) | পারমাণবিক বিদ্যুৎকেন্দ্র |
+   | কাপ্তাই | একমাত্র জলবিদ্যুৎকেন্দ্র |
 
    </blockquote>
    </details>
@@ -17260,22 +17260,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Public.** EGCB is a **public limited company**: it is registered under the Companies Act, even though the government (through BPDB) owns it.
+   **সঠিক উত্তর: (খ) পাবলিক।** ইজিসিবি একটি **পাবলিক লিমিটেড কোম্পানি**: এটি কোম্পানি আইনের অধীনে নিবন্ধিত, যদিও এর মালিকানা সরকারের (বিপিডিবির মাধ্যমে)।
 
-   A *public limited company* is a company registered under company law, with shares and a board of directors, that can in principle offer shares to the public. Many state power companies in Bangladesh (EGCB, NESCO, DESCO, PGCB and others) were formed this way so they could run like businesses with more freedom than a government department. EGCB is a company of the Bangladesh Power Development Board (BPDB).
+   *পাবলিক লিমিটেড কোম্পানি* হলো কোম্পানি আইনের অধীনে নিবন্ধিত এমন প্রতিষ্ঠান, যার শেয়ার ও পরিচালনা পর্ষদ থাকে এবং যা নীতিগতভাবে জনসাধারণের কাছে শেয়ার ছাড়তে পারে। বাংলাদেশের অনেক রাষ্ট্রীয় বিদ্যুৎ প্রতিষ্ঠান (ইজিসিবি, নেসকো, ডেসকো, পিজিসিবি প্রভৃতি) এভাবেই গঠিত হয়েছে, যাতে সরকারি দপ্তরের চেয়ে বেশি স্বাধীনতা নিয়ে ব্যবসায়িক ধাঁচে চলতে পারে। ইজিসিবি বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের (বিপিডিবি) একটি কোম্পানি।
 
-   Why the other options are wrong:
-   - **Government** — EGCB is state-owned, but its legal form is a company, not a government department.
-   - **Autonomous** — autonomous bodies such as BPDB or BREB are created by their own law or ordinance; EGCB is not.
-   - **Group** — not a legal company type in this sense.
+   বাকি অপশনগুলো কেন ভুল:
+   - **সরকারি** — ইজিসিবি রাষ্ট্রায়ত্ত বটে, কিন্তু এর আইনি রূপ কোম্পানি, সরকারি দপ্তর নয়।
+   - **স্বায়ত্তশাসিত** — বিপিডিবি বা বিআরইবির মতো স্বায়ত্তশাসিত সংস্থা নিজস্ব আইন বা অধ্যাদেশ দিয়ে গঠিত; ইজিসিবি তা নয়।
+   - **গ্রুপ** — এই অর্থে এটি কোনো আইনি কোম্পানি-শ্রেণিই নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Body | Legal form |
+   | প্রতিষ্ঠান | আইনি রূপ |
    |---|---|
-   | BPDB | Statutory body (created by ordinance) |
-   | BREB | Statutory body (created in 1977) |
-   | EGCB, NESCO, DESCO, PGCB | Public limited companies |
+   | বিপিডিবি | সংবিধিবদ্ধ সংস্থা (অধ্যাদেশ দিয়ে গঠিত) |
+   | বিআরইবি | সংবিধিবদ্ধ সংস্থা (১৯৭৭ সালে গঠিত) |
+   | ইজিসিবি, নেসকো, ডেসকো, পিজিসিবি | পাবলিক লিমিটেড কোম্পানি |
 
    </blockquote>
    </details>
@@ -17292,19 +17292,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 5 pm.** In Bangladesh the official **peak hour** for electricity is counted from 5 pm, and it runs until 11 pm.
+   **সঠিক উত্তর: (ঘ) বিকাল ৫টা।** বাংলাদেশে বিদ্যুতের সরকারি **পিক আওয়ার** ধরা হয় বিকাল ৫টা থেকে, আর তা চলে রাত ১১টা পর্যন্ত।
 
-   *Peak hour* is the part of the day when demand for electricity is highest. In the evening, lights, fans, TVs and home appliances are all switched on while shops and some industries are still running, so demand jumps. Electricity tariffs in Bangladesh charge a higher rate in the peak window (5 pm to 11 pm) and a lower *off-peak* rate (11 pm to 5 pm) to push big users to shift load to other hours.
+   *পিক আওয়ার* হলো দিনের সেই অংশ, যখন বিদ্যুতের চাহিদা সর্বোচ্চ থাকে। সন্ধ্যায় বাতি, ফ্যান, টিভি ও গৃহস্থালি যন্ত্রপাতি সব একসঙ্গে চলে, তখনো দোকানপাট ও কিছু শিল্পকারখানাও চালু থাকে, ফলে চাহিদা লাফিয়ে বাড়ে। বাংলাদেশে বিদ্যুতের ট্যারিফে পিক সময়ে (বিকাল ৫টা থেকে রাত ১১টা) বেশি হারে এবং *অফ-পিক* সময়ে (রাত ১১টা থেকে বিকাল ৫টা) কম হারে দাম ধরা হয়, যাতে বড় গ্রাহকেরা চাহিদা অন্য সময়ে সরিয়ে নিতে উৎসাহিত হন।
 
-   Why the other options are wrong:
-   - **7 pm** and **9 pm** — these fall inside the peak window, but the peak period is defined as starting at 5 pm.
-   - **12 noon** — a daytime hour; demand is lower than in the evening.
+   বাকি অপশনগুলো কেন ভুল:
+   - **সন্ধ্যা ৭টা** ও **রাত ৯টা** — এগুলো পিক সময়ের ভেতরেই পড়ে, তবে পিক সময় শুরুর সংজ্ঞা বিকাল ৫টা।
+   - **দুপুর ১২টা** — দিনের বেলার সময়; তখন চাহিদা সন্ধ্যার চেয়ে কম।
 
-   **Remember for the exam**
-   - Peak hour: 5 pm to 11 pm.
-   - Off-peak hour: 11 pm to 5 pm.
-   - A tariff with different rates for different hours is called a *Time-of-Use (TOU)* tariff.
-   - Some industrial tariffs use a narrower evening peak (6 pm to 9 pm).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পিক আওয়ার: বিকাল ৫টা থেকে রাত ১১টা।
+   - অফ-পিক আওয়ার: রাত ১১টা থেকে বিকাল ৫টা।
+   - বিভিন্ন সময়ে বিভিন্ন হারের ট্যারিফকে বলা হয় *টাইম-অব-ইউজ (TOU)* ট্যারিফ।
+   - কিছু শিল্প ট্যারিফে সন্ধ্যার পিক আরও সংকীর্ণ ধরা হয় (সন্ধ্যা ৬টা থেকে রাত ৯টা)।
 
    </blockquote>
    </details>
@@ -17321,20 +17321,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) General Manager.** The head of a Palli Bidyut Samity (PBS) office is the **General Manager (GM)**.
+   **সঠিক উত্তর: (ক) জেনারেল ম্যানেজার।** পল্লী বিদ্যুৎ সমিতির (পিবিএস) অফিসপ্রধান হলেন **জেনারেল ম্যানেজার (জিএম)**।
 
-   A *Palli Bidyut Samity* is a rural electricity cooperative. Each PBS distributes power to rural consumers in its own area and works under the Bangladesh Rural Electrification Board (BREB). There are about 80 such Samitis across the country. The General Manager is the chief executive who runs the PBS office day to day, under the PBS board.
+   *পল্লী বিদ্যুৎ সমিতি* হলো গ্রামীণ বিদ্যুৎ সমবায় সংস্থা। প্রতিটি পিবিএস নিজের এলাকার গ্রামীণ গ্রাহকদের কাছে বিদ্যুৎ বিতরণ করে এবং কাজ করে বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ডের (বিআরইবি) অধীনে। সারা দেশে এ রকম প্রায় ৮০টি সমিতি আছে। জেনারেল ম্যানেজার হলেন প্রধান নির্বাহী, যিনি পিবিএস বোর্ডের অধীনে প্রতিদিনের কাজ পরিচালনা করেন।
 
-   Why the other options are wrong:
-   - **Executive Engineer** — a post in engineering departments such as PWD or LGED, not the PBS head.
-   - **System Engineer** — an IT post, not the head of a PBS.
-   - **Chief Engineer** — a senior post in BREB headquarters or other agencies, not a PBS office head.
+   বাকি অপশনগুলো কেন ভুল:
+   - **নির্বাহী প্রকৌশলী** — গণপূর্ত বা এলজিইডির মতো প্রকৌশল দপ্তরের একটি পদ, পিবিএসের প্রধান নন।
+   - **সিস্টেম ইঞ্জিনিয়ার** — এটি একটি আইটি পদ, পিবিএসের প্রধান নন।
+   - **প্রধান প্রকৌশলী** — বিআরইবির সদর দপ্তর বা অন্য সংস্থার একটি জ্যেষ্ঠ পদ, পিবিএস অফিসপ্রধান নন।
 
-   **Remember for the exam**
-   - PBS = Palli Bidyut Samity, a rural electric cooperative.
-   - Head of a PBS = General Manager.
-   - PBSs work under BREB, which was set up in 1977.
-   - About 80 PBSs operate across Bangladesh.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পিবিএস = পল্লী বিদ্যুৎ সমিতি, গ্রামীণ বিদ্যুৎ সমবায়।
+   - পিবিএসের প্রধান = জেনারেল ম্যানেজার।
+   - পিবিএসগুলো কাজ করে বিআরইবির অধীনে, যা প্রতিষ্ঠিত হয় ১৯৭৭ সালে।
+   - সারা বাংলাদেশে প্রায় ৮০টি পিবিএস কার্যক্রম চালায়।
 
    </blockquote>
    </details>
@@ -17345,18 +17345,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: about 950 MW — but this figure belongs to EGCB, not PGCB.** PGCB (Power Grid Company of Bangladesh) is a *transmission* company, so it has no generation capacity in megawatts; the 950 MW answer is the capacity of EGCB (Electricity Generation Company of Bangladesh).
+   **উত্তর: প্রায় ৯৫০ মেগাওয়াট — তবে এই সংখ্যাটি ইজিসিবির, পিজিসিবির নয়।** পিজিসিবি (পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ) একটি *সঞ্চালন* কোম্পানি, তাই মেগাওয়াটে এর কোনো উৎপাদন সক্ষমতাই নেই; ৯৫০ মেগাওয়াট আসলে ইজিসিবির (ইলেকট্রিসিটি জেনারেশন কোম্পানি অব বাংলাদেশ) সক্ষমতা।
 
-   *Generation capacity* is the maximum power a company's plants can produce. EGCB's three gas-fired plants add up to about 957 MW: Siddhirganj peaking plant 210 MW, Haripur combined cycle plant 412 MW and Siddhirganj combined cycle plant 335 MW. PGCB, on the other hand, owns the high-voltage lines (400, 230 and 132 kV) and grid substations that carry power from plants to distribution companies. The question most likely meant EGCB, since the same exam asked about EGCB several times.
+   *উৎপাদন সক্ষমতা* হলো কোনো কোম্পানির কেন্দ্রগুলো সর্বোচ্চ যত বিদ্যুৎ উৎপাদন করতে পারে। ইজিসিবির তিনটি গ্যাসভিত্তিক কেন্দ্র মিলিয়ে হয় প্রায় ৯৫৭ মেগাওয়াট: সিদ্ধিরগঞ্জ পিকিং প্ল্যান্ট ২১০ মেগাওয়াট, হরিপুর কম্বাইন্ড সাইকেল কেন্দ্র ৪১২ মেগাওয়াট এবং সিদ্ধিরগঞ্জ কম্বাইন্ড সাইকেল কেন্দ্র ৩৩৫ মেগাওয়াট। অন্যদিকে পিজিসিবির মালিকানায় আছে উচ্চ ভোল্টেজের সঞ্চালন লাইন (৪০০, ২৩০ ও ১৩২ কিলোভোল্ট) ও গ্রিড সাবস্টেশন, যেগুলো কেন্দ্র থেকে বিতরণ কোম্পানিতে বিদ্যুৎ পৌঁছে দেয়। প্রশ্নে সম্ভবত ইজিসিবিকেই বোঝানো হয়েছে, কারণ একই পরীক্ষায় ইজিসিবি নিয়ে কয়েকবার প্রশ্ন করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Company | Job |
+   | কোম্পানি | কাজ |
    |---|---|
-   | EGCB | Generation — about 950 MW (Haripur, Siddhirganj) |
-   | PGCB | Transmission — national grid, 400/230/132 kV |
-   | BREB, DPDC, DESCO, NESCO, WZPDCL | Distribution |
-   | BPDB | Generation, single buyer, some distribution |
+   | ইজিসিবি | উৎপাদন — প্রায় ৯৫০ মেগাওয়াট (হরিপুর, সিদ্ধিরগঞ্জ) |
+   | পিজিসিবি | সঞ্চালন — জাতীয় গ্রিড, ৪০০/২৩০/১৩২ কিলোভোল্ট |
+   | বিআরইবি, ডিপিডিসি, ডেসকো, নেসকো, ডব্লিউজেডপিডিসিএল | বিতরণ |
+   | বিপিডিবি | উৎপাদন, একক ক্রেতা, কিছু এলাকায় বিতরণ |
 
    </blockquote>
    </details>
