@@ -2448,29 +2448,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) November, 1999.** UNESCO's General Conference declared 21 February as International Mother Language Day on 17 November 1999.
+   **সঠিক উত্তর: (a) নভেম্বর, ১৯৯৯।** ইউনেস্কোর সাধারণ সম্মেলন ১৯৯৯ সালের ১৭ নভেম্বর ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The proposal came from Bangladesh. At UNESCO's 30th General Conference in Paris, the member states accepted it on 17 November 1999. The date 21 February was chosen to honour the students who were killed in Dhaka on 21 February 1952 while demanding that Bangla be a state language of Pakistan. The day was first observed around the world on 21 February 2000. Later, in 2002, the UN General Assembly also welcomed the day in a resolution.
+   প্রস্তাবটি এসেছিল বাংলাদেশ থেকে। প্যারিসে অনুষ্ঠিত ইউনেস্কোর ৩০তম সাধারণ সম্মেলনে সদস্যরাষ্ট্রগুলো ১৯৯৯ সালের ১৭ নভেম্বর এটি গ্রহণ করে। ২১ ফেব্রুয়ারি তারিখটি বেছে নেওয়া হয় ১৯৫২ সালের ২১ ফেব্রুয়ারি ঢাকায় বাংলাকে পাকিস্তানের রাষ্ট্রভাষা করার দাবিতে নিহত ছাত্রদের সম্মানে। সারা বিশ্বে দিবসটি প্রথম পালিত হয় ২০০০ সালের ২১ ফেব্রুয়ারি। পরে ২০০২ সালে জাতিসংঘ সাধারণ পরিষদও একটি প্রস্তাবে দিবসটিকে স্বাগত জানায়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) February, 2000: this is when the day was *first celebrated*, not when it was declared.
-   - (c) February, 1999: no decision was made then; the General Conference met in October-November.
-   - (d) November, 2000: one year too late.
+   - (b) ফেব্রুয়ারি, ২০০০: এটি দিবসটি *প্রথম পালনের* সময়, ঘোষণার সময় নয়।
+   - (c) ফেব্রুয়ারি, ১৯৯৯: তখন কোনো সিদ্ধান্ত হয়নি; সাধারণ সম্মেলন বসেছিল অক্টোবর-নভেম্বরে।
+   - (d) নভেম্বর, ২০০০: এক বছর পরের কথা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Declared by | UNESCO (30th General Conference) |
-   | Date of declaration | 17 November 1999 |
-   | First observed | 21 February 2000 |
-   | UN General Assembly recognition | 2002 |
-   | Event it honours | Language Movement, 21 February 1952 |
-   | Proposal first raised by | Rafiqul Islam and Abdus Salam (Canada-based Bangladeshis), then by the Bangladesh government |
-   | International Mother Language Institute | Dhaka (Segunbagicha) |
+   | ঘোষণা করে | ইউনেস্কো (৩০তম সাধারণ সম্মেলন) |
+   | ঘোষণার তারিখ | ১৭ নভেম্বর ১৯৯৯ |
+   | প্রথম পালিত | ২১ ফেব্রুয়ারি ২০০০ |
+   | জাতিসংঘ সাধারণ পরিষদের স্বীকৃতি | ২০০২ |
+   | যে ঘটনার স্মরণে | ভাষা আন্দোলন, ২১ ফেব্রুয়ারি ১৯৫২ |
+   | প্রস্তাব প্রথম তোলেন | রফিকুল ইসলাম ও আবদুস সালাম (কানাডাপ্রবাসী বাংলাদেশি), পরে বাংলাদেশ সরকার |
+   | আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট | ঢাকা (সেগুনবাগিচা) |
 
    </blockquote>
    </details>
@@ -2487,25 +2487,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1846.** The Kutubdia lighthouse was built in 1846 on Kutubdia island in Cox's Bazar district.
+   **সঠিক উত্তর: (c) ১৮৪৬।** কক্সবাজার জেলার কুতুবদিয়া দ্বীপে বাতিঘরটি নির্মিত হয় ১৮৪৬ সালে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   A lighthouse is a tall tower with a strong light that guides ships at night and warns them of dangerous coasts. During British rule, a lighthouse was set up on Kutubdia island in 1846 to guide ships coming to Chittagong port. It stood on a stone base and was about 40 m tall. The old tower was destroyed by the cyclone and tidal surge of 1960, and a new lighthouse was built later in a different spot on the island.
+   বাতিঘর হলো উঁচু একটি স্তম্ভ, যার তীব্র আলো রাতে জাহাজকে পথ দেখায় এবং বিপজ্জনক উপকূল সম্পর্কে সতর্ক করে। ব্রিটিশ শাসনামলে চট্টগ্রাম বন্দরগামী জাহাজগুলোকে পথ দেখাতে ১৮৪৬ সালে কুতুবদিয়া দ্বীপে একটি বাতিঘর বসানো হয়। এটি দাঁড়িয়ে ছিল পাথরের ভিতের ওপর, উচ্চতা ছিল প্রায় ৪০ মিটার। ১৯৬০ সালের ঘূর্ণিঝড় ও জলোচ্ছ্বাসে পুরোনো স্তম্ভটি ধ্বংস হয়ে যায়, পরে দ্বীপের অন্য জায়গায় নতুন একটি বাতিঘর নির্মিত হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 1855, (b) 1840, (d) 1848: none of these is the year given by Banglapedia and other references.
+   - (a) ১৮৫৫, (b) ১৮৪০, (d) ১৮৪৮: বাংলাপিডিয়া ও অন্যান্য রেফারেন্সে উল্লেখিত সাল এগুলোর কোনোটিই নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Kutubdia lighthouse built | 1846 |
-   | Location | Kutubdia island, Cox's Bazar |
-   | Old tower destroyed | 1960 cyclone |
-   | Kutubdia is famous for | the lighthouse and salt production |
-   | Island in the Bay of Bengal with coral | St. Martin's Island |
+   | কুতুবদিয়া বাতিঘর নির্মাণ | ১৮৪৬ |
+   | অবস্থান | কুতুবদিয়া দ্বীপ, কক্সবাজার |
+   | পুরোনো স্তম্ভ ধ্বংস | ১৯৬০ সালের ঘূর্ণিঝড়ে |
+   | কুতুবদিয়া যে কারণে বিখ্যাত | বাতিঘর ও লবণ উৎপাদন |
+   | বঙ্গোপসাগরের প্রবালসমৃদ্ধ দ্বীপ | সেন্ট মার্টিন্স দ্বীপ |
 
    </blockquote>
    </details>
@@ -2522,28 +2522,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Maheshkhali.** Maheshkhali in Cox's Bazar district is the only hilly island of Bangladesh.
+   **সঠিক উত্তর: (b) মহেশখালী।** কক্সবাজার জেলার মহেশখালীই বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Most islands in Bangladesh are flat *chars* (land made by river silt). Maheshkhali is different: it has low hills running through it, such as the Mainak hill. On top of Mainak hill stands the Adinath temple, a famous Hindu temple of Lord Shiva. The island is about 12 km from Cox's Bazar town and is also known for salt, betel leaf (paan) and dried fish.
+   বাংলাদেশের বেশির ভাগ দ্বীপই সমতল *চর* (নদীর পলি জমে তৈরি ভূমি)। মহেশখালী আলাদা: এর ভেতর দিয়ে বয়ে গেছে নিচু পাহাড়ের সারি, যেমন মৈনাক পাহাড়। মৈনাক পাহাড়ের চূড়ায় দাঁড়িয়ে আছে আদিনাথ মন্দির, শিবের একটি বিখ্যাত হিন্দু মন্দির। দ্বীপটি কক্সবাজার শহর থেকে প্রায় ১২ কিলোমিটার দূরে, আর এটি লবণ, পান ও শুঁটকির জন্যও পরিচিত।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) St. Martin's: the only coral island of Bangladesh, not a hilly one.
-   - (c) Chhera Dwip: a tiny coral islet just south of St. Martin's; it is the southernmost point of Bangladesh.
-   - (d) Nijhum Dwip: a flat char island in Hatiya (Noakhali), famous for spotted deer.
+   - (a) সেন্ট মার্টিন্স: বাংলাদেশের একমাত্র প্রবাল দ্বীপ, পাহাড়ি দ্বীপ নয়।
+   - (c) ছেঁড়া দ্বীপ: সেন্ট মার্টিন্সের ঠিক দক্ষিণে ছোট্ট এক প্রবালদ্বীপাংশ; এটি বাংলাদেশের দক্ষিণতম বিন্দু।
+   - (d) নিঝুম দ্বীপ: হাতিয়ার (নোয়াখালী) সমতল চর দ্বীপ, চিত্রল হরিণের জন্য বিখ্যাত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Island | Known as |
+   | দ্বীপ | যে পরিচয়ে |
    |---|---|
-   | Maheshkhali | Only hilly island; Adinath temple |
-   | St. Martin's (Narikel Jinjira) | Only coral island |
-   | Chhera Dwip | Southernmost point of Bangladesh |
-   | Bhola | Largest island of Bangladesh |
-   | Nijhum Dwip | Deer; national park |
-   | Sonadia | Near Maheshkhali; planned deep-sea port site |
+   | মহেশখালী | একমাত্র পাহাড়ি দ্বীপ; আদিনাথ মন্দির |
+   | সেন্ট মার্টিন্স (নারিকেল জিঞ্জিরা) | একমাত্র প্রবাল দ্বীপ |
+   | ছেঁড়া দ্বীপ | বাংলাদেশের দক্ষিণতম বিন্দু |
+   | ভোলা | বাংলাদেশের বৃহত্তম দ্বীপ |
+   | নিঝুম দ্বীপ | হরিণ; জাতীয় উদ্যান |
+   | সোনাদিয়া | মহেশখালীর কাছে; পরিকল্পিত গভীর সমুদ্রবন্দরের স্থান |
 
    </blockquote>
    </details>
@@ -2560,30 +2560,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Dawki.** Across the Tamabil border in Sylhet lies Dawki, a town in Meghalaya, India.
+   **সঠিক উত্তর: (d) ডাউকি।** সিলেটের তামাবিল সীমান্তের ওপারে রয়েছে ডাউকি, ভারতের মেঘালয় রাজ্যের একটি শহর।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Tamabil is a land port in Gowainghat upazila of Sylhet district, near Jaflong. A *land port* is a border crossing where goods and travellers pass between two countries by road. Directly across the border from Tamabil is the Indian town of Dawki in the West Jaintia Hills district of Meghalaya. That is why the crossing is called the Tamabil-Dawki border, and coal and limestone are imported through it.
+   তামাবিল সিলেট জেলার গোয়াইনঘাট উপজেলার একটি স্থলবন্দর, জাফলংয়ের কাছে। *স্থলবন্দর* হলো সীমান্তের এমন একটি প্রবেশপথ, যেখান দিয়ে সড়কপথে দুই দেশের মধ্যে পণ্য ও যাত্রী যাতায়াত করে। তামাবিলের ঠিক ওপারেই ভারতের মেঘালয় রাজ্যের পশ্চিম জৈন্তিয়া পাহাড় জেলার শহর ডাউকি। সে কারণেই এই পথটিকে বলা হয় তামাবিল-ডাউকি সীমান্ত, আর এ পথ দিয়েই কয়লা ও চুনাপাথর আমদানি হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Karimganj: an Assam town opposite the Sutarkandi land port (Sylhet's Beanibazar area).
-   - (b) Khowai: a Tripura town opposite Balla (Habiganj).
-   - (c) Petrapole: the West Bengal town opposite Benapole (Jashore).
+   - (a) করিমগঞ্জ: আসামের একটি শহর, যা সুতারকান্দি স্থলবন্দরের (সিলেটের বিয়ানীবাজার এলাকা) ওপারে।
+   - (b) খোয়াই: ত্রিপুরার একটি শহর, যা বাল্লার (হবিগঞ্জ) ওপারে।
+   - (c) পেট্রাপোল: পশ্চিমবঙ্গের শহর, যা বেনাপোলের (যশোর) ওপারে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Bangladesh land port | Indian town opposite |
+   | বাংলাদেশের স্থলবন্দর | ওপারের ভারতীয় শহর |
    |---|---|
-   | Benapole (Jashore) | Petrapole (West Bengal) |
-   | Tamabil (Sylhet) | Dawki (Meghalaya) |
-   | Akhaura (Brahmanbaria) | Agartala (Tripura) |
-   | Burimari (Lalmonirhat) | Changrabandha (West Bengal) |
-   | Banglabandha (Panchagarh) | Fulbari (West Bengal) |
-   | Sonamasjid (Chapainawabganj) | Mahadipur (West Bengal) |
-   | Hili (Dinajpur) | Hili (West Bengal) |
-   | Darshana (Chuadanga) | Gede (West Bengal) |
+   | বেনাপোল (যশোর) | পেট্রাপোল (পশ্চিমবঙ্গ) |
+   | তামাবিল (সিলেট) | ডাউকি (মেঘালয়) |
+   | আখাউড়া (ব্রাহ্মণবাড়িয়া) | আগরতলা (ত্রিপুরা) |
+   | বুড়িমারী (লালমনিরহাট) | চ্যাংড়াবান্ধা (পশ্চিমবঙ্গ) |
+   | বাংলাবান্ধা (পঞ্চগড়) | ফুলবাড়ী (পশ্চিমবঙ্গ) |
+   | সোনামসজিদ (চাঁপাইনবাবগঞ্জ) | মহদিপুর (পশ্চিমবঙ্গ) |
+   | হিলি (দিনাজপুর) | হিলি (পশ্চিমবঙ্গ) |
+   | দর্শনা (চুয়াডাঙ্গা) | গেদে (পশ্চিমবঙ্গ) |
 
    </blockquote>
    </details>
@@ -2600,29 +2600,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Hariabhanga.** South Talpatti was a small island that rose at the mouth of the Hariabhanga River, on the Bangladesh-India border in the Bay of Bengal.
+   **সঠিক উত্তর: (d) হাড়িয়াভাঙ্গা।** দক্ষিণ তালপট্টি ছিল বঙ্গোপসাগরে বাংলাদেশ-ভারত সীমান্তে হাড়িয়াভাঙ্গা নদীর মোহনায় জেগে ওঠা একটি ছোট দ্বীপ।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The Hariabhanga is a border river between Satkhira (Bangladesh) and West Bengal (India). After the 1970 Bhola cyclone, a sandbar island appeared near its mouth. Bangladesh called it South Talpatti; India called it New Moore or Purbasha. Both countries claimed it. The island went under the sea around 2010 because of rising sea level and erosion. In 2014 the Permanent Court of Arbitration settled the Bangladesh-India sea boundary and placed the area of the island on India's side.
+   হাড়িয়াভাঙ্গা সাতক্ষীরা (বাংলাদেশ) ও পশ্চিমবঙ্গের (ভারত) মধ্যকার একটি সীমান্ত নদী। ১৯৭০ সালের ভোলা ঘূর্ণিঝড়ের পর এর মোহনার কাছে বালুচরের একটি দ্বীপ জেগে ওঠে। বাংলাদেশ একে বলত দক্ষিণ তালপট্টি; ভারত বলত নিউ মুর বা পূর্বাশা। দুই দেশই দ্বীপটির দাবিদার ছিল। সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধি ও ভাঙনের কারণে ২০১০ সালের দিকে দ্বীপটি সাগরে তলিয়ে যায়। ২০১৪ সালে স্থায়ী সালিশি আদালত বাংলাদেশ-ভারত সমুদ্রসীমা নিষ্পত্তি করে এবং দ্বীপটির এলাকা ভারতের দিকে পড়ে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Naf: the border river with Myanmar, in Cox's Bazar (Teknaf).
-   - (b) Tetulia: a river channel near Bhola and Patuakhali, far from the Indian border.
-   - (c) Arial Khan: a river in Madaripur-Faridpur, not on any border.
+   - (a) নাফ: মিয়ানমারের সঙ্গে সীমান্ত নদী, কক্সবাজারে (টেকনাফ)।
+   - (b) তেঁতুলিয়া: ভোলা ও পটুয়াখালীর কাছের একটি নদীপথ, ভারতীয় সীমান্ত থেকে অনেক দূরে।
+   - (c) আড়িয়াল খাঁ: মাদারীপুর-ফরিদপুরের একটি নদী, কোনো সীমান্তে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | South Talpatti location | Mouth of the Hariabhanga River |
-   | Nearest district | Satkhira |
-   | Indian name | New Moore / Purbasha |
-   | Appeared | after the 1970 cyclone |
-   | Disappeared | around 2010 |
-   | Sea boundary verdict with India | 7 July 2014 (Bangladesh got about 19,467 sq km of 25,602 sq km) |
-   | Sea boundary verdict with Myanmar | 14 March 2012 (ITLOS) |
+   | দক্ষিণ তালপট্টির অবস্থান | হাড়িয়াভাঙ্গা নদীর মোহনা |
+   | নিকটতম জেলা | সাতক্ষীরা |
+   | ভারতীয় নাম | নিউ মুর / পূর্বাশা |
+   | জেগে ওঠে | ১৯৭০ সালের ঘূর্ণিঝড়ের পর |
+   | বিলীন হয় | ২০১০ সালের দিকে |
+   | ভারতের সঙ্গে সমুদ্রসীমা রায় | ৭ জুলাই ২০১৪ (২৫,৬০২ বর্গকিলোমিটারের মধ্যে বাংলাদেশ পায় প্রায় ১৯,৪৬৭ বর্গকিলোমিটার) |
+   | মিয়ানমারের সঙ্গে সমুদ্রসীমা রায় | ১৪ মার্চ ২০১২ (ইটলস) |
 
    </blockquote>
    </details>
@@ -2634,21 +2634,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 1955.** Bangla Academy was founded on 3 December 1955 at Burdwan House in Dhaka.
+   **উত্তর: ১৯৫৫।** বাংলা একাডেমি প্রতিষ্ঠিত হয় ১৯৫৫ সালের ৩ ডিসেম্বর, ঢাকার বর্ধমান হাউসে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   After the Language Movement of 1952, people demanded an institution to study and develop the Bangla language. The United Front (Jukta Front) promised this in its 21-point programme in the 1954 election. Its promise was to turn Burdwan House, the Chief Minister's official home, into a research centre for Bangla. Bangla Academy was opened there on 3 December 1955 by the then Chief Minister Abu Hussain Sarkar. An act of 1957 gave it legal status and government funding.
+   ১৯৫২ সালের ভাষা আন্দোলনের পর বাংলা ভাষার চর্চা ও উন্নয়নের জন্য একটি প্রতিষ্ঠানের দাবি ওঠে। ১৯৫৪ সালের নির্বাচনে যুক্তফ্রন্ট তাদের ২১ দফা কর্মসূচিতে এই প্রতিশ্রুতি দেয়। প্রতিশ্রুতিটি ছিল মুখ্যমন্ত্রীর সরকারি বাসভবন বর্ধমান হাউসকে বাংলা ভাষার গবেষণাকেন্দ্রে রূপ দেওয়া। সেখানেই ১৯৫৫ সালের ৩ ডিসেম্বর তৎকালীন মুখ্যমন্ত্রী আবু হোসেন সরকার বাংলা একাডেমির উদ্বোধন করেন। ১৯৫৭ সালের একটি আইন একে আইনি মর্যাদা ও সরকারি অর্থায়ন দেয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Founded | 3 December 1955 |
-   | Location | Burdwan House, Dhaka |
-   | Inaugurated by | Chief Minister Abu Hussain Sarkar |
-   | Promise made in | United Front's 21-point programme (1954) |
-   | Known for | Ekushey Book Fair every February; Bangla Academy Literary Award |
+   | প্রতিষ্ঠা | ৩ ডিসেম্বর ১৯৫৫ |
+   | অবস্থান | বর্ধমান হাউস, ঢাকা |
+   | উদ্বোধন করেন | মুখ্যমন্ত্রী আবু হোসেন সরকার |
+   | প্রতিশ্রুতি দেওয়া হয় | যুক্তফ্রন্টের ২১ দফা কর্মসূচিতে (১৯৫৪) |
+   | যে কারণে পরিচিত | প্রতি ফেব্রুয়ারিতে অমর একুশে বইমেলা; বাংলা একাডেমি সাহিত্য পুরস্কার |
 
    </blockquote>
    </details>
