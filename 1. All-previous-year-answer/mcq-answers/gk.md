@@ -17516,18 +17516,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 50%.** BREB (Bangladesh Rural Electrification Board) distributes roughly half or a little more of the country's electricity, so 50% is the closest option.
+   **সঠিক উত্তর: (d) ৫০%।** বিআরইবি (বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড) দেশের বিদ্যুতের মোটামুটি অর্ধেক বা তার কিছু বেশি বিতরণ করে, তাই ৫০%-ই নিকটতম অপশন।
 
-   Electricity in Bangladesh is delivered by several *distribution* bodies: BREB, DPDC, DESCO, WZPDCL, NESCO and BPDB. BREB covers almost all rural areas through about 80 Palli Bidyut Samitis, so it handles the biggest share of the power sold in the country — about half of the total.
+   বাংলাদেশে বিদ্যুৎ পৌঁছে দেয় কয়েকটি *বিতরণ* সংস্থা: বিআরইবি, ডিপিডিসি, ডেসকো, ডব্লিউজেডপিডিসিএল, নেসকো ও বিপিডিবি। প্রায় ৮০টি পল্লী বিদ্যুৎ সমিতির মাধ্যমে বিআরইবি প্রায় সমস্ত গ্রামাঞ্চল কভার করে, তাই দেশে বিক্রি হওয়া বিদ্যুতের সবচেয়ে বড় অংশ — মোটের প্রায় অর্ধেক — এটিই সামলায়।
 
-   Why the other options are wrong:
-   - **0%** — impossible; BREB is the largest distributor.
-   - **10%** — far too low.
-   - **90%** — far too high; Dhaka's distributors (DPDC, DESCO) and others sell a large part of the power.
+   বাকি অপশনগুলো কেন ভুল:
+   - **০%** — অসম্ভব; বিআরইবিই সবচেয়ে বড় বিতরণকারী।
+   - **১০%** — অনেক কম।
+   - **৯০%** — অনেক বেশি; ঢাকার বিতরণকারীরা (ডিপিডিসি, ডেসকো) ও অন্যরা মিলে বিদ্যুতের বড় একটি অংশ বিক্রি করে।
 
-   **Remember for the exam**
-   - BREB's share of electricity sold: about half.
-   - BREB = largest distributor in Bangladesh, both by consumers and by area.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিক্রি হওয়া বিদ্যুতে বিআরইবির অংশ: প্রায় অর্ধেক।
+   - বিআরইবি = বাংলাদেশের বৃহত্তম বিতরণকারী, গ্রাহকসংখ্যা ও এলাকা দুই হিসাবেই।
 
    </blockquote>
    </details>
@@ -17544,21 +17544,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1136 Nos.** This is the number of 33/11 kV substations under BREB (Bangladesh Rural Electrification Board) that was quoted at the time of the 2021 exam.
+   **সঠিক উত্তর: (a) ১১৩৬টি।** ২০২১ সালের পরীক্ষার সময় বিআরইবির (বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড) অধীন ৩৩/১১ কেভি সাবস্টেশনের সংখ্যা হিসেবে এটিই উল্লেখ করা হয়েছিল।
 
-   A *33/11 kV substation* takes in power at 33 kV and steps it down to 11 kV with a transformer. The 11 kV lines then carry power through villages, and small pole transformers lower it again to 400/230 V for homes. BREB's Palli Bidyut Samitis own and run most of the 33/11 kV substations in the country, and the number keeps growing as new ones are built every year. So this kind of figure is only right for the date it was quoted.
+   *৩৩/১১ কেভি সাবস্টেশন* ৩৩ কিলোভোল্টে বিদ্যুৎ নেয় এবং ট্রান্সফরমার দিয়ে তা ১১ কিলোভোল্টে নামিয়ে আনে। এরপর ১১ কিলোভোল্ট লাইন গ্রামে গ্রামে বিদ্যুৎ নিয়ে যায়, আর খুঁটির ছোট ট্রান্সফরমার তা আবার নামিয়ে বাসাবাড়ির জন্য ৪০০/২৩০ ভোল্ট করে। দেশের বেশির ভাগ ৩৩/১১ কেভি সাবস্টেশনের মালিকানা ও পরিচালনা বিআরইবির পল্লী বিদ্যুৎ সমিতিগুলোর হাতে, আর প্রতিবছর নতুন সাবস্টেশন নির্মিত হওয়ায় সংখ্যাটি বাড়তেই থাকে। তাই এ ধরনের সংখ্যা কেবল যে সময়ে উল্লেখ করা হয়েছে, সে সময়ের জন্যই সঠিক।
 
-   Why the other options are wrong:
-   - **1150, 1166, 1200** — these do not match the figure used for this exam; such count questions accept only the figure given in BREB's statistics of that time.
+   বাকি অপশনগুলো কেন ভুল:
+   - **১১৫০, ১১৬৬, ১২০০** — এই পরীক্ষার জন্য ব্যবহৃত সংখ্যার সঙ্গে এগুলো মেলে না; এ ধরনের গণনামূলক প্রশ্নে কেবল সে সময়ের বিআরইবি পরিসংখ্যানের সংখ্যাটিই গ্রহণযোগ্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Voltage | Used for |
+   | ভোল্টেজ | যে কাজে ব্যবহৃত |
    |---|---|
-   | 400 / 230 / 132 kV | Transmission (PGCB) |
-   | 33 kV | Sub-transmission to distribution substations |
-   | 11 kV | Distribution lines |
-   | 400 / 230 V | Consumers |
+   | ৪০০ / ২৩০ / ১৩২ কেভি | সঞ্চালন (পিজিসিবি) |
+   | ৩৩ কেভি | বিতরণ সাবস্টেশন পর্যন্ত উপ-সঞ্চালন |
+   | ১১ কেভি | বিতরণ লাইন |
+   | ৪০০ / ২৩০ ভোল্ট | গ্রাহক পর্যায় |
 
    </blockquote>
    </details>
@@ -17575,17 +17575,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 7100 MW.** This was the peak demand of BREB (Bangladesh Rural Electrification Board) quoted at the time of the 2021 exam.
+   **সঠিক উত্তর: (b) ৭১০০ মেগাওয়াট।** ২০২১ সালের পরীক্ষার সময় বিআরইবির (বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড) সর্বোচ্চ চাহিদা হিসেবে এটিই উল্লেখ করা হয়েছিল।
 
-   *Peak demand* is the highest amount of power that consumers draw at one moment, usually in the evening peak hours (5 pm to 11 pm). BREB serves most of the country's consumers, so its peak demand is a large part of the national figure. In FY2020-21 the highest national peak generation was 13,792 MW (BPDB annual report), so a BREB peak of about 7,100 MW fits its share of roughly half the national load. The number rises every year, and later BREB pages show a higher value (8,606 MW), so this answer only holds for 2021.
+   *সর্বোচ্চ চাহিদা* (পিক ডিমান্ড) হলো কোনো এক মুহূর্তে গ্রাহকেরা সর্বোচ্চ যত বিদ্যুৎ টানেন, সাধারণত সন্ধ্যার পিক সময়ে (বিকাল ৫টা থেকে রাত ১১টা)। দেশের বেশির ভাগ গ্রাহককে বিআরইবি সেবা দেয়, তাই এর সর্বোচ্চ চাহিদা জাতীয় সংখ্যার বড় একটি অংশ। ২০২০-২১ অর্থবছরে জাতীয় সর্বোচ্চ উৎপাদন ছিল ১৩,৭৯২ মেগাওয়াট (বিপিডিবির বার্ষিক প্রতিবেদন), তাই বিআরইবির প্রায় ৭,১০০ মেগাওয়াট পিক জাতীয় চাহিদার মোটামুটি অর্ধেক হিসেবেই মিলে যায়। সংখ্যাটি প্রতিবছরই বাড়ে, আর পরবর্তী সময়ে বিআরইবির ওয়েবসাইটে আরও বেশি মান (৮,৬০৬ মেগাওয়াট) দেখা যায়, তাই এই উত্তর কেবল ২০২১ সালের জন্যই প্রযোজ্য।
 
-   Why the other options are wrong:
-   - **7000, 7500, 8000 MW** — these do not match the figure quoted at that time.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৭০০০, ৭৫০০, ৮০০০ মেগাওয়াট** — সে সময়ে উল্লেখ করা সংখ্যার সঙ্গে এগুলো মেলে না।
 
-   **Remember for the exam**
-   - Peak demand = highest load at one moment; it comes in the evening.
-   - National peak generation in FY2020-21: 13,792 MW.
-   - BREB carries about half of the national load.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সর্বোচ্চ চাহিদা = কোনো এক মুহূর্তের সর্বোচ্চ লোড; এটি আসে সন্ধ্যায়।
+   - ২০২০-২১ অর্থবছরে জাতীয় সর্বোচ্চ উৎপাদন: ১৩,৭৯২ মেগাওয়াট।
+   - জাতীয় লোডের প্রায় অর্ধেক বহন করে বিআরইবি।
 
    </blockquote>
    </details>
@@ -17602,25 +17602,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) All of them.** Bangladesh makes electricity from natural gas, from mineral oil (furnace oil and diesel) and from river water (hydro power at Kaptai), so all three options are sources.
+   **সঠিক উত্তর: (ঘ) সবগুলোই।** বাংলাদেশ প্রাকৃতিক গ্যাস, খনিজ তেল (ফার্নেস অয়েল ও ডিজেল) এবং নদীর পানি (কাপ্তাইয়ের জলবিদ্যুৎ) — তিনটি থেকেই বিদ্যুৎ উৎপাদন করে, তাই তিনটি অপশনই উৎস।
 
-   A *source* (or *fuel*) of electricity is what turns the generator. In Bangladesh:
-   - **Natural gas** is the biggest source; most power plants run on gas.
-   - **Mineral oil** (furnace oil, diesel) runs many rental and peaking plants; it is the costliest fuel.
-   - **Hilly river** refers to hydro power: the Kaptai dam on the Karnaphuli river in the Chittagong Hill Tracts uses falling water to spin turbines. It is the country's only hydro power plant.
+   বিদ্যুতের *উৎস* (বা *জ্বালানি*) হলো যা দিয়ে জেনারেটর ঘোরানো হয়। বাংলাদেশে:
+   - **প্রাকৃতিক গ্যাস** সবচেয়ে বড় উৎস; বেশির ভাগ বিদ্যুৎকেন্দ্রই গ্যাসে চলে।
+   - **খনিজ তেল** (ফার্নেস অয়েল, ডিজেল) চালায় বহু ভাড়াভিত্তিক ও পিকিং কেন্দ্র; এটি সবচেয়ে ব্যয়বহুল জ্বালানি।
+   - **পাহাড়ি নদী** বলতে বোঝানো হয়েছে জলবিদ্যুৎ: পার্বত্য চট্টগ্রামে কর্ণফুলী নদীর কাপ্তাই বাঁধ পতনশীল পানি দিয়ে টারবাইন ঘোরায়। এটিই দেশের একমাত্র জলবিদ্যুৎকেন্দ্র।
 
-   Since each option is a real source, "All of them" is correct.
+   যেহেতু প্রতিটি অপশনই বাস্তব একটি উৎস, তাই “সবগুলোই” সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Source | Example in Bangladesh |
+   | উৎস | বাংলাদেশে উদাহরণ |
    |---|---|
-   | Natural gas | Ghorashal, Ashuganj, Haripur |
-   | Coal | Barapukuria, Payra, Rampal, Matarbari |
-   | Oil (furnace oil / diesel) | Rental and peaking plants |
-   | Hydro | Kaptai (Karnaphuli river) — the only one |
-   | Nuclear | Rooppur (Pabna) |
-   | Solar | Rooftop and solar parks |
+   | প্রাকৃতিক গ্যাস | ঘোড়াশাল, আশুগঞ্জ, হরিপুর |
+   | কয়লা | বড়পুকুরিয়া, পায়রা, রামপাল, মাতারবাড়ী |
+   | তেল (ফার্নেস অয়েল / ডিজেল) | ভাড়াভিত্তিক ও পিকিং কেন্দ্র |
+   | জলবিদ্যুৎ | কাপ্তাই (কর্ণফুলী নদী) — একমাত্র |
+   | পারমাণবিক | রূপপুর (পাবনা) |
+   | সৌর | ছাদের সোলার ও সোলার পার্ক |
 
    </blockquote>
    </details>
@@ -17637,27 +17637,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 7.** SDG 7 is about energy: "Ensure access to affordable, reliable, sustainable and modern energy for all", which includes electricity.
+   **সঠিক উত্তর: (ক) ৭।** এসডিজি ৭ হলো জ্বালানিবিষয়ক লক্ষ্য: “সবার জন্য সাশ্রয়ী, নির্ভরযোগ্য, টেকসই ও আধুনিক জ্বালানির প্রাপ্যতা নিশ্চিত করা”, যার মধ্যে বিদ্যুৎও অন্তর্ভুক্ত।
 
-   The *Sustainable Development Goals* (SDGs) are 17 global goals adopted by the United Nations in 2015, to be reached by 2030 — that is why the question says "SDG-30" (the 2030 Agenda). Goal 7 asks every country to give all people electricity and clean cooking fuel, raise the share of renewable energy, and use energy more efficiently.
+   *টেকসই উন্নয়ন অভীষ্ট* (এসডিজি) হলো জাতিসংঘ কর্তৃক ২০১৫ সালে গৃহীত ১৭টি বৈশ্বিক লক্ষ্য, যা অর্জনের সময়সীমা ২০৩০ — এ কারণেই প্রশ্নে “এসডিজি-৩০” (২০৩০ এজেন্ডা) বলা হয়েছে। লক্ষ্য ৭ প্রতিটি দেশকে বলে সব মানুষের কাছে বিদ্যুৎ ও পরিচ্ছন্ন রান্নার জ্বালানি পৌঁছে দিতে, নবায়নযোগ্য শক্তির অংশ বাড়াতে এবং জ্বালানি আরও দক্ষভাবে ব্যবহার করতে।
 
-   Why the other options are wrong:
-   - **Goal 8** — decent work and economic growth.
-   - **Goal 5** — gender equality.
-   - **Goal 6** — clean water and sanitation.
+   বাকি অপশনগুলো কেন ভুল:
+   - **লক্ষ্য ৮** — শোভন কাজ ও অর্থনৈতিক প্রবৃদ্ধি।
+   - **লক্ষ্য ৫** — জেন্ডার সমতা।
+   - **লক্ষ্য ৬** — বিশুদ্ধ পানি ও স্যানিটেশন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | SDG | Theme |
+   | এসডিজি | বিষয় |
    |---|---|
-   | 4 | Quality education |
-   | 5 | Gender equality |
-   | 6 | Clean water and sanitation |
-   | 7 | Affordable and clean energy |
-   | 8 | Decent work and economic growth |
-   | 13 | Climate action |
+   | ৪ | মানসম্মত শিক্ষা |
+   | ৫ | জেন্ডার সমতা |
+   | ৬ | বিশুদ্ধ পানি ও স্যানিটেশন |
+   | ৭ | সাশ্রয়ী ও পরিচ্ছন্ন জ্বালানি |
+   | ৮ | শোভন কাজ ও অর্থনৈতিক প্রবৃদ্ধি |
+   | ১৩ | জলবায়ু কর্মসূচি |
 
-   - Total SDGs: 17; adopted 2015; deadline 2030.
+   - মোট এসডিজি: ১৭টি; গৃহীত ২০১৫ সালে; সময়সীমা ২০৩০।
 
    </blockquote>
    </details>
@@ -17674,23 +17674,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 16.** Article 16 of the Constitution of Bangladesh tells the state to transform rural areas through an agricultural revolution, **rural electrification**, cottage industries, and better education, communication and public health.
+   **সঠিক উত্তর: (ঘ) ১৬।** বাংলাদেশের সংবিধানের ১৬ অনুচ্ছেদ রাষ্ট্রকে নির্দেশ দেয় কৃষিবিপ্লব, **গ্রামীণ বিদ্যুতায়ন**, কুটিরশিল্প এবং উন্নততর শিক্ষা, যোগাযোগ ও জনস্বাস্থ্যের মাধ্যমে গ্রামাঞ্চলকে বদলে দিতে।
 
-   Article 16 is in *Part II* of the Constitution, the "Fundamental Principles of State Policy". These principles guide the government when it makes laws and policies, but a court cannot enforce them. The aim of Article 16 is to reduce the gap in living standards between towns and villages. BREB and the Palli Bidyut Samitis are often described as the way the state carries out this article.
+   ১৬ অনুচ্ছেদ আছে সংবিধানের *দ্বিতীয় ভাগে*, অর্থাৎ “রাষ্ট্র পরিচালনার মূলনীতি”-তে। এই নীতিগুলো সরকারকে আইন ও নীতি প্রণয়নে পথ দেখায়, তবে আদালত এগুলো বলবৎ করতে পারে না। ১৬ অনুচ্ছেদের উদ্দেশ্য শহর ও গ্রামের জীবনযাত্রার মানের ব্যবধান কমানো। বিআরইবি ও পল্লী বিদ্যুৎ সমিতিগুলোকে প্রায়ই রাষ্ট্রের এই অনুচ্ছেদ বাস্তবায়নের মাধ্যম হিসেবে বর্ণনা করা হয়।
 
-   Why the other options are wrong:
-   - **Article 8** — lists the four fundamental principles (nationalism, socialism, democracy, secularism).
-   - **Article 10** — participation of women in national life.
-   - **Article 15** — provision of basic necessities (food, clothing, shelter, education, medical care).
+   বাকি অপশনগুলো কেন ভুল:
+   - **৮ অনুচ্ছেদ** — চারটি মূলনীতির তালিকা দেয় (জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র, ধর্মনিরপেক্ষতা)।
+   - **১০ অনুচ্ছেদ** — জাতীয় জীবনে নারীর অংশগ্রহণ।
+   - **১৫ অনুচ্ছেদ** — মৌলিক প্রয়োজনের ব্যবস্থা (অন্ন, বস্ত্র, বাসস্থান, শিক্ষা, চিকিৎসা)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Article | Subject |
+   | অনুচ্ছেদ | বিষয় |
    |---|---|
-   | 15 | Basic necessities |
-   | 16 | Rural development, agricultural revolution, rural electrification |
-   | 17 | Free and compulsory education |
-   | 18 | Public health and morality |
+   | ১৫ | মৌলিক প্রয়োজন |
+   | ১৬ | গ্রামীণ উন্নয়ন, কৃষিবিপ্লব, গ্রামীণ বিদ্যুতায়ন |
+   | ১৭ | অবৈতনিক ও বাধ্যতামূলক শিক্ষা |
+   | ১৮ | জনস্বাস্থ্য ও নৈতিকতা |
 
    </blockquote>
    </details>
