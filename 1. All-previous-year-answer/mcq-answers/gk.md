@@ -8060,29 +8060,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) European Union / European Commission.** The European Green Deal was presented by the European Commission, the executive body of the European Union, on 11 December 2019.
+   **সঠিক উত্তর: B) ইউরোপীয় ইউনিয়ন / ইউরোপীয় কমিশন।** ইউরোপীয় ইউনিয়নের নির্বাহী সংস্থা ইউরোপীয় কমিশন ২০১৯ সালের ১১ ডিসেম্বর ইউরোপীয় গ্রিন ডিল উপস্থাপন করে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The **European Green Deal** is the EU's long-term plan to make Europe the **first climate-neutral continent by 2050**. *Climate neutral* (or "net zero") means that the greenhouse gases a region emits are balanced by the gases it removes from the air. The *European Commission* is the EU body that proposes new laws and policies. Under President Ursula von der Leyen, the Commission presented the Green Deal on 11 December 2019. It covers energy, transport, farming, industry and biodiversity, and includes a European Climate Law that makes the 2050 target legally binding.
+   **ইউরোপীয় গ্রিন ডিল** হলো ইইউর দীর্ঘমেয়াদি পরিকল্পনা, যার লক্ষ্য **২০৫০ সালের মধ্যে ইউরোপকে বিশ্বের প্রথম জলবায়ু-নিরপেক্ষ মহাদেশে** পরিণত করা। *জলবায়ু-নিরপেক্ষ* (বা “নেট জিরো”) মানে কোনো অঞ্চল যে পরিমাণ গ্রিনহাউস গ্যাস নিঃসরণ করে, বাতাস থেকে সেই পরিমাণ গ্যাস অপসারণ করেও ফেলে। *ইউরোপীয় কমিশন* হলো ইইউর সেই সংস্থা, যা নতুন আইন ও নীতির প্রস্তাব দেয়। প্রেসিডেন্ট উরসুলা ফন ডের লাইয়েনের নেতৃত্বে কমিশন ২০১৯ সালের ১১ ডিসেম্বর গ্রিন ডিল উপস্থাপন করে। এটি জ্বালানি, পরিবহন, কৃষি, শিল্প ও জীববৈচিত্র্য— সবই অন্তর্ভুক্ত করে, আর এতে আছে একটি ইউরোপীয় জলবায়ু আইন, যা ২০৫০ সালের লক্ষ্যমাত্রাকে আইনত বাধ্যতামূলক করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) United Nations: runs global climate talks (UNFCCC, COP meetings), but did not write the European Green Deal.
-   - C) NATO: a military alliance, not a climate policy body.
-   - D) World Bank: lends money for development and climate projects, but has no EU policy role.
+   - A) জাতিসংঘ: বৈশ্বিক জলবায়ু আলোচনা (ইউএনএফসিসিসি, কপ সম্মেলন) পরিচালনা করে, কিন্তু ইউরোপীয় গ্রিন ডিল তাদের লেখা নয়।
+   - C) ন্যাটো: এটি একটি সামরিক জোট, জলবায়ুনীতি প্রণয়নকারী সংস্থা নয়।
+   - D) বিশ্বব্যাংক: উন্নয়ন ও জলবায়ু প্রকল্পে ঋণ দেয়, কিন্তু ইইউর নীতি প্রণয়নে এর কোনো ভূমিকা নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Policy | European Green Deal |
-   | Made by | European Commission (EU) |
-   | Presented | 11 December 2019 |
-   | Main goal | climate neutrality by 2050 |
-   | 2030 step ("Fit for 55") | cut net emissions at least 55% from 1990 levels |
-   | Legal backing | European Climate Law |
-   | Commission President then | Ursula von der Leyen |
+   | নীতি | ইউরোপীয় গ্রিন ডিল |
+   | প্রণয়নকারী | ইউরোপীয় কমিশন (ইইউ) |
+   | উপস্থাপন | ১১ ডিসেম্বর ২০১৯ |
+   | মূল লক্ষ্য | ২০৫০ সালের মধ্যে জলবায়ু-নিরপেক্ষতা |
+   | ২০৩০-এর ধাপ (“ফিট ফর ৫৫”) | ১৯৯০ সালের তুলনায় নিট নিঃসরণ অন্তত ৫৫% কমানো |
+   | আইনি ভিত্তি | ইউরোপীয় জলবায়ু আইন |
+   | তৎকালীন কমিশন প্রেসিডেন্ট | উরসুলা ফন ডের লাইয়েন |
 
    </blockquote>
    </details>
@@ -8099,27 +8099,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Sovereignty of states.** The Peace of Westphalia (1648) is linked with the idea that each state has full authority over its own territory and that other states should not interfere in its internal affairs. This idea is called *Westphalian sovereignty*.
+   **সঠিক উত্তর: C) রাষ্ট্রের সার্বভৌমত্ব।** ওয়েস্টফ্যালিয়ার শান্তিচুক্তি (১৬৪৮) যুক্ত সেই ধারণার সঙ্গে, যেখানে প্রতিটি রাষ্ট্রের নিজ ভূখণ্ডের ওপর পূর্ণ কর্তৃত্ব থাকে এবং অন্য রাষ্ট্র তার অভ্যন্তরীণ বিষয়ে হস্তক্ষেপ করে না। এই ধারণাকেই বলা হয় *ওয়েস্টফ্যালীয় সার্বভৌমত্ব*।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The *Peace of Westphalia* is the name for two peace treaties signed in October 1648 in the cities of Osnabrück and Münster (in today's Germany). They ended the **Thirty Years' War** in the Holy Roman Empire and the **Eighty Years' War** between Spain and the Dutch Republic. The treaties recognised the territorial sovereignty of the states of the empire. *Sovereignty* means the supreme power of a state to govern itself, without outside control. Scholars of international relations treat this as the start of the modern system of equal, independent states that do not meddle in each other's domestic affairs. (Some historians say this view was built up later, but the standard textbook answer is still sovereignty.)
+   *ওয়েস্টফ্যালিয়ার শান্তি* বলতে বোঝায় ১৬৪৮ সালের অক্টোবরে ওসনাব্রুক ও মুন্সটার শহরে (আজকের জার্মানিতে) স্বাক্ষরিত দুটি শান্তিচুক্তি। এগুলো পবিত্র রোমান সাম্রাজ্যের **ত্রিশ বছরের যুদ্ধ** এবং স্পেন ও ডাচ প্রজাতন্ত্রের মধ্যকার **আশি বছরের যুদ্ধের** অবসান ঘটায়। চুক্তিগুলো সাম্রাজ্যভুক্ত রাষ্ট্রগুলোর ভূখণ্ডগত সার্বভৌমত্বকে স্বীকৃতি দেয়। *সার্বভৌমত্ব* মানে বাইরের নিয়ন্ত্রণ ছাড়াই নিজেকে শাসন করার জন্য রাষ্ট্রের সর্বোচ্চ ক্ষমতা। আন্তর্জাতিক সম্পর্কের পণ্ডিতেরা একেই ধরেন সমমর্যাদার, স্বাধীন ও পরস্পরের অভ্যন্তরীণ বিষয়ে হস্তক্ষেপ না করা রাষ্ট্রব্যবস্থার আধুনিক সূচনা হিসেবে। (কিছু ঐতিহাসিক বলেন এই ব্যাখ্যা পরে গড়ে উঠেছে, তবে পাঠ্যবইয়ের প্রচলিত উত্তর এখনো সার্বভৌমত্বই।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) Collective security: the idea that all states act together against an aggressor. It belongs to the League of Nations (1920) and the United Nations.
-   - B) Balance of power: important in European politics, especially after the Congress of Vienna (1815), but not the main principle tied to Westphalia.
-   - D) Colonial expansion: linked to events like the Berlin Conference (1884–85), not to Westphalia.
+   - A) যৌথ নিরাপত্তা: আগ্রাসীর বিরুদ্ধে সব রাষ্ট্রের একযোগে পদক্ষেপ নেওয়ার ধারণা। এটি লীগ অব নেশনস (১৯২০) ও জাতিসংঘের সঙ্গে যুক্ত।
+   - B) শক্তিসাম্য: ইউরোপীয় রাজনীতিতে গুরুত্বপূর্ণ, বিশেষত ভিয়েনা কংগ্রেসের (১৮১৫) পর, তবে ওয়েস্টফ্যালিয়ার সঙ্গে যুক্ত মূল নীতি এটি নয়।
+   - D) ঔপনিবেশিক সম্প্রসারণ: এটি বার্লিন সম্মেলনের (১৮৮৪-৮৫) মতো ঘটনার সঙ্গে যুক্ত, ওয়েস্টফ্যালিয়ার সঙ্গে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Year | 1648 |
-   | Cities | Osnabrück and Münster |
-   | Wars ended | Thirty Years' War; Eighty Years' War |
-   | Key principle | state sovereignty and non-interference |
-   | Term used today | Westphalian sovereignty / Westphalian system |
+   | সাল | ১৬৪৮ |
+   | শহর | ওসনাব্রুক ও মুন্সটার |
+   | যে যুদ্ধের অবসান | ত্রিশ বছরের যুদ্ধ; আশি বছরের যুদ্ধ |
+   | মূল নীতি | রাষ্ট্রীয় সার্বভৌমত্ব ও অহস্তক্ষেপ |
+   | আজকের পরিভাষা | ওয়েস্টফ্যালীয় সার্বভৌমত্ব / ওয়েস্টফ্যালীয় ব্যবস্থা |
 
    </blockquote>
    </details>
@@ -8136,27 +8136,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) The Green Deal.** The European Green Deal is the European Union's policy plan, presented by the European Commission in December 2019, to make Europe climate-neutral by 2050.
+   **সঠিক উত্তর: (d) দ্য গ্রিন ডিল।** ইউরোপীয় গ্রিন ডিল হলো ইউরোপীয় ইউনিয়নের নীতিমালা, যা ইউরোপীয় কমিশন ২০১৯ সালের ডিসেম্বরে উপস্থাপন করে, উদ্দেশ্য— ২০৫০ সালের মধ্যে ইউরোপকে জলবায়ু-নিরপেক্ষ করা।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The **European Green Deal** is a package of EU policies on energy, transport, industry, farming and nature. Its goal is that by 2050 the EU emits no more greenhouse gases than it removes from the air (*climate neutrality* or *net zero*). It was presented by the **European Commission**, the EU's executive body, on 11 December 2019, and it is backed by the European Climate Law.
+   **ইউরোপীয় গ্রিন ডিল** জ্বালানি, পরিবহন, শিল্প, কৃষি ও প্রকৃতিবিষয়ক ইইউ নীতিমালার একটি প্যাকেজ। এর লক্ষ্য হলো ২০৫০ সালের মধ্যে ইইউ বাতাস থেকে যতটা গ্রিনহাউস গ্যাস অপসারণ করে, তার চেয়ে বেশি নিঃসরণ করবে না (*জলবায়ু-নিরপেক্ষতা* বা *নেট জিরো*)। ইইউর নির্বাহী সংস্থা **ইউরোপীয় কমিশন** এটি উপস্থাপন করে ২০১৯ সালের ১১ ডিসেম্বর, আর এর পেছনে আইনি সমর্থন জোগায় ইউরোপীয় জলবায়ু আইন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) The New Deal: a set of US programmes by President Franklin D. Roosevelt in the 1930s to fight the Great Depression.
-   - (b) The Belt and Road Initiative: China's global infrastructure and trade plan, launched by President Xi Jinping in 2013.
-   - (c) The Marshall Plan: US aid to rebuild Western Europe after World War II (from 1948). It helped Europe but was an American policy.
+   - (a) দ্য নিউ ডিল: মহামন্দা মোকাবিলায় ১৯৩০-এর দশকে প্রেসিডেন্ট ফ্রাঙ্কলিন ডি. রুজভেল্টের নেওয়া মার্কিন কর্মসূচির সমষ্টি।
+   - (b) বেল্ট অ্যান্ড রোড ইনিশিয়েটিভ: চীনের বৈশ্বিক অবকাঠামো ও বাণিজ্য পরিকল্পনা, প্রেসিডেন্ট সি চিন পিং ২০১৩ সালে যা চালু করেন।
+   - (c) মার্শাল প্ল্যান: দ্বিতীয় বিশ্বযুদ্ধের পর পশ্চিম ইউরোপ পুনর্গঠনে মার্কিন সহায়তা (১৯৪৮ থেকে)। এটি ইউরোপকে সাহায্য করেছিল, কিন্তু ছিল একটি মার্কিন নীতি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Policy | Made by | Purpose |
+   | নীতি | প্রণয়নকারী | উদ্দেশ্য |
    |---|---|---|
-   | European Green Deal (2019) | European Union | climate neutrality by 2050 |
-   | New Deal (1930s) | USA (F. D. Roosevelt) | recovery from the Great Depression |
-   | Marshall Plan (1948) | USA | rebuilding Europe after WWII |
-   | Belt and Road Initiative (2013) | China | global infrastructure and trade links |
-   | Fit for 55 | European Union | cut emissions by at least 55% by 2030 (vs 1990) |
+   | ইউরোপীয় গ্রিন ডিল (২০১৯) | ইউরোপীয় ইউনিয়ন | ২০৫০ সালের মধ্যে জলবায়ু-নিরপেক্ষতা |
+   | নিউ ডিল (১৯৩০-র দশক) | যুক্তরাষ্ট্র (এফ. ডি. রুজভেল্ট) | মহামন্দা থেকে পুনরুদ্ধার |
+   | মার্শাল প্ল্যান (১৯৪৮) | যুক্তরাষ্ট্র | দ্বিতীয় বিশ্বযুদ্ধের পর ইউরোপ পুনর্গঠন |
+   | বেল্ট অ্যান্ড রোড ইনিশিয়েটিভ (২০১৩) | চীন | বৈশ্বিক অবকাঠামো ও বাণিজ্য সংযোগ |
+   | ফিট ফর ৫৫ | ইউরোপীয় ইউনিয়ন | ২০৩০ সালের মধ্যে নিঃসরণ অন্তত ৫৫% কমানো (১৯৯০-র তুলনায়) |
 
    </blockquote>
    </details>
@@ -8173,29 +8173,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) SoftBank.** SoftBank Group Corp. is a Japanese multinational holding company based in Tokyo, best known for investing in technology companies around the world.
+   **সঠিক উত্তর: (d) সফটব্যাংক।** সফটব্যাংক গ্রুপ কর্প. টোকিওভিত্তিক একটি জাপানি বহুজাতিক হোল্ডিং কোম্পানি, যা বিশ্বজুড়ে প্রযুক্তি কোম্পানিতে বিনিয়োগের জন্য সবচেয়ে বেশি পরিচিত।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   A *conglomerate* is a company that owns many businesses in different fields. An *investment holding company* earns mainly by owning shares in other companies. **SoftBank Group** was founded in 1981 by **Masayoshi Son** and is listed on the Tokyo Stock Exchange. It calls itself a strategic investment holding company. Its main parts include the **SoftBank Vision Fund** (a huge technology investment fund started in 2017), the Japanese telecom company SoftBank Corp., and a majority stake in the British chip designer **Arm**.
+   *কনগ্লোমারেট* হলো এমন কোম্পানি, যার মালিকানায় ভিন্ন ভিন্ন খাতের অনেক ব্যবসা থাকে। *ইনভেস্টমেন্ট হোল্ডিং কোম্পানি* মূলত অন্য কোম্পানির শেয়ারের মালিকানা থেকে আয় করে। **সফটব্যাংক গ্রুপ** প্রতিষ্ঠিত হয় ১৯৮১ সালে **মাসাইয়োশি সনের** হাতে এবং টোকিও স্টক এক্সচেঞ্জে তালিকাভুক্ত। কোম্পানিটি নিজেকে একটি কৌশলগত ইনভেস্টমেন্ট হোল্ডিং কোম্পানি বলে পরিচয় দেয়। এর প্রধান অংশগুলোর মধ্যে আছে **সফটব্যাংক ভিশন ফান্ড** (২০১৭ সালে চালু হওয়া বিশাল প্রযুক্তি বিনিয়োগ তহবিল), জাপানি টেলিকম কোম্পানি সফটব্যাংক কর্প., এবং ব্রিটিশ চিপ ডিজাইনার **আর্ম**-এর সংখ্যাগরিষ্ঠ মালিকানা।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Samsung: a South Korean conglomerate (a *chaebol*), famous for electronics.
-   - (b) Alibaba: a Chinese e-commerce and technology company.
-   - (c) Oracle: an American software and database company.
+   - (a) স্যামসাং: দক্ষিণ কোরিয়ার একটি কনগ্লোমারেট (*চেবল*), ইলেকট্রনিকসের জন্য বিখ্যাত।
+   - (b) আলিবাবা: চীনের একটি ই-কমার্স ও প্রযুক্তি কোম্পানি।
+   - (c) ওরাকল: যুক্তরাষ্ট্রের একটি সফটওয়্যার ও ডেটাবেজ কোম্পানি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Company | Country | Known for |
+   | কোম্পানি | দেশ | যে কারণে পরিচিত |
    |---|---|---|
-   | SoftBank | Japan | investment holding, Vision Fund, owns most of Arm |
-   | Samsung | South Korea | electronics, smartphones |
-   | Alibaba | China | e-commerce |
-   | Oracle | USA | databases and software |
-   | Sony, Toyota | Japan | electronics; cars |
+   | সফটব্যাংক | জাপান | ইনভেস্টমেন্ট হোল্ডিং, ভিশন ফান্ড, আর্মের বেশির ভাগ মালিকানা |
+   | স্যামসাং | দক্ষিণ কোরিয়া | ইলেকট্রনিকস, স্মার্টফোন |
+   | আলিবাবা | চীন | ই-কমার্স |
+   | ওরাকল | যুক্তরাষ্ট্র | ডেটাবেজ ও সফটওয়্যার |
+   | সনি, টয়োটা | জাপান | ইলেকট্রনিকস; গাড়ি |
 
-   - SoftBank founder: Masayoshi Son (1981).
+   - সফটব্যাংকের প্রতিষ্ঠাতা: মাসাইয়োশি সন (১৯৮১)।
 
    </blockquote>
    </details>
@@ -8212,30 +8212,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Nauru.** Nauru has no official capital city. Its Parliament and most government offices are in Yaren District, which is treated as the *de facto* (in practice) capital.
+   **সঠিক উত্তর: (d) নাউরু।** নাউরুর কোনো সরকারি রাজধানী শহর নেই। এর পার্লামেন্ট ও বেশির ভাগ সরকারি দপ্তর ইয়ারেন ডিস্ট্রিক্টে, যাকে *কার্যত* (বাস্তবে) রাজধানী ধরা হয়।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   **Nauru** is a very small island country in the Pacific Ocean, in the region called Micronesia. It has no real cities, only districts. The country never formally named a capital by law. Because the Parliament House and most government offices are in **Yaren District**, people and reference books call Yaren the de facto capital, but it is not the official one.
+   **নাউরু** প্রশান্ত মহাসাগরের মাইক্রোনেশিয়া অঞ্চলের অতি ক্ষুদ্র একটি দ্বীপরাষ্ট্র। এখানে প্রকৃত অর্থে কোনো শহর নেই, কেবল ডিস্ট্রিক্ট আছে। দেশটি আইন করে কখনো কোনো রাজধানী ঘোষণা করেনি। যেহেতু পার্লামেন্ট ভবন ও বেশির ভাগ সরকারি দপ্তর **ইয়ারেন ডিস্ট্রিক্টে**, তাই মানুষ ও তথ্যগ্রন্থগুলো ইয়ারেনকে কার্যত রাজধানী বলে, কিন্তু এটি সরকারি রাজধানী নয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Tuvalu: its capital is Funafuti.
-   - (b) The Marshall Islands: its capital is Majuro.
-   - (c) Monaco: a *city-state*, meaning the country is a single city. Its capital is Monaco itself.
+   - (a) টুভালু: এর রাজধানী ফুনাফুতি।
+   - (b) মার্শাল দ্বীপপুঞ্জ: এর রাজধানী মাজুরো।
+   - (c) মোনাকো: একটি *নগররাষ্ট্র*, অর্থাৎ পুরো দেশটিই একটি শহর। এর রাজধানী মোনাকো নিজেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | Capital |
+   | দেশ | রাজধানী |
    |---|---|
-   | Nauru | none official (Yaren is de facto) |
-   | Tuvalu | Funafuti |
-   | Marshall Islands | Majuro |
-   | Monaco | Monaco (city-state) |
-   | Vatican City | Vatican City (city-state) |
-   | Singapore | Singapore (city-state) |
+   | নাউরু | সরকারিভাবে নেই (ইয়ারেন কার্যত রাজধানী) |
+   | টুভালু | ফুনাফুতি |
+   | মার্শাল দ্বীপপুঞ্জ | মাজুরো |
+   | মোনাকো | মোনাকো (নগররাষ্ট্র) |
+   | ভ্যাটিকান সিটি | ভ্যাটিকান সিটি (নগররাষ্ট্র) |
+   | সিঙ্গাপুর | সিঙ্গাপুর (নগররাষ্ট্র) |
 
-   - Smallest countries by area: Vatican City, then Monaco, then Nauru.
+   - আয়তনে ক্ষুদ্রতম দেশ: ভ্যাটিকান সিটি, এরপর মোনাকো, তারপর নাউরু।
 
    </blockquote>
    </details>
@@ -8252,30 +8252,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Winston Churchill.** Winston Churchill was the Prime Minister of the United Kingdom for most of World War II, from 10 May 1940 to 26 July 1945.
+   **সঠিক উত্তর: (ক) উইনস্টন চার্চিল।** দ্বিতীয় বিশ্বযুদ্ধের বেশির ভাগ সময়— ১৯৪০ সালের ১০ মে থেকে ১৯৪৫ সালের ২৬ জুলাই পর্যন্ত— উইনস্টন চার্চিল যুক্তরাজ্যের প্রধানমন্ত্রী ছিলেন।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   When World War II started in September 1939, **Neville Chamberlain** was the British Prime Minister. After a failed British campaign in Norway, he lost the support of Parliament and resigned on 10 May 1940 — the same day Germany invaded Belgium and the Netherlands. King George VI then asked **Winston Churchill** to form a government. Churchill led a wartime coalition and became famous for his speeches that kept up British morale. He stayed Prime Minister until July 1945, when his party lost the general election to Clement Attlee's Labour Party. So the person who led Britain through almost all of the war was Churchill. (Strictly, Chamberlain was PM for the first eight months, but he is not an option.)
+   ১৯৩৯ সালের সেপ্টেম্বরে দ্বিতীয় বিশ্বযুদ্ধ শুরুর সময় ব্রিটিশ প্রধানমন্ত্রী ছিলেন **নেভিল চেম্বারলেইন**। নরওয়েতে ব্রিটিশ অভিযান ব্যর্থ হলে তিনি পার্লামেন্টের সমর্থন হারান এবং ১৯৪০ সালের ১০ মে পদত্যাগ করেন— যেদিন জার্মানি বেলজিয়াম ও নেদারল্যান্ডস আক্রমণ করে। এরপর রাজা ষষ্ঠ জর্জ **উইনস্টন চার্চিলকে** সরকার গঠনের আহ্বান জানান। চার্চিল যুদ্ধকালীন একটি জোট সরকারের নেতৃত্ব দেন এবং ব্রিটিশদের মনোবল ধরে রাখা তাঁর ভাষণগুলোর জন্য বিখ্যাত হন। তিনি ১৯৪৫ সালের জুলাই পর্যন্ত প্রধানমন্ত্রী থাকেন, এরপর সাধারণ নির্বাচনে তাঁর দল ক্লিমেন্ট অ্যাটলির লেবার পার্টির কাছে হেরে যায়। তাই যুদ্ধের প্রায় পুরোটা সময় ব্রিটেনকে যিনি নেতৃত্ব দিয়েছেন, তিনি চার্চিল। (কড়াভাবে বললে প্রথম আট মাস প্রধানমন্ত্রী ছিলেন চেম্বারলেইন, তবে তিনি অপশনে নেই।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) Harold Macmillan: Prime Minister from 1957 to 1963, long after the war.
-   - (গ) Anthony Eden (the option misspells his first name): he was Foreign Secretary during the war, but became Prime Minister only in 1955–1957.
-   - (ঘ) Margaret Thatcher: Prime Minister from 1979 to 1990, the first woman to hold the office.
+   - (খ) হ্যারল্ড ম্যাকমিলান: প্রধানমন্ত্রী ছিলেন ১৯৫৭ থেকে ১৯৬৩ পর্যন্ত, যুদ্ধের অনেক পরে।
+   - (গ) অ্যান্থনি ইডেন (অপশনে তাঁর নামের বানান ভুল): যুদ্ধের সময় তিনি পররাষ্ট্রমন্ত্রী ছিলেন, কিন্তু প্রধানমন্ত্রী হন কেবল ১৯৫৫-১৯৫৭ সালে।
+   - (ঘ) মার্গারেট থ্যাচার: প্রধানমন্ত্রী ছিলেন ১৯৭৯ থেকে ১৯৯০ পর্যন্ত, এই পদে প্রথম নারী।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | British PM | Term | Note |
+   | ব্রিটিশ প্রধানমন্ত্রী | মেয়াদ | মন্তব্য |
    |---|---|---|
-   | Neville Chamberlain | 1937–1940 | PM when WWII began |
-   | Winston Churchill | 1940–1945, 1951–1955 | wartime leader |
-   | Clement Attlee | 1945–1951 | won the 1945 election |
-   | Anthony Eden | 1955–1957 | Suez Crisis |
-   | Harold Macmillan | 1957–1963 | |
-   | Margaret Thatcher | 1979–1990 | first woman PM |
+   | নেভিল চেম্বারলেইন | ১৯৩৭-১৯৪০ | দ্বিতীয় বিশ্বযুদ্ধ শুরুর সময়ের প্রধানমন্ত্রী |
+   | উইনস্টন চার্চিল | ১৯৪০-১৯৪৫, ১৯৫১-১৯৫৫ | যুদ্ধকালীন নেতা |
+   | ক্লিমেন্ট অ্যাটলি | ১৯৪৫-১৯৫১ | ১৯৪৫ সালের নির্বাচনে জয়ী |
+   | অ্যান্থনি ইডেন | ১৯৫৫-১৯৫৭ | সুয়েজ সংকট |
+   | হ্যারল্ড ম্যাকমিলান | ১৯৫৭-১৯৬৩ | |
+   | মার্গারেট থ্যাচার | ১৯৭৯-১৯৯০ | প্রথম নারী প্রধানমন্ত্রী |
 
-   - Churchill won the Nobel Prize in Literature (1953).
+   - চার্চিল সাহিত্যে নোবেল পুরস্কার পান (১৯৫৩)।
 
    </blockquote>
    </details>
