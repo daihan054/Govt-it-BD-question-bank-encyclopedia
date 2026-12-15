@@ -14377,27 +14377,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Copper and tin.** Bronze is an **alloy** (a mixture of metals melted together) made mainly of copper with about 10–12% tin.
+   **সঠিক উত্তর: (খ) তামা ও টিন।** ব্রোঞ্জ একটি **সংকর ধাতু** (একসঙ্গে গলিয়ে বানানো ধাতুর মিশ্রণ), যা মূলত তামার সঙ্গে প্রায় ১০-১২% টিন মিশিয়ে তৈরি।
 
-   Adding tin makes copper harder and stronger, and the mixture melts at a lower temperature, so it is easy to cast. That is why bronze was the first widely used hard metal in history — the period is called the **Bronze Age**. It is still used for statues, medals, bells and ship parts because it resists corrosion.
+   টিন মেশালে তামা আরও শক্ত ও মজবুত হয়, আর মিশ্রণটি কম তাপমাত্রায় গলে বলে ছাঁচে ঢালা সহজ হয়। এ কারণেই ইতিহাসে ব্রোঞ্জই ছিল প্রথম ব্যাপকভাবে ব্যবহৃত শক্ত ধাতু — সেই যুগকে বলা হয় **ব্রোঞ্জ যুগ**। ক্ষয়রোধী হওয়ায় আজও মূর্তি, পদক, ঘণ্টা ও জাহাজের যন্ত্রাংশে এটি ব্যবহৃত হয়।
 
-   **Why the other options are wrong:**
-   - (ক) Aluminium and tin — not a standard named alloy.
-   - (গ) Copper and gold — this mixture is used in "rose gold" jewellery, not bronze.
-   - (ঘ) Copper and silver — used in some coins and "sterling" items, not bronze.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) অ্যালুমিনিয়াম ও টিন — এটি প্রচলিত নামকরণ করা কোনো সংকর ধাতু নয়।
+   - (গ) তামা ও সোনা — এই মিশ্রণ “রোজ গোল্ড” গয়নায় ব্যবহৃত হয়, ব্রোঞ্জে নয়।
+   - (ঘ) তামা ও রুপা — কিছু মুদ্রা ও “স্টার্লিং” সামগ্রীতে ব্যবহৃত হয়, ব্রোঞ্জে নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Alloy | Main metals |
+   | সংকর ধাতু | প্রধান ধাতু |
    |---|---|
-   | Bronze | Copper + Tin |
-   | Brass | Copper + Zinc |
-   | Bell metal | Copper + Tin (more tin, about 20–25%) |
-   | German silver | Copper + Zinc + Nickel |
-   | Stainless steel | Iron + Chromium + Nickel (+ carbon) |
-   | Solder | Tin + Lead |
-   | Duralumin | Aluminium + Copper + Magnesium + Manganese |
-   | Amalgam | Mercury + any other metal |
+   | ব্রোঞ্জ | তামা + টিন |
+   | পিতল | তামা + দস্তা |
+   | কাঁসা (বেল মেটাল) | তামা + টিন (টিন বেশি, প্রায় ২০-২৫%) |
+   | জার্মান সিলভার | তামা + দস্তা + নিকেল |
+   | স্টেইনলেস স্টিল | লোহা + ক্রোমিয়াম + নিকেল (+ কার্বন) |
+   | ঝালাই ধাতু (সোল্ডার) | টিন + সিসা |
+   | ডুরালুমিন | অ্যালুমিনিয়াম + তামা + ম্যাগনেসিয়াম + ম্যাঙ্গানিজ |
+   | অ্যামালগাম | পারদ + অন্য যেকোনো ধাতু |
 
    </blockquote>
    </details>
@@ -14415,19 +14415,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Mass.** Mass is the measure of inertia — the more mass a body has, the harder it is to start, stop or turn it.
+   **সঠিক উত্তর: (ক) ভর।** ভরই জড়তার পরিমাপ — কোনো বস্তুর ভর যত বেশি, একে চালু করা, থামানো বা ঘোরানো তত কঠিন।
 
-   *Inertia* is the habit of a body to keep doing what it is already doing: a body at rest wants to stay at rest, and a moving body wants to keep moving in the same straight line at the same speed. This is Newton's first law. A loaded truck is much harder to push or to stop than a bicycle, because it has more mass and so more inertia. For this reason physicists call it **inertial mass**. Its SI unit is the kilogram (kg).
+   *জড়তা* হলো বস্তুর সেই ধর্ম, যার কারণে সে যা করছে তা-ই করে যেতে চায়: স্থির বস্তু স্থিরই থাকতে চায়, আর চলন্ত বস্তু একই সরলরেখায় একই গতিতে চলতেই থাকতে চায়। এটিই নিউটনের প্রথম সূত্র। বোঝাই ট্রাককে ঠেলা বা থামানো সাইকেলের চেয়ে অনেক কঠিন, কারণ এর ভর বেশি, তাই জড়তাও বেশি। এ কারণেই পদার্থবিজ্ঞানীরা একে **জড় ভর** বলেন। এর এসআই একক কিলোগ্রাম (kg)।
 
-   **Why the other options are wrong:**
-   - (খ) Velocity — tells how fast and in which direction a body moves; it does not measure resistance to change.
-   - (গ) Temperature — measures how hot or cold a body is.
-   - (ঘ) Angular velocity — how fast a body turns; for rotation, the measure of inertia is the **moment of inertia**, not angular velocity.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) বেগ — কোনো বস্তু কত দ্রুত ও কোন দিকে চলছে তা বোঝায়; পরিবর্তনের প্রতি বাধা মাপে না।
+   - (গ) তাপমাত্রা — বস্তু কতটা গরম বা ঠান্ডা, তা মাপে।
+   - (ঘ) কৌণিক বেগ — বস্তু কত দ্রুত ঘুরছে তা বোঝায়; ঘূর্ণনের ক্ষেত্রে জড়তার পরিমাপ হলো **জড়তার ভ্রামক**, কৌণিক বেগ নয়।
 
-   **Remember for the exam:**
-   - Types of inertia: inertia of rest (passengers fall back when a bus starts), inertia of motion (passengers fall forward when a bus stops suddenly), inertia of direction (thrown outward on a sharp turn).
-   - Newton's first law is also called the **law of inertia**.
-   - Mass stays the same everywhere; **weight** (mass × g) changes from place to place.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - জড়তার প্রকার: স্থিতি জড়তা (বাস ছাড়ার সময় যাত্রী পেছনে হেলে পড়ে), গতি জড়তা (বাস হঠাৎ থামলে যাত্রী সামনে ঝুঁকে পড়ে), দিক জড়তা (তীক্ষ্ণ বাঁকে বাইরের দিকে ছিটকে যাওয়া)।
+   - নিউটনের প্রথম সূত্রকে **জড়তার সূত্র**ও বলা হয়।
+   - ভর সব জায়গায় একই থাকে; **ওজন** (ভর × g) স্থানভেদে বদলায়।
 
    </blockquote>
    </details>
@@ -14445,20 +14445,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) $10^{-7}$ mole.** At 25°C, one litre of pure water contains about $10^{-7}$ mole of hydrogen ions (H⁺).
+   **সঠিক উত্তর: (ক) $10^{-7}$ মোল।** ২৫° সেলসিয়াসে এক লিটার বিশুদ্ধ পানিতে প্রায় $10^{-7}$ মোল হাইড্রোজেন আয়ন (H⁺) থাকে।
 
-   Water breaks up into ions very slightly: $H_2O \rightleftharpoons H^+ + OH^-$. In pure water every H⁺ comes with one OH⁻, so their amounts are equal. The product of the two concentrations is a constant called the **ionic product of water**, $K_w = [H^+][OH^-] = 10^{-14}$ at 25°C. If both are equal, each is $\sqrt{10^{-14}} = 10^{-7}$ mol per litre. Then $pH = -\log[H^+] = 7$, which is why pure water is neutral.
+   পানি অত্যন্ত সামান্য পরিমাণে আয়নে বিভক্ত হয়: $H_2O \rightleftharpoons H^+ + OH^-$। বিশুদ্ধ পানিতে প্রতিটি H⁺-এর সঙ্গে একটি করে OH⁻ তৈরি হয়, তাই দুটির পরিমাণ সমান। এই দুই ঘনমাত্রার গুণফল একটি ধ্রুবক, যার নাম **পানির আয়নিক গুণফল**, ২৫° সেলসিয়াসে $K_w = [H^+][OH^-] = 10^{-14}$। দুটি সমান হলে প্রতিটি হবে $\sqrt{10^{-14}} = 10^{-7}$ মোল প্রতি লিটার। তখন $pH = -\log[H^+] = 7$, এ কারণেই বিশুদ্ধ পানি নিরপেক্ষ।
 
-   **Why the other options are wrong:**
-   - (খ) $10^{7}$ mole — far too large; this is the reciprocal of the right value.
-   - (গ) $10^{-6}$ mole — would give pH 6, which is acidic.
-   - (ঘ) $10^{-5}$ mole — would give pH 5, even more acidic.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) $10^{7}$ মোল — অনেক বেশি; এটি সঠিক মানের বিপরীত রাশি।
+   - (গ) $10^{-6}$ মোল — এতে pH হতো ৬, যা অম্লীয়।
+   - (ঘ) $10^{-5}$ মোল — এতে pH হতো ৫, আরও বেশি অম্লীয়।
 
-   **Remember for the exam:**
-   - pH < 7 acidic, pH = 7 neutral, pH > 7 basic (alkaline); scale usually 0–14.
-   - pH + pOH = 14 at 25°C.
-   - Human blood pH ≈ 7.4 (slightly basic); lemon juice ≈ 2; stomach acid ≈ 1–2.
-   - $K_w$ grows with temperature, so hot pure water has pH a little below 7 but is still neutral.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - pH < ৭ অম্লীয়, pH = ৭ নিরপেক্ষ, pH > ৭ ক্ষারীয়; স্কেল সাধারণত ০-১৪।
+   - ২৫° সেলসিয়াসে pH + pOH = ১৪।
+   - মানুষের রক্তের pH ≈ ৭.৪ (সামান্য ক্ষারীয়); লেবুর রস ≈ ২; পাকস্থলীর অ্যাসিড ≈ ১-২।
+   - তাপমাত্রা বাড়লে $K_w$ বাড়ে, তাই গরম বিশুদ্ধ পানির pH ৭-এর সামান্য নিচে হয়, তবু তা নিরপেক্ষই থাকে।
 
    </blockquote>
    </details>
@@ -14476,20 +14476,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) $NH_3$ (ammonia).** Ammonia dissolves in water and gives hydroxide ions (OH⁻), so its solution behaves as an alkali (a base that dissolves in water).
+   **সঠিক উত্তর: (ক) $NH_3$ (অ্যামোনিয়া)।** অ্যামোনিয়া পানিতে দ্রবীভূত হয়ে হাইড্রোক্সাইড আয়ন (OH⁻) দেয়, তাই এর দ্রবণ ক্ষার (পানিতে দ্রবণীয় ক্ষারক) হিসেবে আচরণ করে।
 
-   When ammonia gas dissolves in water a small part of it reacts: $NH_3 + H_2O \rightleftharpoons NH_4^+ + OH^-$. The OH⁻ ions make the solution basic — it turns red litmus blue. Because only a small part reacts, ammonia is a **weak** base. Its water solution is often called *ammonium hydroxide* ($NH_4OH$).
+   অ্যামোনিয়া গ্যাস পানিতে দ্রবীভূত হলে এর সামান্য অংশ বিক্রিয়া করে: $NH_3 + H_2O \rightleftharpoons NH_4^+ + OH^-$। এই OH⁻ আয়নই দ্রবণকে ক্ষারীয় করে তোলে — এটি লাল লিটমাসকে নীল করে। যেহেতু অল্প অংশই বিক্রিয়া করে, তাই অ্যামোনিয়া একটি **দুর্বল** ক্ষারক। এর জলীয় দ্রবণকে প্রায়ই বলা হয় *অ্যামোনিয়াম হাইড্রোক্সাইড* ($NH_4OH$)।
 
-   **Why the other options are wrong:**
-   - (খ) $Na_2SO_4$ (sodium sulphate) — a neutral **salt** made from a strong acid and a strong base.
-   - (গ) $NaCl$ (sodium chloride, common salt) — a neutral **salt**.
-   - (ঘ) $HNO_3$ (nitric acid) — a strong **acid**.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) $Na_2SO_4$ (সোডিয়াম সালফেট) — সবল অ্যাসিড ও সবল ক্ষারক থেকে তৈরি একটি নিরপেক্ষ **লবণ**।
+   - (গ) $NaCl$ (সোডিয়াম ক্লোরাইড, খাবার লবণ) — একটি নিরপেক্ষ **লবণ**।
+   - (ঘ) $HNO_3$ (নাইট্রিক অ্যাসিড) — একটি সবল **অ্যাসিড**।
 
-   **Remember for the exam:**
-   - Every alkali is a base, but not every base is an alkali (an alkali must dissolve in water).
-   - Strong alkalis: NaOH (caustic soda), KOH (caustic potash). Weak: $NH_4OH$, $Ca(OH)_2$ (lime water).
-   - Bases turn red litmus **blue** and taste bitter; acids turn blue litmus **red** and taste sour.
-   - Acid + base → salt + water (neutralisation).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - প্রতিটি ক্ষারই ক্ষারক, কিন্তু প্রতিটি ক্ষারক ক্ষার নয় (ক্ষার হতে হলে পানিতে দ্রবণীয় হতে হবে)।
+   - সবল ক্ষার: NaOH (কস্টিক সোডা), KOH (কস্টিক পটাশ)। দুর্বল: $NH_4OH$, $Ca(OH)_2$ (চুনের পানি)।
+   - ক্ষারক লাল লিটমাসকে **নীল** করে ও স্বাদে তিতা; অ্যাসিড নীল লিটমাসকে **লাল** করে ও স্বাদে টক।
+   - অ্যাসিড + ক্ষারক → লবণ + পানি (প্রশমন)।
 
    </blockquote>
    </details>
@@ -14507,19 +14507,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) $H_2$ (hydrogen).** Hydrogen is the lightest gas, and by Graham's law the lightest gas spreads (diffuses) the fastest.
+   **সঠিক উত্তর: (ঘ) $H_2$ (হাইড্রোজেন)।** হাইড্রোজেন সবচেয়ে হালকা গ্যাস, আর গ্রাহামের সূত্র অনুযায়ী সবচেয়ে হালকা গ্যাসই দ্রুততম হারে ছড়ায় (ব্যাপন ঘটে)।
 
-   *Diffusion* is the spreading of gas molecules from a place of high concentration to low concentration. **Graham's law** says that, at the same temperature and pressure, the rate of diffusion is inversely proportional to the square root of the gas's molar mass (or density): $r \propto \frac{1}{\sqrt{M}}$. Lighter molecules move faster on average, so they spread faster.
+   *ব্যাপন* হলো গ্যাসের অণুর বেশি ঘনমাত্রার স্থান থেকে কম ঘনমাত্রার স্থানে ছড়িয়ে পড়া। **গ্রাহামের সূত্র** বলে, একই তাপমাত্রা ও চাপে ব্যাপনের হার গ্যাসের মোলার ভরের (বা ঘনত্বের) বর্গমূলের ব্যস্তানুপাতিক: $r \propto \frac{1}{\sqrt{M}}$। হালকা অণু গড়ে দ্রুত চলে, তাই দ্রুত ছড়ায়।
 
-   Molar masses: $H_2 = 2$, $N_2 = 28$, $O_2 = 32$, $CO_2 = 44$ g/mol. Hydrogen has the smallest, so it is the fastest. For example, $\frac{r_{H_2}}{r_{O_2}} = \sqrt{\frac{32}{2}} = 4$ — hydrogen diffuses 4 times faster than oxygen.
+   মোলার ভর: $H_2 = 2$, $N_2 = 28$, $O_2 = 32$, $CO_2 = 44$ গ্রাম/মোল। হাইড্রোজেনেরই সবচেয়ে কম, তাই এটিই দ্রুততম। যেমন, $\frac{r_{H_2}}{r_{O_2}} = \sqrt{\frac{32}{2}} = 4$ — হাইড্রোজেনের ব্যাপন অক্সিজেনের চেয়ে ৪ গুণ দ্রুত।
 
-   **Why the other options are wrong:**
-   - (ক) $N_2$ (28), (খ) $O_2$ (32), (গ) $CO_2$ (44) — all are heavier than $H_2$, so they diffuse more slowly; $CO_2$ is the slowest of the four.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) $N_2$ (২৮), (খ) $O_2$ (৩২), (গ) $CO_2$ (৪৪) — সবই $H_2$-এর চেয়ে ভারী, তাই এদের ব্যাপন ধীর; এই চারটির মধ্যে $CO_2$ সবচেয়ে ধীর।
 
-   **Remember for the exam:**
-   - Graham's law was given by Thomas Graham (1848).
-   - Hydrogen is also the lightest element and the most abundant element in the universe.
-   - Lighter-than-air gases (H₂, He) are used in balloons; helium is preferred because hydrogen burns.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গ্রাহামের সূত্র দেন টমাস গ্রাহাম (১৮৪৮)।
+   - হাইড্রোজেন একই সঙ্গে সবচেয়ে হালকা মৌল এবং মহাবিশ্বের সর্বাধিক প্রাচুর্যপূর্ণ মৌল।
+   - বাতাসের চেয়ে হালকা গ্যাস (H₂, He) বেলুনে ব্যবহৃত হয়; হিলিয়ামকেই বেশি পছন্দ করা হয়, কারণ হাইড্রোজেন দাহ্য।
 
    </blockquote>
    </details>
@@ -14537,23 +14537,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Momentum.** Momentum has both size and direction, so it is a vector quantity. (Note: force, option ঘ, is also a vector, so this question has two correct options; the official key takes momentum.)
+   **সঠিক উত্তর: (খ) ভরবেগ।** ভরবেগের মান ও দিক উভয়ই আছে, তাই এটি ভেক্টর রাশি। (লক্ষ করুন: বল, অর্থাৎ অপশন ঘ-ও ভেক্টর, তাই এই প্রশ্নে দুটি অপশনই সঠিক; সরকারি উত্তরপত্রে ভরবেগকে নেওয়া হয়েছে।)
 
-   A **vector** quantity needs both a magnitude (size) and a direction to be fully described, for example "10 N towards the east". A **scalar** quantity needs only a magnitude, for example "5 kg". Momentum is mass × velocity ($p = mv$). Velocity has a direction, so momentum points the same way the body moves.
+   **ভেক্টর** রাশিকে পুরোপুরি প্রকাশ করতে মান (আকার) ও দিক দুটিই লাগে, যেমন “পূর্ব দিকে ১০ নিউটন”। **স্কেলার** রাশিতে কেবল মানই যথেষ্ট, যেমন “৫ কিলোগ্রাম”। ভরবেগ = ভর × বেগ ($p = mv$)। বেগের দিক আছে, তাই বস্তু যেদিকে চলে ভরবেগও সেদিকেই নির্দেশ করে।
 
-   **Why the other options are wrong:**
-   - (ক) Pressure — force per unit area; at a point it acts equally in all directions, so it is treated as a scalar.
-   - (গ) Work — force × displacement as a dot product; the result has no direction, so it is a scalar.
-   - (ঘ) Force — actually also a vector, so it is not wrong in physics; the question has two vector options and the key chose momentum.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) চাপ — একক ক্ষেত্রফলে প্রযুক্ত বল; কোনো বিন্দুতে এটি সব দিকে সমানভাবে ক্রিয়া করে, তাই একে স্কেলার ধরা হয়।
+   - (গ) কাজ — বল ও সরণের ডট গুণফল; ফলাফলের কোনো দিক নেই, তাই এটি স্কেলার।
+   - (ঘ) বল — আসলে এটিও ভেক্টর, তাই পদার্থবিজ্ঞানের দৃষ্টিতে এটি ভুল নয়; প্রশ্নে দুটি ভেক্টর অপশন আছে এবং উত্তরপত্রে ভরবেগকে বেছে নেওয়া হয়েছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Vector (size + direction) | Scalar (size only) |
+   | ভেক্টর (মান + দিক) | স্কেলার (কেবল মান) |
    |---|---|
-   | Displacement, velocity, acceleration | Distance, speed |
-   | Force, weight, momentum, impulse | Mass, time, temperature |
-   | Torque, electric field | Work, energy, power |
-   | | Pressure, density, volume, electric current (treated as scalar) |
+   | সরণ, বেগ, ত্বরণ | দূরত্ব, দ্রুতি |
+   | বল, ওজন, ভরবেগ, ঘাত | ভর, সময়, তাপমাত্রা |
+   | টর্ক, তড়িৎ ক্ষেত্র | কাজ, শক্তি, ক্ষমতা |
+   | | চাপ, ঘনত্ব, আয়তন, তড়িৎপ্রবাহ (স্কেলার ধরা হয়) |
 
    </blockquote>
    </details>
