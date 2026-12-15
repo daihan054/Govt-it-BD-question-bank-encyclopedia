@@ -17897,23 +17897,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Jamaica.** Usain Bolt is a sprinter from Jamaica, an island country in the Caribbean Sea.
+   **সঠিক উত্তর: (b) জ্যামাইকা।** উসাইন বোল্ট ক্যারিবীয় সাগরের দ্বীপরাষ্ট্র জ্যামাইকার স্প্রিন্টার।
 
-   A *sprinter* is a runner who races over short distances such as 100 m and 200 m. Bolt is thought of as the greatest sprinter of all time. He set the 100 m world record of **9.58 seconds** and the 200 m world record of **19.19 seconds**, both in 2009, and both records still stand. He won eight Olympic gold medals for Jamaica.
+   *স্প্রিন্টার* হলেন এমন দৌড়বিদ, যিনি ১০০ মিটার বা ২০০ মিটারের মতো স্বল্প দূরত্বে প্রতিযোগিতা করেন। বোল্টকে সর্বকালের সেরা স্প্রিন্টার ধরা হয়। তিনি ১০০ মিটারে **৯.৫৮ সেকেন্ড** এবং ২০০ মিটারে **১৯.১৯ সেকেন্ডের** বিশ্বরেকর্ড গড়েন, দুটিই ২০০৯ সালে, আর দুটি রেকর্ডই আজও অক্ষত। জ্যামাইকার হয়ে তিনি আটটি অলিম্পিক স্বর্ণপদক জিতেছেন।
 
-   **Why the other options are wrong:**
-   - **(a) Bahamas** – a different Caribbean country; Bolt has never run for it.
-   - **(c) Grenada** – another Caribbean island country; not Bolt's home.
-   - **(d) Barbados** – also a Caribbean country, not Bolt's home.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) বাহামা** – ক্যারিবীয় অঞ্চলের ভিন্ন একটি দেশ; বোল্ট কখনো এর হয়ে দৌড়াননি।
+   - **(c) গ্রেনাডা** – ক্যারিবীয় আরেকটি দ্বীপরাষ্ট্র; বোল্টের দেশ নয়।
+   - **(d) বার্বাডোজ** – এটিও ক্যারিবীয় একটি দেশ, বোল্টের দেশ নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | তথ্য | বিবরণ |
    |---|---|
-   | Country | Jamaica |
-   | 100 m world record | 9.58 s (2009) |
-   | 200 m world record | 19.19 s (2009) |
-   | Olympic gold medals | 8 |
+   | দেশ | জ্যামাইকা |
+   | ১০০ মিটারে বিশ্বরেকর্ড | ৯.৫৮ সেকেন্ড (২০০৯) |
+   | ২০০ মিটারে বিশ্বরেকর্ড | ১৯.১৯ সেকেন্ড (২০০৯) |
+   | অলিম্পিক স্বর্ণপদক | ৮টি |
 
    </blockquote>
    </details>
@@ -17930,18 +17930,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Archery.** Ety Khatun is a Bangladeshi archer from Chuadanga.
+   **সঠিক উত্তর: (a) আর্চারি।** ইতি খাতুন চুয়াডাঙ্গার একজন বাংলাদেশি আর্চার (তিরন্দাজ)।
 
-   *Archery* is the sport of shooting arrows at a target with a bow. Ety Khatun became well known in Bangladesh in December 2019, when she won **three gold medals in archery** at the 13th South Asian Games (SA Games) held in Nepal. Newspapers also told her story because, as a young teenager, she escaped a child marriage after the Bangladesh Archery Federation picked her for training.
+   *আর্চারি* হলো ধনুক দিয়ে লক্ষ্যবস্তুতে তির ছোড়ার খেলা। ২০১৯ সালের ডিসেম্বরে নেপালে অনুষ্ঠিত ১৩তম দক্ষিণ এশীয় গেমসে (এসএ গেমস) **আর্চারিতে তিনটি স্বর্ণপদক** জিতে ইতি খাতুন বাংলাদেশে পরিচিতি পান। পত্রিকাগুলো তাঁর জীবনের গল্পও তুলে ধরে, কারণ কিশোরী বয়সে বাংলাদেশ আর্চারি ফেডারেশন তাঁকে প্রশিক্ষণের জন্য বেছে নেওয়ার পর তিনি বাল্যবিবাহ থেকে রক্ষা পান।
 
-   **Why the other options are wrong:**
-   - **(b) Athletics** – running, jumping and throwing events; Ety Khatun does not compete in them.
-   - **(c) Shooting** – uses guns, not a bow and arrow.
-   - **(d) Boxing** – a combat sport; not her sport.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(b) অ্যাথলেটিকস** – দৌড়, লাফ ও নিক্ষেপের ইভেন্ট; ইতি খাতুন এগুলোয় প্রতিযোগিতা করেন না।
+   - **(c) শুটিং** – এতে বন্দুক ব্যবহার হয়, ধনুক-তির নয়।
+   - **(d) বক্সিং** – এটি একটি লড়াইয়ের খেলা; তাঁর খেলা নয়।
 
-   **Remember for the exam:**
-   - Ety Khatun → archery → 3 gold medals at the 13th South Asian Games, Nepal, 2019.
-   - Archery is one of Bangladesh's most successful sports at the South Asian Games.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ইতি খাতুন → আর্চারি → ১৩তম দক্ষিণ এশীয় গেমসে ৩টি স্বর্ণপদক, নেপাল, ২০১৯।
+   - দক্ষিণ এশীয় গেমসে বাংলাদেশের সবচেয়ে সফল খেলাগুলোর একটি আর্চারি।
 
    </blockquote>
    </details>
@@ -17958,24 +17958,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Indonesia and Hongkong.** FIFA confirmed Indonesia and Hong Kong, China as the two hosts of the first FIFA ASEAN Cup in 2026.
+   **সঠিক উত্তর: (a) ইন্দোনেশিয়া ও হংকং।** ফিফা ২০২৬ সালের প্রথম ফিফা আসিয়ান কাপের দুই আয়োজক হিসেবে ইন্দোনেশিয়া ও হংকং, চীনকে নিশ্চিত করে।
 
-   The *FIFA ASEAN Cup* is a new national-team football tournament run by FIFA for the countries of Southeast Asia (ASEAN = Association of Southeast Asian Nations), with some guest teams. Its first edition was played from **24 September to 5 October 2026** with **14 teams** in two divisions. **Indonesia** hosted the main division (Jakarta, with games also in Bandung). **Hong Kong, China** hosted the second division, called the Challenge Cup. Bangladesh and Pakistan took part as guest teams in the main division. Early reports named Indonesia alone, and FIFA added Hong Kong later, so older books may show only Indonesia.
+   *ফিফা আসিয়ান কাপ* হলো দক্ষিণ-পূর্ব এশিয়ার দেশগুলোর (আসিয়ান = দক্ষিণ-পূর্ব এশীয় জাতিসমূহের সংস্থা) জন্য ফিফা পরিচালিত নতুন একটি জাতীয় দলের ফুটবল টুর্নামেন্ট, যেখানে কিছু অতিথি দলও থাকে। এর প্রথম আসর অনুষ্ঠিত হয় **২৪ সেপ্টেম্বর থেকে ৫ অক্টোবর ২০২৬** পর্যন্ত, দুই ডিভিশনে **১৪টি দল** নিয়ে। **ইন্দোনেশিয়া** আয়োজন করে মূল ডিভিশন (জাকার্তায়, কিছু খেলা বানদুংয়েও)। **হংকং, চীন** আয়োজন করে দ্বিতীয় ডিভিশন, যার নাম চ্যালেঞ্জ কাপ। বাংলাদেশ ও পাকিস্তান অতিথি দল হিসেবে মূল ডিভিশনে অংশ নেয়। শুরুর দিকের প্রতিবেদনে কেবল ইন্দোনেশিয়ার নাম ছিল, পরে ফিফা হংকংকে যুক্ত করে, তাই পুরোনো বইয়ে কেবল ইন্দোনেশিয়াই দেখা যেতে পারে।
 
-   **Why the other options are wrong:**
-   - **(b) Philippines and Hongkong** – the Philippines played in the tournament but did not host it.
-   - **(c) Malaysia and Indonesia** – Malaysia was a participant, not a host.
-   - **(d) Philippines and Indonesia** – only Indonesia was a host.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(b) ফিলিপাইন ও হংকং** – ফিলিপাইন টুর্নামেন্টে খেলেছে, কিন্তু আয়োজক ছিল না।
+   - **(c) মালয়েশিয়া ও ইন্দোনেশিয়া** – মালয়েশিয়া অংশগ্রহণকারী ছিল, আয়োজক নয়।
+   - **(d) ফিলিপাইন ও ইন্দোনেশিয়া** – আয়োজক ছিল কেবল ইন্দোনেশিয়া (ও হংকং)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Point | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Edition | First (2026) |
-   | Hosts | Indonesia (main division), Hong Kong, China (Challenge Cup division) |
-   | Dates | 24 September – 5 October 2026 |
-   | Teams | 14, in two divisions |
-   | Guest teams | Bangladesh, Pakistan |
+   | আসর | প্রথম (২০২৬) |
+   | আয়োজক | ইন্দোনেশিয়া (মূল ডিভিশন), হংকং, চীন (চ্যালেঞ্জ কাপ ডিভিশন) |
+   | তারিখ | ২৪ সেপ্টেম্বর – ৫ অক্টোবর ২০২৬ |
+   | দল | ১৪টি, দুই ডিভিশনে |
+   | অতিথি দল | বাংলাদেশ, পাকিস্তান |
 
    </blockquote>
    </details>
@@ -17992,24 +17992,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Clive Lloyd.** Clive Lloyd led the West Indies to win the first men's ODI Cricket World Cup in 1975.
+   **সঠিক উত্তর: (a) ক্লাইভ লয়েড।** ক্লাইভ লয়েডের নেতৃত্বে ওয়েস্ট ইন্ডিজ ১৯৭৫ সালে প্রথম পুরুষ ওয়ানডে ক্রিকেট বিশ্বকাপ জেতে।
 
-   An *ODI* (One Day International) is a limited-overs match that finishes in one day. The first Cricket World Cup was held in England in **1975**. The West Indies beat Australia by 17 runs in the final at **Lord's, London**, and their captain Clive Lloyd also scored a century (102) in that final. Lloyd then led the West Indies to a second title in 1979.
+   *ওডিআই* (ওয়ান ডে ইন্টারন্যাশনাল) হলো সীমিত ওভারের ম্যাচ, যা এক দিনেই শেষ হয়। প্রথম ক্রিকেট বিশ্বকাপ অনুষ্ঠিত হয় ইংল্যান্ডে, **১৯৭৫** সালে। লন্ডনের **লর্ডসে** ফাইনালে ওয়েস্ট ইন্ডিজ অস্ট্রেলিয়াকে ১৭ রানে হারায়, আর অধিনায়ক ক্লাইভ লয়েড সেই ফাইনালে সেঞ্চুরিও (১০২) করেন। এরপর ১৯৭৯ সালে লয়েডের নেতৃত্বেই ওয়েস্ট ইন্ডিজ দ্বিতীয় শিরোপা জেতে।
 
-   **Why the other options are wrong:**
-   - **(b) Kapil Dev** – captained India to the 1983 title, the third World Cup.
-   - **(c) Alan Border** – captained Australia to their first title in 1987.
-   - **(d) Steve Waugh** – captained Australia to the 1999 title.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(b) কপিল দেব** – ভারতকে ১৯৮৩ সালের শিরোপা এনে দেন, যা ছিল তৃতীয় বিশ্বকাপ।
+   - **(c) অ্যালান বোর্ডার** – ১৯৮৭ সালে অস্ট্রেলিয়াকে প্রথম শিরোপা এনে দেন।
+   - **(d) স্টিভ ওয়াহ** – ১৯৯৯ সালে অস্ট্রেলিয়াকে শিরোপা এনে দেন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Year | Winner | Captain |
+   | সাল | বিজয়ী | অধিনায়ক |
    |---|---|---|
-   | 1975 | West Indies | Clive Lloyd |
-   | 1979 | West Indies | Clive Lloyd |
-   | 1983 | India | Kapil Dev |
-   | 1987 | Australia | Allan Border |
-   | 1999 | Australia | Steve Waugh |
+   | ১৯৭৫ | ওয়েস্ট ইন্ডিজ | ক্লাইভ লয়েড |
+   | ১৯৭৯ | ওয়েস্ট ইন্ডিজ | ক্লাইভ লয়েড |
+   | ১৯৮৩ | ভারত | কপিল দেব |
+   | ১৯৮৭ | অস্ট্রেলিয়া | অ্যালান বোর্ডার |
+   | ১৯৯৯ | অস্ট্রেলিয়া | স্টিভ ওয়াহ |
 
    </blockquote>
    </details>
@@ -18026,24 +18026,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Clive Lloyd.** The first men's ODI Cricket World Cup (1975) was won by the West Indies under captain Clive Lloyd.
+   **সঠিক উত্তর: (a) ক্লাইভ লয়েড।** প্রথম পুরুষ ওয়ানডে ক্রিকেট বিশ্বকাপ (১৯৭৫) জেতে ওয়েস্ট ইন্ডিজ, অধিনায়ক ক্লাইভ লয়েডের নেতৃত্বে।
 
-   The 1975 World Cup was played in England. In the final at **Lord's, London**, the West Indies beat Australia by **17 runs**, and Lloyd himself scored 102. He is the only captain in this list to win the World Cup twice, as the West Indies won again in 1979 under him.
+   ১৯৭৫ সালের বিশ্বকাপ অনুষ্ঠিত হয় ইংল্যান্ডে। লন্ডনের **লর্ডসে** ফাইনালে ওয়েস্ট ইন্ডিজ অস্ট্রেলিয়াকে **১৭ রানে** হারায়, আর লয়েড নিজে করেন ১০২ রান। এই তালিকার একমাত্র অধিনায়ক তিনিই, যিনি দুবার বিশ্বকাপ জিতেছেন, কারণ ১৯৭৯ সালেও তাঁর নেতৃত্বে ওয়েস্ট ইন্ডিজ জেতে।
 
-   **Why the other options are wrong:**
-   - **(b) Kapil Dev** – won the 1983 World Cup for India (beating the West Indies in the final).
-   - **(c) Alan Border** – won the 1987 World Cup for Australia, the first one held outside England.
-   - **(d) Steve Waugh** – won the 1999 World Cup for Australia.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(b) কপিল দেব** – ভারতের হয়ে ১৯৮৩ সালের বিশ্বকাপ জেতেন (ফাইনালে ওয়েস্ট ইন্ডিজকে হারিয়ে)।
+   - **(c) অ্যালান বোর্ডার** – অস্ট্রেলিয়ার হয়ে ১৯৮৭ সালের বিশ্বকাপ জেতেন, যা ছিল ইংল্যান্ডের বাইরে আয়োজিত প্রথম আসর।
+   - **(d) স্টিভ ওয়াহ** – অস্ট্রেলিয়ার হয়ে ১৯৯৯ সালের বিশ্বকাপ জেতেন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Year | Winner | Captain |
+   | সাল | বিজয়ী | অধিনায়ক |
    |---|---|---|
-   | 1975 | West Indies | Clive Lloyd |
-   | 1979 | West Indies | Clive Lloyd |
-   | 1983 | India | Kapil Dev |
-   | 1987 | Australia | Allan Border |
-   | 1999 | Australia | Steve Waugh |
+   | ১৯৭৫ | ওয়েস্ট ইন্ডিজ | ক্লাইভ লয়েড |
+   | ১৯৭৯ | ওয়েস্ট ইন্ডিজ | ক্লাইভ লয়েড |
+   | ১৯৮৩ | ভারত | কপিল দেব |
+   | ১৯৮৭ | অস্ট্রেলিয়া | অ্যালান বোর্ডার |
+   | ১৯৯৯ | অস্ট্রেলিয়া | স্টিভ ওয়াহ |
 
    </blockquote>
    </details>
@@ -18060,24 +18060,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) France.** The 2024 Summer Olympics were held in **Paris, France**, from 26 July to 11 August 2024.
+   **সঠিক উত্তর: (b) ফ্রান্স।** ২০২৪ সালের গ্রীষ্মকালীন অলিম্পিক অনুষ্ঠিত হয় **ফ্রান্সের প্যারিসে**, ২৬ জুলাই থেকে ১১ আগস্ট ২০২৪ পর্যন্ত।
 
-   The *Summer Olympics* is the world's biggest multi-sport event, held every four years. Paris hosted it for the third time (it also hosted in 1900 and 1924). The United States topped the medal table with 40 gold and 126 total medals. The next Summer Olympics, in 2028, go to **Los Angeles, United States**.
+   *গ্রীষ্মকালীন অলিম্পিক* হলো বিশ্বের বৃহত্তম বহু-ক্রীড়া আসর, যা প্রতি চার বছর অন্তর অনুষ্ঠিত হয়। প্যারিস এটি তৃতীয়বারের মতো আয়োজন করে (এর আগে ১৯০০ ও ১৯২৪ সালেও করেছিল)। ৪০টি স্বর্ণসহ মোট ১২৬টি পদক নিয়ে পদক তালিকায় শীর্ষে ছিল যুক্তরাষ্ট্র। পরবর্তী গ্রীষ্মকালীন অলিম্পিক, ২০২৮ সালে, হবে **যুক্তরাষ্ট্রের লস অ্যাঞ্জেলেসে**।
 
-   **Why the other options are wrong:**
-   - **(a) China** – hosted the 2008 Summer Olympics (Beijing), not 2024.
-   - **(c) United Kingdom** – hosted in 2012 (London).
-   - **(d) United States** – will host in 2028 (Los Angeles).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) চীন** – ২০০৮ সালের গ্রীষ্মকালীন অলিম্পিক আয়োজন করে (বেইজিং), ২০২৪ নয়।
+   - **(c) যুক্তরাজ্য** – আয়োজন করে ২০১২ সালে (লন্ডন)।
+   - **(d) যুক্তরাষ্ট্র** – আয়োজন করবে ২০২৮ সালে (লস অ্যাঞ্জেলেস)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Year | Host city |
+   | সাল | আয়োজক শহর |
    |---|---|
-   | 2008 | Beijing, China |
-   | 2012 | London, UK |
-   | 2020 (held 2021) | Tokyo, Japan |
-   | 2024 | Paris, France |
-   | 2028 | Los Angeles, USA |
+   | ২০০৮ | বেইজিং, চীন |
+   | ২০১২ | লন্ডন, যুক্তরাজ্য |
+   | ২০২০ (অনুষ্ঠিত ২০২১) | টোকিও, জাপান |
+   | ২০২৪ | প্যারিস, ফ্রান্স |
+   | ২০২৮ | লস অ্যাঞ্জেলেস, যুক্তরাষ্ট্র |
 
    </blockquote>
    </details>
