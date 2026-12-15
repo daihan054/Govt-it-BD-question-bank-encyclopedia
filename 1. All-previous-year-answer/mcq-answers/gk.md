@@ -7822,29 +7822,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 2004.** The SAFTA agreement was signed on 6 January 2004 at the 12th SAARC Summit in Islamabad, Pakistan. It came into force on 1 January 2006.
+   **সঠিক উত্তর: (গ) ২০০৪।** সাফটা চুক্তি স্বাক্ষরিত হয় ২০০৪ সালের ৬ জানুয়ারি, পাকিস্তানের ইসলামাবাদে অনুষ্ঠিত ১২তম সার্ক শীর্ষ সম্মেলনে। এটি কার্যকর হয় ২০০৬ সালের ১ জানুয়ারি।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   *SAFTA* stands for **South Asian Free Trade Area**. It is an agreement among the SAARC countries (South Asian Association for Regional Cooperation) to lower customs duties (*tariffs*) on goods they trade with each other, so that trade in the region grows. It replaced the earlier, smaller arrangement called SAPTA (South Asian Preferential Trading Arrangement). The agreement was signed at the 12th SAARC Summit in Islamabad on 6 January 2004 and became effective on 1 January 2006, after all members had ratified it.
+   *সাফটা* মানে **সাউথ এশিয়ান ফ্রি ট্রেড এরিয়া** (দক্ষিণ এশীয় মুক্ত বাণিজ্য এলাকা)। এটি সার্কভুক্ত দেশগুলোর (দক্ষিণ এশীয় আঞ্চলিক সহযোগিতা সংস্থা) মধ্যে একটি চুক্তি, যার লক্ষ্য পারস্পরিক বাণিজ্যের পণ্যে শুল্ক (*ট্যারিফ*) কমিয়ে অঞ্চলটির বাণিজ্য বাড়ানো। এটি আগের ছোট পরিসরের ব্যবস্থা সাপটা (দক্ষিণ এশীয় অগ্রাধিকারমূলক বাণিজ্য ব্যবস্থা)-র জায়গা নেয়। চুক্তিটি ইসলামাবাদে ১২তম সার্ক শীর্ষ সম্মেলনে স্বাক্ষরিত হয় ২০০৪ সালের ৬ জানুয়ারি, আর সব সদস্যের অনুসমর্থনের পর কার্যকর হয় ২০০৬ সালের ১ জানুয়ারি।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 1998: no SAFTA agreement was signed that year.
-   - (খ) 2002: SAFTA was still being negotiated then.
-   - (ঘ) 2009: by this time SAFTA was already in force (since 2006).
+   - (ক) ১৯৯৮: সে বছর কোনো সাফটা চুক্তি স্বাক্ষরিত হয়নি।
+   - (খ) ২০০২: তখনো সাফটা নিয়ে আলোচনা চলছিল।
+   - (ঘ) ২০০৯: এ সময়ের মধ্যে সাফটা কার্যকর হয়ে গিয়েছিল (২০০৬ থেকে)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Full form | South Asian Free Trade Area |
-   | Signed | 6 January 2004, Islamabad (12th SAARC Summit) |
-   | In force | 1 January 2006 |
-   | Earlier arrangement | SAPTA (signed 1993, effective 1995) |
-   | SAARC founded | 8 December 1985, Dhaka |
-   | SAARC Secretariat | Kathmandu, Nepal |
-   | Members | 8 (Afghanistan joined in 2007) |
+   | পূর্ণরূপ | সাউথ এশিয়ান ফ্রি ট্রেড এরিয়া |
+   | স্বাক্ষর | ৬ জানুয়ারি ২০০৪, ইসলামাবাদ (১২তম সার্ক শীর্ষ সম্মেলন) |
+   | কার্যকর | ১ জানুয়ারি ২০০৬ |
+   | আগের ব্যবস্থা | সাপটা (স্বাক্ষর ১৯৯৩, কার্যকর ১৯৯৫) |
+   | সার্ক প্রতিষ্ঠা | ৮ ডিসেম্বর ১৯৮৫, ঢাকা |
+   | সার্ক সচিবালয় | কাঠমান্ডু, নেপাল |
+   | সদস্য | ৮টি (আফগানিস্তান যোগ দেয় ২০০৭ সালে) |
 
    </blockquote>
    </details>
@@ -7861,28 +7861,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Turkey.** The ruins of ancient Troy lie at a mound called Hisarlik, in Çanakkale Province in north-western Turkey (Türkiye).
+   **সঠিক উত্তর: (গ) তুরস্ক।** প্রাচীন ট্রয়ের ধ্বংসাবশেষ রয়েছে হিসারলিক নামের এক ঢিবিতে, উত্তর-পশ্চিম তুরস্কের (তুর্কিয়ে) চানাক্কালে প্রদেশে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Troy is the city of the **Trojan War** described in Homer's epic poem the *Iliad*. For a long time many people thought it was only a legend. In the 1870s the German businessman and archaeologist **Heinrich Schliemann** dug at Hisarlik, near the Dardanelles strait in today's Turkey, and found the remains of an ancient city. Archaeologists later found that the site has **nine major layers** of cities built one on top of another, from the Early Bronze Age up to Byzantine times. UNESCO listed the Archaeological Site of Troy as a World Heritage Site in 1998.
+   ট্রয় হলো সেই নগর, যাকে ঘিরে হোমারের মহাকাব্য *ইলিয়াড*-এ **ট্রোজান যুদ্ধের** বর্ণনা। দীর্ঘকাল বহু মানুষ ভাবতেন এটি কেবলই কিংবদন্তি। ১৮৭০-র দশকে জার্মান ব্যবসায়ী ও প্রত্নতাত্ত্বিক **হাইনরিখ শ্লিমান** আজকের তুরস্কে, দার্দানেলিস প্রণালির কাছে হিসারলিকে খননকাজ চালিয়ে একটি প্রাচীন নগরের অবশেষ খুঁজে পান। পরে প্রত্নতাত্ত্বিকেরা দেখেন, এই স্থানে আদি ব্রোঞ্জ যুগ থেকে বাইজেন্টাইন আমল পর্যন্ত একটির ওপর আরেকটি করে গড়ে ওঠা **নয়টি প্রধান স্তরের** নগর আছে। ইউনেস্কো ১৯৯৮ সালে ট্রয়ের প্রত্নস্থলকে বিশ্ব ঐতিহ্য হিসেবে তালিকাভুক্ত করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) Italy: home of ancient Rome and Pompeii, not Troy.
-   - (খ) Greece: the Greeks (Achaeans) attacked Troy in the story, but Troy itself was across the Aegean Sea in Anatolia, today's Turkey.
-   - (ঘ) France: has no link to the site of Troy.
+   - (ক) ইতালি: প্রাচীন রোম ও পম্পেইয়ের দেশ, ট্রয়ের নয়।
+   - (খ) গ্রিস: কাহিনিতে গ্রিকরা (আখিয়ানরা) ট্রয় আক্রমণ করেছিল, কিন্তু ট্রয় নিজে ছিল এজিয়ান সাগরের ওপারে আনাতোলিয়ায়, আজকের তুরস্কে।
+   - (ঘ) ফ্রান্স: ট্রয়ের স্থানটির সঙ্গে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Location | Hisarlik, Çanakkale Province, Turkey |
-   | Epic | Homer's *Iliad* (Trojan War) |
-   | Famous story | the Trojan Horse |
-   | Main early excavator | Heinrich Schliemann (1870s) |
-   | UNESCO World Heritage | 1998 |
-   | Layers | nine main city layers |
+   | অবস্থান | হিসারলিক, চানাক্কালে প্রদেশ, তুরস্ক |
+   | মহাকাব্য | হোমারের *ইলিয়াড* (ট্রোজান যুদ্ধ) |
+   | বিখ্যাত কাহিনি | ট্রোজান হর্স (কাঠের ঘোড়া) |
+   | শুরুর দিকের প্রধান খননকারী | হাইনরিখ শ্লিমান (১৮৭০-র দশক) |
+   | ইউনেস্কো বিশ্ব ঐতিহ্য | ১৯৯৮ |
+   | স্তর | নয়টি প্রধান নগরস্তর |
 
    </blockquote>
    </details>
@@ -7899,34 +7899,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Geneva.** The World Intellectual Property Organization (WIPO) has its headquarters in Geneva, Switzerland.
+   **সঠিক উত্তর: (খ) জেনেভা।** বিশ্ব মেধাসম্পদ সংস্থার (ডব্লিউআইপিও/উইপো) সদর দপ্তর সুইজারল্যান্ডের জেনেভায়।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   *Intellectual property* means creations of the mind, such as inventions (patents), brand names and logos (trademarks), and books, music and software (copyright). **WIPO** is the UN body that promotes the protection of intellectual property around the world. It was created by the WIPO Convention, signed in Stockholm in 1967, which came into force in 1970. In 1974 WIPO became a **specialized agency** of the United Nations. Its headquarters is in **Geneva**.
+   *মেধাসম্পদ* বলতে বোঝায় মননশীল সৃষ্টি— যেমন উদ্ভাবন (পেটেন্ট), ব্র্যান্ডের নাম ও লোগো (ট্রেডমার্ক), এবং বই, সংগীত ও সফটওয়্যার (কপিরাইট)। **উইপো** হলো জাতিসংঘের সেই সংস্থা, যা সারা বিশ্বে মেধাসম্পদ সুরক্ষার প্রসার ঘটায়। এটি গঠিত হয় ১৯৬৭ সালে স্টকহোমে স্বাক্ষরিত উইপো কনভেনশনের মাধ্যমে, যা কার্যকর হয় ১৯৭০ সালে। ১৯৭৪ সালে উইপো জাতিসংঘের একটি **বিশেষায়িত সংস্থায়** পরিণত হয়। এর সদর দপ্তর **জেনেভায়**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) Rome: home of UN food agencies such as FAO and WFP.
-   - (গ) New York: home of the UN Headquarters, UNICEF and UNDP.
-   - (ঘ) Paris: home of UNESCO.
+   - (ক) রোম: জাতিসংঘের খাদ্যবিষয়ক সংস্থা যেমন এফএও ও ডব্লিউএফপির ঘাঁটি।
+   - (গ) নিউইয়র্ক: জাতিসংঘ সদর দপ্তর, ইউনিসেফ ও ইউএনডিপির ঘাঁটি।
+   - (ঘ) প্যারিস: ইউনেস্কোর ঘাঁটি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Organisation | Headquarters |
+   | সংস্থা | সদর দপ্তর |
    |---|---|
-   | WIPO | Geneva |
-   | WHO | Geneva |
-   | WTO | Geneva |
-   | ILO | Geneva |
-   | UNHCR | Geneva |
-   | FAO, WFP, IFAD | Rome |
-   | UNESCO | Paris |
-   | UN Headquarters, UNICEF, UNDP | New York |
+   | উইপো | জেনেভা |
+   | ডব্লিউএইচও | জেনেভা |
+   | ডব্লিউটিও | জেনেভা |
+   | আইএলও | জেনেভা |
+   | ইউএনএইচসিআর | জেনেভা |
+   | এফএও, ডব্লিউএফপি, আইএফএডি | রোম |
+   | ইউনেস্কো | প্যারিস |
+   | জাতিসংঘ সদর দপ্তর, ইউনিসেফ, ইউএনডিপি | নিউইয়র্ক |
 
-   - WIPO Convention: signed 1967 (Stockholm), in force 1970.
-   - UN specialized agency since 1974.
-   - World Intellectual Property Day: 26 April.
+   - উইপো কনভেনশন: স্বাক্ষর ১৯৬৭ (স্টকহোম), কার্যকর ১৯৭০।
+   - ১৯৭৪ সাল থেকে জাতিসংঘের বিশেষায়িত সংস্থা।
+   - বিশ্ব মেধাসম্পদ দিবস: ২৬ এপ্রিল।
 
    </blockquote>
    </details>
@@ -7943,30 +7943,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Turkey.** Turkey (Türkiye) joined NATO on 18 February 1952, together with Greece. Among the options, it is the only NATO member.
+   **সঠিক উত্তর: (ঘ) তুরস্ক।** তুরস্ক (তুর্কিয়ে) ন্যাটোতে যোগ দেয় ১৯৫২ সালের ১৮ ফেব্রুয়ারি, গ্রিসের সঙ্গে একসঙ্গে। অপশনগুলোর মধ্যে এটিই একমাত্র ন্যাটো সদস্য।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   *NATO* (North Atlantic Treaty Organization) is a military alliance of countries from North America and Europe. Its members promise to defend each other if any one of them is attacked. NATO was founded in 1949. In its first enlargement, in 1952, **Greece and Turkey** joined. For a long time Turkey was the only Muslim-majority country in NATO; Albania, which also has a Muslim-majority population, joined later, in 2009.
+   *ন্যাটো* (উত্তর আটলান্টিক চুক্তি সংস্থা) উত্তর আমেরিকা ও ইউরোপের দেশগুলোর একটি সামরিক জোট। সদস্যরা প্রতিশ্রুতিবদ্ধ যে, তাদের কেউ আক্রান্ত হলে বাকিরা তাকে রক্ষা করবে। ন্যাটো প্রতিষ্ঠিত হয় ১৯৪৯ সালে। ১৯৫২ সালে প্রথম সম্প্রসারণে যোগ দেয় **গ্রিস ও তুরস্ক**। দীর্ঘকাল তুরস্কই ছিল ন্যাটোর একমাত্র মুসলিমপ্রধান দেশ; মুসলিমপ্রধান জনসংখ্যার আলবেনিয়া যোগ দেয় অনেক পরে, ২০০৯ সালে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) Saudi Arabia: not a NATO member; it is a member of the Gulf Cooperation Council (GCC) and the OIC.
-   - (খ) Malaysia: not a NATO member; it is in ASEAN.
-   - (গ) Pakistan: not a NATO member. The USA has named it a "major non-NATO ally", which is not membership.
+   - (ক) সৌদি আরব: ন্যাটো সদস্য নয়; এটি উপসাগরীয় সহযোগিতা পরিষদ (জিসিসি) ও ওআইসির সদস্য।
+   - (খ) মালয়েশিয়া: ন্যাটো সদস্য নয়; এটি আসিয়ানভুক্ত।
+   - (গ) পাকিস্তান: ন্যাটো সদস্য নয়। যুক্তরাষ্ট্র একে “প্রধান ন্যাটো-বহির্ভূত মিত্র” আখ্যা দিয়েছে, যা সদস্যপদ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Founded | 4 April 1949 (North Atlantic / Washington Treaty) |
-   | Headquarters | Brussels, Belgium |
-   | Founding members | 12 |
-   | Turkey and Greece joined | 18 February 1952 |
-   | Albania joined | 2009 |
-   | Newest members | Finland (2023), Sweden (2024) |
-   | Members after Sweden joined | 32 |
-   | Article 5 | an attack on one member is an attack on all |
+   | প্রতিষ্ঠা | ৪ এপ্রিল ১৯৪৯ (উত্তর আটলান্টিক / ওয়াশিংটন চুক্তি) |
+   | সদর দপ্তর | ব্রাসেলস, বেলজিয়াম |
+   | প্রতিষ্ঠাতা সদস্য | ১২টি |
+   | তুরস্ক ও গ্রিসের যোগদান | ১৮ ফেব্রুয়ারি ১৯৫২ |
+   | আলবেনিয়ার যোগদান | ২০০৯ |
+   | সর্বশেষ সদস্য | ফিনল্যান্ড (২০২৩), সুইডেন (২০২৪) |
+   | সুইডেনের যোগদানের পর সদস্যসংখ্যা | ৩২ |
+   | ধারা ৫ | এক সদস্যের ওপর হামলা মানে সবার ওপর হামলা |
 
    </blockquote>
    </details>
@@ -7983,29 +7983,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Tunisia.** The Arab Spring began in Tunisia after a street vendor, Mohamed Bouazizi, set himself on fire in the town of Sidi Bouzid on 17 December 2010.
+   **সঠিক উত্তর: (খ) তিউনিসিয়া।** ২০১০ সালের ১৭ ডিসেম্বর সিদি বুজিদ শহরে ফেরিওয়ালা মোহামেদ বুআজিজি গায়ে আগুন ধরিয়ে দেওয়ার পর তিউনিসিয়াতেই আরব বসন্তের সূচনা হয়।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The *Arab Spring* was a wave of protests and uprisings that spread across the Arab world in 2010–2011. People demanded jobs, dignity and an end to corrupt, long-ruling governments. It started in **Tunisia**: on 17 December 2010 police took away the goods of a young fruit seller, Mohamed Bouazizi. In protest he set himself on fire outside a government office in Sidi Bouzid. His act set off nationwide protests, and on 14 January 2011 President Zine el-Abidine Ben Ali fled the country. Western media called this the **Jasmine Revolution**, after Tunisia's national flower. The success in Tunisia inspired similar protests in Egypt, Libya, Yemen, Syria and Bahrain.
+   *আরব বসন্ত* ছিল ২০১০-১১ সালে আরব বিশ্বজুড়ে ছড়িয়ে পড়া বিক্ষোভ ও গণঅভ্যুত্থানের ঢেউ। মানুষ দাবি করেছিল কর্মসংস্থান, মর্যাদা এবং দীর্ঘদিনের দুর্নীতিগ্রস্ত শাসনের অবসান। এর শুরু **তিউনিসিয়ায়**: ২০১০ সালের ১৭ ডিসেম্বর পুলিশ তরুণ ফল বিক্রেতা মোহামেদ বুআজিজি-র মালামাল কেড়ে নেয়। প্রতিবাদে তিনি সিদি বুজিদে এক সরকারি দপ্তরের সামনে গায়ে আগুন ধরিয়ে দেন। তাঁর এই কাজ সারা দেশে বিক্ষোভের জন্ম দেয়, আর ২০১১ সালের ১৪ জানুয়ারি প্রেসিডেন্ট জয়নুল আবেদিন বেন আলী দেশ ছেড়ে পালান। পশ্চিমা সংবাদমাধ্যম তিউনিসিয়ার জাতীয় ফুলের নামে একে ডাকে **জেসমিন বিপ্লব**। তিউনিসিয়ার এই সাফল্য মিসর, লিবিয়া, ইয়েমেন, সিরিয়া ও বাহরাইনে অনুরূপ বিক্ষোভের অনুপ্রেরণা জোগায়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) Egypt: protests began there in January 2011, after Tunisia, and led to President Hosni Mubarak's resignation in February 2011.
-   - (গ) Libya: the uprising against Muammar Gaddafi started in February 2011.
-   - (ঘ) Syria: protests started in March 2011 and turned into a long civil war.
+   - (ক) মিসর: সেখানে বিক্ষোভ শুরু হয় ২০১১ সালের জানুয়ারিতে, তিউনিসিয়ার পর, আর তা ২০১১ সালের ফেব্রুয়ারিতে প্রেসিডেন্ট হোসনি মুবারকের পদত্যাগে গড়ায়।
+   - (গ) লিবিয়া: মুয়াম্মার গাদ্দাফিবিরোধী অভ্যুত্থান শুরু হয় ২০১১ সালের ফেব্রুয়ারিতে।
+   - (ঘ) সিরিয়া: বিক্ষোভ শুরু হয় ২০১১ সালের মার্চে এবং তা দীর্ঘ গৃহযুদ্ধে রূপ নেয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | Outcome |
+   | দেশ | পরিণতি |
    |---|---|
-   | Tunisia | Ben Ali fled (14 January 2011); called the Jasmine Revolution |
-   | Egypt | Hosni Mubarak resigned (February 2011) |
-   | Libya | Muammar Gaddafi overthrown and killed (2011) |
-   | Yemen | Ali Abdullah Saleh handed over power |
-   | Syria | Civil war began (2011) |
+   | তিউনিসিয়া | বেন আলী পালিয়ে যান (১৪ জানুয়ারি ২০১১); একে বলা হয় জেসমিন বিপ্লব |
+   | মিসর | হোসনি মুবারক পদত্যাগ করেন (ফেব্রুয়ারি ২০১১) |
+   | লিবিয়া | মুয়াম্মার গাদ্দাফি ক্ষমতাচ্যুত ও নিহত (২০১১) |
+   | ইয়েমেন | আলী আবদুল্লাহ সালেহ ক্ষমতা হস্তান্তর করেন |
+   | সিরিয়া | গৃহযুদ্ধ শুরু (২০১১) |
 
-   - Spark: Mohamed Bouazizi, Sidi Bouzid, 17 December 2010.
+   - স্ফুলিঙ্গ: মোহামেদ বুআজিজি, সিদি বুজিদ, ১৭ ডিসেম্বর ২০১০।
 
    </blockquote>
    </details>
@@ -8022,28 +8022,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Chinese Yuan (Renminbi).** As some countries try to depend less on the US dollar (*de-dollarization*), the Chinese yuan is the currency whose use in settling cross-border trade has grown the most.
+   **সঠিক উত্তর: B) চীনা ইউয়ান (রেনমিনবি)।** কিছু দেশ যখন মার্কিন ডলারের ওপর নির্ভরতা কমানোর (*ডি-ডলারাইজেশন*) চেষ্টা করছে, তখন সীমান্ত-পারাপার বাণিজ্যের লেনদেন নিষ্পত্তিতে যে মুদ্রার ব্যবহার সবচেয়ে বেশি বেড়েছে, সেটি চীনা ইউয়ান।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   *De-dollarization* means countries reducing their use of the US dollar in trade, reserves and loans. The *renminbi* (RMB) is the official name of China's currency, and the *yuan* is its unit. China has pushed to "internationalize" the RMB: it set up offshore clearing banks, currency swap lines with other central banks, and its own cross-border payment system (CIPS). Countries trading heavily with China, such as Russia after the 2022 sanctions, have settled more trade in yuan. China's central bank and research by the IMF and the Reserve Bank of Australia (2026) show the yuan's share in settling China's cross-border goods trade has kept rising. Its share of total global payments is still small compared with the dollar, but it is the currency gaining the most traction in this context.
+   *ডি-ডলারাইজেশন* মানে বাণিজ্য, রিজার্ভ ও ঋণে দেশগুলোর মার্কিন ডলারের ব্যবহার কমানো। *রেনমিনবি* (আরএমবি) হলো চীনের মুদ্রার সরকারি নাম, আর *ইউয়ান* এর একক। চীন আরএমবিকে “আন্তর্জাতিকীকরণ” করতে জোর দিয়েছে: তারা দেশের বাইরে ক্লিয়ারিং ব্যাংক, অন্যান্য কেন্দ্রীয় ব্যাংকের সঙ্গে কারেন্সি সোয়াপ লাইন এবং নিজস্ব আন্তঃসীমান্ত পেমেন্ট ব্যবস্থা (সিআইপিএস) গড়ে তুলেছে। চীনের সঙ্গে বড় পরিসরে বাণিজ্য করা দেশগুলো— যেমন ২০২২ সালের নিষেধাজ্ঞার পর রাশিয়া— আরও বেশি বাণিজ্য ইউয়ানে নিষ্পত্তি করছে। চীনের কেন্দ্রীয় ব্যাংকের তথ্য এবং আইএমএফ ও রিজার্ভ ব্যাংক অব অস্ট্রেলিয়ার গবেষণা (২০২৬) দেখায়, চীনের আন্তঃসীমান্ত পণ্য বাণিজ্য নিষ্পত্তিতে ইউয়ানের অংশ বেড়েই চলেছে। বৈশ্বিক মোট লেনদেনে এর অংশ এখনো ডলারের তুলনায় ছোট, তবে এই প্রসঙ্গে সবচেয়ে বেশি জায়গা করে নিচ্ছে এই মুদ্রাটিই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - A) Russian Ruble: Russia itself has moved trade to yuan; the ruble is not widely accepted outside Russia's own trade.
-   - C) Japanese Yen: a major reserve currency, but it is not the focus of de-dollarization efforts.
-   - D) Swiss Franc: a "safe-haven" currency for investors, not a trade-settlement alternative pushed by countries.
+   - A) রুশ রুবল: রাশিয়া নিজেই বাণিজ্য ইউয়ানে সরিয়ে নিয়েছে; রাশিয়ার নিজের বাণিজ্যের বাইরে রুবল তেমন গৃহীত নয়।
+   - C) জাপানি ইয়েন: এটি একটি প্রধান রিজার্ভ মুদ্রা, তবে ডি-ডলারাইজেশন প্রচেষ্টার কেন্দ্রে নয়।
+   - D) সুইস ফ্রাঁ: বিনিয়োগকারীদের কাছে এটি “নিরাপদ আশ্রয়” মুদ্রা, দেশগুলোর সামনে আনা বাণিজ্য-নিষ্পত্তির বিকল্প নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | China's currency | Renminbi (RMB); unit = yuan (CNY) |
-   | IMF SDR basket | US dollar, euro, Chinese yuan, Japanese yen, British pound |
-   | Yuan joined SDR basket | 2016 |
-   | China's payment system | CIPS (Cross-Border Interbank Payment System) |
-   | Global messaging network | SWIFT (based in Belgium) |
-   | Still the top world currency | US dollar |
+   | চীনের মুদ্রা | রেনমিনবি (আরএমবি); একক = ইউয়ান (সিএনওয়াই) |
+   | আইএমএফের এসডিআর ঝুড়ি | মার্কিন ডলার, ইউরো, চীনা ইউয়ান, জাপানি ইয়েন, ব্রিটিশ পাউন্ড |
+   | ইউয়ান এসডিআর ঝুড়িতে যুক্ত হয় | ২০১৬ |
+   | চীনের পেমেন্ট ব্যবস্থা | সিআইপিএস (ক্রস-বর্ডার ইন্টারব্যাংক পেমেন্ট সিস্টেম) |
+   | বৈশ্বিক বার্তা আদান-প্রদানের নেটওয়ার্ক | সুইফট (বেলজিয়ামভিত্তিক) |
+   | এখনো বিশ্বের শীর্ষ মুদ্রা | মার্কিন ডলার |
 
    </blockquote>
    </details>
