@@ -15349,33 +15349,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C. 400 years.** If 75% of the element has decayed, 25% is left. 25% is one quarter, which is what remains after 2 half-lives. So the time is 2 × 200 = 400 years.
+   **সঠিক উত্তর: C. ৪০০ বছর।** মৌলটির ৭৫% ক্ষয় হয়ে গেলে বাকি থাকে ২৫%। ২৫% মানে এক-চতুর্থাংশ, যা ২টি অর্ধায়ুর পর অবশিষ্ট থাকে। তাই সময় = ২ × ২০০ = ৪০০ বছর।
 
-   **Why it works:** The *half-life* of a radioactive element is the time in which half of its atoms decay. After every half-life, the amount left becomes half of what it was:
+   **কেন এটি কাজ করে:** কোনো তেজস্ক্রিয় মৌলের *অর্ধায়ু* হলো সেই সময়, যে সময়ে তার অর্ধেক পরমাণু ক্ষয়ে যায়। প্রতিটি অর্ধায়ুর পর অবশিষ্ট পরিমাণ আগের অর্ধেক হয়ে যায়:
 
-   - Start: 100%
-   - After 1 half-life (200 years): 50% left, 50% decayed
-   - After 2 half-lives (400 years): 25% left, 75% decayed
+   - শুরুতে: ১০০%
+   - ১ অর্ধায়ু পর (২০০ বছর): ৫০% বাকি, ৫০% ক্ষয়
+   - ২ অর্ধায়ু পর (৪০০ বছর): ২৫% বাকি, ৭৫% ক্ষয়
 
-   The general rule is: fraction left = $(1/2)^n$, where $n$ is the number of half-lives. Here $(1/2)^n = 1/4$, so $n = 2$.
+   সাধারণ নিয়ম: অবশিষ্ট ভগ্নাংশ = $(1/2)^n$, যেখানে $n$ হলো অর্ধায়ুর সংখ্যা। এখানে $(1/2)^n = 1/4$, তাই $n = 2$।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **150 years** is less than one half-life, so less than 50% would have decayed.
-   - **300 years** is 1.5 half-lives; about 35% would still be left (about 65% decayed).
-   - **450 years** is more than 2 half-lives, so more than 75% would have decayed.
+   - **১৫০ বছর** এক অর্ধায়ুরও কম, তাই ৫০%-এরও কম ক্ষয় হতো।
+   - **৩০০ বছর** হলো ১.৫ অর্ধায়ু; তখনো প্রায় ৩৫% অবশিষ্ট থাকত (প্রায় ৬৫% ক্ষয়)।
+   - **৪৫০ বছর** ২ অর্ধায়ুর বেশি, তাই ৭৫%-এর বেশি ক্ষয় হয়ে যেত।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Half-lives passed | Left | Decayed |
+   | অতিক্রান্ত অর্ধায়ু | অবশিষ্ট | ক্ষয়প্রাপ্ত |
    |---|---|---|
-   | 1 | 1/2 (50%) | 50% |
-   | 2 | 1/4 (25%) | 75% |
-   | 3 | 1/8 (12.5%) | 87.5% |
-   | 4 | 1/16 (6.25%) | 93.75% |
+   | ১ | ১/২ (৫০%) | ৫০% |
+   | ২ | ১/৪ (২৫%) | ৭৫% |
+   | ৩ | ১/৮ (১২.৫%) | ৮৭.৫% |
+   | ৪ | ১/১৬ (৬.২৫%) | ৯৩.৭৫% |
 
-   - Half-life does not depend on how much material you start with, or on temperature and pressure.
-   - Example: Carbon-14 has a half-life of about 5,730 years; it is used for carbon dating.
+   - অর্ধায়ু শুরুতে কতটা পদার্থ ছিল তার ওপর নির্ভর করে না, তাপমাত্রা বা চাপের ওপরও নয়।
+   - উদাহরণ: কার্বন-১৪-এর অর্ধায়ু প্রায় ৫,৭৩০ বছর; একে কার্বন ডেটিংয়ে ব্যবহার করা হয়।
 
    </blockquote>
    </details>
@@ -15392,30 +15392,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Cation.** An electron carries a negative charge. When an atom loses one, it has more protons (+) than electrons (−), so it becomes a positively charged ion, called a *cation*.
+   **সঠিক উত্তর: (d) ক্যাটায়ন।** ইলেকট্রন ঋণাত্মক আধান বহন করে। কোনো পরমাণু একটি ইলেকট্রন হারালে তার প্রোটনের (+) সংখ্যা ইলেকট্রনের (−) চেয়ে বেশি হয়ে যায়, ফলে এটি ধনাত্মক আধানযুক্ত আয়নে পরিণত হয়, যাকে বলে *ক্যাটায়ন*।
 
-   **Why it is right:** A neutral atom has equal numbers of protons and electrons, so the charges cancel. An *ion* is an atom (or group of atoms) that has gained or lost electrons and so carries a net charge.
+   **কেন এটিই সঠিক:** নিরপেক্ষ পরমাণুতে প্রোটন ও ইলেকট্রনের সংখ্যা সমান, তাই আধান পরস্পরকে কাটাকাটি করে দেয়। *আয়ন* হলো এমন পরমাণু (বা পরমাণুগুচ্ছ), যা ইলেকট্রন গ্রহণ বা বর্জন করে মোট আধান ধারণ করেছে।
 
-   - Lose an electron → net positive charge → **cation**. Example: Na → Na⁺ + e⁻
-   - Gain an electron → net negative charge → **anion**. Example: Cl + e⁻ → Cl⁻
+   - ইলেকট্রন হারালে → মোট ধনাত্মক আধান → **ক্যাটায়ন**। উদাহরণ: Na → Na⁺ + e⁻
+   - ইলেকট্রন পেলে → মোট ঋণাত্মক আধান → **অ্যানায়ন**। উদাহরণ: Cl + e⁻ → Cl⁻
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **Neutral:** the atom was neutral before; losing an electron makes it charged.
-   - **Anion:** an anion is formed by *gaining* electrons, not losing them.
-   - **Proton:** a proton is a particle in the nucleus. Losing an electron does not turn an atom into a proton (only hydrogen, after losing its single electron, is left as a bare proton, H⁺).
+   - **নিরপেক্ষ:** পরমাণুটি আগেই নিরপেক্ষ ছিল; ইলেকট্রন হারালে সেটি আহিত হয়ে যায়।
+   - **অ্যানায়ন:** অ্যানায়ন তৈরি হয় ইলেকট্রন *গ্রহণ* করে, বর্জন করে নয়।
+   - **প্রোটন:** প্রোটন নিউক্লিয়াসের একটি কণা। ইলেকট্রন হারালে পরমাণু প্রোটনে পরিণত হয় না (কেবল হাইড্রোজেন তার একমাত্র ইলেকট্রন হারালে খালি প্রোটন, H⁺ হিসেবেই থেকে যায়)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Term | Meaning | Example |
+   | পরিভাষা | অর্থ | উদাহরণ |
    |---|---|---|
-   | Cation | positive ion, lost electron(s) | Na⁺, Ca²⁺, K⁺ |
-   | Anion | negative ion, gained electron(s) | Cl⁻, O²⁻, OH⁻ |
-   | Metals | usually form cations | Na, Mg, Al |
-   | Non-metals | usually form anions | Cl, O, S |
+   | ক্যাটায়ন | ধনাত্মক আয়ন, ইলেকট্রন হারিয়েছে | Na⁺, Ca²⁺, K⁺ |
+   | অ্যানায়ন | ঋণাত্মক আয়ন, ইলেকট্রন পেয়েছে | Cl⁻, O²⁻, OH⁻ |
+   | ধাতু | সাধারণত ক্যাটায়ন গঠন করে | Na, Mg, Al |
+   | অধাতু | সাধারণত অ্যানায়ন গঠন করে | Cl, O, S |
 
-   - A cation is smaller than its parent atom; an anion is larger.
-   - Cations go to the cathode (−) and anions go to the anode (+) in electrolysis.
+   - ক্যাটায়ন তার মূল পরমাণুর চেয়ে ছোট; অ্যানায়ন বড়।
+   - তড়িৎবিশ্লেষণে ক্যাটায়ন যায় ক্যাথোডে (−) এবং অ্যানায়ন যায় অ্যানোডে (+)।
 
    </blockquote>
    </details>
@@ -15432,22 +15432,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Carbon dioxide.** Dry ice is solid carbon dioxide (CO₂). It is called "dry" because it does not melt into a liquid; it changes straight into gas.
+   **সঠিক উত্তর: (ঘ) কার্বন ডাই-অক্সাইড।** শুষ্ক বরফ হলো কঠিন কার্বন ডাই-অক্সাইড (CO₂)। একে “শুষ্ক” বলা হয়, কারণ এটি গলে তরল হয় না; সরাসরি গ্যাসে পরিণত হয়।
 
-   **Why it is right:** Carbon dioxide becomes solid when it is cooled to about −78.5 °C. At normal air pressure, solid CO₂ does not pass through a liquid stage. It turns directly from solid into gas. This direct change is called *sublimation*. Because no water is left behind, it is "dry".
+   **কেন এটিই সঠিক:** প্রায় −৭৮.৫ °C-এ ঠান্ডা করলে কার্বন ডাই-অক্সাইড কঠিনে পরিণত হয়। স্বাভাবিক বায়ুচাপে কঠিন CO₂ তরল অবস্থার মধ্য দিয়ে যায় না। এটি কঠিন থেকে সরাসরি গ্যাসে পরিণত হয়। এই সরাসরি পরিবর্তনকে বলা হয় *ঊর্ধ্বপাতন*। যেহেতু কোনো পানি পড়ে থাকে না, তাই এটি “শুষ্ক”।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **Oxygen:** solid oxygen exists only at about −218 °C and is not sold as dry ice.
-   - **Sulphur dioxide:** a poisonous gas used as a preservative and bleaching agent; it is not dry ice.
-   - **Nitrogen:** used as *liquid* nitrogen (−196 °C) for deep freezing, not as dry ice.
+   - **অক্সিজেন:** কঠিন অক্সিজেনের অস্তিত্ব কেবল প্রায় −২১৮ °C-এ, আর একে শুষ্ক বরফ হিসেবে বিক্রি করা হয় না।
+   - **সালফার ডাই-অক্সাইড:** সংরক্ষক ও ব্লিচিং এজেন্ট হিসেবে ব্যবহৃত একটি বিষাক্ত গ্যাস; এটি শুষ্ক বরফ নয়।
+   - **নাইট্রোজেন:** গভীর হিমায়নে *তরল* নাইট্রোজেন (−১৯৬ °C) হিসেবে ব্যবহৃত হয়, শুষ্ক বরফ হিসেবে নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Dry ice = solid CO₂; sublimes at −78.5 °C.
-   - Uses: keeping food and ice cream cold during transport, shipping vaccines and samples, making stage fog/smoke, and cleaning machines (dry ice blasting).
-   - Other substances that sublime: camphor, naphthalene (moth balls), iodine, ammonium chloride.
-   - Laughing gas = nitrous oxide (N₂O); marsh gas = methane (CH₄).
+   - শুষ্ক বরফ = কঠিন CO₂; −৭৮.৫ °C-এ ঊর্ধ্বপাতিত হয়।
+   - ব্যবহার: পরিবহনের সময় খাবার ও আইসক্রিম ঠান্ডা রাখা, টিকা ও নমুনা পাঠানো, মঞ্চে কুয়াশা/ধোঁয়ার প্রভাব তৈরি এবং যন্ত্রপাতি পরিষ্কার করা (ড্রাই আইস ব্লাস্টিং)।
+   - ঊর্ধ্বপাতিত হয় এমন অন্যান্য পদার্থ: কর্পূর, ন্যাপথলিন (মথ বল), আয়োডিন, অ্যামোনিয়াম ক্লোরাইড।
+   - লাফিং গ্যাস = নাইট্রাস অক্সাইড (N₂O); মার্শ গ্যাস = মিথেন (CH₄)।
 
    </blockquote>
    </details>
@@ -15464,26 +15464,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Chromosome.** DNA is found in chromosomes. A chromosome is a long thread of DNA wound tightly around proteins called *histones*.
+   **সঠিক উত্তর: (ক) ক্রোমোজোম।** ডিএনএ পাওয়া যায় ক্রোমোজোমে। ক্রোমোজোম হলো ডিএনএ-র একটি লম্বা সুতা, যা *হিস্টোন* নামের প্রোটিনের চারপাশে শক্তভাবে জড়ানো থাকে।
 
-   **Why it is right:** DNA (deoxyribonucleic acid) is the molecule that carries the genetic instructions of a living thing. In cells with a nucleus (eukaryotic cells), almost all of the DNA is inside the nucleus, packed with histone proteins into a material called *chromatin*. When the cell divides, chromatin coils up into compact chromosomes. A small amount of DNA is also found in mitochondria (and in chloroplasts in plants).
+   **কেন এটিই সঠিক:** ডিএনএ (ডিঅক্সিরাইবোনিউক্লিক অ্যাসিড) হলো সেই অণু, যা কোনো জীবের বংশগতির নির্দেশনা বহন করে। নিউক্লিয়াসযুক্ত কোষে (সুকেন্দ্রিক কোষে) প্রায় সমস্ত ডিএনএ-ই থাকে নিউক্লিয়াসের ভেতরে, হিস্টোন প্রোটিনের সঙ্গে গুছিয়ে *ক্রোমাটিন* নামের উপাদান হিসেবে। কোষ বিভাজনের সময় ক্রোমাটিন কুণ্ডলী পাকিয়ে ঘন ক্রোমোজোমে পরিণত হয়। অল্প পরিমাণ ডিএনএ মাইটোকন্ড্রিয়াতেও থাকে (এবং উদ্ভিদের ক্ষেত্রে ক্লোরোপ্লাস্টে)।
 
-   **Why the other options are wrong** (the options are misspelt in the question):
+   **বাকি অপশনগুলো কেন ভুল** (প্রশ্নে অপশনগুলোর বানান বিকৃত):
 
-   - **Lysosome** ("Lissomes"): a small sac of digestive enzymes that breaks down waste; it is known as the "suicide bag" of the cell.
-   - **Ribosome:** the site where proteins are made; it is made of RNA and protein, not DNA.
-   - **Golgi complex** ("Galel Complex"): packages and sends out proteins and lipids.
+   - **লাইসোসোম** (“Lissomes”): পরিপাককারী এনজাইমে ভরা ছোট থলি, যা বর্জ্য ভেঙে ফেলে; একে কোষের “আত্মঘাতী থলি” বলা হয়।
+   - **রাইবোসোম:** যেখানে প্রোটিন তৈরি হয়; এটি আরএনএ ও প্রোটিন দিয়ে গঠিত, ডিএনএ দিয়ে নয়।
+   - **গলজি বস্তু** (“Galel Complex”): প্রোটিন ও লিপিড মোড়কজাত করে বাইরে পাঠায়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Human chromosomes | 46 (23 pairs: 22 pairs of autosomes + 1 pair of sex chromosomes) |
-   | Sex chromosomes | Male XY, female XX |
-   | Shape of DNA | Double helix (Watson and Crick, 1953) |
-   | DNA bases | A, T, G, C (RNA has U instead of T) |
-   | Unit of heredity | Gene (a segment of DNA) |
-   | Powerhouse of the cell | Mitochondria |
+   | মানুষের ক্রোমোজোম | ৪৬টি (২৩ জোড়া: ২২ জোড়া অটোসোম + ১ জোড়া সেক্স ক্রোমোজোম) |
+   | সেক্স ক্রোমোজোম | পুরুষ XY, নারী XX |
+   | ডিএনএ-র আকৃতি | দ্বি-হেলিক্স (ওয়াটসন ও ক্রিক, ১৯৫৩) |
+   | ডিএনএ-র ক্ষারক | A, T, G, C (আরএনএ-তে T-এর বদলে U) |
+   | বংশগতির একক | জিন (ডিএনএ-র একটি অংশ) |
+   | কোষের শক্তিঘর | মাইটোকন্ড্রিয়া |
 
    </blockquote>
    </details>
@@ -15500,28 +15500,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Penicillin.** Penicillin is an antibiotic, a medicine that kills bacteria or stops them from growing.
+   **সঠিক উত্তর: (ঘ) পেনিসিলিন।** পেনিসিলিন একটি অ্যান্টিবায়োটিক, অর্থাৎ এমন ওষুধ যা ব্যাকটেরিয়া মেরে ফেলে বা তাদের বৃদ্ধি থামিয়ে দেয়।
 
-   **Why it is right:** Alexander Fleming discovered penicillin in 1928. He noticed that a mould called *Penicillium* killed the bacteria growing around it. Penicillin was the first widely used antibiotic and it saved millions of lives in the Second World War and after. Antibiotics work against bacteria only; they do not work against viruses such as the flu or common cold.
+   **কেন এটিই সঠিক:** আলেকজান্ডার ফ্লেমিং ১৯২৮ সালে পেনিসিলিন আবিষ্কার করেন। তিনি লক্ষ করেন, *পেনিসিলিয়াম* নামের একটি ছত্রাক তার চারপাশে জন্মানো ব্যাকটেরিয়া মেরে ফেলছে। পেনিসিলিনই ছিল প্রথম ব্যাপকভাবে ব্যবহৃত অ্যান্টিবায়োটিক, আর এটি দ্বিতীয় বিশ্বযুদ্ধে ও তার পরে লক্ষ লক্ষ প্রাণ বাঁচিয়েছে। অ্যান্টিবায়োটিক কেবল ব্যাকটেরিয়ার বিরুদ্ধেই কাজ করে; ফ্লু বা সাধারণ সর্দির মতো ভাইরাসজনিত রোগে কাজ করে না।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - **Insulin (ইনসুলিন):** a hormone made by the pancreas; it controls blood sugar. Lack of it causes diabetes.
-   - **Pepsin (পেপসিন):** a digestive enzyme in the stomach that breaks down proteins.
-   - **Ethylene (ইথিলিন):** a gaseous plant hormone that helps fruits ripen.
+   - **ইনসুলিন:** অগ্ন্যাশয় থেকে নিঃসৃত একটি হরমোন; এটি রক্তে শর্করা নিয়ন্ত্রণ করে। এর অভাবে ডায়াবেটিস হয়।
+   - **পেপসিন:** পাকস্থলীর একটি পরিপাককারী এনজাইম, যা আমিষ ভেঙে ফেলে।
+   - **ইথিলিন:** গ্যাসীয় একটি উদ্ভিদ হরমোন, যা ফল পাকতে সাহায্য করে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Substance | Type | Key fact |
+   | পদার্থ | ধরন | মূল তথ্য |
    |---|---|---|
-   | Penicillin | Antibiotic | Fleming, 1928, from *Penicillium* mould |
-   | Streptomycin | Antibiotic | Used against tuberculosis |
-   | Insulin | Hormone | From the pancreas (islets of Langerhans) |
-   | Pepsin | Enzyme | Digests protein in the stomach |
-   | Ethylene | Plant hormone | Ripens fruit |
+   | পেনিসিলিন | অ্যান্টিবায়োটিক | ফ্লেমিং, ১৯২৮, *পেনিসিলিয়াম* ছত্রাক থেকে |
+   | স্ট্রেপটোমাইসিন | অ্যান্টিবায়োটিক | যক্ষ্মার বিরুদ্ধে ব্যবহৃত |
+   | ইনসুলিন | হরমোন | অগ্ন্যাশয় থেকে (আইলেটস অব ল্যাঙ্গারহ্যান্স) |
+   | পেপসিন | এনজাইম | পাকস্থলীতে আমিষ পরিপাক করে |
+   | ইথিলিন | উদ্ভিদ হরমোন | ফল পাকায় |
 
-   - Antibiotics are useless against viruses.
-   - Overuse of antibiotics leads to *antibiotic resistance*.
+   - ভাইরাসের বিরুদ্ধে অ্যান্টিবায়োটিক অকার্যকর।
+   - অ্যান্টিবায়োটিকের অতিরিক্ত ব্যবহার *অ্যান্টিবায়োটিক রেজিস্ট্যান্স* ডেকে আনে।
 
    </blockquote>
    </details>
@@ -15538,35 +15538,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Auricle.** Pharynx, bronchiole and alveoli are all parts of the respiratory (breathing) system. The auricle belongs to the heart (or the outer ear), so it is the odd one out.
+   **সঠিক উত্তর: (c) অরিকল।** ফ্যারিংস, ব্রঙ্কিওল ও অ্যালভিওলাই — তিনটিই শ্বসনতন্ত্রের (শ্বাস-প্রশ্বাসের) অংশ। অরিকল হৃৎপিণ্ডের (বা বহিঃকর্ণের) অংশ, তাই এটিই বেমানান।
 
-   **Why it is right:** Air travels through the respiratory system in this order:
+   **কেন এটিই সঠিক:** শ্বসনতন্ত্রে বাতাস এই ক্রমে চলে:
 
-   nose → **pharynx** (throat) → larynx (voice box) → trachea (windpipe) → bronchi → **bronchioles** (tiny branches) → **alveoli** (tiny air sacs)
+   নাক → **ফ্যারিংস** (গলবিল) → ল্যারিংস (স্বরযন্ত্র) → ট্রাকিয়া (শ্বাসনালি) → ব্রঙ্কাই → **ব্রঙ্কিওল** (সূক্ষ্ম শাখা) → **অ্যালভিওলাই** (ক্ষুদ্র বায়ুথলি)
 
-   Gas exchange happens in the alveoli: oxygen goes into the blood and carbon dioxide comes out.
+   গ্যাস বিনিময় ঘটে অ্যালভিওলাইয়ে: অক্সিজেন রক্তে ঢোকে আর কার্বন ডাই-অক্সাইড বেরিয়ে আসে।
 
-   The word **auricle** has two meanings, and neither is part of the breathing system:
+   **অরিকল** শব্দটির দুটি অর্থ আছে, আর কোনোটিই শ্বসনতন্ত্রের অংশ নয়:
 
-   - In the heart, it is the old name for an *atrium* (an upper chamber), and today it also names the small ear-shaped pouch on each atrium.
-   - In the ear, it is the visible outer ear (pinna).
+   - হৃৎপিণ্ডে এটি *অ্যাট্রিয়ামের* (উপরের প্রকোষ্ঠের) পুরোনো নাম, আর আজকাল প্রতিটি অ্যাট্রিয়ামের গায়ে থাকা ছোট কান-আকৃতির থলিটিকেও এই নামে ডাকা হয়।
+   - কানের ক্ষেত্রে এটি দৃশ্যমান বহিঃকর্ণ (পিনা)।
 
-   **Why the other options are not the odd one out:**
+   **বাকিগুলো কেন বেমানান নয়:**
 
-   - **Pharynx:** the throat; a passage for both air and food.
-   - **Bronchiole:** small air tubes in the lungs.
-   - **Alveoli:** air sacs where oxygen and carbon dioxide are exchanged.
+   - **ফ্যারিংস:** গলবিল; বাতাস ও খাবার দুটিরই পথ।
+   - **ব্রঙ্কিওল:** ফুসফুসের ভেতরের সরু বায়ুনালি।
+   - **অ্যালভিওলাই:** বায়ুথলি, যেখানে অক্সিজেন ও কার্বন ডাই-অক্সাইড বিনিময় হয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | System | Parts |
+   | তন্ত্র | অংশ |
    |---|---|
-   | Respiratory | nose, pharynx, larynx, trachea, bronchi, bronchioles, alveoli |
-   | Circulatory (heart) | 2 atria (auricles), 2 ventricles, valves |
-   | Human heart | 4 chambers |
+   | শ্বসনতন্ত্র | নাক, ফ্যারিংস, ল্যারিংস, ট্রাকিয়া, ব্রঙ্কাই, ব্রঙ্কিওল, অ্যালভিওলাই |
+   | সংবহনতন্ত্র (হৃৎপিণ্ড) | ২টি অলিন্দ (অরিকল), ২টি নিলয়, কপাটিকা |
+   | মানুষের হৃৎপিণ্ড | ৪টি প্রকোষ্ঠ |
 
-   - Voice box = larynx; windpipe = trachea.
-   - The left ventricle has the thickest wall because it pumps blood to the whole body.
+   - স্বরযন্ত্র = ল্যারিংস; শ্বাসনালি = ট্রাকিয়া।
+   - বাম নিলয়ের প্রাচীর সবচেয়ে পুরু, কারণ এটি সারা দেহে রক্ত পাম্প করে।
 
    </blockquote>
    </details>
