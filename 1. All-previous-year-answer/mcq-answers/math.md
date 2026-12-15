@@ -3879,34 +3879,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 44%.** Buying 12 bananas for 100 taka and selling 10 for 120 taka: cost of one = 100/12 taka, selling price of one = 12 taka, and the profit is 44% of the cost.
+   **সঠিক উত্তর: (ঘ) ৪৪%।** ১০০ টাকায় ১২টি কলা কিনে ১২০ টাকায় ১০টি বিক্রি: একটির ক্রয়মূল্য = 100/12 টাকা, একটির বিক্রয়মূল্য = ১২ টাকা, আর ক্রয়মূল্যের উপর লাভ ৪৪%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Profit percentage is always worked out on the *cost price* (CP).
+   শতকরা লাভ সবসময় হিসাব করা হয় *ক্রয়মূল্যের* (CP) উপর।
 
-   - CP of 1 banana = 100 / 12 = 25/3 ≈ 8.33 taka
-   - SP of 1 banana = 120 / 10 = 12 taka
-   - Profit per banana = 12 − 25/3 = 11/3 ≈ 3.67 taka
-   - Profit % = (11/3) ÷ (25/3) × 100 = 11/25 × 100 = **44%**
+   - ১টি কলার CP = 100 / 12 = 25/3 ≈ ৮.৩৩ টাকা
+   - ১টি কলার SP = 120 / 10 = ১২ টাকা
+   - প্রতিটিতে লাভ = 12 − 25/3 = 11/3 ≈ ৩.৬৭ টাকা
+   - শতকরা লাভ = (11/3) ÷ (25/3) × 100 = 11/25 × 100 = **৪৪%**
 
-   **Shortcut with equal quantities**
+   **সমান সংখ্যা নিয়ে শর্টকাট**
 
-   Take LCM(12, 10) = 60 bananas.
+   ল.সা.গু.(১২, ১০) = ৬০টি কলা নিন।
 
-   - CP of 60 = 100 × 5 = 500 taka
-   - SP of 60 = 120 × 6 = 720 taka
-   - Profit = 220 on 500 → 44%
+   - ৬০টির CP = 100 × 5 = ৫০০ টাকা
+   - ৬০টির SP = 120 × 6 = ৭২০ টাকা
+   - লাভ = ৫০০-এর উপর ২২০ → ৪৪%
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) 30%: this is the "divide by SP" mistake: (12 − 8.33)/12 × 100 ≈ 30.6%. Profit % must be on CP.
-   - (ক) 22% and (গ) 33%: these come from rounding or LCM slips; no correct method gives them.
+   - (খ) ৩০%: এটি “SP দিয়ে ভাগ করার” ভুল: (12 − 8.33)/12 × 100 ≈ 30.6%। শতকরা লাভ অবশ্যই CP-এর উপর হতে হবে।
+   - (ক) ২২% ও (গ) ৩৩%: এগুলো আসে পূর্ণসংখ্যায় আনার বা ল.সা.গু.-র ভুল থেকে; কোনো সঠিক পদ্ধতি এগুলো দেয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Buy a for x, sell b for y" → Profit % = $\left(\dfrac{a \times y}{b \times x} - 1\right) \times 100$ = (12 × 120)/(10 × 100) − 1 = 1.44 − 1 = 0.44 → 44%.
-   - Profit % = (SP − CP) / CP × 100; Loss % = (CP − SP) / CP × 100.
+   - “x টাকায় a-টি কিনে y টাকায় b-টি বিক্রি” → শতকরা লাভ = $\left(\dfrac{a \times y}{b \times x} - 1\right) \times 100$ = (12 × 120)/(10 × 100) − 1 = 1.44 − 1 = 0.44 → ৪৪%।
+   - শতকরা লাভ = (SP − CP) / CP × 100; শতকরা ক্ষতি = (CP − SP) / CP × 100।
 
    </blockquote>
    </details>
@@ -3923,29 +3923,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 3380.** Selling at 1950 taka is a 25% loss, so 1950 is 75% of the cost; the cost is 1950 ÷ 0.75 = 2600 taka, and a 30% profit needs 2600 × 1.30 = 3380 taka.
+   **সঠিক উত্তর: (b) ৩৩৮০।** ১৯৫০ টাকায় বিক্রি করলে ২৫% ক্ষতি, অর্থাৎ ১৯৫০ হলো ক্রয়মূল্যের ৭৫%; তাই ক্রয়মূল্য = 1950 ÷ 0.75 = ২৬০০ টাকা, আর ৩০% লাভ পেতে লাগবে 2600 × 1.30 = ৩৩৮০ টাকা।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   *Cost price* (CP) is what Alom paid; *selling price* (SP) is what he gets. Profit and loss percentages are always taken on CP.
+   *ক্রয়মূল্য* (CP) মানে আলম যা দিয়ে কিনেছে; *বিক্রয়মূল্য* (SP) মানে সে যা পায়। শতকরা লাভ ও ক্ষতি সবসময় CP-এর উপর হিসাব হয়।
 
-   - A 25% loss means SP = (100 − 25)% of CP = 75% of CP.
-   - 0.75 × CP = 1950 → CP = 1950 / 0.75 = **2600 taka**
-   - For a 30% profit: SP = 130% of CP = 1.30 × 2600 = **3380 taka**
+   - ২৫% ক্ষতি মানে SP = CP-এর (100 − 25)% = CP-এর ৭৫%।
+   - 0.75 × CP = 1950 → CP = 1950 / 0.75 = **২৬০০ টাকা**
+   - ৩০% লাভের জন্য: SP = CP-এর ১৩০% = 1.30 × 2600 = **৩৩৮০ টাকা**
 
-   One-line method: new SP = old SP × (100 + new gain) / (100 − old loss) = 1950 × 130 / 75 = 3380.
+   এক লাইনের পদ্ধতি: নতুন SP = পুরোনো SP × (100 + নতুন লাভ) / (100 − পুরোনো ক্ষতি) = 1950 × 130 / 75 = 3380।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 4000: that would be a profit of about 54% on 2600.
-   - (c) 3580: about 37.7% profit.
-   - (d) 3400: about 30.8% profit — close, but not exactly 30%.
+   - (a) ৪০০০: ২৬০০-এর উপর এটি প্রায় ৫৪% লাভ হতো।
+   - (c) ৩৫৮০: প্রায় ৩৭.৭% লাভ।
+   - (d) ৩৪০০: প্রায় ৩০.৮% লাভ — কাছাকাছি, তবে ঠিক ৩০% নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - CP = SP × 100 / (100 + gain%) or SP × 100 / (100 − loss%)
-   - SP = CP × (100 + gain%) / 100 or CP × (100 − loss%) / 100
-   - Change from one profit/loss to another: SP₂ = SP₁ × (100 ± r₂) / (100 ± r₁), using + for gain and − for loss.
+   - CP = SP × 100 / (100 + শতকরা লাভ) অথবা SP × 100 / (100 − শতকরা ক্ষতি)
+   - SP = CP × (100 + শতকরা লাভ) / 100 অথবা CP × (100 − শতকরা ক্ষতি) / 100
+   - এক লাভ/ক্ষতি থেকে অন্যটিতে যেতে: SP₂ = SP₁ × (100 ± r₂) / (100 ± r₁), লাভে + এবং ক্ষতিতে − বসিয়ে।
 
    </blockquote>
    </details>
@@ -3962,29 +3962,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 5.** Selling 10 lemons for 1 taka is a 30% loss, so 1 taka is 70% of their cost. For a 40% profit he needs 140% of the cost = 2 taka for those 10 lemons, which is 5 lemons per taka.
+   **সঠিক উত্তর: (c) ৫।** ১ টাকায় ১০টি লেবু বিক্রি করলে ৩০% ক্ষতি, অর্থাৎ ১ টাকা হলো সেগুলোর ক্রয়মূল্যের ৭০%। ৪০% লাভ পেতে দরকার ক্রয়মূল্যের ১৪০% = ওই ১০টি লেবুর জন্য ২ টাকা, অর্থাৎ টাকায় ৫টি লেবু।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Work with the same 10 lemons and compare the two selling prices (SP). Both are percentages of the same *cost price* (CP).
+   একই ১০টি লেবু নিয়ে কাজ করুন এবং দুটি বিক্রয়মূল্য (SP) তুলনা করুন। দুটিই একই *ক্রয়মূল্যের* (CP) শতকরা অংশ।
 
-   - At a 30% loss: SP = 70% of CP. SP of 10 lemons = 1 taka.
-   - At a 40% profit: SP = 140% of CP.
-   - 140% is exactly 2 times 70%, so the new SP of 10 lemons = 2 × 1 = 2 taka.
-   - 10 lemons for 2 taka = **5 lemons for 1 taka**.
+   - ৩০% ক্ষতিতে: SP = CP-এর ৭০%। ১০টি লেবুর SP = ১ টাকা।
+   - ৪০% লাভে: SP = CP-এর ১৪০%।
+   - ১৪০% ঠিক ৭০%-এর দ্বিগুণ, তাই ১০টি লেবুর নতুন SP = 2 × 1 = ২ টাকা।
+   - ২ টাকায় ১০টি লেবু = **১ টাকায় ৫টি লেবু**।
 
-   Check with numbers: CP of 10 lemons = 1 / 0.7 = 10/7 taka. 140% of 10/7 = 2 taka ✓
+   সংখ্যা দিয়ে যাচাই: ১০টি লেবুর CP = 1 / 0.7 = 10/7 টাকা। 10/7-এর ১৪০% = ২ টাকা ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 2: 2 lemons per taka would mean 10 lemons sell for 5 taka, a profit of 250%.
-   - (b) 6: SP of 10 lemons = 10/6 taka, a profit of only about 17%.
-   - (d) 10: the original rate, which gives the 30% loss.
+   - (a) ২: টাকায় ২টি মানে ১০টি লেবু বিক্রি হতো ৫ টাকায়, অর্থাৎ ২৫০% লাভ।
+   - (b) ৬: ১০টি লেবুর SP = 10/6 টাকা, লাভ মাত্র প্রায় ১৭%।
+   - (d) ১০: এটি তো আগের হারই, যাতে ৩০% ক্ষতি হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "n items per taka" problems: new n = old n × (100 − loss%) / (100 + gain%) = 10 × 70 / 140 = 5.
-   - If the loss changes to a gain, the number of items per taka must go **down** (you give fewer items for the same taka).
+   - “টাকায় n-টি” ধরনের প্রশ্নে: নতুন n = পুরোনো n × (100 − শতকরা ক্ষতি) / (100 + শতকরা লাভ) = 10 × 70 / 140 = 5।
+   - ক্ষতি থেকে লাভে যেতে হলে টাকায় জিনিসের সংখ্যা **কমতেই** হবে (একই টাকায় কম জিনিস দিতে হবে)।
 
    </blockquote>
    </details>
@@ -4001,28 +4001,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Tk. 750.** A gain of 8% means the selling price 810 is 108% of the cost, so the cost = 810 ÷ 1.08 = 750 taka.
+   **সঠিক উত্তর: (a) ৭৫০ টাকা।** ৮% লাভ মানে বিক্রয়মূল্য ৮১০ হলো ক্রয়মূল্যের ১০৮%, তাই ক্রয়মূল্য = 810 ÷ 1.08 = ৭৫০ টাকা।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Gain is taken on the *cost price* (CP), so selling price (SP) = CP + 8% of CP = 108% of CP.
+   লাভ হিসাব হয় *ক্রয়মূল্যের* (CP) উপর, তাই বিক্রয়মূল্য (SP) = CP + CP-এর ৮% = CP-এর ১০৮%।
 
    - 1.08 × CP = 810
-   - CP = 810 × 100 / 108 = **750 taka**
+   - CP = 810 × 100 / 108 = **৭৫০ টাকা**
 
-   Check: 8% of 750 = 60, and 750 + 60 = 810 ✓
+   যাচাই: ৭৫০-এর ৮% = ৬০, আর 750 + 60 = 810 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 875: more than the selling price, so it would be a loss.
-   - (c) 745: 8% of 745 = 59.6, giving SP 804.6.
-   - (d) 756: 8% of 756 = 60.48, giving SP 816.48. (A common trap: 810 − 8% of 810 = 745.2 — wrong, because the 8% is on CP, not SP.)
+   - (b) ৮৭৫: বিক্রয়মূল্যের চেয়েও বেশি, তাই এতে ক্ষতি হতো।
+   - (c) ৭৪৫: ৭৪৫-এর ৮% = 59.6, তাতে SP হয় 804.6।
+   - (d) ৭৫৬: ৭৫৬-এর ৮% = 60.48, তাতে SP হয় 816.48। (প্রচলিত ফাঁদ: 810 − ৮১০-এর ৮% = 745.2 — ভুল, কারণ ৮% বসে CP-এর উপর, SP-এর উপর নয়।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - CP = SP × 100 / (100 + gain%)
-   - CP = SP × 100 / (100 − loss%)
-   - Never subtract the percentage from the SP; always divide by (1 + r) or (1 − r).
+   - CP = SP × 100 / (100 + শতকরা লাভ)
+   - CP = SP × 100 / (100 − শতকরা ক্ষতি)
+   - SP থেকে কখনো সরাসরি শতকরা হার বিয়োগ করবেন না; সবসময় (1 + r) বা (1 − r) দিয়ে ভাগ করুন।
 
    </blockquote>
    </details>
@@ -4039,36 +4039,36 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 50%.** After a 20% discount the price is 80% of the marked price, and this must equal 120% of the cost. So 0.8 M = 1.2 C, which gives M = 1.5 C — the marked price is 50% above cost.
+   **সঠিক উত্তর: (d) ৫০%।** ২০% ছাড়ের পর দাম দাঁড়ায় ধার্যমূল্যের ৮০%, আর সেটিকেই হতে হবে ক্রয়মূল্যের ১২০%। তাই 0.8 M = 1.2 C, যা থেকে পাই M = 1.5 C — অর্থাৎ ধার্যমূল্য ক্রয়মূল্যের চেয়ে ৫০% বেশি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Three prices are involved:
+   এখানে তিনটি দাম জড়িত:
 
-   - *Cost price* (C): what the restaurant spends.
-   - *Marked price* (M): the price written on the menu.
-   - *Selling price* (S): what the customer finally pays after the discount.
+   - *ক্রয়মূল্য* (C): রেস্তোরাঁর যা খরচ হয়।
+   - *ধার্যমূল্য* (M): মেনুতে লেখা দাম।
+   - *বিক্রয়মূল্য* (S): ছাড়ের পর ক্রেতা শেষমেশ যা দেয়।
 
-   Discount is taken on M. Profit is taken on C.
+   ছাড় বসে M-এর উপর। লাভ বসে C-এর উপর।
 
-   - S = M − 20% of M = 0.8 M
-   - S = C + 20% of C = 1.2 C
+   - S = M − M-এর ২০% = 0.8 M
+   - S = C + C-এর ২০% = 1.2 C
    - 0.8 M = 1.2 C → M = 1.2 / 0.8 × C = 1.5 C
-   - So the marked price is **50% more** than the cost.
+   - অর্থাৎ ধার্যমূল্য ক্রয়মূল্যের চেয়ে **৫০% বেশি**।
 
-   Check with C = 100: M = 150, 20% off → 120, profit 20 on 100 = 20% ✓
+   C = 100 ধরে যাচাই: M = 150, ২০% ছাড় → 120, ১০০-এর উপর লাভ ২০ = ২০% ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 20%: M = 120; after 20% off, S = 96 — a loss.
-   - (a) 30%: S = 0.8 × 130 = 104, only 4% profit.
-   - (c) 40%: S = 0.8 × 140 = 112, only 12% profit.
+   - (b) ২০%: M = 120; ২০% ছাড়ের পর S = 96 — ক্ষতি।
+   - (a) ৩০%: S = 0.8 × 130 = 104, লাভ মাত্র ৪%।
+   - (c) ৪০%: S = 0.8 × 140 = 112, লাভ মাত্র ১২%।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Marked price above cost: $\dfrac{M}{C} = \dfrac{100 + \text{gain\%}}{100 - \text{discount\%}}$
-   - Here (100 + 20)/(100 − 20) = 120/80 = 1.5 → 50% above cost.
-   - Discount is always on the marked price; profit/loss is always on the cost price.
+   - ক্রয়মূল্যের উপর ধার্যমূল্য: $\dfrac{M}{C} = \dfrac{100 + \text{শতকরা লাভ}}{100 - \text{শতকরা ছাড়}}$
+   - এখানে (100 + 20)/(100 − 20) = 120/80 = 1.5 → ক্রয়মূল্যের চেয়ে ৫০% বেশি।
+   - ছাড় সবসময় ধার্যমূল্যের উপর; লাভ/ক্ষতি সবসময় ক্রয়মূল্যের উপর।
 
    </blockquote>
    </details>
@@ -4085,29 +4085,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) $32.20.** $35 is 125% of the cost, so the cost is 35 ÷ 1.25 = $28. A 15% profit on $28 gives 28 × 1.15 = $32.20.
+   **সঠিক উত্তর: (d) $32.20।** $35 হলো ক্রয়মূল্যের ১২৫%, তাই ক্রয়মূল্য = 35 ÷ 1.25 = $28। $28-এর উপর ১৫% লাভে দাম দাঁড়ায় 28 × 1.15 = $32.20।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   "Profit of 25% of cost" means the profit is measured on the *cost price* (C).
+   “ক্রয়মূল্যের ২৫% লাভ” মানে লাভ মাপা হয়েছে *ক্রয়মূল্যের* (C) উপর।
 
-   - Selling price = C + 25% of C = 1.25 C = $35
+   - বিক্রয়মূল্য = C + C-এর ২৫% = 1.25 C = $35
    - C = 35 / 1.25 = **$28**
-   - New price at 15% profit = 1.15 × 28 = **$32.20**
+   - ১৫% লাভে নতুন দাম = 1.15 × 28 = **$32.20**
 
-   Check: 15% of 28 = 4.20, and 28 + 4.20 = 32.20 ✓
+   যাচাই: ২৮-এর ১৫% = 4.20, আর 28 + 4.20 = 32.20 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) $21.00: below the cost of $28, so it is a loss.
-   - (b) $28.00: this is the cost itself, with zero profit.
-   - (c) $31.50: this is 35 × 0.90 — the trap of cutting the old price by the 10-point difference. Profit must be recalculated on cost.
+   - (a) $21.00: $28 ক্রয়মূল্যের চেয়ে কম, তাই এটি ক্ষতি।
+   - (b) $28.00: এটি তো ক্রয়মূল্যই, কোনো লাভ নেই।
+   - (c) $31.50: এটি 35 × 0.90 — পুরোনো দাম থেকে ১০ পয়েন্ট পার্থক্য কেটে নেওয়ার ফাঁদ। লাভ নতুন করে ক্রয়মূল্যের উপরেই হিসাব করতে হবে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Find the cost first, then apply the new percentage to the cost.
-   - New SP = Old SP × (100 + new gain) / (100 + old gain) = 35 × 115 / 125 = 32.20.
-   - Profit % on cost ≠ profit % on selling price. Here $7 profit is 25% of cost but only 20% of the $35 price.
+   - আগে ক্রয়মূল্য বের করুন, তারপর নতুন শতকরা হার ক্রয়মূল্যের উপর প্রয়োগ করুন।
+   - নতুন SP = পুরোনো SP × (100 + নতুন লাভ) / (100 + পুরোনো লাভ) = 35 × 115 / 125 = 32.20।
+   - ক্রয়মূল্যের উপর শতকরা লাভ ≠ বিক্রয়মূল্যের উপর শতকরা লাভ। এখানে $7 লাভ ক্রয়মূল্যের ২৫%, কিন্তু $35 দামের মাত্র ২০%।
 
    </blockquote>
    </details>
