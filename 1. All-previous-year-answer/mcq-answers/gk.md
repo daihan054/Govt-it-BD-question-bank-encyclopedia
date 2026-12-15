@@ -6749,29 +6749,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 8 March 2020.** On 8 March 2020 the IEDCR announced the first three confirmed COVID-19 cases in Bangladesh.
+   **সঠিক উত্তর: (গ) ৮ মার্চ ২০২০।** ২০২০ সালের ৮ মার্চ আইইডিসিআর বাংলাদেশে প্রথম তিনজন কোভিড-১৯ রোগী শনাক্তের কথা জানায়।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   IEDCR (Institute of Epidemiology, Disease Control and Research) is the government body that tracks disease outbreaks in Bangladesh. On 8 March 2020 it reported three patients: two men who had recently come back from Italy and one female family member of one of them. The first COVID-19 death in Bangladesh was reported on 18 March 2020. A nationwide "general holiday" (a lockdown-like shutdown) began on 26 March 2020.
+   আইইডিসিআর (রোগতত্ত্ব, রোগনিয়ন্ত্রণ ও গবেষণা প্রতিষ্ঠান) হলো সেই সরকারি সংস্থা, যা বাংলাদেশে রোগের প্রাদুর্ভাব পর্যবেক্ষণ করে। ২০২০ সালের ৮ মার্চ এটি তিনজন রোগীর কথা জানায়: ইতালি থেকে সদ্য ফেরা দুজন পুরুষ এবং তাঁদের একজনের পরিবারের একজন নারী সদস্য। বাংলাদেশে প্রথম কোভিড-১৯ মৃত্যুর খবর আসে ২০২০ সালের ১৮ মার্চ। সারা দেশে ‘সাধারণ ছুটি’ (লকডাউনের মতো বন্ধ) শুরু হয় ২০২০ সালের ২৬ মার্চ থেকে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **20 December 2019:** around the time the virus was first noticed in Wuhan, China, not in Bangladesh.
-   - **18 February 2020:** no case had been found in Bangladesh by then.
-   - **1 April 2020:** by then Bangladesh already had dozens of cases.
+   - **২০ ডিসেম্বর ২০১৯:** চীনের উহানে প্রথম ভাইরাসটি নজরে আসার সময়কার কাছাকাছি, বাংলাদেশে নয়।
+   - **১৮ ফেব্রুয়ারি ২০২০:** তখনো বাংলাদেশে কোনো রোগী শনাক্ত হয়নি।
+   - **১ এপ্রিল ২০২০:** তখন বাংলাদেশে কয়েক ডজন রোগী শনাক্ত হয়ে গেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Event | Date |
+   | ঘটনা | তারিখ |
    |---|---|
-   | First case in the world (Wuhan, China) | December 2019 |
-   | WHO named the disease COVID-19 | 11 February 2020 |
-   | WHO declared a pandemic | 11 March 2020 |
-   | First case in Bangladesh | 8 March 2020 |
-   | First death in Bangladesh | 18 March 2020 |
-   | General holiday began | 26 March 2020 |
-   | Mass vaccination began | 7 February 2021 |
+   | বিশ্বে প্রথম রোগী (উহান, চীন) | ডিসেম্বর ২০১৯ |
+   | ডব্লিউএইচও রোগটির নাম দেয় কোভিড-১৯ | ১১ ফেব্রুয়ারি ২০২০ |
+   | ডব্লিউএইচও মহামারি ঘোষণা করে | ১১ মার্চ ২০২০ |
+   | বাংলাদেশে প্রথম রোগী | ৮ মার্চ ২০২০ |
+   | বাংলাদেশে প্রথম মৃত্যু | ১৮ মার্চ ২০২০ |
+   | সাধারণ ছুটি শুরু | ২৬ মার্চ ২০২০ |
+   | গণটিকাদান শুরু | ৭ ফেব্রুয়ারি ২০২১ |
 
    </blockquote>
    </details>
@@ -6788,29 +6788,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 54th.** The index meant here is the **Financial Secrecy Index (FSI) 2020** of the Tax Justice Network, where Bangladesh ranked **54th out of 133** jurisdictions.
+   **সঠিক উত্তর: (d) ৫৪তম।** এখানে যে সূচকটির কথা বলা হচ্ছে তা হলো ট্যাক্স জাস্টিস নেটওয়ার্কের **ফিন্যান্সিয়াল সিক্রেসি ইনডেক্স (এফএসআই) ২০২০**, যেখানে ১৩৩টি অঞ্চলের মধ্যে বাংলাদেশের অবস্থান ছিল **৫৪তম**।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   There is no well-known "Financial Privacy Index"; the question means the *Financial Secrecy Index*. The FSI is published every two years by the UK-based Tax Justice Network. It ranks countries by how much they help people and companies hide money, for example through secret bank accounts or hidden company ownership. A higher place in the list (closer to 1st) means more secrecy. The score runs from 0 (fully transparent) to 100 (fully secret).
+   ‘ফিন্যান্সিয়াল প্রাইভেসি ইনডেক্স’ নামে সুপরিচিত কোনো সূচক নেই; প্রশ্নে *ফিন্যান্সিয়াল সিক্রেসি ইনডেক্সের* কথাই বোঝানো হয়েছে। এফএসআই প্রকাশ করে যুক্তরাজ্যভিত্তিক ট্যাক্স জাস্টিস নেটওয়ার্ক, প্রতি দুই বছর অন্তর। এটি দেশগুলোকে ক্রমানুসারে সাজায় এই বিবেচনায় যে কোন দেশ ব্যক্তি ও কোম্পানিকে অর্থ লুকাতে কতটা সাহায্য করে, যেমন গোপন ব্যাংক হিসাব বা আড়াল করা কোম্পানির মালিকানার মাধ্যমে। তালিকায় অবস্থান যত উপরে (১-এর কাছাকাছি), গোপনীয়তা তত বেশি। স্কোর ০ (পুরোপুরি স্বচ্ছ) থেকে ১০০ (পুরোপুরি গোপন) পর্যন্ত।
 
-   In FSI 2020, Bangladesh scored 72.73 (high secrecy) and was ranked 54th out of 133. In FSI 2022 it moved up to 52nd out of 141. The given key, 37th, does not match any reported figure.
+   এফএসআই ২০২০-এ বাংলাদেশের স্কোর ছিল ৭২.৭৩ (উচ্চ গোপনীয়তা) আর অবস্থান ১৩৩-এর মধ্যে ৫৪তম। এফএসআই ২০২২-এ তা উঠে আসে ১৪১-এর মধ্যে ৫২তমে। প্রদত্ত উত্তরপত্রের ৩৭তম প্রকাশিত কোনো সংখ্যার সঙ্গেই মেলে না।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **29th, 37th and 43rd:** none of these matches Bangladesh's FSI 2020 rank in the published results.
+   - **২৯তম, ৩৭তম ও ৪৩তম:** প্রকাশিত ফলাফলে এফএসআই ২০২০-এ বাংলাদেশের অবস্থানের সঙ্গে এর কোনোটিই মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Index | Publisher |
+   | সূচক | প্রকাশক |
    |---|---|
-   | Financial Secrecy Index | Tax Justice Network (UK) |
-   | Corruption Perceptions Index | Transparency International (Berlin) |
-   | Basel AML Index | Basel Institute on Governance |
-   | Global Peace Index | Institute for Economics and Peace |
+   | ফিন্যান্সিয়াল সিক্রেসি ইনডেক্স | ট্যাক্স জাস্টিস নেটওয়ার্ক (যুক্তরাজ্য) |
+   | দুর্নীতি ধারণা সূচক | ট্রান্সপারেন্সি ইন্টারন্যাশনাল (বার্লিন) |
+   | বাসেল এএমএল ইনডেক্স | বাসেল ইনস্টিটিউট অন গভর্ন্যান্স |
+   | গ্লোবাল পিস ইনডেক্স | ইনস্টিটিউট ফর ইকোনমিকস অ্যান্ড পিস |
 
-   - FSI 2020: Bangladesh 54th; top of the list: Cayman Islands, USA, Switzerland.
-   - FSI 2022: Bangladesh 52nd.
+   - এফএসআই ২০২০: বাংলাদেশ ৫৪তম; তালিকার শীর্ষে কেইম্যান দ্বীপপুঞ্জ, যুক্তরাষ্ট্র, সুইজারল্যান্ড।
+   - এফএসআই ২০২২: বাংলাদেশ ৫২তম।
 
    </blockquote>
    </details>
@@ -6827,30 +6827,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Rajshahi.** The Ganges enters Bangladesh at Shibganj in Chapai Nawabganj district, in Rajshahi division, and from there it is called the Padma.
+   **সঠিক উত্তর: (b) রাজশাহী।** গঙ্গা বাংলাদেশে প্রবেশ করেছে রাজশাহী বিভাগের চাঁপাইনবাবগঞ্জ জেলার শিবগঞ্জ দিয়ে, আর সেখান থেকেই এর নাম পদ্মা।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The Ganges starts at the Gangotri glacier in the Himalayas and flows through north India. Near Farakka in West Bengal it splits. The main branch flows south-east into Bangladesh through Chapai Nawabganj (Rajshahi division) and is called the **Padma** inside Bangladesh. It flows past Rajshahi city and meets the Jamuna at Goalanda (Rajbari). After that it meets the Meghna at Chandpur and finally falls into the Bay of Bengal.
+   গঙ্গার উৎপত্তি হিমালয়ের গঙ্গোত্রী হিমবাহে, আর এটি উত্তর ভারত হয়ে প্রবাহিত হয়। পশ্চিমবঙ্গের ফারাক্কার কাছে এটি দুই ভাগ হয়। মূল ধারাটি দক্ষিণ-পূর্বে চাঁপাইনবাবগঞ্জ (রাজশাহী বিভাগ) দিয়ে বাংলাদেশে ঢুকেছে এবং বাংলাদেশের ভেতরে এর নাম **পদ্মা**। এটি রাজশাহী শহরের পাশ দিয়ে বয়ে গিয়ে গোয়ালন্দে (রাজবাড়ী) যমুনার সঙ্গে মিলিত হয়েছে। এরপর চাঁদপুরে মেঘনার সঙ্গে মিশে অবশেষে বঙ্গোপসাগরে পড়েছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Sylhet:** the Surma and Kushiyara (from the Barak river) enter there.
-   - **Mymensingh:** the old Brahmaputra flows through it, not the Padma.
-   - **Pabna:** the Padma flows past Pabna, but it does not *enter* Bangladesh there.
+   - **সিলেট:** সেখান দিয়ে ঢুকেছে সুরমা ও কুশিয়ারা (বরাক নদী থেকে)।
+   - **ময়মনসিংহ:** এর ভেতর দিয়ে বয়ে গেছে পুরোনো ব্রহ্মপুত্র, পদ্মা নয়।
+   - **পাবনা:** পদ্মা পাবনার পাশ দিয়ে বয়ে গেছে, তবে সেখান দিয়ে বাংলাদেশে *প্রবেশ* করেনি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | River | Where it enters Bangladesh |
+   | নদী | বাংলাদেশে প্রবেশস্থল |
    |---|---|
-   | Padma (Ganges) | Chapai Nawabganj (Rajshahi division) |
-   | Brahmaputra / Jamuna | Kurigram (Rangpur division) |
-   | Surma and Kushiyara (Barak) | Zakiganj, Sylhet |
-   | Teesta | Nilphamari / Lalmonirhat |
+   | পদ্মা (গঙ্গা) | চাঁপাইনবাবগঞ্জ (রাজশাহী বিভাগ) |
+   | ব্রহ্মপুত্র / যমুনা | কুড়িগ্রাম (রংপুর বিভাগ) |
+   | সুরমা ও কুশিয়ারা (বরাক) | জকিগঞ্জ, সিলেট |
+   | তিস্তা | নীলফামারী / লালমনিরহাট |
 
-   - Padma + Jamuna meet at **Goalanda**, Rajbari.
-   - Padma + Meghna meet at **Chandpur**.
-   - Farakka Barrage on the Ganges is in India (Murshidabad).
+   - পদ্মা ও যমুনা মিলিত হয়েছে **গোয়ালন্দে**, রাজবাড়ী।
+   - পদ্মা ও মেঘনা মিলিত হয়েছে **চাঁদপুরে**।
+   - গঙ্গার ওপর ফারাক্কা বাঁধ ভারতে (মুর্শিদাবাদ)।
 
    </blockquote>
    </details>
@@ -6867,28 +6867,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 34 members.** The Constitution Drafting Committee formed in April 1972 had 34 members, with Dr. Kamal Hossain as its chairman.
+   **সঠিক উত্তর: (d) ৩৪ সদস্য।** ১৯৭২ সালের এপ্রিলে গঠিত সংবিধান প্রণয়ন কমিটির সদস্য ছিলেন ৩৪ জন, যার সভাপতি ছিলেন ড. কামাল হোসেন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   After independence, the Constituent Assembly of Bangladesh met for the first time on 10 April 1972. On 11 April it formed a committee to write the draft of the Constitution. The committee had 34 members. Its chairman was Dr. Kamal Hossain, then Law Minister. **Suranjit Sengupta** was the only opposition member, and **Razia Banu** was the only woman member. The draft was placed in the Assembly on 12 October 1972, adopted on 4 November 1972, and came into force on 16 December 1972.
+   স্বাধীনতার পর বাংলাদেশের গণপরিষদ প্রথম বৈঠকে বসে ১৯৭২ সালের ১০ এপ্রিল। ১১ এপ্রিল সংবিধানের খসড়া রচনার জন্য একটি কমিটি গঠন করা হয়। কমিটির সদস্য ছিলেন ৩৪ জন। এর সভাপতি ছিলেন তৎকালীন আইনমন্ত্রী ড. কামাল হোসেন। **সুরঞ্জিত সেনগুপ্ত** ছিলেন একমাত্র বিরোধী দলীয় সদস্য, আর **রাজিয়া বানু** ছিলেন একমাত্র নারী সদস্য। খসড়াটি গণপরিষদে উত্থাপিত হয় ১৯৭২ সালের ১২ অক্টোবর, গৃহীত হয় ৪ নভেম্বর ১৯৭২ এবং কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২ থেকে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **21, 24 and 31 members:** none matches the official committee size of 34.
+   - **২১, ২৪ ও ৩১ সদস্য:** কমিটির সরকারি আকার ৩৪-এর সঙ্গে এর কোনোটিই মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিস্তারিত |
    |---|---|
-   | Committee formed | 11 April 1972 |
-   | Members | 34 |
-   | Chairman | Dr. Kamal Hossain |
-   | Only woman member | Razia Banu |
-   | Only opposition member | Suranjit Sengupta |
-   | Adopted | 4 November 1972 (now Constitution Day) |
-   | In force | 16 December 1972 |
-   | Handwritten by | A. K. M. Abdur Rouf |
+   | কমিটি গঠন | ১১ এপ্রিল ১৯৭২ |
+   | সদস্য | ৩৪ |
+   | সভাপতি | ড. কামাল হোসেন |
+   | একমাত্র নারী সদস্য | রাজিয়া বানু |
+   | একমাত্র বিরোধী দলীয় সদস্য | সুরঞ্জিত সেনগুপ্ত |
+   | গৃহীত | ৪ নভেম্বর ১৯৭২ (বর্তমানে সংবিধান দিবস) |
+   | কার্যকর | ১৬ ডিসেম্বর ১৯৭২ |
+   | হস্তলিখিত কপি | এ কে এম আবদুর রউফ |
 
    </blockquote>
    </details>
@@ -6905,26 +6905,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as per the book key): (d) AB Bank.** AB Bank launched a Visa dual-currency debit card in 2018, and exam keys credit it as the first. No news report clearly calls it the *first*, so treat this "first" claim with care.
+   **সঠিক উত্তর (বইয়ের উত্তরপত্র অনুযায়ী): (d) এবি ব্যাংক।** এবি ব্যাংক ২০১৮ সালে ভিসা ডুয়াল কারেন্সি ডেবিট কার্ড চালু করে, আর পরীক্ষার উত্তরপত্রে একেই প্রথম বলা হয়। কোনো সংবাদ প্রতিবেদনে একে স্পষ্টভাবে *প্রথম* বলা হয়নি, তাই এই ‘প্রথম’ দাবিটি সতর্কতার সঙ্গে নিতে হবে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *debit card* takes money directly from your bank account when you pay. A *dual-currency debit card* is linked to two accounts at once: a **taka account** for spending inside Bangladesh, and a **US dollar account** (for example the passport's travel quota or a foreign currency account) for spending abroad. One card works at home and in other countries, so travellers do not need to carry cash dollars.
+   *ডেবিট কার্ড* দিয়ে অর্থ পরিশোধ করলে তা সরাসরি আপনার ব্যাংক হিসাব থেকে কাটা যায়। *ডুয়াল কারেন্সি ডেবিট কার্ড* একসঙ্গে দুটি হিসাবের সঙ্গে যুক্ত থাকে: দেশের ভেতরে খরচের জন্য একটি **টাকার হিসাব**, আর বিদেশে খরচের জন্য একটি **মার্কিন ডলারের হিসাব** (যেমন পাসপোর্টের ভ্রমণ কোটা বা বৈদেশিক মুদ্রার হিসাব)। একটি কার্ডই দেশে ও বিদেশে চলে, তাই ভ্রমণকারীদের নগদ ডলার বয়ে বেড়াতে হয় না।
 
-   The Daily Star reported AB Bank's launch of its Visa dual-currency debit card, which is the event the question book has in mind. Other banks also offer dual-currency cards, and press reports do not settle which bank was the very first. None of the other printed banks is clearly named as the first either, so the book key is kept.
+   দ্য ডেইলি স্টারে এবি ব্যাংকের ভিসা ডুয়াল কারেন্সি ডেবিট কার্ড চালুর খবর প্রকাশিত হয়েছিল, আর প্রশ্নব্যাংকে এই ঘটনাটিকেই ধরা হয়েছে। অন্য ব্যাংকগুলোও ডুয়াল কারেন্সি কার্ড দেয়, আর সংবাদ প্রতিবেদনে কোন ব্যাংক সবার আগে দিয়েছে তা নিষ্পত্তি হয়নি। মুদ্রিত অন্য ব্যাংকগুলোর কাউকেও স্পষ্টভাবে প্রথম বলা হয়নি, তাই বইয়ের উত্তরটিই রাখা হলো।
 
-   **Why the other options are wrong (by the key)**
+   **বাকি অপশনগুলো কেন ভুল (উত্তরপত্র অনুযায়ী)**
 
-   - **Mutual Trust Bank, City Bank, Dutch-Bangla Bank:** none of them is credited by the exam key as the first issuer of a dual-currency debit card. (City Bank is best known as the issuer of American Express cards in Bangladesh.)
+   - **মিউচুয়াল ট্রাস্ট ব্যাংক, সিটি ব্যাংক, ডাচ্-বাংলা ব্যাংক:** ডুয়াল কারেন্সি ডেবিট কার্ডের প্রথম ইস্যুকারী হিসেবে পরীক্ষার উত্তরপত্রে এঁদের কারও নাম নেই। (সিটি ব্যাংক সবচেয়ে বেশি পরিচিত বাংলাদেশে আমেরিকান এক্সপ্রেস কার্ডের ইস্যুকারী হিসেবে।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | "First" in Bangladesh card banking | Bank |
+   | বাংলাদেশের কার্ড ব্যাংকিংয়ে ‘প্রথম’ | ব্যাংক |
    |---|---|
-   | Dual-currency debit card (exam key) | AB Bank |
-   | Dual-currency UnionPay card | Eastern Bank (EBL) |
-   | American Express card issuer | City Bank |
-   | Domestic card scheme "Taka Pay" | Bangladesh Bank (2023) |
+   | ডুয়াল কারেন্সি ডেবিট কার্ড (পরীক্ষার উত্তরপত্র) | এবি ব্যাংক |
+   | ডুয়াল কারেন্সি ইউনিয়নপে কার্ড | ইস্টার্ন ব্যাংক (ইবিএল) |
+   | আমেরিকান এক্সপ্রেস কার্ডের ইস্যুকারী | সিটি ব্যাংক |
+   | দেশীয় কার্ড স্কিম ‘টাকা পে’ | বাংলাদেশ ব্যাংক (২০২৩) |
 
    </blockquote>
    </details>
@@ -6941,33 +6941,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 11.** Eleven indigenous ethnic groups live in the Chattogram (Chittagong) Hill Tracts.
+   **সঠিক উত্তর: (c) ১১।** পার্বত্য চট্টগ্রামে ১১টি ক্ষুদ্র নৃগোষ্ঠী বসবাস করে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The Chattogram Hill Tracts (CHT) is the hilly south-eastern region of Bangladesh. It is made of three districts: **Rangamati, Khagrachhari and Bandarban**. Apart from Bengali settlers, eleven small ethnic groups (often called *jumma* people, after *jhum*, their slash-and-burn hill farming) live there:
+   পার্বত্য চট্টগ্রাম বাংলাদেশের দক্ষিণ-পূর্বাঞ্চলের পাহাড়ি এলাকা। এটি গঠিত তিনটি জেলা নিয়ে: **রাঙামাটি, খাগড়াছড়ি ও বান্দরবান**। বাঙালি বসতি স্থাপনকারীদের বাইরে এখানে বাস করে এগারোটি ক্ষুদ্র নৃগোষ্ঠী (প্রায়ই তাদের বলা হয় *জুম্ম* জনগোষ্ঠী, পাহাড়ে তাদের *জুম* চাষের নাম অনুসারে):
 
-   Chakma, Marma, Tripura, Mro (Murong), Tanchangya, Bawm, Pangkhua, Chak, Khyang, Khumi and Lushai.
+   চাকমা, মারমা, ত্রিপুরা, ম্রো (মুরং), তঞ্চঙ্গ্যা, বম, পাংখোয়া, চাক, খ্যাং, খুমি ও লুসাই।
 
-   The **Chakma** are the largest group, followed by the Marma and Tripura.
+   **চাকমা** বৃহত্তম গোষ্ঠী, এরপর মারমা ও ত্রিপুরা।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **7 and 9:** too few; they leave out some of the recognised groups.
-   - **15:** too many for the CHT alone. (Some lists that add Rakhine or Bengalis give 12 or 13, but the standard answer is 11.)
+   - **৭ ও ৯:** কম; এতে স্বীকৃত কয়েকটি গোষ্ঠী বাদ পড়ে।
+   - **১৫:** কেবল পার্বত্য চট্টগ্রামের জন্য বেশি। (কোনো কোনো তালিকায় রাখাইন বা বাঙালিদের যোগ করে ১২ বা ১৩ বলা হয়, তবে প্রচলিত উত্তর ১১।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিস্তারিত |
    |---|---|
-   | Districts of CHT | Rangamati, Khagrachhari, Bandarban |
-   | Number of ethnic groups | 11 |
-   | Largest group | Chakma |
-   | Second largest | Marma |
-   | CHT Peace Accord | 2 December 1997 |
-   | Largest ethnic group in Bangladesh overall | Chakma |
-   | Garo live mainly in | Mymensingh / Netrokona / Tangail (Madhupur) |
-   | Santal live mainly in | Rajshahi and Dinajpur region |
+   | পার্বত্য চট্টগ্রামের জেলা | রাঙামাটি, খাগড়াছড়ি, বান্দরবান |
+   | নৃগোষ্ঠীর সংখ্যা | ১১ |
+   | বৃহত্তম গোষ্ঠী | চাকমা |
+   | দ্বিতীয় বৃহত্তম | মারমা |
+   | পার্বত্য চট্টগ্রাম শান্তি চুক্তি | ২ ডিসেম্বর ১৯৯৭ |
+   | সামগ্রিকভাবে বাংলাদেশের বৃহত্তম নৃগোষ্ঠী | চাকমা |
+   | গারোদের প্রধান আবাস | ময়মনসিংহ / নেত্রকোনা / টাঙ্গাইল (মধুপুর) |
+   | সাঁওতালদের প্রধান আবাস | রাজশাহী ও দিনাজপুর অঞ্চল |
 
    </blockquote>
    </details>
