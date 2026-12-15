@@ -10218,19 +10218,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Economic and Social Council (ECOSOC).** Decisions on whether a country leaves the Least Developed Country (LDC) list are prepared inside ECOSOC, through its expert body called the **Committee for Development Policy (CDP)**.
+   **সঠিক উত্তর: (ঘ) অর্থনৈতিক ও সামাজিক পরিষদ (ইকোসক)।** কোনো দেশ স্বল্পোন্নত দেশের (এলডিসি) তালিকা থেকে বেরোবে কি না, সেই সিদ্ধান্ত প্রস্তুত হয় ইকোসকের ভেতরে, এর বিশেষজ্ঞ সংস্থা **কমিটি ফর ডেভেলপমেন্ট পলিসি (সিডিপি)**-র মাধ্যমে।
 
-   The CDP is a group of independent experts that works under ECOSOC. Every three years it holds a **triennial review** and checks each country against three criteria: **GNI per capita** (average income), the **Human Assets Index** (health and education) and the **Economic and Environmental Vulnerability Index** (how easily shocks can hurt the economy). If a country meets the thresholds in two reviews in a row, the CDP recommends its *graduation* (moving out of the LDC category) to ECOSOC. ECOSOC endorses it, and the General Assembly then formally takes note. Bangladesh met the criteria for the first time in the 2018 review and was recommended for graduation in the 2021 review, with a five-year preparation period.
+   সিডিপি ইকোসকের অধীনে কাজ করা স্বাধীন বিশেষজ্ঞদের একটি দল। প্রতি তিন বছর অন্তর এটি একটি **ত্রিবার্ষিক পর্যালোচনা** করে এবং তিনটি মানদণ্ডে প্রতিটি দেশকে যাচাই করে: **মাথাপিছু জিএনআই** (গড় আয়), **মানবসম্পদ সূচক** (স্বাস্থ্য ও শিক্ষা) এবং **অর্থনৈতিক ও পরিবেশগত ভঙ্গুরতা সূচক** (অর্থনীতি কত সহজে ধাক্কা খায়)। পরপর দুটি পর্যালোচনায় কোনো দেশ নির্ধারিত মান পূরণ করলে সিডিপি ইকোসকের কাছে তার *উত্তরণের* (এলডিসি শ্রেণি থেকে বেরোনোর) সুপারিশ করে। ইকোসক সেটি অনুমোদন করে, আর সাধারণ পরিষদ পরে তা আনুষ্ঠানিকভাবে গ্রহণ করে। বাংলাদেশ প্রথমবার মানদণ্ড পূরণ করে ২০১৮ সালের পর্যালোচনায় এবং ২০২১ সালের পর্যালোচনায় উত্তরণের সুপারিশ পায়, সঙ্গে পাঁচ বছরের প্রস্তুতিকাল।
 
-   **Why the other options are wrong:**
-   - (ক) General Assembly — it only gives the final formal approval at the end; the assessment is not done there.
-   - (খ) Security Council — deals with peace and security, not development status.
-   - (গ) "United Nations" — this is the whole organisation, not a specific organ, so it is not a precise answer.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) সাধারণ পরিষদ — এটি কেবল শেষে আনুষ্ঠানিক অনুমোদন দেয়; মূল্যায়ন সেখানে হয় না।
+   - (খ) নিরাপত্তা পরিষদ — শান্তি ও নিরাপত্তা নিয়ে কাজ করে, উন্নয়ন-মর্যাদা নিয়ে নয়।
+   - (গ) “জাতিসংঘ” — এটি গোটা সংস্থা, কোনো নির্দিষ্ট অঙ্গ নয়, তাই এটি নির্ভুল উত্তর নয়।
 
-   **Remember for the exam:**
-   - LDC criteria: GNI per capita, Human Assets Index (HAI), Economic and Environmental Vulnerability Index (EVI).
-   - Review body: Committee for Development Policy (CDP), under ECOSOC; review every 3 years.
-   - Bangladesh: first met the criteria in 2018; recommended for graduation in 2021.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - এলডিসি মানদণ্ড: মাথাপিছু জিএনআই, মানবসম্পদ সূচক (এইচএআই), অর্থনৈতিক ও পরিবেশগত ভঙ্গুরতা সূচক (ইভিআই)।
+   - পর্যালোচনাকারী সংস্থা: কমিটি ফর ডেভেলপমেন্ট পলিসি (সিডিপি), ইকোসকের অধীনে; পর্যালোচনা প্রতি ৩ বছর অন্তর।
+   - বাংলাদেশ: প্রথম মানদণ্ড পূরণ ২০১৮ সালে; উত্তরণের সুপারিশ ২০২১ সালে।
 
    </blockquote>
    </details>
@@ -10247,24 +10247,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Saint Helena island.** Napoleon Bonaparte died in exile on the island of Saint Helena in the South Atlantic Ocean on **5 May 1821**.
+   **সঠিক উত্তর: (গ) সেন্ট হেলেনা দ্বীপ।** নেপোলিয়ন বোনাপার্ট দক্ষিণ আটলান্টিক মহাসাগরের সেন্ট হেলেনা দ্বীপে নির্বাসনে থাকা অবস্থায় মারা যান **১৮২১ সালের ৫ মে**।
 
-   After his final defeat at the **Battle of Waterloo** (18 June 1815), Napoleon gave up power for the second time. The British sent him to Saint Helena, a tiny, very remote British island far off the coast of Africa, so that he could never escape again. He lived there for about six years and died at the age of 51. In 1840 his body was brought back to Paris and buried with great honour.
+   **ওয়াটারলুর যুদ্ধে** (১৮ জুন ১৮১৫) চূড়ান্ত পরাজয়ের পর নেপোলিয়ন দ্বিতীয়বারের মতো ক্ষমতা ছাড়েন। ব্রিটিশরা তাঁকে পাঠিয়ে দেয় সেন্ট হেলেনায়— আফ্রিকার উপকূল থেকে বহু দূরের অতি দুর্গম ক্ষুদ্র এক ব্রিটিশ দ্বীপে— যাতে তিনি আর কখনো পালাতে না পারেন। সেখানে প্রায় ছয় বছর কাটিয়ে ৫১ বছর বয়সে তিনি মারা যান। ১৮৪০ সালে তাঁর দেহ প্যারিসে ফিরিয়ে এনে বিপুল সম্মানে সমাহিত করা হয়।
 
-   **Why the other options are wrong:**
-   - (ক) Waterloo — the place of his last battle (1815), not his death.
-   - (খ) Versailles — the royal palace near Paris of the French kings; Napoleon did not die there.
-   - (ঘ) Elba — his **first** exile (1814). He escaped from Elba in 1815 and returned to power for the "Hundred Days".
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ওয়াটারলু — তাঁর শেষ যুদ্ধের স্থান (১৮১৫), মৃত্যুর নয়।
+   - (খ) ভার্সাই — প্যারিসের কাছে ফরাসি রাজাদের রাজপ্রাসাদ; নেপোলিয়ন সেখানে মারা যাননি।
+   - (ঘ) এলবা — তাঁর **প্রথম** নির্বাসনস্থল (১৮১৪)। ১৮১৫ সালে এলবা থেকে পালিয়ে তিনি “শত দিনের” জন্য ক্ষমতায় ফেরেন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Year | Event |
+   | সাল | ঘটনা |
    |---|---|
-   | 1804 | Napoleon crowns himself Emperor of the French |
-   | 1814 | First exile, to Elba (Mediterranean) |
-   | 1815 | Escapes, then loses at Waterloo (present-day Belgium) |
-   | 1815–1821 | Second exile, on Saint Helena (South Atlantic) |
-   | 5 May 1821 | Dies on Saint Helena |
+   | ১৮০৪ | নেপোলিয়ন নিজেকে ফরাসিদের সম্রাট হিসেবে অভিষিক্ত করেন |
+   | ১৮১৪ | প্রথম নির্বাসন, এলবায় (ভূমধ্যসাগর) |
+   | ১৮১৫ | পালিয়ে আসেন, এরপর ওয়াটারলুতে (বর্তমান বেলজিয়াম) পরাজিত হন |
+   | ১৮১৫-১৮২১ | দ্বিতীয় নির্বাসন, সেন্ট হেলেনায় (দক্ষিণ আটলান্টিক) |
+   | ৫ মে ১৮২১ | সেন্ট হেলেনায় মৃত্যু |
 
    </blockquote>
    </details>
@@ -10281,19 +10281,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Ireland** — more exactly, **Northern Ireland**. The Good Friday Agreement (also called the Belfast Agreement) was signed on **10 April 1998** to bring peace to Northern Ireland.
+   **সঠিক উত্তর: (গ) আয়ারল্যান্ড** — আরও নির্দিষ্টভাবে বললে, **উত্তর আয়ারল্যান্ড**। উত্তর আয়ারল্যান্ডে শান্তি ফেরাতে গুড ফ্রাইডে চুক্তি (বেলফাস্ট চুক্তি নামেও পরিচিত) স্বাক্ষরিত হয় **১৯৯৮ সালের ১০ এপ্রিল**।
 
-   Northern Ireland is part of the United Kingdom, on the island of Ireland. For about 30 years (late 1960s to 1998) it suffered a violent conflict called **"the Troubles"** between *unionists* (mostly Protestant, who wanted to stay in the UK) and *nationalists* (mostly Catholic, who wanted to join the Republic of Ireland). About 3,600 people were killed. The agreement was signed on Good Friday, a Christian holy day, which gave it its name. It created a power-sharing government in which both communities share power, and it was approved by referendums in both parts of Ireland in May 1998. The British and Irish governments both signed it.
+   উত্তর আয়ারল্যান্ড আয়ারল্যান্ড দ্বীপে অবস্থিত যুক্তরাজ্যের একটি অংশ। প্রায় ৩০ বছর (ষাটের দশকের শেষ থেকে ১৯৯৮ পর্যন্ত) এটি ভুগেছে **“দ্য ট্রাবলস”** নামের সহিংস সংঘাতে, যা চলেছে *ইউনিয়নিস্ট*দের (বেশির ভাগ প্রোটেস্ট্যান্ট, যারা যুক্তরাজ্যে থাকতে চেয়েছিল) ও *ন্যাশনালিস্ট*দের (বেশির ভাগ ক্যাথলিক, যারা আয়ারল্যান্ড প্রজাতন্ত্রে যুক্ত হতে চেয়েছিল) মধ্যে। প্রায় ৩,৬০০ মানুষ নিহত হয়। চুক্তিটি স্বাক্ষরিত হয় খ্রিষ্টানদের পবিত্র দিন গুড ফ্রাইডেতে, সেখান থেকেই নামটি এসেছে। এটি এমন একটি ক্ষমতা-ভাগাভাগির সরকার গড়ে তোলে, যেখানে দুই সম্প্রদায়ই ক্ষমতায় অংশীদার, আর ১৯৯৮ সালের মে মাসে আয়ারল্যান্ডের দুই অংশেই গণভোটে এটি অনুমোদিত হয়। ব্রিটিশ ও আইরিশ— দুই সরকারই এতে স্বাক্ষর করে।
 
-   **Why the other options are wrong:**
-   - (ক) Denmark and (খ) Norway — no such peace conflict; Norway is known for hosting the Oslo Accords (Israel–Palestine, 1993).
-   - (ঘ) North Korea — the Korean War has only an armistice (1953), not a Good Friday Agreement.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ডেনমার্ক ও (খ) নরওয়ে — এমন কোনো শান্তি-সংঘাত নেই; নরওয়ে পরিচিত অসলো চুক্তির (ইসরায়েল-ফিলিস্তিন, ১৯৯৩) আয়োজক হিসেবে।
+   - (ঘ) উত্তর কোরিয়া — কোরীয় যুদ্ধে কেবল একটি যুদ্ধবিরতি (১৯৫৩) আছে, কোনো গুড ফ্রাইডে চুক্তি নয়।
 
-   **Remember for the exam:**
-   - Good Friday / Belfast Agreement: 10 April 1998, Northern Ireland.
-   - Approved by referendums in Ireland and Northern Ireland on 22 May 1998.
-   - Oslo Accords (1993): Israel and the PLO.
-   - Camp David Accords (1978): Egypt and Israel.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গুড ফ্রাইডে / বেলফাস্ট চুক্তি: ১০ এপ্রিল ১৯৯৮, উত্তর আয়ারল্যান্ড।
+   - আয়ারল্যান্ড ও উত্তর আয়ারল্যান্ডে গণভোটে অনুমোদিত ২২ মে ১৯৯৮।
+   - অসলো চুক্তি (১৯৯৩): ইসরায়েল ও পিএলও।
+   - ক্যাম্প ডেভিড চুক্তি (১৯৭৮): মিসর ও ইসরায়েল।
 
    </blockquote>
    </details>
@@ -10310,19 +10310,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Denmark.** Greenland is an **autonomous territory** inside the Kingdom of Denmark.
+   **সঠিক উত্তর: (গ) ডেনমার্ক।** গ্রিনল্যান্ড ডেনমার্ক রাজ্যের ভেতরে একটি **স্বশাসিত ভূখণ্ড**।
 
-   *Autonomous* means it runs most of its own affairs. Greenland has its own parliament and government, which handle things like schools, health and natural resources. Denmark still controls its **foreign affairs and defence**, and the Danish monarch is Greenland's head of state. Greenland got *home rule* in 1979, and on **21 June 2009** a stronger *Self-Government Act* came into force, which also lets Greenlanders choose independence by referendum in the future. Greenland is the **largest island in the world**, and its capital is Nuuk.
+   *স্বশাসিত* মানে নিজের বেশির ভাগ বিষয় নিজেই চালায়। গ্রিনল্যান্ডের নিজস্ব পার্লামেন্ট ও সরকার আছে, যারা বিদ্যালয়, স্বাস্থ্য ও প্রাকৃতিক সম্পদের মতো বিষয় দেখে। **পররাষ্ট্র ও প্রতিরক্ষা** এখনো ডেনমার্কের নিয়ন্ত্রণে, আর ডেনীয় রাজা-রানিই গ্রিনল্যান্ডের রাষ্ট্রপ্রধান। গ্রিনল্যান্ড *হোম রুল* পায় ১৯৭৯ সালে, আর **২০০৯ সালের ২১ জুন** কার্যকর হয় আরও শক্তিশালী *স্বশাসন আইন*, যা ভবিষ্যতে গণভোটের মাধ্যমে গ্রিনল্যান্ডবাসীকে স্বাধীনতা বেছে নেওয়ার সুযোগও দেয়। গ্রিনল্যান্ড **বিশ্বের বৃহত্তম দ্বীপ**, আর এর রাজধানী নুক।
 
-   **Why the other options are wrong:**
-   - (ক) United States — has an air base in Greenland and has shown interest in buying it, but does not govern it.
-   - (খ) United Kingdom — has no control over Greenland.
-   - (ঘ) Finland — has no link to Greenland.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) যুক্তরাষ্ট্র — গ্রিনল্যান্ডে তাদের একটি বিমানঘাঁটি আছে এবং দ্বীপটি কিনতে আগ্রহও দেখিয়েছে, তবে তারা এটি শাসন করে না।
+   - (খ) যুক্তরাজ্য — গ্রিনল্যান্ডের ওপর তাদের কোনো নিয়ন্ত্রণ নেই।
+   - (ঘ) ফিনল্যান্ড — গ্রিনল্যান্ডের সঙ্গে কোনো সম্পর্ক নেই।
 
-   **Remember for the exam:**
-   - Greenland: world's largest island; capital Nuuk; part of the Kingdom of Denmark.
-   - Home rule 1979; self-government 21 June 2009.
-   - The **Faroe Islands** are the other self-governing territory of Denmark.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গ্রিনল্যান্ড: বিশ্বের বৃহত্তম দ্বীপ; রাজধানী নুক; ডেনমার্ক রাজ্যের অংশ।
+   - হোম রুল ১৯৭৯; স্বশাসন ২১ জুন ২০০৯।
+   - **ফ্যারো দ্বীপপুঞ্জ** ডেনমার্কের অপর স্বশাসিত ভূখণ্ড।
 
    </blockquote>
    </details>
@@ -10340,20 +10340,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sierra Leone.** In 2002 the West African country Sierra Leone declared Bangla (Bengali) an **honorary official language**, to thank Bangladeshi UN peacekeepers.
+   **সঠিক উত্তর: (b) সিয়েরা লিওন।** ২০০২ সালে পশ্চিম আফ্রিকার দেশ সিয়েরা লিওন বাংলা ভাষাকে **সম্মানসূচক দাপ্তরিক ভাষা** ঘোষণা করে, বাংলাদেশি জাতিসংঘ শান্তিরক্ষীদের প্রতি কৃতজ্ঞতা জানাতে।
 
-   Sierra Leone suffered a brutal civil war from 1991 to 2002. Bangladesh sent one of the largest troop contingents to the UN mission there (UNAMSIL). Besides keeping the peace, Bangladeshi soldiers built roads and helped local people, and many locals learned some Bangla. In December 2002 President **Ahmad Tejan Kabbah** announced the honour while opening a road built by the Bangladeshi troops. Note that it was a **symbolic** gesture: no law made Bangla a working official language, and **English** remains Sierra Leone's real official language. Exams, however, accept Sierra Leone as the answer.
+   ১৯৯১ থেকে ২০০২ সাল পর্যন্ত সিয়েরা লিওন নির্মম গৃহযুদ্ধে ভুগেছে। সেখানকার জাতিসংঘ মিশনে (ইউএনএএমএসআইএল) বাংলাদেশ পাঠিয়েছিল বৃহত্তম সেনা দলগুলোর একটি। শান্তিরক্ষার পাশাপাশি বাংলাদেশি সেনারা সড়ক নির্মাণ করেন ও স্থানীয়দের সহায়তা দেন, আর বহু স্থানীয় মানুষ কিছু কিছু বাংলা শিখে ফেলেন। ২০০২ সালের ডিসেম্বরে বাংলাদেশি সেনাদের নির্মিত একটি সড়ক উদ্বোধনের সময় প্রেসিডেন্ট **আহমদ তেজান কাব্বাহ** এই সম্মাননার ঘোষণা দেন। লক্ষণীয়, এটি ছিল **প্রতীকী** পদক্ষেপ: কোনো আইন বাংলাকে কার্যকর দাপ্তরিক ভাষা করেনি, আর **ইংরেজিই** সিয়েরা লিওনের প্রকৃত দাপ্তরিক ভাষা। তবে পরীক্ষায় উত্তর হিসেবে সিয়েরা লিওনকেই ধরা হয়।
 
-   **Why the other options are wrong:**
-   - (a) South Africa — has 12 official languages (such as Zulu, Xhosa, Afrikaans, English), not Bangla.
-   - (c) Ghana — official language is English.
-   - (d) Somalia — official languages are Somali and Arabic.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) দক্ষিণ আফ্রিকা — এর দাপ্তরিক ভাষা ১২টি (যেমন জুলু, খোসা, আফ্রিকানস, ইংরেজি), বাংলা নয়।
+   - (c) ঘানা — দাপ্তরিক ভাষা ইংরেজি।
+   - (d) সোমালিয়া — দাপ্তরিক ভাষা সোমালি ও আরবি।
 
-   **Remember for the exam:**
-   - Bangla honoured as an official language in Africa: **Sierra Leone** (2002, honorary).
-   - Reason: thanks to Bangladeshi UN peacekeepers (UNAMSIL mission).
-   - In India, Bangla is an official language of **West Bengal** and **Tripura**.
-   - **21 February** is International Mother Language Day, declared by UNESCO in 1999.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - আফ্রিকায় যেখানে বাংলাকে দাপ্তরিক ভাষার সম্মান দেওয়া হয়: **সিয়েরা লিওন** (২০০২, সম্মানসূচক)।
+   - কারণ: বাংলাদেশি জাতিসংঘ শান্তিরক্ষীদের (ইউএনএএমএসআইএল মিশন) প্রতি কৃতজ্ঞতা।
+   - ভারতে বাংলা **পশ্চিমবঙ্গ** ও **ত্রিপুরার** দাপ্তরিক ভাষা।
+   - **২১ ফেব্রুয়ারি** আন্তর্জাতিক মাতৃভাষা দিবস, যা ইউনেস্কো ঘোষণা করে ১৯৯৯ সালে।
 
    </blockquote>
    </details>
@@ -10365,19 +10365,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 1885.** The Indian National Congress was founded on **28 December 1885** in Bombay (now Mumbai).
+   **সঠিক উত্তর: ১৮৮৫।** ভারতীয় জাতীয় কংগ্রেস প্রতিষ্ঠিত হয় **১৮৮৫ সালের ২৮ ডিসেম্বর**, বোম্বেতে (বর্তমান মুম্বাই)।
 
-   The Congress began as a platform where educated Indians could put their demands to the British rulers. Its first session was held at Gokuldas Tejpal Sanskrit College in Bombay from 28 to 31 December 1885, with **72 delegates**. A retired British civil servant, **Allan Octavian Hume (A. O. Hume)**, played the main role in organising it. The first president was the Bengali barrister **Womesh Chunder Bonnerjee (W. C. Bonnerjee)**. Over time the Congress grew into the main party of the Indian independence movement, led later by leaders such as Gandhi and Nehru.
+   কংগ্রেসের যাত্রা শুরু হয় এমন একটি মঞ্চ হিসেবে, যেখানে শিক্ষিত ভারতীয়রা ব্রিটিশ শাসকদের কাছে নিজেদের দাবি তুলে ধরতে পারতেন। এর প্রথম অধিবেশন হয় বোম্বের গোকুলদাস তেজপাল সংস্কৃত কলেজে, ১৮৮৫ সালের ২৮ থেকে ৩১ ডিসেম্বর, **৭২ জন প্রতিনিধি** নিয়ে। এটি সংগঠিত করায় মুখ্য ভূমিকা রাখেন অবসরপ্রাপ্ত ব্রিটিশ সিভিল সার্ভেন্ট **অ্যালান অক্টাভিয়ান হিউম (এ. ও. হিউম)**। প্রথম সভাপতি ছিলেন বাঙালি ব্যারিস্টার **উমেশচন্দ্র বন্দ্যোপাধ্যায় (ডব্লিউ. সি. বনার্জি)**। কালক্রমে কংগ্রেস ভারতের স্বাধীনতা আন্দোলনের প্রধান দলে পরিণত হয়, যার নেতৃত্বে পরে আসেন গান্ধী ও নেহরুর মতো নেতারা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Point | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Founded | 28 December 1885, Bombay |
-   | Main organiser | A. O. Hume |
-   | First president | W. C. Bonnerjee |
-   | Delegates at first session | 72 |
-   | All-India Muslim League | founded 1906, Dhaka |
+   | প্রতিষ্ঠা | ২৮ ডিসেম্বর ১৮৮৫, বোম্বে |
+   | মূল সংগঠক | এ. ও. হিউম |
+   | প্রথম সভাপতি | ডব্লিউ. সি. বনার্জি |
+   | প্রথম অধিবেশনের প্রতিনিধি | ৭২ |
+   | নিখিল ভারত মুসলিম লীগ | প্রতিষ্ঠা ১৯০৬, ঢাকা |
 
    </blockquote>
    </details>
