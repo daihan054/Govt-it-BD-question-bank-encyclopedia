@@ -11250,18 +11250,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: "BRICS: Challenges of the Time for the Youth".** This was the theme of the 6th BRICS Youth Summit, hosted by Russia, the BRICS chair, at the end of November 2020 (it closed on 1 December), mostly online.
+   **সঠিক উত্তর: “ব্রিকস: চ্যালেঞ্জেস অব দ্য টাইম ফর দ্য ইয়ুথ”।** এটি ছিল ষষ্ঠ ব্রিকস ইয়ুথ সামিটের প্রতিপাদ্য, যার আয়োজক ছিল সে বছরের ব্রিকস চেয়ার রাশিয়া— ২০২০ সালের নভেম্বরের শেষে (১ ডিসেম্বর শেষ হয়), মূলত অনলাইনে।
 
-   *BRICS* is a group of five major emerging economies: Brazil, Russia, India, China and South Africa. Every year the chairing country hosts a Youth Summit where young delegates from the five countries discuss shared issues. At the 2020 summit they talked about volunteering, creative industries, official and public diplomacy, and youth energy cooperation, and the BRICS youth ministers met alongside it.
+   *ব্রিকস* হলো পাঁচটি প্রধান উদীয়মান অর্থনীতির জোট: ব্রাজিল, রাশিয়া, ভারত, চীন ও দক্ষিণ আফ্রিকা। প্রতি বছর চেয়ার-দেশ একটি ইয়ুথ সামিটের আয়োজন করে, যেখানে পাঁচ দেশের তরুণ প্রতিনিধিরা অভিন্ন বিষয়গুলো নিয়ে আলোচনা করেন। ২০২০ সালের সম্মেলনে তাঁরা আলোচনা করেন স্বেচ্ছাসেবা, সৃজনশীল শিল্প, সরকারি ও জনকূটনীতি এবং তরুণদের জ্বালানি সহযোগিতা নিয়ে, আর এর পাশাপাশি ব্রিকসের যুব মন্ত্রীরাও বৈঠকে বসেন।
 
-   The old answer, "BRICS partnership for global stability, shared security and innovative growth", was the theme of the whole **BRICS 2020 year and the 12th BRICS Summit** under Russia. It was not the theme of the Youth Summit. That mix-up is a common trap.
+   পুরোনো উত্তর “ব্রিকস পার্টনারশিপ ফর গ্লোবাল স্ট্যাবিলিটি, শেয়ার্ড সিকিউরিটি অ্যান্ড ইনোভেটিভ গ্রোথ” ছিল রাশিয়ার সভাপতিত্বে **গোটা ব্রিকস ২০২০ বর্ষ ও ১২তম ব্রিকস শীর্ষ সম্মেলনের** প্রতিপাদ্য। এটি ইয়ুথ সামিটের প্রতিপাদ্য ছিল না। এই গুলিয়ে ফেলাটাই একটি প্রচলিত ফাঁদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Event (2020, Russia chair) | Theme |
+   | আয়োজন (২০২০, চেয়ার রাশিয়া) | প্রতিপাদ্য |
    |---|---|
-   | 6th BRICS Youth Summit | BRICS: Challenges of the Time for the Youth |
-   | 12th BRICS Summit / BRICS year 2020 | BRICS Partnership for Global Stability, Shared Security and Innovative Growth |
+   | ষষ্ঠ ব্রিকস ইয়ুথ সামিট | ব্রিকস: চ্যালেঞ্জেস অব দ্য টাইম ফর দ্য ইয়ুথ |
+   | ১২তম ব্রিকস শীর্ষ সম্মেলন / ব্রিকস বর্ষ ২০২০ | ব্রিকস পার্টনারশিপ ফর গ্লোবাল স্ট্যাবিলিটি, শেয়ার্ড সিকিউরিটি অ্যান্ড ইনোভেটিভ গ্রোথ |
 
    </blockquote>
    </details>
@@ -11278,23 +11278,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Physicist (পদার্থবিদ).** Stephen Hawking was an English theoretical physicist and cosmologist.
+   **সঠিক উত্তর: (b) পদার্থবিদ।** স্টিফেন হকিং ছিলেন ইংরেজ তাত্ত্বিক পদার্থবিদ ও মহাজাগতিকবিদ।
 
-   A *theoretical physicist* uses mathematics to explain how nature works, and a *cosmologist* studies the origin and structure of the universe. Hawking (1942–2018) is best known for showing that black holes should give off radiation, now called **Hawking radiation**. He also wrote the bestselling popular science book *A Brief History of Time*. He held the Lucasian Professorship of Mathematics at Cambridge from 1979 to 2009 — the post once held by Isaac Newton. He lived most of his life with motor neurone disease, which slowly paralysed him.
+   *তাত্ত্বিক পদার্থবিদ* গণিত ব্যবহার করে ব্যাখ্যা করেন প্রকৃতি কীভাবে কাজ করে, আর *মহাজাগতিকবিদ* গবেষণা করেন মহাবিশ্বের উৎপত্তি ও গঠন নিয়ে। হকিং (১৯৪২-২০১৮) সবচেয়ে বেশি পরিচিত এটি দেখানোর জন্য যে, কৃষ্ণগহ্বর থেকেও বিকিরণ নির্গত হওয়ার কথা— যাকে এখন বলা হয় **হকিং বিকিরণ**। তিনি জনপ্রিয় বিজ্ঞানের সর্বাধিক বিক্রীত বই *আ ব্রিফ হিস্ট্রি অব টাইম*-ও লিখেছেন। ১৯৭৯ থেকে ২০০৯ সাল পর্যন্ত তিনি কেমব্রিজে গণিতের লুকাসিয়ান অধ্যাপক পদে ছিলেন— যে পদে একসময় ছিলেন আইজ্যাক নিউটন। জীবনের বেশির ভাগ সময় তিনি মোটর নিউরন রোগে ভুগেছেন, যা ধীরে ধীরে তাঁকে পঙ্গু করে দেয়।
 
-   - **(a) Philosopher (দার্শনিক)** — he wrote about big questions, but his field was physics.
-   - **(c) Poet (কবি)** — no.
-   - **(d) Chemist (রসায়নবিদ)** — no.
+   - **(a) দার্শনিক** — তিনি বড় বড় প্রশ্ন নিয়ে লিখেছেন, তবে তাঁর ক্ষেত্র ছিল পদার্থবিজ্ঞান।
+   - **(c) কবি** — না।
+   - **(d) রসায়নবিদ** — না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Field | theoretical physics, cosmology |
-   | Famous book | *A Brief History of Time* |
-   | Famous idea | Hawking radiation from black holes |
-   | Post | Lucasian Professor of Mathematics, Cambridge (1979–2009) |
-   | Life | 1942–2018 |
+   | ক্ষেত্র | তাত্ত্বিক পদার্থবিজ্ঞান, মহাজাগতিকবিদ্যা |
+   | বিখ্যাত বই | *আ ব্রিফ হিস্ট্রি অব টাইম* |
+   | বিখ্যাত ধারণা | কৃষ্ণগহ্বর থেকে হকিং বিকিরণ |
+   | পদ | লুকাসিয়ান প্রফেসর অব ম্যাথমেটিকস, কেমব্রিজ (১৯৭৯-২০০৯) |
+   | জীবনকাল | ১৯৪২-২০১৮ |
 
    </blockquote>
    </details>
@@ -11311,19 +11311,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Uyghur (উইঘুর).** The Uyghurs are the main Muslim community of China's Xinjiang region.
+   **সঠিক উত্তর: (b) উইঘুর।** উইঘুররা চীনের শিনজিয়াং অঞ্চলের প্রধান মুসলিম জনগোষ্ঠী।
 
-   The Uyghurs are a Turkic people, which means their language belongs to the Turkic language family (it is close to Uzbek). Most of them are Sunni Muslims. Their home region's official name is the **Xinjiang Uyghur Autonomous Region**, named after them, and they make up about half of its population. The Uyghurs have often been in international news over China's policies in Xinjiang.
+   উইঘুররা তুর্কি জনগোষ্ঠীভুক্ত, অর্থাৎ তাঁদের ভাষা তুর্কি ভাষাপরিবারের (এটি উজবেকের কাছাকাছি)। তাঁদের বেশির ভাগই সুন্নি মুসলিম। তাঁদের অঞ্চলের সরকারি নাম **শিনজিয়াং উইঘুর স্বায়ত্তশাসিত অঞ্চল**, যা তাঁদের নামেই রাখা, আর অঞ্চলটির জনসংখ্যার প্রায় অর্ধেকই তাঁরা। শিনজিয়াংয়ে চীনের নীতি নিয়ে উইঘুররা প্রায়ই আন্তর্জাতিক সংবাদে এসেছেন।
 
-   - **(a) Turkmen (তুর্কমেন)** — a Turkic people who mainly live in Turkmenistan.
-   - **(c) Kazakh (কাজখ)** — a Muslim group present in Xinjiang (Ili Kazakh Autonomous Prefecture), but much smaller than the Uyghurs.
-   - **(d) Tajik (তাজিক)** — mainly in Tajikistan; only a small group lives in Xinjiang.
+   - **(a) তুর্কমেন** — তুর্কি জনগোষ্ঠী, যাঁরা মূলত তুর্কমেনিস্তানে বাস করেন।
+   - **(c) কাজাখ** — শিনজিয়াংয়ে থাকা একটি মুসলিম গোষ্ঠী (ইলি কাজাখ স্বায়ত্তশাসিত প্রিফেকচার), তবে উইঘুরদের তুলনায় অনেক ছোট।
+   - **(d) তাজিক** — মূলত তাজিকিস্তানে; শিনজিয়াংয়ে কেবল ছোট একটি গোষ্ঠী বাস করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Xinjiang's full name: Xinjiang Uyghur Autonomous Region.
-   - Uyghurs: Turkic language, mostly Sunni Islam.
-   - Other Muslim minorities in China include the Hui, Kazakhs and Kyrgyz.
+   - শিনজিয়াংয়ের পূর্ণ নাম: শিনজিয়াং উইঘুর স্বায়ত্তশাসিত অঞ্চল।
+   - উইঘুর: তুর্কি ভাষা, বেশির ভাগই সুন্নি ইসলাম।
+   - চীনের অন্যান্য মুসলিম সংখ্যালঘুর মধ্যে আছে হুই, কাজাখ ও কিরগিজ।
 
    </blockquote>
    </details>
@@ -11340,23 +11340,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) IFC.** The International Finance Corporation is the World Bank Group member that invests in and advises **private-sector** businesses in developing countries.
+   **সঠিক উত্তর: (c) আইএফসি।** ইন্টারন্যাশনাল ফাইন্যান্স করপোরেশন হলো বিশ্বব্যাংক গ্রুপের সেই সদস্য, যা উন্নয়নশীল দেশের **বেসরকারি খাতের** ব্যবসায় বিনিয়োগ ও পরামর্শ দেয়।
 
-   The World Bank Group is made up of five institutions, each with its own job. Most of them deal with governments, but IFC deals with private companies. It lends money, buys shares and gives advice to private firms, without needing a government guarantee. Its goals are to grow the private sector, create jobs and attract private investment. IFC was founded in 1956 and is based in Washington, D.C.
+   বিশ্বব্যাংক গ্রুপ গঠিত পাঁচটি প্রতিষ্ঠান নিয়ে, প্রতিটিরই নিজস্ব কাজ। এদের বেশির ভাগই কাজ করে সরকারের সঙ্গে, কিন্তু আইএফসি কাজ করে বেসরকারি কোম্পানির সঙ্গে। এটি বেসরকারি প্রতিষ্ঠানকে ঋণ দেয়, শেয়ার কেনে ও পরামর্শ দেয়, সরকারি গ্যারান্টির প্রয়োজন ছাড়াই। এর লক্ষ্য বেসরকারি খাতের বিকাশ, কর্মসংস্থান সৃষ্টি ও বেসরকারি বিনিয়োগ আকর্ষণ। আইএফসি প্রতিষ্ঠিত হয় ১৯৫৬ সালে, আর এর ঘাঁটি ওয়াশিংটন, ডি.সি.।
 
-   - **(a) IBRD** — lends to governments of middle-income countries.
-   - **(b) MIGA** — gives political-risk insurance (guarantees) to investors; it does not lend.
-   - **(d) ICSID** — settles investment disputes between investors and states.
+   - **(a) আইবিআরডি** — মধ্যম আয়ের দেশগুলোর সরকারকে ঋণ দেয়।
+   - **(b) মিগা** — বিনিয়োগকারীদের রাজনৈতিক-ঝুঁকির বিমা (গ্যারান্টি) দেয়; ঋণ দেয় না।
+   - **(d) আইসিএসআইডি** — বিনিয়োগকারী ও রাষ্ট্রের মধ্যকার বিনিয়োগ-বিরোধ নিষ্পত্তি করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | World Bank Group member | Main job |
+   | বিশ্বব্যাংক গ্রুপের সদস্য | প্রধান কাজ |
    |---|---|
-   | IBRD | loans to governments |
-   | IDA | soft loans and grants to the poorest countries |
-   | IFC | private-sector investment and advice |
-   | MIGA | political-risk guarantees |
-   | ICSID | investment dispute settlement |
+   | আইবিআরডি | সরকারকে ঋণ |
+   | আইডিএ | দরিদ্রতম দেশগুলোকে সহজ শর্তে ঋণ ও অনুদান |
+   | আইএফসি | বেসরকারি খাতে বিনিয়োগ ও পরামর্শ |
+   | মিগা | রাজনৈতিক-ঝুঁকির গ্যারান্টি |
+   | আইসিএসআইডি | বিনিয়োগ-বিরোধ নিষ্পত্তি |
 
    </blockquote>
    </details>
@@ -11373,17 +11373,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) France (ফ্রান্স).** Feudalism first took shape in the Frankish kingdom — the land that became France — in the 9th century.
+   **সঠিক উত্তর: (c) ফ্রান্স।** সামন্তবাদ প্রথম রূপ নেয় ফ্রাঙ্ক রাজ্যে— যে ভূখণ্ড পরে ফ্রান্স হয়— নবম শতকে।
 
-   *Feudalism* was a social system of medieval Europe. A king or lord gave land, called a *fief* (Latin *feudum*), to a vassal. In return the vassal promised loyalty and military service. Peasants worked the land and were tied to the lord. The system grew when the Carolingian (Frankish) Empire broke up in the 9th century. Central power became weak, and local lords who held land and armed men took control. Historians also speak of a "feudal revolution" in 11th-century France. The word itself is linked to the French *féodalité*. Bangladeshi exam guides give France as the answer.
+   *সামন্তবাদ* ছিল মধ্যযুগীয় ইউরোপের একটি সামাজিক ব্যবস্থা। রাজা বা প্রভু তাঁর অনুগতকে (ভ্যাসাল) জমি দিতেন, যাকে বলা হতো *ফিফ* (ল্যাটিন *ফিউডাম*)। বিনিময়ে ভ্যাসাল আনুগত্য ও সামরিক সেবার প্রতিশ্রুতি দিতেন। কৃষকেরা জমি চাষ করতেন এবং প্রভুর সঙ্গে বাঁধা থাকতেন। নবম শতকে ক্যারোলিঞ্জিয়ান (ফ্রাঙ্ক) সাম্রাজ্য ভেঙে পড়লে ব্যবস্থাটি গড়ে ওঠে। কেন্দ্রীয় ক্ষমতা দুর্বল হয়ে পড়ে, আর জমি ও সশস্ত্র লোকজনের মালিক স্থানীয় প্রভুরা নিয়ন্ত্রণ নিয়ে নেন। ঐতিহাসিকেরা একাদশ শতকের ফ্রান্সে একটি “সামন্ত বিপ্লবের” কথাও বলেন। শব্দটি নিজেই যুক্ত ফরাসি *ফেওদালিতে*-র সঙ্গে। বাংলাদেশি পরীক্ষার গাইডগুলোতে উত্তর হিসেবে ফ্রান্সই দেওয়া হয়।
 
-   - **(a) Italy** and **(b) England** — feudalism reached them later and in different forms (England's came mainly after the Norman Conquest of 1066).
-   - **(d) Russia** — had serfdom much later, not the first feudal system.
+   - **(a) ইতালি** ও **(b) ইংল্যান্ড** — সামন্তবাদ এদের কাছে পৌঁছায় পরে এবং ভিন্ন রূপে (ইংল্যান্ডে মূলত ১০৬৬ সালের নরম্যান বিজয়ের পর)।
+   - **(d) রাশিয়া** — সেখানে ভূমিদাসপ্রথা আসে অনেক পরে, এটি প্রথম সামন্ত ব্যবস্থা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Feudalism began in the Frankish lands (France), 9th century.
-   - Key terms: *fief* = land grant; *vassal* = person who holds land from a lord; *serf* = peasant tied to the land.
+   - সামন্তবাদের সূচনা ফ্রাঙ্ক ভূখণ্ডে (ফ্রান্স), নবম শতকে।
+   - মূল পরিভাষা: *ফিফ* = জমির দান; *ভ্যাসাল* = প্রভুর কাছ থেকে জমি নেওয়া ব্যক্তি; *সার্ফ* = জমির সঙ্গে বাঁধা কৃষক।
 
    </blockquote>
    </details>
@@ -11400,22 +11400,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Rio de Janeiro, Brazil (ব্রাজিলের রিওডিজেনিরোতে).** The Earth Summit was held in Rio de Janeiro from 3 to 14 June 1992.
+   **সঠিক উত্তর: (b) ব্রাজিলের রিওডিজেনিরোতে।** ধরিত্রী সম্মেলন অনুষ্ঠিত হয় রিও ডি জেনিরোতে, ১৯৯২ সালের ৩ থেকে ১৪ জুন।
 
-   Its official name is the *United Nations Conference on Environment and Development* (UNCED). World leaders met there to discuss how to protect the environment while still allowing development. It produced several key agreements: the UN Framework Convention on Climate Change (UNFCCC), the Convention on Biological Diversity (CBD), Agenda 21 (an action plan for sustainable development) and the Rio Declaration.
+   এর আনুষ্ঠানিক নাম *পরিবেশ ও উন্নয়নবিষয়ক জাতিসংঘ সম্মেলন* (ইউএনসিইডি)। বিশ্বনেতারা সেখানে আলোচনা করেন, উন্নয়ন চালু রেখেও কীভাবে পরিবেশ রক্ষা করা যায়। এটি থেকে বেরিয়ে আসে কয়েকটি গুরুত্বপূর্ণ চুক্তি: জাতিসংঘ জলবায়ু পরিবর্তন কাঠামো সনদ (ইউএনএফসিসিসি), জীববৈচিত্র্য সনদ (সিবিডি), এজেন্ডা ২১ (টেকসই উন্নয়নের কর্মপরিকল্পনা) এবং রিও ঘোষণাপত্র।
 
-   - **(a) Johannesburg, South Africa** — hosted the 2002 follow-up summit called "Rio+10", not the original Earth Summit.
-   - **(c) Rome, Italy** and **(d) Washington DC, USA** — did not host it.
+   - **(a) দক্ষিণ আফ্রিকার জোহানেসবার্গ** — ২০০২ সালের অনুবর্তী সম্মেলন “রিও+১০”-এর আয়োজক, মূল ধরিত্রী সম্মেলনের নয়।
+   - **(c) ইতালির রোম** ও **(d) যুক্তরাষ্ট্রের ওয়াশিংটন ডিসি** — আয়োজক ছিল না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Summit | Place | Year |
+   | সম্মেলন | স্থান | সাল |
    |---|---|---|
-   | Earth Summit (UNCED) | Rio de Janeiro | 1992 |
-   | Rio+10 (World Summit on Sustainable Development) | Johannesburg | 2002 |
-   | Rio+20 (UN Conference on Sustainable Development) | Rio de Janeiro | 2012 |
+   | ধরিত্রী সম্মেলন (ইউএনসিইডি) | রিও ডি জেনিরো | ১৯৯২ |
+   | রিও+১০ (টেকসই উন্নয়নবিষয়ক বিশ্ব সম্মেলন) | জোহানেসবার্গ | ২০০২ |
+   | রিও+২০ (টেকসই উন্নয়নবিষয়ক জাতিসংঘ সম্মেলন) | রিও ডি জেনিরো | ২০১২ |
 
-   - Outputs of 1992: UNFCCC, CBD, Agenda 21, Rio Declaration.
+   - ১৯৯২ সালের ফসল: ইউএনএফসিসিসি, সিবিডি, এজেন্ডা ২১, রিও ঘোষণাপত্র।
 
    </blockquote>
    </details>
