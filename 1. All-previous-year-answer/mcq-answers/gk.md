@@ -5440,20 +5440,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 35.** The Agartala Conspiracy Case named 35 accused, with Sheikh Mujibur Rahman as accused number one.
+   **সঠিক উত্তর: (b) ৩৫।** আগরতলা ষড়যন্ত্র মামলায় আসামি ছিলেন ৩৫ জন, যেখানে শেখ মুজিবুর রহমান ছিলেন এক নম্বর আসামি।
 
-   In 1968, the Pakistan government of Ayub Khan claimed that Sheikh Mujib and others had plotted with India, at Agartala in Tripura, to make East Pakistan separate by armed revolt. The official case name was "State vs. Sheikh Mujibur Rahman and others". The trial took place at a special tribunal inside Dhaka Cantonment. Most Bengalis saw the case as an attempt to crush the Six-Point movement. One accused, Sergeant Zahurul Haq, was shot dead in custody on 15 February 1969, which made the protests stronger. Under the pressure of the 1969 Mass Uprising, the government withdrew the case on 22 February 1969 and freed all 35 accused.
+   ১৯৬৮ সালে আইয়ুব খানের পাকিস্তান সরকার দাবি করে, শেখ মুজিব ও অন্যরা ত্রিপুরার আগরতলায় ভারতের সঙ্গে ষড়যন্ত্র করে সশস্ত্র বিদ্রোহের মাধ্যমে পূর্ব পাকিস্তানকে আলাদা করার পরিকল্পনা করেছেন। মামলার সরকারি নাম ছিল ‘রাষ্ট্র বনাম শেখ মুজিবুর রহমান ও অন্যান্য’। ঢাকা সেনানিবাসের ভেতরে বিশেষ ট্রাইব্যুনালে বিচার চলে। বেশির ভাগ বাঙালি এই মামলাকে ছয় দফা আন্দোলন দমনের চেষ্টা হিসেবেই দেখেছেন। আসামিদের একজন, সার্জেন্ট জহুরুল হক, ১৯৬৯ সালের ১৫ ফেব্রুয়ারি হেফাজতে গুলিতে নিহত হন, যা প্রতিবাদকে আরও তীব্র করে তোলে। ১৯৬৯ সালের গণঅভ্যুত্থানের চাপে সরকার ২২ ফেব্রুয়ারি মামলাটি প্রত্যাহার করে এবং ৩৫ জন আসামিকেই মুক্তি দেয়।
 
-   **Why the other options are wrong**
-   - (a) 34 — this counts only the co-accused ("Mujib and 34 others"), not the total.
-   - (c) 36 and (d) 32 — not the number in the charge sheet.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ৩৪ — এটি কেবল সহ-আসামিদের সংখ্যা (‘মুজিব ও অন্যান্য ৩৪ জন’), মোট সংখ্যা নয়।
+   - (c) ৩৬ ও (d) ৩২ — অভিযোগপত্রে উল্লিখিত সংখ্যা নয়।
 
-   **Remember for the exam**
-   - Case filed: 1968; accused: 35; accused number one: Sheikh Mujibur Rahman.
-   - Trial venue: Dhaka Cantonment.
-   - Sergeant Zahurul Haq killed in custody: 15 February 1969.
-   - Case withdrawn, Mujib released: 22 February 1969.
-   - Next day, 23 February 1969: Sheikh Mujib was given the title "Bangabandhu".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মামলা দায়ের: ১৯৬৮; আসামি: ৩৫ জন; এক নম্বর আসামি: শেখ মুজিবুর রহমান।
+   - বিচারের স্থান: ঢাকা সেনানিবাস।
+   - সার্জেন্ট জহুরুল হক হেফাজতে নিহত: ১৫ ফেব্রুয়ারি ১৯৬৯।
+   - মামলা প্রত্যাহার ও মুজিবের মুক্তি: ২২ ফেব্রুয়ারি ১৯৬৯।
+   - পরদিন, ২৩ ফেব্রুয়ারি ১৯৬৯: শেখ মুজিবকে ‘বঙ্গবন্ধু’ উপাধি দেওয়া হয়।
 
    </blockquote>
    </details>
@@ -5470,26 +5470,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Jatiya Sangsad (National Parliament).** Article 65 of the constitution vests the legislative powers of the Republic in Parliament, known as the House of the Nation (Jatiya Sangsad).
+   **সঠিক উত্তর: (d) জাতীয় সংসদ।** সংবিধানের ৬৫ অনুচ্ছেদ প্রজাতন্ত্রের আইন প্রণয়নের ক্ষমতা অর্পণ করেছে সংসদের ওপর, যা পরিচিত ‘হাউস অব দ্য নেশন’ তথা জাতীয় সংসদ নামে।
 
-   *Legislative power* is the power to make, change and repeal laws. In Bangladesh this power belongs to the Jatiya Sangsad, a *unicameral* parliament, meaning it has only one house. A *bill* (a draft law) becomes law only after Parliament passes it and the President gives assent. Parliament may let other bodies make rules or regulations under an Act, but this is delegated power that comes from Parliament.
+   *আইন প্রণয়নের ক্ষমতা* মানে আইন তৈরি, পরিবর্তন ও বাতিল করার ক্ষমতা। বাংলাদেশে এই ক্ষমতা জাতীয় সংসদের, যা একটি *এককক্ষবিশিষ্ট* সংসদ, অর্থাৎ এর কক্ষ একটিই। *বিল* (আইনের খসড়া) আইনে পরিণত হয় কেবল সংসদে পাস হওয়ার এবং রাষ্ট্রপতির সম্মতির পর। সংসদ কোনো আইনের অধীনে অন্য সংস্থাকে বিধি বা প্রবিধান তৈরির ক্ষমতা দিতে পারে, তবে সেটি সংসদ থেকেই পাওয়া অর্পিত ক্ষমতা।
 
-   **Why the other options are wrong**
-   - (a) Ministry of Law — it prepares and drafts bills for the government, but it cannot pass them.
-   - (b) President — the President signs (assents to) bills and can issue *ordinances* (temporary laws) only when Parliament is dissolved or not in session (Article 93); the main lawmaking power is not his.
-   - (c) Speaker — the Speaker chairs the sittings of Parliament; the House as a whole makes the law.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) আইন মন্ত্রণালয় — সরকারের জন্য বিল প্রস্তুত ও খসড়া তৈরি করে, কিন্তু পাস করতে পারে না।
+   - (b) রাষ্ট্রপতি — রাষ্ট্রপতি বিলে সম্মতি দেন এবং সংসদ ভেঙে গেলে বা অধিবেশন না থাকলে *অধ্যাদেশ* (সাময়িক আইন) জারি করতে পারেন (৯৩ অনুচ্ছেদ); মূল আইন প্রণয়নের ক্ষমতা তাঁর নয়।
+   - (c) স্পিকার — স্পিকার সংসদের বৈঠকে সভাপতিত্ব করেন; আইন তৈরি করে সংসদ সামগ্রিকভাবে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Article | Subject |
+   | অনুচ্ছেদ | বিষয় |
    |---|---|
-   | 65 | Parliament holds legislative power; 300 directly elected seats |
-   | 80 | How a bill becomes law (President's assent) |
-   | 93 | President's power to make ordinances |
-   | 74 | Speaker and Deputy Speaker |
+   | ৬৫ | আইন প্রণয়নের ক্ষমতা সংসদের; ৩০০টি সরাসরি নির্বাচিত আসন |
+   | ৮০ | বিল কীভাবে আইনে পরিণত হয় (রাষ্ট্রপতির সম্মতি) |
+   | ৯৩ | রাষ্ট্রপতির অধ্যাদেশ জারির ক্ষমতা |
+   | ৭৪ | স্পিকার ও ডেপুটি স্পিকার |
 
-   - Total seats: 300 general + 50 reserved for women = 350.
-   - Parliament is unicameral (one house).
+   - মোট আসন: ৩০০টি সাধারণ + ৫০টি নারীদের সংরক্ষিত = ৩৫০।
+   - সংসদ এককক্ষবিশিষ্ট (একটিই কক্ষ)।
 
    </blockquote>
    </details>
@@ -5506,20 +5506,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 1997.** The Chittagong Hill Tracts Peace Accord was signed on 2 December 1997.
+   **সঠিক উত্তর: (b) ১৯৯৭।** পার্বত্য চট্টগ্রাম শান্তি চুক্তি স্বাক্ষরিত হয় ১৯৯৭ সালের ২ ডিসেম্বর।
 
-   The Chittagong Hill Tracts (CHT) are three hill districts in the south-east: Rangamati, Khagrachari and Bandarban. For about two decades an armed group called the Shanti Bahini fought for the rights of the hill peoples. The accord was signed in Dhaka between the government's National Committee on the CHT, led by Chief Whip Abul Hasnat Abdullah, and the Parbatya Chattagram Jana Samhati Samiti (PCJSS), led by Jyotirindra Bodhipriya Larma (Santu Larma). It was signed without any foreign mediator. Under the accord a CHT Regional Council was set up, and the Shanti Bahini laid down arms in February 1998.
+   পার্বত্য চট্টগ্রাম দক্ষিণ-পূর্বাঞ্চলের তিনটি পার্বত্য জেলা: রাঙামাটি, খাগড়াছড়ি ও বান্দরবান। প্রায় দুই দশক ধরে শান্তি বাহিনী নামের একটি সশস্ত্র গোষ্ঠী পাহাড়ি জনগোষ্ঠীর অধিকারের দাবিতে লড়াই করে। চুক্তিটি ঢাকায় স্বাক্ষরিত হয় চিফ হুইপ আবুল হাসানাত আবদুল্লাহর নেতৃত্বাধীন সরকারের পার্বত্য চট্টগ্রাম বিষয়ক জাতীয় কমিটি এবং জ্যোতিরিন্দ্র বোধিপ্রিয় লারমার (সন্তু লারমা) নেতৃত্বাধীন পার্বত্য চট্টগ্রাম জনসংহতি সমিতির (পিসিজেএসএস) মধ্যে। কোনো বিদেশি মধ্যস্থতাকারী ছাড়াই এটি স্বাক্ষরিত হয়। চুক্তির অধীনে গঠিত হয় পার্বত্য চট্টগ্রাম আঞ্চলিক পরিষদ, আর শান্তি বাহিনী ১৯৯৮ সালের ফেব্রুয়ারিতে অস্ত্র সমর্পণ করে।
 
-   **Why the other options are wrong**
-   - (a) 1996 — the year the Awami League government that signed the accord came to power.
-   - (c) 1999 and (d) 2001 — after the accord was signed.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১৯৯৬ — চুক্তি স্বাক্ষরকারী আওয়ামী লীগ সরকার ক্ষমতায় আসার বছর।
+   - (c) ১৯৯৯ ও (d) ২০০১ — চুক্তি স্বাক্ষরের পরের সময়।
 
-   **Remember for the exam**
-   - Date signed: 2 December 1997.
-   - Signatories: Abul Hasnat Abdullah (government) and Santu Larma (PCJSS).
-   - Shanti Bahini laid down arms: February 1998, at Khagrachari.
-   - Prime Minister Sheikh Hasina received the UNESCO Félix Houphouët-Boigny Peace Prize for this accord.
-   - Ministry of CHT Affairs was created after the accord.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - স্বাক্ষরের তারিখ: ২ ডিসেম্বর ১৯৯৭।
+   - স্বাক্ষরকারী: আবুল হাসানাত আবদুল্লাহ (সরকার) ও সন্তু লারমা (পিসিজেএসএস)।
+   - শান্তি বাহিনীর অস্ত্র সমর্পণ: ফেব্রুয়ারি ১৯৯৮, খাগড়াছড়িতে।
+   - এই চুক্তির জন্য প্রধানমন্ত্রী শেখ হাসিনা ইউনেস্কোর ফেলিক্স হুফুয়ে-বোয়ানি শান্তি পুরস্কার পান।
+   - চুক্তির পর পার্বত্য চট্টগ্রাম বিষয়ক মন্ত্রণালয় গঠিত হয়।
 
    </blockquote>
    </details>
@@ -5536,20 +5536,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Murshid Quli Khan.** Murshid Quli Khan is regarded as the first independent Nawab of Bengal, because he ruled Bengal in practice free from the Mughal emperor's control.
+   **সঠিক উত্তর: (b) মুর্শিদকুলি খান।** মুর্শিদকুলি খানকেই বাংলার প্রথম স্বাধীন নবাব ধরা হয়, কারণ তিনি বাস্তবে মুঘল সম্রাটের নিয়ন্ত্রণমুক্তভাবে বাংলা শাসন করেছেন।
 
-   A *Nawab* was a provincial ruler in the late Mughal period. Murshid Quli Khan first came to Bengal as *Diwan* (revenue officer) under Emperor Aurangzeb. In 1717 he was made *Subahdar* (governor). As Mughal power weakened, he ruled on his own and passed on power within his family, so the Nawabi rule of Bengal begins with him. He still issued coins in the emperor's name and sent revenue to Delhi, but in practice he governed independently. He moved the capital from Dhaka to a town he renamed Murshidabad after himself.
+   *নবাব* বলতে মুঘল আমলের শেষ দিকের প্রাদেশিক শাসককে বোঝানো হতো। মুর্শিদকুলি খান বাংলায় প্রথমে আসেন সম্রাট আওরঙ্গজেবের অধীনে *দেওয়ান* (রাজস্ব কর্মকর্তা) হিসেবে। ১৭১৭ সালে তিনি *সুবাহদার* (গভর্নর) নিযুক্ত হন। মুঘল শক্তি দুর্বল হয়ে পড়ায় তিনি নিজের মতো করে শাসন করেন এবং ক্ষমতা পরিবারের মধ্যেই হস্তান্তর করেন, তাই বাংলার নবাবি শাসনের শুরু তাঁকে দিয়েই। তিনি তখনো সম্রাটের নামে মুদ্রা জারি করতেন এবং দিল্লিতে রাজস্ব পাঠাতেন, তবে বাস্তবে শাসন করতেন স্বাধীনভাবে। তিনি রাজধানী ঢাকা থেকে সরিয়ে নিয়ে যান এমন একটি শহরে, যার নাম নিজের নামে রাখেন মুর্শিদাবাদ।
 
-   **Why the other options are wrong**
-   - (a) Nawab Sirajuddaula — the *last* independent Nawab of Bengal; he lost the Battle of Plassey in 1757.
-   - (c) Ilyas Shah — the first independent *Sultan* who united all of Bengal (14th century), not a Nawab.
-   - (d) Alauddin Hussain Shah — a famous independent Sultan of Bengal (Hussain Shahi dynasty), not a Nawab.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) নবাব সিরাজউদ্দৌলা — বাংলার *শেষ* স্বাধীন নবাব; ১৭৫৭ সালে পলাশীর যুদ্ধে তিনি পরাজিত হন।
+   - (c) ইলিয়াস শাহ — সমগ্র বাংলাকে একত্র করা প্রথম স্বাধীন *সুলতান* (চতুর্দশ শতক), নবাব নন।
+   - (d) আলাউদ্দিন হোসেন শাহ — বাংলার একজন বিখ্যাত স্বাধীন সুলতান (হোসেন শাহি বংশ), নবাব নন।
 
-   **Remember for the exam**
-   - First independent Nawab: Murshid Quli Khan; capital moved from Dhaka to Murshidabad (1717).
-   - Last independent Nawab: Sirajuddaula; Battle of Plassey, 23 June 1757.
-   - Nawab line: Murshid Quli Khan → Shujauddin → Sarfaraz Khan → Alivardi Khan → Sirajuddaula.
-   - First Sultan to unite all Bengal: Shamsuddin Ilyas Shah ("Shah-i-Bangalah").
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রথম স্বাধীন নবাব: মুর্শিদকুলি খান; রাজধানী ঢাকা থেকে মুর্শিদাবাদে স্থানান্তর (১৭১৭)।
+   - শেষ স্বাধীন নবাব: সিরাজউদ্দৌলা; পলাশীর যুদ্ধ, ২৩ জুন ১৭৫৭।
+   - নবাবদের ধারা: মুর্শিদকুলি খান → সুজাউদ্দিন → সরফরাজ খান → আলীবর্দী খান → সিরাজউদ্দৌলা।
+   - সমগ্র বাংলা একত্রকারী প্রথম সুলতান: শামসুদ্দিন ইলিয়াস শাহ (‘শাহ-ই-বাঙ্গালাহ’)।
 
    </blockquote>
    </details>
@@ -5566,29 +5566,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 17.** Article 17 of the Constitution of Bangladesh directs the State to build a uniform, mass-oriented, universal system of education and to give free and compulsory education to all children up to a level set by law.
+   **সঠিক উত্তর: (b) ১৭।** বাংলাদেশের সংবিধানের ১৭ অনুচ্ছেদে রাষ্ট্রকে নির্দেশ দেওয়া হয়েছে একই পদ্ধতির, গণমুখী ও সর্বজনীন শিক্ষাব্যবস্থা গড়ে তুলতে এবং আইনের দ্বারা নির্ধারিত স্তর পর্যন্ত সব শিশুকে অবৈতনিক ও বাধ্যতামূলক শিক্ষা দিতে।
 
-   Article 17 is in Part II of the constitution, the *Fundamental Principles of State Policy*. These are goals the State must follow when making laws and policies, but a citizen cannot go to court to enforce them. Strictly speaking, education is therefore a "fundamental principle", not a "fundamental right" (fundamental rights are in Part III and can be enforced in court). The question uses the word "right" loosely, but Article 17 is the article that deals with education for all.
+   ১৭ অনুচ্ছেদ আছে সংবিধানের দ্বিতীয় ভাগে, *রাষ্ট্র পরিচালনার মূলনীতি*-তে। আইন ও নীতি প্রণয়নের সময় রাষ্ট্রকে এই লক্ষ্যগুলো অনুসরণ করতে হয়, তবে নাগরিক আদালতে গিয়ে এগুলো বলবৎ করাতে পারেন না। কঠোরভাবে বললে তাই শিক্ষা একটি ‘মূলনীতি’, ‘মৌলিক অধিকার’ নয় (মৌলিক অধিকার আছে তৃতীয় ভাগে এবং তা আদালতে বলবৎযোগ্য)। প্রশ্নে ‘অধিকার’ শব্দটি শিথিলভাবে ব্যবহৃত হয়েছে, তবে শিক্ষা সংক্রান্ত অনুচ্ছেদটি ১৭-ই।
 
-   **Why the other options are wrong**
-   - (a) 13 — principles of ownership (state, cooperative and private).
-   - (c) 21 — duties of citizens and of public servants.
-   - (d) 27 — equality before law; all citizens are equal before law.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১৩ — মালিকানার নীতি (রাষ্ট্রীয়, সমবায় ও ব্যক্তিগত)।
+   - (c) ২১ — নাগরিক ও সরকারি কর্মচারীদের কর্তব্য।
+   - (d) ২৭ — আইনের দৃষ্টিতে সমতা; সব নাগরিক আইনের দৃষ্টিতে সমান।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Article | Subject |
+   | অনুচ্ছেদ | বিষয় |
    |---|---|
-   | 15 | Basic necessities (food, clothing, shelter, education, medical care) |
-   | 17 | Free and compulsory education |
-   | 18 | Public health and morality |
-   | 22 | Separation of judiciary |
-   | 27 | Equality before law |
-   | 32 | Right to life and personal liberty |
-   | 39 | Freedom of thought, conscience and speech |
+   | ১৫ | মৌলিক প্রয়োজন (অন্ন, বস্ত্র, আশ্রয়, শিক্ষা, চিকিৎসা) |
+   | ১৭ | অবৈতনিক ও বাধ্যতামূলক শিক্ষা |
+   | ১৮ | জনস্বাস্থ্য ও নৈতিকতা |
+   | ২২ | বিচার বিভাগের পৃথকীকরণ |
+   | ২৭ | আইনের দৃষ্টিতে সমতা |
+   | ৩২ | জীবন ও ব্যক্তিস্বাধীনতার অধিকার |
+   | ৩৯ | চিন্তা, বিবেক ও বাক্‌স্বাধীনতা |
 
-   - Part II (Articles 8–25): Fundamental Principles — not enforceable in court.
-   - Part III (Articles 26–47A): Fundamental Rights — enforceable in court.
+   - দ্বিতীয় ভাগ (৮–২৫ অনুচ্ছেদ): মূলনীতি — আদালতে বলবৎযোগ্য নয়।
+   - তৃতীয় ভাগ (২৬–৪৭ক অনুচ্ছেদ): মৌলিক অধিকার — আদালতে বলবৎযোগ্য।
 
    </blockquote>
    </details>
@@ -5605,24 +5605,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Dhaka.** The Binat Bibi (Bakht Binat's) Mosque stands at Narinda in Old Dhaka and is the oldest surviving mosque in Dhaka city.
+   **সঠিক উত্তর: (c) ঢাকা।** বিনত বিবির (বখত বিনতের) মসজিদ পুরান ঢাকার নারিন্দায় অবস্থিত এবং এটিই ঢাকা শহরের টিকে থাকা প্রাচীনতম মসজিদ।
 
-   The mosque was built during the Bengal Sultanate, the period when independent Muslim sultans ruled Bengal before the Mughals. According to its Arabic inscription, it was built by a lady named Bakht Binat, daughter of Marhamat, in the reign of Sultan Nasiruddin Mahmud Shah. Banglapedia reads the inscription date as 861 AH, which is 1456–57 CE; some sources, such as Wikipedia, give 1454. Either way, it is the earliest Muslim building still standing in Dhaka. It is a small single-domed brick mosque, though it was later enlarged.
+   মসজিদটি নির্মিত হয়েছে বাংলার সুলতানি আমলে, অর্থাৎ মুঘলদের আগে যখন স্বাধীন মুসলিম সুলতানরা বাংলা শাসন করতেন। এর আরবি শিলালিপি অনুযায়ী, সুলতান নাসিরউদ্দিন মাহমুদ শাহের শাসনামলে মারহামতের কন্যা বখত বিনত নামের এক নারী এটি নির্মাণ করেন। বাংলাপিডিয়া শিলালিপির তারিখ পড়েছে ৮৬১ হিজরি, অর্থাৎ ১৪৫৬–৫৭ খ্রিষ্টাব্দ; উইকিপিডিয়ার মতো কিছু উৎসে ১৪৫৪ সাল উল্লেখ আছে। যেভাবেই হোক, এটিই ঢাকায় এখনো টিকে থাকা প্রাচীনতম মুসলিম স্থাপনা। এটি ছোট আকারের একগম্বুজবিশিষ্ট ইটের মসজিদ, যদিও পরে একে বড় করা হয়েছে।
 
-   **Why the other options are wrong**
-   - (a) Rajshahi — known for the Bagha Mosque, not Binat Bibi's.
-   - (b) Cumilla — not the location; Cumilla is known for Buddhist sites at Mainamati.
-   - (d) Bandarban — a hill district; no Sultanate-era mosque of this name.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) রাজশাহী — পরিচিত বাঘা মসজিদের জন্য, বিনত বিবির মসজিদের জন্য নয়।
+   - (b) কুমিল্লা — এটি অবস্থান নয়; কুমিল্লা পরিচিত ময়নামতির বৌদ্ধ নিদর্শনের জন্য।
+   - (d) বান্দরবান — একটি পার্বত্য জেলা; এই নামে সুলতানি আমলের কোনো মসজিদ নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Mosque | Location | Key fact |
+   | মসজিদ | অবস্থান | গুরুত্বপূর্ণ তথ্য |
    |---|---|---|
-   | Binat Bibi Mosque | Narinda, Dhaka | Oldest surviving mosque in Dhaka (mid-15th century) |
-   | Shat Gombuj (Sixty Dome) Mosque | Bagerhat | Khan Jahan Ali; UNESCO World Heritage Site |
-   | Bagha Mosque | Rajshahi | Sultanate period, 16th century |
-   | Star Mosque (Tara Masjid) | Armanitola, Dhaka | Decorated with star motifs |
-   | Baitul Mukarram | Dhaka | National mosque |
+   | বিনত বিবির মসজিদ | নারিন্দা, ঢাকা | ঢাকার টিকে থাকা প্রাচীনতম মসজিদ (পঞ্চদশ শতকের মাঝামাঝি) |
+   | ষাট গম্বুজ মসজিদ | বাগেরহাট | খান জাহান আলী; ইউনেস্কো বিশ্বঐতিহ্য |
+   | বাঘা মসজিদ | রাজশাহী | সুলতানি আমল, ষোড়শ শতক |
+   | তারা মসজিদ | আরমানিটোলা, ঢাকা | তারার নকশায় সজ্জিত |
+   | বায়তুল মোকাররম | ঢাকা | জাতীয় মসজিদ |
 
    </blockquote>
    </details>
