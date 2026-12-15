@@ -3708,17 +3708,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: The Naf River.** The Naf River separates Bangladesh from Myanmar in the far south-east, beside Teknaf in Cox's Bazar district.
+   **সঠিক উত্তর: নাফ নদী।** দক্ষিণ-পূর্ব প্রান্তে কক্সবাজার জেলার টেকনাফের পাশে নাফ নদীই বাংলাদেশকে মিয়ানমার থেকে আলাদা করেছে।
 
-   The Naf is an estuary-like river that flows into the Bay of Bengal. An *estuary* is the wide mouth of a river where fresh water meets sea water. On the west bank lies Teknaf (Bangladesh), and on the east bank lies Maungdaw in Rakhine (Arakan) State, Myanmar. Teknaf upazila even takes its name from the Naf. Many Rohingya refugees crossed this river in 2017.
+   নাফ মোহনাসদৃশ একটি নদী, যা গিয়ে পড়েছে বঙ্গোপসাগরে। *মোহনা* হলো নদীর সেই চওড়া মুখ, যেখানে মিঠা পানি সমুদ্রের পানির সঙ্গে মেশে। পশ্চিম তীরে টেকনাফ (বাংলাদেশ), আর পূর্ব তীরে মিয়ানমারের রাখাইন (আরাকান) রাজ্যের মংডু। টেকনাফ উপজেলার নামটিও এসেছে নাফ থেকেই। ২০১৭ সালে বহু রোহিঙ্গা শরণার্থী এই নদী পেরিয়ে এসেছেন।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - Bangladesh–Myanmar border: about 271 km long; districts on the border: Cox's Bazar, Bandarban and Rangamati.
-   - The Naf river forms part of this border.
-   - Bangladesh shares borders with only two countries: India (about 4,156 km) and Myanmar.
-   - The Bangladesh–Myanmar sea boundary was settled by ITLOS in 2012.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলাদেশ–মিয়ানমার সীমান্ত: প্রায় ২৭১ কিলোমিটার দীর্ঘ; সীমান্তবর্তী জেলা: কক্সবাজার, বান্দরবান ও রাঙামাটি।
+   - নাফ নদী এই সীমান্তের একটি অংশ গড়ে তুলেছে।
+   - বাংলাদেশের সীমান্ত আছে মাত্র দুটি দেশের সঙ্গে: ভারত (প্রায় ৪,১৫৬ কিলোমিটার) ও মিয়ানমার।
+   - বাংলাদেশ–মিয়ানমার সমুদ্রসীমা নিষ্পত্তি হয় ২০১২ সালে ইটলসের রায়ে।
 
    </blockquote>
    </details>
@@ -3729,26 +3729,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 2006.** The remains of Bir Sreshtho Flight Lieutenant Matiur Rahman were brought back from Karachi, Pakistan, on 24 June 2006 and reburied at the Martyred Intellectuals Graveyard in Mirpur, Dhaka, with full state honours.
+   **সঠিক উত্তর: ২০০৬।** বীরশ্রেষ্ঠ ফ্লাইট লেফটেন্যান্ট মতিউর রহমানের দেহাবশেষ পাকিস্তানের করাচি থেকে ফিরিয়ে আনা হয় ২০০৬ সালের ২৪ জুন, আর পূর্ণ রাষ্ট্রীয় মর্যাদায় তাঁকে পুনরায় সমাহিত করা হয় ঢাকার মিরপুরের শহীদ বুদ্ধিজীবী কবরস্থানে।
 
-   *Bir Sreshtho* is the highest gallantry award of Bangladesh. On 20 August 1971, Matiur Rahman tried to fly a T-33 trainer jet from Karachi to India to join the Liberation War. The plane crashed near Thatta, and he died. Pakistan buried him in a Karachi air base graveyard. After a long request from Bangladesh, his remains were returned in 2006. The burial in Mirpur took place on 25 June 2006, so some books give that date; the year is the same.
+   *বীরশ্রেষ্ঠ* বাংলাদেশের সর্বোচ্চ বীরত্বসূচক খেতাব। ১৯৭১ সালের ২০ আগস্ট মতিউর রহমান মুক্তিযুদ্ধে যোগ দিতে করাচি থেকে একটি টি-৩৩ প্রশিক্ষণ জেট নিয়ে ভারতের দিকে উড়াল দেওয়ার চেষ্টা করেন। থাট্টার কাছে বিমানটি বিধ্বস্ত হলে তিনি শহীদ হন। পাকিস্তান তাঁকে করাচির একটি বিমানঘাঁটির কবরস্থানে সমাহিত করেছিল। বাংলাদেশের দীর্ঘ অনুরোধের পর ২০০৬ সালে তাঁর দেহাবশেষ ফেরত আনা হয়। মিরপুরে সমাধিস্থ করা হয় ২০০৬ সালের ২৫ জুন, তাই কোনো কোনো বইয়ে সেই তারিখটি লেখা থাকে; সাল একই।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Bir Sreshtho | Force |
+   | বীরশ্রেষ্ঠ | বাহিনী |
    |---|---|
-   | Matiur Rahman | Air Force |
-   | Mohiuddin Jahangir | Army |
-   | Mostafa Kamal | Army |
-   | Munshi Abdur Rouf | Army |
-   | Hamidur Rahman | Army |
-   | Mohammad Ruhul Amin | Navy |
-   | Nur Mohammad Sheikh | EPR |
+   | মতিউর রহমান | বিমানবাহিনী |
+   | মহিউদ্দিন জাহাঙ্গীর | সেনাবাহিনী |
+   | মোস্তফা কামাল | সেনাবাহিনী |
+   | মুন্সী আব্দুর রউফ | সেনাবাহিনী |
+   | হামিদুর রহমান | সেনাবাহিনী |
+   | মোহাম্মদ রুহুল আমিন | নৌবাহিনী |
+   | নূর মোহাম্মদ শেখ | ইপিআর |
 
-   - Hamidur Rahman's remains were brought back from India in 2007.
-   - Seven people received Bir Sreshtho.
+   - হামিদুর রহমানের দেহাবশেষ ভারত থেকে ফিরিয়ে আনা হয় ২০০৭ সালে।
+   - বীরশ্রেষ্ঠ খেতাব পেয়েছেন সাতজন।
 
    </blockquote>
    </details>
@@ -3759,22 +3759,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Iraq.** Iraq became the first Arab country to recognise Bangladesh, on 8 July 1972.
+   **সঠিক উত্তর: ইরাক।** ১৯৭২ সালের ৮ জুলাই ইরাক প্রথম আরব দেশ হিসেবে বাংলাদেশকে স্বীকৃতি দেয়।
 
-   *Recognition* means one country officially accepts another as an independent state. Most Arab countries were close to Pakistan in 1971 and held back recognition. Iraq broke this pattern in July 1972, and the announcement came through the official Iraqi news agency. Other Arab states followed later; Saudi Arabia recognised Bangladesh only on 16 August 1975.
+   *স্বীকৃতি* মানে একটি দেশ আরেকটি দেশকে আনুষ্ঠানিকভাবে স্বাধীন রাষ্ট্র হিসেবে মেনে নেওয়া। ১৯৭১ সালে বেশির ভাগ আরব দেশ পাকিস্তানের ঘনিষ্ঠ ছিল এবং স্বীকৃতি দিতে বিরত থাকে। ১৯৭২ সালের জুলাইয়ে ইরাক সেই ধারা ভাঙে, আর ঘোষণাটি আসে ইরাকের সরকারি সংবাদ সংস্থার মাধ্যমে। অন্য আরব দেশগুলো স্বীকৃতি দেয় পরে; সৌদি আরব বাংলাদেশকে স্বীকৃতি দেয় ১৯৭৫ সালের ১৬ আগস্ট।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | First to recognise Bangladesh | Country | Date |
+   | বাংলাদেশকে প্রথম স্বীকৃতি | দেশ | তারিখ |
    |---|---|---|
-   | First country overall | Bhutan | 6 December 1971 |
-   | First Arab country | Iraq | 8 July 1972 |
-   | First Muslim country | Senegal (some books: Malaysia) | 1972 |
-   | First European country | East Germany (GDR) | 11 January 1972 |
-   | First Western power | United Kingdom | 4 February 1972 |
-   | First South-East Asian country | Burma (Myanmar) | 13 January 1972 |
+   | সামগ্রিকভাবে প্রথম দেশ | ভুটান | ৬ ডিসেম্বর ১৯৭১ |
+   | প্রথম আরব দেশ | ইরাক | ৮ জুলাই ১৯৭২ |
+   | প্রথম মুসলিম দেশ | সেনেগাল (কোনো কোনো বইয়ে: মালয়েশিয়া) | ১৯৭২ |
+   | প্রথম ইউরোপীয় দেশ | পূর্ব জার্মানি (জিডিআর) | ১১ জানুয়ারি ১৯৭২ |
+   | প্রথম পশ্চিমা শক্তি | যুক্তরাজ্য | ৪ ফেব্রুয়ারি ১৯৭২ |
+   | প্রথম দক্ষিণ-পূর্ব এশীয় দেশ | বার্মা (মিয়ানমার) | ১৩ জানুয়ারি ১৯৭২ |
 
    </blockquote>
    </details>
@@ -3785,17 +3785,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 6.94%.** The final estimate of the Bangladesh Bureau of Statistics (BBS) puts GDP growth in FY 2020-21 at 6.94%.
+   **সঠিক উত্তর: ৬.৯৪%।** বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) চূড়ান্ত হিসাব অনুযায়ী ২০২০-২১ অর্থবছরে জিডিপি প্রবৃদ্ধি ছিল ৬.৯৪ শতাংশ।
 
-   *GDP (Gross Domestic Product)* is the total value of all goods and services produced inside a country in one year. *GDP growth rate* is how much bigger the GDP is compared with the year before, in percent. In Bangladesh, "2021" GDP growth usually means fiscal year 2020-21 (July 2020 to June 2021). The BBS first gave a provisional figure of about 5.47%, then raised it to the final 6.94% in February 2022, mainly because industry grew faster (10.29%) than first estimated.
+   *জিডিপি (গ্রস ডমেস্টিক প্রোডাক্ট)* হলো এক বছরে কোনো দেশের ভেতরে উৎপাদিত সব পণ্য ও সেবার মোট মূল্য। *জিডিপি প্রবৃদ্ধির হার* বোঝায়, আগের বছরের তুলনায় জিডিপি শতকরা কত বেড়েছে। বাংলাদেশে ‘২০২১ সালের’ জিডিপি প্রবৃদ্ধি বলতে সাধারণত ২০২০-২১ অর্থবছর (জুলাই ২০২০ থেকে জুন ২০২১) বোঝায়। বিবিএস প্রথমে প্রাক্কলিত হিসাবে প্রায় ৫.৪৭ শতাংশ জানায়, পরে ২০২২ সালের ফেব্রুয়ারিতে তা বাড়িয়ে চূড়ান্ত ৬.৯৪ শতাংশ করে, যার মূল কারণ শিল্প খাতের প্রবৃদ্ধি প্রথম হিসাবের চেয়ে বেশি (১০.২৯ শতাংশ) হওয়া।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - FY 2019-20: 3.45% (COVID year); FY 2020-21: 6.94%; FY 2021-22: 7.10%.
-   - Per capita income FY 2020-21: US$ 2,591; GDP size about US$ 416 billion.
-   - GDP base year was changed from 2005-06 to **2015-16** in 2021.
-   - Provisional estimates come first; final estimates are published about a year later, so figures change.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ২০১৯-২০ অর্থবছর: ৩.৪৫% (কোভিডের বছর); ২০২০-২১: ৬.৯৪%; ২০২১-২২: ৭.১০%।
+   - ২০২০-২১ অর্থবছরে মাথাপিছু আয়: ২,৫৯১ মার্কিন ডলার; জিডিপির আকার প্রায় ৪১৬ বিলিয়ন ডলার।
+   - ২০২১ সালে জিডিপির ভিত্তিবছর ২০০৫-০৬ থেকে বদলে করা হয় **২০১৫-১৬**।
+   - প্রথমে আসে প্রাক্কলিত হিসাব; চূড়ান্ত হিসাব প্রকাশিত হয় প্রায় এক বছর পরে, তাই সংখ্যা বদলায়।
 
    </blockquote>
    </details>
@@ -3806,22 +3806,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Independence Award (Swadhinata Puroskar).** It is the highest civilian (non-military) state award of Bangladesh.
+   **সঠিক উত্তর: স্বাধীনতা পুরস্কার।** এটি বাংলাদেশের সর্বোচ্চ বেসামরিক (অসামরিক) রাষ্ট্রীয় পুরস্কার।
 
-   A *civilian award* is an honour given for service to the nation in fields like the Liberation War, science, literature, education, sports and public service, not for bravery in battle. The Independence Award (also called *Swadhinata Padak* or Independence Day Award) was introduced in 1977 and is given every year around 26 March, Independence Day. The second-highest civilian award is the *Ekushey Padak*, given around 21 February.
+   *বেসামরিক পুরস্কার* হলো মুক্তিযুদ্ধ, বিজ্ঞান, সাহিত্য, শিক্ষা, ক্রীড়া ও জনসেবার মতো ক্ষেত্রে জাতির প্রতি অবদানের স্বীকৃতি, যুদ্ধক্ষেত্রের বীরত্বের জন্য নয়। স্বাধীনতা পুরস্কার (স্বাধীনতা পদক বা স্বাধীনতা দিবস পুরস্কার নামেও পরিচিত) চালু হয় ১৯৭৭ সালে এবং প্রতি বছর স্বাধীনতা দিবস ২৬ মার্চের আশপাশে দেওয়া হয়। দ্বিতীয় সর্বোচ্চ বেসামরিক পুরস্কার *একুশে পদক*, যা দেওয়া হয় ২১ ফেব্রুয়ারির আশপাশে।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Award | Type | Rank |
+   | পুরস্কার | ধরন | অবস্থান |
    |---|---|---|
-   | Independence Award (Swadhinata Puroskar) | Civilian | Highest |
-   | Ekushey Padak | Civilian | Second highest (from 1976) |
-   | Bir Sreshtho | Military gallantry | Highest |
-   | Bangla Academy Literary Award | Literature | Top literary award |
+   | স্বাধীনতা পুরস্কার | বেসামরিক | সর্বোচ্চ |
+   | একুশে পদক | বেসামরিক | দ্বিতীয় সর্বোচ্চ (১৯৭৬ থেকে) |
+   | বীরশ্রেষ্ঠ | সামরিক বীরত্ব | সর্বোচ্চ |
+   | বাংলা একাডেমি সাহিত্য পুরস্কার | সাহিত্য | শীর্ষ সাহিত্য পুরস্কার |
 
-   - The Independence Award is given by the Cabinet Division; Ekushey Padak by the Ministry of Cultural Affairs.
+   - স্বাধীনতা পুরস্কার দেয় মন্ত্রিপরিষদ বিভাগ; একুশে পদক দেয় সংস্কৃতি বিষয়ক মন্ত্রণালয়।
 
    </blockquote>
    </details>
@@ -3833,17 +3833,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: BRAC Onnesha.** BRAC Onnesha was the first nanosatellite of Bangladesh, sent to space in June 2017.
+   **সঠিক উত্তর: ব্র্যাক অন্বেষা।** ব্র্যাক অন্বেষা ছিল বাংলাদেশের প্রথম ন্যানো স্যাটেলাইট, যা মহাকাশে পাঠানো হয় ২০১৭ সালের জুনে।
 
-   A *nanosatellite* is a very small satellite that weighs about 1–10 kg. BRAC Onnesha was a 1U *CubeSat*, a cube about 10 cm on each side weighing about 1 kg. Three BRAC University students built it in Japan under the BIRDS project of the Kyushu Institute of Technology. It was carried to the International Space Station (ISS) by SpaceX's Falcon 9 rocket on 3 June 2017 (4 June Bangladesh time), and it was released into orbit from the Japanese *Kibo* module on 7 July 2017. It orbited at about 400 km and took pictures of the Earth. It came down (decayed) in May 2019.
+   *ন্যানো স্যাটেলাইট* হলো খুব ছোট আকারের কৃত্রিম উপগ্রহ, যার ওজন প্রায় ১–১০ কেজি। ব্র্যাক অন্বেষা ছিল ১ইউ আকারের *কিউবস্যাট*, অর্থাৎ প্রতি বাহু প্রায় ১০ সেন্টিমিটারের একটি ঘনক, ওজন প্রায় ১ কেজি। ব্র্যাক বিশ্ববিদ্যালয়ের তিনজন শিক্ষার্থী এটি তৈরি করেন জাপানে, কিউশু ইনস্টিটিউট অব টেকনোলজির বার্ডস প্রকল্পের অধীনে। ২০১৭ সালের ৩ জুন (বাংলাদেশ সময় ৪ জুন) স্পেসএক্সের ফ্যালকন ৯ রকেট একে আন্তর্জাতিক মহাকাশ স্টেশনে (আইএসএস) পৌঁছে দেয়, আর ৭ জুলাই ২০১৭ তারিখে জাপানি *কিবো* মডিউল থেকে একে কক্ষপথে অবমুক্ত করা হয়। এটি প্রায় ৪০০ কিলোমিটার উচ্চতায় ঘুরত এবং পৃথিবীর ছবি তুলত। ২০১৯ সালের মে মাসে এটি কক্ষপথ থেকে নেমে আসে।
 
-   The entry has no printed options, so only the answer itself is checked here.
+   এই এন্ট্রিতে কোনো মুদ্রিত অপশন নেই, তাই এখানে কেবল উত্তরটিই যাচাই করা হয়েছে।
 
-   **Remember for the exam**
-   - First nanosatellite: BRAC Onnesha (2017).
-   - First communication satellite: Bangabandhu Satellite-1 (launched 12 May 2018, Bangladesh time).
-   - Bangladesh became the 57th country to own a satellite with Bangabandhu-1.
-   - BRAC Onnesha's builders: Abdulla Hil Kafi, Maisun Ibn Monowar and Raihana Shams Islam Antara.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রথম ন্যানো স্যাটেলাইট: ব্র্যাক অন্বেষা (২০১৭)।
+   - প্রথম যোগাযোগ উপগ্রহ: বঙ্গবন্ধু স্যাটেলাইট-১ (উৎক্ষেপণ ১২ মে ২০১৮, বাংলাদেশ সময়)।
+   - বঙ্গবন্ধু-১-এর মাধ্যমে বাংলাদেশ বিশ্বের ৫৭তম স্যাটেলাইটের মালিক দেশ হয়।
+   - ব্র্যাক অন্বেষার নির্মাতা: আবদুল্লা হিল কাফি, মাইসুন ইবনে মনোয়ার ও রায়হানা শামস ইসলাম অন্তরা।
 
    </blockquote>
    </details>
