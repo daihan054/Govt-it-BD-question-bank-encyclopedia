@@ -17367,17 +17367,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: a public limited company.** EGCB (Electricity Generation Company of Bangladesh) is owned by the state through BPDB, but its legal form is a public limited company registered under the Companies Act.
+   **উত্তর: একটি পাবলিক লিমিটেড কোম্পানি।** ইজিসিবির (ইলেকট্রিসিটি জেনারেশন কোম্পানি অব বাংলাদেশ) মালিকানা রাষ্ট্রের, বিপিডিবির মাধ্যমে; তবে এর আইনি রূপ হলো কোম্পানি আইনের অধীনে নিবন্ধিত পাবলিক লিমিটেড কোম্পানি।
 
-   A *public limited company* has shares and a board of directors and is run like a business. Bangladesh turned many power-sector units into such companies (EGCB, PGCB, DESCO, NESCO and others) so that they could work with more freedom and accountability than a government department. EGCB produces electricity at its gas-fired plants in Haripur and Siddhirganj (Narayanganj), about 950 MW in total.
+   *পাবলিক লিমিটেড কোম্পানির* শেয়ার ও পরিচালনা পর্ষদ থাকে এবং এটি ব্যবসায়িক ধাঁচে পরিচালিত হয়। বাংলাদেশ বিদ্যুৎ খাতের অনেক প্রতিষ্ঠানকে (ইজিসিবি, পিজিসিবি, ডেসকো, নেসকো প্রভৃতি) এ ধরনের কোম্পানিতে রূপান্তর করেছে, যাতে সরকারি দপ্তরের চেয়ে বেশি স্বাধীনতা ও জবাবদিহি নিয়ে এরা কাজ করতে পারে। ইজিসিবি নারায়ণগঞ্জের হরিপুর ও সিদ্ধিরগঞ্জে তার গ্যাসভিত্তিক কেন্দ্রগুলোয় বিদ্যুৎ উৎপাদন করে, যার মোট সক্ষমতা প্রায় ৯৫০ মেগাওয়াট।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Body | Legal form |
+   | প্রতিষ্ঠান | আইনি রূপ |
    |---|---|
-   | BPDB, BREB | Statutory bodies created by ordinance |
-   | EGCB, PGCB, DESCO, NESCO | Public limited companies |
-   | Palli Bidyut Samity | Rural electric cooperative under BREB |
+   | বিপিডিবি, বিআরইবি | অধ্যাদেশ দিয়ে গঠিত সংবিধিবদ্ধ সংস্থা |
+   | ইজিসিবি, পিজিসিবি, ডেসকো, নেসকো | পাবলিক লিমিটেড কোম্পানি |
+   | পল্লী বিদ্যুৎ সমিতি | বিআরইবির অধীন গ্রামীণ বিদ্যুৎ সমবায় |
 
    </blockquote>
    </details>
@@ -17388,19 +17388,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: NESCO (2016).** Northern Electricity Supply Company (NESCO) is the newest power distribution company in Bangladesh; it took over distribution in the Rajshahi and Rangpur divisions on 1 October 2016.
+   **উত্তর: নেসকো (২০১৬)।** নর্দান ইলেকট্রিসিটি সাপ্লাই কোম্পানি (নেসকো) বাংলাদেশের সবচেয়ে নতুন বিদ্যুৎ বিতরণ কোম্পানি; এটি ২০১৬ সালের ১ অক্টোবর রাজশাহী ও রংপুর বিভাগের বিতরণের দায়িত্ব নেয়।
 
-   A *distribution company* takes electricity from grid substations and delivers it to consumers, then collects the bills. NESCO was registered as a company in 2005, but it began actual operation in 2016 by taking over the North-West Zone of the Bangladesh Power Development Board (BPDB). The other distributors (BREB, DPDC, DESCO, WZPDCL) were all working before that.
+   *বিতরণ কোম্পানি* গ্রিড সাবস্টেশন থেকে বিদ্যুৎ নিয়ে গ্রাহকের কাছে পৌঁছে দেয় এবং বিল আদায় করে। নেসকো কোম্পানি হিসেবে নিবন্ধিত হয় ২০০৫ সালে, তবে প্রকৃত কার্যক্রম শুরু করে ২০১৬ সালে, বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের (বিপিডিবি) উত্তর-পশ্চিমাঞ্চল জোনের দায়িত্ব নিয়ে। বাকি বিতরণকারীরা (বিআরইবি, ডিপিডিসি, ডেসকো, ডব্লিউজেডপিডিসিএল) তার আগে থেকেই কাজ করছিল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Distributor | Area |
+   | বিতরণকারী | এলাকা |
    |---|---|
-   | BREB (Palli Bidyut Samitis) | Rural areas |
-   | DPDC | South Dhaka |
-   | DESCO | North Dhaka |
-   | WZPDCL | Khulna and Barishal divisions |
-   | NESCO | Rajshahi and Rangpur divisions (from 2016) |
+   | বিআরইবি (পল্লী বিদ্যুৎ সমিতি) | গ্রামাঞ্চল |
+   | ডিপিডিসি | দক্ষিণ ঢাকা |
+   | ডেসকো | উত্তর ঢাকা |
+   | ডব্লিউজেডপিডিসিএল | খুলনা ও বরিশাল বিভাগ |
+   | নেসকো | রাজশাহী ও রংপুর বিভাগ (২০১৬ সাল থেকে) |
 
    </blockquote>
    </details>
@@ -17411,16 +17411,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: the Eastern grid (eastern zone).** The latest major grid failure before this exam began in the eastern part of the national grid on 4 October 2022.
+   **উত্তর: পূর্বাঞ্চলীয় গ্রিড (পূর্বাঞ্চল)।** এই পরীক্ষার আগে সাম্প্রতিকতম বড় গ্রিড বিপর্যয়টি শুরু হয়েছিল জাতীয় গ্রিডের পূর্বাঞ্চলে, ২০২২ সালের ৪ অক্টোবর।
 
-   A *grid failure* is a chain reaction: one line trips (switches off automatically), the load shifts to other lines and plants, and they trip too, until a large area is dark. On 4 October 2022, at about 2 pm, a transmission line in the eastern zone tripped. Dhaka, Chattogram, Sylhet and Mymensingh divisions lost power, and supply came back after about seven hours. The grid is run by PGCB (Power Grid Company of Bangladesh).
+   *গ্রিড বিপর্যয়* একটি শৃঙ্খল বিক্রিয়া: একটি লাইন ট্রিপ করে (স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যায়), এর চাপ গিয়ে পড়ে অন্য লাইন ও কেন্দ্রগুলোর ওপর, সেগুলোও ট্রিপ করে, আর এভাবে বিশাল এলাকা অন্ধকার হয়ে যায়। ২০২২ সালের ৪ অক্টোবর দুপুর ২টার দিকে পূর্বাঞ্চলের একটি সঞ্চালন লাইন ট্রিপ করে। ঢাকা, চট্টগ্রাম, সিলেট ও ময়মনসিংহ বিভাগ বিদ্যুৎহীন হয়ে পড়ে, আর প্রায় সাত ঘণ্টা পর সরবরাহ ফিরে আসে। গ্রিড পরিচালনা করে পিজিসিবি (পাওয়ার গ্রিড কোম্পানি অব বাংলাদেশ)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Grid failure | Detail |
+   | গ্রিড বিপর্যয় | বিবরণ |
    |---|---|
-   | 4 October 2022 | Eastern zone, around 2 pm, about 7 hours |
-   | November 2014 | Nationwide, about 10 hours |
+   | ৪ অক্টোবর ২০২২ | পূর্বাঞ্চল, দুপুর ২টার দিকে, প্রায় ৭ ঘণ্টা |
+   | নভেম্বর ২০১৪ | সারা দেশে, প্রায় ১০ ঘণ্টা |
 
    </blockquote>
    </details>
@@ -17431,15 +17431,15 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 5 pm.** In Bangladesh the electricity peak hour is counted from 5 pm and lasts until 11 pm.
+   **উত্তর: বিকাল ৫টা।** বাংলাদেশে বিদ্যুতের পিক আওয়ার ধরা হয় বিকাল ৫টা থেকে, আর তা চলে রাত ১১টা পর্যন্ত।
 
-   *Peak hour* is the time of day when electricity demand is highest. In the evening, homes switch on lights, fans and appliances while shops and many factories are still open, so the load is at its maximum. Electricity tariffs use this window: units used in the peak hours (5 pm to 11 pm) cost more than units used in off-peak hours (11 pm to 5 pm). This is called a *Time-of-Use (TOU)* tariff, and it encourages big consumers to move load away from the evening.
+   *পিক আওয়ার* হলো দিনের সেই সময়, যখন বিদ্যুতের চাহিদা সর্বোচ্চ। সন্ধ্যায় ঘরে ঘরে বাতি, ফ্যান ও যন্ত্রপাতি চালু হয়, তখনো দোকানপাট ও বহু কারখানা খোলা থাকে, ফলে চাহিদা সর্বোচ্চ পর্যায়ে ওঠে। বিদ্যুতের ট্যারিফে এই সময়সীমাই কাজে লাগানো হয়: পিক সময়ে (বিকাল ৫টা থেকে রাত ১১টা) ব্যবহৃত ইউনিটের দাম অফ-পিক সময়ের (রাত ১১টা থেকে বিকাল ৫টা) চেয়ে বেশি। একে বলা হয় *টাইম-অব-ইউজ (TOU)* ট্যারিফ, আর এটি বড় গ্রাহকদের সন্ধ্যার বাইরে চাহিদা সরিয়ে নিতে উৎসাহিত করে।
 
-   **Remember for the exam**
-   - Peak hours: 5 pm to 11 pm.
-   - Off-peak hours: 11 pm to 5 pm.
-   - Higher rate in peak hours, lower rate in off-peak hours.
-   - Some industrial tariffs use a narrower peak of 6 pm to 9 pm.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পিক আওয়ার: বিকাল ৫টা থেকে রাত ১১টা।
+   - অফ-পিক আওয়ার: রাত ১১টা থেকে বিকাল ৫টা।
+   - পিক সময়ে বেশি হার, অফ-পিক সময়ে কম হার।
+   - কিছু শিল্প ট্যারিফে পিক ধরা হয় আরও সংকীর্ণভাবে, সন্ধ্যা ৬টা থেকে রাত ৯টা।
 
    </blockquote>
    </details>
@@ -17456,23 +17456,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 99.5.** In 2021 the government reported that about 99.5% of the country had come under electricity coverage; full (100%) coverage was announced only in March 2022.
+   **সঠিক উত্তর: (a) ৯৯.৫।** ২০২১ সালে সরকার জানায়, দেশের প্রায় ৯৯.৫% এলাকা বিদ্যুতের আওতায় এসেছে; শতভাগ (১০০%) বিদ্যুতায়নের ঘোষণা আসে ২০২২ সালের মার্চে।
 
-   *Electricity coverage* means the share of the country (people and areas) that can get an electricity connection. Bangladesh pushed hard to reach 100% coverage within the *Mujib Borsho* (the Mujib birth-centenary year). In August 2021 the official figure was about 99.5%, up from only 47% in 2009. On 21 March 2022, at the opening of the Payra power plant, the Prime Minister declared 100% coverage. This question is from a 2021 exam, so the answer is 99.5%.
+   *বিদ্যুৎ কাভারেজ* মানে দেশের কত অংশ (মানুষ ও এলাকা) বিদ্যুৎ সংযোগ পেতে পারে। *মুজিব বর্ষে* (মুজিব জন্মশতবর্ষে) শতভাগ বিদ্যুতায়নের লক্ষ্যে বাংলাদেশ জোর প্রচেষ্টা চালায়। ২০২১ সালের আগস্টে সরকারি হিসাব ছিল প্রায় ৯৯.৫%, অথচ ২০০৯ সালে তা ছিল মাত্র ৪৭%। ২০২২ সালের ২১ মার্চ পায়রা বিদ্যুৎকেন্দ্র উদ্বোধনের সময় প্রধানমন্ত্রী শতভাগ বিদ্যুতায়নের ঘোষণা দেন। এই প্রশ্নটি ২০২১ সালের পরীক্ষার, তাই উত্তর ৯৯.৫%।
 
-   Why the other options are wrong:
-   - **99** and **98** — lower than the official 2021 figure.
-   - **100** — announced only in March 2022, after this exam.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৯৯** ও **৯৮** — ২০২১ সালের সরকারি হিসাবের চেয়ে কম।
+   - **১০০** — ঘোষণা এসেছে ২০২২ সালের মার্চে, অর্থাৎ এই পরীক্ষার পরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Year | Electricity coverage |
+   | সাল | বিদ্যুৎ কাভারেজ |
    |---|---|
-   | 2009 | About 47% |
-   | August 2021 | About 99.5% |
-   | 21 March 2022 | 100% declared (Payra plant opening) |
+   | ২০০৯ | প্রায় ৪৭% |
+   | আগস্ট ২০২১ | প্রায় ৯৯.৫% |
+   | ২১ মার্চ ২০২২ | ১০০% ঘোষণা (পায়রা কেন্দ্র উদ্বোধন) |
 
-   - Off-grid remote villages and chars were covered with solar and other off-grid solutions.
+   - গ্রিডের বাইরে থাকা দুর্গম গ্রাম ও চরাঞ্চল সৌরবিদ্যুৎসহ অফ-গ্রিড সমাধানে বিদ্যুতের আওতায় আনা হয়।
 
    </blockquote>
    </details>
@@ -17489,17 +17489,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) about 3.13 crore.** This was the figure given for BREB (Bangladesh Rural Electrification Board) consumers at the time of the 2021 exam.
+   **সঠিক উত্তর: (a) প্রায় ৩.১৩ কোটি।** ২০২১ সালের পরীক্ষার সময় বিআরইবির (বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড) গ্রাহকসংখ্যা হিসেবে এই সংখ্যাটিই দেওয়া হয়েছিল।
 
-   BREB supplies power to rural areas through about 80 *Palli Bidyut Samitis* (rural electric cooperatives). It has the largest number of consumers of any distributor in the country, because most Bangladeshis live in rural areas. Its consumer count grows every month as new connections are added: about 2.81 crore in January 2020 (The Financial Express), and more than 3 crore by 2021. So exam questions on this number depend on the date. For a 2021 exam, "about 3.13 crore" is the figure the key uses.
+   বিআরইবি প্রায় ৮০টি *পল্লী বিদ্যুৎ সমিতির* (গ্রামীণ বিদ্যুৎ সমবায়) মাধ্যমে গ্রামাঞ্চলে বিদ্যুৎ সরবরাহ করে। দেশের সব বিতরণকারীর মধ্যে এর গ্রাহকসংখ্যাই সবচেয়ে বেশি, কারণ বাংলাদেশের বেশির ভাগ মানুষই গ্রামে বাস করে। নতুন সংযোগ যুক্ত হওয়ায় এর গ্রাহকসংখ্যা প্রতি মাসেই বাড়ে: ২০২০ সালের জানুয়ারিতে প্রায় ২.৮১ কোটি (দ্য ফিনান্সিয়াল এক্সপ্রেস), আর ২০২১ সাল নাগাদ ৩ কোটিরও বেশি। তাই এই সংখ্যা নিয়ে পরীক্ষার প্রশ্নের উত্তর নির্ভর করে তারিখের ওপর। ২০২১ সালের পরীক্ষার জন্য উত্তরপত্রে ব্যবহৃত সংখ্যাটি “প্রায় ৩.১৩ কোটি”।
 
-   Why the other options are wrong:
-   - **3.02 crore, 3.10 crore, 3 crore** — these are close, but they do not match the figure quoted at the time; in such questions only one exact figure is accepted.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৩.০২ কোটি, ৩.১০ কোটি, ৩ কোটি** — কাছাকাছি হলেও এগুলো সেই সময়ে উল্লেখ করা সংখ্যার সঙ্গে মেলে না; এ ধরনের প্রশ্নে কেবল একটি নির্দিষ্ট সংখ্যাই গ্রহণযোগ্য।
 
-   **Remember for the exam**
-   - BREB was set up in 1977.
-   - It works through about 80 Palli Bidyut Samitis.
-   - It has the largest consumer base of any distributor (well over 3 crore).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিআরইবি প্রতিষ্ঠিত হয় ১৯৭৭ সালে।
+   - এটি কাজ করে প্রায় ৮০টি পল্লী বিদ্যুৎ সমিতির মাধ্যমে।
+   - সব বিতরণকারীর মধ্যে এর গ্রাহকসংখ্যাই সবচেয়ে বেশি (৩ কোটিরও অনেক বেশি)।
 
    </blockquote>
    </details>
