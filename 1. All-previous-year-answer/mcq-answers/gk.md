@@ -6066,28 +6066,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Sayed Mainul Hossian.** Architect Syed Mainul Hossain designed the National Martyrs' Memorial (*Jatiya Smriti Soudho*) at Savar.
+   **সঠিক উত্তর: (গ) সৈয়দ মাইনুল হোসেন।** সাভারের জাতীয় স্মৃতিসৌধের নকশা করেছেন স্থপতি সৈয়দ মাইনুল হোসেন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The National Memorial honours the people who died in the 1971 Liberation War. It stands at Savar, about 35 km north-west of Dhaka. The design was chosen through a national competition, and Syed Mainul Hossain's design won. Construction started in 1978 and finished in 1982. The monument has **seven pairs of triangular walls**. Each pair stands for one important stage of the independence struggle (1952, 1954, 1958, 1962, 1966, 1969 and 1971). The tallest point is 150 feet (about 46 m).
+   জাতীয় স্মৃতিসৌধ ১৯৭১ সালের মুক্তিযুদ্ধে শহীদদের স্মৃতির প্রতি শ্রদ্ধা জানায়। এটি অবস্থিত সাভারে, ঢাকা থেকে প্রায় ৩৫ কিলোমিটার উত্তর-পশ্চিমে। জাতীয় প্রতিযোগিতার মাধ্যমে নকশা বাছাই করা হয়, আর সেখানে সৈয়দ মাইনুল হোসেনের নকশা নির্বাচিত হয়। নির্মাণ শুরু হয় ১৯৭৮ সালে, শেষ হয় ১৯৮২ সালে। সৌধটিতে আছে **সাত জোড়া ত্রিভুজাকৃতির দেয়াল**। প্রতিটি জোড়া স্বাধীনতা সংগ্রামের এক একটি গুরুত্বপূর্ণ ধাপের প্রতীক (১৯৫২, ১৯৫৪, ১৯৫৮, ১৯৬২, ১৯৬৬, ১৯৬৯ ও ১৯৭১)। এর সর্বোচ্চ উচ্চতা ১৫০ ফুট (প্রায় ৪৬ মিটার)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Hamidur Rahman:** designed the Central Shaheed Minar in Dhaka (for the 1952 Language Movement).
-   - **Quamrul Hassan:** a painter, known as "Patua"; he gave the final design of the national flag.
-   - **F. R. Khan:** a structural engineer known for the Sears (Willis) Tower in Chicago.
+   - **হামিদুর রহমান:** ঢাকার কেন্দ্রীয় শহীদ মিনারের (১৯৫২ সালের ভাষা আন্দোলনের স্মরণে) নকশাকার।
+   - **কামরুল হাসান:** একজন চিত্রশিল্পী, পরিচিত ‘পটুয়া’ নামে; তিনি জাতীয় পতাকার চূড়ান্ত নকশা দেন।
+   - **এফ আর খান:** শিকাগোর সিয়ার্স (উইলিস) টাওয়ারের জন্য পরিচিত কাঠামো প্রকৌশলী।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Monument | Designer |
+   | স্থাপনা | নকশাকার |
    |---|---|
-   | National Martyrs' Memorial, Savar | Syed Mainul Hossain |
-   | Central Shaheed Minar | Hamidur Rahman |
-   | Aparajeyo Bangla (Dhaka University) | Syed Abdullah Khalid |
-   | Martyred Intellectuals Memorial, Rayerbazar | Farid Uddin Ahmed and Jami-Al-Shafi |
-   | National Parliament House | Louis I. Kahn |
-   | Mujibnagar Memorial | Tanvir Karim |
+   | জাতীয় স্মৃতিসৌধ, সাভার | সৈয়দ মাইনুল হোসেন |
+   | কেন্দ্রীয় শহীদ মিনার | হামিদুর রহমান |
+   | অপরাজেয় বাংলা (ঢাকা বিশ্ববিদ্যালয়) | সৈয়দ আব্দুল্লাহ খালিদ |
+   | শহীদ বুদ্ধিজীবী স্মৃতিসৌধ, রায়েরবাজার | ফরিদ উদ্দিন আহমেদ ও জামি-আল-শাফী |
+   | জাতীয় সংসদ ভবন | লুই আই কান |
+   | মুজিবনগর স্মৃতিসৌধ | তানভীর করিম |
 
    </blockquote>
    </details>
@@ -6104,28 +6104,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 2554.** In November 2021 the Bangladesh Bureau of Statistics (BBS) put per capita income for FY 2020-21 at **US$ 2,554**.
+   **সঠিক উত্তর: (গ) ২৫৫৪।** ২০২১ সালের নভেম্বরে বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) ২০২০-২১ অর্থবছরের মাথাপিছু আয় নির্ধারণ করে **২,৫৫৪ মার্কিন ডলার**।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   *Per capita income* is the average yearly income of one person. It is found by dividing the country's national income (GNI) by the population. In 2021 BBS changed its *base year* (the reference year used to measure the economy) from 2005-06 to 2015-16. The new base year counts more sectors of the economy, so the figure went up. The earlier estimate on the old base was $2,227; on the new base it became $2,554. This was the official figure at the time of the exam. Later, the final BBS estimate raised it a little to $2,591.
+   *মাথাপিছু আয়* হলো একজন মানুষের গড় বার্ষিক আয়। দেশের জাতীয় আয়কে (জিএনআই) জনসংখ্যা দিয়ে ভাগ করে এটি বের করা হয়। ২০২১ সালে বিবিএস তাদের *ভিত্তিবছর* (অর্থনীতি পরিমাপের রেফারেন্স বছর) ২০০৫-০৬ থেকে বদলে ২০১৫-১৬ করে। নতুন ভিত্তিবছরে অর্থনীতির আরও বেশি খাত গণনায় আসে, তাই সংখ্যাটি বেড়ে যায়। পুরোনো ভিত্তিতে আগের হিসাব ছিল ২,২২৭ ডলার; নতুন ভিত্তিতে তা দাঁড়ায় ২,৫৫৪ ডলার। পরীক্ষার সময় এটিই ছিল সরকারি সংখ্যা। পরে বিবিএসের চূড়ান্ত হিসাবে তা সামান্য বেড়ে হয় ২,৫৯১ ডলার।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **2254:** close to the old-base estimate ($2,227), but it is not an official figure.
-   - **2454:** no official figure.
-   - **3054:** far too high for 2021.
+   - **২২৫৪:** পুরোনো ভিত্তির হিসাবের (২,২২৭ ডলার) কাছাকাছি, তবে এটি সরকারি কোনো সংখ্যা নয়।
+   - **২৪৫৪:** সরকারি কোনো সংখ্যা নয়।
+   - **৩০৫৪:** ২০২১ সালের জন্য অনেক বেশি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Item | Value |
+   | বিষয় | তথ্য |
    |---|---|
-   | Old base year | 2005-06 |
-   | New base year (from 2021) | 2015-16 |
-   | FY 2019-20 (new base) | about $2,326 |
-   | FY 2020-21, provisional (new base) | $2,554 |
-   | FY 2020-21, final | $2,591 |
-   | Agency that calculates it | Bangladesh Bureau of Statistics (BBS) |
+   | পুরোনো ভিত্তিবছর | ২০০৫-০৬ |
+   | নতুন ভিত্তিবছর (২০২১ থেকে) | ২০১৫-১৬ |
+   | ২০১৯-২০ অর্থবছর (নতুন ভিত্তি) | প্রায় ২,৩২৬ ডলার |
+   | ২০২০-২১ অর্থবছর, প্রাক্কলিত (নতুন ভিত্তি) | ২,৫৫৪ ডলার |
+   | ২০২০-২১ অর্থবছর, চূড়ান্ত | ২,৫৯১ ডলার |
+   | হিসাবকারী সংস্থা | বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) |
 
    </blockquote>
    </details>
@@ -6142,30 +6142,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 676.** In total 676 freedom fighters received state gallantry awards for the 1971 Liberation War: 7 + 68 + 175 + 426 = 676.
+   **সঠিক উত্তর: (ঘ) ৬৭৬।** ১৯৭১ সালের মুক্তিযুদ্ধের জন্য মোট ৬৭৬ জন মুক্তিযোদ্ধা রাষ্ট্রীয় বীরত্বসূচক খেতাব পেয়েছেন: ৭ + ৬৮ + ১৭৫ + ৪২৬ = ৬৭৬।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *gallantry award* is an honour for bravery in war. The government announced four levels of award in 1973. Adding the original numbers of all four levels gives 676. (A few awards were later cancelled, so some current lists show slightly lower numbers, but 676 is the standard exam answer.)
+   *বীরত্বসূচক খেতাব* হলো যুদ্ধে সাহসিকতার স্বীকৃতি। সরকার ১৯৭৩ সালে চার স্তরের খেতাব ঘোষণা করে। চার স্তরের মূল সংখ্যাগুলো যোগ করলে দাঁড়ায় ৬৭৬। (পরে কয়েকটি খেতাব বাতিল হওয়ায় কোনো কোনো বর্তমান তালিকায় সংখ্যা সামান্য কম দেখা যায়, তবে পরীক্ষার আদর্শ উত্তর ৬৭৬।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **712 and 512:** do not match any official total.
-   - **175:** this is only the number of *Bir Bikram* awards, not the total.
+   - **৭১২ ও ৫১২:** সরকারি কোনো মোট সংখ্যার সঙ্গেই মেলে না।
+   - **১৭৫:** এটি কেবল *বীর বিক্রম* খেতাবের সংখ্যা, মোট নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Award (highest to lowest) | Number |
+   | খেতাব (সর্বোচ্চ থেকে সর্বনিম্ন) | সংখ্যা |
    |---|---|
-   | Bir Sreshtho | 7 (all died in action) |
-   | Bir Uttom | 68 |
-   | Bir Bikram | 175 |
-   | Bir Protik | 426 |
-   | **Total** | **676** |
+   | বীরশ্রেষ্ঠ | ৭ (সবাই যুদ্ধে শহীদ) |
+   | বীর উত্তম | ৬৮ |
+   | বীর বিক্রম | ১৭৫ |
+   | বীর প্রতীক | ৪২৬ |
+   | **মোট** | **৬৭৬** |
 
-   - Only foreign recipient: **W. A. S. Ouderland** (Dutch-born Australian), Bir Protik.
-   - Female Bir Protik recipients: **Taramon Bibi** and **Captain Dr. Sitara Begum**.
-   - Only Bir Sreshtho from the Air Force: **Flight Lieutenant Matiur Rahman**; from the Navy: **Ruhul Amin**.
+   - একমাত্র বিদেশি খেতাবপ্রাপ্ত: **ডব্লিউ এ এস ওডারল্যান্ড** (ডাচ বংশোদ্ভূত অস্ট্রেলীয়), বীর প্রতীক।
+   - নারী বীর প্রতীক: **তারামন বিবি** ও **ক্যাপ্টেন ডা. সিতারা বেগম**।
+   - বিমানবাহিনীর একমাত্র বীরশ্রেষ্ঠ: **ফ্লাইট লেফটেন্যান্ট মতিউর রহমান**; নৌবাহিনীর: **রুহুল আমিন**।
 
    </blockquote>
    </details>
@@ -6182,32 +6182,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) President.** Under Article 48 of the Constitution, the President is the Head of State of Bangladesh.
+   **সঠিক উত্তর: (ক) রাষ্ট্রপতি।** সংবিধানের ৪৮ অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতিই বাংলাদেশের রাষ্ট্রপ্রধান।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Bangladesh follows a *parliamentary system*. In this system two different people hold two different roles:
+   বাংলাদেশে *সংসদীয় ব্যবস্থা* চালু। এ ব্যবস্থায় দুটি আলাদা দায়িত্ব পালন করেন দুজন আলাদা ব্যক্তি:
 
-   - The **Head of State** is the formal, ceremonial leader of the country. In Bangladesh this is the **President**. He is elected by the members of Parliament.
-   - The **Head of Government** runs the country day to day. In Bangladesh this is the **Prime Minister**, who leads the Cabinet.
+   - **রাষ্ট্রপ্রধান** হলেন দেশের আনুষ্ঠানিক, প্রতীকী নেতা। বাংলাদেশে তিনি **রাষ্ট্রপতি**। সংসদ সদস্যরা তাঁকে নির্বাচিত করেন।
+   - **সরকারপ্রধান** দৈনন্দিন দেশ পরিচালনা করেন। বাংলাদেশে তিনি **প্রধানমন্ত্রী**, যিনি মন্ত্রিসভার নেতৃত্ব দেন।
 
-   The President signs bills into law, is the supreme commander of the armed forces, and appoints the Prime Minister and the Chief Justice.
+   রাষ্ট্রপতি বিলে স্বাক্ষর করে তা আইনে পরিণত করেন, সশস্ত্র বাহিনীর সর্বাধিনায়ক হন এবং প্রধানমন্ত্রী ও প্রধান বিচারপতিকে নিয়োগ দেন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Prime Minister:** Head of Government, not Head of State.
-   - **Speaker:** presides over Parliament; acts as President only when the post is vacant.
-   - **None:** wrong, the Constitution names the President.
+   - **প্রধানমন্ত্রী:** সরকারপ্রধান, রাষ্ট্রপ্রধান নন।
+   - **স্পিকার:** সংসদের বৈঠকে সভাপতিত্ব করেন; কেবল রাষ্ট্রপতির পদ শূন্য হলে তিনি রাষ্ট্রপতির দায়িত্ব পালন করেন।
+   - **কোনোটিই নয়:** ভুল, সংবিধানে রাষ্ট্রপতির কথাই বলা আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Role | Holder | Article |
+   | দায়িত্ব | কে পালন করেন | অনুচ্ছেদ |
    |---|---|---|
-   | Head of State | President | 48 |
-   | Head of Government | Prime Minister | 55-56 |
-   | Elects the President | Members of Parliament | 48(1) |
-   | President's term | 5 years, maximum two terms | 50 |
-   | Acting President when post is vacant | Speaker | 54 |
+   | রাষ্ট্রপ্রধান | রাষ্ট্রপতি | ৪৮ |
+   | সরকারপ্রধান | প্রধানমন্ত্রী | ৫৫-৫৬ |
+   | রাষ্ট্রপতিকে নির্বাচিত করেন | সংসদ সদস্যরা | ৪৮(১) |
+   | রাষ্ট্রপতির মেয়াদ | ৫ বছর, সর্বোচ্চ দুই মেয়াদ | ৫০ |
+   | পদ শূন্য হলে ভারপ্রাপ্ত রাষ্ট্রপতি | স্পিকার | ৫৪ |
 
    </blockquote>
    </details>
@@ -6224,35 +6224,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 2026.** In November 2021 the UN General Assembly approved Bangladesh's graduation from the Least Developed Country (LDC) group, effective **24 November 2026**. This was the correct answer at the time of the 2021 exam.
+   **সঠিক উত্তর: (গ) ২০২৬।** ২০২১ সালের নভেম্বরে জাতিসংঘ সাধারণ পরিষদ স্বল্পোন্নত দেশ (এলডিসি) তালিকা থেকে বাংলাদেশের উত্তরণ অনুমোদন করে, যা কার্যকর হওয়ার কথা **২৪ নভেম্বর ২০২৬** তারিখে। ২০২১ সালের পরীক্ষার সময় এটিই ছিল সঠিক উত্তর।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   An *LDC* (Least Developed Country) is a UN category for the poorest countries. They get special trade benefits, such as duty-free market access. The UN Committee for Development Policy (CDP) checks three criteria:
+   *এলডিসি* (স্বল্পোন্নত দেশ) হলো সবচেয়ে দরিদ্র দেশগুলোর জন্য জাতিসংঘের একটি শ্রেণি। এই দেশগুলো বিশেষ বাণিজ্যিক সুবিধা পায়, যেমন শুল্কমুক্ত বাজারসুবিধা। জাতিসংঘের উন্নয়ন নীতি কমিটি (সিডিপি) তিনটি মানদণ্ড যাচাই করে:
 
-   - **GNI per capita** (average income),
-   - **Human Assets Index** (health and education),
-   - **Economic Vulnerability Index** (how easily shocks hurt the economy).
+   - **মাথাপিছু জিএনআই** (গড় আয়),
+   - **মানবসম্পদ সূচক** (স্বাস্থ্য ও শিক্ষা),
+   - **অর্থনৈতিক ভঙ্গুরতা সূচক** (অর্থনীতি কত সহজে ধাক্কায় ক্ষতিগ্রস্ত হয়)।
 
-   Bangladesh met all three in 2018 and again in 2021. The CDP recommended graduation in February 2021, with a five-year preparation period, so the date was set for 2026.
+   বাংলাদেশ ২০১৮ সালে এবং আবার ২০২১ সালে তিনটি মানদণ্ডই পূরণ করে। সিডিপি ২০২১ সালের ফেব্রুয়ারিতে উত্তরণের সুপারিশ করে, সঙ্গে পাঁচ বছরের প্রস্তুতিকাল, তাই তারিখ ধরা হয় ২০২৬ সাল।
 
-   **Update:** In 2026 the new government asked for more time. The UN General Assembly approved a three-year deferral in October 2026, so graduation is now due on 24 November 2029.
+   **হালনাগাদ:** ২০২৬ সালে নতুন সরকার আরও সময় চায়। জাতিসংঘ সাধারণ পরিষদ ২০২৬ সালের অক্টোবরে তিন বছরের স্থগিতাদেশ অনুমোদন করে, ফলে উত্তরণের তারিখ এখন ২৪ নভেম্বর ২০২৯।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **2024:** the date originally talked about before the COVID-19 extension; not the final date.
-   - **2028 and 2030:** never the official target dates.
+   - **২০২৪:** কোভিড-১৯-জনিত সময় বৃদ্ধির আগে যে তারিখ নিয়ে আলোচনা হচ্ছিল; চূড়ান্ত তারিখ নয়।
+   - **২০২৮ ও ২০৩০:** কখনোই সরকারি লক্ষ্যমাত্রার তারিখ ছিল না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Event | Date |
+   | ঘটনা | তারিখ |
    |---|---|
-   | First met all three criteria | March 2018 |
-   | Second review, recommended | February 2021 |
-   | UNGA approval | 24 November 2021 |
-   | Original graduation date | 24 November 2026 |
-   | New date after deferral | 24 November 2029 |
-   | Lower-middle-income country (World Bank) | July 2015 |
+   | প্রথমবার তিনটি মানদণ্ডই পূরণ | মার্চ ২০১৮ |
+   | দ্বিতীয় পর্যালোচনা, সুপারিশ | ফেব্রুয়ারি ২০২১ |
+   | জাতিসংঘ সাধারণ পরিষদের অনুমোদন | ২৪ নভেম্বর ২০২১ |
+   | মূল উত্তরণের তারিখ | ২৪ নভেম্বর ২০২৬ |
+   | স্থগিতাদেশের পর নতুন তারিখ | ২৪ নভেম্বর ২০২৯ |
+   | নিম্ন-মধ্যম আয়ের দেশ (বিশ্বব্যাংক) | জুলাই ২০১৫ |
 
    </blockquote>
    </details>
@@ -6269,28 +6269,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Sylhet.** Ratargul Swamp Forest is in Gowainghat Upazila of Sylhet district.
+   **সঠিক উত্তর: (গ) সিলেট।** রাতারগুল জলাবন সিলেট জেলার গোয়াইনঘাট উপজেলায় অবস্থিত।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Ratargul is a *freshwater swamp forest*: a forest whose trees stand in fresh water for much of the year. In the rainy season the water rises to about 20-30 feet, and boats move between the trees. It lies on the Gowain river, about 26 km from Sylhet city. Most of its trees are *koroch* (Indian beech) and hijal. Because of its beauty it is called the **"Sundarbans of Sylhet"**. Part of it was declared a wildlife sanctuary in 2015.
+   রাতারগুল একটি *মিঠাপানির জলাবন*: এমন বন, যার গাছ বছরের বড় অংশজুড়ে মিঠা পানিতে দাঁড়িয়ে থাকে। বর্ষাকালে পানি প্রায় ২০-৩০ ফুট পর্যন্ত বাড়ে, আর গাছের ফাঁকে ফাঁকে নৌকা চলে। এটি গোয়াইন নদীর তীরে, সিলেট শহর থেকে প্রায় ২৬ কিলোমিটার দূরে। এখানকার বেশির ভাগ গাছ *করচ* ও হিজল। সৌন্দর্যের কারণে একে বলা হয় **‘সিলেটের সুন্দরবন’**। এর একটি অংশকে ২০১৫ সালে বন্যপ্রাণী অভয়ারণ্য ঘোষণা করা হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **Rangamati:** known for Kaptai Lake and hill forests, not Ratargul.
-   - **Satkhira:** home to part of the Sundarbans *mangrove* (saltwater) forest.
-   - **Cox's Bazar:** known for the longest natural sea beach and Himchari.
+   - **রাঙামাটি:** পরিচিত কাপ্তাই হ্রদ ও পাহাড়ি বনের জন্য, রাতারগুলের জন্য নয়।
+   - **সাতক্ষীরা:** এখানে আছে সুন্দরবনের *ম্যানগ্রোভ* (লবণাক্ত পানির) বনের একাংশ।
+   - **কক্সবাজার:** পরিচিত দীর্ঘতম প্রাকৃতিক সমুদ্রসৈকত ও হিমছড়ির জন্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Place | District |
+   | স্থান | জেলা |
    |---|---|
-   | Ratargul Swamp Forest | Sylhet (Gowainghat) |
-   | Jaflong, Bisnakandi | Sylhet |
-   | Lalakhal | Sylhet (Jaintiapur) |
-   | Tanguar Haor (Ramsar site) | Sunamganj |
-   | Lawachara National Park | Moulvibazar |
-   | Madhabkunda waterfall | Moulvibazar |
+   | রাতারগুল জলাবন | সিলেট (গোয়াইনঘাট) |
+   | জাফলং, বিছনাকান্দি | সিলেট |
+   | লালাখাল | সিলেট (জৈন্তাপুর) |
+   | টাঙ্গুয়ার হাওর (রামসার সাইট) | সুনামগঞ্জ |
+   | লাউয়াছড়া জাতীয় উদ্যান | মৌলভীবাজার |
+   | মাধবকুণ্ড জলপ্রপাত | মৌলভীবাজার |
 
    </blockquote>
    </details>
