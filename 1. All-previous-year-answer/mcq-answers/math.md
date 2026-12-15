@@ -5830,26 +5830,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 4 < x < 14.** By the *triangle inequality*, the third side must be longer than the difference of the other two sides and shorter than their sum: 9 − 5 < x < 9 + 5.
+   **সঠিক উত্তর: (d) 4 < x < 14।** *ত্রিভুজের অসমতা* অনুসারে তৃতীয় বাহুটি অন্য দুই বাহুর পার্থক্যের চেয়ে বড় এবং তাদের যোগফলের চেয়ে ছোট হতে হবে: 9 − 5 < x < 9 + 5।
 
-   The **triangle inequality theorem** says: the sum of any two sides of a triangle is greater than the third side. If this fails, the three sticks cannot meet to close a triangle. Applying it to all three pairs:
+   **ত্রিভুজের অসমতা উপপাদ্য** বলে: ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড়। এটি না মিললে তিনটি কাঠি মিলে ত্রিভুজ বন্ধই করতে পারে না। তিনটি জোড়াতেই প্রয়োগ করলে:
 
    - 5 + 9 > x → x < 14
    - 5 + x > 9 → x > 4
-   - 9 + x > 5 → always true for positive x
+   - 9 + x > 5 → ধনাত্মক x-এর জন্য সবসময়ই সত্য
 
-   So **4 < x < 14**, and this is the only statement that is true for every possible triangle.
+   তাই **4 < x < 14**, আর কেবল এই বিবৃতিটিই সম্ভাব্য প্রতিটি ত্রিভুজের জন্য সত্য।
 
-   - (a) x > 5 — not always true; x = 4.5 makes a valid triangle (4.5 + 5 > 9).
-   - (b) x < 9 — not always true; x = 12 makes a valid triangle (5 + 9 > 12).
-   - (c) 5 < x < 9 — too narrow; values like 4.5 or 12 are also allowed.
+   - (a) x > 5 — সবসময় সত্য নয়; x = 4.5 দিয়েও বৈধ ত্রিভুজ হয় (4.5 + 5 > 9)।
+   - (b) x < 9 — সবসময় সত্য নয়; x = 12 দিয়েও বৈধ ত্রিভুজ হয় (5 + 9 > 12)।
+   - (c) 5 < x < 9 — পরিসরটি খুবই সরু; ৪.৫ বা ১২-এর মতো মানও চলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Third side range: |a − b| < x < a + b.
-   - Number of whole-number values of x = (a + b) − |a − b| − 1. Here 14 − 4 − 1 = 9 values (5 to 13).
-   - Can 3, 4, 8 form a triangle? Check only the two smaller sides: 3 + 4 = 7 < 8 → No.
-   - The largest side is opposite the largest angle.
+   - তৃতীয় বাহুর পরিসর: |a − b| < x < a + b।
+   - x-এর পূর্ণসংখ্যা মানের সংখ্যা = (a + b) − |a − b| − 1। এখানে 14 − 4 − 1 = ৯টি মান (৫ থেকে ১৩)।
+   - ৩, ৪, ৮ দিয়ে কি ত্রিভুজ হয়? কেবল ছোট দুই বাহু মিলিয়ে দেখুন: 3 + 4 = 7 < 8 → না।
+   - সবচেয়ে বড় বাহু থাকে সবচেয়ে বড় কোণের বিপরীতে।
 
    </blockquote>
    </details>
@@ -5866,27 +5866,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 48 sq-in.** Area of a triangle = ½ × base × height = ½ × 12 × 8 = 48 square inches.
+   **সঠিক উত্তর: (খ) ৪৮ বর্গইঞ্চি।** ত্রিভুজের ক্ষেত্রফল = ½ × ভূমি × উচ্চতা = ½ × 12 × 8 = ৪৮ বর্গইঞ্চি।
 
-   The *height* of a triangle is the straight (perpendicular) distance from the base to the opposite corner. A triangle is exactly half of a rectangle with the same base and height, so its area is half of base × height.
+   ত্রিভুজের *উচ্চতা* হলো ভূমি থেকে বিপরীত শীর্ষ পর্যন্ত সোজা (লম্ব) দূরত্ব। একই ভূমি ও উচ্চতার আয়তক্ষেত্রের ঠিক অর্ধেকই হলো ত্রিভুজ, তাই এর ক্ষেত্রফল ভূমি × উচ্চতার অর্ধেক।
 
-   Step 1: base × height = 12 × 8 = 96.
-   Step 2: Half of it = 96 ÷ 2 = **48 sq-in**.
+   ধাপ ১: ভূমি × উচ্চতা = 12 × 8 = 96।
+   ধাপ ২: এর অর্ধেক = 96 ÷ 2 = **৪৮ বর্গইঞ্চি**।
 
-   - (ক) 96 sq-in — forgot to take half; this is the area of the full rectangle.
-   - (গ) 48 in — right number but wrong unit; area is in **square** inches, not inches.
-   - (ঘ) 46 in — wrong number and wrong unit.
+   - (ক) ৯৬ বর্গইঞ্চি — অর্ধেক নিতে ভুলে গেছে; এটি পুরো আয়তক্ষেত্রের ক্ষেত্রফল।
+   - (গ) ৪৮ ইঞ্চি — সংখ্যা ঠিক কিন্তু একক ভুল; ক্ষেত্রফলের একক **বর্গ**ইঞ্চি, ইঞ্চি নয়।
+   - (ঘ) ৪৬ ইঞ্চি — সংখ্যা ও একক দুটিই ভুল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Shape | Area |
+   | আকৃতি | ক্ষেত্রফল |
    |---|---|
-   | Triangle | ½ × base × height |
-   | Right triangle | ½ × leg₁ × leg₂ |
-   | Equilateral triangle (side a) | (√3/4) × a² |
-   | Any triangle (sides a, b, c) | Heron: √(s(s−a)(s−b)(s−c)), s = (a+b+c)/2 |
+   | ত্রিভুজ | ½ × ভূমি × উচ্চতা |
+   | সমকোণী ত্রিভুজ | ½ × বাহু₁ × বাহু₂ |
+   | সমবাহু ত্রিভুজ (বাহু a) | (√3/4) × a² |
+   | যেকোনো ত্রিভুজ (বাহু a, b, c) | হেরন: √(s(s−a)(s−b)(s−c)), s = (a+b+c)/2 |
 
-   - Area is always in square units; length and perimeter are in plain units.
+   - ক্ষেত্রফলের একক সবসময় বর্গ একক; দৈর্ঘ্য ও পরিসীমার একক সাধারণ একক।
 
    </blockquote>
    </details>
@@ -5903,23 +5903,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 80m.** A square of area 400 m² has side √400 = 20 m, so its perimeter is 4 × 20 = 80 m.
+   **সঠিক উত্তর: (খ) ৮০ মি.।** ৪০০ মি.² ক্ষেত্রফলের বর্গের বাহু √400 = ২০ মি., তাই পরিসীমা 4 × 20 = ৮০ মি.।
 
-   A *square* has four equal sides. Its area is side × side, and its *perimeter* (the distance all the way round) is 4 × side.
+   *বর্গের* চারটি বাহুই সমান। এর ক্ষেত্রফল বাহু × বাহু, আর *পরিসীমা* (পুরো চারপাশ ঘুরে আসার দূরত্ব) 4 × বাহু।
 
-   Step 1: side² = 400 → side = 20 m.
-   Step 2: Perimeter = 4 × 20 = **80 m**.
+   ধাপ ১: বাহু² = 400 → বাহু = ২০ মি.।
+   ধাপ ২: পরিসীমা = 4 × 20 = **৮০ মি.**।
 
-   - (ক) 40m — that is only two sides (2 × 20).
-   - (গ) 20m — that is just one side.
-   - (ঘ) 20sq-m — wrong unit; a length is never in square metres.
+   - (ক) ৪০ মি. — এটি কেবল দুটি বাহু (2 × 20)।
+   - (গ) ২০ মি. — এটি কেবল একটি বাহু।
+   - (ঘ) ২০ বর্গমি. — একক ভুল; দৈর্ঘ্যের একক কখনোই বর্গমিটার হয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Square: area = a², perimeter = 4a, diagonal = a√2, area = (diagonal)² ÷ 2.
-   - Shortcut: perimeter = 4√(area).
-   - Rectangle: area = l × b, perimeter = 2(l + b).
-   - If the side doubles, the perimeter doubles but the area becomes 4 times.
+   - বর্গ: ক্ষেত্রফল = a², পরিসীমা = 4a, কর্ণ = a√2, ক্ষেত্রফল = (কর্ণ)² ÷ 2।
+   - শর্টকাট: পরিসীমা = 4√(ক্ষেত্রফল)।
+   - আয়তক্ষেত্র: ক্ষেত্রফল = l × b, পরিসীমা = 2(l + b)।
+   - বাহু দ্বিগুণ হলে পরিসীমা দ্বিগুণ হয়, কিন্তু ক্ষেত্রফল হয় ৪ গুণ।
 
    </blockquote>
    </details>
@@ -5930,23 +5930,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: c = 6.** The point (c, −c) lies on the line, so its x and y values must satisfy the equation y = −½x − 3.
+   **উত্তর: c = ৬।** (c, −c) বিন্দুটি রেখার উপর আছে, তাই এর x ও y মান y = −½x − 3 সমীকরণটি মেটাতেই হবে।
 
-   A point lies on a line only when putting its x and y into the line's equation makes both sides equal. So we replace x with c and y with −c and solve for c.
+   কোনো বিন্দু রেখার উপর থাকে কেবল তখনই, যখন তার x ও y রেখার সমীকরণে বসালে দুই পক্ষ সমান হয়। তাই আমরা x-এর জায়গায় c এবং y-এর জায়গায় −c বসিয়ে c বের করি।
 
-   Step 1: −c = −½c − 3.
-   Step 2: Move the c terms to one side: −c + ½c = −3 → −½c = −3.
-   Step 3: Multiply both sides by −2: **c = 6**.
-   Check: at x = 6, y = −½ × 6 − 3 = −3 − 3 = −6 = −c ✓. So the point is (6, −6).
+   ধাপ ১: −c = −½c − 3।
+   ধাপ ২: c-এর পদগুলো এক পাশে নিন: −c + ½c = −3 → −½c = −3।
+   ধাপ ৩: দুই পক্ষকে −2 দিয়ে গুণ করুন: **c = 6**।
+   যাচাই: x = 6-এ y = −½ × 6 − 3 = −3 − 3 = −6 = −c ✓। অর্থাৎ বিন্দুটি (6, −6)।
 
-   (This entry prints no options, so there is no option letter.)
+   (এই এন্ট্রিতে কোনো অপশন ছাপা হয়নি, তাই অপশনের অক্ষরও নেই।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - In y = mx + c, m is the *slope* (steepness) and c is the *y-intercept* (where the line cuts the y-axis). Here slope = −½, y-intercept = −3.
-   - x-intercept: put y = 0. Here 0 = −½x − 3 → x = −6.
-   - Two lines are parallel if their slopes are equal; perpendicular if m₁ × m₂ = −1.
-   - To test whether a point lies on a line, substitute it and check both sides match.
+   - y = mx + c-এ m হলো *ঢাল* (খাড়াভাব) আর c হলো *y-ছেদক* (রেখাটি y-অক্ষকে যেখানে কাটে)। এখানে ঢাল = −½, y-ছেদক = −3।
+   - x-ছেদক: y = 0 বসান। এখানে 0 = −½x − 3 → x = −6।
+   - দুটি রেখা সমান্তরাল হয় যদি তাদের ঢাল সমান হয়; লম্ব হয় যদি m₁ × m₂ = −1 হয়।
+   - কোনো বিন্দু রেখার উপর আছে কি না দেখতে সেটি বসিয়ে দুই পক্ষ মেলে কি না যাচাই করুন।
 
    </blockquote>
    </details>
@@ -5963,31 +5963,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 36%.** Area of a circle is πr², so it depends on the **square** of the radius. New area = π(0.8r)² = 0.64πr², a fall of 100% − 64% = 36%.
+   **সঠিক উত্তর: (c) ৩৬%।** বৃত্তের ক্ষেত্রফল πr², অর্থাৎ এটি ব্যাসার্ধের **বর্গের** উপর নির্ভর করে। নতুন ক্ষেত্রফল = π(0.8r)² = 0.64πr², অর্থাৎ হ্রাস 100% − 64% = 36%।
 
-   When a length changes, the area does not change by the same percent, because area multiplies two lengths together. A 20% cut in radius leaves 80% of the radius, and 80% of 80% is 64% of the area.
+   কোনো দৈর্ঘ্য বদলালে ক্ষেত্রফল একই শতকরা হারে বদলায় না, কারণ ক্ষেত্রফলে দুটি দৈর্ঘ্য গুণ হয়। ব্যাসার্ধ ২০% কমানো মানে ব্যাসার্ধের ৮০% থাকা, আর ৮০%-এর ৮০% মানে ক্ষেত্রফলের ৬৪%।
 
-   Step 1: New radius = 0.8r.
-   Step 2: New area = π × (0.8r)² = 0.64 πr².
-   Step 3: Decrease = 1 − 0.64 = 0.36 = **36%**.
+   ধাপ ১: নতুন ব্যাসার্ধ = 0.8r।
+   ধাপ ২: নতুন ক্ষেত্রফল = π × (0.8r)² = 0.64 πr²।
+   ধাপ ৩: হ্রাস = 1 − 0.64 = 0.36 = **৩৬%**।
 
-   Shortcut formula for two successive changes x% and y%: net change = x + y + xy/100. Here x = y = −20: −20 − 20 + 400/100 = **−36%**.
+   পরপর দুটি পরিবর্তন x% ও y%-এর শর্টকাট সূত্র: নিট পরিবর্তন = x + y + xy/100। এখানে x = y = −20: −20 − 20 + 400/100 = **−৩৬%**।
 
-   - (a) 20% — would be true only if area changed in direct proportion to the radius.
-   - (b) 30% — no correct calculation gives this.
-   - (d) 40% — this is −20 − 20, forgetting the xy/100 term.
+   - (a) ২০% — এটি তখনই সত্য হতো যদি ক্ষেত্রফল ব্যাসার্ধের সঙ্গে সরল সমানুপাতে বদলাত।
+   - (b) ৩০% — কোনো সঠিক হিসাবই এটি দেয় না।
+   - (d) ৪০% — এটি −20 − 20, যেখানে xy/100 পদটি বাদ পড়ে গেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Change in radius / side | Change in area |
+   | ব্যাসার্ধ / বাহুর পরিবর্তন | ক্ষেত্রফলের পরিবর্তন |
    |---|---|
-   | +10% | +21% |
-   | +20% | +44% |
-   | −10% | −19% |
-   | −20% | −36% |
-   | doubled | 4 times |
+   | +১০% | +২১% |
+   | +২০% | +৪৪% |
+   | −১০% | −১৯% |
+   | −২০% | −৩৬% |
+   | দ্বিগুণ | ৪ গুণ |
 
-   - For volume (sphere, cube) the length is cubed: a 10% increase gives 1.1³ − 1 = 33.1% more volume.
+   - আয়তনের বেলায় (গোলক, ঘনক) দৈর্ঘ্য ঘন হয়: ১০% বাড়লে আয়তন বাড়ে 1.1³ − 1 = 33.1%।
 
    </blockquote>
    </details>
@@ -6004,29 +6004,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 54 square meters.** Side = ∛27 = 3 m, and the surface area of a cube is 6 × side² = 6 × 9 = 54 m².
+   **সঠিক উত্তর: (c) ৫৪ বর্গমিটার।** বাহু = ∛27 = ৩ মি., আর ঘনকের পৃষ্ঠতলের ক্ষেত্রফল 6 × বাহু² = 6 × 9 = ৫৪ মি.²।
 
-   A *cube* is a box whose six faces are equal squares. Its volume is side³ and its total surface area is the sum of the six square faces, 6 × side².
+   *ঘনক* হলো এমন বাক্স, যার ছয়টি তলই সমান বর্গ। এর আয়তন বাহু³ আর মোট পৃষ্ঠতলের ক্ষেত্রফল হলো ছয়টি বর্গাকার তলের যোগফল, অর্থাৎ 6 × বাহু²।
 
-   Step 1: side³ = 27 → side = 3 m.
-   Step 2: Area of one face = 3 × 3 = 9 m².
-   Step 3: Total surface area = 6 × 9 = **54 m²**.
+   ধাপ ১: বাহু³ = 27 → বাহু = ৩ মি.।
+   ধাপ ২: একটি তলের ক্ষেত্রফল = 3 × 3 = ৯ মি.²।
+   ধাপ ৩: মোট পৃষ্ঠতলের ক্ষেত্রফল = 6 × 9 = **৫৪ মি.²**।
 
-   - (a) 9 square meters — that is the area of only one face.
-   - (b) 18 square meters — that is only two faces.
-   - (d) None of them — wrong, because 54 is printed.
+   - (a) ৯ বর্গমিটার — এটি কেবল একটি তলের ক্ষেত্রফল।
+   - (b) ১৮ বর্গমিটার — এটি কেবল দুটি তলের।
+   - (d) কোনোটিই নয় — ভুল, কারণ ৫৪ তো ছাপাই আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Cube with side a | Formula |
+   | a বাহুর ঘনক | সূত্র |
    |---|---|
-   | Volume | a³ |
-   | Total surface area | 6a² |
-   | Lateral (4 walls) area | 4a² |
-   | Space diagonal | a√3 |
-   | Total edge length | 12a |
+   | আয়তন | a³ |
+   | মোট পৃষ্ঠতলের ক্ষেত্রফল | 6a² |
+   | পার্শ্বতলের (৪ দেয়াল) ক্ষেত্রফল | 4a² |
+   | কর্ণ (space diagonal) | a√3 |
+   | মোট ধারের দৈর্ঘ্য | 12a |
 
-   - Cuboid: volume = lbh, total surface area = 2(lb + bh + hl).
+   - আয়তঘন: আয়তন = lbh, মোট পৃষ্ঠতলের ক্ষেত্রফল = 2(lb + bh + hl)।
 
    </blockquote>
    </details>
