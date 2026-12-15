@@ -7590,23 +7590,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) a & b.** Pythagoras was an ancient Greek **philosopher** and **mathematician**, so both (a) and (b) are true.
+   **সঠিক উত্তর: (d) a ও b উভয়ই।** পিথাগোরাস ছিলেন প্রাচীন গ্রিক **দার্শনিক** ও **গণিতবিদ**, তাই (a) ও (b)— দুটিই সত্য।
 
-   Pythagoras lived in the 6th century BCE. As a **philosopher**, he founded a religious and philosophical group called the **Pythagorean brotherhood**, which taught ideas about the soul and about numbers as the basis of everything. His ideas later influenced Plato and Aristotle. As a **mathematician**, his name is on the famous **Pythagorean theorem**:
+   পিথাগোরাস বেঁচে ছিলেন খ্রিষ্টপূর্ব ষষ্ঠ শতকে। **দার্শনিক** হিসেবে তিনি **পিথাগোরীয় ভ্রাতৃসংঘ** নামে একটি ধর্মীয় ও দার্শনিক গোষ্ঠী গড়ে তোলেন, যারা আত্মা সম্পর্কে এবং সংখ্যাই যে সবকিছুর ভিত্তি— এই ধারণা শেখাত। তাঁর চিন্তা পরে প্লেটো ও অ্যারিস্টটলকে প্রভাবিত করে। **গণিতবিদ** হিসেবে তাঁর নামেই পরিচিত বিখ্যাত **পিথাগোরাসের উপপাদ্য**:
 
-   In a right-angled triangle, $a^2 + b^2 = c^2$, where $c$ is the *hypotenuse* (the longest side, opposite the right angle).
+   সমকোণী ত্রিভুজে $a^2 + b^2 = c^2$, যেখানে $c$ হলো *অতিভুজ* (সমকোণের বিপরীত দিকের দীর্ঘতম বাহু)।
 
-   (Historians debate how much of the mathematics he did himself, but standard references describe him as both.)
+   (ঐতিহাসিকেরা তর্ক করেন, গণিতের কতটুকু তিনি নিজে করেছিলেন; তবে প্রামাণ্য গ্রন্থগুলোতে তাঁকে দুই পরিচয়েই উল্লেখ করা হয়।)
 
-   Why the other options are wrong:
-   - **(a) Philosopher** alone is incomplete — he was also a mathematician.
-   - **(b) Mathematician** alone is incomplete — he was also a philosopher.
-   - **(c) Accountant** — he had nothing to do with accounting.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) দার্শনিক** একা বললে অসম্পূর্ণ— তিনি গণিতবিদও ছিলেন।
+   - **(b) গণিতবিদ** একা বললেও অসম্পূর্ণ— তিনি দার্শনিকও ছিলেন।
+   - **(c) হিসাবরক্ষক** — হিসাবরক্ষণের সঙ্গে তাঁর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
-   - Pythagoras: Greek philosopher and mathematician; founder of the Pythagorean school.
-   - Pythagorean theorem: $a^2 + b^2 = c^2$ for a right-angled triangle.
-   - Simple example: sides 3, 4 → hypotenuse 5, because $9 + 16 = 25$.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পিথাগোরাস: গ্রিক দার্শনিক ও গণিতবিদ; পিথাগোরীয় মতবাদের প্রতিষ্ঠাতা।
+   - পিথাগোরাসের উপপাদ্য: সমকোণী ত্রিভুজের জন্য $a^2 + b^2 = c^2$।
+   - সহজ উদাহরণ: বাহু ৩, ৪ → অতিভুজ ৫, কারণ $9 + 16 = 25$।
 
    </blockquote>
    </details>
@@ -7623,26 +7623,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Odysseus.** *Odysseus* was the lander of the **IM-1** mission by the US company **Intuitive Machines**. It landed near the Moon's south pole on **22 February 2024**.
+   **সঠিক উত্তর: (b) ওডিসিয়াস।** মার্কিন কোম্পানি **ইনটুইটিভ মেশিনস**-এর **আইএম-১** অভিযানের ল্যান্ডারটির নাম ছিল *ওডিসিয়াস*। এটি চাঁদের দক্ষিণ মেরুর কাছে অবতরণ করে **২০২৪ সালের ২২ ফেব্রুয়ারি**।
 
-   A *lander* is a spacecraft built to touch down gently on the surface of a moon or planet. Odysseus was launched on a SpaceX Falcon 9 rocket on 15 February 2024 and landed near the crater **Malapert A**, about 80° south. It landed at a tilt (on its side), but it still sent back useful data. This landing was important for three reasons:
-   - It was the **first Moon landing by a private company**.
-   - It was the **first US Moon landing since Apollo 17 in 1972**.
-   - It was the **southernmost Moon landing** made so far.
+   *ল্যান্ডার* হলো এমন মহাকাশযান, যা কোনো চাঁদ বা গ্রহের পৃষ্ঠে ধীরে নামার জন্য তৈরি। ওডিসিয়াস স্পেসএক্সের ফ্যালকন ৯ রকেটে উৎক্ষেপিত হয় ২০২৪ সালের ১৫ ফেব্রুয়ারি, আর নামে **মালাপার্ট এ** জ্বালামুখের কাছে, প্রায় ৮০° দক্ষিণে। এটি হেলে (একপাশে কাত হয়ে) নামলেও কাজের মতো তথ্য পাঠাতে সক্ষম হয়। এই অবতরণ তিনটি কারণে গুরুত্বপূর্ণ:
+   - এটি ছিল **কোনো বেসরকারি কোম্পানির প্রথম চন্দ্রাবতরণ**।
+   - এটি ছিল **১৯৭২ সালের অ্যাপোলো-১৭-এর পর যুক্তরাষ্ট্রের প্রথম চন্দ্রাবতরণ**।
+   - এটি ছিল এ পর্যন্ত **চাঁদের সবচেয়ে দক্ষিণে করা অবতরণ**।
 
-   Why the other options are wrong:
-   - **(a) Apollo-17** was NASA's last crewed Moon mission, in 1972.
-   - **(c) Chandrayaan-3** is an Indian mission; it landed near the south pole in August 2023.
-   - **(d) Luna-25** was a Russian mission that crashed on the Moon in August 2023.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) অ্যাপোলো-১৭** ছিল নাসার সর্বশেষ মানববাহী চন্দ্রাভিযান, ১৯৭২ সালে।
+   - **(c) চন্দ্রযান-৩** ভারতের অভিযান; এটি দক্ষিণ মেরুর কাছে নামে ২০২৩ সালের আগস্টে।
+   - **(d) লুনা-২৫** ছিল রাশিয়ার অভিযান, যা ২০২৩ সালের আগস্টে চাঁদে বিধ্বস্ত হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Mission | Country / company | Result |
+   | অভিযান | দেশ / কোম্পানি | ফল |
    |---|---|---|
-   | Odysseus (IM-1) | USA, Intuitive Machines | landed 22 Feb 2024, first private Moon landing |
-   | Chandrayaan-3 | India (ISRO) | landed near the south pole, August 2023 |
-   | Luna-25 | Russia | crashed, August 2023 |
-   | Apollo 17 | USA (NASA) | last crewed Moon landing, 1972 |
+   | ওডিসিয়াস (আইএম-১) | যুক্তরাষ্ট্র, ইনটুইটিভ মেশিনস | অবতরণ ২২ ফেব্রুয়ারি ২০২৪, প্রথম বেসরকারি চন্দ্রাবতরণ |
+   | চন্দ্রযান-৩ | ভারত (ইসরো) | দক্ষিণ মেরুর কাছে অবতরণ, আগস্ট ২০২৩ |
+   | লুনা-২৫ | রাশিয়া | বিধ্বস্ত, আগস্ট ২০২৩ |
+   | অ্যাপোলো ১৭ | যুক্তরাষ্ট্র (নাসা) | সর্বশেষ মানববাহী চন্দ্রাবতরণ, ১৯৭২ |
 
    </blockquote>
    </details>
@@ -7659,33 +7659,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Resolution No. 181.** On 29 November 1947 the UN General Assembly adopted Resolution 181 (II), which recommended dividing (partitioning) Palestine into an Arab state and a Jewish state.
+   **সঠিক উত্তর: (খ) প্রস্তাব নং ১৮১।** ১৯৪৭ সালের ২৯ নভেম্বর জাতিসংঘ সাধারণ পরিষদ ১৮১ (২) নম্বর প্রস্তাব গ্রহণ করে, যাতে ফিলিস্তিনকে একটি আরব রাষ্ট্র ও একটি ইহুদি রাষ্ট্রে ভাগ করার সুপারিশ করা হয়।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   After World War I, Britain ruled Palestine under a League of Nations *mandate* (a permission to govern a territory). In 1947 Britain handed the question of Palestine to the United Nations. The UN set up a committee called UNSCOP (UN Special Committee on Palestine) to study the problem. Based on its report, the General Assembly adopted **Resolution 181 (II)** on 29 November 1947. It recommended:
+   প্রথম বিশ্বযুদ্ধের পর ব্রিটেন লীগ অব নেশনসের *ম্যান্ডেট* (কোনো ভূখণ্ড শাসনের অনুমতি) নিয়ে ফিলিস্তিন শাসন করত। ১৯৪৭ সালে ব্রিটেন ফিলিস্তিন প্রশ্নটি জাতিসংঘের হাতে তুলে দেয়। জাতিসংঘ সমস্যাটি পর্যালোচনার জন্য আনস্কপ (ফিলিস্তিনবিষয়ক জাতিসংঘ বিশেষ কমিটি) নামে একটি কমিটি গঠন করে। এর প্রতিবেদনের ভিত্তিতে সাধারণ পরিষদ ১৯৪৭ সালের ২৯ নভেম্বর **১৮১ (২) নম্বর প্রস্তাব** গ্রহণ করে। এতে সুপারিশ করা হয়:
 
-   - an independent Arab state,
-   - an independent Jewish state, linked by an economic union,
-   - and a special international regime for the city of Jerusalem.
+   - একটি স্বাধীন আরব রাষ্ট্র,
+   - একটি স্বাধীন ইহুদি রাষ্ট্র, যারা একটি অর্থনৈতিক ইউনিয়নে যুক্ত থাকবে,
+   - এবং জেরুজালেম শহরের জন্য বিশেষ আন্তর্জাতিক ব্যবস্থাপনা।
 
-   The Jewish leadership accepted the plan, but the Palestinian Arabs and the Arab states rejected it. The plan was never put into effect as drawn. When the British mandate ended in May 1948, Israel declared its independence.
+   ইহুদি নেতৃত্ব পরিকল্পনাটি মেনে নেয়, কিন্তু ফিলিস্তিনি আরবরা ও আরব রাষ্ট্রগুলো তা প্রত্যাখ্যান করে। পরিকল্পনাটি যেভাবে আঁকা হয়েছিল, সেভাবে কখনোই কার্যকর হয়নি। ১৯৪৮ সালের মে মাসে ব্রিটিশ ম্যান্ডেট শেষ হলে ইসরায়েল স্বাধীনতা ঘোষণা করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 180, (গ) 160 and (ঘ) 161: these numbers are not the partition resolution. Only Resolution 181 is known as the Partition Plan.
+   - (ক) ১৮০, (গ) ১৬০ ও (ঘ) ১৬১: এই নম্বরগুলো দেশভাগ প্রস্তাবের নয়। কেবল ১৮১ নম্বর প্রস্তাবই ‘পার্টিশন প্ল্যান’ নামে পরিচিত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Resolution | UN General Assembly Resolution 181 (II) |
-   | Date adopted | 29 November 1947 |
-   | Vote (most cited) | 33 for, 13 against, 10 abstentions |
-   | Jerusalem | to be under a special international regime |
-   | Committee behind it | UNSCOP |
-   | Israel's independence | declared in May 1948, when the British mandate ended |
-   | 29 November today | International Day of Solidarity with the Palestinian People |
+   | প্রস্তাব | জাতিসংঘ সাধারণ পরিষদের প্রস্তাব ১৮১ (২) |
+   | গৃহীত হওয়ার তারিখ | ২৯ নভেম্বর ১৯৪৭ |
+   | ভোট (সর্বাধিক উদ্ধৃত) | পক্ষে ৩৩, বিপক্ষে ১৩, বিরত ১০ |
+   | জেরুজালেম | বিশেষ আন্তর্জাতিক ব্যবস্থাপনার অধীনে থাকার কথা ছিল |
+   | পেছনের কমিটি | আনস্কপ (UNSCOP) |
+   | ইসরায়েলের স্বাধীনতা | ঘোষিত হয় ১৯৪৮ সালের মে মাসে, ব্রিটিশ ম্যান্ডেট শেষ হলে |
+   | আজ ২৯ নভেম্বর | ফিলিস্তিনি জনগণের সঙ্গে আন্তর্জাতিক সংহতি দিবস |
 
    </blockquote>
    </details>
@@ -7702,29 +7702,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Climate change.** COP-28 was the 28th *Conference of the Parties* to the UN Framework Convention on Climate Change (UNFCCC). It was held in Dubai, United Arab Emirates, from 30 November to 12 December 2023.
+   **সঠিক উত্তর: (ঘ) জলবায়ু পরিবর্তন।** কপ-২৮ ছিল জাতিসংঘ জলবায়ু পরিবর্তন কাঠামো সনদের (ইউএনএফসিসিসি) ২৮তম *কনফারেন্স অব দ্য পার্টিজ*। এটি অনুষ্ঠিত হয় সংযুক্ত আরব আমিরাতের দুবাইয়ে, ২০২৩ সালের ৩০ নভেম্বর থেকে ১২ ডিসেম্বর পর্যন্ত।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   *COP* stands for **Conference of the Parties**. The "parties" are the countries that signed the **UNFCCC**, the UN treaty on climate change adopted at the 1992 Rio Earth Summit. These countries meet once a year to review progress and agree on new action against global warming. Each meeting gets a number: COP-28 was the 28th such meeting. It took place at Expo City, Dubai, in the UAE. A key result was the first *global stocktake* (a review of how far the world is from the Paris Agreement goals), which called for transitioning away from fossil fuels in energy systems.
+   *কপ (COP)* মানে **কনফারেন্স অব দ্য পার্টিজ**। এখানে ‘পার্টিজ’ বলতে বোঝায় সেসব দেশ, যারা **ইউএনএফসিসিসি**— ১৯৯২ সালের রিও আর্থ সামিটে গৃহীত জলবায়ু পরিবর্তনবিষয়ক জাতিসংঘ চুক্তিতে— স্বাক্ষর করেছে। এই দেশগুলো বছরে একবার বসে অগ্রগতি পর্যালোচনা করে এবং বৈশ্বিক উষ্ণায়ন ঠেকাতে নতুন পদক্ষেপে একমত হয়। প্রতিটি সম্মেলনের একটি নম্বর থাকে: কপ-২৮ ছিল এমন ২৮তম সম্মেলন। এটি হয় আমিরাতের দুবাইয়ের এক্সপো সিটিতে। এর একটি বড় ফল ছিল প্রথম *গ্লোবাল স্টকটেক* (প্যারিস চুক্তির লক্ষ্য থেকে বিশ্ব কতটা দূরে, তার পর্যালোচনা), যেখানে জ্বালানি ব্যবস্থায় জীবাশ্ম জ্বালানি থেকে সরে আসার আহ্বান জানানো হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) Refugees' rights: handled by UNHCR and the 1951 Refugee Convention, not by COP meetings.
-   - (খ) Energy security: energy is discussed at COP only as part of cutting emissions; energy security itself is the focus of bodies like the International Energy Agency.
-   - (গ) Maritime boundaries: governed by UNCLOS, the UN Convention on the Law of the Sea.
+   - (ক) শরণার্থীদের অধিকার: এটি দেখে ইউএনএইচসিআর ও ১৯৫১ সালের শরণার্থী সনদ, কপ সম্মেলন নয়।
+   - (খ) জ্বালানি নিরাপত্তা: কপে জ্বালানি নিয়ে আলোচনা হয় কেবল নিঃসরণ কমানোর অংশ হিসেবে; জ্বালানি নিরাপত্তা নিজে আন্তর্জাতিক জ্বালানি সংস্থার মতো প্রতিষ্ঠানের মূল বিষয়।
+   - (গ) সমুদ্রসীমা: এটি পরিচালিত হয় আনক্লস, অর্থাৎ জাতিসংঘ সমুদ্র আইন সনদ অনুযায়ী।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | COP | Year | Place | Known for |
+   | কপ | সাল | স্থান | যে কারণে পরিচিত |
    |---|---|---|---|
-   | COP-3 | 1997 | Kyoto, Japan | Kyoto Protocol |
-   | COP-21 | 2015 | Paris, France | Paris Agreement (keep warming well below 2°C) |
-   | COP-26 | 2021 | Glasgow, UK | Glasgow Climate Pact |
-   | COP-27 | 2022 | Sharm el-Sheikh, Egypt | Loss and damage fund agreed |
-   | COP-28 | 2023 | Dubai, UAE | First global stocktake |
-   | COP-29 | 2024 | Baku, Azerbaijan | Climate finance goal |
-   | COP-30 | 2025 | Belém, Brazil | first COP held in the Amazon region |
+   | কপ-৩ | ১৯৯৭ | কিয়োটো, জাপান | কিয়োটো প্রটোকল |
+   | কপ-২১ | ২০১৫ | প্যারিস, ফ্রান্স | প্যারিস চুক্তি (উষ্ণায়ন ২°সে-এর বেশ নিচে রাখা) |
+   | কপ-২৬ | ২০২১ | গ্লাসগো, যুক্তরাজ্য | গ্লাসগো ক্লাইমেট প্যাক্ট |
+   | কপ-২৭ | ২০২২ | শারম আল-শেখ, মিসর | লস অ্যান্ড ড্যামেজ তহবিলে সম্মতি |
+   | কপ-২৮ | ২০২৩ | দুবাই, আমিরাত | প্রথম গ্লোবাল স্টকটেক |
+   | কপ-২৯ | ২০২৪ | বাকু, আজারবাইজান | জলবায়ু অর্থায়নের লক্ষ্যমাত্রা |
+   | কপ-৩০ | ২০২৫ | বেলেঁ, ব্রাজিল | আমাজন অঞ্চলে অনুষ্ঠিত প্রথম কপ |
 
    </blockquote>
    </details>
@@ -7741,30 +7741,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) California.** Facebook's parent company, Meta Platforms, has its headquarters at 1 Hacker Way, Menlo Park, California, USA.
+   **সঠিক উত্তর: (খ) ক্যালিফোর্নিয়া।** ফেসবুকের মূল কোম্পানি মেটা প্ল্যাটফর্মসের সদর দপ্তর যুক্তরাষ্ট্রের ক্যালিফোর্নিয়ার মেনলো পার্কে, ১ হ্যাকার ওয়ে ঠিকানায়।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Facebook was started in 2004 by Mark Zuckerberg and his college friends at Harvard. As the company grew, it moved to California's Silicon Valley, the region south of San Francisco where many big technology companies are based. Its main campus is in **Menlo Park**, California (address: 1 Hacker Way). In October 2021 the company renamed itself **Meta Platforms**, but Facebook remains its main product and the headquarters stayed in Menlo Park.
+   ফেসবুকের যাত্রা শুরু ২০০৪ সালে, হার্ভার্ডে মার্ক জাকারবার্গ ও তাঁর কলেজবন্ধুদের হাত ধরে। কোম্পানিটি বড় হওয়ার সঙ্গে সঙ্গে সরে যায় ক্যালিফোর্নিয়ার সিলিকন ভ্যালিতে— সান ফ্রান্সিসকোর দক্ষিণের সেই অঞ্চলে, যেখানে বহু বড় প্রযুক্তি কোম্পানির ঘাঁটি। এর প্রধান ক্যাম্পাস ক্যালিফোর্নিয়ার **মেনলো পার্কে** (ঠিকানা: ১ হ্যাকার ওয়ে)। ২০২১ সালের অক্টোবরে কোম্পানিটি নিজের নাম বদলে রাখে **মেটা প্ল্যাটফর্মস**, তবে ফেসবুকই এর প্রধান পণ্য হিসেবে রয়ে গেছে এবং সদর দপ্তরও মেনলো পার্কেই আছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) Seattle: a city in Washington State; it is home to Amazon, not Facebook.
-   - (গ) Washington: Washington State hosts Microsoft (in Redmond) and Amazon (in Seattle). Washington, D.C. is the US capital. Neither is Facebook's base.
-   - (ঘ) New York: Meta has offices there, but not its headquarters.
+   - (ক) সিয়াটল: ওয়াশিংটন অঙ্গরাজ্যের একটি শহর; এখানে অ্যামাজনের ঘাঁটি, ফেসবুকের নয়।
+   - (গ) ওয়াশিংটন: ওয়াশিংটন অঙ্গরাজ্যে আছে মাইক্রোসফট (রেডমন্ডে) ও অ্যামাজন (সিয়াটলে)। আর ওয়াশিংটন ডি.সি. যুক্তরাষ্ট্রের রাজধানী। কোনোটিই ফেসবুকের ঘাঁটি নয়।
+   - (ঘ) নিউইয়র্ক: মেটার সেখানে অফিস আছে, কিন্তু সদর দপ্তর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Company | Headquarters |
+   | কোম্পানি | সদর দপ্তর |
    |---|---|
-   | Meta (Facebook, Instagram, WhatsApp) | Menlo Park, California |
-   | Google / Alphabet | Mountain View, California |
-   | Apple | Cupertino, California |
-   | Microsoft | Redmond, Washington |
-   | Amazon | Seattle, Washington |
+   | মেটা (ফেসবুক, ইনস্টাগ্রাম, হোয়াটসঅ্যাপ) | মেনলো পার্ক, ক্যালিফোর্নিয়া |
+   | গুগল / অ্যালফাবেট | মাউন্টেন ভিউ, ক্যালিফোর্নিয়া |
+   | অ্যাপল | কুপারটিনো, ক্যালিফোর্নিয়া |
+   | মাইক্রোসফট | রেডমন্ড, ওয়াশিংটন |
+   | অ্যামাজন | সিয়াটল, ওয়াশিংটন |
 
-   - Facebook founder: Mark Zuckerberg (2004).
-   - Rename to Meta: October 2021.
+   - ফেসবুকের প্রতিষ্ঠাতা: মার্ক জাকারবার্গ (২০০৪)।
+   - মেটা নামে নামকরণ: অক্টোবর ২০২১।
 
    </blockquote>
    </details>
@@ -7781,31 +7781,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 15 September.** The UN General Assembly declared 15 September as the International Day of Democracy in 2007, and the day was first observed in 2008.
+   **সঠিক উত্তর: (ক) ১৫ সেপ্টেম্বর।** জাতিসংঘ সাধারণ পরিষদ ২০০৭ সালে ১৫ সেপ্টেম্বরকে আন্তর্জাতিক গণতন্ত্র দিবস ঘোষণা করে, আর দিনটি প্রথম পালিত হয় ২০০৮ সালে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   On 8 November 2007 the UN General Assembly adopted **resolution 62/7**, which made 15 September each year the **International Day of Democracy**. The date was chosen because it matches the Universal Declaration on Democracy adopted by the Inter-Parliamentary Union (IPU). The first observance was on 15 September 2008. The day encourages governments to strengthen and protect democracy and reminds people that democracy needs public participation.
+   ২০০৭ সালের ৮ নভেম্বর জাতিসংঘ সাধারণ পরিষদ **৬২/৭ নম্বর প্রস্তাব** গ্রহণ করে, যার মাধ্যমে প্রতি বছরের ১৫ সেপ্টেম্বর হয়ে ওঠে **আন্তর্জাতিক গণতন্ত্র দিবস**। তারিখটি বেছে নেওয়া হয়, কারণ এটি আন্তঃপার্লামেন্টারি ইউনিয়ন (আইপিইউ) গৃহীত সর্বজনীন গণতন্ত্র ঘোষণাপত্রের সঙ্গে মেলে। প্রথম পালন হয় ২০০৮ সালের ১৫ সেপ্টেম্বর। দিনটি সরকারগুলোকে গণতন্ত্র সুসংহত ও সুরক্ষিত করতে উৎসাহ দেয় এবং মনে করিয়ে দেয় যে গণতন্ত্রের জন্য জনগণের অংশগ্রহণ দরকার।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) 15 October: this is Global Handwashing Day, not Democracy Day.
-   - (গ) 15 November: not the UN day for democracy.
-   - (ঘ) 15 December: not the UN day for democracy.
+   - (খ) ১৫ অক্টোবর: এটি বিশ্ব হাত ধোয়া দিবস, গণতন্ত্র দিবস নয়।
+   - (গ) ১৫ নভেম্বর: গণতন্ত্রের জন্য জাতিসংঘের নির্ধারিত দিন নয়।
+   - (ঘ) ১৫ ডিসেম্বর: গণতন্ত্রের জন্য জাতিসংঘের নির্ধারিত দিন নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Day | Date |
+   | দিবস | তারিখ |
    |---|---|
-   | International Day of Democracy | 15 September |
-   | International Day of Peace | 21 September |
-   | United Nations Day | 24 October |
-   | International Day for Tolerance | 16 November |
-   | Human Rights Day | 10 December |
-   | International Anti-Corruption Day | 9 December |
+   | আন্তর্জাতিক গণতন্ত্র দিবস | ১৫ সেপ্টেম্বর |
+   | আন্তর্জাতিক শান্তি দিবস | ২১ সেপ্টেম্বর |
+   | জাতিসংঘ দিবস | ২৪ অক্টোবর |
+   | আন্তর্জাতিক সহিষ্ণুতা দিবস | ১৬ নভেম্বর |
+   | মানবাধিকার দিবস | ১০ ডিসেম্বর |
+   | আন্তর্জাতিক দুর্নীতিবিরোধী দিবস | ৯ ডিসেম্বর |
 
-   - Established by: UN General Assembly resolution 62/7 (2007).
-   - First observed: 2008.
+   - প্রতিষ্ঠা: জাতিসংঘ সাধারণ পরিষদের প্রস্তাব ৬২/৭ (২০০৭)।
+   - প্রথম পালন: ২০০৮।
 
    </blockquote>
    </details>
