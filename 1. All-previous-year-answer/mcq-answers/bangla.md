@@ -12116,16 +12116,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) পান্ডুর (standard spelling 'পাণ্ডুর').** A pale colour made of white mixed with a little yellow (সাদাতে হলুদ মেশানো রং) is called 'পাণ্ডুর'.
+   **সঠিক উত্তর: (c) পান্ডুর (প্রমিত বানান ‘পাণ্ডুর’)।** সাদার সঙ্গে সামান্য হলুদ মেশানো ফ্যাকাশে রংকে বলা হয় ‘পাণ্ডুর’।
 
-   'পাণ্ডুর' describes a whitish-yellow, faded colour, the colour of a sick or very tired face. That is why we say "মুখ পাণ্ডুর হয়ে গেল" (the face went pale). The related noun *পাণ্ডু* also names jaundice-like paleness. Note that the printed option writes it as 'পান্ডুর'; the standard spelling uses *ণ্ড* (মূর্ধন্য ণ), because ণ comes before ট-বর্গ letters like ড.
+   ‘পাণ্ডুর’ বোঝায় সাদাটে-হলুদ, বিবর্ণ রং — অসুস্থ বা অত্যন্ত ক্লান্ত মুখের রং। সে কারণেই আমরা বলি ‘মুখ পাণ্ডুর হয়ে গেল’। সম্পর্কিত বিশেষ্য *পাণ্ডু*-ও জন্ডিসের মতো ফ্যাকাশে ভাব বোঝায়। খেয়াল করুন, মুদ্রিত অপশনে লেখা হয়েছে ‘পান্ডুর’; প্রমিত বানানে থাকে *ণ্ড* (মূর্ধন্য ণ), কারণ ড-এর মতো ট-বর্গের বর্ণের আগে ণ হয়।
 
-   Why the other options are wrong:
-   - **(a) হলদেটে** – yellowish in general; not the fixed one-word term for this mix.
-   - **(b) ফিকে** – faint or light (of any colour), not specifically white-yellow.
-   - **(d) বাসন্তি** – the bright yellow of spring (basanti colour), not pale white-yellow.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) হলদেটে** – সাধারণভাবে হলুদাভ; এই মিশ্রণের নির্দিষ্ট এক কথায় প্রকাশ নয়।
+   - **(b) ফিকে** – যেকোনো রঙের হালকা বা ক্ষীণ ভাব, বিশেষভাবে সাদা-হলুদ নয়।
+   - **(d) বাসন্তি** – বসন্তের উজ্জ্বল হলুদ (বাসন্তী রং), ফ্যাকাশে সাদা-হলুদ নয়।
 
-   **Remember for the exam** – one-word terms for colours:
+   **পরীক্ষার জন্য মনে রাখুন** – রংবিষয়ক এক কথায় প্রকাশ:
    - সাদা ও হলুদ মেশানো রং – পাণ্ডুর
    - কালো ও লাল মেশানো রং – কৃষ্ণলোহিত
    - নীল ও লাল মেশানো রং – বেগুনি
@@ -12141,13 +12141,13 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: অবিমৃষ্যকারী.** A person who acts without thinking about the future (যে ভবিষ্যৎ না ভেবে কাজ করে) is called 'অবিমৃষ্যকারী'.
+   **সঠিক উত্তর: অবিমৃষ্যকারী।** যে ভবিষ্যৎ না ভেবে কাজ করে, তাকে বলা হয় ‘অবিমৃষ্যকারী’।
 
-   The word has three parts: *অ* ("not") + *বিমৃষ্য* ("after careful thought") + *কারী* ("one who does"). So it means "one who acts without careful thought". Dictionaries also give the meaning *হঠকারী* (rash, hasty). The opposite word is *বিমৃষ্যকারী* or *পরিণামদর্শী* — a person who looks ahead before acting.
+   শব্দটির তিনটি অংশ: *অ* (‘না’) + *বিমৃষ্য* (‘ভালোভাবে ভেবে’) + *কারী* (‘যে করে’)। তাই এর অর্থ ‘যে ভালোভাবে না ভেবে কাজ করে’। অভিধানে অর্থ হিসেবে *হঠকারী*-ও দেওয়া আছে। এর বিপরীত শব্দ *বিমৃষ্যকারী* বা *পরিণামদর্শী* — যে কাজের আগে সামনের দিকটা ভেবে নেয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Phrase | One word |
+   | বাক্যাংশ | এক কথায় |
    |---|---|
    | যে ভবিষ্যৎ না ভেবে কাজ করে | অবিমৃষ্যকারী |
    | যে ভবিষ্যৎ ভেবে কাজ করে | পরিণামদর্শী |
@@ -12156,7 +12156,7 @@
    | যা পূর্বে ছিল এখন নেই | ভূতপূর্ব |
    | যা পূর্বে কখনো দেখা যায়নি | অদৃষ্টপূর্ব |
 
-   Spelling tip: write *ষ্য* (ষ + য-ফলা), not *ষ্ঠ* or *স্য*.
+   বানানের টিপ: লিখুন *ষ্য* (ষ + য-ফলা), *ষ্ঠ* বা *স্য* নয়।
 
    </blockquote>
    </details>
@@ -12173,18 +12173,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) প্রত্যক্ষ.** 'অক্ষির অভিমুখে' (facing the eye, right in front of one's eyes) is expressed in one word as 'প্রত্যক্ষ'.
+   **সঠিক উত্তর: (a) প্রত্যক্ষ।** ‘অক্ষির অভিমুখে’ (চোখের সামনে, একেবারে চোখ বরাবর) — এক কথায় প্রকাশ ‘প্রত্যক্ষ’।
 
-   *অক্ষি* means "eye". The word 'প্রত্যক্ষ' is made from *প্রতি* + *অক্ষি*, and here *প্রতি* means "towards / facing" (অভিমুখে). So 'প্রত্যক্ষ' means something directly before the eyes, seen first-hand, as in "প্রত্যক্ষদর্শী" (eye-witness). Three similar-looking phrases with অক্ষি are asked again and again, and each one has its own word, so learn them as a set.
+   *অক্ষি* মানে ‘চোখ’। ‘প্রত্যক্ষ’ শব্দটি গড়া হয়েছে *প্রতি* + *অক্ষি* দিয়ে, আর এখানে *প্রতি* মানে ‘অভিমুখে’। তাই ‘প্রত্যক্ষ’ বোঝায় এমন কিছু, যা সরাসরি চোখের সামনে, স্বচক্ষে দেখা, যেমন ‘প্রত্যক্ষদর্শী’। অক্ষি দিয়ে গড়া তিনটি কাছাকাছি চেহারার বাক্যাংশ পরীক্ষায় বারবার আসে, আর প্রতিটির আলাদা শব্দ আছে, তাই এগুলো একসঙ্গে শিখে নিন।
 
-   Why the other options are wrong:
-   - **(b) পরোক্ষ** – 'অক্ষির অগোচরে' (out of sight, indirect); the opposite of প্রত্যক্ষ.
-   - **(c) সমক্ষ** – 'অক্ষির সমীপে' (near the eye, in someone's presence). It is close in meaning, which is why the old key chose it, but the standard pairing for "অভিমুখে" is প্রত্যক্ষ.
-   - **(d) চাক্ষুস** – 'চক্ষুর সম্মুখে সংঘটিত' (happening before one's eyes); the standard spelling is চাক্ষুষ.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) পরোক্ষ** – ‘অক্ষির অগোচরে’ (দৃষ্টির বাইরে, পরোক্ষ); প্রত্যক্ষ-র বিপরীত।
+   - **(c) সমক্ষ** – ‘অক্ষির সমীপে’ (চোখের কাছে, কারও উপস্থিতিতে)। অর্থে কাছাকাছি, সে কারণেই পুরোনো উত্তরপত্রে এটি নেওয়া হয়েছিল, তবে ‘অভিমুখে’-র প্রমিত জোড়া প্রত্যক্ষ।
+   - **(d) চাক্ষুস** – ‘চক্ষুর সম্মুখে সংঘটিত’; প্রমিত বানান চাক্ষুষ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Phrase | One word |
+   | বাক্যাংশ | এক কথায় |
    |---|---|
    | অক্ষির অভিমুখে | প্রত্যক্ষ |
    | অক্ষির সমীপে | সমক্ষ |
@@ -12207,16 +12207,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) অনাহত.** Something that has not been hurt or struck (যা আঘাত পায়নি) is called 'অনাহত'.
+   **সঠিক উত্তর: (d) অনাহত।** যা আঘাত পায়নি, তাকে বলা হয় ‘অনাহত’।
 
-   'অনাহত' = *অন্* ("not") + *আহত* ("hurt, struck"). In Bangla, the negative prefix *অ* becomes *অন্* when the next word starts with a vowel, so ন + আহত becomes অনাহত. The same rule gives অন্ + আদর = অনাদর and অন্ + উপযুক্ত = অনুপযুক্ত.
+   ‘অনাহত’ = *অন্* (‘না’) + *আহত* (‘আঘাতপ্রাপ্ত’)। বাংলায় নঞর্থক উপসর্গ *অ* পরের শব্দ স্বরবর্ণ দিয়ে শুরু হলে *অন্* হয়ে যায়, তাই ন + আহত মিলে হয় অনাহত। একই নিয়মে অন্ + আদর = অনাদর এবং অন্ + উপযুক্ত = অনুপযুক্ত।
 
-   Why the other options are wrong:
-   - **(a) অনাঘাত** – not a standard Bangla word for this meaning.
-   - **(b) অনঘাত** – not a standard word either.
-   - **(c) অনাহুত** – looks similar but means 'যাকে ডাকা হয়নি' (uninvited), from আহুত = "called".
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) অনাঘাত** – এই অর্থে প্রমিত বাংলা শব্দ নয়।
+   - **(b) অনঘাত** – এটিও প্রমিত শব্দ নয়।
+   - **(c) অনাহুত** – দেখতে কাছাকাছি, কিন্তু এর অর্থ ‘যাকে ডাকা হয়নি’, এসেছে আহুত = ‘আহ্বান করা’ থেকে।
 
-   **Remember for the exam** – look-alike pairs:
+   **পরীক্ষার জন্য মনে রাখুন** – কাছাকাছি চেহারার জোড়া:
    - যা আঘাত পায়নি – অনাহত
    - যাকে ডাকা হয়নি / বিনা নিমন্ত্রণে আগত – অনাহূত / রবাহূত
    - যার ঘ্রাণ নেওয়া হয়নি – অনাঘ্রাত
@@ -12238,16 +12238,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) কৃতবিদ্য.** A person who has gained learning (যিনি বিদ্যা লাভ করিয়াছেন) is called 'কৃতবিদ্য'.
+   **সঠিক উত্তর: (b) কৃতবিদ্য।** যিনি বিদ্যা লাভ করিয়াছেন, তাঁকে বলা হয় ‘কৃতবিদ্য’।
 
-   The word joins *কৃত* ("done, achieved") and *বিদ্যা* ("learning"). It is a *বহুব্রীহি* compound: "কৃত বিদ্যা যার" (one whose learning is complete). When the compound describes a person, the long *আ* at the end of বিদ্যা is shortened, so the correct form is 'কৃতবিদ্য', not 'কৃতবিদ্যা'. The same pattern appears in words like *কৃতকার্য* (successful) and *কৃতজ্ঞ* (grateful).
+   শব্দটি গড়া হয়েছে *কৃত* (‘সম্পন্ন, অর্জিত’) ও *বিদ্যা* (‘জ্ঞান’) মিলিয়ে। এটি *বহুব্রীহি* সমাস: ‘কৃত বিদ্যা যার’। সমাসটি যখন কোনো ব্যক্তিকে বোঝায়, তখন বিদ্যা-র শেষের দীর্ঘ *আ* সংক্ষিপ্ত হয়ে যায়, তাই শুদ্ধ রূপ ‘কৃতবিদ্য’, ‘কৃতবিদ্যা’ নয়। একই ধরন দেখা যায় *কৃতকার্য* (সফল) ও *কৃতজ্ঞ* (উপকার স্বীকারকারী) শব্দে।
 
-   Why the other options are wrong:
-   - **(a) কৃতবিদ্যা** – keeps the final আ, so it is the wrong form for describing a person.
-   - **(c) কৃতবিদ্যান** – not a real word.
-   - **(d) কৃতবিদ্দান** – not a real word.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) কৃতবিদ্যা** – শেষের আ রয়ে গেছে, তাই ব্যক্তি বোঝাতে এটি ভুল রূপ।
+   - **(c) কৃতবিদ্যান** – প্রকৃত শব্দ নয়।
+   - **(d) কৃতবিদ্দান** – প্রকৃত শব্দ নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
    - যিনি বিদ্যা লাভ করেছেন – কৃতবিদ্য
    - যিনি উপকারীর উপকার স্বীকার করেন – কৃতজ্ঞ
    - যে উপকারীর অপকার করে – কৃতঘ্ন
@@ -12271,24 +12271,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সপ্তম.** By total number of speakers (native + second-language), Bengali is the **7th** most spoken language in the world.
+   **সঠিক উত্তর: (ক) সপ্তম।** মোট ভাষাভাষীর সংখ্যা (মাতৃভাষী + দ্বিতীয় ভাষা হিসেবে ব্যবহারকারী) অনুযায়ী বাংলা বিশ্বের **৭ম** সর্বাধিক কথিত ভাষা।
 
-   **Why:** "ভাষাভাষী জনসংখ্যা" means everyone who speaks the language. The language catalogue *Ethnologue*, the standard source for these rankings, puts Bengali 7th in total speakers (about 274 million). The top languages by total speakers are English, Mandarin Chinese, Hindi, Spanish, Modern Standard Arabic, French, then Bengali, with Portuguese 8th. Counting only **native speakers** (people whose mother tongue is Bengali, about 240 million), Bengali ranks **6th**. Older books said 4th or 5th, because counts change from edition to edition.
+   **কারণ:** ‘ভাষাভাষী জনসংখ্যা’ বলতে বোঝায় যাঁরা ভাষাটি বলেন, তাঁদের সবাইকে। এই তালিকার প্রমিত সূত্র ভাষাতালিকা *Ethnologue* মোট ভাষাভাষীর হিসাবে বাংলাকে রেখেছে ৭ম স্থানে (প্রায় ২৭৪ মিলিয়ন)। মোট ভাষাভাষী অনুযায়ী শীর্ষ ভাষাগুলো হলো ইংরেজি, ম্যান্ডারিন চীনা, হিন্দি, স্প্যানিশ, আধুনিক প্রমিত আরবি, ফরাসি, তারপর বাংলা, আর ৮ম পর্তুগিজ। কেবল **মাতৃভাষী** ধরলে (যাঁদের মাতৃভাষা বাংলা, প্রায় ২৪০ মিলিয়ন) বাংলার অবস্থান **৬ষ্ঠ**। পুরোনো বইয়ে ৪র্থ বা ৫ম বলা হতো, কারণ সংস্করণে সংস্করণে হিসাব বদলায়।
 
-   **Why the others are wrong:**
-   - (খ) ষষ্ঠ — this is the current rank by **native** speakers only, not by all speakers.
-   - (গ) চতুর্থ — an old figure from older textbooks.
-   - (ঘ) পঞ্চম — an older native-speaker rank; no longer correct for either count.
+   **বাকিগুলো কেন ভুল:**
+   - (খ) ষষ্ঠ — এটি কেবল **মাতৃভাষী** অনুযায়ী বর্তমান অবস্থান, সব ভাষাভাষী অনুযায়ী নয়।
+   - (গ) চতুর্থ — পুরোনো পাঠ্যবইয়ের পুরোনো হিসাব।
+   - (ঘ) পঞ্চম — মাতৃভাষী অনুযায়ী পুরোনো অবস্থান; এখন কোনো হিসাবেই সঠিক নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Value |
+   | তথ্য | মান |
    |---|---|
-   | Rank by total speakers (Ethnologue) | 7th |
-   | Rank by native speakers | 6th (older sources: 5th) |
-   | International Mother Language Day | 21 February (UNESCO declared it on 17 November 1999) |
-   | Bengali made a state language of Pakistan | 1956 constitution |
-   | Script | Bengali script, from Brahmi |
+   | মোট ভাষাভাষী অনুযায়ী অবস্থান (Ethnologue) | ৭ম |
+   | মাতৃভাষী অনুযায়ী অবস্থান | ৬ষ্ঠ (পুরোনো সূত্রে: ৫ম) |
+   | আন্তর্জাতিক মাতৃভাষা দিবস | ২১ ফেব্রুয়ারি (ইউনেস্কো ঘোষণা দেয় ১৭ নভেম্বর ১৯৯৯) |
+   | পাকিস্তানের রাষ্ট্রভাষা হিসেবে বাংলার স্বীকৃতি | ১৯৫৬ সালের সংবিধানে |
+   | লিপি | বাংলা লিপি, ব্রাহ্মী থেকে উদ্ভূত |
 
    </blockquote>
    </details>
@@ -12305,20 +12305,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) মিথিলা.** ব্রজবুলি grew out of the language of মিথিলা (Maithili) mixed with Bangla.
+   **সঠিক উত্তর: (খ) মিথিলা।** ব্রজবুলি গড়ে উঠেছে মিথিলার ভাষা (মৈথিলি) ও বাংলার মিশ্রণে।
 
-   ব্রজবুলি is an *artificial literary language* (কৃত্রিম কাব্যভাষা). People never spoke it at home; poets used it only to write Vaishnava songs (বৈষ্ণব পদাবলি) about Radha and Krishna. It started with the 14th–15th century poet **বিদ্যাপতি** of মিথিলা, who wrote in Maithili. Bengali poets loved his songs and imitated them, mixing Maithili with Bangla, and so ব্রজবুলি was born. The name comes from *ব্রজধাম*, Krishna's land, because the songs describe Krishna's life there. Banglapedia notes that the form is now extinct.
+   ব্রজবুলি একটি *কৃত্রিম কাব্যভাষা*। এই ভাষায় কেউ কখনো ঘরে কথা বলেনি; কবিরা একে ব্যবহার করতেন কেবল রাধা-কৃষ্ণ বিষয়ক বৈষ্ণব পদাবলি রচনায়। এর সূচনা চতুর্দশ–পঞ্চদশ শতকে মিথিলার কবি **বিদ্যাপতির** হাতে, যিনি লিখতেন মৈথিলিতে। বাঙালি কবিরা তাঁর পদ ভালোবেসে সেগুলোর অনুকরণ করেন, মৈথিলির সঙ্গে মেশান বাংলা, আর এভাবেই জন্ম নেয় ব্রজবুলি। নামটি এসেছে *ব্রজধাম*, কৃষ্ণের লীলাভূমি থেকে, কারণ পদগুলোতে বর্ণিত হয় সেখানে কৃষ্ণের জীবন। বাংলাপিডিয়া জানাচ্ছে, এই ভাষারীতি এখন বিলুপ্ত।
 
-   Why the other options are wrong:
-   - **(ক) আসাম** – Assamese poets (like Sankardev) also used ব্রজবুলি later, but it did not come from Assam.
-   - **(গ) গৌড়** – the old name of Bengal's region; not the source.
-   - **(ঘ) পশ্চিমবঙ্গ** – Bengali poets used it, but its base is the Maithili language of Mithila.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) আসাম** – আসামের কবিরাও (যেমন শঙ্করদেব) পরে ব্রজবুলি ব্যবহার করেছেন, তবে এটি আসাম থেকে আসেনি।
+   - **(গ) গৌড়** – বাংলা অঞ্চলের পুরোনো নাম; উৎস নয়।
+   - **(ঘ) পশ্চিমবঙ্গ** – বাঙালি কবিরা এটি ব্যবহার করেছেন, তবে এর ভিত্তি মিথিলার মৈথিলি ভাষা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
    - ব্রজবুলি = মৈথিলি + বাংলা মিশ্রণে কৃত্রিম সাহিত্যিক ভাষা
-   - First master: বিদ্যাপতি (মিথিলার কবি, called "মৈথিল কোকিল")
-   - Best Bengali poet in ব্রজবুলি: গোবিন্দদাস কবিরাজ
-   - Rabindranath wrote *ভানুসিংহ ঠাকুরের পদাবলী* in ব্রজবুলি
+   - প্রথম শ্রেষ্ঠ কবি: বিদ্যাপতি (মিথিলার কবি, যাঁকে বলা হয় ‘মৈথিল কোকিল’)
+   - ব্রজবুলিতে শ্রেষ্ঠ বাঙালি কবি: গোবিন্দদাস কবিরাজ
+   - রবীন্দ্রনাথ ব্রজবুলিতে লেখেন *ভানুসিংহ ঠাকুরের পদাবলী*
 
    </blockquote>
    </details>
@@ -12335,25 +12335,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) লেখা ও বলা.** Speaking and writing are the *productive* (উৎপাদনমূলক) language skills, because in them we create language ourselves.
+   **সঠিক উত্তর: (ঘ) লেখা ও বলা।** বলা ও লেখা হলো *উৎপাদনমূলক* ভাষা-দক্ষতা, কারণ এখানে আমরা নিজেরাই ভাষা তৈরি করি।
 
-   There are four basic language skills: listening, speaking, reading and writing. Language teachers split them into two groups. *Receptive skills* (গ্রহণমূলক দক্ষতা) are listening and reading: we take in language made by someone else. *Productive skills* (উৎপাদনমূলক দক্ষতা) are speaking and writing: we produce our own sentences. Each group has one spoken skill and one written skill.
+   ভাষার মৌলিক দক্ষতা চারটি: শোনা, বলা, পড়া ও লেখা। ভাষাশিক্ষকেরা এগুলোকে দুই দলে ভাগ করেন। *গ্রহণমূলক দক্ষতা* হলো শোনা ও পড়া: এখানে আমরা অন্যের তৈরি ভাষা গ্রহণ করি। *উৎপাদনমূলক দক্ষতা* হলো বলা ও লেখা: এখানে আমরা নিজের বাক্য তৈরি করি। প্রতিটি দলে একটি মৌখিক ও একটি লিখিত দক্ষতা থাকে।
 
-   Why the other options are wrong:
-   - **(ক) শোনা ও বলা** – শোনা is receptive.
-   - **(খ) লেখা ও পড়া** – পড়া is receptive.
-   - **(গ) বলা ও পড়া** – পড়া is receptive.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) শোনা ও বলা** – শোনা গ্রহণমূলক।
+   - **(খ) লেখা ও পড়া** – পড়া গ্রহণমূলক।
+   - **(গ) বলা ও পড়া** – পড়া গ্রহণমূলক।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Skill | Type | Medium |
+   | দক্ষতা | ধরন | মাধ্যম |
    |---|---|---|
-   | শোনা (listening) | গ্রহণমূলক | মৌখিক |
-   | পড়া (reading) | গ্রহণমূলক | লিখিত |
-   | বলা (speaking) | উৎপাদনমূলক | মৌখিক |
-   | লেখা (writing) | উৎপাদনমূলক | লিখিত |
+   | শোনা | গ্রহণমূলক | মৌখিক |
+   | পড়া | গ্রহণমূলক | লিখিত |
+   | বলা | উৎপাদনমূলক | মৌখিক |
+   | লেখা | উৎপাদনমূলক | লিখিত |
 
-   Natural order of learning a mother tongue: শোনা → বলা → পড়া → লেখা.
+   মাতৃভাষা শেখার স্বাভাবিক ক্রম: শোনা → বলা → পড়া → লেখা।
 
    </blockquote>
    </details>
@@ -12370,19 +12370,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ৭ম.** By the total number of people who speak it, Bangla is the 7th largest language in the world.
+   **সঠিক উত্তর: (গ) ৭ম।** যাঁরা বাংলা বলেন তাঁদের মোট সংখ্যার হিসাবে বাংলা বিশ্বের ৭ম বৃহত্তম ভাষা।
 
-   Rankings of languages depend on what you count. *Native speakers* (মাতৃভাষী) are people who learned the language as their first language. *Total speakers* (মোট ভাষাভাষী) adds people who use it as a second language too. Ethnologue, the standard catalogue of world languages, puts Bangla at about 27–28 crore (270–280 million) total speakers, which is 7th in the world. By native speakers alone, Bangla ranks 5th–6th depending on the edition. The question asks about "ভাষাভাষী জনসংখ্যা" (number of speakers), so the total-speaker rank, 7th, is the best fit. Older guides printed 4th or 5th, so be careful which measure an exam means.
+   ভাষার ক্রম নির্ভর করে কী গোনা হচ্ছে তার ওপর। *মাতৃভাষী* হলেন তাঁরা, যাঁরা ভাষাটি প্রথম ভাষা হিসেবে শিখেছেন। *মোট ভাষাভাষী* হিসাবে এর সঙ্গে যোগ হন যাঁরা একে দ্বিতীয় ভাষা হিসেবে ব্যবহার করেন। বিশ্বের ভাষার প্রমিত তালিকা Ethnologue বাংলার মোট ভাষাভাষী ধরে প্রায় ২৭–২৮ কোটি (২৭০–২৮০ মিলিয়ন), যা বিশ্বে ৭ম। কেবল মাতৃভাষী ধরলে সংস্করণভেদে বাংলার অবস্থান ৫ম–৬ষ্ঠ। প্রশ্নে জানতে চাওয়া হয়েছে ‘ভাষাভাষী জনসংখ্যা’, তাই মোট ভাষাভাষী অনুযায়ী অবস্থান ৭ম-ই সবচেয়ে মানানসই। পুরোনো গাইডে ছাপা হতো ৪র্থ বা ৫ম, তাই পরীক্ষায় কোন মাপকাঠি বোঝানো হচ্ছে সেদিকে খেয়াল রাখুন।
 
-   Why the other options are wrong:
-   - **(ক) ৫ম** – an older or mother-tongue-only rank, not the current total-speaker rank.
-   - **(খ) ৬ষ্ঠ** – Bangla's rank by native speakers in some recent lists, not total speakers.
-   - **(ঘ) ৮ম** – no standard list puts Bangla 8th.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ৫ম** – পুরোনো হিসাব বা কেবল মাতৃভাষী অনুযায়ী অবস্থান, মোট ভাষাভাষীর বর্তমান অবস্থান নয়।
+   - **(খ) ৬ষ্ঠ** – কিছু সাম্প্রতিক তালিকায় মাতৃভাষী অনুযায়ী বাংলার অবস্থান, মোট ভাষাভাষী অনুযায়ী নয়।
+   - **(ঘ) ৮ম** – কোনো প্রমিত তালিকাতেই বাংলাকে ৮ম রাখা হয়নি।
 
-   **Remember for the exam:**
-   - Total speakers: ৭ম (about 27.8 crore, Ethnologue/Forbes India 2024)
-   - Native speakers (মাতৃভাষা হিসেবে): ৫ম–৬ষ্ঠ
-   - Top three by total speakers: English, Mandarin Chinese, Hindi
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মোট ভাষাভাষী: ৭ম (প্রায় ২৭.৮ কোটি, Ethnologue/Forbes India ২০২৪)
+   - মাতৃভাষা হিসেবে: ৫ম–৬ষ্ঠ
+   - মোট ভাষাভাষীতে শীর্ষ তিন: ইংরেজি, ম্যান্ডারিন চীনা, হিন্দি
    - বাংলা বাংলাদেশের রাষ্ট্রভাষা; ভারতের পশ্চিমবঙ্গ, ত্রিপুরা ও আসামের বরাক উপত্যকায় প্রচলিত
 
    </blockquote>
@@ -12400,18 +12400,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) সংস্কৃত ও আরবি.** Bangla dictionaries trace 'মিনতি' to a blend of the Sanskrit word 'বিনতি' and the Arabic word 'মিন্নত'.
+   **সঠিক উত্তর: (a) সংস্কৃত ও আরবি।** বাংলা অভিধানে ‘মিনতি’ শব্দটির উৎস ধরা হয় সংস্কৃত ‘বিনতি’ ও আরবি ‘মিন্নত’-এর মিশ্রণ।
 
-   A *মিশ্র শব্দ* (hybrid word) is a word built from parts of two different languages. Both source words mean almost the same thing: Sanskrit *বিনতি* means "humility, humble request", and Arabic *মিন্নত* (minnat) means "request, entreaty". In Bangla the two merged, giving 'মিনতি' — a humble, pleading request, as in "আমার মিনতি রাখো". So it is a mix of Sanskrit and Arabic.
+   *মিশ্র শব্দ* হলো দুই ভিন্ন ভাষার অংশ মিলিয়ে গড়া শব্দ। উৎস শব্দ দুটির অর্থও প্রায় এক: সংস্কৃত *বিনতি* মানে ‘বিনয়, বিনীত অনুরোধ’, আর আরবি *মিন্নত* মানে ‘অনুরোধ, আকুতি’। বাংলায় দুটি মিলেমিশে হয়েছে ‘মিনতি’ — বিনীত, আকুল অনুরোধ, যেমন ‘আমার মিনতি রাখো’। তাই এটি সংস্কৃত ও আরবির মিশ্রণ।
 
-   Why the other options are wrong:
-   - **(b) আরবি ও ফারসি** – no Persian element is involved.
-   - **(c) সংস্কৃত ও পর্তুগিজ** – no Portuguese element is involved.
-   - **(d) দেশীয় ও পর্তুগিজ** – neither part is দেশি or Portuguese.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) আরবি ও ফারসি** – এতে ফারসি কোনো উপাদান নেই।
+   - **(c) সংস্কৃত ও পর্তুগিজ** – এতে পর্তুগিজ কোনো উপাদান নেই।
+   - **(d) দেশীয় ও পর্তুগিজ** – কোনো অংশই দেশি বা পর্তুগিজ নয়।
 
-   **Remember for the exam** – common মিশ্র শব্দ:
+   **পরীক্ষার জন্য মনে রাখুন** – প্রচলিত মিশ্র শব্দ:
 
-   | শব্দ | Made of |
+   | শব্দ | গঠন |
    |---|---|
    | রাজা-বাদশা | তৎসম + ফারসি |
    | হাট-বাজার | বাংলা + ফারসি |
@@ -12434,18 +12434,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) তুর্কি.** 'দারোগা' (police officer in charge of a police station) is listed as a Turkish word in Bangla grammar books.
+   **সঠিক উত্তর: (c) তুর্কি।** ‘দারোগা’ (থানার দায়িত্বপ্রাপ্ত পুলিশ কর্মকর্তা) শব্দটি বাংলা ব্যাকরণ বইয়ে তুর্কি শব্দ হিসেবে তালিকাভুক্ত।
 
-   Bangla took many words from other languages through history. Turkish-speaking rulers and soldiers came to Bengal in the medieval period, so many words about government, war and household service came from Turkish. 'দারোগা' entered Bangla during that time of Turkish and Mughal rule, and the NCTB grammar book lists it under তুর্কি শব্দ together with চাকর, চাকু, তোপ and বাবুর্চি.
+   ইতিহাসের ধারায় বাংলা বহু ভাষা থেকে শব্দ নিয়েছে। মধ্যযুগে বাংলায় এসেছিলেন তুর্কিভাষী শাসক ও সৈনিকেরা, তাই শাসন, যুদ্ধ ও গৃহপরিচর্যাবিষয়ক বহু শব্দ এসেছে তুর্কি থেকে। তুর্কি ও মুঘল শাসনের সেই সময়েই ‘দারোগা’ বাংলায় ঢোকে, আর এনসিটিবির ব্যাকরণ বই একে তুর্কি শব্দের তালিকায় রাখে চাকর, চাকু, তোপ ও বাবুর্চির সঙ্গে।
 
-   Why the other options are wrong:
-   - **(a) আরবি** – Arabic gave religious and legal words like আল্লাহ, কোরআন, আদালত, উকিল.
-   - **(b) ফারসি** – Persian gave many administrative words like খাজনা, দরবার, দোকান, but 'দারোগা' is classed as Turkish in the textbooks.
-   - **(d) পর্তুগিজ** – Portuguese gave words like আনারস, আলমারি, চাবি, বালতি.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) আরবি** – আরবি থেকে এসেছে ধর্ম ও আইনবিষয়ক শব্দ, যেমন আল্লাহ, কোরআন, আদালত, উকিল।
+   - **(b) ফারসি** – ফারসি থেকে এসেছে প্রশাসনবিষয়ক বহু শব্দ, যেমন খাজনা, দরবার, দোকান, তবে পাঠ্যবইয়ে ‘দারোগা’-কে তুর্কি হিসেবেই শ্রেণিবদ্ধ করা হয়।
+   - **(d) পর্তুগিজ** – পর্তুগিজ থেকে এসেছে আনারস, আলমারি, চাবি, বালতির মতো শব্দ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Source | Example words |
+   | উৎস | উদাহরণ শব্দ |
    |---|---|
    | তুর্কি | দারোগা, চাকর, চাকু, তোপ, বাবুর্চি, কাঁচি, বেগম, লাশ, উজবুক |
    | পর্তুগিজ | আনারস, আলপিন, আলমারি, গির্জা, চাবি, পাউরুটি, বালতি |
@@ -12469,16 +12469,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) পরি + ঈক্ষা.** 'পরীক্ষা' is formed by joining the prefix 'পরি' with the word 'ঈক্ষা' (seeing, examining).
+   **সঠিক উত্তর: (c) পরি + ঈক্ষা।** ‘পরীক্ষা’ শব্দটি গঠিত হয়েছে ‘পরি’ উপসর্গের সঙ্গে ‘ঈক্ষা’ (দেখা, পর্যবেক্ষণ) শব্দ যুক্ত হয়ে।
 
-   This is a *স্বরসন্ধি* (vowel sandhi). Sandhi means the joining of two sounds that sit side by side. Here the last sound of 'পরি' is হ্রস্ব ই (short i) and the first sound of 'ঈক্ষা' is দীর্ঘ ঈ (long ī). The rule is: ই/ঈ + ই/ঈ = ঈ. So ই + ঈ merge into one long ঈ, and we get পরীক্ষা. When we split the word (সন্ধি বিচ্ছেদ), we must write each part in its own original form: 'পরি' (with short ই) and 'ঈক্ষা' (with long ঈ).
+   এটি *স্বরসন্ধি*। সন্ধি মানে পাশাপাশি বসা দুটি ধ্বনির মিলন। এখানে ‘পরি’-র শেষ ধ্বনি হ্রস্ব ই আর ‘ঈক্ষা’-র প্রথম ধ্বনি দীর্ঘ ঈ। নিয়ম হলো: ই/ঈ + ই/ঈ = ঈ। তাই ই + ঈ মিলে হয় একটি দীর্ঘ ঈ, আর পাই পরীক্ষা। সন্ধি বিচ্ছেদ করার সময় প্রতিটি অংশ লিখতে হয় তার নিজস্ব মূল রূপে: ‘পরি’ (হ্রস্ব ই সহ) ও ‘ঈক্ষা’ (দীর্ঘ ঈ সহ)।
 
-   Why the other options are wrong:
-   - **(a) পরি + ইক্ষা** – the base word is 'ঈক্ষা' with long ঈ; 'ইক্ষা' does not exist.
-   - **(b) পরী + ঈক্ষা** – the prefix is 'পরি' with short ই, not 'পরী'.
-   - **(d) পর + ইক্ষা** – wrong on both sides.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) পরি + ইক্ষা** – মূল শব্দ দীর্ঘ ঈ-যুক্ত ‘ঈক্ষা’; ‘ইক্ষা’ বলে কোনো শব্দ নেই।
+   - **(b) পরী + ঈক্ষা** – উপসর্গটি হ্রস্ব ই-যুক্ত ‘পরি’, ‘পরী’ নয়।
+   - **(d) পর + ইক্ষা** – দুই দিকেই ভুল।
 
-   **Remember for the exam** – the same rule (ই/ঈ + ই/ঈ = ঈ):
+   **পরীক্ষার জন্য মনে রাখুন** – একই নিয়ম (ই/ঈ + ই/ঈ = ঈ):
    - অতি + ইত = অতীত
    - রবি + ইন্দ্র = রবীন্দ্র
    - প্রতি + ঈক্ষা = প্রতীক্ষা
