@@ -6984,31 +6984,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2015.** Sheikh Hasina received the UN's "Champions of the Earth" award in 2015, in the *Policy Leadership* category.
+   **সঠিক উত্তর: (b) ২০১৫।** শেখ হাসিনা জাতিসংঘের ‘চ্যাম্পিয়নস অব দ্য আর্থ’ পুরস্কার পান ২০১৫ সালে, *পলিসি লিডারশিপ* ক্যাটাগরিতে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   *Champions of the Earth* is the highest environmental award of the United Nations. It is given every year by the UN Environment Programme (UNEP). On 27 September 2015, at the end of the UN Sustainable Development Summit in New York, UNEP Executive Director Achim Steiner gave the award to Sheikh Hasina. UNEP praised Bangladesh's early steps against climate change, such as:
+   *চ্যাম্পিয়নস অব দ্য আর্থ* জাতিসংঘের সর্বোচ্চ পরিবেশ পুরস্কার। এটি প্রতি বছর দেয় জাতিসংঘ পরিবেশ কর্মসূচি (ইউএনইপি)। ২০১৫ সালের ২৭ সেপ্টেম্বর নিউইয়র্কে জাতিসংঘ টেকসই উন্নয়ন সম্মেলনের শেষে ইউএনইপির নির্বাহী পরিচালক আখিম স্টাইনার শেখ হাসিনার হাতে পুরস্কারটি তুলে দেন। ইউএনইপি জলবায়ু পরিবর্তন মোকাবিলায় বাংলাদেশের আগাম পদক্ষেপগুলোর প্রশংসা করে, যেমন:
 
-   - adding environmental protection to the Constitution (Article 18A, 2011),
-   - setting up the Bangladesh Climate Change Trust Fund from the country's own money,
-   - the Bangladesh Climate Change Strategy and Action Plan (2009).
+   - সংবিধানে পরিবেশ সংরক্ষণ যুক্ত করা (১৮ক অনুচ্ছেদ, ২০১১),
+   - দেশের নিজস্ব অর্থে বাংলাদেশ জলবায়ু পরিবর্তন ট্রাস্ট ফান্ড গঠন,
+   - বাংলাদেশ ক্লাইমেট চেঞ্জ স্ট্র্যাটেজি অ্যান্ড অ্যাকশন প্ল্যান (২০০৯)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **2017:** not the year of this award.
-   - **2018:** in 2018 she received the "Global Women's Leadership Award" and the IPS International Achievement Award.
-   - **2019:** in 2019 she received the "Vaccine Hero" award from GAVI.
+   - **২০১৭:** এই পুরস্কারের বছর নয়।
+   - **২০১৮:** ২০১৮ সালে তিনি ‘গ্লোবাল উইমেন্স লিডারশিপ অ্যাওয়ার্ড’ ও আইপিএস ইন্টারন্যাশনাল অ্যাচিভমেন্ট অ্যাওয়ার্ড পান।
+   - **২০১৯:** ২০১৯ সালে তিনি গ্যাভির কাছ থেকে ‘ভ্যাকসিন হিরো’ পুরস্কার পান।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Award | Year |
+   | পুরস্কার | সাল |
    |---|---|
-   | Champions of the Earth (UNEP) | 2015 |
-   | ICT Sustainable Development Award (ITU) | 2015 |
-   | Agent of Change Award | 2016 |
-   | Planet 50-50 Champion (UN Women) | 2016 |
-   | Vaccine Hero (GAVI) | 2019 |
+   | চ্যাম্পিয়নস অব দ্য আর্থ (ইউএনইপি) | ২০১৫ |
+   | আইসিটি সাসটেইনেবল ডেভেলপমেন্ট অ্যাওয়ার্ড (আইটিইউ) | ২০১৫ |
+   | এজেন্ট অব চেঞ্জ অ্যাওয়ার্ড | ২০১৬ |
+   | প্ল্যানেট ৫০-৫০ চ্যাম্পিয়ন (ইউএন উইমেন) | ২০১৬ |
+   | ভ্যাকসিন হিরো (গ্যাভি) | ২০১৯ |
 
    </blockquote>
    </details>
@@ -7025,30 +7025,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 49th.** The budget for FY 2020-21 was the 49th budget of Bangladesh.
+   **সঠিক উত্তর: (c) ৪৯তম।** ২০২০-২১ অর্থবছরের বাজেটটি ছিল বাংলাদেশের ৪৯তম বাজেট।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *budget* is the government's plan of income and spending for one *fiscal year* (in Bangladesh, 1 July to 30 June). The first budget was for FY 1972-73. Counting one budget per year, FY 2020-21 is the 49th. Finance Minister A. H. M. Mustafa Kamal placed it in Parliament on 11 June 2020. Its size was **Tk 5,68,000 crore**, and it was passed on 30 June 2020. It was his second budget and was made under the shadow of the COVID-19 pandemic.
+   *বাজেট* হলো এক *অর্থবছরের* (বাংলাদেশে ১ জুলাই থেকে ৩০ জুন) জন্য সরকারের আয়-ব্যয়ের পরিকল্পনা। প্রথম বাজেট ছিল ১৯৭২-৭৩ অর্থবছরের। বছরে একটি করে বাজেট ধরলে ২০২০-২১ অর্থবছরেরটি হয় ৪৯তম। অর্থমন্ত্রী আ হ ম মুস্তফা কামাল এটি সংসদে উত্থাপন করেন ২০২০ সালের ১১ জুন। এর আকার ছিল **৫,৬৮,০০০ কোটি টাকা**, আর এটি পাস হয় ৩০ জুন ২০২০ তারিখে। এটি ছিল তাঁর দ্বিতীয় বাজেট এবং তা প্রণীত হয় কোভিড-১৯ মহামারির ছায়ায়।
 
-   A quick rule: budget number = (first year of the fiscal year) − 1971. For 2020-21: 2020 − 1971 = 49.
+   দ্রুত হিসাবের নিয়ম: বাজেট নম্বর = (অর্থবছরের প্রথম সাল) − ১৯৭১। ২০২০-২১-এর জন্য: ২০২০ − ১৯৭১ = ৪৯।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **47th:** FY 2018-19.
-   - **46th:** FY 2017-18.
-   - **48th:** FY 2019-20.
+   - **৪৭তম:** ২০১৮-১৯ অর্থবছর।
+   - **৪৬তম:** ২০১৭-১৮ অর্থবছর।
+   - **৪৮তম:** ২০১৯-২০ অর্থবছর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Budget | FY | Finance Minister | Size |
+   | বাজেট | অর্থবছর | অর্থমন্ত্রী | আকার |
    |---|---|---|---|
-   | 1st | 1972-73 | Tajuddin Ahmad | Tk 786 crore |
-   | 48th | 2019-20 | A. H. M. Mustafa Kamal | Tk 5,23,190 crore |
-   | 49th | 2020-21 | A. H. M. Mustafa Kamal | Tk 5,68,000 crore |
-   | 50th | 2021-22 | A. H. M. Mustafa Kamal | Tk 6,03,681 crore |
+   | ১ম | ১৯৭২-৭৩ | তাজউদ্দীন আহমদ | ৭৮৬ কোটি টাকা |
+   | ৪৮তম | ২০১৯-২০ | আ হ ম মুস্তফা কামাল | ৫,২৩,১৯০ কোটি টাকা |
+   | ৪৯তম | ২০২০-২১ | আ হ ম মুস্তফা কামাল | ৫,৬৮,০০০ কোটি টাকা |
+   | ৫০তম | ২০২১-২২ | আ হ ম মুস্তফা কামাল | ৬,০৩,৬৮১ কোটি টাকা |
 
-   - Most budgets placed: M. Saifur Rahman and A. M. A. Muhith (12 each).
+   - সর্বাধিক বাজেট উত্থাপন: এম সাইফুর রহমান ও আ মা মুহিত (দুজনেই ১২টি করে)।
 
    </blockquote>
    </details>
@@ -7065,23 +7065,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Baigar.** Bangabandhu Sheikh Mujibur Rahman's home village, **Tungipara** in Gopalganj district, stands on the bank of the **Baigar river**, a small river that flows into the Madhumati.
+   **সঠিক উত্তর: (d) বাইগার।** বঙ্গবন্ধু শেখ মুজিবুর রহমানের গ্রাম গোপালগঞ্জ জেলার **টুঙ্গিপাড়া** দাঁড়িয়ে আছে **বাইগার নদীর** তীরে, যা মধুমতীতে গিয়ে মিশেছে।
 
-   Tungipara is where Bangabandhu was born (17 March 1920) and where he is buried. News reports describe his family graveyard and mausoleum complex as lying on the Baigar's bank. The bigger Madhumati river flows nearby, which is why many students pick it by mistake.
+   টুঙ্গিপাড়াতেই বঙ্গবন্ধুর জন্ম (১৭ মার্চ ১৯২০) এবং সেখানেই তিনি সমাহিত। সংবাদ প্রতিবেদনে তাঁর পারিবারিক কবরস্থান ও সমাধিসৌধ চত্বরকে বাইগারের তীরে অবস্থিত বলে বর্ণনা করা হয়। কাছেই বয়ে গেছে বড় নদী মধুমতী, সে কারণেই অনেক শিক্ষার্থী ভুল করে সেটিকে বেছে নেন।
 
-   **Why the other options are wrong:**
-   - (a) Madhumati: a large river close to Tungipara, but the village itself sits on the Baigar, which joins the Madhumati.
-   - (b) Kumar: a river of the Faridpur–Madaripur area, not Tungipara's river.
-   - (c) Bhairab: flows through Jashore–Khulna, far from Tungipara.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) মধুমতী: টুঙ্গিপাড়ার কাছেই বড় একটি নদী, তবে গ্রামটি নিজে বাইগারের তীরে, আর বাইগার মধুমতীতে মিশেছে।
+   - (b) কুমার: ফরিদপুর–মাদারীপুর অঞ্চলের একটি নদী, টুঙ্গিপাড়ার নদী নয়।
+   - (c) ভৈরব: যশোর–খুলনা হয়ে প্রবাহিত, টুঙ্গিপাড়া থেকে অনেক দূরে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Bangabandhu's birthplace | Tungipara, Gopalganj |
-   | Date of birth | 17 March 1920 (National Children's Day) |
-   | River beside his village | Baigar (flows into the Madhumati) |
-   | Where he is buried | Tungipara (mausoleum opened 2001) |
+   | বঙ্গবন্ধুর জন্মস্থান | টুঙ্গিপাড়া, গোপালগঞ্জ |
+   | জন্মতারিখ | ১৭ মার্চ ১৯২০ (জাতীয় শিশু দিবস) |
+   | গ্রামের পাশের নদী | বাইগার (মধুমতীতে মিশেছে) |
+   | সমাধিস্থল | টুঙ্গিপাড়া (সমাধিসৌধ উন্মুক্ত হয় ২০০১ সালে) |
 
    </blockquote>
    </details>
@@ -7098,20 +7098,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 8 March 2020.** On Sunday, 8 March 2020, the IEDCR announced that three people in Bangladesh had tested positive for COVID-19. These were the country's first confirmed cases.
+   **সঠিক উত্তর: (c) ৮ মার্চ ২০২০।** ২০২০ সালের ৮ মার্চ, রোববার, আইইডিসিআর জানায় বাংলাদেশে তিনজনের কোভিড-১৯ শনাক্ত হয়েছে। এগুলোই ছিল দেশের প্রথম নিশ্চিত সংক্রমণ।
 
-   IEDCR (Institute of Epidemiology, Disease Control and Research) is the government body that tracks outbreaks in Bangladesh. Its director, Professor Meerjady Sabrina Flora, announced the three cases at a regular press briefing: two men who had come back from Italy and one woman who was a family member of one of them.
+   আইইডিসিআর (রোগতত্ত্ব, রোগনিয়ন্ত্রণ ও গবেষণা প্রতিষ্ঠান) হলো সেই সরকারি সংস্থা, যা বাংলাদেশে রোগের প্রাদুর্ভাব পর্যবেক্ষণ করে। এর পরিচালক অধ্যাপক মীরজাদী সেব্রিনা ফ্লোরা নিয়মিত সংবাদ সম্মেলনে তিনজন রোগীর কথা জানান: ইতালি থেকে ফেরা দুজন পুরুষ এবং তাঁদের একজনের পরিবারের একজন নারী সদস্য।
 
-   **Why the other options are wrong:**
-   - (a) 6 March and (b) 7 March 2020: no case had been confirmed yet.
-   - (d) 17 March 2020: this is Bangabandhu's birthday; schools were closed around this time, but it is not the first-case date.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ৬ মার্চ ও (b) ৭ মার্চ ২০২০: তখনো কোনো সংক্রমণ নিশ্চিত হয়নি।
+   - (d) ১৭ মার্চ ২০২০: এটি বঙ্গবন্ধুর জন্মদিন; এই সময়ের আশপাশে শিক্ষাপ্রতিষ্ঠান বন্ধ হয়, তবে এটি প্রথম শনাক্তের তারিখ নয়।
 
-   **Remember for the exam:**
-   - First confirmed cases in Bangladesh: **8 March 2020** (3 people).
-   - First COVID-19 death in Bangladesh: **18 March 2020**.
-   - The virus was first reported in Wuhan, China (December 2019).
-   - WHO declared COVID-19 a pandemic on **11 March 2020**.
-   - Nationwide "general holiday" (lockdown) began on **26 March 2020**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বাংলাদেশে প্রথম নিশ্চিত সংক্রমণ: **৮ মার্চ ২০২০** (৩ জন)।
+   - বাংলাদেশে প্রথম কোভিড-১৯ মৃত্যু: **১৮ মার্চ ২০২০**।
+   - ভাইরাসটির খবর প্রথম আসে চীনের উহান থেকে (ডিসেম্বর ২০১৯)।
+   - ডব্লিউএইচও কোভিড-১৯-কে মহামারি ঘোষণা করে **১১ মার্চ ২০২০** তারিখে।
+   - সারা দেশে ‘সাধারণ ছুটি’ (লকডাউন) শুরু হয় **২৬ মার্চ ২০২০** থেকে।
 
    </blockquote>
    </details>
@@ -7128,19 +7128,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 203 (as keyed).** The book that printed this question gives **203** as the number of officially listed women freedom fighters of the 1971 Liberation War. We could not find an official web source that confirms this exact figure, so treat it as the exam key's number.
+   **সঠিক উত্তর: (d) ২০৩ (উত্তরপত্র অনুযায়ী)।** যে বইয়ে প্রশ্নটি ছাপা হয়েছে, সেখানে ১৯৭১ সালের মুক্তিযুদ্ধের সরকারি তালিকাভুক্ত নারী মুক্তিযোদ্ধার সংখ্যা **২০৩** বলা আছে। ঠিক এই সংখ্যাটি নিশ্চিত করে এমন কোনো সরকারি অনলাইন উৎস আমরা পাইনি, তাই একে পরীক্ষার উত্তরপত্রের সংখ্যা হিসেবেই ধরতে হবে।
 
-   A *gazette* is the government's official published list. A person counts as a freedom fighter in official figures only after their name is gazetted. The number keeps changing as new names are added and fake names are removed. So a question like this must be answered as of its exam year (2020), and different books quote different figures.
+   *গেজেট* হলো সরকারের আনুষ্ঠানিকভাবে প্রকাশিত তালিকা। নাম গেজেটভুক্ত হওয়ার পরই কেউ সরকারি হিসাবে মুক্তিযোদ্ধা হিসেবে গণ্য হন। নতুন নাম যুক্ত হওয়া আর ভুয়া নাম বাদ পড়ার কারণে সংখ্যাটি বদলাতেই থাকে। তাই এমন প্রশ্নের উত্তর দিতে হয় পরীক্ষার বছর (২০২০) অনুযায়ী, আর বিভিন্ন বইয়ে ভিন্ন ভিন্ন সংখ্যা উল্লেখ থাকে।
 
-   Women who suffered sexual violence in 1971 are honoured as *Birangana* (war heroines). The government first recognised them as freedom fighters in 2015, and they are counted in separate gazettes.
+   ১৯৭১ সালে যৌন সহিংসতার শিকার নারীদের সম্মান জানানো হয় *বীরাঙ্গনা* হিসেবে। সরকার ২০১৫ সালে প্রথম তাঁদের মুক্তিযোদ্ধা হিসেবে স্বীকৃতি দেয়, আর তাঁদের হিসাব আলাদা গেজেটে রাখা হয়।
 
-   **Why the other options are wrong:**
-   - (a) 570, (b) 450 and (c) 307 are not the figure that the exam key gives.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ৫৭০, (b) ৪৫০ ও (c) ৩০৭ পরীক্ষার উত্তরপত্রে দেওয়া সংখ্যা নয়।
 
-   **Remember for the exam:**
-   - Biranganas were first gazetted as freedom fighters in **2015**.
-   - In the 1973 gallantry list, two women got the *Bir Protik* award: **Captain Sitara Begum** and **Taramon Bibi**.
-   - Ministry of Liberation War Affairs was set up in **2001**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বীরাঙ্গনাদের মুক্তিযোদ্ধা হিসেবে প্রথম গেজেটভুক্ত করা হয় **২০১৫** সালে।
+   - ১৯৭৩ সালের বীরত্বসূচক খেতাবের তালিকায় দুজন নারী *বীর প্রতীক* পান: **ক্যাপ্টেন সিতারা বেগম** ও **তারামন বিবি**।
+   - মুক্তিযুদ্ধবিষয়ক মন্ত্রণালয় গঠিত হয় **২০০১** সালে।
 
    </blockquote>
    </details>
@@ -7157,21 +7157,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Statutory Liquidity Ratio.** SLR is the part of a bank's deposits that the law says it must keep in safe, liquid assets such as cash, gold and approved government securities.
+   **সঠিক উত্তর: (b) স্ট্যাটিউটরি লিকুইডিটি রেশিও।** এসএলআর হলো ব্যাংকের আমানতের সেই অংশ, যা আইন অনুযায়ী নগদ অর্থ, স্বর্ণ ও অনুমোদিত সরকারি সিকিউরিটিজের মতো নিরাপদ ও তারল্যসম্পন্ন সম্পদে রাখতে হয়।
 
-   *Statutory* means "required by law", and *liquid assets* are assets that can be turned into cash quickly. In Bangladesh, all scheduled banks must keep SLR and CRR under Article 36 of the Bank Company Act, and Bangladesh Bank sets the rates. By raising or lowering SLR, the central bank controls how much money banks can lend, so it is a tool of monetary policy.
+   *স্ট্যাটিউটরি* মানে ‘আইন দ্বারা আবশ্যক’, আর *তারল্যসম্পন্ন সম্পদ* হলো এমন সম্পদ, যা দ্রুত নগদে রূপান্তর করা যায়। বাংলাদেশে সব তফসিলি ব্যাংককে ব্যাংক কোম্পানি আইনের ৩৬ ধারার অধীনে এসএলআর ও সিআরআর রাখতে হয়, আর হার নির্ধারণ করে বাংলাদেশ ব্যাংক। এসএলআর বাড়িয়ে বা কমিয়ে কেন্দ্রীয় ব্যাংক নিয়ন্ত্রণ করে ব্যাংকগুলো কত টাকা ঋণ দিতে পারবে, তাই এটি মুদ্রানীতির একটি হাতিয়ার।
 
-   **Why the other options are wrong:**
-   - (a) Self Leading Restriction, (c) Strict Liquid Ratio and (d) Statutory Level of Reserve are made-up expansions; no banking term uses them.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) সেলফ লিডিং রেস্ট্রিকশন, (c) স্ট্রিক্ট লিকুইড রেশিও ও (d) স্ট্যাটিউটরি লেভেল অব রিজার্ভ— এগুলো বানানো পূর্ণরূপ; ব্যাংকিংয়ের কোনো পরিভাষায় এগুলো ব্যবহৃত হয় না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Term | Full form | Kept as | Kept where |
+   | পরিভাষা | পূর্ণরূপ | কী হিসেবে রাখা হয় | কোথায় রাখা হয় |
    |---|---|---|---|
-   | SLR | Statutory Liquidity Ratio | cash, gold, approved securities | with the bank itself |
-   | CRR | Cash Reserve Ratio | cash only | with the central bank (Bangladesh Bank) |
-   | Repo | Repurchase agreement | central bank lends to banks | short-term rate |
-   | Reverse repo | — | banks park money with central bank | absorbs extra cash |
+   | এসএলআর | স্ট্যাটিউটরি লিকুইডিটি রেশিও | নগদ, স্বর্ণ, অনুমোদিত সিকিউরিটিজ | ব্যাংকের নিজের কাছে |
+   | সিআরআর | ক্যাশ রিজার্ভ রেশিও | কেবল নগদ | কেন্দ্রীয় ব্যাংকের (বাংলাদেশ ব্যাংক) কাছে |
+   | রেপো | রিপারচেজ অ্যাগ্রিমেন্ট | কেন্দ্রীয় ব্যাংক ব্যাংকগুলোকে ঋণ দেয় | স্বল্পমেয়াদি হার |
+   | রিভার্স রেপো | — | ব্যাংকগুলো কেন্দ্রীয় ব্যাংকে টাকা রাখে | বাড়তি নগদ শুষে নেয় |
 
    </blockquote>
    </details>
