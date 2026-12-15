@@ -1128,21 +1128,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) পর্তুগীজ.** Standard Bangla grammar lists put ‘পিস্তল’ among the words that came from Portuguese, so the answer key marks পর্তুগীজ.
+   **সঠিক উত্তর: c) পর্তুগীজ।** প্রমিত বাংলা ব্যাকরণের তালিকায় ‘পিস্তল’-কে পর্তুগিজ থেকে আসা শব্দের মধ্যে রাখা হয়, তাই উত্তরপত্রে পর্তুগীজ চিহ্নিত।
 
-   The question is badly printed ("ইংরেজি কিনা?" — "are they English?"). It is checking whether you know that some everyday words that *look* English actually entered Bangla from another European language. The Portuguese were the first Europeans to trade in Bengal (16th century), so many household words came from them. In Bangla grammar books ‘পিস্তল’ (Portuguese *pistola*) sits in that Portuguese list. ‘সিনেমা’, on the other hand, came to us through English, which is why the question is a little confusing.
+   প্রশ্নটি ছাপার ভুলে এলোমেলো হয়ে গেছে ("ইংরেজি কিনা?")। এটি আসলে যাচাই করছে আপনি জানেন কি না যে, দৈনন্দিন কিছু শব্দ *দেখতে* ইংরেজি মনে হলেও সেগুলো বাংলায় এসেছে অন্য একটি ইউরোপীয় ভাষা থেকে। ইউরোপীয়দের মধ্যে পর্তুগিজরাই প্রথম বাংলায় বাণিজ্য করতে আসে (ষোড়শ শতকে), তাই গৃহস্থালির বহু শব্দ তাদের কাছ থেকেই এসেছে। বাংলা ব্যাকরণ বইয়ে ‘পিস্তল’ (পর্তুগিজ *pistola*) ওই পর্তুগিজ তালিকাতেই আছে। অন্যদিকে ‘সিনেমা’ আমাদের কাছে এসেছে ইংরেজির মাধ্যমে, সেজন্যই প্রশ্নটি খানিকটা বিভ্রান্তিকর।
 
-   Why the other options are wrong:
-   - a) ইংরেজি — fits ‘সিনেমা’, but grammar books do not put ‘পিস্তল’ in the English list.
-   - b) ফার্সি — Persian gave words like চশমা, আয়না, দেয়াল, not these.
-   - d) ওলন্দাজ (Dutch) — Dutch gave mainly the names of playing cards.
+   বাকি অপশনগুলো কেন ভুল:
+   - a) ইংরেজি — ‘সিনেমা’-র সঙ্গে মেলে, কিন্তু ব্যাকরণ বই ‘পিস্তল’-কে ইংরেজি তালিকায় রাখে না।
+   - b) ফার্সি — ফারসি থেকে এসেছে চশমা, আয়না, দেয়ালের মতো শব্দ, এগুলো নয়।
+   - d) ওলন্দাজ (ডাচ) — ওলন্দাজ থেকে এসেছে মূলত তাসের নামগুলো।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Language | Common Bangla words from it |
+   | ভাষা | সেখান থেকে আসা পরিচিত বাংলা শব্দ |
    |---|---|
    | পর্তুগিজ | আনারস, আলমারি, আলপিন, গির্জা, গুদাম, চাবি, পাউরুটি, পাদ্রি, বালতি, পেঁপে, কামরা, পিস্তল |
-   | ওলন্দাজ | ইস্কাপন, টেক্কা, তুরুপ, রুইতন, হরতন (card names) |
+   | ওলন্দাজ | ইস্কাপন, টেক্কা, তুরুপ, রুইতন, হরতন (তাসের নাম) |
    | ফরাসি | কার্তুজ, কুপন, ডিপো, রেস্তোরাঁ |
    | ইংরেজি | অফিস, কলেজ, স্কুল, চেয়ার, টেবিল, হাসপাতাল, বোতল, সিনেমা |
 
@@ -1161,23 +1161,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) অব্যয়.** ‘না’ never changes its form and only adds the sense of "no / not" to a sentence, so it is an **অব্যয়** (indeclinable word). Option (d) is printed with the same word by mistake.
+   **সঠিক উত্তর: a) অব্যয়।** ‘না’ কখনো রূপ বদলায় না এবং বাক্যে কেবল "না / নয়" অর্থ যোগ করে, তাই এটি একটি **অব্যয়**। ছাপার ভুলে (d) অপশনেও একই শব্দ বসে গেছে।
 
-   An **অব্যয়** is a word that does not change for number, person, gender or case — it stays the same everywhere. ‘না’ is a special kind called **নঞর্থক অব্যয়** (negative indeclinable): it turns a sentence into a "no" sentence. In ‘আমি যাব না’ or ‘না, আমি জানি না’, the word ‘না’ stays exactly the same and does not name, replace or describe anything.
+   **অব্যয়** হলো এমন শব্দ, যা বচন, পুরুষ, লিঙ্গ বা কারক অনুযায়ী বদলায় না — সর্বত্র একই থাকে। ‘না’ এর একটি বিশেষ প্রকার, নাম **নঞর্থক অব্যয়**: এটি বাক্যকে নেতিবাচক করে দেয়। ‘আমি যাব না’ কিংবা ‘না, আমি জানি না’ — এখানে ‘না’ শব্দটি হুবহু একই থাকে এবং এটি কোনো কিছুর নাম দেয় না, কারও পরিবর্তে বসে না, কোনো কিছুর পরিচয়ও দেয় না।
 
-   Why the other options are wrong:
-   - b) সর্বনাম (pronoun) — stands in place of a noun, like আমি, সে, তুমি. ‘না’ replaces nothing.
-   - c) বিশেষণ (adjective) — describes a noun, like ‘ভালো ছেলে’. ‘না’ does not describe a noun.
+   বাকি অপশনগুলো কেন ভুল:
+   - b) সর্বনাম — বিশেষ্যের পরিবর্তে বসে, যেমন আমি, সে, তুমি। ‘না’ কারও পরিবর্তে বসে না।
+   - c) বিশেষণ — বিশেষ্যের পরিচয় দেয়, যেমন ‘ভালো ছেলে’। ‘না’ কোনো বিশেষ্যের পরিচয় দেয় না।
 
-   **Remember for the exam** — main kinds of অব্যয়:
+   **পরীক্ষার জন্য মনে রাখুন** — অব্যয়ের প্রধান প্রকারভেদ:
 
-   | Kind | Job | Examples |
+   | প্রকার | কাজ | উদাহরণ |
    |---|---|---|
-   | সমুচ্চয়ী (connecting) | joins words or sentences | এবং, ও, কিন্তু, অথবা, তবে |
-   | অনন্বয়ী (exclamation) | shows feeling | আহা, উঃ, হায়, বাহ্ |
-   | অনুসর্গ | works like an ending after a noun | দ্বারা, দিয়ে, কর্তৃক, থেকে |
-   | নঞর্থক | shows "no / not" | না, নি, নাই, নয় |
-   | ধ্বন্যাত্মক | imitates a sound | ঝমঝম, কনকন, হনহন |
+   | সমুচ্চয়ী | শব্দ বা বাক্য জুড়ে দেয় | এবং, ও, কিন্তু, অথবা, তবে |
+   | অনন্বয়ী | মনের ভাব প্রকাশ করে | আহা, উঃ, হায়, বাহ্ |
+   | অনুসর্গ | বিশেষ্যের পরে বিভক্তির মতো কাজ করে | দ্বারা, দিয়ে, কর্তৃক, থেকে |
+   | নঞর্থক | "না / নয়" বোঝায় | না, নি, নাই, নয় |
+   | ধ্বন্যাত্মক | শব্দের অনুকরণ করে | ঝমঝম, কনকন, হনহন |
 
    </blockquote>
    </details>
@@ -1194,21 +1194,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক. সর্বাঙ্গ + ঈন.** The word ‘সর্বাঙ্গীণ’ is made by adding the suffix ‘ঈন’ to the base ‘সর্বাঙ্গ’ (the whole body).
+   **সঠিক উত্তর: ক. সর্বাঙ্গ + ঈন।** ‘সর্বাঙ্গীণ’ শব্দটি গঠিত হয়েছে ‘সর্বাঙ্গ’ (সমস্ত দেহ) প্রকৃতির সঙ্গে ‘ঈন’ প্রত্যয় যোগ করে।
 
-   In Bangla grammar a derived word is split into **প্রকৃতি** (the base) and **প্রত্যয়** (the suffix added after it). Here the base is ‘সর্বাঙ্গ’ (সর্ব + অঙ্গ = every limb, the whole body). The suffix ‘ঈন’ means "belonging to / covering". So ‘সর্বাঙ্গীণ’ means "covering every part, complete", as in ‘সর্বাঙ্গীণ কুশল’ (all-round welfare). The ‘ন’ of ঈন becomes ‘ণ’ because of the ‘র’ in ‘সর্ব’ — this is the **ণত্ব বিধান** rule. Because the suffix is added to a noun (not to a verb root), it is a **তদ্ধিত প্রত্যয়**.
+   বাংলা ব্যাকরণে সাধিত শব্দকে ভাগ করা হয় **প্রকৃতি** (মূল অংশ) ও **প্রত্যয়** (পরে যুক্ত অংশ) হিসেবে। এখানে প্রকৃতি ‘সর্বাঙ্গ’ (সর্ব + অঙ্গ = সমস্ত অঙ্গ, গোটা দেহ)। ‘ঈন’ প্রত্যয়ের অর্থ "সম্পর্কিত / জুড়ে থাকা"। তাই ‘সর্বাঙ্গীণ’ মানে "সমস্ত অংশ জুড়ে, সম্পূর্ণ", যেমন ‘সর্বাঙ্গীণ কুশল’। ‘সর্ব’-এর ‘র’-এর কারণে ঈন-এর ‘ন’ হয়ে যায় ‘ণ’ — এটিই **ণত্ব বিধান**-এর নিয়ম। যেহেতু প্রত্যয়টি ধাতুর সঙ্গে নয়, বিশেষ্যের সঙ্গে যুক্ত হয়েছে, তাই এটি একটি **তদ্ধিত প্রত্যয়**।
 
-   Why the other options are wrong:
-   - খ. সর্ব + অঙ্গীন — there is no suffix called ‘অঙ্গীন’; ‘অঙ্গ’ is part of the base.
-   - গ. সর্ব + ঙ্গীন — cuts the word in the middle of a conjunct letter; meaningless.
-   - ঘ. সর্বাঙ্গ + ীন — a vowel sign alone (ী) cannot be a suffix; the suffix is the full vowel ‘ঈন’.
+   বাকি অপশনগুলো কেন ভুল:
+   - খ. সর্ব + অঙ্গীন — ‘অঙ্গীন’ নামে কোনো প্রত্যয় নেই; ‘অঙ্গ’ প্রকৃতিরই অংশ।
+   - গ. সর্ব + ঙ্গীন — যুক্তবর্ণের মাঝখানে শব্দটিকে কাটা হয়েছে; এর কোনো অর্থ হয় না।
+   - ঘ. সর্বাঙ্গ + ীন — কেবল একটি স্বরচিহ্ন (ী) প্রত্যয় হতে পারে না; প্রত্যয়টি পূর্ণ স্বর ‘ঈন’।
 
-   **Remember for the exam** — other words with ‘ঈন’:
+   **পরীক্ষার জন্য মনে রাখুন** — ‘ঈন’ যুক্ত অন্যান্য শব্দ:
    - কুল + ঈন = কুলীন
-   - গ্রাম + ঈন = গ্রামীণ (ণ for the same ণত্ব reason)
+   - গ্রাম + ঈন = গ্রামীণ (একই ণত্ব বিধানের কারণে ণ)
    - নব + ঈন = নবীন
    - প্রাক্ + ঈন = প্রাচীন
-   - কৃৎ প্রত্যয় is added to a ধাতু (verb root); তদ্ধিত প্রত্যয় is added to a নাম-প্রকৃতি (noun/adjective base).
+   - কৃৎ প্রত্যয় যুক্ত হয় ধাতুর সঙ্গে; তদ্ধিত প্রত্যয় যুক্ত হয় নাম-প্রকৃতির (বিশেষ্য/বিশেষণ) সঙ্গে।
 
    </blockquote>
    </details>
@@ -1225,18 +1225,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ. তুর্কি.** ‘বাবা’ (father) is one of the well-known Turkish words in Bangla.
+   **সঠিক উত্তর: ঘ. তুর্কি।** ‘বাবা’ বাংলায় প্রচলিত সুপরিচিত তুর্কি শব্দগুলোর একটি।
 
-   Bangla took many words from other languages. Turkish words came mostly during the period of Turkish and Mughal rule in Bengal, through soldiers, officials and the royal household. That is why many Turkish words are about family titles, the kitchen, weapons and the court — ‘বাবা’, ‘বেগম’, ‘বাবুর্চি’ (cook), ‘দারোগা’ (police officer), ‘তোপ’ (cannon).
+   বাংলা বহু ভাষা থেকে শব্দ নিয়েছে। তুর্কি শব্দ এসেছে মূলত বাংলায় তুর্কি ও মুঘল শাসনামলে — সৈনিক, কর্মচারী ও রাজপরিবারের মাধ্যমে। সেজন্যই তুর্কি শব্দের অনেকগুলো পরিবারের সম্বোধন, রান্নাঘর, অস্ত্র ও দরবার সংক্রান্ত — ‘বাবা’, ‘বেগম’, ‘বাবুর্চি’ (পাচক), ‘দারোগা’ (পুলিশ কর্মকর্তা), ‘তোপ’ (কামান)।
 
-   Why the other options are wrong:
-   - ক. সংস্কৃত — the Sanskrit word for father is ‘পিতা’, not ‘বাবা’.
-   - খ. হিন্দি — Hindi gave words like পানি, চানাচুর, টহল.
-   - গ. আরবি — Arabic gave words like আদালত, উকিল, কলম, কেতাব.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক. সংস্কৃত — সংস্কৃতে বাবার প্রতিশব্দ ‘পিতা’, ‘বাবা’ নয়।
+   - খ. হিন্দি — হিন্দি থেকে এসেছে পানি, চানাচুর, টহলের মতো শব্দ।
+   - গ. আরবি — আরবি থেকে এসেছে আদালত, উকিল, কলম, কেতাবের মতো শব্দ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Language | Words to remember |
+   | ভাষা | যে শব্দগুলো মনে রাখবেন |
    |---|---|
    | তুর্কি | বাবা, বেগম, খাতুন, বাবুর্চি, দারোগা, চাকু, তোপ, কাঁচি, কুলি, লাশ, মুচলেকা, কোর্মা, উজবুক, তোশক |
    | ফারসি | চশমা, আয়না, দেয়াল, কিনারা, গ্রেফতার, মামলা, নামাজ, রোজা, খোদা |
@@ -1257,22 +1257,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ. প্রকৃতি.** The root or base of a word — the part to which a suffix is added — is called **প্রকৃতি**.
+   **সঠিক উত্তর: ঘ. প্রকৃতি।** শব্দের যে মূল অংশের সঙ্গে প্রত্যয় যুক্ত হয়, তাকে বলা হয় **প্রকৃতি**।
 
-   Take the word ‘ঢাকাই’. It is ঢাকা + আই. The base part ‘ঢাকা’ is the **প্রকৃতি**, and ‘আই’ is the **প্রত্যয়** (suffix). প্রকৃতি is of two kinds:
-   - **নাম-প্রকৃতি** — the base is a noun or adjective: ঢাকা + আই = ঢাকাই, মিঠা + আই = মিঠাই.
-   - **ক্রিয়া-প্রকৃতি** or **ধাতু** — the base is a verb root: √চল্ + অন্ত = চলন্ত, √পড়্ + উয়া = পড়ুয়া.
+   ‘ঢাকাই’ শব্দটি ধরুন। এটি ঢাকা + আই। মূল অংশ ‘ঢাকা’ হলো **প্রকৃতি**, আর ‘আই’ হলো **প্রত্যয়**। প্রকৃতি দুই প্রকার:
+   - **নাম-প্রকৃতি** — মূল অংশটি বিশেষ্য বা বিশেষণ: ঢাকা + আই = ঢাকাই, মিঠা + আই = মিঠাই।
+   - **ক্রিয়া-প্রকৃতি** বা **ধাতু** — মূল অংশটি ক্রিয়ামূল: √চল্ + অন্ত = চলন্ত, √পড়্ + উয়া = পড়ুয়া।
 
-   Why the other options are wrong:
-   - ক. বিভক্তি — an ending added to a word *in a sentence* to show its relation, like এ, কে, র, তে (বাড়িতে, রহিমের).
-   - খ. প্রত্যয় — the suffix that comes *after* the প্রকৃতি to make a new word; it is not the root.
-   - গ. অব্যয় — an indeclinable word such as ও, এবং, না; it has nothing to do with the root.
+   বাকি অপশনগুলো কেন ভুল:
+   - ক. বিভক্তি — *বাক্যে* শব্দের সম্পর্ক বোঝাতে শব্দের শেষে যুক্ত হওয়া চিহ্ন, যেমন এ, কে, র, তে (বাড়িতে, রহিমের)।
+   - খ. প্রত্যয় — নতুন শব্দ গড়তে প্রকৃতির *পরে* যা যুক্ত হয়; এটি মূল অংশ নয়।
+   - গ. অব্যয় — অপরিবর্তনীয় শব্দ, যেমন ও, এবং, না; মূল অংশের সঙ্গে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam:**
-   - উপসর্গ sits *before* a word; প্রত্যয় sits *after* the প্রকৃতি.
-   - কৃৎ প্রত্যয় is added to a ধাতু (verb root); তদ্ধিত প্রত্যয় is added to a নাম-প্রকৃতি.
-   - The verb root is shown with the sign √ (‘√চল্’).
-   - বিভক্তি shows the word's job in the sentence; প্রত্যয় makes a new word.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - উপসর্গ বসে শব্দের *আগে*; প্রত্যয় বসে প্রকৃতির *পরে*।
+   - কৃৎ প্রত্যয় যুক্ত হয় ধাতুর সঙ্গে; তদ্ধিত প্রত্যয় যুক্ত হয় নাম-প্রকৃতির সঙ্গে।
+   - ধাতুকে বোঝাতে আগে √ চিহ্ন দেওয়া হয় (‘√চল্’)।
+   - বিভক্তি বাক্যে শব্দের কাজ বোঝায়; প্রত্যয় নতুন শব্দ তৈরি করে।
 
    </blockquote>
    </details>
@@ -1289,23 +1289,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: D. কবিরাজ.** ‘কবিরাজ’ has no feminine form, so its gender (লিঙ্গ) cannot be changed.
+   **সঠিক উত্তর: D. কবিরাজ।** ‘কবিরাজ’-এর কোনো স্ত্রীবাচক রূপ নেই, তাই এর লিঙ্গ পরিবর্তন করা যায় না।
 
-   **লিঙ্গান্তর** means changing a word from male to female form (or the reverse), like ছাত্র → ছাত্রী. Some male words have no female partner at all. Grammar calls them **নিত্য পুংলিঙ্গ** (always-masculine) words. ‘কবিরাজ’ (a traditional doctor) is the classic example in every grammar book.
+   **লিঙ্গান্তর** মানে কোনো শব্দকে পুংলিঙ্গ থেকে স্ত্রীলিঙ্গে (বা উল্টোটা) রূপান্তর করা, যেমন ছাত্র → ছাত্রী। কিছু পুরুষবাচক শব্দের কোনো স্ত্রীবাচক জোড়াই নেই। ব্যাকরণে এগুলোকে বলা হয় **নিত্য পুংলিঙ্গ** শব্দ। ‘কবিরাজ’ (দেশীয় চিকিৎসক) সব ব্যাকরণ বইয়েরই আদর্শ উদাহরণ।
 
-   Why the other options are wrong:
-   - A. সাহেব — its feminine form is ‘মেম’ or ‘মেমসাহেব’ (also ‘বিবি’).
-   - B. বেয়াই — its feminine form is ‘বেয়ান’.
-   - C. সঙ্গী — its feminine form is ‘সঙ্গিনী’.
+   বাকি অপশনগুলো কেন ভুল:
+   - A. সাহেব — এর স্ত্রীবাচক রূপ ‘মেম’ বা ‘মেমসাহেব’ (‘বিবি’-ও)।
+   - B. বেয়াই — এর স্ত্রীবাচক রূপ ‘বেয়ান’।
+   - C. সঙ্গী — এর স্ত্রীবাচক রূপ ‘সঙ্গিনী’।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Group | Examples |
+   | শ্রেণি | উদাহরণ |
    |---|---|
-   | নিত্য পুংলিঙ্গ (only male) | কবিরাজ, কৃতদার, মৃতদার, বিপত্নীক, ঢাকী, ঢুলী, কাপুরুষ, স্ত্রৈণ, কুস্তিগির, বাজনদার |
-   | নিত্য স্ত্রীলিঙ্গ (only female) | সতীন, সধবা, বিধবা, এয়ো, অর্ধাঙ্গিনী, ডাইনি |
-   | উভয় লিঙ্গ (both) | শিশু, সন্তান, জন |
-   | ক্লীব লিঙ্গ (neither) | বই, কলম, গাছ |
+   | নিত্য পুংলিঙ্গ (কেবল পুরুষবাচক) | কবিরাজ, কৃতদার, মৃতদার, বিপত্নীক, ঢাকী, ঢুলী, কাপুরুষ, স্ত্রৈণ, কুস্তিগির, বাজনদার |
+   | নিত্য স্ত্রীলিঙ্গ (কেবল স্ত্রীবাচক) | সতীন, সধবা, বিধবা, এয়ো, অর্ধাঙ্গিনী, ডাইনি |
+   | উভয় লিঙ্গ | শিশু, সন্তান, জন |
+   | ক্লীব লিঙ্গ (কোনোটিই নয়) | বই, কলম, গাছ |
 
    </blockquote>
    </details>
@@ -1322,19 +1322,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) অনুসর্গ.** In ‘ওর দিকে তাকিয়ে থাকে’, the word ‘দিকে’ comes *after* the pronoun ‘ওর’ and shows direction, so it is an **অনুসর্গ**.
+   **সঠিক উত্তর: (a) অনুসর্গ।** ‘ওর দিকে তাকিয়ে থাকে’ বাক্যে ‘দিকে’ শব্দটি সর্বনাম ‘ওর’-এর *পরে* বসে দিক নির্দেশ করছে, তাই এটি একটি **অনুসর্গ**।
 
-   An **অনুসর্গ** (also called পরসর্গ or কর্মপ্রবচনীয়) is a small indeclinable word that sits *after* a noun or pronoun and works like a case ending (বিভক্তি) to show its relation with the rest of the sentence. Sometimes it can also stand as a separate word. Here ‘ওর’ alone does not tell us where they are looking; ‘দিকে’ adds the meaning "towards". So it does the job of a case ending — that is exactly what an অনুসর্গ does.
+   **অনুসর্গ** (একে পরসর্গ বা কর্মপ্রবচনীয়ও বলা হয়) হলো ছোট একটি অব্যয় শব্দ, যা বিশেষ্য বা সর্বনামের *পরে* বসে বিভক্তির মতো কাজ করে এবং বাক্যের বাকি অংশের সঙ্গে তার সম্পর্ক বোঝায়। কখনো কখনো এটি স্বাধীন শব্দ হিসেবেও বসতে পারে। এখানে শুধু ‘ওর’ বললে কোন দিকে তাকিয়ে আছে তা বোঝা যায় না; ‘দিকে’ যোগ হয়ে "অভিমুখে" অর্থ এনে দিচ্ছে। অর্থাৎ এটি বিভক্তির কাজ করছে — আর ঠিক এটিই অনুসর্গের কাজ।
 
-   Why the other options are wrong:
-   - (b) বিশেষণ — an adjective describes a noun; ‘দিকে’ does not describe anything.
-   - (c) অব্যয় — অনুসর্গ is in fact a kind of অব্যয়, but this option is too broad; the exact class asked here is অনুসর্গ.
-   - (d) উপসর্গ — a prefix sits *before* a word and is joined to it (প্র + হার = প্রহার); ‘দিকে’ is a separate word after a pronoun.
+   বাকি অপশনগুলো কেন ভুল:
+   - (b) বিশেষণ — বিশেষণ বিশেষ্যের পরিচয় দেয়; ‘দিকে’ কোনো কিছুর পরিচয় দিচ্ছে না।
+   - (c) অব্যয় — অনুসর্গ আসলে অব্যয়েরই একটি প্রকার, কিন্তু এই অপশনটি অতি ব্যাপক; এখানে যে নির্দিষ্ট শ্রেণিটি জানতে চাওয়া হয়েছে তা হলো অনুসর্গ।
+   - (d) উপসর্গ — উপসর্গ শব্দের *আগে* বসে এবং তার সঙ্গে জুড়ে যায় (প্র + হার = প্রহার); ‘দিকে’ সর্বনামের পরে বসা একটি আলাদা শব্দ।
 
-   **Remember for the exam:**
-   - Common অনুসর্গ: দ্বারা, দিয়ে, কর্তৃক, থেকে, হতে, চেয়ে, অপেক্ষা, মধ্যে, কাছে, ছাড়া, পর্যন্ত, জন্য, দিকে, অভিমুখে.
-   - Two kinds: **সাধারণ (নাম) অনুসর্গ** (দ্বারা, কর্তৃক, জন্য) and **ক্রিয়াজাত অনুসর্গ**, made from verbs (দিয়ে, থেকে, হয়ে, করে).
-   - উপসর্গ = before the word, joined; অনুসর্গ = after the word, separate.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - পরিচিত অনুসর্গ: দ্বারা, দিয়ে, কর্তৃক, থেকে, হতে, চেয়ে, অপেক্ষা, মধ্যে, কাছে, ছাড়া, পর্যন্ত, জন্য, দিকে, অভিমুখে।
+   - দুই প্রকার: **সাধারণ (নাম) অনুসর্গ** (দ্বারা, কর্তৃক, জন্য) এবং ক্রিয়া থেকে তৈরি **ক্রিয়াজাত অনুসর্গ** (দিয়ে, থেকে, হয়ে, করে)।
+   - উপসর্গ = শব্দের আগে, জুড়ে বসে; অনুসর্গ = শব্দের পরে, আলাদা বসে।
 
    </blockquote>
    </details>
@@ -1351,18 +1351,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ফারসি.** ‘চশমা’ (spectacles) came into Bangla from Persian.
+   **সঠিক উত্তর: (b) ফারসি।** ‘চশমা’ শব্দটি বাংলায় এসেছে ফারসি থেকে।
 
-   Persian (ফারসি) was the court and office language of Bengal for about six hundred years, under the sultans and the Mughals. So Bangla took a very large number of Persian words — more than from any other foreign language — especially words about government, law, religion and daily objects. ‘চশমা’ is one of the best-known of them, along with ‘আয়না’ (mirror) and ‘দেয়াল’ (wall).
+   সুলতানি ও মুঘল আমল মিলিয়ে প্রায় ছয়শো বছর ফারসি ছিল বাংলার দরবার ও দাপ্তরিক ভাষা। তাই বাংলা ফারসি থেকে বিপুলসংখ্যক শব্দ নিয়েছে — অন্য যেকোনো বিদেশি ভাষার চেয়ে বেশি — বিশেষ করে শাসন, আইন, ধর্ম ও দৈনন্দিন জিনিসপত্র সংক্রান্ত শব্দ। ‘আয়না’ ও ‘দেয়াল’-এর সঙ্গে ‘চশমা’ এদের মধ্যে সবচেয়ে পরিচিত শব্দগুলোর একটি।
 
-   Why the other options are wrong:
-   - (a) আরবি — Arabic gave words such as আদালত, উকিল, কলম, কেতাব.
-   - (c) তুর্কি — Turkish gave words such as বাবা, বেগম, চাকু, কাঁচি, দারোগা.
-   - (d) পর্তুগীজ — Portuguese gave words such as আনারস, আলমারি, চাবি, বালতি.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) আরবি — আরবি থেকে এসেছে আদালত, উকিল, কলম, কেতাবের মতো শব্দ।
+   - (c) তুর্কি — তুর্কি থেকে এসেছে বাবা, বেগম, চাকু, কাঁচি, দারোগার মতো শব্দ।
+   - (d) পর্তুগীজ — পর্তুগিজ থেকে এসেছে আনারস, আলমারি, চাবি, বালতির মতো শব্দ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Language | Words to remember |
+   | ভাষা | যে শব্দগুলো মনে রাখবেন |
    |---|---|
    | ফারসি | চশমা, আয়না, দেয়াল, কিনারা, গ্রেফতার, মামলা, নামাজ, রোজা, খোদা, দোকান |
    | আরবি | আদালত, উকিল, হাকিম, কলম, কেতাব, ইসলাম |
@@ -1384,24 +1384,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) ডাব.** ‘ডাব’ (green coconut) is a **দেশি শব্দ** — a word from the original people of this land.
+   **সঠিক উত্তর: (a) ডাব।** ‘ডাব’ একটি **দেশি শব্দ** — এ দেশের আদি অধিবাসীদের ভাষা থেকে আসা শব্দ।
 
-   Bangla words are grouped by where they came from. **দেশি শব্দ** are words that came from the languages of the people who lived in Bengal before the Aryans arrived — the Kol, Munda, Santal and others. These words did not come from Sanskrit or any foreign language. They are mostly names of everyday village things: ডাব, ঢেঁকি, কুলা, চুলা, ঝাঁটা, ডিঙা, খোকা, পেট.
+   বাংলা শব্দকে উৎস অনুযায়ী দলে ভাগ করা হয়। **দেশি শব্দ** হলো সেইসব শব্দ, যেগুলো আর্যদের আসার আগে বাংলায় বসবাসকারী মানুষের ভাষা থেকে এসেছে — কোল, মুন্ডা, সাঁওতাল প্রভৃতি জনগোষ্ঠীর ভাষা। এ শব্দগুলো সংস্কৃত বা কোনো বিদেশি ভাষা থেকে আসেনি। এগুলোর বেশিরভাগই গ্রামীণ দৈনন্দিন জিনিসপত্রের নাম: ডাব, ঢেঁকি, কুলা, চুলা, ঝাঁটা, ডিঙা, খোকা, পেট।
 
-   Why the other options are wrong:
-   - (b) ধর্ম — a **তৎসম** word: taken from Sanskrit without any change.
-   - (c) তোশক — a foreign word, from **Turkish** (mattress).
-   - (d) হাত — a **তদ্ভব** word: it came from Sanskrit ‘হস্ত’ but changed through Prakrit (হস্ত → হত্থ → হাত).
+   বাকি অপশনগুলো কেন ভুল:
+   - (b) ধর্ম — একটি **তৎসম** শব্দ: সংস্কৃত থেকে কোনো পরিবর্তন ছাড়াই নেওয়া।
+   - (c) তোশক — একটি বিদেশি শব্দ, **তুর্কি** থেকে আসা (গদি)।
+   - (d) হাত — একটি **তদ্ভব** শব্দ: সংস্কৃত ‘হস্ত’ থেকে এসেছে, তবে প্রাকৃতের মধ্য দিয়ে বদলে গেছে (হস্ত → হত্থ → হাত)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Type | Meaning | Examples |
+   | প্রকার | অর্থ | উদাহরণ |
    |---|---|---|
-   | তৎসম | Sanskrit, unchanged | ধর্ম, চন্দ্র, সূর্য, ভবন |
-   | অর্ধ-তৎসম | Sanskrit, partly changed | জোছনা (জ্যোৎস্না), গিন্নি (গৃহিণী), কেষ্ট (কৃষ্ণ) |
-   | তদ্ভব | Sanskrit → Prakrit → Bangla | হাত, চাঁদ, মাছ, কাজ |
-   | দেশি | from original local people | ডাব, ঢেঁকি, কুলা, চুলা, ঝাঁটা, ডিঙা |
-   | বিদেশি | foreign languages | তোশক (তুর্কি), চশমা (ফারসি), চাবি (পর্তুগিজ) |
+   | তৎসম | সংস্কৃত, অবিকৃত | ধর্ম, চন্দ্র, সূর্য, ভবন |
+   | অর্ধ-তৎসম | সংস্কৃত, আংশিক পরিবর্তিত | জোছনা (জ্যোৎস্না), গিন্নি (গৃহিণী), কেষ্ট (কৃষ্ণ) |
+   | তদ্ভব | সংস্কৃত → প্রাকৃত → বাংলা | হাত, চাঁদ, মাছ, কাজ |
+   | দেশি | আদি স্থানীয় জনগোষ্ঠী থেকে | ডাব, ঢেঁকি, কুলা, চুলা, ঝাঁটা, ডিঙা |
+   | বিদেশি | বিদেশি ভাষা থেকে | তোশক (তুর্কি), চশমা (ফারসি), চাবি (পর্তুগিজ) |
 
    </blockquote>
    </details>
@@ -1418,18 +1418,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) বুদ্ধি** (as the answer key gives). ‘বুদ্ধিমান’ is an adjective made from the noun ‘বুদ্ধি’ (বুদ্ধি + মান), so ‘বুদ্ধি’ is taken as its বিশেষ্য (noun) form.
+   **সঠিক উত্তর: (a) বুদ্ধি** (উত্তরপত্র অনুযায়ী)। ‘বুদ্ধিমান’ হলো ‘বুদ্ধি’ বিশেষ্য থেকে তৈরি একটি বিশেষণ (বুদ্ধি + মান), তাই ‘বুদ্ধি’-কেই এর বিশেষ্য রূপ ধরা হয়।
 
-   A **বিশেষ্য** (noun) names a person, thing or idea. A **বিশেষণ** (adjective) describes a noun. Many adjectives are built by adding a suffix to a noun. Here the suffix ‘-মান’ (meaning "having") is added to ‘বুদ্ধি’ (intelligence), giving ‘বুদ্ধিমান’ (one who has intelligence). Grammar tables of বিশেষ্য → বিশেষণ list this pair as **বুদ্ধি — বুদ্ধিমান**, and the exam key follows that table.
+   **বিশেষ্য** কোনো ব্যক্তি, বস্তু বা ভাবের নাম বোঝায়। **বিশেষণ** বিশেষ্যের পরিচয় দেয়। বহু বিশেষণ তৈরি হয় বিশেষ্যের সঙ্গে প্রত্যয় যোগ করে। এখানে ‘-মান’ প্রত্যয় (অর্থ "আছে এমন") যুক্ত হয়েছে ‘বুদ্ধি’-র সঙ্গে, ফলে হয়েছে ‘বুদ্ধিমান’ (যার বুদ্ধি আছে)। ব্যাকরণের বিশেষ্য → বিশেষণ তালিকায় এই জোড়াটি **বুদ্ধি — বুদ্ধিমান** হিসেবেই দেওয়া থাকে, আর পরীক্ষার উত্তরপত্র সেই তালিকাই অনুসরণ করে।
 
-   There is one catch. ‘বুদ্ধিমত্তা’ (the quality of being বুদ্ধিমান) is also a noun of the same family. If a question asks for the *abstract noun* (ভাববাচক বিশেষ্য) of ‘বুদ্ধিমান’, the answer is ‘বুদ্ধিমত্তা’. With both on the list, the key's choice is ‘বুদ্ধি’.
+   এখানে একটি বিষয় খেয়াল রাখতে হয়। ‘বুদ্ধিমত্তা’ (বুদ্ধিমান হওয়ার গুণ) শব্দটিও একই পরিবারের একটি বিশেষ্য। কোনো প্রশ্নে যদি ‘বুদ্ধিমান’-এর *ভাববাচক বিশেষ্য* চাওয়া হয়, তবে উত্তর হবে ‘বুদ্ধিমত্তা’। দুটিই তালিকায় থাকায় উত্তরপত্রের বাছাই ‘বুদ্ধি’।
 
-   Why the other options are wrong:
-   - (b) বুদ্ধিত্ব — not a standard Bangla word.
-   - (c) বুদ্ধিমত্তা — a valid noun, but the key takes the base noun ‘বুদ্ধি’.
-   - (d) বৃদ্ধি — a different word meaning "growth / increase".
+   বাকি অপশনগুলো কেন ভুল:
+   - (b) বুদ্ধিত্ব — প্রমিত বাংলায় এমন কোনো শব্দ নেই।
+   - (c) বুদ্ধিমত্তা — বৈধ বিশেষ্য ঠিকই, তবে উত্তরপত্র মূল বিশেষ্য ‘বুদ্ধি’-কেই নিয়েছে।
+   - (d) বৃদ্ধি — সম্পূর্ণ ভিন্ন শব্দ, অর্থ "বাড়া / বৃদ্ধি পাওয়া"।
 
-   **Remember for the exam** — বিশেষ্য → বিশেষণ pairs:
+   **পরীক্ষার জন্য মনে রাখুন** — বিশেষ্য → বিশেষণ জোড়া:
 
    | বিশেষ্য | বিশেষণ |
    |---|---|
@@ -1440,7 +1440,7 @@
    | সমাজ | সামাজিক |
    | ইতিহাস | ঐতিহাসিক |
 
-   And বিশেষণ → abstract noun: সুন্দর → সৌন্দর্য, মধুর → মাধুর্য, দীন → দৈন্য, বুদ্ধিমান → বুদ্ধিমত্তা.
+   আর বিশেষণ → ভাববাচক বিশেষ্য: সুন্দর → সৌন্দর্য, মধুর → মাধুর্য, দীন → দৈন্য, বুদ্ধিমান → বুদ্ধিমত্তা।
 
    </blockquote>
    </details>
@@ -1457,16 +1457,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) কুণ্ঠ + ইত.** The suffix ‘ইত’ added to ‘কুণ্ঠ’ gives ‘কুণ্ঠিত’, meaning "hesitant, shy, reluctant".
+   **সঠিক উত্তর: (a) কুণ্ঠ + ইত।** ‘কুণ্ঠ’-এর সঙ্গে ‘ইত’ প্রত্যয় যুক্ত হয়ে হয় ‘কুণ্ঠিত’, যার অর্থ "দ্বিধাগ্রস্ত, সংকুচিত, অনিচ্ছুক"।
 
-   ‘কুণ্ঠ’ / ‘কুণ্ঠা’ means hesitation or shyness. The **তদ্ধিত প্রত্যয়** ‘ইত’ means "filled with / having become". When it joins a noun, the last ‘অ’ sound of the noun merges with ‘ই’, so কুণ্ঠ + ইত = কুণ্ঠিত. The same pattern gives many common words: পুষ্প + ইত = পুষ্পিত (in flower), আনন্দ + ইত = আনন্দিত (made happy).
+   ‘কুণ্ঠ’ / ‘কুণ্ঠা’ অর্থ দ্বিধা বা সংকোচ। **তদ্ধিত প্রত্যয়** ‘ইত’-এর অর্থ "পূর্ণ / হয়ে উঠেছে এমন"। এটি বিশেষ্যের সঙ্গে যুক্ত হলে বিশেষ্যের শেষের ‘অ’ ধ্বনি ‘ই’-র সঙ্গে মিশে যায়, তাই কুণ্ঠ + ইত = কুণ্ঠিত। একই ধাঁচে তৈরি হয় বহু পরিচিত শব্দ: পুষ্প + ইত = পুষ্পিত (ফুল ফুটেছে এমন), আনন্দ + ইত = আনন্দিত (আনন্দে ভরা)।
 
-   Why the other options are wrong:
-   - (b) কুণ্ঠ + ঈত — would give ‘কুণ্ঠীত’, which is a wrong spelling; the suffix has short ই.
-   - (c) কুণ্ঠ + ত — would give ‘কুণ্ঠত’, not a word.
-   - (d) কুণ্ঠ + থ — ‘থ’ is not a suffix at all.
+   বাকি অপশনগুলো কেন ভুল:
+   - (b) কুণ্ঠ + ঈত — এতে হতো ‘কুণ্ঠীত’, যা ভুল বানান; প্রত্যয়টিতে হ্রস্ব ই।
+   - (c) কুণ্ঠ + ত — এতে হতো ‘কুণ্ঠত’, যা কোনো শব্দই নয়।
+   - (d) কুণ্ঠ + থ — ‘থ’ আদৌ কোনো প্রত্যয় নয়।
 
-   **Remember for the exam** — words with the তদ্ধিত suffix ‘ইত’:
+   **পরীক্ষার জন্য মনে রাখুন** — তদ্ধিত প্রত্যয় ‘ইত’ যুক্ত শব্দ:
    - পুষ্প + ইত = পুষ্পিত
    - কুসুম + ইত = কুসুমিত
    - পল্লব + ইত = পল্লবিত
@@ -1474,7 +1474,7 @@
    - আনন্দ + ইত = আনন্দিত
    - দুঃখ + ইত = দুঃখিত
 
-   Do not mix this up with the কৃৎ suffix ‘ক্ত’ (shown as ‘ত’) that joins a verb root: √গম্ + ক্ত = গত, √কৃ + ক্ত = কৃত.
+   এটিকে ধাতুর সঙ্গে যুক্ত হওয়া কৃৎ প্রত্যয় ‘ক্ত’ (যা ‘ত’ রূপে দেখা যায়) দিয়ে গুলিয়ে ফেলবেন না: √গম্ + ক্ত = গত, √কৃ + ক্ত = কৃত।
 
    </blockquote>
    </details>
@@ -1491,22 +1491,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) অজপাড়াগাঁ.** ‘অজ’ is a খাঁটি বাংলা prefix meaning "utterly / very", and ‘অজপাড়াগাঁ’ means a very remote village.
+   **সঠিক উত্তর: (b) অজপাড়াগাঁ।** ‘অজ’ একটি খাঁটি বাংলা উপসর্গ, যার অর্থ "নিতান্ত / অত্যন্ত", আর ‘অজপাড়াগাঁ’ মানে অত্যন্ত প্রত্যন্ত গ্রাম।
 
-   An **উপসর্গ** (prefix) is placed before a word to change or strengthen its meaning. ‘অজ’ adds the sense of **নিতান্ত** (utterly, extremely) or **মন্দ** (bad). So ‘অজ + পাড়াগাঁ’ = a village that is extremely remote, and ‘অজ + মূর্খ’ = a complete fool. ‘অজপুকুর’ is another example.
+   **উপসর্গ** শব্দের আগে বসে তার অর্থ বদলে দেয় বা জোরালো করে। ‘অজ’ যোগ করে **নিতান্ত** (একেবারে, অত্যন্ত) কিংবা **মন্দ** অর্থ। তাই ‘অজ + পাড়াগাঁ’ = অত্যন্ত প্রত্যন্ত একটি গ্রাম, আর ‘অজ + মূর্খ’ = সম্পূর্ণ মূর্খ। ‘অজপুকুর’ আরেকটি উদাহরণ।
 
-   Why the other options are wrong:
-   - (a) অজান্তে — here the prefix is ‘অ’ (not) + ‘জান্তে’ (knowing) = "without knowing". It is not ‘অজ’.
-   - (c) আজড় — begins with ‘আ’, not ‘অজ’; not a standard word.
-   - (d) আজাচিত — also begins with ‘আ’; the real word is ‘অযাচিত’ (অ + যাচিত, unasked).
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) অজান্তে — এখানে উপসর্গ ‘অ’ (না) + ‘জান্তে’ (জেনে) = "না জেনে"। এটি ‘অজ’ নয়।
+   - (c) আজড় — শুরু ‘আ’ দিয়ে, ‘অজ’ দিয়ে নয়; প্রমিত শব্দও নয়।
+   - (d) আজাচিত — এটিও শুরু ‘আ’ দিয়ে; আসল শব্দটি ‘অযাচিত’ (অ + যাচিত, না চাইতেই পাওয়া)।
 
-   **Remember for the exam** — the 21 খাঁটি বাংলা উপসর্গ:
-   অ, অঘা, অজ, অনা, আ, আড়, আন, আব, ইতি, ঊন, কদ, কু, নি, পাতি, বি, ভর, রাম, স, সা, সু, হা.
+   **পরীক্ষার জন্য মনে রাখুন** — ২১টি খাঁটি বাংলা উপসর্গ:
+   অ, অঘা, অজ, অনা, আ, আড়, আন, আব, ইতি, ঊন, কদ, কু, নি, পাতি, বি, ভর, রাম, স, সা, সু, হা।
 
-   | Prefix | Examples |
+   | উপসর্গ | উদাহরণ |
    |---|---|
    | অজ | অজপাড়াগাঁ, অজমূর্খ, অজপুকুর |
-   | অঘা | অঘারাম (a fool) |
+   | অঘা | অঘারাম (বোকা) |
    | অনা | অনাবৃষ্টি, অনাছিষ্টি |
    | আড় | আড়চোখে, আড়মোড়া |
    | রাম | রামছাগল, রামদা |
