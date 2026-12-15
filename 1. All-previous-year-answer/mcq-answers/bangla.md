@@ -9285,25 +9285,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) উপন্যাস (novel).** শেষের কবিতা is a novel by Rabindranath Tagore, published as a book in 1929.
+   **সঠিক উত্তর: (ক) উপন্যাস।** শেষের কবিতা রবীন্দ্রনাথ ঠাকুরের উপন্যাস, গ্রন্থাকারে প্রকাশিত ১৯২৯ সালে।
 
-   The title means "the last poem", so many students think it is a book of poems. It is actually a novel: a long prose story with characters and a plot. It tells the love story of Amit Ray, a clever, westernised young man, and Labanya, a calm and educated woman, set in Shillong. The book does contain many poems spoken by the characters, and it ends with a famous poem, which is where the title comes from.
+   নামের অর্থ ‘শেষ কবিতা’, তাই অনেক শিক্ষার্থী ভাবে এটি কবিতার বই। আসলে এটি উপন্যাস: চরিত্র ও কাহিনিবিন্যাসসমৃদ্ধ দীর্ঘ গদ্যরচনা। এতে বলা হয়েছে বুদ্ধিদীপ্ত, পাশ্চাত্যঘেঁষা তরুণ অমিত রায় এবং শান্ত ও শিক্ষিত নারী লাবণ্যের প্রেমকাহিনি, যার পটভূমি শিলং। বইটিতে চরিত্রদের মুখে বহু কবিতা আছে, আর এর সমাপ্তি ঘটে একটি বিখ্যাত কবিতা দিয়ে — সেখান থেকেই এসেছে নামটি।
 
-   Why the other options are wrong:
-   - (খ) কাব্যগ্রন্থ (poetry book): the name misleads, but the book is prose fiction.
-   - (গ) নাটক (drama): it is not written as dialogue for the stage.
-   - (ঘ) গল্পগ্রন্থ (story collection): it is one long story, not a collection.
+   বাকি অপশনগুলো কেন ভুল:
+   - (খ) কাব্যগ্রন্থ: নামটি বিভ্রান্তিকর, কিন্তু বইটি গদ্য কথাসাহিত্য।
+   - (গ) নাটক: এটি মঞ্চের জন্য সংলাপ আকারে লেখা নয়।
+   - (ঘ) গল্পগ্রন্থ: এটি একটি দীর্ঘ কাহিনি, সংকলন নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rabindranath's novel | Note |
+   | রবীন্দ্রনাথের উপন্যাস | টীকা |
    |---|---|
-   | বউ ঠাকুরাণীর হাট | his first novel |
-   | চোখের বালি | first psychological novel in Bengali |
-   | গোরা | his largest novel |
-   | ঘরে বাইরে | Swadeshi movement background |
-   | শেষের কবিতা | main characters Amit and Labanya |
-   | যোগাযোগ, চতুরঙ্গ, নৌকাডুবি | other novels |
+   | বউ ঠাকুরাণীর হাট | তাঁর প্রথম উপন্যাস |
+   | চোখের বালি | বাংলা ভাষার প্রথম মনস্তাত্ত্বিক উপন্যাস |
+   | গোরা | তাঁর বৃহত্তম উপন্যাস |
+   | ঘরে বাইরে | স্বদেশি আন্দোলনের পটভূমি |
+   | শেষের কবিতা | প্রধান চরিত্র অমিত ও লাবণ্য |
+   | যোগাযোগ, চতুরঙ্গ, নৌকাডুবি | অন্যান্য উপন্যাস |
 
    </blockquote>
    </details>
@@ -9320,26 +9320,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) মানিক বন্দ্যোপাধ্যায় (Manik Bandyopadhyay).** প্রাগৈতিহাসিক is one of his most famous short stories, and also the name of his story collection (1937).
+   **সঠিক উত্তর: (গ) মানিক বন্দ্যোপাধ্যায়।** প্রাগৈতিহাসিক তাঁর সবচেয়ে বিখ্যাত ছোটগল্পগুলোর একটি, আর এটিই তাঁর গল্পসংকলনের (১৯৩৭) নামও।
 
-   The title means "prehistoric". The story follows Bhikhu, a robber who is wounded and left alone, and Panchi, a beggar woman. It shows the raw, animal-like instincts for survival and desire that stay inside human beings under the cover of civilisation. Manik was strongly influenced by Freud's psychology and later by Marxism, and this story shows the first influence clearly.
+   শিরোনামের অর্থ ‘প্রাগৈতিহাসিক কালের’। গল্পে আছে ভিখু, যে আহত ও একা হয়ে পড়া এক ডাকাত, আর পাঁচী, এক ভিক্ষুক নারী। গল্পটি দেখায়, সভ্যতার আবরণের নিচে মানুষের ভেতরে টিকে থাকা বেঁচে থাকার ও কামনার সেই আদিম, পশুসুলভ প্রবৃত্তি। মানিক প্রবলভাবে প্রভাবিত ছিলেন ফ্রয়েডের মনোবিজ্ঞানে, পরে মার্ক্সবাদে; এই গল্পে প্রথম প্রভাবটিই স্পষ্ট।
 
-   Why the other options are wrong:
-   - (ক) শাহেদ আলী: wrote the story collection জিবরাইলের ডানা.
-   - (খ) রাজশেখর বসু: wrote humorous stories under the pen name পরশুরাম.
-   - (ঘ) হাসান আজিজুল হক: wrote আত্মজা ও একটি করবী গাছ and the novel আগুনপাখি.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) শাহেদ আলী: লিখেছেন গল্পসংকলন জিবরাইলের ডানা।
+   - (খ) রাজশেখর বসু: *পরশুরাম* ছদ্মনামে রম্যগল্প লিখেছেন।
+   - (ঘ) হাসান আজিজুল হক: লিখেছেন আত্মজা ও একটি করবী গাছ এবং উপন্যাস আগুনপাখি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Manik Bandyopadhyay's work | Type |
+   | মানিক বন্দ্যোপাধ্যায়ের রচনা | ধরন |
    |---|---|
-   | পদ্মা নদীর মাঝি | novel (Kuber, Kapila) |
-   | পুতুলনাচের ইতিকথা | novel (Shashi Daktar) |
-   | দিবারাত্রির কাব্য | his first novel |
-   | প্রাগৈতিহাসিক | short story (Bhikhu, Panchi) |
-   | অতসী মামী | his first short story |
+   | পদ্মা নদীর মাঝি | উপন্যাস (কুবের, কপিলা) |
+   | পুতুলনাচের ইতিকথা | উপন্যাস (শশী ডাক্তার) |
+   | দিবারাত্রির কাব্য | তাঁর প্রথম উপন্যাস |
+   | প্রাগৈতিহাসিক | ছোটগল্প (ভিখু, পাঁচী) |
+   | অতসী মামী | তাঁর প্রথম ছোটগল্প |
 
-   - His real name was Prabodh Kumar Bandyopadhyay.
+   - তাঁর প্রকৃত নাম ছিল প্রবোধকুমার বন্দ্যোপাধ্যায়।
 
    </blockquote>
    </details>
@@ -9356,23 +9356,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) আগুনের পরশমণি (Aguner Poroshmoni).** Humayun Ahmed's novel is set in Dhaka during the 1971 Liberation War.
+   **সঠিক উত্তর: (ক) আগুনের পরশমণি।** হুমায়ূন আহমেদের এই উপন্যাসের পটভূমি ১৯৭১ সালের মুক্তিযুদ্ধকালীন ঢাকা।
 
-   The story shows a middle-class family in occupied Dhaka that hides a young guerrilla fighter, Bodiul Alam. Through his missions and the family's growing courage, the novel shows how ordinary people supported the war. Humayun Ahmed directed a film from it in 1994, his first film as a director.
+   কাহিনিতে দেখা যায় দখলকৃত ঢাকার এক মধ্যবিত্ত পরিবার, যারা তরুণ গেরিলা যোদ্ধা বদিউল আলমকে লুকিয়ে রাখে। তার অপারেশন ও পরিবারটির ক্রমবর্ধমান সাহসের মধ্য দিয়ে উপন্যাসটি দেখায়, সাধারণ মানুষ কীভাবে যুদ্ধকে সমর্থন দিয়েছে। ১৯৯৪ সালে হুমায়ূন আহমেদ এটি নিয়ে চলচ্চিত্র নির্মাণ করেন, যা পরিচালক হিসেবে তাঁর প্রথম চলচ্চিত্র।
 
-   Why the other options are wrong:
-   - (খ) খোয়াবনামা: by Akhtaruzzaman Elias (1996); set in the 1940s, about the Tebhaga peasant movement and the partition of Bengal.
-   - (গ) আরেক ফাল্গুন: by Zahir Raihan; about the Language Movement, not the Liberation War.
-   - (ঘ) আর্তনাদ: by Shawkat Osman; also about the Language Movement.
+   বাকি অপশনগুলো কেন ভুল:
+   - (খ) খোয়াবনামা: আখতারুজ্জামান ইলিয়াসের রচনা (১৯৯৬); পটভূমি চল্লিশের দশক, বিষয় তেভাগা কৃষক আন্দোলন ও বঙ্গভঙ্গ।
+   - (গ) আরেক ফাল্গুন: জহির রায়হানের রচনা; বিষয় ভাষা আন্দোলন, মুক্তিযুদ্ধ নয়।
+   - (ঘ) আর্তনাদ: শওকত ওসমানের রচনা; এটিও ভাষা আন্দোলন নিয়ে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Background | Novel (writer) |
+   | পটভূমি | উপন্যাস (লেখক) |
    |---|---|
-   | Language Movement | আরেক ফাল্গুন (Zahir Raihan), আর্তনাদ (Shawkat Osman) |
-   | 1969 mass uprising | চিলেকোঠার সেপাই (Akhtaruzzaman Elias) |
-   | Tebhaga movement, partition | খোয়াবনামা (Akhtaruzzaman Elias) |
-   | Liberation War | আগুনের পরশমণি, জোছনা ও জননীর গল্প (Humayun Ahmed); হাঙর নদী গ্রেনেড (Selina Hossain); রাইফেল রোটি আওরাত (Anwar Pasha) |
+   | ভাষা আন্দোলন | আরেক ফাল্গুন (জহির রায়হান), আর্তনাদ (শওকত ওসমান) |
+   | ঊনসত্তরের গণঅভ্যুত্থান | চিলেকোঠার সেপাই (আখতারুজ্জামান ইলিয়াস) |
+   | তেভাগা আন্দোলন, দেশভাগ | খোয়াবনামা (আখতারুজ্জামান ইলিয়াস) |
+   | মুক্তিযুদ্ধ | আগুনের পরশমণি, জোছনা ও জননীর গল্প (হুমায়ূন আহমেদ); হাঙর নদী গ্রেনেড (সেলিনা হোসেন); রাইফেল রোটি আওরাত (আনোয়ার পাশা) |
 
    </blockquote>
    </details>
@@ -9389,24 +9389,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) শেখ মুজিবুর রহমান (Sheikh Mujibur Rahman).** আমার দেখা নয়াচীন is Bangabandhu's travelogue about his visit to China in 1952.
+   **সঠিক উত্তর: (ঘ) শেখ মুজিবুর রহমান।** আমার দেখা নয়াচীন ১৯৫২ সালে চীন সফর নিয়ে লেখা বঙ্গবন্ধুর ভ্রমণকাহিনি।
 
-   A travelogue is a book that describes a journey and what the traveller saw. Bangabandhu went to Beijing in 1952 for a peace conference. He wrote this account while in jail in 1954, describing the new China's people, farming and government, and comparing them with conditions in East Pakistan. Bangla Academy published it in 2020.
+   ভ্রমণকাহিনি হলো এমন গ্রন্থ, যেখানে কোনো যাত্রা ও ভ্রমণকারীর দেখা বিষয়গুলোর বর্ণনা থাকে। বঙ্গবন্ধু ১৯৫২ সালে এক শান্তি সম্মেলনে যোগ দিতে পিকিং যান। ১৯৫৪ সালে কারাগারে বসে তিনি এই বিবরণ লেখেন, যেখানে উঠে এসেছে নতুন চীনের মানুষ, কৃষি ও শাসনব্যবস্থা, আর তার সঙ্গে পূর্ব পাকিস্তানের অবস্থার তুলনা। বাংলা একাডেমি এটি প্রকাশ করে ২০২০ সালে।
 
-   Why the other options are wrong:
-   - (ক) জামিল চৌধুরী: a broadcaster and lexicographer; not the author.
-   - (খ) ড. মুহম্মদ শহীদুল্লাহ: a linguist (বাংলা সাহিত্যের কথা, বাঙ্গালা ভাষার ইতিবৃত্ত).
-   - (গ) আহমদ শরীফ: a scholar of medieval literature.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) জামিল চৌধুরী: সম্প্রচারব্যক্তিত্ব ও অভিধান-প্রণেতা; এই বইয়ের লেখক নন।
+   - (খ) ড. মুহম্মদ শহীদুল্লাহ: ভাষাবিজ্ঞানী (বাংলা সাহিত্যের কথা, বাঙ্গালা ভাষার ইতিবৃত্ত)।
+   - (গ) আহমদ শরীফ: মধ্যযুগের সাহিত্যের গবেষক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Bangabandhu's book | Type | Published |
+   | বঙ্গবন্ধুর গ্রন্থ | ধরন | প্রকাশ |
    |---|---|---|
-   | অসমাপ্ত আত্মজীবনী | autobiography | 2012 |
-   | কারাগারের রোজনামচা | prison diary (1966 to 1968) | 2017 |
-   | আমার দেখা নয়াচীন | travelogue (China, 1952) | 2020 |
+   | অসমাপ্ত আত্মজীবনী | আত্মজীবনী | ২০১২ |
+   | কারাগারের রোজনামচা | কারাগারের দিনলিপি (১৯৬৬ থেকে ১৯৬৮) | ২০১৭ |
+   | আমার দেখা নয়াচীন | ভ্রমণকাহিনি (চীন, ১৯৫২) | ২০২০ |
 
-   - Other famous Bengali travelogues: জাপান যাত্রী (Rabindranath), দেশে বিদেশে (Syed Mujtaba Ali).
+   - বাংলার আরও বিখ্যাত ভ্রমণকাহিনি: জাপান যাত্রী (রবীন্দ্রনাথ), দেশে বিদেশে (সৈয়দ মুজতবা আলী)।
 
    </blockquote>
    </details>
@@ -9423,25 +9423,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) কালিদাস (Kalidasa).** মেঘদূত (*Meghaduta*) is a famous Sanskrit poem by Kalidasa.
+   **সঠিক উত্তর: (ঘ) কালিদাস।** মেঘদূত কালিদাসের লেখা বিখ্যাত সংস্কৃত কাব্য।
 
-   Kalidasa was the greatest poet of classical Sanskrit. In মেঘদূত, a *yaksha* (a semi-divine being) is exiled for a year, far from his wife. He asks a passing cloud to carry his message of love to her across India. Because it is short and focused on one feeling, it is called a *khandakavya* (a short poem, not a full epic). It has been translated into Bengali many times.
+   কালিদাস ছিলেন ধ্রুপদী সংস্কৃত সাহিত্যের শ্রেষ্ঠ কবি। মেঘদূত-এ এক *যক্ষ* (অর্ধদেব সত্তা) এক বছরের জন্য নির্বাসিত হয়, স্ত্রীর কাছ থেকে বহু দূরে। সে ভেসে যাওয়া এক মেঘকে অনুরোধ করে, ভারতবর্ষ পেরিয়ে তার ভালোবাসার বার্তা স্ত্রীর কাছে পৌঁছে দিতে। সংক্ষিপ্ত এবং একটিমাত্র অনুভূতিকে কেন্দ্র করে রচিত বলে একে বলা হয় *খণ্ডকাব্য* (পূর্ণাঙ্গ মহাকাব্য নয়)। এটি বাংলায় বহুবার অনূদিত হয়েছে।
 
-   Why the other options are wrong:
-   - (ক) দ্বিজমাধব: a Mangalkavya poet, wrote মঙ্গলচণ্ডীর গীত.
-   - (খ) বড়ু চণ্ডীদাস: wrote শ্রীকৃষ্ণকীর্তন, the first Middle Bengali work.
-   - (গ) চণ্ডীদাস: a Vaishnava padavali poet.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) দ্বিজমাধব: মঙ্গলকাব্যের কবি, লিখেছেন মঙ্গলচণ্ডীর গীত।
+   - (খ) বড়ু চণ্ডীদাস: লিখেছেন শ্রীকৃষ্ণকীর্তন, মধ্যযুগের প্রথম বাংলা রচনা।
+   - (গ) চণ্ডীদাস: বৈষ্ণব পদাবলির কবি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Kalidasa's work | Type |
+   | কালিদাসের রচনা | ধরন |
    |---|---|
-   | অভিজ্ঞানশকুন্তলম্ | drama |
-   | মেঘদূত | short poem (khandakavya) |
-   | কুমারসম্ভব, রঘুবংশ | epic poems |
-   | মালবিকাগ্নিমিত্র, বিক্রমোর্বশী | dramas |
+   | অভিজ্ঞানশকুন্তলম্ | নাটক |
+   | মেঘদূত | খণ্ডকাব্য |
+   | কুমারসম্ভব, রঘুবংশ | মহাকাব্য |
+   | মালবিকাগ্নিমিত্র, বিক্রমোর্বশী | নাটক |
 
-   - Vidyasagar's শকুন্তলা is a Bengali prose retelling of Kalidasa's drama.
+   - বিদ্যাসাগরের শকুন্তলা হলো কালিদাসের নাটকের বাংলা গদ্য-রূপান্তর।
 
    </blockquote>
    </details>
@@ -9458,26 +9458,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বিহারীলাল চক্রবর্তী (Biharilal Chakraborty).** Rabindranath Tagore called him the ভোরের পাখি ("bird of the dawn") of Bengali lyric poetry.
+   **সঠিক উত্তর: (খ) বিহারীলাল চক্রবর্তী।** রবীন্দ্রনাথ ঠাকুর তাঁকে বাংলা গীতিকবিতার ভোরের পাখি বলে অভিহিত করেছিলেন।
 
-   A lyric poem (গীতিকবিতা) expresses the poet's own personal feelings, unlike a long story-poem. Biharilal was the first to write true modern lyric poems in Bengali, so Rabindranath, who saw him as his guide, said he sang first, like a bird at dawn before the sun rises. Note that this is a title of honour (উপাধি), not a pen name (ছদ্মনাম); the question uses the wrong word, but the intended answer is clear.
+   গীতিকবিতায় কবি প্রকাশ করেন নিজের ব্যক্তিগত অনুভূতি, দীর্ঘ আখ্যানকাব্যের মতো নয়। বাংলায় প্রকৃত আধুনিক গীতিকবিতা প্রথম লেখেন বিহারীলালই, তাই রবীন্দ্রনাথ, যিনি তাঁকে নিজের পথপ্রদর্শক মানতেন, বলেছিলেন — সূর্য ওঠার আগে ভোরের পাখির মতো তিনিই প্রথম গান গেয়েছেন। খেয়াল রাখুন, এটি সম্মানসূচক উপাধি, ছদ্মনাম নয়; প্রশ্নে শব্দটি ভুল ব্যবহৃত হয়েছে, তবে উদ্দিষ্ট উত্তর স্পষ্ট।
 
-   Why the other options are wrong:
-   - (ক) রবীন্দ্রনাথ ঠাকুর: he gave the title; his own pen name was ভানুসিংহ ঠাকুর.
-   - (গ) কায়কোবাদ: Kaykobad is itself a pen name (real name Muhammad Kazem Al Quraishi).
-   - (ঘ) সত্যেন্দ্রনাথ দত্ত: his title is ছন্দের যাদুকর (magician of rhythm).
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) রবীন্দ্রনাথ ঠাকুর: উপাধিটি তিনিই দিয়েছেন; তাঁর নিজের ছদ্মনাম ভানুসিংহ ঠাকুর।
+   - (গ) কায়কোবাদ: কায়কোবাদ নিজেই একটি ছদ্মনাম (প্রকৃত নাম মুহম্মদ কাজেম আল কোরেশী)।
+   - (ঘ) সত্যেন্দ্রনাথ দত্ত: তাঁর উপাধি ছন্দের যাদুকর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Title | Person |
+   | উপাধি | ব্যক্তি |
    |---|---|
-   | ভোরের পাখি | Biharilal Chakraborty |
-   | ছন্দের যাদুকর | Satyendranath Dutta |
-   | বিদ্রোহী কবি | Kazi Nazrul Islam |
-   | পল্লীকবি | Jasimuddin |
-   | রূপসী বাংলার কবি | Jibanananda Das |
+   | ভোরের পাখি | বিহারীলাল চক্রবর্তী |
+   | ছন্দের যাদুকর | সত্যেন্দ্রনাথ দত্ত |
+   | বিদ্রোহী কবি | কাজী নজরুল ইসলাম |
+   | পল্লীকবি | জসীমউদ্‌দীন |
+   | রূপসী বাংলার কবি | জীবনানন্দ দাশ |
 
-   - Biharilal's famous books: সারদামঙ্গল, বঙ্গসুন্দরী.
+   - বিহারীলালের বিখ্যাত গ্রন্থ: সারদামঙ্গল, বঙ্গসুন্দরী।
 
    </blockquote>
    </details>
@@ -9494,25 +9494,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) সৈয়দ শামসুল হক (Syed Shamsul Haq).** পায়ের আওয়াজ পাওয়া যায় (1976) is his verse play about the Liberation War.
+   **সঠিক উত্তর: (গ) সৈয়দ শামসুল হক।** পায়ের আওয়াজ পাওয়া যায় (১৯৭৬) মুক্তিযুদ্ধ নিয়ে লেখা তাঁর কাব্যনাট্য।
 
-   A verse play (কাব্যনাট্য) is a drama in which characters speak in lines of poetry. Set in a village in 1971, the play shows a powerful village leader (*matbor*) who helps the Pakistani army. As the "sound of footsteps" of the freedom fighters comes closer, the villagers find the courage to stand against him. It is one of the most staged plays in Bangladesh.
+   কাব্যনাট্য হলো এমন নাটক, যেখানে চরিত্ররা কথা বলে কবিতার পঙ্‌ক্তিতে। ১৯৭১ সালের এক গ্রামের পটভূমিতে লেখা এই নাটকে দেখা যায় প্রভাবশালী এক গ্রাম্য মাতব্বরকে, যে পাকিস্তানি বাহিনীকে সহায়তা করে। মুক্তিযোদ্ধাদের ‘পায়ের আওয়াজ’ যত কাছে আসে, গ্রামবাসী তত তার বিরুদ্ধে দাঁড়ানোর সাহস পায়। বাংলাদেশে সবচেয়ে বেশি মঞ্চস্থ নাটকগুলোর এটি একটি।
 
-   Why the other options are wrong:
-   - (ক) আব্দুল্লাহ আল মামুন: wrote সুবচন নির্বাসনে, এখন দুঃসময়.
-   - (খ) সেলিম আল দীন: wrote কিত্তনখোলা, হাত হদাই, চাকা.
-   - (ঘ) মামুনুর রশীদ: wrote ওরা কদম আলী, ইবলিশ.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) আব্দুল্লাহ আল মামুন: লিখেছেন সুবচন নির্বাসনে, এখন দুঃসময়।
+   - (খ) সেলিম আল দীন: লিখেছেন কিত্তনখোলা, হাত হদাই, চাকা।
+   - (ঘ) মামুনুর রশীদ: লিখেছেন ওরা কদম আলী, ইবলিশ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Syed Shamsul Haq's work | Type |
+   | সৈয়দ শামসুল হকের রচনা | ধরন |
    |---|---|
-   | পায়ের আওয়াজ পাওয়া যায় | verse play (1976), Liberation War |
-   | নূরলদীনের সারাজীবন | verse play, peasant revolt of 1783 |
-   | বৈশাখে রচিত পংক্তিমালা | poetry |
-   | খেলারাম খেলে যা | novel |
+   | পায়ের আওয়াজ পাওয়া যায় | কাব্যনাট্য (১৯৭৬), মুক্তিযুদ্ধ |
+   | নূরলদীনের সারাজীবন | কাব্যনাট্য, ১৭৮৩ সালের কৃষক বিদ্রোহ |
+   | বৈশাখে রচিত পংক্তিমালা | কাব্য |
+   | খেলারাম খেলে যা | উপন্যাস |
 
-   - He is called সব্যসাচী লেখক because he wrote in every branch of literature.
+   - সাহিত্যের সব শাখায় লিখেছেন বলে তাঁকে বলা হয় সব্যসাচী লেখক।
 
    </blockquote>
    </details>
@@ -9529,26 +9529,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) মৃত্যুক্ষুধা (Mrityukshudha).** It is a novel by Kazi Nazrul Islam, published in 1930.
+   **সঠিক উত্তর: (খ) মৃত্যুক্ষুধা।** এটি কাজী নজরুল ইসলামের উপন্যাস, প্রকাশিত ১৯৩০ সালে।
 
-   মৃত্যুক্ষুধা ("hunger of death") is set among poor families in Krishnanagar. It shows hunger, poverty and the struggle of ordinary people, a theme Nazrul felt strongly about. Nazrul wrote only three novels, and this is one of them.
+   মৃত্যুক্ষুধা-র পটভূমি কৃষ্ণনগরের দরিদ্র পরিবারগুলো। এতে ফুটে উঠেছে ক্ষুধা, দারিদ্র্য ও সাধারণ মানুষের সংগ্রাম — যে বিষয়টি নজরুলকে গভীরভাবে নাড়া দিত। নজরুল মাত্র তিনটি উপন্যাস লিখেছেন, এটি তার একটি।
 
-   Why the other options are wrong:
-   - (ক) গৃহদাহ: a novel by Sarat Chandra Chattopadhyay.
-   - (গ) কাশবনের কন্যা: a novel by Shamsuddin Abul Kalam.
-   - (ঘ) কোয়ারি: not a work of Nazrul in any standard list.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) গৃহদাহ: শরৎচন্দ্র চট্টোপাধ্যায়ের উপন্যাস।
+   - (গ) কাশবনের কন্যা: শামসুদ্দীন আবুল কালামের উপন্যাস।
+   - (ঘ) কোয়ারি: প্রমিত কোনো তালিকায় নজরুলের রচনা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Nazrul's novel | Year |
+   | নজরুলের উপন্যাস | সাল |
    |---|---|
-   | বাঁধনহারা (first novel, written as letters) | 1927 |
-   | মৃত্যুক্ষুধা | 1930 |
-   | কুহেলিকা | 1931 |
+   | বাঁধনহারা (প্রথম উপন্যাস, পত্রাকারে লেখা) | ১৯২৭ |
+   | মৃত্যুক্ষুধা | ১৯৩০ |
+   | কুহেলিকা | ১৯৩১ |
 
-   - Nazrul's first poetry book: অগ্নিবীণা (1922).
-   - His story collections: ব্যথার দান, রিক্তের বেদন, শিউলিমালা.
-   - His plays: ঝিলিমিলি, আলেয়া.
+   - নজরুলের প্রথম কাব্যগ্রন্থ: অগ্নিবীণা (১৯২২)।
+   - তাঁর গল্পসংকলন: ব্যথার দান, রিক্তের বেদন, শিউলিমালা।
+   - তাঁর নাটক: ঝিলিমিলি, আলেয়া।
 
    </blockquote>
    </details>
@@ -9560,23 +9560,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: সাত সাগরের মাঝি (Sat Sagorer Majhi), by Farrukh Ahmad.** This poetry book (1944) takes the history and heritage of Islam as its main subject.
+   **সঠিক উত্তর: সাত সাগরের মাঝি, ফররুখ আহমদের রচনা।** এই কাব্যগ্রন্থের (১৯৪৪) মূল উপজীব্য ইসলামের ইতিহাস ও ঐতিহ্য।
 
-   The word উপজীব্য means the core subject a work is built on. In সাত সাগরের মাঝি, Farrukh Ahmad uses symbols from Islamic history and Arab-Persian tales, such as the sailor Sindbad and a ship on seven seas. Through them he calls on a sleeping Muslim society to wake up and rise again. This is why he is called the poet of Muslim renaissance.
+   উপজীব্য শব্দের অর্থ — যে মূল বিষয়ের ওপর রচনাটি দাঁড়িয়ে আছে। সাত সাগরের মাঝি-তে ফররুখ আহমদ ব্যবহার করেছেন ইসলামের ইতিহাস ও আরব-পারস্য উপাখ্যানের প্রতীক, যেমন নাবিক সিন্দবাদ এবং সাত সাগরে ভাসমান জাহাজ। এসবের মধ্য দিয়ে তিনি ঘুমন্ত মুসলিম সমাজকে জেগে ওঠার ও নতুন করে দাঁড়ানোর আহ্বান জানান। এ কারণেই তাঁকে বলা হয় মুসলিম রেনেসাঁর কবি।
 
-   There are no options to compare here. If an exam gives সিরাজাম মুনীরা as an option, remember that it is also a Farrukh Ahmad book about the Prophet and his companions, but সাত সাগরের মাঝি is the standard answer.
+   এখানে তুলনা করার মতো কোনো অপশন নেই। পরীক্ষায় যদি সিরাজাম মুনীরা অপশন হিসেবে আসে, মনে রাখবেন — সেটিও ফররুখ আহমদের গ্রন্থ, নবি ও সাহাবিদের নিয়ে লেখা, তবে প্রমিত উত্তর সাত সাগরের মাঝি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Farrukh Ahmad's work | Type |
+   | ফররুখ আহমদের রচনা | ধরন |
    |---|---|
-   | সাত সাগরের মাঝি (1944) | poetry, Islamic history and heritage |
-   | সিরাজাম মুনীরা (1952) | poetry |
-   | নৌফেল ও হাতেম (1961) | verse drama |
-   | হাতেম তায়ী | narrative poem |
-   | পাখির বাসা | children's poems |
+   | সাত সাগরের মাঝি (১৯৪৪) | কাব্য, ইসলামের ইতিহাস ও ঐতিহ্য |
+   | সিরাজাম মুনীরা (১৯৫২) | কাব্য |
+   | নৌফেল ও হাতেম (১৯৬১) | কাব্যনাট্য |
+   | হাতেম তায়ী | আখ্যানকাব্য |
+   | পাখির বাসা | শিশুতোষ ছড়া |
 
-   - Another poet linked with Islamic history: Kaykobad (মহাশ্মশান, an epic about the Third Battle of Panipat).
+   - ইসলামের ইতিহাসের সঙ্গে যুক্ত আরেক কবি: কায়কোবাদ (মহাশ্মশান, পানিপথের তৃতীয় যুদ্ধ নিয়ে লেখা মহাকাব্য)।
 
    </blockquote>
    </details>
@@ -9593,26 +9593,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) বেদের মেয়ে (Beder Meye).** It is a folk play (লোকনাট্য) by Jasimuddin.
+   **সঠিক উত্তর: (গ) বেদের মেয়ে।** এটি জসীমউদ্‌দীনের লোকনাট্য।
 
-   A folk play takes its story, songs and characters from village life and folk tradition. বেদের মেয়ে tells the story of the *bede*, a river-going community of snake charmers, and a young bede woman. Jasimuddin is best known as the পল্লীকবি (rural poet), but he also wrote plays, a novel and travelogues.
+   লোকনাট্য তার কাহিনি, গান ও চরিত্র নেয় গ্রামীণ জীবন ও লোকঐতিহ্য থেকে। বেদের মেয়ে-তে বলা হয়েছে *বেদে* সম্প্রদায়ের কথা, যারা নৌকায় ভেসে বেড়ানো সাপুড়ে, আর সেই সঙ্গে এক তরুণী বেদে নারীর কাহিনি। জসীমউদ্‌দীন সবচেয়ে বেশি পরিচিত পল্লীকবি হিসেবে, তবে তিনি নাটক, উপন্যাস ও ভ্রমণকাহিনিও লিখেছেন।
 
-   Why the other options are wrong:
-   - (ক) রাখালী: his first book of poems.
-   - (খ) মাটির কান্না: also a book of poems.
-   - (ঘ) বোবা কাহিনী: his only novel.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) রাখালী: তাঁর প্রথম কাব্যগ্রন্থ।
+   - (খ) মাটির কান্না: এটিও কাব্যগ্রন্থ।
+   - (ঘ) বোবা কাহিনী: তাঁর একমাত্র উপন্যাস।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Jasimuddin's work | Type |
+   | জসীমউদ্‌দীনের রচনা | ধরন |
    |---|---|
-   | রাখালী (first book), বালুচর, ধানখেত, মাটির কান্না | poetry |
-   | নকশী কাঁথার মাঠ, সোজন বাদিয়ার ঘাট | narrative poems |
-   | বেদের মেয়ে, পদ্মাপার, মধুমালা, পল্লীবধূ, গ্রামের মেয়ে | plays |
-   | বোবা কাহিনী | novel (his only one) |
-   | চলে মুসাফির, হলদে পরীর দেশে | travelogues |
+   | রাখালী (প্রথম গ্রন্থ), বালুচর, ধানখেত, মাটির কান্না | কাব্য |
+   | নকশী কাঁথার মাঠ, সোজন বাদিয়ার ঘাট | আখ্যানকাব্য |
+   | বেদের মেয়ে, পদ্মাপার, মধুমালা, পল্লীবধূ, গ্রামের মেয়ে | নাটক |
+   | বোবা কাহিনী | উপন্যাস (তাঁর একমাত্র) |
+   | চলে মুসাফির, হলদে পরীর দেশে | ভ্রমণকাহিনি |
 
-   - His poem কবর was included in a school syllabus while he was still a student.
+   - ছাত্রাবস্থাতেই তাঁর কবর কবিতাটি স্কুলপাঠ্যে অন্তর্ভুক্ত হয়েছিল।
 
    </blockquote>
    </details>
@@ -9629,24 +9629,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) পানিপথের যুদ্ধ (the Battle of Panipat).** Munier Chowdhury set রক্তাক্ত প্রান্তর (1962) in the Third Battle of Panipat, fought in 1761.
+   **সঠিক উত্তর: (c) পানিপথের যুদ্ধ।** মুনীর চৌধুরী রক্তাক্ত প্রান্তর (১৯৬২) রচনা করেছেন ১৭৬১ সালে সংঘটিত পানিপথের তৃতীয় যুদ্ধের পটভূমিতে।
 
-   The Third Battle of Panipat was fought between the Marathas and the Afghan ruler Ahmad Shah Abdali, who was supported by Indian Muslim rulers. The Marathas lost badly. Munier Chowdhury did not focus on the fighting. He focused on the pain inside people: Ibrahim Kardi, a Muslim general fighting for the Marathas, and his wife Zohra Begum, who is torn between love and loyalty. The title means "the bloody field".
+   পানিপথের তৃতীয় যুদ্ধ সংঘটিত হয় মারাঠা বাহিনী এবং আফগান শাসক আহমদ শাহ আবদালির মধ্যে, যাঁকে সমর্থন দেন ভারতীয় মুসলিম শাসকেরা। মারাঠারা শোচনীয়ভাবে পরাজিত হয়। মুনীর চৌধুরী যুদ্ধের দিকে নজর দেননি। তিনি নজর দিয়েছেন মানুষের অন্তর্বেদনায়: ইব্রাহিম কার্দি, যিনি মুসলমান হয়েও মারাঠাদের পক্ষে লড়ছেন, আর তাঁর স্ত্রী জোহরা বেগম, যিনি ভালোবাসা ও আনুগত্যের টানাপোড়েনে বিপর্যস্ত। শিরোনামের অর্থ ‘রক্তে ভেজা প্রান্তর’।
 
-   Why the other options are wrong:
-   - (a) পলাশীর যুদ্ধ: the background of Sikandar Abu Zafar's play সিরাজউদ্দৌলা.
-   - (b) ভাষা আন্দোলন: the background of Munier Chowdhury's other play কবর.
-   - (d) অসহযোগ আন্দোলন: not the subject of this play.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) পলাশীর যুদ্ধ: সিকান্দার আবু জাফরের নাটক সিরাজউদ্দৌলা-র পটভূমি।
+   - (b) ভাষা আন্দোলন: মুনীর চৌধুরীর আরেক নাটক কবর-এর পটভূমি।
+   - (d) অসহযোগ আন্দোলন: এই নাটকের বিষয় নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Play | Historical background |
+   | নাটক | ঐতিহাসিক পটভূমি |
    |---|---|
-   | রক্তাক্ত প্রান্তর (Munier Chowdhury) | Third Battle of Panipat, 1761 |
-   | কবর (Munier Chowdhury) | Language Movement, 1952 |
-   | সিরাজউদ্দৌলা (Sikandar Abu Zafar) | Battle of Plassey, 1757 |
-   | মহাশ্মশান (Kaykobad, an epic) | Third Battle of Panipat |
-   | নূরলদীনের সারাজীবন (Syed Shamsul Haq) | peasant revolt of 1783 |
+   | রক্তাক্ত প্রান্তর (মুনীর চৌধুরী) | পানিপথের তৃতীয় যুদ্ধ, ১৭৬১ |
+   | কবর (মুনীর চৌধুরী) | ভাষা আন্দোলন, ১৯৫২ |
+   | সিরাজউদ্দৌলা (সিকান্দার আবু জাফর) | পলাশীর যুদ্ধ, ১৭৫৭ |
+   | মহাশ্মশান (কায়কোবাদ, মহাকাব্য) | পানিপথের তৃতীয় যুদ্ধ |
+   | নূরলদীনের সারাজীবন (সৈয়দ শামসুল হক) | ১৭৮৩ সালের কৃষক বিদ্রোহ |
 
    </blockquote>
    </details>
@@ -9663,25 +9663,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) সেলিম আল দীন (Selim Al Deen).** He introduced the *kathanatya* (narrative play) form in Bangladeshi drama in the early 1990s.
+   **সঠিক উত্তর: (a) সেলিম আল দীন।** নব্বইয়ের দশকের শুরুতে তিনিই বাংলাদেশের নাট্যসাহিত্যে *কথানাট্য* ধারার প্রবর্তন করেন।
 
-   A *kathanatya* mixes storytelling, poetry, song and dance, the way old Bengali folk performers told stories, instead of following the European proscenium (picture-frame stage) style. Selim Al Deen wanted Bangladeshi theatre to grow from its own folk roots, so he stopped dividing works into strict Western categories. His play ঢাকা and others are called kathanatya. He also founded the Gram Theatre movement and is called নাট্যাচার্য (master of drama).
+   *কথানাট্যে* মিশে থাকে গল্প বলা, কবিতা, গান ও নৃত্য — ঠিক যেভাবে বাংলার পুরোনো লোকশিল্পীরা কাহিনি পরিবেশন করতেন, ইউরোপীয় প্রসেনিয়াম (ছবির ফ্রেমের মতো মঞ্চ) রীতি অনুসরণ করে নয়। সেলিম আল দীন চেয়েছিলেন, বাংলাদেশের নাট্যচর্চা বেড়ে উঠুক নিজের লোকজ শিকড় থেকে, তাই তিনি রচনাকে কঠোর পাশ্চাত্য শ্রেণিবিভাগে ফেলা বন্ধ করেন। তাঁর ঢাকা-সহ কয়েকটি রচনাকে বলা হয় কথানাট্য। তিনি গ্রাম থিয়েটার আন্দোলনেরও প্রতিষ্ঠাতা এবং তাঁকে বলা হয় নাট্যাচার্য।
 
-   Why the other options are wrong:
-   - (b) সৈয়দ শামসুল হক: known for *kavyanatya* (verse drama), not kathanatya.
-   - (c) আব্দুল্লাহ আল মামুন: a playwright and director (সুবচন নির্বাসনে); not this form.
-   - (d) মান্নান হীরা: a later playwright, not the pioneer.
+   বাকি অপশনগুলো কেন ভুল:
+   - (b) সৈয়দ শামসুল হক: পরিচিত *কাব্যনাট্যের* জন্য, কথানাট্যের নয়।
+   - (c) আব্দুল্লাহ আল মামুন: নাট্যকার ও নির্দেশক (সুবচন নির্বাসনে); এই ধারার প্রবর্তক নন।
+   - (d) মান্নান হীরা: পরবর্তী কালের নাট্যকার, প্রবর্তক নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Selim Al Deen's work | Note |
+   | সেলিম আল দীনের রচনা | টীকা |
    |---|---|
-   | কিত্তনখোলা, কেরামতমঙ্গল, হাত হদাই, চাকা | plays |
-   | যৈবতী কন্যার মন, হরগজ | plays |
-   | বাংলা নাট্যকোষ | dictionary of drama |
-   | Gram Theatre | movement he founded with Nasir Uddin Yousuff |
+   | কিত্তনখোলা, কেরামতমঙ্গল, হাত হদাই, চাকা | নাটক |
+   | যৈবতী কন্যার মন, হরগজ | নাটক |
+   | বাংলা নাট্যকোষ | নাটকবিষয়ক অভিধান |
+   | গ্রাম থিয়েটার | নাসিরউদ্দীন ইউসুফের সঙ্গে প্রতিষ্ঠিত আন্দোলন |
 
-   - Kathanatya pioneer: Selim Al Deen. Verse drama in Bangladesh: Syed Shamsul Haq.
+   - কথানাট্যের প্রবর্তক: সেলিম আল দীন। বাংলাদেশে কাব্যনাট্য: সৈয়দ শামসুল হক।
 
    </blockquote>
    </details>
