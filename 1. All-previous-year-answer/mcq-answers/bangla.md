@@ -11709,25 +11709,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) ধর্মপুত্র যুধিষ্ঠির.** The first three idioms all describe a hypocrite (*ভণ্ড*), while 'ধর্মপুত্র যুধিষ্ঠির' describes a truly honest, righteous person.
+   **সঠিক উত্তর: (d) ধর্মপুত্র যুধিষ্ঠির।** প্রথম তিনটি বাগধারাই বোঝায় *ভণ্ড* মানুষ, আর ‘ধর্মপুত্র যুধিষ্ঠির’ বোঝায় প্রকৃত সৎ, ধর্মপরায়ণ ব্যক্তি।
 
-   The question asks which one is the odd one out (*ব্যতিক্রম*). A *hypocrite* is someone who pretends to be good but is not.
+   প্রশ্নে জানতে চাওয়া হয়েছে, কোনটি *ব্যতিক্রম*। *ভণ্ড* মানে এমন কেউ, যে ভালো সাজে কিন্তু আসলে ভালো নয়।
 
-   - 'বিড়াল তপস্বী' — a cat pretending to be a saint while waiting for prey.
-   - 'বক ধার্মিক' — a heron standing still as if praying, but really waiting to catch fish.
-   - 'ভিজে বিড়াল' — a wet cat that looks harmless but is sly.
+   - ‘বিড়াল তপস্বী’ — শিকারের অপেক্ষায় থেকেও সাধু সাজা বিড়াল।
+   - ‘বক ধার্মিক’ — মাছ ধরার অপেক্ষায় ধ্যানমগ্নের মতো স্থির হয়ে দাঁড়িয়ে থাকা বক।
+   - ‘ভিজে বিড়াল’ — ভেজা বিড়াল, দেখে নিরীহ মনে হয়, আসলে ধূর্ত।
 
-   All three mean the same thing: a fake good person. In the Mahabharata, Yudhishthira, son of Dharma, never told a lie, so 'ধর্মপুত্র যুধিষ্ঠির' means a genuinely truthful person — the opposite meaning. That makes it the exception.
+   তিনটিরই অর্থ একই: ভালো সাজা ভণ্ড। মহাভারতে ধর্মের পুত্র যুধিষ্ঠির কখনো মিথ্যা বলেননি, তাই ‘ধর্মপুত্র যুধিষ্ঠির’ মানে প্রকৃত সত্যবাদী মানুষ — উল্টো অর্থ। সে কারণেই এটি ব্যতিক্রম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | বিড়াল তপস্বী | fake saint, hypocrite |
-   | বক ধার্মিক | hypocrite |
-   | ভিজে বিড়াল | a sly person who looks innocent |
-   | ধর্মপুত্র যুধিষ্ঠির | a truly honest person |
-   | ভেক ধরা | to put on a false look |
+   | বিড়াল তপস্বী | ভণ্ড সাধু, কপট |
+   | বক ধার্মিক | ভণ্ড |
+   | ভিজে বিড়াল | নিরীহ সাজা ধূর্ত ব্যক্তি |
+   | ধর্মপুত্র যুধিষ্ঠির | প্রকৃত সৎ ব্যক্তি |
+   | ভেক ধরা | মিথ্যা রূপ ধারণ করা |
 
    </blockquote>
    </details>
@@ -11744,25 +11744,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) একমাত্র সন্তান.** 'শিবরাত্রির সলতে' means the only child — the one surviving child or heir of a family. A Bangla dictionary defines it as *একমাত্র সন্তান বা জীবিত বংশধর*.
+   **সঠিক উত্তর: (c) একমাত্র সন্তান।** ‘শিবরাত্রির সলতে’ মানে একমাত্র সন্তান — পরিবারের একমাত্র জীবিত সন্তান বা উত্তরাধিকারী। বাংলা অভিধানে এর অর্থ দেওয়া আছে *একমাত্র সন্তান বা জীবিত বংশধর*।
 
-   On *শিবরাত্রি* (the night of Shiva worship), devotees keep a lamp burning all night. That single wick (*সলতে*) must not go out, or the worship is broken. In the same way, when a family has only one living child, that child is the single "wick" that keeps the family line alive. So the idiom is used for an only child, often with a feeling of love and worry.
+   *শিবরাত্রিতে* (শিবপূজার রাতে) ভক্তরা সারা রাত প্রদীপ জ্বালিয়ে রাখেন। ওই একটিমাত্র *সলতে* নিভে গেলে পূজাই ভেঙে যায়। ঠিক তেমনি, পরিবারে যখন একটিমাত্র জীবিত সন্তান থাকে, সেই সন্তানই বংশধারাকে জ্বালিয়ে রাখা একমাত্র ‘সলতে’। তাই বাগধারাটি একমাত্র সন্তান বোঝাতে ব্যবহৃত হয়, প্রায়ই স্নেহ ও উদ্বেগের অনুভূতিসহ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) শিবরাত্রির আলো** — literal meaning; an idiom never means its literal words.
-   - **(b) একমাত্র সম্বল** (the only resource) — close in feeling, but the idiom is about a child or heir; "last resource" is 'হাতের পাঁচ'.
-   - **(d) শিবরাত্রির গুরুত্ব** — literal and unrelated.
+   - **(a) শিবরাত্রির আলো** — আক্ষরিক অর্থ; বাগধারা কখনো তার আক্ষরিক শব্দার্থ বোঝায় না।
+   - **(b) একমাত্র সম্বল** — অনুভবে কাছাকাছি, তবে বাগধারাটি সন্তান বা উত্তরাধিকারী নিয়ে; ‘শেষ সম্বল’ হলো ‘হাতের পাঁচ’।
+   - **(d) শিবরাত্রির গুরুত্ব** — আক্ষরিক ও সম্পর্কহীন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | শিবরাত্রির সলতে | the only child |
-   | অন্ধের যষ্টি | the only support |
-   | হাতের পাঁচ | the last resource |
-   | নয়নের মণি | very dear person |
-   | কুলপ্রদীপ | a child who brings glory to the family |
+   | শিবরাত্রির সলতে | একমাত্র সন্তান |
+   | অন্ধের যষ্টি | একমাত্র অবলম্বন |
+   | হাতের পাঁচ | শেষ সম্বল |
+   | নয়নের মণি | অত্যন্ত প্রিয়জন |
+   | কুলপ্রদীপ | বংশের গৌরব বয়ে আনা সন্তান |
 
    </blockquote>
    </details>
@@ -11779,24 +11779,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) পরিপাটি.** 'কেতাদুরস্ত' means neat, well-dressed and correct in manners.
+   **সঠিক উত্তর: (a) পরিপাটি।** ‘কেতাদুরস্ত’ মানে পরিপাটি, সুসজ্জিত এবং আচরণে যথাযথ।
 
-   The word joins *কেতা* (style, manner) and *দুরস্ত* (correct, proper), both from Persian/Arabic. So a 'কেতাদুরস্ত' person follows the proper style in dress and behaviour — everything is tidy and in order. Example: 'অনুষ্ঠানে সে কেতাদুরস্ত পোশাকে হাজির হলো।'
+   শব্দটি গড়ে উঠেছে *কেতা* (রীতি, ধরন) ও *দুরস্ত* (শুদ্ধ, যথাযথ) মিলিয়ে, দুটিই ফারসি/আরবি থেকে আসা। তাই ‘কেতাদুরস্ত’ ব্যক্তি পোশাকে ও আচরণে যথাযথ রীতি মেনে চলেন — সবকিছুই পরিপাটি ও গোছানো। উদাহরণ: ‘অনুষ্ঠানে সে কেতাদুরস্ত পোশাকে হাজির হলো।’
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **অতি চালাক** (too clever) — that is closer to 'ঘুঘু' or 'ঝানু'.
-   - **অত্যন্ত অলস** (very lazy) — that is 'গোঁফ খেজুরে'.
-   - **অসাবধান** (careless) — the opposite of a neat, careful person.
+   - **অতি চালাক** — সেটি বরং ‘ঘুঘু’ বা ‘ঝানু’-র কাছাকাছি।
+   - **অত্যন্ত অলস** — সেটি ‘গোঁফ খেজুরে’।
+   - **অসাবধান** — পরিপাটি, সতর্ক মানুষের একেবারে বিপরীত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | কেতাদুরস্ত | neat, stylish, well-mannered |
-   | ধোপদুরস্ত | clean and spotless (dress) |
-   | ফুলবাবু | a dandy who loves fine clothes |
-   | গোঁফ খেজুরে | extremely lazy |
+   | কেতাদুরস্ত | পরিপাটি, রুচিশীল, সুআচরণসম্পন্ন |
+   | ধোপদুরস্ত | পরিষ্কার-পরিচ্ছন্ন (পোশাক) |
+   | ফুলবাবু | সাজগোজপ্রিয় শৌখিন ব্যক্তি |
+   | গোঁফ খেজুরে | চরম অলস |
 
    </blockquote>
    </details>
@@ -11813,25 +11813,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: A. অহিনকুল.** 'দহরম মহরম' means very close friendship, while 'অহি-নকুল' means permanent enmity, so they are opposites.
+   **সঠিক উত্তর: A. অহিনকুল।** ‘দহরম মহরম’ মানে অত্যন্ত ঘনিষ্ঠ বন্ধুত্ব, আর ‘অহি-নকুল’ মানে চিরস্থায়ী শত্রুতা, তাই এরা পরস্পরের বিপরীত।
 
-   'দহরম মহরম' describes two people who are extremely close, always together, sharing secrets. 'অহি-নকুল' joins *অহি* (snake) and *নকুল* (mongoose). A snake and a mongoose fight whenever they meet, so the idiom means bitter, lasting hostility (*চিরশত্রুতা*). Close friendship vs lasting enmity — a clear opposite pair.
+   ‘দহরম মহরম’ বোঝায় এমন দুজনকে, যারা অত্যন্ত ঘনিষ্ঠ, সবসময় একসঙ্গে থাকে, গোপন কথাও ভাগ করে নেয়। ‘অহি-নকুল’ গড়ে উঠেছে *অহি* (সাপ) ও *নকুল* (বেজি) মিলিয়ে। সাপ আর বেজি দেখা হলেই লড়াই করে, তাই বাগধারাটির অর্থ তীব্র, স্থায়ী শত্রুতা (*চিরশত্রুতা*)। ঘনিষ্ঠ বন্ধুত্ব বনাম স্থায়ী শত্রুতা — স্পষ্ট বিপরীত জোড়া।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **দুধের মাছি** — a fair-weather friend; still a kind of friendship, not enmity.
-   - **বসন্তের কোকিল** — also a fair-weather friend.
-   - **জিলাপির প্যাঁচ** — crookedness, a twisted mind; not enmity.
+   - **দুধের মাছি** — সুসময়ের বন্ধু; তবু এটি এক ধরনের বন্ধুত্বই, শত্রুতা নয়।
+   - **বসন্তের কোকিল** — এটিও সুসময়ের বন্ধু।
+   - **জিলাপির প্যাঁচ** — কুটিলতা, প্যাঁচানো মন; শত্রুতা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | দহরম মহরম | very close friendship |
-   | হরিহর আত্মা | inseparable friends |
-   | গলায় গলায় ভাব | deep friendship |
-   | অহি-নকুল / সাপে-নেউলে | permanent enmity |
-   | দা-কুমড়া সম্পর্ক | bitter enmity |
+   | দহরম মহরম | অত্যন্ত ঘনিষ্ঠ বন্ধুত্ব |
+   | হরিহর আত্মা | অবিচ্ছেদ্য বন্ধু |
+   | গলায় গলায় ভাব | গভীর বন্ধুত্ব |
+   | অহি-নকুল / সাপে-নেউলে | চিরস্থায়ী শত্রুতা |
+   | দা-কুমড়া সম্পর্ক | তীব্র শত্রুতা |
 
    </blockquote>
    </details>
@@ -11848,23 +11848,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) নিষ্ফল আবেদন.** The idiom 'অরণ্যে রোদন' means a request or complaint that brings no result.
+   **সঠিক উত্তর: (ঘ) নিষ্ফল আবেদন।** ‘অরণ্যে রোদন’ বাগধারাটির অর্থ এমন আবেদন বা অভিযোগ, যা কোনো ফল আনে না।
 
-   A *বাগধারা* (idiom) is a fixed phrase whose real meaning is different from the meaning of its words. Word by word, 'অরণ্যে রোদন' means "crying in the forest". Nobody lives in a deep forest, so nobody hears the crying and nobody comes to help. In the same way, when you plead with a person who will never listen, your plea is wasted. So the idiom means a useless plea, that is, 'নিষ্ফল আবেদন'. Example: asking a miser for a loan is 'অরণ্যে রোদন'.
+   *বাগধারা* হলো নির্দিষ্ট শব্দবন্ধ, যার প্রকৃত অর্থ শব্দগুলোর অর্থ থেকে আলাদা। শব্দ ধরে ধরে দেখলে ‘অরণ্যে রোদন’ মানে ‘বনে কান্না’। গভীর বনে কেউ থাকে না, তাই সেই কান্না কেউ শোনেও না, সাহায্যেও আসে না। ঠিক তেমনি, যে কখনো শুনবে না তার কাছে অনুনয় করলে সেই অনুনয় বৃথা যায়। তাই বাগধারাটির অর্থ বৃথা আবেদন, অর্থাৎ ‘নিষ্ফল আবেদন’। উদাহরণ: কৃপণের কাছে ঋণ চাওয়া ‘অরণ্যে রোদন’।
 
-   Why the other options are wrong:
-   - **(ক) বচন কান্না** – this is not a real meaning of the idiom.
-   - **(খ) বনের কান্না** – this is only the word-by-word meaning, not the idiomatic meaning.
-   - **(গ) পাগলের প্রলাপ** – this means "a madman's nonsense talk", which is a different idea.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) বচন কান্না** – এটি বাগধারাটির কোনো প্রকৃত অর্থ নয়।
+   - **(খ) বনের কান্না** – এটি কেবল শব্দ ধরে ধরে পাওয়া অর্থ, বাগধারার অর্থ নয়।
+   - **(গ) পাগলের প্রলাপ** – এর অর্থ ‘উন্মাদের অর্থহীন বকুনি’, যা ভিন্ন ভাবনা।
 
-   **Remember for the exam** – idioms with a similar "wasted effort" meaning:
+   **পরীক্ষার জন্য মনে রাখুন** – একই রকম ‘বৃথা চেষ্টা’ অর্থের বাগধারা:
 
-   | বাগধারা | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | অরণ্যে রোদন | নিষ্ফল আবেদন (useless plea) |
-   | উলুবনে মুক্তা ছড়ানো | অপাত্রে মূল্যবান জিনিস দান (giving something precious to someone who cannot value it) |
-   | ভস্মে ঘি ঢালা | পণ্ডশ্রম (wasted labour) |
-   | অকাল কুষ্মাণ্ড | অপদার্থ (a useless person) |
+   | অরণ্যে রোদন | নিষ্ফল আবেদন |
+   | উলুবনে মুক্তা ছড়ানো | অপাত্রে মূল্যবান জিনিস দান |
+   | ভস্মে ঘি ঢালা | পণ্ডশ্রম |
+   | অকাল কুষ্মাণ্ড | অপদার্থ |
 
    </blockquote>
    </details>
@@ -11881,16 +11881,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) শুধু কথায় চিড়ে ভেজে না.** Both proverbs say that sweet words alone get nothing done; you need real action.
+   **সঠিক উত্তর: (b) শুধু কথায় চিড়ে ভেজে না।** দুটি প্রবাদই বলে, কেবল মিষ্টি কথায় কোনো কাজ হয় না; দরকার প্রকৃত কাজ।
 
-   The English proverb is usually written "Fine (or Fair) words butter no parsnips". A parsnip is a root vegetable that people ate with butter. Nice talk cannot put butter on it. So flattering words and big promises are useless without real work. The Bangla proverb says the same thing with a local picture: *চিড়ে* (flattened rice) must be soaked in water before eating, and you cannot soften it just by talking. So 'শুধু কথায় চিড়ে ভেজে না' is the matching proverb.
+   ইংরেজি প্রবাদটি সাধারণত লেখা হয় ‘Fine (বা Fair) words butter no parsnips’। Parsnip হলো এক ধরনের মূলজাতীয় সবজি, যা মানুষ মাখন দিয়ে খেত। সুন্দর কথা তাতে মাখন মাখিয়ে দিতে পারে না। অর্থাৎ তোষামোদের কথা ও বড় বড় প্রতিশ্রুতি প্রকৃত কাজ ছাড়া অর্থহীন। বাংলা প্রবাদটি একই কথা বলে স্থানীয় ছবি দিয়ে: *চিড়ে* খাওয়ার আগে পানিতে ভেজাতে হয়, আর কেবল কথা বলে তা নরম করা যায় না। তাই ‘শুধু কথায় চিড়ে ভেজে না’-ই মিল খাওয়া প্রবাদ।
 
-   Why the other options are wrong:
-   - **(a) বীর ভোগ্যা বসুন্ধরা** – "the world belongs to the brave"; it matches *Fortune favours the brave*.
-   - **(c) চেনা বামুনের পৈতা লাগে না** – a well-known person needs no proof of identity; it matches *A good face is a letter of recommendation*.
-   - **(d) উলুবনে মুক্তা ছড়ানো** – giving something precious to someone who cannot value it; it matches *To cast pearls before swine*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) বীর ভোগ্যা বসুন্ধরা** – ‘পৃথিবী বীরের ভোগের বস্তু’; এটি মেলে *Fortune favours the brave*-এর সঙ্গে।
+   - **(c) চেনা বামুনের পৈতা লাগে না** – পরিচিত ব্যক্তির পরিচয়ের প্রমাণ লাগে না; এটি মেলে *A good face is a letter of recommendation*-এর সঙ্গে।
+   - **(d) উলুবনে মুক্তা ছড়ানো** – অপাত্রে মূল্যবান জিনিস দান; এটি মেলে *To cast pearls before swine*-এর সঙ্গে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
    - Fine words butter no parsnips = শুধু কথায় চিড়ে ভেজে না
    - Empty vessels sound much = খালি কলসি বাজে বেশি
    - Barking dogs seldom bite = যত গর্জে তত বর্ষে না
@@ -11913,18 +11913,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) অনিবার্য.** Something that cannot be stopped or prevented at all is called 'অনিবার্য'.
+   **সঠিক উত্তর: (খ) অনিবার্য।** যা একেবারেই থামানো বা নিবারণ করা যায় না, তাকে বলা হয় ‘অনিবার্য’।
 
-   In এক কথায় প্রকাশ (expressing a phrase in one word), small prefixes change the meaning. The prefix *অ/অন* means "not". So 'অনিবার্য' = not preventable, for example "অনিবার্য কারণে সভা স্থগিত" (the meeting was postponed for an unavoidable reason). The prefix *দুর্/দুঃ* means "hard to". So the দুঃ-words describe things that are *hard* to do, not impossible.
+   এক কথায় প্রকাশে ছোট ছোট উপসর্গই অর্থ বদলে দেয়। *অ/অন* উপসর্গের অর্থ ‘না’। তাই ‘অনিবার্য’ = যা নিবারণ করা যায় না, যেমন ‘অনিবার্য কারণে সভা স্থগিত’। আর *দুর্/দুঃ* উপসর্গের অর্থ ‘কষ্টসাধ্য’। তাই দুঃ-যুক্ত শব্দগুলো বোঝায় এমন বিষয়, যা করা *কঠিন*, অসম্ভব নয়।
 
-   Why the other options are wrong:
-   - **(ক) দুর্নিবার** – that which can be stopped only with great difficulty (যা কষ্টে নিবারণ করা যায়). Close, but the question says "cannot be stopped" at all.
-   - **(গ) দুর্লভ** – that which is hard to get (যা সহজে পাওয়া যায় না).
-   - **(ঘ) দুর্দমনীয়** – that which is hard to control or suppress (যা দমন করা কষ্টকর).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) দুর্নিবার** – যা কষ্টে নিবারণ করা যায়। কাছাকাছি, তবে প্রশ্নে বলা হয়েছে একেবারেই ‘নিবারণ করা যায় না’।
+   - **(গ) দুর্লভ** – যা সহজে পাওয়া যায় না।
+   - **(ঘ) দুর্দমনীয়** – যা দমন করা কষ্টকর।
 
-   **Remember for the exam** – the দুঃ- family:
+   **পরীক্ষার জন্য মনে রাখুন** – দুঃ-পরিবার:
 
-   | Phrase | One word |
+   | বাক্যাংশ | এক কথায় |
    |---|---|
    | যা নিবারণ করা যায় না | অনিবার্য |
    | যা কষ্টে নিবারণ করা যায় | দুর্নিবার |
@@ -11948,16 +11948,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) দুর্দমনীয়.** 'দুর্দমনীয়' means something that is hard to control or suppress (যা দমন করা কষ্টকর).
+   **সঠিক উত্তর: (a) দুর্দমনীয়।** ‘দুর্দমনীয়’ মানে যা দমন করা কষ্টকর।
 
-   The word is built from the prefix *দুর্* ("hard to") + *দমনীয়* ("that can be suppressed"). So it describes a feeling, force or person that is very hard to hold back, as in "দুর্দমনীয় সাহস" (unstoppable courage). Many one-word answers in Bangla use the *দুর্/দুঃ* prefix in exactly this way: it adds the idea of difficulty.
+   শব্দটি গড়া হয়েছে *দুর্* উপসর্গ (‘কষ্টসাধ্য’) + *দমনীয়* (‘যা দমন করা যায়’) দিয়ে। তাই এটি বোঝায় এমন অনুভূতি, শক্তি বা ব্যক্তিকে, যাকে ঠেকিয়ে রাখা খুবই কঠিন, যেমন ‘দুর্দমনীয় সাহস’। বাংলার বহু এক কথায় প্রকাশে *দুর্/দুঃ* উপসর্গ ঠিক এভাবেই ব্যবহৃত হয়: এটি কাঠিন্যের ভাব যোগ করে।
 
-   Why the other options are wrong:
-   - **(b) দুর্লভ** – hard to get (যা সহজে পাওয়া যায় না).
-   - **(c) দুর্গম** – a place that is hard to reach (যেখানে যাওয়া কষ্টকর).
-   - **(d) দুর্বিনীত** – rude or badly behaved (যে বিনয়ী নয়, উদ্ধত).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) দুর্লভ** – যা সহজে পাওয়া যায় না।
+   - **(c) দুর্গম** – যেখানে যাওয়া কষ্টকর।
+   - **(d) দুর্বিনীত** – যে বিনয়ী নয়, উদ্ধত।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
    - যা দমন করা কষ্টকর – দুর্দমনীয়
    - যা কষ্টে জয় করা যায় – দুর্জয়
    - যা কষ্টে নিবারণ করা যায় – দুর্নিবার
@@ -11979,19 +11979,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) দুস্তর.** "দুস্তর" means something that is very hard to cross or get over, like a wide river or a big difficulty.
+   **সঠিক উত্তর: (গ) দুস্তর।** ‘দুস্তর’ মানে এমন কিছু, যা পার হওয়া বা অতিক্রম করা খুব কঠিন — যেমন প্রশস্ত নদী বা বড় কোনো বাধা।
 
-   This is an এক কথায় প্রকাশ (one-word substitute) question. The prefix "দুঃ" (দুস্‌/দুর্‌) means "hard" or "bad", and "তর" comes from "to cross". So "দুস্তর" = hard to cross. Example: "দুস্তর পারাবার" (an ocean that is hard to cross).
+   এটি এক কথায় প্রকাশের প্রশ্ন। ‘দুঃ’ (দুস্‌/দুর্‌) উপসর্গের অর্থ ‘কঠিন’ বা ‘মন্দ’, আর ‘তর’ এসেছে ‘পার হওয়া’ থেকে। তাই ‘দুস্তর’ = যা পার হওয়া কঠিন। উদাহরণ: ‘দুস্তর পারাবার’ (যে সমুদ্র পার হওয়া কঠিন)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) দুর্জয় = hard to defeat or win over.
-   - (খ) দুর্জন = a wicked person.
-   - (ঘ) দুর্লভ = hard to get, rare.
+   - (ক) দুর্জয় = যা জয় করা কঠিন।
+   - (খ) দুর্জন = দুষ্ট ব্যক্তি।
+   - (ঘ) দুর্লভ = যা পাওয়া কঠিন, বিরল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Meaning | One word |
+   | অর্থ | এক কথায় |
    |---|---|
    | যা সহজে উত্তীর্ণ / পার হওয়া যায় না | দুস্তর |
    | যা সহজে জয় করা যায় না | দুর্জয় |
@@ -12014,27 +12014,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) প্রোষিতপত্নীক.** A husband whose wife lives abroad (far away from home) is called "প্রোষিতপত্নীক".
+   **সঠিক উত্তর: (ঘ) প্রোষিতপত্নীক।** যে স্বামীর স্ত্রী বিদেশে (বাড়ি থেকে দূরে) থাকে, তাঁকে বলা হয় ‘প্রোষিতপত্নীক’।
 
-   **Why it is right:** This is a one-word substitution (এক কথায় প্রকাশ) question. The word is built from "প্রোষিত" (gone abroad, living away from home) + "পত্নী" (wife) + the suffix "-ক". So the word literally means "one whose wife is away from home", and it describes the husband. Dictionaries also give "প্রোষিতভার্য" as a synonym.
+   **কেন সঠিক:** এটি এক কথায় প্রকাশের প্রশ্ন। শব্দটি গড়া হয়েছে ‘প্রোষিত’ (প্রবাসে গেছে, বাড়ি থেকে দূরে থাকে) + ‘পত্নী’ (স্ত্রী) + ‘-ক’ প্রত্যয় দিয়ে। তাই শব্দটির আক্ষরিক অর্থ ‘যাঁর স্ত্রী বাড়ির বাইরে’, আর এটি বোঝায় স্বামীকে। অভিধানে সমার্থক হিসেবে ‘প্রোষিতভার্য’-ও দেওয়া আছে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) প্রোষিতভর্তৃকা — the opposite: a **wife** whose **husband** lives abroad ("ভর্তা" = husband).
-   - (খ) প্রোষিতা — simply a woman who is staying away from home; it does not describe the husband.
-   - (গ) প্রবাসিনী — a woman who lives abroad herself.
+   - (ক) প্রোষিতভর্তৃকা — ঠিক উল্টো: যে **স্ত্রীর স্বামী** বিদেশে থাকে (‘ভর্তা’ = স্বামী)।
+   - (খ) প্রোষিতা — কেবল এমন নারী, যিনি বাড়ির বাইরে অবস্থান করছেন; এটি স্বামীকে বোঝায় না।
+   - (গ) প্রবাসিনী — যে নারী নিজেই প্রবাসে থাকেন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Phrase (meaning) | One word |
+   | বাক্যাংশ (অর্থ) | এক কথায় |
    |---|---|
-   | Husband whose wife is abroad | প্রোষিতপত্নীক |
-   | Wife whose husband is abroad | প্রোষিতভর্তৃকা |
-   | Woman whose husband is dead (widow) | বিধবা |
-   | Man whose wife is dead | বিপত্নীক |
-   | Woman whose husband is alive | সধবা |
+   | যে স্বামীর স্ত্রী প্রবাসে | প্রোষিতপত্নীক |
+   | যে স্ত্রীর স্বামী প্রবাসে | প্রোষিতভর্তৃকা |
+   | যে নারীর স্বামী মারা গেছে (বিধবা) | বিধবা |
+   | যে পুরুষের স্ত্রী মারা গেছে | বিপত্নীক |
+   | যে নারীর স্বামী জীবিত | সধবা |
 
-   - Trick: the word ends with the person who is **away** — "-পত্নীক" means the wife is away, so it describes the husband; "-ভর্তৃকা" means the husband is away, so it describes the wife.
+   - কৌশল: শব্দের শেষে থাকে যিনি **দূরে আছেন** তাঁর উল্লেখ — ‘-পত্নীক’ মানে স্ত্রী দূরে, তাই এটি স্বামীকে বোঝায়; ‘-ভর্তৃকা’ মানে স্বামী দূরে, তাই এটি স্ত্রীকে বোঝায়।
 
    </blockquote>
    </details>
@@ -12051,18 +12051,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) দুস্তর.** Something that is very hard to cross or get over (যা সহজে উত্তীর্ণ হওয়া যায় না) is called 'দুস্তর'.
+   **সঠিক উত্তর: (গ) দুস্তর।** যা সহজে উত্তীর্ণ হওয়া বা পার হওয়া যায় না, তাকে বলা হয় ‘দুস্তর’।
 
-   'দুস্তর' comes from *দুঃ* ("hard to") + *তর* ("crossing"). It is used for a wide river, a sea or a big obstacle, as in "দুস্তর পারাবার" (a sea that is hard to cross). The key idea is *crossing over* something, which matches "উত্তীর্ণ হওয়া" in the question.
+   ‘দুস্তর’ এসেছে *দুঃ* (‘কষ্টসাধ্য’) + *তর* (‘পারাপার’) থেকে। প্রশস্ত নদী, সমুদ্র বা বড় কোনো বাধা বোঝাতে এটি ব্যবহৃত হয়, যেমন ‘দুস্তর পারাবার’ (যে সমুদ্র পার হওয়া কঠিন)। মূল ভাব হলো কোনো কিছু *পার হওয়া*, যা প্রশ্নের ‘উত্তীর্ণ হওয়া’-র সঙ্গে মেলে।
 
-   Why the other options are wrong:
-   - **(ক) দুর্গম** – a place that is hard to *reach or travel to* (যেখানে সহজে গমন করা যায় না); the idea is going, not crossing.
-   - **(খ) দুর্জয়** – hard to *win* or defeat (যা সহজে জয় করা যায় না).
-   - **(ঘ) দুর্লভ** – hard to *get* (যা সহজে পাওয়া যায় না).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) দুর্গম** – যেখানে সহজে *গমন* করা যায় না; এখানে ভাবটি যাওয়ার, পার হওয়ার নয়।
+   - **(খ) দুর্জয়** – যা সহজে *জয়* করা যায় না।
+   - **(ঘ) দুর্লভ** – যা সহজে *পাওয়া* যায় না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Phrase | One word |
+   | বাক্যাংশ | এক কথায় |
    |---|---|
    | যা সহজে উত্তীর্ণ হওয়া যায় না | দুস্তর |
    | যেখানে সহজে গমন করা যায় না | দুর্গম |
@@ -12085,16 +12085,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) প্রোষিতভর্তৃকা.** A woman whose husband lives abroad (যে নারীর স্বামী বিদেশে থাকে) is called 'প্রোষিতভর্তৃকা'.
+   **সঠিক উত্তর: (গ) প্রোষিতভর্তৃকা।** যে নারীর স্বামী বিদেশে থাকে, তাঁকে বলা হয় ‘প্রোষিতভর্তৃকা’।
 
-   The word is a Sanskrit compound: *প্রোষিত* ("gone away from home, living abroad") + *ভর্তৃ* ("husband") + the feminine ending *-কা*. So it literally means "a woman whose husband has gone abroad". The tricky part in exams is the spelling: the first syllable has *ও-কার* (প্রো), not a plain প্র.
+   শব্দটি সংস্কৃত সমাস: *প্রোষিত* (‘বাড়ি ছেড়ে দূরে গেছে, প্রবাসে আছে’) + *ভর্তৃ* (‘স্বামী’) + স্ত্রীবাচক *-কা*। তাই এর আক্ষরিক অর্থ ‘যে নারীর স্বামী প্রবাসে গেছেন’। পরীক্ষায় কঠিন দিকটি বানান: প্রথম অক্ষরে আছে *ও-কার* (প্রো), নিছক প্র নয়।
 
-   Why the other options are wrong:
-   - **(ক) বিদেশী** – simply "foreign / a foreigner".
-   - **(খ) প্রবাসী** – a person who *himself or herself* lives away from home or abroad, not the wife left at home.
-   - **(ঘ) প্রষিতভর্তৃকা** – wrong spelling; the ও-কার is missing.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) বিদেশী** – কেবল ‘বিদেশি / বিদেশের লোক’।
+   - **(খ) প্রবাসী** – যে ব্যক্তি *নিজেই* বাড়ি থেকে দূরে বা প্রবাসে থাকেন, ঘরে থেকে যাওয়া স্ত্রী নন।
+   - **(ঘ) প্রষিতভর্তৃকা** – ভুল বানান; ও-কার নেই।
 
-   **Remember for the exam** – other one-word terms for women:
+   **পরীক্ষার জন্য মনে রাখুন** – নারীবিষয়ক আরও এক কথায় প্রকাশ:
    - যে নারীর স্বামী বিদেশে থাকে – প্রোষিতভর্তৃকা
    - যে নারীর সন্তান বাঁচে না – মৃতবৎসা
    - যে নারীর কোনো সন্তান হয় না – বন্ধ্যা
