@@ -16594,18 +16594,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Great Barrier Reef ("গ্রেট ব্যারিয়ার রিফ").** It lies off the north-east coast of Australia and is the largest coral reef system in the world.
+   **সঠিক উত্তর: (a) গ্রেট ব্যারিয়ার রিফ।** এটি অস্ট্রেলিয়ার উত্তর-পূর্ব উপকূলের অদূরে অবস্থিত এবং বিশ্বের বৃহত্তম প্রবালপ্রাচীর ব্যবস্থা।
 
-   A *coral reef* is an underwater structure built up slowly from the hard skeletons of tiny sea animals called *coral polyps*. The Great Barrier Reef stretches for more than 2,000 km along the coast of Queensland, Australia, in the Coral Sea. It is made of thousands of separate reefs and hundreds of islands, and it is so large that it can be seen from space. It is a UNESCO World Heritage Site. Rising sea temperatures cause *coral bleaching*, which is a major threat to it.
+   *প্রবালপ্রাচীর* হলো পানির নিচের এমন একটি গঠন, যা *প্রবাল পলিপ* নামের ক্ষুদ্র সামুদ্রিক প্রাণীর শক্ত কঙ্কাল জমে ধীরে ধীরে গড়ে ওঠে। গ্রেট ব্যারিয়ার রিফ অস্ট্রেলিয়ার কুইন্সল্যান্ড উপকূল ধরে কোরাল সাগরে ২,০০০ কিলোমিটারেরও বেশি জুড়ে বিস্তৃত। এটি গঠিত হাজার হাজার আলাদা প্রাচীর ও কয়েকশ দ্বীপ নিয়ে, আর এত বিশাল যে মহাকাশ থেকেও দেখা যায়। এটি ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান। সমুদ্রের তাপমাত্রা বৃদ্ধি *কোরাল ব্লিচিং* ঘটায়, যা এর জন্য একটি বড় হুমকি।
 
-   **Why the other options are wrong:**
-   - **Amazon Reef** – a real reef near the mouth of the Amazon River, but far smaller.
-   - **"American Reef"** and **"Mexico Reef"** – not the names of the world's largest reef; they are distractors.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **আমাজন রিফ** – আমাজন নদীর মোহনার কাছে সত্যিই একটি প্রাচীর আছে, তবে তা অনেক ছোট।
+   - **“আমেরিকান রিফ”** ও **“মেক্সিকো রিফ”** – বিশ্বের বৃহত্তম প্রাচীরের নাম এগুলো নয়; এগুলো বিভ্রান্ত করার জন্য দেওয়া অপশন।
 
-   **Remember for the exam:**
-   - Largest coral reef: **Great Barrier Reef**, Australia, in the **Coral Sea**.
-   - Bangladesh's only coral island: **Saint Martin's Island** ("নারিকেল জিঞ্জিরা").
-   - Coral reefs are called the "rainforests of the sea".
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বৃহত্তম প্রবালপ্রাচীর: **গ্রেট ব্যারিয়ার রিফ**, অস্ট্রেলিয়া, **কোরাল সাগরে**।
+   - বাংলাদেশের একমাত্র প্রবাল দ্বীপ: **সেন্ট মার্টিন্স দ্বীপ** (“নারিকেল জিঞ্জিরা”)।
+   - প্রবালপ্রাচীরকে বলা হয় “সমুদ্রের রেইনফরেস্ট”।
 
    </blockquote>
    </details>
@@ -16622,25 +16622,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Brazil ("ব্রাজিল").** About 60% of the Amazon rainforest lies inside Brazil.
+   **সঠিক উত্তর: (d) ব্রাজিল।** আমাজন রেইনফরেস্টের প্রায় ৬০% ব্রাজিলের ভেতরে।
 
-   The Amazon is the largest tropical rainforest in the world, covering about 5.5 million square kilometres of the Amazon River basin. A *tropical rainforest* is a hot, wet forest near the equator with very many kinds of plants and animals. The forest is shared by nine countries and territories, but most of it is in Brazil. Peru has about 13% and Colombia about 10%. Because it absorbs so much CO₂ and produces oxygen, the Amazon is often called the "lungs of the earth".
+   আমাজন বিশ্বের বৃহত্তম ক্রান্তীয় বৃষ্টিবন, যা আমাজন নদীর অববাহিকার প্রায় ৫৫ লক্ষ বর্গকিলোমিটারজুড়ে বিস্তৃত। *ক্রান্তীয় বৃষ্টিবন* হলো নিরক্ষরেখার কাছাকাছি উষ্ণ, আর্দ্র বন, যেখানে অসংখ্য রকমের উদ্ভিদ ও প্রাণী থাকে। বনটি নয়টি দেশ ও অঞ্চলে ভাগ হয়ে আছে, তবে এর বেশির ভাগই ব্রাজিলে। পেরুতে প্রায় ১৩% আর কলম্বিয়ায় প্রায় ১০%। বিপুল পরিমাণ CO₂ শোষণ করে এবং অক্সিজেন তৈরি করে বলে আমাজনকে প্রায়ই “পৃথিবীর ফুসফুস” বলা হয়।
 
-   **Why the other options are wrong:**
-   - **(a) Argentina** – lies to the south; the Amazon forest does not really reach it.
-   - **(b) Bolivia** – has only a small share of the Amazon.
-   - **(c) Peru** – has the second-largest share, about 13%, far less than Brazil.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) আর্জেন্টিনা** – দক্ষিণে অবস্থিত; আমাজন বন সেখানে প্রায় পৌঁছায়ই না।
+   - **(b) বলিভিয়া** – আমাজনের খুব সামান্য অংশই এর ভেতরে।
+   - **(c) পেরু** – দ্বিতীয় সর্বোচ্চ অংশ, প্রায় ১৩%, ব্রাজিলের তুলনায় অনেক কম।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Country | Share of the Amazon rainforest |
+   | দেশ | আমাজন রেইনফরেস্টের অংশ |
    |---|---|
-   | Brazil | about 60% |
-   | Peru | about 13% |
-   | Colombia | about 10% |
+   | ব্রাজিল | প্রায় ৬০% |
+   | পেরু | প্রায় ১৩% |
+   | কলম্বিয়া | প্রায় ১০% |
 
-   - The Amazon is called the "lungs of the earth".
-   - The Amazon River is the largest river in the world by water volume.
+   - আমাজনকে বলা হয় “পৃথিবীর ফুসফুস”।
+   - পানির আয়তনে আমাজন নদীই বিশ্বের বৃহত্তম নদী।
 
    </blockquote>
    </details>
@@ -16657,20 +16657,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) about 800 crore (8 billion).** According to the United Nations, the world's population reached 8 billion in November 2022, the year of this exam.
+   **সঠিক উত্তর: (d) প্রায় ৮০০ কোটি।** জাতিসংঘের তথ্য অনুযায়ী, এই পরীক্ষার বছর, অর্থাৎ ২০২২ সালের নভেম্বরে বিশ্বের জনসংখ্যা ৮০০ কোটিতে পৌঁছায়।
 
-   One *crore* is 10 million, so 800 crore = 8,000 million = 8 billion. The UN marked 15 November 2022 as the day the world population reached 8 billion. Since the population keeps rising, this kind of question must be answered for the time of the exam; in 2022 "about 800 crore" was the right figure, and the population has kept growing slowly since then.
+   এক *কোটি* মানে ১ কোটি, তাই ৮০০ কোটি = ৮,০০০ মিলিয়ন = ৮ বিলিয়ন। জাতিসংঘ ২০২২ সালের ১৫ নভেম্বরকে বিশ্ব জনসংখ্যা ৮০০ কোটিতে পৌঁছানোর দিন হিসেবে চিহ্নিত করে। জনসংখ্যা যেহেতু বাড়তেই থাকে, তাই এ ধরনের প্রশ্নের উত্তর দিতে হয় পরীক্ষার সময়ের হিসাবে; ২০২২ সালে “প্রায় ৮০০ কোটি”-ই ছিল সঠিক সংখ্যা, আর তারপর থেকে জনসংখ্যা ধীরে ধীরে বেড়েই চলেছে।
 
-   **Why the other options are wrong:**
-   - **(a) about 700 crore** – the world passed 7 billion around 2011; by 2022 this was out of date.
-   - **(b) about 600 crore** – the figure from around 1999.
-   - **(c) about 900 crore** – the world has not reached this yet; it is a future projection.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) প্রায় ৭০০ কোটি** – বিশ্ব ৭০০ কোটি পেরিয়েছে প্রায় ২০১১ সালে; ২০২২ সালে এটি পুরোনো তথ্য।
+   - **(b) প্রায় ৬০০ কোটি** – প্রায় ১৯৯৯ সালের সংখ্যা।
+   - **(c) প্রায় ৯০০ কোটি** – বিশ্ব এখনো সেখানে পৌঁছায়নি; এটি ভবিষ্যতের প্রক্ষেপণ।
 
-   **Remember for the exam:**
-   - World population reached **8 billion on 15 November 2022** (UN).
-   - **World Population Day** is observed on **11 July**.
-   - India passed China as the most populous country in **2023**.
-   - 1 crore = 10 million; 100 crore = 1 billion.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বিশ্ব জনসংখ্যা **৮০০ কোটিতে পৌঁছায় ১৫ নভেম্বর ২০২২** (জাতিসংঘ)।
+   - **বিশ্ব জনসংখ্যা দিবস** পালিত হয় **১১ জুলাই**।
+   - সবচেয়ে জনবহুল দেশ হিসেবে ভারত চীনকে ছাড়িয়ে যায় **২০২৩** সালে।
+   - ১ কোটি = ১ কোটি; ১০০ কোটি = ১ বিলিয়ন।
 
    </blockquote>
    </details>
@@ -16688,25 +16688,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 6 hours ("৬ ঘণ্টা").** Bangladesh Standard Time is 6 hours ahead of Greenwich Mean Time (GMT+6).
+   **সঠিক উত্তর: (খ) ৬ ঘণ্টা।** বাংলাদেশ মান সময় গ্রিনিচ মান সময়ের চেয়ে ৬ ঘণ্টা এগিয়ে (GMT+6)।
 
-   *Greenwich Mean Time (GMT)* is the time at the Prime Meridian (0° longitude), which passes through Greenwich in London. The earth turns 360° in 24 hours, so it turns 15° every hour, or 1° every 4 minutes. Places east of Greenwich are ahead of GMT. Bangladesh uses **90° East** longitude as its standard meridian.
+   *গ্রিনিচ মান সময় (GMT)* হলো মূল মধ্যরেখার (০° দ্রাঘিমা) সময়, যে রেখাটি লন্ডনের গ্রিনিচের ভেতর দিয়ে গেছে। পৃথিবী ২৪ ঘণ্টায় ৩৬০° ঘোরে, অর্থাৎ প্রতি ঘণ্টায় ১৫°, বা প্রতি ১° ঘুরতে ৪ মিনিট। গ্রিনিচের পূর্বের স্থানগুলোর সময় GMT-র চেয়ে এগিয়ে থাকে। বাংলাদেশ তার প্রমাণ মধ্যরেখা হিসেবে ব্যবহার করে **৯০° পূর্ব** দ্রাঘিমা।
 
-   Step 1: Time difference = longitude × 4 minutes = 90 × 4 = 360 minutes.
-   Step 2: 360 minutes ÷ 60 = **6 hours**, ahead of GMT (because Bangladesh is east).
+   ধাপ ১: সময়ের পার্থক্য = দ্রাঘিমা × ৪ মিনিট = ৯০ × ৪ = ৩৬০ মিনিট।
+   ধাপ ২: ৩৬০ মিনিট ÷ ৬০ = **৬ ঘণ্টা**, GMT-র চেয়ে এগিয়ে (কারণ বাংলাদেশ পূর্বে)।
 
-   So when it is 12:00 noon in London (GMT), it is 6:00 pm in Bangladesh.
+   তাই লন্ডনে (GMT) যখন দুপুর ১২টা, বাংলাদেশে তখন সন্ধ্যা ৬টা।
 
-   **Why the other options are wrong:**
-   - **4 hours** – would match a meridian of 60° E (for example, the UAE uses GMT+4).
-   - **10 hours** – would match 150° E, as in eastern Australia.
-   - **5 hours** – would match 75° E, as in Pakistan (GMT+5).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **৪ ঘণ্টা** – এটি মিলত ৬০° পূর্ব মধ্যরেখার সঙ্গে (যেমন সংযুক্ত আরব আমিরাত GMT+4 ব্যবহার করে)।
+   - **১০ ঘণ্টা** – এটি মিলত ১৫০° পূর্বের সঙ্গে, যেমন পূর্ব অস্ট্রেলিয়ায়।
+   - **৫ ঘণ্টা** – এটি মিলত ৭৫° পূর্বের সঙ্গে, যেমন পাকিস্তানে (GMT+5)।
 
-   **Remember for the exam:**
-   - 1° of longitude = 4 minutes of time; 15° = 1 hour.
-   - Bangladesh standard meridian: **90° E**; Bangladesh time: **GMT+6**.
-   - India uses GMT+5:30; Pakistan uses GMT+5.
-   - Going east, time is ahead; going west, time is behind.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ১° দ্রাঘিমা = ৪ মিনিট সময়; ১৫° = ১ ঘণ্টা।
+   - বাংলাদেশের প্রমাণ মধ্যরেখা: **৯০° পূর্ব**; বাংলাদেশের সময়: **GMT+6**।
+   - ভারত ব্যবহার করে GMT+5:30; পাকিস্তান GMT+5।
+   - পূর্বে গেলে সময় এগিয়ে যায়; পশ্চিমে গেলে পিছিয়ে যায়।
 
    </blockquote>
    </details>
@@ -16723,19 +16723,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Lake.** Despite its name, the Dead Sea is a salt lake, because it is closed in by land on all sides and has no outlet to the ocean.
+   **সঠিক উত্তর: (c) হ্রদ।** নাম যা-ই হোক, মৃত সাগর আসলে একটি লবণাক্ত হ্রদ, কারণ এটি চারদিকে স্থলবেষ্টিত এবং মহাসাগরে যাওয়ার কোনো পথ নেই।
 
-   A *lake* is a body of water surrounded by land. A *sea* is a part of the ocean that is connected to it. The Dead Sea lies between Jordan on the east and Israel and the West Bank on the west. The Jordan River flows into it, but no river flows out. The water can only escape by evaporation in the hot, dry climate, so the salts are left behind. Its water is so salty that almost no fish or plants can live in it, which is why it is called "dead". People float in it easily because salty water is very dense. Its shore is the lowest point on land on earth.
+   *হ্রদ* হলো স্থলবেষ্টিত জলরাশি। আর *সাগর* হলো মহাসাগরের এমন একটি অংশ, যা তার সঙ্গে যুক্ত। মৃত সাগর অবস্থিত পূর্বে জর্ডান এবং পশ্চিমে ইসরায়েল ও পশ্চিম তীরের মাঝে। জর্ডান নদী এতে এসে পড়েছে, কিন্তু কোনো নদী এর থেকে বের হয়নি। উষ্ণ, শুষ্ক জলবায়ুতে পানি কেবল বাষ্পীভবনেই বেরিয়ে যেতে পারে, ফলে লবণ পড়ে থাকে। এর পানি এতটাই লবণাক্ত যে এখানে মাছ বা উদ্ভিদ প্রায় বাঁচতেই পারে না, এ কারণেই একে “মৃত” বলা হয়। লবণাক্ত পানির ঘনত্ব অনেক বেশি বলে মানুষ এতে সহজেই ভেসে থাকে। এর তীরই পৃথিবীর স্থলভাগের সর্বনিম্ন বিন্দু।
 
-   **Why the other options are wrong:**
-   - **(a) Sea** – it is not connected to any ocean, so it is not a true sea.
-   - **(b) River** – it is a still body of water; the Jordan River flows *into* it.
-   - **(d) Canal** – a canal is man-made; the Dead Sea is natural.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) সাগর** – এটি কোনো মহাসাগরের সঙ্গে যুক্ত নয়, তাই প্রকৃত সাগর নয়।
+   - **(b) নদী** – এটি স্থির জলরাশি; জর্ডান নদী বরং এর *ভেতরে* এসে পড়ে।
+   - **(d) খাল** – খাল মানুষের তৈরি; মৃত সাগর প্রাকৃতিক।
 
-   **Remember for the exam:**
-   - Dead Sea: salt lake between **Jordan** and **Israel**; lowest point on land.
-   - Caspian Sea: the **largest lake** in the world, also called a "sea" though it is a lake.
-   - Both show that a water body named "sea" can actually be a lake.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মৃত সাগর: **জর্ডান** ও **ইসরায়েলের** মাঝে লবণাক্ত হ্রদ; স্থলভাগের সর্বনিম্ন বিন্দু।
+   - কাস্পিয়ান সাগর: বিশ্বের **বৃহত্তম হ্রদ**, হ্রদ হলেও একে “সাগর” বলা হয়।
+   - দুটিই দেখায়, “সাগর” নামের কোনো জলরাশি আসলে হ্রদও হতে পারে।
 
    </blockquote>
    </details>
@@ -16752,19 +16752,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Pacific Ocean ("প্রশান্ত মহাসাগর").** The Solomon Islands lie in the south-western Pacific Ocean, to the east of Papua New Guinea.
+   **সঠিক উত্তর: (b) প্রশান্ত মহাসাগর।** সলোমন দ্বীপপুঞ্জ অবস্থিত দক্ষিণ-পশ্চিম প্রশান্ত মহাসাগরে, পাপুয়া নিউগিনির পূর্বে।
 
-   The Solomon Islands is an island country made of six main islands and hundreds of smaller ones. It is part of the region called *Melanesia* in Oceania. Its capital is Honiara, on the island of Guadalcanal, which was the site of a famous battle in World War II.
+   সলোমন দ্বীপপুঞ্জ একটি দ্বীপরাষ্ট্র, যা গঠিত ছয়টি প্রধান দ্বীপ ও কয়েকশ ছোট দ্বীপ নিয়ে। এটি ওশেনিয়ার *মেলানেশিয়া* নামের অঞ্চলের অন্তর্ভুক্ত। এর রাজধানী হোনিয়ারা, গুয়াডালক্যানাল দ্বীপে, যেখানে দ্বিতীয় বিশ্বযুদ্ধের একটি বিখ্যাত যুদ্ধ হয়েছিল।
 
-   **Why the other options are wrong:**
-   - **(a) Indian Ocean** – island countries here include the Maldives, Sri Lanka, Mauritius and Madagascar, not the Solomon Islands.
-   - **(c) Atlantic Ocean** – lies between the Americas and Europe/Africa, far from the Solomon Islands.
-   - **(d) Arctic Ocean** – around the North Pole; it has no tropical island countries.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) ভারত মহাসাগর** – এখানকার দ্বীপরাষ্ট্রগুলোর মধ্যে আছে মালদ্বীপ, শ্রীলঙ্কা, মরিশাস ও মাদাগাস্কার, সলোমন দ্বীপপুঞ্জ নয়।
+   - **(c) আটলান্টিক মহাসাগর** – এটি আমেরিকা মহাদেশ ও ইউরোপ/আফ্রিকার মাঝে, সলোমন দ্বীপপুঞ্জ থেকে বহু দূরে।
+   - **(d) উত্তর মহাসাগর** – উত্তর মেরুর চারপাশে; এখানে কোনো ক্রান্তীয় দ্বীপরাষ্ট্র নেই।
 
-   **Remember for the exam:**
-   - Pacific Ocean: the **largest and deepest** ocean; Mariana Trench is in it.
-   - Pacific island countries: Solomon Islands, Fiji, Papua New Guinea, Tuvalu, Nauru, Samoa, Tonga.
-   - Pacific Ocean regions: **Melanesia**, **Micronesia** and **Polynesia**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - প্রশান্ত মহাসাগর: **বৃহত্তম ও গভীরতম** মহাসাগর; মারিয়ানা ট্রেঞ্চ এখানেই।
+   - প্রশান্ত মহাসাগরীয় দ্বীপরাষ্ট্র: সলোমন দ্বীপপুঞ্জ, ফিজি, পাপুয়া নিউগিনি, টুভালু, নাউরু, সামোয়া, টোঙ্গা।
+   - প্রশান্ত মহাসাগরীয় অঞ্চলসমূহ: **মেলানেশিয়া**, **মাইক্রোনেশিয়া** ও **পলিনেশিয়া**।
 
    </blockquote>
    </details>
