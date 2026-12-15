@@ -4856,37 +4856,37 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) 20.** An interior angle of 135° means each exterior angle is 45°, so the polygon has $360 \div 45 = 8$ sides, and an 8-sided polygon has $\frac{8(8-3)}{2} = 20$ diagonals.
+   **সঠিক উত্তর: C) ২০।** অন্তঃস্থ কোণ ১৩৫° মানে প্রতিটি বহিঃস্থ কোণ ৪৫°, তাই বহুভুজটির বাহুসংখ্যা $360 \div 45 = 8$, আর ৮ বাহুর বহুভুজে কর্ণ থাকে $\frac{8(8-3)}{2} = 20$টি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *regular polygon* has all sides equal and all angles equal. A *diagonal* is a line joining two corners (vertices) that are not next to each other.
+   *সুষম বহুভুজের* সব বাহু সমান ও সব কোণ সমান। *কর্ণ* হলো এমন রেখা যা পরস্পর সংলগ্ন নয় এমন দুটি শীর্ষবিন্দু যোগ করে।
 
-   Step 1: Exterior angle $= 180° - 135° = 45°$ (interior + exterior at one corner make a straight line).
+   ধাপ ১: বহিঃস্থ কোণ $= 180° - 135° = 45°$ (এক শীর্ষে অন্তঃস্থ ও বহিঃস্থ কোণ মিলে সরলরেখা তৈরি করে)।
 
-   Step 2: The exterior angles of any polygon add up to 360°, so number of sides $n = 360 \div 45 = 8$ (an octagon).
+   ধাপ ২: যেকোনো বহুভুজের বহিঃস্থ কোণগুলোর সমষ্টি ৩৬০°, তাই বাহুসংখ্যা $n = 360 \div 45 = 8$ (অষ্টভুজ)।
 
-   Step 3: From each corner you can draw a diagonal to every other corner except itself and its two neighbours, i.e. $n - 3$ diagonals. Each diagonal is counted from both ends, so divide by 2:
+   ধাপ ৩: প্রতিটি শীর্ষ থেকে নিজেকে ও তার দুই পাশের প্রতিবেশী বাদে বাকি সব শীর্ষে কর্ণ টানা যায়, অর্থাৎ $n - 3$টি কর্ণ। প্রতিটি কর্ণ দুই প্রান্ত থেকেই গোনা হয়, তাই ২ দিয়ে ভাগ করতে হয়:
 
-   $$\text{Diagonals} = \frac{n(n-3)}{2} = \frac{8 \times 5}{2} = 20$$
+   $$\text{কর্ণসংখ্যা} = \frac{n(n-3)}{2} = \frac{8 \times 5}{2} = 20$$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) 44** — this is the count for an 11-sided polygon ($11 \times 8 / 2$).
-   - **B) 54** — this is for a 12-sided polygon ($12 \times 9 / 2$).
-   - **D) 66** — no matching $n$; it is $\binom{12}{2}$, the number of all lines joining 12 points.
+   - **A) ৪৪** — এটি ১১ বাহুর বহুভুজের কর্ণসংখ্যা ($11 \times 8 / 2$)।
+   - **B) ৫৪** — এটি ১২ বাহুর বহুভুজের ($12 \times 9 / 2$)।
+   - **D) ৬৬** — এর সঙ্গে মেলে এমন কোনো $n$ নেই; এটি $\binom{12}{2}$, অর্থাৎ ১২টি বিন্দু জোড়া লাগানো সব রেখার সংখ্যা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Polygon | $n$ | Each interior angle | Diagonals |
+   | বহুভুজ | $n$ | প্রতিটি অন্তঃস্থ কোণ | কর্ণসংখ্যা |
    |---|---|---|---|
-   | Pentagon | 5 | 108° | 5 |
-   | Hexagon | 6 | 120° | 9 |
-   | Octagon | 8 | 135° | 20 |
-   | Decagon | 10 | 144° | 35 |
+   | পঞ্চভুজ | ৫ | ১০৮° | ৫ |
+   | ষড়ভুজ | ৬ | ১২০° | ৯ |
+   | অষ্টভুজ | ৮ | ১৩৫° | ২০ |
+   | দশভুজ | ১০ | ১৪৪° | ৩৫ |
 
-   - Sum of interior angles $= (n-2) \times 180°$; each interior angle of a regular polygon $= \frac{(n-2)180°}{n}$.
-   - Each exterior angle $= \frac{360°}{n}$; quickest route to $n$.
+   - অন্তঃস্থ কোণগুলোর সমষ্টি $= (n-2) \times 180°$; সুষম বহুভুজের প্রতিটি অন্তঃস্থ কোণ $= \frac{(n-2)180°}{n}$।
+   - প্রতিটি বহিঃস্থ কোণ $= \frac{360°}{n}$; $n$ বের করার দ্রুততম পথ।
 
    </blockquote>
    </details>
@@ -4903,32 +4903,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) $36\sqrt{3}$ cm².** For an equilateral triangle the inradius is $r = \frac{a}{2\sqrt{3}}$, so $a = 2\sqrt{3} \times 2\sqrt{3} = 12$ cm, and the area is $\frac{\sqrt{3}}{4} \times 12^2 = 36\sqrt{3}$ cm².
+   **সঠিক উত্তর: C) $36\sqrt{3}$ সে.মি.²।** সমবাহু ত্রিভুজের অন্তঃব্যাসার্ধ $r = \frac{a}{2\sqrt{3}}$, তাই $a = 2\sqrt{3} \times 2\sqrt{3} = 12$ সে.মি., আর ক্ষেত্রফল $\frac{\sqrt{3}}{4} \times 12^2 = 36\sqrt{3}$ সে.মি.²।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The *inradius* is the radius of the *incircle* — the biggest circle that fits inside the triangle and touches all three sides. For any triangle, $r = \frac{\text{Area}}{s}$, where $s$ is the semi-perimeter (half the perimeter). For an equilateral triangle with side $a$: Area $= \frac{\sqrt{3}}{4}a^2$ and $s = \frac{3a}{2}$, which gives $r = \frac{a}{2\sqrt{3}}$ (also written $\frac{a\sqrt{3}}{6}$).
+   *অন্তঃব্যাসার্ধ* হলো *অন্তঃবৃত্তের* ব্যাসার্ধ — ত্রিভুজের ভেতরে আঁটে এমন বৃহত্তম বৃত্ত, যা তিনটি বাহুকেই স্পর্শ করে। যেকোনো ত্রিভুজের জন্য $r = \frac{\text{ক্ষেত্রফল}}{s}$, যেখানে $s$ হলো অর্ধপরিসীমা (পরিসীমার অর্ধেক)। $a$ বাহুর সমবাহু ত্রিভুজে: ক্ষেত্রফল $= \frac{\sqrt{3}}{4}a^2$ এবং $s = \frac{3a}{2}$, যা থেকে পাই $r = \frac{a}{2\sqrt{3}}$ (একে $\frac{a\sqrt{3}}{6}$ আকারেও লেখা হয়)।
 
-   Step 1: $2\sqrt{3} = \frac{a}{2\sqrt{3}}$, so $a = 2\sqrt{3} \times 2\sqrt{3} = 4 \times 3 = 12$ cm.
+   ধাপ ১: $2\sqrt{3} = \frac{a}{2\sqrt{3}}$, তাই $a = 2\sqrt{3} \times 2\sqrt{3} = 4 \times 3 = 12$ সে.মি.।
 
-   Step 2: Area $= \frac{\sqrt{3}}{4} \times 12^2 = \frac{\sqrt{3}}{4} \times 144 = 36\sqrt{3}$ cm².
+   ধাপ ২: ক্ষেত্রফল $= \frac{\sqrt{3}}{4} \times 12^2 = \frac{\sqrt{3}}{4} \times 144 = 36\sqrt{3}$ সে.মি.²।
 
-   Shortcut: Area of an equilateral triangle $= 3\sqrt{3}\,r^2 = 3\sqrt{3} \times 12 = 36\sqrt{3}$.
+   শর্টকাট: সমবাহু ত্রিভুজের ক্ষেত্রফল $= 3\sqrt{3}\,r^2 = 3\sqrt{3} \times 12 = 36\sqrt{3}$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **A) $12\sqrt{3}$** — this is $3\sqrt{3}r^2$ with $r^2$ wrongly taken as 4.
-   - **B) $24\sqrt{3}$** — would need $a^2 = 96$; not consistent with $r = 2\sqrt{3}$.
-   - **D) $48\sqrt{3}$** — would need $a = 8\sqrt{3} \approx 13.9$ cm; too big.
+   - **A) $12\sqrt{3}$** — এটি $3\sqrt{3}r^2$, যেখানে $r^2$ ভুল করে ৪ ধরা হয়েছে।
+   - **B) $24\sqrt{3}$** — এর জন্য লাগত $a^2 = 96$; $r = 2\sqrt{3}$-এর সঙ্গে মেলে না।
+   - **D) $48\sqrt{3}$** — এর জন্য লাগত $a = 8\sqrt{3} \approx 13.9$ সে.মি.; অনেক বড়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Equilateral triangle (side $a$) | Formula |
+   | সমবাহু ত্রিভুজ (বাহু $a$) | সূত্র |
    |---|---|
-   | Height | $\frac{\sqrt{3}}{2}a$ |
-   | Area | $\frac{\sqrt{3}}{4}a^2$ |
-   | Inradius $r$ | $\frac{a}{2\sqrt{3}}$ (one-third of the height) |
-   | Circumradius $R$ | $\frac{a}{\sqrt{3}}$ (two-thirds of the height) |
+   | উচ্চতা | $\frac{\sqrt{3}}{2}a$ |
+   | ক্ষেত্রফল | $\frac{\sqrt{3}}{4}a^2$ |
+   | অন্তঃব্যাসার্ধ $r$ | $\frac{a}{2\sqrt{3}}$ (উচ্চতার এক-তৃতীয়াংশ) |
+   | পরিব্যাসার্ধ $R$ | $\frac{a}{\sqrt{3}}$ (উচ্চতার দুই-তৃতীয়াংশ) |
    | $R : r$ | $2 : 1$ |
 
    </blockquote>
@@ -4946,31 +4946,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 102.5°.** Using the clock formula $\theta = |30H - 5.5M|$: $|30 \times 8 - 5.5 \times 25| = |240 - 137.5| = 102.5°$, which is less than 180°, so it is already the smaller angle.
+   **সঠিক উত্তর: (c) ১০২.৫°।** ঘড়ির সূত্র $\theta = |30H - 5.5M|$ ব্যবহার করে: $|30 \times 8 - 5.5 \times 25| = |240 - 137.5| = 102.5°$, যা ১৮০°-এর কম, তাই এটিই ছোট কোণ।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A clock face is 360°, split into 12 hour marks, so each hour mark is 30° apart.
+   ঘড়ির ডায়াল ৩৬০°, যা ১২টি ঘণ্টা-চিহ্নে ভাগ করা, অর্থাৎ প্রতিটি ঘণ্টা-চিহ্নের ব্যবধান ৩০°।
 
-   - The **minute hand** moves 360° in 60 minutes, i.e. **6° per minute**.
-   - The **hour hand** moves 30° in 60 minutes, i.e. **0.5° per minute**. It does not jump; it creeps forward as the minutes pass.
+   - **মিনিটের কাঁটা** ৬০ মিনিটে ৩৬০° ঘোরে, অর্থাৎ **প্রতি মিনিটে ৬°**।
+   - **ঘণ্টার কাঁটা** ৬০ মিনিটে ৩০° ঘোরে, অর্থাৎ **প্রতি মিনিটে ০.৫°**। এটি লাফিয়ে যায় না; মিনিট পেরোনোর সঙ্গে সঙ্গে ধীরে ধীরে এগোয়।
 
-   Step 1: Minute hand at 25 minutes $= 25 \times 6 = 150°$ from 12.
+   ধাপ ১: ২৫ মিনিটে মিনিটের কাঁটা ১২ থেকে $= 25 \times 6 = 150°$।
 
-   Step 2: Hour hand at 8:25 $= 8 \times 30 + 25 \times 0.5 = 240 + 12.5 = 252.5°$ from 12.
+   ধাপ ২: ৮টা ২৫-এ ঘণ্টার কাঁটা ১২ থেকে $= 8 \times 30 + 25 \times 0.5 = 240 + 12.5 = 252.5°$।
 
-   Step 3: Difference $= 252.5 - 150 = 102.5°$. Since it is below 180°, the smaller angle is 102.5°.
+   ধাপ ৩: পার্থক্য $= 252.5 - 150 = 102.5°$। এটি ১৮০°-এর কম, তাই ছোট কোণ ১০২.৫°।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 97.5°**, **(b) 100°**, **(d) 107.5°** — none of these matches $|240 - 137.5|$. A common slip is to keep the hour hand fixed at 8 (240°), which gives $240 - 150 = 90°$ — also not an option, showing the 12.5° creep must be included.
+   - **(a) ৯৭.৫°**, **(b) ১০০°**, **(d) ১০৭.৫°** — কোনোটিই $|240 - 137.5|$-এর সঙ্গে মেলে না। প্রচলিত একটি ভুল হলো ঘণ্টার কাঁটাকে ৮-এ স্থির ধরা (২৪০°), তাতে আসে $240 - 150 = 90°$ — এটিও অপশনে নেই, যা প্রমাণ করে ১২.৫° এগিয়ে যাওয়াটা হিসাবে ধরতেই হবে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $\theta = |30H - 5.5M|$; if $\theta > 180°$, the smaller angle is $360° - \theta$.
-   - The minute hand gains $5.5°$ per minute over the hour hand.
-   - The hands overlap 11 times in 12 hours (22 times a day) and are opposite (180°) 22 times a day.
-   - At 3:00 and 9:00 the angle is 90°; at 6:00 it is 180°.
+   - $\theta = |30H - 5.5M|$; $\theta > 180°$ হলে ছোট কোণ $360° - \theta$।
+   - মিনিটের কাঁটা ঘণ্টার কাঁটার চেয়ে প্রতি মিনিটে $5.5°$ এগিয়ে যায়।
+   - কাঁটা দুটি ১২ ঘণ্টায় ১১ বার (দিনে ২২ বার) একে অপরের উপর আসে এবং দিনে ২২ বার বিপরীতমুখী (১৮০°) হয়।
+   - ৩টা ও ৯টায় কোণ ৯০°; ৬টায় ১৮০°।
 
    </blockquote>
    </details>
@@ -4987,29 +4987,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 540°.** The interior angles of an $n$-sided polygon add up to $(n-2) \times 180°$. A pentagon has 5 sides, so the sum is $(5-2) \times 180 = 540°$.
+   **সঠিক উত্তর: (b) ৫৪০°।** $n$ বাহুর বহুভুজের অন্তঃস্থ কোণগুলোর সমষ্টি $(n-2) \times 180°$। পঞ্চভুজের বাহু ৫টি, তাই সমষ্টি $(5-2) \times 180 = 540°$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Pick one corner of the polygon and draw diagonals from it to all the other corners. This cuts the polygon into $n - 2$ triangles. Each triangle's angles add up to 180°, so all the polygon's interior angles together make $(n-2) \times 180°$. A pentagon splits into 3 triangles: $3 \times 180 = 540°$. In a *regular* pentagon each angle is $540 \div 5 = 108°$.
+   বহুভুজের একটি শীর্ষ বেছে নিয়ে সেখান থেকে বাকি সব শীর্ষে কর্ণ আঁকুন। এতে বহুভুজটি $n - 2$টি ত্রিভুজে ভাগ হয়ে যায়। প্রতিটি ত্রিভুজের কোণের সমষ্টি ১৮০°, তাই বহুভুজের সব অন্তঃস্থ কোণ মিলে হয় $(n-2) \times 180°$। পঞ্চভুজ ভাগ হয় ৩টি ত্রিভুজে: $3 \times 180 = 540°$। *সুষম* পঞ্চভুজে প্রতিটি কোণ $540 \div 5 = 108°$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 360°** — this is the sum for a quadrilateral (4 sides), and also the sum of the **exterior** angles of any polygon.
-   - **(c) 720°** — this is the sum for a hexagon (6 sides).
-   - **(d) 900°** — this is the sum for a heptagon (7 sides).
+   - **(a) ৩৬০°** — এটি চতুর্ভুজের (৪ বাহু) সমষ্টি, আবার যেকোনো বহুভুজের **বহিঃস্থ** কোণগুলোরও সমষ্টি।
+   - **(c) ৭২০°** — এটি ষড়ভুজের (৬ বাহু) সমষ্টি।
+   - **(d) ৯০০°** — এটি সপ্তভুজের (৭ বাহু) সমষ্টি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Polygon | Sides | Sum of interior angles | Each angle (regular) |
+   | বহুভুজ | বাহু | অন্তঃস্থ কোণের সমষ্টি | প্রতিটি কোণ (সুষম) |
    |---|---|---|---|
-   | Triangle | 3 | 180° | 60° |
-   | Quadrilateral | 4 | 360° | 90° |
-   | Pentagon | 5 | 540° | 108° |
-   | Hexagon | 6 | 720° | 120° |
-   | Octagon | 8 | 1080° | 135° |
+   | ত্রিভুজ | ৩ | ১৮০° | ৬০° |
+   | চতুর্ভুজ | ৪ | ৩৬০° | ৯০° |
+   | পঞ্চভুজ | ৫ | ৫৪০° | ১০৮° |
+   | ষড়ভুজ | ৬ | ৭২০° | ১২০° |
+   | অষ্টভুজ | ৮ | ১০৮০° | ১৩৫° |
 
-   - Exterior angles of any polygon always add up to 360°.
+   - যেকোনো বহুভুজের বহিঃস্থ কোণগুলোর সমষ্টি সবসময় ৩৬০°।
 
    </blockquote>
    </details>
@@ -5026,34 +5026,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 50%.** If the large square has side $d$, the circle inside it has diameter $d$, and the small square inside the circle has diagonal $d$; its area is $\frac{d^2}{2}$, exactly half of $d^2$.
+   **সঠিক উত্তর: (b) ৫০%।** বড় বর্গের বাহু $d$ হলে ভেতরের বৃত্তের ব্যাস $d$, আর বৃত্তের ভেতরের ছোট বর্গের কর্ণ $d$; তার ক্ষেত্রফল $\frac{d^2}{2}$, অর্থাৎ ঠিক $d^2$-এর অর্ধেক।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   *Inscribed* means drawn inside so that it just touches. Work from the outside in:
+   *অন্তর্লিখিত* মানে ভেতরে এমনভাবে আঁকা যে তা ঠিক স্পর্শ করে। বাইরে থেকে ভেতরের দিকে এগোন:
 
-   Step 1: Large square side $= d$, so its area $= d^2$.
+   ধাপ ১: বড় বর্গের বাহু $= d$, তাই ক্ষেত্রফল $= d^2$।
 
-   Step 2: The circle inscribed in it touches all four sides, so its **diameter** $= d$.
+   ধাপ ২: এর ভেতরে অন্তর্লিখিত বৃত্তটি চারটি বাহুকেই স্পর্শ করে, তাই এর **ব্যাস** $= d$।
 
-   Step 3: The small square inscribed in the circle has its corners on the circle, so its **diagonal** equals the circle's diameter $= d$.
+   ধাপ ৩: বৃত্তের ভেতরে অন্তর্লিখিত ছোট বর্গের শীর্ষবিন্দুগুলো বৃত্তের উপর থাকে, তাই এর **কর্ণ** = বৃত্তের ব্যাস $= d$।
 
-   Step 4: A square with diagonal $d$ has side $\frac{d}{\sqrt{2}}$ and area $\left(\frac{d}{\sqrt{2}}\right)^2 = \frac{d^2}{2}$. (Or use: area $= \frac{1}{2}\text{diagonal}^2$.)
+   ধাপ ৪: $d$ কর্ণবিশিষ্ট বর্গের বাহু $\frac{d}{\sqrt{2}}$ এবং ক্ষেত্রফল $\left(\frac{d}{\sqrt{2}}\right)^2 = \frac{d^2}{2}$। (কিংবা ব্যবহার করুন: ক্ষেত্রফল $= \frac{1}{2}\text{কর্ণ}^2$।)
 
-   Step 5: Percentage $= \frac{d^2/2}{d^2} \times 100 = 50\%$.
+   ধাপ ৫: শতকরা হার $= \frac{d^2/2}{d^2} \times 100 = 50\%$।
 
-   Quick check with numbers: side 10 → area 100; inner square diagonal 10 → area 50 → 50%.
+   সংখ্যা দিয়ে দ্রুত যাচাই: বাহু ১০ → ক্ষেত্রফল ১০০; ভেতরের বর্গের কর্ণ ১০ → ক্ষেত্রফল ৫০ → ৫০%।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 40%**, **(c) 60%**, **(d) 75%** — none matches the exact ratio $1 : 2$; the answer does not depend on the size chosen.
+   - **(a) ৪০%**, **(c) ৬০%**, **(d) ৭৫%** — কোনোটিই নির্ভুল $1 : 2$ অনুপাতের সঙ্গে মেলে না; উত্তরটি কোন মাপ বেছে নিলেন তার উপর নির্ভর করে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Square inside circle: diagonal of square = diameter of circle.
-   - Circle inside square: diameter of circle = side of square.
-   - Circle in square: circle area $= \frac{\pi}{4} \approx 78.5\%$ of the square.
-   - Square in circle: square area $= \frac{2}{\pi} \approx 63.7\%$ of the circle.
+   - বৃত্তের ভেতরে বর্গ: বর্গের কর্ণ = বৃত্তের ব্যাস।
+   - বর্গের ভেতরে বৃত্ত: বৃত্তের ব্যাস = বর্গের বাহু।
+   - বর্গের ভেতরে বৃত্ত: বৃত্তের ক্ষেত্রফল = বর্গের $\frac{\pi}{4} \approx 78.5\%$।
+   - বৃত্তের ভেতরে বর্গ: বর্গের ক্ষেত্রফল = বৃত্তের $\frac{2}{\pi} \approx 63.7\%$।
 
    </blockquote>
    </details>
@@ -5070,29 +5070,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 96 sq cm.** From $2(l + b) = 40$ we get $l + b = 20$, so breadth $= 20 - 12 = 8$ cm, and area $= 12 \times 8 = 96$ sq cm.
+   **সঠিক উত্তর: (d) ৯৬ বর্গ সে.মি.।** $2(l + b) = 40$ থেকে পাই $l + b = 20$, তাই প্রস্থ $= 20 - 12 = 8$ সে.মি., আর ক্ষেত্রফল $= 12 \times 8 = 96$ বর্গ সে.মি.।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A rectangle has two pairs of equal sides: length $l$ and breadth (width) $b$.
+   আয়তক্ষেত্রে সমান বাহুর দুটি জোড়া থাকে: দৈর্ঘ্য $l$ ও প্রস্থ $b$।
 
-   Step 1: Perimeter $= 2(l + b) = 40$, so $l + b = 20$.
+   ধাপ ১: পরিসীমা $= 2(l + b) = 40$, তাই $l + b = 20$।
 
-   Step 2: $b = 20 - 12 = 8$ cm.
+   ধাপ ২: $b = 20 - 12 = 8$ সে.মি.।
 
-   Step 3: Area $= l \times b = 12 \times 8 = 96$ sq cm.
+   ধাপ ৩: ক্ষেত্রফল $= l \times b = 12 \times 8 = 96$ বর্গ সে.মি.।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 120** — uses breadth 10 (half of 20 is not the breadth).
-   - **(b) 144** — this is $12 \times 12$, the area of a 12 cm square.
-   - **(c) 100** — this is a $10 \times 10$ square, the largest area possible with perimeter 40, not this rectangle.
+   - **(a) ১২০** — এখানে প্রস্থ ১০ ধরা হয়েছে (২০-এর অর্ধেক কিন্তু প্রস্থ নয়)।
+   - **(b) ১৪৪** — এটি $12 \times 12$, অর্থাৎ ১২ সে.মি. বাহুর বর্গের ক্ষেত্রফল।
+   - **(c) ১০০** — এটি $10 \times 10$ বর্গ, পরিসীমা ৪০-এ সম্ভব সর্বোচ্চ ক্ষেত্রফল, এই আয়তক্ষেত্রটির নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Perimeter $= 2(l + b)$; Area $= l \times b$; Diagonal $= \sqrt{l^2 + b^2}$.
-   - For a fixed perimeter, the **square** gives the largest area.
-   - Half-perimeter $= l + b$ — find it first, then subtract the known side.
+   - পরিসীমা $= 2(l + b)$; ক্ষেত্রফল $= l \times b$; কর্ণ $= \sqrt{l^2 + b^2}$।
+   - পরিসীমা নির্দিষ্ট থাকলে **বর্গেই** ক্ষেত্রফল সবচেয়ে বেশি হয়।
+   - অর্ধপরিসীমা $= l + b$ — আগে এটি বের করুন, তারপর জানা বাহুটি বিয়োগ করুন।
 
    </blockquote>
    </details>
