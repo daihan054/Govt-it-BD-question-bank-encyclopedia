@@ -1642,20 +1642,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) National Parliament.** The National Parliament (Jatiya Sangsad) is the central law-making body, not part of local government.
+   **সঠিক উত্তর: (d) জাতীয় সংসদ।** জাতীয় সংসদ হলো কেন্দ্রীয় আইনপ্রণয়ন সংস্থা, এটি স্থানীয় সরকারের অংশ নয়।
 
-   *Local government* means elected or appointed bodies that run local services in a small area: roads, birth registration, markets, local disputes and so on. Article 59 of the Constitution provides for local government in every administrative unit. In rural Bangladesh there are three tiers: **Union Parishad** (lowest), **Upazila Parishad** (middle) and **Zila Parishad** (district). In towns there are **Paurashavas** (municipalities) and **City Corporations**. The National Parliament, by contrast, is the single-chamber national legislature of 300 elected seats plus 50 reserved women's seats.
+   *স্থানীয় সরকার* বলতে বোঝায় সেইসব নির্বাচিত বা মনোনীত প্রতিষ্ঠান, যারা ছোট একটি এলাকার স্থানীয় সেবা পরিচালনা করে: রাস্তা, জন্মনিবন্ধন, হাটবাজার, স্থানীয় বিরোধ নিষ্পত্তি ইত্যাদি। সংবিধানের ৫৯ অনুচ্ছেদে প্রতিটি প্রশাসনিক একাংশে স্থানীয় সরকারের বিধান রাখা হয়েছে। গ্রামীণ বাংলাদেশে স্তর তিনটি: **ইউনিয়ন পরিষদ** (সর্বনিম্ন), **উপজেলা পরিষদ** (মধ্যবর্তী) ও **জেলা পরিষদ**। শহরে আছে **পৌরসভা** ও **সিটি করপোরেশন**। অন্যদিকে জাতীয় সংসদ হলো এককক্ষবিশিষ্ট জাতীয় আইনসভা, যেখানে ৩০০টি নির্বাচিত আসনের সঙ্গে নারীদের জন্য সংরক্ষিত ৫০টি আসন রয়েছে।
 
-   Why the other options are wrong:
-   - **Union Parishad**: lowest tier of rural local government.
-   - **Upazila Parishad**: middle tier.
-   - **Zila Parishad**: district tier.
+   বাকি অপশনগুলো কেন ভুল:
+   - **ইউনিয়ন পরিষদ**: গ্রামীণ স্থানীয় সরকারের সর্বনিম্ন স্তর।
+   - **উপজেলা পরিষদ**: মধ্যবর্তী স্তর।
+   - **জেলা পরিষদ**: জেলা পর্যায়ের স্তর।
 
-   **Remember for the exam**
-   - Rural tiers: Union, Upazila, Zila Parishad. Urban: Paurashava, City Corporation.
-   - Special body: **Chittagong Hill Tracts Regional Council** and three Hill District Councils.
-   - Constitution articles on local government: **59 and 60**.
-   - National Parliament: Article 65; 350 seats (300 + 50 reserved).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - গ্রামীণ স্তর: ইউনিয়ন, উপজেলা, জেলা পরিষদ। শহুরে: পৌরসভা, সিটি করপোরেশন।
+   - বিশেষ সংস্থা: **পার্বত্য চট্টগ্রাম আঞ্চলিক পরিষদ** ও তিনটি পার্বত্য জেলা পরিষদ।
+   - স্থানীয় সরকার সংক্রান্ত সংবিধানের অনুচ্ছেদ: **৫৯ ও ৬০**।
+   - জাতীয় সংসদ: ৬৫ অনুচ্ছেদ; আসন ৩৫০টি (৩০০ + ৫০ সংরক্ষিত)।
 
    </blockquote>
    </details>
@@ -1672,18 +1672,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 45.1°C.** The highest temperature ever recorded in Bangladesh is 45.1°C, at Rajshahi in May 1972.
+   **সঠিক উত্তর: (d) ৪৫.১ ডিগ্রি সেলসিয়াস।** বাংলাদেশে রেকর্ড করা সর্বোচ্চ তাপমাত্রা ৪৫.১ ডিগ্রি সেলসিয়াস, ১৯৭২ সালের মে মাসে রাজশাহীতে।
 
-   The Bangladesh Meteorological Department (BMD) keeps temperature records. The 45.1°C reading at Rajshahi (sources give 15 or 18 May 1972) has never been beaten since independence. Rajshahi and the north-west region get the hottest because they are far from the sea and have a drier climate. Recent heatwaves came close but did not break it: Ishwardi (Pabna) reached about 43°C in April 2023, and Jashore 43.8°C on 30 April 2024.
+   তাপমাত্রার রেকর্ড রাখে বাংলাদেশ আবহাওয়া অধিদপ্তর (বিএমডি)। রাজশাহীর ৪৫.১ ডিগ্রি সেলসিয়াসের রেকর্ডটি (উৎসভেদে ১৫ বা ১৮ মে ১৯৭২) স্বাধীনতার পর আর কখনো ভাঙেনি। রাজশাহী ও উত্তর-পশ্চিমাঞ্চল সবচেয়ে বেশি উত্তপ্ত হয়, কারণ এলাকাটি সমুদ্র থেকে দূরে এবং জলবায়ু তুলনামূলক শুষ্ক। সাম্প্রতিক তাপপ্রবাহগুলো কাছাকাছি গেলেও রেকর্ড ভাঙেনি: ২০২৩ সালের এপ্রিলে ঈশ্বরদীতে (পাবনা) প্রায় ৪৩ ডিগ্রি এবং ৩০ এপ্রিল ২০২৪-এ যশোরে ৪৩.৮ ডিগ্রি সেলসিয়াস ওঠে।
 
-   Why the other options are wrong:
-   - **42.3°C** and **43.2°C**: high readings seen in recent heatwaves, but not the record.
-   - **44.5°C**: also below the 1972 record.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৪২.৩ ডিগ্রি** ও **৪৩.২ ডিগ্রি**: সাম্প্রতিক তাপপ্রবাহে দেখা উচ্চ তাপমাত্রা, তবে রেকর্ড নয়।
+   - **৪৪.৫ ডিগ্রি**: এটিও ১৯৭২ সালের রেকর্ডের চেয়ে কম।
 
-   **Remember for the exam**
-   - Highest recorded temperature: **45.1°C, Rajshahi, 1972**.
-   - Lowest recorded temperature: **2.6°C, Sreemangal (Moulvibazar), 1968**; after independence, **2.6°C at Tetulia (Panchagarh), 2018**.
-   - Hottest region: north-west (Rajshahi, Chuadanga, Jashore). Highest rainfall: **Lalakhal, Sylhet**; lowest: **Lalpur, Natore**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - রেকর্ড সর্বোচ্চ তাপমাত্রা: **৪৫.১ ডিগ্রি সেলসিয়াস, রাজশাহী, ১৯৭২**।
+   - রেকর্ড সর্বনিম্ন তাপমাত্রা: **২.৬ ডিগ্রি সেলসিয়াস, শ্রীমঙ্গল (মৌলভীবাজার), ১৯৬৮**; স্বাধীনতার পর **২.৬ ডিগ্রি সেলসিয়াস, তেঁতুলিয়া (পঞ্চগড়), ২০১৮**।
+   - সর্বাধিক উষ্ণ অঞ্চল: উত্তর-পশ্চিমাঞ্চল (রাজশাহী, চুয়াডাঙ্গা, যশোর)। সর্বাধিক বৃষ্টিপাত: **লালাখাল, সিলেট**; সর্বনিম্ন: **লালপুর, নাটোর**।
 
    </blockquote>
    </details>
@@ -1700,19 +1700,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Md Ziaul Haque and Rafique Ahmed.** These two received the Ekushey Padak 2024 in the *Social Service* category.
+   **সঠিক উত্তর: (a) মো. জিয়াউল হক ও রফিক আহমেদ।** এই দুজন *সমাজসেবা* ক্যাটাগরিতে একুশে পদক ২০২৪ পেয়েছেন।
 
-   The **Ekushey Padak** is the second-highest civilian award of Bangladesh (after the Independence Day Award). It was started in 1976 in memory of the martyrs of the 1952 Language Movement. In 2024 it was given to 21 people; Prime Minister Sheikh Hasina presented it on 20 February 2024. **Md Ziaul Haque** is a yogurt seller from Bholahat, Chapainawabganj, who used his small income to build a free public library of around 14,000 books for poor students. **Rafique Ahmed** (also spelled Rafiq Ahamed) was the other social-service winner.
+   **একুশে পদক** বাংলাদেশের দ্বিতীয় সর্বোচ্চ বেসামরিক পুরস্কার (স্বাধীনতা পুরস্কারের পরে)। ১৯৫২ সালের ভাষা আন্দোলনের শহীদদের স্মরণে ১৯৭৬ সাল থেকে এটি দেওয়া শুরু হয়। ২০২৪ সালে ২১ জনকে এই পদক দেওয়া হয়; ২০ ফেব্রুয়ারি ২০২৪ তারিখে প্রধানমন্ত্রী শেখ হাসিনা তা হস্তান্তর করেন। **মো. জিয়াউল হক** চাঁপাইনবাবগঞ্জের ভোলাহাটের একজন দই বিক্রেতা, যিনি নিজের সামান্য আয় দিয়ে দরিদ্র শিক্ষার্থীদের জন্য প্রায় ১৪ হাজার বইয়ের একটি বিনামূল্যের গণগ্রন্থাগার গড়ে তুলেছেন। সমাজসেবা ক্যাটাগরির অপর বিজয়ী ছিলেন **রফিক আহমেদ** (রফিকে আহামেদ বানানেও লেখা হয়)।
 
-   Why the other options are wrong:
-   - **Jalal Uddin Khan and Kalyani Ghosh**: 2024 winners in a culture/arts category, not social service.
-   - **Muhammad Samad and Lutfor Rahman Riton**: 2024 winners for language and literature, not social service.
-   - **Shibli Mohammad and Dolly Johur**: 2024 winners in the performing arts (dance and acting), not social service.
+   বাকি অপশনগুলো কেন ভুল:
+   - **জালাল উদ্দিন খান ও কল্যাণী ঘোষ**: ২০২৪ সালে সংস্কৃতি/শিল্পকলা ক্যাটাগরির বিজয়ী, সমাজসেবায় নয়।
+   - **মুহাম্মদ সামাদ ও লুৎফর রহমান রিটন**: ২০২৪ সালে ভাষা ও সাহিত্যে বিজয়ী, সমাজসেবায় নয়।
+   - **শিবলী মোহাম্মদ ও ডলি জহুর**: ২০২৪ সালে পারফর্মিং আর্টসে (নৃত্য ও অভিনয়) বিজয়ী, সমাজসেবায় নয়।
 
-   **Remember for the exam**
-   - Highest civilian award: **Independence Day Award** (Swadhinata Padak, from 1977).
-   - Second highest: **Ekushey Padak** (from 1976), given in February.
-   - Ekushey Padak categories include language movement, liberation war, art, literature, education, social service, research, economy, and others.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - সর্বোচ্চ বেসামরিক পুরস্কার: **স্বাধীনতা পুরস্কার** (স্বাধীনতা পদক, ১৯৭৭ সাল থেকে)।
+   - দ্বিতীয় সর্বোচ্চ: **একুশে পদক** (১৯৭৬ সাল থেকে), দেওয়া হয় ফেব্রুয়ারি মাসে।
+   - একুশে পদকের ক্যাটাগরির মধ্যে আছে ভাষা আন্দোলন, মুক্তিযুদ্ধ, শিল্পকলা, সাহিত্য, শিক্ষা, সমাজসেবা, গবেষণা, অর্থনীতি প্রভৃতি।
 
    </blockquote>
    </details>
@@ -1729,20 +1729,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 7th.** According to the World Bank's Migration and Development Brief of December 2023, Bangladesh was the world's 7th largest remittance recipient, with about US$23 billion in 2023.
+   **সঠিক উত্তর: (b) ৭ম।** বিশ্বব্যাংকের ২০২৩ সালের ডিসেম্বরের ‘মাইগ্রেশন অ্যান্ড ডেভেলপমেন্ট ব্রিফ’ অনুযায়ী বাংলাদেশ ছিল বিশ্বের ৭ম বৃহত্তম রেমিট্যান্স গ্রহীতা দেশ, ২০২৩ সালে প্রায় ২৩ বিলিয়ন মার্কিন ডলার নিয়ে।
 
-   *Remittance* is money that people working abroad send home to their families. It is one of the biggest sources of foreign currency for Bangladesh, mainly from workers in Saudi Arabia, the UAE, the USA, Malaysia, Kuwait and the UK. The World Bank–KNOMAD brief listed the top recipients for 2023 as India, Mexico, China, the Philippines, Egypt, Pakistan and then **Bangladesh (7th)**. Note the ambiguity: the IOM *World Migration Report 2024*, launched in Dhaka in May 2024 using 2022 data, ranked Bangladesh **8th**. So the rank depends on which report and which year's data you use; the standard key for this exam is 7th.
+   *রেমিট্যান্স* মানে বিদেশে কর্মরত মানুষ যে অর্থ দেশে পরিবারের কাছে পাঠায়। বাংলাদেশের বৈদেশিক মুদ্রার অন্যতম বড় উৎস এটি, যা মূলত আসে সৌদি আরব, সংযুক্ত আরব আমিরাত, যুক্তরাষ্ট্র, মালয়েশিয়া, কুয়েত ও যুক্তরাজ্যের প্রবাসী কর্মীদের কাছ থেকে। বিশ্বব্যাংক–নোম্যাড (KNOMAD)-এর ব্রিফে ২০২৩ সালের শীর্ষ গ্রহীতা হিসেবে ক্রমানুসারে ছিল ভারত, মেক্সিকো, চীন, ফিলিপাইন, মিসর, পাকিস্তান এবং তারপর **বাংলাদেশ (৭ম)**। একটি দ্ব্যর্থতা লক্ষণীয়: ২০২২ সালের তথ্য ব্যবহার করে তৈরি আইওএম-এর *ওয়ার্ল্ড মাইগ্রেশন রিপোর্ট ২০২৪*, যা ২০২৪ সালের মে মাসে ঢাকায় প্রকাশিত হয়, সেখানে বাংলাদেশের অবস্থান **৮ম**। তাই কোন প্রতিবেদন ও কোন বছরের তথ্য ধরা হচ্ছে তার ওপরই অবস্থান নির্ভর করে; এই পরীক্ষার আদর্শ উত্তর ৭ম।
 
-   Why the other options are wrong:
-   - **5th**: that place went to Egypt in the World Bank list.
-   - **8th**: Bangladesh's rank in IOM's report using older (2022) data, not in the latest World Bank figures.
-   - **10th**: too low.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৫ম**: বিশ্বব্যাংকের তালিকায় এই স্থানটি মিসরের।
+   - **৮ম**: পুরোনো (২০২২ সালের) তথ্যভিত্তিক আইওএম প্রতিবেদনে বাংলাদেশের অবস্থান, বিশ্বব্যাংকের সর্বশেষ হিসাবে নয়।
+   - **১০ম**: অনেক নিচে।
 
-   **Remember for the exam**
-   - Top remittance recipient in the world: **India**.
-   - Bangladesh is about the **6th** largest country of origin of migrants.
-   - Largest source country of remittance for Bangladesh: usually **Saudi Arabia** or the **UAE** (in some recent years the UAE or USA has led).
-   - Reports: World Bank–KNOMAD *Migration and Development Brief*; IOM *World Migration Report* (every two years).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিশ্বের শীর্ষ রেমিট্যান্স গ্রহীতা: **ভারত**।
+   - অভিবাসীদের উৎস দেশ হিসেবে বাংলাদেশ প্রায় **৬ষ্ঠ** বৃহত্তম।
+   - বাংলাদেশের জন্য রেমিট্যান্সের বৃহত্তম উৎস দেশ: সাধারণত **সৌদি আরব** বা **সংযুক্ত আরব আমিরাত** (সাম্প্রতিক কোনো কোনো বছরে আমিরাত বা যুক্তরাষ্ট্র শীর্ষে ছিল)।
+   - প্রতিবেদন: বিশ্বব্যাংক–নোম্যাড *মাইগ্রেশন অ্যান্ড ডেভেলপমেন্ট ব্রিফ*; আইওএম *ওয়ার্ল্ড মাইগ্রেশন রিপোর্ট* (দুই বছর পরপর)।
 
    </blockquote>
    </details>
@@ -1759,21 +1759,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Bhola Sadar.** The 29th gas field of Bangladesh is **Ilisha-1**, in Ilisha union of Bhola Sadar upazila, Bhola, declared in May 2023.
+   **সঠিক উত্তর: (ক) ভোলা সদর।** বাংলাদেশের ২৯তম গ্যাসক্ষেত্র হলো **ইলিশা-১**, যা ভোলা জেলার ভোলা সদর উপজেলার ইলিশা ইউনিয়নে, ঘোষণা করা হয় ২০২৩ সালের মে মাসে।
 
-   A *gas field* is an area under the ground where natural gas is trapped in rock and can be taken out commercially. Bangladesh numbers its gas fields in order of discovery. The state company **BAPEX** drilled the Ilisha-1 well, and on **22 May 2023** the government announced it as the country's **29th** gas field, with an estimated reserve of about 200 billion cubic feet. The book key (Zakiganj) is out of date: Zakiganj in Sylhet was discovered in 2021, but it was the **28th** gas field. Because this exam was held in April 2024, after the Ilisha announcement, Bhola Sadar is the correct answer.
+   *গ্যাসক্ষেত্র* হলো ভূগর্ভের এমন একটি এলাকা, যেখানে পাথরের স্তরে প্রাকৃতিক গ্যাস আটকে আছে এবং বাণিজ্যিকভাবে তা উত্তোলন করা যায়। বাংলাদেশ আবিষ্কারের ক্রম অনুযায়ী গ্যাসক্ষেত্রগুলোর নম্বর দেয়। রাষ্ট্রীয় কোম্পানি **বাপেক্স** ইলিশা-১ কূপটি খনন করে, আর **২২ মে ২০২৩** তারিখে সরকার একে দেশের **২৯তম** গ্যাসক্ষেত্র হিসেবে ঘোষণা করে, যার মজুত ধরা হয় প্রায় ২০০ বিলিয়ন ঘনফুট। বইয়ের উত্তর (জকিগঞ্জ) পুরোনো হয়ে গেছে: সিলেটের জকিগঞ্জ আবিষ্কৃত হয় ২০২১ সালে, তবে সেটি ছিল **২৮তম** গ্যাসক্ষেত্র। এই পরীক্ষা অনুষ্ঠিত হয়েছে ২০২৪ সালের এপ্রিলে, অর্থাৎ ইলিশার ঘোষণার পরে, তাই সঠিক উত্তর ভোলা সদর।
 
-   Why the other options are wrong:
-   - **(খ) Chhatak, Sunamganj**: an old gas field, discovered in 1959.
-   - **(গ) Rashidpur, Habiganj**: an old gas field, discovered in 1960.
-   - **(ঘ) Zakiganj, Sylhet**: the **28th** gas field (announced August 2021), not the 29th.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) ছাতক, সুনামগঞ্জ**: পুরোনো গ্যাসক্ষেত্র, আবিষ্কৃত ১৯৫৯ সালে।
+   - **(গ) রশিদপুর, হবিগঞ্জ**: পুরোনো গ্যাসক্ষেত্র, আবিষ্কৃত ১৯৬০ সালে।
+   - **(ঘ) জকিগঞ্জ, সিলেট**: **২৮তম** গ্যাসক্ষেত্র (ঘোষণা আগস্ট ২০২১), ২৯তম নয়।
 
-   **Remember for the exam**
-   - First gas field of Bangladesh: **Haripur, Sylhet (1955)**.
-   - Largest gas field: **Titas** (Brahmanbaria); largest producing field: **Bibiyana** (Habiganj).
-   - Only offshore producing field (now closed): **Sangu**.
-   - 28th: Zakiganj (2021); 29th: Ilisha-1, Bhola (2023).
-   - Bhola also holds Shahbazpur and Bhola North gas fields.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলাদেশের প্রথম গ্যাসক্ষেত্র: **হরিপুর, সিলেট (১৯৫৫)**।
+   - বৃহত্তম গ্যাসক্ষেত্র: **তিতাস** (ব্রাহ্মণবাড়িয়া); সর্বাধিক উৎপাদনশীল ক্ষেত্র: **বিবিয়ানা** (হবিগঞ্জ)।
+   - একমাত্র সমুদ্রবক্ষের উৎপাদনশীল ক্ষেত্র (বর্তমানে বন্ধ): **সাঙ্গু**।
+   - ২৮তম: জকিগঞ্জ (২০২১); ২৯তম: ইলিশা-১, ভোলা (২০২৩)।
+   - ভোলাতে শাহবাজপুর ও ভোলা নর্থ গ্যাসক্ষেত্রও রয়েছে।
 
    </blockquote>
    </details>
@@ -1790,26 +1790,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Sepoy.** Bir Sreshtho Mohammad Hamidur Rahman held the rank of *Sepoy* (sipahi) in the East Bengal Regiment.
+   **সঠিক উত্তর: (খ) সিপাহি।** বীরশ্রেষ্ঠ মোহাম্মদ হামিদুর রহমান ইস্ট বেঙ্গল রেজিমেন্টে *সিপাহি* পদে কর্মরত ছিলেন।
 
-   A *Sepoy* is the lowest rank of a soldier in the army. Hamidur Rahman was born in Khordo Khalishpur village of Jhenaidah (then Jashore). He served in the **1st East Bengal Regiment**. On **28 October 1971** he was killed while attacking the Pakistani **Dhalai border outpost** in Moulvibazar (Sector 4). He was first buried in Tripura, India, and his remains were brought back to Dhaka in 2007.
+   *সিপাহি* হলো সেনাবাহিনীর সৈনিকদের সর্বনিম্ন পদ। হামিদুর রহমানের জন্ম ঝিনাইদহের (তৎকালীন যশোর) খর্দ খালিশপুর গ্রামে। তিনি **১ম ইস্ট বেঙ্গল রেজিমেন্টে** দায়িত্ব পালন করেন। **১৯৭১ সালের ২৮ অক্টোবর** মৌলভীবাজারের পাকিস্তানি **ধলই সীমান্ত ফাঁড়িতে** (৪ নম্বর সেক্টর) আক্রমণ চালাতে গিয়ে তিনি শহীদ হন। প্রথমে তাঁকে ভারতের ত্রিপুরায় সমাহিত করা হয়, পরে ২০০৭ সালে তাঁর দেহাবশেষ ঢাকায় ফিরিয়ে আনা হয়।
 
-   Why the other options are wrong:
-   - **(ক) Lance Naik** was the rank of Bir Sreshtho **Munshi Abdur Rouf** and **Nur Mohammad Sheikh**.
-   - **(গ) Captain** was the rank of Bir Sreshtho **Mohiuddin Jahangir**.
-   - **(ঘ) Havildar** is a non-commissioned rank; no Bir Sreshtho held this rank.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ল্যান্স নায়েক** ছিল বীরশ্রেষ্ঠ **মুন্সী আব্দুর রউফ** ও **নূর মোহাম্মদ শেখ**-এর পদ।
+   - **(গ) ক্যাপ্টেন** ছিল বীরশ্রেষ্ঠ **মহিউদ্দিন জাহাঙ্গীর**-এর পদ।
+   - **(ঘ) হাবিলদার** একটি নন-কমিশন্ড পদ; কোনো বীরশ্রেষ্ঠ এই পদে ছিলেন না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Bir Sreshtho | Rank | Force |
+   | বীরশ্রেষ্ঠ | পদ | বাহিনী |
    |---|---|---|
-   | Mohiuddin Jahangir | Captain | Army |
-   | Matiur Rahman | Flight Lieutenant | Air Force |
-   | Ruhul Amin | Engine Room Artificer | Navy |
-   | Mostafa Kamal | Sepoy | Army |
-   | Hamidur Rahman | Sepoy | Army |
-   | Munshi Abdur Rouf | Lance Naik | EPR |
-   | Nur Mohammad Sheikh | Lance Naik | EPR |
+   | মহিউদ্দিন জাহাঙ্গীর | ক্যাপ্টেন | সেনাবাহিনী |
+   | মতিউর রহমান | ফ্লাইট লেফটেন্যান্ট | বিমানবাহিনী |
+   | রুহুল আমিন | ইঞ্জিন রুম আর্টিফিসার | নৌবাহিনী |
+   | মোস্তফা কামাল | সিপাহি | সেনাবাহিনী |
+   | হামিদুর রহমান | সিপাহি | সেনাবাহিনী |
+   | মুন্সী আব্দুর রউফ | ল্যান্স নায়েক | ইপিআর |
+   | নূর মোহাম্মদ শেখ | ল্যান্স নায়েক | ইপিআর |
 
    </blockquote>
    </details>
