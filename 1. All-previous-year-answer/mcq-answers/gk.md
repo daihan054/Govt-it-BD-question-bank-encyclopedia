@@ -2233,29 +2233,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Zainul Abedin.** Zainul Abedin is the most famous artist of Bangladesh and is honoured with the title *Shilpacharya* ("great teacher of art").
+   **সঠিক উত্তর: (a) জয়নুল আবেদিন।** জয়নুল আবেদিন বাংলাদেশের সবচেয়ে খ্যাতিমান চিত্রশিল্পী, আর তাঁকে ভূষিত করা হয়েছে *শিল্পাচার্য* উপাধিতে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Zainul Abedin (1914-1976) became famous for his black ink sketches of the Bengal famine of 1943. He drew starving people on cheap paper with simple brushes, and the series became a powerful record of human suffering. In 1948 he founded the Government Institute of Arts and Crafts in Dhaka (today the Faculty of Fine Art, University of Dhaka) and was its first principal. Because he built the art school and trained the next generation of artists, he is called the founder of modern art in Bangladesh.
+   জয়নুল আবেদিন (১৯১৪-১৯৭৬) খ্যাতি পান ১৯৪৩ সালের বাংলার দুর্ভিক্ষ নিয়ে আঁকা কালো কালির স্কেচের জন্য। সস্তা কাগজে সাধারণ তুলি দিয়ে তিনি অনাহারক্লিষ্ট মানুষের ছবি এঁকেছিলেন, আর সেই চিত্রমালা হয়ে ওঠে মানবিক যন্ত্রণার এক শক্তিশালী দলিল। ১৯৪৮ সালে তিনি ঢাকায় গভর্নমেন্ট ইনস্টিটিউট অব আর্টস অ্যান্ড ক্রাফটস (বর্তমানে ঢাকা বিশ্ববিদ্যালয়ের চারুকলা অনুষদ) প্রতিষ্ঠা করেন এবং এর প্রথম অধ্যক্ষ হন। শিল্পশিক্ষার প্রতিষ্ঠান গড়ে তোলা ও পরবর্তী প্রজন্মের শিল্পীদের গড়ে তোলার কারণে তাঁকে বলা হয় বাংলাদেশের আধুনিক চিত্রকলার জনক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) Kamrul (Quamrul Hassan): a famous artist known as *Potua* (folk-style painter), but the question's standard answer is the founding figure, Zainul Abedin.
-   - (c) Shahabuddin (Shahabuddin Ahmed): a well-known painter living in Paris, but not the "Shilpacharya".
-   - (d) Monirul Islam: a well-known printmaker in Spain, but not the founding figure.
+   - (b) কামরুল (কামরুল হাসান): *পটুয়া* নামে পরিচিত বিখ্যাত শিল্পী, তবে এই প্রশ্নের প্রচলিত উত্তর প্রতিষ্ঠাতা ব্যক্তিত্ব জয়নুল আবেদিন।
+   - (c) শাহাবুদ্দিন (শাহাবুদ্দিন আহমেদ): প্যারিসপ্রবাসী সুপরিচিত চিত্রশিল্পী, কিন্তু ‘শিল্পাচার্য’ নন।
+   - (d) মনিরুল ইসলাম: স্পেনে বসবাসরত সুপরিচিত ছাপচিত্রী, তবে প্রতিষ্ঠাতা ব্যক্তিত্ব নন।
 
-   The other names are real artists too, so the key word is "famous", which exam keys always link to Zainul Abedin.
+   বাকি নামগুলোও প্রকৃত শিল্পীর, তাই এখানে মূল শব্দটি হলো ‘বিখ্যাত’, যা পরীক্ষার উত্তরপত্রে সব সময় জয়নুল আবেদিনের সঙ্গেই যুক্ত।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Artist | Title / known for |
+   | শিল্পী | উপাধি / যে কারণে পরিচিত |
    |---|---|
-   | Zainul Abedin | Shilpacharya; famine sketches (1943); Nabanna, Monpura-70 |
-   | Quamrul Hassan | Potua; designed the final national flag; "Annihilate these demons" poster (Yahya Khan) |
-   | S. M. Sultan | Paintings of strong rural farmers |
-   | Murtaja Baseer | Murals; "Epitaph for the Martyrs" |
-   | Hamidur Rahman | Designer of the Central Shaheed Minar |
+   | জয়নুল আবেদিন | শিল্পাচার্য; দুর্ভিক্ষের স্কেচ (১৯৪৩); নবান্ন, মনপুরা-৭০ |
+   | কামরুল হাসান | পটুয়া; জাতীয় পতাকার চূড়ান্ত নকশাকার; ‘এই জানোয়ারদের হত্যা করতে হবে’ পোস্টার (ইয়াহিয়া খান) |
+   | এস এম সুলতান | পেশিবহুল সবল গ্রামীণ কৃষকের ছবি |
+   | মুর্তজা বশীর | ম্যুরাল; ‘শহীদ শিরোনাম’ |
+   | হামিদুর রহমান | কেন্দ্রীয় শহীদ মিনারের নকশাকার |
 
    </blockquote>
    </details>
@@ -2272,30 +2272,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Planning.** ECNEC is linked with the Ministry of Planning, because the Planning Division of that ministry works as its secretariat (its office that prepares and handles its work).
+   **সঠিক উত্তর: (c) পরিকল্পনা।** একনেক যুক্ত পরিকল্পনা মন্ত্রণালয়ের সঙ্গে, কারণ এই মন্ত্রণালয়ের পরিকল্পনা বিভাগই এর সচিবালয় হিসেবে কাজ করে (অর্থাৎ যে দপ্তর এর কাজকর্ম প্রস্তুত ও পরিচালনা করে)।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   ECNEC means *Executive Committee of the National Economic Council*. It is the highest body that approves big government development projects (projects in the Annual Development Programme above a cost limit). It is chaired by the Prime Minister, and the Planning Minister is a key member. Formally ECNEC was set up in 1982 by a Cabinet Division resolution, but its day-to-day secretariat work is done by the Planning Division, Ministry of Planning. So among the given options, Planning is the correct one.
+   একনেক মানে *এক্সিকিউটিভ কমিটি অব দ্য ন্যাশনাল ইকোনমিক কাউন্সিল* (জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি)। সরকারের বড় উন্নয়ন প্রকল্প (বার্ষিক উন্নয়ন কর্মসূচির নির্দিষ্ট ব্যয়সীমার বেশি প্রকল্প) অনুমোদনের সর্বোচ্চ সংস্থা এটি। এর সভাপতিত্ব করেন প্রধানমন্ত্রী, আর পরিকল্পনামন্ত্রী এর একজন গুরুত্বপূর্ণ সদস্য। আনুষ্ঠানিকভাবে একনেক গঠিত হয় ১৯৮২ সালে মন্ত্রিপরিষদ বিভাগের একটি প্রজ্ঞাপনে, তবে এর দৈনন্দিন সচিবালয়ের কাজ করে পরিকল্পনা মন্ত্রণালয়ের পরিকল্পনা বিভাগ। তাই দেওয়া অপশনগুলোর মধ্যে পরিকল্পনাই সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) Ministry of Education: runs schools and colleges; it only sends its projects to ECNEC for approval.
-   - (b) Health: same — a project-sending ministry, not ECNEC's home.
-   - (d) Foreign: handles foreign relations, not development project approval.
+   - (a) শিক্ষা মন্ত্রণালয়: স্কুল-কলেজ পরিচালনা করে; এটি কেবল নিজের প্রকল্প অনুমোদনের জন্য একনেকে পাঠায়।
+   - (b) স্বাস্থ্য: একই কথা — প্রকল্প পাঠানো মন্ত্রণালয়, একনেকের ঠিকানা নয়।
+   - (d) পররাষ্ট্র: বৈদেশিক সম্পর্ক দেখে, উন্নয়ন প্রকল্প অনুমোদন নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | ECNEC full form | Executive Committee of the National Economic Council |
-   | Formed | 1982 |
-   | Chairperson | Prime Minister |
-   | Secretariat | Planning Division, Ministry of Planning |
-   | NEC (National Economic Council) | Highest economic policy body; also chaired by the Prime Minister |
-   | Planning Commission chair | Prime Minister |
+   | একনেকের পূর্ণরূপ | এক্সিকিউটিভ কমিটি অব দ্য ন্যাশনাল ইকোনমিক কাউন্সিল |
+   | গঠিত | ১৯৮২ |
+   | সভাপতি | প্রধানমন্ত্রী |
+   | সচিবালয় | পরিকল্পনা বিভাগ, পরিকল্পনা মন্ত্রণালয় |
+   | এনইসি (জাতীয় অর্থনৈতিক পরিষদ) | সর্বোচ্চ অর্থনৈতিক নীতিনির্ধারণী সংস্থা; এরও সভাপতি প্রধানমন্ত্রী |
+   | পরিকল্পনা কমিশনের চেয়ারম্যান | প্রধানমন্ত্রী |
 
-   Note: some sources say ECNEC sits "under the Cabinet Division" because the Cabinet Division created it; the Planning Ministry answer refers to its secretariat.
+   লক্ষণীয়: কোনো কোনো উৎসে বলা হয় একনেক ‘মন্ত্রিপরিষদ বিভাগের অধীন’, কারণ মন্ত্রিপরিষদ বিভাগই একে গঠন করেছিল; পরিকল্পনা মন্ত্রণালয়ের উত্তরটি বোঝায় এর সচিবালয়কে।
 
    </blockquote>
    </details>
@@ -2312,33 +2312,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Gross Domestic Product.** GDP is the total market value of all final goods and services produced inside a country in a given period, usually one year.
+   **সঠিক উত্তর: (a) গ্রস ডমেস্টিক প্রোডাক্ট।** জিডিপি হলো কোনো নির্দিষ্ট সময়ে, সাধারণত এক বছরে, কোনো দেশের ভেতরে উৎপাদিত সব চূড়ান্ত পণ্য ও সেবার মোট বাজারমূল্য।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Each word of GDP has a meaning:
+   জিডিপির প্রতিটি শব্দেরই অর্থ আছে:
 
-   - *Gross*: no deduction is made for depreciation (wear and tear of machines).
-   - *Domestic*: only production inside the country's borders counts, no matter who owns the factory.
-   - *Product*: the value of goods and services produced.
+   - *গ্রস* (মোট): অবচয় (যন্ত্রপাতির ক্ষয়ক্ষতি) বাদ দেওয়া হয় না।
+   - *ডমেস্টিক* (অভ্যন্তরীণ): কেবল দেশের সীমানার ভেতরের উৎপাদনই গণনা হয়, কারখানার মালিক যেই হোক না কেন।
+   - *প্রোডাক্ট* (উৎপাদন): উৎপাদিত পণ্য ও সেবার মূল্য।
 
-   Only *final* goods are counted (for example bread, not the flour used to make it), so the same value is not counted twice.
+   শুধু *চূড়ান্ত* পণ্যই গণনা করা হয় (যেমন রুটি গণনা হয়, রুটি বানাতে ব্যবহৃত ময়দা নয়), যাতে একই মূল্য দুবার যোগ না হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) Gross Development Product, (c) Goal Domestic Product, (d) Great Domestic Product: these are not real economic terms.
+   - (b) গ্রস ডেভেলপমেন্ট প্রোডাক্ট, (c) গোল ডমেস্টিক প্রোডাক্ট, (d) গ্রেট ডমেস্টিক প্রোডাক্ট: এগুলো অর্থনীতির প্রকৃত কোনো পরিভাষা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Term | Meaning |
+   | পরিভাষা | অর্থ |
    |---|---|
-   | GDP | Value produced inside the country |
-   | GNP / GNI | GDP + net income from abroad (e.g. remittance earnings of citizens) |
-   | NNP | GNP − depreciation |
-   | Per capita income | GNI ÷ population |
-   | GDP deflator | Measures price change (inflation) in GDP |
+   | জিডিপি | দেশের ভেতরে উৎপাদিত মূল্য |
+   | জিএনপি / জিএনআই | জিডিপি + বিদেশ থেকে নিট আয় (যেমন নাগরিকদের রেমিট্যান্স আয়) |
+   | এনএনপি | জিএনপি − অবচয় |
+   | মাথাপিছু আয় | জিএনআই ÷ জনসংখ্যা |
+   | জিডিপি ডিফ্লেটর | জিডিপিতে দামের পরিবর্তন (মূল্যস্ফীতি) মাপে |
 
-   - In Bangladesh, GDP and per capita income are calculated by the Bangladesh Bureau of Statistics (BBS).
+   - বাংলাদেশে জিডিপি ও মাথাপিছু আয় হিসাব করে বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস)।
 
    </blockquote>
    </details>
@@ -2350,25 +2350,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Louhajang Upazila (Munshiganj), Zajira Upazila (Shariatpur) and a small part of Shibchar Upazila (Madaripur).** The Padma Bridge joins these three upazilas across the Padma River.
+   **উত্তর: লৌহজং উপজেলা (মুন্সিগঞ্জ), জাজিরা উপজেলা (শরীয়তপুর) এবং শিবচর উপজেলার (মাদারীপুর) একটি ছোট অংশ।** পদ্মা সেতু পদ্মা নদীর ওপর দিয়ে এই তিন উপজেলাকে যুক্ত করেছে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The Padma Multipurpose Bridge is a road-and-rail bridge over the Padma River. On the north bank it starts at Mawa in Louhajang upazila of Munshiganj district. On the south bank it lands at Zajira (also spelled Zazira or Janjira) in Shariatpur district. Its toll plaza and part of the connecting road fall in Shibchar upazila of Madaripur district. So it links three districts: Munshiganj, Shariatpur and Madaripur. The bridge links the south-west of the country with Dhaka and the rest of the country.
+   পদ্মা বহুমুখী সেতু পদ্মা নদীর ওপর নির্মিত সড়ক ও রেলসেতু। উত্তর তীরে এটি শুরু হয়েছে মুন্সিগঞ্জ জেলার লৌহজং উপজেলার মাওয়ায়। দক্ষিণ তীরে এটি নেমেছে শরীয়তপুর জেলার জাজিরায় (জাজিরা বা জানজিরা বানানেও লেখা হয়)। এর টোল প্লাজা ও সংযোগ সড়কের অংশ পড়েছে মাদারীপুর জেলার শিবচর উপজেলায়। অর্থাৎ এটি যুক্ত করেছে তিনটি জেলা: মুন্সিগঞ্জ, শরীয়তপুর ও মাদারীপুর। সেতুটি দেশের দক্ষিণ-পশ্চিমাঞ্চলকে ঢাকা ও দেশের বাকি অংশের সঙ্গে সংযুক্ত করেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | River | Padma |
-   | Length | 6.15 km (main bridge) |
-   | Spans | 41 spans, each 150 m, on 42 piers |
-   | Structure | Two-level: road on top, railway below |
-   | North end | Mawa, Louhajang (Munshiganj) |
-   | South end | Zajira (Shariatpur); toll plaza area in Shibchar (Madaripur) |
-   | Opened | 25 June 2022 |
-   | Built with | Bangladesh's own funds |
-   | Main contractor | China Major Bridge Engineering Company |
+   | নদী | পদ্মা |
+   | দৈর্ঘ্য | ৬.১৫ কিলোমিটার (মূল সেতু) |
+   | স্প্যান | ৪১টি স্প্যান, প্রতিটি ১৫০ মিটার, ৪২টি পিলারের ওপর |
+   | কাঠামো | দ্বিতল: উপরে সড়ক, নিচে রেলপথ |
+   | উত্তর প্রান্ত | মাওয়া, লৌহজং (মুন্সিগঞ্জ) |
+   | দক্ষিণ প্রান্ত | জাজিরা (শরীয়তপুর); টোল প্লাজা এলাকা শিবচরে (মাদারীপুর) |
+   | উদ্বোধন | ২৫ জুন ২০২২ |
+   | নির্মাণ অর্থায়ন | বাংলাদেশের নিজস্ব অর্থ |
+   | মূল ঠিকাদার | চায়না মেজর ব্রিজ ইঞ্জিনিয়ারিং কোম্পানি |
 
    </blockquote>
    </details>
@@ -2385,25 +2385,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 11.** During the 1971 Liberation War the whole of Bangladesh was divided into 11 sectors (military zones), each led by a sector commander.
+   **সঠিক উত্তর: (b) ১১।** ১৯৭১ সালের মুক্তিযুদ্ধে পুরো বাংলাদেশকে ১১টি সেক্টরে (সামরিক অঞ্চলে) ভাগ করা হয়েছিল, প্রতিটির নেতৃত্বে ছিলেন একজন সেক্টর কমান্ডার।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   To fight in an organised way, the Bangladesh Forces split the country into 11 sectors at a commanders' meeting in July 1971 (held in Kolkata). Each sector had a sector commander and was divided into sub-sectors. Sector 10 was a special case: it had no fixed land area and was for naval commandos working in rivers and ports. Besides the sectors, three brigade-size forces were formed: Z Force, K Force and S Force.
+   সুসংগঠিতভাবে যুদ্ধ চালানোর জন্য ১৯৭১ সালের জুলাইয়ে কলকাতায় অনুষ্ঠিত কমান্ডারদের বৈঠকে বাংলাদেশ ফোর্সেস দেশকে ১১টি সেক্টরে ভাগ করে। প্রতিটি সেক্টরে একজন সেক্টর কমান্ডার ছিলেন, আর সেক্টরগুলো আবার সাব-সেক্টরে বিভক্ত ছিল। ১০ নম্বর সেক্টর ছিল ব্যতিক্রম: এর কোনো নির্দিষ্ট ভূখণ্ড ছিল না, এটি ছিল নদী ও বন্দরে কর্মরত নৌ-কমান্ডোদের জন্য। সেক্টরগুলোর পাশাপাশি ব্রিগেড আকারের তিনটি ফোর্সও গঠন করা হয়: জেড ফোর্স, কে ফোর্স ও এস ফোর্স।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 10, (c) 7, (d) 9: these do not match the official number of sectors.
+   - (a) ১০, (c) ৭, (d) ৯: সরকারি সেক্টরসংখ্যার সঙ্গে এগুলো মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Number of sectors | 11 |
-   | Commander-in-Chief | Colonel M. A. G. Osmani |
-   | Sector 10 | Naval commandos (no fixed area) |
-   | Sector 11 | Mymensingh-Tangail-Kurigram area; commanders Abu Taher, then M. Hamidullah Khan |
-   | Brigade forces | Z Force (Ziaur Rahman), K Force (Khaled Mosharraf), S Force (K. M. Shafiullah) |
+   | সেক্টরের সংখ্যা | ১১ |
+   | সর্বাধিনায়ক | কর্নেল এম এ জি ওসমানী |
+   | ১০ নম্বর সেক্টর | নৌ-কমান্ডো (নির্দিষ্ট এলাকা ছিল না) |
+   | ১১ নম্বর সেক্টর | ময়মনসিংহ-টাঙ্গাইল-কুড়িগ্রাম অঞ্চল; কমান্ডার আবু তাহের, পরে এম হামিদুল্লাহ খান |
+   | ব্রিগেড ফোর্স | জেড ফোর্স (জিয়াউর রহমান), কে ফোর্স (খালেদ মোশাররফ), এস ফোর্স (কে এম শফিউল্লাহ) |
 
    </blockquote>
    </details>
@@ -2415,23 +2415,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: Lalmonirhat (Patgram upazila).** The Tin Bigha Corridor is the link between the Dahagram-Angarpota enclave in Patgram upazila of Lalmonirhat district and the Bangladesh mainland.
+   **উত্তর: লালমনিরহাট (পাটগ্রাম উপজেলা)।** তিন বিঘা করিডোর হলো লালমনিরহাট জেলার পাটগ্রাম উপজেলার দহগ্রাম-আঙ্গরপোতা ছিটমহল ও বাংলাদেশের মূল ভূখণ্ডের মধ্যে সংযোগপথ।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Dahagram-Angarpota is a piece of Bangladesh that is surrounded by Indian land, only about 200 metres from the main Bangladesh border. To let its people reach the rest of Bangladesh, India gave Bangladesh the use of a narrow strip of its own land, about 178 m × 85 m. This strip is called *Tin Bigha* ("three bighas", a local land measure). The corridor itself is Indian land in Cooch Behar district of West Bengal, but in Bangladeshi exam books it is always placed with Patgram, Lalmonirhat, because it serves that enclave. It opened on 26 June 1992 for limited hours, and since 2011 it has been open 24 hours a day.
+   দহগ্রাম-আঙ্গরপোতা বাংলাদেশের এমন একটি অংশ, যা চারদিকে ভারতীয় ভূখণ্ড দিয়ে ঘেরা এবং বাংলাদেশের মূল সীমান্ত থেকে মাত্র প্রায় ২০০ মিটার দূরে। এখানকার মানুষ যেন বাংলাদেশের বাকি অংশে যেতে পারে, সে জন্য ভারত নিজের ভূখণ্ডের সরু একটি ফালি, প্রায় ১৭৮ মিটার × ৮৫ মিটার, বাংলাদেশকে ব্যবহারের অধিকার দেয়। এই ফালিটিই *তিন বিঘা* (স্থানীয় ভূমি পরিমাপে ‘তিন বিঘা’) নামে পরিচিত। করিডোরটি আসলে পশ্চিমবঙ্গের কোচবিহার জেলার ভারতীয় ভূখণ্ড, তবে বাংলাদেশি পরীক্ষার বইয়ে একে সব সময় লালমনিরহাটের পাটগ্রামের সঙ্গেই ধরা হয়, কারণ এটি ওই ছিটমহলেরই কাজে লাগে। ১৯৯২ সালের ২৬ জুন সীমিত সময়ের জন্য এটি চালু হয়, আর ২০১১ সাল থেকে এটি দিনে ২৪ ঘণ্টাই খোলা থাকে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Tin Bigha connects | Dahagram-Angarpota enclave with mainland Bangladesh |
-   | Upazila / district | Patgram, Lalmonirhat |
-   | Indian side | Cooch Behar, West Bengal |
-   | Based on | Mujib-Indira Land Boundary Agreement, 16 May 1974 |
-   | Opened | 26 June 1992 |
-   | Open 24 hours since | 2011 |
-   | Enclave exchange | 31 July 2015 (111 Indian enclaves to Bangladesh, 51 Bangladeshi enclaves to India) |
+   | তিন বিঘা যুক্ত করে | দহগ্রাম-আঙ্গরপোতা ছিটমহল ও বাংলাদেশের মূল ভূখণ্ড |
+   | উপজেলা / জেলা | পাটগ্রাম, লালমনিরহাট |
+   | ভারতীয় দিক | কোচবিহার, পশ্চিমবঙ্গ |
+   | ভিত্তি | মুজিব-ইন্দিরা স্থলসীমান্ত চুক্তি, ১৬ মে ১৯৭৪ |
+   | চালু | ২৬ জুন ১৯৯২ |
+   | ২৪ ঘণ্টা খোলা যে বছর থেকে | ২০১১ |
+   | ছিটমহল বিনিময় | ৩১ জুলাই ২০১৫ (১১১টি ভারতীয় ছিটমহল বাংলাদেশে, ৫১টি বাংলাদেশি ছিটমহল ভারতে) |
 
    </blockquote>
    </details>
