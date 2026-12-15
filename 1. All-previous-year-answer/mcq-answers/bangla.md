@@ -10898,22 +10898,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বঙ্কিম চন্দ্র চট্টোপাধ্যায়.** Exam answer keys credit the essay 'রচনার শিল্পগুণ' to Bankim Chandra, the great novelist who was also one of the leading essayists of 19th-century Bangla.
+   **সঠিক উত্তর: (খ) বঙ্কিম চন্দ্র চট্টোপাধ্যায়।** পরীক্ষার উত্তরপত্রে ‘রচনার শিল্পগুণ’ প্রবন্ধটির কৃতিত্ব দেওয়া হয় বঙ্কিমচন্দ্রকে, যিনি মহান ঔপন্যাসিক হওয়ার পাশাপাশি ঊনবিংশ শতকের বাংলার অন্যতম প্রধান প্রাবন্ধিকও ছিলেন।
 
-   An *essay* (*প্রবন্ধ*) is a piece of prose that discusses one idea. Bankim (1838–1894) wrote many essays on language, society and the art of writing. In them he argued that good writing must be clear and simple; for example, in his advice to new writers he said that simplicity is the best ornament of writing. 'রচনার শিল্পগুণ' ("the artistic quality of writing") belongs to this group of his thoughts on style.
+   *প্রবন্ধ* হলো এমন গদ্যরচনা, যেখানে একটি ভাবনা নিয়ে আলোচনা করা হয়। বঙ্কিম (১৮৩৮–১৮৯৪) ভাষা, সমাজ ও লেখার শিল্প নিয়ে বহু প্রবন্ধ লিখেছেন। সেগুলোতে তিনি যুক্তি দেন, ভালো লেখা হতে হবে স্বচ্ছ ও সরল; যেমন নবীন লেখকদের উদ্দেশে তিনি বলেছেন, সরলতাই রচনার শ্রেষ্ঠ অলংকার। ‘রচনার শিল্পগুণ’ রচনারীতি নিয়ে তাঁর এই ভাবনাগুলোরই অন্তর্গত।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **ঈশ্বরচন্দ্র বিদ্যাসাগর** — called the father of Bangla prose; he brought punctuation (*যতিচিহ্ন*) into Bangla, but this essay is not his.
-   - **প্যারীচাঁদ মিত্র** — wrote 'আলালের ঘরের দুলাল' under the name টেকচাঁদ ঠাকুর.
-   - **বিহারীলাল চক্রবর্তী** — a poet ('সারদামঙ্গল'), called 'ভোরের পাখি' by Tagore; not an essayist.
+   - **ঈশ্বরচন্দ্র বিদ্যাসাগর** — তাঁকে বলা হয় বাংলা গদ্যের জনক; তিনি বাংলায় *যতিচিহ্ন* এনেছেন, তবে এই প্রবন্ধ তাঁর নয়।
+   - **প্যারীচাঁদ মিত্র** — টেকচাঁদ ঠাকুর নামে লিখেছেন ‘আলালের ঘরের দুলাল’।
+   - **বিহারীলাল চক্রবর্তী** — কবি (‘সারদামঙ্গল’), রবীন্দ্রনাথ যাঁকে ‘ভোরের পাখি’ বলেছেন; প্রাবন্ধিক নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Bankim's essay books: 'বিবিধ প্রবন্ধ', 'লোকরহস্য', 'কমলাকান্তের দপ্তর', 'সাম্য', 'কৃষ্ণচরিত্র'.
-   - Bankim's first Bangla novel: 'দুর্গেশনন্দিনী' (1865), the first successful Bangla novel.
-   - He edited the magazine 'বঙ্গদর্শন' (1872).
-   - Title: 'সাহিত্য সম্রাট'.
+   - বঙ্কিমের প্রবন্ধগ্রন্থ: ‘বিবিধ প্রবন্ধ’, ‘লোকরহস্য’, ‘কমলাকান্তের দপ্তর’, ‘সাম্য’, ‘কৃষ্ণচরিত্র’।
+   - বঙ্কিমের প্রথম বাংলা উপন্যাস: ‘দুর্গেশনন্দিনী’ (১৮৬৫), প্রথম সার্থক বাংলা উপন্যাস।
+   - তিনি সম্পাদনা করেছেন ‘বঙ্গদর্শন’ পত্রিকা (১৮৭২)।
+   - উপাধি: ‘সাহিত্য সম্রাট’।
 
    </blockquote>
    </details>
@@ -10930,27 +10930,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) মোহাম্মদ আকরাম খাঁ.** Maulana Mohammad Akram Khan founded the daily 'আজাদ' in Kolkata on 31 October 1936 and was its first editor.
+   **সঠিক উত্তর: (ক) মোহাম্মদ আকরাম খাঁ।** মাওলানা মোহাম্মদ আকরাম খাঁ ১৯৩৬ সালের ৩১ অক্টোবর কলকাতা থেকে দৈনিক ‘আজাদ’ প্রতিষ্ঠা করেন এবং এর প্রথম সম্পাদক হন।
 
-   'আজাদ' was a leading Bangla daily newspaper of Bengali Muslims. After the 1947 partition it moved to Dhaka (October 1948), and Abul Kalam Shamsuddin later became its editor. During the 1952 Language Movement, 'আজাদ' printed a special edition on 22 February about the killings of 21 February. Akram Khan also published the monthly 'মোহাম্মদী'.
+   ‘আজাদ’ ছিল বাঙালি মুসলমানদের অগ্রগণ্য বাংলা দৈনিক। ১৯৪৭ সালের দেশভাগের পর এটি ঢাকায় স্থানান্তরিত হয় (অক্টোবর ১৯৪৮), পরে আবুল কালাম শামসুদ্দীন এর সম্পাদক হন। ১৯৫২ সালের ভাষা আন্দোলনের সময় ২১ ফেব্রুয়ারির হত্যাকাণ্ড নিয়ে ‘আজাদ’ ২২ ফেব্রুয়ারি বিশেষ সংখ্যা প্রকাশ করে। আকরাম খাঁ মাসিক ‘মোহাম্মদী’-ও প্রকাশ করতেন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **আহমদ ছফা** — a novelist and essayist ('ওঙ্কার', 'গাভী বিত্তান্ত'); not the editor of 'আজাদ'.
-   - **সিকান্দার আবু জাফর** — editor of the literary monthly 'সমকাল' (1957).
-   - **রাহাত খান** — a writer and journalist linked with 'দৈনিক ইত্তেফাক'.
+   - **আহমদ ছফা** — ঔপন্যাসিক ও প্রাবন্ধিক (‘ওঙ্কার’, ‘গাভী বিত্তান্ত’); ‘আজাদ’-এর সম্পাদক নন।
+   - **সিকান্দার আবু জাফর** — সাহিত্যবিষয়ক মাসিক ‘সমকাল’-এর সম্পাদক (১৯৫৭)।
+   - **রাহাত খান** — লেখক ও সাংবাদিক, যুক্ত ছিলেন ‘দৈনিক ইত্তেফাক’-এর সঙ্গে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Paper / magazine | Editor or founder |
+   | পত্রিকা / সাময়িকী | সম্পাদক বা প্রতিষ্ঠাতা |
    |---|---|
-   | দৈনিক আজাদ | Mohammad Akram Khan |
-   | দৈনিক ইত্তেফাক | Tofazzal Hossain Manik Miah |
-   | সমকাল (monthly) | Sikandar Abu Zafar |
-   | সওগাত | Mohammad Nasiruddin |
-   | ধূমকেতু | Kazi Nazrul Islam |
-   | সবুজপত্র | Pramatha Chaudhuri |
-   | বঙ্গদর্শন | Bankim Chandra Chattopadhyay |
+   | দৈনিক আজাদ | মোহাম্মদ আকরাম খাঁ |
+   | দৈনিক ইত্তেফাক | তফাজ্জল হোসেন মানিক মিয়া |
+   | সমকাল (মাসিক) | সিকান্দার আবু জাফর |
+   | সওগাত | মোহাম্মদ নাসিরউদ্দীন |
+   | ধূমকেতু | কাজী নজরুল ইসলাম |
+   | সবুজপত্র | প্রমথ চৌধুরী |
+   | বঙ্গদর্শন | বঙ্কিমচন্দ্র চট্টোপাধ্যায় |
 
    </blockquote>
    </details>
@@ -10967,25 +10967,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) উপন্যাস.** 'লালসালু' (1948) is a novel (*উপন্যাস*), the first and most famous novel of Syed Waliullah.
+   **সঠিক উত্তর: (ক) উপন্যাস।** ‘লালসালু’ (১৯৪৮) একটি *উপন্যাস*, সৈয়দ ওয়ালীউল্লাহর প্রথম ও সবচেয়ে বিখ্যাত উপন্যাস।
 
-   The story is about Majid, a clever man who comes to a village and claims that an old grave is the shrine (*মাজার*) of a saint. He covers it with a red cloth (*লাল সালু*) and uses the villagers' blind faith to gain money and power. The novel shows how superstition and religious business control village life. It was translated into English as *Tree Without Roots*.
+   কাহিনির কেন্দ্রে আছে মজিদ, এক চতুর ব্যক্তি, যে এক গ্রামে এসে দাবি করে, পুরোনো একটি কবর আসলে এক পিরের *মাজার*। সে কবরটি ঢেকে দেয় লাল সালু কাপড়ে এবং গ্রামবাসীর অন্ধবিশ্বাসকে কাজে লাগিয়ে অর্থ ও ক্ষমতা অর্জন করে। উপন্যাসটি দেখায়, কুসংস্কার ও ধর্মব্যবসা কীভাবে গ্রামজীবনকে নিয়ন্ত্রণ করে। এটি ইংরেজিতে অনূদিত হয়েছে *Tree Without Roots* নামে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **ছোটগল্প** — Waliullah did write short stories, but in other books ('নয়নচারা', 'দুই তীর ও অন্যান্য গল্প').
-   - **নাটক** — his plays are 'বহিপীর', 'তরঙ্গভঙ্গ' and 'সুড়ঙ্গ'.
-   - **কাব্যগ্রন্থ** — he wrote no poetry book.
+   - **ছোটগল্প** — ওয়ালীউল্লাহ ছোটগল্প লিখেছেন বটে, তবে অন্য গ্রন্থে (‘নয়নচারা’, ‘দুই তীর ও অন্যান্য গল্প’)।
+   - **নাটক** — তাঁর নাটক ‘বহিপীর’, ‘তরঙ্গভঙ্গ’ ও ‘সুড়ঙ্গ’।
+   - **কাব্যগ্রন্থ** — তিনি কোনো কাব্যগ্রন্থ লেখেননি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Genre | Syed Waliullah's works |
+   | ধরন | সৈয়দ ওয়ালীউল্লাহর রচনা |
    |---|---|
-   | Novels | 'লালসালু', 'চাঁদের অমাবস্যা', 'কাঁদো নদী কাঁদো' |
-   | Plays | 'বহিপীর', 'তরঙ্গভঙ্গ', 'সুড়ঙ্গ' |
-   | Short stories | 'নয়নচারা', 'দুই তীর ও অন্যান্য গল্প' |
+   | উপন্যাস | ‘লালসালু’, ‘চাঁদের অমাবস্যা’, ‘কাঁদো নদী কাঁদো’ |
+   | নাটক | ‘বহিপীর’, ‘তরঙ্গভঙ্গ’, ‘সুড়ঙ্গ’ |
+   | ছোটগল্প | ‘নয়নচারা’, ‘দুই তীর ও অন্যান্য গল্প’ |
 
-   - Main character of 'লালসালু': মজিদ.
+   - ‘লালসালু’-র প্রধান চরিত্র: মজিদ।
 
    </blockquote>
    </details>
@@ -11002,25 +11002,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) মুনীর চৌধুরী.** Munier Chowdhury wrote the one-act play 'কবর' in 1953 while he was a prisoner in Dhaka Central Jail.
+   **সঠিক উত্তর: (d) মুনীর চৌধুরী।** মুনীর চৌধুরী ১৯৫৩ সালে ঢাকা কেন্দ্রীয় কারাগারে বন্দি অবস্থায় একাঙ্ক নাটক ‘কবর’ লেখেন।
 
-   A fellow prisoner, Ranesh Dasgupta, asked him to write a play that the jailed political workers could stage on 21 February 1953, the first anniversary of the Language Movement killings. Munier Chowdhury wrote 'কবর' (*The Grave*) for that night. In the play, the dead language martyrs refuse to stay in their graves. It is the most famous play about the Language Movement.
+   সহবন্দি রণেশ দাশগুপ্ত তাঁকে অনুরোধ করেন এমন একটি নাটক লিখতে, যা কারাবন্দি রাজনৈতিক কর্মীরা ভাষা আন্দোলনে নিহতদের প্রথম বার্ষিকীতে, ১৯৫৩ সালের ২১ ফেব্রুয়ারি, মঞ্চস্থ করতে পারেন। সেই রাতের জন্যই মুনীর চৌধুরী লেখেন ‘কবর’। নাটকে ভাষাশহীদেরা কবরে থাকতে অস্বীকার করে। ভাষা আন্দোলন নিয়ে লেখা এটিই সবচেয়ে বিখ্যাত নাটক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **কবীর চৌধুরী** — Munier Chowdhury's elder brother, a translator and educationist; he did not write 'কবর'.
-   - **সৈয়দ শামসুল হক** — wrote the verse play 'পায়ের আওয়াজ পাওয়া যায়', set in the Liberation War.
-   - **সেলিম আল দীন** — a later playwright ('কিত্তনখোলা', 'হাত হদাই').
+   - **কবীর চৌধুরী** — মুনীর চৌধুরীর বড় ভাই, অনুবাদক ও শিক্ষাবিদ; ‘কবর’ তাঁর লেখা নয়।
+   - **সৈয়দ শামসুল হক** — লিখেছেন কাব্যনাট্য ‘পায়ের আওয়াজ পাওয়া যায়’, যার পটভূমি মুক্তিযুদ্ধ।
+   - **সেলিম আল দীন** — পরবর্তী কালের নাট্যকার (‘কিত্তনখোলা’, ‘হাত হদাই’)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Language Movement works:
-     - 'কবর' — play — Munier Chowdhury.
-     - 'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' — song — Abdul Gaffar Choudhury.
-     - 'কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি' — first poem on the movement — Mahbub Ul Alam Chowdhury.
-     - 'আরেক ফাল্গুন' — novel — Zahir Raihan.
-     - 'একুশে ফেব্রুয়ারি' — first collection — edited by Hasan Hafizur Rahman.
-   - Munier Chowdhury's other plays: 'রক্তাক্ত প্রান্তর', 'চিঠি'. He was killed as a martyred intellectual in December 1971.
+   - ভাষা আন্দোলনভিত্তিক রচনা:
+     - ‘কবর’ — নাটক — মুনীর চৌধুরী।
+     - ‘আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি’ — গান — আবদুল গাফ্‌ফার চৌধুরী।
+     - ‘কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি’ — আন্দোলন নিয়ে প্রথম কবিতা — মাহবুব উল আলম চৌধুরী।
+     - ‘আরেক ফাল্গুন’ — উপন্যাস — জহির রায়হান।
+     - ‘একুশে ফেব্রুয়ারি’ — প্রথম সংকলন — সম্পাদনা হাসান হাফিজুর রহমান।
+   - মুনীর চৌধুরীর অন্যান্য নাটক: ‘রক্তাক্ত প্রান্তর’, ‘চিঠি’। ১৯৭১ সালের ডিসেম্বরে শহীদ বুদ্ধিজীবী হিসেবে তাঁকে হত্যা করা হয়।
 
    </blockquote>
    </details>
@@ -11037,21 +11037,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) রবীন্দ্রনাথ ঠাকুর.** The line 'একটি ধানের শিষের উপরে একটি শিশিরবিন্দু' comes from a short poem by Rabindranath Tagore.
+   **সঠিক উত্তর: (c) রবীন্দ্রনাথ ঠাকুর।** ‘একটি ধানের শিষের উপরে একটি শিশিরবিন্দু’ পঙ্‌ক্তিটি রবীন্দ্রনাথ ঠাকুরের একটি ছোট কবিতার।
 
-   The full short poem says that we spend money and travel far to see mountains and seas, but we never open our eyes to the beauty just two steps from our own door, such as one drop of dew on one ear of paddy. The message is simple: beauty is near us if we learn to look. Exam guides list this short poem among Tagore's later small verses (often linked with the collection 'স্ফুলিঙ্গ').
+   পুরো কবিতাটিতে বলা হয়েছে, পাহাড় আর সমুদ্র দেখতে আমরা অর্থ ব্যয় করে বহু দূরে যাই, অথচ নিজের দরজা থেকে দুই পা দূরের সৌন্দর্যের দিকে চোখ মেলে তাকাই না — যেমন একটি ধানের শিষের ওপরে একটি শিশিরবিন্দু। বার্তাটি সরল: দেখতে শিখলে সৌন্দর্য আমাদের কাছেই আছে। পরীক্ষার গাইডে এই ছোট কবিতাটিকে রবীন্দ্রনাথের পরবর্তী কালের ক্ষুদ্র কবিতাগুলোর মধ্যে ধরা হয় (প্রায়ই ‘স্ফুলিঙ্গ’ সংকলনের সঙ্গে যুক্ত করা হয়)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **দ্বিজেন্দ্রনাথ ঠাকুর** — Tagore's eldest brother; known for 'স্বপ্নপ্রয়াণ'.
-   - **জীবনানন্দ দাশ** — poet of rural Bengal ('রূপসী বাংলা'), but this line is not his.
-   - **কাজী নজরুল ইসলাম** — not the author of this line.
+   - **দ্বিজেন্দ্রনাথ ঠাকুর** — রবীন্দ্রনাথের বড় ভাই; পরিচিত ‘স্বপ্নপ্রয়াণ’-এর জন্য।
+   - **জীবনানন্দ দাশ** — গ্রামবাংলার কবি (‘রূপসী বাংলা’), তবে এই পঙ্‌ক্তি তাঁর নয়।
+   - **কাজী নজরুল ইসলাম** — এই পঙ্‌ক্তির রচয়িতা নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Tagore won the Nobel Prize in Literature in 1913 for 'গীতাঞ্জলি' (English *Gitanjali: Song Offerings*).
-   - His first poetry book: 'কবিকাহিনী'; his pen name in youth: ভানুসিংহ ঠাকুর ('ভানুসিংহ ঠাকুরের পদাবলী').
-   - He wrote the national anthems of Bangladesh ('আমার সোনার বাংলা') and India ('জনগণমন').
+   - রবীন্দ্রনাথ ‘গীতাঞ্জলি’-র (ইংরেজি *Gitanjali: Song Offerings*) জন্য ১৯১৩ সালে সাহিত্যে নোবেল পুরস্কার পান।
+   - তাঁর প্রথম কাব্যগ্রন্থ: ‘কবিকাহিনী’; তরুণ বয়সের ছদ্মনাম: ভানুসিংহ ঠাকুর (‘ভানুসিংহ ঠাকুরের পদাবলী’)।
+   - তিনি বাংলাদেশের (‘আমার সোনার বাংলা’) ও ভারতের (‘জনগণমন’) জাতীয় সংগীতের রচয়িতা।
 
    </blockquote>
    </details>
@@ -11068,21 +11068,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) চাণক্য পণ্ডিত.** The Sanskrit verse (*শ্লোক*) 'স্বদেশে পূজ্যতে রাজা বিদ্বান সর্বত্র পূজ্যতে' is known in Bangla as a Chanakya verse (*চাণক্য শ্লোক*).
+   **সঠিক উত্তর: (c) চাণক্য পণ্ডিত।** সংস্কৃত *শ্লোক* ‘স্বদেশে পূজ্যতে রাজা বিদ্বান সর্বত্র পূজ্যতে’ বাংলায় পরিচিত চাণক্য শ্লোক নামে।
 
-   It means: "A king is honoured only in his own country, but a learned person is honoured everywhere." Power has borders; knowledge does not. Chanakya (also called Kautilya or Vishnugupta) was the adviser of the Maurya emperor Chandragupta, and his moral sayings are collected as 'চাণক্য নীতি'. Note: the same idea also appears in the Panchatantra, but Bangla exam books always credit it to Chanakya.
+   এর অর্থ: ‘রাজা সম্মান পান কেবল নিজের দেশে, কিন্তু বিদ্বান ব্যক্তি সম্মান পান সর্বত্র।’ ক্ষমতার সীমানা আছে; জ্ঞানের নেই। চাণক্য (যাঁকে কৌটিল্য বা বিষ্ণুগুপ্তও বলা হয়) ছিলেন মৌর্য সম্রাট চন্দ্রগুপ্তের উপদেষ্টা, আর তাঁর নীতিবাক্যগুলো সংকলিত হয়েছে ‘চাণক্য নীতি’ নামে। টীকা: একই ভাব পঞ্চতন্ত্রেও পাওয়া যায়, তবে বাংলা পরীক্ষার বইগুলো সবসময়ই এর কৃতিত্ব দেয় চাণক্যকে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **ভর্তৃহরি** — wrote the 'নীতিশতক' and other *শতক* (collections of a hundred verses); this verse is not credited to him.
-   - **স্বামী সদানন্দ** — a Vedanta teacher; not linked with this verse.
-   - **স্বামী দয়ানন্দ** — founder of the Arya Samaj (1875); not linked with this verse.
+   - **ভর্তৃহরি** — লিখেছেন ‘নীতিশতক’ এবং অন্যান্য *শতক* (একশ শ্লোকের সংকলন); এই শ্লোকের কৃতিত্ব তাঁকে দেওয়া হয় না।
+   - **স্বামী সদানন্দ** — বেদান্তের শিক্ষক; এই শ্লোকের সঙ্গে সম্পর্কিত নন।
+   - **স্বামী দয়ানন্দ** — আর্য সমাজের প্রতিষ্ঠাতা (১৮৭৫); এই শ্লোকের সঙ্গে সম্পর্কিত নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Chanakya: minister of Chandragupta Maurya; wrote 'অর্থশাস্ত্র' (a book on statecraft and economics).
-   - Bhartrihari: 'নীতিশতক', 'শৃঙ্গারশতক', 'বৈরাগ্যশতক' (together 'শতকত্রয়').
-   - Panchatantra: collection of animal fables credited to Vishnu Sharma.
+   - চাণক্য: চন্দ্রগুপ্ত মৌর্যের মন্ত্রী; লিখেছেন ‘অর্থশাস্ত্র’ (রাষ্ট্রনীতি ও অর্থনীতিবিষয়ক গ্রন্থ)।
+   - ভর্তৃহরি: ‘নীতিশতক’, ‘শৃঙ্গারশতক’, ‘বৈরাগ্যশতক’ (একত্রে ‘শতকত্রয়’)।
+   - পঞ্চতন্ত্র: প্রাণীবিষয়ক নীতিগল্পের সংকলন, যার কৃতিত্ব বিষ্ণু শর্মার।
 
    </blockquote>
    </details>
@@ -11099,26 +11099,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) জীবনানন্দ দাশ.** Rabindranath Tagore called Jibanananda Das's poetry *চিত্ররূপময়* ("full of pictures") after reading his poems.
+   **সঠিক উত্তর: (b) জীবনানন্দ দাশ।** জীবনানন্দ দাশের কবিতা পড়ে রবীন্দ্রনাথ ঠাকুর সেগুলোকে বলেছিলেন *চিত্ররূপময়*।
 
-   *চিত্ররূপময়* means that the poems paint clear pictures in the reader's mind — fields, rivers, birds, evening light of rural Bengal. Jibanananda used fresh images (*চিত্রকল্প*) in almost every line, as in 'বনলতা সেন' and 'রূপসী বাংলা'. Tagore's remark helped readers notice this new poet.
+   *চিত্ররূপময়* মানে কবিতাগুলো পাঠকের মনে স্পষ্ট ছবি এঁকে দেয় — গ্রামবাংলার মাঠ, নদী, পাখি, সন্ধ্যার আলো। জীবনানন্দ প্রায় প্রতিটি চরণেই ব্যবহার করেছেন টাটকা *চিত্রকল্প*, যেমন ‘বনলতা সেন’ ও ‘রূপসী বাংলা’-য়। রবীন্দ্রনাথের এই মন্তব্য পাঠকদের এই নতুন কবির দিকে নজর দিতে সাহায্য করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **রবীন্দ্রনাথ ঠাকুর** — he gave the title; he is called বিশ্বকবি, not the চিত্ররূপময় poet.
-   - **শামসুর রাহমান** — called the city poet (*নাগরিক কবি*) and the poet of freedom.
-   - **বুদ্ধদেব বসু** — a poet-critic who edited the magazine 'কবিতা'; it was he who called Jibanananda *নির্জনতম কবি*.
+   - **রবীন্দ্রনাথ ঠাকুর** — উপাধিটি তিনিই দিয়েছেন; তাঁকে বলা হয় বিশ্বকবি, চিত্ররূপময় কবি নয়।
+   - **শামসুর রাহমান** — তাঁকে বলা হয় *নাগরিক কবি* ও স্বাধীনতার কবি।
+   - **বুদ্ধদেব বসু** — কবি-সমালোচক, ‘কবিতা’ পত্রিকার সম্পাদক; তিনিই জীবনানন্দকে বলেছিলেন *নির্জনতম কবি*।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Title for Jibanananda | Given by |
+   | জীবনানন্দের উপাধি | দিয়েছেন |
    |---|---|
-   | চিত্ররূপময় কবি | Rabindranath Tagore |
-   | নির্জনতম কবি | Buddhadeva Bose |
-   | শুদ্ধতম কবি | Annada Shankar Ray |
-   | রূপসী বাংলার কবি | popular title |
+   | চিত্ররূপময় কবি | রবীন্দ্রনাথ ঠাকুর |
+   | নির্জনতম কবি | বুদ্ধদেব বসু |
+   | শুদ্ধতম কবি | অন্নদাশঙ্কর রায় |
+   | রূপসী বাংলার কবি | প্রচলিত উপাধি |
 
-   - Works: 'ঝরা পালক' (first book), 'ধূসর পাণ্ডুলিপি', 'বনলতা সেন', 'মহাপৃথিবী', 'রূপসী বাংলা'; novel 'মাল্যবান'.
+   - রচনা: ‘ঝরা পালক’ (প্রথম গ্রন্থ), ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘মহাপৃথিবী’, ‘রূপসী বাংলা’; উপন্যাস ‘মাল্যবান’।
 
    </blockquote>
    </details>
@@ -11135,26 +11135,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) জীবন আমার বোন.** This novel by Mahmudul Haque (published 1976) is set in Dhaka in March 1971, on the eve of the Liberation War, and is listed among the major Liberation War novels.
+   **সঠিক উত্তর: (b) জীবন আমার বোন।** মাহমুদুল হকের এই উপন্যাসের (প্রকাশ ১৯৭৬) পটভূমি ১৯৭১ সালের মার্চ মাসের ঢাকা, মুক্তিযুদ্ধ শুরুর প্রাক্কাল, আর এটি গণ্য হয় প্রধান মুক্তিযুদ্ধভিত্তিক উপন্যাসগুলোর মধ্যে।
 
-   A *মুক্তিযুদ্ধভিত্তিক উপন্যাস* is a novel whose story is built on the 1971 Liberation War. 'জীবন আমার বোন' follows a young man, Khoka, who tries to stay out of politics while the city boils over in the days before 25 March 1971. The novel shows how the war entered every family, even the families of people who wanted to stay away.
+   *মুক্তিযুদ্ধভিত্তিক উপন্যাস* হলো এমন উপন্যাস, যার কাহিনি গড়ে উঠেছে ১৯৭১ সালের মুক্তিযুদ্ধকে ঘিরে। ‘জীবন আমার বোন’ অনুসরণ করে খোকা নামের এক তরুণকে, যে ১৯৭১ সালের ২৫ মার্চের আগের উত্তাল দিনগুলোতে রাজনীতি থেকে দূরে থাকতে চায়। উপন্যাসটি দেখায়, যুদ্ধ কীভাবে প্রতিটি পরিবারের ভেতরে ঢুকে পড়েছিল — এমনকি যারা দূরে থাকতে চেয়েছিল, তাদের পরিবারেও।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **বনী আদম** — Shawkat Osman's first novel; its story is about rural and city life in 1930s Bengal, not 1971.
-   - **সময় অসময়ের বৃত্তান্ত** — not counted among the standard Liberation War novels.
-   - **চিহ্ন** — also not counted among the standard Liberation War novels.
+   - **বনী আদম** — শওকত ওসমানের প্রথম উপন্যাস; এর কাহিনি ত্রিশের দশকের বাংলার গ্রাম ও শহরের জীবন নিয়ে, ১৯৭১ নিয়ে নয়।
+   - **সময় অসময়ের বৃত্তান্ত** — প্রমিত মুক্তিযুদ্ধভিত্তিক উপন্যাসের তালিকায় গণ্য নয়।
+   - **চিহ্ন** — এটিও প্রমিত মুক্তিযুদ্ধভিত্তিক উপন্যাসের তালিকায় গণ্য নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Liberation War novel | Writer |
+   | মুক্তিযুদ্ধভিত্তিক উপন্যাস | লেখক |
    |---|---|
-   | জীবন আমার বোন | Mahmudul Haque |
-   | রাইফেল রোটি আওরাত | Anwar Pasha |
-   | হাঙর নদী গ্রেনেড | Selina Hossain |
-   | নিষিদ্ধ লোবান | Syed Shamsul Haq |
-   | জাহান্নাম হইতে বিদায়, নেকড়ে অরণ্য | Shawkat Osman |
-   | জোছনা ও জননীর গল্প | Humayun Ahmed |
+   | জীবন আমার বোন | মাহমুদুল হক |
+   | রাইফেল রোটি আওরাত | আনোয়ার পাশা |
+   | হাঙর নদী গ্রেনেড | সেলিনা হোসেন |
+   | নিষিদ্ধ লোবান | সৈয়দ শামসুল হক |
+   | জাহান্নাম হইতে বিদায়, নেকড়ে অরণ্য | শওকত ওসমান |
+   | জোছনা ও জননীর গল্প | হুমায়ূন আহমেদ |
 
    </blockquote>
    </details>
@@ -11173,19 +11173,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) পার্থক্য (difference).** The idiom (বাগধারা) "ইতর-বিশেষ" means a difference or distinction between things or people.
+   **সঠিক উত্তর: (ঘ) পার্থক্য।** ‘ইতর-বিশেষ’ বাগধারাটির অর্থ বস্তু বা মানুষের মধ্যকার পার্থক্য বা ভেদাভেদ।
 
-   A বাগধারা is a fixed phrase whose meaning is different from its word-by-word meaning. In "ইতর-বিশেষ", the word "ইতর" does not mean a bad person here. The whole phrase means variation or difference, also called "ভেদাভেদ". Example: "ধনী-গরিবে কোনো ইতর-বিশেষ করা উচিত নয়" (we should not treat rich and poor differently).
+   বাগধারা হলো এমন নির্দিষ্ট শব্দবন্ধ, যার অর্থ শব্দগুলোর আক্ষরিক অর্থ থেকে আলাদা। ‘ইতর-বিশেষ’-এ ‘ইতর’ শব্দটি এখানে খারাপ লোক বোঝায় না। পুরো শব্দবন্ধটির অর্থ তারতম্য বা পার্থক্য, যাকে ‘ভেদাভেদ’-ও বলা হয়। উদাহরণ: ‘ধনী-গরিবে কোনো ইতর-বিশেষ করা উচিত নয়’।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) দুর্বৃত্ত (a wicked person) uses only the literal sense of "ইতর".
-   - (খ) অপদার্থ (a useless person) is the meaning of "অকালকুষ্মাণ্ড", not this idiom.
-   - (গ) চালাকি (cleverness, a trick) has nothing to do with difference.
+   - (ক) দুর্বৃত্ত — এটি কেবল ‘ইতর’ শব্দের আক্ষরিক অর্থ ধরে নেওয়া।
+   - (খ) অপদার্থ — এটি ‘অকালকুষ্মাণ্ড’ বাগধারার অর্থ, এটির নয়।
+   - (গ) চালাকি — পার্থক্যের সঙ্গে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | বাগধারা | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
    | ইতর-বিশেষ | পার্থক্য / ভেদাভেদ |
    | তামার বিষ | অর্থের কুপ্রভাব |
@@ -11207,19 +11207,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) অর্থের কুপ্রভাব (the bad influence of money).** The idiom "তামার বিষ" means the harm money does to a person's mind and morals.
+   **সঠিক উত্তর: (ঘ) অর্থের কুপ্রভাব।** ‘তামার বিষ’ বাগধারাটির অর্থ — অর্থ মানুষের মন ও নৈতিকতার যে ক্ষতি করে।
 
-   In old times coins were made of copper (তামা), so "তামা" stands for money. "বিষ" means poison. Together the idiom means that money can poison a person: someone who gets rich suddenly may become proud and lose good sense. Example: "হঠাৎ বড়লোক হয়ে তার মধ্যে তামার বিষ ঢুকেছে."
+   পুরোনো দিনে মুদ্রা তৈরি হতো তামা দিয়ে, তাই ‘তামা’ বোঝায় অর্থ। ‘বিষ’ মানে বিষ। একত্রে বাগধারাটির অর্থ — অর্থ মানুষকে বিষিয়ে তুলতে পারে: হঠাৎ ধনী হয়ে যাওয়া কেউ অহংকারী হয়ে উঠতে পারে, হারাতে পারে সুবুদ্ধি। উদাহরণ: ‘হঠাৎ বড়লোক হয়ে তার মধ্যে তামার বিষ ঢুকেছে।’
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) গভীর আঘাত (a deep wound) is a different idea, not about money.
-   - (খ) ধাতব পদার্থের আঘাত (a hit by metal) takes the words literally; idioms are not literal.
-   - (গ) পুরানা ক্ষত (an old wound) has nothing to do with money.
+   - (ক) গভীর আঘাত — ভিন্ন ভাবনা, অর্থ নিয়ে নয়।
+   - (খ) ধাতব পদার্থের আঘাত — শব্দগুলো আক্ষরিকভাবে নেওয়া; বাগধারা আক্ষরিক হয় না।
+   - (গ) পুরানা ক্ষত — অর্থের সঙ্গে এর কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | বাগধারা | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
    | তামার বিষ | অর্থের কুপ্রভাব |
    | কাঁচা পয়সা | নগদ উপার্জন |
@@ -11241,25 +11241,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) অধিক সন্ন্যাসীতে গাজন নষ্ট.** This option is the only one written in its correct, accepted form.
+   **সঠিক উত্তর: (খ) অধিক সন্ন্যাসীতে গাজন নষ্ট।** অপশনগুলোর মধ্যে একমাত্র এটিই লেখা হয়েছে শুদ্ধ, স্বীকৃত রূপে।
 
-   A *প্রবচন* (proverb) is a fixed saying with a fixed wording. If you change its words, it is no longer correct. 'অধিক সন্ন্যাসীতে গাজন নষ্ট' means that when too many people try to lead one job, the job is spoiled — like the English "Too many cooks spoil the broth". (*গাজন* is a village festival of Shiva.)
+   *প্রবচন* হলো নির্দিষ্ট শব্দবিন্যাসে বাঁধা প্রবাদবাক্য। এর শব্দ বদলে দিলে তা আর শুদ্ধ থাকে না। ‘অধিক সন্ন্যাসীতে গাজন নষ্ট’-র অর্থ — একটি কাজে বহু লোক নেতৃত্ব দিতে চাইলে কাজটিই নষ্ট হয়, ঠিক ইংরেজি ‘Too many cooks spoil the broth’-এর মতো। (*গাজন* হলো শিবের গ্রামীণ উৎসব।)
 
-   **Why the other options are wrong** (each one changes the fixed words)
+   **বাকি অপশনগুলো কেন ভুল** (প্রতিটিই নির্দিষ্ট শব্দবিন্যাস বদলে দিয়েছে)
 
-   - **ক** — the correct proverb is 'যত গর্জে তত বর্ষে না' (those who shout a lot do little).
-   - **গ** — the correct proverb is 'নাচতে না জানলে উঠান বাঁকা' (a bad worker blames the tools); the word বাঁকা is missing.
-   - **ঘ** — the correct proverb is 'যেখানে বাঘের ভয় সেখানে সন্ধ্যা হয়' (the danger you fear comes right where you fear it).
+   - **ক** — শুদ্ধ প্রবাদ ‘যত গর্জে তত বর্ষে না’ (যারা বেশি হাঁকডাক করে, তারা কম করে)।
+   - **গ** — শুদ্ধ প্রবাদ ‘নাচতে না জানলে উঠান বাঁকা’ (অকর্মণ্য লোক যন্ত্রের দোষ দেয়); এখানে ‘বাঁকা’ শব্দটি নেই।
+   - **ঘ** — শুদ্ধ প্রবাদ ‘যেখানে বাঘের ভয় সেখানে সন্ধ্যা হয়’ (যে বিপদের ভয়, ঠিক সেখানেই তা এসে পড়ে)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Proverb | Meaning |
+   | প্রবাদ | অর্থ |
    |---|---|
-   | অধিক সন্ন্যাসীতে গাজন নষ্ট | too many leaders spoil the work |
-   | যত গর্জে তত বর্ষে না | big talk, little action |
-   | নাচতে না জানলে উঠান বাঁকা | blaming others for one's own lack of skill |
-   | যেখানে বাঘের ভয় সেখানে সন্ধ্যা হয় | trouble comes where it is feared |
-   | চোর পালালে বুদ্ধি বাড়ে | being wise after the damage is done |
+   | অধিক সন্ন্যাসীতে গাজন নষ্ট | অনেক নেতা কাজ নষ্ট করে |
+   | যত গর্জে তত বর্ষে না | কথা বড়, কাজ ছোট |
+   | নাচতে না জানলে উঠান বাঁকা | নিজের অদক্ষতার দোষ অন্যের ঘাড়ে চাপানো |
+   | যেখানে বাঘের ভয় সেখানে সন্ধ্যা হয় | যা ভয় করি, সেখানেই বিপদ ঘটে |
+   | চোর পালালে বুদ্ধি বাড়ে | ক্ষতি হয়ে যাওয়ার পরে বুদ্ধি আসা |
 
    </blockquote>
    </details>
@@ -11276,25 +11276,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) নিষ্ঠুর.** The idiom (*বাগধারা*) 'মাছের মা' means a heartless, cruel person (*নিষ্ঠুর* or *নির্মম*).
+   **সঠিক উত্তর: (ঘ) নিষ্ঠুর।** ‘মাছের মা’ *বাগধারাটির* অর্থ হৃদয়হীন, নিষ্ঠুর বা নির্মম মানুষ।
 
-   A *বাগধারা* is a group of words that gives a special meaning, different from the literal meaning of its words. The idea comes from a folk belief: a mother fish lays thousands of eggs and then shows no care for them. So a person who feels no pity, even for their own people, is called 'মাছের মা'.
+   *বাগধারা* হলো এমন শব্দসমষ্টি, যা শব্দগুলোর আক্ষরিক অর্থের চেয়ে আলাদা এক বিশেষ অর্থ দেয়। ধারণাটি এসেছে একটি লোকবিশ্বাস থেকে: মা মাছ হাজার হাজার ডিম পাড়ে, তারপর সেগুলোর জন্য কোনো মমতা দেখায় না। তাই যে মানুষ নিজের লোকের জন্যও মায়া অনুভব করে না, তাকে বলা হয় ‘মাছের মা’।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **কঠোর** (strict) — a strict person may still be kind; the idiom is about having no feeling.
-   - **অত্যাচারী** (oppressor) — the idiom does not say the person hurts others actively.
-   - **নীতিহীন** (unprincipled) — that is about lacking morals, not lacking pity.
+   - **কঠোর** — কঠোর মানুষও দয়ালু হতে পারে; এই বাগধারা বোঝায় অনুভূতিহীনতা।
+   - **অত্যাচারী** — বাগধারাটি বলে না যে ব্যক্তি সক্রিয়ভাবে অন্যের ক্ষতি করে।
+   - **নীতিহীন** — এটি নৈতিকতার অভাব বোঝায়, মায়ার অভাব নয়।
 
-   **Remember for the exam** (fish idioms)
+   **পরীক্ষার জন্য মনে রাখুন** (মাছবিষয়ক বাগধারা)
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | মাছের মা | heartless, cruel person |
-   | মাছের মায়ের পুত্রশোক | fake grief |
-   | গভীর জলের মাছ | a very cunning person |
-   | রাঘব বোয়াল | a powerful wrongdoer |
-   | চুনোপুঁটি | an unimportant person |
+   | মাছের মা | হৃদয়হীন, নিষ্ঠুর মানুষ |
+   | মাছের মায়ের পুত্রশোক | মায়াকান্না |
+   | গভীর জলের মাছ | অত্যন্ত ধূর্ত ব্যক্তি |
+   | রাঘব বোয়াল | ক্ষমতাশালী অপরাধী |
+   | চুনোপুঁটি | নগণ্য ব্যক্তি |
 
    </blockquote>
    </details>
