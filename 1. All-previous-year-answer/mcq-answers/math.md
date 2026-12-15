@@ -5109,31 +5109,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 10 metre.** The two parks have radii 8 m and 6 m. Total area $= \pi(8^2 + 6^2) = 100\pi$, so the new park's radius satisfies $r^2 = 100$, giving $r = 10$ m.
+   **সঠিক উত্তর: (a) ১০ মিটার।** পার্ক দুটির ব্যাসার্ধ ৮ মি. ও ৬ মি.। মোট ক্ষেত্রফল $= \pi(8^2 + 6^2) = 100\pi$, তাই নতুন পার্কের ব্যাসার্ধের ক্ষেত্রে $r^2 = 100$, অর্থাৎ $r = 10$ মি.।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   "Occupy the same space" means the **areas** must be equal, not the radii or the diameters.
+   “একই পরিমাণ জায়গা দখল করবে” মানে **ক্ষেত্রফল** সমান হতে হবে, ব্যাসার্ধ বা ব্যাস নয়।
 
-   Step 1: Radius = diameter ÷ 2, so the radii are $16 \div 2 = 8$ m and $12 \div 2 = 6$ m.
+   ধাপ ১: ব্যাসার্ধ = ব্যাস ÷ ২, তাই ব্যাসার্ধ দুটি $16 \div 2 = 8$ মি. ও $12 \div 2 = 6$ মি.।
 
-   Step 2: Total area $= \pi \times 8^2 + \pi \times 6^2 = 64\pi + 36\pi = 100\pi$.
+   ধাপ ২: মোট ক্ষেত্রফল $= \pi \times 8^2 + \pi \times 6^2 = 64\pi + 36\pi = 100\pi$।
 
-   Step 3: New park area $\pi r^2 = 100\pi$, so $r^2 = 100$ and $r = 10$ m.
+   ধাপ ৩: নতুন পার্কের ক্ষেত্রফল $\pi r^2 = 100\pi$, তাই $r^2 = 100$ এবং $r = 10$ মি.।
 
-   Note: the Bengali line in brackets says the *radii* are 16 m and 12 m. That is a translation slip. If the radii really were 16 and 12, the answer would be $\sqrt{256 + 144} = 20$ m. The original English question (diameters) gives 10 m.
+   লক্ষ করুন: বন্ধনীতে থাকা বাংলা লাইনটিতে বলা হয়েছে *ব্যাসার্ধ* ১৬ মি. ও ১২ মি.। এটি অনুবাদের ভুল। ব্যাসার্ধ সত্যিই ১৬ ও ১২ হলে উত্তর হতো $\sqrt{256 + 144} = 20$ মি.। মূল ইংরেজি প্রশ্নে (ব্যাস ধরে) উত্তর ১০ মি.।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(b) 14 m** — this is $8 + 6$; radii do not add, areas do.
-   - **(c) 20 m** — this is the new **diameter** (or the answer if 16 and 12 were radii).
-   - **(d) 100 m** — this is $r^2$, not $r$.
+   - **(b) ১৪ মি.** — এটি $8 + 6$; ব্যাসার্ধ যোগ হয় না, ক্ষেত্রফল যোগ হয়।
+   - **(c) ২০ মি.** — এটি নতুন **ব্যাস** (কিংবা ১৬ ও ১২ ব্যাসার্ধ হলে যে উত্তর হতো)।
+   - **(d) ১০০ মি.** — এটি $r^2$, $r$ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - To merge circles, add areas: $R = \sqrt{r_1^2 + r_2^2}$ (just like Pythagoras: 6-8-10).
-   - Area $= \pi r^2$; circumference $= 2\pi r$.
-   - If the radius doubles, the area becomes 4 times.
+   - বৃত্ত একত্র করতে ক্ষেত্রফল যোগ করুন: $R = \sqrt{r_1^2 + r_2^2}$ (ঠিক পিথাগোরাসের মতো: ৬-৮-১০)।
+   - ক্ষেত্রফল $= \pi r^2$; পরিধি $= 2\pi r$।
+   - ব্যাসার্ধ দ্বিগুণ হলে ক্ষেত্রফল হয় ৪ গুণ।
 
    </blockquote>
    </details>
@@ -5150,30 +5150,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 10 meter.** The radii are 8 m and 6 m. The combined area is $\pi(8^2 + 6^2) = 100\pi$, so the new radius is $\sqrt{100} = 10$ m.
+   **সঠিক উত্তর: (c) ১০ মিটার।** ব্যাসার্ধ দুটি ৮ মি. ও ৬ মি.। মিলিত ক্ষেত্রফল $\pi(8^2 + 6^2) = 100\pi$, তাই নতুন ব্যাসার্ধ $\sqrt{100} = 10$ মি.।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   "Occupy the same space" means the new park's **area** equals the sum of the two old areas.
+   “একই পরিমাণ জায়গা দখল করবে” মানে নতুন পার্কের **ক্ষেত্রফল** হবে আগের দুটির ক্ষেত্রফলের যোগফলের সমান।
 
-   Step 1: Radii $= 16 \div 2 = 8$ m and $12 \div 2 = 6$ m.
+   ধাপ ১: ব্যাসার্ধ $= 16 \div 2 = 8$ মি. ও $12 \div 2 = 6$ মি.।
 
-   Step 2: Total area $= \pi(8)^2 + \pi(6)^2 = 64\pi + 36\pi = 100\pi$ m².
+   ধাপ ২: মোট ক্ষেত্রফল $= \pi(8)^2 + \pi(6)^2 = 64\pi + 36\pi = 100\pi$ মি.²।
 
-   Step 3: $\pi r^2 = 100\pi$, so $r^2 = 100$ and $r = 10$ m.
+   ধাপ ৩: $\pi r^2 = 100\pi$, তাই $r^2 = 100$ এবং $r = 10$ মি.।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 20 m** — this is the new park's **diameter**, not its radius.
-   - **(b) 15 m** — no area calculation leads here.
-   - **(d) 100 m** — this is $r^2$; you still need the square root.
+   - **(a) ২০ মি.** — এটি নতুন পার্কের **ব্যাস**, ব্যাসার্ধ নয়।
+   - **(b) ১৫ মি.** — ক্ষেত্রফলের কোনো হিসাবই এখানে পৌঁছায় না।
+   - **(d) ১০০ মি.** — এটি $r^2$; এরপরও বর্গমূল নিতে হবে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Merging circles: $R = \sqrt{r_1^2 + r_2^2 + \dots}$ — add the squares of the radii.
-   - Always change diameter to radius first ($r = d/2$).
-   - 6-8-10 is the 3-4-5 triple doubled — a common exam pair.
-   - Area $= \pi r^2$; doubling the radius makes the area 4 times.
+   - বৃত্ত একত্রীকরণ: $R = \sqrt{r_1^2 + r_2^2 + \dots}$ — ব্যাসার্ধগুলোর বর্গ যোগ করুন।
+   - আগে সবসময় ব্যাসকে ব্যাসার্ধে আনুন ($r = d/2$)।
+   - ৬-৮-১০ হলো ৩-৪-৫ ত্রয়ীর দ্বিগুণ — পরীক্ষায় প্রচলিত একটি জোড়া।
+   - ক্ষেত্রফল $= \pi r^2$; ব্যাসার্ধ দ্বিগুণ করলে ক্ষেত্রফল ৪ গুণ হয়।
 
    </blockquote>
    </details>
@@ -5190,31 +5190,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 8.** By the Pythagorean theorem, the other side $= \sqrt{10^2 - 6^2} = \sqrt{100 - 36} = \sqrt{64} = 8$.
+   **সঠিক উত্তর: (খ) ৮।** পিথাগোরাসের উপপাদ্য অনুসারে অন্য বাহুটি $= \sqrt{10^2 - 6^2} = \sqrt{100 - 36} = \sqrt{64} = 8$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   In a right-angled triangle, the *hypotenuse* is the longest side, opposite the 90° angle. The **Pythagorean theorem** says: $(\text{hypotenuse})^2 = (\text{side 1})^2 + (\text{side 2})^2$.
+   সমকোণী ত্রিভুজে *অতিভুজ* হলো দীর্ঘতম বাহু, যা ৯০° কোণের বিপরীতে থাকে। **পিথাগোরাসের উপপাদ্য** বলে: $(\text{অতিভুজ})^2 = (\text{বাহু ১})^2 + (\text{বাহু ২})^2$।
 
-   Step 1: $10^2 = 6^2 + x^2$.
+   ধাপ ১: $10^2 = 6^2 + x^2$।
 
-   Step 2: $x^2 = 100 - 36 = 64$.
+   ধাপ ২: $x^2 = 100 - 36 = 64$।
 
-   Step 3: $x = 8$.
+   ধাপ ৩: $x = 8$।
 
-   This is the famous 3-4-5 triangle doubled: 6-8-10.
+   এটি সেই বিখ্যাত ৩-৪-৫ ত্রিভুজেরই দ্বিগুণ: ৬-৮-১০।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 7** — $6^2 + 7^2 = 85$, not 100.
-   - **(গ) 9** — $6^2 + 9^2 = 117$, not 100.
-   - **(ঘ) 10** — that is the hypotenuse itself; a leg must be shorter than the hypotenuse.
+   - **(ক) ৭** — $6^2 + 7^2 = 85$, ১০০ নয়।
+   - **(গ) ৯** — $6^2 + 9^2 = 117$, ১০০ নয়।
+   - **(ঘ) ১০** — এটি তো অতিভুজই; বাহু অতিভুজের চেয়ে ছোট হতেই হবে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Common Pythagorean triples: **3-4-5, 5-12-13, 8-15-17, 7-24-25, 9-40-41** and their multiples (6-8-10, 9-12-15, 10-24-26).
-   - Area of a right triangle $= \frac{1}{2} \times \text{base} \times \text{height}$ (here $\frac{1}{2} \times 6 \times 8 = 24$).
-   - If $c^2 = a^2 + b^2$, the triangle is right-angled; if $c^2 > a^2 + b^2$, it is obtuse.
+   - প্রচলিত পিথাগোরীয় ত্রয়ী: **৩-৪-৫, ৫-১২-১৩, ৮-১৫-১৭, ৭-২৪-২৫, ৯-৪০-৪১** এবং এদের গুণিতক (৬-৮-১০, ৯-১২-১৫, ১০-২৪-২৬)।
+   - সমকোণী ত্রিভুজের ক্ষেত্রফল $= \frac{1}{2} \times \text{ভূমি} \times \text{উচ্চতা}$ (এখানে $\frac{1}{2} \times 6 \times 8 = 24$)।
+   - $c^2 = a^2 + b^2$ হলে ত্রিভুজটি সমকোণী; $c^2 > a^2 + b^2$ হলে স্থূলকোণী।
 
    </blockquote>
    </details>
@@ -5231,34 +5231,34 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 360°.** When the sides of any convex polygon are extended in the same direction, the exterior angles always add up to 360°, whatever the number of sides — so a hexagon gives 360°.
+   **সঠিক উত্তর: (ঘ) ৩৬০°।** যেকোনো উত্তল বহুভুজের বাহুগুলোকে একই দিকে বাড়ালে বহিঃস্থ কোণগুলোর সমষ্টি সবসময় ৩৬০° হয়, বাহুসংখ্যা যা-ই হোক — তাই ষড়ভুজেও ৩৬০°।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   An *exterior angle* is the angle between one side and the extension of the next side. At every corner, interior angle + exterior angle $= 180°$ (they lie on a straight line).
+   *বহিঃস্থ কোণ* হলো একটি বাহু আর পরের বাহুর বর্ধিতাংশের মধ্যবর্তী কোণ। প্রতিটি শীর্ষে অন্তঃস্থ কোণ + বহিঃস্থ কোণ $= 180°$ (এরা একই সরলরেখায় থাকে)।
 
-   For a hexagon ($n = 6$):
+   ষড়ভুজের জন্য ($n = 6$):
 
-   Step 1: Sum of interior angles $= (6 - 2) \times 180° = 720°$.
+   ধাপ ১: অন্তঃস্থ কোণগুলোর সমষ্টি $= (6 - 2) \times 180° = 720°$।
 
-   Step 2: Six corners, each giving 180°: total $= 6 \times 180° = 1080°$.
+   ধাপ ২: ছয়টি শীর্ষ, প্রতিটিতে ১৮০°: মোট $= 6 \times 180° = 1080°$।
 
-   Step 3: Exterior sum $= 1080° - 720° = 360°$.
+   ধাপ ৩: বহিঃস্থ কোণের সমষ্টি $= 1080° - 720° = 360°$।
 
-   Easy picture: walk around the polygon. At each corner you turn by the exterior angle. After one full trip you face your starting direction again, so you have turned exactly one full circle — 360°.
+   সহজ ছবি: বহুভুজের চারপাশে হেঁটে আসুন। প্রতিটি কোণায় আপনি বহিঃস্থ কোণ পরিমাণ ঘোরেন। একবার পুরো চক্কর শেষে আপনি আবার শুরুর দিকেই মুখ করে থাকেন, অর্থাৎ ঠিক একটি পূর্ণ বৃত্ত — ৩৬০° ঘুরেছেন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 120°** — this is one **interior** angle of a regular hexagon.
-   - **(খ) 180°** — this is interior + exterior at a single corner.
-   - **(গ) 280°** — no polygon rule gives this value.
+   - **(ক) ১২০°** — এটি সুষম ষড়ভুজের একটি **অন্তঃস্থ** কোণ।
+   - **(খ) ১৮০°** — এটি একটিমাত্র শীর্ষে অন্তঃস্থ ও বহিঃস্থ কোণের যোগফল।
+   - **(গ) ২৮০°** — বহুভুজের কোনো নিয়মই এই মান দেয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Sum of exterior angles of **any** convex polygon $= 360°$.
-   - Each exterior angle of a regular polygon $= \frac{360°}{n}$ (hexagon: 60°, octagon: 45°).
-   - Number of sides $= \frac{360°}{\text{one exterior angle}}$.
-   - Sum of interior angles $= (n-2) \times 180°$.
+   - **যেকোনো** উত্তল বহুভুজের বহিঃস্থ কোণগুলোর সমষ্টি $= 360°$।
+   - সুষম বহুভুজের প্রতিটি বহিঃস্থ কোণ $= \frac{360°}{n}$ (ষড়ভুজ: ৬০°, অষ্টভুজ: ৪৫°)।
+   - বাহুসংখ্যা $= \frac{360°}{\text{একটি বহিঃস্থ কোণ}}$।
+   - অন্তঃস্থ কোণগুলোর সমষ্টি $= (n-2) \times 180°$।
 
    </blockquote>
    </details>
@@ -5275,30 +5275,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 540°.** 90 turns per minute means $90 \div 60 = 1.5$ turns per second, and $1.5 \times 360° = 540°$.
+   **সঠিক উত্তর: (ঘ) ৫৪০°।** মিনিটে ৯০ বার ঘোরা মানে সেকেন্ডে $90 \div 60 = 1.5$ বার ঘোরা, আর $1.5 \times 360° = 540°$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   One full turn (revolution) of a wheel $= 360°$.
+   চাকার একটি পূর্ণ ঘূর্ণন $= 360°$।
 
-   Step 1: Turns per second $= \frac{90 \text{ turns}}{60 \text{ seconds}} = 1.5$ turns.
+   ধাপ ১: প্রতি সেকেন্ডে ঘূর্ণন $= \frac{90 \text{ ঘূর্ণন}}{60 \text{ সেকেন্ড}} = 1.5$ বার।
 
-   Step 2: Degrees per second $= 1.5 \times 360° = 540°$.
+   ধাপ ২: প্রতি সেকেন্ডে ডিগ্রি $= 1.5 \times 360° = 540°$।
 
-   Another way: in one minute the wheel turns $90 \times 360° = 32400°$; divide by 60 seconds: $32400 \div 60 = 540°$.
+   আরেক উপায়: এক মিনিটে চাকাটি ঘোরে $90 \times 360° = 32400°$; ৬০ সেকেন্ড দিয়ে ভাগ করুন: $32400 \div 60 = 540°$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 180°** — this is only half a turn per second.
-   - **(খ) 270°** — this is $0.75$ turn, half the real speed.
-   - **(গ) 370°** — just over one turn; no step gives this.
+   - **(ক) ১৮০°** — এটি সেকেন্ডে মাত্র অর্ধেক ঘূর্ণন।
+   - **(খ) ২৭০°** — এটি $0.75$ ঘূর্ণন, প্রকৃত গতির অর্ধেক।
+   - **(গ) ৩৭০°** — একটি ঘূর্ণনের সামান্য বেশি; কোনো ধাপ থেকেই এটি আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - 1 revolution $= 360° = 2\pi$ radians.
-   - rpm (revolutions per minute) ÷ 60 = revolutions per second.
-   - Distance covered by a wheel in one turn = its circumference $= 2\pi r$.
-   - Clock: minute hand turns 6° per minute; second hand turns 6° per second.
+   - ১ ঘূর্ণন $= 360° = 2\pi$ রেডিয়ান।
+   - rpm (প্রতি মিনিটে ঘূর্ণন) ÷ ৬০ = প্রতি সেকেন্ডে ঘূর্ণন।
+   - এক ঘূর্ণনে চাকা যতটা পথ পাড়ি দেয় = তার পরিধি $= 2\pi r$।
+   - ঘড়ি: মিনিটের কাঁটা প্রতি মিনিটে ৬° ঘোরে; সেকেন্ডের কাঁটা প্রতি সেকেন্ডে ৬° ঘোরে।
 
    </blockquote>
    </details>
@@ -5315,31 +5315,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 15°.** At 6:30 the minute hand is at 180° and the hour hand is halfway between 6 and 7, at 195°. The gap is $195 - 180 = 15°$. Formula: $|30 \times 6 - 5.5 \times 30| = |180 - 165| = 15°$.
+   **সঠিক উত্তর: (খ) ১৫°।** ৬টা ৩০-এ মিনিটের কাঁটা থাকে ১৮০°-এ আর ঘণ্টার কাঁটা ৬ ও ৭-এর ঠিক মাঝে, অর্থাৎ ১৯৫°-এ। ব্যবধান $195 - 180 = 15°$। সূত্রে: $|30 \times 6 - 5.5 \times 30| = |180 - 165| = 15°$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Each hour mark on a clock is 30° apart. The minute hand moves 6° per minute; the hour hand moves 0.5° per minute.
+   ঘড়ির প্রতিটি ঘণ্টা-চিহ্নের ব্যবধান ৩০°। মিনিটের কাঁটা প্রতি মিনিটে ৬° ঘোরে; ঘণ্টার কাঁটা প্রতি মিনিটে ০.৫° ঘোরে।
 
-   Step 1: Minute hand at 30 minutes $= 30 \times 6 = 180°$ (pointing at 6).
+   ধাপ ১: ৩০ মিনিটে মিনিটের কাঁটা $= 30 \times 6 = 180°$ (৬-এর দিকে নির্দেশ করে)।
 
-   Step 2: Hour hand $= 6 \times 30 + 30 \times 0.5 = 180 + 15 = 195°$ (halfway between 6 and 7).
+   ধাপ ২: ঘণ্টার কাঁটা $= 6 \times 30 + 30 \times 0.5 = 180 + 15 = 195°$ (৬ ও ৭-এর মাঝামাঝি)।
 
-   Step 3: Angle $= 195 - 180 = 15°$.
+   ধাপ ৩: কোণ $= 195 - 180 = 15°$।
 
-   A common mistake is to think both hands point exactly at 6 at half past six, giving 0°. But the hour hand has moved half of the 30° gap towards 7.
+   প্রচলিত একটি ভুল হলো ভাবা যে সাড়ে ছয়টায় দুটি কাঁটাই ঠিক ৬-এর দিকে থাকে, ফলে কোণ ০°। কিন্তু ঘণ্টার কাঁটা ৩০° ব্যবধানের অর্ধেকটা ৭-এর দিকে এগিয়ে গেছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) 7.5°** — this is a quarter of the 30° gap; true only for 15 minutes of hour-hand movement.
-   - **(গ) 22.5°** — this is three quarters of 30°; wrong number of minutes.
-   - **(ঘ) 30°** — this would be the gap if the hour hand were at 7.
+   - **(ক) ৭.৫°** — এটি ৩০° ব্যবধানের এক-চতুর্থাংশ; ঘণ্টার কাঁটা ১৫ মিনিট পরিমাণ এগোলেই কেবল এটি হতো।
+   - **(গ) ২২.৫°** — এটি ৩০°-এর তিন-চতুর্থাংশ; মিনিটের হিসাবই ভুল।
+   - **(ঘ) ৩০°** — ঘণ্টার কাঁটা ৭-এ থাকলে এই ব্যবধান হতো।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $\theta = |30H - 5.5M|$; if above 180°, use $360° - \theta$.
-   - At any "half past" time, the hour hand is 15° past its hour mark.
-   - At 3:30 the angle is 75°; at 12:30 it is 165°; at 9:30 it is 105°.
+   - $\theta = |30H - 5.5M|$; ১৮০°-এর বেশি হলে $360° - \theta$ নিন।
+   - যেকোনো “সাড়ে” সময়ে ঘণ্টার কাঁটা তার ঘণ্টা-চিহ্ন পেরিয়ে ১৫° এগিয়ে থাকে।
+   - ৩টা ৩০-এ কোণ ৭৫°; ১২টা ৩০-এ ১৬৫°; ৯টা ৩০-এ ১০৫°।
 
    </blockquote>
    </details>
