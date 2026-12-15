@@ -4847,23 +4847,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer as keyed: (গ) Karnophuli Paper Mills Ltd.** The question bank names Karnaphuli Paper Mills (KPM) as BCIC's most loss-making enterprise in 2020–21. Read the note below, because the evidence is mixed.
+   **উত্তরপত্র অনুযায়ী উত্তর: (গ) কর্ণফুলী পেপার মিলস লিমিটেড।** প্রশ্নব্যাংকে ২০২০–২১ সালে বিসিআইসির সর্বাধিক লোকসানি প্রতিষ্ঠান হিসেবে কর্ণফুলী পেপার মিলসের (কেপিএম) নাম উল্লেখ করা হয়েছে। নিচের টীকাটি পড়ুন, কারণ তথ্যপ্রমাণে মিশ্রতা আছে।
 
-   **Karnaphuli Paper Mills**, set up in 1953 at Chandraghona in Rangamati, was once the largest paper mill in Asia. For many years it has lost money every year. Its machines are very old, it does not get enough bamboo and pulp wood, production often stops, and during Covid-19 about 5,000 tonnes of paper stayed unsold. It also could not repay its loans to BCIC.
+   **কর্ণফুলী পেপার মিলস**, ১৯৫৩ সালে রাঙামাটির চন্দ্রঘোনায় প্রতিষ্ঠিত, এক সময় ছিল এশিয়ার বৃহত্তম কাগজকল। বহু বছর ধরেই এটি প্রতি বছর লোকসান দিচ্ছে। এর যন্ত্রপাতি অত্যন্ত পুরোনো, পর্যাপ্ত বাঁশ ও পাল্পউড মেলে না, উৎপাদন প্রায়ই বন্ধ থাকে, আর কোভিড-১৯-এর সময় প্রায় ৫,০০০ টন কাগজ অবিক্রীত পড়ে ছিল। বিসিআইসির কাছ থেকে নেওয়া ঋণও এটি শোধ করতে পারেনি।
 
-   Note on the figures: a Financial Express report on **FY2019-20** shows that, in absolute taka, **Shahjalal Fertilizer** had BCIC's biggest loss (about Tk 265 crore), followed by other urea factories, mainly because of gas shortages and low fixed urea prices. A unit-wise loss table for **FY2020-21** could not be found online. So the key (KPM) may reflect KPM's chronic, year-after-year losses rather than the single largest taka figure.
+   সংখ্যা নিয়ে টীকা: ফাইন্যান্সিয়াল এক্সপ্রেসের একটি প্রতিবেদনে **২০১৯-২০ অর্থবছরে** দেখা যায়, টাকার অঙ্কে বিসিআইসির সর্বোচ্চ লোকসান হয়েছিল **শাহজালাল ফার্টিলাইজারের** (প্রায় ২৬৫ কোটি টাকা), এরপর অন্যান্য ইউরিয়া কারখানার, যার মূল কারণ গ্যাস–সংকট ও ইউরিয়ার নির্ধারিত কম দাম। **২০২০-২১ অর্থবছরের** ইউনিটভিত্তিক লোকসানের কোনো তালিকা অনলাইনে পাওয়া যায়নি। তাই উত্তরপত্রের (কেপিএম) সম্ভবত টাকার অঙ্কে একক বৃহত্তম লোকসান নয়, বরং কেপিএমের বছরের পর বছরের দীর্ঘস্থায়ী লোকসানকেই বোঝাচ্ছে।
 
-   Why the other options are less likely (as keyed):
+   বাকি অপশনগুলো কেন কম সম্ভাব্য (উত্তরপত্র অনুযায়ী):
 
-   - **(ক) Shahjalal Fertilizer:** Lost heavily in 2019-20; the key does not choose it for 2020-21.
-   - **(খ) Ashuganj Fertilizer & Chemical:** Smaller loss than Shahjalal in 2019-20.
-   - **(ঘ) Chittagong Urea Fertilizer:** Also loss-making, but not keyed.
+   - **(ক) শাহজালাল ফার্টিলাইজার:** ২০১৯-২০ অর্থবছরে বড় লোকসান দিয়েছে; তবে ২০২০-২১-এর জন্য উত্তরপত্র একে বেছে নেয়নি।
+   - **(খ) আশুগঞ্জ ফার্টিলাইজার অ্যান্ড কেমিক্যাল:** ২০১৯-২০ অর্থবছরে শাহজালালের চেয়ে কম লোকসান।
+   - **(ঘ) চিটাগাং ইউরিয়া ফার্টিলাইজার:** এটিও লোকসানি, তবে উত্তরপত্রে নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - KPM: Chandraghona, Rangamati; founded **1953**; raw material bamboo.
-   - BCIC's largest loss so far: about **Tk 913 crore** in FY2023-24.
-   - Main cause of urea-factory losses: **gas shortage**.
+   - কেপিএম: চন্দ্রঘোনা, রাঙামাটি; প্রতিষ্ঠা **১৯৫৩**; কাঁচামাল বাঁশ।
+   - বিসিআইসির এ পর্যন্ত সর্বোচ্চ লোকসান: ২০২৩-২৪ অর্থবছরে প্রায় **৯১৩ কোটি টাকা**।
+   - ইউরিয়া কারখানার লোকসানের প্রধান কারণ: **গ্যাস–সংকট**।
 
    </blockquote>
    </details>
@@ -4880,28 +4880,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) February 5, 1966.** On 5 February 1966, at the opposition parties' national conference in **Lahore**, Sheikh Mujibur Rahman placed the historic Six-Point demand before the subject committee.
+   **সঠিক উত্তর: (b) ৫ ফেব্রুয়ারি ১৯৬৬।** ১৯৬৬ সালের ৫ ফেব্রুয়ারি **লাহোরে** বিরোধী দলগুলোর জাতীয় সম্মেলনে শেখ মুজিবুর রহমান বিষয় নির্ধারণী কমিটিতে ঐতিহাসিক ছয় দফা দাবি উত্থাপন করেন।
 
-   The *Six Points* asked for full autonomy for East Pakistan. Sheikh Mujib reached Lahore on 4 February. On 5 February he placed the six points before the subject committee and asked for them to be put on the next day's agenda. The committee refused, and West Pakistani leaders called him a separatist. On 6 February he boycotted the conference. Back home, the Awami League working committee accepted the programme on 21 February 1966. The six points later became the base of the demand for independence.
+   *ছয় দফায়* চাওয়া হয়েছিল পূর্ব পাকিস্তানের পূর্ণ স্বায়ত্তশাসন। শেখ মুজিব লাহোরে পৌঁছান ৪ ফেব্রুয়ারি। ৫ ফেব্রুয়ারি তিনি বিষয় নির্ধারণী কমিটিতে ছয় দফা উত্থাপন করেন এবং পরদিনের আলোচ্যসূচিতে তা রাখার অনুরোধ করেন। কমিটি রাজি হয়নি, আর পশ্চিম পাকিস্তানি নেতারা তাঁকে বিচ্ছিন্নতাবাদী বলে আখ্যা দেন। ৬ ফেব্রুয়ারি তিনি সম্মেলন বর্জন করেন। দেশে ফিরে আওয়ামী লীগের কার্যনির্বাহী কমিটি ১৯৬৬ সালের ২১ ফেব্রুয়ারি কর্মসূচিটি গ্রহণ করে। পরবর্তীকালে ছয় দফাই হয়ে ওঠে স্বাধীনতার দাবির ভিত্তি।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(a) February 4, 1966:** He only arrived in Lahore that day.
-   - **(c) February 6, 1966:** The main conference day, which he boycotted.
-   - **(d) February 7, 1966:** No key Six-Point event on this date.
+   - **(a) ৪ ফেব্রুয়ারি ১৯৬৬:** সেদিন তিনি কেবল লাহোরে পৌঁছান।
+   - **(c) ৬ ফেব্রুয়ারি ১৯৬৬:** সম্মেলনের মূল দিন, যা তিনি বর্জন করেন।
+   - **(d) ৭ ফেব্রুয়ারি ১৯৬৬:** এই তারিখে ছয় দফা সংক্রান্ত গুরুত্বপূর্ণ কোনো ঘটনা নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   The six points, in short:
+   ছয় দফা, সংক্ষেপে:
 
-   - A federal, parliamentary government elected by adult vote.
-   - The centre keeps only defence and foreign affairs.
-   - Two separate but convertible currencies, or rules to stop capital flight.
-   - Taxation power with the provinces.
-   - Separate foreign-exchange accounts for the two wings.
-   - A separate militia or paramilitary force for East Pakistan.
+   - প্রাপ্তবয়স্কদের ভোটে নির্বাচিত যুক্তরাষ্ট্রীয় ও সংসদীয় সরকার।
+   - কেন্দ্রের হাতে থাকবে কেবল প্রতিরক্ষা ও পররাষ্ট্র।
+   - দুটি পৃথক কিন্তু পরস্পর বিনিময়যোগ্য মুদ্রা, নয়তো মূলধন পাচার ঠেকানোর বিধান।
+   - করারোপের ক্ষমতা থাকবে প্রদেশের হাতে।
+   - দুই অংশের জন্য পৃথক বৈদেশিক মুদ্রার হিসাব।
+   - পূর্ব পাকিস্তানের জন্য পৃথক মিলিশিয়া বা আধাসামরিক বাহিনী।
 
-   Other facts: called the **Magna Carta of the Bengalis**; **7 June** is Six-Point Day (1966 strike).
+   অন্যান্য তথ্য: একে বলা হয় **বাঙালির ম্যাগনা কার্টা**; **৭ জুন** ছয় দফা দিবস (১৯৬৬ সালের হরতাল)।
 
    </blockquote>
    </details>
@@ -4918,26 +4918,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 20.10 km.** When the question was set (2021), Dhaka's first metro line, MRT Line-6, was planned to run 20.10 km from Uttara to Motijheel.
+   **সঠিক উত্তর: (b) ২০.১০ কিলোমিটার।** প্রশ্নটি যখন করা হয় (২০২১), তখন ঢাকার প্রথম মেট্রো লাইন এমআরটি লাইন-৬-এর পরিকল্পনা ছিল উত্তরা থেকে মতিঝিল পর্যন্ত ২০.১০ কিলোমিটার।
 
-   A *metro rail* is a fast electric train that runs on its own track, separate from road traffic. Dhaka's MRT Line-6 is fully *elevated*, which means it runs on a raised viaduct above the road. The project was approved in 2012 as a 20.10 km line from Uttara (north) to Motijheel (south). It is run by Dhaka Mass Transit Company Limited (DMTCL) and was mainly financed by JICA, Japan's development agency. Later, the line was extended about 1.16 km to Kamalapur, so the newer total is about 21.26 km. For this 2021 exam, the expected answer is the original 20.10 km.
+   *মেট্রোরেল* হলো দ্রুতগতির বৈদ্যুতিক ট্রেন, যা সড়কের যানবাহন থেকে আলাদা নিজস্ব পথে চলে। ঢাকার এমআরটি লাইন-৬ পুরোপুরি *উড়াল*, অর্থাৎ এটি চলে সড়কের উপরে নির্মিত ভায়াডাক্টের ওপর দিয়ে। প্রকল্পটি ২০১২ সালে অনুমোদিত হয় উত্তরা (উত্তর) থেকে মতিঝিল (দক্ষিণ) পর্যন্ত ২০.১০ কিলোমিটার লাইন হিসেবে। এটি পরিচালনা করে ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড (ডিএমটিসিএল), আর অর্থায়নের মূল উৎস জাপানের উন্নয়ন সংস্থা জাইকা। পরে লাইনটি কমলাপুর পর্যন্ত প্রায় ১.১৬ কিলোমিটার বাড়ানো হয়, ফলে নতুন মোট দৈর্ঘ্য প্রায় ২১.২৬ কিলোমিটার। ২০২১ সালের এই পরীক্ষার জন্য প্রত্যাশিত উত্তর মূল ২০.১০ কিলোমিটারই।
 
-   **Why the other options are wrong**
-   - (a) 19.10 km — 1 km short of the official figure.
-   - (c) 21.10 km — close to the later Kamalapur-extended length (21.26 km), not the Uttara–Motijheel length.
-   - (d) 20.50 km — not a figure used for this line.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১৯.১০ কিলোমিটার — সরকারি হিসাবের চেয়ে ১ কিলোমিটার কম।
+   - (c) ২১.১০ কিলোমিটার — পরবর্তীকালে কমলাপুর পর্যন্ত বর্ধিত দৈর্ঘ্যের (২১.২৬ কিলোমিটার) কাছাকাছি, উত্তরা–মতিঝিল দৈর্ঘ্য নয়।
+   - (d) ২০.৫০ কিলোমিটার — এই লাইনের জন্য এমন কোনো সংখ্যা ব্যবহৃত হয়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Value |
+   | বিষয় | তথ্য |
    |---|---|
-   | First metro line | MRT Line-6 |
-   | Route | Uttara North to Motijheel (extension to Kamalapur) |
-   | Length | 20.10 km (about 21.26 km with Kamalapur) |
-   | Type | Fully elevated |
-   | Main financier | JICA (Japan) |
-   | Operator | Dhaka Mass Transit Company Limited (DMTCL) |
-   | First section opened | Uttara–Agargaon, December 2022 |
+   | প্রথম মেট্রো লাইন | এমআরটি লাইন-৬ |
+   | রুট | উত্তরা উত্তর থেকে মতিঝিল (কমলাপুর পর্যন্ত সম্প্রসারণ) |
+   | দৈর্ঘ্য | ২০.১০ কিলোমিটার (কমলাপুরসহ প্রায় ২১.২৬ কিলোমিটার) |
+   | ধরন | পুরোপুরি উড়াল |
+   | প্রধান অর্থায়নকারী | জাইকা (জাপান) |
+   | পরিচালনাকারী | ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড (ডিএমটিসিএল) |
+   | প্রথম অংশ চালু | উত্তরা–আগারগাঁও, ডিসেম্বর ২০২২ |
 
    </blockquote>
    </details>
@@ -4954,22 +4954,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Falgun.** In the revised Bangla calendar of 2019, Falgun normally has 29 days and gets one extra day (30 days) in a leap year.
+   **সঠিক উত্তর: (d) ফাল্গুন।** ২০১৯ সালের সংশোধিত বাংলা পঞ্জিকায় ফাল্গুন মাস সাধারণত ২৯ দিনের, আর অধিবর্ষে এতে একটি দিন বেড়ে হয় ৩০ দিন।
 
-   The Bangla calendar was revised in October 2019 on the advice of a Bangla Academy committee. The goal was to make Bangla dates match Gregorian (English) dates every year, so that national days always fall on the same Bangla date. A *leap year* is a year with one extra day (366 days instead of 365). In the Gregorian calendar the extra day goes to February. Falgun runs from mid-February to mid-March, so the extra Bangla day is also added to Falgun. That keeps both calendars in step.
+   বাংলা একাডেমির একটি কমিটির পরামর্শে ২০১৯ সালের অক্টোবরে বাংলা পঞ্জিকা সংশোধন করা হয়। উদ্দেশ্য ছিল প্রতি বছর বাংলা তারিখের সঙ্গে গ্রেগরীয় (ইংরেজি) তারিখ মিলিয়ে রাখা, যাতে জাতীয় দিবসগুলো সব সময় একই বাংলা তারিখে পড়ে। *অধিবর্ষ* হলো সেই বছর, যাতে একটি বাড়তি দিন থাকে (৩৬৫-এর বদলে ৩৬৬ দিন)। গ্রেগরীয় পঞ্জিকায় বাড়তি দিনটি যোগ হয় ফেব্রুয়ারিতে। ফাল্গুন চলে ফেব্রুয়ারির মাঝামাঝি থেকে মার্চের মাঝামাঝি পর্যন্ত, তাই বাংলা পঞ্জিকার বাড়তি দিনটিও ফাল্গুনেই যোগ হয়। এতে দুই পঞ্জিকা একই তালে থাকে।
 
-   **Why the other options are wrong**
-   - (a) Boishakh — the first month; it always has 31 days.
-   - (b) Bhadro — always 31 days.
-   - (c) Ashwin — always 31 days; it is the last of the six 31-day months.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) বৈশাখ — প্রথম মাস; এটি সব সময় ৩১ দিনের।
+   - (b) ভাদ্র — সব সময় ৩১ দিনের।
+   - (c) আশ্বিন — সব সময় ৩১ দিনের; ৩১ দিনের ছয় মাসের মধ্যে এটিই শেষ।
 
-   **Remember for the exam**
-   - First six months (Boishakh to Ashwin): 31 days each.
-   - Kartik, Agrahayan, Poush, Magh and Chaitra: 30 days each.
-   - Falgun: 29 days, or 30 days in a leap year.
-   - Pohela Boishakh = 14 April; Pohela Falgun = 14 February (it was 13 February before the 2019 revision).
-   - After the revision: 21 February = 8 Falgun, 26 March = 12 Chaitra, 16 December = 1 Poush.
-   - The Bangla year (Bangabda) is traced to Mughal Emperor Akbar's reform of the harvest-tax calendar.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রথম ছয় মাস (বৈশাখ থেকে আশ্বিন): প্রতিটি ৩১ দিনের।
+   - কার্তিক, অগ্রহায়ণ, পৌষ, মাঘ ও চৈত্র: প্রতিটি ৩০ দিনের।
+   - ফাল্গুন: ২৯ দিন, অধিবর্ষে ৩০ দিন।
+   - পহেলা বৈশাখ = ১৪ এপ্রিল; পহেলা ফাল্গুন = ১৪ ফেব্রুয়ারি (২০১৯ সালের সংশোধনের আগে ছিল ১৩ ফেব্রুয়ারি)।
+   - সংশোধনের পর: ২১ ফেব্রুয়ারি = ৮ ফাল্গুন, ২৬ মার্চ = ১২ চৈত্র, ১৬ ডিসেম্বর = ১ পৌষ।
+   - বঙ্গাব্দের সূচনা ধরা হয় মুঘল সম্রাট আকবরের ফসলি কর–পঞ্জিকা সংস্কার থেকে।
 
    </blockquote>
    </details>
@@ -4986,25 +4986,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Shaesta Khan.** The Sat Gumbad (seven-domed) Mosque in Mohammadpur, Dhaka, is a Mughal mosque of about 1680, built during Shaista Khan's rule as Subahdar (governor) of Bengal.
+   **সঠিক উত্তর: (a) শায়েস্তা খান।** ঢাকার মোহাম্মদপুরের সাত গম্বুজ মসজিদ আনুমানিক ১৬৮০ সালের একটি মুঘল মসজিদ, যা নির্মিত হয় বাংলার সুবাহদার (গভর্নর) শায়েস্তা খানের শাসনামলে।
 
-   The mosque stands near the old bank of the Buriganga at Mohammadpur. It is called "seven-domed" because it has three domes on the roof and four smaller domes on its four corner towers. Its style places it in the later half of the 17th century. There is no inscription on the building, so the builder is not proven. The standard attribution, used in textbooks and exam keys, is Shaista Khan; some local accounts credit his son Umid Khan, who is not among the options.
+   মসজিদটি দাঁড়িয়ে আছে মোহাম্মদপুরে বুড়িগঙ্গার পুরোনো তীরের কাছে। একে ‘সাত গম্বুজ’ বলা হয়, কারণ ছাদে তিনটি গম্বুজ এবং চার কোণের চারটি বুরুজে চারটি ছোট গম্বুজ আছে। এর স্থাপত্যরীতি একে সপ্তদশ শতকের শেষার্ধে স্থাপন করে। ভবনটিতে কোনো শিলালিপি নেই, তাই নির্মাতার পরিচয় প্রমাণিত নয়। পাঠ্যবই ও পরীক্ষার উত্তরপত্রে প্রচলিত নামটি শায়েস্তা খান; কিছু স্থানীয় বিবরণে তাঁর পুত্র উমিদ খানের নাম আসে, যিনি অপশনে নেই।
 
-   **Why the other options are wrong**
-   - (b) Khan Jahan Ali — he built the *Shat Gombuj* (Sixty Dome) Mosque in Bagerhat, a different mosque. Do not mix up "Sat" (seven) and "Shat" (sixty).
-   - (c) Isa Khan — leader of the Baro Bhuiyans of Sonargaon, who resisted the Mughals; he built no mosque of this name.
-   - (d) Islam Khan — the Mughal Subahdar who made Dhaka the capital of Bengal in 1610 and named it Jahangirnagar.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (b) খান জাহান আলী — তিনি বাগেরহাটে *ষাট গম্বুজ* মসজিদ নির্মাণ করেছেন, যা ভিন্ন একটি মসজিদ। ‘সাত’ আর ‘ষাট’ গুলিয়ে ফেলা চলবে না।
+   - (c) ঈশা খাঁ — সোনারগাঁওয়ের বারো ভুঁইয়াদের নেতা, যিনি মুঘলদের প্রতিরোধ করেছিলেন; এই নামে কোনো মসজিদ তিনি নির্মাণ করেননি।
+   - (d) ইসলাম খান — মুঘল সুবাহদার, যিনি ১৬১০ সালে ঢাকাকে বাংলার রাজধানী করেন ও এর নাম রাখেন জাহাঙ্গীরনগর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Monument | Place | Linked name |
+   | স্থাপনা | স্থান | সংশ্লিষ্ট নাম |
    |---|---|---|
-   | Sat Gumbad (7-domed) Mosque | Mohammadpur, Dhaka | Shaista Khan (c. 1680) |
-   | Shat Gombuj (Sixty Dome) Mosque | Bagerhat | Khan Jahan Ali; UNESCO World Heritage Site |
-   | Choto Katra | Old Dhaka | Shaista Khan |
-   | Lalbagh Fort | Old Dhaka | Begun by Prince Muhammad Azam (1678), left unfinished under Shaista Khan |
+   | সাত গম্বুজ মসজিদ | মোহাম্মদপুর, ঢাকা | শায়েস্তা খান (আনু. ১৬৮০) |
+   | ষাট গম্বুজ মসজিদ | বাগেরহাট | খান জাহান আলী; ইউনেস্কো বিশ্বঐতিহ্য |
+   | ছোট কাটরা | পুরান ঢাকা | শায়েস্তা খান |
+   | লালবাগ কেল্লা | পুরান ঢাকা | শুরু করেন শাহজাদা মুহম্মদ আজম (১৬৭৮), শায়েস্তা খানের সময়ে অসমাপ্ত থেকে যায় |
 
-   - Shaista Khan's rule is remembered for cheap rice: 8 maunds for one taka.
+   - শায়েস্তা খানের শাসনামল মনে রাখা হয় সস্তা চালের জন্য: টাকায় ৮ মণ।
 
    </blockquote>
    </details>
@@ -5021,20 +5021,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1991.** Bangladesh moved decisively to a *free market economy* in 1991, when the newly elected government launched wide economic reforms.
+   **সঠিক উত্তর: (c) ১৯৯১।** ১৯৯১ সালে বাংলাদেশ নিশ্চিতভাবে *মুক্তবাজার অর্থনীতির* দিকে যায়, যখন নবনির্বাচিত সরকার ব্যাপক অর্থনৈতিক সংস্কার শুরু করে।
 
-   A *free market economy* is a system where prices, production and trade are decided mainly by private buyers and sellers, not by state control. After independence, Bangladesh's economy was largely state-run, with many industries and banks nationalised. Some reforms started in the 1980s under World Bank and IMF programmes, but they were slow. In 1991, under Finance Minister M. Saifur Rahman, the government cut import tariffs, removed import quotas, introduced VAT, and opened the economy to private and foreign investment. Exam guides therefore give 1991 as the year the free market economy began.
+   *মুক্তবাজার অর্থনীতি* হলো এমন ব্যবস্থা, যেখানে দাম, উৎপাদন ও বাণিজ্য মূলত ঠিক করে বেসরকারি ক্রেতা-বিক্রেতারা, রাষ্ট্রীয় নিয়ন্ত্রণ নয়। স্বাধীনতার পর বাংলাদেশের অর্থনীতি ছিল মূলত রাষ্ট্রনিয়ন্ত্রিত, বহু শিল্প ও ব্যাংক জাতীয়করণ করা হয়েছিল। আশির দশকে বিশ্বব্যাংক ও আইএমএফের কর্মসূচির অধীনে কিছু সংস্কার শুরু হলেও তা ছিল ধীরগতির। ১৯৯১ সালে অর্থমন্ত্রী এম সাইফুর রহমানের নেতৃত্বে সরকার আমদানি শুল্ক কমায়, আমদানি কোটা তুলে দেয়, ভ্যাট চালু করে এবং অর্থনীতিকে বেসরকারি ও বিদেশি বিনিয়োগের জন্য উন্মুক্ত করে। তাই পরীক্ষার গাইডে মুক্তবাজার অর্থনীতির সূচনা হিসেবে ১৯৯১ সালই উল্লেখ করা হয়।
 
-   **Why the other options are wrong**
-   - (a) 1989 and (b) 1990 — before the 1991 reform programme; 1990 is the year of the mass uprising that ended military rule.
-   - (d) 1992 — the reforms were already underway by then.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (a) ১৯৮৯ ও (b) ১৯৯০ — ১৯৯১ সালের সংস্কার কর্মসূচির আগের সময়; ১৯৯০ হলো সামরিক শাসনের অবসান ঘটানো গণঅভ্যুত্থানের বছর।
+   - (d) ১৯৯২ — তখন সংস্কার ইতিমধ্যেই চলমান।
 
-   **Remember for the exam**
-   - Free (open) market economy in Bangladesh: 1991.
-   - VAT (Value Added Tax) introduced: 1991.
-   - Finance Minister who led the 1991 reforms: M. Saifur Rahman.
-   - Main reform tools: lower tariffs, end of import quotas, privatisation of state firms, more room for private banks.
-   - Reforms were linked to IMF and World Bank *structural adjustment* lending (loans given on condition of policy changes).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলাদেশে মুক্ত (উন্মুক্ত) বাজার অর্থনীতি: ১৯৯১।
+   - ভ্যাট (মূল্য সংযোজন কর) চালু: ১৯৯১।
+   - ১৯৯১ সালের সংস্কারের নেতৃত্বদানকারী অর্থমন্ত্রী: এম সাইফুর রহমান।
+   - সংস্কারের প্রধান উপায়: শুল্ক হ্রাস, আমদানি কোটার অবসান, রাষ্ট্রায়ত্ত প্রতিষ্ঠানের বেসরকারিকরণ, বেসরকারি ব্যাংকের জন্য বেশি সুযোগ।
+   - সংস্কারগুলো যুক্ত ছিল আইএমএফ ও বিশ্বব্যাংকের *স্ট্রাকচারাল অ্যাডজাস্টমেন্ট* ঋণের সঙ্গে (নীতি পরিবর্তনের শর্তে দেওয়া ঋণ)।
 
    </blockquote>
    </details>
