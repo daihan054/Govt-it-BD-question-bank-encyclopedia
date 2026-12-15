@@ -13934,20 +13934,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Less.** Moist (humid) air is less dense than dry air at the same temperature and pressure.
+   **সঠিক উত্তর: (খ) কম।** একই তাপমাত্রা ও চাপে আর্দ্র (জলীয় বাষ্পযুক্ত) বাতাসের ঘনত্ব শুষ্ক বাতাসের চেয়ে কম।
 
-   This surprises many people, because humid air "feels heavy". The reason is simple. At a given temperature and pressure, the same volume of any gas holds about the same **number** of molecules (Avogadro's law). Dry air is mostly nitrogen (molar mass 28 g/mol) and oxygen (32 g/mol), with an average molar mass of about 29 g/mol. A water vapour molecule (H₂O) has a molar mass of only 18 g/mol. When air becomes humid, some heavy N₂ and O₂ molecules are replaced by lighter H₂O molecules. The number of molecules stays the same, but the total mass goes down, so the density goes down.
+   অনেকের কাছেই এটি বিস্ময়কর লাগে, কারণ আর্দ্র বাতাস “ভারী লাগে”। কিন্তু কারণটি সহজ। নির্দিষ্ট তাপমাত্রা ও চাপে যেকোনো গ্যাসের সমান আয়তনে প্রায় সমান **সংখ্যক** অণু থাকে (অ্যাভোগাড্রোর সূত্র)। শুষ্ক বাতাসে মূলত থাকে নাইট্রোজেন (মোলার ভর ২৮ গ্রাম/মোল) ও অক্সিজেন (৩২ গ্রাম/মোল), গড় মোলার ভর প্রায় ২৯ গ্রাম/মোল। অন্যদিকে জলীয় বাষ্পের অণুর (H₂O) মোলার ভর মাত্র ১৮ গ্রাম/মোল। বাতাস আর্দ্র হলে কিছু ভারী N₂ ও O₂ অণুর জায়গায় হালকা H₂O অণু চলে আসে। অণুর সংখ্যা একই থাকে, কিন্তু মোট ভর কমে যায়, তাই ঘনত্বও কমে।
 
-   **Why the other options are wrong:**
-   - (ক) More — the opposite is true, because water vapour is lighter than N₂ and O₂.
-   - (গ) Equal — adding water vapour does change the density.
-   - (ঘ) No relation — there is a clear relation: more humidity, lower density.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) বেশি — ঠিক উল্টোটাই সত্য, কারণ জলীয় বাষ্প N₂ ও O₂-এর চেয়ে হালকা।
+   - (গ) সমান — জলীয় বাষ্প যোগ হলে ঘনত্ব বদলায়ই।
+   - (ঘ) কোনো সম্পর্ক নেই — স্পষ্ট সম্পর্ক আছে: আর্দ্রতা বেশি মানে ঘনত্ব কম।
 
-   **Remember for the exam:**
-   - Humid air is lighter, so it rises; this helps form clouds and storms.
-   - Air pressure drops on a humid, rainy day — a barometer reading that falls suddenly warns of a storm.
-   - Humidity is measured with a **hygrometer**; air pressure with a **barometer**.
-   - Molar masses: H₂O = 18, N₂ = 28, O₂ = 32, average dry air ≈ 29 g/mol.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - আর্দ্র বাতাস হালকা, তাই উপরে ওঠে; এতে মেঘ ও ঝড় তৈরি হতে সাহায্য করে।
+   - আর্দ্র, বৃষ্টিভেজা দিনে বায়ুচাপ কমে যায় — ব্যারোমিটারের পাঠ হঠাৎ নামলে তা ঝড়ের পূর্বাভাস দেয়।
+   - আর্দ্রতা মাপা হয় **হাইগ্রোমিটার** দিয়ে; বায়ুচাপ **ব্যারোমিটার** দিয়ে।
+   - মোলার ভর: H₂O = ১৮, N₂ = ২৮, O₂ = ৩২, শুষ্ক বাতাসের গড় ≈ ২৯ গ্রাম/মোল।
 
    </blockquote>
    </details>
@@ -13965,24 +13965,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Solid.** The expected answer is solid, because in a solid the particles are held in fixed positions by strong attractive forces, so their energy is stored mainly as position-based (potential) energy rather than as motion.
+   **সঠিক উত্তর: (ঘ) কঠিন।** প্রত্যাশিত উত্তর কঠিন পদার্থ, কারণ কঠিন পদার্থে কণাগুলো শক্তিশালী আকর্ষণ বলে নির্দিষ্ট অবস্থানে আটকে থাকে, ফলে তাদের শক্তি গতির আকারে নয়, মূলত অবস্থানভিত্তিক (বিভব) শক্তি হিসেবেই সঞ্চিত থাকে।
 
-   *Potential energy* (stored energy) is energy a body has because of its position or arrangement. *Kinetic energy* is energy of motion. Inside any substance, particles have both:
-   - In a **solid**, particles are locked in place by strong attraction. They only vibrate, so their kinetic energy is lowest and the energy tied up in their mutual attraction is largest.
-   - In a **gas**, particles move freely and fast, the attraction is almost nil, and kinetic energy dominates.
+   *বিভব শক্তি* (সঞ্চিত শক্তি) হলো অবস্থান বা বিন্যাসের কারণে কোনো বস্তুর যে শক্তি থাকে। *গতিশক্তি* হলো গতির শক্তি। যেকোনো পদার্থের ভেতরে কণাগুলোর দুই ধরনের শক্তিই থাকে:
+   - **কঠিন** পদার্থে কণাগুলো শক্তিশালী আকর্ষণে নির্দিষ্ট স্থানে আবদ্ধ। এরা কেবল কাঁপে, তাই এদের গতিশক্তি সবচেয়ে কম আর পারস্পরিক আকর্ষণে আবদ্ধ শক্তি সবচেয়ে বেশি।
+   - **গ্যাসে** কণাগুলো মুক্তভাবে ও দ্রুত চলে, আকর্ষণ প্রায় নেই বললেই চলে, এবং গতিশক্তিই প্রাধান্য পায়।
 
-   The question is loosely worded: in fact every substance has some potential energy. Exam books use it to test the idea above — solid ↔ strong interparticle attraction (potential energy), gas ↔ fast motion (kinetic energy).
+   প্রশ্নটির ভাষা কিছুটা শিথিল: আসলে প্রতিটি পদার্থেরই কিছু না কিছু বিভব শক্তি থাকে। পরীক্ষার বইগুলো এটি দিয়ে উপরের ধারণাটিই যাচাই করে — কঠিন ↔ শক্তিশালী আন্তঃকণা আকর্ষণ (বিভব শক্তি), গ্যাস ↔ দ্রুত গতি (গতিশক্তি)।
 
-   **Why the other options are wrong:**
-   - (ক) Liquid — in between; particles have both kinds of energy, but attraction is weaker than in a solid.
-   - (খ) Gas — its particles have mostly kinetic energy.
-   - (গ) This option is a misprint and is not a state of matter.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) তরল — মাঝামাঝি; কণাগুলোর দুই ধরনের শক্তিই থাকে, তবে আকর্ষণ কঠিন পদার্থের চেয়ে দুর্বল।
+   - (খ) গ্যাস — এর কণাগুলোর শক্তি মূলত গতিশক্তি।
+   - (গ) এই অপশনটি ছাপার ভুল এবং পদার্থের কোনো অবস্থা নয়।
 
-   **Remember for the exam:**
-   - Kinetic energy of particles: **gas > liquid > solid**.
-   - Interparticle attraction: **solid > liquid > gas**.
-   - Gravitational potential energy of a body: $E_p = mgh$; kinetic energy: $E_k = \frac{1}{2}mv^2$.
-   - A stretched spring or a raised stone stores potential energy.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - কণার গতিশক্তি: **গ্যাস > তরল > কঠিন**।
+   - আন্তঃকণা আকর্ষণ: **কঠিন > তরল > গ্যাস**।
+   - বস্তুর অভিকর্ষজ বিভব শক্তি: $E_p = mgh$; গতিশক্তি: $E_k = \frac{1}{2}mv^2$।
+   - টানটান করা স্প্রিং বা উঁচুতে তোলা পাথরে বিভব শক্তি সঞ্চিত থাকে।
 
    </blockquote>
    </details>
@@ -14000,28 +14000,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) H₂O (water).** Pure water is a weak electrolyte because only a tiny fraction of its molecules break into ions.
+   **সঠিক উত্তর: (খ) H₂O (পানি)।** বিশুদ্ধ পানি দুর্বল তড়িৎবিশ্লেষ্য, কারণ এর অণুর খুব সামান্য অংশই আয়নে বিভক্ত হয়।
 
-   An *electrolyte* is a substance that conducts electricity when it is melted or dissolved in water, because it forms ions (charged particles) that can move. There are two kinds:
-   - A **strong electrolyte** breaks almost completely into ions.
-   - A **weak electrolyte** breaks into ions only slightly; most of it stays as whole molecules.
+   *তড়িৎবিশ্লেষ্য* হলো এমন পদার্থ, যা গলিত অবস্থায় বা পানিতে দ্রবীভূত হলে বিদ্যুৎ পরিবহন করে, কারণ তখন এটি চলাচলক্ষম আয়ন (আহিত কণা) তৈরি করে। এগুলো দুই ধরনের:
+   - **সবল তড়িৎবিশ্লেষ্য** প্রায় সম্পূর্ণভাবেই আয়নে বিভক্ত হয়।
+   - **দুর্বল তড়িৎবিশ্লেষ্য** আয়নে বিভক্ত হয় খুব সামান্য; বেশির ভাগই পূর্ণ অণু হিসেবেই থাকে।
 
-   Pure water ionises very little: H₂O ⇌ H⁺ + OH⁻. At 25 °C only about 1 in 550 million water molecules is split at any moment ([H⁺] = 10⁻⁷ mol/L). So pure water conducts electricity very poorly and is a weak electrolyte.
+   বিশুদ্ধ পানি অত্যন্ত কম আয়নিত হয়: H₂O ⇌ H⁺ + OH⁻। ২৫ °C তাপমাত্রায় যেকোনো মুহূর্তে প্রায় ৫৫ কোটি পানির অণুর মধ্যে মাত্র ১টি বিভক্ত থাকে ([H⁺] = ১০⁻⁷ মোল/লিটার)। তাই বিশুদ্ধ পানি অত্যন্ত দুর্বলভাবে বিদ্যুৎ পরিবহন করে এবং দুর্বল তড়িৎবিশ্লেষ্য।
 
-   **Why the other options are wrong:**
-   - (ক) NaCl — an ionic salt that splits completely into Na⁺ and Cl⁻ in water; strong electrolyte.
-   - (গ) CaSO₄ — dissolves only a little, but the part that dissolves splits fully into ions, so it is classed as a strong electrolyte.
-   - (ঘ) H₂SO₄ — a strong acid that ionises almost completely; strong electrolyte.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) NaCl — আয়নিক লবণ, পানিতে সম্পূর্ণভাবে Na⁺ ও Cl⁻-তে বিভক্ত হয়; সবল তড়িৎবিশ্লেষ্য।
+   - (গ) CaSO₄ — পানিতে খুব অল্পই দ্রবীভূত হয়, কিন্তু যতটুকু দ্রবীভূত হয় ততটুকু পুরোপুরি আয়নে বিভক্ত হয়, তাই একে সবল তড়িৎবিশ্লেষ্য ধরা হয়।
+   - (ঘ) H₂SO₄ — সবল অ্যাসিড, প্রায় সম্পূর্ণ আয়নিত হয়; সবল তড়িৎবিশ্লেষ্য।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Type | Examples |
+   | ধরন | উদাহরণ |
    |---|---|
-   | Strong electrolyte | NaCl, KCl, HCl, H₂SO₄, HNO₃, NaOH, KOH |
-   | Weak electrolyte | Water, acetic acid (CH₃COOH), NH₄OH, carbonic acid |
-   | Non-electrolyte | Sugar, glucose, urea, alcohol |
+   | সবল তড়িৎবিশ্লেষ্য | NaCl, KCl, HCl, H₂SO₄, HNO₃, NaOH, KOH |
+   | দুর্বল তড়িৎবিশ্লেষ্য | পানি, অ্যাসিটিক অ্যাসিড (CH₃COOH), NH₄OH, কার্বনিক অ্যাসিড |
+   | অতড়িৎবিশ্লেষ্য | চিনি, গ্লুকোজ, ইউরিয়া, অ্যালকোহল |
 
-   - Ionic product of water at 25 °C: $K_w = [H^+][OH^-] = 10^{-14}$, so pure water has pH 7.
+   - ২৫ °C-এ পানির আয়নিক গুণফল: $K_w = [H^+][OH^-] = 10^{-14}$, তাই বিশুদ্ধ পানির pH ৭।
 
    </blockquote>
    </details>
@@ -14039,32 +14039,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 91.67%.** 22-carat gold has 22 parts pure gold out of 24 parts, which is 91.67%.
+   **সঠিক উত্তর: (গ) ৯১.৬৭%।** ২২ ক্যারেট সোনায় ২৪ ভাগের মধ্যে ২২ ভাগই খাঁটি সোনা, অর্থাৎ ৯১.৬৭%।
 
-   The *carat* (also spelled karat) is the scale used to show how pure gold is. Pure gold is called **24 carat**. Pure gold is too soft for jewellery, so it is mixed with metals like copper, silver or zinc to make it harder.
+   *ক্যারেট* (ইংরেজিতে carat বা karat) হলো সোনার বিশুদ্ধতা প্রকাশের মাপকাঠি। খাঁটি সোনাকে বলা হয় **২৪ ক্যারেট**। খাঁটি সোনা গয়নার জন্য অতিরিক্ত নরম, তাই একে শক্ত করতে তামা, রুপা বা দস্তার মতো ধাতু মেশানো হয়।
 
-   Step 1: Purity = carat ÷ 24.
+   ধাপ ১: বিশুদ্ধতা = ক্যারেট ÷ ২৪।
 
-   Step 2: $\dfrac{22}{24} \times 100 = 91.67\%$
+   ধাপ ২: $\dfrac{22}{24} \times 100 = 91.67\%$
 
-   The other 8.33% is the added metal. Jewellers mark 22-carat gold as **916** (meaning 916 parts gold per 1,000).
+   বাকি ৮.৩৩% হলো মেশানো ধাতু। স্বর্ণকাররা ২২ ক্যারেট সোনায় **৯১৬** ছাপ দেন (অর্থাৎ প্রতি ১,০০০ ভাগে ৯১৬ ভাগ সোনা)।
 
-   **Why the other options are wrong:**
-   - (ক) 100% — that is 24-carat gold.
-   - (খ) 95.37% — does not match any standard carat (23 carat would be 95.83%).
-   - (ঘ) 75% — that is 18-carat gold (18/24).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ১০০% — এটি ২৪ ক্যারেট সোনা।
+   - (খ) ৯৫.৩৭% — কোনো প্রচলিত ক্যারেটের সঙ্গেই মেলে না (২৩ ক্যারেট হতো ৯৫.৮৩%)।
+   - (ঘ) ৭৫% — এটি ১৮ ক্যারেট সোনা (১৮/২৪)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Carat | Gold content | Hallmark |
+   | ক্যারেট | সোনার পরিমাণ | হলমার্ক |
    |---|---|---|
-   | 24 | 100% (99.9%) | 999 |
-   | 22 | 91.67% | 916 |
-   | 21 | 87.5% | 875 |
-   | 18 | 75% | 750 |
-   | 14 | 58.3% | 585 |
+   | ২৪ | ১০০% (৯৯.৯%) | ৯৯৯ |
+   | ২২ | ৯১.৬৭% | ৯১৬ |
+   | ২১ | ৮৭.৫% | ৮৭৫ |
+   | ১৮ | ৭৫% | ৭৫০ |
+   | ১৪ | ৫৮.৩% | ৫৮৫ |
 
-   - Note: "carat" is also a unit of mass for gemstones (1 carat = 200 mg) — a different meaning.
+   - লক্ষ করুন: “ক্যারেট” রত্নপাথরের ভরের এককও (১ ক্যারেট = ২০০ মিলিগ্রাম) — সেটি ভিন্ন অর্থ।
 
    </blockquote>
    </details>
@@ -14082,38 +14082,38 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) +6.** The oxidation number of sulfur in H₂SO₄ is +6.
+   **সঠিক উত্তর: (গ) +৬।** H₂SO₄-এ সালফারের জারণ সংখ্যা +৬।
 
-   The *oxidation number* (oxidation state) is the charge an atom would have if all its bonds were fully ionic. To find an unknown one, use these rules:
-   - Hydrogen is usually **+1**.
-   - Oxygen is usually **−2**.
-   - In a neutral molecule, all oxidation numbers add up to **0**.
+   *জারণ সংখ্যা* (জারণ অবস্থা) হলো কোনো পরমাণুর সব বন্ধন সম্পূর্ণ আয়নিক ধরে নিলে তার যে আধান হতো, তা-ই। অজানা জারণ সংখ্যা বের করতে এই নিয়মগুলো ব্যবহার করুন:
+   - হাইড্রোজেন সাধারণত **+১**।
+   - অক্সিজেন সাধারণত **−২**।
+   - নিরপেক্ষ অণুতে সব জারণ সংখ্যার যোগফল **০**।
 
-   Let the oxidation number of S be *x*.
+   ধরা যাক S-এর জারণ সংখ্যা *x*।
 
-   Step 1: $2(+1) + x + 4(-2) = 0$
+   ধাপ ১: $2(+1) + x + 4(-2) = 0$
 
-   Step 2: $2 + x - 8 = 0$
+   ধাপ ২: $2 + x - 8 = 0$
 
-   Step 3: $x = +6$
+   ধাপ ৩: $x = +6$
 
-   +6 is the highest oxidation state sulfur can have, which is why concentrated H₂SO₄ can act as an oxidising agent.
+   সালফারের সর্বোচ্চ জারণ অবস্থাই +৬, আর এ কারণেই গাঢ় H₂SO₄ জারক হিসেবে কাজ করতে পারে।
 
-   **Why the other options are wrong:**
-   - (ক) +2 — no common sulfur compound in this list has +2 here.
-   - (খ) +4 — this is sulfur's state in SO₂ and H₂SO₃ (sulfurous acid).
-   - (ঘ) 0 — this is sulfur as a free element (S₈).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) +২ — এই তালিকার প্রচলিত কোনো সালফার যৌগে এখানে +২ হয় না।
+   - (খ) +৪ — এটি SO₂ ও H₂SO₃ (সালফিউরাস অ্যাসিড)-এ সালফারের অবস্থা।
+   - (ঘ) ০ — এটি মুক্ত মৌল হিসেবে সালফারের (S₈) অবস্থা।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Compound | Oxidation state of S |
+   | যৌগ | S-এর জারণ অবস্থা |
    |---|---|
-   | H₂S | −2 |
-   | S₈ (element) | 0 |
-   | SO₂, H₂SO₃ | +4 |
-   | SO₃, H₂SO₄ | +6 |
+   | H₂S | −২ |
+   | S₈ (মৌল) | ০ |
+   | SO₂, H₂SO₃ | +৪ |
+   | SO₃, H₂SO₄ | +৬ |
 
-   - H₂SO₄ is called the *king of chemicals*; it is made by the **contact process**.
+   - H₂SO₄-কে বলা হয় *রসায়নের রাজা*; এটি তৈরি হয় **কন্টাক্ট প্রক্রিয়ায়**।
 
    </blockquote>
    </details>
@@ -14131,24 +14131,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Decibel.** The intensity level of sound (loudness level) is measured in decibels (dB).
+   **সঠিক উত্তর: (খ) ডেসিবেল।** শব্দের তীব্রতার মাত্রা (জোরের মাত্রা) মাপা হয় ডেসিবেল (dB) এককে।
 
-   Our ears can hear an enormous range of sound strengths — the loudest bearable sound is about a million million times more intense than the faintest. To handle such a wide range, scientists use a *logarithmic* scale called the **sound intensity level**:
+   আমাদের কান শব্দের বিশাল পরিসর শুনতে পারে — সহনীয় সবচেয়ে জোরালো শব্দের তীব্রতা ক্ষীণতম শব্দের প্রায় লক্ষ কোটি গুণ। এত বিস্তৃত পরিসর সামলাতে বিজ্ঞানীরা একটি *লগারিদমিক* স্কেল ব্যবহার করেন, যার নাম **শব্দের তীব্রতা মাত্রা**:
 
    $\beta = 10 \log_{10}\left(\dfrac{I}{I_0}\right)$ dB
 
-   Here *I* is the sound intensity (in W/m²) and $I_0 = 10^{-12}$ W/m² is the faintest sound a normal ear can hear (0 dB). Each 10 dB rise means the intensity has become 10 times larger. The *bel* is named after Alexander Graham Bell; a decibel is one-tenth of a bel.
+   এখানে *I* হলো শব্দের তীব্রতা (W/m² এককে) এবং $I_0 = 10^{-12}$ W/m² হলো স্বাভাবিক কান যে ক্ষীণতম শব্দ শুনতে পায় (০ dB)। প্রতি ১০ dB বৃদ্ধি মানে তীব্রতা ১০ গুণ বেড়েছে। *বেল* এককটির নামকরণ হয়েছে আলেকজান্ডার গ্রাহাম বেলের নামে; ডেসিবেল হলো বেলের দশ ভাগের এক ভাগ।
 
-   **Why the other options are wrong:**
-   - (ক) Hertz — unit of **frequency** (pitch), number of vibrations per second.
-   - (গ) Pascal — unit of **pressure** (N/m²).
-   - (ঘ) Tesla — unit of **magnetic flux density** (magnetic field strength).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) হার্টজ — **কম্পাঙ্কের** (তীক্ষ্ণতার) একক, প্রতি সেকেন্ডে কম্পনের সংখ্যা।
+   - (গ) প্যাসকেল — **চাপের** একক (N/m²)।
+   - (ঘ) টেসলা — **চৌম্বক ফ্লাক্স ঘনত্বের** (চৌম্বক ক্ষেত্রের প্রাবল্যের) একক।
 
-   **Remember for the exam:**
-   - Sound **intensity** itself is measured in W/m²; its **level** in dB.
-   - Normal talking is about 60 dB; long exposure above 85 dB damages hearing; about 120 dB causes pain.
-   - Sound cannot travel through a vacuum; it travels fastest in solids.
-   - Speed of sound in air is about 332 m/s at 0 °C (about 343 m/s at 20 °C).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - শব্দের **তীব্রতা** নিজে মাপা হয় W/m² এককে; তার **মাত্রা** মাপা হয় dB-তে।
+   - স্বাভাবিক কথাবার্তা প্রায় ৬০ dB; ৮৫ dB-এর ওপরে দীর্ঘক্ষণ থাকলে শ্রবণক্ষমতার ক্ষতি হয়; প্রায় ১২০ dB-এ যন্ত্রণা হয়।
+   - শূন্যস্থানে শব্দ চলতে পারে না; কঠিন মাধ্যমে শব্দের গতি সবচেয়ে বেশি।
+   - বাতাসে ০ °C-এ শব্দের গতি প্রায় ৩৩২ মি/সে (২০ °C-এ প্রায় ৩৪৩ মি/সে)।
 
    </blockquote>
    </details>
