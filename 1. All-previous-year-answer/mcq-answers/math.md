@@ -1437,28 +1437,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 22.** From $\log_4 x = 12$ we get $x = 4^{12} = 2^{24}$. Then $\log_2\frac{x}{4} = \log_2 2^{24} - \log_2 2^2 = 24 - 2 = 22$.
+   **সঠিক উত্তর: (খ) ২২।** $\log_4 x = 12$ থেকে পাই $x = 4^{12} = 2^{24}$। তখন $\log_2\frac{x}{4} = \log_2 2^{24} - \log_2 2^2 = 24 - 2 = 22$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: A logarithm is the power you need. $\log_4 x = 12$ means $x = 4^{12}$.
-   - Step 2: Change to base 2: $4^{12} = (2^2)^{12} = 2^{24}$.
-   - Step 3: $\log_2\frac{x}{4} = \log_2 x - \log_2 4 = 24 - 2 = 22$.
+   - ধাপ ১: লগারিদম মানে দরকারি ঘাত। $\log_4 x = 12$ মানে $x = 4^{12}$।
+   - ধাপ ২: ২ ভিত্তিতে বদলান: $4^{12} = (2^2)^{12} = 2^{24}$।
+   - ধাপ ৩: $\log_2\frac{x}{4} = \log_2 x - \log_2 4 = 24 - 2 = 22$।
 
-   **Other way (change of base):** $\log_2 x = \log_2 4 \times \log_4 x = 2 \times 12 = 24$. Then subtract $\log_2 4 = 2$.
+   **আরেক পথ (ভিত্তি পরিবর্তন):** $\log_2 x = \log_2 4 \times \log_4 x = 2 \times 12 = 24$। এরপর $\log_2 4 = 2$ বিয়োগ করুন।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 11: this is $12 - 1$; it forgets that $\log_2 x$ is double $\log_4 x$.
-   - (গ) 44: this doubles $22$ by mistake.
-   - (ঘ) 2: this is only $\log_2 4$.
+   - (ক) ১১: এটি $12 - 1$; এখানে ভুলে যাওয়া হয়েছে যে $\log_2 x$ হলো $\log_4 x$-এর দ্বিগুণ।
+   - (গ) ৪৪: এখানে ভুল করে ২২-কে দ্বিগুণ করা হয়েছে।
+   - (ঘ) ২: এটি কেবল $\log_2 4$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $\log_b(MN) = \log_b M + \log_b N$; $\log_b\frac{M}{N} = \log_b M - \log_b N$; $\log_b M^k = k\log_b M$.
-   - Change of base: $\log_b M = \frac{\log_a M}{\log_a b}$, so $\log_4 x = \frac{\log_2 x}{2}$.
-   - $\log_{b^k} M = \frac{1}{k}\log_b M$.
-   - $\log_b b = 1$, $\log_b 1 = 0$, $b^{\log_b M} = M$.
+   - $\log_b(MN) = \log_b M + \log_b N$; $\log_b\frac{M}{N} = \log_b M - \log_b N$; $\log_b M^k = k\log_b M$।
+   - ভিত্তি পরিবর্তন: $\log_b M = \frac{\log_a M}{\log_a b}$, তাই $\log_4 x = \frac{\log_2 x}{2}$।
+   - $\log_{b^k} M = \frac{1}{k}\log_b M$।
+   - $\log_b b = 1$, $\log_b 1 = 0$, $b^{\log_b M} = M$।
 
    </blockquote>
    </details>
@@ -1475,29 +1475,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) +4 (the full answer is $k = \pm 4$).** A matrix is *singular* when its determinant is 0. Here $2k^2 - 32 = 0$, so $k = \pm 4$.
+   **সঠিক উত্তর: (গ) +৪ (পূর্ণ উত্তর $k = \pm 4$)।** কোনো ম্যাট্রিক্স *সিঙ্গুলার* হয় যখন তার নির্ণায়ক ০ হয়। এখানে $2k^2 - 32 = 0$, তাই $k = \pm 4$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: For $\begin{bmatrix} a & b \\ c & d \end{bmatrix}$ the determinant is $ad - bc$.
-   - Step 2: $\det A = k \times 2k - 8 \times 4 = 2k^2 - 32$
-   - Step 3: Singular means $\det A = 0$: $2k^2 = 32 \Rightarrow k^2 = 16 \Rightarrow k = \pm 4$
+   - ধাপ ১: $\begin{bmatrix} a & b \\ c & d \end{bmatrix}$-এর নির্ণায়ক $ad - bc$।
+   - ধাপ ২: $\det A = k \times 2k - 8 \times 4 = 2k^2 - 32$
+   - ধাপ ৩: সিঙ্গুলার মানে $\det A = 0$: $2k^2 = 32 \Rightarrow k^2 = 16 \Rightarrow k = \pm 4$
 
-   Check $k = 4$: $\begin{bmatrix} 4 & 8 \\ 4 & 8 \end{bmatrix}$ has two equal rows, so its determinant is 0. Check $k = -4$: $(-4)(-8) - 32 = 0$. Both work.
+   $k = 4$ যাচাই: $\begin{bmatrix} 4 & 8 \\ 4 & 8 \end{bmatrix}$-এর দুটি সারি সমান, তাই নির্ণায়ক ০। $k = -4$ যাচাই: $(-4)(-8) - 32 = 0$। দুটিই চলে।
 
-   **Note on the options:** this question is printed badly. (খ) 4 and (গ) +4 are the same number, and the original paper (it also appears in the CBSE Class 12 sample paper) had "±4" as an option. The key here marks (গ); in the exam pick the "±4" option if it is shown.
+   **অপশন প্রসঙ্গে একটি কথা:** প্রশ্নটি ভুলভাবে ছাপা হয়েছে। (খ) ৪ আর (গ) +৪ একই সংখ্যা, আর মূল প্রশ্নপত্রে (এটি CBSE দ্বাদশ শ্রেণির নমুনা প্রশ্নেও আছে) অপশন ছিল “±4”। এখানকার উত্তরকুঞ্জি (গ) নির্দেশ করে; পরীক্ষায় “±4” অপশন থাকলে সেটিই বেছে নিন।
 
-   **Why the other options fall short**
+   **বাকি অপশনগুলো কেন যথেষ্ট নয়**
 
-   - (ক) −4: it works, but it is only half the answer.
-   - (ঘ) 0: $\det A = -32 \ne 0$, so the matrix is not singular.
+   - (ক) −৪: এটি সঠিক, তবে উত্তরের অর্ধেক মাত্র।
+   - (ঘ) ০: $\det A = -32 \ne 0$, তাই ম্যাট্রিক্সটি সিঙ্গুলার নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Singular matrix: $\det = 0$, has **no inverse**. Non-singular: $\det \ne 0$, inverse exists.
-   - $A^{-1} = \frac{1}{\det A}\begin{bmatrix} d & -b \\ -c & a \end{bmatrix}$ for a $2\times 2$ matrix.
-   - A matrix with two equal rows (or columns), or a full row of zeros, is always singular.
-   - $\det(AB) = \det A \cdot \det B$; $\det(kA) = k^n \det A$ for an $n\times n$ matrix.
+   - সিঙ্গুলার ম্যাট্রিক্স: $\det = 0$, এর **বিপরীত ম্যাট্রিক্স নেই**। নন-সিঙ্গুলার: $\det \ne 0$, বিপরীত ম্যাট্রিক্স আছে।
+   - $2\times 2$ ম্যাট্রিক্সের জন্য $A^{-1} = \frac{1}{\det A}\begin{bmatrix} d & -b \\ -c & a \end{bmatrix}$।
+   - যে ম্যাট্রিক্সের দুটি সারি (বা কলাম) সমান, কিংবা একটি পুরো সারি শূন্য, সেটি সবসময় সিঙ্গুলার।
+   - $\det(AB) = \det A \cdot \det B$; $n\times n$ ম্যাট্রিক্সের জন্য $\det(kA) = k^n \det A$।
 
    </blockquote>
    </details>
@@ -1514,28 +1514,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 5/12.** Let the fraction be $\frac{n}{d}$. The two conditions give $d = 3n - 3$ and $d = 4n - 8$, so $n = 5$ and $d = 12$.
+   **সঠিক উত্তর: (ক) ৫/১২।** ভগ্নাংশটি ধরুন $\frac{n}{d}$। দুটি শর্ত থেকে পাই $d = 3n - 3$ ও $d = 4n - 8$, তাই $n = 5$ ও $d = 12$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: "1 subtracted from the numerator gives $\frac{1}{3}$": $\frac{n-1}{d} = \frac{1}{3} \Rightarrow d = 3n - 3$
-   - Step 2: "8 added to the denominator gives $\frac{1}{4}$": $\frac{n}{d+8} = \frac{1}{4} \Rightarrow d + 8 = 4n \Rightarrow d = 4n - 8$
-   - Step 3: Set them equal: $3n - 3 = 4n - 8 \Rightarrow n = 5$
-   - Step 4: $d = 3(5) - 3 = 12$, so the fraction is $\frac{5}{12}$.
+   - ধাপ ১: “লব থেকে ১ বিয়োগ করলে $\frac{1}{3}$ হয়”: $\frac{n-1}{d} = \frac{1}{3} \Rightarrow d = 3n - 3$
+   - ধাপ ২: “হরের সঙ্গে ৮ যোগ করলে $\frac{1}{4}$ হয়”: $\frac{n}{d+8} = \frac{1}{4} \Rightarrow d + 8 = 4n \Rightarrow d = 4n - 8$
+   - ধাপ ৩: দুটিকে সমান ধরুন: $3n - 3 = 4n - 8 \Rightarrow n = 5$
+   - ধাপ ৪: $d = 3(5) - 3 = 12$, তাই ভগ্নাংশটি $\frac{5}{12}$।
 
-   Check: $\frac{5-1}{12} = \frac{4}{12} = \frac{1}{3}$ and $\frac{5}{12+8} = \frac{5}{20} = \frac{1}{4}$. Both correct.
+   যাচাই: $\frac{5-1}{12} = \frac{4}{12} = \frac{1}{3}$ এবং $\frac{5}{12+8} = \frac{5}{20} = \frac{1}{4}$। দুটিই ঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) 3/32: $\frac{2}{32} = \frac{1}{16}$, not $\frac{1}{3}$.
-   - (গ) 12/5: $\frac{11}{5}$, not $\frac{1}{3}$.
-   - (ঘ) 8: not a fraction of the required form, and $\frac{7}{1} \ne \frac{1}{3}$.
+   - (খ) ৩/৩২: $\frac{2}{32} = \frac{1}{16}$, $\frac{1}{3}$ নয়।
+   - (গ) ১২/৫: $\frac{11}{5}$ হয়, $\frac{1}{3}$ নয়।
+   - (ঘ) ৮: এটি চাওয়া ধরনের ভগ্নাংশই নয়, আর $\frac{7}{1} \ne \frac{1}{3}$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Turn each sentence into one equation, then solve the pair by substitution or elimination.
-   - Fastest MCQ method: test each option against **both** conditions; only one will pass.
-   - "Numerator" is the top number, "denominator" is the bottom number.
+   - প্রতিটি বাক্যকে একটি করে সমীকরণে রূপ দিন, তারপর প্রতিস্থাপন বা অপনয়ন পদ্ধতিতে জোড়াটি সমাধান করুন।
+   - বহুনির্বাচনিতে দ্রুততম উপায়: প্রতিটি অপশন **দুটি** শর্তেই বসিয়ে দেখুন; কেবল একটিই উতরাবে।
+   - “লব” হলো উপরের সংখ্যা, “হর” হলো নিচের সংখ্যা।
 
    </blockquote>
    </details>
@@ -1552,35 +1552,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) −10.** The scalar (dot) product multiplies matching components and adds them: $5(3) + 1(-4) + (-3)(7) = 15 - 4 - 21 = -10$.
+   **সঠিক উত্তর: (খ) −১০।** স্কেলার (ডট) গুণনে মিল-থাকা উপাংশগুলো গুণ করে যোগ করা হয়: $5(3) + 1(-4) + (-3)(7) = 15 - 4 - 21 = -10$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   For $\vec{a} = a_1\hat{i} + a_2\hat{j} + a_3\hat{k}$ and $\vec{b} = b_1\hat{i} + b_2\hat{j} + b_3\hat{k}$:
+   $\vec{a} = a_1\hat{i} + a_2\hat{j} + a_3\hat{k}$ ও $\vec{b} = b_1\hat{i} + b_2\hat{j} + b_3\hat{k}$-এর জন্য:
 
    $$\vec{a}\cdot\vec{b} = a_1b_1 + a_2b_2 + a_3b_3$$
 
-   This works because $\hat{i}\cdot\hat{i} = \hat{j}\cdot\hat{j} = \hat{k}\cdot\hat{k} = 1$ and the mixed products like $\hat{i}\cdot\hat{j}$ are 0 (the axes are at right angles).
+   এটি খাটে কারণ $\hat{i}\cdot\hat{i} = \hat{j}\cdot\hat{j} = \hat{k}\cdot\hat{k} = 1$, আর $\hat{i}\cdot\hat{j}$-এর মতো মিশ্র গুণফলগুলো ০ (অক্ষগুলো পরস্পর লম্ব)।
 
-   | Component | $\vec a$ | $\vec b$ | Product |
+   | উপাংশ | $\vec a$ | $\vec b$ | গুণফল |
    |---|---|---|---|
-   | $\hat i$ | 5 | 3 | 15 |
-   | $\hat j$ | 1 | −4 | −4 |
-   | $\hat k$ | −3 | 7 | −21 |
-   | **Sum** | | | **−10** |
+   | $\hat i$ | ৫ | ৩ | ১৫ |
+   | $\hat j$ | ১ | −৪ | −৪ |
+   | $\hat k$ | −৩ | ৭ | −২১ |
+   | **যোগফল** | | | **−১০** |
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 10: sign mistake.
-   - (গ) 15: only the $\hat{i}$ part.
-   - (ঘ) −15: arithmetic slip.
+   - (ক) ১০: চিহ্নের ভুল।
+   - (গ) ১৫: কেবল $\hat{i}$ অংশটুকু।
+   - (ঘ) −১৫: হিসাবের ভুল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - The dot product is a **number** (scalar); the cross product is a **vector**.
-   - $\vec{a}\cdot\vec{b} = |\vec a||\vec b|\cos\theta$. A negative result means the angle between them is obtuse (more than 90°).
-   - $\vec a\cdot\vec b = 0$ means the vectors are perpendicular.
-   - $\vec a\cdot\vec a = |\vec a|^2$.
+   - ডট গুণফল একটি **সংখ্যা** (স্কেলার); ক্রস গুণফল একটি **ভেক্টর**।
+   - $\vec{a}\cdot\vec{b} = |\vec a||\vec b|\cos\theta$। ফল ঋণাত্মক হলে বুঝতে হবে তাদের মধ্যবর্তী কোণ স্থূল (৯০°-এর বেশি)।
+   - $\vec a\cdot\vec b = 0$ মানে ভেক্টর দুটি পরস্পর লম্ব।
+   - $\vec a\cdot\vec a = |\vec a|^2$।
 
    </blockquote>
    </details>
@@ -1597,30 +1597,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) x = 2, y = 3.** It is the only option that satisfies the first equation $5x + 4y = 22$, and it also fits the second equation in its likely original form $3x + 3y = 15$.
+   **সঠিক উত্তর: (a) x = ২, y = ৩।** কেবল এই অপশনটিই প্রথম সমীকরণ $5x + 4y = 22$ মেটায়, আর দ্বিতীয় সমীকরণের সম্ভাব্য আসল রূপ $3x + 3y = 15$-এর সঙ্গেও এটি মেলে।
 
-   **Note on the printed question:** the second equation is printed as "3x+3y-21", which is not a proper equation. If you read it as $3x + 3y = 21$, the pair solves to $x = -6, y = 13$, which is not among the options. So the paper most likely had $3x + 3y = 15$ (that is, $x + y = 5$), and then (a) is exactly right.
+   **ছাপা প্রশ্ন নিয়ে একটি কথা:** দ্বিতীয় সমীকরণটি লেখা আছে “3x+3y-21”, যা ঠিক সমীকরণই নয়। একে $3x + 3y = 21$ ধরলে সমাধান দাঁড়ায় $x = -6, y = 13$, যা কোনো অপশনেই নেই। তাই প্রশ্নপত্রে সম্ভবত ছিল $3x + 3y = 15$ (অর্থাৎ $x + y = 5$), আর তখন (a) হুবহু সঠিক।
 
-   **Working (with $3x + 3y = 15$)**
+   **সমাধান ($3x + 3y = 15$ ধরে)**
 
-   - Step 1: Divide the second equation by 3: $x + y = 5$, so $y = 5 - x$.
-   - Step 2: Substitute into the first: $5x + 4(5 - x) = 22 \Rightarrow x + 20 = 22 \Rightarrow x = 2$
-   - Step 3: $y = 5 - 2 = 3$
+   - ধাপ ১: দ্বিতীয় সমীকরণকে ৩ দিয়ে ভাগ করুন: $x + y = 5$, তাই $y = 5 - x$।
+   - ধাপ ২: প্রথমটিতে বসান: $5x + 4(5 - x) = 22 \Rightarrow x + 20 = 22 \Rightarrow x = 2$
+   - ধাপ ৩: $y = 5 - 2 = 3$
 
-   **Checking every option in $5x + 4y = 22$**
+   **$5x + 4y = 22$-এ প্রতিটি অপশন যাচাই**
 
-   | Option | $5x + 4y$ | Fits? |
+   | অপশন | $5x + 4y$ | মেলে? |
    |---|---|---|
-   | (a) 2, 3 | 10 + 12 = 22 | yes |
-   | (b) 2, −4 | 10 − 16 = −6 | no |
-   | (c) 3, 7 | 15 + 28 = 43 | no |
-   | (d) 2, −3 | 10 − 12 = −2 | no |
+   | (a) ২, ৩ | ১০ + ১২ = ২২ | হ্যাঁ |
+   | (b) ২, −৪ | ১০ − ১৬ = −৬ | না |
+   | (c) ৩, ৭ | ১৫ + ২৮ = ৪৩ | না |
+   | (d) ২, −৩ | ১০ − ১২ = −২ | না |
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Substitution: make one variable the subject, put it into the other equation.
-   - Elimination: multiply the equations so one variable has the same coefficient, then add or subtract.
-   - In an MCQ, plugging options into the equations is often the fastest and safest method.
+   - প্রতিস্থাপন: একটি চলককে বিষয় বানিয়ে অন্য সমীকরণে বসান।
+   - অপনয়ন: সমীকরণ দুটিকে এমনভাবে গুণ করুন যাতে কোনো এক চলকের সহগ সমান হয়, তারপর যোগ বা বিয়োগ করুন।
+   - বহুনির্বাচনিতে অপশনগুলো সমীকরণে বসিয়ে দেখাই প্রায়ই দ্রুততম ও নিরাপদতম উপায়।
 
    </blockquote>
    </details>
@@ -1637,26 +1637,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 2.5.** Solving gives $x = 5.5$ and $y = -0.5$, so the average is $\frac{5.5 + (-0.5)}{2} = \frac{5}{2} = 2.5$.
+   **সঠিক উত্তর: (d) ২.৫।** সমাধান করলে পাই $x = 5.5$ ও $y = -0.5$, তাই গড় $\frac{5.5 + (-0.5)}{2} = \frac{5}{2} = 2.5$।
 
-   **Working (substitution)**
+   **সমাধান (প্রতিস্থাপন)**
 
-   - Step 1: From $x - y = 6$: $x = y + 6$
-   - Step 2: Put it into $3x + 5y = 14$: $3(y + 6) + 5y = 14 \Rightarrow 8y + 18 = 14 \Rightarrow y = -\frac{1}{2}$
-   - Step 3: $x = -\frac{1}{2} + 6 = \frac{11}{2} = 5.5$
-   - Step 4: Average $= \frac{x + y}{2} = \frac{5.5 - 0.5}{2} = 2.5$
+   - ধাপ ১: $x - y = 6$ থেকে: $x = y + 6$
+   - ধাপ ২: $3x + 5y = 14$-এ বসান: $3(y + 6) + 5y = 14 \Rightarrow 8y + 18 = 14 \Rightarrow y = -\frac{1}{2}$
+   - ধাপ ৩: $x = -\frac{1}{2} + 6 = \frac{11}{2} = 5.5$
+   - ধাপ ৪: গড় $= \frac{x + y}{2} = \frac{5.5 - 0.5}{2} = 2.5$
 
-   Check: $3(5.5) + 5(-0.5) = 16.5 - 2.5 = 14$ and $5.5 - (-0.5) = 6$. Both correct.
+   যাচাই: $3(5.5) + 5(-0.5) = 16.5 - 2.5 = 14$ এবং $5.5 - (-0.5) = 6$। দুটিই ঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 1, (b) 1.25 and (c) 2: none of them equals $\frac{x+y}{2} = \frac{5}{2}$. They come from sign slips while solving for $y$.
+   - (a) ১, (b) ১.২৫ ও (c) ২: কোনোটিই $\frac{x+y}{2} = \frac{5}{2}$-এর সমান নয়। $y$ বের করার সময় চিহ্নের ভুল থেকেই এগুলো আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Average of $x$ and $y$" means $\frac{x + y}{2}$, so you only need $x + y$.
-   - Shortcut: write $3x + 5y = 4(x + y) - (x - y)$. Then $14 = 4(x + y) - 6 \Rightarrow x + y = 5$, average $= 2.5$. No need to find $x$ and $y$ separately.
-   - Look for such combinations whenever a question asks for $x + y$, $x - y$ or an average instead of $x$ and $y$.
+   - “$x$ ও $y$-এর গড়” মানে $\frac{x + y}{2}$, তাই আপনার কেবল $x + y$ জানলেই চলে।
+   - শর্টকাট: লিখুন $3x + 5y = 4(x + y) - (x - y)$। তাহলে $14 = 4(x + y) - 6 \Rightarrow x + y = 5$, গড় $= 2.5$। আলাদা করে $x$ ও $y$ বের করার দরকারই নেই।
+   - প্রশ্নে $x$ ও $y$-এর বদলে $x + y$, $x - y$ বা গড় চাইলেই এমন সমন্বয় খুঁজুন।
 
    </blockquote>
    </details>
