@@ -8292,24 +8292,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Bangladesh.** Bangladesh became the chair of BIMSTEC on 4 April 2025, at the end of the 6th BIMSTEC Summit in Bangkok, and holds the chair for 2025–2027. So it was the chair at the time of this exam (October 2026).
+   **সঠিক উত্তর: (ঘ) বাংলাদেশ।** ২০২৫ সালের ৪ এপ্রিল ব্যাংককে অনুষ্ঠিত ষষ্ঠ বিমসটেক শীর্ষ সম্মেলনের শেষে বাংলাদেশ বিমসটেকের চেয়ার হয়, আর ২০২৫-২০২৭ মেয়াদে এই দায়িত্ব পালন করছে। তাই এই পরীক্ষার সময়ও (অক্টোবর ২০২৬) চেয়ার ছিল বাংলাদেশ।
 
-   BIMSTEC (Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation) is a regional group of seven countries around the Bay of Bengal. Its chair moves from one member to the next in **alphabetical order**. The outgoing chair hosts the summit and then hands over the chair. At the Bangkok summit, Thailand's Prime Minister Paetongtarn Shinawatra handed the chair to Bangladesh's Chief Adviser Professor Muhammad Yunus. The same summit adopted the *Bangkok Vision 2030*, BIMSTEC's first vision document.
+   বিমসটেক (বে অব বেঙ্গল ইনিশিয়েটিভ ফর মাল্টি-সেক্টরাল টেকনিক্যাল অ্যান্ড ইকোনমিক কোঅপারেশন) বঙ্গোপসাগরঘেঁষা সাতটি দেশের একটি আঞ্চলিক জোট। এর চেয়ার এক সদস্য থেকে আরেক সদস্যের কাছে যায় **বর্ণানুক্রমিক ক্রমে**। বিদায়ী চেয়ার শীর্ষ সম্মেলনের আয়োজন করে, তারপর চেয়ারের দায়িত্ব হস্তান্তর করে। ব্যাংকক সম্মেলনে থাইল্যান্ডের প্রধানমন্ত্রী পেতংতার্ন সিনাওয়াত্রা বাংলাদেশের প্রধান উপদেষ্টা অধ্যাপক মুহাম্মদ ইউনূসের কাছে চেয়ার হস্তান্তর করেন। এই সম্মেলনেই গৃহীত হয় *ব্যাংকক ভিশন ২০৩০*, বিমসটেকের প্রথম ভিশন দলিল।
 
-   **Why the other options are wrong:**
-   - (ক) Iceland — not even a member; it is in Europe, far from the Bay of Bengal.
-   - (খ) India and (গ) Nepal — both are members, but neither holds the chair now.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) আইসল্যান্ড — এটি সদস্যই নয়; দেশটি ইউরোপে, বঙ্গোপসাগর থেকে বহু দূরে।
+   - (খ) ভারত ও (গ) নেপাল — দুটিই সদস্য, কিন্তু এখন কারও হাতে চেয়ার নেই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Founded | 6 June 1997, Bangkok Declaration |
-   | Members (7) | Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand |
-   | Secretariat | Dhaka, Bangladesh |
-   | 6th Summit | 4 April 2025, Bangkok (host: Thailand) |
-   | Current chair | Bangladesh (2025–2027) |
-   | Chair rotation | Alphabetical order |
+   | প্রতিষ্ঠা | ৬ জুন ১৯৯৭, ব্যাংকক ঘোষণা |
+   | সদস্য (৭) | বাংলাদেশ, ভুটান, ভারত, মিয়ানমার, নেপাল, শ্রীলঙ্কা, থাইল্যান্ড |
+   | সচিবালয় | ঢাকা, বাংলাদেশ |
+   | ষষ্ঠ শীর্ষ সম্মেলন | ৪ এপ্রিল ২০২৫, ব্যাংকক (আয়োজক: থাইল্যান্ড) |
+   | বর্তমান চেয়ার | বাংলাদেশ (২০২৫-২০২৭) |
+   | চেয়ার পরিবর্তনের ক্রম | বর্ণানুক্রমিক |
 
    </blockquote>
    </details>
@@ -8326,23 +8326,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Women.** CEDAW is the UN treaty on the rights of women. Its full name is the *Convention on the Elimination of All Forms of Discrimination Against Women*.
+   **সঠিক উত্তর: (ঘ) নারী।** সিডও হলো নারী অধিকারবিষয়ক জাতিসংঘ সনদ। এর পূর্ণ নাম *কনভেনশন অন দি এলিমিনেশন অব অল ফর্মস অব ডিসক্রিমিনেশন অ্যাগেইনস্ট উইমেন* (নারীর প্রতি সব ধরনের বৈষম্য বিলোপ সনদ)।
 
-   A *convention* is a written agreement between countries that becomes binding law for the countries that accept it. CEDAW asks member countries to remove every kind of unfair treatment (discrimination) against women — in politics, education, work, health, marriage and family life. Because it lists so many rights in one place, it is often called the **"international bill of rights for women"**. A UN body called the **CEDAW Committee** checks how well each country follows it.
+   *কনভেনশন* হলো দেশগুলোর মধ্যে লিখিত চুক্তি, যা গ্রহণকারী দেশের জন্য বাধ্যতামূলক আইনে পরিণত হয়। সিডও সদস্য দেশগুলোকে নারীর প্রতি সব ধরনের অন্যায্য আচরণ (বৈষম্য) দূর করতে বলে— রাজনীতি, শিক্ষা, কর্মক্ষেত্র, স্বাস্থ্য, বিবাহ ও পারিবারিক জীবনে। এক জায়গায় এত অধিকারের তালিকা থাকায় একে প্রায়ই বলা হয় **“নারীর আন্তর্জাতিক অধিকার সনদ”**। **সিডও কমিটি** নামের একটি জাতিসংঘ সংস্থা প্রতিটি দেশ কতটা মেনে চলছে, তা পর্যবেক্ষণ করে।
 
-   **Why the other options are wrong:**
-   - (ক) Children — child rights are covered by a different treaty, the Convention on the Rights of the Child (CRC, 1989).
-   - (খ) Tribes and (গ) Indigenous people — CEDAW is not about them; indigenous rights are covered by separate UN documents.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) শিশু — শিশু অধিকার দেখে ভিন্ন একটি সনদ, শিশু অধিকার সনদ (সিআরসি, ১৯৮৯)।
+   - (খ) উপজাতি ও (গ) আদিবাসী — সিডও এদের নিয়ে নয়; আদিবাসী অধিকার দেখে জাতিসংঘের আলাদা দলিল।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Adopted by UN General Assembly | 18 December 1979 |
-   | Came into force | 3 September 1981 |
-   | Nickname | International bill of rights for women |
-   | Monitoring body | CEDAW Committee |
-   | Child-rights treaty | CRC, 1989 |
+   | জাতিসংঘ সাধারণ পরিষদে গৃহীত | ১৮ ডিসেম্বর ১৯৭৯ |
+   | কার্যকর | ৩ সেপ্টেম্বর ১৯৮১ |
+   | ডাকনাম | নারীর আন্তর্জাতিক অধিকার সনদ |
+   | পর্যবেক্ষণকারী সংস্থা | সিডও কমিটি |
+   | শিশু অধিকারবিষয়ক সনদ | সিআরসি, ১৯৮৯ |
 
    </blockquote>
    </details>
@@ -8359,23 +8359,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Nauru.** Among the four options, Nauru (about 21 km²) is the smallest UN member by area. The single smallest UN member overall is **Monaco** (about 2 km²), but Monaco is not in the options.
+   **সঠিক উত্তর: (ঘ) নাউরু।** চারটি অপশনের মধ্যে আয়তনে জাতিসংঘের ক্ষুদ্রতম সদস্য নাউরু (প্রায় ২১ বর্গকিলোমিটার)। সব মিলিয়ে জাতিসংঘের একক ক্ষুদ্রতম সদস্য **মোনাকো** (প্রায় ২ বর্গকিলোমিটার), তবে মোনাকো অপশনে নেই।
 
-   Area means the land size of a country. The very smallest countries of the world are tiny islands or city-states. A *city-state* is a country made of just one city. Vatican City is the smallest country in the world (about 0.44 km²), but it is **not a full UN member** — it is only a *permanent observer*, which means it can attend and speak but cannot vote. So among real UN members the order is Monaco, then Nauru, then Tuvalu.
+   আয়তন মানে একটি দেশের স্থলভাগের পরিমাণ। বিশ্বের একেবারে ক্ষুদ্রতম দেশগুলো হয় ছোট দ্বীপ, নয়তো নগররাষ্ট্র। *নগররাষ্ট্র* হলো এমন দেশ, যা কেবল একটি শহর নিয়েই গঠিত। ভ্যাটিকান সিটি বিশ্বের ক্ষুদ্রতম দেশ (প্রায় ০.৪৪ বর্গকিলোমিটার), কিন্তু এটি **জাতিসংঘের পূর্ণ সদস্য নয়**— এটি কেবল একজন *স্থায়ী পর্যবেক্ষক*, অর্থাৎ এটি উপস্থিত থেকে বক্তব্য দিতে পারে, কিন্তু ভোট দিতে পারে না। তাই প্রকৃত জাতিসংঘ সদস্যদের মধ্যে ক্রমটি হলো মোনাকো, এরপর নাউরু, তারপর টুভালু।
 
-   **Why the other options are wrong:**
-   - (ক) Tuvalu — about 26 km², a little larger than Nauru.
-   - (খ) Haiti — a mid-sized Caribbean country, far larger.
-   - (গ) Vatican City — smallest country in the world, but not a UN member state.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) টুভালু — প্রায় ২৬ বর্গকিলোমিটার, নাউরুর চেয়ে কিছুটা বড়।
+   - (খ) হাইতি — ক্যারিবীয় অঞ্চলের মাঝারি আকারের একটি দেশ, অনেক বড়।
+   - (গ) ভ্যাটিকান সিটি — বিশ্বের ক্ষুদ্রতম দেশ, কিন্তু জাতিসংঘের সদস্যরাষ্ট্র নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rank (UN members by area) | Country | Area | Joined UN |
+   | ক্রম (আয়তনে জাতিসংঘ সদস্য) | দেশ | আয়তন | জাতিসংঘে যোগদান |
    |---|---|---|---|
-   | 1 | Monaco | ~2 km² | 1993 |
-   | 2 | Nauru | ~21 km² | 1999 |
-   | 3 | Tuvalu | ~26 km² | 2000 |
-   | Not a member (observer) | Vatican City | ~0.44 km² | — |
+   | ১ | মোনাকো | ~২ বর্গকিমি | ১৯৯৩ |
+   | ২ | নাউরু | ~২১ বর্গকিমি | ১৯৯৯ |
+   | ৩ | টুভালু | ~২৬ বর্গকিমি | ২০০০ |
+   | সদস্য নয় (পর্যবেক্ষক) | ভ্যাটিকান সিটি | ~০.৪৪ বর্গকিমি | — |
 
    </blockquote>
    </details>
@@ -8392,20 +8392,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) An unacceptable person.** *Persona non grata* is a Latin phrase that literally means "a person not welcome".
+   **সঠিক উত্তর: (গ) অগ্রহণযোগ্য ব্যক্তি।** *পারসোনা নন গ্রাটা* একটি ল্যাটিন শব্দবন্ধ, যার আক্ষরিক অর্থ “অনাকাঙ্ক্ষিত ব্যক্তি”।
 
-   In diplomacy, a country can declare a foreign diplomat persona non grata. This means the host country no longer accepts that person. The diplomat's home country must then call the person back, or the host country may stop treating them as a diplomat. The rule comes from **Article 9 of the Vienna Convention on Diplomatic Relations (1961)**. The host country can do this **at any time** and **does not have to give a reason**. It is a strong signal of protest, often used in spying cases or diplomatic quarrels.
+   কূটনীতিতে কোনো দেশ কোনো বিদেশি কূটনীতিককে পারসোনা নন গ্রাটা ঘোষণা করতে পারে। এর মানে, আয়োজক দেশ আর ওই ব্যক্তিকে গ্রহণ করছে না। তখন কূটনীতিকের নিজ দেশকে তাঁকে ফিরিয়ে নিতে হয়, নইলে আয়োজক দেশ তাঁকে আর কূটনীতিক হিসেবে গণ্য করা বন্ধ করে দিতে পারে। নিয়মটি এসেছে **কূটনৈতিক সম্পর্কবিষয়ক ভিয়েনা কনভেনশন (১৯৬১)-এর ৯ অনুচ্ছেদ** থেকে। আয়োজক দেশ **যেকোনো সময়** এটি করতে পারে এবং **কোনো কারণ দেখাতে বাধ্য নয়**। এটি প্রতিবাদের জোরালো সংকেত, প্রায়ই গুপ্তচরবৃত্তির ঘটনা বা কূটনৈতিক বিরোধে ব্যবহৃত হয়।
 
-   **Why the other options are wrong:**
-   - (ক) Respected person — the opposite meaning.
-   - (খ) Person without ambassador rank — not what the phrase means.
-   - (ঘ) Minister-level person — not what the phrase means.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) সম্মানিত ব্যক্তি — ঠিক উল্টো অর্থ।
+   - (খ) রাষ্ট্রদূত পদমর্যাদাবিহীন ব্যক্তি — শব্দবন্ধটির অর্থ এটি নয়।
+   - (ঘ) মন্ত্রী পর্যায়ের ব্যক্তি — শব্দবন্ধটির অর্থ এটিও নয়।
 
-   **Remember for the exam:**
-   - *Persona non grata* = unwelcome person (plural: *personae non gratae*).
-   - *Persona grata* = an acceptable, welcome person.
-   - Legal basis: Article 9, Vienna Convention on Diplomatic Relations, 1961.
-   - No reason has to be given by the host state.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - *পারসোনা নন গ্রাটা* = অনাকাঙ্ক্ষিত ব্যক্তি (বহুবচন: *পারসোনি নন গ্রাটি*)।
+   - *পারসোনা গ্রাটা* = গ্রহণযোগ্য, স্বাগত ব্যক্তি।
+   - আইনি ভিত্তি: কূটনৈতিক সম্পর্কবিষয়ক ভিয়েনা কনভেনশন, ১৯৬১-এর ৯ অনুচ্ছেদ।
+   - আয়োজক রাষ্ট্রকে কোনো কারণ দেখাতে হয় না।
 
    </blockquote>
    </details>
@@ -8422,24 +8422,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Climate change.** The Kyoto Protocol is an international treaty that made rich, industrialised countries cut their greenhouse gas emissions to fight climate change.
+   **সঠিক উত্তর: (ক) জলবায়ু পরিবর্তন।** কিয়োটো প্রটোকল এমন একটি আন্তর্জাতিক চুক্তি, যা জলবায়ু পরিবর্তন মোকাবিলায় ধনী, শিল্পোন্নত দেশগুলোকে গ্রিনহাউস গ্যাস নিঃসরণ কমাতে বাধ্য করে।
 
-   *Greenhouse gases* (such as carbon dioxide and methane) trap heat in the air and warm the Earth. The Kyoto Protocol was adopted in **Kyoto, Japan, on 11 December 1997** and came into force on **16 February 2005**. It is an add-on to the 1992 **UNFCCC** (United Nations Framework Convention on Climate Change), the main UN climate treaty. Its first commitment period (the years in which countries had to meet targets) was 2008–2012. The **Doha Amendment** (2012) added a second period up to 2020. It was later followed by the **Paris Agreement** (2015).
+   *গ্রিনহাউস গ্যাস* (যেমন কার্বন ডাই-অক্সাইড ও মিথেন) বাতাসে তাপ আটকে রেখে পৃথিবীকে উষ্ণ করে। কিয়োটো প্রটোকল গৃহীত হয় **১৯৯৭ সালের ১১ ডিসেম্বর জাপানের কিয়োটোতে**, আর কার্যকর হয় **২০০৫ সালের ১৬ ফেব্রুয়ারি**। এটি ১৯৯২ সালের **ইউএনএফসিসিসি** (জাতিসংঘ জলবায়ু পরিবর্তন কাঠামো সনদ), অর্থাৎ জলবায়ুবিষয়ক মূল জাতিসংঘ চুক্তির একটি সংযোজন। এর প্রথম প্রতিশ্রুতি মেয়াদ (যে বছরগুলোতে দেশগুলোকে লক্ষ্যমাত্রা পূরণ করতে হতো) ছিল ২০০৮-২০১২। **দোহা সংশোধনী** (২০১২) ২০২০ সাল পর্যন্ত দ্বিতীয় একটি মেয়াদ যোগ করে। পরে এর উত্তরসূরি হয় **প্যারিস চুক্তি** (২০১৫)।
 
-   **Why the other options are wrong:**
-   - (খ) Nuclear weapons — handled by treaties such as the NPT, not Kyoto.
-   - (গ) Stopping desertification — that is the UN Convention to Combat Desertification (UNCCD).
-   - (ঘ) Sharing water of international rivers — not the subject of Kyoto.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) পারমাণবিক অস্ত্র — এটি দেখে এনপিটির মতো চুক্তি, কিয়োটো নয়।
+   - (গ) মরুকরণ রোধ — এটি জাতিসংঘ মরুকরণ প্রতিরোধ সনদ (ইউএনসিসিডি)-এর বিষয়।
+   - (ঘ) আন্তর্জাতিক নদীর পানিবণ্টন — কিয়োটোর বিষয় নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Agreement | Year | Topic |
+   | চুক্তি | সাল | বিষয় |
    |---|---|---|
-   | UNFCCC | 1992 | Parent climate treaty |
-   | Kyoto Protocol | 1997 (in force 2005) | Binding emission cuts for rich countries |
-   | Doha Amendment | 2012 | Second period to 2020 |
-   | Paris Agreement | 2015 | Climate change, all countries |
-   | Montreal Protocol | 1987 | Ozone layer |
+   | ইউএনএফসিসিসি | ১৯৯২ | জলবায়ুবিষয়ক মূল চুক্তি |
+   | কিয়োটো প্রটোকল | ১৯৯৭ (কার্যকর ২০০৫) | ধনী দেশগুলোর জন্য বাধ্যতামূলক নিঃসরণ হ্রাস |
+   | দোহা সংশোধনী | ২০১২ | ২০২০ পর্যন্ত দ্বিতীয় মেয়াদ |
+   | প্যারিস চুক্তি | ২০১৫ | জলবায়ু পরিবর্তন, সব দেশের জন্য |
+   | মন্ট্রিল প্রটোকল | ১৯৮৭ | ওজোন স্তর |
 
    </blockquote>
    </details>
@@ -8456,26 +8456,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Germany.** In Germany the head of government is called the **Chancellor** (German: *Bundeskanzler*).
+   **সঠিক উত্তর: (ঘ) জার্মানি।** জার্মানিতে সরকারপ্রধানকে বলা হয় **চ্যান্সেলর** (জার্মান ভাষায়: *বুন্ডেসকানৎসলার*)।
 
-   Many countries have two top posts. The *head of state* is the symbolic leader of the country, and the *head of government* runs the government day to day. In Germany the head of state is the **Federal President**, while real executive power lies with the **Chancellor**, who is elected by the parliament (the Bundestag). At the time of this exam (October 2026) the Chancellor was **Friedrich Merz**, who took office on 6 May 2025 after Olaf Scholz. Austria also uses the title Chancellor for its head of government.
+   অনেক দেশেই দুটি শীর্ষ পদ থাকে। *রাষ্ট্রপ্রধান* হলেন দেশের প্রতীকী নেতা, আর *সরকারপ্রধান* দৈনন্দিন সরকার পরিচালনা করেন। জার্মানিতে রাষ্ট্রপ্রধান হলেন **ফেডারেল প্রেসিডেন্ট**, আর প্রকৃত নির্বাহী ক্ষমতা থাকে **চ্যান্সেলরের** হাতে, যাঁকে নির্বাচিত করে পার্লামেন্ট (বুন্ডেসটাগ)। এই পরীক্ষার সময় (অক্টোবর ২০২৬) চ্যান্সেলর ছিলেন **ফ্রিডরিখ ম্যার্ৎস**, যিনি ওলাফ শলৎসের পর ২০২৫ সালের ৬ মে দায়িত্ব নেন। অস্ট্রিয়াও তাদের সরকারপ্রধানের জন্য চ্যান্সেলর পদবিই ব্যবহার করে।
 
-   **Why the other options are wrong:**
-   - (ক) Canada — head of government is the Prime Minister.
-   - (খ) France — the President is the most powerful post; the head of government is the Prime Minister.
-   - (গ) Poland — head of government is the Prime Minister.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) কানাডা — সরকারপ্রধান প্রধানমন্ত্রী।
+   - (খ) ফ্রান্স — সবচেয়ে ক্ষমতাধর পদ প্রেসিডেন্ট; সরকারপ্রধান প্রধানমন্ত্রী।
+   - (গ) পোল্যান্ড — সরকারপ্রধান প্রধানমন্ত্রী।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Country | Head of government title |
+   | দেশ | সরকারপ্রধানের পদবি |
    |---|---|
-   | Germany | Chancellor |
-   | Austria | Chancellor |
-   | United Kingdom | Prime Minister |
-   | USA | President (also head of state) |
-   | France | Prime Minister (President is head of state) |
+   | জার্মানি | চ্যান্সেলর |
+   | অস্ট্রিয়া | চ্যান্সেলর |
+   | যুক্তরাজ্য | প্রধানমন্ত্রী |
+   | যুক্তরাষ্ট্র | প্রেসিডেন্ট (রাষ্ট্রপ্রধানও তিনিই) |
+   | ফ্রান্স | প্রধানমন্ত্রী (প্রেসিডেন্ট রাষ্ট্রপ্রধান) |
 
-   - Germany's Chancellor: Friedrich Merz (since 6 May 2025); before him Olaf Scholz (2021–2025).
+   - জার্মানির চ্যান্সেলর: ফ্রিডরিখ ম্যার্ৎস (৬ মে ২০২৫ থেকে); তাঁর আগে ওলাফ শলৎস (২০২১-২০২৫)।
 
    </blockquote>
    </details>
