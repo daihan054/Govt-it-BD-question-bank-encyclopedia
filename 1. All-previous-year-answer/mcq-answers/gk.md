@@ -10031,24 +10031,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Manila.** The Asian Development Bank (ADB) has its headquarters in Metro Manila, the Philippines (6 ADB Avenue, Mandaluyong City).
+   **সঠিক উত্তর: (গ) ম্যানিলা।** এশীয় উন্নয়ন ব্যাংকের (এডিবি) সদর দপ্তর ফিলিপাইনের মেট্রো ম্যানিলায় (৬ এডিবি অ্যাভিনিউ, মান্দালুয়ং সিটি)।
 
-   ADB is a *regional development bank*: a bank owned by many governments that lends money and gives grants and technical help to poorer countries in a region, here Asia and the Pacific. It funds roads, power plants, water supply, schools and similar projects. ADB was founded on **19 December 1966**. Its members include countries from inside the region and rich donor countries from outside it. Japan and the United States are its largest shareholders, and its president has always been Japanese. Bangladesh is a member and one of its big borrowers.
+   এডিবি একটি *আঞ্চলিক উন্নয়ন ব্যাংক*: অনেক সরকারের যৌথ মালিকানার ব্যাংক, যা কোনো অঞ্চলের— এখানে এশিয়া ও প্রশান্ত মহাসাগরীয় অঞ্চলের— দরিদ্রতর দেশগুলোকে ঋণ, অনুদান ও কারিগরি সহায়তা দেয়। এটি সড়ক, বিদ্যুৎকেন্দ্র, পানি সরবরাহ, বিদ্যালয়সহ নানা প্রকল্পে অর্থায়ন করে। এডিবি প্রতিষ্ঠিত হয় **১৯৬৬ সালের ১৯ ডিসেম্বর**। এর সদস্যদের মধ্যে আছে অঞ্চলের ভেতরের দেশ এবং অঞ্চলের বাইরের ধনী দাতা দেশও। জাপান ও যুক্তরাষ্ট্র এর বৃহত্তম শেয়ারহোল্ডার, আর এর প্রেসিডেন্ট সবসময়ই জাপানি হয়েছেন। বাংলাদেশ এর সদস্য এবং বড় ঋণগ্রহীতাদের একটি।
 
-   **Why the other options are wrong:**
-   - (ক) Hong Kong — not the home of ADB.
-   - (খ) Singapore — hosts the APEC Secretariat, not ADB.
-   - (ঘ) Bangkok — hosts UN ESCAP (Economic and Social Commission for Asia and the Pacific), not ADB.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) হংকং — এডিবির ঠিকানা নয়।
+   - (খ) সিঙ্গাপুর — এখানে আছে এপেক সচিবালয়, এডিবি নয়।
+   - (ঘ) ব্যাংকক — এখানে আছে জাতিসংঘের এসকাপ (এশিয়া ও প্রশান্ত মহাসাগরীয় অর্থনৈতিক ও সামাজিক কমিশন), এডিবি নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Bank | Headquarters |
+   | ব্যাংক | সদর দপ্তর |
    |---|---|
-   | Asian Development Bank (ADB) | Manila, Philippines |
-   | Asian Infrastructure Investment Bank (AIIB) | Beijing, China |
-   | Islamic Development Bank (IsDB) | Jeddah, Saudi Arabia |
-   | World Bank and IMF | Washington, D.C., USA |
-   | New Development Bank (BRICS bank) | Shanghai, China |
+   | এশীয় উন্নয়ন ব্যাংক (এডিবি) | ম্যানিলা, ফিলিপাইন |
+   | এশীয় অবকাঠামো বিনিয়োগ ব্যাংক (এআইআইবি) | বেইজিং, চীন |
+   | ইসলামী উন্নয়ন ব্যাংক (আইএসডিবি) | জেদ্দা, সৌদি আরব |
+   | বিশ্বব্যাংক ও আইএমএফ | ওয়াশিংটন, ডি.সি., যুক্তরাষ্ট্র |
+   | নিউ ডেভেলপমেন্ট ব্যাংক (ব্রিকস ব্যাংক) | সাংহাই, চীন |
 
    </blockquote>
    </details>
@@ -10066,19 +10066,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Indonesia.** Indonesia has the largest number of Muslims of any country in the world — more than 200 million people, about 13% of all Muslims on Earth.
+   **সঠিক উত্তর: (খ) ইন্দোনেশিয়া।** বিশ্বের যেকোনো দেশের তুলনায় ইন্দোনেশিয়ায় মুসলিমের সংখ্যা সবচেয়ে বেশি— ২০ কোটিরও বেশি মানুষ, পৃথিবীর মোট মুসলিমের প্রায় ১৩%।
 
-   The question asks about the *number* of Muslims (population), not the *percentage* of Muslims. Indonesia is the fourth most populous country in the world, and almost 87% of its people are Muslim, so its Muslim population is bigger than that of any other country. Pew Research Center has ranked Indonesia first in every one of its global estimates (for example about 209 million Muslims in its 2015 figures).
+   প্রশ্নটি মুসলিমের *সংখ্যা* (জনসংখ্যা) নিয়ে, মুসলিমের *শতকরা হার* নিয়ে নয়। ইন্দোনেশিয়া জনসংখ্যায় বিশ্বের চতুর্থ বৃহত্তম দেশ, আর এর প্রায় ৮৭% মানুষ মুসলিম; ফলে এর মুসলিম জনসংখ্যা অন্য যেকোনো দেশের চেয়ে বেশি। পিউ রিসার্চ সেন্টারের প্রতিটি বৈশ্বিক হিসাবেই ইন্দোনেশিয়া প্রথম (যেমন তাদের ২০১৫ সালের হিসাবে প্রায় ২০.৯ কোটি মুসলিম)।
 
-   **Why the other options are wrong:**
-   - (ক) Bangladesh — about 91% of its people are Muslim, but its total population is smaller than Indonesia's, Pakistan's or India's, so it is not first.
-   - (গ) Malaysia — a Muslim-majority country, but its total population is small (only a few tens of millions).
-   - (ঘ) Saudi Arabia — the birthplace of Islam and home to Makkah and Madinah, but its population is far smaller.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) বাংলাদেশ — এখানে প্রায় ৯১% মানুষ মুসলিম, তবে মোট জনসংখ্যা ইন্দোনেশিয়া, পাকিস্তান বা ভারতের চেয়ে কম, তাই এটি প্রথম নয়।
+   - (গ) মালয়েশিয়া — মুসলিমপ্রধান দেশ, তবে মোট জনসংখ্যা অল্প (মাত্র কয়েক কোটি)।
+   - (ঘ) সৌদি আরব — ইসলামের জন্মভূমি এবং মক্কা-মদিনার দেশ, তবে জনসংখ্যা অনেক কম।
 
-   **Remember for the exam:**
-   - Largest Muslim population: **Indonesia**. Pakistan, India and Bangladesh come next (the exact order between them changes with the source and year).
-   - Indonesia is the largest country in the world made up of islands (an *archipelago*); capital Jakarta.
-   - "Largest Muslim population" (count) is different from "highest share of Muslims" (percentage).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সর্বাধিক মুসলিম জনসংখ্যা: **ইন্দোনেশিয়া**। এরপর পাকিস্তান, ভারত ও বাংলাদেশ (এদের মধ্যকার সঠিক ক্রম উৎস ও বছরভেদে বদলায়)।
+   - ইন্দোনেশিয়া বিশ্বের বৃহত্তম দ্বীপরাষ্ট্র (*দ্বীপপুঞ্জ*); রাজধানী জাকার্তা।
+   - “সর্বাধিক মুসলিম জনসংখ্যা” (সংখ্যা) আর “সর্বোচ্চ মুসলিম অনুপাত” (শতাংশ)— দুটি আলাদা বিষয়।
 
    </blockquote>
    </details>
@@ -10095,19 +10095,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Himachal Pradesh** (the given key). Himachal Pradesh is a Himalayan state in **north** India, far from the north-east, so it is not one of the Seven Sisters. Note: (ঘ) Sikkim is also not one of the Seven Sisters, so this question has two defensible answers.
+   **সঠিক উত্তর: (ক) হিমাচল প্রদেশ** (প্রদত্ত উত্তরপত্র অনুযায়ী)। হিমাচল প্রদেশ **উত্তর** ভারতের একটি হিমালয়ঘেঁষা রাজ্য, উত্তর-পূর্ব থেকে অনেক দূরে; তাই এটি সেভেন সিস্টার্সের একটি নয়। লক্ষণীয়: (ঘ) সিকিমও সেভেন সিস্টার্সের অন্তর্ভুক্ত নয়, তাই এই প্রশ্নের দুটি যুক্তিসংগত উত্তর আছে।
 
-   The **Seven Sisters** are the seven neighbouring states of north-east India: **Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland and Tripura**. They are joined to the rest of India only by the narrow **Siliguri Corridor** (the "Chicken's Neck"), a strip of West Bengal about 20 km wide. Four of them — Assam, Meghalaya, Tripura and Mizoram — share a border with Bangladesh, which is why the topic is common in Bangladeshi exams. **Sikkim** joined India in 1975 and lies west of the Siliguri Corridor, apart from the seven; it is counted as the eighth north-eastern state and is nicknamed the "brother" of the Seven Sisters.
+   **সেভেন সিস্টার্স** হলো উত্তর-পূর্ব ভারতের পরস্পর-সংলগ্ন সাতটি রাজ্য: **অরুণাচল প্রদেশ, আসাম, মণিপুর, মেঘালয়, মিজোরাম, নাগাল্যান্ড ও ত্রিপুরা**। ভারতের বাকি অংশের সঙ্গে এরা যুক্ত কেবল সরু **শিলিগুড়ি করিডোর** দিয়ে (“চিকেনস নেক”), যা পশ্চিমবঙ্গের প্রায় ২০ কিলোমিটার চওড়া একটি ভূখণ্ডপট্টি। এদের মধ্যে চারটি— আসাম, মেঘালয়, ত্রিপুরা ও মিজোরাম— বাংলাদেশের সঙ্গে সীমান্ত ভাগ করে, আর এ কারণেই বাংলাদেশি পরীক্ষায় বিষয়টি প্রায়ই আসে। **সিকিম** ভারতে যুক্ত হয় ১৯৭৫ সালে এবং এটি শিলিগুড়ি করিডোরের পশ্চিমে, সাত বোনের থেকে আলাদা; একে উত্তর-পূর্বের অষ্টম রাজ্য ধরা হয় এবং সেভেন সিস্টার্সের “ভাই” বলা হয়।
 
-   **Why the other options are wrong (or weaker):**
-   - (খ) Arunachal Pradesh — one of the Seven Sisters.
-   - (গ) Nagaland — one of the Seven Sisters.
-   - (ঘ) Sikkim — also not a Seven Sister, so it is a second correct choice; the key picks Himachal because it is not even in the north-east.
+   **বাকি অপশনগুলো কেন ভুল (বা দুর্বল):**
+   - (খ) অরুণাচল প্রদেশ — সেভেন সিস্টার্সের একটি।
+   - (গ) নাগাল্যান্ড — সেভেন সিস্টার্সের একটি।
+   - (ঘ) সিকিম — এটিও সেভেন সিস্টার্সের নয়, তাই এটিও একটি সঠিক উত্তর; উত্তরপত্র হিমাচলকে বেছে নেয়, কারণ সেটি উত্তর-পূর্বে পড়েই না।
 
-   **Remember for the exam:**
-   - Seven Sisters: Arunachal, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura.
-   - The "brother": Sikkim.
-   - Link to mainland India: Siliguri Corridor ("Chicken's Neck") in West Bengal.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সেভেন সিস্টার্স: অরুণাচল, আসাম, মণিপুর, মেঘালয়, মিজোরাম, নাগাল্যান্ড, ত্রিপুরা।
+   - “ভাই”: সিকিম।
+   - মূল ভারতের সঙ্গে সংযোগ: পশ্চিমবঙ্গের শিলিগুড়ি করিডোর (“চিকেনস নেক”)।
 
    </blockquote>
    </details>
@@ -10124,20 +10124,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Dhaka.** CIRDAP (Centre on Integrated Rural Development for Asia and the Pacific) has its headquarters in Dhaka, at Chameli House, 17 Topkhana Road.
+   **সঠিক উত্তর: (গ) ঢাকা।** সিরডাপ (সেন্টার অন ইন্টিগ্রেটেড রুরাল ডেভেলপমেন্ট ফর এশিয়া অ্যান্ড দ্য প্যাসিফিক)-এর সদর দপ্তর ঢাকায়, ১৭ তোপখানা রোডের চামেলী হাউসে।
 
-   CIRDAP is an *intergovernmental organisation* — a body set up by several governments together — that works on **rural development and poverty reduction** in Asia and the Pacific. It does research, trains officials and shares good practices on farming, rural jobs and village development. It was set up on **6 July 1979** with the support of the UN Food and Agriculture Organization (FAO). It began with six members and now has 15, including Bangladesh, India, Pakistan, Nepal, Sri Lanka, Indonesia, Malaysia, Thailand, Vietnam and the Philippines.
+   সিরডাপ একটি *আন্তঃসরকারি সংস্থা*— কয়েকটি সরকার মিলে গঠন করা প্রতিষ্ঠান— যা এশিয়া ও প্রশান্ত মহাসাগরীয় অঞ্চলে **পল্লী উন্নয়ন ও দারিদ্র্য বিমোচন** নিয়ে কাজ করে। এটি গবেষণা করে, কর্মকর্তাদের প্রশিক্ষণ দেয় এবং কৃষি, গ্রামীণ কর্মসংস্থান ও গ্রামোন্নয়নের ভালো অনুশীলনগুলো ছড়িয়ে দেয়। জাতিসংঘের খাদ্য ও কৃষি সংস্থার (এফএও) সহায়তায় এটি গঠিত হয় **১৯৭৯ সালের ৬ জুলাই**। শুরুতে সদস্য ছিল ছয়টি, এখন ১৫টি— যার মধ্যে আছে বাংলাদেশ, ভারত, পাকিস্তান, নেপাল, শ্রীলঙ্কা, ইন্দোনেশিয়া, মালয়েশিয়া, থাইল্যান্ড, ভিয়েতনাম ও ফিলিপাইন।
 
-   **Why the other options are wrong:**
-   - (ক) Bangkok — home of UN ESCAP, not CIRDAP.
-   - (খ) Rawalpindi — no such regional body is based there.
-   - (ঘ) New Delhi — not CIRDAP's seat.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ব্যাংকক — এখানে জাতিসংঘের এসকাপ, সিরডাপ নয়।
+   - (খ) রাওয়ালপিন্ডি — এ ধরনের কোনো আঞ্চলিক সংস্থা সেখানে নেই।
+   - (ঘ) নয়াদিল্লি — সিরডাপের আসন নয়।
 
-   **Remember for the exam — international bodies based in Dhaka:**
-   - CIRDAP — Chameli House, Topkhana Road, Dhaka (est. 1979).
-   - BIMSTEC Permanent Secretariat — Dhaka.
-   - SAARC Agriculture Centre — Dhaka.
-   - (By contrast, the SAARC Secretariat is in Kathmandu, Nepal.)
+   **পরীক্ষার জন্য মনে রাখুন — ঢাকায় অবস্থিত আন্তর্জাতিক সংস্থা:**
+   - সিরডাপ — চামেলী হাউস, তোপখানা রোড, ঢাকা (প্রতিষ্ঠা ১৯৭৯)।
+   - বিমসটেক স্থায়ী সচিবালয় — ঢাকা।
+   - সার্ক কৃষি কেন্দ্র — ঢাকা।
+   - (তুলনায়, সার্ক সচিবালয় নেপালের কাঠমান্ডুতে।)
 
    </blockquote>
    </details>
@@ -10154,23 +10154,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) UNDP.** The Human Development Index (HDI) is published by the **United Nations Development Programme (UNDP)** in its yearly *Human Development Report*.
+   **সঠিক উত্তর: (ক) ইউএনডিপি।** মানব উন্নয়ন সূচক (এইচডিআই) প্রকাশ করে **জাতিসংঘ উন্নয়ন কর্মসূচি (ইউএনডিপি)**, তাদের বার্ষিক *হিউম্যান ডেভেলপমেন্ট রিপোর্ট*-এ।
 
-   The HDI is a number between 0 and 1 that shows how well people in a country live, not just how much money the country makes. It combines three things: a **long and healthy life** (life expectancy at birth), **knowledge** (years of schooling) and a **decent standard of living** (income per person, GNI per capita). The first Human Development Report came out in **1990**. It was led by the Pakistani economist **Mahbub ul Haq**, with the Indian economist **Amartya Sen** as a key adviser. Before this, "development" was mostly measured by economic growth alone.
+   এইচডিআই ০ থেকে ১-এর মধ্যে একটি সংখ্যা, যা দেখায় কোনো দেশের মানুষ কতটা ভালো আছে— কেবল দেশটি কত টাকা আয় করে তা নয়। এতে তিনটি বিষয় মেলানো হয়: **দীর্ঘ ও সুস্থ জীবন** (জন্মকালীন গড় আয়ু), **জ্ঞান** (শিক্ষার বছর) এবং **সম্মানজনক জীবনযাত্রার মান** (মাথাপিছু আয়, জিএনআই পার ক্যাপিটা)। প্রথম হিউম্যান ডেভেলপমেন্ট রিপোর্ট বের হয় **১৯৯০** সালে। এর নেতৃত্বে ছিলেন পাকিস্তানি অর্থনীতিবিদ **মাহবুব উল হক**, আর প্রধান পরামর্শক ছিলেন ভারতীয় অর্থনীতিবিদ **অমর্ত্য সেন**। এর আগে “উন্নয়ন” মাপা হতো মূলত কেবল অর্থনৈতিক প্রবৃদ্ধি দিয়ে।
 
-   **Why the other options are wrong:**
-   - (খ) ILO — the International Labour Organization deals with workers' rights and jobs.
-   - (গ) UNEPA — no such body; it is probably a misprint of UNFPA (the UN population fund) or UNEP (the UN environment programme), neither of which publishes the HDI.
-   - (ঘ) ICJ — the International Court of Justice is the UN's court in The Hague; it settles disputes between states.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) আইএলও — আন্তর্জাতিক শ্রম সংস্থা শ্রমিক অধিকার ও কর্মসংস্থান নিয়ে কাজ করে।
+   - (গ) ইউএনইপিএ — এমন কোনো সংস্থা নেই; সম্ভবত এটি ইউএনএফপিএ (জাতিসংঘ জনসংখ্যা তহবিল) বা ইউএনইপি (জাতিসংঘ পরিবেশ কর্মসূচি)-র ছাপার ভুল, আর এর কোনোটিই এইচডিআই প্রকাশ করে না।
+   - (ঘ) আইসিজে — আন্তর্জাতিক বিচার আদালত, হেগে অবস্থিত জাতিসংঘের আদালত; এটি রাষ্ট্রগুলোর মধ্যকার বিরোধ নিষ্পত্তি করে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Index / report | Published by |
+   | সূচক / প্রতিবেদন | প্রকাশক |
    |---|---|
-   | Human Development Index (HDI) | UNDP |
-   | World Happiness Report | UN Sustainable Development Solutions Network |
-   | Global Gender Gap Index | World Economic Forum |
-   | Corruption Perceptions Index | Transparency International |
+   | মানব উন্নয়ন সূচক (এইচডিআই) | ইউএনডিপি |
+   | ওয়ার্ল্ড হ্যাপিনেস রিপোর্ট | ইউএন সাসটেইনেবল ডেভেলপমেন্ট সলিউশনস নেটওয়ার্ক |
+   | গ্লোবাল জেন্ডার গ্যাপ ইনডেক্স | ওয়ার্ল্ড ইকোনমিক ফোরাম |
+   | দুর্নীতি ধারণা সূচক | ট্রান্সপারেন্সি ইন্টারন্যাশনাল |
 
    </blockquote>
    </details>
@@ -10187,21 +10187,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) United States.** The USA has been the world's largest crude oil producer since 2018, and it was still first in 2022 (the year of this exam).
+   **সঠিক উত্তর: (খ) যুক্তরাষ্ট্র।** ২০১৮ সাল থেকে যুক্তরাষ্ট্রই বিশ্বের বৃহত্তম অপরিশোধিত তেল উৎপাদক, আর ২০২২ সালেও (এই পরীক্ষার বছর) তারাই প্রথম ছিল।
 
-   The US Energy Information Administration (EIA) reports that in 2022 the United States produced about **14.7%** of the world's crude oil, ahead of Saudi Arabia (about 13.2%) and Russia (about 12.7%). The big jump came from *shale oil*: oil trapped in tight rock layers that is pulled out using **fracking** (hydraulic fracturing — pumping water, sand and chemicals at high pressure to crack the rock) together with horizontal drilling. Many older textbooks still say Saudi Arabia, because it was number one for many years before shale production took off.
+   মার্কিন জ্বালানি তথ্য প্রশাসন (ইআইএ) জানায়, ২০২২ সালে যুক্তরাষ্ট্র বিশ্বের অপরিশোধিত তেলের প্রায় **১৪.৭%** উৎপাদন করে, যা সৌদি আরব (প্রায় ১৩.২%) ও রাশিয়ার (প্রায় ১২.৭%) চেয়ে বেশি। এই বড় উল্লম্ফন এসেছে *শেল তেল* থেকে: শক্ত পাথরের স্তরে আটকে থাকা তেল, যা **ফ্র্যাকিং** (হাইড্রোলিক ফ্র্যাকচারিং— উচ্চচাপে পানি, বালি ও রাসায়নিক ঢুকিয়ে পাথর ফাটানো) এবং অনুভূমিক খননের মাধ্যমে তোলা হয়। অনেক পুরোনো পাঠ্যবইয়ে এখনো সৌদি আরবের কথা লেখা থাকে, কারণ শেল উৎপাদন বাড়ার আগে বহু বছর সৌদি আরবই শীর্ষে ছিল।
 
-   **Why the other options are wrong:**
-   - (ক) Saudi Arabia — second in production; it is, however, the biggest crude oil **exporter**.
-   - (গ) United Arab Emirates — a large producer, but well behind the top three.
-   - (ঘ) Iran — has large reserves, but its output is much lower, partly because of sanctions.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) সৌদি আরব — উৎপাদনে দ্বিতীয়; তবে অপরিশোধিত তেলের বৃহত্তম **রপ্তানিকারক** তারাই।
+   - (গ) সংযুক্ত আরব আমিরাত — বড় উৎপাদক, তবে শীর্ষ তিনের অনেক পেছনে।
+   - (ঘ) ইরান — বিশাল মজুত আছে, তবে উৎপাদন অনেক কম, আংশিকভাবে নিষেধাজ্ঞার কারণে।
 
-   **Remember for the exam:**
-   - Largest crude oil producer: **USA** (since 2018).
-   - Top three producers (2022): USA, Saudi Arabia, Russia.
-   - Largest crude oil exporter: Saudi Arabia.
-   - Largest proven oil reserves: Venezuela.
-   - OPEC headquarters: Vienna, Austria.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বৃহত্তম অপরিশোধিত তেল উৎপাদক: **যুক্তরাষ্ট্র** (২০১৮ সাল থেকে)।
+   - শীর্ষ তিন উৎপাদক (২০২২): যুক্তরাষ্ট্র, সৌদি আরব, রাশিয়া।
+   - বৃহত্তম অপরিশোধিত তেল রপ্তানিকারক: সৌদি আরব।
+   - বৃহত্তম প্রমাণিত তেল মজুত: ভেনেজুয়েলা।
+   - ওপেকের সদর দপ্তর: ভিয়েনা, অস্ট্রিয়া।
 
    </blockquote>
    </details>
