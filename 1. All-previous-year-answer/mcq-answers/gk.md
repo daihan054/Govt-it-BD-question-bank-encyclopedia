@@ -3330,26 +3330,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Tk 6,78,064 crore.** The national budget for FY 2022-23 was Tk 6,78,064 crore (about Tk 6.78 lakh crore).
+   **সঠিক উত্তর: (a) ৬,৭৮,০৬৪ কোটি টাকা।** ২০২২-২৩ অর্থবছরের জাতীয় বাজেট ছিল ৬,৭৮,০৬৪ কোটি টাকা (প্রায় ৬.৭৮ লাখ কোটি টাকা)।
 
-   A *national budget* is the government's yearly plan of income (revenue) and spending (expenditure) for one fiscal year. In Bangladesh the fiscal year runs from 1 July to 30 June. Finance Minister AHM Mustafa Kamal placed the FY 2022-23 budget in Parliament on 9 June 2022, and Parliament passed it on 30 June 2022. It was about 15.2% of GDP.
+   *জাতীয় বাজেট* হলো এক অর্থবছরের জন্য সরকারের আয় (রাজস্ব) ও ব্যয়ের বার্ষিক পরিকল্পনা। বাংলাদেশে অর্থবছর চলে ১ জুলাই থেকে ৩০ জুন পর্যন্ত। অর্থমন্ত্রী আ হ ম মুস্তফা কামাল ২০২২-২৩ অর্থবছরের বাজেট সংসদে উত্থাপন করেন ২০২২ সালের ৯ জুন, আর সংসদ তা পাস করে ৩০ জুন ২০২২ তারিখে। এটি ছিল জিডিপির প্রায় ১৫.২ শতাংশ।
 
-   Why the other options are wrong:
-   - **(b) Tk 5,23,190 crore** — this was the size of the FY 2019-20 budget, not FY 2022-23.
-   - **(c) Tk 6,80,473 crore** — a near-miss figure with wrong digits.
-   - **(d) Tk 7,80,064 crore** — too large; even the FY 2023-24 budget was Tk 7,61,785 crore.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) ৫,২৩,১৯০ কোটি টাকা** — এটি ছিল ২০১৯-২০ অর্থবছরের বাজেটের আকার, ২০২২-২৩-এর নয়।
+   - **(c) ৬,৮০,৪৭৩ কোটি টাকা** — কাছাকাছি, কিন্তু অঙ্কগুলো ভুল।
+   - **(d) ৭,৮০,০৬৪ কোটি টাকা** — অনেক বড়; ২০২৩-২৪ অর্থবছরের বাজেটও ছিল ৭,৬১,৭৮৫ কোটি টাকা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fiscal year | Budget size (Tk crore) |
+   | অর্থবছর | বাজেটের আকার (কোটি টাকা) |
    |---|---|
-   | FY 2020-21 | 5,68,000 |
-   | FY 2021-22 | 6,03,681 |
-   | FY 2022-23 | 6,78,064 |
-   | FY 2023-24 | 7,61,785 |
+   | ২০২০-২১ | ৫,৬৮,০০০ |
+   | ২০২১-২২ | ৬,০৩,৬৮১ |
+   | ২০২২-২৩ | ৬,৭৮,০৬৪ |
+   | ২০২৩-২৪ | ৭,৬১,৭৮৫ |
 
-   - FY 2022-23 targets: GDP growth 7.5%, revenue about Tk 4.33 lakh crore, deficit about 5.5% of GDP.
-   - The first budget of Bangladesh (FY 1972-73) was Tk 786 crore, placed by Tajuddin Ahmad.
+   - ২০২২-২৩ অর্থবছরের লক্ষ্যমাত্রা: জিডিপি প্রবৃদ্ধি ৭.৫%, রাজস্ব প্রায় ৪.৩৩ লাখ কোটি টাকা, ঘাটতি জিডিপির প্রায় ৫.৫%।
+   - বাংলাদেশের প্রথম বাজেট (১৯৭২-৭৩ অর্থবছর) ছিল ৭৮৬ কোটি টাকা, উত্থাপন করেন তাজউদ্দীন আহমদ।
 
    </blockquote>
    </details>
@@ -3367,20 +3367,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 104.** In the *Sustainable Development Report 2022* (published June 2022), Bangladesh ranked 104th out of 163 countries on the SDG Index.
+   **সঠিক উত্তর: (b) ১০৪।** *সাসটেইনেবল ডেভেলপমেন্ট রিপোর্ট ২০২২*-এ (প্রকাশ জুন ২০২২) এসডিজি সূচকে ১৬৩টি দেশের মধ্যে বাংলাদেশের অবস্থান ছিল ১০৪তম।
 
-   The *SDG Index* is a yearly score of how far each country has progressed towards the 17 Sustainable Development Goals (SDGs) of the United Nations. It is published by the UN Sustainable Development Solutions Network (SDSN) with Cambridge University Press. Bangladesh scored about 64.2 in 2022 and moved up from 109th place in 2021. The exam also asks about the FY 2022-23 budget, so it was held after June 2022, when the 2022 report was the "current" one.
+   *এসডিজি সূচক* হলো প্রতি বছরের একটি স্কোর, যা দেখায় জাতিসংঘের ১৭টি টেকসই উন্নয়ন লক্ষ্যের (এসডিজি) দিকে কোন দেশ কতদূর এগিয়েছে। এটি প্রকাশ করে জাতিসংঘের সাসটেইনেবল ডেভেলপমেন্ট সলিউশনস নেটওয়ার্ক (এসডিএসএন), কেমব্রিজ ইউনিভার্সিটি প্রেসের সঙ্গে। ২০২২ সালে বাংলাদেশের স্কোর ছিল প্রায় ৬৪.২, আর ২০২১ সালের ১০৯তম অবস্থান থেকে এটি উন্নতি করে। এই পরীক্ষায় ২০২২-২৩ অর্থবছরের বাজেট নিয়েও প্রশ্ন আছে, অর্থাৎ পরীক্ষাটি হয়েছে ২০২২ সালের জুনের পরে, যখন ২০২২ সালের প্রতিবেদনটিই ছিল ‘সর্বশেষ’।
 
-   Why the other options are wrong:
-   - **(a) 109** — Bangladesh's rank in the 2021 report, not the 2022 one.
-   - **(c) 136** — not Bangladesh's SDG Index rank in any recent report.
-   - **(d) 129** — this was Bangladesh's rank in UNDP's Human Development Index (HDR 2021-22), a different index.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) ১০৯** — এটি ২০২১ সালের প্রতিবেদনে বাংলাদেশের অবস্থান, ২০২২-এর নয়।
+   - **(c) ১৩৬** — সাম্প্রতিক কোনো প্রতিবেদনেই এটি বাংলাদেশের এসডিজি সূচকের অবস্থান নয়।
+   - **(d) ১২৯** — এটি ছিল ইউএনডিপির মানব উন্নয়ন সূচকে (এইচডিআর ২০২১-২২) বাংলাদেশের অবস্থান, যা ভিন্ন একটি সূচক।
 
-   **Remember for the exam**
-   - SDGs: 17 goals and 169 targets, adopted in September 2015, deadline **2030**.
-   - SDG Index ranks: 2021 → 109th; 2022 → 104th. The rank changes every year, so always check the report year asked.
-   - Before the SDGs came the MDGs (8 goals, 2000–2015).
-   - The SDG Index is not the HDI: the HDI (Human Development Index) is published by UNDP.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - এসডিজি: ১৭টি লক্ষ্য ও ১৬৯টি টার্গেট, গৃহীত ২০১৫ সালের সেপ্টেম্বরে, সময়সীমা **২০৩০**।
+   - এসডিজি সূচকে অবস্থান: ২০২১ → ১০৯তম; ২০২২ → ১০৪তম। অবস্থান প্রতি বছরই বদলায়, তাই প্রশ্নে কোন বছরের প্রতিবেদন চাওয়া হয়েছে তা দেখে নিতে হবে।
+   - এসডিজির আগে ছিল এমডিজি (৮টি লক্ষ্য, ২০০০–২০১৫)।
+   - এসডিজি সূচক আর এইচডিআই এক নয়: এইচডিআই (মানব উন্নয়ন সূচক) প্রকাশ করে ইউএনডিপি।
 
    </blockquote>
    </details>
@@ -3398,21 +3398,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 41.** The Padma Multipurpose Bridge has 41 spans that rest on 42 pillars, giving a total length of 6.15 km.
+   **সঠিক উত্তর: (b) ৪১।** পদ্মা বহুমুখী সেতুতে ৪১টি স্প্যান আছে, যেগুলো দাঁড়িয়ে আছে ৪২টি পিলারের ওপর, আর মোট দৈর্ঘ্য ৬.১৫ কিলোমিটার।
 
-   A *span* is the part of a bridge between two neighbouring pillars (supports). If there are $n$ pillars in a straight line, there are $n - 1$ gaps between them, so 42 pillars give 41 spans. Each span of the Padma Bridge is about 150 m long ($41 \times 150 \approx 6150$ m = 6.15 km). The last (41st) span was placed on 10 December 2020, and the bridge opened on 25 June 2022.
+   *স্প্যান* হলো সেতুর সেই অংশ, যা পাশাপাশি দুটি পিলারের (ভিত্তির) মাঝখানে থাকে। সরলরেখায় যদি $n$টি পিলার থাকে, তবে তাদের মাঝে ফাঁক থাকে $n - 1$টি; তাই ৪২টি পিলারে স্প্যান হয় ৪১টি। পদ্মা সেতুর প্রতিটি স্প্যান প্রায় ১৫০ মিটার লম্বা ($৪১ \times ১৫০ \approx ৬১৫০$ মিটার = ৬.১৫ কিলোমিটার)। শেষ (৪১তম) স্প্যানটি বসানো হয় ২০২০ সালের ১০ ডিসেম্বর, আর সেতু চালু হয় ২৫ জুন ২০২২ তারিখে।
 
-   Why the other options are wrong:
-   - **(a) 40** — one span short.
-   - **(c) 42** — this is the number of **pillars**, not spans.
-   - **(d) 43** — no part of the bridge has this count.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) ৪০** — একটি স্প্যান কম।
+   - **(c) ৪২** — এটি **পিলারের** সংখ্যা, স্প্যানের নয়।
+   - **(d) ৪৩** — সেতুর কোনো অংশেরই এই সংখ্যা নয়।
 
-   **Remember for the exam**
-   - Length: 6.15 km; spans: 41; pillars: 42; each span about 150 m.
-   - Two-level (double-deck) bridge: road on top, railway below.
-   - Built with Bangladesh's own funds; main contractor China Major Bridge Engineering Company.
-   - Opened 25 June 2022; joins Mawa (Munshiganj) with Janjira (Shariatpur).
-   - It connects the south-western districts with Dhaka.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - দৈর্ঘ্য: ৬.১৫ কিলোমিটার; স্প্যান: ৪১; পিলার: ৪২; প্রতিটি স্প্যান প্রায় ১৫০ মিটার।
+   - দ্বিতল সেতু: উপরে সড়ক, নিচে রেলপথ।
+   - বাংলাদেশের নিজস্ব অর্থায়নে নির্মিত; মূল ঠিকাদার চায়না মেজর ব্রিজ ইঞ্জিনিয়ারিং কোম্পানি।
+   - চালু ২৫ জুন ২০২২; যুক্ত করেছে মাওয়া (মুন্সিগঞ্জ) ও জাজিরাকে (শরীয়তপুর)।
+   - এটি দক্ষিণ-পশ্চিমাঞ্চলের জেলাগুলোকে ঢাকার সঙ্গে সংযুক্ত করেছে।
 
    </blockquote>
    </details>
@@ -3430,25 +3430,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 1320 MW.** The Payra coal-fired power plant in Patuakhali has two units of 660 MW each, so its installed capacity is 1320 MW.
+   **সঠিক উত্তর: (a) ১৩২০ মেগাওয়াট।** পটুয়াখালীর পায়রা কয়লাভিত্তিক বিদ্যুৎকেন্দ্রে ৬৬০ মেগাওয়াট করে দুটি ইউনিট আছে, তাই এর স্থাপিত ক্ষমতা ১৩২০ মেগাওয়াট।
 
-   *Installed capacity* is the maximum power a plant is designed to produce when all its units run at full load. Payra was built by Bangladesh-China Power Company Limited (BCPCL), a joint venture of Bangladesh's NWPGCL and China's CMC. It uses *ultra-supercritical* technology, which burns coal at very high pressure and temperature to get more power from less coal. Unit 1 started commercial operation in May 2020 and Unit 2 in December 2020; the Prime Minister formally opened it on 21 March 2022.
+   *স্থাপিত ক্ষমতা* মানে সব ইউনিট পূর্ণ লোডে চললে কেন্দ্রটি সর্বোচ্চ যত বিদ্যুৎ উৎপাদনের জন্য নকশা করা। পায়রা নির্মাণ করেছে বাংলাদেশ-চায়না পাওয়ার কোম্পানি লিমিটেড (বিসিপিসিএল), যা বাংলাদেশের এনডব্লিউপিজিসিএল ও চীনের সিএমসির যৌথ উদ্যোগ। এতে ব্যবহৃত হয় *আল্ট্রা-সুপারক্রিটিক্যাল* প্রযুক্তি, যেখানে অত্যন্ত উচ্চ চাপ ও তাপমাত্রায় কয়লা পোড়ানো হয়, ফলে কম কয়লায় বেশি বিদ্যুৎ মেলে। ইউনিট ১ বাণিজ্যিক উৎপাদনে যায় ২০২০ সালের মে মাসে আর ইউনিট ২ ডিসেম্বর ২০২০-এ; প্রধানমন্ত্রী আনুষ্ঠানিক উদ্বোধন করেন ২১ মার্চ ২০২২ তারিখে।
 
-   Why the other options are wrong:
-   - **(b) 1200 MW** — that is the size of the Matarbari coal plant (2 × 600 MW).
-   - **(c) 600 MW** — less than half of Payra's capacity.
-   - **(d) 2400 MW** — that is the Rooppur Nuclear Power Plant (2 × 1200 MW).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) ১২০০ মেগাওয়াট** — এটি মাতারবাড়ী কয়লা বিদ্যুৎকেন্দ্রের ক্ষমতা (২ × ৬০০)।
+   - **(c) ৬০০ মেগাওয়াট** — পায়রার ক্ষমতার অর্ধেকেরও কম।
+   - **(d) ২৪০০ মেগাওয়াট** — এটি রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের ক্ষমতা (২ × ১২০০)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Power plant | Fuel | Capacity |
+   | বিদ্যুৎকেন্দ্র | জ্বালানি | ক্ষমতা |
    |---|---|---|
-   | Payra (Patuakhali) | Coal | 1320 MW (2 × 660) |
-   | Rampal (Bagerhat) | Coal | 1320 MW (2 × 660) |
-   | Matarbari (Cox's Bazar) | Coal | 1200 MW (2 × 600) |
-   | Rooppur (Pabna) | Nuclear | 2400 MW (2 × 1200) |
+   | পায়রা (পটুয়াখালী) | কয়লা | ১৩২০ মেগাওয়াট (২ × ৬৬০) |
+   | রামপাল (বাগেরহাট) | কয়লা | ১৩২০ মেগাওয়াট (২ × ৬৬০) |
+   | মাতারবাড়ী (কক্সবাজার) | কয়লা | ১২০০ মেগাওয়াট (২ × ৬০০) |
+   | রূপপুর (পাবনা) | পারমাণবিক | ২৪০০ মেগাওয়াট (২ × ১২০০) |
 
-   - Payra was the first ultra-supercritical coal plant of Bangladesh.
+   - পায়রাই ছিল বাংলাদেশের প্রথম আল্ট্রা-সুপারক্রিটিক্যাল কয়লাভিত্তিক বিদ্যুৎকেন্দ্র।
 
    </blockquote>
    </details>
@@ -3466,28 +3466,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 1975.** China recognised Bangladesh on 31 August 1975, a few weeks after the political change of 15 August 1975.
+   **সঠিক উত্তর: (d) ১৯৭৫।** চীন বাংলাদেশকে স্বীকৃতি দেয় ১৯৭৫ সালের ৩১ আগস্ট, ১৫ আগস্টের রাজনৈতিক পটপরিবর্তনের কয়েক সপ্তাহ পরে।
 
-   *Recognition* means one country officially accepts another as an independent, sovereign state. China was a close ally of Pakistan and had used its veto in 1972 to keep Bangladesh out of the United Nations. It recognised Bangladesh only on 31 August 1975, and full diplomatic relations followed on 4 October 1975.
+   *স্বীকৃতি* মানে একটি দেশ আরেকটি দেশকে আনুষ্ঠানিকভাবে স্বাধীন ও সার্বভৌম রাষ্ট্র হিসেবে মেনে নেওয়া। চীন ছিল পাকিস্তানের ঘনিষ্ঠ মিত্র এবং ১৯৭২ সালে ভেটো দিয়ে বাংলাদেশকে জাতিসংঘের বাইরে রেখেছিল। দেশটি বাংলাদেশকে স্বীকৃতি দেয় ১৯৭৫ সালের ৩১ আগস্ট, আর পূর্ণাঙ্গ কূটনৈতিক সম্পর্ক স্থাপিত হয় ৪ অক্টোবর ১৯৭৫ তারিখে।
 
-   Why the other options are wrong:
-   - **(a) 1974** — in 1974 Pakistan recognised Bangladesh (22 February), not China.
-   - **(b) 1972** — most countries, including the USSR, UK and USA, recognised Bangladesh in 1972, but China did not.
-   - **(c) 1973** — no recognition by China in that year.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(a) ১৯৭৪** — ১৯৭৪ সালে পাকিস্তান বাংলাদেশকে স্বীকৃতি দেয় (২২ ফেব্রুয়ারি), চীন নয়।
+   - **(b) ১৯৭২** — সোভিয়েত ইউনিয়ন, যুক্তরাজ্য ও যুক্তরাষ্ট্রসহ বেশির ভাগ দেশ ১৯৭২ সালে স্বীকৃতি দেয়, কিন্তু চীন দেয়নি।
+   - **(c) ১৯৭৩** — ওই বছর চীন কোনো স্বীকৃতি দেয়নি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | Recognised Bangladesh |
+   | দেশ | বাংলাদেশকে স্বীকৃতি |
    |---|---|
-   | Bhutan (first) | 6 December 1971 |
-   | India | 6 December 1971 |
-   | USA | 4 April 1972 |
-   | Iraq (first Arab country) | 8 July 1972 |
-   | Pakistan | 22 February 1974 |
-   | Saudi Arabia | 16 August 1975 |
-   | China | 31 August 1975 |
+   | ভুটান (প্রথম) | ৬ ডিসেম্বর ১৯৭১ |
+   | ভারত | ৬ ডিসেম্বর ১৯৭১ |
+   | যুক্তরাষ্ট্র | ৪ এপ্রিল ১৯৭২ |
+   | ইরাক (প্রথম আরব দেশ) | ৮ জুলাই ১৯৭২ |
+   | পাকিস্তান | ২২ ফেব্রুয়ারি ১৯৭৪ |
+   | সৌদি আরব | ১৬ আগস্ট ১৯৭৫ |
+   | চীন | ৩১ আগস্ট ১৯৭৫ |
 
-   - China used its first-ever UN Security Council veto (1972) against Bangladesh's UN membership; Bangladesh joined the UN on 17 September 1974.
+   - জাতিসংঘে বাংলাদেশের সদস্যপদের বিরুদ্ধেই চীন তার ইতিহাসের প্রথম নিরাপত্তা পরিষদ ভেটো (১৯৭২) দেয়; বাংলাদেশ জাতিসংঘের সদস্য হয় ১৭ সেপ্টেম্বর ১৯৭৪ তারিখে।
 
    </blockquote>
    </details>
@@ -3505,20 +3505,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Meherpur.** The cabinet of the Mujibnagar Government took its oath on 17 April 1971 in a mango grove at Baidyanathtala, in Meherpur (now Mujibnagar Upazila, Meherpur district).
+   **সঠিক উত্তর: (a) মেহেরপুর।** মুজিবনগর সরকারের মন্ত্রিসভা শপথ নেয় ১৯৭১ সালের ১৭ এপ্রিল, মেহেরপুরের বৈদ্যনাথতলার একটি আমবাগানে (বর্তমানে মেহেরপুর জেলার মুজিবনগর উপজেলা)।
 
-   The *Mujibnagar Government* was the first government of Bangladesh, also called the Provisional Government. It was formed on 10 April 1971 and sworn in on 17 April 1971. Bangabandhu Sheikh Mujibur Rahman, then in a Pakistani jail, was named President; Syed Nazrul Islam acted as President, and Tajuddin Ahmad was Prime Minister. After the oath, Baidyanathtala was renamed *Mujibnagar*.
+   *মুজিবনগর সরকার* ছিল বাংলাদেশের প্রথম সরকার, যাকে অস্থায়ী সরকারও বলা হয়। এটি গঠিত হয় ১৯৭১ সালের ১০ এপ্রিল এবং শপথ নেয় ১৭ এপ্রিল ১৯৭১ তারিখে। তখন পাকিস্তানের কারাগারে বন্দি বঙ্গবন্ধু শেখ মুজিবুর রহমানকে রাষ্ট্রপতি ঘোষণা করা হয়; সৈয়দ নজরুল ইসলাম অস্থায়ী রাষ্ট্রপতির দায়িত্ব পালন করেন, আর তাজউদ্দীন আহমদ হন প্রধানমন্ত্রী। শপথের পর বৈদ্যনাথতলার নাম বদলে রাখা হয় *মুজিবনগর*।
 
-   Why the other options are wrong:
-   - **(b) Dhaka** — Dhaka was under Pakistani army control in April 1971.
-   - **(c) Chattagram** — the independence declaration was broadcast from Kalurghat, Chattogram, but the oath was not taken there.
-   - **(d) Kolkata** — the government worked from an office at 8 Theatre Road, Kolkata, but the oath was taken on Bangladeshi soil, in Meherpur.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) ঢাকা** — ১৯৭১ সালের এপ্রিলে ঢাকা ছিল পাকিস্তান সেনাবাহিনীর নিয়ন্ত্রণে।
+   - **(c) চট্টগ্রাম** — স্বাধীনতার ঘোষণা চট্টগ্রামের কালুরঘাট থেকে প্রচারিত হয়েছিল, তবে শপথ সেখানে হয়নি।
+   - **(d) কলকাতা** — সরকারটি কলকাতার ৮ থিয়েটার রোডের কার্যালয় থেকে কাজ করত, তবে শপথ নেওয়া হয়েছিল বাংলাদেশের মাটিতে, মেহেরপুরে।
 
-   **Remember for the exam**
-   - Formed: 10 April 1971; oath: 17 April 1971 (*Mujibnagar Day*).
-   - The Proclamation of Independence was issued on 10 April 1971 and read out at the oath ceremony.
-   - Members: President Bangabandhu, Acting President Syed Nazrul Islam, PM Tajuddin Ahmad, Finance M. Mansur Ali, Home and Relief A.H.M. Qamaruzzaman, Foreign Affairs Khondaker Mostaq Ahmad.
-   - Commander-in-Chief: M.A.G. Osmani.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - গঠিত: ১০ এপ্রিল ১৯৭১; শপথ: ১৭ এপ্রিল ১৯৭১ (*মুজিবনগর দিবস*)।
+   - স্বাধীনতার ঘোষণাপত্র জারি হয় ১৯৭১ সালের ১০ এপ্রিল এবং শপথ অনুষ্ঠানে তা পাঠ করা হয়।
+   - সদস্য: রাষ্ট্রপতি বঙ্গবন্ধু, অস্থায়ী রাষ্ট্রপতি সৈয়দ নজরুল ইসলাম, প্রধানমন্ত্রী তাজউদ্দীন আহমদ, অর্থ এম মনসুর আলী, স্বরাষ্ট্র ও ত্রাণ এ এইচ এম কামারুজ্জামান, পররাষ্ট্র খন্দকার মোশতাক আহমদ।
+   - সর্বাধিনায়ক: এম এ জি ওসমানী।
 
    </blockquote>
    </details>
