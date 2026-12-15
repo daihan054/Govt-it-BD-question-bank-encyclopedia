@@ -4124,30 +4124,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) A only.** Product A makes 50 on 200 = 25%, product B makes 30 on 150 = 20%, and product C (cost 1000, sale 110) makes a big loss. So A has the highest profit percentage.
+   **সঠিক উত্তর: (c) কেবল A।** পণ্য A-তে ২০০-এর উপর লাভ ৫০ = ২৫%, পণ্য B-তে ১৫০-এর উপর লাভ ৩০ = ২০%, আর পণ্য C (ক্রয়মূল্য ১০০০, বিক্রয় ১১০)-তে বড় অঙ্কের ক্ষতি। তাই শতকরা লাভে A-ই সবচেয়ে এগিয়ে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Profit % = (Selling price − Cost price) / Cost price × 100. Compare the percentages, not the taka amounts.
+   শতকরা লাভ = (বিক্রয়মূল্য − ক্রয়মূল্য) / ক্রয়মূল্য × 100। টাকার অঙ্ক নয়, শতকরা হারগুলো তুলনা করুন।
 
-   | Product | Cost | Sale | Profit | Profit % |
+   | পণ্য | ক্রয়মূল্য | বিক্রয় | লাভ | শতকরা লাভ |
    |---|---|---|---|---|
-   | A | 200 | 250 | 50 | 50/200 = **25%** |
-   | B | 150 | 180 | 30 | 30/150 = 20% |
-   | C | 1000 | 110 | −890 | loss of 89% |
+   | A | ২০০ | ২৫০ | ৫০ | 50/200 = **২৫%** |
+   | B | ১৫০ | ১৮০ | ৩০ | 30/150 = ২০% |
+   | C | ১০০০ | ১১০ | −৮৯০ | ৮৯% ক্ষতি |
 
-   Even if C's cost was a misprint for 100 (cost 100, sale 110), its profit would be only 10%. Either way A is the best.
+   C-এর ক্রয়মূল্য যদি ছাপার ভুলে ১০০০ হয়ে থাকে এবং আসলে ১০০ হয় (ক্রয়মূল্য ১০০, বিক্রয় ১১০), তাতেও তার লাভ হতো মাত্র ১০%। যেভাবেই দেখুন, A-ই সেরা।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) B only: 20% is less than A's 25%.
-   - (b) A and B both: they are not equal (25% vs 20%).
-   - (d) C only: C is a loss (or 10% if the cost is 100), the lowest of the three.
+   - (a) কেবল B: ২০% তো A-এর ২৫%-এর চেয়ে কম।
+   - (b) A ও B দুটিই: এরা সমান নয় (২৫% বনাম ২০%)।
+   - (d) কেবল C: C-তে ক্ষতি (বা ক্রয়মূল্য ১০০ হলে ১০% লাভ), তিনটির মধ্যে সবচেয়ে কম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - To compare deals, always convert to **percentage of cost**; a bigger taka profit can still be a smaller percentage.
-   - Quick ratio check: SP/CP → A = 1.25, B = 1.20, C = 0.11. The biggest ratio has the biggest profit %.
+   - লেনদেন তুলনা করতে সবসময় **ক্রয়মূল্যের শতকরা হারে** আনুন; টাকার অঙ্কে বেশি লাভ হলেও শতকরায় তা কম হতে পারে।
+   - দ্রুত অনুপাত যাচাই: SP/CP → A = 1.25, B = 1.20, C = 0.11। যার অনুপাত সবচেয়ে বড়, তার শতকরা লাভও সবচেয়ে বেশি।
 
    </blockquote>
    </details>
@@ -4164,30 +4164,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 50%.** Take the wholesaler's cost as 100. He sells to the retailer at 120. The customer pays 80% more than 100, i.e. 180. The retailer gains 180 − 120 = 60 on his cost of 120, which is 50%.
+   **সঠিক উত্তর: (b) ৫০%।** পাইকারি বিক্রেতার ক্রয়মূল্য ১০০ ধরুন। সে খুচরা বিক্রেতার কাছে বিক্রি করে ১২০ টাকায়। ক্রেতা দেয় ১০০-এর চেয়ে ৮০% বেশি, অর্থাৎ ১৮০। খুচরা বিক্রেতার লাভ 180 − 120 = 60, তার ক্রয়মূল্য ১২০-এর উপর, অর্থাৎ ৫০%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Each seller's profit % is measured on **his own** cost price. The retailer's cost is the price he paid the wholesaler, not the wholesaler's cost.
+   প্রতিটি বিক্রেতার শতকরা লাভ মাপা হয় **তার নিজের** ক্রয়মূল্যের উপর। খুচরা বিক্রেতার ক্রয়মূল্য হলো পাইকারকে সে যে দাম দিয়েছে, পাইকারের ক্রয়মূল্য নয়।
 
-   - Wholesaler's cost = 100 (an easy number to work with)
-   - Retailer's cost = 100 + 20% = 120
-   - Customer pays = 100 + 80% of 100 = 180
-   - Retailer's profit = 180 − 120 = 60
-   - Retailer's profit % = 60 / 120 × 100 = **50%**
+   - পাইকারের ক্রয়মূল্য = ১০০ (হিসাবের সুবিধার জন্য সহজ সংখ্যা)
+   - খুচরা বিক্রেতার ক্রয়মূল্য = 100 + 20% = 120
+   - ক্রেতা দেয় = 100 + ১০০-এর ৮০% = 180
+   - খুচরা বিক্রেতার লাভ = 180 − 120 = 60
+   - খুচরা বিক্রেতার শতকরা লাভ = 60 / 120 × 100 = **৫০%**
 
-   Using factors: 1.2 × (1 + r) = 1.8 → 1 + r = 1.5 → r = 50%.
+   গুণক দিয়ে: 1.2 × (1 + r) = 1.8 → 1 + r = 1.5 → r = 50%।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (c) 60%: this is 80% − 20%; percentages in a chain cannot be subtracted like this.
-   - (a) 40% and (d) 70%: no correct step leads to these.
+   - (c) ৬০%: এটি 80% − 20%; শিকলে বসা শতকরা হারগুলো এভাবে বিয়োগ করা যায় না।
+   - (a) ৪০% ও (d) ৭০%: কোনো সঠিক ধাপ এগুলোতে পৌঁছায় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - In a chain of sellers, multiply the factors: final price = cost × (1 + r₁) × (1 + r₂) × ...
-   - Two successive gains a% and b% = (a + b + ab/100)%. Check: 20 + 50 + 20 × 50/100 = 80% ✓
-   - Base 100 is the fastest way to solve such chain questions.
+   - বিক্রেতার শিকলে গুণকগুলো গুণ করুন: চূড়ান্ত দাম = ক্রয়মূল্য × (1 + r₁) × (1 + r₂) × ...
+   - পরপর a% ও b% দুটি লাভ = (a + b + ab/100)%। যাচাই: 20 + 50 + 20 × 50/100 = 80% ✓
+   - এ ধরনের শিকল-প্রশ্নে ভিত্তি ১০০ ধরাই সবচেয়ে দ্রুত উপায়।
 
    </blockquote>
    </details>
@@ -4204,33 +4204,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 30.** If the cost price is x taka, the profit is x%. Then SP = x + x·x/100 = 39, which gives x = 30. Check: 30% of 30 = 9, and 30 + 9 = 39.
+   **সঠিক উত্তর: (c) ৩০।** ক্রয়মূল্য x টাকা হলে লাভও x%। তখন SP = x + x·x/100 = 39, যা থেকে পাই x = 30। যাচাই: ৩০-এর ৩০% = ৯, আর 30 + 9 = 39।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Let the cost price (CP) = x. The question says profit % = x as well.
+   ধরুন ক্রয়মূল্য (CP) = x। প্রশ্ন বলছে শতকরা লাভও = x।
 
-   - Profit = x% of x = x²/100
-   - SP = CP + profit → x + x²/100 = 39
-   - Multiply by 100: x² + 100x − 3900 = 0
-   - Factorise: (x − 30)(x + 130) = 0
-   - x = 30 or x = −130. A price cannot be negative, so **CP = 30 taka**.
+   - লাভ = x-এর x% = x²/100
+   - SP = CP + লাভ → x + x²/100 = 39
+   - ১০০ দিয়ে গুণ করুন: x² + 100x − 3900 = 0
+   - উৎপাদকে ভাঙুন: (x − 30)(x + 130) = 0
+   - x = 30 অথবা x = −130। দাম ঋণাত্মক হতে পারে না, তাই **CP = ৩০ টাকা**।
 
-   **Fast method in the exam:** just test the options.
+   **পরীক্ষায় দ্রুত পদ্ধতি:** অপশনগুলো বসিয়ে দেখুন।
 
-   - (c) 30 → 30% of 30 = 9 → SP = 39 ✓
+   - (c) ৩০ → ৩০-এর ৩০% = ৯ → SP = 39 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 13 → 13% of 13 = 1.69 → SP = 14.69
-   - (b) 17 → 17% of 17 = 2.89 → SP = 19.89
-   - (d) 35 → 35% of 35 = 12.25 → SP = 47.25
+   - (a) ১৩ → ১৩-এর ১৩% = 1.69 → SP = 14.69
+   - (b) ১৭ → ১৭-এর ১৭% = 2.89 → SP = 19.89
+   - (d) ৩৫ → ৩৫-এর ৩৫% = 12.25 → SP = 47.25
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - SP = CP × (100 + gain%) / 100. When CP and gain% are the same unknown, you get a quadratic.
-   - For quadratic word problems, **plugging in options** is usually faster than solving.
-   - Reject negative roots for prices, lengths, ages and counts.
+   - SP = CP × (100 + শতকরা লাভ) / 100। CP ও শতকরা লাভ একই অজানা হলে দ্বিঘাত সমীকরণ তৈরি হয়।
+   - দ্বিঘাত শব্দ-সমস্যায় সমাধান করার চেয়ে **অপশন বসিয়ে দেখা** সাধারণত দ্রুততর।
+   - দাম, দৈর্ঘ্য, বয়স ও সংখ্যার ক্ষেত্রে ঋণাত্মক মূল বাদ দিন।
 
    </blockquote>
    </details>
@@ -4247,29 +4247,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 35%.** Take income = 100: spending 75, savings 25. New income 120, new spending 75 × 1.15 = 86.25, new savings 33.75. The savings rise by 8.75 on 25, which is 35%.
+   **সঠিক উত্তর: (d) ৩৫%।** আয় ১০০ ধরুন: খরচ ৭৫, সঞ্চয় ২৫। নতুন আয় ১২০, নতুন খরচ 75 × 1.15 = 86.25, নতুন সঞ্চয় 33.75। ২৫-এর উপর সঞ্চয় বাড়ে ৮.৭৫, অর্থাৎ ৩৫%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Savings = Income − Expenditure. Work out the old and new savings, then the percentage change.
+   সঞ্চয় = আয় − ব্যয়। আগের ও নতুন সঞ্চয় বের করে তারপর শতকরা পরিবর্তন বের করুন।
 
-   - Old: income 100, expenditure 75, savings 25
-   - Income +20% → 120
-   - Expenditure +15% → 75 × 1.15 = 86.25
-   - New savings = 120 − 86.25 = 33.75
-   - Increase = 33.75 − 25 = 8.75
-   - % increase = 8.75 / 25 × 100 = **35%**
+   - আগে: আয় ১০০, ব্যয় ৭৫, সঞ্চয় ২৫
+   - আয় +২০% → ১২০
+   - ব্যয় +১৫% → 75 × 1.15 = 86.25
+   - নতুন সঞ্চয় = 120 − 86.25 = 33.75
+   - বৃদ্ধি = 33.75 − 25 = 8.75
+   - শতকরা বৃদ্ধি = 8.75 / 25 × 100 = **৩৫%**
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 5%: this is just 20% − 15%, a common trap.
-   - (b) 10% and (c) 23%: no correct step gives these.
+   - (a) ৫%: এটি তো কেবল 20% − 15%, প্রচলিত একটি ফাঁদ।
+   - (b) ১০% ও (c) ২৩%: কোনো সঠিক ধাপ থেকেই এগুলো আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Always take income = 100 in income–expense–saving problems.
-   - Change in savings = (Change in income) − (Change in expenditure) in **taka**, not in %: 20 − 11.25 = 8.75.
-   - % change in savings = that taka change ÷ old savings × 100.
+   - আয়-ব্যয়-সঞ্চয়ের প্রশ্নে সবসময় আয় ১০০ ধরে নিন।
+   - সঞ্চয়ের পরিবর্তন = (আয়ের পরিবর্তন) − (ব্যয়ের পরিবর্তন), **টাকার অঙ্কে**, শতকরায় নয়: 20 − 11.25 = 8.75।
+   - সঞ্চয়ে শতকরা পরিবর্তন = ওই টাকার পরিবর্তন ÷ আগের সঞ্চয় × 100।
 
    </blockquote>
    </details>
@@ -4286,40 +4286,40 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 200 TK.** Let the cost be C. Actual selling price = 0.925C. In the "what if" case, cost = 0.9C and selling price = 1.2 × 0.9C = 1.08C. The difference 1.08C − 0.925C = 0.155C = 31, so C = 200.
+   **সঠিক উত্তর: (c) ২০০ টাকা।** ধরুন ক্রয়মূল্য C। প্রকৃত বিক্রয়মূল্য = 0.925C। “যদি হতো” ক্ষেত্রে ক্রয়মূল্য = 0.9C এবং বিক্রয়মূল্য = 1.2 × 0.9C = 1.08C। পার্থক্য 1.08C − 0.925C = 0.155C = 31, তাই C = 200।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   There are two situations. Write the selling price (SP) for each in terms of the original cost price C.
+   এখানে দুটি পরিস্থিতি। দুটিরই বিক্রয়মূল্য (SP) মূল ক্রয়মূল্য C-এর ভাষায় লিখুন।
 
-   Actual case (7.5% loss):
+   প্রকৃত ক্ষেত্র (৭.৫% ক্ষতি):
 
-   - SP₁ = C − 7.5% of C = 0.925 C
+   - SP₁ = C − C-এর ৭.৫% = 0.925 C
 
-   "What if" case (bought 10% cheaper, sold for 31 more, 20% gain):
+   “যদি হতো” ক্ষেত্র (১০% কমে কিনে, ৩১ টাকা বেশিতে বিক্রি করে ২০% লাভ):
 
-   - New cost = 0.9 C
+   - নতুন ক্রয়মূল্য = 0.9 C
    - SP₂ = 0.9 C × 1.2 = 1.08 C
 
-   The second SP is 31 taka more than the first:
+   দ্বিতীয় SP প্রথমটির চেয়ে ৩১ টাকা বেশি:
 
    - 1.08 C − 0.925 C = 31
    - 0.155 C = 31
-   - C = 31 / 0.155 = **200 taka**
+   - C = 31 / 0.155 = **২০০ টাকা**
 
-   Check: SP₁ = 185. New cost = 180, 20% gain → 216. 216 − 185 = 31 ✓
+   যাচাই: SP₁ = 185। নতুন ক্রয়মূল্য = 180, ২০% লাভে → 216। 216 − 185 = 31 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 50 → difference = 0.155 × 50 = 7.75
-   - (b) 125 → difference = 19.375
-   - (d) 300 → difference = 46.5
+   - (a) ৫০ → পার্থক্য = 0.155 × 50 = 7.75
+   - (b) ১২৫ → পার্থক্য = 19.375
+   - (d) ৩০০ → পার্থক্য = 46.5
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Write every price in terms of **one** unknown (the original CP) and subtract.
-   - A gain on a *new* cost is taken on the new cost (1.2 × 0.9C), not on the old one.
-   - Option-testing works well here: only C = 200 makes the difference exactly 31.
+   - প্রতিটি দামকে **একটিমাত্র** অজানার (মূল CP-এর) ভাষায় লিখে তারপর বিয়োগ করুন।
+   - *নতুন* ক্রয়মূল্যের উপর লাভ হলে তা নতুন ক্রয়মূল্যের উপরেই বসে (1.2 × 0.9C), পুরোনোটির উপর নয়।
+   - এখানে অপশন বসিয়ে দেখাও ভালো কাজ করে: কেবল C = 200-ই পার্থক্য ঠিক ৩১ করে।
 
    </blockquote>
    </details>
@@ -4336,27 +4336,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 50.** A 10% profit means the selling price 55 is 110% of the cost, so the cost = 55 ÷ 1.10 = 50 taka.
+   **সঠিক উত্তর: (ক) ৫০।** ১০% লাভ মানে বিক্রয়মূল্য ৫৫ হলো ক্রয়মূল্যের ১১০%, তাই ক্রয়মূল্য = 55 ÷ 1.10 = ৫০ টাকা।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Profit % is measured on the *cost price* (CP).
+   শতকরা লাভ মাপা হয় *ক্রয়মূল্যের* (CP) উপর।
 
-   - SP = CP + 10% of CP = 1.10 CP
-   - 1.10 CP = 55 → CP = 55 × 100 / 110 = **50 taka**
+   - SP = CP + CP-এর ১০% = 1.10 CP
+   - 1.10 CP = 55 → CP = 55 × 100 / 110 = **৫০ টাকা**
 
-   Check: 10% of 50 = 5, and 50 + 5 = 55 ✓
+   যাচাই: ৫০-এর ১০% = ৫, আর 50 + 5 = 55 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) 110: that is the "110%" figure, not a price; it is more than the SP.
-   - (গ) 45: 10% of 45 = 4.5, giving SP 49.5.
-   - (ঘ) 60: more than 55, so selling at 55 would be a loss.
+   - (খ) ১১০: এটি “১১০%” সংখ্যাটি, কোনো দাম নয়; তা ছাড়া এটি SP-এর চেয়েও বেশি।
+   - (গ) ৪৫: ৪৫-এর ১০% = 4.5, তাতে SP হয় 49.5।
+   - (ঘ) ৬০: ৫৫-এর চেয়ে বেশি, তাই ৫৫ টাকায় বিক্রি করলে ক্ষতি হতো।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - CP = SP × 100 / (100 + gain%) ; CP = SP × 100 / (100 − loss%)
-   - Trap: 55 − 10% of 55 = 49.5 is wrong, because the 10% is on CP, not SP.
+   - CP = SP × 100 / (100 + শতকরা লাভ) ; CP = SP × 100 / (100 − শতকরা ক্ষতি)
+   - ফাঁদ: 55 − ৫৫-এর ১০% = 49.5 ভুল, কারণ ১০% বসে CP-এর উপর, SP-এর উপর নয়।
 
    </blockquote>
    </details>
