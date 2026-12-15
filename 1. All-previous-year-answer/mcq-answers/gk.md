@@ -2882,28 +2882,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (gha) Sector 11.** Taramon Bibi fought in Sector 11 during the 1971 Liberation War and received the *Bir Protik* gallantry title.
+   **সঠিক উত্তর: (ঘ) ১১ নম্বর সেক্টর।** তারামন বিবি ১৯৭১ সালের মুক্তিযুদ্ধে ১১ নম্বর সেক্টরে যুদ্ধ করেন এবং *বীর প্রতীক* খেতাব লাভ করেন।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   Taramon Bibi came from Shankar Madhabpur village in Rajibpur upazila, Kurigram. This area was in Sector 11. Havildar Muhit of Sector 11 took her into the camp, where she first cooked and then learned to use weapons. She later fought in battles under Sector 11 commander Major Abu Taher and also worked as a spy. The government announced her Bir Protik title in 1973, but it was handed to her only on 19 December 1995 after she was found living in poverty. She died on 1 December 2018.
+   তারামন বিবির বাড়ি কুড়িগ্রামের রাজীবপুর উপজেলার শংকর মাধবপুর গ্রামে। এই এলাকা ছিল ১১ নম্বর সেক্টরে। ১১ নম্বর সেক্টরের হাবিলদার মুহিত তাঁকে ক্যাম্পে নিয়ে যান, যেখানে প্রথমে তিনি রান্নার কাজ করতেন, পরে অস্ত্র চালানো শেখেন। এরপর সেক্টর কমান্ডার মেজর আবু তাহেরের অধীনে তিনি যুদ্ধে অংশ নেন এবং গুপ্তচরের কাজও করেন। সরকার ১৯৭৩ সালে তাঁর বীর প্রতীক খেতাব ঘোষণা করলেও দারিদ্র্যের মধ্যে তাঁর সন্ধান পাওয়ার পর ১৯৯৫ সালের ১৯ ডিসেম্বর তা তাঁর হাতে তুলে দেওয়া হয়। তিনি মারা যান ২০১৮ সালের ১ ডিসেম্বর।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka) Sector 9: covered Barisal-Patuakhali-Khulna area.
-   - (kha) Sector 4: covered the Sylhet area (east).
-   - (ga) Sector 8: covered the Kushtia-Jashore area (south-west).
+   - (ক) ৯ নম্বর সেক্টর: বরিশাল-পটুয়াখালী-খুলনা অঞ্চল।
+   - (খ) ৪ নম্বর সেক্টর: সিলেট অঞ্চল (পূর্বাঞ্চল)।
+   - (গ) ৮ নম্বর সেক্টর: কুষ্টিয়া-যশোর অঞ্চল (দক্ষিণ-পশ্চিম)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Taramon Bibi's sector | 11 |
-   | Home | Rajibpur, Kurigram |
-   | Title | Bir Protik |
-   | Award handed over | 19 December 1995 |
-   | Other woman Bir Protik | Dr. Sitara Begum (Sector 2, field hospital) |
-   | Sector 11 commanders | Abu Taher, then M. Hamidullah Khan |
+   | তারামন বিবির সেক্টর | ১১ |
+   | বাড়ি | রাজীবপুর, কুড়িগ্রাম |
+   | খেতাব | বীর প্রতীক |
+   | খেতাব হস্তান্তর | ১৯ ডিসেম্বর ১৯৯৫ |
+   | অপর নারী বীর প্রতীক | ডা. সিতারা বেগম (২ নম্বর সেক্টর, ফিল্ড হাসপাতাল) |
+   | ১১ নম্বর সেক্টরের কমান্ডার | আবু তাহের, পরে এম হামিদুল্লাহ খান |
 
    </blockquote>
    </details>
@@ -2921,30 +2921,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ga) the President.** Under Article 72 of the Constitution, the President summons (calls), prorogues (ends a session) and dissolves Parliament by public notice.
+   **সঠিক উত্তর: (গ) রাষ্ট্রপতি।** সংবিধানের ৭২ অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রজ্ঞাপনের মাধ্যমে সংসদ আহ্বান করেন, অধিবেশন সমাপ্ত (প্রোরোগ) করেন এবং সংসদ ভেঙে দেন।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   A *session* of Parliament is a period when members sit and work. Article 72(1) says Parliament shall be summoned, prorogued and dissolved by the President. When calling it, the President also fixes the time and place of the first sitting. The gap between two sessions must not be more than 60 days. In practice the President acts on the Prime Minister's advice (Article 48(3)), but the legal power belongs to the President. After a general election, the first sitting must be called within 30 days of the result.
+   সংসদের *অধিবেশন* হলো সেই সময়, যখন সদস্যরা বসেন ও কাজ করেন। ৭২(১) অনুচ্ছেদে বলা আছে, রাষ্ট্রপতিই সংসদ আহ্বান, সমাপ্ত ও ভেঙে দেবেন। আহ্বানের সময় রাষ্ট্রপতি প্রথম বৈঠকের সময় ও স্থানও নির্ধারণ করেন। দুই অধিবেশনের মধ্যে ব্যবধান ৬০ দিনের বেশি হতে পারবে না। বাস্তবে রাষ্ট্রপতি প্রধানমন্ত্রীর পরামর্শে কাজ করেন (৪৮(৩) অনুচ্ছেদ), তবে আইনি ক্ষমতাটি রাষ্ট্রপতিরই। সাধারণ নির্বাচনের পর ফল ঘোষণার ৩০ দিনের মধ্যে প্রথম বৈঠক আহ্বান করতে হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka) Speaker: presides over (runs) the sittings once Parliament meets, but does not summon it.
-   - (kha) Prime Minister: gives advice, but the order is issued by the President.
-   - (gha) Chief Justice: heads the judiciary; has no role in calling Parliament.
+   - (ক) স্পিকার: সংসদ বসার পর বৈঠক পরিচালনা করেন, কিন্তু সংসদ আহ্বান করেন না।
+   - (খ) প্রধানমন্ত্রী: পরামর্শ দেন, তবে আদেশ জারি করেন রাষ্ট্রপতি।
+   - (ঘ) প্রধান বিচারপতি: বিচার বিভাগের প্রধান; সংসদ আহ্বানে কোনো ভূমিকা নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Article 65 | Establishment of Parliament (Jatiya Sangsad) |
-   | Article 72 | Sessions of Parliament |
-   | Who summons / prorogues / dissolves | President |
-   | Max gap between two sessions | 60 days |
-   | First sitting after election | within 30 days of the result |
-   | Term of Parliament | 5 years from the first sitting |
-   | Election after dissolution | within 90 days |
-   | Quorum | 60 members |
+   | অনুচ্ছেদ ৬৫ | সংসদ (জাতীয় সংসদ) প্রতিষ্ঠা |
+   | অনুচ্ছেদ ৭২ | সংসদের অধিবেশন |
+   | কে আহ্বান / সমাপ্ত / ভেঙে দেন | রাষ্ট্রপতি |
+   | দুই অধিবেশনের সর্বোচ্চ ব্যবধান | ৬০ দিন |
+   | নির্বাচনের পর প্রথম বৈঠক | ফল ঘোষণার ৩০ দিনের মধ্যে |
+   | সংসদের মেয়াদ | প্রথম বৈঠক থেকে ৫ বছর |
+   | ভেঙে দেওয়ার পর নির্বাচন | ৯০ দিনের মধ্যে |
+   | কোরাম | ৬০ জন সদস্য |
 
    </blockquote>
    </details>
@@ -2962,28 +2962,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ga) Lalmonirhat.** The Dahagram-Angarpota enclave is in Patgram upazila of Lalmonirhat district.
+   **সঠিক উত্তর: (গ) লালমনিরহাট।** দহগ্রাম-আঙ্গরপোতা ছিটমহল লালমনিরহাট জেলার পাটগ্রাম উপজেলায় অবস্থিত।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   An *enclave* (chhitmahal) is a piece of one country's land that is surrounded by another country. Dahagram-Angarpota is Bangladeshi land surrounded by India's Cooch Behar district, only about 200 m from the main border. It is part of Patgram upazila in Lalmonirhat. It is connected to the mainland by the Tin Bigha Corridor. It was the largest Bangladeshi enclave, and it stayed with Bangladesh in the 2015 enclave exchange.
+   *ছিটমহল* হলো এক দেশের এমন একখণ্ড ভূমি, যা চারদিকে আরেক দেশ দিয়ে ঘেরা। দহগ্রাম-আঙ্গরপোতা বাংলাদেশের ভূখণ্ড, যা ভারতের কোচবিহার জেলা দিয়ে ঘেরা এবং মূল সীমান্ত থেকে মাত্র প্রায় ২০০ মিটার দূরে। এটি লালমনিরহাটের পাটগ্রাম উপজেলার অংশ। তিন বিঘা করিডোরের মাধ্যমে এটি মূল ভূখণ্ডের সঙ্গে যুক্ত। এটিই ছিল বৃহত্তম বাংলাদেশি ছিটমহল, আর ২০১৫ সালের ছিটমহল বিনিময়ে এটি বাংলাদেশের সঙ্গেই থেকে যায়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka) Nilphamari: a northern district, but Dahagram is not in it.
-   - (kha) Kurigram: had other enclaves, but not Dahagram.
-   - (gha) Dinajpur: not on the Patgram border.
+   - (ক) নীলফামারী: উত্তরাঞ্চলের একটি জেলা, তবে দহগ্রাম এর মধ্যে নয়।
+   - (খ) কুড়িগ্রাম: এখানে অন্য ছিটমহল ছিল, দহগ্রাম নয়।
+   - (ঘ) দিনাজপুর: পাটগ্রাম সীমান্তে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Dahagram-Angarpota | Patgram, Lalmonirhat |
-   | Link to mainland | Tin Bigha Corridor (opened 26 June 1992; 24 hours since 2011) |
-   | Enclave exchange | midnight of 31 July 2015 |
-   | Indian enclaves that came to Bangladesh | 111 |
-   | Bangladeshi enclaves that went to India | 51 |
-   | Based on | Land Boundary Agreement 1974 (Mujib-Indira) and its 2011 protocol |
+   | দহগ্রাম-আঙ্গরপোতা | পাটগ্রাম, লালমনিরহাট |
+   | মূল ভূখণ্ডের সঙ্গে সংযোগ | তিন বিঘা করিডোর (চালু ২৬ জুন ১৯৯২; ২০১১ সাল থেকে ২৪ ঘণ্টা) |
+   | ছিটমহল বিনিময় | ৩১ জুলাই ২০১৫ মধ্যরাত |
+   | বাংলাদেশে আসা ভারতীয় ছিটমহল | ১১১টি |
+   | ভারতে যাওয়া বাংলাদেশি ছিটমহল | ৫১টি |
+   | ভিত্তি | স্থলসীমান্ত চুক্তি ১৯৭৪ (মুজিব-ইন্দিরা) ও এর ২০১১ সালের প্রোটোকল |
 
    </blockquote>
    </details>
@@ -3000,26 +3000,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ka) 7 March 1973.** The first general election of the national Parliament of independent Bangladesh was held on 7 March 1973.
+   **সঠিক উত্তর: (ক) ৭ মার্চ ১৯৭৩।** স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম সাধারণ নির্বাচন অনুষ্ঠিত হয় ১৯৭৩ সালের ৭ মার্চ।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   After the Constitution came into force in December 1972, elections were held for the 300 general seats of the first Jatiya Sangsad (national Parliament). Voting took place on 7 March 1973. The Awami League led by Bangabandhu Sheikh Mujibur Rahman won 293 of the 300 seats, and turnout was about 55%. The first session of this Parliament sat on 7 April 1973.
+   ১৯৭২ সালের ডিসেম্বরে সংবিধান কার্যকর হওয়ার পর প্রথম জাতীয় সংসদের ৩০০টি সাধারণ আসনে নির্বাচন অনুষ্ঠিত হয়। ভোটগ্রহণ হয় ১৯৭৩ সালের ৭ মার্চ। বঙ্গবন্ধু শেখ মুজিবুর রহমানের নেতৃত্বাধীন আওয়ামী লীগ ৩০০ আসনের মধ্যে ২৯৩টিতে জয়ী হয়, আর ভোট পড়ে প্রায় ৫৫ শতাংশ। এই সংসদের প্রথম অধিবেশন বসে ১৯৭৩ সালের ৭ এপ্রিল।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (kha) 8 March 1973: one day late.
-   - (ga) 6 April 1973 and (gha) 11 April 1973: around the time Parliament first met (7 April), not the polling date.
+   - (খ) ৮ মার্চ ১৯৭৩: একদিন পরের তারিখ।
+   - (গ) ৬ এপ্রিল ১৯৭৩ ও (ঘ) ১১ এপ্রিল ১৯৭৩: সংসদের প্রথম বৈঠকের (৭ এপ্রিল) আশপাশের সময়, ভোটের তারিখ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | 1st parliamentary election | 7 March 1973 |
-   | Seats won by Awami League | 293 of 300 |
-   | First sitting of 1st Parliament | 7 April 1973 |
-   | First Speaker | Muhammadullah (Constituent Assembly: Shah Abdul Hamid) |
-   | Seats reserved for women (1st Parliament) | 15 |
+   | ১ম সংসদ নির্বাচন | ৭ মার্চ ১৯৭৩ |
+   | আওয়ামী লীগের প্রাপ্ত আসন | ৩০০-র মধ্যে ২৯৩ |
+   | ১ম সংসদের প্রথম বৈঠক | ৭ এপ্রিল ১৯৭৩ |
+   | প্রথম স্পিকার | মোহাম্মদউল্লাহ (গণপরিষদে: শাহ আব্দুল হামিদ) |
+   | নারীদের সংরক্ষিত আসন (১ম সংসদ) | ১৫ |
 
    </blockquote>
    </details>
@@ -3036,32 +3036,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (gha) all three of the above.** Food security depends on food being available, people having the money to buy it, and its price being within reach — so all three listed points must be considered.
+   **সঠিক উত্তর: (ঘ) উপরের তিনটিই।** খাদ্য নিরাপত্তা নির্ভর করে খাদ্যের প্রাপ্যতা, তা কেনার মতো মানুষের সামর্থ্য এবং দাম নাগালের মধ্যে থাকার ওপর — তাই উল্লিখিত তিনটি বিষয়ই বিবেচনায় নিতে হবে।
 
-   **Why this is right**
+   **কেন এটিই সঠিক**
 
-   The FAO (Food and Agriculture Organization of the UN) defines food security as a state in which *all people, at all times, have physical and economic access to enough safe and nutritious food* for an active and healthy life. From this definition come the main dimensions:
+   এফএও (জাতিসংঘের খাদ্য ও কৃষি সংস্থা) খাদ্য নিরাপত্তার সংজ্ঞা দেয় এমন একটি অবস্থা হিসেবে, যেখানে *সব মানুষ, সব সময়, সক্রিয় ও সুস্থ জীবনের জন্য পর্যাপ্ত নিরাপদ ও পুষ্টিকর খাদ্যে শারীরিক ও অর্থনৈতিকভাবে প্রবেশাধিকার পায়*। এই সংজ্ঞা থেকেই আসে প্রধান মাত্রাগুলো:
 
-   - *Availability*: is enough food produced or imported? (option ga, easy availability)
-   - *Access*: can people get it — do they have the income or purchasing power? (option kha, purchasing power; and option ka, the price of food, which decides whether people can afford it)
-   - *Utilisation*: can the body use the food well (safe water, health, nutrition)?
-   - *Stability*: does supply and access stay steady over time, even during floods or price shocks?
+   - *প্রাপ্যতা*: পর্যাপ্ত খাদ্য উৎপাদিত বা আমদানি হচ্ছে কি? (অপশন গ, সহজলভ্যতা)
+   - *প্রবেশাধিকার*: মানুষ কি তা পেতে পারে — তাদের আয় বা ক্রয়ক্ষমতা আছে কি? (অপশন খ, ক্রয়ক্ষমতা; এবং অপশন ক, খাদ্যের দাম, যা ঠিক করে মানুষ তা কিনতে পারবে কি না)
+   - *ব্যবহারযোগ্যতা*: শরীর কি খাদ্যটি ঠিকভাবে কাজে লাগাতে পারে (নিরাপদ পানি, স্বাস্থ্য, পুষ্টি)?
+   - *স্থিতিশীলতা*: সরবরাহ ও প্রবেশাধিকার কি সময়ের সঙ্গে স্থিতিশীল থাকে, এমনকি বন্যা বা দামের ধাক্কার সময়েও?
 
-   Because price, purchasing power and availability are all parts of this definition, none of them alone is enough.
+   যেহেতু দাম, ক্রয়ক্ষমতা ও প্রাপ্যতা— সবই এই সংজ্ঞার অংশ, তাই এর কোনো একটিই যথেষ্ট নয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ka), (kha), (ga) alone: each is only one part; a country with cheap food that is not available, or available food that people cannot afford, is not food secure.
+   - (ক), (খ), (গ) আলাদাভাবে: প্রতিটিই কেবল একটি দিক; যে দেশে খাদ্যের দাম কম কিন্তু খাদ্যই পাওয়া যায় না, কিংবা খাদ্য আছে কিন্তু মানুষ কিনতে পারে না, সে দেশ খাদ্যনিরাপদ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | বিষয় | উত্তর |
    |---|---|
-   | Standard definition from | World Food Summit, 1996 (FAO, Rome) |
-   | Four pillars | Availability, Access, Utilisation, Stability |
-   | FAO headquarters | Rome, Italy |
-   | World Food Day | 16 October |
-   | UN SDG on hunger | SDG 2: Zero Hunger |
+   | প্রচলিত সংজ্ঞা এসেছে | বিশ্ব খাদ্য সম্মেলন, ১৯৯৬ (এফএও, রোম) |
+   | চারটি স্তম্ভ | প্রাপ্যতা, প্রবেশাধিকার, ব্যবহারযোগ্যতা, স্থিতিশীলতা |
+   | এফএওর সদর দপ্তর | রোম, ইতালি |
+   | বিশ্ব খাদ্য দিবস | ১৬ অক্টোবর |
+   | ক্ষুধা নিয়ে জাতিসংঘের এসডিজি | এসডিজি ২: জিরো হাঙ্গার |
 
    </blockquote>
    </details>
@@ -3078,35 +3078,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (as per the exam key): (ka) 3,715 km.** Older Bangladeshi textbooks and guide books give the Bangladesh-India border as 3,715 km, and this is the answer the exam expected. Note that newer official figures are larger.
+   **সঠিক উত্তর (পরীক্ষার উত্তরপত্র অনুযায়ী): (ক) ৩,৭১৫ কিলোমিটার।** বাংলাদেশের পুরোনো পাঠ্যবই ও গাইড বইয়ে বাংলাদেশ-ভারত সীমান্তের দৈর্ঘ্য ৩,৭১৫ কিলোমিটার বলা আছে, আর পরীক্ষায় এই উত্তরটিই প্রত্যাশিত। তবে লক্ষণীয়, নতুন সরকারি হিসাবগুলো এর চেয়ে বড়।
 
-   **Why this is right (and the catch)**
+   **কেন এটিই সঠিক (এবং যেখানে গোলমাল)**
 
-   A *border* is the land line that separates two countries. Bangladesh shares land borders with only two countries: India (on three sides) and Myanmar (in the south-east). Many school books and job-exam guides list: border with India 3,715 km, with Myanmar 280 km. That is why the key marks (ka). However, newer measurements are different:
+   *সীমান্ত* হলো দুই দেশকে আলাদা করা স্থলরেখা। বাংলাদেশের স্থলসীমান্ত আছে মাত্র দুটি দেশের সঙ্গে: ভারত (তিন দিকে) ও মিয়ানমার (দক্ষিণ-পূর্বে)। বহু পাঠ্যবই ও চাকরির পরীক্ষার গাইডে লেখা থাকে: ভারতের সঙ্গে সীমান্ত ৩,৭১৫ কিলোমিটার, মিয়ানমারের সঙ্গে ২৮০ কিলোমিটার। সে কারণেই উত্তরপত্রে (ক) চিহ্নিত। তবে নতুন পরিমাপ ভিন্ন:
 
-   - Border Guard Bangladesh (BGB) and most newer Bangladeshi sources: about 4,156 km.
-   - India's Home Ministry: 4,096.7 km.
-   - Many guide books still print both figures together: "4,156 or 3,715 km".
+   - বর্ডার গার্ড বাংলাদেশ (বিজিবি) ও বেশির ভাগ নতুন বাংলাদেশি উৎস: প্রায় ৪,১৫৬ কিলোমিটার।
+   - ভারতের স্বরাষ্ট্র মন্ত্রণালয়: ৪,০৯৬.৭ কিলোমিটার।
+   - অনেক গাইড বইয়ে এখনো দুটি সংখ্যাই একসঙ্গে ছাপা হয়: ‘৪,১৫৬ অথবা ৩,৭১৫ কিলোমিটার’।
 
-   So option (gha) 4,100 km is actually close to India's official figure. If an exam lists 4,156 km, choose that; if it lists only these four options, the expected answer is 3,715 km.
+   অর্থাৎ (ঘ) ৪,১০০ কিলোমিটার অপশনটি আসলে ভারতের সরকারি হিসাবের কাছাকাছি। কোনো পরীক্ষায় যদি ৪,১৫৬ কিলোমিটার অপশন থাকে, সেটিই বেছে নিতে হবে; আর যদি কেবল এই চারটি অপশন থাকে, প্রত্যাশিত উত্তর ৩,৭১৫ কিলোমিটার।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (kha) 2,015 km: far too short.
-   - (ga) 4,500 km: too long.
-   - (gha) 4,100 km: close to India's own measurement, but not the textbook figure the key uses.
+   - (খ) ২,০১৫ কিলোমিটার: অনেক কম।
+   - (গ) ৪,৫০০ কিলোমিটার: অনেক বেশি।
+   - (ঘ) ৪,১০০ কিলোমিটার: ভারতের নিজস্ব পরিমাপের কাছাকাছি, তবে উত্তরপত্রে ব্যবহৃত পাঠ্যবইয়ের সংখ্যা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Figure |
+   | বিষয় | পরিমাণ |
    |---|---|
-   | Border with India (textbook) | 3,715 km |
-   | Border with India (BGB, newer) | about 4,156 km |
-   | Border with Myanmar | about 271-280 km |
-   | Indian states on the border | West Bengal, Assam, Meghalaya, Tripura, Mizoram |
-   | Longest border with Bangladesh (Indian state) | West Bengal |
-   | Bangladeshi districts on the Indian border | 30 |
-   | Coastline (textbook) | 716 km |
+   | ভারতের সঙ্গে সীমান্ত (পাঠ্যবই) | ৩,৭১৫ কিলোমিটার |
+   | ভারতের সঙ্গে সীমান্ত (বিজিবি, নতুন) | প্রায় ৪,১৫৬ কিলোমিটার |
+   | মিয়ানমারের সঙ্গে সীমান্ত | প্রায় ২৭১-২৮০ কিলোমিটার |
+   | সীমান্তবর্তী ভারতীয় রাজ্য | পশ্চিমবঙ্গ, আসাম, মেঘালয়, ত্রিপুরা, মিজোরাম |
+   | বাংলাদেশের সঙ্গে দীর্ঘতম সীমান্ত (ভারতীয় রাজ্য) | পশ্চিমবঙ্গ |
+   | ভারতীয় সীমান্তবর্তী বাংলাদেশি জেলা | ৩০টি |
+   | উপকূলরেখা (পাঠ্যবই) | ৭১৬ কিলোমিটার |
 
    </blockquote>
    </details>
