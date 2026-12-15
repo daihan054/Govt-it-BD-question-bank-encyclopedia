@@ -14960,19 +14960,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Cuckoo (koel).** The koel is called *'অন্যপুষ্ট'* ("raised by others") because it does not raise its own young — it lays its eggs in a crow's nest and the crow hatches and feeds the chicks.
+   **সঠিক উত্তর: (খ) কোকিল।** কোকিলকে *‘অন্যপুষ্ট’* বলা হয়, কারণ সে নিজের বাচ্চা নিজে লালন করে না — সে কাকের বাসায় ডিম পেড়ে আসে, আর কাকই ডিম ফুটিয়ে ছানাদের খাওয়ায়।
 
-   This habit is called **brood parasitism**: one bird uses another species to raise its babies. The Asian koel (*Eudynamys scolopaceus*), the common cuckoo of Bangladesh, mainly uses the **house crow** as its host. The female koel slips her egg into the crow's nest during the crow's breeding season, and the crow, not knowing, raises the koel chick as its own. Bengali dictionaries list words such as *'পরভৃত'*, *'পরপুষ্ট'* and *'অন্যপুষ্ট'* as names for the koel, all meaning "nourished by others".
+   এই স্বভাবকে বলা হয় **ব্রুড প্যারাসাইটিজম**: এক পাখি নিজের বাচ্চা বড় করতে অন্য প্রজাতিকে কাজে লাগায়। বাংলাদেশের পরিচিত কোকিল, এশীয় কোকিল (*Eudynamys scolopaceus*), মূলত **পাতিকাককে** পোষক হিসেবে বেছে নেয়। কাকের প্রজনন মৌসুমে স্ত্রী কোকিল কাকের বাসায় চুপিসারে ডিম রেখে আসে, আর কাক না বুঝেই কোকিলছানাকে নিজের সন্তানের মতো বড় করে। বাংলা অভিধানে কোকিলের নাম হিসেবে *‘পরভৃত’*, *‘পরপুষ্ট’* ও *‘অন্যপুষ্ট’* শব্দগুলো আছে, যার সবগুলোর অর্থই “অন্যের দ্বারা প্রতিপালিত”।
 
-   **Why the other options are wrong:**
-   - (ক) Crow — the crow is the **host** that does the raising, not the bird raised by others.
-   - (গ) Pigeon — builds its own nest and feeds its own young with "pigeon milk".
-   - (ঘ) Cockatoo — a parrot that nests in tree holes and raises its own chicks.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) কাক — কাক তো **পোষক**, যে লালনপালন করে; অন্যের দ্বারা পালিত পাখি নয়।
+   - (গ) কবুতর — নিজেই বাসা বাঁধে এবং “পিজিয়ন মিল্ক” দিয়ে নিজের ছানা খাওয়ায়।
+   - (ঘ) ককাটু — এক ধরনের টিয়াজাতীয় পাখি, গাছের কোটরে বাসা বাঁধে ও নিজের ছানা নিজেই পালে।
 
-   **Remember for the exam:**
-   - Koel is famous for its call in spring, so it is also called *'বসন্তদূত'* (messenger of spring) and *'পিক'*.
-   - Scientific name of Asian koel: *Eudynamys scolopaceus*.
-   - National bird of Bangladesh: **Doel (magpie robin)**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বসন্তে ডাকের জন্য কোকিল বিখ্যাত, তাই একে *‘বসন্তদূত’* ও *‘পিক’*-ও বলা হয়।
+   - এশীয় কোকিলের বৈজ্ঞানিক নাম: *Eudynamys scolopaceus*।
+   - বাংলাদেশের জাতীয় পাখি: **দোয়েল**।
 
    </blockquote>
    </details>
@@ -14989,19 +14989,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) A protein.** Collagen is a fibrous structural protein and the most abundant protein in the human body.
+   **সঠিক উত্তর: (খ) একটি প্রোটিন।** কোলাজেন একটি তন্তুময় গাঠনিক প্রোটিন এবং মানবদেহের সবচেয়ে প্রাচুর্যপূর্ণ প্রোটিন।
 
-   A *protein* is a large molecule built from chains of amino acids. Collagen makes up about 25–35% of all the protein in the body. Three long chains wind around each other to make a strong rope-like **triple helix**, which gives tissues their strength and stretch-resistance. It is the main protein of the **connective tissues** — skin, bones, tendons, ligaments, cartilage and blood vessels. More than 90% of the body's collagen is **type I**.
+   *প্রোটিন* হলো অ্যামাইনো অ্যাসিডের শৃঙ্খল দিয়ে গড়া বড় অণু। দেহের মোট প্রোটিনের প্রায় ২৫-৩৫% কোলাজেন। তিনটি লম্বা শৃঙ্খল একে অপরকে পেঁচিয়ে দড়ির মতো শক্ত **ট্রিপল হেলিক্স** গঠন করে, যা কলাকে দৃঢ়তা দেয় ও টান সহ্য করার ক্ষমতা জোগায়। এটি **যোজক কলার** প্রধান প্রোটিন — ত্বক, হাড়, টেন্ডন, লিগামেন্ট, তরুণাস্থি ও রক্তনালির। দেহের কোলাজেনের ৯০%-এর বেশি হলো **টাইপ ওয়ান**।
 
-   **Why the other options are wrong:**
-   - (ক) A carbohydrate — carbohydrates are sugars and starches (e.g. glucose, glycogen, cellulose).
-   - (গ) A lipid — lipids are fats and oils (e.g. triglycerides, cholesterol).
-   - (ঘ) A nucleic acid — DNA and RNA, which store and carry genetic information.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) একটি শর্করা — শর্করা হলো চিনি ও স্টার্চজাতীয় পদার্থ (যেমন গ্লুকোজ, গ্লাইকোজেন, সেলুলোজ)।
+   - (গ) একটি লিপিড — লিপিড হলো চর্বি ও তেল (যেমন ট্রাইগ্লিসারাইড, কোলেস্টেরল)।
+   - (ঘ) একটি নিউক্লিক অ্যাসিড — ডিএনএ ও আরএনএ, যারা বংশগতির তথ্য সংরক্ষণ ও বহন করে।
 
-   **Remember for the exam:**
-   - Vitamin C is needed to make collagen; lack of it causes **scurvy** (bleeding gums, weak skin).
-   - **Keratin** — protein of hair, nails and horns. **Haemoglobin** — protein that carries oxygen in blood. **Insulin** — a protein hormone.
-   - Gelatine is made by boiling collagen.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - কোলাজেন তৈরিতে ভিটামিন সি লাগে; এর অভাবে হয় **স্কার্ভি** (মাড়ি থেকে রক্তপাত, দুর্বল ত্বক)।
+   - **কেরাটিন** — চুল, নখ ও শিঙের প্রোটিন। **হিমোগ্লোবিন** — রক্তে অক্সিজেন বহনকারী প্রোটিন। **ইনসুলিন** — একটি প্রোটিন হরমোন।
+   - কোলাজেন ফুটিয়ে জেলাটিন তৈরি করা হয়।
 
    </blockquote>
    </details>
@@ -15019,25 +15019,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Curie.** The curie (Ci) is the traditional unit of radioactivity; the SI unit is the becquerel (Bq).
+   **সঠিক উত্তর: (খ) কুরি।** কুরি (Ci) হলো তেজস্ক্রিয়তার প্রচলিত একক; এর এসআই একক বেকেরেল (Bq)।
 
-   *Radioactivity* (activity) means how many unstable atomic nuclei break down (decay) every second. One **becquerel** = 1 decay per second. One **curie** = $3.7 \times 10^{10}$ decays per second, which is about the activity of 1 gram of radium. So 1 Ci = 37 GBq. The curie is named after Marie and Pierre Curie; the becquerel is named after Henri Becquerel, who discovered radioactivity in 1896.
+   *তেজস্ক্রিয়তা* (সক্রিয়তা) বলতে বোঝায় প্রতি সেকেন্ডে কতগুলো অস্থিতিশীল নিউক্লিয়াস ভেঙে (ক্ষয়ে) যাচ্ছে। এক **বেকেরেল** = প্রতি সেকেন্ডে ১টি ক্ষয়। এক **কুরি** = প্রতি সেকেন্ডে $3.7 \times 10^{10}$ ক্ষয়, যা প্রায় ১ গ্রাম রেডিয়ামের সক্রিয়তার সমান। অর্থাৎ ১ Ci = ৩৭ GBq। কুরি এককের নামকরণ মেরি ও পিয়েরে কুরির নামে; বেকেরেলের নামকরণ অঁরি বেকেরেলের নামে, যিনি ১৮৯৬ সালে তেজস্ক্রিয়তা আবিষ্কার করেন।
 
-   **Why the other options are wrong:**
-   - (ক) Roentgen — a unit of **exposure** to X-rays or gamma rays (charge made in air), not of activity.
-   - (গ) Henry — SI unit of **inductance** in electricity.
-   - (ঘ) Radium — a radioactive **element**, not a unit.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) রন্টজেন — এক্স-রে বা গামা রশ্মির **সংস্পর্শের** একক (বাতাসে উৎপন্ন আধান), সক্রিয়তার নয়।
+   - (গ) হেনরি — বিদ্যুতে **আবেশাঙ্কের** এসআই একক।
+   - (ঘ) রেডিয়াম — একটি তেজস্ক্রিয় **মৌল**, কোনো একক নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quantity | Old unit | SI unit |
+   | রাশি | পুরোনো একক | এসআই একক |
    |---|---|---|
-   | Activity (radioactivity) | Curie (Ci) | Becquerel (Bq) |
-   | Absorbed dose | Rad | Gray (Gy) = 1 J/kg |
-   | Dose equivalent | Rem | Sievert (Sv) |
-   | Exposure | Roentgen (R) | Coulomb per kg |
+   | সক্রিয়তা (তেজস্ক্রিয়তা) | কুরি (Ci) | বেকেরেল (Bq) |
+   | শোষিত ডোজ | র‍্যাড | গ্রে (Gy) = ১ J/kg |
+   | ডোজ সমতুল্য | রেম | সিভার্ট (Sv) |
+   | সংস্পর্শ | রন্টজেন (R) | কুলম্ব প্রতি কেজি |
 
-   - Radioactive rays: alpha (α, helium nucleus), beta (β, electron), gamma (γ, electromagnetic wave — most penetrating).
+   - তেজস্ক্রিয় রশ্মি: আলফা (α, হিলিয়াম নিউক্লিয়াস), বিটা (β, ইলেকট্রন), গামা (γ, তড়িৎচুম্বকীয় তরঙ্গ — ভেদনক্ষমতা সবচেয়ে বেশি)।
 
    </blockquote>
    </details>
@@ -15048,22 +15048,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: Cadmium** (other common materials are boron and hafnium). Control rods are made of materials that absorb neutrons, and cadmium is a strong neutron absorber.
+   **সঠিক উত্তর: ক্যাডমিয়াম** (অন্য প্রচলিত উপাদান বোরন ও হাফনিয়াম)। নিয়ন্ত্রণ দণ্ড এমন পদার্থ দিয়ে তৈরি হয় যারা নিউট্রন শোষণ করে, আর ক্যাডমিয়াম একটি শক্তিশালী নিউট্রন শোষক।
 
-   In a nuclear reactor, uranium-235 nuclei split (fission) when hit by neutrons, and each split releases more neutrons, which split more nuclei — a **chain reaction**. If too many neutrons are free, the reaction runs out of control; if too few, it stops. **Control rods** solve this. Pushing them deeper into the core soaks up more neutrons and slows the reaction; pulling them out speeds it up. Dropping them in fully shuts the reactor down.
+   পারমাণবিক চুল্লিতে নিউট্রনের আঘাতে ইউরেনিয়াম-২৩৫ নিউক্লিয়াস ভেঙে যায় (ফিশন), আর প্রতিটি ভাঙনে আরও নিউট্রন বের হয়, যা আরও নিউক্লিয়াস ভাঙে — এটিই **শৃঙ্খল বিক্রিয়া**। মুক্ত নিউট্রন বেশি হয়ে গেলে বিক্রিয়া নিয়ন্ত্রণের বাইরে চলে যায়; আবার খুব কম হলে বিক্রিয়া থেমে যায়। **নিয়ন্ত্রণ দণ্ড** এই সমস্যার সমাধান করে। একে কোরের আরও ভেতরে ঠেলে দিলে বেশি নিউট্রন শোষিত হয় ও বিক্রিয়া ধীর হয়; বাইরে টেনে আনলে বিক্রিয়া দ্রুত হয়। পুরোপুরি ভেতরে ঢুকিয়ে দিলে চুল্লি বন্ধ হয়ে যায়।
 
-   Materials used in control rods: **cadmium**, **boron** (often as boron carbide), **hafnium**, and a **silver–indium–cadmium** alloy (common in pressurised water reactors).
+   নিয়ন্ত্রণ দণ্ডে ব্যবহৃত পদার্থ: **ক্যাডমিয়াম**, **বোরন** (প্রায়ই বোরন কার্বাইড হিসেবে), **হাফনিয়াম**, এবং **রুপা-ইন্ডিয়াম-ক্যাডমিয়াম** সংকর ধাতু (প্রেসারাইজড ওয়াটার রিঅ্যাক্টরে প্রচলিত)।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Part of reactor | Job | Common material |
+   | চুল্লির অংশ | কাজ | প্রচলিত পদার্থ |
    |---|---|---|
-   | Fuel | Undergoes fission | Uranium-235, Plutonium-239 |
-   | Control rod | Absorbs neutrons, controls rate | Cadmium, boron, hafnium |
-   | Moderator | Slows neutrons down | Heavy water (D₂O), graphite, ordinary water |
-   | Coolant | Carries heat away | Water, heavy water, liquid sodium, CO₂ |
+   | জ্বালানি | ফিশন ঘটে | ইউরেনিয়াম-২৩৫, প্লুটোনিয়াম-২৩৯ |
+   | নিয়ন্ত্রণ দণ্ড | নিউট্রন শোষণ করে, হার নিয়ন্ত্রণ করে | ক্যাডমিয়াম, বোরন, হাফনিয়াম |
+   | মডারেটর | নিউট্রনের গতি কমায় | ভারী পানি (D₂O), গ্রাফাইট, সাধারণ পানি |
+   | শীতলক | তাপ সরিয়ে নেয় | পানি, ভারী পানি, তরল সোডিয়াম, CO₂ |
 
-   - Bangladesh's first nuclear power plant: **Rooppur** (Pabna), built with Russian help.
+   - বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র: **রূপপুর** (পাবনা), রাশিয়ার সহায়তায় নির্মিত।
 
    </blockquote>
    </details>
@@ -15074,18 +15074,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: When light goes from a denser medium to a rarer medium and the angle of incidence is greater than the critical angle.** Both conditions must be true; then no light passes out and all of it reflects back into the denser medium.
+   **সঠিক উত্তর: যখন আলো ঘন মাধ্যম থেকে হালকা মাধ্যমে যায় এবং আপতন কোণ সংকট কোণের চেয়ে বড় হয়।** দুটি শর্তই পূরণ হতে হবে; তখন কোনো আলোই বেরিয়ে যেতে পারে না, পুরোটাই ঘন মাধ্যমে ফিরে আসে।
 
-   When light passes from a denser medium (higher refractive index, e.g. glass or water) into a rarer one (lower refractive index, e.g. air), it bends **away** from the normal. As the angle of incidence grows, the refracted ray bends more and more. At one special angle, the refracted ray just skims along the surface (angle of refraction = 90°). This angle is the **critical angle** ($\theta_c$). If the angle of incidence becomes larger than $\theta_c$, the light cannot get out at all and is fully reflected inside — **total internal reflection** (TIR).
+   আলো ঘন মাধ্যম (প্রতিসরাঙ্ক বেশি, যেমন কাচ বা পানি) থেকে হালকা মাধ্যমে (প্রতিসরাঙ্ক কম, যেমন বাতাস) গেলে অভিলম্ব থেকে **দূরে** সরে বেঁকে যায়। আপতন কোণ যত বাড়ে, প্রতিসৃত রশ্মি তত বেশি বাঁকে। একটি বিশেষ কোণে প্রতিসৃত রশ্মি ঠিক তলের গা ঘেঁষে চলে যায় (প্রতিসরণ কোণ = ৯০°)। এই কোণটিই **সংকট কোণ** ($\theta_c$)। আপতন কোণ $\theta_c$-এর চেয়ে বড় হয়ে গেলে আলো আর বেরোতেই পারে না, পুরোপুরি ভেতরে প্রতিফলিত হয় — একেই বলে **পূর্ণ অভ্যন্তরীণ প্রতিফলন** (টিআইআর)।
 
-   ![Three rays in water hitting the water-air surface: the first refracts into air, the second at the critical angle runs along the surface, the third beyond the critical angle reflects totally back into the water](images/gk-total-internal-reflection-critical-angle.png)
-   *Figure: Refraction, the critical angle and total internal reflection. Source: Wikimedia Commons.*
+   ![পানির ভেতরের তিনটি রশ্মি পানি-বাতাসের তলে আঘাত করছে: প্রথমটি প্রতিসৃত হয়ে বাতাসে যাচ্ছে, দ্বিতীয়টি সংকট কোণে তলের গা ঘেঁষে চলছে, তৃতীয়টি সংকট কোণ ছাড়িয়ে যাওয়ায় পুরোপুরি পানিতেই প্রতিফলিত হচ্ছে](images/gk-total-internal-reflection-critical-angle.png)
+   *চিত্র: প্রতিসরণ, সংকট কোণ ও পূর্ণ অভ্যন্তরীণ প্রতিফলন। সূত্র: Wikimedia Commons.*
 
-   The critical angle follows $\sin\theta_c = \frac{n_2}{n_1}$ (rarer over denser). For glass to air it is about 42°, for water to air about 49°.
+   সংকট কোণ মেনে চলে $\sin\theta_c = \frac{n_2}{n_1}$ (হালকা মাধ্যমের প্রতিসরাঙ্ক ভাগ ঘন মাধ্যমের প্রতিসরাঙ্ক)। কাচ থেকে বাতাসে এটি প্রায় ৪২°, পানি থেকে বাতাসে প্রায় ৪৯°।
 
-   **Remember for the exam:**
-   - Uses of TIR: **optical fibre** (light trapped in the core by the lower-index cladding), sparkle of **diamond** (very small critical angle, about 24°), **mirage**, prism binoculars and periscopes.
-   - Light going from rarer to denser medium can never undergo TIR.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - টিআইআর-এর ব্যবহার: **অপটিক্যাল ফাইবার** (কম প্রতিসরাঙ্কের ক্ল্যাডিং আলোকে কোরের ভেতরে আটকে রাখে), **হীরার** ঝিলিক (সংকট কোণ অত্যন্ত ছোট, প্রায় ২৪°), **মরীচিকা**, প্রিজম বাইনোকুলার ও পেরিস্কোপ।
+   - হালকা মাধ্যম থেকে ঘন মাধ্যমে যাওয়া আলোয় কখনোই পূর্ণ অভ্যন্তরীণ প্রতিফলন হয় না।
 
    </blockquote>
    </details>
@@ -15102,21 +15102,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Curie.** The curie (Ci) is the traditional unit of radioactivity; its SI replacement is the becquerel (Bq).
+   **সঠিক উত্তর: (খ) কুরি।** কুরি (Ci) হলো তেজস্ক্রিয়তার প্রচলিত একক; এর এসআই বিকল্প বেকেরেল (Bq)।
 
-   Radioactivity is measured by counting how many nuclei decay each second. **1 becquerel** = 1 decay per second. **1 curie** = $3.7 \times 10^{10}$ decays per second (roughly the activity of 1 g of radium-226), so 1 Ci = 37 GBq. The curie honours Marie and Pierre Curie.
+   প্রতি সেকেন্ডে কতগুলো নিউক্লিয়াস ক্ষয়ে যাচ্ছে, তা গুনেই তেজস্ক্রিয়তা মাপা হয়। **১ বেকেরেল** = প্রতি সেকেন্ডে ১টি ক্ষয়। **১ কুরি** = প্রতি সেকেন্ডে $3.7 \times 10^{10}$ ক্ষয় (মোটামুটি ১ গ্রাম রেডিয়াম-২২৬-এর সক্রিয়তা), অর্থাৎ ১ Ci = ৩৭ GBq। কুরি এককটি মেরি ও পিয়েরে কুরির সম্মানে নামকরণ করা।
 
-   **Why the other options are wrong:**
-   - (ক) Roentgen — measures **exposure** (how much X-ray or gamma radiation ionises air), not how active a source is.
-   - (গ) Henry — SI unit of **inductance**.
-   - (ঘ) Radium — a radioactive **element** discovered by the Curies in 1898, not a unit.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) রন্টজেন — **সংস্পর্শ** মাপে (এক্স-রে বা গামা বিকিরণ বাতাসকে কতটা আয়নিত করে), উৎস কতটা সক্রিয় তা নয়।
+   - (গ) হেনরি — **আবেশাঙ্কের** এসআই একক।
+   - (ঘ) রেডিয়াম — ১৮৯৮ সালে কুরি দম্পতির আবিষ্কৃত একটি তেজস্ক্রিয় **মৌল**, কোনো একক নয়।
 
-   **Remember for the exam:**
-   - Activity: curie (old) → becquerel (SI).
-   - Absorbed dose: rad → **gray** (Gy). Dose equivalent: rem → **sievert** (Sv).
-   - Radioactivity was discovered by **Henri Becquerel** (1896).
-   - Instrument to detect radiation: **Geiger–Müller counter**.
-   - Half-life = time for half the radioactive nuclei in a sample to decay.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সক্রিয়তা: কুরি (পুরোনো) → বেকেরেল (এসআই)।
+   - শোষিত ডোজ: র‍্যাড → **গ্রে** (Gy)। ডোজ সমতুল্য: রেম → **সিভার্ট** (Sv)।
+   - তেজস্ক্রিয়তা আবিষ্কার করেন **অঁরি বেকেরেল** (১৮৯৬)।
+   - বিকিরণ শনাক্তের যন্ত্র: **গাইগার-মুলার কাউন্টার**।
+   - অর্ধায়ু = কোনো নমুনার অর্ধেক তেজস্ক্রিয় নিউক্লিয়াস ক্ষয় হতে যে সময় লাগে।
 
    </blockquote>
    </details>
