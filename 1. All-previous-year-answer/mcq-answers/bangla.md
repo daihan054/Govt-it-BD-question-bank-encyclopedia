@@ -4340,18 +4340,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) কায়মনোবাক্যে.** The word joins কায় (body), মন (mind) and বাক্য (speech), and the correct joined form is *কায়মনোবাক্য*, written as one word.
+   **সঠিক উত্তর: (গ) কায়মনোবাক্যে।** শব্দটিতে যুক্ত হয়েছে কায় (দেহ), মন ও বাক্য, আর শুদ্ধ যুক্তরূপটি *কায়মনোবাক্য* — এক শব্দে লেখা।
 
-   The meaning is "with body, mind and words", that is, with one's whole heart. When মনঃ (the Sanskrit form of মন) joins a following word that starts with a voiced consonant, the visarga sandhi rule turns *অঃ* into *ও*: মনঃ + বাক্য → মনোবাক্য. So the full form is কায় + মনঃ + বাক্য = **কায়মনোবাক্য**, and with the case ending it becomes "কায়মনোবাক্যে". Because it is a single compound word, it must be written without a gap.
+   এর অর্থ "দেহ, মন ও বাক্য দিয়ে", অর্থাৎ সর্বান্তঃকরণে। মনঃ (মন-এর সংস্কৃত রূপ) যখন ঘোষ ব্যঞ্জন দিয়ে শুরু হওয়া পরবর্তী শব্দের সঙ্গে যুক্ত হয়, তখন বিসর্গ সন্ধির নিয়মে *অঃ* হয়ে যায় *ও*: মনঃ + বাক্য → মনোবাক্য। সুতরাং পূর্ণ রূপটি কায় + মনঃ + বাক্য = **কায়মনোবাক্য**, আর বিভক্তি যুক্ত হয়ে তা হয় "কায়মনোবাক্যে"। এটি একটিমাত্র সমাসবদ্ধ শব্দ বলেই মাঝখানে ফাঁক না রেখে লিখতে হয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) and (খ) কায়মন বাক্যে — both options are printed the same; the ও-sound from sandhi is missing and the word is wrongly split.
-   - (ঘ) কায়মনো বাক্যে — the sandhi is right but the word is wrongly split into two.
+   - (ক) ও (খ) কায়মন বাক্যে — অপশন দুটি হুবহু একইভাবে ছাপা হয়েছে; এতে সন্ধিজাত ও-ধ্বনিটি নেই, আর শব্দটিও ভুলভাবে ভাঙা।
+   - (ঘ) কায়মনো বাক্যে — সন্ধিটি ঠিক আছে, কিন্তু শব্দটিকে ভুলভাবে দুই ভাগে ভাঙা হয়েছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Joined form | Parts |
+   | সন্ধিবদ্ধ রূপ | অংশ |
    |---|---|
    | মনোযোগ | মনঃ + যোগ |
    | মনোরম | মনঃ + রম |
@@ -4359,8 +4359,8 @@
    | যশোদা | যশঃ + দা |
    | সরোবর | সরঃ + বর |
 
-   - Rule: *অঃ* + a voiced consonant (গ, জ, দ, ব, ম, য, র, ল ...) → *ও*.
-   - A compound word is always written as one word, with no space inside.
+   - নিয়ম: *অঃ* + ঘোষ ব্যঞ্জন (গ, জ, দ, ব, ম, য, র, ল ...) → *ও*।
+   - সমাসবদ্ধ শব্দ সবসময় এক শব্দে লেখা হয়, ভেতরে কোনো ফাঁক থাকে না।
 
    </blockquote>
    </details>
@@ -4377,31 +4377,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) মিশ্র বাক্য.** The sentence has one main clause and one dependent clause linked by the pair "যে ... সে-ই", so it is a complex (মিশ্র or জটিল) sentence.
+   **সঠিক উত্তর: (ক) মিশ্র বাক্য।** বাক্যটিতে একটি প্রধান খণ্ডবাক্য ও একটি অধীন খণ্ডবাক্য "যে ... সে-ই" জোড় দিয়ে যুক্ত হয়েছে, তাই এটি মিশ্র (বা জটিল) বাক্য।
 
-   A *clause* (খণ্ডবাক্য) is a part of a sentence that has its own subject and finite verb. Look at the two parts:
+   *খণ্ডবাক্য* হলো বাক্যের এমন একটি অংশ, যার নিজস্ব কর্তা ও সমাপিকা ক্রিয়া আছে। দুটি অংশ দেখুন:
 
-   - "যে পরিশ্রম করে" — this is a dependent clause (আশ্রিত খণ্ডবাক্য). It cannot stand alone; it only tells us *who* we are talking about.
-   - "সে-ই সুখলাভ করে" — this is the main clause (প্রধান খণ্ডবাক্য). It carries the main idea.
+   - "যে পরিশ্রম করে" — এটি আশ্রিত খণ্ডবাক্য। এটি একা দাঁড়াতে পারে না; কেবল জানায় *কার* কথা বলা হচ্ছে।
+   - "সে-ই সুখলাভ করে" — এটি প্রধান খণ্ডবাক্য। মূল বক্তব্যটি এটিই বহন করছে।
 
-   When a dependent clause leans on a main clause, joined by relative pairs like যে-সে, যিনি-তিনি, যা-তা, যদি-তবে or যখন-তখন, the sentence is মিশ্র (also called জটিল).
+   যে-সে, যিনি-তিনি, যা-তা, যদি-তবে বা যখন-তখন জাতীয় সাপেক্ষ জোড় দিয়ে যুক্ত হয়ে কোনো আশ্রিত খণ্ডবাক্য যখন প্রধান খণ্ডবাক্যের ওপর নির্ভর করে, তখন বাক্যটি হয় মিশ্র (যাকে জটিলও বলা হয়)।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) সরল বাক্য — a simple sentence has only one finite verb. This one has two (করে, করে). Its simple form would be "পরিশ্রমী ব্যক্তিই সুখলাভ করে।"
-   - (c) যৌগিক বাক্য — a compound sentence joins two independent clauses with এবং, কিন্তু etc. Here one clause depends on the other.
-   - (d) ব্যাস বাক্য — this is the expanded phrase used to explain a compound word (সমাস), not a type of sentence.
+   - (খ) সরল বাক্য — সরল বাক্যে সমাপিকা ক্রিয়া থাকে একটিমাত্র। এখানে আছে দুটি (করে, করে)। এর সরল রূপ হতো "পরিশ্রমী ব্যক্তিই সুখলাভ করে।"
+   - (গ) যৌগিক বাক্য — যৌগিক বাক্যে এবং, কিন্তু প্রভৃতি দিয়ে দুটি স্বাধীন খণ্ডবাক্য যুক্ত হয়। এখানে একটি খণ্ডবাক্য অন্যটির ওপর নির্ভরশীল।
+   - (ঘ) ব্যাস বাক্য — এটি সমাসবদ্ধ শব্দের ব্যাখ্যা করতে ব্যবহৃত বিস্তৃত বাক্যাংশ, বাক্যের কোনো শ্রেণি নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Type (Bangla name) | Structure | Linking words | Example |
+   | শ্রেণি | গঠন | যোজক শব্দ | উদাহরণ |
    |---|---|---|---|
-   | Simple (সরল) | one subject + one finite verb | none | ছেলেরা ফুটবল খেলছে। |
-   | Complex (জটিল / মিশ্র) | one main clause + one or more dependent clauses | যে-সে, যদি-তবে, যখন-তখন, যেহেতু, বলে (because) | যে পরিশ্রম করে, সে-ই সুখলাভ করে। |
-   | Compound (যৌগিক) | two or more independent clauses | এবং, ও, কিন্তু, অথবা, তবু, অথচ | সে দরিদ্র, কিন্তু সুখী। |
+   | সরল | একটি কর্তা + একটি সমাপিকা ক্রিয়া | নেই | ছেলেরা ফুটবল খেলছে। |
+   | জটিল / মিশ্র | একটি প্রধান খণ্ডবাক্য + এক বা একাধিক অধীন খণ্ডবাক্য | যে-সে, যদি-তবে, যখন-তখন, যেহেতু, বলে | যে পরিশ্রম করে, সে-ই সুখলাভ করে। |
+   | যৌগিক | দুই বা ততোধিক স্বাধীন খণ্ডবাক্য | এবং, ও, কিন্তু, অথবা, তবু, অথচ | সে দরিদ্র, কিন্তু সুখী। |
 
-   - A *finite verb* (সমাপিকা ক্রিয়া) completes the meaning, e.g. ভাঙল, করে. A *non-finite verb* (অসমাপিকা ক্রিয়া) does not, e.g. করে (having done), গিয়ে.
-   - Count the finite verbs and look at the linking word: no link = simple, subordinating link = complex, coordinating link = compound.
+   - *সমাপিকা ক্রিয়া* অর্থ সম্পূর্ণ করে, যেমন ভাঙল, করে। আর *অসমাপিকা ক্রিয়া* তা করে না, যেমন করে (করিয়া অর্থে), গিয়ে।
+   - সমাপিকা ক্রিয়া গুনুন আর যোজক শব্দটি দেখুন: যোজক নেই = সরল, অধীনতাবাচক যোজক = জটিল, সমুচ্চয়ী যোজক = যৌগিক।
 
    </blockquote>
    </details>
@@ -4418,32 +4418,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) মিশ্র বা জটিল.** "তুমি আসবে বলে" is a dependent clause that gives the reason, and "সখিনা বিবির কপাল ভাঙল" is the main clause, so the sentence is complex.
+   **সঠিক উত্তর: (খ) মিশ্র বা জটিল।** "তুমি আসবে বলে" অংশটি কারণ-নির্দেশক আশ্রিত খণ্ডবাক্য, আর "সখিনা বিবির কপাল ভাঙল" প্রধান খণ্ডবাক্য, তাই বাক্যটি জটিল।
 
-   The line is from Shamsur Rahman's poem "তোমাকে পাওয়ার জন্য, হে স্বাধীনতা". Break it up:
+   চরণটি শামসুর রাহমানের "তোমাকে পাওয়ার জন্য, হে স্বাধীনতা" কবিতার। ভেঙে দেখুন:
 
-   - "তুমি আসবে বলে" — it has its own subject (*তুমি*) and its own finite verb (*আসবে*). The word *বলে* here means "because", so this part only tells *why* something happened. It is a dependent clause (আশ্রিত খণ্ডবাক্য).
-   - "হে স্বাধীনতা" — just an address (সম্বোধন); it is not a clause.
-   - "সখিনা বিবির কপাল ভাঙল" — the main clause (প্রধান খণ্ডবাক্য), with the finite verb *ভাঙল*.
+   - "তুমি আসবে বলে" — এর নিজস্ব কর্তা (*তুমি*) ও নিজস্ব সমাপিকা ক্রিয়া (*আসবে*) আছে। এখানে *বলে* শব্দটির অর্থ "কারণ", তাই এই অংশটি কেবল জানাচ্ছে *কেন* ঘটনাটি ঘটল। এটি আশ্রিত খণ্ডবাক্য।
+   - "হে স্বাধীনতা" — নিছক একটি সম্বোধন; এটি খণ্ডবাক্য নয়।
+   - "সখিনা বিবির কপাল ভাঙল" — প্রধান খণ্ডবাক্য, যার সমাপিকা ক্রিয়া *ভাঙল*।
 
-   One main clause + one dependent clause = মিশ্র (জটিল) বাক্য. Published job-exam solutions for this same line (for example on Satt Academy) also mark মিশ্র, and the similar sentence "তুমি আসবে বলে আমি অপেক্ষা করছি" is keyed as জটিল.
+   একটি প্রধান খণ্ডবাক্য + একটি আশ্রিত খণ্ডবাক্য = মিশ্র (জটিল) বাক্য। এই একই চরণ নিয়ে প্রকাশিত চাকরি-পরীক্ষার সমাধানেও (যেমন Satt Academy-তে) মিশ্রই চিহ্নিত, আর কাছাকাছি গড়নের "তুমি আসবে বলে আমি অপেক্ষা করছি" বাক্যটির উত্তরও দেওয়া আছে জটিল।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) সরল — a simple sentence has only one finite verb. Here *আসবে* is also finite (it shows tense and person), so there are two.
-   - (c) যৌগিক — there is no coordinating word like এবং or কিন্তু; the two parts are not equal.
-   - (d) সংযুক্ত — this is not a separate class; it is just another name people use for যৌগিক.
+   - (ক) সরল — সরল বাক্যে সমাপিকা ক্রিয়া থাকে একটিমাত্র। এখানে *আসবে*-ও সমাপিকা (এতে কাল ও পুরুষ দুটিই প্রকাশিত), তাই সমাপিকা ক্রিয়া দুটি।
+   - (গ) যৌগিক — এখানে এবং বা কিন্তু-র মতো কোনো সমুচ্চয়ী যোজক নেই; অংশ দুটি সমমর্যাদারও নয়।
+   - (ঘ) সংযুক্ত — এটি আলাদা কোনো শ্রেণি নয়; যৌগিক বাক্যকেই অনেকে এই নামে ডাকেন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Type (Bangla name) | Structure | Linking words | Example |
+   | শ্রেণি | গঠন | যোজক শব্দ | উদাহরণ |
    |---|---|---|---|
-   | Simple (সরল) | one subject + one finite verb | none | ছেলেরা ফুটবল খেলছে। |
-   | Complex (জটিল / মিশ্র) | one main clause + one or more dependent clauses | যে-সে, যদি-তবে, যখন-তখন, যেহেতু, বলে (because) | যে পরিশ্রম করে, সে-ই সুখলাভ করে। |
-   | Compound (যৌগিক) | two or more independent clauses | এবং, ও, কিন্তু, অথবা, তবু, অথচ | সে দরিদ্র, কিন্তু সুখী। |
+   | সরল | একটি কর্তা + একটি সমাপিকা ক্রিয়া | নেই | ছেলেরা ফুটবল খেলছে। |
+   | জটিল / মিশ্র | একটি প্রধান খণ্ডবাক্য + এক বা একাধিক অধীন খণ্ডবাক্য | যে-সে, যদি-তবে, যখন-তখন, যেহেতু, বলে | যে পরিশ্রম করে, সে-ই সুখলাভ করে। |
+   | যৌগিক | দুই বা ততোধিক স্বাধীন খণ্ডবাক্য | এবং, ও, কিন্তু, অথবা, তবু, অথচ | সে দরিদ্র, কিন্তু সুখী। |
 
-   - A *finite verb* (সমাপিকা ক্রিয়া) completes the meaning, e.g. ভাঙল, করে. A *non-finite verb* (অসমাপিকা ক্রিয়া) does not, e.g. করে (having done), গিয়ে.
-   - Count the finite verbs and look at the linking word: no link = simple, subordinating link = complex, coordinating link = compound.
+   - *সমাপিকা ক্রিয়া* অর্থ সম্পূর্ণ করে, যেমন ভাঙল, করে। আর *অসমাপিকা ক্রিয়া* তা করে না, যেমন করে (করিয়া অর্থে), গিয়ে।
+   - সমাপিকা ক্রিয়া গুনুন আর যোজক শব্দটি দেখুন: যোজক নেই = সরল, অধীনতাবাচক যোজক = জটিল, সমুচ্চয়ী যোজক = যৌগিক।
 
    </blockquote>
    </details>
@@ -4460,31 +4460,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) আসক্তি.** The three qualities of a meaningful sentence are আকাঙ্ক্ষা, আসত্তি and যোগ্যতা. "আসক্তি" (attachment, addiction) is not one of them.
+   **সঠিক উত্তর: (খ) আসক্তি।** সার্থক বাক্যের তিনটি গুণ হলো আকাঙ্ক্ষা, আসত্তি ও যোগ্যতা। "আসক্তি" (মোহ, নেশা) এর কোনোটিই নয়।
 
-   A group of words becomes a proper sentence (সার্থক বাক্য) only when it has all three qualities:
+   কতগুলো শব্দ তখনই যথার্থ বাক্য (সার্থক বাক্য) হয়ে ওঠে, যখন তাতে এই তিনটি গুণই থাকে:
 
-   - **আকাঙ্ক্ষা (expectancy):** the listener should not be left waiting for more words. "চন্দ্র পৃথিবীর চারদিকে" leaves us waiting; adding "ঘোরে" completes it.
-   - **আসত্তি (proximity):** the words must be placed in the right order and close to the words they relate to.
-   - **যোগ্যতা (compatibility):** the words must make sense together. "বর্ষার রোদে প্লাবন হয়" has no যোগ্যতা, because sunshine does not cause a flood.
+   - **আকাঙ্ক্ষা:** শ্রোতার মনে আরও শব্দ শোনার অপেক্ষা থেকে যাওয়া চলবে না। "চন্দ্র পৃথিবীর চারদিকে" শুনলে আমরা অপেক্ষায় থাকি; "ঘোরে" যোগ করলে তবেই তা সম্পূর্ণ হয়।
+   - **আসত্তি:** শব্দগুলোকে বসতে হবে যথাযথ ক্রমে এবং যে শব্দের সঙ্গে সম্পর্ক, তার কাছাকাছি।
+   - **যোগ্যতা:** শব্দগুলো মিলে অর্থবোধক হতে হবে। "বর্ষার রোদে প্লাবন হয়" বাক্যে যোগ্যতা নেই, কারণ রোদে প্লাবন হয় না।
 
-   The trap is the look-alike pair: **আসত্তি** (with ত্ত) is the grammar term; **আসক্তি** (with ক্ত) is an ordinary word meaning strong liking or addiction.
+   ফাঁদটি দেখতে প্রায় একই রকম জোড়টিতে: **আসত্তি** (ত্ত দিয়ে) হলো ব্যাকরণের পরিভাষা; আর **আসক্তি** (ক্ত দিয়ে) নিছক একটি সাধারণ শব্দ, যার অর্থ প্রবল টান বা নেশা।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (ক) আকাঙ্খা, (গ) যোগ্যতা and (ঘ) আসত্তি — all three are real qualities of a sentence. (The option prints আকাঙ্খা; the standard spelling is আকাঙ্ক্ষা.)
+   - (ক) আকাঙ্খা, (গ) যোগ্যতা ও (ঘ) আসত্তি — তিনটিই বাক্যের প্রকৃত গুণ। (অপশনে ছাপা হয়েছে আকাঙ্খা; প্রমিত বানান আকাঙ্ক্ষা।)
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quality | Meaning | Broken when |
+   | গুণ | অর্থ | যখন নষ্ট হয় |
    |---|---|---|
-   | আকাঙ্ক্ষা (expectancy) | the sentence must not leave the listener waiting for more words | "চন্দ্র পৃথিবীর চারদিকে" (verb missing) |
-   | আসত্তি (proximity / order) | words must stand in the right order, close to the words they belong with | words are jumbled |
-   | যোগ্যতা (compatibility of meaning) | the words must make sense together, logically and by usage | "বর্ষার রোদে প্লাবন হয়"; an idiom (বাগধারা) is changed; wrong figure of speech; a rustic or misused word |
+   | আকাঙ্ক্ষা | বাক্য শুনে শ্রোতার মনে আরও শব্দের অপেক্ষা থাকা চলবে না | "চন্দ্র পৃথিবীর চারদিকে" (ক্রিয়া অনুপস্থিত) |
+   | আসত্তি | শব্দ বসবে যথাযথ ক্রমে, সম্পর্কিত শব্দের কাছাকাছি | শব্দ এলোমেলো হলে |
+   | যোগ্যতা | শব্দগুলো মিলে যুক্তিতে ও প্রয়োগে অর্থবোধক হতে হবে | "বর্ষার রোদে প্লাবন হয়"; বাগধারা বদলে ফেললে; ভুল অলংকার; গ্রাম্য বা অপপ্রয়োগকৃত শব্দ |
 
-   - A group of words missing any one of these three is not a proper sentence.
-   - Changing an idiom always kills যোগ্যতা: "অরণ্যে রোদন" → "বনে ক্রন্দন" is wrong.
-   - পদক্রম (word order) is part of আসত্তি, not a separate quality.
+   - এই তিনটির যেকোনো একটি না থাকলে শব্দসমষ্টিটি যথার্থ বাক্য নয়।
+   - বাগধারা বদলালে যোগ্যতা সবসময়ই নষ্ট হয়: "অরণ্যে রোদন" → "বনে ক্রন্দন" লেখা ভুল।
+   - পদক্রম আসত্তিরই অংশ, আলাদা কোনো গুণ নয়।
 
    </blockquote>
    </details>
@@ -4501,29 +4501,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) যোগ্যতা.** The sentence has twisted a fixed idiom, so its words no longer make sense together, and it loses *যোগ্যতা* (compatibility of meaning).
+   **সঠিক উত্তর: (গ) যোগ্যতা।** বাক্যটিতে একটি প্রতিষ্ঠিত বাগধারাকে বিকৃত করা হয়েছে, ফলে শব্দগুলো মিলে আর অর্থবোধক থাকেনি, আর তাতেই নষ্ট হয়েছে *যোগ্যতা*।
 
-   The real idiom (বাগধারা) is **"আদা-জল খেয়ে লাগা"**, which means "to try with all one's might". There is a different idiom, **"আদায় কাঁচকলায়"**, which means bitter enmity. The sentence mixes the two into "আদা-কাঁচকলা খেয়ে নেমেছে", which is not an idiom at all, so the sentence says something meaningless.
+   প্রকৃত বাগধারাটি হলো **"আদা-জল খেয়ে লাগা"**, যার অর্থ "সর্বশক্তি দিয়ে চেষ্টা করা"। আবার আলাদা একটি বাগধারা আছে **"আদায় কাঁচকলায়"**, যার অর্থ তীব্র শত্রুতা। বাক্যটিতে দুটিকে মিশিয়ে বানানো হয়েছে "আদা-কাঁচকলা খেয়ে নেমেছে", যা আদৌ কোনো বাগধারা নয়, ফলে বাক্যটি অর্থহীন কথা বলছে।
 
-   An idiom is a fixed part of a language's tradition. If you change its words, it stops carrying its meaning. Grammar books state this clearly: changing a বাগধারা at will makes the sentence lose যোগ্যতা. The classic example is writing "বনে ক্রন্দন" in place of "অরণ্যে রোদন".
+   বাগধারা ভাষার ঐতিহ্যের একটি নির্দিষ্ট অংশ। এর শব্দ বদলে দিলে তা আর নিজের অর্থ বহন করে না। ব্যাকরণ বইয়ে স্পষ্টই বলা আছে: ইচ্ছামতো বাগধারা বদলালে বাক্যের যোগ্যতা নষ্ট হয়। এর চিরায়ত উদাহরণ — "অরণ্যে রোদন"-এর জায়গায় "বনে ক্রন্দন" লেখা।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) আকাঙ্ক্ষা — nothing is missing; the sentence is complete and does not leave us waiting.
-   - (b) আসত্তি — the word order is fine.
-   - (d) পদক্রম — word order is not a separate quality; it is covered by আসত্তি, and the order here is correct anyway.
+   - (ক) আকাঙ্ক্ষা — কিছুই অনুপস্থিত নয়; বাক্যটি সম্পূর্ণ, শোনার পর অপেক্ষা থাকে না।
+   - (খ) আসত্তি — শব্দক্রম ঠিকই আছে।
+   - (ঘ) পদক্রম — পদক্রম আলাদা কোনো গুণ নয়; এটি আসত্তিরই অন্তর্ভুক্ত, আর এখানে ক্রমটিও শুদ্ধ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quality | Meaning | Broken when |
+   | গুণ | অর্থ | যখন নষ্ট হয় |
    |---|---|---|
-   | আকাঙ্ক্ষা (expectancy) | the sentence must not leave the listener waiting for more words | "চন্দ্র পৃথিবীর চারদিকে" (verb missing) |
-   | আসত্তি (proximity / order) | words must stand in the right order, close to the words they belong with | words are jumbled |
-   | যোগ্যতা (compatibility of meaning) | the words must make sense together, logically and by usage | "বর্ষার রোদে প্লাবন হয়"; an idiom (বাগধারা) is changed; wrong figure of speech; a rustic or misused word |
+   | আকাঙ্ক্ষা | বাক্য শুনে শ্রোতার মনে আরও শব্দের অপেক্ষা থাকা চলবে না | "চন্দ্র পৃথিবীর চারদিকে" (ক্রিয়া অনুপস্থিত) |
+   | আসত্তি | শব্দ বসবে যথাযথ ক্রমে, সম্পর্কিত শব্দের কাছাকাছি | শব্দ এলোমেলো হলে |
+   | যোগ্যতা | শব্দগুলো মিলে যুক্তিতে ও প্রয়োগে অর্থবোধক হতে হবে | "বর্ষার রোদে প্লাবন হয়"; বাগধারা বদলে ফেললে; ভুল অলংকার; গ্রাম্য বা অপপ্রয়োগকৃত শব্দ |
 
-   - A group of words missing any one of these three is not a proper sentence.
-   - Changing an idiom always kills যোগ্যতা: "অরণ্যে রোদন" → "বনে ক্রন্দন" is wrong.
-   - পদক্রম (word order) is part of আসত্তি, not a separate quality.
+   - এই তিনটির যেকোনো একটি না থাকলে শব্দসমষ্টিটি যথার্থ বাক্য নয়।
+   - বাগধারা বদলালে যোগ্যতা সবসময়ই নষ্ট হয়: "অরণ্যে রোদন" → "বনে ক্রন্দন" লেখা ভুল।
+   - পদক্রম আসত্তিরই অংশ, আলাদা কোনো গুণ নয়।
 
    </blockquote>
    </details>
@@ -4540,32 +4540,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) বিস্ময়সূচক, দাঁড়ি.** The correct form is **"হায়! এ আমার কী হল।"** — an exclamation mark after the emotional word *হায়*, and a full stop (দাঁড়ি) at the end.
+   **সঠিক উত্তর: (গ) বিস্ময়সূচক, দাঁড়ি।** শুদ্ধ রূপটি **"হায়! এ আমার কী হল।"** — আবেগবাচক শব্দ *হায়*-এর পরে বিস্ময়চিহ্ন, আর বাক্যের শেষে দাঁড়ি।
 
-   *হায়* is an interjection, a word that shows a sudden feeling (here, grief). Bangla grammar books put the exclamation mark (বিস্ময়সূচক চিহ্ন, !) right after such a word, and then end the rest of the sentence with a দাঁড়ি (।). The standard examples follow exactly this pattern:
+   *হায়* একটি অব্যয়, যা আকস্মিক আবেগ (এখানে শোক) প্রকাশ করে। বাংলা ব্যাকরণের বইগুলো এমন শব্দের ঠিক পরেই বিস্ময়সূচক চিহ্ন (!) বসায়, এরপর বাক্যের বাকি অংশ শেষ হয় দাঁড়ি (।) দিয়ে। প্রমিত উদাহরণগুলো হুবহু এই ধরনই অনুসরণ করে:
 
    - আহা! কী চমৎকার দৃশ্য।
    - ছি! তুমি এত খারাপ।
    - হুররে! আমরা খেলায় জিতেছি।
 
-   "এ আমার কী হল" is not a real question asking for information. It is a cry of sorrow, so it does not take a question mark. Note the spelling *কী* (long ঈ): it is the pronoun "what", while short-ই *কি* is the yes/no question word.
+   "এ আমার কী হল" তথ্য জানতে চাওয়া প্রকৃত কোনো প্রশ্ন নয়। এটি শোকের আর্তি, তাই এতে প্রশ্নচিহ্ন বসে না। বানানটি লক্ষ করুন — *কী* (দীর্ঘ ঈ-কার): এটি "কোন জিনিস" অর্থে সর্বনাম; আর হ্রস্ব ই-কারযুক্ত *কি* হলো হ্যাঁ-না প্রশ্নের শব্দ।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) বিস্ময়সূচক, প্রশ্নবোধক — the second part is a lament, not a question, so "?" does not fit.
-   - (b) কমা, বিস্ময়সূচক — after an interjection like হায় the rule is "!", not a comma.
-   - (d) বিস্ময়সূচক, বিস্ময়সূচক — the emotion is already shown by the "!" after হায়; the sentence then closes with a দাঁড়ি.
+   - (ক) বিস্ময়সূচক, প্রশ্নবোধক — দ্বিতীয় অংশটি আক্ষেপ, প্রশ্ন নয়, তাই "?" মানানসই নয়।
+   - (খ) কমা, বিস্ময়সূচক — হায়-এর মতো আবেগবাচক শব্দের পরে নিয়ম হলো "!", কমা নয়।
+   - (ঘ) বিস্ময়সূচক, বিস্ময়সূচক — হায়-এর পরের "!" দিয়েই আবেগটি প্রকাশ পেয়ে গেছে; এরপর বাক্যটি শেষ হয় দাঁড়ি দিয়ে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Mark | Name | Use |
+   | চিহ্ন | নাম | ব্যবহার |
    |---|---|---|
-   | । | দাঁড়ি / পূর্ণচ্ছেদ | end of a statement |
-   | ? | প্রশ্নবোধক | end of a direct question |
-   | ! | বিস্ময়সূচক | after an interjection or at the end of an exclamation |
-   | , | কমা | short pause; after an address in the modern rule (ছাত্ররা, শোনো।) |
-   | ; | সেমিকোলন | pause longer than a comma |
-   | — | ড্যাশ | to add an explanation or example |
+   | । | দাঁড়ি / পূর্ণচ্ছেদ | বিবৃতির শেষে |
+   | ? | প্রশ্নবোধক | সরাসরি প্রশ্নের শেষে |
+   | ! | বিস্ময়সূচক | আবেগবাচক শব্দের পরে বা বিস্ময়বাক্যের শেষে |
+   | , | কমা | স্বল্প বিরতি; আধুনিক নিয়মে সম্বোধনের পরে (ছাত্ররা, শোনো।) |
+   | ; | সেমিকোলন | কমার চেয়ে দীর্ঘ বিরতি |
+   | — | ড্যাশ | ব্যাখ্যা বা উদাহরণ যোগ করতে |
 
    </blockquote>
    </details>
@@ -4584,20 +4584,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) শুধুমাত্র.** The other three are clear spelling mistakes; "শুধুমাত্র" is the only form that is in normal accepted use.
+   **সঠিক উত্তর: (ঘ) শুধুমাত্র।** বাকি তিনটি স্পষ্ট বানানভুল; "শুধুমাত্র"-ই একমাত্র রূপ, যা স্বাভাবিকভাবে স্বীকৃত ও প্রচলিত।
 
-   Look at each option:
+   প্রতিটি অপশন দেখুন:
 
-   - **উপরোক্ত** — wrong. The word is made from উপরি + উক্ত. By sandhi, ই + উ becomes *যু*, giving **উপর্যুক্ত**. "উপরিউক্ত" is also accepted. "উপরোক্ত" follows no rule.
-   - **দূরবস্থা** — wrong. The word is দুঃ (bad) + অবস্থা = **দুরবস্থা**, with a short উ-কার. The long ঊ-কার in "দূর" (far) is a different word.
-   - **দুরাবস্থা** — wrong. There is no আ-কার after র; the correct form is again **দুরবস্থা**.
-   - **শুধুমাত্র** — widely used and accepted, so it is the intended answer.
+   - **উপরোক্ত** — ভুল। শব্দটি গঠিত উপরি + উক্ত দিয়ে। সন্ধির নিয়মে ই + উ হয় *যু*, ফলে দাঁড়ায় **উপর্যুক্ত**। "উপরিউক্ত"-ও গ্রহণযোগ্য। কিন্তু "উপরোক্ত" কোনো নিয়মই মানে না।
+   - **দূরবস্থা** — ভুল। শব্দটি দুঃ (মন্দ) + অবস্থা = **দুরবস্থা**, হ্রস্ব উ-কার দিয়ে। "দূর" (অনেক দূরে) শব্দের দীর্ঘ ঊ-কার সম্পূর্ণ আলাদা একটি শব্দের।
+   - **দুরাবস্থা** — ভুল। র-এর পরে কোনো আ-কার হবে না; শুদ্ধ রূপ আবারও **দুরবস্থা**।
+   - **শুধুমাত্র** — ব্যাপকভাবে ব্যবহৃত ও স্বীকৃত, তাই এটিই অভীষ্ট উত্তর।
 
-   One small point: some grammar books say "শুধুমাত্র" repeats the same idea (শুধু and মাত্র both mean "only") and call it a fault of redundancy (বাহুল্য দোষ). Among these four options, though, it is the only acceptable one.
+   একটি ছোট প্রসঙ্গ: কোনো কোনো ব্যাকরণ বই বলে, "শুধুমাত্র"-তে একই ভাব দুবার আসে (শুধু ও মাত্র — দুটিরই অর্থ "কেবল"), আর একে তারা বাহুল্য দোষ বলে চিহ্নিত করে। তবু এই চারটি অপশনের মধ্যে এটিই একমাত্র গ্রহণযোগ্য রূপ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Wrong | Right | Why |
+   | অশুদ্ধ | শুদ্ধ | কারণ |
    |---|---|---|
    | উপরোক্ত | উপর্যুক্ত / উপরিউক্ত | উপরি + উক্ত |
    | দূরবস্থা, দুরাবস্থা | দুরবস্থা | দুঃ + অবস্থা |
@@ -4621,19 +4621,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) নিরীহ.** The correct spelling is *নিরীহ*: short ই-কার on নি, long ঈ-কার on রী.
+   **সঠিক উত্তর: (গ) নিরীহ।** শুদ্ধ বানান *নিরীহ*: নি-তে হ্রস্ব ই-কার, রী-তে দীর্ঘ ঈ-কার।
 
-   The word means "harmless, gentle". It is a তৎসম word, that is, a word taken unchanged from Sanskrit. It is made of নির্ (without) + ঈহা (desire, effort): someone with no wish to harm anyone. The prefix নির্ always has a short ই, and the second part ঈহা brings the long ঈ. So we get নি + রী + হ = **নিরীহ**.
+   শব্দটির অর্থ "নিরুপদ্রব, শান্তশিষ্ট"। এটি একটি তৎসম শব্দ, অর্থাৎ সংস্কৃত থেকে অবিকৃতভাবে আসা শব্দ। গঠন নির্ (ছাড়া) + ঈহা (ইচ্ছা, চেষ্টা): যার কারও ক্ষতি করার ইচ্ছাই নেই। নির্ উপসর্গে সবসময় হ্রস্ব ই, আর দ্বিতীয় অংশ ঈহা নিয়ে আসে দীর্ঘ ঈ। সব মিলিয়ে নি + রী + হ = **নিরীহ**।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) নীরিহ — the vowels are swapped: long ঈ on নী and short ই on রি.
-   - (b) নিরইহ — the vowel ঈ is written as a separate letter; it must join র as a sign (রী).
-   - (d) নীরীহ — the prefix নির্ never takes a long ঈ.
+   - (ক) নীরিহ — স্বরচিহ্ন দুটি উল্টে গেছে: নী-তে দীর্ঘ ঈ আর রি-তে হ্রস্ব ই।
+   - (খ) নিরইহ — ঈ স্বরধ্বনিটি আলাদা বর্ণ হিসেবে লেখা হয়েছে; এটিকে র-এর সঙ্গে কার-চিহ্ন হিসেবে (রী) যুক্ত হতে হবে।
+   - (ঘ) নীরীহ — নির্ উপসর্গে কখনোই দীর্ঘ ঈ হয় না।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Correct spelling | Common mistake |
+   | শুদ্ধ বানান | প্রচলিত ভুল |
    |---|---|
    | নিরীহ | নীরিহ |
    | নীরব (নিঃ + রব) | নিরব |
@@ -4641,7 +4641,7 @@
    | নিরীক্ষা | নীরিক্ষা |
    | নিরপেক্ষ | নীরপেক্ষ |
 
-   - Trick: নিঃ + র... becomes **নী** (long ঈ) because the visarga drops and the vowel lengthens: নীরব, নীরস, নীরোগ. But নির্ + a vowel keeps the short ই: নিরীহ, নিরীক্ষা, নিরাপদ.
+   - কৌশল: নিঃ + র... হলে হয় **নী** (দীর্ঘ ঈ), কারণ বিসর্গ লোপ পেয়ে স্বরধ্বনি দীর্ঘ হয়: নীরব, নীরস, নীরোগ। কিন্তু নির্ + স্বরধ্বনি হলে হ্রস্ব ই অটুট থাকে: নিরীহ, নিরীক্ষা, নিরাপদ।
 
    </blockquote>
    </details>
@@ -4652,24 +4652,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: তৎসম শব্দ (Sanskrit-origin words).** The rules of ষ-ত্ব বিধান are used mainly with তৎসম words, so that is the area where they apply.
+   **সঠিক উত্তর: তৎসম শব্দ।** ষ-ত্ব বিধানের নিয়মগুলো মূলত তৎসম শব্দেই প্রযোজ্য, তাই এটিই সেই ক্ষেত্র যেখানে বিধানটি খাটে।
 
-   *ষ-ত্ব বিধান* is the set of rules that tells us when to write the retroflex *ষ* (মূর্ধন্য-ষ) instead of *স* or *শ*. These rules come from Sanskrit grammar, so they work only for তৎসম words, which are words taken unchanged from Sanskrit. They do not apply to native Bangla (তদ্ভব, দেশি) words or to foreign words. That is why পুলিশ, স্টেশন and মাস্টার are not written with ষ.
+   *ষ-ত্ব বিধান* হলো সেই নিয়মাবলি, যা জানায় কখন *স* বা *শ*-এর বদলে মূর্ধন্য-*ষ* লিখতে হবে। নিয়মগুলো এসেছে সংস্কৃত ব্যাকরণ থেকে, তাই এগুলো কেবল তৎসম শব্দেই কার্যকর — অর্থাৎ সংস্কৃত থেকে অবিকৃতভাবে আসা শব্দে। খাঁটি বাংলা (তদ্ভব, দেশি) শব্দে বা বিদেশি শব্দে এগুলো খাটে না। সে কারণেই পুলিশ, স্টেশন ও মাস্টার শব্দে ষ লেখা হয় না।
 
-   The question's wording is unclear ("বহুল ব্যবহৃত অঙ্গ"), and no options were printed, but the standard fact it tests is that ষ-ত্ব বিধান is used in তৎসম words.
+   প্রশ্নের ভাষা অস্পষ্ট ("বহুল ব্যবহৃত অঙ্গ"), আর কোনো অপশনও ছাপা হয়নি; তবে এতে যে প্রমিত তথ্যটি যাচাই করা হচ্ছে তা হলো — ষ-ত্ব বিধান প্রযোজ্য তৎসম শব্দে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Examples |
+   | নিয়ম | উদাহরণ |
    |---|---|
-   | ঋ-কার (ৃ) or ঋ is followed by ষ | ঋষি, কৃষক, বৃষ্টি, তৃষ্ণা |
-   | ই-কার / উ-কার ending prefixes (অভি, পরি, অনু, সু, প্রতি) + স of certain roots → ষ | অভিষেক, পরিষদ, অনুষ্ঠান, সুষম |
-   | ক, খ, ট, ঠ, প, ফ are often joined to ষ | কষ্ট, স্পষ্ট, নিষ্ঠা, পুষ্প |
-   | ইঃ / উঃ (visarga) before ক, প → ষ | নিষ্কর, দুষ্কর, নিষ্পাপ |
-   | Some words have ষ by nature | আষাঢ়, পাষাণ, ভাষা, ঊষা |
-   | সাৎ suffix keeps স | ভূমিসাৎ, অগ্নিসাৎ |
+   | ঋ-কার (ৃ) বা ঋ-এর পরে ষ বসে | ঋষি, কৃষক, বৃষ্টি, তৃষ্ণা |
+   | ই-কার / উ-কারান্ত উপসর্গ (অভি, পরি, অনু, সু, প্রতি) + কিছু ধাতুর স → ষ | অভিষেক, পরিষদ, অনুষ্ঠান, সুষম |
+   | ক, খ, ট, ঠ, প, ফ-এর সঙ্গে প্রায়ই ষ যুক্ত হয় | কষ্ট, স্পষ্ট, নিষ্ঠা, পুষ্প |
+   | ক, প-এর আগে ইঃ / উঃ (বিসর্গ) → ষ | নিষ্কর, দুষ্কর, নিষ্পাপ |
+   | কিছু শব্দে ষ স্বভাবতই থাকে | আষাঢ়, পাষাণ, ভাষা, ঊষা |
+   | সাৎ প্রত্যয়ে স অটুট থাকে | ভূমিসাৎ, অগ্নিসাৎ |
 
-   - The twin rule for ন and ণ is **ণ-ত্ব বিধান**; it also applies to তৎসম words only.
+   - ন ও ণ নিয়ে এর যমজ নিয়মটির নাম **ণ-ত্ব বিধান**; সেটিও কেবল তৎসম শব্দেই প্রযোজ্য।
 
    </blockquote>
    </details>
@@ -4686,28 +4686,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) প্রত্যয়জনিত.** "উৎকর্ষ" already means "excellence" as a noun, so adding the suffix *-তা* again is an extra, wrong suffix (a প্রত্যয় error).
+   **সঠিক উত্তর: (খ) প্রত্যয়জনিত।** "উৎকর্ষ" শব্দটি বিশেষ্য হিসেবেই "শ্রেষ্ঠত্ব" বোঝায়, তাই এর সঙ্গে আবার *-তা* প্রত্যয় যোগ করা মানে বাড়তি ও ভুল প্রত্যয় বসানো।
 
-   A *suffix* (প্রত্যয়) is an ending added to a word or root to make a new word. The suffix *-তা* turns an adjective into an abstract noun: সুন্দর → সুন্দরতা, মধুর → মধুরতা. But "উৎকর্ষ" is not an adjective; it is already an abstract noun meaning "excellence". Putting -তা on a word that is already an abstract noun is a mistake. So the correct form is just **উৎকর্ষ**, and the error is caused by the suffix.
+   *প্রত্যয়* হলো শব্দ বা ধাতুর সঙ্গে যুক্ত হয়ে নতুন শব্দ গড়ে তোলা অংশ। *-তা* প্রত্যয় বিশেষণকে ভাববাচক বিশেষ্যে রূপান্তরিত করে: সুন্দর → সুন্দরতা, মধুর → মধুরতা। কিন্তু "উৎকর্ষ" বিশেষণ নয়; এটি আগে থেকেই "শ্রেষ্ঠত্ব" অর্থে একটি ভাববাচক বিশেষ্য। যে শব্দ আগেই ভাববাচক বিশেষ্য, তার সঙ্গে -তা বসানো ভুল। সুতরাং শুদ্ধ রূপ কেবল **উৎকর্ষ**, আর ভুলটি ঘটেছে প্রত্যয়ের কারণে।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) সন্ধিজনিত — no two sounds are wrongly joined.
-   - (c) উপসর্গজনিত — the prefix উৎ is correct.
-   - (d) বিভক্তিজনিত — no case ending (বিভক্তি) is used here.
+   - (ক) সন্ধিজনিত — এখানে দুটি ধ্বনির ভুল মিলন ঘটেনি।
+   - (গ) উপসর্গজনিত — উৎ উপসর্গটি শুদ্ধই আছে।
+   - (ঘ) বিভক্তিজনিত — এখানে কোনো বিভক্তিই ব্যবহৃত হয়নি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Wrong | Right | Reason |
+   | অশুদ্ধ | শুদ্ধ | কারণ |
    |---|---|---|
-   | উৎকর্ষতা | উৎকর্ষ | extra -তা on a noun |
-   | সৌজন্যতা | সৌজন্য | extra -তা |
-   | দৈন্যতা | দৈন্য / দীনতা | extra -তা |
-   | দারিদ্র্যতা | দারিদ্র্য / দরিদ্রতা | extra -তা |
-   | সখ্যতা | সখ্য | extra -তা |
-   | ঔদার্যতা | ঔদার্য / উদারতা | extra -তা |
+   | উৎকর্ষতা | উৎকর্ষ | বিশেষ্যের সঙ্গে বাড়তি -তা |
+   | সৌজন্যতা | সৌজন্য | বাড়তি -তা |
+   | দৈন্যতা | দৈন্য / দীনতা | বাড়তি -তা |
+   | দারিদ্র্যতা | দারিদ্র্য / দরিদ্রতা | বাড়তি -তা |
+   | সখ্যতা | সখ্য | বাড়তি -তা |
+   | ঔদার্যতা | ঔদার্য / উদারতা | বাড়তি -তা |
 
-   - Trick: words that already start with an ঐ / ঔ vowel change (দৈন্য, সৌজন্য, ঔদার্য) are already nouns; never add -তা to them.
+   - কৌশল: যেসব শব্দ আগেই ঐ / ঔ-কারযুক্ত রূপ নিয়েছে (দৈন্য, সৌজন্য, ঔদার্য), সেগুলো আগে থেকেই বিশেষ্য; এদের সঙ্গে কখনো -তা যোগ করবেন না।
 
    </blockquote>
    </details>
@@ -4719,24 +4719,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: জিগীষা.** The correct spelling has a short ই-কার on জি, a long ঈ-কার on গী and a retroflex ষ: **জিগীষা**, meaning "the wish to win".
+   **সঠিক উত্তর: জিগীষা।** শুদ্ধ বানানে জি-তে হ্রস্ব ই-কার, গী-তে দীর্ঘ ঈ-কার এবং মূর্ধন্য ষ: **জিগীষা**, যার অর্থ "জয় করার ইচ্ছা"।
 
-   The word is a তৎসম word (taken unchanged from Sanskrit). It comes from the root *জি* (to win) with the Sanskrit desire-form, which doubles the root and adds *-ষা*. Words built this way mean "the wish to do something", and they keep ষ because of ষ-ত্ব বিধান (the rule for using ষ in Sanskrit words). Common wrong forms are জিগিষা, জিগীসা and জীগিষা.
+   শব্দটি তৎসম (সংস্কৃত থেকে অবিকৃতভাবে আসা)। এটি এসেছে *জি* (জয় করা) ধাতু থেকে সংস্কৃতের ইচ্ছাসূচক রূপে, যেখানে ধাতুটি দ্বিত্ব হয় এবং সঙ্গে যুক্ত হয় *-ষা*। এভাবে গঠিত শব্দগুলোর অর্থ হয় "কিছু করার ইচ্ছা", আর ষ-ত্ব বিধানের (সংস্কৃত শব্দে ষ ব্যবহারের নিয়ম) কারণে এগুলোতে ষ অটুট থাকে। প্রচলিত ভুল রূপ জিগিষা, জিগীসা ও জীগিষা।
 
-   **Remember for the exam:** the same "wish to ..." pattern gives several words that come up in spelling MCQs.
+   **পরীক্ষার জন্য মনে রাখুন:** একই "ইচ্ছা" ধরনের গঠন থেকে এমন কয়েকটি শব্দ পাওয়া যায়, যেগুলো বানানের MCQ-তে প্রায়ই আসে।
 
-   | Word | Meaning | Wish to ... |
+   | শব্দ | অর্থ | যে কাজের ইচ্ছা |
    |---|---|---|
-   | জিগীষা | wish to win | জয় করা |
-   | জিজ্ঞাসা | wish to know | জানা |
-   | জিঘাংসা | wish to kill | হত্যা করা |
-   | জিজীবিষা | wish to live | বাঁচা |
-   | বুভুক্ষা | wish to eat (hunger) | খাওয়া |
-   | পিপাসা | wish to drink (thirst) | পান করা |
-   | মুমূর্ষা | wish to die, nearness to death | মরা |
-   | শুশ্রূষা | nursing, care (literally wish to listen / attend) | শোনা |
+   | জিগীষা | জয়ের ইচ্ছা | জয় করা |
+   | জিজ্ঞাসা | জানার ইচ্ছা | জানা |
+   | জিঘাংসা | হত্যার ইচ্ছা | হত্যা করা |
+   | জিজীবিষা | বাঁচার ইচ্ছা | বাঁচা |
+   | বুভুক্ষা | খাওয়ার ইচ্ছা (ক্ষুধা) | খাওয়া |
+   | পিপাসা | পান করার ইচ্ছা (তৃষ্ণা) | পান করা |
+   | মুমূর্ষা | মরার ইচ্ছা, মৃত্যুর নিকটবর্তিতা | মরা |
+   | শুশ্রূষা | সেবা, শুশ্রূষা (আক্ষরিক অর্থে শোনা বা সেবার ইচ্ছা) | শোনা |
 
-   - Watch the long vowels: শুশ্রূষা (long ঊ on শ্রূ), মুমূর্ষু (long ঊ on মূ), জিজীবিষা (long ঈ on জী).
+   - দীর্ঘ স্বরগুলো লক্ষ রাখুন: শুশ্রূষা (শ্রূ-তে দীর্ঘ ঊ), মুমূর্ষু (মূ-তে দীর্ঘ ঊ), জিজীবিষা (জী-তে দীর্ঘ ঈ)।
 
    </blockquote>
    </details>
@@ -4754,18 +4754,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) চরিত্র.** "চরিত্র" is spelled correctly, and it is the answer in the exam key. Note, though, that (ক) বীণাপাণি and (গ) মূঢ় are also printed in their correct forms, so the question as printed is faulty; only (ঘ) is clearly wrong.
+   **সঠিক উত্তর: (খ) চরিত্র।** "চরিত্র" বানানটি শুদ্ধ, আর পরীক্ষার উত্তরপত্রেও এটিই উত্তর। তবে লক্ষ করুন, (ক) বীণাপাণি ও (গ) মূঢ়-ও শুদ্ধ রূপেই ছাপা হয়েছে, ফলে ছাপা অবস্থায় প্রশ্নটি ত্রুটিপূর্ণ; এখানে কেবল (ঘ) স্পষ্টভাবে ভুল।
 
-   Check each option:
+   প্রতিটি অপশন যাচাই করুন:
 
-   - **চরিত্র** — correct. It is a তৎসম word (taken unchanged from Sanskrit) and is written with ত্র at the end.
-   - **বীণাপাণি** — this is the correct spelling (বীণা + পাণি, the goddess Saraswati who holds a veena). Both parts keep their own ণ by ণ-ত্ব বিধান. The original paper most likely had a misspelled form here, which was lost in transcription.
-   - **মূঢ়** — this is also the correct spelling (long ঊ-কার, ঢ়), meaning "foolish".
-   - **প্রত্যুষ** — wrong. The word comes from প্রতি + ঊষা (dawn), so it keeps the long ঊ: **প্রত্যূষ**.
+   - **চরিত্র** — শুদ্ধ। এটি একটি তৎসম শব্দ (সংস্কৃত থেকে অবিকৃতভাবে আসা) এবং শেষে ত্র দিয়েই লেখা হয়।
+   - **বীণাপাণি** — এটিই শুদ্ধ বানান (বীণা + পাণি, অর্থাৎ বীণাধারিণী দেবী সরস্বতী)। ণ-ত্ব বিধান অনুসারে উভয় অংশেই নিজস্ব ণ অটুট থাকে। মূল প্রশ্নপত্রে সম্ভবত এখানে কোনো ভুল বানানের রূপ ছিল, যা লিপিবদ্ধ করার সময় হারিয়ে গেছে।
+   - **মূঢ়** — এটিও শুদ্ধ বানান (দীর্ঘ ঊ-কার, ঢ়), অর্থ "নির্বোধ"।
+   - **প্রত্যুষ** — ভুল। শব্দটি এসেছে প্রতি + ঊষা (ভোর) থেকে, তাই এতে দীর্ঘ ঊ অটুট থাকে: **প্রত্যূষ**।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Wrong | Right |
+   | অশুদ্ধ | শুদ্ধ |
    |---|---|
    | প্রত্যুষ | প্রত্যূষ |
    | বিনাপানি | বীণাপাণি |
@@ -4774,7 +4774,7 @@
    | মুহুর্ত | মুহূর্ত |
    | ভৌগলিক | ভৌগোলিক |
 
-   - Sandhi trick: ই + ঊ → যূ (প্রতি + ঊষা = প্রত্যূষ), while ই + উ → যু (প্রতি + উত্তর = প্রত্যুত্তর).
+   - সন্ধির কৌশল: ই + ঊ → যূ (প্রতি + ঊষা = প্রত্যূষ), আর ই + উ → যু (প্রতি + উত্তর = প্রত্যুত্তর)।
 
    </blockquote>
    </details>
