@@ -8887,20 +8887,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Nihon Hidankyo.** The 2024 Nobel Peace Prize went to Nihon Hidankyo, a Japanese group of atomic-bomb survivors.
+   **সঠিক উত্তর: (c) নিহন হিদানকিও।** ২০২৪ সালের নোবেল শান্তি পুরস্কার পায় নিহন হিদানকিও, পরমাণু বোমায় বেঁচে যাওয়াদের নিয়ে গড়া একটি জাপানি সংগঠন।
 
-   Nihon Hidankyo (Japan Confederation of A- and H-Bomb Sufferers Organizations) is a grassroots movement of **hibakusha** — the survivors of the 1945 atomic bombings of **Hiroshima and Nagasaki**. For decades its members have told their own stories to show the world the human cost of nuclear weapons. The Norwegian Nobel Committee honoured it for its **efforts to achieve a world free of nuclear weapons**. The prize was announced on 11 October 2024 and presented in Oslo on 10 December 2024.
+   নিহন হিদানকিও (জাপান কনফেডারেশন অব এ- অ্যান্ড এইচ-বম সাফারার্স অর্গানাইজেশনস) হলো **হিবাকুশা**-দের তৃণমূল আন্দোলন— অর্থাৎ ১৯৪৫ সালে **হিরোশিমা ও নাগাসাকিতে** পরমাণু বোমা হামলায় বেঁচে যাওয়া মানুষদের। কয়েক দশক ধরে এর সদস্যরা নিজেদের অভিজ্ঞতার কথা বলে বিশ্বকে দেখিয়েছেন পরমাণু অস্ত্রের মানবিক মূল্য কতখানি। নরওয়েজীয় নোবেল কমিটি সংগঠনটিকে সম্মানিত করে **পরমাণু অস্ত্রমুক্ত বিশ্ব গড়ার প্রচেষ্টার** জন্য। পুরস্কার ঘোষণা হয় ২০২৪ সালের ১১ অক্টোবর, আর তুলে দেওয়া হয় অসলোতে ২০২৪ সালের ১০ ডিসেম্বর।
 
-   **Why the other options are wrong:**
-   - (a) David Baker — won the 2024 Nobel Prize in **Chemistry** (protein design).
-   - (b) John Jumper — shared the 2024 **Chemistry** prize (protein structure prediction, AlphaFold) with Demis Hassabis.
-   - (d) Gary Ruvkun — won the 2024 Nobel Prize in **Medicine** with Victor Ambros (microRNA).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ডেভিড বেকার — ২০২৪ সালে **রসায়নে** নোবেল পান (প্রোটিন ডিজাইন)।
+   - (b) জন জাম্পার — ডেমিস হ্যাসাবিসের সঙ্গে ২০২৪ সালের **রসায়ন** পুরস্কার ভাগ করে নেন (প্রোটিন গঠন অনুমান, আলফাফোল্ড)।
+   - (d) গ্যারি রাভকুন — ভিক্টর অ্যামব্রোসের সঙ্গে ২০২৪ সালে **চিকিৎসাবিজ্ঞানে** নোবেল পান (মাইক্রোআরএনএ)।
 
-   **Remember for the exam:**
-   - 2024 Peace: Nihon Hidankyo (Japan).
-   - 2023 Peace: Narges Mohammadi (Iran).
-   - The Peace Prize is awarded in **Oslo, Norway**; all other Nobel prizes are awarded in Stockholm, Sweden.
-   - Bangladesh's Nobel Peace laureates: Muhammad Yunus and Grameen Bank (2006).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ২০২৪ শান্তি: নিহন হিদানকিও (জাপান)।
+   - ২০২৩ শান্তি: নার্গিস মোহাম্মদি (ইরান)।
+   - শান্তি পুরস্কার দেওয়া হয় **নরওয়ের অসলোতে**; বাকি সব নোবেল পুরস্কার দেওয়া হয় সুইডেনের স্টকহোমে।
+   - বাংলাদেশের নোবেল শান্তি বিজয়ী: মুহাম্মদ ইউনূস ও গ্রামীণ ব্যাংক (২০০৬)।
 
    </blockquote>
    </details>
@@ -8917,23 +8917,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) France.** Strasbourg is a city in north-eastern France, in the Alsace area of the Grand Est region.
+   **সঠিক উত্তর: (a) ফ্রান্স।** স্ট্রাসবুর্গ উত্তর-পূর্ব ফ্রান্সের একটি শহর, গ্রঁদ এস্ত অঞ্চলের আলসাস এলাকায়।
 
-   Strasbourg sits on the **Rhine river**, right on the border with Germany, which is why people sometimes guess Germany. Over history the city passed between France and Germany several times, but today it is French. It is one of the most important "European" cities, because it is the **official seat of the European Parliament** and the home of the **Council of Europe** and the **European Court of Human Rights**.
+   স্ট্রাসবুর্গ **রাইন নদীর** তীরে, একেবারে জার্মান সীমান্তঘেঁষা— এ কারণেই অনেকে ভুল করে জার্মানি বলে ফেলেন। ইতিহাসে শহরটি কয়েকবার ফ্রান্স ও জার্মানির মধ্যে হাতবদল হয়েছে, তবে আজ এটি ফরাসি। এটি সবচেয়ে গুরুত্বপূর্ণ “ইউরোপীয়” শহরগুলোর একটি, কারণ এখানেই **ইউরোপীয় পার্লামেন্টের আনুষ্ঠানিক আসন**, এবং এখানেই **কাউন্সিল অব ইউরোপ** ও **ইউরোপীয় মানবাধিকার আদালত**।
 
-   **Why the other options are wrong:**
-   - (b) Germany — Strasbourg is just across the Rhine from Germany, but it belongs to France.
-   - (c) Canada and (d) Russia — no link to Strasbourg.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) জার্মানি — স্ট্রাসবুর্গ জার্মানি থেকে রাইনের ঠিক ওপারে, কিন্তু এটি ফ্রান্সের।
+   - (c) কানাডা ও (d) রাশিয়া — স্ট্রাসবুর্গের সঙ্গে কোনো সম্পর্ক নেই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | City | Major European body |
+   | শহর | প্রধান ইউরোপীয় সংস্থা |
    |---|---|
-   | Strasbourg (France) | European Parliament (official seat), Council of Europe, European Court of Human Rights |
-   | Brussels (Belgium) | European Commission, NATO |
-   | Luxembourg | Court of Justice of the EU |
-   | Frankfurt (Germany) | European Central Bank |
-   | The Hague (Netherlands) | International Court of Justice |
+   | স্ট্রাসবুর্গ (ফ্রান্স) | ইউরোপীয় পার্লামেন্ট (আনুষ্ঠানিক আসন), কাউন্সিল অব ইউরোপ, ইউরোপীয় মানবাধিকার আদালত |
+   | ব্রাসেলস (বেলজিয়াম) | ইউরোপীয় কমিশন, ন্যাটো |
+   | লুক্সেমবার্গ | ইইউর বিচার আদালত |
+   | ফ্রাঙ্কফুর্ট (জার্মানি) | ইউরোপীয় কেন্দ্রীয় ব্যাংক |
+   | হেগ (নেদারল্যান্ডস) | আন্তর্জাতিক বিচার আদালত |
 
    </blockquote>
    </details>
@@ -8950,26 +8950,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) France.** The 2024 Summer Olympics were held in **Paris, France**, from 26 July to 11 August 2024.
+   **সঠিক উত্তর: (b) ফ্রান্স।** ২০২৪ সালের গ্রীষ্মকালীন অলিম্পিক অনুষ্ঠিত হয় **ফ্রান্সের প্যারিসে**, ২০২৪ সালের ২৬ জুলাই থেকে ১১ আগস্ট পর্যন্ত।
 
-   The Summer Olympics are held every four years. Paris had hosted them twice before, in **1900 and 1924**, so 2024 made it only the second city (after London) to host the Summer Games three times. Most events were in Paris, some in other French cities, and the surfing contest was held in **Tahiti** (French Polynesia).
+   গ্রীষ্মকালীন অলিম্পিক হয় প্রতি চার বছর অন্তর। প্যারিস এর আগেও দুবার আয়োজন করেছিল, **১৯০০ ও ১৯২৪** সালে; ফলে ২০২৪ সালে এটি হয় (লন্ডনের পর) গ্রীষ্মকালীন অলিম্পিক তিনবার আয়োজন করা দ্বিতীয় শহর। বেশির ভাগ ইভেন্ট হয় প্যারিসে, কিছু ফ্রান্সের অন্য শহরে, আর সার্ফিং প্রতিযোগিতা হয় **তাহিতিতে** (ফরাসি পলিনেশিয়া)।
 
-   **Why the other options are wrong:**
-   - (a) Japan — Tokyo hosted the 2020 Games, which were held in 2021 because of COVID-19.
-   - (c) United Kingdom — London hosted in 2012.
-   - (d) United States — Los Angeles will host the 2028 Games.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) জাপান — টোকিও ২০২০ সালের আসর আয়োজন করে, যা কোভিড-১৯-এর কারণে হয় ২০২১ সালে।
+   - (c) যুক্তরাজ্য — লন্ডন আয়োজন করেছিল ২০১২ সালে।
+   - (d) যুক্তরাষ্ট্র — লস অ্যাঞ্জেলেস আয়োজন করবে ২০২৮ সালের আসর।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Year | Summer Olympics host |
+   | সাল | গ্রীষ্মকালীন অলিম্পিকের আয়োজক |
    |---|---|
-   | 2012 | London, UK |
-   | 2016 | Rio de Janeiro, Brazil |
-   | 2020 (held 2021) | Tokyo, Japan |
-   | 2024 | Paris, France |
-   | 2028 | Los Angeles, USA |
+   | ২০১২ | লন্ডন, যুক্তরাজ্য |
+   | ২০১৬ | রিও ডি জেনিরো, ব্রাজিল |
+   | ২০২০ (অনুষ্ঠিত ২০২১) | টোকিও, জাপান |
+   | ২০২৪ | প্যারিস, ফ্রান্স |
+   | ২০২৮ | লস অ্যাঞ্জেলেস, যুক্তরাষ্ট্র |
 
-   - Cities that hosted the Summer Games three times: London (1908, 1948, 2012) and Paris (1900, 1924, 2024).
+   - যেসব শহর গ্রীষ্মকালীন অলিম্পিক তিনবার আয়োজন করেছে: লন্ডন (১৯০৮, ১৯৪৮, ২০১২) ও প্যারিস (১৯০০, ১৯২৪, ২০২৪)।
 
    </blockquote>
    </details>
@@ -8985,26 +8985,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answers:** (i) 16 September (ii) 8 September (iii) Olaf Scholz — at the exam date, July 2024 (iv) Senegal (v) about 74.66%.
+   **উত্তরসমূহ:** (i) ১৬ সেপ্টেম্বর (ii) ৮ সেপ্টেম্বর (iii) ওলাফ শলৎস — পরীক্ষার তারিখ, জুলাই ২০২৪ অনুযায়ী (iv) সেনেগাল (v) প্রায় ৭৪.৬৬%।
 
-   This is a set of five short general-knowledge questions with no options.
+   এটি অপশনবিহীন পাঁচটি সংক্ষিপ্ত সাধারণ জ্ঞানের প্রশ্নের সমষ্টি।
 
-   - **(i) Ozone Day — 16 September.** Its full name is the *International Day for the Preservation of the Ozone Layer*. It marks the day in **1987** when countries signed the **Montreal Protocol**, the treaty that phases out the chemicals that damage the ozone layer (the layer of gas high in the sky that blocks harmful ultraviolet rays). It was first observed in 1994.
-   - **(ii) International Literacy Day — 8 September.** *Literacy* means the ability to read and write. **UNESCO** declared this day in 1966, and it was first celebrated in 1967.
-   - **(iii) Chancellor of Germany — Olaf Scholz.** He was Chancellor from December 2021 to 6 May 2025, so he was the right answer in July 2024. **Friedrich Merz** has been Chancellor since 6 May 2025.
-   - **(iv) First African country to recognise Bangladesh — Senegal.** Bhutan was the first country in the world to recognise Bangladesh (6 December 1971).
-   - **(v) Literacy rate in the latest census — about 74.66%.** This figure comes from the preliminary report of the *Population and Housing Census 2022* and counts people aged 7 and above (men 76.56%, women 72.82%). The key's "about 74.7%" is this number rounded.
+   - **(i) ওজোন দিবস — ১৬ সেপ্টেম্বর।** এর পূর্ণ নাম *ওজোন স্তর সংরক্ষণবিষয়ক আন্তর্জাতিক দিবস*। **১৯৮৭** সালের যে দিনটিতে দেশগুলো **মন্ট্রিল প্রটোকল** স্বাক্ষর করে, দিনটি সেই স্মরণেই— এই চুক্তি ওজোন স্তরের ক্ষতিকারক রাসায়নিকগুলো পর্যায়ক্রমে তুলে দেয় (ওজোন স্তর হলো আকাশের উঁচুতে থাকা গ্যাসের সেই স্তর, যা ক্ষতিকর অতিবেগুনি রশ্মি আটকায়)। প্রথম পালিত হয় ১৯৯৪ সালে।
+   - **(ii) আন্তর্জাতিক সাক্ষরতা দিবস — ৮ সেপ্টেম্বর।** *সাক্ষরতা* মানে পড়তে ও লিখতে পারার সামর্থ্য। **ইউনেস্কো** ১৯৬৬ সালে দিনটি ঘোষণা করে, আর প্রথম পালিত হয় ১৯৬৭ সালে।
+   - **(iii) জার্মানির চ্যান্সেলর — ওলাফ শলৎস।** তিনি ২০২১ সালের ডিসেম্বর থেকে ২০২৫ সালের ৬ মে পর্যন্ত চ্যান্সেলর ছিলেন, তাই ২০২৪ সালের জুলাইয়ে তিনিই সঠিক উত্তর। ২০২৫ সালের ৬ মে থেকে চ্যান্সেলর **ফ্রিডরিখ ম্যার্ৎস**।
+   - **(iv) বাংলাদেশকে স্বীকৃতিদানকারী প্রথম আফ্রিকান দেশ — সেনেগাল।** আর বিশ্বে প্রথম স্বীকৃতিদানকারী দেশ ছিল ভুটান (৬ ডিসেম্বর ১৯৭১)।
+   - **(v) সর্বশেষ আদমশুমারিতে সাক্ষরতার হার — প্রায় ৭৪.৬৬%।** এই হিসাব এসেছে *জনশুমারি ও গৃহগণনা ২০২২*-এর প্রাথমিক প্রতিবেদন থেকে এবং এটি ৭ বছর ও তদূর্ধ্ব বয়সীদের হিসাব (পুরুষ ৭৬.৫৬%, নারী ৭২.৮২%)। উত্তরপত্রের “প্রায় ৭৪.৭%” এই সংখ্যাটিরই পূর্ণসংখ্যার কাছাকাছি রূপ।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Day | Date |
+   | দিবস | তারিখ |
    |---|---|
-   | International Literacy Day | 8 September |
-   | Ozone Day | 16 September |
-   | UN Day | 24 October |
-   | Human Rights Day | 10 December |
+   | আন্তর্জাতিক সাক্ষরতা দিবস | ৮ সেপ্টেম্বর |
+   | ওজোন দিবস | ১৬ সেপ্টেম্বর |
+   | জাতিসংঘ দিবস | ২৪ অক্টোবর |
+   | মানবাধিকার দিবস | ১০ ডিসেম্বর |
 
-   - First country to recognise Bangladesh: Bhutan; first African country: Senegal.
+   - বাংলাদেশকে স্বীকৃতিদানকারী প্রথম দেশ: ভুটান; প্রথম আফ্রিকান দেশ: সেনেগাল।
 
    </blockquote>
    </details>
@@ -9021,22 +9021,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 5.** The UN Security Council has five permanent members: the **USA, UK, Russia, France and China**.
+   **সঠিক উত্তর: (ক) ৫।** জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য পাঁচটি: **যুক্তরাষ্ট্র, যুক্তরাজ্য, রাশিয়া, ফ্রান্স ও চীন**।
 
-   The **Security Council** is the UN body responsible for keeping international peace and security. Its decisions can be binding on all UN members. It has **15 members in total**: the 5 permanent members (often called the **P5**) and **10 non-permanent members** elected by the General Assembly for **two-year terms**. Each permanent member has a **veto** — the power to block a decision on its own by voting "no".
+   **নিরাপত্তা পরিষদ** জাতিসংঘের সেই সংস্থা, যা আন্তর্জাতিক শান্তি ও নিরাপত্তা রক্ষার দায়িত্বে। এর সিদ্ধান্ত সব জাতিসংঘ সদস্যের জন্য বাধ্যতামূলক হতে পারে। এর **মোট সদস্য ১৫**: ৫ জন স্থায়ী সদস্য (যাঁদের প্রায়ই বলা হয় **পি৫**) এবং সাধারণ পরিষদ কর্তৃক **দুই বছর মেয়াদে** নির্বাচিত **১০ জন অস্থায়ী সদস্য**। প্রতিটি স্থায়ী সদস্যের আছে **ভেটো**— একাই “না” ভোট দিয়ে কোনো সিদ্ধান্ত আটকে দেওয়ার ক্ষমতা।
 
-   **Why the other options are wrong:**
-   - (খ) 7, (গ) 9 and (ঘ) 6 — the Charter names exactly five permanent members.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ৭, (গ) ৯ ও (ঘ) ৬ — সনদে ঠিক পাঁচটি স্থায়ী সদস্যের কথাই বলা আছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | Total members | 15 |
-   | Permanent (P5) | USA, UK, Russia, France, China |
-   | Non-permanent | 10, elected for 2 years |
-   | Special power of P5 | Veto |
-   | Headquarters | New York |
+   | মোট সদস্য | ১৫ |
+   | স্থায়ী (পি৫) | যুক্তরাষ্ট্র, যুক্তরাজ্য, রাশিয়া, ফ্রান্স, চীন |
+   | অস্থায়ী | ১০, ২ বছরের জন্য নির্বাচিত |
+   | পি৫-এর বিশেষ ক্ষমতা | ভেটো |
+   | সদর দপ্তর | নিউইয়র্ক |
 
    </blockquote>
    </details>
@@ -9053,19 +9053,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Satyajit Ray.** Satyajit Ray received an **Honorary Academy Award (Oscar)** in **1992**, becoming the first Bengali — and the first Indian filmmaker — to be given this honour.
+   **সঠিক উত্তর: (ক) সত্যজিৎ রায়।** সত্যজিৎ রায় **১৯৯২** সালে **সম্মানসূচক একাডেমি পুরস্কার (অস্কার)** পান, এবং এই সম্মান পাওয়া প্রথম বাঙালি— একইসঙ্গে প্রথম ভারতীয় চলচ্চিত্রকার— হন।
 
-   Satyajit Ray (1921–1992) was a great Bengali film director from Kolkata, famous for the *Apu Trilogy* (beginning with *Pather Panchali*, 1955). The Academy gave him a lifetime honorary Oscar for his rare mastery of film and his deep humanitarian outlook. He was too ill to travel, so he accepted the award by video from his hospital bed in Kolkata on 30 March 1992; it was presented by Audrey Hepburn. He died a few weeks later, on 23 April 1992.
+   সত্যজিৎ রায় (১৯২১-১৯৯২) ছিলেন কলকাতার প্রখ্যাত বাঙালি চলচ্চিত্র পরিচালক, বিখ্যাত *অপু ত্রয়ী*-র জন্য (যার শুরু *পথের পাঁচালী*, ১৯৫৫)। চলচ্চিত্রে তাঁর বিরল দক্ষতা এবং গভীর মানবতাবাদী দৃষ্টিভঙ্গির জন্য একাডেমি তাঁকে আজীবন সম্মাননাসূচক অস্কার দেয়। অসুস্থতার কারণে তিনি যাত্রা করতে পারেননি, তাই ১৯৯২ সালের ৩০ মার্চ কলকাতায় হাসপাতালের শয্যা থেকে ভিডিওতে পুরস্কারটি গ্রহণ করেন; তুলে দেন অড্রি হেপবার্ন। কয়েক সপ্তাহ পরেই, ১৯৯২ সালের ২৩ এপ্রিল তিনি মারা যান।
 
-   **Why the other options are wrong:**
-   - (খ) Zahir Raihan — a famous Bangladeshi filmmaker (*Jibon Theke Neya*, *Stop Genocide*), but he never won an Oscar.
-   - (গ) Sukumar Sen — not an Oscar winner.
-   - (ঘ) Rabindranath Tagore — won the **Nobel Prize in Literature (1913)**, not an Oscar.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) জহির রায়হান — বিখ্যাত বাংলাদেশি চলচ্চিত্রকার (*জীবন থেকে নেয়া*, *স্টপ জেনোসাইড*), তবে তিনি কখনো অস্কার পাননি।
+   - (গ) সুকুমার সেন — অস্কারজয়ী নন।
+   - (ঘ) রবীন্দ্রনাথ ঠাকুর — পেয়েছিলেন **সাহিত্যে নোবেল পুরস্কার (১৯১৩)**, অস্কার নয়।
 
-   **Remember for the exam:**
-   - Satyajit Ray: Honorary Oscar, 1992; first film *Pather Panchali* (1955); died 23 April 1992.
-   - He is still the only Indian to receive an Honorary Oscar.
-   - Rabindranath Tagore: first Asian Nobel laureate (Literature, 1913), for *Gitanjali*.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সত্যজিৎ রায়: সম্মানসূচক অস্কার, ১৯৯২; প্রথম চলচ্চিত্র *পথের পাঁচালী* (১৯৫৫); মৃত্যু ২৩ এপ্রিল ১৯৯২।
+   - এখনো তিনিই একমাত্র ভারতীয়, যিনি সম্মানসূচক অস্কার পেয়েছেন।
+   - রবীন্দ্রনাথ ঠাকুর: প্রথম এশীয় নোবেলজয়ী (সাহিত্য, ১৯১৩), *গীতাঞ্জলি*-র জন্য।
 
    </blockquote>
    </details>
