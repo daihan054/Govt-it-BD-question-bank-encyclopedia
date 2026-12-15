@@ -8893,24 +8893,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) শাহ মুহম্মদ সগীর (Shah Muhammad Sagir).** He is accepted as the first Muslim poet of Bengali literature. His famous work is the romantic poem ইউসুফ-জোলেখা.
+   **সঠিক উত্তর: (খ) শাহ মুহম্মদ সগীর।** তাঁকেই স্বীকৃতি দেওয়া হয় বাংলা সাহিত্যের প্রথম মুসলমান কবি হিসেবে। তাঁর বিখ্যাত রচনা রোমান্টিক কাব্য ইউসুফ-জোলেখা।
 
-   Shah Muhammad Sagir lived in the late 14th and early 15th century. He was a court poet of Sultan Ghiyasuddin Azam Shah of Bengal, and he praised the sultan in his poem. ইউসুফ-জোলেখা tells the love story of Yusuf and Zulekha, taken from Persian sources. He is also credited with bringing Persian and Arabic words into Bengali poetry, and with starting the romantic narrative poem (*romantic upakhyan*) in Bengali.
+   শাহ মুহম্মদ সগীরের কাল চতুর্দশ শতকের শেষ ও পঞ্চদশ শতকের শুরু। তিনি ছিলেন বাংলার সুলতান গিয়াসউদ্দিন আজম শাহের সভাকবি এবং কাব্যে সুলতানের প্রশংসা করেছেন। ইউসুফ-জোলেখা-য় বর্ণিত হয়েছে ইউসুফ ও জুলেখার প্রেমকাহিনি, যার উৎস ফারসি সাহিত্য। বাংলা কবিতায় ফারসি ও আরবি শব্দ আনা এবং বাংলায় রোমান্টিক উপাখ্যান কাব্যের সূচনা করার কৃতিত্বও তাঁর।
 
-   Why the other options are wrong:
-   - (ক) আলাওল: a great 17th-century poet of the Arakan court, but he came much later.
-   - (গ) কায়কোবাদ: a modern poet (মহাশ্মশান), not medieval.
-   - (ঘ) মীর মোশাররফ হোসেন: a modern prose writer (বিষাদ-সিন্ধু).
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) আলাওল: সপ্তদশ শতকের আরাকান রাজসভার শ্রেষ্ঠ কবি, তবে তিনি এসেছেন অনেক পরে।
+   - (গ) কায়কোবাদ: আধুনিক কালের কবি (মহাশ্মশান), মধ্যযুগের নন।
+   - (ঘ) মীর মোশাররফ হোসেন: আধুনিক কালের গদ্যলেখক (বিষাদ-সিন্ধু)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Poem named ইউসুফ-জোলেখা | Poet |
+   | ইউসুফ-জোলেখা নামের কাব্য | কবি |
    |---|---|
-   | First and most famous | Shah Muhammad Sagir |
-   | Later versions | Abdul Hakim, Fakir Garibullah |
+   | প্রথম ও সবচেয়ে বিখ্যাত | শাহ মুহম্মদ সগীর |
+   | পরবর্তী সংস্করণ | আবদুল হাকিম, ফকির গরীবুল্লাহ |
 
-   - Medieval Bengali romantic poems: লায়লী-মজনু (Daulat Uzir Bahram Khan), পদ্মাবতী (Alaol), সতীময়না ও লোরচন্দ্রানী (Daulat Kazi).
-   - Daulat Kazi was the first poet of the Arakan royal court.
+   - মধ্যযুগের বাংলা রোমান্টিক কাব্য: লায়লী-মজনু (দৌলত উজির বাহরাম খান), পদ্মাবতী (আলাওল), সতীময়না ও লোরচন্দ্রানী (দৌলত কাজী)।
+   - দৌলত কাজী ছিলেন আরাকান রাজসভার প্রথম কবি।
 
    </blockquote>
    </details>
@@ -8927,24 +8927,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) কাব্য (poetry).** Poetry is the oldest branch of Bengali literature. The very first Bengali literary work, the Charyapada, is a set of poems.
+   **সঠিক উত্তর: (খ) কাব্য।** কাব্যই বাংলা সাহিত্যের প্রাচীনতম শাখা। বাংলা সাহিত্যের সর্বপ্রথম নিদর্শন চর্যাপদও একগুচ্ছ কবিতা।
 
-   A branch of literature means a type such as poetry, drama, novel or short story. The Charyapada was composed roughly between 650 and 1200 AD by Buddhist monks, and every piece in it is a song-poem. For the next several hundred years, the medieval works (Shreekrishnakirtan, Mangalkavya, Vaishnava padavali, romantic poems) were also all in verse. Other branches came only in the modern age.
+   সাহিত্যের শাখা বলতে বোঝায় কাব্য, নাটক, উপন্যাস বা ছোটগল্পের মতো ধরন। চর্যাপদ রচিত হয়েছে আনুমানিক ৬৫০ থেকে ১২০০ খ্রিষ্টাব্দের মধ্যে, বৌদ্ধ সিদ্ধাচার্যদের হাতে, আর এর প্রতিটি রচনাই গীতিকবিতা। এরপরের কয়েকশ বছরে মধ্যযুগের রচনাগুলোও (শ্রীকৃষ্ণকীর্তন, মঙ্গলকাব্য, বৈষ্ণব পদাবলি, রোমান্টিক কাব্য) সবই ছিল পদ্যে। অন্য শাখাগুলো এসেছে কেবল আধুনিক যুগে।
 
-   Why the other options are wrong:
-   - (ক) ছোটগল্প (short story): started in the late 19th century; Rabindranath is its true founder.
-   - (গ) নাটক (drama): original Bengali drama began in the mid 19th century.
-   - (ঘ) মহাকাব্য (epic): only one kind of poetry, and the first successful one, মেঘনাদবধ কাব্য, came in 1861.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) ছোটগল্প: সূচনা ঊনবিংশ শতকের শেষে; এর প্রকৃত জনক রবীন্দ্রনাথ।
+   - (গ) নাটক: মৌলিক বাংলা নাটকের শুরু ঊনবিংশ শতকের মাঝামাঝি।
+   - (ঘ) মহাকাব্য: এটি কাব্যেরই একটি ধরন মাত্র, আর প্রথম সার্থক মহাকাব্য মেঘনাদবধ কাব্য এসেছে ১৮৬১ সালে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Branch | When it started | Key first work |
+   | শাখা | সূচনা | প্রধান প্রথম রচনা |
    |---|---|---|
-   | Poetry | Ancient age | চর্যাপদ |
-   | Prose | 19th century | Fort William College books |
-   | Drama | 19th century | ভদ্রার্জুন (1852, Tarachand Sikdar), first original Bengali play |
-   | Novel | 19th century | দুর্গেশনন্দিনী (1865, Bankim), first successful novel |
-   | Short story | late 19th century | দেনাপাওনা (Rabindranath) |
+   | কাব্য | প্রাচীন যুগ | চর্যাপদ |
+   | গদ্য | ঊনবিংশ শতক | ফোর্ট উইলিয়াম কলেজের গ্রন্থাবলি |
+   | নাটক | ঊনবিংশ শতক | ভদ্রার্জুন (১৮৫২, তারাচরণ শিকদার), প্রথম মৌলিক বাংলা নাটক |
+   | উপন্যাস | ঊনবিংশ শতক | দুর্গেশনন্দিনী (১৮৬৫, বঙ্কিম), প্রথম সার্থক উপন্যাস |
+   | ছোটগল্প | ঊনবিংশ শতকের শেষ | দেনাপাওনা (রবীন্দ্রনাথ) |
 
    </blockquote>
    </details>
@@ -8961,27 +8961,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) কাব্যধর্মী নাটক (verse drama).** Farrukh Ahmad's নৌফেল ও হাতেম (1961) is a *kavyanatya*, that is, a play written in poetic language.
+   **সঠিক উত্তর: (গ) কাব্যধর্মী নাটক।** ফররুখ আহমদের নৌফেল ও হাতেম (১৯৬১) একটি *কাব্যনাট্য*, অর্থাৎ কাব্যভাষায় লেখা নাটক।
 
-   A *kavyanatya* (verse drama) uses lines of poetry for the characters' speech instead of everyday prose. Farrukh Ahmad was mainly a poet, and he brought the same rich, rhythmic style into this play. Its story comes from old Persian-Arabic tales, the world of the generous hero Hatem Tai, which fits his love for Islamic heritage.
+   *কাব্যনাট্যে* চরিত্রদের সংলাপ দৈনন্দিন গদ্যে না হয়ে হয় কবিতার পঙ্‌ক্তিতে। ফররুখ আহমদ মূলত কবি ছিলেন, আর সেই সমৃদ্ধ, ছন্দময় ভাষাই তিনি নিয়ে এসেছেন এই নাটকে। এর কাহিনির উৎস প্রাচীন ফারসি-আরবি উপাখ্যান, দানবীর বীর হাতেম তাইয়ের জগৎ, যা তাঁর ইসলামি ঐতিহ্যপ্রীতির সঙ্গে মিলে যায়।
 
-   Why the other options are wrong:
-   - (ক) সামাজিক নাটক (social drama): deals with problems of society in prose; this play does not.
-   - (খ) প্রেমমূলক নাটক (romantic drama): not how the play is classified.
-   - (ঘ) রূপক নাটক (allegorical drama): a play where characters stand for ideas, like Rabindranath's রক্তকরবী; not this one.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) সামাজিক নাটক: গদ্যে সমাজের সমস্যা নিয়ে রচিত হয়; এই নাটক তা নয়।
+   - (খ) প্রেমমূলক নাটক: নাটকটিকে এভাবে শ্রেণিবদ্ধ করা হয় না।
+   - (ঘ) রূপক নাটক: যেখানে চরিত্ররা ভাবের প্রতীক, যেমন রবীন্দ্রনাথের রক্তকরবী; এটি তেমন নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Farrukh Ahmad's work | Type |
+   | ফররুখ আহমদের রচনা | ধরন |
    |---|---|
-   | সাত সাগরের মাঝি (1944) | poetry, Islamic heritage |
-   | সিরাজাম মুনীরা | poetry |
-   | নৌফেল ও হাতেম (1961) | verse drama |
-   | হাতেম তায়ী | narrative poem |
-   | পাখির বাসা, হরফের ছড়া | children's poems |
+   | সাত সাগরের মাঝি (১৯৪৪) | কাব্য, ইসলামি ঐতিহ্য |
+   | সিরাজাম মুনীরা | কাব্য |
+   | নৌফেল ও হাতেম (১৯৬১) | কাব্যনাট্য |
+   | হাতেম তায়ী | আখ্যানকাব্য |
+   | পাখির বাসা, হরফের ছড়া | শিশুতোষ ছড়া |
 
-   - Farrukh Ahmad is called the poet of Muslim renaissance.
-   - Another famous verse drama: পায়ের আওয়াজ পাওয়া যায় by Syed Shamsul Haq.
+   - ফররুখ আহমদকে বলা হয় মুসলিম রেনেসাঁর কবি।
+   - আরেকটি বিখ্যাত কাব্যনাট্য: সৈয়দ শামসুল হকের পায়ের আওয়াজ পাওয়া যায়।
 
    </blockquote>
    </details>
@@ -8998,26 +8998,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) আগুনের পরশমণি (Aguner Poroshmoni).** It is Humayun Ahmed's novel about the 1971 Liberation War. He himself made a film from it in 1994.
+   **সঠিক উত্তর: (খ) আগুনের পরশমণি।** এটি ১৯৭১ সালের মুক্তিযুদ্ধ নিয়ে লেখা হুমায়ূন আহমেদের উপন্যাস। ১৯৯৪ সালে তিনি নিজেই এটি নিয়ে চলচ্চিত্র নির্মাণ করেন।
 
-   The novel follows a family in Dhaka that gives shelter to a young freedom fighter, Bodiul Alam, during the war. Through their fear and courage it shows life under occupation in 1971. A novel is a long work of fiction in prose, so this is the only option that is both a novel and about the war.
+   উপন্যাসে দেখা যায় ঢাকার একটি পরিবারকে, যারা যুদ্ধের সময় তরুণ মুক্তিযোদ্ধা বদিউল আলমকে আশ্রয় দেয়। তাদের ভয় ও সাহসের ভেতর দিয়ে ফুটে ওঠে ১৯৭১-এর দখলদারিত্বের সময়ের জীবন। উপন্যাস মানে গদ্যে লেখা দীর্ঘ কথাসাহিত্য, তাই অপশনগুলোর মধ্যে একমাত্র এটিই যুদ্ধভিত্তিক এবং একই সঙ্গে উপন্যাস।
 
-   Why the other options are wrong:
-   - (ক) একাত্তর কথা কয়: not a recognised Liberation War novel in standard references.
-   - (গ) একাত্তরের দিনগুলি: by Jahanara Imam; it is a diary (memoir), not a novel.
-   - (ঘ) পায়ের আওয়াজ পাওয়া যায়: by Syed Shamsul Haq; it is a verse play about the war, not a novel.
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) একাত্তর কথা কয়: প্রমিত রেফারেন্সে স্বীকৃত মুক্তিযুদ্ধভিত্তিক উপন্যাস নয়।
+   - (গ) একাত্তরের দিনগুলি: জাহানারা ইমামের রচনা; এটি দিনলিপি (স্মৃতিকথা), উপন্যাস নয়।
+   - (ঘ) পায়ের আওয়াজ পাওয়া যায়: সৈয়দ শামসুল হকের রচনা; এটি যুদ্ধভিত্তিক কাব্যনাট্য, উপন্যাস নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Liberation War novel | Writer |
+   | মুক্তিযুদ্ধভিত্তিক উপন্যাস | লেখক |
    |---|---|
-   | আগুনের পরশমণি, জোছনা ও জননীর গল্প | Humayun Ahmed |
-   | রাইফেল রোটি আওরাত | Anwar Pasha |
-   | জাহান্নাম হইতে বিদায় | Shawkat Osman |
-   | নেকড়ে অরণ্য | Shawkat Osman |
-   | হাঙর নদী গ্রেনেড | Selina Hossain |
+   | আগুনের পরশমণি, জোছনা ও জননীর গল্প | হুমায়ূন আহমেদ |
+   | রাইফেল রোটি আওরাত | আনোয়ার পাশা |
+   | জাহান্নাম হইতে বিদায় | শওকত ওসমান |
+   | নেকড়ে অরণ্য | শওকত ওসমান |
+   | হাঙর নদী গ্রেনেড | সেলিনা হোসেন |
 
-   - একাত্তরের দিনগুলি: Jahanara Imam, called শহীদ জননী.
+   - একাত্তরের দিনগুলি: জাহানারা ইমাম, যাঁকে বলা হয় শহীদ জননী।
 
    </blockquote>
    </details>
@@ -9034,25 +9034,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) চণ্ডীদাস (Chandidas).** The famous line সবার উপরে মানুষ সত্য, তাহার উপরে নাই comes from a Vaishnava song signed by Chandidas.
+   **সঠিক উত্তর: (ক) চণ্ডীদাস।** বিখ্যাত পঙ্‌ক্তি সবার উপরে মানুষ সত্য, তাহার উপরে নাই এসেছে চণ্ডীদাসের ভণিতাযুক্ত একটি বৈষ্ণব পদ থেকে।
 
-   The line means "Man is the highest truth; there is nothing above him." It is one of the earliest clear statements of humanism (the idea that human beings are most important) in Bengali poetry. It appears in a Vaishnava *pada*, a devotional love song about Radha and Krishna. Scholars note that several poets used the name Chandidas, but this line is always credited to "Chandidas".
+   পঙ্‌ক্তিটির অর্থ — মানুষই সর্বোচ্চ সত্য; তার ঊর্ধ্বে কিছু নেই। বাংলা কবিতায় মানবতাবাদের (মানুষই সবচেয়ে গুরুত্বপূর্ণ, এই ভাবনার) প্রাচীনতম স্পষ্ট ঘোষণাগুলোর এটি একটি। পঙ্‌ক্তিটি আছে একটি বৈষ্ণব *পদে*, অর্থাৎ রাধা-কৃষ্ণকে নিয়ে লেখা ভক্তিমূলক প্রেমগীতিতে। গবেষকেরা বলেন, চণ্ডীদাস নামে একাধিক কবি ছিলেন, তবে এই পঙ্‌ক্তির কৃতিত্ব সবসময়ই দেওয়া হয় ‘চণ্ডীদাস’-কে।
 
-   Why the other options are wrong:
-   - (খ) বিদ্যাপতি: a Maithili poet who wrote in Brajabuli; not his line.
-   - (গ) রামকৃষ্ণ পরমহংস: a religious teacher known for যত মত তত পথ.
-   - (ঘ) বিবেকানন্দ: known for জীবে প্রেম করে যেই জন, সেই জন সেবিছে ঈশ্বর.
+   বাকি অপশনগুলো কেন ভুল:
+   - (খ) বিদ্যাপতি: মৈথিল কবি, লিখতেন ব্রজবুলিতে; এটি তাঁর পঙ্‌ক্তি নয়।
+   - (গ) রামকৃষ্ণ পরমহংস: ধর্মগুরু, পরিচিত যত মত তত পথ বাণীর জন্য।
+   - (ঘ) বিবেকানন্দ: পরিচিত জীবে প্রেম করে যেই জন, সেই জন সেবিছে ঈশ্বর বাণীর জন্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Famous line | Poet |
+   | বিখ্যাত পঙ্‌ক্তি | কবি |
    |---|---|
-   | সবার উপরে মানুষ সত্য, তাহার উপরে নাই | Chandidas |
-   | শুনহ মানুষ ভাই... (same poem) | Chandidas |
-   | গাহি সাম্যের গান, মানুষের চেয়ে বড় কিছু নাই | Kazi Nazrul Islam |
-   | বড়ু চণ্ডীদাস's work | শ্রীকৃষ্ণকীর্তন |
+   | সবার উপরে মানুষ সত্য, তাহার উপরে নাই | চণ্ডীদাস |
+   | শুনহ মানুষ ভাই... (একই পদ) | চণ্ডীদাস |
+   | গাহি সাম্যের গান, মানুষের চেয়ে বড় কিছু নাই | কাজী নজরুল ইসলাম |
+   | বড়ু চণ্ডীদাসের রচনা | শ্রীকৃষ্ণকীর্তন |
 
-   - Vidyapati is called মৈথিল কোকিল; he never wrote in Bengali.
+   - বিদ্যাপতিকে বলা হয় মৈথিল কোকিল; তিনি কখনো বাংলায় লেখেননি।
 
    </blockquote>
    </details>
@@ -9064,24 +9064,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: প্রলয়োল্লাস (Proloyollash).** It is the first poem of Kazi Nazrul Islam's অগ্নিবীণা (Agnibina).
+   **সঠিক উত্তর: প্রলয়োল্লাস।** এটি কাজী নজরুল ইসলামের অগ্নিবীণা কাব্যগ্রন্থের প্রথম কবিতা।
 
-   অগ্নিবীণা (1922) is Nazrul's first book of poems. It contains 12 poems full of revolt against British rule. The book opens with প্রলয়োল্লাস, which begins with the famous call তোরা সব জয়ধ্বনি কর. The more famous poem বিদ্রোহী comes second. Nazrul dedicated the book to the revolutionary Barindra Kumar Ghosh.
+   অগ্নিবীণা (১৯২২) নজরুলের প্রথম কাব্যগ্রন্থ। এতে আছে ব্রিটিশ শাসনের বিরুদ্ধে বিদ্রোহে ভরা ১২টি কবিতা। গ্রন্থের শুরু প্রলয়োল্লাস দিয়ে, যার সূচনা বিখ্যাত সেই আহ্বানে — তোরা সব জয়ধ্বনি কর। আরও বিখ্যাত কবিতা বিদ্রোহী আছে দ্বিতীয় স্থানে। নজরুল গ্রন্থটি উৎসর্গ করেন বিপ্লবী বারীন্দ্রকুমার ঘোষকে।
 
-   There are no options to compare here. A common trap is to answer বিদ্রোহী, because it is the best-known poem of the book, but it is not the first one.
+   এখানে তুলনা করার মতো কোনো অপশন নেই। সাধারণ ফাঁদ হলো বিদ্রোহী উত্তর দেওয়া, কারণ সেটিই গ্রন্থের সবচেয়ে পরিচিত কবিতা, কিন্তু সেটি প্রথম কবিতা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Nazrul's first poetry book | অগ্নিবীণা (1922) |
-   | Number of poems | 12 |
-   | First poem | প্রলয়োল্লাস |
-   | Second poem | বিদ্রোহী |
-   | Dedicated to | Barindra Kumar Ghosh |
-   | Nazrul's first published work | বাউণ্ডেলের আত্মকাহিনী (a story) |
-   | His first novel | বাঁধনহারা |
-   | Magazine he edited | ধূমকেতু (1922) |
+   | নজরুলের প্রথম কাব্যগ্রন্থ | অগ্নিবীণা (১৯২২) |
+   | কবিতার সংখ্যা | ১২ |
+   | প্রথম কবিতা | প্রলয়োল্লাস |
+   | দ্বিতীয় কবিতা | বিদ্রোহী |
+   | উৎসর্গ | বারীন্দ্রকুমার ঘোষ |
+   | নজরুলের প্রথম প্রকাশিত রচনা | বাউণ্ডেলের আত্মকাহিনী (গল্প) |
+   | তাঁর প্রথম উপন্যাস | বাঁধনহারা |
+   | তাঁর সম্পাদিত পত্রিকা | ধূমকেতু (১৯২২) |
 
    </blockquote>
    </details>
@@ -9092,22 +9092,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: মুনীর চৌধুরী (Munier Chowdhury).** রক্তাক্ত প্রান্তর (1962) is his historical play.
+   **সঠিক উত্তর: মুনীর চৌধুরী।** রক্তাক্ত প্রান্তর (১৯৬২) তাঁর ঐতিহাসিক নাটক।
 
-   A historical play takes its story from real past events. Munier Chowdhury set রক্তাক্ত প্রান্তর in the Third Battle of Panipat (1761), fought between the Marathas and Ahmad Shah Abdali. He was more interested in the inner pain of the characters than in the fighting; the heroine Zohra Begum is at the centre of the story. The play won the Bangla Academy award.
+   ঐতিহাসিক নাটক কাহিনি নেয় অতীতের বাস্তব ঘটনা থেকে। মুনীর চৌধুরী রক্তাক্ত প্রান্তর-এর পটভূমি করেছেন পানিপথের তৃতীয় যুদ্ধ (১৭৬১), যা সংঘটিত হয় মারাঠা বাহিনী ও আহমদ শাহ আবদালির মধ্যে। যুদ্ধের চেয়ে চরিত্রদের অন্তর্বেদনাতেই তাঁর আগ্রহ ছিল বেশি; কাহিনির কেন্দ্রে আছে নায়িকা জোহরা বেগম। নাটকটি বাংলা একাডেমি পুরস্কার পায়।
 
-   There are no options to compare here.
+   এখানে তুলনা করার মতো কোনো অপশন নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Munier Chowdhury's work | Note |
+   | মুনীর চৌধুরীর রচনা | টীকা |
    |---|---|
-   | কবর (1953) | written in jail, about the Language Movement |
-   | রক্তাক্ত প্রান্তর (1962) | background: Third Battle of Panipat |
-   | চিঠি, দণ্ডকারণ্য | plays |
-   | মুখরা রমণী বশীকরণ | adaptation of Shakespeare's *The Taming of the Shrew* |
+   | কবর (১৯৫৩) | জেলে বসে লেখা, ভাষা আন্দোলন নিয়ে |
+   | রক্তাক্ত প্রান্তর (১৯৬২) | পটভূমি: পানিপথের তৃতীয় যুদ্ধ |
+   | চিঠি, দণ্ডকারণ্য | নাটক |
+   | মুখরা রমণী বশীকরণ | শেকসপিয়রের *The Taming of the Shrew*-এর রূপান্তর |
 
-   - He was killed by the Al-Badr force on 14 December 1971, as one of the martyred intellectuals.
+   - শহীদ বুদ্ধিজীবীদের একজন হিসেবে ১৯৭১ সালের ১৪ ডিসেম্বর আল-বদর বাহিনী তাঁকে হত্যা করে।
 
    </blockquote>
    </details>
@@ -9119,19 +9119,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: আবু জাফর ওবায়দুল্লাহ (Abu Zafar Obaidullah).** He wrote the long poem আমি কিংবদন্তির কথা বলছি.
+   **সঠিক উত্তর: আবু জাফর ওবায়দুল্লাহ।** আমি কিংবদন্তির কথা বলছি দীর্ঘ কবিতাটি তাঁরই রচনা।
 
-   A *kingbadanti* means a legend, a story passed down by people. In this poem the poet speaks for the common people of Bengal and their long history of labour, culture and struggle. It became very popular after it was first published in the late 1970s, and it is still read aloud at cultural events.
+   *কিংবদন্তি* মানে লোকমুখে চলে আসা কাহিনি। এই কবিতায় কবি কথা বলেছেন বাংলার সাধারণ মানুষের হয়ে, তুলে ধরেছেন তাদের শ্রম, সংস্কৃতি ও সংগ্রামের সুদীর্ঘ ইতিহাস। সত্তরের দশকের শেষ দিকে প্রথম প্রকাশের পর কবিতাটি দারুণ জনপ্রিয় হয়ে ওঠে, আর আজও সাংস্কৃতিক অনুষ্ঠানে এটি আবৃত্তি করা হয়।
 
-   There are no options to compare here. Note the spelling in the question (কিংবদন্তী); the usual title is spelt কিংবদন্তির.
+   এখানে তুলনা করার মতো কোনো অপশন নেই। প্রশ্নের বানানটি খেয়াল করুন (কিংবদন্তী); প্রচলিত শিরোনামের বানান কিংবদন্তির।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Poem | Poet |
+   | কবিতা | কবি |
    |---|---|
-   | আমি কিংবদন্তির কথা বলছি | Abu Zafar Obaidullah |
-   | কোন এক মাকে (opens with মাগো, ওরা বলে) | Abu Zafar Obaidullah, about the Language Movement |
-   | বৃষ্টি ও সাহসী পুরুষের জন্য প্রার্থনা | Abu Zafar Obaidullah (poetry book) |
+   | আমি কিংবদন্তির কথা বলছি | আবু জাফর ওবায়দুল্লাহ |
+   | কোন এক মাকে (শুরু মাগো, ওরা বলে) | আবু জাফর ওবায়দুল্লাহ, ভাষা আন্দোলন নিয়ে |
+   | বৃষ্টি ও সাহসী পুরুষের জন্য প্রার্থনা | আবু জাফর ওবায়দুল্লাহ (কাব্যগ্রন্থ) |
 
    </blockquote>
    </details>
@@ -9148,24 +9148,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) অদ্বৈত মল্লবর্মণ (Adwaita Mallabarman).** তিতাস একটি নদীর নাম (1956) is his only novel.
+   **সঠিক উত্তর: (d) অদ্বৈত মল্লবর্মণ।** তিতাস একটি নদীর নাম (১৯৫৬) তাঁর একমাত্র উপন্যাস।
 
-   The novel describes the life of the Malo community, a group of Hindu fishermen who lived on the banks of the Titas river in Brahmanbaria. The writer was himself born into this community, so the book shows their customs, festivals and poverty from the inside. The river itself is almost a character: as it dries up, the Malo way of life dies with it. Ritwik Ghatak made a famous film from it in 1973.
+   উপন্যাসে বর্ণিত হয়েছে মালো সম্প্রদায়ের জীবন, যারা ছিল ব্রাহ্মণবাড়িয়ার তিতাস নদীর তীরে বসবাসকারী হিন্দু জেলে। লেখক নিজেই এই সম্প্রদায়ে জন্মেছিলেন, তাই বইটিতে তাদের রীতিনীতি, উৎসব ও দারিদ্র্য ফুটে উঠেছে ভেতর থেকে দেখা চোখে। নদীটি নিজেই প্রায় একটি চরিত্র: নদী যখন শুকিয়ে যায়, তার সঙ্গে সঙ্গে মরে যায় মালোদের জীবনধারাও। ১৯৭৩ সালে ঋত্বিক ঘটক এটি নিয়ে বিখ্যাত চলচ্চিত্র নির্মাণ করেন।
 
-   Why the other options are wrong:
-   - (a) তারাশংকর বন্দ্যোপাধ্যায়: wrote গণদেবতা, কবি, হাঁসুলী বাঁকের উপকথা.
-   - (b) বন্দে আলী মিঞা: a poet and children's writer (আমাদের গ্রাম).
-   - (c) জহির রায়হান: wrote হাজার বছর ধরে and আরেক ফাল্গুন; he did not write this novel.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) তারাশংকর বন্দ্যোপাধ্যায়: লিখেছেন গণদেবতা, কবি, হাঁসুলী বাঁকের উপকথা।
+   - (b) বন্দে আলী মিঞা: কবি ও শিশুসাহিত্যিক (আমাদের গ্রাম)।
+   - (c) জহির রায়হান: লিখেছেন হাজার বছর ধরে ও আরেক ফাল্গুন; এই উপন্যাস তাঁর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | River-based novel | Writer |
+   | নদীভিত্তিক উপন্যাস | লেখক |
    |---|---|
-   | পদ্মা নদীর মাঝি | Manik Bandyopadhyay |
-   | তিতাস একটি নদীর নাম | Adwaita Mallabarman |
-   | গঙ্গা | Samaresh Basu |
-   | কর্ণফুলী | Alauddin Al Azad |
-   | ইছামতী | Bibhutibhushan Bandyopadhyay |
+   | পদ্মা নদীর মাঝি | মানিক বন্দ্যোপাধ্যায় |
+   | তিতাস একটি নদীর নাম | অদ্বৈত মল্লবর্মণ |
+   | গঙ্গা | সমরেশ বসু |
+   | কর্ণফুলী | আলাউদ্দিন আল আজাদ |
+   | ইছামতী | বিভূতিভূষণ বন্দ্যোপাধ্যায় |
 
    </blockquote>
    </details>
@@ -9182,23 +9182,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) আলাওল (Alaol).** He wrote পদ্মাবতী (about 1648) at the royal court of Arakan.
+   **সঠিক উত্তর: (ক) আলাওল।** তিনি আরাকান রাজসভায় বসে রচনা করেন পদ্মাবতী (আনুমানিক ১৬৪৮)।
 
-   Alaol was the greatest poet of the Arakan (Rosang) court in the 17th century. Under the patronage of the minister Magan Thakur, he wrote পদ্মাবতী as a free Bengali rendering of the Hindi poem *Padmavat* by Malik Muhammad Jayasi. It tells the love story of Queen Padmavati of Chittor. It is a romantic narrative poem (*romantic upakhyan*), a popular form among medieval Muslim poets.
+   আলাওল ছিলেন সপ্তদশ শতকে আরাকান (রোসাঙ্গ) রাজসভার শ্রেষ্ঠ কবি। মন্ত্রী মাগন ঠাকুরের পৃষ্ঠপোষকতায় তিনি মালিক মুহম্মদ জায়সীর হিন্দি কাব্য *পদ্মাবত*-এর ভাবানুবাদ হিসেবে বাংলায় লেখেন পদ্মাবতী। এতে বর্ণিত হয়েছে চিতোরের রানি পদ্মাবতীর প্রেমকাহিনি। এটি একটি রোমান্টিক আখ্যানকাব্য (*রোমান্টিক উপাখ্যান*), যে ধারা মধ্যযুগের মুসলমান কবিদের মধ্যে ছিল জনপ্রিয়।
 
-   Why the other options are wrong:
-   - (খ) সৈয়দ সুলতান: wrote নবীবংশ.
-   - (গ) দৌলত উজির বাহরাম খান: wrote লায়লী-মজনু.
-   - (ঘ) শেখ ফয়জুল্লাহ: wrote গোরক্ষবিজয়.
+   বাকি অপশনগুলো কেন ভুল:
+   - (খ) সৈয়দ সুলতান: লিখেছেন নবীবংশ।
+   - (গ) দৌলত উজির বাহরাম খান: লিখেছেন লায়লী-মজনু।
+   - (ঘ) শেখ ফয়জুল্লাহ: লিখেছেন গোরক্ষবিজয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Arakan court poet | Work |
+   | আরাকান রাজসভার কবি | রচনা |
    |---|---|
-   | Daulat Kazi (first poet of the court) | সতীময়না ও লোরচন্দ্রানী (left unfinished) |
-   | Alaol | পদ্মাবতী, সয়ফুলমুলুক বদিউজ্জামাল, তোহফা, সেকান্দরনামা, and completed সতীময়না |
+   | দৌলত কাজী (রাজসভার প্রথম কবি) | সতীময়না ও লোরচন্দ্রানী (অসমাপ্ত রেখে যান) |
+   | আলাওল | পদ্মাবতী, সয়ফুলমুলুক বদিউজ্জামাল, তোহফা, সেকান্দরনামা, এবং সতীময়না সম্পূর্ণ করেন |
 
-   - পদ্মাবতী is based on Jayasi's Hindi *Padmavat*.
+   - পদ্মাবতী রচিত হয়েছে জায়সীর হিন্দি *পদ্মাবত* অবলম্বনে।
 
    </blockquote>
    </details>
@@ -9215,25 +9215,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) অক্ষয়কুমার দত্ত (Akshay Kumar Datta).** He was the first and best-known editor of তত্ত্ববোধিনী পত্রিকা, started in 1843.
+   **সঠিক উত্তর: (ক) অক্ষয়কুমার দত্ত।** ১৮৪৩ সালে প্রকাশিত তত্ত্ববোধিনী পত্রিকার প্রথম ও সবচেয়ে পরিচিত সম্পাদক তিনিই।
 
-   তত্ত্ববোধিনী পত্রিকা was the mouthpiece (official magazine) of the Tattwabodhini Sabha, a society founded by Debendranath Tagore to spread the ideas of the Brahmo Samaj. Debendranath funded the magazine, and Akshay Kumar Datta edited it. Under him it published serious essays on science, society and religion in clear Bengali prose, which helped Bengali prose grow. Vidyasagar was also closely linked with it.
+   তত্ত্ববোধিনী পত্রিকা ছিল তত্ত্ববোধিনী সভার মুখপত্র, আর সেই সভা প্রতিষ্ঠা করেছিলেন দেবেন্দ্রনাথ ঠাকুর, ব্রাহ্মসমাজের ভাবনা প্রচারের জন্য। দেবেন্দ্রনাথ পত্রিকার অর্থ জোগাতেন, আর সম্পাদনা করতেন অক্ষয়কুমার দত্ত। তাঁর হাতে পত্রিকাটি সহজ-সরল বাংলা গদ্যে বিজ্ঞান, সমাজ ও ধর্ম নিয়ে গুরুগম্ভীর প্রবন্ধ প্রকাশ করত, যা বাংলা গদ্যের বিকাশে সহায়তা করে। বিদ্যাসাগরও এর সঙ্গে ঘনিষ্ঠভাবে যুক্ত ছিলেন।
 
-   Why the other options are wrong:
-   - (খ) রবীন্দ্রনাথ ঠাকুর: famous for editing ভারতী and সাধনা, not as the founding editor here.
-   - (গ) মোজাম্মেল হক: edited মোসলেম ভারত.
-   - (ঘ) ঈশ্বরচন্দ্র গুপ্ত: edited সংবাদ প্রভাকর.
+   বাকি অপশনগুলো কেন ভুল:
+   - (খ) রবীন্দ্রনাথ ঠাকুর: ভারতী ও সাধনা সম্পাদনার জন্য বিখ্যাত, এখানে প্রতিষ্ঠাকালীন সম্পাদক হিসেবে নন।
+   - (গ) মোজাম্মেল হক: সম্পাদনা করেছেন মোসলেম ভারত।
+   - (ঘ) ঈশ্বরচন্দ্র গুপ্ত: সম্পাদনা করেছেন সংবাদ প্রভাকর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Magazine | Editor |
+   | পত্রিকা | সম্পাদক |
    |---|---|
-   | দিগদর্শন (1818), first Bengali monthly | John Clark Marshman |
-   | সমাচার দর্পণ (1818), first Bengali weekly newspaper | John Clark Marshman |
-   | সংবাদ প্রভাকর (1831) | Ishwar Chandra Gupta |
-   | তত্ত্ববোধিনী পত্রিকা (1843) | Akshay Kumar Datta |
-   | বঙ্গদর্শন (1872) | Bankim Chandra Chattopadhyay |
-   | সবুজপত্র (1914) | Pramatha Chaudhuri |
+   | দিগদর্শন (১৮১৮), প্রথম বাংলা মাসিক | জন ক্লার্ক মার্শম্যান |
+   | সমাচার দর্পণ (১৮১৮), প্রথম বাংলা সাপ্তাহিক সংবাদপত্র | জন ক্লার্ক মার্শম্যান |
+   | সংবাদ প্রভাকর (১৮৩১) | ঈশ্বরচন্দ্র গুপ্ত |
+   | তত্ত্ববোধিনী পত্রিকা (১৮৪৩) | অক্ষয়কুমার দত্ত |
+   | বঙ্গদর্শন (১৮৭২) | বঙ্কিমচন্দ্র চট্টোপাধ্যায় |
+   | সবুজপত্র (১৯১৪) | প্রমথ চৌধুরী |
 
    </blockquote>
    </details>
@@ -9250,25 +9250,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ১৯০৭ সালে (in 1907).** Haraprasad Shastri found the Charyapada manuscript in 1907 in the royal library of Nepal.
+   **সঠিক উত্তর: (গ) ১৯০৭ সালে।** হরপ্রসাদ শাস্ত্রী ১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থাগারে চর্যাপদের পুঁথি আবিষ্কার করেন।
 
-   The Charyapada is the oldest known work of Bengali literature, a set of Buddhist song-poems. On his third visit to Nepal, Haraprasad Shastri found a palm-leaf manuscript in the royal court library. In 1916 he published it from the Bangiya Sahitya Parishad, in a book named হাজার বছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধগান ও দোহা. Later, in 1926, Suniti Kumar Chattopadhyay proved through language study that its language is old Bengali.
+   চর্যাপদ বাংলা সাহিত্যের প্রাচীনতম জ্ঞাত নিদর্শন, যা একগুচ্ছ বৌদ্ধ গীতিকবিতা। নেপালে তৃতীয়বার যাওয়ার সময় হরপ্রসাদ শাস্ত্রী রাজদরবারের গ্রন্থাগারে তালপাতার একটি পুঁথি খুঁজে পান। ১৯১৬ সালে তিনি বঙ্গীয় সাহিত্য পরিষদ থেকে এটি প্রকাশ করেন হাজার বছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধগান ও দোহা নামে। পরে ১৯২৬ সালে সুনীতিকুমার চট্টোপাধ্যায় ভাষাতাত্ত্বিক বিশ্লেষণের মাধ্যমে প্রমাণ করেন, এর ভাষা প্রাচীন বাংলা।
 
-   Why the other options are wrong:
-   - (ক) 1905, (খ) 1906 and (ঘ) 1908: none of these is the year of discovery. Do not mix up 1907 (found) with 1916 (published).
+   বাকি অপশনগুলো কেন ভুল:
+   - (ক) ১৯০৫, (খ) ১৯০৬ ও (ঘ) ১৯০৮: এগুলোর কোনোটিই আবিষ্কারের বছর নয়। ১৯০৭ (আবিষ্কার) আর ১৯১৬ (প্রকাশ) গুলিয়ে ফেলবেন না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Discovered by | Haraprasad Shastri |
-   | Year and place | 1907, Nepal royal library |
-   | Published | 1916, Bangiya Sahitya Parishad |
-   | Proved it is Bengali | Suniti Kumar Chattopadhyay (1926) |
-   | Poets | 22 to 24 (sources differ) |
-   | Padas found | 46 and a half (Shahidullah) |
-   | Most padas | Kanhapa (13) |
-   | First pada | Luipa |
+   | আবিষ্কারক | হরপ্রসাদ শাস্ত্রী |
+   | সাল ও স্থান | ১৯০৭, নেপালের রাজগ্রন্থাগার |
+   | প্রকাশ | ১৯১৬, বঙ্গীয় সাহিত্য পরিষদ |
+   | বাংলা ভাষা প্রমাণ করেন | সুনীতিকুমার চট্টোপাধ্যায় (১৯২৬) |
+   | কবির সংখ্যা | ২২ থেকে ২৪ (সূত্রভেদে ভিন্ন) |
+   | প্রাপ্ত পদ | সাড়ে ৪৬টি (শহীদুল্লাহ) |
+   | সর্বাধিক পদ | কাহ্নপা (১৩টি) |
+   | প্রথম পদ | লুইপা |
 
    </blockquote>
    </details>
