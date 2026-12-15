@@ -1208,35 +1208,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 22 — with a printing issue.** log₄x = 12 gives x = 4¹² = 2²⁴. Then log₂(x/4) = 24 − 2 = 22. As printed, log₂(4/x) = 2 − 24 = −22, which is not an option, so the question clearly intends x/4.
+   **সঠিক উত্তর: (a) ২২ — তবে প্রশ্নে ছাপার সমস্যা আছে।** log₄x = ১২ থেকে পাই x = 4¹² = 2²⁴। তখন log₂(x/4) = ২৪ − ২ = ২২। যেভাবে ছাপা হয়েছে, log₂(4/x) = ২ − ২৪ = −২২, যা অপশনে নেই; তাই প্রশ্নে স্পষ্টতই x/4 বোঝানো হয়েছে।
 
-   **Step-by-step working**
+   **ধাপে ধাপে সমাধান**
 
-   - Step 1: Definition of log: log₄x = 12 means x = 4¹².
-   - Step 2: 4 = 2², so x = (2²)¹² = 2²⁴.
-   - Step 3: log₂x = 24 and log₂4 = 2.
-   - Step 4: Quotient rule: log₂(x/4) = log₂x − log₂4 = 24 − 2 = **22**.
-   - Step 5: For the printed 4/x: log₂(4/x) = 2 − 24 = −22. The minus sign is missing from all options, so option (a) matches the intended expression x/4.
+   - ধাপ ১: লগের সংজ্ঞা: log₄x = ১২ মানে x = 4¹²।
+   - ধাপ ২: ৪ = 2², তাই x = (2²)¹² = 2²⁴।
+   - ধাপ ৩: log₂x = ২৪ এবং log₂4 = ২।
+   - ধাপ ৪: ভাগের নিয়ম: log₂(x/4) = log₂x − log₂4 = ২৪ − ২ = **২২**।
+   - ধাপ ৫: ছাপা 4/x-এর জন্য: log₂(4/x) = ২ − ২৪ = −২২। কোনো অপশনেই বিয়োগ চিহ্ন নেই, তাই (a) অপশনটি অভিপ্রেত রাশি x/4-এর সঙ্গেই মেলে।
 
-   Another quick fact: log₂x = 2 × log₄x, because changing the base from 4 to 2 doubles the log (log₂x = log₄x × log₂4).
+   আরেকটি দ্রুত তথ্য: log₂x = ২ × log₄x, কারণ ভিত্তি ৪ থেকে ২-এ বদলালে লগ দ্বিগুণ হয় (log₂x = log₄x × log₂4)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 23: this would be log₂(x/2).
-   - (c) 26: this would be log₂(4x) = 24 + 2.
-   - (d) 12: this is log₄x itself, not the log in base 2.
+   - (b) ২৩: এটি হতো log₂(x/2)।
+   - (c) ২৬: এটি হতো log₂(4x) = ২৪ + ২।
+   - (d) ১২: এটি log₄x নিজেই, ২ ভিত্তির লগ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Rule | Formula |
+   | নিয়ম | সূত্র |
    |---|---|
-   | Definition | logₐ N = k ⇔ aᵏ = N |
-   | Quotient | log(M/N) = log M − log N |
-   | Reciprocal | log(1/M) = −log M |
-   | Change of base | logₐ M = log_b M ÷ log_b a |
-   | Base squared | log_{a²} M = ½·logₐ M |
+   | সংজ্ঞা | logₐ N = k ⇔ aᵏ = N |
+   | ভাগ | log(M/N) = log M − log N |
+   | বিপরীত | log(1/M) = −log M |
+   | ভিত্তি পরিবর্তন | logₐ M = log_b M ÷ log_b a |
+   | ভিত্তির বর্গ | log_{a²} M = ½·logₐ M |
 
-   - So log₂(4/x) and log₂(x/4) differ only in sign.
+   - অর্থাৎ log₂(4/x) ও log₂(x/4)-এর পার্থক্য কেবল চিহ্নে।
 
    </blockquote>
    </details>
@@ -1254,32 +1254,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) $2^{32}$.** Adding the same number four times is the same as multiplying it by 4, and 4 is $2^2$.
+   **সঠিক উত্তর: (গ) $2^{32}$।** একই সংখ্যা চারবার যোগ করা মানে তাকে ৪ দিয়ে গুণ করা, আর ৪ হলো $2^2$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: $2^{30}+2^{30}+2^{30}+2^{30} = 4 \times 2^{30}$
-   - Step 2: Write 4 as a power of 2: $4 = 2^2$
-   - Step 3: Same base, so add the powers: $2^2 \times 2^{30} = 2^{2+30} = 2^{32}$
+   - ধাপ ১: $2^{30}+2^{30}+2^{30}+2^{30} = 4 \times 2^{30}$
+   - ধাপ ২: ৪-কে ২-এর ঘাত আকারে লিখুন: $4 = 2^2$
+   - ধাপ ৩: ভিত্তি একই, তাই ঘাত যোগ করুন: $2^2 \times 2^{30} = 2^{2+30} = 2^{32}$
 
-   This uses the *product rule of exponents*: when the base is the same, $a^m \times a^n = a^{m+n}$.
+   এখানে ব্যবহৃত হয়েছে *সূচকের গুণের নিয়ম*: ভিত্তি একই হলে $a^m \times a^n = a^{m+n}$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) $2^{120}$: this adds the powers ($30 \times 4$). Adding numbers never multiplies their powers.
-   - (খ) $8^{30} = 2^{90}$: far too big.
-   - (ঘ) $8^{120} = 2^{360}$: far too big.
+   - (ক) $2^{120}$: এখানে ঘাতকে গুণ করা হয়েছে ($30 \times 4$)। সংখ্যা যোগ করলে কখনোই তাদের ঘাত গুণ হয় না।
+   - (খ) $8^{30} = 2^{90}$: অনেক বড়।
+   - (ঘ) $8^{120} = 2^{360}$: অনেক বড়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Expression | Value |
+   | রাশি | মান |
    |---|---|
    | $a^m \times a^n$ | $a^{m+n}$ |
    | $a^m \div a^n$ | $a^{m-n}$ |
    | $(a^m)^n$ | $a^{mn}$ |
    | $2^n + 2^n$ | $2^{n+1}$ |
    | $3^n + 3^n + 3^n$ | $3^{n+1}$ |
-   | $k$ copies of $k^n$ added | $k^{n+1}$ |
+   | $k^n$-এর $k$টি কপি যোগ | $k^{n+1}$ |
 
    </blockquote>
    </details>
@@ -1291,23 +1291,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: 1.** Write $x^2-4x+5$ as $(x-2)^2+1$. A square is never negative, so the smallest value is $0+1 = 1$, reached at $x = 2$.
+   **সঠিক উত্তর: ১।** $x^2-4x+5$-কে লিখুন $(x-2)^2+1$ আকারে। বর্গ কখনো ঋণাত্মক হয় না, তাই সর্বনিম্ন মান $0+1 = 1$, যা পাওয়া যায় $x = 2$-এ।
 
-   **Working (completing the square)**
+   **সমাধান (পূর্ণবর্গ করে)**
 
-   - Step 1: Take half of the $x$-coefficient: half of $-4$ is $-2$. Its square is 4.
-   - Step 2: $x^2-4x+5 = (x^2-4x+4) + 1 = (x-2)^2 + 1$
-   - Step 3: $(x-2)^2 \ge 0$ for every real $x$, and it equals 0 when $x = 2$.
-   - Step 4: So the minimum of the whole expression is $0 + 1 = 1$.
+   - ধাপ ১: $x$-এর সহগের অর্ধেক নিন: $-4$-এর অর্ধেক $-2$। এর বর্গ ৪।
+   - ধাপ ২: $x^2-4x+5 = (x^2-4x+4) + 1 = (x-2)^2 + 1$
+   - ধাপ ৩: প্রতিটি বাস্তব $x$-এর জন্য $(x-2)^2 \ge 0$, আর $x = 2$ হলে এটি ঠিক ০।
+   - ধাপ ৪: তাই পুরো রাশির সর্বনিম্ন মান $0 + 1 = 1$।
 
-   **Quick check with the vertex formula:** for $ax^2+bx+c$ with $a>0$, the lowest point is at $x = -\frac{b}{2a} = \frac{4}{2} = 2$. Then $f(2) = 4 - 8 + 5 = 1$. Same answer.
+   **শীর্ষবিন্দুর সূত্রে দ্রুত যাচাই:** $a>0$ হলে $ax^2+bx+c$-এর সর্বনিম্ন বিন্দু $x = -\frac{b}{2a} = \frac{4}{2} = 2$-এ। তখন $f(2) = 4 - 8 + 5 = 1$। একই উত্তর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $ax^2+bx+c$ with $a>0$ opens upward and has a **minimum**; with $a<0$ it opens downward and has a **maximum**.
-   - The turning point (vertex) is at $x = -\frac{b}{2a}$.
-   - Minimum (or maximum) value $= c - \frac{b^2}{4a} = \frac{4ac-b^2}{4a}$. Here $\frac{20-16}{4} = 1$.
-   - If the minimum is above 0, the graph never touches the x-axis, so the equation $x^2-4x+5=0$ has no real roots (discriminant $16-20 = -4 < 0$).
+   - $a>0$ হলে $ax^2+bx+c$-এর লেখচিত্র উপরের দিকে খোলে এবং এর **সর্বনিম্ন** মান থাকে; $a<0$ হলে নিচের দিকে খোলে এবং **সর্বোচ্চ** মান থাকে।
+   - বাঁক-বিন্দু (শীর্ষবিন্দু) থাকে $x = -\frac{b}{2a}$-এ।
+   - সর্বনিম্ন (বা সর্বোচ্চ) মান $= c - \frac{b^2}{4a} = \frac{4ac-b^2}{4a}$। এখানে $\frac{20-16}{4} = 1$।
+   - সর্বনিম্ন মান ০-এর উপরে হলে লেখচিত্র x-অক্ষ স্পর্শই করে না, তাই $x^2-4x+5=0$ সমীকরণের কোনো বাস্তব মূল নেই (নিশ্চায়ক $16-20 = -4 < 0$)।
 
    </blockquote>
    </details>
@@ -1319,30 +1319,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: $-4$.** First write each root with $i$: $\sqrt{-4} = 2i$. Then $2i \times 2i = 4i^2 = -4$.
+   **সঠিক উত্তর: $-4$।** প্রথমে প্রতিটি মূলকে $i$ দিয়ে লিখুন: $\sqrt{-4} = 2i$। তারপর $2i \times 2i = 4i^2 = -4$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: $\sqrt{-4} = \sqrt{4}\cdot\sqrt{-1} = 2i$, where $i$ is the *imaginary unit*, the number with $i^2 = -1$.
-   - Step 2: $\sqrt{-4}\times\sqrt{-4} = 2i \times 2i = 4i^2$
-   - Step 3: $4i^2 = 4 \times (-1) = -4$
+   - ধাপ ১: $\sqrt{-4} = \sqrt{4}\cdot\sqrt{-1} = 2i$, যেখানে $i$ হলো *কাল্পনিক একক*, অর্থাৎ যে সংখ্যার $i^2 = -1$।
+   - ধাপ ২: $\sqrt{-4}\times\sqrt{-4} = 2i \times 2i = 4i^2$
+   - ধাপ ৩: $4i^2 = 4 \times (-1) = -4$
 
-   **The common trap:** many students write $\sqrt{-4}\times\sqrt{-4} = \sqrt{(-4)(-4)} = \sqrt{16} = 4$. This is **wrong**. The rule $\sqrt{a}\sqrt{b} = \sqrt{ab}$ works only when $a$ and $b$ are not both negative. If you used it here you would also "prove" $i^2 = \sqrt{-1}\sqrt{-1} = \sqrt{1} = 1$, which is false.
+   **প্রচলিত ফাঁদ:** অনেক শিক্ষার্থী লেখে $\sqrt{-4}\times\sqrt{-4} = \sqrt{(-4)(-4)} = \sqrt{16} = 4$। এটি **ভুল**। $\sqrt{a}\sqrt{b} = \sqrt{ab}$ নিয়মটি খাটে কেবল তখনই, যখন $a$ ও $b$ দুটিই ঋণাত্মক নয়। এখানে সেটি ব্যবহার করলে আপনি “প্রমাণ” করে ফেলবেন $i^2 = \sqrt{-1}\sqrt{-1} = \sqrt{1} = 1$, যা মিথ্যা।
 
-   So always pull out $i$ **first**, then multiply.
+   তাই সবসময় **আগে** $i$ বের করে আনুন, তারপর গুণ করুন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Power | Value |
+   | ঘাত | মান |
    |---|---|
    | $i$ | $\sqrt{-1}$ |
    | $i^2$ | $-1$ |
    | $i^3$ | $-i$ |
    | $i^4$ | $1$ |
 
-   - Powers of $i$ repeat every 4: $i^n$ depends only on the remainder of $n \div 4$.
-   - $\sqrt{-a}\times\sqrt{-b} = -\sqrt{ab}$ for positive $a, b$ (for example $\sqrt{-2}\sqrt{-8} = -4$).
-   - $\sqrt{-a}\times\sqrt{b} = i\sqrt{ab}$ is fine, because only one number is negative.
+   - $i$-এর ঘাত প্রতি ৪-এ পুনরাবৃত্ত হয়: $i^n$ নির্ভর করে কেবল $n \div 4$-এর ভাগশেষের ওপর।
+   - ধনাত্মক $a, b$-এর জন্য $\sqrt{-a}\times\sqrt{-b} = -\sqrt{ab}$ (যেমন $\sqrt{-2}\sqrt{-8} = -4$)।
+   - $\sqrt{-a}\times\sqrt{b} = i\sqrt{ab}$ ঠিক আছে, কারণ এখানে কেবল একটি সংখ্যা ঋণাত্মক।
 
    </blockquote>
    </details>
@@ -1359,30 +1359,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Always increasing.** The derivative $f'(x) = 1 - \sin x$ is never negative, so the function never goes down.
+   **সঠিক উত্তর: (ক) সর্বদা বর্ধনশীল।** অন্তরজ $f'(x) = 1 - \sin x$ কখনোই ঋণাত্মক হয় না, তাই ফাংশনটি কখনো নিচে নামে না।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A function is *increasing* where its slope (its derivative) is positive, and *decreasing* where the slope is negative.
+   যেখানে কোনো ফাংশনের ঢাল (অন্তরজ) ধনাত্মক, সেখানে সেটি *বর্ধনশীল*, আর যেখানে ঢাল ঋণাত্মক, সেখানে *হ্রাসমান*।
 
-   - Step 1: $f(x) = x + \cos x$, so $f'(x) = 1 - \sin x$.
-   - Step 2: $\sin x$ always lies between $-1$ and $1$. So $1 - \sin x$ lies between $0$ and $2$.
-   - Step 3: $f'(x) \ge 0$ for every $x$. It becomes exactly 0 only at single isolated points ($x = \frac{\pi}{2}, \frac{5\pi}{2}, \dots$), where the graph just flattens for an instant and then keeps rising.
+   - ধাপ ১: $f(x) = x + \cos x$, তাই $f'(x) = 1 - \sin x$।
+   - ধাপ ২: $\sin x$ সবসময় $-1$ ও $1$-এর মধ্যে থাকে। তাই $1 - \sin x$ থাকে $0$ ও $2$-এর মধ্যে।
+   - ধাপ ৩: প্রতিটি $x$-এর জন্য $f'(x) \ge 0$। এটি ঠিক ০ হয় কেবল কিছু বিচ্ছিন্ন বিন্দুতে ($x = \frac{\pi}{2}, \frac{5\pi}{2}, \dots$), যেখানে লেখচিত্র এক মুহূর্তের জন্য সমতল হয়ে আবার উঠতে থাকে।
 
-   A slope that is zero only at separate points does not break the increase, so $f$ is increasing on the whole real line.
+   কেবল বিচ্ছিন্ন কয়েকটি বিন্দুতে ঢাল শূন্য হলে বৃদ্ধি ব্যাহত হয় না, তাই $f$ গোটা বাস্তব রেখাজুড়েই বর্ধনশীল।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) Always decreasing: that needs $f'(x) \le 0$, but $f'(0) = 1 > 0$.
-   - (গ) Increasing only for a certain range: the slope is never negative anywhere, so there is no range where it falls.
-   - (ঘ) None of these: (ক) is correct.
+   - (খ) সর্বদা হ্রাসমান: এর জন্য $f'(x) \le 0$ লাগত, অথচ $f'(0) = 1 > 0$।
+   - (গ) কেবল নির্দিষ্ট পরিসরে বর্ধনশীল: কোথাও ঢাল ঋণাত্মক নয়, তাই হ্রাসের কোনো পরিসরই নেই।
+   - (ঘ) কোনোটিই নয়: (ক) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $f'(x) > 0$ → increasing; $f'(x) < 0$ → decreasing; $f'(x) = 0$ → stationary point.
-   - $f(x) = x - \sin x$ and $f(x) = 2x + \cos x$ are also always increasing (same reasoning).
-   - $f(x) = e^x$ and $f(x) = x^3$ are always increasing; $f(x) = e^{-x}$ is always decreasing.
-   - $f(x) = x^2$ decreases for $x<0$ and increases for $x>0$.
+   - $f'(x) > 0$ → বর্ধনশীল; $f'(x) < 0$ → হ্রাসমান; $f'(x) = 0$ → স্থিতিশীল বিন্দু।
+   - $f(x) = x - \sin x$ ও $f(x) = 2x + \cos x$-ও সর্বদা বর্ধনশীল (একই যুক্তিতে)।
+   - $f(x) = e^x$ ও $f(x) = x^3$ সর্বদা বর্ধনশীল; $f(x) = e^{-x}$ সর্বদা হ্রাসমান।
+   - $f(x) = x^2$ $x<0$-এ হ্রাসমান ও $x>0$-এ বর্ধনশীল।
 
    </blockquote>
    </details>
@@ -1399,28 +1399,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 2.** The equation gives $\sin^{-1}(x^2-6x+8.5) = \frac{\pi}{6}$, so $x^2-6x+8.5 = \frac{1}{2}$. This gives $x = 2$ or $x = 4$, and only 2 is printed.
+   **সঠিক উত্তর: (খ) ২।** সমীকরণ থেকে পাই $\sin^{-1}(x^2-6x+8.5) = \frac{\pi}{6}$, তাই $x^2-6x+8.5 = \frac{1}{2}$। এ থেকে $x = 2$ বা $x = 4$, আর অপশনে আছে কেবল ২।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: Divide both sides by 6: $\sin^{-1}(x^2-6x+8.5) = \frac{\pi}{6}$
-   - Step 2: Take sine of both sides: $x^2-6x+8.5 = \sin\frac{\pi}{6} = \frac{1}{2}$
-   - Step 3: $x^2-6x+8 = 0 \Rightarrow (x-2)(x-4) = 0$
-   - Step 4: $x = 2$ or $x = 4$
+   - ধাপ ১: উভয় পক্ষকে ৬ দিয়ে ভাগ করুন: $\sin^{-1}(x^2-6x+8.5) = \frac{\pi}{6}$
+   - ধাপ ২: উভয় পক্ষের সাইন নিন: $x^2-6x+8.5 = \sin\frac{\pi}{6} = \frac{1}{2}$
+   - ধাপ ৩: $x^2-6x+8 = 0 \Rightarrow (x-2)(x-4) = 0$
+   - ধাপ ৪: $x = 2$ অথবা $x = 4$
 
-   Check $x = 2$: $4 - 12 + 8.5 = 0.5$, and $\sin^{-1}(0.5) = \frac{\pi}{6}$, so $6 \times \frac{\pi}{6} = \pi$. Correct.
+   $x = 2$ যাচাই: $4 - 12 + 8.5 = 0.5$, আর $\sin^{-1}(0.5) = \frac{\pi}{6}$, তাই $6 \times \frac{\pi}{6} = \pi$। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 1 and (ঘ) 5: the inside becomes $1 - 6 + 8.5 = 3.5$. That is outside $[-1, 1]$, so $\sin^{-1}$ is not even defined.
-   - (গ) 3: the inside becomes $9 - 18 + 8.5 = -0.5$, giving $\sin^{-1}(-0.5) = -\frac{\pi}{6}$ and $6 \times (-\frac{\pi}{6}) = -\pi$, not $\pi$.
+   - (ক) ১ ও (ঘ) ৫: ভেতরের রাশি দাঁড়ায় $1 - 6 + 8.5 = 3.5$। এটি $[-1, 1]$-এর বাইরে, তাই $\sin^{-1}$ সংজ্ঞায়িতই নয়।
+   - (গ) ৩: ভেতরের রাশি দাঁড়ায় $9 - 18 + 8.5 = -0.5$, ফলে $\sin^{-1}(-0.5) = -\frac{\pi}{6}$ ও $6 \times (-\frac{\pi}{6}) = -\pi$, $\pi$ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $\sin^{-1} x$ is defined only for $-1 \le x \le 1$; its principal value lies in $[-\frac{\pi}{2}, \frac{\pi}{2}]$.
-   - $\cos^{-1} x$: domain $[-1, 1]$, range $[0, \pi]$. $\tan^{-1} x$: any real $x$, range $(-\frac{\pi}{2}, \frac{\pi}{2})$.
-   - Values to know: $\sin\frac{\pi}{6} = \frac{1}{2}$, $\sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}$, $\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}$, $\sin\frac{\pi}{2} = 1$.
-   - Shortcut in MCQs: put each option into the equation; reject any that makes the inside of $\sin^{-1}$ bigger than 1.
+   - $\sin^{-1} x$ সংজ্ঞায়িত কেবল $-1 \le x \le 1$-এর জন্য; এর মুখ্য মান থাকে $[-\frac{\pi}{2}, \frac{\pi}{2}]$-এ।
+   - $\cos^{-1} x$: ডোমেন $[-1, 1]$, রেঞ্জ $[0, \pi]$। $\tan^{-1} x$: যেকোনো বাস্তব $x$, রেঞ্জ $(-\frac{\pi}{2}, \frac{\pi}{2})$।
+   - যে মানগুলো জানা দরকার: $\sin\frac{\pi}{6} = \frac{1}{2}$, $\sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}$, $\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}$, $\sin\frac{\pi}{2} = 1$।
+   - বহুনির্বাচনির কৌশল: প্রতিটি অপশন সমীকরণে বসান; যেটি $\sin^{-1}$-এর ভেতরের মান ১-এর বেশি করে দেয়, সেটি বাদ দিন।
 
    </blockquote>
    </details>
