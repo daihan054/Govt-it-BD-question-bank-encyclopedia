@@ -11311,25 +11311,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) অপদার্থ.** 'আমড়া কাঠের ঢেঁকি' means a useless, good-for-nothing person.
+   **সঠিক উত্তর: (খ) অপদার্থ।** ‘আমড়া কাঠের ঢেঁকি’ মানে অকেজো, কোনো কাজেই লাগে না এমন মানুষ।
 
-   A *ঢেঁকি* is a heavy wooden lever used in village homes to husk rice; it must be made of hard wood. *আমড়া* wood is soft and weak, so a ঢেঁকি made from it is useless. In the same way, a person who looks fit for work but can do nothing is called 'আমড়া কাঠের ঢেঁকি'.
+   *ঢেঁকি* হলো গ্রামের বাড়িতে ধান ভানার ভারী কাঠের যন্ত্র; এটি শক্ত কাঠ দিয়েই বানাতে হয়। *আমড়া* কাঠ নরম ও দুর্বল, তাই সেই কাঠের ঢেঁকি অকেজো। ঠিক তেমনি, দেখতে কাজের উপযুক্ত মনে হলেও যে কিছুই করতে পারে না, তাকে বলা হয় ‘আমড়া কাঠের ঢেঁকি’।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **ভদ্রুড** — not a real Bangla word; it looks like a printing error.
-   - **দুর্লভ বস্তু** (a rare thing) — this is the meaning of 'ডুমুরের ফুল'.
-   - **গলা ধাক্কা** (pushing someone out by the neck) — this is the meaning of 'অর্ধচন্দ্র'.
+   - **ভদ্রুড** — বাংলায় এমন কোনো শব্দ নেই; দেখে মনে হয় এটি মুদ্রণপ্রমাদ।
+   - **দুর্লভ বস্তু** — এটি ‘ডুমুরের ফুল’-এর অর্থ।
+   - **গলা ধাক্কা** — এটি ‘অর্ধচন্দ্র’-এর অর্থ।
 
-   **Remember for the exam** (idioms meaning useless)
+   **পরীক্ষার জন্য মনে রাখুন** (অকেজো বোঝায় এমন বাগধারা)
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | আমড়া কাঠের ঢেঁকি | useless person |
-   | অকাল কুষ্মাণ্ড | worthless person |
-   | অকর্মার ধাড়ি | totally lazy, useless |
-   | ডুমুরের ফুল | something rarely seen |
-   | অর্ধচন্দ্র | pushing out by the neck |
+   | আমড়া কাঠের ঢেঁকি | অপদার্থ লোক |
+   | অকাল কুষ্মাণ্ড | অপদার্থ |
+   | অকর্মার ধাড়ি | চরম অলস, অকেজো |
+   | ডুমুরের ফুল | কদাচিৎ দেখা যায় এমন |
+   | অর্ধচন্দ্র | গলাধাক্কা |
 
    </blockquote>
    </details>
@@ -11346,24 +11346,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) অনিশ্চিত অস্তিত্ব.** 'নদীর পাড়ের গাছ' describes something whose existence is never secure — it may be lost at any moment.
+   **সঠিক উত্তর: (গ) অনিশ্চিত অস্তিত্ব।** ‘নদীর পাড়ের গাছ’ বোঝায় এমন কিছু, যার টিকে থাকা কখনোই নিরাপদ নয় — যেকোনো মুহূর্তে তা হারিয়ে যেতে পারে।
 
-   Think of a tree standing on a river bank in Bangladesh. When the river erodes its bank, the soil under the tree washes away and the tree falls. Nobody can say when this will happen; it may stand for years or fall tomorrow. So the phrase points to an *uncertain existence*. An old Sanskrit verse from the Chanakya sayings ('নদীতীরে চ যে বৃক্ষাঃ...') uses the same picture for things that can be ruined at any time.
+   বাংলাদেশে নদীর পাড়ে দাঁড়িয়ে থাকা একটি গাছের কথা ভাবুন। নদী যখন পাড় ভাঙে, গাছের নিচের মাটি ধুয়ে যায় আর গাছটি পড়ে যায়। কবে এটি ঘটবে, কেউ বলতে পারে না; গাছটি বছরের পর বছর দাঁড়িয়ে থাকতে পারে, আবার আগামীকালই পড়ে যেতে পারে। তাই শব্দবন্ধটি নির্দেশ করে *অনিশ্চিত অস্তিত্ব*। চাণক্য শ্লোকের একটি প্রাচীন সংস্কৃত পঙ্‌ক্তি (‘নদীতীরে চ যে বৃক্ষাঃ...’) যেকোনো সময় ধ্বংস হতে পারে এমন বিষয় বোঝাতে একই ছবি ব্যবহার করে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **বিপদজনক** (dangerous) — the tree is in danger; it is not dangerous to others.
-   - **ক্ষুদ্র** (small) — size has nothing to do with the image.
-   - **ক্ষণস্থায়ী** (short-lived) — close, but the point is that its end is *unsure*, not that it lasts only a short, fixed time. Exam keys choose অনিশ্চিত অস্তিত্ব.
+   - **বিপদজনক** — গাছটি নিজেই বিপদে আছে; অন্যের জন্য বিপজ্জনক নয়।
+   - **ক্ষুদ্র** — আকারের সঙ্গে এই চিত্রকল্পের কোনো সম্পর্ক নেই।
+   - **ক্ষণস্থায়ী** — কাছাকাছি, তবে মূল কথা হলো এর শেষ *অনিশ্চিত*, এই নয় যে তা নির্দিষ্ট অল্প সময় টেকে। পরীক্ষার উত্তরপত্রে নেওয়া হয় অনিশ্চিত অস্তিত্ব।
 
-   **Remember for the exam** (idioms about weak or brief things)
+   **পরীক্ষার জন্য মনে রাখুন** (দুর্বল বা ক্ষণস্থায়ী বিষয়বিষয়ক বাগধারা)
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | পদ্মপত্রে জল | short-lived, unstable |
-   | তাসের ঘর | something that breaks easily |
-   | বালির বাঁধ | something that will not last |
-   | শাঁখের করাত | trouble either way (dilemma) |
+   | পদ্মপত্রে জল | ক্ষণস্থায়ী, অস্থির |
+   | তাসের ঘর | সহজেই ভেঙে পড়ে এমন |
+   | বালির বাঁধ | যা টিকবে না |
+   | শাঁখের করাত | উভয় সংকট |
 
    </blockquote>
    </details>
@@ -11380,25 +11380,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বিপদে পড়া** — the closest option. The real idiom is 'ভাঁড়ে মা ভবানী', and dictionaries give its meaning as *ভাণ্ডার শূন্য, নিঃস্ব অবস্থা* — the store is empty and the person has nothing left.
+   **সঠিক উত্তর: (খ) বিপদে পড়া** — অপশনগুলোর মধ্যে সবচেয়ে কাছাকাছি। প্রকৃত বাগধারাটি ‘ভাঁড়ে মা ভবানী’, আর অভিধানে এর অর্থ দেওয়া আছে *ভাণ্ডার শূন্য, নিঃস্ব অবস্থা* — ভাণ্ডার খালি, মানুষটির আর কিছুই অবশিষ্ট নেই।
 
-   A *ভাঁড়* is a clay pot where poor families keep rice or a few coins. Saying that only Goddess Bhabani is in the pot means the pot is empty — nothing remains except the name of God. So the idiom describes someone who has become penniless and is in deep money trouble. None of the four options says "penniless" directly; 'বিপদে পড়া' (falling into trouble) is the only one that fits the hardship of that state. The question's spelling 'ভাড়েও ভবানী' is a misprint of 'ভাঁড়ে মা ভবানী'.
+   *ভাঁড়* হলো মাটির পাত্র, যেখানে গরিব পরিবার চাল বা কয়েকটি পয়সা রাখে। পাত্রে কেবল দেবী ভবানী আছেন বলার অর্থ পাত্রটি শূন্য — ঈশ্বরের নাম ছাড়া কিছুই নেই। তাই বাগধারাটি বোঝায় এমন কাউকে, যে নিঃস্ব হয়ে গেছে এবং গভীর অর্থসংকটে পড়েছে। চারটি অপশনের কোনোটিই সরাসরি ‘নিঃস্ব’ বলে না; সেই অবস্থার দুর্দশার সঙ্গে একমাত্র ‘বিপদে পড়া’-ই মেলে। প্রশ্নের বানান ‘ভাড়েও ভবানী’ আসলে ‘ভাঁড়ে মা ভবানী’-র মুদ্রণপ্রমাদ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **অত্যন্ত আনন্দিত** (very happy) — the opposite mood.
-   - **অলস ব্যক্তি** (lazy person) — that is 'গোঁফ খেজুরে'.
-   - **খুব সাহসী** (very brave) — unrelated.
+   - **অত্যন্ত আনন্দিত** — একেবারে উল্টো ভাব।
+   - **অলস ব্যক্তি** — সেটি ‘গোঁফ খেজুরে’।
+   - **খুব সাহসী** — সম্পর্কহীন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | ভাঁড়ে মা ভবানী | empty store, penniless |
-   | পথে বসা | to lose everything |
-   | হাঁড়ির হাল | very bad condition |
-   | অকূল পাথার | great danger with no way out |
-   | গোঁফ খেজুরে | extremely lazy |
+   | ভাঁড়ে মা ভবানী | ভাণ্ডার শূন্য, নিঃস্ব |
+   | পথে বসা | সর্বস্ব হারানো |
+   | হাঁড়ির হাল | অত্যন্ত খারাপ অবস্থা |
+   | অকূল পাথার | উদ্ধারহীন মহাবিপদ |
+   | গোঁফ খেজুরে | চরম অলস |
 
    </blockquote>
    </details>
@@ -11415,25 +11415,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) সাধারণ ও সহজলভ্য বিষয়.** The idiom 'ডালভাত' means something very ordinary and easy — a thing that is no big deal.
+   **সঠিক উত্তর: (খ) সাধারণ ও সহজলভ্য বিষয়।** ‘ডালভাত’ বাগধারাটির অর্থ অত্যন্ত সাধারণ ও সহজ কিছু — যা নিয়ে বিশেষ কোনো হইচই করার নেই।
 
-   *ডাল* (lentils) and *ভাত* (rice) are the everyday food of almost every home in Bengal. Because they are so common, the phrase is used for any task or matter that is simple and normal. Example: for an expert programmer, fixing this bug is 'ডালভাত'.
+   *ডাল* ও *ভাত* বাংলার প্রায় প্রতিটি ঘরের দৈনন্দিন খাবার। এত সাধারণ বলেই যেকোনো সহজ ও স্বাভাবিক কাজ বা বিষয় বোঝাতে এই শব্দবন্ধ ব্যবহৃত হয়। উদাহরণ: দক্ষ প্রোগ্রামারের কাছে এই বাগটি সারানো ‘ডালভাত’।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **দুর্লভ বস্তু** (a rare thing) — the opposite idea; that is 'ডুমুরের ফুল'.
-   - **বিলাসবহুল খাবার** (luxury food) — dal and rice are plain food.
-   - **বিশেষ উৎসবের খাবার** (festival food) — they are daily food, not special.
+   - **দুর্লভ বস্তু** — একেবারে উল্টো ভাব; সেটি ‘ডুমুরের ফুল’।
+   - **বিলাসবহুল খাবার** — ডাল-ভাত সাদামাটা খাবার।
+   - **বিশেষ উৎসবের খাবার** — এগুলো প্রতিদিনের খাবার, বিশেষ কিছু নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | ডালভাত | ordinary, easy matter |
-   | জলবৎ তরলং | very easy to understand |
-   | ডুমুরের ফুল | something rare |
-   | এলাহি কাণ্ড | a huge arrangement |
-   | বাঁ হাতের ব্যাপার | bribery |
+   | ডালভাত | সাধারণ, সহজ ব্যাপার |
+   | জলবৎ তরলং | বোঝা খুব সহজ |
+   | ডুমুরের ফুল | দুর্লভ বস্তু |
+   | এলাহি কাণ্ড | বিরাট আয়োজন |
+   | বাঁ হাতের ব্যাপার | ঘুষ |
 
    </blockquote>
    </details>
@@ -11449,22 +11449,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** (ক) একাদশে বৃহস্পতি — great good fortune; (খ) অতি দর্পে হত লঙ্কা — too much pride brings a fall; (গ) অগস্ত্য যাত্রা — leaving forever.
+   **উত্তর:** (ক) একাদশে বৃহস্পতি — পরম সৌভাগ্য; (খ) অতি দর্পে হত লঙ্কা — অতিরিক্ত অহংকার পতন ডেকে আনে; (গ) অগস্ত্য যাত্রা — চিরদিনের জন্য প্রস্থান।
 
-   This is a written question with three idioms (*বাগধারা*) to explain:
+   এটি লিখিত প্রশ্ন, যেখানে তিনটি *বাগধারার* ব্যাখ্যা চাওয়া হয়েছে:
 
-   - **একাদশে বৃহস্পতি** — In astrology, the planet Jupiter (*বৃহস্পতি*) in the eleventh house (*একাদশ*) is believed to bring the best luck. So the idiom means a time of great good fortune. Example: 'এখন তার একাদশে বৃহস্পতি, যা ধরে তাতেই লাভ।'
-   - **অতি দর্পে হত লঙ্কা** — In the Ramayana, Ravana's arrogance (*দর্প*) led to the destruction of his kingdom Lanka. So the idiom means pride goes before a fall (*অহংকার পতনের মূল*).
-   - **অগস্ত্য যাত্রা** — The sage Agastya travelled south and never came back. So the idiom means leaving for good, a departure with no return.
+   - **একাদশে বৃহস্পতি** — জ্যোতিষশাস্ত্রে বিশ্বাস করা হয়, *একাদশ* ঘরে *বৃহস্পতি* গ্রহ থাকলে তা সবচেয়ে বড় সৌভাগ্য আনে। তাই বাগধারাটির অর্থ পরম সৌভাগ্যের সময়। উদাহরণ: ‘এখন তার একাদশে বৃহস্পতি, যা ধরে তাতেই লাভ।’
+   - **অতি দর্পে হত লঙ্কা** — রামায়ণে রাবণের অহংকারই (*দর্প*) তার রাজ্য লঙ্কার ধ্বংস ডেকে আনে। তাই বাগধারাটির অর্থ — অহংকার পতনের মূল।
+   - **অগস্ত্য যাত্রা** — অগস্ত্য মুনি দক্ষিণ দিকে যাত্রা করে আর কখনো ফেরেননি। তাই বাগধারাটির অর্থ চিরতরে প্রস্থান, যে যাত্রা থেকে ফেরা নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning | Opposite or related |
+   | বাগধারা | অর্থ | বিপরীত বা সম্পর্কিত |
    |---|---|---|
-   | একাদশে বৃহস্পতি | great good luck | ইঁদুর কপালে (bad luck) |
-   | অতি দর্পে হত লঙ্কা | pride brings ruin | অহংকার পতনের মূল |
-   | অগস্ত্য যাত্রা | leaving forever | — |
-   | পোয়া বারো | very good fortune | — |
+   | একাদশে বৃহস্পতি | পরম সৌভাগ্য | ইঁদুর কপালে (দুর্ভাগ্য) |
+   | অতি দর্পে হত লঙ্কা | অহংকারে পতন | অহংকার পতনের মূল |
+   | অগস্ত্য যাত্রা | চিরদিনের জন্য প্রস্থান | — |
+   | পোয়া বারো | খুব সৌভাগ্য | — |
 
    </blockquote>
    </details>
@@ -11481,24 +11481,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) পার্থক্য.** 'ইতর-বিশেষ' means difference or variation (*পার্থক্য, তারতম্য*).
+   **সঠিক উত্তর: (ঘ) পার্থক্য।** ‘ইতর-বিশেষ’ মানে পার্থক্য বা তারতম্য।
 
-   The word *ইতর* here does not mean "low" or "rude". It comes from Sanskrit *itara*, meaning "other". So 'ইতর-বিশেষ' literally means "this or the other one", and is used for a small difference between things. Example: 'দুই ভাইয়ের আচরণে কোনো ইতর-বিশেষ নেই।' — there is no difference in how the two brothers behave.
+   এখানে *ইতর* শব্দটির অর্থ ‘নীচ’ বা ‘অভদ্র’ নয়। এটি এসেছে সংস্কৃত *ইতর* থেকে, যার অর্থ ‘অন্য’। তাই ‘ইতর-বিশেষ’-এর আক্ষরিক অর্থ ‘এটি নাকি ওটি’, আর তা ব্যবহৃত হয় বিষয়ের মধ্যে সামান্য পার্থক্য বোঝাতে। উদাহরণ: ‘দুই ভাইয়ের আচরণে কোনো ইতর-বিশেষ নেই।’ — দুই ভাইয়ের আচরণে কোনো পার্থক্য নেই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **দুর্বৃত্ত** (wicked person) — comes from the wrong idea that ইতর means "low".
-   - **অপদার্থ** (useless) — that is 'আমড়া কাঠের ঢেঁকি'.
-   - **চালাকি** (trickery) — that is closer to 'জিলাপির প্যাঁচ' (crookedness).
+   - **দুর্বৃত্ত** — এসেছে ইতর মানে ‘নীচ’ এই ভুল ধারণা থেকে।
+   - **অপদার্থ** — সেটি ‘আমড়া কাঠের ঢেঁকি’।
+   - **চালাকি** — সেটি বরং ‘জিলাপির প্যাঁচ’-এর (কুটিলতা) কাছাকাছি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | ইতর-বিশেষ | difference |
-   | উনিশ-বিশ | a small difference |
-   | আকাশ-পাতাল | a huge difference |
-   | জিলাপির প্যাঁচ | crookedness, trickery |
+   | ইতর-বিশেষ | পার্থক্য |
+   | উনিশ-বিশ | সামান্য পার্থক্য |
+   | আকাশ-পাতাল | বিরাট পার্থক্য |
+   | জিলাপির প্যাঁচ | কুটিলতা, চালাকি |
 
    </blockquote>
    </details>
@@ -11515,25 +11515,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) অর্থের কুপ্রভাব.** 'তামার বিষ' means the bad influence of money.
+   **সঠিক উত্তর: (গ) অর্থের কুপ্রভাব।** ‘তামার বিষ’ মানে অর্থের কুপ্রভাব।
 
-   Old coins were made of copper (*তামা*), so 'তামা' here stands for money. The idiom says money can act like poison (*বিষ*): sudden wealth can make a person proud, greedy or heartless. Example: 'হঠাৎ বড়লোক হয়ে সে তামার বিষে বিবেকহীন হয়ে পড়েছে।'
+   পুরোনো মুদ্রা তৈরি হতো তামা দিয়ে, তাই এখানে ‘তামা’ বোঝায় অর্থ। বাগধারাটি বলে, অর্থ *বিষের* মতো কাজ করতে পারে: হঠাৎ পাওয়া ধন মানুষকে করে তুলতে পারে অহংকারী, লোভী বা হৃদয়হীন। উদাহরণ: ‘হঠাৎ বড়লোক হয়ে সে তামার বিষে বিবেকহীন হয়ে পড়েছে।’
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **ভীষণ বিপদ** (great danger) — that is 'অকূল পাথার'.
-   - **নির্দয়** (cruel) — that is closer to 'মাছের মা'.
-   - **তামা থেকে উৎপন্ন বিষ** (poison made from copper) — this is the literal meaning; an idiom never means its literal words.
+   - **ভীষণ বিপদ** — সেটি ‘অকূল পাথার’।
+   - **নির্দয়** — সেটি বরং ‘মাছের মা’-র কাছাকাছি।
+   - **তামা থেকে উৎপন্ন বিষ** — এটি আক্ষরিক অর্থ; বাগধারা কখনো তার আক্ষরিক শব্দার্থ বোঝায় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | তামার বিষ | bad influence of money |
-   | দুধের মাছি | fair-weather friend |
-   | ব্যাঙের সর্দি | something impossible |
-   | অকূল পাথার | great danger |
-   | কলুর বলদ | one who toils endlessly |
+   | তামার বিষ | অর্থের কুপ্রভাব |
+   | দুধের মাছি | সুসময়ের বন্ধু |
+   | ব্যাঙের সর্দি | অসম্ভব ব্যাপার |
+   | অকূল পাথার | ভীষণ বিপদ |
+   | কলুর বলদ | অবিরাম খাটুনি খাটে যে |
 
    </blockquote>
    </details>
@@ -11547,23 +11547,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer:** (i) তামার বিষ — the bad influence of money; (ii) দুধের মাছি — a friend only in good times; (iii) ব্যাঙের সর্দি — something impossible.
+   **উত্তর:** (i) তামার বিষ — অর্থের কুপ্রভাব; (ii) দুধের মাছি — কেবল সুসময়ের বন্ধু; (iii) ব্যাঙের সর্দি — অসম্ভব ব্যাপার।
 
-   This is a written question asking the meanings of three idioms (*বাগধারা*):
+   এটি লিখিত প্রশ্ন, যেখানে তিনটি *বাগধারার* অর্থ জানতে চাওয়া হয়েছে:
 
-   - **তামার বিষ** — Old coins were copper (*তামা*), so the idiom means money working like poison: sudden wealth spoils a person's character.
-   - **দুধের মাছি** — Flies gather only where there is milk. In the same way, some friends come only when you have money or power and vanish in hard times. So it means a fair-weather friend (*সুসময়ের বন্ধু*).
-   - **ব্যাঙের সর্দি** — A frog lives in water, so it can never "catch a cold". The idiom therefore means something that can never happen (*অসম্ভব ঘটনা*).
+   - **তামার বিষ** — পুরোনো মুদ্রা ছিল তামার, তাই বাগধারাটির অর্থ অর্থ বিষের মতো কাজ করে: হঠাৎ পাওয়া ধন মানুষের চরিত্র নষ্ট করে।
+   - **দুধের মাছি** — দুধ যেখানে, মাছি সেখানেই ভিড় করে। ঠিক তেমনি কিছু বন্ধু আসে কেবল তখনই, যখন আপনার অর্থ বা ক্ষমতা থাকে, আর দুঃসময়ে তারা উধাও হয়ে যায়। তাই এর অর্থ *সুসময়ের বন্ধু*।
+   - **ব্যাঙের সর্দি** — ব্যাঙ থাকে পানিতে, তাই তার কখনো ‘সর্দি’ হতে পারে না। সে কারণেই বাগধারাটির অর্থ এমন কিছু, যা কখনো ঘটতে পারে না (*অসম্ভব ঘটনা*)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | দুধের মাছি | fair-weather friend |
-   | বসন্তের কোকিল | fair-weather friend |
-   | ব্যাঙের সর্দি | impossible event |
-   | সোনার পাথরবাটি | an impossible thing |
-   | ঘোড়ার ডিম | nothing at all / unreal |
+   | দুধের মাছি | সুসময়ের বন্ধু |
+   | বসন্তের কোকিল | সুসময়ের বন্ধু |
+   | ব্যাঙের সর্দি | অসম্ভব ঘটনা |
+   | সোনার পাথরবাটি | অসম্ভব বস্তু |
+   | ঘোড়ার ডিম | কিছুই না / অবাস্তব |
 
    </blockquote>
    </details>
@@ -11575,19 +11575,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: আফসোস করা** — 'হাত কামড়ানো' means to regret bitterly (*অনুশোচনা করা*), usually after losing a chance.
+   **উত্তর: আফসোস করা** — ‘হাত কামড়ানো’ মানে তীব্র অনুশোচনা করা, সাধারণত সুযোগ হারানোর পরে।
 
-   People who feel strong regret sometimes bite their own hand out of frustration. So the idiom is used when someone is sorry that they missed an opportunity or made a mistake that cannot be undone. Example: 'সময়মতো আবেদন না করে এখন সে হাত কামড়াচ্ছে।' — he did not apply in time, and now he regrets it.
+   যাঁরা প্রবল আফসোসে ভোগেন, তাঁরা কখনো কখনো হতাশায় নিজের হাতই কামড়ান। তাই কেউ যখন সুযোগ হাতছাড়া করার জন্য বা অপূরণীয় ভুল করার জন্য অনুতপ্ত হন, তখন এই বাগধারা ব্যবহৃত হয়। উদাহরণ: ‘সময়মতো আবেদন না করে এখন সে হাত কামড়াচ্ছে।’ — সে সময়মতো আবেদন করেনি, এখন আফসোস করছে।
 
-   **Remember for the exam** (idioms with হাত)
+   **পরীক্ষার জন্য মনে রাখুন** (হাত-যুক্ত বাগধারা)
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | হাত কামড়ানো | to regret |
-   | হাতে খড়ি | the start of learning |
-   | হাতের পাঁচ | the last resource |
-   | হাত টান | the habit of stealing |
-   | হাতে হাতে | at once, immediately |
+   | হাত কামড়ানো | আফসোস করা |
+   | হাতে খড়ি | শিক্ষার সূচনা |
+   | হাতের পাঁচ | শেষ সম্বল |
+   | হাত টান | চুরির অভ্যাস |
+   | হাতে হাতে | তৎক্ষণাৎ |
 
    </blockquote>
    </details>
@@ -11604,25 +11604,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) একাদশে বৃহস্পতি.** 'ইঁদুর কপালে' means very bad luck, and 'একাদশে বৃহস্পতি' means great good luck, so they are opposites.
+   **সঠিক উত্তর: (c) একাদশে বৃহস্পতি।** ‘ইঁদুর কপালে’ মানে চরম দুর্ভাগ্য, আর ‘একাদশে বৃহস্পতি’ মানে পরম সৌভাগ্য, তাই এরা পরস্পরের বিপরীত।
 
-   An *বিপরীত বাগধারা* is an idiom with the opposite meaning. 'ইঁদুর কপালে' compares a person's fate (*কপাল*) to a mouse — small and unlucky. 'একাদশে বৃহস্পতি' comes from astrology: Jupiter (*বৃহস্পতি*) in the eleventh house is believed to bring the best fortune. Bad luck vs good luck — a clear pair of opposites.
+   *বিপরীত বাগধারা* হলো বিপরীত অর্থের বাগধারা। ‘ইঁদুর কপালে’ মানুষের ভাগ্যকে (*কপাল*) তুলনা করে ইঁদুরের সঙ্গে — ছোট ও হতভাগ্য। ‘একাদশে বৃহস্পতি’ এসেছে জ্যোতিষ থেকে: একাদশ ঘরে *বৃহস্পতি* থাকলে তা সবচেয়ে বড় সৌভাগ্য আনে বলে বিশ্বাস করা হয়। দুর্ভাগ্য বনাম সৌভাগ্য — স্পষ্ট বিপরীত জোড়া।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **অদৃষ্টের পরিহাস** — the irony of fate; this also talks about bad luck, so it is not the opposite.
-   - **অন্ধকার** — just a word (darkness), not an idiom for luck.
-   - **কেউকেটা** — an important person (*গণ্যমান্য*); it is about status, not luck.
+   - **অদৃষ্টের পরিহাস** — ভাগ্যের নিষ্ঠুর পরিহাস; এটিও দুর্ভাগ্যের কথা বলে, তাই বিপরীত নয়।
+   - **অন্ধকার** — এটি নিছক একটি শব্দ, ভাগ্যবিষয়ক বাগধারা নয়।
+   - **কেউকেটা** — গণ্যমান্য ব্যক্তি; এটি মর্যাদার কথা, ভাগ্যের নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | ইঁদুর কপালে | very unlucky |
-   | একাদশে বৃহস্পতি | very lucky |
-   | পোয়া বারো | great good fortune |
-   | অদৃষ্টের পরিহাস | irony of fate |
-   | কেউকেটা | an important person |
+   | ইঁদুর কপালে | চরম দুর্ভাগ্য |
+   | একাদশে বৃহস্পতি | পরম সৌভাগ্য |
+   | পোয়া বারো | খুব সৌভাগ্য |
+   | অদৃষ্টের পরিহাস | ভাগ্যের পরিহাস |
+   | কেউকেটা | গণ্যমান্য ব্যক্তি |
 
    </blockquote>
    </details>
@@ -11639,25 +11639,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) মো-সাহেব.** 'ঢাকের কাঠি' means a flatterer (*তোষামুদে* or *মোসাহেব*) — someone who always says yes to a powerful person.
+   **সঠিক উত্তর: (গ) মো-সাহেব।** ‘ঢাকের কাঠি’ মানে তোষামুদে বা মোসাহেব — যে ক্ষমতাবান ব্যক্তির সব কথাতেই সায় দেয়।
 
-   A drumstick (*ঢাকের কাঠি*) cannot make any sound of its own; it only follows the drummer's hand and beats the drum. In the same way, a flatterer has no opinion of his own and only repeats what the boss wants to hear. Example: 'বড় সাহেবের সব কথায় সায় দেয়, লোকটা আসলে ঢাকের কাঠি।'
+   *ঢাকের কাঠি* নিজে থেকে কোনো শব্দ তুলতে পারে না; সে কেবল ঢাকির হাতের অনুসরণ করে ঢাকে বাড়ি দেয়। ঠিক তেমনি তোষামুদের নিজের কোনো মত থাকে না, সে কেবল কর্তা যা শুনতে চান তা-ই আওড়ায়। উদাহরণ: ‘বড় সাহেবের সব কথায় সায় দেয়, লোকটা আসলে ঢাকের কাঠি।’
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **ঢাক বাজানোর কাঠি** — this is the literal meaning; an idiom never means its literal words.
-   - **কলুর বলদ** — this is itself another idiom, meaning someone who works endlessly without reward.
-   - **বক-ধার্মিক** — another idiom, meaning a hypocrite.
+   - **ঢাক বাজানোর কাঠি** — এটি আক্ষরিক অর্থ; বাগধারা কখনো তার আক্ষরিক শব্দার্থ বোঝায় না।
+   - **কলুর বলদ** — এটি নিজেই আরেকটি বাগধারা, যার অর্থ প্রতিদান ছাড়া অবিরাম খেটে যাওয়া লোক।
+   - **বক-ধার্মিক** — আরেকটি বাগধারা, যার অর্থ ভণ্ড।
 
-   **Remember for the exam** (idioms for a flatterer)
+   **পরীক্ষার জন্য মনে রাখুন** (তোষামুদে বোঝায় এমন বাগধারা)
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | ঢাকের কাঠি | flatterer |
-   | ধামাধরা | flatterer |
-   | খয়ের খাঁ | flatterer |
-   | কলুর বলদ | one who toils without reward |
-   | বক ধার্মিক | hypocrite |
+   | ঢাকের কাঠি | তোষামুদে |
+   | ধামাধরা | তোষামুদে |
+   | খয়ের খাঁ | তোষামুদে |
+   | কলুর বলদ | প্রতিদানহীন খাটুনি খাটে যে |
+   | বক ধার্মিক | ভণ্ড |
 
    </blockquote>
    </details>
@@ -11674,25 +11674,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) নিষ্ক্রিয় দর্শক.** 'সাক্ষী গোপাল' means a person who only watches and does nothing — a passive onlooker.
+   **সঠিক উত্তর: (ঘ) নিষ্ক্রিয় দর্শক।** ‘সাক্ষী গোপাল’ মানে এমন ব্যক্তি, যে কেবল দেখে যায়, কিছুই করে না — নিষ্ক্রিয় দর্শক।
 
-   *গোপাল* here is an idol of Lord Krishna. An idol "sees" everything that happens in front of it but cannot act or speak. So a person who is present at an event but has no power or will to do anything is called 'সাক্ষী গোপাল'. Example: 'সভায় সে সাক্ষী গোপাল হয়ে বসে ছিল।'
+   এখানে *গোপাল* হলো শ্রীকৃষ্ণের মূর্তি। মূর্তি তার সামনে ঘটে যাওয়া সবকিছু ‘দেখে’, কিন্তু কাজ করতে বা কথা বলতে পারে না। তাই যে ব্যক্তি কোনো ঘটনায় উপস্থিত থেকেও কিছু করার ক্ষমতা বা ইচ্ছা রাখে না, তাকে বলা হয় ‘সাক্ষী গোপাল’। উদাহরণ: ‘সভায় সে সাক্ষী গোপাল হয়ে বসে ছিল।’
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **অপদার্থ** (useless) — that is 'আমড়া কাঠের ঢেঁকি' or 'অকাল কুষ্মাণ্ড'.
-   - **মূর্খ** (illiterate) — that is 'ক অক্ষর গোমাংস'.
-   - **নিরেট বোকা** (complete fool) — that is 'গোবর গণেশ'.
+   - **অপদার্থ** — সেটি ‘আমড়া কাঠের ঢেঁকি’ বা ‘অকাল কুষ্মাণ্ড’।
+   - **মূর্খ** — সেটি ‘ক অক্ষর গোমাংস’।
+   - **নিরেট বোকা** — সেটি ‘গোবর গণেশ’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Idiom | Meaning |
+   | বাগধারা | অর্থ |
    |---|---|
-   | সাক্ষী গোপাল | passive onlooker |
-   | ক অক্ষর গোমাংস | totally illiterate |
-   | গোবর গণেশ | utter fool |
-   | অকাল কুষ্মাণ্ড | worthless person |
-   | কাঠের পুতুল | lifeless, without will |
+   | সাক্ষী গোপাল | নিষ্ক্রিয় দর্শক |
+   | ক অক্ষর গোমাংস | সম্পূর্ণ মূর্খ |
+   | গোবর গণেশ | নিরেট বোকা |
+   | অকাল কুষ্মাণ্ড | অপদার্থ |
+   | কাঠের পুতুল | নিষ্প্রাণ, ইচ্ছাশক্তিহীন |
 
    </blockquote>
    </details>
