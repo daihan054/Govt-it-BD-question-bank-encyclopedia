@@ -4221,22 +4221,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) তৈরী পোশাক (ready-made garments).** The ready-made garments (RMG) sector earns more foreign currency from exports than any other industry in Bangladesh, about 81–84% of total export income.
+   **সঠিক উত্তর: (ক) তৈরী পোশাক।** বাংলাদেশে রপ্তানি থেকে সবচেয়ে বেশি বৈদেশিক মুদ্রা আয় করে তৈরি পোশাক (আরএমজি) খাত, যা মোট রপ্তানি আয়ের প্রায় ৮১–৮৪ শতাংশ।
 
-   *Foreign currency earnings* from industry mean money earned by selling goods abroad. In FY2021-22, the Export Promotion Bureau (EPB) recorded total exports of **$52.08 billion**, of which RMG brought **$42.6 billion**, about 82%. The sector has two parts: **knitwear** (T-shirts, sweaters) and **woven** garments (shirts, trousers). Bangladesh is the world's **second-largest** garment exporter, after China.
+   শিল্প খাত থেকে *বৈদেশিক মুদ্রা আয়* মানে বিদেশে পণ্য বিক্রি করে অর্জিত অর্থ। ২০২১-২২ অর্থবছরে রপ্তানি উন্নয়ন ব্যুরোর (ইপিবি) হিসাবে মোট রপ্তানি ছিল **৫২.০৮ বিলিয়ন ডলার**, যার মধ্যে তৈরি পোশাক থেকেই এসেছে **৪২.৬ বিলিয়ন ডলার**, অর্থাৎ প্রায় ৮২ শতাংশ। এই খাতের দুটি ভাগ: **নিটওয়্যার** (টি-শার্ট, সোয়েটার) ও **ওভেন** পোশাক (শার্ট, ট্রাউজার)। বাংলাদেশ বিশ্বের **দ্বিতীয় বৃহত্তম** পোশাক রপ্তানিকারক, চীনের পরেই।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(খ) পাট (jute):** Once called the "golden fibre" and the top export in the 1970s, but now only a small share.
-   - **(গ) মাছ (fish):** Frozen fish and shrimp earn some money, but far less than RMG.
-   - **(ঘ) চা (tea):** Tea is mostly used at home now; export earnings are very small.
+   - **(খ) পাট:** এক সময় ‘সোনালি আঁশ’ নামে পরিচিত এবং সত্তরের দশকে শীর্ষ রপ্তানি পণ্য ছিল, কিন্তু এখন এর অংশ খুবই সামান্য।
+   - **(গ) মাছ:** হিমায়িত মাছ ও চিংড়ি থেকে কিছু আয় হয়, তবে তৈরি পোশাকের তুলনায় অনেক কম।
+   - **(ঘ) চা:** চা এখন মূলত দেশেই ব্যবহৃত হয়; রপ্তানি আয় খুবই কম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Top export item: **RMG**; next big ones: home textiles, leather and leather goods, jute goods, frozen fish.
-   - Largest single-country export market: **USA**; largest bloc: **EU**.
-   - Garment trade body: **BGMEA** (woven) and **BKMEA** (knitwear).
-   - Remittance (money sent by workers abroad) is the other big source of foreign currency, but it is not an industry.
+   - শীর্ষ রপ্তানি পণ্য: **তৈরি পোশাক**; এরপরে বড় পণ্য: হোম টেক্সটাইল, চামড়া ও চামড়াজাত পণ্য, পাটজাত পণ্য, হিমায়িত মাছ।
+   - একক দেশ হিসেবে বৃহত্তম রপ্তানি বাজার: **যুক্তরাষ্ট্র**; বৃহত্তম জোট: **ইউরোপীয় ইউনিয়ন**।
+   - পোশাক খাতের সংগঠন: **বিজিএমইএ** (ওভেন) ও **বিকেএমইএ** (নিটওয়্যার)।
+   - প্রবাসী কর্মীদের পাঠানো রেমিট্যান্স বৈদেশিক মুদ্রার আরেকটি বড় উৎস, তবে এটি কোনো শিল্প নয়।
 
    </blockquote>
    </details>
@@ -4253,28 +4253,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) ২২২৭.** For FY2020-21, the Bangladesh Bureau of Statistics (BBS) gave the per capita income as **US$2,227** (provisional estimate, May 2021).
+   **সঠিক উত্তর: (গ) ২২২৭।** ২০২০-২১ অর্থবছরের জন্য বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) মাথাপিছু আয় জানিয়েছিল **২,২২৭ মার্কিন ডলার** (প্রাক্কলিত হিসাব, মে ২০২১)।
 
-   *Per capita income* is the national income divided by the number of people. It tells you the average income of one person in a year. In May 2021, the Planning Minister announced that per capita income had risen to $2,227 in FY2020-21, up $163 from $2,064 in FY2019-20. That figure used the old base year 2005-06.
+   *মাথাপিছু আয়* হলো জাতীয় আয়কে জনসংখ্যা দিয়ে ভাগ করা অঙ্ক। এটি বোঝায়, এক বছরে একজন মানুষের গড় আয় কত। ২০২১ সালের মে মাসে পরিকল্পনামন্ত্রী ঘোষণা করেন, ২০২০-২১ অর্থবছরে মাথাপিছু আয় বেড়ে হয়েছে ২,২২৭ ডলার, যা ২০১৯-২০ অর্থবছরের ২,০৬৪ ডলারের চেয়ে ১৬৩ ডলার বেশি। এই হিসাবটি ছিল পুরোনো ভিত্তিবছর ২০০৫-০৬ অনুসারে।
 
-   In November 2021 BBS moved to a new base year, 2015-16. With the new base, the FY2020-21 figure became **$2,554** (later finalised at **$2,591**). This exam's options follow the older, widely reported number, so the answer is $2,227.
+   ২০২১ সালের নভেম্বরে বিবিএস নতুন ভিত্তিবছর ২০১৫-১৬-তে যায়। নতুন ভিত্তিতে ২০২০-২১ অর্থবছরের অঙ্কটি দাঁড়ায় **২,৫৫৪ ডলার** (পরে চূড়ান্ত হয় **২,৫৯১ ডলার**)। এই পরীক্ষার অপশনগুলো পুরোনো ও ব্যাপকভাবে প্রচারিত সংখ্যাটিই অনুসরণ করেছে, তাই উত্তর ২,২২৭ ডলার।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) 2127:** $100 too low; not the BBS figure.
-   - **(খ) 2207:** Not reported by BBS for any recent year.
-   - **(ঘ) 2027:** Not the 2020-21 figure; it is close to older FY2019-20 numbers ($2,024 / $2,064).
+   - **(ক) ২১২৭:** ১০০ ডলার কম; এটি বিবিএসের সংখ্যা নয়।
+   - **(খ) ২২০৭:** সাম্প্রতিক কোনো বছরের জন্যই বিবিএস এটি জানায়নি।
+   - **(ঘ) ২০২৭:** এটি ২০২০-২১ অর্থবছরের সংখ্যা নয়; বরং ২০১৯-২০ অর্থবছরের পুরোনো সংখ্যাগুলোর (২,০২৪ / ২,০৬৪) কাছাকাছি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fiscal year | Per capita income (USD) |
+   | অর্থবছর | মাথাপিছু আয় (মার্কিন ডলার) |
    |---|---|
-   | 2019-20 | 2,064 (old base) |
-   | 2020-21 | 2,227 (old base) / 2,591 (new base 2015-16) |
-   | 2021-22 | 2,824 (provisional) |
+   | ২০১৯-২০ | ২,০৬৪ (পুরোনো ভিত্তি) |
+   | ২০২০-২১ | ২,২২৭ (পুরোনো ভিত্তি) / ২,৫৯১ (নতুন ভিত্তি ২০১৫-১৬) |
+   | ২০২১-২২ | ২,৮২৪ (প্রাক্কলিত) |
 
-   - Base year changed from **2005-06 to 2015-16** in 2021.
-   - In 2021, Bangladesh's per capita income passed India's.
+   - ভিত্তিবছর বদলে **২০০৫-০৬ থেকে ২০১৫-১৬** করা হয় ২০২১ সালে।
+   - ২০২১ সালে বাংলাদেশের মাথাপিছু আয় ভারতের চেয়ে বেশি হয়ে যায়।
 
    </blockquote>
    </details>
@@ -4291,26 +4291,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) মাতৃত্বমৃত্যু কমানোর সফল মডেল (a successful model for cutting maternal deaths).** The "Kapasia model" is a way of caring for pregnant women, started in Kapasia upazila of Gazipur, that brought maternal deaths there close to zero.
+   **সঠিক উত্তর: (গ) মাতৃত্বমৃত্যু কমানোর সফল মডেল।** ‘কাপাসিয়া মডেল’ হলো গর্ভবতী নারীদের যত্ন নেওয়ার এমন একটি পদ্ধতি, যা গাজীপুরের কাপাসিয়া উপজেলায় শুরু হয়েছিল এবং সেখানে মাতৃমৃত্যু প্রায় শূন্যে নামিয়ে এনেছে।
 
-   *Maternal mortality* means a woman dying from pregnancy or childbirth problems. The Kapasia model began in **December 2017**. Its main ideas are:
+   *মাতৃমৃত্যু* মানে গর্ভাবস্থা বা সন্তান জন্মদানজনিত জটিলতায় নারীর মৃত্যু। কাপাসিয়া মডেল শুরু হয় **২০১৭ সালের ডিসেম্বরে**। এর মূল ভাবনাগুলো:
 
-   - Every pregnant woman in the upazila is entered into a **digital database**, and the software flags high-risk pregnancies.
-   - Health and family-planning workers follow up each mother and send SMS reminders for check-ups.
-   - A one-stop **mother and child health corner** runs at the upazila hospital.
-   - A small fund, built from contributions by local government staff, pays for tests and emergency care.
+   - উপজেলার প্রতিটি গর্ভবতী নারীকে **ডিজিটাল ডেটাবেসে** অন্তর্ভুক্ত করা হয়, আর সফটওয়্যার ঝুঁকিপূর্ণ গর্ভধারণ চিহ্নিত করে দেয়।
+   - স্বাস্থ্য ও পরিবার পরিকল্পনা কর্মীরা প্রতিটি মায়ের খোঁজ রাখেন এবং চেকআপের জন্য এসএমএস মনে করিয়ে দেন।
+   - উপজেলা হাসপাতালে চলে ওয়ান-স্টপ **মা ও শিশু স্বাস্থ্য কর্নার**।
+   - স্থানীয় সরকারি কর্মীদের চাঁদায় গড়া ছোট একটি তহবিল থেকে পরীক্ষা ও জরুরি সেবার খরচ দেওয়া হয়।
 
-   Maternal deaths in Kapasia fell from 8 in 2017 to 0 in 2020. The government decided to copy the model in 100 more upazilas, and UNFPA and Partners in Population and Development praised it as a best practice.
+   কাপাসিয়ায় মাতৃমৃত্যু ২০১৭ সালের ৮ থেকে নেমে ২০২০ সালে হয় ০। সরকার আরও ১০০টি উপজেলায় এই মডেল অনুসরণের সিদ্ধান্ত নেয়, আর ইউএনএফপিএ ও পার্টনার্স ইন পপুলেশন অ্যান্ড ডেভেলপমেন্ট একে সর্বোত্তম চর্চা হিসেবে প্রশংসা করে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) Child labour, (খ) child marriage, (ঘ) domestic-worker protection:** Kapasia's model is about safe motherhood, not these issues.
+   - **(ক) শিশুশ্রম, (খ) বাল্যবিবাহ, (ঘ) গৃহকর্মী সুরক্ষা:** কাপাসিয়ার মডেলটি নিরাপদ মাতৃত্ব নিয়ে, এসব বিষয়ে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Kapasia is in **Gazipur** district; Tajuddin Ahmad, the first Prime Minister, was born there.
-   - Bangladesh got the UN **MDG Award** in 2010 for cutting child mortality.
-   - SDG target 3.1: maternal mortality below **70 per 100,000** live births by 2030.
+   - কাপাসিয়া **গাজীপুর** জেলায়; প্রথম প্রধানমন্ত্রী তাজউদ্দীন আহমদের জন্ম সেখানেই।
+   - শিশুমৃত্যু কমানোর জন্য ২০১০ সালে বাংলাদেশ জাতিসংঘের **এমডিজি পুরস্কার** পায়।
+   - এসডিজির লক্ষ্যমাত্রা ৩.১: ২০৩০ সালের মধ্যে প্রতি লাখ জীবিত জন্মে মাতৃমৃত্যু **৭০-এর নিচে** নামানো।
 
    </blockquote>
    </details>
@@ -4327,23 +4327,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) ২২ হাজার মেগাওয়াট (about 22,000 MW).** At the time of this 2022 exam, Bangladesh's grid-connected power generation capacity was about **22,000 megawatts**.
+   **সঠিক উত্তর: (খ) ২২ হাজার মেগাওয়াট।** ২০২২ সালের এই পরীক্ষার সময় বাংলাদেশের গ্রিডভিত্তিক বিদ্যুৎ উৎপাদন ক্ষমতা ছিল প্রায় **২২,০০০ মেগাওয়াট**।
 
-   *Installed generation capacity* is the most electricity all power plants could produce together at one moment, measured in *megawatts (MW)*. It is not the same as actual demand or actual production. Official data for FY2021 gave a grid capacity of **22,031 MW**. If you add captive power (factories' own generators) and off-grid solar, the total was about 25,000 MW. Since 22,000 is the only option close to these figures, (খ) is right. The number keeps growing every year, so always answer as of the exam date.
+   *স্থাপিত উৎপাদন ক্ষমতা* মানে সব বিদ্যুৎকেন্দ্র একসঙ্গে এক মুহূর্তে সর্বোচ্চ যত বিদ্যুৎ উৎপাদন করতে পারে, যা মাপা হয় *মেগাওয়াটে (মেগাওয়াট)*। এটি প্রকৃত চাহিদা বা প্রকৃত উৎপাদনের সমান নয়। ২০২০-২১ অর্থবছরের সরকারি তথ্যে গ্রিড ক্ষমতা ছিল **২২,০৩১ মেগাওয়াট**। ক্যাপটিভ বিদ্যুৎ (কারখানার নিজস্ব জেনারেটর) ও অফ-গ্রিড সোলার যোগ করলে মোট দাঁড়ায় প্রায় ২৫,০০০ মেগাওয়াট। এই সংখ্যাগুলোর কাছাকাছি একমাত্র অপশন ২২,০০০ হওয়ায় (খ) সঠিক। সংখ্যাটি প্রতি বছরই বাড়ছে, তাই পরীক্ষার তারিখ অনুযায়ী উত্তর দিতে হবে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) 30,000 MW:** A future target; not reached in 2022.
-   - **(গ) 10,000 MW:** Roughly the capacity around 2013–2014.
-   - **(ঘ) 8,000 MW:** Roughly the capacity around 2010–2011.
+   - **(ক) ৩০,০০০ মেগাওয়াট:** এটি ভবিষ্যতের লক্ষ্যমাত্রা; ২০২২ সালে অর্জিত হয়নি।
+   - **(গ) ১০,০০০ মেগাওয়াট:** মোটামুটি ২০১৩–২০১৪ সালের ক্ষমতা।
+   - **(ঘ) ৮,০০০ মেগাওয়াট:** মোটামুটি ২০১০–২০১১ সালের ক্ষমতা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Government declared **100% electricity coverage** on 21 March 2022 (at Payra).
-   - Main fuel: **natural gas**; coal and oil are next.
-   - **Rooppur** (Pabna): first nuclear power plant, 2 × 1,200 MW, built with Russia.
-   - **Payra** (Patuakhali): 1,320 MW coal plant; **Rampal** (Bagerhat): 1,320 MW coal plant.
-   - Power sector regulator: **BERC**; main generator/buyer: **BPDB**.
+   - সরকার **শতভাগ বিদ্যুতায়ন** ঘোষণা করে ২১ মার্চ ২০২২ তারিখে (পায়রায়)।
+   - প্রধান জ্বালানি: **প্রাকৃতিক গ্যাস**; এরপর কয়লা ও তেল।
+   - **রূপপুর** (পাবনা): প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র, ২ × ১,২০০ মেগাওয়াট, রাশিয়ার সহায়তায় নির্মিত।
+   - **পায়রা** (পটুয়াখালী): ১,৩২০ মেগাওয়াট কয়লা বিদ্যুৎকেন্দ্র; **রামপাল** (বাগেরহাট): ১,৩২০ মেগাওয়াট কয়লা বিদ্যুৎকেন্দ্র।
+   - বিদ্যুৎ খাতের নিয়ন্ত্রক সংস্থা: **বিইআরসি**; প্রধান উৎপাদক/ক্রেতা: **বিপিডিবি**।
 
    </blockquote>
    </details>
@@ -4360,26 +4360,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) সংসদ সদস্যদের উত্থাপিত বিল.** A private member's bill (বেসরকারি বিল) is a bill introduced by a Member of Parliament who is **not a minister**.
+   **সঠিক উত্তর: (ক) সংসদ সদস্যদের উত্থাপিত বিল।** বেসরকারি বিল হলো এমন বিল, যা উত্থাপন করেন এমন একজন সংসদ সদস্য, যিনি **মন্ত্রী নন**।
 
-   A *bill* is a draft of a new law. In the Jatiya Sangsad there are two kinds:
+   *বিল* হলো নতুন আইনের খসড়া। জাতীয় সংসদে এটি দুই ধরনের:
 
-   - **Government bill (সরকারি বিল):** introduced by a minister on behalf of the government. Almost all laws come this way.
-   - **Private member's bill (বেসরকারি বিল):** introduced by any ordinary MP, from the ruling party or the opposition, who is not a minister.
+   - **সরকারি বিল:** সরকারের পক্ষে কোনো মন্ত্রী উত্থাপন করেন। প্রায় সব আইনই এভাবে আসে।
+   - **বেসরকারি বিল:** সরকারি দল বা বিরোধী দলের যেকোনো সাধারণ সংসদ সদস্য, যিনি মন্ত্রী নন, এটি উত্থাপন করেন।
 
-   So option (ক) is correct, read as "a bill introduced by (non-minister) MPs". Very few private member's bills become law in Bangladesh. A standing committee, the *Committee on Private Members' Bills and Resolutions*, examines them.
+   তাই (ক) অপশনটি সঠিক, যার অর্থ ‘(মন্ত্রী নন এমন) সংসদ সদস্যদের উত্থাপিত বিল’। বাংলাদেশে খুব কম বেসরকারি বিলই আইনে পরিণত হয়। *বেসরকারি বিল ও সিদ্ধান্ত প্রস্তাব সংক্রান্ত কমিটি* নামের একটি স্থায়ী কমিটি এগুলো পরীক্ষা করে।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(খ) Bill announced by the President:** The President does not introduce bills; he gives assent to bills passed by Parliament (Article 80).
-   - **(গ) Bills of opposition members only:** Too narrow. A ruling-party MP who is not a minister can also bring a private bill.
-   - **(ঘ) Bill the Speaker declares private:** The Speaker does not decide this; who moves the bill decides it.
+   - **(খ) রাষ্ট্রপতির ঘোষিত বিল:** রাষ্ট্রপতি বিল উত্থাপন করেন না; সংসদে পাস হওয়া বিলে তিনি সম্মতি দেন (৮০ অনুচ্ছেদ)।
+   - **(গ) কেবল বিরোধী দলের সদস্যদের বিল:** এটি খুব সংকীর্ণ ব্যাখ্যা। সরকারি দলের মন্ত্রী নন এমন সদস্যও বেসরকারি বিল আনতে পারেন।
+   - **(ঘ) স্পিকার যে বিলকে বেসরকারি ঘোষণা করেন:** স্পিকার এটি ঠিক করেন না; কে বিলটি উত্থাপন করছেন, তা-ই নির্ধারণ করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Law-making: **Article 80**; the President must assent within **15 days**.
-   - **Money bill:** defined in Article 81; under Article 82 it can be introduced only on the President's recommendation.
-   - Rules for procedure come from the **Rules of Procedure** of the Jatiya Sangsad (under Article 75).
+   - আইন প্রণয়ন: **৮০ অনুচ্ছেদ**; রাষ্ট্রপতিকে **১৫ দিনের** মধ্যে সম্মতি দিতে হয়।
+   - **অর্থবিল:** সংজ্ঞা ৮১ অনুচ্ছেদে; ৮২ অনুচ্ছেদ অনুযায়ী এটি কেবল রাষ্ট্রপতির সুপারিশে উত্থাপন করা যায়।
+   - কার্যপ্রণালির নিয়ম আসে জাতীয় সংসদের **কার্যপ্রণালি বিধি** থেকে (৭৫ অনুচ্ছেদের অধীনে)।
 
    </blockquote>
    </details>
@@ -4396,24 +4396,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার (Bangamata Begum Fazilatunnesa Mujib award).** The government introduced this award in 2021 to honour women's contributions to the nation.
+   **সঠিক উত্তর: (খ) বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার।** জাতির উন্নয়নে নারীদের অবদানের স্বীকৃতি দিতে সরকার ২০২১ সালে এই পুরস্কার চালু করে।
 
-   The award is named after Begum Fazilatunnesa Mujib, the wife of Bangabandhu, who was born on **8 August 1930**. In 2021 the government made 8 August a national day and gave the award for the first time on that day. It is treated as the highest state award for women. Each winner gets an 18-carat gold medal of 40 grams, a cash prize of Tk 4 lakh and a certificate. Winners are chosen for work in areas such as education, health, sport, culture, women's empowerment and the Liberation War.
+   পুরস্কারটির নামকরণ হয়েছে বঙ্গবন্ধুর সহধর্মিণী বেগম ফজিলাতুন্নেছা মুজিবের নামে, যাঁর জন্ম **১৯৩০ সালের ৮ আগস্ট**। ২০২১ সালে সরকার ৮ আগস্টকে জাতীয় দিবস ঘোষণা করে এবং সেদিনই প্রথমবার পুরস্কারটি দেয়। নারীদের জন্য এটিকে সর্বোচ্চ রাষ্ট্রীয় পুরস্কার হিসেবে ধরা হয়। প্রত্যেক বিজয়ী পান ৪০ গ্রাম ওজনের ১৮ ক্যারেট স্বর্ণপদক, ৪ লাখ টাকার অর্থ পুরস্কার ও সনদ। শিক্ষা, স্বাস্থ্য, ক্রীড়া, সংস্কৃতি, নারীর ক্ষমতায়ন ও মুক্তিযুদ্ধের মতো ক্ষেত্রে অবদানের ভিত্তিতে বিজয়ী নির্বাচন করা হয়।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) Bangabandhu International Agriculture award:** Not the new 2021 national award asked about; Bangladesh's agriculture award named after Bangabandhu dates back to 1973.
-   - **(গ) Sheikh Hasina International Peace award:** Not the award introduced in 2021.
-   - **(ঘ) Sheikh Russel ICT award:** Not the award introduced in 2021.
+   - **(ক) বঙ্গবন্ধু আন্তর্জাতিক কৃষি পুরস্কার:** এটি প্রশ্নে উল্লিখিত ২০২১ সালের নতুন জাতীয় পুরস্কার নয়; বঙ্গবন্ধুর নামে বাংলাদেশের কৃষি পুরস্কারের সূচনা ১৯৭৩ সালে।
+   - **(গ) শেখ হাসিনা আন্তর্জাতিক শান্তি পুরস্কার:** এটি ২০২১ সালে চালু হওয়া পুরস্কার নয়।
+   - **(ঘ) শেখ রাসেল আইসিটি পুরস্কার:** এটিও ২০২১ সালে চালু হওয়া পুরস্কার নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Award | Note |
+   | পুরস্কার | টীকা |
    |---|---|
-   | Swadhinata Padak (Independence Award) | Highest state award, from 1977 |
-   | Ekushey Padak | Second-highest civil award, from 1976 |
-   | Bangamata Padak | For women, first given 8 August 2021 |
-   | Begum Rokeya Padak | For women's advancement, given on 9 December |
+   | স্বাধীনতা পদক | সর্বোচ্চ রাষ্ট্রীয় পুরস্কার, ১৯৭৭ সাল থেকে |
+   | একুশে পদক | দ্বিতীয় সর্বোচ্চ বেসামরিক পুরস্কার, ১৯৭৬ সাল থেকে |
+   | বঙ্গমাতা পদক | নারীদের জন্য, প্রথম দেওয়া হয় ৮ আগস্ট ২০২১ |
+   | বেগম রোকেয়া পদক | নারীর অগ্রযাত্রার জন্য, দেওয়া হয় ৯ ডিসেম্বর |
 
    </blockquote>
    </details>
