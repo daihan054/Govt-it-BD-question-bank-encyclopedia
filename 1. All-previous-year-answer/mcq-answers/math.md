@@ -3627,30 +3627,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 56.25% profit.** One item costs 4/5 = 0.80 taka and sells for 5/4 = 1.25 taka, so the profit is 0.45 taka on 0.80 taka, which is 56.25%.
+   **উত্তর: ৫৬.২৫% লাভ।** একটি জিনিসের ক্রয়মূল্য ৪/৫ = ০.৮০ টাকা আর বিক্রয়মূল্য ৫/৪ = ১.২৫ টাকা, তাই ০.৮০ টাকার উপর লাভ ০.৪৫ টাকা, অর্থাৎ ৫৬.২৫%।
 
-   **How to solve it**
+   **যেভাবে সমাধান করবেন**
 
-   The question: buying 5 items for 4 taka and selling 4 items for 5 taka — what is the profit percentage? Profit percentage is always worked out on the **cost price** (CP), the price you paid.
+   প্রশ্ন: ৪ টাকায় ৫টি জিনিস কিনে ৫ টাকায় ৪টি জিনিস বিক্রি করলে শতকরা লাভ কত? শতকরা লাভ সবসময় হিসাব করা হয় **ক্রয়মূল্যের** (CP) উপর, অর্থাৎ যে দামে কিনেছেন তার উপর।
 
-   - CP of 1 item = 4 / 5 = 0.80 taka
-   - SP (selling price) of 1 item = 5 / 4 = 1.25 taka
-   - Profit per item = 1.25 − 0.80 = 0.45 taka
-   - Profit % = 0.45 / 0.80 × 100 = **56.25%**
+   - ১টি জিনিসের CP = 4 / 5 = ০.৮০ টাকা
+   - ১টি জিনিসের SP (বিক্রয়মূল্য) = 5 / 4 = ১.২৫ টাকা
+   - প্রতিটিতে লাভ = 1.25 − 0.80 = ০.৪৫ টাকা
+   - শতকরা লাভ = 0.45 / 0.80 × 100 = **৫৬.২৫%**
 
-   **Cross-multiplying shortcut (no decimals)**
+   **আড়াআড়ি গুণের শর্টকাট (দশমিক ছাড়া)**
 
-   Make the number of items the same: take LCM of 5 and 4 = 20 items.
+   জিনিসের সংখ্যা সমান করে নিন: ৫ ও ৪-এর ল.সা.গু. = ২০টি জিনিস।
 
-   - CP of 20 items = 4 × 4 = 16 taka
-   - SP of 20 items = 5 × 5 = 25 taka
-   - Profit = 9 taka on 16 → 9/16 × 100 = 56.25%
+   - ২০টির CP = 4 × 4 = ১৬ টাকা
+   - ২০টির SP = 5 × 5 = ২৫ টাকা
+   - লাভ = ১৬-এর উপর ৯ টাকা → 9/16 × 100 = 56.25%
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Buy a items for x taka, sell b items for y taka" → Profit % = $\left(\dfrac{a \times y}{b \times x} - 1\right) \times 100$. Here (5 × 5)/(4 × 4) − 1 = 25/16 − 1 = 9/16.
-   - A negative result means a loss.
-   - Profit % and loss % are always on CP, never on SP.
+   - “x টাকায় a-টি কিনে y টাকায় b-টি বিক্রি” → শতকরা লাভ = $\left(\dfrac{a \times y}{b \times x} - 1\right) \times 100$। এখানে (5 × 5)/(4 × 4) − 1 = 25/16 − 1 = 9/16।
+   - ফল ঋণাত্মক হলে বুঝতে হবে ক্ষতি হয়েছে।
+   - শতকরা লাভ ও শতকরা ক্ষতি সবসময় CP-এর উপর, কখনোই SP-এর উপর নয়।
 
    </blockquote>
    </details>
@@ -3662,35 +3662,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Answer: 20%.** If the price becomes 1.25 times, use must become 1/1.25 = 0.8 times to keep spending the same — a cut of 20%.
+   **উত্তর: ২০%।** দাম যদি ১.২৫ গুণ হয়, তবে খরচ একই রাখতে ব্যবহার করতে হবে 1/1.25 = 0.8 গুণ — অর্থাৎ ২০% কমাতে হবে।
 
-   **How to solve it**
+   **যেভাবে সমাধান করবেন**
 
-   The question: oil price rises by 25%; by what percentage must use (consumption) fall so that the money spent on oil does not rise?
+   প্রশ্ন: তেলের দাম ২৫% বেড়েছে; তেলে ব্যয় যাতে না বাড়ে, সে জন্য ব্যবহার (খরচ) শতকরা কত কমাতে হবে?
 
-   Expenditure = Price × Consumption. To keep expenditure fixed, consumption must fall by the same *factor* that the price rose.
+   ব্যয় = দাম × ব্যবহার। ব্যয় অপরিবর্তিত রাখতে হলে দাম যে *গুণকে* বেড়েছে, ব্যবহারকে ঠিক সেই গুণকেই কমতে হবে।
 
-   - Take old price = 100 and old use = 100 units. Spending = 10,000.
-   - New price = 125. Use allowed = 10,000 / 125 = 80 units.
-   - Fall = 100 − 80 = 20 units out of 100 = **20%**.
+   - ধরুন আগের দাম = ১০০ ও আগের ব্যবহার = ১০০ একক। ব্যয় = ১০,০০০।
+   - নতুন দাম = ১২৫। অনুমোদিত ব্যবহার = 10,000 / 125 = ৮০ একক।
+   - হ্রাস = 100 − 80 = ১০০-এর মধ্যে ২০ একক = **২০%**।
 
-   Note it is **not** 25%. The cut is measured on the old use (100), but the price rise is measured on the old price, so the two percentages are different.
+   খেয়াল করুন, এটি **২৫% নয়**। হ্রাস মাপা হচ্ছে আগের ব্যবহারের (১০০) উপর, কিন্তু দামের বৃদ্ধি মাপা হয়েছে আগের দামের উপর, তাই শতকরা হার দুটি আলাদা।
 
-   **Formula**
+   **সূত্র**
 
-   If the price rises by r%, reduce use by $\dfrac{r}{100 + r} \times 100\%$
+   দাম r% বাড়লে ব্যবহার কমাতে হবে $\dfrac{r}{100 + r} \times 100\%$
 
-   Here: 25 / 125 × 100 = 20%.
+   এখানে: 25 / 125 × 100 = 20%।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Price change | Cut/raise in use to keep spending the same |
+   | দামের পরিবর্তন | ব্যয় একই রাখতে ব্যবহারে হ্রাস/বৃদ্ধি |
    |---|---|
-   | Rise 25% | Cut 20% |
-   | Rise 20% | Cut 16.67% (1/6) |
-   | Rise 50% | Cut 33.33% (1/3) |
-   | Fall 20% | Raise 25% |
-   | Fall r% | Raise r/(100 − r) × 100% |
+   | ২৫% বৃদ্ধি | ২০% হ্রাস |
+   | ২০% বৃদ্ধি | ১৬.৬৭% হ্রাস (১/৬) |
+   | ৫০% বৃদ্ধি | ৩৩.৩৩% হ্রাস (১/৩) |
+   | ২০% হ্রাস | ২৫% বৃদ্ধি |
+   | r% হ্রাস | r/(100 − r) × 100% বৃদ্ধি |
 
    </blockquote>
    </details>
@@ -3708,29 +3708,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 40 liters.** The 16 litres take the tank from 40% full to 4/5 = 80% full, so 16 litres is 40% of the tank, and the full tank is 16 ÷ 0.4 = 40 litres.
+   **সঠিক উত্তর: (c) ৪০ লিটার।** ১৬ লিটার ঢালায় ট্যাঙ্ক ৪০% ভরা থেকে ৪/৫ = ৮০% ভরা হয়, অর্থাৎ ১৬ লিটার হলো ট্যাঙ্কের ৪০%, তাই পূর্ণ ট্যাঙ্ক = 16 ÷ 0.4 = ৪০ লিটার।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   First write both levels in the same form. 4/5 as a percentage is 4/5 × 100 = 80%.
+   প্রথমে দুটি স্তরকেই একই রূপে লিখুন। ৪/৫-কে শতকরায় আনলে হয় 4/5 × 100 = 80%।
 
-   - Increase in level = 80% − 40% = 40% of the capacity
-   - 40% of capacity = 16 litres
-   - Capacity = 16 × 100 / 40 = **40 litres**
+   - স্তরের বৃদ্ধি = 80% − 40% = ধারণক্ষমতার ৪০%
+   - ধারণক্ষমতার ৪০% = ১৬ লিটার
+   - ধারণক্ষমতা = 16 × 100 / 40 = **৪০ লিটার**
 
-   Check: 40% of 40 = 16 litres at first; 16 + 16 = 32 litres = 4/5 of 40 ✓
+   যাচাই: প্রথমে ৪০-এর ৪০% = ১৬ লিটার; 16 + 16 = ৩২ লিটার = ৪০-এর ৪/৫ ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 32 litres: that is the water after adding (80% of 40), not the capacity.
-   - (b) 35 litres: 40% of 35 = 14, not 16.
-   - (d) 42 litres: 40% of 42 = 16.8, not 16.
+   - (a) ৩২ লিটার: এটি পানি ঢালার পরের পরিমাণ (৪০-এর ৮০%), ধারণক্ষমতা নয়।
+   - (b) ৩৫ লিটার: ৩৫-এর ৪০% = ১৪, ১৬ নয়।
+   - (d) ৪২ লিটার: ৪২-এর ৪০% = ১৬.৮, ১৬ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Added amount ÷ (change in fraction) = capacity. Here 16 ÷ (4/5 − 2/5) = 16 ÷ 2/5 = 40.
-   - Convert all levels to the same type (all fractions or all percentages) before subtracting.
-   - The same trick works for "a bucket is 1/3 full; after removing 5 L it is 1/4 full" → 5 ÷ (1/3 − 1/4) = 60 L.
+   - যোগ করা পরিমাণ ÷ (ভগ্নাংশের পরিবর্তন) = ধারণক্ষমতা। এখানে 16 ÷ (4/5 − 2/5) = 16 ÷ 2/5 = 40।
+   - বিয়োগ করার আগে সব স্তরকে একই রূপে আনুন (সবগুলো ভগ্নাংশে, নয়তো সবগুলো শতকরায়)।
+   - একই কৌশল খাটে এখানেও: “একটি বালতি ১/৩ ভরা; ৫ লিটার তুলে নিলে ১/৪ ভরা থাকে” → 5 ÷ (1/3 − 1/4) = ৬০ লিটার।
 
    </blockquote>
    </details>
@@ -3748,35 +3748,35 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 10.** 12 take maths and 8 take physics, but 6 are counted twice, so 12 + 8 − 6 = 14 take at least one subject and 24 − 14 = 10 take neither.
+   **সঠিক উত্তর: (c) ১০।** ১২ জন গণিত ও ৮ জন পদার্থবিজ্ঞান নেয়, কিন্তু ৬ জন দুবার গোনা হয়ে যায়, তাই অন্তত একটি বিষয় নেয় 12 + 8 − 6 = 14 জন, আর কোনোটিই নেয় না 24 − 14 = ১০ জন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   This is a two-set problem. Let M = students taking higher maths and P = students taking physics. The *union* M ∪ P means "students taking at least one of them". Students in both groups are counted in M and again in P, so we subtract them once.
+   এটি দুই সেটের সমস্যা। ধরুন M = উচ্চতর গণিত নেওয়া শিক্ষার্থী এবং P = পদার্থবিজ্ঞান নেওয়া শিক্ষার্থী। *সংযোগ* M ∪ P মানে “যারা অন্তত একটি বিষয় নেয়”। যারা দুই দলেই আছে তাদের M-এ একবার ও আবার P-তে গোনা হয়, তাই তাদের একবার বিয়োগ করতে হয়।
 
    $n(M \cup P) = n(M) + n(P) - n(M \cap P)$
 
-   - n(M) = 1/2 × 24 = 12
-   - n(P) = 1/3 × 24 = 8
-   - n(both) = 1/4 × 24 = 6
-   - n(at least one) = 12 + 8 − 6 = 14
-   - Neither = 24 − 14 = **10**
+   - n(M) = 1/2 × 24 = ১২
+   - n(P) = 1/3 × 24 = ৮
+   - n(উভয়) = 1/4 × 24 = ৬
+   - n(অন্তত একটি) = 12 + 8 − 6 = ১৪
+   - কোনোটিই নয় = 24 − 14 = **১০**
 
-   The "neither" students are the part outside both circles in the Venn diagram below.
+   “কোনোটিই নয়” শিক্ষার্থীরা নিচের ভেনচিত্রে দুটি বৃত্তের বাইরের অংশে পড়ে।
 
-   ![Venn diagram of two overlapping circles inside a rectangle, with only the region outside both circles shaded, showing the elements that belong to neither set](images/math-venn-neither-region-complement-of-union.png)
-   *Figure: The shaded region outside both circles is "neither" = Total − n(A ∪ B). Source: Wikimedia Commons (Venn1000.svg).*
+   ![আয়তক্ষেত্রের ভেতরে দুটি ছেদকারী বৃত্তের ভেনচিত্র, যেখানে কেবল দুই বৃত্তের বাইরের অংশটুকু ছায়াঙ্কিত, অর্থাৎ যে উপাদানগুলো কোনো সেটেরই অন্তর্ভুক্ত নয়](images/math-venn-neither-region-complement-of-union.png)
+   *চিত্র: দুই বৃত্তের বাইরের ছায়াঙ্কিত অংশই “কোনোটিই নয়” = মোট − n(A ∪ B)। সূত্র: উইকিমিডিয়া কমন্স (Venn1000.svg)।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 14: this is the number taking *at least one* subject, not neither.
-   - (b) 15 and (d) 8: no correct step gives these.
+   - (a) ১৪: এটি *অন্তত একটি* বিষয় নেওয়া শিক্ষার্থীর সংখ্যা, কোনোটিই না নেওয়াদের সংখ্যা নয়।
+   - (b) ১৫ ও (d) ৮: কোনো সঠিক ধাপ থেকেই এগুলো আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Neither = Total − [n(A) + n(B) − n(A ∩ B)]
-   - Only A = n(A) − n(A ∩ B) → here 12 − 6 = 6 take only maths; only physics = 8 − 6 = 2.
-   - Three sets: n(A ∪ B ∪ C) = A + B + C − (A∩B) − (B∩C) − (A∩C) + (A∩B∩C).
+   - কোনোটিই নয় = মোট − [n(A) + n(B) − n(A ∩ B)]
+   - কেবল A = n(A) − n(A ∩ B) → এখানে 12 − 6 = ৬ জন কেবল গণিত নেয়; কেবল পদার্থবিজ্ঞান = 8 − 6 = ২।
+   - তিন সেটে: n(A ∪ B ∪ C) = A + B + C − (A∩B) − (B∩C) − (A∩C) + (A∩B∩C)।
 
    </blockquote>
    </details>
@@ -3794,33 +3794,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 8,000 taka.** From year 5 to year 10 the amount grows by 2,000 taka, so the interest for 5 years is 2,000 taka. The principal is 10,000 − 2,000 = 8,000 taka.
+   **সঠিক উত্তর: (গ) ৮,০০০ টাকা।** ৫ বছর থেকে ১০ বছরে সবৃদ্ধিমূল বাড়ে ২,০০০ টাকা, অর্থাৎ ৫ বছরের সুদ ২,০০০ টাকা। তাই আসল = 10,000 − 2,000 = ৮,০০০ টাকা।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The question: what principal grows to 10,000 taka in 5 years and to 12,000 taka in 10 years at simple interest?
+   প্রশ্ন: সরল সুদে কোন আসল ৫ বছরে ১০,০০০ টাকা এবং ১০ বছরে ১২,০০০ টাকা হয়?
 
-   In *simple interest*, the interest each year is the same, because it is always charged on the original principal (P). So equal time periods give equal interest.
+   *সরল সুদে* প্রতি বছরের সুদ সমান হয়, কারণ তা সবসময় মূল আসলের (P) উপরেই ধার্য হয়। তাই সমান সময়ে সমান সুদ হয়।
 
-   - Amount after 10 years − amount after 5 years = 12,000 − 10,000 = 2,000 taka
-   - This 2,000 taka is the interest for the extra 5 years.
-   - So the interest for the first 5 years is also 2,000 taka.
-   - P = 10,000 − 2,000 = **8,000 taka**
+   - ১০ বছর পরের সবৃদ্ধিমূল − ৫ বছর পরের সবৃদ্ধিমূল = 12,000 − 10,000 = ২,০০০ টাকা
+   - এই ২,০০০ টাকাই পরের ৫ বছরের সুদ।
+   - অর্থাৎ প্রথম ৫ বছরের সুদও ২,০০০ টাকা।
+   - P = 10,000 − 2,000 = **৮,০০০ টাকা**
 
-   Bonus: rate = (2,000 × 100) / (8,000 × 5) = 5% per year.
+   বাড়তি তথ্য: হার = (2,000 × 100) / (8,000 × 5) = বার্ষিক ৫%।
 
-   Check: 8,000 + 8,000 × 5% × 10 = 8,000 + 4,000 = 12,000 ✓
+   যাচাই: 8,000 + 8,000 × 5% × 10 = 8,000 + 4,000 = 12,000 ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 5,000: would need 5,000 interest in 5 years but only 2,000 in the next 5 — impossible in simple interest.
-   - (খ) 6,500 and (ঘ) 9,500: the 5-year interest would be 3,500 and 500, not the 2,000 shown by the second period.
+   - (ক) ৫,০০০: তাতে প্রথম ৫ বছরে সুদ লাগত ৫,০০০, অথচ পরের ৫ বছরে মাত্র ২,০০০ — সরল সুদে যা অসম্ভব।
+   - (খ) ৬,৫০০ ও (ঘ) ৯,৫০০: তাতে ৫ বছরের সুদ দাঁড়াত ৩,৫০০ ও ৫০০, অথচ দ্বিতীয় সময়কাল দেখাচ্ছে সুদ ২,০০০।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Amount A₁ after t₁ years and A₂ after t₂ years → interest per year = (A₂ − A₁) / (t₂ − t₁).
-   - P = A₁ − t₁ × (interest per year).
-   - This "equal growth" trick works only for simple interest, not compound interest.
+   - t₁ বছর পর সবৃদ্ধিমূল A₁ এবং t₂ বছর পর A₂ হলে → বছরে সুদ = (A₂ − A₁) / (t₂ − t₁)।
+   - P = A₁ − t₁ × (বছরে সুদ)।
+   - এই “সমান বৃদ্ধির” কৌশল কেবল সরল সুদে খাটে, চক্রবৃদ্ধি সুদে নয়।
 
    </blockquote>
    </details>
@@ -3838,30 +3838,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 23%.** Students failing at least one subject = 52 + 42 − 17 = 77%, so students passing both = 100 − 77 = 23%.
+   **সঠিক উত্তর: (ক) ২৩%।** অন্তত একটি বিষয়ে ফেল করা শিক্ষার্থী = 52 + 42 − 17 = 77%, তাই দুই বিষয়েই পাস করেছে 100 − 77 = ২৩%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The question: 52% failed in Bangla, 42% failed in English and 17% failed in both. What percentage passed in both subjects?
+   প্রশ্ন: বাংলায় ফেল করেছে ৫২%, ইংরেজিতে ৪২% এবং উভয় বিষয়ে ফেল করেছে ১৭%। শতকরা কতজন উভয় বিষয়ে পাস করেছে?
 
-   Let B = failed Bangla, E = failed English. A student who passed both is a student who is in *neither* failure group.
+   ধরুন B = বাংলায় ফেল, E = ইংরেজিতে ফেল। যে শিক্ষার্থী উভয় বিষয়ে পাস করেছে, সে ফেলের *কোনো* দলেই নেই।
 
-   - Failed at least one = n(B) + n(E) − n(both) = 52 + 42 − 17 = 77%
-   - We subtract 17 once because those students were counted in both 52 and 42.
-   - Passed both = 100 − 77 = **23%**
+   - অন্তত একটিতে ফেল = n(B) + n(E) − n(উভয়) = 52 + 42 − 17 = 77%
+   - ১৭ একবার বিয়োগ করি, কারণ ওই শিক্ষার্থীরা ৫২ ও ৪২ — দুই জায়গাতেই গোনা হয়েছে।
+   - উভয়ে পাস = 100 − 77 = **২৩%**
 
-   ![Venn diagram of two overlapping circles inside a rectangle, with only the region outside both circles shaded, showing the elements that belong to neither set](images/math-venn-neither-region-complement-of-union.png)
-   *Figure: Here the two circles are "failed Bangla" and "failed English"; the shaded outside region is "passed both". Source: Wikimedia Commons (Venn1000.svg).*
+   ![আয়তক্ষেত্রের ভেতরে দুটি ছেদকারী বৃত্তের ভেনচিত্র, যেখানে কেবল দুই বৃত্তের বাইরের অংশটুকু ছায়াঙ্কিত, অর্থাৎ যে উপাদানগুলো কোনো সেটেরই অন্তর্ভুক্ত নয়](images/math-venn-neither-region-complement-of-union.png)
+   *চিত্র: এখানে বৃত্ত দুটি হলো “বাংলায় ফেল” ও “ইংরেজিতে ফেল”; বাইরের ছায়াঙ্কিত অংশটিই “উভয় বিষয়ে পাস”। সূত্র: উইকিমিডিয়া কমন্স (Venn1000.svg)।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (খ) 27%, (গ) 28%, (ঘ) 33%: none of these follows from the formula. The usual slip is forgetting the double count: 52 + 42 = 94% "failed", leaving only 6%, which is also wrong. The overlap of 17% must be subtracted once.
+   - (খ) ২৭%, (গ) ২৮%, (ঘ) ৩৩%: সূত্র থেকে এগুলোর কোনোটিই আসে না। প্রচলিত ভুলটি হলো দুবার গোনার কথা ভুলে যাওয়া: 52 + 42 = 94% “ফেল”, বাকি থাকে মাত্র ৬%, যা-ও ভুল। ১৭% ছেদাংশটি একবার বিয়োগ করতেই হবে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Passed both = 100 − (Fail A + Fail B − Fail both).
-   - Only Bangla failed = 52 − 17 = 35%; only English failed = 42 − 17 = 25%.
-   - If the question gives a number of students who passed both (say 230), the total = 230 × 100 / 23 = 1,000.
+   - উভয়ে পাস = 100 − (A-তে ফেল + B-তে ফেল − উভয়ে ফেল)।
+   - কেবল বাংলায় ফেল = 52 − 17 = 35%; কেবল ইংরেজিতে ফেল = 42 − 17 = 25%।
+   - প্রশ্নে উভয় বিষয়ে পাস করা শিক্ষার্থীর সংখ্যা দেওয়া থাকলে (ধরুন ২৩০), মোট = 230 × 100 / 23 = ১,০০০।
 
    </blockquote>
    </details>
