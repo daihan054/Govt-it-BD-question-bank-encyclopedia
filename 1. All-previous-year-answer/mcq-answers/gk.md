@@ -11432,17 +11432,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) India and Nepal (ভারত ও নেপাল).** Kalapani is a border area that India administers and Nepal claims.
+   **সঠিক উত্তর: (a) ভারত ও নেপাল।** কালাপানি একটি সীমান্ত এলাকা, যা ভারত প্রশাসনিকভাবে নিয়ন্ত্রণ করে আর নেপাল দাবি করে।
 
-   Kalapani lies where India, Nepal and China (Tibet) meet. India counts it as part of Pithoragarh district in Uttarakhand. Nepal counts it as part of Darchula district. The dispute is about which stream is the true source of the Kali (Mahakali) River, which forms the border. India says it begins at the Kalapani springs; Nepal says it starts further west. The issue flared up in 2020. India opened a road to the Lipulekh Pass in May 2020. Nepal then issued a new official map on 20 May 2020 showing Kalapani, Lipulekh and Limpiyadhura as Nepali land.
+   কালাপানি অবস্থিত ভারত, নেপাল ও চীনের (তিব্বত) মিলনস্থলে। ভারত একে উত্তরাখণ্ডের পিথোরাগড় জেলার অংশ বলে গণ্য করে। নেপাল একে দার্চুলা জেলার অংশ বলে ধরে। বিরোধের মূল প্রশ্ন— সীমানা নির্ধারণকারী কালী (মহাকালী) নদীর প্রকৃত উৎস কোন ধারাটি। ভারত বলে এর শুরু কালাপানির ঝরনা থেকে; নেপাল বলে এটি আরও পশ্চিমে শুরু হয়েছে। ২০২০ সালে বিষয়টি নতুন করে উত্তপ্ত হয়। ভারত ২০২০ সালের মে মাসে লিপুলেখ গিরিপথ পর্যন্ত একটি সড়ক খুলে দেয়। এরপর নেপাল ২০২০ সালের ২০ মে নতুন একটি সরকারি মানচিত্র প্রকাশ করে, যেখানে কালাপানি, লিপুলেখ ও লিম্পিয়াধুরাকে নেপালি ভূখণ্ড দেখানো হয়।
 
-   - **(b) Pakistan and China**, **(c) Bhutan and India**, **(d) Bangladesh and India** — Kalapani is not disputed between these pairs.
+   - **(b) পাকিস্তান ও চীন**, **(c) ভুটান ও ভারত**, **(d) বাংলাদেশ ও ভারত** — এই জোড়াগুলোর মধ্যে কালাপানি নিয়ে কোনো বিরোধ নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Disputed area: Kalapani–Lipulekh–Limpiyadhura (India vs Nepal).
-   - River: Kali / Mahakali.
-   - Nepal's new map: May 2020.
+   - বিরোধপূর্ণ এলাকা: কালাপানি-লিপুলেখ-লিম্পিয়াধুরা (ভারত বনাম নেপাল)।
+   - নদী: কালী / মহাকালী।
+   - নেপালের নতুন মানচিত্র: মে ২০২০।
 
    </blockquote>
    </details>
@@ -11459,16 +11459,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Stock market.** "Black Monday" is the name for Monday, 19 October 1987, when stock markets around the world crashed.
+   **সঠিক উত্তর: (a) শেয়ারবাজার।** “ব্ল্যাক মানডে” বলতে বোঝানো হয় ১৯৮৭ সালের ১৯ অক্টোবর, সোমবারকে, যেদিন বিশ্বজুড়ে শেয়ারবাজারে ধস নামে।
 
-   A *stock market* is where shares of companies are bought and sold. On Black Monday, prices fell first in Asia, then in Europe and the USA. The US Dow Jones Industrial Average fell 22.6% (508 points) in a single day. That is still the index's largest one-day percentage drop. Worldwide losses were estimated at about US$1.71 trillion.
+   *শেয়ারবাজার* হলো সেই জায়গা, যেখানে কোম্পানির শেয়ার কেনাবেচা হয়। ব্ল্যাক মানডেতে দাম প্রথমে পড়ে এশিয়ায়, এরপর ইউরোপ ও যুক্তরাষ্ট্রে। মার্কিন ডাও জোন্স ইন্ডাস্ট্রিয়াল অ্যাভারেজ একদিনেই পড়ে যায় ২২.৬% (৫০৮ পয়েন্ট)। এটিই এখনো সূচকটির একদিনের সর্বোচ্চ শতকরা পতন। বিশ্বজুড়ে ক্ষতির পরিমাণ অনুমান করা হয় প্রায় ১.৭১ ট্রিলিয়ন মার্কিন ডলার।
 
-   - **(b) Bank**, **(c) Income tax**, **(d) Finance** — Black Monday was a share-market crash. "Finance" is too broad; the specific link is the stock market.
+   - **(b) ব্যাংক**, **(c) আয়কর**, **(d) অর্থব্যবস্থা** — ব্ল্যাক মানডে ছিল শেয়ারবাজারের ধস। “অর্থব্যবস্থা” অতিরিক্ত ব্যাপক; নির্দিষ্ট যোগসূত্রটি শেয়ারবাজারের সঙ্গেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Black Monday: 19 October 1987, global stock market crash.
-   - Dow Jones fell 22.6% in one day.
+   - ব্ল্যাক মানডে: ১৯ অক্টোবর ১৯৮৭, বৈশ্বিক শেয়ারবাজার ধস।
+   - ডাও জোন্স একদিনেই পড়ে ২২.৬%।
 
    </blockquote>
    </details>
@@ -11485,22 +11485,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) South Sudan.** South Sudan is the newest member of the United Nations. It was admitted on 14 July 2011 as the 193rd member.
+   **সঠিক উত্তর: (d) দক্ষিণ সুদান।** দক্ষিণ সুদান জাতিসংঘের সর্বকনিষ্ঠ সদস্য। ২০১১ সালের ১৪ জুলাই এটি ১৯৩তম সদস্য হিসেবে অন্তর্ভুক্ত হয়।
 
-   South Sudan became independent from Sudan on 9 July 2011, after a referendum. Five days later the UN admitted it. No country has joined since, so the UN still has 193 member states. Its capital is Juba.
+   গণভোটের পর ২০১১ সালের ৯ জুলাই দক্ষিণ সুদান সুদান থেকে স্বাধীন হয়। পাঁচ দিন পর জাতিসংঘ একে সদস্য করে নেয়। এরপর আর কোনো দেশ যোগ দেয়নি, তাই জাতিসংঘের সদস্যসংখ্যা এখনো ১৯৩। এর রাজধানী জুবা।
 
-   - **(a) Ethiopia** — a founding member, joined 13 November 1945.
-   - **(b) Sierra Leone** — joined in 1961, soon after independence.
-   - **(c) Andorra** — joined on 28 July 1993.
+   - **(a) ইথিওপিয়া** — প্রতিষ্ঠাতা সদস্য, যোগ দেয় ১৩ নভেম্বর ১৯৪৫।
+   - **(b) সিয়েরা লিওন** — স্বাধীনতার অল্প পরেই, ১৯৬১ সালে যোগ দেয়।
+   - **(c) অ্যান্ডোরা** — যোগ দেয় ২৮ জুলাই ১৯৯৩।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | UN members | 193 |
-   | Newest member | South Sudan (14 July 2011) |
-   | Observer states | Holy See (Vatican) and Palestine |
-   | Bangladesh joined | 17 September 1974 |
+   | জাতিসংঘ সদস্য | ১৯৩ |
+   | সর্বকনিষ্ঠ সদস্য | দক্ষিণ সুদান (১৪ জুলাই ২০১১) |
+   | পর্যবেক্ষক রাষ্ট্র | হোলি সি (ভ্যাটিকান) ও ফিলিস্তিন |
+   | বাংলাদেশের যোগদান | ১৭ সেপ্টেম্বর ১৯৭৪ |
 
    </blockquote>
    </details>
@@ -11517,18 +11517,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Bhutan.** Bhutan is known as the "Land of the Thunder Dragon"; exam books phrase it as "Thunderbolt of Asia" or "Land of Thunderbolt".
+   **সঠিক উত্তর: (c) ভুটান।** ভুটান পরিচিত “বজ্র-ড্রাগনের দেশ” নামে; পরীক্ষার বইগুলোতে একে বলা হয় “এশিয়ার বজ্রপাত” বা “বজ্রপাতের দেশ”।
 
-   Bhutan's own name for itself is **Druk Yul**. *Druk* is the thunder dragon of Bhutanese belief, linked to the Drukpa school of Buddhism that is dominant in the country. The strong thunderstorms that sweep down from the Himalayas are also tied to this image. The national anthem is called "The Thunder Dragon Kingdom". The capital is Thimphu.
+   ভুটান নিজেদের দেশকে ডাকে **দ্রুক ইউল** নামে। *দ্রুক* হলো ভুটানি বিশ্বাসের বজ্র-ড্রাগন, যা দেশটিতে প্রধান বৌদ্ধধর্মীয় ধারা দ্রুকপা সম্প্রদায়ের সঙ্গে যুক্ত। হিমালয় থেকে নেমে আসা প্রবল বজ্রঝড়ও এই ভাবমূর্তির সঙ্গে জড়িয়ে। দেশটির জাতীয় সংগীতের নাম “দ্য থান্ডার ড্রাগন কিংডম”। রাজধানী থিম্পু।
 
-   - **(a) Nepal** — known as the land of Mount Everest and the birthplace of Buddha (Lumbini).
-   - **(b) Sri Lanka** — old names include Ceylon; not linked to thunder.
-   - **(d) Maldives** — an island nation in the Indian Ocean; not linked to thunder.
+   - **(a) নেপাল** — পরিচিত মাউন্ট এভারেস্টের দেশ ও বুদ্ধের জন্মস্থান (লুম্বিনী) হিসেবে।
+   - **(b) শ্রীলঙ্কা** — পুরোনো নামের মধ্যে আছে সিলন; বজ্রপাতের সঙ্গে সম্পর্কহীন।
+   - **(d) মালদ্বীপ** — ভারত মহাসাগরের একটি দ্বীপরাষ্ট্র; বজ্রপাতের সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Bhutan = Druk Yul = Land of the Thunder Dragon.
-   - Capital of Bhutan: Thimphu.
+   - ভুটান = দ্রুক ইউল = বজ্র-ড্রাগনের দেশ।
+   - ভুটানের রাজধানী: থিম্পু।
 
    </blockquote>
    </details>
@@ -11545,21 +11545,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Congress.** The national parliament (legislature) of the USA is called the **Congress**.
+   **সঠিক উত্তর: (a) কংগ্রেস।** যুক্তরাষ্ট্রের জাতীয় পার্লামেন্টকে (আইনসভা) বলা হয় **কংগ্রেস**।
 
-   A *legislature* is the body that makes laws. The US Congress is *bicameral*, which means it has two houses. The upper house is the **Senate**, with 100 members (two from each state). The lower house is the **House of Representatives**, with 435 voting members. Both houses meet in the United States Capitol in Washington, D.C.
+   *আইনসভা* হলো সেই সংস্থা, যা আইন প্রণয়ন করে। মার্কিন কংগ্রেস *দ্বিকক্ষবিশিষ্ট*, অর্থাৎ এর দুটি কক্ষ আছে। উচ্চকক্ষ হলো **সিনেট**, যার সদস্য ১০০ (প্রতিটি অঙ্গরাজ্য থেকে দুজন)। নিম্নকক্ষ হলো **হাউস অব রিপ্রেজেন্টেটিভস**, যার ভোটদানকারী সদস্য ৪৩৫। দুই কক্ষই বসে ওয়াশিংটন, ডি.সি.-র ইউনাইটেড স্টেটস ক্যাপিটলে।
 
-   - **(b) House of Commons** — the lower house of the UK Parliament (and Canada's).
-   - **(c) White House** — the official home and office of the US President, not the parliament.
-   - **(d) Capital** — the correct word is *Capitol*, the building where Congress meets; it is not the name of the parliament.
+   - **(b) হাউস অব কমন্স** — যুক্তরাজ্যের (এবং কানাডার) পার্লামেন্টের নিম্নকক্ষ।
+   - **(c) হোয়াইট হাউস** — মার্কিন প্রেসিডেন্টের সরকারি বাসভবন ও দপ্তর, পার্লামেন্ট নয়।
+   - **(d) ক্যাপিটাল** — সঠিক শব্দটি *ক্যাপিটল*, অর্থাৎ যে ভবনে কংগ্রেস বসে; এটি পার্লামেন্টের নাম নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | Parliament |
+   | দেশ | পার্লামেন্ট |
    |---|---|
-   | USA | Congress (Senate + House of Representatives) |
-   | UK | Parliament (House of Lords + House of Commons) |
-   | Bangladesh | Jatiya Sangsad (unicameral) |
+   | যুক্তরাষ্ট্র | কংগ্রেস (সিনেট + হাউস অব রিপ্রেজেন্টেটিভস) |
+   | যুক্তরাজ্য | পার্লামেন্ট (হাউস অব লর্ডস + হাউস অব কমন্স) |
+   | বাংলাদেশ | জাতীয় সংসদ (এককক্ষবিশিষ্ট) |
 
    </blockquote>
    </details>
@@ -11576,22 +11576,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) IPCC.** The Intergovernmental Panel on Climate Change is the UN body set up specifically to study climate change.
+   **সঠিক উত্তর: (c) আইপিসিসি।** ইন্টারগভর্নমেন্টাল প্যানেল অন ক্লাইমেট চেঞ্জ হলো জাতিসংঘের সেই সংস্থা, যা বিশেষভাবে জলবায়ু পরিবর্তন নিয়ে গবেষণার জন্যই গঠিত।
 
-   IPCC was created in 1988 by the World Meteorological Organization (WMO) and the UN Environment Programme (UNEP). It does not do its own experiments. Instead it reviews the published science on climate change, its effects and ways to respond. It then sums this up in *Assessment Reports* that governments use to make climate policy. IPCC shared the 2007 Nobel Peace Prize with Al Gore. Its headquarters is in Geneva.
+   আইপিসিসি গঠিত হয় ১৯৮৮ সালে, বিশ্ব আবহাওয়া সংস্থা (ডব্লিউএমও) ও জাতিসংঘ পরিবেশ কর্মসূচির (ইউএনইপি) উদ্যোগে। এটি নিজে কোনো পরীক্ষা-নিরীক্ষা চালায় না। বরং জলবায়ু পরিবর্তন, এর প্রভাব ও মোকাবিলার উপায় নিয়ে প্রকাশিত বিজ্ঞান পর্যালোচনা করে। এরপর তা সংক্ষেপে তুলে ধরে *অ্যাসেসমেন্ট রিপোর্ট*-এ, যা সরকারগুলো জলবায়ুনীতি প্রণয়নে ব্যবহার করে। আইপিসিসি আল গোরের সঙ্গে ২০০৭ সালের নোবেল শান্তি পুরস্কার ভাগ করে নেয়। এর সদর দপ্তর জেনেভায়।
 
-   - **(a) OIC** — Organisation of Islamic Cooperation; a political group of Muslim-majority countries.
-   - **(b) MIGA** — a World Bank Group agency that insures investments against political risk.
-   - **(d) WMO** — the UN agency for weather and climate data. It works on climate too and helped create IPCC, but the body whose whole purpose is climate change is IPCC.
+   - **(a) ওআইসি** — ইসলামিক সহযোগিতা সংস্থা; মুসলিমপ্রধান দেশগুলোর একটি রাজনৈতিক জোট।
+   - **(b) মিগা** — বিশ্বব্যাংক গ্রুপের একটি সংস্থা, যা রাজনৈতিক ঝুঁকির বিপরীতে বিনিয়োগের বিমা করে।
+   - **(d) ডব্লিউএমও** — আবহাওয়া ও জলবায়ু তথ্যবিষয়ক জাতিসংঘ সংস্থা। এটি জলবায়ু নিয়েও কাজ করে এবং আইপিসিসি গঠনে সহায়তা করেছিল, তবে যে সংস্থার গোটা উদ্দেশ্যই জলবায়ু পরিবর্তন, সেটি আইপিসিসি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | IPCC founded | 1988, by WMO and UNEP |
-   | Headquarters | Geneva, Switzerland |
-   | Nobel Peace Prize | 2007 (with Al Gore) |
-   | Main output | Assessment Reports |
+   | আইপিসিসি প্রতিষ্ঠা | ১৯৮৮, ডব্লিউএমও ও ইউএনইপির উদ্যোগে |
+   | সদর দপ্তর | জেনেভা, সুইজারল্যান্ড |
+   | নোবেল শান্তি পুরস্কার | ২০০৭ (আল গোরের সঙ্গে) |
+   | প্রধান প্রকাশনা | অ্যাসেসমেন্ট রিপোর্ট |
 
    </blockquote>
    </details>
