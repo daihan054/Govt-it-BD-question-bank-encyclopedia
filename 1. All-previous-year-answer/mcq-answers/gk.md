@@ -9281,23 +9281,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Suez Canal.** The Suez Canal in Egypt joins the **Mediterranean Sea** in the north with the **Red Sea** in the south.
+   **সঠিক উত্তর: (খ) সুয়েজ খাল।** মিসরের সুয়েজ খাল উত্তরে **ভূমধ্যসাগর** ও দক্ষিণে **লোহিত সাগরকে** যুক্ত করেছে।
 
-   A *canal* is a waterway dug by people so that ships can pass through land. The Suez Canal cuts across the **Isthmus of Suez** (an *isthmus* is a narrow strip of land joining two larger land areas). It was designed by the Frenchman **Ferdinand de Lesseps** and opened on **17 November 1869**. The land there is flat and the two seas are at almost the same level, so the canal needs **no locks** (gates that raise or lower ships). Before the canal, ships going between Europe and Asia had to sail all the way around Africa.
+   *খাল* হলো মানুষের খনন করা জলপথ, যাতে জাহাজ স্থলভাগ পেরিয়ে যেতে পারে। সুয়েজ খাল কেটে গেছে **সুয়েজ যোজক** বরাবর (*যোজক* হলো দুই বৃহত্তর স্থলভাগকে জোড়া দেওয়া সরু ভূমিখণ্ড)। এর নকশা করেন ফরাসি প্রকৌশলী **ফার্দিনান্দ দ্য লেসেপস**, আর খালটি খুলে দেওয়া হয় **১৮৬৯ সালের ১৭ নভেম্বর**। সেখানকার ভূমি সমতল এবং দুই সাগরের উচ্চতা প্রায় সমান, তাই খালটিতে **কোনো লক লাগে না** (লক হলো সেই ফটক, যা জাহাজকে ওঠায় বা নামায়)। খালটি হওয়ার আগে ইউরোপ-এশিয়ার মধ্যে চলাচলকারী জাহাজকে পুরো আফ্রিকা ঘুরে যেতে হতো।
 
-   Why the other options are wrong:
-   - **(ক) Panama Canal** joins the Atlantic Ocean and the Pacific Ocean.
-   - **(গ) Bering Strait** separates Asia (Russia) from North America (Alaska).
-   - **(ঘ) Palk Strait** separates India from Sri Lanka.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) পানামা খাল** যুক্ত করেছে আটলান্টিক ও প্রশান্ত মহাসাগরকে।
+   - **(গ) বেরিং প্রণালি** এশিয়াকে (রাশিয়া) উত্তর আমেরিকা (আলাস্কা) থেকে আলাদা করেছে।
+   - **(ঘ) পক প্রণালি** ভারতকে শ্রীলঙ্কা থেকে আলাদা করেছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Waterway | What it joins or separates |
+   | জলপথ | যা যুক্ত বা পৃথক করে |
    |---|---|
-   | Suez Canal (Egypt) | Mediterranean Sea and Red Sea; opened 1869 |
-   | Panama Canal | Atlantic Ocean and Pacific Ocean |
-   | Bering Strait | Asia and North America |
-   | Palk Strait | India and Sri Lanka |
+   | সুয়েজ খাল (মিসর) | ভূমধ্যসাগর ও লোহিত সাগর; চালু ১৮৬৯ |
+   | পানামা খাল | আটলান্টিক ও প্রশান্ত মহাসাগর |
+   | বেরিং প্রণালি | এশিয়া ও উত্তর আমেরিকা |
+   | পক প্রণালি | ভারত ও শ্রীলঙ্কা |
 
    </blockquote>
    </details>
@@ -9314,24 +9314,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
+   **সঠিক উত্তর: (গ) পর্তুগিজ।** জাতিসংঘের ছয়টি দাপ্তরিক ভাষার মধ্যে পর্তুগিজ নেই।
 
-   An *official language* of the UN is a language in which all official UN documents are made available. The UN provides interpretation from any official language into the other five during meetings. The six official languages are:
+   জাতিসংঘের *দাপ্তরিক ভাষা* হলো সেই ভাষা, যাতে জাতিসংঘের সব দাপ্তরিক নথি পাওয়া যায়। সভায় যেকোনো দাপ্তরিক ভাষা থেকে বাকি পাঁচটিতে জাতিসংঘ দোভাষীর ব্যবস্থা রাখে। ছয়টি দাপ্তরিক ভাষা হলো:
 
-   **Arabic, Chinese, English, French, Russian and Spanish.**
+   **আরবি, চীনা, ইংরেজি, ফরাসি, রুশ ও স্প্যানিশ।**
 
-   Five of them were chosen in 1946. **Arabic** was added later, in **1973**.
+   এর মধ্যে পাঁচটি বেছে নেওয়া হয় ১৯৪৬ সালে। **আরবি** যুক্ত হয় পরে, **১৯৭৩** সালে।
 
-   Why the other options are wrong:
-   - **(ক) Russian** is an official UN language.
-   - **(খ) French** is an official UN language.
-   - **(ঘ) Arabic** is an official UN language (added in 1973).
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) রুশ** জাতিসংঘের দাপ্তরিক ভাষা।
+   - **(খ) ফরাসি** জাতিসংঘের দাপ্তরিক ভাষা।
+   - **(ঘ) আরবি** জাতিসংঘের দাপ্তরিক ভাষা (যুক্ত হয় ১৯৭৩ সালে)।
 
-   **Remember for the exam**
-   - Number of official UN languages: **6**.
-   - The newest one: **Arabic** (1973).
-   - Working languages of the UN Secretariat: **English and French**.
-   - Languages often used as wrong options: Portuguese, German, Hindi, Japanese, Bangla — none of these is an official UN language.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - জাতিসংঘের দাপ্তরিক ভাষার সংখ্যা: **৬**।
+   - সর্বশেষ যুক্ত হওয়া ভাষা: **আরবি** (১৯৭৩)।
+   - জাতিসংঘ সচিবালয়ের কার্যকরী ভাষা: **ইংরেজি ও ফরাসি**।
+   - যেসব ভাষা প্রায়ই ভুল অপশন হিসেবে আসে: পর্তুগিজ, জার্মান, হিন্দি, জাপানি, বাংলা— এর কোনোটিই জাতিসংঘের দাপ্তরিক ভাষা নয়।
 
    </blockquote>
    </details>
@@ -9348,25 +9348,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Iceland.** In the Global Peace Index that was latest at the time of this exam (the 2023 edition), Iceland ranked **first** as the most peaceful country in the world.
+   **সঠিক উত্তর: (ঘ) আইসল্যান্ড।** এই পরীক্ষার সময় সর্বশেষ প্রকাশিত গ্লোবাল পিস ইনডেক্সে (২০২৩ সংস্করণ) বিশ্বের সবচেয়ে শান্তিপূর্ণ দেশ হিসেবে আইসল্যান্ড **প্রথম** স্থানে ছিল।
 
-   The **Global Peace Index (GPI)** is a yearly ranking of countries by how peaceful they are. It is published by the **Institute for Economics and Peace (IEP)**, a think tank based in Australia. It looks at things like crime, violence, conflicts and military spending. Iceland has held the top position since the index began in 2008.
+   **গ্লোবাল পিস ইনডেক্স (জিপিআই)** হলো দেশগুলো কতটা শান্তিপূর্ণ, সেই অনুযায়ী বার্ষিক ক্রম তালিকা। এটি প্রকাশ করে অস্ট্রেলিয়াভিত্তিক গবেষণা প্রতিষ্ঠান **ইনস্টিটিউট ফর ইকোনমিকস অ্যান্ড পিস (আইইপি)**। এতে বিবেচনায় আসে অপরাধ, সহিংসতা, সংঘাত ও সামরিক ব্যয়ের মতো বিষয়। ২০০৮ সালে সূচকটি চালু হওয়ার পর থেকে আইসল্যান্ডই শীর্ষে আছে।
 
-   Why the other options are wrong:
-   - **(ক) Denmark** was second in GPI 2023.
-   - **(খ) Finland** and **(গ) Norway** are peaceful countries, but neither was first.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(ক) ডেনমার্ক** জিপিআই ২০২৩-এ দ্বিতীয় ছিল।
+   - **(খ) ফিনল্যান্ড** ও **(গ) নরওয়ে** শান্তিপূর্ণ দেশ, তবে কোনোটিই প্রথম ছিল না।
 
-   **Remember for the exam** (GPI 2023)
+   **পরীক্ষার জন্য মনে রাখুন** (জিপিআই ২০২৩)
 
-   | Rank | Country |
+   | ক্রম | দেশ |
    |---|---|
-   | 1 | Iceland |
-   | 2 | Denmark |
-   | 3 | Ireland |
-   | 4 | New Zealand |
-   | 5 | Austria |
+   | ১ | আইসল্যান্ড |
+   | ২ | ডেনমার্ক |
+   | ৩ | আয়ারল্যান্ড |
+   | ৪ | নিউজিল্যান্ড |
+   | ৫ | অস্ট্রিয়া |
 
-   Rankings change every year, so always answer with the edition that was current on the exam date.
+   ক্রম প্রতি বছর বদলায়, তাই পরীক্ষার তারিখে যে সংস্করণটি চলতি ছিল, সেটি অনুযায়ীই উত্তর দিন।
 
    </blockquote>
    </details>
@@ -9383,21 +9383,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Franklin D. Roosevelt.** Franklin D. Roosevelt (FDR) served as US President for about **12 years**, from **4 March 1933 to 12 April 1945**.
+   **সঠিক উত্তর: (ক) ফ্র্যাঙ্কলিন ডি. রুজভেল্ট।** ফ্র্যাঙ্কলিন ডি. রুজভেল্ট (এফডিআর) প্রায় **১২ বছর** যুক্তরাষ্ট্রের প্রেসিডেন্ট ছিলেন, **১৯৩৩ সালের ৪ মার্চ থেকে ১৯৪৫ সালের ১২ এপ্রিল** পর্যন্ত।
 
-   FDR is the only US president who won more than two presidential elections. He won **four times**: in 1932, 1936, 1940 and 1944. He led the country through the Great Depression and most of World War II. He died in April 1945, less than three months into his fourth term, and Vice President **Harry S. Truman** took over.
+   এফডিআরই একমাত্র মার্কিন প্রেসিডেন্ট, যিনি দুবারের বেশি প্রেসিডেন্ট নির্বাচনে জিতেছেন। তিনি জেতেন **চারবার**: ১৯৩২, ১৯৩৬, ১৯৪০ ও ১৯৪৪ সালে। তিনি দেশকে নেতৃত্ব দেন মহামন্দা ও দ্বিতীয় বিশ্বযুদ্ধের বেশির ভাগ সময় জুড়ে। চতুর্থ মেয়াদের তিন মাসও পূর্ণ হওয়ার আগে, ১৯৪৫ সালের এপ্রিলে তিনি মারা যান এবং দায়িত্ব নেন ভাইস প্রেসিডেন্ট **হ্যারি এস. ট্রুম্যান**।
 
-   Because of FDR's long rule, the US added the **22nd Amendment** to its Constitution (ratified in **1951**). It says no person can be elected president more than twice. So nobody can now serve 12 years by election.
+   এফডিআরের এই দীর্ঘ শাসনের কারণেই যুক্তরাষ্ট্র সংবিধানে যোগ করে **২২তম সংশোধনী** (অনুসমর্থিত **১৯৫১** সালে)। এতে বলা হয়, কেউ দুবারের বেশি প্রেসিডেন্ট নির্বাচিত হতে পারবেন না। তাই এখন আর কারও পক্ষে নির্বাচনের মাধ্যমে ১২ বছর দায়িত্ব পালন সম্ভব নয়।
 
-   Why the other options are wrong:
-   - **(খ) Theodore Roosevelt** was a different president (FDR's distant cousin); he served less than 8 years.
-   - **(গ) Woodrow Wilson** served two terms (8 years).
-   - **(ঘ) John F. Kennedy** was assassinated less than 3 years into his first term.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(খ) থিওডোর রুজভেল্ট** ভিন্ন একজন প্রেসিডেন্ট (এফডিআরের দূরসম্পর্কের আত্মীয়); তিনি ৮ বছরেরও কম সময় দায়িত্ব পালন করেন।
+   - **(গ) উড্রো উইলসন** দুই মেয়াদ (৮ বছর) দায়িত্বে ছিলেন।
+   - **(ঘ) জন এফ. কেনেডি** প্রথম মেয়াদের ৩ বছর পূর্ণ হওয়ার আগেই আততায়ীর হাতে নিহত হন।
 
-   **Remember for the exam**
-   - Only US president elected four times: **Franklin D. Roosevelt**.
-   - Amendment that limits a president to two elected terms: **22nd Amendment** (ratified 1951).
-   - FDR's successor: **Harry S. Truman**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - চারবার নির্বাচিত একমাত্র মার্কিন প্রেসিডেন্ট: **ফ্র্যাঙ্কলিন ডি. রুজভেল্ট**।
+   - যে সংশোধনী প্রেসিডেন্টকে দুই নির্বাচিত মেয়াদে সীমাবদ্ধ করে: **২২তম সংশোধনী** (অনুসমর্থিত ১৯৫১)।
+   - এফডিআরের উত্তরসূরি: **হ্যারি এস. ট্রুম্যান**।
 
    </blockquote>
    </details>
@@ -9414,21 +9414,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Xi Jinping.** At the time of this exam (February 2023), **Xi Jinping** was the President of China. He has held this post since **March 2013**, and in March 2023 he was re-elected for a third term.
+   **সঠিক উত্তর: (a) সি চিন পিং।** এই পরীক্ষার সময় (ফেব্রুয়ারি ২০২৩) চীনের প্রেসিডেন্ট ছিলেন **সি চিন পিং**। তিনি **২০১৩ সালের মার্চ** থেকে এই পদে আছেন, আর ২০২৩ সালের মার্চে তৃতীয় মেয়াদের জন্য পুনর্নির্বাচিত হন।
 
-   China's top leader holds three posts at once: **General Secretary of the Communist Party of China**, **President of the People's Republic of China**, and **Chairman of the Central Military Commission**. Xi Jinping holds all three.
+   চীনের শীর্ষ নেতা একসঙ্গে তিনটি পদে থাকেন: **চীনা কমিউনিস্ট পার্টির সাধারণ সম্পাদক**, **গণপ্রজাতন্ত্রী চীনের প্রেসিডেন্ট** এবং **কেন্দ্রীয় সামরিক কমিশনের চেয়ারম্যান**। সি চিন পিং তিনটিতেই আছেন।
 
-   Why the other options are wrong:
-   - **(b) Moon Jae-in** was President of **South Korea** (2017–2022).
-   - **(c) Yoshihide Suga** was Prime Minister of **Japan** (2020–2021).
-   - **(d) Jiang Zemin** was a **former** President of China, in the 1990s and early 2000s.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) মুন জায়ে-ইন** ছিলেন **দক্ষিণ কোরিয়ার** প্রেসিডেন্ট (২০১৭-২০২২)।
+   - **(c) ইয়োশিহিদে সুগা** ছিলেন **জাপানের** প্রধানমন্ত্রী (২০২০-২০২১)।
+   - **(d) চিয়াং চে মিন** ছিলেন চীনের **সাবেক** প্রেসিডেন্ট, নব্বইয়ের দশক ও ২০০০-এর দশকের শুরুতে।
 
-   **Remember for the exam**
-   - President of China at the exam date: **Xi Jinping** (since 2013, third term from March 2023).
-   - Capital of China: **Beijing**.
-   - Currency of China: **Renminbi (yuan)**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পরীক্ষার তারিখে চীনের প্রেসিডেন্ট: **সি চিন পিং** (২০১৩ থেকে, তৃতীয় মেয়াদ ২০২৩ সালের মার্চ থেকে)।
+   - চীনের রাজধানী: **বেইজিং**।
+   - চীনের মুদ্রা: **রেনমিনবি (ইউয়ান)**।
 
-   Office holders change, so always answer for the exam date.
+   পদাধিকারীরা বদলান, তাই সবসময় পরীক্ষার তারিখ অনুযায়ীই উত্তর দিন।
 
    </blockquote>
    </details>
@@ -9445,23 +9445,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Kyiv.** Kyiv is the capital and the largest city of Ukraine. It stands on the **Dnipro** river.
+   **সঠিক উত্তর: (a) কিয়েভ।** কিয়েভ ইউক্রেনের রাজধানী ও বৃহত্তম শহর। এটি দাঁড়িয়ে আছে **নিপার (দনিপ্রো)** নদীর তীরে।
 
-   The old English spelling *Kiev* came from the Russian name. Since Ukraine became independent in 1991, the Ukrainian-based spelling **Kyiv** is the one officially used, and most international media now use it too.
+   ইংরেজিতে পুরোনো বানান *Kiev* এসেছিল রুশ নাম থেকে। ১৯৯১ সালে ইউক্রেন স্বাধীন হওয়ার পর থেকে ইউক্রেনীয় উচ্চারণভিত্তিক বানান **Kyiv** আনুষ্ঠানিকভাবে ব্যবহৃত হচ্ছে, আর আন্তর্জাতিক সংবাদমাধ্যমের বেশির ভাগও এখন সেটিই ব্যবহার করে।
 
-   Why the other options are wrong:
-   - **(b) Moscow** is the capital of **Russia**.
-   - **(c) Paris** is the capital of **France**.
-   - **(d) Helsinki** is the capital of **Finland**.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) মস্কো** **রাশিয়ার** রাজধানী।
+   - **(c) প্যারিস** **ফ্রান্সের** রাজধানী।
+   - **(d) হেলসিংকি** **ফিনল্যান্ডের** রাজধানী।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Country | Capital |
+   | দেশ | রাজধানী |
    |---|---|
-   | Ukraine | Kyiv |
-   | Russia | Moscow |
-   | Finland | Helsinki |
-   | France | Paris |
+   | ইউক্রেন | কিয়েভ |
+   | রাশিয়া | মস্কো |
+   | ফিনল্যান্ড | হেলসিংকি |
+   | ফ্রান্স | প্যারিস |
 
    </blockquote>
    </details>
