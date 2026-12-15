@@ -4389,27 +4389,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) 0.0021.** 3% of 0.07 = 0.03 × 0.07 = 0.0021.
+   **সঠিক উত্তর: (ঘ) ০.০০২১।** ০.০৭-এর ৩% = 0.03 × 0.07 = 0.0021।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   "Percent" means "per hundred", so 3% = 3/100 = 0.03. "Of" means multiply.
+   “শতাংশ” মানে “প্রতি শতে”, তাই ৩% = 3/100 = 0.03। “এর” মানে গুণ।
 
-   - 3% of 0.07 = 3/100 × 0.07 = 0.21/100 = **0.0021**
+   - ০.০৭-এর ৩% = 3/100 × 0.07 = 0.21/100 = **০.০০২১**
 
-   Counting decimal places: 3 × 7 = 21. 0.03 has 2 decimal places and 0.07 has 2, so the answer needs 4 decimal places → 0.0021.
+   দশমিক ঘর গুনে: 3 × 7 = 21। ০.০৩-এ দশমিক ঘর ২টি আর ০.০৭-এ ২টি, তাই উত্তরে দশমিক ঘর লাগবে ৪টি → 0.0021।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (ক) 21: forgets every decimal point.
-   - (খ) 0.21: this is 3 × 0.07 (forgets to divide by 100).
-   - (গ) 0.021: one decimal place short; this would be 30% of 0.07.
+   - (ক) ২১: সব দশমিক বিন্দুই বাদ পড়ে গেছে।
+   - (খ) ০.২১: এটি 3 × 0.07 (১০০ দিয়ে ভাগ করতে ভুলে গেছে)।
+   - (গ) ০.০২১: এক দশমিক ঘর কম; এটি হতো ০.০৭-এর ৩০%।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - x% of y = x × y / 100, and x% of y = y% of x.
-   - Moving from 3% to 30% to 300% multiplies the answer by 10 each time: 0.0021 → 0.021 → 0.21.
-   - When multiplying decimals, the number of decimal places in the answer = total decimal places in the two numbers.
+   - y-এর x% = x × y / 100, আর y-এর x% = x-এর y%।
+   - ৩% থেকে ৩০%, তারপর ৩০০%-এ গেলে উত্তর প্রতিবার ১০ গুণ হয়: 0.0021 → 0.021 → 0.21।
+   - দশমিক গুণ করার সময় উত্তরের দশমিক ঘরসংখ্যা = দুই সংখ্যার দশমিক ঘরসংখ্যার যোগফল।
 
    </blockquote>
    </details>
@@ -4426,31 +4426,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 750.** The cost does not change, so the 15 taka less profit is exactly the extra discount: 7% − 5% = 2% of the list price = 15 taka, which gives a list price of 750 taka.
+   **সঠিক উত্তর: (d) ৭৫০।** ক্রয়মূল্য বদলায় না, তাই লাভ যে ১৫ টাকা কমে সেটিই হলো বাড়তি ছাড়: ধার্যমূল্যের 7% − 5% = 2% = ১৫ টাকা, যা থেকে ধার্যমূল্য দাঁড়ায় ৭৫০ টাকা।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The question: a shop gives a 5% discount on a pen drive. At a 7% discount the profit would be 15 taka less. What is the list (marked) price?
+   প্রশ্ন: একটি দোকান পেনড্রাইভে ৫% ছাড় দেয়। ৭% ছাড় দিলে লাভ ১৫ টাকা কম হতো। ধার্য (তালিকা) মূল্য কত?
 
-   Profit = Selling price − Cost. The cost is fixed, so any fall in selling price is the same fall in profit. *Discount* is always taken on the list price (L).
+   লাভ = বিক্রয়মূল্য − ক্রয়মূল্য। ক্রয়মূল্য স্থির, তাই বিক্রয়মূল্যে যতটা কমে লাভেও ঠিক ততটাই কমে। *ছাড়* সবসময় ধার্যমূল্যের (L) উপর বসে।
 
-   - SP at 5% discount = 0.95 L
-   - SP at 7% discount = 0.93 L
-   - Fall in SP = 0.02 L = 15 taka
-   - L = 15 / 0.02 = **750 taka**
+   - ৫% ছাড়ে SP = 0.95 L
+   - ৭% ছাড়ে SP = 0.93 L
+   - SP-এর হ্রাস = 0.02 L = ১৫ টাকা
+   - L = 15 / 0.02 = **৭৫০ টাকা**
 
-   Check: 5% of 750 = 37.5 and 7% of 750 = 52.5; the difference is 15 ✓
+   যাচাই: ৭৫০-এর ৫% = 37.5 এবং ৭৫০-এর ৭% = 52.5; পার্থক্য ১৫ ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 617 → 2% = 12.34
-   - (b) 712 → 2% = 14.24
-   - (c) 783 → 2% = 15.66
+   - (a) ৬১৭ → ২% = 12.34
+   - (b) ৭১২ → ২% = 14.24
+   - (c) ৭৮৩ → ২% = 15.66
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Difference of two discounts on the same item = (d₂ − d₁)% of list price.
-   - Successive discounts a% then b% = single discount of (a + b − ab/100)%. E.g. 20% then 10% = 28%, not 30%.
+   - একই জিনিসে দুটি ছাড়ের পার্থক্য = ধার্যমূল্যের (d₂ − d₁)%।
+   - পরপর a% ও b% ছাড় = একটিমাত্র (a + b − ab/100)% ছাড়। যেমন ২০% তারপর ১০% = ২৮%, ৩০% নয়।
 
    </blockquote>
    </details>
@@ -4467,31 +4467,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 7.2%.** 12% of 300 ml is 36 ml of salt. Adding 200 ml of water makes 500 ml but leaves the salt at 36 ml, so the new strength is 36/500 × 100 = 7.2%.
+   **সঠিক উত্তর: (a) ৭.২%।** ৩০০ মি.লি.-র ১২% মানে ৩৬ মি.লি. লবণ। ২০০ মি.লি. পানি মেশালে মোট হয় ৫০০ মি.লি., কিন্তু লবণ থাকে সেই ৩৬ মি.লি.-ই, তাই নতুন ঘনত্ব = 36/500 × 100 = 7.2%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The question: a 300 ml mixture has 12% salt. If 200 ml of water is added, what percentage of the new mixture is salt?
+   প্রশ্ন: ৩০০ মি.লি. মিশ্রণে ১২% লবণ আছে। ২০০ মি.লি. পানি মেশালে নতুন মিশ্রণের শতকরা কত অংশ লবণ হবে?
 
-   When only water is added, the **amount of salt stays the same**; only the total volume grows.
+   কেবল পানি মেশালে **লবণের পরিমাণ অপরিবর্তিত থাকে**; কেবল মোট আয়তন বাড়ে।
 
-   - Salt = 12% of 300 = 36 ml
-   - New volume = 300 + 200 = 500 ml
-   - Salt % = 36 / 500 × 100 = **7.2%**
+   - লবণ = ৩০০-এর ১২% = ৩৬ মি.লি.
+   - নতুন আয়তন = 300 + 200 = ৫০০ মি.লি.
+   - লবণের শতকরা হার = 36 / 500 × 100 = **৭.২%**
 
-   Ratio method: new % = old % × old volume / new volume = 12 × 300 / 500 = 7.2%.
+   অনুপাতের পদ্ধতি: নতুন % = আগের % × আগের আয়তন / নতুন আয়তন = 12 × 300 / 500 = 7.2%।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 7.5%: would need 37.5 ml of salt.
-   - (c) 6.9%: would need 34.5 ml of salt.
-   - (d) 8%: comes from 12 × 2/3 — wrongly using 200/300 instead of 300/500.
+   - (b) ৭.৫%: তাতে লবণ লাগত 37.5 মি.লি.।
+   - (c) ৬.৯%: তাতে লবণ লাগত 34.5 মি.লি.।
+   - (d) ৮%: এটি আসে 12 × 2/3 থেকে — ভুল করে 300/500-এর বদলে 200/300 ব্যবহার করা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Adding water: the solute (salt, sugar, alcohol) is constant → % × volume stays the same: C₁V₁ = C₂V₂.
-   - Removing water (evaporation): same idea, the volume shrinks so the % rises.
-   - To find water to add for a target %: V₂ = C₁V₁ / C₂, water = V₂ − V₁.
+   - পানি মেশালে দ্রব (লবণ, চিনি, অ্যালকোহল) স্থির থাকে → % × আয়তন একই থাকে: C₁V₁ = C₂V₂।
+   - পানি সরালে (বাষ্পীভবন): একই যুক্তি, আয়তন কমে বলে শতকরা হার বাড়ে।
+   - নির্দিষ্ট % পেতে কতটা পানি মেশাতে হবে: V₂ = C₁V₁ / C₂, পানি = V₂ − V₁।
 
    </blockquote>
    </details>
@@ -4508,28 +4508,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 20%.** Take the book's price as 100. The pen is 125 and the pen holder is 150. The holder is 25 more than the pen, and 25 out of 125 is 20%.
+   **সঠিক উত্তর: (a) ২০%।** বইয়ের দাম ১০০ ধরুন। কলমের দাম ১২৫ আর কলমদানির দাম ১৫০। কলমদানি কলমের চেয়ে ২৫ বেশি, আর ১২৫-এর মধ্যে ২৫ মানে ২০%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   "A is r% more than B" means the difference is divided by **B** (the thing after "than").
+   “A, B-এর চেয়ে r% বেশি” মানে পার্থক্যকে ভাগ করতে হবে **B** দিয়ে (অর্থাৎ “চেয়ে”-র পরের জিনিসটি দিয়ে)।
 
-   - Book = 100
-   - Pen = 100 + 25% = 125
-   - Pen holder = 100 + 50% = 150
-   - Pen holder − Pen = 150 − 125 = 25
-   - % more than the pen = 25 / 125 × 100 = **20%**
+   - বই = ১০০
+   - কলম = 100 + 25% = 125
+   - কলমদানি = 100 + 50% = 150
+   - কলমদানি − কলম = 150 − 125 = 25
+   - কলমের চেয়ে শতকরা বেশি = 25 / 125 × 100 = **২০%**
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) 25%: this is 50% − 25%, which compares with the book's price, not the pen's. A trap.
-   - (c) 35% and (d) 15%: no correct step gives these.
+   - (b) ২৫%: এটি 50% − 25%, যা তুলনা করছে বইয়ের দামের সঙ্গে, কলমের দামের সঙ্গে নয়। একটি ফাঁদ।
+   - (c) ৩৫% ও (d) ১৫%: কোনো সঠিক ধাপ থেকেই এগুলো আসে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "A is r% more than B" → (A − B)/B × 100.
-   - "B is r% less than A" → (A − B)/A × 100. The base is different, so the two answers are different.
-   - If A is r% more than B, then B is r/(100 + r) × 100 % less than A. E.g. 25% more → 20% less.
+   - “A, B-এর চেয়ে r% বেশি” → (A − B)/B × 100।
+   - “B, A-এর চেয়ে r% কম” → (A − B)/A × 100। ভিত্তি আলাদা, তাই উত্তর দুটিও আলাদা।
+   - A যদি B-এর চেয়ে r% বেশি হয়, তবে B হয় A-এর চেয়ে r/(100 + r) × 100 % কম। যেমন ২৫% বেশি → ২০% কম।
 
    </blockquote>
    </details>
@@ -4546,29 +4546,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 25.** If the difference is 20% of the larger number, the smaller number is the other 80% of it. So 80% of L = 20, giving L = 25.
+   **সঠিক উত্তর: (a) ২৫।** পার্থক্য যদি বড় সংখ্যাটির ২০% হয়, তবে ছোট সংখ্যাটি তার বাকি ৮০%। তাই L-এর ৮০% = ২০, অর্থাৎ L = 25।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Let the larger number be L.
+   ধরুন বড় সংখ্যাটি L।
 
-   - Difference = L − smaller = 20% of L = 0.2 L
-   - So smaller = L − 0.2 L = 0.8 L
-   - 0.8 L = 20 → L = 20 / 0.8 = **25**
+   - পার্থক্য = L − ছোট সংখ্যা = L-এর ২০% = 0.2 L
+   - তাই ছোট সংখ্যা = L − 0.2 L = 0.8 L
+   - 0.8 L = 20 → L = 20 / 0.8 = **২৫**
 
-   Check: 25 − 20 = 5, and 5 is 20% of 25 ✓
+   যাচাই: 25 − 20 = 5, আর ৫ হলো ২৫-এর ২০% ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (c) 40: difference = 20, which is 50% of 40.
-   - (d) 60: difference = 40, about 67% of 60.
-   - (b) 65: difference = 45, about 69% of 65.
+   - (c) ৪০: পার্থক্য = ২০, যা ৪০-এর ৫০%।
+   - (d) ৬০: পার্থক্য = ৪০, যা ৬০-এর প্রায় ৬৭%।
+   - (b) ৬৫: পার্থক্য = ৪৫, যা ৬৫-এর প্রায় ৬৯%।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - If A is r% less than B, then A = (100 − r)% of B.
-   - Here "smaller is 20% less than larger" → smaller = 80% of larger.
-   - Do not confuse it with "difference is 20% of the *smaller*": then L = 1.2 × 20 = 24.
+   - A যদি B-এর চেয়ে r% কম হয়, তবে A = B-এর (100 − r)%।
+   - এখানে “ছোট সংখ্যা বড়টির চেয়ে ২০% কম” → ছোট = বড়টির ৮০%।
+   - “পার্থক্য *ছোট* সংখ্যাটির ২০%” — এর সঙ্গে গুলিয়ে ফেলবেন না: তখন L = 1.2 × 20 = 24 হতো।
 
    </blockquote>
    </details>
@@ -4587,29 +4587,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 26 ft.** Square S: side $= 24 \div 4 = 6$, area $= 36$. Rectangle R: same area, width 4, so length $= 9$. Perimeter of R $= 2(9 + 4) = 26$ ft.
+   **সঠিক উত্তর: (d) ২৬ ফুট।** বর্গ S: বাহু $= 24 \div 4 = 6$, ক্ষেত্রফল $= 36$। আয়তক্ষেত্র R: ক্ষেত্রফল একই, প্রস্থ ৪, তাই দৈর্ঘ্য $= 9$। R-এর পরিসীমা $= 2(9 + 4) = 26$ ফুট।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Step 1: Perimeter of S $= 4 \times \text{side} = 24$, so side $= 6$ ft.
+   ধাপ ১: S-এর পরিসীমা $= 4 \times \text{বাহু} = 24$, তাই বাহু $= 6$ ফুট।
 
-   Step 2: Area of S $= 6^2 = 36$ sq ft.
+   ধাপ ২: S-এর ক্ষেত্রফল $= 6^2 = 36$ বর্গফুট।
 
-   Step 3: Area of R $=$ length $\times$ width $= 36$, with width $= 4$, so length $= 9$ ft.
+   ধাপ ৩: R-এর ক্ষেত্রফল $=$ দৈর্ঘ্য $\times$ প্রস্থ $= 36$, প্রস্থ $= 4$ হওয়ায় দৈর্ঘ্য $= 9$ ফুট।
 
-   Step 4: Perimeter of R $= 2(9 + 4) = 26$ ft.
+   ধাপ ৪: R-এর পরিসীমা $= 2(9 + 4) = 26$ ফুট।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 9 ft** — the length of R, not its perimeter.
-   - **(b) 16 ft** — perimeter of a 4-ft square; wrong shape.
-   - **(c) 24 ft** — the square's perimeter; equal areas do not give equal perimeters.
+   - **(a) ৯ ফুট** — এটি R-এর দৈর্ঘ্য, পরিসীমা নয়।
+   - **(b) ১৬ ফুট** — ৪ ফুট বাহুর বর্গের পরিসীমা; আকৃতিই ভুল।
+   - **(c) ২৪ ফুট** — বর্গটির পরিসীমা; ক্ষেত্রফল সমান হলেই পরিসীমা সমান হয় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Among all rectangles with the same area, the **square** has the least perimeter (here 24 < 26).
-   - Square: side = perimeter ÷ 4. Rectangle: missing side = area ÷ known side.
-   - Perimeter $= 2(l + w)$, Area $= l \times w$.
+   - একই ক্ষেত্রফলের সব আয়তক্ষেত্রের মধ্যে **বর্গের** পরিসীমা সবচেয়ে কম (এখানে ২৪ < ২৬)।
+   - বর্গ: বাহু = পরিসীমা ÷ ৪। আয়তক্ষেত্র: অজানা বাহু = ক্ষেত্রফল ÷ জানা বাহু।
+   - পরিসীমা $= 2(l + w)$, ক্ষেত্রফল $= l \times w$।
 
    </blockquote>
    </details>
