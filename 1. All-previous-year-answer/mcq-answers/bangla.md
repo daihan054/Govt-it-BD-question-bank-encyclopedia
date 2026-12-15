@@ -641,19 +641,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) বিশেষ্য.** In this sentence "সুন্দর" means "anything that is beautiful". It stands as the subject of the sentence and takes the ending "মাত্রেরই", so it works as a noun (*বিশেষ্য*).
+   **সঠিক উত্তর: (ক) বিশেষ্য।** এই বাক্যে "সুন্দর" বলতে বোঝানো হয়েছে "যা কিছু সুন্দর"। এটি বাক্যের উদ্দেশ্য হিসেবে বসেছে এবং "মাত্রেরই" বিভক্তি নিয়েছে, তাই এটি বিশেষ্যের (*বিশেষ্য*) কাজ করছে।
 
-   A *বিশেষণ* (adjective) normally describes a noun, as in "সুন্দর ফুল". But when an adjective is used alone, without a noun after it, and itself names a thing or idea, it does the job of a noun. Grammar books call this an adjective used as a noun (বিশেষণের বিশেষ্যরূপে ব্যবহার). Here no noun follows "সুন্দর"; the sentence talks about "the beautiful" itself, so "সুন্দর" is a বিশেষ্য.
+   *বিশেষণ* সাধারণত বিশেষ্যের দোষ-গুণ বোঝায়, যেমন "সুন্দর ফুল"। কিন্তু কোনো বিশেষণ যখন পরে বিশেষ্য ছাড়াই একা বসে এবং নিজেই কোনো বস্তু বা ভাবকে নির্দেশ করে, তখন তা বিশেষ্যের কাজ করে। ব্যাকরণে একে বলা হয় বিশেষণের বিশেষ্যরূপে ব্যবহার। এখানে "সুন্দর"-এর পরে কোনো বিশেষ্য নেই; বাক্যটি "সুন্দর" জিনিসটিকে নিয়েই কথা বলছে, তাই "সুন্দর" এখানে বিশেষ্য।
 
-   Why the other options are wrong:
-   - **বিশেষণ** – it is not describing any noun in this sentence.
-   - **সর্বনাম** – a pronoun stands in place of a noun ("সে", "তারা"); "সুন্দর" is not a pronoun.
-   - **বিশেষণের বিশেষণ** – that describes another adjective ("খুব সুন্দর" – here "খুব" is বিশেষণের বিশেষণ).
+   বাকি অপশনগুলো কেন ভুল:
+   - **বিশেষণ** – এই বাক্যে এটি কোনো বিশেষ্যের বিশেষণ হিসেবে বসেনি।
+   - **সর্বনাম** – সর্বনাম বিশেষ্যের পরিবর্তে বসে ("সে", "তারা"); "সুন্দর" সর্বনাম নয়।
+   - **বিশেষণের বিশেষণ** – এটি অন্য একটি বিশেষণকে বিশেষিত করে ("খুব সুন্দর" — এখানে "খুব" হলো বিশেষণের বিশেষণ)।
 
-   **Remember for the exam**
-   - A word's পদ depends on its job in the sentence, not on the word alone.
-   - "সুন্দর ফুল" → সুন্দর = বিশেষণ; "সুন্দর মাত্রেরই আকর্ষণ আছে" → সুন্দর = বিশেষ্য.
-   - A word that takes a case ending or acts as subject/object is usually working as a বিশেষ্য.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - কোনো শব্দ কোন পদ, তা নির্ভর করে বাক্যে তার কাজের ওপর, শুধু শব্দটির ওপর নয়।
+   - "সুন্দর ফুল" → সুন্দর = বিশেষণ; "সুন্দর মাত্রেরই আকর্ষণ আছে" → সুন্দর = বিশেষ্য।
+   - যে শব্দ বিভক্তি নেয় কিংবা উদ্দেশ্য/কর্ম হিসেবে বসে, সেটি সাধারণত বিশেষ্যের কাজ করছে।
 
    </blockquote>
    </details>
@@ -664,17 +664,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: গায়ক.** "গায়ক" = √গৈ + অক, meaning "one who sings". Its meaning is exactly the sum of its root and suffix, so it is a *যৌগিক* word.
+   **সঠিক উত্তর: গায়ক।** "গায়ক" = √গৈ + অক, অর্থাৎ "যে গান গায়"। এর অর্থ ঠিক তার ধাতু ও প্রত্যয়ের অর্থের যোগফল, তাই এটি একটি *যৌগিক* শব্দ।
 
-   A *যৌগিক* word is a derived word whose meaning comes straight from its parts (root/word + প্রত্যয়). Nothing extra is added and nothing is narrowed. "গায়ক" means any singer, which is exactly what "গান করে যে" says.
+   *যৌগিক* শব্দ হলো এমন সাধিত শব্দ, যার অর্থ সরাসরি তার অংশগুলো (ধাতু/শব্দ + প্রত্যয়) থেকেই আসে। বাড়তি কিছু যোগ হয় না, অর্থ সংকুচিতও হয় না। "গায়ক" বলতে যেকোনো গায়ককেই বোঝায়, যা "গান করে যে" কথাটির অর্থের সঙ্গে হুবহু মেলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Rule | Examples |
+   | প্রকার | নিয়ম | উদাহরণ |
    |---|---|---|
-   | যৌগিক | meaning = parts | গায়ক, কর্তব্য, মিতালি, দৌহিত্র, বাবুয়ানা |
-   | রূঢ়ি | meaning has drifted from parts | হস্তী, প্রবীণ, গবেষণা, সন্দেশ |
-   | যোগরূঢ় | parts' meaning fixed on one thing | জলধি, জলদ, পঙ্কজ, রাজপুত |
+   | যৌগিক | অর্থ = অংশগুলোর অর্থ | গায়ক, কর্তব্য, মিতালি, দৌহিত্র, বাবুয়ানা |
+   | রূঢ়ি | অর্থ অংশ থেকে সরে গেছে | হস্তী, প্রবীণ, গবেষণা, সন্দেশ |
+   | যোগরূঢ় | অংশের অর্থ একটিমাত্র বস্তুতে স্থির | জলধি, জলদ, পঙ্কজ, রাজপুত |
 
    </blockquote>
    </details>
@@ -691,19 +691,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) পর্তুগিজ.** "আনারস" (pineapple) comes from the Portuguese word *ananás*. The Portuguese traders brought both the fruit and its name to Bengal.
+   **সঠিক উত্তর: (গ) পর্তুগিজ।** "আনারস" এসেছে পর্তুগিজ শব্দ *ananás* থেকে। পর্তুগিজ বণিকেরাই ফলটি ও তার নাম — দুই-ই বাংলায় নিয়ে আসে।
 
-   The Portuguese were the first Europeans to trade in Bengal (16th century). Many everyday words for objects they brought entered Bengali. Over time "আনানাস" was reshaped into "আনারস", partly because Bengali speakers heard "রস" (juice) in it. The Bangla Academy dictionary and Wiktionary both trace it to Portuguese *ananás*.
+   পর্তুগিজরাই ইউরোপীয়দের মধ্যে প্রথম বাংলায় বাণিজ্য করতে আসে (ষোড়শ শতকে)। তারা যেসব জিনিস নিয়ে এসেছিল, সেগুলোর দৈনন্দিন নাম বহু শব্দ হয়ে বাংলায় ঢোকে। কালক্রমে "আনানাস" বদলে "আনারস" হয়ে যায়, খানিকটা এই কারণেও যে বাংলাভাষীরা এর মধ্যে "রস" শব্দটি শুনতে পেতেন। বাংলা একাডেমি অভিধান ও উইকশনারি — দুই-ই এর উৎস হিসেবে পর্তুগিজ *ananás* দেখায়।
 
-   Why the other options are wrong:
-   - **ওলন্দাজ** (Dutch) – Dutch gave card-game words like "হরতন", "রুইতন", "ইস্কাপন", "তুরুপ".
-   - **তুর্কি** – Turkish gave words like "চাকর", "দারোগা", "তোপ".
-   - **ফারসি** – Persian gave words like "আবাদ", "দোকান", "চশমা".
+   বাকি অপশনগুলো কেন ভুল:
+   - **ওলন্দাজ** (ডাচ) – ওলন্দাজ থেকে এসেছে তাসখেলার শব্দ যেমন "হরতন", "রুইতন", "ইস্কাপন", "তুরুপ"।
+   - **তুর্কি** – তুর্কি থেকে এসেছে "চাকর", "দারোগা", "তোপ"-এর মতো শব্দ।
+   - **ফারসি** – ফারসি থেকে এসেছে "আবাদ", "দোকান", "চশমা"-র মতো শব্দ।
 
-   **Remember for the exam**
-   - Portuguese words: "আনারস, আলমারি, আলপিন, বালতি, পেঁপে, পাউরুটি, চাবি, বোতাম, গির্জা, পাদ্রি, তোয়ালে, ইস্পাত".
-   - Dutch: "হরতন, রুইতন, ইস্কাপন, তুরুপ".
-   - French: "রেস্তোরাঁ, কার্তুজ, কুপন".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পর্তুগিজ শব্দ: "আনারস, আলমারি, আলপিন, বালতি, পেঁপে, পাউরুটি, চাবি, বোতাম, গির্জা, পাদ্রি, তোয়ালে, ইস্পাত"।
+   - ওলন্দাজ: "হরতন, রুইতন, ইস্কাপন, তুরুপ"।
+   - ফরাসি: "রেস্তোরাঁ, কার্তুজ, কুপন"।
 
    </blockquote>
    </details>
@@ -720,16 +720,16 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) বুনো.** "বন্য" (wild) is the তৎসম/সাধু form; its everyday চলিত (colloquial) form is "বুনো", as in "বুনো হাঁস".
+   **সঠিক উত্তর: (খ) বুনো।** "বন্য" হলো তৎসম/সাধু রূপ; এর দৈনন্দিন চলিত রূপ "বুনো", যেমন "বুনো হাঁস"।
 
-   Bengali has two written styles. *সাধু ভাষা* uses fuller, Sanskrit-like forms. *চলিত ভাষা* uses the shorter forms people actually speak. Many চলিত forms are তদ্ভব words that grew out of Sanskrit words. The Bangla Academy dictionary shows "বুনো" coming from Sanskrit "বন্য".
+   বাংলা লেখার দুটি রীতি আছে। *সাধু ভাষা* ব্যবহার করে পূর্ণাঙ্গ, সংস্কৃতঘেঁষা রূপ। *চলিত ভাষা* ব্যবহার করে মানুষ মুখে যে সংক্ষিপ্ত রূপগুলো বলে সেগুলো। চলিত রূপের অনেকগুলোই তদ্ভব শব্দ, যা সংস্কৃত শব্দ থেকে গড়ে উঠেছে। বাংলা একাডেমি অভিধান দেখায় যে "বুনো" এসেছে সংস্কৃত "বন্য" থেকে।
 
-   Why the other options are wrong:
-   - **বন্যে** – "বন্য" with a case ending ("-এ"); it is not a চলিত form.
-   - **বনো** – not a standard Bengali word.
-   - **বণ্য** – a wrong spelling of "বন্য" (with "ণ").
+   বাকি অপশনগুলো কেন ভুল:
+   - **বন্যে** – এটি "বন্য"-এর সঙ্গে বিভক্তি ("-এ") যুক্ত রূপ; চলিত রূপ নয়।
+   - **বনো** – প্রমিত বাংলায় এমন কোনো শব্দ নেই।
+   - **বণ্য** – "বন্য"-র ভুল বানান (মূর্ধন্য "ণ" দিয়ে)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
    | সাধু / তৎসম | চলিত |
    |---|---|
@@ -754,23 +754,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) গায়ক.** "গায়ক" = √গৈ + অক (one who sings). It is made by adding a প্রত্যয় (suffix) to a root, so it is a *সাধিত* (derived) word, not a *মৌলিক* one.
+   **সঠিক উত্তর: (b) গায়ক।** "গায়ক" = √গৈ + অক (যে গান গায়)। এটি ধাতুর সঙ্গে প্রত্যয় যোগ করে তৈরি, তাই এটি একটি *সাধিত* শব্দ, *মৌলিক* নয়।
 
-   By structure (গঠন), Bengali words are of two kinds:
-   - *মৌলিক শব্দ* – a word that cannot be broken into smaller meaningful parts, e.g. "গোলাপ", "হাত", "ফুল", "মা".
-   - *সাধিত শব্দ* – a word made by joining parts through প্রত্যয়, উপসর্গ or সমাস, e.g. "গায়ক", "ঢাকাই", "চলন্ত".
+   গঠন অনুসারে বাংলা শব্দ দুই প্রকার:
+   - *মৌলিক শব্দ* – যে শব্দকে অর্থবোধক ছোট অংশে ভাঙা যায় না, যেমন "গোলাপ", "হাত", "ফুল", "মা"।
+   - *সাধিত শব্দ* – প্রত্যয়, উপসর্গ বা সমাসের সাহায্যে অংশ জুড়ে তৈরি শব্দ, যেমন "গায়ক", "ঢাকাই", "চলন্ত"।
 
-   "গায়ক" splits into a root and a suffix, so it is সাধিত.
+   "গায়ক" ধাতু ও প্রত্যয়ে ভাগ হয়, তাই এটি সাধিত।
 
-   Why the other options are wrong:
-   - **গোলাপ** – cannot be split into meaningful parts, so it is মৌলিক.
-   - **হাত** – cannot be split, so it is মৌলিক.
-   - **ফুল** – cannot be split, so it is মৌলিক.
+   বাকি অপশনগুলো কেন ভুল:
+   - **গোলাপ** – অর্থবোধক অংশে ভাঙা যায় না, তাই মৌলিক।
+   - **হাত** – ভাঙা যায় না, তাই মৌলিক।
+   - **ফুল** – ভাঙা যায় না, তাই মৌলিক।
 
-   **Remember for the exam**
-   - মৌলিক: "গোলাপ, হাত, ফুল, মা, নাক, লাল, তিন".
-   - সাধিত by প্রত্যয়: "গায়ক (√গৈ + অক), ঢাকাই (ঢাকা + আই), চলন্ত (√চল্ + অন্ত)".
-   - সাধিত by সমাস: "চাঁদমুখ, নীলাকাশ".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মৌলিক: "গোলাপ, হাত, ফুল, মা, নাক, লাল, তিন"।
+   - প্রত্যয়যোগে সাধিত: "গায়ক (√গৈ + অক), ঢাকাই (ঢাকা + আই), চলন্ত (√চল্ + অন্ত)"।
+   - সমাসযোগে সাধিত: "চাঁদমুখ, নীলাকাশ"।
 
    </blockquote>
    </details>
@@ -787,18 +787,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) সিদ্ধান্ত আবেগ.** In "ঠিক, তুমি সত্য বলেছ", the word "ঠিক" shows that the speaker agrees and accepts what was said. Words that show agreement or a decision are called *সিদ্ধান্তবাচক* আবেগ শব্দ.
+   **সঠিক উত্তর: (a) সিদ্ধান্ত আবেগ।** "ঠিক, তুমি সত্য বলেছ" — এখানে "ঠিক" শব্দটি বোঝাচ্ছে যে বক্তা কথাটির সঙ্গে একমত এবং তা মেনে নিচ্ছেন। সম্মতি বা সিদ্ধান্ত বোঝায় এমন শব্দকে বলা হয় *সিদ্ধান্তবাচক* আবেগ শব্দ।
 
-   *আবেগ শব্দ* (interjection) are words that show a feeling or reaction of the speaker. They usually come at the start of a sentence and are followed by a comma or "!". Grammar books group them by the feeling they show. Agreement, approval or a final decision is shown by words like "হ্যাঁ", "বেশ", "ঠিক", "আচ্ছা" – this is the সিদ্ধান্ত group.
+   *আবেগ শব্দ* হলো এমন শব্দ, যা বক্তার মনের ভাব বা প্রতিক্রিয়া প্রকাশ করে। এগুলো সাধারণত বাক্যের শুরুতে বসে এবং এর পরে কমা বা "!" চিহ্ন থাকে। ব্যাকরণ বইগুলো যে ভাব প্রকাশ পায় তার ভিত্তিতে এদের শ্রেণিভুক্ত করে। সম্মতি, অনুমোদন বা চূড়ান্ত সিদ্ধান্ত বোঝায় "হ্যাঁ", "বেশ", "ঠিক", "আচ্ছা"-র মতো শব্দ — এগুলোই সিদ্ধান্তবাচক দলভুক্ত।
 
-   Why the other options are wrong:
-   - **প্রশংসা আবেগ** – praise words are "শাবাশ", "বাহ্".
-   - **অলংকার আবেগ** – these only add colour or softness to speech, e.g. "দূর", "যাকগে" ("দূর পাগল, এসব নিয়ে ভাবতে নেই").
-   - **সম্বোধন আবেগ** – calling words are "হে", "ওগো".
+   বাকি অপশনগুলো কেন ভুল:
+   - **প্রশংসা আবেগ** – প্রশংসাবাচক শব্দ হলো "শাবাশ", "বাহ্"।
+   - **অলংকার আবেগ** – এগুলো কেবল কথায় বাড়তি রং বা কোমলতা যোগ করে, যেমন "দূর", "যাকগে" ("দূর পাগল, এসব নিয়ে ভাবতে নেই")।
+   - **সম্বোধন আবেগ** – সম্বোধনবাচক শব্দ হলো "হে", "ওগো"।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Kind of আবেগ | Examples |
+   | আবেগের প্রকার | উদাহরণ |
    |---|---|
    | সিদ্ধান্তবাচক | হ্যাঁ, বেশ, ঠিক, আচ্ছা |
    | প্রশংসাবাচক | শাবাশ, বাহ্ |
@@ -809,7 +809,7 @@
    | সম্বোধনবাচক | হে, ওগো |
    | অলংকারবাচক | দূর, যাকগে |
 
-   - "আহা" can show বিস্ময় or করুণা, depending on the sentence.
+   - বাক্যভেদে "আহা" বিস্ময় কিংবা করুণা — দুই-ই বোঝাতে পারে।
 
    </blockquote>
    </details>
@@ -826,22 +826,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (exam key): (b) আড়ং-রং-মোরগ.** The exam key marks this group as the one that is different from the others.
+   **সঠিক উত্তর (পরীক্ষার উত্তরপত্র অনুযায়ী): (b) আড়ং-রং-মোরগ।** পরীক্ষার উত্তরপত্রে এই দলটিকেই বাকিগুলো থেকে আলাদা বলে চিহ্নিত করা হয়েছে।
 
-   **Why it is right**
+   **কেন এটি সঠিক**
 
-   Most foreign (*বিদেশি*) words that came into Bengali during Muslim rule are from **Arabic** or **Persian**, because Persian was the court language and Arabic was the language of religion and law. Each option here is a group of such loan-words, and the question asks which group is "of a different kind".
+   মুসলিম শাসনামলে বাংলায় আসা বিদেশি শব্দের বেশিরভাগই **আরবি** বা **ফারসি**, কারণ ফারসি ছিল দরবারের ভাষা আর আরবি ছিল ধর্ম ও আইনের ভাষা। এখানে প্রতিটি অপশনই এমন ধার করা শব্দের একটি দল, আর প্রশ্ন জানতে চাইছে কোন দলটি "ভিন্ন জাতের"।
 
-   The original key explains it like this: the three words of (b) come from one language, Persian ("রং" from Persian *rang*, "মোরগ" from Persian *murgh*, and "আড়ং", a market or village fair), while the other groups put words of different origin side by side — for example "হিসাব" (Arabic) next to "পোশাক" and "পছন্দ" (Persian) in option (a).
+   মূল উত্তরপত্রের ব্যাখ্যা এরকম: (b)-এর তিনটি শব্দই এক ভাষা, অর্থাৎ ফারসি থেকে আসা ("রং" ফারসি *rang* থেকে, "মোরগ" ফারসি *murgh* থেকে, আর "আড়ং" অর্থ হাট বা গ্রামীণ মেলা), অথচ বাকি দলগুলোতে ভিন্ন ভিন্ন উৎসের শব্দ পাশাপাশি বসানো হয়েছে — যেমন (a)-তে "হিসাব" (আরবি) রয়েছে "পোশাক" ও "পছন্দ"-র (ফারসি) পাশে।
 
-   Note: word-origin lists in different grammar guides do not fully agree for some of the other words (such as "জেলা", "লোকসান" and "শনাক্ত"), so the question is loosely set. Learn the key answer (b) for the exam.
+   লক্ষণীয়: অন্য কিছু শব্দের ("জেলা", "লোকসান", "শনাক্ত") উৎস নিয়ে বিভিন্ন ব্যাকরণ বইয়ের তালিকা পুরোপুরি একমত নয়, তাই প্রশ্নটি খানিকটা শিথিলভাবে তৈরি। পরীক্ষার জন্য উত্তরপত্রের উত্তর (b) মনে রাখুন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Arabic words: "হিসাব, কলম, আদালত, উকিল, সাবেক, কিতাব".
-   - Persian words: "পোশাক, পছন্দ, দোকান, রং, মোরগ, আবাদ, চশমা, কারখানা".
-   - Do not mix up **ফারসি** (Persian) with **ফরাসি** (French).
-   - An "odd one out" question on word origin is easiest if you learn the common Arabic and Persian lists.
+   - আরবি শব্দ: "হিসাব, কলম, আদালত, উকিল, সাবেক, কিতাব"।
+   - ফারসি শব্দ: "পোশাক, পছন্দ, দোকান, রং, মোরগ, আবাদ, চশমা, কারখানা"।
+   - **ফারসি** (Persian) আর **ফরাসি** (French) গুলিয়ে ফেলবেন না।
+   - শব্দের উৎস নিয়ে "কোনটি আলাদা" ধরনের প্রশ্ন সবচেয়ে সহজ হয়ে যায়, যদি আরবি ও ফারসি শব্দের প্রচলিত তালিকা দুটি মুখস্থ থাকে।
 
    </blockquote>
    </details>
@@ -858,18 +858,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) রৈখিক.** The Bangla Academy-style পরিভাষা (official Bengali technical term) for *Graphic* is "রৈখিক", meaning "made of lines / shown by lines".
+   **সঠিক উত্তর: (b) রৈখিক।** *Graphic*-এর বাংলা একাডেমি-অনুমোদিত পরিভাষা হলো "রৈখিক", যার অর্থ "রেখা দিয়ে গঠিত / রেখার সাহায্যে দেখানো"।
 
-   A *পরিভাষা* is an official Bengali term created to replace an English technical or office word. "রৈখিক" is formed as রেখা (line) + ইক; dictionaries give its meaning as "related to lines" or "made with lines" (as in "রৈখিক চিত্র") – which is what a graphic (a drawing, graph or chart made of lines) is.
+   *পরিভাষা* হলো কোনো ইংরেজি কারিগরি বা দাপ্তরিক শব্দের বদলে তৈরি করা সরকারি বাংলা প্রতিশব্দ। "রৈখিক" গঠিত হয়েছে রেখা + ইক থেকে; অভিধানে এর অর্থ দেওয়া আছে "রেখাসংক্রান্ত" বা "রেখা দিয়ে তৈরি" (যেমন "রৈখিক চিত্র") — graphic বলতে রেখা দিয়ে আঁকা ছবি, গ্রাফ বা চার্ট ঠিক তাই বোঝায়।
 
-   Why the other options are wrong:
-   - **নকশা** – the Bengali word for *Design* or *Plan*.
-   - **কসড়া** (খসড়া) – the term for *Draft*.
-   - **অঙ্কন** – the word for *Drawing*.
+   বাকি অপশনগুলো কেন ভুল:
+   - **নকশা** – এটি *Design* বা *Plan*-এর বাংলা প্রতিশব্দ।
+   - **কসড়া** (খসড়া) – এটি *Draft*-এর পরিভাষা।
+   - **অঙ্কন** – এটি *Drawing*-এর প্রতিশব্দ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | English | পরিভাষা |
+   | ইংরেজি | পরিভাষা |
    |---|---|
    | Graphic | রৈখিক |
    | Draft | খসড়া |
@@ -891,20 +891,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) মা.** "মা" cannot be broken into smaller meaningful parts, so it is a *মৌলিক* (basic) word.
+   **সঠিক উত্তর: (b) মা।** "মা"-কে অর্থবোধক ছোট অংশে ভাঙা যায় না, তাই এটি একটি *মৌলিক* শব্দ।
 
-   By structure, a word is either *মৌলিক* (it cannot be split) or *সাধিত* (it is built from parts by প্রত্যয়, উপসর্গ or সমাস). "মা" has no root-and-suffix inside it; it is a single unit of meaning.
+   গঠন অনুসারে শব্দ হয় *মৌলিক* (যাকে ভাঙা যায় না), নয়তো *সাধিত* (যা প্রত্যয়, উপসর্গ বা সমাসের সাহায্যে অংশ জুড়ে তৈরি)। "মা"-র ভিতরে ধাতু বা প্রত্যয় কিছু নেই; এটি অর্থের একটি একক মাত্র।
 
-   Why the other options are wrong:
-   - **বাঁশি** – "বাঁশ" + "ই", from Sanskrit "বংশী"; it is a derived word whose meaning has narrowed to the flute, so grammar books list it as a রূঢ়ি (derived) word.
-   - **তেল** – comes from Sanskrit "তৈল" (তিল + প্রত্যয়, first "sesame oil"), now any oil; it is a derived রূঢ়ি word.
-   - **জলধি** – জল + √ধা + ই = the sea; a derived *যোগরূঢ়* word.
+   বাকি অপশনগুলো কেন ভুল:
+   - **বাঁশি** – "বাঁশ" + "ই", সংস্কৃত "বংশী" থেকে; এটি একটি সাধিত শব্দ, যার অর্থ সংকুচিত হয়ে বাঁশিতে এসে ঠেকেছে, তাই ব্যাকরণ বই একে রূঢ়ি (সাধিত) শব্দ হিসেবে দেখায়।
+   - **তেল** – সংস্কৃত "তৈল" (তিল + প্রত্যয়, প্রথমে অর্থ ছিল "তিলের তেল") থেকে এসেছে, এখন যেকোনো তেল বোঝায়; এটি একটি সাধিত রূঢ়ি শব্দ।
+   - **জলধি** – জল + √ধা + ই = সমুদ্র; একটি সাধিত *যোগরূঢ়* শব্দ।
 
-   **Remember for the exam**
-   - মৌলিক শব্দ: "মা, হাত, নাক, ফুল, গোলাপ, লাল, তিন".
-   - রূঢ়ি (a kind of সাধিত): "হস্তী, প্রবীণ, গবেষণা, বাঁশি, তৈল, সন্দেশ".
-   - যোগরূঢ়: "জলধি, জলদ, পঙ্কজ".
-   - Only সাধিত words are further divided into যৌগিক, রূঢ়ি and যোগরূঢ়.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - মৌলিক শব্দ: "মা, হাত, নাক, ফুল, গোলাপ, লাল, তিন"।
+   - রূঢ়ি (সাধিতের একটি প্রকার): "হস্তী, প্রবীণ, গবেষণা, বাঁশি, তৈল, সন্দেশ"।
+   - যোগরূঢ়: "জলধি, জলদ, পঙ্কজ"।
+   - কেবল সাধিত শব্দকেই আবার যৌগিক, রূঢ়ি ও যোগরূঢ়— এই তিন ভাগে ভাগ করা হয়।
 
    </blockquote>
    </details>
@@ -921,18 +921,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) সহচর+য.** "সাহচর্য" (companionship) = "সহচর" + the Sanskrit তদ্ধিত প্রত্যয় "য" (ষ্যঞ্). The first vowel grows from "অ" to "আ", so "সহ-" becomes "সাহ-".
+   **সঠিক উত্তর: (c) সহচর+য।** "সাহচর্য" = "সহচর" + সংস্কৃত তদ্ধিত প্রত্যয় "য" (ষ্যঞ্)। প্রথম স্বরটি "অ" থেকে বেড়ে "আ" হয়, তাই "সহ-" হয়ে যায় "সাহ-"।
 
-   A *তদ্ধিত প্রত্যয়* is a suffix added to a word (not to a root) to make a new word. When "য" (ষ্যঞ্) is added, the first vowel of the word undergoes *বৃদ্ধি* (vowel strengthening): অ → আ, ই/এ → ঐ, উ/ও → ঔ. So সহচর + য → সাহচর্য. The Bangla Academy dictionary gives exactly "সহচর + য (ষ্যঞ্)".
+   *তদ্ধিত প্রত্যয়* হলো এমন প্রত্যয়, যা ধাতুর সঙ্গে নয়, শব্দের সঙ্গে যুক্ত হয়ে নতুন শব্দ তৈরি করে। "য" (ষ্যঞ্) যুক্ত হলে শব্দের প্রথম স্বরে *বৃদ্ধি* ঘটে: অ → আ, ই/এ → ঐ, উ/ও → ঔ। তাই সহচর + য → সাহচর্য। বাংলা একাডেমি অভিধানে হুবহু "সহচর + য (ষ্যঞ্)" দেওয়া আছে।
 
-   Why the other options are wrong:
-   - **সম+চর+র্য** – there is no "সম" in the word and "র্য" is not a suffix.
-   - **সহচর+ৎ ফলা** – "য-ফলা" is the written sign, not "ৎ"; this is not a real formation.
-   - **কোনটি নয়** – wrong, because (c) is correct.
+   বাকি অপশনগুলো কেন ভুল:
+   - **সম+চর+র্য** – শব্দটিতে "সম" নেই, আর "র্য" কোনো প্রত্যয়ও নয়।
+   - **সহচর+ৎ ফলা** – লিখিত চিহ্নটি "য-ফলা", "ৎ" নয়; এটি বাস্তব কোনো গঠন নয়।
+   - **কোনটি নয়** – ভুল, কারণ (c) সঠিক।
 
-   **Remember for the exam**
-   - Same pattern (word + য, with বৃদ্ধি): "সুজন + য = সৌজন্য", "মধুর + য = মাধুর্য", "সুন্দর + য = সৌন্দর্য", "স্বাস্থ্য (স্বস্থ + য)".
-   - বৃদ্ধি rule: অ → আ, ই/ঈ/এ → ঐ, উ/ঊ/ও → ঔ.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - একই ধরনের গঠন (শব্দ + য, সঙ্গে বৃদ্ধি): "সুজন + য = সৌজন্য", "মধুর + য = মাধুর্য", "সুন্দর + য = সৌন্দর্য", "স্বাস্থ্য (স্বস্থ + য)"।
+   - বৃদ্ধির নিয়ম: অ → আ, ই/ঈ/এ → ঐ, উ/ঊ/ও → ঔ।
 
    </blockquote>
    </details>
@@ -949,20 +949,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) ফারসি + আরবি.** Bengali grammar textbooks list "চৌ-হদ্দি" (the four boundaries of a piece of land) as a *মিশ্র শব্দ* (mixed word) made of ফারসি "চৌ" (four) + আরবি "হদ্দ" (boundary).
+   **সঠিক উত্তর: (c) ফারসি + আরবি।** বাংলা ব্যাকরণ পাঠ্যবইগুলো "চৌ-হদ্দি" (জমির চার সীমানা) শব্দটিকে *মিশ্র শব্দ* হিসেবে দেখায়, যা গঠিত ফারসি "চৌ" (চার) + আরবি "হদ্দ" (সীমানা) দিয়ে।
 
-   A *মিশ্র শব্দ* joins two words from different source languages into one word. "হদ্দ" is Arabic in every source (the Bangla Academy dictionary marks "হদ্দ" Arabic). "চৌ" (four) is taken as Persian in the textbook list, so the pair is ফারসি + আরবি.
+   *মিশ্র শব্দ* হলো ভিন্ন ভিন্ন উৎস-ভাষার দুটি শব্দ জুড়ে তৈরি একটি শব্দ। সব সূত্রেই "হদ্দ" আরবি (বাংলা একাডেমি অভিধানে "হদ্দ"-কে আরবি বলা হয়েছে)। পাঠ্যবইয়ের তালিকায় "চৌ" (চার)-কে ফারসি ধরা হয়, তাই জোড়াটি ফারসি + আরবি।
 
-   Note: the Bangla Academy dictionary traces "চৌ" back to Sanskrit "চতুঃ", so some readers argue for (d); the exam answer follows the grammar textbook list, which is (c).
+   লক্ষণীয়: বাংলা একাডেমি অভিধান "চৌ"-এর উৎস হিসেবে সংস্কৃত "চতুঃ"-কে দেখায়, তাই কেউ কেউ (d)-র পক্ষে যুক্তি দেন; তবে পরীক্ষার উত্তর ব্যাকরণ পাঠ্যবইয়ের তালিকা অনুসরণ করে, অর্থাৎ (c)।
 
-   Why the other options are wrong:
-   - **বাংলা + ফারসি** – that is the pattern of "হাট-বাজার".
-   - **সংস্কৃত + ফারসি** – that is the pattern of "রাজা-বাদশা".
-   - **সংস্কৃত + আরবি** – not the textbook classification of this word.
+   বাকি অপশনগুলো কেন ভুল:
+   - **বাংলা + ফারসি** – এটি "হাট-বাজার"-এর গঠন।
+   - **সংস্কৃত + ফারসি** – এটি "রাজা-বাদশা"-র গঠন।
+   - **সংস্কৃত + আরবি** – পাঠ্যবইয়ে এই শব্দটির শ্রেণিবিভাগ এটি নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | মিশ্র শব্দ | Languages |
+   | মিশ্র শব্দ | ভাষা |
    |---|---|
    | রাজা-বাদশা | তৎসম + ফারসি |
    | হাট-বাজার | বাংলা + ফারসি |
@@ -988,19 +988,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) অতি.** "অতি" is one of the 20 Sanskrit (তৎসম) *উপসর্গ*; it sits **before** a word and adds the meaning "too much / beyond", as in "অতিরিক্ত", "অতিমানব".
+   **সঠিক উত্তর: (a) অতি।** "অতি" সংস্কৃত (তৎসম) ২০টি *উপসর্গ*-এর একটি; এটি শব্দের **আগে** বসে "অত্যধিক / সীমা ছাড়িয়ে" অর্থ যোগ করে, যেমন "অতিরিক্ত", "অতিমানব"।
 
-   An *উপসর্গ* (prefix) is placed before a word or root to change its meaning. An *অনুসর্গ* (postposition) is a separate word placed **after** a noun or pronoun to show its relation in the sentence, much like an English preposition. "অতি" and "প্রতি" are the only উপসর্গ that can also stand alone as a word.
+   *উপসর্গ* শব্দ বা ধাতুর আগে বসে তার অর্থ বদলে দেয়। আর *অনুসর্গ* হলো আলাদা একটি শব্দ, যা বিশেষ্য বা সর্বনামের **পরে** বসে বাক্যে তার সম্পর্ক বোঝায় — অনেকটা ইংরেজি preposition-এর মতো। "অতি" ও "প্রতি" — কেবল এই দুটি উপসর্গ স্বাধীন শব্দ হিসেবেও বসতে পারে।
 
-   Why the other options are wrong:
-   - **থেকে** – an অনুসর্গ, used after a noun: "বাড়ি থেকে".
-   - **চেয়ে** – an অনুসর্গ used for comparison: "তার চেয়ে".
-   - **দ্বারা** – an অনুসর্গ showing the means/agent: "তার দ্বারা".
+   বাকি অপশনগুলো কেন ভুল:
+   - **থেকে** – একটি অনুসর্গ, বিশেষ্যের পরে বসে: "বাড়ি থেকে"।
+   - **চেয়ে** – তুলনা বোঝাতে ব্যবহৃত অনুসর্গ: "তার চেয়ে"।
+   - **দ্বারা** – উপায়/কর্তা বোঝানো অনুসর্গ: "তার দ্বারা"।
 
-   **Remember for the exam**
-   - 20 তৎসম উপসর্গ: "প্র, পরা, অপ, সম, নি, অব, অনু, নির, দুর, বি, অধি, সু, উৎ, পরি, প্রতি, অভি, অতি, অপি, উপ, আ".
-   - উপসর্গ goes **before** a word; অনুসর্গ comes **after** a word.
-   - Common অনুসর্গ: "থেকে, চেয়ে, দ্বারা, দিয়ে, কর্তৃক, সঙ্গে, জন্য, হতে".
+   **পরীক্ষার জন্য মনে রাখুন**
+   - ২০টি তৎসম উপসর্গ: "প্র, পরা, অপ, সম, নি, অব, অনু, নির, দুর, বি, অধি, সু, উৎ, পরি, প্রতি, অভি, অতি, অপি, উপ, আ"।
+   - উপসর্গ বসে শব্দের **আগে**; অনুসর্গ বসে শব্দের **পরে**।
+   - পরিচিত অনুসর্গ: "থেকে, চেয়ে, দ্বারা, দিয়ে, কর্তৃক, সঙ্গে, জন্য, হতে"।
 
    </blockquote>
    </details>
@@ -1017,28 +1017,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) উপাদানবাচক.** ‘মেটে’ means "made of clay (মাটি)", so it tells us what the কলসী (water pot) is made of.
+   **সঠিক উত্তর: (c) উপাদানবাচক।** ‘মেটে’ অর্থ "মাটি দিয়ে তৈরি", অর্থাৎ এটি বলে দিচ্ছে কলসীটি কী দিয়ে তৈরি।
 
-   A **বিশেষণ** (adjective) is a word that describes a noun. When an adjective names the *material* a thing is made of, Bangla grammar calls it **উপাদানবাচক বিশেষণ** (material adjective). The noun ‘মাটি’ (clay) changes into the adjective ‘মেটে’ and sits before ‘কলসী’. So ‘মেটে কলসী’ simply means "a pot made of clay". In the same way ‘কেঠো চেয়ার’ is a chair made of wood (কাঠ).
+   **বিশেষণ** হলো এমন শব্দ, যা বিশেষ্যের পরিচয় দেয়। কোনো বিশেষণ যখন বোঝায় জিনিসটি কোন *উপাদানে* তৈরি, বাংলা ব্যাকরণে তাকে বলা হয় **উপাদানবাচক বিশেষণ**। ‘মাটি’ বিশেষ্যটি বিশেষণ ‘মেটে’-তে রূপ নিয়ে ‘কলসী’-র আগে বসেছে। তাই ‘মেটে কলসী’ মানে স্রেফ "মাটি দিয়ে তৈরি কলসি"। একইভাবে ‘কেঠো চেয়ার’ মানে কাঠ দিয়ে তৈরি চেয়ার।
 
-   Why the other options are wrong:
-   - (a) গুণবাচক — tells a quality, like ‘পরিশ্রমী ছাত্র’ (hard-working student). Clay is not a quality.
-   - (b) অবস্থাবাচক — tells a state or condition, like ‘ঘুমন্ত শিশু’ (sleeping child) or ‘তাজা মাছ’.
-   - (d) রূপবাচক — tells colour or look, like ‘নীল আকাশ’.
+   বাকি অপশনগুলো কেন ভুল:
+   - (a) গুণবাচক — গুণ বোঝায়, যেমন ‘পরিশ্রমী ছাত্র’। মাটি কোনো গুণ নয়।
+   - (b) অবস্থাবাচক — অবস্থা বা দশা বোঝায়, যেমন ‘ঘুমন্ত শিশু’ বা ‘তাজা মাছ’।
+   - (d) রূপবাচক — রং বা চেহারা বোঝায়, যেমন ‘নীল আকাশ’।
 
-   **Remember for the exam** — kinds of নাম-বিশেষণ:
+   **পরীক্ষার জন্য মনে রাখুন** — নাম-বিশেষণের প্রকারভেদ:
 
-   | Type | What it tells | Example |
+   | প্রকার | যা বোঝায় | উদাহরণ |
    |---|---|---|
-   | উপাদানবাচক | material | মেটে কলসী, বেলে মাটি, পাথুরে মূর্তি, কেঠো চেয়ার |
-   | গুণবাচক | quality | চালাক ছেলে, পরিশ্রমী ছাত্র |
-   | অবস্থাবাচক | state | তাজা মাছ, রোগা গরু, ঘুমন্ত শিশু |
-   | রূপবাচক / বর্ণবাচক | colour, look | নীল আকাশ, সবুজ মাঠ |
-   | সংখ্যাবাচক | count | দশ টাকা |
-   | ক্রমবাচক / পূরণবাচক | order | দ্বিতীয় শ্রেণি |
-   | পরিমাণবাচক | amount | এক কেজি চাল |
-   | প্রশ্নবাচক | question | কোন বই? |
-   | সংজ্ঞাবাচক | from a proper noun | ঢাকাই মসলিন |
+   | উপাদানবাচক | উপাদান | মেটে কলসী, বেলে মাটি, পাথুরে মূর্তি, কেঠো চেয়ার |
+   | গুণবাচক | গুণ | চালাক ছেলে, পরিশ্রমী ছাত্র |
+   | অবস্থাবাচক | অবস্থা | তাজা মাছ, রোগা গরু, ঘুমন্ত শিশু |
+   | রূপবাচক / বর্ণবাচক | রং, চেহারা | নীল আকাশ, সবুজ মাঠ |
+   | সংখ্যাবাচক | সংখ্যা | দশ টাকা |
+   | ক্রমবাচক / পূরণবাচক | ক্রম | দ্বিতীয় শ্রেণি |
+   | পরিমাণবাচক | পরিমাণ | এক কেজি চাল |
+   | প্রশ্নবাচক | প্রশ্ন | কোন বই? |
+   | সংজ্ঞাবাচক | নামবাচক শব্দ থেকে | ঢাকাই মসলিন |
 
    </blockquote>
    </details>
@@ -1055,18 +1055,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) সুশীল সমাজ.** The accepted Bangla পারিভাষিক শব্দ (official term) for *Civil Society* is ‘সুশীল সমাজ’.
+   **সঠিক উত্তর: b) সুশীল সমাজ।** *Civil Society*-র স্বীকৃত বাংলা পারিভাষিক শব্দ হলো ‘সুশীল সমাজ’।
 
-   A **পারিভাষিক শব্দ** is a fixed Bangla word made for a foreign (mostly English) technical or official term, so that offices, books and newspapers all use the same word. *Civil Society* means the organised part of society that is outside both government and business — teachers, writers, lawyers, journalists, NGOs and rights groups. They watch the state, speak for people and give advice. In Bangladesh this group is called ‘সুশীল সমাজ’.
+   **পারিভাষিক শব্দ** হলো কোনো বিদেশি (বেশিরভাগ ক্ষেত্রে ইংরেজি) কারিগরি বা দাপ্তরিক শব্দের জন্য তৈরি নির্দিষ্ট বাংলা শব্দ, যাতে অফিস, বই ও সংবাদপত্র সবাই একই শব্দ ব্যবহার করে। *Civil Society* বলতে বোঝায় সমাজের সেই সংগঠিত অংশ, যা সরকার ও ব্যবসা — দুইয়ের বাইরে: শিক্ষক, লেখক, আইনজীবী, সাংবাদিক, এনজিও ও অধিকারকর্মী সংগঠন। তাঁরা রাষ্ট্রের ওপর নজর রাখেন, মানুষের হয়ে কথা বলেন এবং পরামর্শ দেন। বাংলাদেশে এই গোষ্ঠীকেই বলা হয় ‘সুশীল সমাজ’।
 
-   Why the other options are wrong:
-   - a) সভ্য সমাজ — means "civilised society", a different idea.
-   - c) বেসামরিক সমাজ — a word-by-word translation ("non-military society"); it is not the accepted term.
-   - d) অসামাজিক সমাজ — "anti-social society"; it makes no sense here.
+   বাকি অপশনগুলো কেন ভুল:
+   - a) সভ্য সমাজ — অর্থ "civilised society", যা ভিন্ন একটি ধারণা।
+   - c) বেসামরিক সমাজ — শব্দে শব্দে অনুবাদ ("non-military society"); এটি স্বীকৃত পরিভাষা নয়।
+   - d) অসামাজিক সমাজ — "anti-social society"; এখানে এর কোনো অর্থই দাঁড়ায় না।
 
-   **Remember for the exam** — other "Civil ..." terms, where *civil* is translated differently each time:
+   **পরীক্ষার জন্য মনে রাখুন** — "Civil ..." দিয়ে গঠিত অন্যান্য পরিভাষা, যেখানে *civil*-এর অনুবাদ প্রতিবারই আলাদা:
 
-   | English | পরিভাষা |
+   | ইংরেজি | পরিভাষা |
    |---|---|
    | Civil Society | সুশীল সমাজ |
    | Civil Court | দেওয়ানি আদালত |
@@ -1091,27 +1091,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ক) আরবি.** ‘লা’, ‘খাস’ and ‘আম’ are prefixes (উপসর্গ) that came into Bangla from Arabic.
+   **সঠিক উত্তর: ক) আরবি।** ‘লা’, ‘খাস’ ও ‘আম’ — এগুলো আরবি থেকে বাংলায় আসা উপসর্গ।
 
-   An **উপসর্গ** (prefix) is a small part placed *before* a word to change its meaning. It cannot stand alone. Bangla has three groups of উপসর্গ: খাঁটি বাংলা, তৎসম (Sanskrit) and বিদেশি (foreign). The standard school grammar (NCTB) lists four **Arabic** prefixes:
+   **উপসর্গ** হলো ছোট একটি অংশ, যা শব্দের *আগে* বসে তার অর্থ বদলে দেয়। এটি একা বসতে পারে না। বাংলায় উপসর্গ তিন দলে ভাগ: খাঁটি বাংলা, তৎসম (সংস্কৃত) ও বিদেশি। প্রমিত স্কুল-ব্যাকরণ (এনসিটিবি) চারটি **আরবি** উপসর্গের তালিকা দেয়:
 
-   | Arabic prefix | Meaning | Examples |
+   | আরবি উপসর্গ | অর্থ | উদাহরণ |
    |---|---|---|
-   | আম | সাধারণ (general) | আমদরবার, আমমোক্তার |
-   | খাস | বিশেষ (special) | খাসমহল, খাসকামরা, খাসখবর |
-   | লা | না (without) | লাজওয়াব, লাপাত্তা, লাওয়ারিশ |
-   | গর | অভাব (lack) | গরমিল, গরহাজির, গররাজি |
+   | আম | সাধারণ | আমদরবার, আমমোক্তার |
+   | খাস | বিশেষ | খাসমহল, খাসকামরা, খাসখবর |
+   | লা | না | লাজওয়াব, লাপাত্তা, লাওয়ারিশ |
+   | গর | অভাব | গরমিল, গরহাজির, গররাজি |
 
-   Why the other options are wrong:
-   - খ) ফারসি — Persian prefixes are different: কার, দর, না, নিম, ফি, বদ, বে, বর, ব, কম.
-   - গ) উর্দু — the main Urdu-Hindi prefix is ‘হর’ (হররোজ, হরহামেশা).
-   - ঘ) ইংরেজি — English prefixes are হেড, সাব, ফুল, হাফ (হেডমাস্টার, সাবরেজিস্ট্রার, ফুলহাতা, হাফটিকিট).
+   বাকি অপশনগুলো কেন ভুল:
+   - খ) ফারসি — ফারসি উপসর্গ আলাদা: কার, দর, না, নিম, ফি, বদ, বে, বর, ব, কম।
+   - গ) উর্দু — প্রধান উর্দু-হিন্দি উপসর্গ হলো ‘হর’ (হররোজ, হরহামেশা)।
+   - ঘ) ইংরেজি — ইংরেজি উপসর্গ হলো হেড, সাব, ফুল, হাফ (হেডমাস্টার, সাবরেজিস্ট্রার, ফুলহাতা, হাফটিকিট)।
 
-   **Remember for the exam:**
-   - খাঁটি বাংলা উপসর্গ: **21**; তৎসম উপসর্গ: **20**.
-   - Persian examples: কারখানা, দরদালান, নারাজ, নিমরাজি, ফি-বছর, বদমেজাজ, বেআদব, বরখাস্ত, বনাম, কমজোর.
-   - ‘লা’ (Arabic) and ‘না’ (Persian) both mean "not": লাপাত্তা vs নারাজ.
-   - A few older books put some of these with Persian; exams follow the NCTB list above.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - খাঁটি বাংলা উপসর্গ: **২১**টি; তৎসম উপসর্গ: **২০**টি।
+   - ফারসি উদাহরণ: কারখানা, দরদালান, নারাজ, নিমরাজি, ফি-বছর, বদমেজাজ, বেআদব, বরখাস্ত, বনাম, কমজোর।
+   - ‘লা’ (আরবি) ও ‘না’ (ফারসি) — দুটিরই অর্থ "না": লাপাত্তা বনাম নারাজ।
+   - কিছু পুরোনো বই এগুলোর কয়েকটিকে ফারসির সঙ্গে রাখে; পরীক্ষায় উপরের এনসিটিবি তালিকাই অনুসরণ করা হয়।
 
    </blockquote>
    </details>
