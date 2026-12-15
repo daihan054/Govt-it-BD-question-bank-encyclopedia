@@ -10491,28 +10491,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Satyendranath Dutta.** Satyendranath Dutta (1882–1922) is called 'ছন্দের জাদুকর' ("the wizard of rhythm"), a title Rabindranath gave him.
+   **সঠিক উত্তর: (খ) সত্যেন্দ্রনাথ দত্ত।** সত্যেন্দ্রনাথ দত্তকে (১৮৮২–১৯২২) বলা হয় ‘ছন্দের জাদুকর’, এই উপাধি দিয়েছিলেন রবীন্দ্রনাথ।
 
-   *Chhanda* (ছন্দ) means metre — the beat and pattern of syllables in a poem. Satyendranath tried many new metres and used sounds so skilfully that his lines almost "dance". Poems like 'দূরের পাল্লা' ("ছিপখান তিন-দাঁড় / তিনজন মাল্লা") show this sound play. That is why he got this title.
+   *ছন্দ* মানে কবিতার মাত্রাবিন্যাস — অক্ষরের তাল ও বিন্যাস। সত্যেন্দ্রনাথ বহু নতুন ছন্দ নিয়ে পরীক্ষা করেছেন এবং শব্দধ্বনিকে এমন দক্ষতায় ব্যবহার করেছেন যে তাঁর চরণগুলো যেন ‘নেচে ওঠে’। ‘দূরের পাল্লা’-র মতো কবিতা (‘ছিপখান তিন-দাঁড় / তিনজন মাল্লা’) এই ধ্বনিখেলারই নিদর্শন। সে কারণেই তিনি এই উপাধি পান।
 
-   **Why the other options are wrong**
-   - (ক) Sukumar Ray is the master of nonsense rhymes ('আবোল তাবোল', 'হ-য-ব-র-ল').
-   - (গ) Al Mahmud is known for 'সোনালী কাবিন'; he is not the "wizard of rhythm".
-   - (ঘ) Jasimuddin is called 'পল্লীকবি' (the rural poet).
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) সুকুমার রায় ননসেন্স ছড়ার শ্রেষ্ঠ কারিগর (‘আবোল তাবোল’, ‘হ-য-ব-র-ল’)।
+   - (গ) আল মাহমুদ পরিচিত ‘সোনালী কাবিন’-এর জন্য; তিনি ‘ছন্দের জাদুকর’ নন।
+   - (ঘ) জসীমউদ্‌দীনকে বলা হয় ‘পল্লীকবি’।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Title | Poet |
+   | উপাধি | কবি |
    |---|---|
-   | ছন্দের জাদুকর | Satyendranath Dutta |
-   | বিদ্রোহী কবি | Kazi Nazrul Islam |
-   | বিশ্বকবি / কবিগুরু | Rabindranath Tagore |
-   | পল্লীকবি | Jasimuddin |
-   | কিশোর কবি | Sukanta Bhattacharya |
-   | রূপসী বাংলার কবি | Jibanananda Das |
-   | মহাকবি | Kaykobad |
+   | ছন্দের জাদুকর | সত্যেন্দ্রনাথ দত্ত |
+   | বিদ্রোহী কবি | কাজী নজরুল ইসলাম |
+   | বিশ্বকবি / কবিগুরু | রবীন্দ্রনাথ ঠাকুর |
+   | পল্লীকবি | জসীমউদ্‌দীন |
+   | কিশোর কবি | সুকান্ত ভট্টাচার্য |
+   | রূপসী বাংলার কবি | জীবনানন্দ দাশ |
+   | মহাকবি | কায়কোবাদ |
 
-   - Satyendranath's pen name: 'নবকুমার'. Books: 'বেণু ও বীণা', 'কুহু ও কেকা', 'তীর্থরেণু' (translations).
+   - সত্যেন্দ্রনাথের ছদ্মনাম: ‘নবকুমার’। গ্রন্থ: ‘বেণু ও বীণা’, ‘কুহু ও কেকা’, ‘তীর্থরেণু’ (অনুবাদ)।
 
    </blockquote>
    </details>
@@ -10529,20 +10529,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) a novel.** 'শেষের কবিতা' is a novel by Rabindranath Tagore, even though its name means "The Last Poem".
+   **সঠিক উত্তর: (খ) উপন্যাস।** ‘শেষের কবিতা’ রবীন্দ্রনাথ ঠাকুরের উপন্যাস, যদিও নামের অর্থ ‘শেষ কবিতা’।
 
-   A *novel* (উপন্যাস) is a long prose story with characters and a plot. 'শেষের কবিতা' was serialised in the magazine 'প্রবাসী' in 1928 and printed as a book in 1929. It tells the love story of the witty, modern Amit Ray and the calm, thoughtful Labanya, who meet after a small car accident in Shillong. The book ends with a poem, which is where the title comes from, and it is full of verse quotations.
+   *উপন্যাস* হলো চরিত্র ও কাহিনিবিন্যাসসমৃদ্ধ দীর্ঘ গদ্যকাহিনি। ‘শেষের কবিতা’ ১৯২৮ সালে ‘প্রবাসী’ পত্রিকায় ধারাবাহিকভাবে প্রকাশিত হয় এবং গ্রন্থাকারে ছাপা হয় ১৯২৯ সালে। এতে বলা হয়েছে রসিক, আধুনিক অমিত রায় এবং শান্ত, চিন্তাশীল লাবণ্যের প্রেমকাহিনি, যাঁদের পরিচয় ঘটে শিলংয়ে এক ছোট গাড়ি-দুর্ঘটনার পরে। বইটির সমাপ্তি ঘটে একটি কবিতা দিয়ে, সেখান থেকেই নামটি এসেছে, আর গোটা বইজুড়ে আছে কবিতার উদ্ধৃতি।
 
-   **Why the other options are wrong**
-   - (ক) It is not a poetry book, despite the word "কবিতা" in the title — this is the trap.
-   - (গ) It is not a short story; it is a full-length novel.
-   - (ঘ) It is not a play.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) শিরোনামে ‘কবিতা’ শব্দ থাকলেও এটি কাব্যগ্রন্থ নয় — এটিই ফাঁদ।
+   - (গ) এটি ছোটগল্প নয়; এটি পূর্ণাঙ্গ উপন্যাস।
+   - (ঘ) এটি নাটক নয়।
 
-   **Remember for the exam**
-   - Main characters: Amit Ray, Labanya, Ketaki, Shobhanlal; setting: Shillong.
-   - Famous closing line: "কালের যাত্রার ধ্বনি শুনিতে কি পাও".
-   - Other Tagore novels: 'বৌ-ঠাকুরাণীর হাট' (first, 1883), 'চোখের বালি', 'গোরা', 'ঘরে-বাইরে', 'যোগাযোগ', 'চার অধ্যায়' (last, 1934).
-   - Similar trap: 'শেষ লেখা' is a poetry book, 'শেষ প্রশ্ন' is Sarat Chandra's novel.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - প্রধান চরিত্র: অমিত রায়, লাবণ্য, কেতকী, শোভনলাল; পটভূমি: শিলং।
+   - বিখ্যাত সমাপ্তি-পঙ্‌ক্তি: ‘কালের যাত্রার ধ্বনি শুনিতে কি পাও’।
+   - রবীন্দ্রনাথের অন্যান্য উপন্যাস: ‘বৌ-ঠাকুরাণীর হাট’ (প্রথম, ১৮৮৩), ‘চোখের বালি’, ‘গোরা’, ‘ঘরে-বাইরে’, ‘যোগাযোগ’, ‘চার অধ্যায়’ (শেষ, ১৯৩৪)।
+   - একই রকম ফাঁদ: ‘শেষ লেখা’ কাব্যগ্রন্থ, ‘শেষ প্রশ্ন’ শরৎচন্দ্রের উপন্যাস।
 
    </blockquote>
    </details>
@@ -10559,29 +10559,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 'চোখের বালি'.** 'চোখের বালি' (1903) is a novel by Rabindranath Tagore, not a poetry book.
+   **সঠিক উত্তর: (গ) ‘চোখের বালি’।** ‘চোখের বালি’ (১৯০৩) রবীন্দ্রনাথ ঠাকুরের উপন্যাস, কাব্যগ্রন্থ নয়।
 
-   The question asks which title is **not** a *kabya* (poetry book). 'চোখের বালি' is a prose novel about the young widow Binodini and her troubled ties with Mahendra, Asha and Bihari. It is often called the first psychological novel in Bengali because it explores the characters' inner minds.
+   প্রশ্নে জানতে চাওয়া হয়েছে, কোন শিরোনামটি *কাব্য* **নয়**। ‘চোখের বালি’ গদ্যে লেখা উপন্যাস, যার বিষয় তরুণী বিধবা বিনোদিনী এবং মহেন্দ্র, আশা ও বিহারীর সঙ্গে তার জটিল সম্পর্ক। চরিত্রদের অন্তর্মনকে অনুসন্ধান করে বলে একে প্রায়ই বলা হয় বাংলা ভাষার প্রথম মনস্তাত্ত্বিক উপন্যাস।
 
-   **Why the other options are wrong** (each is a Tagore poetry book)
-   - (ক) 'মানসী' (1890) — the book where his mature style begins.
-   - (খ) 'সোনার তরী' (1894) — its title poem is one of his best known.
-   - (ঘ) 'গীতাঞ্জলি' (1910) — its English version *Song Offerings* won the Nobel Prize in 1913.
+   **বাকি অপশনগুলো কেন ভুল** (প্রতিটিই রবীন্দ্রনাথের কাব্যগ্রন্থ)
+   - (ক) ‘মানসী’ (১৮৯০) — যে গ্রন্থ থেকে তাঁর পরিণত রীতির সূচনা।
+   - (খ) ‘সোনার তরী’ (১৮৯৪) — এর নামকবিতা তাঁর সবচেয়ে পরিচিত কবিতাগুলোর একটি।
+   - (ঘ) ‘গীতাঞ্জলি’ (১৯১০) — এর ইংরেজি রূপ *Song Offerings* ১৯১৩ সালে নোবেল পুরস্কার পায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Tagore poetry book | Year |
+   | রবীন্দ্রনাথের কাব্যগ্রন্থ | সাল |
    |---|---|
-   | 'কবিকাহিনী' (first printed) | 1878 |
-   | 'মানসী' | 1890 |
-   | 'সোনার তরী' | 1894 |
-   | 'চিত্রা' | 1896 |
-   | 'কণিকা' | 1899 |
-   | 'গীতাঞ্জলি' | 1910 |
-   | 'বলাকা' | 1916 |
-   | 'শেষ লেখা' (last) | 1941 |
+   | ‘কবিকাহিনী’ (প্রথম মুদ্রিত) | ১৮৭৮ |
+   | ‘মানসী’ | ১৮৯০ |
+   | ‘সোনার তরী’ | ১৮৯৪ |
+   | ‘চিত্রা’ | ১৮৯৬ |
+   | ‘কণিকা’ | ১৮৯৯ |
+   | ‘গীতাঞ্জলি’ | ১৯১০ |
+   | ‘বলাকা’ | ১৯১৬ |
+   | ‘শেষ লেখা’ (শেষ) | ১৯৪১ |
 
-   - Tagore novels: 'চোখের বালি', 'নৌকাডুবি', 'গোরা', 'ঘরে-বাইরে', 'যোগাযোগ', 'শেষের কবিতা'.
+   - রবীন্দ্র-উপন্যাস: ‘চোখের বালি’, ‘নৌকাডুবি’, ‘গোরা’, ‘ঘরে-বাইরে’, ‘যোগাযোগ’, ‘শেষের কবিতা’।
 
    </blockquote>
    </details>
@@ -10598,21 +10598,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Faridpur.** Jasimuddin, the 'পল্লীকবি' (rural poet), was born on 1 January 1903 in Tambulkhana village, Faridpur district.
+   **সঠিক উত্তর: (খ) ফরিদপুর।** ‘পল্লীকবি’ জসীমউদ্‌দীনের জন্ম ১৯০৩ সালের ১ জানুয়ারি, ফরিদপুর জেলার তাম্বুলখানা গ্রামে।
 
-   Tambulkhana was his mother's village; his father's home was in Gobindapur, also in Faridpur. He is called the *rural poet* because his poems paint village life, village love and folk culture in a simple, song-like style. He also worked as a collector of folk songs with Dinesh Chandra Sen, and later taught in the Bengali department of Dhaka University.
+   তাম্বুলখানা ছিল তাঁর মায়ের গ্রাম; বাবার বাড়ি ছিল গোবিন্দপুরে, সেটিও ফরিদপুরেই। তাঁকে *পল্লীকবি* বলা হয়, কারণ তাঁর কবিতায় সহজ, গানের মতো ভাষায় ফুটে ওঠে গ্রামীণ জীবন, গ্রামীণ প্রেম ও লোকসংস্কৃতি। তিনি দীনেশচন্দ্র সেনের সঙ্গে লোকগীতি সংগ্রাহক হিসেবেও কাজ করেছেন, পরে ঢাকা বিশ্ববিদ্যালয়ের বাংলা বিভাগে শিক্ষকতা করেছেন।
 
-   **Why the other options are wrong**
-   - (ক) Gopalganj is the birthplace of Bangabandhu Sheikh Mujibur Rahman (Tungipara), not Jasimuddin.
-   - (গ) Pirojpur is the home district of poet Ahsan Habib.
-   - (ঘ) Bikrampur (Munshiganj) is not linked to Jasimuddin's birth.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) গোপালগঞ্জ বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্মস্থান (টুঙ্গিপাড়া), জসীমউদ্‌দীনের নয়।
+   - (গ) পিরোজপুর কবি আহসান হাবীবের নিজ জেলা।
+   - (ঘ) বিক্রমপুর (মুন্সীগঞ্জ) জসীমউদ্‌দীনের জন্মের সঙ্গে সম্পর্কিত নয়।
 
-   **Remember for the exam**
-   - Famous books: 'নকশী কাঁথার মাঠ' (1929), 'সোজন বাদিয়ার ঘাট' (1933), 'রাখালী' (first poetry book, 1927).
-   - Famous poem: 'কবর' — included in a university textbook while he was still a student.
-   - His only novel: 'বোবা কাহিনী'.
-   - Died 14 March 1976; buried at Ambikapur, Faridpur.
-   - He declined the Bangla Academy Award (1974); got the Ekushey Padak (1976).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বিখ্যাত গ্রন্থ: ‘নকশী কাঁথার মাঠ’ (১৯২৯), ‘সোজন বাদিয়ার ঘাট’ (১৯৩৩), ‘রাখালী’ (প্রথম কাব্যগ্রন্থ, ১৯২৭)।
+   - বিখ্যাত কবিতা: ‘কবর’ — ছাত্রাবস্থাতেই বিশ্ববিদ্যালয়ের পাঠ্যে অন্তর্ভুক্ত হয়।
+   - তাঁর একমাত্র উপন্যাস: ‘বোবা কাহিনী’।
+   - মৃত্যু ১৪ মার্চ ১৯৭৬; সমাহিত ফরিদপুরের অম্বিকাপুরে।
+   - তিনি বাংলা একাডেমি পুরস্কার (১৯৭৪) প্রত্যাখ্যান করেন; একুশে পদক পান (১৯৭৬)।
 
    </blockquote>
    </details>
@@ -10629,26 +10629,26 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 1917 (১৯১৭ সালে).** Shawkat Osman was born on 2 January 1917 in Sabalsinghpur village, Hooghly district, West Bengal.
+   **সঠিক উত্তর: (খ) ১৯১৭ সালে।** শওকত ওসমানের জন্ম ১৯১৭ সালের ২ জানুয়ারি, পশ্চিমবঙ্গের হুগলি জেলার সবলসিংহপুর গ্রামে।
 
-   Shawkat Osman's real name was Sheikh Azizur Rahman. He moved to East Bengal after Partition, taught at Dhaka College, and became one of the major novelists of Bangladesh. He died in Dhaka on 14 May 1998.
+   শওকত ওসমানের প্রকৃত নাম শেখ আজিজুর রহমান। দেশভাগের পর তিনি পূর্ববঙ্গে চলে আসেন, ঢাকা কলেজে শিক্ষকতা করেন এবং হয়ে ওঠেন বাংলাদেশের অন্যতম প্রধান ঔপন্যাসিক। ১৯৯৮ সালের ১৪ মে ঢাকায় তাঁর মৃত্যু হয়।
 
-   **Why the other options are wrong**
-   - (ক) 1922, (গ) 1925 and (ঘ) 1923 do not match his recorded birth year.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) ১৯২২, (গ) ১৯২৫ ও (ঘ) ১৯২৩ — নথিভুক্ত জন্মসালের সঙ্গে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Work | Year | Note |
+   | রচনা | সাল | টীকা |
    |---|---|---|
-   | 'জননী' | 1958 | first novel |
-   | 'ক্রীতদাসের হাসি' | 1962 | allegory against Ayub Khan's rule |
-   | 'জাহান্নাম হইতে বিদায়' | 1971 | Liberation War |
-   | 'নেকড়ে অরণ্য' | 1973 | Liberation War |
-   | 'দুই সৈনিক' | 1973 | Liberation War |
-   | 'জলাঙ্গী' | 1974 | Liberation War |
+   | ‘জননী’ | ১৯৫৮ | প্রথম উপন্যাস |
+   | ‘ক্রীতদাসের হাসি’ | ১৯৬২ | আইয়ুব খানের শাসনবিরোধী রূপক |
+   | ‘জাহান্নাম হইতে বিদায়’ | ১৯৭১ | মুক্তিযুদ্ধ |
+   | ‘নেকড়ে অরণ্য’ | ১৯৭৩ | মুক্তিযুদ্ধ |
+   | ‘দুই সৈনিক’ | ১৯৭৩ | মুক্তিযুদ্ধ |
+   | ‘জলাঙ্গী’ | ১৯৭৪ | মুক্তিযুদ্ধ |
 
-   - Real name: Sheikh Azizur Rahman.
-   - Do not mix up: 'জননী' is Shawkat Osman's novel; 'হাঙর নদী গ্রেনেড' is Selina Hossain's.
+   - প্রকৃত নাম: শেখ আজিজুর রহমান।
+   - গুলিয়ে ফেলবেন না: ‘জননী’ শওকত ওসমানের উপন্যাস; ‘হাঙর নদী গ্রেনেড’ সেলিনা হোসেনের।
 
    </blockquote>
    </details>
@@ -10665,25 +10665,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Selina Hossain.** 'নীল ময়ূরের যৌবন' is Selina Hossain's historical novel set in the age of the 'চর্যাপদ'.
+   **সঠিক উত্তর: (ঘ) সেলিনা হোসেন।** ‘নীল ময়ূরের যৌবন’ সেলিনা হোসেনের ঐতিহাসিক উপন্যাস, যার পটভূমি ‘চর্যাপদ’-এর কাল।
 
-   A *historical novel* is a story placed in a real past age. In 'নীল ময়ূরের যৌবন', characters like Kahnapa and the Domni women struggle against a king for the right to live freely and speak their own language. Critics read it as an allegory (hidden comparison) of the 1952 Language Movement, set a thousand years earlier.
+   *ঐতিহাসিক উপন্যাস* হলো বাস্তব অতীত কালের পটভূমিতে স্থাপিত কাহিনি। ‘নীল ময়ূরের যৌবন’-এ কাহ্নপা এবং ডোমনি নারীদের মতো চরিত্ররা স্বাধীনভাবে বাঁচা ও নিজের ভাষায় কথা বলার অধিকারের জন্য এক রাজার বিরুদ্ধে লড়াই করে। সমালোচকেরা একে পড়েন ১৯৫২-র ভাষা আন্দোলনের রূপক (গূঢ় তুলনা) হিসেবে, যা স্থাপিত হয়েছে হাজার বছর আগের পটভূমিতে।
 
-   **Why the other options are wrong**
-   - (ক) Sufia Kamal is a poet ('সাঁঝের মায়া', 'মায়া কাজল'), not the author of this novel.
-   - (খ) Razia Begum is not the author.
-   - (গ) Rabeya Khatun wrote 'মধুমতী', 'ফেরারী সূর্য', 'মেঘের পরে মেঘ', but not this novel.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) সুফিয়া কামাল কবি (‘সাঁঝের মায়া’, ‘মায়া কাজল’), এই উপন্যাসের লেখক নন।
+   - (খ) রাজিয়া বেগম এর লেখক নন।
+   - (গ) রাবেয়া খাতুন লিখেছেন ‘মধুমতী’, ‘ফেরারী সূর্য’, ‘মেঘের পরে মেঘ’, তবে এই উপন্যাস নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Selina Hossain's novel | Subject |
+   | সেলিনা হোসেনের উপন্যাস | বিষয় |
    |---|---|
-   | 'হাঙর নদী গ্রেনেড' | Liberation War (filmed 1997) |
-   | 'নীল ময়ূরের যৌবন' | Charyapada age |
-   | 'পোকামাকড়ের ঘরবসতি' | fishermen's life |
-   | 'গায়ত্রী সন্ধ্যা' (3 parts) | Bengal 1947–1975 |
-   | 'যাপিত জীবন' | Language Movement and Partition |
-   | 'কাঁটাতারে প্রজাপতি' | Nachol rebellion (Ila Mitra) |
+   | ‘হাঙর নদী গ্রেনেড’ | মুক্তিযুদ্ধ (১৯৯৭ সালে চলচ্চিত্র) |
+   | ‘নীল ময়ূরের যৌবন’ | চর্যাপদের কাল |
+   | ‘পোকামাকড়ের ঘরবসতি’ | জেলেজীবন |
+   | ‘গায়ত্রী সন্ধ্যা’ (৩ খণ্ড) | বাংলা ১৯৪৭–১৯৭৫ |
+   | ‘যাপিত জীবন’ | ভাষা আন্দোলন ও দেশভাগ |
+   | ‘কাঁটাতারে প্রজাপতি’ | নাচোল বিদ্রোহ (ইলা মিত্র) |
 
    </blockquote>
    </details>
@@ -10700,18 +10700,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Shamsuddin Abul Kalam.** 'কাশবনের কন্যা' is a novel by Shamsuddin Abul Kalam, first published in the 1950s (Goodreads lists 1954).
+   **সঠিক উত্তর: (গ) শামসুদ্দীন আবুল কালাম।** ‘কাশবনের কন্যা’ শামসুদ্দীন আবুল কালামের উপন্যাস, প্রথম প্রকাশিত পঞ্চাশের দশকে (গুডরিডসে সাল দেওয়া ১৯৫৪)।
 
-   Shamsuddin Abul Kalam (1926–1997) was born in Kamdebpur, Nalchity, Barisal, and later lived in Italy. 'কাশবনের কন্যা' ("Daughter of the Kash Grove") paints the village life of southern Bengal — rivers, kash grass, folk singers and the love and hardship of ordinary people. It is counted among his best novels.
+   শামসুদ্দীন আবুল কালামের (১৯২৬–১৯৯৭) জন্ম বরিশালের নলছিটির কামদেবপুরে, পরে তিনি ইতালিতে বসবাস করেন। ‘কাশবনের কন্যা’-য় ফুটে উঠেছে দক্ষিণবঙ্গের গ্রামীণ জীবন — নদী, কাশবন, লোকশিল্পী, আর সাধারণ মানুষের ভালোবাসা ও কষ্ট। এটি তাঁর শ্রেষ্ঠ উপন্যাসগুলোর একটি হিসেবে গণ্য।
 
-   **Why the other options are wrong**
-   - (ক) Syed Waliullah wrote 'লালসালু', 'চাঁদের অমাবস্যা', 'কাঁদো নদী কাঁদো'.
-   - (খ) Abu Zafar Shamsuddin wrote 'পদ্মা মেঘনা যমুনা', 'ভাওয়াল গড়ের উপাখ্যান'.
-   - (ঘ) Jasimuddin is a poet; his only novel is 'বোবা কাহিনী'.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (ক) সৈয়দ ওয়ালীউল্লাহ লিখেছেন ‘লালসালু’, ‘চাঁদের অমাবস্যা’, ‘কাঁদো নদী কাঁদো’।
+   - (খ) আবু জাফর শামসুদ্দীন লিখেছেন ‘পদ্মা মেঘনা যমুনা’, ‘ভাওয়াল গড়ের উপাখ্যান’।
+   - (ঘ) জসীমউদ্‌দীন কবি; তাঁর একমাত্র উপন্যাস ‘বোবা কাহিনী’।
 
-   **Remember for the exam**
-   - Shamsuddin Abul Kalam's other works: 'আলমনগরের উপকথা' (novel), 'পথ জানা নাই' (short stories).
-   - Do not confuse him with the journalist Abul Kalam Shamsuddin, editor of 'দৈনিক আজাদ'.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - শামসুদ্দীন আবুল কালামের অন্যান্য রচনা: ‘আলমনগরের উপকথা’ (উপন্যাস), ‘পথ জানা নাই’ (ছোটগল্প)।
+   - ‘দৈনিক আজাদ’-এর সম্পাদক সাংবাদিক আবুল কালাম শামসুদ্দীনের সঙ্গে তাঁকে গুলিয়ে ফেলবেন না।
 
    </blockquote>
    </details>
@@ -10728,24 +10728,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 10 February 1926.** Rabindranath Tagore gave his first lecture at Dhaka University on 10 February 1926, at Curzon Hall, on *The Meaning of Art*.
+   **সঠিক উত্তর: (ক) ১০ ফেব্রুয়ারি ১৯২৬।** রবীন্দ্রনাথ ঠাকুর ঢাকা বিশ্ববিদ্যালয়ে তাঁর প্রথম বক্তৃতা দেন ১৯২৬ সালের ১০ ফেব্রুয়ারি, কার্জন হলে, বিষয় ছিল *The Meaning of Art*।
 
-   Rabindranath came to Dhaka on 7 February 1926 on a nine-day visit, his second trip to the city. On 10 February he spoke at Curzon Hall on art; on the same day he also attended a reception at the university's Muslim Hall. He fell ill on 11–12 February. On 13 February he gave a second lecture at Curzon Hall, usually named *The Rule of the Giant*. He left Dhaka for Mymensingh on 15 February.
+   রবীন্দ্রনাথ ঢাকায় আসেন ১৯২৬ সালের ৭ ফেব্রুয়ারি, নয় দিনের সফরে; এটি ছিল এই শহরে তাঁর দ্বিতীয়বার আসা। ১০ ফেব্রুয়ারি তিনি কার্জন হলে শিল্প নিয়ে বক্তৃতা দেন; একই দিনে বিশ্ববিদ্যালয়ের মুসলিম হলে সংবর্ধনা অনুষ্ঠানেও যোগ দেন। ১১–১২ ফেব্রুয়ারি তিনি অসুস্থ হয়ে পড়েন। ১৩ ফেব্রুয়ারি কার্জন হলে দ্বিতীয় বক্তৃতা দেন, যার নাম সাধারণত বলা হয় *The Rule of the Giant*। ১৫ ফেব্রুয়ারি তিনি ঢাকা ছেড়ে ময়মনসিংহের উদ্দেশে রওনা হন।
 
-   **Why the other options are wrong**
-   - (খ) 10 April 1928, (গ) 10 May 1930 and (ঘ) 10 August 1932 are not dates of any Tagore lecture at Dhaka University; his Dhaka University visit was in 1926.
+   **বাকি অপশনগুলো কেন ভুল**
+   - (খ) ১০ এপ্রিল ১৯২৮, (গ) ১০ মে ১৯৩০ ও (ঘ) ১০ আগস্ট ১৯৩২ — ঢাকা বিশ্ববিদ্যালয়ে রবীন্দ্রনাথের কোনো বক্তৃতার তারিখ নয়; তাঁর ঢাকা বিশ্ববিদ্যালয় সফর ছিল ১৯২৬ সালে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Visits to Dhaka | 1898 and 1926 |
-   | Arrived (1926) | 7 February |
-   | First DU lecture | 10 Feb 1926, *The Meaning of Art*, Curzon Hall |
-   | Second DU lecture | 13 Feb 1926, *The Rule of the Giant* |
-   | Left Dhaka | 15 February, for Mymensingh |
+   | ঢাকায় আগমন | ১৮৯৮ ও ১৯২৬ |
+   | আগমন (১৯২৬) | ৭ ফেব্রুয়ারি |
+   | ঢাবিতে প্রথম বক্তৃতা | ১০ ফেব্রুয়ারি ১৯২৬, *The Meaning of Art*, কার্জন হল |
+   | ঢাবিতে দ্বিতীয় বক্তৃতা | ১৩ ফেব্রুয়ারি ১৯২৬, *The Rule of the Giant* |
+   | ঢাকা ত্যাগ | ১৫ ফেব্রুয়ারি, ময়মনসিংহের উদ্দেশে |
 
-   - Dhaka University started classes on 1 July 1921.
+   - ঢাকা বিশ্ববিদ্যালয়ে ক্লাস শুরু হয় ১৯২১ সালের ১ জুলাই।
 
    </blockquote>
    </details>
@@ -10762,29 +10762,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) বীরবল.** Pramatha Chaudhuri (1868–1946) wrote many of his witty essays under the pen name 'বীরবল'.
+   **সঠিক উত্তর: (গ) বীরবল।** প্রমথ চৌধুরী (১৮৬৮–১৯৪৬) তাঁর রসিকতাপূর্ণ প্রবন্ধগুলোর অনেকগুলোই লিখেছেন ‘বীরবল’ ছদ্মনামে।
 
-   A *pen name* (ছদ্মনাম) is a made-up name that a writer uses in place of the real name. Pramatha Chaudhuri edited the famous magazine 'সবুজপত্র' (1914). Through it he made the spoken style of Bangla (*চলিত ভাষা*) normal in serious writing. His essays signed 'বীরবল' were collected in 'বীরবলের হালখাতা'.
+   *ছদ্মনাম* হলো প্রকৃত নামের বদলে লেখকের ব্যবহার করা কাল্পনিক নাম। প্রমথ চৌধুরী সম্পাদনা করতেন বিখ্যাত পত্রিকা ‘সবুজপত্র’ (১৯১৪)। এর মাধ্যমেই তিনি গুরুগম্ভীর লেখায় বাংলার কথ্য রীতিকে (*চলিত ভাষা*) স্বাভাবিক করে তোলেন। ‘বীরবল’ নামে লেখা তাঁর প্রবন্ধগুলো সংকলিত হয় ‘বীরবলের হালখাতা’-য়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **হুতোম পেঁচা** — pen name of Kaliprasanna Singha, author of 'হুতোম প্যাঁচার নকশা'.
-   - **অবধূত** — pen name of the writer of 'মরুতীর্থ হিংলাজ', not Pramatha Chaudhuri.
-   - **টেকচাঁদ ঠাকুর** — pen name of Pyarichand Mitra, author of 'আলালের ঘরের দুলাল'.
+   - **হুতোম পেঁচা** — কালীপ্রসন্ন সিংহের ছদ্মনাম, ‘হুতোম প্যাঁচার নকশা’-র রচয়িতা।
+   - **অবধূত** — ‘মরুতীর্থ হিংলাজ’-এর লেখকের ছদ্মনাম, প্রমথ চৌধুরীর নয়।
+   - **টেকচাঁদ ঠাকুর** — প্যারীচাঁদ মিত্রের ছদ্মনাম, ‘আলালের ঘরের দুলাল’-এর রচয়িতা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Pen name | Real name |
+   | ছদ্মনাম | প্রকৃত নাম |
    |---|---|
-   | বীরবল | Pramatha Chaudhuri |
-   | টেকচাঁদ ঠাকুর | Pyarichand Mitra |
-   | হুতোম পেঁচা | Kaliprasanna Singha |
-   | ভানুসিংহ ঠাকুর | Rabindranath Tagore |
-   | কমলাকান্ত | Bankim Chandra Chattopadhyay |
-   | বনফুল | Balai Chand Mukhopadhyay |
-   | পরশুরাম | Rajshekhar Basu |
-   | নীললোহিত | Sunil Gangopadhyay |
-   | যাযাবর | Binoy Mukhopadhyay |
+   | বীরবল | প্রমথ চৌধুরী |
+   | টেকচাঁদ ঠাকুর | প্যারীচাঁদ মিত্র |
+   | হুতোম পেঁচা | কালীপ্রসন্ন সিংহ |
+   | ভানুসিংহ ঠাকুর | রবীন্দ্রনাথ ঠাকুর |
+   | কমলাকান্ত | বঙ্কিমচন্দ্র চট্টোপাধ্যায় |
+   | বনফুল | বলাইচাঁদ মুখোপাধ্যায় |
+   | পরশুরাম | রাজশেখর বসু |
+   | নীললোহিত | সুনীল গঙ্গোপাধ্যায় |
+   | যাযাবর | বিনয় মুখোপাধ্যায় |
 
    </blockquote>
    </details>
@@ -10801,22 +10801,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) বন্দী শিবির থেকে.** It is a book of poems (*কাব্যগ্রন্থ*) by Shamsur Rahman, written during the 1971 Liberation War and published in 1972.
+   **সঠিক উত্তর: (ঘ) বন্দী শিবির থেকে।** এটি শামসুর রাহমানের *কাব্যগ্রন্থ*, রচিত ১৯৭১ সালের মুক্তিযুদ্ধের সময়, প্রকাশিত ১৯৭২ সালে।
 
-   The question asks for a *কাব্যগ্রন্থ*, which means a collection of poems. In 1971 the poet felt that the whole occupied country had become a prison camp, so he named the book 'বন্দী শিবির থেকে' ("From the prison camp"). His two famous freedom poems, 'স্বাধীনতা তুমি' and 'তোমাকে পাওয়ার জন্য, হে স্বাধীনতা', are in this book. That is why Shamsur Rahman is often called the poet of freedom.
+   প্রশ্নে চাওয়া হয়েছে *কাব্যগ্রন্থ*, অর্থাৎ কবিতার সংকলন। ১৯৭১ সালে কবির মনে হয়েছিল, দখলকৃত গোটা দেশটাই যেন এক বন্দী শিবিরে পরিণত হয়েছে, তাই বইয়ের নাম দেন ‘বন্দী শিবির থেকে’। তাঁর বিখ্যাত দুই স্বাধীনতার কবিতা ‘স্বাধীনতা তুমি’ ও ‘তোমাকে পাওয়ার জন্য, হে স্বাধীনতা’ আছে এই গ্রন্থেই। সে কারণেই শামসুর রাহমানকে প্রায়ই বলা হয় স্বাধীনতার কবি।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **নিষিদ্ধ লোবান** — by Syed Shamsul Haq. It is about the war, but it is a *novel*, not a poetry book.
-   - **নেকড়ে অরণ্য** — by Shawkat Osman. Also about the war, but also a *novel*.
-   - **রাত্রিশেষ** — Ahsan Habib's first poetry book, published in 1947, long before 1971.
+   - **নিষিদ্ধ লোবান** — সৈয়দ শামসুল হকের রচনা। এটি যুদ্ধ নিয়ে লেখা, তবে *উপন্যাস*, কাব্যগ্রন্থ নয়।
+   - **নেকড়ে অরণ্য** — শওকত ওসমানের রচনা। এটিও যুদ্ধ নিয়ে, তবে এটিও *উপন্যাস*।
+   - **রাত্রিশেষ** — আহসান হাবীবের প্রথম কাব্যগ্রন্থ, প্রকাশিত ১৯৪৭ সালে, ১৯৭১-এর বহু আগে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Liberation War novels: 'নিষিদ্ধ লোবান' (Syed Shamsul Haq), 'নেকড়ে অরণ্য' and 'জাহান্নাম হইতে বিদায়' (Shawkat Osman), 'রাইফেল রোটি আওরাত' (Anwar Pasha), 'হাঙর নদী গ্রেনেড' (Selina Hossain), 'জোছনা ও জননীর গল্প' (Humayun Ahmed).
-   - Liberation War poems: 'স্বাধীনতা তুমি' and 'তোমাকে পাওয়ার জন্য, হে স্বাধীনতা' (Shamsur Rahman).
-   - 'একাত্তরের দিনগুলি' by Jahanara Imam is a diary, not a novel.
-   - Trap: a question that says *কাব্যগ্রন্থ* wants poetry; *উপন্যাস* wants a novel.
+   - মুক্তিযুদ্ধভিত্তিক উপন্যাস: ‘নিষিদ্ধ লোবান’ (সৈয়দ শামসুল হক), ‘নেকড়ে অরণ্য’ ও ‘জাহান্নাম হইতে বিদায়’ (শওকত ওসমান), ‘রাইফেল রোটি আওরাত’ (আনোয়ার পাশা), ‘হাঙর নদী গ্রেনেড’ (সেলিনা হোসেন), ‘জোছনা ও জননীর গল্প’ (হুমায়ূন আহমেদ)।
+   - মুক্তিযুদ্ধভিত্তিক কবিতা: ‘স্বাধীনতা তুমি’ ও ‘তোমাকে পাওয়ার জন্য, হে স্বাধীনতা’ (শামসুর রাহমান)।
+   - জাহানারা ইমামের ‘একাত্তরের দিনগুলি’ দিনলিপি, উপন্যাস নয়।
+   - ফাঁদ: প্রশ্নে *কাব্যগ্রন্থ* বললে চাওয়া হচ্ছে কবিতা; *উপন্যাস* বললে চাওয়া হচ্ছে উপন্যাস।
 
    </blockquote>
    </details>
@@ -10833,24 +10833,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) কাজী নজরুল ইসলাম.** Bangladesh's war song (*রণসংগীত*) is Nazrul's song 'চল্‌ চল্‌ চল্‌, ঊর্ধ্বগগনে বাজে মাদল'.
+   **সঠিক উত্তর: (ঘ) কাজী নজরুল ইসলাম।** বাংলাদেশের *রণসংগীত* হলো নজরুলের গান ‘চল্‌ চল্‌ চল্‌, ঊর্ধ্বগগনে বাজে মাদল’।
 
-   A *রণসংগীত* is a marching or war song that a country uses at military and state ceremonies. In 1972 the government of Bangladesh chose Nazrul's 'চল্‌ চল্‌ চল্‌' as the national war song. The song first appeared in his poetry book 'সন্ধ্যা'. Only the opening part of the song (its first 21 lines) is used officially. Nazrul is also the national poet (*জাতীয় কবি*) of Bangladesh.
+   *রণসংগীত* হলো কুচকাওয়াজ বা যুদ্ধের গান, যা কোনো দেশ সামরিক ও রাষ্ট্রীয় অনুষ্ঠানে ব্যবহার করে। ১৯৭২ সালে বাংলাদেশ সরকার নজরুলের ‘চল্‌ চল্‌ চল্‌’-কে জাতীয় রণসংগীত হিসেবে নির্বাচন করে। গানটি প্রথম প্রকাশিত হয় তাঁর কাব্যগ্রন্থ ‘সন্ধ্যা’-য়। রাষ্ট্রীয়ভাবে ব্যবহৃত হয় গানটির কেবল সূচনা অংশ (প্রথম ২১ চরণ)। নজরুল বাংলাদেশের *জাতীয় কবি*ও।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **ফররুখ আহমদ** — known as the poet of Muslim renaissance; famous book 'সাত সাগরের মাঝি'.
-   - **মহাদেব সাহা** — a modern poet; he did not write the war song.
-   - **আল মাহমুদ** — famous for 'সোনালী কাবিন'; not the war song.
+   - **ফররুখ আহমদ** — পরিচিত মুসলিম রেনেসাঁর কবি হিসেবে; বিখ্যাত গ্রন্থ ‘সাত সাগরের মাঝি’।
+   - **মহাদেব সাহা** — আধুনিক কবি; রণসংগীতের রচয়িতা নন।
+   - **আল মাহমুদ** — বিখ্যাত ‘সোনালী কাবিন’-এর জন্য; রণসংগীতের রচয়িতা নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Item | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | National anthem | 'আমার সোনার বাংলা' — Rabindranath Tagore (first 10 lines are sung) |
-   | War song (রণসংগীত) | 'চল্‌ চল্‌ চল্‌' — Kazi Nazrul Islam (first 21 lines) |
-   | National poet | Kazi Nazrul Islam |
-   | Nazrul's title | বিদ্রোহী কবি (the rebel poet) |
+   | জাতীয় সংগীত | ‘আমার সোনার বাংলা’ — রবীন্দ্রনাথ ঠাকুর (প্রথম ১০ চরণ গাওয়া হয়) |
+   | রণসংগীত | ‘চল্‌ চল্‌ চল্‌’ — কাজী নজরুল ইসলাম (প্রথম ২১ চরণ) |
+   | জাতীয় কবি | কাজী নজরুল ইসলাম |
+   | নজরুলের উপাধি | বিদ্রোহী কবি |
 
    </blockquote>
    </details>
@@ -10867,21 +10867,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) মাইকেল মধুসূদন দত্ত.** His 'মেঘনাদবধ কাব্য' (1861) is the first successful epic (*সার্থক মহাকাব্য*) in Bangla literature.
+   **সঠিক উত্তর: (খ) মাইকেল মধুসূদন দত্ত।** তাঁর ‘মেঘনাদবধ কাব্য’ (১৮৬১) বাংলা সাহিত্যের প্রথম *সার্থক মহাকাব্য*।
 
-   An *epic* (*মহাকাব্য*) is a very long story-poem about great heroes, wars and gods. Madhusudan took his story from the Ramayana, but he made Ravana's son Meghnad the tragic hero. He wrote it in *অমিত্রাক্ষর ছন্দ* (blank verse), a rhythm without end-rhymes that he himself brought into Bangla. The epic has 9 cantos (*সর্গ*).
+   *মহাকাব্য* হলো মহান বীর, যুদ্ধ ও দেবতাদের নিয়ে লেখা অত্যন্ত দীর্ঘ আখ্যানকাব্য। মধুসূদন কাহিনি নিয়েছেন রামায়ণ থেকে, কিন্তু রাবণপুত্র মেঘনাদকেই করেছেন ট্র্যাজিক নায়ক। তিনি এটি লিখেছেন *অমিত্রাক্ষর ছন্দে*, যেখানে চরণের শেষে মিল থাকে না — এই ছন্দ তিনিই বাংলায় এনেছেন। মহাকাব্যটিতে আছে ৯টি *সর্গ*।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **নবীনচন্দ্র সেন** — wrote the long poem 'পলাশীর যুদ্ধ' and the trilogy 'রৈবতক', 'কুরুক্ষেত্র', 'প্রভাস', but not the first successful epic.
-   - **মীর মশাররফ হোসেন** — wrote 'বিষাদ-সিন্ধু', a prose work about Karbala, not a verse epic.
-   - **কায়কোবাদ** — wrote the epic 'মহাশ্মশান'; he is the first Muslim epic poet, but his work came later.
+   - **নবীনচন্দ্র সেন** — লিখেছেন দীর্ঘ কাব্য ‘পলাশীর যুদ্ধ’ এবং ত্রয়ী ‘রৈবতক’, ‘কুরুক্ষেত্র’, ‘প্রভাস’, তবে প্রথম সার্থক মহাকাব্য তাঁর নয়।
+   - **মীর মশাররফ হোসেন** — লিখেছেন ‘বিষাদ-সিন্ধু’, যা কারবালা নিয়ে লেখা গদ্যরচনা, পদ্যে লেখা মহাকাব্য নয়।
+   - **কায়কোবাদ** — লিখেছেন মহাকাব্য ‘মহাশ্মশান’; তিনি প্রথম মুসলমান মহাকবি, তবে তাঁর রচনা এসেছে পরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Madhusudan firsts: first successful epic, first blank verse (*অমিত্রাক্ষর ছন্দ*), first sonnet (*চতুর্দশপদী কবিতা*), first successful play 'শর্মিষ্ঠা', first tragedy 'কৃষ্ণকুমারী'.
-   - Other works: 'তিলোত্তমাসম্ভব কাব্য' (first blank-verse poem), 'বীরাঙ্গনা কাব্য' (letter-poems).
-   - Kaykobad = 'মহাশ্মশান'; Mir Mosharraf Hossain = 'বিষাদ-সিন্ধু'.
+   - মধুসূদনের ‘প্রথম’গুলো: প্রথম সার্থক মহাকাব্য, প্রথম অমিত্রাক্ষর ছন্দ, প্রথম সনেট (*চতুর্দশপদী কবিতা*), প্রথম সার্থক নাটক ‘শর্মিষ্ঠা’, প্রথম ট্র্যাজেডি ‘কৃষ্ণকুমারী’।
+   - অন্যান্য রচনা: ‘তিলোত্তমাসম্ভব কাব্য’ (অমিত্রাক্ষর ছন্দে লেখা প্রথম কাব্য), ‘বীরাঙ্গনা কাব্য’ (পত্রকাব্য)।
+   - কায়কোবাদ = ‘মহাশ্মশান’; মীর মশাররফ হোসেন = ‘বিষাদ-সিন্ধু’।
 
    </blockquote>
    </details>
