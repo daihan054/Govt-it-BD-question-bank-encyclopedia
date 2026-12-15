@@ -373,17 +373,17 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Songs.** Atulprasad Sen (1871–1934) is famous as a songwriter, composer and singer of Bengali songs.
+   **সঠিক উত্তর: (গ) গান।** অতুলপ্রসাদ সেন (১৮৭১–১৯৩৪) বিখ্যাত বাংলা গানের রচয়িতা, সুরকার ও গায়ক হিসেবে।
 
-   Atulprasad was a lawyer by profession, but people remember him for his music. He wrote about 200 songs, collected in the book *Geetigunja*. He brought the thumri style into Bengali music and was one of the first to write Bengali ghazals. His songs are known simply as "Atulprasadi songs". His best-known patriotic song is "Modero gorob, modero asha" (Our pride, our hope), written in praise of the Bangla language.
+   অতুলপ্রসাদ পেশায় ছিলেন আইনজীবী, কিন্তু মানুষ তাঁকে মনে রেখেছে তাঁর গানের জন্য। তিনি প্রায় ২০০টি গান লিখেছেন, যেগুলো সংকলিত হয়েছে *গীতিগুঞ্জ* গ্রন্থে। তিনি বাংলা গানে ঠুমরি রীতি নিয়ে আসেন এবং বাংলা গজল রচনাকারী প্রথম কয়েকজনের একজন। তাঁর গান পরিচিত সহজভাবে ‘অতুলপ্রসাদী গান’ নামে। তাঁর সবচেয়ে পরিচিত দেশাত্মবোধক গান ‘মোদের গরব, মোদের আশা’, যা লেখা হয়েছে বাংলা ভাষার প্রশস্তিতে।
 
-   **Why the other options are wrong:**
-   - (ক) Poems, (খ) Essays, (ঘ) Plays — he wrote verses, but almost all of them were set to music; he is not known as a poet, essayist or playwright.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) কবিতা, (খ) প্রবন্ধ, (ঘ) নাটক — তিনি পদ্য লিখেছেন ঠিকই, তবে প্রায় সবগুলোতেই সুর দেওয়া হয়েছে; কবি, প্রাবন্ধিক বা নাট্যকার হিসেবে তিনি পরিচিত নন।
 
-   **Remember for the exam:**
-   - The five great lyricists of modern Bengali song: Rabindranath Tagore, Kazi Nazrul Islam, Dwijendralal Roy, Rajanikanta Sen and Atulprasad Sen.
-   - Born in Dhaka (1871); family home in Faridpur; lived and died in Lucknow (1934).
-   - Famous song: "Modero gorob, modero asha, a mori Bangla bhasha".
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - আধুনিক বাংলা গানের পঞ্চকবি: রবীন্দ্রনাথ ঠাকুর, কাজী নজরুল ইসলাম, দ্বিজেন্দ্রলাল রায়, রজনীকান্ত সেন ও অতুলপ্রসাদ সেন।
+   - জন্ম ঢাকায় (১৮৭১); পৈতৃক বাড়ি ফরিদপুরে; জীবনযাপন ও মৃত্যু লক্ষ্ণৌতে (১৯৩৪)।
+   - বিখ্যাত গান: ‘মোদের গরব, মোদের আশা, আ মরি বাংলা ভাষা’।
 
    </blockquote>
    </details>
@@ -400,19 +400,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) Bharatchandra Ray Gunakar.** The line "Amar santan jeno thake dudhe bhate" (May my child live on milk and rice) comes from his long poem *Annadamangal* (1752).
+   **সঠিক উত্তর: (ক) ভারতচন্দ্র রায়গুণাকর।** ‘আমার সন্তান যেন থাকে দুধে ভাতে’ পঙ্‌ক্তিটি এসেছে তাঁর দীর্ঘ কাব্য *অন্নদামঙ্গল* (১৭৫২) থেকে।
 
-   In the poem, the boatman **Ishwari Patni** ferries the goddess Annada (Annapurna) across a river. When the goddess offers a boon, Ishwari asks only that her children never go hungry. The line shows the simple wish of an ordinary Bengali parent, and it is one of the most quoted lines in old Bengali literature. Bharatchandra was the court poet of **Maharaja Krishnachandra** of Nadia, who gave him the title **"Gunakar"** (a store of virtues).
+   কাব্যে পাটনি **ঈশ্বরী পাটনী** দেবী অন্নদাকে (অন্নপূর্ণা) নদী পার করে দেয়। দেবী যখন বর দিতে চান, ঈশ্বরী কেবল এটুকুই চায় যে, তার সন্তানেরা যেন কখনো অভুক্ত না থাকে। পঙ্‌ক্তিটিতে ফুটে উঠেছে সাধারণ এক বাঙালি অভিভাবকের সরল আকাঙ্ক্ষা, আর প্রাচীন বাংলা সাহিত্যের সবচেয়ে বেশি উদ্ধৃত পঙ্‌ক্তিগুলোর এটি একটি। ভারতচন্দ্র ছিলেন নদীয়ার **মহারাজা কৃষ্ণচন্দ্রের** সভাকবি, যিনি তাঁকে **‘গুণাকর’** (গুণের আকর) উপাধি দেন।
 
-   **Why the other options are wrong:**
-   - (খ) Ishwarchandra Vidyasagar — a 19th-century prose writer and social reformer, not the author.
-   - (গ) Haripada Das — not linked to this line.
-   - (ঘ) Kalidasa — a classical Sanskrit poet (*Meghaduta*, *Abhijnanashakuntalam*).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ঈশ্বরচন্দ্র বিদ্যাসাগর — ঊনবিংশ শতকের গদ্যলেখক ও সমাজসংস্কারক, এই পঙ্‌ক্তির রচয়িতা নন।
+   - (গ) হরিপদ দাস — এই পঙ্‌ক্তির সঙ্গে সম্পর্কহীন।
+   - (ঘ) কালিদাস — ধ্রুপদী সংস্কৃত কবি (*মেঘদূত*, *অভিজ্ঞানশকুন্তলম্*)।
 
-   **Remember for the exam:**
-   - *Annadamangal* is a **Mangalkavya** (a medieval narrative poem praising a deity).
-   - Bharatchandra is called the last great poet of the Middle Age of Bengali literature.
-   - His other well-known line: "Nagar puriley debaloy ki eray?" (When a town burns, can the temple escape?).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - *অন্নদামঙ্গল* একটি **মঙ্গলকাব্য** (দেবদেবীর মাহাত্ম্যকীর্তনমূলক মধ্যযুগীয় আখ্যানকাব্য)।
+   - ভারতচন্দ্রকে বলা হয় বাংলা সাহিত্যের মধ্যযুগের শেষ শ্রেষ্ঠ কবি।
+   - তাঁর আরেকটি সুপরিচিত পঙ্‌ক্তি: ‘নগর পুড়িলে দেবালয় কি এড়ায়?’
 
    </blockquote>
    </details>
@@ -429,25 +429,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Bir Sreshtho.** Bir Sreshtho (bravest of the brave) is the highest gallantry award of Bangladesh for the 1971 Liberation War.
+   **সঠিক উত্তর: (খ) বীরশ্রেষ্ঠ।** বীরশ্রেষ্ঠ (বীরদের মধ্যে শ্রেষ্ঠ) ১৯৭১ সালের মুক্তিযুদ্ধের জন্য বাংলাদেশের সর্বোচ্চ বীরত্বসূচক খেতাব।
 
-   A gallantry award is a medal for extreme bravery in battle. Bangladesh has four of them. Bir Sreshtho was given to **seven** fighters, and all seven were killed in action, so every Bir Sreshtho award is posthumous (given after death).
+   বীরত্বসূচক খেতাব হলো যুদ্ধে অসামান্য সাহসিকতার জন্য দেওয়া পদক। বাংলাদেশে এমন খেতাব চারটি। বীরশ্রেষ্ঠ দেওয়া হয়েছে **সাতজনকে**, আর সাতজনই যুদ্ধে শহীদ হয়েছেন, তাই প্রতিটি বীরশ্রেষ্ঠ খেতাবই মরণোত্তর।
 
-   **Why the other options are wrong:**
-   - (ক) Bir Uttom — the second-highest award.
-   - (ঘ) Bir Bikrom — the third-highest award.
-   - (গ) Bir Protik — the fourth (lowest) gallantry award.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) বীর উত্তম — দ্বিতীয় সর্বোচ্চ খেতাব।
+   - (ঘ) বীর বিক্রম — তৃতীয় সর্বোচ্চ খেতাব।
+   - (গ) বীর প্রতীক — চতুর্থ (সর্বনিম্ন) বীরত্বসূচক খেতাব।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rank | Award |
+   | ক্রম | খেতাব |
    |---|---|
-   | 1st | Bir Sreshtho (7 recipients) |
-   | 2nd | Bir Uttom |
-   | 3rd | Bir Bikrom |
-   | 4th | Bir Protik |
+   | ১ম | বীরশ্রেষ্ঠ (৭ জন) |
+   | ২য় | বীর উত্তম |
+   | ৩য় | বীর বিক্রম |
+   | ৪র্থ | বীর প্রতীক |
 
-   The seven Bir Sreshtho: Captain Mohiuddin Jahangir, Sepoy Hamidur Rahman, Sepoy Mostafa Kamal, ERA Mohammad Ruhul Amin, Flight Lieutenant Matiur Rahman, Lance Nayek Munshi Abdur Rouf and Lance Nayek Nur Mohammad Sheikh.
+   সাতজন বীরশ্রেষ্ঠ: ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর, সিপাহি হামিদুর রহমান, সিপাহি মোস্তফা কামাল, ইআরএ মোহাম্মদ রুহুল আমিন, ফ্লাইট লেফটেন্যান্ট মতিউর রহমান, ল্যান্স নায়েক মুন্সী আবদুর রউফ ও ল্যান্স নায়েক নূর মোহাম্মদ শেখ।
 
    </blockquote>
    </details>
@@ -464,19 +464,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Sierra Leone.** In December 2002 news reports said that Sierra Leone's President Ahmad Tejan Kabbah declared Bangla an **honorary** official language, to thank Bangladeshi peacekeepers.
+   **সঠিক উত্তর: (ঘ) সিয়েরা লিওন।** ২০০২ সালের ডিসেম্বরে সংবাদে বলা হয়, বাংলাদেশি শান্তিরক্ষীদের প্রতি কৃতজ্ঞতা জানাতে সিয়েরা লিওনের প্রেসিডেন্ট আহমদ তেজান কাব্বা বাংলাকে **সম্মানসূচক** দাপ্তরিক ভাষা ঘোষণা করেন।
 
-   Sierra Leone, in West Africa, had a civil war in the 1990s. Bangladesh sent a large force to the UN peacekeeping mission there (UNAMSIL). Bangladeshi soldiers helped restore peace and also built roads and other facilities. While opening a road built by them, President Kabbah praised them and announced honour for their language. This is the fact that Bangladeshi exam guides use.
+   পশ্চিম আফ্রিকার দেশ সিয়েরা লিওনে নব্বইয়ের দশকে গৃহযুদ্ধ হয়েছিল। সেখানে জাতিসংঘের শান্তিরক্ষা মিশনে (UNAMSIL) বাংলাদেশ বিশাল এক বাহিনী পাঠায়। বাংলাদেশি সেনারা শান্তি ফেরাতে সহায়তা করেন এবং সড়কসহ নানা অবকাঠামোও নির্মাণ করেন। তাঁদের নির্মিত একটি সড়ক উদ্বোধনের সময় প্রেসিডেন্ট কাব্বা তাঁদের প্রশংসা করেন এবং তাঁদের ভাষার প্রতি সম্মান ঘোষণা করেন। বাংলাদেশের পরীক্ষার গাইডে এই তথ্যটিই ব্যবহৃত হয়।
 
-   One point to know: later fact-checks found no law or official record that made Bangla an official language; Sierra Leone's only official language is English. So "honorary" means a symbolic gesture, not legal status.
+   জেনে রাখা দরকার একটি বিষয়: পরবর্তী সত্যতা যাচাইয়ে এমন কোনো আইন বা দাপ্তরিক নথি পাওয়া যায়নি, যা বাংলাকে দাপ্তরিক ভাষা করেছে; সিয়েরা লিওনের একমাত্র দাপ্তরিক ভাষা ইংরেজি। তাই ‘সম্মানসূচক’ বলতে বোঝায় প্রতীকী স্বীকৃতি, আইনি মর্যাদা নয়।
 
-   **Why the other options are wrong:**
-   - (ক) Mali, (খ) Liberia, (গ) Ivory Coast — none of them gave Bangla any such recognition.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) মালি, (খ) লাইবেরিয়া, (গ) আইভরি কোস্ট — এদের কেউই বাংলাকে এমন কোনো স্বীকৃতি দেয়নি।
 
-   **Remember for the exam:**
-   - Year: 2002; President: Ahmad Tejan Kabbah.
-   - Reason: role of Bangladeshi peacekeepers in UNAMSIL.
-   - 21 February is International Mother Language Day (UNESCO, 17 November 1999).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সাল: ২০০২; প্রেসিডেন্ট: আহমদ তেজান কাব্বা।
+   - কারণ: UNAMSIL-এ বাংলাদেশি শান্তিরক্ষীদের ভূমিকা।
+   - ২১ ফেব্রুয়ারি আন্তর্জাতিক মাতৃভাষা দিবস (ইউনেস্কো, ১৭ নভেম্বর ১৯৯৯)।
 
    </blockquote>
    </details>
@@ -493,22 +493,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Kazi Nazrul Islam.** The national marching song (rana sangeet) of Bangladesh is "Chol Chol Chol", written and set to music by Kazi Nazrul Islam.
+   **সঠিক উত্তর: (গ) কাজী নজরুল ইসলাম।** বাংলাদেশের জাতীয় রণসংগীত ‘চল্‌ চল্‌ চল্‌’, যার রচয়িতা ও সুরকার কাজী নজরুল ইসলাম।
 
-   A marching song is a song with a strong, steady beat for soldiers to march to. Nazrul wrote "Chol Chol Chol" in 1928. It first appeared in the magazine *Shikha* and was later included in his book *Sandhya*. The Bangladesh government adopted it as the national marching song on **13 January 1972**, at its first cabinet meeting after independence. Its first lines are played at military ceremonies.
+   রণসংগীত হলো জোরালো, সুনির্দিষ্ট তালের গান, যার সঙ্গে সৈনিকেরা কুচকাওয়াজ করেন। নজরুল ‘চল্‌ চল্‌ চল্‌’ লেখেন ১৯২৮ সালে। এটি প্রথম প্রকাশিত হয় *শিখা* পত্রিকায়, পরে অন্তর্ভুক্ত হয় তাঁর *সন্ধ্যা* গ্রন্থে। বাংলাদেশ সরকার একে জাতীয় রণসংগীত হিসেবে গ্রহণ করে **১৯৭২ সালের ১৩ জানুয়ারি**, স্বাধীনতার পর প্রথম মন্ত্রিসভা বৈঠকে। সামরিক অনুষ্ঠানে এর প্রথম চরণগুলো বাজানো হয়।
 
-   **Why the other options are wrong:**
-   - (খ) Rabindranath Tagore — wrote the national anthem "Amar Sonar Bangla", not the marching song.
-   - (ক) Jasimuddin — the "Polli Kobi" (rural poet), author of *Nakshi Kanthar Math*.
-   - (ঘ) Ahsan Habib — a modern poet, not linked to the national songs.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) রবীন্দ্রনাথ ঠাকুর — লিখেছেন জাতীয় সংগীত ‘আমার সোনার বাংলা’, রণসংগীত নয়।
+   - (ক) জসীমউদ্‌দীন — ‘পল্লীকবি’, *নকশী কাঁথার মাঠ*-এর রচয়িতা।
+   - (ঘ) আহসান হাবীব — আধুনিক কবি, জাতীয় সংগীত-রণসংগীতের সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Item | Detail |
+   | বিষয় | বিবরণ |
    |---|---|
-   | National anthem | "Amar Sonar Bangla" — Tagore; first 10 lines used |
-   | Marching song | "Chol Chol Chol" — Nazrul; 21 lines used, adopted 13 Jan 1972 |
-   | National poet | Kazi Nazrul Islam |
+   | জাতীয় সংগীত | ‘আমার সোনার বাংলা’ — রবীন্দ্রনাথ; প্রথম ১০ চরণ ব্যবহৃত |
+   | রণসংগীত | ‘চল্‌ চল্‌ চল্‌’ — নজরুল; ২১ চরণ ব্যবহৃত, গৃহীত ১৩ জানুয়ারি ১৯৭২ |
+   | জাতীয় কবি | কাজী নজরুল ইসলাম |
 
    </blockquote>
    </details>
@@ -525,19 +525,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Rajbari.** The planned Padma (Ganges) Barrage is to be built at **Pangsha upazila of Rajbari district**.
+   **সঠিক উত্তর: (খ) রাজবাড়ী।** পরিকল্পিত পদ্মা (গঙ্গা) ব্যারাজ নির্মিত হবে **রাজবাড়ী জেলার পাংশা উপজেলায়**।
 
-   A **barrage** is a low dam with many gates across a river. It holds back water in the wet season and releases it in the dry season. Since India's Farakka Barrage started diverting water in the 1970s, the Padma carries far less water in the dry months. This hurts farming, fisheries and the Sundarbans in the south-west. The Padma Barrage is meant to store water and feed it to the rivers of the south-west. A feasibility study (a study that checks if a project is practical) chose the Pangsha site, and the revived project plans a 2.1 km main dam there.
+   **ব্যারাজ** হলো নদীর আড়াআড়ি বহু গেটযুক্ত নিচু বাঁধ। এটি বর্ষায় পানি ধরে রাখে এবং শুষ্ক মৌসুমে ছেড়ে দেয়। সত্তরের দশকে ভারতের ফারাক্কা ব্যারাজ পানি সরিয়ে নেওয়া শুরু করার পর থেকে শুষ্ক মাসগুলোতে পদ্মায় পানি আসে অনেক কম। এতে ক্ষতিগ্রস্ত হয় দক্ষিণ-পশ্চিমাঞ্চলের কৃষি, মৎস্যসম্পদ ও সুন্দরবন। পদ্মা ব্যারাজের উদ্দেশ্য পানি ধরে রেখে তা দক্ষিণ-পশ্চিমাঞ্চলের নদীগুলোতে সরবরাহ করা। সম্ভাব্যতা যাচাই (প্রকল্পটি বাস্তবসম্মত কি না তা পরীক্ষা করার সমীক্ষা) পাংশার স্থানটিকেই নির্বাচন করে, আর পুনরুজ্জীবিত প্রকল্পে সেখানে ২.১ কিলোমিটার দীর্ঘ মূল বাঁধ নির্মাণের পরিকল্পনা আছে।
 
-   **Why the other options are wrong:**
-   - (ক) Kushtia — the Ganges–Kobadak irrigation project is in Kushtia, but not the barrage.
-   - (গ) Faridpur and (ঘ) Pabna — lie along the Padma but are not the chosen site.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) কুষ্টিয়া — গঙ্গা-কপোতাক্ষ সেচ প্রকল্প কুষ্টিয়ায়, তবে ব্যারাজটি নয়।
+   - (গ) ফরিদপুর ও (ঘ) পাবনা — পদ্মার তীরে অবস্থিত, তবে নির্বাচিত স্থান নয়।
 
-   **Remember for the exam:**
-   - Old name: Ganges Barrage Project; now called the Padma Barrage.
-   - Site: Pangsha, Rajbari.
-   - Reason: dry-season water shortage caused by the Farakka Barrage.
-   - Ganges Water Treaty: signed 1996, 30 years.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - পুরোনো নাম: গঙ্গা ব্যারাজ প্রকল্প; এখন বলা হয় পদ্মা ব্যারাজ।
+   - স্থান: পাংশা, রাজবাড়ী।
+   - কারণ: ফারাক্কা ব্যারাজজনিত শুষ্ক মৌসুমের পানিসংকট।
+   - গঙ্গার পানিচুক্তি: স্বাক্ষর ১৯৯৬, মেয়াদ ৩০ বছর।
 
    </blockquote>
    </details>
@@ -554,20 +554,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Maulana Bhashani.** The Kagmari Conference (6–10 February 1957, Kagmari, Tangail) was led and presided over by Maulana Abdul Hamid Khan Bhashani.
+   **সঠিক উত্তর: (ঘ) মাওলানা ভাসানী।** কাগমারী সম্মেলনে (৬–১০ ফেব্রুয়ারি ১৯৫৭, কাগমারী, টাঙ্গাইল) নেতৃত্ব ও সভাপতিত্ব করেন মাওলানা আবদুল হামিদ খান ভাসানী।
 
-   At that time Bhashani was the president of the Awami League. At Kagmari he demanded **autonomy** (self-rule) for East Pakistan and an independent foreign policy. He warned West Pakistan that if East Pakistan kept being exploited, it would one day say "Assalamu Alaikum" (goodbye) to West Pakistan. This is seen as one of the first open hints of separation. Soon after, Bhashani left the Awami League and formed the **National Awami Party (NAP)** in July 1957.
+   তখন ভাসানী ছিলেন আওয়ামী লীগের সভাপতি। কাগমারীতে তিনি পূর্ব পাকিস্তানের জন্য **স্বায়ত্তশাসন** এবং স্বাধীন পররাষ্ট্রনীতির দাবি তোলেন। তিনি পশ্চিম পাকিস্তানকে হুঁশিয়ার করে বলেন, পূর্ব পাকিস্তান এভাবে শোষিত হতে থাকলে একদিন সে পশ্চিম পাকিস্তানকে ‘আসসালামু আলাইকুম’ (বিদায়) জানাবে। একেই দেখা হয় বিচ্ছিন্নতার প্রথম প্রকাশ্য ইঙ্গিতগুলোর একটি হিসেবে। এর অল্প পরেই ভাসানী আওয়ামী লীগ ছেড়ে ১৯৫৭ সালের জুলাইয়ে গঠন করেন **ন্যাশনাল আওয়ামী পার্টি (ন্যাপ)**।
 
-   **Why the other options are wrong:**
-   - (ক) A. K. Fazlul Huq — known for the Lahore Resolution (1940) and the United Front (1954).
-   - (খ) H. S. Suhrawardy — was Prime Minister of Pakistan in 1957 and opposed Bhashani's stand at Kagmari.
-   - (গ) Sheikh Mujibur Rahman — attended as an Awami League leader but did not lead the conference.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) এ. কে. ফজলুল হক — পরিচিত লাহোর প্রস্তাব (১৯৪০) ও যুক্তফ্রন্টের (১৯৫৪) জন্য।
+   - (খ) এইচ. এস. সোহরাওয়ার্দী — ১৯৫৭ সালে পাকিস্তানের প্রধানমন্ত্রী ছিলেন এবং কাগমারীতে ভাসানীর অবস্থানের বিরোধিতা করেন।
+   - (গ) শেখ মুজিবুর রহমান — আওয়ামী লীগ নেতা হিসেবে উপস্থিত ছিলেন, তবে সম্মেলনে নেতৃত্ব দেননি।
 
-   **Remember for the exam:**
-   - Kagmari Conference: February 1957, Tangail.
-   - Bhashani's "Assalamu Alaikum" warning to West Pakistan.
-   - NAP formed: 1957, by Bhashani.
-   - Bhashani is called "Mazlum Jananeta" (leader of the oppressed).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - কাগমারী সম্মেলন: ফেব্রুয়ারি ১৯৫৭, টাঙ্গাইল।
+   - পশ্চিম পাকিস্তানকে ভাসানীর ‘আসসালামু আলাইকুম’ হুঁশিয়ারি।
+   - ন্যাপ গঠন: ১৯৫৭, ভাসানীর নেতৃত্বে।
+   - ভাসানীকে বলা হয় ‘মজলুম জননেতা’।
 
    </blockquote>
    </details>
@@ -584,20 +584,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) 1940.** The historic Lahore Resolution was adopted at the All-India Muslim League session in Lahore on **23 March 1940**.
+   **সঠিক উত্তর: (গ) ১৯৪০।** ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় লাহোরে নিখিল ভারত মুসলিম লীগের অধিবেশনে, **১৯৪০ সালের ২৩ মার্চ**।
 
-   The resolution was moved by **A. K. Fazlul Huq**, then Chief Minister of Bengal. It demanded that the Muslim-majority areas in the north-west and east of British India be grouped into independent **"states"** (plural). Because it used the word "states", many in East Bengal later read it as support for a separate eastern state. The resolution became the basis of the demand for Pakistan.
+   প্রস্তাবটি উত্থাপন করেন তৎকালীন বাংলার মুখ্যমন্ত্রী **এ. কে. ফজলুল হক**। এতে দাবি করা হয়, ব্রিটিশ ভারতের উত্তর-পশ্চিম ও পূর্বাঞ্চলের মুসলিম-অধ্যুষিত এলাকাগুলোকে নিয়ে গঠন করতে হবে স্বাধীন **‘রাষ্ট্রসমূহ’** (বহুবচন)। ‘রাষ্ট্রসমূহ’ শব্দটি ব্যবহৃত হওয়ায় পূর্ববঙ্গের অনেকে পরে একে পড়েছেন আলাদা পূর্বাঞ্চলীয় রাষ্ট্রের সমর্থন হিসেবে। প্রস্তাবটিই হয়ে ওঠে পাকিস্তান দাবির ভিত্তি।
 
-   **Why the other options are wrong:**
-   - (ক) 1947 — the year of the partition of India and the birth of Pakistan.
-   - (খ) 1952 — the year of the Language Movement.
-   - (ঘ) 1936 — no link; the provincial elections were held in 1937.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ১৯৪৭ — ভারত বিভাগ ও পাকিস্তানের জন্মের বছর।
+   - (খ) ১৯৫২ — ভাষা আন্দোলনের বছর।
+   - (ঘ) ১৯৩৬ — সম্পর্কহীন; প্রাদেশিক নির্বাচন হয়েছিল ১৯৩৭ সালে।
 
-   **Remember for the exam:**
-   - Date: 23 March 1940, Lahore; moved by A. K. Fazlul Huq.
-   - Key word: "independent states" (plural).
-   - 1946 Delhi Convention: the Muslim League changed "states" to one "state".
-   - Fazlul Huq is called "Sher-e-Bangla" (Tiger of Bengal).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - তারিখ: ২৩ মার্চ ১৯৪০, লাহোর; উত্থাপন করেন এ. কে. ফজলুল হক।
+   - মূল শব্দ: ‘স্বাধীন রাষ্ট্রসমূহ’ (বহুবচন)।
+   - ১৯৪৬ সালের দিল্লি কনভেনশন: মুসলিম লীগ ‘রাষ্ট্রসমূহ’ বদলে করে একটি ‘রাষ্ট্র’।
+   - ফজলুল হককে বলা হয় ‘শেরেবাংলা’ (বাংলার বাঘ)।
 
    </blockquote>
    </details>
@@ -614,19 +614,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Netrokona (Durgapur/Birisiri).** The Birisiri Small Ethnic Groups Cultural Academy is at Birisiri in **Durgapur upazila of Netrokona district**.
+   **সঠিক উত্তর: B) নেত্রকোণা (দুর্গাপুর/বিরিশিরি)।** বিরিশিরি ক্ষুদ্র নৃগোষ্ঠী সাংস্কৃতিক একাডেমি অবস্থিত **নেত্রকোণা জেলার দুর্গাপুর উপজেলার** বিরিশিরিতে।
 
-   Birisiri is a union of Durgapur upazila, on the bank of the **Someshwari River**, close to the Meghalaya border of India. Many **Garo** and **Hajong** people live in this area. The cultural academy was set up to protect and present their language, music, dance and traditions. Birisiri is also known for its china clay (white clay) hills and the blue-green water lake left by clay mining.
+   বিরিশিরি দুর্গাপুর উপজেলার একটি ইউনিয়ন, **সোমেশ্বরী নদীর** তীরে, ভারতের মেঘালয় সীমান্তের কাছে। এই অঞ্চলে বহু **গারো** ও **হাজং** জনগোষ্ঠীর বাস। তাঁদের ভাষা, সংগীত, নৃত্য ও ঐতিহ্য সংরক্ষণ ও উপস্থাপনের জন্যই সাংস্কৃতিক একাডেমিটি প্রতিষ্ঠা করা হয়। বিরিশিরি পরিচিত চীনামাটির (সাদা মাটির) পাহাড় এবং মাটি উত্তোলনের ফলে সৃষ্ট নীলচে-সবুজ পানির হ্রদের জন্যও।
 
-   **Why the other options are wrong:**
-   - A) Rangamati — has its own Small Ethnic Groups Cultural Institute, but it is not at Birisiri.
-   - C) Mymensingh — Netrokona was once a subdivision of greater Mymensingh, but Birisiri is now in Netrokona district.
-   - D) Khulna — has no link to Birisiri.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - A) রাঙামাটি — সেখানে নিজস্ব ক্ষুদ্র নৃগোষ্ঠী সাংস্কৃতিক ইনস্টিটিউট আছে, তবে তা বিরিশিরিতে নয়।
+   - C) ময়মনসিংহ — নেত্রকোণা এককালে বৃহত্তর ময়মনসিংহের মহকুমা ছিল, তবে বিরিশিরি এখন নেত্রকোণা জেলায়।
+   - D) খুলনা — বিরিশিরির সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam:**
-   - Birisiri → Durgapur, Netrokona; Garo and Hajong people; Someshwari River.
-   - Other ethnic cultural academies/institutes: Rangamati, Bandarban, Khagrachhari (hill tracts), Cox's Bazar, Rajshahi and others.
-   - Hajong Revolt (Tanka movement) took place in this region.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বিরিশিরি → দুর্গাপুর, নেত্রকোণা; গারো ও হাজং জনগোষ্ঠী; সোমেশ্বরী নদী।
+   - অন্যান্য নৃগোষ্ঠী সাংস্কৃতিক একাডেমি/ইনস্টিটিউট: রাঙামাটি, বান্দরবান, খাগড়াছড়ি (পার্বত্য অঞ্চল), কক্সবাজার, রাজশাহী প্রভৃতি।
+   - হাজং বিদ্রোহ (টংক আন্দোলন) সংঘটিত হয়েছিল এই অঞ্চলেই।
 
    </blockquote>
    </details>
@@ -643,22 +643,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Argentina and Brazil.** Most of the soybean oil that Bangladesh imports comes from **Argentina and Brazil**, the two biggest soybean oil exporters in the world.
+   **সঠিক উত্তর: C) আর্জেন্টিনা ও ব্রাজিল।** বাংলাদেশ যে সয়াবিন তেল আমদানি করে, তার বেশির ভাগই আসে **আর্জেন্টিনা ও ব্রাজিল** থেকে, যারা বিশ্বের দুই বৃহত্তম সয়াবিন তেল রপ্তানিকারক।
 
-   Bangladesh grows very little soybean, so it buys most of its edible oil from abroad. It imports mainly **crude soybean oil** (unrefined oil) and refines it at home. USDA data for marketing year 2023 showed about 48% coming from Brazil and 46% from Argentina, with Paraguay a distant third. In other years Argentina alone had the largest share. The exact split changes every year, but the top two are always these two South American countries.
+   বাংলাদেশে সয়াবিন উৎপাদন খুব কম, তাই ভোজ্যতেলের বড় অংশই আসে বিদেশ থেকে। মূলত আমদানি করা হয় **অপরিশোধিত সয়াবিন তেল**, আর তা দেশেই পরিশোধন করা হয়। ইউএসডিএ-র ২০২৩ বিপণন বছরের তথ্য অনুযায়ী প্রায় ৪৮% এসেছে ব্রাজিল থেকে এবং ৪৬% আর্জেন্টিনা থেকে, অনেক পিছিয়ে তৃতীয় স্থানে প্যারাগুয়ে। অন্য কোনো কোনো বছরে একা আর্জেন্টিনারই অংশ ছিল সবচেয়ে বেশি। প্রতি বছর ভাগাভাগির হিসাব বদলালেও শীর্ষ দুই সবসময়ই দক্ষিণ আমেরিকার এই দুই দেশ।
 
-   **Why the other options are wrong:**
-   - A) Malaysia and Indonesia — main sources of **palm oil**, not soybean oil.
-   - B) India and China — not major soybean oil suppliers to Bangladesh.
-   - D) Germany and Vietnam — minor or no role in this trade.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - A) মালয়েশিয়া ও ইন্দোনেশিয়া — **পাম তেলের** প্রধান উৎস, সয়াবিন তেলের নয়।
+   - B) ভারত ও চীন — বাংলাদেশে সয়াবিন তেলের বড় সরবরাহকারী নয়।
+   - D) জার্মানি ও ভিয়েতনাম — এই বাণিজ্যে নগণ্য বা কোনো ভূমিকা নেই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Edible oil | Main sources for Bangladesh |
+   | ভোজ্যতেল | বাংলাদেশের প্রধান উৎস |
    |---|---|
-   | Soybean oil | Argentina, Brazil (then Paraguay) |
-   | Palm oil | Indonesia, Malaysia |
-   | Mustard | Grown at home; seed also imported |
+   | সয়াবিন তেল | আর্জেন্টিনা, ব্রাজিল (এরপর প্যারাগুয়ে) |
+   | পাম তেল | ইন্দোনেশিয়া, মালয়েশিয়া |
+   | সরিষা | দেশেই উৎপাদিত; বীজও আমদানি হয় |
 
    </blockquote>
    </details>
@@ -675,19 +675,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: B) Professor Maqsudul Alam.** Bangladeshi-born scientist Professor Maqsudul Alam led the team that decoded the **jute genome**.
+   **সঠিক উত্তর: B) অধ্যাপক মাকসুদুল আলম।** বাংলাদেশে জন্ম নেওয়া বিজ্ঞানী অধ্যাপক মাকসুদুল আলম **পাটের জিনোম** উন্মোচনকারী দলের নেতৃত্ব দেন।
 
-   A **genome** is the full set of genetic instructions (DNA) of a living thing. Decoding it, called genome sequencing, means reading the order of all its DNA letters. Alam's team, working with Dhaka University and Bangladesh Jute Research Institute, sequenced the genome of **tossa jute** (*Corchorus olitorius*). Prime Minister Sheikh Hasina announced the success in Parliament in **2010**. The team later sequenced a fungus that attacks jute (*Macrophomina phaseolina*, 2012) and **white jute** (*Corchorus capsularis*, 2013).
+   **জিনোম** হলো কোনো জীবের সম্পূর্ণ জিনগত নির্দেশাবলি (ডিএনএ)। একে উন্মোচন করা, অর্থাৎ জিনোম সিকোয়েন্সিং, মানে তার ডিএনএ-র সব অক্ষরের ক্রম পড়ে ফেলা। ঢাকা বিশ্ববিদ্যালয় ও বাংলাদেশ পাট গবেষণা ইনস্টিটিউটের সঙ্গে কাজ করে আলমের দল **তোষা পাটের** (*Corchorus olitorius*) জিনোম সিকোয়েন্স করে। প্রধানমন্ত্রী শেখ হাসিনা **২০১০** সালে সংসদে এই সাফল্য ঘোষণা করেন। দলটি পরে পাটের আক্রমণকারী একটি ছত্রাকের (*Macrophomina phaseolina*, ২০১২) এবং **দেশি পাটের** (*Corchorus capsularis*, ২০১৩) জিনোমও উন্মোচন করে।
 
-   **Why the other options are wrong:**
-   - A) Dr Abul Husain — not linked to genome work.
-   - C) Dr Jamal Nazrul Islam — a physicist and mathematician known for work on the universe.
-   - D) Siddiqullah — not a known jute scientist.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - A) ড. আবুল হুসেন — জিনোম গবেষণার সঙ্গে সম্পর্কহীন।
+   - C) ড. জামাল নজরুল ইসলাম — পদার্থবিদ ও গণিতজ্ঞ, মহাবিশ্ববিষয়ক গবেষণার জন্য পরিচিত।
+   - D) সিদ্দিকউল্লাহ — পরিচিত কোনো পাটবিজ্ঞানী নন।
 
-   **Remember for the exam:**
-   - Maqsudul Alam also sequenced the genomes of **papaya** (USA) and **rubber** (Malaysia).
-   - Jute genome: tossa jute announced 2010; white jute 2013; jute-killing fungus 2012.
-   - Jute is called the "golden fibre" of Bangladesh.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - মাকসুদুল আলম **পেঁপের** (যুক্তরাষ্ট্র) ও **রাবারের** (মালয়েশিয়া) জিনোমও উন্মোচন করেন।
+   - পাটের জিনোম: তোষা পাট ঘোষণা ২০১০; দেশি পাট ২০১৩; পাটনাশী ছত্রাক ২০১২।
+   - পাটকে বলা হয় বাংলাদেশের ‘সোনালি আঁশ’।
 
    </blockquote>
    </details>
@@ -704,24 +704,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: C) Santal.** The Santals are an Indigenous (small ethnic) community of the **plains**, living mainly in the north-western districts of Bangladesh.
+   **সঠিক উত্তর: C) সাঁওতাল।** সাঁওতালরা **সমতলের** আদিবাসী (ক্ষুদ্র নৃগোষ্ঠী) জনগোষ্ঠী, যাঁদের বাস মূলত বাংলাদেশের উত্তর-পশ্চিমাঞ্চলের জেলাগুলোতে।
 
-   Bangladesh's small ethnic groups are often split into two groups: those of the **hills** (mainly the Chittagong Hill Tracts — Rangamati, Khagrachhari, Bandarban) and those of the **plains** (flat lowlands). Santals live in the Rajshahi and Rangpur divisions — Dinajpur, Rajshahi, Naogaon, Chapai Nawabganj, Rangpur and nearby areas. They are the largest ethnic minority of northern Bangladesh, with about 1.29 lakh people in the 2021–22 count.
+   বাংলাদেশের ক্ষুদ্র নৃগোষ্ঠীগুলোকে প্রায়ই দুই ভাগে ভাগ করা হয়: **পাহাড়ের** জনগোষ্ঠী (মূলত পার্বত্য চট্টগ্রাম — রাঙামাটি, খাগড়াছড়ি, বান্দরবান) এবং **সমতলের** জনগোষ্ঠী (সমতল নিম্নভূমি)। সাঁওতালদের বাস রাজশাহী ও রংপুর বিভাগে — দিনাজপুর, রাজশাহী, নওগাঁ, চাঁপাইনবাবগঞ্জ, রংপুর ও আশপাশের এলাকায়। তাঁরা উত্তরবঙ্গের বৃহত্তম নৃতাত্ত্বিক সংখ্যালঘু গোষ্ঠী, ২০২১–২২ সালের হিসাবে প্রায় ১.২৯ লাখ মানুষ।
 
-   **Why the other options are wrong:**
-   - A) Chakma — the largest hill community, living in the Chittagong Hill Tracts.
-   - B) Tripura — mainly in Khagrachhari and the other hill districts.
-   - D) Marma — the second-largest hill community, mainly in Bandarban and Rangamati.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - A) চাকমা — বৃহত্তম পাহাড়ি জনগোষ্ঠী, বাস পার্বত্য চট্টগ্রামে।
+   - B) ত্রিপুরা — মূলত খাগড়াছড়ি ও অন্যান্য পার্বত্য জেলায়।
+   - D) মারমা — দ্বিতীয় বৃহত্তম পাহাড়ি জনগোষ্ঠী, মূলত বান্দরবান ও রাঙামাটিতে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Plains communities | Hill communities |
+   | সমতলের জনগোষ্ঠী | পাহাড়ের জনগোষ্ঠী |
    |---|---|
-   | Santal, Oraon, Munda (north-west) | Chakma, Marma, Tripura |
-   | Garo, Hajong (Mymensingh–Netrokona) | Mro, Bawm, Khumi |
-   | Manipuri, Khasi (Sylhet) | Tanchangya, Pangkhua |
+   | সাঁওতাল, ওঁরাও, মুন্ডা (উত্তর-পশ্চিম) | চাকমা, মারমা, ত্রিপুরা |
+   | গারো, হাজং (ময়মনসিংহ–নেত্রকোণা) | ম্রো, বম, খুমি |
+   | মণিপুরি, খাসিয়া (সিলেট) | তঞ্চঙ্গ্যা, পাংখোয়া |
 
-   - Santal Rebellion: 1855–56, led by Sidhu and Kanu.
+   - সাঁওতাল বিদ্রোহ: ১৮৫৫–৫৬, নেতৃত্বে সিধু ও কানু।
 
    </blockquote>
    </details>
