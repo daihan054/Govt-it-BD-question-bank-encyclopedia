@@ -27,21 +27,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 798th World Heritage Site.** The Bangladesh part of the Sundarbans was inscribed by UNESCO in 1997 under reference number 798, which exams phrase as the "798th World Heritage Site".
+   **সঠিক উত্তর: (a) ৭৯৮তম বিশ্ব ঐতিহ্যবাহী স্থান।** সুন্দরবনের বাংলাদেশ অংশটি ইউনেস্কো তালিকাভুক্ত করে ১৯৯৭ সালে, ৭৯৮ রেফারেন্স নম্বরে, যাকে পরীক্ষায় বলা হয় ‘৭৯৮তম বিশ্ব ঐতিহ্যবাহী স্থান’।
 
-   A *World Heritage Site* is a place that UNESCO lists because it has outstanding value for all of humanity. Each listed site gets a reference number. The Sundarbans of Bangladesh got number **798** and was listed in **1997** as a *natural* site, under criteria (ix) and (x): living ecosystems and biodiversity. It is the largest single block of tidal **mangrove** forest in the world and home of the Royal Bengal Tiger. The Indian part, *Sundarbans National Park*, is a separate listing from 1987.
+   *বিশ্ব ঐতিহ্যবাহী স্থান* হলো এমন জায়গা, যা ইউনেস্কো তালিকাভুক্ত করে, কারণ গোটা মানবজাতির জন্য তার অসামান্য মূল্য আছে। তালিকাভুক্ত প্রতিটি স্থান একটি রেফারেন্স নম্বর পায়। বাংলাদেশের সুন্দরবন পেয়েছে **৭৯৮** নম্বর এবং তালিকাভুক্ত হয়েছে **১৯৯৭** সালে, *প্রাকৃতিক* স্থান হিসেবে, (ix) ও (x) মানদণ্ডে: জীবন্ত বাস্তুতন্ত্র ও জীববৈচিত্র্য। এটি বিশ্বের বৃহত্তম একক জোয়ারভাটাজনিত **ম্যানগ্রোভ** বনভূমি এবং রয়েল বেঙ্গল টাইগারের আবাস। ভারতীয় অংশ *Sundarbans National Park* আলাদা তালিকাভুক্তি, ১৯৮৭ সালের।
 
-   Why the other options are wrong:
-   - **997th** looks like the year 1997 turned into a number; it is not the reference.
-   - **879th** and **789th** are digit swaps of 798.
+   বাকি অপশনগুলো কেন ভুল:
+   - **৯৯৭তম** দেখে মনে হয় ১৯৯৭ সালটিকেই সংখ্যা বানানো হয়েছে; এটি রেফারেন্স নয়।
+   - **৮৭৯তম** ও **৭৮৯তম** হলো ৭৯৮-এর অঙ্ক উল্টেপাল্টে দেওয়া রূপ।
 
-   **Remember for the exam**
-   - Bangladesh's three World Heritage Sites:
-     - **Sundarbans** (natural, 1997, ref. 798).
-     - **Mosque City of Bagerhat** (cultural, 1985, ref. 321).
-     - **Ruins of the Buddhist Vihara at Paharpur** (cultural, 1985, ref. 322).
-   - 14 February is observed as **Sundarbans Day** in Bangladesh.
-   - Sundarbans was declared a Ramsar site in 1992.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলাদেশের তিনটি বিশ্ব ঐতিহ্যবাহী স্থান:
+     - **সুন্দরবন** (প্রাকৃতিক, ১৯৯৭, রেফ. ৭৯৮)।
+     - **ষাট গম্বুজ মসজিদসহ বাগেরহাটের মসজিদ-নগরী** (সাংস্কৃতিক, ১৯৮৫, রেফ. ৩২১)।
+     - **পাহাড়পুরের বৌদ্ধ বিহারের ধ্বংসাবশেষ** (সাংস্কৃতিক, ১৯৮৫, রেফ. ৩২২)।
+   - বাংলাদেশে ১৪ ফেব্রুয়ারি পালিত হয় **সুন্দরবন দিবস**।
+   - সুন্দরবন রামসার সাইট ঘোষিত হয় ১৯৯২ সালে।
 
    </blockquote>
    </details>
@@ -58,21 +58,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 2026.** At the time of this exam, Bangladesh was scheduled to leave the LDC (Least Developed Country) group on 24 November 2026.
+   **সঠিক উত্তর: (c) ২০২৬।** এই পরীক্ষার সময় বাংলাদেশের এলডিসি (স্বল্পোন্নত দেশ) তালিকা থেকে বেরিয়ে আসার নির্ধারিত তারিখ ছিল ২০২৬ সালের ২৪ নভেম্বর।
 
-   The UN uses three tests to decide if a country is an LDC: **income** (GNI per capita), **Human Assets Index** (health and education) and **Economic Vulnerability Index**. A country must meet two of the three thresholds at two reviews in a row. Bangladesh met **all three** in 2018 and again in 2021. The UN Committee for Development Policy then recommended graduation, and on **24 November 2021** the UN General Assembly fixed the graduation date as **24 November 2026**, after a five-year preparation period.
+   কোনো দেশ এলডিসি কি না, তা ঠিক করতে জাতিসংঘ তিনটি মানদণ্ড ব্যবহার করে: **আয়** (মাথাপিছু জিএনআই), **মানবসম্পদ সূচক** (স্বাস্থ্য ও শিক্ষা) এবং **অর্থনৈতিক ভঙ্গুরতা সূচক**। পরপর দুটি পর্যালোচনায় তিনটির মধ্যে দুটি সীমা পেরোতে হয়। বাংলাদেশ ২০১৮ সালে এবং আবার ২০২১ সালে **তিনটিই** পূরণ করে। এরপর জাতিসংঘের উন্নয়ননীতি কমিটি উত্তরণের সুপারিশ করে, আর **২০২১ সালের ২৪ নভেম্বর** জাতিসংঘ সাধারণ পরিষদ পাঁচ বছরের প্রস্তুতিকাল শেষে উত্তরণের তারিখ নির্ধারণ করে **২০২৬ সালের ২৪ নভেম্বর**।
 
-   Later update: on Bangladesh's own request, the UN General Assembly in October 2026 extended the preparation period by three years, so graduation is now set for **November 2029**. For this 2024 exam, the correct option is still 2026.
+   পরবর্তী হালনাগাদ: বাংলাদেশের নিজের অনুরোধে ২০২৬ সালের অক্টোবরে জাতিসংঘ সাধারণ পরিষদ প্রস্তুতিকাল তিন বছর বাড়ায়, তাই উত্তরণের সময় এখন নির্ধারিত **২০২৯ সালের নভেম্বর**। এই ২০২৪ সালের পরীক্ষার জন্য সঠিক অপশন এখনো ২০২৬।
 
-   Why the other options are wrong:
-   - **2024** and **2025**: no graduation date was fixed for these years.
-   - **2027**: not the date set by the UN.
+   বাকি অপশনগুলো কেন ভুল:
+   - **২০২৪** ও **২০২৫**: এই বছরগুলোর জন্য কোনো উত্তরণের তারিখ নির্ধারিত হয়নি।
+   - **২০২৭**: জাতিসংঘের নির্ধারিত তারিখ নয়।
 
-   **Remember for the exam**
-   - Bangladesh entered the LDC list in **1975**.
-   - First fulfilled all three criteria: **2018**; second review: **2021**.
-   - The three criteria: GNI per capita, HAI, EVI.
-   - Bangladesh became a lower-middle-income country (World Bank) in 2015.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - বাংলাদেশ এলডিসি তালিকায় ঢোকে **১৯৭৫** সালে।
+   - প্রথমবার তিনটি মানদণ্ডই পূরণ: **২০১৮**; দ্বিতীয় পর্যালোচনা: **২০২১**।
+   - তিনটি মানদণ্ড: মাথাপিছু জিএনআই, এইচএআই, ইভিআই।
+   - বাংলাদেশ নিম্ন-মধ্যম আয়ের দেশ হয় (বিশ্বব্যাংক) ২০১৫ সালে।
 
    </blockquote>
    </details>
@@ -89,21 +89,21 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Alamgir Kabir.** *Rupali Saikate* ("The Silver Beach", 1979) was written and directed by Alamgir Kabir.
+   **সঠিক উত্তর: (a) আলমগীর কবির।** *রূপালী সৈকতে* (১৯৭৯) রচনা ও পরিচালনা করেন আলমগীর কবির।
 
-   Alamgir Kabir (1938–1989) was a journalist, film critic and one of the most important filmmakers of Bangladesh. He made the liberation war documentary **"Liberation Fighters"** (1971) during the war, and after independence he made feature films such as *Dhire Bohe Meghna* (1973), *Surjo Konya*, *Shimana Periye* and *Rupali Saikate* (1979). Note: *Rupali Saikate* is in fact a feature film (not a documentary), loosely based on Kabir's own experiences of the independence struggle; it starred Bulbul Ahmed and Jayasree Kabir.
+   আলমগীর কবির (১৯৩৮–১৯৮৯) ছিলেন সাংবাদিক, চলচ্চিত্র সমালোচক এবং বাংলাদেশের অন্যতম গুরুত্বপূর্ণ চলচ্চিত্রকার। যুদ্ধ চলাকালেই তিনি নির্মাণ করেন মুক্তিযুদ্ধবিষয়ক প্রামাণ্যচিত্র **‘Liberation Fighters’** (১৯৭১), আর স্বাধীনতার পর নির্মাণ করেন *ধীরে বহে মেঘনা* (১৯৭৩), *সূর্যকন্যা*, *সীমানা পেরিয়ে* ও *রূপালী সৈকতে* (১৯৭৯)-র মতো পূর্ণদৈর্ঘ্য চলচ্চিত্র। টীকা: *রূপালী সৈকতে* আসলে পূর্ণদৈর্ঘ্য কাহিনিচিত্র (প্রামাণ্যচিত্র নয়), যা শিথিলভাবে নির্মিত কবিরের নিজের স্বাধীনতা সংগ্রামের অভিজ্ঞতা অবলম্বনে; অভিনয়ে ছিলেন বুলবুল আহমেদ ও জয়শ্রী কবির।
 
-   Why the other options are wrong:
-   - **Tanvir Mokammel** made liberation-war films like *Nadir Naam Madhumati* and *Jibondhuli*, and the documentary *1971*.
-   - **Tanvir Kabir** is a distractor; he did not direct this film.
-   - **Tareque Masud** made *Muktir Gaan* (1995) and *Matir Moina* (2002).
+   বাকি অপশনগুলো কেন ভুল:
+   - **তানভীর মোকাম্মেল** নির্মাণ করেছেন *নদীর নাম মধুমতী* ও *জীবনঢুলী*-র মতো মুক্তিযুদ্ধভিত্তিক চলচ্চিত্র এবং প্রামাণ্যচিত্র *১৯৭১*।
+   - **তানভীর কবির** বিভ্রান্তিকর অপশন; তিনি এই চলচ্চিত্র পরিচালনা করেননি।
+   - **তারেক মাসুদ** নির্মাণ করেছেন *মুক্তির গান* (১৯৯৫) ও *মাটির ময়না* (২০০২)।
 
-   **Remember for the exam**
-   - *Stop Genocide* (1971): documentary by **Zahir Raihan**.
-   - *Liberation Fighters* (1971): **Alamgir Kabir**.
-   - *Ora Egaro Jon* (1972), first liberation-war feature film: **Chashi Nazrul Islam**.
-   - *Muktir Gaan*: **Tareque and Catherine Masud**.
-   - *Aguner Poroshmoni* (1994): **Humayun Ahmed**.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - *Stop Genocide* (১৯৭১): প্রামাণ্যচিত্র, **জহির রায়হান**।
+   - *Liberation Fighters* (১৯৭১): **আলমগীর কবির**।
+   - *ওরা ১১ জন* (১৯৭২), প্রথম মুক্তিযুদ্ধভিত্তিক পূর্ণদৈর্ঘ্য চলচ্চিত্র: **চাষী নজরুল ইসলাম**।
+   - *মুক্তির গান*: **তারেক ও ক্যাথরিন মাসুদ**।
+   - *আগুনের পরশমণি* (১৯৯৪): **হুমায়ূন আহমেদ**।
 
    </blockquote>
    </details>
@@ -120,29 +120,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Mansur Ali.** Captain M. Mansur Ali was the Finance Minister of the Mujibnagar Government (the provisional government of Bangladesh in 1971).
+   **সঠিক উত্তর: (ঘ) মনসুর আলী।** ক্যাপ্টেন এম. মনসুর আলী ছিলেন মুজিবনগর সরকারের (১৯৭১ সালের বাংলাদেশের অস্থায়ী সরকার) অর্থমন্ত্রী।
 
-   The *Mujibnagar Government* was formed on 10 April 1971 and took oath on 17 April 1971 at Baidyanathtala, Meherpur, which was renamed Mujibnagar. It ran the Liberation War. Muhammad Mansur Ali held finance, along with commerce and industries.
+   *মুজিবনগর সরকার* গঠিত হয় ১৯৭১ সালের ১০ এপ্রিল এবং শপথ নেয় ১৭ এপ্রিল, মেহেরপুরের বৈদ্যনাথতলায়, যার নাম বদলে রাখা হয় মুজিবনগর। এই সরকারই মুক্তিযুদ্ধ পরিচালনা করে। মুহাম্মদ মনসুর আলী অর্থ দপ্তরের পাশাপাশি দায়িত্বে ছিলেন বাণিজ্য ও শিল্প দপ্তরেরও।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **(ক) Fazlur Rahman** — he was not a member of the Mujibnagar cabinet.
-   - **(খ) Yusuf Ali** — Muhammad Yusuf Ali joined later (December 1971) for education and other portfolios; he read out the Proclamation of Independence at the oath ceremony.
-   - **(গ) Tajuddin Ahmad** — he was the Prime Minister (also handling defence and information).
+   - **(ক) ফজলুর রহমান** — তিনি মুজিবনগর মন্ত্রিসভার সদস্য ছিলেন না।
+   - **(খ) ইউসুফ আলী** — মুহাম্মদ ইউসুফ আলী পরে (ডিসেম্বর ১৯৭১) শিক্ষাসহ কয়েকটি দপ্তরে যোগ দেন; শপথ অনুষ্ঠানে তিনিই স্বাধীনতার ঘোষণাপত্র পাঠ করেন।
+   - **(গ) তাজউদ্দীন আহমদ** — তিনি ছিলেন প্রধানমন্ত্রী (প্রতিরক্ষা ও তথ্য দপ্তরও তাঁর হাতে ছিল)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Post | Person |
+   | পদ | ব্যক্তি |
    |---|---|
-   | President | Bangabandhu Sheikh Mujibur Rahman |
-   | Vice President (Acting President) | Syed Nazrul Islam |
-   | Prime Minister | Tajuddin Ahmad |
-   | Finance, Commerce and Industries | Captain M. Mansur Ali |
-   | Foreign Affairs, Law and Parliamentary Affairs | Khondaker Mostaq Ahmad |
-   | Home, Relief and Rehabilitation | A. H. M. Qamaruzzaman |
-   | Commander-in-Chief | Colonel M. A. G. Osmani |
+   | রাষ্ট্রপতি | বঙ্গবন্ধু শেখ মুজিবুর রহমান |
+   | উপরাষ্ট্রপতি (ভারপ্রাপ্ত রাষ্ট্রপতি) | সৈয়দ নজরুল ইসলাম |
+   | প্রধানমন্ত্রী | তাজউদ্দীন আহমদ |
+   | অর্থ, বাণিজ্য ও শিল্প | ক্যাপ্টেন এম. মনসুর আলী |
+   | পররাষ্ট্র, আইন ও সংসদবিষয়ক | খন্দকার মোশতাক আহমদ |
+   | স্বরাষ্ট্র, ত্রাণ ও পুনর্বাসন | এ. এইচ. এম. কামারুজ্জামান |
+   | প্রধান সেনাপতি | কর্নেল এম. এ. জি. ওসমানী |
 
-   - Formed 10 April 1971; oath 17 April 1971 at Baidyanathtala (Mujibnagar), Meherpur.
+   - গঠন ১০ এপ্রিল ১৯৭১; শপথ ১৭ এপ্রিল ১৯৭১, মেহেরপুরের বৈদ্যনাথতলায় (মুজিবনগর)।
 
    </blockquote>
    </details>
@@ -159,28 +159,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Bangladesh is a lower middle-income country.** The World Bank moved Bangladesh from "low-income" to "lower-middle-income" in July 2015, and it was still in that group at the time of this 2024 exam (and still is).
+   **সঠিক উত্তর: (a) বাংলাদেশ একটি নিম্ন-মধ্যম আয়ের দেশ।** বিশ্বব্যাংক ২০১৫ সালের জুলাই মাসে বাংলাদেশকে ‘নিম্ন আয়ের’ থেকে ‘নিম্ন-মধ্যম আয়ের’ শ্রেণিতে নিয়ে আসে, আর ২০২৪ সালের এই পরীক্ষার সময়ও (এবং এখনো) বাংলাদেশ সেই শ্রেণিতেই ছিল।
 
-   **Why this is right**
+   **কেন এটি সঠিক**
 
-   The World Bank sorts every country into four income groups. It uses *GNI per capita* — the total income of the country's people in a year divided by the population, in US dollars (Atlas method). The groups are low, lower-middle, upper-middle and high income. The limits are updated every July. Bangladesh's GNI per capita crossed the lower-middle-income limit in 2015, so it was reclassified then.
+   বিশ্বব্যাংক প্রতিটি দেশকে চারটি আয়-শ্রেণিতে ভাগ করে। এতে ব্যবহার করা হয় *মাথাপিছু জিএনআই* — এক বছরে দেশের মানুষের মোট আয়কে জনসংখ্যা দিয়ে ভাগ করে পাওয়া অঙ্ক, মার্কিন ডলারে (অ্যাটলাস পদ্ধতি)। শ্রেণিগুলো হলো নিম্ন, নিম্ন-মধ্যম, উচ্চ-মধ্যম ও উচ্চ আয়। সীমাগুলো প্রতি জুলাইয়ে হালনাগাদ হয়। ২০১৫ সালে বাংলাদেশের মাথাপিছু জিএনআই নিম্ন-মধ্যম আয়ের সীমা অতিক্রম করে, তাই তখনই শ্রেণি পরিবর্তিত হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) Upper middle-income: Bangladesh's income per person is still well below this limit.
-   - (c) Low-income: Bangladesh left this group in 2015.
-   - (d) High-income: far above Bangladesh's level.
+   - (b) উচ্চ-মধ্যম আয়: বাংলাদেশের মাথাপিছু আয় এখনো এই সীমার অনেক নিচে।
+   - (c) নিম্ন আয়: বাংলাদেশ এই শ্রেণি ছেড়েছে ২০১৫ সালে।
+   - (d) উচ্চ আয়: বাংলাদেশের অবস্থান থেকে অনেক ওপরে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Fact | Answer |
+   | তথ্য | উত্তর |
    |---|---|
-   | Who classifies income groups | World Bank (based on GNI per capita, Atlas method) |
-   | Bangladesh became lower-middle-income | July 2015 |
-   | Four groups | Low, lower-middle, upper-middle, high |
-   | Bangladesh's LDC graduation (a UN status, different from the World Bank groups) | UN recommended it in 2021; graduation was scheduled for November 2026 |
+   | আয়-শ্রেণি কে নির্ধারণ করে | বিশ্বব্যাংক (মাথাপিছু জিএনআই, অ্যাটলাস পদ্ধতি) |
+   | বাংলাদেশ নিম্ন-মধ্যম আয়ের দেশ হয় | জুলাই ২০১৫ |
+   | চারটি শ্রেণি | নিম্ন, নিম্ন-মধ্যম, উচ্চ-মধ্যম, উচ্চ |
+   | বাংলাদেশের এলডিসি উত্তরণ (জাতিসংঘের মর্যাদা, বিশ্বব্যাংকের শ্রেণি থেকে ভিন্ন) | জাতিসংঘ সুপারিশ করে ২০২১ সালে; উত্তরণের সময় ছিল নভেম্বর ২০২৬ |
 
-   Do not mix up the two: "lower-middle-income" is a World Bank income label, while "LDC" (Least Developed Country) is a UN category.
+   দুটি গুলিয়ে ফেলবেন না: ‘নিম্ন-মধ্যম আয়’ বিশ্বব্যাংকের আয়-শ্রেণি, আর ‘এলডিসি’ (স্বল্পোন্নত দেশ) জাতিসংঘের শ্রেণিবিভাগ।
 
    </blockquote>
    </details>
@@ -198,24 +198,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 5 : 3.** The national flag of Bangladesh has a length-to-width ratio of 10 : 6, which is the same as 5 : 3.
+   **সঠিক উত্তর: (a) ৫ : ৩।** বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য ও প্রস্থের অনুপাত ১০ : ৬, যা ৫ : ৩-এর সমান।
 
-   The *ratio* of a flag is its length (the long side) compared with its width (the short side). The Flag Rules of 1972 say the flag of Bangladesh is a dark (bottle) green rectangle in the ratio **10 : 6**. Dividing both by 2 gives **5 : 3**. So a flag 10 feet long is 6 feet wide. A red circle sits on the green field. Its radius is one-fifth of the length, and its centre is placed a little towards the hoist (the pole side), so that the circle looks centred when the flag flies.
+   পতাকার *অনুপাত* মানে তার দৈর্ঘ্য (লম্বা দিক) ও প্রস্থের (ছোট দিক) তুলনা। ১৯৭২ সালের পতাকা বিধিমালা অনুযায়ী বাংলাদেশের পতাকা গাঢ় (বোতল) সবুজ আয়তক্ষেত্র, অনুপাত **১০ : ৬**। দুটিকেই ২ দিয়ে ভাগ করলে পাওয়া যায় **৫ : ৩**। অর্থাৎ ১০ ফুট দৈর্ঘ্যের পতাকার প্রস্থ ৬ ফুট। সবুজ জমিনের ওপর থাকে একটি লাল বৃত্ত। এর ব্যাসার্ধ দৈর্ঘ্যের এক-পঞ্চমাংশ, আর কেন্দ্রটি সামান্য দণ্ডের (খুঁটির) দিকে সরানো থাকে, যাতে পতাকা ওড়ার সময় বৃত্তটি মাঝখানে বলেই মনে হয়।
 
-   ![Construction sheet of the Bangladesh flag: a 20 by 12 green rectangle with a red disc of diameter 8 whose centre is 9 units from the hoist side and halfway down](images/gk-bangladesh-flag-construction-sheet.png)
-   *Figure: Construction sheet of the national flag of Bangladesh (length 20, width 12, disc diameter 8). Source: Wikimedia Commons.*
+   ![বাংলাদেশের পতাকার নির্মাণ-নকশা: ২০ বাই ১২ মাপের সবুজ আয়তক্ষেত্র, এর ওপর ৮ ব্যাসের লাল বৃত্ত, যার কেন্দ্র দণ্ডের দিক থেকে ৯ একক দূরে এবং উচ্চতার ঠিক মাঝখানে](images/gk-bangladesh-flag-construction-sheet.png)
+   *চিত্র: বাংলাদেশের জাতীয় পতাকার নির্মাণ-নকশা (দৈর্ঘ্য ২০, প্রস্থ ১২, বৃত্তের ব্যাস ৮)। সূত্র: উইকিমিডিয়া কমন্স।*
 
-   Why the other options are wrong:
-   - **(b) 5 : 2** — the flag would be much longer and thinner.
-   - **(c) 6 : 3** — this equals 2 : 1, which is a different shape.
-   - **(d) 10 : 3** — this is half the correct width.
+   বাকি অপশনগুলো কেন ভুল:
+   - **(b) ৫ : ২** — তাহলে পতাকা হতো অনেক বেশি লম্বা ও সরু।
+   - **(c) ৬ : ৩** — এটি ২ : ১-এর সমান, যা ভিন্ন আকৃতি।
+   - **(d) ১০ : ৩** — এটি শুদ্ধ প্রস্থের অর্ধেক।
 
-   **Remember for the exam**
-   - Length : width = 10 : 6 = 5 : 3.
-   - Radius of the red circle = 1/5 of the length (diameter 8 when length is 20).
-   - Circle centre: on the line 9/20 of the length from the pole side; vertically in the middle.
-   - Designer of the final flag: Quamrul Hassan. The first flag of 1971 had a yellow map of Bangladesh inside the red circle.
-   - First hoisted on 2 March 1971 at Dhaka University (by A.S.M. Abdur Rab).
+   **পরীক্ষার জন্য মনে রাখুন**
+   - দৈর্ঘ্য : প্রস্থ = ১০ : ৬ = ৫ : ৩।
+   - লাল বৃত্তের ব্যাসার্ধ = দৈর্ঘ্যের ১/৫ অংশ (দৈর্ঘ্য ২০ হলে ব্যাস ৮)।
+   - বৃত্তের কেন্দ্র: দণ্ডের দিক থেকে দৈর্ঘ্যের ৯/২০ অংশ দূরে, উল্লম্বভাবে ঠিক মাঝখানে।
+   - চূড়ান্ত পতাকার নকশাকার: কামরুল হাসান। ১৯৭১ সালের প্রথম পতাকার লাল বৃত্তের ভেতরে ছিল বাংলাদেশের হলুদ মানচিত্র।
+   - প্রথম উত্তোলন ১৯৭১ সালের ২ মার্চ, ঢাকা বিশ্ববিদ্যালয়ে (আ. স. ম. আবদুর রব কর্তৃক)।
 
    </blockquote>
    </details>
@@ -233,30 +233,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) মোহাম্মদ উল্লাহ (Mohammad Ullah).** He was the Speaker of the first Jatiya Sangsad (parliament) of independent Bangladesh, formed in 1973.
+   **সঠিক উত্তর: (ঘ) মোহাম্মদ উল্লাহ।** তিনি ছিলেন স্বাধীন বাংলাদেশের প্রথম জাতীয় সংসদের (১৯৭৩ সালে গঠিত) স্পিকার।
 
-   Two different bodies are easy to mix up here:
+   এখানে দুটি ভিন্ন প্রতিষ্ঠান সহজেই গুলিয়ে ফেলা যায়:
 
-   - The **Constituent Assembly** (গণপরিষদ, 1972) wrote the constitution. Its first Speaker was **Shah Abdul Hamid**, and Mohammad Ullah was Deputy Speaker. After Hamid died in office, Mohammad Ullah became Speaker.
-   - The **first Jatiya Sangsad** (elected 7 March 1973, first sat 7 April 1973) was the first real parliament under the constitution. Its Speaker was **Mohammad Ullah** (Mohammadullah), from 7 April 1973. He later became President of Bangladesh (1974–75).
+   - **গণপরিষদ** (১৯৭২) সংবিধান রচনা করে। এর প্রথম স্পিকার ছিলেন **শাহ আবদুল হামিদ**, আর মোহাম্মদ উল্লাহ ছিলেন ডেপুটি স্পিকার। হামিদ দায়িত্বরত অবস্থায় মারা গেলে মোহাম্মদ উল্লাহ স্পিকার হন।
+   - **প্রথম জাতীয় সংসদ** (নির্বাচন ৭ মার্চ ১৯৭৩, প্রথম অধিবেশন ৭ এপ্রিল ১৯৭৩) ছিল সংবিধানের অধীনে গঠিত প্রথম প্রকৃত সংসদ। ১৯৭৩ সালের ৭ এপ্রিল থেকে এর স্পিকার ছিলেন **মোহাম্মদ উল্লাহ** (মোহাম্মদউল্লাহ)। পরে তিনি বাংলাদেশের রাষ্ট্রপতি হন (১৯৭৪–৭৫)।
 
-   The question asks about the Jatiya Sangsad, so the answer is Mohammad Ullah.
+   প্রশ্নে জানতে চাওয়া হয়েছে জাতীয় সংসদের কথা, তাই উত্তর মোহাম্মদ উল্লাহ।
 
-   Why the other options are wrong:
+   বাকি অপশনগুলো কেন ভুল:
 
-   - **Abdul Malek Ukil:** He became Speaker later, on 28 January 1974, after Mohammad Ullah moved to the presidency.
-   - **Abdul Hakim:** Not a Speaker of the first parliament. (Do not confuse with **Shah Abdul Hamid**, the Speaker of the Constituent Assembly.)
-   - **Shahabuddin Ahmed:** He was Chief Justice and later President; never Speaker.
+   - **আবদুল মালেক উকিল:** মোহাম্মদ উল্লাহ রাষ্ট্রপতি পদে যাওয়ার পর, ১৯৭৪ সালের ২৮ জানুয়ারি তিনি স্পিকার হন।
+   - **আবদুল হাকিম:** প্রথম সংসদের স্পিকার নন। (গণপরিষদের স্পিকার **শাহ আবদুল হামিদ**-এর সঙ্গে গুলিয়ে ফেলবেন না।)
+   - **শাহাবুদ্দিন আহমদ:** তিনি ছিলেন প্রধান বিচারপতি ও পরে রাষ্ট্রপতি; কখনো স্পিকার নন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Post | First holder |
+   | পদ | প্রথম দায়িত্বপ্রাপ্ত |
    |---|---|
-   | Speaker, Constituent Assembly | Shah Abdul Hamid |
-   | Speaker, 1st Jatiya Sangsad | Mohammad Ullah |
-   | Deputy Speaker, 1st Jatiya Sangsad | Mohammad Baitullah |
-   | First woman Speaker | Dr. Shirin Sharmin Chaudhury (2013) |
-   | Leader of the House, 1st Sangsad | Bangabandhu Sheikh Mujibur Rahman |
+   | স্পিকার, গণপরিষদ | শাহ আবদুল হামিদ |
+   | স্পিকার, ১ম জাতীয় সংসদ | মোহাম্মদ উল্লাহ |
+   | ডেপুটি স্পিকার, ১ম জাতীয় সংসদ | মোহাম্মদ বায়তুল্লাহ |
+   | প্রথম নারী স্পিকার | ড. শিরীন শারমিন চৌধুরী (২০১৩) |
+   | সংসদ নেতা, ১ম সংসদ | বঙ্গবন্ধু শেখ মুজিবুর রহমান |
 
    </blockquote>
    </details>
@@ -273,27 +273,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 16th December.** Bangladesh celebrates **Victory Day** on 16 December, the day in 1971 when the Pakistani forces surrendered in Dhaka and the Liberation War ended.
+   **সঠিক উত্তর: (a) ১৬ ডিসেম্বর।** বাংলাদেশে **বিজয় দিবস** পালিত হয় ১৬ ডিসেম্বর, ১৯৭১ সালের সেই দিনে ঢাকায় পাকিস্তানি বাহিনী আত্মসমর্পণ করে এবং মুক্তিযুদ্ধের অবসান ঘটে।
 
-   On 16 December 1971, General A. A. K. Niazi signed the *Instrument of Surrender* at the Racecourse Ground (now Suhrawardy Udyan) in Dhaka. This ended the nine-month war, and the day is a national holiday.
+   ১৯৭১ সালের ১৬ ডিসেম্বর জেনারেল এ. এ. কে. নিয়াজি ঢাকার রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান) *আত্মসমর্পণ দলিলে* স্বাক্ষর করেন। এর মধ্য দিয়ে নয় মাসের যুদ্ধের অবসান ঘটে, আর দিনটি এখন জাতীয় ছুটির দিন।
 
-   **Why the other options are wrong:**
-   - **17th April** — Mujibnagar Day: the first government of Bangladesh took its oath at Mujibnagar in 1971.
-   - **26th March** — Independence Day: independence was declared in 1971.
-   - **14th December** — Martyred Intellectuals Day.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **১৭ এপ্রিল** — মুজিবনগর দিবস: ১৯৭১ সালে মুজিবনগরে বাংলাদেশের প্রথম সরকার শপথ নেয়।
+   - **২৬ মার্চ** — স্বাধীনতা দিবস: ১৯৭১ সালে স্বাধীনতা ঘোষণা করা হয়।
+   - **১৪ ডিসেম্বর** — শহীদ বুদ্ধিজীবী দিবস।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Date | Day |
+   | তারিখ | দিবস |
    |---|---|
-   | 21 February | International Mother Language Day (Shaheed Dibosh) |
-   | 25 March | Genocide Day |
-   | 26 March | Independence Day |
-   | 17 April | Mujibnagar Day |
-   | 14 December | Martyred Intellectuals Day |
-   | 16 December | Victory Day |
+   | ২১ ফেব্রুয়ারি | আন্তর্জাতিক মাতৃভাষা দিবস (শহীদ দিবস) |
+   | ২৫ মার্চ | গণহত্যা দিবস |
+   | ২৬ মার্চ | স্বাধীনতা দিবস |
+   | ১৭ এপ্রিল | মুজিবনগর দিবস |
+   | ১৪ ডিসেম্বর | শহীদ বুদ্ধিজীবী দিবস |
+   | ১৬ ডিসেম্বর | বিজয় দিবস |
 
-   - Grammar tip: we say *"16th December **is observed as** Victory Day"* — the passive form of *observe* (to celebrate formally).
+   - ব্যাকরণের টিপ: ইংরেজিতে বলা হয় *‘16th December **is observed as** Victory Day’* — *observe* (আনুষ্ঠানিকভাবে পালন করা) ক্রিয়ার passive রূপ।
 
    </blockquote>
    </details>
@@ -310,23 +310,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 2026.** The Ganges (Ganga) Water Sharing Treaty was signed on 12 December 1996 for a term of 30 years, so it runs out in December 2026.
+   **সঠিক উত্তর: (ক) ২০২৬।** গঙ্গার পানিবণ্টন চুক্তি স্বাক্ষরিত হয় ১৯৯৬ সালের ১২ ডিসেম্বর, ৩০ বছর মেয়াদে, তাই এর মেয়াদ শেষ হচ্ছে ২০২৬ সালের ডিসেম্বরে।
 
-   The treaty decides how India and Bangladesh share the water of the Ganges in the **dry season** (January to May), when the river carries little water. The flow is measured at **Farakka**, where India has built a barrage (a low dam with gates that controls river flow) just before the river enters Bangladesh. At the time of this exam (3 December 2026) the treaty was only days away from its end date, so its renewal was a hot topic.
+   চুক্তিটি ঠিক করে দেয়, **শুষ্ক মৌসুমে** (জানুয়ারি থেকে মে) ভারত ও বাংলাদেশ গঙ্গার পানি কীভাবে ভাগ করে নেবে, যখন নদীতে পানি থাকে কম। প্রবাহ মাপা হয় **ফারাক্কায়**, যেখানে নদীটি বাংলাদেশে ঢোকার ঠিক আগে ভারত একটি ব্যারাজ (গেটযুক্ত নিচু বাঁধ, যা নদীপ্রবাহ নিয়ন্ত্রণ করে) নির্মাণ করেছে। এই পরীক্ষার সময় (৩ ডিসেম্বর ২০২৬) চুক্তির মেয়াদ শেষ হতে আর মাত্র কয়েক দিন বাকি ছিল, তাই এর নবায়ন ছিল আলোচিত বিষয়।
 
-   **Why the other options are wrong:**
-   - (খ) 2028, (গ) 2030, (ঘ) 2040 — none of these is 30 years after 1996.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ২০২৮, (গ) ২০৩০, (ঘ) ২০৪০ — এগুলোর কোনোটিই ১৯৯৬ সালের ৩০ বছর পর নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Detail |
+   | তথ্য | বিবরণ |
    |---|---|
-   | Signed | 12 December 1996, New Delhi |
-   | Signed by | PM Sheikh Hasina and Indian PM H. D. Deve Gowda |
-   | Term | 30 years (ends December 2026) |
-   | Measuring point | Farakka Barrage, West Bengal |
-   | Season covered | Dry season, 1 January to 31 May |
-   | Ganges in Bangladesh | Called the Padma |
+   | স্বাক্ষর | ১২ ডিসেম্বর ১৯৯৬, নয়াদিল্লি |
+   | স্বাক্ষরকারী | প্রধানমন্ত্রী শেখ হাসিনা ও ভারতের প্রধানমন্ত্রী এইচ. ডি. দেবগৌড়া |
+   | মেয়াদ | ৩০ বছর (শেষ ডিসেম্বর ২০২৬) |
+   | পরিমাপ কেন্দ্র | ফারাক্কা ব্যারাজ, পশ্চিমবঙ্গ |
+   | অন্তর্ভুক্ত মৌসুম | শুষ্ক মৌসুম, ১ জানুয়ারি থেকে ৩১ মে |
+   | বাংলাদেশে গঙ্গা | পরিচিত পদ্মা নামে |
 
    </blockquote>
    </details>
@@ -343,20 +343,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 1955.** Bangla Academy was founded on **3 December 1955** in Dhaka.
+   **সঠিক উত্তর: (ক) ১৯৫৫।** বাংলা একাডেমি প্রতিষ্ঠিত হয় **১৯৫৫ সালের ৩ ডিসেম্বর**, ঢাকায়।
 
-   Bangla Academy was born out of the Language Movement of 1952, when people demanded that Bangla be a state language. Its job is to research, protect and promote the Bangla language and literature. It is housed in **Burdwan House** (Bardhaman House) near Dhaka University — the house that was the official residence of Chief Minister Nurul Amin during the Language Movement.
+   বাংলা একাডেমির জন্ম ১৯৫২ সালের ভাষা আন্দোলনের গর্ভে, যখন মানুষ দাবি তুলেছিল বাংলাকে রাষ্ট্রভাষা করার। এর কাজ বাংলা ভাষা ও সাহিত্যের গবেষণা, সংরক্ষণ ও প্রসার। এটি অবস্থিত ঢাকা বিশ্ববিদ্যালয়ের কাছে **বর্ধমান হাউসে** — যে বাড়িটি ভাষা আন্দোলনের সময় ছিল মুখ্যমন্ত্রী নুরুল আমিনের সরকারি বাসভবন।
 
-   **Why the other options are wrong:**
-   - (খ) 1956 — this is the year Muhammad Enamul Haque joined as its first director, not the founding year.
-   - (গ) 1957 and (ঘ) 1958 — no link to its founding.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ১৯৫৬ — এই বছরে মুহম্মদ এনামুল হক প্রথম পরিচালক হিসেবে যোগ দেন, এটি প্রতিষ্ঠার বছর নয়।
+   - (গ) ১৯৫৭ ও (ঘ) ১৯৫৮ — প্রতিষ্ঠার সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam:**
-   - Founded: 3 December 1955, inaugurated by Chief Minister Abu Hussain Sarkar.
-   - Building: Burdwan House, Dhaka.
-   - First director: Muhammad Enamul Haque.
-   - Organises the month-long **Ekushey Book Fair** every February (started in its current form in 1979).
-   - Gives the **Bangla Academy Literary Award** (since 1960).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - প্রতিষ্ঠা: ৩ ডিসেম্বর ১৯৫৫, উদ্বোধন করেন মুখ্যমন্ত্রী আবু হোসেন সরকার।
+   - ভবন: বর্ধমান হাউস, ঢাকা।
+   - প্রথম পরিচালক: মুহম্মদ এনামুল হক।
+   - প্রতি ফেব্রুয়ারিতে মাসব্যাপী **একুশে বইমেলা** আয়োজন করে (বর্তমান রূপে শুরু ১৯৭৯ সালে)।
+   - প্রদান করে **বাংলা একাডেমি সাহিত্য পুরস্কার** (১৯৬০ সাল থেকে)।
 
    </blockquote>
    </details>
