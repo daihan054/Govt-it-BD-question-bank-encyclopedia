@@ -1906,32 +1906,32 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the printed options.** $4x^4 + 1 = (2x^2 + 2x + 1)(2x^2 - 2x + 1)$. Option (d) is the closest, but its first factor has $3x$ instead of $2x$.
+   **সঠিক উত্তর: ছাপা অপশনগুলোর কোনোটিই নয়।** $4x^4 + 1 = (2x^2 + 2x + 1)(2x^2 - 2x + 1)$। (d) অপশনটি সবচেয়ে কাছাকাছি, তবে তার প্রথম উৎপাদকে $2x$-এর জায়গায় $3x$ আছে।
 
-   **Working (add and subtract to make a difference of squares)**
+   **সমাধান (যোগ-বিয়োগ করে বর্গের অন্তর বানিয়ে)**
 
-   - Step 1: $4x^4 + 1 = (2x^2)^2 + 1^2$
-   - Step 2: To complete the square we need the middle term $2 \times 2x^2 \times 1 = 4x^2$. Add and subtract it:
+   - ধাপ ১: $4x^4 + 1 = (2x^2)^2 + 1^2$
+   - ধাপ ২: পূর্ণবর্গ করতে মধ্যপদ $2 \times 2x^2 \times 1 = 4x^2$ দরকার। সেটি যোগ করে আবার বিয়োগ করুন:
      $4x^4 + 1 = (4x^4 + 4x^2 + 1) - 4x^2 = (2x^2 + 1)^2 - (2x)^2$
-   - Step 3: Use $A^2 - B^2 = (A + B)(A - B)$ with $A = 2x^2 + 1$ and $B = 2x$:
+   - ধাপ ৩: $A = 2x^2 + 1$ ও $B = 2x$ ধরে $A^2 - B^2 = (A + B)(A - B)$ প্রয়োগ করুন:
      $= (2x^2 + 2x + 1)(2x^2 - 2x + 1)$
 
-   **Why the printed options are wrong** (each multiplies out to something else)
+   **ছাপা অপশনগুলো কেন ভুল** (প্রতিটি গুণ করলে অন্য কিছু হয়)
 
-   | Option | Expands to |
+   | অপশন | গুণ করলে হয় |
    |---|---|
    | (a) | $4x^4 + 10x^3 + 6x^2 + x - 1$ |
    | (b) | $4x^4 + 12x^3 + 9x^2 - 1$ |
    | (c) | $4x^4 - 5x^2 + 1$ |
    | (d) | $4x^4 + 2x^3 - 2x^2 + x + 1$ |
 
-   Quick test: put $x = 1$. The original gives $4 + 1 = 5$. The correct factors give $5 \times 1 = 5$. Option (d) gives $6 \times 1 = 6$, so it is wrong.
+   দ্রুত পরীক্ষা: $x = 1$ বসান। মূল রাশি দেয় $4 + 1 = 5$। সঠিক উৎপাদকগুলো দেয় $5 \times 1 = 5$। (d) অপশন দেয় $6 \times 1 = 6$, তাই সেটি ভুল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - *Sophie Germain identity*: $a^4 + 4b^4 = (a^2 + 2b^2 + 2ab)(a^2 + 2b^2 - 2ab)$. Here $a = 1$, $b = x$.
-   - Same trick: $x^4 + 4 = (x^2 + 2x + 2)(x^2 - 2x + 2)$; $x^4 + x^2 + 1 = (x^2 + x + 1)(x^2 - x + 1)$.
-   - To check any factor option fast, substitute an easy value like $x = 1$ into both sides.
+   - *সোফি জার্মেইন অভেদ*: $a^4 + 4b^4 = (a^2 + 2b^2 + 2ab)(a^2 + 2b^2 - 2ab)$। এখানে $a = 1$, $b = x$।
+   - একই কৌশল: $x^4 + 4 = (x^2 + 2x + 2)(x^2 - 2x + 2)$; $x^4 + x^2 + 1 = (x^2 + x + 1)(x^2 - x + 1)$।
+   - উৎপাদকের যেকোনো অপশন দ্রুত যাচাই করতে দুই পক্ষেই $x = 1$-এর মতো সহজ মান বসিয়ে দেখুন।
 
    </blockquote>
    </details>
@@ -1948,30 +1948,30 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) c + f(d − 7).** The first 7 days cost a flat $c$ cents. Every day after day 7 costs $f$ cents, and there are $d - 7$ such days.
+   **সঠিক উত্তর: (a) c + f(d − 7)।** প্রথম ৭ দিনের জন্য থোক $c$ সেন্ট লাগে। ৭ দিনের পরের প্রতিটি দিনে লাগে $f$ সেন্ট, আর এমন দিন আছে $d - 7$টি।
 
-   (The question means "for $d$ days"; the letter $d$ is missing in print, and "C" in the options is the same $c$.)
+   (প্রশ্নে বোঝানো হয়েছে “$d$ দিনের জন্য”; ছাপায় $d$ অক্ষরটি বাদ পড়েছে, আর অপশনের “C” মানে সেই $c$-ই।)
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: First week (days 1 to 7): cost $= c$
-   - Step 2: Extra days $= d - 7$ (since $d > 7$)
-   - Step 3: Cost of extra days $= f \times (d - 7)$
-   - Step 4: Total $= c + f(d - 7)$
+   - ধাপ ১: প্রথম সপ্তাহ (১ থেকে ৭ দিন): খরচ $= c$
+   - ধাপ ২: অতিরিক্ত দিন $= d - 7$ (যেহেতু $d > 7$)
+   - ধাপ ৩: অতিরিক্ত দিনের খরচ $= f \times (d - 7)$
+   - ধাপ ৪: মোট $= c + f(d - 7)$
 
-   Example: $c = 100$, $f = 10$, $d = 10$. First week 100, then 3 extra days × 10 = 30. Total 130. Formula: $100 + 10(10 - 7) = 130$. Correct.
+   উদাহরণ: $c = 100$, $f = 10$, $d = 10$। প্রথম সপ্তাহে ১০০, এরপর ৩টি অতিরিক্ত দিন × ১০ = ৩০। মোট ১৩০। সূত্রে: $100 + 10(10 - 7) = 130$। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (b) $c + fd$: charges $f$ for **all** $d$ days, including the first 7 that are already paid by $c$.
-   - (c) $cd$: treats $c$ as a daily rate, but $c$ is for the whole first week.
-   - (d) $cd + f$: same mistake as (c), plus one extra day.
+   - (b) $c + fd$: এখানে **সব** $d$ দিনের জন্যই $f$ ধরা হয়েছে, এমনকি প্রথম ৭ দিনের জন্যও, যার দাম $c$-তেই মেটানো হয়ে গেছে।
+   - (c) $cd$: এখানে $c$-কে দৈনিক হার ধরা হয়েছে, অথচ $c$ হলো পুরো প্রথম সপ্তাহের জন্য।
+   - (d) $cd + f$: (c)-এর মতোই ভুল, তার উপর একটি বাড়তি দিন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "Flat charge for the first $k$ units, then $r$ per extra unit" → cost $= \text{flat} + r(n - k)$ for $n > k$.
-   - Taxi fare, phone bill and parking fee questions use the same pattern.
-   - Always test your formula with small made-up numbers.
+   - “প্রথম $k$ একক পর্যন্ত থোক খরচ, এরপর প্রতি অতিরিক্ত এককে $r$” → $n > k$ হলে খরচ $= \text{থোক} + r(n - k)$।
+   - ট্যাক্সি ভাড়া, ফোন বিল ও পার্কিং ফি-এর প্রশ্নে একই ছকই খাটে।
+   - নিজের বানানো ছোট ছোট সংখ্যা বসিয়ে সবসময় সূত্রটি যাচাই করে নিন।
 
    </blockquote>
    </details>
@@ -1988,29 +1988,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) p + 4.** If the numbers are $x$ and $y$ with $xy = p$, then $(x+2)(y+2) = xy + 2(x+y) + 4$. Subtracting twice the sum $2(x+y)$ leaves $p + 4$.
+   **সঠিক উত্তর: (c) p + ৪।** সংখ্যা দুটি $x$ ও $y$ হলে এবং $xy = p$ হলে $(x+2)(y+2) = xy + 2(x+y) + 4$। এ থেকে যোগফলের দ্বিগুণ $2(x+y)$ বিয়োগ করলে থাকে $p + 4$।
 
-   (The options print the word "times", but the question asks "how much greater", so the intended answer is the amount $p + 4$.)
+   (অপশনে “times” (গুণ) শব্দটি ছাপা হয়েছে, কিন্তু প্রশ্নে জানতে চাওয়া হয়েছে “কত বেশি”, তাই অভিপ্রেত উত্তর হলো পরিমাণ $p + 4$।)
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: New product $= (x + 2)(y + 2) = xy + 2x + 2y + 4$
-   - Step 2: $= p + 2(x + y) + 4$
-   - Step 3: New product $-$ twice the original sum $= p + 2(x+y) + 4 - 2(x+y) = p + 4$
+   - ধাপ ১: নতুন গুণফল $= (x + 2)(y + 2) = xy + 2x + 2y + 4$
+   - ধাপ ২: $= p + 2(x + y) + 4$
+   - ধাপ ৩: নতুন গুণফল $-$ আগের যোগফলের দ্বিগুণ $= p + 2(x+y) + 4 - 2(x+y) = p + 4$
 
-   Example: $x = 3$, $y = 5$, so $p = 15$. New product $= 5 \times 7 = 35$. Twice the sum $= 16$. Difference $= 19 = 15 + 4$. Correct.
+   উদাহরণ: $x = 3$, $y = 5$, তাই $p = 15$। নতুন গুণফল $= 5 \times 7 = 35$। যোগফলের দ্বিগুণ $= 16$। পার্থক্য $= 19 = 15 + 4$। সঠিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) $p$: forgets the $+4$ from $2 \times 2$.
-   - (b) $2p$: no step doubles the product.
-   - (d) $2p + 3$: does not match the expansion.
+   - (a) $p$: $2 \times 2$ থেকে আসা $+4$ বাদ পড়ে গেছে।
+   - (b) $2p$: কোনো ধাপেই গুণফল দ্বিগুণ হয় না।
+   - (d) $2p + 3$: বিস্তৃতির সঙ্গে মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - $(x + a)(y + b) = xy + bx + ay + ab$.
-   - With equal increase $k$: $(x + k)(y + k) = xy + k(x + y) + k^2$.
-   - Plugging in two simple numbers is the quickest way to check an algebra word problem.
+   - $(x + a)(y + b) = xy + bx + ay + ab$।
+   - সমান পরিমাণ $k$ বাড়লে: $(x + k)(y + k) = xy + k(x + y) + k^2$।
+   - বীজগণিতের শব্দ-সমস্যা যাচাইয়ের দ্রুততম উপায় হলো দুটি সহজ সংখ্যা বসিয়ে দেখা।
 
    </blockquote>
    </details>
@@ -2027,33 +2027,33 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) a + b/c.** With positive consecutive integers, $a$ is the biggest whole number and $\frac{b}{c}$ is the only fraction bigger than 1 (bigger number on top, smaller on bottom). So $a + \frac{b}{c}$ wins.
+   **সঠিক উত্তর: (b) a + b/c।** ধনাত্মক পরপর পূর্ণসংখ্যার ক্ষেত্রে $a$ হলো সবচেয়ে বড় পূর্ণসংখ্যা, আর $\frac{b}{c}$ই একমাত্র ভগ্নাংশ যা ১-এর চেয়ে বড় (বড় সংখ্যা উপরে, ছোট সংখ্যা নিচে)। তাই $a + \frac{b}{c}$ই জেতে।
 
-   **Working (with $c = 1, b = 2, a = 3$)**
+   **সমাধান ($c = 1, b = 2, a = 3$ ধরে)**
 
-   | Option | Value |
+   | অপশন | মান |
    |---|---|
    | (a) $c + \frac{b}{a}$ | $1 + \frac{2}{3} = 1.67$ |
    | (b) $a + \frac{b}{c}$ | $3 + \frac{2}{1} = 5$ |
    | (c) $b + \frac{c}{a}$ | $2 + \frac{1}{3} = 2.33$ |
    | (d) $c + \frac{a}{b}$ | $1 + \frac{3}{2} = 2.5$ |
 
-   **General reason:** write $a = c + 2$, $b = c + 1$ with $c \ge 1$.
+   **সাধারণ যুক্তি:** $c \ge 1$ ধরে লিখুন $a = c + 2$, $b = c + 1$।
 
-   - (b) $= (c+2) + \frac{c+1}{c}$, which is **more than** $c + 3$.
-   - (a) $= c + \frac{c+1}{c+2}$, less than $c + 1$.
-   - (c) $= (c+1) + \frac{c}{c+2}$, less than $c + 2$.
-   - (d) $= c + \frac{c+2}{c+1}$, at most $c + 1.5$.
+   - (b) $= (c+2) + \frac{c+1}{c}$, যা $c + 3$-এর **চেয়ে বেশি**।
+   - (a) $= c + \frac{c+1}{c+2}$, যা $c + 1$-এর চেয়ে কম।
+   - (c) $= (c+1) + \frac{c}{c+2}$, যা $c + 2$-এর চেয়ে কম।
+   - (d) $= c + \frac{c+2}{c+1}$, সর্বোচ্চ $c + 1.5$।
 
-   So (b) is always the largest for positive integers.
+   তাই ধনাত্মক পূর্ণসংখ্যার ক্ষেত্রে (b) সবসময়ই সবচেয়ে বড়।
 
-   **One caution:** the question does not say "positive". If the integers were negative (for example $a = -1, b = -2, c = -3$), option (c) would be largest, and $c = 0$ would make $\frac{b}{c}$ undefined. Exam keys assume positive integers, so (b) is the expected answer.
+   **একটি সতর্কতা:** প্রশ্নে “ধনাত্মক” কথাটি বলা নেই। সংখ্যাগুলো ঋণাত্মক হলে (যেমন $a = -1, b = -2, c = -3$) (c) অপশনই সবচেয়ে বড় হতো, আর $c = 0$ হলে $\frac{b}{c}$ সংজ্ঞায়িতই হতো না। পরীক্ষার উত্তরকুঞ্জি ধনাত্মক পূর্ণসংখ্যা ধরেই চলে, তাই (b)ই প্রত্যাশিত উত্তর।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - To make a sum largest, take the biggest whole part and the biggest fraction (biggest top, smallest bottom).
-   - Consecutive integers: $n, n+1, n+2$. Consecutive even/odd: $n, n+2, n+4$.
-   - Test with the smallest easy values (1, 2, 3), but watch for hidden cases like 0 or negatives.
+   - যোগফল সবচেয়ে বড় করতে হলে সবচেয়ে বড় পূর্ণ অংশ আর সবচেয়ে বড় ভগ্নাংশ নিন (লব সবচেয়ে বড়, হর সবচেয়ে ছোট)।
+   - পরপর পূর্ণসংখ্যা: $n, n+1, n+2$। পরপর জোড়/বিজোড়: $n, n+2, n+4$।
+   - সবচেয়ে সহজ ছোট মান (১, ২, ৩) বসিয়ে পরীক্ষা করুন, তবে ০ বা ঋণাত্মকের মতো লুকানো ক্ষেত্রগুলোও খেয়াল রাখুন।
 
    </blockquote>
    </details>
@@ -2070,29 +2070,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 6%.** Let each item cost $x$. Together they cost $2x$. After the rise they cost $1.10x + 1.02x = 2.12x$. The increase is $0.12x$ on $2x$, which is 6%.
+   **সঠিক উত্তর: (c) ৬%।** ধরুন প্রতিটি জিনিসের দাম $x$। একসঙ্গে দাম $2x$। দাম বাড়ার পর হয় $1.10x + 1.02x = 2.12x$। $2x$-এর উপর বৃদ্ধি $0.12x$, অর্থাৎ ৬%।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: Old total $= x + x = 2x$
-   - Step 2: Eggs after a 10% rise $= 1.10x$; apples after a 2% rise $= 1.02x$
-   - Step 3: New total $= 2.12x$
-   - Step 4: Increase $= 2.12x - 2x = 0.12x$
-   - Step 5: Percentage increase $= \frac{0.12x}{2x} \times 100 = 6\%$
+   - ধাপ ১: আগের মোট $= x + x = 2x$
+   - ধাপ ২: ১০% বৃদ্ধির পর ডিম $= 1.10x$; ২% বৃদ্ধির পর আপেল $= 1.02x$
+   - ধাপ ৩: নতুন মোট $= 2.12x$
+   - ধাপ ৪: বৃদ্ধি $= 2.12x - 2x = 0.12x$
+   - ধাপ ৫: শতকরা বৃদ্ধি $= \frac{0.12x}{2x} \times 100 = 6\%$
 
-   Easy numbers: let each cost 100 taka. Old total 200. New total $110 + 102 = 212$. Rise $= 12$ on 200 $= 6\%$.
+   সহজ সংখ্যায়: ধরুন প্রতিটির দাম ১০০ টাকা। আগের মোট ২০০। নতুন মোট $110 + 102 = 212$। বৃদ্ধি $= 12$, ২০০-এর উপর $= 6\%$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) 2%: only the apples' rise.
-   - (b) 10%: only the eggs' rise.
-   - (d) 12%: adds the two percentages ($10 + 2$). Percentages on equal bases are **averaged**, not added.
+   - (a) ২%: কেবল আপেলের বৃদ্ধি।
+   - (b) ১০%: কেবল ডিমের বৃদ্ধি।
+   - (d) ১২%: এখানে দুটি শতকরা হার যোগ করা হয়েছে ($10 + 2$)। সমান ভিত্তির উপর শতকরা হার **গড়** করতে হয়, যোগ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - When two items with **equal** prices rise by $p\%$ and $q\%$, the total rises by $\frac{p + q}{2}\%$.
-   - With **unequal** prices, use a *weighted average*: $\frac{p \cdot A + q \cdot B}{A + B}\%$, where $A, B$ are the original prices.
-   - Two successive rises of $p\%$ then $q\%$ on the same item give $p + q + \frac{pq}{100}\%$ (a different situation).
+   - **সমান** দামের দুটি জিনিসের দাম $p\%$ ও $q\%$ বাড়লে মোট বাড়ে $\frac{p + q}{2}\%$।
+   - দাম **অসমান** হলে *ভারযুক্ত গড়* ব্যবহার করুন: $\frac{p \cdot A + q \cdot B}{A + B}\%$, যেখানে $A, B$ হলো আগের দাম।
+   - একই জিনিসের দামে পরপর $p\%$ ও তারপর $q\%$ বাড়লে মোট বৃদ্ধি $p + q + \frac{pq}{100}\%$ (এটি ভিন্ন পরিস্থিতি)।
 
    </blockquote>
    </details>
@@ -2109,27 +2109,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) n(100 − r)/100.** If $r\%$ are 12 or younger, the rest, $(100 - r)\%$, are older than 12. That percentage of $n$ is $\frac{n(100 - r)}{100}$.
+   **সঠিক উত্তর: (d) n(100 − r)/100।** যদি $r\%$-এর বয়স ১২ বা তার কম হয়, তবে বাকি $(100 - r)\%$-এর বয়স ১২-র বেশি। $n$-এর সেই শতকরা অংশ হলো $\frac{n(100 - r)}{100}$।
 
-   **Working**
+   **সমাধান**
 
-   - Step 1: Percentage older than 12 $= 100 - r$
-   - Step 2: "$k\%$ of $n$" means $\frac{k}{100} \times n$
-   - Step 3: Number older than 12 $= \frac{(100 - r)}{100} \times n = \frac{n(100 - r)}{100}$
+   - ধাপ ১: ১২-র বেশি বয়সীদের শতকরা হার $= 100 - r$
+   - ধাপ ২: “$n$-এর $k\%$” মানে $\frac{k}{100} \times n$
+   - ধাপ ৩: ১২-র বেশি বয়সীদের সংখ্যা $= \frac{(100 - r)}{100} \times n = \frac{n(100 - r)}{100}$
 
-   Example: $n = 200$, $r = 30$. 30% are 12 or younger, so 70% are older: $\frac{200 \times 70}{100} = 140$.
+   উদাহরণ: $n = 200$, $r = 30$। ৩০%-এর বয়স ১২ বা কম, তাই ৭০%-এর বয়স বেশি: $\frac{200 \times 70}{100} = 140$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - (a) $n(1 - r)$: treats $r$ as a decimal (like 0.3), but here $r$ is a percentage (like 30). With $r = 30$ it gives a negative number.
-   - (b) $100(1 - r)$: has no $n$ at all, and is also negative.
-   - (c) $\frac{n(1 - r)}{100}$: mixes "1" (a fraction scale) with $r$ (a percent scale).
+   - (a) $n(1 - r)$: এখানে $r$-কে দশমিক ধরা হয়েছে (যেমন ০.৩), অথচ এখানে $r$ শতকরা হার (যেমন ৩০)। $r = 30$ বসালে এটি ঋণাত্মক সংখ্যা দেয়।
+   - (b) $100(1 - r)$: এতে $n$ই নেই, আর এটিও ঋণাত্মক।
+   - (c) $\frac{n(1 - r)}{100}$: এখানে “১” (ভগ্নাংশের মাপ) আর $r$ (শতকরার মাপ) মিশিয়ে ফেলা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - "$r\%$ of $n$" $= \frac{rn}{100}$; "the rest" $= \frac{(100 - r)n}{100}$.
-   - If $r$ were a decimal fraction (0 to 1), the answer would be $n(1 - r)$ instead. Always check which scale the question uses.
-   - Plug in easy numbers ($n = 100$, $r = 10$) to test each option.
+   - “$n$-এর $r\%$” $= \frac{rn}{100}$; “বাকিটা” $= \frac{(100 - r)n}{100}$।
+   - $r$ যদি দশমিক ভগ্নাংশ হতো (০ থেকে ১), তবে উত্তর হতো $n(1 - r)$। প্রশ্নে কোন মাপ ব্যবহার করা হয়েছে, সবসময় তা দেখে নিন।
+   - সহজ সংখ্যা ($n = 100$, $r = 10$) বসিয়ে প্রতিটি অপশন পরীক্ষা করুন।
 
    </blockquote>
    </details>
