@@ -9844,22 +9844,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: GCC (Gulf Cooperation Council).** The regional alliance of the Arab countries of the Persian Gulf is the **Gulf Cooperation Council**, usually called the **GCC**.
+   **সঠিক উত্তর: জিসিসি (গালফ কোঅপারেশন কাউন্সিল)।** পারস্য উপসাগরীয় আরব দেশগুলোর আঞ্চলিক জোট হলো **উপসাগরীয় সহযোগিতা পরিষদ**, যা সাধারণত **জিসিসি** নামে পরিচিত।
 
-   A *regional alliance* is a group of nearby countries that work together on trade, economy, security and culture. The GCC was formed in **1981**, and its headquarters is in **Riyadh, Saudi Arabia**. It has **six members**, all Arab monarchies on the Persian Gulf:
-   - Saudi Arabia
-   - United Arab Emirates (UAE)
-   - Kuwait
-   - Qatar
-   - Bahrain
-   - Oman
+   *আঞ্চলিক জোট* হলো কাছাকাছি কিছু দেশের সমষ্টি, যারা বাণিজ্য, অর্থনীতি, নিরাপত্তা ও সংস্কৃতিতে একসঙ্গে কাজ করে। জিসিসি গঠিত হয় **১৯৮১** সালে, আর এর সদর দপ্তর **সৌদি আরবের রিয়াদে**। এর **ছয়টি সদস্য**, সবই পারস্য উপসাগরের তীরবর্তী আরব রাজতন্ত্র:
+   - সৌদি আরব
+   - সংযুক্ত আরব আমিরাত (ইউএই)
+   - কুয়েত
+   - কাতার
+   - বাহরাইন
+   - ওমান
 
-   **Remember for the exam**
-   - Full form: **Gulf Cooperation Council**.
-   - Founded: **1981**.
-   - Headquarters: **Riyadh**.
-   - Members: **6** (Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman).
-   - Iran and Iraq also border the Persian Gulf but are **not** GCC members.
+   **পরীক্ষার জন্য মনে রাখুন**
+   - পূর্ণরূপ: **গালফ কোঅপারেশন কাউন্সিল**।
+   - প্রতিষ্ঠা: **১৯৮১**।
+   - সদর দপ্তর: **রিয়াদ**।
+   - সদস্য: **৬** (সৌদি আরব, আমিরাত, কুয়েত, কাতার, বাহরাইন, ওমান)।
+   - ইরান ও ইরাকও পারস্য উপসাগরঘেঁষা, তবে তারা জিসিসির সদস্য **নয়**।
 
    </blockquote>
    </details>
@@ -9871,19 +9871,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: London.** Trafalgar Square is a famous public square in central **London** (in the City of Westminster), United Kingdom.
+   **সঠিক উত্তর: লন্ডন।** ট্রাফালগার স্কয়ার যুক্তরাজ্যের **লন্ডনের** কেন্দ্রস্থলে (সিটি অব ওয়েস্টমিনস্টারে) অবস্থিত একটি বিখ্যাত উন্মুক্ত চত্বর।
 
-   The square is named after the **Battle of Trafalgar** (21 October 1805), a British naval victory over the fleets of France and Spain off Cape Trafalgar in Spain. The British commander, Admiral **Horatio Nelson**, was killed in that battle. **Nelson's Column**, a tall column with Nelson's statue on top, stands in the middle of the square and is guarded by four large bronze lions. The **National Gallery** (a major art museum) stands on the north side of the square.
+   চত্বরটির নামকরণ **ট্রাফালগারের যুদ্ধ** (২১ অক্টোবর ১৮০৫) থেকে— স্পেনের কেপ ট্রাফালগারের অদূরে ফ্রান্স ও স্পেনের নৌবহরের বিরুদ্ধে ব্রিটিশ নৌ-বিজয়। ওই যুদ্ধে ব্রিটিশ সেনাপতি অ্যাডমিরাল **হোরেশিও নেলসন** নিহত হন। চত্বরের মাঝখানে দাঁড়িয়ে আছে **নেলসনস কলাম**, যার চূড়ায় নেলসনের মূর্তি, আর পাহারায় চারটি বড় ব্রোঞ্জের সিংহ। চত্বরের উত্তর পাশে আছে **ন্যাশনাল গ্যালারি** (একটি প্রধান চিত্রকলা জাদুঘর)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Famous square | City |
+   | বিখ্যাত চত্বর | শহর |
    |---|---|
-   | Trafalgar Square | London |
-   | Tiananmen Square | Beijing |
-   | Red Square | Moscow |
-   | Tahrir Square | Cairo |
-   | Times Square | New York |
+   | ট্রাফালগার স্কয়ার | লন্ডন |
+   | তিয়েনআনমেন স্কয়ার | বেইজিং |
+   | রেড স্কয়ার | মস্কো |
+   | তাহরির স্কয়ার | কায়রো |
+   | টাইমস স্কয়ার | নিউইয়র্ক |
 
    </blockquote>
    </details>
@@ -9901,24 +9901,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Sergey Lavrov.** Sergey Lavrov has been Russia's Minister of Foreign Affairs since 2004, so he held the post at the time of this December 2022 exam (and he still held it in late 2025).
+   **সঠিক উত্তর: (a) সের্গেই ল্যাভরভ।** সের্গেই ল্যাভরভ ২০০৪ সাল থেকে রাশিয়ার পররাষ্ট্রমন্ত্রী, তাই ২০২২ সালের ডিসেম্বরে এই পরীক্ষার সময়ও তিনিই পদে ছিলেন (এবং ২০২৫ সালের শেষেও তিনিই ছিলেন)।
 
-   A *foreign minister* is the cabinet member who runs a country's relations with other countries: talks, treaties and embassies. President Vladimir Putin appointed Lavrov in 2004. Before that he was Russia's Permanent Representative (ambassador) to the United Nations in New York. Because he has served so long, he is one of the best-known diplomats in the world and appears often in news about the Russia–Ukraine war.
+   *পররাষ্ট্রমন্ত্রী* হলেন মন্ত্রিসভার সেই সদস্য, যিনি অন্য দেশের সঙ্গে নিজ দেশের সম্পর্ক সামলান: আলোচনা, চুক্তি ও দূতাবাস। প্রেসিডেন্ট ভ্লাদিমির পুতিন ২০০৪ সালে ল্যাভরভকে নিয়োগ দেন। তার আগে তিনি ছিলেন নিউইয়র্কে জাতিসংঘে রাশিয়ার স্থায়ী প্রতিনিধি (রাষ্ট্রদূত)। এত দীর্ঘ সময় দায়িত্ব পালনের কারণে তিনি বিশ্বের অন্যতম পরিচিত কূটনীতিক এবং রাশিয়া-ইউক্রেন যুদ্ধের খবরে প্রায়ই তাঁর নাম আসে।
 
-   **Why the other options are wrong:**
-   - (b) Ivar Igor — not a Russian minister; it looks like a garbled form of Igor Ivanov, who was Lavrov's predecessor (1998–2004).
-   - (c) Sergei Shoigu — he was Russia's **Defence** Minister (2012 to May 2024), not foreign minister. In 2024 Andrei Belousov replaced him and Shoigu became Secretary of the Security Council.
-   - (d) Dmytro Kuleba — he was **Ukraine's** foreign minister (until September 2024), not Russia's.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) ইভার ইগর — রাশিয়ার কোনো মন্ত্রী নন; দেখে মনে হয় এটি ইগর ইভানভ নামের বিকৃত রূপ, যিনি ল্যাভরভের পূর্বসূরি ছিলেন (১৯৯৮-২০০৪)।
+   - (c) সের্গেই শোইগু — তিনি ছিলেন রাশিয়ার **প্রতিরক্ষা** মন্ত্রী (২০১২ থেকে মে ২০২৪), পররাষ্ট্রমন্ত্রী নন। ২০২৪ সালে আন্দ্রেই বেলোউসভ তাঁর জায়গা নেন এবং শোইগু হন নিরাপত্তা পরিষদের সচিব।
+   - (d) দিমিত্রো কুলেবা — তিনি ছিলেন **ইউক্রেনের** পররাষ্ট্রমন্ত্রী (২০২৪ সালের সেপ্টেম্বর পর্যন্ত), রাশিয়ার নন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Person | Post (as of the 2022 exam) |
+   | ব্যক্তি | পদ (২০২২ সালের পরীক্ষার সময় অনুযায়ী) |
    |---|---|
-   | Vladimir Putin | President of Russia |
-   | Sergey Lavrov | Foreign Minister of Russia (since 2004) |
-   | Sergei Shoigu | Defence Minister of Russia (until May 2024) |
-   | Dmytro Kuleba | Foreign Minister of Ukraine (until Sept 2024) |
-   | Volodymyr Zelenskyy | President of Ukraine |
+   | ভ্লাদিমির পুতিন | রাশিয়ার প্রেসিডেন্ট |
+   | সের্গেই ল্যাভরভ | রাশিয়ার পররাষ্ট্রমন্ত্রী (২০০৪ থেকে) |
+   | সের্গেই শোইগু | রাশিয়ার প্রতিরক্ষামন্ত্রী (মে ২০২৪ পর্যন্ত) |
+   | দিমিত্রো কুলেবা | ইউক্রেনের পররাষ্ট্রমন্ত্রী (সেপ্টেম্বর ২০২৪ পর্যন্ত) |
+   | ভলোদিমির জেলেনস্কি | ইউক্রেনের প্রেসিডেন্ট |
 
    </blockquote>
    </details>
@@ -9936,20 +9936,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) 1949.** NATO (North Atlantic Treaty Organization) was created when 12 countries signed the North Atlantic Treaty in Washington, D.C. on **4 April 1949**.
+   **সঠিক উত্তর: (ক) ১৯৪৯।** **১৯৪৯ সালের ৪ এপ্রিল** ওয়াশিংটন, ডি.সি.-তে ১২টি দেশ উত্তর আটলান্টিক চুক্তিতে স্বাক্ষর করলে ন্যাটো (উত্তর আটলান্টিক চুক্তি সংস্থা) গঠিত হয়।
 
-   NATO is a *military alliance*: a group of countries that promise to defend each other. Its key rule is **Article 5**, which says an armed attack on one member is treated as an attack on all. It was formed after World War II, at the start of the Cold War, to protect Western Europe and North America against the Soviet Union. The 12 founders were Belgium, Canada, Denmark, France, Iceland, Italy, Luxembourg, the Netherlands, Norway, Portugal, the United Kingdom and the United States. Its headquarters is in **Brussels, Belgium**.
+   ন্যাটো একটি *সামরিক জোট*: এমন কিছু দেশের সমষ্টি, যারা পরস্পরকে রক্ষার প্রতিশ্রুতি দেয়। এর মূল নিয়ম **ধারা ৫**, যেখানে বলা আছে এক সদস্যের ওপর সশস্ত্র হামলাকে সব সদস্যের ওপর হামলা হিসেবে গণ্য করা হবে। দ্বিতীয় বিশ্বযুদ্ধের পর, স্নায়ুযুদ্ধের শুরুতে, সোভিয়েত ইউনিয়নের বিরুদ্ধে পশ্চিম ইউরোপ ও উত্তর আমেরিকাকে রক্ষার জন্য এটি গঠিত হয়। ১২ প্রতিষ্ঠাতা দেশ ছিল বেলজিয়াম, কানাডা, ডেনমার্ক, ফ্রান্স, আইসল্যান্ড, ইতালি, লুক্সেমবার্গ, নেদারল্যান্ডস, নরওয়ে, পর্তুগাল, যুক্তরাজ্য ও যুক্তরাষ্ট্র। এর সদর দপ্তর **বেলজিয়ামের ব্রাসেলসে**।
 
-   **Why the other options are wrong:**
-   - (খ) 1954 — the year SEATO (South-East Asia Treaty Organization) was formed, not NATO.
-   - (গ) 1955 — the year the Soviet-led **Warsaw Pact** was formed, as a reply to NATO.
-   - (ঘ) 1956 — not linked to NATO's founding.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) ১৯৫৪ — এ বছর গঠিত হয় সিয়াটো (দক্ষিণ-পূর্ব এশিয়া চুক্তি সংস্থা), ন্যাটো নয়।
+   - (গ) ১৯৫৫ — এ বছর ন্যাটোর জবাবে গঠিত হয় সোভিয়েত নেতৃত্বাধীন **ওয়ারশ চুক্তি**।
+   - (ঘ) ১৯৫৬ — ন্যাটো প্রতিষ্ঠার সঙ্গে সম্পর্কহীন।
 
-   **Remember for the exam:**
-   - Treaty signed: 4 April 1949, Washington D.C. — founding members: 12.
-   - Headquarters: Brussels, Belgium.
-   - Members: 30 at the time of this 2022 exam; Finland joined in 2023 and Sweden in 2024, making 32.
-   - Rival bloc in the Cold War: Warsaw Pact (1955), dissolved in 1991.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - চুক্তি স্বাক্ষর: ৪ এপ্রিল ১৯৪৯, ওয়াশিংটন ডি.সি. — প্রতিষ্ঠাতা সদস্য: ১২।
+   - সদর দপ্তর: ব্রাসেলস, বেলজিয়াম।
+   - সদস্য: ২০২২ সালের এই পরীক্ষার সময় ৩০; ফিনল্যান্ড যোগ দেয় ২০২৩ সালে ও সুইডেন ২০২৪ সালে, ফলে হয় ৩২।
+   - স্নায়ুযুদ্ধের প্রতিদ্বন্দ্বী জোট: ওয়ারশ চুক্তি (১৯৫৫), বিলুপ্ত হয় ১৯৯১ সালে।
 
    </blockquote>
    </details>
@@ -9967,22 +9967,22 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Germany.** Only the five **permanent members** of the UN Security Council have veto power, and Germany is not one of them.
+   **সঠিক উত্তর: (ঘ) জার্মানি।** জাতিসংঘ নিরাপত্তা পরিষদের কেবল পাঁচ **স্থায়ী সদস্যেরই** ভেটো ক্ষমতা আছে, আর জার্মানি তাদের একজন নয়।
 
-   The UN Security Council has 15 members. Five are *permanent* (they never leave): **China, France, Russia, the United Kingdom and the United States** — often called the **P5**. The other 10 are *non-permanent* members, elected by the General Assembly for two-year terms. A *veto* means "I forbid": if any one P5 member votes "no" on an important (non-procedural) resolution, that resolution fails, even if all the other members vote "yes". Abstaining or being absent does not count as a veto.
+   জাতিসংঘ নিরাপত্তা পরিষদের সদস্য ১৫ জন। এর মধ্যে পাঁচজন *স্থায়ী* (তাঁরা কখনো বাদ পড়েন না): **চীন, ফ্রান্স, রাশিয়া, যুক্তরাজ্য ও যুক্তরাষ্ট্র**— যাঁদের প্রায়ই বলা হয় **পি৫**। বাকি ১০ জন *অস্থায়ী* সদস্য, যাঁদের সাধারণ পরিষদ দুই বছর মেয়াদে নির্বাচিত করে। *ভেটো* মানে “আমি নিষেধ করছি”: কোনো গুরুত্বপূর্ণ (পদ্ধতিগত নয় এমন) প্রস্তাবে পি৫-এর যেকোনো একজন “না” ভোট দিলে সেই প্রস্তাব বাতিল হয়ে যায়, বাকি সবাই “হ্যাঁ” বললেও। ভোটদানে বিরত থাকা বা অনুপস্থিত থাকা ভেটো হিসেবে গণ্য হয় না।
 
-   **Why the other options are wrong:**
-   - (ক) USA, (খ) UK, (গ) Russia — all three are permanent members, so all three have the veto.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) যুক্তরাষ্ট্র, (খ) যুক্তরাজ্য, (গ) রাশিয়া — তিনটিই স্থায়ী সদস্য, তাই তিনটিরই ভেটো আছে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Point | Fact |
+   | বিষয় | তথ্য |
    |---|---|
-   | Total Security Council members | 15 |
-   | Permanent members (veto holders) | 5 — China, France, Russia, UK, USA |
-   | Non-permanent members | 10, elected for 2 years |
-   | Votes needed to pass a resolution | 9, with no P5 veto |
-   | Countries seeking a permanent seat (G4) | Germany, Japan, India, Brazil |
+   | নিরাপত্তা পরিষদের মোট সদস্য | ১৫ |
+   | স্থায়ী সদস্য (ভেটোধারী) | ৫ — চীন, ফ্রান্স, রাশিয়া, যুক্তরাজ্য, যুক্তরাষ্ট্র |
+   | অস্থায়ী সদস্য | ১০, ২ বছরের জন্য নির্বাচিত |
+   | প্রস্তাব পাসের জন্য প্রয়োজনীয় ভোট | ৯, এবং পি৫-এর কোনো ভেটো না থাকা |
+   | স্থায়ী আসনপ্রত্যাশী দেশ (জি৪) | জার্মানি, জাপান, ভারত, ব্রাজিল |
 
    </blockquote>
    </details>
@@ -10000,20 +10000,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (গ) Sweden.** The G7 (Group of Seven) has exactly seven member countries — Canada, France, Germany, Italy, Japan, the United Kingdom and the United States — and Sweden is not one of them.
+   **সঠিক উত্তর: (গ) সুইডেন।** জি৭-এর (গ্রুপ অব সেভেন) সদস্য ঠিক সাতটি দেশ— কানাডা, ফ্রান্স, জার্মানি, ইতালি, জাপান, যুক্তরাজ্য ও যুক্তরাষ্ট্র— আর সুইডেন তাদের একটি নয়।
 
-   The G7 is an informal club of large, rich, industrialised democracies. Their leaders meet once a year at a summit to talk about the world economy, security, climate and other big issues. It has no permanent office or charter. The **European Union** also takes part in every meeting, but it is not counted as one of the "seven". Russia joined in the late 1990s (making it the G8) but was suspended in 2014 after it annexed Crimea, so the group went back to being the G7.
+   জি৭ হলো বড়, ধনী ও শিল্পোন্নত গণতান্ত্রিক দেশগুলোর একটি অনানুষ্ঠানিক ক্লাব। এদের নেতারা বছরে একবার শীর্ষ সম্মেলনে বসে বিশ্ব অর্থনীতি, নিরাপত্তা, জলবায়ুসহ বড় বিষয়গুলো নিয়ে আলোচনা করেন। এর কোনো স্থায়ী দপ্তর বা সনদ নেই। **ইউরোপীয় ইউনিয়নও** প্রতিটি সভায় অংশ নেয়, তবে “সাত”-এর একটি হিসেবে গোনা হয় না। রাশিয়া নব্বইয়ের দশকের শেষে যোগ দিয়েছিল (তখন এটি হয় জি৮), কিন্তু ২০১৪ সালে ক্রিমিয়া দখলের পর তার সদস্যপদ স্থগিত করা হয়, ফলে জোটটি আবার জি৭-এ ফিরে যায়।
 
-   **Why the other options are wrong:**
-   - (ক) Canada — a G7 member (joined in 1976).
-   - (খ) Italy — a G7 member.
-   - (ঘ) Japan — a G7 member and the only Asian member.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) কানাডা — জি৭ সদস্য (যোগ দেয় ১৯৭৬ সালে)।
+   - (খ) ইতালি — জি৭ সদস্য।
+   - (ঘ) জাপান — জি৭ সদস্য এবং একমাত্র এশীয় সদস্য।
 
-   **Remember for the exam:**
-   - G7 members: USA, UK, France, Germany, Italy, Canada, Japan (+ EU as a participant).
-   - Only Asian member: Japan.
-   - G8 = G7 + Russia; Russia was suspended in 2014.
-   - G20 is a bigger group of 19 countries plus the EU (and the African Union since 2023).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - জি৭ সদস্য: যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, জার্মানি, ইতালি, কানাডা, জাপান (+ অংশগ্রহণকারী হিসেবে ইইউ)।
+   - একমাত্র এশীয় সদস্য: জাপান।
+   - জি৮ = জি৭ + রাশিয়া; রাশিয়ার সদস্যপদ স্থগিত হয় ২০১৪ সালে।
+   - জি২০ আরও বড় জোট— ১৯টি দেশ ও ইইউ (এবং ২০২৩ সাল থেকে আফ্রিকান ইউনিয়ন)।
 
    </blockquote>
    </details>
