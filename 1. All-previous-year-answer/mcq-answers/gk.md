@@ -14571,27 +14571,27 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) Water.** Water has the highest specific heat of the four — about 4200 J kg⁻¹ K⁻¹.
+   **সঠিক উত্তর: (খ) পানি।** চারটির মধ্যে পানির আপেক্ষিক তাপই সবচেয়ে বেশি — প্রায় ৪২০০ J kg⁻¹ K⁻¹।
 
-   *Specific heat* (specific heat capacity) is the heat needed to raise the temperature of 1 kg of a substance by 1 kelvin (or 1°C). A high value means the substance warms up and cools down slowly. Water needs about 4200 J for this, far more than the other options.
+   *আপেক্ষিক তাপ* (আপেক্ষিক তাপধারণ ক্ষমতা) হলো কোনো পদার্থের ১ কেজি ভরের তাপমাত্রা ১ কেলভিন (বা ১°C) বাড়াতে যে তাপ লাগে, তা। মান বেশি হলে বুঝতে হবে পদার্থটি ধীরে গরম হয় ও ধীরে ঠান্ডা হয়। পানির এ জন্য লাগে প্রায় ৪২০০ J, যা বাকি অপশনগুলোর তুলনায় অনেক বেশি।
 
-   | Substance | Specific heat (J kg⁻¹ K⁻¹, approx.) |
+   | পদার্থ | আপেক্ষিক তাপ (J kg⁻¹ K⁻¹, আনুমানিক) |
    |---|---|
-   | Water | 4186 |
-   | Air (dry) | 1005 |
-   | Iron | 449 |
-   | Copper | 385 |
+   | পানি | ৪১৮৬ |
+   | বাতাস (শুষ্ক) | ১০০৫ |
+   | লোহা | ৪৪৯ |
+   | তামা | ৩৮৫ |
 
-   **Why the other options are wrong:**
-   - (ক) Air — about 1005, roughly a quarter of water's value.
-   - (গ) Iron — about 449.
-   - (ঘ) Copper — about 385, the lowest here; that is why copper heats up quickly and is used in cooking pots and heat exchangers.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) বাতাস — প্রায় ১০০৫, অর্থাৎ পানির প্রায় এক-চতুর্থাংশ।
+   - (গ) লোহা — প্রায় ৪৪৯।
+   - (ঘ) তামা — প্রায় ৩৮৫, এখানে সবচেয়ে কম; এ কারণেই তামা দ্রুত গরম হয় এবং রান্নার পাত্র ও তাপ বিনিময়কারী যন্ত্রে ব্যবহৃত হয়।
 
-   **Remember for the exam:**
-   - Because of water's high specific heat, sea and coastal areas have mild weather, and **land breeze / sea breeze** form.
-   - Water is used in car radiators and hot-water bags for the same reason.
-   - Among common liquids water has a very high specific heat; among elements, hydrogen gas has the highest.
-   - SI unit of specific heat: J kg⁻¹ K⁻¹.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - পানির আপেক্ষিক তাপ বেশি বলেই সমুদ্র ও উপকূলীয় এলাকার আবহাওয়া নাতিশীতোষ্ণ হয় এবং **স্থলবায়ু / সমুদ্রবায়ু** তৈরি হয়।
+   - একই কারণে গাড়ির রেডিয়েটরে ও গরম পানির ব্যাগে পানি ব্যবহৃত হয়।
+   - প্রচলিত তরলগুলোর মধ্যে পানির আপেক্ষিক তাপ অত্যন্ত বেশি; মৌলগুলোর মধ্যে হাইড্রোজেন গ্যাসের সবচেয়ে বেশি।
+   - আপেক্ষিক তাপের এসআই একক: J kg⁻¹ K⁻¹।
 
    </blockquote>
    </details>
@@ -14609,24 +14609,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 3.** Hydrogen has three natural isotopes: protium, deuterium and tritium.
+   **সঠিক উত্তর: (খ) ৩।** হাইড্রোজেনের প্রাকৃতিক আইসোটোপ তিনটি: প্রোটিয়াম, ডিউটেরিয়াম ও ট্রিটিয়াম।
 
-   *Isotopes* are atoms of the same element that have the same number of protons but a different number of neutrons. Every hydrogen atom has 1 proton. The three isotopes differ only in neutrons:
+   *আইসোটোপ* হলো একই মৌলের এমন পরমাণু, যাদের প্রোটন সংখ্যা সমান কিন্তু নিউট্রন সংখ্যা ভিন্ন। হাইড্রোজেনের প্রতিটি পরমাণুতে ১টি প্রোটন থাকে। তিনটি আইসোটোপের পার্থক্য কেবল নিউট্রনে:
 
-   | Isotope | Symbol | Neutrons | Note |
+   | আইসোটোপ | প্রতীক | নিউট্রন | মন্তব্য |
    |---|---|---|---|
-   | Protium | ¹H | 0 | About 99.98% of all hydrogen; stable |
-   | Deuterium | ²H or D | 1 | Stable; about 0.015%; forms **heavy water** (D₂O) |
-   | Tritium | ³H or T | 2 | **Radioactive**, half-life about 12.3 years; forms in tiny traces when cosmic rays hit the air |
+   | প্রোটিয়াম | ¹H | ০ | সমস্ত হাইড্রোজেনের প্রায় ৯৯.৯৮%; স্থিতিশীল |
+   | ডিউটেরিয়াম | ²H বা D | ১ | স্থিতিশীল; প্রায় ০.০১৫%; **ভারী পানি** (D₂O) গঠন করে |
+   | ট্রিটিয়াম | ³H বা T | ২ | **তেজস্ক্রিয়**, অর্ধায়ু প্রায় ১২.৩ বছর; মহাজাগতিক রশ্মি বাতাসে আঘাত করলে অতি সামান্য পরিমাণে তৈরি হয় |
 
-   **Why the other options are wrong:**
-   - (ক) 2 — leaves out tritium, which does occur in nature in trace amounts.
-   - (গ) 4 and (ঘ) 5 — heavier hydrogen isotopes (⁴H and above) are made only in laboratories and decay almost instantly; they are not found in nature.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ২ — এতে ট্রিটিয়াম বাদ পড়ে, অথচ প্রকৃতিতে অতি সামান্য পরিমাণে হলেও ট্রিটিয়াম থাকে।
+   - (গ) ৪ ও (ঘ) ৫ — আরও ভারী হাইড্রোজেন আইসোটোপ (⁴H ও তার ওপরে) কেবল গবেষণাগারেই তৈরি হয় এবং প্রায় সঙ্গে সঙ্গেই ক্ষয়ে যায়; প্রকৃতিতে এদের পাওয়া যায় না।
 
-   **Remember for the exam:**
-   - Protium is the only atom with **no neutron**.
-   - Heavy water (D₂O) is used as a **moderator** in some nuclear reactors.
-   - Deuterium and tritium are the fuel of nuclear **fusion** (hydrogen bomb, the Sun-like reactions).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - প্রোটিয়ামই একমাত্র পরমাণু, যার **কোনো নিউট্রন নেই**।
+   - ভারী পানি (D₂O) কিছু পারমাণবিক চুল্লিতে **মডারেটর** হিসেবে ব্যবহৃত হয়।
+   - ডিউটেরিয়াম ও ট্রিটিয়াম পারমাণবিক **ফিউশনের** জ্বালানি (হাইড্রোজেন বোমা, সূর্যের মতো বিক্রিয়া)।
 
    </blockquote>
    </details>
@@ -14644,19 +14644,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 4°C.** Water is densest at about 4°C (more exactly 3.98°C), where 1 cm³ weighs about 1 g (1000 kg/m³).
+   **সঠিক উত্তর: (খ) ৪°C।** প্রায় ৪° সেলসিয়াসে (আরও নির্দিষ্টভাবে ৩.৯৮°C) পানির ঘনত্ব সর্বোচ্চ, যখন ১ ঘন সেন্টিমিটার পানির ভর প্রায় ১ গ্রাম (১০০০ kg/m³)।
 
-   Most liquids shrink steadily as they cool. Water shrinks only until 4°C. Below 4°C it starts to **expand** again until it freezes at 0°C. This unusual behaviour is called the **anomalous expansion of water**. It happens because, near freezing, water molecules start to arrange in an open, ice-like network held by hydrogen bonds, which takes more space.
+   বেশির ভাগ তরল ঠান্ডা হওয়ার সঙ্গে সঙ্গে ক্রমাগত সংকুচিত হয়। পানি সংকুচিত হয় কেবল ৪°C পর্যন্ত। ৪°C-এর নিচে এটি আবার **প্রসারিত** হতে শুরু করে, যতক্ষণ না ০°C-এ জমে যায়। এই অস্বাভাবিক আচরণকে বলা হয় **পানির ব্যতিক্রমী প্রসারণ**। এর কারণ, হিমাঙ্কের কাছাকাছি গিয়ে পানির অণুগুলো হাইড্রোজেন বন্ধনে আটকে বরফের মতো ফাঁকা কাঠামোয় সাজতে শুরু করে, যাতে বেশি জায়গা লাগে।
 
-   **Why the other options are wrong:**
-   - (ক) 10°C — water is still shrinking as it cools from 10°C to 4°C, so it is less dense at 10°C.
-   - (গ) 85°C and (ঘ) 100°C — hot water has expanded a lot, so its density is lower.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ১০°C — ১০°C থেকে ৪°C পর্যন্ত ঠান্ডা হতে হতে পানি তখনো সংকুচিত হচ্ছে, তাই ১০°C-এ ঘনত্ব কম।
+   - (গ) ৮৫°C ও (ঘ) ১০০°C — গরম পানি অনেকটা প্রসারিত হয়ে যায়, তাই এর ঘনত্ব আরও কম।
 
-   **Remember for the exam:**
-   - Ice is about 9% less dense than liquid water, so **ice floats**.
-   - In winter the deep water of a lake stays at about 4°C while the surface freezes, so fish survive.
-   - Water pipes burst in very cold countries because water expands on freezing.
-   - Freezing point 0°C (273 K), boiling point 100°C (373 K) at normal pressure.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - বরফের ঘনত্ব তরল পানির চেয়ে প্রায় ৯% কম, তাই **বরফ ভাসে**।
+   - শীতকালে হ্রদের উপরিভাগ জমে গেলেও গভীরের পানি প্রায় ৪°C-এ থাকে, ফলে মাছ বেঁচে যায়।
+   - অত্যন্ত শীতপ্রধান দেশে পানির পাইপ ফেটে যায়, কারণ জমে যাওয়ার সময় পানি প্রসারিত হয়।
+   - স্বাভাবিক চাপে হিমাঙ্ক ০°C (২৭৩ K), স্ফুটনাঙ্ক ১০০°C (৩৭৩ K)।
 
    </blockquote>
    </details>
@@ -14674,28 +14674,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) $Ca(OCl)Cl$.** Bleaching powder is *calcium oxychloride* (also called chlorinated lime), usually written $Ca(OCl)Cl$ or $CaOCl_2$.
+   **সঠিক উত্তর: (ক) $Ca(OCl)Cl$।** ব্লিচিং পাউডার হলো *ক্যালসিয়াম অক্সিক্লোরাইড* (একে ক্লোরিনেটেড লাইমও বলা হয়), সাধারণত লেখা হয় $Ca(OCl)Cl$ বা $CaOCl_2$।
 
-   It is made by passing chlorine gas over dry slaked lime: $Ca(OH)_2 + Cl_2 \rightarrow Ca(OCl)Cl + H_2O$. The formula shows one chlorine attached to calcium and one attached through oxygen (the hypochlorite part, OCl). In water it slowly releases chlorine, which kills germs and removes colour. Commercial bleaching powder is really a mixture whose active part is calcium hypochlorite, $Ca(OCl)_2$.
+   শুকনো কলিচুনের ওপর দিয়ে ক্লোরিন গ্যাস চালনা করে এটি তৈরি করা হয়: $Ca(OH)_2 + Cl_2 \rightarrow Ca(OCl)Cl + H_2O$। সংকেতটি দেখায় একটি ক্লোরিন সরাসরি ক্যালসিয়ামের সঙ্গে যুক্ত, আর একটি যুক্ত অক্সিজেনের মাধ্যমে (হাইপোক্লোরাইট অংশ, OCl)। পানিতে এটি ধীরে ধীরে ক্লোরিন ছাড়ে, যা জীবাণু মারে ও রং দূর করে। বাজারের ব্লিচিং পাউডার আসলে একটি মিশ্রণ, যার সক্রিয় অংশ ক্যালসিয়াম হাইপোক্লোরাইট, $Ca(OCl)_2$।
 
-   **Why the other options are wrong:**
-   - (খ) $C_6H_6O$ — this is phenol (carbolic acid), a disinfectant, not bleaching powder.
-   - (গ) $CaCO_3$ — calcium carbonate: limestone, marble, chalk.
-   - (ঘ) $HCl$ — hydrochloric acid.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (খ) $C_6H_6O$ — এটি ফেনল (কার্বলিক অ্যাসিড), একটি জীবাণুনাশক, ব্লিচিং পাউডার নয়।
+   - (গ) $CaCO_3$ — ক্যালসিয়াম কার্বনেট: চুনাপাথর, মার্বেল, খড়ি।
+   - (ঘ) $HCl$ — হাইড্রোক্লোরিক অ্যাসিড।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Common name | Formula |
+   | প্রচলিত নাম | সংকেত |
    |---|---|
-   | Bleaching powder | $Ca(OCl)Cl$ / $CaOCl_2$ |
-   | Baking soda | $NaHCO_3$ |
-   | Washing soda | $Na_2CO_3 \cdot 10H_2O$ |
-   | Quicklime | $CaO$ |
-   | Slaked lime | $Ca(OH)_2$ |
-   | Plaster of Paris | $CaSO_4 \cdot \frac{1}{2}H_2O$ |
-   | Caustic soda | $NaOH$ |
+   | ব্লিচিং পাউডার | $Ca(OCl)Cl$ / $CaOCl_2$ |
+   | বেকিং সোডা | $NaHCO_3$ |
+   | ওয়াশিং সোডা | $Na_2CO_3 \cdot 10H_2O$ |
+   | কুইকলাইম (পোড়া চুন) | $CaO$ |
+   | স্লেকড লাইম (কলিচুন) | $Ca(OH)_2$ |
+   | প্লাস্টার অব প্যারিস | $CaSO_4 \cdot \frac{1}{2}H_2O$ |
+   | কস্টিক সোডা | $NaOH$ |
 
-   - Uses of bleaching powder: purifying drinking water, bleaching cotton and paper, disinfecting.
+   - ব্লিচিং পাউডারের ব্যবহার: খাবার পানি বিশুদ্ধকরণ, সুতি কাপড় ও কাগজ ব্লিচ করা, জীবাণুমুক্তকরণ।
 
    </blockquote>
    </details>
@@ -14713,20 +14713,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) Yellow.** Chlorophyll absorbs red and blue light strongly but absorbs very little yellow-green light, so photosynthesis is weakest in yellow (and green) light.
+   **সঠিক উত্তর: (ঘ) হলুদ।** ক্লোরোফিল লাল ও নীল আলো জোরালোভাবে শোষণ করে, কিন্তু হলুদ-সবুজ আলো খুব সামান্যই শোষণ করে, তাই হলুদ (ও সবুজ) আলোয় সালোকসংশ্লেষণ সবচেয়ে দুর্বল হয়।
 
-   *Photosynthesis* is the process in which green plants use light energy, carbon dioxide and water to make glucose and release oxygen. The light is caught by the green pigment **chlorophyll**. Light that is not absorbed cannot be used. Chlorophyll's absorption peaks are in the **blue (about 430–450 nm)** and **red (about 640–680 nm)** parts of the spectrum. The middle part — green and yellow — is mostly reflected or passed through; that reflected green light is why leaves look green.
+   *সালোকসংশ্লেষণ* হলো সেই প্রক্রিয়া, যাতে সবুজ উদ্ভিদ আলোকশক্তি, কার্বন ডাই-অক্সাইড ও পানি ব্যবহার করে গ্লুকোজ তৈরি করে এবং অক্সিজেন ছাড়ে। আলো ধরে রাখে সবুজ রঞ্জক **ক্লোরোফিল**। যে আলো শোষিত হয় না, তা কাজে লাগানো যায় না। ক্লোরোফিলের শোষণ সর্বোচ্চ হয় বর্ণালির **নীল (প্রায় ৪৩০-৪৫০ ন্যানোমিটার)** ও **লাল (প্রায় ৬৪০-৬৮০ ন্যানোমিটার)** অংশে। মাঝের অংশ — সবুজ ও হলুদ — বেশির ভাগই প্রতিফলিত হয় বা ভেদ করে চলে যায়; সেই প্রতিফলিত সবুজ আলোর কারণেই পাতা সবুজ দেখায়।
 
-   **Why the other options are wrong:**
-   - (ক) Red — the best light for photosynthesis; chlorophyll absorbs it strongly.
-   - (খ) Blue — the second strong absorption peak; photosynthesis is high.
-   - (গ) Orange — lies close to red and is absorbed fairly well.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) লাল — সালোকসংশ্লেষণের জন্য সবচেয়ে ভালো আলো; ক্লোরোফিল একে জোরালোভাবে শোষণ করে।
+   - (খ) নীল — শোষণের দ্বিতীয় সর্বোচ্চ শিখর; এতে সালোকসংশ্লেষণ বেশি হয়।
+   - (গ) কমলা — লালের কাছাকাছি, তাই মোটামুটি ভালোভাবেই শোষিত হয়।
 
-   **Remember for the exam:**
-   - Most effective light: **red**, then blue. Least effective: **green** (and yellow).
-   - Photosynthesis happens in the **chloroplast**; oxygen released comes from **water**.
-   - Equation: $6CO_2 + 6H_2O \xrightarrow{light} C_6H_{12}O_6 + 6O_2$.
-   - A graph of photosynthesis rate against colour is called the **action spectrum**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সবচেয়ে কার্যকর আলো: **লাল**, এরপর নীল। সবচেয়ে কম কার্যকর: **সবুজ** (ও হলুদ)।
+   - সালোকসংশ্লেষণ ঘটে **ক্লোরোপ্লাস্টে**; নির্গত অক্সিজেন আসে **পানি** থেকে।
+   - সমীকরণ: $6CO_2 + 6H_2O \xrightarrow{light} C_6H_{12}O_6 + 6O_2$।
+   - রঙের বিপরীতে সালোকসংশ্লেষণের হারের লেখচিত্রকে বলা হয় **অ্যাকশন স্পেকট্রাম**।
 
    </blockquote>
    </details>
@@ -14743,18 +14743,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) 8 minutes.** Sunlight takes about 8 minutes 20 seconds (about 500 seconds) to reach the Earth.
+   **সঠিক উত্তর: (খ) ৮ মিনিট।** সূর্যের আলো পৃথিবীতে পৌঁছাতে সময় নেয় প্রায় ৮ মিনিট ২০ সেকেন্ড (প্রায় ৫০০ সেকেন্ড)।
 
-   Time = distance ÷ speed. The average Sun–Earth distance is about 150 million km ($1.5 \times 10^8$ km), and light travels about 300,000 km per second ($3 \times 10^5$ km/s). So time = $\frac{1.5 \times 10^8}{3 \times 10^5} = 500$ seconds ≈ 8 minutes 20 seconds. The Earth's orbit is slightly oval, so the time varies a little over the year (about 8 min 10 s to 8 min 27 s).
+   সময় = দূরত্ব ÷ গতি। সূর্য ও পৃথিবীর গড় দূরত্ব প্রায় ১৫ কোটি কিলোমিটার ($1.5 \times 10^8$ কিমি), আর আলো প্রতি সেকেন্ডে চলে প্রায় ৩ লক্ষ কিলোমিটার ($3 \times 10^5$ কিমি/সে)। তাই সময় = $\frac{1.5 \times 10^8}{3 \times 10^5} = 500$ সেকেন্ড ≈ ৮ মিনিট ২০ সেকেন্ড। পৃথিবীর কক্ষপথ কিছুটা ডিম্বাকার, তাই বছরজুড়ে এই সময় সামান্য ওঠানামা করে (প্রায় ৮ মিনিট ১০ সেকেন্ড থেকে ৮ মিনিট ২৭ সেকেন্ড)।
 
-   **Why the other options are wrong:**
-   - (ক) 10 minutes, (গ) 12 minutes, (ঘ) 14 minutes — all are longer than the real value worked out above.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (ক) ১০ মিনিট, (গ) ১২ মিনিট, (ঘ) ১৪ মিনিট — উপরে হিসাব করা প্রকৃত মানের চেয়ে সবগুলোই বেশি।
 
-   **Remember for the exam:**
-   - Speed of light in vacuum ≈ $3 \times 10^8$ m/s.
-   - Moonlight (reflected sunlight) reaches Earth in about **1.3 seconds**.
-   - Average Sun–Earth distance = **1 Astronomical Unit (AU)** ≈ 149.6 million km.
-   - The light-year is a unit of **distance**, not time.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - শূন্যস্থানে আলোর গতি ≈ $3 \times 10^8$ মি/সে।
+   - চাঁদের আলো (প্রতিফলিত সূর্যালোক) পৃথিবীতে আসে প্রায় **১.৩ সেকেন্ডে**।
+   - সূর্য-পৃথিবীর গড় দূরত্ব = **১ জ্যোতির্বৈজ্ঞানিক একক (AU)** ≈ ১৪ কোটি ৯৬ লক্ষ কিলোমিটার।
+   - আলোকবর্ষ **দূরত্বের** একক, সময়ের নয়।
 
    </blockquote>
    </details>
