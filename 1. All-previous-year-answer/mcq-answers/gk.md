@@ -18439,25 +18439,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: a) Qatar.** The 2022 FIFA World Cup was held in **Qatar**, from 20 November to 18 December 2022.
+   **সঠিক উত্তর: a) কাতার।** ২০২২ সালের ফিফা বিশ্বকাপ অনুষ্ঠিত হয় **কাতারে**, ২০ নভেম্বর থেকে ১৮ ডিসেম্বর ২০২২ পর্যন্ত।
 
-   It was the first World Cup held in the Arab world and the first held in November–December, because Qatar's summer is too hot. **Argentina won**, beating France in the final: the score was 3–3 after extra time and Argentina won 4–2 on penalties. It was Argentina's third World Cup title. Lionel Messi won the Golden Ball (best player), and Kylian Mbappé won the Golden Boot as top scorer with 8 goals.
+   এটিই ছিল আরব বিশ্বে আয়োজিত প্রথম বিশ্বকাপ এবং নভেম্বর-ডিসেম্বরে আয়োজিত প্রথম আসর, কারণ কাতারের গ্রীষ্ম অসহনীয় গরম। **আর্জেন্টিনা জেতে**, ফাইনালে ফ্রান্সকে হারিয়ে: অতিরিক্ত সময় শেষে স্কোর ছিল ৩-৩, আর টাইব্রেকারে আর্জেন্টিনা জেতে ৪-২ ব্যবধানে। এটি ছিল আর্জেন্টিনার তৃতীয় বিশ্বকাপ শিরোপা। লিওনেল মেসি জেতেন গোল্ডেন বল (সেরা খেলোয়াড়), আর ৮ গোল করে সর্বোচ্চ গোলদাতা হিসেবে গোল্ডেন বুট জেতেন কিলিয়ান এমবাপ্পে।
 
-   **Why the other options are wrong:**
-   - **b) Brazil** – hosted the 2014 World Cup.
-   - **c) Mexico** – hosted in 1970 and 1986 and co-hosts 2026, not 2022.
-   - **d) England** – hosted only in 1966.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **b) ব্রাজিল** – ২০১৪ সালের বিশ্বকাপ আয়োজন করে।
+   - **c) মেক্সিকো** – ১৯৭০ ও ১৯৮৬ সালে আয়োজন করে এবং ২০২৬ সালের সহ-আয়োজক, ২০২২ সালের নয়।
+   - **d) ইংল্যান্ড** – আয়োজন করেছে কেবল ১৯৬৬ সালে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | 2022 FIFA World Cup | Answer |
+   | ২০২২ ফিফা বিশ্বকাপ | উত্তর |
    |---|---|
-   | Host | Qatar |
-   | Champion | Argentina (3rd title) |
-   | Runner-up | France |
-   | Final score | 3–3, Argentina won 4–2 on penalties |
-   | Golden Ball | Lionel Messi |
-   | Golden Boot | Kylian Mbappé (8 goals) |
+   | আয়োজক | কাতার |
+   | চ্যাম্পিয়ন | আর্জেন্টিনা (৩য় শিরোপা) |
+   | রানার্সআপ | ফ্রান্স |
+   | ফাইনালের স্কোর | ৩-৩, টাইব্রেকারে আর্জেন্টিনা ৪-২ ব্যবধানে জয়ী |
+   | গোল্ডেন বল | লিওনেল মেসি |
+   | গোল্ডেন বুট | কিলিয়ান এমবাপ্পে (৮ গোল) |
 
    </blockquote>
    </details>
@@ -18474,18 +18474,18 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: b) 4-1.** Bangladesh beat Australia **4–1** in the five-match T20 International series played in Dhaka in August 2021.
+   **সঠিক উত্তর: b) ৪-১।** ২০২১ সালের আগস্টে ঢাকায় অনুষ্ঠিত পাঁচ ম্যাচের টি-টোয়েন্টি আন্তর্জাতিক সিরিজে বাংলাদেশ অস্ট্রেলিয়াকে **৪-১** ব্যবধানে হারায়।
 
-   The series was played at the Sher-e-Bangla National Stadium, Mirpur, as practice for the 2021 T20 World Cup. It was Bangladesh's **first series win against Australia in any format** – before it, Bangladesh had never even won a single T20I against them. Australia's only win was the fourth match. In the fifth match Australia were bowled out for **62**, their lowest total in men's T20Is, and Bangladesh won by 60 runs. In that match Shakib Al Hasan became the first men's player to reach 1,000 runs and 100 wickets in T20Is.
+   সিরিজটি হয় মিরপুরের শেরেবাংলা জাতীয় স্টেডিয়ামে, ২০২১ সালের টি-টোয়েন্টি বিশ্বকাপের প্রস্তুতি হিসেবে। এটিই ছিল **যেকোনো সংস্করণে অস্ট্রেলিয়ার বিপক্ষে বাংলাদেশের প্রথম সিরিজ জয়** — এর আগে বাংলাদেশ তাদের বিপক্ষে একটি টি-টোয়েন্টি আন্তর্জাতিকও জেতেনি। অস্ট্রেলিয়ার একমাত্র জয়টি ছিল চতুর্থ ম্যাচে। পঞ্চম ম্যাচে অস্ট্রেলিয়া **৬২ রানে** অলআউট হয়, যা পুরুষদের টি-টোয়েন্টি আন্তর্জাতিকে তাদের সর্বনিম্ন সংগ্রহ, আর বাংলাদেশ জেতে ৬০ রানে। সেই ম্যাচেই সাকিব আল হাসান পুরুষদের মধ্যে প্রথম খেলোয়াড় হিসেবে টি-টোয়েন্টি আন্তর্জাতিকে ১,০০০ রান ও ১০০ উইকেটের মাইলফলকে পৌঁছান।
 
-   **Why the other options are wrong:**
-   - **a) 3-2** and **d) 2-3** – the series was not that close; Australia won only one match.
-   - **c) 1-4** – this reverses the result; Bangladesh, not Australia, won four.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **a) ৩-২** ও **d) ২-৩** – সিরিজটি এত হাড্ডাহাড্ডি ছিল না; অস্ট্রেলিয়া জিতেছিল মাত্র একটি ম্যাচ।
+   - **c) ১-৪** – এটি ফলাফল উল্টে দেয়; চারটি ম্যাচ জিতেছিল বাংলাদেশ, অস্ট্রেলিয়া নয়।
 
-   **Remember for the exam:**
-   - Series: Bangladesh vs Australia, 5 T20Is, Dhaka, August 2021.
-   - Result: Bangladesh won 4–1 – their first series win over Australia.
-   - Australia all out for 62 in the 5th T20I – their lowest men's T20I total.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সিরিজ: বাংলাদেশ বনাম অস্ট্রেলিয়া, ৫টি টি-টোয়েন্টি আন্তর্জাতিক, ঢাকা, আগস্ট ২০২১।
+   - ফল: বাংলাদেশ ৪-১ ব্যবধানে জয়ী — অস্ট্রেলিয়ার বিপক্ষে তাদের প্রথম সিরিজ জয়।
+   - পঞ্চম টি-টোয়েন্টিতে অস্ট্রেলিয়া ৬২ রানে অলআউট — পুরুষদের টি-টোয়েন্টি আন্তর্জাতিকে তাদের সর্বনিম্ন সংগ্রহ।
 
    </blockquote>
    </details>
@@ -18502,24 +18502,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: c) United States.** At the Tokyo 2020 Olympics (held in 2021 because of COVID-19), the United States won the most medals: **113 in total, including 39 gold**.
+   **সঠিক উত্তর: c) যুক্তরাষ্ট্র।** টোকিও ২০২০ অলিম্পিকে (কোভিড-১৯-এর কারণে যা ২০২১ সালে অনুষ্ঠিত হয়) সবচেয়ে বেশি পদক জেতে যুক্তরাষ্ট্র: **মোট ১১৩টি, যার মধ্যে ৩৯টি স্বর্ণ**।
 
-   The medal table is usually ranked by gold medals first. The USA came first on both gold and total medals. China was a close second on golds (38) with 89 medals in total. Host nation Japan came third with 27 gold and 58 total medals, its best result ever.
+   পদক তালিকা সাধারণত প্রথমে স্বর্ণপদকের ভিত্তিতে সাজানো হয়। স্বর্ণ ও মোট পদক — দুই হিসাবেই যুক্তরাষ্ট্র প্রথম। স্বর্ণে চীন ছিল হাড্ডাহাড্ডি দ্বিতীয় (৩৮টি), মোট পদক ৮৯টি। স্বাগতিক জাপান ২৭টি স্বর্ণ ও মোট ৫৮টি পদক নিয়ে তৃতীয় হয়, যা তাদের সর্বকালের সেরা ফল।
 
-   **Why the other options are wrong:**
-   - **a) China** – 38 gold and 89 total, behind the USA on both.
-   - **b) Japan** – 27 gold and 58 total.
-   - **d) Germany** – 10 gold and 37 total.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **a) চীন** – ৩৮টি স্বর্ণ ও মোট ৮৯টি, দুই হিসাবেই যুক্তরাষ্ট্রের পেছনে।
+   - **b) জাপান** – ২৭টি স্বর্ণ ও মোট ৫৮টি।
+   - **d) জার্মানি** – ১০টি স্বর্ণ ও মোট ৩৭টি।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rank | Country | Gold | Total |
+   | ক্রম | দেশ | স্বর্ণ | মোট |
    |---|---|---|---|
-   | 1 | United States | 39 | 113 |
-   | 2 | China | 38 | 89 |
-   | 3 | Japan | 27 | 58 |
+   | ১ | যুক্তরাষ্ট্র | ৩৯ | ১১৩ |
+   | ২ | চীন | ৩৮ | ৮৯ |
+   | ৩ | জাপান | ২৭ | ৫৮ |
 
-   - Tokyo 2020 was held in 2021 but kept the name "2020".
+   - টোকিও ২০২০ অনুষ্ঠিত হয় ২০২১ সালে, তবু নাম থেকে যায় “২০২০”।
 
    </blockquote>
    </details>
@@ -18536,20 +18536,20 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ. Anai Mogini.** Anai Mogini scored the only goal as Bangladesh beat India **1–0** in the final of the 2021 SAFF U-19 Women's Championship.
+   **সঠিক উত্তর: খ. আনাই মগিনি।** ২০২১ সালের সাফ অনূর্ধ্ব-১৯ নারী চ্যাম্পিয়নশিপের ফাইনালে বাংলাদেশ ভারতকে **১-০** গোলে হারায়, আর একমাত্র গোলটি করেন আনাই মগিনি।
 
-   *SAFF* is the South Asian Football Federation, which runs tournaments for countries in South Asia. The final was played on **22 December 2021** at the Bir Shreshtha Shaheed Shipahi Mostafa Kamal Stadium in Dhaka. The goal came late, around the 80th minute: Anai's ball from the right went into the net after India's goalkeeper misjudged it. Bangladesh finished the five-team tournament unbeaten and became champions.
+   *সাফ* হলো দক্ষিণ এশীয় ফুটবল ফেডারেশন, যা দক্ষিণ এশিয়ার দেশগুলোর জন্য টুর্নামেন্ট আয়োজন করে। ফাইনালটি হয় **২২ ডিসেম্বর ২০২১** তারিখে, ঢাকার বীরশ্রেষ্ঠ শহীদ সিপাহি মোস্তফা কামাল স্টেডিয়ামে। গোলটি আসে শেষদিকে, প্রায় ৮০তম মিনিটে: আনাইয়ের ডান দিক থেকে বাড়ানো বলটি ভারতের গোলরক্ষক ভুল বোঝায় জালে জড়িয়ে যায়। পাঁচ দলের এই টুর্নামেন্টে বাংলাদেশ অপরাজিত থেকে চ্যাম্পিয়ন হয়।
 
-   **Why the other options are wrong:**
-   - **ক. Shaheda Akter Ripa** – Bangladesh's top scorer of the tournament (5 goals), but she did not score in the final.
-   - **গ. Maria Mauda** – (Maria Manda) a Bangladesh midfielder; not the scorer in the final.
-   - **ঘ. Anishka** – (Anshika) India's goalkeeper in the final, not a scorer.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **ক. শাহেদা আক্তার রিপা** – টুর্নামেন্টে বাংলাদেশের সর্বোচ্চ গোলদাতা (৫ গোল), তবে ফাইনালে গোল করেননি।
+   - **গ. মারিয়া মাউদা** – (মারিয়া মান্দা) বাংলাদেশের একজন মিডফিল্ডার; ফাইনালের গোলদাতা নন।
+   - **ঘ. আনিশকা** – (আনশিকা) ফাইনালে ভারতের গোলরক্ষক, গোলদাতা নন।
 
-   **Remember for the exam:**
-   - 2021 SAFF U-19 Women's Championship: champion Bangladesh, runner-up India, final 1–0.
-   - Goal scorer in the final: Anai Mogini.
-   - Tournament top scorer: Shaheda Akter Ripa (5 goals).
-   - Venue: Dhaka, 22 December 2021.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - ২০২১ সাফ অনূর্ধ্ব-১৯ নারী চ্যাম্পিয়নশিপ: চ্যাম্পিয়ন বাংলাদেশ, রানার্সআপ ভারত, ফাইনাল ১-০।
+   - ফাইনালের গোলদাতা: আনাই মগিনি।
+   - টুর্নামেন্টের সর্বোচ্চ গোলদাতা: শাহেদা আক্তার রিপা (৫ গোল)।
+   - ভেন্যু: ঢাকা, ২২ ডিসেম্বর ২০২১।
 
    </blockquote>
    </details>
@@ -18566,19 +18566,19 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: খ. Table Tennis.** "Ping-pong" is simply another name for table tennis.
+   **সঠিক উত্তর: খ. টেবিল টেনিস।** “পিং-পং” আসলে টেবিল টেনিসেরই আরেক নাম।
 
-   The name is an *onomatopoeia* – a word that copies a sound. "Ping" and "pong" imitate the sound of the light ball bouncing off the bat and the table. The game began in Victorian England as an after-dinner parlour game. Around 1901 a British company trademarked the name "ping-pong", so other makers started calling the game "table tennis", which became the official name. The official ball is **40 mm** across and weighs **2.7 g**.
+   নামটি একটি *ধ্বন্যাত্মক* শব্দ — অর্থাৎ শব্দের অনুকরণে তৈরি। “পিং” ও “পং” দিয়ে হালকা বলটির ব্যাট ও টেবিলে লেগে লাফানোর শব্দ বোঝানো হয়। ভিক্টোরীয় যুগের ইংল্যান্ডে রাতের খাবারের পরের ঘরোয়া খেলা হিসেবে এর শুরু। প্রায় ১৯০১ সালে একটি ব্রিটিশ কোম্পানি “পিং-পং” নামটির ট্রেডমার্ক নিয়ে নেয়, তাই অন্য নির্মাতারা খেলাটিকে “টেবিল টেনিস” বলতে শুরু করেন, আর সেটিই আনুষ্ঠানিক নাম হয়ে যায়। আনুষ্ঠানিক বলটির ব্যাস **৪০ মিলিমিটার** এবং ওজন **২.৭ গ্রাম**।
 
-   **Why the other options are wrong:**
-   - **ক. Volleyball** – a team game where the ball is hit over a high net by hand.
-   - **গ. Basketball** – a team game where the ball is thrown into a raised hoop.
-   - **ঘ. Lane Tennis** – lawn tennis is ordinary tennis played on a court; it is not called ping-pong.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **ক. ভলিবল** – দলগত খেলা, যেখানে উঁচু নেটের উপর দিয়ে হাত দিয়ে বল মারা হয়।
+   - **গ. বাস্কেটবল** – দলগত খেলা, যেখানে উঁচুতে বসানো রিংয়ে বল ছোড়া হয়।
+   - **ঘ. লন টেনিস** – কোর্টে খেলা সাধারণ টেনিস; একে পিং-পং বলা হয় না।
 
-   **Remember for the exam:**
-   - Ping-pong = table tennis; the name copies the sound of the ball.
-   - Origin: England (Victorian era).
-   - Ball: 40 mm diameter, 2.7 g.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - পিং-পং = টেবিল টেনিস; নামটি বলের শব্দের অনুকরণে তৈরি।
+   - উৎপত্তি: ইংল্যান্ড (ভিক্টোরীয় যুগ)।
+   - বল: ব্যাস ৪০ মিলিমিটার, ওজন ২.৭ গ্রাম।
 
    </blockquote>
    </details>
@@ -18595,23 +18595,23 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: ঘ. 5 teams.** Five teams took part in the Bangabandhu T20 Cup 2020.
+   **সঠিক উত্তর: ঘ. ৫টি দল।** বঙ্গবন্ধু টি-টোয়েন্টি কাপ ২০২০-এ অংশ নেয় পাঁচটি দল।
 
-   The *Bangabandhu T20 Cup* was a one-off Twenty20 tournament run by the Bangladesh Cricket Board (BCB) to restart domestic cricket after the COVID-19 break. It was played from **24 November to 18 December 2020**, with 24 matches. Players were split among the five teams through a draft held on 12 November 2020. In the final, **Gemcon Khulna beat Gazi Group Chattogram by five runs**, led by captain Mahmudullah's unbeaten fifty. Mustafizur Rahman was Player of the Series with 22 wickets, and Liton Das scored the most runs (393).
+   *বঙ্গবন্ধু টি-টোয়েন্টি কাপ* ছিল কোভিড-১৯-এর বিরতির পর ঘরোয়া ক্রিকেট আবার শুরু করতে বাংলাদেশ ক্রিকেট বোর্ডের (বিসিবি) আয়োজিত এককালীন একটি টোয়েন্টি২০ টুর্নামেন্ট। এটি অনুষ্ঠিত হয় **২৪ নভেম্বর থেকে ১৮ ডিসেম্বর ২০২০** পর্যন্ত, মোট ২৪টি ম্যাচে। ২০২০ সালের ১২ নভেম্বর অনুষ্ঠিত ড্রাফটের মাধ্যমে খেলোয়াড়দের পাঁচটি দলে ভাগ করা হয়। ফাইনালে অধিনায়ক মাহমুদউল্লাহর অপরাজিত অর্ধশতকে ভর করে **জেমকন খুলনা গাজী গ্রুপ চট্টগ্রামকে পাঁচ রানে হারায়**। ২২ উইকেট নিয়ে সিরিজসেরা হন মুস্তাফিজুর রহমান, আর সর্বোচ্চ রান (৩৯৩) করেন লিটন দাস।
 
-   **Why the other options are wrong:**
-   - **ক. 6** and **খ. 7** – more teams than actually took part.
-   - **গ. 4** – one team fewer than the real number.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **ক. ৬** ও **খ. ৭** – প্রকৃত অংশগ্রহণকারীর চেয়ে বেশি দল।
+   - **গ. ৪** – প্রকৃত সংখ্যার চেয়ে একটি দল কম।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Bangabandhu T20 Cup 2020 | Answer |
+   | বঙ্গবন্ধু টি-টোয়েন্টি কাপ ২০২০ | উত্তর |
    |---|---|
-   | Teams | 5 |
-   | Champion | Gemcon Khulna |
-   | Runner-up | Gazi Group Chattogram |
-   | Player of the Series | Mustafizur Rahman (22 wickets) |
-   | Most runs | Liton Das (393) |
+   | দল | ৫টি |
+   | চ্যাম্পিয়ন | জেমকন খুলনা |
+   | রানার্সআপ | গাজী গ্রুপ চট্টগ্রাম |
+   | সিরিজসেরা | মুস্তাফিজুর রহমান (২২ উইকেট) |
+   | সর্বোচ্চ রান | লিটন দাস (৩৯৩) |
 
    </blockquote>
    </details>
@@ -18628,24 +18628,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) India.** Chess began in **India** about 1,500 years ago as a game called **chaturanga**.
+   **সঠিক উত্তর: (a) ভারত।** দাবার শুরু **ভারতে**, প্রায় ১,৫০০ বছর আগে, **চতুরঙ্গ** নামের একটি খেলা হিসেবে।
 
-   *Chaturanga* is a Sanskrit word meaning "four divisions" of an army: infantry, cavalry, elephants and chariots. These became the modern pawn, knight, bishop and rook. From India the game went to **Persia**, where it was called *chatrang* and later *shatranj*. After the Arab conquest of Persia it spread through the Muslim world, and from there it reached **Europe** through Spain and Italy. By about 1500 CE it had taken roughly its modern form.
+   *চতুরঙ্গ* একটি সংস্কৃত শব্দ, যার অর্থ সেনাবাহিনীর “চার অঙ্গ”: পদাতিক, অশ্বারোহী, হস্তী ও রথ। এগুলোই আধুনিক বোড়ে, ঘোড়া, গজ ও নৌকায় পরিণত হয়েছে। ভারত থেকে খেলাটি যায় **পারস্যে**, যেখানে এর নাম হয় *চত্রং*, পরে *শতরঞ্জ*। আরবদের পারস্য বিজয়ের পর এটি মুসলিম বিশ্বজুড়ে ছড়িয়ে পড়ে, আর সেখান থেকে স্পেন ও ইতালি হয়ে পৌঁছায় **ইউরোপে**। প্রায় ১৫০০ খ্রিষ্টাব্দ নাগাদ এটি মোটামুটি আধুনিক রূপ নেয়।
 
-   **Why the other options are wrong:**
-   - **(b) China** – has its own similar game (xiangqi), but chess did not start there.
-   - **(c) Japan** – has shogi, another relative of chess, which came later.
-   - **(d) Russia** – a chess superpower in the 20th century, but not where the game began.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(b) চীন** – এদের নিজস্ব একটি সদৃশ খেলা আছে (শিয়াংছি), তবে দাবার শুরু সেখানে নয়।
+   - **(c) জাপান** – এদের আছে শোগি, দাবারই আরেক আত্মীয়, যা এসেছে পরে।
+   - **(d) রাশিয়া** – বিংশ শতাব্দীর দাবার পরাশক্তি, তবে খেলাটির জন্মস্থান নয়।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Stage | Name of the game |
+   | পর্যায় | খেলার নাম |
    |---|---|
-   | India (origin) | Chaturanga |
-   | Persia | Chatrang, later Shatranj |
-   | Europe | Modern chess (around 1500 CE) |
+   | ভারত (উৎপত্তি) | চতুরঙ্গ |
+   | পারস্য | চত্রং, পরে শতরঞ্জ |
+   | ইউরোপ | আধুনিক দাবা (প্রায় ১৫০০ খ্রিষ্টাব্দ) |
 
-   - Chaturanga's four divisions: infantry → pawn, cavalry → knight, elephants → bishop, chariots → rook.
+   - চতুরঙ্গের চার অঙ্গ: পদাতিক → বোড়ে, অশ্বারোহী → ঘোড়া, হস্তী → গজ, রথ → নৌকা।
 
    </blockquote>
    </details>
@@ -18664,24 +18664,24 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Money that people want to hold for transactions and daily needs.** *Demand for money* means how much wealth people choose to keep as money – cash or bank deposits – instead of putting it into investments such as bonds.
+   **সঠিক উত্তর: (b) লেনদেন ও দৈনন্দিন প্রয়োজনে মানুষ যে অর্থ হাতে রাখতে চায়।** *অর্থের চাহিদা* মানে মানুষ তার সম্পদের কতটা বন্ড-জাতীয় বিনিয়োগে না রেখে অর্থ হিসেবে — নগদ বা ব্যাংক আমানত হিসেবে — রাখতে চায়।
 
-   People like to hold some money because it is *liquid*: it can be spent at once. The economist John Maynard Keynes gave three motives for holding money:
-   - **Transactions motive** – to pay for daily purchases, since income comes in lump sums but spending goes on every day.
-   - **Precautionary motive** – to keep some money ready for sudden, unexpected expenses.
-   - **Speculative motive** – to hold money instead of bonds while waiting for interest rates or bond prices to change.
+   মানুষ কিছু অর্থ হাতে রাখতে পছন্দ করে, কারণ এটি *তরল*: সঙ্গে সঙ্গেই খরচ করা যায়। অর্থনীতিবিদ জন মেনার্ড কেইনস অর্থ ধরে রাখার তিনটি উদ্দেশ্যের কথা বলেন:
+   - **লেনদেন উদ্দেশ্য** – দৈনন্দিন কেনাকাটার জন্য, কারণ আয় আসে থোক আকারে কিন্তু খরচ চলে প্রতিদিন।
+   - **সতর্কতামূলক উদ্দেশ্য** – হঠাৎ, অপ্রত্যাশিত খরচের জন্য কিছু অর্থ প্রস্তুত রাখা।
+   - **ফটকা উদ্দেশ্য** – সুদের হার বা বন্ডের দাম বদলানোর অপেক্ষায় বন্ডের বদলে অর্থ ধরে রাখা।
 
-   Option (b) describes the core idea (the first two motives). Money demand rises when income rises and falls when the interest rate rises, because holding cash means losing the interest you could have earned.
+   (b) অপশনটি মূল ধারণাটিই (প্রথম দুটি উদ্দেশ্য) বর্ণনা করে। আয় বাড়লে অর্থের চাহিদা বাড়ে, আর সুদের হার বাড়লে কমে, কারণ নগদ ধরে রাখা মানে যে সুদ পেতে পারতেন তা হারানো।
 
-   **Why the other options are wrong:**
-   - **(a) Kept only for investment** – investments are what people hold *instead of* money.
-   - **(c) Stored for a fixed period** – that is a fixed deposit, a savings product, not the demand for money.
-   - **(d) Used only for international trade** – that describes foreign exchange, not money demand in general.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - **(a) কেবল বিনিয়োগের জন্য রাখা** – বিনিয়োগ তো সেটিই, যা মানুষ অর্থের *বদলে* ধরে রাখে।
+   - **(c) নির্দিষ্ট মেয়াদের জন্য জমা রাখা** – এটি স্থায়ী আমানত, একটি সঞ্চয় পণ্য, অর্থের চাহিদা নয়।
+   - **(d) কেবল আন্তর্জাতিক বাণিজ্যে ব্যবহৃত** – এটি বৈদেশিক মুদ্রার কথা বলে, সামগ্রিকভাবে অর্থের চাহিদার নয়।
 
-   **Remember for the exam:**
-   - Keynes's three motives: transactions, precautionary, speculative.
-   - Liquidity preference = Keynes's name for the demand for money.
-   - Higher income → more money demand; higher interest rate → less money demand.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - কেইনসের তিনটি উদ্দেশ্য: লেনদেন, সতর্কতামূলক, ফটকা।
+   - তারল্য পছন্দ (লিকুইডিটি প্রেফারেন্স) = অর্থের চাহিদার জন্য কেইনসের দেওয়া নাম।
+   - আয় বেশি → অর্থের চাহিদা বেশি; সুদের হার বেশি → অর্থের চাহিদা কম।
 
    </blockquote>
    </details>
