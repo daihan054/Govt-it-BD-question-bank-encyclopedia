@@ -5356,39 +5356,39 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 300%.** Increasing the radius by 100% doubles it. Area $= \pi r^2$, so the new area is $\pi(2r)^2 = 4\pi r^2$ — four times the old area, which is an **increase** of $4 - 1 = 3$ times, i.e. 300%.
+   **সঠিক উত্তর: (c) ৩০০%।** ব্যাসার্ধ ১০০% বাড়ানো মানে তা দ্বিগুণ করা। ক্ষেত্রফল $= \pi r^2$, তাই নতুন ক্ষেত্রফল $\pi(2r)^2 = 4\pi r^2$ — আগের ক্ষেত্রফলের চার গুণ, অর্থাৎ **বৃদ্ধি** $4 - 1 = 3$ গুণ, তথা ৩০০%।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Area depends on the **square** of the radius, so a change in radius has a bigger effect on area.
+   ক্ষেত্রফল নির্ভর করে ব্যাসার্ধের **বর্গের** উপর, তাই ব্যাসার্ধের পরিবর্তন ক্ষেত্রফলে আরও বড় প্রভাব ফেলে।
 
-   Step 1: Old radius $= r$, old area $= \pi r^2$.
+   ধাপ ১: আগের ব্যাসার্ধ $= r$, আগের ক্ষেত্রফল $= \pi r^2$।
 
-   Step 2: New radius $= r + 100\%$ of $r = 2r$.
+   ধাপ ২: নতুন ব্যাসার্ধ $= r + r$-এর $100\%$ $= 2r$।
 
-   Step 3: New area $= \pi(2r)^2 = 4\pi r^2$.
+   ধাপ ৩: নতুন ক্ষেত্রফল $= \pi(2r)^2 = 4\pi r^2$।
 
-   Step 4: Increase $= 4\pi r^2 - \pi r^2 = 3\pi r^2$, so percentage increase $= \frac{3\pi r^2}{\pi r^2} \times 100 = 300\%$.
+   ধাপ ৪: বৃদ্ধি $= 4\pi r^2 - \pi r^2 = 3\pi r^2$, তাই শতকরা বৃদ্ধি $= \frac{3\pi r^2}{\pi r^2} \times 100 = 300\%$।
 
-   Shortcut formula: if a length grows by $x\%$, area grows by $\left(2x + \frac{x^2}{100}\right)\% = 200 + 100 = 300\%$.
+   শর্টকাট সূত্র: কোনো দৈর্ঘ্য $x\%$ বাড়লে ক্ষেত্রফল বাড়ে $\left(2x + \frac{x^2}{100}\right)\% = 200 + 100 = 300\%$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(a) 100%** — assumes area changes in the same ratio as radius; it does not.
-   - **(b) 200%** — uses only the $2x$ part and forgets $\frac{x^2}{100}$.
-   - **(d) 400%** — the new area is 400% **of** the old, but the **increase** is 300%.
+   - **(a) ১০০%** — এখানে ধরে নেওয়া হয়েছে ক্ষেত্রফল ব্যাসার্ধের সঙ্গে একই অনুপাতে বদলায়; তা হয় না।
+   - **(b) ২০০%** — কেবল $2x$ অংশটুকু নেওয়া হয়েছে, $\frac{x^2}{100}$ বাদ পড়ে গেছে।
+   - **(d) ৪০০%** — নতুন ক্ষেত্রফল আগেরটির ৪০০% **সমান**, কিন্তু **বৃদ্ধি** ৩০০%।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Radius change | Area change |
+   | ব্যাসার্ধের পরিবর্তন | ক্ষেত্রফলের পরিবর্তন |
    |---|---|
-   | +10% | +21% |
-   | +20% | +44% |
-   | +50% | +125% |
-   | +100% (doubled) | +300% (×4) |
-   | −50% (halved) | −75% (×¼) |
+   | +১০% | +২১% |
+   | +২০% | +৪৪% |
+   | +৫০% | +১২৫% |
+   | +১০০% (দ্বিগুণ) | +৩০০% (×৪) |
+   | −৫০% (অর্ধেক) | −৭৫% (×¼) |
 
-   - Circumference changes in the same percentage as the radius.
+   - পরিধি বদলায় ব্যাসার্ধের সঙ্গে একই শতকরা হারে।
 
    </blockquote>
    </details>
@@ -5406,25 +5406,25 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ক) $a + b > c$.** By the *triangle inequality theorem*, the sum of any two sides of a triangle must be **greater than** the third side.
+   **সঠিক উত্তর: (ক) $a + b > c$।** *ত্রিভুজের অসমতা উপপাদ্য* অনুসারে ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে **বড়** হতেই হবে।
 
-   Note: the question line is cut short. It only says "the three sides of a triangle are $a$, $b$ and $c$". The intended question is "which of these must be true?".
+   লক্ষ করুন: প্রশ্নের লাইনটি অসম্পূর্ণ। এতে কেবল বলা আছে “ত্রিভুজের তিন বাহু $a$, $b$ ও $c$”। অভিপ্রেত প্রশ্নটি হলো “নিচের কোনটি অবশ্যই সত্য?”।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The shortest path between two points is the straight line joining them. In a triangle, side $c$ is the straight path between two corners, while $a + b$ is a detour through the third corner. A detour is always longer, so $a + b > c$. The same holds for every pair: $a + c > b$ and $b + c > a$. If any one of these fails, the three lengths cannot form a triangle.
+   দুটি বিন্দুর মধ্যে সবচেয়ে ছোট পথ হলো তাদের জোড়া লাগানো সরলরেখা। ত্রিভুজে $c$ বাহুটি দুই শীর্ষের মধ্যে সরাসরি পথ, আর $a + b$ হলো তৃতীয় শীর্ষ ঘুরে যাওয়ার পথ। ঘুরপথ সবসময়ই লম্বা, তাই $a + b > c$। প্রতিটি জোড়ার ক্ষেত্রেই একই কথা খাটে: $a + c > b$ এবং $b + c > a$। এর কোনো একটি না মিললে ওই তিনটি দৈর্ঘ্য দিয়ে ত্রিভুজ গড়া যায় না।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(খ) $a + b = c$** — then the three points lie on one straight line; it is a flat (degenerate) "triangle" with no area.
-   - **(গ) $a + b < c$** — the two short sides cannot even meet; no triangle forms.
-   - **(ঘ) $a + b \approx c$** — "approximately equal" is not a rule; the inequality must be strict.
+   - **(খ) $a + b = c$** — তাহলে তিনটি বিন্দুই একই সরলরেখায় পড়ে; এটি হবে ক্ষেত্রফলহীন একটি চ্যাপ্টা (অবক্ষয়ী) “ত্রিভুজ”।
+   - **(গ) $a + b < c$** — ছোট বাহু দুটি তো মিলিতই হতে পারে না; কোনো ত্রিভুজ তৈরি হয় না।
+   - **(ঘ) $a + b \approx c$** — “প্রায় সমান” কোনো নিয়ম নয়; অসমতাটি কড়াভাবেই মানতে হবে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Valid triangle test: $a + b > c$, $b + c > a$, $c + a > b$ (enough to check: sum of the two smaller sides > the largest).
-   - Third side $x$ lies between the difference and the sum: $|a - b| < x < a + b$. Example: sides 4 and 7 → $3 < x < 11$.
-   - 2, 3, 6 cannot form a triangle ($2 + 3 < 6$); 3, 4, 5 can.
+   - ত্রিভুজ হওয়ার শর্ত: $a + b > c$, $b + c > a$, $c + a > b$ (ছোট দুই বাহুর যোগফল > বড় বাহু — এটুকু মিলিয়ে দেখলেই চলে)।
+   - তৃতীয় বাহু $x$ থাকে পার্থক্য ও যোগফলের মাঝে: $|a - b| < x < a + b$। উদাহরণ: বাহু ৪ ও ৭ → $3 < x < 11$।
+   - ২, ৩, ৬ দিয়ে ত্রিভুজ হয় না ($2 + 3 < 6$); ৩, ৪, ৫ দিয়ে হয়।
 
    </blockquote>
    </details>
@@ -5442,31 +5442,31 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (ঘ) reflex angle.** An angle greater than 180° but less than 360° is called a *reflex angle*, and 181° falls in that range.
+   **সঠিক উত্তর: (ঘ) প্রবৃদ্ধ কোণ।** ১৮০°-এর চেয়ে বড় কিন্তু ৩৬০°-এর চেয়ে ছোট কোণকে বলে *প্রবৃদ্ধ কোণ* (reflex angle), আর ১৮১° সেই পরিসরেই পড়ে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   Angles are named by their size. 181° is just past a straight line (180°), so it opens "beyond flat". Any such angle, up to (but not including) a full turn of 360°, is a reflex angle. Example: the angle measured the long way round between 3 and 9 on a clock face is 270°, a reflex angle.
+   কোণের নামকরণ হয় তার মাপ অনুযায়ী। ১৮১° সরলরেখা (১৮০°) পেরিয়ে সামান্য বেশি, অর্থাৎ এটি “সমতলের বাইরে” খোলে। এমন যেকোনো কোণ, পূর্ণ ঘূর্ণন ৩৬০° পর্যন্ত (তবে ৩৬০° বাদে), প্রবৃদ্ধ কোণ। উদাহরণ: ঘড়ির ডায়ালে ৩ ও ৯-এর মধ্যে লম্বা পথ ধরে মাপা কোণটি ২৭০°, যা একটি প্রবৃদ্ধ কোণ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) obtuse angle** — more than 90° but **less than** 180°.
-   - **(খ) right angle** — exactly 90°.
-   - **(গ) acute angle** — less than 90°.
+   - **(ক) স্থূলকোণ** — ৯০°-এর বেশি কিন্তু ১৮০°-এর **কম**।
+   - **(খ) সমকোণ** — ঠিক ৯০°।
+   - **(গ) সূক্ষ্মকোণ** — ৯০°-এর কম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Type | Size |
+   | ধরন | মাপ |
    |---|---|
-   | Acute | $0° < \theta < 90°$ |
-   | Right | $\theta = 90°$ |
-   | Obtuse | $90° < \theta < 180°$ |
-   | Straight | $\theta = 180°$ |
-   | Reflex | $180° < \theta < 360°$ |
-   | Complete (full) | $\theta = 360°$ |
+   | সূক্ষ্মকোণ | $0° < \theta < 90°$ |
+   | সমকোণ | $\theta = 90°$ |
+   | স্থূলকোণ | $90° < \theta < 180°$ |
+   | সরলকোণ | $\theta = 180°$ |
+   | প্রবৃদ্ধ কোণ | $180° < \theta < 360°$ |
+   | পূর্ণ কোণ | $\theta = 360°$ |
 
-   - Complementary angles add up to 90°; supplementary angles add up to 180°.
-   - Every angle and its reflex partner add up to 360° (e.g. 100° and 260°).
+   - পূরক কোণের সমষ্টি ৯০°; সম্পূরক কোণের সমষ্টি ১৮০°।
+   - যেকোনো কোণ ও তার প্রবৃদ্ধ সঙ্গীর সমষ্টি ৩৬০° (যেমন ১০০° ও ২৬০°)।
 
    </blockquote>
    </details>
@@ -5484,29 +5484,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) cube.** A cube has length, breadth and height — three dimensions — so it is a three-dimensional (3D) solid.
+   **সঠিক উত্তর: (খ) ঘনক।** ঘনকের দৈর্ঘ্য, প্রস্থ ও উচ্চতা আছে — তিনটি মাত্রা — তাই এটি ত্রিমাত্রিক (3D) ঘনবস্তু।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *dimension* is a direction in which you can measure size. A **solid** object takes up space, so it has length, breadth (width) and height. A cube is a solid with 6 equal square faces, so it is 3D. It has volume ($a^3$) as well as surface area ($6a^2$).
+   *মাত্রা* হলো এমন দিক, যে দিকে আকার মাপা যায়। **ঘনবস্তু** জায়গা দখল করে, তাই তার দৈর্ঘ্য, প্রস্থ ও উচ্চতা থাকে। ঘনক হলো ৬টি সমান বর্গাকার তলবিশিষ্ট একটি ঘনবস্তু, তাই এটি ত্রিমাত্রিক। এর আয়তন ($a^3$) যেমন আছে, তেমনি পৃষ্ঠতলের ক্ষেত্রফলও ($6a^2$) আছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) surface (plane)** — has only length and breadth: **2D**. It has area but no thickness.
-   - **(গ) line** — has only length: **1D**.
-   - **(ঘ) point** — has no length, breadth or height: **0D**. It only marks a position.
+   - **(ক) তল (সমতল)** — এর কেবল দৈর্ঘ্য ও প্রস্থ আছে: **দ্বিমাত্রিক**। এর ক্ষেত্রফল আছে, কিন্তু পুরুত্ব নেই।
+   - **(গ) রেখা** — এর কেবল দৈর্ঘ্য আছে: **একমাত্রিক**।
+   - **(ঘ) বিন্দু** — এর দৈর্ঘ্য, প্রস্থ বা উচ্চতা কিছুই নেই: **শূন্যমাত্রিক**। এটি কেবল অবস্থান নির্দেশ করে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   | Object | Dimensions | Measures |
+   | বস্তু | মাত্রা | যা মাপা যায় |
    |---|---|---|
-   | Point | 0 | position only |
-   | Line | 1 | length |
-   | Surface / plane | 2 | length, breadth (area) |
-   | Solid (cube, sphere, cylinder, cone) | 3 | length, breadth, height (volume) |
+   | বিন্দু | ০ | কেবল অবস্থান |
+   | রেখা | ১ | দৈর্ঘ্য |
+   | তল / সমতল | ২ | দৈর্ঘ্য, প্রস্থ (ক্ষেত্রফল) |
+   | ঘনবস্তু (ঘনক, গোলক, সিলিন্ডার, কোণক) | ৩ | দৈর্ঘ্য, প্রস্থ, উচ্চতা (আয়তন) |
 
-   - Cube: 6 faces, 12 edges, 8 vertices (Euler: $F + V - E = 2$, i.e. $6 + 8 - 12 = 2$).
-   - Volume of a cube $= a^3$; diagonal $= a\sqrt{3}$.
+   - ঘনক: ৬টি তল, ১২টি ধার, ৮টি শীর্ষ (অয়লার: $F + V - E = 2$, অর্থাৎ $6 + 8 - 12 = 2$)।
+   - ঘনকের আয়তন $= a^3$; কর্ণ $= a\sqrt{3}$।
 
    </blockquote>
    </details>
@@ -5524,29 +5524,29 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (খ) rectangle.** A parallelogram that can be drawn inside a circle (a *cyclic* parallelogram) must be a rectangle, because its opposite angles must be both **equal** and **add up to 180°**, which forces every angle to be 90°.
+   **সঠিক উত্তর: (খ) আয়তক্ষেত্র।** যে সামান্তরিককে বৃত্তের ভেতরে আঁকা যায় (*বৃত্তস্থ* সামান্তরিক), সেটি অবশ্যই আয়তক্ষেত্র হবে, কারণ এর বিপরীত কোণগুলোকে একইসঙ্গে **সমান** হতে হবে এবং **সমষ্টি ১৮০°** হতে হবে, যা প্রতিটি কোণকেই ৯০° হতে বাধ্য করে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   A *cyclic quadrilateral* is a four-sided figure whose four corners all lie on one circle. Its key property: **opposite angles add up to 180°**.
+   *বৃত্তস্থ চতুর্ভুজ* হলো এমন চতুর্ভুজ যার চারটি শীর্ষই একটি বৃত্তের উপর থাকে। এর মূল বৈশিষ্ট্য: **বিপরীত কোণগুলোর সমষ্টি ১৮০°**।
 
-   A *parallelogram* has opposite angles **equal**.
+   *সামান্তরিকের* বিপরীত কোণগুলো **সমান**।
 
-   So for a parallelogram ABCD inside a circle: $\angle A = \angle C$ and $\angle A + \angle C = 180°$. That gives $\angle A = \angle C = 90°$. Similarly $\angle B = \angle D = 90°$. A parallelogram with all angles 90° is a rectangle. Also, its diagonals are diameters of the circle.
+   তাই বৃত্তের ভেতরের সামান্তরিক ABCD-তে: $\angle A = \angle C$ এবং $\angle A + \angle C = 180°$। এ থেকে পাই $\angle A = \angle C = 90°$। একইভাবে $\angle B = \angle D = 90°$। যে সামান্তরিকের সব কোণ ৯০°, সেটিই আয়তক্ষেত্র। তা ছাড়া এর কর্ণগুলো বৃত্তের ব্যাস হয়।
 
-   Small ambiguity: a square is a special rectangle, so a square can also be inscribed in a circle. But the general answer — the one every textbook gives — is the rectangle, which covers the square as well.
+   সামান্য দ্ব্যর্থতা: বর্গ হলো আয়তক্ষেত্রেরই একটি বিশেষ রূপ, তাই বর্গকেও বৃত্তে অন্তর্লিখিত করা যায়। তবে সাধারণ উত্তর — যা প্রতিটি পাঠ্যবই দেয় — আয়তক্ষেত্র, আর তাতে বর্গও ধরা পড়ে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল**
 
-   - **(ক) rhombus** — its opposite angles are equal but usually not 90°, so they do not add to 180°. (A rhombus can be inscribed only if it is a square.)
-   - **(গ) square** — it is cyclic, but it is just one special case of the rectangle; the rule applies to all rectangles.
-   - **(ঘ) trapezium** — it is not a parallelogram at all (only one pair of parallel sides). Only an *isosceles* trapezium is cyclic.
+   - **(ক) রম্বস** — এর বিপরীত কোণ সমান হলেও সাধারণত ৯০° নয়, তাই সমষ্টি ১৮০° হয় না। (রম্বস বৃত্তস্থ হতে পারে কেবল তখনই, যখন সেটি বর্গ।)
+   - **(গ) বর্গ** — এটি বৃত্তস্থ বটে, কিন্তু এটি আয়তক্ষেত্রেরই একটি বিশেষ রূপ; নিয়মটি সব আয়তক্ষেত্রের ক্ষেত্রেই খাটে।
+   - **(ঘ) ট্রাপিজিয়াম** — এটি তো সামান্তরিকই নয় (কেবল এক জোড়া সমান্তরাল বাহু)। কেবল *সমদ্বিবাহু* ট্রাপিজিয়ামই বৃত্তস্থ হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - Cyclic quadrilateral: opposite angles sum to 180°; an exterior angle equals the interior opposite angle.
-   - Always cyclic: rectangle, square, isosceles trapezium.
-   - Not cyclic in general: rhombus (unless square), general parallelogram, kite (unless it has two right angles).
+   - বৃত্তস্থ চতুর্ভুজ: বিপরীত কোণের সমষ্টি ১৮০°; বহিঃস্থ কোণ তার বিপরীত অন্তঃস্থ কোণের সমান।
+   - সবসময় বৃত্তস্থ: আয়তক্ষেত্র, বর্গ, সমদ্বিবাহু ট্রাপিজিয়াম।
+   - সাধারণভাবে বৃত্তস্থ নয়: রম্বস (বর্গ না হলে), সাধারণ সামান্তরিক, ঘুড়ি (দুটি সমকোণ না থাকলে)।
 
    </blockquote>
    </details>
@@ -5558,28 +5558,28 @@
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: $(-2, 4)$.** The centroid of a uniform triangular plate is the average of its three corner points: $\left(\frac{0 + 1 - 7}{3}, \frac{0 + 4 + 8}{3}\right) = (-2, 4)$.
+   **সঠিক উত্তর: $(-2, 4)$।** সুষম ত্রিভুজাকার পাতের ভরকেন্দ্র হলো তার তিন শীর্ষবিন্দুর গড়: $\left(\frac{0 + 1 - 7}{3}, \frac{0 + 4 + 8}{3}\right) = (-2, 4)$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক**
 
-   The *centroid* is the point where the three *medians* of a triangle meet. A median joins a corner to the middle of the opposite side. For a thin plate of the same thickness and material everywhere (a *uniform* plate), the centroid is also the **centre of mass** — the point where the plate would balance on a pin.
+   *ভরকেন্দ্র* (centroid) হলো সেই বিন্দু যেখানে ত্রিভুজের তিনটি *মধ্যমা* মিলিত হয়। মধ্যমা হলো এমন রেখা যা একটি শীর্ষকে বিপরীত বাহুর মধ্যবিন্দুর সঙ্গে যুক্ত করে। সর্বত্র একই পুরুত্ব ও একই উপাদানের পাতলা পাতের (*সুষম* পাত) ক্ষেত্রে ভরকেন্দ্রই হলো **ভরের কেন্দ্র** — যে বিন্দুতে পাতটি একটি পিনের উপর ভারসাম্য রাখবে।
 
-   For vertices $(x_1, y_1)$, $(x_2, y_2)$, $(x_3, y_3)$:
+   শীর্ষবিন্দু $(x_1, y_1)$, $(x_2, y_2)$, $(x_3, y_3)$-এর জন্য:
 
    $$G = \left(\frac{x_1 + x_2 + x_3}{3}, \frac{y_1 + y_2 + y_3}{3}\right)$$
 
-   Step 1: x-coordinate $= \frac{0 + 1 + (-7)}{3} = \frac{-6}{3} = -2$.
+   ধাপ ১: x-স্থানাঙ্ক $= \frac{0 + 1 + (-7)}{3} = \frac{-6}{3} = -2$।
 
-   Step 2: y-coordinate $= \frac{0 + 4 + 8}{3} = \frac{12}{3} = 4$.
+   ধাপ ২: y-স্থানাঙ্ক $= \frac{0 + 4 + 8}{3} = \frac{12}{3} = 4$।
 
-   So the centroid is $(-2, 4)$.
+   তাই ভরকেন্দ্র $(-2, 4)$।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন**
 
-   - The centroid divides each median in the ratio **2 : 1** (the longer part is on the corner side).
-   - Midpoint of a segment: $\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$.
-   - Area of a triangle from coordinates: $\frac{1}{2}\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|$. Here: $\frac{1}{2}|0 + 1(8 - 0) + (-7)(0 - 4)| = \frac{1}{2}(8 + 28) = 18$.
-   - Centroid, circumcentre, incentre and orthocentre all coincide in an equilateral triangle.
+   - ভরকেন্দ্র প্রতিটি মধ্যমাকে **২ : ১** অনুপাতে ভাগ করে (বড় অংশটি শীর্ষের দিকে)।
+   - রেখাংশের মধ্যবিন্দু: $\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$।
+   - স্থানাঙ্ক থেকে ত্রিভুজের ক্ষেত্রফল: $\frac{1}{2}\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|$। এখানে: $\frac{1}{2}|0 + 1(8 - 0) + (-7)(0 - 4)| = \frac{1}{2}(8 + 28) = 18$।
+   - সমবাহু ত্রিভুজে ভরকেন্দ্র, পরিকেন্দ্র, অন্তঃকেন্দ্র ও লম্ববিন্দু — সবই একই বিন্দুতে মেলে।
 
    </blockquote>
    </details>
