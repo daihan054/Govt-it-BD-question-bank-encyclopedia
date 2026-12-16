@@ -6,6 +6,9 @@
 | ফাইল | পদ | প্রতিষ্ঠান | তারিখ |
 |---|---|---|---|
 | [senior-officer-assistant-network-engineer-14-dec-2026.md](senior-officer-assistant-network-engineer-14-dec-2026.md) | সিনিয়র অফিসার (এসিস্ট্যান্ট নেটওয়ার্ক ইঞ্জিনিয়ার) | ব্যাংকার্স সিলেকশন কমিটি | ১৪/১২/২০২৬ |
+| [senior-officer-it-08-jul-2026.md](senior-officer-it-08-jul-2026.md) | সিনিয়র অফিসার (আইটি) | সোনালী ব্যাংক | ০৮/০৭/২০২৬ |
+| [senior-officer-it-2026-group-2.md](senior-officer-it-2026-group-2.md) | সিনিয়র অফিসার (আইটি), গ্রুপ ২ | সোনালী ব্যাংক | ২০২৬ |
+| [senior-officer-it-2026-board-1.md](senior-officer-it-2026-board-1.md) | সিনিয়র অফিসার (আইটি), বোর্ড ১ | সোনালী ব্যাংক | ২০২৬ |
 | [assistant-network-engineer-rupali-bank-2021.md](assistant-network-engineer-rupali-bank-2021.md) | এসিস্ট্যান্ট নেটওয়ার্ক ইঞ্জিনিয়ার | রূপালী ব্যাংক | ২০২১ |
 | [officer-it-24-nov-2020.md](officer-it-24-nov-2020.md) | অফিসার (আইটি) | সোনালী ও জনতা ব্যাংক | ২৪/১১/২০২০ |
 | [officer-it-2020.md](officer-it-2020.md) | অফিসার (আইটি) | — | ২০২০ |
