@@ -1,15 +1,16 @@
 # Viva Experience
 
-বিভিন্ন চাকরির ভাইভা অভিজ্ঞতা — প্রতিষ্ঠান/পদ অনুযায়ী আলাদা ফাইলে।
+বিভিন্ন চাকরির ভাইভা অভিজ্ঞতা — প্রতিটা ভাইভা আলাদা md ফাইলে।
+ফাইলের নামের গঠন: `পদের-নাম-তারিখ.md` (যেমন `officer-it-16-dec-2026.md`)।
 
-| ভাইভা | পদ / প্রতিষ্ঠান | সময় |
-|---|---|---|
-| [ব্যাংকার্স সিলেকশন কমিটি](bankers-selection-committee-senior-officer-assistant-network-engineer-2026.md) | সিনিয়র অফিসার (এসিস্ট্যান্ট নেটওয়ার্ক ইঞ্জিনিয়ার) | ১৪/১২/২০২৬ |
-| [রূপালী ব্যাংক](rupali-bank-assistant-network-engineer-viva-2021.md) | এসিস্ট্যান্ট নেটওয়ার্ক ইঞ্জিনিয়ার | ২০২১ |
-| [বাংলাদেশ ব্রিজ অথোরিটি](bangladesh-bridge-authority-assistant-programmer-viva.md) | এসিস্ট্যান্ট প্রোগ্রামার | — |
-| [সোনালী ও জনতা ব্যাংক](sonali-janata-officer-it-viva-2020.md) | অফিসার (আইটি) | ২৪/১১/২০২০ |
-| [অফিসার (আইটি)](bangladesh-bank-officer-it-viva-2020.md) | অফিসার (আইটি), গ্রুপ ১ | ২০২০ |
-| [৪ ব্যাংক AP — ১](4-bank-assistant-programmer-viva-1.md) | এসিস্ট্যান্ট প্রোগ্রামার | — |
-| [৪ ব্যাংক AP — ২](4-bank-assistant-programmer-viva-2.md) | এসিস্ট্যান্ট প্রোগ্রামার | — |
-| [৪ ব্যাংক AP — ৩](4-bank-assistant-programmer-viva-3.md) | এসিস্ট্যান্ট প্রোগ্রামার | ১১/১১/২০২০ |
-| [৪ ব্যাংক AP — ৪](4-bank-assistant-programmer-viva-4.md) | এসিস্ট্যান্ট প্রোগ্রামার | — |
+| ফাইল | পদ | প্রতিষ্ঠান | তারিখ |
+|---|---|---|---|
+| [senior-officer-assistant-network-engineer-14-dec-2026.md](senior-officer-assistant-network-engineer-14-dec-2026.md) | সিনিয়র অফিসার (এসিস্ট্যান্ট নেটওয়ার্ক ইঞ্জিনিয়ার) | ব্যাংকার্স সিলেকশন কমিটি | ১৪/১২/২০২৬ |
+| [assistant-network-engineer-rupali-bank-2021.md](assistant-network-engineer-rupali-bank-2021.md) | এসিস্ট্যান্ট নেটওয়ার্ক ইঞ্জিনিয়ার | রূপালী ব্যাংক | ২০২১ |
+| [officer-it-24-nov-2020.md](officer-it-24-nov-2020.md) | অফিসার (আইটি) | সোনালী ও জনতা ব্যাংক | ২৪/১১/২০২০ |
+| [officer-it-2020.md](officer-it-2020.md) | অফিসার (আইটি) | — | ২০২০ |
+| [assistant-programmer-4-bank-11-nov-2020.md](assistant-programmer-4-bank-11-nov-2020.md) | এসিস্ট্যান্ট প্রোগ্রামার | ৪ ব্যাংক | ১১/১১/২০২০ |
+| [assistant-programmer-4-bank-1.md](assistant-programmer-4-bank-1.md) | এসিস্ট্যান্ট প্রোগ্রামার | ৪ ব্যাংক | — |
+| [assistant-programmer-4-bank-2.md](assistant-programmer-4-bank-2.md) | এসিস্ট্যান্ট প্রোগ্রামার | ৪ ব্যাংক | — |
+| [assistant-programmer-4-bank-3.md](assistant-programmer-4-bank-3.md) | এসিস্ট্যান্ট প্রোগ্রামার | ৪ ব্যাংক | — |
+| [assistant-programmer-bangladesh-bridge-authority.md](assistant-programmer-bangladesh-bridge-authority.md) | এসিস্ট্যান্ট প্রোগ্রামার | বাংলাদেশ ব্রিজ অথোরিটি | — |
