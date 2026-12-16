@@ -7,7 +7,17 @@ A Live MCQ style study site that runs on your own PC. Questions are read straigh
 2. Double-click `start-exam.bat`. The browser opens `http://localhost:8000`.
 3. Keep the black window open while studying; close it to stop.
 
-Mac/Linux: `start-exam.command` or `python3 serve.py`. Nothing else to install, and it works offline.
+## Run (Mac)
+1. Python 3 is usually there already. If not, install it from python.org or run `xcode-select --install`.
+2. Double-click `start-exam.command` in Finder. Terminal opens and the browser opens `http://localhost:8000`.
+3. Keep the Terminal window open while studying; close it or press Ctrl+C to stop.
+
+If macOS says the file "cannot be opened because it is from an unidentified developer" (this happens when the
+repo was downloaded as a ZIP), right-click `start-exam.command` → Open → Open, once. Or run in Terminal:
+`xattr -d com.apple.quarantine start-exam.command`. If it says you do not have permission, run
+`chmod +x start-exam.command` in the `EXAM` folder.
+
+Linux, or from any terminal: `python3 serve.py`. Nothing else to install, and it works offline.
 
 After `git pull`, restart the app to load new or corrected questions.
 

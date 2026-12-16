@@ -220,11 +220,13 @@ if __name__ == "__main__":
 WRITTEN = [("answer", REPO / "1. All-previous-year-answer" / "written-answers"),
            ("question", REPO / "2. All-previous-year-question" / "written")]
 ANSWER_MARK = re.compile(r"^\s*\**\s*(?:উত্তর|Answer|Ans)\b[^:]{0,40}:", re.I)
+HEADING_Q = re.compile(r"^(#{2,3})\s+\d+\.\s+(.*)$")
 
 
 def parse_written_file(path):
     topic, folder = path.stem, path.parent
     out, current, fence, sub, theory = [], None, False, "", ""
+    headed = False
 
     def flush():
         if not current:
@@ -262,6 +264,23 @@ def parse_written_file(path):
         if line.startswith("```"):
             fence = not fence
         if not fence:
+            m = HEADING_Q.match(line)
+            if m:
+                flush()
+                if len(m.group(1)) == 2:
+                    theory = ""
+                current = {"first": m.group(2), "body": [], "sub": sub, "theory": theory}
+                fence = m.group(2).count("```") % 2 == 1
+                continue
+            if line.startswith("# "):
+                flush(); current = None
+                headed = True
+                sub, theory = re.sub(r"\s*\(\d+\)$", "", line[2:].strip()), ""
+                continue
+            if line.startswith("## ") and headed:
+                flush(); current = None
+                theory = re.sub(r"\s*\(\d+\)$", "", line[3:].strip())
+                continue
             if line.startswith("## "):
                 flush(); current = None
                 sub, theory = re.sub(r"\s*\(\d+\)$", "", line[3:].strip()), ""
