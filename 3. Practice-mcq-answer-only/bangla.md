@@ -28,19 +28,21 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) বলাইচাঁদ মুখোপাধ্যায়.** ‘বনফুল’ is the pen name of the Bengali writer Balai Chand Mukhopadhyay (1899–1979).
+   **সঠিক উত্তর: (b) বলাইচাঁদ মুখোপাধ্যায়।** ‘বনফুল’ হলো বাঙালি সাহিত্যিক বলাইচাঁদ মুখোপাধ্যায়ের (১৮৯৯–১৯৭৯) ছদ্মনাম।
 
-   A *pen name* (in Bangla, *ছদ্মনাম*) is a false name a writer uses instead of the real one. Balai Chand Mukhopadhyay was a medical doctor by profession. He wrote novels, short stories, plays and poems as ‘বনফুল’, which means "wild flower". He is best known for very short, sharp short stories. It is said he picked the pen name to hide his writing from a teacher who did not approve of it.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   লেখক নিজের আসল নামের বদলে যে নামে লেখেন, তাকে বলে *ছদ্মনাম*। বলাইচাঁদ মুখোপাধ্যায় পেশায় ছিলেন চিকিৎসক। উপন্যাস, ছোটগল্প, নাটক, কবিতা সবই তিনি লিখেছেন ‘বনফুল’ নামে। তাঁর সবচেয়ে বড় পরিচয় খুব ছোট, ধারালো ছোটগল্পের লেখক হিসেবে। শোনা যায়, সাহিত্যচর্চা পছন্দ করতেন না এমন এক শিক্ষকের চোখ এড়াতেই তিনি এই ছদ্মনাম নিয়েছিলেন।
 
-   - (a) বিভূতিভূষণ বন্দ্যোপাধ্যায় wrote under his own name (*পথের পাঁচালী*, *আরণ্যক*).
-   - (c) মানিক বন্দ্যোপাধ্যায় is itself a pen name. His real name was প্রবোধকুমার বন্দ্যোপাধ্যায়.
-   - (d) তারাশঙ্কর বন্দ্যোপাধ্যায় wrote under his own name (*গণদেবতা*, *কবি*).
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) বিভূতিভূষণ বন্দ্যোপাধ্যায় — নিজের নামেই লিখতেন (*পথের পাঁচালী*, *আরণ্যক*)।
+   - (c) মানিক বন্দ্যোপাধ্যায় — এটি নিজেই একটি ছদ্মনাম; তাঁর আসল নাম প্রবোধকুমার বন্দ্যোপাধ্যায়।
+   - (d) তারাশঙ্কর বন্দ্যোপাধ্যায় — নিজের নামেই লিখতেন (*গণদেবতা*, *কবি*)।
 
-   | Pen name (ছদ্মনাম) | Real name |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | ছদ্মনাম | আসল নাম |
    |---|---|
    | বনফুল | বলাইচাঁদ মুখোপাধ্যায় |
    | ভানুসিংহ ঠাকুর | রবীন্দ্রনাথ ঠাকুর |
@@ -66,22 +68,24 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) অমিত্রাক্ষর.** Michael Madhusudan Dutt wrote *মেঘনাদবধ কাব্য* (1861) in অমিত্রাক্ষর ছন্দ, the Bangla form of *blank verse*.
+   **সঠিক উত্তর: (c) অমিত্রাক্ষর।** মাইকেল মধুসূদন দত্ত *মেঘনাদবধ কাব্য* (১৮৬১) লিখেছেন অমিত্রাক্ষর ছন্দে, যা ইংরেজি *blank verse*-এর বাংলা রূপ।
 
-   A *ছন্দ* is the rhythm pattern of a poem. Older Bangla poetry used পয়ার, where each pair of lines ends with the same sound (rhyme), and each sentence usually stops at the end of a line. Madhusudan broke both habits. In অমিত্রাক্ষর ছন্দ the lines keep the 14-syllable পয়ার base, but there is **no end rhyme**, and a sentence can run on from one line into the next. This gave Bangla poetry the free flow of English and Italian epic poetry. *মেঘনাদবধ কাব্য* is an epic (*মহাকাব্য*) in 9 cantos (*সর্গ*), based on a story from the *রামায়ণ*.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   কবিতার ছন্দ মানে তার ধ্বনির তাল বা গতির নিয়ম। পুরোনো বাংলা কবিতা লেখা হতো পয়ারে। সেখানে প্রতি দুই চরণের শেষে মিল (অন্ত্যমিল) থাকত, আর একটি বাক্য সাধারণত চরণের শেষেই থেমে যেত। মধুসূদন এই দুই অভ্যাসই ভেঙে দিলেন। অমিত্রাক্ষর ছন্দে পয়ারের ১৪ অক্ষরের কাঠামো থাকে, কিন্তু **অন্ত্যমিল থাকে না**, আর বাক্য এক চরণ পেরিয়ে পরের চরণে গড়িয়ে যেতে পারে (প্রবহমানতা)। এতে বাংলা কবিতা পেল ইংরেজি ও ইতালীয় মহাকাব্যের মতো মুক্ত প্রবাহ। *মেঘনাদবধ কাব্য* *রামায়ণ*-এর কাহিনি নিয়ে লেখা ৯ সর্গের একটি মহাকাব্য।
 
-   - (a) পয়ার uses end rhyme; *মেঘনাদবধ কাব্য* deliberately drops it.
-   - (b) ত্রিপদী is a rhymed stanza form with three parts per line, common in medieval poetry.
-   - (d) মাত্রাবৃত্ত is a whole family of metres counted by *মাত্রা* (beats); it is not the special metre of this epic.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) পয়ার — এতে অন্ত্যমিল থাকে; *মেঘনাদবধ কাব্য* ইচ্ছা করেই সেই মিল বাদ দিয়েছে।
+   - (b) ত্রিপদী — প্রতি চরণ তিন ভাগে ভাগ করা মিলযুক্ত স্তবক, মধ্যযুগের কাব্যে বেশি দেখা যায়।
+   - (d) মাত্রাবৃত্ত — এটি *মাত্রা* গুনে চলা ছন্দের একটি বড় শ্রেণি; এই মহাকাব্যের বিশেষ ছন্দ নয়।
 
-   - অমিত্রাক্ষর ছন্দ was first used by Madhusudan in *তিলোত্তমাসম্ভব কাব্য* (1860).
-   - *মেঘনাদবধ কাব্য* is the first successful modern epic in Bangla.
-   - Madhusudan also wrote the first Bangla sonnets: *চতুর্দশপদী কবিতাবলী* (sonnet = চতুর্দশপদী, 14 lines).
-   - His first Bangla play: *শর্মিষ্ঠা*; his farces: *একেই কি বলে সভ্যতা?*, *বুড়ো শালিকের ঘাড়ে রোঁ*.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - মধুসূদন প্রথম অমিত্রাক্ষর ছন্দ ব্যবহার করেন *তিলোত্তমাসম্ভব কাব্য*-এ (১৮৬০)।
+   - *মেঘনাদবধ কাব্য* বাংলা ভাষার প্রথম সার্থক আধুনিক মহাকাব্য।
+   - বাংলায় প্রথম সনেটও মধুসূদনের: *চতুর্দশপদী কবিতাবলী* (সনেট = চতুর্দশপদী, ১৪ চরণ)।
+   - তাঁর প্রথম বাংলা নাটক *শর্মিষ্ঠা*; প্রহসন *একেই কি বলে সভ্যতা?* ও *বুড়ো শালিকের ঘাড়ে রোঁ*।
 
    </blockquote>
    </details>
@@ -98,25 +102,27 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) কাজী নজরুল ইসলাম.** Nazrul started and edited the paper *ধূমকেতু* ("The Comet") in Kolkata in 1922.
+   **সঠিক উত্তর: (b) কাজী নজরুল ইসলাম।** ১৯২২ সালে কলকাতা থেকে নজরুল নিজেই *ধূমকেতু* পত্রিকা বের করেন এবং সম্পাদনা করেন।
 
-   *ধূমকেতু* was a *অর্ধসাপ্তাহিক* paper, meaning it came out twice a week. Its first issue appeared in August 1922. Nazrul was its *সারথি* (the paper's own word for its editor) and also its owner. The paper openly called for full freedom from British rule. Rabindranath Tagore sent a blessing for it that began "আয় চলে আয়, রে ধূমকেতু", which was printed in the paper. Nazrul's poem *আনন্দময়ীর আগমনে*, printed in *ধূমকেতু*, led to his arrest for sedition. In court he gave his famous written statement *রাজবন্দীর জবানবন্দী*.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   *ধূমকেতু* ছিল *অর্ধসাপ্তাহিক* পত্রিকা, অর্থাৎ সপ্তাহে দুবার বের হতো। প্রথম সংখ্যা প্রকাশিত হয় ১১ আগস্ট ১৯২২ (২২ শ্রাবণ ১৩২৯)। নজরুল ছিলেন এর *সারথি* (পত্রিকা সম্পাদককে এই নামেই ডাকত) এবং মালিকও। পত্রিকাটি খোলাখুলিভাবে ব্রিটিশ শাসন থেকে পূর্ণ স্বাধীনতার দাবি তুলেছিল। রবীন্দ্রনাথ এই পত্রিকার জন্য আশীর্বাণী পাঠান — "আয় চলে আয়, রে ধূমকেতু", যা পত্রিকায় ছাপা হয়। *ধূমকেতু*-তে ছাপা নজরুলের কবিতা *আনন্দময়ীর আগমনে*-র জন্য রাজদ্রোহের অভিযোগে তাঁকে গ্রেপ্তার করা হয়। আদালতে তিনি দেন তাঁর বিখ্যাত লিখিত জবানবন্দি *রাজবন্দীর জবানবন্দী*।
 
-   - (a) রবীন্দ্রনাথ ঠাকুর only blessed the paper; he edited other journals such as *সাধনা* and *ভারতী*.
-   - (c) শরৎচন্দ্র চট্টোপাধ্যায় was a novelist (*দেবদাস*, *শ্রীকান্ত*), not the editor of *ধূমকেতু*.
-   - (d) দীনেশচন্দ্র সেন was a historian of Bangla literature and collected the *ময়মনসিংহ গীতিকা*.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) রবীন্দ্রনাথ ঠাকুর — শুধু আশীর্বাণী পাঠিয়েছিলেন; তিনি সম্পাদনা করেছেন *সাধনা*, *ভারতী* প্রভৃতি পত্রিকা।
+   - (c) শরৎচন্দ্র চট্টোপাধ্যায় — ঔপন্যাসিক (*দেবদাস*, *শ্রীকান্ত*); *ধূমকেতু*-র সম্পাদক নন।
+   - (d) দীনেশচন্দ্র সেন — বাংলা সাহিত্যের ইতিহাসবিদ, *ময়মনসিংহ গীতিকা* সংগ্রহ ও সম্পাদনা করেছেন।
 
-   | Paper | Linked to Nazrul as |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | পত্রিকা | নজরুলের ভূমিকা |
    |---|---|
-   | ধূমকেতু (1922, twice a week) | editor and owner |
-   | নবযুগ (daily, 1920) | joint editor, with মুজফ্‌ফর আহমদ |
-   | লাঙল (1925) | chief director (প্রধান পরিচালক) |
+   | ধূমকেতু (১৯২২, অর্ধসাপ্তাহিক) | সম্পাদক ও মালিক |
+   | নবযুগ (দৈনিক, ১৯২০) | যুগ্ম সম্পাদক, মুজফ্‌ফর আহমদের সঙ্গে |
+   | লাঙল (১৯২৫) | প্রধান পরিচালক |
 
-   - Nazrul is called *বিদ্রোহী কবি* (the rebel poet) and is the national poet of Bangladesh.
+   - নজরুলকে বলা হয় *বিদ্রোহী কবি*; তিনি বাংলাদেশের জাতীয় কবি।
 
    </blockquote>
    </details>
@@ -133,23 +139,25 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) চর্যাপদ.** *চর্যাপদ* is the oldest known written sample of the Bangla language and literature.
+   **সঠিক উত্তর: (b) চর্যাপদ।** *চর্যাপদ* বাংলা ভাষা ও সাহিত্যের সবচেয়ে পুরোনো লিখিত নিদর্শন।
 
-   *চর্যাপদ* is a collection of short songs written by Buddhist *সহজিয়া* monks. The poems describe their religious practice using everyday images like boats, rivers and village life. Scholars place them in the old period of Bangla, roughly between the 7th/10th and 12th centuries. The language is called *সন্ধ্যা ভাষা*, because its meaning is partly hidden. The manuscript was found by হরপ্রসাদ শাস্ত্রী in 1907 in the Royal Library of Nepal and published in 1916.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   *চর্যাপদ* হলো বৌদ্ধ *সহজিয়া* সাধকদের লেখা ছোট ছোট গানের সংকলন। নৌকা, নদী, গ্রামের জীবনের মতো রোজকার ছবি দিয়ে তাঁরা নিজেদের ধর্মসাধনার কথা বলেছেন। পণ্ডিতেরা এগুলোকে বাংলার প্রাচীন যুগের রচনা ধরেন — মোটামুটি সপ্তম/দশম থেকে দ্বাদশ শতকের মধ্যে। এর ভাষাকে বলা হয় *সন্ধ্যা ভাষা*, কারণ অর্থ খানিকটা আলো-আঁধারিতে ঢাকা। ১৯০৭ সালে হরপ্রসাদ শাস্ত্রী নেপালের রাজদরবারের গ্রন্থাগার থেকে পুঁথিটি আবিষ্কার করেন এবং ১৯১৬ সালে প্রকাশ করেন।
 
-   - (a) *শ্রীকৃষ্ণকীর্তন* by বড়ু চণ্ডীদাস is the first work of the **middle** period, not the oldest overall.
-   - (c) *মঙ্গলকাব্য* is a large group of medieval religious narrative poems, much later than *চর্যাপদ*.
-   - (d) *গীতাঞ্জলি* is a modern book of poems by রবীন্দ্রনাথ ঠাকুর (1910).
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) *শ্রীকৃষ্ণকীর্তন* — বড়ু চণ্ডীদাসের রচনা, **মধ্যযুগের** প্রথম নিদর্শন; সবচেয়ে পুরোনো নয়।
+   - (c) *মঙ্গলকাব্য* — মধ্যযুগের ধর্মীয় আখ্যানকাব্যের বড় একটি ধারা, *চর্যাপদ*-এর অনেক পরের।
+   - (d) *গীতাঞ্জলি* — রবীন্দ্রনাথ ঠাকুরের আধুনিক কাব্যগ্রন্থ (১৯১০)।
 
-   - Discoverer: হরপ্রসাদ শাস্ত্রী, 1907, Nepal Royal Library.
-   - Published as *হাজার বছরের পুরাণ বাংলা ভাষায় বৌদ্ধগান ও দোহা* (1916).
-   - First poet in the collection: লুইপা; the poet with the most poems: কাহ্নপা.
-   - Date: ড. মুহম্মদ শহীদুল্লাহ said 650–1200 AD; সুনীতিকুমার চট্টোপাধ্যায় said 950–1200 AD.
-   - *শ্রীকৃষ্ণকীর্তন* was found in 1909 by বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - আবিষ্কারক: হরপ্রসাদ শাস্ত্রী, ১৯০৭, নেপালের রাজদরবারের গ্রন্থাগার।
+   - প্রকাশিত হয় *হাজার বছরের পুরাণ বাংলা ভাষায় বৌদ্ধগান ও দোহা* নামে (১৯১৬)।
+   - সংকলনের প্রথম কবি লুইপা; সবচেয়ে বেশি পদ লিখেছেন কাহ্নপা।
+   - রচনাকাল: ড. মুহম্মদ শহীদুল্লাহর মতে ৬৫০–১২০০ খ্রিষ্টাব্দ; সুনীতিকুমার চট্টোপাধ্যায়ের মতে ৯৫০–১২০০ খ্রিষ্টাব্দ।
+   - *শ্রীকৃষ্ণকীর্তন* আবিষ্কার করেন বসন্তরঞ্জন রায় বিদ্বদ্বল্লভ, ১৯০৯ সালে।
 
    </blockquote>
    </details>
@@ -166,21 +174,23 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) জহির রায়হান.** The novel *হাজার বছর ধরে* (1964) was written by Zahir Raihan.
+   **সঠিক উত্তর: (a) জহির রায়হান।** *হাজার বছর ধরে* (১৯৬৪) উপন্যাসটি জহির রায়হানের লেখা।
 
-   The novel shows life in a poor village of East Bengal. It follows the people of one large household and shows how the same village customs, joys and sufferings go on generation after generation, "for a thousand years". The book won the Adamjee Literary Award. Zahir Raihan was both a writer and a film maker. He went missing in Dhaka on 30 January 1972 while searching for his brother, the writer শহীদুল্লা কায়সার.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   উপন্যাসটিতে পূর্ববাংলার এক দরিদ্র গ্রামের জীবন উঠে এসেছে। একটি বড় একান্নবর্তী পরিবারের মানুষদের ঘিরে দেখানো হয়েছে, গ্রামের একই রীতিনীতি, একই সুখ-দুঃখ কীভাবে প্রজন্মের পর প্রজন্ম ধরে চলে আসছে — যেন "হাজার বছর ধরে"। বইটি আদমজী সাহিত্য পুরস্কার পায়। জহির রায়হান একাধারে লেখক ও চলচ্চিত্রকার। ১৯৭২ সালের ৩০ জানুয়ারি বড় ভাই, লেখক শহীদুল্লা কায়সারকে খুঁজতে গিয়ে তিনি ঢাকায় নিখোঁজ হন।
 
-   - (b) শওকত ওসমান wrote *জননী* and *ক্রীতদাসের হাসি*.
-   - (c) জহিরুল ইসলাম is not the author of this novel; the name only looks similar to জহির রায়হান.
-   - (d) সৈয়দ ওয়ালীউল্লাহ wrote *লালসালু*, *চাঁদের অমাবস্যা* and *কাঁদো নদী কাঁদো*.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (b) শওকত ওসমান — লিখেছেন *জননী* ও *ক্রীতদাসের হাসি*।
+   - (c) জহিরুল ইসলাম — এই উপন্যাসের লেখক নন; নামটি শুধু জহির রায়হানের মতো শোনায় বলে বিভ্রান্তি তৈরির জন্য রাখা।
+   - (d) সৈয়দ ওয়ালীউল্লাহ — লিখেছেন *লালসালু*, *চাঁদের অমাবস্যা* ও *কাঁদো নদী কাঁদো*।
 
-   - Other novels by জহির রায়হান: *আরেক ফাল্গুন* (on the Language Movement), *বরফ গলা নদী*, *শেষ বিকেলের মেয়ে*.
-   - His films: *জীবন থেকে নেয়া* (1970) and the Liberation War documentary *Stop Genocide*.
-   - Do not mix up the line "হাজার বছর ধরে আমি পথ হাঁটিতেছি পৃথিবীর পথে" — that is from জীবনানন্দ দাশের *বনলতা সেন*, a poem, not this novel.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - জহির রায়হানের অন্য উপন্যাস: *আরেক ফাল্গুন* (ভাষা আন্দোলন নিয়ে), *বরফ গলা নদী*, *শেষ বিকেলের মেয়ে*।
+   - তাঁর চলচ্চিত্র: *জীবন থেকে নেয়া* (১৯৭০) এবং মুক্তিযুদ্ধের প্রামাণ্যচিত্র *Stop Genocide*।
+   - গুলিয়ে ফেলবেন না: "হাজার বছর ধরে আমি পথ হাঁটিতেছি পৃথিবীর পথে" পঙক্তিটি জীবনানন্দ দাশের কবিতা *বনলতা সেন*-এর, এই উপন্যাসের নয়।
 
    </blockquote>
    </details>
@@ -197,25 +207,27 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) কাজী নজরুল ইসলাম.** *বিদ্রোহী* ("The Rebel") is Nazrul's most famous poem and gave him the title *বিদ্রোহী কবি*.
+   **সঠিক উত্তর: (b) কাজী নজরুল ইসলাম।** *বিদ্রোহী* নজরুলের সবচেয়ে বিখ্যাত কবিতা; এই কবিতার জন্যই তিনি *বিদ্রোহী কবি* নামে পরিচিত।
 
-   The poem first appeared in January 1922 in the weekly paper *বিজলী*. Later that year it was included in *অগ্নিবীণা*, Nazrul's first book of poems. Its opening line is "বল বীর— বল উন্নত মম শির!". The speaker declares that he will not bow to any injustice, oppression or false authority. The strong, fast rhythm and bold images made it a voice of protest against British rule.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   কবিতাটি প্রথম ছাপা হয় ৬ জানুয়ারি ১৯২২ সালে সাপ্তাহিক *বিজলী* পত্রিকায়। সে বছরই (অক্টোবর ১৯২২) এটি স্থান পায় নজরুলের প্রথম কাব্যগ্রন্থ *অগ্নিবীণা*-তে। কবিতার শুরু: "বল বীর— বল উন্নত মম শির!"। কবিতার বক্তা ঘোষণা করেন, কোনো অন্যায়, অত্যাচার বা মিথ্যা ক্ষমতার কাছে তিনি মাথা নোয়াবেন না। জোরালো, দ্রুত ছন্দ আর সাহসী চিত্রকল্পের কারণে কবিতাটি ব্রিটিশ শাসনের বিরুদ্ধে প্রতিবাদের কণ্ঠস্বর হয়ে ওঠে।
 
-   - (a) জসীমউদ্দীন is the *পল্লীকবি* (rural poet): *কবর*, *নকশী কাঁথার মাঠ*.
-   - (c) রবীন্দ্রনাথ ঠাকুর is the *বিশ্বকবি*; he did not write *বিদ্রোহী*.
-   - (d) সুকান্ত ভট্টাচার্য is the *কিশোর কবি*: *ছাড়পত্র*, *আঠারো বছর বয়স*.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) জসীমউদ্দীন — *পল্লীকবি*; বিখ্যাত রচনা *কবর*, *নকশী কাঁথার মাঠ*।
+   - (c) রবীন্দ্রনাথ ঠাকুর — *বিশ্বকবি*; *বিদ্রোহী* তাঁর লেখা নয়।
+   - (d) সুকান্ত ভট্টাচার্য — *কিশোর কবি*; বিখ্যাত রচনা *ছাড়পত্র*, *আঠারো বছর বয়স*।
 
-   | Item | Fact |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | বিষয় | তথ্য |
    |---|---|
-   | First poetry book | *অগ্নিবীণা* (1922), first poem in it: *প্রলয়োল্লাস* |
-   | First published poem of বিদ্রোহী | weekly *বিজলী*, 1922 |
-   | Banned books | *যুগবাণী*, *বিষের বাঁশি*, *ভাঙার গান*, *প্রলয়শিখা*, *চন্দ্রবিন্দু* |
-   | National poet of Bangladesh | কাজী নজরুল ইসলাম |
-   | War song (রণসংগীত) of Bangladesh | "চল্ চল্ চল্" — Nazrul |
+   | প্রথম কাব্যগ্রন্থ | *অগ্নিবীণা* (১৯২২); এর প্রথম কবিতা *প্রলয়োল্লাস*, দ্বিতীয় কবিতা *বিদ্রোহী* |
+   | *বিদ্রোহী*-র প্রথম প্রকাশ | সাপ্তাহিক *বিজলী*, ৬ জানুয়ারি ১৯২২ |
+   | নিষিদ্ধ গ্রন্থ | *যুগবাণী*, *বিষের বাঁশি*, *ভাঙার গান*, *প্রলয়শিখা*, *চন্দ্রবিন্দু* |
+   | বাংলাদেশের জাতীয় কবি | কাজী নজরুল ইসলাম |
+   | বাংলাদেশের রণসংগীত | "চল্ চল্ চল্" — নজরুল |
 
    </blockquote>
    </details>
@@ -232,19 +244,21 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) রবীন্দ্রনাথ ঠাকুর.** The phrase "বন্ধনহীন গ্রন্থি" comes from Rabindranath Tagore's poem *পথের বাঁধন*.
+   **সঠিক উত্তর: (a) রবীন্দ্রনাথ ঠাকুর।** "বন্ধনহীন গ্রন্থি" কথাটি রবীন্দ্রনাথ ঠাকুরের কবিতা *পথের বাঁধন* থেকে নেওয়া।
 
-   Note that the question quotes the line slightly wrongly. The actual line is "পথ বেঁধে দিল বন্ধনহীন গ্রন্থি". A *গ্রন্থি* is a knot. A "knot without any tie" is a lovely paradox: two travellers who met on the road feel joined to each other, yet nothing binds them. Tagore often plays with this idea of a free bond, a closeness that does not take away freedom. Even with the wrong first word, the famous phrase points only to Tagore.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   খেয়াল করুন, প্রশ্নে পঙক্তিটি একটু ভুলভাবে উদ্ধৃত হয়েছে। আসল চরণ হলো "পথ বেঁধে দিল বন্ধনহীন গ্রন্থি"। কবিতাটি রবীন্দ্রনাথের *মহুয়া* (১৯২৯) কাব্যগ্রন্থে আছে; *শেষের কবিতা* উপন্যাসেও এটি আবৃত্তি করা হয়েছে। *গ্রন্থি* মানে গিঁট। "বাঁধনহীন গিঁট" একটি সুন্দর বৈপরীত্য: পথে দেখা হওয়া দুজন পথিক নিজেদের পরস্পরের সঙ্গে জড়িত অনুভব করে, অথচ কোনো বাঁধন তাদের আটকে রাখে না। রবীন্দ্রনাথ প্রায়ই এই মুক্ত বন্ধনের ভাবনা নিয়ে লিখেছেন — এমন ঘনিষ্ঠতা, যা স্বাধীনতা কেড়ে নেয় না। প্রথম শব্দ ভুল হলেও বিখ্যাত এই কথাটি শুধু রবীন্দ্রনাথের দিকেই ইঙ্গিত করে।
 
-   - (b) কাজী নজরুল ইসলাম is known for rebel lines like "বল বীর— বল উন্নত মম শির".
-   - (c) জীবনানন্দ দাশ is known for lines like "আবার আসিব ফিরে ধানসিড়িটির তীরে".
-   - (d) সুকান্ত ভট্টাচার্য is known for lines like "এসেছে নতুন শিশু, তাকে ছেড়ে দিতে হবে স্থান".
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (b) কাজী নজরুল ইসলাম — পরিচিত "বল বীর— বল উন্নত মম শির"-এর মতো বিদ্রোহী চরণের জন্য।
+   - (c) জীবনানন্দ দাশ — পরিচিত "আবার আসিব ফিরে ধানসিড়িটির তীরে"-এর মতো চরণের জন্য।
+   - (d) সুকান্ত ভট্টাচার্য — পরিচিত "এসেছে নতুন শিশু, তাকে ছেড়ে দিতে হবে স্থান"-এর মতো চরণের জন্য।
 
-   | Line | Poet |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | পঙক্তি | কবি |
    |---|---|
    | পথ বেঁধে দিল বন্ধনহীন গ্রন্থি | রবীন্দ্রনাথ ঠাকুর (*পথের বাঁধন*) |
    | বল বীর— বল উন্নত মম শির | কাজী নজরুল ইসলাম (*বিদ্রোহী*) |
@@ -267,22 +281,24 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) রবীন্দ্রনাথ ঠাকুর.** *কাবুলিওয়ালা* is a short story by Rabindranath Tagore, collected in his *গল্পগুচ্ছ*.
+   **সঠিক উত্তর: (b) রবীন্দ্রনাথ ঠাকুর।** *কাবুলিওয়ালা* রবীন্দ্রনাথ ঠাকুরের ছোটগল্প, যা তাঁর *গল্পগুচ্ছ*-এ সংকলিত।
 
-   The story is about রহমত, a dry-fruit seller from Kabul who comes to Kolkata every winter. He becomes close friends with মিনি, a little Bengali girl, because she reminds him of his own daughter far away in Afghanistan. Years later, after a jail term, he comes back and finds Mini grown up and about to be married. The story shows that a father's love is the same in every country and class. Tagore is called the father of the modern Bangla short story (*ছোটগল্প*).
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   গল্পের কেন্দ্রে আছে রহমত — কাবুলের এক শুকনো ফলের ফেরিওয়ালা, প্রতি শীতে যে কলকাতায় আসে। ছোট্ট বাঙালি মেয়ে মিনির সঙ্গে তার গভীর বন্ধুত্ব হয়, কারণ মিনিকে দেখে তার মনে পড়ে আফগানিস্তানে ফেলে আসা নিজের মেয়ের কথা। বহু বছর জেল খেটে ফিরে এসে সে দেখে, মিনি বড় হয়ে গেছে, তার বিয়ের দিন এসে গেছে। গল্পটি দেখায়, বাবার স্নেহ সব দেশে, সব শ্রেণিতে একই রকম। রবীন্দ্রনাথকে বলা হয় আধুনিক বাংলা *ছোটগল্প*-এর জনক।
 
-   - (a) মানিক বন্দ্যোপাধ্যায় wrote *পদ্মা নদীর মাঝি*, *পুতুলনাচের ইতিকথা* and the story *প্রাগৈতিহাসিক*.
-   - (c) শরৎচন্দ্র চট্টোপাধ্যায় wrote *দেবদাস*, *শ্রীকান্ত* and the story *মহেশ*.
-   - (d) বিভূতিভূষণ বন্দ্যোপাধ্যায় wrote *পথের পাঁচালী*, *আরণ্যক* and *আম আঁটির ভেঁপু*.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) মানিক বন্দ্যোপাধ্যায় — লিখেছেন *পদ্মা নদীর মাঝি*, *পুতুলনাচের ইতিকথা* ও গল্প *প্রাগৈতিহাসিক*।
+   - (c) শরৎচন্দ্র চট্টোপাধ্যায় — লিখেছেন *দেবদাস*, *শ্রীকান্ত* ও গল্প *মহেশ*।
+   - (d) বিভূতিভূষণ বন্দ্যোপাধ্যায় — লিখেছেন *পথের পাঁচালী*, *আরণ্যক* ও *আম আঁটির ভেঁপু*।
 
-   - Famous Tagore short stories: *পোস্টমাস্টার*, *ছুটি*, *হৈমন্তী*, *একরাত্রি*, *শাস্তি*, *সমাপ্তি*, *দেনাপাওনা*, *কাবুলিওয়ালা*.
-   - Main characters of *কাবুলিওয়ালা*: রহমত (the Kabuliwala) and মিনি.
-   - *গল্পগুচ্ছ* is the collected volume of Tagore's short stories.
-   - Tagore won the Nobel Prize in Literature in 1913 for the English *Gitanjali (Song Offerings)*.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - রবীন্দ্রনাথের বিখ্যাত ছোটগল্প: *পোস্টমাস্টার*, *ছুটি*, *হৈমন্তী*, *একরাত্রি*, *শাস্তি*, *সমাপ্তি*, *দেনাপাওনা*, *কাবুলিওয়ালা*।
+   - *কাবুলিওয়ালা*-র প্রধান চরিত্র: রহমত (কাবুলিওয়ালা) ও মিনি।
+   - *গল্পগুচ্ছ* হলো রবীন্দ্রনাথের ছোটগল্পের সংকলন।
+   - ইংরেজি *Gitanjali (Song Offerings)*-এর জন্য রবীন্দ্রনাথ ১৯১৩ সালে সাহিত্যে নোবেল পুরস্কার পান।
 
    </blockquote>
    </details>
@@ -299,19 +315,21 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) মানিক বন্দ্যোপাধ্যায়.** *পদ্মা নদীর মাঝি* (1936) is the best-known novel of Manik Bandyopadhyay.
+   **সঠিক উত্তর: (a) মানিক বন্দ্যোপাধ্যায়।** *পদ্মা নদীর মাঝি* (১৯৩৬) মানিক বন্দ্যোপাধ্যায়ের সবচেয়ে পরিচিত উপন্যাস।
 
-   The novel tells the hard life of poor fishermen in the village of কেতুপুর on the bank of the Padma. The main character is the boatman কুবের. A cunning trader, হোসেন মিয়া, controls the fishermen and dreams of settling people on a far island called ময়নাদ্বীপ. Kuber's love for কপিলা, his wife's sister, is another key thread. The book is a classic of realistic writing about the life of the poor. Manik's real name was প্রবোধকুমার বন্দ্যোপাধ্যায়.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   উপন্যাসটির পটভূমি পদ্মাপাড়ের গ্রাম কেতুপুর, বিষয় সেখানকার গরিব জেলেদের কঠিন জীবন। প্রধান চরিত্র মাঝি কুবের। ধূর্ত ব্যবসায়ী হোসেন মিয়া জেলেদের নিয়ন্ত্রণ করে, আর দূরের এক দ্বীপ — ময়নাদ্বীপে — মানুষ বসানোর স্বপ্ন দেখে। কুবেরের সঙ্গে তার শ্যালিকা কপিলার প্রেম কাহিনির আরেকটি গুরুত্বপূর্ণ ধারা। দরিদ্র মানুষের জীবন নিয়ে বাস্তববাদী সাহিত্যের এটি একটি ধ্রুপদি উদাহরণ। মানিকের আসল নাম প্রবোধকুমার বন্দ্যোপাধ্যায়।
 
-   - (b) তারাশঙ্কর বন্দ্যোপাধ্যায় wrote *গণদেবতা*, *হাঁসুলী বাঁকের উপকথা* and *কবি*.
-   - (c) বিভূতিভূষণ বন্দ্যোপাধ্যায় wrote *পথের পাঁচালী*, *আরণ্যক* and *ইছামতী*.
-   - (d) শরৎচন্দ্র চট্টোপাধ্যায় wrote *দেবদাস*, *শ্রীকান্ত* and *পল্লীসমাজ*.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam: novels named after rivers**
+   - (b) তারাশঙ্কর বন্দ্যোপাধ্যায় — লিখেছেন *গণদেবতা*, *হাঁসুলী বাঁকের উপকথা* ও *কবি*।
+   - (c) বিভূতিভূষণ বন্দ্যোপাধ্যায় — লিখেছেন *পথের পাঁচালী*, *আরণ্যক* ও *ইছামতী*।
+   - (d) শরৎচন্দ্র চট্টোপাধ্যায় — লিখেছেন *দেবদাস*, *শ্রীকান্ত* ও *পল্লীসমাজ*।
 
-   | Novel | Writer |
+   **পরীক্ষার জন্য মনে রাখুন: নদীকেন্দ্রিক উপন্যাস**
+
+   | উপন্যাস | লেখক |
    |---|---|
    | পদ্মা নদীর মাঝি | মানিক বন্দ্যোপাধ্যায় |
    | তিতাস একটি নদীর নাম | অদ্বৈত মল্লবর্মণ |
@@ -337,21 +355,23 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) অব.** ‘অবশেষে’ = অব (prefix) + শেষ (root word) + এ (case ending).
+   **সঠিক উত্তর: (a) অব।** ‘অবশেষে’ = অব (উপসর্গ) + শেষ (মূল শব্দ) + এ (বিভক্তি)।
 
-   An *উপসর্গ* (prefix) is a small word part placed **before** a word to change or add to its meaning. An *উপসর্গ* has no meaning when it stands alone; it only works when joined to a word. Here ‘অব’ joins ‘শেষ’ to make ‘অবশেষ’ (what is left over, the remainder). Then the ending ‘-এ’ is added to give ‘অবশেষে’, meaning "at last" or "finally". The ‘-এ’ is a *বিভক্তি* (case ending), not an উপসর্গ.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   শব্দের **আগে** বসে যে শব্দাংশ তার অর্থ বদলে দেয় বা নতুন অর্থ যোগ করে, তাকে বলে *উপসর্গ*। উপসর্গের নিজের কোনো স্বাধীন অর্থ নেই; শব্দের সঙ্গে যুক্ত হলে তবেই তা কাজ করে। এখানে ‘অব’ যুক্ত হয়েছে ‘শেষ’-এর আগে, তৈরি হয়েছে ‘অবশেষ’ (যা বাকি থাকে)। তারপর ‘-এ’ যোগ করে হয়েছে ‘অবশেষে’, মানে "শেষ পর্যন্ত"। এই ‘-এ’ হলো *বিভক্তি*, উপসর্গ নয়।
 
-   - (b) ‘অ’ is also an উপসর্গ (it means "not", as in অজানা), but ‘বশেষ’ is not a word, so the word does not split this way.
-   - (c) ‘শেষ’ is the root word, the part that carries the main meaning. A root word is not an উপসর্গ.
-   - (d) ‘অবে’ is not an উপসর্গ in Bangla.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (b) ‘অ’ — এটিও উপসর্গ (না-বাচক, যেমন অজানা), কিন্তু ‘বশেষ’ বলে কোনো শব্দ নেই, তাই শব্দটি এভাবে ভাঙে না।
+   - (c) ‘শেষ’ — এটি মূল শব্দ, মূল অর্থ এর মধ্যেই; মূল শব্দ উপসর্গ হয় না।
+   - (d) ‘অবে’ — বাংলায় এমন কোনো উপসর্গ নেই।
 
-   - Bangla grammar books list **20 তৎসম (Sanskrit) উপসর্গ**: প্র, পরা, অপ, সম্, নি, অব, অনু, নির্, দুর্, বি, অধি, সু, উৎ, পরি, প্রতি, অভি, অতি, অপি, উপ, আ.
-   - Words with ‘অব’: অবনতি, অবজ্ঞা, অবরোহণ, অবক্ষয়, অবশেষ.
-   - উপসর্গ sits **before** a word; প্রত্যয় (suffix) sits **after** a root; বিভক্তি is added to a word to show its role in a sentence.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - বাংলা ব্যাকরণে **তৎসম উপসর্গ ২০টি**: প্র, পরা, অপ, সম্, নি, অব, অনু, নির্, দুর্, বি, অধি, সু, উৎ, পরি, প্রতি, অভি, অতি, অপি, উপ, আ।
+   - ‘অব’ উপসর্গযুক্ত শব্দ: অবনতি, অবজ্ঞা, অবরোহণ, অবক্ষয়, অবশেষ।
+   - উপসর্গ বসে শব্দের **আগে**; প্রত্যয় বসে ধাতু বা শব্দের **পরে**; আর বাক্যে পদের ভূমিকা বোঝাতে শব্দের সঙ্গে যুক্ত হয় বিভক্তি।
 
    </blockquote>
    </details>
@@ -368,22 +388,24 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ভাষার বিকৃত রূপ.** ‘অপভ্রংশ’ literally means a corrupted or changed (*বিকৃত*) form of a word or language.
+   **সঠিক উত্তর: (b) ভাষার বিকৃত রূপ।** ‘অপভ্রংশ’ শব্দের আক্ষরিক অর্থ — কোনো শব্দ বা ভাষার বিকৃত, বদলে যাওয়া রূপ।
 
-   The word comes from Sanskrit: অপ (away, wrong) + ভ্রংশ (falling, slipping). So it means "something that has slipped away from the correct form". Old Sanskrit grammarians used it for spoken words that had drifted away from proper Sanskrit. In the history of language, অপভ্রংশ is also the name of a **stage**: the late spoken forms of প্রাকৃত that came just before the modern Indian languages such as Bangla, Hindi and Odia. Bangla grew out of the eastern (মাগধী) অপভ্রংশ.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   শব্দটি সংস্কৃত: অপ (দূরে, বিপথে) + ভ্রংশ (পতন, স্খলন)। অর্থাৎ শুদ্ধ রূপ থেকে যা খসে পড়েছে। প্রাচীন সংস্কৃত বৈয়াকরণেরা মুখের যেসব শব্দ শুদ্ধ সংস্কৃত থেকে সরে গিয়েছিল, সেগুলোকে বলতেন অপভ্রংশ। ভাষার ইতিহাসে অপভ্রংশ একটি **স্তরের** নামও: প্রাকৃতের শেষ দিকের কথ্য রূপ, যার পরেই জন্ম নিয়েছে বাংলা, হিন্দি, ওড়িয়ার মতো আধুনিক ভারতীয় ভাষা। বাংলার জন্ম পূর্বাঞ্চলের (মাগধী) অপভ্রংশ থেকে।
 
-   - (a) The pure, correct form is the opposite idea; ‘সংস্কৃত’ itself means "refined, polished".
-   - (c) "Ancient form" is not the meaning; অপভ্রংশ is a later, changed form, not the oldest one.
-   - (d) "Literary form" is wrong; অপভ্রংশ describes the spoken, changed language of ordinary people.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) ভাষার শুদ্ধ রূপ — এটি উল্টো ধারণা; ‘সংস্কৃত’ শব্দের অর্থই "সংস্কার করা, মার্জিত"।
+   - (c) ভাষার প্রাচীন রূপ — অপভ্রংশ সবচেয়ে পুরোনো রূপ নয়, বরং পরবর্তী কালের বদলে যাওয়া রূপ।
+   - (d) ভাষার সাহিত্যিক রূপ — অপভ্রংশ বলতে সাধারণ মানুষের মুখে বদলে যাওয়া কথ্য ভাষাকেই বোঝায়।
 
-   - Chain usually given: ইন্দো-ইউরোপীয় → … → প্রাচীন ভারতীয় আর্য (বৈদিক, সংস্কৃত) → প্রাকৃত → অপভ্রংশ → বাংলা.
-   - সুনীতিকুমার চট্টোপাধ্যায়: Bangla came from মাগধী প্রাকৃত (through মাগধী অপভ্রংশ).
-   - ড. মুহম্মদ শহীদুল্লাহ: Bangla came from গৌড়ীয় প্রাকৃত (through গৌড়ীয় অপভ্রংশ).
-   - A related word: *অপভ্রষ্ট* = a word that has become corrupted.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - প্রচলিত ধারা: ইন্দো-ইউরোপীয় → … → প্রাচীন ভারতীয় আর্য (বৈদিক, সংস্কৃত) → প্রাকৃত → অপভ্রংশ → বাংলা।
+   - সুনীতিকুমার চট্টোপাধ্যায়ের মতে বাংলার উৎপত্তি মাগধী প্রাকৃত থেকে (মাগধী অপভ্রংশের মধ্য দিয়ে)।
+   - ড. মুহম্মদ শহীদুল্লাহর মতে বাংলার উৎপত্তি গৌড়ীয় প্রাকৃত থেকে (গৌড়ীয় অপভ্রংশের মধ্য দিয়ে)।
+   - কাছাকাছি শব্দ: *অপভ্রষ্ট* = যে শব্দ বিকৃত হয়ে গেছে।
 
    </blockquote>
    </details>
@@ -400,22 +422,24 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) কল্পিত.** ‘কপোলকল্পিত’ means made up in one's own mind, not real (*মনগড়া*, *কাল্পনিক*).
+   **সঠিক উত্তর: (b) কল্পিত।** ‘কপোলকল্পিত’ মানে নিজের মন থেকে বানানো, বাস্তবে যার ভিত্তি নেই (*মনগড়া*, *কাল্পনিক*)।
 
-   The word is made of কপোল (cheek) + কল্পিত (imagined). Literally it is something "imagined from the cheek", that is, invented by talking, without any basis in fact. It is an adjective, used like "কপোলকল্পিত গল্প" (a made-up story). The related noun *কপোলকল্পনা* means baseless imagination or tall talk.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   শব্দটি গঠিত কপোল (গাল) + কল্পিত (কল্পনা করা) দিয়ে। আক্ষরিক অর্থে "গাল থেকে কল্পিত", অর্থাৎ কোনো তথ্যভিত্তি ছাড়াই শুধু মুখে মুখে বানানো। এটি একটি বিশেষণ, যেমন — "কপোলকল্পিত গল্প" (বানানো গল্প)। এর বিশেষ্য রূপ *কপোলকল্পনা*, মানে ভিত্তিহীন কল্পনা বা গালগল্প।
 
-   - (a) বাস্তব (real) is the opposite of the meaning.
-   - (c) অতীত means "past"; it has nothing to do with imagination.
-   - (d) অলঙ্কৃত means "decorated"; it is not the meaning.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) বাস্তব — এটি ঠিক বিপরীত অর্থ।
+   - (c) অতীত — মানে "গত কাল বা পেরিয়ে যাওয়া সময়"; কল্পনার সঙ্গে সম্পর্ক নেই।
+   - (d) অলঙ্কৃত — মানে "সাজানো"; এটি শব্দটির অর্থ নয়।
 
-   - Words with the same sense: মনগড়া, কাল্পনিক, অলীক, অবাস্তব, ভিত্তিহীন.
-   - Opposite: বাস্তব, সত্য.
-   - কপোল = গাল (cheek); কপোলে = on the cheek.
-   - Similar exam words: *আকাশকুসুম* = an impossible dream; *গালগল্প* = idle tall talk.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - সমার্থক শব্দ: মনগড়া, কাল্পনিক, অলীক, অবাস্তব, ভিত্তিহীন।
+   - বিপরীত শব্দ: বাস্তব, সত্য।
+   - কপোল = গাল; কপোলে = গালে।
+   - এ ধরনের আরও শব্দ: *আকাশকুসুম* = অসম্ভব কল্পনা; *গালগল্প* = আজগুবি অলস গল্প।
 
    </blockquote>
    </details>
@@ -432,26 +456,28 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) বারিধি.** ‘বারিধি’ means the sea (*সমুদ্র*), not a river, so it is not a synonym of ‘নদী’.
+   **সঠিক উত্তর: (c) বারিধি।** ‘বারিধি’ মানে সমুদ্র, নদী নয়; তাই এটি ‘নদী’-র সমার্থক শব্দ নয়।
 
-   A *সমার্থক শব্দ* (synonym) is a word with the same meaning as another. ‘বারিধি’ is built from বারি (water) + ধি (that which holds). "That which holds water" is the sea. The other three words all mean river. তটিনী means "one that has banks (তট)". প্রবাহিণী means "one that flows". সরিতা is a form of সরিৎ, another Sanskrit word for river.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   যে শব্দের অর্থ অন্য একটি শব্দের অর্থের সমান, তাকে বলে *সমার্থক শব্দ*। ‘বারিধি’ গঠিত বারি (জল) + ধি (যা ধারণ করে) দিয়ে। "যে জল ধারণ করে" — অর্থাৎ সমুদ্র। বাকি তিনটি শব্দের অর্থই নদী। তটিনী মানে "যার তট বা তীর আছে"। প্রবাহিণী মানে "যে বয়ে চলে"। সরিতা হলো সরিৎ শব্দের রূপ, এটিও নদীর আরেকটি সংস্কৃত নাম।
 
-   - (a) তটিনী = river; it is a synonym of নদী.
-   - (b) সরিতা (সরিৎ) = river; it is a synonym of নদী.
-   - (d) প্রবাহিণী = river; it is a synonym of নদী.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) তটিনী = নদী; এটি নদীর সমার্থক।
+   - (b) সরিতা (সরিৎ) = নদী; এটি নদীর সমার্থক।
+   - (d) প্রবাহিণী = নদী; এটি নদীর সমার্থক।
 
-   | Word | Synonyms |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | শব্দ | সমার্থক শব্দ |
    |---|---|
    | নদী | তটিনী, তরঙ্গিণী, প্রবাহিণী, সরিৎ, স্রোতস্বিনী, শৈবলিনী, নির্ঝরিণী |
    | সমুদ্র | সাগর, বারিধি, জলধি, পয়োধি, অর্ণব, পারাবার, সিন্ধু, রত্নাকর |
    | মেঘ | জলধর, বারিদ, নীরদ, জীমূত, অম্বুদ |
    | পানি/জল | বারি, নীর, সলিল, অম্বু, পয়ঃ |
 
-   - Tip: a word ending in ‘-ধি’ or ‘-নিধি’ (store) usually means the sea: জলধি, বারিধি, পয়োধি.
+   - কৌশল: যে শব্দের শেষে ‘-ধি’ বা ‘-নিধি’ (ভান্ডার) আছে, তা সাধারণত সমুদ্র বোঝায় — জলধি, বারিধি, পয়োধি।
 
    </blockquote>
    </details>
@@ -468,25 +494,27 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) আজ.** ‘অদ্য’ is a তৎসম (Sanskrit) word that means "today".
+   **সঠিক উত্তর: (a) আজ।** ‘অদ্য’ একটি তৎসম (সংস্কৃত) শব্দ, এর অর্থ "আজ"।
 
-   ‘অদ্য’ is used mostly in formal or old *সাধু* Bangla, for example in notices and letters: "অদ্য সভা অনুষ্ঠিত হইবে" (the meeting will be held today). In everyday Bangla we say ‘আজ’ instead.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   ‘অদ্য’ বেশি ব্যবহৃত হয় আনুষ্ঠানিক লেখায় বা পুরোনো *সাধু* ভাষায় — যেমন নোটিশে বা চিঠিতে: "অদ্য সভা অনুষ্ঠিত হইবে"। রোজকার কথ্য বাংলায় আমরা এর বদলে বলি ‘আজ’।
 
-   - (b) আগামীকাল (tomorrow) is ‘আগামী কল্য’ in formal Bangla.
-   - (c) গতকাল (yesterday) is ‘গত কল্য’ in formal Bangla.
-   - (d) এখনও (still, even now) is ‘অদ্যাপি’ in formal Bangla, not ‘অদ্য’.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (b) আগামীকাল — সাধু বা আনুষ্ঠানিক ভাষায় একে বলা হয় ‘আগামী কল্য’।
+   - (c) গতকাল — আনুষ্ঠানিক ভাষায় ‘গত কল্য’।
+   - (d) এখনও — আনুষ্ঠানিক ভাষায় ‘অদ্যাপি’, ‘অদ্য’ নয়।
 
-   | Formal word | Meaning |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | আনুষ্ঠানিক শব্দ | অর্থ |
    |---|---|
-   | অদ্য | আজ (today) |
-   | কল্য | can mean either yesterday or tomorrow; context decides |
-   | পরশ্ব | পরশু (day after tomorrow / day before yesterday) |
-   | অদ্যাপি | আজও, এখনও (still) |
-   | অদ্যাবধি | আজ পর্যন্ত (up to today) |
+   | অদ্য | আজ |
+   | কল্য | গতকাল বা আগামীকাল — দুটোই হতে পারে; প্রসঙ্গ দেখে বুঝতে হয় |
+   | পরশ্ব | পরশু (আগামী পরশু বা গত পরশু) |
+   | অদ্যাপি | আজও, এখনও |
+   | অদ্যাবধি | আজ পর্যন্ত |
 
    </blockquote>
    </details>
@@ -505,19 +533,21 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) মূর্ছা যাওয়া (closest option).** ‘চোখে সর্ষেফুল দেখা’ means to be so shocked by a sudden danger or loss that one feels dizzy, sees darkness and becomes helpless (*দিশেহারা*).
+   **সঠিক উত্তর: (b) মূর্ছা যাওয়া।** (চারটির মধ্যে সবচেয়ে কাছের অপশন) ‘চোখে সর্ষেফুল দেখা’ মানে হঠাৎ বিপদ বা ক্ষতির ধাক্কায় এমন হতবুদ্ধি হয়ে যাওয়া যে মাথা ঘোরে, চোখে অন্ধকার দেখা যায়, মানুষ অসহায় ও দিশেহারা হয়ে পড়ে।
 
-   None of the four options is a perfect match, so read this carefully. Standard idiom lists give the meaning as *বিপদে দিশেহারা হওয়া* (losing all sense of direction in trouble) or *চোখে অন্ধকার দেখা* (seeing darkness before one's eyes). The image is physical: after a hard blow or a sudden shock, a person sees yellow spots before the eyes, like a field of mustard flowers, and nearly faints. Option (b), "nearly fainting", is the option closest to that sense, which is why this bank keeps it. Example: "টাকা হারিয়ে লোকটি চোখে সর্ষেফুল দেখতে লাগল।"
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   চারটি অপশনের কোনোটিই হুবহু মেলে না, তাই একটু মনোযোগ দিয়ে পড়ুন। প্রচলিত বাগধারার তালিকায় এর অর্থ দেওয়া থাকে *বিপদে দিশেহারা হওয়া* বা *চোখে অন্ধকার দেখা*। ছবিটা শারীরিক: জোর আঘাত বা হঠাৎ ধাক্কা খেলে চোখের সামনে হলুদ হলুদ ফুটকি ভাসে — যেন সর্ষেখেতের হলুদ ফুল — আর মানুষ প্রায় জ্ঞান হারানোর দশায় পৌঁছে যায়। অপশন (b), অর্থাৎ "প্রায় মূর্ছা যাওয়া", সেই অর্থের সবচেয়ে কাছাকাছি; তাই এই প্রশ্নব্যাংকে এটিকেই উত্তর ধরা হয়েছে। উদাহরণ: "টাকা হারিয়ে লোকটি চোখে সর্ষেফুল দেখতে লাগল।"
 
-   - (a) আনন্দিত হওয়া (being happy) is the opposite feeling.
-   - (c) রাগ করা (getting angry) has nothing to do with this idiom.
-   - (d) হতবাক হওয়া means "speechless with surprise". It is close in spirit, but the idiom is about panic and helplessness in danger, not just surprise.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) আনন্দিত হওয়া — এটি একেবারে উল্টো অনুভূতি।
+   - (c) রাগ করা — এই বাগধারার সঙ্গে কোনো সম্পর্ক নেই।
+   - (d) হতবাক হওয়া — মানে বিস্ময়ে বাক্যহারা হওয়া। ভাবের দিক থেকে কাছাকাছি, কিন্তু বাগধারাটির মূল কথা বিপদে আতঙ্ক ও অসহায়তা, শুধু বিস্ময় নয়।
 
-   | Idiom | Meaning |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | বাগধারা | অর্থ |
    |---|---|
    | চোখে সর্ষেফুল দেখা | বিপদে দিশেহারা হওয়া / চোখে অন্ধকার দেখা |
    | চোখে অন্ধকার দেখা | হতবুদ্ধি হওয়া, কোনো উপায় না দেখা |
@@ -539,19 +569,21 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) পরাজয় স্বীকার করা.** ‘মাথা নত করা’ means to give in, to accept defeat or someone else's power.
+   **সঠিক উত্তর: (b) পরাজয় স্বীকার করা।** ‘মাথা নত করা’ মানে হার মেনে নেওয়া, অন্যের ক্ষমতা বা কর্তৃত্ব মেনে নেওয়া।
 
-   A *বাগধারা* (idiom) is a group of words whose meaning is different from the literal meaning of each word. Literally, ‘মাথা নত করা’ is just "to bow the head". As an idiom it means to yield: to accept defeat, to submit to someone, or to obey under pressure (*নতি স্বীকার*, *বশ্যতা স্বীকার*). Example: "বীর জাতি কখনো অন্যায়ের কাছে মাথা নত করে না।"
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   যে শব্দগুচ্ছের অর্থ তার শব্দগুলোর আক্ষরিক অর্থ থেকে আলাদা, বিশেষ একটি অর্থ প্রকাশ করে, তাকে বলে *বাগধারা*। আক্ষরিকভাবে ‘মাথা নত করা’ মানে শুধু মাথা নিচু করা। কিন্তু বাগধারা হিসেবে এর অর্থ নতি স্বীকার করা — পরাজয় মেনে নেওয়া, কারও কাছে বশ্যতা স্বীকার করা বা চাপের মুখে আনুগত্য মেনে নেওয়া (*নতি স্বীকার*, *বশ্যতা স্বীকার*)। উদাহরণ: "বীর জাতি কখনো অন্যায়ের কাছে মাথা নত করে না।"
 
-   - (a) ঘুমানো (sleeping) is not linked to this idiom.
-   - (c) রাগ করা (getting angry) is expressed by idioms like ‘মাথা গরম করা’.
-   - (d) লজ্জা পাওয়া (feeling ashamed) is expressed by ‘মাথা হেঁট হওয়া’, a different idiom.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam: idioms with মাথা**
+   - (a) ঘুমানো — এই বাগধারার সঙ্গে কোনো সম্পর্ক নেই।
+   - (c) রাগ করা — এই অর্থে বলা হয় ‘মাথা গরম করা’।
+   - (d) লজ্জা পাওয়া — এই অর্থে বলা হয় ‘মাথা হেঁট হওয়া’, যা আলাদা বাগধারা।
 
-   | Idiom | Meaning |
+   **পরীক্ষার জন্য মনে রাখুন: ‘মাথা’ দিয়ে গঠিত বাগধারা**
+
+   | বাগধারা | অর্থ |
    |---|---|
    | মাথা নত করা / মাথা নোয়ানো | পরাজয় বা বশ্যতা স্বীকার করা |
    | মাথা হেঁট হওয়া | লজ্জিত বা অপমানিত হওয়া |
@@ -577,22 +609,24 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) মিলন.** The word ‘সন্ধি’ means joining or union (*মিলন*).
+   **সঠিক উত্তর: (b) মিলন।** ‘সন্ধি’ শব্দের অর্থ মিলন বা জোড়া লাগা।
 
-   In grammar, *সন্ধি* is the joining of two sounds that sit next to each other. When one word ends in a sound and the next word starts with a sound, the two can merge into a new sound. Example: হিম + আলয় = হিমালয়. Here the অ at the end of হিম and the আ at the start of আলয় join to become a single আ. The main purpose of সন্ধি is to make speech smoother and easier to say.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   ব্যাকরণে *সন্ধি* হলো পাশাপাশি থাকা দুটি ধ্বনির মিলন। প্রথম শব্দের শেষ ধ্বনি আর পরের শব্দের প্রথম ধ্বনি মিলে নতুন একটি ধ্বনি তৈরি হতে পারে। যেমন: হিম + আলয় = হিমালয়। এখানে ‘হিম’-এর শেষের অ আর ‘আলয়’-এর শুরুর আ মিলে একটি আ হয়ে গেছে। সন্ধির মূল উদ্দেশ্য উচ্চারণকে সহজ ও শ্রুতিমধুর করা।
 
-   - (a) বিচ্ছেদ means splitting; it is the opposite process (*সন্ধি বিচ্ছেদ* = breaking a joined word back into its parts).
-   - (c) পরিবর্তন (change) does happen during সন্ধি, but it is a result, not the meaning of the word.
-   - (d) প্রত্যয় is a suffix added after a root; it is a different topic.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) বিচ্ছেদ — মানে ভাগ করা; এটি উল্টো প্রক্রিয়া (*সন্ধি বিচ্ছেদ* = যুক্ত শব্দকে আবার আগের অংশে ভেঙে দেখানো)।
+   - (c) পরিবর্তন — সন্ধিতে ধ্বনির পরিবর্তন ঘটে ঠিকই, কিন্তু সেটি ফল; শব্দটির অর্থ নয়।
+   - (d) প্রত্যয় — ধাতু বা শব্দের পরে যুক্ত শব্দাংশ; এটি আলাদা অধ্যায়ের বিষয়।
 
-   - Types of তৎসম সন্ধি: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি (3 types).
-   - Types of খাঁটি বাংলা সন্ধি: স্বরসন্ধি, ব্যঞ্জনসন্ধি (2 types).
-   - সন্ধি joins **sounds (বর্ণ/ধ্বনি)**; সমাস joins **words (পদ)**.
-   - Examples: বিদ্যা + আলয় = বিদ্যালয়; নর + ইন্দ্র = নরেন্দ্র; সৎ + জন = সজ্জন; নিঃ + আকার = নিরাকার.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - তৎসম সন্ধি ৩ প্রকার: স্বরসন্ধি, ব্যঞ্জনসন্ধি, বিসর্গসন্ধি।
+   - খাঁটি বাংলা সন্ধি ২ প্রকার: স্বরসন্ধি, ব্যঞ্জনসন্ধি।
+   - সন্ধিতে মেলে **ধ্বনি বা বর্ণ**; সমাসে মেলে **পদ**।
+   - উদাহরণ: বিদ্যা + আলয় = বিদ্যালয়; নর + ইন্দ্র = নরেন্দ্র; সৎ + জন = সজ্জন; নিঃ + আকার = নিরাকার।
 
    </blockquote>
    </details>
@@ -609,19 +643,21 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) যদি+অপি.** যদি + অপি = যদ্যপি. The ই at the end of ‘যদি’ meets the অ of ‘অপি’ and turns into য-ফলা (্য).
+   **সঠিক উত্তর: (a) যদি+অপি।** যদি + অপি = যদ্যপি। ‘যদি’-র শেষের ই আর ‘অপি’-র অ মিলে ই বদলে গেছে য-ফলায় (্য)।
 
-   This is a *স্বরসন্ধি* (vowel joining). The rule: when ই or ঈ is followed by a **different** vowel, the ই/ঈ changes into য (য-ফলা), and that য-ফলা joins the consonant before it. In ‘যদি’, the consonant before ই is দ. So দ + য-ফলা = দ্য, and we get যদ্ + য + অপি → যদ্যপি. ‘যদ্যপি’ means "even if, although".
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   এটি একটি *স্বরসন্ধি*। নিয়ম হলো: ই বা ঈ-এর পরে ই/ঈ ছাড়া **অন্য কোনো স্বর** এলে ই/ঈ বদলে য (য-ফলা) হয়, আর সেই য-ফলা যুক্ত হয় আগের ব্যঞ্জনের সঙ্গে। ‘যদি’-তে ই-এর আগের ব্যঞ্জন দ। তাই দ + য-ফলা = দ্য, অর্থাৎ যদ্ + য + অপি → যদ্যপি। ‘যদ্যপি’ মানে "যদিও"।
 
-   - (b) যদ + অপি: ‘যদ’ is not a word, and joining these would give ‘যদপি’, not ‘যদ্যপি’.
-   - (c) যৎ + অপি: this is a ব্যঞ্জনসন্ধি where ৎ becomes দ, giving ‘যদপি’ — there is no য-ফলা.
-   - (d) যদি + পি: there is no vowel meeting here, so no য-ফলা can appear; ‘পি’ is also not a word.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam: same rule, more examples**
+   - (b) যদ + অপি — ‘যদ’ বলে কোনো শব্দ নেই, আর এভাবে জুড়লে হয় ‘যদপি’, ‘যদ্যপি’ নয়।
+   - (c) যৎ + অপি — এটি হতো ব্যঞ্জনসন্ধি, যেখানে ৎ বদলে দ হয়ে ফল দাঁড়ায় ‘যদপি’; এতে কোনো য-ফলা আসে না।
+   - (d) যদি + পি — এখানে দুটি স্বরের মিলন নেই, তাই য-ফলা আসার সুযোগই নেই; তা ছাড়া ‘পি’ কোনো শব্দও নয়।
 
-   | Split | Joined |
+   **পরীক্ষার জন্য মনে রাখুন: একই নিয়মের আরও উদাহরণ**
+
+   | বিচ্ছেদ | সন্ধিবদ্ধ রূপ |
    |---|---|
    | অতি + অন্ত | অত্যন্ত |
    | ইতি + আদি | ইত্যাদি |
@@ -629,7 +665,7 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    | অতি + আচার | অত্যাচার |
    | যদি + অপি | যদ্যপি |
 
-   - Similar rule for উ/ঊ: it becomes ব-ফলা before a different vowel. সু + আগত = স্বাগত; অনু + এষণ = অন্বেষণ.
+   - উ/ঊ-এর ক্ষেত্রেও একই ধরনের নিয়ম: ভিন্ন স্বরের আগে উ/ঊ বদলে ব-ফলা হয়। সু + আগত = স্বাগত; অনু + এষণ = অন্বেষণ।
 
    </blockquote>
    </details>
@@ -648,26 +684,28 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) আন্তর্জাতিক মাতৃভাষা দিবস.** 21 February is observed all over the world as International Mother Language Day.
+   **সঠিক উত্তর: (b) আন্তর্জাতিক মাতৃভাষা দিবস।** ২১ ফেব্রুয়ারি সারা বিশ্বে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে পালিত হয়।
 
-   On 21 February 1952 (৮ ফাল্গুন ১৩৫৮), students and others in Dhaka protested to make Bangla a state language of Pakistan. Police opened fire, and several people were killed. In Bangladesh the day is called *শহীদ দিবস* (Martyrs' Day). To honour that sacrifice, UNESCO declared 21 February International Mother Language Day on 17 November 1999. The world first observed it in 2000. The day now promotes every language and the right to learn in one's mother tongue.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong**
+   ১৯৫২ সালের ২১ ফেব্রুয়ারি (৮ ফাল্গুন ১৩৫৮) বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করার দাবিতে ঢাকায় ছাত্রজনতা বিক্ষোভ করে। পুলিশের গুলিতে কয়েকজন শহীদ হন। বাংলাদেশে দিনটি *শহীদ দিবস* নামে পরিচিত। সেই আত্মত্যাগের স্বীকৃতি হিসেবে ১৯৯৯ সালের ১৭ নভেম্বর UNESCO ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে। বিশ্বে প্রথম পালিত হয় ২০০০ সালে। এখন দিনটি পৃথিবীর সব ভাষার মর্যাদা আর মাতৃভাষায় শিক্ষার অধিকারের কথা মনে করিয়ে দেয়।
 
-   - (a) স্বাধীনতা দিবস (Independence Day) of Bangladesh is 26 March.
-   - (c) বিজয় দিবস (Victory Day) is 16 December.
-   - (d) জাতীয় শোক দিবস is associated with 15 August, not 21 February.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) স্বাধীনতা দিবস — বাংলাদেশের স্বাধীনতা দিবস ২৬ মার্চ।
+   - (c) বিজয় দিবস — ১৬ ডিসেম্বর।
+   - (d) জাতীয় শোক দিবস — ১৫ আগস্টের সঙ্গে সম্পর্কিত, ২১ ফেব্রুয়ারির সঙ্গে নয়।
 
-   | Fact | Answer |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | বিষয় | তথ্য |
    |---|---|
-   | UNESCO declaration | 17 November 1999 |
-   | First world observance | 21 February 2000 |
-   | Proposal came from | রফিকুল ইসলাম and আবদুস সালাম (Canada-based Bangladeshis) |
-   | Language martyrs | সালাম, বরকত, রফিক, জব্বার, শফিউর and others |
-   | Designer of the Central Shaheed Minar | হামিদুর রহমান |
-   | Song "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি" | lyrics: আবদুল গাফ্‌ফার চৌধুরী; tune: আলতাফ মাহমুদ |
+   | UNESCO-র ঘোষণা | ১৭ নভেম্বর ১৯৯৯ |
+   | বিশ্বে প্রথম পালন | ২১ ফেব্রুয়ারি ২০০০ |
+   | প্রস্তাবের উদ্যোক্তা | রফিকুল ইসলাম ও আবদুস সালাম (কানাডাপ্রবাসী বাংলাদেশি) |
+   | ভাষাশহীদ | সালাম, বরকত, রফিক, জব্বার, শফিউর প্রমুখ |
+   | কেন্দ্রীয় শহীদ মিনারের নকশাকার | হামিদুর রহমান |
+   | "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি" গান | গীতিকার আবদুল গাফ্‌ফার চৌধুরী; সুরকার আলতাফ মাহমুদ |
 
    </blockquote>
    </details>
@@ -686,28 +724,30 @@ MCQ **practice questions** for **Bangla** — with answers and explanations. The
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) তৎপুরুষ.** Read as শিক্ষার গুরু = শিক্ষাগুরু, the word is a ষষ্ঠী তৎপুরুষ সমাস, because the ষষ্ঠী ending ‘-র’ of the first word drops out.
+   **সঠিক উত্তর: (c) তৎপুরুষ।** শিক্ষার গুরু = শিক্ষাগুরু — এভাবে ব্যাসবাক্য ধরলে এটি ষষ্ঠী তৎপুরুষ সমাস, কারণ প্রথম পদের ষষ্ঠী বিভক্তি ‘-র’ লোপ পেয়েছে।
 
-   A *সমাস* joins two or more meaningful words into one word. The sentence that explains it is called the *ব্যাসবাক্য*. In *তৎপুরুষ সমাস*, the case ending (*বিভক্তি*) of the first word disappears, and the **second word's meaning is the main one**. Here the ending ‘-র’ of ‘শিক্ষার’ is dropped, and the word still means a kind of গুরু (teacher). The same pattern gives রাজার পুত্র = রাজপুত্র and দীনের বন্ধু = দীনবন্ধু.
+   **কেন এটিই সঠিক:**
 
-   Note the ambiguity: some grammar guides explain it as শিক্ষাদাতা গুরু = শিক্ষাগুরু, a মধ্যপদলোপী কর্মধারয়, where the middle word ‘দাতা’ is dropped. With both options printed, most question banks expect তৎপুরুষ.
+   একাধিক অর্থপূর্ণ পদ মিলে একটি পদ হলে তাকে বলে *সমাস*। যে বাক্য বা বাক্যাংশ দিয়ে সমাসটি ভেঙে বোঝানো হয়, তাকে বলে *ব্যাসবাক্য*। *তৎপুরুষ সমাস*-এ পূর্বপদের বিভক্তি লোপ পায় এবং **পরপদের অর্থই প্রধান** হয়। এখানে ‘শিক্ষার’-এর ‘-র’ লোপ পেয়েছে, আর শব্দটির অর্থ এখনও এক ধরনের গুরু। একই ছাঁচে: রাজার পুত্র = রাজপুত্র, দীনের বন্ধু = দীনবন্ধু।
 
-   **Why the other options are wrong**
+   একটি দ্বিধার কথা মনে রাখুন: কিছু ব্যাকরণ বইয়ে একে শিক্ষাদাতা গুরু = শিক্ষাগুরু হিসেবে দেখানো হয়, অর্থাৎ মধ্যপদলোপী কর্মধারয়, যেখানে মাঝের পদ ‘দাতা’ লোপ পেয়েছে। দুটি অপশনই থাকলে বেশির ভাগ প্রশ্নব্যাংক তৎপুরুষকেই উত্তর ধরে।
 
-   - (a) দ্বন্দ্ব needs both words to be equally important (মা ও বাবা = মা-বাবা); শিক্ষা and গুরু are not a pair like that.
-   - (b) কর্মধারয় is the alternative reading explained above; it is not the answer this question expects.
-   - (d) বহুব্রীহি points to a third thing outside both words (দশ আনন যার = দশানন); শিক্ষাগুরু still means a গুরু.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam**
+   - (a) দ্বন্দ্ব — দুই পদের অর্থই সমান প্রধান হতে হয় (মা ও বাবা = মা-বাবা); শিক্ষা আর গুরু তেমন জোড়া নয়।
+   - (b) কর্মধারয় — ওপরে বলা বিকল্প ব্যাখ্যা; কিন্তু এই প্রশ্নে প্রত্যাশিত উত্তর এটি নয়।
+   - (d) বহুব্রীহি — দুই পদের বাইরের তৃতীয় কোনো অর্থ বোঝায় (দশ আনন যার = দশানন); অথচ শিক্ষাগুরু বলতে গুরুকেই বোঝায়।
 
-   | সমাস | Main meaning comes from | Example |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | সমাস | প্রধান অর্থ কোথা থেকে | উদাহরণ |
    |---|---|---|
-   | দ্বন্দ্ব | both words | মা ও বাবা = মা-বাবা |
-   | তৎপুরুষ | second word | রাজার পুত্র = রাজপুত্র |
-   | কর্মধারয় | second word (first describes it) | নীল যে পদ্ম = নীলপদ্ম |
-   | মধ্যপদলোপী কর্মধারয় | second word, middle word dropped | সিংহ চিহ্নিত আসন = সিংহাসন |
-   | বহুব্রীহি | a third, outside thing | দশ আনন যার = দশানন |
-   | দ্বিগু | number + noun, a group | তিন মাথার সমাহার = তেমাথা |
+   | দ্বন্দ্ব | উভয় পদ | মা ও বাবা = মা-বাবা |
+   | তৎপুরুষ | পরপদ | রাজার পুত্র = রাজপুত্র |
+   | কর্মধারয় | পরপদ (পূর্বপদ তাকে বিশেষিত করে) | নীল যে পদ্ম = নীলপদ্ম |
+   | মধ্যপদলোপী কর্মধারয় | পরপদ, মাঝের পদ লোপ পায় | সিংহ চিহ্নিত আসন = সিংহাসন |
+   | বহুব্রীহি | বাইরের তৃতীয় কোনো অর্থ | দশ আনন যার = দশানন |
+   | দ্বিগু | সংখ্যাবাচক পূর্বপদ + বিশেষ্য, সমাহার বোঝায় | তিন মাথার সমাহার = তেমাথা |
 
    </blockquote>
    </details>

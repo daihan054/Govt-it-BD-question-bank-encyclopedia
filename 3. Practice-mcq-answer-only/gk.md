@@ -26,31 +26,31 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sector 2.** During the 1971 Liberation War, Dhaka fell inside Sector 2, which was first led by Major Khaled Mosharraf and later by Major A.T.M. Haider.
+   **সঠিক উত্তর: (b) ২ নম্বর।** ১৯৭১ সালের মুক্তিযুদ্ধে ঢাকা ছিল ২ নম্বর সেক্টরের অধীনে। এই সেক্টরের প্রথম কমান্ডার ছিলেন মেজর খালেদ মোশাররফ, পরে দায়িত্ব নেন মেজর এ.টি.এম. হায়দার।
 
-   In 1971 the war zone of Bangladesh was split into **11 sectors** so that the freedom fighters could be organised and supplied. Each sector had its own commander. Sector 2 covered **Dhaka, Cumilla, Faridpur and part of Noakhali**. Its headquarters was at **Melaghar** in Tripura, India. Khaled Mosharraf led it until September 1971; after he was given command of the "K Force" brigade, A.T.M. Haider took over. The famous *Crack Platoon* guerrillas who struck inside Dhaka city were trained under this sector.
+   মুক্তিযোদ্ধাদের সংগঠিত করা আর অস্ত্র-রসদ পৌঁছে দেওয়ার সুবিধার জন্য ১৯৭১ সালে গোটা যুদ্ধক্ষেত্রকে **১১টি সেক্টরে** ভাগ করা হয়। প্রতিটি সেক্টরের আলাদা কমান্ডার ছিলেন। ২ নম্বর সেক্টরের মধ্যে পড়ত **ঢাকা, কুমিল্লা, ফরিদপুর আর নোয়াখালীর একাংশ**। এর সদর দপ্তর ছিল ভারতের ত্রিপুরার **মেলাঘরে**। সেপ্টেম্বর ১৯৭১ পর্যন্ত খালেদ মোশাররফ এই সেক্টর চালান। এরপর তাঁকে "K Force" ব্রিগেডের দায়িত্ব দেওয়া হলে এ.টি.এম. হায়দার সেক্টর কমান্ডার হন। ঢাকা শহরের ভেতরে ঢুকে গেরিলা হামলা চালানো বিখ্যাত **ক্র্যাক প্লাটুন (Crack Platoon)**-ও এই সেক্টরেই প্রশিক্ষণ পেয়েছিল।
 
    ![Map of Bangladesh divided into the 11 sectors of the 1971 Liberation War, with Dhaka inside Sector 2](images/gk-liberation-war-11-sectors-map.png)
-   *Figure: The 11 sectors of the Liberation War. Source: Wikimedia Commons (Armanaziz, CC BY 2.5).*
+   *চিত্র: মুক্তিযুদ্ধের ১১টি সেক্টর; ঢাকা পড়েছে ২ নম্বর সেক্টরে। উৎস: Wikimedia Commons (Armanaziz, CC BY 2.5)।*
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) Sector 1 was Chattogram and the Chittagong Hill Tracts.
-   - (c) Sector 3 covered parts of Sylhet, Brahmanbaria and Kishoreganj (around Habiganj).
-   - (d) Sector 4 covered the eastern part of Sylhet.
+   - (a) ১ নম্বর — এটি ছিল চট্টগ্রাম ও পার্বত্য চট্টগ্রাম এলাকা।
+   - (c) ৩ নম্বর — এতে ছিল সিলেট, ব্রাহ্মণবাড়িয়া ও কিশোরগঞ্জের কিছু অংশ (হবিগঞ্জের আশপাশ)।
+   - (d) ৪ নম্বর — এটি ছিল সিলেটের পূর্বাঞ্চল।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Sector | Main area | Commander(s) |
+   | সেক্টর | প্রধান এলাকা | কমান্ডার |
    |---|---|---|
-   | 1 | Chattogram, Hill Tracts | Ziaur Rahman, then Rafiqul Islam |
-   | 2 | Dhaka, Cumilla, Faridpur | Khaled Mosharraf, then A.T.M. Haider |
-   | 9 | Barishal, Patuakhali, part of Khulna | M.A. Jalil |
-   | 10 | Naval commandos (coast, rivers) | No fixed sector commander |
-   | 11 | Mymensingh, Tangail | Abu Taher, then M. Hamidullah Khan |
+   | ১ | চট্টগ্রাম, পার্বত্য চট্টগ্রাম | জিয়াউর রহমান, পরে রফিকুল ইসলাম |
+   | ২ | ঢাকা, কুমিল্লা, ফরিদপুর | খালেদ মোশাররফ, পরে এ.টি.এম. হায়দার |
+   | ৯ | বরিশাল, পটুয়াখালী, খুলনার একাংশ | এম.এ. জলিল |
+   | ১০ | নৌ-কমান্ডো (উপকূল ও নদীপথ) | কোনো নির্দিষ্ট সেক্টর কমান্ডার ছিলেন না |
+   | ১১ | ময়মনসিংহ, টাঙ্গাইল | আবু তাহের, পরে এম. হামিদুল্লাহ খান |
 
-   - Total sectors: **11**. Commander-in-Chief: **M.A.G. Osmani**.
-   - The three brigade forces were **Z Force** (Ziaur Rahman), **K Force** (Khaled Mosharraf) and **S Force** (K.M. Shafiullah).
+   - মোট সেক্টর: **১১টি**। প্রধান সেনাপতি: **এম.এ.জি. ওসমানী**।
+   - তিনটি ব্রিগেড ফোর্স ছিল: **Z Force** (জিয়াউর রহমান), **K Force** (খালেদ মোশাররফ) এবং **S Force** (কে.এম. সফিউল্লাহ)।
 
    </blockquote>
    </details>
@@ -67,32 +67,32 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 10 April 1971.** The Mujibnagar Government, the first government of Bangladesh, was **formed** on 10 April 1971 and **took its oath** a week later, on 17 April 1971.
+   **সঠিক উত্তর: (b) ১০ এপ্রিল ১৯৭১।** বাংলাদেশের প্রথম সরকার, মুজিবনগর সরকার, **গঠিত হয়** ১০ এপ্রিল ১৯৭১ তারিখে। এর এক সপ্তাহ পর, ১৭ এপ্রিল ১৯৭১ তারিখে এই সরকার **শপথ নেয়**।
 
-   After the declaration of independence on 26 March 1971, the elected Awami League members met and issued the **Proclamation of Independence** on 10 April 1971. On the same day they formed a provisional (temporary) government to run the war. Its leaders took their oath on **17 April 1971** at **Baidyanathtala** in Meherpur. That place was then renamed **Mujibnagar**, which is why the government is called the Mujibnagar Government. Ministers were given their portfolios (departments) on 18 April.
+   ২৬ মার্চ ১৯৭১ স্বাধীনতা ঘোষণার পর নির্বাচিত আওয়ামী লীগ সদস্যরা একত্র হয়ে ১০ এপ্রিল ১৯৭১ তারিখে **স্বাধীনতার ঘোষণাপত্র** জারি করেন। সেদিনই যুদ্ধ পরিচালনার জন্য একটি অস্থায়ী (provisional) সরকার গঠন করা হয়। ১৭ এপ্রিল ১৯৭১ তারিখে মেহেরপুরের **বৈদ্যনাথতলায়** এই সরকারের নেতারা শপথ নেন। পরে জায়গাটির নাম রাখা হয় **মুজিবনগর**, আর সেখান থেকেই সরকারের নাম হয় মুজিবনগর সরকার। ১৮ এপ্রিল মন্ত্রীদের মধ্যে দপ্তর (মন্ত্রণালয়) বণ্টন করা হয়।
 
-   So be careful: the question asks when it was *formed*, not when it was *sworn in*.
+   তাই সাবধান: প্রশ্নে জানতে চাওয়া হয়েছে সরকার কবে *গঠিত* হয়েছিল, কবে *শপথ* নিয়েছিল তা নয়।
 
-   **Why the other options are wrong:**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 26 March 1971 is Independence Day, the date of the declaration of independence.
-   - (c) 17 April 1971 is the oath-taking date (Mujibnagar Day), not the formation date.
-   - (d) 7 March 1971 is the date of Bangabandhu's historic speech at the Racecourse ground.
+   - (a) ২৬ মার্চ ১৯৭১ — এটি স্বাধীনতা দিবস, অর্থাৎ স্বাধীনতা ঘোষণার দিন।
+   - (c) ১৭ এপ্রিল ১৯৭১ — এটি শপথ গ্রহণের দিন (মুজিবনগর দিবস), গঠনের দিন নয়।
+   - (d) ৭ মার্চ ১৯৭১ — এদিন রেসকোর্স ময়দানে বঙ্গবন্ধু তাঁর ঐতিহাসিক ভাষণ দেন।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Post | Person |
+   | পদ | ব্যক্তি |
    |---|---|
-   | President | Sheikh Mujibur Rahman (in Pakistani jail) |
-   | Acting President | Syed Nazrul Islam |
-   | Prime Minister | Tajuddin Ahmad |
-   | Foreign Minister | Khondaker Mostaq Ahmad |
-   | Finance Minister | M. Mansur Ali |
-   | Home, Relief and Rehabilitation | A.H.M. Qamaruzzaman |
-   | Commander-in-Chief | M.A.G. Osmani |
+   | রাষ্ট্রপতি | শেখ মুজিবুর রহমান (তখন পাকিস্তানের কারাগারে বন্দি) |
+   | অস্থায়ী রাষ্ট্রপতি | সৈয়দ নজরুল ইসলাম |
+   | প্রধানমন্ত্রী | তাজউদ্দীন আহমদ |
+   | পররাষ্ট্রমন্ত্রী | খন্দকার মোশতাক আহমদ |
+   | অর্থমন্ত্রী | এম. মনসুর আলী |
+   | স্বরাষ্ট্র, ত্রাণ ও পুনর্বাসন মন্ত্রী | এ.এইচ.এম. কামারুজ্জামান |
+   | প্রধান সেনাপতি | এম.এ.জি. ওসমানী |
 
-   - Oath was read by **Professor Yusuf Ali**, who also read out the Proclamation of Independence.
-   - Mujibnagar is in **Meherpur** district (Khulna division).
+   - শপথবাক্য পাঠ করান **অধ্যাপক ইউসুফ আলী**; স্বাধীনতার ঘোষণাপত্রও তিনিই পাঠ করেন।
+   - মুজিবনগর **মেহেরপুর** জেলায় (খুলনা বিভাগ) অবস্থিত।
 
    </blockquote>
    </details>
@@ -109,22 +109,24 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Bangladesh Bank.** Bangladesh Bank is the **central bank** of Bangladesh, the bank that controls money and supervises all other banks.
+   **সঠিক উত্তর: (b) বাংলাদেশ ব্যাংক।** বাংলাদেশ ব্যাংকই দেশের **কেন্দ্রীয় ব্যাংক**। দেশের মুদ্রা ব্যবস্থা নিয়ন্ত্রণ করা আর অন্য সব ব্যাংকের তদারকি করা এর কাজ।
 
-   A *central bank* is the top bank of a country. It prints and issues currency notes, sets monetary policy (how much money and credit flows in the economy), keeps the country's foreign exchange reserve, and acts as the bank of the government and of other banks. In Bangladesh this role belongs to **Bangladesh Bank**. It was created by the **Bangladesh Bank Order, 1972 (President's Order No. 127)**, which was made effective from **16 December 1971**. It was formed by reorganising the Dhaka branch of the State Bank of Pakistan. Its head office is at **Motijheel, Dhaka**, and its head is called the *Governor*. As of December 2026 the Governor is **Md. Mostaqur Rahman**, who took charge on 26 February 2026.
+   *কেন্দ্রীয় ব্যাংক* হলো একটি দেশের সবচেয়ে উঁচু স্তরের ব্যাংক। এটি কাগজের নোট ছাপে ও বাজারে ছাড়ে, মুদ্রানীতি (monetary policy) ঠিক করে, অর্থাৎ অর্থনীতিতে কতটা টাকা ও ঋণ চলবে তা নিয়ন্ত্রণ করে। দেশের বৈদেশিক মুদ্রার রিজার্ভ রাখে, আর সরকার ও অন্যান্য ব্যাংকের ব্যাংক হিসেবে কাজ করে। বাংলাদেশে এই দায়িত্ব পালন করে **বাংলাদেশ ব্যাংক**।
 
-   **Why the other options are wrong:**
+   বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় **Bangladesh Bank Order, 1972 (President's Order No. 127)** অনুযায়ী, যা **১৬ ডিসেম্বর ১৯৭১** থেকে কার্যকর ধরা হয়। স্টেট ব্যাংক অব পাকিস্তানের ঢাকা শাখাকে পুনর্গঠন করে এটি গড়ে তোলা হয়। প্রধান কার্যালয় **মতিঝিল, ঢাকা**। ব্যাংকের প্রধানকে বলা হয় *গভর্নর*। ডিসেম্বর ২০২৬ পর্যন্ত গভর্নর হলেন **মো. মোস্তাকুর রহমান**; তিনি ২৬ ফেব্রুয়ারি ২০২৬ তারিখে দায়িত্ব নেন (১৪তম গভর্নর)।
 
-   - (a) Sonali Bank is the largest **state-owned commercial bank**, not the central bank.
-   - (c) Rupali Bank is a state-owned commercial bank.
-   - (d) Agrani Bank is also a state-owned commercial bank.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) সোনালী ব্যাংক — দেশের সবচেয়ে বড় **রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক**, কেন্দ্রীয় ব্যাংক নয়।
+   - (c) রূপালী ব্যাংক — এটিও একটি রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক।
+   - (d) অগ্রণী ব্যাংক — এটিও রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক।
 
-   - One-taka and two-taka notes and coins are issued by the **Government (Ministry of Finance)**; all other notes are issued by Bangladesh Bank.
-   - Bangladesh Bank's first Governor: **A.N.M. Hamidullah**.
-   - Central banks of other countries: India - Reserve Bank of India; USA - Federal Reserve; UK - Bank of England; Japan - Bank of Japan.
-   - The Bangladesh Bank Order gives it the power to hold and manage the official foreign exchange reserve.
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - ১, ২ ও ৫ টাকার নোট ও কয়েন হলো **সরকারি মুদ্রা**; এগুলো ইস্যু করে **সরকার (অর্থ মন্ত্রণালয়)**, তাই এতে অর্থসচিবের স্বাক্ষর থাকে। ১০ টাকা ও এর বেশি মূল্যমানের সব নোট ইস্যু করে বাংলাদেশ ব্যাংক, এতে থাকে গভর্নরের স্বাক্ষর।
+   - বাংলাদেশ ব্যাংকের প্রথম গভর্নর: **এ.এন.এম. হামিদুল্লাহ**।
+   - অন্য দেশের কেন্দ্রীয় ব্যাংক: ভারত — Reserve Bank of India; যুক্তরাষ্ট্র — Federal Reserve; যুক্তরাজ্য — Bank of England; জাপান — Bank of Japan।
+   - দেশের সরকারি বৈদেশিক মুদ্রার রিজার্ভ রাখা ও পরিচালনার ক্ষমতা বাংলাদেশ ব্যাংক পেয়েছে Bangladesh Bank Order থেকেই।
 
    </blockquote>
    </details>
@@ -141,29 +143,31 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 6.15 km.** The Padma Multipurpose Bridge is 6.15 kilometres long, which makes it the longest bridge in Bangladesh.
+   **সঠিক উত্তর: (a) ৬.১৫ কিমি।** পদ্মা বহুমুখী সেতুর দৈর্ঘ্য ৬.১৫ কিলোমিটার। এটিই বাংলাদেশের দীর্ঘতম সেতু।
 
-   The Padma Bridge crosses the Padma river and links **Mawa (Munshiganj)** on the north side with **Janjira (Shariatpur)** on the south side. It connects the south-western districts directly to Dhaka by road and rail. It is a **double-deck** bridge: a four-lane road runs on the upper deck and a railway line runs on the lower deck. The whole bridge is made of **41 spans** (sections between two pillars), each **150.12 m** long, resting on **42 pillars**. 41 x 150.12 m is about 6.15 km. It was inaugurated on **25 June 2022** and opened to traffic the next day.
+   পদ্মা সেতু পদ্মা নদীর ওপর দিয়ে উত্তর পাড়ের **মাওয়া (মুন্সীগঞ্জ)** আর দক্ষিণ পাড়ের **জাজিরা (শরীয়তপুর)**-কে যুক্ত করেছে। এর ফলে দক্ষিণ-পশ্চিমাঞ্চলের জেলাগুলো সড়ক ও রেলপথে সরাসরি ঢাকার সঙ্গে যুক্ত হয়েছে।
 
-   **Why the other options are wrong:**
+   এটি একটি **দ্বিতল (double-deck)** সেতু: ওপরের তলায় চার লেনের সড়ক, নিচের তলায় রেললাইন। পুরো সেতুতে আছে **৪১টি স্প্যান** (দুই পিলারের মাঝের অংশ), প্রতিটি **১৫০.১২ মিটার** লম্বা, আর এগুলো বসানো আছে **৪২টি পিলারের** ওপর। হিসাব করলে ৪১ × ১৫০.১২ মিটার ≈ ৬.১৫ কিমি। সেতুটি উদ্বোধন করা হয় **২৫ জুন ২০২২** তারিখে, আর পরদিন থেকে যান চলাচল শুরু হয়।
 
-   - (b) 5.15 km is too short.
-   - (c) 7.15 km is too long.
-   - (d) 4.15 km is closer to the length of the Bangabandhu (Jamuna) Bridge, which is 4.8 km.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (b) ৫.১৫ কিমি — প্রকৃত দৈর্ঘ্যের চেয়ে কম।
+   - (c) ৭.১৫ কিমি — প্রকৃত দৈর্ঘ্যের চেয়ে বেশি।
+   - (d) ৪.১৫ কিমি — এটি বরং বঙ্গবন্ধু (যমুনা) সেতুর দৈর্ঘ্যের কাছাকাছি; যমুনা সেতু ৪.৮ কিমি লম্বা।
 
-   | Fact | Padma Bridge |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | বিষয় | পদ্মা সেতু |
    |---|---|
-   | Length | 6.15 km |
-   | Width | 18.10 m (Bridges Division figure) |
-   | Spans / pillars | 41 spans / 42 pillars |
-   | Type | Double-deck steel truss (road + rail) |
-   | Main contractor | China Major Bridge Engineering Company |
-   | Funding | Bangladesh's own funds |
-   | Inaugurated | 25 June 2022 |
+   | দৈর্ঘ্য | ৬.১৫ কিমি |
+   | প্রস্থ | ১৮.১০ মিটার (সেতু বিভাগের হিসাব) |
+   | স্প্যান / পিলার | ৪১টি স্প্যান / ৪২টি পিলার |
+   | ধরন | দ্বিতল স্টিল ট্রাস সেতু (সড়ক + রেল) |
+   | প্রধান ঠিকাদার | China Major Bridge Engineering Company |
+   | অর্থায়ন | বাংলাদেশের নিজস্ব অর্থ |
+   | উদ্বোধন | ২৫ জুন ২০২২ |
 
-   - Bangabandhu (Jamuna) Bridge: 4.8 km, opened 1998.
+   - বঙ্গবন্ধু (যমুনা) সেতু: ৪.৮ কিমি, চালু হয় ১৯৯৮ সালে।
 
    </blockquote>
    </details>
@@ -180,26 +184,28 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Karatoya.** Mahasthangarh lies on the western bank of the Karatoya river, about 13 km north of Bogura town.
+   **সঠিক উত্তর: (c) করতোয়া।** মহাস্থানগড় করতোয়া নদীর পশ্চিম তীরে, বগুড়া শহর থেকে প্রায় ১৩ কিমি উত্তরে অবস্থিত।
 
-   Mahasthangarh is the oldest known city site in Bangladesh. It is the ruin of **Pundranagara**, the capital of the ancient *Pundravardhana* region. Archaeologists date it back to at least the **3rd century BC** (the Maurya period). A stone inscription in the old *Brahmi* script was found there. The **Karatoya** flows along the eastern side of the old city walls. In ancient times the Karatoya was a large river, and the city grew as a trade centre on its bank. Today the river is only a small stream.
+   মহাস্থানগড় বাংলাদেশের এখন পর্যন্ত জানা সবচেয়ে প্রাচীন নগরের ধ্বংসাবশেষ। এটি প্রাচীন *পুণ্ড্রবর্ধন* অঞ্চলের রাজধানী **পুণ্ড্রনগর**। প্রত্নতাত্ত্বিকদের মতে, এর বয়স অন্তত **খ্রিস্টপূর্ব ৩য় শতক** (মৌর্য যুগ) পর্যন্ত। এখানে প্রাচীন *ব্রাহ্মী* লিপিতে লেখা একটি শিলালিপি পাওয়া গেছে।
 
-   **Why the other options are wrong:**
+   পুরোনো নগরপ্রাচীরের পূর্ব পাশ দিয়ে বয়ে গেছে **করতোয়া** নদী। প্রাচীনকালে করতোয়া ছিল বড় নদী, আর এর তীরেই বাণিজ্যকেন্দ্র হিসেবে নগরটি গড়ে ওঠে। এখন নদীটি একটি ছোট স্রোতধারায় পরিণত হয়েছে।
 
-   - (a) The Padma flows far to the south, through Rajshahi and Kushtia.
-   - (b) The Meghna is in the eastern part of the country.
-   - (d) The Jamuna flows to the east of Bogura but not beside Mahasthangarh.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) পদ্মা — এটি অনেক দক্ষিণ দিয়ে রাজশাহী ও কুষ্টিয়ার পাশ দিয়ে বয়ে গেছে।
+   - (b) মেঘনা — এটি দেশের পূর্বাঞ্চলের নদী।
+   - (d) যমুনা — বগুড়ার পূর্ব দিক দিয়ে বয়ে গেলেও মহাস্থানগড়ের পাশে নয়।
 
-   | Archaeological site | District | Key fact |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | প্রত্নস্থান | জেলা | মূল তথ্য |
    |---|---|---|
-   | Mahasthangarh (Pundranagara) | Bogura | Oldest city site; on the Karatoya |
-   | Paharpur (Somapura Mahavihara) | Naogaon | UNESCO World Heritage Site (1985) |
-   | Mainamati | Cumilla | Buddhist viharas (Shalban Vihara) |
-   | Wari-Bateshwar | Narsingdi | Ancient fortified trade centre |
+   | মহাস্থানগড় (পুণ্ড্রনগর) | বগুড়া | সবচেয়ে প্রাচীন নগর; করতোয়ার তীরে |
+   | পাহাড়পুর (সোমপুর মহাবিহার) | নওগাঁ | UNESCO বিশ্ব ঐতিহ্য (১৯৮৫) |
+   | ময়নামতি | কুমিল্লা | বৌদ্ধ বিহার (শালবন বিহার) |
+   | উয়ারী-বটেশ্বর | নরসিংদী | প্রাচীন দুর্গবেষ্টিত বাণিজ্যকেন্দ্র |
 
-   - Ancient name of Mahasthangarh: **Pundranagara**.
+   - মহাস্থানগড়ের প্রাচীন নাম: **পুণ্ড্রনগর**।
 
    </blockquote>
    </details>
@@ -216,29 +222,31 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 17 times.** As of December 2026, the Constitution of Bangladesh has been amended 17 times; the last one, the Seventeenth Amendment, was passed in 2018.
+   **সঠিক উত্তর: (c) ১৭ বার।** ডিসেম্বর ২০২৬ পর্যন্ত বাংলাদেশের সংবিধান ১৭ বার সংশোধন করা হয়েছে। সর্বশেষটি, সপ্তদশ সংশোধনী, পাস হয় ২০১৮ সালে।
 
-   An *amendment* is a formal change to the text of the constitution. In Bangladesh it needs the votes of **two-thirds** of the members of parliament (Article 142). The constitution was adopted on **4 November 1972** and came into force on **16 December 1972**. Since then parliament has changed it 17 times. Two things after 2018 did **not** add a new amendment number: court rulings in 2024-2025 that struck down parts of the Fifteenth Amendment, and the February 2026 referendum on the July Charter. A Bill for an **Eighteenth Amendment** is expected in parliament in January 2027, so this count may change soon. Always check the latest figure before the exam.
+   *সংশোধনী (amendment)* মানে সংবিধানের লেখায় আনুষ্ঠানিক পরিবর্তন। বাংলাদেশে সংবিধান সংশোধন করতে সংসদের মোট সদস্যের **দুই-তৃতীয়াংশের** ভোট লাগে (অনুচ্ছেদ ১৪২)। সংবিধান গৃহীত হয় **৪ নভেম্বর ১৯৭২** তারিখে, আর কার্যকর হয় **১৬ ডিসেম্বর ১৯৭২** থেকে। তারপর থেকে সংসদ এটি ১৭ বার সংশোধন করেছে।
 
-   **Why the other options are wrong:**
+   ২০১৮ সালের পর দুটি ঘটনায় **নতুন কোনো সংশোধনী নম্বর যোগ হয়নি**: ২০২৪-২০২৫ সালে পঞ্চদশ সংশোধনীর কিছু অংশ আদালতের রায়ে বাতিল হওয়া, এবং ফেব্রুয়ারি ২০২৬-এ জুলাই সনদ নিয়ে গণভোট। **অষ্টাদশ সংশোধনী** বিল জানুয়ারি ২০২৭-এ সংসদে তোলার পরিকল্পনা আছে, তাই এই সংখ্যা শিগগিরই বদলাতে পারে। পরীক্ষার আগে সর্বশেষ সংখ্যাটা অবশ্যই মিলিয়ে নেবেন।
 
-   - (a) 15 times was the count after 2011.
-   - (b) 16 times was the count after 2014.
-   - (d) 18 times has not happened yet (as of December 2026).
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) ১৫ বার — এটি ছিল ২০১১ সালের পরের সংখ্যা।
+   - (b) ১৬ বার — এটি ছিল ২০১৪ সালের পরের সংখ্যা।
+   - (d) ১৮ বার — ডিসেম্বর ২০২৬ পর্যন্ত এখনো হয়নি।
 
-   | Amendment | Year | Main change |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | সংশোধনী | সাল | প্রধান পরিবর্তন |
    |---|---|---|
-   | 1st | 1973 | Trial of war criminals |
-   | 4th | 1975 | Presidential system, one-party rule |
-   | 12th | 1991 | Return to parliamentary system |
-   | 13th | 1996 | Caretaker government added |
-   | 15th | 2011 | Caretaker government removed |
-   | 16th | 2014 | Parliament given power to remove judges |
-   | 17th | 2018 | Reserved women seats (50) extended for 25 years |
+   | ১ম | ১৯৭৩ | যুদ্ধাপরাধীদের বিচার |
+   | ৪র্থ | ১৯৭৫ | রাষ্ট্রপতি শাসিত ব্যবস্থা, একদলীয় শাসন |
+   | ১২তম | ১৯৯১ | সংসদীয় ব্যবস্থায় ফিরে আসা |
+   | ১৩তম | ১৯৯৬ | তত্ত্বাবধায়ক সরকার ব্যবস্থা যোগ |
+   | ১৫তম | ২০১১ | তত্ত্বাবধায়ক সরকার ব্যবস্থা বাতিল |
+   | ১৬তম | ২০১৪ | বিচারপতি অপসারণের ক্ষমতা সংসদকে দেওয়া |
+   | ১৭তম | ২০১৮ | সংরক্ষিত নারী আসন (৫০টি) আরও ২৫ বছরের জন্য বাড়ানো |
 
-   - Article 7 says the constitution is the supreme law of the republic.
+   - অনুচ্ছেদ ৭ অনুযায়ী সংবিধান প্রজাতন্ত্রের সর্বোচ্চ আইন।
 
    </blockquote>
    </details>
@@ -255,25 +263,27 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Mainul Hossain.** The National Martyrs' Memorial (Jatiyo Smriti Soudho) at Savar was designed by the architect **Syed Mainul Hossain**.
+   **সঠিক উত্তর: (b) মাইনুল হোসেন।** সাভারের জাতীয় স্মৃতিসৌধের নকশা করেছেন স্থপতি **সৈয়দ মাইনুল হোসেন**।
 
-   The memorial honours the people who died in the 1971 Liberation War. In 1978 a nationwide design competition was held, and Syed Mainul Hossain's design was chosen from **57 entries**. The memorial was inaugurated on **16 December 1982** (Victory Day). It stands at **Savar**, about 35 km north-west of Dhaka. The main structure is made of **seven triangular walls** that rise to a peak about **150 feet (45.72 m)** high. The seven walls stand for seven key stages of the freedom struggle: 1952, 1954, 1958, 1966, 1969, 1970 and 1971. Mainul Hossain received the **Ekushey Padak in 1988**.
+   মুক্তিযুদ্ধে যাঁরা প্রাণ দিয়েছেন, তাঁদের স্মরণে এই স্মৃতিসৌধ। ১৯৭৮ সালে দেশব্যাপী নকশা প্রতিযোগিতা হয়, আর জমা পড়া **৫৭টি নকশার** মধ্য থেকে সৈয়দ মাইনুল হোসেনের নকশা বেছে নেওয়া হয়। স্মৃতিসৌধটি উদ্বোধন করা হয় **১৬ ডিসেম্বর ১৯৮২** (বিজয় দিবস)। এটি ঢাকা থেকে প্রায় ৩৫ কিমি উত্তর-পশ্চিমে **সাভারে** অবস্থিত।
 
-   **Why the other options are wrong:**
+   মূল কাঠামোটি **সাতটি ত্রিভুজাকার দেয়াল** দিয়ে তৈরি, যার চূড়া প্রায় **১৫০ ফুট (৪৫.৭২ মিটার)** উঁচু। সাতটি দেয়াল স্বাধীনতা সংগ্রামের সাতটি গুরুত্বপূর্ণ পর্বের প্রতীক: ১৯৫২, ১৯৫৪, ১৯৫৮, ১৯৬৬, ১৯৬৯, ১৯৭০ ও ১৯৭১। মাইনুল হোসেন **১৯৮৮ সালে একুশে পদক** পান।
 
-   - (a) Hamidur Rahman designed the **Central Shaheed Minar** in Dhaka.
-   - (c) Shamim Sikder was a sculptor; her best-known work is *Swoparjito Swadhinata* at TSC, University of Dhaka.
-   - (d) Abdur Razzak was the sculptor of *Jagroto Chowrongi* at Joydebpur, Gazipur.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) হামিদুর রহমান — তিনি ঢাকার **কেন্দ্রীয় শহীদ মিনারের** নকশা করেন।
+   - (c) শামীম সিকদার — তিনি ভাস্কর; তাঁর সবচেয়ে পরিচিত কাজ ঢাকা বিশ্ববিদ্যালয়ের টিএসসিতে *স্বোপার্জিত স্বাধীনতা*।
+   - (d) আব্দুর রাজ্জাক — তিনি গাজীপুরের জয়দেবপুরে *জাগ্রত চৌরঙ্গী* ভাস্কর্যের ভাস্কর।
 
-   | Monument | Place | Designer / sculptor |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | স্থাপনা | স্থান | স্থপতি / ভাস্কর |
    |---|---|---|
-   | National Martyrs' Memorial | Savar | Syed Mainul Hossain |
-   | Central Shaheed Minar | Dhaka | Hamidur Rahman |
-   | Aparajeyo Bangla | University of Dhaka | Syed Abdullah Khalid |
-   | Martyred Intellectuals Memorial | Rayer Bazar | Farid U. Ahmed and Jami Al Shafi |
-   | National Parliament House | Sher-e-Bangla Nagar | Louis I. Kahn |
+   | জাতীয় স্মৃতিসৌধ | সাভার | সৈয়দ মাইনুল হোসেন |
+   | কেন্দ্রীয় শহীদ মিনার | ঢাকা | হামিদুর রহমান |
+   | অপরাজেয় বাংলা | ঢাকা বিশ্ববিদ্যালয় | সৈয়দ আব্দুল্লাহ খালিদ |
+   | শহীদ বুদ্ধিজীবী স্মৃতিসৌধ | রায়েরবাজার | ফরিদ উদ্দিন আহমেদ ও জামী আল সাফী |
+   | জাতীয় সংসদ ভবন | শেরেবাংলা নগর | লুই আই. কান (Louis I. Kahn) |
 
    </blockquote>
    </details>
@@ -290,26 +300,28 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 2012.** *Oshomapto Attojiboni* (The Unfinished Memoirs) by Sheikh Mujibur Rahman was first published in **June 2012**.
+   **সঠিক উত্তর: (c) ২০১২।** শেখ মুজিবুর রহমানের *অসমাপ্ত আত্মজীবনী* (The Unfinished Memoirs) প্রথম প্রকাশিত হয় **জুন ২০১২**-তে।
 
-   An *autobiography* (attojiboni) is a book in which a person writes the story of their own life. Sheikh Mujibur Rahman wrote these notes by hand in four notebooks while he was in jail between **1967 and 1969**. The notebooks were found in 2004 and were turned into a book. The Bengali edition was published by **The University Press Limited (UPL)** in June 2012. In the same year, the English translation by **Professor Fakrul Alam** came out under the title *The Unfinished Memoirs* (Penguin Books India). The book covers his life from childhood up to about **1955**, so it is "unfinished".
+   *আত্মজীবনী* হলো এমন বই, যেখানে একজন মানুষ নিজেই নিজের জীবনের কথা লেখেন। শেখ মুজিবুর রহমান **১৯৬৭ থেকে ১৯৬৯** সালের মধ্যে কারাগারে বসে চারটি খাতায় হাতে লিখে এই স্মৃতিকথা রেখে যান। ২০০৪ সালে খাতাগুলো খুঁজে পাওয়া যায়, তারপর সেগুলো থেকে বই তৈরি হয়।
 
-   **Why the other options are wrong:**
+   বাংলা সংস্করণটি জুন ২০১২-তে প্রকাশ করে **The University Press Limited (UPL)**। একই বছর **অধ্যাপক ফকরুল আলম**-এর করা ইংরেজি অনুবাদ *The Unfinished Memoirs* নামে প্রকাশিত হয় (Penguin Books India)। বইটিতে শৈশব থেকে মোটামুটি **১৯৫৫** সাল পর্যন্ত তাঁর জীবনের কথা আছে, এর পরের অংশ লেখা হয়নি; তাই নাম "অসমাপ্ত"।
 
-   - (a) 2010 is too early; the book had not been published yet.
-   - (b) 2011 is also too early.
-   - (d) 2013 is wrong; by then the book was already out and being translated into other languages.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) ২০১০ — তখনো বইটি প্রকাশিত হয়নি।
+   - (b) ২০১১ — এটিও প্রকাশের আগের বছর।
+   - (d) ২০১৩ — ততদিনে বইটি বেরিয়ে গেছে এবং অন্য ভাষায় অনুবাদও শুরু হয়ে গেছে।
 
-   | Book by Sheikh Mujibur Rahman | Published |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | শেখ মুজিবুর রহমানের বই | প্রকাশকাল |
    |---|---|
-   | *Oshomapto Attojiboni* (The Unfinished Memoirs) | 2012 |
-   | *Karagarer Rojnamcha* (Prison Diaries) | 2017 |
-   | *Amar Dekha Noya Chin* (The New China As I Saw It) | 2020 |
+   | *অসমাপ্ত আত্মজীবনী* (The Unfinished Memoirs) | ২০১২ |
+   | *কারাগারের রোজনামচা* (Prison Diaries) | ২০১৭ |
+   | *আমার দেখা নয়াচীন* (The New China As I Saw It) | ২০২০ |
 
-   - English translator of *The Unfinished Memoirs*: **Fakrul Alam**.
-   - The memoir was written in jail during 1967-1969.
+   - *The Unfinished Memoirs*-এর ইংরেজি অনুবাদক: **ফকরুল আলম**।
+   - স্মৃতিকথাটি লেখা হয় কারাগারে, ১৯৬৭-১৯৬৯ সালে।
 
    </blockquote>
    </details>
@@ -328,24 +340,26 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 17 November 1999.** UNESCO declared 21 February as **International Mother Language Day** on 17 November 1999, at its 30th General Conference in Paris.
+   **সঠিক উত্তর: (a) ১৭ নভেম্বর ১৯৯৯।** প্যারিসে অনুষ্ঠিত ৩০তম সাধারণ সম্মেলনে UNESCO ১৭ নভেম্বর ১৯৯৯ তারিখে ২১ ফেব্রুয়ারিকে **আন্তর্জাতিক মাতৃভাষা দিবস** হিসেবে ঘোষণা করে।
 
-   *UNESCO* is the United Nations agency for education, science and culture. On 21 February 1952, students in Dhaka were killed while demanding that Bangla be a state language of Pakistan. To honour them, Bangladesh proposed that this day be marked around the world. The idea was first raised by two Bangladeshis living in Canada, **Rafiqul Islam** and **Abdus Salam**. UNESCO's **30th General Conference** adopted the proposal on **17 November 1999**. The day was first observed worldwide on **21 February 2000**. Its aim is to protect language diversity and mother-tongue education.
+   *UNESCO* হলো শিক্ষা, বিজ্ঞান ও সংস্কৃতি বিষয়ক জাতিসংঘের সংস্থা। ১৯৫২ সালের ২১ ফেব্রুয়ারি বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করার দাবিতে আন্দোলন করতে গিয়ে ঢাকায় ছাত্ররা শহীদ হন। তাঁদের স্মরণে দিনটি সারা বিশ্বে পালনের প্রস্তাব দেয় বাংলাদেশ।
 
-   **Why the other options are wrong:**
+   এই ভাবনা প্রথম তোলেন কানাডাপ্রবাসী দুই বাংলাদেশি, **রফিকুল ইসলাম** ও **আবদুস সালাম**। UNESCO-র **৩০তম সাধারণ সম্মেলন** **১৭ নভেম্বর ১৯৯৯** তারিখে প্রস্তাবটি গ্রহণ করে। বিশ্বজুড়ে দিবসটি প্রথম পালিত হয় **২১ ফেব্রুয়ারি ২০০০** তারিখে। এর লক্ষ্য হলো ভাষার বৈচিত্র্য রক্ষা করা এবং মাতৃভাষায় শিক্ষাকে উৎসাহ দেওয়া।
 
-   - (b) 21 February 2000 is the first time the day was **observed** worldwide, not the date of recognition.
-   - (c) 26 March 1971 is Bangladesh's Independence Day.
-   - (d) 16 December 1972 is the date the Constitution of Bangladesh came into force (and the first anniversary of Victory Day).
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (b) ২১ ফেব্রুয়ারি ২০০০ — এদিন বিশ্বব্যাপী দিবসটি প্রথম **পালিত** হয়; স্বীকৃতির তারিখ নয়।
+   - (c) ২৬ মার্চ ১৯৭১ — বাংলাদেশের স্বাধীনতা দিবস।
+   - (d) ১৬ ডিসেম্বর ১৯৭২ — এদিন বাংলাদেশের সংবিধান কার্যকর হয় (আর এটি বিজয় দিবসের প্রথম বার্ষিকী)।
 
-   - Adopted by: UNESCO's **30th** General Conference, **17 November 1999**.
-   - First observed: **21 February 2000**.
-   - The UN General Assembly welcomed the day in a 2002 resolution.
-   - UNESCO headquarters: **Paris**, France.
-   - Language Movement martyrs include Salam, Barkat, Rafiq, Jabbar and Shafiur.
-   - The International Mother Language Institute is in **Dhaka** (Segunbagicha).
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   - গ্রহণ করে: UNESCO-র **৩০তম** সাধারণ সম্মেলন, **১৭ নভেম্বর ১৯৯৯**।
+   - প্রথম পালিত: **২১ ফেব্রুয়ারি ২০০০**।
+   - ২০০২ সালের এক প্রস্তাবে জাতিসংঘ সাধারণ পরিষদ দিবসটিকে স্বাগত জানায়।
+   - UNESCO-র সদর দপ্তর: **প্যারিস**, ফ্রান্স।
+   - ভাষা আন্দোলনের শহীদদের মধ্যে আছেন সালাম, বরকত, রফিক, জব্বার ও শফিউর।
+   - আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট অবস্থিত **ঢাকার** সেগুনবাগিচায়।
 
    </blockquote>
    </details>
@@ -362,28 +376,30 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Dhaka.** The permanent secretariat of BIMSTEC is in **Dhaka**, Bangladesh. It was inaugurated on 13 September 2014.
+   **সঠিক উত্তর: (c) ঢাকা।** BIMSTEC-এর স্থায়ী সচিবালয় বাংলাদেশের **ঢাকায়**। এটি উদ্বোধন করা হয় ১৩ সেপ্টেম্বর ২০১৪ তারিখে।
 
-   *BIMSTEC* stands for **Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation**. It is a regional group of countries around the Bay of Bengal that work together on trade, energy, transport, security and other sectors. It was founded on **6 June 1997** in Bangkok (the original name was BIST-EC). A *secretariat* is the permanent office that runs the day-to-day work of an organisation. BIMSTEC's secretariat sits in the Gulshan diplomatic area of Dhaka. It is led by a **Secretary General**; as of 2026 this is **Indra Mani Pandey** of India.
+   *BIMSTEC*-এর পূর্ণরূপ **Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation**। বঙ্গোপসাগরের আশপাশের দেশগুলো মিলে এই আঞ্চলিক জোট গড়েছে; বাণিজ্য, জ্বালানি, যোগাযোগ, নিরাপত্তাসহ নানা খাতে তারা একসঙ্গে কাজ করে। জোটটি প্রতিষ্ঠিত হয় **৬ জুন ১৯৯৭** তারিখে ব্যাংককে (শুরুতে নাম ছিল BIST-EC)।
 
-   **Why the other options are wrong:**
+   *সচিবালয়* হলো কোনো সংস্থার স্থায়ী দপ্তর, যেখান থেকে প্রতিদিনের কাজ চালানো হয়। BIMSTEC-এর সচিবালয় ঢাকার গুলশান কূটনৈতিক এলাকায়। এর প্রধানকে বলা হয় **মহাসচিব (Secretary General)**; ২০২৬ সালে এই পদে আছেন ভারতের **ইন্দ্র মণি পান্ডে (Indra Mani Pandey)**।
 
-   - (a) Kathmandu is the headquarters of **SAARC**, not BIMSTEC.
-   - (b) Bangkok is where BIMSTEC was founded in 1997, but the secretariat is not there.
-   - (d) Delhi is not the seat of BIMSTEC.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) কাঠমান্ডু — এখানে **SAARC**-এর সচিবালয়, BIMSTEC-এর নয়।
+   - (b) ব্যাংকক — ১৯৯৭ সালে এখানেই BIMSTEC প্রতিষ্ঠিত হয়, কিন্তু সচিবালয় এখানে নয়।
+   - (d) দিল্লি — BIMSTEC-এর কোনো দপ্তর এখানে নেই।
 
-   | Organisation | Secretariat / HQ | Founded |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | সংস্থা | সচিবালয় / সদর দপ্তর | প্রতিষ্ঠা |
    |---|---|---|
-   | BIMSTEC | Dhaka | 1997 |
-   | SAARC | Kathmandu | 1985 (in Dhaka) |
-   | ASEAN | Jakarta | 1967 |
-   | OIC | Jeddah | 1969 |
-   | Commonwealth | London | 1949 |
+   | BIMSTEC | ঢাকা | ১৯৯৭ |
+   | SAARC | কাঠমান্ডু | ১৯৮৫ (ঢাকায়) |
+   | ASEAN | জাকার্তা | ১৯৬৭ |
+   | OIC | জেদ্দা | ১৯৬৯ |
+   | কমনওয়েলথ | লন্ডন | ১৯৪৯ |
 
-   - BIMSTEC has **7 members**: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand.
-   - Five members are from South Asia and two (Myanmar, Thailand) from South-East Asia.
+   - BIMSTEC-এর সদস্য **৭টি দেশ**: বাংলাদেশ, ভুটান, ভারত, মিয়ানমার, নেপাল, শ্রীলঙ্কা ও থাইল্যান্ড।
+   - এর মধ্যে ৫টি দক্ষিণ এশিয়ার, আর ২টি (মিয়ানমার, থাইল্যান্ড) দক্ষিণ-পূর্ব এশিয়ার।
 
    </blockquote>
    </details>
@@ -400,28 +416,30 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Great Britain.** In Bangladeshi general-knowledge books, Great Britain is called the "Bride of the Sea" because it is an island nation completely surrounded by sea.
+   **সঠিক উত্তর: (b) গ্রেট ব্রিটেন।** বাংলাদেশের সাধারণ জ্ঞানের বইগুলোতে গ্রেট ব্রিটেনকে "সমুদ্রের বধূ" বলা হয়, কারণ এটি চারদিকে সমুদ্রে ঘেরা একটি দ্বীপদেশ।
 
-   A *geographical nickname* is a special name given to a country or city because of its location, nature or history. **Great Britain** is a large island made up of England, Scotland and Wales. It is surrounded by the North Sea, the English Channel and the Atlantic Ocean. Its long sea coast and its history as a strong sea power gave it this nickname. Note that this nickname is mainly used in exam guidebooks in Bangladesh; international sources use other names for Britain, such as "Mistress of the Seas".
+   *ভৌগোলিক উপনাম* হলো কোনো দেশ বা শহরের অবস্থান, প্রকৃতি বা ইতিহাসের কারণে দেওয়া বিশেষ নাম। **গ্রেট ব্রিটেন** একটি বড় দ্বীপ, যার মধ্যে আছে ইংল্যান্ড, স্কটল্যান্ড ও ওয়েলস। এর চারপাশে উত্তর সাগর, ইংলিশ চ্যানেল আর আটলান্টিক মহাসাগর। দীর্ঘ সমুদ্র উপকূল আর একসময়ের শক্তিশালী নৌশক্তি হওয়ার ইতিহাস থেকেই এই উপনাম এসেছে।
 
-   **Why the other options are wrong:**
+   মনে রাখবেন, এই উপনামটি মূলত বাংলাদেশের পরীক্ষার গাইড বইগুলোতেই চলে। আন্তর্জাতিক উৎসে ব্রিটেনকে অন্য নামে ডাকা হয়, যেমন "Mistress of the Seas" (সমুদ্রের অধিশ্বরী)।
 
-   - (a) Japan is called the **Land of the Rising Sun**.
-   - (c) Norway is called the **Land of the Midnight Sun**.
-   - (d) Cuba is called the **Sugar Bowl of the World** and the **Pearl of the Antilles**.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) জাপান — একে বলা হয় **উদীয়মান সূর্যের দেশ**।
+   - (c) নরওয়ে — একে বলা হয় **নিশীথ সূর্যের দেশ**।
+   - (d) কিউবা — একে বলা হয় **বিশ্বের চিনির পাত্র** এবং **এন্টিলিসের মুক্তা**।
 
-   | Nickname | Place |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | উপনাম | স্থান |
    |---|---|
-   | Bride of the Sea | Great Britain |
-   | Queen of the Adriatic | Venice |
-   | Land of the Rising Sun | Japan |
-   | Land of the Midnight Sun | Norway |
-   | Land of the Thunder Dragon | Bhutan |
-   | Land of White Elephants | Thailand |
-   | Sugar Bowl of the World | Cuba |
-   | Land of a Thousand Lakes | Finland |
+   | সমুদ্রের বধূ | গ্রেট ব্রিটেন |
+   | এড্রিয়াটিকের রানি | ভেনিস |
+   | উদীয়মান সূর্যের দেশ | জাপান |
+   | নিশীথ সূর্যের দেশ | নরওয়ে |
+   | বজ্রড্রাগনের দেশ | ভুটান |
+   | শ্বেতহস্তীর দেশ | থাইল্যান্ড |
+   | বিশ্বের চিনির পাত্র | কিউবা |
+   | হাজার হ্রদের দেশ | ফিনল্যান্ড |
 
    </blockquote>
    </details>
@@ -438,29 +456,31 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Yen.** The currency of Japan is the **Yen**. Its symbol is **¥** and its international code is **JPY**.
+   **সঠিক উত্তর: (b) ইয়েন।** জাপানের মুদ্রার নাম **ইয়েন (Yen)**। এর প্রতীক **¥** এবং আন্তর্জাতিক কোড **JPY**।
 
-   A *currency* is the money a country uses. Each currency has a three-letter code set by the ISO 4217 standard, used in banking and foreign exchange. The Japanese yen is issued by the **Bank of Japan**. It is one of the most traded currencies in the world, coming after the US dollar and the euro. Japan and China both use a currency sign that looks like ¥, which is why students often mix up yen and yuan.
+   *মুদ্রা* হলো একটি দেশে প্রচলিত টাকা-পয়সা। প্রতিটি মুদ্রার একটি তিন অক্ষরের কোড থাকে, যা ঠিক করে দেয় ISO 4217 মানদণ্ড; ব্যাংকিং ও বৈদেশিক মুদ্রা লেনদেনে এই কোড ব্যবহার হয়। জাপানি ইয়েন ইস্যু করে **Bank of Japan**। মার্কিন ডলার ও ইউরোর পরেই এটি বিশ্বের সবচেয়ে বেশি লেনদেন হওয়া মুদ্রাগুলোর একটি।
 
-   **Why the other options are wrong:**
+   জাপান আর চীন দুই দেশের মুদ্রার প্রতীকই দেখতে ¥-এর মতো। এ কারণেই শিক্ষার্থীরা প্রায়ই ইয়েন আর ইউয়ান গুলিয়ে ফেলেন।
 
-   - (a) Yuan (also called Renminbi) is the currency of **China** (code CNY).
-   - (c) Won is the currency of **South Korea** (KRW) and **North Korea** (KPW).
-   - (d) Dollar is used by the USA, Canada, Australia, Singapore and many others, but not by Japan.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) ইউয়ান (রেনমিনবি নামেও পরিচিত) — এটি **চীনের** মুদ্রা (কোড CNY)।
+   - (c) ওন — এটি **দক্ষিণ কোরিয়া** (KRW) ও **উত্তর কোরিয়ার** (KPW) মুদ্রা।
+   - (d) ডলার — যুক্তরাষ্ট্র, কানাডা, অস্ট্রেলিয়া, সিঙ্গাপুরসহ অনেক দেশের মুদ্রা, কিন্তু জাপানের নয়।
 
-   | Country | Currency | Code |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | দেশ | মুদ্রা | কোড |
    |---|---|---|
-   | Japan | Yen | JPY |
-   | China | Yuan / Renminbi | CNY |
-   | South Korea | Won | KRW |
-   | India | Rupee | INR |
-   | Bangladesh | Taka | BDT |
-   | Myanmar | Kyat | MMK |
-   | Bhutan | Ngultrum | BTN |
-   | Thailand | Baht | THB |
-   | Saudi Arabia | Riyal | SAR |
+   | জাপান | ইয়েন | JPY |
+   | চীন | ইউয়ান / রেনমিনবি | CNY |
+   | দক্ষিণ কোরিয়া | ওন | KRW |
+   | ভারত | রুপি | INR |
+   | বাংলাদেশ | টাকা | BDT |
+   | মিয়ানমার | কিয়াত | MMK |
+   | ভুটান | গুলট্রাম | BTN |
+   | থাইল্যান্ড | বাথ | THB |
+   | সৌদি আরব | রিয়াল | SAR |
 
    </blockquote>
    </details>
@@ -477,28 +497,30 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) India and Pakistan.** The Line of Control (LoC) is the military control line that divides the Kashmir region between **India and Pakistan**.
+   **সঠিক উত্তর: (b) ভারত ও পাকিস্তান।** লাইন অফ কন্ট্রোল বা নিয়ন্ত্রণ রেখা (LoC) হলো সামরিক নিয়ন্ত্রণের সেই রেখা, যা কাশ্মীর অঞ্চলকে **ভারত ও পাকিস্তানের** মধ্যে ভাগ করেছে।
 
-   After the first India-Pakistan war over Kashmir, a **ceasefire line** was drawn in 1949. After the 1971 war, the two countries signed the **Simla Agreement (1972)** and renamed that line the **Line of Control**. The LoC is about **740 km** long. It is a *de facto* border, meaning it works as a border in practice, but it is not an officially recognised international boundary. The part of Kashmir east of the line is run by India; the part west of it is run by Pakistan.
+   কাশ্মীর নিয়ে প্রথম ভারত-পাকিস্তান যুদ্ধের পর ১৯৪৯ সালে একটি **যুদ্ধবিরতি রেখা** টানা হয়। ১৯৭১ সালের যুদ্ধের পর দুই দেশ **সিমলা চুক্তি (১৯৭২)** সই করে এবং ওই রেখার নাম বদলে রাখে **নিয়ন্ত্রণ রেখা (LoC)**। এর দৈর্ঘ্য প্রায় **৭৪০ কিমি**।
 
-   **Why the other options are wrong:**
+   এটি একটি *de facto* সীমান্ত, অর্থাৎ বাস্তবে সীমান্তের মতো কাজ করে, কিন্তু আনুষ্ঠানিকভাবে স্বীকৃত আন্তর্জাতিক সীমানা নয়। রেখার পূর্ব দিকের কাশ্মীর ভারতের নিয়ন্ত্রণে, আর পশ্চিম দিকের অংশ পাকিস্তানের নিয়ন্ত্রণে।
 
-   - (a) India and China are separated by the **Line of Actual Control (LAC)** and, in the east, the **McMahon Line**.
-   - (c) The India-Bangladesh border comes from the **Radcliffe Line** (1947).
-   - (d) North and South Korea are separated by the **38th parallel** and the Demilitarised Zone (DMZ).
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) ভারত ও চীন — এদের মধ্যে আছে **প্রকৃত নিয়ন্ত্রণ রেখা (LAC)**, আর পূর্ব দিকে **ম্যাকমোহন লাইন (McMahon Line)**।
+   - (c) বাংলাদেশ ও ভারত — এদের সীমান্ত এসেছে **র‍্যাডক্লিফ লাইন (Radcliffe Line)** থেকে (১৯৪৭)।
+   - (d) উত্তর ও দক্ষিণ কোরিয়া — এদের আলাদা করেছে **৩৮তম অক্ষরেখা** ও অসামরিক অঞ্চল (DMZ)।
 
-   | Line | Between |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | সীমারেখা | কাদের মধ্যে |
    |---|---|
-   | Line of Control (LoC) | India - Pakistan (Kashmir) |
-   | Line of Actual Control (LAC) | India - China |
-   | McMahon Line | India - China (Arunachal) |
-   | Radcliffe Line | India - Pakistan and India - Bangladesh (1947) |
-   | Durand Line | Afghanistan - Pakistan |
-   | 38th Parallel | North Korea - South Korea |
-   | 49th Parallel | USA - Canada |
-   | Oder-Neisse Line | Germany - Poland |
+   | নিয়ন্ত্রণ রেখা (LoC) | ভারত - পাকিস্তান (কাশ্মীর) |
+   | প্রকৃত নিয়ন্ত্রণ রেখা (LAC) | ভারত - চীন |
+   | McMahon Line | ভারত - চীন (অরুণাচল) |
+   | Radcliffe Line | ভারত - পাকিস্তান ও ভারত - বাংলাদেশ (১৯৪৭) |
+   | Durand Line | আফগানিস্তান - পাকিস্তান |
+   | ৩৮তম অক্ষরেখা | উত্তর কোরিয়া - দক্ষিণ কোরিয়া |
+   | ৪৯তম অক্ষরেখা | যুক্তরাষ্ট্র - কানাডা |
+   | Oder-Neisse Line | জার্মানি - পোল্যান্ড |
 
    </blockquote>
    </details>
@@ -515,29 +537,31 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Geneva.** The World Health Organization (WHO) has its headquarters in **Geneva, Switzerland**.
+   **সঠিক উত্তর: (c) জেনেভা।** বিশ্ব স্বাস্থ্য সংস্থার (WHO) সদর দপ্তর **সুইজারল্যান্ডের জেনেভায়**।
 
-   *WHO* is the specialised agency of the United Nations for international public health. It sets health standards, fights diseases such as polio and tuberculosis, and leads the global response to pandemics. WHO was founded on **7 April 1948**, when its constitution came into force. That is why **7 April is World Health Day**. WHO has been based in Geneva since its start; its main building there opened in 1966. As of December 2026 its Director-General is **Dr Tedros Adhanom Ghebreyesus** (term ends August 2027). The United States formally left WHO on 22 January 2026.
+   *WHO* হলো আন্তর্জাতিক জনস্বাস্থ্য বিষয়ক জাতিসংঘের বিশেষায়িত সংস্থা। এটি স্বাস্থ্যের মানদণ্ড ঠিক করে, পোলিও ও যক্ষ্মার মতো রোগের বিরুদ্ধে লড়াই করে, আর মহামারির সময় বিশ্বব্যাপী পদক্ষেপে নেতৃত্ব দেয়। WHO-র যাত্রা শুরু **৭ এপ্রিল ১৯৪৮** তারিখে, যেদিন এর সংবিধান কার্যকর হয়। এ কারণেই **৭ এপ্রিল বিশ্ব স্বাস্থ্য দিবস**।
 
-   **Why the other options are wrong:**
+   শুরু থেকেই WHO-র দপ্তর জেনেভায়; সেখানে এর মূল ভবনটি চালু হয় ১৯৬৬ সালে। ডিসেম্বর ২০২৬ পর্যন্ত এর মহাপরিচালক **ড. টেড্রোস আধানম গেব্রেয়েসুস (Tedros Adhanom Ghebreyesus)**; তাঁর মেয়াদ শেষ হবে আগস্ট ২০২৭-এ। যুক্তরাষ্ট্র ২২ জানুয়ারি ২০২৬ তারিখে আনুষ্ঠানিকভাবে WHO থেকে বেরিয়ে গেছে।
 
-   - (a) New York is the headquarters of the **United Nations** itself (and UNICEF, UNDP).
-   - (b) London hosts the **IMO** (International Maritime Organization) and the Commonwealth Secretariat.
-   - (d) Paris is the headquarters of **UNESCO**.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) নিউইয়র্ক — এখানে খোদ **জাতিসংঘের** সদর দপ্তর (সঙ্গে UNICEF ও UNDP-র)।
+   - (b) লন্ডন — এখানে **IMO** (আন্তর্জাতিক সমুদ্র সংস্থা) ও কমনওয়েলথ সচিবালয়।
+   - (d) প্যারিস — এখানে **UNESCO**-র সদর দপ্তর।
 
-   | Organisation | Headquarters |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | সংস্থা | সদর দপ্তর |
    |---|---|
-   | WHO, ILO, WTO, UNHCR, Red Cross (ICRC) | Geneva |
-   | UN, UNICEF, UNDP | New York |
-   | UNESCO | Paris |
-   | FAO, WFP, IFAD | Rome |
-   | IMF, World Bank | Washington DC |
-   | IAEA, UNIDO | Vienna |
-   | IMO | London |
+   | WHO, ILO, WTO, UNHCR, রেড ক্রস (ICRC) | জেনেভা |
+   | জাতিসংঘ, UNICEF, UNDP | নিউইয়র্ক |
+   | UNESCO | প্যারিস |
+   | FAO, WFP, IFAD | রোম |
+   | IMF, বিশ্বব্যাংক | ওয়াশিংটন ডিসি |
+   | IAEA, UNIDO | ভিয়েনা |
+   | IMO | লন্ডন |
 
-   - WHO's South-East Asia regional office is in **New Delhi**; Bangladesh belongs to this region.
+   - WHO-র দক্ষিণ-পূর্ব এশিয়া আঞ্চলিক দপ্তর **নয়াদিল্লিতে**; বাংলাদেশ এই অঞ্চলেরই সদস্য।
 
    </blockquote>
    </details>
@@ -556,26 +580,28 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) St. Martin's Island.** St. Martin's Island is the only coral island of Bangladesh. It lies in the Bay of Bengal under **Teknaf upazila of Cox's Bazar** district.
+   **সঠিক উত্তর: (c) সেন্টমার্টিন।** সেন্টমার্টিন বাংলাদেশের একমাত্র প্রবাল দ্বীপ। এটি বঙ্গোপসাগরে, **কক্সবাজার জেলার টেকনাফ উপজেলার** অধীনে অবস্থিত।
 
-   *Corals* are tiny sea animals that build hard skeletons of limestone. Over time these skeletons pile up and form reefs. St. Martin's is the only place in Bangladesh where such corals live; studies have recorded about **66 coral species** there. The island is about **9 km south** of the tip of the Teknaf peninsula. Its local names are **Narikel Jinjira** (Coconut Island) and **Daruchini Dwip** (Cinnamon Island). Some geologists say it is really a rocky island rich in coral, but exam books and official sources call it the only coral island. Since 2025 the government has limited tourist visits to the island to protect its coral.
+   *প্রবাল* হলো সমুদ্রের অতি ক্ষুদ্র প্রাণী, যারা চুনাপাথরের শক্ত কঙ্কাল তৈরি করে। বহু বছর ধরে এই কঙ্কাল জমে জমে প্রবাল প্রাচীর গড়ে ওঠে। বাংলাদেশে কেবল সেন্টমার্টিনেই এমন জীবন্ত প্রবাল আছে; গবেষণায় সেখানে প্রায় **৬৬ প্রজাতির প্রবাল** পাওয়া গেছে।
 
-   **Why the other options are wrong:**
+   দ্বীপটি টেকনাফ উপদ্বীপের শেষ মাথা থেকে প্রায় **৯ কিমি দক্ষিণে**। এর স্থানীয় নাম **নারিকেল জিঞ্জিরা** আর **দারুচিনি দ্বীপ**। কিছু ভূতত্ত্ববিদ বলেন এটি আসলে প্রবালসমৃদ্ধ একটি পাথুরে দ্বীপ, তবে পরীক্ষার বই ও সরকারি উৎসে একে একমাত্র প্রবাল দ্বীপই বলা হয়। প্রবাল রক্ষার জন্য ২০২৪ সালের শেষ দিক (২০২৪-২৫ পর্যটন মৌসুম) থেকে সরকার দ্বীপে পর্যটকের সংখ্যা ও ভ্রমণের সময় সীমিত করে দিয়েছে।
 
-   - (a) Sandwip is a sandy island in Chattogram district.
-   - (b) Hatiya is a sandy island in Noakhali district.
-   - (d) Kutubdia is an island in Cox's Bazar, known for its lighthouse and wind power, not coral.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) সন্দ্বীপ — চট্টগ্রাম জেলার একটি বালুময় (পলিগঠিত) দ্বীপ।
+   - (b) হাতিয়া — নোয়াখালী জেলার একটি বালুময় দ্বীপ।
+   - (d) কুতুবদিয়া — কক্সবাজারের একটি দ্বীপ, যা বাতিঘর ও বায়ুবিদ্যুতের জন্য পরিচিত, প্রবালের জন্য নয়।
 
-   | Island | Key fact |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | দ্বীপ | মূল তথ্য |
    |---|---|
-   | St. Martin's | Only coral island; Teknaf, Cox's Bazar |
-   | Chhera Dwip | Southernmost point of Bangladesh (next to St. Martin's) |
-   | Bhola | Largest island of Bangladesh |
-   | Maheshkhali | Only hilly island |
-   | Nijhum Dwip | Hatiya, Noakhali; famous for deer |
-   | Kutubdia | Lighthouse |
+   | সেন্টমার্টিন | একমাত্র প্রবাল দ্বীপ; টেকনাফ, কক্সবাজার |
+   | ছেঁড়া দ্বীপ | বাংলাদেশের সর্বদক্ষিণ বিন্দু (সেন্টমার্টিনের পাশে) |
+   | ভোলা | বাংলাদেশের বৃহত্তম দ্বীপ |
+   | মহেশখালী | একমাত্র পাহাড়ি দ্বীপ |
+   | নিঝুম দ্বীপ | হাতিয়া, নোয়াখালী; হরিণের জন্য বিখ্যাত |
+   | কুতুবদিয়া | বাতিঘর |
 
    </blockquote>
    </details>
@@ -592,27 +618,29 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Sahara Desert.** Among the given options, the Sahara is the largest. It is the largest **hot** desert in the world, about 9.2 million km² across North Africa.
+   **সঠিক উত্তর: (b) সাহারা মরুভূমি।** দেওয়া অপশনগুলোর মধ্যে সাহারাই সবচেয়ে বড়। উত্তর আফ্রিকাজুড়ে প্রায় ৯২ লক্ষ বর্গকিমি জুড়ে বিস্তৃত সাহারা বিশ্বের বৃহত্তম **উষ্ণ** মরুভূমি।
 
-   A *desert* is any area that gets very little rain or snow (usually less than 250 mm a year). It does not have to be hot. By this definition, **Antarctica** is the largest desert of all, about 14 million km², and the **Arctic** is second. Both are *cold* or *polar* deserts. The Sahara comes third overall, but it is the biggest **hot** desert. Since Antarctica is not among the options here, the answer is the Sahara. The Sahara spreads over about 11 countries, including Algeria, Egypt, Libya, Mali and Sudan.
+   যে এলাকায় বৃষ্টি বা তুষারপাত খুব কম হয় (সাধারণত বছরে ২৫০ মিমির কম), তাকেই *মরুভূমি* বলে। মরুভূমি গরম হতেই হবে, এমন কোনো কথা নেই। এই সংজ্ঞা অনুযায়ী সবচেয়ে বড় মরুভূমি আসলে **অ্যান্টার্কটিকা**, প্রায় ১ কোটি ৪০ লক্ষ বর্গকিমি; দ্বিতীয় **আর্কটিক**। দুটিই *শীতল* বা *মেরু* মরুভূমি।
 
-   **Why the other options are wrong:**
+   সব মিলিয়ে সাহারা তৃতীয়, কিন্তু উষ্ণ মরুভূমির মধ্যে সবচেয়ে বড়। এখানে অপশনে অ্যান্টার্কটিকা নেই, তাই উত্তর সাহারা। সাহারা আলজেরিয়া, মিসর, লিবিয়া, মালি, সুদানসহ প্রায় ১১টি দেশে ছড়িয়ে আছে।
 
-   - (a) The Gobi Desert (China and Mongolia) is the largest desert in Asia, but much smaller than the Sahara.
-   - (c) The Thar (Great Indian Desert) lies in India and Pakistan and is much smaller.
-   - (d) The Atacama (Chile) is the **driest** non-polar desert, not the largest.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) গোবি মরুভূমি (চীন ও মঙ্গোলিয়া) — এশিয়ার বৃহত্তম মরুভূমি, কিন্তু সাহারার চেয়ে অনেক ছোট।
+   - (c) থর মরুভূমি (গ্রেট ইন্ডিয়ান ডেজার্ট) — ভারত ও পাকিস্তানে অবস্থিত, আকারে অনেক ছোট।
+   - (d) আটাকামা মরুভূমি (চিলি) — মেরু অঞ্চলের বাইরে পৃথিবীর **সবচেয়ে শুষ্ক** মরুভূমি, সবচেয়ে বড় নয়।
 
-   | Desert | Region | Known as |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | মরুভূমি | অঞ্চল | পরিচিতি |
    |---|---|---|
-   | Antarctic | Antarctica | Largest desert overall (cold) |
-   | Sahara | North Africa | Largest hot desert |
-   | Arabian | Arabian Peninsula | Second-largest hot desert |
-   | Gobi | China, Mongolia | Largest desert in Asia (cold) |
-   | Kalahari | Southern Africa | - |
-   | Atacama | Chile | Driest non-polar desert |
-   | Thar | India, Pakistan | Great Indian Desert |
+   | অ্যান্টার্কটিক | অ্যান্টার্কটিকা | সব মিলিয়ে বৃহত্তম মরুভূমি (শীতল) |
+   | সাহারা | উত্তর আফ্রিকা | বৃহত্তম উষ্ণ মরুভূমি |
+   | আরব | আরব উপদ্বীপ | দ্বিতীয় বৃহত্তম উষ্ণ মরুভূমি |
+   | গোবি | চীন, মঙ্গোলিয়া | এশিয়ার বৃহত্তম মরুভূমি (শীতল) |
+   | কালাহারি | দক্ষিণ আফ্রিকা অঞ্চল | - |
+   | আটাকামা | চিলি | মেরু অঞ্চলের বাইরে সবচেয়ে শুষ্ক |
+   | থর | ভারত, পাকিস্তান | গ্রেট ইন্ডিয়ান ডেজার্ট |
 
    </blockquote>
    </details>
@@ -629,26 +657,28 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Rangamati.** Rangamati Hill District is the largest district of Bangladesh by area, about **6,116 km²**.
+   **সঠিক উত্তর: (b) রাঙ্গামাটি।** আয়তনে বাংলাদেশের সবচেয়ে বড় জেলা রাঙ্গামাটি পার্বত্য জেলা, প্রায় **৬,১১৬ বর্গকিমি**।
 
-   Bangladesh has **64 districts** in 8 divisions. Rangamati is one of the three districts of the **Chittagong Hill Tracts**, together with Khagrachhari and Bandarban. A large part of it is covered by forest and by **Kaptai Lake**, the biggest man-made lake in the country, built for the Kaptai hydroelectric project. Because of the hills, forests and lake, few people live there; its population (about 6.5 lakh in the 2022 census) is among the lowest of all districts. Rangamati is also the only district that borders **two countries**, India and Myanmar.
+   বাংলাদেশে **৮টি বিভাগে মোট ৬৪টি জেলা**। রাঙ্গামাটি **পার্বত্য চট্টগ্রামের** তিন জেলার একটি; বাকি দুটি খাগড়াছড়ি ও বান্দরবান। জেলার বড় একটা অংশ জুড়ে বন আর **কাপ্তাই হ্রদ**। কাপ্তাই জলবিদ্যুৎ প্রকল্পের জন্য তৈরি এই হ্রদই দেশের বৃহত্তম কৃত্রিম হ্রদ।
 
-   **Why the other options are wrong:**
+   পাহাড়, বন আর হ্রদের কারণে এখানে মানুষ কম থাকে; ২০২২ সালের জনশুমারিতে জনসংখ্যা প্রায় ৬.৫ লক্ষ, যা জেলাগুলোর মধ্যে সবচেয়ে কমগুলোর একটি। রাঙ্গামাটিই একমাত্র জেলা, যার সীমান্ত **দুটি দেশের** সঙ্গে: ভারত ও মিয়ানমার।
 
-   - (a) Bandarban (about 4,479 km²) is the second-largest district, not the largest.
-   - (c) Chattogram is a large and populous district, but smaller in area than Rangamati.
-   - (d) Khulna is a large district in the south-west, but also smaller than Rangamati.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (a) বান্দরবান (প্রায় ৪,৪৭৯ বর্গকিমি) — আয়তনে দ্বিতীয় বৃহত্তম জেলা, বৃহত্তম নয়।
+   - (c) চট্টগ্রাম — বড় ও জনবহুল জেলা, কিন্তু আয়তনে রাঙ্গামাটির চেয়ে ছোট।
+   - (d) খুলনা — দক্ষিণ-পশ্চিমের বড় জেলা, তবে এটিও রাঙ্গামাটির চেয়ে ছোট।
 
-   | Fact | Answer |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | বিষয় | উত্তর |
    |---|---|
-   | Largest district by area | Rangamati |
-   | Smallest district by area | Narayanganj |
-   | Largest division by area | Chattogram |
-   | Largest upazila by area | Shyamnagar (Satkhira) |
-   | Largest man-made lake | Kaptai Lake (Rangamati) |
-   | District bordering two countries | Rangamati (India, Myanmar) |
+   | আয়তনে বৃহত্তম জেলা | রাঙ্গামাটি |
+   | আয়তনে ক্ষুদ্রতম জেলা | নারায়ণগঞ্জ |
+   | আয়তনে বৃহত্তম বিভাগ | চট্টগ্রাম |
+   | আয়তনে বৃহত্তম উপজেলা | শ্যামনগর (সাতক্ষীরা) |
+   | বৃহত্তম কৃত্রিম হ্রদ | কাপ্তাই হ্রদ (রাঙ্গামাটি) |
+   | দুই দেশের সঙ্গে সীমান্তযুক্ত জেলা | রাঙ্গামাটি (ভারত, মিয়ানমার) |
 
    </blockquote>
    </details>
@@ -667,24 +697,26 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Compressed Natural Gas.** CNG means **Compressed Natural Gas**: natural gas squeezed under very high pressure so that it fits into a small tank.
+   **সঠিক উত্তর: (a) Compressed Natural Gas।** CNG মানে **Compressed Natural Gas** বা সংকুচিত প্রাকৃতিক গ্যাস: প্রাকৃতিক গ্যাসকে খুব উঁচু চাপে চেপে ছোট ট্যাংকে ভরা হয়।
 
-   *Natural gas* is a fossil fuel found under the ground. It is mainly **methane (CH₄)**; the natural gas of Bangladesh is more than 95% methane. To use it as a vehicle fuel, it is pushed into strong steel cylinders at a pressure of about **200-250 bar** (200-250 times normal air pressure). At that pressure the gas takes up less than **1% of its normal volume**. CNG burns more cleanly than petrol or diesel and gives off less smoke, so it is widely used in Bangladesh for auto-rickshaws (popularly called "CNG"), buses and cars.
+   *প্রাকৃতিক গ্যাস* মাটির নিচে পাওয়া একধরনের জীবাশ্ম জ্বালানি। এর প্রধান উপাদান **মিথেন (CH₄)**; বাংলাদেশের প্রাকৃতিক গ্যাসে মিথেন ৯৫%-এর বেশি। গাড়ির জ্বালানি হিসেবে ব্যবহারের জন্য একে প্রায় **২০০-২৫০ বার** চাপে (স্বাভাবিক বায়ুচাপের ২০০-২৫০ গুণ) মজবুত স্টিলের সিলিন্ডারে ভরা হয়। এই চাপে গ্যাসটি তার স্বাভাবিক আয়তনের **১%-এরও কম** জায়গা নেয়।
 
-   **Why the other options are wrong:**
+   পেট্রোল বা ডিজেলের চেয়ে CNG পরিষ্কারভাবে পোড়ে, ধোঁয়াও কম হয়। তাই বাংলাদেশে অটোরিকশা (যেগুলোকে লোকে "সিএনজি" বলেই ডাকে), বাস ও প্রাইভেট কারে এটি ব্যাপকভাবে ব্যবহৃত হয়।
 
-   - (b), (c), (d) "Common", "Carbonic" and "Complex" Natural Gas are not real terms. The "C" stands for *Compressed*, because the gas is stored under pressure.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (b), (c), (d) "Common", "Carbonic" বা "Complex" Natural Gas বলে আসলে কোনো পরিভাষাই নেই। গ্যাসটি চাপ দিয়ে সংকুচিত করে রাখা হয় বলেই এখানে "C" মানে *Compressed*।
 
-   | Short form | Full form | Main content |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | সংক্ষিপ্ত রূপ | পূর্ণরূপ | মূল উপাদান |
    |---|---|---|
-   | CNG | Compressed Natural Gas | Methane, stored as gas under high pressure |
-   | LNG | Liquefied Natural Gas | Methane, cooled to about -162 °C to make it liquid |
-   | LPG | Liquefied Petroleum Gas | Propane and butane (cooking gas cylinders) |
+   | CNG | Compressed Natural Gas | মিথেন; উচ্চ চাপে গ্যাস অবস্থায় রাখা হয় |
+   | LNG | Liquefied Natural Gas | মিথেন; প্রায় -১৬২ °C তাপমাত্রায় ঠান্ডা করে তরল করা হয় |
+   | LPG | Liquefied Petroleum Gas | প্রোপেন ও বিউটেন (রান্নার গ্যাস সিলিন্ডার) |
 
-   - Main component of natural gas: **methane**.
-   - Bangladesh imports LNG through floating terminals at Maheshkhali.
+   - প্রাকৃতিক গ্যাসের প্রধান উপাদান: **মিথেন**।
+   - বাংলাদেশ মহেশখালীর ভাসমান টার্মিনাল দিয়ে LNG আমদানি করে।
 
    </blockquote>
    </details>
@@ -701,26 +733,28 @@ MCQ **practice questions** for **General Knowledge** — with answers and explan
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Mercury.** Mercury is the smallest planet in the Solar System and also the planet closest to the Sun.
+   **সঠিক উত্তর: (a) বুধ।** বুধ সৌরজগতের সবচেয়ে ছোট গ্রহ, আবার সূর্যের সবচেয়ে কাছের গ্রহও।
 
-   The Solar System has **8 planets**. Mercury has a diameter of only about **4,879 km**, which is just a little larger than Earth's Moon. It is the smallest planet whether you compare diameter, volume or mass. Mercury has **no moon** and almost no atmosphere. Because it is closest to the Sun, it moves the fastest and goes around the Sun in only **88 days**. Earlier, Pluto was called the smallest planet, but in **2006** the International Astronomical Union (IAU) moved Pluto into a new group called *dwarf planets*, so Mercury took that title.
+   সৌরজগতে গ্রহ আছে **৮টি**। বুধের ব্যাস মাত্র প্রায় **৪,৮৭৯ কিমি**, যা পৃথিবীর চাঁদের চেয়ে সামান্য বড়। ব্যাস, আয়তন বা ভর, যেভাবেই তুলনা করুন, বুধই সবচেয়ে ছোট। বুধের **কোনো উপগ্রহ নেই**, বায়ুমণ্ডলও প্রায় নেই বললেই চলে। সূর্যের সবচেয়ে কাছে বলে এটি সবচেয়ে দ্রুত চলে, মাত্র **৮৮ দিনে** সূর্যকে একবার ঘুরে আসে।
 
-   **Why the other options are wrong:**
+   আগে প্লুটোকে সবচেয়ে ছোট গ্রহ বলা হতো। কিন্তু **২০০৬ সালে** আন্তর্জাতিক জ্যোতির্বিজ্ঞান ইউনিয়ন (IAU) প্লুটোকে *বামন গ্রহ (dwarf planet)* নামে নতুন শ্রেণিতে সরিয়ে দেয়। তখন থেকে ক্ষুদ্রতম গ্রহের খেতাব বুধের।
 
-   - (b) Venus is almost the same size as Earth. It is the **hottest** planet and the brightest one seen from Earth.
-   - (c) Mars is about half the size of Earth; it is bigger than Mercury. It is called the **Red Planet**.
-   - (d) Neptune is a giant planet, about four times wider than Earth. It is the **farthest** planet from the Sun.
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   **Remember for the exam:**
+   - (b) শুক্র — আকারে প্রায় পৃথিবীর সমান। এটি সবচেয়ে **উষ্ণ** গ্রহ, আর পৃথিবী থেকে দেখা সবচেয়ে উজ্জ্বল গ্রহ।
+   - (c) মঙ্গল — আকারে পৃথিবীর প্রায় অর্ধেক, বুধের চেয়ে বড়। একে বলা হয় **লাল গ্রহ**।
+   - (d) নেপচুন — একটি দৈত্যাকার গ্রহ, পৃথিবীর চেয়ে প্রায় চার গুণ চওড়া। এটি সূর্য থেকে **সবচেয়ে দূরের** গ্রহ।
 
-   | Planet | Known for |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | গ্রহ | যে কারণে পরিচিত |
    |---|---|
-   | Mercury | Smallest; closest to the Sun; shortest year (88 days) |
-   | Venus | Hottest; brightest; spins in the opposite direction |
-   | Mars | Red Planet |
-   | Jupiter | Largest planet |
-   | Saturn | Famous rings; lowest density |
-   | Neptune | Farthest planet from the Sun |
+   | বুধ | ক্ষুদ্রতম; সূর্যের সবচেয়ে কাছে; বছর সবচেয়ে ছোট (৮৮ দিন) |
+   | শুক্র | সবচেয়ে উষ্ণ; সবচেয়ে উজ্জ্বল; উল্টো দিকে ঘোরে |
+   | মঙ্গল | লাল গ্রহ |
+   | বৃহস্পতি | বৃহত্তম গ্রহ |
+   | শনি | বিখ্যাত বলয়; ঘনত্ব সবচেয়ে কম |
+   | নেপচুন | সূর্য থেকে সবচেয়ে দূরের গ্রহ |
 
    </blockquote>
    </details>

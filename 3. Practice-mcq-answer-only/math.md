@@ -36,27 +36,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Approximate solution.** Numerical analysis builds step-by-step methods (algorithms) that give a close, usable *approximate* answer when an exact formula answer is too hard or does not exist.
+   **সঠিক উত্তর: (b) Approximate solution।** যে সমস্যার হুবহু সূত্র দিয়ে উত্তর বের করা খুব কঠিন বা একেবারেই সম্ভব নয়, সেখানে Numerical analysis ধাপে ধাপে চলা পদ্ধতি (algorithm) দিয়ে কাজ চালানোর মতো একটি কাছাকাছি, অর্থাৎ আনুমানিক উত্তর (approximate solution) বের করে।
 
-   **Why it is right.** Many real problems cannot be solved exactly with algebra. For example, there is no general formula for the roots of a polynomial of degree 5 or more, and integrals like $\int e^{-x^2}dx$ have no simple closed form. Numerical analysis is the study of algorithms for such problems of continuous mathematics. A computer runs these algorithms and gives a number that is "close enough", together with an idea of how big the error is.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong.**
-   - (a) Exact solution — that is the goal of analytical (symbolic) methods, not numerical ones.
-   - (c) Avoid math — numerical methods are full of math (Taylor series, error analysis).
-   - (d) None — wrong, because (b) is correct.
+   বাস্তবের অনেক সমস্যা বীজগণিত দিয়ে হুবহু সমাধান করা যায় না। যেমন, 5 বা তার বেশি ঘাতের বহুপদীর মূল বের করার কোনো সাধারণ সূত্র নেই। আবার $\int e^{-x^2}dx$ এর মতো integral এর কোনো সহজ বন্ধ রূপ (closed form) নেই। Continuous mathematics এর এমন সমস্যার জন্য algorithm তৈরি ও বিশ্লেষণ করাই Numerical analysis এর কাজ। Computer এই algorithm চালিয়ে "যথেষ্ট কাছাকাছি" একটি সংখ্যা দেয়, সাথে ভুল (error) কতটা বড় হতে পারে তারও একটা ধারণা দেয়।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Exact solution — হুবহু উত্তর বের করা analytical (symbolic) পদ্ধতির লক্ষ্য, numerical পদ্ধতির নয়।
+   - (c) Avoid math — উল্টো, numerical পদ্ধতি পুরোটাই গণিতের উপর দাঁড়িয়ে (Taylor series, error analysis ইত্যাদি)।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   | Term | Meaning |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | পরিভাষা | অর্থ |
    |---|---|
-   | Analytical method | Gives an exact formula answer |
-   | Numerical method | Gives an approximate number by repeated arithmetic |
-   | Round-off error | Error from storing numbers with limited digits |
-   | Truncation error | Error from cutting an infinite process short (e.g. stopping a series) |
+   | Analytical পদ্ধতি | সূত্র দিয়ে হুবহু উত্তর দেয় |
+   | Numerical পদ্ধতি | বারবার হিসাব করে আনুমানিক একটি সংখ্যা দেয় |
+   | Round-off error | সীমিত অঙ্কে সংখ্যা জমা রাখার কারণে ভুল |
+   | Truncation error | অসীম প্রক্রিয়া মাঝপথে থামিয়ে দেওয়ার ভুল (যেমন series এর বাকি পদ বাদ দেওয়া) |
    | Absolute error | $\lvert$ true value − approximate value $\rvert$ |
    | Relative error | absolute error ÷ $\lvert$ true value $\rvert$ |
 
-   - Main topics: root finding (bisection, Newton-Raphson, secant), interpolation (Lagrange, Newton), numerical integration (trapezoidal, Simpson), linear systems (Gauss elimination), ODEs (Euler, Runge-Kutta).
+   - প্রধান বিষয়গুলো: মূল নির্ণয় (Bisection, Newton-Raphson, Secant), interpolation (Lagrange, Newton), numerical integration (Trapezoidal, Simpson), রৈখিক সমীকরণ জোট (Gauss elimination), ODE (Euler, Runge-Kutta)।
 
    </blockquote>
    </details>
@@ -73,22 +75,24 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Approximations in number storage.** Round-off error happens because a computer keeps only a limited number of digits for each real number, so the stored value is slightly different from the true value.
+   **সঠিক উত্তর: (a) Approximations in number storage।** Computer প্রতিটি বাস্তব সংখ্যার জন্য মাত্র নির্দিষ্ট কয়েকটি অঙ্ক রাখতে পারে। তাই যে মান জমা থাকে তা আসল মানের থেকে সামান্য আলাদা হয়, এই পার্থক্যই round-off error।
 
-   **Why it is right.** Memory is finite, so a computer cannot store every real number exactly. Numbers like $1/3$, $\pi$ or even $0.1$ (in binary) have infinitely many digits. The machine keeps only a fixed number of them (about 16 decimal digits in a 64-bit `double`) and rounds or chops the rest. A small check in Python shows it: `0.1 + 0.2` gives `0.30000000000000004`, not `0.3`. Each tiny rounding is small, but after millions of operations these errors can add up.
+   **কেন এটিই সঠিক:**
 
-   **Why the other options are wrong.**
-   - (b) Formula — an error made by approximating a formula (for example, stopping a Taylor series early) is *truncation* error, not round-off.
-   - (c) Algorithm — an algorithm can make round-off errors grow (instability), but it is not their root cause.
-   - (d) None — wrong, because (a) is correct.
+   Memory সীমিত, তাই computer সব বাস্তব সংখ্যা হুবহু রাখতে পারে না। $1/3$, $\pi$, এমনকি binary তে $0.1$ এর অঙ্কও অসীম পর্যন্ত চলে। Machine এর মধ্যে নির্দিষ্ট সংখ্যক অঙ্ক রাখে (64-bit `double` এ মোটামুটি 16টি দশমিক অঙ্ক), বাকিটা round করে বা কেটে ফেলে। Python এ ছোট একটা পরীক্ষাতেই এটা বোঝা যায়: `0.1 + 0.2` লিখলে উত্তর আসে `0.30000000000000004`, ঠিক `0.3` নয়। প্রতিবারের ভুল খুব ছোট, কিন্তু লাখ লাখ হিসাবের পর এগুলো জমে বড় হয়ে যেতে পারে।
 
-   **Remember for the exam**
-   - **Round-off error** → limited precision of stored numbers (machine side).
-   - **Truncation error** → approximating an infinite process with a finite one (method side).
-   - **Chopping** drops extra digits; **rounding** rounds to the nearest digit.
-   - Making step size $h$ smaller lowers truncation error but can raise round-off error, so there is a best $h$.
-   - Subtracting two nearly equal numbers loses many correct digits (*loss of significance*).
-   - Pivoting in Gaussian elimination is used to keep round-off error small.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Formula — কোনো সূত্রকে ছোট করে আনুমানিক করলে (যেমন Taylor series আগেভাগে থামালে) যে ভুল হয় তা *truncation* error, round-off নয়।
+   - (c) Algorithm — খারাপ algorithm round-off error কে বাড়িয়ে দিতে পারে (instability), কিন্তু এই ভুলের মূল উৎস algorithm নয়।
+   - (d) None — ভুল, কারণ (a) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - **Round-off error** → জমা রাখা সংখ্যার সীমিত precision (machine এর দিক থেকে আসা ভুল)।
+   - **Truncation error** → অসীম প্রক্রিয়াকে সসীম ধাপে শেষ করা (পদ্ধতির দিক থেকে আসা ভুল)।
+   - **Chopping** মানে বাড়তি অঙ্ক সোজা কেটে ফেলা; **rounding** মানে নিকটতম অঙ্কে round করা।
+   - Step size $h$ ছোট করলে truncation error কমে, কিন্তু round-off error বাড়তে পারে; তাই একটা সেরা $h$ থাকে।
+   - প্রায় সমান দুটি সংখ্যা বিয়োগ করলে অনেকগুলো সঠিক অঙ্ক হারিয়ে যায় (*loss of significance*)।
+   - Gaussian elimination এ round-off error কম রাখতে pivoting করা হয়।
 
    </blockquote>
    </details>
@@ -105,30 +109,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Solve linear equations.** Gaussian elimination solves a system of linear equations $Ax = b$ by turning the coefficient matrix into an upper triangular form and then solving it by back substitution.
+   **সঠিক উত্তর: (a) Solve linear equations।** Gaussian elimination রৈখিক সমীকরণ জোট $Ax = b$ সমাধান করে। প্রথমে coefficient matrix কে upper triangular রূপে আনা হয়, তারপর back substitution দিয়ে অজানা মানগুলো বের করা হয়।
 
-   **Why it is right.** The method has two phases:
-   - *Forward elimination*: use row operations (swap two rows, multiply a row by a non-zero number, add a multiple of one row to another) to make every entry below the main diagonal zero. The result is an *upper triangular* (row echelon) matrix.
-   - *Back substitution*: the last equation now has only one unknown. Solve it, put the value into the equation above, and keep going upward.
+   **কেন এটিই সঠিক:**
 
-   Example: $x + y = 3,\; 2x + 3y = 8$. Subtract 2 × row 1 from row 2 to get $y = 2$, then $x = 3 - 2 = 1$.
+   পদ্ধতিটি দুই ধাপে চলে:
+   - *Forward elimination*: row operation (দুটি row অদলবদল, কোনো row কে অশূন্য সংখ্যা দিয়ে গুণ, এক row এর গুণিতক অন্য row তে যোগ) দিয়ে প্রধান কর্ণের (main diagonal) নিচের সব ঘর শূন্য করা হয়। ফলে matrix টি *upper triangular* (row echelon) রূপ পায়।
+   - *Back substitution*: এখন শেষ সমীকরণে মাত্র একটি অজানা থাকে। সেটি বের করে উপরের সমীকরণে বসানো হয়, এভাবে নিচ থেকে উপরে উঠতে থাকা হয়।
 
-   **Why the other options are wrong.**
-   - (b) Differentiate functions — done with finite difference formulas.
-   - (c) Integrate functions — done with the trapezoidal or Simpson's rules.
-   - (d) Interpolation — done with Lagrange or Newton interpolation formulas.
+   উদাহরণ: $x + y = 3,\; 2x + 3y = 8$। Row 2 থেকে 2 × row 1 বিয়োগ করলে $y = 2$ পাওয়া যায়, তারপর $x = 3 - 2 = 1$।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Differentiate functions — এটি finite difference সূত্র দিয়ে করা হয়।
+   - (c) Integrate functions — এটি Trapezoidal বা Simpson's rule দিয়ে করা হয়।
+   - (d) Interpolation — এটি Lagrange বা Newton interpolation সূত্র দিয়ে করা হয়।
 
-   | Method | Final matrix form | Back substitution? |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | পদ্ধতি | শেষে matrix এর রূপ | Back substitution লাগে? |
    |---|---|---|
-   | Gaussian elimination | Upper triangular | Yes |
-   | Gauss-Jordan | Identity (reduced row echelon) | No |
-   | LU decomposition | $A = LU$ | Forward + back substitution |
-   | Jacobi / Gauss-Seidel | Iterative, no elimination | — |
+   | Gaussian elimination | Upper triangular | হ্যাঁ |
+   | Gauss-Jordan | Identity (reduced row echelon) | না |
+   | LU decomposition | $A = LU$ | Forward + back substitution দুটোই |
+   | Jacobi / Gauss-Seidel | Iterative, elimination নেই | — |
 
-   - Cost of Gaussian elimination: $O(n^3)$; back substitution alone: $O(n^2)$.
-   - Pivoting (choosing a large pivot) avoids division by zero and reduces round-off error.
+   - Gaussian elimination এর খরচ: $O(n^3)$; শুধু back substitution এর খরচ: $O(n^2)$।
+   - Pivoting (বড় pivot বেছে নেওয়া) শূন্য দিয়ে ভাগ এড়ায় এবং round-off error কমায়।
 
    </blockquote>
    </details>
@@ -145,25 +151,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Avoid division by zero.** Pivoting swaps rows so that the pivot (the diagonal element you divide by) is not zero and, ideally, is the largest available number in that column.
+   **সঠিক উত্তর: (b) Avoid division by zero।** Pivoting এ row অদলবদল করে এমনভাবে সাজানো হয় যাতে pivot (কর্ণের যে উপাদান দিয়ে ভাগ করা হয়) শূন্য না হয়, এবং সম্ভব হলে ওই column এর সবচেয়ে বড় সংখ্যাটি হয়।
 
-   **Why it is right.** In Gaussian elimination each step divides by the current diagonal element, called the *pivot*. If the pivot is zero, the method simply breaks. If the pivot is very small, dividing by it creates huge multipliers, and round-off errors grow badly. Pivoting fixes both problems:
-   - **Partial pivoting**: in the current column, find the row with the largest absolute value and swap it into the pivot position.
-   - **Complete (full) pivoting**: search the whole remaining sub-matrix for the largest value and swap both rows and columns.
+   **কেন এটিই সঠিক:**
 
-   Choosing the largest pivot improves *numerical stability* (errors stay small). Partial pivoting adds only about $O(n^2)$ comparisons to an $O(n^3)$ method.
+   Gaussian elimination এর প্রতিটি ধাপে বর্তমান কর্ণের উপাদান দিয়ে ভাগ করতে হয়, একে বলে *pivot*। Pivot শূন্য হলে পদ্ধতিটি সেখানেই আটকে যায়। Pivot খুব ছোট হলে তা দিয়ে ভাগ করে বিশাল multiplier তৈরি হয়, আর round-off error অনেক বেড়ে যায়। Pivoting দুটো সমস্যারই সমাধান করে:
+   - **Partial pivoting**: বর্তমান column এ যে row তে পরম মান (absolute value) সবচেয়ে বড়, সেই row কে pivot এর জায়গায় এনে অদলবদল করা হয়।
+   - **Complete (full) pivoting**: বাকি পুরো sub-matrix এ সবচেয়ে বড় মান খোঁজা হয়, এবং row ও column দুটোই অদলবদল করা হয়।
 
-   **Why the other options are wrong.**
-   - (a) Reduce speed — pivoting is not used to slow anything down; it is used for safety and accuracy.
-   - (c) Simplify integration — pivoting belongs to solving linear systems, not integration.
-   - (d) None — wrong, because (b) is correct.
+   সবচেয়ে বড় pivot বেছে নিলে *numerical stability* বাড়ে, অর্থাৎ ভুল ছোট থাকে। Partial pivoting একটি $O(n^3)$ পদ্ধতির সাথে মাত্র মোটামুটি $O(n^2)$ তুলনা যোগ করে, তাই খরচ প্রায় বাড়ে না।
 
-   **Remember for the exam**
-   - Pivot = element on the main diagonal used to eliminate the entries below it.
-   - Partial pivoting → row swaps only; most common in practice.
-   - Complete pivoting → row and column swaps; more stable, slower.
-   - Gaussian elimination is stable even without pivoting for *diagonally dominant* or *symmetric positive-definite* matrices.
-   - Main benefit: avoids zero/small pivots → less round-off error.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Reduce speed — কিছু ধীর করার জন্য pivoting করা হয় না; এটি করা হয় নিরাপত্তা আর নির্ভুলতার জন্য।
+   - (c) Simplify integration — pivoting রৈখিক সমীকরণ সমাধানের বিষয়, integration এর নয়।
+   - (d) None — ভুল, কারণ (b) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Pivot = প্রধান কর্ণের যে উপাদান দিয়ে তার নিচের ঘরগুলো শূন্য করা হয়।
+   - Partial pivoting → শুধু row অদলবদল; বাস্তবে এটাই সবচেয়ে বেশি ব্যবহৃত।
+   - Complete pivoting → row ও column দুটোই অদলবদল; বেশি stable, কিন্তু ধীর।
+   - *Diagonally dominant* বা *symmetric positive-definite* matrix এর ক্ষেত্রে pivoting ছাড়াই Gaussian elimination stable থাকে।
+   - মূল লাভ: শূন্য বা খুব ছোট pivot এড়ানো → round-off error কম।
 
    </blockquote>
    </details>
@@ -180,28 +188,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Identity matrix.** Gauss-Jordan elimination keeps doing row operations until the coefficient matrix becomes the identity matrix $I$, so the last column directly shows the solution.
+   **সঠিক উত্তর: (c) Identity matrix।** Gauss-Jordan elimination এ row operation ততক্ষণ চলতে থাকে যতক্ষণ না coefficient matrix টি identity matrix $I$ হয়ে যায়। তখন শেষ column এই সরাসরি সমাধান পাওয়া যায়।
 
-   **Why it is right.** Gauss-Jordan is an extended version of Gaussian elimination. It makes zeros both *below and above* each pivot, and it scales every pivot to 1. The final form is called *reduced row echelon form*; for a square system with a unique solution, this is exactly the identity matrix:
+   **কেন এটিই সঠিক:**
+
+   Gauss-Jordan হলো Gaussian elimination এর বর্ধিত রূপ। এখানে প্রতিটি pivot এর *নিচে এবং উপরে* দুই দিকেই শূন্য করা হয়, আর প্রতিটি pivot কে 1 বানানো হয়। শেষ রূপটিকে বলে *reduced row echelon form*; একটি মাত্র সমাধান আছে এমন বর্গাকার জোটের জন্য এটি ঠিক identity matrix:
 
    $$[A \mid b] \;\rightarrow\; [I \mid x]$$
 
-   Because each row now reads "$x_i = $ value", no back substitution is needed. The same idea finds a matrix inverse: row-reduce $[A \mid I]$ to get $[I \mid A^{-1}]$.
+   এখন প্রতিটি row পড়লেই "$x_i = $ মান" পাওয়া যায়, তাই back substitution লাগে না। একই কৌশলে matrix এর inverse বের করা যায়: $[A \mid I]$ কে row-reduce করলে $[I \mid A^{-1}]$ পাওয়া যায়।
 
-   **Why the other options are wrong.**
-   - (a) Upper triangular — that is where plain Gaussian elimination stops.
-   - (b) Row echelon form — again the end point of Gaussian elimination; Gauss-Jordan goes further to *reduced* row echelon form.
-   - (d) Diagonal only — a diagonal matrix may have non-1 values on the diagonal; Gauss-Jordan also divides each row so the diagonal entries become 1.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Upper triangular — সাধারণ Gaussian elimination এখানে এসেই থামে।
+   - (b) Row echelon form — এটিও Gaussian elimination এর শেষ ধাপ; Gauss-Jordan আরও এগিয়ে *reduced* row echelon form পর্যন্ত যায়।
+   - (d) Diagonal only — diagonal matrix এর কর্ণে 1 ছাড়া অন্য মানও থাকতে পারে; Gauss-Jordan প্রতিটি row ভাগ করে কর্ণের সব মান 1 বানিয়ে দেয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
    | | Gaussian elimination | Gauss-Jordan |
    |---|---|---|
-   | Zeros made | Below pivots only | Below and above pivots |
-   | Final form | Upper triangular (row echelon) | Identity (reduced row echelon) |
-   | Back substitution | Needed | Not needed |
-   | Work (approx.) | $n^3/3$ multiplications | $n^3/2$ multiplications |
-   | Typical use | Solving $Ax=b$ | Finding $A^{-1}$ |
+   | কোথায় শূন্য করা হয় | শুধু pivot এর নিচে | Pivot এর নিচে ও উপরে |
+   | শেষ রূপ | Upper triangular (row echelon) | Identity (reduced row echelon) |
+   | Back substitution | লাগে | লাগে না |
+   | কাজের পরিমাণ (প্রায়) | $n^3/3$ টি গুণ | $n^3/2$ টি গুণ |
+   | সাধারণ ব্যবহার | $Ax=b$ সমাধান | $A^{-1}$ নির্ণয় |
 
    </blockquote>
    </details>
@@ -218,29 +228,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) O(n³).** For $n$ equations, Gaussian elimination needs roughly $\frac{2}{3}n^3$ arithmetic operations, so its time grows with the cube of $n$.
+   **সঠিক উত্তর: (b) O(n³)।** $n$ টি সমীকরণের জন্য Gaussian elimination এ মোটামুটি $\frac{2}{3}n^3$ টি গাণিতিক operation লাগে, তাই সময় বাড়ে $n$ এর ঘন (cube) অনুপাতে।
 
-   **Why it is right.** Count the work:
-   - To clear column $k$, every row below the pivot (about $n-k$ rows) is updated, and each update touches about $n-k$ entries. That is about $(n-k)^2$ operations for column $k$.
-   - Adding this for all columns gives $\sum_{k}(n-k)^2 \approx n^3/3$ multiplications (and about the same number of additions), i.e. about $\frac{2}{3}n^3$ operations in total.
-   - Back substitution costs only about $n^2/2$, which is much smaller.
+   **কেন এটিই সঠিক:**
 
-   A quick count with Python (multiplications/divisions only) gives 343,300 for $n=100$ and 334,333,000 for $n=1000$ — the ratio to $n^3$ settles near $1/3$. So doubling $n$ makes the work about 8 times bigger.
+   কাজটা গুনে দেখা যাক:
+   - Column $k$ পরিষ্কার করতে pivot এর নিচের প্রায় $n-k$ টি row আপডেট করতে হয়, আর প্রতিটি row তে প্রায় $n-k$ টি ঘর বদলায়। তাই column $k$ এর জন্য প্রায় $(n-k)^2$ টি operation।
+   - সব column এর জন্য যোগ করলে $\sum_{k}(n-k)^2 \approx n^3/3$ টি গুণ (এবং প্রায় সমান সংখ্যক যোগ), অর্থাৎ মোট প্রায় $\frac{2}{3}n^3$ টি operation।
+   - Back substitution এ লাগে মাত্র প্রায় $n^2/2$, যা এর তুলনায় অনেক কম।
 
-   **Why the other options are wrong.**
-   - (a) O(n²) — that is the cost of back substitution alone, or of solving a system that is already triangular.
-   - (c) O(2ⁿ) — exponential time, like trying all combinations; elimination is much cheaper.
-   - (d) O(n) — far too small; even reading the $n^2$ matrix entries takes $O(n^2)$.
+   Python দিয়ে শুধু গুণ/ভাগ গুনলে $n=100$ এর জন্য 343,300 টি এবং $n=1000$ এর জন্য 334,333,000 টি পাওয়া যায়; $n^3$ এর সাথে অনুপাতটি $1/3$ এর কাছে স্থির হয়। তাই $n$ দ্বিগুণ করলে কাজ প্রায় 8 গুণ বাড়ে।
 
-   **Remember for the exam**
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) O(n²) — এটি শুধু back substitution এর খরচ, বা আগে থেকেই triangular এমন জোট সমাধানের খরচ।
+   - (c) O(2ⁿ) — এটি exponential সময়, যেমন সব সম্ভাব্য combination চেষ্টা করা; elimination এর চেয়ে অনেক সস্তা।
+   - (d) O(n) — অনেক কম; matrix এর $n^2$ টি ঘর শুধু পড়তেই $O(n^2)$ সময় লাগে।
 
-   | Task | Cost |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | কাজ | খরচ |
    |---|---|
-   | Gaussian elimination (full) | $O(n^3)$, about $2n^3/3$ flops |
+   | Gaussian elimination (পুরো) | $O(n^3)$, প্রায় $2n^3/3$ flops |
    | Back / forward substitution | $O(n^2)$ |
-   | Gauss-Jordan | $O(n^3)$, about 50% more work than Gaussian |
-   | LU factorization | $O(n^3)$ once, then $O(n^2)$ per new right side |
-   | Cramer's rule (with cofactor determinants) | Grows like $n!$ — impractical |
+   | Gauss-Jordan | $O(n^3)$, Gaussian এর চেয়ে প্রায় 50% বেশি কাজ |
+   | LU factorization | একবার $O(n^3)$, তারপর প্রতিটি নতুন ডান পাশের জন্য $O(n^2)$ |
+   | Cramer's rule (cofactor দিয়ে determinant) | $n!$ এর মতো বাড়ে — বাস্তবে অচল |
 
    </blockquote>
    </details>
@@ -257,25 +269,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Slower but more stable.** The reliable part is "slower": Gauss-Jordan needs about 50% more arithmetic than Gaussian elimination with back substitution. The "more stable" part is the book's claim; standard references treat both methods as about equally stable, but (b) is still the only acceptable option here.
+   **সঠিক উত্তর: (b) Slower but more stable।** নিশ্চিতভাবে সত্য অংশটি হলো "slower": back substitution সহ Gaussian elimination এর চেয়ে Gauss-Jordan এ প্রায় 50% বেশি হিসাব লাগে। "More stable" অংশটি বইয়ের দাবি; standard reference গুলো দুটো পদ্ধতিকে মোটামুটি সমান stable ধরে। তবুও এখানে গ্রহণযোগ্য অপশন কেবল (b)।
 
-   **Why it is right.** Gauss-Jordan clears entries both below *and above* each pivot. This extra work removes the need for back substitution, but it costs more:
-   - Gaussian elimination + back substitution: about $n^3/3$ multiplications.
-   - Gauss-Jordan: about $n^3/2$ multiplications.
+   **কেন এটিই সঠিক:**
 
-   A direct operation count in Python gives, for $n = 1000$, about $3.34 \times 10^8$ (Gaussian) versus $5.01 \times 10^8$ (Gauss-Jordan) multiplications/divisions — roughly 1.5 times as much. So Gauss-Jordan is *slower*. Its advantage is convenience: the answer appears directly, and it is the natural way to compute a matrix inverse.
+   Gauss-Jordan প্রতিটি pivot এর নিচে *এবং উপরে* দুই দিকেই শূন্য করে। এই বাড়তি কাজের জন্য back substitution লাগে না, কিন্তু খরচ বেশি পড়ে:
+   - Gaussian elimination + back substitution: প্রায় $n^3/3$ টি গুণ।
+   - Gauss-Jordan: প্রায় $n^3/2$ টি গুণ।
 
-   **Why the other options are wrong.**
-   - (a) Faster than Gaussian — false; it does more work.
-   - (c) Same speed — false; both are $O(n^3)$, but Gauss-Jordan has a bigger constant (1/2 vs 1/3).
-   - (d) Never used — false; it is widely used to find $A^{-1}$ and to get reduced row echelon form.
+   Python দিয়ে সরাসরি গুনে দেখা যায়, $n = 1000$ এর জন্য গুণ/ভাগ লাগে প্রায় $3.34 \times 10^8$ টি (Gaussian) বনাম $5.01 \times 10^8$ টি (Gauss-Jordan) — প্রায় 1.5 গুণ। অর্থাৎ Gauss-Jordan *ধীর*। এর সুবিধা হলো সুবিধাজনক হওয়া: উত্তর সরাসরি চোখের সামনে চলে আসে, আর matrix এর inverse বের করার স্বাভাবিক উপায় এটিই।
 
-   **Remember for the exam**
-   - Both methods: $O(n^3)$ time.
-   - Gaussian → upper triangular + back substitution; Gauss-Jordan → identity matrix, no back substitution.
-   - For solving $Ax = b$ in practice, Gaussian elimination (or LU) with partial pivoting is preferred because it is cheaper.
-   - For finding the inverse, row-reduce $[A \mid I] \rightarrow [I \mid A^{-1}]$ with Gauss-Jordan.
-   - Stability in both comes from **pivoting**, not from the choice between the two methods.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Faster than Gaussian — মিথ্যা; এতে বেশি কাজ করতে হয়।
+   - (c) Same speed — মিথ্যা; দুটোই $O(n^3)$, কিন্তু Gauss-Jordan এর ধ্রুবক বড় (1/2 বনাম 1/3)।
+   - (d) Never used — মিথ্যা; $A^{-1}$ বের করতে আর reduced row echelon form পেতে এটি ব্যাপকভাবে ব্যবহৃত হয়।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - দুটো পদ্ধতিরই সময়: $O(n^3)$।
+   - Gaussian → upper triangular + back substitution; Gauss-Jordan → identity matrix, back substitution লাগে না।
+   - বাস্তবে $Ax = b$ সমাধানে partial pivoting সহ Gaussian elimination (বা LU) বেশি পছন্দ করা হয়, কারণ এটি সস্তা।
+   - Inverse বের করতে Gauss-Jordan দিয়ে $[A \mid I] \rightarrow [I \mid A^{-1}]$ করা হয়।
+   - দুটো পদ্ধতিতেই stability আসে **pivoting** থেকে, কোন পদ্ধতি বেছে নেওয়া হলো তা থেকে নয়।
 
    </blockquote>
    </details>
@@ -292,30 +306,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Polynomial basis functions.** Lagrange interpolation writes the answer as a sum of special polynomials $L_i(x)$, called *Lagrange basis polynomials*, each multiplied by a data value $y_i$.
+   **সঠিক উত্তর: (b) Polynomial basis functions।** Lagrange interpolation এ উত্তরটি লেখা হয় কিছু বিশেষ বহুপদী $L_i(x)$ এর যোগফল হিসেবে, যাদের বলে *Lagrange basis polynomial*; প্রতিটিকে একটি data মান $y_i$ দিয়ে গুণ করা হয়।
 
-   **Why it is right.** *Interpolation* means finding a curve that passes exactly through given data points, so that you can estimate values between them. For points $(x_0,y_0), \dots, (x_n,y_n)$, Lagrange's formula is
+   **কেন এটিই সঠিক:**
+
+   *Interpolation* মানে দেওয়া data point গুলোর ঠিক উপর দিয়ে যায় এমন একটি বক্ররেখা খুঁজে বের করা, যাতে মাঝের মানগুলো অনুমান করা যায়। $(x_0,y_0), \dots, (x_n,y_n)$ বিন্দুগুলোর জন্য Lagrange এর সূত্র:
 
    $$P(x) = \sum_{i=0}^{n} y_i \, L_i(x), \qquad L_i(x) = \prod_{j \ne i} \frac{x - x_j}{x_i - x_j}$$
 
-   Each basis polynomial $L_i(x)$ equals 1 at its own point $x_i$ and 0 at every other data point. So when you plug in $x = x_i$, only the term $y_i$ survives, and the curve passes through every point. No difference table is needed, and the points do **not** have to be equally spaced.
+   প্রতিটি basis polynomial $L_i(x)$ নিজের বিন্দু $x_i$ তে 1, আর অন্য সব data point এ 0। তাই $x = x_i$ বসালে শুধু $y_i$ পদটি টিকে থাকে, ফলে বক্ররেখাটি প্রতিটি বিন্দুর উপর দিয়ে যায়। এখানে কোনো difference table লাগে না, আর বিন্দুগুলো সমান দূরত্বে থাকারও দরকার **নেই**।
 
-   **Why the other options are wrong.**
-   - (a) Difference tables — those are used by Newton's forward, backward and divided difference formulas.
-   - (c) Integration formulas — those are the trapezoidal and Simpson's rules.
-   - (d) Differential equations — solved with Euler or Runge-Kutta methods, not by interpolation.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Difference tables — এগুলো ব্যবহার করে Newton এর forward, backward ও divided difference সূত্র।
+   - (c) Integration formulas — এগুলো হলো Trapezoidal ও Simpson's rule।
+   - (d) Differential equations — এগুলো Euler বা Runge-Kutta পদ্ধতিতে সমাধান হয়, interpolation দিয়ে নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Spacing of x | Uses |
+   | পদ্ধতি | x এর ব্যবধান | কী ব্যবহার করে |
    |---|---|---|
-   | Lagrange | Equal or unequal | Basis polynomials $L_i(x)$ |
-   | Newton divided difference | Equal or unequal | Divided difference table |
-   | Newton forward | Equal only | Forward differences, near start of table |
-   | Newton backward | Equal only | Backward differences, near end of table |
+   | Lagrange | সমান বা অসমান | Basis polynomial $L_i(x)$ |
+   | Newton divided difference | সমান বা অসমান | Divided difference table |
+   | Newton forward | শুধু সমান | Forward difference, table এর শুরুর কাছে |
+   | Newton backward | শুধু সমান | Backward difference, table এর শেষের কাছে |
 
-   - $n+1$ points → polynomial of degree at most $n$ (the interpolating polynomial is unique).
-   - Drawback of Lagrange: adding one new point means recomputing every term.
+   - $n+1$ টি বিন্দু → সর্বোচ্চ $n$ ঘাতের বহুপদী (interpolating polynomial অনন্য বা unique)।
+   - Lagrange এর অসুবিধা: একটি নতুন বিন্দু যোগ করলে প্রতিটি পদ নতুন করে হিসাব করতে হয়।
 
    </blockquote>
    </details>
@@ -332,26 +348,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) n−1.** Through $n$ data points (with different $x$ values) there is exactly one polynomial of degree at most $n-1$ that passes through all of them.
+   **সঠিক উত্তর: (b) n−1।** আলাদা আলাদা $x$ মানের $n$ টি data point এর উপর দিয়ে সর্বোচ্চ $n-1$ ঘাতের ঠিক একটিই বহুপদী যায়।
 
-   **Why it is right.** A polynomial of degree $n-1$, like $a_0 + a_1x + \dots + a_{n-1}x^{n-1}$, has $n$ unknown coefficients. Each data point gives one equation. So $n$ points give $n$ equations for $n$ unknowns, which has exactly one solution.
+   **কেন এটিই সঠিক:**
 
-   Simple checks:
-   - 2 points → a straight line (degree 1).
-   - 3 points → a parabola (degree 2).
+   $n-1$ ঘাতের একটি বহুপদী, যেমন $a_0 + a_1x + \dots + a_{n-1}x^{n-1}$, এ অজানা coefficient আছে $n$ টি। প্রতিটি data point থেকে একটি করে সমীকরণ পাওয়া যায়। তাই $n$ টি বিন্দু দেয় $n$ টি অজানার জন্য $n$ টি সমীকরণ, যার সমাধান ঠিক একটি।
 
-   A Python check with points $(1,3), (2,5), (4,15)$ gives the Lagrange polynomial $P(x) = x^2 - x + 3$ — degree 2 for 3 points — and it returns 3, 5 and 15 at those points. The degree can come out *lower* (for example, 3 points that lie on a line give degree 1), which is why we say "at most $n-1$".
+   সহজ উদাহরণ:
+   - 2 টি বিন্দু → একটি সরলরেখা (ঘাত 1)।
+   - 3 টি বিন্দু → একটি parabola (ঘাত 2)।
 
-   **Why the other options are wrong.**
-   - (a) n — a degree-$n$ polynomial has $n+1$ coefficients, so $n$ points cannot fix it uniquely.
-   - (c) n+1 — even more free coefficients; infinitely many such curves fit.
-   - (d) Infinite — a polynomial always has a finite degree.
+   Python দিয়ে $(1,3), (2,5), (4,15)$ বিন্দুগুলো নিয়ে Lagrange polynomial বের করলে পাওয়া যায় $P(x) = x^2 - x + 3$ — 3 টি বিন্দুর জন্য ঘাত 2, এবং ওই বিন্দুগুলোতে এটি ঠিক 3, 5 ও 15 দেয়। ঘাত কখনো *কম*ও হতে পারে (যেমন একই সরলরেখায় থাকা 3 টি বিন্দু দেয় ঘাত 1), তাই বলা হয় "সর্বোচ্চ $n-1$"।
 
-   **Remember for the exam**
-   - $n$ points → degree $\le n-1$; equivalently, $n+1$ points $(x_0 \dots x_n)$ → degree $\le n$.
-   - The interpolating polynomial is **unique**: Lagrange and Newton formulas give the same polynomial, only written differently.
-   - Linear interpolation = 2 points; quadratic = 3 points; cubic = 4 points.
-   - Very high-degree interpolation on equally spaced points can wiggle badly near the ends (*Runge's phenomenon*).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) n — $n$ ঘাতের বহুপদীতে coefficient থাকে $n+1$ টি, তাই $n$ টি বিন্দু দিয়ে একে অনন্যভাবে ঠিক করা যায় না।
+   - (c) n+1 — আরও বেশি মুক্ত coefficient; এমন অসংখ্য বক্ররেখা বিন্দুগুলোর উপর দিয়ে যেতে পারে।
+   - (d) Infinite — বহুপদীর ঘাত সবসময় সসীম।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - $n$ টি বিন্দু → ঘাত $\le n-1$; একইভাবে, $n+1$ টি বিন্দু $(x_0 \dots x_n)$ → ঘাত $\le n$।
+   - Interpolating polynomial **অনন্য (unique)**: Lagrange ও Newton সূত্র একই বহুপদী দেয়, শুধু লেখার ধরন আলাদা।
+   - Linear interpolation = 2 টি বিন্দু; quadratic = 3 টি বিন্দু; cubic = 4 টি বিন্দু।
+   - সমান ব্যবধানের বিন্দুতে খুব উঁচু ঘাতের interpolation করলে প্রান্তের কাছে বক্ররেখা বেশি দোলে (*Runge's phenomenon*)।
 
    </blockquote>
    </details>
@@ -368,29 +386,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Unequally spaced points.** Newton's divided difference formula divides each difference by the actual gap in $x$, so it works even when the $x$ values are not evenly spaced.
+   **সঠিক উত্তর: (b) Unequally spaced points।** Newton এর divided difference সূত্রে প্রতিটি পার্থক্যকে $x$ এর আসল ব্যবধান দিয়ে ভাগ করা হয়, তাই $x$ মানগুলো সমান দূরত্বে না থাকলেও এটি কাজ করে।
 
-   **Why it is right.** A *divided difference* is a difference of function values divided by the difference of the matching $x$ values:
+   **কেন এটিই সঠিক:**
+
+   *Divided difference* মানে function এর মানের পার্থক্যকে সংশ্লিষ্ট $x$ মানের পার্থক্য দিয়ে ভাগ করা:
 
    $$f[x_0, x_1] = \frac{f(x_1) - f(x_0)}{x_1 - x_0}, \qquad f[x_0,x_1,x_2] = \frac{f[x_1,x_2] - f[x_0,x_1]}{x_2 - x_0}$$
 
-   Because the true gap $x_1 - x_0$ appears in the denominator, no fixed step size $h$ is needed. The interpolating polynomial is
+   হরে আসল ব্যবধান $x_1 - x_0$ বসছে, তাই কোনো নির্দিষ্ট step size $h$ লাগে না। Interpolating polynomial টি হলো:
 
    $$P(x) = f(x_0) + (x-x_0)f[x_0,x_1] + (x-x_0)(x-x_1)f[x_0,x_1,x_2] + \dots$$
 
-   It also works for equally spaced points, which are just a special case.
+   সমান ব্যবধানের বিন্দুতেও এটি কাজ করে, কারণ সেটা এর একটি বিশেষ ক্ষেত্র মাত্র।
 
-   **Why the other options are wrong.**
-   - (a) Equally spaced points — this is the *requirement* of Newton's forward and backward formulas; divided differences are not limited to it.
-   - (c) Only 2 points — any number of points can be used; each extra point adds one more term.
-   - (d) None — wrong, because (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Equally spaced points — সমান ব্যবধান হলো Newton এর forward ও backward সূত্রের *শর্ত*; divided difference এতে সীমাবদ্ধ নয়।
+   - (c) Only 2 points — যত খুশি বিন্দু নেওয়া যায়; প্রতিটি নতুন বিন্দু একটি করে নতুন পদ যোগ করে।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   **Remember for the exam**
-   - Divided differences are **symmetric**: their value does not depend on the order of the points.
-   - Adding a new data point adds just one new term — an advantage over Lagrange, which must be recomputed.
-   - For unequal spacing, use **Lagrange** or **Newton divided difference**.
-   - For equal spacing, Newton forward (start of table), Newton backward (end of table), and central formulas such as Stirling/Bessel (middle) are also available.
-   - The $n$-th divided difference of a degree-$n$ polynomial is constant.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Divided difference **symmetric**: বিন্দুগুলোর ক্রম বদলালেও মান বদলায় না।
+   - নতুন একটি data point যোগ করলে শুধু একটি নতুন পদ যোগ হয় — Lagrange এর তুলনায় এটি বড় সুবিধা, কারণ সেখানে সব নতুন করে হিসাব করতে হয়।
+   - অসমান ব্যবধানে ব্যবহার করুন **Lagrange** বা **Newton divided difference**।
+   - সমান ব্যবধানে আরও আছে Newton forward (table এর শুরু), Newton backward (table এর শেষ), এবং মাঝের জন্য Stirling/Bessel এর মতো central সূত্র।
+   - $n$ ঘাতের বহুপদীর $n$-তম divided difference একটি ধ্রুবক।
 
    </blockquote>
    </details>
@@ -407,31 +427,33 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) First values.** Newton's forward difference formula is most accurate when the value you want lies near the **beginning** of an equally spaced table.
+   **সঠিক উত্তর: (b) First values।** যে মান বের করতে চাই তা সমান ব্যবধানের table এর **শুরুর** কাছে হলে Newton এর forward difference সূত্র সবচেয়ে নির্ভুল ফল দেয়।
 
-   **Why it is right.** The formula starts from the first table value $y_0$ and adds forward differences ($\Delta y_0, \Delta^2 y_0, \dots$) taken from the top of the table:
+   **কেন এটিই সঠিক:**
+
+   সূত্রটি table এর প্রথম মান $y_0$ থেকে শুরু হয় এবং table এর উপরের দিক থেকে নেওয়া forward difference ($\Delta y_0, \Delta^2 y_0, \dots$) যোগ করে:
 
    $$y(x) = y_0 + u\,\Delta y_0 + \frac{u(u-1)}{2!}\Delta^2 y_0 + \dots, \qquad u = \frac{x - x_0}{h}$$
 
-   Here $h$ is the fixed step between $x$ values. When $x$ is close to $x_0$, $u$ is small, so the later terms shrink quickly and a few terms already give a good answer. Far from the start, $u$ is large and the series needs many terms.
+   এখানে $h$ হলো পরপর দুটি $x$ মানের নির্দিষ্ট ব্যবধান। $x$ যদি $x_0$ এর কাছে হয়, তবে $u$ ছোট, ফলে পরের পদগুলো দ্রুত ছোট হয়ে যায় এবং কয়েকটি পদেই ভালো উত্তর মেলে। শুরু থেকে দূরে গেলে $u$ বড় হয়, তখন অনেক পদ লাগে।
 
-   **Why the other options are wrong.**
-   - (a) Middle values — central difference formulas (Gauss, Stirling, Bessel) suit the middle of the table.
-   - (c) Last values — Newton's backward difference formula suits the end of the table.
-   - (d) None — wrong, because (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Middle values — table এর মাঝের জন্য উপযুক্ত central difference সূত্র (Gauss, Stirling, Bessel)।
+   - (c) Last values — table এর শেষের জন্য উপযুক্ত Newton এর backward difference সূত্র।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Formula | Best near | Spacing |
+   | সূত্র | কোথায় সবচেয়ে ভালো | ব্যবধান |
    |---|---|---|
-   | Newton forward | Start of table | Equal |
-   | Newton backward | End of table | Equal |
-   | Gauss / Stirling / Bessel (central) | Middle of table | Equal |
-   | Newton divided difference | Anywhere | Unequal allowed |
-   | Lagrange | Anywhere | Unequal allowed |
+   | Newton forward | Table এর শুরুতে | সমান |
+   | Newton backward | Table এর শেষে | সমান |
+   | Gauss / Stirling / Bessel (central) | Table এর মাঝে | সমান |
+   | Newton divided difference | যেকোনো জায়গায় | অসমান চলবে |
+   | Lagrange | যেকোনো জায়গায় | অসমান চলবে |
 
-   - Forward difference: $\Delta y_i = y_{i+1} - y_i$; backward difference: $\nabla y_i = y_i - y_{i-1}$.
-   - Backward formula uses $u = (x - x_n)/h$.
+   - Forward difference: $\Delta y_i = y_{i+1} - y_i$; backward difference: $\nabla y_i = y_i - y_{i-1}$।
+   - Backward সূত্রে $u = (x - x_n)/h$ নেওয়া হয়।
 
    </blockquote>
    </details>
@@ -448,34 +470,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) More accurate.** A central difference uses points on both sides of $x$, so the first error terms cancel; its error is $O(h^2)$, while forward and backward differences have error $O(h)$.
+   **সঠিক উত্তর: (b) More accurate।** Central difference এ $x$ এর দুই পাশের বিন্দু নেওয়া হয়, ফলে প্রথম দিকের error পদগুলো কেটে যায়। এর error $O(h^2)$, যেখানে forward ও backward difference এর error $O(h)$।
 
-   **Why it is right.** Write the Taylor series for $f(x+h)$ and $f(x-h)$. When you subtract them, the $h^2$ terms cancel:
+   **কেন এটিই সঠিক:**
+
+   $f(x+h)$ ও $f(x-h)$ এর Taylor series লিখে একটি থেকে অন্যটি বিয়োগ করলে $h^2$ এর পদগুলো কেটে যায়:
 
    $$f'(x) \approx \frac{f(x+h) - f(x-h)}{2h}, \qquad \text{error} \approx \frac{h^2}{6} f'''(x)$$
 
-   *Order of accuracy* tells how fast the error shrinks with the step size $h$. $O(h^2)$ means halving $h$ cuts the error about 4 times; $O(h)$ means halving $h$ only cuts it about 2 times.
+   *Order of accuracy* বলে দেয় step size $h$ ছোট করলে error কত দ্রুত কমে। $O(h^2)$ মানে $h$ অর্ধেক করলে error প্রায় 4 ভাগের 1 ভাগ হয়; $O(h)$ মানে $h$ অর্ধেক করলে error কমে মাত্র প্রায় অর্ধেক।
 
-   A Python test for $f(x) = e^x$ at $x = 1$:
+   Python এ $x = 1$ বিন্দুতে $f(x) = e^x$ নিয়ে পরীক্ষা:
 
-   | h | Forward error | Central error |
+   | h | Forward এর error | Central এর error |
    |---|---|---|
    | 0.1 | 0.1406 | 0.00453 |
    | 0.05 | 0.0691 | 0.00113 |
 
-   The central error is about 30 times smaller and drops by 4 each time $h$ is halved.
+   Central এর error প্রায় 30 গুণ ছোট, এবং $h$ অর্ধেক করলে তা 4 ভাগের 1 ভাগে নেমে আসে।
 
-   **Why the other options are wrong.**
-   - (a) Less accurate — the opposite; it is one order more accurate.
-   - (c) Same as forward — forward difference is one-sided and only first order.
-   - (d) Only for last point — at the last table point there is no point on the right, so you must use a *backward* difference there.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Less accurate — উল্টো; এটি এক order বেশি নির্ভুল।
+   - (c) Same as forward — forward difference একপাশের (one-sided) এবং মাত্র first order।
+   - (d) Only for last point — table এর শেষ বিন্দুর ডানে কোনো বিন্দু নেই, তাই সেখানে *backward* difference ব্যবহার করতে হয়।
 
-   **Remember for the exam**
-   - Forward: $(f(x+h) - f(x))/h$ → $O(h)$.
-   - Backward: $(f(x) - f(x-h))/h$ → $O(h)$.
-   - Central: $(f(x+h) - f(x-h))/(2h)$ → $O(h^2)$.
-   - Second derivative (central): $(f(x+h) - 2f(x) + f(x-h))/h^2$ → $O(h^2)$.
-   - Too small $h$ increases round-off error, so $h$ cannot be made tiny without limit.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Forward: $(f(x+h) - f(x))/h$ → $O(h)$।
+   - Backward: $(f(x) - f(x-h))/h$ → $O(h)$।
+   - Central: $(f(x+h) - f(x-h))/(2h)$ → $O(h^2)$।
+   - দ্বিতীয় অন্তরজ (central): $(f(x+h) - 2f(x) + f(x-h))/h^2$ → $O(h^2)$।
+   - $h$ খুব ছোট করলে round-off error বাড়ে, তাই $h$ কে ইচ্ছামতো ছোট করা যায় না।
 
    </blockquote>
    </details>
@@ -492,29 +516,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Interpolation polynomial.** Numerical differentiation formulas are obtained by first fitting an interpolation polynomial to the table and then differentiating that polynomial.
+   **সঠিক উত্তর: (a) Interpolation polynomial।** Numerical differentiation এর সূত্রগুলো পাওয়া যায় আগে table এর data দিয়ে একটি interpolation polynomial বানিয়ে, তারপর সেই বহুপদীকে অন্তরীকরণ (differentiate) করে।
 
-   **Why it is right.** When a function is known only as a table of values, we cannot differentiate it with calculus rules. So we:
-   - fit an interpolating polynomial $P(x)$ (Newton forward, backward, Stirling, Lagrange, ...) through the data,
-   - differentiate $P(x)$ and use $P'(x)$ as an estimate of $f'(x)$.
+   **কেন এটিই সঠিক:**
 
-   For example, differentiating Newton's forward formula at $x = x_0$ gives
+   Function যদি শুধু মানের একটি table হিসেবে জানা থাকে, তবে calculus এর নিয়ম দিয়ে সরাসরি অন্তরীকরণ করা যায় না। তাই আমরা:
+   - data র উপর দিয়ে একটি interpolating polynomial $P(x)$ বসাই (Newton forward, backward, Stirling, Lagrange ইত্যাদি),
+   - $P(x)$ কে অন্তরীকরণ করে $P'(x)$ কে $f'(x)$ এর আনুমানিক মান হিসেবে ধরি।
+
+   উদাহরণ: Newton এর forward সূত্রকে $x = x_0$ বিন্দুতে অন্তরীকরণ করলে পাওয়া যায়
 
    $$f'(x_0) \approx \frac{1}{h}\left(\Delta y_0 - \frac{1}{2}\Delta^2 y_0 + \frac{1}{3}\Delta^3 y_0 - \dots\right)$$
 
-   Keeping only the first term gives the simple forward difference $(y_1 - y_0)/h$. The same results can also be derived with Taylor series.
+   শুধু প্রথম পদ রাখলে পাওয়া যায় সহজ forward difference $(y_1 - y_0)/h$। একই ফল Taylor series দিয়েও বের করা যায়।
 
-   **Why the other options are wrong.**
-   - (b) Integration rules — these estimate areas (trapezoidal, Simpson's), not slopes.
-   - (c) Gaussian elimination — this solves systems of linear equations.
-   - (d) Newton-Raphson — this finds roots of $f(x) = 0$; it *uses* a derivative but does not produce differentiation formulas.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Integration rules — এগুলো (Trapezoidal, Simpson's) ক্ষেত্রফল অনুমান করে, ঢাল (slope) নয়।
+   - (c) Gaussian elimination — এটি রৈখিক সমীকরণ জোট সমাধান করে।
+   - (d) Newton-Raphson — এটি $f(x) = 0$ এর মূল বের করে; এতে অন্তরজ *ব্যবহার* হয়, কিন্তু এটি অন্তরীকরণের সূত্র তৈরি করে না।
 
-   **Remember for the exam**
-   - Near the start of the table → differentiate Newton forward formula.
-   - Near the end → differentiate Newton backward formula.
-   - In the middle → differentiate Stirling's (central) formula.
-   - Numerical differentiation is *sensitive to errors*: small errors in data become large in the derivative, unlike integration, which smooths errors.
-   - Numerical integration formulas are also derived from interpolation polynomials (by integrating them).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Table এর শুরুর কাছে → Newton forward সূত্র অন্তরীকরণ করুন।
+   - শেষের কাছে → Newton backward সূত্র অন্তরীকরণ করুন।
+   - মাঝে → Stirling এর (central) সূত্র অন্তরীকরণ করুন।
+   - Numerical differentiation *error এর প্রতি সংবেদনশীল*: data র ছোট ভুল অন্তরজে বড় হয়ে যায়। Integration এর ক্ষেত্রে উল্টো, সেখানে ভুল মসৃণ হয়ে কমে যায়।
+   - Numerical integration এর সূত্রগুলোও interpolation polynomial থেকেই আসে (সেগুলোকে integrate করে)।
 
    </blockquote>
    </details>
@@ -531,25 +557,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Starting values.** Forward difference formulas look ahead from $x$ to $x+h, x+2h, \dots$, so they are natural near the **start** of a table, where points exist only on the right side.
+   **সঠিক উত্তর: (c) Starting values।** Forward difference সূত্র $x$ থেকে সামনের দিকে $x+h, x+2h, \dots$ বিন্দুগুলো দেখে। Table এর **শুরুতে** শুধু ডান পাশেই বিন্দু থাকে, তাই সেখানে এটিই স্বাভাবিক পছন্দ।
 
-   **Why it is right.** At the first point $x_0$ of a table there are no values before it. A *forward difference* needs only values after the point:
+   **কেন এটিই সঠিক:**
+
+   Table এর প্রথম বিন্দু $x_0$ এর আগে কোনো মান নেই। *Forward difference* এর জন্য শুধু পরের মানগুলোই লাগে:
 
    $$\Delta y_0 = y_1 - y_0, \qquad f'(x_0) \approx \frac{y_1 - y_0}{h}$$
 
-   Newton's forward interpolation and differentiation formulas are built from $y_0, \Delta y_0, \Delta^2 y_0, \dots$ at the top of the table, and they converge fastest when $x$ is close to $x_0$.
+   Newton এর forward interpolation ও differentiation সূত্র table এর উপরের দিকের $y_0, \Delta y_0, \Delta^2 y_0, \dots$ দিয়ে তৈরি, এবং $x$ যখন $x_0$ এর কাছে থাকে তখন এগুলো সবচেয়ে দ্রুত সঠিক মানের কাছে পৌঁছায় (converge করে)।
 
-   **Why the other options are wrong.**
-   - (a) Middle values — central difference formulas (Stirling, Bessel) are best there.
-   - (b) End values — at the end there are no points to the right, so a backward difference is used.
-   - (d) None — wrong, because (c) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Middle values — মাঝের জন্য সবচেয়ে ভালো central difference সূত্র (Stirling, Bessel)।
+   - (b) End values — শেষে ডান পাশে কোনো বিন্দু থাকে না, তাই সেখানে backward difference ব্যবহার হয়।
+   - (d) None — ভুল, কারণ (c) সঠিক।
 
-   **Remember for the exam**
-   - Forward → start of table; Backward → end of table; Central → middle.
-   - Forward operator: $\Delta f(x) = f(x+h) - f(x)$.
-   - Backward operator: $\nabla f(x) = f(x) - f(x-h)$.
-   - Shift operator: $E f(x) = f(x+h)$, so $\Delta = E - 1$ and $\nabla = 1 - E^{-1}$.
-   - One-sided (forward/backward) first-derivative formulas have $O(h)$ error; the central one has $O(h^2)$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Forward → table এর শুরু; Backward → table এর শেষ; Central → মাঝখান।
+   - Forward operator: $\Delta f(x) = f(x+h) - f(x)$।
+   - Backward operator: $\nabla f(x) = f(x) - f(x-h)$।
+   - Shift operator: $E f(x) = f(x+h)$, তাই $\Delta = E - 1$ এবং $\nabla = 1 - E^{-1}$।
+   - একপাশের (forward/backward) প্রথম অন্তরজের সূত্রে error $O(h)$; central সূত্রে $O(h^2)$।
 
    </blockquote>
    </details>
@@ -566,29 +594,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) End.** A backward difference uses the current point and the points *before* it, so it is the right choice near the **end** of a table, where no points exist after $x$.
+   **সঠিক উত্তর: (b) End।** Backward difference বর্তমান বিন্দু এবং তার *আগের* বিন্দুগুলো ব্যবহার করে। Table এর **শেষে** $x$ এর পরে আর কোনো বিন্দু থাকে না, তাই সেখানে এটিই সঠিক পছন্দ।
 
-   **Why it is right.** At the last table point $x_n$ you cannot look forward. The *backward difference* looks back:
+   **কেন এটিই সঠিক:**
+
+   Table এর শেষ বিন্দু $x_n$ এ সামনের দিকে তাকানোর সুযোগ নেই। *Backward difference* পেছনের দিকে তাকায়:
 
    $$\nabla y_n = y_n - y_{n-1}, \qquad f'(x_n) \approx \frac{y_n - y_{n-1}}{h}$$
 
-   Newton's backward interpolation formula starts from the last value $y_n$ and uses $\nabla y_n, \nabla^2 y_n, \dots$ from the bottom of the table, with $u = (x - x_n)/h$. When $x$ is near $x_n$, $u$ is small and the terms die out fast.
+   Newton এর backward interpolation সূত্র শেষ মান $y_n$ থেকে শুরু হয় এবং table এর নিচের দিক থেকে $\nabla y_n, \nabla^2 y_n, \dots$ নেয়, সাথে $u = (x - x_n)/h$। $x$ যখন $x_n$ এর কাছে থাকে তখন $u$ ছোট, ফলে পদগুলো দ্রুত ছোট হয়ে মিলিয়ে যায়।
 
-   **Why the other options are wrong.**
-   - (a) Beginning — forward differences suit the beginning.
-   - (c) Middle — central difference formulas suit the middle.
-   - (d) All — each formula is most accurate only in its own region; no single one is best everywhere.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Beginning — শুরুর জন্য উপযুক্ত forward difference।
+   - (c) Middle — মাঝের জন্য উপযুক্ত central difference সূত্র।
+   - (d) All — প্রতিটি সূত্র শুধু নিজের অংশেই সবচেয়ে নির্ভুল; কোনো একটি সূত্র সব জায়গায় সেরা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Region of table | Formula family | Example |
+   | Table এর অংশ | সূত্রের ধরন | উদাহরণ |
    |---|---|---|
-   | Beginning | Forward ($\Delta$) | Newton forward |
-   | Middle | Central ($\delta$) | Stirling, Bessel, Gauss |
-   | End | Backward ($\nabla$) | Newton backward |
+   | শুরু | Forward ($\Delta$) | Newton forward |
+   | মাঝখান | Central ($\delta$) | Stirling, Bessel, Gauss |
+   | শেষ | Backward ($\nabla$) | Newton backward |
 
-   - Typical use of backward formulas: *extrapolating* a little beyond the last value (e.g. next year's population).
-   - All these require equally spaced $x$ values.
+   - Backward সূত্রের একটি সাধারণ ব্যবহার: শেষ মানের একটু বাইরে *extrapolation* করা (যেমন পরের বছরের জনসংখ্যা অনুমান)।
+   - এই সব সূত্রেই $x$ মানগুলো সমান ব্যবধানে থাকতে হয়।
 
    </blockquote>
    </details>
@@ -605,29 +635,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) (f(x+h) − f(x−h))/(2h).** The central difference takes the slope of the line joining the point just left of $x$ and the point just right of $x$; the gap between them is $2h$.
+   **সঠিক উত্তর: (b) (f(x+h) − f(x−h))/(2h)।** Central difference হলো $x$ এর ঠিক বাম পাশের আর ঠিক ডান পাশের বিন্দু দুটি যোগ করা রেখার ঢাল; এই দুই বিন্দুর মধ্যে দূরত্ব $2h$।
 
-   **Why it is right.** The derivative $f'(x)$ is the slope of the curve at $x$. The central difference estimates it with a symmetric pair of points:
+   **কেন এটিই সঠিক:**
+
+   অন্তরজ $f'(x)$ হলো $x$ বিন্দুতে বক্ররেখার ঢাল। Central difference দুই পাশের সমান দূরত্বের এক জোড়া বিন্দু দিয়ে এই ঢাল অনুমান করে:
 
    $$f'(x) \approx \frac{f(x+h) - f(x-h)}{2h}$$
 
-   From Taylor series, $f(x \pm h) = f(x) \pm h f'(x) + \frac{h^2}{2} f''(x) \pm \frac{h^3}{6} f'''(x) + \dots$. Subtracting cancels $f(x)$ and the $h^2$ term, leaving an error of about $\frac{h^2}{6} f'''(x)$, i.e. $O(h^2)$.
+   Taylor series থেকে, $f(x \pm h) = f(x) \pm h f'(x) + \frac{h^2}{2} f''(x) \pm \frac{h^3}{6} f'''(x) + \dots$। বিয়োগ করলে $f(x)$ আর $h^2$ এর পদ কেটে যায়, বাকি থাকে প্রায় $\frac{h^2}{6} f'''(x)$ পরিমাণ error, অর্থাৎ $O(h^2)$।
 
-   Quick Python check with $f = e^x$, $x = 1$, $h = 0.1$: the formula gives an error of only 0.0045, while the forward formula's error is 0.14.
+   Python এ দ্রুত যাচাই ($f = e^x$, $x = 1$, $h = 0.1$): এই সূত্রে error মাত্র 0.0045, যেখানে forward সূত্রে error 0.14।
 
-   **Why the other options are wrong.**
-   - (a) $(f(x+h) - f(x))/h$ — this is the *forward* difference, error $O(h)$.
-   - (c) $(f(x+h) + f(x-h))/2$ — this is the *average* of the two function values, an estimate of $f(x)$ itself, not of the slope.
-   - (d) None — wrong, because (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) $(f(x+h) - f(x))/h$ — এটি *forward* difference, error $O(h)$।
+   - (c) $(f(x+h) + f(x-h))/2$ — এটি দুটি function মানের *গড়*; এটি $f(x)$ এর নিজের মানের অনুমান, ঢালের নয়।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Formula | Name | Error |
+   | সূত্র | নাম | Error |
    |---|---|---|
    | $(f(x+h)-f(x))/h$ | Forward | $O(h)$ |
    | $(f(x)-f(x-h))/h$ | Backward | $O(h)$ |
-   | $(f(x+h)-f(x-h))/(2h)$ | Central, 1st derivative | $O(h^2)$ |
-   | $(f(x+h)-2f(x)+f(x-h))/h^2$ | Central, 2nd derivative | $O(h^2)$ |
+   | $(f(x+h)-f(x-h))/(2h)$ | Central, প্রথম অন্তরজ | $O(h^2)$ |
+   | $(f(x+h)-2f(x)+f(x-h))/h^2$ | Central, দ্বিতীয় অন্তরজ | $O(h^2)$ |
 
    </blockquote>
    </details>
@@ -644,30 +676,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) h.** The forward difference $\frac{f(x+h) - f(x)}{h}$ has a truncation error of about $\frac{h}{2} f''(x)$, so the error is proportional to $h$ — it is a *first-order* method, $O(h)$.
+   **সঠিক উত্তর: (a) h।** Forward difference $\frac{f(x+h) - f(x)}{h}$ এর truncation error প্রায় $\frac{h}{2} f''(x)$, তাই error $h$ এর সমানুপাতিক — এটি একটি *first-order* পদ্ধতি, $O(h)$।
 
-   **Why it is right.** *Truncation error* is the error from cutting off a Taylor series. Write
+   **কেন এটিই সঠিক:**
+
+   *Truncation error* হলো Taylor series এর বাকি অংশ কেটে ফেলার কারণে তৈরি ভুল। লিখি:
 
    $$f(x+h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi)$$
 
-   Rearranging gives
+   সাজিয়ে লিখলে পাই:
 
    $$\frac{f(x+h) - f(x)}{h} = f'(x) + \frac{h}{2} f''(\xi)$$
 
-   The leftover term $\frac{h}{2} f''(\xi)$ is the error, and it grows or shrinks in direct proportion to $h$.
+   বাড়তি পদ $\frac{h}{2} f''(\xi)$ টিই error, এবং এটি সরাসরি $h$ এর অনুপাতে বাড়ে বা কমে।
 
-   Python check with $f = e^x$ at $x = 1$: the error is 0.1406 for $h = 0.1$, 0.0691 for $h = 0.05$ and 0.0343 for $h = 0.025$ — halving $h$ halves the error, exactly what $O(h)$ means.
+   Python এ $x = 1$ বিন্দুতে $f = e^x$ নিয়ে যাচাই: $h = 0.1$ হলে error 0.1406, $h = 0.05$ হলে 0.0691, আর $h = 0.025$ হলে 0.0343 — $h$ অর্ধেক করলে error ও অর্ধেক হয়, $O(h)$ এর মানে ঠিক এটাই।
 
-   **Why the other options are wrong.**
-   - (b) h² — that is the error order of the *central* difference.
-   - (c) h³ — that is the *local* (one-strip) error of the trapezoidal rule, not of a difference formula.
-   - (d) 1/h — round-off error behaves like $\varepsilon/h$ (it grows as $h$ shrinks), but that is not the truncation error of the formula.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) h² — এটি *central* difference এর error এর order।
+   - (c) h³ — এটি Trapezoidal rule এর *local* (একটি strip এর) error, কোনো difference সূত্রের নয়।
+   - (d) 1/h — round-off error $\varepsilon/h$ এর মতো আচরণ করে ($h$ ছোট হলে বাড়ে), কিন্তু সেটা সূত্রের truncation error নয়।
 
-   **Remember for the exam**
-   - Forward and backward differences → $O(h)$ (first order).
-   - Central difference → $O(h^2)$ (second order).
-   - Total error = truncation ($\propto h$) + round-off ($\propto 1/h$), so the best $h$ is neither too big nor too small.
-   - "Order $p$" means: halving $h$ divides the error by about $2^p$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Forward ও backward difference → $O(h)$ (first order)।
+   - Central difference → $O(h^2)$ (second order)।
+   - মোট error = truncation ($\propto h$) + round-off ($\propto 1/h$), তাই সেরা $h$ খুব বড়ও না, খুব ছোটও না।
+   - "Order $p$" মানে: $h$ অর্ধেক করলে error প্রায় $2^p$ দিয়ে ভাগ হয়ে যায়।
 
    </blockquote>
    </details>
@@ -684,34 +718,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Straight line.** The trapezoidal rule joins the two end points of each strip with a straight line, so the area under the curve becomes the area of a trapezium (trapezoid).
+   **সঠিক উত্তর: (a) Straight line।** Trapezoidal rule প্রতিটি strip এর দুই প্রান্তের বিন্দুকে একটি সরলরেখা দিয়ে যুক্ত করে, ফলে বক্ররেখার নিচের ক্ষেত্রফল হয়ে যায় একটি ট্রাপিজিয়ামের (trapezium) ক্ষেত্রফল।
 
-   **Why it is right.** To estimate $\int_a^b f(x)\,dx$, the rule replaces the curve by the straight line through $(a, f(a))$ and $(b, f(b))$ — a polynomial of degree 1. The area under that line is a trapezoid:
+   **কেন এটিই সঠিক:**
+
+   $\int_a^b f(x)\,dx$ অনুমান করতে এই নিয়ম বক্ররেখার বদলে $(a, f(a))$ ও $(b, f(b))$ বিন্দু দিয়ে যাওয়া সরলরেখা নেয় — অর্থাৎ 1 ঘাতের একটি বহুপদী। ওই রেখার নিচের অংশটি একটি ট্রাপিজিয়াম:
 
    $$\int_a^b f(x)\,dx \approx \frac{b-a}{2}\,[f(a) + f(b)]$$
 
-   For better accuracy, split $[a, b]$ into $n$ equal strips of width $h$ and add the trapezoids (*composite* rule):
+   আরও নির্ভুল ফল পেতে $[a, b]$ কে $h$ প্রস্থের $n$ টি সমান strip এ ভাগ করে সব ট্রাপিজিয়ামের ক্ষেত্রফল যোগ করা হয় (*composite* rule):
 
    $$\int_a^b f\,dx \approx \frac{h}{2}\,[y_0 + 2(y_1 + y_2 + \dots + y_{n-1}) + y_n]$$
 
    ![Graph of a blue curve between x = a and x = b with a red straight line joining the curve's two end points; the trapezoidal rule takes the area under the red line](images/math-trapezoidal-rule-straight-line.png)
-   *Figure: Trapezoidal rule — the curve is replaced by a straight line. Source: Wikimedia Commons.*
+   *চিত্র: Trapezoidal rule — নীল বক্ররেখার বদলে দুই প্রান্ত যোগ করা লাল সরলরেখা নেওয়া হয়, আর তার নিচের ক্ষেত্রফলই উত্তর। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong.**
-   - (b) Quadratic curve — that is Simpson's 1/3 rule (a parabola through 3 points).
-   - (c) Cubic curve — that is Simpson's 3/8 rule (through 4 points).
-   - (d) None — wrong, because (a) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Quadratic curve — এটি Simpson's 1/3 rule (3 টি বিন্দু দিয়ে একটি parabola)।
+   - (c) Cubic curve — এটি Simpson's 3/8 rule (4 টি বিন্দু দিয়ে)।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Curve used | Points per panel | Intervals needed | Exact for degree |
+   | নিয়ম | কোন বক্ররেখা | প্রতি panel এ বিন্দু | কতগুলো interval লাগে | কত ঘাত পর্যন্ত হুবহু |
    |---|---|---|---|---|
-   | Trapezoidal | Straight line | 2 | Any $n$ | ≤ 1 |
-   | Simpson's 1/3 | Parabola | 3 | Even $n$ | ≤ 3 |
-   | Simpson's 3/8 | Cubic | 4 | Multiple of 3 | ≤ 3 |
+   | Trapezoidal | সরলরেখা | 2 | যেকোনো $n$ | ≤ 1 |
+   | Simpson's 1/3 | Parabola | 3 | জোড় $n$ | ≤ 3 |
+   | Simpson's 3/8 | Cubic | 4 | 3 এর গুণিতক | ≤ 3 |
 
-   - All three are *Newton-Cotes* formulas (equally spaced points).
-   - Composite trapezoidal error is $O(h^2)$.
+   - তিনটিই *Newton-Cotes* সূত্র (সমান ব্যবধানের বিন্দু)।
+   - Composite Trapezoidal এর error $O(h^2)$।
 
    </blockquote>
    </details>
@@ -728,29 +764,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 2 intervals.** One application of Simpson's 1/3 rule covers **two** equal sub-intervals (three points $a$, $m$, $b$) and fits a parabola through those three points.
+   **সঠিক উত্তর: (a) 2 intervals।** Simpson's 1/3 rule একবার প্রয়োগ করলে তা **দুটি** সমান sub-interval জুড়ে কাজ করে (তিনটি বিন্দু $a$, $m$, $b$) এবং এই তিন বিন্দুর উপর দিয়ে একটি parabola বসায়।
 
-   **Why it is right.** A parabola (degree-2 polynomial) needs three points. With equal step $h$, the points $x_0, x_1, x_2$ make two sub-intervals. Integrating the parabola gives
+   **কেন এটিই সঠিক:**
+
+   একটি parabola (2 ঘাতের বহুপদী) ঠিক করতে তিনটি বিন্দু লাগে। সমান step $h$ হলে $x_0, x_1, x_2$ বিন্দু তিনটি দুটি sub-interval তৈরি করে। Parabola টিকে integrate করলে পাওয়া যায়:
 
    $$\int_{x_0}^{x_2} f(x)\,dx \approx \frac{h}{3}\,[y_0 + 4y_1 + y_2]$$
 
-   The "1/3" in the name is this $h/3$ factor. For a longer range, the rule is repeated over pairs of strips, so the total number of intervals $n$ must be **even**:
+   নামের "1/3" এসেছে এই $h/3$ গুণক থেকে। বড় পরিসরে নিয়মটি জোড়ায় জোড়ায় strip এর উপর বারবার প্রয়োগ হয়, তাই মোট interval সংখ্যা $n$ অবশ্যই **জোড়** হতে হবে:
 
    $$\int_a^b f\,dx \approx \frac{h}{3}\,[y_0 + 4(y_1 + y_3 + \dots) + 2(y_2 + y_4 + \dots) + y_n]$$
 
    ![Graph with a blue curve f(x) and a red parabola P(x) passing through the three points at a, the midpoint m, and b; Simpson's 1/3 rule integrates the red parabola](images/math-simpson-one-third-rule-parabola.png)
-   *Figure: Simpson's 1/3 rule fits a parabola through 3 points (2 intervals). Source: Wikimedia Commons.*
+   *চিত্র: Simpson's 1/3 rule — $a$, মধ্যবিন্দু $m$ ও $b$ এই 3 টি বিন্দু (2 টি interval) দিয়ে লাল parabola বসানো হয়, তারপর সেটির নিচের ক্ষেত্রফল নেওয়া হয়। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong.**
-   - (b) 3 intervals — that is Simpson's 3/8 rule (4 points, cubic).
-   - (c) 1 interval — that is the trapezoidal rule (2 points, straight line).
-   - (d) 4 intervals — that is Boole's rule (5 points, degree 4).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) 3 intervals — এটি Simpson's 3/8 rule (4 টি বিন্দু, cubic)।
+   - (c) 1 interval — এটি Trapezoidal rule (2 টি বিন্দু, সরলরেখা)।
+   - (d) 4 intervals — এটি Boole's rule (5 টি বিন্দু, ঘাত 4)।
 
-   **Remember for the exam**
-   - Simpson's 1/3: weights 1, 4, 1; factor $h/3$; $n$ even; global error $O(h^4)$.
-   - Simpson's 3/8: weights 1, 3, 3, 1; factor $3h/8$; $n$ a multiple of 3; global error $O(h^4)$.
-   - Both rules give the **exact** answer for polynomials up to degree 3 (Python check: $\int_0^2 x^3dx = 4$ is reproduced exactly).
-   - Python test on $\int_0^1 e^x dx$ with $n = 12$: trapezoidal error ≈ $10^{-3}$, Simpson's 1/3 error ≈ $4.6 \times 10^{-7}$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Simpson's 1/3: weight 1, 4, 1; গুণক $h/3$; $n$ জোড়; global error $O(h^4)$।
+   - Simpson's 3/8: weight 1, 3, 3, 1; গুণক $3h/8$; $n$ হবে 3 এর গুণিতক; global error $O(h^4)$।
+   - দুটো নিয়মই 3 ঘাত পর্যন্ত বহুপদীর জন্য **হুবহু** উত্তর দেয় (Python যাচাই: $\int_0^2 x^3dx = 4$ ঠিক ঠিক পাওয়া যায়)।
+   - $n = 12$ নিয়ে $\int_0^1 e^x dx$ এর Python পরীক্ষা: Trapezoidal এর error ≈ $10^{-3}$, Simpson's 1/3 এর error ≈ $4.6 \times 10^{-7}$।
 
    </blockquote>
    </details>
@@ -767,32 +805,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 4 points.** One application of Simpson's 3/8 rule fits a cubic polynomial through **four** equally spaced points, which make three sub-intervals.
+   **সঠিক উত্তর: (c) 4 points।** Simpson's 3/8 rule একবার প্রয়োগ করলে সমান ব্যবধানের **চারটি** বিন্দুর উপর দিয়ে একটি cubic বহুপদী বসায়; এই চার বিন্দু তিনটি sub-interval তৈরি করে।
 
-   **Why it is right.** A cubic (degree 3) needs four points to be fixed. With points $x_0, x_1, x_2, x_3$ and step $h$, integrating that cubic gives
+   **কেন এটিই সঠিক:**
+
+   একটি cubic (3 ঘাত) ঠিক করতে চারটি বিন্দু লাগে। $x_0, x_1, x_2, x_3$ বিন্দু আর step $h$ নিয়ে সেই cubic কে integrate করলে পাওয়া যায়:
 
    $$\int_{x_0}^{x_3} f(x)\,dx \approx \frac{3h}{8}\,[y_0 + 3y_1 + 3y_2 + y_3]$$
 
-   The "3/8" comes from the factor $3h/8$. When repeated (composite form), the total number of intervals must be a **multiple of 3**.
+   "3/8" নামটি এসেছে $3h/8$ গুণক থেকে। বারবার প্রয়োগ করলে (composite রূপে) মোট interval সংখ্যা অবশ্যই **3 এর গুণিতক** হতে হবে।
 
-   Python check: for $\int_0^3 x^3\,dx = 20.25$, the 3/8 rule with 3 intervals gives exactly 20.25.
+   Python যাচাই: $\int_0^3 x^3\,dx = 20.25$; 3 টি interval নিয়ে 3/8 rule ঠিক 20.25 দেয়।
 
-   **Why the other options are wrong.**
-   - (a) 2 points — that is the trapezoidal rule (straight line).
-   - (b) 3 points — that is Simpson's 1/3 rule (parabola, 2 intervals).
-   - (d) 5 points — that is Boole's rule (degree 4, 4 intervals).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) 2 points — এটি Trapezoidal rule (সরলরেখা)।
+   - (b) 3 points — এটি Simpson's 1/3 rule (parabola, 2 টি interval)।
+   - (d) 5 points — এটি Boole's rule (ঘাত 4, 4 টি interval)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Points | Intervals | Weights | Factor |
+   | নিয়ম | বিন্দু | Interval | Weight | গুণক |
    |---|---|---|---|---|
    | Trapezoidal | 2 | 1 | 1, 1 | $h/2$ |
    | Simpson's 1/3 | 3 | 2 | 1, 4, 1 | $h/3$ |
    | Simpson's 3/8 | 4 | 3 | 1, 3, 3, 1 | $3h/8$ |
    | Boole's | 5 | 4 | 7, 32, 12, 32, 7 | $2h/45$ |
 
-   - Simpson's 1/3 needs an even $n$; Simpson's 3/8 needs $n$ divisible by 3; for other odd $n$, combine both.
-   - Both Simpson rules have the same order ($O(h^4)$ globally); the 3/8 rule has a slightly larger error constant (3/80 vs 1/90 for one panel).
+   - Simpson's 1/3 এ $n$ জোড় হতে হয়; Simpson's 3/8 এ $n$ কে 3 দিয়ে বিভাজ্য হতে হয়; অন্য বিজোড় $n$ হলে দুটো মিলিয়ে ব্যবহার করুন।
+   - দুটো Simpson নিয়মের order একই (global ভাবে $O(h^4)$); তবে একটি panel এর জন্য 3/8 rule এর error ধ্রুবক একটু বড় (3/80 বনাম 1/90)।
 
    </blockquote>
    </details>
@@ -809,24 +849,26 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) h².** For the composite trapezoidal rule the total error is $E = -\frac{(b-a)}{12}\,h^2 f''(\xi)$, so it is proportional to $h^2$. (The error on just *one* strip is proportional to $h^3$; if a question says "local" or "single interval", pick $h^3$.)
+   **সঠিক উত্তর: (a) h²।** Composite Trapezoidal rule এর মোট error $E = -\frac{(b-a)}{12}\,h^2 f''(\xi)$, তাই এটি $h^2$ এর সমানুপাতিক। (শুধু *একটি* strip এর error $h^3$ এর সমানুপাতিক; প্রশ্নে "local" বা "single interval" লেখা থাকলে $h^3$ বেছে নিন।)
 
-   **Why it is right.** On one strip of width $h$, replacing the curve by a straight line causes an error of $-\frac{h^3}{12} f''(\xi)$ — this is the *local* error. Over $[a, b]$ there are $n = (b-a)/h$ strips. Adding $n$ local errors:
+   **কেন এটিই সঠিক:**
+
+   $h$ প্রস্থের একটি strip এ বক্ররেখার বদলে সরলরেখা নিলে error হয় $-\frac{h^3}{12} f''(\xi)$ — এটি *local* error। $[a, b]$ জুড়ে strip আছে $n = (b-a)/h$ টি। $n$ টি local error যোগ করলে:
 
    $$n \cdot \frac{h^3}{12} = \frac{b-a}{h}\cdot\frac{h^3}{12} = \frac{(b-a)\,h^2}{12}$$
 
-   So one power of $h$ is lost, and the *global* error is $O(h^2)$. The $f''$ in the formula also shows the rule is exact for straight lines (where $f'' = 0$).
+   অর্থাৎ $h$ এর একটি ঘাত কমে যায়, আর *global* error হয় $O(h^2)$। সূত্রে $f''$ থাকায় বোঝা যায় সরলরেখার জন্য ($f'' = 0$) নিয়মটি হুবহু উত্তর দেয়।
 
-   Python check on $\int_0^1 e^x dx$: error 0.00398 with $n = 6$, 0.00099 with $n = 12$, 0.00025 with $n = 24$ — each halving of $h$ divides the error by 4, which is $2^2$.
+   $\int_0^1 e^x dx$ এর উপর Python যাচাই: $n = 6$ এ error 0.00398, $n = 12$ এ 0.00099, $n = 24$ এ 0.00025 — প্রতিবার $h$ অর্ধেক করলে error 4 দিয়ে ভাগ হয়, অর্থাৎ $2^2$।
 
-   **Why the other options are wrong.**
-   - (b) h³ — local error of one strip only, not the error of the whole rule.
-   - (c) h⁴ — the global error order of Simpson's rules.
-   - (d) h — the order of the forward difference or Euler's method.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) h³ — এটি শুধু একটি strip এর local error, পুরো নিয়মের error নয়।
+   - (c) h⁴ — এটি Simpson's rule এর global error এর order।
+   - (d) h — এটি forward difference বা Euler পদ্ধতির order।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Local error | Global error |
+   | পদ্ধতি | Local error | Global error |
    |---|---|---|
    | Trapezoidal | $O(h^3)$ | $O(h^2)$ |
    | Simpson's 1/3 | $O(h^5)$ | $O(h^4)$ |
@@ -849,25 +891,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Richardson extrapolation.** Romberg integration takes trapezoidal-rule results for step sizes $h, h/2, h/4, \dots$ and combines them again and again with Richardson extrapolation to cancel the error terms.
+   **সঠিক উত্তর: (b) Richardson extrapolation।** Romberg integration এ step size $h, h/2, h/4, \dots$ নিয়ে Trapezoidal rule এর ফলগুলো বের করা হয়, তারপর Richardson extrapolation দিয়ে সেগুলো বারবার মিলিয়ে error এর পদগুলো বাদ দেওয়া হয়।
 
-   **Why it is right.** *Richardson extrapolation* is a trick to remove the leading error term. If a method has error $\approx Ch^2$, then using steps $h$ and $h/2$:
+   **কেন এটিই সঠিক:**
+
+   *Richardson extrapolation* হলো প্রধান error পদটি সরিয়ে ফেলার একটি কৌশল। কোনো পদ্ধতির error যদি $\approx Ch^2$ হয়, তবে $h$ ও $h/2$ দুই step নিয়ে:
 
    $$R = T(h/2) + \frac{T(h/2) - T(h)}{4 - 1}$$
 
-   cancels the $h^2$ term and leaves an error of order $h^4$. (This first step reproduces Simpson's 1/3 rule.) Romberg repeats the process in a triangular table — each new column removes the next error term ($h^4$, then $h^6$, ...) — so very accurate results come from a few cheap trapezoidal sums.
+   এতে $h^2$ এর পদ কেটে যায় এবং error হয় $h^4$ order এর। (এই প্রথম ধাপটি আসলে Simpson's 1/3 rule ই ফিরিয়ে দেয়।) Romberg এই প্রক্রিয়াটি একটি ত্রিভুজাকার table এ বারবার করে — প্রতিটি নতুন column পরের error পদটি ($h^4$, তারপর $h^6$, ...) সরিয়ে দেয় — ফলে কয়েকটি সস্তা Trapezoidal যোগফল থেকেই খুব নির্ভুল উত্তর পাওয়া যায়।
 
-   **Why the other options are wrong.**
-   - (a) Newton forward difference — an interpolation formula, not the idea behind Romberg.
-   - (c) Lagrange polynomial — another interpolation formula.
-   - (d) Gaussian elimination — solves linear systems; also, do not confuse it with *Gaussian quadrature*, a different integration method.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Newton forward difference — এটি একটি interpolation সূত্র, Romberg এর মূল ধারণা নয়।
+   - (c) Lagrange polynomial — এটিও আরেকটি interpolation সূত্র।
+   - (d) Gaussian elimination — এটি রৈখিক সমীকরণ জোট সমাধান করে; আর একে *Gaussian quadrature* এর সাথে গুলিয়ে ফেলবেন না, সেটি আলাদা একটি integration পদ্ধতি।
 
-   **Remember for the exam**
-   - Romberg = composite trapezoidal rule + repeated Richardson extrapolation.
-   - Each column of the Romberg table raises the order by 2: $O(h^2) \rightarrow O(h^4) \rightarrow O(h^6) \dots$
-   - First extrapolation of the trapezoidal rule = Simpson's 1/3 rule.
-   - Richardson extrapolation can be used with any method whose error has a known power of $h$ (also for numerical derivatives).
-   - Gaussian quadrature chooses unequal "best" points; Newton-Cotes rules (trapezoidal, Simpson) use equal spacing.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Romberg = composite Trapezoidal rule + বারবার Richardson extrapolation।
+   - Romberg table এর প্রতিটি column order 2 করে বাড়ায়: $O(h^2) \rightarrow O(h^4) \rightarrow O(h^6) \dots$
+   - Trapezoidal rule এর প্রথম extrapolation = Simpson's 1/3 rule।
+   - যে পদ্ধতির error এ $h$ এর ঘাত জানা, তার সবগুলোতেই Richardson extrapolation ব্যবহার করা যায় (numerical অন্তরজের ক্ষেত্রেও)।
+   - Gaussian quadrature অসমান "সেরা" বিন্দু বেছে নেয়; Newton-Cotes নিয়মগুলো (Trapezoidal, Simpson) সমান ব্যবধান ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -884,27 +928,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Iterative.** The bisection method repeats the same step — halve the interval and keep the half that still holds the root — until the interval is small enough, so it is an *iterative* method.
+   **সঠিক উত্তর: (a) Iterative।** Bisection পদ্ধতিতে একই কাজ বারবার করা হয় — ব্যবধানটিকে (interval) অর্ধেক করা, তারপর যে অর্ধেকে মূল (root) আছে সেটি রেখে দেওয়া — যতক্ষণ না ব্যবধান যথেষ্ট ছোট হয়। তাই এটি একটি পুনরাবৃত্তিমূলক (iterative) পদ্ধতি।
 
-   **Why it is right.** An *iterative method* starts from a guess and improves it step by step; a *direct method* reaches the answer in a fixed, finite number of steps (like Gaussian elimination). Bisection:
-   - start with $[a, b]$ where $f(a)$ and $f(b)$ have opposite signs,
-   - compute the midpoint $c = (a+b)/2$,
-   - keep $[a, c]$ or $[c, b]$, whichever still has a sign change,
-   - repeat until the interval is shorter than the required tolerance.
+   **কেন এটিই সঠিক:**
 
-   Every step halves the interval. Python run on $f(x) = x^2 - 2$ starting from $[1, 2]$: widths 0.5, 0.25, 0.125, 0.0625, 0.03125. After $n$ steps the width is $(b-a)/2^n$. The method always converges, but slowly.
+   Iterative পদ্ধতি একটি আনুমানিক মান দিয়ে শুরু করে, তারপর ধাপে ধাপে সেটিকে আরও ভালো করে। অন্যদিকে direct পদ্ধতি নির্দিষ্ট, সীমিত সংখ্যক ধাপেই উত্তরে পৌঁছে যায় (যেমন Gaussian elimination)। Bisection-এর কাজের ধারা এরকম:
+   - এমন একটি ব্যবধান $[a, b]$ নিয়ে শুরু করুন, যেখানে $f(a)$ ও $f(b)$-এর চিহ্ন বিপরীত;
+   - মধ্যবিন্দু বের করুন: $c = (a+b)/2$;
+   - $[a, c]$ আর $[c, b]$-এর মধ্যে যেটিতে এখনও চিহ্নের পরিবর্তন আছে, সেটি রাখুন;
+   - ব্যবধানের দৈর্ঘ্য কাঙ্ক্ষিত সহনসীমার (tolerance) চেয়ে ছোট না হওয়া পর্যন্ত এভাবে চালিয়ে যান।
 
-   **Why the other options are wrong.**
-   - (b) Direct — direct methods finish in a fixed number of operations; bisection's number of steps depends on the accuracy wanted.
-   - (c) Exact — it gives an approximation that gets closer each step; it rarely hits the root exactly.
-   - (d) None — wrong, because (a) is correct.
+   প্রতি ধাপে ব্যবধান ঠিক অর্ধেক হয়। $f(x) = x^2 - 2$-এর জন্য $[1, 2]$ থেকে Python-এ চালিয়ে দেখা গেছে, ব্যবধানের দৈর্ঘ্য হয় 0.5, 0.25, 0.125, 0.0625, 0.03125। $n$ ধাপ পরে দৈর্ঘ্য দাঁড়ায় $(b-a)/2^n$। এই পদ্ধতি সবসময় অভিসারী (converge করে), তবে ধীরে।
 
-   **Remember for the exam**
-   - Bisection is a *bracketing* method (keeps the root trapped in an interval) → always converges.
-   - Convergence is *linear* (error bound halves each step).
-   - Steps needed: $n \ge \log_2\!\big((b-a)/\varepsilon\big)$ for tolerance $\varepsilon$.
-   - Other names: *interval halving*, *Bolzano's method*.
-   - Regula falsi (false position) is also bracketing; Newton-Raphson and secant are open methods (may fail to converge).
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Direct — direct পদ্ধতি নির্দিষ্ট সংখ্যক হিসাবেই শেষ হয়; কিন্তু bisection-এ কত ধাপ লাগবে তা নির্ভর করে আপনি কতটা নির্ভুলতা চান তার উপর।
+   - (c) Exact — এটি প্রতি ধাপে আরও কাছাকাছি একটি আনুমানিক মান দেয়; ঠিক মূলে গিয়ে পড়া খুবই বিরল।
+   - (d) None — ভুল, কারণ (a) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Bisection একটি *bracketing* পদ্ধতি (মূলকে সবসময় একটি ব্যবধানের ভেতরে আটকে রাখে) → তাই সবসময় converge করে।
+   - এর অভিসরণ (convergence) *linear* — প্রতি ধাপে ত্রুটির সীমা অর্ধেক হয়।
+   - সহনসীমা $\varepsilon$-এর জন্য প্রয়োজনীয় ধাপ: $n \ge \log_2\!\big((b-a)/\varepsilon\big)$।
+   - অন্য নাম: *interval halving* পদ্ধতি, *Bolzano* পদ্ধতি।
+   - Regula falsi (false position) পদ্ধতিও bracketing; আর Newton-Raphson ও secant হলো open পদ্ধতি (converge না-ও করতে পারে)।
 
    </blockquote>
    </details>
@@ -921,24 +967,26 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) f(a)f(b) < 0.** Bisection needs $f(a)$ and $f(b)$ to have opposite signs; then, for a continuous $f$, the curve must cross zero somewhere between $a$ and $b$.
+   **সঠিক উত্তর: (b) f(a)f(b) < 0।** Bisection চালাতে হলে $f(a)$ ও $f(b)$-এর চিহ্ন বিপরীত হতে হবে; তাহলে $f$ অবিচ্ছিন্ন (continuous) হলে বক্ররেখাটি $a$ ও $b$-এর মাঝে কোথাও না কোথাও শূন্য অতিক্রম করবেই।
 
-   **Why it is right.** The rule comes from the *Intermediate Value Theorem*: if $f$ is continuous on $[a, b]$ and $f(a)$ and $f(b)$ have opposite signs, then there is at least one $c$ in $(a, b)$ with $f(c) = 0$. "Opposite signs" is written compactly as $f(a) \cdot f(b) < 0$ (a positive times a negative is negative). At every step, bisection checks the same test on the two halves and keeps the half where the product is still negative.
+   **কেন এটিই সঠিক:**
+
+   এই শর্ত এসেছে *Intermediate Value Theorem* (মধ্যমান উপপাদ্য) থেকে: $f$ যদি $[a, b]$-এ অবিচ্ছিন্ন হয় এবং $f(a)$ ও $f(b)$-এর চিহ্ন বিপরীত হয়, তবে $(a, b)$-এর ভেতরে অন্তত একটি $c$ আছে যেখানে $f(c) = 0$। "চিহ্ন বিপরীত" কথাটিকে সংক্ষেপে লেখা হয় $f(a) \cdot f(b) < 0$ — কারণ একটি ধনাত্মক আর একটি ঋণাত্মক সংখ্যার গুণফল ঋণাত্মক। প্রতিটি ধাপে bisection দুই অর্ধেকের উপর এই একই পরীক্ষা চালায় এবং যে অর্ধেকে গুণফল তখনও ঋণাত্মক, সেটিকেই রাখে।
 
    ![Graph of a curve going from F(a1) above the x-axis to F(b1) below it; braces show the interval being halved step by step around the root marked in red](images/math-bisection-method-halving-interval.png)
-   *Figure: Bisection keeps halving the interval that still has a sign change. Source: Wikimedia Commons.*
+   *চিত্র: Bisection বারবার সেই অর্ধেকটিই রাখে, যেখানে এখনও চিহ্নের পরিবর্তন আছে; এভাবে লাল চিহ্নিত মূলের চারপাশে ব্যবধান ছোট হতে থাকে। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong.**
-   - (a) $f(a)f(b) > 0$ — both values have the same sign; there may be no root, or an even number of roots, so the method has no guarantee.
-   - (c) $f(a) = f(b)$ — equal values tell nothing about a root in between.
-   - (d) None — wrong, because (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) $f(a)f(b) > 0$ — এখানে দুটি মানের চিহ্ন একই; তাহলে মাঝে কোনো মূল না-ও থাকতে পারে, অথবা জোড় সংখ্যক মূল থাকতে পারে। তাই পদ্ধতিটি কোনো নিশ্চয়তা দিতে পারে না।
+   - (c) $f(a) = f(b)$ — দুই প্রান্তে মান সমান হলে মাঝে মূল আছে কিনা, সে বিষয়ে কিছুই বোঝা যায় না।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   **Remember for the exam**
-   - Conditions: $f$ continuous on $[a, b]$ **and** $f(a)f(b) < 0$.
-   - Midpoint: $c = (a+b)/2$; if $f(a)f(c) < 0$ the root is in $[a, c]$, else in $[c, b]$.
-   - The same sign-change condition is needed for *regula falsi* (false position).
-   - Bisection cannot find a "touching" root like $x^2 = 0$, where the sign does not change.
-   - Error after $n$ steps $\le (b-a)/2^n$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - শর্ত দুটি: $[a, b]$-এ $f$ অবিচ্ছিন্ন **এবং** $f(a)f(b) < 0$।
+   - মধ্যবিন্দু $c = (a+b)/2$; যদি $f(a)f(c) < 0$ হয়, তবে মূল $[a, c]$-এ, নইলে $[c, b]$-এ।
+   - *Regula falsi* (false position) পদ্ধতিতেও এই একই চিহ্ন-পরিবর্তনের শর্ত লাগে।
+   - যে মূলে বক্ররেখা x-অক্ষকে শুধু ছুঁয়ে যায় (যেমন $x^2 = 0$), সেখানে চিহ্ন বদলায় না; তাই bisection সেই মূল খুঁজে পায় না।
+   - $n$ ধাপ পরে ত্রুটি $\le (b-a)/2^n$।
 
    </blockquote>
    </details>
@@ -955,28 +1003,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) $x_{n+1} = x_n - f(x_n)/f'(x_n)$.** Newton-Raphson draws the tangent line at the current guess and takes the point where that tangent cuts the x-axis as the next guess.
+   **সঠিক উত্তর: (a) $x_{n+1} = x_n - f(x_n)/f'(x_n)$।** Newton-Raphson পদ্ধতিতে বর্তমান আনুমানিক বিন্দুতে বক্ররেখার স্পর্শক (tangent) আঁকা হয়; সেই স্পর্শক x-অক্ষকে যেখানে ছেদ করে, সেটিই পরের আনুমানিক মান।
 
-   **Why it is right.** At the guess $x_n$, the tangent line is $y = f(x_n) + f'(x_n)(x - x_n)$. Setting $y = 0$ and solving for $x$ gives
+   **কেন এটিই সঠিক:**
+
+   আনুমানিক মান $x_n$-এ স্পর্শকের সমীকরণ $y = f(x_n) + f'(x_n)(x - x_n)$। এখানে $y = 0$ বসিয়ে $x$-এর মান বের করলে পাই
 
    $$x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$$
 
-   Example: for $f(x) = x^2 - 2$ (root $\sqrt{2}$), the formula becomes $x_{n+1} = x_n - \frac{x_n^2 - 2}{2x_n}$. Starting at $x_0 = 1$, a Python run gives errors of about $8.6 \times 10^{-2}$, $2.5 \times 10^{-3}$, $2.1 \times 10^{-6}$, $1.6 \times 10^{-12}$ — the number of correct digits roughly doubles each step.
+   উদাহরণ: $f(x) = x^2 - 2$ (যার মূল $\sqrt{2}$)-এর জন্য সূত্রটি হয় $x_{n+1} = x_n - \frac{x_n^2 - 2}{2x_n}$। $x_0 = 1$ থেকে Python-এ চালালে ত্রুটিগুলো আসে মোটামুটি $8.6 \times 10^{-2}$, $2.5 \times 10^{-3}$, $2.1 \times 10^{-6}$, $1.6 \times 10^{-12}$ — অর্থাৎ প্রতি ধাপে সঠিক অঙ্কের সংখ্যা প্রায় দ্বিগুণ হয়।
 
    ![Blue curve y = f(x) with a red tangent line drawn at the point (x_n, f(x_n)); the tangent meets the x-axis at x_(n+1), the next Newton-Raphson guess](images/math-newton-raphson-tangent-step.png)
-   *Figure: One Newton-Raphson step — follow the tangent down to the x-axis. Source: Wikimedia Commons.*
+   *চিত্র: Newton-Raphson-এর একটি ধাপ — স্পর্শক ধরে নেমে x-অক্ষে যেখানে পৌঁছাবেন, সেটিই পরের মান। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong.**
-   - (b) $(a+b)/2$ — this is the bisection midpoint.
-   - (c) $x_{n+1} = f(x_n)$ — this is plain fixed-point iteration for $x = f(x)$, not Newton's formula.
-   - (d) None — wrong, because (a) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) $(a+b)/2$ — এটি bisection পদ্ধতির মধ্যবিন্দুর সূত্র।
+   - (c) $x_{n+1} = f(x_n)$ — এটি $x = f(x)$ আকারের সমীকরণের সাধারণ fixed-point iteration, Newton-এর সূত্র নয়।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam**
-   - Needs $f'(x)$; fails or misbehaves if $f'(x_n) = 0$ or close to 0.
-   - Convergence: **quadratic** (order 2) near a simple root; only linear at a repeated root.
-   - It is an *open* method: one starting guess, no bracket, no guarantee of convergence.
-   - Square root of $N$: $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$.
-   - Secant method replaces $f'(x_n)$ with the slope through the last two points.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - এই পদ্ধতিতে অন্তরজ $f'(x)$ লাগে; $f'(x_n) = 0$ বা শূন্যের খুব কাছাকাছি হলে পদ্ধতি ব্যর্থ হয় বা এলোমেলো আচরণ করে।
+   - সরল মূলের (simple root) কাছে অভিসরণ **quadratic** (order 2); পুনরাবৃত্ত মূলে (repeated root) তা শুধু linear।
+   - এটি একটি *open* পদ্ধতি: একটিমাত্র শুরুর মান লাগে, কোনো bracket নেই, তাই converge করার নিশ্চয়তাও নেই।
+   - $N$-এর বর্গমূল বের করার সূত্র: $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$।
+   - Secant পদ্ধতিতে $f'(x_n)$-এর বদলে শেষ দুটি বিন্দু দিয়ে যাওয়া রেখার ঢাল ব্যবহার করা হয়।
 
    </blockquote>
    </details>
@@ -993,30 +1043,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Quadratic.** Near a simple root, Newton-Raphson's new error is about a constant times the *square* of the old error ($e_{n+1} \approx C e_n^2$), so its order of convergence is 2.
+   **সঠিক উত্তর: (b) Quadratic।** সরল মূলের কাছে Newton-Raphson-এর নতুন ত্রুটি মোটামুটি আগের ত্রুটির *বর্গের* একটি ধ্রুবক গুণিতক ($e_{n+1} \approx C e_n^2$); তাই এর অভিসরণের ক্রম (order of convergence) 2।
 
-   **Why it is right.** *Order of convergence* $p$ means $e_{n+1} \approx C\,e_n^{\,p}$, where $e_n$ is the error at step $n$. For Newton-Raphson, a Taylor expansion around the root $r$ gives
+   **কেন এটিই সঠিক:**
+
+   *Order of convergence* $p$ মানে $e_{n+1} \approx C\,e_n^{\,p}$, যেখানে $e_n$ হলো $n$-তম ধাপের ত্রুটি। Newton-Raphson-এর ক্ষেত্রে মূল $r$-এর চারপাশে Taylor series দিয়ে বিস্তার করলে পাওয়া যায়
 
    $$e_{n+1} \approx \frac{f''(r)}{2f'(r)}\,e_n^2$$
 
-   So if the error is $10^{-3}$, the next one is around $10^{-6}$: the number of correct digits roughly doubles each step. A Python run on $x^2 - 2$ from $x_0 = 1$ confirms it: errors $2.5 \times 10^{-3} \rightarrow 2.1 \times 10^{-6} \rightarrow 1.6 \times 10^{-12}$.
+   অর্থাৎ ত্রুটি $10^{-3}$ হলে পরের ধাপে তা হবে প্রায় $10^{-6}$ — প্রতি ধাপে সঠিক অঙ্কের সংখ্যা প্রায় দ্বিগুণ। $x^2 - 2$-এর জন্য $x_0 = 1$ থেকে Python-এ চালিয়ে এটিই দেখা যায়: ত্রুটি $2.5 \times 10^{-3} \rightarrow 2.1 \times 10^{-6} \rightarrow 1.6 \times 10^{-12}$।
 
-   This speed needs a good starting guess, a *simple* root (not repeated), and $f'(r) \ne 0$.
+   তবে এই গতি পেতে হলে শুরুর মান ভালো হতে হবে, মূলটি *সরল* (পুনরাবৃত্ত নয়) হতে হবে, এবং $f'(r) \ne 0$ হতে হবে।
 
-   **Why the other options are wrong.**
-   - (a) Linear — that is bisection (and Newton-Raphson at a repeated root).
-   - (c) Cubic — methods like Halley's method reach order 3, not Newton-Raphson.
-   - (d) None — wrong, because (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Linear — এটি bisection-এর অভিসরণ (আর পুনরাবৃত্ত মূলে Newton-Raphson-এরও)।
+   - (c) Cubic — Halley পদ্ধতির মতো কিছু পদ্ধতি order 3-এ পৌঁছায়, Newton-Raphson নয়।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Order of convergence | Needs derivative? | Always converges? |
+   | পদ্ধতি | অভিসরণের ক্রম | অন্তরজ লাগে? | সবসময় converge করে? |
    |---|---|---|---|
-   | Bisection | 1 (linear) | No | Yes (bracketing) |
-   | Regula falsi | 1 (linear) | No | Yes (bracketing) |
-   | Fixed-point iteration | 1 (linear) | No | Only if $\lvert g'(x)\rvert < 1$ near the root |
-   | Secant | ≈ 1.618 (superlinear) | No | No |
-   | Newton-Raphson | 2 (quadratic) | Yes | No |
+   | Bisection | 1 (linear) | না | হ্যাঁ (bracketing) |
+   | Regula falsi | 1 (linear) | না | হ্যাঁ (bracketing) |
+   | Fixed-point iteration | 1 (linear) | না | শুধু মূলের কাছে $\lvert g'(x)\rvert < 1$ হলে |
+   | Secant | ≈ 1.618 (superlinear) | না | না |
+   | Newton-Raphson | 2 (quadratic) | হ্যাঁ | না |
 
    </blockquote>
    </details>
@@ -1033,27 +1085,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Derivative.** The secant method replaces the derivative $f'(x_n)$ in Newton's formula with the slope of the line through the last two points, so you never need to compute $f'(x)$.
+   **সঠিক উত্তর: (b) Derivative।** Secant পদ্ধতিতে Newton-এর সূত্রের অন্তরজ $f'(x_n)$-এর জায়গায় শেষ দুটি বিন্দু দিয়ে যাওয়া রেখার ঢাল বসানো হয়; তাই কখনোই $f'(x)$ হিসাব করতে হয় না।
 
-   **Why it is right.** A *secant* is a straight line through two points of a curve. Using the two latest guesses $x_{n-1}$ and $x_n$:
+   **কেন এটিই সঠিক:**
+
+   *Secant* হলো বক্ররেখার দুটি বিন্দু দিয়ে যাওয়া একটি সরলরেখা (ছেদক)। সবশেষ দুটি আনুমানিক মান $x_{n-1}$ ও $x_n$ নিয়ে সূত্রটি হয়:
 
    $$x_{n+1} = x_n - f(x_n)\,\frac{x_n - x_{n-1}}{f(x_n) - f(x_{n-1})}$$
 
-   The fraction $\frac{f(x_n) - f(x_{n-1})}{x_n - x_{n-1}}$ is a finite-difference estimate of $f'(x_n)$. This helps when the derivative is hard or impossible to find. The price: two starting guesses are needed, and convergence is a little slower — order about 1.618 (the golden ratio). Python on $x^2 - 2$ from 1 and 2: errors $4.2 \times 10^{-4} \rightarrow 2.1 \times 10^{-6} \rightarrow 3.2 \times 10^{-10}$.
+   এখানে $\frac{f(x_n) - f(x_{n-1})}{x_n - x_{n-1}}$ ভগ্নাংশটি আসলে $f'(x_n)$-এর একটি finite-difference আনুমানিক মান। অন্তরজ বের করা কঠিন বা অসম্ভব হলে এই পদ্ধতি খুব কাজে আসে। বিনিময়ে দুটি শুরুর মান লাগে, আর অভিসরণ সামান্য ধীর — ক্রম প্রায় 1.618 (golden ratio)। $x^2 - 2$-এর জন্য 1 ও 2 থেকে শুরু করে Python-এ ত্রুটি আসে $4.2 \times 10^{-4} \rightarrow 2.1 \times 10^{-6} \rightarrow 3.2 \times 10^{-10}$।
 
    ![Red curve f(x) with blue secant lines: the line through the points at x0 and x1 meets the x-axis at x2, and the next line through x1 and x2 gives x3](images/math-secant-method-iterations.png)
-   *Figure: Secant method — each new guess is where the line through the last two points meets the x-axis. Source: Wikimedia Commons.*
+   *চিত্র: Secant পদ্ধতি — শেষ দুটি বিন্দু দিয়ে যাওয়া রেখা x-অক্ষকে যেখানে কাটে, সেটিই নতুন আনুমানিক মান। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong.**
-   - (a) Initial guess — it needs *two* initial guesses.
-   - (c) Function value — every step uses $f(x_n)$ and $f(x_{n-1})$.
-   - (d) Iteration — it is an iterative method by nature.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Initial guess — উল্টো, এতে *দুটি* শুরুর মান লাগে।
+   - (c) Function value — প্রতি ধাপেই $f(x_n)$ ও $f(x_{n-1})$ ব্যবহার করা হয়।
+   - (d) Iteration — এটি স্বভাবতই একটি পুনরাবৃত্তিমূলক পদ্ধতি।
 
-   **Remember for the exam**
-   - Secant: 2 starting points, no derivative, order ≈ 1.618, may not converge (open method).
-   - Regula falsi uses the same secant-line formula but keeps the root bracketed (sign change), so it always converges, but only linearly.
-   - Newton-Raphson: 1 starting point, needs $f'$, order 2.
-   - Per step, secant needs 1 new function value; Newton needs $f$ and $f'$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Secant: 2টি শুরুর বিন্দু, অন্তরজ লাগে না, ক্রম ≈ 1.618, converge না-ও করতে পারে (open পদ্ধতি)।
+   - Regula falsi একই secant-রেখার সূত্র ব্যবহার করে, কিন্তু মূলকে bracket-এর (চিহ্ন পরিবর্তন) ভেতরে রাখে; তাই সবসময় converge করে, তবে শুধু linear গতিতে।
+   - Newton-Raphson: 1টি শুরুর বিন্দু, $f'$ লাগে, ক্রম 2।
+   - প্রতি ধাপে secant-এ 1টি নতুন ফাংশন-মান লাগে; Newton-এ লাগে $f$ ও $f'$ দুটোই।
 
    </blockquote>
    </details>
@@ -1070,34 +1124,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) First-order method.** Euler's method has a global error proportional to the step size $h$ ($O(h)$), so it is a first-order method.
+   **সঠিক উত্তর: (a) First-order method।** Euler পদ্ধতির সামগ্রিক ত্রুটি (global error) ধাপের দৈর্ঘ্য $h$-এর সমানুপাতিক ($O(h)$); তাই এটি প্রথম ক্রমের (first-order) পদ্ধতি।
 
-   **Why it is right.** Euler's method solves an initial value problem $y' = f(x, y)$, $y(x_0) = y_0$. From the current point, it walks a small step $h$ along the tangent line:
+   **কেন এটিই সঠিক:**
+
+   Euler পদ্ধতি দিয়ে প্রাথমিক মানের সমস্যা (initial value problem) $y' = f(x, y)$, $y(x_0) = y_0$ সমাধান করা হয়। বর্তমান বিন্দু থেকে স্পর্শক রেখা ধরে ছোট্ট একটি ধাপ $h$ এগোনো হয়:
 
    $$y_{n+1} = y_n + h\, f(x_n, y_n)$$
 
-   This is the Taylor series cut after the first-derivative term. The error made in one step (*local error*) is $O(h^2)$. Over the whole range there are about $1/h$ steps, so the *global error* is $O(h)$ — first order.
+   এটি আসলে Taylor series-কে প্রথম অন্তরজের পদের পরেই কেটে ফেলা। এক ধাপে যে ত্রুটি হয় (*local error*), তা $O(h^2)$। পুরো ব্যবধান জুড়ে প্রায় $1/h$টি ধাপ থাকে, তাই *global error* দাঁড়ায় $O(h)$ — অর্থাৎ প্রথম ক্রম।
 
-   Python test on $y' = y$, $y(0) = 1$, up to $x = 1$ (exact answer $e$): error 0.1245 with $h = 0.1$ and 0.0650 with $h = 0.05$. Halving $h$ only halves the error, the sign of a first-order method.
+   Python-এ $y' = y$, $y(0) = 1$ নিয়ে $x = 1$ পর্যন্ত পরীক্ষা (নির্ভুল উত্তর $e$): $h = 0.1$-এ ত্রুটি 0.1245, আর $h = 0.05$-এ 0.0650। $h$ অর্ধেক করলে ত্রুটিও শুধু অর্ধেক হয় — এটিই প্রথম ক্রমের পদ্ধতির লক্ষণ।
 
    ![Blue exact solution curve and a red broken line A0, A1, A2, A3, A4 made of short straight tangent steps that drift away from the curve](images/math-euler-method-tangent-steps.png)
-   *Figure: Euler's method follows short tangent steps; the red path drifts from the true blue curve. Source: Wikimedia Commons.*
+   *চিত্র: Euler পদ্ধতি ছোট ছোট স্পর্শক-ধাপ ধরে এগোয়; তাই লাল পথটি আসল নীল বক্ররেখা থেকে ধীরে ধীরে সরে যায়। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong.**
-   - (b) Second-order method — that is Modified Euler / Heun's method (RK2).
-   - (c) Fourth-order method — that is the classical Runge-Kutta method (RK4).
-   - (d) None — wrong, because (a) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Second-order method — এটি Modified Euler / Heun পদ্ধতি (RK2)।
+   - (c) Fourth-order method — এটি classical Runge-Kutta পদ্ধতি (RK4)।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Order | Function evaluations per step |
+   | পদ্ধতি | ক্রম (order) | প্রতি ধাপে ফাংশন হিসাবের সংখ্যা |
    |---|---|---|
    | Euler | 1 | 1 |
    | Modified Euler / Heun (RK2) | 2 | 2 |
    | Classical Runge-Kutta (RK4) | 4 | 4 |
 
-   - Euler = Runge-Kutta method of order 1.
-   - Simple but needs a very small $h$ for good accuracy.
+   - Euler পদ্ধতি = প্রথম ক্রমের Runge-Kutta পদ্ধতি।
+   - পদ্ধতিটি সহজ, কিন্তু ভালো নির্ভুলতার জন্য খুব ছোট $h$ লাগে।
 
    </blockquote>
    </details>
@@ -1114,26 +1170,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Runge-Kutta 2nd order.** Modified Euler's method (also called *Heun's method*) uses two slope evaluations per step and has global error $O(h^2)$, so it is a second-order Runge-Kutta method (RK2).
+   **সঠিক উত্তর: (a) Runge-Kutta 2nd order।** Modified Euler পদ্ধতি (যার আরেক নাম *Heun পদ্ধতি*) প্রতি ধাপে দুবার ঢাল হিসাব করে এবং এর সামগ্রিক ত্রুটি $O(h^2)$; তাই এটি দ্বিতীয় ক্রমের Runge-Kutta পদ্ধতি (RK2)।
 
-   **Why it is right.** Plain Euler uses only the slope at the start of the step. Modified Euler improves this:
-   - *Predictor*: take an Euler step to guess the end value, $\tilde{y} = y_n + h f(x_n, y_n)$.
-   - *Corrector*: average the slope at the start and the slope at the predicted end:
+   **কেন এটিই সঠিক:**
+
+   সাধারণ Euler পদ্ধতি শুধু ধাপের শুরুর বিন্দুর ঢাল ব্যবহার করে। Modified Euler এটিকে উন্নত করে দুই ভাগে:
+   - *Predictor* (অনুমান): প্রথমে একটি সাধারণ Euler ধাপ দিয়ে শেষ মানটি আন্দাজ করা হয়, $\tilde{y} = y_n + h f(x_n, y_n)$।
+   - *Corrector* (সংশোধন): এরপর শুরুর বিন্দুর ঢাল আর আন্দাজ করা শেষ বিন্দুর ঢালের গড় নেওয়া হয়:
 
    $$y_{n+1} = y_n + \frac{h}{2}\left[f(x_n, y_n) + f(x_{n+1}, \tilde{y})\right]$$
 
-   This fits the Runge-Kutta pattern with $k_1 = h f(x_n, y_n)$, $k_2 = h f(x_n + h, y_n + k_1)$, $y_{n+1} = y_n + \frac{1}{2}(k_1 + k_2)$. Python test on $y' = y$ from 0 to 1: error 0.0042 with $h = 0.1$ and 0.0011 with $h = 0.05$ — about 4 times smaller, confirming order 2.
+   এটি হুবহু Runge-Kutta-র ছাঁচে পড়ে: $k_1 = h f(x_n, y_n)$, $k_2 = h f(x_n + h, y_n + k_1)$, $y_{n+1} = y_n + \frac{1}{2}(k_1 + k_2)$। Python-এ $y' = y$ নিয়ে 0 থেকে 1 পর্যন্ত পরীক্ষা: $h = 0.1$-এ ত্রুটি 0.0042, $h = 0.05$-এ 0.0011 — প্রায় 4 গুণ কম, অর্থাৎ ক্রম সত্যিই 2।
 
-   **Why the other options are wrong.**
-   - (b) Runge-Kutta 4th order — RK4 uses four slopes and is fourth order.
-   - (c) Trapezoidal rule — the averaging of two slopes comes from the trapezoidal idea, but the trapezoidal rule itself is a numerical *integration* formula (or an implicit ODE method), not the name of this explicit method.
-   - (d) Gauss method — refers to Gaussian elimination or Gauss quadrature, unrelated.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Runge-Kutta 4th order — RK4 চারটি ঢাল ব্যবহার করে এবং চতুর্থ ক্রমের।
+   - (c) Trapezoidal rule — দুই ঢালের গড় নেওয়ার ধারণাটি trapezoidal ভাবনা থেকে এসেছে ঠিকই, কিন্তু trapezoidal rule নিজে একটি সংখ্যাগত *যোগজীকরণের* (numerical integration) সূত্র (অথবা একটি implicit ODE পদ্ধতি); এই explicit পদ্ধতির নাম নয়।
+   - (d) Gauss method — এটি বলতে Gaussian elimination বা Gauss quadrature বোঝায়; এর সঙ্গে কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
-   - Euler = RK1; Modified Euler / Heun = RK2; classical RK4 = fourth order.
-   - Modified Euler is a *predictor-corrector* method.
-   - Some books call the *midpoint method* "modified Euler" too; it is also RK2.
-   - Local error of RK2: $O(h^3)$; global error: $O(h^2)$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Euler = RK1; Modified Euler / Heun = RK2; classical RK4 = চতুর্থ ক্রম।
+   - Modified Euler একটি *predictor-corrector* পদ্ধতি।
+   - কিছু বইয়ে *midpoint* পদ্ধতিকেও "modified Euler" বলা হয়; সেটিও RK2।
+   - RK2-এর local error: $O(h^3)$; global error: $O(h^2)$।
 
    </blockquote>
    </details>
@@ -1150,26 +1208,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Both.** Classical Runge-Kutta (RK4) gives fourth-order accuracy using only four simple function evaluations per step and no derivatives, so it balances high accuracy with a reasonable computing cost. (Some books stress only "high accuracy"; "low cost" here means cheap compared with other methods of the same accuracy, such as Taylor-series methods.)
+   **সঠিক উত্তর: (c) Both।** Classical Runge-Kutta (RK4) প্রতি ধাপে মাত্র চারটি সহজ ফাংশন-হিসাব দিয়ে, কোনো অন্তরজ ছাড়াই, চতুর্থ ক্রমের নির্ভুলতা দেয়; তাই এতে উচ্চ নির্ভুলতা আর যুক্তিসংগত হিসাব-খরচের চমৎকার ভারসাম্য আছে। (কিছু বই শুধু "উচ্চ নির্ভুলতা"-র উপর জোর দেয়; এখানে "low cost" মানে একই নির্ভুলতার অন্য পদ্ধতির — যেমন Taylor series পদ্ধতির — তুলনায় সস্তা।)
 
-   **Why it is right.** RK4 takes four slope samples inside each step and combines them with weights 1, 2, 2, 1:
+   **কেন এটিই সঠিক:**
+
+   RK4 প্রতিটি ধাপের ভেতরে চারবার ঢাল মেপে নেয়, তারপর 1, 2, 2, 1 ভার (weight) দিয়ে সেগুলো মেলায়:
 
    $$k_1 = h f(x_n, y_n), \quad k_2 = h f\!\left(x_n + \tfrac{h}{2}, y_n + \tfrac{k_1}{2}\right)$$
    $$k_3 = h f\!\left(x_n + \tfrac{h}{2}, y_n + \tfrac{k_2}{2}\right), \quad k_4 = h f(x_n + h, y_n + k_3)$$
    $$y_{n+1} = y_n + \tfrac{1}{6}(k_1 + 2k_2 + 2k_3 + k_4)$$
 
-   Its global error is $O(h^4)$. Python test on $y' = y$ from 0 to 1 with $h = 0.1$: RK4 error $2.1 \times 10^{-6}$ versus Euler's 0.12. To match that with Euler you would need about 650,000 steps (Python check) instead of RK4's 10 steps of 4 evaluations each, so RK4 is far cheaper for the same accuracy. It also needs no derivatives of $f$, unlike a fourth-order Taylor method.
+   এর সামগ্রিক ত্রুটি $O(h^4)$। Python-এ $y' = y$ নিয়ে 0 থেকে 1 পর্যন্ত $h = 0.1$-এ পরীক্ষা: RK4-এর ত্রুটি $2.1 \times 10^{-6}$, যেখানে Euler-এর 0.12। Euler দিয়ে এই নির্ভুলতা পেতে প্রায় 650,000টি ধাপ লাগত (Python দিয়ে যাচাই করা), অথচ RK4-এ লাগে মাত্র 10টি ধাপ, প্রতিটিতে 4টি হিসাব। তাই একই নির্ভুলতার জন্য RK4 অনেক সস্তা। তা ছাড়া চতুর্থ ক্রমের Taylor পদ্ধতির মতো এতে $f$-এর কোনো অন্তরজও লাগে না।
 
-   **Why the other options are wrong.**
-   - (a) High accuracy — true, but only half the reason; the book's key wants both.
-   - (b) Low cost — also only half; on its own, Euler is cheaper per step.
-   - (d) None — wrong, both reasons apply.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) High accuracy — কথাটি সত্য, কিন্তু কারণের অর্ধেক মাত্র; বইয়ের উত্তরে দুটোই চাওয়া হয়েছে।
+   - (b) Low cost — এটিও অর্ধেক কারণ; শুধু প্রতি ধাপের খরচ ধরলে Euler আরও সস্তা।
+   - (d) None — ভুল, দুটো কারণই খাটে।
 
-   **Remember for the exam**
-   - RK4: 4 function evaluations per step; local error $O(h^5)$, global error $O(h^4)$.
-   - Weights 1, 2, 2, 1, divided by 6 (like Simpson's rule).
-   - RK methods are *single-step* methods: they need only the previous point, so they are *self-starting*.
-   - Multi-step methods (Adams-Bashforth, Milne) often use RK4 to compute their first few starting values.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - RK4: প্রতি ধাপে 4টি ফাংশন-হিসাব; local error $O(h^5)$, global error $O(h^4)$।
+   - ভার 1, 2, 2, 1, তারপর 6 দিয়ে ভাগ (Simpson's rule-এর মতো)।
+   - RK পদ্ধতিগুলো *single-step*: শুধু আগের বিন্দুটি লাগে, তাই এরা *self-starting* (নিজে থেকেই শুরু করতে পারে)।
+   - Multi-step পদ্ধতিগুলো (Adams-Bashforth, Milne) প্রায়ই প্রথম কয়েকটি শুরুর মান বের করতে RK4 ব্যবহার করে।
 
    </blockquote>
    </details>
@@ -1186,34 +1246,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) O(h²).** In one step, Euler's method drops every Taylor-series term after the first derivative, and the first dropped term has $h^2$ in it.
+   **সঠিক উত্তর: (a) O(h²)।** এক ধাপে Euler পদ্ধতি Taylor series-এর প্রথম অন্তরজের পরের সব পদ বাদ দেয়, আর বাদ পড়া প্রথম পদেই থাকে $h^2$।
 
-   Euler's method solves an ordinary differential equation (ODE) $y' = f(x, y)$ step by step. From a known point it walks along the tangent line for a small distance $h$ (the *step size*):
+   Euler পদ্ধতি সাধারণ অন্তরকলজ সমীকরণ (ODE) $y' = f(x, y)$-কে ধাপে ধাপে সমাধান করে। একটি জানা বিন্দু থেকে স্পর্শক রেখা ধরে ছোট্ট একটি দূরত্ব $h$ (*step size* বা ধাপের দৈর্ঘ্য) এগোনো হয়:
 
    $y_{n+1} = y_n + h\,f(x_n, y_n)$
 
-   The exact solution, written as a Taylor series, is $y(x+h) = y(x) + h\,y'(x) + \frac{h^2}{2}y''(x) + \dots$. Euler keeps only the first two terms. The *local truncation error* is the error made in **one** step, so it equals the first missing term, $\frac{h^2}{2}y''$, which is **O(h²)**.
+   আসল সমাধানকে Taylor series-এ লিখলে $y(x+h) = y(x) + h\,y'(x) + \frac{h^2}{2}y''(x) + \dots$। Euler শুধু প্রথম দুটি পদ রাখে। *Local truncation error* হলো **এক** ধাপে হওয়া ত্রুটি, তাই এটি প্রথম বাদ পড়া পদ $\frac{h^2}{2}y''$-এর সমান, অর্থাৎ **O(h²)**।
 
    ![Euler's method: red polygon of tangent-line steps A0 to A4 drifting away from the blue exact solution curve](images/math-euler-method-tangent-steps.png)
-   *Figure: Euler's method follows tangent lines (red), so it slowly drifts from the true curve (blue). Source: Wikimedia Commons.*
+   *চিত্র: Euler পদ্ধতি স্পর্শক রেখা (লাল) ধরে চলে, তাই আসল বক্ররেখা (নীল) থেকে ধীরে ধীরে সরে যায়। উৎস: Wikimedia Commons।*
 
-   Check: for $y' = y$, halving $h$ from 0.1 to 0.05 cut the one-step error by about 4 times ($2^2$), but cut the error at $x = 1$ only by about 2 times ($2^1$).
+   যাচাই: $y' = y$-এর জন্য $h$-কে 0.1 থেকে 0.05 করলে এক ধাপের ত্রুটি প্রায় 4 গুণ ($2^2$) কমে, কিন্তু $x = 1$-এ মোট ত্রুটি কমে মাত্র প্রায় 2 গুণ ($2^1$)।
 
-   **Why the other options are wrong:**
-   - (b) O(h) is the **global** error of Euler, not the local one. About $1/h$ steps each add $h^2$, giving $h$ in total.
-   - (c) O(h³) is the local error of second-order methods such as Heun's (modified Euler) method.
-   - (d) O(h⁴) is not linked to Euler at all.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) O(h) — এটি Euler-এর **global** (সামগ্রিক) ত্রুটি, local নয়। প্রায় $1/h$টি ধাপের প্রতিটি $h^2$ পরিমাণ ত্রুটি যোগ করে, ফলে মোট দাঁড়ায় $h$।
+   - (c) O(h³) — এটি Heun (modified Euler)-এর মতো দ্বিতীয় ক্রমের পদ্ধতির local ত্রুটি।
+   - (d) O(h⁴) — Euler-এর সঙ্গে এর কোনো সম্পর্কই নেই।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Local error | Global error (order) |
+   | পদ্ধতি | Local ত্রুটি | Global ত্রুটি (ক্রম) |
    |---|---|---|
-   | Euler | O(h²) | O(h) — 1st order |
-   | Modified Euler / Heun / RK2 | O(h³) | O(h²) — 2nd order |
-   | Runge-Kutta 4th order (RK4) | O(h⁵) | O(h⁴) — 4th order |
+   | Euler | O(h²) | O(h) — প্রথম ক্রম |
+   | Modified Euler / Heun / RK2 | O(h³) | O(h²) — দ্বিতীয় ক্রম |
+   | Runge-Kutta 4th order (RK4) | O(h⁵) | O(h⁴) — চতুর্থ ক্রম |
 
-   - Rule: global order = local order − 1.
-   - Euler is the simplest one-step method, but the least accurate.
+   - নিয়ম: global ক্রম = local ক্রম − 1।
+   - Euler সবচেয়ে সহজ one-step পদ্ধতি, কিন্তু সবচেয়ে কম নির্ভুল।
 
    </blockquote>
    </details>
@@ -1230,9 +1290,9 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) O(h⁵).** RK4 matches the Taylor series of the true solution up to the $h^4$ term, so the error in one step starts at $h^5$.
+   **সঠিক উত্তর: (d) O(h⁵)।** RK4 আসল সমাধানের Taylor series-এর সঙ্গে $h^4$ পদ পর্যন্ত মিলে যায়, তাই এক ধাপের ত্রুটি শুরু হয় $h^5$ থেকে।
 
-   The *Runge-Kutta 4th order method* (RK4) is a popular way to solve an ODE $y' = f(x, y)$. In every step it computes four slopes and takes a weighted average:
+   *Runge-Kutta 4th order* পদ্ধতি (RK4) ODE $y' = f(x, y)$ সমাধানের একটি জনপ্রিয় উপায়। প্রতি ধাপে এটি চারটি ঢাল হিসাব করে, তারপর তাদের ভারযুক্ত গড় (weighted average) নেয়:
 
    - $k_1 = f(x_n, y_n)$
    - $k_2 = f(x_n + h/2,\; y_n + h k_1/2)$
@@ -1240,20 +1300,20 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $k_4 = f(x_n + h,\; y_n + h k_3)$
    - $y_{n+1} = y_n + \frac{h}{6}(k_1 + 2k_2 + 2k_3 + k_4)$
 
-   This average agrees with the exact Taylor series through the $h^4$ term. The first term it misses has $h^5$, so the **local truncation error** (error in one step) is **O(h⁵)**. Over a whole interval you take about $1/h$ steps, so the **global error** is O(h⁴). That is why it is called a *fourth-order* method.
+   এই গড় আসল Taylor series-এর সঙ্গে $h^4$ পদ পর্যন্ত হুবহু মেলে। প্রথম যে পদটি বাদ পড়ে তাতে $h^5$ আছে, তাই **local truncation error** (এক ধাপের ত্রুটি) **O(h⁵)**। পুরো ব্যবধানে প্রায় $1/h$টি ধাপ নিতে হয়, ফলে **global error** হয় O(h⁴)। এ কারণেই একে *চতুর্থ ক্রমের* (fourth-order) পদ্ধতি বলে।
 
-   Check: for $y' = y$, halving $h$ from 0.1 to 0.05 cut the one-step error by about 32 times ($2^5$) and the error at $x = 1$ by about 16 times ($2^4$).
+   যাচাই: $y' = y$-এর জন্য $h$-কে 0.1 থেকে 0.05 করলে এক ধাপের ত্রুটি প্রায় 32 গুণ ($2^5$) কমে, আর $x = 1$-এ মোট ত্রুটি কমে প্রায় 16 গুণ ($2^4$)।
 
-   **Why the other options are wrong:**
-   - (a) O(h²) is the local error of Euler's method.
-   - (b) O(h³) is the local error of second-order methods (Heun, RK2).
-   - (c) O(h⁴) is RK4's **global** error, not its local error.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) O(h²) — এটি Euler পদ্ধতির local ত্রুটি।
+   - (b) O(h³) — এটি দ্বিতীয় ক্রমের পদ্ধতির (Heun, RK2) local ত্রুটি।
+   - (c) O(h⁴) — এটি RK4-এর **global** ত্রুটি, local নয়।
 
-   **Remember for the exam:**
-   - Local error O(h^(p+1)) means global error O(h^p); the method is called order *p*.
-   - RK4 needs **4 function evaluations per step** and no derivatives of f.
-   - Euler = RK1, Heun / modified Euler = RK2, classical RK = RK4.
-   - RK methods are *single-step* (self-starting); Adams and Milne methods are *multistep*.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Local ত্রুটি O(h^(p+1)) হলে global ত্রুটি O(h^p); তখন পদ্ধতিটিকে *p* ক্রমের বলা হয়।
+   - RK4-এ **প্রতি ধাপে 4টি ফাংশন-হিসাব** লাগে, f-এর কোনো অন্তরজ লাগে না।
+   - Euler = RK1, Heun / modified Euler = RK2, classical RK = RK4।
+   - RK পদ্ধতিগুলো *single-step* (self-starting); Adams ও Milne পদ্ধতি *multistep*।
 
    </blockquote>
    </details>
@@ -1270,24 +1330,24 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Curve fitting.** The least squares method finds the curve that best follows a set of data points.
+   **সঠিক উত্তর: (c) Curve fitting।** Least squares পদ্ধতি একগুচ্ছ উপাত্ত-বিন্দুকে (data points) সবচেয়ে ভালোভাবে অনুসরণ করে এমন বক্ররেখা খুঁজে বের করে।
 
-   Real data from experiments are noisy, so the points never lie exactly on one line or curve. *Curve fitting* means choosing a simple formula (a straight line, a parabola, an exponential) that passes as close as possible to all the points.
+   পরীক্ষা-নিরীক্ষা থেকে পাওয়া আসল উপাত্তে সবসময় কিছু এলোমেলো গোলমাল (noise) থাকে, তাই বিন্দুগুলো কখনো হুবহু একটি রেখা বা বক্ররেখার উপর পড়ে না। *Curve fitting* মানে এমন একটি সহজ সূত্র (সরলরেখা, পরাবৃত্ত বা exponential) বেছে নেওয়া, যা সব বিন্দুর যত কাছ দিয়ে সম্ভব যায়।
 
-   The least squares method does this by looking at the *residual* of each point. A residual is the vertical gap between the data value and the curve: $e_i = y_i - f(x_i)$. The method picks the curve's constants so that the **sum of the squares of the residuals**, $S = \sum e_i^2$, is as small as possible. Squaring makes every gap positive and punishes big gaps more.
+   Least squares পদ্ধতি এ কাজটি করে প্রতিটি বিন্দুর *residual* (অবশেষ) দেখে। Residual হলো উপাত্তের মান আর বক্ররেখার মানের মধ্যে খাড়া দূরত্ব: $e_i = y_i - f(x_i)$। পদ্ধতিটি বক্ররেখার ধ্রুবকগুলো এমনভাবে বেছে নেয়, যাতে **residual-গুলোর বর্গের যোগফল** $S = \sum e_i^2$ সবচেয়ে ছোট হয়। বর্গ করলে সব দূরত্ব ধনাত্মক হয়ে যায়, আর বড় দূরত্বগুলো বেশি শাস্তি পায়।
 
-   **Why the other options are wrong:**
-   - (a) Differentiation from data uses finite differences (Newton's forward/backward formulas), not least squares.
-   - (b) Integration from data uses the trapezoidal rule or Simpson's rules.
-   - (d) ODEs are solved by Euler, Runge-Kutta, Milne and similar methods.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) উপাত্ত থেকে অন্তরীকরণ (differentiation) করতে finite difference (Newton-এর forward/backward সূত্র) ব্যবহার হয়, least squares নয়।
+   - (b) উপাত্ত থেকে যোগজীকরণ (integration) করতে trapezoidal rule বা Simpson's rule ব্যবহার হয়।
+   - (d) ODE সমাধান করা হয় Euler, Runge-Kutta, Milne ইত্যাদি পদ্ধতিতে।
 
-   **Remember for the exam:**
-   - Least squares = **minimise Σ(residual)²**.
-   - Setting the partial derivatives of S to zero gives the **normal equations**.
-   - Straight line $y = a + bx$ has 2 normal equations; parabola $y = a + bx + cx^2$ has 3.
-   - Exponential and power curves are first made linear by taking logarithms.
-   - *Interpolation* passes exactly through every point; *curve fitting* only passes close to them.
-   - The method was given by Gauss and Legendre.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Least squares = **Σ(residual)² সর্বনিম্ন করা**।
+   - S-এর আংশিক অন্তরজগুলোকে (partial derivatives) শূন্য ধরলে পাওয়া যায় **normal equations**।
+   - সরলরেখা $y = a + bx$-এর জন্য 2টি normal equation; পরাবৃত্ত $y = a + bx + cx^2$-এর জন্য 3টি।
+   - Exponential ও power বক্ররেখাকে প্রথমে logarithm নিয়ে রৈখিক (linear) করা হয়।
+   - *Interpolation*-এ বক্ররেখা প্রতিটি বিন্দু দিয়ে হুবহু যায়; *curve fitting*-এ শুধু কাছ দিয়ে যায়।
+   - পদ্ধতিটি দিয়েছিলেন Gauss ও Legendre।
 
    </blockquote>
    </details>
@@ -1304,36 +1364,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Minimizing sum of squared residuals.** The normal equations are what you get when you set the derivatives of $S = \sum e_i^2$ equal to zero.
+   **সঠিক উত্তর: (b) Minimizing sum of squared residuals।** $S = \sum e_i^2$-এর অন্তরজগুলোকে শূন্যের সমান ধরলেই normal equations পাওয়া যায়।
 
-   Suppose we fit a straight line $y = a + bx$ to $n$ points. The *residual* of point $i$ is $e_i = y_i - (a + bx_i)$. The least squares method wants the smallest possible value of
+   ধরুন $n$টি বিন্দুর মধ্য দিয়ে একটি সরলরেখা $y = a + bx$ বসাতে চাই। বিন্দু $i$-এর *residual* হলো $e_i = y_i - (a + bx_i)$। Least squares পদ্ধতি চায় নিচের রাশিটির মান যত সম্ভব ছোট হোক:
 
    $S = \sum (y_i - a - bx_i)^2$
 
-   At a minimum, both partial derivatives are zero: $\partial S/\partial a = 0$ and $\partial S/\partial b = 0$. Working these out gives the two **normal equations**:
+   সর্বনিম্ন বিন্দুতে দুটি আংশিক অন্তরজই শূন্য হয়: $\partial S/\partial a = 0$ এবং $\partial S/\partial b = 0$। এগুলো কষে পাওয়া যায় দুটি **normal equation**:
 
    - $\sum y = na + b\sum x$
    - $\sum xy = a\sum x + b\sum x^2$
 
-   **Example** (the four points in the figure): (1, 6), (2, 5), (3, 7), (4, 10). Here $n = 4$, $\sum x = 10$, $\sum y = 28$, $\sum x^2 = 30$, $\sum xy = 77$.
+   **উদাহরণ** (চিত্রের চারটি বিন্দু): (1, 6), (2, 5), (3, 7), (4, 10)। এখানে $n = 4$, $\sum x = 10$, $\sum y = 28$, $\sum x^2 = 30$, $\sum xy = 77$।
 
    - $28 = 4a + 10b$
    - $77 = 10a + 30b$
 
-   Solving gives $b = 1.4$, $a = 3.5$, so the best line is $y = 3.5 + 1.4x$. The squared residuals add up to 4.2, and no other line gives less.
+   সমাধান করলে $b = 1.4$, $a = 3.5$; অর্থাৎ সবচেয়ে ভালো রেখা $y = 3.5 + 1.4x$। Residual-গুলোর বর্গের যোগফল 4.2, এবং অন্য কোনো রেখায় এর চেয়ে কম পাওয়া যায় না।
 
    ![Four red data points, a blue best-fit straight line, and green vertical segments showing the residuals](images/math-least-squares-residuals-best-fit-line.png)
-   *Figure: The green vertical gaps are the residuals; least squares makes the sum of their squares smallest. Source: Wikimedia Commons.*
+   *চিত্র: সবুজ খাড়া দূরত্বগুলোই residual; least squares এদের বর্গের যোগফলকে সবচেয়ে ছোট করে। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong:**
-   - (a) Plain residuals can be positive or negative and cancel out, so a bad line can still have a sum of zero.
-   - (c) Maximizing residuals gives the worst fit, not the best.
-   - (d) None is wrong because (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) শুধু residual যোগ করলে ধনাত্মক আর ঋণাত্মক মানগুলো একে অপরকে কাটাকাটি করে; ফলে একটি খারাপ রেখারও যোগফল শূন্য হতে পারে।
+   - (c) Residual সর্বোচ্চ করলে সবচেয়ে খারাপ রেখা পাওয়া যায়, সবচেয়ে ভালোটি নয়।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   **Remember for the exam:**
-   - Number of normal equations = number of unknown constants.
-   - The least squares line always passes through the mean point $(\bar{x}, \bar{y})$.
-   - In matrix form the normal equations are $A^T A\,x = A^T b$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Normal equation-এর সংখ্যা = অজানা ধ্রুবকের সংখ্যা।
+   - Least squares রেখা সবসময় গড় বিন্দু $(\bar{x}, \bar{y})$ দিয়ে যায়।
+   - Matrix আকারে normal equations হলো $A^T A\,x = A^T b$।
 
    </blockquote>
    </details>
@@ -1350,35 +1410,38 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) y = ax + b.** A straight line is a polynomial of degree 1, and $y = ax + b$ is its general form.
+   **সঠিক উত্তর: (a) y = ax+b।** সরলরেখা হলো 1 ঘাতের বহুপদী (polynomial), আর $y = ax + b$ তার সাধারণ রূপ।
 
-   In *least squares fitting of a straight line* (also called *linear regression*) we look for the slope $a$ and the intercept $b$ that make the sum of squared vertical gaps between the points and the line as small as possible. Because the line has only two unknown constants, we get two normal equations:
+   *সরলরেখার least squares fitting*-এ (যার আরেক নাম *linear regression*) আমরা এমন ঢাল $a$ ও ছেদক (intercept) $b$ খুঁজি, যাতে বিন্দুগুলো থেকে রেখার খাড়া দূরত্বগুলোর বর্গের যোগফল সবচেয়ে ছোট হয়। রেখাটিতে অজানা ধ্রুবক মাত্র দুটি, তাই normal equation-ও দুটি:
 
    - $\sum y = a\sum x + nb$
    - $\sum xy = a\sum x^2 + b\sum x$
 
-   Solving them gives the formulas
+   এগুলো সমাধান করে পাওয়া যায় এই সূত্র:
 
    $a = \dfrac{n\sum xy - \sum x \sum y}{n\sum x^2 - (\sum x)^2}, \quad b = \bar{y} - a\bar{x}$
 
-   Example: for (1, 6), (2, 5), (3, 7), (4, 10) these give $a = 28/20 = 1.4$ and $b = 7 - 1.4 \times 2.5 = 3.5$.
+   উদাহরণ: (1, 6), (2, 5), (3, 7), (4, 10) বিন্দুগুলোর জন্য সূত্র দুটি দেয় $a = 28/20 = 1.4$ এবং $b = 7 - 1.4 \times 2.5 = 3.5$।
 
-   **Why the other options are wrong:**
-   - (b) $y = ax^2 + bx + c$ is a **parabola** (second-degree curve), not a straight line. It needs 3 normal equations.
-   - (c) $y = ae^x$ is an **exponential** curve.
-   - (d) None is wrong because (a) is correct.
+   ![Four red data points, a blue best-fit straight line, and green vertical segments showing the residuals](images/math-least-squares-residuals-best-fit-line.png)
+   *চিত্র: এই চারটি বিন্দুর জন্য least squares রেখা $y = 1.4x + 3.5$; সবুজ খাড়া দাগগুলো residual। উৎস: Wikimedia Commons।*
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) $y = ax^2 + bx + c$ হলো একটি **পরাবৃত্ত** (parabola, দ্বিঘাত বক্ররেখা), সরলরেখা নয়। এর জন্য 3টি normal equation লাগে।
+   - (c) $y = ae^x$ একটি **exponential** বক্ররেখা।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   | Curve | Form | Normal equations |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | বক্ররেখা | রূপ | Normal equation |
    |---|---|---|
-   | Straight line | y = a + bx | 2 |
-   | Parabola | y = a + bx + cx² | 3 |
-   | Exponential | y = ae^(bx) | take ln, then 2 |
-   | Power | y = ax^b | take log, then 2 |
+   | সরলরেখা | y = a + bx | 2টি |
+   | পরাবৃত্ত (Parabola) | y = a + bx + cx² | 3টি |
+   | Exponential | y = ae^(bx) | ln নিয়ে, তারপর 2টি |
+   | Power | y = ax^b | log নিয়ে, তারপর 2টি |
 
-   - The fitted line passes through $(\bar{x}, \bar{y})$.
-   - The slope $a$ is the *regression coefficient of y on x*.
+   - বসানো রেখাটি সবসময় $(\bar{x}, \bar{y})$ বিন্দু দিয়ে যায়।
+   - ঢাল $a$-কে বলে *x-এর উপর y-এর regression coefficient* (নির্ভরাঙ্ক)।
 
    </blockquote>
    </details>
@@ -1395,38 +1458,38 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Linear form.** Taking the natural log of both sides turns $y = ae^{bx}$ into a straight-line equation.
+   **সঠিক উত্তর: (a) Linear form।** দুই পাশের স্বাভাবিক লগারিদম (natural log) নিলে $y = ae^{bx}$ একটি সরলরেখার সমীকরণে পরিণত হয়।
 
-   The curve $y = ae^{bx}$ is not a straight line, so the normal equations for a line cannot be used directly. The trick is to take $\ln$ (natural logarithm) of both sides:
+   $y = ae^{bx}$ বক্ররেখাটি সরলরেখা নয়, তাই সরলরেখার normal equations সরাসরি এতে খাটানো যায় না। কৌশলটি হলো দুই পাশের $\ln$ (natural logarithm) নেওয়া:
 
    $\ln y = \ln a + bx$
 
-   Now rename: $Y = \ln y$, $A = \ln a$. The equation becomes
+   এখন নতুন নাম দিন: $Y = \ln y$, $A = \ln a$। সমীকরণটি দাঁড়ায়
 
    $Y = A + bx$
 
-   This is a straight line in $x$ and $Y$. So the steps are:
+   এটি $x$ ও $Y$-এর মধ্যে একটি সরলরেখা। তাই ধাপগুলো হলো:
 
-   - Step 1: Replace every data value $y_i$ by $Y_i = \ln y_i$.
-   - Step 2: Fit the straight line $Y = A + bx$ with the usual two normal equations.
-   - Step 3: Get back $a = e^A$.
+   - ধাপ ১: প্রতিটি উপাত্ত $y_i$-এর বদলে $Y_i = \ln y_i$ বসান।
+   - ধাপ ২: সাধারণ দুটি normal equation দিয়ে সরলরেখা $Y = A + bx$ বসান।
+   - ধাপ ৩: $a = e^A$ থেকে আসল $a$ ফিরিয়ে আনুন।
 
-   Check: data made from $y = 3e^{0.5x}$ for $x = 1$ to 5, fitted this way, gave back $a = 3.000$ and $b = 0.500$.
+   যাচাই: $x = 1$ থেকে 5 পর্যন্ত $y = 3e^{0.5x}$ থেকে তৈরি উপাত্তে এভাবে fitting করলে ঠিক $a = 3.000$ এবং $b = 0.500$ ফেরত আসে।
 
-   **Why the other options are wrong:**
-   - (b) Quadratic form would need an $x^2$ term; taking logs does not create one.
-   - (c) Cubic form would need an $x^3$ term, which never appears.
-   - (d) None is wrong because (a) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Quadratic form হতে হলে $x^2$ পদ লাগত; লগ নিলে এমন কোনো পদ তৈরি হয় না।
+   - (c) Cubic form হতে হলে $x^3$ পদ লাগত, যা এখানে কখনো আসে না।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Curve | Take | Linear form |
+   | বক্ররেখা | যা নিতে হবে | রৈখিক রূপ |
    |---|---|---|
    | y = ae^(bx) | ln | ln y = ln a + bx |
    | y = ab^x | log | log y = log a + x log b |
    | y = ax^b | log | log y = log a + b log x |
 
-   - This trick fits the logs, so it minimises errors in $\ln y$, not in $y$ itself. It is a good, simple approximation.
+   - এই কৌশলে লগের মানগুলোর উপর fitting হয়, তাই ত্রুটি সর্বনিম্ন হয় $\ln y$-তে, সরাসরি $y$-তে নয়। তবু এটি একটি ভালো ও সহজ আনুমানিক পদ্ধতি।
 
    </blockquote>
    </details>
@@ -1443,25 +1506,25 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Reduces random error effect.** Least squares uses all the data points together, so random ups and downs in single measurements tend to cancel out.
+   **সঠিক উত্তর: (a) Reduces random error effect।** Least squares সব উপাত্ত-বিন্দু একসঙ্গে ব্যবহার করে, তাই আলাদা আলাদা পরিমাপের এলোমেলো ওঠানামা একে অপরকে অনেকটাই কাটাকাটি করে দেয়।
 
-   Every measurement has *random error*: small, unpredictable mistakes that push a value a little too high or too low. If you draw a line through only two chosen points, any error in those two points goes straight into your answer. The least squares method instead balances **all** points at once by making the sum of squared residuals as small as possible. Points that are too high and points that are too low pull the line in opposite directions, so the noise is averaged out and the best overall trend remains.
+   প্রতিটি পরিমাপেই কিছু *random error* (দৈব ত্রুটি) থাকে: ছোট ছোট, অনুমান-অযোগ্য ভুল, যা মানকে একটু বেশি বা একটু কম করে দেয়। যদি মাত্র দুটি বেছে নেওয়া বিন্দু দিয়ে রেখা টানেন, তবে ওই দুটি বিন্দুর যেকোনো ভুল সরাসরি আপনার উত্তরে ঢুকে যাবে। Least squares পদ্ধতি বরং residual-এর বর্গের যোগফল সর্বনিম্ন করে **সব** বিন্দুর মধ্যে একসঙ্গে ভারসাম্য আনে। যে বিন্দুগুলো বেশি উঁচুতে আর যেগুলো বেশি নিচে, তারা রেখাকে উল্টো দিকে টানে; ফলে গোলমাল গড়ে মিলিয়ে যায় এবং সবচেয়ে ভালো সামগ্রিক প্রবণতাটি থেকে যায়।
 
-   Other advantages:
+   আরও কিছু সুবিধা:
 
-   - It gives one unique, objective answer; two people using the same data get the same line.
-   - The constants come from simple formulas (the normal equations).
-   - It works for lines, parabolas and, after taking logs, exponential and power curves.
+   - এটি একটিই, নিরপেক্ষ উত্তর দেয়; একই উপাত্ত নিয়ে দুজন কাজ করলে দুজনেই একই রেখা পাবেন।
+   - ধ্রুবকগুলো সহজ সূত্র (normal equations) থেকেই বের হয়।
+   - সরলরেখা, পরাবৃত্ত, আর লগ নেওয়ার পর exponential ও power বক্ররেখা — সবকিছুতেই এটি কাজ করে।
 
-   **Why the other options are wrong:**
-   - (b) It does not increase error; it gives the smallest possible total squared error.
-   - (c) "Approximate only" is a feature of any curve fit, not an advantage.
-   - (d) None is wrong because (a) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) এটি ত্রুটি বাড়ায় না; বরং সম্ভাব্য সবচেয়ে কম মোট বর্গ-ত্রুটি দেয়।
+   - (c) "Approximate only" যেকোনো curve fitting-এরই বৈশিষ্ট্য, কোনো সুবিধা নয়।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam:**
-   - **Limitation:** squaring makes large errors count heavily, so the method is **sensitive to outliers** (one wild point can pull the line).
-   - It cannot remove *systematic error* (a constant bias, such as a badly calibrated meter).
-   - Least squares fitting ≠ interpolation: the fitted curve need not pass through any data point.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - **সীমাবদ্ধতা:** বর্গ করার ফলে বড় ত্রুটিগুলো অনেক বেশি গুরুত্ব পায়, তাই পদ্ধতিটি **outlier-এর প্রতি সংবেদনশীল** (একটিমাত্র অস্বাভাবিক বিন্দুও রেখাকে টেনে সরিয়ে দিতে পারে)।
+   - এটি *systematic error* (স্থির পক্ষপাত, যেমন ভুলভাবে calibrate করা মিটার) দূর করতে পারে না।
+   - Least squares fitting ≠ interpolation: বসানো বক্ররেখাকে কোনো উপাত্ত-বিন্দু দিয়েই যেতে হবে, এমন নয়।
 
    </blockquote>
    </details>
@@ -1478,34 +1541,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Bisection.** If the function is continuous and changes sign on the starting interval, bisection is guaranteed to converge to a root.
+   **সঠিক উত্তর: (a) Bisection।** ফাংশনটি অবিচ্ছিন্ন হলে এবং শুরুর ব্যবধানে তার চিহ্ন বদলালে, bisection একটি মূলে converge করবেই — এর নিশ্চয়তা আছে।
 
-   The *bisection method* finds a root of $f(x) = 0$. You start with an interval $[a, b]$ where $f(a)$ and $f(b)$ have opposite signs. By the *Intermediate Value Theorem*, a continuous function must cross zero somewhere between them. Then:
+   *Bisection* পদ্ধতি $f(x) = 0$-এর মূল খোঁজে। শুরু করতে হয় এমন একটি ব্যবধান $[a, b]$ দিয়ে, যেখানে $f(a)$ ও $f(b)$-এর চিহ্ন বিপরীত। *Intermediate Value Theorem* অনুযায়ী, অবিচ্ছিন্ন ফাংশন তাদের মাঝে কোথাও না কোথাও শূন্য অতিক্রম করবেই। তারপর:
 
-   - Step 1: Find the midpoint $m = (a + b)/2$.
-   - Step 2: Keep the half where the sign change still happens.
-   - Step 3: Repeat.
+   - ধাপ ১: মধ্যবিন্দু বের করুন, $m = (a + b)/2$।
+   - ধাপ ২: যে অর্ধেকে চিহ্নের পরিবর্তন এখনও আছে, সেটি রাখুন।
+   - ধাপ ৩: আবার একই কাজ করুন।
 
-   The root always stays trapped inside the interval, and the interval width halves every step. After $n$ steps the error is at most $(b - a)/2^n$, so it can never fail. Example: for $x^3 - x - 2$ on [1, 2], 20 steps shrink the interval to about $10^{-6}$ and give the root ≈ 1.52138.
+   মূলটি সবসময় ব্যবধানের ভেতরে আটকে থাকে, আর প্রতি ধাপে ব্যবধানের দৈর্ঘ্য অর্ধেক হয়। $n$ ধাপ পরে ত্রুটি সর্বোচ্চ $(b - a)/2^n$, তাই এটি কখনো ব্যর্থ হতে পারে না। উদাহরণ: [1, 2] ব্যবধানে $x^3 - x - 2$-এর জন্য 20 ধাপে ব্যবধান প্রায় $10^{-6}$-এ নেমে আসে এবং মূল পাওয়া যায় ≈ 1.52138।
 
    ![Bisection method: the interval around the red root is halved again and again, shown by shrinking braces](images/math-bisection-method-halving-interval.png)
-   *Figure: Each bisection step keeps the half that still contains the sign change. Source: Wikimedia Commons.*
+   *চিত্র: Bisection-এর প্রতিটি ধাপ সেই অর্ধেকটিই রাখে, যেখানে এখনও চিহ্নের পরিবর্তন আছে। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong:**
-   - (b) Newton-Raphson is fast but can diverge or cycle with a bad starting guess or when $f'(x) = 0$.
-   - (c) Secant method is also an *open* method (no bracket), so it can diverge.
-   - (d) None is wrong because bisection does always converge.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Newton-Raphson দ্রুত, কিন্তু খারাপ শুরুর মান নিলে বা $f'(x) = 0$ হলে diverge করতে পারে বা একই মানগুলোর মধ্যে ঘুরপাক খেতে পারে।
+   - (c) Secant পদ্ধতিও একটি *open* পদ্ধতি (কোনো bracket নেই), তাই এটিও diverge করতে পারে।
+   - (d) None — ভুল, কারণ bisection সত্যিই সবসময় converge করে।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Convergence order | Always converges? |
+   | পদ্ধতি | অভিসরণের ক্রম | সবসময় converge করে? |
    |---|---|---|
-   | Bisection | 1 (linear) | Yes (bracketing) |
-   | Regula Falsi | 1 (linear) | Yes (bracketing) |
-   | Secant | ≈ 1.618 | No |
-   | Newton-Raphson | 2 (quadratic) | No |
+   | Bisection | 1 (linear) | হ্যাঁ (bracketing) |
+   | Regula Falsi | 1 (linear) | হ্যাঁ (bracketing) |
+   | Secant | ≈ 1.618 | না |
+   | Newton-Raphson | 2 (quadratic) | না |
 
-   - Bisection is the **slowest** but the **safest**.
+   - Bisection সবচেয়ে **ধীর**, কিন্তু সবচেয়ে **নিরাপদ**।
 
    </blockquote>
    </details>
@@ -1522,28 +1585,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Step size small.** For ordinary explicit methods such as Euler's method, the step size $h$ must be small enough, or the numerical answer blows up.
+   **সঠিক উত্তর: (b) Step size small।** Euler-এর মতো সাধারণ explicit পদ্ধতিতে ধাপের দৈর্ঘ্য $h$ যথেষ্ট ছোট হতে হবে, নইলে সংখ্যাগত উত্তর লাফিয়ে বিশাল হয়ে যায় (blow up করে)।
 
-   *Stability* means that small errors (from rounding or from earlier steps) do not grow as the method marches forward. The standard test uses the equation $y' = \lambda y$ with $\lambda < 0$, whose true solution decays to zero. Euler's method gives
+   *Stability* (স্থিতিশীলতা) মানে পদ্ধতি সামনে এগোনোর সময় ছোট ছোট ত্রুটি (rounding থেকে বা আগের ধাপ থেকে আসা) বাড়তে থাকে না। আদর্শ পরীক্ষাটি করা হয় $y' = \lambda y$ ($\lambda < 0$) সমীকরণ দিয়ে, যার আসল সমাধান ক্ষয় পেয়ে শূন্যের দিকে যায়। Euler পদ্ধতি দেয়
 
    $y_{n+1} = (1 + h\lambda)\,y_n$
 
-   So each step multiplies the answer by $(1 + h\lambda)$. The numbers stay under control only if $|1 + h\lambda| \le 1$, which means $h \le 2/|\lambda|$.
+   অর্থাৎ প্রতি ধাপে উত্তরটি $(1 + h\lambda)$ দিয়ে গুণ হয়। সংখ্যাগুলো নিয়ন্ত্রণে থাকে কেবল তখনই, যখন $|1 + h\lambda| \le 1$; এর মানে $h \le 2/|\lambda|$।
 
-   Check with $\lambda = -50$ (limit $h < 0.04$):
-   - $h = 0.05$: factor $= -1.5$, and after 20 steps $y \approx 3325$ — it exploded.
-   - $h = 0.01$: factor $= 0.5$, and $y$ decays to almost 0 — correct behaviour.
+   $\lambda = -50$ নিয়ে যাচাই (সীমা $h < 0.04$):
+   - $h = 0.05$: গুণক $= -1.5$; 20 ধাপ পরে $y \approx 3325$ — উত্তর বিস্ফোরিত হয়ে গেছে।
+   - $h = 0.01$: গুণক $= 0.5$; $y$ ক্ষয় পেয়ে প্রায় 0 হয় — এটিই সঠিক আচরণ।
 
-   **Why the other options are wrong:**
-   - (a) A very large $h$ makes $|1 + h\lambda| > 1$, so errors grow and the method diverges.
-   - (c) Explicit methods are only *conditionally stable*, so not every step size works.
-   - (d) None is wrong because (b) is the usual condition.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) খুব বড় $h$ নিলে $|1 + h\lambda| > 1$ হয়ে যায়, ফলে ত্রুটি বাড়তে থাকে এবং পদ্ধতি diverge করে।
+   - (c) Explicit পদ্ধতিগুলো কেবল *শর্তসাপেক্ষে স্থিতিশীল* (conditionally stable), তাই যেকোনো ধাপের দৈর্ঘ্যে কাজ করে না।
+   - (d) None — ভুল, কারণ (b)-ই প্রচলিত শর্ত।
 
-   **Remember for the exam:**
-   - *Conditionally stable*: stable only for small $h$ (explicit Euler, explicit RK methods).
-   - *Unconditionally stable / A-stable*: stable for any $h$ (implicit/backward Euler, trapezoidal method).
-   - A *stiff* equation has a very fast-decaying part that forces explicit methods to use tiny steps; implicit methods are used for stiff problems.
-   - Small $h$ also reduces truncation error, but too small an $h$ increases round-off error.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - *Conditionally stable*: শুধু ছোট $h$-এ স্থিতিশীল (explicit Euler, explicit RK পদ্ধতি)।
+   - *Unconditionally stable / A-stable*: যেকোনো $h$-এ স্থিতিশীল (implicit/backward Euler, trapezoidal পদ্ধতি)।
+   - *Stiff* সমীকরণে একটি খুব দ্রুত ক্ষয়িষ্ণু অংশ থাকে, যা explicit পদ্ধতিকে খুব ছোট ধাপ নিতে বাধ্য করে; তাই stiff সমস্যায় implicit পদ্ধতি ব্যবহার করা হয়।
+   - ছোট $h$ truncation error-ও কমায়, কিন্তু $h$ অতিরিক্ত ছোট হলে round-off error বেড়ে যায়।
 
    </blockquote>
    </details>
@@ -1560,31 +1623,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Sensitivity of solution.** The condition number tells how much the solution $x$ of $Ax = b$ can change when the data $A$ or $b$ change a little.
+   **সঠিক উত্তর: (c) Sensitivity of solution।** উপাত্ত $A$ বা $b$ সামান্য বদলালে $Ax = b$-এর সমাধান $x$ কতটা বদলে যেতে পারে, condition number সেটিই জানায়।
 
-   For a square, invertible matrix $A$, the *condition number* is
+   একটি বর্গাকার, বিপরীতযোগ্য (invertible) matrix $A$-এর *condition number* হলো
 
    $\kappa(A) = \|A\| \cdot \|A^{-1}\|$
 
-   where $\|\cdot\|$ is a matrix *norm* (a measure of the matrix's size). It gives a bound:
+   এখানে $\|\cdot\|$ হলো matrix-এর *norm* (matrix কতটা "বড়", তার একটি মাপ)। এটি একটি সীমা দেয়:
 
-   relative change in $x$ ≤ $\kappa(A)$ × relative change in $b$
+   $x$-এর আপেক্ষিক পরিবর্তন ≤ $\kappa(A)$ × $b$-এর আপেক্ষিক পরিবর্তন
 
-   So $\kappa(A)$ works like an *amplifier* of input errors. If $\kappa = 10^4$, a 0.01% error in the data can become up to a 100% error in the answer.
+   অর্থাৎ $\kappa(A)$ ইনপুটের ত্রুটিকে বড় করে দেখানো একটি *amplifier*-এর মতো কাজ করে। যদি $\kappa = 10^4$ হয়, তবে উপাত্তে মাত্র 0.01% ত্রুটি উত্তরে 100% পর্যন্ত ত্রুটি হয়ে দাঁড়াতে পারে।
 
-   Example: $A = \begin{pmatrix}1 & 1\\ 1 & 1.0001\end{pmatrix}$ has $\kappa_\infty \approx 40{,}000$. With $b = (2, 2.0001)$ the solution is $(1, 1)$. Change $b$ to $(2, 2.0002)$ — a tiny change — and the solution jumps to $(0, 2)$.
+   উদাহরণ: $A = \begin{pmatrix}1 & 1\\ 1 & 1.0001\end{pmatrix}$-এর $\kappa_\infty \approx 40{,}000$। $b = (2, 2.0001)$ হলে সমাধান $(1, 1)$। এখন $b$-কে সামান্য বদলে $(2, 2.0002)$ করুন — সমাধান লাফিয়ে হয়ে যায় $(0, 2)$।
 
-   **Why the other options are wrong:**
-   - (a) Accuracy depends on both the problem and the method; the condition number describes only the problem's sensitivity.
-   - (b) Stability is a property of an algorithm (whether it lets errors grow), not of the matrix.
-   - (d) None is wrong because (c) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Accuracy (নির্ভুলতা) সমস্যা ও পদ্ধতি দুটোর উপরই নির্ভর করে; condition number শুধু সমস্যাটির সংবেদনশীলতা বর্ণনা করে।
+   - (b) Stability হলো একটি algorithm-এর বৈশিষ্ট্য (সে ত্রুটিকে বাড়তে দেয় কিনা), matrix-এর নয়।
+   - (d) None — ভুল, কারণ (c) সঠিক।
 
-   **Remember for the exam:**
-   - $\kappa(A) \ge 1$ always; $\kappa(I) = 1$ (perfect).
-   - Small κ (near 1) → **well-conditioned**; large κ → **ill-conditioned**.
-   - Singular matrix → $\kappa = \infty$.
-   - In the 2-norm, κ = largest singular value ÷ smallest singular value.
-   - Rule of thumb: you may lose about $\log_{10}\kappa$ correct digits.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সবসময় $\kappa(A) \ge 1$; একক matrix-এর জন্য $\kappa(I) = 1$ (নিখুঁত)।
+   - ছোট κ (1-এর কাছাকাছি) → **well-conditioned**; বড় κ → **ill-conditioned**।
+   - Singular matrix → $\kappa = \infty$।
+   - 2-norm-এ κ = বৃহত্তম singular value ÷ ক্ষুদ্রতম singular value।
+   - মোটা দাগের নিয়ম: উত্তরে প্রায় $\log_{10}\kappa$টি সঠিক অঙ্ক হারিয়ে যেতে পারে।
 
    </blockquote>
    </details>
@@ -1601,25 +1664,25 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Large condition number.** A system is called ill-conditioned when its matrix has a large condition number, so tiny changes in the data cause big changes in the solution.
+   **সঠিক উত্তর: (a) Large condition number।** কোনো সমীকরণজোটের matrix-এর condition number বড় হলে তাকে ill-conditioned বলে; তখন উপাত্তে খুব সামান্য পরিবর্তনেও সমাধানে বড় পরিবর্তন ঘটে।
 
-   The *condition number* $\kappa(A) = \|A\|\,\|A^{-1}\|$ measures how sensitive the solution of $Ax = b$ is to small changes in $A$ or $b$.
+   *Condition number* $\kappa(A) = \|A\|\,\|A^{-1}\|$ মাপে, $A$ বা $b$-তে ছোট পরিবর্তনের প্রতি $Ax = b$-এর সমাধান কতটা সংবেদনশীল।
 
-   - κ close to 1 → **well-conditioned**: small input error gives small output error.
-   - κ very large → **ill-conditioned**: the matrix is "almost singular", so small input errors are magnified.
+   - κ 1-এর কাছাকাছি → **well-conditioned**: ইনপুটে ছোট ত্রুটি, আউটপুটেও ছোট ত্রুটি।
+   - κ খুব বড় → **ill-conditioned**: matrix-টি "প্রায় singular", তাই ইনপুটের ছোট ত্রুটি বহুগুণ বড় হয়ে যায়।
 
-   Example: the system $x + y = 2$, $x + 1.0001y = 2.0001$ has solution $x = 1, y = 1$. Its matrix has $\kappa \approx 40{,}000$. Change the right side to 2.0002 and the solution becomes $x = 0, y = 2$. Geometrically, the two lines are almost parallel, so a tiny shift moves the crossing point far away.
+   উদাহরণ: $x + y = 2$, $x + 1.0001y = 2.0001$ সমীকরণজোটের সমাধান $x = 1, y = 1$। এর matrix-এর $\kappa \approx 40{,}000$। ডান পাশের 2.0001-কে 2.0002 করলেই সমাধান হয়ে যায় $x = 0, y = 2$। জ্যামিতিকভাবে দেখলে, রেখা দুটি প্রায় সমান্তরাল; তাই সামান্য সরালেই তাদের ছেদবিন্দু অনেক দূরে চলে যায়।
 
-   **Why the other options are wrong:**
-   - (b) A small condition number means the system is **well**-conditioned.
-   - (c) An ill-conditioned system still has a unique solution; it is just very sensitive. "No solution" happens for an inconsistent system.
-   - (d) None is wrong because (a) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Condition number ছোট হলে সমীকরণজোটটি **well**-conditioned।
+   - (c) Ill-conditioned সমীকরণজোটেরও একটি অনন্য সমাধান থাকে; শুধু সেটি খুব সংবেদনশীল। "কোনো সমাধান নেই" হয় অসংগত (inconsistent) সমীকরণজোটে।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam:**
-   - Ill-conditioning is a property of the **problem**, not of the method. Changing the method cannot cure it; using higher precision or rescaling can help.
-   - Signs: determinant very small compared with the entries, rows nearly proportional, lines nearly parallel.
-   - The *Hilbert matrix* is the classic ill-conditioned example.
-   - Singular matrix → κ = ∞.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Ill-conditioning হলো **সমস্যার** বৈশিষ্ট্য, পদ্ধতির নয়। পদ্ধতি বদলে এটি সারানো যায় না; বেশি precision ব্যবহার বা rescaling কিছুটা সাহায্য করতে পারে।
+   - চেনার লক্ষণ: উপাদানগুলোর তুলনায় determinant খুব ছোট, সারিগুলো প্রায় সমানুপাতিক, রেখাগুলো প্রায় সমান্তরাল।
+   - *Hilbert matrix* হলো ill-conditioned matrix-এর বিখ্যাত উদাহরণ।
+   - Singular matrix → κ = ∞।
 
    </blockquote>
    </details>
@@ -1636,27 +1699,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Error → 0 when h → 0.** A method is *consistent* when its truncation error disappears as the step size becomes smaller and smaller.
+   **সঠিক উত্তর: (a) Error → 0 when h → 0।** ধাপের দৈর্ঘ্য ক্রমশ ছোট করতে থাকলে যদি পদ্ধতির truncation error মিলিয়ে যায়, তবে পদ্ধতিটিকে *consistent* (সংগত) বলে।
 
-   A numerical method replaces an exact equation (such as an ODE or PDE) with a discrete formula that uses a step size $h$. The *local truncation error* is what is left over when you put the exact solution into that formula. The method is **consistent** if this error goes to zero as $h \to 0$ (for ODE methods: the error per step divided by $h$ tends to zero). In simple words, as the grid gets finer, the formula really becomes the original equation.
+   সংখ্যাগত পদ্ধতি একটি নির্ভুল সমীকরণকে (যেমন ODE বা PDE) ধাপের দৈর্ঘ্য $h$ ব্যবহার করে একটি বিচ্ছিন্ন (discrete) সূত্র দিয়ে প্রতিস্থাপন করে। আসল সমাধানটি ওই সূত্রে বসালে যা বাকি থাকে, সেটিই *local truncation error*। $h \to 0$ হলে এই ত্রুটি শূন্যের দিকে গেলে পদ্ধতিটি **consistent** (ODE পদ্ধতির ক্ষেত্রে: প্রতি ধাপের ত্রুটিকে $h$ দিয়ে ভাগ করলে তা শূন্যের দিকে যায়)। সহজ কথায়, গ্রিড যত সূক্ষ্ম হয়, সূত্রটি তত সত্যিকারের মূল সমীকরণে পরিণত হয়।
 
-   Example: Euler's method has local error $\frac{h^2}{2}y''$. Divided by $h$ this is $\frac{h}{2}y''$, which tends to 0 as $h \to 0$. So Euler's method is consistent.
+   উদাহরণ: Euler পদ্ধতির local error $\frac{h^2}{2}y''$। একে $h$ দিয়ে ভাগ করলে পাই $\frac{h}{2}y''$, যা $h \to 0$ হলে 0-এর দিকে যায়। তাই Euler পদ্ধতি consistent।
 
-   **Why the other options are wrong:**
-   - (b) If the error grows, the method is unstable or useless, not consistent.
-   - (c) "Stable always" describes stability, a different property.
-   - (d) None is wrong because (a) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) ত্রুটি বাড়তে থাকলে পদ্ধতিটি অস্থিতিশীল বা অকেজো, consistent নয়।
+   - (c) "Stable always" দিয়ে stability বোঝায়, যা সম্পূর্ণ আলাদা একটি বৈশিষ্ট্য।
+   - (d) None — ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Property | Meaning |
+   | বৈশিষ্ট্য | অর্থ |
    |---|---|
-   | Consistency | Truncation error → 0 as h → 0 (formula matches the equation) |
-   | Stability | Errors do not grow without bound as steps continue |
-   | Convergence | Numerical solution → exact solution as h → 0 |
+   | Consistency | h → 0 হলে truncation error → 0 (সূত্রটি মূল সমীকরণের সঙ্গে মিলে যায়) |
+   | Stability | ধাপ এগোনোর সঙ্গে ত্রুটি সীমাহীনভাবে বাড়ে না |
+   | Convergence | h → 0 হলে সংখ্যাগত সমাধান → আসল সমাধান |
 
-   - **Lax equivalence theorem:** for a well-posed linear problem, consistency + stability ⇔ convergence.
-   - Consistency alone is not enough; an unstable consistent method still fails.
+   - **Lax equivalence theorem:** সুসংজ্ঞায়িত (well-posed) রৈখিক সমস্যার জন্য consistency + stability ⇔ convergence।
+   - শুধু consistency যথেষ্ট নয়; consistent কিন্তু অস্থিতিশীল পদ্ধতিও শেষ পর্যন্ত ব্যর্থ হয়।
 
    </blockquote>
    </details>
@@ -1673,22 +1736,22 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Error does not grow.** A numerical method is *stable* when small errors made at one step stay small (bounded) in later steps instead of being amplified.
+   **সঠিক উত্তর: (b) Error does not grow।** কোনো ধাপে হওয়া ছোট ত্রুটি যদি পরের ধাপগুলোতে বড় না হয়ে ছোটই (সীমাবদ্ধ) থাকে, তবে সংখ্যাগত পদ্ধতিটিকে *stable* (স্থিতিশীল) বলে।
 
-   Every computer calculation brings tiny errors: *round-off error* from limited digits, and *truncation error* from the method itself. A method repeats its formula many times, so an error made early is carried into every later step. If each step multiplies the old error by a number bigger than 1 in size, the error grows like $1.5, 2.25, 3.4, \dots$ and soon swamps the answer. That method is **unstable**. If the multiplier stays at most 1 in size, the error stays bounded, and the method is **stable**.
+   কম্পিউটারের প্রতিটি হিসাবেই খুব ছোট কিছু ত্রুটি ঢোকে: সীমিত অঙ্কের কারণে *round-off error*, আর পদ্ধতির নিজের কারণে *truncation error*। পদ্ধতিটি তার সূত্র বহুবার পুনরাবৃত্তি করে, তাই শুরুর দিকের একটি ত্রুটি পরের প্রতিটি ধাপে বয়ে যায়। যদি প্রতি ধাপে পুরোনো ত্রুটি এমন একটি সংখ্যা দিয়ে গুণ হয় যার মান (পরম মানে) 1-এর বেশি, তবে ত্রুটি বাড়ে এভাবে: $1.5, 2.25, 3.4, \dots$ — এবং খুব দ্রুত আসল উত্তরকে ছাপিয়ে যায়। এমন পদ্ধতি **unstable** (অস্থিতিশীল)। আর গুণকের পরম মান সর্বোচ্চ 1 থাকলে ত্রুটি সীমার মধ্যে থাকে, পদ্ধতিটি **stable**।
 
-   Example: Euler's method on $y' = -50y$ multiplies each step by $(1 - 50h)$. With $h = 0.01$ the factor is 0.5 (stable, errors shrink). With $h = 0.05$ the factor is $-1.5$ (unstable, the answer grew to about 3325 in 20 steps).
+   উদাহরণ: $y' = -50y$-এ Euler পদ্ধতি প্রতি ধাপে $(1 - 50h)$ দিয়ে গুণ করে। $h = 0.01$ হলে গুণক 0.5 (stable, ত্রুটি কমে)। $h = 0.05$ হলে গুণক $-1.5$ (unstable, 20 ধাপেই উত্তর বেড়ে প্রায় 3325 হয়ে যায়)।
 
-   **Why the other options are wrong:**
-   - (a) Rapidly growing error is the definition of **instability**.
-   - (c) Ignoring error is not a property of any method.
-   - (d) None is wrong because (b) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) দ্রুত বাড়তে থাকা ত্রুটিই তো **instability**-র (অস্থিতিশীলতা) সংজ্ঞা।
+   - (c) ত্রুটি উপেক্ষা করা কোনো পদ্ধতির বৈশিষ্ট্য নয়।
+   - (d) None — ভুল, কারণ (b) সঠিক।
 
-   **Remember for the exam:**
-   - Consistent + stable ⇒ convergent (Lax equivalence theorem).
-   - *Conditionally stable*: stable only for small step size (explicit Euler).
-   - *Unconditionally stable*: stable for any step size (implicit Euler, Crank–Nicolson).
-   - Stability is about the **method**; conditioning is about the **problem**.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Consistent + stable ⇒ convergent (Lax equivalence theorem)।
+   - *Conditionally stable*: শুধু ছোট ধাপের দৈর্ঘ্যে স্থিতিশীল (explicit Euler)।
+   - *Unconditionally stable*: যেকোনো ধাপের দৈর্ঘ্যে স্থিতিশীল (implicit Euler, Crank–Nicolson)।
+   - Stability হলো **পদ্ধতির** বিষয়; conditioning হলো **সমস্যার** বিষয়।
 
    </blockquote>
    </details>
@@ -1705,31 +1768,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Second order.** The composite trapezoidal rule has error proportional to $h^2$, so it is second-order accurate.
+   **সঠিক উত্তর: (b) Second order।** Composite trapezoidal rule-এর ত্রুটি $h^2$-এর সমানুপাতিক, তাই এটি দ্বিতীয় ক্রমের নির্ভুলতা দেয়।
 
-   The *trapezoidal rule* estimates $\int_a^b f(x)\,dx$ by joining the end points of each strip with a straight line and adding the areas of the trapezoids:
+   *Trapezoidal rule* $\int_a^b f(x)\,dx$-এর মান আন্দাজ করে এভাবে: প্রতিটি ফালির (strip) দুই প্রান্তবিন্দু সরলরেখা দিয়ে জোড়া হয়, তারপর ট্রাপিজিয়ামগুলোর ক্ষেত্রফল যোগ করা হয়:
 
    $\int_a^b f(x)\,dx \approx \frac{h}{2}\left[y_0 + 2(y_1 + y_2 + \dots + y_{n-1}) + y_n\right]$
 
    ![Trapezoidal rule: the blue curve between a and b is replaced by a red straight line joining its end points](images/math-trapezoidal-rule-straight-line.png)
-   *Figure: The trapezoidal rule replaces the curve by a straight line. Source: Wikimedia Commons.*
+   *চিত্র: Trapezoidal rule-এ a ও b-এর মাঝের বক্ররেখাকে (নীল) প্রান্তবিন্দু জোড়া একটি সরলরেখা (লাল) দিয়ে বদলে দেওয়া হয়। উৎস: Wikimedia Commons।*
 
-   Because a straight line is a degree-1 polynomial, the rule is exact only for linear functions. The error for one strip is $-\frac{h^3}{12}f''(\xi)$. Adding $n = (b-a)/h$ strips gives the total error $-\frac{(b-a)h^2}{12}f''(\xi)$, which is **O(h²)**. "Order of accuracy" means this power of $h$, so the rule is **second order**.
+   সরলরেখা হলো 1 ঘাতের বহুপদী, তাই এই নিয়ম কেবল রৈখিক ফাংশনের জন্যই হুবহু সঠিক। একটি ফালির ত্রুটি $-\frac{h^3}{12}f''(\xi)$। $n = (b-a)/h$টি ফালির ত্রুটি যোগ করলে মোট ত্রুটি হয় $-\frac{(b-a)h^2}{12}f''(\xi)$, যা **O(h²)**। "Order of accuracy" বলতে $h$-এর এই ঘাতকেই বোঝায়, তাই নিয়মটি **দ্বিতীয় ক্রমের**।
 
-   Check: for $\int_0^1 e^x dx$, going from 8 to 16 strips cut the error by about 4 times ($2^2$).
+   যাচাই: $\int_0^1 e^x dx$-এর জন্য 8টি ফালি থেকে 16টি ফালিতে গেলে ত্রুটি প্রায় 4 গুণ ($2^2$) কমে।
 
-   **Why the other options are wrong:**
-   - (a) First order fits the rectangle (left/right point) rule.
-   - (c) Third order is the power in the error of a single strip ($h^3$), not the order of the rule.
-   - (d) Fourth order belongs to Simpson's rules.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) First order — এটি আয়তক্ষেত্র (বাম/ডান বিন্দু) নিয়মের ক্রম।
+   - (c) Third order — এটি একটিমাত্র ফালির ত্রুটির ঘাত ($h^3$), পুরো নিয়মের ক্রম নয়।
+   - (d) Fourth order — এটি Simpson's rule-গুলোর ক্রম।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Fits | Composite error | Exact for |
+   | নিয়ম | যে বক্ররেখা বসায় | Composite ত্রুটি | হুবহু সঠিক যার জন্য |
    |---|---|---|---|
-   | Trapezoidal | straight line | O(h²) | degree ≤ 1 |
-   | Simpson's 1/3 | parabola (n even) | O(h⁴) | degree ≤ 3 |
-   | Simpson's 3/8 | cubic (n multiple of 3) | O(h⁴) | degree ≤ 3 |
+   | Trapezoidal | সরলরেখা | O(h²) | ঘাত ≤ 1 |
+   | Simpson's 1/3 | পরাবৃত্ত (n জোড়) | O(h⁴) | ঘাত ≤ 3 |
+   | Simpson's 3/8 | ত্রিঘাত বক্ররেখা (n, 3-এর গুণিতক) | O(h⁴) | ঘাত ≤ 3 |
 
    </blockquote>
    </details>
@@ -1746,26 +1809,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) O(h⁴).** The composite Simpson's 1/3 rule has error proportional to $h^4$, so it is fourth-order accurate.
+   **সঠিক উত্তর: (c) O(h⁴)।** Composite Simpson's 1/3 rule-এর ভুল (error) $h^4$-এর সমানুপাতিক, তাই এটি চতুর্থ ক্রমের (fourth-order) নির্ভুলতা দেয়।
 
-   *Simpson's 1/3 rule* estimates an integral by fitting a **parabola** through every three neighbouring points (so the number of strips $n$ must be even):
+   **কেন এটিই সঠিক:**
+
+   *Simpson's 1/3 rule* পাশাপাশি প্রতি তিনটি বিন্দুর মধ্য দিয়ে একটি **পরাবৃত্ত (parabola)** বসিয়ে integral-এর মান বের করে। তাই ফালির (strip) সংখ্যা $n$ অবশ্যই জোড় হতে হবে:
 
    $\int_a^b f(x)\,dx \approx \frac{h}{3}\left[y_0 + 4(y_1 + y_3 + \dots) + 2(y_2 + y_4 + \dots) + y_n\right]$
 
-   For one pair of strips the error is $-\frac{h^5}{90}f^{(4)}(\xi)$. There are $n/2$ such pairs, so the total error is $-\frac{(b-a)h^4}{180}f^{(4)}(\xi)$, which is **O(h⁴)**. Because the error depends on the fourth derivative, the rule is exact for every polynomial up to degree 3 (cubics), even though it fits only parabolas — a nice bonus from symmetry.
+   এক জোড়া ফালির ভুল হলো $-\frac{h^5}{90}f^{(4)}(\xi)$। মোট $n/2$ টি জোড়া আছে, তাই মোট ভুল দাঁড়ায় $-\frac{(b-a)h^4}{180}f^{(4)}(\xi)$, অর্থাৎ **O(h⁴)**। ভুলটি চতুর্থ অন্তরজের (fourth derivative) ওপর নির্ভর করে বলে এই rule ঘাত 3 পর্যন্ত (cubic) সব বহুপদীর জন্য একদম নির্ভুল উত্তর দেয়, যদিও এটি শুধু parabola বসায়। প্রতিসাম্যের (symmetry) কারণে এটা একটা বাড়তি সুবিধা।
 
-   Check: for $\int_0^1 e^x dx$, going from 8 to 16 strips cut the error by about 16 times ($2^4$).
+   যাচাই: $\int_0^1 e^x dx$-এর ক্ষেত্রে ফালি 8 থেকে 16 করলে ভুল প্রায় 16 গুণ ($2^4$) কমে যায়।
 
-   **Why the other options are wrong:**
-   - (a) O(h²) is the error of the trapezoidal rule.
-   - (b) O(h³) is the one-strip error of the trapezoidal rule, not Simpson's order.
-   - (d) O(h) is the error of the simple rectangle rule.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) O(h²) — এটি trapezoidal rule-এর ভুলের ক্রম।
+   - (b) O(h³) — এটি trapezoidal rule-এর এক ফালির ভুল, Simpson-এর ক্রম নয়।
+   - (d) O(h) — এটি সাধারণ আয়তক্ষেত্র পদ্ধতির (rectangle rule) ভুল।
 
-   **Remember for the exam:**
-   - Simpson's 1/3: $n$ must be **even**; weights 1, 4, 2, 4, …, 4, 1.
-   - Simpson's 3/8: $n$ must be a **multiple of 3**; also O(h⁴).
-   - Trapezoidal: any $n$; O(h²).
-   - Halving $h$ divides the error by 4 (trapezoidal) or by 16 (Simpson).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Simpson's 1/3: $n$ অবশ্যই **জোড়**; ওজন (weights) 1, 4, 2, 4, …, 4, 1।
+   - Simpson's 3/8: $n$ অবশ্যই **3-এর গুণিতক**; এটিও O(h⁴)।
+   - Trapezoidal: যেকোনো $n$; O(h²)।
+   - $h$ অর্ধেক করলে ভুল 4 গুণ কমে (trapezoidal), আর 16 গুণ কমে (Simpson)।
 
    </blockquote>
    </details>
@@ -1782,24 +1847,26 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Guaranteed convergence.** As long as $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, bisection always reaches a root.
+   **সঠিক উত্তর: (b) Guaranteed convergence।** $f$ অবিচ্ছিন্ন (continuous) হলে এবং $f(a)$ ও $f(b)$-এর চিহ্ন বিপরীত হলে bisection পদ্ধতি সবসময় একটি মূলে (root) পৌঁছায়।
 
-   The *bisection method* keeps a bracket $[a, b]$ that contains a root (the sign of $f$ changes across it). Each step it checks the midpoint and keeps the half where the sign change remains. The root can never escape the bracket, and the bracket width halves every step. So after $n$ steps:
+   **কেন এটিই সঠিক:**
 
-   error ≤ $\dfrac{b - a}{2^n}$
+   *Bisection method* একটি ব্যবধি (bracket) $[a, b]$ ধরে রাখে, যার ভেতরে মূল আছে (কারণ এর দুই প্রান্তে $f$-এর চিহ্ন বদলায়)। প্রতি ধাপে মধ্যবিন্দুতে $f$-এর মান দেখা হয়, আর যে অর্ধেকে চিহ্ন বদল থাকে সেটুকু রাখা হয়। মূল কখনো এই ব্যবধির বাইরে যেতে পারে না, আর প্রতি ধাপে ব্যবধির দৈর্ঘ্য অর্ধেক হয়। তাই $n$ ধাপ পরে:
 
-   This also lets you know **in advance** how many steps you need. For example, to get error below 0.001 on an interval of width 1, you need $2^n > 1000$, so $n = 10$ steps.
+   ভুল ≤ $\dfrac{b - a}{2^n}$
 
-   **Why the other options are wrong:**
-   - (a) Bisection is actually **slow**; it gains only about one binary digit per step (linear convergence).
-   - (c) It uses only signs of function values, **not** derivatives. Newton-Raphson is the one that needs $f'(x)$.
-   - (d) None is wrong because (b) is correct.
+   এর ফলে কত ধাপ লাগবে তা **আগে থেকেই** জানা যায়। যেমন, দৈর্ঘ্য 1-এর ব্যবধিতে ভুল 0.001-এর কম চাইলে $2^n > 1000$ হতে হবে, অর্থাৎ $n = 10$ ধাপ।
 
-   **Remember for the exam:**
-   - Also called the *interval halving* or *Bolzano* method.
-   - Advantages: always converges, simple, error bound known beforehand, no derivative.
-   - Disadvantages: slow; needs a starting bracket with a sign change; cannot find a double root such as $x^2 = 0$ (no sign change); finds only one root if the interval has several.
-   - Bisection and Regula Falsi are *bracketing* methods; Newton-Raphson and Secant are *open* methods.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Bisection আসলে **ধীর**; প্রতি ধাপে মাত্র প্রায় এক binary digit নির্ভুলতা বাড়ে (রৈখিক বা linear convergence)।
+   - (c) এটি শুধু ফাংশনের মানের চিহ্ন ব্যবহার করে, অন্তরজ (derivative) **নয়**। $f'(x)$ লাগে Newton-Raphson পদ্ধতিতে।
+   - (d) None ভুল, কারণ (b) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - একে *interval halving* বা *Bolzano* পদ্ধতিও বলে।
+   - সুবিধা: সবসময় অভিসারী (converges), সহজ, ভুলের সীমা আগেই জানা যায়, derivative লাগে না।
+   - অসুবিধা: ধীর; শুরুতে চিহ্ন বদলানো একটি ব্যবধি লাগে; $x^2 = 0$-এর মতো দ্বিমূল (double root) খুঁজে পায় না (কারণ চিহ্ন বদলায় না); ব্যবধিতে একাধিক মূল থাকলে শুধু একটি পায়।
+   - Bisection ও Regula Falsi হলো *bracketing* পদ্ধতি; Newton-Raphson ও Secant হলো *open* পদ্ধতি।
 
    </blockquote>
    </details>
@@ -1816,28 +1883,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All above.** Newton-Raphson can fail with a poor starting guess, with a zero derivative, and when the function is not continuous (or not smooth) near the root.
+   **সঠিক উত্তর: (d) All above।** শুরুর অনুমান (initial guess) খারাপ হলে, derivative শূন্য হলে, আর মূলের কাছে ফাংশন অবিচ্ছিন্ন (বা মসৃণ) না হলে — তিন ক্ষেত্রেই Newton-Raphson ব্যর্থ হতে পারে।
 
-   The *Newton-Raphson method* draws the tangent line at the current guess and takes the point where the tangent cuts the x-axis as the next guess:
+   **কেন এটিই সঠিক:**
+
+   *Newton-Raphson method* বর্তমান অনুমানের বিন্দুতে একটি স্পর্শক (tangent) আঁকে। স্পর্শকটি x-অক্ষকে যেখানে ছেদ করে, সেটিই পরের অনুমান:
 
    $x_{n+1} = x_n - \dfrac{f(x_n)}{f'(x_n)}$
 
    ![Newton-Raphson step: the red tangent at (x_n, f(x_n)) meets the x-axis at x_(n+1)](images/math-newton-raphson-tangent-step.png)
-   *Figure: One Newton-Raphson step follows the tangent down to the x-axis. Source: Wikimedia Commons.*
+   *চিত্র: Newton-Raphson-এর একটি ধাপে স্পর্শক ধরে নেমে x-অক্ষে পৌঁছানো হয়, সেই বিন্দুই পরের অনুমান $x_{n+1}$। উৎস: Wikimedia Commons।*
 
-   It works because the tangent is a good copy of the curve **near** the root. Each failure case breaks this idea:
+   পদ্ধতিটি কাজ করে কারণ মূলের **কাছে** স্পর্শকটি বক্ররেখার প্রায় হুবহু নকল। প্রতিটি ব্যর্থতার ক্ষেত্রে এই ধারণাটিই ভেঙে যায়:
 
-   - **(a) Poor initial guess:** far from the root the tangent can point the wrong way. Example: for $f(x) = x^3 - 2x + 2$ starting at $x_0 = 0$, the guesses go 1, 0, 1, 0, … forever (a cycle).
-   - **(b) Derivative is zero:** $f'(x_n) = 0$ means a flat tangent that never meets the x-axis, so we divide by zero. A tiny $f'$ throws the next guess very far away.
-   - **(c) Function not continuous:** the method needs $f$ and $f'$ to exist and be smooth near the root; a jump or a sharp corner gives meaningless tangents.
+   - **(a) খারাপ শুরুর অনুমান:** মূল থেকে দূরে স্পর্শক ভুল দিকে নিয়ে যেতে পারে। উদাহরণ: $f(x) = x^3 - 2x + 2$-এ $x_0 = 0$ থেকে শুরু করলে অনুমানগুলো হয় 1, 0, 1, 0, … — চিরকাল ঘুরতেই থাকে (চক্র বা cycle)।
+   - **(b) Derivative শূন্য:** $f'(x_n) = 0$ মানে স্পর্শকটি অনুভূমিক, এটি কখনো x-অক্ষকে ছেদ করে না, ফলে শূন্য দিয়ে ভাগ করতে হয়। $f'$ খুব ছোট হলেও পরের অনুমান অনেক দূরে ছিটকে যায়।
+   - **(c) ফাংশন অবিচ্ছিন্ন নয়:** এই পদ্ধতিতে মূলের কাছে $f$ ও $f'$ থাকতে হবে এবং মসৃণ হতে হবে; লাফ (jump) বা তীক্ষ্ণ কোণ থাকলে স্পর্শকের কোনো অর্থ থাকে না।
 
-   Since all three cause failure, (d) is correct.
+   তিনটিই ব্যর্থতার কারণ, তাই (d) সঠিক।
 
-   **Remember for the exam:**
-   - Convergence is **quadratic** (order 2): the number of correct digits roughly doubles each step, when close to a simple root.
-   - At a **multiple root** convergence drops to linear.
-   - It needs $f'(x)$ every step; the Secant method avoids this (order ≈ 1.618).
-   - Newton's square-root formula: $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - সরল মূলের (simple root) কাছে অভিসরণ **দ্বিঘাত (quadratic)**, অর্থাৎ ক্রম 2: প্রতি ধাপে সঠিক অঙ্কের সংখ্যা মোটামুটি দ্বিগুণ হয়।
+   - **বহুমূলে (multiple root)** অভিসরণ নেমে রৈখিক (linear) হয়ে যায়।
+   - প্রতি ধাপে $f'(x)$ লাগে; Secant পদ্ধতিতে এটি লাগে না (ক্রম ≈ 1.618)।
+   - বর্গমূল বের করার Newton সূত্র: $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$।
 
    </blockquote>
    </details>
@@ -1854,26 +1923,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) Large systems.** Iterative methods such as Jacobi and Gauss-Seidel are preferred for large systems, especially large *sparse* ones (where most matrix entries are zero).
+   **সঠিক উত্তর: (b) Large systems।** Jacobi ও Gauss-Seidel-এর মতো iterative পদ্ধতি বড় সমীকরণ-ব্যবস্থার জন্য বেশি উপযোগী, বিশেষ করে বড় *sparse* ব্যবস্থায় (যেখানে matrix-এর বেশিরভাগ ঘর শূন্য)।
 
-   There are two families of methods for solving $Ax = b$:
+   **কেন এটিই সঠিক:**
 
-   - *Direct methods* (Gaussian elimination, LU decomposition) give the answer in a fixed number of steps — about $n^3/3$ operations for $n$ equations. During elimination, many zero entries become non-zero (called *fill-in*), so memory use explodes for big sparse matrices.
-   - *Iterative methods* start from a guess and improve it again and again. Each round only multiplies by the matrix, so they touch only the non-zero entries and keep the original sparse storage. You can stop as soon as the answer is accurate enough.
+   $Ax = b$ সমাধানের দুই ধরনের পদ্ধতি আছে:
 
-   For a system with a million unknowns (common in engineering simulations), direct methods are far too costly, while iterative methods work well.
+   - *প্রত্যক্ষ পদ্ধতি (direct methods)* — Gaussian elimination, LU decomposition। এগুলো নির্দিষ্ট সংখ্যক ধাপে উত্তর দেয়; $n$ টি সমীকরণের জন্য প্রায় $n^3/3$ টি গণনা লাগে। Elimination-এর সময় অনেক শূন্য ঘর অশূন্য হয়ে যায় (একে *fill-in* বলে), ফলে বড় sparse matrix-এ memory-র চাহিদা হু হু করে বাড়ে।
+   - *পুনরাবৃত্তিমূলক পদ্ধতি (iterative methods)* — একটি অনুমান দিয়ে শুরু করে বারবার উন্নত করা হয়। প্রতি ধাপে শুধু matrix দিয়ে গুণ করতে হয়, তাই কেবল অশূন্য ঘরগুলো নিয়ে কাজ হয় এবং মূল sparse সংরক্ষণ অক্ষত থাকে। উত্তর যথেষ্ট নির্ভুল হলেই থামা যায়।
 
-   **Why the other options are wrong:**
-   - (a) For small systems, direct methods are fast, exact (up to round-off) and need no convergence check, so they are preferred.
-   - (c) "Both" is wrong because for small systems the direct method is usually the better choice.
-   - (d) None is wrong because (b) is correct.
+   দশ লক্ষ অজানা রাশির একটি ব্যবস্থায় (engineering simulation-এ যা খুব সাধারণ) direct পদ্ধতি অত্যন্ত ব্যয়বহুল, কিন্তু iterative পদ্ধতি ভালোভাবে কাজ করে।
 
-   **Remember for the exam:**
-   - **Jacobi:** uses only old values in each round; easy to run in parallel.
-   - **Gauss-Seidel:** uses each new value at once; usually converges about twice as fast as Jacobi.
-   - Sufficient condition for convergence of both: matrix is **strictly diagonally dominant**.
-   - Gauss-Seidel also converges for symmetric positive definite matrices.
-   - SOR (successive over-relaxation) speeds up Gauss-Seidel.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) ছোট ব্যবস্থায় direct পদ্ধতি দ্রুত, নির্ভুল (শুধু round-off error ছাড়া) এবং অভিসরণ যাচাই করতে হয় না, তাই সেখানে সেটিই পছন্দ।
+   - (c) "Both" ভুল, কারণ ছোট ব্যবস্থায় সাধারণত direct পদ্ধতিই ভালো।
+   - (d) None ভুল, কারণ (b) সঠিক।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - **Jacobi:** প্রতি ধাপে শুধু আগের ধাপের পুরোনো মান ব্যবহার করে; সমান্তরালভাবে (parallel) চালানো সহজ।
+   - **Gauss-Seidel:** নতুন মান পাওয়ামাত্রই ব্যবহার করে; সাধারণত Jacobi-র চেয়ে প্রায় দ্বিগুণ দ্রুত অভিসারী হয়।
+   - দুটোরই অভিসরণের যথেষ্ট শর্ত (sufficient condition): matrix-টি **strictly diagonally dominant** হওয়া।
+   - Symmetric positive definite matrix-এর ক্ষেত্রেও Gauss-Seidel অভিসারী হয়।
+   - SOR (successive over-relaxation) Gauss-Seidel-কে আরও দ্রুত করে।
 
    </blockquote>
    </details>
@@ -1890,34 +1961,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Sum of squared error.** The least squares criterion picks the curve that makes $\sum e_i^2$, the sum of the squared residuals, as small as possible.
+   **সঠিক উত্তর: (c) Sum of squared error।** Least squares পদ্ধতি এমন বক্ররেখা বেছে নেয় যাতে $\sum e_i^2$, অর্থাৎ residual-গুলোর বর্গের যোগফল, যত কম সম্ভব হয়।
 
-   For each data point, the *residual* (error) is $e_i = y_i - f(x_i)$, the vertical gap between the observed value and the fitted curve. The least squares method chooses the constants of $f$ to minimise
+   **কেন এটিই সঠিক:**
+
+   প্রতিটি data বিন্দুর *residual* (ভুল) হলো $e_i = y_i - f(x_i)$, অর্থাৎ পর্যবেক্ষিত মান আর বসানো বক্ররেখার মধ্যে উল্লম্ব দূরত্ব। Least squares পদ্ধতি $f$-এর ধ্রুবকগুলো এমনভাবে বাছে যাতে নিচের রাশিটি ন্যূনতম হয়:
 
    $S = \sum_{i=1}^{n} e_i^2$
 
-   Why square?
+   বর্গ কেন নেওয়া হয়?
 
-   - Squares are always positive, so errors above and below the curve cannot cancel.
-   - Big errors are punished more than small ones.
-   - $S$ is a smooth function, so setting its derivatives to zero gives simple linear **normal equations**.
+   - বর্গ সবসময় ধনাত্মক, তাই বক্ররেখার ওপরের আর নিচের ভুল পরস্পরকে কাটাকাটি করতে পারে না।
+   - বড় ভুলকে ছোট ভুলের চেয়ে বেশি শাস্তি দেওয়া হয়।
+   - $S$ একটি মসৃণ ফাংশন, তাই এর অন্তরজ শূন্য ধরলে সহজ রৈখিক **normal equations** পাওয়া যায়।
 
-   Example: for (1, 6), (2, 5), (3, 7), (4, 10) the best line $y = 3.5 + 1.4x$ gives $S = 1.1^2 + 1.3^2 + 0.7^2 + 0.9^2 = 4.2$, the smallest possible.
+   উদাহরণ: (1, 6), (2, 5), (3, 7), (4, 10) বিন্দুগুলোর জন্য সবচেয়ে ভালো সরলরেখা $y = 3.5 + 1.4x$, এতে $S = 1.1^2 + 1.3^2 + 0.7^2 + 0.9^2 = 4.2$, যা সম্ভাব্য সবচেয়ে কম মান।
 
-   **Why the other options are wrong:**
-   - (a) Minimising the sum of absolute errors is a different method, called *least absolute deviations* (L1 fitting); it has no simple formula.
-   - (b) Minimising the maximum error is the *minimax* or *Chebyshev* criterion.
-   - (d) None is wrong because (c) is correct.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) পরম ভুলের (absolute error) যোগফল ন্যূনতম করা আলাদা একটি পদ্ধতি, একে *least absolute deviations* (L1 fitting) বলে; এর কোনো সহজ সূত্র নেই।
+   - (b) সর্বোচ্চ ভুল ন্যূনতম করাকে *minimax* বা *Chebyshev* নীতি বলে।
+   - (d) None ভুল, কারণ (c) সঠিক।
 
-   **Remember for the exam:**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Criterion | Minimises | Name |
+   | নীতি | যা ন্যূনতম করে | নাম |
    |---|---|---|
    | L2 | Σ e² | Least squares |
    | L1 | Σ \|e\| | Least absolute deviation |
    | L∞ | max \|e\| | Minimax / Chebyshev |
 
-   - Least squares is sensitive to outliers because squaring enlarges big errors.
+   - বর্গ করলে বড় ভুল আরও বড় হয়, তাই least squares পদ্ধতি বিচ্ছিন্ন মানের (outlier) প্রতি খুব সংবেদনশীল।
 
    </blockquote>
    </details>
@@ -1934,30 +2007,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Approximating infinite series.** Truncation error appears when an infinite (or very long) mathematical process is cut off after a finite number of steps.
+   **সঠিক উত্তর: (a) Approximating infinite series।** কোনো অসীম (বা অনেক লম্বা) গাণিতিক প্রক্রিয়াকে সসীম কয়েকটি ধাপের পর থামিয়ে দিলে যে ভুল হয়, তাকেই truncation error বলে।
 
-   Many formulas in mathematics are exact only if you go on forever. For example,
+   **কেন এটিই সঠিক:**
+
+   গণিতের অনেক সূত্র কেবল অসীম পর্যন্ত চালালে তবেই একদম সঠিক হয়। যেমন,
 
    $e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots$
 
-   A computer cannot add infinitely many terms, so we stop after a few. The part we throw away is the **truncation error**. For $e^1$ with 4 terms we get $1 + 1 + 0.5 + 0.1667 = 2.6667$, while the true value is 2.71828…, so the truncation error is about 0.0516. The same idea explains the errors of numerical methods: Euler's method keeps only two Taylor terms, the trapezoidal rule replaces a curve by a line, and so on. Truncation error exists even if the computer had perfect arithmetic; it comes from the **method**.
+   Computer অসীম সংখ্যক পদ যোগ করতে পারে না, তাই কয়েকটি পদের পর থামতে হয়। যে অংশটুকু বাদ পড়ে, সেটিই **truncation error**। $e^1$-এর জন্য 4 টি পদ নিলে পাই $1 + 1 + 0.5 + 0.1667 = 2.6667$, অথচ প্রকৃত মান 2.71828…; তাই truncation error প্রায় 0.0516।
 
-   **Why the other options are wrong:**
-   - (b) Limited storage (a fixed number of digits) causes **round-off error**, not truncation error.
-   - (c) Data loss is not a standard type of numerical error.
-   - (d) None is wrong because (a) is correct.
+   সাংখ্যিক পদ্ধতিগুলোর ভুলও একই কারণে হয়: Euler পদ্ধতি Taylor series-এর মাত্র দুটি পদ রাখে, trapezoidal rule বক্ররেখার জায়গায় সরলরেখা বসায়, ইত্যাদি। Computer-এর হিসাব একদম নিখুঁত হলেও truncation error থেকে যায়, কারণ এটি আসে **পদ্ধতি** থেকে।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) সীমিত সংরক্ষণক্ষমতা (নির্দিষ্ট সংখ্যক অঙ্ক) থেকে হয় **round-off error**, truncation error নয়।
+   - (c) Data loss সাংখ্যিক ভুলের কোনো প্রচলিত শ্রেণি নয়।
+   - (d) None ভুল, কারণ (a) সঠিক।
 
-   | Error type | Cause | Example |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | ভুলের ধরন | কারণ | উদাহরণ |
    |---|---|---|
-   | Truncation | cutting an infinite process | stopping a Taylor series |
-   | Round-off | finite digits in the machine | 1/3 stored as 0.3333 |
-   | Inherent / data | error already in the input | measured values |
-   | Blunder | human mistake | wrong formula |
+   | Truncation | অসীম প্রক্রিয়া মাঝপথে থামানো | Taylor series কয়েক পদ পরে থামানো |
+   | Round-off | যন্ত্রে সীমিত সংখ্যক অঙ্ক | 1/3 কে 0.3333 হিসেবে রাখা |
+   | Inherent / data | ইনপুটেই আগে থেকে থাকা ভুল | মেপে পাওয়া মান |
+   | Blunder | মানুষের ভুল | ভুল সূত্র ব্যবহার |
 
-   - Smaller step size $h$ → less truncation error but more steps → more round-off error. The total error is smallest at a medium $h$.
-   - Absolute error = |true − approx|; relative error = absolute error ÷ |true|.
+   - ধাপের দৈর্ঘ্য $h$ ছোট করলে truncation error কমে, কিন্তু ধাপ বাড়ে বলে round-off error বাড়ে। তাই মোট ভুল সবচেয়ে কম হয় মাঝারি $h$-এ।
+   - পরম ভুল (absolute error) = |প্রকৃত মান − আসন্ন মান|; আপেক্ষিক ভুল (relative error) = পরম ভুল ÷ |প্রকৃত মান|।
 
    </blockquote>
    </details>
@@ -1976,30 +2053,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) (a ∧ b) → (b ∨ c).** Whenever the left side "a and b" is true, b is true, so the right side "b or c" is also true. The implication can never be false.
+   **সঠিক উত্তর: (b) (a ∧ b) → (b ∨ c)।** বাম দিকের "a এবং b" যখনই সত্য, তখন b-ও সত্য; ফলে ডান দিকের "b অথবা c"-ও সত্য। তাই এই implication কখনোই মিথ্যা হতে পারে না।
 
-   A *tautology* is a formula that is true for **every** assignment of truth values. An implication $P \to Q$ is false only in one case: $P$ true and $Q$ false. So to test an implication, ask: "Can the left side be true while the right side is false?" If not, it is a tautology.
+   **কেন এটিই সঠিক:**
 
-   Write $+$ for OR, juxtaposition for AND, and $'$ for NOT, and use $P \to Q \equiv P' + Q$:
+   *Tautology* হলো এমন একটি সূত্র (formula), যা truth value-এর **প্রতিটি** বিন্যাসে সত্য। একটি implication $P \to Q$ মাত্র একটি ক্ষেত্রে মিথ্যা: $P$ সত্য আর $Q$ মিথ্যা। তাই implication যাচাই করতে নিজেকে প্রশ্ন করুন: "বাম দিক সত্য অথচ ডান দিক মিথ্যা — এমন কি হতে পারে?" না হলে সেটি tautology।
 
-   - (a) $(a+b) \to bc = a'b' + bc$. False when $a = 1, b = 0$. **Contingency** (sometimes true, sometimes false).
-   - (b) $ab \to (b+c) = a' + b' + b + c = a' + 1 + c = 1$. **Tautology.**
-   - (c) $(a+b) \to (b' + c) = a'b' + b' + c = b' + c$. False when $b = 1, c = 0$. **Contingency.**
-   - (d) $(a' + b) \to (b' + c) = ab' + b' + c = b' + c$. False when $b = 1, c = 0$. **Contingency.**
+   OR-এর জন্য $+$, AND-এর জন্য পাশাপাশি লেখা, আর NOT-এর জন্য $'$ ব্যবহার করি, সঙ্গে $P \to Q \equiv P' + Q$:
 
-   A full 8-row truth table confirms: only (b) is true in all rows.
+   - (a) $(a+b) \to bc = a'b' + bc$। $a = 1, b = 0$ হলে মিথ্যা। তাই এটি **Contingency** (কখনো সত্য, কখনো মিথ্যা)।
+   - (b) $ab \to (b+c) = a' + b' + b + c = a' + 1 + c = 1$। **Tautology।**
+   - (c) $(a+b) \to (b' + c) = a'b' + b' + c = b' + c$। $b = 1, c = 0$ হলে মিথ্যা। **Contingency।**
+   - (d) $(a' + b) \to (b' + c) = ab' + b' + c = b' + c$। $b = 1, c = 0$ হলে মিথ্যা। **Contingency।**
 
-   **Remember for the exam:**
+   পূর্ণ 8-সারির truth table-ও দেখায়: শুধু (b)-ই সব সারিতে সত্য।
 
-   | Term | Meaning |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | পরিভাষা | অর্থ |
    |---|---|
-   | Tautology (valid) | true in every row |
-   | Contradiction (unsatisfiable) | false in every row |
-   | Contingency | true in some rows, false in others |
-   | Satisfiable | true in at least one row |
+   | Tautology (valid) | প্রতিটি সারিতে সত্য |
+   | Contradiction (unsatisfiable) | প্রতিটি সারিতে মিথ্যা |
+   | Contingency | কিছু সারিতে সত্য, কিছু সারিতে মিথ্যা |
+   | Satisfiable | অন্তত একটি সারিতে সত্য |
 
-   - $P \to Q \equiv \lnot P \lor Q$; it is false only for T → F.
-   - Quick tautology pattern: $(P \land Q) \to P$ and $P \to (P \lor Q)$ are always true.
+   - $P \to Q \equiv \lnot P \lor Q$; এটি কেবল T → F হলে মিথ্যা।
+   - চেনা tautology-র ধরন: $(P \land Q) \to P$ এবং $P \to (P \lor Q)$ সবসময় সত্য।
 
    </blockquote>
    </details>
@@ -2016,27 +2095,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) True.** The first condition forces $a$ to be true, the second makes $b$ and $c$ equal, and then the formula reduces to $\lnot b \lor b \lor d$, which is always true.
+   **সঠিক উত্তর: (a) True।** প্রথম শর্ত থেকে $a$ অবশ্যই সত্য, দ্বিতীয় শর্ত থেকে $b$ আর $c$ সমান; এরপর সূত্রটি ছোট হয়ে $\lnot b \lor b \lor d$ হয়, যা সবসময় সত্য।
 
-   This is GATE CS 2000. Use $P \to Q \equiv \lnot P \lor Q$.
+   **কেন এটিই সঠিক:**
 
-   - Step 1: $b \lor \lnot b$ is always true (law of excluded middle). Since $a \leftrightarrow (b \lor \lnot b)$ holds, $a$ = True.
-   - Step 2: $b \leftrightarrow c$ holds, so $b$ and $c$ always have the same value.
-   - Step 3: Put $a$ = True into $(a \land b) \to ((a \land c) \lor d)$. It becomes $b \to (c \lor d)$.
-   - Step 4: Rewrite: $\lnot b \lor c \lor d$.
-   - Step 5: Replace $c$ by $b$: $\lnot b \lor b \lor d$ = True $\lor\, d$ = **True**.
+   এটি GATE CS 2000-এর প্রশ্ন। মূল কৌশল: $P \to Q \equiv \lnot P \lor Q$।
 
-   The answer is the same if you read the formula as $((a \land b) \to (a \land c)) \lor d$: then the first part is $b \to c$, which is true because $b = c$. A truth-table check over all 16 rows (keeping only rows where both conditions hold) gives True every time.
+   - ধাপ ১: $b \lor \lnot b$ সবসময় সত্য (law of excluded middle)। যেহেতু $a \leftrightarrow (b \lor \lnot b)$ সত্য, তাই $a$ = True।
+   - ধাপ ২: $b \leftrightarrow c$ সত্য, তাই $b$ আর $c$-এর মান সবসময় একই।
+   - ধাপ ৩: $(a \land b) \to ((a \land c) \lor d)$-এ $a$ = True বসালে পাই $b \to (c \lor d)$।
+   - ধাপ ৪: নতুন করে লিখলে: $\lnot b \lor c \lor d$।
+   - ধাপ ৫: $c$-এর জায়গায় $b$ বসাই: $\lnot b \lor b \lor d$ = True $\lor\, d$ = **True**।
 
-   **Why the other options are wrong:**
-   - (b) "False" (printed as "Faise") — the formula is never false under the given conditions.
-   - (c) and (d) — the value does not depend on $b$ or $d$; it is always true.
+   সূত্রটিকে $((a \land b) \to (a \land c)) \lor d$ হিসেবে পড়লেও একই উত্তর আসে: তখন প্রথম অংশটি $b \to c$, যা সত্য কারণ $b = c$। 16 টি সারির truth table-এ (শুধু যেসব সারিতে দুটি শর্তই খাটে সেগুলো রেখে) প্রতিবারই True আসে।
 
-   **Remember for the exam:**
-   - $P \lor \lnot P$ = True (excluded middle); $P \land \lnot P$ = False (contradiction).
-   - $P \leftrightarrow$ True means $P$ is True; $P \leftrightarrow$ False means $P$ is False.
-   - $P \to Q$ is false only when $P$ = T and $Q$ = F.
-   - Precedence: $\lnot$, then $\land$, then $\lor$, then $\to$, then $\leftrightarrow$.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) "False" (ছাপা হয়েছে "Faise") — দেওয়া শর্তে সূত্রটি কখনোই মিথ্যা হয় না।
+   - (c) ও (d) — মানটি $b$ বা $d$-এর ওপর নির্ভর করে না; এটি সবসময় সত্য।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - $P \lor \lnot P$ = True (excluded middle); $P \land \lnot P$ = False (contradiction)।
+   - $P \leftrightarrow$ True মানে $P$ সত্য; $P \leftrightarrow$ False মানে $P$ মিথ্যা।
+   - $P \to Q$ কেবল তখনই মিথ্যা, যখন $P$ = T এবং $Q$ = F।
+   - অগ্রাধিকার (precedence): প্রথমে $\lnot$, তারপর $\land$, তারপর $\lor$, তারপর $\to$, শেষে $\leftrightarrow$।
 
    </blockquote>
    </details>
@@ -2053,33 +2134,35 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Satisfiable but not valid.** The statement $(P \to (Q \lor R)) \to ((P \land Q) \to R)$ is true for most assignments but false for $P$ = T, $Q$ = T, $R$ = F.
+   **সঠিক উত্তর: (a) Satisfiable but not valid।** $(P \to (Q \lor R)) \to ((P \land Q) \to R)$ বিবৃতিটি বেশিরভাগ বিন্যাসে সত্য, কিন্তু $P$ = T, $Q$ = T, $R$ = F হলে মিথ্যা।
 
-   This is GATE CS 2004. The printed question has lost the main "→" between the two brackets; the intended statement is $(P \to (Q \lor R)) \to ((P \land Q) \to R)$.
+   **কেন এটিই সঠিক:**
 
-   Some terms first:
-   - *Valid* (tautology): true for every assignment.
-   - *Satisfiable*: true for at least one assignment.
-   - *Contradiction*: true for no assignment.
+   এটি GATE CS 2004-এর প্রশ্ন। ছাপা প্রশ্নে দুই বন্ধনীর মাঝের প্রধান "→" চিহ্নটি বাদ পড়েছে; আসল বিবৃতি হলো $(P \to (Q \lor R)) \to ((P \land Q) \to R)$।
 
-   **Find a falsifying row.** An implication is false only when its left side is true and its right side is false.
-   - Right side $(P \land Q) \to R$ is false only when $P$ = T, $Q$ = T, $R$ = F.
-   - Left side with these values: $P \to (Q \lor R)$ = T → (T ∨ F) = T → T = **T**.
-   - So the whole statement is T → F = **False**. Hence it is **not valid**.
+   আগে কয়েকটি পরিভাষা:
+   - *Valid* (tautology): প্রতিটি বিন্যাসে সত্য।
+   - *Satisfiable*: অন্তত একটি বিন্যাসে সত্য।
+   - *Contradiction*: কোনো বিন্যাসেই সত্য নয়।
 
-   **Find a true row.** Take $P$ = F: the right side $(F \land Q) \to R$ is true, so the whole statement is true. Hence it is **satisfiable**.
+   **একটি মিথ্যা সারি খুঁজি।** Implication কেবল তখনই মিথ্যা, যখন বাম দিক সত্য আর ডান দিক মিথ্যা।
+   - ডান দিক $(P \land Q) \to R$ মিথ্যা হয় শুধু $P$ = T, $Q$ = T, $R$ = F হলে।
+   - এই মানে বাম দিক: $P \to (Q \lor R)$ = T → (T ∨ F) = T → T = **T**।
+   - তাহলে পুরো বিবৃতি = T → F = **False**। অতএব এটি **valid নয়**।
 
-   Algebra gives the same: the statement simplifies to $\lnot P \lor \lnot Q \lor R$, which is false only in that one row. The 8-row truth table confirms 7 true rows and 1 false row.
+   **একটি সত্য সারি খুঁজি।** $P$ = F নিই: তখন ডান দিক $(F \land Q) \to R$ সত্য, তাই পুরো বিবৃতিও সত্য। অতএব এটি **satisfiable**।
 
-   **Why the other options are wrong:**
-   - (b) Not valid, because one row is false.
-   - (c) Not a contradiction, because 7 rows are true.
-   - (d) None is wrong because (a) fits.
+   বীজগণিত দিয়েও একই ফল: বিবৃতিটি সরল হয়ে $\lnot P \lor \lnot Q \lor R$ হয়, যা কেবল ওই একটি সারিতে মিথ্যা। 8-সারির truth table-এ 7 টি সারি সত্য আর 1 টি মিথ্যা।
 
-   **Remember for the exam:**
-   - Valid ⇒ satisfiable, but satisfiable ⇏ valid.
-   - $F$ is valid ⇔ $\lnot F$ is unsatisfiable.
-   - To prove "not valid", one falsifying row is enough.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) Valid নয়, কারণ একটি সারি মিথ্যা।
+   - (c) Contradiction নয়, কারণ 7 টি সারি সত্য।
+   - (d) None ভুল, কারণ (a) মিলে যায়।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - Valid ⇒ satisfiable, কিন্তু satisfiable ⇏ valid।
+   - $F$ valid ⇔ $\lnot F$ unsatisfiable।
+   - "Valid নয়" প্রমাণ করতে একটি মিথ্যা সারিই যথেষ্ট।
 
    </blockquote>
    </details>
@@ -2102,34 +2185,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) I and III.** As printed, formula I is $\forall x\,P(x)$, and formula III, $\lnot\exists x\,\lnot P(x)$, means exactly the same thing: "there is no x for which P fails" = "P holds for every x".
+   **সঠিক উত্তর: (a) I and III।** ছাপা প্রশ্ন অনুযায়ী সূত্র I হলো $\forall x\,P(x)$, আর সূত্র III $\lnot\exists x\,\lnot P(x)$-এর অর্থও হুবহু এক: "এমন কোনো x নেই যার জন্য P মিথ্যা" = "সব x-এর জন্য P সত্য"।
 
-   The key tool is the pair of *De Morgan laws for quantifiers*. Pushing a NOT ($\lnot$) through a quantifier flips the quantifier:
+   **কেন এটিই সঠিক:**
+
+   মূল হাতিয়ার হলো *quantifier-এর De Morgan সূত্র*। একটি NOT ($\lnot$)-কে quantifier-এর ভেতরে ঢোকালে quantifier উল্টে যায়:
 
    - $\lnot \forall x\,P(x) \equiv \exists x\,\lnot P(x)$
    - $\lnot \exists x\,P(x) \equiv \forall x\,\lnot P(x)$
 
-   Apply them to each printed formula:
+   ছাপা প্রতিটি সূত্রে এগুলো প্রয়োগ করি:
 
-   | Formula | Simplified | Meaning |
+   | সূত্র | সরল রূপ | অর্থ |
    |---|---|---|
-   | I. $\forall x\,P(x)$ | $\forall x\,P(x)$ | P is true for all x |
-   | II. $\lnot\exists x\,P(x)$ | $\forall x\,\lnot P(x)$ | P is false for all x |
-   | III. $\lnot\exists x\,\lnot P(x)$ | $\forall x\,P(x)$ | P is true for all x |
-   | IV. $\exists x\,\lnot P(x)$ | $\exists x\,\lnot P(x)$ | P is false for some x |
+   | I. $\forall x\,P(x)$ | $\forall x\,P(x)$ | সব x-এর জন্য P সত্য |
+   | II. $\lnot\exists x\,P(x)$ | $\forall x\,\lnot P(x)$ | সব x-এর জন্য P মিথ্যা |
+   | III. $\lnot\exists x\,\lnot P(x)$ | $\forall x\,P(x)$ | সব x-এর জন্য P সত্য |
+   | IV. $\exists x\,\lnot P(x)$ | $\exists x\,\lnot P(x)$ | কোনো কোনো x-এর জন্য P মিথ্যা |
 
-   So I and III are equivalent. A brute-force check of every predicate on domains of size 1 to 3 confirms that only the pair (I, III) always agrees.
+   তাই I ও III সমতুল্য। 1 থেকে 3 আকারের domain-এ প্রতিটি predicate পরীক্ষা করলেও দেখা যায়, শুধু (I, III) জোড়াটিই সবসময় মেলে।
 
-   Note: in the original GATE CS 2009 question, formula I is $\lnot\forall x\,P(x)$. That equals IV, so the official answer there is (b) I and IV. The printed question has lost the $\lnot$ in I, which changes the answer to (a).
+   লক্ষ করুন: মূল GATE CS 2009 প্রশ্নে সূত্র I ছিল $\lnot\forall x\,P(x)$। সেটি IV-এর সমান, তাই সেখানে অফিসিয়াল উত্তর (b) I and IV। ছাপা প্রশ্নে I থেকে $\lnot$ চিহ্নটি হারিয়ে গেছে, আর তাতে উত্তর বদলে (a) হয়েছে।
 
-   **Why the other options are wrong (as printed):**
-   - (b) I says "all x satisfy P", IV says "some x fails P" — they are exact opposites.
-   - (c) II is "all x fail P", III is "all x satisfy P" — different.
-   - (d) II is "all fail", IV is "some fail" — II implies IV, but not the other way.
+   **বাকি অপশনগুলো কেন ভুল (ছাপা প্রশ্ন অনুযায়ী):**
+   - (b) I বলে "সব x-ই P মানে", IV বলে "কোনো একটি x P মানে না" — এরা পুরোপুরি বিপরীত।
+   - (c) II হলো "সব x-এর জন্য P মিথ্যা", III হলো "সব x-এর জন্য P সত্য" — আলাদা।
+   - (d) II হলো "সবার জন্য মিথ্যা", IV হলো "কারও কারও জন্য মিথ্যা" — II থেকে IV আসে, কিন্তু উল্টোটা আসে না।
 
-   **Remember for the exam:**
-   - $\forall x\,P(x) \equiv \lnot\exists x\,\lnot P(x)$ and $\exists x\,P(x) \equiv \lnot\forall x\,\lnot P(x)$.
-   - "Not all are P" = "some are not P".
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - $\forall x\,P(x) \equiv \lnot\exists x\,\lnot P(x)$ এবং $\exists x\,P(x) \equiv \lnot\forall x\,\lnot P(x)$।
+   - "সবাই P নয়" = "কেউ কেউ P নয়"।
 
    </blockquote>
    </details>
@@ -2146,24 +2231,26 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) ∀x(∃z(¬β) → ∀y(α)).** This is the answer in the usual key for GATE CS 2013. Option (a) simplifies to "P or Q", while the given formula means "not both P and Q".
+   **সঠিক উত্তর: (a) ∀x(∃z(¬β) → ∀y(α))।** GATE CS 2013-এর প্রচলিত উত্তরমালায় এটিই উত্তর। অপশন (a) সরল করলে হয় "P অথবা Q", অথচ দেওয়া সূত্রের অর্থ "P ও Q দুটোই একসাথে নয়"।
 
-   The given formula is $\lnot\exists x\,(\forall y(\alpha) \land \forall z(\beta))$ (the printed question has lost the ∧). Let $P = \forall y(\alpha)$ and $Q = \forall z(\beta)$. Then $\lnot P = \exists y(\lnot\alpha)$ and $\lnot Q = \exists z(\lnot\beta)$.
+   **কেন এটিই সঠিক:**
 
-   - Given: $\lnot\exists x(P \land Q) \equiv \forall x\,\lnot(P \land Q) \equiv \forall x(\lnot P \lor \lnot Q) \equiv \forall x(P \to \lnot Q)$.
-   - (a) $\forall x(\lnot Q \to P) \equiv \forall x(Q \lor P)$. When $P$ and $Q$ are both true this is true, but the given formula is false. **Not equivalent.**
+   দেওয়া সূত্রটি হলো $\lnot\exists x\,(\forall y(\alpha) \land \forall z(\beta))$ (ছাপা প্রশ্নে ∧ চিহ্নটি বাদ পড়েছে)। ধরি $P = \forall y(\alpha)$ এবং $Q = \forall z(\beta)$। তাহলে $\lnot P = \exists y(\lnot\alpha)$ এবং $\lnot Q = \exists z(\lnot\beta)$।
 
-   Use $X \to Y \equiv \lnot X \lor Y$ for the rest. In the original GATE options:
-   - (b) $\forall x(\forall z(\beta) \to \exists y(\lnot\alpha)) = \forall x(Q \to \lnot P)$ — equivalent.
-   - (c) $\forall x(\forall y(\alpha) \to \exists z(\lnot\beta)) = \forall x(P \to \lnot Q)$ — equivalent.
-   - (d) $\forall x(\lnot P \to \lnot Q) = \forall x(P \lor \lnot Q)$ — also **not** equivalent.
+   - দেওয়া সূত্র: $\lnot\exists x(P \land Q) \equiv \forall x\,\lnot(P \land Q) \equiv \forall x(\lnot P \lor \lnot Q) \equiv \forall x(P \to \lnot Q)$।
+   - (a) $\forall x(\lnot Q \to P) \equiv \forall x(Q \lor P)$। $P$ ও $Q$ দুটোই সত্য হলে এটি সত্য, কিন্তু দেওয়া সূত্রটি মিথ্যা। তাই **সমতুল্য নয়**।
 
-   **Ambiguity:** because (d) is also not equivalent, GATE 2013 gave marks to everyone for this question. In this printed copy, (b) has $\exists z(\beta)$ and (c) has $\forall z(\lnot\beta)$ instead of the original $\forall z(\beta)$ and $\exists z(\lnot\beta)$. That makes them non-equivalent too (a brute-force check on a 2-element domain confirms this). So (a) is the intended answer, but the question is flawed.
+   বাকিগুলোর জন্য $X \to Y \equiv \lnot X \lor Y$ ব্যবহার করি। মূল GATE অপশনগুলোতে:
+   - (b) $\forall x(\forall z(\beta) \to \exists y(\lnot\alpha)) = \forall x(Q \to \lnot P)$ — সমতুল্য।
+   - (c) $\forall x(\forall y(\alpha) \to \exists z(\lnot\beta)) = \forall x(P \to \lnot Q)$ — সমতুল্য।
+   - (d) $\forall x(\lnot P \to \lnot Q) = \forall x(P \lor \lnot Q)$ — এটিও **সমতুল্য নয়**।
 
-   **Remember for the exam:**
-   - $\lnot\exists x\,F \equiv \forall x\,\lnot F$; $\lnot\forall x\,F \equiv \exists x\,\lnot F$.
-   - $\lnot(P \land Q) \equiv \lnot P \lor \lnot Q \equiv P \to \lnot Q \equiv Q \to \lnot P$.
-   - $\lnot P \to Q \equiv P \lor Q$ (not the same as $\lnot P \lor \lnot Q$).
+   **অস্পষ্টতা:** (d)-ও সমতুল্য নয় বলে GATE 2013-এ এই প্রশ্নে সবাইকে নম্বর দেওয়া হয়েছিল (marks to all)। এই ছাপা কপিতে (b)-তে মূল $\forall z(\beta)$-এর বদলে $\exists z(\beta)$, আর (c)-তে মূল $\exists z(\lnot\beta)$-এর বদলে $\forall z(\lnot\beta)$ লেখা আছে। এতে এগুলোও অসমতুল্য হয়ে যায় (2-উপাদানের domain-এ পরীক্ষা করে এটি নিশ্চিত হওয়া যায়)। তাই উদ্দিষ্ট উত্তর (a), তবে প্রশ্নটি ত্রুটিপূর্ণ।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - $\lnot\exists x\,F \equiv \forall x\,\lnot F$; $\lnot\forall x\,F \equiv \exists x\,\lnot F$।
+   - $\lnot(P \land Q) \equiv \lnot P \lor \lnot Q \equiv P \to \lnot Q \equiv Q \to \lnot P$।
+   - $\lnot P \to Q \equiv P \lor Q$ ($\lnot P \lor \lnot Q$-এর সমান নয়)।
 
    </blockquote>
    </details>
@@ -2180,32 +2267,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) ∃d(Rainy(d) ∧ ~Cold(d)).** "Not all rainy days are cold" means "there is at least one rainy day that is not cold".
+   **সঠিক উত্তর: (a) ∃d(Rainy (d)∧~Cold (d))।** "সব বৃষ্টির দিন ঠান্ডা নয়" মানে "অন্তত একটি বৃষ্টির দিন আছে যেটি ঠান্ডা নয়"।
 
-   This is GATE CS 2014 (Set 3). Translate step by step:
+   **কেন এটিই সঠিক:**
 
-   - Step 1: "All rainy days are cold" is $\forall d\,(\text{Rainy}(d) \to \text{Cold}(d))$. With "all … are …", use $\forall$ with $\to$.
-   - Step 2: Put "not" in front: $\lnot\forall d\,(\text{Rainy}(d) \to \text{Cold}(d))$.
-   - Step 3: Move the NOT inside; $\lnot\forall$ becomes $\exists\lnot$: $\exists d\,\lnot(\text{Rainy}(d) \to \text{Cold}(d))$.
-   - Step 4: Use $\lnot(P \to Q) \equiv P \land \lnot Q$: $\exists d\,(\text{Rainy}(d) \land \lnot\text{Cold}(d))$.
+   এটি GATE CS 2014 (Set 3)-এর প্রশ্ন। ধাপে ধাপে logic-এ রূপান্তর করি:
 
-   In plain words: some day is rainy and is not cold. That is option (a). A brute-force check on small domains confirms that (a) has exactly the same truth value as "not all rainy days are cold" in every case.
+   - ধাপ ১: "সব বৃষ্টির দিন ঠান্ডা" = $\forall d\,(\text{Rainy}(d) \to \text{Cold}(d))$। "সব … হয় …" ধরনের বাক্যে $\forall$-এর সাথে $\to$ বসে।
+   - ধাপ ২: সামনে "নয়" বসাই: $\lnot\forall d\,(\text{Rainy}(d) \to \text{Cold}(d))$।
+   - ধাপ ৩: NOT-কে ভেতরে নিই; $\lnot\forall$ হয়ে যায় $\exists\lnot$: $\exists d\,\lnot(\text{Rainy}(d) \to \text{Cold}(d))$।
+   - ধাপ ৪: $\lnot(P \to Q) \equiv P \land \lnot Q$ ব্যবহার করি: $\exists d\,(\text{Rainy}(d) \land \lnot\text{Cold}(d))$।
 
-   **Why the other options are wrong:**
-   - (b) $\forall d(\lnot\text{Rainy}(d) \to \text{Cold}(d))$ says "every day that is not rainy is cold" — a different claim.
-   - (c) $\exists d(\lnot\text{Rainy}(d) \to \text{Cold}(d))$ is true if any day is rainy or cold — far too weak.
-   - (d) $\exists d(\text{Rainy}(d) \land \text{Cold}(d))$ says "some rainy day **is** cold". It can be true even when all rainy days are cold, so it does not capture "not all".
+   সহজ ভাষায়: কোনো একটি দিন বৃষ্টির এবং সেটি ঠান্ডা নয়। এটিই অপশন (a)। ছোট domain-এ সব সম্ভাবনা পরীক্ষা করলেও দেখা যায়, প্রতিটি ক্ষেত্রে (a)-এর truth value "সব বৃষ্টির দিন ঠান্ডা নয়"-এর সাথে হুবহু মেলে।
 
-   **Remember for the exam:**
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (b) $\forall d(\lnot\text{Rainy}(d) \to \text{Cold}(d))$ বলে "বৃষ্টি নেই এমন প্রতিটি দিন ঠান্ডা" — সম্পূর্ণ আলাদা দাবি।
+   - (c) $\exists d(\lnot\text{Rainy}(d) \to \text{Cold}(d))$ সত্য হয় যদি কোনো একটি দিন বৃষ্টির বা ঠান্ডা হয় — অনেক বেশি দুর্বল দাবি।
+   - (d) $\exists d(\text{Rainy}(d) \land \text{Cold}(d))$ বলে "কোনো একটি বৃষ্টির দিন ঠান্ডা **হয়**"। সব বৃষ্টির দিন ঠান্ডা হলেও এটি সত্য হতে পারে, তাই "সব নয়" ভাবটি এতে ধরা পড়ে না।
 
-   | English | Logic |
+   **পরীক্ষার জন্য মনে রাখুন:**
+
+   | বাংলা বাক্য | Logic |
    |---|---|
-   | All A are B | ∀x(A(x) → B(x)) |
-   | Some A are B | ∃x(A(x) ∧ B(x)) |
-   | No A is B | ∀x(A(x) → ¬B(x)) |
-   | Not all A are B | ∃x(A(x) ∧ ¬B(x)) |
+   | সব A হলো B | ∀x(A(x) → B(x)) |
+   | কিছু A হলো B | ∃x(A(x) ∧ B(x)) |
+   | কোনো A-ই B নয় | ∀x(A(x) → ¬B(x)) |
+   | সব A B নয় | ∃x(A(x) ∧ ¬B(x)) |
 
-   - Rule: ∀ goes with →, ∃ goes with ∧.
+   - নিয়ম: ∀-এর সাথে → বসে, ∃-এর সাথে ∧ বসে।
 
    </blockquote>
    </details>
@@ -2222,27 +2311,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) (¬p ∧ q) ∨ (p ∧ ¬q).** This is the exclusive-OR of p and q ($p \oplus q$), which is true exactly when p and q are **different** — the opposite of $p \leftrightarrow q$.
+   **সঠিক উত্তর: (c) (¬p ∧ q) ∨ (p∧ ¬q)।** এটি p ও q-এর exclusive-OR ($p \oplus q$), যা ঠিক তখনই সত্য যখন p আর q-এর মান **ভিন্ন** — অর্থাৎ $p \leftrightarrow q$-এর ঠিক উল্টো।
 
-   $p \leftrightarrow q$ (the *biconditional*, "if and only if") is true when p and q have the **same** value. Compare every option with a truth table:
+   **কেন এটিই সঠিক:**
 
-   | p | q | p ↔ q | (a) | (b) printed | (c) | (d) |
+   $p \leftrightarrow q$ (*biconditional*, "যদি এবং কেবল যদি") সত্য হয় যখন p আর q-এর মান **একই**। Truth table দিয়ে প্রতিটি অপশন মিলিয়ে দেখি:
+
+   | p | q | p ↔ q | (a) | (b) ছাপা অনুযায়ী | (c) | (d) |
    |---|---|---|---|---|---|---|
    | T | T | T | T | T | F | T |
    | T | F | F | F | F | T | F |
    | F | T | F | F | T | T | F |
    | F | F | T | T | T | F | T |
 
-   - (a) $(\lnot p \lor q) \land (p \lor \lnot q) = (p \to q) \land (q \to p) = p \leftrightarrow q$. Equivalent.
-   - (c) $p'q + pq' = p \oplus q$. It differs from $p \leftrightarrow q$ in **every** row — it is actually $\lnot(p \leftrightarrow q)$.
-   - (d) $p'q' + pq$ is the standard "both same" form of $p \leftrightarrow q$. Equivalent.
+   - (a) $(\lnot p \lor q) \land (p \lor \lnot q) = (p \to q) \land (q \to p) = p \leftrightarrow q$। সমতুল্য।
+   - (c) $p'q + pq' = p \oplus q$। এটি $p \leftrightarrow q$ থেকে **প্রতিটি** সারিতে আলাদা — আসলে এটি $\lnot(p \leftrightarrow q)$।
+   - (d) $p'q' + pq$ হলো $p \leftrightarrow q$-এর প্রচলিত "দুটোই একই" রূপ। সমতুল্য।
 
-   **Ambiguity:** this is GATE CS 2015 (Set 1). In the original, option (b) is $(\lnot p \lor q) \land (q \to p)$, which equals $p \leftrightarrow q$. Here it is printed as $(\lnot p \lor q) \land (p \to q)$, which is just $p \to q$ and is also not equivalent (see the F, T row). The intended answer is (c).
+   **অস্পষ্টতা:** এটি GATE CS 2015 (Set 1)-এর প্রশ্ন। মূল প্রশ্নে অপশন (b) ছিল $(\lnot p \lor q) \land (q \to p)$, যা $p \leftrightarrow q$-এর সমান। এখানে ছাপা হয়েছে $(\lnot p \lor q) \land (p \to q)$, যা আসলে শুধু $p \to q$, তাই এটিও সমতুল্য নয় (F, T সারিটি দেখুন)। উদ্দিষ্ট উত্তর (c)।
 
-   **Remember for the exam:**
-   - $p \leftrightarrow q \equiv (p \to q) \land (q \to p) \equiv (p \land q) \lor (\lnot p \land \lnot q)$ — this is XNOR.
-   - $p \oplus q \equiv (p \land \lnot q) \lor (\lnot p \land q) \equiv \lnot(p \leftrightarrow q)$ — this is XOR.
-   - $p \to q \equiv \lnot p \lor q \equiv \lnot q \to \lnot p$ (contrapositive).
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - $p \leftrightarrow q \equiv (p \to q) \land (q \to p) \equiv (p \land q) \lor (\lnot p \land \lnot q)$ — এটি XNOR।
+   - $p \oplus q \equiv (p \land \lnot q) \lor (\lnot p \land q) \equiv \lnot(p \leftrightarrow q)$ — এটি XOR।
+   - $p \to q \equiv \lnot p \lor q \equiv \lnot q \to \lnot p$ (contrapositive)।
 
    </blockquote>
    </details>
@@ -2264,22 +2355,24 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) I and IV only.** "Every x has some y with R(x, y)" implies that some pair is related (I), and it is exactly the same as "no x is related to nothing" (IV).
+   **সঠিক উত্তর: (b) I and IV only।** "প্রতিটি x-এর জন্য এমন কোনো y আছে যাতে R(x, y)" — এ থেকে বোঝা যায় অন্তত একটি সম্পর্কিত জোড়া আছে (I), আর এটি হুবহু "কোনো x-ই কারও সাথে সম্পর্কহীন নয়" (IV)-এর সমান।
 
-   F is $\forall x\,\exists y\,R(x, y)$: for every x you can find at least one y with R(x, y). (This is GATE CS 2017 Set 1; GATE also states that domains are non-empty.)
+   **কেন এটিই সঠিক:**
 
-   - **I. $\exists y\,\exists x\,R(x, y)$ — implied.** The domain is non-empty, so pick any x. F gives a y with R(x, y). So at least one related pair exists. (Two ∃ can be swapped freely.)
-   - **II. $\exists y\,\forall x\,R(x, y)$ — not implied.** This says one single y works for every x. F lets each x choose its own y. Example: R(x, y) means "y = x" on {1, 2}. F is true, but no single y equals both 1 and 2.
-   - **III. $\forall y\,\exists x\,R(x, y)$ — not implied.** This says every y is reached by some x. Example: domain {1, 2}, R true only for (1, 1) and (2, 1). F holds, but y = 2 is never reached.
-   - **IV. $\lnot\exists x\,\forall y\,\lnot R(x, y)$ — implied.** Push the NOT inside: $\forall x\,\lnot\forall y\,\lnot R(x,y) \equiv \forall x\,\exists y\,R(x, y)$, which is F itself.
+   F হলো $\forall x\,\exists y\,R(x, y)$: প্রতিটি x-এর জন্য অন্তত একটি y পাওয়া যায় যাতে R(x, y) সত্য। (এটি GATE CS 2017 Set 1-এর প্রশ্ন; GATE-ও বলে দিয়েছে domain খালি নয়।)
 
-   A brute-force check of every relation on domains of size 1 to 3 confirms: whenever F is true, I and IV are always true, while II and III can be false.
+   - **I. $\exists y\,\exists x\,R(x, y)$ — F থেকে আসে।** Domain খালি নয়, তাই যেকোনো একটি x নিই। F অনুযায়ী এমন y আছে যাতে R(x, y)। তাই অন্তত একটি সম্পর্কিত জোড়া আছে। (দুটি ∃ নির্দ্বিধায় জায়গা বদল করতে পারে।)
+   - **II. $\exists y\,\forall x\,R(x, y)$ — আসে না।** এটি বলে একটিমাত্র y সব x-এর জন্য খাটে। কিন্তু F-এ প্রতিটি x নিজের আলাদা y বেছে নিতে পারে। উদাহরণ: {1, 2} domain-এ R(x, y) মানে "y = x"। F সত্য, কিন্তু এমন কোনো একক y নেই যা একসাথে 1 ও 2-এর সমান।
+   - **III. $\forall y\,\exists x\,R(x, y)$ — আসে না।** এটি বলে প্রতিটি y-তে কোনো না কোনো x পৌঁছায়। উদাহরণ: domain {1, 2}, R শুধু (1, 1) ও (2, 1)-এর জন্য সত্য। F খাটে, কিন্তু y = 2-তে কেউ পৌঁছায় না।
+   - **IV. $\lnot\exists x\,\forall y\,\lnot R(x, y)$ — আসে।** NOT-কে ভেতরে নিলে: $\forall x\,\lnot\forall y\,\lnot R(x,y) \equiv \forall x\,\exists y\,R(x, y)$, যা F নিজেই।
 
-   **Remember for the exam:**
-   - $\exists y\,\forall x \Rightarrow \forall x\,\exists y$ is always true; the reverse is **not**.
-   - Same quantifiers commute: $\forall x\forall y = \forall y\forall x$, $\exists x\exists y = \exists y\exists x$.
-   - Mixed quantifiers ($\forall\exists$ vs $\exists\forall$) cannot be swapped.
-   - Example: "everyone loves someone" ($\forall x\exists y$) is weaker than "someone is loved by everyone" ($\exists y\forall x$).
+   1 থেকে 3 আকারের domain-এ সব সম্পর্ক (relation) পরীক্ষা করলেও দেখা যায়: F সত্য হলে I ও IV সবসময় সত্য, কিন্তু II ও III মিথ্যা হতে পারে।
+
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - $\exists y\,\forall x \Rightarrow \forall x\,\exists y$ সবসময় সত্য; উল্টোটা **নয়**।
+   - একই ধরনের quantifier জায়গা বদল করতে পারে: $\forall x\forall y = \forall y\forall x$, $\exists x\exists y = \exists y\exists x$।
+   - মিশ্র quantifier ($\forall\exists$ বনাম $\exists\forall$) জায়গা বদল করতে পারে না।
+   - উদাহরণ: "প্রত্যেকে কাউকে না কাউকে ভালোবাসে" ($\forall x\exists y$) দাবিটি "এমন একজন আছে যাকে সবাই ভালোবাসে" ($\exists y\forall x$)-এর চেয়ে দুর্বল।
 
    </blockquote>
    </details>
@@ -2296,16 +2389,18 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Always TRUE when q is TRUE.** (The printed "g" and "a" are typos for q.) Since $r$ must be false, $(r \to p) \to q$ reduces to just $q$.
+   **সঠিক উত্তর: (d) Always TRUE when a is TRUE।** (প্রশ্নে ছাপা "g" আর "a" আসলে q-এর ছাপার ভুল, অর্থাৎ অপশনটি হলো "q সত্য হলে সবসময় সত্য"।) $r$ অবশ্যই মিথ্যা হওয়ায় $(r \to p) \to q$ সরল হয়ে শুধু $q$ থাকে।
 
-   This is GATE CS 2017 (Set 1). Use the rule: $X \to Y$ is false **only** when $X$ = T and $Y$ = F.
+   **কেন এটিই সঠিক:**
 
-   - Step 1: $(p \to q) \to r$ is a contradiction (false). So $(p \to q)$ = T and $r$ = F.
-   - Step 2: $p \to q$ = T allows three cases: (p, q) = (F, F), (F, T) or (T, T).
-   - Step 3: Now look at $(r \to p) \to q$. With $r$ = F, the part $r \to p$ = F → p = **T**.
-   - Step 4: So $(r \to p) \to q$ = T → q = **q**. Its value is simply the value of q.
+   এটি GATE CS 2017 (Set 1)-এর প্রশ্ন। নিয়মটি মনে রাখুন: $X \to Y$ **কেবল** তখনই মিথ্যা, যখন $X$ = T এবং $Y$ = F।
 
-   Check the three allowed cases (r = F):
+   - ধাপ ১: $(p \to q) \to r$ একটি contradiction (মিথ্যা)। তাই $(p \to q)$ = T এবং $r$ = F।
+   - ধাপ ২: $p \to q$ = T হলে তিনটি সম্ভাবনা থাকে: (p, q) = (F, F), (F, T) অথবা (T, T)।
+   - ধাপ ৩: এবার $(r \to p) \to q$ দেখি। $r$ = F হওয়ায় $r \to p$ = F → p = **T**।
+   - ধাপ ৪: তাহলে $(r \to p) \to q$ = T → q = **q**। এর মান ঠিক q-এর মানের সমান।
+
+   অনুমোদিত তিনটি ক্ষেত্র যাচাই করি (r = F):
 
    | p | q | (r → p) → q |
    |---|---|---|
@@ -2313,18 +2408,18 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | F | T | T |
    | T | T | T |
 
-   It is true exactly when q is true.
+   q সত্য হলেই কেবল এটি সত্য।
 
-   **Why the other options are wrong:**
-   - (a) Not a tautology — it is false in the row p = F, q = F.
-   - (b) Not a contradiction — it is true when q = T.
-   - (c) "Always true when p is false" fails: p = F, q = F gives false.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) Tautology নয় — p = F, q = F সারিতে এটি মিথ্যা।
+   - (b) Contradiction নয় — q = T হলে এটি সত্য।
+   - (c) "p মিথ্যা হলে সবসময় সত্য" খাটে না: p = F, q = F হলে মিথ্যা আসে।
 
-   **Remember for the exam:**
-   - $X \to Y$ false ⇔ X = T and Y = F. Use this to work backwards from "contradiction".
-   - F → anything = T (vacuous truth); anything → T = T.
-   - T → Y = Y.
-   - $X \to Y \equiv \lnot X \lor Y$.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - $X \to Y$ মিথ্যা ⇔ X = T এবং Y = F। "Contradiction" থেকে পেছনের দিকে হিসাব করতে এটি কাজে লাগান।
+   - F → যেকোনো কিছু = T (vacuous truth); যেকোনো কিছু → T = T।
+   - T → Y = Y।
+   - $X \to Y \equiv \lnot X \lor Y$।
 
    </blockquote>
    </details>
@@ -2341,13 +2436,15 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) p ∨ (p → q).** If p is true, the first part is true. If p is false, then $p \to q$ is true. Either way the whole formula is true.
+   **সঠিক উত্তর: (c) p v (p→q)।** p সত্য হলে প্রথম অংশই সত্য। p মিথ্যা হলে $p \to q$ সত্য। যেকোনো ক্ষেত্রেই পুরো সূত্রটি সত্য।
 
-   A *tautology* is a formula that is true for every assignment of truth values. Use $p \to q \equiv \lnot p \lor q$:
+   **কেন এটিই সঠিক:**
 
-   - (c) $p \lor (p \to q) = p \lor \lnot p \lor q = \text{T} \lor q = \text{T}$. **Tautology.**
-   - (a) $(p \lor q) \to q = \lnot(p \lor q) \lor q = (\lnot p \land \lnot q) \lor q = \lnot p \lor q$. False when p = T, q = F.
-   - (b) $p \lor (q \to p) = p \lor \lnot q \lor p = p \lor \lnot q$. False when p = F, q = T.
+   *Tautology* হলো এমন সূত্র, যা truth value-এর প্রতিটি বিন্যাসে সত্য। $p \to q \equiv \lnot p \lor q$ ব্যবহার করি:
+
+   - (c) $p \lor (p \to q) = p \lor \lnot p \lor q = \text{T} \lor q = \text{T}$। **Tautology।**
+   - (a) $(p \lor q) \to q = \lnot(p \lor q) \lor q = (\lnot p \land \lnot q) \lor q = \lnot p \lor q$। p = T, q = F হলে মিথ্যা।
+   - (b) $p \lor (q \to p) = p \lor \lnot q \lor p = p \lor \lnot q$। p = F, q = T হলে মিথ্যা।
 
    Truth table:
 
@@ -2358,18 +2455,18 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | F | T | T | **F** | T |
    | F | F | T | T | T |
 
-   Only (c) has T in every row.
+   শুধু (c)-এর প্রতিটি সারিতে T।
 
-   **Why the other options are wrong:**
-   - (a) Fails at p = T, q = F.
-   - (b) Fails at p = F, q = T.
-   - (d) "Both (b) and (c)" is wrong because (b) is not a tautology.
+   **বাকি অপশনগুলো কেন ভুল:**
+   - (a) p = T, q = F হলে মিথ্যা হয়ে যায়।
+   - (b) p = F, q = T হলে মিথ্যা হয়ে যায়।
+   - (d) "(b) ও (c) দুটোই" ভুল, কারণ (b) tautology নয়।
 
-   **Remember for the exam:**
-   - Key tautologies: $p \lor \lnot p$; $p \to p$; $p \to (p \lor q)$; $(p \land q) \to p$.
-   - *Modus ponens*: $(p \land (p \to q)) \to q$ is a tautology.
-   - *Contrapositive*: $(p \to q) \leftrightarrow (\lnot q \to \lnot p)$ is a tautology.
-   - Quick test: try to make the formula false; if you cannot, it is a tautology.
+   **পরীক্ষার জন্য মনে রাখুন:**
+   - গুরুত্বপূর্ণ tautology: $p \lor \lnot p$; $p \to p$; $p \to (p \lor q)$; $(p \land q) \to p$।
+   - *Modus ponens*: $(p \land (p \to q)) \to q$ একটি tautology।
+   - *Contrapositive*: $(p \to q) \leftrightarrow (\lnot q \to \lnot p)$ একটি tautology।
+   - দ্রুত যাচাই: সূত্রটিকে মিথ্যা বানানোর চেষ্টা করুন; না পারলে সেটি tautology।
 
    </blockquote>
    </details>
@@ -2386,15 +2483,15 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Logically equivalent to p ∧ q.** Using the distributive law, p ∧ (¬p ∨ q) simplifies to p ∧ q.
+   **সঠিক উত্তর: (c) Logically equivalent to p ^ q।** বণ্টন সূত্র (distributive law) প্রয়োগ করলে p ∧ (¬p ∨ q) সরল হয়ে p ∧ q হয়।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: Distribute p over the bracket: p ∧ (¬p ∨ q) ≡ (p ∧ ¬p) ∨ (p ∧ q).
+   ধাপ ১: বন্ধনীর ওপর p-কে বণ্টন করি: p ∧ (¬p ∨ q) ≡ (p ∧ ¬p) ∨ (p ∧ q)।
 
-   Step 2: p ∧ ¬p can never be true (a statement and its opposite cannot both hold). So it is F (false).
+   ধাপ ২: p ∧ ¬p কখনো সত্য হতে পারে না (একটি বিবৃতি আর তার বিপরীত একসাথে সত্য হয় না)। তাই এটি F (মিথ্যা)।
 
-   Step 3: F ∨ (p ∧ q) ≡ p ∧ q, because OR-ing with false changes nothing (identity law).
+   ধাপ ৩: F ∨ (p ∧ q) ≡ p ∧ q, কারণ মিথ্যার সাথে OR করলে কিছুই বদলায় না (identity law)।
 
    | p | q | ¬p ∨ q | p ∧ (¬p ∨ q) | p ∧ q |
    |---|---|---|---|---|
@@ -2403,20 +2500,20 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | F | T | T | F | F |
    | F | F | T | F | F |
 
-   The last two columns match in every row, so the two formulas are *logically equivalent*.
+   শেষ দুটি কলাম প্রতিটি সারিতে মিলে যায়, তাই সূত্র দুটি *logically equivalent* (যৌক্তিকভাবে সমতুল্য)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) A *tautology* is true in every row. This formula is false in three rows.
-   - (b) A *contradiction* is false in every row. This formula is true when p = q = T.
-   - (d) Only (c) holds, so "All of above" is wrong.
+   - (a) *Tautology* প্রতিটি সারিতে সত্য হয়। এই সূত্রটি তিনটি সারিতে মিথ্যা।
+   - (b) *Contradiction* প্রতিটি সারিতে মিথ্যা হয়। এই সূত্রটি p = q = T হলে সত্য।
+   - (d) শুধু (c) খাটে, তাই "All of above" ভুল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Tautology: always true (e.g. p ∨ ¬p). Contradiction: always false (e.g. p ∧ ¬p). Contingency: sometimes true, sometimes false.
-   - This formula is a contingency.
-   - Absorption-style results: p ∧ (¬p ∨ q) ≡ p ∧ q and p ∨ (¬p ∧ q) ≡ p ∨ q.
-   - Absorption laws: p ∧ (p ∨ q) ≡ p and p ∨ (p ∧ q) ≡ p.
+   - Tautology: সবসময় সত্য (যেমন p ∨ ¬p)। Contradiction: সবসময় মিথ্যা (যেমন p ∧ ¬p)। Contingency: কখনো সত্য, কখনো মিথ্যা।
+   - এই সূত্রটি একটি contingency।
+   - Absorption-ধাঁচের ফল: p ∧ (¬p ∨ q) ≡ p ∧ q এবং p ∨ (¬p ∧ q) ≡ p ∨ q।
+   - Absorption laws: p ∧ (p ∨ q) ≡ p এবং p ∨ (p ∧ q) ≡ p।
 
    </blockquote>
    </details>
@@ -2433,25 +2530,25 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) a ∧ b → b ∨ c.** If a ∧ b is true, then b is true, so b ∨ c is also true. The implication can never be false, so it is a tautology.
+   **সঠিক উত্তর: (b) a ^ b → b v c।** a ∧ b সত্য হলে b সত্য, তাই b ∨ c-ও সত্য। এই implication কখনো মিথ্যা হতে পারে না, তাই এটি tautology।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *tautology* is a formula that is true for every choice of truth values. An implication X → Y is false in only one case: X true and Y false. So to test a tautology, try to make the left side true and the right side false.
+   *Tautology* হলো এমন সূত্র, যা truth value-এর প্রতিটি পছন্দে সত্য। একটি implication X → Y কেবল একটি ক্ষেত্রে মিথ্যা: X সত্য আর Y মিথ্যা। তাই tautology যাচাই করতে বাম দিক সত্য আর ডান দিক মিথ্যা বানানোর চেষ্টা করুন।
 
-   For (b): to make a ∧ b true we need a = T and b = T. But then b ∨ c = T. So "left true, right false" is impossible, and the formula is always true.
+   (b)-এর ক্ষেত্রে: a ∧ b সত্য হতে হলে a = T এবং b = T লাগবে। কিন্তু তাহলে b ∨ c = T। অর্থাৎ "বাম সত্য, ডান মিথ্যা" অসম্ভব, তাই সূত্রটি সবসময় সত্য।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) a ∨ b → b ∧ c: take a = T, b = F, c = F. The left side is T and the right side is F, so the formula is false.
-   - (c) a ∨ b → (b → c): take a = T, b = T, c = F. Then a ∨ b = T but b → c = F, so the formula is false.
-   - (d) "None of these" is wrong because (b) is a tautology.
+   - (a) a ∨ b → b ∧ c: a = T, b = F, c = F নিন। বাম দিক T আর ডান দিক F, তাই সূত্রটি মিথ্যা।
+   - (c) a ∨ b → (b → c): a = T, b = T, c = F নিন। তখন a ∨ b = T কিন্তু b → c = F, তাই সূত্রটি মিথ্যা।
+   - (d) "None of these" ভুল, কারণ (b) একটি tautology।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Quick tautology test for X → Y: look for a row with X = T and Y = F. If no such row exists, it is a tautology.
-   - Standard tautologies: p ∧ q → p (simplification), p → p ∨ q (addition), (p ∧ (p → q)) → q (modus ponens).
-   - p → q ≡ ¬p ∨ q, so (a ∧ b) → (b ∨ c) ≡ ¬a ∨ ¬b ∨ b ∨ c, which contains ¬b ∨ b and is therefore always true.
+   - X → Y-এর জন্য দ্রুত tautology যাচাই: X = T ও Y = F হয় এমন কোনো সারি খুঁজুন। এমন সারি না থাকলে সেটি tautology।
+   - প্রচলিত tautology: p ∧ q → p (simplification), p → p ∨ q (addition), (p ∧ (p → q)) → q (modus ponens)।
+   - p → q ≡ ¬p ∨ q, তাই (a ∧ b) → (b ∨ c) ≡ ¬a ∨ ¬b ∨ b ∨ c। এতে ¬b ∨ b আছে বলে এটি সবসময় সত্য।
 
    </blockquote>
    </details>
@@ -2470,39 +2567,39 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer (book key): (c) If p is true, q is false and r is false, then P1 is true.** Putting p = T, q = F, r = F makes P1 true. (Note: options (b) and (d) are also true statements, so this question has more than one correct option; the key marks (c).)
+   **সঠিক উত্তর (বইয়ের key অনুযায়ী): (c) If p is true and q is false and r is false, the P1 is true।** p = T, q = F, r = F বসালে P1 সত্য হয়। (লক্ষ করুন: অপশন (b) ও (d)-ও সত্য বিবৃতি, অর্থাৎ এই প্রশ্নে একাধিক সঠিক অপশন আছে; key-তে (c) দেওয়া।)
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Read P1 with the usual precedence (∧ is done before ∨):
+   প্রচলিত অগ্রাধিকার (precedence) মেনে P1 পড়ি (∨-এর আগে ∧ হিসাব হয়):
 
    P1 = [(p ∨ ¬q) ∧ (q → r)] ∨ (r ∨ p)
 
-   Check the assignment in option (c), p = T, q = F, r = F:
+   অপশন (c)-এর মান p = T, q = F, r = F বসাই:
 
    - p ∨ ¬q = T ∨ T = T
-   - q → r = F → F = T (an implication with a false "if" part is true)
-   - so the bracket is T ∧ T = T, and P1 = T ∨ (anything) = T.
+   - q → r = F → F = T ("যদি" অংশ মিথ্যা হলে implication সত্য)
+   - তাই বন্ধনী = T ∧ T = T, আর P1 = T ∨ (যা-ই হোক) = T।
 
-   Simplify P1 to see the whole picture. q → r ≡ ¬q ∨ r. The whole formula reduces to p ∨ r ∨ ¬q. It is false only in the single row p = F, q = T, r = F.
+   পুরো ছবিটা বুঝতে P1 সরল করি। q → r ≡ ¬q ∨ r। পুরো সূত্রটি সরল হয়ে দাঁড়ায় p ∨ r ∨ ¬q। এটি কেবল একটি সারিতে মিথ্যা: p = F, q = T, r = F।
 
-   **About the other options**
+   **অন্য অপশনগুলো সম্পর্কে:**
 
-   - (a) Not a tautology: p = F, q = T, r = F makes P1 false.
-   - (b) *Satisfiable* means "true for at least one assignment". P1 is true in 7 of 8 rows, so (b) is also true.
-   - (d) With p = T, the part r ∨ p is already T, so P1 is true. (d) is also a true statement.
+   - (a) Tautology নয়: p = F, q = T, r = F হলে P1 মিথ্যা।
+   - (b) *Satisfiable* মানে "অন্তত একটি বিন্যাসে সত্য"। P1 8 টির মধ্যে 7 টি সারিতে সত্য, তাই (b)-ও সত্য।
+   - (d) p = T হলে r ∨ p অংশটিই T, তাই P1 সত্য। (d)-ও একটি সত্য বিবৃতি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Term | Meaning |
+   | পরিভাষা | অর্থ |
    |---|---|
-   | Tautology (valid) | true in every row |
-   | Satisfiable | true in at least one row |
-   | Contradiction (unsatisfiable) | false in every row |
-   | Contingency | true in some rows, false in others |
+   | Tautology (valid) | প্রতিটি সারিতে সত্য |
+   | Satisfiable | অন্তত একটি সারিতে সত্য |
+   | Contradiction (unsatisfiable) | প্রতিটি সারিতে মিথ্যা |
+   | Contingency | কিছু সারিতে সত্য, কিছু সারিতে মিথ্যা |
 
-   - Every tautology is satisfiable, but not every satisfiable formula is a tautology.
-   - F is valid exactly when ¬F is unsatisfiable.
+   - প্রতিটি tautology satisfiable, কিন্তু প্রতিটি satisfiable সূত্র tautology নয়।
+   - F valid হবে ঠিক তখনই, যখন ¬F unsatisfiable।
 
    </blockquote>
    </details>
@@ -2519,15 +2616,15 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) P ∧ ¬Q.** P → Q is false only when P is true and Q is false, so its negation says exactly "P is true and Q is false".
+   **সঠিক উত্তর: (a) P ^ ˥Q।** P → Q কেবল তখনই মিথ্যা যখন P সত্য আর Q মিথ্যা; তাই এর negation হুবহু বলে "P সত্য এবং Q মিথ্যা", অর্থাৎ P ∧ ¬Q।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: Rewrite the implication: P → Q ≡ ¬P ∨ Q.
+   ধাপ ১: Implication-কে নতুন করে লিখি: P → Q ≡ ¬P ∨ Q।
 
-   Step 2: Negate it: ¬(P → Q) ≡ ¬(¬P ∨ Q).
+   ধাপ ২: এর negation নিই: ¬(P → Q) ≡ ¬(¬P ∨ Q)।
 
-   Step 3: Apply De Morgan's law (negation turns OR into AND and flips each part): ¬(¬P ∨ Q) ≡ ¬¬P ∧ ¬Q ≡ P ∧ ¬Q.
+   ধাপ ৩: De Morgan সূত্র প্রয়োগ করি (negation নিলে OR হয়ে যায় AND, আর প্রতিটি অংশ উল্টে যায়): ¬(¬P ∨ Q) ≡ ¬¬P ∧ ¬Q ≡ P ∧ ¬Q।
 
    | P | Q | P → Q | ¬(P → Q) | P ∧ ¬Q |
    |---|---|---|---|---|
@@ -2536,18 +2633,18 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | F | T | T | F | F |
    | F | F | T | F | F |
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) P ∧ Q is true in the first row, where ¬(P → Q) is false.
-   - (c) ¬P ∨ Q is P → Q itself, not its negation.
-   - (d) "None of these" is wrong since (a) matches.
+   - (b) P ∧ Q প্রথম সারিতে সত্য, অথচ সেখানে ¬(P → Q) মিথ্যা।
+   - (c) ¬P ∨ Q আসলে P → Q নিজেই, এর negation নয়।
+   - (d) "None of these" ভুল, কারণ (a) মিলে যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - ¬(P → Q) ≡ P ∧ ¬Q (the negation of an "if-then" is NOT another "if-then").
-   - ¬(P ↔ Q) ≡ P ⊕ Q (exclusive OR).
-   - ¬(P ∧ Q) ≡ ¬P ∨ ¬Q and ¬(P ∨ Q) ≡ ¬P ∧ ¬Q (De Morgan).
-   - Example: the negation of "If it rains, I stay home" is "It rains and I do not stay home".
+   - ¬(P → Q) ≡ P ∧ ¬Q ("যদি-তাহলে"-র negation আরেকটি "যদি-তাহলে" নয়)।
+   - ¬(P ↔ Q) ≡ P ⊕ Q (exclusive OR)।
+   - ¬(P ∧ Q) ≡ ¬P ∨ ¬Q এবং ¬(P ∨ Q) ≡ ¬P ∧ ¬Q (De Morgan)।
+   - উদাহরণ: "বৃষ্টি হলে আমি বাসায় থাকি"-এর negation হলো "বৃষ্টি হচ্ছে এবং আমি বাসায় থাকছি না"।
 
    </blockquote>
    </details>
@@ -2564,11 +2661,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ¬p ∨ q.** p → q is false only when p is true and q is false, and ¬p ∨ q has exactly the same truth table.
+   **সঠিক উত্তর: (b) ~p v q।** p → q কেবল তখনই মিথ্যা যখন p সত্য আর q মিথ্যা, আর ¬p ∨ q-এর truth table-ও হুবহু একই।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   An *implication* p → q ("if p then q") breaks only when the promise is broken: p happens but q does not. The formula ¬p ∨ q is also false only in that one case (p = T makes ¬p = F, and q = F).
+   একটি *implication* p → q ("যদি p, তবে q") ভাঙে কেবল তখনই, যখন প্রতিশ্রুতি ভাঙা হয়: p ঘটল কিন্তু q ঘটল না। ¬p ∨ q সূত্রটিও কেবল ওই একটি ক্ষেত্রেই মিথ্যা (p = T হলে ¬p = F, আর q = F)।
 
    | p | q | p → q | ¬p ∨ q |
    |---|---|---|---|
@@ -2577,25 +2674,25 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | F | T | T | T |
    | F | F | T | T |
 
-   This rule (called *material implication* or *implication elimination*) is used to remove "→" from formulas before simplifying them.
+   এই নিয়মকে *material implication* বা *implication elimination* বলে। সূত্র সরল করার আগে "→" চিহ্ন সরাতে এটি ব্যবহার করা হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) ¬p → q ≡ p ∨ q. It is false when p = q = F, but p → q is true there.
-   - (c) ¬p ∨ ¬q ≡ ¬(p ∧ q). It is false when p = q = T, but p → q is true there.
-   - (d) As printed, it is p → q itself, so it is trivially "equivalent". It is most likely a misprint (perhaps q → p, the converse). The standard answer is (b).
+   - (a) ¬p → q ≡ p ∨ q। p = q = F হলে এটি মিথ্যা, কিন্তু সেখানে p → q সত্য।
+   - (c) ¬p ∨ ¬q ≡ ¬(p ∧ q)। p = q = T হলে এটি মিথ্যা, কিন্তু সেখানে p → q সত্য।
+   - (d) ছাপা অনুযায়ী এটি p → q নিজেই, তাই নিজের সাথে "সমতুল্য" হওয়া তো স্বাভাবিক। খুব সম্ভবত এটি ছাপার ভুল (হয়তো q → p, অর্থাৎ converse হওয়ার কথা ছিল)। প্রচলিত উত্তর (b)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Form | Formula | Equivalent to p → q? |
+   | রূপ | সূত্র | p → q-এর সমতুল্য? |
    |---|---|---|
-   | Contrapositive | ¬q → ¬p | Yes |
-   | Converse | q → p | No |
-   | Inverse | ¬p → ¬q | No |
-   | Disjunction form | ¬p ∨ q | Yes |
+   | Contrapositive | ¬q → ¬p | হ্যাঁ |
+   | Converse | q → p | না |
+   | Inverse | ¬p → ¬q | না |
+   | Disjunction রূপ | ¬p ∨ q | হ্যাঁ |
 
-   - The converse and the inverse are equivalent to each other.
-   - p ↔ q ≡ (p → q) ∧ (q → p).
+   - Converse আর inverse পরস্পরের সমতুল্য।
+   - p ↔ q ≡ (p → q) ∧ (q → p)।
 
    </blockquote>
    </details>
@@ -2612,32 +2709,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) For any formula, there is a truth assignment for which at least half the clauses evaluate to true.** Any assignment or its exact opposite always satisfies at least half of the clauses.
+   **সঠিক উত্তর: (a) For any formula, there is a truth assignment for which at least half the clauses evaluate to true।** যেকোনো একটি বিন্যাস, অথবা তার ঠিক উল্টো বিন্যাস — এ দুটির একটি সবসময় অন্তত অর্ধেক clause সত্য করে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   *Conjunctive Normal Form (CNF)* is an AND of *clauses*, where each clause is an OR of *literals* (a variable or its negation). Example: (x ∨ ¬y) ∧ (¬x ∨ z) ∧ (y).
+   *Conjunctive Normal Form (CNF)* হলো কয়েকটি *clause*-এর AND, যেখানে প্রতিটি clause কয়েকটি *literal*-এর OR (literal মানে একটি variable বা তার negation)। উদাহরণ: (x ∨ ¬y) ∧ (¬x ∨ z) ∧ (y)।
 
-   Proof idea with an assignment and its complement:
+   একটি বিন্যাস ও তার উল্টো বিন্যাস দিয়ে প্রমাণের ধারণা:
 
-   - Pick any truth assignment τ. Let τ' be the opposite assignment (flip every variable).
-   - If a clause is false under τ, then every literal in it is false under τ. Under τ' every one of those literals becomes true, so the clause is true under τ'.
-   - So every clause is true under τ or under τ' (or both). If there are m clauses, τ and τ' together satisfy at least m clauses. One of them must satisfy at least m/2.
+   - যেকোনো একটি truth assignment τ নিই। ধরি τ' হলো তার উল্টো বিন্যাস (প্রতিটি variable-এর মান উল্টে দেওয়া)।
+   - কোনো clause τ-তে মিথ্যা হলে, τ-তে তার প্রতিটি literal মিথ্যা। τ'-তে ওই প্রতিটি literal সত্য হয়ে যায়, তাই clause-টি τ'-তে সত্য।
+   - অর্থাৎ প্রতিটি clause হয় τ-তে, নয়তো τ'-তে (বা দুটোতেই) সত্য। মোট m টি clause থাকলে τ আর τ' মিলিয়ে অন্তত m টি clause সত্য করে। তাই এদের একটি অবশ্যই অন্তত m/2 টি clause সত্য করে।
 
-   Another view: choose each variable randomly. A clause with k literals is false with probability (1/2)^k ≤ 1/2, so on average at least half the clauses are true.
+   আরেকভাবে দেখা যায়: প্রতিটি variable-এর মান এলোমেলোভাবে (random) বাছি। k টি literal-যুক্ত একটি clause মিথ্যা হওয়ার সম্ভাবনা (1/2)^k ≤ 1/2, তাই গড়ে অন্তত অর্ধেক clause সত্য হয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) Not every CNF formula is *satisfiable*. Example: x ∧ ¬x has no assignment making both clauses true.
-   - (c) By the argument above, some assignment always satisfies at least half, so "at most one-fourth for every assignment" is impossible.
-   - (d) Wrong because (a) is true.
+   - (b) প্রতিটি CNF সূত্র *satisfiable* নয়, অর্থাৎ সব clause একসাথে সত্য করার মতো বিন্যাস সবসময় থাকে না। উদাহরণ: x ∧ ¬x-এর দুটি clause-ই সত্য করে এমন কোনো বিন্যাস নেই।
+   - (c) ওপরের যুক্তি অনুযায়ী কোনো না কোনো বিন্যাস সবসময় অন্তত অর্ধেক clause সত্য করে। তাই "প্রতিটি বিন্যাসে সর্বোচ্চ এক-চতুর্থাংশ clause সত্য" — এমন সূত্র থাকা অসম্ভব।
+   - (d) ভুল, কারণ (a) সত্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - CNF = AND of ORs (product of sums). DNF = OR of ANDs (sum of products).
-   - Every propositional formula can be converted to an equivalent CNF and DNF.
-   - SAT (is a CNF satisfiable?) is NP-complete; 2-SAT is solvable in polynomial time.
-   - A clause is true if at least one of its literals is true; the whole CNF is true only if every clause is true.
+   - CNF = কয়েকটি OR-এর AND (যোগের গুণফল, POS)। DNF = কয়েকটি AND-এর OR (গুণের যোগফল, SOP)।
+   - প্রতিটি propositional সূত্রকে সমতুল্য CNF ও DNF-এ রূপান্তর করা যায়।
+   - SAT (একটি CNF কি satisfiable?) সমস্যাটি NP-complete; 2-SAT polynomial time-এ সমাধান করা যায়।
+   - একটি clause সত্য হয় যদি তার অন্তত একটি literal সত্য হয়; পুরো CNF সত্য হয় কেবল তখনই, যখন প্রতিটি clause সত্য।
 
    </blockquote>
    </details>
@@ -2654,35 +2751,35 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Cannot be determined.** Knowing ¬p → q is true leaves three possible rows, and ¬p ∨ (p → q) is true in two of them but false in one.
+   **সঠিক উত্তর: (d) Cannot be determined।** ¬p → q সত্য জানলে তিনটি সম্ভাব্য সারি (row) বাকি থাকে। এর দুটিতে ¬p ∨ (p → q) সত্য, কিন্তু একটিতে মিথ্যা। তাই নির্দিষ্ট একটি মান বলা যায় না।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: Simplify the given fact. ¬p → q ≡ ¬(¬p) ∨ q ≡ p ∨ q. So "¬p → q is true" only tells us that at least one of p, q is true.
+   ধাপ ১: দেওয়া তথ্যটি সরল করি। ¬p → q ≡ ¬(¬p) ∨ q ≡ p ∨ q। অর্থাৎ "¬p → q সত্য" কথাটি শুধু এটুকু জানায় যে p ও q-এর অন্তত একটি সত্য।
 
-   Step 2: Simplify the target. p → q ≡ ¬p ∨ q, so ¬p ∨ (p → q) ≡ ¬p ∨ ¬p ∨ q ≡ ¬p ∨ q.
+   ধাপ ২: যে রাশির মান চাওয়া হয়েছে সেটিও সরল করি। p → q ≡ ¬p ∨ q, তাই ¬p ∨ (p → q) ≡ ¬p ∨ ¬p ∨ q ≡ ¬p ∨ q।
 
-   Step 3: Check the rows where p ∨ q is true:
+   ধাপ ৩: এবার শুধু সেই সারিগুলো দেখি যেখানে p ∨ q সত্য (T = সত্য, F = মিথ্যা):
 
-   | p | q | ¬p → q (given T) | ¬p ∨ (p → q) |
+   | p | q | ¬p → q (দেওয়া আছে T) | ¬p ∨ (p → q) |
    |---|---|---|---|
    | F | T | T | T |
    | T | F | T | **F** |
    | T | T | T | T |
 
-   The value is T in two rows and F in one row. The given information does not fix a single value, so it cannot be determined.
+   দুটি সারিতে মান T, একটিতে F। দেওয়া তথ্য দিয়ে একক কোনো মান ঠিক করা যাচ্ছে না, তাই উত্তর নির্ণয় করা সম্ভব নয়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) True: fails in the row p = T, q = F.
-   - (b) "Multiple valued" is not a truth value in two-valued (classical) logic; a proposition is either T or F for a given row.
-   - (c) False: fails in the rows p = F, q = T and p = T, q = T.
+   - (a) True — p = T, q = F সারিতে মান মিথ্যা হয়ে যায়।
+   - (b) Multiple valued — দ্বি-মানবিশিষ্ট (classical) যুক্তিতে এমন কোনো সত্যমান নেই। একটি নির্দিষ্ট সারিতে কোনো উক্তি হয় T, নয়তো F।
+   - (c) False — p = F, q = T এবং p = T, q = T, এই দুই সারিতে মান সত্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - p → q ≡ ¬p ∨ q, so ¬p → q ≡ p ∨ q.
-   - Method for "if X is true, find the value of Y": keep only the rows where X is T, then check Y in those rows. All T → True; all F → False; mixed → cannot be determined.
-   - The same idea works for any "given X, find Y" question: it is a mini truth-table search.
+   - p → q ≡ ¬p ∨ q, তাই ¬p → q ≡ p ∨ q।
+   - "X সত্য হলে Y-এর মান কত?" ধরনের প্রশ্নের নিয়ম: শুধু যেসব সারিতে X = T সেগুলো রাখুন, তারপর সেসব সারিতে Y দেখুন। সব T হলে উত্তর True, সব F হলে False, মিশ্র হলে নির্ণয় করা যায় না।
+   - "X দেওয়া আছে, Y বের করো" ধরনের যেকোনো প্রশ্নে এই কৌশল খাটে। আসলে এটি একটি ছোট সত্যক সারণি (truth table) খোঁজা।
 
    </blockquote>
    </details>
@@ -2707,23 +2804,23 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) ~(~A ⊙ B).** From the table, A ⊙ B ≡ A ∨ ¬B, so ~(~A ⊙ B) ≡ ~(¬A ∨ ¬B) ≡ A ∧ B.
+   **সঠিক উত্তর: (d) ~ (~A ⊙ B)।** সারণি থেকে পাই A ⊙ B ≡ A ∨ ¬B। তাই ~(~A ⊙ B) ≡ ~(¬A ∨ ¬B) ≡ A ∧ B।
 
-   (The table header prints the operator as ⊕ and the question text drops the symbol, but it is the same operator ⊙ used in the options.)
+   (সারণির শিরোনামে অপারেটরটি ⊕ হিসেবে ছাপা হয়েছে, আর প্রশ্নের লেখায় চিহ্নটি বাদ পড়েছে। তবে এটি অপশনগুলোতে ব্যবহৃত একই অপারেটর ⊙।)
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: Find a formula for the operator. The table is false in only one row: A = F, B = T. A formula that is false only there is A ∨ ¬B. So A ⊙ B ≡ A ∨ ¬B (it is the same as B → A).
+   ধাপ ১: অপারেটরটির সূত্র বের করি। সারণিতে মাত্র একটি সারিতে মান মিথ্যা: A = F, B = T। যে সূত্র শুধু ওই সারিতেই মিথ্যা হয়, সেটি হলো A ∨ ¬B। সুতরাং A ⊙ B ≡ A ∨ ¬B (এটি আসলে B → A-এর সমান)।
 
-   Step 2: Substitute into option (d). ~A ⊙ B means "replace A by ¬A": ¬A ∨ ¬B.
+   ধাপ ২: অপশন (d)-তে বসাই। ~A ⊙ B মানে A-এর জায়গায় ¬A বসানো: ¬A ∨ ¬B।
 
-   Step 3: Negate it with De Morgan's law: ~(¬A ∨ ¬B) ≡ A ∧ B. This matches.
+   ধাপ ৩: De Morgan-এর সূত্র দিয়ে এর negation নিই: ~(¬A ∨ ¬B) ≡ A ∧ B। মিলে গেল।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) ~A ⊙ B ≡ ¬A ∨ ¬B, which is NAND, not AND.
-   - (b) ~(A ⊙ ~B) ≡ ~(A ∨ B) ≡ ¬A ∧ ¬B (NOR).
-   - (c) ~(~A ⊙ ~B) ≡ ~(¬A ∨ B) ≡ A ∧ ¬B.
+   - (a) ~A ⊙ B ≡ ¬A ∨ ¬B — এটি NAND, AND নয়।
+   - (b) ~(A ⊙ ~B) ≡ ~(A ∨ B) ≡ ¬A ∧ ¬B — এটি NOR।
+   - (c) ~(~A ⊙ ~B) ≡ ~(¬A ∨ B) ≡ A ∧ ¬B।
 
    | A | B | A ∧ B | (a) | (b) | (c) | (d) |
    |---|---|---|---|---|---|---|
@@ -2732,13 +2829,13 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | F | T | F | T | F | F | F |
    | F | F | F | T | T | F | F |
 
-   Only column (d) matches A ∧ B.
+   শুধু (d) কলামটিই A ∧ B-এর সঙ্গে হুবহু মেলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Trick for a truth table with a single F row: the formula is the OR of literals that are false in that row. With a single T row, use the AND of literals that are true there.
-   - NOT has higher precedence than any binary operator.
-   - This is GATE CS 2006, Question 28.
+   - সত্যক সারণিতে যদি মাত্র একটি F সারি থাকে, তবে সূত্র হবে ওই সারিতে যেসব literal মিথ্যা সেগুলোর OR। আর যদি মাত্র একটি T সারি থাকে, তবে সূত্র হবে ওই সারিতে যেসব literal সত্য সেগুলোর AND।
+   - NOT-এর অগ্রাধিকার (precedence) যেকোনো binary অপারেটরের চেয়ে বেশি।
+   - প্রশ্নটি GATE CS 2006-এর 28 নম্বর প্রশ্ন।
 
    </blockquote>
    </details>
@@ -2763,32 +2860,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) P → ¬Q** (with "→" meaning the custom operator from the table). From the table, P → Q here means P ∨ ¬Q, so P → ¬Q ≡ P ∨ ¬¬Q ≡ P ∨ Q.
+   **সঠিক উত্তর: (b) P → ¬Q।** এখানে "→" হলো সারণি দিয়ে সংজ্ঞায়িত একটি নতুন অপারেটর। সারণি অনুযায়ী P → Q মানে P ∨ ¬Q, তাই P → ¬Q ≡ P ∨ ¬¬Q ≡ P ∨ Q।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Be careful: in this question the arrow is a *new* operator defined by the table, not the usual "if-then". (The table header "P → B" is a misprint for P → Q.)
+   সাবধান: এই প্রশ্নে তীরচিহ্নটি সাধারণ "যদি-তবে" নয়, বরং সারণি দিয়ে বানানো একটি *নতুন* অপারেটর। (সারণির শিরোনামে "P → B" আসলে ছাপার ভুল, হবে P → Q।)
 
-   Step 1: The table is false only when P = F and Q = T. A formula that is false only in that row is P ∨ ¬Q. So P → Q ≡ P ∨ ¬Q here. (It behaves like the usual Q → P.)
+   ধাপ ১: সারণিতে মান মিথ্যা শুধু P = F এবং Q = T হলে। শুধু ওই সারিতে মিথ্যা হয় এমন সূত্র হলো P ∨ ¬Q। সুতরাং এখানে P → Q ≡ P ∨ ¬Q। (এটি সাধারণ Q → P-এর মতো আচরণ করে।)
 
-   Step 2: Translate each option with the rule "first operand ∨ NOT second operand":
+   ধাপ ২: প্রতিটি অপশনকে নিয়ম অনুযায়ী রূপান্তর করি — "প্রথম অংশ ∨ দ্বিতীয় অংশের NOT":
 
    - (a) ¬Q → ¬P ≡ ¬Q ∨ ¬¬P ≡ ¬Q ∨ P
    - (b) P → ¬Q ≡ P ∨ ¬¬Q ≡ **P ∨ Q** ✔
    - (c) ¬P → Q ≡ ¬P ∨ ¬Q
    - (d) ¬P → ¬Q ≡ ¬P ∨ Q
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) P ∨ ¬Q is false when P = F, Q = T, but P ∨ Q is true there.
-   - (c) ¬P ∨ ¬Q is false when P = Q = T, but P ∨ Q is true there.
-   - (d) ¬P ∨ Q is false when P = T, Q = F, but P ∨ Q is true there.
+   - (a) P ∨ ¬Q রাশিটি P = F, Q = T হলে মিথ্যা, অথচ সেখানে P ∨ Q সত্য।
+   - (c) ¬P ∨ ¬Q রাশিটি P = Q = T হলে মিথ্যা, অথচ সেখানে P ∨ Q সত্য।
+   - (d) ¬P ∨ Q রাশিটি P = T, Q = F হলে মিথ্যা, অথচ সেখানে P ∨ Q সত্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - To decode a custom operator: find the single F row (write an OR of the literals that are false there) or the single T row (write an AND of the literals that are true there).
-   - For the usual implication, P → Q ≡ ¬P ∨ Q and ¬P → Q ≡ P ∨ Q.
-   - This is GATE CS 2009, Question 24 (answer B).
+   - নতুন অপারেটরের অর্থ বের করতে: একমাত্র F সারিটি খুঁজুন (সেখানে মিথ্যা literal-গুলোর OR লিখুন), অথবা একমাত্র T সারিটি খুঁজুন (সেখানে সত্য literal-গুলোর AND লিখুন)।
+   - সাধারণ implication-এর ক্ষেত্রে P → Q ≡ ¬P ∨ Q এবং ¬P → Q ≡ P ∨ Q।
+   - প্রশ্নটি GATE CS 2009-এর 24 নম্বর প্রশ্ন (উত্তর B)।
 
    </blockquote>
    </details>
@@ -2805,40 +2902,40 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) P ∨ Q ∧ ¬R**, read as (P ∨ Q) ∧ ¬R. "Honest or dedicated" is P ∨ Q, "but" means AND, and "not overconfident" is ¬R.
+   **সঠিক উত্তর: (d) P V Q ∧ ~R।** একে পড়তে হবে (P ∨ Q) ∧ ¬R হিসেবে। "সৎ অথবা নিষ্ঠাবান" হলো P ∨ Q, "but" মানে AND, আর "অতিআত্মবিশ্বাসী নয়" হলো ¬R।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Translate the sentence piece by piece:
+   বাক্যটিকে টুকরো টুকরো করে যুক্তির ভাষায় লিখি:
 
-   | English | Logic |
+   | বাক্যের অংশ | যুক্তির রূপ |
    |---|---|
-   | We should be honest | P |
-   | or dedicated | ∨ Q |
-   | but | ∧ |
-   | not overconfident | ¬R |
+   | আমাদের সৎ হওয়া উচিত (We should be honest) | P |
+   | অথবা নিষ্ঠাবান (or dedicated) | ∨ Q |
+   | কিন্তু (but) | ∧ |
+   | অতিআত্মবিশ্বাসী নয় (not overconfident) | ¬R |
 
-   So the statement is (P ∨ Q) ∧ ¬R. Option (d) writes it without brackets; the intended grouping is (P ∨ Q) ∧ ¬R.
+   তাহলে পুরো উক্তিটি হলো (P ∨ Q) ∧ ¬R। অপশন (d)-তে বন্ধনী ছাড়া লেখা হয়েছে, তবে উদ্দেশ্য এই (P ∨ Q) ∧ ¬R গঠনটিই।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) ¬P ∨ ¬Q ∨ R says "not honest or not dedicated or overconfident", the opposite idea.
-   - (b) P ∧ ¬Q ∧ R says "honest and not dedicated and overconfident".
-   - (c) P ∨ Q ∧ R says "honest or dedicated and overconfident" — R is not negated.
+   - (a) ¬P ∨ ¬Q ∨ R মানে "সৎ নয়, অথবা নিষ্ঠাবান নয়, অথবা অতিআত্মবিশ্বাসী" — একেবারে উল্টো ভাব।
+   - (b) P ∧ ¬Q ∧ R মানে "সৎ এবং নিষ্ঠাবান নয় এবং অতিআত্মবিশ্বাসী"।
+   - (c) P ∨ Q ∧ R মানে "সৎ অথবা নিষ্ঠাবান এবং অতিআত্মবিশ্বাসী" — এখানে R-এর negation নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | English word | Symbol |
+   | ইংরেজি শব্দ | চিহ্ন |
    |---|---|
-   | and, but, although, yet | ∧ |
-   | or | ∨ |
-   | not, it is false that | ¬ |
+   | and, but, although, yet (এবং, কিন্তু, যদিও) | ∧ |
+   | or (অথবা) | ∨ |
+   | not (নয়) | ¬ |
    | if p then q, p only if q, q whenever p | p → q |
-   | p if and only if q | p ↔ q |
-   | p unless q | ¬q → p (≡ p ∨ q) |
+   | p if and only if q (যদি এবং কেবল যদি) | p ↔ q |
+   | p unless q (q না হলে p) | ¬q → p (≡ p ∨ q) |
 
-   - "but" always becomes AND in logic.
-   - "q is necessary for p" means p → q; "p is sufficient for q" also means p → q.
+   - "but" শব্দটি যুক্তিবিদ্যায় সবসময় AND হয়।
+   - "p-এর জন্য q প্রয়োজনীয় (necessary)" মানে p → q; আবার "q-এর জন্য p যথেষ্ট (sufficient)" মানেও p → q।
 
    </blockquote>
    </details>
@@ -2855,41 +2952,41 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) ¬(P ∧ R) ≡ ¬P ∨ ¬R, ¬(P ∨ R) ≡ ¬P ∧ ¬R.** De Morgan's laws tell us how a NOT moves inside a bracket: it flips AND into OR (and OR into AND) and negates each part.
+   **সঠিক উত্তর: (b) ~(P ∧ R) Ξ ~P v ~R, ~(P v R) Ξ ~P ∧ ~R।** অর্থাৎ ¬(P ∧ R) ≡ ¬P ∨ ¬R এবং ¬(P ∨ R) ≡ ¬P ∧ ¬R। De Morgan-এর সূত্র বলে, NOT যখন বন্ধনীর ভেতরে ঢোকে, তখন AND বদলে OR হয় (আর OR বদলে AND হয়), এবং প্রতিটি অংশের negation হয়।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   De Morgan's laws come in a pair:
+   De Morgan-এর সূত্র জোড়ায় আসে:
 
-   - ¬(P ∧ R) ≡ ¬P ∨ ¬R — "not both" means "at least one is false".
-   - ¬(P ∨ R) ≡ ¬P ∧ ¬R — "neither" means "both are false".
+   - ¬(P ∧ R) ≡ ¬P ∨ ¬R — "দুটোই সত্য নয়" মানে "অন্তত একটি মিথ্যা"।
+   - ¬(P ∨ R) ≡ ¬P ∧ ¬R — "কোনোটিই নয়" মানে "দুটোই মিথ্যা"।
 
-   Example: "It is not true that I have a pen **and** a pencil" means "I have no pen **or** I have no pencil".
+   উদাহরণ: "আমার কাছে কলম **এবং** পেনসিল আছে — কথাটি সত্য নয়" মানে "আমার কাছে কলম নেই **অথবা** পেনসিল নেই"।
 
-   The same laws hold for sets, with ∪ for OR, ∩ for AND and the complement for NOT:
+   সেটের ক্ষেত্রেও একই সূত্র খাটে। সেখানে OR-এর জায়গায় ∪, AND-এর জায়গায় ∩, আর NOT-এর জায়গায় পূরক সেট (complement):
 
    ![Two Venn diagrams of sets A and B inside universe U: the first shades the area outside A ∪ B, equal to the complement of A intersected with the complement of B; the second shades the area outside A ∩ B, equal to the complement of A united with the complement of B](images/math-de-morgan-laws-venn.png)
-   *Figure: De Morgan's laws shown with Venn diagrams. Source: Wikimedia Commons.*
+   *চিত্র: Venn চিত্রে De Morgan-এর সূত্র — প্রথমটিতে A ∪ B-এর বাইরের অংশ (A-এর পূরক ∩ B-এর পূরক), দ্বিতীয়টিতে A ∩ B-এর বাইরের অংশ (A-এর পূরক ∪ B-এর পূরক)। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) P ∧ (Q ∨ R) ≡ (P ∧ Q) ∨ (P ∧ R) is the *distributive law*.
-   - (c) P ∨ ¬P ≡ T and P ∧ ¬P ≡ F are the *complement (negation) laws*.
-   - (d) Wrong because (b) is De Morgan's law.
+   - (a) P ∧ (Q ∨ R) ≡ (P ∧ Q) ∨ (P ∧ R) হলো *বণ্টন সূত্র (distributive law)*।
+   - (c) P ∨ ¬P ≡ T এবং P ∧ ¬P ≡ F হলো *পূরক সূত্র (complement / negation law)*।
+   - (d) ভুল, কারণ (b)-ই De Morgan-এর সূত্র।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Law | AND form | OR form |
+   | সূত্র | AND রূপ | OR রূপ |
    |---|---|---|
-   | Identity | P ∧ T ≡ P | P ∨ F ≡ P |
-   | Domination | P ∧ F ≡ F | P ∨ T ≡ T |
-   | Idempotent | P ∧ P ≡ P | P ∨ P ≡ P |
-   | Complement | P ∧ ¬P ≡ F | P ∨ ¬P ≡ T |
-   | Absorption | P ∧ (P ∨ Q) ≡ P | P ∨ (P ∧ Q) ≡ P |
+   | অভেদ (Identity) | P ∧ T ≡ P | P ∨ F ≡ P |
+   | আধিপত্য (Domination) | P ∧ F ≡ F | P ∨ T ≡ T |
+   | সমঘাতী (Idempotent) | P ∧ P ≡ P | P ∨ P ≡ P |
+   | পূরক (Complement) | P ∧ ¬P ≡ F | P ∨ ¬P ≡ T |
+   | শোষণ (Absorption) | P ∧ (P ∨ Q) ≡ P | P ∨ (P ∧ Q) ≡ P |
    | De Morgan | ¬(P ∧ Q) ≡ ¬P ∨ ¬Q | ¬(P ∨ Q) ≡ ¬P ∧ ¬Q |
 
-   - Double negation: ¬¬P ≡ P.
-   - In Boolean algebra: (AB)' = A' + B' and (A + B)' = A'B'.
+   - দ্বি-negation (double negation): ¬¬P ≡ P।
+   - Boolean algebra-তে একই সূত্র: (AB)' = A' + B' এবং (A + B)' = A'B'।
 
    </blockquote>
    </details>
@@ -2906,17 +3003,17 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Tautology.** P → (P ∨ ¬Q) is true in every row, whatever the relation between P and Q.
+   **সঠিক উত্তর: (a) Tautology।** P ও Q-এর সম্পর্ক যা-ই হোক, P → (P ∨ ¬Q) প্রতিটি সারিতেই সত্য।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: Rewrite the implication: P → (P ∨ ¬Q) ≡ ¬P ∨ P ∨ ¬Q.
+   ধাপ ১: implication-কে OR দিয়ে লিখি: P → (P ∨ ¬Q) ≡ ¬P ∨ P ∨ ¬Q।
 
-   Step 2: ¬P ∨ P is always true (complement law), so the whole OR is always true.
+   ধাপ ২: ¬P ∨ P সবসময় সত্য (পূরক সূত্র)। তাই পুরো OR-টিই সবসময় সত্য।
 
-   Simple reasoning: an implication is false only when the "if" part is true and the "then" part is false. If P is true, then P ∨ ¬Q is also true. So the bad case never happens.
+   সহজ যুক্তি: implication মিথ্যা হয় কেবল তখনই, যখন "যদি" অংশ সত্য আর "তবে" অংশ মিথ্যা। কিন্তু P সত্য হলে P ∨ ¬Q-ও সত্য। ফলে মিথ্যা হওয়ার পরিস্থিতি কখনো আসে না।
 
-   The phrase "P is always against the testimony of Q" means P and Q always have opposite truth values (P ≡ ¬Q). With that, P ∨ ¬Q ≡ P ∨ P ≡ P, and P → P is still a tautology. So the extra condition does not change the answer.
+   "P is always against the testimony of Q" কথাটির মানে P আর Q-এর সত্যমান সবসময় পরস্পরের উল্টো (P ≡ ¬Q)। সেক্ষেত্রে P ∨ ¬Q ≡ P ∨ P ≡ P, আর P → P তখনো tautology। অর্থাৎ বাড়তি শর্তটি উত্তর বদলায় না।
 
    | P | Q | P ∨ ¬Q | P → (P ∨ ¬Q) |
    |---|---|---|---|
@@ -2925,18 +3022,18 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | F | T | F | T |
    | F | F | T | T |
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) A contradiction is false in every row; this formula is never false.
-   - (c) A contingency is true in some rows and false in others; this formula has no false row.
-   - (d) Wrong because (a) is correct.
+   - (b) Contradiction সব সারিতে মিথ্যা হয়; এই রাশিটি কোনো সারিতেই মিথ্যা নয়।
+   - (c) Contingency কিছু সারিতে সত্য, কিছু সারিতে মিথ্যা হয়; এই রাশির কোনো মিথ্যা সারি নেই।
+   - (d) ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Tautology: always T. Contradiction: always F. Contingency: mixed.
-   - p → (p ∨ q) is the *addition* rule; it is always a tautology.
-   - (p ∧ q) → p is the *simplification* rule; also a tautology.
-   - Negation of a tautology is a contradiction, and vice versa.
+   - Tautology: সবসময় T। Contradiction: সবসময় F। Contingency: মিশ্র।
+   - p → (p ∨ q) হলো *addition* নিয়ম; এটি সবসময় tautology।
+   - (p ∧ q) → p হলো *simplification* নিয়ম; এটিও tautology।
+   - Tautology-র negation হলো contradiction, আর contradiction-এর negation হলো tautology।
 
    </blockquote>
    </details>
@@ -2953,34 +3050,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) All of the mentioned.** AND (∧), OR (∨) and the biconditional (↔) all give the same result when their two operands are swapped.
+   **সঠিক উত্তর: (d) All of the entioned।** (অর্থাৎ "All of the mentioned"।) AND (∧), OR (∨) এবং biconditional (↔) — তিনটিতেই দুই পাশের অংশ অদলবদল করলে ফল একই থাকে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   An operator is *commutative* when the order of its operands does not matter, like a + b = b + a in arithmetic.
+   কোনো অপারেটরে অংশ দুটির ক্রম বদলালে যদি ফল না বদলায়, তবে সেটি *বিনিময়যোগ্য (commutative)*। যেমন পাটিগণিতে a + b = b + a।
 
-   - P ∧ Q ≡ Q ∧ P ("both true" does not depend on order).
-   - P ∨ Q ≡ Q ∨ P ("at least one true" does not depend on order).
-   - P ↔ Q ≡ Q ↔ P ("both have the same value" does not depend on order).
+   - P ∧ Q ≡ Q ∧ P ("দুটোই সত্য" — এটি ক্রমের ওপর নির্ভর করে না)।
+   - P ∨ Q ≡ Q ∨ P ("অন্তত একটি সত্য" — ক্রমের ওপর নির্ভর করে না)।
+   - P ↔ Q ≡ Q ↔ P ("দুটোর মান একই" — ক্রমের ওপর নির্ভর করে না)।
 
-   **Why the other single options are incomplete**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a), (b), (c) are each commutative, but choosing only one of them leaves out the other two. "All of the mentioned" covers them all.
+   - (a), (b), (c) — প্রতিটিই আলাদাভাবে commutative, কিন্তু যেকোনো একটি বেছে নিলে বাকি দুটি বাদ পড়ে যায়। "All of the mentioned" তিনটিকেই ধরে।
 
-   The famous non-commutative connective is implication: P → Q is **not** equivalent to Q → P. With P = T and Q = F, P → Q is F but Q → P is T.
+   বিখ্যাত non-commutative সংযোজক হলো implication: P → Q আর Q → P সমতুল্য **নয়**। P = T, Q = F হলে P → Q মিথ্যা, কিন্তু Q → P সত্য।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Connective | Commutative? | Associative? |
+   | সংযোজক | Commutative? | Associative? |
    |---|---|---|
-   | ∧ (AND) | Yes | Yes |
-   | ∨ (OR) | Yes | Yes |
-   | ↔ (XNOR / biconditional) | Yes | Yes |
-   | ⊕ (XOR) | Yes | Yes |
-   | → (implication) | No | No |
-   | NAND (↑), NOR (↓) | Yes | No |
+   | ∧ (AND) | হ্যাঁ | হ্যাঁ |
+   | ∨ (OR) | হ্যাঁ | হ্যাঁ |
+   | ↔ (XNOR / biconditional) | হ্যাঁ | হ্যাঁ |
+   | ⊕ (XOR) | হ্যাঁ | হ্যাঁ |
+   | → (implication) | না | না |
+   | NAND (↑), NOR (↓) | হ্যাঁ | না |
 
-   - Q → P is the *converse* of P → Q; they are not equivalent.
+   - Q → P হলো P → Q-এর *বিপরীত (converse)*; এরা সমতুল্য নয়।
 
    </blockquote>
    </details>
@@ -2997,31 +3094,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) ∀x (C(x) → F(x)).** "Every comedian is funny" means: for every person x, **if** x is a comedian, **then** x is funny.
+   **সঠিক উত্তর: (d) ∀ x(C(x) → F (x))।** "Every comedian is funny" মানে: প্রত্যেক মানুষ x-এর জন্য, x **যদি** কৌতুক অভিনেতা (comedian) হয়, **তবে** x মজার (funny)।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *universal quantifier* ∀x means "for every x in the domain". Here the domain is all people, not only comedians. So we must first pick out the comedians with an "if": C(x) → F(x). People who are not comedians make C(x) false, so the implication is true for them and they do not break the statement.
+   *সার্বিক পরিমাপক (universal quantifier)* ∀x মানে "domain-এর প্রত্যেক x-এর জন্য"। এখানে domain হলো সব মানুষ, শুধু কৌতুক অভিনেতারা নয়। তাই আগে "যদি" দিয়ে কৌতুক অভিনেতাদের আলাদা করতে হবে: C(x) → F(x)। যারা কৌতুক অভিনেতা নয়, তাদের জন্য C(x) মিথ্যা, ফলে implication-টি সত্য থাকে। তাই তারা উক্তিটিকে ভাঙে না।
 
-   Rule of thumb: "All A are B" is written ∀x (A(x) → B(x)).
+   সহজ নিয়ম: "সব A-ই B" লিখতে হয় ∀x (A(x) → B(x))।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) ∃x (C(x) ∧ F(x)) means "some person is a comedian and funny" — that is "some comedian is funny", too weak.
-   - (b) ∀x (C(x) ∧ F(x)) means "every person is a comedian and is funny" — far too strong.
-   - (c) ∃x (C(x) → F(x)) is true if even one person is not a comedian, so it says almost nothing.
+   - (a) ∃x (C(x) ∧ F(x)) মানে "কোনো একজন মানুষ কৌতুক অভিনেতা এবং মজার" — অর্থাৎ "কিছু কৌতুক অভিনেতা মজার"। এটি অনেক দুর্বল দাবি।
+   - (b) ∀x (C(x) ∧ F(x)) মানে "প্রত্যেক মানুষই কৌতুক অভিনেতা এবং মজার" — অনেক বেশি জোরালো দাবি।
+   - (c) ∃x (C(x) → F(x)) সত্য হয়ে যায় যদি একজন মানুষও কৌতুক অভিনেতা না হয়। তাই এটি কার্যত কিছুই বলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | English | Logic |
+   | বাক্য | যুক্তির রূপ |
    |---|---|
-   | All A are B | ∀x (A(x) → B(x)) |
-   | Some A are B | ∃x (A(x) ∧ B(x)) |
-   | No A is B | ∀x (A(x) → ¬B(x)) |
-   | Some A are not B | ∃x (A(x) ∧ ¬B(x)) |
+   | সব A-ই B | ∀x (A(x) → B(x)) |
+   | কিছু A হলো B | ∃x (A(x) ∧ B(x)) |
+   | কোনো A-ই B নয় | ∀x (A(x) → ¬B(x)) |
+   | কিছু A, B নয় | ∃x (A(x) ∧ ¬B(x)) |
 
-   - ∀ pairs with →; ∃ pairs with ∧.
-   - ¬∀x P(x) ≡ ∃x ¬P(x) and ¬∃x P(x) ≡ ∀x ¬P(x) (De Morgan for quantifiers).
+   - ∀-এর সঙ্গে জোড় বাঁধে →, আর ∃-এর সঙ্গে জোড় বাঁধে ∧।
+   - ¬∀x P(x) ≡ ∃x ¬P(x) এবং ¬∃x P(x) ≡ ∀x ¬P(x) (quantifier-এর De Morgan সূত্র)।
 
    </blockquote>
    </details>
@@ -3038,30 +3135,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Both of the mentioned.** The statement ∀x W(x) ("everyone wants to learn cosmology") is true in any domain where every member wants to learn cosmology, and both listed domains fit that description.
+   **সঠিক উত্তর: (c) Both of the mentioned।** "সবাই cosmology শিখতে চায়" উক্তিটি হলো ∀x W(x)। যে domain-এর প্রত্যেক সদস্যই cosmology শিখতে চায়, সেখানে এটি সত্য। দেওয়া দুটি domain-ই এমন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *domain* (or *universe of discourse*) is the set of things the variable x can stand for. The truth of a quantified statement depends on the domain chosen.
+   *Domain* (বা *universe of discourse*) হলো সেই সেট, যার সদস্যদের চলক x নির্দেশ করতে পারে। quantifier-যুক্ত উক্তি সত্য না মিথ্যা, তা নির্ভর করে কোন domain বেছে নেওয়া হলো তার ওপর।
 
-   Let W(x) = "x wants to learn cosmology". Then "Everyone wants to learn cosmology" is ∀x W(x).
+   ধরি W(x) = "x cosmology শিখতে চায়"। তাহলে "Everyone wants to learn cosmology" হলো ∀x W(x)।
 
-   - Domain = all students in your cosmology class: these students chose the class, so we can take W(x) to be true for each, and the statement holds.
-   - Domain = all students in the world who are learning cosmology: by definition each of them wants to learn it, so the statement holds.
+   - Domain = তোমার cosmology ক্লাসের সব শিক্ষার্থী: এরা নিজেরাই ক্লাসটি বেছে নিয়েছে, তাই প্রত্যেকের জন্য W(x) সত্য ধরা যায়। উক্তিটি সত্য।
+   - Domain = পৃথিবীর যত শিক্ষার্থী cosmology শিখছে: সংজ্ঞা অনুযায়ীই এরা প্রত্যেকে এটি শিখতে চায়। উক্তিটি সত্য।
 
-   Since the statement can be true for both domains, the answer is "Both".
+   যেহেতু দুটি domain-এই উক্তিটি সত্য হতে পারে, উত্তর "দুটিই"।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) and (b) are each fine on their own, but choosing just one leaves out the other valid domain.
-   - (d) is wrong because valid domains exist.
+   - (a) ও (b) — আলাদাভাবে প্রতিটিই ঠিক, কিন্তু যেকোনো একটি বেছে নিলে অন্য বৈধ domain-টি বাদ পড়ে যায়।
+   - (d) ভুল, কারণ বৈধ domain আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - ∀x P(x) is true only if P(x) is true for **every** x in the domain; one counterexample makes it false.
-   - ∃x P(x) is true if P(x) holds for **at least one** x in the domain.
-   - Changing the domain can change the truth value: ∀x (x > 0) is true when the domain is the positive integers, but false when the domain is all integers (x = −1 is a counterexample).
-   - If the domain is empty, ∀x P(x) is true and ∃x P(x) is false.
+   - ∀x P(x) সত্য হবে কেবল তখন, যখন domain-এর **প্রত্যেক** x-এর জন্য P(x) সত্য। একটি মাত্র বিপরীত উদাহরণ (counterexample) থাকলেই এটি মিথ্যা।
+   - ∃x P(x) সত্য হয়, যদি domain-এর **অন্তত একটি** x-এর জন্য P(x) সত্য হয়।
+   - Domain বদলালে সত্যমানও বদলে যেতে পারে: ∀x (x > 0) ধনাত্মক পূর্ণসংখ্যার domain-এ সত্য, কিন্তু সব পূর্ণসংখ্যার domain-এ মিথ্যা (x = −1 একটি counterexample)।
+   - Domain ফাঁকা হলে ∀x P(x) সত্য আর ∃x P(x) মিথ্যা।
 
    </blockquote>
    </details>
@@ -3078,32 +3175,32 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) Tautology.** A ∨ ¬A is always true, and q ∨ T is also always true, so their OR is always true.
+   **সঠিক উত্তর: (a) Tautology।** A ∨ ¬A সবসময় সত্য, q ∨ T-ও সবসময় সত্য। তাই এদের OR-ও সবসময় সত্য।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Read the formula as (A ∨ ¬A) ∨ (q ∨ T), where T stands for "true".
+   রাশিটিকে পড়ুন (A ∨ ¬A) ∨ (q ∨ T) হিসেবে, যেখানে T মানে "সত্য"।
 
-   Step 1: A ∨ ¬A ≡ T (complement law — a statement or its opposite must hold).
+   ধাপ ১: A ∨ ¬A ≡ T (পূরক সূত্র — একটি উক্তি অথবা তার বিপরীত, কোনো একটি অবশ্যই সত্য)।
 
-   Step 2: q ∨ T ≡ T (domination law — OR with true is always true).
+   ধাপ ২: q ∨ T ≡ T (আধিপত্য সূত্র বা domination law — সত্যের সঙ্গে OR করলে ফল সবসময় সত্য)।
 
-   Step 3: T ∨ T ≡ T.
+   ধাপ ৩: T ∨ T ≡ T।
 
-   Because the result is T for every value of A and q, the formula is a *tautology*. In fact, one true part alone is enough, since OR needs only one true operand.
+   A ও q-এর যেকোনো মানের জন্য ফল T, তাই রাশিটি একটি *tautology*। আসলে একটি সত্য অংশই যথেষ্ট, কারণ OR সত্য হতে মাত্র একটি সত্য অংশ লাগে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) A contradiction must be false in every row; this formula is never false.
-   - (c) A contingency must be false in at least one row; this formula has none.
-   - (d) Wrong because (a) is correct.
+   - (b) Contradiction হতে হলে প্রতিটি সারিতে মিথ্যা হতে হয়; এই রাশি কখনোই মিথ্যা নয়।
+   - (c) Contingency হতে হলে অন্তত একটি সারিতে মিথ্যা হতে হয়; এখানে এমন কোনো সারি নেই।
+   - (d) ভুল, কারণ (a) সঠিক।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Domination laws: P ∨ T ≡ T and P ∧ F ≡ F.
-   - Identity laws: P ∨ F ≡ P and P ∧ T ≡ P.
-   - Complement laws: P ∨ ¬P ≡ T and P ∧ ¬P ≡ F.
-   - An OR is a tautology if any one part is a tautology; an AND is a contradiction if any one part is a contradiction.
+   - আধিপত্য সূত্র (Domination): P ∨ T ≡ T এবং P ∧ F ≡ F।
+   - অভেদ সূত্র (Identity): P ∨ F ≡ P এবং P ∧ T ≡ P।
+   - পূরক সূত্র (Complement): P ∨ ¬P ≡ T এবং P ∧ ¬P ≡ F।
+   - কোনো OR-এর যেকোনো একটি অংশ tautology হলে পুরোটাই tautology; কোনো AND-এর যেকোনো একটি অংশ contradiction হলে পুরোটাই contradiction।
 
    </blockquote>
    </details>
@@ -3122,26 +3219,26 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) At least one of the sets Sᵢ is infinite.** A union of finitely many finite sets is always finite, so if S is infinite, at least one piece must be infinite.
+   **সঠিক উত্তর: (c) At least one of sets S₁ is infinite।** অর্থাৎ Sᵢ সেটগুলোর অন্তত একটি অসীম। সসীম সংখ্যক সসীম সেটের সংযোগ (union) সবসময় সসীম হয়। তাই S অসীম হলে অন্তত একটি অংশকে অবশ্যই অসীম হতে হবে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Suppose every Sᵢ were finite, with sizes k₁, k₂, …, kₙ. Then their union has at most k₁ + k₂ + … + kₙ elements, which is a finite number. That contradicts "S is infinite". So at least one Sᵢ must be infinite. (This is a *proof by contradiction*.)
+   ধরি প্রতিটি Sᵢ সসীম, আর এদের আকার k₁, k₂, …, kₙ। তাহলে এদের সংযোগে সর্বোচ্চ k₁ + k₂ + … + kₙটি উপাদান থাকবে, যা একটি সসীম সংখ্যা। কিন্তু এটি "S অসীম" কথার বিরোধী। সুতরাং অন্তত একটি Sᵢ অসীম হতেই হবে। (এটি *বিরোধাভাসের মাধ্যমে প্রমাণ (proof by contradiction)*।)
 
-   Example: the natural numbers ℕ = {1, 2, 3} ∪ {4, 5, 6, …}. One part is finite, the other is infinite.
+   উদাহরণ: স্বাভাবিক সংখ্যা ℕ = {1, 2, 3} ∪ {4, 5, 6, …}। এখানে একটি অংশ সসীম, অন্যটি অসীম।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) Not forced: ℕ = (even numbers) ∪ (odd numbers), and both parts are infinite — no finite set at all.
-   - (b) Not forced: ℕ = {1} ∪ {2} ∪ {3, 4, 5, …} has two finite parts.
-   - (d) Not forced: the even/odd example has two infinite parts.
+   - (a) "অন্তত একটি সেট সসীম" — এটি বাধ্যতামূলক নয়। ℕ = (জোড় সংখ্যা) ∪ (বিজোড় সংখ্যা), দুটি অংশই অসীম, কোনো সসীম সেট নেই।
+   - (b) "একটির বেশি সসীম হতে পারবে না" — এটিও বাধ্যতামূলক নয়। ℕ = {1} ∪ {2} ∪ {3, 4, 5, …}-এ দুটি সসীম অংশ আছে।
+   - (d) "একটির বেশি অসীম হতে পারবে না" — বাধ্যতামূলক নয়। জোড়/বিজোড়ের উদাহরণে দুটি অংশই অসীম।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Finite ∪ finite (finitely many) = finite.
-   - A subset of a finite set is finite; a set containing an infinite subset is infinite.
-   - A countable union of countable sets is countable (e.g. ℚ is countable).
-   - ℕ, ℤ and ℚ are countably infinite; ℝ is uncountable.
+   - সসীম ∪ সসীম (সসীম সংখ্যক বার) = সসীম।
+   - সসীম সেটের উপসেট সসীম; যে সেটে কোনো অসীম উপসেট আছে, সেটি নিজেও অসীম।
+   - গণনাযোগ্য (countable) সংখ্যক countable সেটের সংযোগও countable (যেমন ℚ countable)।
+   - ℕ, ℤ ও ℚ গণনাযোগ্যভাবে অসীম (countably infinite); ℝ অগণনীয় (uncountable)।
 
    </blockquote>
    </details>
@@ -3158,34 +3255,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 2^(n²).** A × A has n × n = n² ordered pairs, and a set with n² elements has 2^(n²) subsets.
+   **সঠিক উত্তর: (b) 2^(n²)।** A × A-তে n × n = n²টি ক্রমজোড় (ordered pair) আছে, আর n²টি উপাদানের সেটের উপসেট 2^(n²)টি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: The *Cartesian product* A × A is the set of all ordered pairs (a, b) with a and b from A. Each of the n choices for a can be paired with each of the n choices for b, so |A × A| = n².
+   ধাপ ১: *কার্তেসীয় গুণজ (Cartesian product)* A × A হলো এমন সব ক্রমজোড় (a, b)-এর সেট, যেখানে a ও b দুটিই A থেকে নেওয়া। a-এর n রকম পছন্দের প্রতিটির সঙ্গে b-এর n রকম পছন্দ জোড়া লাগে, তাই |A × A| = n²।
 
-   Step 2: The *power set* P(X) is the set of all subsets of X. For each element we decide "in" or "out" — 2 choices — so a set with m elements has 2^m subsets.
+   ধাপ ২: *শক্তি সেট (power set)* P(X) হলো X-এর সব উপসেটের সেট। প্রতিটি উপাদানের জন্য সিদ্ধান্ত দুটি — "নেব" বা "নেব না"। তাই m উপাদানের সেটের উপসেট 2^mটি।
 
-   Step 3: With m = n², |P(A × A)| = 2^(n²).
+   ধাপ ৩: m = n² বসালে |P(A × A)| = 2^(n²)।
 
-   Check with n = 2: A = {1, 2}, A × A = {(1,1), (1,2), (2,1), (2,2)} has 4 pairs, so the power set has 2⁴ = 16 elements, and 2^(2²) = 16. ✔
+   n = 2 দিয়ে যাচাই: A = {1, 2}, A × A = {(1,1), (1,2), (2,1), (2,2)}-এ 4টি জোড়। তাই শক্তি সেটে 2⁴ = 16টি উপাদান, আর 2^(2²) = 16। ✔
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 2^(2^n) is the number of subsets of a power set, P(P(A)). For n = 3 it gives 256, not 512.
-   - (c) 2n has no counting meaning here.
-   - (d) 2ⁿ is |P(A)|, the power set of A itself, not of A × A.
+   - (a) 2^(2^n) হলো শক্তি সেটের শক্তি সেট P(P(A))-এর উপাদান সংখ্যা। n = 3 হলে এটি দেয় 256, কিন্তু সঠিক মান 512।
+   - (c) 2n-এর এখানে কোনো গণনাগত অর্থ নেই।
+   - (d) 2ⁿ হলো |P(A)|, অর্থাৎ A-এর নিজের শক্তি সেট, A × A-এর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quantity (|A| = n) | Count |
+   | রাশি (|A| = n) | সংখ্যা |
    |---|---|
-   | Elements of A × A | n² |
-   | Subsets of A | 2ⁿ |
-   | Binary relations on A (subsets of A × A) | 2^(n²) |
-   | Reflexive relations | 2^(n² − n) |
-   | Symmetric relations | 2^(n(n+1)/2) |
-   | Elements of P(P(A)) | 2^(2ⁿ) |
+   | A × A-এর উপাদান | n² |
+   | A-এর উপসেট | 2ⁿ |
+   | A-এর ওপর binary relation (A × A-এর উপসেট) | 2^(n²) |
+   | Reflexive relation | 2^(n² − n) |
+   | Symmetric relation | 2^(n(n+1)/2) |
+   | P(P(A))-এর উপাদান | 2^(2ⁿ) |
 
    </blockquote>
    </details>
@@ -3202,38 +3299,38 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 8.** S = {ϕ, 1, {2, 3}} has 3 elements, so its power set has 2³ = 8 elements.
+   **সঠিক উত্তর: (c) 8।** S = {ϕ, 1, {2, 3}}-এ উপাদান 3টি, তাই এর শক্তি সেটে উপাদান 2³ = 8টি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The key point is to count the elements of S correctly:
+   আসল কাজ হলো S-এর উপাদান ঠিকভাবে গোনা:
 
-   - ϕ (the empty set) is written as an element, so it counts as **one** element.
-   - 1 is one element.
-   - {2, 3} is a set written inside S, so it is **one** element, not two.
+   - ϕ (ফাঁকা সেট) এখানে একটি উপাদান হিসেবে লেখা, তাই এটি **একটি** উপাদান।
+   - 1 একটি উপাদান।
+   - {2, 3} হলো S-এর ভেতরে লেখা একটি সেট, তাই এটিও **একটি** উপাদান, দুটি নয়।
 
-   So |S| = 3. A set with n elements has 2ⁿ subsets, because each element is either in or out of a subset. Hence |P(S)| = 2³ = 8.
+   সুতরাং |S| = 3। n উপাদানের সেটের উপসেট 2ⁿটি, কারণ প্রতিটি উপাদান কোনো উপসেটে হয় থাকবে, নয়তো থাকবে না। তাই |P(S)| = 2³ = 8।
 
-   The eight subsets are: ∅, {ϕ}, {1}, {{2,3}}, {ϕ, 1}, {ϕ, {2,3}}, {1, {2,3}}, and S itself.
+   আটটি উপসেট হলো: ∅, {ϕ}, {1}, {{2,3}}, {ϕ, 1}, {ϕ, {2,3}}, {1, {2,3}}, এবং S নিজে।
 
-   The diagram shows the same structure for a general 3-element set {x, y, z}: 1 empty set, 3 singletons, 3 pairs and 1 full set = 8.
+   নিচের চিত্রে যেকোনো 3 উপাদানের সেট {x, y, z}-এর একই গঠন দেখানো হয়েছে: 1টি ফাঁকা সেট, 3টি এক-উপাদানের সেট, 3টি দুই-উপাদানের সেট আর 1টি পূর্ণ সেট = 8টি।
 
    ![Hasse diagram of the power set of {x, y, z}: the empty set at the bottom, then {x}, {y}, {z}, then {x,y}, {x,z}, {y,z}, and {x,y,z} at the top, with arrows showing subset inclusion](images/math-power-set-hasse-diagram-three-elements.png)
-   *Figure: The 8 subsets of a 3-element set, ordered by inclusion. Source: Wikimedia Commons.*
+   *চিত্র: 3 উপাদানের সেটের 8টি উপসেট, অন্তর্ভুক্তি (inclusion) অনুযায়ী নিচ থেকে ওপরে সাজানো। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 2 would be the power set of a 1-element set.
-   - (b) 4 comes from wrongly counting only 2 elements (for example, ignoring ϕ).
-   - (d) Wrong because 8 is listed.
+   - (a) 2 হয় কেবল 1 উপাদানের সেটের শক্তি সেটে।
+   - (b) 4 আসে ভুল করে মাত্র 2টি উপাদান গুনলে (যেমন ϕ-কে বাদ দিলে)।
+   - (d) ভুল, কারণ 8 অপশনে আছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - |P(S)| = 2^|S|. Number of proper subsets = 2ⁿ − 1.
-   - Number of subsets of size r = C(n, r); C(3,0) + C(3,1) + C(3,2) + C(3,3) = 1 + 3 + 3 + 1 = 8.
-   - ∅ has 1 subset (itself); P(∅) = {∅} has 2 subsets.
-   - A set written inside a set counts as a single element.
-   - This is GATE CS 1995 (Q1.20).
+   - |P(S)| = 2^|S|। প্রকৃত উপসেটের (proper subset) সংখ্যা = 2ⁿ − 1।
+   - r আকারের উপসেটের সংখ্যা = C(n, r); C(3,0) + C(3,1) + C(3,2) + C(3,3) = 1 + 3 + 3 + 1 = 8।
+   - ∅-এর উপসেট 1টি (নিজেই); P(∅) = {∅}-এর উপসেট 2টি।
+   - সেটের ভেতরে লেখা কোনো সেট একটি মাত্র উপাদান হিসেবে গোনা হয়।
+   - প্রশ্নটি GATE CS 1995-এর (Q1.20)।
 
    </blockquote>
    </details>
@@ -3250,35 +3347,35 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) |X| = 1, |Y| = 97.** The number of functions from X to Y is |Y|^|X|. Since 97 is prime, |Y|^|X| = 97 is possible only with |Y| = 97 and |X| = 1.
+   **সঠিক উত্তর: (a) |X| = 1, |Y| = 97।** X থেকে Y-তে ফাংশনের সংখ্যা |Y|^|X|। 97 একটি মৌলিক সংখ্যা, তাই |Y|^|X| = 97 হওয়া সম্ভব কেবল |Y| = 97 এবং |X| = 1 হলে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *function* f: X → Y gives every element of X exactly one image in Y. Each element of X has |Y| choices, and the choices are independent, so
+   একটি *ফাংশন* f: X → Y, X-এর প্রতিটি উপাদানকে Y-এর ঠিক একটি উপাদানে পাঠায়। X-এর প্রতিটি উপাদানের হাতে |Y|টি পছন্দ, আর পছন্দগুলো একে অপরের ওপর নির্ভর করে না। তাই
 
-   number of functions = |Y| × |Y| × … (|X| times) = |Y|^|X|.
+   ফাংশনের সংখ্যা = |Y| × |Y| × … (|X| বার) = |Y|^|X|।
 
-   We need |Y|^|X| = 97. The number 97 is prime: its only factors are 1 and 97. So it cannot be a higher power of any whole number. The only way is 97¹, giving |Y| = 97 and |X| = 1.
+   আমাদের দরকার |Y|^|X| = 97। 97 মৌলিক সংখ্যা: এর উৎপাদক শুধু 1 আর 97। তাই এটি কোনো পূর্ণসংখ্যার উচ্চতর ঘাত (power) হতে পারে না। একমাত্র উপায় 97¹, অর্থাৎ |Y| = 97 এবং |X| = 1।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) |X| = 97, |Y| = 1 gives 1^97 = 1 function (everything maps to the single element).
-   - (c) |X| = |Y| = 97 gives 97^97 functions, a huge number.
-   - (d) Wrong because (a) works.
+   - (b) |X| = 97, |Y| = 1 হলে ফাংশন হয় 1^97 = 1টি (সব উপাদান একমাত্র উপাদানটিতে যায়)।
+   - (c) |X| = |Y| = 97 হলে ফাংশন হয় 97^97টি, বিশাল একটি সংখ্যা।
+   - (d) ভুল, কারণ (a) খাটে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   With |X| = m and |Y| = n:
+   |X| = m এবং |Y| = n হলে:
 
-   | Type | Count |
+   | ধরন | সংখ্যা |
    |---|---|
-   | All functions X → Y | nᵐ |
-   | One-one (injective), m ≤ n | n!/(n − m)! |
-   | Bijections, m = n | n! |
-   | Onto (surjective) | Σ (−1)ᵏ C(n,k) (n − k)ᵐ, k = 0 … n |
-   | Relations from X to Y | 2^(mn) |
+   | X → Y সব ফাংশন | nᵐ |
+   | এক-এক (injective), m ≤ n | n!/(n − m)! |
+   | Bijection, m = n | n! |
+   | সার্বিক (onto / surjective) | Σ (−1)ᵏ C(n,k) (n − k)ᵐ, k = 0 … n |
+   | X থেকে Y-তে relation | 2^(mn) |
 
-   - This is GATE CS 1996, Question 1.3.
+   - প্রশ্নটি GATE CS 1996-এর প্রশ্ন 1.3।
 
    </blockquote>
    </details>
@@ -3295,35 +3392,35 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) n².** The largest equivalence relation on A is A × A itself, which contains all n × n = n² ordered pairs.
+   **সঠিক উত্তর: (b) n²।** A-এর ওপর সবচেয়ে বড় equivalence relation হলো A × A নিজেই, যেখানে n × n = n²টি ক্রমজোড় আছে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   An *equivalence relation* is a relation that is *reflexive* (every a relates to itself), *symmetric* (a R b gives b R a) and *transitive* (a R b and b R c give a R c).
+   *Equivalence relation* হলো এমন relation, যা একসঙ্গে *reflexive* (প্রত্যেক a নিজের সঙ্গে সম্পর্কিত), *symmetric* (a R b হলে b R a) এবং *transitive* (a R b ও b R c হলে a R c)।
 
-   The relation R = A × A relates every element to every element:
+   R = A × A relation-টি প্রত্যেক উপাদানকে প্রত্যেক উপাদানের সঙ্গে যুক্ত করে:
 
-   - Reflexive: (a, a) is in A × A for every a. ✔
-   - Symmetric: if (a, b) is in it, so is (b, a). ✔
-   - Transitive: (a, c) is always in it. ✔
+   - Reflexive: প্রত্যেক a-এর জন্য (a, a) আছে A × A-তে। ✔
+   - Symmetric: (a, b) থাকলে (b, a)-ও আছে। ✔
+   - Transitive: (a, c) সবসময়ই আছে। ✔
 
-   No relation on A can have more pairs than A × A, so it is the largest equivalence relation. It has n² pairs. It puts all elements into one single equivalence class.
+   A-এর ওপর কোনো relation-এ A × A-এর চেয়ে বেশি জোড় থাকতে পারে না, তাই এটিই সবচেয়ে বড় equivalence relation। এতে n²টি জোড়, আর এটি সব উপাদানকে একটিমাত্র equivalence class-এ রাখে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) n is the size of the **smallest** equivalence relation, {(a, a) : a ∈ A} (the identity / diagonal relation).
-   - (c) 1 pair cannot even be reflexive when n > 1.
-   - (d) n + 1 has no special meaning here.
+   - (a) n হলো **সবচেয়ে ছোট** equivalence relation {(a, a) : a ∈ A}-এর আকার (identity বা diagonal relation)।
+   - (c) n > 1 হলে মাত্র 1টি জোড় দিয়ে relation reflexive-ই হতে পারে না।
+   - (d) n + 1-এর এখানে বিশেষ কোনো অর্থ নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Relation on a set of n elements | Number of pairs |
+   | n উপাদানের সেটের ওপর relation | জোড়ের সংখ্যা |
    |---|---|
-   | Largest equivalence relation (A × A) | n² |
-   | Smallest equivalence relation (identity) | n |
-   | Empty relation | 0 (not reflexive) |
+   | সবচেয়ে বড় equivalence relation (A × A) | n² |
+   | সবচেয়ে ছোট equivalence relation (identity) | n |
+   | ফাঁকা relation | 0 (reflexive নয়) |
 
-   - Equivalence relations correspond one-to-one with partitions of A. The number of equivalence relations on n elements is the Bell number Bₙ (B₃ = 5, B₄ = 15).
+   - প্রতিটি equivalence relation A-এর একটি করে partition-এর সঙ্গে এক-এক মিলে যায়। n উপাদানের ওপর equivalence relation-এর সংখ্যা হলো Bell সংখ্যা Bₙ (B₃ = 5, B₄ = 15)।
 
    </blockquote>
    </details>
@@ -3340,31 +3437,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) nᵐ.** Each of the m elements of the first set can be sent to any of the n elements of the second set, independently, so there are n × n × … × n (m times) = nᵐ functions.
+   **সঠিক উত্তর: (c) nᵐ।** প্রথম সেটের m উপাদানের প্রত্যেকটি দ্বিতীয় সেটের n উপাদানের যেকোনোটিতে যেতে পারে, স্বাধীনভাবে। তাই ফাংশন হয় n × n × … × n (m বার) = nᵐটি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *function* from A (|A| = m) to B (|B| = n) must give **every** element of A exactly **one** image in B.
+   A (|A| = m) থেকে B (|B| = n)-তে একটি *ফাংশন* A-এর **প্রত্যেক** উপাদানকে B-এর ঠিক **একটি** উপাদানে পাঠায়।
 
-   - The first element of A has n choices.
-   - The second element of A also has n choices, and so on.
-   - By the multiplication rule of counting, the total is nᵐ.
+   - A-এর প্রথম উপাদানের পছন্দ n রকম।
+   - A-এর দ্বিতীয় উপাদানেরও পছন্দ n রকম, এভাবে চলতে থাকে।
+   - গণনার গুণন নিয়ম অনুযায়ী মোট সংখ্যা nᵐ।
 
-   Example: A = {1, 2} (m = 2), B = {x, y, z} (n = 3). Each of 1 and 2 has 3 choices, so there are 3² = 9 functions.
+   উদাহরণ: A = {1, 2} (m = 2), B = {x, y, z} (n = 3)। 1 ও 2 — প্রত্যেকের 3টি করে পছন্দ, তাই ফাংশন 3² = 9টি।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) m + n would be the count if you chose **one** element from either set — not a function.
-   - (b) mⁿ swaps the roles: it counts functions from the n-element set to the m-element set.
-   - (d) m × n is the number of ordered pairs in A × B, not the number of functions.
+   - (a) m + n হতো, যদি যেকোনো একটি সেট থেকে **একটি** উপাদান বেছে নিতে বলা হতো — এটি ফাংশন গোনা নয়।
+   - (b) mⁿ ভূমিকা উল্টে দেয়: এটি n উপাদানের সেট থেকে m উপাদানের সেটে ফাংশনের সংখ্যা।
+   - (d) m × n হলো A × B-এর ক্রমজোড়ের সংখ্যা, ফাংশনের সংখ্যা নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Functions A → B: nᵐ (base = size of the **target**, power = size of the **source**).
-   - One-one functions (m ≤ n): ⁿPₘ = n!/(n − m)!.
-   - Bijections between two n-element sets: n!.
-   - Relations from A to B: 2^(mn).
-   - Count the functions from a 3-element set to a 2-element set: 2³ = 8; from a 2-element set to a 3-element set: 3² = 9.
+   - A → B ফাংশন: nᵐ (ভিত্তি = **লক্ষ্য** সেটের আকার, ঘাত = **উৎস** সেটের আকার)।
+   - এক-এক ফাংশন (m ≤ n): ⁿPₘ = n!/(n − m)!।
+   - দুটি n উপাদানের সেটের মধ্যে bijection: n!।
+   - A থেকে B-তে relation: 2^(mn)।
+   - 3 উপাদানের সেট থেকে 2 উপাদানের সেটে ফাংশন: 2³ = 8; 2 উপাদানের সেট থেকে 3 উপাদানের সেটে: 3² = 9।
 
    </blockquote>
    </details>
@@ -3381,38 +3478,38 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) None of these.** The number of binary relations on an n-element set is 2^(n²). That value is not among the printed options — option (c) is printed as 2^(2^n), which is a different number.
+   **সঠিক উত্তর: (d) None of these।** n উপাদানের সেটের ওপর binary relation-এর সংখ্যা 2^(n²)। এই মানটি ছাপা অপশনগুলোর মধ্যে নেই — অপশন (c) ছাপা হয়েছে 2^(2^n), যা একটি ভিন্ন সংখ্যা।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *binary relation* on a set A is any subset of A × A.
+   সেট A-এর ওপর একটি *binary relation* হলো A × A-এর যেকোনো উপসেট।
 
-   Step 1: |A × A| = n × n = n².
+   ধাপ ১: |A × A| = n × n = n²।
 
-   Step 2: For each of these n² ordered pairs we decide "in the relation" or "not in the relation" — 2 choices per pair.
+   ধাপ ২: এই n²টি ক্রমজোড়ের প্রতিটির জন্য দুটি সিদ্ধান্ত — "relation-এ থাকবে" অথবা "থাকবে না"।
 
-   Step 3: Total relations = 2 × 2 × … (n² times) = 2^(n²).
+   ধাপ ৩: মোট relation = 2 × 2 × … (n² বার) = 2^(n²)।
 
-   Check with n = 3: there are 2⁹ = 512 relations. The printed option (c) gives 2^(2³) = 2⁸ = 256, which is wrong. (The two formulas agree only by coincidence at n = 2, where both give 16.)
+   n = 3 দিয়ে যাচাই: relation হয় 2⁹ = 512টি। ছাপা অপশন (c) দেয় 2^(2³) = 2⁸ = 256, যা ভুল। (দুটি সূত্র কাকতালীয়ভাবে কেবল n = 2-তে মেলে, তখন দুটিই 16 দেয়।)
 
-   In the original GATE CS 1999 question, option (c) was 2^(n²); here it has been misprinted as 2^(2^n). With the options as printed, the correct choice is (d).
+   মূল GATE CS 1999 প্রশ্নে অপশন (c) ছিল 2^(n²); এখানে ছাপার ভুলে সেটি 2^(2^n) হয়ে গেছে। ছাপা অপশন অনুযায়ী সঠিক উত্তর তাই (d)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) n² is the number of ordered pairs in A × A, not the number of relations.
-   - (b) 2n has no counting meaning here (and even 2ⁿ would be the number of subsets of A).
-   - (c) 2^(2^n) counts the subsets of the power set P(A), not of A × A.
+   - (a) n² হলো A × A-এর ক্রমজোড়ের সংখ্যা, relation-এর সংখ্যা নয়।
+   - (b) 2n-এর এখানে কোনো গণনাগত অর্থ নেই (আর 2ⁿ হলেও সেটি হতো A-এর উপসেটের সংখ্যা)।
+   - (c) 2^(2^n) গোনে শক্তি সেট P(A)-এর উপসেট, A × A-এর নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Relations on a set of n elements | Count |
+   | n উপাদানের সেটের ওপর relation | সংখ্যা |
    |---|---|
-   | All binary relations | 2^(n²) |
+   | সব binary relation | 2^(n²) |
    | Reflexive | 2^(n² − n) |
    | Irreflexive | 2^(n² − n) |
    | Symmetric | 2^(n(n+1)/2) |
    | Antisymmetric | 2ⁿ × 3^(n(n−1)/2) |
-   | Reflexive and symmetric | 2^(n(n−1)/2) |
+   | Reflexive ও symmetric একসঙ্গে | 2^(n(n−1)/2) |
    | Asymmetric | 3^(n(n−1)/2) |
 
    </blockquote>
@@ -3430,37 +3527,37 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Transitive and symmetric.** The empty relation has no pairs, so the "if" part of the symmetric and transitive rules never happens — both hold *vacuously*. It is not reflexive because (1,1), (2,2), (3,3) are missing.
+   **সঠিক উত্তর: (d) Transitive and symmetric।** ফাঁকা relation-এ কোনো জোড়ই নেই, তাই symmetric ও transitive নিয়মের "যদি" অংশটি কখনো ঘটে না — দুটি শর্তই *শূন্যগতভাবে (vacuously)* সত্য। তবে এটি reflexive নয়, কারণ (1,1), (2,2), (3,3) অনুপস্থিত।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Here S = ϕ (the empty set) on A = {1, 2, 3}.
+   এখানে A = {1, 2, 3}-এর ওপর S = ϕ (ফাঁকা সেট)।
 
-   - *Reflexive* needs (a, a) ∈ S for every a in A. S has no pairs at all, so (1, 1) is missing. **Not reflexive.**
-   - *Symmetric* says: **if** (a, b) ∈ S **then** (b, a) ∈ S. There is no (a, b) in S, so the condition is never broken. **Symmetric.**
-   - *Transitive* says: **if** (a, b) ∈ S and (b, c) ∈ S **then** (a, c) ∈ S. Again there are no pairs to break it. **Transitive.**
+   - *Reflexive* হতে হলে A-এর প্রত্যেক a-এর জন্য (a, a) ∈ S লাগবে। S-এ কোনো জোড়ই নেই, তাই (1, 1) অনুপস্থিত। **Reflexive নয়।**
+   - *Symmetric* বলে: **যদি** (a, b) ∈ S হয়, **তবে** (b, a) ∈ S। S-এ কোনো (a, b)-ই নেই, তাই শর্তটি কখনো ভাঙে না। **Symmetric।**
+   - *Transitive* বলে: **যদি** (a, b) ∈ S ও (b, c) ∈ S হয়, **তবে** (a, c) ∈ S। এখানেও শর্ত ভাঙার মতো কোনো জোড় নেই। **Transitive।**
 
-   A rule of the form "if … then …" whose "if" part is never true is called *vacuously true*.
+   যে "যদি … তবে …" নিয়মের "যদি" অংশটি কখনো সত্য হয় না, তাকে বলে *vacuously true* বা শূন্যগতভাবে সত্য।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) "Neither reflexive nor symmetric" is wrong because it **is** symmetric.
-   - (b) "Symmetric and reflexive" is wrong because it is **not** reflexive.
-   - (c) "Transitive and reflexive" is wrong for the same reason.
+   - (a) "reflexive-ও নয়, symmetric-ও নয়" — ভুল, কারণ এটি symmetric **হয়**।
+   - (b) "symmetric ও reflexive" — ভুল, কারণ এটি reflexive **নয়**।
+   - (c) "transitive ও reflexive" — একই কারণে ভুল।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Property | Empty relation on a non-empty set |
+   | ধর্ম | ফাঁকা নয় এমন সেটের ওপর ফাঁকা relation |
    |---|---|
-   | Reflexive | No |
-   | Irreflexive | Yes |
-   | Symmetric | Yes |
-   | Antisymmetric | Yes |
-   | Asymmetric | Yes |
-   | Transitive | Yes |
+   | Reflexive | না |
+   | Irreflexive | হ্যাঁ |
+   | Symmetric | হ্যাঁ |
+   | Antisymmetric | হ্যাঁ |
+   | Asymmetric | হ্যাঁ |
+   | Transitive | হ্যাঁ |
 
-   - The empty relation on the empty set is reflexive too (nothing to check), so it is an equivalence relation.
-   - This is GATE CS 2002, Question 42 (answer D).
+   - ফাঁকা সেটের ওপর ফাঁকা relation reflexive-ও (যাচাই করার মতো কিছুই নেই), তাই সেটি একটি equivalence relation।
+   - প্রশ্নটি GATE CS 2002-এর 42 নম্বর প্রশ্ন (উত্তর D)।
 
    </blockquote>
    </details>
@@ -3477,47 +3574,47 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 33.** Out of 1 to 123, the numbers divisible by 2, 3 or 5 number 90 (by inclusion–exclusion), so 123 − 90 = 33 numbers are divisible by none of them.
+   **সঠিক উত্তর: (b) 33।** 1 থেকে 123-এর মধ্যে 2, 3 বা 5 দিয়ে বিভাজ্য সংখ্যা 90টি (inclusion–exclusion নীতি দিয়ে)। তাই এদের কোনোটি দিয়েই বিভাজ্য নয় এমন সংখ্যা 123 − 90 = 33টি।
 
-   (The printed "51" at the end is a misprint of "5}". The set is X = {n : 1 ≤ n ≤ 123, n not divisible by 2, 3 or 5}.)
+   (শেষে ছাপা "51" আসলে "5}"-এর ছাপার ভুল। সেটটি হলো X = {n : 1 ≤ n ≤ 123, n, 2, 3 বা 5 দিয়ে বিভাজ্য নয়}।)
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *inclusion–exclusion principle* counts a union of overlapping sets without double counting:
+   *অন্তর্ভুক্তি–বর্জন নীতি (inclusion–exclusion principle)* দিয়ে পরস্পর-ছেদী সেটের সংযোগ গোনা যায়, একই উপাদান দুবার না গুনে:
 
    |A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|
 
    ![Venn diagram of three overlapping sets A, B and C, labelling the regions A∩B, A∩C, B∩C and the centre A∩B∩C](images/math-inclusion-exclusion-three-sets-venn.png)
-   *Figure: Three overlapping sets — the pairwise overlaps are subtracted and the centre added back. Source: Wikimedia Commons.*
+   *চিত্র: তিনটি পরস্পর-ছেদী সেট — জোড়ায় জোড়ায় ছেদ অংশগুলো বাদ দেওয়া হয়, আর মাঝের অংশটি আবার যোগ করা হয়। উৎস: Wikimedia Commons।*
 
-   Let A, B, C be the multiples of 2, 3, 5 in 1…123. Use ⌊123/k⌋ (whole-number division):
+   ধরি A, B, C হলো 1…123-এর মধ্যে যথাক্রমে 2, 3, 5-এর গুণিতক। ⌊123/k⌋ (ভাগফলের পূর্ণসংখ্যা অংশ) ব্যবহার করি:
 
-   | Divisible by | Count |
+   | যা দিয়ে বিভাজ্য | সংখ্যা |
    |---|---|
    | 2 | ⌊123/2⌋ = 61 |
    | 3 | ⌊123/3⌋ = 41 |
    | 5 | ⌊123/5⌋ = 24 |
-   | 6 (2 and 3) | ⌊123/6⌋ = 20 |
-   | 10 (2 and 5) | ⌊123/10⌋ = 12 |
-   | 15 (3 and 5) | ⌊123/15⌋ = 8 |
-   | 30 (2, 3 and 5) | ⌊123/30⌋ = 4 |
+   | 6 (2 ও 3) | ⌊123/6⌋ = 20 |
+   | 10 (2 ও 5) | ⌊123/10⌋ = 12 |
+   | 15 (3 ও 5) | ⌊123/15⌋ = 8 |
+   | 30 (2, 3 ও 5) | ⌊123/30⌋ = 4 |
 
-   Step 1: |A ∪ B ∪ C| = 61 + 41 + 24 − 20 − 12 − 8 + 4 = 90.
+   ধাপ ১: |A ∪ B ∪ C| = 61 + 41 + 24 − 20 − 12 − 8 + 4 = 90।
 
-   Step 2: Not divisible by any = 123 − 90 = **33**.
+   ধাপ ২: কোনোটি দিয়েই বিভাজ্য নয় = 123 − 90 = **33**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (c) 37 is what you get if you forget the last step (the 4 multiples of 30): 123 − 126 + 40 = 37.
-   - (a) 28 and (d) 44 come from other counting slips. A direct count of 1…123 gives exactly 33.
+   - (c) 37 আসে শেষ ধাপটি (30-এর 4টি গুণিতক যোগ করা) ভুলে গেলে: 123 − 126 + 40 = 37।
+   - (a) 28 ও (d) 44 আসে অন্য ধরনের গণনার ভুল থেকে। 1…123 সরাসরি গুনলেও ঠিক 33 পাওয়া যায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Two sets: |A ∪ B| = |A| + |B| − |A ∩ B|.
-   - "Divisible by a and b" (a, b coprime) = divisible by a × b; in general use the LCM.
-   - Neither/none count = Total − |A ∪ B ∪ C|.
-   - Euler's totient uses the same idea: φ(30) = 30 × (1 − 1/2)(1 − 1/3)(1 − 1/5) = 8.
-   - Quick check: 8 of every 30 consecutive numbers are coprime to 30, so 1…120 gives 4 × 8 = 32, and 121 adds one more (121 = 11²) — total 33.
+   - দুটি সেটের জন্য: |A ∪ B| = |A| + |B| − |A ∩ B|।
+   - "a ও b দুটো দিয়েই বিভাজ্য" (a, b সহমৌলিক হলে) = a × b দিয়ে বিভাজ্য; সাধারণভাবে ল.সা.গু. (LCM) নিতে হয়।
+   - কোনোটিই নয় এমন সংখ্যা = মোট − |A ∪ B ∪ C|।
+   - Euler-এর totient ফাংশনও একই ধারণা ব্যবহার করে: φ(30) = 30 × (1 − 1/2)(1 − 1/3)(1 − 1/5) = 8।
+   - দ্রুত যাচাই: পরপর প্রতি 30টি সংখ্যার মধ্যে 8টি 30-এর সঙ্গে সহমৌলিক। তাই 1…120-এ 4 × 8 = 32টি, আর 121 (= 11²) আরও একটি যোগ করে — মোট 33।
 
    </blockquote>
    </details>
@@ -3534,29 +3631,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) n² and n.** The largest equivalence relation is S × S with n² ordered pairs; the smallest is the identity relation {(a, a)} with n ordered pairs.
+   **সঠিক উত্তর: (b) n² and n।** সবচেয়ে বড় equivalence relation হলো S × S, যেখানে n²টি ক্রমজোড়; সবচেয়ে ছোটটি হলো identity relation {(a, a)}, যেখানে nটি ক্রমজোড়।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   An *equivalence relation* must be reflexive, symmetric and transitive.
+   *Equivalence relation*-কে অবশ্যই reflexive, symmetric ও transitive হতে হয়।
 
-   - **Largest:** S × S contains every ordered pair. It is reflexive, symmetric and transitive, and nothing can be bigger. It has n × n = **n²** pairs. All elements fall into one class.
-   - **Smallest:** Reflexivity forces every (a, a) to be present, so at least n pairs are needed. The identity relation {(a, a) : a ∈ S} has exactly those n pairs, and it is also symmetric and transitive. So the smallest has **n** pairs. Every element is in its own class.
+   - **সবচেয়ে বড়:** S × S-এ সম্ভাব্য সব ক্রমজোড় আছে। এটি reflexive, symmetric ও transitive, আর এর চেয়ে বড় কিছু হতে পারে না। এতে n × n = **n²**টি জোড়। সব উপাদান একটিমাত্র class-এ পড়ে।
+   - **সবচেয়ে ছোট:** Reflexive হওয়ার শর্তে প্রত্যেক (a, a) থাকতেই হবে, তাই অন্তত nটি জোড় লাগে। Identity relation {(a, a) : a ∈ S}-এ ঠিক এই nটি জোড়, আর এটি symmetric ও transitive-ও। তাই সবচেয়ে ছোটটিতে **n**টি জোড়। প্রতিটি উপাদান নিজের আলাদা class-এ থাকে।
 
-   Example with S = {1, 2, 3}: largest has 9 pairs, smallest is {(1,1), (2,2), (3,3)} with 3 pairs.
+   উদাহরণ S = {1, 2, 3}: সবচেয়ে বড়টিতে 9টি জোড়, সবচেয়ে ছোটটি {(1,1), (2,2), (3,3)}, যেখানে 3টি জোড়।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) n and n: the largest has n², not n.
-   - (c) n² and 0: the empty relation (0 pairs) is not reflexive, so it is not an equivalence relation.
-   - (d) n and 1: one pair cannot make a relation reflexive when n > 1.
+   - (a) n ও n — সবচেয়ে বড়টিতে n² জোড়, n নয়।
+   - (c) n² ও 0 — ফাঁকা relation (0 জোড়) reflexive নয়, তাই এটি equivalence relation-ই নয়।
+   - (d) n ও 1 — n > 1 হলে একটি মাত্র জোড় দিয়ে relation reflexive হতে পারে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Every equivalence relation contains the identity relation and is contained in S × S, so its size is between n and n².
-   - Equivalence relations ↔ partitions of S. Count = Bell number (B₁ = 1, B₂ = 2, B₃ = 5, B₄ = 15).
-   - Equivalence classes are disjoint and their union is S.
-   - This is ISRO CS 2017, Question 1.
+   - প্রতিটি equivalence relation identity relation-কে ধারণ করে এবং নিজে S × S-এর ভেতরে থাকে। তাই এর আকার n থেকে n²-এর মধ্যে।
+   - Equivalence relation ↔ S-এর partition। এদের সংখ্যা = Bell সংখ্যা (B₁ = 1, B₂ = 2, B₃ = 5, B₄ = 15)।
+   - Equivalence class-গুলো পরস্পর নিশ্ছেদ (disjoint), আর এদের সংযোগ হলো S।
+   - প্রশ্নটি GATE CS 2007-এর প্রশ্ন।
 
    </blockquote>
    </details>
@@ -3573,29 +3670,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 4096.** A × B has 3 × 4 = 12 ordered pairs, and a set with 12 elements has 2¹² = 4096 subsets.
+   **সঠিক উত্তর: (d) 4096।** A × B-তে 3 × 4 = 12টি ক্রমজোড়, আর 12 উপাদানের সেটের উপসেট 2¹² = 4096টি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: The *Cartesian product* A × B is the set of all ordered pairs (a, b) with a ∈ A and b ∈ B. So |A × B| = |A| × |B| = 3 × 4 = 12.
+   ধাপ ১: *কার্তেসীয় গুণজ (Cartesian product)* A × B হলো এমন সব ক্রমজোড় (a, b)-এর সেট, যেখানে a ∈ A এবং b ∈ B। তাই |A × B| = |A| × |B| = 3 × 4 = 12।
 
-   Step 2: Each of the 12 pairs is either in a subset or not — 2 choices each. So the number of subsets is 2¹².
+   ধাপ ২: 12টি জোড়ের প্রতিটি কোনো উপসেটে হয় থাকবে, নয়তো থাকবে না — প্রত্যেকের 2টি পছন্দ। তাই উপসেটের সংখ্যা 2¹²।
 
-   Step 3: 2¹² = 2¹⁰ × 2² = 1024 × 4 = **4096**.
+   ধাপ ৩: 2¹² = 2¹⁰ × 2² = 1024 × 4 = **4096**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 1024 = 2¹⁰ (would need 10 elements).
-   - (b) 2048 = 2¹¹ (would need 11 elements).
-   - (c) 512 = 2⁹ (would need 9 elements, e.g. 3 × 3).
+   - (a) 1024 = 2¹⁰ (এর জন্য 10টি উপাদান লাগত)।
+   - (b) 2048 = 2¹¹ (এর জন্য 11টি উপাদান লাগত)।
+   - (c) 512 = 2⁹ (এর জন্য 9টি উপাদান লাগত, যেমন 3 × 3)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - |A × B| = |A| × |B|; in general A × B ≠ B × A, but they have the same size.
-   - Number of subsets of a set with m elements = 2ᵐ; proper subsets = 2ᵐ − 1.
-   - Number of relations from A to B = number of subsets of A × B = 2^(|A||B|). So this question is also asking "how many relations from A to B?" — 4096.
-   - Number of functions from A to B = |B|^|A| = 4³ = 64.
-   - Powers of 2 to know: 2⁸ = 256, 2⁹ = 512, 2¹⁰ = 1024, 2¹¹ = 2048, 2¹² = 4096.
+   - |A × B| = |A| × |B|; সাধারণভাবে A × B ≠ B × A, তবে দুটির আকার সমান।
+   - m উপাদানের সেটের উপসেট = 2ᵐ; প্রকৃত উপসেট = 2ᵐ − 1।
+   - A থেকে B-তে relation-এর সংখ্যা = A × B-এর উপসেটের সংখ্যা = 2^(|A||B|)। তাই এই প্রশ্নটি আসলে জিজ্ঞেস করছে "A থেকে B-তে কয়টি relation?" — উত্তর 4096।
+   - A থেকে B-তে ফাংশনের সংখ্যা = |B|^|A| = 4³ = 64।
+   - 2-এর যে ঘাতগুলো মুখস্থ রাখা দরকার: 2⁸ = 256, 2⁹ = 512, 2¹⁰ = 1024, 2¹¹ = 2048, 2¹² = 4096।
 
    </blockquote>
    </details>
@@ -3614,28 +3711,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) m × n.** By the *multiplication principle*, when one task has m ways and a second independent task has n ways, doing both (one after the other) can be done in m × n ways.
+   **সঠিক উত্তর: (b) m × n।** *গুণন নীতি (multiplication principle)* অনুযায়ী, একটি কাজ m উপায়ে এবং আরেকটি স্বাধীন কাজ n উপায়ে করা গেলে দুটো কাজ (একটির পর আরেকটি) একসঙ্গে করা যায় m × n উপায়ে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   For each of the m ways of doing the first task, there are n ways of doing the second task. So every first choice is paired with every second choice, giving m × n combinations.
+   প্রথম কাজের m উপায়ের প্রতিটির জন্য দ্বিতীয় কাজটি n উপায়ে করা যায়। অর্থাৎ প্রথম কাজের প্রতিটি পছন্দ দ্বিতীয় কাজের প্রতিটি পছন্দের সঙ্গে জোড়া লাগে, ফলে মোট m × n রকম।
 
-   Example: you have 3 shirts and 4 pants. Choosing a shirt **and** a pant gives 3 × 4 = 12 outfits.
+   উদাহরণ: তোমার 3টি শার্ট আর 4টি প্যান্ট আছে। একটি শার্ট **এবং** একটি প্যান্ট বেছে নিলে পোশাকের সমন্বয় হয় 3 × 4 = 12 রকম।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) m + n is the *addition principle*. It applies when you do **either** task (one or the other), not both. Example: pick one item from 3 shirts **or** 4 pants: 3 + 4 = 7 ways.
-   - (c) m − n and (d) m ÷ n are not counting rules.
+   - (a) m + n হলো *যোগ নীতি (addition principle)*। এটি খাটে যখন দুটির **যেকোনো একটি** কাজ করা হয়, দুটো একসঙ্গে নয়। উদাহরণ: 3টি শার্ট **অথবা** 4টি প্যান্ট থেকে একটি জিনিস বাছাই: 3 + 4 = 7 উপায়।
+   - (c) m − n ও (d) m ÷ n — এগুলো গণনার কোনো নিয়ম নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Key word | Formula |
+   | নিয়ম | মূল শব্দ | সূত্র |
    |---|---|---|
-   | Multiplication principle | AND (both tasks) | m × n |
-   | Addition principle | OR (either task, not overlapping) | m + n |
-   | Permutation (order matters) | arrange r of n | ⁿPᵣ = n!/(n − r)! |
-   | Combination (order does not matter) | choose r of n | ⁿCᵣ = n!/(r!(n − r)!) |
-   | With repetition (order matters) | r positions, n choices each | nʳ |
+   | গুণন নীতি (Multiplication principle) | AND (দুটো কাজই) | m × n |
+   | যোগ নীতি (Addition principle) | OR (যেকোনো একটি কাজ, পরস্পর-ছেদী নয়) | m + n |
+   | বিন্যাস (Permutation) — ক্রম গুরুত্বপূর্ণ | n থেকে r টি সাজানো | ⁿPᵣ = n!/(n − r)! |
+   | সমাবেশ (Combination) — ক্রম গুরুত্বপূর্ণ নয় | n থেকে r টি বাছাই | ⁿCᵣ = n!/(r!(n − r)!) |
+   | পুনরাবৃত্তিসহ (ক্রম গুরুত্বপূর্ণ) | r টি ঘর, প্রতিটিতে n টি পছন্দ | nʳ |
 
    </blockquote>
    </details>
@@ -3652,36 +3749,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 27.** Each of the 3 positions can be filled with any of the 3 letters (repetition allowed), so there are 3 × 3 × 3 = 3³ = 27 words.
+   **সঠিক উত্তর: (c) 27।** তিনটি ঘরের প্রতিটিতে A, B, C — এই 3টি অক্ষরের যেকোনোটি বসানো যায় (পুনরাবৃত্তি চলবে), তাই মোট শব্দ 3 × 3 × 3 = 3³ = 27টি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Step 1: First letter: A, B or C → 3 choices.
+   ধাপ ১: প্রথম অক্ষর A, B বা C হতে পারে → 3 ভাবে।
 
-   Step 2: Second letter: repetition is allowed, so again 3 choices.
+   ধাপ ২: দ্বিতীয় অক্ষর — একই অক্ষর আবার নেওয়া যাবে, তাই এখানেও 3 ভাবে।
 
-   Step 3: Third letter: again 3 choices.
+   ধাপ ৩: তৃতীয় অক্ষর — আবারও 3 ভাবে।
 
-   By the multiplication principle: 3 × 3 × 3 = **27**. Words like AAA, ABA and CCB are all allowed.
+   গুণন নীতি (multiplication principle) অনুযায়ী মোট 3 × 3 × 3 = **27**। AAA, ABA, CCB — এরকম সব শব্দই গণনায় আসবে।
 
-   General rule: r positions filled from n objects with repetition gives **nʳ** arrangements.
+   সাধারণ নিয়ম: n টি জিনিস থেকে r টি ঘর পূরণ করতে হলে, আর পুনরাবৃত্তি চললে, মোট সাজানোর উপায় **nʳ**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 6 = 3! is the count **without** repetition (ABC, ACB, BAC, BCA, CAB, CBA).
-   - (b) 9 = 3² would be 2-letter words with repetition.
-   - (d) 3 counts only the words with all three letters the same (AAA, BBB, CCC).
+   - (a) 6 = 3! — এটি পুনরাবৃত্তি **ছাড়া** শব্দের সংখ্যা (ABC, ACB, BAC, BCA, CAB, CBA)।
+   - (b) 9 = 3² — পুনরাবৃত্তিসহ 2 অক্ষরের শব্দ হলে এই উত্তর আসত।
+   - (d) 3 — শুধু তিন অক্ষরই একই এমন শব্দ গুনলে (AAA, BBB, CCC) এটি আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Arrange r out of n objects | Count |
+   | n টি জিনিস থেকে r টি সাজানো | সংখ্যা |
    |---|---|
-   | With repetition | nʳ |
-   | Without repetition | ⁿPᵣ = n!/(n − r)! |
-   | All n, without repetition | n! |
+   | পুনরাবৃত্তিসহ | nʳ |
+   | পুনরাবৃত্তি ছাড়া | ⁿPᵣ = n!/(n − r)! |
+   | n টির সবগুলো, পুনরাবৃত্তি ছাড়া | n! |
 
-   - 3-letter words from A, B, C: 27 with repetition, 6 without.
-   - 4-digit PINs from 0–9 with repetition: 10⁴ = 10,000.
+   - A, B, C দিয়ে 3 অক্ষরের শব্দ: পুনরাবৃত্তিসহ 27টি, পুনরাবৃত্তি ছাড়া 6টি।
+   - 0–9 অঙ্ক দিয়ে 4 অঙ্কের PIN (পুনরাবৃত্তিসহ): 10⁴ = 10,000টি।
 
    </blockquote>
    </details>
@@ -3698,30 +3795,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 60.** The hundreds place has 5 choices, the tens place 4 (one digit is used), the units place 3, so 5 × 4 × 3 = 60.
+   **সঠিক উত্তর: (a) 60।** শতকের ঘরে 5টি অঙ্কের যেকোনোটি বসতে পারে, দশকের ঘরে বাকি 4টির একটি, আর এককের ঘরে বাকি 3টির একটি — তাই 5 × 4 × 3 = 60।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Digits available: 1, 2, 3, 4, 5. No repetition is allowed, and 0 is not in the list, so there is no "leading zero" problem.
+   হাতে আছে 1, 2, 3, 4, 5 — এই পাঁচটি অঙ্ক। পুনরাবৃত্তি চলবে না, আর তালিকায় 0 নেই, তাই প্রথম ঘরে 0 বসে যাওয়ার ঝামেলাও নেই।
 
-   - Step 1: Hundreds digit: 5 choices.
-   - Step 2: Tens digit: 4 choices (any digit except the one already used).
-   - Step 3: Units digit: 3 choices.
+   - ধাপ ১: শতকের ঘর: 5 ভাবে।
+   - ধাপ ২: দশকের ঘর: 4 ভাবে (আগে ব্যবহার করা অঙ্কটি বাদ)।
+   - ধাপ ৩: এককের ঘর: 3 ভাবে।
 
-   Total = 5 × 4 × 3 = **60**. This is the permutation ⁵P₃ = 5!/(5 − 3)! = 120/2 = 60.
+   মোট = 5 × 4 × 3 = **60**। এটিই বিন্যাস (permutation) ⁵P₃ = 5!/(5 − 3)! = 120/2 = 60।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) 125 = 5³ is the count **with** repetition allowed.
-   - (c) 20 is ⁵P₂ (2-digit numbers without repetition).
-   - (d) 10 is ⁵C₃, the number of ways to **choose** 3 digits when order does not matter. Each choice can be arranged in 3! = 6 ways, and 10 × 6 = 60.
+   - (b) 125 = 5³ — পুনরাবৃত্তি **চললে** এই সংখ্যা আসত।
+   - (c) 20 = ⁵P₂ — এটি পুনরাবৃত্তি ছাড়া 2 অঙ্কের সংখ্যার হিসাব।
+   - (d) 10 = ⁵C₃ — ক্রম না ধরে শুধু 3টি অঙ্ক **বাছাই** করার উপায়। প্রতিটি বাছাইকে 3! = 6 ভাবে সাজানো যায়, তাই 10 × 6 = 60।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - ⁿPᵣ = ⁿCᵣ × r! (permutations = combinations × arrangements).
-   - If 0 is among the digits, the first place cannot be 0. Example: 3-digit numbers from 0–9 without repetition = 9 × 9 × 8 = 648.
-   - With repetition from 1–5: 5³ = 125.
-   - How many of the 60 are even? The units digit must be 2 or 4 (2 choices), then 4 × 3 for the rest: 2 × 4 × 3 = 24.
+   - ⁿPᵣ = ⁿCᵣ × r! (বিন্যাস = সমাবেশ × সাজানোর উপায়)।
+   - অঙ্কের মধ্যে 0 থাকলে প্রথম ঘরে 0 বসানো যাবে না। যেমন 0–9 দিয়ে পুনরাবৃত্তি ছাড়া 3 অঙ্কের সংখ্যা = 9 × 9 × 8 = 648টি।
+   - 1–5 দিয়ে পুনরাবৃত্তিসহ: 5³ = 125টি।
+   - এই 60টির মধ্যে জোড় সংখ্যা কয়টি? এককের ঘরে 2 বা 4 বসবে (2 ভাবে), বাকি দুই ঘর 4 × 3 ভাবে: 2 × 4 × 3 = 24টি।
 
    </blockquote>
    </details>
@@ -3738,31 +3835,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) P(A|B) = P(A ∩ B)/P(B).** This is the definition of *conditional probability*, so it is true for any two events A and B, as long as P(B) > 0. (The "∩n" in the printed option is a typo for ∩.)
+   **সঠিক উত্তর: (c) P(A|B) = P(A ∩n B)/P(B)।** এটি শর্তসাপেক্ষ সম্ভাবনার (conditional probability) সংজ্ঞা, তাই P(B) > 0 হলে যেকোনো দুটি ঘটনা A ও B-র জন্যই এটি সত্য। (অপশনে ছাপা "∩n" আসলে মুদ্রণ ভুল; হবে ∩, অর্থাৎ P(A|B) = P(A ∩ B)/P(B)।)
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   *Conditional probability* P(A|B) means "the chance that A happens, given that B has already happened". Once we know B happened, B becomes our new, smaller sample space. Out of B, only the part that is also in A counts. So we divide the probability of the overlap, P(A ∩ B), by P(B). This is a definition, so it needs no extra condition about A and B.
+   P(A|B) মানে "B ঘটে গেছে — এটা জানার পর A ঘটার সম্ভাবনা"। B ঘটেছে জানলে পুরো নমুনা ক্ষেত্র (sample space) ছোট হয়ে শুধু B-তে নেমে আসে। B-র ভেতরে যে অংশটুকু A-তেও পড়ে, শুধু সেটুকুই আমাদের কাজের। তাই দুটির সাধারণ অংশের সম্ভাবনা P(A ∩ B)-কে P(B) দিয়ে ভাগ করি। এটি একটি সংজ্ঞা, তাই A ও B নিয়ে আলাদা কোনো শর্ত লাগে না।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) P(A ∩ B) = P(A)P(B) is true only when A and B are *independent* (one does not affect the other). It is not true for any two events.
-   - (b) P(A ∪ B) = P(A) + P(B) is true only when A and B are *mutually exclusive* (they cannot happen together, so P(A ∩ B) = 0).
-   - (d) In general P(A ∪ B) ≤ P(A) + P(B). Equality is possible (mutually exclusive events), so "strictly less than" is not always true.
+   - (a) P(A ∩ B) = P(A)P(B) — শুধু তখনই সত্য যখন A ও B স্বাধীন (independent), অর্থাৎ একটি অন্যটিকে প্রভাবিত করে না। যেকোনো দুটি ঘটনার জন্য নয়।
+   - (b) P(A ∪ B) = P(A) + P(B) — শুধু তখনই সত্য যখন A ও B পরস্পর বর্জনশীল (mutually exclusive), অর্থাৎ একসাথে ঘটতে পারে না, তাই P(A ∩ B) = 0।
+   - (d) সাধারণভাবে P(A ∪ B) ≤ P(A) + P(B)। সমান হওয়াও সম্ভব (পরস্পর বর্জনশীল ঘটনায়), তাই "সবসময় ছোট" কথাটি সত্য নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Formula | When it holds |
+   | নিয়ম | সূত্র | কখন খাটে |
    |---|---|---|
-   | Addition rule | P(A ∪ B) = P(A) + P(B) − P(A ∩ B) | always |
-   | Mutually exclusive | P(A ∪ B) = P(A) + P(B) | P(A ∩ B) = 0 |
-   | Independent | P(A ∩ B) = P(A)·P(B) | A, B independent |
-   | Conditional | P(A\|B) = P(A ∩ B)/P(B) | P(B) > 0 |
-   | Multiplication rule | P(A ∩ B) = P(B)·P(A\|B) | always |
-   | Bayes' theorem | P(A\|B) = P(B\|A)·P(A)/P(B) | P(B) > 0 |
+   | যোগের নিয়ম (addition rule) | P(A ∪ B) = P(A) + P(B) − P(A ∩ B) | সবসময় |
+   | পরস্পর বর্জনশীল | P(A ∪ B) = P(A) + P(B) | P(A ∩ B) = 0 হলে |
+   | স্বাধীন ঘটনা | P(A ∩ B) = P(A)·P(B) | A, B স্বাধীন হলে |
+   | শর্তসাপেক্ষ | P(A\|B) = P(A ∩ B)/P(B) | P(B) > 0 হলে |
+   | গুণের নিয়ম (multiplication rule) | P(A ∩ B) = P(B)·P(A\|B) | সবসময় |
+   | Bayes' theorem | P(A\|B) = P(B\|A)·P(A)/P(B) | P(B) > 0 হলে |
 
-   - If A and B are independent, then P(A|B) = P(A).
-   - In general P(A|B) ≠ P(B|A).
+   - A ও B স্বাধীন হলে P(A|B) = P(A)।
+   - সাধারণভাবে P(A|B) ≠ P(B|A)।
 
    </blockquote>
    </details>
@@ -3779,37 +3876,37 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 1/2.** Two balls drawn one after another (without putting the first back) are the same as choosing 2 balls out of 25. Favourable picks are 10 × 15 = 150 out of C(25, 2) = 300, so the probability is 150/300 = 1/2.
+   **সঠিক উত্তর: (c) 1/2।** একটির পর একটি বল তোলা (প্রথমটি ফেরত না রেখে) আর 25টি থেকে একসাথে 2টি বাছাই করা একই কথা। অনুকূল উপায় 10 × 15 = 150, মোট উপায় C(25, 2) = 300, তাই সম্ভাবনা 150/300 = 1/2।
 
-   **Step-by-step**
+   **ধাপে ধাপে সমাধান:**
 
-   Total balls = 10 white + 15 black = 25.
+   মোট বল = 10টি সাদা + 15টি কালো = 25টি।
 
-   Method 1 (combinations):
+   পদ্ধতি ১ (সমাবেশ বা combination দিয়ে):
 
-   - Total ways to pick 2 balls: C(25, 2) = (25 × 24)/2 = 300.
-   - Ways to pick 1 white and 1 black: C(10, 1) × C(15, 1) = 10 × 15 = 150.
-   - P = 150/300 = **1/2**.
+   - 2টি বল তোলার মোট উপায়: C(25, 2) = (25 × 24)/2 = 300।
+   - 1টি সাদা ও 1টি কালো তোলার উপায়: C(10, 1) × C(15, 1) = 10 × 15 = 150।
+   - P = 150/300 = **1/2**।
 
-   Method 2 (draw by draw, without replacement): the order can be White-then-Black or Black-then-White.
+   পদ্ধতি ২ (একটি একটি করে, ফেরত না রেখে): আগে সাদা পরে কালো, অথবা আগে কালো পরে সাদা — দুই রকমই হতে পারে।
 
-   - P(W then B) = 10/25 × 15/24 = 150/600
-   - P(B then W) = 15/25 × 10/24 = 150/600
-   - Sum = 300/600 = **1/2**.
+   - P(আগে সাদা, পরে কালো) = 10/25 × 15/24 = 150/600
+   - P(আগে কালো, পরে সাদা) = 15/25 × 10/24 = 150/600
+   - যোগফল = 300/600 = **1/2**।
 
-   Both methods agree.
+   দুই পদ্ধতিতেই একই উত্তর।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 2/3, (b) 4/5 and (d) 1/3 come from no correct counting. Note that drawing *with* replacement would give 2 × 10/25 × 15/25 = 12/25, which is not an option either. So the question means without replacement.
+   - (a) 2/3, (b) 4/5 ও (d) 1/3 — কোনো সঠিক গণনা থেকেই এগুলো আসে না। খেয়াল করুন, বল ফেরত রেখে (with replacement) তুললে উত্তর হতো 2 × 10/25 × 15/25 = 12/25, সেটিও অপশনে নেই। তাই প্রশ্নে ফেরত না রেখে তোলার কথাই বোঝানো হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - "Drawn in succession" or "drawn together" without replacement gives the same answer as choosing a group: use C(n, r).
-   - P(both white) = C(10,2)/C(25,2) = 45/300 = 3/20.
-   - P(both black) = C(15,2)/C(25,2) = 105/300 = 7/20.
-   - Check: 3/20 + 7/20 + 1/2 = 1. The three cases (WW, BB, one of each) cover everything.
-   - With replacement, each draw is independent: multiply the single-draw probabilities.
+   - "একটির পর একটি" বা "একসাথে" — ফেরত না রেখে তুললে দুটোর উত্তর একই, দল বাছাইয়ের মতো C(n, r) ব্যবহার করুন।
+   - P(দুটিই সাদা) = C(10,2)/C(25,2) = 45/300 = 3/20।
+   - P(দুটিই কালো) = C(15,2)/C(25,2) = 105/300 = 7/20।
+   - যাচাই: 3/20 + 7/20 + 1/2 = 1। তিনটি ক্ষেত্র (সাদা-সাদা, কালো-কালো, একটি করে) মিলে সব সম্ভাবনা ঢেকে দেয়।
+   - ফেরত রেখে তুললে প্রতিটি তোলা স্বাধীন — আলাদা আলাদা সম্ভাবনা গুণ করুন।
 
    </blockquote>
    </details>
@@ -3826,37 +3923,37 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 11/36.** Use the complement: P(at least one 6) = 1 − P(no 6 at all) = 1 − (5/6 × 5/6) = 1 − 25/36 = 11/36.
+   **সঠিক উত্তর: (d) 11/36।** পূরক (complement) দিয়ে করলে সহজ: P(অন্তত একটি 6) = 1 − P(কোনোটিতেই 6 নেই) = 1 − (5/6 × 5/6) = 1 − 25/36 = 11/36।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   When two dice are thrown, there are 6 × 6 = 36 equally likely outcomes. "At least one 6" means one die shows 6, or the other, or both. Counting this directly is easy to get wrong, so we use the *complement rule*: P(event) = 1 − P(event does not happen).
+   দুটি ছক্কা একসাথে ছুড়লে 6 × 6 = 36টি সমান সম্ভাব্য ফলাফল হয়। "অন্তত একটি 6" মানে একটিতে 6, বা অন্যটিতে 6, বা দুটিতেই 6। সরাসরি গুনতে গেলে ভুল হওয়ার সুযোগ বেশি, তাই পূরক নিয়ম (complement rule) ব্যবহার করি: P(ঘটনা) = 1 − P(ঘটনাটি না ঘটা)।
 
-   - A single die does not show 6 with probability 5/6.
-   - The two dice are independent, so P(neither shows 6) = 5/6 × 5/6 = 25/36.
-   - P(at least one 6) = 1 − 25/36 = **11/36**.
+   - একটি ছক্কায় 6 না পড়ার সম্ভাবনা 5/6।
+   - দুটি ছক্কা স্বাধীন, তাই P(কোনোটিতেই 6 নেই) = 5/6 × 5/6 = 25/36।
+   - P(অন্তত একটি 6) = 1 − 25/36 = **11/36**।
 
-   Direct check: the outcomes with a 6 are (6,1)…(6,6) = 6 outcomes, plus (1,6)…(5,6) = 5 more. Total 11 out of 36.
+   সরাসরি যাচাই: প্রথম ছক্কায় 6 — (6,1)…(6,6) মোট 6টি; দ্বিতীয়টিতে 6 কিন্তু প্রথমটিতে নয় — (1,6)…(5,6) আরও 5টি। মোট 36টির মধ্যে 11টি।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 1/36 is the chance of getting a 6 on **both** dice, i.e. (6,6) only.
-   - (b) 1/3 = 12/36 counts (6,6) twice (6 + 6 = 12).
-   - (c) 25/36 is the chance of getting **no** 6.
+   - (a) 1/36 — **দুটিতেই** 6 পড়ার সম্ভাবনা, অর্থাৎ শুধু (6,6)।
+   - (b) 1/3 = 12/36 — এখানে (6,6) দুইবার গোনা হয়েছে (6 + 6 = 12)।
+   - (c) 25/36 — **একটিতেও** 6 না পড়ার সম্ভাবনা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Two dice question | Answer |
+   | দুটি ছক্কার প্রশ্ন | উত্তর |
    |---|---|
-   | Total outcomes | 36 |
-   | Both show 6 | 1/36 |
-   | At least one 6 | 11/36 |
-   | No 6 | 25/36 |
-   | Doublet (same number) | 6/36 = 1/6 |
-   | Sum = 7 (most likely sum) | 6/36 = 1/6 |
-   | Sum = 2 or sum = 12 | 1/36 each |
+   | মোট ফলাফল | 36 |
+   | দুটিতেই 6 | 1/36 |
+   | অন্তত একটি 6 | 11/36 |
+   | কোনোটিতেই 6 নেই | 25/36 |
+   | দুটিতে একই সংখ্যা (doublet) | 6/36 = 1/6 |
+   | যোগফল 7 (সবচেয়ে সম্ভাব্য যোগফল) | 6/36 = 1/6 |
+   | যোগফল 2 বা যোগফল 12 | প্রতিটি 1/36 |
 
-   - "At least one" questions are almost always fastest with 1 − P(none).
+   - "অন্তত একটি" ধরনের প্রশ্নে প্রায় সবসময় 1 − P(একটিও না) সবচেয়ে দ্রুত।
 
    </blockquote>
    </details>
@@ -3873,30 +3970,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 4/52 × 3/51.** The top card is an ace with probability 4/52. After that, only 3 aces remain among the other 51 cards, so the bottom card is an ace with probability 3/51.
+   **সঠিক উত্তর: (c) 4/52 × 3/51।** উপরের কার্ডটি টেক্কা (ace) হওয়ার সম্ভাবনা 4/52। তারপর বাকি 51টি কার্ডে টেক্কা থাকে মাত্র 3টি, তাই নিচের কার্ডটি টেক্কা হওয়ার সম্ভাবনা 3/51।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A shuffled deck is just a random arrangement of 52 cards. The top and bottom cards are two different cards, so they behave like two cards drawn *without replacement*. The second event depends on the first, so we use the multiplication rule for dependent events:
+   শাফল করা তাস মানে 52টি কার্ডের একটি এলোমেলো বিন্যাস। উপরের ও নিচের কার্ড দুটি আলাদা কার্ড, তাই এরা ফেরত না রেখে (without replacement) তোলা দুটি কার্ডের মতোই আচরণ করে। দ্বিতীয় ঘটনা প্রথমটির ওপর নির্ভরশীল, তাই নির্ভরশীল ঘটনার গুণের নিয়ম খাটাই:
 
-   P(top ace and bottom ace) = P(top ace) × P(bottom ace | top ace) = 4/52 × 3/51 = 12/2652 = **1/221**.
+   P(উপরে টেক্কা ও নিচে টেক্কা) = P(উপরে টেক্কা) × P(নিচে টেক্কা | উপরে টেক্কা) = 4/52 × 3/51 = 12/2652 = **1/221**।
 
-   Another way: choose the 2 positions' cards from 52. Ways to have both aces = C(4, 2) = 6, total = C(52, 2) = 1326. 6/1326 = 1/221. Same answer.
+   অন্যভাবে: দুই অবস্থানের জন্য 52টি থেকে 2টি কার্ড বাছাই। দুটিই টেক্কা হওয়ার উপায় C(4, 2) = 6, মোট উপায় C(52, 2) = 1326। 6/1326 = 1/221 — একই উত্তর।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 4/52 × 4/52 treats the deck as if the first ace were put back (with replacement). One card cannot be both top and bottom.
-   - (b) 4/52 × 3/52 removes the ace but forgets that only 51 cards are left.
-   - (d) 4/52 × 4/51 keeps 4 aces even though one ace is already on top.
+   - (a) 4/52 × 4/52 — যেন প্রথম টেক্কাটি আবার তাসে ফেরত রাখা হয়েছে (with replacement)। কিন্তু একই কার্ড উপরে ও নিচে দুই জায়গায় থাকতে পারে না।
+   - (b) 4/52 × 3/52 — টেক্কা একটি কমানো হয়েছে, কিন্তু মোট কার্ড যে 51টি বাকি, তা ভুলে গেছে।
+   - (d) 4/52 × 4/51 — একটি টেক্কা উপরে চলে গেলেও এখানে 4টি টেক্কাই ধরা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - A standard deck: 52 cards, 4 suits (2 red, 2 black), 13 cards per suit, 4 aces, 12 face cards (J, Q, K).
-   - P(one card is an ace) = 4/52 = 1/13.
-   - P(two cards both aces, without replacement) = 1/221.
-   - P(two cards both aces, with replacement) = (1/13)² = 1/169.
-   - P(a face card) = 12/52 = 3/13.
-   - Without replacement, reduce both the "good" count and the total by one each time.
+   - এক প্যাকেট তাস: 52টি কার্ড, 4টি স্যুট (2টি লাল, 2টি কালো), প্রতি স্যুটে 13টি কার্ড, 4টি টেক্কা, 12টি ছবির কার্ড (J, Q, K)।
+   - P(একটি কার্ড টেক্কা) = 4/52 = 1/13।
+   - P(দুটি কার্ডই টেক্কা, ফেরত না রেখে) = 1/221।
+   - P(দুটি কার্ডই টেক্কা, ফেরত রেখে) = (1/13)² = 1/169।
+   - P(ছবির কার্ড) = 12/52 = 3/13।
+   - ফেরত না রেখে তুললে প্রতিবার "অনুকূল" সংখ্যা ও মোট সংখ্যা — দুটোই 1 করে কমান।
 
    </blockquote>
    </details>
@@ -3918,33 +4015,33 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 1.** Let Pr(E₁) = Pr(E₂) = p. Independence gives Pr(E₁ ∩ E₂) = p², so p + p − p² = 1, which means (p − 1)² = 0 and p = 1. (This is GATE CSE 2000; the "E," in the question is a typo for E₁, E₂.)
+   **সঠিক উত্তর: (d) 1।** ধরি Pr(E₁) = Pr(E₂) = p। স্বাধীন বলে Pr(E₁ ∩ E₂) = p², তাই p + p − p² = 1, অর্থাৎ (p − 1)² = 0, তাই p = 1। (এটি GATE CSE 2000-এর প্রশ্ন; প্রশ্নে লেখা "E," আসলে E₁, E₂-এর মুদ্রণ ভুল।)
 
-   **Step-by-step**
+   **ধাপে ধাপে সমাধান:**
 
-   Step 1: The addition rule for any two events is
-   Pr(E₁ ∪ E₂) = Pr(E₁) + Pr(E₂) − Pr(E₁ ∩ E₂).
+   ধাপ ১: যেকোনো দুটি ঘটনার জন্য যোগের নিয়ম:
+   Pr(E₁ ∪ E₂) = Pr(E₁) + Pr(E₂) − Pr(E₁ ∩ E₂)।
 
-   Step 2: E₁ and E₂ are *independent*, so Pr(E₁ ∩ E₂) = Pr(E₁) × Pr(E₂) = p × p = p².
+   ধাপ ২: E₁ ও E₂ স্বাধীন (independent), তাই Pr(E₁ ∩ E₂) = Pr(E₁) × Pr(E₂) = p × p = p²।
 
-   Step 3: Put in the given values: 1 = p + p − p², so p² − 2p + 1 = 0.
+   ধাপ ৩: দেওয়া মানগুলো বসাই: 1 = p + p − p², অর্থাৎ p² − 2p + 1 = 0।
 
-   Step 4: Factor: (p − 1)² = 0, so p = **1**.
+   ধাপ ৪: উৎপাদকে ভাঙি: (p − 1)² = 0, তাই p = **1**।
 
-   Check: with p = 1, Pr(E₁ ∪ E₂) = 1 + 1 − 1 = 1. Correct.
+   যাচাই: p = 1 হলে Pr(E₁ ∪ E₂) = 1 + 1 − 1 = 1। মিলে গেছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 0: then Pr(E₁ ∪ E₂) = 0 + 0 − 0 = 0, not 1.
-   - (b) 1/4: 1/4 + 1/4 − 1/16 = 7/16, not 1.
-   - (c) 1/2: 1/2 + 1/2 − 1/4 = 3/4, not 1.
+   - (a) 0: তাহলে Pr(E₁ ∪ E₂) = 0 + 0 − 0 = 0, 1 নয়।
+   - (b) 1/4: 1/4 + 1/4 − 1/16 = 7/16, 1 নয়।
+   - (c) 1/2: 1/2 + 1/2 − 1/4 = 3/4, 1 নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Independent: Pr(A ∩ B) = Pr(A)·Pr(B). Mutually exclusive: Pr(A ∩ B) = 0.
-   - Two events with non-zero probability cannot be both independent and mutually exclusive.
-   - If A and B are independent, then A and B′ (complement of B), A′ and B, and A′ and B′ are also independent.
-   - For independent events: Pr(A ∪ B) = 1 − Pr(A′)·Pr(B′). Here that is 1 − (1 − p)² = 1, which again forces p = 1.
+   - স্বাধীন ঘটনা: Pr(A ∩ B) = Pr(A)·Pr(B)। পরস্পর বর্জনশীল ঘটনা: Pr(A ∩ B) = 0।
+   - শূন্য নয় এমন সম্ভাবনার দুটি ঘটনা একই সাথে স্বাধীন ও পরস্পর বর্জনশীল হতে পারে না।
+   - A ও B স্বাধীন হলে A ও B′ (B-র পূরক), A′ ও B, এবং A′ ও B′ — এরাও স্বাধীন।
+   - স্বাধীন ঘটনার জন্য: Pr(A ∪ B) = 1 − Pr(A′)·Pr(B′)। এখানে 1 − (1 − p)² = 1, যা থেকেও p = 1 আসে।
 
    </blockquote>
    </details>
@@ -3961,33 +4058,33 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 10.** Picking 2 shirts is a selection, so order does not matter. Use a combination: C(5, 2) = 10.
+   **সঠিক উত্তর: (a) 10।** 2টি শার্ট বেছে নেওয়া মানে বাছাই — এখানে ক্রমের কোনো গুরুত্ব নেই। তাই সমাবেশ (combination) ব্যবহার করি: C(5, 2) = 10।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *combination* counts the ways to choose r items from n items when the order is not important. Choosing shirt A then shirt B is the same choice as B then A.
+   n টি জিনিস থেকে r টি বেছে নেওয়ার উপায় যখন ক্রম গুরুত্বপূর্ণ নয়, তখন তা গুনতে সমাবেশ ব্যবহার হয়। আগে শার্ট A পরে শার্ট B নেওয়া, আর আগে B পরে A নেওয়া — একই বাছাই।
 
    C(n, r) = n! / (r! × (n − r)!)
 
-   C(5, 2) = 5! / (2! × 3!) = (5 × 4) / (2 × 1) = 20 / 2 = **10**.
+   C(5, 2) = 5! / (2! × 3!) = (5 × 4) / (2 × 1) = 20 / 2 = **10**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) 25 = 5 × 5 allows the same shirt to be picked twice and counts order.
-   - (c) 5 is the number of ways to choose only 1 shirt.
-   - (d) 20 = P(5, 2) is a *permutation*. It counts ordered picks (first shirt, second shirt), so every pair is counted twice.
+   - (b) 25 = 5 × 5 — এখানে একই শার্ট দুবার নেওয়া চলছে, আবার ক্রমও গোনা হচ্ছে।
+   - (c) 5 — মাত্র 1টি শার্ট বাছাইয়ের উপায়।
+   - (d) 20 = P(5, 2) — এটি বিন্যাস (permutation)। এখানে প্রথম শার্ট, দ্বিতীয় শার্ট — এভাবে ক্রমসহ গোনা হয়, ফলে প্রতিটি জোড়া দুবার গোনা পড়ে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Idea | Formula | Example (n = 5, r = 2) |
+   | ধারণা | সূত্র | উদাহরণ (n = 5, r = 2) |
    |---|---|---|
-   | Permutation (order matters) | P(n, r) = n!/(n − r)! | 20 |
-   | Combination (order does not matter) | C(n, r) = n!/(r!(n − r)!) | 10 |
-   | Link between them | P(n, r) = r! × C(n, r) | 20 = 2 × 10 |
+   | বিন্যাস (ক্রম গুরুত্বপূর্ণ) | P(n, r) = n!/(n − r)! | 20 |
+   | সমাবেশ (ক্রম গুরুত্বপূর্ণ নয়) | C(n, r) = n!/(r!(n − r)!) | 10 |
+   | দুটির সম্পর্ক | P(n, r) = r! × C(n, r) | 20 = 2 × 10 |
 
-   - C(n, r) = C(n, n − r), so C(5, 2) = C(5, 3) = 10.
-   - C(n, 0) = C(n, n) = 1, and C(n, 1) = n.
-   - Key words: "arrange", "order", "rank" → permutation; "choose", "select", "committee", "team" → combination.
+   - C(n, r) = C(n, n − r), তাই C(5, 2) = C(5, 3) = 10।
+   - C(n, 0) = C(n, n) = 1, এবং C(n, 1) = n।
+   - চেনার কৌশল: "সাজানো", "ক্রম", "র‍্যাংক" (arrange, order, rank) → বিন্যাস; "বাছাই", "নির্বাচন", "কমিটি", "দল" (choose, select, committee, team) → সমাবেশ।
 
    </blockquote>
    </details>
@@ -4004,39 +4101,39 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: none of the options — the true count is 8.** The book's answer (c) 7 forgets the string 0000, which has no 1s at all and so certainly has "no two ones together".
+   **সঠিক উত্তর: কোনো অপশনই সঠিক নয় — আসল সংখ্যা 8।** বইয়ের উত্তর (c) 7-এ 0000 স্ট্রিংটি বাদ পড়েছে। এতে একটিও 1 নেই, তাই "পাশাপাশি দুটি 1 নেই" শর্তটি এটি অবশ্যই মানে।
 
-   **Step-by-step (list them all)**
+   **ধাপে ধাপে সমাধান (সবগুলো লিখে দেখি):**
 
-   A length-4 bit string has 2⁴ = 16 possibilities. Keep only those where no "11" appears.
+   4 দৈর্ঘ্যের bit string মোট 2⁴ = 16টি। এর মধ্যে যেগুলোতে কোথাও "11" নেই, শুধু সেগুলো রাখব।
 
-   | Number of 1s | Valid strings | Count |
+   | কয়টি 1 আছে | বৈধ স্ট্রিং | সংখ্যা |
    |---|---|---|
    | 0 | 0000 | 1 |
    | 1 | 1000, 0100, 0010, 0001 | 4 |
    | 2 | 1010, 1001, 0101 | 3 |
-   | 3 or 4 | impossible (some two 1s must touch) | 0 |
-   | **Total** | | **8** |
+   | 3 বা 4 | অসম্ভব (কোনো দুটি 1 পাশাপাশি পড়বেই) | 0 |
+   | **মোট** | | **8** |
 
-   **Fibonacci shortcut**
+   **Fibonacci দিয়ে শর্টকাট:**
 
-   Let a(n) be the number of valid strings of length n. A valid string either ends in 0 (anything valid of length n − 1 before it) or ends in "01" (anything valid of length n − 2 before it). So a(n) = a(n − 1) + a(n − 2), with a(1) = 2 and a(2) = 3. Then a(3) = 5 and a(4) = 8. These are Fibonacci numbers: a(n) = F(n + 2).
+   ধরি a(n) = n দৈর্ঘ্যের বৈধ স্ট্রিংয়ের সংখ্যা। একটি বৈধ স্ট্রিং হয় 0 দিয়ে শেষ হয় (তার আগে n − 1 দৈর্ঘ্যের যেকোনো বৈধ স্ট্রিং), নয়তো "01" দিয়ে শেষ হয় (তার আগে n − 2 দৈর্ঘ্যের যেকোনো বৈধ স্ট্রিং)। তাই a(n) = a(n − 1) + a(n − 2), যেখানে a(1) = 2 এবং a(2) = 3। তাহলে a(3) = 5 এবং a(4) = 8। এগুলো Fibonacci সংখ্যা: a(n) = F(n + 2)।
 
-   **Why the printed options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 1 and (d) 4 are far too small.
-   - (b) 5 is the answer for length 3, not length 4.
-   - (c) 7 is only right if you exclude 0000, i.e. if the question asked for strings with *at least one* 1. As printed, the question does not say that, so 8 is the correct count. In an exam, choose (c) only if 8 is missing and the examiner clearly meant "at least one 1".
+   - (a) 1 ও (d) 4 — অনেক কম।
+   - (b) 5 — এটি 3 দৈর্ঘ্যের স্ট্রিংয়ের উত্তর, 4 দৈর্ঘ্যের নয়।
+   - (c) 7 — শুধু 0000 বাদ দিলে এটি আসে, অর্থাৎ প্রশ্নে যদি "*অন্তত একটি* 1 থাকতে হবে" বলা থাকত। ছাপা প্রশ্নে এমন কিছু বলা নেই, তাই সঠিক সংখ্যা 8। পরীক্ষায় 8 অপশনে না থাকলে, এবং প্রশ্নকর্তা স্পষ্টতই "অন্তত একটি 1" বোঝাতে চাইলে, তখনই (c) বেছে নিন।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Length n | 1 | 2 | 3 | 4 | 5 | 6 |
+   | দৈর্ঘ্য n | 1 | 2 | 3 | 4 | 5 | 6 |
    |---|---|---|---|---|---|---|
-   | Strings with no two adjacent 1s | 2 | 3 | 5 | 8 | 13 | 21 |
+   | পাশাপাশি দুটি 1 নেই এমন স্ট্রিং | 2 | 3 | 5 | 8 | 13 | 21 |
 
-   - Total bit strings of length n = 2ⁿ.
-   - Strings of length n with exactly k ones = C(n, k).
-   - Exactly k ones with no two adjacent = C(n − k + 1, k). For n = 4, k = 2: C(3, 2) = 3.
+   - n দৈর্ঘ্যের মোট bit string = 2ⁿ।
+   - n দৈর্ঘ্যে ঠিক k টি 1 আছে এমন স্ট্রিং = C(n, k)।
+   - ঠিক k টি 1, কিন্তু কোনো দুটি পাশাপাশি নয় = C(n − k + 1, k)। n = 4, k = 2 হলে: C(3, 2) = 3।
 
    </blockquote>
    </details>
@@ -4053,31 +4150,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 3/4.** Two coins give 4 equally likely outcomes: HH, HT, TH, TT. Three of them (HH, HT, TH) have at least one Head, so P = 3/4.
+   **সঠিক উত্তর: (c) 3/4।** দুটি মুদ্রা ছুড়লে 4টি সমান সম্ভাব্য ফলাফল: HH, HT, TH, TT। এর মধ্যে 3টিতে (HH, HT, TH) অন্তত একটি Head আছে, তাই P = 3/4।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *sample space* is the list of all possible outcomes. For two coins it has 2 × 2 = 4 outcomes. Only TT has no Head.
+   সম্ভাব্য সব ফলাফলের তালিকাকে বলে নমুনা ক্ষেত্র (sample space)। দুটি মুদ্রার ক্ষেত্রে এতে 2 × 2 = 4টি ফলাফল। শুধু TT-তে কোনো Head নেই।
 
-   - Direct count: favourable = 3, total = 4, so P = 3/4.
-   - Complement: P(at least one H) = 1 − P(no H) = 1 − P(TT) = 1 − 1/4 = **3/4**.
+   - সরাসরি গুনে: অনুকূল = 3, মোট = 4, তাই P = 3/4।
+   - পূরক দিয়ে: P(অন্তত একটি H) = 1 − P(একটিও H নয়) = 1 − P(TT) = 1 − 1/4 = **3/4**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 1/4 is P(two Heads) or P(no Head).
-   - (b) 1/2 is P(exactly one Head) — HT and TH, 2 out of 4.
-   - (d) 1 would mean a Head is certain, but TT is possible.
+   - (a) 1/4 — দুটিই Head পড়ার, বা একটিও Head না পড়ার সম্ভাবনা।
+   - (b) 1/2 — ঠিক একটি Head পড়ার সম্ভাবনা (HT ও TH, 4টির মধ্যে 2টি)।
+   - (d) 1 — মানে Head পড়া নিশ্চিত, কিন্তু TT-ও তো হতে পারে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Coins tossed | Total outcomes | P(at least one H) | P(exactly one H) | P(all H) |
+   | কয়টি মুদ্রা | মোট ফলাফল | P(অন্তত একটি H) | P(ঠিক একটি H) | P(সবগুলো H) |
    |---|---|---|---|---|
    | 1 | 2 | 1/2 | 1/2 | 1/2 |
    | 2 | 4 | 3/4 | 2/4 = 1/2 | 1/4 |
    | 3 | 8 | 7/8 | 3/8 | 1/8 |
    | n | 2ⁿ | 1 − 1/2ⁿ | n/2ⁿ | 1/2ⁿ |
 
-   - P(exactly k heads in n tosses) = C(n, k)/2ⁿ.
+   - n বার ছুড়লে ঠিক k টি Head পড়ার সম্ভাবনা = C(n, k)/2ⁿ।
 
    </blockquote>
    </details>
@@ -4096,30 +4193,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 0.008.** 0.2 × 0.2 × 0.2 = 0.008, because 2 × 2 × 2 = 8 and the three factors have 1 + 1 + 1 = 3 decimal places in total.
+   **সঠিক উত্তর: (c) 0.008।** 0.2 × 0.2 × 0.2 = 0.008, কারণ 2 × 2 × 2 = 8, আর তিনটি সংখ্যায় দশমিকের পরে মোট 1 + 1 + 1 = 3টি অঙ্ক।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   To multiply decimals, multiply the numbers as if there were no decimal point, then count the total decimal places in all the factors and put that many places in the answer.
+   দশমিক সংখ্যা গুণ করার নিয়ম: প্রথমে দশমিক বিন্দু না ধরে সাধারণ সংখ্যার মতো গুণ করুন। তারপর সবগুলো সংখ্যায় দশমিকের পরে মোট কয়টি অঙ্ক আছে গুনুন, উত্তরে ঠিক ততগুলো ঘর রেখে দশমিক বসান।
 
-   - 2 × 2 × 2 = 8.
-   - Each 0.2 has 1 decimal place, so the total is 3.
-   - 8 with 3 decimal places = 0.008.
+   - 2 × 2 × 2 = 8।
+   - প্রতিটি 0.2-তে দশমিকের পরে 1টি অঙ্ক, মোট 3টি।
+   - 8-এ দশমিকের পরে 3 ঘর = 0.008।
 
-   Fraction check: 0.2 = 1/5, so (1/5)³ = 1/125 = 0.008.
+   ভগ্নাংশে যাচাই: 0.2 = 1/5, তাই (1/5)³ = 1/125 = 0.008।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 0.8 uses only 1 decimal place.
-   - (b) 0.08 uses only 2 decimal places (this is 0.2 × 0.4, not 0.2³).
-   - (d) 0.0008 uses 4 decimal places.
+   - (a) 0.8 — দশমিকের পরে মাত্র 1 ঘর ধরা হয়েছে।
+   - (b) 0.08 — মাত্র 2 ঘর ধরা হয়েছে (এটি 0.2 × 0.4, 0.2³ নয়)।
+   - (d) 0.0008 — 4 ঘর ধরা হয়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - (0.1)² = 0.01, (0.1)³ = 0.001.
-   - (0.2)² = 0.04, (0.3)² = 0.09, (0.3)³ = 0.027.
-   - (0.5)² = 0.25, (0.5)³ = 0.125.
-   - Squaring a decimal doubles its decimal places; cubing triples them.
+   - (0.1)² = 0.01, (0.1)³ = 0.001।
+   - (0.2)² = 0.04, (0.3)² = 0.09, (0.3)³ = 0.027।
+   - (0.5)² = 0.25, (0.5)³ = 0.125।
+   - দশমিক সংখ্যার বর্গ করলে দশমিকের পরের ঘর দ্বিগুণ হয়, ঘন করলে তিনগুণ।
 
    </blockquote>
    </details>
@@ -4136,30 +4233,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 72.** 72 is the smallest number that 12, 18 and 24 all divide exactly: 72 ÷ 12 = 6, 72 ÷ 18 = 4, 72 ÷ 24 = 3.
+   **সঠিক উত্তর: (c) 72।** 12, 18 ও 24 — তিনটি দিয়েই নিঃশেষে বিভাজ্য সবচেয়ে ছোট সংখ্যা 72: 72 ÷ 12 = 6, 72 ÷ 18 = 4, 72 ÷ 24 = 3।
 
-   **Why it is right (prime factor method)**
+   **কেন এটিই সঠিক (মৌলিক উৎপাদক পদ্ধতি):**
 
-   The *LCM* (Least Common Multiple) is the smallest number that is a multiple of every given number. Write each number as a product of primes and take the **highest power** of each prime.
+   ল.সা.গু. (LCM, Least Common Multiple) হলো সেই ক্ষুদ্রতম সংখ্যা, যা প্রদত্ত প্রতিটি সংখ্যার গুণিতক। প্রতিটি সংখ্যাকে মৌলিক উৎপাদকে ভাঙুন, তারপর প্রতিটি মৌলিক সংখ্যার **সর্বোচ্চ ঘাত** নিন।
 
    - 12 = 2² × 3
    - 18 = 2 × 3²
    - 24 = 2³ × 3
 
-   Highest powers: 2³ and 3². LCM = 8 × 9 = **72**.
+   সর্বোচ্চ ঘাত: 2³ ও 3²। ল.সা.গু. = 8 × 9 = **72**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 36: 36 ÷ 24 = 1.5, not a whole number.
-   - (b) 48: 48 ÷ 18 is not a whole number.
-   - (d) 96: 96 ÷ 18 is not a whole number. (Also, even a common multiple would not be the *least* one.)
+   - (a) 36: 36 ÷ 24 = 1.5, পূর্ণসংখ্যা নয়।
+   - (b) 48: 48 ÷ 18 পূর্ণসংখ্যা নয়।
+   - (d) 96: 96 ÷ 18 পূর্ণসংখ্যা নয়। (তাছাড়া কোনো সাধারণ গুণিতক হলেও সেটি *ক্ষুদ্রতম* হতো না।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - HCF/GCD: take the **lowest** power of the common primes. HCF(12, 18, 24) = 2 × 3 = 6.
-   - For **two** numbers only: LCM × HCF = product of the numbers. Example: LCM(12, 18) × HCF(12, 18) = 36 × 6 = 216 = 12 × 18.
-   - The LCM is always a multiple of the largest number; the HCF always divides the smallest number.
-   - LCM of fractions = LCM of numerators / HCF of denominators.
+   - গ.সা.গু. (HCF/GCD): সাধারণ মৌলিক উৎপাদকগুলোর **সর্বনিম্ন** ঘাত নিন। গ.সা.গু.(12, 18, 24) = 2 × 3 = 6।
+   - শুধু **দুটি** সংখ্যার ক্ষেত্রে: ল.সা.গু. × গ.সা.গু. = সংখ্যা দুটির গুণফল। যেমন ল.সা.গু.(12, 18) × গ.সা.গু.(12, 18) = 36 × 6 = 216 = 12 × 18।
+   - ল.সা.গু. সবসময় সবচেয়ে বড় সংখ্যাটির গুণিতক; গ.সা.গু. সবসময় সবচেয়ে ছোট সংখ্যাটিকে ভাগ করে।
+   - ভগ্নাংশের ল.সা.গু. = লবগুলোর ল.সা.গু. / হরগুলোর গ.সা.গু.।
 
    </blockquote>
    </details>
@@ -4176,31 +4273,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 97.** 97 has no divisor other than 1 and itself. The other three numbers are composite: 51 = 3 × 17, 87 = 3 × 29, 91 = 7 × 13.
+   **সঠিক উত্তর: (d) 97।** 97-এর 1 ও 97 ছাড়া আর কোনো উৎপাদক নেই। বাকি তিনটি যৌগিক সংখ্যা: 51 = 3 × 17, 87 = 3 × 29, 91 = 7 × 13।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *prime number* is a whole number greater than 1 with exactly two divisors: 1 and itself. To test a number n, you only need to try prime divisors up to √n. For 97, √97 ≈ 9.8, so try 2, 3, 5 and 7:
+   মৌলিক সংখ্যা (prime number) হলো 1-এর চেয়ে বড় এমন পূর্ণসংখ্যা, যার ঠিক দুটি উৎপাদক: 1 ও সংখ্যাটি নিজে। কোনো সংখ্যা n মৌলিক কি না দেখতে √n পর্যন্ত মৌলিক সংখ্যাগুলো দিয়ে ভাগ করে দেখলেই যথেষ্ট। 97-এর ক্ষেত্রে √97 ≈ 9.8, তাই 2, 3, 5 ও 7 দিয়ে দেখি:
 
-   - 97 is odd → not divisible by 2.
-   - Digit sum 9 + 7 = 16 → not divisible by 3.
-   - It does not end in 0 or 5 → not divisible by 5.
-   - 7 × 13 = 91, 7 × 14 = 98 → not divisible by 7.
+   - 97 বিজোড় → 2 দিয়ে বিভাজ্য নয়।
+   - অঙ্কগুলোর যোগফল 9 + 7 = 16 → 3 দিয়ে বিভাজ্য নয়।
+   - শেষ অঙ্ক 0 বা 5 নয় → 5 দিয়ে বিভাজ্য নয়।
+   - 7 × 13 = 91, 7 × 14 = 98 → 7 দিয়েও বিভাজ্য নয়।
 
-   So 97 is prime.
+   সুতরাং 97 মৌলিক।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 51: digit sum 6, so divisible by 3 → 51 = 3 × 17.
-   - (b) 87: digit sum 15, so divisible by 3 → 87 = 3 × 29.
-   - (c) 91: 91 = 7 × 13. This is a classic trap because it "looks" prime.
+   - (a) 51: অঙ্কের যোগফল 6, তাই 3 দিয়ে বিভাজ্য → 51 = 3 × 17।
+   - (b) 87: অঙ্কের যোগফল 15, তাই 3 দিয়ে বিভাজ্য → 87 = 3 × 29।
+   - (c) 91: 91 = 7 × 13। দেখতে মৌলিক মনে হয় বলে এটি একটি পরিচিত ফাঁদ।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Primes up to 100: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 — there are **25**.
-   - 2 is the only even prime. 1 is neither prime nor composite.
-   - Common "fake primes": 51, 57 (3 × 19), 87, 91, 119 (7 × 17), 133 (7 × 19).
-   - Divisible by 3 if the digit sum is divisible by 3.
+   - 100 পর্যন্ত মৌলিক সংখ্যা: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 — মোট **25টি**।
+   - 2 একমাত্র জোড় মৌলিক সংখ্যা। 1 মৌলিকও নয়, যৌগিকও নয়।
+   - যেগুলো দেখতে মৌলিক কিন্তু আসলে নয়: 51, 57 (3 × 19), 87, 91, 119 (7 × 17), 133 (7 × 19)।
+   - অঙ্কগুলোর যোগফল 3 দিয়ে বিভাজ্য হলে সংখ্যাটিও 3 দিয়ে বিভাজ্য।
 
    </blockquote>
    </details>
@@ -4217,29 +4314,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 5.** By BODMAS, division and multiplication come before addition and subtraction: 5 + (5 ÷ 5) × 5 − 5 = 5 + 1 × 5 − 5 = 5 + 5 − 5 = 5.
+   **সঠিক উত্তর: (b) 5।** BODMAS নিয়মে যোগ-বিয়োগের আগে ভাগ ও গুণ করতে হয়: 5 + (5 ÷ 5) × 5 − 5 = 5 + 1 × 5 − 5 = 5 + 5 − 5 = 5।
 
-   **Step-by-step**
+   **ধাপে ধাপে সমাধান:**
 
-   *BODMAS* (Brackets, Orders, Division, Multiplication, Addition, Subtraction) tells us the order of operations. Division and multiplication have equal rank and are done **left to right**. Addition and subtraction also have equal rank and are done left to right.
+   BODMAS (Brackets, Orders, Division, Multiplication, Addition, Subtraction) আমাদের বলে দেয় কোন কাজ আগে করতে হবে। ভাগ ও গুণের গুরুত্ব সমান, এগুলো **বাম থেকে ডানে** করতে হয়। যোগ ও বিয়োগেরও গুরুত্ব সমান, এগুলোও বাম থেকে ডানে।
 
-   Step 1: 5 ÷ 5 = 1 → expression becomes 5 + 1 × 5 − 5.
+   ধাপ ১: 5 ÷ 5 = 1 → রাশিটি হয় 5 + 1 × 5 − 5।
 
-   Step 2: 1 × 5 = 5 → expression becomes 5 + 5 − 5.
+   ধাপ ২: 1 × 5 = 5 → রাশিটি হয় 5 + 5 − 5।
 
-   Step 3: 5 + 5 = 10, then 10 − 5 = **5**.
+   ধাপ ৩: 5 + 5 = 10, তারপর 10 − 5 = **5**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 0 comes from doing 5 × 5 − 5 first in a wrong order, or from working strictly right to left.
-   - (c) 25 comes from ignoring the leading "5 +" and the final "− 5" in odd ways.
-   - (d) 10 comes from forgetting the final "− 5".
+   - (a) 0 — কাজগুলো ভুল ক্রমে করলে এমন উত্তর আসে (যেমন আগে 5 × 5 − 5 করে ফেলা)। সঠিক নিয়মে 0 আসে না।
+   - (c) 25 — শুরুর "5 +" আর শেষের "− 5" এলোমেলোভাবে বাদ দিলে এটি আসে।
+   - (d) 10 — শেষের "− 5" ভুলে গেলে এটি আসে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - BODMAS = PEMDAS (Parentheses, Exponents, Multiplication/Division, Addition/Subtraction). Same rule, different name.
-   - "Division before multiplication" is a myth: they have equal priority and go left to right. Example: 8 ÷ 2 × 4 = 4 × 4 = 16, not 1.
-   - Most programming languages (C, Java, Python) follow the same precedence: `*`, `/`, `%` before `+`, `-`, left to right.
+   - BODMAS আর PEMDAS (Parentheses, Exponents, Multiplication/Division, Addition/Subtraction) একই নিয়ম, শুধু নাম আলাদা।
+   - "গুণের আগে ভাগ" — এটি একটি ভুল ধারণা। দুটির গুরুত্ব সমান, বাম থেকে ডানে করতে হয়। যেমন 8 ÷ 2 × 4 = 4 × 4 = 16, 1 নয়।
+   - বেশিরভাগ প্রোগ্রামিং ভাষাতেও (C, Java, Python) একই অগ্রাধিকার: `*`, `/`, `%` আগে, `+`, `-` পরে, বাম থেকে ডানে।
 
    </blockquote>
    </details>
@@ -4256,28 +4353,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 0.04.** 0.04 × 0.04 = 0.0016, so √0.0016 = 0.04.
+   **সঠিক উত্তর: (b) 0.04।** 0.04 × 0.04 = 0.0016, তাই √0.0016 = 0.04।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Write the decimal as a fraction: 0.0016 = 16/10000. Then
+   দশমিককে ভগ্নাংশে লিখি: 0.0016 = 16/10000। তাহলে
 
-   √(16/10000) = √16 / √10000 = 4 / 100 = **0.04**.
+   √(16/10000) = √16 / √10000 = 4 / 100 = **0.04**।
 
-   Decimal-place rule: the number under the root has 4 decimal places, and the square root has half as many, i.e. 2 decimal places. √16 = 4, so with 2 decimal places we get 0.04.
+   দশমিকের ঘরের নিয়ম: বর্গমূলের নিচের সংখ্যায় দশমিকের পরে 4টি অঙ্ক, বর্গমূলে থাকবে তার অর্ধেক, অর্থাৎ 2টি। √16 = 4, তাই দশমিকের পরে 2 ঘর রেখে পাই 0.04।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 0.4: 0.4 × 0.4 = 0.16, not 0.0016.
-   - (c) 0.004: 0.004 × 0.004 = 0.000016.
-   - (d) 4: 4 × 4 = 16.
+   - (a) 0.4: 0.4 × 0.4 = 0.16, 0.0016 নয়।
+   - (c) 0.004: 0.004 × 0.004 = 0.000016।
+   - (d) 4: 4 × 4 = 16।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - A decimal must have an **even** number of decimal places to have an exact square root this way (add a 0 if needed: 0.9 = 0.90).
-   - √0.01 = 0.1, √0.0001 = 0.01, √0.0016 = 0.04, √0.0081 = 0.09.
-   - √0.16 = 0.4, √1.44 = 1.2, √0.000144 = 0.012.
-   - Quick check: always square your answer to see if you get back the original number.
+   - এভাবে নির্ভুল বর্গমূল পেতে দশমিকের পরে **জোড়** সংখ্যক অঙ্ক থাকতে হবে (দরকার হলে একটি 0 বসান: 0.9 = 0.90)।
+   - √0.01 = 0.1, √0.0001 = 0.01, √0.0016 = 0.04, √0.0081 = 0.09।
+   - √0.16 = 0.4, √1.44 = 1.2, √0.000144 = 0.012।
+   - দ্রুত যাচাই: উত্তরটির বর্গ করে দেখুন মূল সংখ্যা ফিরে আসে কি না।
 
    </blockquote>
    </details>
@@ -4294,21 +4391,21 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 24.** 1 hour = 60 minutes, and 2/5 of 60 = (60 ÷ 5) × 2 = 12 × 2 = 24 minutes.
+   **সঠিক উত্তর: (c) 24।** 1 ঘণ্টা = 60 মিনিট, আর 60-এর 2/5 = (60 ÷ 5) × 2 = 12 × 2 = 24 মিনিট।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   "A fraction **of** a quantity" means multiply the fraction by the quantity. First find 1/5 of an hour (60 ÷ 5 = 12 minutes), then take 2 of those parts (2 × 12 = 24 minutes).
+   "কোনো রাশির ভগ্নাংশ অংশ" মানে ভগ্নাংশটিকে রাশিটি দিয়ে গুণ করা। আগে এক ঘণ্টার 1/5 বের করি (60 ÷ 5 = 12 মিনিট), তারপর এমন 2টি অংশ নিই (2 × 12 = 24 মিনিট)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 12 is only 1/5 of an hour.
-   - (b) 20 is 1/3 of an hour.
-   - (d) 30 is 1/2 of an hour.
+   - (a) 12 — এটি ঘণ্টার মাত্র 1/5।
+   - (b) 20 — এটি ঘণ্টার 1/3।
+   - (d) 30 — এটি ঘণ্টার 1/2।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fraction of an hour | Minutes |
+   | ঘণ্টার ভগ্নাংশ | মিনিট |
    |---|---|
    | 1/4 | 15 |
    | 1/3 | 20 |
@@ -4316,8 +4413,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | 1/2 | 30 |
    | 3/4 | 45 |
 
-   - 1 hour = 60 minutes = 3600 seconds; 1 day = 1440 minutes = 86400 seconds.
-   - To change minutes to hours, divide by 60: 24 min = 24/60 = 2/5 hour.
+   - 1 ঘণ্টা = 60 মিনিট = 3600 সেকেন্ড; 1 দিন = 1440 মিনিট = 86400 সেকেন্ড।
+   - মিনিটকে ঘণ্টায় নিতে 60 দিয়ে ভাগ করুন: 24 মিনিট = 24/60 = 2/5 ঘণ্টা।
 
    </blockquote>
    </details>
@@ -4334,25 +4431,25 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 7.** 7 has exactly two divisors, 1 and 7, so it is prime. 4, 6 and 9 all have more divisors.
+   **সঠিক উত্তর: (d) 7।** 7-এর উৎপাদক ঠিক দুটি — 1 ও 7, তাই এটি মৌলিক। 4, 6 ও 9-এর উৎপাদক এর চেয়ে বেশি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *prime number* is a whole number greater than 1 that can be divided exactly only by 1 and itself. A *composite number* is a number greater than 1 that has at least one more divisor.
+   মৌলিক সংখ্যা (prime number) হলো 1-এর চেয়ে বড় এমন পূর্ণসংখ্যা, যাকে শুধু 1 ও সংখ্যাটি নিজে দিয়েই নিঃশেষে ভাগ করা যায়। যৌগিক সংখ্যা (composite number) হলো 1-এর চেয়ে বড় এমন সংখ্যা, যার অন্তত আরও একটি উৎপাদক আছে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 4 = 2 × 2 → divisors 1, 2, 4. Composite.
-   - (b) 6 = 2 × 3 → divisors 1, 2, 3, 6. Composite.
-   - (c) 9 = 3 × 3 → divisors 1, 3, 9. Composite. (Being odd does not make a number prime.)
+   - (a) 4 = 2 × 2 → উৎপাদক 1, 2, 4। যৌগিক।
+   - (b) 6 = 2 × 3 → উৎপাদক 1, 2, 3, 6। যৌগিক।
+   - (c) 9 = 3 × 3 → উৎপাদক 1, 3, 9। যৌগিক। (বিজোড় হলেই কোনো সংখ্যা মৌলিক হয় না।)
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Primes below 20: 2, 3, 5, 7, 11, 13, 17, 19 (8 primes).
-   - 1 is neither prime nor composite. 2 is the smallest and the only even prime.
-   - *Co-prime* (relatively prime) numbers have HCF = 1, e.g. 8 and 9, even though neither is prime.
-   - *Twin primes* differ by 2: (3, 5), (5, 7), (11, 13), (17, 19).
-   - There are 25 primes below 100.
+   - 20-এর নিচে মৌলিক সংখ্যা: 2, 3, 5, 7, 11, 13, 17, 19 (মোট 8টি)।
+   - 1 মৌলিকও নয়, যৌগিকও নয়। 2 সবচেয়ে ছোট এবং একমাত্র জোড় মৌলিক সংখ্যা।
+   - সহমৌলিক (co-prime বা relatively prime) সংখ্যার গ.সা.গু. = 1, যেমন 8 ও 9 — যদিও এদের কোনোটিই মৌলিক নয়।
+   - যমজ মৌলিক (twin primes) — যাদের পার্থক্য 2: (3, 5), (5, 7), (11, 13), (17, 19)।
+   - 100-এর নিচে মৌলিক সংখ্যা মোট 25টি।
 
    </blockquote>
    </details>
@@ -4371,36 +4468,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 6.** The numbers below 9 that share no common factor with 9 are 1, 2, 4, 5, 7, 8 — six numbers. So φ(9) = 6.
+   **সঠিক উত্তর: (b) 6।** 9-এর চেয়ে ছোট যেসব সংখ্যার সাথে 9-এর কোনো সাধারণ উৎপাদক নেই, সেগুলো হলো 1, 2, 4, 5, 7, 8 — মোট ছয়টি। তাই φ(9) = 6।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   *Euler's totient function* φ(n) counts the positive integers up to n that are *co-prime* to n (their GCD with n is 1).
+   Euler's totient function φ(n) গোনে n পর্যন্ত কয়টি ধনাত্মক পূর্ণসংখ্যা n-এর সহমৌলিক (co-prime), অর্থাৎ n-এর সাথে যাদের গ.সা.গু. 1।
 
-   9 = 3², so a number is co-prime to 9 exactly when it is not a multiple of 3.
+   9 = 3², তাই কোনো সংখ্যা 9-এর সহমৌলিক হবে ঠিক তখনই, যখন সেটি 3-এর গুণিতক নয়।
 
-   - Numbers 1 to 8: 1, 2, 3, 4, 5, 6, 7, 8.
-   - Remove multiples of 3 (3 and 6): left with 1, 2, 4, 5, 7, 8 → **6** numbers.
+   - 1 থেকে 8: 1, 2, 3, 4, 5, 6, 7, 8।
+   - 3-এর গুণিতক (3 ও 6) বাদ দিলে থাকে 1, 2, 4, 5, 7, 8 → **6**টি সংখ্যা।
 
-   Formula check: for a prime power, φ(pᵏ) = pᵏ − pᵏ⁻¹. So φ(3²) = 9 − 3 = 6.
+   সূত্রে যাচাই: মৌলিক সংখ্যার ঘাতের ক্ষেত্রে φ(pᵏ) = pᵏ − pᵏ⁻¹। তাই φ(3²) = 9 − 3 = 6।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 3 counts the multiples of 3 up to 9 (3, 6, 9), the opposite of what φ counts.
-   - (c) 4 and (d) 5 do not match any correct count.
+   - (a) 3 — এটি 9 পর্যন্ত 3-এর গুণিতকের সংখ্যা (3, 6, 9), φ যা গোনে ঠিক তার উল্টো।
+   - (c) 4 ও (d) 5 — কোনো সঠিক গণনার সাথেই মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Case | Formula | Example |
+   | ক্ষেত্র | সূত্র | উদাহরণ |
    |---|---|---|
-   | p is prime | φ(p) = p − 1 | φ(7) = 6 |
-   | Prime power | φ(pᵏ) = pᵏ − pᵏ⁻¹ | φ(8) = 8 − 4 = 4 |
-   | Co-prime m, n | φ(mn) = φ(m)·φ(n) | φ(15) = 2 × 4 = 8 |
-   | General | φ(n) = n × Π(1 − 1/p) | φ(12) = 12 × 1/2 × 2/3 = 4 |
+   | p মৌলিক | φ(p) = p − 1 | φ(7) = 6 |
+   | মৌলিক সংখ্যার ঘাত | φ(pᵏ) = pᵏ − pᵏ⁻¹ | φ(8) = 8 − 4 = 4 |
+   | m, n সহমৌলিক | φ(mn) = φ(m)·φ(n) | φ(15) = 2 × 4 = 8 |
+   | সাধারণ সূত্র | φ(n) = n × Π(1 − 1/p) | φ(12) = 12 × 1/2 × 2/3 = 4 |
 
-   - φ(1) = 1.
-   - In RSA, φ(n) = (p − 1)(q − 1) for n = p × q.
-   - Euler's theorem: if gcd(a, n) = 1, then a^φ(n) ≡ 1 (mod n).
+   - φ(1) = 1।
+   - RSA-তে n = p × q হলে φ(n) = (p − 1)(q − 1)।
+   - Euler's theorem: gcd(a, n) = 1 হলে a^φ(n) ≡ 1 (mod n)।
 
    </blockquote>
    </details>
@@ -4417,27 +4514,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 6.** The divisors of 12 are 1, 2, 3, 4, 6, 12 and those of 18 are 1, 2, 3, 6, 9, 18. The largest one in both lists is 6.
+   **সঠিক উত্তর: (a) 6।** 12-এর উৎপাদক 1, 2, 3, 4, 6, 12; আর 18-এর উৎপাদক 1, 2, 3, 6, 9, 18। দুই তালিকাতেই আছে এমন সবচেয়ে বড় সংখ্যা 6।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *GCD* (Greatest Common Divisor), also called HCF, is the largest number that divides both numbers exactly.
+   গ.সা.গু. (GCD, Greatest Common Divisor; একে HCF-ও বলে) হলো সেই বৃহত্তম সংখ্যা, যা দুটি সংখ্যাকেই নিঃশেষে ভাগ করে।
 
-   Prime factor method: 12 = 2² × 3 and 18 = 2 × 3². Take the **lowest** power of each common prime: 2¹ × 3¹ = **6**.
+   মৌলিক উৎপাদক পদ্ধতি: 12 = 2² × 3 এবং 18 = 2 × 3²। প্রতিটি সাধারণ মৌলিক সংখ্যার **সর্বনিম্ন** ঘাত নিই: 2¹ × 3¹ = **6**।
 
-   Euclid's algorithm (repeated remainder): GCD(18, 12) → 18 mod 12 = 6 → GCD(12, 6) → 12 mod 6 = 0 → answer **6**.
+   Euclid's algorithm (বারবার ভাগশেষ নেওয়া): GCD(18, 12) → 18 mod 12 = 6 → GCD(12, 6) → 12 mod 6 = 0 → উত্তর **6**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) 12 does not divide 18.
-   - (c) 3 and (d) 2 are common divisors, but not the *greatest* one.
+   - (b) 12 দিয়ে 18 নিঃশেষে ভাগ হয় না।
+   - (c) 3 ও (d) 2 — দুটিই সাধারণ উৎপাদক, কিন্তু *বৃহত্তম* নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - GCD × LCM = product of the two numbers: 6 × 36 = 216 = 12 × 18. So LCM(12, 18) = 36.
-   - Euclid's algorithm: GCD(a, b) = GCD(b, a mod b), stop when the remainder is 0.
-   - If GCD(a, b) = 1, a and b are *co-prime*.
-   - GCD of fractions = GCD of numerators / LCM of denominators.
+   - গ.সা.গু. × ল.সা.গু. = সংখ্যা দুটির গুণফল: 6 × 36 = 216 = 12 × 18। তাই ল.সা.গু.(12, 18) = 36।
+   - Euclid's algorithm: GCD(a, b) = GCD(b, a mod b); ভাগশেষ 0 হলে থামুন।
+   - GCD(a, b) = 1 হলে a ও b সহমৌলিক (co-prime)।
+   - ভগ্নাংশের গ.সা.গু. = লবগুলোর গ.সা.গু. / হরগুলোর ল.সা.গু.।
 
    </blockquote>
    </details>
@@ -4456,29 +4553,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) Frame.** A cover goes around and protects a book; in the same way, a frame goes around and protects a painting.
+   **সঠিক উত্তর: (d) Frame।** মলাট (cover) যেমন বইকে চারপাশ থেকে ঘিরে রাখে ও রক্ষা করে, ফ্রেমও তেমনি ছবিকে ঘিরে রাখে ও রক্ষা করে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   In an *analogy* question "A : B :: C : ?", first find the relationship between A and B, then apply the same relationship to C. Here the relationship is "outer covering / border of". A book is enclosed by its cover, and a painting is enclosed by its frame.
+   "A : B :: C : ?" ধরনের সাদৃশ্য (analogy) প্রশ্নে আগে A আর B-র মধ্যে সম্পর্কটি খুঁজে বের করুন, তারপর একই সম্পর্ক C-র ওপর খাটান। এখানে সম্পর্কটি হলো "বাইরের আবরণ বা সীমানা"। বই ঘেরা থাকে মলাটে, আর ছবি (painting) ঘেরা থাকে ফ্রেমে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) Example has no link to a painting.
-   - (b) Wall is where a painting hangs, not what surrounds it. That would match "Book : Shelf".
-   - (c) Color is what a painting is made with. That would match "Book : Ink" or "Book : Words".
+   - (a) Example (উদাহরণ) — ছবির সাথে এর কোনো সম্পর্ক নেই।
+   - (b) Wall (দেয়াল) — এখানে ছবি টাঙানো হয়, এটি ছবিকে ঘিরে রাখে না। এটি মিলত "Book : Shelf"-এর সাথে।
+   - (c) Color (রং) — এটি দিয়ে ছবি আঁকা হয়। এটি মিলত "Book : Ink" বা "Book : Words"-এর সাথে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Relationship type | Example |
+   | সম্পর্কের ধরন | উদাহরণ |
    |---|---|
-   | Covering / enclosure | Book : Cover :: Painting : Frame; Letter : Envelope |
-   | Tool : action | Pen : Write :: Knife : Cut |
-   | Worker : tool | Carpenter : Saw :: Tailor : Needle |
-   | Part : whole | Page : Book :: Petal : Flower |
-   | Product : raw material | Paper : Wood :: Cloth : Cotton |
+   | আবরণ / ঘিরে রাখা | Book : Cover :: Painting : Frame; Letter : Envelope |
+   | যন্ত্র : কাজ | Pen : Write :: Knife : Cut |
+   | কারিগর : যন্ত্র | Carpenter : Saw :: Tailor : Needle |
+   | অংশ : সমগ্র | Page : Book :: Petal : Flower |
+   | পণ্য : কাঁচামাল | Paper : Wood :: Cloth : Cotton |
 
-   - Always state the relationship in a short sentence ("A is the cover of B") and test every option with that exact sentence.
+   - সম্পর্কটি সবসময় একটি ছোট বাক্যে বলে নিন ("A হলো B-র মলাট"), তারপর ঠিক সেই বাক্য দিয়ে প্রতিটি অপশন যাচাই করুন।
 
    </blockquote>
    </details>
@@ -4495,27 +4592,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 225.** The second number is the square of the first: 12² = 144, so 15² = 225.
+   **সঠিক উত্তর: (d) 225।** দ্বিতীয় সংখ্যাটি প্রথমটির বর্গ: 12² = 144, তাই 15² = 225।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   In a number analogy "a : b :: c : ?", find the rule that turns a into b, then apply it to c. Here 12 × 12 = 144, so the rule is "square the number". Apply it: 15 × 15 = **225**.
+   "a : b :: c : ?" ধরনের সংখ্যার সাদৃশ্যে আগে খুঁজুন কোন নিয়মে a থেকে b হয়েছে, তারপর সেই নিয়ম c-তে খাটান। এখানে 12 × 12 = 144, তাই নিয়মটি হলো "সংখ্যাটির বর্গ করা"। একই নিয়মে: 15 × 15 = **225**।
 
-   Quick way to square a number ending in 5: take the first digit (1), multiply by the next number (2) to get 2, then write 25 after it → 225.
+   5 দিয়ে শেষ হওয়া সংখ্যার বর্গের দ্রুত কৌশল: প্রথম অঙ্কটিকে (1) তার পরের সংখ্যা (2) দিয়ে গুণ করুন, পাবেন 2; এর পরে 25 লিখে দিন → 225।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 215 and (b) 250 are not perfect squares.
-   - (c) 195 = 13 × 15, not 15 × 15.
+   - (a) 215 ও (b) 250 — কোনোটিই পূর্ণবর্গ নয়।
+   - (c) 195 = 13 × 15, 15 × 15 নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
    | n | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
    |---|---|---|---|---|---|---|---|---|---|---|
    | n² | 121 | 144 | 169 | 196 | 225 | 256 | 289 | 324 | 361 | 400 |
 
-   - Common rules in number analogies: square (n²), cube (n³), n² ± 1, n(n + 1), n² + n.
-   - Cubes worth knowing: 2³ = 8, 3³ = 27, 4³ = 64, 5³ = 125, 6³ = 216, 7³ = 343.
+   - সংখ্যার সাদৃশ্যে প্রচলিত নিয়মগুলো: বর্গ (n²), ঘন (n³), n² ± 1, n(n + 1), n² + n।
+   - যে ঘনগুলো জানা থাকা দরকার: 2³ = 8, 3³ = 27, 4³ = 64, 5³ = 125, 6³ = 216, 7³ = 343।
 
    </blockquote>
    </details>
@@ -4532,28 +4629,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 289.** The second number is the square of the first: 13² = 169, so 17² = 289.
+   **সঠিক উত্তর: (d) 289।** দ্বিতীয় সংখ্যাটি প্রথমটির বর্গ: 13² = 169, তাই 17² = 289।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Find the rule linking the first pair: 13 × 13 = 169, so the rule is "square the number". Apply it to 17:
+   প্রথম জোড়ার নিয়মটি খুঁজি: 13 × 13 = 169, অর্থাৎ নিয়মটি "সংখ্যাটির বর্গ করা"। একই নিয়ম 17-এ খাটাই:
 
-   17 × 17 = 17 × 10 + 17 × 7 = 170 + 119 = **289**.
+   17 × 17 = 17 × 10 + 17 × 7 = 170 + 119 = **289**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 259 = 7 × 37, not a square.
-   - (b) 279 is not a perfect square.
-   - (c) 299 = 13 × 23, not a square.
+   - (a) 259 = 7 × 37, পূর্ণবর্গ নয়।
+   - (b) 279 — পূর্ণবর্গ নয়।
+   - (c) 299 = 13 × 23, পূর্ণবর্গ নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
    | n | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 21 | 23 | 25 |
    |---|---|---|---|---|---|---|---|---|---|---|
    | n² | 169 | 196 | 225 | 256 | 289 | 324 | 361 | 441 | 529 | 625 |
 
-   - A perfect square never ends in 2, 3, 7 or 8.
-   - Shortcut: (a + b)² = a² + 2ab + b². Example: 17² = (10 + 7)² = 100 + 140 + 49 = 289.
+   - কোনো পূর্ণবর্গ সংখ্যার শেষ অঙ্ক কখনো 2, 3, 7 বা 8 হয় না।
+   - শর্টকাট: (a + b)² = a² + 2ab + b²। যেমন 17² = (10 + 7)² = 100 + 140 + 49 = 289।
 
    </blockquote>
    </details>
@@ -4570,27 +4667,27 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 42.** The differences between terms are 4, 6, 8, 10, so the next difference is 12 and the next term is 30 + 12 = 42.
+   **সঠিক উত্তর: (c) 42।** পাশাপাশি পদগুলোর পার্থক্য 4, 6, 8, 10; তাই পরের পার্থক্য 12, আর পরের পদ 30 + 12 = 42।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Method 1 (differences): 6 − 2 = 4, 12 − 6 = 6, 20 − 12 = 8, 30 − 20 = 10. The differences grow by 2 each time, so the next one is 12. 30 + 12 = **42**.
+   পদ্ধতি ১ (পার্থক্য দেখে): 6 − 2 = 4, 12 − 6 = 6, 20 − 12 = 8, 30 − 20 = 10। প্রতিবার পার্থক্য 2 করে বাড়ছে, তাই পরের পার্থক্য হবে 12। 30 + 12 = **42**।
 
-   Method 2 (formula): every term is n × (n + 1).
+   পদ্ধতি ২ (সূত্র দিয়ে): প্রতিটি পদ আসলে n × (n + 1)।
 
-   - 1 × 2 = 2, 2 × 3 = 6, 3 × 4 = 12, 4 × 5 = 20, 5 × 6 = 30, **6 × 7 = 42**.
+   - 1 × 2 = 2, 2 × 3 = 6, 3 × 4 = 12, 4 × 5 = 20, 5 × 6 = 30, **6 × 7 = 42**।
 
-   Both methods give the same answer.
+   দুই পদ্ধতিতেই একই উত্তর আসে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 44 would need a difference of 14.
-   - (b) 36 is 6², a different pattern.
-   - (d) 40 would need a difference of 10, repeating the last gap.
+   - (a) 44 — এর জন্য পার্থক্য 14 হতে হতো, কিন্তু নিয়ম অনুযায়ী পার্থক্য 12।
+   - (b) 36 — এটা 6², অর্থাৎ বর্গসংখ্যার আলাদা একটা ধারা; এই ধারার সাথে মেলে না।
+   - (d) 40 — এখানে শেষ পার্থক্য 10-ই আবার যোগ করা হয়েছে, অথচ পার্থক্য প্রতিবার 2 করে বাড়ার কথা।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Pattern | Series |
+   | নিয়ম | ধারা |
    |---|---|
    | n(n + 1) | 2, 6, 12, 20, 30, 42, 56 |
    | n² | 1, 4, 9, 16, 25, 36 |
@@ -4598,7 +4695,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | n² + 1 | 2, 5, 10, 17, 26, 37 |
    | n³ | 1, 8, 27, 64, 125 |
 
-   - First try the differences; if the differences form a simple pattern, extend them.
+   - আগে পদগুলোর পার্থক্য বের করুন; পার্থক্যগুলো কোনো সহজ নিয়ম মানলে সেই নিয়মেই ধারাটা সামনে এগিয়ে নিন।
 
    </blockquote>
    </details>
@@ -4615,31 +4712,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Cut.** A pen is the tool used to write; a knife is the tool used to cut. The relationship is "tool : its main function".
+   **সঠিক উত্তর: (c) Cut।** কলম (Pen) দিয়ে লেখা হয়, আর ছুরি (Knife) দিয়ে কাটা হয়। এখানে সম্পর্কটা হলো "যন্ত্র : তার মূল কাজ"।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   In "A : B :: C : ?", the link between A and B must be the same as the link between C and the answer. "Pen : Write" means "a pen is used for writing". So "Knife : ?" must be "a knife is used for ___" → **cut**.
+   "A : B :: C : ?" ধরনের প্রশ্নে A আর B-এর মধ্যে যে সম্পর্ক, C আর উত্তরের মধ্যেও ঠিক সেই সম্পর্কই থাকতে হবে। "Pen : Write" মানে "কলম দিয়ে লেখা হয়"। তাহলে "Knife : ?" হবে "ছুরি দিয়ে ___ হয়" → **cut** (কাটা)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) Sharp is a *quality* of a knife, not what it is used for.
-   - (b) Steel is the *material* a knife is made of.
-   - (d) Kitchen is the *place* where a knife is often used.
+   - (a) Sharp (ধারালো) — এটা ছুরির একটা *গুণ*, ছুরির কাজ নয়।
+   - (b) Steel (ইস্পাত) — এটা ছুরি যে *উপাদান* দিয়ে তৈরি, সেটা বোঝায়।
+   - (d) Kitchen (রান্নাঘর) — এটা ছুরি সাধারণত যে *জায়গায়* ব্যবহার হয়, সেটা বোঝায়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Tool | Function |
+   | যন্ত্র | কাজ |
    |---|---|
-   | Pen | Write |
-   | Knife | Cut |
-   | Needle | Sew |
-   | Spade | Dig |
-   | Broom | Sweep |
-   | Microscope | Magnify |
-   | Thermometer | Measure temperature |
+   | Pen (কলম) | Write (লেখা) |
+   | Knife (ছুরি) | Cut (কাটা) |
+   | Needle (সুই) | Sew (সেলাই করা) |
+   | Spade (কোদাল) | Dig (খোঁড়া) |
+   | Broom (ঝাড়ু) | Sweep (ঝাড় দেওয়া) |
+   | Microscope (অণুবীক্ষণ যন্ত্র) | Magnify (বড় করে দেখানো) |
+   | Thermometer (থার্মোমিটার যন্ত্র) | Measure temperature (তাপমাত্রা মাপা) |
 
-   - Keep the same *type* of relation: a function-word answer for a function-word pair, not a quality, material or place.
+   - সম্পর্কের *ধরন* একই রাখুন: প্রথম জোড়ায় যদি "কাজ" থাকে, উত্তরেও "কাজ"-ই বেছে নিন; গুণ, উপাদান বা জায়গা নয়।
 
    </blockquote>
    </details>
@@ -4656,30 +4753,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (d) 48.** Each term is one less than a perfect square: 2² − 1, 3² − 1, …, 6² − 1 = 35, so the next term is 7² − 1 = 48.
+   **সঠিক উত্তর: (d) 48।** প্রতিটি পদ একটি পূর্ণবর্গ সংখ্যার চেয়ে 1 কম: 2² − 1, 3² − 1, …, 6² − 1 = 35; তাই পরের পদ 7² − 1 = 48।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Method 1 (formula n² − 1):
+   পদ্ধতি ১ (সূত্র n² − 1):
 
-   - 2² − 1 = 3, 3² − 1 = 8, 4² − 1 = 15, 5² − 1 = 24, 6² − 1 = 35, **7² − 1 = 48**.
+   - 2² − 1 = 3, 3² − 1 = 8, 4² − 1 = 15, 5² − 1 = 24, 6² − 1 = 35, **7² − 1 = 48**।
 
-   Method 2 (differences): 8 − 3 = 5, 15 − 8 = 7, 24 − 15 = 9, 35 − 24 = 11. The differences are odd numbers going up by 2, so the next difference is 13. 35 + 13 = **48**.
+   পদ্ধতি ২ (পার্থক্য দেখে): 8 − 3 = 5, 15 − 8 = 7, 24 − 15 = 9, 35 − 24 = 11। পার্থক্যগুলো বিজোড় সংখ্যা, প্রতিবার 2 করে বাড়ছে; তাই পরের পার্থক্য 13। 35 + 13 = **48**।
 
-   Note: n² − 1 = (n − 1)(n + 1), so the terms are also 1×3, 2×4, 3×5, 4×6, 5×7, 6×8 = 48.
+   লক্ষ করুন: n² − 1 = (n − 1)(n + 1), তাই পদগুলোকে এভাবেও লেখা যায়: 1×3, 2×4, 3×5, 4×6, 5×7, 6×8 = 48।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 46 would need a difference of 11 again.
-   - (b) 50 = 7² + 1, the wrong rule.
-   - (c) 45 does not fit either the formula or the difference pattern.
+   - (a) 46 — এর জন্য পার্থক্য আবার 11 হতে হতো, কিন্তু পরের পার্থক্য 13।
+   - (b) 50 — এটা 7² + 1, অর্থাৎ ভুল নিয়ম (n² + 1) ধরা হয়েছে।
+   - (c) 45 — সূত্র বা পার্থক্যের নিয়ম, কোনোটার সাথেই মেলে না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Differences that go 3, 5, 7, 9, … (odd numbers) mean the series is built on squares.
-   - n² − 1: 3, 8, 15, 24, 35, 48, 63.
-   - n² + 1: 2, 5, 10, 17, 26, 37, 50.
-   - n(n + 1): 2, 6, 12, 20, 30, 42, 56.
+   - পার্থক্য যদি 3, 5, 7, 9, … (বিজোড় সংখ্যা) হয়, বুঝবেন ধারাটা বর্গসংখ্যার উপর দাঁড়িয়ে আছে।
+   - n² − 1: 3, 8, 15, 24, 35, 48, 63।
+   - n² + 1: 2, 5, 10, 17, 26, 37, 50।
+   - n(n + 1): 2, 6, 12, 20, 30, 42, 56।
 
    </blockquote>
    </details>
@@ -4696,29 +4793,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) N.** Each letter is 3 places after the previous one: B(2) → E(5) → H(8) → K(11) → N(14).
+   **সঠিক উত্তর: (c) N।** প্রতিটি অক্ষর আগেরটির চেয়ে 3 ঘর পরে: B(2) → E(5) → H(8) → K(11) → N(14)।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Turn letters into their positions in the alphabet (A = 1, B = 2, …, Z = 26) and look for a number pattern.
+   অক্ষরগুলোকে বর্ণমালায় তাদের অবস্থান-সংখ্যায় বদলে নিন (A = 1, B = 2, …, Z = 26), তারপর সংখ্যার নিয়মটা খুঁজুন।
 
-   | Letter | B | E | H | K | ? |
+   | অক্ষর | B | E | H | K | ? |
    |---|---|---|---|---|---|
-   | Position | 2 | 5 | 8 | 11 | 14 |
+   | অবস্থান | 2 | 5 | 8 | 11 | 14 |
 
-   The gap is always +3, so the next position is 11 + 3 = 14, which is **N**. (K → L, M, N.)
+   প্রতিবার ব্যবধান +3, তাই পরের অবস্থান 11 + 3 = 14, যা হলো **N**। (K → L, M, N।)
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) O = 15 is a jump of +4.
-   - (b) L = 12 is a jump of +1.
-   - (d) M = 13 is a jump of +2.
+   - (a) O = 15 — এখানে লাফ +4, নিয়মের +3 নয়।
+   - (b) L = 12 — এখানে লাফ মাত্র +1।
+   - (d) M = 13 — এখানে লাফ +2।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Use "EJOTY" to find positions fast: E = 5, J = 10, O = 15, T = 20, Y = 25.
-   - Reverse position (Z = 1, A = 26) = 27 − normal position.
-   - Common letter-series gaps: +1, +2, +3, alternating gaps (+1, +2, +1, +2), or two series mixed together (1st, 3rd, 5th letters form one series).
+   - দ্রুত অবস্থান বের করতে "EJOTY" মনে রাখুন: E = 5, J = 10, O = 15, T = 20, Y = 25।
+   - উল্টো দিক থেকে অবস্থান (Z = 1, A = 26) = 27 − সাধারণ অবস্থান।
+   - অক্ষর-ধারায় সাধারণ ব্যবধানগুলো: +1, +2, +3, পালাক্রমে ব্যবধান (+1, +2, +1, +2), অথবা দুটি ধারা মিশিয়ে রাখা (1ম, 3য়, 5ম অক্ষর মিলে একটা ধারা)।
 
    </blockquote>
    </details>
@@ -4737,38 +4834,38 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) x₁ = x₀ − f(x₀)/f′(x₀).** Newton-Raphson draws the tangent line at x₀ and takes the point where that tangent crosses the x-axis as the next, better guess x₁.
+   **সঠিক উত্তর: (b) x1 = x0 - f(x0)/f'(x0)।** Newton-Raphson পদ্ধতিতে x₀ বিন্দুতে বক্ররেখার স্পর্শক (tangent) আঁকা হয়; সেই স্পর্শক x-অক্ষকে যেখানে ছেদ করে, সেটাই পরের ও আরও ভালো অনুমান x₁।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *Newton-Raphson method* is a way to find a *root* of f(x) = 0 (a value of x where the curve touches the x-axis). It starts from a guess x₀ and improves it step by step.
+   *Newton-Raphson পদ্ধতি* দিয়ে f(x) = 0 সমীকরণের *মূল (root)* বের করা হয়, অর্থাৎ x-এর এমন মান যেখানে বক্ররেখা x-অক্ষকে ছোঁয়। একটা প্রাথমিক অনুমান x₀ থেকে শুরু করে ধাপে ধাপে মানটাকে আরও নির্ভুল করা হয়।
 
-   At the point (x₀, f(x₀)) the tangent has slope f′(x₀) (the derivative). The tangent line is y − f(x₀) = f′(x₀)(x − x₀). Put y = 0 to see where it hits the x-axis:
+   (x₀, f(x₀)) বিন্দুতে স্পর্শকের ঢাল হলো f′(x₀), অর্থাৎ অন্তরজ (derivative)। স্পর্শকের সমীকরণ: y − f(x₀) = f′(x₀)(x − x₀)। এটি x-অক্ষকে কোথায় ছেদ করে দেখতে y = 0 বসাই:
 
-   0 − f(x₀) = f′(x₀)(x₁ − x₀) → **x₁ = x₀ − f(x₀)/f′(x₀)**.
+   0 − f(x₀) = f′(x₀)(x₁ − x₀) → **x₁ = x₀ − f(x₀)/f′(x₀)**।
 
-   Repeat with x₁ to get x₂, and so on: xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ).
+   এবার x₁ থেকে একই কাজ করে x₂ পাওয়া যায়, এভাবে চলতে থাকে: xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)।
 
    ![Graph of a curve y = f(x) with the red tangent line at the point (xn, f(xn)) crossing the x-axis at x(n+1), showing how Newton-Raphson moves to the next guess](images/math-newton-raphson-tangent.svg)
-   *Figure: Newton-Raphson step — the tangent at xₙ meets the x-axis at xₙ₊₁. Source: Wikimedia Commons.*
+   *চিত্র: Newton-Raphson-এর একটি ধাপ — xₙ বিন্দুর স্পর্শক x-অক্ষকে xₙ₊₁ বিন্দুতে ছেদ করে, সেটাই পরের অনুমান। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) uses "+" and moves the guess away from the root.
-   - (c) drops x₀, so it gives only the step size, not the new point.
-   - (d) flips the fraction (f′/f instead of f/f′).
+   - (a) এখানে "−"-এর জায়গায় "+" চিহ্ন, ফলে অনুমানটা মূলের দিকে না গিয়ে উল্টো দিকে সরে যায়।
+   - (c) এখানে x₀ বাদ পড়েছে, তাই এটা শুধু ধাপের দৈর্ঘ্য দেয়, নতুন বিন্দু নয়।
+   - (d) ভগ্নাংশটা উল্টে গেছে (f/f′-এর বদলে f′/f)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Method | Needs | Convergence |
+   | পদ্ধতি | কী লাগে | অভিসৃতি (convergence) |
    |---|---|---|
-   | Bisection | f(a), f(b) of opposite signs | linear (slow, always works) |
-   | Regula falsi (false position) | opposite signs | linear (faster than bisection) |
-   | Secant | two starting points, no derivative | super-linear (order ≈ 1.618) |
-   | Newton-Raphson | f′(x), one starting point | quadratic (order 2, fastest) |
+   | Bisection | f(a) ও f(b)-এর চিহ্ন বিপরীত | linear (ধীর, তবে সবসময় কাজ করে) |
+   | Regula falsi (false position) | বিপরীত চিহ্ন | linear (সাধারণত bisection-এর চেয়ে দ্রুত) |
+   | Secant | দুটি শুরুর বিন্দু, অন্তরজ লাগে না | super-linear (মাত্রা ≈ 1.618) |
+   | Newton-Raphson | f′(x), একটি শুরুর বিন্দু | quadratic (মাত্রা 2, সবচেয়ে দ্রুত) |
 
-   - Newton-Raphson fails or struggles when f′(x₀) = 0 (tangent is flat).
-   - For √N, Newton-Raphson gives xₙ₊₁ = (xₙ + N/xₙ)/2.
+   - f′(x₀) = 0 হলে (স্পর্শক সমান্তরাল/চ্যাপ্টা হলে) Newton-Raphson ব্যর্থ হয় বা আটকে যায়।
+   - √N বের করতে Newton-Raphson সূত্রটা দাঁড়ায়: xₙ₊₁ = (xₙ + N/xₙ)/2।
 
    </blockquote>
    </details>
@@ -4785,34 +4882,34 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Have opposite signs.** If f is continuous and f(a) and f(b) have opposite signs (f(a)·f(b) < 0), the curve must cross the x-axis between a and b, so a root lies inside [a, b].
+   **সঠিক উত্তর: (c) Have opposite signs।** f যদি অবিচ্ছিন্ন (continuous) হয় এবং f(a) ও f(b)-এর চিহ্ন বিপরীত হয় (f(a)·f(b) < 0), তাহলে a আর b-এর মাঝে বক্ররেখাকে অবশ্যই x-অক্ষ পার হতে হবে; অর্থাৎ [a, b]-এর ভেতরে একটা মূল আছে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *bisection method* finds a root of f(x) = 0 by repeatedly cutting an interval in half. It is based on the *Intermediate Value Theorem*: a continuous curve that is above the x-axis at one end and below it at the other must cross the axis somewhere in between.
+   *Bisection পদ্ধতি* একটা ব্যবধিকে (interval) বারবার অর্ধেক করে f(x) = 0-এর মূল খুঁজে বের করে। এর ভিত্তি হলো *Intermediate Value Theorem* (মধ্যবর্তী মান উপপাদ্য): একটা অবিচ্ছিন্ন বক্ররেখা এক প্রান্তে x-অক্ষের উপরে আর অন্য প্রান্তে নিচে থাকলে মাঝে কোথাও না কোথাও অক্ষটা পার হবেই।
 
-   Each step:
+   প্রতিটি ধাপে:
 
-   - Find the midpoint c = (a + b)/2.
-   - If f(a)·f(c) < 0, the root is in [a, c]; otherwise it is in [c, b].
-   - Repeat until the interval is small enough.
+   - মধ্যবিন্দু বের করুন: c = (a + b)/2।
+   - f(a)·f(c) < 0 হলে মূলটা [a, c]-এর মধ্যে; না হলে [c, b]-এর মধ্যে।
+   - ব্যবধি যথেষ্ট ছোট না হওয়া পর্যন্ত এভাবে চালিয়ে যান।
 
    ![Bisection method on a falling curve: the interval [a1, b1] with F(a1) above and F(b1) below the x-axis is halved again and again around the root](images/math-bisection-method-sign-change.svg)
-   *Figure: Bisection keeps the half where the sign changes. Source: Wikimedia Commons.*
+   *চিত্র: Bisection প্রতিবার সেই অর্ধেকটা রাখে, যেখানে চিহ্ন বদলায়। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) Equal values (for example both 3) give no sign change, so a root is not guaranteed.
-   - (b) Both positive: the curve may stay above the x-axis the whole time.
-   - (d) Both zero means a and b are already roots; there is nothing to search for, and it is not the starting condition.
+   - (a) Are equal — দুটো মান সমান হলে (যেমন দুটোই 3) চিহ্ন বদলায় না, তাই মূল থাকার নিশ্চয়তা নেই।
+   - (b) Are both positive — দুটোই ধনাত্মক হলে বক্ররেখা পুরো সময় x-অক্ষের উপরেই থেকে যেতে পারে।
+   - (d) Are both zero — দুটোই শূন্য মানে a আর b নিজেরাই মূল; খোঁজার কিছু নেই, আর এটা শুরুর শর্তও নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Condition: f continuous on [a, b] and f(a)·f(b) < 0.
-   - The interval halves each step; after n steps its width is (b − a)/2ⁿ.
-   - Convergence is *linear* (slow) but the method always converges.
-   - No derivative is needed (unlike Newton-Raphson).
-   - Regula falsi uses the same sign condition but cuts at the chord's x-intercept instead of the midpoint.
+   - শর্ত: [a, b]-এ f অবিচ্ছিন্ন এবং f(a)·f(b) < 0।
+   - প্রতি ধাপে ব্যবধি অর্ধেক হয়; n ধাপ পরে এর দৈর্ঘ্য (b − a)/2ⁿ।
+   - অভিসৃতি *linear* (ধীর), কিন্তু পদ্ধতিটা সবসময় মূলের দিকে যায় (converge করে)।
+   - কোনো অন্তরজ লাগে না (Newton-Raphson-এর মতো নয়)।
+   - Regula falsi-তেও একই চিহ্নের শর্ত লাগে, তবে মধ্যবিন্দুর বদলে জ্যা (chord) যেখানে x-অক্ষ ছেদ করে, সেখানে ভাগ করে।
 
    </blockquote>
    </details>
@@ -4829,35 +4926,35 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) Even.** Simpson's 1/3 rule fits one parabola over every **two** sub-intervals (three points), so the sub-intervals must pair up — their number n must be even.
+   **সঠিক উত্তর: (c) Even।** Simpson's 1/3 rule প্রতি **দুটি** উপ-ব্যবধির (sub-interval) উপর একটা করে পরাবৃত্ত (parabola) বসায়, তাই উপ-ব্যবধিগুলো জোড়ায় জোড়ায় মিলতে হবে; অর্থাৎ এদের সংখ্যা n জোড় হতে হবে।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   *Numerical integration* finds the approximate area under a curve. Simpson's 1/3 rule replaces the curve by parabolas. A parabola needs 3 points, and 3 points cover 2 sub-intervals of width h. So the interval [a, b] is split into n equal parts, taken two at a time. If n were odd, one strip would be left over.
+   *সাংখ্যিক যোগজীকরণ (numerical integration)* দিয়ে বক্ররেখার নিচের ক্ষেত্রফল আনুমানিকভাবে বের করা হয়। Simpson's 1/3 rule বক্ররেখার জায়গায় পরাবৃত্ত বসায়। একটা পরাবৃত্তের জন্য 3টি বিন্দু লাগে, আর 3টি বিন্দু h প্রস্থের 2টি উপ-ব্যবধি জুড়ে থাকে। তাই [a, b]-কে n টি সমান ভাগে ভাগ করে দুটো দুটো করে নেওয়া হয়। n বিজোড় হলে একটা ভাগ জোড়াহীন থেকে যেত।
 
-   Formula (with h = (b − a)/n, n even):
+   সূত্র (h = (b − a)/n, n জোড়):
 
    ∫ f(x) dx ≈ (h/3) [y₀ + 4(y₁ + y₃ + …) + 2(y₂ + y₄ + …) + yₙ]
 
    ![A curve f(x) between a and b approximated by a red parabola P(x) passing through the three points at a, the midpoint m and b](images/math-simpson-one-third-parabola.svg)
-   *Figure: Simpson's 1/3 rule uses one parabola through three points (two sub-intervals). Source: Wikimedia Commons.*
+   *চিত্র: Simpson's 1/3 rule তিনটি বিন্দুর (দুটি উপ-ব্যবধি) মধ্য দিয়ে একটি পরাবৃত্ত বসায়। উৎস: Wikimedia Commons।*
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) Odd: one strip would have no partner, so the rule cannot be applied as is.
-   - (b) A multiple of 3 is the condition for **Simpson's 3/8 rule**, which uses cubics over 3 sub-intervals.
-   - (d) Prime has nothing to do with the rule.
+   - (a) Odd — বিজোড় হলে একটা ভাগ জোড়া পাবে না, তাই নিয়মটা সরাসরি প্রয়োগ করা যায় না।
+   - (b) A multiple of 3 — এটা **Simpson's 3/8 rule**-এর শর্ত, যেখানে 3টি উপ-ব্যবধি জুড়ে ঘন বক্ররেখা (cubic) বসানো হয়।
+   - (d) Prime — মৌলিক সংখ্যার সাথে এই নিয়মের কোনো সম্পর্ক নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Rule | Curve used | n must be | Formula factor |
+   | নিয়ম | কোন রেখা বসানো হয় | n কেমন হতে হবে | সূত্রের গুণক |
    |---|---|---|---|
-   | Trapezoidal | straight line | any | h/2 |
-   | Simpson's 1/3 | parabola (degree 2) | even | h/3 |
-   | Simpson's 3/8 | cubic (degree 3) | multiple of 3 | 3h/8 |
+   | Trapezoidal | সরলরেখা | যেকোনো | h/2 |
+   | Simpson's 1/3 | পরাবৃত্ত (ঘাত 2) | জোড় | h/3 |
+   | Simpson's 3/8 | cubic (ঘাত 3) | 3-এর গুণিতক | 3h/8 |
 
-   - Simpson's 1/3 rule is exact for polynomials up to degree 3.
-   - Weights pattern in 1/3 rule: 1, 4, 2, 4, 2, …, 4, 1.
+   - Simpson's 1/3 rule ঘাত 3 পর্যন্ত বহুপদীর (polynomial) জন্য একদম নির্ভুল ফল দেয়।
+   - 1/3 rule-এ গুণাঙ্কের (weight) ধারা: 1, 4, 2, 4, 2, …, 4, 1।
 
    </blockquote>
    </details>
@@ -4874,31 +4971,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 35.** Adding the two equations gives 2x = 14, so x = 7 and y = 5. Then xy = 7 × 5 = 35.
+   **সঠিক উত্তর: (a) 35।** সমীকরণ দুটো যোগ করলে 2x = 14, তাই x = 7 আর y = 5। তাহলে xy = 7 × 5 = 35।
 
-   **Step-by-step**
+   **কেন এটিই সঠিক:**
 
-   Step 1: Add the equations: (x + y) + (x − y) = 12 + 2 → 2x = 14 → x = 7.
+   ধাপ ১: সমীকরণ দুটো যোগ করি: (x + y) + (x − y) = 12 + 2 → 2x = 14 → x = 7।
 
-   Step 2: Put x = 7 into x + y = 12 → y = 5.
+   ধাপ ২: x + y = 12-এ x = 7 বসাই → y = 5।
 
-   Step 3: xy = 7 × 5 = **35**.
+   ধাপ ৩: xy = 7 × 5 = **35**।
 
-   Check: 7 + 5 = 12 ✓ and 7 − 5 = 2 ✓.
+   যাচাই: 7 + 5 = 12 ✓ এবং 7 − 5 = 2 ✓।
 
-   Shortcut without finding x and y: (x + y)² − (x − y)² = 4xy, so 4xy = 144 − 4 = 140 and xy = **35**.
+   x আর y আলাদা করে বের না করেই শর্টকাট: (x + y)² − (x − y)² = 4xy, তাই 4xy = 144 − 4 = 140, আর xy = **35**।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) 30, (c) 25 and (d) 20 do not come from any pair (x, y) that satisfies both equations. For example, 25 would need x = y = 5, but then x − y = 0, not 2.
+   - (b) 30, (c) 25 আর (d) 20 — দুটো সমীকরণই মানে এমন কোনো (x, y) জোড়া থেকে এই মানগুলো আসে না। যেমন, 25 পেতে হলে x = y = 5 হতে হতো, কিন্তু তখন x − y = 0 হয়, 2 নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
    - (x + y)² = x² + 2xy + y²
    - (x − y)² = x² − 2xy + y²
    - (x + y)² − (x − y)² = 4xy
-   - (x + y)² + (x − y)² = 2(x² + y²). Here: 144 + 4 = 148, so x² + y² = 74.
-   - x² − y² = (x + y)(x − y) = 12 × 2 = 24.
+   - (x + y)² + (x − y)² = 2(x² + y²)। এখানে: 144 + 4 = 148, তাই x² + y² = 74।
+   - x² − y² = (x + y)(x − y) = 12 × 2 = 24।
 
    </blockquote>
    </details>
@@ -4915,36 +5012,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) "3 does not have an inverse" is the false reason.** 3 × 7 = 21 ≡ 1 (mod 10), so 7 is the inverse of 3. The other three reasons are genuinely true. (This is GATE CSE 2006.)
+   **সঠিক উত্তর: (c) 3 does not have an inverse।** এই কারণটাই মিথ্যা, কারণ 3 × 7 = 21 ≡ 1 (mod 10), অর্থাৎ 3-এর বিপরীত (inverse) হলো 7। বাকি তিনটি কারণ সত্যি। (এটি GATE CSE 2006-এর প্রশ্ন।)
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A *group* is a set with an operation that satisfies four rules: *closure* (the result stays in the set), *associativity*, an *identity* element, and an *inverse* for every element. Here the operation is "multiply, then take the remainder after dividing by 10", and the identity is 1.
+   *গ্রুপ (group)* হলো এমন একটা সেট ও একটা অপারেশন, যা চারটি শর্ত মানে: *closure* (ফলাফল সেটের ভেতরেই থাকবে), *associativity* (সহযোজন), একটা *identity* (অভেদ) উপাদান, আর প্রতিটি উপাদানের একটা *inverse* (বিপরীত)। এখানে অপারেশন হলো "গুণ করো, তারপর 10 দিয়ে ভাগ করে ভাগশেষ নাও", আর identity হলো 1।
 
-   An element a has an inverse modulo 10 only if gcd(a, 10) = 1. Checking each element of {1, 2, 3, 5, 7, 8, 9}:
+   mod 10-এ একটা উপাদান a-এর inverse থাকে কেবল তখনই, যখন gcd(a, 10) = 1। {1, 2, 3, 5, 7, 8, 9}-এর প্রতিটি উপাদান যাচাই করি:
 
-   | Element | Inverse (a × b ≡ 1 mod 10) |
+   | উপাদান | Inverse (a × b ≡ 1 mod 10) |
    |---|---|
    | 1 | 1 |
-   | 2 | none (gcd 2) |
+   | 2 | নেই (gcd 2) |
    | 3 | 7 (3 × 7 = 21) |
-   | 5 | none (gcd 5) |
+   | 5 | নেই (gcd 5) |
    | 7 | 3 |
-   | 8 | none (gcd 2) |
+   | 8 | নেই (gcd 2) |
    | 9 | 9 (9 × 9 = 81) |
 
-   **Why the other options are true reasons (so not the answer)**
+   **বাকি অপশনগুলো কেন উত্তর নয় (এগুলো সত্যি কারণ):**
 
-   - (a) Not closed: 2 × 5 = 10 ≡ 0 and 2 × 2 = 4, and neither 0 nor 4 is in the set. True.
-   - (b) 2 has no inverse: 2 × anything is even, never ≡ 1 mod 10. True.
-   - (d) 8 has no inverse: same reason as 2. True.
+   - (a) It is not closed — সত্যি: 2 × 5 = 10 ≡ 0 আর 2 × 2 = 4; 0 বা 4 কোনোটাই সেটে নেই।
+   - (b) 2 does not have an inverse — সত্যি: 2-কে যা দিয়েই গুণ করি, ফল জোড় হয়, তাই mod 10-এ কখনো 1 হয় না।
+   - (d) 8 does not have an inverse — সত্যি: 2-এর মতো একই কারণে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Group = Closure + Associativity + Identity + Inverse. Add *commutativity* → *abelian group*.
-   - Semigroup = closure + associativity. Monoid = semigroup + identity.
-   - {1, 3, 7, 9} under multiplication mod 10 **is** a group (all co-prime to 10). Its size is φ(10) = 4.
-   - Integers mod n under multiplication form a group only for the elements co-prime to n.
+   - Group = Closure + Associativity + Identity + Inverse। এর সাথে *commutativity* (বিনিময়) যোগ হলে → *abelian group*।
+   - Semigroup = closure + associativity। Monoid = semigroup + identity।
+   - {1, 3, 7, 9} mod 10 গুণের অধীনে **একটি** group (সবগুলোই 10-এর সাথে সহমৌলিক)। এর আকার φ(10) = 4।
+   - mod n-এ গুণের অধীনে পূর্ণসংখ্যাগুলোর মধ্যে কেবল n-এর সাথে সহমৌলিক (co-prime) উপাদানগুলো মিলেই group গঠন করে।
 
    </blockquote>
    </details>
@@ -4963,29 +5060,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 4 times.** Area = πr². If r becomes 2r, the new area is π(2r)² = 4πr², which is 4 times the old area.
+   **সঠিক উত্তর: (c) 4 times।** ক্ষেত্রফল = πr²। r-কে 2r করলে নতুন ক্ষেত্রফল π(2r)² = 4πr², অর্থাৎ আগের ক্ষেত্রফলের 4 গুণ।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The area of a circle depends on the **square** of the radius. When the radius is multiplied by k, the area is multiplied by k². Doubling the radius (k = 2) multiplies the area by 2² = **4**.
+   বৃত্তের ক্ষেত্রফল ব্যাসার্ধের **বর্গের** উপর নির্ভর করে। ব্যাসার্ধ k গুণ হলে ক্ষেত্রফল হয় k² গুণ। ব্যাসার্ধ দ্বিগুণ (k = 2) হলে ক্ষেত্রফল হয় 2² = **4** গুণ।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 2 times is what happens to the **circumference** (2πr), which depends on r, not r².
-   - (b) 3 times does not match any power of 2.
-   - (d) 8 times = 2³ is what happens to the **volume of a sphere** (4/3 πr³) when the radius is doubled.
+   - (a) 2 times — এটা হয় **পরিধির** (2πr) ক্ষেত্রে, কারণ পরিধি r-এর উপর নির্ভর করে, r²-এর উপর নয়।
+   - (b) 3 times — 2-এর কোনো ঘাতের সাথেই মেলে না।
+   - (d) 8 times = 2³ — এটা হয় **গোলকের আয়তনের** (4/3 πr³) ক্ষেত্রে, ব্যাসার্ধ দ্বিগুণ করলে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quantity | Formula | Radius × k gives | Radius doubled |
+   | রাশি | সূত্র | ব্যাসার্ধ × k হলে | ব্যাসার্ধ দ্বিগুণ হলে |
    |---|---|---|---|
-   | Circumference | 2πr | × k | 2 times |
-   | Area of circle | πr² | × k² | 4 times |
-   | Surface area of sphere | 4πr² | × k² | 4 times |
-   | Volume of sphere | (4/3)πr³ | × k³ | 8 times |
+   | বৃত্তের পরিধি | 2πr | × k | 2 গুণ |
+   | বৃত্তের ক্ষেত্রফল | πr² | × k² | 4 গুণ |
+   | গোলকের পৃষ্ঠতলের ক্ষেত্রফল | 4πr² | × k² | 4 গুণ |
+   | গোলকের আয়তন | (4/3)πr³ | × k³ | 8 গুণ |
 
-   - If the radius increases by 10%, the area increases by 21% (1.1² = 1.21).
-   - If the radius is halved, the area becomes 1/4.
+   - ব্যাসার্ধ 10% বাড়লে ক্ষেত্রফল বাড়ে 21% (1.1² = 1.21)।
+   - ব্যাসার্ধ অর্ধেক হলে ক্ষেত্রফল হয় 1/4।
 
    </blockquote>
    </details>
@@ -5002,28 +5099,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 180°.** In every triangle, the three inside (interior) angles always add up to exactly 180°.
+   **সঠিক উত্তর: (b) 180°।** যেকোনো ত্রিভুজের ভেতরের তিনটি কোণের (অন্তঃস্থ কোণ) যোগফল সবসময় ঠিক 180°।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   An *interior angle* is the angle formed inside a shape where two sides meet. Draw a line through one corner of the triangle that is parallel to the opposite side. The two angles this line makes with the triangle's sides are equal to the other two corners (they are *alternate angles*). Together with the corner angle itself, the three angles sit on one straight line, and a straight line measures 180°. So $\angle A + \angle B + \angle C = 180°$ for every triangle, big or small.
+   *অন্তঃস্থ কোণ (interior angle)* হলো কোনো আকৃতির ভেতরে দুটি বাহু যেখানে মেলে, সেখানে তৈরি হওয়া কোণ। ত্রিভুজের একটি শীর্ষবিন্দু দিয়ে বিপরীত বাহুর সমান্তরাল একটা রেখা আঁকুন। এই রেখা ত্রিভুজের বাহু দুটির সাথে যে দুটি কোণ তৈরি করে, সেগুলো বাকি দুই শীর্ষের কোণের সমান (এরা *একান্তর কোণ*, alternate angles)। শীর্ষের কোণটিসহ এই তিনটি কোণ মিলে একটা সরলরেখার উপর বসে, আর সরলরেখার কোণ 180°। তাই ছোট-বড় যেকোনো ত্রিভুজে $\angle A + \angle B + \angle C = 180°$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 90° is just one right angle, the size of one corner in a right triangle, not the total.
-   - (c) 270° is three right angles; no flat triangle reaches this.
-   - (d) 360° is the sum for a quadrilateral (four-sided shape), not a triangle.
+   - (a) 90° — এটা কেবল একটা সমকোণ, সমকোণী ত্রিভুজের একটি কোণের মাপ; মোট যোগফল নয়।
+   - (c) 270° — এটা তিনটি সমকোণ; কোনো সমতল ত্রিভুজের কোণের যোগফল এত হয় না।
+   - (d) 360° — এটা চতুর্ভুজের (চার বাহুবিশিষ্ট আকৃতি) কোণের যোগফল, ত্রিভুজের নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fact | Value |
+   | বিষয় | মান |
    |---|---|
-   | Sum of interior angles of a polygon with $n$ sides | $(n-2) \times 180°$ |
-   | Triangle / quadrilateral / pentagon / hexagon | 180° / 360° / 540° / 720° |
-   | Each angle of an equilateral triangle | 60° |
-   | Sum of exterior angles of any polygon | 360° |
-   | Exterior angle of a triangle | equals the sum of the two opposite interior angles |
-   | Each interior angle of a regular $n$-gon | $\frac{(n-2)\times180°}{n}$ |
+   | $n$ বাহুবিশিষ্ট বহুভুজের অন্তঃস্থ কোণগুলোর যোগফল | $(n-2) \times 180°$ |
+   | ত্রিভুজ / চতুর্ভুজ / পঞ্চভুজ / ষড়ভুজ | 180° / 360° / 540° / 720° |
+   | সমবাহু ত্রিভুজের প্রতিটি কোণ | 60° |
+   | যেকোনো বহুভুজের বহিঃস্থ কোণগুলোর যোগফল | 360° |
+   | ত্রিভুজের একটি বহিঃস্থ কোণ | বিপরীত দুই অন্তঃস্থ কোণের যোগফলের সমান |
+   | সুষম $n$-ভুজের প্রতিটি অন্তঃস্থ কোণ | $\frac{(n-2)\times180°}{n}$ |
 
    </blockquote>
    </details>
@@ -5040,31 +5137,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 30cm.** The perimeter of a rectangle is $2 \times (\text{length} + \text{width}) = 2 \times (10 + 5) = 30$ cm.
+   **সঠিক উত্তর: (b) 30cm।** আয়তক্ষেত্রের পরিসীমা $2 \times (\text{length} + \text{width}) = 2 \times (10 + 5) = 30$ cm।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   *Perimeter* is the total distance around the outside of a shape. A rectangle has two lengths and two widths, so we add all four sides:
+   *পরিসীমা (perimeter)* হলো কোনো আকৃতির চারপাশ ঘুরে আসার মোট দূরত্ব। আয়তক্ষেত্রে দুটি দৈর্ঘ্য আর দুটি প্রস্থ থাকে, তাই চারটি বাহুই যোগ করতে হবে:
 
-   - Step 1: length + width = 10 + 5 = 15 cm
-   - Step 2: there are two of each, so 2 × 15 = 30 cm
+   - ধাপ ১: দৈর্ঘ্য + প্রস্থ = 10 + 5 = 15 cm
+   - ধাপ ২: প্রতিটি দুবার করে আছে, তাই 2 × 15 = 30 cm
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 15cm adds only one length and one width (half the perimeter).
-   - (c) 50cm is the **area** (10 × 5 = 50), and area is measured in sq cm, not cm.
-   - (d) 25cm adds three sides only (10 + 10 + 5).
+   - (a) 15cm — এখানে শুধু একটি দৈর্ঘ্য আর একটি প্রস্থ যোগ হয়েছে (পরিসীমার অর্ধেক)।
+   - (c) 50cm — এটা আসলে **ক্ষেত্রফল** (10 × 5 = 50), আর ক্ষেত্রফলের একক বর্গ সেমি (sq cm), সেমি নয়।
+   - (d) 25cm — এখানে মাত্র তিনটি বাহু যোগ হয়েছে (10 + 10 + 5)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Shape | Perimeter | Area |
+   | আকৃতি | পরিসীমা | ক্ষেত্রফল |
    |---|---|---|
-   | Rectangle | $2(l + w)$ | $l \times w$ |
-   | Square of side $a$ | $4a$ | $a^2$ |
-   | Circle of radius $r$ | $2\pi r$ | $\pi r^2$ |
-   | Diagonal of a rectangle | $\sqrt{l^2 + w^2}$ | — |
+   | আয়তক্ষেত্র | $2(l + w)$ | $l \times w$ |
+   | $a$ বাহুবিশিষ্ট বর্গক্ষেত্র | $4a$ | $a^2$ |
+   | $r$ ব্যাসার্ধের বৃত্ত | $2\pi r$ | $\pi r^2$ |
+   | আয়তক্ষেত্রের কর্ণ | $\sqrt{l^2 + w^2}$ | — |
 
-   - If the perimeter is fixed, the square gives the largest area among rectangles.
+   - পরিসীমা নির্দিষ্ট থাকলে সব আয়তক্ষেত্রের মধ্যে বর্গক্ষেত্রের ক্ষেত্রফলই সবচেয়ে বেশি।
 
    </blockquote>
    </details>
@@ -5081,29 +5178,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 48 sq cm.** Area of a triangle $= \frac{1}{2} \times \text{base} \times \text{height} = \frac{1}{2} \times 12 \times 8 = 48$ sq cm.
+   **সঠিক উত্তর: (b) 48 sq cm।** ত্রিভুজের ক্ষেত্রফল $= \frac{1}{2} \times \text{base} \times \text{height} = \frac{1}{2} \times 12 \times 8 = 48$ বর্গ সেমি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *height* is the straight-up (perpendicular) distance from the base to the opposite corner. A triangle is exactly half of a rectangle with the same base and height. The rectangle would have area 12 × 8 = 96 sq cm, so the triangle has half of that:
+   *উচ্চতা (height)* হলো ভূমি থেকে বিপরীত শীর্ষবিন্দু পর্যন্ত খাড়া (লম্ব) দূরত্ব। একই ভূমি ও উচ্চতার একটা আয়তক্ষেত্রের ঠিক অর্ধেক হলো ত্রিভুজ। আয়তক্ষেত্রের ক্ষেত্রফল হতো 12 × 8 = 96 বর্গ সেমি, তাই ত্রিভুজের ক্ষেত্রফল তার অর্ধেক:
 
-   - Step 1: base × height = 12 × 8 = 96
-   - Step 2: half of 96 = 48 sq cm
+   - ধাপ ১: ভূমি × উচ্চতা = 12 × 8 = 96
+   - ধাপ ২: 96-এর অর্ধেক = 48 বর্গ সেমি
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 96 sq cm forgets to take half; it is the area of the full rectangle.
-   - (c) 24 sq cm takes a quarter instead of a half.
-   - (d) 20 sq cm just adds the numbers (12 + 8), which gives a length, not an area.
+   - (a) 96 sq cm — অর্ধেক নিতে ভুলে গেছে; এটা পুরো আয়তক্ষেত্রের ক্ষেত্রফল।
+   - (c) 24 sq cm — অর্ধেকের বদলে এক-চতুর্থাংশ নেওয়া হয়েছে।
+   - (d) 20 sq cm — শুধু সংখ্যা দুটো যোগ করা হয়েছে (12 + 8), যা একটা দৈর্ঘ্য, ক্ষেত্রফল নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Triangle type | Area formula |
+   | ত্রিভুজের ধরন | ক্ষেত্রফলের সূত্র |
    |---|---|
-   | Any triangle (base $b$, height $h$) | $\frac{1}{2} b h$ |
-   | Right triangle (legs $a$, $b$) | $\frac{1}{2} a b$ |
-   | Equilateral triangle (side $a$) | $\frac{\sqrt{3}}{4} a^2$ |
-   | Three sides known (Heron's formula) | $\sqrt{s(s-a)(s-b)(s-c)}$, where $s = \frac{a+b+c}{2}$ |
+   | যেকোনো ত্রিভুজ (ভূমি $b$, উচ্চতা $h$) | $\frac{1}{2} b h$ |
+   | সমকোণী ত্রিভুজ (সমকোণের দুই বাহু $a$, $b$) | $\frac{1}{2} a b$ |
+   | সমবাহু ত্রিভুজ (বাহু $a$) | $\frac{\sqrt{3}}{4} a^2$ |
+   | তিন বাহু জানা থাকলে (Heron's formula) | $\sqrt{s(s-a)(s-b)(s-c)}$, যেখানে $s = \frac{a+b+c}{2}$ |
 
    </blockquote>
    </details>
@@ -5122,30 +5219,30 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 20%.** Profit is 600 − 500 = 100 TK, and profit percent is always measured on the cost price: $\frac{100}{500} \times 100 = 20\%$.
+   **সঠিক উত্তর: (c) 20%।** লাভ = 600 − 500 = 100 টাকা, আর লাভের শতকরা হার সবসময় ক্রয়মূল্যের উপর হিসাব হয়: $\frac{100}{500} \times 100 = 20\%$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The *cost price* (CP) is what you pay to buy something. The *selling price* (SP) is what you get when you sell it. If SP is more than CP, the difference is profit.
+   *ক্রয়মূল্য* (CP, cost price) হলো জিনিসটা কিনতে যা দিতে হয়। *বিক্রয়মূল্য* (SP, selling price) হলো বিক্রি করে যা পাওয়া যায়। SP যদি CP-র চেয়ে বেশি হয়, তাহলে পার্থক্যটাই লাভ।
 
-   - Step 1: Profit = SP − CP = 600 − 500 = 100 TK
-   - Step 2: Profit % = $\frac{\text{Profit}}{\text{CP}} \times 100 = \frac{100}{500} \times 100 = 20\%$
+   - ধাপ ১: লাভ = SP − CP = 600 − 500 = 100 টাকা
+   - ধাপ ২: লাভ % = $\frac{\text{Profit}}{\text{CP}} \times 100 = \frac{100}{500} \times 100 = 20\%$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 10% and (b) 15% do not come from any correct step.
-   - (d) 25% would be right only if 100 were divided by 400; it is not the profit on 500.
-   - A common trap: dividing by SP gives $\frac{100}{600} \times 100 \approx 16.67\%$, which is wrong because profit % is taken on CP.
+   - (a) 10% আর (b) 15% — কোনো সঠিক ধাপ থেকেই এই মান আসে না।
+   - (d) 25% — 100-কে 400 দিয়ে ভাগ করলে এটা আসত; কিন্তু ক্রয়মূল্য 500, তাই এটা ঠিক নয়।
+   - একটা সাধারণ ফাঁদ: SP দিয়ে ভাগ করলে আসে $\frac{100}{600} \times 100 \approx 16.67\%$, যা ভুল, কারণ লাভ % সবসময় CP-র উপর ধরা হয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Quantity | Formula |
+   | রাশি | সূত্র |
    |---|---|
-   | Profit % | $\frac{SP - CP}{CP} \times 100$ |
-   | Loss % | $\frac{CP - SP}{CP} \times 100$ |
-   | SP for a profit of $x\%$ | $CP \times \frac{100 + x}{100}$ |
-   | CP from SP and profit $x\%$ | $SP \times \frac{100}{100 + x}$ |
-   | Discount % | on the marked price, not on CP |
+   | লাভ % | $\frac{SP - CP}{CP} \times 100$ |
+   | ক্ষতি % | $\frac{CP - SP}{CP} \times 100$ |
+   | $x\%$ লাভে বিক্রয়মূল্য | $CP \times \frac{100 + x}{100}$ |
+   | SP আর লাভ $x\%$ জানা থাকলে ক্রয়মূল্য | $SP \times \frac{100}{100 + x}$ |
+   | ছাড় (discount) % | ধরা হয় লিখিত মূল্যের (marked price) উপর, CP-র উপর নয় |
 
    </blockquote>
    </details>
@@ -5162,28 +5259,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 25.** Take 25% twice: 25% of 400 is 100, and 25% of 100 is 25.
+   **সঠিক উত্তর: (a) 25।** 25% দুবার নিন: 400-এর 25% হলো 100, আর 100-এর 25% হলো 25।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   "Of" in percentage problems means multiply. 25% is the same as $\frac{1}{4}$.
+   শতকরার অঙ্কে "এর" (of) মানে গুণ। আর 25% মানে $\frac{1}{4}$।
 
-   - Step 1: 25% of 400 = $\frac{1}{4} \times 400 = 100$
-   - Step 2: 25% of 100 = $\frac{1}{4} \times 100 = 25$
-   - In one line: $\frac{1}{4} \times \frac{1}{4} \times 400 = \frac{400}{16} = 25$
+   - ধাপ ১: 400-এর 25% = $\frac{1}{4} \times 400 = 100$
+   - ধাপ ২: 100-এর 25% = $\frac{1}{4} \times 100 = 25$
+   - এক লাইনে: $\frac{1}{4} \times \frac{1}{4} \times 400 = \frac{400}{16} = 25$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) 50 would be 50% of 100 (or 25% + 25% = 50% of 100), which adds the percentages instead of multiplying them.
-   - (c) 75 does not come from any correct step.
-   - (d) 100 is only the first step (25% of 400); it stops halfway.
+   - (b) 50 — এটা 100-এর 50% (অথবা 25% + 25% = 100-এর 50%); অর্থাৎ শতকরা হার দুটো গুণ না করে যোগ করা হয়েছে।
+   - (c) 75 — কোনো সঠিক ধাপ থেকেই আসে না।
+   - (d) 100 — এটা কেবল প্রথম ধাপ (400-এর 25%); অর্ধেক পথে থেমে যাওয়া।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Successive percentages multiply: $x\%$ of $y\%$ of $N = \frac{x}{100} \times \frac{y}{100} \times N$.
-   - Useful fraction forms: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 33⅓% = 1/3.
-   - $x\%$ of $y$ equals $y\%$ of $x$ (for example, 8% of 50 = 50% of 8 = 4).
-   - An increase of $a\%$ followed by $b\%$ gives a net change of $a + b + \frac{ab}{100}$ percent.
+   - পরপর শতকরা হার গুণ হয়: $N$-এর $y\%$-এর $x\%$ $= \frac{x}{100} \times \frac{y}{100} \times N$।
+   - কাজের ভগ্নাংশ রূপ: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 33⅓% = 1/3।
+   - $y$-এর $x\%$ আর $x$-এর $y\%$ সমান (যেমন, 50-এর 8% = 8-এর 50% = 4)।
+   - প্রথমে $a\%$ বৃদ্ধি, তারপর $b\%$ বৃদ্ধি হলে মোট পরিবর্তন $a + b + \frac{ab}{100}$ শতাংশ।
 
    </blockquote>
    </details>
@@ -5200,20 +5297,20 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 75%.** To turn a fraction into a percentage, multiply it by 100: $\frac{3}{4} \times 100 = 75\%$.
+   **সঠিক উত্তর: (c) 75%।** ভগ্নাংশকে শতকরায় নিতে 100 দিয়ে গুণ করুন: $\frac{3}{4} \times 100 = 75\%$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   *Percent* means "out of 100". So we ask: 3 out of 4 is how many out of 100? Since $\frac{100}{4} = 25$, one quarter is 25%, and three quarters is $3 \times 25 = 75\%$. As a decimal, $\frac{3}{4} = 0.75$, and $0.75 \times 100 = 75$.
+   *শতকরা (percent)* মানে "প্রতি 100-তে"। তাই প্রশ্নটা দাঁড়ায়: 4-এর মধ্যে 3 হলে 100-এর মধ্যে কত? যেহেতু $\frac{100}{4} = 25$, এক-চতুর্থাংশ মানে 25%, আর তিন-চতুর্থাংশ মানে $3 \times 25 = 75\%$। দশমিকে $\frac{3}{4} = 0.75$, আর $0.75 \times 100 = 75$।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 30% and (b) 40% just put the digits 3 and 4 in front of a zero; they are 3/10 and 4/10.
-   - (d) 80% is 4/5, not 3/4.
+   - (a) 30% আর (b) 40% — শুধু 3 আর 4 অঙ্কের পরে একটা শূন্য বসানো হয়েছে; এগুলো আসলে 3/10 আর 4/10।
+   - (d) 80% — এটা 4/5, 3/4 নয়।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Fraction | Percentage |
+   | ভগ্নাংশ | শতকরা |
    |---|---|
    | 1/2 | 50% |
    | 1/3 | 33⅓% |
@@ -5223,7 +5320,7 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | 1/8 | 12.5% |
    | 3/8 | 37.5% |
 
-   - Fraction to percent: multiply by 100. Percent to fraction: divide by 100 and simplify (75% = 75/100 = 3/4).
+   - ভগ্নাংশ থেকে শতকরা: 100 দিয়ে গুণ করুন। শতকরা থেকে ভগ্নাংশ: 100 দিয়ে ভাগ করে লঘিষ্ঠ আকারে আনুন (75% = 75/100 = 3/4)।
 
    </blockquote>
    </details>
@@ -5242,28 +5339,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 115.** Write the numbers as $5x$ and $8x$. Their difference is $3x = 69$, so $x = 23$ and the smaller number is $5 \times 23 = 115$.
+   **সঠিক উত্তর: (b) 115।** সংখ্যা দুটোকে $5x$ আর $8x$ ধরুন। এদের পার্থক্য $3x = 69$, তাই $x = 23$, আর ছোট সংখ্যাটি $5 \times 23 = 115$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A ratio 5:8 means the numbers are 5 equal parts and 8 equal parts of the same size. Call one part $x$.
+   অনুপাত 5:8 মানে একটা সংখ্যা সমান মাপের 5 ভাগ, অন্যটা একই মাপের 8 ভাগ। এক ভাগকে $x$ ধরি।
 
-   - Step 1: numbers are $5x$ and $8x$
-   - Step 2: difference $= 8x - 5x = 3x = 69$, so $x = 23$
-   - Step 3: smaller $= 5 \times 23 = 115$, larger $= 8 \times 23 = 184$
-   - Check: $184 - 115 = 69$ ✓ and $115 : 184 = 5 : 8$ ✓
+   - ধাপ ১: সংখ্যা দুটো $5x$ আর $8x$
+   - ধাপ ২: পার্থক্য $= 8x - 5x = 3x = 69$, তাই $x = 23$
+   - ধাপ ৩: ছোট সংখ্যা $= 5 \times 23 = 115$, বড় সংখ্যা $= 8 \times 23 = 184$
+   - যাচাই: $184 - 115 = 69$ ✓ এবং $115 : 184 = 5 : 8$ ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 105 gives $x = 21$, so the difference would be $3 \times 21 = 63$, not 69.
-   - (c) 125 gives $x = 25$, so the difference would be 75.
-   - (d) 135 gives $x = 27$, so the difference would be 81.
+   - (a) 105 — এতে $x = 21$ হয়, তখন পার্থক্য হতো $3 \times 21 = 63$, 69 নয়।
+   - (c) 125 — এতে $x = 25$ হয়, তখন পার্থক্য হতো 75।
+   - (d) 135 — এতে $x = 27$ হয়, তখন পার্থক্য হতো 81।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Ratio $a:b$ with difference $D$: one part $= \frac{D}{b - a}$.
-   - Ratio $a:b$ with sum $S$: one part $= \frac{S}{a + b}$.
-   - Always check your answer by putting the numbers back into both conditions.
+   - অনুপাত $a:b$ আর পার্থক্য $D$ হলে: এক ভাগ $= \frac{D}{b - a}$।
+   - অনুপাত $a:b$ আর যোগফল $S$ হলে: এক ভাগ $= \frac{S}{a + b}$।
+   - উত্তর পাওয়ার পর সংখ্যাগুলো দুটো শর্তেই বসিয়ে যাচাই করে নিন।
 
    </blockquote>
    </details>
@@ -5280,28 +5377,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (a) 8:15.** Multiply the two ratios through the common term $b$: $\frac{a}{c} = \frac{a}{b} \times \frac{b}{c} = \frac{2}{3} \times \frac{4}{5} = \frac{8}{15}$.
+   **সঠিক উত্তর: (a) 8:15।** সাধারণ পদ $b$-এর মাধ্যমে অনুপাত দুটো গুণ করুন: $\frac{a}{c} = \frac{a}{b} \times \frac{b}{c} = \frac{2}{3} \times \frac{4}{5} = \frac{8}{15}$।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   The letter $b$ appears in both ratios, but with different values (3 in the first, 4 in the second). We make $b$ the same in both so the ratios can be joined. The LCM of 3 and 4 is 12.
+   $b$ দুটো অনুপাতেই আছে, কিন্তু আলাদা মান নিয়ে (প্রথমটায় 3, দ্বিতীয়টায় 4)। অনুপাত দুটো জোড়া দিতে হলে দুটোতেই $b$-কে সমান করতে হবে। 3 আর 4-এর ল.সা.গু. (LCM) হলো 12।
 
-   - Step 1: $a:b = 2:3 = 8:12$ (multiply by 4)
-   - Step 2: $b:c = 4:5 = 12:15$ (multiply by 3)
-   - Step 3: now $a:b:c = 8:12:15$, so $a:c = 8:15$
+   - ধাপ ১: $a:b = 2:3 = 8:12$ (4 দিয়ে গুণ করে)
+   - ধাপ ২: $b:c = 4:5 = 12:15$ (3 দিয়ে গুণ করে)
+   - ধাপ ৩: এখন $a:b:c = 8:12:15$, তাই $a:c = 8:15$
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (b) 2:5 just takes the first number of one ratio and the last of the other, ignoring that $b$ is different.
-   - (c) 6:15 multiplies only one side correctly (2 × 3 : 5 × 3); it equals 2:5.
-   - (d) 10:12 mixes the numbers in a way that has no meaning.
+   - (b) 2:5 — একটা অনুপাতের প্রথম সংখ্যা আর অন্যটার শেষ সংখ্যা সরাসরি নেওয়া হয়েছে; দুই জায়গায় $b$-এর মান যে আলাদা, সেটা খেয়াল করা হয়নি।
+   - (c) 6:15 — শুধু এক দিকে ঠিকমতো গুণ করা হয়েছে (2 × 3 : 5 × 3); এটা আসলে 2:5-এরই সমান।
+   - (d) 10:12 — সংখ্যাগুলো এমনভাবে মেশানো হয়েছে, যার কোনো অর্থ নেই।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - $a:c = (a:b) \times (b:c)$, so multiply the first terms and the second terms.
-   - For $a:b:c$ from $a:b = p:q$ and $b:c = r:s$: $a:b:c = pr : qr : qs$.
-   - Compound ratio of $a:b$ and $c:d$ is $ac : bd$.
-   - Duplicate ratio of $a:b$ is $a^2 : b^2$; sub-duplicate ratio is $\sqrt{a} : \sqrt{b}$.
+   - $a:c = (a:b) \times (b:c)$, অর্থাৎ প্রথম পদগুলো গুণ করুন, দ্বিতীয় পদগুলোও গুণ করুন।
+   - $a:b = p:q$ আর $b:c = r:s$ হলে: $a:b:c = pr : qr : qs$।
+   - $a:b$ আর $c:d$-এর মিশ্র অনুপাত (compound ratio) হলো $ac : bd$।
+   - $a:b$-এর দ্বিগুণ অনুপাত (duplicate ratio) $a^2 : b^2$; উপ-দ্বিগুণ অনুপাত (sub-duplicate ratio) $\sqrt{a} : \sqrt{b}$।
 
    </blockquote>
    </details>
@@ -5320,28 +5417,28 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 30.** The total work is fixed, so men × days stays the same: $15 \times 20 = 10 \times D_2$, which gives $D_2 = 30$ days.
+   **সঠিক উত্তর: (b) 30।** মোট কাজ একই থাকে, তাই লোকসংখ্যা × দিন স্থির: $15 \times 20 = 10 \times D_2$, ফলে $D_2 = 30$ দিন।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   Measure the work in *man-days* (the work one man does in one day).
+   কাজটাকে *man-day* এককে মাপুন (একজন লোক এক দিনে যতটুকু কাজ করে)।
 
-   - Step 1: total work = 15 men × 20 days = 300 man-days
-   - Step 2: with 10 men, days needed = $\frac{300}{10} = 30$ days
+   - ধাপ ১: মোট কাজ = 15 জন × 20 দিন = 300 man-day
+   - ধাপ ২: 10 জন লোক হলে দরকারি দিন = $\frac{300}{10} = 30$ দিন
 
-   Fewer men means more days. This is called *inverse proportion*: when one quantity goes down, the other goes up so that their product stays the same.
+   লোক কম হলে দিন বেশি লাগে। একে বলে *ব্যস্ত অনুপাত (inverse proportion)*: একটা রাশি কমলে অন্যটা এমনভাবে বাড়ে যাতে দুটোর গুণফল একই থাকে।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 25 is too few days; 10 × 25 = 250 man-days, less than the 300 needed.
-   - (c) 35 and (d) 40 give 350 and 400 man-days, more than needed.
+   - (a) 25 — দিন খুব কম; 10 × 25 = 250 man-day, দরকারি 300-এর চেয়ে কম।
+   - (c) 35 আর (d) 40 — এতে হয় 350 আর 400 man-day, দরকারের চেয়ে বেশি।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Basic rule: $M_1 D_1 = M_2 D_2$.
-   - With working hours: $M_1 D_1 H_1 = M_2 D_2 H_2$.
-   - With different amounts of work: $\frac{M_1 D_1}{W_1} = \frac{M_2 D_2}{W_2}$.
-   - If A finishes a job in $a$ days and B in $b$ days, together they need $\frac{ab}{a + b}$ days.
+   - মূল নিয়ম: $M_1 D_1 = M_2 D_2$।
+   - কাজের ঘণ্টা থাকলে: $M_1 D_1 H_1 = M_2 D_2 H_2$।
+   - কাজের পরিমাণ আলাদা হলে: $\frac{M_1 D_1}{W_1} = \frac{M_2 D_2}{W_2}$।
+   - A একটা কাজ $a$ দিনে আর B $b$ দিনে শেষ করলে, দুজনে একসাথে লাগবে $\frac{ab}{a + b}$ দিন।
 
    </blockquote>
    </details>
@@ -5360,29 +5457,29 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) 9.** Total age = 15 × 3 = 45 years. Split 45 in the ratio 3:5:7 (15 parts), so one part is 3 years and the youngest is $3 \times 3 = 9$ years.
+   **সঠিক উত্তর: (c) 9।** মোট বয়স = 15 × 3 = 45 বছর। 45-কে 3:5:7 অনুপাতে (মোট 15 ভাগ) ভাগ করলে এক ভাগ = 3 বছর, তাই সবচেয়ে ছোটজনের বয়স $3 \times 3 = 9$ বছর।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   *Average* = total ÷ number of items, so total = average × number of items.
+   *গড়* = মোট ÷ সংখ্যা, তাই মোট = গড় × সংখ্যা।
 
-   - Step 1: total age = 15 × 3 = 45 years
-   - Step 2: total ratio parts = 3 + 5 + 7 = 15
-   - Step 3: one part = $\frac{45}{15} = 3$ years
-   - Step 4: ages are 9, 15 and 21 years; the youngest is 9
-   - Check: $\frac{9 + 15 + 21}{3} = 15$ ✓
+   - ধাপ ১: মোট বয়স = 15 × 3 = 45 বছর
+   - ধাপ ২: অনুপাতের মোট ভাগ = 3 + 5 + 7 = 15
+   - ধাপ ৩: এক ভাগ = $\frac{45}{15} = 3$ বছর
+   - ধাপ ৪: বয়সগুলো 9, 15 আর 21 বছর; সবচেয়ে ছোটজন 9
+   - যাচাই: $\frac{9 + 15 + 21}{3} = 15$ ✓
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 7 takes the largest ratio term as an age.
-   - (b) 8 and (d) 10 do not split 45 in the ratio 3:5:7.
+   - (a) 7 — অনুপাতের সবচেয়ে বড় পদটাকেই সরাসরি বয়স ধরা হয়েছে।
+   - (b) 8 আর (d) 10 — এগুলো দিয়ে 45-কে 3:5:7 অনুপাতে ভাগ করা যায় না।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   - Total = average × count.
-   - Share of a quantity $S$ in ratio $a:b:c$: first share $= \frac{a}{a+b+c} \times S$.
-   - When every person's age goes up by $k$ years, the average also goes up by $k$.
-   - New average after adding a person: $\frac{\text{old total} + \text{new value}}{n + 1}$.
+   - মোট = গড় × সংখ্যা।
+   - কোনো রাশি $S$-কে $a:b:c$ অনুপাতে ভাগ করলে প্রথম অংশ $= \frac{a}{a+b+c} \times S$।
+   - প্রত্যেকের বয়স $k$ বছর বাড়লে গড়ও $k$ বছর বাড়ে।
+   - নতুন একজন যোগ হলে নতুন গড় $= \frac{\text{old total} + \text{new value}}{n + 1}$।
 
    </blockquote>
    </details>
@@ -5401,31 +5498,31 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (b) 10 sec.** Change the speed to m/s: $54 \times \frac{5}{18} = 15$ m/s. To pass a pole the train covers its own length, so time $= \frac{150}{15} = 10$ seconds.
+   **সঠিক উত্তর: (b) 10 sec।** গতিকে m/s-এ নিন: $54 \times \frac{5}{18} = 15$ m/s। একটা খুঁটি পার হতে ট্রেনকে নিজের দৈর্ঘ্যের সমান পথ যেতে হয়, তাই সময় $= \frac{150}{15} = 10$ সেকেন্ড।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A pole has almost no width. So the train has passed it once the whole train, from engine to last coach, has gone by. That distance is just the train's length, 150 m.
+   খুঁটির প্রস্থ প্রায় শূন্য। তাই ইঞ্জিন থেকে শেষ বগি পর্যন্ত পুরো ট্রেনটা খুঁটির পাশ দিয়ে চলে গেলেই ট্রেনটা খুঁটি পার হলো। এই দূরত্ব হলো কেবল ট্রেনের দৈর্ঘ্য, 150 m।
 
-   - Step 1: convert units. 1 km/hr $= \frac{1000 \text{ m}}{3600 \text{ s}} = \frac{5}{18}$ m/s, so $54 \times \frac{5}{18} = 15$ m/s
-   - Step 2: time = distance ÷ speed $= \frac{150}{15} = 10$ s
+   - ধাপ ১: একক বদলাই। 1 km/hr $= \frac{1000 \text{ m}}{3600 \text{ s}} = \frac{5}{18}$ m/s, তাই $54 \times \frac{5}{18} = 15$ m/s
+   - ধাপ ২: সময় = দূরত্ব ÷ গতি $= \frac{150}{15} = 10$ s
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) 8 sec would need a speed of 18.75 m/s (67.5 km/hr).
-   - (c) 12 sec would need 12.5 m/s (45 km/hr).
-   - (d) 15 sec would need 10 m/s (36 km/hr).
+   - (a) 8 sec — এর জন্য গতি লাগত 18.75 m/s (67.5 km/hr)।
+   - (c) 12 sec — এর জন্য গতি লাগত 12.5 m/s (45 km/hr)।
+   - (d) 15 sec — এর জন্য গতি লাগত 10 m/s (36 km/hr)।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Situation | Distance covered |
+   | পরিস্থিতি | অতিক্রান্ত দূরত্ব |
    |---|---|
-   | Train passes a pole, man or post | length of the train |
-   | Train passes a platform or bridge | train length + platform length |
-   | Two trains pass each other | sum of both lengths |
+   | ট্রেন খুঁটি, মানুষ বা পোস্ট পার হয় | ট্রেনের দৈর্ঘ্য |
+   | ট্রেন প্ল্যাটফর্ম বা সেতু পার হয় | ট্রেনের দৈর্ঘ্য + প্ল্যাটফর্মের দৈর্ঘ্য |
+   | দুটি ট্রেন একে অপরকে পার হয় | দুটি ট্রেনের দৈর্ঘ্যের যোগফল |
 
-   - km/hr → m/s: multiply by 5/18. m/s → km/hr: multiply by 18/5.
-   - Relative speed: opposite directions → add speeds; same direction → subtract speeds.
+   - km/hr → m/s: 5/18 দিয়ে গুণ করুন। m/s → km/hr: 18/5 দিয়ে গুণ করুন।
+   - আপেক্ষিক গতি (relative speed): বিপরীত দিকে চললে গতি যোগ; একই দিকে চললে গতি বিয়োগ।
 
    </blockquote>
    </details>
@@ -5446,36 +5543,36 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    <summary><b>Explanation</b></summary>
    <blockquote>
 
-   **Correct answer: (c) power(2, (n² + n)/2).** A symmetric matrix is decided completely by its diagonal and the entries above it. There are $\frac{n(n+1)}{2}$ such places, each can be 0 or 1, so there are $2^{n(n+1)/2}$ matrices.
+   **সঠিক উত্তর: (c) power(2, (n² + n)/2)।** একটা প্রতিসম (symmetric) ম্যাট্রিক্স পুরোপুরি ঠিক হয়ে যায় তার কর্ণ (diagonal) আর কর্ণের উপরের ঘরগুলো দিয়ে। এমন ঘর আছে $\frac{n(n+1)}{2}$টি, প্রতিটিতে 0 বা 1 বসতে পারে, তাই মোট ম্যাট্রিক্স $2^{n(n+1)/2}$টি।
 
-   **Why it is right**
+   **কেন এটিই সঠিক:**
 
-   A matrix $A$ is *symmetric* when $A = A^T$, that is, $a_{ij} = a_{ji}$ for every $i$ and $j$. The diagonal acts as a mirror: once you fill the diagonal and the upper triangle, the lower triangle is forced to be a copy.
+   ম্যাট্রিক্স $A$ *প্রতিসম* হয় যখন $A = A^T$, অর্থাৎ সব $i$ আর $j$-এর জন্য $a_{ij} = a_{ji}$। কর্ণটা আয়নার মতো কাজ করে: কর্ণ আর উপরের ত্রিভুজ ভরলে নিচের ত্রিভুজ বাধ্যতামূলকভাবে তার প্রতিচ্ছবি হয়ে যায়।
 
-   - Row 1 has $n$ free places (from the diagonal to the right), row 2 has $n - 1$, and so on, down to 1 in the last row.
-   - Free places $= n + (n-1) + \dots + 1 = \frac{n(n+1)}{2} = \frac{n^2 + n}{2}$.
-   - Each free place has 2 choices, so the count is $2^{(n^2 + n)/2}$.
+   - সারি 1-এ (কর্ণ থেকে ডানে) স্বাধীন ঘর $n$টি, সারি 2-এ $n - 1$টি, এভাবে কমতে কমতে শেষ সারিতে 1টি।
+   - মোট স্বাধীন ঘর $= n + (n-1) + \dots + 1 = \frac{n(n+1)}{2} = \frac{n^2 + n}{2}$।
+   - প্রতিটি স্বাধীন ঘরে 2টি বিকল্প, তাই মোট সংখ্যা $2^{(n^2 + n)/2}$।
 
-   Check with $n = 2$: free places are $a_{11}, a_{12}, a_{22}$, so $2^3 = 8$ matrices. A brute-force count over all 16 binary 2×2 matrices also finds exactly 8 symmetric ones (and 64 for $n = 3$, which is $2^6$).
+   $n = 2$ দিয়ে যাচাই: স্বাধীন ঘর $a_{11}, a_{12}, a_{22}$, তাই $2^3 = 8$টি ম্যাট্রিক্স। 2×2 মাপের সব 16টি বাইনারি ম্যাট্রিক্স একে একে গুনলেও ঠিক 8টি প্রতিসম পাওয়া যায় (আর $n = 3$-এর জন্য 64টি, যা $2^6$)।
 
-   This is GATE CS 2004 Question 26, and GeeksforGeeks gives option (c).
+   এটি GATE CS 2004-এর 26 নম্বর প্রশ্ন; GeeksforGeeks-এও উত্তর অপশন (c)।
 
-   **Why the other options are wrong**
+   **বাকি অপশনগুলো কেন ভুল:**
 
-   - (a) $2^n$ counts only the diagonal choices.
-   - (b) $2^{n^2}$ counts **all** binary $n \times n$ matrices, symmetric or not.
-   - (d) $2^{(n^2 - n)/2}$ counts only the places strictly above the diagonal and forgets the diagonal.
+   - (a) $2^n$ — শুধু কর্ণের ঘরগুলোর বিকল্প গোনা হয়েছে।
+   - (b) $2^{n^2}$ — প্রতিসম হোক বা না হোক, **সব** বাইনারি $n \times n$ ম্যাট্রিক্স গোনা হয়েছে।
+   - (d) $2^{(n^2 - n)/2}$ — শুধু কর্ণের কঠোরভাবে উপরের ঘরগুলো গোনা হয়েছে, কর্ণটা বাদ পড়েছে।
 
-   **Remember for the exam**
+   **পরীক্ষার জন্য মনে রাখুন:**
 
-   | Binary $n \times n$ matrices (0/1 entries) | Count |
+   | বাইনারি $n \times n$ ম্যাট্রিক্স (0/1 উপাদান) | সংখ্যা |
    |---|---|
-   | All matrices | $2^{n^2}$ |
-   | Symmetric | $2^{n(n+1)/2}$ |
-   | Upper triangular (zeros below the diagonal) | $2^{n(n+1)/2}$ |
-   | Diagonal matrices | $2^n$ |
+   | সব ম্যাট্রিক্স | $2^{n^2}$ |
+   | প্রতিসম (symmetric) | $2^{n(n+1)/2}$ |
+   | উপরি-ত্রিভুজাকার (upper triangular, কর্ণের নিচে সব শূন্য) | $2^{n(n+1)/2}$ |
+   | কর্ণ ম্যাট্রিক্স (diagonal matrix) | $2^n$ |
 
-   - The same idea counts relations on a set of $n$ elements: reflexive $2^{n^2 - n}$, symmetric $2^{n(n+1)/2}$.
+   - একই ধারণা দিয়ে $n$ উপাদানের সেটের উপর সম্পর্ক (relation) গোনা যায়: reflexive $2^{n^2 - n}$, symmetric $2^{n(n+1)/2}$।
 
    </blockquote>
    </details>
